@@ -1,163 +1,248 @@
 ---
 jurisdiction: "SG"
 number: "453.1"
-title: "Gesetz über die Niederlassung der Schweizer"
+title: "Gesetz über Niederlassung und Aufenthalt"
 lang: "de"
-version: "1979-07-01"
-source: "https://www.lexfind.ch/tolv/75370/de"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.1/versions/1897/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15005"
-format: "pdf"
+format: "lexwork"
 ---
 
 453.1
 
-Gesetz
-über die Niederlassung der Schweizer
-vom 5. April 1979 1
-Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 19. September 1978 2
-Kenntnis genommen und
+Gesetz<br>über Niederlassung und Aufenthalt
+
+(NAG)
+
+vom 29.01.2013 (Stand 01.01.2013)
+
+Der Kantonsrat des Kantons St.Gallen
+
+hat von der Botschaft der Regierung vom 17. April 2012[^1] Kenntnis genommen und
+
 erlässt
-in Ausführung von Art. 45 der Bundesverfassung vom 29. Mai 1874 3
-als Gesetz:
 
-I. Meldepflicht
-Personen
-a) Grundsatz
-Art. 1.
-1 Wer in eine politische Gemeinde zuzieht oder in ihr umzieht, hat dies innert
-acht Tagen zu melden.
-2 Wer von einer Gemeinde wegzieht, hat sich vorher abzumelden.
-b) Ausnahmen
-Art. 2.
-1 Von der Meldepflicht ist befreit, wer:
-a) sich zu einem besonderen Zweck weniger als drei Monate in einer
-Gemeinde aufhält;
-b) sich zur Pflege vorübergehend in einem Spital aufhält;
-c) in einer Strafanstalt, einer psychiatrischen Klinik oder einem Heim
-untergebracht wird.
-c) besondere Vorschriften
-Art. 3.
-1 Die Gemeinde kann durch Reglement Arbeitgeber und Vermieter
-verpflichten, Zu- und Wegzug von Arbeitnehmern oder Mietern zu melden.
-Gewerbe
-Art. 4.
-1 Wer in einer Gemeinde ein nach kaufmännischer Art geführtes Gewerbe
-eröffnet oder aufgibt, hat dies innert acht Tagen zu melden.
+in Ausführung von Art. 2 Bst. r der Kantonsverfassung vom 10. Juni 2001[^2] in Verbindung mit Art. 24 der Bundesverfassung vom 18. April 1999[^3]
 
-II. Schriften
-Heimatschein
-Art. 5.
-1 Wer sich ausserhalb seiner Heimatgemeinde niederlassen will, hat Anspruch
-auf einen Heimatschein.
-2 Mit dem Heimatschein erklärt die Heimatgemeinde, dass der Inhaber ihr
-Bürger ist.
-Heimatausweis
-Art. 6.
-1 Wer sich vorübergehend ausserhalb der Gemeinde, in der er niedergelassen
-ist, aufhalten will, hat Anspruch auf einen befristeten Heimatausweis.
-2 Mit dem Heimatausweis erklärt die Gemeinde, dass der Heimatschein bei
-ihr hinterlegt ist.
-Hinterlegung
-a) Heimatschein
-Art. 7.
-1
-Wer sich mit der Absicht dauernden Verbleibens in einer Gemeinde
-niederlässt, hat den Heimatschein zu hinterlegen.
-2 Die Gemeinde bestätigt die Hinterlegung im Niederlassungsausweis.
-b) Heimatausweis
-Art. 8.
+gestützt auf Art. 21 Abs. 1 des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006[^4]
 
-1 Wer sich vorübergehend in einer Gemeinde aufhält oder als
+als Gesetz:[^5]
 
-Wochenaufenthalter die wöchentliche Freizeit bei seinen Angehörigen in
-einer anderen Gemeinde zubringt, hat den Heimatausweis zu hinterlegen.
-2
-Die Gemeinde bestätigt die Hinterlegung im Aufenthaltsausweis.
+# (1.) I. Allgemeine Bestimmungen
 
-c) Gebührenfreiheit
-Art. 9.
-1 Niederlassungsausweis und Aufenthaltsausweis sind gebührenfrei.
-Rückgabe
-Art. 10.
-1 Wer von einer Gemeinde wegzieht, hat Anspruch auf Rückgabe der
-hinterlegten Schriften.
-2
-Die Schriftensperre im Strafverfahren 4 bleibt vorbehalten.
+###### Art. 1 Geltungsbereich
 
-III. Meldestelle
-Einwohneramt
-Art. 11.
-1 Die Gemeinde führt ein Einwohneramt.
-2 Dieses nimmt die Meldungen entgegen, bewahrt die Schriften auf und führt
-die Register.
-Daten
-a) Erhebung
-Art. 12.
-1 Das Einwohneramt kann den Schweizer bei der Anmeldung zur Person
-befragen.
-b) Datenschutz
-Art. 13.
-1 Das Einwohneramt kann Daten über Namen, Adresse, Bürgerort, Beruf und
-Alter weitergeben:
-a) im Einzelfall an Private, die ein berechtigtes Interesse glaubhaft machen;
-b) systematisch geordnet an gemeinnützige Institutionen, die Stellenlose
-beschäftigen.
-2
-Im übrigen darf das Einwohneramt Daten zur geschäftlichen Werbung nicht
-weitergeben.
+<sup>1</sup> Dieser Erlass regelt:
 
-IV. Schlussbestimmungen
-Strafen
-Art. 14.
-1
-Wer die Meldepflicht oder trotz Aufforderung die Pflicht zur Hinterlegung
-der Schriften versäumt, wird mit Busse bis Fr. 100.- bestraft.5
-2 An die Stelle der Busse kann die Verwarnung treten.
-Aufhebung bisherigen Rechts
-Art. 15.
-1 Es werden aufgehoben:
-a) das Gesetz über die Niederlassung der Schweizerbürger vom 9. August
-19546,
-b) Art. 62 des Organisationsgesetzes vom 29. Dezember 1947 7.
-Vollzugsvorschriften
-Art. 16.
-1
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen
-Vorschriften, insbesondere über:
-a) die Registerführung,
-b) die Erhebung von Daten und den Datenschutz.
-Vollzugsbeginn
-Art. 17.
-1 Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.
-Der Präsident des Grossen Rates:
-Josef Dahinden
-Der Staatsschreiber:
-Dr. Hans Stadler
+- a) Niederlassung und Aufenthalt der Schweizerinnen und Schweizer;
+- b) Melde-, Auskunfts-, Hinterlegungs- und Mitwirkungspflichten von Einwohnerinnen und Einwohnern sowie anderen Personen;
+- c) Heimatschein und andere Ausweise;
+- d) Zuständigkeit und Aufgaben des Einwohneramtes;
+- e) Führung des Einwohnerregisters;
+- f) registerrechtliche Zuständigkeiten und Aufgaben der kantonalen Statistikstelle;
+- g) kantonale Einwohnerdatenplattform.
 
-Landammann und Regierungsrat des Kantons St.Gallen
-erklären:8
-Das Gesetz über die Niederlassung der Schweizer ist am 5. April 1979
-rechtsgültig geworden, nachdem innert der Referendumsfrist vom 6. März
-1979 bis 4. April 1979 kein Begehren um Anordnung einer Volksabstimmung
-gestellt worden ist.9
-Es wird ab 1. Juli 1979 angewendet.
-St.Gallen, 10. April 1979
-Der Landammann:
-Willy Herrmann
-Im Namen des Regierungsrates,
-Der Staatsschreiber:
-Dr. Hans Stadler
+###### Art. 2 Einwohneramt
 
-1 Vom Grossen Rat erlassen am 21. Februar 1979; nach unbenützter
-Referendumsfrist rechtsgültig geworden am 5. April 1979; vom Bundesrat
-genehmigt am 2. August 1979; in Vollzug ab 1. Juli 1979.
-2 ABl 1978, 1397.
-3 Bundesverfassung der Schweizerischen Eidgenossenschaft vom29. Mai
-1874, SR 101.
-4 Art. 104 StP, sGS 962.1; Art. 17 VV zum StP, sGS 962.11.
-5 Das Strafverfahren richtet sich nach Art. 244 ff. StP, sGS 962.1.
-6 bGS 2, 381.
-7 nGS 16-52 (sGS 151.1).
-8 ABl 1979, 505.
-9 Referendumsvorlage siehe ABl 1979, 254.
+<sup>1</sup> Die politische Gemeinde führt das Einwohneramt.
+
+# (2.) II. Einwohnerregister
+
+## (2.1.) 1. Melde-, Auskunfts-, Hinterlegungs- und Mitwirkungspflichten
+
+###### Art. 3 Meldepflichten a) zuziehende Personen
+
+<sup>1</sup> Zuziehende Personen, die in der politischen Gemeinde Niederlassung oder Aufenthalt begründen, melden sich beim Einwohneramt an.
+
+<sup>2</sup> Sie geben auf Befragung die Daten bekannt, die nach der Bundesgesetzgebung über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister[^6] im Einwohnerregister zu erfassen oder vom Einwohneramt nach anderen gesetzlichen Bestimmungen zu erheben sind.
+
+###### Art. 4 b) Einwohnerinnen und Einwohner
+
+<sup>1</sup> Einwohnerinnen und Einwohner melden dem Einwohneramt, wenn sie:
+
+- a) innerhalb der politischen Gemeinde oder des Gebäudes umziehen;
+- b) ihre Niederlassung aufgeben und in eine andere politische Gemeinde oder ins Ausland wegziehen;
+- c) ihren Aufenthalt aufgeben.
+
+<sup>2</sup> Sie geben auf Befragung die Daten bekannt, die nach der Bundesgesetzgebung über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister[^7] im Einwohnerregister zu erfassen sind.
+
+###### Art. 5 c) Leiterinnen und Leiter von Kollektivhaushalten
+
+<sup>1</sup> Leiterinnen und Leiter von meldepflichtigen Kollektivhaushalten melden dem Bundesamt für Statistik jährlich bis spätestens 15. Januar die Bewohnerinnen und Bewohner, die sich am 31. Dezember des vorangegangenen Jahres seit wenigstens drei Monaten im Kollektivhaushalt aufhalten, ohne beim örtlichen Einwohneramt gemeldet zu sein. Die Meldung erfolgt elektronisch in dem vom Bundesamt festgelegten Format.
+
+<sup>2</sup> Die kantonale Statistikstelle führt eine Liste der meldepflichtigen Kollektivhaushalte.
+
+<sup>3</sup> Sie fordert die Leiterinnen und Leiter von meldepflichtigen Kollektivhaushalten spätestens Ende November zur Datenlieferung nach Abs. 1 dieser Bestimmung auf.
+
+###### Art. 6 Fristen
+
+<sup>1</sup> Wer meldepflichtig ist, erfüllt die Meldepflicht innert vierzehn Tagen.
+
+###### Art. 7 Erfüllung der Meldepflicht über Internet
+
+<sup>1</sup> Die Regierung legt befristet zur Durchführung von Pilotprojekten oder auf Dauer durch Verordnung fest, dass zu-, um- und wegziehende Personen ihre Meldepflichten über Internet erfüllen können, wenn die Einwohnerämter im Abrufverfahren auf die erforderlichen Daten der elektronisch geführten Zivilstandsregister zugreifen können.
+
+###### Art. 8 Auskunftspflichten a) meldepflichtige Personen
+
+<sup>1</sup> Die meldepflichtigen Personen geben dem Einwohneramt wahrheitsgetreu Auskunft über die im Einwohnerregister zu erfassenden Daten und dokumentieren ihre Angaben auf Verlangen.
+
+###### Art. 9 b) Vermieterinnen, Vermieter und Liegenschaftsverwaltungen
+
+<sup>1</sup> Vermieterinnen, Vermieter und Liegenschaftsverwaltungen erteilen dem Einwohneramt unentgeltlich Auskunft über einziehende, ausziehende sowie wohnhafte Mieterinnen und Mieter.
+
+###### Art. 10 c) industrielle Werke
+
+<sup>1</sup> Industrielle Werke erteilen dem Einwohneramt auf Verlangen unentgeltlich Auskunft über die Daten, die zur Bestimmung und Nachführung des Wohnungsidentifikators (EWID) einer Person erforderlich sind.
+
+###### Art. 11 Hinterlegungspflichten
+
+<sup>1</sup> Schweizerinnen und Schweizer hinterlegen in der Niederlassungsgemeinde den Heimatschein oder einen gleichbedeutenden Ausweis. Die politische Gemeinde bestätigt die Hinterlegung im Niederlassungsausweis.
+
+<sup>2</sup> Schweizerinnen und Schweizer mit Niederlassung in der Schweiz hinterlegen in der Aufenthaltsgemeinde den Heimatausweis. Die politische Gemeinde bestätigt die Hinterlegung im Aufenthaltsausweis.
+
+<sup>3</sup> Schweizerinnen und Schweizer geben bei Abmeldung den Niederlassungsausweis oder den Aufenthaltsausweis dem Einwohneramt zurück.
+
+<sup>4</sup> Das Einwohneramt bestellt bei Erreichen der Volljährigkeit bei Personen, die nicht in der Heimatgemeinde wohnen, den Heimatschein. Die Kosten trägt die betroffene Person.
+
+<sup>5</sup> Die Hinterlegungspflichten entfallen bei Erfüllung der Meldepflicht über Internet nach Art. 7 dieses Erlasses.
+
+###### Art. 12 Mitwirkungspflichten
+
+<sup>1</sup> Personen, die Wohnraum vermieten oder verwalten:
+
+- a) geben in Mietverträgen und Wohnbestätigungen den Gebäudeidentifikator (EGID) sowie den Wohnungsidentifikator (EWID) an, die ihnen vom Einwohneramt auf Verlangen bekannt gegeben werden;
+- b) geben dem Einwohneramt auf Verlangen die Wohnungs- sowie die Bewohnerinnen- und Bewohnerlisten unentgeltlich heraus, wenn die Listen für die Bestimmung oder Nachführung des Wohnungsidentifikators (EWID) notwendig sind;
+- c) gewähren dem Einwohneramt Zutritt zum Gebäude, wenn die Bestimmung oder Nachführung des Wohnungsidentifikators (EWID) auf andere Weise nicht erfolgen kann.
+
+## (2.2.) 2. Registerführung
+
+###### Art. 13 Zuständigkeit
+
+<sup>1</sup> Das Einwohneramt besorgt nach der Bundesgesetzgebung über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister[^8] die elektronische Führung des Einwohnerregisters.
+
+<sup>2</sup> Das Einwohneramt:
+
+- a) tauscht bei Weg- und Zuzug von Personen die Daten zwischen den Einwohnerregistern aus;
+- b) liefert dem Bundesamt für Statistik und der kantonalen Statistikstelle die nach der Bundesgesetzgebung über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister[^9] im Einwohnerregister erfassten Daten.
+
+<sup>3</sup> Die kantonale Statistikstelle ist zuständig für die Koordination und Qualitätssicherung der Datenlieferung an das Bundesamt für Statistik.
+
+<sup>4</sup> Datenaustausch und Datenlieferung erfolgen über die zentrale Informatik- und Kommunikationsplattform des Bundes.
+
+###### Art. 14 Bereinigung des Einwohnerregisters
+
+<sup>1</sup> Das Einwohneramt deaktiviert im Einwohnerregister die Angaben über eine Person:
+
+- a) die sich abgemeldet hat oder verstorben ist;
+- b) deren Heimatausweis ungültig geworden und innert einer Frist von zwei Monaten nicht erneuert worden ist;
+- c) die sich seit wenigstens drei Monaten nicht mehr in der politischen Gemeinde aufgehalten hat, wenn anzunehmen ist, dass der Wegzug endgültig ist;
+- d) wenn sie sich nicht abgemeldet hat und eine neue Niederlassungs- oder Aufenthaltsgemeinde ihren Zuzug meldet.
+
+## (2.3.) 3. Kantonale Einwohnerdatenplattform
+
+###### Art. 15 Betrieb
+
+<sup>1</sup> Der Kanton betreibt für die Abfrage von Einwohnerdaten eine Datenplattform.
+
+<sup>2</sup> Die politische Gemeinde stellt dem Kanton unentgeltlich die nach der Bundesgesetzgebung über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister[^10] im Einwohnerregister erfassten Daten zur Verfügung.
+
+###### Art. 16 Abrufverfahren
+
+<sup>1</sup> Öffentliche Organe können die Daten abrufen[^11], wenn sie:
+
+- a) diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen und
+- b) durch Verordnung der Regierung dazu ermächtigt sind.
+
+<sup>2</sup> Die zuständige kantonale Dienststelle führt eine Liste, aus der ersichtlich ist, auf welche Daten die einzelnen öffentlichen Organe Zugriff haben.
+
+# (3.) III. Schriften
+
+###### Art. 17 Heimatschein a) Inhalt
+
+<sup>1</sup> Wer sich ausserhalb seiner Heimatgemeinde niederlassen will, hat Anspruch auf einen Heimatschein.
+
+<sup>2</sup> Mit dem Heimatschein erklärt die Heimatgemeinde, dass die Inhaberin oder der Inhaber ihre Bürgerin oder ihr Bürger ist.
+
+###### Art. 18 b) Änderung im Personenstand
+
+<sup>1</sup> Das Einwohneramt sorgt bei Änderung im Personenstand für die Ausstellung eines neuen Heimatscheins oder eines gleichbedeutenden Ausweises. Die Kosten der Neuausstellung trägt die betroffene Person.
+
+<sup>2</sup> Es vernichtet den ungültig gewordenen Heimatschein oder gleichbedeutenden Ausweis.
+
+###### Art. 19 Heimatausweis a) Inhalt
+
+<sup>1</sup> Wer sich ausserhalb der politischen Gemeinde, in der er niedergelassen ist, aufhalten will, hat Anspruch auf einen Heimatausweis.
+
+<sup>2</sup> Mit dem Heimatausweis erklärt die Niederlassungsgemeinde, dass der Heimatschein oder ein gleichbedeutender Ausweis bei ihr hinterlegt ist.
+
+###### Art. 20 b) Befristung
+
+<sup>1</sup> Der Heimatausweis wird auf zwei Jahre befristet.
+
+<sup>2</sup> Bei Personen, die sich in einem Heim aufhalten, kann der Heimatausweis bis auf fünf Jahre befristet werden.
+
+<sup>3</sup> Der für eine Person in Ausbildung ausgestellte Heimatausweis wird bis zum Ablauf der Ausbildung befristet.
+
+###### Art. 21 Gebührenfreiheit
+
+<sup>1</sup> Niederlassungsausweis und Aufenthaltsausweis sind gebührenfrei.
+
+###### Art. 22 Wegfall des Anspruchs auf Heimatschein und Heimatausweis
+
+<sup>1</sup> Der Anspruch auf Ausstellung eines Heimatscheins oder eines Heimatausweises entfällt, wenn die Meldepflichten nach Art. 7 dieses Erlasses auf Dauer über Internet erfüllt werden können.
+
+###### Art. 23 Rückgabe
+
+<sup>1</sup> Wer aus der politischen Gemeinde wegzieht, hat Anspruch auf Rückgabe der hinterlegten Schriften.
+
+<sup>2</sup> Die Schriftensperre im Strafverfahren bleibt vorbehalten.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 24 Strafbestimmung
+
+<sup>1</sup> Wer die Meldepflicht oder trotz Aufforderung die Auskunfts-, Hinterlegungs- oder Mitwirkungspflicht versäumt oder unwahre Angaben macht, wird mit Busse bis Fr. 200.– bestraft.
+
+<sup>2</sup> Anstelle der Busse kann eine Verwarnung ausgesprochen werden.
+
+###### Art. 25 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz über die Niederlassung der Schweizer vom 5. April 1979[^12] wird aufgehoben.
+
+###### Art. 26 Übergangsbestimmung
+
+<sup>1</sup> In Mietverträgen über Wohnraum, die vor dem 1. Januar 2009 abgeschlossen wurden, werden weder Gebäudeidentifikator (EGID) noch Wohnungsidentifikator (EWID) angegeben.
+
+<sup>2</sup> In Mietverträgen über Wohnraum, die zwischen dem 1. Januar 2009 und dem 31. Dezember 2010 abgeschlossen wurden, wird der Wohnungsidentifikator (EWID) angegeben.
+
+###### Art. 27 Vollzugsbeginn
+
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
+
+nGS 48–63
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 48–63 | 29.01.2013 | 01.01.2013 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 29.01.2013 | 01.01.2013 | Erlass | Grunderlass | 48–63 |
+
+[^1]: ABl 2012, 1355 ff.
+[^2]: sGS 111.1.
+[^3]: SR 101.
+[^4]: SR 431.02.
+[^5]: Abgekürzt NAG. Vom Kantonsrat erlassen am 28. November 2012; nach unbenützter Referendumsfrist rechtsgültig geworden am 29. Januar 2012; in Vollzug ab 1. Januar 2013.
+[^6]: Art. 6 des BG über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006, SR 431.02.
+[^7]: Art. 6 des BG über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006, SR 431.02.
+[^8]: Art. 6 des BG über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006, SR 431.02.
+[^9]: Art. 6 des BG über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006, SR 431.02.
+[^10]: Art. 6 des BG über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister vom 23. Juni 2006, SR 431.02.
+[^11]: Art. 15 des Datenschutzgesetzes vom 20. Januar 2009, sGS 142.1.
+[^12]: nGS 14–84 (sGS 453.1).
