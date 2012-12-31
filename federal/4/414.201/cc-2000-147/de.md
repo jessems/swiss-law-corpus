@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/147"
 title: "Verordnung vom 13. März 2000 zum Universitätsförderungsgesetz (UFV)"
 short: "UFV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/147/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-147-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Universitätsförderungsgesetz
 414.201
 
 (UFV)
-vom 13. März 2000 (Stand am 1. Januar 2010)
+vom 13. März 2000 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16 Absatz 1, 19 Absätze 1 und 2, 21 Absatz 3 und 23 des
@@ -47,8 +47,7 @@ wenn sie:
 
 a.
 
-das schweizerische Universitätswesen sinnvoll ergänzt und unter dem
-Gesichtspunkt der Zusammenarbeit aller Hochschulen einem Bedürfnis entspricht;
+das schweizerische Universitätswesen sinnvoll ergänzt und unter dem Gesichtspunkt der Zusammenarbeit aller Hochschulen einem Bedürfnis entspricht;
 
 b.
 
@@ -66,7 +65,8 @@ AS 2000 958
 1
 SR 414.20
 2
-Fassung gemäss Ziff. I der V vom 22. Juni 2005 (AS 2005 2599).
+Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Juli 2005
+(AS 2005 2599).
 
 1
 
@@ -80,7 +80,7 @@ Beitragsrechtliche Anerkennungsverfahren
 
 1 Die Träger von Universitäten oder Institutionen reichen Gesuche um Anerkennung
 
-der Beitragsberechtigung beim Eidgenössischen Departement des Innern (Departement) ein.
+der Beitragsberechtigung beim Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF)3 ein.
 2 Das Gesuch muss Angaben enthalten über:
 
 a.
@@ -100,9 +100,9 @@ Organisation und Finanzierung.
 
 den Sitzkanton, wenn der Gesuchsteller kein Kanton ist. Bei Bedarf kann er eine
 zweite Anhörung anordnen.
-4 Das Departement veranlasst, in Absprache mit der SUK, dass die Erfüllung der in
+4 Das WBF veranlasst, in Absprache mit der SUK, dass die Erfüllung der in Arti-
 
-Artikel 11 UFG und Artikel 2 dieser Verordnung genannten Anerkennungsvoraussetzungen vom Organ für Akkreditierung und Qualitätssicherung überprüft werden.
+kel 11 UFG und Artikel 2 dieser Verordnung genannten Anerkennungsvoraussetzungen vom Organ für Akkreditierung und Qualitätssicherung überprüft werden.
 5 Institutionen können ausnahmsweise und für eine begrenzte Dauer auch vor einer
 
 ersten Überprüfung nach Artikel 11 UFG unterstützt werden, sofern die SUK den
@@ -112,9 +112,9 @@ Art. 4
 Periodische Überprüfung
 (Art. 11 UFG)
 
-1 Das Departement überprüft alle vier Jahre, ob die Beitragsempfänger die Voraus-
+1 Das WBF überprüft alle vier Jahre, ob die Beitragsempfänger die Voraussetzungen
 
-setzungen nach Artikel 11 Absatz 3 UFG erfüllen.
+nach Artikel 11 Absatz 3 UFG erfüllen.
 2 Die beitragsberechtigten Universitäten und Institutionen sind verpflichtet, bei der
 
 Überprüfung mitzuwirken.
@@ -123,26 +123,30 @@ Art. 5
 Massnahmen bei Nichterfüllung
 (Art. 11 Abs. 3 UFG)
 
-1 Werden
+1 Werden die Beitragsvoraussetzungen nicht erfüllt, mahnt das WBF die Betroffenen
 
-die Beitragsvoraussetzungen nicht erfüllt, mahnt das Departement die
-Betroffenen und ordnet eine erneute Überprüfung innerhalb von 12 Monaten an.
-
+und ordnet eine erneute Überprüfung innerhalb von 12 Monaten an.
 2 Wird anlässlich der zweiten Überprüfung festgestellt, dass die Voraussetzungen
 
-nach Artikel 11 UFG immer noch nicht erfüllt werden, so kann das Departement
-nach Anhörung der SUK dem Bundesrat beantragen, die Finanzhilfen (Grundbeiträge) nach Massgabe der betroffenen Studiengänge und der Anzahl Studierenden zu
+nach Artikel 11 UFG immer noch nicht erfüllt werden, so kann das WBF nach
+Anhörung der SUK dem Bundesrat beantragen, die Finanzhilfen (Grundbeiträge)
+nach Massgabe der betroffenen Studiengänge und der Anzahl Studierenden zu
 kürzen.
-3 Werden die Subventionsvoraussetzungen für mehr als die Hälfte aller Studien-
 
-gänge nicht erfüllt, beantragt das Departement dem Bundesrat, die beitragsrechtliche
-Anerkennung der Universität oder Institution aufzuheben.
+3
 
 2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Universitätsförderungsgesetz. V
 
 414.201
+
+3 Werden die Subventionsvoraussetzungen für mehr als die Hälfte aller Studien-
+
+gänge nicht erfüllt, beantragt das WBF dem Bundesrat, die beitragsrechtliche Anerkennung der Universität oder Institution aufzuheben.
 
 2. Titel: Grundbeiträge
 1. Kapitel: Bemessung
@@ -187,11 +191,21 @@ ausländischen Studierenden zugeteilt.
 mischen Disziplinen 12 Semester. Für Zweitstudien nach Erlangung eines universitären Diploms oder Lizentiats beginnt die Semesterzählung wieder bei Null.
 5 Die Gewichtung der einzelnen Disziplinen entspricht derjenigen der Interkanto-
 
-nalen Universitätsvereinbarung vom 20. Februar 19973. Liegen Daten zur Kostenrechnung vor, kann der Bundesrat nach Anhörung der SUK die Gewichtung entsprechend anpassen.
+nalen Universitätsvereinbarung vom 20. Februar 19974. Liegen Daten zur Kostenrechnung vor, kann der Bundesrat nach Anhörung der SUK die Gewichtung entsprechend anpassen.
 6 Als ausländische Studierende gelten diejenigen Studierenden, die zum Zeitpunkt
 
 der Erlangung des Universitätszulassungsausweises gesetzlichen Wohnsitz im Ausland hatten.
+
+4
+
+[AS 1999 1503]
+
+3
+
+414.201
 Art. 8
+
+Hochschule
 
 Aufteilung des Anteils Forschung
 (Art. 15 Abs. 3 UFG)
@@ -201,17 +215,6 @@ Aufteilung des Anteils Forschung
 Subventionsempfänger vom Schweizerischen Nationalfonds, von der Kommission
 für Technologie und Innovation, aus EU-Projekten oder aus weiteren öffentlichen
 oder privaten Drittmitteln erhalten.
-
-3
-
-[AS 1999 1503]
-
-3
-
-414.201
-
-Hochschule
-
 2 Die Mittel werden wie folgt berücksichtigt:
 
 a.
@@ -243,23 +246,30 @@ Institutionen verteilt.
 
 b.
 
-zu 50 Prozent nach der Aktivität: Alle Projekte einer Universität oder Institution werden auf Projektmonate pro Professor/in (Vollzeitäquivalente,
-Kategorie I-II nach SHIS) umgerechnet und der zu verteilende Betrag basierend auf den errechneten Werten auf die Universitäten und Institutionen verteilt. Massgebend ist die vertraglich vereinbarte Laufzeit von Projekten.
+zu 50 Prozent nach der Aktivität: Alle Projekte einer Universität oder Institution werden auf Projektmonate pro Professor/in (Vollzeitäquivalente, Kategorie I-II nach SHIS) umgerechnet und der zu verteilende Betrag basierend
+auf den errechneten Werten auf die Universitäten und Institutionen verteilt.
+Massgebend ist die vertraglich vereinbarte Laufzeit von Projekten.
 
 4 Der Anteil, welcher den Universitäten auf Grund der Akquisition von privaten oder
 
 weiteren öffentlichen Drittmitteln gewährt wird, berechnet sich wie folgt:
+
+4
+
 a.
 
-Die Summe der privaten und weiteren öffentlichen Drittmittel einer Universität oder Institution wird durch die Summe der privaten und weiteren
-öffentlichen Drittmittel aller Universitäten und Institutionen dividiert. Der zu
+Die Summe der privaten und weiteren öffentlichen Drittmittel einer Universität oder Institution wird durch die Summe der privaten und weiteren öffentlichen Drittmittel aller Universitäten und Institutionen dividiert. Der zu
 verteilende Betrag wird, basierend auf den errechneten Werten, auf die Universitäten und Institutionen verteilt.
 
 b.
 
 Die Drittmittel werden, basierend auf der Kostenrechnung, nach der universitären Hochschulfinanzstatistik erfasst.
 
+Universitätsförderungsgesetz. V
+
 Art. 9
+
+414.201
 
 Bemessung der festen Beiträge an kleine und mittlere Universitäten
 (Kohäsionsbeiträge)
@@ -271,19 +281,14 @@ sen hinnehmen müssen, können Kohäsionsbeiträge gewährt werden. Als Referenz
 2 Die Kohäsionsbeiträge werden proportional zu den erlittenen Einbussen an die
 
 kleinen und mittleren Universitäten verteilt.
-3 Das Departement bestimmt den jährlichen Prozentsatz gemäss Artikel 15 Absatz 5
+3 Das WBF bestimmt den jährlichen Prozentsatz gemäss Artikel 15 Absatz 5 UFG.
 
-UFG. Er wird auf Grund des Finanzplans und der errechneten Einbussen der einzelnen Universitäten festgesetzt. Die SUK wird vorgängig konsultiert.
+Er wird auf Grund des Finanzplans und der errechneten Einbussen der einzelnen
+Universitäten festgesetzt. Die SUK wird vorgängig konsultiert.
 4 Der Kohäsionsbeitrag, welcher einer Universität gewährt wird, darf nicht höher
 
 sein als ihre erlittene Einbusse.
-4
-
-Universitätsförderungsgesetz. V
-
 Art. 10
-
-414.201
 
 Beiträge an Institutionen
 (Art. 15 und 17 UFG)
@@ -307,17 +312,32 @@ Art. 11
 Feste Beiträge
 (Art. 17 UFG)
 
-1 Das Departement kann im Voraus bestimmte jährliche Höchstbeträge auf Grund
-
-des Mehrjahresplans der betroffenen Institution jeweils für die Dauer einer Beitragsperiode festlegen.
+1 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI)5 kann im
+Voraus bestimmte jährliche Höchstbeträge auf Grund des Mehrjahresplans der
+betroffenen Institution jeweils für die Dauer einer Beitragsperiode festlegen.6
 2 Der Bundesbeitrag darf 45 Prozent der tatsächlichen Betriebsaufwendungen nicht
 
 übersteigen. Massgebend für die tatsächlichen Betriebsaufwendungen sind diejenigen Aufgaben, für die der Bundesrat die Institution anerkannt hat.
-3 Das
+3 Das SBFI kann mit den Beitragsberechtigten Leistungsvereinbarungen abschlies-
 
-Departement kann mit den Beitragsberechtigten Leistungsvereinbarungen
-abschliessen, in welchen die zu erbringenden Leistungen festgelegt werden und insbesondere die Rechenschaftslegung über die Verwendung der Bundesmittel geregelt
-wird.
+sen, in welchen die zu erbringenden Leistungen festgelegt werden und insbesondere
+die Rechenschaftslegung über die Verwendung der Bundesmittel geregelt wird.7
+
+5
+
+6
+7
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+AS 2012 3407
+AS 2012 3407
+
+5
+
+414.201
+
+Hochschule
 
 2. Kapitel: Berechnung und Auszahlung
 Art. 12
@@ -330,33 +350,21 @@ Daten für die Berechnung
 schung basiert auf einem Durchschnitt der letzten zwei Jahre.
 2 Der Schweizerische Nationalfonds sowie die Kommission für Technologie und
 
-Innovation reichen dem Staatssekretariat für Bildung und Forschung (Staatssekretariat)4 bis spätestens zum 30. Juni jeden Jahres die erforderlichen Daten für die
-Berechnung der Grundbeiträge ein.
+Innovation reichen dem SBFI bis spätestens zum 30. Juni jeden Jahres die erforderlichen Daten für die Berechnung der Grundbeiträge ein.
 3 Die Universitätskantone und diejenigen Universitätsinstitutionen, die nach Arti-
 
-kel 15 UFG abrechnen, reichen dem Staatssekretariat bis spätestens zum 30. Juni
-jeden Jahres Angaben zu denjenigen Mitteln ein, die sie aus EU-Projekten erhalten,
-sowie die Anzahl der damit finanzierten Projektmonate auf der Basis von Vollzeitäquivalenten.
-
-4
-
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Text vorgenommen.
-
-5
-
-414.201
+kel 15 UFG abrechnen, reichen dem SBFI bis spätestens zum 30. Juni jeden Jahres
+Angaben zu denjenigen Mitteln ein, die sie aus EU-Projekten erhalten, sowie die
+Anzahl der damit finanzierten Projektmonate auf der Basis von Vollzeitäquivalenten.
 Art. 13
-
-Hochschule
 
 Verteilungsrechnung und Auszahlung
 (Art. 14 und 15 UFG)
 
-1 Das Staatssekretariat ermittelt auf Grund der Meldungen sowie der statistischen
+1 Das SBFI ermittelt auf Grund der Meldungen sowie der statistischen Daten der
 
-Daten der letzten zwei Jahre die Grundbeiträge für die einzelnen Beitragsberechtigten.
-2 Das Departement erlässt die Verfügung über die Verteilung der Grundbeiträge.
+letzten zwei Jahre die Grundbeiträge für die einzelnen Beitragsberechtigten.
+2 Das WBF erlässt die Verfügung über die Verteilung der Grundbeiträge.
 3 80 Prozent des Jahresanteils werden zu Beginn des Jahres auf Grund des errech-
 
 neten Verteilschlüssels vom Vorjahr als Teilzahlung ausgerichtet.
@@ -372,13 +380,11 @@ Grundsatz
 
 a.
 
-den Erwerb, die Erstellung und den Umbau von Bauten unter Einschluss
-ihrer Ersteinrichtung oder Neuausstattung;
+den Erwerb, die Erstellung und den Umbau von Bauten unter Einschluss ihrer Ersteinrichtung oder Neuausstattung;
 
 b.
 
-den Erwerb von Apparaten, Maschinen und Geräten einschliesslich ihrer
-Installation sowie von Mobiliarbeständen;
+den Erwerb von Apparaten, Maschinen und Geräten einschliesslich ihrer Installation sowie von Mobiliarbeständen;
 
 c.
 
@@ -391,7 +397,14 @@ die Neueinrichtung oder ausserordentliche Erweiterung von Universitätsbibliothe
 2 Diese Aufwendungen müssen entweder der Lehre und Forschung dienen, univer-
 
 sitären Einrichtungen oder der Universitätsverwaltung zugute kommen.
+
+6
+
+Universitätsförderungsgesetz. V
+
 Art. 15
+
+414.201
 
 Universitäre Einrichtungen und Universitätsverwaltung
 (Art. 18 Abs. 1 UFG)
@@ -415,16 +428,9 @@ Einzelfall
 1 Anspruch auf Investitionsbeiträge hat bei Bauten ein einheitliches, zeitlich und
 
 räumlich klar abgrenzbares Bauvorhaben.
-6
-
-Universitätsförderungsgesetz. V
-
-414.201
-
 2 Bei nichtbaulichen Investitionen gilt der Anspruch auf Investitionsbeiträge für den
 
-zu erwerbenden Einzelgegenstand. Werden mehrere Gegenstände gleichzeitig
-erworben, besteht eine Beitragsberechtigung nur bei:
+zu erwerbenden Einzelgegenstand. Werden mehrere Gegenstände gleichzeitig erworben, besteht eine Beitragsberechtigung nur bei:
 a.
 
 einer Sacheinheit, die entweder in einem Hauptgegenstand mit Bestandteilen
@@ -449,8 +455,7 @@ unterstützen.
 
 a.
 
-anderweitig vom Bund oder durch eine von ihm finanzierte Institution
-gewährte Unterstützung;
+anderweitig vom Bund oder durch eine von ihm finanzierte Institution gewährte Unterstützung;
 
 b.
 
@@ -464,9 +469,15 @@ Buchstabe b entspricht dem jeweiligen Zinssatz der Kantonalbank des Universität
 5 Bei baulichen Investitionen gilt der im Zeitpunkt der Beitragszusicherung veröf-
 
 fentlichte Stand des Zürcher Indexes für Wohnbaukosten oder der Stand eines vom
+7
+
+414.201
+
+Hochschule
+
 zuständigen Baufachorgan des Bundes anerkannten gesamtschweizerischen Indexes.
-Das Departement entscheidet über die Anwendung des Indexes; sie erfolgt einheitlich.
-Art. 185
+Das WBF entscheidet über die Anwendung des Indexes; sie erfolgt einheitlich.
+Art. 188
 
 Beitragssätze
 (Art. 18 Abs. 4 UFG)
@@ -479,17 +490,6 @@ Artikel 10 Absatz 1 Buchstabe a erhalten, beträgt der Beitragssatz 30 Prozent.
 den übrigen anerkannten Institutionen wird der Beitragssatz aufgrund der
 finanziellen Verhältnisse festgelegt. Er darf 45 Prozent der beitragsberechtigten
 Aufwendungen nicht übersteigen.
-
-5
-
-Fassung gemäss Ziff. I 2 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
-1. Jan. 2008 (AS 2007 5823).
-
-7
-
-414.201
-
-Hochschule
 
 2. Kapitel: Beiträge an Bauten
 1. Abschnitt: Beitragsberechtigung
@@ -514,7 +514,7 @@ Beitragsberechtigte Aufwendungen
 
 tragsberechtigt. Zusatzleistungen für die Planung und Projektierung von Varianten
 sowie für Architekturwettbewerbe, soweit sie angemessen sind, können zusammen
-mit dem Bauvorhaben unterstützt werden, wenn sie vorgängig mit dem Staatssekretariat vereinbart oder auf dessen Veranlassung erbracht worden sind.
+mit dem Bauvorhaben unterstützt werden, wenn sie vorgängig mit dem SBFI vereinbart oder auf dessen Veranlassung erbracht worden sind.
 2 Nur diejenigen Teile von Mehrzweckanlagen sind beitragsberechtigt, die Univer-
 
 sitätsbedürfnissen dienen.
@@ -530,11 +530,18 @@ Nicht beitragsberechtigt sind:
 
 8
 
+8
+
+Fassung gemäss Ziff. I 2 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit
+1. Jan. 2008 (AS 2007 5823).
+
+Universitätsförderungsgesetz. V
+
+414.201
+
 a.
 
-Massnahmen zur Erschliessung eines Gebäudes durch Verkehrsanlagen
-sowie Versorgungs- und Entsorgungsleitungen ausserhalb des Bauareals
-(Landerschliessung);
+Massnahmen zur Erschliessung eines Gebäudes durch Verkehrsanlagen sowie Versorgungs- und Entsorgungsleitungen ausserhalb des Bauareals (Landerschliessung);
 
 b.
 
@@ -542,17 +549,13 @@ Unterhaltsarbeiten; diese schliessen Massnahmen für Restaurierung, Instandhaltu
 
 c.
 
-energetische und umweltschonende Massnahmen, die nicht in direktem
-Zusammenhang mit der Erstellung oder dem Umbau von Gebäuden ausgeführt werden;
+energetische und umweltschonende Massnahmen, die nicht in direktem Zusammenhang mit der Erstellung oder dem Umbau von Gebäuden ausgeführt
+werden;
 
 d.
 
 Baunebenkosten; dazu gehören namentlich Bewilligungen und Gebühren,
 Versicherungsprämien, Zinsen für die Finanzierung ab Baubeginn, Bauherrenleistungen sowie Rückstellungen und die ein unerlässliches Mindestmass übersteigenden Reserven.
-
-Universitätsförderungsgesetz. V
-
-414.201
 
 2. Abschnitt: Berechnung
 Art. 22
@@ -585,7 +588,7 @@ Art. 24
 
 Bestimmung der Pauschalen
 
-1 Das Departement bestimmt abschliessend die:
+1 Das WBF bestimmt abschliessend die:
 
 a.
 
@@ -595,7 +598,12 @@ b.
 
 Bestimmung der beitragsberechtigten Flächen;
 
+9
+
+414.201
 c.
+
+Hochschule
 
 Frankenbeiträge pro Flächeneinheit.
 
@@ -615,12 +623,7 @@ a.
 auf Grund des bereinigten Kostenvoranschlags unter Berücksichtigung von
 Kostenlimiten; diese sollen der Art des Bauvorhabens sowie der Wirtschaftlichkeit angemessen Rechnung tragen; oder
 
-9
-
-414.201
 b.
-
-Hochschule
 
 unter dem Vorbehalt der endgültigen Bemessung gestützt auf eine vereinfachte Prüfung der Schlussabrechnung.
 
@@ -641,8 +644,7 @@ gebracht;
 
 b.
 
-dieser Indexstand wird um zwei Drittel des arithmetischen Mittels aller
-Indexdifferenzen zwischen Baubeginn und Bauabschluss verändert;
+dieser Indexstand wird um zwei Drittel des arithmetischen Mittels aller Indexdifferenzen zwischen Baubeginn und Bauabschluss verändert;
 
 c.
 
@@ -656,6 +658,12 @@ rechtigte Teuerung mit der Prüfung der Schlussabrechnung genehmigt.
 
 Bauten mit Beitragszusicherung unter Vorbehalt werden unvorhersehbare
 Mehrkosten, die nicht auf die Teuerung zurückzuführen sind, nur unter den Bedingungen von Artikel 36 Absatz 3 unterstützt.
+
+10
+
+Universitätsförderungsgesetz. V
+
+414.201
 
 3. Kapitel: Beiträge an nichtbauliche Investitionen
 (Art. 18 Abs. 2 Bst. b UFG)
@@ -679,12 +687,6 @@ Aufwandanteil beitragsberechtigt.
 
 andere Form der Beschaffung, berechnet sich der Beitrag nach dem günstigsten
 Kaufpreis im Zeitpunkt der Installation.
-
-10
-
-Universitätsförderungsgesetz. V
-
-414.201
 
 2. Abschnitt: Informatikmittel
 Art. 28
@@ -720,6 +722,13 @@ nicht als Investitionen.
 
 andere Form der Beschaffung, berechnet sich der Beitrag nach dem günstigsten
 Kaufpreis im Zeitpunkt der Installation.
+
+11
+
+414.201
+
+Hochschule
+
 4 Bei
 
 Informatik-Mehrzweckanlagen ist allein der universitätsbedingte Aufwandanteil beitragsberechtigt. Kommerzielle, universitätsfremde Nutzungen werden nicht
@@ -749,12 +758,6 @@ e.
 
 die Informatik-Ausbildung von Benützerinnen und Benützern.
 
-11
-
-414.201
-
-Hochschule
-
 3. Abschnitt:
 Universitätsbibliotheken und andere Sammlungen
 von Informationsträgern
@@ -782,7 +785,11 @@ Gesuchseinreichung
 
 1 Die Träger der Universitäten oder der beitragsrechtlich anerkannten Universitäts-
 
-institutionen reichen das Gesuch beim Staatssekretariat ein. Es erteilt Auskunft über:
+institutionen reichen das Gesuch beim SBFI ein. Es erteilt Auskunft über:
+12
+
+Universitätsförderungsgesetz. V
+
 a.
 
 Zweck und Charakteristiken des Investitionsvorhabens;
@@ -803,24 +810,18 @@ e.
 
 den vorgesehenen Aufwand und die Finanzierung.
 
+414.201
+
 2 Beträgt
 
-der voraussichtliche Gesamtaufwand einer Bauinvestition 10 Millionen Franken oder mehr, unterbreitet der Gesuchsteller dem Staatssekretariat ein
-Vorprojekt zur Vorprüfung.
+der voraussichtliche Gesamtaufwand einer Bauinvestition 10 Millionen Franken oder mehr, unterbreitet der Gesuchsteller dem SBFI ein Vorprojekt zur
+Vorprüfung.
 
 3 Sobald der Gesuchsteller über ein Bauprojekt verfügt, das durch einen politischen
 
 Entscheidungsträger mindestens provisorisch verabschiedet ist, reicht er dieses beim
-Staatssekretariat ein. Er rechnet den Gesamtaufwand auf den neuesten Kostenstand
-auf.
-
-12
-
-Universitätsförderungsgesetz. V
-
+SBFI ein. Er rechnet den Gesamtaufwand auf den neuesten Kostenstand auf.
 Art. 33
-
-414.201
 
 Beitragszusicherungen
 (Art. 19 Abs. 3 UFG)
@@ -828,11 +829,9 @@ Beitragszusicherungen
 1 Die Beitragszusicherung wird jeweils nach dem definitiven Ausführungsbeschluss
 
 des Beitragsberechtigten, jedoch in der Regel vor dem Baubeginn oder vor der Tätigung der Investition erlassen.
-2 Das Staatssekretariat kann die Bewilligung zum Baubeginn oder zu einer Anschaf-
+2 Das SBFI kann die Bewilligung zum Baubeginn oder zu einer Anschaffung vor
 
-fung vor Erlass der Beitragszusicherung erteilen, wenn es für den Gesuchsteller mit
-schwerwiegenden Nachteilen verbunden wäre, das Ergebnis der Prüfung der
-Gesuchsunterlagen abzuwarten. Die Bewilligung gibt keinen Anspruch auf Beiträge.
+Erlass der Beitragszusicherung erteilen, wenn es für den Gesuchsteller mit schwerwiegenden Nachteilen verbunden wäre, das Ergebnis der Prüfung der Gesuchsunterlagen abzuwarten. Die Bewilligung gibt keinen Anspruch auf Beiträge.
 3 Beginnt der Gesuchsteller mit dem Bau oder tätigt er Anschaffungen, ohne dass
 
 dafür eine Beitragszusicherung oder eine Bewilligung vorliegt, werden ihm keine
@@ -844,8 +843,8 @@ Zuständigkeiten für Beitragszusicherungen
 
 1 Über die Zusicherung von Beiträgen von 5 Millionen Franken und mehr entschei-
 
-det das Departement.
-2 Über die Zusicherung aller übrigen Beiträge entscheidet das Staatssekretariat.
+det das WBF.
+2 Über die Zusicherung aller übrigen Beiträge entscheidet das SBFI.
 
 Art. 35
 
@@ -862,13 +861,18 @@ b.
 
 alle Projekte, bei denen sich Koordinationsprobleme auf einer gesamtschweizerischen oder regionalen Ebene ergeben können.
 
+13
+
+414.201
 Art. 36
+
+Hochschule
 
 Genehmigung von Projektänderungen
 
 1 Wesentliche Projektänderungen oder solche, die zu beitragsrelevanten Mehrkosten
 
-führen, sind durch das Staatssekretariat vor der Ausführung genehmigen zu lassen.
+führen, sind durch das SBFI vor der Ausführung genehmigen zu lassen.
 2 Wesentlich ist jede Projektänderung, wenn:
 
 a.
@@ -885,19 +889,14 @@ wird.
 
 werden, wenn sich dadurch der beitragsrelevante Aufwand um mindestens 5 Prozent
 erhöht.
-
-13
-
-414.201
 Art. 37
-
-Hochschule
 
 Besondere Informationspflichten bei Bauten
 (Art. 19 Abs. 1 UFG)
 
 In einem Auszahlungsverfahren nach Artikel 42 übergibt der Beitragsberechtigte
-dem Staatssekretariat im Hinblick auf die periodische Neuberechnung der Pauschalen, die Ermittlung von Höchstansätzen und die Führung der Subventionsstatistik:
+dem SBFI im Hinblick auf die periodische Neuberechnung der Pauschalen, die
+Ermittlung von Höchstansätzen und die Führung der Subventionsstatistik:
 a.
 
 mit dem Schlusszahlungsbegehren eine Aufstellung der voraussichtlichen
@@ -924,8 +923,7 @@ das Investitionsvorhaben;
 
 b.
 
-die Summe der beitragsberechtigten Aufwendungen unter Angabe der
-Berechnungsmethode und der konkreten Berechnung;
+die Summe der beitragsberechtigten Aufwendungen unter Angabe der Berechnungsmethode und der konkreten Berechnung;
 
 c.
 
@@ -943,8 +941,14 @@ die für die Auszahlung des Beitrags geltenden Voraussetzungen.
 
 a.
 
+14
+
 den Zeitpunkt, in dem der Beitrag zur Auszahlung fällig wird, sofern nicht
 die allgemeine Regel von Artikel 43 gilt;
+
+Universitätsförderungsgesetz. V
+
+414.201
 
 b.
 
@@ -958,12 +962,6 @@ allfällige Bedingungen und Auflagen (Vorbehalte).
 4 Beteiligen sich mehrere Beitragsberechtigte an einer bestimmten Investition, kann
 
 die Beitragszusicherung anstelle eines einzigen Beitrags nach Massgabe der Finanzierungsanteile Teilbeträge an die Berechtigten zusprechen.
-
-14
-
-Universitätsförderungsgesetz. V
-
-414.201
 
 2. Abschnitt: Auszahlungen
 Art. 39
@@ -982,10 +980,9 @@ Art. 40
 Teilzahlungen
 (Art. 19 Abs. 2 UFG)
 
-1 Bei Bauarbeiten, die über ein Jahr dauern, leistet das Staatssekretariat auf Gesuch
+1 Bei Bauarbeiten, die über ein Jahr dauern, leistet das SBFI auf Gesuch und im
 
-und im Rahmen des verfügbaren Zahlungskredits Teilzahlungen nach Massgabe des
-Baufortschrittes, bis höchstens 80 Prozent des zugesicherten Beitrages.
+Rahmen des verfügbaren Zahlungskredits Teilzahlungen nach Massgabe des Baufortschrittes, bis höchstens 80 Prozent des zugesicherten Beitrages.
 2 Betrifft die Beitragszusicherung ein Bauvorhaben, das in Etappen ausgeführt wird
 
 oder aus mehreren abgrenzbaren Bauobjekten besteht, so kann der Teilbeitrag für
@@ -999,13 +996,20 @@ ohne Vorbehalt
 1 Der Beitragsberechtigte leitet das Auszahlungsverfahren (Schlusszahlungsbegeh-
 
 ren) durch Meldung der Inbetriebnahme des neuen, umgebauten oder erneuerten
-Gebäudes beim Staatssekretariat ein; mit der Meldung sind die zur Kontrolle benötigten Unterlagen einzureichen. Als Inbetriebnahme gilt der Zeitpunkt, ab dem das
-Gebäude vollständig für die im Beitragsgesuch genannten Zwecke genutzt wird.
-2 Das Staatssekretariat prüft, ob das ausgeführte Gebäude dem Projekt und allfälli-
+Gebäudes beim SBFI ein; mit der Meldung sind die zur Kontrolle benötigten Unterlagen einzureichen. Als Inbetriebnahme gilt der Zeitpunkt, ab dem das Gebäude
+vollständig für die im Beitragsgesuch genannten Zwecke genutzt wird.
+2 Das SBFI prüft, ob das ausgeführte Gebäude dem Projekt und allfälligen geneh-
 
-gen genehmigten Projektänderungen entspricht und für die im Beitragsgesuch
-genannten Zwecke genutzt wird. Ein positives Ergebnis der Prüfung löst die Beitragszahlung nach den Artikeln 26 und 43 aus.
+migten Projektänderungen entspricht und für die im Beitragsgesuch genannten
+Zwecke genutzt wird. Ein positives Ergebnis der Prüfung löst die Beitragszahlung
+nach den Artikeln 26 und 43 aus.
+
+15
+
+414.201
 Art. 42
+
+Hochschule
 
 Schlusszahlungen bei Bauvorhaben mit Beitragszusicherung
 unter Vorbehalt und bei nichtbaulichen Investitionen
@@ -1014,23 +1018,15 @@ unter Vorbehalt und bei nichtbaulichen Investitionen
 1 Der
 
 Beitragsberechtigte leitet das Auszahlungsverfahren durch Einreichen der
-Schlussabrechnung beim Staatssekretariat ein; bei Bauten legt er die Ausführungspläne bei.
+Schlussabrechnung beim SBFI ein; bei Bauten legt er die Ausführungspläne bei.
 
-2 Das
+2 Das SBFI überprüft die Schlussabrechnung auf Vollständigkeit und Richtigkeit
 
-Staatssekretariat überprüft die Schlussabrechnung auf Vollständigkeit und
-Richtigkeit und zahlt den entsprechenden Beitrag aus.
+und zahlt den entsprechenden Beitrag aus.
+3 Das SBFI regelt die Einzelheiten der Überprüfung in Zusammenarbeit mit dem
 
-3 Das Staatssekretariat regelt die Einzelheiten der Überprüfung in Zusammenarbeit
-
-mit dem zuständigen Baufachorgan des Bundes in seinen Richtlinien.
-
-15
-
-414.201
+zuständigen Baufachorgan des Bundes in seinen Richtlinien.
 Art. 43
-
-Hochschule
 
 Fälligkeit der Investitionsbeiträge
 
@@ -1038,7 +1034,7 @@ Fälligkeit der Investitionsbeiträge
 
 dem der Beitrag zur Auszahlung fällig wird, bei nichtbaulichen Investitionen drei
 Monate, bei Bauten zwölf Monate nach dem Tag ein, an dem der Beitragsberechtigte sein Schlusszahlungsbegehren und die vollständigen Prüfungsunterlagen dem
-Staatssekretariat eingereicht hat.
+SBFI eingereicht hat.
 2 Der Zeitpunkt des Erlasses der Zusicherungsverfügung, die den definitiven Sub-
 
 ventionsbetrag festlegt, bestimmt den frühesten Fälligkeitstermin.
@@ -1059,8 +1055,7 @@ Universitätsbetriebs dienen, zehn Jahre;
 
 c.
 
-sonstige Bauten dreissig Jahre. Das Departement kann die Zweckbindung
-ausnahmsweise auf zwanzig Jahre reduzieren, unter der Bedingung, dass die
+sonstige Bauten dreissig Jahre. Das WBF kann die Zweckbindung ausnahmsweise auf zwanzig Jahre reduzieren, unter der Bedingung, dass die
 Bauten weiterhin für universitäre Aufgaben genutzt werden.
 
 4. Titel: Projektgebundene Beiträge
@@ -1078,9 +1073,14 @@ aufgaben übernimmt, welche anderen Universitäten oder Universitätsinstitution
 zugute kommen, kann sich der Bund nach Massgabe der erbrachten Leistung mit
 höchstens 70 Prozent an den Projektkosten beteiligen.
 3 Ausnahmsweise kann von einer Eigenleistung der Begünstigten abgesehen werden.
-4 Die Projektkosten umfassen:
 
 16
+
+Universitätsförderungsgesetz. V
+
+414.201
+
+4 Die Projektkosten umfassen:
 
 a.
 
@@ -1101,10 +1101,6 @@ Kosten für speziell angemietete Räumlichkeiten;
 e.
 
 Tagungs- und Reisekosten.
-
-Universitätsförderungsgesetz. V
-
-414.201
 
 5 Das Zurverfügungstellen von Apparaten und Betriebsmitteln sowie speziell ange-
 
@@ -1149,9 +1145,9 @@ h.
 
 die Laufzeit des Projektes und die Befristung der Subventionierung (Beitragsdauer).
 
-3 Das Staatssekretariat ist verantwortlich für die Kreditverwaltung, die Revision und
+3 Das SBFI ist verantwortlich für die Kreditverwaltung, die Revision und das Cont-
 
-das Controlling.
+rolling.
 4 Es stellt basierend auf den Entscheiden der SUK zu den Projekten die entspre-
 
 chenden Zahlungsverfügungen aus.
@@ -1162,7 +1158,13 @@ Art. 47
 
 Zuständigkeiten
 
-Das Departement kann Einzelheiten des Vollzugs in einer Verordnung regeln.
+Das WBF kann Einzelheiten des Vollzugs in einer Verordnung regeln.
+
+17
+
+414.201
+
+Hochschule
 
 5. Titel: Beiträge an gemeinsame Einrichtungen der universitären
 Hochschulen
@@ -1181,18 +1183,10 @@ b.
 
 die Schweizerische Konferenz der Rektoren und Präsidenten.
 
-17
+2 Das WBF gewährt diesen Einrichtungen Beiträge von höchstens 50 Prozent ihres
 
-414.201
-
-Hochschule
-
-2 Das Departement gewährt diesen Einrichtungen Beiträge von höchstens 50 Prozent
-
-ihres Betriebsaufwandes.
-3 Dem Departement sind jährlich Budget, Rechnung und Tätigkeitsbericht einzurei-
-
-chen.
+Betriebsaufwandes.
+3 Dem WBF sind jährlich Budget, Rechnung und Tätigkeitsbericht einzureichen.
 
 6. Titel: Planung, Koordination und Information
 Art. 49
@@ -1212,7 +1206,7 @@ Mehrjahresplan
 plan. Dieser basiert auf den strategischen Plänen der Universitäten, der Eidgenössischen Technischen Hochschulen sowie der anerkannten Institutionen.
 2 Der Mehrjahresplan berücksichtigt die Ziele der Forschung des Bundesrates ge-
 
-mäss Artikel 20 des Forschungsgesetzes vom 7. Oktober 19836.
+mäss Artikel 20 des Forschungsgesetzes vom 7. Oktober 19839.
 3 Der Mehrjahresplan gibt die wichtigsten Eckwerte der vorgesehenen Entwicklung
 
 aller universitären Hochschulen sowie der anerkannten Institutionen wieder und
@@ -1221,26 +1215,12 @@ Art. 51
 
 Koordination grösserer Investitionsvorhaben
 
-Das Departement verständigt sich mit der SUK über ausgewählte Bereiche, in denen
-die für die nächste Beitragsperiode erwarteten Investitionen mit einem Aufwand von
-10 Millionen Franken und mehr unter dem Gesichtspunkt der Aufgabenteilung zu
+Das WBF verständigt sich mit der SUK über ausgewählte Bereiche, in denen die für
+die nächste Beitragsperiode erwarteten Investitionen mit einem Aufwand von 10
+Millionen Franken und mehr unter dem Gesichtspunkt der Aufgabenteilung zu
 koordinieren sind.
-Art. 52
 
-Daten und Information
-
-1 Die Universitätskantone, die anerkannten Universitätsinstitutionen sowie die Eid-
-
-genössischen Technischen Hochschulen liefern dem Departement oder den von ihm
-bezeichneten Stellen und Organen sämtliche Unterlagen und Angaben, die für die
-Durchführung des Gesetzes erforderlich sind.
-2 Sie unterrichten die SUK über alle universitätspolitisch wichtigen Vorhaben und
-
-Massnahmen.
-3 Das Departement unterrichtet die SUK sowie die Schweizerische Konferenz der
-
-Rektoren und Präsidenten über wichtige Vorhaben und Entscheide, die deren Koordinationsauftrag betreffen.
-6
+9
 
 18
 
@@ -1248,7 +1228,22 @@ SR 420.1
 
 Universitätsförderungsgesetz. V
 
+Art. 52
+
 414.201
+
+Daten und Information
+
+1 Die Universitätskantone, die anerkannten Universitätsinstitutionen sowie die Eid-
+
+genössischen Technischen Hochschulen liefern dem WBF oder den von ihm bezeichneten Stellen und Organen sämtliche Unterlagen und Angaben, die für die
+Durchführung des Gesetzes erforderlich sind.
+2 Sie unterrichten die SUK über alle universitätspolitisch wichtigen Vorhaben und
+
+Massnahmen.
+3 Das WBF unterrichtet die SUK sowie die Schweizerische Konferenz der Rektoren
+
+und Präsidenten über wichtige Vorhaben und Entscheide, die deren Koordinationsauftrag betreffen.
 
 7. Titel: Schlussbestimmungen
 1. Kapitel: Übergangsbestimmungen
@@ -1259,11 +1254,11 @@ Beitragsberechtigte Universitätsinstitutionen
 
 1 Folgende nach altem Recht anerkannte Universitätsinstitutionen gelten nach Arti-
 
-kel 11 UFG bis zur ersten Überprüfung durch das Departement gemäss Artikel 4
-Absatz 1 als beitragsberechtigt:
+kel 11 UFG bis zur ersten Überprüfung durch das WBF gemäss Artikel 4 Absatz 1
+als beitragsberechtigt:
 a.
 
-…7
+…10
 
 b.
 
@@ -1272,15 +1267,15 @@ die Schweizerische Zentralstelle für die Weiterbildung der Mittelschullehrer
 
 c.
 
-…8
+…11
 
 d.
 
-…9
+…12
 
 e.
 
-…10
+…13
 
 f.
 
@@ -1290,9 +1285,31 @@ g.
 
 das Institut de Hautes Etudes en Administration Publique (IDHEAP) in Lausanne.
 
-2 …11
+2 …14
 
+10
+11
+12
+13
+14
+
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 5555).
+Aufgehoben durch Ziff. I der V vom 22. Juni 2005, mit Wirkung seit 1. Juli 2005
+(AS 2005 2599).
+Aufgehoben durch Ziff. I der V vom 1. Nov. 2000, mit Wirkung seit 1. Jan. 2001
+(AS 2000 2730).
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 5555).
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 5555).
+
+19
+
+414.201
 Art. 54
+
+Hochschule
 
 Investitionsbeiträge, nach altem Recht eingereichte,
 noch hängige Gesuche
@@ -1301,38 +1318,13 @@ noch hängige Gesuche
 1 Vor dem 31. Dezember 1999 eingereichte Gesuche, für welche die Beitragszu-
 
 sicherung erst nach Inkrafttreten des neuen UFG erlassen werden kann, werden nach
-den Bestimmungen des Bundesgesetzes vom 22. März 199112 über die Hochschulförderung und der zugehörigen Vollzugsverordnung vom 29. April 199213 beurteilt.
+den Bestimmungen des Bundesgesetzes vom 22. März 199115 über die Hochschulförderung und der zugehörigen Vollzugsverordnung vom 29. April 199216 beurteilt.
 2 Bei baulichen Investitionen, welche nicht auf einem Erlass eines kantonalen Par-
 
 lamentes basieren, gilt diese Bestimmung nur, wenn infolge Baufortschritt mindestens 20 Prozent der veranschlagten Anlagekosten vor Ablauf des Jahres 2000 fällig
 geworden sind. Wird dieser Anteil nicht erreicht, so erfolgt die Beurteilung gemäss
 dieser Verordnung.
-7
-8
-9
-10
-11
-12
-13
-
-Aufgehoben durch Ziff. I der V vom 28. Okt. 2009, mit Wirkung seit 1. Jan. 2010
-(AS 2009 5555).
-Aufgehoben durch Ziff. I der V vom 22. Juni 2005 (AS 2005 2599).
-Aufgehoben durch Ziff. I der V vom 1. Nov. 2000 (AS 2000 2730).
-Aufgehoben durch Ziff. I der V vom 28. Okt. 2009, mit Wirkung seit 1. Jan. 2010
-(AS 2009 5555).
-Aufgehoben durch Ziff. I der V vom 28. Okt. 2009, mit Wirkung seit 1. Jan. 2010
-(AS 2009 5555).
-[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565.
-AS 2000 948 Art. 24]
-[AS 1992 1035, 1993 2911, 1996 569]
-
-19
-
-414.201
 Art. 55
-
-Hochschule
 
 Investitionsbeiträge, Fälligkeiten für frühere
 Beitragszusicherungen
@@ -1348,8 +1340,9 @@ Art. 56
 Erfassung der Drittmittel für die Berechnung der Grundbeiträge
 
 Solange keine Daten gemäss Kostenrechnung vorliegen, erlässt das Bundesamt für
-Statistik in Absprache mit dem Staatssekretariat die Weisungen zur Erhebung der
-Drittmittel. Sie basieren auf den Vorbereitungsarbeiten für die einzuführende Kostenrechnung. Als private und öffentliche Drittmittel gelten namentlich:
+Statistik in Absprache mit dem SBFI die Weisungen zur Erhebung der Drittmittel.
+Sie basieren auf den Vorbereitungsarbeiten für die einzuführende Kostenrechnung.
+Als private und öffentliche Drittmittel gelten namentlich:
 a.
 
 Mittel für Forschungs- und Entwicklungsaufträge (Grundlagenforschung,
@@ -1370,9 +1363,27 @@ Schweizerische Universitätskonferenz
 
 1 Solange die SUK ihre Aufgaben nicht erfüllen kann, besteht die Schweizerische
 
-Hochschulkonferenz nach Artikel 13 des Bundesgesetzes vom 22. März 199114 über
+Hochschulkonferenz nach Artikel 13 des Bundesgesetzes vom 22. März 199117 über
 die Hochschulförderung und der zugehörigen Vollzugsverordnung vom 29. April
-199215 weiter.
+199218 weiter.
+15
+16
+17
+18
+
+20
+
+[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565.
+AS 2000 948 Art. 24]
+[AS 1992 1035, 1993 2911, 1996 569]
+[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565.
+AS 2000 948 Art. 24]
+[AS 1992 1035, 1993 2911, 1996 569]
+
+Universitätsförderungsgesetz. V
+
+414.201
+
 2 Bis
 
 zum Zustandekommen der SUK übernimmt der Rat der Schweizerischen
@@ -1382,26 +1393,12 @@ nimmt mit beratender Stimme an den Sitzungen teil.
 
 3 Die Organisation und Durchführung der Programme gemäss Bundesbeschluss vom
 
-27. September 199916 über die projektgebundenen Beiträge zugunsten der Universitäten und Institutionen in den Jahren 2000–2003 obliegt dem erweiterten Rat der
+27. September 199919 über die projektgebundenen Beiträge zugunsten der Universitäten und Institutionen in den Jahren 2000–2003 obliegt dem erweiterten Rat der
 Schweizerischen Hochschulkonferenz.
+4 Das WBF entscheidet über die Gewährung von projektgebundenen Beiträgen. Es
 
-14
-15
-16
-
-20
-
-[AS 1992 1027, 1993 2080 Anhang Ziff. 8, 1994 1634 Ziff. I 2, 1996 565.
-AS 2000 948 Art. 24]
-[AS 1992 1035, 1993 2911, 1996 569]
-BBl 2000 1044
-
-Universitätsförderungsgesetz. V
-
-414.201
-
-4 Das Departement entscheidet über die Gewährung von projektgebundenen Beiträgen. Es hört vorgängig den erweiterten Rat der Schweizerischen Hochschulkonferenz an. Es kann diesen Entscheid an die Gruppe für Wissenschaft und Forschung
-übertragen.
+hört vorgängig den erweiterten Rat der Schweizerischen Hochschulkonferenz an. Es
+kann diesen Entscheid an die Gruppe für Wissenschaft und Forschung übertragen.
 5 Die Betriebsaufwendungen des Sekretariats der Schweizerischen Hochschulkonfe-
 
 renz werden zu höchstens 50 Prozent und nach Massgabe der Aufgabenteilung mit
@@ -1414,15 +1411,17 @@ Art. 58
 Aufhebung bisherigen Rechts
 (Art. 24 und 29 UFG)
 
-Die Verordnung vom 29. April 199217 zum Hochschulförderungsgesetz wird aufgehoben.
+Die Verordnung vom 29. April 199220 zum Hochschulförderungsgesetz wird aufgehoben.
 Art. 59
 
 Inkrafttreten
 
 Diese Verordnung tritt auf den 1. April 2000 in Kraft.
 
-17
+19
+20
 
+BBl 2000 1044
 [AS 1992 1035, 1993 2911, 1996 569]
 
 21
