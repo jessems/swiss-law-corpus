@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.11"
 title: "LOI sur l'organisation de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/031d8ba9-3727-4a97-af9a-2819661dfa84/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a75dc605-d871-44d3-b278-bae6bf4e2480/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23147"
 format: "portal-html"
 ---
@@ -43,13 +43,15 @@ décrète
 
 ###### Art. 3 Conseil d'administration[^3] – a) composition
 
-<sup>1</sup> La Caisse est administrée par un conseil de neuf à onze membres, nommés par le Conseil d'Etat pour cinq ans et rééligibles, dont trois au moins sont choisis parmi les membres du conseil d'administration de la Caisse générale d'allocations familiales.
+<sup>1</sup> La Caisse est administrée par 7 à 11 membres, nommés par le Conseil d'Etat dans l'année civile suivant la nouvelle législature, pour une durée de cinq ans. Les représentants du département en charge de l'action sociale sont rééligibles, les autres membres de la Caisse sont rééligibles au maximum deux fois, sans limite d'âge.
 
-<sup>2</sup> Le conseil d'administration désigne, en dehors de ses membres, la personne chargée de tenir le procès-verbal.
+<sup>1bis</sup> En cas de remplacement d'un membre du conseil d'administration avant l'échéance ordinaire du mandat en cours (en cas de décès ou de démission notamment), son remplaçant est nommé pour la durée restante.
+
+<sup>2</sup> …
 
 ###### Art. 4 b) présidence[^4]
 
-<sup>1</sup> Le conseil d'administration est présidé par le chef du Département de la prévoyance sociale et des assurances , qui peut se faire remplacer par l'un de ses collaborateurs ; celui-ci assiste de droit aux séances du conseil, avec voix consultative lorsque le chef du département préside.
+<sup>1</sup> Le chef du département en charge de l'action sociale , qui est membre du conseil, préside le conseil d'administration. En son absence, le vice-président du Conseil d'administration de la CCAVS le remplace à la présidence.
 
 ###### Art. 5 c) directeur
 
@@ -63,7 +65,8 @@ décrète
 - b. détermine les indemnités dues annuellement à la Caisse par les institutions en gérance, compte tenu des prescriptions arrêtées par l'autorité fédérale ;
 - c. engage, à tous les emplois, sauf à celui de directeur, dont la désignation, le statut et la fixation du salaire sont de la compétence du Conseil d'Etat ;
 - d. fixe les conditions d'engagement, le statut et la rétribution du personnel, la loi sur le personnel de l'Etat de Vaud[^6] étant applicable par analogie ;
-- e. établit à l'intention du Conseil d'Etat, chaque année, un rapport général de gestion, auquel sont joints les rapports spéciaux concernant les diverses tâches de la Caisse.
+- e. établit à l'intention du Conseil d'Etat, chaque année, un rapport général de gestion, auquel sont joints les rapports spéciaux concernant les diverses tâches de la Caisse ;
+- f. administre la caisse cantonale d'allocations familiales.
 
 ###### Art. 7 e) désignation de l'organe de révision et décharge
 
@@ -127,9 +130,9 @@ décrète
 
 [^1]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 [^2]: Historique: Modif. 9 du 11.12.2018 (Modification Al. 1; entrée en vigueur au 01.03.2019)
-[^3]: Historique: Modif. 1 du 20.05.1970 (Modification Al. 1; entrée en vigueur au 05.06.1970) / Modif. 4 du 21.03.2006 (Modification Al. 1; entrée en vigueur au 01.07.2006) / Modif. 8 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Al. 1bis; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013; Introduction Art. 6, Al. 1 f; entrée en vigueur au 01.01.2013)
-[^4]: Historique: Modif. 1 du 20.05.1970 (Modification Art. 4; entrée en vigueur au 05.06.1970) / Modif. 8 du 11.12.2012 (Introduction Art. 3, Al. 1bis; entrée en vigueur au 01.01.2013; Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Art. 6, Al. 1 f; entrée en vigueur au 01.01.2013)
-[^5]: Historique: Modif. 3 du 18.01.2005 (Modification Al. 1 c-d; entrée en vigueur au 01.05.2005) / Modif. 8 du 11.12.2012 (Introduction Art. 3, Al. 1bis; entrée en vigueur au 01.01.2013; Introduction Al. 1 f; entrée en vigueur au 01.01.2013)
+[^3]: Historique: Modif. 1 du 20.05.1970 (Modification Al. 1; entrée en vigueur au 05.06.1970) / Modif. 4 du 21.03.2006 (Modification Al. 1; entrée en vigueur au 01.07.2006) / Modif. 8 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Al. 1bis; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013)
+[^4]: Historique: Modif. 1 du 20.05.1970 (Modification Art. 4; entrée en vigueur au 05.06.1970) / Modif. 8 du 11.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^5]: Historique: Modif. 3 du 18.01.2005 (Modification Al. 1 c-d; entrée en vigueur au 01.05.2005) / Modif. 8 du 11.12.2012 (Introduction Al. 1 f; entrée en vigueur au 01.01.2013)
 [^6]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
 [^7]: Historique: Modif. 2 du 18.06.1984 (Modification Art. 8; entrée en vigueur au 01.01.1985)
 [^8]: Historique: Modif. 7 du 09.12.2009 (Modification Art. 9; entrée en vigueur au 01.01.2010)
