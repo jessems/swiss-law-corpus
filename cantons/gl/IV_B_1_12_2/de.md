@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/12/2"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2008-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/12/2/versions/1093/show_as_json"
+version: "2013-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/12/2/versions/1299/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7212"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/1/12/2
 
 Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
-Vom 18.02.1993 (Stand 01.01.2008)
+Vom 18.02.1993 (Stand 01.01.2013)
 
 (Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren)
 
@@ -175,31 +175,29 @@ Vom 18.02.1993 (Stand 01.01.2008)
 
 ###### Art. A1-1
 
+###### Art. A1-1a \*
+
 <sup>1</sup>
 
-- a. Chiropraktorinnen und Chiropraktoren
-- b. Osteopathinnen und Osteopathen
-- c. Pflegefachfrauen und -fachmänner
-- d. Krankenschwestern und -pfleger in allgemeiner Krankenpflege
-- e. Krankenschwestern und -pfleger in psychiatrischer Krankenpflege
-- f. Krankenschwestern und -pfleger in Kinderkrankenpflege, Wochen- und Säuglingspflege
-- g. Krankenschwestern und -pfleger in integrierter Krankenpflege
-- h. Pflegefachfrauen und -fachmänner DN I
-- i. Krankenpflegerinnen und -pfleger FA SRK
-- j. Gesundheitsschwestern und -pfleger
-- k. Technische Operationsfachfrauen und -fachmänner
-- l. Rettungssanitäterinnen und Rettungssanitäter
-- m. Hebammen
-- n. Medizinische Laborantinnen und Laboranten
-- o. Podologinnen und Podologen
-- p. Medizinische Masseurinnen und Masseure
-- q. Fachleute in medizinisch-technischer Radiologie
-- r. Orthoptistinnen und Orthoptisten
-- s. Ernährungsberaterinnen und -berater
-- t. Ergotherapeutinnen und Ergotherapeuten
-- u. Physiotherapeutinnen und Physiotherapeuten
-- v. Dentalhygienikerinnen und Dentalhygieniker
-- w. Fachangestellte Gesundheit
+- a. Osteopathin und Osteopath mit interkantonalem Diplom GDK
+- b. Diplomierte Logopädin und diplomierter Logopäde (EDK)
+- c. Ernährungsberaterin und Ernährungsberater FH\*
+- d. Ergotherapeutin und Ergotherapeut FH\*
+- e. Hebamme FH\*
+- f. Physiotherapeutin und Physiotherapeut FH\*
+- g. Pflegefachfrau und Pflegefachmann (HF/FH\*)
+- h. Aktivierungsfachfrau und Aktivierungsfachmann HF
+- i. Biomedizinische Analytikerin und biomedizinischer Analytiker HF
+- j. Dentalhygienikerin und Deantalhygieniker HF
+- k. Drogistin und Drogist HF
+- l. Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of Science HES-SO en Technique en radiologie médicale\* \*\*
+- m. Fachfrau und Fachmann Operationstechnik HF
+- n. Orthoptistin und Orthoptist HF
+- o. Podologin und Podologe HF
+- p. Rettungssanitäterin und Rettungssanitäter HF
+- q. Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
+- r. Augenoptikerin und Augenoptiker EFZ
+- s. Gesundheitsschwester und Gesundheitspfleger\* \*\*\*
 
 Datum des Inkrafttretens: 1. Januar 1995
 
@@ -210,6 +208,8 @@ SBE V/7 408
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 18.02.1993 | 01.01.1995 | Erlass | Erstfassung | SBE V/7 408 |
+| 19.05.2005 | 01.01.2013 | Art. A1-1 Abs. 1 | aufgehoben | SBE 2013 47 |
+| 19.05.2005 | 01.01.2013 | Art. A1-1a | eingefügt | SBE 2013 47 |
 | 19.05.2005 | 01.01.2008 | Art. 1 Abs. 1 | geändert | SBE X/4 232 |
 | 19.05.2005 | 01.01.2008 | Art. 1 Abs. 2 | geändert | SBE X/4 232 |
 | 19.05.2005 | 01.01.2008 | Art. 1 Abs. 4 | eingefügt | SBE X/4 232 |
@@ -242,3 +242,5 @@ SBE V/7 408
 | Art. 12 | 19.05.2005 | 01.01.2008 | totalrevidiert | SBE X/4 232 |
 | Art. 12a | 19.05.2005 | 01.01.2008 | eingefügt | SBE X/4 232 |
 | Art. 12b | 19.05.2005 | 01.01.2008 | eingefügt | SBE X/4 232 |
+| Art. A1-1 Abs. 1 | 19.05.2005 | 01.01.2013 | aufgehoben | SBE 2013 47 |
+| Art. A1-1a | 19.05.2005 | 01.01.2013 | eingefügt | SBE 2013 47 |
