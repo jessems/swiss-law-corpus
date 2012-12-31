@@ -4,8 +4,8 @@ sr: "941.216"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/163"
 title: "Ordonnance du DFJP du 9 mars 2010 sur les instruments de mesure audiométriques (Ordonnance sur l'audiométrie)"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20100401-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ sur les instruments de mesure audiométriques
 941.216
 
 (Ordonnance sur l’audiométrie)
-du 9 mars 2010 (Etat le 1er avril 2010)
+du 9 mars 2010 (Etat le 1er janvier 2013)
 
 Le Département fédéral de justice et police (DFJP),
-vu l’art. 9, al. 2 de la loi fédérale du 9 juin 1977 sur la métrologie1,
-vu les art. 5, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de l’ordonnance
+vu les art. 5, al. 2, 8, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de l’ordonnance
 du 15 février 2006 sur les instruments de mesure (ordonnance sur les instruments
-de mesure)2,
+de mesure)1,2
 arrête:
 Art. 1
 
@@ -70,27 +69,28 @@ b.
 audiomètre: un instrument de mesure servant à la détermination du seuil
 d’audibilité des sons de différentes fréquences ou de la compréhensibilité de
 la parole, y compris les sources sonores comme les dispositifs de reproduction avec leurs supports sonores et fichiers, ainsi que les transducteurs
+acoustiques tels que casques d’écoute, ossivibrateurs ou haut-parleurs en
+champ libre;
 
 RO 2010 1077
 1
-RS 941.20
-2
 RS 941.210
+2
+Nouvelle teneur selon le ch. I 10 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 
 1
 
 941.216
-
-Commerce
-
-acoustiques tels que casques d’écoute, ossivibrateurs ou haut-parleurs en
-champ libre;
 c.
 
-Art. 4
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 cabine d’audiométrie: une cabine de mesure dont le revêtement intérieur
 absorbe les sons et dans laquelle sont réalisés des examens audiométriques.
+
+Art. 4
+
 Exigences
 
 Les audiomètres et les cabines d’audiométrie doivent satisfaire aux exigences essentielles fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure et aux
@@ -104,7 +104,7 @@ Procédure de mise sur le marché
 naire et à une vérification initiale selon l’annexe 5 de l’ordonnance sur les instruments de mesure.
 2 Lors de l’installation d’une nouvelle cabine d’audiométrie, une mesure de contrôle
 
-doit être réalisée par l’Office fédéral de métrologie (METAS) ou par un laboratoire
+doit être réalisée par l’Institut fédéral de métrologie (METAS)3 ou par un laboratoire
 de vérification.
 Art. 6
 
@@ -133,25 +133,22 @@ Disposition transitoire
 
 Les instruments de mesure qui ont été mis sur le marché avant l’entrée en vigueur de
 la présente ordonnance peuvent continuer à être utilisés dans la mesure où ils répondent aux exigences de l’art. 4.
-
-2
-
-Ordonnance sur l’audiométrie
-
 Art. 9
-
-941.216
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2010.
-
 3
 
+2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+Ordonnance sur l’audiométrie
+
 941.216
-
-Commerce
-
 Annexe
 (art. 4)
 
@@ -204,13 +201,12 @@ lecteurs utilisés (si nécessaire, réalisation d’une liste des valeurs de
 réglage pour les différents lecteurs);
 – contrôle des bruits parasites dans la cabine, contrôle du bruit de la ventilation;
 
-4
+3
 
 941.216
-
-Ordonnance sur l’audiométrie
-
 2.3
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Pour la vérification du signal vocal, le niveau doit être indiqué en dB SPL:
 La mesure est effectuée avec les réglages de fréquence Impuls et Linear. Elle
@@ -246,6 +242,15 @@ Gauche (L)
 et droit (R)
 
 A et B
+
+Niveau
+
+Distorsion
+
+± 3 dB
+(125 Hz–4 kHz)
+± 5 dB
+(4 kHz–8 kHz)
 
 125 Hz à 4 kHz
 (9 pts de mesure)
@@ -283,23 +288,14 @@ facteur de correction.
 
 ± 5 dB
 
-Niveau
-
-Distorsion
-
 Bruit vocal
 Signal vocal
 
-± 3 dB
-(125 Hz–4 kHz)
-± 5 dB
-(4 kHz–8 kHz)
-
-5
+4
 
 941.216
 
-Commerce
+Ordonnance sur l’audiométrie
 
 Tableau 2
 Conduction osseuse: mesures avec ossivibrateur et mastoïde
@@ -332,6 +328,15 @@ et droit (R)
 
 A et B
 
+Niveau
+
+Distorsion
+
+± 3 dB
+(250 Hz–4 kHz)
+± 5 dB
+(4 kHz–6 kHz)
+
 250 Hz à 4 kHz
 (8 pts de mesure)
 à un niveau entre
@@ -360,25 +365,16 @@ Bruit blanc
 
 ± 5 dB
 
-Niveau
-
-Distorsion
+Libre
 
 Bruit vocal
 Signal vocal
 
-6
-
-± 3 dB
-(250 Hz–4 kHz)
-± 5 dB
-(4 kHz–6 kHz)
-
-Libre
+5
 
 941.216
 
-Ordonnance sur l’audiométrie
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Tableau 3
 Champ libre: mesures avec haut-parleur dans la cabine
@@ -460,13 +456,13 @@ et droit (R)
 
 B
 
-7
+6
 
 941.216
 
-3
+Ordonnance sur l’audiométrie
 
-Commerce
+3
 
 Vérification des cabines d’audiométrie
 
@@ -481,9 +477,6 @@ Le niveau de bruit de fond maximal admissible résulte des exigences suivantes:
 3.2
 
 Il s’élève à:
-
-8
-
 Fréquence
 (Hz)
 
@@ -551,3 +544,11 @@ maximal admissible
 9
 14
 20
+
+7
+
+941.216
+
+8
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
