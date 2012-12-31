@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "471.1"
 title: "Loi concernant les rapports entre les Eglises et I’Etat"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/50070/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/50074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9462"
 format: "pdf"
 ---
@@ -47,9 +47,8 @@ CHAPITRE II : Organisation des Eglises reconnues
 
 Autonomie
 
-1
+1 Chaque Eglise reconnue se donne une Constitution
 Art. 4
-Chaque Eglise reconnue se donne une Constitution
 ecclésiastique et s'organise de façon autonome.
 2
 
@@ -74,26 +73,24 @@ ecclésiastiques
 Art. 5 1 Les Constitutions ecclésiastiques et les modifications qui leur
 sont apportées sont soumises au vote des membres des Eglises
 reconnues.
-2
+2 Elles ne peuvent entrer en vigueur qu'après avoir été adoptées à la
 
-Elles ne peuvent entrer en vigueur qu'après avoir été adoptées à la
 majorité des suffrages exprimés, et approuvées par le Gouvernement.
 3
 
 Le Gouvernement doit les approuver si elles ont été adoptées
 démocratiquement et sont conformes au droit fédéral et cantonal.
-4
+4 Le
 
-Le Gouvernement invite les Eglises à modifier les dispositions des
+Gouvernement invite les Eglises à modifier les dispositions des
 Constitutions ecclésiastiques devenues contraires au droit fédéral ou
 cantonal.
 Organisation
 cantonale
 
 Art. 6 1 Les Eglises reconnues se donnent une organisation cantonale.
-2
+2 L'Etat traite de ses rapports avec les Eglises reconnues en s'adressant
 
-L'Etat traite de ses rapports avec les Eglises reconnues en s'adressant
 à leurs organes cantonaux.
 Paroisses
 
@@ -103,9 +100,8 @@ paroisses, selon les dispositions de leur Constitution ecclésiastique.
 
 Les paroisses sont des collectivités de droit public dotées de la
 personnalité juridique.
-3
+3 Leur existence et leur autonomie sont garanties dans les limites des
 
-Leur existence et leur autonomie sont garanties dans les limites des
 Constitutions ecclésiastiques et des prescriptions édictées par les
 Eglises reconnues.
 Associations de
@@ -113,9 +109,8 @@ paroisses
 
 Art. 8 1 Les paroisses peuvent se grouper en associations qui peuvent
 comprendre des paroisses extérieures au Canton.
-2
+2 A la demande de l'Eglise reconnue concernée, le Gouvernement peut
 
-A la demande de l'Eglise reconnue concernée, le Gouvernement peut
 reconnaître aux associations de paroisses un statut de droit public.
 
 2
@@ -139,26 +134,21 @@ appartenance à celle-ci, par une déclaration écrite adressée à la
 paroisse de son domicile.
 2
 
-Les détenteurs de l'autorité parentale ou tutélaire décident de
-l'appartenance des enfants et adolescents de moins de seize ans.
+Les détenteurs de l'autorité parentale ou le tuteur décident de
+l'appartenance des mineurs de moins de seize ans.9)
+3 Sous réserve de l'alinéa 2, nul n'est autorisé à faire une déclaration de
 
-3
-
-Sous réserve de l'alinéa 2, nul n'est autorisé à faire une déclaration de
 sortie ou de non-appartenance au nom d'autrui.
 4
 
 L'autorité exécutive de l'Eglise reconnue ou de la paroisse remet à
 l'intéressé, de même qu'au contrôle des habitants de la commune de
 domicile, une attestation de sortie.5)
-
 b) Effet
 
 Art. 10a5) 1 La sortie de l'Eglise reconnue prend effet dès le jour où est
 adressée la déclaration de sortie ou de non-appartenance.
-2
-
-L'impôt ecclésiastique est dû jusqu'à cette date.
+2 L'impôt ecclésiastique est dû jusqu'à cette date.
 
 Admission et
 réadmission
@@ -252,9 +242,8 @@ b) du bénéfice et du capital des sociétés anonymes, des sociétés en
 commandite par actions, des sociétés à responsabilité limitée et des
 sociétés coopératives au sens du Code des obligations;
 c) des gains immobiliers et des gains de loterie.4)
-2
+2 La modification de la taxation en procédure de rectification, de révision,
 
-La modification de la taxation en procédure de rectification, de révision,
 de rappel d'impôt ou d'amende est également valable pour les impôts
 ecclésiastiques.4)
 Taux
@@ -269,16 +258,14 @@ n'excédant pas la moyenne pondérée des taux respectifs pratiqués par
 les paroisses pour les personnes physiques et par les Eglises reconnues
 pour les personnes physiques; le taux est annuellement fixé d'entente
 entre les Eglises reconnues et ratifié par leurs organes délibératifs.
-3
+3 Faute d'accord entre les Eglises reconnues, le Gouvernement fixe le
 
-Faute d'accord entre les Eglises reconnues, le Gouvernement fixe le
 taux d'imposition des personnes morales.
 Répartition
 interconfessionnelle
 
-1
+1 Lorsque les conjoints ou les partenaires enregistrés
 Art. 19
-Lorsque les conjoints ou les partenaires enregistrés
 appartiennent à des Eglises reconnues différentes ou lorsque l'un d'eux
 seulement est membre d'une de ces Eglises, la part d'impôts
 ecclésiastiques de l'Eglise reconnue ou de la paroisse se calcule sur la
@@ -289,7 +276,6 @@ La part d'une Eglise reconnue aux impôts ecclésiastiques perçus
 auprès des personnes morales est proportionnelle à la population de
 chaque confession résidant sur le territoire du Canton, d'après le dernier
 recensement fédéral.
-
 Calcul et
 perception des
 impôts
@@ -321,24 +307,21 @@ facilités de paiement.
 
 Les organes compétents des Eglises reconnues ou des paroisses
 statuent souverainement sur les demandes.
-3
+3 La remise ou les facilités de paiement accordées pour les impôts de
 
-La remise ou les facilités de paiement accordées pour les impôts de
 l'Etat sont également valables pour les impôts ecclésiastiques.
 4
 
 La prescription et la restitution de l'impôt sont réglées par les
 dispositions de la loi d'impôt2).
-
 Partage
 d'impôts4)
 
 Art. 224) 1 La législation fiscale cantonale relative au partage de l'impôt
 entre les communes jurassiennes est applicable par analogie au partage
 des impôts ecclésiastiques entre les paroisses.
-2
+2 Le Gouvernement peut toutefois exclure le partage de l'impôt entre les
 
-Le Gouvernement peut toutefois exclure le partage de l'impôt entre les
 paroisses, notamment en cas de répartition forfaitaire de l'impôt entre les
 communes.
 Hypothèque
@@ -348,9 +331,8 @@ Art. 234) 1 Les immeubles et les forces hydrauliques imposables sont
 grevés d'une hypothèque légale au profit des Eglises reconnues et de
 leurs paroisses aux mêmes conditions que celles garantissant les impôts
 de l'Etat et des communes.
-2
+2 L'hypothèque légale pour les impôts ecclésiastiques prend rang après
 
-L'hypothèque légale pour les impôts ecclésiastiques prend rang après
 celle dont bénéficient l'Etat et la commune.
 Droit subsidiaire
 
@@ -373,14 +355,12 @@ dépenses d'administration des Eglises reconnues ou de leurs paroisses.
 Sont réservées les prestations que les communes assument
 conventionnellement pour l'usage des biens d'une paroisse, tels que
 cloches, tours, églises, maisons paroissiales, etc.
-
 3
 
 Le juge administratif statue sur les litiges relatifs aux conventions
 visées à l'alinéa 2.
-4
+4 Les prestations dues à une paroisse par des communes, en vertu des
 
-Les prestations dues à une paroisse par des communes, en vertu des
 conventions passées conformément à la loi du 9 novembre 1978
 concernant la classification judiciaire des biens communaux7), ne
 tombent pas sous le coup des dispositions qui précèdent.
@@ -405,9 +385,8 @@ contributions des paroisses qui lui sont affiliées.
 
 Les contributions des diverses paroisses sont fixées d'après des
 critères de calcul uniformes.
-3
+3 L'organe supérieur de l'Eglise reconnue est compétent pour décider la
 
-L'organe supérieur de l'Eglise reconnue est compétent pour décider la
 levée de telles contributions et pour fixer les critères de calcul.
 
 7
@@ -425,30 +404,25 @@ Subsides
 annuels
 
 Art. 264) 1 L'Etat verse un subside annuel aux Eglises reconnues.
-2
+2 Le montant du subside annuel se calcule sur la base du nombre des
 
-Le montant du subside annuel se calcule sur la base du nombre des
 postes occupés dans les Eglises reconnues ainsi que de la charge brute
 liée à ces postes.
-3
+3 Après négociations avec les Eglises reconnues, le Gouvernement fixe
 
-Après négociations avec les Eglises reconnues, le Gouvernement fixe
 souverainement, par voie d'arrêté, au préalable et tous les quatre ans, le
 taux des subsides annuels, le nombre maximum de postes admis et la
 charge brute maximale admise par poste, adaptée en fonction du
 renchérissement et des annuités.
-4
+4 Le taux du subside annuel se situe entre 45 % et 55 % de la masse
 
-Le taux du subside annuel se situe entre 45 % et 55 % de la masse
 salariale admise des Eglises reconnues.
-5
+5 Le Gouvernement arrête le taux applicable à chaque Eglise reconnue
 
-Le Gouvernement arrête le taux applicable à chaque Eglise reconnue
 en fonction de sa situation financière, de ses besoins et de la situation
 financière de l'Etat.
-6
+6 Le subside annuel est octroyé par le Gouvernement dans les limites
 
-Le subside annuel est octroyé par le Gouvernement dans les limites
 des disponibilités budgétaires, sous forme de quatre acomptes
 trimestriels. Un décompte annuel est établi.
 Autres subsides4)
@@ -484,7 +458,6 @@ auprès des paroisses.
 
 Le montant de ces contributions est fixé en fonction des besoins à
 satisfaire et de la capacité financière des paroisses.
-
 CHAPITRE V : Administration patrimoniale
 
 Autonomie
@@ -532,20 +505,17 @@ l'Evêché de Bâle
 Art. 35 1 A la demande de l'Eglise catholique romaine du canton du Jura
 et sous réserve du droit fédéral, la République et Canton du Jura peut
 adhérer aux conventions concernant l'Evêché de Bâle.
-2
+2 La présente loi s'applique sous réserve desdites conventions.
 
 Paroisses
 frontalières
-
-La présente loi s'applique sous réserve desdites conventions.
 
 Art. 36 1 La circonscription et le régime juridique des paroisses
 frontalières sont déterminés par accord conclu entre la République et
 Canton du Jura et l'Eglise reconnue concernée d'une part, et les cantons
 voisins d'autre part, après consultation des paroisses intéressées.
-2
+2 A défaut d'accord, la législation jurassienne ne s'applique qu'à la partie
 
-A défaut d'accord, la législation jurassienne ne s'applique qu'à la partie
 du territoire des paroisses située dans le canton du Jura.
 TITRE QUATRIEME : Voies de droit
 Compétences
@@ -555,9 +525,8 @@ Art. 37 1 Les Eglises reconnues connaissent définitivement des
 contestations internes fondées sur la présente loi, sur les Constitutions
 ecclésiastiques et les prescriptions édictées par les Eglises, ainsi que sur
 le droit public fédéral et cantonal.
-2
+2 Sont réservées les compétences de la Cour constitutionnelle et de la
 
-Sont réservées les compétences de la Cour constitutionnelle et de la
 Cour administrative dans les cas prévus aux articles 104, alinéa 2, lettre
 b, et 134, alinéa 3, de la Constitution jurassienne.
 3
@@ -568,7 +537,8 @@ Cour administrative.4)
 Pouvoir de
 contrôle
 
-Art. 38 Les Eglises reconnues jugent les contestations de leur
+Art. 38
+Les Eglises reconnues jugent les contestations de leur
 compétence dans les limites de la présente loi et des Constitutions
 ecclésiastiques.
 
@@ -610,7 +580,7 @@ reçue dans la République et Canton du Jura.
 Entrée en
 vigueur
 
-Art. 52 Le Gouvernement fixe la date de l'entrée en vigueur3) de la
+Art. 52 Le Gouvernement fixe la date de l'entrée en vigueur 3) de la
 présente loi.
 Delémont, le 26 octobre 1978
 
@@ -635,18 +605,23 @@ Le secrétaire général : Joseph Boinay
 7)
 8)
 
+9)
+
 Nouvelle teneur (modifications formelles) du 6 décembre 1978
 RSJU 641.11
 1er janvier 1979
 Nouvelle teneur selon le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1er
 janvier 2003
-Introduit par le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1er janvier
+Introduit par le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1 er janvier
 2003
-Abrogé(s) par le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1er janvier
+Abrogé(s) par le ch. l de la loi du 23 octobre 2002, en vigueur depuis le 1 er janvier
 2003
 RSJU 190.614.1
 Nouvelle teneur selon le ch. XXlV de l'annexe à la loi du 22 novembre 2006 portant
 application de la loi fédérale sur le partenariat enregistré entre personnes du même
 sexe (RSJU 211.2), en vigueur depuis le 1er janvier 2007
+Nouvelle teneur selon le ch. XVl de la loi du 23 mai 2012 portant modification des
+actes législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la
+protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 
 12
