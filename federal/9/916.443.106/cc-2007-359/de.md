@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20121228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20121228-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -204,7 +204,8 @@ Kategorie
 
 EU-Erlass
 
-1. lebende Paarhufer, Unpaarhufer (ohne Equiden)
+1. lebende Paarhufer,
+Unpaarhufer (ohne Equiden)
 und Rüsseltiere; frisches
 Fleisch von Paarhufern,
 Unpaarhufern, Equiden und
@@ -217,7 +218,7 @@ Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmte
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1160/2012, ABl. L 336 vom 8.12.2012, S. 9.
+Nr. 1036/2012, ABl. L 308 vom 8.11.2012, S. 13.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -242,7 +243,7 @@ Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1162/2012, ABl. L 336 vom 8.12.2012, S. 17.
+Nr. 1036/2012, ABl. L 308 vom 8.11.2012, S. 13.
 
 18
 
@@ -258,8 +259,8 @@ Juni 2012 (AS 2012 3795), vom 21. Aug. 2012 (AS 2012 4491), vom 13. Aug. 2012 (A
 2012 4349), vom 3. Sept. 2012 (AS 2012 4609), vom 4. Okt. 2012 (AS 2012 5429), vom
 24. Okt. 2012 (AS 2012 5831), vom 31. Okt. 2012 (AS 2012 6011), vom 19. Nov. 2012
 (AS 2012 6435), vom 16. Nov. 2012 (AS 2012 6439), vom 29. Nov. 2012 (AS 2012
-6883), vom 20. Nov. 2012 (AS 2012 6603), vom 17. Dez. 2012 (AS 2013 49) und vom
-12. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7179).
+6883), vom 20. Nov. 2012 (AS 2012 6603) und vom 12. Dez. 2012, in Kraft seit 1. Jan.
+2013 (AS 2012 7179).
 
 916.443.106
 
@@ -293,7 +294,8 @@ zuletzt geändert durch Durchführungsbeschluss 2012/532/EU,
 ABl. L 264 vom 29.9.2012, S. 15.
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch, Hackfleisch und Separatorenfleisch von Geflügel,
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
+Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
 Eiprodukte
@@ -305,11 +307,11 @@ von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
 und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
-zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1162/2012, ABl. L 336 vom 8.12.2012, S. 17.
+zuletzt geändert durch Durchführungsverordnung
+(EU) Nr. 532/2012, ABl. L 163 vom 22.6.2012, S. 1.
 Entscheidung 2009/494/EG der Kommission vom
-25. Juni 2009 über bestimmte Massnahmen zum Schutz vor
-der hoch pathogenen aviären Influenza des Subtyps H5N1 in
+25. Juni 2009 über bestimmte Massnahmen zum Schutz vor der
+hoch pathogenen aviären Influenza des Subtyps H5N1 in
 Kroatien und der Schweiz, ABl. L 166 vom 27.6.2009, S. 74;
 zuletzt geändert durch Durchführungsbeschluss 2012/248/EU,
 ABl. L 123 vom 9.5.2012, S. 42.
@@ -683,7 +685,8 @@ Festlegung der Veterinärbedingungen für die Einfuhr und die
 Durchfuhr bestimmter lebender Huftiere in bzw. durch die
 Gemeinschaft, zur Änderung der Richtlinien 90/426/EWG und
 92/65/EWG und zur Aufhebung der Richtlinie 72/462/EWG,
-ABl. L 139 vom 30.4.2004, S. 321;
+ABl. L 139 vom 30.4.2004, S. 321, berichtigt in ABl. L 226
+vom 25.6.2004, S. 128;
 zuletzt geändert durch Durchführungsbeschluss
 Nr. 2012/253/EU, ABl. L 125 vom 12.5.2012, S. 51.
 
@@ -704,7 +707,7 @@ bestimmter Tiere und bestimmten frischen Fleisches in die
 Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1160/2012, ABl. L 336 vom 8.12.2012, S. 9.
+Nr. 1036/2012, ABl. L 308 vom 8.11.2012, S. 13.
 Entscheidung 2005/290/EG der Kommission vom
 4. April 2005 über vereinfachte Veterinärbescheinigungen für
 die Einfuhr von Rindersperma und frischem Schweinefleisch
@@ -802,8 +805,8 @@ von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
 und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
-zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1162/2012, ABl. L 336 vom 8.12.2012, S. 17.
+zuletzt geändert durch Durchführungsverordnung
+(EU) Nr. 532/2012, ABl. L 163 vom 22.6.2012, S. 1.
 Entscheidung 2009/494/EG der Kommission vom
 25. Juni 2009 über bestimmte Massnahmen zum Schutz vor der
 hoch pathogenen aviären Influenza des Subtyps H5N1 in
@@ -936,7 +939,7 @@ Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 1162/2012, ABl. L 336 vom 8.12.2012, S. 17.
+Nr. 1036/2012, ABl. L 308 vom 8.11.2012, S. 13.
 
 17. Fleischzubereitungen
 
