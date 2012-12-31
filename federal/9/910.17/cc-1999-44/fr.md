@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Ordonnance du 7 décembre 1998 sur les contributions à la surface et à la transformation dans la culture des champs (Ordonnance sur les contributions à la culture des champs, OCCCh)"
 short: "OCCC"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et à la transformation dans la culture des champs
 910.17
 
 (Ordonnance sur les contributions à la culture des champs, OCCCh1)
-du 7 décembre 1998 (Etat le 1er janvier 2012)
+du 7 décembre 1998 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 170, al. 3, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture2,3
@@ -63,7 +63,7 @@ RO 1999 1698
 2
 RS 910.1
 3
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er juillet 2009
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er juil. 2009
 (RO 2008 3809).
 4
 Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
@@ -80,17 +80,17 @@ Agriculture
 maïs et les semences de plantes fourragères est lié à la condition qu’une surface
 déterminée soit convenue par écrit entre l’exploitant et l’organisation reconnue de
 multiplication de semences. La surface doit satisfaire aux exigences mentionnées à
-l’art. 23, al. 1, de l’ordonnance du DFE du 7 décembre 1998 sur les semences et
-plants5.6
-3 L’octroi de la contribution pour les betteraves est lié à la condition qu’une quantité
-
-déterminée à livrer soit convenue par contrat écrit entre l’exploitant et les sucreries.
-En culture traditionnelle, la contribution ordinaire est versée lorsque la quantité
+l’art. 23, al. 1, de l’ordonnance du DEFR5 du 7 décembre 1998 sur les semences et
+plants6.7
+2bis L’octroi de la contribution pour les betteraves est lié à la condition qu’une quantité déterminée à livrer soit convenue par contrat écrit entre l’exploitant et les sucreries. En culture traditionnelle, la contribution ordinaire est versée lorsque la quantité
 livrée permet de produire au moins 8 tonnes de sucre par hectare et en culture biologique, au moins 6 tonnes de sucre par hectare (rendement minimum). Si la quantité
 convenue ne permet pas d’atteindre le rendement minimum, la contribution ordinaire
 est réduite. Dans ce cas, la contribution se calcule en divisant la quantité convenue
 par le rendement minimum et en multipliant le résultat obtenu par la contribution
-ordinaire.7
+ordinaire.8
+3 Les surfaces des différentes cultures doivent représenter au moins 20 ares par
+
+exploitation.9
 4 Les taux de contributions applicables aux surfaces exploitées par tradition dans la
 
 zone limitrophe étrangère représentent 75 % de ceux qui sont appliqués en Suisse.
@@ -99,15 +99,10 @@ zone limitrophe étrangère représentent 75 % de ceux qui sont appliqués en Su
 du Conseil du 29 septembre 2003 pour des surfaces exploitées par tradition dans la
 zone limitrophe étrangère sont soustraits des contributions à la culture, dans la
 mesure où ils ne sont pas déduits des paiements directs conformément à l’art. 67,
-al. 4, let. d, de l’ordonnance du 7 décembre 1998 sur les paiements directs8.9
+al. 4, let. d, de l’ordonnance du 7 décembre 1998 sur les paiements directs10.11
 6 Les paiements directs de l’UE octroyés pour l’année précédente sont déterminants
 
-pour le calcul des déductions.10
-Art. 2
-
-Conditions11
-
-1 Les contributions à la culture ne sont allouées que si:
+pour le calcul des déductions.12
 
 5
 6
@@ -117,44 +112,49 @@ Conditions11
 10
 11
 12
-13
 
 2
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+RS 916.151.1
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3809).
+Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5821).
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5821).
+RS 910.13
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 885).
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 885).
+
+Contributions à la culture des champs
+
+Art. 2
+
+910.17
+
+Conditions13
+
+1 Les contributions à la culture ne sont allouées que si:
+
 a.
 
-...12
+...14
 
 b.
 
 l’exploitant fournit les prestations écologiques requises, conformément au
-titre 1, chapitre 3, de l’ordonnance du 7 décembre 1998 sur les paiements directs versés à l’agriculture13;
+titre 1, chapitre 3, de l’ordonnance du 7 décembre 1998 sur les paiements directs versés à l’agriculture15;
 
-RS 916.151.1
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3809).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3809).
-RS 910.13
-Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 885).
-Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 885).
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6175).
-Abrogée par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5345).
-RS 910.13
-
-Contributions à la culture des champs
-
-910.17
-
-c.14 les besoins en travail de l’exploitation représentent au moins 0,25 unité de
+c.16 les besoins en travail de l’exploitation représentent au moins 0,25 unité de
 main-d’oeuvre standard;
-d.15 50 % au moins des travaux à effectuer dans l’exploitation sont accomplis par
+d.17 50 % au moins des travaux à effectuer dans l’exploitation sont accomplis par
 la main-d’œuvre de l’exploitation; le calcul se fonde sur le budget, édition
 1996, de la Station fédérale de recherches en économie et technologie agricoles de Tänikon.
-2 ...16
+2 ...18
 
 Art. 3
 
@@ -175,12 +175,44 @@ les parcelles ou parties de parcelles fortement envahies par des mauvaises
 herbes posant des problèmes, telles que le rumex, le chardon des champs, le
 chiendent ou la folle avoine;
 
-d.17 les surfaces affectées aux cultures de colza, soja, tournesol, courges à huile,
+d.19 les surfaces affectées aux cultures de colza, soja, tournesol, courges à huile,
 lin, féveroles, pois protéagineux et lupins, qui ne sont pas récoltées à maturité pour la graine;
-e.18 les surfaces affectées à la culture de plantes à fibres, qui ne sont pas récoltées
+e.20 les surfaces affectées à la culture de plantes à fibres, qui ne sont pas récoltées
 à maturité;
-f.19 les surfaces affectées à la culture de courges à huile, qui ne sont pas battues
+f.21 les surfaces affectées à la culture de courges à huile, qui ne sont pas battues
 sur le champ.
+13
+14
+15
+16
+17
+18
+19
+20
+21
+
+Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6175).
+Abrogée par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5345).
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5345).
+Introduite par le ch. I de l’O du 26 nov. 2003 (RO 2003 5345). Nouvelle teneur selon le
+ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er janv. 2001 (RO 2001 250).
+Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6175)
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3809).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 3809).
+Introduite par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er janv. 2001
+(RO 2001 250).
+
+3
+
+910.17
+
+Agriculture
+
 Art. 4
 
 Limite d’âge
@@ -194,30 +226,6 @@ plus jeune est déterminant.
 3 Dans le cas des communautés d’exploitation, l’exploitation membre dont l’exploi-
 
 tant a atteint la limite d’âge perd son droit aux contributions.
-
-14
-15
-16
-17
-18
-19
-
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5345).
-Introduite par le ch. I de l’O du 26 nov. 2003 (RO 2003 5345). Nouvelle teneur selon le
-ch. I de l’O du 10 janv. 2001 (RO 2001 250).
-Abrogé par le ch. I de l’O du 14 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6175)
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3809).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 3809).
-Introduite par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
-
-3
-
-910.17
-
-Agriculture
 
 Section 2
 
@@ -244,11 +252,11 @@ c.
 
 si les requêtes qui sont déposées via Internet peuvent être munies d’une
 signature électronique qualifiée au sens de l’art. 2, let. c, de la loi du
-19 décembre 2003 sur la signature électronique20.21
+19 décembre 2003 sur la signature électronique22.23
 
 2 En complément aux données portant sur les structures des exploitations, prévues
 
-dans l’ordonnance du 7 décembre 1998 sur les données agricoles22, l’exploitant
+dans l’ordonnance du 7 décembre 1998 sur les données agricoles24, l’exploitant
 indique, entre le 15 avril et le 15 mai, à l’autorité désignée par son canton de domicile:
 a.
 
@@ -256,9 +264,16 @@ les parcelles affectées aux cultures donnant droit aux contributions à la cult
 
 b.
 
-les paiements directs de l’UE perçus au titre des surfaces exploitées par tradition dans la zone limitrophe étrangère, pour l’année précédente.23
+les paiements directs de l’UE perçus au titre des surfaces exploitées par tradition dans la zone limitrophe étrangère, pour l’année précédente.25
 
 3 Le canton peut:
+
+22
+23
+24
+25
+
+4
 
 a.
 
@@ -267,24 +282,6 @@ fixer un délai d’inscription à l’intérieur de la période prévue à l’
 b.
 
 exiger à l’avance des indications concernant des mesures particulières.
-
-Art. 6
-
-Retrait de la demande
-
-1 Le requérant qui ne remplit plus les conditions et les charges liées à l’octroi des
-
-contributions à la culture est tenu de retirer sans délai sa demande de contributions.
-2 Avant de prendre des mesures entraînant le non-respect des conditions et des char-
-
-ges précitées, il est tenu d’en informer par écrit l’autorité compétente.
-
-20
-21
-22
-23
-
-4
 
 RS 943.03
 Introduit par le ch. II 2 de l'O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
@@ -295,9 +292,19 @@ Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1
 
 Contributions à la culture des champs
 
-Art. 724
+Art. 6
 
 910.17
+
+Retrait de la demande
+
+1 Le requérant qui ne remplit plus les conditions et les charges liées à l’octroi des
+
+contributions à la culture est tenu de retirer sans délai sa demande de contributions.
+2 Avant de prendre des mesures entraînant le non-respect des conditions et des char-
+
+ges précitées, il est tenu d’en informer par écrit l’autorité compétente.
+Art. 726
 
 Contrôles
 
@@ -309,7 +316,7 @@ sans préavis.
 2 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
 
 ves aux contrôles sont régis par l’ordonnance du 26 octobre 2011 sur la coordination
-des contrôles25.26
+des contrôles27.28
 3 Le service de contrôle vérifie les données fournies par l’exploitant, contrôle le
 
 mode d’exploitation et apprécie l’état des cultures avant la récolte.
@@ -338,6 +345,10 @@ Versement des contributions et décompte
 
 1 Le canton:
 
+26
+27
+28
+
 a.
 
 fixe le montant des contributions et procède à leur versement;
@@ -346,21 +357,6 @@ b.
 
 établit, par mesure, une liste récapitulative (liste de paiements) couvrant
 l’ensemble du territoire cantonal;
-
-c.
-
-remet chaque année à l’office les listes de paiements sur des supports électroniques;
-
-d.
-
-adresse à l’office les décomptes définitifs de toutes les contributions jusqu’au 1er mars de l’année suivante.
-
-2 Les contributions qui n’ont pu être versées sont prescrites après cinq ans. Le canton
-
-les rembourse à l’office.
-24
-25
-26
 
 Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6175).
@@ -374,6 +370,17 @@ contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 
 Agriculture
 
+c.
+
+remet chaque année à l’office les listes de paiements sur des supports électroniques;
+
+d.
+
+adresse à l’office les décomptes définitifs de toutes les contributions jusqu’au 1er mars de l’année suivante.
+
+2 Les contributions qui n’ont pu être versées sont prescrites après cinq ans. Le canton
+
+les rembourse à l’office.
 3 L’office édicte des directives pour l’établissement des listes de paiements et fixe,
 
 en collaboration avec les cantons, les modalités techniques et organisationnelles de
@@ -386,8 +393,8 @@ Chapitre 2
 
 Contributions à la transformation
 
-Art. 927
-Art. 1028
+Art. 929
+Art. 1030
 
 Transformation par les installations pilotes et les installations
 de démonstration
@@ -412,38 +419,35 @@ lancement de ces systèmes sur le marché se justifie du point de vue économiqu
 2bis La reconnaissance comme installations pilotes et installations de démonstration
 est prononcée pour une durée de trois ans. Dans des cas justifiés, elle pourra être
 prolongée de deux ans au plus, le taux des contributions appliqué antérieurement
-étant alors réduit d’un tiers au moins.29
+étant alors réduit d’un tiers au moins.31
 2ter Il est alloué, par installation pilote et par installation de démonstration, une
 
-contribution à la transformation maximale de 400 000 francs par an.30
-3 Les matières premières renouvelables servant à l’alimentation des hommes ou des
-
-animaux ne donnent pas droit aux contributions. Celles-ci ne sont toutefois pas
-limitées si les sous-produits issus de la transformation sont utilisés comme aliments
-pour animaux.
-4 ...31
-
-27
-28
+contribution à la transformation maximale de 400 000 francs par an.32
 29
 30
 31
+32
 
 6
 
-Abrogé par le ch. I de l’O du 25 juin 2008, avec effet au 1er juillet 2009 (RO 2008 3809).
+Abrogé par le ch. I de l’O du 25 juin 2008, avec effet au 1er juil. 2009 (RO 2008 3809).
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2507).
-Introduit par le ch. I de l’O du 14 nov. 2007; selon le ch. III al. 2, entre en vigueur
-le 1er juillet 2009 (RO 2007 6175).
-Introduit par le ch. I de l’O du 14 nov. 2007; selon le ch. III al. 2, entre en vigueur
-le 1er juillet 2009 (RO 2007 6175).
-Abrogé par le ch. I de l’O du 25 juin 2008, avec effet au 1er juillet 2009 (RO 2008 3809).
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er juil. 2009 selon le
+ch. III al. 2 (RO 2007 6175).
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er juil. 2009 selon le
+ch. III al. 2 (RO 2007 6175).
 
 Contributions à la culture des champs
 
 910.17
 
+3 Les matières premières renouvelables servant à l’alimentation des hommes ou des
+
+animaux ne donnent pas droit aux contributions. Celles-ci ne sont toutefois pas
+limitées si les sous-produits issus de la transformation sont utilisés comme aliments
+pour animaux.
+4 ...33
 5 L’office verse les contributions pour la biomasse produite sur la surface agricole
 
 utile. Le montant est de:
@@ -456,7 +460,7 @@ b.
 
 17 centimes par kWh d’énergie produite à partir de la biomasse, dans la
 mesure où il s’agit d’un autre agent énergétique que l’éthanol pur, l’huile
-brute ou le biodiesel.32
+brute ou le biodiesel.34
 
 Art. 11
 
@@ -465,7 +469,7 @@ Surfaces à l’étranger
 Des contributions à la transformation sont également allouées pour les récoltes des
 surfaces exploitées par tradition dans la zone limitrophe étrangère, pour celles des
 surfaces cultivées dans l’enclave de Büsingen et dans la principauté du Liechtenstein.
-Art. 11a33
+Art. 11a35
 Art. 12
 
 Enregistrements
@@ -479,39 +483,33 @@ b.
 
 des quantités et des acquéreurs des produits transformés.
 
-Art. 12a34
-Art. 1335
+Art. 12a36
+Art. 1337
 
 Demandes
 
 1 Les installations pilotes ou installations de démonstration doivent déposer leur
 
 demande de reconnaissance à l’office au plus tard le 1er février de l’année où elles
-font valoir des contributions.36
-2 ...37
-3 Les demandes de contributions visées à l’art. 10, al. 5, doivent être présentées à
-
-l’office au plus tard quatre mois après la transformation des matières premières
-renouvelables.
-
-32
+font valoir des contributions.38
 33
 34
 35
 36
 37
+38
 
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er juillet 2009
+Abrogé par le ch. I de l’O du 25 juin 2008, avec effet au 1er juil. 2009 (RO 2008 3809).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er juil. 2009
 (RO 2008 3809).
 Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 250). Abrogé par le ch. I de l’O du
-25 juin 2008, avec effet au 1er juillet 2009 (RO 2008 3809).
+25 juin 2008, avec effet au 1er juil. 2009 (RO 2008 3809).
 Introduit par le ch. I de l’O du 21 sept. 2001 (RO 2001 2507). Abrogé par le ch. I de l’O
-du 25 juin 2008, avec effet au 1er juillet 2009 (RO 2008 3809).
+du 25 juin 2008, avec effet au 1er juil. 2009 (RO 2008 3809).
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2507).
 Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4829).
-Abrogé par le ch. I de l’O du 25 juin 2008, avec effet au 1er juillet 2009 (RO 2008 3809).
 
 7
 
@@ -519,6 +517,11 @@ Abrogé par le ch. I de l’O du 25 juin 2008, avec effet au 1er juillet 2009 (R
 
 Agriculture
 
+2 ...39
+3 Les demandes de contributions visées à l’art. 10, al. 5, doivent être présentées à
+
+l’office au plus tard quatre mois après la transformation des matières premières
+renouvelables.
 4 Si la demande est incomplète ou erronée, l’autorité compétente accorde un délai
 
 supplémentaire de trois jours ouvrables pour la rectifier.
@@ -528,7 +531,7 @@ que l’original parvienne à l’office le jour ouvrable suivant l’échéance
 foi, en la matière, la date et l’heure de transmission imprimées sur la télécopie ou la
 date et l’heure de réception apparaissant sur le formulaire de saisie Internet. Le
 timbre postal fait foi ou, en cas de remise en mains propres, l’indication de la date de
-réception.38
+réception.40
 
 Chapitre 3
 
@@ -567,9 +570,25 @@ exécutoire.
 2 En cas de violation intentionnelle ou répétée des prescriptions, les cantons peuvent
 
 refuser l’octroi de contributions pendant deux à cinq ans au maximum.
-3 La réduction des contributions est fixée à l’annexe.39
+3 La réduction des contributions est fixée à l’annexe.41
 
-Art. 1540
+39
+40
+41
+
+8
+
+Abrogé par le ch. I de l’O du 25 juin 2008, avec effet au 1er juil. 2009 (RO 2008 3809).
+Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4829).
+Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6175).
+
+Contributions à la culture des champs
+
+Art. 1542
+
+910.17
 
 Notification des décisions
 
@@ -578,53 +597,39 @@ Notification des décisions
 mande uniquement.
 2 Les cantons notifient à l’office leurs décisions sur recours.
 
-38
-39
-40
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 8 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4829).
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6175).
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2507).
-
-Contributions à la culture des champs
-
 Chapitre 4
 
 Dispositions finales
 
-Art. 1641
+Art. 1643
 
 Exécution
 
-910.17
-
 1 L’office est chargé d’exécuter la présente ordonnance dans la mesure où cette tâche
 
-n’incombe pas aux cantons.42
+n’incombe pas aux cantons.44
 2 Il surveille l’exécution de la présente ordonnance par les cantons et par l’organisa-
 
 tion mandatée.
-Art. 1743
+Art. 1745
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-41
 42
 43
+44
+45
 
 Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2507).
-Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er juillet 2009
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+Nouvelle teneur selon le ch. I de l’O du 25 juin 2008, en vigueur depuis le 1er juil. 2009
 (RO 2008 3809).
-Abrogé par le ch. II 2 de l'O du 6 mai 2009, avec effet au 1er janv. 2009 (RO 2009 2575).
+Abrogé par le ch. II 2 de l’O du 6 mai 2009, avec effet au 1er janv. 2009 (RO 2009 2575).
 
 9
 
@@ -632,7 +637,7 @@ Abrogé par le ch. II 2 de l'O du 6 mai 2009, avec effet au 1er janv. 2009 (RO 2
 
 Agriculture
 
-Annexe44
+Annexe46
 (art. 14)
 
 Réduction des contributions
@@ -692,7 +697,7 @@ Celui qui donne, intentionnellement ou par négligence, des indications fausses
 (p. ex. fausse déclaration concernant les cultures ou les variétés) est exclu des
 contributions liées à la mesure pendant l’année en cours et l’année suivante.
 
-44
+46
 
 10
 
