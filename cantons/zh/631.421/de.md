@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.421"
 title: "Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/121646/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121649/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21981"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Tarife für quellensteuerpflichtige Arbeitnehmer/innen
 Verordnung der Finanzdirektion
 über die Tarife für quellensteuerpflichtige
 Arbeitnehmerinnen und Arbeitnehmer
-(vom 22. Dezember 2011)1
+(vom 12. November 2012)1
 Die Finanzdirektion,
 gestützt auf §§ 89 und 90 des Steuergesetzes vom 8. Juni 19972,
 verfügt:
@@ -36,15 +36,14 @@ und Unterstützungen.
 a. der Abzug für Kinder, deren Unterhalt die steuerpflichtige Person
 bestreitet, sofern sie entweder minderjährig sind oder noch in der
 beruflichen Ausbildung stehen,
-b. der Abzug für erwerbsunfähige oder beschränkt erwerbsfähige
-Personen, die von der steuerpflichtigen Person unterhalten oder in
+b. der Abzug für erwerbsunfähige oder beschränkt erwerbsfähige Personen, die von der steuerpflichtigen Person unterhalten oder in
 erheblichem Masse unterstützt werden,
 c. die Versicherungsprämien in Form von Beiträgen an die Altersund Hinterlassenenvorsorge, an die Invalidenversicherung, an die
 Erwerbsausfallordnung, an die Arbeitslosenversicherung, an die
 berufliche Vorsorge sowie an die Nichtbetriebsunfallversicherung,
 d. pauschalisierte Abzüge für die Berufskosten,
 
-1. 4. 12 - 76
+1. 1. 13 - 79
 
 1
 
@@ -52,7 +51,7 @@ d. pauschalisierte Abzüge für die Berufskosten,
 
 Tarife für quellensteuerpflichtige Arbeitnehmer/innen
 
-e. die Abzüge für Einlagen und Prämien für die Lebens- und Krankenversicherung sowie für Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihm unterhaltenen Personen.
+e. die Abzüge für Einlagen und Prämien für die Lebens- und Krankenversicherung sowie für Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr unterhaltenen Personen.
 c. Kirchensteuer
 
 § 3. Für kirchensteuerpflichtige Personen werden Quellensteuertarife A, B und C mit Kirchensteuer und für nicht kirchensteuerpflichtige Personen Quellensteuertarife A, B und C ohne Kirchensteuer
@@ -69,10 +68,8 @@ a. Tarif D
 § 5. 1 Der Tarif D ist anwendbar für Nebenerwerbstätigkeiten
 und für Ersatzeinkünfte, die von Versicherern zusätzlich zum Erwerbseinkommen oder nicht nach Massgabe des versicherten Verdienstes
 ausbezahlt werden.
-2 Als Nebenerwerb gilt eine Erwerbstätigkeit, wenn die wöchentliche
-Arbeitszeit weniger als 15 Stunden und die monatlichen Bruttoeinkünfte
-weniger als Fr. 2000 betragen, sofern die steuerpflichtige Person oder
-deren Ehegatte daneben weitere Einkünfte erzielen.
+2 Als Nebenerwerb gilt eine Erwerbstätigkeit, wenn die wöchentliche Arbeitszeit weniger als 15 Stunden und die monatlichen Bruttoeinkünfte weniger als Fr. 2000 betragen, sofern die steuerpflichtige
+Person oder deren Ehegatte daneben weitere Einkünfte erzielen.
 3 Die Quellensteuer nach Tarif D beträgt 10% der steuerbaren
 Bruttoeinkünfte. Darin ist ein Bundessteueranteil von 1%, aber kein
 Kirchensteueranteil enthalten.
@@ -89,17 +86,16 @@ vereinfachten
 Abrechnungsverfahren
 
 § 7. Die Quellensteuer für ausländische Arbeitnehmende, die
-gemäss dem Bundesgesetz zur Bekämpfung der Schwarzarbeit4 im
-vereinfachten Abrechnungsverfahren besteuert werden, beträgt 5%
-der steuerbaren Bruttoeinkünfte. Darin ist ein Bundessteueranteil von
+gemäss dem Bundesgesetz zur Bekämpfung der Schwarzarbeit4 im vereinfachten Abrechnungsverfahren besteuert werden, beträgt 5% der
+steuerbaren Bruttoeinkünfte. Darin ist ein Bundessteueranteil von
 0,5%, aber kein Kirchensteueranteil enthalten.
-§ 8. Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+§ 8. Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 Inkrafttreten
 
 1
 
-OS 67, 22; Begründung siehe ABl 2012, 16.
+OS 67, 630; Begründung siehe ABl 2012-11-23.
 LS 631.1.
 3 LS 631.41.
 4 SR 822.41.
@@ -124,6 +120,6 @@ Postfach
 8090 Zürich
 bezogen oder unter www.steueramt.zh.ch eingesehen werden.
 
-1. 4. 12 - 76
+1. 1. 13 - 79
 
 3
