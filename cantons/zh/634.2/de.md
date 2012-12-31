@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "634.2"
 title: "Verordnung über die Rückerstattung der Verrechnungssteuer"
 lang: "de"
-version: "2010-08-01"
-source: "https://zh.odat.ch/cc/634.2-070.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/634.2-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22999"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -59,7 +59,7 @@ Unterliegt der Antragsteller am 1. Januar des auf das Fälligkeitsjahr folgenden
 
 ###### § 7 Eintritt der Mündigkeit
 
-Der Rückerstattungsanspruch für das dem Eintritt der Mündigkeit vorangegangene Fälligkeitsjahr ist vom Inhaber der elterlichen Gewalt geltend zu machen.
+Der Rückerstattungsanspruch für das dem Eintritt der Volljährigkeit[^3] vorangegangene Fälligkeitsjahr ist vom Inhaber der elterlichen Gewalt geltend zu machen.
 
 ###### § 8 Antrag
 
@@ -120,7 +120,7 @@ Für das Verfahren, einschliesslich eines an den Entscheid anschliessenden Einsp
 
 ###### § 16 Grundsatz
 
-Ist eine vorzeitige Rückerstattung gemäss Art. 29 Absatz 3 Bundesgesetz über die Verrechnungssteuer[^3] zulässig, erfolgt die Rückerstattung, vorbehältlich der §§ 6 und 18 Abs. 2, in bar.
+Ist eine vorzeitige Rückerstattung gemäss Art. 29 Absatz 3 Bundesgesetz über die Verrechnungssteuer[^4] zulässig, erfolgt die Rückerstattung, vorbehältlich der §§ 6 und 18 Abs. 2, in bar.
 
 ###### § 17 Zuständigkeit
 
@@ -140,7 +140,7 @@ Ist eine vorzeitige Rückerstattung gemäss Art. 29 Absatz 3 Bundesgesetz über 
 
 <sup>1</sup> Beanstandet die Eidgenössische Steuerverwaltung eine Rückerstattung durch den Kanton und kürzt sie vorsorglich den Anspruch des Kantons, fordert das kantonale Steueramt innert sechs Monaten seit der vorläufigen Kürzung mit besonderem Entscheid die zu Unrecht zurückerstattete Verrechnungssteuer vom seinerzeitigen Antragsteller zurück.
 
-<sup>2</sup> Das dem Kanton zustehende Recht zur Klage beim Bundesgericht gegen eine vorsorgliche Kürzung der Eidgenössischen Steuerverwaltung wird durch das kantonale Steueramt ausgeübt.[^4]
+<sup>2</sup> Das dem Kanton zustehende Recht zur Klage beim Bundesgericht gegen eine vorsorgliche Kürzung der Eidgenössischen Steuerverwaltung wird durch das kantonale Steueramt ausgeübt.[^5]
 
 # V. Schlussbestimmungen
 
@@ -149,7 +149,7 @@ Ist eine vorzeitige Rückerstattung gemäss Art. 29 Absatz 3 Bundesgesetz über 
 <sup>1</sup> Die Verordnung über die Rückerstattung der Verrechnungssteuer vom 13. Oktober 1966 findet noch Anwendung auf Rückerstattungsansprüche für:
 
 - a. die Fälligkeitsjahre bis und mit 1997,
-- b. das Fälligkeitsjahr 1998, soweit eine vorzeitige Rückerstattung gemäss Art. 29 Abs. 3 Bundesgesetz über die Verrechnungssteuer[^3] zulässig ist.
+- b. das Fälligkeitsjahr 1998, soweit eine vorzeitige Rückerstattung gemäss Art. 29 Abs. 3 Bundesgesetz über die Verrechnungssteuer[^4] zulässig ist.
 
 <sup>2</sup> Auch in den Fällen gemäss Absatz 1 gilt für das Verfahren nach dem 1. Januar 1999 § 13.
 
@@ -157,12 +157,13 @@ Ist eine vorzeitige Rückerstattung gemäss Art. 29 Absatz 3 Bundesgesetz über 
 
 ###### § 21 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bund[^5] am 1. Januar 1999 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung durch den Bund[^6] am 1. Januar 1999 in Kraft.
 
 <sup>2</sup> Die Verordnung über die Rückerstattung der Verrechnungssteuer vom 13. Oktober 1966 wird auf den gleichen Zeitpunkt aufgehoben.
 
 [^1]: OS 54, 548.
 [^2]: LS 631.1.
-[^3]: SR 642.21.
-[^4]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 472; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^5]: Vom Bund genehmigt am 9. April 1998.
+[^3]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 614; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^4]: SR 642.21.
+[^5]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 472; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^6]: Vom Bund genehmigt am 9. April 1998.
