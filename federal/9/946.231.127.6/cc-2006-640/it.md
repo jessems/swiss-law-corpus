@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordinanza del 25 ottobre 2006 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2012-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20120519/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20120519-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica popolare democratica di Corea
-del 25 ottobre 2006 (Stato 19 maggio 2012)
+del 25 ottobre 2006 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -50,16 +50,16 @@ RS 946.231
 S/RES/1718 (2006) e S/RES/1874 (2009); accessibile al seguente indirizzo elettronico
 dell’ONU: www.un.org/documents/scres.htm
 3
-Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 2 lug. 2009
+Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 2 lug. 2009
 (RU 2009 3179).
 4
-Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 2 lug. 2009
+Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 2 lug. 2009
 (RU 2009 3179).
 5
-Nuovo testo giusta il n. I dell'O del 1° lug. 2009, in vigore dal 2 lug. 2009
+Nuovo testo giusta il n. I dell’O del 1° lug. 2009, in vigore dal 2 lug. 2009
 (RU 2009 3179).
 6
-Introdotto dal n. I dell'O del 1° lug. 2009, in vigore dal 2 lug. 2009 (RU 2009 3179).
+Introdotto dal n. I dell’O del 1° lug. 2009, in vigore dal 2 lug. 2009 (RU 2009 3179).
 1
 2
 
@@ -128,7 +128,7 @@ blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
 l’utilizzazione degli averi, fatte salve le normali operazioni amministrative
 effettuate dagli istituti finanziari;
 
-Introdotto dal n. I dell'O del 1° lug. 2009, in vigore dal 2 lug. 2009 (RU 2009 3179).
+Introdotto dal n. I dell’O del 1° lug. 2009, in vigore dal 2 lug. 2009 (RU 2009 3179).
 RS 946.202
 RS 514.51
 
@@ -266,7 +266,7 @@ Grafite progettata o specifica per uso in macchine per elettroerosione.
 
 Fibra para-aramidica (Kevlar e simili), filati e nastri.
 
-Nuovo testo giusta il n. I dell'O del DFE del 27 lug. 2009, in vigore dal 30 lug. 2009
+Nuovo testo giusta il n. I dell’O del DEFR del 27 lug. 2009, in vigore dal 30 lug. 2009
 (RU 2009 3857).
 RS 946.202.1. L’all. 2 è disponibile sul sito Internet della SECO: www.seco.admin.ch
 (Temi > Politica economica esterna > Controlli delle esportazioni > Prodotti industriali
@@ -425,7 +425,7 @@ facilities. The GBAE has held
 
 14
 
-Nuovo testo giusta il n. I dell'O del DFE del 16 mag. 2012, in vigore dal 19 mag. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 16 mag. 2012, in vigore dal 19 mag. 2012
 (RU 2012 2875).
 
 7
@@ -952,7 +952,7 @@ General Bureau of Atomic Energy
 
 15
 
-Nuovo testo giusta il n. I dell'O del DFE del 27 lug. 2009, in vigore dal 30 lug. 2009
+Nuovo testo giusta il n. I dell’O del DEFR del 27 lug. 2009, in vigore dal 30 lug. 2009
 (RU 2009 3857).
 
 13

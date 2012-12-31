@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/640"
 title: "Ordonnance du 25 octobre 2006 instituant des mesures à l'encontre de la République populaire démocratique de Corée"
 lang: "fr"
-version: "2012-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20120519/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20120519-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/640/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-640-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 populaire démocratique de Corée
-du 25 octobre 2006 (Etat le 19 mai 2012)
+du 25 octobre 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -54,13 +54,13 @@ RS 946.231
 S/RES/1718 (2006) et S/RES/1874 (2009); accessibles sur le site de l’ONU à l’adresse:
 www.un.org/french/documents/scres.htm.
 3
-Nouvelle teneur selon le ch. I de l'O du 1er juillet 2009, en vigueur depuis le 2 juillet 2009
+Nouvelle teneur selon le ch. I de l'O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
 (RO 2009 3179).
 4
-Nouvelle teneur selon le ch. I de l'O du 1er juillet 2009, en vigueur depuis le 2 juillet 2009
+Nouvelle teneur selon le ch. I de l'O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
 (RO 2009 3179).
 5
-Nouvelle teneur selon le ch. I de l'O du 1er juillet 2009, en vigueur depuis le 2 juillet 2009
+Nouvelle teneur selon le ch. I de l'O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
 (RO 2009 3179).
 
 1
@@ -121,9 +121,9 @@ créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les
 options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes
 ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution
-Introduit par le ch. I de l'O du 1er juillet 2009, en vigueur depuis le 2 juillet 2009
+Introduit par le ch. I de l'O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
 (RO 2009 3179).
-Introduit par le ch. I de l'O du 1er juillet 2009, en vigueur depuis le 2 juillet 2009
+Introduit par le ch. I de l'O du 1er juil. 2009, en vigueur depuis le 2 juil. 2009
 (RO 2009 3179).
 RS 946.202
 RS 514.51
@@ -270,8 +270,8 @@ Graphite conçu ou prévu pour l’utilisation dans des machines à décharge
 
 Fibres para-aramide (Kevlar et similaires), filaments et bandes.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 27 juillet 2009, en vigueur depuis le
-30 juillet 2009 (RO 2009 3857).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 27 juil. 2009, en vigueur depuis le
+30 juil. 2009 (RO 2009 3857).
 RS 946.202.1. L’annexe 2 peut être consultée sur le site du SECO à l’adresse:
 www.seco.admin.ch (Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels [Dual-Use] > Bases légales/Listes des biens).
@@ -405,7 +405,7 @@ missile programme.
 
 14
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 16 mai 2012, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 16 mai 2012, en vigueur depuis le
 19 mai 2012 (RO 2012 2875).
 
 7
@@ -956,8 +956,8 @@ items needed for the
 uranium enrichment
 program.
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 27 juillet 2009, en vigueur depuis le
-30 juillet 2009 (RO 2009 3857).
+Nouvelle teneur selon le ch. I de l'O du DEFR du 27 juil. 2009, en vigueur depuis le
+30 juil. 2009 (RO 2009 3857).
 
 13
 
