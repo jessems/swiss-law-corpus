@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/739/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1095/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ämterzuteilung
 
-Vom 9. Dezember 1998 (Stand 1. Januar 2012)
+Vom 9. Dezember 1998 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -37,6 +37,7 @@ beschliesst:
 - 6. Amt für Denkmalpflege und Archäologie
 - 7. \* Amt für Wald und Wild
 - 8. \* …
+- 9. \* Amt für Kindes- und Erwachsenenschutz
 
 ###### § 3 \* Direktion für Bildung und Kultur
 
@@ -167,6 +168,7 @@ GS 26, 251
 | 07.12.2010 | 01.01.2011 | § 6 Abs. 1, 4. | geändert | GS 30, 795 |
 | 08.03.2011 | 01.01.2012 | § 2 Abs. 1, 7. | geändert | GS 31, 71 |
 | 08.03.2011 | 01.01.2012 | § 2 Abs. 1, 8. | aufgehoben | GS 31, 71 |
+| 27.11.2012 | 01.01.2013 | § 2 Abs. 1, 9. | eingefügt | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -178,6 +180,7 @@ GS 26, 251
 | § 2 Abs. 1, 4. | 29.08.2006 | 01.01.2007 | aufgehoben | GS 28, 771 |
 | § 2 Abs. 1, 7. | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 2 Abs. 1, 8. | 08.03.2011 | 01.01.2012 | aufgehoben | GS 31, 71 |
+| § 2 Abs. 1, 9. | 27.11.2012 | 01.01.2013 | eingefügt | GS 31, 687 |
 | § 3 | 10.07.2007 | 01.08.2007 | totalrevidiert | GS 29, 279 |
 | § 4 Abs. 1, 5. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
 | § 4 Abs. 1, 6. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
