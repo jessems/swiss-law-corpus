@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Ordinanza del 19 novembre 2003 sul settore dei politecnici federali (Ordinanza sul settore dei PF)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul settore dei politecnici federali
 414.110.3
 
 (Ordinanza sul settore dei PF)
-del 19 novembre 2003 (Stato 1° gennaio 2008)
+del 19 novembre 2003 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 39 capoverso 2 della legge del 4 ottobre 19911 sui PF,
@@ -89,7 +89,7 @@ sono rette dall’articolo 2 capoversi 1 e 3 e dall’articolo 3 dell’ordinanz
 stabiliti nell’articolo 21 della legge federale del 20 dicembre 19463 su l’assicurazione
 per la vecchiaia e per i superstiti (LAVS). In casi eccezionali il Consiglio federale può,
 con il consenso del presidente, prolungare il rapporto di lavoro.
-3 ...4
+3 …4
 4 Lo
 
 stipendio è calcolato in base all’articolo 4 capoverso 1 dell’ordinanza del
@@ -109,11 +109,7 @@ livello strategico (supervisione strategica).
 2 La supervisione strategica riguarda in particolare il mandato di prestazioni e gli
 
 accordi sugli obiettivi.
-Art. 5
 
-Proposte
-
-Il Consiglio dei PF presenta proposte al Dipartimento federale dell’interno (Dipartimento), a destinazione del Consiglio federale, segnatamente in merito:
 2
 3
 4
@@ -123,13 +119,19 @@ Il Consiglio dei PF presenta proposte al Dipartimento federale dell’interno (D
 
 RS 172.220.111.6
 RS 831.10
-Abrogato dal n. I dell'O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6709).
+Abrogato dal n. I dell’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6709).
 RS 172.220.113
 
 Settore dei politecnici federali
 
+Art. 5
+
 414.110.3
 
+Proposte
+
+Il Consiglio dei PF presenta proposte al Dipartimento federale dell'economia, della
+formazione e della ricerca (DEFR)6, a destinazione del Consiglio federale, segnatamente in merito:
 a.
 
 alla pianificazione della Confederazione, per quanto interessi il settore dei PF;
@@ -153,7 +155,7 @@ la creazione e la soppressione di istituti di ricerca.
 
 Art. 6
 
-Indagini conoscitive6
+Indagini conoscitive7
 
 Prima di decidere sugli affari di cui all’articolo 5 lettere a, c ed e, il Consiglio dei PF
 consulta i PF e gli istituti di ricerca interessati, i gruppi di membri dei PF e le
@@ -168,11 +170,11 @@ istituti di ricerca
 
 1 Nella decisione di nomina, il Consiglio federale fissa la data di entrata in funzione.
 2 La costituzione e la fine del rapporto di lavoro sono rette dall’articolo 2 capoversi 1 e
-3 e dall’articolo 3 dell’ordinanza del 17 ottobre 20017 sulla durata della funzione.
+3 e dall’articolo 3 dell’ordinanza del 17 ottobre 20018 sulla durata della funzione.
 3 Il
 
 rapporto di lavoro termina con il raggiungimento dei limiti d’età stabiliti
-nell’articolo 21 LAVS8. In casi eccezionali il Consiglio federale può, con il consenso della persona interessata, prolungare il rapporto di lavoro.
+nell’articolo 21 LAVS9. In casi eccezionali il Consiglio federale può, con il consenso della persona interessata, prolungare il rapporto di lavoro.
 4 Lo
 
 stipendio è calcolato in base all’articolo 4 capoverso 1 dell’ordinanza del
@@ -180,29 +182,34 @@ stipendio è calcolato in base all’articolo 4 capoverso 1 dell’ordinanza del
 
 5 Per il resto, si applicano per analogia le prescrizioni dell’ordinanza del 15 marzo
 
-20019 sul personale del settore dei politecnici federali.
-6 In casi motivati, il Consiglio federale può assoggettare il rapporto di lavoro al
-
-Codice delle obbligazioni10.
+200110 sul personale del settore dei politecnici federali.
 
 6
+
 7
 8
 9
 10
 
-Nuovo testo giusta il n. I dell’O del 31 gen. 2007 (RU 2007 355).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo
+Nuovo testo giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° feb. 2007
+(RU 2007 355).
 RS 172.220.111.6
 RS 831.10
 RS 172.220.113
-RS 220
 
 3
 
 414.110.3
-Art. 811
 
 Scuola universitaria
+
+6 In casi motivati, il Consiglio federale può assoggettare il rapporto di lavoro al
+
+Codice delle obbligazioni11.
+Art. 812
 
 Diritto di presentare proposte
 
@@ -218,7 +225,7 @@ delle direzioni delle scuole o degli istituti di ricerca
 istituti di ricerca stabilisce che il venir meno di una collaborazione proficua con il
 presidente della scuola o il direttore dell’istituto di ricerca costituisce un motivo di
 disdetta ordinaria ai sensi dell’articolo 12 capoverso 6 lettera f della legge del
-24 marzo 200012 sul personale federale (LPers).
+24 marzo 200013 sul personale federale (LPers).
 2 Prima di decidere, il Consiglio dei PF sente la persona interessata.
 3 Se il rapporto di lavoro è stato disdetto per il motivo di cui al capoverso 1, può essere
 accordata un’indennità conformemente all’articolo 19 capoverso 5 LPers. L’indennità
@@ -230,9 +237,9 @@ Art. 10
 Preparazione del mandato di prestazioni
 (art. 33 legge sui PF)
 
-1 Il Dipartimento elabora il mandato di prestazioni. Il presidente del Consiglio dei
+1 Il DEFR elabora il mandato di prestazioni. Il presidente del Consiglio dei PF viene
 
-PF viene coinvolto nella preparazione del mandato di prestazioni.
+coinvolto nella preparazione del mandato di prestazioni.
 2 Dopo aver consultato i PF e gli istituti di ricerca, il Consiglio dei PF esprime il suo
 
 parere sul progetto di mandato di prestazione.
@@ -241,13 +248,27 @@ Art. 11
 Modifica del mandato di prestazioni
 (art. 33 cpv. 5 legge sui PF)
 
-1 Il Consiglio dei PF può proporre al Dipartimento modifiche al mandato di presta-
-
-zioni.
+1 Il Consiglio dei PF può proporre al DEFR modifiche al mandato di prestazioni.
 2 Alle modifiche al mandato di prestazioni si applicano per analogia le disposizioni
 
 dell’articolo 10.
+
+11
+12
+13
+
+4
+
+RS 220
+Nuovo testo giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° feb. 2007
+(RU 2007 355).
+RS 172.220.1
+
+Settore dei politecnici federali
+
 Art. 12
+
+414.110.3
 
 Accordi sugli obiettivi e ripartizione dei mezzi finanziari
 (art. 33a legge sui PF)
@@ -256,19 +277,6 @@ Accordi sugli obiettivi e ripartizione dei mezzi finanziari
 
 il Consiglio dei PF stipula con i PF e gli istituti di ricerca accordi quadriennali sugli
 obiettivi. Per la stipulazione degli accordi, il Consiglio dei PF si fonda sulla sua
-
-11
-12
-
-4
-
-Nuovo testo giusta il n. I dell’O del 31 gen. 2007 (RU 2007 355).
-RS 172.220.1
-
-Settore dei politecnici federali
-
-414.110.3
-
 pianificazione strategica e sui piani di sviluppo approvati dei PF e degli istituti di
 ricerca. In caso di disaccordo, la decisione compete al Consiglio dei PF.
 2 Nell’ambito degli accordi sugli obiettivi si procede, entro il limite di spesa, alla
@@ -294,11 +302,11 @@ Art. 14
 Rapporto intermedio
 (art. 34a legge sui PF)
 
-1 Alla metà del periodo considerato dal mandato di prestazioni, il Dipartimento
+1 Alla metà del periodo considerato dal mandato di prestazioni, il DEFR effettua una
 
-effettua una valutazione intermedia globale dell’adempimento del mandato in base a
-valutazioni e ai rapporti annuali. In questo quadro il Dipartimento commissiona una
-valutazione a un gruppo internazionale e indipendente di esperti.
+valutazione intermedia globale dell’adempimento del mandato in base a valutazioni
+e ai rapporti annuali. In questo quadro il DEFR commissiona una valutazione a un
+gruppo internazionale e indipendente di esperti.
 2 I risultati del rapporto intermedio sono presi in considerazione per la definizione
 
 del mandato di prestazioni del periodo successivo.
@@ -315,7 +323,13 @@ e il consuntivo annuo consolidato.
 2 Il preventivo e il consuntivo del settore dei PF sono sottoposti per decisione alle
 
 Camere federali in allegato al preventivo e al consuntivo della Confederazione.
+
+5
+
+414.110.3
 Art. 16
+
+Scuola universitaria
 
 Struttura
 (art. 35 cpv. 1 legge sui PF)
@@ -333,11 +347,6 @@ il conto economico;
 c.
 
 il conto d’investimento;
-5
-
-414.110.3
-
-Scuola universitaria
 
 d.
 
@@ -392,7 +401,14 @@ L’Amministrazione federale delle finanze e il settore dei PF stipulano una con
 2 Il settore dei PF svolge i suoi pagamenti tramite conti gestiti da istituti finanziari di
 
 diritto pubblico o privato.
-Art. 19a13
+
+6
+
+Settore dei politecnici federali
+
+Art. 19a14
+
+414.110.3
 
 Gestione dei rischi
 
@@ -400,17 +416,6 @@ Gestione dei rischi
 2 Il Consiglio dei PF disciplina mediante istruzioni i principi della gestione dei
 
 rischi. Stabilisce in particolare:
-
-13
-
-6
-
-Introdotto dal n. I dell’O del 31 gen. 2007 (RU 2007 355).
-
-Settore dei politecnici federali
-
-414.110.3
-
 a.
 
 gli obiettivi della politica di gestione dei rischi e le responsabilità nella sua
@@ -439,7 +444,7 @@ capoverso 4 e disposizioni di leggi speciali.
 
 l’adempimento dei compiti stabiliti nella legislazione federale, il Consiglio dei PF,
 previa consultazione dell’Amministrazione federale delle finanze (AFF), propone al
-Dipartimento all’attenzione del Consiglio federale:
+DEFR all’attenzione del Consiglio federale:
 a.
 
 un adeguamento del mandato di prestazioni (art. 33 cpv. 5 legge PF); o
@@ -448,9 +453,10 @@ b.
 
 un aumento del contributo finanziario della Confederazione ed eventualmente del limite di spesa (art. 34b legge PF).
 
-5 Il Consiglio dei PF informa la Segreteria generale dei Dipartimento e l’AFF in caso
+5 Il Consiglio dei PF informa la Segreteria generale del DEFR e l’AFF in caso di
 
-di sviluppi importanti della situazione dei rischi e delle coperture assicurative relative ai PF e agli istituti di ricerca.
+sviluppi importanti della situazione dei rischi e delle coperture assicurative relative
+ai PF e agli istituti di ricerca.
 
 Sezione 6: Disposizioni finali
 Art. 20
@@ -465,23 +471,17 @@ Disposizioni transitorie
 1 Il 1° gennaio 2005 i beni mobili acquisiti prima del 1° gennaio 2000 saranno trasferiti
 
 gratuitamente al settore dei PF e diverranno proprietà dei PF e degli istituti di ricerca.
-2 Le disposizioni emanate in virtù dell’ordinanza del 6 dicembre 199914 sul settore
+2 Le disposizioni emanate in virtù dell’ordinanza del 6 dicembre 199915 sul settore
 
 dei PF restano in vigore fintanto che non saranno sostituite da nuove disposizioni
-emanate in virtù della modifica del 21 marzo 200315 della legge sui PF o della
+emanate in virtù della modifica del 21 marzo 200316 della legge sui PF o della
 presente ordinanza.
-3 Fino all’entrata in vigore dell’ordinanza del Consiglio dei PF sulla contabilità, si
 
-applicano sussidiariamente alla presente ordinanza le disposizioni della legislazione
-sulle finanze federali.
-Art. 22
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2004.
 14
 15
+16
 
+Introdotto dal n. I dell’O del 31 gen. 2007, in vigore dal 1° feb. 2007 (RU 2007 355).
 [RU 2000 198]
 RU 2003 4265
 
@@ -491,6 +491,21 @@ RU 2003 4265
 
 Scuola universitaria
 
+3 Fino all’entrata in vigore dell’ordinanza del Consiglio dei PF sulla contabilità, si
+
+applicano sussidiariamente alla presente ordinanza le disposizioni della legislazione
+sulle finanze federali.
+Art. 22
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2004.
+
+8
+
+Settore dei politecnici federali
+
+414.110.3
 Allegato
 (art. 20)
 
@@ -499,43 +514,32 @@ I
 Le seguenti ordinanze sono abrogate:
 1.
 
-Ordinanza del 6 dicembre 199916 sul settore dei PF,
+Ordinanza del 6 dicembre 199917 sul settore dei PF,
 
 2.
 
-Ordinanza del 13 gennaio 199317 sui PF,
+Ordinanza del 13 gennaio 199318 sui PF,
 
 3.
 
-Ordinanza del 13 gennaio 199318 sull’IFADPA,
+Ordinanza del 13 gennaio 199319 sull’IFADPA,
 
 4.
 
-Ordinanza IPS del 13 gennaio 199319,
+Ordinanza IPS del 13 gennaio 199320,
 
 5.
 
-Ordinanza del 13 gennaio 199320 sul FNP,
+Ordinanza del 13 gennaio 199321 sul FNP,
 
 6.
 
-Ordinanza del 13 gennaio 199321 sul LPMR.
+Ordinanza del 13 gennaio 199322 sul LPMR.
 
 II
 Le ordinanze qui appresso sono modificate come segue:
+…23
 
-1. Ordinanza del 25 novembre 199822 sull’organizzazione del Governo e
-dell’Amministrazione
-Allegato
-...
-
-2. Ordinanza del 14 dicembre 199823 sulla gestione immobiliare e la
-logistica della Confederazione
-Art. 6 cpv. 1 lett. b
-...
-Art. 15 cpv. 1 frase introduttiva
-...
-16
 17
 18
 19
@@ -544,36 +548,13 @@ Art. 15 cpv. 1 frase introduttiva
 22
 23
 
-8
-
 [RU 2000 198, 2001 2197 all. n. II 5]
 [RU 1993 832, 1995 3852]
 [RU 1993 842 1350]
 [RU 1993 845 1730, 1996 2129 n. II]
 [RU 1993 849]
 [RU 1993 853, 2002 1619]
-RS 172.010.1. La modifica qui appresso é inserita nell’O menzionata.
-RS 172.010.21. Le modifiche qui appresso sono inserite nell’O menzionata.
-
-Settore dei politecnici federali
-
-414.110.3
-
-Allegato
-...
-
-3. Ordinanza del 28 giugno 200024 sull’organizzazione del Dipartimento
-federale dell’interno
-Art. 13 cpv. 1
-...
-Art. 14 cpv. 2 lett. d e 3 lett. e
-...
-Art. 16
-...
-
-24
-
-RS 172.212.1. Le modifiche qui appresso sono inserite nell’O menzionata.
+Le mod. possono essere consultate alla RU 2001 1789.
 
 9
 
