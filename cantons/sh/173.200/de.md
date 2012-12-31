@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "173.200"
 title: "Justizgesetz"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/74706/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/74708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14810"
 format: "pdf"
 ---
@@ -589,6 +589,8 @@ Vorsitzende.
 Art. 35
 Zwangsmassnahmen
 
+12
+
 1
 Die Einzelrichterin oder der Einzelrichter des Kantonsgerichts ist
 Zwangsmassnahmengericht in der allgemeinen Strafrechtspflege
@@ -599,22 +601,18 @@ Leitung der Aussonderung von Informationen gemäss Art. 271 Abs.
 1)
 1 der Schweizerischen Strafprozessordnung .
 
-4.
-
-Verwaltungsrechtspflege
-
-Art. 36
-Ausländerrecht
-
-12
-
 Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
+4.
+
 173.200
 
-Die Einzelrichterin oder der Einzelrichter des Kantonsgerichts ist
+Verwaltungsrechtspflege
+
+Art. 36
+Die Einzelrichterin oder der Einzelrichter des Kantonsgerichts ist Ausländerrecht
 die richterliche Behörde gemäss Bundesgesetz über die Auslände8)
 rinnen und Ausländer .
 Art. 37
@@ -631,12 +629,14 @@ Obergericht
 Organisation
 
 Art. 38
-1 Das Obergericht besteht aus der Präsidentin oder dem PräsidenZusammenten, der Vizepräsidentin oder dem Vizepräsidenten und drei bis fünf setzung
+Das Obergericht besteht aus der Präsidentin oder dem Präsiden- Zusammenten, der Vizepräsidentin oder dem Vizepräsidenten und drei bis fünf setzung
 weiteren Mitgliedern sowie mindestens drei Ersatzmitgliedern.
 2 Der Kantonsrat legt nach Anhörung des Obergerichts die Stellenprozente des Gesamtgerichts fest.
+1
 
 Art. 39
-1 Das Obergericht organisiert sich selbst.
+1
+Das Obergericht organisiert sich selbst.
 Konstituierung
 2 Die Präsidentin oder der Präsident vertritt das Obergericht und die
 gesamte Justiz nach aussen, besorgt die Geschäftsleitung des
@@ -648,12 +648,10 @@ für die Beurteilung zuständig wäre, können Rechtsfälle von grundsätzlicher
 4 Das Gesamtgericht behandelt Gesuche um Überprüfung verwaltungsrechtlicher Vorschriften (abstrakte Normenkontrolle). Dabei
 beurteilt es auch Verwaltungsgerichtsbeschwerden, die zusammen
 mit dem Normenkontrollgesuch zur gleichen Sache erhoben werden.
-5 Dem Gesamtgericht obliegen die Verwaltungsgeschäfte, insbesondere:
-a) die Wahlen und weiteren personalrechtlichen Entscheide;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 13
 
@@ -661,6 +659,8 @@ Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
+5 Dem Gesamtgericht obliegen die Verwaltungsgeschäfte, insbesondere:
+a) die Wahlen und weiteren personalrechtlichen Entscheide;
 b) die Angelegenheiten, welche die Organisation und Verwaltung
 der Gerichte und der unterstellten Behörden betreffen;
 c) die allgemeine Aufsicht über die unterstellten Gerichte und weiteren Behörden mit Ausnahme der Beschwerdefälle;
@@ -678,33 +678,31 @@ Zivilrechtspflege
 Art. 40
 Einzige Instanz
 
-1
 Das Obergericht beurteilt die zivilrechtlichen Angelegenheiten, für
 die eine einzige kantonale Instanz zuständig ist.
-2 Sind diese Fälle im summarischen Verfahren zu beurteilen, so ist
+2
+Sind diese Fälle im summarischen Verfahren zu beurteilen, so ist
 für die Behandlung eine Einzelrichterin oder ein Einzelrichter zuständig. Jede Partei kann die Behandlung durch eine Kammer verlangen.
 3
 Die übrigen Fälle beurteilt das Obergericht in Kammern.
+1
 
 Art. 41
 Rechtsmittelinstanz
 
 14
 
-1
-Das Obergericht ist Berufungs- und Beschwerdeinstanz in der Zivilrechtspflege.
+Das Obergericht ist Berufungs- und Beschwerdeinstanz in der Zivilrechtspflege (einschliesslich Kindes- und Erwachsenenschutz30)
+recht).
 2 Im summarischen Verfahren werden die Rechtsmittel von einer
 Einzelrichterin oder einem Einzelrichter behandelt. Jede Partei
 kann die Behandlung durch eine Kammer verlangen.
 3
 Über ein Revisionsgesuch entscheidet eine Einzelrichterin oder
 ein Einzelrichter, wenn schon der frühere Entscheid von einer Einzelrichterin oder einem Einzelrichter beurteilt worden ist.
-4 Die übrigen Fälle beurteilt das Obergericht in Kammern.
-5
-Ist in der Hauptsache eine Kammer zuständig, so entscheidet die
-oder der Vorsitzende über die Bewilligung der vorzeitigen Vollstreckung oder den Aufschub der Vollstreckung des angefochtenen
-Entscheids und ordnet nötigenfalls sichernde Massnahmen oder
-eine Sicherheitsleistung an.
+4
+Die übrigen Fälle beurteilt das Obergericht in Kammern.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -712,14 +710,18 @@ Justizgesetz
 
 173.200
 
+5 Ist in der Hauptsache eine Kammer zuständig, so entscheidet die
+oder der Vorsitzende über die Bewilligung der vorzeitigen Vollstreckung oder den Aufschub der Vollstreckung des angefochtenen
+Entscheids und ordnet nötigenfalls sichernde Massnahmen oder
+eine Sicherheitsleistung an.
+
 Art. 42
-1
 Das Obergericht ist Beschwerde- und Revisionsinstanz in der na- Schiedsgetionalen Schiedsgerichtsbarkeit. Es behandelt die Fälle in Kam- richtsbarkeit
 mern.
-2
-Die Präsidentin oder der Präsident des Obergerichts ist zuständig
+2 Die Präsidentin oder der Präsident des Obergerichts ist zuständig
 für die Entgegennahme des Schiedsspruchs zur Hinterlegung und
 für die Bescheinigung der Vollstreckbarkeit.
+1
 
 3.
 
@@ -741,23 +743,18 @@ b) als Beschwerdeinstanz bei Beschwerden gegen Einstellungsverfügungen, in Rech
 Verwaltungsrechtspflege
 
 Art. 44
-1 Das Obergericht behandelt Verwaltungsgerichtsbeschwerden geKlagen und
+Das Obergericht behandelt Verwaltungsgerichtsbeschwerden ge- Klagen und
 Rechtsmittel
 gen:
 a) letztinstanzliche Entscheide kantonaler Verwaltungsbehörden;
 b) verwaltungsrechtliche Entscheide der ihm unterstellten Rechtspflegebehörden;
 c) letztinstanzliche Entscheide anerkannter Kirchen;
 d) Entscheide des Kantonsrats, soweit das Bundesrecht einen gerichtlichen Rechtsschutz auf kantonaler Ebene vorschreibt.
-2
-Das Obergericht behandelt als kantonales Versicherungsgericht
-Beschwerden und Klagen auf dem gesamten Gebiet des eidgenössischen und kantonalen Sozialversicherungsrechts sowie der Zusatzversicherungen zur sozialen Krankenversicherung.
-3
-Das Obergericht behandelt als kantonale Steuerrekursbehörde
-Rekurse und Beschwerden auf dem Gebiet der direkten Steuern
+1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 15
 
@@ -765,11 +762,17 @@ Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
+2 Das Obergericht behandelt als kantonales Versicherungsgericht
+Beschwerden und Klagen auf dem gesamten Gebiet des eidgenössischen und kantonalen Sozialversicherungsrechts sowie der Zusatzversicherungen zur sozialen Krankenversicherung.
+3
+Das Obergericht behandelt als kantonale Steuerrekursbehörde
+Rekurse und Beschwerden auf dem Gebiet der direkten Steuern
 von Bund und Kanton. Vorbehalten bleiben abweichende Vorschriften.
 4 Das Obergericht beurteilt Verwaltungssachen, bei denen das
 Bundesrecht eine einzige kantonale richterliche Behörde vorschreibt, wie Beschwerden über die Entschädigung und Genug9)
 tuung gemäss Opferhilfegesetz .
 5 Weitere Aufgaben des Obergerichts als Verwaltungsgericht aufgrund der Spezialgesetzgebung bleiben vorbehalten.
+
 Art. 45
 Schiedsgericht
 in Sozialversicherungssachen
@@ -907,9 +910,9 @@ Die Gerichtsminderheit darf ihre abweichende Meinung im Entscheid wiedergeben.
 
 Schaffhauser Rechtsbuch 1997
 
-Justizgesetz
-
 173.200
+
+Justizgesetz
 
 V. Teil: Rechtspflegekommission für die
 Justizverwaltung
@@ -936,24 +939,28 @@ Verwaltungsrechtspflegegesetzes .
 VI. Teil: Weitere Rechtspflegebehörden
 1.
 
-Kommission für Enteignungen, Gebäudeversicherung
-und Brandschutz
+Kindes- und Erwachsenenschutzbehörde
 
-Art. 58
-1 Die kantonale Kommission für Enteignungen, GebäudeversicheZusammenrung und Brandschutz besteht aus einer Präsidentin oder einem setzung, ZuPräsidenten, fünf weiteren Mitgliedern und dem juristischen Sekre- ständigkeit und
-Verfahren
-tariat.
-2 Die Kommission behandelt:
-a) als Schätzungskommission Forderungen und Begehren, die
-11)
-gestützt auf die Bestimmungen des Enteignungsgesetzes
-oder anderer auf das Enteignungsgesetz bezugnehmender Erlasse gestellt werden;
-b) Rekurse gegen Entscheide der Gebäudeversicherung;
-c) Rekurse gegen Entscheide der kantonalen Feuerpolizei.
+Art. 57a
+
+30)
+
+31)
+
+1 Der Kanton führt eine Kindes- und Erwachsenenschutzbehörde
+Sitz, Aufgaben
+mit Sitz in Schaffhausen. In den Fällen von Art. 25 Abs. 2 und Art. und Zusam26 ZGB gilt als Sitz die Gemeinde, in der die betroffene Person mensetzung
+Wohnsitz hat.
+2
+Sie behandelt die der Kindesschutzbehörde und der Erwachsenenschutzbehörde zugewiesenen Aufgaben, ist gerichtliche Beschwerdeinstanz gemäss Art. 439 ZGB und nimmt gegenüber den
+Berufsbeistandschaften und den privaten Beiständen die fachliche
+Aufsicht wahr.
+3 Sie ist interdisziplinär zusammengesetzt und besteht aus der Präsidentin oder dem Präsidenten, zwei bis vier weiteren Mitgliedern
+und mindestens drei Ersatzmitgliedern. Der Kantonsrat legt nach
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 19
 
@@ -961,26 +968,161 @@ Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
-Die Kommission entscheidet in Dreierbesetzung.
-Das Verfahren richtet sich sinngemäss nach Art. 35 ff., für die
+Anhörung der Kindes- und Erwachsenenschutzbehörde und des
+Obergerichts die Stellenprozente der Gesamtbehörde fest.
+4 Die Kindes- und Erwachsenenschutzbehörde hat ein Fachsekretariat.
+Art. 57b
+Konstituierung
+
+Die Kindes- und Erwachsenenschutzbehörde organisiert sich
+selbst.
+2 Die Präsidentin oder der Präsident vertritt die Kindes- und Erwachsenenschutzbehörde nach aussen, besorgt die Geschäftsleitung der Behörde und steht der Gesamtbehörde vor.
+3 Die Kindes- und Erwachsenenschutzbehörde entscheidet in
+Kammern mit Dreierbesetzung sowie in Einzelzuständigkeit.
+4 Verwaltungsgeschäfte, welche die Behörde betreffen, obliegen
+der Gesamtbehörde. Sie ist beschlussfähig, wenn die absolute
+Mehrheit der Behördenmitglieder mitwirkt. Bei Stimmengleichheit
+entscheidet die oder der Vorsitzende.
+5 Sie kann zur Erledigung von internen Verwaltungsgeschäften eine
+Kommission einsetzen und bestimmte Geschäfte einem Mitglied
+übertragen.
+1
+
+Art. 57c
+Zuständigkeit
+der Kammer
+
+20
+
+31)
+
+Die Kindes- und Erwachsenenschutzbehörde behandelt die ihr zugewiesenen Aufgaben in Kammern mit Dreierbesetzung, sofern
+das Gesetz keine Ausnahme vorsieht.
+Art. 57d
+
+Einzelzuständigkeit
+
+31)
+
+31)
+
+1 Die Kindes- und Erwachsenenschutzbehörde behandelt folgende
+ihr zugewiesenen Aufgaben durch ein Mitglied der Behörde:
+1. Beantragung und Neuregelung der elterlichen Sorge (Art. 134
+Abs. 1 und 3 ZGB);
+2. Antrag zur Anordnung einer Vertretung des Kindes (Art. 299
+Abs. 2 lit. b ZPO);
+3. Entgegennahme der Zustimmungserklärung und des Widerrufs
+bei der Adoptionserklärung (Art. 265a Abs. 2, 265b Abs. 2
+ZGB);
+4. Genehmigung von Unterhaltsverträgen sowie der Nichtabänderbarkeit derselben (Art. 287 Abs. 1 und 2 ZGB);
+5. Übertragung der elterlichen Sorge (Art. 298 Abs. 3 und Art.
+298a Abs. 1 ZGB);
+
+Schaffhauser Rechtsbuch 1997
+
+Justizgesetz
+
+173.200
+
+6. Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 309
+Abs. 1 ZGB);
+7. Abklärung und Bewilligung eines Pflegeverhältnisses sowie
+Ausübung der Aufsicht, sofern nicht mehr als vier Pflegekinder
+aufgenommen und keine Adoption bezweckt wird (Art. 316 Abs.
+1 ZGB);
+8. Massnahmen zum Schutz und Bewilligung von Anzehrung des
+Kindesvermögens (Art. 318 Abs. 3, Art. 320 Abs. 2 und Art. 322
+Abs. 2 ZGB);
+9. Erkundigung beim Zivilstandsamt (Art. 363 Abs. 1 ZGB);
+10. Auslegung und Ergänzung eines Vorsorgeauftrages (Art. 364
+ZGB);
+11. Prüfung der Kündigung eines Vorsorgeauftrages (Art. 367 Abs.
+1 ZGB);
+12. Zustimmung für Rechtshandlungen im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
+13. Einschreiten der Kindes- und Erwachsenenschutzbehörde im
+Zusammenhang mit der Vertretung bei medizinischen Massnahmen (Art. 381 ZGB);
+14. Inventaraufnahme und Anordnung der Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 2 und 3 ZGB);
+15. Prüfung der Rechnung und des Berichts (Art. 415 Abs. 1 und
+Abs. 2 ZGB);
+16. Einleitung des Übertragungsverfahrens bei Wohnsitzwechsel
+(Art. 442 Abs. 5 ZGB);
+17. Prüfung und Entscheid über die Akteneinsicht (Art. 449b ZGB);
+18. Mitteilung an das Zivilstandsamt (Art. 449c ZGB);
+19. Vollstreckungsverfügung (Art. 450g ZGB);
+20. Erteilung von Auskunft über das Vorliegen und die Wirkungen
+einer Massnahme (Art. 451 Abs. 2 ZGB);
+21. Mitteilung an Schuldner (Art. 452 Abs. 2 ZGB);
+22. Anordnung einer Vertretungsbeistandschaft für das ungeborene
+Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis
+ZGB);
+23. Antrag auf Aufnahme eines Erbschaftsinventars (Art. 553 Abs.
+1 Ziff. 3 ZGB)
+24. Aufgaben der Zentralen Behörde gestützt auf das Bundesgesetz über internationale Kindesentführungen (Art. 2 BG-KKE).
+2
+Ebenso behandelt sie die weiteren Angelegenheiten im Bereich
+des Kindes- und Erwachsenenschutzrechts, für die keine andere
+kantonale Zuständigkeit gegeben ist, in Einzelzuständigkeit.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+21
+
+173.200
+
+Justizgesetz
+
+Art. 57e
+Verfahren
+
+31)
+
+Das Verfahren richtet sich nach Art. 46 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches.
+
+2.
+
+Kommission für Enteignungen, Gebäudeversicherung
+30)
+und Brandschutz
+
+Art. 58
+Zusammensetzung, Zuständigkeit und
+Verfahren
+
+Die kantonale Kommission für Enteignungen, Gebäudeversicherung und Brandschutz besteht aus einer Präsidentin oder einem
+Präsidenten, fünf weiteren Mitgliedern und dem juristischen Sekretariat.
+2 Die Kommission behandelt:
+a) als Schätzungskommission Forderungen und Begehren, die
+11)
+gestützt auf die Bestimmungen des Enteignungsgesetzes
+oder anderer auf das Enteignungsgesetz bezugnehmender Erlasse gestellt werden;
+b) Rekurse gegen Entscheide der Gebäudeversicherung;
+c) Rekurse gegen Entscheide der kantonalen Feuerpolizei.
+3 Die Kommission entscheidet in Dreierbesetzung.
+4 Das Verfahren richtet sich sinngemäss nach Art. 35 ff., für die
 Kosten- und Entschädigungsfolge nach Art. 27 und Art. 28 des
 6)
 Verwaltungsrechtspflegegesetzes . In Enteignungssachen sind die
 11)
 besonderen Verfahrensbestimmungen des Enteignungsgesetzes
 ergänzend anwendbar.
-3
-4
+1
 
-2.
+3.
 
 Schätzungskommission für Wildschäden
+
+30)
 
 Art. 59
 Zusammensetzung, Zuständigkeit und
 Verfahren
 
-1 Die kantonale Schätzungskommission für Wildschäden besteht
+22
+
+Die kantonale Schätzungskommission für Wildschäden besteht
 aus einer Präsidentin oder einem Präsidenten und vier weiteren
 Mitgliedern.
 2 Die Kanzlei des Kantonsgerichts führt das Sekretariat der Kommission.
@@ -988,24 +1130,30 @@ Mitgliedern.
 Jagdgesellschaften und des Kantons gemäss Art. 28 und Art. 29
 12)
 des kantonalen Jagdgesetzes .
-4 Die Kommission entscheidet in Dreierbesetzung. Bei einem
+4
+Die Kommission entscheidet in Dreierbesetzung. Bei einem
 Streitwert bis Fr. 1'000.– entscheidet die Präsidentin oder der Präsident allein.
+1
+
+Schaffhauser Rechtsbuch 1997
+
+173.200
+
+Justizgesetz
+
 5 Das Verfahren richtet sich sinngemäss nach Art. 35 ff. des Ver6)
 waltungsrechtspflegegesetzes .
 
-3.
+4.
 
 Aufsichtsbehörde über das Anwaltswesen
 
+30)
+
 Art. 60
-Zusammensetzung, Zuständigkeit und
+1 Die kantonale Aufsichtsbehörde über das Anwaltswesen besteht
+Zusammenaus einer Präsidentin oder einem Präsidenten, zwei weiteren Mit- setzung, Zugliedern, drei Ersatzmitgliedern und dem juristischen Sekretariat. In ständigkeit und
 Verfahren
-
-20
-
-1
-Die kantonale Aufsichtsbehörde über das Anwaltswesen besteht
-aus einer Präsidentin oder einem Präsidenten, zwei weiteren Mitgliedern, drei Ersatzmitgliedern und dem juristischen Sekretariat. In
 der Aufsichtsbehörde sind Gerichte und Anwaltschaft vertreten.
 2 Die Aufsichtsbehörde
 a) führt das kantonale Anwaltsregister und die Liste der Anwältinnen und Anwälte aus Mitgliedstaaten der EU oder der EFTA mit
@@ -1015,13 +1163,6 @@ die hiefür erforderlichen Entscheide;
 b) entscheidet über die Zulassung zur Anwaltsprüfung, führt diese
 durch und erteilt oder verweigert das Anwaltspatent;
 c) entzieht das Anwaltspatent und entscheidet über dessen Wiedererteilung;
-
-Schaffhauser Rechtsbuch 1997
-
-Justizgesetz
-
-173.200
-
 d) entscheidet über die Zulassung von Anwältinnen und Anwälten
 aus Mitgliedstaaten der EU oder der EFTA zur Eignungsprüfung
 oder zum Gespräch zur Prüfung der beruflichen Fähigkeiten
@@ -1031,25 +1172,41 @@ f) entscheidet über Gesuche um Entbindung der Anwältinnen und
 Anwälte vom Berufsgeheimnis.
 3 Die Aufsichtsbehörde kann untergeordnete Geschäfte an das
 Präsidium, einzelne Mitglieder oder das Sekretariat delegieren.
-4 Das Verfahren vor der Aufsichtsbehörde richtet sich nach Art. 9 ff.
+4
+Das Verfahren vor der Aufsichtsbehörde richtet sich nach Art. 9 ff.
 13)
 und sinngemäss nach Art. 35 ff. des Verdes Anwaltsgesetzes
 6)
 waltungsrechtspflegegesetzes .
 
-4.
+5.
 
 Landwirtschaftliches Schiedsgericht
+
+30)
 
 Art. 61
 1
 Das Landwirtschaftliche Schiedsgericht besteht aus einer Präsi- Zusammendentin oder einem Präsidenten, zwei weiteren Mitgliedern, zwei Er- setzung, Zuständigkeit und
 satzmitgliedern und dem juristischen Sekretariat.
+
 Verfahren
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+23
+
+173.200
+
+Justizgesetz
+
 2 Das Schiedsgericht wird eingesetzt und seine Mitglieder werden
 gewählt, wenn im Kanton Schaffhausen ein Bodenverbesserungsunternehmen zustande kommt. Es bleibt bis zu dessen Abschluss
 bestehen.
-3 Das Schiedsgericht behandelt Beschwerden gegen Verfügungen
+3
+Das Schiedsgericht behandelt Beschwerden gegen Verfügungen
 im Rahmen der Güterzusammenlegung.
 4 Das Verfahren vor dem Schiedsgericht richtet sich nach Art. 25
 14)
@@ -1061,27 +1218,20 @@ A.
 Allgemeines
 
 Art. 62
-Verfahrenssprache ist Deutsch.
-
 Verfahrenssprache
 
+Verfahrenssprache ist Deutsch.
 Art. 63
+
+Sachverständige
+
 1 Wer im Kanton Schaffhausen zur Erfüllung öffentlicher Aufgaben
-Sachangestellt ist und über die erforderliche Sachkunde verfügt, darf die verständige
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-21
-
-173.200
-
-Justizgesetz
-
+angestellt ist und über die erforderliche Sachkunde verfügt, darf die
 Ernennung zur oder zum Sachverständigen nur aus wichtigen
 Gründen ablehnen.
-2 Sachverständigen werden auf Antrag die Entscheide der Verfahren mitgeteilt, an denen sie beteiligt waren.
+2
+Sachverständigen werden auf Antrag die Entscheide der Verfahren mitgeteilt, an denen sie beteiligt waren.
+
 Art. 64
 Polizei
 
@@ -1098,23 +1248,26 @@ Aktenarchivierung
 
 Gerichtsberichterstattung
 
+24
+
 Das Obergericht und für die bei der Staatsanwaltschaft abgeschlossenen Verfahren der Regierungsrat regeln die Archivierung
 der Akten endgültig abgeschlossener Verfahren.
 Art. 67
 Das Obergericht regelt die Gerichtsberichterstattung.
 
+Schaffhauser Rechtsbuch 1997
+
+Justizgesetz
+
 B.
+
+173.200
 
 Besondere Bestimmungen für die Zivilrechtspflege
 
 Art. 68
-Parteivertretung
-
-Urteilsberatung
-
-22
-
 1 In miet- und arbeitsrechtlichen Angelegenheiten sind Berufs- und
+Parteivertretung
 Arbeitersekretärinnen oder -sekretäre sowie Personen in ähnlicher
 Stellung zur berufsmässigen Prozessvertretung von Unselbständigerwerbenden bzw. von Mieterinnen oder Mietern befugt.
 2 In mietrechtlichen Angelegenheiten sind Liegenschaftsverwalterinnen oder -verwalter zur berufsmässigen Prozessvertretung von
@@ -1126,10 +1279,6 @@ Partei erforderlich erscheint.
 Art. 69
 Die Urteilsberatung ist nicht öffentlich.
 
-Schaffhauser Rechtsbuch 1997
-
-Justizgesetz
-
 C.
 
 Besondere Bestimmungen für die Strafrechtspflege
@@ -1138,7 +1287,7 @@ Besondere Bestimmungen für die Strafrechtspflege
 
 Allgemeines Strafrecht
 
-173.200
+Urteilsberatung
 
 Art. 70
 1 Behörden und ihre Mitarbeitenden im Sinn von Art. 302 Abs. 2 der
@@ -1146,7 +1295,8 @@ Pflicht zur
 1)
 Schweizerischen Strafprozessordnung sind zur Strafanzeige ver- Strafanzeige
 pflichtet, wenn ihnen in ihrer amtlichen Stellung eine schwerwiegende Straftat bekannt wird.
-2 Von dieser Pflicht ausgenommen, aber zur Anzeige berechtigt
+2
+Von dieser Pflicht ausgenommen, aber zur Anzeige berechtigt
 sind Amtspersonen, deren Aufgaben ein besonderes Vertrauensverhältnis zu einem Beteiligten voraussetzen.
 
 Art. 71
@@ -1160,9 +1310,22 @@ haltspflichten im Sinn von Art. 217 des Schweizerischen Strafge- Vernachläs7)
 setzbuchs befugt sind neben den Antragsberechtigten gemäss sigung von Unterhaltspflichten
 Bundesrecht auch die zur Betreuung der unterhaltsberechtigten
 Person zuständigen Vormundschafts- oder Sozialhilfebehörden.
-Art. 73
-Die Durchführung eines Strafverfahrens gegen Mitglieder des Re- Ausnahmen
-gierungsrats und des Obergerichts wegen im Amt begangener vom VerfolVerbrechen oder Vergehen bedarf der Ermächtigung durch den gungszwang
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+25
+
+173.200
+
+Justizgesetz
+
+Ausnahmen
+vom Verfolgungszwang
+
+Die Durchführung eines Strafverfahrens gegen Mitglieder des Regierungsrats und des Obergerichts wegen im Amt begangener
+Verbrechen oder Vergehen bedarf der Ermächtigung durch den
 Kantonsrat. Ausgenommen sind Widerhandlungen im Strassenverkehr.
 2 Die Strafanzeigen und Rapporte sind beim Büro des Kantonsrats
 einzureichen. Dieses nimmt die notwendigen Erhebungen selbst
@@ -1172,18 +1335,11 @@ dem Kantonsrat Bericht und Antrag.
 3 Die strafrechtliche Verantwortlichkeit für Äusserungen im Kantonsrat und in dessen Kommissionen richtet sich nach dem Gesetz
 15)
 über den Kantonsrat .
+
+Art. 73
 1
 
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-23
-
-173.200
-
-Justizgesetz
-
+Art. 74
 Auskunftspflicht
 zwischen Strafbehörden und
 übrigen Behörden
@@ -1193,11 +1349,10 @@ Unter Vorbehalt abweichender Gesetzesbestimmungen haben die
 die für das Strafverfahren benötigten Auskünfte zu erteilen und nötigenfalls Akteneinsicht zu gewähren. Die Bestimmungen über das
 Auskunftsverweigerungsrecht zur Wahrung des Amtsgeheimnisses
 gelten dabei sinngemäss.
-2 Die Strafbehörden haben die zuständigen Verwaltungsbehörden
+2
+Die Strafbehörden haben die zuständigen Verwaltungsbehörden
 zu benachrichtigen und ihnen zweckdienliche Unterlagen zu übermitteln, wenn sich in einem Strafverfahren begründeter Anlass zur
 Prüfung ausserstrafrechtlicher Massnahmen ergibt.
-
-Art. 74
 1
 
 Art. 75
@@ -1209,7 +1364,8 @@ Vorverfahren
 können an die Mitarbeitenden der Staatsanwaltschaft delegieren:
 a) die Beweiserhebung in einfachen Fällen;
 b) einzelne Untersuchungshandlungen in allen Fällen.
-2 Die Verantwortung bleibt bei der Verfahrensleitung.
+2
+Die Verantwortung bleibt bei der Verfahrensleitung.
 
 Art. 76
 Zuständigkeit
@@ -1217,30 +1373,13 @@ bei polizeilich
 angeordneten
 Zwangsmassnahmen
 
-1 Kann nach den gesetzlichen Bestimmungen eine Zwangsmassnahme durch die Polizei vorgenommen werden, so sind zur Anordnung die Offiziere der Schaffhauser Polizei zuständig.
+26
+
+1
+Kann nach den gesetzlichen Bestimmungen eine Zwangsmassnahme durch die Polizei vorgenommen werden, so sind zur Anordnung die Offiziere der Schaffhauser Polizei zuständig.
 2
 Das Polizeikommando kann weitere Mitarbeitende als zuständig
 erklären.
-
-Art. 77
-Strafbefehlskompetenz
-
-Der Erlass eines Strafbefehls obliegt den verfahrensleitenden
-Staatsanwältinnen und Staatsanwälten.
-2 Mitarbeitende der Staatsanwaltschaft können, gestützt auf ihre
-persönlichen Pflichtenhefte sowie unter der Verantwortung der Verfahrensleitung, Strafbefehle für Übertretungen erlassen.
-1
-
-Art. 78
-Belohnung
-
-24
-
-1 Die Verfahrensleitung kann Belohnungen für die erfolgreiche Mithilfe der Öffentlichkeit bei der Fahndung aussetzen.
-2
-Soll die Belohnung höher ausfallen als Fr. 10'000.–, so bedarf ihre
-Aussetzung
-a) durch die Staatsanwaltschaft der Bewilligung des Regierungsrats;
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1248,6 +1387,19 @@ Justizgesetz
 
 173.200
 
+Art. 77
+1
+Der Erlass eines Strafbefehls obliegt den verfahrensleitenden Strafbefehlskompetenz
+Staatsanwältinnen und Staatsanwälten.
+2 Mitarbeitende der Staatsanwaltschaft können, gestützt auf ihre
+persönlichen Pflichtenhefte sowie unter der Verantwortung der Verfahrensleitung, Strafbefehle für Übertretungen erlassen.
+
+Art. 78
+1 Die Verfahrensleitung kann Belohnungen für die erfolgreiche MitBelohnung
+hilfe der Öffentlichkeit bei der Fahndung aussetzen.
+2 Soll die Belohnung höher ausfallen als Fr. 10'000.–, so bedarf ihre
+Aussetzung
+a) durch die Staatsanwaltschaft der Bewilligung des Regierungsrats;
 b) durch ein Gericht der Bewilligung der Präsidentin oder des Präsidenten des Obergerichts.
 3 Über die Auszahlung entscheidet die Verfahrensleitung.
 
@@ -1260,12 +1412,22 @@ Unter Vorbehalt des übergeordneten Rechts und der nachfolgen- Anwendbares
 den Bestimmungen gelten die Bestimmungen des Abschnitts über Recht
 das allgemeine Strafrecht.
 Art. 80
-1 Die polizeiliche Ermittlung beschränkt sich auf jene Massnahmen,
-Polizeiliche Erdie nötig sind, um die Spuren und Merkmale begangener strafbarer mittlung
+Die polizeiliche Ermittlung beschränkt sich auf jene Massnahmen, Polizeiliche Erdie nötig sind, um die Spuren und Merkmale begangener strafbarer mittlung
 Handlungen unverändert zu erhalten und die ohne offensichtliche
 Nachteile für das Verfahren nicht verschoben werden können. Weitere Ermittlungen werden nur im Auftrag der Jugendanwältin oder
 des Jugendanwalts vorgenommen.
 2 Für Amtshandlungen gegen Kinder und Jugendliche sind Angehörige der Polizei einzusetzen, die für diesen Dienst geeignet sind.
+1
+
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+27
+
+173.200
+
+Justizgesetz
 
 D.
 
@@ -1276,33 +1438,27 @@ Kosten und Entschädigung
 Zivilverfahren
 
 Art. 81
-1 Grundlage für die Festsetzung der Gebühren bilden der StreitGebührenwert, der Aufwand der Justizbehörden und die Schwierigkeit des bemessung im
+Gebührenbemessung im
 Allgemeinen
+
+1 Grundlage für die Festsetzung der Gebühren bilden der Streitwert, der Aufwand der Justizbehörden und die Schwierigkeit des
 Falls.
 2 In nicht vermögensrechtlichen Angelegenheiten wird für die Festsetzung der Gebühren vom tatsächlichen Streitinteresse ausgegangen. Dieses wird nach Ermessen bestimmt. Die Vorschriften
 über den Streitwert gelten dabei sinngemäss.
 
 Art. 82
-Im Schlichtungsverfahren beträgt die Pauschalgebühr Fr. 100.– bis Pauschale für
-das SchlichFr. 1'000.–, wenn das Verfahren nicht kostenlos ist.
+Pauschale für
+das Schlichtungsverfahren
 
-tungsverfahren
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-25
-
-173.200
-
-Justizgesetz
+Im Schlichtungsverfahren beträgt die Pauschalgebühr Fr. 100.– bis
+Fr. 1'000.–, wenn das Verfahren nicht kostenlos ist.
+Art. 83
 
 Pauschale für
 das gerichtliche
 Verfahren
 
-Im gerichtlichen Verfahren wird die Pauschalgebühr in jeder Instanz in folgendem Rahmen festgesetzt, wenn das Verfahren nicht
+1 Im gerichtlichen Verfahren wird die Pauschalgebühr in jeder Instanz in folgendem Rahmen festgesetzt, wenn das Verfahren nicht
 kostenlos ist:
 a) Streitwert bis Fr. 2'000.–: Fr. 100.– bis Fr. 1'000.–;
 b) Streitwert bis Fr. 30'000.–: Fr. 200.– bis Fr. 10'000.–;
@@ -1310,33 +1466,36 @@ c) Streitwert bis Fr. 100'000.–: Fr. 500.– bis Fr. 25'000.–;
 d) Streitwert bis Fr. 500'000.–: Fr. 1'000.– bis Fr. 50'000.–;
 e) Streitwert bis Fr. 2'000'000.–: Fr. 2'000.– bis Fr. 100'000.–;
 f) Streitwert über Fr. 2'000'000.–: Fr. 10'000.– bis 5 % des Streitwerts.
-2 Im summarischen Verfahren beträgt die Gebühr höchstens die
+2
+Im summarischen Verfahren beträgt die Gebühr höchstens die
 Hälfte des Betrags, der sich in Anwendung von Absatz 1 ergibt.
 3 Wird das Verfahren ohne Anspruchsprüfung erledigt und ist dem
 Gericht bis dahin noch kein wesentlicher Aufwand erwachsen, kann
 die Pauschalgebühr unter den jeweiligen Mindestbetrag herabgesetzt werden.
-4
-Wird der Entscheid ohne schriftliche Begründung eröffnet und ist
+4 Wird der Entscheid ohne schriftliche Begründung eröffnet und ist
 diese in der Folge nicht nachzuliefern, ermässigt sich die Gebühr
 auf zwei Drittel.
-
-Art. 83
-1
 
 Art. 84
 Schutzschrift
 
+28
+
 1 Für die Einreichung und Hinterlegung einer Schutzschrift beträgt
 die Gebühr Fr. 100.– bis Fr. 1'000.–.
+
+Schaffhauser Rechtsbuch 1997
+
+Justizgesetz
+
+173.200
+
 2 Leitet die Gegenpartei innert sechs Monaten das entsprechende
 Verfahren ein, wird die Gebühr für die Schutzschrift an die Pauschalgebühr für das Verfahren angerechnet.
 
 Art. 85
-Schiedssachen
-
-26
-
 1 Wird das staatliche Gericht um Mitwirkung in einer Schiedssache
+Schiedssachen
 ersucht, beträgt die Gebühr Fr. 500.– bis Fr. 20'000.–.
 2 Im Rechtsmittelverfahren gegen Schiedsurteile, bei vorsorglichen
 und sichernden Massnahmen nach Art. 183 Abs. 2 des Bundesge16)
@@ -1345,17 +1504,12 @@ nungs- und Vollstreckungsverfahren nach dem New Yorker Übereinkommen über die 
 gelten die ordentlichen Pauschalgebühscher Schiedssprüche
 ren für das gerichtliche Verfahren.
 
-Schaffhauser Rechtsbuch 1997
-
-Justizgesetz
-
-173.200
-
 Art. 86
-1
-Das Gericht setzt die Parteientschädigung der obsiegenden Partei Parteientschädigung für
+1 Das Gericht setzt die Parteientschädigung der obsiegenden Partei
+Parteientschädigung für
 im Rahmen der geltenden Vorschriften nach Ermessen fest.
-anwaltliche Ver2 Es geht dabei vom Betrag aus, welcher der entschädigungsbetretung
+anwaltliche Ver2
+Es geht dabei vom Betrag aus, welcher der entschädigungsbe- tretung
 rechtigten Partei für die anwaltliche Vertretung in Rechnung gestellt
 wird, soweit
 a) der vereinbarte Ansatz üblich ist und keine Erfolgszuschläge
@@ -1369,45 +1523,51 @@ von den legitimen Rechtsschutzbedürfnissen her nicht gerechtfertigte Belastung 
 vollständige, unterschriebene Honorarvereinbarung einzureichen.
 Unterlassen sie dies, kann das Gericht davon absehen, für die
 Festsetzung der Prozessentschädigung die Anwaltsrechnung beizuziehen.
-4
-Änderungen der Honorarvereinbarung werden in der Regel erst
+4 Änderungen der Honorarvereinbarung werden in der Regel erst
 ab ihrer Einreichung beim Gericht anerkannt, und nur dann, wenn
 sie nicht auf eine Ausnützung der Prozess-Situation hinauslaufen.
 5 Der Abschluss geheimer Honorarabsprachen neben der eingereichten Honorarvereinbarung ist unzulässig. Verstösse sind der
 Aufsichtsbehörde über das Anwaltswesen zu melden.
 
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+29
+
+173.200
+
+Justizgesetz
+
+Parteientschädigung für
+andere berufsmässige Vertretung
+
+Die Bestimmungen über die Bemessung der Parteientschädigung
+für anwaltliche Vertretung gelten sinngemäss auch bei anderer berufsmässiger Vertretung.
+2
+Das Obergericht kann nötigenfalls für gewisse Berufsgruppen nähere Bestimmungen erlassen.
+
 Art. 87
-1 Die Bestimmungen über die Bemessung der Parteientschädigung
-Parteientfür anwaltliche Vertretung gelten sinngemäss auch bei anderer be- schädigung für
-andere berufsrufsmässiger Vertretung.
-mässige Vertre2
-Das Obergericht kann nötigenfalls für gewisse Berufsgruppen nä- tung
-here Bestimmungen erlassen.
+1
 
 2.
 
 Strafverfahren
 
 Art. 88
-Die Gebühren werden unter Berücksichtigung des Aufwands und Bemessungsder wirtschaftlichen Verhältnisse der kostenpflichtigen Person im grundlage
-Rahmen nachstehender Beträge festgesetzt.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-27
-
-173.200
+Bemessungsgrundlage
 
 Gebühren für
 das Vor-,
 Haupt- und Berufungsverfahren
 
-Justizgesetz
+30
 
+Die Gebühren werden unter Berücksichtigung des Aufwands und
+der wirtschaftlichen Verhältnisse der kostenpflichtigen Person im
+Rahmen nachstehender Beträge festgesetzt.
 Art. 89
-Die Gebühren für das Vorverfahren betragen:
+1 Die Gebühren für das Vorverfahren betragen:
 a) bei Erledigung ohne Untersuchungsverfahren:
 − mit Nichtanhandnahmeverfügung: Fr. 200.– bis Fr. 3'000.–;
 − mit Strafbefehl: Fr. 200.– bis Fr. 1'500.–;
@@ -1424,37 +1584,30 @@ b) bei Erledigung mit Urteil:
 − einer Einzelrichterin oder eines Einzelrichters: Fr. 200.– bis
 Fr. 30'000.–;
 − einer Strafkammer: Fr. 300.– bis Fr. 100'000.–;
-3
-Die Gebühren für das Berufungsverfahren betragen:
+3 Die Gebühren für das Berufungsverfahren betragen:
 a) bei Erledigung ohne Urteil:
 − mit Verfügung der Verfahrensleitung: Fr. 200.– bis Fr.
 5'000.–;
 − mit Beschluss der Strafkammer: Fr. 200.– bis Fr. 50'000.–;
 b) bei Erledigung mit Urteil:
-− einer Einzelrichterin oder eines Einzelrichters: Fr. 200.– bis
-Fr. 10'000.–;
-− einer Strafkammer oder des Gesamtgerichts: Fr. 300.– bis
-Fr. 100'000.–,
-4
-In Fällen besonderen Umfangs, namentlich bei Straftaten mit einem Deliktsbetrag von mehr als Fr. 2 Mio., können die vorstehenden Ansätze angemessen erhöht werden. Die Obergrenze soll in
-der Regel 5 % der Deliktssumme nicht übersteigen.
-1
 
-Art. 90
-Gebühren für
-andere Entscheide
-
-28
-
-Für andere Entscheide von Strafbehörden, insbesondere für nachträgliche richterliche Anordnungen, selbständige Entscheide über
-Nebenpunkte, sitzungspolizeiliche Massnahmen sowie für Entscheide im Beschwerde- oder Revisionsverfahren, beträgt die Gebühr:
-a) bei Verfügungen: Fr. 200.– bis Fr. 2'000.–;
 Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
 173.200
 
+− einer Einzelrichterin oder eines Einzelrichters: Fr. 200.– bis
+Fr. 10'000.–;
+− einer Strafkammer oder des Gesamtgerichts: Fr. 300.– bis
+Fr. 100'000.–,
+4 In Fällen besonderen Umfangs, namentlich bei Straftaten mit einem Deliktsbetrag von mehr als Fr. 2 Mio., können die vorstehenden Ansätze angemessen erhöht werden. Die Obergrenze soll in
+der Regel 5 % der Deliktssumme nicht übersteigen.
+Art. 90
+Für andere Entscheide von Strafbehörden, insbesondere für nach- Gebühren für
+trägliche richterliche Anordnungen, selbständige Entscheide über andere EntNebenpunkte, sitzungspolizeiliche Massnahmen sowie für Ent- scheide
+scheide im Beschwerde- oder Revisionsverfahren, beträgt die Gebühr:
+a) bei Verfügungen: Fr. 200.– bis Fr. 2'000.–;
 b) bei Gerichtsbeschlüssen: Fr. 200.– bis Fr. 10'000.–.
 Art. 91
 Für das Verfahren in Jugendstrafsachen beträgt die Gebühr Fr. Gebühr im Jugendstraf50.– bis Fr. 3'000.–.
@@ -1470,21 +1623,33 @@ Dem Kanton Schaffhausen werden keine Gerichtskosten auferlegt.
 Wegfall von Gerichtskosten
 
 Art. 93
-1 Für den berechtigten Aufwand der unentgeltlichen Vertretung und
-Honorar für under amtlichen Verteidigung wird der Rechtsanwältin oder dem entgeltliche Vertretung und
+1
+Für den berechtigten Aufwand der unentgeltlichen Vertretung und Honorar für under amtlichen Verteidigung wird der Rechtsanwältin oder dem entgeltliche Vertretung und
 Rechtsanwalt aus der Staatskasse ein Honorar ausgerichtet.
-amtliche Vertei2 Das Obergericht regelt das Nähere.
+amtliche Vertei2
+Das Obergericht regelt das Nähere.
 digung
 
 Art. 94
 1 Der Regierungsrat regelt das Inkasso der Verfahrenskosten.
 Kostenvollzug
-2 Die zuständige Vollzugsbehörde bestimmt über Stundung und
+2
+Die zuständige Vollzugsbehörde bestimmt über Stundung und
 Teilzahlung der Kostenforderungen.
 3
 Das zuständige Departement kann der kostenpflichtigen Person
 die Bezahlung der auferlegten Kosten bei dauernder Mittellosigkeit
-ganz oder teilweise erlassen. Die Kosten können nachträglich eingefordert werden, wenn der kostenpflichtigen Person die Zahlung
+ganz oder teilweise erlassen. Die Kosten können nachträglich einSchaffhauser Rechtsbuch 1997
+
+1/2013
+
+31
+
+173.200
+
+Justizgesetz
+
+gefordert werden, wenn der kostenpflichtigen Person die Zahlung
 später zugemutet werden kann.
 
 VIII. Teil: Weitere Bestimmungen mit Bezug zum
@@ -1494,96 +1659,76 @@ A.
 Haft-, Straf- und Massnahmenvollzug
 
 Art. 95
-Der Regierungsrat regelt den Vollzug von Polizei-, Untersu- Zuständigkeit
-chungs- und Sicherheitshaft sowie von Strafen und Massnahmen.
-2
-Er kann Vereinbarungen über die Mitbenützung ausserkantonaler
+Zuständigkeit
+
+1 Der Regierungsrat regelt den Vollzug von Polizei-, Untersuchungs- und Sicherheitshaft sowie von Strafen und Massnahmen.
+2 Er kann Vereinbarungen über die Mitbenützung ausserkantonaler
 Anstalten treffen und Private mit Vollzugsaufgaben betrauen.
-3
-Unter Vorbehalt besonderer Gesetzesbestimmungen bezeichnet
-er die zuständigen Vollzugsbehörden und erlässt die weiteren Vor1
-
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-29
-
-173.200
-
-Justizgesetz
-
-schriften zur Gewährleistung des Vollzugs, insbesondere die näheren Vorschriften über die Rechte und Pflichten der eingewiesenen
+3 Unter Vorbehalt besonderer Gesetzesbestimmungen bezeichnet
+er die zuständigen Vollzugsbehörden und erlässt die weiteren Vorschriften zur Gewährleistung des Vollzugs, insbesondere die näheren Vorschriften über die Rechte und Pflichten der eingewiesenen
 Personen, die Disziplinarmassnahmen sowie über die Aufsicht.
+
 Art. 96
 Bewährungshilfe und soziale
 Betreuung
 
 Der Regierungsrat regelt die Bewährungshilfe sowie die soziale
 Betreuung für die Dauer des Strafverfahrens und des Vollzugs.
+Art. 97
 
 Vollzugskosten
 
-Die verurteilte Person wird nach Art. 380 Abs. 2 des Schweizeri7)
+1 Die verurteilte Person wird nach Art. 380 Abs. 2 des Schweizeri7)
 schen Strafgesetzbuchs an den Vollzugskosten beteiligt.
 2 Der Regierungsrat regelt das Inkasso und bestimmt die zuständigen Behörden.
 
+Art. 98
 Verfahren
+
+32
 
 Das Verfahren bei Vollzugsanordnungen der Verwaltungsbehör6)
 den richtet sich nach dem Verwaltungsrechtspflegegesetz .
-2
-Die Erste Staatsanwältin oder der Erste Staatsanwalt kann gegen
+2 Die Erste Staatsanwältin oder der Erste Staatsanwalt kann gegen
 Justizvollzugsentscheide von Verwaltungsbehörden Rechtsmittel
 ergreifen.
-
-Art. 97
 1
-
-Art. 98
-1
-
-B.
-
-Begnadigung
-
-Art. 99
-Gegenstand der
-Begnadigung
-
-1 Der Kantonsrat kann durch Begnadigung alle rechtskräftig ausgesprochenen Strafen ganz oder teilweise erlassen oder in mildere
-Strafarten umwandeln.
-2 Strafrechtliche Massnahmen sowie Entscheide über Zivilansprüche und Verfahrenskosten sind nicht Gegenstand der Begnadigung.
-3 Ein Rechtsanspruch auf Begnadigung besteht nicht.
-
-Art. 100
-Verfahren
-
-30
-
-1 Das Begnadigungsgesuch ist schriftlich und begründet dem Kantonsrat einzureichen. Es hat keine aufschiebende Wirkung, sofern
-nicht die zuständige Vollzugsbehörde etwas anderes verfügt.
-2 Das zuständige Organ des Kantonsrats zieht die Strafakten bei.
-Es kann eine Vernehmlassung des zuständigen Departements und
-der urteilenden Behörde sowie weitere Berichte zur verurteilten
-Person einholen.
 
 Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
+B.
+
 173.200
 
+Begnadigung
+
+Art. 99
+1 Der Kantonsrat kann durch Begnadigung alle rechtskräftig ausGegenstand der
+gesprochenen Strafen ganz oder teilweise erlassen oder in mildere Begnadigung
+Strafarten umwandeln.
+2 Strafrechtliche Massnahmen sowie Entscheide über Zivilansprüche und Verfahrenskosten sind nicht Gegenstand der Begnadigung.
+3 Ein Rechtsanspruch auf Begnadigung besteht nicht.
+
+Art. 100
+1 Das Begnadigungsgesuch ist schriftlich und begründet dem KanVerfahren
+tonsrat einzureichen. Es hat keine aufschiebende Wirkung, sofern
+nicht die zuständige Vollzugsbehörde etwas anderes verfügt.
+2 Das zuständige Organ des Kantonsrats zieht die Strafakten bei.
+Es kann eine Vernehmlassung des zuständigen Departements und
+der urteilenden Behörde sowie weitere Berichte zur verurteilten
+Person einholen.
 3 Der Entscheid des Kantonsrats wird der gesuchstellenden Person, der urteilenden Behörde und der Vollzugsbehörde mit kurzer
 schriftlicher Begründung mitgeteilt.
 
 Art. 101
+1
 Die Begnadigung kann auch bedingt ausgesprochen werden; der Bedingte BeKantonsrat setzt dabei der verurteilten Person eine Probezeit. Mit gnadigung, Wider bedingten Begnadigung können Bewährungshilfe und Weisun- derruf
 gen verbunden werden.
 2 Begeht die bedingt begnadigte Person während der Probezeit ein
 Verbrechen oder ein Vergehen, handelt sie trotz förmlicher Mahnung durch die Vollzugsbehörde einer ihr erteilten Weisung zuwider oder entzieht sie sich beharrlich der Bewährungshilfe, so kann
 der Kantonsrat die Begnadigung widerrufen.
-1
 
 C.
 
@@ -1593,9 +1738,22 @@ Art. 102
 Der Regierungsrat erlässt die Bestimmungen über das Strafregis- Zuständigkeit
 ter.
 
+Schaffhauser Rechtsbuch 1997
+
+1/2013
+
+33
+
+173.200
+
+Justizgesetz
+
 IX. Teil: Betreibungs- und Konkurswesen
 Art. 103
-1 Der Kanton Schaffhausen besteht aus höchstens vier BetreiBetreibungsbungskreisen mit je einem Betreibungsamt. Dieses hat seinen Sitz ämter
+Betreibungsämter
+
+1
+Der Kanton Schaffhausen besteht aus höchstens vier Betreibungskreisen mit je einem Betreibungsamt. Dieses hat seinen Sitz
 am Kreishauptort.
 2 Der Regierungsrat setzt nach Anhörung des Obergerichts die
 Kreise fest, bestimmt deren Hauptorte und weist ihnen die einzelnen Gemeinden zu.
@@ -1604,28 +1762,18 @@ oder einem Betreibungsbeamten und dem erforderlichen weiteren
 Personal. Die Stellvertretung der Betreibungsbeamtin oder des
 Betreibungsbeamten kann einer amtsinternen Mitarbeiterin bzw.
 einem Mitarbeiter oder der Betreibungsbeamtin bzw. dem Betreibungsbeamten eines andern Kreises übertragen werden.
-4
-Die Kreishauptorte haben den Betreibungsämtern geeignete
+4 Die Kreishauptorte haben den Betreibungsämtern geeignete
 Amtslokale und die erforderlichen Archivräume zur Verfügung zu
 stellen sowie auf ihre Kosten für das nötige Mobiliar und für Heizung und Beleuchtung zu sorgen. Der Kanton liefert die Bürogeräte
 und das Büromaterial.
 
-Schaffhauser Rechtsbuch 1997
-
-1/2011
-
-31
-
-173.200
-
+Art. 104
 Konkursamt
 
-Justizgesetz
-
-Art. 104
 Für das ganze Kantonsgebiet besteht ein Konkursamt.
-2 Es besteht aus einer Konkursbeamtin oder einem Konkursbeamten, einer Stellvertretung und dem erforderlichen weiteren Personal.
+Es besteht aus einer Konkursbeamtin oder einem Konkursbeamten, einer Stellvertretung und dem erforderlichen weiteren Personal.
 1
+2
 
 Art. 105
 Unvereinbarkeit
@@ -1637,42 +1785,37 @@ Art. 106
 
 Haftung
 
+34
+
 10)
 
 Soweit das Bundesgesetz über Schuldbetreibung und Konkurs
 nichts anderes bestimmt, richtet sich die Haftung für die Tätigkeit
 der in dessen Art. 5 genannten Organe nach dem kantonalen Haf18)
 tungsgesetz .
-Art. 107
-
-Gewerbsmässige Vertretung
-
-1
-Die gewerbsmässige Vertretung der Beteiligten in Schuldbetreibungs- und Konkurssachen bedarf keiner Bewilligung.
-2
-Das Obergericht kann einer Person die Vertretungstätigkeit verbieten, wenn ihr die berufliche Fähigkeit oder Ehrenhaftigkeit abgeht, insbesondere wegen:
-a) strafrechtlicher Verurteilung für Handlungen, die mit der Vertretungstätigkeit nicht zu vereinbaren sind;
-b) fruchtloser Pfändungen oder Konkurses;
-c) wiederholter mutwilliger oder leichtfertiger Beschwerdeführung.
-3
-Die Bestimmungen über die Vertretung im gerichtlichen Verfahren
-bleiben vorbehalten.
-
-Art. 108
-Depositenanstalt
-
-32
-
-Depositenanstalt im Sinn von Art. 24 des Bundesgesetzes über
-10)
-Schuldbetreibung und Konkurs
-ist die Schaffhauser Kantonalbank.
 
 Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
 173.200
+
+Art. 107
+1
+Die gewerbsmässige Vertretung der Beteiligten in Schuldbetrei- Gewerbsmässige Vertretung
+bungs- und Konkurssachen bedarf keiner Bewilligung.
+2 Das Obergericht kann einer Person die Vertretungstätigkeit verbieten, wenn ihr die berufliche Fähigkeit oder Ehrenhaftigkeit abgeht, insbesondere wegen:
+a) strafrechtlicher Verurteilung für Handlungen, die mit der Vertretungstätigkeit nicht zu vereinbaren sind;
+b) fruchtloser Pfändungen oder Konkurses;
+c) wiederholter mutwilliger oder leichtfertiger Beschwerdeführung.
+3 Die Bestimmungen über die Vertretung im gerichtlichen Verfahren
+bleiben vorbehalten.
+
+Art. 108
+Depositenanstalt im Sinn von Art. 24 des Bundesgesetzes über Depositen10)
+Schuldbetreibung und Konkurs
+ist die Schaffhauser Kantonal- anstalt
+bank.
 
 X. Teil: Schlussbestimmungen
 Art. 109
@@ -1683,23 +1826,24 @@ gen
 Art. 110
 Für das Beurkundungs- und Verwaltungsverfahren gelten die Art. Übergangs3)
 404–407 der Schweizerischen Zivilprozessordnung sinngemäss. bestimmungen
-
 Art. 111
 Dieses Gesetz untersteht dem Referendum.
 Inkrafttreten
-2 Der Regierungsrat bestimmt das Inkrafttreten 27).
+27)
+2
+Der Regierungsrat bestimmt das Inkrafttreten .
 3 Das Gesetz ist im Amtsblatt zu veröffentlichen 28) und in die kantonale Gesetzessammlung aufzunehmen.
 1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
-33
+35
 
 173.200
 
-34
+36
 
 Justizgesetz
 
@@ -1744,9 +1888,9 @@ zessordnung sind dabei sinngemäss anwendbar.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
-35
+37
 
 173.200
 
@@ -1785,7 +1929,7 @@ Ernennung zur oder zum Sachverständigen nur aus wichtigen
 Gründen ablehnen.
 4 Sachverständigen werden auf Antrag die Entscheide der Verfahren mitgeteilt, an denen sie beteiligt waren.
 
-36
+38
 
 Schaffhauser Rechtsbuch 1997
 
@@ -1829,9 +1973,9 @@ Für das Verfahren vor dem Obergericht als kantonalem Versiche- Sozialverrungsge
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
-37
+39
 
 173.200
 
@@ -1864,7 +2008,7 @@ Art. 38
 
 Parteivertretung
 
-38
+40
 
 1
 Zur berufsmässigen Parteivertretung sind ausser den zur Prozessvertretung berechtigten Anwältinnen und Anwälten befugt:
@@ -1919,9 +2063,9 @@ Gesetz über das Anwaltswesen (Anwaltsgesetz)
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
-39
+41
 
 173.200
 
@@ -1970,7 +2114,7 @@ geregelt.
 Art. 9
 Verfahren
 
-40
+42
 
 Das Verfahren vor der Aufsichtsbehörde richtet sich unter Vorbehalt der folgenden Bestimmungen sinngemäss nach Art. 35 ff. des
 6)
@@ -2027,9 +2171,9 @@ Vermögensverträgen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
-41
+43
 
 173.200
 
@@ -2074,7 +2218,7 @@ Sofern eine Übertretung vorliegt, die gemäss den vorstehenden
 Bestimmungen in die Strafbefugnis einer Verwaltungsbehörde fällt,
 1
 
-42
+44
 
 Schaffhauser Rechtsbuch 1997
 
@@ -2113,9 +2257,9 @@ kantonalen Enteignungsgesetzes .
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
-43
+45
 
 173.200
 
@@ -2157,7 +2301,7 @@ Strassengesetz
 In Art. 24 Abs. 2, Art. 48 Abs. 1, Art. 49 Abs. 3 und Art. 58 Abs. 3
 wird der Ausdruck «kantonale Schätzungskommission für Enteignungen» durch «Kommission für Enteignungen, Gebäudeversicherung und Brandschutz» ersetzt.
 
-44
+46
 
 Schaffhauser Rechtsbuch 1997
 
@@ -2189,9 +2333,9 @@ Beschwerde können alle Mängel des Verfahrens und des angefochtenen Entscheids 
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
-45
+47
 
 173.200
 
@@ -2231,18 +2375,25 @@ Fussnoten:
 22) SR 642.11.
 23) SR 210.
 
-46
+48
 
 Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
-173.200
-
 24)
 25)
 26)
 27)
+
+28)
+29)
+
+30)
+
+31)
+
+173.200
 
 SR 220.
 SR 211.231.
@@ -2250,20 +2401,25 @@ SR 221.411.
 In Kraft getreten am 1. Januar 2011; mit Ausnahme von Art.
 2, 3 und 16 Abs. 2 Satz 2, welche auf den 1. Mai 2010 in
 Kraft getreten sind (Amtsblatt 2010, S. 546).
-28) Amtsblatt 2010, S. 549.
-29) Eingefügt durch G vom 21. November 2011, in Kraft getreten
+Amtsblatt 2010, S. 549.
+Eingefügt durch G vom 21. November 2011, in Kraft getreten
 am 1. März 2012 (Amtsblatt 2011, S. 1591, Amtsblatt 2012,
+S. 320).
+Fassung gemäss G vom 21. November 2011, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2011, S. 1591, Amtsblatt
+2012, S. 320).
+Eingefügt durch G vom 21. November 2011, in Kraft getreten
+am 1. Januar 2013 (Amtsblatt 2011, S. 1591, Amtsblatt 2012,
 S. 320).
 
 Schaffhauser Rechtsbuch 1997
 
 1/2013
 
-47
+49
 
 173.200
 
-48
+50
 
 Justizgesetz
 
