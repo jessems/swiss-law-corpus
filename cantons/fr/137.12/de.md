@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.12"
 title: "Reglement über das Notariatspraktikum und die Anwalts- und Notariatsprüfungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/25811/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/25816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5685"
 format: "pdf"
 ---
@@ -13,17 +13,15 @@ format: "pdf"
 Reglement
 vom 13. Dezember 1977
 
-über das Notariatspraktikum und die Anwalts- und
-Notariatsprüfungen
+über das Notariatspraktikum und die Notariatsprüfungen
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 12. Dezember 2002 über den Anwaltsberuf;
 gestützt auf das Gesetz vom 20. September 1967 über das Notariat;
 auf Antrag der Direktion der Justiz, der Gemeinden und Pfarreien,
 
 beschliesst:
 ERSTES KAPITEL
-Notariatspraktikum
+Praktikum
 Art. 1
 
 Bewilligung
@@ -44,22 +42,16 @@ b) Gesuch
 Der Bewerber für ein Notariatspraktikum hat ein schriftliches Gesuch
 einzureichen und folgende Ausweise vorzulegen:
 a) eine Bescheinigung darüber, dass er handlungsfähig ist;
+b) ein Leumundszeugnis;
+c) einen Auszug aus dem Strafregister;
 1
 
-Anwaltsberuf und Notariat, Praktika und Examen – R
-
-b)
-c)
-d)
-e)
+Notariat, Praktika und Examen – R
 
 137.12
 
-ein Leumundszeugnis;
-einen Auszug aus dem Strafregister;
-sein Rechtslizentiatendiplom oder eine diesbezügliche Bescheinigung;
-Bescheinigungen über seine Anstellung als Praktikant.
-
+d) sein Rechtslizentiatendiplom oder eine diesbezügliche Bescheinigung;
+e) Bescheinigungen über seine Anstellung als Praktikant.
 Art. 3
 c) Dauer
 1 Diese Bewilligung wird für die Dauer von drei Jahren erteilt. Sie kann,
@@ -89,7 +81,6 @@ b) Unterbrüche
 
 entsprechende Verlängerung des Praktikums nach sich.
 2 Sie sind der Direktion im Voraus zu melden.
-
 Art. 7
 
 Praktikumsstelle
@@ -109,7 +100,7 @@ Notariatspraktikum des Rechtsanwalts
 
 2
 
-Anwaltsberuf und Notariat, Praktika und Examen – R
+Notariat, Praktika und Examen – R
 
 Art. 9
 
@@ -125,30 +116,24 @@ II. KAPITEL
 Allgemeine Bestimmungen über die Examen
 Art. 10
 Zweck
-Das Examen soll ergeben, ob der Kandidat die zur Ausübung des
-Anwaltsberufs oder des Notariats erforderlichen Kenntnisse und
-Fähigkeiten besitzt.
+Das Examen soll ergeben, ob der Kandidat die zur Ausübung des Notariats
+erforderlichen Kenntnisse und Fähigkeiten besitzt.
 Art. 11
-
 Form und Sprache
-
 1 Das Examen umfasst schriftliche Prüfungen und eine mündliche Prüfung.
 2 Es wird nach der Wahl des Kandidaten in französischer oder in deutscher
-
 Sprache abgelegt.
 3 Die mündliche Prüfung ist öffentlich. In zwingenden Fällen kann jedoch
-
 die Öffentlichkeit ausgeschlossen werden.
 Art. 12
 
 Sessionen
 
-1 Es finden jährlich drei Examenssessionen statt, die im Februar, im Mai
+1 Es finden jährlich drei Examenssessionen statt, die im Januar, im Mai und
 
-und im Oktober beginnen.
+im September beginnen.
 2 Die Dauer einer Session beträgt höchstens fünf Monate.
 3 Die Direktion setzt die Prüfungsdaten fest.
-
 Art 13
 
 Zulassung
@@ -156,23 +141,23 @@ a) Bedingungen
 1 Um zum Examen zugelassen zu werden, muss der Kandidat ein
 schriftliches Gesuch einreichen und die in Artikel 9 vorgesehenen
 Praktikumsbescheinigungen vorlegen.
-2 Das Zulassungsgesuch ist innert folgender Fristen an die Direktion zu
-richten:
+2 Das Zulassungsgesuch muss innert folgender Fristen an die Direktion
+gerichtet werden:
 a) vom 10. bis 28. Februar für die im Mai beginnende Session;
-b) vom 15. bis 31. Juli für die im Oktober beginnende Session;
-c) vom 15. bis 30. November für die im Februar beginnende Session.
+b) vom 15. bis 30. Juni für die im September beginnende Session;
+c) vom 15. bis 31. Oktober für die im Januar beginnende Session.
 
 3
 
+Notariat, Praktika und Examen – R
+
 137.12
 
-Anwaltsberuf und Notariat, Praktika und Examen – R
 3
 
 Der Kandidat, der ein einziges Examen wiederholen muss, kann ein
 Zulassungsgesuch für die nächste Session innert zehn Tagen seit der
 Bewertungssitzung stellen, an der sein Misserfolg festgestellt wurde.
-
 Art. 14
 
 b) Gebühr
@@ -182,171 +167,90 @@ b) Gebühr
 gesetzten Frist eine Gebühr zu entrichten, die zur Deckung der
 Examenskosten verwendet wird.
 2 Diese Gebühr beträgt:
-a) 300 Franken für die schriftlichen Prüfungen an sich, und zusätzlich
-150 Franken pro Prüfung.
-b) 450 Franken für die mündliche Prüfung.
+a) 400 Franken für die schriftlichen Prüfungen an sich, und zusätzlich 200
+Franken pro Prüfung.
+b) 600 Franken für die mündliche Prüfung.
 3 Zieht sich der Kandidat von den Prüfungen zurück, so entscheidet die
 Direktion, ob und in welchem Umfang die Gebühr zurückerstattet wird.
 Art. 15
 
 Prüfungskommissionen
 a) Zusammensetzung im Allgemeinen
-1 Die Prüfungskommission für die Notariatskandidaten besteht aus dem
-Direktionsvorsteher und vierzehn weiteren Mitgliedern, die vom Staatsrat
-für eine allgemeine Amtsperiode ernannt werden.
-1bis Die Zusammensetzung der Prüfungskommission für Anwaltskandidaten
-ist im Gesetz über den Anwaltsberuf festgelegt.
-2 Jede der beiden Kommissionen gliedert sich in eine französischsprachige
-und eine deutschsprachige Abteilung.
-3 Die Prüfungskommissionen haben ihre Adresse beim Amt für Justiz.
+1
+Die Prüfungskommission für die Notariatskandidaten (die
+Prüfungskommission) besteht aus 15 Mitgliedern, die vom Staatsrat für
+eine allgemeine Amtsperiode ernannt werden.
+1bis …
+2 Sie gliedert sich in eine französischsprachige und eine deutschsprachige
+Abteilung
+3 Sie hat ihre Adresse beim Amt für Justiz.
 Art. 16
 
 b) Zusammensetzung zur Abnahme der Prüfungen
 
-1 Die Kommissionen setzen sich aus fünf Mitgliedern zusammen, darunter
+1 Die Prüfungskommission setzt sich aus 5 Mitgliedern zusammen, darunter
 
-mindestens zwei im Register eingetragene Rechtsanwälte beziehungsweise
-zwei Notare.
+mindestens zwei Notare.
 2 Die Direktion bestimmt für jede Session die Zusammensetzung der
-Kommission. Sie bezeichnet die Urheber der in den schriftlichen Prüfungen
-zu behandelnden Fälle und die Hauptexaminatoren für die Fächer der
-mündlichen Prüfung.
+Prüfungskommission. Sie bezeichnet die Urheber der in den schriftlichen
+Prüfungen zu behandelnden Fälle und die Hauptexaminatoren für die
+Fächer der mündlichen Prüfung.
 Art. 17
 
 c) Sekretariat
 
-Der Vorsteher des Amtes
-Prüfungskommissionen.
-
-für
-
-Justiz
-
-amtet
-
-als
-
-Sekretär
-
-der
-
-4
-
-Anwaltsberuf und Notariat, Praktika und Examen – R
-
+Das Amt für Justiz stellt das Sekretariat der Prüfungskommission.
 Art. 18
-
-137.12
 
 d) Ausstand
 
 1 Es haben in den Ausstand zu treten:
 
+4
+
+Notariat, Praktika und Examen – R
+
+137.12
+
 a) Verwandte und Verschwägerte des Kandidaten in gerader Linie in allen
 Graden, und in der Seitenlinie bis zum sechsten Grad einschliesslich;
-b) die Rechtsanwälte und die Notare, bei denen das Praktikum ganz oder
+b) Personen, unter deren Verantwortung das Praktikum ganz oder
 teilweise absolviert wurde.
-2 Zudem muss ein Mitglied oder der Sekretär der Kommission in den
-übrigen Fällen, die im Gesetz über die Verwaltungsrechtspflege vorgesehen
-sind, in den Ausstand treten.
+2 Zudem muss ein Mitglied oder der Sekretär der Prüfungskommission in
+den übrigen Fällen, die im Gesetz über die Verwaltungsrechtspflege
+vorgesehen sind, in den Ausstand treten.
 Art. 19
 
 Sitzungen
 
-1 Die Kommission tritt zur Bewertung der schriftlichen Prüfungen und zur
+1 Die Prüfungskommission tritt zur Bewertung der schriftlichen Prüfungen
 
-Abnahme der mündlichen Prüfung zusammen. Die fünf Mitglieder müssen
-anwesend sein.
+und zur Abnahme der mündlichen Prüfung zusammen. Die fünf Mitglieder
+müssen anwesend sein.
 1bis ...
-2 Die Beschlüsse der Kommission werden mit der Mehrheit der Stimmen
-gefasst. Jedes Mitglied ist zur Stimmabgabe verpflichtet.
+2 Die Beschlüsse der Prüfungskommission werden mit der Mehrheit der
+Stimmen gefasst. Jedes Mitglied ist zur Stimmabgabe verpflichtet.
+
 Art. 20
 Auskünfte
 Kandidaten, die im Examen durchgefallen sind, können von der
-Kommission über die Gründe ihres Misserfolges Auskunft erhalten.
+Prüfungskommission über die Gründe ihres Misserfolges Auskunft
+erhalten.
 Art. 21
-...
 
 Beschwerde
 
+...
 III. KAPITEL
 Schriftliche Prüfungen
-A) Anwaltskandidat
-Art. 22
-Gegenstand
-Der Anwaltskandidat legt drei schriftliche Prüfungen ab, die sich auf
-folgende Rechtsgebiete erstrecken:
-a) Privatrecht und Zivilprozess;
-b) Strafrecht und Strafprozess;
-c) Verwaltungsrecht einschliesslich Verwaltungsverfahren.
-
-1
-
-5
-
-Anwaltsberuf und Notariat, Praktika und Examen – R
-
-137.12
-
-2 Jede Prüfung umfasst die Behandlung eines oder mehrerer praktischer
-
-Fälle und besteht in der Regel in der Abfassung einer Prozessschrift oder
-einer Rechtsauskunft.
-Art. 23
-
-Bedingungen
-
-1 Der Kandidat behandelt in drei Sitzungen, die für das Privatrecht und den
-
-Zivilprozess acht Stunden, für die beiden andern Prüfungen je sechs
-Stunden dauern, die Rechtsfälle, die ihm zu Beginn jeder Sitzung
-übergeben werden. Die einzelnen Sitzungen finden in der Regel in einem
-Abstand von einer Woche statt.
-2 Die Prüfungen erfolgen unter Klausur und ohne Unterbrechung.
-3 Der Kandidat verfügt über die erforderlichen Gesetzestexte in den
-üblichen Ausgaben. Er kann zudem die vom Urheber der zu behandelnden
-Fälle bezeichneten Werke benützen.
-Art. 24
-
-Bewertung der Arbeiten
-
-1 Die Arbeiten werden allen Examinatoren gleichzeitig zugesandt.
-2
-
-Die gemäss Artikel 19 versammelte Kommission bestimmt für jede
-Prüfung, ob die Arbeit genügend oder ungenügend ist.
-Art. 25
-
-Ergebnis
-
-1
-
-Der Kandidat hat die schriftlichen Prüfungen bestanden, wenn jede
-Prüfungsarbeit als genügend bewertet wird.
-2 Wer nicht bestanden hat und erneut zum Examen antritt, hat jene
-Prüfungen zu wiederholen, in denen er kein genügendes Ergebnis erzielt
-hat.
-3 Wer ohne genügenden Grund sich vom Examen zurückzieht, zu einer
-Prüfung nicht antritt oder im Verlauf einer Prüfung aufgibt, gilt als
-durchgefallen. Die Kommission entscheidet, ob ein genügender Grund
-vorliegt und welche Prüfungen gegebenenfalls noch abgelegt werden
-müssen.
-4 Nach einem dritten Misserfolg wird der Kandidat nicht mehr zu den
-Prüfungen zugelassen.
-5 Der Entscheid der Kommission wird dem Kandidaten schriftlich
-mitgeteilt.
-
-6
-
-Anwaltsberuf und Notariat, Praktika und Examen – R
-
-137.12
-
-B) Notariatskandidat
+Art. 22–25
+…
 Art. 26
+
 Gegenstand
-Die schriftlichen Prüfungen des Notariatskandidaten bestehen in der
-Abfassung von sechs notariellen Urkunden.
+
+Die schriftlichen Prüfungen bestehen in der Abfassung von sechs
+notariellen Urkunden.
 Art. 27
 
 Bedingungen
@@ -357,7 +261,16 @@ Die Prüfungen werden in zwei Sitzungen abgelegt, in denen je drei
 Urkunden abzufassen sind. Diese Sitzungen dauern je acht Stunden und
 finden in der Regel in einem Abstand von einer Woche statt.
 2 Die Prüfungen erfolgen unter Klausur und ohne Unterbrechung.
-3 Der Kandidat verfügt über die erforderlichen Gesetzestexte in den
+
+5
+
+Notariat, Praktika und Examen – R
+
+137.12
+
+3
+
+Der Kandidat verfügt über die erforderlichen Gesetzestexte in den
 üblichen Ausgaben. Er kann zudem die vom Urheber der zu behandelnden
 Fälle bezeichneten Werke benützen.
 Art. 28
@@ -365,36 +278,26 @@ Art. 28
 Bewertung der Arbeiten
 
 1 Die Arbeiten werden allen Examinatoren gleichzeitig zugesandt.
-2
-
-Die gemäss Artikel 19 versammelte Kommission bestimmt bezüglich
-jeder Urkunde, ob sie der Form nach korrekt und dem Inhalt nach genügend
-ist.
+2 Die gemäss Artikel 19 versammelte Prüfungskommission bestimmt
+bezüglich jeder Urkunde, ob sie der Form nach korrekt und dem Inhalt nach
+genügend ist.
 
 Art. 29
 Ergebnis
-Der Kandidat hat die Prüfungen bestanden, wenn jede Urkunde
+1 Der Kandidat hat die Prüfungen bestanden, wenn jede Urkunde
 angenommen wird.
 2 Wer nicht bestanden hat und erneut zum Examen antritt, hat wiederum
 sechs Urkunden abzufassen; wurde jedoch nur eine Urkunde nicht
 angenommen, so sind nur noch drei Urkunden abzufassen.
 3 Wer ohne genügenden Grund sich vom Examen zurückzieht, zu einer
 Prüfung nicht antritt oder im Verlauf einer Prüfung aufgibt, gilt als
-durchgefallen. Die Kommission entscheidet, ob ein genügender Grund
-vorliegt und wieviele Urkunden gegebenenfalls noch abgefasst werden
-müssen.
+durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender
+Grund vorliegt und wieviele Urkunden gegebenenfalls noch abgefasst
+werden müssen.
 4 Nach einem dritten Misserfolg wird der Kandidat nicht mehr zu den
 Prüfungen zugelassen.
-5 Der Entscheid der Kommission wird dem Kandidaten schriftlich
+5 Der Entscheid der Prüfungskommission wird dem Kandidaten schriftlich
 mitgeteilt.
-1
-
-7
-
-Anwaltsberuf und Notariat, Praktika und Examen – R
-
-137.12
-
 IV. KAPITEL
 Mündliche Prüfung
 Art. 30
@@ -402,25 +305,22 @@ Zulassung
 Der Kandidat, der die schriftlichen Prüfungen bestanden hat, wird zur
 mündlichen Prüfung zugelassen.
 Art. 31
+…
+Art. 32
 
 Gegenstand
-a) Anwaltschaft
-1 Die mündliche Prüfung des Anwaltskandidaten erstreckt sich auf folgende
-Fächer:
-a) Zivilprozess;
-b) Strafprozess;
-c) Verwaltungsverfahren und subsidiäre Verfassungsbeschwerde;
-d) Betreibungsrecht;
-e) Standesregeln und Anwaltsgesetzgebung.
-Die Dauer der Befragung beträgt in der Regel zwanzig Minuten pro Fach.
-2 Ausserdem hat der Kandidat ein ungefähr fünfzehnminütiges Plädoyer
-über einen Gegenstand zu halten, der ihm mindestens zehn Tage im voraus
-bekanntgegeben wird. Das Ablesen eines Textes ist verboten; doch können
-Notizen benützt werden.
-Art. 32
-b) Notariat
+
+1
+
 Die mündliche Prüfung des Notariatskandidaten erstreckt sich auf
 folgende Fächer:
+
+6
+
+Notariat, Praktika und Examen – R
+
+137.12
+
 a) Zivilrecht;
 b) Obligationen- und Handelsrecht;
 c) Steuerrecht;
@@ -429,8 +329,6 @@ Die Dauer der Befragung beträgt in der Regel dreissig Minuten pro Fach.
 2 Für Rechtsanwälte, die das Notariatsexamen ablegen, beschränkt sich die
 mündliche Prüfung auf das Steuerrecht und die Gesetzgebung über das
 Notariat.
-1
-
 Art. 33
 
 Ergebnis
@@ -439,29 +337,22 @@ Ergebnis
 
 Der Kandidat hat das Examen bestanden, wenn das Ergebnis der
 mündlichen Prüfung als genügend bewertet wird.
-8
-
-137.12
-
-Anwaltsberuf und Notariat, Praktika und Examen – R
-
 2 Wer die mündliche Prüfung nicht bestanden hat und erneut dazu antritt,
-
 hat sie nochmals in vollem Umfang abzulegen.
-Wer ohne genügenden Grund sich vom Examen zurückzieht, zur
+3 Wer ohne genügenden Grund sich vom Examen zurückzieht, zur
 mündlichen Prüfung nicht antritt oder im Verlauf der Prüfung aufgibt, gilt
-als durchgefallen. Die Kommission entscheidet, ob ein genügender Grund
-vorliegt.
+als durchgefallen. Die Prüfungskommission entscheidet, ob ein genügender
+Grund vorliegt.
 4 Nach einem dritten Misserfolg wird der Kandidat nicht mehr zur
 mündlichen Prüfung zugelassen.
-5 Der Entscheid der Kommission wird dem Kandidaten noch während der
-Sitzung mitgeteilt und in der Folge schriftlich bestätigt.
-3
-
+5 Der Entscheid der Prüfungskommission wird dem Kandidaten noch
+während der Sitzung mitgeteilt und in der Folge schriftlich bestätigt.
 Art. 34
+
 Befähigungsausweis
-Die Kommission stellt dem Kandidaten, der das Examen mit Erfolg
-bestanden hat, einen Befähigungsausweis aus.
+
+Die Prüfungskommission stellt dem Kandidaten, der das Examen mit
+Erfolg bestanden hat, einen Befähigungsausweis aus.
 V. KAPITEL
 Schlussbestimmungen
 Art. 35
@@ -470,11 +361,14 @@ Die Prüfungsordnung für Rechtsanwalts- und Notariatskandidaten vom 31.
 Januar 1947, abgeändert am 19. Juni 1970, 2. März 1971 und 19. Dezember
 1972, wird aufgehoben.
 Art. 36
-
 Inkrafttreten
-
 1 Dieses Reglement tritt am 1. Januar 1978 in Kraft.
 2 ... 1)
+7
+
+137.12
+
+Notariat, Praktika und Examen – R
 1) Gegenstandslos
 
 gewordene
@@ -493,4 +387,4 @@ Veröffentlichung
 Dieses Reglement ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
-9
+8
