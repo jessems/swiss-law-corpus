@@ -1,21 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2012"
+title: "Verordnung über die Festsetzung der Gehaltsskalen des Staatspersonals für das Jahr 2013"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/24571/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/24575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Verordnung
-vom 13. Dezember 2011
+vom 18. Dezember 2012
 
 über die Festsetzung der Gehaltsskalen des Staatspersonals
-für das Jahr 2012
-
+für das Jahr 2013
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 81 und 137 des Gesetzes vom 17. Oktober 2001
 über das Staatspersonal (StPG);
@@ -24,54 +23,42 @@ das Staatspersonal (StPR);
 in Erwägung:
 Der Landesindex der Konsumentenpreise, der als Bezugsgrösse für die
 Berechnung des Teuerungsausgleichs für die Gehälter des Staatspersonals
-dient, lag Ende November 2011 bei 109 Punkten (Basis Mai 2000 = 100
-Punkte). Gegenüber November 2010 (109,6 Punkte) ist er somit um 0,6
-Punkte, also um etwa 0,5 % gesunken. Artikel 81 Abs. 3 StPG sieht bei
-rückläufigem Kosumentenpreisindex nicht ausdrücklich die Möglichkeit
-einer Anpassung nach unten vor. Gemäss dem Bundesamt für Statistik
-beträgt ausserdem die voraussichtliche durchschnittliche Teuerung über das
-ganze Jahr 2011 0,4 %. Somit ist es angezeigt, die Gehälter des
+dient, lag Ende November 2012 bei 108,6 Punkten (Basis Mai 2000 = 100
+Punkte). Er ist gegenüber November 2011 (109,0 Punkte) um 0,4 Punkte
+zurückgegangen. Der Staatsrat hat trotzdem beschlossen, die Gehälter des
 Staatspersonals auf dem Stand nach dem Index von November 2010, also
-dem Index von 109,6 Punkten zu belassen.
+dem Index von 109,6 Punkten, zu belassen.
 In Anwendung von Artikel 81 Abs. 4 StPG hat der Staatsrat auch
-beschlossen, eine Reallohnerhöhung von 0,5 % zu gewähren und am
-Grundsatz des schrittweisen Einbezugs der Treueprämie in das Grundgehalt
-festzuhalten.
+beschlossen, am Grundsatz des schrittweisen Einbezugs der Treueprämie in
+das Grundgehalt festzuhalten.
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
 Art. 1
 Anpassung der Gehaltsskalen
-1
 Die allgemeine Gehaltsskala und die Sondergehaltsskala des
 Staatspersonals (Gehaltsskalen) bleiben auf dem Stand nach dem Index von
-November 2010, d. h. 109,6 Punkte (Mai 2000 = 100 Punkte).
+November 2010 (109,6 Punkte, Mai 2000 = 100 Punkte).
+
 1
 
 122.72.31
 
 Staatspersonal, Gehaltsskalen – V
 
-2 Die Gehaltsskalen werden real um 0,5 % erhöht. Dieser Anpassung wird
-
-bei den nächsten realen Anpassungen der Gehaltsskala nach Artikel 81
-Abs. 2 Bst. b StPG Rechnung getragen.
 Art. 2
 
 Erhöhung des Höchstbetrags der Gehaltsklassen und Kürzung
 der Treueprämie
-1 Nach Anpassung der Gehaltsskalen gemäss Artikel 1 Abs. 2 wird der
+1 Nach Anpassung der Gehaltsskalen gemäss Artikel 1 wird der
 Höchstbetrag der einzelnen Gehaltsklassen um 300 Franken erhöht (13.
 Monatsgehalt eingeschlossen).
 2 Gemäss Artikel 155 Abs. 3 StPR wird die Treueprämie um 150 Franken
 gekürzt.
 Art. 3
-
-Allgemeine Gehaltsskala per 1. Januar 2012
-
+Allgemeine Gehaltsskala per 1. Januar 2013
 1 Für die Festsetzung des Grundgehalts des Staatspersonals per 1. Januar
-
-2012 ist folgende allgemeine Gehaltsskala massgebend:
+2013 ist folgende allgemeine Gehaltsskala massgebend:
 Klasse
 
 Minimum
@@ -92,9 +79,9 @@ Monatsgehalt)
 
 44 057.65
 
-58 371.00
+58 660.80
 
-63 235.25
+63 549.20
 
 02
 
@@ -102,9 +89,9 @@ Monatsgehalt)
 
 44 965.70
 
-60 261.60
+60 551.40
 
-65 283.40
+65 597.35
 
 03
 
@@ -112,9 +99,9 @@ Monatsgehalt)
 
 45 982.30
 
-62 305.20
+62 594.40
 
-67 497.30
+67 810.60
 
 04
 
@@ -122,9 +109,9 @@ Monatsgehalt)
 
 47 128.25
 
-64 414.80
+64 704.00
 
-69 782.70
+70 096.00
 
 05
 
@@ -132,9 +119,9 @@ Monatsgehalt)
 
 48 406.15
 
-66 672.60
+66 961.80
 
-72 228.65
+72 541.95
 
 06
 
@@ -142,9 +129,9 @@ Monatsgehalt)
 
 49 799.10
 
-68 984.40
+69 273.60
 
-74 733.10
+75 046.40
 
 07
 
@@ -152,9 +139,9 @@ Monatsgehalt)
 
 51 307.10
 
-71 454.60
+71 744.40
 
-77 409.15
+77 723.10
 
 08
 
@@ -162,9 +149,9 @@ Monatsgehalt)
 
 52 932.10
 
-74 033.40
+74 322.60
 
-80 202.85
+80 516.15
 
 09
 
@@ -172,9 +159,9 @@ Monatsgehalt)
 
 54 683.85
 
-76 650.00
+76 939.20
 
-83 037.50
+83 350.80
 
 10
 
@@ -182,9 +169,9 @@ Monatsgehalt)
 
 56 564.30
 
-79 385.40
+79 674.60
 
-86 000.85
+86 314.15
 
 11
 
@@ -192,9 +179,9 @@ Monatsgehalt)
 
 58 576.70
 
-82 294.80
+82 584.00
 
-89 152.70
+89 466.00
 
 12
 
@@ -202,9 +189,9 @@ Monatsgehalt)
 
 60 707.40
 
-85 366.20
+85 655.40
 
-92 480.05
+92 793.35
 
 13
 
@@ -212,9 +199,9 @@ Monatsgehalt)
 
 62 957.05
 
-88 468.80
+88 758.00
 
-95 841.20
+96 154.50
 
 14
 
@@ -222,9 +209,9 @@ Monatsgehalt)
 
 65 344.50
 
-91 698.60
+91 987.80
 
-99 340.15
+99 653.45
 
 15
 
@@ -232,9 +219,39 @@ Monatsgehalt)
 
 67 859.35
 
-95 020.20
+95 309.40
 
-102 938.55
+103 251.85
+
+16
+
+65 088.60
+
+70 512.65
+
+98 784.00
+
+107 016.00
+
+17
+
+67 661.40
+
+73 299.85
+
+102 330.00
+
+110 857.50
+
+18
+
+70 354.80
+
+76 217.70
+
+106 023.00
+
+114 858.25
 
 2
 
@@ -256,45 +273,15 @@ Maximum
 (einschl. 13.
 Monatsgehalt)
 
-16
-
-65 088.60
-
-70 512.65
-
-98 494.80
-
-106 702.70
-
-17
-
-67 661.40
-
-73 299.85
-
-102 040.20
-
-110 543.55
-
-18
-
-70 354.80
-
-76 217.70
-
-105 733.80
-
-114 544.95
-
 19
 
 73 161.00
 
 79 257.75
 
-109 566.00
+109 855.20
 
-118 696.50
+119 009.80
 
 20
 
@@ -302,9 +289,9 @@ Monatsgehalt)
 
 82 445.35
 
-113 586.60
+113 875.80
 
-123 052.15
+123 365.45
 
 21
 
@@ -312,9 +299,9 @@ Monatsgehalt)
 
 85 768.80
 
-117 759.00
+118 048.20
 
-127 572.25
+127 885.55
 
 22
 
@@ -322,9 +309,9 @@ Monatsgehalt)
 
 89 236.55
 
-122 117.40
+122 407.20
 
-132 293.85
+132 607.80
 
 23
 
@@ -332,9 +319,9 @@ Monatsgehalt)
 
 92 847.30
 
-126 634.20
+126 923.40
 
-137 187.05
+137 500.35
 
 24
 
@@ -342,9 +329,9 @@ Monatsgehalt)
 
 96 581.55
 
-131 238.60
+131 527.80
 
-142 175.15
+142 488.45
 
 25
 
@@ -352,9 +339,9 @@ Monatsgehalt)
 
 100 475.05
 
-136 015.80
+136 305.60
 
-147 350.45
+147 664.40
 
 26
 
@@ -362,9 +349,9 @@ Monatsgehalt)
 
 104 505.05
 
-140 972.40
+141 261.60
 
-152 720.10
+153 033.40
 
 27
 
@@ -372,9 +359,9 @@ Monatsgehalt)
 
 108 685.85
 
-146 041.80
+146 331.00
 
-158 211.95
+158 525.25
 
 28
 
@@ -382,9 +369,9 @@ Monatsgehalt)
 
 113 010.30
 
-151 296.00
+151 585.20
 
-163 904.00
+164 217.30
 
 29
 
@@ -392,9 +379,9 @@ Monatsgehalt)
 
 117 466.05
 
-156 645.60
+156 934.80
 
-169 699.40
+170 012.70
 
 30
 
@@ -402,9 +389,9 @@ Monatsgehalt)
 
 122 086.25
 
-162 225.60
+162 514.80
 
-175 744.40
+176 057.70
 
 31
 
@@ -412,9 +399,9 @@ Monatsgehalt)
 
 126 852.05
 
-167 940.00
+168 229.20
 
-181 935.00
+182 248.30
 
 32
 
@@ -422,9 +409,9 @@ Monatsgehalt)
 
 131 780.35
 
-173 751.60
+174 040.80
 
-188 230.90
+188 544.20
 
 33
 
@@ -432,9 +419,9 @@ Monatsgehalt)
 
 136 854.90
 
-179 777.40
+180 066.60
 
-194 758.85
+195 072.15
 
 34
 
@@ -442,9 +429,9 @@ Monatsgehalt)
 
 142 068.55
 
-186 010.20
+186 299.40
 
-201 511.05
+201 824.35
 
 35
 
@@ -452,9 +439,9 @@ Monatsgehalt)
 
 147 451.20
 
-192 320.40
+192 609.60
 
-208 347.10
+208 660.40
 
 36
 
@@ -462,27 +449,17 @@ Monatsgehalt)
 
 152 984.65
 
-198 848.40
+199 137.60
 
-215 419.10
+215 732.40
 
 2 Die Gehaltsskala entspricht dem Landesindex der Konsumentenpreise von
-
 109,6 Punkten (Mai 2000 = 100 Punkte).
+
 Art. 4
-
-Sondergehaltsskala per 1. Januar 2012
-
+Sondergehaltsskala per 1. Januar 2013
 1 Für die Festsetzung des Grundgehalts gewisser Personalkategorien des
-
-Staates per 1. Januar 2012 gilt folgende Sondergehaltsskala:
-
-3
-
-122.72.31
-
-Staatspersonal, Gehaltsskalen – V
-
+Staates per 1. Januar 2013 gilt folgende Sondergehaltsskala:
 Klasse
 
 Minimum
@@ -503,9 +480,15 @@ H01
 
 158 672.15
 
-205 519.20
+205 808.40
 
-222 645.80
+222 959.10
+
+3
+
+122.72.31
+
+Staatspersonal, Gehaltsskalen – V
 
 H02
 
@@ -513,9 +496,9 @@ H02
 
 164 540.35
 
-212 461.20
+212 750.40
 
-230 166.30
+230 479.60
 
 H03
 
@@ -523,9 +506,9 @@ H03
 
 170 541.15
 
-219 421.20
+219 711.00
 
-237 706.30
+238 020.25
 
 H04
 
@@ -533,29 +516,29 @@ H04
 
 176 715.50
 
-226 620.00
+226 909.20
 
-245 505.00
+245 818.30
 
 2 Die Gehaltsskala entspricht dem Landesindex der Konsumentenpreise von
 109,6 Punkten (Mai 2000 = 100 Punkte).
 
 Art. 5
+
 Subventionierte Sektoren
+
 In den Sektoren, deren Personalkosten vom Staat subventioniert werden,
 werden die Subventionen im gleichen Verhältnis angepasst wie die
 Gehälter des Staatspersonals.
 Art. 6
-
 Aufhebung bisherigen Rechts
-
-Die Verordnung vom 21. Dezember 2010 über die Festsetzung der
-Gehaltsskalen des Staatspersonals für das Jahr 2011 (SGF 122.72.31) wird
+Die Verordnung vom 13. Dezember 2011 über die Festsetzung der
+Gehaltsskalen des Staatspersonals für das Jahr 2012 (SGF 122.72.31) wird
 aufgehoben.
 Art. 7
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 4
