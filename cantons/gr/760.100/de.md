@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "760.100"
 title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42486/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/42489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8004"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ reipatentes erworben.
 
 1) B vom 14. Dezember 1999/413, GRP 1999/2000, 939
 
-1.01.2011
+01.01.2013
 
 1
 
@@ -79,13 +79,12 @@ Ausfertigung und das Mittragen der kantonalen Fischereipatente 2).
 Mitangelrecht
 
 Art. 6
-1
-Das Mitangelrecht berechtigt Jugendliche bis 13 Jahre zur Ausübung der
-Fischerei unter Aufsicht eines mündigen Patentinhabers. Massgebend für
-die Altersgrenze des Mitanglers ist das Kalenderjahr.
-Die Ausübung des Mitangelrechtes hat mit dem Angelgerät des aufsichtspflichtigen Patentinhabers zu erfolgen. Gefangene Fische werden einem allfälligen Tageskontingent des Patentinhabers angerechnet.
-
+1 3)
+Das Mitangelrecht berechtigt Jugendliche bis 13 Jahre zur Ausübung
+der Fischerei unter Aufsicht eines volljährigen Patentinhabers.
+Massgebend für die Altersgrenze des Mitanglers ist das Kalenderjahr.
 2
+Die Ausübung des Mitangelrechtes hat mit dem Angelgerät des aufsichtspflichtigen Patentinhabers zu erfolgen. Gefangene Fische werden einem allfälligen Tageskontingent des Patentinhabers angerechnet.
 
 Verweigerungsgründe
 
@@ -103,31 +102,33 @@ Art. 8
 Bewerber für ein Fischereipatent haben den Patentabgabestellen über die
 Bezugsvoraussetzungen und Verweigerungsgründe wahrheitsgemäss Auskunft zu erteilen.
 Art. 9
+1
 Die Gebührenhöhe für die Fischereipatente richtet sich nach der Gültigkeitsdauer, wobei für Personen mit Wohnsitz im Kanton folgende Ansätze
 gelten:
-Fr. 200.–
 a. Jahrespatent
+Fr. 200.–
 b. Monatspatent
 Fr. 150.–
 c. Halbmonatspatent
 Fr. 120.–
-d. Wochenpatent
-Fr. 80.–
-e. Tagespatent
-Fr. 30.–
-1
-
 1) BR 760.110
 2) BR 760.180
+3) Fassung gemäss Art. 163 Abs. 1 des Einführungsgesetzes zum Schweizerischen
+
+Zivilgesetzbuch, BR 210.100; am 1. Januar 2013 in Kraft getreten.
 
 2
 
-1.01.2011
+01.01.2013
 
 Fischereigesetz
 
 760.100
 
+d. Wochenpatent
+Fr. 80.–
+e. Tagespatent
+Fr. 30.–
 2
 Personen ohne Wohnsitz im Kanton haben höchstens die dreifache Gebühr zu entrichten.
 3
@@ -173,15 +174,15 @@ e. die Fangmethoden und Fischköder;
 f. den Fang und das Verwenden von Köderfischen;
 g. den Fang von Fischnährtieren;
 h. das Zurückversetzen von geschonten Fischen und Krebsen;
-i. das Halten von Fischen;
-j. den Laichfischfang;
-1.01.2011
+01.01.2013
 
 3
 
 760.100
 
 Fischereigesetz
+i. das Halten von Fischen;
+j. den Laichfischfang;
 k. den Besatz der Gewässer;
 l. die Grundlagenbeschaffung.
 2
@@ -205,13 +206,14 @@ Fischerei
 
 3. Uferbegehung
 
+1
+
 Art. 14
 Zur Ausübung der Fischerei dürfen die Ufer des Festlandes und von Inseln bis zum Wasserrand betreten werden.
 2
 Ohne gleichzeitig zu fischen, dürfen Fischereiberechtigte das Flussbett
 watend betreten, um es zu durchqueren oder Hänger zu lösen.
 Art. 15
-1
 Die Grundeigentümer haben die Begehung des Ufers durch Patentinhaber zu dulden, soweit dies für die Ausübung der Fischerei notwendig ist.
 Für daraus entstehende Schäden haften die Patentinhaber nach den Bestimmungen des Zivilrechts.
 2
@@ -225,8 +227,6 @@ erforderlich ist.
 IV.
 Grundsatz
 
-Kantonsbeiträge
-
 4
 
 Schutz der Lebensräume
@@ -237,15 +237,16 @@ Die Lebensräume von Fischen, Krebsen und Fischnährtieren sind zu erhalten und 
 2
 Die Regierung kann die Ausübung von Freizeitaktivitäten und Wassersportarten in Gewässern beschränken oder untersagen, sofern der Schutz
 dieser Gewässer, der Ufer, der Pflanzen- und Tierwelt oder andere gewichtige öffentliche Interessen es erfordern.
-Art. 17
-Der Kanton kann Beiträge für Massnahmen zur Verbesserung der Lebensbedingungen der Fische und Krebse sowie zur lokalen Wiederherstellung
 
-1.01.2011
+01.01.2013
 
 Fischereigesetz
 
 760.100
 
+Art. 17
+Der Kanton kann Beiträge für Massnahmen zur Verbesserung der Lebens- Kantonsbeiträge
+bedingungen der Fische und Krebse sowie zur lokalen Wiederherstellung
 zerstörter Lebensräume gewähren, sofern diese Massnahmen im überwiegenden Interesse der Fischerei liegen.
 Art. 18
 Die Bewilligungspflicht für technische Eingriffe sowie die Anordnung Technische
@@ -254,14 +255,13 @@ von Massnahmen für Neuanlagen und für bestehende Anlagen richten sich Eingriff
 nach dem Bundesrecht.
 Recht
 Art. 19
-1)Die fischereirechtliche Bewilligung für technische Eingriffe wird vom 2. FischereiDepartement erteilt. Es kann diese Befugnisse ganz oder teilweise dem rechtliche
+1 1)
+Die fischereirechtliche Bewilligung für technische Eingriffe wird vom 2. FischereiDepartement erteilt. Es kann diese Befugnisse ganz oder teilweise dem rechtliche
 Bewilligung
 zuständigen Amt übertragen.
 2
 Erfordert ein Vorhaben weitere kantonale Bewilligungen, bestimmt die
 Regierung das Leitverfahren und bezeichnet die für die Erteilung der fischereirechtlichen Bewilligung zuständige Leitbehörde. Das Anhörungsrecht der kantonalen Fachstellen bleibt gewährleistet.
-1
-
 Art. 20
 Die Anordnung von Massnahmen für bestehende Anlagen erfolgt durch 3. Massnahmen
 für bestehende
@@ -276,14 +276,6 @@ Pflichtigen anordnen.
 Art. 22
 Wird das Fischertragsvermögen eines Gewässers durch technische Ein- 5. Entschädigung
 griffe geschmälert, setzt die für die Erteilung der fischereirechtlichen Bewilligung zuständige Behörde eine Entschädigung für den Ausfall des Fischertrages fest oder ordnet gleichwertige Ersatzmassnahmen an.
-Art. 23
-Haftung, Kosten
-Die Haftung für Schäden richtet sich nach dem Bundesrecht.
-für vorsorgliche
-2
-Das Departement kann die Kosten für vorsorgliche Massnahmen, welche Massnahmen
-die Behörden oder Dritte zur Feststellung, Abwehr oder Behebung einer
-1
 
 1) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
@@ -291,13 +283,24 @@ Kraft getreten.
 2) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
 Kraft getreten.
-1.01.2011
+01.01.2013
 
 5
 
 760.100
 
+Haftung, Kosten
+für vorsorgliche
+Massnahmen
+
 Fischereigesetz
+
+Art. 23
+1
+Die Haftung für Schäden richtet sich nach dem Bundesrecht.
+2
+Das Departement kann die Kosten für vorsorgliche Massnahmen, welche
+die Behörden oder Dritte zur Feststellung, Abwehr oder Behebung einer
 unmittelbar drohenden schädigenden Einwirkung auf Wassertiere und deren Lebensräume treffen, den Personen überbinden, die beim Schadenseintritt haftpflichtig würden.
 
 V.
@@ -344,14 +347,13 @@ Art. 29
 Die Ausübung der Sonderfischereirechte untersteht den fischereipolizeilichen Bestimmungen dieses Gesetzes.
 2
 Die Regierung kann Bestimmungen über die Ausfertigung und das Mittragen der Fischereiausweise erlassen.
-
 1) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
 Kraft getreten.
 
 6
 
-1.01.2011
+01.01.2013
 
 Fischereigesetz
 
@@ -407,7 +409,7 @@ Kraft getreten.
 4) Fassung gemäss Art. 55 des Jagdgesetzes; BR 740.000; am 1. Januar 2007 in
 
 Kraft getreten.
-1.01.2011
+01.01.2013
 
 7
 
@@ -470,7 +472,7 @@ gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 
 8
 
-1.01.2011
+01.01.2013
 
 Fischereigesetz
 
@@ -525,7 +527,7 @@ chenden Bestimmungen für die Betroffenen günstiger sind.
 Leistungsüberprüfung zur Sanierung des Kantonshaushalts vom 11. März 2003,
 3; GRP 2003/04, 299; tritt auf den 1. Februar 2004 in Kraft
 4) aRB 1969, 54 und Änderungen gemäss Register AGS
-1.01.2011
+01.01.2013
 
 9
 
@@ -544,4 +546,4 @@ RB vom 5. Dezember 2000 auf den 1. Januar 2001 in Kraft; Alle übrigen Bestimmun
 
 10
 
-1.01.2011
+01.01.2013
