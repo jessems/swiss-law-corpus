@@ -4,121 +4,74 @@ sr: "221.213.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/60"
 title: "Ordonnance du DEFR du 22 janvier 2008 sur l'établissement du taux hypothécaire moyen déterminant pour la fixation des loyers (Ordonnance sur le taux hypothécaire)"
 lang: "fr"
-version: "2008-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/60/20080201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-60-20080201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/60/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-60-20130101-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance du DFE
-sur l’établissement du taux hypothécaire moyen
-déterminant pour la fixation des loyers
-
 221.213.111
+
+Ordonnance du DEFR<br>sur l’établissement du taux hypothécaire moyen déterminant pour la fixation des loyers
 
 (Ordonnance sur le taux hypothécaire)
-du 22 janvier 2008 (Etat le 1er février 2008)
 
-Le Département fédéral de l’économie,
-vu l’art. 12a, al. 4, de l’ordonnance du 9 mai 1990 sur le bail à loyer et le bail à
-ferme d’habitations et de locaux commerciaux (OBLF)1,
+du 22 janvier 2008 (Etat le 1<sup>er</sup> janvier 2013)
+
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)*[^1]*,
+
+vu l’art. 12*a*, al. 4, de l’ordonnance du 9 mai 1990 sur le bail à loyer et le bail à ferme d’habitations et de locaux commerciaux (OBLF)[^2],
+
 arrête:
-Art. 1
 
-But
+###### Art. 1 But
 
 La présente ordonnance règle:
-a.
 
-la définition technique du taux d'intérêt moyen des créances hypothécaires
-en Suisse, qui sert à la fixation du taux d’intérêt de référence déterminant
-pour les loyers en vertu de l’art. 12a OBLF;
+- a. la définition technique du taux d’intérêt moyen des créances hypothécaires en Suisse, qui sert à la fixation du taux d’intérêt de référence déterminant pour les loyers en vertu de l’art. 12*a* OBLF;
+- b. le relevé des données de base nécessaires au calcul du taux hypothécaire moyen.
 
-b.
+###### Art. 2 Taux hypothécaire moyen
 
-le relevé des données de base nécessaires au calcul du taux hypothécaire
-moyen.
+<sup>1</sup> Le taux hypothécaire moyen est le taux d’intérêt moyen des créances hypothécaires, libellées en francs suisses, des banques en Suisse.
 
-Art. 2
+<sup>2</sup> Par créances hypothécaires, on entend les créances que les banques doivent présenter au titre de créances hypothécaires dans le bilan conformément aux prescriptions en matière d’établissement des comptes mentionnées dans l’ordonnance du 17 mai 1972 sur les banques[^3].
 
-Taux hypothécaire moyen
+<sup>3</sup> Sont réputées créances hypothécaires en Suisse les créances qui concernent un gage immobilier situé dans le pays.
 
-1 Le taux hypothécaire moyen est le taux d'intérêt moyen des créances hypothécai-
+<sup>4</sup> On entend par banque en Suisse toute personne physique ou morale ayant obtenu une autorisation au sens de l’art. 3 de la loi du 8 novembre 1934 sur les banques[^4].
 
-res, libellées en francs suisses, des banques en Suisse.
-2 Par créances hypothécaires, on entend les créances que les banques doivent présen-
+###### Art. 3 Relevé des données et obligation de renseigner
 
-ter au titre de créances hypothécaires dans le bilan conformément aux prescriptions
-en matière d’établissement des comptes mentionnées dans l’ordonnance du 17 mai
-1972 sur les banques2.
-3 Sont réputées créances hypothécaires en Suisse les créances qui concernent un
+<sup>1</sup> L’Office fédéral du logement (OFL) relève les données de base nécessaires au calcul du taux hypothécaire moyen trimestriellement. Il peut confier l’exécution technique du relevé des données et le calcul du taux hypothécaire moyen à des tiers.
 
-gage immobilier situé dans le pays.
-4 On entend par banque en Suisse toute personne physique ou morale ayant obtenu
+<sup>2</sup> L’obligation de renseigner concerne les banques dont les créances hypothécaires en Suisse libellées en francs excèdent le montant total de 300 millions de francs.
 
-une autorisation au sens de l’art. 3 de la loi du 8 novembre 1934 sur les banques3.
+<sup>3</sup> Les banques annoncent pour la fin de chaque trimestre (jour de référence) le montant total, en fonction du taux d’intérêt, des créances hypothécaires de leur siège ainsi que de leurs filiales en Suisse et à l’étranger après bilan.
 
-RO 2008 195
-1
-RS 221.213.11
-2
-RS 952.02
-3
-RS 952.0
+<sup>4</sup> Elles doivent fournir des informations conformes à la vérité, dans le délai imparti, gratuitement et sous la forme prescrite dans un délai d’un mois au plus après le jour de référence.
 
-1
+<sup>5</sup> L’OFL statue par voie de décision sur l’obligation d’informer et sur son étendue à la demande de la banque soumise à l’obligation de renseigner ou si les données remises sont incomplètes.
 
-221.213.111
-Art. 3
+###### Art. 4 Publication du taux d’intérêt de référence
 
-Dispositions complémentaires et d'exécution du CO
+Le taux d’intérêt de référence fondé sur le taux hypothécaire moyen est publié deux mois après le jour de référence.
 
-Relevé des données et obligation de renseigner
+###### Art. 5 Confidentialité des données relevées
 
-1 L’Office fédéral du logement (OFL) relève les données de base nécessaires au
+<sup>1</sup> Les personnes impliquées dans le relevé des données sont tenues de garder le secret. Les données sont agrégées de manière à assurer leur confidentialité.
 
-calcul du taux hypothécaire moyen trimestriellement. Il peut confier l’exécution
-technique du relevé des données et le calcul du taux hypothécaire moyen à des tiers.
-2 L’obligation de renseigner concerne les banques dont les créances hypothécaires
+<sup>2</sup> Les dispositions de la loi du 19 juin 1992 sur la protection des données[^5] sont applicables.
 
-en Suisse libellées en francs excèdent le montant total de 300 millions de francs.
-3 Les banques annoncent pour la fin de chaque trimestre (jour de référence) le mon-
+###### Art. 6 Dispositions finales
 
-tant total, en fonction du taux d’intérêt, des créances hypothécaires de leur siège
-ainsi que de leurs filiales en Suisse et à l’étranger après bilan.
-4 Elles doivent fournir des informations conformes à la vérité, dans le délai imparti,
+<sup>1</sup> L’OFL est chargé de l’exécution de la présente ordonnance.
 
-gratuitement et sous la forme prescrite dans un délai d’un mois au plus après le jour
-de référence.
-5 L’OFL statue par voie de décision sur l’obligation d’informer et sur son étendue à
+<sup>2</sup> Les données sont relevées pour la première fois au 30 juin 2008.
 
-la demande de la banque soumise à l’obligation de renseigner ou si les données
-remises sont incomplètes.
-Art. 4
+<sup>3</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> février 2008.
 
-Publication du taux d’intérêt de référence
-
-Le taux d’intérêt de référence fondé sur le taux hypothécaire moyen est publié deux
-mois après le jour de référence.
-Art. 5
-
-Confidentialité des données relevées
-
-1 Les personnes impliquées dans le relevé des données sont tenues de garder le
-
-secretLes données sont agrégées de manière à assurer leur confidentialité.
-2 Les dispositions de la loi du 19 juin 1992 sur la protection des données4 sont
-
-applicables.
-Art. 6
-
-Dispositions finales
-
-1 L’OFL est chargé de l’exécution de la présente ordonnance.
-2 Les données sont relevées pour la première fois au 30 juin 2008.
-3 La présente ordonnance entre en vigueur le 1er février 2008.
-
-4
-
-2
-
-RS 235.1
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^2]: RS 221.213.11
+[^3]: RS 952.02
+[^4]: RS 952.0
+[^5]: RS 235.1
