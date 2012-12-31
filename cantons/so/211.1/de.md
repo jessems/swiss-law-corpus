@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/3924/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/4067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 
-Vom 04.04.1954 (Stand 01.01.2012)
+Vom 04.04.1954 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 B. Verwaltungsverfahren und Zuständigkeit I. Allgemeines
 
-<sup>1</sup> Die Zuständigkeit des Regierungsrates, der Departemente, der Oberämter, der Amtschreibereien, der Vormundschaftsbehörden, der Gemeindepräsidien der Einwohnergemeinden und der Zivilstandsämter wird durch dieses Gesetz umschrieben.\*
+<sup>1</sup> Das Gesetz umschreibt die Zuständigkeit des Regierungsrates, der Departemente, der Oberämter, der Amtschreibereien, der Kindes- und Erwachsenenschutzbehörden, der Gemeindepräsidien der Einwohnergemeinden und der Zivilstandsämter.\*
 
 <sup>2</sup> Das Verfahren wird, soweit es nicht durch dieses oder das Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^4] festgelegt ist, auf dem Verordnungsweg geregelt.\*
 
@@ -167,6 +167,8 @@ beschliesst:
 <sup>1</sup> Die Urkundspersonen sind unter Vorbehalt von Artikel 1040 des Schweizerischen Obligationenrechts (OR) und von § 348 dieses Gesetzes verpflichtet, die Originalurkunden geordnet aufzubewahren. Die Urkunden sind mit einer Nummer und mit Seitenzahlen zu versehen und in angemessenen Zeiträumen zu Protokollbänden zusammenzufassen. Die Vorschriften über das Handelsregister bleiben vorbehalten.
 
 <sup>2</sup> Die Originale der Verfügungen von Todes wegen sind gesondert aufzubewahren, und es ist über sie eine besondere Kontrolle zu führen. Dem zuständigen Amtschreiber am Wohnsitz des Erblassers ist eine Mitteilung darüber, dass eine Verfügung von Todes wegen errichtet wurde, zukommen zu lassen. Beim Tode des Erblassers ist eine beglaubigte Abschrift dem Amtschreiber des letzten Wohnsitzes zu übergeben, der sie mit dem Inventarsakt oder allenfalls mit der Vermögenslosigkeitsbescheinigung archiviert. Artikel 510 Absatz 1 des Schweizerischen Zivilgesetzbuches (ZGB) bleibt vorbehalten.
+
+<sup>3</sup> Die Originale der Vorsorgeaufträge sind gesondert aufzubewahren. Darüber ist eine besondere Kontrolle zu führen.\*
 
 ###### § 19 2. Durch die Staatskanzlei[^5]
 
@@ -402,11 +404,7 @@ beschliesst:
 
 #### 3.1.1.1. Erster und zweiter Abschnitt: Die Ehevoraussetzungen\*
 
-###### § 55\* Ehefähigkeit, Art. 94 ZGB
-
-<sup>1</sup> Entmündigte Personen können gegen die Weigerung des gesetzlichen Vertreters, der Eheschliessung zuzustimmen, den Gerichtspräsidenten anrufen.
-
-<sup>2</sup> Absatz 1 gilt sinngemäss für die Eingehung einer eingetragenen Partnerschaft (Art. 3 Abs. 2 PartG[^16]).\*
+###### § 55\* …
 
 #### 3.1.1.2. Dritter Abschnitt: Vorbereitung der Eheschliessung und Trauung\*
 
@@ -455,7 +453,7 @@ beschliesst:
 
 ###### § 62\* B. Ehe- und Familienberatungsstellen, Art. 171 ZGB
 
-<sup>1</sup> Die Einwohnergemeinden[^17] sorgen dafür, dass den Eheleuten in allen Regionen des Kantons private oder öffentliche Beratungsstellen zur Verfügung stehen.
+<sup>1</sup> Die Einwohnergemeinden[^16] sorgen dafür, dass den Eheleuten in allen Regionen des Kantons private oder öffentliche Beratungsstellen zur Verfügung stehen.
 
 <sup>2</sup> Die Gesamtheit der Einwohnergemeinden trägt die Kosten. Die Einwohnergemeinden können eine gemeinsame Organisation damit betrauen die Aufgabe und die Abrechnung durchzuführen.\*
 
@@ -504,7 +502,7 @@ beschliesst:
 
 ###### § 73\* Zuständigkeit für die Anfechtung Art. 259 Abs. 2 Ziff. 3 ZGB
 
-<sup>1</sup> Für die Anfechtung der Anerkennung ist die Vormundschaftsbehörde der Wohnsitzgemeinde und der Bürgerrat der Heimatgemeinde des Ehemannes zuständig.
+<sup>1</sup> Für die Anfechtung der Anerkennung ist die Kindesschutzbehörde der Wohnsitzgemeinde und der Bürgerrat der Heimatgemeinde des Ehemannes zuständig.\*
 
 #### 3.2.1.3. Dritter Abschnitt: Anerkennung und Vaterschaftsurteil
 
@@ -514,27 +512,27 @@ beschliesst:
 
 ###### § 75\* Zuständigkeit für die Anfechtung Art. 260 a ZGB
 
-<sup>1</sup> Für die Anfechtung ist die Vormundschaftsbehörde der Wohnsitzgemeinde oder der Bürgerrat der Heimatgemeinde des Anerkennenden zuständig.
+<sup>1</sup> Für die Anfechtung ist die Kindesschutzbehörde der Wohnsitzgemeinde und der Bürgerrat der Heimatgemeinde des Anerkennenden zuständig.\*
 
 ###### § 76\* Beklagte Behörde Art. 261 Abs. 2 ZGB
 
-<sup>1</sup> Ist der Vater gestorben und fehlen Nachkommen, Eltern oder Geschwister, richtet sich die Klage gegen die Vormundschaftsbehörde seines letzten Wohnsitzes.
+<sup>1</sup> Ist der Vater gestorben und fehlen Nachkommen, Eltern oder Geschwister, richtet sich die Klage gegen die Kindesschutzbehörde seines letzten Wohnsitzes.\*
 
 #### 3.2.1.4. Vierter Abschnitt: Die Adoption
 
 ###### § 77\* Zuständigkeit Art. 268-269 c ZGB
 
-<sup>1</sup> Das Departement[^18] ist zuständig, eine Adoption im Sinne von Artikel 268 Absatz 1 ZGB auszusprechen und die Aufsicht über die Vermittlung von Adoptivkindern im Sinne von Artikel 269 c ZGB auszuüben.
+<sup>1</sup> Das Departement spricht eine Adoption im Sinne von Artikel 268 Absatz 1 ZGB[^17] aus.\*
 
 ###### § 78\* Verfahren
 
-<sup>1</sup> Die Untersuchung im Sinne von Artikel 268 a ZGB obliegt dem zuständigen Vorsteher des Oberamtes.
+<sup>1</sup> Die Untersuchung nach Artikel 268a ZGB[^18] ist Aufgabe des Departements, das die Pflegekinderaufsicht führt.\*
 
-<sup>2</sup> Das Departement[^19] kann von sich aus ergänzende Erhebungen vornehmen.
+<sup>2</sup> …\*
 
 ###### § 79\* Beschwerderecht
 
-<sup>1</sup> Gegen die Verfügungen des Departementes[^20] nach § 77 kann beim Verwaltungsgericht Beschwerde erhoben werden.
+<sup>1</sup> Gegen die Verfügungen des Departementes[^19] nach § 77 kann beim Verwaltungsgericht Beschwerde erhoben werden.
 
 ### 3.2.2. Achter Titel: Die Wirkungen des Kindesverhältnisses\*
 
@@ -548,11 +546,7 @@ beschliesst:
 
 ###### § 81\* …
 
-###### § 82\* Verträge über die Unterhaltspflicht Art. 287 Abs. 2 und 3 und 288 Abs. 2 Ziff. 1 ZGB
-
-<sup>1</sup> Die in einem gerichtlichen Verfahren geschlossenen Unterhaltsverträge werden vom zuständigen Richter genehmigt.
-
-<sup>2</sup> Genehmigung nach den Artikeln 287 Absatz 2 und 288 Absatz 2 Ziffer 1 ZGB erteilt der Vorsteher des Oberamtes.
+###### § 82\* …
 
 ###### § 83\* Vollstreckungshilfe Art. 290 ZGB
 
@@ -576,39 +570,15 @@ beschliesst:
 
 <sup>1</sup> Die Zusammenarbeit soll unter anderem mit dem Schularzt, dem Schulpsychologischen Dienst, der Berufsberatung, den Institutionen der Gebrechlichenhilfe und den Jugendämtern erfolgen.
 
-###### § 88\* Geeignete Massnahmen und Anzeigepflicht Art. 307 und 308 ZGB
+###### § 88\* …
 
-<sup>1</sup> Die Vormundschaftsbehörde kann bei der Durchführung geeigneter Massnahmen öffentliche oder gemeinnützige Institutionen, geeignete Privatpersonen und letztlich die Polizei beiziehen.
+###### § 89\* …
 
-<sup>2</sup> Die Beamten, Angestellten sowie die Behörden des Kantons und der Gemeinden, namentlich der Jugendanwalt, die Lehrer, die Gerichts-, Sozialhilfe-[^21] und Gesundheitsbehörden, sind verpflichtet, die Vormundschaftsbehörden zu benachrichtigen, wenn ihnen Missstände zur Kenntnis gelangen, die ein Einschreiten zum Zwecke des Kinderschutzes und der Jugendfürsorge erheischen.
+###### § 90\* …
 
-###### § 89\* Aufhebung der elterlichen Obhut, Art. 310 ZGB
+###### § 91\* …\*
 
-<sup>1</sup> Kinder, die der elterlichen Obhut entzogen werden müssen, sind nach Möglichkeit in einer zur Erziehung befähigten Familie unterzubringen. Ist ungewiss, ob Familien- oder Heimversorgung für das Kind geeignet ist, so soll ein Gutachten Sachverständiger eingeholt werden. Das Kind kann zu diesem Zwecke vorübergehend in ein Beobachtungs- oder Durchgangsheim verbracht werden.
-
-<sup>2</sup> Bei der Wahl des Versorgungsortes ist auf die Konfession des Kindes Rücksicht zu nehmen.
-
-<sup>3</sup> Die Vormundschaftsbehörde kann die Durchführung dieser Massnahmen den Sozialhilfebehörden[^22], den Jugendfürsorgevereinen oder andern gemeinnützigen und wohltätigen Institutionen übertragen. Die Vormundschaftsbehörde hat die Pflicht, sich selber über die Eignung des Versorgungsortes zu vergewissern, sich über die geistige und körperliche Entwicklung des Kindes auf dem laufenden zu halten und sich regelmässig, mindestens einmal jährlich, Bericht erstatten zu lassen.
-
-<sup>4</sup> …\*
-
-###### § 90\* Entziehung der elterlichen Sorge, Art. 311 und 312 ZGB
-
-<sup>1</sup> Das Departement entzieht nach Art. 311 ZGB die elterliche Sorge.
-
-<sup>2</sup> Gegen Beschlüsse der Vormundschaftsbehörden über den Entzug der elterlichen Sorge nach Art. 312 oder andere Kindesschutzmassnahmen kann innert 10 Tagen Beschwerde beim Departement erhoben werden.
-
-###### § 91\* Verfahren, Art. 314 ZGB\*
-
-<sup>1</sup> Die vormundschaftliche Behörde oder die mit der Anhörung des Kindes beauftragte Drittperson hält das Ergebnis der Anhörung schriftlich fest. Die Eltern werden vom Ergebnis der Anhörung in Kenntnis gesetzt.\*
-
-<sup>2</sup> …\*
-
-<sup>3</sup> …\*
-
-###### § 91<sup>bis</sup>\* Massnahmekosten
-
-<sup>1</sup> Verfügungen und Entscheide haben sich auch über die Kostentragung der Kindesschutzmassnahmen auszusprechen.
+###### § 91<sup>bis</sup>\* …
 
 ###### § 92\* Pflegekinderaufsicht, Art. 316 ZGB
 
@@ -650,19 +620,17 @@ beschliesst:
 
 ###### § 106\* …
 
-###### § 107 B. Findelkinder, Art. 330 ZGB I. Vorsorgliche Massnahmen
-
-<sup>1</sup> Wird ein Kind unbekannter Abstammung aufgefunden, so trifft der Präsident der Einwohnergemeinde die nötigen Vorkehren.
+###### § 107\* …
 
 ###### § 108\* …
 
 #### 3.2.3.2. Zweiter Abschnitt: Die Hausgewalt
 
-###### § 109 Sorge für Geisteskranke und Geistesschwache, Art. 333 Abs. 2 und 3 ZGB
+###### § 109 Sorge für geistig behinderte Menschen und Personen mit einer psychischen Störung, Art. 333 Abs. 2 und 3 ZGB\*
 
-<sup>1</sup> Die Anzeige, die das Familienhaupt zur Anordnung der erforderlichen Vorkehren durch die Behörden zu erstatten hat, wenn aus dem Zustand eines geisteskranken oder geistesschwachen Hausgenossen Gefahr droht oder Schaden erwächst, ist an das Oberamt zu richten.
+<sup>1</sup> Die Anzeige, die das Familienhaupt zur Anordnung der erforderlichen Vorkehrungen durch die Behörden zu erstatten hat, wenn aus dem Zustand eines Hausgenossen mit einer geistigen Behinderung oder einer psychischen Störung Gefahr droht oder Schaden erwächst, ist an die Kindes- und Erwachsenenschutzbehörde zu richten.\*
 
-<sup>2</sup> Zu dieser Anzeige sind auch die Gemeindebehörden des Wohnortes des Geisteskranken verpflichtet.
+<sup>2</sup> …\*
 
 #### 3.2.3.3. Dritter Abschnitt: Das Familienvermögen
 
@@ -680,307 +648,442 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat erlässt nötigenfalls nähere Vorschriften über die Begründung der Heimstätten, die Aufnahme von Blutsverwandten und die Verwaltung im Falle der Zahlungsunfähigkeit des Eigentümers.
 
-## 3.3. Dritte Abteilung: Die Vormundschaft
+## 3.3. Dritte Abteilung: Der Erwachsenenschutz\*
 
-### 3.3.1. Zehnter Titel: Die allgemeine Ordnung der Vormundschaft
+### 3.3.1. Zehnter Titel: Die eigene Vorsorge und Massnahmen von Gesetzes wegen\*
 
-#### 3.3.1.1. Erster Abschnitt: Die vormundschaftlichen Organe
+#### 3.3.1.1. Erster Abschnitt: Die eigene Vorsorge\*
 
-###### § 113\* A. Vormundschaftsbehörde I. Örtliche Zuständigkeit
+###### § 113\* Vorsorgeauftrag I. Beurkundung und Herausgabepflicht Art. 361 und 363 ZGB\*
 
-<sup>1</sup> Die vom Zivilgesetzbuch der Vormundschaftsbehörde übertragenen Rechte und Pflichten stehen zu
+<sup>1</sup> Die öffentliche Beurkundung des Vorsorgeauftrages wird durch den Amtschreiber oder einen Notar vorgenommen.\*
 
-- a) der Vormundschaftsbehörde der Sozialregion nach den §§ 27 und 28 des Sozialgesetzes über alle Einwohner;
-- b) der Vormundschaftsbehörde der Sozialregion, welche die heimatliche Einwohnergemeinde umfasst, über diejenigen ihrer Bürger, die sich ausserhalb der Schweiz aufhalten und für die das internationale Privatrecht die heimatliche Behörde als zuständig erklärt.
+- a)\* …
+- b)\* …
 
-<sup>2</sup> Die Einwohnergemeinden können eigene Vormundschaftsbehörden bestimmen.
+<sup>2</sup> Wer einen Vorsorgeauftrag aufbewahrt, ist verpflichtet, diesen auf Verlangen der Erwachsenenschutzbehörde auszuhändigen.\*
 
 ###### § 114\* …
 
-###### § 115 III. Protokoll
+###### § 114<sup>bis</sup>\* II. Entschädigung für die beauftragte Person Art. 366 ZGB
 
-<sup>1</sup> Die Vormundschaftsbehörde führt ein Protokoll über ihre Verhandlungen und Beschlüsse sowie ein Verzeichnis der Bevormundeten und Verbeiständeten mit Angabe der als Vormund oder Beistand ernannten Personen, der Zeit ihrer Ernennung, der Rechnungsablage und der Entlassung. Bei Beiratschaften hat das Verzeichnis sinngemäss die entsprechenden Angaben zu enthalten.
+<sup>1</sup> Die Erwachsenenschutzbehörde legt die Entschädigung für die mit einem Vorsorgeauftrag betraute Person sinngemäss nach den Bestimmungen fest, die für Mandatsträger gelten.
 
-<sup>2</sup> Das Departement kann die Protokolle stichprobenweise nachprüfen oder nachprüfen lassen.\*
+### 3.3.2 Elfter Titel: Die behördlichen Massnahmen\*
 
-###### § 116\* B. Aufsichtsbehörde, Art. 361 ZGB. I. Organ
+#### 3.3.2.1 Zweiter Abschnitt: Die Beistandschaften\*
 
-<sup>1</sup> Das Departement ist Aufsichtsbehörde.
+###### § 115 A. Zuständigkeiten für die Führung von Massnahmen Art. 314, 327a, 389, 392 und 400 ZGB\*
 
-<sup>2</sup> Es kann Aufsicht und die Aufgaben gemäss §§ 90, 92, 115, 117, 118, 130<sup>bis</sup>, 130<sup>quinquies</sup>, 131, 131<sup>bis</sup>, 153 und 158 dieses Gesetzes auf ein Amt oder die Oberämter übertragen, die im Namen des Departementes entscheiden.
+<sup>1</sup> Die Sozialregionen führen die durch die Kindes- und Erwachsenenschutzbehörde festgelegten Massnahmen; die Kindes- und Erwachsenenschutzbehörden betrauen damit in der Regel den Sozialdienst am Wohnort der betroffenen Person.\*
 
-###### § 117\* II. Aufgaben
+<sup>2</sup> Die Sozialregionen sorgen für eine ausreichende Anzahl geeigneter Mandatspersonen. Im Unterlassungsfall ernennt die Kindes- und Erwachsenenschutzbehörde die nötigen Fachleute auf Kosten der säumigen Sozialregion.\*
 
-<sup>1</sup> Das Departement ist berechtigt, Weisungen zu erlassen, von sich aus Massnahmen einzuleiten und die geeigneten Verfügungen zu treffen.
+<sup>3</sup> Der Sozialdienst schlägt der Kindes- und Erwachsenenschutzbehörde auf deren Ersuchen hin geeignete Personen vor. Nach Rücksprache mit der Kindes- und Erwachsenenschutzbehörde kann der Sozialdienst auch private Mandatsträger vorschlagen.\*
 
-###### § 118\* C. Beschwerdeinstanz und Rechtsmittel, Art. 420, 378 ZGB
+###### § 116\* B. Mandatsführung mit Einkommens- und Vermögensverwaltung Art. 327c, 405 ff. und 425 ZGB I. Form und Inhalt\*
 
-<sup>1</sup> Gegen Beschlüsse der Vormundschaftsbehörde kann innert 10 Tagen Beschwerde beim Departement erhoben werden.
+<sup>1</sup> Der Mandatsträger hat über Einnahmen und Ausgaben ein jederzeit nachgeführtes Kassabuch zu führen.\*
 
-<sup>2</sup> Alle Verfügungen des Departementes in Vormundschaftssachen können mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
+<sup>2</sup> Die Rechnung muss sämtliche Erträge und Aufwände während der Rechnungsperiode abbilden, ebenso den Stand des Vermögens am Ende der Rechnungsperiode im Vergleich zum Stand des Vermögens der vorangegangenen Rechnung.\*
 
-#### 3.3.1.2. Zweiter und dritter Abschnitt: Die Bevormundungsfälle, Zuständigkeit
+<sup>3</sup> Erträge und Aufwände sind durch Belege auszuweisen.\*
 
-###### § 119 A. Vormundschaft für Unmündige, Art. 368 ZGB
+<sup>4</sup> Die Rechnung ist vom Mandatsträger zu unterschreiben.\*
 
-<sup>1</sup> Sobald der Vormundschaftsbehörde zur Kenntnis gelangt, dass eine unmündige Person sich nicht unter elterlicher Sorge[^23] befindet, hat sie ihr einen Vormund zu bestellen oder die zuständige Behörde zu benachrichtigen.
+<sup>5</sup> Die Rechnung ist im Doppel auszufertigen.\*
 
-<sup>2</sup> Ein Vormund ist zu bestellen, auch wenn kein Vermögen vorhanden ist.
+###### § 117\* II. Aufbewahrung und Herausgabepflicht\*
 
-###### § 120 B. Entmündigungsverfahren Art. 373-375 und 371 Abs. 2 ZGB I. Antragstellung Art. 369 und 370 ZGB
+<sup>1</sup> Die Rechnung mit sämtlichen Belegen ist vom Mandatsträger für die Dauer der Mandatsführung im Original aufzubewahren; die Kindes- und Erwachsenenschutzbehörde darf die Unterlagen jederzeit herausverlangen.\*
 
-<sup>1</sup> Sobald eine Vormundschaftsbehörde vom Vorhandensein eines solchen Entmündigungsgrundes in der Gemeinde Kenntnis erhält, hat sie das Recht und die Pflicht, beim Amtsgericht[^24] die Entmündigung zu beantragen, oder, falls ihr die Zuständigkeit fehlt, der zuständigen Vormundschaftsbehörde Kenntnis zu geben.
+<sup>2</sup> Wird die Mandatsführung beendet, sind alle Rechnungen mit sämtlichen Belegen der Kindes- und Erwachsenenschutzbehörde im Original auszuhändigen.\*
 
-<sup>2</sup> Das Recht, in den Fällen von Geisteskrankheit oder Geistesschwäche, Verschwendung, Trunksucht, lasterhaftem Lebenswandel oder Misswirtschaft beim Amtsgericht Entmündigungsklage einzureichen oder das Entmündigungsgesuch zu stellen, steht ausserdem den Verwandten und dem Ehegatten des zu Bevormundenden, der Vormundschaftsbehörde und dem Vorsteher des Oberamtes seines Wohnortes zu.\*
+<sup>3</sup> Die Kindes- und Erwachsenenschutzbehörde bewahrt die Unterlagen für die Dauer der Verjährungsfrist nach Artikel 455 ZGB[^20] auf.\*
 
-###### § 121 II. Zuständige Behörde 1. Amtsgericht, Art. 369 und 370 ZGB
+###### § 118\* III. Verspätete oder unterlassene Rechnungsablage\*
 
-<sup>1</sup> Über die Entmündigung wegen Geisteskrankheit und Geistesschwäche oder wegen Verschwendung, Trunksucht, lasterhaftem Lebenswandel und Misswirtschaft entscheiden die Gerichte nach den Vorschriften der Zivilprozessordnung.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde hat einem Mandatsträger, welcher die Rechnung nicht innert der vorgeschriebenen Zeit eingibt, eine angemessene Nachfrist zu setzen.\*
 
-###### § 122 2. Vorsteher des Oberamtes a) Bei Freiheitsstrafen, Art. 371 ZGB
+<sup>2</sup> Bleibt die Nachfrist unbenutzt, so darf die Kindes- und Erwachsenenschutzbehörde dem säumigen Mandatsträger die Akten abnehmen und auf dessen Kosten die Rechnung von einer fachkundigen Drittperson ausfertigen lassen sowie weitere Vollstreckungshandlungen vornehmen.\*
 
-<sup>1</sup> Der Vorsteher des Oberamtes verfügt die Entmündigung, sobald er durch die Strafvollzugsbehörde davon Kenntnis erhält, dass eine mündige Person eine Freiheitsstrafe von mindestens einem Jahr angetreten hat.
+#### 3.3.1.2. …\*
 
-###### § 123 b) Auf eigenes Begehren, Art. 372 ZGB
+###### § 119 C. Entschädigung für die Mandatsführung, Art. 314, 327c, 392 und 404 ZGB I. Kostentragung\*
 
-<sup>1</sup> Der Vorsteher des Oberamtes verfügt die Entmündigung einer mündigen Person auf eigenes Begehren, wenn einer der in Artikel 372 ZGB genannten Entmündigungsgründe nachgewiesen ist.
+<sup>1</sup> Die von der Massnahme betroffene Person hat die Kosten der Mandatsführung zu tragen, sofern sie nicht als bedürftig im Sinne der Bestimmungen über die unentgeltliche Rechtspflege gilt.\*
 
-<sup>2</sup> Er hört vor seinem Entscheid die zuständige Vormundschaftsbehörde an.
+<sup>2</sup> Der Mandatsträger hat spätestens zum Zeitpunkt der Berichterstattung einen Antrag mit Begründung darüber zu stellen, von wem und zu welchen Anteilen die Entschädigung und Auslagen zu tragen sind.\*
 
-<sup>3</sup> Der Regierungsrat regelt das Verfahren.
+###### § 120 II. Höhe der Entschädigung\*
 
-###### § 124 C. Veröffentlichung der Entmündigung, Art. 375, 377 Abs. 3, 387 Abs. 2 und 397 Abs. 2 ZGB
-
-<sup>1</sup> Der Vorsteher des Oberamtes hat dafür zu sorgen, dass die Entmündigung und der Name des Vormundes veröffentlicht werden.
-
-<sup>2</sup> Die Veröffentlichung muss nach jedem Vormundwechsel erneuert werden.
-
-#### 3.3.1.3. Vierter Abschnitt: Die Bestellung des Vormundes
-
-###### § 125\* A. Ablehnungsrecht, Art. 383 Ziff. 6 ZGB
-
-<sup>1</sup> Die Mitglieder des Regierungsrates und des Obergerichtes sowie die Oberamtmänner können die Übernahme des Amtes eines Vormundes ablehnen.
-
-###### § 126 B. Prüfung der Eignung Art. 379 ZGB
-
-<sup>1</sup> Die Vormundschaftsbehörde ist verpflichtet, die Eignung des Vormundes sorgfältig zu prüfen.
-
-###### § 127 C. Übergabe des Amtes Art. 391 ZGB
-
-<sup>1</sup> Die Vormundschaftsbehörde zeigt dem Vormund seine Bestellung an, übergibt ihm die Schriften und stellt ihm zu seiner Einführung ein Zivilgesetzbuch und dieses Gesetz zu.
+<sup>1</sup> Die durch die Kindes- und Erwachsenenschutzbehörde festzulegende Entschädigung und der notwendige Auslagenersatz für Mandatsträger richtet sich nach dem kantonalen Gebührentarif[^21].\*
 
 <sup>2</sup> …\*
 
-###### § 127<sup>bis</sup>\* D. Amtsvormund
+###### § 121 III. Entschädigung bei Aufgaben nach Art. 392 ZGB\*
 
-<sup>1</sup> Vormundschaften, Beirat- und Beistandschaften können einem besonderen Amtsvormund übertragen werden.
+<sup>1</sup> Die Erwachsenenschutzbehörde legt eine Entschädigung für die mit Aufgaben nach Artikel 392 ZGB[^22] betraute Person fest. Die Höhe richtet sich sinngemäss nach den Bestimmungen für Mandatsträger.\*
 
-#### 3.3.1.4. Fünfter Abschnitt: Die Beistandschaft
+#### 3.3.2.2 Dritter Abschnitt: Die fürsorgerische Unterbringung\*
 
-###### § 128 Sachliche Zuständigkeit A. Beistandschaft im engeren Sinn Art. 392 394 ZGB
+###### § 122 A. Anordnung durch die Kindes- und Erwachsenenschutzbehörde; Meldepflichten Art. 428 ZGB\*
 
-<sup>1</sup> Die Anordnung der Beistandschaft und die Bestellung des Beistandes obliegen der nach § 113 zuständigen Vormundschaftsbehörde.
+<sup>1</sup> Die Leitung einer Institution hat der Kindes- und Erwachsenenschutzbehörde unverzüglich zu melden, wenn die Voraussetzungen für eine fürsorgerische Unterbringung bei einer durch die Kindes- und Erwachsenenschutzbehörde eingewiesenen Person nicht mehr vorliegen.\*
 
-###### § 129 B. Beiratschaft Art. 395 ZGB
+###### § 123 B. Unterbringung durch Ärzte Art. 429 und 430 ZGB I. Zuständigkeit und Dauer\*
 
-<sup>1</sup> Auf die Bestellung des Beirates sind die §§ 121, 123 und 124 entsprechend anwendbar.
+<sup>1</sup> In der Schweiz zur selbständigen Berufsausübung zugelassene Ärzte dürfen eine fürsorgerische Unterbringung für die Dauer von höchstens 72 Stunden anordnen.\*
 
-#### 3.3.1.5. Sechster Abschnitt: Die fürsorgerische Freiheitsentziehung\*
+<sup>2</sup> …\*
 
-###### § 130\* A. Gefährdungsmeldung
+<sup>3</sup> …\*
 
-<sup>1</sup> Sozialhilfebehörden der Einwohnergemeinden und des Kantons sowie Amtstellen des Kantons und der Gemeinden, die von Fällen Kenntnis erhalten, in denen sich eine Betreuung oder fürsorgerische Freiheitsentziehung aufdrängt, sind berechtigt, diese Fälle der zuständigen vormundschaftlichen Behörde anzuzeigen.
+###### § 124 II. Meldepflichten\*
 
-<sup>2</sup> Die Anzeigepflicht nach besonderen Vorschriften anderer Erlasse bleibt vorbehalten.
+<sup>1</sup> Durch zugelassene Ärzte angeordnete fürsorgerische Unterbringungen sind unverzüglich der Kindes- und Erwachsenenschutzbehörde anzuzeigen.\*
 
-###### § 130<sup>bis</sup>\* B. Betreuungsmassnahmen I. Zuständigkeit
+<sup>2</sup> Wenn eine Verlängerung der fürsorgerischen Unterbringung über die Dauer von 72 Stunden absehbar wird, ist die Institution verpflichtet, dies der Kindes- und Erwachsenenschutzbehörde unverzüglich und vor Ablauf der ärztlich angeordneten fürsorgerischen Unterbringung anzuzeigen. Die Institution nennt dabei die Diagnose, den Behandlungsplan und eine Frist für die weitere Rückbehaltung.\*
 
-<sup>1</sup> Das Departement verfügt Betreuungsmassnahmen.
+#### 3.3.1.3. …\*
 
-###### § 130<sup>ter</sup>\* II. Voraussetzungen und Inhalt
+###### § 125\* C. Anordnung von Behandlungen; Meldepflichten Art. 434 ZGB\*
 
-<sup>1</sup> Bei Personen, die infolge von Geisteskrankheit, Geistesschwäche, Alkoholismus, anderen Suchterkrankungen oder Verwahrlosung einer persönlichen Hilfe bedürfen, können Betreuungsmassnahmen angeordnet werden.
+<sup>1</sup> Sämtliche Behandlungen ohne Zustimmung der betroffenen Person sind unverzüglich der Kindes- und Erwachsenenschutzbehörde mitzuteilen.\*
 
-<sup>2</sup> Betreuungsbedürftigen Personen können für ihr Verhalten Weisungen bis zu einer Dauer von zwei Jahren erteilt werden, insbesondere
+###### § 126 D. Die Betreuungsmassnahmen, Art. 437 ZGB I. Voraussetzungen und Inhalt\*
+
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde darf Betreuungsmassnahmen anordnen bei Personen, die an einer psychischen Störung oder an geistiger Behinderung leiden oder verwahrlost sind.\*
+
+<sup>2</sup> Betreuungsbedürftigen Personen können für ihr Verhalten Weisungen bis zu einer Dauer von zwei Jahren erteilt werden, namentlich\*
 
 - a) sich einer ambulanten ärztlichen Behandlung, Kontrolle oder Untersuchung zu unterziehen;
-- b) sich alkoholischer oder anderer Suchtmittel zu enthalten;
-- c) sich von einer Fürsorgestelle für Suchtkranke betreuen zu lassen;
-- d) sich einer Entzugsbehandlung zu unterziehen.
+- b) sich einer Therapie oder Entzugsbehandlung zu unterziehen;
+- c) sich von einer Fachstelle oder Fachperson betreuen zu lassen;
+- d) sich an eine vorgegebene Tagesstruktur zu halten.
 
-###### § 130<sup>quater</sup>\* III. Betreuungsstelle
+###### § 127 II. Vollzug und Anpassung an veränderte Verhältnisse\*
 
-<sup>1</sup> Die Betreuung kann einer geeigneten Stelle übertragen werden.
+<sup>1</sup> Der Vollzug der Massnahme kann einer geeigneten Person oder Stelle übertragen werden.\*
 
-<sup>2</sup> Die Betreuungsstelle hat das Nichtbefolgen von Weisungen unverzüglich der zuständigen Behörde gemäss § 130 zu melden.
+<sup>2</sup> …\*
 
-<sup>3</sup> Bei Nichtbefolgen von Weisungen ist die Anordnung anderer Weisungen oder einer fürsorgerischen Freiheitsentziehung zu prüfen.
+<sup>3</sup> Die mit dem Vollzug beauftragte Person oder Stelle hat der Kindes- und Erwachsenenschutzbehörde unverzüglich zu melden, wenn eine Betreuungsmassnahme nicht befolgt wird.\*
 
-###### § 130<sup>quinquies</sup>\* C. Abklärung durch Sachverständige Art. 397e Ziff. 5 ZGB
+<sup>4</sup> Wird eine Betreuungsmassnahme nicht befolgt, prüft die Kindes- und Erwachsenenschutzbehörde die Anordnung anderer Massnahmen oder die fürsorgerische Unterbringung.\*
 
-<sup>1</sup> Das Departement kann bei einem Betroffenen eine Freiheitsentziehung von kurzer Dauer anordnen, sofern dies zur Beurteilung durch einen Sachverständigen notwendig ist.
+###### § 127<sup>bis</sup>\* …
 
-###### § 131\* D. Fürsorgerische Freiheitsentziehung I. Einweisung Art. 314 a, 397 b, 405 a, 406 Abs. 2 ZGB
+### 3.3.3 Zwölfter Titel: Organisation\*
 
-<sup>1</sup> Das Departement verfügt die Einweisung, die Zurückbehaltung und die Entlassung und führt die Untersuchung.
+#### 3.3.1.4. …\*
 
-<sup>2</sup> Die Vormundschaftsbehörde beschliesst bei Unmündigen die Einweisung, Zurückbehaltung und Entlassung. Die Anordnung und Aufhebung von Massnahmen ist dem Departement zu melden.
+#### 3.3.3.1 Erster Abschnitt: Behörden und örtliche Zuständigkeit\*
 
-<sup>3</sup> Die Freiheitsentziehung kann durch einen praktizierenden Arzt oder durch den Vormund der betroffenen Person angeordnet werden, wenn durch Verzug eine Gefahr entsteht. Das Departement ist unverzüglich zu orientieren und hat die Freiheitsentziehung unmittelbar nach Kenntnisnahme zu bestätigen oder aufzuheben.
+###### § 128 A. Behörden I. Kindes- und Erwachsenenschutzbehörde Art. 440 ZGB\*
 
-###### § 131<sup>bis</sup>\* II. Entlassung Art. 397a Abs. 3, 397b Abs. 3 ZGB
+<sup>1</sup> Der Kanton führt über das Departement drei Kindes- und Erwachsenenschutzbehörden in den Sozialregionen folgender Amteien:\*
 
-<sup>1</sup> Die Anstaltsleitung hat dem Departement unverzüglich zu melden, wenn die Voraussetzungen zur Freiheitsentziehung bei einer eingewiesenen Person nicht mehr vorliegen.
+- a)\* Solothurn-Lebern, Bucheggberg-Wasseramt;
+- b)\* Thal-Gäu, Dorneck-Thierstein;
+- c)\* Olten-Gösgen.
 
-<sup>2</sup> Das Departement kann die Anstaltsleitung ermächtigen, eine eingewiesene Person vor Ablauf der Befristung zu entlassen.
+<sup>2</sup> Jede Kindes- und Erwachsenenschutzbehörde gliedert sich in höchstens drei Kammern.\*
 
-<sup>3</sup> Die Entlassung kann mit Weisungen im Sinne von § 130<sup>ter</sup> Absatz 2 verbunden werden.
+<sup>3</sup> Bei besonders komplexen Geschäften bildet der Präsident aus der Mitte der Mitglieder der Kindes- und Erwachsenenschutzbehörden eine Expertenkammer als Entscheidbehörde, in welcher er den Vorsitz führt.\*
 
-###### § 131<sup>ter</sup>\* E. Gerichtliche Beurteilung Art. 397 d Abs. 1 ZGB I. Zuständigkeit
+<sup>4</sup> Der Regierungsrat bestimmt die Anzahl Kammern pro Kindes- und Erwachsenenschutzbehörde und legt den Standort fest. Den Trägerschaften der entsprechenden Sozialregionen steht ein Antragsrecht zu.\*
 
-<sup>1</sup> Zuständig für die gerichtliche Beurteilung von Betreuungsmassnahmen und bei fürsorgerischer Freiheitsentziehung ist das Verwaltungsgericht.
+<sup>5</sup> Die jeweiligen Oberämter führen das Sekretariat, insbesondere die Geschäftskontrolle, Protokollierung und Aktenverwaltung.\*
 
-<sup>2</sup> In Fällen fürsorgerischer Freiheitsentziehung sind die Vorschriften über die Gerichtsferien nicht anwendbar.
+<sup>6</sup> Der Präsident der Kindes- und Erwachsenenschutzbehörde ist gegenüber dem vom Oberamt geführten Sekretariat weisungsbefugt.\*
 
-###### § 131<sup>quater</sup>\* II. Verfahrenskosten
+<sup>7</sup> Die Kindes- und Erwachsenenschutzbehörde ist so zu organisieren, dass sie ständig erreichbar und entscheidfähig ist.\*
 
-<sup>1</sup> Das Verfahren vor den vormundschaftlichen Behörden ist kostenfrei.
+###### § 129 II. Aufsichtsbehörde Art. 441 ZGB\*
 
-<sup>2</sup> Die Aufwendungen Dritter für Massnahmen, Untersuchungen und Auslagen werden vom sozialhilfepflichtigen Gemeinwesen subsidiär beglichen.
+<sup>1</sup> Die Aufsichtsbehörde gemäss Artikel 441 Absatz 1 ZGB[^23] ist das Departement.\*
 
-<sup>3</sup> Das sozialhilfepflichtige Gemeinwesen klärt in jedem Fall die Sozialhilfebedürftigkeit ab und überwälzt die Kosten nach § 58 des Gesetzes über die öffentlichen Sozialhilfe vom 2. Juli 1989[^25] auf die betroffene Person. Nicht überwälzbare Kosten gelten als Sozialhilfekosten.
+<sup>2</sup> Die Aufsichtsbehörde\*
 
-### 3.3.2. Elfter Titel: Die Führung der Vormundschaft
+- a) sorgt für eine korrekte und einheitliche Rechtsanwendung;
+- b) stellt das Funktionieren der Kindes- und Erwachsenenschutzbehörden sicher;
+- c) entscheidet über Ausstandsfälle;
+- d) erlässt Weisungen;
+- e) leitet von sich aus Massnahmen ein und erlässt die geeigneten Verfügungen;
+- f) übt gegenüber den Präsidenten der Kindes- und Erwachsenenschutzbehörde die Vorgesetztenfunktion in personalrechtlichen Belangen aus.
 
-#### 3.3.2.1. Erster Abschnitt: Das Amt des Vormundes
+<sup>3</sup> Sie ist gleichzeitig\*
 
-###### § 132 A. Öffentliches Inventar Art. 398 Abs. 3 ZGB
+- a) zentrale Behörde gemäss Artikel 2 Absatz 1 BG-KKE[^24] für das Haager Kinderschutzübereinkommen;
+- b) zentrale Behörde gemäss Artikel 2 Absatz 1 BG-KKE[^25] für das Haager Erwachsenenschutzübereinkommen;
+- c) Vollstreckungsbehörde gemäss Artikel 12 Absatz 1 BG-KKE[^26] für Kindesrückführungen;
+- d) zuständige Behörde im Bereiche des Schutzes des persönlichen Verkehrs gemäss Artikel 11 ESÜ[^27], Artikel 21 HKÜ[^28] und Artikel 35 HKsÜ[^29].
 
-<sup>1</sup> Die Aufnahme eines öffentlichen Inventars über das Vermögen eines Bevormundeten erfolgt auf Anordnung des Vorstehers des Oberamtes und nach den Vorschriften über das öffentliche Inventar des Erbrechtes.
+<sup>4</sup> Die Aufsichtsbehörde führt ein Verzeichnis der verbeiständeten Personen namentlich mit Angabe der Art der Beistandschaft und der Mandatsperson sowie ein Verzeichnis der Kinder mit bestimmten Kindesschutzmassnahmen.\*
 
-###### § 133\* B. Mündelsichere Anlagen und Verwahrung Art. 399, 401, 402, 425 Abs. 2 ZGB
+<sup>5</sup> Die Kindes- und Erwachsenenschutzbehörden sowie die Gerichte teilen alle Entscheidungen im Kindes- und Erwachsenenschutz der Aufsichtsbehörde mit.\*
 
-<sup>1</sup> Der Regierungsrat regelt in einer Verordnung die Art der mündelsicheren Anlage von Vermögenswerten und ihrer Verwahrung.
+#### 3.3.1.5. …\*
+
+###### § 130\* III. Gerichtliche Beschwerdeinstanz Art. 439 und 450 ZGB\*
+
+<sup>1</sup> Die gerichtliche Beschwerdeinstanz nach Artikel 439 und 450 ZGB[^30] ist das Verwaltungsgericht.\*
+
+<sup>2</sup> Das Verwaltungsgericht entscheidet auch über Beschwerden in Angelegenheiten, in denen die Kindes- und Erwachsenenschutzbehörde eine Kompetenz kraft kantonalen Rechts ausübt.\*
+
+###### § 130<sup>bis</sup>\* …
+
+###### § 130<sup>ter</sup>\* …
+
+###### § 130<sup>quater</sup>\* …
+
+###### § 130<sup>quinquies</sup>\* …
+
+###### § 131\* B. Kostentragung und Verhältnis zu den Sozialregionen\*
+
+<sup>1</sup> Die Kosten für den Betrieb der Kindes- und Erwachsenenschutzbehörde trägt der Kanton. Zudem trägt er die Kosten für Abklärungen, die er direkt durch Dritte ausführen lässt.\*
+
+<sup>2</sup> Sämtliche Kosten für die von den Sozialregionen getätigten Abklärungen und für den Vollzug der Massnahmen des Kindes- und Erwachsenenschutzes einschliesslich der Entschädigungen für Mandatspersonen tragen die Einwohnergemeinden.\*
+
+<sup>3</sup> Soweit die Kosten für Abklärungen und den Vollzug der Massnahmen nicht durch die von der Massnahme betroffene Person oder durch Dritte zu übernehmen sind, gelten sie als Sozialhilfeleistungen nach § 151 des Sozialgesetzes[^31].\*
+
+<sup>4</sup> Es gelten die Bestimmungen des Lastenausgleichs gemäss § 55 des Sozialgesetzes[^32].\*
+
+###### § 131<sup>bis</sup>\* …
+
+###### § 131<sup>ter</sup>\* …
+
+###### § 131<sup>quater</sup>\* …
+
+### 3.3.2. …\*
+
+#### 3.3.2.1. …\*
+
+###### § 132 C. Organisation der Kindes- und Erwachsenenschutzbehörde Art. 440 ZGB I. Ernennung und Zusammensetzung der Behörde\*
+
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde besteht aus mindestens drei Mitgliedern.\*
+
+<sup>2</sup> Der Regierungsrat ernennt auf Antrag der Trägerschaften der entsprechenden Sozialregionen die Mitglieder der Kindes- und Erwachsenenschutzbehörde auf eine Amtsperiode. Er ernennt für jede Behörde\*
+
+- a) einen Präsidenten;
+- b) einen stellvertretenden Präsidenten pro Kammer.
+
+<sup>3</sup> Wenn in besonderen Fällen und bei Ausstandsbegehren die vorgesehene Stellvertretung nicht ausreicht, bezeichnet die Aufsichtsbehörde den Präsidenten oder stellvertretenden Präsidenten einer anderen Kindes- und Erwachsenenschutzbehörde zum ausserordentlichen Stellvertreter.\*
+
+<sup>4</sup> In jeder Kindes- und Erwachsenenschutzbehörde müssen die Berufsdisziplinen Jurisprudenz und Soziale Arbeit vertreten sein.\*
+
+<sup>5</sup> Weitere Berufsdisziplinen wie Medizin, insbesondere Psychiatrie und Psychologie, Pädagogik oder Betriebswirtschaft sollen nach Möglichkeit in einer der Kindes- und Erwachsenenschutzbehörden vertreten sein.\*
+
+###### § 133\* II. Amt\*
+
+<sup>1</sup> Der Präsident der Kindes- und Erwachsenenschutzbehörde übt sein Amt in der Regel hauptberuflich aus.\*
+
+<sup>2</sup> Die Mitglieder der Kindes- und Erwachsenenschutzbehörde können in jeder Amtei eingesetzt werden. Davon ausgenommen sind der Präsident sowie dessen Stellvertreter, soweit dieser den Vorsitz einer ständigen Kammer führt.\*
 
 ###### § 134\* …
 
-###### § 135 D. Zustimmung des Vormundes bei eigenem Handeln des Bevormundeten Art. 410 Abs. 2 ZGB
+###### § 134<sup>bis</sup>\* III. Präsidium
 
-<sup>1</sup> Die Frist zur Genehmigung des von einem Urteilsfähigen selbst abgeschlossenen Geschäftes durch seinen Vormund setzt der Amtsgerichtspräsident an.
+<sup>1</sup> Der Präsident
 
-###### § 136 E. Geschäftsführung des Vormundes Art. 425 Abs. 2 ZGB I. Kassabuch
+- a) leitet die Kindes- und Erwachsenenschutzbehörde administrativ und übt gegenüber den übrigen Behördenmitgliedern die Vorgesetztenfunktion in personalrechtlichen Belangen aus;
+- b) plant die Sitzungen und sorgt für einen ordnungsgemässen Geschäftsgang;
+- c) teilt die Geschäfte zu;
+- d) vertritt die Behörde nach aussen;
+- e) besorgt alle weiteren Verwaltungsgeschäfte, die nicht einem andern Organ übertragen sind.
 
-<sup>1</sup> Der Vormund hat über Einnahmen und Ausgaben ein jederzeit nachgetragenes Kassabuch zu führen.
+<sup>2</sup> Der Präsident kann gesamtbetriebliche Aufgaben generell oder von Fall zu Fall einem Stellvertreter übertragen.
 
-<sup>2</sup> Die Vormundschaftsbehörde hat die Pflicht, die Kassaführung des Vormundes periodisch zu prüfen.
+<sup>3</sup> Die Präsidenten der Kindes- und Erwachsenenschutzbehörden treffen sich zu regelmässigen Sitzungen, um die Aufgabenerfüllung und die Rechtsprechung zu koordinieren.
 
-###### § 137 II. Rechnungen Art. 413 und 425 Abs. 2 ZGB 1. Zeit der Ablegung a) Ordentliche Rechnungen
+<sup>4</sup> Die Präsidenten der Kindes- und Erwachsenenschutzbehörden ordnen ihre Geschäfte gemeinsam in einem Reglement.
 
-<sup>1</sup> Der Vormund hat der Vormundschaftsbehörde in der Regel alle 2 Jahre Rechnung abzulegen.
+###### § 135 IV. Fallführung\*
 
-<sup>2</sup> Unter besonderen Umständen kann die Vormundschaftsbehörde alljährliche Rechnungsablage anordnen.
+<sup>1</sup> Der Präsident der Kindes- und Erwachsenenschutzbehörde bestimmt für jedes Geschäft ein fallführendes Mitglied.\*
 
-<sup>3</sup> Die Rechnungen werden in der Regel auf den 31. Dezember erstellt und sind bis 15. Februar einzugeben. Die Vormundschaftsbehörde erinnert den Rechnungsgeber vor Ablauf des Monats Dezember an diese Pflicht.
+<sup>2</sup> Dieses bearbeitet das Geschäft selbstständig bis zur Entscheidreife und stellt der Kindes- und Erwachsenenschutzbehörde Antrag.\*
 
-###### § 138 b) Schlussrechnung Art. 451 und 452 ZGB
+<sup>3</sup> Das fallführende Mitglied kann während der Fallführung jederzeit andere Mitglieder einer Kindes- und Erwachsenenschutzbehörde beiziehen.\*
 
-<sup>1</sup> Schlussrechnungen sind innert einer von der Vormundschaftsbehörde angesetzten Frist nach Beendigung der Verwaltung einzugeben.
+###### § 136 V. Beschlussfassung 1. Entscheidgremium\*
 
-###### § 139 c) Ausserordentliche Rechnungen
+<sup>1</sup> Der Präsident oder dessen Stellvertreter führt den Vorsitz an den Sitzungen seiner Kindes- und Erwachsenenschutzbehörde.\*
 
-<sup>1</sup> Die Vormundschaftsbehörde soll einem Vormund auch ausserordentlicherweise Rechnung abfordern, wenn sie glaubt, dass ohne diese Massregel die Interessen des Bevormundeten gefährdet werden können.
+<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde fällt ihre Entscheide in Dreierbesetzung.\*
 
-<sup>2</sup> Für die ausserordentliche Rechnungsablage ist keine Revisionsgebühr zu bezahlen.
+<sup>3</sup> Im Rahmen eines vor der Kollegialbehörde hängigen Verfahrens kann diese auch über Geschäfte entscheiden, die in der Einzelkompetenz liegen.\*
 
-###### § 140 2. Form und Inhalt
+<sup>4</sup> Die Verfahren vor der Kindes- und Erwachsenenschutzbehörde sind nicht öffentlich.\*
 
-<sup>1</sup> Jede Rechnung ist im Doppel auszufertigen.
+###### § 137 2. Zirkulationsbeschlüsse\*
 
-<sup>2</sup> Die Rechnung soll sämtliche Einnahmen und Ausgaben während der Rechnungsperiode enthalten.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde kann auf dem Zirkulationsweg Beschlüsse fassen.\*
 
-<sup>3</sup> Erfolgt eine Einnahme oder Ausgabe auf Weisung der vormundschaftlichen Behörde, so ist das Datum der Weisung anzumerken. Jede Einnahme und Ausgabe soll, soweit möglich, durch Belege ausgewiesen werden.
+<sup>2</sup> Grundlage eines Zirkulationsbeschlusses ist ein schriftlich begründeter Antrag, dem die übrigen Mitglieder schriftlich zugestimmt haben.\*
 
-<sup>4</sup> Am Schlusse der Rechnung sind sowohl der Bestand des Vermögens auf Ende der Rechnungsperiode zu erzeigen als auch das Verhältnis zum Bestand der letzten Rechnung und zum Bestand, der vom Vormund angetreten wurde.
+<sup>3</sup> Stimmen nicht alle Mitglieder zu, wird das Geschäft in mündlicher Verhandlung entschieden.\*
 
-<sup>5</sup> Die Rechnung ist vom Vormund zu unterschreiben.
+###### § 138 3. Einzelkompetenz a) Präsidium\*
 
-<sup>6</sup> Die geprüfte Rechnung ist von der Vormundschaftsbehörde während zehn Jahren aufzubewahren.\*
+<sup>1</sup> In die Einzelzuständigkeit des Präsidiums fallen\*
 
-###### § 141\* Verspätete Rechnungsablage a) Nachfrist
+- a)\* Abschreibungsverfügungen;
+- b)\* Nichteintretensverfügungen;
+- c)\* Genehmigung von Unterhaltsverträgen gemäss Artikel 287 ZGB[^33];
+- d)\* Errichtung einer Beistandschaft zur Regelung der Vaterschaft und des Unterhaltes nach Artikel 308 und 309 ZGB[^34];
+- e)\* Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche nach Artikel 544 ZGB[^35];
+- f)\* Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages nach Artikel 364 ZGB[^36];
+- g)\* Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der ausserordentlichen Vermögensverwaltung nach Artikel 374 ZGB[^37];
+- h)\* Berichtsprüfung und Vollstreckungsverfügungen, soweit die angeordnete Massnahme in der Einzelzuständigkeit liegt;
+- i)\* Anordnung von fürsorgerischen Unterbringungen bis zu einer Gesamtdauer von höchstens sechs Wochen, soweit eine Diagnose, ein Behandlungsplan und eine empfohlene Frist seitens eines qualifizierten Arztes vorgelegt wurden.
 
-<sup>1</sup> Die Vormundschaftsbehörde hat einem Vormund, der seine Rechnung nicht innert der vorgeschriebenen Zeit eingibt, eine Nachfrist von einem Monat zu setzen.
+###### § 139 b) Übrige Mitglieder\*
 
-###### § 142 b) Anfertigung durch Dritte
+<sup>1</sup> In die Einzelzuständigkeit jedes Mitgliedes der Kindes- und Erwachsenenschutzbehörde fallen\*
 
-<sup>1</sup> Bleibt die in § 141 genannte Nachfrist unbenutzt, so hat die Vormundschaftsbehörde dem Vormund die Akten abzunehmen und die Rechnung auf Kosten des säumigen Vormundes von einer fachkundigen Drittperson ausfertigen zu lassen.\*
+- a)\* Verfügungen zur Edition von Urkunden;
+- b)\* Gewährung von Akteneinsicht und die Einschränkung des Akteneinsichtsrechts;
+- c)\* Delegation der Anhörung an eine geeignete Person gemäss § 148;
+- d)\* Antrag an das Gericht um Neuregelung der elterlichen Sorge gemäss Artikel 134 ZGB[^38];
+- e)\* Antrag zur Anordnung einer Kindesvertretung gemäss Artikel 299 der Schweizerischen Zivilprozessordnung[^39];
+- f)\* Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption nach Artikel 265a ZGB[^40];
+- g)\* Entgegennahme des Kindesvermögensinventars gemäss Artikel 318 ZGB[^41];
+- h)\* Aufnahme eines Inventars gemäss Artikel 405 Absatz 2 ZGB[^42] sowie die Anordnung der Aufnahme eines öffentlichen Inventars gemäss Artikel 405 Absatz 3 ZGB[^43];
+- i)\* Erteilung von Auskünften gemäss Artikel 451 ZGB[^44] sowie Mitteilungen gemäss Artikel 452 ZGB[^45];
+- j)\* Antrag auf Verschollenerklärung gemäss Artikel 550 ZGB[^46];
+- k)\* Antrag um Anordnung eines Erbschaftsinventars gemäss Artikel 553 ZGB[^47];
+- l)\* Berichtsprüfung und Vollstreckungsverfügungen, soweit die angeordnete Massnahme in der Einzelzuständigkeit liegt.
 
-<sup>2</sup> Der Vormund hat die Revisionsgebühr in diesem Falle doppelt zu entrichten, darf sie aber dem Bevormundeten nur einmal anrechnen.
+<sup>2</sup> …\*
 
-###### § 143\* III. Entschädigung des Vormundes, Art. 416 ZGB
+###### § 140 c) Dringlichkeit\*
 
-<sup>1</sup> Die Entschädigung des Vormundes für die Betreuung und die Einkommens- und Vermögensverwaltung beträgt 5 % der von ihm eingenommenen Brutto-Vermögenserträgnisse, mindestens aber einen vom Departement festgelegten Betrag.
+<sup>1</sup> In dringlichen Fällen und, soweit ein ordentlicher Beschluss der Kindes- und Erwachsenenschutzbehörde innert nützlicher Frist nicht möglich ist, darf jedes Mitglied die notwendigen Verfügungen alleine erlassen und eröffnen.\*
 
-<sup>2</sup> Für besondere oder ausserordentliche Bemühungen kann in Absprache mit der Vormundschaftsbehörde eine zusätzliche Vergütung geltend gemacht werden.
+<sup>2</sup> Das Mitglied hat in der folgenden Sitzung der Kindes- und Erwachsenenschutzbehörde von der erlassenen Verfügung Kenntnis zu geben.\*
 
-<sup>3</sup> Ausserdem hat der Vormund Anspruch auf Ersatz seiner Auslagen.
+<sup>3</sup> Die Kindes- und Erwachsenenschutzbehörde kann die Verfügung aufheben und neu entscheiden; andernfalls vermerkt sie ihr Einverständnis mit der Verfügung in den Akten.\*
 
-<sup>4</sup> Die Kosten gehen zulasten des Mündelvermögens oder, wenn keines vorhanden ist, zulasten der Einwohnergemeinde.
+<sup>4</sup> …\*
 
-###### § 144 IV. Bericht über die persönlichen Verhältnisse Art. 405, 406 und 423 ZGB
+<sup>5</sup> …\*
 
-<sup>1</sup> Der Vormund hat der Vormundschaftsbehörde bei seiner Rechnungsablage oder, sofern eine solche wegen Vermögenslosigkeit des Bevormundeten nicht erfolgen muss, alle 2 Jahre über die Fürsorge für die Person des Bevormundeten einen Bericht zu erstatten.
+<sup>6</sup> …\*
 
-#### 3.3.2.2. Zweiter Abschnitt: Das Amt des Beirates und des Beistandes
+###### § 141\* D. Zuständigkeit und Meldungen bei Sterilisationen\*
 
-###### § 145 Anwendung der Bestimmungen über die Vormundschaft
+<sup>1</sup> Für die Aufgaben gemäss Artikel 6 bis 8 Sterilisationsgesetz[^48] ist die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person zuständig. Artikel 442 Absatz 1 ZGB[^49] gilt sinngemäss.\*
 
-<sup>1</sup> Die Bestimmungen dieses Gesetzes über das Amt des Vormundes sind auf das Amt des Beirates und des Beistandes entsprechend anzuwenden.
+<sup>2</sup> Meldungen nach Artikel 10 Absatz 1 Sterilisationsgesetz[^50] erfolgen an die Kindes- und Erwachsenenschutzbehörde am Ort, an dem der Eingriff nach Artikel 2 Absatz 2 Sterilisationsgesetz[^51] durchgeführt worden ist.\*
 
-#### 3.3.2.3. Dritter Abschnitt: Die Mitwirkung der vormundschaftlichen Behörden
+<sup>3</sup> Meldungen nach Artikel 10 Absatz 2 Sterilisationsgesetz[^52] erfolgen an das Departement.\*
 
-###### § 146 A. Prüfung durch die Vormundschaftsbehörde Art. 423 Abs. 1 und 2 und 425 Abs. 2 ZGB I. Verfahren
+#### 3.3.3.2. Zweiter Abschnitt: Verfahren\*
 
-<sup>1</sup> Die Vormundschaftsbehörde prüft die Rechnung auf die Mündelsicherheit der Anlage und auf die Richtigkeit und Zweckmässigkeit der Einnahmen und Ausgaben. Den Berichten über die persönliche Fürsorge ist besondere Aufmerksamkeit zu schenken.
+###### § 142 A. Meldepflichten Art. 443 ZGB\*
 
-<sup>2</sup> Die Prüfung soll innerhalb Monatsfrist nach Eingabe der Rechnung vorgenommen werden.
+<sup>1</sup> Wer eine öffentliche Aufgabe wahrnimmt und im Zusammenhang mit dieser Tätigkeit von einer hilfsbedürftigen Person erfährt, ist verpflichtet, der Kindes- und Erwachsenenschutzbehörde Meldung zu erstatten.\*
 
-<sup>3</sup> Bei der Rechnungsablage sind die Barschaft und die Wertpapiere, das Inventar, das Kassabuch und die allfällig vorhergehende Rechnung vorzulegen.
+<sup>2</sup> …\*
 
-<sup>4</sup> Die Belege sind nach Vergleich mit der Rechnung zu stempeln.
+###### § 143\* B. Abklärungen durch den Sozialdienst einer Sozialregion Art. 392, 446 und 448 ZGB\*
 
-###### § 147 II. Ausstände
+<sup>1</sup> In der Regel klärt der Sozialdienst einer Sozialregion einen Sachverhalt ab und überweist danach Akten, Bericht sowie Antrag an die Kindes- und Erwachsenenschutzbehörde. Der Sozialdienst erledigt zudem die Aufgaben nach Artikel 392 Ziffer 2 und 3 ZGB[^53].\*
 
-<sup>1</sup> Erzeigt sich bei der Rechnungsablage, dass von einem Kapital mehr als 2 Zinsen ausstehen, wird dem Vormund derjenige Teil des Ausstandes, der mehr als einen Zins nebst Markzins beträgt, in der Rechnung als Einnahme eingetragen, sofern keine genügenden Gründe zur Rechtfertigung des Ausstandes vorliegen.
+<sup>2</sup> Der Sozialdienst kann in begründeten Fällen eine andere geeignete Stelle beauftragen, den Sachverhalt abzuklären. In diesem Fall trägt er die Kosten selbst.\*
 
-###### § 148 III. Irrtümer, Rechnungsfehler
+<sup>3</sup> Bei Bedarf kann die Kindes- und Erwachsenenschutzbehörde zusätzliche Abklärungen vom Sozialdienst einer Sozialregion verlangen.\*
 
-<sup>1</sup> Allfällige Irrtümer und Rechnungsfehler sind, sofern sie von allen Beteiligten anerkannt werden, sogleich in der Rechnung anzumerken. Das richtige Ergebnis ist in der Rechnung nachzutragen.
+<sup>4</sup> Bleibt der Sozialdienst säumig, kann die Kindes- und Erwachsenenschutzbehörde die Abklärungen durch Dritte vornehmen lassen.\*
 
-###### § 149 IV. Bescheinigung der Vormundschaftsbehörde
+###### § 144 C. Amtshilfe und Zusammenarbeit Art. 426 ff., 448 und 450g ZGB\*
 
-<sup>1</sup> Weist die Rechnung keine Fehler und Mängel auf oder ist sie ergänzt und sind die beanstandeten Fehler berichtigt, bescheinigt die Vormundschaftsbehörde auf der Rechnung deren Richtigkeit.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde, die Aufsichtsbehörde und die Gerichte gewähren in Angelegenheiten des Kindes- und Erwachsenenschutzes gegenseitig Einsicht in alle Entscheide und Akten.\*
 
-###### § 150 V. Verfügung über Höhe der Barschaft
+<sup>2</sup> Um geeignete Massnahmen durchzuführen, kann die Kindes- und Erwachsenenschutzbehörde öffentliche oder gemeinnützige Institutionen und geeignete Privatpersonen beiziehen.\*
 
-<sup>1</sup> Nach Genehmigung der Rechnung bestimmt die Vormundschaftsbehörde, über wie viel Barschaft der Rechnungsgeber zur Bestreitung der laufenden Ausgaben verfügen soll.
+<sup>3</sup> Die Kindes- und Erwachsenenschutzbehörden, die gerichtliche Beschwerdeinstanz, die Sozialdienste, die Beistände, die Vormünder und die Ärzte können polizeiliche Hilfe in Anspruch nehmen, soweit es verhältnismässig erscheint. Namentlich,\*
 
-###### § 151 VI. Zinspflicht nach der Schlussrechnung
+- a) wenn unter Beistandschaft oder Vormundschaft stehende Personen, die vermisst sind oder sich einer Massnahme des Kindes- oder Erwachsenenschutzes durch Flucht entziehen, ausfindig gemacht oder beigebracht werden müssen;
+- b) wenn sich eine Vorführung als notwendig erweist;
+- c) wenn beim Vollzug einer Massnahme des Kindes- und Erwachsenenschutzes Widerstand zu erwarten ist.
 
-<sup>1</sup> Der Betrag, den ein Vormund in seiner Schlussrechnung schuldig bleibt oder zugute hat, wird nach Ablauf eines Monats, vom Tage der Prüfung durch die Vormundschaftsbehörde an gerechnet, zinsbar.
+#### 3.3.2.2. …\*
 
-<sup>2</sup> Bestehen Anstände über die Rechnung, ist der Zins von dem in Absatz 1 genannten Zeitpunkt an von der nachher durch den endgültigen Entscheid ausgemittelten Summe zu berechnen.
+###### § 145 D. Verfahrensregeln Art. 450f und 450g ZGB I. Grundsatz\*
 
-###### § 152\* VII. Revisionsgebühr
+<sup>1</sup> Im Verfahren vor der Kindes- und Erwachsenenschutzbehörde und vor der gerichtlichen Instanz sind die Bestimmungen des Schweizerischen Zivilgesetzbuches[^54] zum Kindes- und Erwachsenenschutz und ergänzend diejenigen des Gesetzes über den Rechtsschutz in Verwaltungssachen[^55] unter Berücksichtigung der abweichenden Bestimmungen von § 146 anzuwenden. Enthalten diese keine Vorschrift, so ist die Schweizerische Zivilprozessordnung[^56] sinngemäss anzuwenden.\*
 
-<sup>1</sup> Für die Prüfung der Rechnung durch die Vormundschaftsbehörde bezahlt der Vormund namens des Bevormundeten 1 Prozent des reinen Vermögens, jedoch nicht mehr als einen vom Departement festgelegten Höchstbetrag.
+<sup>2</sup> Mit Ausnahme der besonderen Bestimmungen über die fürsorgerische Unterbringung gelten diese Verfahrensregeln auch in Angelegenheiten, in denen die Kindes- und Erwachsenenschutzbehörde eine Kompetenz kraft kantonalen Rechts ausübt.\*
 
-###### § 153\* B. Nachprüfung durch das Departement, Art. 423 Abs. 3 ZGB
+#### 3.3.2.3. …\*
 
-<sup>1</sup> Das Departement kann die von der Vormundschaftsbehörde geprüften Rechnungen stichprobenweise nachprüfen oder nachprüfen lassen.
+###### § 146 II. Besondere Bestimmungen\*
 
-<sup>2</sup> Ergeben sich bei der Nachprüfung Mängel, so fordert das Departement die Vorinstanzen auf, die Mängel zu beheben. Werden die Mängel nicht behoben, kann das Departement selbst auf Kosten des Vormundes die erforderlichen Anordnungen treffen und die entsprechenden Massnahmen durchführen.
+<sup>1</sup> Abweichend vom Gesetz über den Rechtsschutz in Verwaltungssachen[^57] gelten folgende besondere Bestimmungen:\*
 
-<sup>3</sup> Das zivilrechtliche Verfahren bleibt vorbehalten.
+- a)\* Dem Präsidium der Kindes- und Erwachsenenschutzbehörde ist es erlaubt, eine Zeugeneinvernahme vorzunehmen. Die einvernehmende Person darf das Protokoll selbst führen.
+- b)\* Im Verfahren um Angelegenheiten aus dem Kindes- und Erwachsenenschutzrecht gelten keine Gerichtsferien.
+- c)\* Genügt die Beschwerdeschrift den Anforderungen nicht, so ist eine nicht erstreckbare Frist von längstens 10 Tagen zur Verbesserung anzusetzen unter Androhung des Nichteintretens im Unterlassungsfalle.
+- d)\* Im Beschwerdeverfahren kann der angefochtene Entscheid auch zum Nachteil der beschwerdeführenden Partei jederzeit geändert werden.
+- e)\* Im Vollstreckungsverfahren ist Artikel 343 der Schweizerischen Zivilprozessordnung[^58] ergänzend anwendbar.
+
+<sup>2</sup> …\*
+
+<sup>3</sup> …\*
+
+<sup>4</sup> …\*
+
+###### § 147 III. Rechtshängigkeit und Verfahrensleitung\*
+
+<sup>1</sup> Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde wird hängig\*
+
+- a)\* mit Einreichung eines Gesuchs;
+- b)\* mit Eingang einer Meldung, die nicht offensichtlich unbegründet ist;
+- c)\* durch Anrufung der Kindes- und Erwachsenenschutzbehörde in den vom schweizerischen Zivilgesetzbuch[^59] bestimmten Fällen;
+- d)\* durch Eröffnung von Amtes wegen nach entsprechender Mitteilung an die betroffenen Personen oder durch das Treffen von Vorkehrungen, die Aussenwirkung haben.
+
+<sup>2</sup> Die Rechtshängigkeit des Verfahrens ist den betroffenen Personen schriftlich mitzuteilen.\*
+
+<sup>3</sup> Mit Eintritt der Rechtshängigkeit bleibt die Zuständigkeit bis zum Abschluss des Verfahrens erhalten.\*
+
+###### § 148 IV. Anhörung Art. 447 ZGB\*
+
+<sup>1</sup> Die persönliche Anhörung der betroffenen Person gemäss Artikel 447 Absatz 1 ZGB[^60] erfolgt grundsätzlich durch das fallführende Mitglied der Kindes- und Erwachsenenschutzbehörde. Wo besondere Verhältnisse es rechtfertigen, kann die Anhörung an eine andere geeignete Person übertragen werden.\*
+
+<sup>2</sup> Soweit geboten, sind neben der betroffenen Person auch die ihr nahestehenden Personen sowie die Behörden und Stellen anzuhören, die sich mit ihr befasst haben.\*
+
+###### § 149 V. Verfahrenskosten\*
+
+<sup>1</sup> Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde ist grundsätzlich kostenfrei.\*
+
+<sup>2</sup> Für bestimmte Verrichtungen und Verfügungen werden durch die Kindes- und Erwachsenenschutzbehörde Gebühren erhoben, sofern die gebührenpflichtige Person nicht als bedürftig im Sinne der Bestimmungen über die unentgeltliche Rechtspflege gilt.\*
+
+<sup>3</sup> Gebührenpflichtig sind die durch eine Verfügung betroffenen Personen; in Kinderbelangen gelten in der Regel die Eltern als betroffene Personen.\*
+
+<sup>4</sup> Die Art der Geschäfte sowie die Höhe der Gebühr bestimmt sich nach dem kantonalen Gebührentarif[^61]. Auslagen sind zusätzlich zu ersetzen.\*
+
+#### 3.3.3.3. Dritter Abschnitt: Verantwortlichkeit\*
+
+###### § 150 A. Haftung Art. 454 ZGB\*
+
+<sup>1</sup> Der Kanton haftet gemäss Artikel 454 ZGB[^62] für den Schaden, der einer Person im Rahmen der behördlichen Massnahmen des Kindes- und Erwachsenenschutzes durch widerrechtliches Handeln oder Unterlassen entstanden ist.\*
+
+<sup>2</sup> Haftet der Kanton für eine Schadensverursachung durch Angestellte eines anderen Gemeinwesens, ersetzt ihm dieses die geleisteten Schadenersatz- und Genugtuungszahlungen sowie die ihm auferlegten Gerichtskosten und Parteientschädigungen.\*
+
+###### § 151 B. Rückgriffsrecht Art. 454 ZGB\*
+
+<sup>1</sup> Der Rückgriff des Gemeinwesens auf die Person, die den Schaden verursacht hat, richtet sich nach den Bestimmungen des Verantwortlichkeitsgesetzes[^63]. Dieses gilt sinngemäss auch für Personen, die sonst nicht in seinen Geltungsbereich fallen.\*
+
+<sup>2</sup> Gegenüber privaten Mandatsträgern, welche die Führung von Mandaten des Kindes- und Erwachsenenschutzrechts als professionelle sowie entgeltliche Dienstleistung anbieten, steht dem Kanton der Rückgriff zu, wenn sie den Schaden vorsätzlich oder fahrlässig verursacht haben.\*
+
+<sup>3</sup> Für die Verjährung gelten die Fristen gemäss Artikel 455 ZGB[^64].\*
+
+###### § 152\* …
+
+###### § 153\* …
 
 ###### § 154\* …
 
@@ -990,23 +1093,15 @@ beschliesst:
 
 ###### § 157\* …
 
-###### § 158\* C. Prüfung der Berichte über Fürsorge und Vertretung
+###### § 158\* …
 
-<sup>1</sup> Sämtliche Berichte über die Fürsorge für die bevormundeten Personen und über ihre Vertretung können vom Departement stichprobenweise überprüft werden.
+#### 3.3.2.4. …\*
 
-#### 3.3.2.4. Vierter Abschnitt: Die Verantwortlichkeit der vormundschaftlichen Organe
+###### § 159\* …
 
-###### § 159 Haftbarkeit Art. 426 und 427 Abs. 2 ZGB
+### 3.3.3. …\*
 
-<sup>1</sup> Wird der Schaden, für den der Vormund oder die Mitglieder der Vormundschaftsbehörde verantwortlich sind, nicht gedeckt, so haften für den Ausfall die beteiligten Gemeinden vor dem Kanton. Für den Schaden, der von einer Aufsichtsbehörde verschuldet wurde und von ihr nicht gedeckt wird, haftet der Kanton.
-
-### 3.3.3. Zwölfter Titel: Das Ende der Vormundschaft
-
-###### § 160 Aufhebung Art. 432-435, 439 Abs. 2 und 440 ZGB
-
-<sup>1</sup> Die Zuständigkeit für die Aufhebung der Vormundschaft, Beiratschaft und Beistandschaft regelt sich nach den Vorschriften über die Entmündigung, Beirats- und Beistandsbestellung.
-
-<sup>2</sup> Das für die Entmündigung und die Bestellung der Beistandschaft und der Beiratschaft vorgesehene Verfahren gilt auch für die Aufhebung der Vormundschaft, der Beistandschaft und der Beiratschaft.
+###### § 160\* …
 
 # 4. Dritter Teil: Das Erbrecht
 
@@ -1020,9 +1115,9 @@ beschliesst:
 
 <sup>1</sup> Hinterlässt der Erblasser keine Erben, so fällt die Erbschaft an den Kanton und an die nach Absatz 2 zuständige Gemeinde.\*
 
-<sup>2</sup> Das Ergebnis der Liquidation solcher Erbschaften fliesst je zur Hälfte an den Kanton und an diejenige Gemeinde, der die vormundschaftlichen Massnahmen für den Erblasser zustanden. Die Teilung zwischen Kanton und Gemeinde erfolgt nach Abzug aller Kosten für die Liquidation des Nachlasses und für die Durchführung eines allfälligen Verschollenheitsverfahrens.
+<sup>2</sup> Das Ergebnis der Liquidation solcher Erbschaften fliesst je zur Hälfte an den Kanton und an die letzte Wohnsitzgemeinde des Erblassers. Die Teilung zwischen Kanton und Gemeinden erfolgt nach Abzug aller Kosten für die Liquidation des Nachlasses und für die Durchführung eines allfälligen Verschollenheitsverfahrens.\*
 
-<sup>3</sup> Der staatliche Anteil an solchen Erbschaften wird zur Finanzierung der Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung verwendet.[^26]\*
+<sup>3</sup> Der kantonale Anteil an solchen Erbschaften wird zur Finanzierung der sozialen Integration und Prävention verwendet.\*
 
 <sup>4</sup> …\*
 
@@ -1036,7 +1131,9 @@ beschliesst:
 
 ###### § 164 Nacherbeneinsetzung, Sicherstellung und Erbschaftsverwaltung Art. 490 ZGB
 
-<sup>1</sup> Über die im Falle der Nacherbeneinsetzung vom Vorerben zu leistende Sicherheit entscheidet der Amtsgerichtspräsident, über die Anordnung einer Erbschaftsverwaltung die nach § 113 zuständige Vormundschaftsbehörde.
+<sup>1</sup> Über die im Falle der Nacherbeneinsetzung vom Vorerben zu leistende Sicherheit entscheidet der Amtsgerichtspräsident, über die Anordnung einer Erbschaftsverwaltung die Kindes- und Erwachsenenschutzbehörde.\*
+
+<sup>2</sup> Für die örtliche Zuständigkeit massgebend ist Artikel 28 der Schweizerischen Zivilprozessordnung[^65] betreffend den Gerichtsstand im Erbrecht.\*
 
 #### 4.1.2.3. Vierter Abschnitt: Die Verfügungsformen
 
@@ -1066,11 +1163,15 @@ beschliesst:
 
 <sup>1</sup> Über die von den Erben oder Bedachten eines Verschollenen zu leistende Sicherheit entscheidet der Amtsgerichtspräsident des letzten Wohnsitzes des Verschollenen.\*
 
-<sup>2</sup> Die nach Artikel 35 Absatz 2 ZGB und § 113 dieses Gesetzes für den Verschollenen zuständige Vormundschaftsbehörde hat die Interessen des Verschollenen sowie allfällig besser Berechtigter während der Zeit der Sicherheitsleistung zu wahren.
+<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde hat die Interessen des Verschollenen sowie allfällig besser Berechtigter während der Zeit der Sicherheitsleistung zu wahren.\*
+
+<sup>3</sup> Für die örtliche Zuständigkeit massgebend ist Artikel 21 der Schweizerischen Zivilprozessordnung[^66] betreffend den Gerichtsstand für die Todes- und Verschollenerklärung.\*
 
 ###### § 170 B. Erbanfall an Verschwundene Art. 550 ZGB
 
-<sup>1</sup> Der einer verschwundenen Person angefallene Erbteil wird von der für sie zuständigen Vormundschaftsbehörde verwaltet. Sie hat, sobald die gesetzlichen Voraussetzungen zutreffen, die Verschollenerklärung zu verlangen.
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ernennt einen Beistand zur Verwaltung des Erbteils, welcher der verschwundenen Person angefallen ist.\*
+
+<sup>2</sup> Sobald die gesetzlichen Voraussetzungen vorliegen, hat die Kindes- und Erwachsenenschutzbehörde die Verschollenerklärung zu verlangen.\*
 
 ### 4.2.2. Sechzehnter Titel: Die Wirkungen des Erbganges
 
@@ -1110,7 +1211,7 @@ beschliesst:
 
 ###### § 176 4. Vertretung der Erben
 
-<sup>1</sup> Sind die mutmasslichen Erben minderjährig oder unbekannt, so hat der Gemeindepräsident die zuständige Vormundschaftsbehörde aufzufordern, die erforderliche Vertretung zu bestellen.
+<sup>1</sup> Sind die mutmasslichen Erben minderjährig oder unbekannt, so hat der Gemeindepräsident die zuständige Kindes- und Erwachsenenschutzbehörde aufzufordern, die erforderliche Vertretung zu bestellen.\*
 
 ###### § 177 5. Inventaraufnahme a) Frist Einladung der Erben
 
@@ -1154,9 +1255,11 @@ beschliesst:
 
 ###### § 183 8. Vermögenslosigkeitsbescheinigung
 
-<sup>1</sup> Hinterlässt der Erblasser kein Vermögen und verlangen auch Gläubiger, Bürger oder Erben die Aufnahme eines Inventars nicht, so hat der Gemeindepräsident die Vermögenslosigkeit zu bescheinigen. Die Bescheinigung ist von den anwesenden Erben und gegebenenfalls von der Vormundschaftsbehörde zu unterzeichnen: sie ist der Amtschreiberei einzureichen.
+<sup>1</sup> Hinterlässt der Erblasser kein Vermögen und verlangen auch Gläubiger, Bürgen oder Erben die Aufnahme eines Inventars nicht, so hat der Gemeindepräsident die Vermögenslosigkeit zu bescheinigen.\*
 
-<sup>2</sup> Die Vermögenslosigkeitsbescheinigung begründet keine Ausschlagungsvermutung.
+<sup>2</sup> Die Bescheinigung ist von den anwesenden Erben sowie gegebenenfalls von der Kindes- und Erwachsenenschutzbehörde zu unterzeichnen und der Amtschreiberei einzureichen.\*
+
+<sup>3</sup> Die Vermögenslosigkeitsbescheinigung begründet keine Ausschlagungsvermutung.\*
 
 ###### § 184 9. Verantwortlichkeit
 
@@ -1207,9 +1310,9 @@ beschliesst:
 
 ###### § 191\* 5. Beistand für Erben
 
-<sup>1</sup> Für unbekannt abwesende Erben und für solche, die nicht selber einen Vertreter bezeichnen können, ernennt die Vormundschaftsbehörde auf Antrag des Amtschreibers einen Beistand.
+<sup>1</sup> Auf Antrag des Amtschreibers prüft die Kindes- und Erwachsenenschutzbehörde, ob für unbekannt abwesende Erben und für solche, die nicht selber einen Vertreter bezeichnen können, eine Beistandschaft zu errichten ist.\*
 
-<sup>2</sup> Zuständig ist die Vormundschaftsbehörde am Wohnort des Erblassers.\*
+<sup>2</sup> …\*
 
 <sup>3</sup> …\*
 
@@ -1217,7 +1320,7 @@ beschliesst:
 
 <sup>1</sup> Bis zur Unterzeichnung des Inventars durch die Erben und den Amtschreiber kann der Amtschreiber auf Antrag der Erben anstelle der Schätzung des Gemeindepräsidenten eine neue Schätzung anordnen.
 
-<sup>2</sup> Grundstücke sind in jedem Falle durch die Bezirksschätzungskommission nach dem Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 24. September 1972[^27], die Wertschriften und Beweglichkeiten durch einen oder mehrere vom Amtschreiber bezeichnete Experten neu zu schätzen.
+<sup>2</sup> Grundstücke sind in jedem Falle durch die Bezirksschätzungskommission nach dem Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 24. September 1972[^67], die Wertschriften und Beweglichkeiten durch einen oder mehrere vom Amtschreiber bezeichnete Experten neu zu schätzen.
 
 <sup>3</sup> Können sich die Erben über den Wert trotz neuer Schätzung nicht einigen, sind sie durch den Amtschreiber an den Richter zu weisen.
 
@@ -1225,7 +1328,7 @@ beschliesst:
 
 ###### § 192<sup>bis</sup>\* 7. Errichtungsgebühr
 
-<sup>1</sup> Der Kantonsrat bestimmt im Gebührentarif die Gebühr für die Errichtung des Inventars.[^28]
+<sup>1</sup> Der Kantonsrat bestimmt im Gebührentarif die Gebühr für die Errichtung des Inventars.[^68]
 
 ###### § 193 8. Schätzungsgrundsätze
 
@@ -1233,9 +1336,9 @@ beschliesst:
 
 ###### § 194 B. Erbschaftsverwaltung Art. 554 ZGB
 
-<sup>1</sup> Die Erbschaftsverwaltung wird von der Vormundschaftsbehörde des Wohnsitzes des Erblassers angeordnet. Diese Behörde ernennt auch den Erbschaftsverwalter.
+<sup>1</sup> Die Erbschaftsverwaltung wird von der Kindes- und Erwachsenenschutzbehörde am letzten Wohnsitz des Erblassers angeordnet. Sie ernennt auch den Erbschaftsverwalter.\*
 
-<sup>2</sup> Der Gemeindepräsident hat der Vormundschaftsbehörde Antrag zu stellen. Bei Säumnis des Gemeindepräsidente stellt der Amtschreiber Antrag.
+<sup>2</sup> Der Gemeindepräsident hat der Kindes- und Erwachsenenschutzbehörde Antrag zu stellen. Bei Säumnis des Gemeindepräsidenten stellt der Amtschreiber Antrag.\*
 
 ###### § 195 C. Erbenruf Art. 555 ZGB
 
@@ -1243,7 +1346,7 @@ beschliesst:
 
 ###### § 196 D. Verfügung von Todes wegen I. Anordnungen des Amtschreibers Art. 556 Abs. 3 und 517 Abs. 2 ZGB
 
-<sup>1</sup> Der Amtschreiber entscheidet nach Einlieferung einer Verfügung von Todes wegen, ob die Erbschaft einstweilen den gesetzlichen Erben zu überlassen oder ob die Vormundschaftsbehörde zur Anordnung der Erbschaftsverwaltung einzuladen ist. Er hört vor seinem Entscheid nach Möglichkeit die Beteiligten an.
+<sup>1</sup> Der Amtschreiber entscheidet nach Zustellung einer Verfügung von Todes wegen, ob die Erbschaft einstweilen den gesetzlichen Erben zu überlassen oder ob die Kindes- und Erwachsenenschutzbehörde einzuladen ist, eine Erbschaftsverwaltung anzuordnen. Er hört vor seinem Entscheid nach Möglichkeit die beteiligten Personen an.\*
 
 <sup>2</sup> Werden in der Verfügung von Todes wegen Willensvollstrecker bezeichnet, so gibt ihnen der Amtschreiber unverzüglich von dieser Ernennung Kenntnis.
 
@@ -1291,9 +1394,9 @@ beschliesst:
 
 ###### § 205 A. Bewilligung Art. 580 ZGB
 
-<sup>1</sup> Das Begehren um Bewilligung eines öffentlichen Inventars ist innert der bundesrechtlichen[^29] Monatsfrist beim zuständigen Amtschreiber einzureichen.
+<sup>1</sup> Das Begehren um Bewilligung eines öffentlichen Inventars ist innert der bundesrechtlichen[^69] Monatsfrist beim zuständigen Amtschreiber einzureichen.
 
-<sup>2</sup> Der Amtschreiber teilt seinen Entscheid den Erben und der Vormundschaftsbehörde des Wohnsitzes des Erblassers mit.
+<sup>2</sup> Der Amtschreiber teilt seinen Entscheid den Erben und der Kindes- und Erwachsenenschutzbehörde am letzten Wohnsitz des Erblassers mit.\*
 
 ###### § 206 B. Rechnungsruf Art. 582 ZGB
 
@@ -1375,7 +1478,7 @@ beschliesst:
 
 <sup>1</sup> Der Amtschreiber hat Verträge über angefallene Erbanteile, die bei ihm angemeldet werden, in den betreffenden Inventaren anzumerken. Dem Erwerber, soweit er nicht selbst Erbe ist, hat der Amtschreiber den Tag einer allfälligen Teilung anzuzeigen.
 
-###### § 221 D. Ortsgebrauch Art. 5, 611, 613 und 621[^30] ZGB
+###### § 221 D. Ortsgebrauch Art. 5, 611, 613 und 621[^70] ZGB
 
 <sup>1</sup> Es gilt als Ortsgebrauch, dass aus dem elterlichen Nachlass die Söhne die Waffen, Kleider und Kleinodien des Vaters, die Töchter die Kleider und Kleinodien der Mutter erhalten. Ihr Wert ist anzurechnen, wenn die Anrechnung von einem der Erben verlangt wird.
 
@@ -1465,7 +1568,7 @@ beschliesst:
 
 ###### § 231 IV. Entschädigung 1. Arten
 
-<sup>1</sup> Die Enteigneten haben Anspruch auf volle Entschädigung, die mangels Verständigung durch die Kantonale Schätzungskommission, im Rekursfall durch das Obergericht[^31] ausgemittelt wird.
+<sup>1</sup> Die Enteigneten haben Anspruch auf volle Entschädigung, die mangels Verständigung durch die Kantonale Schätzungskommission, im Rekursfall durch das Obergericht[^71] ausgemittelt wird.
 
 <sup>2</sup> Die Enteignungsentschädigung soll in der Regel in Geld bestehen. Anstelle der Geldleistung kann mit Zustimmung des Enteigneten ganz oder teilweise eine Sachleistung treten. Über die Pflicht zur Leistung von Realersatz und über den Anrechnungswert entscheiden die kantonalen Schätzungsorgane.
 
@@ -1530,7 +1633,7 @@ beschliesst:
 
 <sup>4</sup> Der Anspruch auf Rückübertragung des Eigentums verjährt ein Jahr nach Ablauf der Frist, im Falle von Absatz 1 litera b in einem Jahr, nachdem der Enteignete von der geplanten Zweckentfremdung Kenntnis erhalten hat.
 
-<sup>5</sup> Über die Rückübertragung und Fristverlängerung entscheidet diejenige Behörde, die die Enteignung bewilligt hat[^32].
+<sup>5</sup> Über die Rückübertragung und Fristverlängerung entscheidet diejenige Behörde, die die Enteignung bewilligt hat[^72].
 
 ###### § 237\* VIII. Materielle Enteignung 1. Grundsatz
 
@@ -1666,7 +1769,7 @@ beschliesst:
 
 ###### § 257 b) Bestehende Waldungen
 
-<sup>1</sup> Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement[^33] verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und bei Gemeidestrassen der Gemeinderat.\*
+<sup>1</sup> Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement[^73] verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und bei Gemeidestrassen der Gemeinderat.\*
 
 <sup>2</sup> Der Strasseneigentümer hat für allfälligen Schaden eine Entschädigung zu entrichten, die mangels Einigung im Schätzungsverfahren festgelegt wird.\*
 
@@ -1840,7 +1943,7 @@ beschliesst:
 
 <sup>1</sup> Nach kantonalem Recht entsteht mit Fälligkeit der zugrunde liegenden Forderung ohne Eintragung in das Grundbuch ein gesetzliches Pfandrecht, das jeder eingetragenen Belastung vorgeht:\*
 
-- a)\* zugunsten des Staates für die Handänderungssteuer[^34], die staatlichen Verurkundungs- und Grundbuchgebühren sowie für die Kosten der Grundbuchvermessung und der Katasterschätzung;
+- a)\* zugunsten des Staates für die Handänderungssteuer[^74], die staatlichen Verurkundungs- und Grundbuchgebühren sowie für die Kosten der Grundbuchvermessung und der Katasterschätzung;
 - b) zugunsten der Gemeinden und ihrer Wasserversorgungsunternehmen für den letzten verfallenen Jahreswasserzins;
 - c) in den von der Spezialgesetzgebung bezeichneten Fällen.
 
@@ -1941,7 +2044,7 @@ beschliesst:
 
 <sup>2</sup> Gegen eine vom Grundbuchamt erlassene Verfügung kann innert 30 Tagen seit Zustellung Beschwerde beim Obergericht erhoben werden.\*
 
-<sup>3</sup> Das Beschwerdeverfahren richtet sich unter Vorbehalt abweichender Vorschriften des Bundesrechts nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 15. November 1970[^35] über das Verfahren vor den Verwaltungsgerichtsbehörden.\*
+<sup>3</sup> Das Beschwerdeverfahren richtet sich unter Vorbehalt abweichender Vorschriften des Bundesrechts nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 15. November 1970[^75] über das Verfahren vor den Verwaltungsgerichtsbehörden.\*
 
 ###### § 299 D. Anmerkung öffentlich-rechtlicher Beschränkungen Art. 962 ZGB\*
 
@@ -2011,7 +2114,7 @@ beschliesst:
 
 <sup>1</sup> Forderungen für Wirtszeche und Forderungen aus dem Kleinverkauf geistiger Getränke sind nach Ablauf von 30 Tagen nicht mehr klagbar; ausgenommen sind die Forderungen für Gastmähler und an logierende Durchreisende sowie an Pensionäre.
 
-###### § 311 [^36]
+###### § 311 [^76]
 
 ###### § 312 B. Grundstückkauf Art. 216 OR I. Öffentliche Beurkundung
 
@@ -2025,7 +2128,7 @@ beschliesst:
 
 ###### § 314 C. Freiwillige Versteigerung Art. 236 OR I. Grundstücke, Handelswaren und Vieh 1. Bewilligung
 
-<sup>1</sup> Wer Handelswaren oder Viehware zur freiwilligen Versteigerung bringen will, bedarf der Bewilligung des Amtschreibers[^37].
+<sup>1</sup> Wer Handelswaren oder Viehware zur freiwilligen Versteigerung bringen will, bedarf der Bewilligung des Amtschreibers[^77].
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn der Versteigerer sein Handelsgeschäft oder seinen Landwirtschaftsbetrieb aufgeben will oder wenn die Versteigerung aus anderen Gründen notwendig erscheint.
 
@@ -2107,7 +2210,7 @@ beschliesst:
 
 ###### § 328 A. Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 
-<sup>1</sup> Vereinbarungen zwischen Verbänden der Arbeitgeber und Arbeitnehmer über Fragen des Arbeitsverhältnisses können nach Massgabe bundesrechtlicher Vorschriften[^38] allgemeinverbindlich erklärt werden.
+<sup>1</sup> Vereinbarungen zwischen Verbänden der Arbeitgeber und Arbeitnehmer über Fragen des Arbeitsverhältnisses können nach Massgabe bundesrechtlicher Vorschriften[^78] allgemeinverbindlich erklärt werden.
 
 <sup>2</sup> Für den Vollzug der bundesrechtlichen Bestimmungen über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen sind der Regierungsrat und das Volkswirtschaftsdepartement zuständig.
 
@@ -2117,11 +2220,11 @@ beschliesst:
 
 ###### § 330 C. Lehrvertrag, Aufsicht über Ausführung
 
-<sup>1</sup> Die Aufsicht über die Ausführung der Bestimmungen über den Lehrvertrag wird durch den Regierungsrat oder das von ihm bezeichnete Departement ausgeübt.[^39]
+<sup>1</sup> Die Aufsicht über die Ausführung der Bestimmungen über den Lehrvertrag wird durch den Regierungsrat oder das von ihm bezeichnete Departement ausgeübt.[^79]
 
 ###### § 331 D. Schlichtung von Streitigkeiten
 
-<sup>1</sup> Die Schlichtung von Kollektivstreitigkeiten zwischen Arbeitgebern und Arbeitnehmern obliegt dem Kantonalen Einigungsamt. In allen übrigen das Arbeitsvertragsverhältnis betreffenden Streitigkeiten haben teils die ordentlichen Gerichte, teils die Arbeitsgerichte[^40] zu befinden.
+<sup>1</sup> Die Schlichtung von Kollektivstreitigkeiten zwischen Arbeitgebern und Arbeitnehmern obliegt dem Kantonalen Einigungsamt. In allen übrigen das Arbeitsvertragsverhältnis betreffenden Streitigkeiten haben teils die ordentlichen Gerichte, teils die Arbeitsgerichte[^80] zu befinden.
 
 ###### § 332 E. Arbeitsvertragsverhältnis mit Gewinnbeteiligung Art. 322a und c, je Abs. 2 OR
 
@@ -2351,21 +2454,7 @@ beschliesst:
 
 <sup>2</sup> Vorher vorgenommene Beurkundungen und Beglaubigungen bleiben gültig, wenn sie den zur Zeit der Vornahme geltenden Vorschriften entsprechen.
 
-###### § 365 B. Vormundschaft, Örtliche Zuständigkeit
-
-<sup>1</sup> Für alle nach Inkrafttreten dieses Gesetzes errichteten Vormundschaften gilt die Zuständigkeit nach § 113.
-
-<sup>2</sup> …\*
-
-<sup>3</sup> …\*
-
-<sup>4</sup> …\*
-
-<sup>5</sup> …\*
-
-<sup>6</sup> …\*
-
-<sup>7</sup> …\*
+###### § 365\* …
 
 ###### § 366 C. Lehen, Fideikommisse
 
@@ -2385,7 +2474,7 @@ beschliesst:
 
 <sup>1</sup> Auf die im Zeitpunkt des Inkrafttretens des neuen Rechtes hängigen Verfahren finden die neuen Bestimmungen Anwendung.
 
-<sup>2</sup> Zuständige Behörde nach Artikel 57 Absatz 6 des Bundesgesetzes über Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 1952[^41] ist der Regierungsrat. Er entscheidet auf Antrag des Bau- und Justizdepartementes.
+<sup>2</sup> Zuständige Behörde nach Artikel 57 Absatz 6 des Bundesgesetzes über Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 1952[^81] ist der Regierungsrat. Er entscheidet auf Antrag des Bau- und Justizdepartementes.
 
 ###### § 368<sup>ter</sup>\* B. Aufhebung von Vorschriften
 
@@ -2393,8 +2482,8 @@ beschliesst:
 
 <sup>2</sup> Namentlich sind aufgehoben:
 
-- a) die §§ 72-106 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^42];
-- b) die Verordnung zur Einführung des Bundesgesetzes über die Änderung des Schweizerischen Zivilgesetzbuches (Revision des Adoptionsrechts; Bezeichnung der zuständigen kantonalen Behörden) vom 14. November 1972[^43];
+- a) die §§ 72-106 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^82];
+- b) die Verordnung zur Einführung des Bundesgesetzes über die Änderung des Schweizerischen Zivilgesetzbuches (Revision des Adoptionsrechts; Bezeichnung der zuständigen kantonalen Behörden) vom 14. November 1972[^83];
 - c) die Weisung des Obergerichtes vom 20. August 1973 über die Anwendung des summarischen Verfahrens für Begehren nach Artikel 321, 321a und 321b des Bundesgesetzes vom 30. Juni 1972 über die Änderung des Schweizerischen Zivilgesetzbuches, in Kraft seit 1. April 1973, das Adoptionswesens betreffend.
 
 ###### § 368<sup>quater</sup>\* C. Änderung und Ergänzung der ZPO
@@ -2443,7 +2532,7 @@ beschliesst:
 
 ###### § 370 B. Eisenbahntransportgesetz
 
-<sup>1</sup> Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze 3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 1893[^44].
+<sup>1</sup> Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze 3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 1893[^84].
 
 <sup>2</sup> Mit der Feststellung des Tatbestandes nach Artikel 24 des Transportgesetzes kann der Amtsgerichtspräsident in geringfügigen Fällen den Friedensrichter betrauen.
 
@@ -2463,10 +2552,10 @@ beschliesst:
 
 - a) das Gesetz vom 10. Dezember 1911 über die Einführung des Schweizerischen Zivilgesetzbuches mit den durch das Gesetz vom 2. Mai 1926 vorgenommenen Änderungen, unter Vorbehalt von § 363 dieses Gesetzes und mit Ausnahme der Bestimmungen über das summarische Verfahren (§§ 3-5), die besonderen Prozessverfahren für Ehescheidung (§§ 46-60), Feststellung der Vaterschaft (§§ 100-114 und 116) und Entmündigung (§§ 136-143), die bis zum Inkrafttreten der neuen Zivilprozessordnung in Kraft bleiben, und der in § 363 Absatz 3 dieses Gesetzes genannten Bestimmungen;
 - b) das Gesetz über den Betrieb von Geld- und Betreibungsgeschäften (Wuchergesetz) vom 19. Januar 1879;
-- c) § 21 des Gesetzes über das Bauwesen vom 10. Juni 1906[^45];
+- c) § 21 des Gesetzes über das Bauwesen vom 10. Juni 1906[^85];
 - d) die Verordnung des Kantonsrates vom 1. Juni 1937 über die Einführung des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel XXIV bis XXXIII des Obligationenrechtes;
-- e) die Verordnung des Regierungsrates vom 30. Juni 1942[^46] über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und 9;
-- f) § 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919.[^47]
+- e) die Verordnung des Regierungsrates vom 30. Juni 1942[^86] über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und 9;
+- f) § 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919.[^87]
 
 ###### § 374 F. Inkrafttreten
 
@@ -2804,6 +2893,259 @@ GS 79, 186
 | 08.11.2011 | 01.01.2012 | § 52 | aufgehoben | GS 2011, 23 |
 | 08.11.2011 | 01.01.2012 | § 53 | aufgehoben | GS 2011, 23 |
 | 08.11.2011 | 01.01.2012 | § 54 | aufgehoben | GS 2011, 23 |
+| 25.01.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 18 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 55 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 73 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 75 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 76 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 77 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 78 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 78 Abs. 2 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 82 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 88 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 89 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 90 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 91 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 91<sup>bis</sup> | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 107 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 109 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 109 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 109 Abs. 2 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3. | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.1. | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.1.1. | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 113 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 113 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 113 Abs. 1, a) | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 113 Abs. 1, b) | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 113 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 114<sup>bis</sup> | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.2.1 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 115 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 115 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 115 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 115 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 116 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 116 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 116 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 116 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 116 Abs. 4 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 116 Abs. 5 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 117 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 117 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 117 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 117 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 118 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 118 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 118 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.1.2. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 119 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 119 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 119 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 120 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 120 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 120 Abs. 2 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 121 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 121 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.2.2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 122 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 122 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 123 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 123 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 123 Abs. 2 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 123 Abs. 3 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 124 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 124 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 124 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.1.3. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 125 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 125 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 126 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 126 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 126 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 127 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 127 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 127 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 127 Abs. 4 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 127<sup>bis</sup> | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.1.4. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.3.1 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 Abs. 1, a) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 Abs. 1, b) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 Abs. 1, c) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 Abs. 4 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 Abs. 5 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 Abs. 6 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 128 Abs. 7 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 129 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 129 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 129 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 129 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 129 Abs. 4 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 129 Abs. 5 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.1.5. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 130 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 130 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 130 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 130<sup>bis</sup> | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 130<sup>ter</sup> | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 130<sup>quater</sup> | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 130<sup>quinquies</sup> | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 131 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 131 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 131 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 131 Abs. 3 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 131 Abs. 4 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 131<sup>bis</sup> | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 131<sup>ter</sup> | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 131<sup>quater</sup> | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.2. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.2.1. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 132 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 132 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 132 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 132 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 132 Abs. 4 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 132 Abs. 5 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 133 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 133 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 133 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 134<sup>bis</sup> | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 135 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 135 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 135 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 135 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 136 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 136 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 136 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 136 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 136 Abs. 4 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 137 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 137 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 137 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 137 Abs. 3 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 Abs. 1, a) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 Abs. 1, b) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 Abs. 1, c) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 Abs. 1, d) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 Abs. 1, e) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 Abs. 1, f) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 Abs. 1, g) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 Abs. 1, h) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 138 Abs. 1, i) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, a) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, b) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, c) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, d) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, e) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, f) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, g) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, h) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, i) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, j) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, k) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 1, l) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 139 Abs. 2 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 140 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 140 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 140 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 140 Abs. 3 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 140 Abs. 4 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 140 Abs. 5 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 140 Abs. 6 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 141 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 141 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 141 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 141 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.3.2. | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 142 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 142 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 142 Abs. 2 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 143 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 143 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 143 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 143 Abs. 3 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 143 Abs. 4 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 144 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 144 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 144 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 144 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.2.2. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 145 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 145 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 145 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.2.3. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 146 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 146 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 146 Abs. 1, a) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 146 Abs. 1, b) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 146 Abs. 1, c) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 146 Abs. 1, d) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 146 Abs. 1, e) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 146 Abs. 2 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 146 Abs. 3 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 146 Abs. 4 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 147 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 147 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 147 Abs. 1, a) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 147 Abs. 1, b) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 147 Abs. 1, c) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 147 Abs. 1, d) | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 147 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 147 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 148 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 148 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 148 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 149 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 149 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 149 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 149 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 149 Abs. 4 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.3.3. | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 150 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 150 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 150 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 151 | Sachüberschrift geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 151 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 151 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 151 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 152 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 153 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 158 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.2.4. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 159 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | Titel 3.3.3. | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 160 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 162 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 162 Abs. 3 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 164 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 164 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 169 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 169 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 170 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 170 Abs. 2 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 176 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 183 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 183 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 183 Abs. 3 | eingefügt | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 191 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 191 Abs. 2 | aufgehoben | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 194 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 194 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 196 Abs. 1 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 205 Abs. 2 | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 365 | aufgehoben | GS 2012, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2812,6 +3154,7 @@ GS 79, 186
 | Erlass | 04.04.1954 | 01.01.1955 | Erstfassung | GS 79, 186 |
 | § 1 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 2 Abs. 1 | 16.03.2004 | 01.01.2005 | geändert | - |
+| § 2 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 2 Abs. 2 | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 4 Abs. 2 | 10.05.2000 | 01.01.2001 | geändert | - |
 | § 4 Abs. 2<sup>bis</sup> | 10.05.2000 | 01.01.2001 | eingefügt | - |
@@ -2826,6 +3169,7 @@ GS 79, 186
 | § 14 | 01.12.1985 | 01.01.1986 | totalrevidiert | - |
 | § 14<sup>bis</sup> | 01.12.1985 | 01.01.1986 | totalrevidiert | - |
 | § 17<sup>bis</sup> | 01.12.1985 | 01.01.1986 | eingefügt | - |
+| § 18 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 21 Abs. 2 | 01.12.1985 | 01.01.1986 | geändert | - |
 | § 24 | 01.12.1985 | 01.01.1986 | aufgehoben | - |
 | § 25 | 01.12.1985 | 01.01.1986 | totalrevidiert | - |
@@ -2868,6 +3212,7 @@ GS 79, 186
 | § 54 | 08.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 23 |
 | Titel 3.1.1.1. | 07.09.1999 | 01.01.2000 | geändert | - |
 | § 55 | 07.09.1999 | 01.01.2000 | totalrevidiert | - |
+| § 55 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 55 Abs. 2 | 28.06.2006 | 01.01.2007 | eingefügt | - |
 | Titel 3.1.1.2. | 07.09.1999 | 01.01.2000 | geändert | - |
 | § 56 | 07.09.1999 | 01.01.2000 | aufgehoben | - |
@@ -2902,16 +3247,23 @@ GS 79, 186
 | Titel 3.2.1. | 04.12.1977 | 01.01.1978 | geändert | - |
 | § 72 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 73 | 29.01.1995 | 01.01.1996 | totalrevidiert | - |
+| § 73 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 74 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
 | § 75 | 29.01.1995 | 01.01.1996 | totalrevidiert | - |
+| § 75 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 76 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
+| § 76 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 77 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
+| § 77 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 78 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
+| § 78 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 78 Abs. 2 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 79 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
 | Titel 3.2.2. | 04.12.1977 | 01.01.1978 | geändert | - |
 | § 80 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 81 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 82 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
+| § 82 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 83 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
 | § 84 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
 | § 85 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
@@ -2919,15 +3271,20 @@ GS 79, 186
 | Titel 3.2.2.3. | 07.09.1999 | 01.01.2000 | geändert | - |
 | § 87 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
 | § 88 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
+| § 88 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 89 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
+| § 89 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 89 Abs. 4 | 02.12.1984 | 01.10.1985 | aufgehoben | - |
 | § 90 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 90 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 91 | 04.12.1977 | 01.01.1978 | totalrevidiert | - |
 | § 91 | 07.09.1999 | 01.01.2000 | Sachüberschrift geändert | - |
+| § 91 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 91 Abs. 1 | 07.09.1999 | 01.01.2000 | geändert | - |
 | § 91 Abs. 2 | 16.03.2004 | 01.01.2005 | aufgehoben | - |
 | § 91 Abs. 3 | 16.03.2004 | 01.01.2005 | aufgehoben | - |
 | § 91<sup>bis</sup> | 02.12.1984 | 01.10.1985 | eingefügt | - |
+| § 91<sup>bis</sup> | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 92 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
 | § 94 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 95 | 04.12.1977 | 01.01.1978 | aufgehoben | - |
@@ -2942,57 +3299,294 @@ GS 79, 186
 | § 104 | 04.12.1977 | 01.01.1978 | aufgehoben | - |
 | § 105 | 04.12.1977 | 01.01.1978 | aufgehoben | - |
 | § 106 | 04.12.1977 | 01.01.1978 | aufgehoben | - |
+| § 107 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 108 | 06.06.1993 | 01.01.1994 | aufgehoben | - |
+| § 109 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 109 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 109 Abs. 2 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| Titel 3.3. | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| Titel 3.3.1. | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| Titel 3.3.1.1. | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 113 | 31.01.2007 | 01.01.2008 | totalrevidiert | - |
+| § 113 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 113 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 113 Abs. 1, a) | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 113 Abs. 1, b) | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 113 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 114 | 31.01.2007 | 01.01.2008 | aufgehoben | - |
+| § 114<sup>bis</sup> | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| Titel 3.3.2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| Titel 3.3.2.1 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 115 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 115 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 115 Abs. 2 | 16.03.2004 | 01.01.2005 | geändert | - |
+| § 115 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 115 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 116 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 116 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 116 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 116 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 116 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 116 Abs. 4 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 116 Abs. 5 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 117 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 117 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 117 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 117 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 117 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 118 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 118 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 118 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 118 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| Titel 3.3.1.2. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 119 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 119 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 119 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 120 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 120 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 120 Abs. 2 | 29.01.1995 | 01.01.1996 | geändert | - |
+| § 120 Abs. 2 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 121 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 121 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| Titel 3.3.2.2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 122 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 122 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 123 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 123 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 123 Abs. 2 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 123 Abs. 3 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 124 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 124 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 124 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| Titel 3.3.1.3. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 125 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 125 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 125 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 126 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 126 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 126 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 127 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 127 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 127 Abs. 2 | 16.03.2004 | 01.01.2005 | aufgehoben | - |
+| § 127 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 127 Abs. 4 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 127<sup>bis</sup> | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 127<sup>bis</sup> | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| Titel 3.3.3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| Titel 3.3.1.4. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| Titel 3.3.3.1 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 128 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 128 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 128 Abs. 1, a) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 128 Abs. 1, b) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 128 Abs. 1, c) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 128 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 128 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 128 Abs. 4 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 128 Abs. 5 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 128 Abs. 6 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 128 Abs. 7 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 129 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 129 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 129 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 129 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 129 Abs. 4 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 129 Abs. 5 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | Titel 3.3.1.5. | 16.03.2004 | 01.01.2005 | geändert | - |
+| Titel 3.3.1.5. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 130 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 130 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 130 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 130 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 130<sup>bis</sup> | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 130<sup>bis</sup> | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 130<sup>ter</sup> | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 130<sup>ter</sup> | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 130<sup>quater</sup> | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 130<sup>quater</sup> | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 130<sup>quinquies</sup> | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 130<sup>quinquies</sup> | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 131 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 131 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 131 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 131 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 131 Abs. 3 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 131 Abs. 4 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 131<sup>bis</sup> | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 131<sup>bis</sup> | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 131<sup>ter</sup> | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 131<sup>ter</sup> | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 131<sup>quater</sup> | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 131<sup>quater</sup> | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| Titel 3.3.2. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| Titel 3.3.2.1. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 132 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 132 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 132 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 132 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 132 Abs. 4 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 132 Abs. 5 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 133 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
+| § 133 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 133 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 133 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 134 | 20.05.1979 | 01.01.1980 | aufgehoben | - |
+| § 134<sup>bis</sup> | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 135 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 135 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 135 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 135 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 136 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 136 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 136 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 136 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 136 Abs. 4 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 137 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 137 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 137 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 137 Abs. 3 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 138 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 138 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 138 Abs. 1, a) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 138 Abs. 1, b) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 138 Abs. 1, c) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 138 Abs. 1, d) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 138 Abs. 1, e) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 138 Abs. 1, f) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 138 Abs. 1, g) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 138 Abs. 1, h) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 138 Abs. 1, i) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 139 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 139 Abs. 1, a) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, b) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, c) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, d) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, e) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, f) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, g) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, h) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, i) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, j) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, k) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 1, l) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 139 Abs. 2 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 140 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 140 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 140 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 140 Abs. 3 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 140 Abs. 4 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 140 Abs. 5 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 140 Abs. 6 | 16.03.2004 | 01.01.2005 | eingefügt | - |
+| § 140 Abs. 6 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 141 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 141 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 141 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 141 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 141 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| Titel 3.3.3.2. | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 142 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
 | § 142 Abs. 1 | 16.03.2004 | 01.01.2005 | geändert | - |
+| § 142 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 142 Abs. 2 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 143 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 143 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 143 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 143 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 143 Abs. 3 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 143 Abs. 4 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 144 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 144 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 144 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 144 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| Titel 3.3.2.2. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 145 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 145 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 145 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| Titel 3.3.2.3. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 146 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 146 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 146 Abs. 1, a) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 146 Abs. 1, b) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 146 Abs. 1, c) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 146 Abs. 1, d) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 146 Abs. 1, e) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 146 Abs. 2 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 146 Abs. 3 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 146 Abs. 4 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 147 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 147 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 147 Abs. 1, a) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 147 Abs. 1, b) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 147 Abs. 1, c) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 147 Abs. 1, d) | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 147 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 147 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 148 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 148 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 148 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 149 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 149 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 149 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 149 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 149 Abs. 4 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| Titel 3.3.3.3. | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 150 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 150 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 150 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 151 | 25.01.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 8 |
+| § 151 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 151 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 151 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 152 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 152 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 153 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 153 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 154 | 16.03.2004 | 01.01.2005 | aufgehoben | - |
 | § 155 | 16.03.2004 | 01.01.2005 | aufgehoben | - |
 | § 156 | 16.03.2004 | 01.01.2005 | aufgehoben | - |
 | § 157 | 16.03.2004 | 01.01.2005 | aufgehoben | - |
 | § 158 | 16.03.2004 | 01.01.2005 | totalrevidiert | - |
+| § 158 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| Titel 3.3.2.4. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 159 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| Titel 3.3.3. | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
+| § 160 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 161 | 06.12.1987 | 01.01.1988 | aufgehoben | - |
 | § 162 Abs. 1 | 06.12.1987 | 01.01.1988 | geändert | - |
+| § 162 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 162 Abs. 3 | 12.12.1965 | 01.01.1966 | geändert | - |
+| § 162 Abs. 3 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 162 Abs. 4 | 29.01.1995 | 01.01.1996 | aufgehoben | - |
 | § 163 | 06.12.1987 | 01.01.1988 | aufgehoben | - |
+| § 164 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 164 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 169 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 169 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 169 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 170 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 170 Abs. 2 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
+| § 176 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 178 Abs. 2 | 01.12.1985 | 01.01.1986 | aufgehoben | - |
 | § 180<sup>bis</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
+| § 183 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 183 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 183 Abs. 3 | 25.01.2012 | 01.01.2013 | eingefügt | GS 2012, 8 |
 | § 184 Abs. 1 | 26.06.1966 | 01.01.1967 | geändert | - |
 | § 187 Abs. 2<sup>bis</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
 | § 188 | 20.05.1979 | 01.01.1980 | aufgehoben | - |
 | § 189 Abs. 2 | 01.12.1985 | 01.01.1986 | geändert | - |
 | § 191 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
+| § 191 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 191 Abs. 2 | 29.01.1995 | 01.01.1996 | geändert | - |
+| § 191 Abs. 2 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 191 Abs. 3 | 29.01.1995 | 01.01.1996 | aufgehoben | - |
 | § 192 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
 | § 192<sup>bis</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
+| § 194 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 194 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 196 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
+| § 205 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 215 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 217 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 219 | 01.12.1985 | 01.01.1986 | totalrevidiert | - |
@@ -3107,6 +3701,7 @@ GS 79, 186
 | § 362 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 363 Abs. 3 | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 363<sup>bis</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
+| § 365 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 365 Abs. 2 | 20.05.1979 | 01.01.1980 | aufgehoben | - |
 | § 365 Abs. 3 | 20.05.1979 | 01.01.1980 | aufgehoben | - |
 | § 365 Abs. 4 | 20.05.1979 | 01.01.1980 | aufgehoben | - |
@@ -3147,35 +3742,75 @@ GS 79, 186
 [^13]: Fassung vom 20. Mai 1979; GS 88, 102.
 [^14]: Neue Zuständigkeit vom 28. September 2010.
 [^15]: Fassung vom 20. Mai 1979; GS 88, 102.
-[^16]: SR 211.231.
-[^17]: Fassung vom 7. Juni 1998.
-[^18]: Bezeichnung Fassung vom 12. Juli 2005.
+[^16]: Fassung vom 7. Juni 1998.
+[^17]: SR 210.
+[^18]: SR 210.
 [^19]: Bezeichnung Fassung vom 12. Juli 2005.
-[^20]: Bezeichnung Fassung vom 12. Juli 2005.
-[^21]: Fassung vom 29. Januar 1995; GS 93, 462.
-[^22]: Fassung vom 29. Januar 1995; GS 93, 462.
-[^23]: Fassung vom 7. September 1999.
-[^24]: Fassung vom 20. Mai 1979. GS 88, 102.
-[^25]: BGS 835.221.
-[^26]: Vgl. § 20 Absatz 2 G über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und die allgemeine Sozialfürsorge vom 12. Dezember 1965; BGS 831.31.
-[^27]: BGS 618.111.
-[^28]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185. Die am 20. Mai 1979 eingefügten §§ 192<sup>bis</sup> und 192<sup>quater</sup> wurden durch § 260 Absatz 2 StG am 1. Dezember 1985 aufgehoben.
-[^29]: Fassung vom 20. Mai 1979; GS 88, 102.
-[^30]: Art. 621 ZGB lässt in der Neufassung vom 6. Oktober 1972 keinen Raum mehr für den Ortsgebrauch, so dass die Verweisung auf die Bestimmung hinfällig geworden ist.
-[^31]: Heute das Verwaltungsgericht.
-[^32]: Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
-[^33]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-[^34]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
-[^35]: BGS 124.11
-[^36]: Aufgehoben durch Art. 227 a-i OR.
-[^37]: Fassung vom 20. Mai 1979.
-[^38]: Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 (SR 221.215.311).
-[^39]: Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung; vgl. § 33 G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
-[^40]: Bezeichnung nach dem G über die Arbeitsgerichte vom 20. Mai 1973 (BGS 125.711).
-[^41]: SR 141.0.
-[^42]: GS 79, 186.
-[^43]: GS 85, 1063.
-[^44]: Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom 11. März 1948 (SR 742.40).
-[^45]: Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
-[^46]: GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
-[^47]: Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
+[^20]: SR 210.
+[^21]: BGS 211.1.
+[^22]: SR 210.
+[^23]: SR 210.
+[^24]: SR 211.222.32.
+[^25]: SR 211.222.32.
+[^26]: SR 211.222.32.
+[^27]: SR 0.211.230.01.
+[^28]: SR 0.211.230.02.
+[^29]: SR 0.211.231.011.
+[^30]: SR 210.
+[^31]: BGS 831.1.
+[^32]: BGS 831.1.
+[^33]: SR 210.
+[^34]: SR 210.
+[^35]: SR 210.
+[^36]: SR 210.
+[^37]: SR 210.
+[^38]: SR 210.
+[^39]: SR 272.
+[^40]: SR 210.
+[^41]: SR 210.
+[^42]: SR 210.
+[^43]: SR 210.
+[^44]: SR 210.
+[^45]: SR 210.
+[^46]: SR 210.
+[^47]: SR 210.
+[^48]: SR 211.111.1.
+[^49]: SR 210.
+[^50]: SR 211.111.1.
+[^51]: SR 211.111.1.
+[^52]: SR 211.111.1.
+[^53]: SR 210.
+[^54]: SR 210.
+[^55]: BGS 124.11.
+[^56]: SR 272.
+[^57]: BGS 124.11.
+[^58]: SR 272.
+[^59]: SR 210.
+[^60]: SR 210.
+[^61]: BGS 211.1.
+[^62]: SR 210.
+[^63]: BGS 124.21.
+[^64]: SR 210.
+[^65]: SR 272.
+[^66]: SR 272.
+[^67]: BGS 618.111.
+[^68]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185. Die am 20. Mai 1979 eingefügten §§ 192<sup>bis</sup> und 192<sup>quater</sup> wurden durch § 260 Absatz 2 StG am 1. Dezember 1985 aufgehoben.
+[^69]: Fassung vom 20. Mai 1979; GS 88, 102.
+[^70]: Art. 621 ZGB lässt in der Neufassung vom 6. Oktober 1972 keinen Raum mehr für den Ortsgebrauch, so dass die Verweisung auf die Bestimmung hinfällig geworden ist.
+[^71]: Heute das Verwaltungsgericht.
+[^72]: Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
+[^73]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
+[^74]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
+[^75]: BGS 124.11
+[^76]: Aufgehoben durch Art. 227 a-i OR.
+[^77]: Fassung vom 20. Mai 1979.
+[^78]: Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 (SR 221.215.311).
+[^79]: Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung; vgl. § 33 G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
+[^80]: Bezeichnung nach dem G über die Arbeitsgerichte vom 20. Mai 1973 (BGS 125.711).
+[^81]: SR 141.0.
+[^82]: GS 79, 186.
+[^83]: GS 85, 1063.
+[^84]: Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom 11. März 1948 (SR 742.40).
+[^85]: Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
+[^86]: GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
+[^87]: Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
