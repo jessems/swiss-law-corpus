@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/766"
 title: "Ordinanza del 26 ottobre 2011 sul coordinamento dei controlli delle aziende agricole (Ordinanza sul coordinamento dei controlli, OCoC)"
 short: "OCoC"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/766/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-766-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/766/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-766-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul coordinamento dei controlli delle aziende agricole
 910.15
 
 (Ordinanza sul coordinamento dei controlli, OCoC)
-del 26 ottobre 2011 (Stato 1° gennaio 2012)
+del 26 ottobre 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 capoverso 3 della legge federale del 16 dicembre 20051 sulla
@@ -312,7 +312,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2012.
 
 Ordinanza sul coordinamento dei controlli
 
-Allegato 1
+Allegato 120
 (art. 3 cpv. 1)
 
 Intervallo massimo tra i controlli di base
@@ -329,7 +329,7 @@ Settori concernenti la sicurezza alimentare e la protezione degli animali
 Igiene nella produzione primaria
 vegetale
 
-Ordinanza del 23 novembre 200520
+Ordinanza del 23 novembre 200521
 concernente la produzione primaria
 
 4 anni
@@ -346,35 +346,45 @@ Igiene nella produzione lattiera
 
 Ordinanza del 23 novembre 2005
 concernente la produzione primaria
-Ordinanza del 20 ottobre 201021
+Ordinanza del 20 ottobre 201022
 sul controllo del latte
 
 4 anni
 
 Medicamenti veterinari
 
-Ordinanza del 18 agosto 200422
+Ordinanza del 18 agosto 200423
 sui medicamenti veterinari
 
 4 anni
 
 Salute animale ed epizoozie
 
-Ordinanza del 27 giugno 199523
+Ordinanza del 27 giugno 199524
 sulle epizoozie
 
 4 anni
 
 Traffico di animali
 
-Ordinanza BDTA del 26 ottobre 201124 4 anni
+Ordinanza BDTA del 26 ottobre 201125 4 anni
 
 Protezione degli animali
 
-Ordinanza del 23 aprile 200825
+Ordinanza del 23 aprile 200826
 sulla protezione degli animali
-Ordinanza del 7 dicembre 199826
+Ordinanza del 7 dicembre 199827
 sui pagamenti diretti
+
+4 anni
+
+Ordinanza del 28 ottobre 199828
+sulla protezione delle acque
+
+4 anni
+
+Altri settori
+Protezione delle acque
 
 20
 21
@@ -383,9 +393,11 @@ sui pagamenti diretti
 24
 25
 26
+27
+28
 
-4 anni
-
+Aggiornato dal n. 1 dell’all. 2 all’O del 31 ott. 2012 sull’allevamento di animali,
+in vigore dal 1° gen. 2013 (RU 2012 6407).
 RS 916.020
 RS 916.351.0
 RS 812.212.27
@@ -393,26 +405,20 @@ RS 916.401
 RS 916.404.1
 RS 455.1
 RS 910.13
+RS 814.201
 
 5
 
 910.15
 
-Settore
-
 Agricoltura
+
+Settore
 
 Ordinanza
 
 Intervallo massimo
 tra i controlli di base
-
-Protezione delle acque
-
-Ordinanza del 28 ottobre 199827
-sulla protezione delle acque
-
-4 anni
 
 Dati relativi alla struttura
 
@@ -436,14 +442,14 @@ sui pagamenti diretti
 
 Contributi d’estivazione
 
-Ordinanza del 14 novembre 200728
+Ordinanza del 14 novembre 200729
 sui contributi d’estivazione
 
 12 anni
 
 Contributi nella campicoltura
 
-Ordinanza del 7 dicembre 199829
+Ordinanza del 7 dicembre 199830
 sui contributi nella campicoltura
 
 4 anni
@@ -451,21 +457,17 @@ sui contributi nella campicoltura
 Stabulazione fissa dei cavalli della
 razza delle Franches Montagnes
 
-Ordinanza del 14 novembre 200730
+Ordinanza del 31 ottobre 201231
 sull’allevamento di animali
 
 4 anni
 
-Altri settori
-
-27
-28
 29
 30
+31
 
 6
 
-RS 814.201
 RS 910.133
 RS 910.17
 RS 916.310
@@ -477,9 +479,9 @@ Allegato 2
 (art. 10 cpv. 2)
 
 Modifica del diritto vigente
-...31
+...32
 
-31
+32
 
 Le mod. possono essere consultate alla RU 2011 5297.
 

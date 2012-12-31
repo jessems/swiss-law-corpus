@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/766"
 title: "Ordonnance du 26 octobre 2011 sur la coordination des contrôles dans les exploitations agricoles (Ordonnance sur la coordination des contrôles, OCCEA)"
 short: "OCCEA"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/766/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-766-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/766/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-766-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans les exploitations agricoles
 910.15
 
 (Ordonnance sur la coordination des contrôles, OCCEA)
-du 26 octobre 2011 (Etat le 1er janvier 2012)
+du 26 octobre 2011 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 32, al. 3, de la loi fédérale du 16 décembre 2005 sur la protection
@@ -321,7 +321,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2012.
 
 Ordonnance sur la coordination des contrôles
 
-Annexe 1
+Annexe 120
 (art. 3, al. 1)
 
 Intervalle maximum entre les contrôles de base
@@ -340,7 +340,7 @@ Hygiène dans la production
 primaire végétale
 
 Ordonnance du 23 novembre 2005
-sur la production primaire20
+sur la production primaire21
 
 4 ans
 
@@ -358,35 +358,35 @@ Hygiène dans la production laitière
 Ordonnance du 23 novembre 2005
 sur la production primaire
 Ordonnance du 20 octobre 2010 sur
-le contrôle du lait21
+le contrôle du lait22
 
 4 ans
 
 Médicaments vétérinaires
 
 Ordonnance du 18 août 2004 sur
-les médicaments vétérinaires22
+les médicaments vétérinaires23
 
 4 ans
 
 Santé animale et épizooties
 
 Ordonnance du 27 juin 1995 sur
-les épizooties23
+les épizooties24
 
 4 ans
 
 Trafic des animaux
 
 Ordonnance du 26 octobre 2011 sur la 4 ans
-BDTA24
+BDTA25
 
 Protection des animaux
 
 Ordonnance du 23 avril 2008 sur
-la protection des animaux25
+la protection des animaux26
 Ordonnance du 7 décembre 1998
-sur les paiements directs26
+sur les paiements directs27
 
 20
 21
@@ -395,9 +395,12 @@ sur les paiements directs26
 24
 25
 26
+27
 
 4 ans
 
+Mise à jour selon le ch. 1 de l’annexe 2 à l’O du 31 oct. 2012 sur l’élevage, en vigueur
+depuis le 1er janv. 2013 (RO 2012 6407).
 RS 916.020
 RS 916.351.0
 RS 812.212.27
@@ -423,7 +426,7 @@ de base
 Protection des eaux
 
 Ordonnance du 28 octobre 1998
-sur la protection des eaux27
+sur la protection des eaux28
 
 4 ans
 
@@ -449,7 +452,7 @@ sur les paiements directs
 Contributions d’estivage
 
 Ordonnance du 14 novembre 2007
-sur les contributions d’estivage28
+sur les contributions d’estivage29
 
 12 ans
 
@@ -458,24 +461,24 @@ des champs
 
 Ordonnance du 7 décembre 1998
 sur les contributions à la culture
-des champs29
+des champs30
 
 4 ans
 
 Détention à l’attache des chevaux
 de la race des Franches-Montagnes
 
-Ordonnance du 14 novembre 2007
-sur l’élevage30
+Ordonnance du 31 octobre 2012 sur
+l’élevage31
 
 4 ans
 
 Autres domaines
 
-27
 28
 29
 30
+31
 
 6
 
@@ -491,9 +494,9 @@ Annexe 2
 (art. 10, al. 2)
 
 Modification du droit en vigueur
-…31
+…32
 
-31
+32
 
 Les mod. peuvent être consultées au RO 2011 5297.
 
