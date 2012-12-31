@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.271"
 title: "Verordnung über das Nachlassinventar"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/539/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/120"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das Nachlassinventar
-Vom 22. November 2000 (Stand 1. September 2005)
+Vom 22. November 2000 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 276 Abs. 2 des Steuergesetzes (StG) vom 15. Dezember 1998 1) und
@@ -28,16 +28,11 @@ Gegenstand
 In das Inventar sind alle Vermögensgegenstände ohne Rücksicht auf ihre örtliche
 Lage sowie alle Schulden der verstorbenen Person aufzunehmen.
 2
-War die verstorbene Person im Zeitpunkt des Todes verheiratet, werden die
-güterrechtlichen Verhältnisse ermittelt, soweit dies für die Veranlagung der
-Erbschaftssteuern oder im Zusammenhang mit einem Erbschaftsinventar (§§ 11 ff.
-dieser Verordnung) erforderlich ist.
+War die verstorbene Person im Zeitpunkt des Todes verheiratet, werden die güterrechtlichen Verhältnisse ermittelt, soweit dies für die Veranlagung der Erbschaftssteuern oder im Zusammenhang mit einem Erbschaftsinventar (§§ 11 ff. dieser Verordnung) erforderlich ist.
 § 2
 Bewertung
-Für die Bewertung der Vermögensgegenstände ist der Vermögenssteuerwert
-massgebend. Der Hausrat, der einen Wert aufweist, ist zum Verkehrswert in das
-Inventar aufzunehmen.
-
+Für die Bewertung der Vermögensgegenstände ist der Vermögenssteuerwert massgebend. Der Hausrat, der einen Wert aufweist, ist zum Verkehrswert in das Inventar
+aufzunehmen.
 1
 
 1)
@@ -46,6 +41,7 @@ Inventar aufzunehmen.
 SAR 651.100
 SAR 210.100
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2000 S. 322
 
 1
@@ -54,9 +50,8 @@ AGS 2000 S. 322
 § 3
 Zusatzangaben
 1
-Neben den Aktiven und Passiven sind alle weiteren Angaben, welche für die
-Steuerveranlagung der verstorbenen Person oder ihrer Erbberechtigten von
-Bedeutung sind, im Inventar aufzuführen, insbesondere:
+Neben den Aktiven und Passiven sind alle weiteren Angaben, welche für die Steuerveranlagung der verstorbenen Person oder ihrer Erbberechtigten von Bedeutung
+sind, im Inventar aufzuführen, insbesondere:
 a)
 Gemeinde und Bezirk,
 b)
@@ -69,30 +64,20 @@ e)
 Datum des Augenscheins,
 f)
 Datum einer allfälligen Siegelung und Entsiegelung unter Angabe der daran
-teilnehmenden
-Amtspersonen
-und
-Erbberechtigten
-sowie
-des
-Entsiegelungsbefundes,
+teilnehmenden Amtspersonen und Erbberechtigten sowie des Entsiegelungsbefundes,
 g)
-Verzeichnis der erbberechtigten Personen und gegebenenfalls ihrer
-gesetzlichen Vertreterinnen bzw. Vertreter oder Beistände.
+Verzeichnis der erbberechtigten Personen und gegebenenfalls ihrer gesetzlichen Vertreterinnen bzw. Vertreter oder Beistände.
 2
 Eheverträge und Verfügungen von Todes wegen sind dem Inventar beizulegen.
 § 4
 Inventaraufnahme
-Das Inventaraufnahmeverfahren wird in der Regel durch die Zustellung der
-unterjährigen Steuererklärung (§ 8 Abs. 2, § 58 Abs. 3 StG) eingeleitet.
+Das Inventaraufnahmeverfahren wird in der Regel durch die Zustellung der unterjährigen Steuererklärung (§ 8 Abs. 2, § 58 Abs. 3 StG) eingeleitet.
 2
 Für die Feststellung der Vermögensverhältnisse der verstorbenen Person werden
-die Steuerakten und insbesondere die von den erbberechtigten Personen
-einzureichende unterjährige Steuererklärung beigezogen.
+die Steuerakten und insbesondere die von den erbberechtigten Personen einzureichende unterjährige Steuererklärung beigezogen.
 3
 Soweit erforderlich, führen die Inventurbehörden weitere Abklärungen durch. Sie
-können insbesondere Augenscheine vornehmen oder mitwirkungs- bzw.
-auskunftspflichtige Personen vorladen.
+können insbesondere Augenscheine vornehmen oder mitwirkungs- bzw. auskunftspflichtige Personen vorladen.
 4
 Mitwirkungspflichtige Personen werden auf die steuerstrafrechtlichen Folgen der
 Verheimlichung von Vermögenswerten hingewiesen.
@@ -100,30 +85,25 @@ Verheimlichung von Vermögenswerten hingewiesen.
 
 § 5
 Ausfertigung des Inventars
-Das ausgefertigte Inventar ist von den Inventurbehörden sowie von den
-erbberechtigten Personen bzw. deren Vertreterinnen oder Vertreter zu
-unterzeichnen.
+Das ausgefertigte Inventar ist von den Inventurbehörden sowie von den erbberechtigten Personen bzw. deren Vertreterinnen oder Vertreter zu unterzeichnen.
 2
 Bei Todesfällen, in denen nach § 142 Abs. 3 StG keine Erbschaftssteuerpflichten
-bestehen, kann eine vereinfachte Ausfertigung auf Grund der Angaben der
-unterjährigen Steuererklärung erfolgen, welche nur von den Inventurbehörden zu
-unterzeichnen ist.
-1
-
-§ 6
-Zustellung
-Die Inventurbehörde stellt je eine Ausfertigung des Inventars folgenden Personen
-und Amtsstellen zu:
-a)
-den erbberechtigten Personen bzw. deren gesetzlichen Vertreterinnen oder
-Vertretern oder Beiständen,
+bestehen, kann eine vereinfachte Ausfertigung auf Grund der Angaben der unterjährigen Steuererklärung erfolgen, welche nur von den Inventurbehörden zu unterzeichnen ist.
 1
 
 2
 
 651.271
-b)
-bei minderjährigen Kindern der Vormundschaftsbehörde,
+
+§ 6
+Zustellung
+1
+Die Inventurbehörde stellt je eine Ausfertigung des Inventars folgenden Personen
+und Amtsstellen zu:
+a)
+den erbberechtigten Personen bzw. deren gesetzlichen Vertreterinnen oder
+Vertretern oder Beiständen,
+b) * bei minderjährigen Kindern der Kindes- und Erwachsenenschutzbehörde,
 c)
 den mit der Willensvollstreckung beauftragten Personen,
 d)
@@ -131,22 +111,16 @@ dem Gemeindesteueramt am letzten Wohnsitz der verstorbenen Person,
 e)
 dem Kantonalen Steueramt.
 2
-Verwandte, die durch Verfügung von Todes wegen von der Erbschaft
-ausgeschlossen und nicht pflichtteilsgeschützt sind, erhalten kein Inventar.
+Verwandte, die durch Verfügung von Todes wegen von der Erbschaft ausgeschlossen und nicht pflichtteilsgeschützt sind, erhalten kein Inventar.
 3
 Das Gemeindesteueramt des letzten Wohnsitzes der verstorbenen Person meldet
 den Erbgang an die Wohnsitzgemeinden der erbberechtigten Personen.
 § 7
 Sicherung der Inventaraufnahme; Verfügungsbeschränkung
-Die erbberechtigten Personen und die Verwalterinnen bzw. Verwalter von
-Nachlassvermögen dürfen vor Aufnahme des Inventars ohne Zustimmung der
-Inventurbehörde keine Verfügungen über den Nachlass treffen, die nicht für dessen
-Verwaltung oder für den Fortgang des Geschäftes der verstorbenen Person
-unbedingt erforderlich sind. Sie werden unter Hinweis auf die Straffolgen gemäss
-den §§ 235 ff. StG darauf aufmerksam gemacht.
+Die erbberechtigten Personen und die Verwalterinnen bzw. Verwalter von Nachlassvermögen dürfen vor Aufnahme des Inventars ohne Zustimmung der Inventurbehörde keine Verfügungen über den Nachlass treffen, die nicht für dessen Verwaltung oder für den Fortgang des Geschäftes der verstorbenen Person unbedingt erforderlich sind. Sie werden unter Hinweis auf die Straffolgen gemäss den §§ 235 ff.
+StG darauf aufmerksam gemacht.
 2
-Nach Eingang der unterzeichneten unterjährigen Steuererklärung entfällt die
-Verfügungssperre, vorbehältlich anders lautender Anordnung der Inventurbehörde.
+Nach Eingang der unterzeichneten unterjährigen Steuererklärung entfällt die Verfügungssperre, vorbehältlich anders lautender Anordnung der Inventurbehörde.
 1
 
 § 8
@@ -157,78 +131,61 @@ Siegelung
 Die Siegelung umfasst den Verschluss von Räumen, Banksafes usw.
 2
 Die Inventurbehörde hat die Siegelung innert 3 Tagen vorzunehmen, wenn Gefahr
-besteht, dass Teile des zu inventarisierenden Vermögens der Inventaraufnahme
-entzogen werden, oder Anzeichen dafür vorliegen, dass die verstorbene Person ihre
+besteht, dass Teile des zu inventarisierenden Vermögens der Inventaraufnahme entzogen werden, oder Anzeichen dafür vorliegen, dass die verstorbene Person ihre
 Steuerpflicht nicht richtig erfüllt hat.
 3
-Die Siegelung ist so lange aufrechtzuerhalten, als sie zur richtigen und
-vollständigen Durchführung der Inventaraufnahme notwendig ist.
+Die Siegelung ist so lange aufrechtzuerhalten, als sie zur richtigen und vollständigen Durchführung der Inventaraufnahme notwendig ist.
 § 9
 2. Mitwirkung von erbberechtigten Personen
+1
 Zur Siegelung sind mindestens eine handlungsfähige erbberechtigte Person sowie
-die Vertreterinnen bzw. Vertreter von unmündigen oder entmündigten
-Erbberechtigten vorzuladen.
-
-1
-
-§ 10
-3. Protokoll und Siegel
-Über die Siegelung ist ein Protokoll zu führen.
-2
-Die der Siegelung beiwohnenden erbberechtigten Personen bzw. Vertreterinnen
-oder Vertreter haben das Protokoll zu unterzeichnen. Verweigern sie die
-Unterschrift, ist dies im Protokoll festzuhalten.
-3
-Für die Siegelung ist ein amtliches Siegel zu verwenden. Die Sicherstellung kann
-auch auf andere Art erfolgen.
-1
+die Vertreterinnen bzw. Vertreter von minderjährigen oder unter umfassender Beistandschaft stehenden Erbberechtigten vorzuladen. *
 
 3
 
 651.271
+§ 10
+3. Protokoll und Siegel
+1
+Über die Siegelung ist ein Protokoll zu führen.
+2
+Die der Siegelung beiwohnenden erbberechtigten Personen bzw. Vertreterinnen
+oder Vertreter haben das Protokoll zu unterzeichnen. Verweigern sie die Unterschrift, ist dies im Protokoll festzuhalten.
+3
+Für die Siegelung ist ein amtliches Siegel zu verwenden. Die Sicherstellung kann
+auch auf andere Art erfolgen.
+
 2. Erbschaftsinventar
 § 11
 Inventarpflicht
 1
 Inventare zu erbrechtlichen Zwecken sind ausschliesslich in den vom Bundesrecht
-vorgeschriebenen Fällen aufzunehmen (Art. 490, 553, 580 ff. und 595 des
-Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 1)).
+vorgeschriebenen Fällen aufzunehmen (Art. 490, 553, 580 ff. und 595 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 1)).
 § 12
 Anordnungen der Erbschaftsbehörde
-1
-Ist ein Inventar zu erbrechtlichen Zwecken zu errichten, teilt dies die
-Erbschaftsbehörde der Inventurbehörde mit.
+Ist ein Inventar zu erbrechtlichen Zwecken zu errichten, teilt dies die Erbschaftsbehörde der Inventurbehörde mit.
 2
 Bei der Publikation des Rechnungsrufes sind die Gläubigerinnen oder Gläubiger
 und Schuldnerinnen oder Schuldner aufzufordern, ihre Forderungen bzw. ihre
-Schulden innert einem Monat seit der Publikation bei der zuständigen
-Inventurbehörde anzumelden.
+Schulden innert einem Monat seit der Publikation bei der zuständigen Inventurbehörde anzumelden.
+1
+
 § 13
 Verfahren der Inventurbehörde
-Als Erbschaftsinventar wird das Steuerinventar unter Berücksichtigung des
-Ergebnisses eines allfälligen Rechnungsrufes verwendet.
+Als Erbschaftsinventar wird das Steuerinventar unter Berücksichtigung des Ergebnisses eines allfälligen Rechnungsrufes verwendet.
 2
 Es sind darin ausser den in § 3 dieser Verordnung erwähnten Angaben die Daten
-der Inventaranordnung und der Publikation im Amtsblatt sowie der Ablauf der
-Eingabefrist im Rechnungsruf aufzuführen.
+der Inventaranordnung und der Publikation im Amtsblatt sowie der Ablauf der Eingabefrist im Rechnungsruf aufzuführen.
 1
 
 § 14
 Fehlen eines Steuerinventars
 Fehlen die Voraussetzungen für die Errichtung eines Steuerinventars, wird das
-Erbschaftsinventar unter sinngemässer Anwendung der Vorschriften über das
-Steuerinventar aufgenommen.
+Erbschaftsinventar unter sinngemässer Anwendung der Vorschriften über das Steuerinventar aufgenommen.
 2
 Eine Siegelung ist nur vorzunehmen, wenn dies eine erbberechtigte Person innert
 3 Tagen seit dem Todestag verlangt oder wenn keine erbberechtigten Angehörigen
-erreichbar sind und nicht erbberechtigte Personen zu Vermögenswerten der
-verstorbenen Person Zutritt haben.
-1
-
-§ 15
-Einreichung bei der Erbschaftsbehörde
-Das Inventar ist entsprechend seiner gesetzlichen Funktion zu bezeichnen und dem
-Bezirksgericht zur Genehmigung einzureichen.
+erreichbar sind und nicht erbberechtigte Personen zu Vermögenswerten der verstorbenen Person Zutritt haben.
 1
 
 1)
@@ -238,21 +195,21 @@ Bezirksgericht zur Genehmigung einzureichen.
 SR 210
 
 651.271
+§ 15
+Einreichung bei der Erbschaftsbehörde
+1
+Das Inventar ist entsprechend seiner gesetzlichen Funktion zu bezeichnen und dem
+Bezirksgericht zur Genehmigung einzureichen.
 § 16
 Verwendung
 1
 Vom öffentlichen Inventar wird nach Genehmigung durch das Bezirksgericht den
-in § 6 dieser Verordnung genannten erbberechtigten Personen bzw. ihren
-Vertreterinnen oder Vertretern sowie der Willensvollstreckerin oder dem
-Willensvollstrecker ein Doppel zugestellt. Das Bezirksgericht fordert die
-erbberechtigten Personen auf, die Annahme der Erbschaft unter öffentlichem
-Inventar oder deren Ausschlagung zu erklären. Die Originale des Inventars und der
-Belege können während der Ausschlagungsfrist bei der Gerichtskanzlei durch die
-Beteiligten eingesehen werden.
+in § 6 dieser Verordnung genannten erbberechtigten Personen bzw. ihren Vertreterinnen oder Vertretern sowie der Willensvollstreckerin oder dem Willensvollstrecker
+ein Doppel zugestellt. Das Bezirksgericht fordert die erbberechtigten Personen auf,
+die Annahme der Erbschaft unter öffentlichem Inventar oder deren Ausschlagung zu
+erklären. Die Originale des Inventars und der Belege können während der Ausschlagungsfrist bei der Gerichtskanzlei durch die Beteiligten eingesehen werden.
 2
-Das Sicherungsinventar hat das Bezirksgericht nur den nacherbberechtigten
-Personen, der zuständigen Vormundschaftsbehörde oder dem gesuchstellenden
-erbberechtigten Personen zuzustellen.
+Das Sicherungsinventar hat das Bezirksgericht nur den nacherbberechtigten Personen, der zuständigen Kindes- und Erwachsenenschutzbehörde oder den gesuchstellenden erbberechtigten Personen zuzustellen. *
 3
 In jedem Fall ist ein Doppel mit dem Genehmigungsvermerk (§ 17 Abs. 2 dieser
 Verordnung) der Inventurbehörde zuzustellen und das Original im Gerichtsarchiv
@@ -266,15 +223,10 @@ mit.
 1
 
 3. Schlussbestimmungen
-§ 18 1) Vollzug
+§ 18 * Vollzug
 1
 Das Departement Finanzen und Ressourcen sorgt für einen einheitlichen Vollzug.
 Es kann zu diesem Zweck eine Anleitung oder Weisungen erlassen.
-
-1)
-
-Fassung gemäss Ziff. 77 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 423).
 
 5
 
@@ -286,8 +238,7 @@ Publikation und Inkrafttreten; Aufhebung bisherigen Rechts
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. Januar 2001 in Kraft.
 2
-Die Verordnung über die Nachlassinventare vom 5. Dezember 1988 1) ist
-aufgehoben.
+Die Verordnung über die Nachlassinventare vom 5. Dezember 1988 1) ist aufgehoben.
 
 Aarau, 22. November 2000
 
@@ -302,3 +253,73 @@ PFIRTER
 6
 
 AGS Bd. 12 S. 719; aufgehoben (AGS 2000 S. 327)
+
+651.271
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+10.08.2005
+30.05.2012
+30.05.2012
+30.05.2012
+
+Inkrafttreten
+01.09.2005
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 18
+§ 6 Abs. 1, lit. b)
+§ 9 Abs. 1
+§ 16 Abs. 2
+
+Änderung
+totalrevidiert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2005 S.423
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+
+7
+
+651.271
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 6 Abs. 1, lit. b)
+§ 9 Abs. 1
+§ 16 Abs. 2
+§ 18
+
+8
+
+Beschluss
+30.05.2012
+30.05.2012
+30.05.2012
+10.08.2005
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.09.2005
+
+Änderung
+geändert
+geändert
+geändert
+totalrevidiert
+
+AGS Fundstelle
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2005 S.423
