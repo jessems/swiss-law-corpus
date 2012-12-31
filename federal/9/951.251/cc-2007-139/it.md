@@ -4,8 +4,8 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/139"
 title: "Ordinanza del 28 febbraio 2007 sugli aiuti finanziari alle organizzazioni che concedono fideiussioni alle piccole e medie imprese"
 lang: "it"
-version: "2007-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20070715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20070715-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sugli aiuti finanziari alle organizzazioni
 che concedono fideiussioni alle piccole e medie imprese
-del 28 febbraio 2007 (Stato 15 luglio 2007)
+del 28 febbraio 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 12 capoverso 1 della legge federale del 6 ottobre 20061 sugli aiuti
@@ -29,7 +29,7 @@ Domande di riconoscimento
 1 Le domande di riconoscimento di organizzazioni che concedono fideiussioni alle
 
 piccole e medie imprese (organizzazioni) vanno indirizzate al Dipartimento federale
-dell’economia (Dipartimento).
+dell’economia, della formazione e della ricerca (DEFR)2.
 2 La domanda contiene:
 
 a.
@@ -50,9 +50,9 @@ successivi tre anni.
 deve dimostrare che esse non nuocciono alla concessione di fideiussioni.
 Art. 2
 
-Decisioni del Dipartimento
+Decisioni del DEFR
 
-1 Il Dipartimento decide in merito al riconoscimento di un’organizzazione.
+1 Il DEFR decide in merito al riconoscimento di un’organizzazione.
 2 Esso riconosce tante organizzazioni quante sono necessarie alla promozione effi-
 
 cace e finanziariamente conveniente della fideiussione alle piccole e medie imprese.
@@ -60,6 +60,10 @@ cace e finanziariamente conveniente della fideiussione alle piccole e medie impr
 RU 2007 699
 1
 RS 951.25
+2
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 1
 
@@ -131,7 +135,7 @@ sione e di sorveglianza delle fideiussioni nonché al rischio.
 2
 
 Aiuti finanziari alle organizzazioni che concedono
-fideiussioni alle piccole e medie imprese – O
+fideiussioni alle piccole e medie imprese. O
 
 Art. 8
 
@@ -157,9 +161,11 @@ Art. 10
 
 Convenzione
 
-1 Il Dipartimento stipula con l’organizzazione riconosciuta una convenzione di dirit-
+1 Il
 
-to pubblico sugli aiuti finanziari.
+DEFR stipula con l’organizzazione riconosciuta una convenzione di diritto
+pubblico sugli aiuti finanziari.
+
 2 La convenzione disciplina in particolare:
 
 a.
@@ -250,23 +256,22 @@ Art. 15
 
 Mutui di grado posteriore
 
-1 Al fine di promuovere le attività delle organizzazioni riconosciute, il Dipartimento
+1 Al fine di promuovere le attività delle organizzazioni riconosciute, il DEFR può, su
 
-può, su richiesta, accordare loro mutui di grado posteriore se la Confederazione ha
-un particolare interesse all’adempimento del compito assegnato.
+richiesta, accordare loro mutui di grado posteriore se la Confederazione ha un particolare interesse all’adempimento del compito assegnato.
 2 I mutui di grado posteriore sono accordati unicamente se l’organizzazione dimostra
 
 che le misure di autofinanziamento ragionevolmente esigibili dalla stessa e le possibilità di finanziamento sono state esaurite.
 
 Sezione 4: Finanziamento
 Art. 16
-Il Dipartimento decide in merito alla liberazione di crediti entro i limiti dei crediti
-quadro conformemente all’articolo 8 capoverso 1 della legge.
+Il DEFR decide in merito alla liberazione di crediti entro i limiti dei crediti quadro
+conformemente all’articolo 8 capoverso 1 della legge.
 
 4
 
 Aiuti finanziari alle organizzazioni che concedono
-fideiussioni alle piccole e medie imprese – O
+fideiussioni alle piccole e medie imprese. O
 
 951.251
 
@@ -292,7 +297,7 @@ da fideiussioni.
 
 2 Esse devono far esaminare i loro conti annuali da revisori che soddisfano i requisiti
 
-previsti dall’ordinanza del 15 giugno 19922 sui requisiti professionali dei revisori
+previsti dall’ordinanza del 15 giugno 19923 sui requisiti professionali dei revisori
 particolarmente qualificati.
 Art. 18
 
@@ -308,26 +313,27 @@ Art. 19
 
 Abrogazione del diritto previgente
 
-L’ordinanza d’esecuzione del 9 dicembre 19493 del decreto federale inteso a promuovere le cooperative di fideiussione delle arti e mestieri e l’ordinanza del
-15 ottobre 19984 concernente l’assunzione delle perdite su fideiussioni con rischio
+L’ordinanza d’esecuzione del 9 dicembre 19494 del decreto federale inteso a promuovere le cooperative di fideiussione delle arti e mestieri e l’ordinanza del
+15 ottobre 19985 concernente l’assunzione delle perdite su fideiussioni con rischio
 elevato sono abrogate.
 Art. 20
 
 Disposizioni transitorie
 
 Le fideiussioni concesse prima dell’entrata in vigore della presente ordinanza sono
-ancora rette dalle disposizioni dell’ordinanza d’esecuzione del 9 dicembre 19495 del
+ancora rette dalle disposizioni dell’ordinanza d’esecuzione del 9 dicembre 19496 del
 decreto federale inteso a promuovere le cooperative di fideiussione delle arti e
-mestieri e dell’ordinanza del 15 ottobre 19986 concernente l’assunzione delle perdite
+mestieri e dell’ordinanza del 15 ottobre 19987 concernente l’assunzione delle perdite
 su fideiussioni con rischio elevato.
 
-2
 3
 4
 5
 6
+7
 
-RS 221.302
+[RU 1992 1210. RU 2007 3989 all. n. I]. Vedi ora l’O del 22 ago. 2007 sui revisori
+(RS 221.302.3).
 [RU 1949 II 1694, 1968 269, 1998 2732, 2000 187 art. 22 cpv. 1 n. 28]
 [RU 1998 2644]
 [RU 1949 II 1694, 1968 269, 1998 2732, 2000 187 art. 22 cpv. 1 n. 28]
@@ -343,11 +349,11 @@ Credito
 Entrata in vigore
 
 1 Gli articoli 1, 2 e 10 entrano in vigore il 15 marzo 2007.
-2 L’entrata in vigore degli altri articoli sarà fissata ulteriormente.7
+2 L’entrata in vigore degli altri articoli sarà fissata ulteriormente.8
 
-7
+8
 
 6
 
-L’entrata in vigore é stata fissata al 15 lug. 2007 dall' art. unico cpv. 2 dell’O
+L’entrata in vigore é stata fissata al 15 lug. 2007 dall’art. unico cpv. 2 dell’O
 del 27 giu. 2007 (RU 2007 3363).
