@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 20.01"
 title: "Règlement d’application de la loi sur la gestion des déchets"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/173851/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/173853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31278"
 format: "pdf"
 ---
@@ -390,15 +390,18 @@ compost et de l’électricité.(17)
 Art. 52(18) Perception
 Les usagers qui acheminent des déchets agricoles ou industriels de manière irrégulière ou occasionnelle doivent acquitter, directement au lieu de déversement, la taxe de traitement
 contre remise d'une quittance. Les autres usagers reçoivent une facture établie périodiquement par l'exploitant sur la base des tonnages enregistrés à chaque passage.
-Art. 53(8) Redevance sur l’incinération ou la mise en décharge
-1 La redevance sur l'incinération ou la mise en décharge de déchets au sens de l'article 35 de la loi est perçue sur les déchets ménagers, les déchets agricoles, les déchets industriels
-ordinaires et les déchets spéciaux et autres déchets soumis à contrôle incinérés en four à grille.(17)
-2 Elle est fixée à 8 F par tonne pour les déchets de bois usagé bénéficiant du code 30 figurant en annexe et à 21 F par tonne pour tous les autres déchets. (20)
-3 Les détenteurs d'installations d'incinération de déchets sont tenus de restituer chaque semestre au département les redevances qu'ils ont facturées au nom et pour le compte de
-l'Etat auprès des clients.(20)
-4 Ils remettent une fois par année au département les relevés des tonnages de déchets facturés et sont responsables à l'égard de ce dernier de l'exactitude des relevés. (20)
-5 D’entente entre le département et les détenteurs, la redevance peut être versée par acomptes.
-6 La redevance est mentionnée sur les factures et quittances remises aux particuliers.
+Art. 53(27) Redevance sur l’incinération ou la mise en décharge
+1 La redevance prévue par l'article 35 de la loi est perçue sur les déchets ménagers, les déchets agricoles, les déchets industriels ordinaires et les déchets spéciaux et autres déchets
+soumis à contrôle incinérés en four à grille ainsi que sur les déchets de chantier minéraux – hors matériaux d'excavation non pollués – stockés en décharge contrôlée au sens de
+l'article 30, alinéa 5, de la loi.
+2 La redevance sur l'incinération est fixée à 8 F par tonne pour les déchets de bois usagés bénéficiant du code 30 figurant en annexe et à 25 F par tonne pour tous les autres déchets
+incinérés à l'usine des Cheneviers.
+3 La redevance sur la mise en décharge contrôlée est fixée à 2 F par tonne pour les déchets de chantier minéraux hors matériaux d'excavation non pollués.
+4 Les détenteurs d'installations d'incinération et de décharges contrôlées sont tenus de restituer chaque semestre au département les redevances qu'ils ont facturées au nom et pour le
+compte de l'Etat auprès de leurs clients.
+5 Ils remettent une fois par année au département les relevés des tonnages de déchets facturés et sont responsables à l'égard de ce dernier de l'exactitude des relevés.
+6 D'entente entre le département et les détenteurs, la redevance peut être versée par acomptes.
+7 La redevance est mentionnée sur les factures et quittances remises aux particuliers.
 Art. 53A(25) Modalités financières relatives aux décharges contrôlées pour matériaux inertes n'accueillant que des matériaux d'excavation non pollués
 Le montant perçu par le département en application de l'article 30A, alinéa 12, de la loi s'élève à 0,50 F par m 3 exploité.
 Art. 54(8) Taxe pour l'assainissement des sites contaminés
@@ -413,9 +416,9 @@ matériaux solides mis en décharge.
 6 La taxe est mentionnée sur les factures et quittances remises aux particuliers.
 
 Titre VII(17) Emoluments
+
 Art. 55(17) Facturation des émoluments selon tarif horaire
 Les tarifs horaires sont les suivants :
-
 a) intervention du directeur du service
 
 150 F
@@ -489,7 +492,7 @@ Le premier mandat des membres de la commission de gestion globale des déchets p
 Art. 64(17) Clause abrogatoire
 Le règlement d’application de la loi sur l’élimination des résidus, du 5 mars 1979, est abrogé.
 
-ANNEXE(24)
+ANNEXE(27)
 La classification, la codification, les taxes perçues et les limites de gratuité sont les suivantes :
 Code
 
@@ -510,7 +513,7 @@ Déchets urbains communaux
 Déchets urbains issus de collectes communales : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
 directement dans les fosses de stockage »
 
-262
+266
 
 0
 
@@ -519,7 +522,7 @@ directement dans les fosses de stockage »
 Déchets urbains encombrants, issus de collectes communales : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités
 nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
-312
+316
 
 0
 
@@ -528,7 +531,7 @@ nécessite un broyage préalable avant leur déversement dans les fosses de stoc
 Déchets de voirie, soit les balayures, les déchets de marchés et du nettoyage des rues, les bennes des centres funéraires : « déchets dont la plus
 grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses de stockage »
 
-262
+266
 
 0
 
@@ -538,7 +541,11 @@ Déchets de voirie encombrants, soit les balayures, les déchets de marchés et 
 l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable avant leur déversement dans les fosses de
 stockage »
 
-312
+316
+
+0
+
+266
 
 0
 
@@ -548,29 +555,41 @@ Déchets agricoles
 Déchets non compostables des entreprises agricoles : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés
 directement dans les fosses de stockage »
 
-262
-
-0
-
 6
 
 Déchets non compostables encombrants des entreprises agricoles : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des
 particularités nécessite un broyage préalable avant leur déversement dans les fosses de stockage »
 
-407
+411
+
+0
+
+266
+
+0
+
+323
+
+0
+
+411
+
+0
+
+421
 
 0
 
 Déchets urbains industriels
-
 10
 
 Déchets industriels ordinaires : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
 fosses de stockage »
 
-10A Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant l'élimination des sousproduits animaux, du 23 juin 2004, dits déchets OESPA, soit de restes d'aliments provenant de moyens de transports opérant au niveau international
-(restes d'aliments étrangers) : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les
-fosses de stockage »
+10A Déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance fédérale concernant l'élimination des
+sous-produits animaux, du 25 mai 2011, dits déchets OESPA, soit de restes d'aliments provenant de moyens de transports opérant au niveau
+international (restes d'aliments étrangers) : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement
+dans les fosses de stockage »
 11
 
 Déchets industriels encombrants : « déchets dont l'une des dimensions est supérieure à 60 cm, ou l'une des particularités nécessite un broyage préalable
@@ -581,29 +600,13 @@ avant leur déversement dans les fosses de stockage »
 Déchets industriels confidentiels, c'est-à-dire les déchets devant être, soit broyés dans l'installation prévue à cet effet avant d'être incinérés, soit introduits
 directement dans les fours : « déchets qui, du fait de leur caractère spécial, ne peuvent pas être déchargés dans les fosses de stockage ou dans les
 barges »
-
-262
-
-0
-
-319
-
-0
-
-407
-
-0
-
-417
-
-0
-
 Autres déchets industriels
+
 13
 
 Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures intérieures
 
-430
+434
 
 0
 
@@ -611,7 +614,7 @@ Garnitures de voitures, soit notamment les sièges, les tapis et les garnitures 
 
 Pneumatiques sans jante provenant de machines de chantier, camions, tracteurs, chargeurs, etc., nécessitant une réduction préalable de volume
 
-407
+411
 
 0
 
@@ -622,11 +625,11 @@ et les solutions huileuses à l'exception des cosmétiques contenant des solutio
 ou des assurances à l'exception des déchets nécessitant des traitements particuliers, conditionnés selon les prescriptions de l'usine des Cheneviers et
 dont la qualité est jugée suffisante pour être déversés directement dans les fosses de stockage
 
-262
+266
 
 0
 
-407
+411
 
 0
 
@@ -643,7 +646,7 @@ fosses de stockage
 Déchets et sous-produits d'installation de traitement des déchets, notamment les déchets de stations d'épuration (à l'exception des boues) et des centres
 de traitement des déchets organiques
 
-262
+266
 
 0
 
@@ -652,11 +655,11 @@ de traitement des déchets organiques
 Déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (à l'exception des déchets issus des
 traitements grossiers à l'entrée d'installations)
 
-187
+191
 
 0
 
-262
+266
 
 0
 
@@ -682,7 +685,7 @@ Déchets industriels banals (DIB), soit les déchets combustibles et non recycla
 papiers souillés mélangés : « déchets dont la plus grande dimension est inférieure à 60 cm, leur permettant d'être déversés directement dans les fosses
 de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 
-187
+191
 
 0
 
@@ -690,15 +693,15 @@ Déchets industriels banals encombrants (DIB), soit les déchets combustibles et
 cartons et papiers souillés mélangés : « déchets dont l'une des dimensions est supérieure à 60 cm ou l'une des particularités nécessite un broyage
 préalable avant leur déversement dans les fosses de stockage et dont la qualité est jugée suffisante par l'usine des Cheneviers »
 
-342
+346
 
 0
 
-262
+266
 
 0
 
-407
+411
 
 0
 
@@ -721,7 +724,7 @@ Plantes-hôtes d'organismes particulièrement nuisibles, dits de quarantaine, ou
 
 Déchets issus de travaux sur des platanes (taille, élagage, abattage, dessouchage)
 
-292
+296
 
 0
 
@@ -828,10 +831,10 @@ Taxes de traitement
 diminuée par l'usine des Cheneviers de 80% au maximum pour le code 30 et de 20% au maximum pour les codes 40 et 41, en fonction de critères de qualité et/ou de quantité de
 déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais accordés.
 4 La taxe de traitement des déchets issus du refus de traitement final des installations cantonales de traitement des déchets organiques (code 19) peut être diminuée par l'usine des
+
 Cheneviers de 20% au maximum, en fonction de critères de qualité et/ou de quantité de déchets livrés. L'usine des Cheneviers informe préalablement le département des rabais
 accordés.
-5 La taxe de traitement des déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance concernant l'élimination des sous-produits
-animaux, du 23 juin 2004 (code 10A), est majorée de 40 F lors de livraisons effectuées en dehors des heures d'ouverture de l'usine des Cheneviers.
+5 La taxe de traitement des déchets composés de restes d'aliments provenant des services de restauration à bord au sens de l'ordonnance fédérale concernant l'élimination des sousproduits animaux, du 25 mai 2011 (code 10A), est majorée de 40 F lors de livraisons effectuées en dehors des heures d'ouverture de l'usine des Cheneviers.
 
 RSG
 
@@ -924,8 +927,10 @@ vigueur
 07.11.2012
 
 07.11.2012
+12.12.2012
 
 14.11.2012
+01.01.2013
 
 Modifications et commentaires :
 a. PCB: biphényles polychlorés (pyralène, arochlor et ascarel)
@@ -978,5 +983,6 @@ taxes de traitement/3-4)
 n.t. : 39/1 phr. 1, 39/2, 40, 44, 58/1, annexe;
 a. : 42/2, 42/3
 25. n. : 38/1e, 53A;
-n.t. : 31/7, 38/2
+n.t. : 31/7, 38/2 (approbation par la Confédération le 30.01.2013)
 26. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 15B/3
+27. n.t. : 53, annexe
