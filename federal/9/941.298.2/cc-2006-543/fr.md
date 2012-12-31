@@ -5,179 +5,101 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/543"
 title: "Ordonnance du 5 juillet 2006 sur les émoluments de l'Institut fédéral de métrologie (OEm-METAS)"
 short: "OEm-METAS"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-543-20110101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/543/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-543-20130101-fr-xml-7.xml"
+format: "akn"
 ---
 
 941.298.2
-Ordonnance
-sur les émoluments de l’Office fédéral de métrologie
+
+Ordonnance<br>sur les émoluments de l’Institut fédéral de métrologie[^1]
+
 (OEm-METAS)
-du 5 juillet 2006 (Etat le 1er janvier 2011)
+
+du 5 juillet 2006 (État le 1<sup>er</sup> janvier 2013)
 
 Le Conseil fédéral suisse,
-vu l’art. 20 de la loi fédérale du 9 juin 1977 sur la métrologie1,
+
+vu l’art. 19 de la loi fédérale du 17 juin 2011 sur la métrologie[^2],[^3]
+
 arrête:
-Art. 1
 
-Objet
+###### Art. 1 Objet
 
-La présente ordonnance régit les émoluments pour les décisions et les prestations de
-services de l’Office fédéral de métrologie (office).
-Art. 2
+La présente ordonnance fixe les émoluments perçus pour les décisions et les prestations fournies par l’Institut fédéral de métrologie (METAS).[^4]
 
-Applicabilité de l’ordonnance générale sur les émoluments
+###### Art. 2 Applicabilité de l’ordonnance générale sur les émoluments
 
-Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments2
-s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de réglementation particulière.
-Art. 3
+Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^5] s’appliquent dans la mesure où la présente ordonnance ne prévoit pas de réglementation particulière.
 
-Régime des émoluments
+###### Art. 3 Régime des émoluments
 
-1 Est tenu d’acquitter un émolument celui qui sollicite une décision ou une prestation
+<sup>1</sup> Est tenu d’acquitter un émolument celui qui sollicite une décision ou une prestation de services.
 
-de services.
-2 Sont également tenus d’acquitter un émolument
+<sup>2</sup>
 
-a.
+Sont également tenus d’acquitter un émolument:
 
-les unités administratives de l’administration fédérale centrale selon l’art. 6,
-al. 1, let. a à d, de l’ordonnance du 25 novembre 1998 sur l’organisation du
-gouvernement et de l’administration3, lorsqu’elles peuvent refacturer à un
-tiers les coûts de l’activité de l’office;
+- a. les unités administratives de l’administration fédérale centrale selon l’art. 6, al. 1, let. a à d, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^6], lorsqu’elles peuvent refacturer à un tiers les coûts de l’activité de METAS[^7];
+- b. les autorités et les institutions cantonales et communales lorsqu’elles sollicitent les prestations de METAS dans le cadre de l’exécution de la loi et qu’elles peuvent les refacturer à un tiers.
 
-b.
+###### Art. 4 Tarif des émoluments
 
-les autorités et les institutions cantonales et communales lorsqu’elles sollicitent les prestations de l’office dans le cadre de l’exécution de la loi et
-qu’elles peuvent les refacturer à un tiers.
+<sup>1</sup> Les émoluments sont calculés selon la durée du travail.
 
-RO 2006 3439
-1
-RS 941.20
-2
-RS 172.041.1
-3
-RS 172.010.1
+<sup>2</sup> Le tarif horaire s’élève à:
 
-1
+|  | Francs |
+|---|---|
+| a. pour le personnel du secteur administratif | [tab]126.– |
+| b. pour le personnel du secteur métrologie | [tab]215.– [^8] |
 
-941.298.2
-Art. 4
+###### Art. 4a[^9] Adaptation au renchérissement
 
-Commerce
+Le Département fédéral de justice et police adapte, pour le début de l’année suivante, le tarif horaire à l’augmentation de l’indice suisse des prix à la consommation lorsque cette augmentation est d’au moins 5 % depuis l’entrée en vigueur ou la dernière adaptation de la présente ordonnance.
 
-Tarif des émoluments
+###### Art. 5 Majoration des émoluments
 
-1 Les émoluments sont calculés selon la durée du travail.
-2 Le tarif horaire s’élève à:
+METAS peut majorer les émoluments:
 
-Francs
+- a. de 50 % au maximum pour une activité qui, sur demande, est fournie d’urgence ou en dehors des heures normales de travail;
+- b. de 100 % au maximum si la fourniture des prestations dépend dans une large mesure de l’expérience de METAS, laquelle procurerait sinon à l’assujetti un avantage financier injustifié en comparaison avec l’émolument précédemment payé par un autre assujetti.
 
-a.
+###### Art. 6 Débours particuliers
 
-pour le personnel du secteur administratif
+<sup>1</sup> Sont notamment considérés comme débours les frais engendrés par l’utilisation d’une installation de mesure ou d’essai, d’un dispositif d’essai, d’une installation complémentaire ou d’un logiciel.
 
-126.–
+<sup>2</sup> En cas de réutilisation, les frais peuvent être partagés.
 
-b.
+###### Art. 7 Factures partielles
 
-pour le personnel du secteur métrologie
+<sup>1</sup> METAS peut facturer des prestations partielles si les travaux s’étendent sur une durée relativement longue.
 
-215.– 4
+<sup>2</sup> Si l’activité donnant lieu au paiement d’un émolument est interrompue ou arrêtée par la faute de l’assujetti, les émoluments déjà dus sont facturés.
 
-Art. 4a5
+<sup>3</sup> En cas de retard dans le paiement de l’émolument, METAS peut interrompre l’activité en cours.
 
-Adaptation au renchérissement
+###### Art. 8 Abrogation du droit en vigueur
 
-Le Département fédéral de justice et police adapte, pour le début de l’année suivante, le tarif horaire à l’augmentation de l’indice suisse des prix à la consommation
-lorsque cette augmentation est d’au moins 5 % depuis l’entrée en vigueur ou la
-dernière adaptation de la présente ordonnance.
-Art. 5
+L’ordonnance du 6 novembre 2002 fixant les émoluments de l’Office fédéral de métrologie[^10] est abrogée.
 
-Majoration des émoluments
+###### Art. 9 Dispositions transitoires
 
-L’office peut majorer les émoluments
-a.
+<sup>1</sup> L’ancien droit reste applicable aux émoluments concernant une activité qui n’a pas encore pris fin lors de l’entrée en vigueur de la présente ordonnance.
 
-de 50 % au maximum pour une activité qui, sur demande, est fournie
-d’urgence ou en dehors des heures normales de travail;
+<sup>2</sup> Les prescriptions de la présente ordonnance sont applicables aux prestations divisibles qui débutent après son entrée en vigueur.
 
-b.
+###### Art. 10 Entrée en vigueur
 
-de 100 % au maximum si la fourniture des prestations dépend dans une large
-mesure de l’expérience de l’office, laquelle procurerait sinon à l’assujetti un
-avantage financier injustifié en comparaison avec l’émolument précédemment payé par un autre assujetti.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2007.
 
-Art. 6
-
-Débours particuliers
-
-1 Sont notamment considérés comme débours les frais engendrés par l’utilisation
-
-d’une installation de mesure ou d’essai, d’un dispositif d’essai, d’une installation
-complémentaire ou d’un logiciel.
-2 En cas de réutilisation, les frais peuvent être partagés.
-
-Art. 7
-
-Factures partielles
-
-1 L’office peut facturer des prestations partielles si les travaux s’étendent sur une
-
-durée relativement longue.
-2 Si l’activité donnant lieu au paiement d’un émolument est interrompue ou arrêtée
-
-par la faute de l’assujetti, les émoluments déjà dus sont facturés.
-3 En
-
-cas de retard dans le paiement de l’émolument, l’office peut interrompre
-l’activité en cours.
-
-4
-5
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011
-(RO 2009 4803).
-Introduit par le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011
-(RO 2009 4803).
-
-Emoluments de l’Office fédéral de métrologie
-
-Art. 8
-
-941.298.2
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 6 novembre 2002 fixant les émoluments de l’Office fédéral de
-métrologie6 est abrogée.
-Art. 9
-
-Dispositions transitoires
-
-1 L’ancien droit reste applicable aux émoluments concernant une activité qui n’a pas
-
-encore pris fin lors de l’entrée en vigueur de la présente ordonnance.
-2 Les prescriptions de la présente ordonnance sont applicables aux prestations divi-
-
-sibles qui débutent après son entrée en vigueur.
-Art. 10
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2007.
-
-6
-
-[RO 2002 4342, 2006 1089 ch. III 5]
-
-3
-
-941.298.2
-
-4
-
-Commerce
+[^1]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7245).
+[^2]: RS 941.20
+[^3]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7245).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7245).
+[^5]: RS 172.041.1
+[^6]: RS 172.010.1
+[^7]: Nouvelle expression selon le ch. I de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7245). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 4803).
+[^9]: Introduit par le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er janv. 2011 (RO 2009 4803).
+[^10]: [RO 2002 4342; 2006 1089 ch. III 5]
