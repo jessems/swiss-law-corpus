@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20121101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-310-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Raumplanungsverordnung
 700.1
 
 (RPV)
-vom 28. Juni 2000 (Stand am 1. November 2012)
+vom 28. Juni 2000 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Raumplanungsgesetz vom 22. Juni 19791 (RPG),
@@ -358,16 +358,16 @@ a.
 
 den Anlass und den Ablauf der Planung;
 
-b.
-
-die Art und Weise, wie den verschiedenen Interessen Rechnung getragen
-wurde (Art. 3);
-
 5
 
 700.1
 
 Landes-, Regional- und Ortsplanung
+
+b.
+
+die Art und Weise, wie den verschiedenen Interessen Rechnung getragen
+wurde (Art. 3);
 
 c.
 
@@ -422,20 +422,15 @@ und Mitwirkung der Bevölkerung
 1 Die zuständige Bundesstelle stellt den Entwurf eines Konzepts oder Sachplans den
 
 betroffenen Kantonen zu. Hinsichtlich der räumlich konkreten Sachplaninhalte teilt
-sie ihnen zusätzlich mit, wie die Information und die Mitwirkungsmöglichkeit der
-Bevölkerung in den amtlichen Publikationsorganen anzuzeigen sind.2
-
-2
 
 6
-
-Fassung gemäss Ziff. II 1 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
-(AS 2009 3507).
 
 Raumplanungsverordnung
 
 700.1
 
+sie ihnen zusätzlich mit, wie die Information und die Mitwirkungsmöglichkeit der
+Bevölkerung in den amtlichen Publikationsorganen anzuzeigen sind.2
 2 Die
 
 kantonale Fachstelle für Raumplanung hört die interessierten kantonalen,
@@ -493,9 +488,11 @@ gleichzeitig mit der Verabschiedung des Konzepts oder Sachplans.
 4 Soweit Anpassungen geltender Sachpläne weder zu neuen Konflikten führen noch
 
 erhebliche Auswirkungen auf Raum und Umwelt haben, können sie vom zuständigen Departement verabschiedet werden.3
-
+2
 3
 
+Fassung gemäss Ziff. II 1 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
+(AS 2009 3507).
 Eingefügt durch Ziff. II 1 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009
 (AS 2009 3507).
 
@@ -577,11 +574,11 @@ Art. 27
 
 Richtwerte des Bundes
 
-1 Das
+1 Das Departement legt mit Zustimmung des Eidgenössische Departement für Wirt-
 
-Departement legt mit Zustimmung des Eidgenössischen Volkswirtschaftsdepartements Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für
-deren Aufteilung auf die Kantone fest; die Verfügung wird im Bundesblatt veröffentlicht.
-
+schaft, Bildung und Forschung (WBF)4 Richtwerte für den Mindestumfang der
+Fruchtfolgeflächen und für deren Aufteilung auf die Kantone fest; die Verfügung
+wird im Bundesblatt ver-öffentlicht.
 2 Das Bundesamt für Landwirtschaft unterrichtet die Kantone über Untersuchungen
 
 und Planungen, die den Richtwerten zu Grunde liegen.
@@ -613,9 +610,10 @@ zugeteilt werden; sie zeigen in ihren Richtplänen die dazu erforderlichen Massn
 stellen sicher, dass ihr Anteil am Mindestumfang der Fruchtfolgeflächen
 (Art. 29) dauernd erhalten bleibt. Soweit dieser Anteil nicht ausserhalb der Bauzonen gesichert werden kann, bestimmen sie Planungszonen (Art. 27 RPG) für unerschlossene Gebiete in Bauzonen.
 
-3 Der Bundesrat kann zur Sicherung von Fruchtfolgeflächen in Bauzonen vorüber-
+4
 
-gehende Nutzungszonen bestimmen (Art. 37 RPG).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 9
 
@@ -623,6 +621,9 @@ gehende Nutzungszonen bestimmen (Art. 37 RPG).
 
 Landes-, Regional- und Ortsplanung
 
+3 Der Bundesrat kann zur Sicherung von Fruchtfolgeflächen in Bauzonen vorüber-
+
+gehende Nutzungszonen bestimmen (Art. 37 RPG).
 4 Die Kantone verfolgen die Veränderungen bei Lage, Umfang und Qualität der
 
 Fruchtfolgeflächen; sie teilen die Veränderungen dem Bundesamt mindestens alle
@@ -736,7 +737,7 @@ der Betrieb voraussichtlich längerfristig bestehen kann.
 
 Landes-, Regional- und Ortsplanung
 
-Art. 34a4
+Art. 34a5
 
 Bauten und Anlagen zur Energiegewinnung aus Biomasse
 (Art. 16a Abs. 1bis RPG)
@@ -753,7 +754,7 @@ die wärmegekoppelte Produktion von Strom aus den gewonnenen Brennoder Treibstof
 
 c.
 
-…5
+…6
 
 d.
 
@@ -774,7 +775,7 @@ benötigten Bauten innerhalb des Hofbereichs des Standortbetriebs untergebracht 
 
 b.
 
-die einzelnen Anlageteile den jeweils aktuellen Standards hoher Energieeffizienz entsprechen.6
+die einzelnen Anlageteile den jeweils aktuellen Standards hoher Energieeffizienz entsprechen.7
 
 2 Die verarbeiteten Substrate müssen zu mehr als der Hälfte ihrer Masse vom Standortbetrieb oder aus Landwirtschaftsbetrieben stammen, die innerhalb einer Fahrdistanz von in der Regel 15 km liegen. Dieser Teil muss mindestens 10 Prozent des
 Energieinhalts der gesamten verarbeiteten Substrate ausmachen. Die Quellen der
@@ -792,9 +793,9 @@ Gemeinschaftliche Stallbauten
 Bauten und Anlagen für die Tierhaltung, die im Alleineigentum einer natürlichen
 Person stehen, können für mehrere Betriebe gemeinsam erstellt werden, wenn:
 
-4
 5
 6
+7
 
 12
 
@@ -809,7 +810,7 @@ Raumplanungsverordnung
 
 700.1
 
-a.7 die Betriebe eine von der zuständigen kantonalen Amtsstelle anerkannte Betriebs- oder Betriebszweiggemeinschaft bilden;
+a.8 die Betriebe eine von der zuständigen kantonalen Amtsstelle anerkannte Betriebs- oder Betriebszweiggemeinschaft bilden;
 b.
 
 dem Gesuch der von allen Mitgliedern unterzeichnete Gemeinschaftsvertrag
@@ -825,7 +826,7 @@ Innere Aufstockungen im Bereich der Tierhaltung
 
 1 Als innere Aufstockung (Art. 16a Abs. 2 RPG) gilt die Errichtung von Bauten und
 
-Anlagen für die bodenunabhängige Tierhaltung, wenn:8
+Anlagen für die bodenunabhängige Tierhaltung, wenn:9
 a.
 
 der Deckungsbeitrag der bodenunabhängigen Produktion kleiner ist als jener
@@ -850,7 +851,7 @@ des produzierenden Gartenbaus
 1 Als innere Aufstockung (Art. 16a Abs. 2 RPG) gilt die Errichtung von Bauten und
 
 Anlagen für den bodenunabhängigen Gemüse- und Gartenbau, wenn die bodenunabhängig bewirtschaftete Fläche 35 Prozent der gemüse- oder gartenbaulichen
-Anbaufläche des Betriebs nicht übersteigt und nicht mehr als 5000 m2 beträgt.9
+Anbaufläche des Betriebs nicht übersteigt und nicht mehr als 5000 m2 beträgt.10
 2 Als bodenunabhängig gilt die Bewirtschaftung, wenn kein hinreichend enger
 Bezug zum natürlichen Boden besteht.
 
@@ -861,9 +862,9 @@ Bauten und Anlagen, die über eine innere Aufstockung hinausgehen
 Der Kanton legt im Rahmen seiner Richtplanung oder auf dem Wege der Gesetzgebung die Anforderungen fest, die bei der Ausscheidung von Zonen nach Artikel 16a Absatz 3 RPG zu beachten sind; massgebend sind dabei die Ziele und
 Grundsätze nach den Artikeln 1 und 3 RPG.
 
-7
 8
 9
+10
 
 Fassung gemäss Ziff. III der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4873).
@@ -924,17 +925,39 @@ der kantonale Richtplan die Kriterien enthält, nach denen die Schutzwürdigkeit
 
 3 Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn die äussere
 
-Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben.10
-Art. 4011
+Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben.11
+4 Bewilligungen nach Absatz 2 fallen dahin, wenn die Schutzwürdigkeit der Baute
+
+oder, soweit dies im Verantwortungsbereich der Grundeigentümerin oder des
+Grundeigentümers liegt, der sie umgebenden Landschaft nicht mehr gegeben ist.12
+5 Bei
+
+rechtswidrigen Veränderungen in Landschaften nach Absatz 2 sorgt eine
+kantonale Behörde dafür, dass die Wiederherstellung des rechtmässigen Zustandes
+verfügt und vollzogen wird.13
+
+11
+12
+13
+
+14
+
+Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5537).
+Eingefügt durch Art. 7 der V vom 22. Aug. 2012 über Zweitwohnungen, in Kraft seit
+1. Jan. 2013 (AS 2012 4583).
+Eingefügt durch Art. 7 der V vom 22. Aug. 2012 über Zweitwohnungen, in Kraft seit
+1. Jan. 2013 (AS 2012 4583).
+
+Raumplanungsverordnung
+
+Art. 4014
+
+700.1
 
 Nichtlandwirtschaftliche Nebenbetriebe (Art. 24b RPG)
 
 1 Die Bewilligung eines nichtlandwirtschaftlichen Nebenbetriebs setzt voraus, dass:
-
-10
-11
-
-14
 
 a.
 
@@ -949,19 +972,10 @@ c.
 
 der Hofcharakter im Wesentlichen unverändert bleibt;
 
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3641).
-
-Raumplanungsverordnung
-
 d.
 
-700.1
-
 es sich um ein Gewerbe im Sinne von Artikel 5 oder 7 des Bundesgesetzes
-vom 4. Oktober 199112 über das bäuerliche Bodenrecht handelt.
+vom 4. Oktober 199115 über das bäuerliche Bodenrecht handelt.
 
 2 Der Nachweis, dass ein Betrieb auf ein Zusatzeinkommen angewiesen ist (Art. 24b
 
@@ -991,7 +1005,7 @@ Fläche von 100 m2 zugelassen werden.
 erfüllt, so fällt die Bewilligung dahin. Die zuständige Behörde stellt dies durch
 Verfügung fest. Auf Gesuch hin ist in einem neuen Bewilligungsverfahren zu entscheiden, ob der nichtlandwirtschaftliche Nebenbetrieb gestützt auf eine andere
 Bestimmung bewilligt werden kann.
-Art. 4113
+Art. 4116
 
 Anwendungsbereich von Artikel 24c RPG
 
@@ -1001,38 +1015,34 @@ oder geändert worden sind, bevor das betreffende Grundstück Bestandteil des Ni
 2 Er ist nicht anwendbar auf allein stehende, unbewohnte landwirtschaftliche Bauten
 
 und Anlagen.
-Art. 42
 
-Änderung altrechtlicher Bauten und Anlagen14
-
-1 Eine Änderung gilt als teilweise und eine Erweiterung als massvoll, wenn die
-
-Identität der Baute oder Anlage einschliesslich ihrer Umgebung in den wesentlichen
-Zügen gewahrt bleibt. Verbesserungen gestalterischer Art sind zulässig.15
-
-12
-13
 14
 15
+16
 
+Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3641).
 SR 211.412.11
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
 Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
 (AS 2012 5537).
 
 15
 
 700.1
+Art. 42
 
 Landes-, Regional- und Ortsplanung
 
+Änderung altrechtlicher Bauten und Anlagen17
+
+1 Eine Änderung gilt als teilweise und eine Erweiterung als massvoll, wenn die
+
+Identität der Baute oder Anlage einschliesslich ihrer Umgebung in den wesentlichen
+Zügen gewahrt bleibt. Verbesserungen gestalterischer Art sind zulässig.18
 2 Massgeblicher Vergleichszustand für die Beurteilung der Identität ist der Zustand,
 
 in dem sich die Baute oder Anlage im Zeitpunkt der Zuweisung zum Nichtbaugebiet
-befand.16
+befand.19
 3 Ob die Identität der Baute oder Anlage im Wesentlichen gewahrt bleibt, ist unter
 
 Würdigung der gesamten Umstände zu beurteilen. In jedem Fall gelten folgende
@@ -1052,7 +1062,7 @@ Gebäudevolumens werden nur halb angerechnet.
 
 c.
 
-Bauliche Veränderungen dürfen keine wesentlich veränderte Nutzung ursprünglich bloss zeitweise bewohnter Bauten ermöglichen.17
+Bauliche Veränderungen dürfen keine wesentlich veränderte Nutzung ursprünglich bloss zeitweise bewohnter Bauten ermöglichen.20
 
 4 Eine Baute oder Anlage darf nur wieder aufgebaut werden, wenn sie im Zeitpunkt
 
@@ -1061,44 +1071,44 @@ ihrer Nutzung ein ununterbrochenes Interesse besteht. Das Gebäudevolumen darf
 nur so weit wieder aufgebaut werden, dass es die nach Absatz 3 zulässige Fläche
 umfassen kann. Absatz 3 Buchstabe a ist nicht anwendbar. Sofern dies objektiv
 geboten erscheint, darf der Standort der Ersatzbaute oder -anlage von demjenigen
-der früheren Baute oder Anlage geringfügig abweichen.18
-Art. 42a19
+der früheren Baute oder Anlage geringfügig abweichen.21
 
-Änderung neurechtlicher landwirtschaftlicher Wohnbauten
-(Art. 24d Abs. 1 RPG)20
-
-1 Im Rahmen von Artikel 24d Absätze 1 und 3 RPG sind Erweiterungen zulässig,
-
-welche für eine zeitgemässe Wohnnutzung unumgänglich sind.
-
-16
 17
 18
 19
 20
+21
 
 16
 
+Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5537).
+Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5537).
 Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
 (AS 2012 5537).
 Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
 (AS 2012 5537).
 Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
 (AS 2007 3641).
-Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003
-(AS 2003 1489).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
 
 Raumplanungsverordnung
 
+Art. 42a22
+
 700.1
 
-2 …21
+Änderung neurechtlicher landwirtschaftlicher Wohnbauten
+(Art. 24d Abs. 1 RPG)23
+
+1 Im Rahmen von Artikel 24d Absätze 1 und 3 RPG sind Erweiterungen zulässig,
+
+welche für eine zeitgemässe Wohnnutzung unumgänglich sind.
+2 …24
 3 Der Wiederaufbau kann nach Zerstörung durch höhere Gewalt zugelassen wer-
 
-den.22
-Art. 42b23
+den.25
+Art. 42b26
 
 Änderung unbewohnter Gebäude oder Gebäudeteile zwecks
 hobbymässiger Tierhaltung (Art. 24d Abs. 1bis RPG)
@@ -1108,14 +1118,14 @@ hobbymässiger Tierhaltung (Art. 24d Abs. 1bis RPG)
 gelegenen Wohnbaute.
 2 Sie ist an allfällige Möglichkeiten zur Erweiterung der Wohnbaute nach Artikel 42
 
-Absatz 3 anzurechnen.24
-Art. 42c25
+Absatz 3 anzurechnen.27
+Art. 42c28
 
 Besonders tierfreundliche Haltung (Art. 24d Abs. 1bis RPG)
 
 1 Wo das Bundesrecht über die Tierschutzgesetzgebung hinaus gehende Kriterien für
 
-eine besonders tierfreundliche Haltung festlegt26, müssen die in bestehende Bauten
+eine besonders tierfreundliche Haltung festlegt29, müssen die in bestehende Bauten
 und Anlagen eingebauten Einrichtungen für die hobbymässige Tierhaltung diese
 Anforderungen erfüllen.
 2 Wo
@@ -1123,11 +1133,46 @@ Anforderungen erfüllen.
 das Bundesrecht keine solchen Kriterien festlegt, entscheidet die Bewilligungsbehörde im Einzelfall, welche Mindestvoraussetzungen eine besonders tierfreundliche Haltung gewährleisten.
 Art. 43
 
-Altrechtliche gewerbliche Bauten und Anlagen (Art. 37a RPG) 27
+Altrechtliche gewerbliche Bauten und Anlagen (Art. 37a RPG) 30
 
 1 Zweckänderungen und Erweiterungen von zonenwidrig gewordenen gewerblichen
 
 Bauten und Anlagen, können bewilligt werden, wenn:
+22
+23
+24
+25
+26
+27
+28
+29
+30
+
+Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003
+(AS 2003 1489).
+Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5537).
+Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012
+(AS 2012 5537).
+Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5537).
+Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3641).
+Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5537).
+Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
+(AS 2007 3641).
+Nach geltendem Recht insbesondere in der V des WBF vom 25. Juni 2008 über
+Ethoprogramme (SR 910.132.4).
+Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5537).
+
+17
+
+700.1
+
+Landes-, Regional- und Ortsplanung
+
 a.
 
 die Baute oder Anlage rechtmässig erstellt oder geändert worden ist;
@@ -1140,40 +1185,7 @@ c.
 
 die neue Nutzung nach keinem anderen Bundeserlass unzulässig ist;
 
-d.–f. …28
-
-21
-22
-23
-24
-25
-26
-27
-28
-
-Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012
-(AS 2012 5537).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3641).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007
-(AS 2007 3641).
-Nach geltendem Recht insbesondere in der V des EVD vom 25. Juni 2008 über
-Ethoprogramme (SR 910.132.4).
-Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012
-(AS 2012 5537).
-
-17
-
-700.1
-
-Landes-, Regional- und Ortsplanung
-
+d.–f. …31
 2 Die zonenwidrig genutzte Fläche darf um 30 Prozent erweitert werden; Erweite-
 
 rungen innerhalb des bestehenden Gebäudevolumens werden nur zur Hälfte angerechnet.
@@ -1181,7 +1193,7 @@ rungen innerhalb des bestehenden Gebäudevolumens werden nur zur Hälfte angerec
 
 mens um mehr als 100 m2 erweitert werden, so darf dies nur dann bewilligt werden,
 wenn die Erweiterung für die Fortführung des Betriebs erforderlich ist.
-Art. 43a29
+Art. 43a32
 
 Gemeinsame Bestimmungen
 
@@ -1217,6 +1229,12 @@ Art. 44
 
 Bauten und Anlagen ausserhalb der Bauzonen im Grundbuch auf dem betroffenen
 Grundstück anmerken:
+
+31
+32
+
+18
+
 a.
 
 die Existenz eines nichtlandwirtschaftlichen Nebenbetriebs (Art. 24b RPG);
@@ -1229,6 +1247,15 @@ c.
 
 die Verpflichtung zur Wiederherstellung des rechtmässigen Zustands.
 
+Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012
+(AS 2012 5537).
+Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
+(AS 2012 5537).
+
+Raumplanungsverordnung
+
+700.1
+
 2 Sie kann weitere Eigentumsbeschränkungen, insbesondere Nutzungs- und Verfü-
 
 gungsbeschränkungen, sowie Bedingungen und Auflagen anmerken lassen.
@@ -1236,17 +1263,6 @@ gungsbeschränkungen, sowie Bedingungen und Auflagen anmerken lassen.
 
 stück rechtskräftig in eine Bauzone einbezogen wurde. In den anderen Fällen darf
 das Grundbuchamt die Anmerkung nur löschen, wenn die zuständige Behörde verfügt hat, dass die Voraussetzungen für die Anmerkung dahingefallen sind.
-
-29
-
-18
-
-Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012
-(AS 2012 5537).
-
-Raumplanungsverordnung
-
-700.1
 
 6. Abschnitt: Raumbeobachtung und Berichterstattung
 Art. 45
@@ -1289,30 +1305,26 @@ Aufgaben und Kompetenzen des Bundesamtes
 
 Bundes, für die Zusammenarbeit mit den Kantonen und für die Förderung der
 Raumplanung in den Kantonen.
-3 Es leitet das vom Bundesrat eingesetzte bundesinterne Koordinationsorgan.
-4 Es ist im Bereich der Raumplanung zur Beschwerde nach den allgemeinen Be-
-
-stimmungen über die Bundesrechtspflege berechtigt.30
-
-30
-
-Fassung gemäss Ziff. II 57 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
 
 19
 
 700.1
-Art. 49
 
 Landes-, Regional- und Ortsplanung
+
+3 Es leitet das vom Bundesrat eingesetzte bundesinterne Koordinationsorgan.
+4 Es ist im Bereich der Raumplanung zur Beschwerde nach den allgemeinen Be-
+
+stimmungen über die Bundesrechtspflege berechtigt.33
+Art. 49
 
 Verfahrenskoordination
 
 Die Pflicht zur Verfahrenskoordination durch die für den Entscheid über Bauvorhaben ausserhalb der Bauzonen zuständige kantonale Behörde (Art. 25 Abs. 2 RPG)
-besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 199331 über das
+besteht sinngemäss nach Artikel 4a der Verordnung vom 4. Oktober 199334 über das
 bäuerliche Bodenrecht, wenn sie nicht ausschliessen kann, dass die Bewilligung
 einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60 des
-Bundesgesetzes vom 4. Oktober 199132 über das bäuerliche Bodenrecht oder der
+Bundesgesetzes vom 4. Oktober 199135 über das bäuerliche Bodenrecht oder der
 Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück
 nicht dem Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht
 untersteht.
@@ -1320,19 +1332,19 @@ Art. 50
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 2. Oktober 198933 über die Raumplanung wird aufgehoben.
+Die Verordnung vom 2. Oktober 198936 über die Raumplanung wird aufgehoben.
 Art. 51
 
 Änderung bisherigen Rechts
 
-…34
+…37
 Art. 52
 
 Übergangsbestimmungen
 
 1 Verfahren, die bei Inkrafttreten dieser Verordnung und der RPG-Änderung vom
 
-20. März 199835 hängig sind, werden nach neuem Recht beurteilt.
+20. März 199838 hängig sind, werden nach neuem Recht beurteilt.
 2 Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende geführt,
 
 sofern das neue Recht für den Gesuchsteller oder die Gesuchstellerin nicht günstiger
@@ -1343,14 +1355,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2000 in Kraft.
 
-31
-32
 33
+
 34
 35
+36
+37
+38
 
 20
 
+Fassung gemäss Ziff. II 57 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
 SR 211.412.110
 SR 211.412.11
 [AS 1989 1985, 1996 1534]
