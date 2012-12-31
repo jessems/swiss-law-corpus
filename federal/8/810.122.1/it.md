@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Ordinanza del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU)"
 short: "OEGU"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli esami genetici sull’essere umano
 810.122.1
 
 (OEGU)
-del 14 febbraio 2007 (Stato 1° gennaio 2012)
+del 14 febbraio 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoversi 2 e 3 lettera b, 12 capoverso 4 e 35 capoverso 1 della
@@ -736,12 +736,13 @@ Aggiornamento degli allegati
 
 Il DFI può aggiornare gli allegati tenendo conto degli sviluppi internazionale o dei
 progressi della tecnica. Per gli aggiornamenti che potrebbero comportare ostacoli
-tecnici al commercio procede d’intesa con il Dipartimento federale dell’economia.
+tecnici al commercio procede d’intesa con il Dipartimento federale dell’economia,
+della formazione e della ricerca33.
 Art. 37
 
 Modifica del diritto vigente
 
-...33
+...34
 Art. 38
 
 Disposizione transitoria
@@ -750,7 +751,7 @@ L’UFSP può rilasciare un’autorizzazione per tre anni al massimo ai laborato
 hanno effettuato esami genetici prima dell’entrata in vigore della presente ordinanza
 e che non adempiono i requisiti di cui all’articolo 6 capoversi 1–3 e all’articolo 7, a
 condizione che soddisfino le altre condizioni richieste per l’autorizzazione.
-Art. 38a34
+Art. 38a35
 
 Disposizioni transitorie della modifica del 18 agosto 2010
 
@@ -763,26 +764,31 @@ a.
 31
 32
 33
+
 34
+35
 
-già prima dell’entrata in vigore della modifica del 18 agosto 2010 della presente ordinanza, eseguivano esami genetici per la tipizzazione di gruppi sanguigni nonché di caratteristiche ematiche e tissutali d’ora innanzi sottoposti
-all’obbligo di autorizzazione;
-
-RS 172.010.1
+già prima dell’entrata in vigore della modifica del 18 agosto 2010 della presente ordinanza, eseguivano esami genetici per la tipizzazione di gruppi sanRS 172.010.1
 Nuovo testo giusta il n. I 2.6 dell’O del 9 nov. 2011 (verifica delle commissioni
 extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 Nuovo testo giusta il n. I 2.6 dell’O del 9 nov. 2011 (verifica delle commissioni
 extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 RS 172.010.1
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 Le mod. possono essere consultate alla RU 2007 651.
 Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
 
 11
 
 810.122.1
-b.
 
 Medicina e dignità umana
+
+guigni nonché di caratteristiche ematiche e tissutali d’ora innanzi sottoposti
+all’obbligo di autorizzazione;
+b.
 
 soddisfano le condizioni di autorizzazione con l’eccezione di quelle previste
 all’articolo 6 capoversi 1–3 e all’articolo 7.
@@ -801,22 +807,21 @@ La presente ordinanza entra in vigore il 1° aprile 2007.
 Esami genetici sull’essere umano. O
 
 810.122.1
-Allegato 135
+Allegato 136
 (art. 15 cpv. 1)
 
 Sistema di gestione della qualità
 La norma europea ISO/CEI 17025:2005 (Requisiti generali per la competenza dei
 laboratori di prova e di taratura) o ISO 15189:2007 (Laboratori medici – Requisiti
-particolari riguardanti la qualità e la competenza).36
+particolari riguardanti la qualità e la competenza).37
 
-35
 36
+37
 
 Nuovo testo giusta il n. II dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
 Il testo delle presenti norme può essere visionato presso l’UFSP, 3003 Berna; è inoltre
-ottenibile presso l’Associazione svizzera di normalizzazione (switec), Bürglistrasse 29,
-8400 Winterthur o all’indirizzo Internet www.snv.ch
+ottenibile presso il Centro svizzero d’informazioni sulle norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
 
 13
 
@@ -824,15 +829,15 @@ ottenibile presso l’Associazione svizzera di normalizzazione (switec), Bürgli
 
 Medicina e dignità umana
 
-Allegato 237
+Allegato 238
 (art. 15 cpv. 2)
 
 Controllo esterno della qualità
 Concetto per l’assicurazione della qualità nei laboratori di analisi mediche
-(QUALAB, versione 1.1.1999)38 o un controllo esterno della qualità equivalente.
+(QUALAB, versione 1.1.1999)39 o un controllo esterno della qualità equivalente.
 
-37
 38
+39
 
 14
 
