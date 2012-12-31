@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/181028/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/181029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
 
-521.11 Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der
-Gemeinden (Steuerverordnung)
+521.11 Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden
+(Steuerverordnung)
 vom 19. Dezember 2000 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 281 des Gesetzes vom 22. März 2000 über die
@@ -37,7 +37,7 @@ Wohnsitzwechsel innerhalb des Kantons
 
 1 Beim Wechsel des steuerrechtlichen Wohnsitzes innerhalb des Kantons bleibt die Steuerpflicht für das laufende
 Steuerjahr in der bisherigen Steuergemeinde unverändert.
-2 Bei Heirat werden die Ehegatten, soweit sie vor der Heirat in unter-schiedlichen Steuergemeinden steuerrechtlichen
+2 Bei Heirat werden die Ehegatten, soweit sie vor der Heirat in unterschiedlichen Steuergemeinden steuerrechtlichen
 Wohnsitz hatten, für die laufende Steuerperiode in derjenigen Steuergemeinde besteuert, in welcher sie am Ende dieser
 Periode ihren steuerrechtlichen Wohnsitz haben. 24
 3 Im Übrigen gelten bei Änderungen der innerkantonalen Verhältnisse die Regeln für interkantonale Sachverhalte. 24
@@ -122,7 +122,7 @@ B.
 § 7
 
 Einkommenssteuer
-Bewertung der Naturaleinkünfte von Unselbstständig-erwerbenden
+Bewertung der Naturaleinkünfte von Unselbstständigerwerbenden
 
 1 Die Naturaleinkünfte von Arbeitnehmerinnen und Arbeitnehmern werden zum Marktwert bemessen. Sie werden in
 der Regel nach den für die eidgenössischen Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
@@ -171,8 +171,8 @@ Umstrukturierungen
 1 … 19
 2 Bei einer Überführung eines Personenunternehmens in eine Holdinggesellschaft oder Verwaltungsgesellschaft
 werden die stillen Reserven im Zeitpunkt des Übergangs festgehalten. Die steuerpflichtige Person hat zu diesem Zweck
-
 eine Steuerbilanz zu erstellen.
+
 3 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit diese
 im Zeitpunkt der Realisierung noch vorhanden sind.
 
@@ -254,12 +254,12 @@ abzugsberechtigt sind nur die Aufwendungen für ein Zimmer.
 4. übrige Berufskosten
 
 1 Der Pauschalabzug für die übrigen notwendigen Berufskosten richtet sich nach dem Anhang.
-
 2 … 15
+
 3 Die Verordnung über den Abzug besonderer Berufskosten bei der direkten Bundessteuer von vorübergehend in der
+
 Schweiz tätigen leitenden Angestellten, Spezialisten und Spezialistinnen (Expatriates-Verordnung, ExpaV) 4 ist
 sinngemäss anwendbar.
-
 § 20
 
 5. nebenberufliche Behördentätigkeit
@@ -331,10 +331,9 @@ begründet sind, deren Rechtsbestand oder Höhe jedoch noch unbestimmt ist;
 2.
 
 für unmittelbar drohende Verlustrisiken, die in den massgeblichen Geschäftsjahren begründet werden.
-
 2 Bisherige Rückstellungen werden dem steuerbaren Geschäftsertrag zugerechnet, soweit sie nicht mehr begründet
-sind.
 
+sind.
 § 26
 
 4. Rückstellungen für Forschungs- und Entwicklungsprojekte 25
@@ -362,8 +361,7 @@ Kosten eine Pauschale gemäss Anhang abgezogen werden.
 Vermögensverwaltung als auch deren Abzugsfähigkeit nachzuweisen. Kann die Aufteilung in abzugsfähige und nicht
 abzugsfähige Kosten nicht nachgewiesen werden, kann die Pauschale in Abzug gebracht werden, sofern die tatsächlich
 bezahlten Kosten mindestens den Pauschalbetrag erreichen und betragsmässig nachgewiesen werden.
-3 Die Kosten der Verwahrung von beweglichem Privatvermögen, das keinen steuerbaren Ertrag abwirft, sind nicht
-abzugsberechtigt.
+3 … 28
 
 § 29
 
@@ -421,6 +419,7 @@ Biomasse inklusive Holz oder Biogas.
 
 3 Werden die in Abs. 1 und 2 erwähnten Massnahmen durch öffentliche Gemeinwesen subventioniert, kann der Abzug
 nur auf dem Teil geltend gemacht werden, der von der steuerpflichtigen Person selbst zu tragen ist.
+
 4 … 27
 
 § 31
@@ -473,7 +472,7 @@ Schuldzinsen
 
 1 Bei der Festsetzung des steuerbaren Einkommens entspricht der höchstens zulässige Schuldzinsenabzug den
 steuerbaren Erträgen aus Privatvermögen gemäss Art. 23 und 24 des Steuergesetzes zuzüglich eines Grundbetrages
-von Fr. 50 000.–. Dieser Grundbetrag gilt sowohl für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter
+von Fr. 50'000.–. Dieser Grundbetrag gilt sowohl für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter
 Ehe leben, als auch für die übrigen steuerpflichtigen Personen.
 2 Die Erträge aus beweglichem und unbeweglichem Vermögen gemäss Art. 23 und 24 des Steuergesetzes im Sinne
 von Abs. 1 bemessen sich im Umfang der gesamten steuerbaren Einkünfte vor Abzug der darauf entfallenden
@@ -504,6 +503,7 @@ Pauschalabzug geltend machen. Der Pauschalabzug richtet sich nach dem Anhang.
 Sozialabzüge
 
 Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
+
 § 37
 
 Reduzierter Steuersatz für ausgeschüttete Gewinne
@@ -588,6 +588,7 @@ nutzbar gemachte Wasserkräfte und Naturvorteile, die nicht mit einem Grundstüc
 
 2 Verfügt eine Eigentümerin oder ein Eigentümer über mehrere Grundstücke, die wirtschaftlich eine Einheit bilden, so
 können die Grundstücke für die Schatzung vereinigt werden, wenn keine getrennte Bewertung möglich ist.
+
 3 Die mit dem Grundstück verbundenen Rechte und Lasten sind bei der Bewertung zu berücksichtigen, soweit sie für
 den Wert eines Grundstückes von Bedeutung sind.
 4 Soweit für Steuerzwecke keine amtliche Schatzung benötigt wird, kann auf die Schatzung von Grundstücken
@@ -611,14 +612,11 @@ angewendet werden.
 b) landwirtschaftliche Grundstücke
 
 1 Die Bewertung der landwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln der jeweils geltenden
-
 Fassung der Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes 8 . 24
 2 Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind
 anteilsmässig gemäss Art. 50 und 51 des Steuergesetzes nach der Nutzungsart zu bewerten.
-3 Als nichtlandwirtschaftliche Gebäude sind Wohnhäuser von landwirtschaftlichen Grundstücken zu bewerten, wenn
-die Bewirtschaftung des landwirtschaftlichen Grundstückes oder Gewerbes weniger als 100 Standardarbeitstage
-erfordert.
-4 Landwirtschaftlich genutzte Grundstücke innerhalb der Bauzone, die eine Fläche von weniger als 2 500 m²
+3 … 28
+4 Landwirtschaftlich genutzte Grundstücke innerhalb der Bauzone, die eine Fläche von weniger als 2'500 m²
 aufweisen, können insbesondere dann zum Ertragswert besteuert werden, wenn:
 
 1.
@@ -628,7 +626,7 @@ eine Überbauung wegen grundstückspezifischer Besonderheiten nicht möglich ist
 2.
 
 sie mit angrenzenden Grundstücken der gleichen Eigentümerin oder des gleichen Eigentümers zusammen eine
-bewirtschaftete Fläche von mehr als 2 500 m² erreichen und nicht über der landwirtschaftlichen Belastungsgrenze
+bewirtschaftete Fläche von mehr als 2'500 m² erreichen und nicht über der landwirtschaftlichen Belastungsgrenze
 belastet sind.
 
 § 45
@@ -661,10 +659,10 @@ Festlegung des Zeitpunktes für den Geschäftsabschluss, wenn das daraus resulti
 weniger als 12 Monate umfasst.
 2 Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen Umfang für die Bemessung des für die
 Steuerperiode massgeblichen Einkommens herangezogen.
-
 3 Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des Geschäftsabschlusses ohne Umrechnung
 heranzuziehen. Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr werden die ordentlichen Gewinne für die
 Satzbestimmung auf 12 Monate umgerechnet; die Umrechnung erfolgt unter Berücksichtigung der Dauer der
+
 Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht,
 können die ordentlichen Gewinne für die Satzbestimmung nur auf Grund der Dauer des Geschäftsjahres auf 12 Monate
 umgerechnet werden.
@@ -731,19 +729,15 @@ Geschäftsmässig begründeter Aufwand 25
 Auf Rückstellungen für Forschungs- und Entwicklungsprojekte findet § 26 sinngemäss Anwendung.
 § 54
 
-Umstrukturierungen
+Umstrukturierungen 28
 
-1 … 19
-2 … 19
-3 … 19
-4 … 19
-5 Bei einer Überführung einer juristischen Person in eine Holding- oder Verwaltungsgesellschaft sowie beim Wechsel in
+1 Bei einer Überführung einer juristischen Person in eine Holding- oder Verwaltungsgesellschaft sowie beim Wechsel in
 den Status einer Holding- oder Verwaltungsgesellschaft werden die stillen Reserven im Zeitpunkt des Übertrags
 festgehalten. Die steuerpflichtige Gesellschaft hat zu diesem Zweck eine Steuerbilanz zu erstellen.
-
-6 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit sie
+2 Eine allfällige spätere Besteuerung beschränkt sich auf den festgehaltenen Bestand an stillen Reserven, soweit sie
 im Zeitpunkt der Realisierung noch vorhanden sind.
-7 … 19
+3 Verluste aus Geschäftsjahren, für welche das Holdingprivileg beansprucht wurde, können nach dem Übergang zur
+ordentlichen Besteuerung nicht zur Verrechnung gebracht werden.
 
 § 55
 
@@ -822,8 +816,8 @@ alleinverdienende alleinstehende Personen (Tarif A);
 2.
 
 alleinverdienende verheiratete Personen sowie alleinverdienende alleinstehende Personen mit Unterhaltsleistungen
-
 gegenüber Kindern (Tarif B);
+
 3.
 
 doppelverdienende verheiratete Personen (Tarif C);
@@ -836,8 +830,8 @@ steuerpflichtige Personen mit Nebenerwerb (Tarif D).
 3 Der Steuersatz gemäss Abs. 1 Ziff. 4 beträgt pauschal 10 Prozent, einschliesslich des Anteils an der direkten
 Bundessteuer.
 4 Für die Anwendung eines Tarifs sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder
-Verrechnung der steuerbaren Leistung massgebend.
 
+Verrechnung der steuerbaren Leistung massgebend.
 § 60
 
 2. berücksichtigte Auslagen und Abzüge
@@ -853,7 +847,7 @@ bereits im Quellensteuertarif berücksichtigt wurden.
 
 Nachträgliche ordentliche Veranlagung
 
-1 Die nachträgliche ordentliche Veranlagung wird durchgeführt, wenn die steuerbaren Einkünfte Fr. 120 000.– im
+1 Die nachträgliche ordentliche Veranlagung wird durchgeführt, wenn die steuerbaren Einkünfte Fr. 120'000.– im
 Kalenderjahr übersteigen. Bereits bezogene Quellensteuern werden angerechnet.
 2 Unterliegen beide Ehegatten der Quellenbesteuerung, erfolgt nur dann eine nachträgliche ordentliche Veranlagung,
 wenn ein Ehegatte für sich allein die Voraussetzungen gemäss Abs. 1 erfüllt. Erfüllt ein Ehegatte die Voraussetzungen
@@ -913,8 +907,8 @@ hierfür vorgesehenen Formular zu melden.
 § 66
 
 Internationale Verhältnisse
-
 1. Rückerstattung
+
 Weist ein Abkommen des Bundes zur Vermeidung einer Doppelbesteuerung das Besteuerungsrecht an einer
 Kapitalleistung aus einer Einrichtung der beruflichen Vorsorge oder aus einer anerkannten Form der gebundenen
 Selbstvorsorge dem Wohnsitzstaat zu, wird die Steuer der steuerpflichtigen Person zinslos zurückerstattet, wenn sie:
@@ -948,8 +942,8 @@ Anwendbares Recht 20
 Steuergesetzes und der Steuerverordnung über die Quellensteuer sinngemäss auch im Verfahren der vereinfachten
 Abrechnung.
 2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b–d der Verordnung über die Quellensteuer bei der
-
 direkten Bundessteuer (Quellensteuerverordnung) 21 .
+
 IV.
 § 68
 
@@ -995,7 +989,6 @@ dem unentgeltlich zugewendeten Anteil.
 Stiftungen
 
 1 Grundsätzlich sind Zuwendungen an eine Stiftung beziehungsweise die Widmung eines Vermögens für einen
-
 besonderen Zweck und zur Errichtung einer Stiftung mit der Erbschafts- beziehungsweise Schenkungssteuer zu
 erfassen. Sie unterliegen in der Regel als sogenannte übrige Fälle einem Steuersatz von 15 Prozent (vgl. Art. 164 Abs. 1
 Ziff. 4 des Steuergesetzes).
@@ -1007,6 +1000,7 @@ erfolgt die Besteuerung zum höchstmöglichen Steuersatz.
 3 Bei späteren Anpassungen des Stiftungszweckes, welche eine Änderung des Destinatärkreises zur Folge haben, die
 bei der Errichtung der Stiftung zu einem höheren Steuersatz geführt hätte, wird eine entsprechende Nachsteuer
 erhoben.
+
 4 Die Schenkungssteuer beziehungsweise Erbschaftssteuer wird auf den Tag des Eigentumsübergangs bemessen.
 5 Die spätere Zuwendung von Stiftungsmitteln an die Destinatärinnen und Destinatäre ist steuerfrei.
 
@@ -1046,7 +1040,6 @@ beziehungsweise seine Stellvertreterin oder seinen Stellvertreter wahrgenommen.
 Verwaltungskosten
 
 1 Die Verwaltungskosten für die Steuererhebung werden unter Einbezug der erhobenen Gebühren und Bussen dem
-
 Gesamtsteuerertrag des Kantons und der Gemeinden belastet. 19
 2 Die Verwaltungskosten beinhalten:
 
@@ -1096,23 +1089,22 @@ das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister an das 
 4. 22
 5.
 
-das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das
-kantonale Steueramt;
-
 das Landwirtschaftsamt: jede Leistung von Bundesbeiträgen und Kantonsbeiträgen an Landwirtschaftsbetriebe und
 Einzelpersonen an das kantonale Steueramt;
 
 6. 22
+§ 77
+
+das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das
+kantonale Steueramt;
 
 das Amt für Wirtschaft und Standortentwicklung: jede erteilte Bewilligung zur Berufsausübung an das
 Gemeindesteueramt.
-
-§ 77
-
 Feststellung des Steuerdomizils
 
 Der Erlass von Verfügungen zur Feststellung des Steuerdomizils obliegt denjenigen Personen oder Instanzen, die für die
 allfällige Steuerveranlagung zuständig sind.
+
 C.
 
 Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
@@ -1158,7 +1150,7 @@ Bemessung der Steuerfaktoren
 
 1 Für das steuerbare Einkommen beziehungsweise den steuerbaren Reingewinn werden Restbeträge unter Fr. 100.–
 nicht berücksichtigt.
-2 Für das steuerbare Vermögen beziehungsweise das steuerbare Kapital werden Restbeträge unter Fr. 1 000.– nicht
+2 Für das steuerbare Vermögen beziehungsweise das steuerbare Kapital werden Restbeträge unter Fr. 1'000.– nicht
 berücksichtigt.
 
 D.
@@ -1196,8 +1188,8 @@ für juristische Personen: 1. September der betreffenden Steuerperiode.
 1.
 
 am Tag, an dem die steuerpflichtige Person, welche die Schweiz dauernd verlassen will, Anstalten zur Ausreise
-trifft;
 
+trifft;
 2.
 
 mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im Handelsregister;
@@ -1251,7 +1243,7 @@ Steuererlass 27
 
 Steuerpflichtige Personen, die am Ende der Steuerperiode beziehungsweise am Ende der Steuerpflicht in einem Heim
 wohnen und Ergänzungsleistungen zur AHV/IV beziehen oder die dauernd wirtschaftliche Sozialhilfe beziehen und ein
-Reinvermögen von weniger als Fr. 37 500.– (Alleinstehende) beziehungsweise Fr. 60 000.– (Verheiratete) besitzen,
+Reinvermögen von weniger als Fr. 37'500.– (Alleinstehende) beziehungsweise Fr. 60'000.– (Verheiratete) besitzen,
 haben Anspruch auf vollständigen Erlass der laufenden Steuern. Das steuerbare Einkommen wird mit Null veranlagt.
 F.
 § 87
@@ -1270,10 +1262,6 @@ VII.
 § 88
 
 STEUERSTRAFRECHT
-Strafzumessung bei Strafverfügungen
-
-§ 88
-
 Strafzumessung bei Strafverfügungen
 1. Grundsätze
 
@@ -1330,12 +1318,14 @@ dritte Verletzung von Verfahrenspflichten: 20 Prozent des mutmasslichen Steuerbe
 4.
 
 bei jeder weiteren Verletzung von Verfahrenspflichten ist das Strafmass angemessen zu erhöhen, bis der
-Höchstbetrag von Fr. 10 000.– erreicht ist.
+Höchstbetrag von Fr. 10'000.– erreicht ist.
 
 VIII.
-§ 90
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+
+§ 90
+
 Beteiligungen im gewillkürten Geschäftsvermögen
 
 Beteiligungsrechte im Privatvermögen, die vor dem Inkrafttreten dieser Verordnung erworben wurden, können nicht zum
@@ -1484,3 +1474,7 @@ NG 323.1
 27
 
 Fassung gemäss Regierungsratsbeschluss vom 6. Dezember 2011, A 2011, 1659, in Kraft seit 1. Januar 2012
+
+28
+
+Fassung gemäss Regierungsratsbeschluss vom 11. Dezember 2012, A 2012, 1916; in Kraft seit 1. Januar 2013
