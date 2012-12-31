@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/110835/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/110860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -526,14 +526,14 @@ oder bei den Massnahmen für besonders belastete Gemeinden finanzielle Einbussen
 Differenz während einer Übergangszeit von höchstens zehn Jahren ganz oder teilweise aus. Er kann
 durch Verordnung bestimmen, dass die Beiträge mit zunehmender Dauer der Übergangsfrist reduziert
 werden. [Fassung vom 1. 2. 2011]
-2 Zusammenlegungswilligen Gemeinden kann der Regierungsrat für die Vorbereitung und Umsetzung
+2 Zusammenlegungswilligen Gemeinden kann der Regierungsrat für die Vorbereitung, für
 
-projektbezogene Zuschüsse von bis zu 50 000 Franken ausrichten. Sein Beschluss ist kantonal
-letztinstanzlich. [Fassung vom 10. 4. 2008]
+Informationsmassnahmen und für die Umsetzung projektbezogene Zuschüsse von bis zu 70 000 Franken
+ausrichten. [Fassung vom 23. 9. 2012]
 3 Sind am Zusammenschluss mehr als zwei Gemeinden beteiligt, so erhöht sich der Zuschuss um
 
-maximal 10 000 Franken pro zusätzliche Gemeinde, höchstens aber auf 100 000 Franken. [Eingefügt am
-25. 11. 2004]
+maximal 10 000 Franken pro zusätzliche Gemeinde, höchstens aber auf 120 000 Franken. [Fassung vom
+23. 9. 2012]
 
 Art. 35 [Fassung vom 1. 2. 2011]
 Verweigerung von Zuschüssen
@@ -548,6 +548,18 @@ Bruttoverschuldungsanteil und das Eigenkapital bzw. der Bilanzfehlbetrag pro Kop
 3 Gemeinden mit einem HEI von mindestens 120 werden die geografisch-topografischen Zuschüsse
 
 gekürzt. Der Regierungsrat legt den Umfang der Kürzung durch Verordnung fest.
+Art. 35a [Eingefügt am 23. 9. 2012]
+Kürzung von Leistungen
+1 Der Regierungsrat kann gegenüber Gemeinden, welche sich der Aufnahme von Fusionsabklärungen
+
+oder einem Gemeindezusammenschluss widersetzen, Leistungen nach diesem Gesetz kürzen, wenn die
+betreffenden Gemeinden nach dem Zusammenschluss voraussichtlich weniger Leistungen nach diesem
+Gesetz beanspruchen würden.
+2 Er kann Leistungen gegenüber der sich dem Zusammenschluss widersetzenden Gemeinde höchstens
+
+im Umfang der voraussichtlichen Minderbeanspruchung kürzen.
+3 Ausgenommen von Kürzungen gemäss Absatz 1 sind Leistungen nach Artikel 10 (Disparitätenabbau).
+
 Art. 36
 Korrektur von Zuschüssen, Ausgleichsleistungen und Gemeindeanteilen [Fassung vom 1. 2. 2011]
 1 Zuschüsse, die in Verletzung von Rechtsvorschriften oder auf Grund eines unrichtig oder unvollständig
@@ -593,6 +605,7 @@ Zeitpunkt der Auszahlung ein Vergütungszins geschuldet.
 3 Es gelten die gleichen Zinssätze wie bei Verzugs- und Vergütungszinsen auf Steuerbeträgen.
 
 VII. Übergangs- und Schlussbestimmungen
+
 1. Steuerbelastungsverschiebung
 Art. 40
 Zweck
@@ -601,7 +614,6 @@ Gemeinden an den Kanton als Ausgleich für neu vom Kanton übernommene Aufgaben 
 Rahmen der Aufgabenteilung zwischen Kanton und Gemeinden.
 Art. 41
 Grundsätze
-
 1 Die Steuerbelastungsverschiebung von den Gemeinden an den Kanton darf für die Steuerpflichtigen
 
 nicht zu einer Erhöhung der Steuerbelastung führen.
@@ -745,6 +757,7 @@ im siebten Jahr zu 25 Prozent.
 
 3. Verschiedene Bestimmungen
 Art. 49
+
 Mittel des bisherigen Finanzausgleichsfonds
 1 Bei Inkrafttreten dieses Gesetzes werden die Mittel des Finanzausgleichsfonds gemäss Artikel 7 des
 
@@ -850,11 +863,11 @@ die Abstufung der Beiträge gemäss Artikel 34. [Eingefügt am 1. 2. 2011]
 Art. 53
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
-
 1. Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in Zivil- und Strafsachen
 (GOG) [Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
 Staatsanwaltschaft; BSG 161.1]:
-2. Kulturförderungsgesetz vom 11. Februar 1975 (KFG) [BSG 423.11]:
+2. Kulturförderungsgesetz vom 11. Februar 1975 (KFG) [Aufgehoben durch Kantonales
+Kulturförderungsgesetz vom 12. 6. 2012, BSG 423.11]:
 3. Naturschutzgesetz vom 15. September 1992 [BSG 426.11]:
 4. Gesetz vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) [BSG 430.250]:
 5. Gesetz vom 23. Mai 1989 über Beiträge an Schiessanlagen und an das ausserdienstliche
@@ -890,6 +903,7 @@ Art. 55
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 27. November 2000
+
 Im Namen des Grossen Rates
 Die Präsidentin: Keller-Beutler
 Der Staatsschreiber: Nuspliger
@@ -899,7 +913,6 @@ Die Artikel 40 bis 44, 52 und 53 Ziff. 6
 Auf den 1. Januar 2002:
 Alle übrigen Artikel
 Anhang I
-
 A Disparitätenabbau (Art. 10)
 DA =
 
@@ -924,7 +937,7 @@ WB
 = Wohnbevölkerung
 
 B Mindestausstattung (Art. 11)
-MA = [(mhEpK x MAP) – (hEpK + DApK] x WB
+MA = [(mhEpK x MAP) – (hEpK + DApK)] x WB
 
 MA
 
@@ -983,11 +996,15 @@ GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 25
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
 H Lastenausgleich Sozialversicherung AHV (Art. 26) ... [Aufgehoben am 28. 11. 2006]
+
 I Lastenausgleich Sozialversicherung IV (Art. 27) ... [Aufgehoben am 28. 11. 2006]
 K Lastenausgleich Sozialversicherung EL (Art. 28)
 GA =
 
 GSGn
+
+x WBG
+
 WBGn
 
 GA
@@ -998,9 +1015,6 @@ GSGn = Gesamtsumme aller Gemeinden gemäss Artikel 28
 WBGn = Wohnbevölkerung aller Gemeinden
 WBG = Wohnbevölkerung der Gemeinde
 L Lastenausgleich öffentlicher Verkehr (Art. 29)
-
-x WBG
-
 GA = (
 
 GSGn x 0,67
@@ -1092,6 +1106,7 @@ Anhang II
 27.11.2000 G
 BAG 01–48, in Kraft am 1. 10. 2001 (Art. 40 bis 44, Art. 52 und 53 Ziff. 6), alle übrigen Artikel treten am 1.
 1. 2002 in Kraft
+
 Änderungen
 25.6.2003 G
 über den Straf- und Massnahmenvollzug, BAG 04–25 (Art. 92), in Kraft am 1. 7. 2004
@@ -1102,7 +1117,6 @@ zum BG über die Alters- und Hinterlassenenversicherung, BAG 07–84 (II.), in K
 Übergangsbestimmung
 Im Jahr des Inkrafttretens dieser Änderung hat die Gesamtheit der Einwohnergemeinden ihren Anteil an
 den vom Kanton Bern an den Bund zu entrichtenden Beitrag an die Alters- und
-
 Hinterlassenenversicherung für das verflossene Kalenderjahr noch nach bisherigem Recht zu leisten.
 28.11.2006 EG
 zum BG über die Invalidenversicherung, BAG 07–85 (II.), in Kraft am 1. 1. 2008
@@ -1146,6 +1160,7 @@ Ziffer 9 erstattet. Die Differenzzahlungen werden aus dem Fonds für Sonderfäll
 dem Referenzzustand gemäss Ziffer 8 beträgt 3,0 Steueranlagezehntel. Die Zahlungen für die
 Begrenzung der maximalen Entlastung während fünf Jahren werden gemäss Ziffer 9 dem Fonds
 für Sonderfälle gutgeschrieben.
+
 8. Der Referenzzustand entspricht dem Durchschnitt der finanziellen Gegebenheiten der drei der
 Inkraftsetzung der vorliegenden Änderung vorangegangenen Jahre. Die Belastung
 beziehungsweise Entlastung wird errechnet, indem dem Referenzzustand die sich aufgrund der
@@ -1196,3 +1211,5 @@ die übrigen Änderungen.
 
 3. Dieser Beschluss ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar
 1993 (PuG) [BSG 103.1] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+23.9.2012 G
+Gemeindegesetz, BAG 12–83 (II.), in Kraft am 1. 1. 2013

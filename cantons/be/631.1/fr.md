@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/110835/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/110860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -546,13 +546,11 @@ période transitoire de dix ans au plus. Il peut décider par voie d'ordonnance 
 de la période transitoire entraîne la réduction du montant de la compensation. [Teneur du 1. 2. 2011]
 2 Le Conseil-exécutif peut verser aux communes désireuses de fusionner des prestations
 
-complémentaires d'un montant allant jusqu'à 50 000 francs pour la préparation et la mise en oeuvre des
-projets. Il statue en qualité de dernière instance cantonale. [Teneur du 10. 4. 2008]
+complémentaires d'un montant allant jusqu'à 70 000 francs pour la préparation, des mesures d'information
+et la mise en œuvre des projets. [Teneur du 23. 9. 2012]
 3 En cas de fusion de plus de deux communes, la prestation complémentaire est majorée de 10 000
 
-francs au plus par commune supplémentaire, mais de 100 000 francs au maximum. [Introduit le 25. 11.
-2004]
-
+francs au plus par commune supplémentaire, mais de 120 000 francs au maximum. [Teneur du 23. 9. 2012]
 Art. 35 [Teneur du 1. 2. 2011]
 Refus d'octroyer des prestations complémentaires
 1 Le Conseil-exécutif peut refuser d'octroyer la totalité ou une partie des prestations complémentaires
@@ -566,6 +564,18 @@ rapport aux revenus et la fortune nette ou le découvert du bilan par habitant.
 3 Les communes dont l'IRH est supérieur ou égal à 120 bénéficient de prestations complémentaires géo-
 
 topographiques réduites. Le Conseil-exécutif fixe l'étendue de la réduction par voie d‘ordonnance.
+Art. 35a [Introduit le 23. 9. 2012]
+Réduction de prestations
+1 Le Conseil-exécutif peut réduire les prestations dues en vertu de la présente loi aux communes qui
+
+refusent d'entreprendre l'étude préliminaire à une fusion ou s'opposent à une fusion lorsque les prestations
+en faveur de ces communes seraient probablement inférieures suite à une fusion.
+2 Il ne peut réduire les prestations versées à une commune qui s'oppose à une fusion qu'à hauteur de la
+
+diminution du droit aux prestations prévisible en cas de fusion.
+3 Les mesures prévues à l'alinéa1 ne touchent pas les prestations octroyées conformément à l'article 10
+
+(réduction des disparités).
 Art. 36
 Correction des prestations complémentaires, des prestations compensatoires et des parts des communes
 [Teneur du 1. 2. 2011]
@@ -594,6 +604,7 @@ la présente loi ne déclare le Conseil-exécutif compétent.
 Art. 38
 Prescription
 1 Les créances fondées sur la présente loi se prescrivent par cinq ans à compter de leur naissance.
+
 2 Le droit au remboursement se prescrit par un an à compter du jour où l'autorité de décision a eu
 
 connaissance des motifs de ce droit, mais dans tous les cas par dix ans à compter de sa naissance.
@@ -605,7 +616,6 @@ Exigibilité et paiement d'intérêts
 1 Un intérêt moratoire est dû en cas de retard dans le paiement des obligations que la présente loi impose
 
 au canton et aux communes.
-
 2 Si le canton ou une commune doivent rembourser une somme, une bonification d'intérêt est calculée sur
 
 ladite somme pour la période écoulée depuis le paiement de la prestation.
@@ -654,6 +664,7 @@ et la clôture des comptes de l'année d'entrée en vigueur.
 
 charges de centre ne fait partie intégrante du transfert de la charge fiscale qu'à raison de 50 pour cent.
 Art. 44
+
 Nouvelle base d'imposition communale
 1 A la date d'entrée en vigueur de la présente loi, les communes réduisent leur quotité d'impôt par rapport
 
@@ -666,7 +677,6 @@ théorique d'imposition.
 3 Le conseil communal est compétent pour arrêter la quotité d'impôt et le budget pour autant que la
 
 nouvelle quotité d'impôt n'excède pas la base théorique d'imposition conformément au 2e alinéa.
-
 4 Une nouvelle quotité d'impôt supérieure à la base théorique d'imposition doit être présentée comme une
 
 hausse communale d'impôts et soumise au vote des citoyens et citoyennes de la commune.
@@ -730,6 +740,7 @@ l'entrée en vigueur de la présente loi.
 
 d'impôt de la commune le produit obtenu en multipliant le rendement des impôts communaux par la quotité
 d'impôt.
+
 Art. 48
 Echelonnement
 1 Les prestations relevant de la réglementation des cas spéciaux sont perçues selon les pourcentages
@@ -822,6 +833,7 @@ Anciennes bases de calcul de la péréquation financière
 Le service compétent de la Direction des finances détermine encore les bases de calcul en vertu des
 dispositions des articles 2, 3, 4 et 17 de la loi du 9 décembre 1991 sur la péréquation financière (LPFin)
 pendant les trois années qui suivent l'entrée en vigueur de la présente loi.
+
 Art. 52
 Ordonnances du Conseil-exécutif
 Le Conseil-exécutif édicte par voie d'ordonnance les dispositions d'exécution nécessaires à l'application
@@ -880,7 +892,8 @@ Modification de textes législatifs
 Les textes législatifs suivants sont modifiés:
 1. Loi du 14 mars 1995 sur l'organisation des juridictions civile et pénale (LOJ) [Abrogée par L du 11.
 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1]:
-2. Loi du 11 février 1975 sur l'encouragement des activités culturelles (LEAC) [RSB 423.11]:
+2. Loi du 11 février 1975 sur l'encouragement des activités culturelles (LEAC) [Abrogée par L du 12.
+6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB 423.11]:
 3. Loi du 15 septembre 1992 sur la protection de la nature [RSB 426.11]:
 4. Loi du 20 janvier 1993 sur le statut du personnel enseignant (LSE) [RSB 430.250]:
 5. Loi du 23 mai 1989 sur les subventions versées pour les installations de tir et pour le tir hors
@@ -901,12 +914,12 @@ ROB 05–141]:
 14. Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse,
 survivants et invalidité (LPCC) [Abrogée par L du 27. 11. 2008 portant introduction de la loi fédérale
 sur les prestations complémentaires à l'AVS et à l'AI (LiLPC); RSB 841.31]:
+
 15. Loi du 12 février 1990 sur l'encouragement du tourisme (LET) [Abrogée par L du 20. 6. 2005 sur le
 développement du tourisme (LDT); RSB 935.211]:
 Art. 54
 Abrogation de textes législatifs
 Les textes législatifs suivants sont abrogés:
-
 1. loi du 9 décembre 1991 sur la péréquation financière (RSB 631.1),
 2. loi du 18 mars 1997 portant introduction de la loi fédérale sur les allocations familiales dans
 l'agriculture (RSB 917.14),
@@ -950,7 +963,7 @@ PR
 = Population résidante
 
 B Dotation minimale (art. 11)
-DM = [(mRHpH x DMP) – (RHpH + RDpH] x PR
+DM = [(mRHpH x DMP) – (RHpH + RDpH)] x PR
 
 DM
 
@@ -978,6 +991,7 @@ prestations compensatoires versées par les communes de l'agglomération de Bern
 1. 2. 2011]
 
 D Indemnisation forfaitaire des charges de centre urbain de la commune de Bienne (art. 16);
+
 prestations compensatoires versées par les communes de l'agglomération de Bienne ... [Abrogée le
 1. 2. 2011]
 
@@ -986,7 +1000,6 @@ prestations compensatoires versées par les communes de l'agglomération de Thou
 1. 2. 2011]
 
 F Compensation des charges «traitements du corps enseignant» (art. 24) [Teneur du 1. 2. 2011]
-
 PCo =
 
 SCos
@@ -1076,9 +1089,6 @@ M Compensation des charges «allocations familiales» (art. 29a) [Introduite le 
 PCo =
 
 SCos
-
-x PRCo
-
 PRCos
 
 PCo
@@ -1090,19 +1100,23 @@ SCos
 = Somme de l'ensemble des communes selon l'article 29a
 
 PRCos = Population résidante de l'ensemble des communes
+
+x PRCo
+
 PRCo = Population résidante de la commune
 N Compensation des charges «nouvelle répartition des tâches» (art. 29b) [Introduite le 1. 2. 2011]
 Solde en faveur du canton
 PCo =
 
 STCan
+
+x PRCo
+
 PRCos
 
 PCo
 
 = Part de la commune en francs
-
-x PRCo
 
 STCan = Solde total en faveur du canton selon l'article 29a
 PRCos = Population résidante de l'ensemble des communes
@@ -1150,6 +1164,7 @@ et à l'AI (LiLPC); en vigueur dès le 1. 1. 2010
 1.2.2011 L
 ROB 11–105; en vigueur dès le 1. 1. 2012 et le 1. 8. 2012
 Dispositions transitoires
+
 1. Les dispositions transitoires qui suivent ont pour but de compenser les transferts de charges
 entre le canton et les communes résultant de nouvelles répartitions des tâches et des charges
 qui sont intervenus depuis le 1er janvier 2002 jusqu'à l'entrée en vigueur de la présente
@@ -1159,7 +1174,6 @@ de charges prévus au budget de l'année de l'entrée en vigueur de la présente
 audition des groupements d'intérêts des communes, le Conseil-exécutif fixe, en qualité de
 dernière instance cantonale, le montant déterminant avant le milieu de l'année précédant l'entrée
 en vigueur de la présente modification.
-
 3. Après audition des groupements d'intérêts des communes, le Conseil-exécutif peut, en qualité de
 dernière instance cantonale, dans un délai de trois ans suivant l'entrée en vigueur de la présente
 modification, augmenter ou réduire le montant déterminant afin de corriger les éventuelles
@@ -1214,10 +1228,10 @@ conseil communal est compétent pour fixer la quotité d'impôt et le budget.
 ne constituent pas un transfert de charges et ne sont par conséquent pas prises en compte dans
 le bilan global.
 Entrée en vigueur de la modification du 1er février 2011 de la loi du 27 novembre 2000 sur la
+
 péréquation financière et la compensation des charges (LPFC) (ACE no 2206 du 21.12.2011) – ROB
 12–11
 1. L'arrêté du Conseil-exécutif no 1790 du 26 octobre 2011 est abrogé.
-
 2. La modification de la loi du 27 novembre 2000 sur la péréquation financière et la compensation
 des charges (LPFC; RSB 631.1), adoptée par le Grand Conseil le 1er février 2011, entre en
 vigueur comme suit:
@@ -1226,6 +1240,7 @@ section I: articles 24 à 24f et annexe I, lettre F, section II: chiffre 1, arti
 chiffre 2 et chiffre 3,
 b. le 1er janvier 2012:
 les autres modifications.
-
 3. Le présent arrêté est publié en application des articles 7 et 8 de la loi du 18 janvier 1993 sur les
 publications officielles (LPO) [RSB 103.1] (publication extraordinaire).
+23.9.2012 L
+ROB 12–83 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2013
