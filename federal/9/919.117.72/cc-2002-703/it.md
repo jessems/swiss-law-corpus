@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20120701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 1° luglio 2012)
+del 30 ottobre 2002 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -338,20 +338,22 @@ l’utilizzazione dei contributi.
 
 un’organizzazione di categoria o un’organizzazione di produttori riduce
 l’importo dei contributi dei suoi membri durante la durata di validità dell’obbligo
-contributivo dei non membri, il contributo dei non membri è ridotto in modo corrispondente. L’organizzazione informa il Dipartimento federale dell’economia sulle
-modifiche dei contributi. Il Dipartimento federale dell’economia adegua l’allegato in
-modo corrispondente. 6
+contributivo dei non membri, il contributo dei non membri è ridotto in modo corrispondente. L’organizzazione informa il Dipartimento federale dell’economia, della
+formazione e della ricerca (DEFR)6 sulle modifiche dei contributi. Il DEFR adegua
+l’allegato in modo corrispondente. 7
 
-3 Essi non devono in alcun caso essere destinati al finanziamento di misure i cui
-
-benefici sono riservati ai membri delle organizzazioni di categoria e delle organizzazioni di produttori.
 4
 5
 6
 
+7
+
 Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6465).
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5581).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5581).
 
@@ -361,10 +363,13 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 
 Agricoltura
 
+3 Essi non devono in alcun caso essere destinati al finanziamento di misure i cui
+
+benefici sono riservati ai membri delle organizzazioni di categoria e delle organizzazioni di produttori.
 4 Le organizzazioni di categoria e le organizzazioni di produttori affidano a un
 
 organo di revisione indipendente il controllo della corretta utilizzazione dei contributi dei non membri. I risultati del controllo sono parte integrante del rapporto di cui
-all’articolo 13.7
+all’articolo 13.8
 Art. 12
 
 Esecuzione delle misure
@@ -387,8 +392,7 @@ Obbligo di rendere conto
 
 Le organizzazioni di categoria e le organizzazioni di produttori, le cui misure di
 solidarietà beneficiano di un’estensione, sono tenute a presentare ogni anno un
-rapporto al Dipartimento federale dell’economia sull’esecuzione e l’efficacia delle
-misure.
+rapporto al DEFR sull’esecuzione e l’efficacia delle misure.
 Art. 14
 
 Trasmissione di dati
@@ -404,16 +408,11 @@ Art. 15
 
 Diritto previgente: abrogazione del
 
-L’ordinanza del 7 dicembre 19988 concernente le organizzazioni di categoria e le
+L’ordinanza del 7 dicembre 19989 concernente le organizzazioni di categoria e le
 organizzazioni di produttori è abrogata.
-Art. 16
 
-Disposizioni transitorie
-
-Il nuovo diritto si applica alle domande pendenti al momento dell’entrata in vigore
-della presente ordinanza.
-7
 8
+9
 
 6
 
@@ -423,9 +422,15 @@ Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 201
 
 O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
-Art. 17
+Art. 16
 
 919.117.72
+
+Disposizioni transitorie
+
+Il nuovo diritto si applica alle domande pendenti al momento dell’entrata in vigore
+della presente ordinanza.
+Art. 17
 
 Entrata in vigore
 
@@ -437,7 +442,7 @@ La presente ordinanza entra in vigore il 1º gennaio 2003.
 
 Agricoltura
 
-Allegato 19
+Allegato 110
 (art. 10)
 
 A. Organizzazione di categoria del Gruyère
@@ -485,7 +490,7 @@ categoria del Gruyère e le cui partite, in base alle medie semestrali (media po
 quanto concerne il tenore d’acqua, di materia grassa o di sale, devono pagare i
 seguenti importi.
 
-9
+10
 
 8
 
@@ -585,7 +590,7 @@ valorizzatori di latte che non sono membri dell’Interprofessione Latte (IP Lat
 2. Definizioni
 a.
 
-Organizzazione di produttori: organizzazione secondo l’articolo 4 dell’ordinanza del 10 novembre 200410 concernente l’abbandono del contingentamento lattiero, in vigore fino al 30 aprile 2009.
+Organizzazione di produttori: organizzazione secondo l’articolo 4 dell’ordinanza del 10 novembre 200411 concernente l’abbandono del contingentamento lattiero, in vigore fino al 30 aprile 2009.
 
 b.
 
@@ -598,16 +603,16 @@ crudo.
 
 d.
 
-Valorizzatore di latte: valorizzatore di latte secondo l’articolo 4 dell’ordinanza del 7 dicembre 199811 sulla terminologia agricola.
+Valorizzatore di latte: valorizzatore di latte secondo l’articolo 4 dell’ordinanza del 7 dicembre 199812 sulla terminologia agricola.
 
 3. Contratto di acquisto di latte
 3.1 I contratti di acquisto di latte secondo l’articolo 36b capoverso 2 della legge del
-29 aprile 199812 sull’agricoltura (LAgr) stipulati dai produttori di latte con un valorizzatore di latte, un’organizzazione di produttori o una comunità di produttori
+29 aprile 199813 sull’agricoltura (LAgr) stipulati dai produttori di latte con un valorizzatore di latte, un’organizzazione di produttori o una comunità di produttori
 devono:
 
-10
 11
 12
+13
 
 10
 
@@ -744,7 +749,7 @@ L’obbligo per i non membri di rispettare le disposizioni è applicabile fino a
 O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
-Allegato 213
+Allegato 214
 (art. 11)
 
 A. Organizzazione di produttori Produttori Svizzeri di Latte
@@ -793,7 +798,7 @@ i quantitativi di latte che i produttori hanno venduto agli addetti alla valoriz
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2015.
 
-13
+14
 
 Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dai n. I delle O del
 25 feb. 2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883), del 25 mag. 2011
@@ -829,7 +834,7 @@ d.
 2. Utilizzazione dei contributi
 I contributi versati conformemente al numero 1 devono essere impiegati nel settore
 marketing/comunicazione per l’agricoltura svizzera secondo l’articolo 1
-dell’ordinanza del 7 dicembre 199814 sulla promozione dello smercio.
+dell’ordinanza del 7 dicembre 199815 sulla promozione dello smercio.
 3. Trasmissione di dati
 L’Ufficio federale trasmette su richiesta all’USC gli indirizzi dei detentori di animali
 nonché i rispettivi effettivi di bestiame.
@@ -851,7 +856,7 @@ b.
 1. Soltanto gli acquirenti che detengono almeno 500 galline da allevamento delle
 razze ovaiole o 500 galline ovaiole soggiacciono all’obbligo contributivo.
 
-14
+15
 
 14
 
@@ -1052,7 +1057,7 @@ iscritta nel catasto viticolo. A questo scopo è determinante la superficie iscr
 catasto viticolo dell’anno che precede la riscossione.
 1.2 I vinificatori che non sono membri devono versare allʼInterprofessione della vite
 e del vino svizzeri, quale organizzazione di categoria ai sensi dell’articolo 2 capoverso 2, un contributo annuale di 0,55 centesimi per chilogrammo di uva incantinata.
-A questo scopo è determinante la dichiarazione di incantinamento di cui all’articolo 29 capoverso 6 dell’ordinanza del 14 novembre 200715 sul vino presentata
+A questo scopo è determinante la dichiarazione di incantinamento di cui all’articolo 29 capoverso 6 dell’ordinanza del 14 novembre 200716 sul vino presentata
 nell’anno che precede la riscossione.
 1.3 I non membri sono esentati dall’obbligo contributivo se il Cantone, un’organizzazione di categoria o un’organizzazione cantonale riscuote contributi d’incentivazione in base alle proprie disposizioni presso tutti gli attori e si prende a carico i
 contributi dei non membri.
@@ -1076,7 +1081,7 @@ della vendemmia trasmettono all’Interprofessione della vite e del vino svizzer
 organizzazioni di categoria cantonali o sovracantonali che sono suoi membri gli
 indirizzi dei produttori e dei vinificatori.
 
-15
+16
 
 18
 
