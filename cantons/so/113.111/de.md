@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.111"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/3876/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/4069/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15334"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die politischen Rechte
 
 (GpR)
 
-Vom 22.09.1996 (Stand 01.01.2009)
+Vom 22.09.1996 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -55,13 +55,13 @@ beschliesst:
 
 ###### § 4 II. Ausschluss
 
-<sup>1</sup> Von der Stimmfähigkeit ist ausgeschlossen, wer wegen Geisteskrankheit oder Geistesschwäche entmündigt wurde (Art. 369 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907)[^3].
+<sup>1</sup> Von der Stimmfähigkeit ist ausgeschlossen, wer wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird.\*
 
 ## 2.2. Die Stimmberechtigung
 
 ###### § 5 I. Allgemeine Regelung
 
-<sup>1</sup> Stimmberechtigt sind Stimmfähige, die tatsächlich am Orte wohnen und nicht anderswo im Stimmregister eingetragen sind:[^4]\*
+<sup>1</sup> Stimmberechtigt sind Stimmfähige, die tatsächlich am Orte wohnen und nicht anderswo im Stimmregister eingetragen sind:[^3]\*
 
 - a) in der Einwohnergemeinde: Schweizer und Schweizerinnen, die ihre Schriften hinterlegt haben sowie niedergelassene Ausländer und Ausländerinnen, denen die Einwohnergemeinde das Stimmrecht gewährt hat;
 - b) in der Bürgergemeinde: Ortsbürger und Ortsbürgerinnen, die sich angemeldet haben;
@@ -768,7 +768,7 @@ beschliesst:
 
 ###### § 97<sup>bis</sup>\* Stimmen für Verstorbene und Weggezogene
 
-<sup>1</sup> Stimmen für Kandidaten und Kandidatinnen, deren Wählbarkeit nach dem Anmeldeverfahren infolge Tod oder Wegzug entfällt, werden als Kandidatenstimmen gezählt.[^5]
+<sup>1</sup> Stimmen für Kandidaten und Kandidatinnen, deren Wählbarkeit nach dem Anmeldeverfahren infolge Tod oder Wegzug entfällt, werden als Kandidatenstimmen gezählt.[^4]
 
 ###### § 98 V. Protokolle-, Wahl- und Stimmzettelpakete
 
@@ -1123,13 +1123,13 @@ beschliesst:
 
 <sup>2</sup> Gültige Globalbudgetinitiativen sind auch dann auszuformulieren, wenn der Kantonsrat sie ablehnt. Dieser ist an das Ziel des Begehrens gebunden. Er sorgt für ein ausgewogenes Leistungsverhältnis innerhalb des Staatshaushalts und kann die Leistungen in anderen Bereichen anpassen.
 
-<sup>3</sup> Der Kantonsrat kann in seiner Vorlage an das Volk Antrag auf Änderung des Steuerfusses stellen. Der Zuschlag gilt für die ganze Dauer des Globalbudgets. Die Kompetenz des Kantonsrates zur Erhebung von Zuschlägen gemäss § 5 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern[^6] wird davon nicht betroffen.
+<sup>3</sup> Der Kantonsrat kann in seiner Vorlage an das Volk Antrag auf Änderung des Steuerfusses stellen. Der Zuschlag gilt für die ganze Dauer des Globalbudgets. Die Kompetenz des Kantonsrates zur Erhebung von Zuschlägen gemäss § 5 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern[^5] wird davon nicht betroffen.
 
 <sup>4</sup> Die §§ 128 - 142 finden sinngemäss Anwendung.
 
 ###### § 143\* Volksauftrag 1. Gegenstand
 
-<sup>1</sup> Der Volksauftrag nach Artikel 34 Kantonsverfassung[^7] kann alles betreffen, was Gegenstand eines Auftrags nach § 35 des Kantonsratsgesetzes[^8] sein kann, insbesondere alle Fragen der Rechtsetzung und der politischen Planung. Wirkung und Verfahren im Kantonsrat richten sich nach dem Kantonsratsgesetz und dem Geschäftsreglement des Kantonsrates.
+<sup>1</sup> Der Volksauftrag nach Artikel 34 Kantonsverfassung[^6] kann alles betreffen, was Gegenstand eines Auftrags nach § 35 des Kantonsratsgesetzes[^7] sein kann, insbesondere alle Fragen der Rechtsetzung und der politischen Planung. Wirkung und Verfahren im Kantonsrat richten sich nach dem Kantonsratsgesetz und dem Geschäftsreglement des Kantonsrates.
 
 <sup>2</sup> Der Volksauftrag muss sich auf ein einheitliches Sachgebiet beziehen.
 
@@ -1290,7 +1290,7 @@ beschliesst:
 
 <sup>4</sup> Auf querulatorische oder missbräuchliche Beschwerden wird nicht eingetreten.
 
-<sup>5</sup> Im übrigen richtet sich das Verfahren nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^9]und des Gemeindegesetzes vom 16. Februar 1992[^10].
+<sup>5</sup> Im übrigen richtet sich das Verfahren nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^8]und des Gemeindegesetzes vom 16. Februar 1992[^9].
 
 ###### § 162<sup>bis</sup>\* Verfahren bei Beschwerden an das Verwaltungsgericht
 
@@ -1360,7 +1360,7 @@ wer den Anordnungen des Wahlbüros nicht unverzüglich Folge leistet.
 
 ###### § 171 III. Strafbestimmungen des Bundesrechts
 
-<sup>1</sup> Die weitergehenden Strafbestimmungen des Bundesrechts sind anwendbar (Art. 279 ff. des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937)[^11].
+<sup>1</sup> Die weitergehenden Strafbestimmungen des Bundesrechts sind anwendbar (Art. 279 ff. des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937)[^10].
 
 # 18. Schlussbestimmungen
 
@@ -1372,8 +1372,8 @@ wer den Anordnungen des Wahlbüros nicht unverzüglich Folge leistet.
 
 <sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-- a) das Gesetz über Abstimmungen und Wahlen vom 2. März 1980;[^12]
-- b) die Verordnung über die Ausübung der Volksrechte vom 28. September 1987;[^13]
+- a) das Gesetz über Abstimmungen und Wahlen vom 2. März 1980;[^11]
+- b) die Verordnung über die Ausübung der Volksrechte vom 28. September 1987;[^12]
 - c) alle übrigen, mit diesem Gesetz in Widerspruch stehenden kantonalen und kommunalen Vorschriften.
 
 ###### § 174 III. Inkrafttreten
@@ -1448,12 +1448,14 @@ GS 93, 1060
 | 29.10.2008 | 01.01.2009 | § 157 Abs. 1 | geändert | - |
 | 29.10.2008 | 01.01.2009 | § 167 Abs. 1 | geändert | - |
 | 29.10.2008 | 01.01.2009 | § 167 Abs. 2 | geändert | - |
+| 25.01.2012 | 01.01.2013 | § 4 Abs. 1 | geändert | GS 2012, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.09.1996 | 01.01.1997 | Erstfassung | GS 93, 1060 |
+| § 4 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 5 Abs. 1 | 26.01.2005 | 01.06.2005 | geändert | - |
 | § 23<sup>bis</sup> | 06.12.2006 | 01.05.2007 | eingefügt | - |
 | § 28<sup>bis</sup> | 28.01.2004 | 01.08.2004 | eingefügt | - |
@@ -1514,14 +1516,13 @@ GS 93, 1060
 
 [^1]: BGS 111.1.
 [^2]: Bezeichnung im ganzen Erlass Fassung vom 03.09.2003 (WoV-Gesetz).
-[^3]: SR 210.
-[^4]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^5]: Gilt nicht für Nationalratswahlen (s. § 1 GpR).
-[^6]: BGS 614.11.
-[^7]: BGS 111.1.
-[^8]: BGS 121.1.
-[^9]: BGS 124.11.
-[^10]: BGS 131.1.
-[^11]: SR 311.0.
-[^12]: GS 88, 349 (BGS 113.111).
-[^13]: GS 90, 967 (BGS 113.21).
+[^3]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^4]: Gilt nicht für Nationalratswahlen (s. § 1 GpR).
+[^5]: BGS 614.11.
+[^6]: BGS 111.1.
+[^7]: BGS 121.1.
+[^8]: BGS 124.11.
+[^9]: BGS 131.1.
+[^10]: SR 311.0.
+[^11]: GS 88, 349 (BGS 113.111).
+[^12]: GS 90, 967 (BGS 113.21).
