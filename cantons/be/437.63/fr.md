@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "437.63"
 title: "Sportfondsverordnung"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/113260/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/113269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20938"
 format: "pdf"
 ---
@@ -13,29 +13,39 @@ format: "pdf"
 24 mars 2010
 
 Ordonnance
-sur le Fonds du sport
+sur le Fonds du sport (OFSp) [Teneur du 18. 12. 2013]
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36, 37, 53 et 75 de la loi du 4 mai 1993 sur les loteries [RSB 935.52],
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 
-Art. 1
+Art. 1 [Teneur du 19. 9. 2012]
 Objet
-La présente ordonnance règle le placement, la gestion ainsi que l'affectation des ressources du Fonds du
-sport.
+1 La présente ordonnance règle le placement, la gestion ainsi que l'affectation des ressources du Fonds
+
+du sport.
+2 Les dispositions qu'elle contient s'appliquent en complément de la loi sur les loteries (LLot) et de
+
+l'ordonnance du 20 octobre 2004 sur les loteries (OL) [RSB 935.520].
 Art. 2
 Placement
 1 Les ressources du Fonds du sport sont placées par l'Administration des finances.
 2 Les avoirs bénéficient du taux d'intérêt pratiqué par la Banque cantonale bernoise dans le canton de
 
-Berne pour les comptes courants, majoré de deux points de pourcentage. Si le Fonds présente un solde
+Berne pour les comptes courants, majoré d'un demi-point de pourcentage. Si le Fonds présente un solde
 négatif, des intérêts passifs sont dus conformément au taux d'intérêt pratiqué par la Banque cantonale
-bernoise dans le canton de Berne pour les comptes courants de crédit.
+bernoise dans le canton de Berne pour les comptes courants de crédit. [Teneur du 19. 9. 2012]
 Art. 3
 Gestion
 1 La Direction de la police et des affaires militaires (POM) gère le Fonds du sport.
-2 Les frais d'administration sont à la charge du Fonds du sport.
+2 Les frais d'administration sont à la charge du Fonds du sport. Ils sont approuvés par le Conseil-exécutif
 
+et le Grand Conseil dans le cadre des comptes annuels. [Teneur du 19. 9. 2012]
+3 Afin de garantir une pratique unifiée et égalitaire en matière d'octroi de subventions, la Direction de la
+
+police et des affaires militaires édicte une directive réglant notamment les documents à fournir [Teneur du
+18. 12. 2013], les conditions de subvention, les bases de calcul, ainsi que les critères applicables aux
+barèmes, aux limites supérieures et aux exclusions. [Introduit le 19. 9. 2012]
 Art. 4
 Compétences financières
 1 La POM est compétente pour l'octroi de subventions dont le montant ne dépasse pas 200 000 francs.
@@ -54,16 +64,50 @@ l'autorité financièrement compétente.
 
 statut particulier du Jura bernois et sur la minorité francophone du district bilingue de Bienne (loi sur le
 statut particulier, LStP) [RSB 102.1] sont réservées.
-Art. 5
-Principe d'affectation
-Nul ne peut prétendre à l'octroi de subventions financées par le Fonds du sport.
-Art. 6
-Octroi de subventions
 
+Art. 5 [Teneur du 19. 9. 2012]
+Principes d'affectation [Teneur du 19. 9. 2012]
+1 Nul ne peut prétendre à l'octroi de subventions financées par le Fonds du sport.
+2 Les ressources du Fonds du sport sont affectées au soutien subsidiaire de projets bénéficiant
+
+directement au sport, d'utilité publique ou de bienfaisance émanant de sociétés sportives, d'associations
+sportives ou de communes du canton de Berne.
+3 L'octroi de subvention est exclu pour
+
+a
+
+les manifestations à caractère commercial,
+
+b
+
+le sport professionnel,
+
+c
+
+le sport motorisé,
+
+d
+
+le sport à risque, [Teneur du 18. 12. 2013]
+
+e
+
+le remboursement des dettes ou la rémunération de capitaux, [Teneur du 18. 12. 2013]
+
+f
+
+les entreprises ou parts de celles-ci qui en assurent l'existence. [Introduite le 18. 12. 2013]
+
+4 Les contributions issues du Fonds du sport ne peuvent pas être cumulées à d'autres contributions
+
+issues de recettes de loterie. [Introduit le 18. 12. 2013]
+Art. 6 [Teneur du 19. 9. 2012]
+Octroi de subventions
 Des subventions peuvent être octroyées
 a
 
-aux sociétés et associations sportives dont le siège se trouve dans le canton de Berne,
+aux sociétés et associations sportives cantonales bernoises dont le siège se trouve dans le
+canton de Berne ainsi qu'à leurs membres domiciliés dans le canton de Berne;
 
 b
 
@@ -71,118 +115,261 @@ aux communes du canton de Berne,
 
 c
 
-à d'autres organisations qui soutiennent le sport dans le canton de Berne.
+à d'autres organisations cantonales bernoises d'intérêt général qui soutiennent le sport dans le
+canton de Berne;
+
+d
+
+à des unités administratives cantonales qui soutiennent le sport dans le canton de Berne et dont
+les projets ou financements ponctuels d'aide initiale ne correspondent pas à une obligation de
+droit public;
+
+e
+
+aux personnes extérieures au canton qui y organisent des manifestations et des compétitions,
+conformément à l'article 11, alinéa 2.
 
 Art. 7
-Subventions pour la construction et l'entretien d'infrastructures sportives
-1. Principes
-1 Des subventions peuvent être octroyées pour la construction et l'entretien d'infrastructures sportives
+Subventions pour la construction et la remise en état d'infrastructures sportives
+1. Principes [Teneur du 19. 9. 2012]
+1 Des subventions peuvent être octroyées pour la construction et la remise en état d'infrastructures
 
-servant directement à l'exercice du sport.
+sportives situées dans le canton de Berne et servant directement à la pratique du sport. [Teneur du 19. 9.
+2012]
 2 Les infrastructures cofinancées par le Fonds du sport doivent être mises gratuitement, ou tout au plus à
 
 un prix couvrant les frais, à la disposition du public et de tous les groupes d'utilisateurs qui ne poursuivent
 aucun but lucratif.
-3 La subvention s'élève à 20 pour cent des coûts déterminants et ne doit en aucun cas dépasser deux
+3 Les infrastructures sportives dont la construction est prévue par le droit public peuvent recevoir un
 
-millions de francs par infrastructure.
+financement de la part du Fonds du sport pour des possibilités d'exploitation complémentaires sortant du
+cadre des prescriptions de droit public, en cas d'utilisation par des associations. [Teneur du 19. 9. 2012]
 4 Les coûts déterminants sont les coûts relatifs à la réalisation de parties d'infrastructures sportives
 
 servant directement à des buts sportifs.
-5 Pour les infrastructures de sport scolaire ainsi que les piscines couvertes, la subvention s'élève à dix
+5 ... [Abrogé le 19. 9. 2012]
 
-pour cent, et pour les piscines en plein air à cinq pour cent des coûts déterminants.
 Art. 8
-2. Contingentement des subventions
-1 Le total des subventions annuelles au sens de l'article 7 est limité. Le Conseil-exécutif fixe chaque
+2. Calcul des subventions, contingent, délai, interdiction d'aliéner [Teneur du 19. 9. 2012]
+1 Les barèmes de subvention des coûts pris en compte sont dégressifs. Ils sont calculés au moyen de la
 
-année un plafond sur la base des recettes du Fonds du sport.
-2 Les demandes dûment déposées sont traitées au fur et à mesure dès leur réception et les subventions
+formule figurant dans l'annexe 1. Aucune subvention de moins de 1000 francs n'est versée. [Teneur du 19.
+
+9. 2012]
+2 Le total des subventions annuelles au sens de l'article 7 est limité. Le Conseil-exécutif fixe chaque
+
+année un plafond sur la base des recettes du Fonds du sport. [Ancien alinéa 1]
+3 Les demandes dûment déposées sont traitées au fur et à mesure dès leur réception et les subventions
 
 octroyées jusqu'à concurrence du plafond fixé. Si celui-ci est atteint, l'octroi de la subvention est reporté à
-l'année suivante.
-Art. 9
+l'année suivante. [Ancien alinéa 2]
+4 Les infrastructures sportives subventionnées par le Fonds du sport ne peuvent recevoir de nouvelles
+
+subventions pour des investissements et des remises en état dans un délai de 15 ans après remise du
+décompte final au Fonds du sport. [Introduit le 19. 9. 2012]
+5 Les infrastructures sportives subventionnées ne peuvent être aliénées par les bénéficiaires pendant un
+
+délai de dix ans après remise du décompte final au Fonds du sport. [Introduit le 19. 9. 2012]
+6 Si les infrastructures sportives subventionnées sont aliénées avant l'échéance du délai, la subvention
+
+accordée doit être intégralement remboursée au Fonds, additionnée des intérêts. Le taux d'intérêt
+correspond au taux moyen de compte courant de la Banque cantonale bernoise pendant la période
+considérée. [Introduit le 19. 9. 2012]
+Art. 9 [Teneur du 19. 9. 2012]
 Subventions pour l'acquisition de matériel sportif
-1 Des subventions peuvent être octroyées pour l'acquisition et la réparation de matériel de sport mobile
+1 Des subventions peuvent être octroyées pour l'acquisition de matériel de sport mobile par des sociétés
 
-usuel et servant directement à l'exercice du sport.
-2 Aucune subvention n'est versée pour du matériel personnel ni pour du matériel de consommation
+ou associations sportives et des communes du canton de Berne.
+2 Donnent droit à une subvention le matériel usuel, impersonnel et servant directement à la pratique du
 
-courante.
-3 La subvention s'élève à 40 pour cent des coûts.
+sport ainsi que ses éléments. Aucune subvention n'est versée pour du matériel personnel ni pour du
+matériel de consommation courante.
+3 La subvention s'élève au maximum à 40 pour cent des coûts pris en compte. Certains types de matériel
 
-Art. 10
-Subventions pour des cours
-1 Des subventions peuvent être octroyées aux associations sportives pour les cours et les camps qu'elles
-
-organisent et dont elles assurent la promotion et le décompte.
-2 La subvention de 25 à 75 pour cent est versée sous la forme d'un forfait par personne dépendant de la
-
-discipline sportive et de la durée du cours. Le forfait de 15 à 100 francs tient compte de l'infrastructure
-habituellement nécessaire pour les cours.
-Art. 11
-Subventions pour les manifestations et les compétitions sportives
-1 Des subventions peuvent être versées pour l'organisation de manifestations et de compétitions
-
-sportives.
-2 La subvention forfaitaire s'élève à
-
+peuvent faire l'objet d'une limite supérieure. Aucune subvention de moins de 200 francs n'est versée.
+Art. 10 [Teneur du 19. 9. 2012]
+Subventions pour la promotion du sport
+1. Principe [Teneur du 19. 9. 2012]
+Des subventions peuvent être octroyées pour des mesures de promotion du sport entrant dans l'une des
+catégories suivantes:
 a
 
-3000 francs pour les manifestations et compétitions sportives nationales,
+promotion de la relève pour le sport de masse,
 
 b
 
-2000 francs pour les manifestations et compétitions cantonales,
+promotion de la relève pour le sport de haut niveau,
 
 c
 
-1000 francs pour les manifestations et compétitions régionales.
-
-Art. 12
-Subventions pour des mesures particulières de promotion du sport
-1 Afin de mettre en œuvre les lignes directrices et le concept du canton de Berne pour le sport, des
-
-subventions peuvent être octroyées pour des mesures particulières de promotion du sport, pour autant que
-celles-ci ne concernent pas les articles 7 à 11.
-2 La subvention couvre jusqu'à 100 pour cent des coûts.
-
-Art. 13
-Exclusion des subventions
-Aucune subvention n'est versée
-a
-
-à des fins commerciales,
-
-b
-
-pour le sport professionnel,
-
-c
-
-pour le sport motorisé ni en principe pour les disciplines sportives généralement considérées
-comme des entreprises téméraires au sens de l'article 39 de la loi fédérale du 20 mars 1981 sur
-l'assurance-accidents (LAA) [RS 832.20],
+cours,
 
 d
 
-pour rembourser des dettes ou payer un service d'intérêts.
+mesures particulières de promotion du sport.
 
-Art. 14
-Procédure
-1 Les demandes de subvention doivent être adressées à la POM au moyen des formules de demande
+Art. 10a [Introduit le 19. 9. 2012]
+2. Sport de masse
+1 Les subventions de promotion de la relève dans le sport de masse allouées à des associations sportives
 
-officielles. Les détails concernant les délais de dépôt et de traitement des demandes sont réglés par le
-service compétent de la POM.
-2 Aucune subvention n'est versée en cas de délai non respecté.
-3 Les sociétés sportives, les associations sportives et les organisations nouvellement fondées qui
+cantonales bernoises doivent être affectées, preuves à l'appui, à l'organisation d'activités sportives
+destinées à des jeunes âgés de cinq à 20 ans et domiciliés dans le canton.
+2 Le montant total des subventions dans cette catégorie est limité à un million de francs par année civile.
 
-soutiennent le sport dans le canton de Berne doivent joindre à leur dossier de demande leurs statuts, un
-procès- verbal de fondation ainsi que la liste des membres du comité.
-Art. 15
-Refus de versement
-Le versement des subventions peut être refusé par l'instance compétente si elles ont été octroyées suite à
-une demande comportant des données fausses ou mensongères.
+Le montant maximal par personne est déterminé dans la directive.
+3 Après réception de toutes les demandes entrées dans le délai prévu, le Secrétariat général de la
+
+Direction de la police et des affaires militaires détermine le montant possible par personne eu égard au
+montant maximal disponible.
+Art. 10b [Introduit le 19. 9. 2012]
+3. Sport de haut niveau
+1 Les subventions de promotion de la relève dans le sport de haut niveau allouées à des sociétés
+
+sportives cantonales bernoises doivent être affectées, preuves à l'appui, au soutien à la relève des cadres
+et aux jeunes talents âgés de cinq à 20 ans et domiciliés dans le canton.
+2 Le statut de cadre est défini par les critères figurant dans la directive.
+
+3 Le montant total des subventions dans cette catégorie est limité à deux millions de francs par année
+
+civile; la subvention maximale pour une même société est de 250 000 francs.
+4 Après réception des demandes entrées dans le délai prévu, le Secrétariat général de la Direction de la
+
+police et des affaires militaires examine l'ensemble des demandes reçues et classe les sociétés
+demanderesses selon les critères de la directive. En fonction de ce classement, il fixe le montant des
+subventions pour une durée à déterminer.
+Art. 10c [Introduit le 19. 9. 2012]
+4. Cours
+1 Des subventions pour des cours peuvent être allouées, conformément au taux de subventionnement fixé
+
+dans la directive, à des associations sportives qui organisent et assurent la promotion et le décompte de
+cours pour personnes qui dispensent des formations ou exercent une fonction dirigeante.
+2 Donnent droit à une subvention, au maximum six leçons quotidiennes de 60 minutes.
+3 Le montant des subventions dans cette catégorie est limité à 700 000 francs par année civile; la
+
+subvention maximale pour une même société est limitée proportionnellement au nombre de membres.
+Art. 10d [Introduit le 19. 9. 2012]
+5. Mesures particulières
+1 Afin de mettre en œuvre les lignes directrices et le concept du canton de Berne pour le sport, des
+
+subventions peuvent être octroyées pour des mesures particulières de promotion du sport, pour autant que
+celles-ci ne soient pas traitées aux articles 7 à 10c et 11.
+2 Les subventions complètent les moyens d'autres organismes de financement et représentent au plus 40
+
+pour cent des coûts pris en compte.
+3 Le montant maximal des subventions dans cette catégorie s'élève à 300 000 francs par année civile.
+
+Art. 11 [Teneur du 19. 9. 2012]
+Subventions pour les manifestations et les compétitions sportives
+1. Subventions pour l'organisation d'événements [Teneur du 19. 9. 2012]
+1 Des subventions peuvent être allouées à des manifestations et des compétitions sportives organisées
+
+dans le canton de Berne par des entités cantonales bernoises.
+2 Les manifestations ou les compétitions sportives organisées dans le canton de Berne par des entités
+
+extérieures au canton peuvent être subventionnées en partie, si elles revêtent une importance particulière
+pour le canton.
+3 Les manifestations ou les compétitions sportives organisées par des entités cantonales bernoises en
+
+dehors du canton de Berne pour des raisons d'infrastructure peuvent être subventionnées en partie.
+4 La contribution pour une manifestation ou pour une compétition sportive est déterminée par le
+
+Secrétariat général de la Direction de la police et des affaires militaires d'après les critères définis dans la
+directive et s'élève au maximum à
+a
+
+500 francs pour des manifestations ou compétitions de petite taille,
+
+b
+
+2000 francs pour des manifestations ou compétitions de taille moyenne,
+
+c
+
+5000 francs pour des manifestations ou compétitions de grande taille,
+
+d
+
+10 000 francs pour des manifestations ou compétitions de très grande taille.
+
+5 Si les manifestations ou compétitions sont élevées au rang de championnats nationaux et confirmées
+
+par l'association nationale du sport concerné, le Secrétariat général de la Direction de la police et des
+affaires militaires peut octroyer des montants en fonction de la nature et de l'ampleur de l'événement.
+Art. 12 [Teneur du 19. 9. 2012]
+2. Subventions pour la participation à des compétitions sportives européennes [Teneur du 19. 9. 2012]
+Des subventions peuvent être accordées lors de la participation de sportifs et sportives bernois,
+individuellement ou par équipe, à des coupes ou des championnats sportifs européens. La sélection des
+participants et des participantes a lieu à l'issue d'épreuves nationales de qualification. Les subventions
+prennent en compte les frais de déplacement effectifs à hauteur de 40 pour cent et les jours déterminés de
+participation à l'événement à hauteur de 40 francs par jour. Si ces coûts sont pris en charge par des tiers,
+la subvention est réduite d'autant.
+
+Art. 13
+... [Abrogé le 19. 9. 2012]
+Art. 14 [Teneur du 18. 12. 2013]
+Procédure de demande [Teneur du 18. 12. 2013]
+1 Les demandes de subvention doivent être adressées au service Fonds et autorisations du Secrétariat
+
+général de la Direction de la police et des affaires militaires, au moyen des formules de demande officielles
+dûment remplies; elles doivent être accompagnées des annexes nécessaires. Elles peuvent également
+être déposées par le biais des systèmes de demande électronique de cette Direction.
+2 Les indications et documents manquants dans une demande de subventions doivent être remis dans les
+
+30 jours qui suivent la réclamation par le service Fonds et autorisation. A défaut d'envoi ou de respect du
+délai, la demande est déclarée irrecevable; elle ne peut pas être déposée à nouveau.
+3 Les sociétés sportives, les associations sportives et les organisations qui soutiennent le sport dans le
+
+canton de Berne et qui déposent une demande pour la première fois doivent joindre à leur dossier de
+demande leurs statuts, un procès-verbal de fondation ainsi que la liste des membres de leur comité.
+Art. 14a [Introduit le 18. 12. 2013]
+Délais, échéances
+1 Les demandes de subvention pour la construction et la remise en état d'infrastructures sportives doivent
+
+être déposées avant le début des travaux (premier coup de pioche).
+2 Les demandes de subvention pour l'acquisition de matériel sportif mobile pendant une année civile
+
+doivent être déposées avant le 31 décembre de l'année suivante.
+3 Les demandes de subvention pour la promotion du sport doivent être déposées dans le respect des
+
+délais et échéances suivants:
+a
+
+le 31 janvier de l'année en cours pour les subventions de promotion de la relève dans le sport de
+masse,
+
+b
+
+le 30 juin de l'année en cours pour les subventions de promotion de la relève dans le sport de
+haut niveau,
+
+c
+
+dans les trois mois qui suivent la clôture de l'exercice de l'association pour les subventions de
+cours,
+
+d
+
+au plus tard trois mois avant le début d'un projet pour les subventions de mesures particulières
+de promotion du sport,
+
+e
+
+au plus tard 30 jours avant une manifestation ou une compétition sportive pour les subventions
+dans ce domaine; un décompte final doit en outre être remis au plus tard 60 jours après une telle
+manifestation ou compétition.
+
+4 Le cachet de la poste ou l'enregistrement dans un système de demande électronique déterminent si les
+
+délais et échéances au sens de la présente disposition ont été respectés. Dans la négative, la demande
+est déclarée irrecevable.
+Art. 15 [Teneur du 18. 12. 2013]
+Refus de versement, coûts excédentaires ou inférieurs [Teneur du 18. 12. 2013]
+1 Le versement des subventions peut être refusé par l'autorité compétente si elles ont été octroyées suite
+
+à une demande comportant des données fausses ou mensongères.
+2 Les coûts excédentaires et les modifications de projet ne sont pas pris en compte. Les coûts inférieurs
+
+entraînent une diminution de la subvention.
 Art. 16
 Contrôle et restitution
 1 Les bénéficiaires des subventions sont tenus de fournir en tout temps à la POM des renseignements
@@ -196,14 +383,17 @@ les loteries s'applique.
 abusive des subventions.
 Art. 17
 Prescription
-1 Les créances liées à la subvention se prescrivent par cinq ans à compter de leur naissance.
-2 Sur demande motivée, la POM peut prolonger une fois ce délai de cinq ans au plus.
+1 Les créances liées à la subvention se prescrivent par deux ans [Teneur du 19. 9. 2012] à compter de leur
+
+naissance.
+2 Sur demande motivée, la POM peut prolonger une fois ce délai de deux ans [Teneur du 19. 9. 2012] au
+
+plus.
 3 La demande de prolongation doit être déposée au plus tard trois mois avant la prescription.
 4 Le droit à la restitution se prescrit par un an à compter du jour où l'autorité de décision a eu
 
 connaissance du motif juridique, mais en tous les cas dix ans après la naissance du droit.
 Art. 18
-
 Disposition transitoire
 Les procédures en cours au moment de l'entrée en vigueur de la présente ordonnance sont intégralement
 régies par l'ancien droit.
@@ -217,6 +407,125 @@ Berne, le 24 mars 2010
 Au nom du Conseil-exécuif,
 le président: Käser
 le chancelier: Nuspliger
+Annexe [Introduite le 19. 9. 2012]
+Les barèmes dégressifs de subvention des coûts pris en compte, visés à l'article 8, alinéa 1, sont calculés
+par le service compétent de la Direction de la police et des affaires militaires au moyen de la formule
+suivante.
+
+L'asymptote Ymax est limitée à cinq millions de francs.
+Sous forme de tableau, le modèle dégressif présente les barèmes de contribution suivants (valeurs
+arrondies). Les constructions publiques font l'objet de contributions moindres, après prise en considération
+de l'article 7, alinéa 3 et de l'article 8, alinéa 6.
+Coûts pris en compte en CHF
+
+Montant en CHF
+
+Part en % des coûts pris en compte
+
+4 400
+
+1 000
+
+22,7
+
+10 000
+
+2 180
+
+21,8
+
+25 000
+
+5 200
+
+20,8
+
+50 000
+
+10 000
+
+20,0
+
+75 000
+
+14 700
+
+19,6
+
+100 000
+
+19 000
+
+19,0
+
+250 000
+
+46 000
+
+18,4
+
+500 000
+
+88 000
+
+17,6
+
+750 000
+
+128 000
+
+17,1
+
+1 000 000
+
+167 000
+
+16,7
+
+5 000 000
+
+689 000
+
+13,8
+
+8 000 000
+
+1 000 000
+
+12,5
+
+25 000 000
+
+2 100 000
+
+8,4
+
+50 000 000
+
+2 900 000
+
+5,8
+
+100 000 000
+
+3 600 000
+
+3,6
+
+1 000 000 000
+
+4 800 000
+
+0,5
+
 Appendice
 24.3.2010 O
 ROB 10–33; en vigueur dès le 1. 7. 2010
+Modifications
+19.9.2012 O
+ROB 12–81; en vigueur dès le 1. 1. 2013
+Disposition transitoire
+Les procédures en cours au moment de l'entrée en vigueur de la présente modification sont menées à
+terme selon l'ancien droit.
+18.12.2013 O
+ROB 14–18; en vigueur dès le 1. 3. 2014
