@@ -3,459 +3,627 @@ jurisdiction: "BE"
 number: "341.13"
 title: "Gesetz über freiheitsbeschränkende Massnahmen im Vollzug von Jugendstrafen und -massnahmen und in der stationären Jugendhilfe"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133227/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/133234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23734"
 format: "pdf"
 ---
 
+1
+
 341.13
-16 juin 2011
 
 Loi
 sur les mesures restreignant la liberté des mineurs dans le cadre de
-l'exécution des peines et mesures et de l'aide à la jeunesse (LMMin)
+l’exécution des peines et mesures et de l’aide à la jeunesse (LMMin)
+du 16.06.2011 (état au 01.01.2013)
+
 Le Grand Conseil du canton de Berne,
-vu l'article 377 du Code pénal suisse du 21 décembre 1937 (CP) [RS 311.0], en relation avec l'article 1,
-alinéa 2, lettre n de la loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (droit pénal
-des mineurs, DPMin) [RS 311.1] et l'article 52 du titre final du Code civil suisse du 10 décembre 1907 (CC)
-[RS 210],
+vu l’article 377 du Code pénal suisse du 21 décembre 1937 (CP) 1), en relation
+avec l’article 1, alinéa 2, lettre n de la loi fédérale du 20 juin 2003 régissant la
+condition pénale des mineurs (droit pénal des mineurs, DPMin) 2) et l’article 52
+du titre final du Code civil suisse du 10 décembre 1907 (CC) 3),
 sur proposition du Conseil-exécutif,
 arrête:
-1. Généralités
+
+1 Généralités
 Art. 1
 Objet
-1 La présente loi règle le prononcé et l'exécution de mesures restreignant la liberté durant la détention
+1
+La présente loi règle le prononcé et l’exécution de mesures restreignant la
+liberté durant la détention relevant du droit pénal des mineurs ou durant le
+placement de mineurs relevant du droit relatif à la protection de l’enfant dans
+des institutions d’aide à la jeunesse ou des prisons.
+2
 
-relevant du droit pénal des mineurs ou durant le placement de mineurs relevant du droit relatif à la
-protection de l'enfant dans des institutions d'aide à la jeunesse ou des prisons.
-2 Sont considérés comme des mesures restreignant la liberté les sanctions disciplinaires, les mesures de
-
-sûreté ainsi que les moyens de contrainte.
+Sont considérés comme des mesures restreignant la liberté les sanctions
+disciplinaires, les mesures de sûreté ainsi que les moyens de contrainte.
 Art. 2
 Buts des mesures restreignant la liberté
-1 Le but des sanctions disciplinaires est de maintenir l'ordre dans l'établissement, de renforcer le sens des
+1
+Le but des sanctions disciplinaires est de maintenir l’ordre dans
+l’établissement, de renforcer le sens des responsabilités des mineurs et de les
+influencer, afin d’améliorer leur intégration dans l’établissement et dans la
+société.
+2
 
-responsabilités des mineurs et de les influencer, afin d'améliorer leur intégration dans l'établissement et
-dans la société.
-2 Les mesures de sûreté et les moyens de contrainte servent à protéger les mineurs, le personnel ainsi
+Les mesures de sûreté et les moyens de contrainte servent à protéger les
+mineurs, le personnel ainsi que la collectivité.
 
-que la collectivité.
+1)
+
+RS 311.0
+RS 311.1
+3)
+RS 210
+* Tableaux des modifications à la fin du document
+11-117
+2)
+
+341.13
+
+2
+
 Art. 3
-Champ d'application personnel
-1. Selon la nature juridique du placement
-La présente loi s'applique aux mineurs détenus ou placés dans un établissement au sens de l'article 1,
-alinéa 1 sur l'une des bases suivantes:
+
+Champ d’application personnel
+1 Selon la nature juridique du placement
+1
+La présente loi s’applique aux mineurs détenus ou placés dans un
+établissement au sens de l’article 1, alinéa 1 sur l’une des bases suivantes:
 a
 
-détention provisoire et détention pour des motifs de sûreté conformément à l'article 27 de la loi
-fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs (procédure pénale
-applicable aux mineurs, PPMin) [RS 312.1],
-
 b
-
-placement dans un établissement d'éducation ou de traitement conformément à l'article 15
-DPMin,
-
 c
-
-privation de liberté conformément à l'article 25 DPMin,
-
-d
-
-placement dans un établissement conformément aux articles 314a et 405a CC,
-
+d*
 e
 
-placement sur demande de la personne titulaire de l'autorité parentale.
+détention provisoire et détention pour des motifs de sûreté conformément
+à l’article 27 de la loi fédérale du 20 mars 2009 sur la procédure pénale
+applicable aux mineurs (procédure pénale applicable aux mineurs,
+PPMin)4),
+placement dans un établissement d’éducation ou de traitement
+conformément à l’article 15 DPMin,
+privation de liberté conformément à l’article 25 DPMin,
+placement dans une institution fermée conformément aux articles 314b et
+327c CC,
+placement sur demande de la personne titulaire de l’autorité parentale.
 
 Art. 4
-2. Sanctions disciplinaires
-1 Des sanctions disciplinaires peuvent être ordonnées contre les mineurs détenus au Foyer d'éducation
+2 Sanctions disciplinaires
+1
+Des sanctions disciplinaires peuvent être ordonnées contre les mineurs
+détenus au Foyer d’éducation de Prêles, au Foyer d’éducation Lory à
+Münsingen, au Foyer de la Fondation Viktoria à Richigen ou dans une prison.
+2
 
-de Prêles, au Foyer d'éducation Lory à Münsingen, au Foyer de la Fondation Viktoria à Richigen ou dans
-une prison.
-
-2 Le Conseil-exécutif peut autoriser d'autres établissements à prononcer des sanctions disciplinaires si
-
+Le Conseil-exécutif peut autoriser d’autres établissements à prononcer des
+sanctions disciplinaires si
 a
-
-un besoin de places supplémentaires pour l'exécution de sanctions disciplinaires est avéré;
-
 b
-
-l'établissement dispose au moins d'une section fermée et de locaux appropriés pour l'exécution
-de sanctions disciplinaires (section disciplinaire);
-
 c
-
-l'établissement les prévoit dans son programme d'exploitation et si
-
 d
 
-l'établissement est reconnu par l'Office fédéral de la justice.
+un besoin de places supplémentaires pour l’exécution de sanctions
+disciplinaires est avéré;
+l’établissement dispose au moins d’une section fermée et de locaux
+appropriés pour l’exécution de sanctions disciplinaires (section
+disciplinaire);
+l’établissement les prévoit dans son programme d’exploitation et si
+l’établissement est reconnu par l’Office fédéral de la justice.
 
 Art. 5
-3. Mesures de sûreté et moyens de contrainte
-Les mesures de sûreté et les moyens de contrainte peuvent être ordonnés contre toute personne mineure
-détenue dans un établissement, dans la mesure où celui-ci les prévoit dans son programme d'exploitation.
+3 Mesures de sûreté et moyens de contrainte
+1
+Les mesures de sûreté et les moyens de contrainte peuvent être ordonnés
+contre toute personne mineure détenue dans un établissement, dans la
+mesure où celui-ci les prévoit dans son programme d’exploitation.
 Art. 6
 Subsidiarité des mesures, situation personnelle
-1 Les mesures restreignant la liberté sont appliquées uniquement lorsque le but visé ne peut pas être
+1
+Les mesures restreignant la liberté sont appliquées uniquement lorsque le but
+visé ne peut pas être atteint par d’autres moyens.
+4)
 
-atteint par d'autres moyens.
-2 Lorsque des mesures restreignant la liberté doivent être prononcées, il est tenu compte du degré de
+RS 312.1
 
-développement et de la personnalité de la personne mineure concernée.
+3
+
+341.13
+
+2
+
+Lorsque des mesures restreignant la liberté doivent être prononcées, il est
+tenu compte du degré de développement et de la personnalité de la personne
+mineure concernée.
 Art. 7
 Formation du personnel
-Le personnel de l'établissement est formé à l'exécution des mesures restreignant la liberté.
-2. Sanctions disciplinaires
-Art. 8
-Eléments constitutifs d'une infraction disciplinaire
-1 Les mineurs qui contreviennent de façon fautive à une prescription réglant la vie commune au sein de
+1
+Le personnel de l’établissement est formé à l’exécution des mesures
+restreignant la liberté.
 
-l'établissement ou à un ordre de la direction, du personnel de l'établissement ou de l'autorité ayant
-ordonné la détention ou le placement peuvent faire l'objet de sanctions disciplinaires.
-2 Sont notamment considérés comme infractions disciplinaires
+2 Sanctions disciplinaires
+Art. 8
+Eléments constitutifs d’une infraction disciplinaire
+1
+Les mineurs qui contreviennent de façon fautive à une prescription réglant la
+vie commune au sein de l’établissement ou à un ordre de la direction, du
+personnel de l’établissement ou de l’autorité ayant ordonné la détention ou le
+placement peuvent faire l’objet de sanctions disciplinaires.
+2
+
+Sont notamment considérés comme infractions disciplinaires
 
 a
 
-la violence physique, sexuelle ou verbale envers le personnel, d'autres mineurs ou des tiers
-présents dans l'établissement,
-
+la violence physique, sexuelle ou verbale envers le personnel, d’autres
+mineurs ou des tiers présents dans l’établissement,
 b
-
-le commerce d'alcool ou de stupéfiants, leur possession et leur consommation, ainsi que l'usage
-abusif de médicaments,
-
+le commerce d’alcool ou de stupéfiants, leur possession et leur
+consommation, ainsi que l’usage abusif de médicaments,
 c
-
-la possession d'objets non autorisés,
-
+la possession d’objets non autorisés,
 d
-
-les atteintes illicites au patrimoine d'autrui,
-
+les atteintes illicites au patrimoine d’autrui,
 e
-
 la perturbation du travail, des cours ou de la cohabitation,
-
 f
-
-l'utilisation abusive d'appareils relevant de la communication ainsi que de l'électronique de
-divertissement et de l'informatique, tels que le matériel informatique, les logiciels et les systèmes
-électroniques de stockage de données,
-
+l’utilisation abusive d’appareils relevant de la communication ainsi que de
+l’électronique de divertissement et de l’informatique, tels que le matériel
+informatique, les logiciels et les systèmes électroniques de stockage de
+données,
 g
-
-la fuite, l'évasion ou tout acte préparatoire,
-
+la fuite, l’évasion ou tout acte préparatoire,
 h
-
 les abus dans le domaine des congés.
+3
+Les établissements peuvent prévoir d’autres infractions disciplinaires dans
+leur règlement, pour autant que celui-ci soit approuvé par le service compétent
+de la Direction chargée de la surveillance de l’établissement.
+4
 
-3 Les établissements peuvent prévoir d'autres infractions disciplinaires dans leur règlement, pour autant
+La tentative,
+sanctionnées.
+5
 
-que celui-ci soit approuvé par le service compétent de la Direction chargée de la surveillance de
-l'établissement.
-4 La tentative, l'instigation et la complicité peuvent également être sanctionnées.
-5 La poursuite pénale est réservée.
+l’instigation
+
+et
+
+La poursuite pénale est réservée.
+
+la
+
+complicité
+
+peuvent
+
+également
+
+être
+
+341.13
+
+4
 
 Art. 9
-
 Sanctions disciplinaires
-1 Les sanctions disciplinaires sont
-
+1
+Les sanctions disciplinaires sont
 a
-
-l'avertissement écrit,
-
 b
 
-la restriction du droit de participer à des manifestations récréatives pour une durée d'un mois au
-plus,
-
+l’avertissement écrit,
+la restriction du droit de participer à des manifestations récréatives pour
+une durée d’un mois au plus,
 c
-
-le retrait ou la restriction du droit de visite et du droit d'obtenir des congés, pour une durée de
-deux mois au plus,
-
+le retrait ou la restriction du droit de visite et du droit d’obtenir des congés,
+pour une durée de deux mois au plus,
 d
-
-le retrait ou la restriction de l'autorisation de posséder des appareils relevant de la
-communication ainsi que de l'électronique de divertissement et de l'informatique, tels que le
-matériel informatique, les logiciels et les systèmes électroniques de stockage de données, pour
-une durée de deux mois au plus,
-
+le retrait ou la restriction de l’autorisation de posséder des appareils
+relevant de la communication ainsi que de l’électronique de
+divertissement et de l’informatique, tels que le matériel informatique, les
+logiciels et les systèmes électroniques de stockage de données, pour une
+durée de deux mois au plus,
 e
-
 la consignation en chambre pour une durée de cinq jours au plus,
-
 f
-
 la consignation simple pour une durée de 21 jours au plus,
-
 g
-
 la consignation stricte pour une durée de sept jours au plus.
+2
+La visite de membres de la famille peut être limitée uniquement lorsque
+l’infraction disciplinaire commise est étroitement liée à la visite en question.
+3
 
-2 La visite de membres de la famille peut être limitée uniquement lorsque l'infraction disciplinaire commise
+Pendant la consignation simple, les mineurs passent seulement leur temps
+libre et de repos dans la section disciplinaire. Pendant la consignation stricte,
+ils y passent également le reste du temps.
+4
 
-est étroitement liée à la visite en question.
-3 Pendant la consignation simple, les mineurs passent seulement leur temps libre et de repos dans la
+Les sanctions disciplinaires peuvent être combinées.
 
-section disciplinaire. Pendant la consignation stricte, ils y passent également le reste du temps.
-4 Les sanctions disciplinaires peuvent être combinées.
-5 Aucune forme de punition corporelle n'est admise.
+5
+
+Aucune forme de punition corporelle n’est admise.
 
 Art. 10
 Organe compétent
-1 Les sanctions disciplinaires sont prononcées par la direction de l'établissement sous forme de décision
+1
+Les sanctions disciplinaires sont prononcées
+l’établissement sous forme de décision écrite.
 
-écrite.
-2 Si l'infraction est dirigée directement contre le directeur ou la directrice de l'établissement, le service
+par
 
-compétent de la Direction chargée de la surveillance de l'établissement prononce la sanction disciplinaire.
+la
+
+direction
+
+de
+
+2
+
+Si l’infraction est dirigée directement contre le directeur ou la directrice de
+l’établissement, le service compétent de la Direction chargée de la surveillance
+de l’établissement prononce la sanction disciplinaire.
 Art. 11
 Principes de procédure
-1 Le droit d'être entendu de la personne mineure concernée est respecté avant que la décision ne soit
+1
+Le droit d’être entendu de la personne mineure concernée est respecté avant
+que la décision ne soit prononcée.
+2
 
-prononcée.
-2 La décision est notifiée à la personne mineure concernée ainsi qu'à la personne qui la représente
+La décision est notifiée à la personne mineure concernée ainsi qu’à la
+personne qui la représente légalement et à l’autorité ayant ordonné la
+détention ou le placement.
 
-légalement et à l'autorité ayant ordonné la détention ou le placement.
+5
+
+341.13
+
 Art. 12
 Mesure de la sanction
-1 La sanction disciplinaire est fixée notamment en fonction de la gravité de la faute, de la gravité de la
+1
+La sanction disciplinaire est fixée notamment en fonction de la gravité de la
+faute, de la gravité de la violation ou de la mise en danger de l’ordre, de la
+sécurité et du bon fonctionnement de l’établissement, ainsi que de la situation
+personnelle des mineurs et de l’effet de la sanction sur leur évolution.
+2
 
-violation ou de la mise en danger de l'ordre, de la sécurité et du bon fonctionnement de l'établissement,
-ainsi que de la situation personnelle des mineurs et de l'effet de la sanction sur leur évolution.
-2 La tentative, l'instigation et la complicité peuvent être sanctionnées moins sévèrement.
-3 Les sanctions collectives ne sont pas admises.
+La tentative, l’instigation et la complicité peuvent être sanctionnées moins
+sévèrement.
+3
 
-3. Mesures de sûreté et moyens de contrainte
+Les sanctions collectives ne sont pas admises.
+
+3 Mesures de sûreté et moyens de contrainte
 Art. 13
 Contrôles et fouilles
-1 La direction de l'établissement ou le personnel désigné par elle peuvent ordonner les fouilles et
-
-contrôles suivants:
+1
+La direction de l’établissement ou le personnel désigné par elle peuvent
+ordonner les fouilles et contrôles suivants:
 a
+b
+c
 
 contrôle des objets personnels et du logement,
-
-b
-
-contrôle de l'haleine,
-
-c
-
-examen d'urine.
-
-2 Le contrôle des objets personnels et du logement est en règle générale effectué en présence de la
-
-personne mineure concernée.
+contrôle de l’haleine,
+examen d’urine.
+2
+Le contrôle des objets personnels et du logement est en règle générale
+effectué en présence de la personne mineure concernée.
 Art. 14
 Fouille corporelle et prise de sang
-1 Si une personne mineure est soupçonnée de dissimuler des objets non autorisés ou de consommer des
-
-substances non autorisées, la direction de l'établissement peut ordonner les mesures suivantes:
+1
+Si une personne mineure est soupçonnée de dissimuler des objets non
+autorisés ou de consommer des substances non autorisées, la direction de
+l’établissement peut ordonner les mesures suivantes:
 a
+b
+c
 
 fouille corporelle superficielle,
-
-b
-
 fouille corporelle intime,
-
-c
-
 prise de sang.
+2
+La fouille corporelle superficielle est effectuée par une personne du même
+sexe que la personne fouillée, en règle générale en présence d’une tierce
+personne, dans une pièce séparée et en l’absence d’autres personnes.
+3
+4
 
-2 La fouille corporelle superficielle est effectuée par une personne du même sexe que la personne
+La fouille corporelle intime est effectuée par un médecin.
 
-fouillée, en règle générale en présence d'une tierce personne, dans une pièce séparée et en l'absence
-d'autres personnes.
-3 La fouille corporelle intime est effectuée par un médecin.
-4 Les mesures prévues à l'alinéa 1, lettres b et c peuvent être ordonnées uniquement dans les
+Les mesures prévues à l’alinéa 1, lettres b et c peuvent être ordonnées
+uniquement dans les établissements mentionnés à l’article 4.
 
-établissements mentionnés à l'article 4.
+341.13
+
+6
+
 Art. 15
 Mesures de sûreté particulières
-1 La direction de l'établissement ou le personnel désigné par elle peuvent ordonner des mesures de
+1
+La direction de l’établissement ou le personnel désigné par elle peuvent
+ordonner des mesures de sûreté particulières lorsqu’il existe un risque élevé
+qu’une personne s’évade, commette des actes de violence envers des tiers,
+envers elle-même ou contre des objets, ou perturbe gravement d’une autre
+manière le fonctionnement de l’établissement.
+2
 
-sûreté particulières lorsqu'il existe un risque élevé qu'une personne s'évade, commette des actes de
-violence envers des tiers, envers elle-même ou contre des objets, ou perturbe gravement d'une autre
-manière le fonctionnement de l'établissement.
-2 Sont considérés comme des mesures de sûreté particulières
+Sont considérés comme des mesures de sûreté particulières
 
 a
-
-le retrait d'objets qui pourraient être utilisés à mauvais escient;
-
 b
-
-l'isolement de la personne concernée;
-
 c
-
-le retrait du droit de séjour dans les locaux communautaires;
-
 d
-
-la restriction des contacts avec l'extérieur;
-
 e
 
-le placement dans un local de sûreté aménagé spécialement à cet effet ou dans une cellule de
-consignation.
-
-3 La mesure de sûreté prévue à l'alinéa 2, lettre e peut être ordonnée uniquement dans les
-
-établissements mentionnés à l'article 4.
+le retrait d’objets qui pourraient être utilisés à mauvais escient;
+l’isolement de la personne concernée;
+le retrait du droit de séjour dans les locaux communautaires;
+la restriction des contacts avec l’extérieur;
+le placement dans un local de sûreté aménagé spécialement à cet effet
+ou dans une cellule de consignation.
+3
+La mesure de sûreté prévue à l’alinéa 2, lettre e peut être ordonnée
+uniquement dans les établissements mentionnés à l’article 4.
 Art. 16
 Moyens de contrainte
-1 La direction de l'établissement ou le personnel désigné par elle peuvent recourir à des moyens de
-
-contrainte en cas de danger immédiat pour des tiers ou des objets, de danger immédiat pour la personne
-mineure, ou en cas de fuite ou d'évasion, dans la mesure où il n'existe aucun autre moyen de parer le
+1
+La direction de l’établissement ou le personnel désigné par elle peuvent
+recourir à des moyens de contrainte en cas de danger immédiat pour des tiers
+ou des objets, de danger immédiat pour la personne mineure, ou en cas de
+fuite ou d’évasion, dans la mesure où il n’existe aucun autre moyen de parer le
 danger.
-2 Sont considérés comme des moyens de contrainte
+2
+
+Sont considérés comme des moyens de contrainte
 
 a
+b
+c
 
 la contrainte physique,
-
-b
-
 les liens,
-
-c
-
 les substances chimiques irritantes.
+3
+Les moyens de contrainte prévus à l’alinéa 2, lettres b et c peuvent être
+ordonnés uniquement dans les établissements mentionnés à l’article 4.
+4
 
-3 Les moyens de contrainte prévus à l'alinéa 2, lettres b et c peuvent être ordonnés uniquement dans les
-
-établissements mentionnés à l'article 4.
-4 Les mesures médicales de contrainte prévues par la loi du 2 décembre 1984 sur la santé publique [RSB
-
-811.01] dans un établissement médical sont réservées.
-
+Les mesures médicales de contrainte prévues par la loi du 2 décembre 1984
+sur la santé publique1) dans un établissement médical sont réservées.
 Art. 17
-
 Décision ultérieure
-1 Les mesures de sûreté au sens de l'article 15, alinéa 2, lettre e et les moyens de contrainte au sens de
+1
+Les mesures de sûreté au sens de l’article 15, alinéa 2, lettre e et les moyens
+de contrainte au sens de l’article 16, alinéa 2, lettre c font l’objet d’une décision
+écrite dans les meilleurs délais.
+1)
 
-l'article 16, alinéa 2, lettre c font l'objet d'une décision écrite dans les meilleurs délais.
-2 Si d'autres mesures de sûreté ou moyens de contrainte sont ordonnés, la personne mineure concernée
+RSB 811.01
 
-ou la personne qui la représente légalement peut exiger une décision susceptible de recours dans un délai
-de trois jours à compter de la fin de la mesure.
-3 La décision est rendue par la direction de l'établissement, notifiée à la personne mineure concernée et
+7
 
-communiquée à la personne qui la représente légalement ainsi qu'à l'autorité ayant ordonné la détention
-ou le placement.
-4. Exécution et voies de droit
+341.13
+
+2
+
+Si d’autres mesures de sûreté ou moyens de contrainte sont ordonnés, la
+personne mineure concernée ou la personne qui la représente légalement peut
+exiger une décision susceptible de recours dans un délai de trois jours à
+compter de la fin de la mesure.
+3
+
+La décision est rendue par la direction de l’établissement, notifiée à la
+personne mineure concernée et communiquée à la personne qui la représente
+légalement ainsi qu’à l’autorité ayant ordonné la détention ou le placement.
+
+4 Exécution et voies de droit
 Art. 18
-Principes d'exécution
-1 L'application de mesures restreignant la liberté ne doit pas mettre en danger la personne mineure.
-2 L'exercice d'un moyen de contrainte ou l'application d'une mesure de sûreté sont interrompus
+Principes d’exécution
+1
+L’application de mesures restreignant la liberté ne doit pas mettre en danger
+la personne mineure.
+2
 
-immédiatement lorsque le motif qui les a justifiés disparaît.
-3 Si une sanction disciplinaire a atteint son but plus tôt que prévu, elle peut être interrompue.
-4 Les mineurs maintenus par des liens ou consignés dans un local particulier ou dans leur propre cellule
+L’exercice d’un moyen de contrainte ou l’application d’une mesure de sûreté
+sont interrompus immédiatement lorsque le motif qui les a justifiés disparaît.
+3
 
-doivent être observés et assistés en fonction de leurs besoins; si nécessaire, ils seront suivis par un
-professionnel ou une professionnelle du domaine médical.
-5 Les mineurs placés dans la section disciplinaire ont le droit de passer chaque jour une heure au moins
+Si une sanction disciplinaire a atteint son but plus tôt que prévu, elle peut être
+interrompue.
+4
 
-au grand air.
-6 Lorsqu'une mesure restreignant la liberté est prononcée, la personne mineure concernée peut en
+Les mineurs maintenus par des liens ou consignés dans un local particulier
+ou dans leur propre cellule doivent être observés et assistés en fonction de
+leurs besoins; si nécessaire, ils seront suivis par un professionnel ou une
+professionnelle du domaine médical.
+5
 
-informer immédiatement la personne qui la représente légalement ou une personne majeure qui lui est
-proche.
+Les mineurs placés dans la section disciplinaire ont le droit de passer chaque
+jour une heure au moins au grand air.
+6
+
+Lorsqu’une mesure restreignant la liberté est prononcée, la personne mineure
+concernée peut en informer immédiatement la personne qui la représente
+légalement ou une personne majeure qui lui est proche.
 Art. 19
 Rapport
-1 La personne qui recourt à des mesures de sûreté ou à des moyens de contrainte en fait rapport à la
+1
+La personne qui recourt à des mesures de sûreté ou à des moyens de
+contrainte en fait rapport à la direction de l’établissement par écrit, dans un
+délai de 24 heures.
+2
 
-direction de l'établissement par écrit, dans un délai de 24 heures.
-2 La direction de l'établissement consigne toutes les mesures restreignant la liberté. La documentation
-
-mentionne au moins
+La direction de l’établissement consigne toutes les mesures restreignant la
+liberté. La documentation mentionne au moins
 a
-
-la date des faits,
-
 b
-
-la description des faits et la prise de position de la personne mineure,
-
 c
-
-la mesure prononcée et la date de l'exécution,
-
 d
 
+la date des faits,
+la description des faits et la prise de position de la personne mineure,
+la mesure prononcée et la date de l’exécution,
 les événements et les ordres particuliers.
 
-3 La direction de l'établissement rend périodiquement compte, au service compétent de la Direction
+341.13
 
-chargée de la surveillance de l'établissement, des mesures ordonnées restreignant la liberté.
+8
+
+3
+
+La direction de l’établissement rend périodiquement compte, au service
+compétent de la Direction chargée de la surveillance de l’établissement, des
+mesures ordonnées restreignant la liberté.
 Art. 20
 Recours
-1 La personne mineure concernée ou la personne qui la représente légalement peut recourir par écrit
+1
+La personne mineure concernée ou la personne qui la représente légalement
+peut recourir par écrit auprès de la Direction de la police et des affaires
+militaires contre une décision portant sur des mesures restreignant la liberté
+dans les dix jours à compter de sa notification.
+2
 
-auprès de la Direction de la police et des affaires militaires contre une décision portant sur des mesures
-restreignant la liberté dans les dix jours à compter de sa notification.
-2 Le délai est respecté lorsque le recours est transmis à temps au personnel de l'établissement.
-
+Le délai est respecté lorsque le recours est transmis à temps au personnel de
+l’établissement.
 Art. 21
 Effet suspensif
-Le recours n'a pas d'effet suspensif, sauf si l'autorité d'instruction l'accorde pour de justes motifs, d'office
-ou sur requête de la personne concernée.
+1
+Le recours n’a pas d’effet suspensif, sauf si l’autorité d’instruction l’accorde
+pour de justes motifs, d’office ou sur requête de la personne concernée.
 Art. 22
+Accord à l’amiable
+1
+La Direction de la police et des affaires militaires transmet immédiatement le
+recours au service compétent de la Direction chargée de la surveillance de
+l’établissement.
+2
 
-Accord à l'amiable
-1 La Direction de la police et des affaires militaires transmet immédiatement le recours au service
+Le service compétent tente de trouver un accord à l’amiable.
 
-compétent de la Direction chargée de la surveillance de l'établissement.
-2 Le service compétent tente de trouver un accord à l'amiable.
-3 Il demande à l'instance précédente de prendre position et peut entendre la personne mineure
+3
 
-personnellement.
-4 S'il ne réussit pas à trouver un accord à l'amiable dans les 30 jours à compter du dépôt du recours, le
+Il demande à l’instance précédente de prendre position et peut entendre la
+personne mineure personnellement.
+4
 
-service compétent transmet le dossier à la Direction de la police et des affaires militaires qui traite l'affaire
-et statue.
-5 La procédure de conciliation n'est pas engagée en cas de demande d'octroi de l'effet suspensif ni en cas
+S’il ne réussit pas à trouver un accord à l’amiable dans les 30 jours à compter
+du dépôt du recours, le service compétent transmet le dossier à la Direction de
+la police et des affaires militaires qui traite l’affaire et statue.
+5
 
-de recours contre une décision au sens de l'article 10, alinéa 2.
+La procédure de conciliation n’est pas engagée en cas de demande d’octroi
+de l’effet suspensif ni en cas de recours contre une décision au sens de l’article
+10, alinéa 2.
 Art. 23
 Recours auprès de la Cour suprême
-Les décisions sur recours de la Direction de la police et des affaires militaires sont susceptibles de
-recours auprès de la Cour suprême dans les 30 jours à compter de leur notification.
+1
+Les décisions sur recours de la Direction de la police et des affaires militaires
+sont susceptibles de recours auprès de la Cour suprême dans les 30 jours à
+compter de leur notification.
+
+9
+
+341.13
+
 Art. 24
 Procédure
-Dans la mesure où la présente loi n'en dispose pas autrement, la procédure est régie par la loi du 23 mai
-1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21].
-5. Dispositions finales
+1
+Dans la mesure où la présente loi n’en dispose pas autrement, la procédure
+est régie par la loi du 23 mai 1989 sur la procédure et la juridiction
+administratives (LPJA)1).
+
+5 Dispositions finales
 Art. 25
-Modification d'un acte législatif
-La loi du 11 juin 2009 portant introduction du code de procédure civile, du code de procédure pénale et de
-la loi sur la procédure pénale applicable aux mineurs (LiCPM) [RSB 271.1] est modifiée comme suit:
+Modification d’un acte législatif
+1
+La loi du 11 juin 2009 portant introduction du code de procédure civile, du
+code de procédure pénale et de la loi sur la procédure pénale applicable aux
+mineurs (LiCPM)2) est modifiée comme suit:
 Art. 26
-Abrogation d'un acte législatif
-L'ordonnance du 10 février 1999 concernant les mesures disciplinaires applicables dans les foyers
-d'éducation «Prêles» et «Lory» du canton de Berne (RSB 342.221) est abrogée.
+Abrogation d’un acte législatif
+1
+L’ordonnance du 10 février 1999 concernant les mesures disciplinaires
+applicables dans les foyers d’éducation «Prêles» et «Lory» du canton de Berne
+(RSB 342.221) est abrogée.
 Art. 27
 Entrée en vigueur
-Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+1
+Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
+
 Berne, le 16 juin 2011
+
 Au nom du Grand Conseil,
 le président: Giauque
 le chancelier: Nuspliger
-ACE no 1927 du 16 novembre 2011:
+
+ACE n° 1927 du 16 novembre 2011:
 entrée en vigueur le 1er janvier 2012
-Appendice
-16.6.2011 L
-ROB 11–117; en vigueur dès le 1. 1. 2012
+
+1)
+2)
+
+RSB 155.21
+RSB 271.1
+
+341.13
+
+10
+
+Tableau des modifications par date de décision
+Décision
+16.06.2011
+01.02.2012
+
+Entrée en
+vigueur
+01.01.2012
+01.01.2013
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Art. 3 al. 1, d
+
+première version
+modifié
+
+11-117
+12-47
+
+11
+
+341.13
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Art. 3 al. 1, d
+
+16.06.2011
+01.02.2012
+
+Entrée en
+vigueur
+01.01.2012
+01.01.2013
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+
+11-117
+12-47
