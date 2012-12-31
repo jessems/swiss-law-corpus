@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/417"
 title: "Ordinanza del 16 giugno 2006 sugli emolumenti per il traffico di animali (OEm-BDTA)"
 short: "OEm-BDTA"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/417/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-417-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti per il traffico di animali
 916.404.2
 
 (OEm-BDTA)
-del 16 giugno 2006 (Stato 1° gennaio 2012)
+del 16 giugno 2006 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 15b della legge del 1° luglio 19661 sulle epizoozie,
@@ -80,8 +80,8 @@ Agricoltura
 Calcolo e riscossione degli emolumenti
 
 1 Le tariffe degli emolumenti sono stabilite nell’allegato.
-2 Il gestore della banca dati sul traffico di animali secondo l’ordinanza del 26 ottobre
-20118 concernente la banca dati sul traffico di animali (BDTA) fattura gli emolumenti su incarico dell’Ufficio federale dell’agricoltura.
+2 Il gestore della banca dati sul traffico di animali secondo la BDTA8 fattura gli
+emolumenti su incarico dell’Ufficio federale dell’agricoltura.
 3 Gli emolumenti per la consultazione e l’acquisizione di dati della banca dati sul
 
 traffico di animali non sono riscossi se l’importo complessivo è inferiore a 20 franchi per anno civile.
@@ -199,10 +199,10 @@ della prima importazione
 10
 
 Aggiornato dai n. II delle O del 14 nov. 2007 (RU 2007 6437), del 25 giu. 2008
-(RU 2008 3579), del 14 gen. 2009 (RU 2009 581), dal n. 2 dell'all. all'O del
-19 ago. 2009, in vigore dal 1° gen. 2011 (RU 2009 4255), dal n. II delle O del
-12 mag. 2010 (RU 2010 2545) e del 26 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5475).
+(RU 2008 3579), del 14 gen. 2009 (RU 2009 581), dal n. 2 dell’all. all’O del
+19 ago. 2009 (RU 2009 4255), dal n. II delle O del 12 mag. 2010 (RU 2010 2545) e del
+26 ott. 2011 (RU 2011 5475) e dal n. 2 dell’all. all’O del 30 nov. 2012, in vigore dal
+1° gen. 2013 (RU 2012 6859).
 
 3
 
@@ -266,7 +266,7 @@ di spedizione secondo la tariffa postale
 1.50
 
 8. Emolumenti per la consultazione e l’acquisizione di dati secondo gli articoli 14
-e 17 capoverso 2 dell’ordinanza BDTA del 26 ottobre 201111:
+e 17 capoverso 2 della BDTA11:
 a.
 
 b.
@@ -339,15 +339,6 @@ tariffa oraria di
 75.–; i primi
 500.– sono
 gratuiti
-
-10. Emolumenti per l’invio per scritto dell’elenco degli animali di
-cui all’articolo 21 capoverso 1 dell’ordinanza BDTA del
-26 ottobre 201112
-10.–
-
-12
-
-RS 916.404.1
 
 5
 
