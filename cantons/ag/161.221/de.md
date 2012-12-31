@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "161.221"
 title: "Verordnung über die Vergütung von Inkonvenienzen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/1407/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/1409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/514"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Vergütung von Inkonvenienzen
 (Inkonvenienzverordnung)
-Vom 27. Februar 2002 (Stand 1. Januar 2012)
+Vom 27. Februar 2002 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 1 lit. c des Dekrets über die Löhne des kantonalen Personals
@@ -30,7 +30,7 @@ Belastungen zusätzlich zum Lohn ausbezahlt. Ausgenommen davon sind die Obersowi
 2
 Mitarbeitende, die eigens zum Zweck der Nacht-, Wochenend- oder Feiertagsarbeit
 angestellt sind und bei denen die Kompensation im Lohn abgegolten wird, haben
-keinen Anspruch auf eine zusätzliche Entschädigung. 2)
+keinen Anspruch auf eine zusätzliche Entschädigung. *
 § 2
 
 Nacht-, Wochenend- und Feiertagsarbeit
@@ -40,27 +40,24 @@ Als Nachtarbeit gilt die Arbeit von 20.00–06.00 Uhr.
 2
 Die Wochenendarbeit beginnt jeweils am Freitag, 20.00 Uhr und dauert bis zum
 darauf folgenden Montag, 06.00 Uhr.
+3
+Die Feiertagsarbeit beginnt am Vortag des Feiertags um 20.00 Uhr und dauert bis
+um 06.00 Uhr des dem Feiertag folgenden Tages.
 1)
-2)
 
 SAR 165.130
-Fassung gemäss Verordnung vom 8. September 2004, in Kraft seit 1. November 2004
-(AGS 2004 S. 116).
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2002 S. 75
 
 1
 
 161.221
-3
-
-Die Feiertagsarbeit beginnt am Vortag des Feiertags um 20.00 Uhr und dauert bis
-um 06.00 Uhr des dem Feiertag folgenden Tages.
-
 § 3
 b) Entschädigung
+1
 Mitarbeitende erhalten eine Entschädigung von Fr. 7.20 pro Stunde geleisteter
-Nacht-, Wochenend- oder Feiertagsarbeit. 1)
+Nacht-, Wochenend- oder Feiertagsarbeit. *
 2
 Bei Nachtarbeit besteht ausserdem Anspruch auf einen Zeitzuschlag von 10 %
 beziehungsweise 15 % ab dem vollendeten 50. Altersjahr, wenn der Nachtdienst
@@ -68,15 +65,13 @@ mehr als 4 Stunden dauert.
 3
 In der Regel ist der Zeitzuschlag zu kompensieren. Ist dies innerhalb von
 12 Monaten nicht möglich, kann die Anstellungsbehörde einen Geldzuschlag gewähren, der sich auf der Grundlage des individuellen Jahreslohns ohne Zulagen
-bemisst. 2)
+bemisst. *
 4
 Angebrochene Stunden im Monatstotal zählen als volle Stunden.
-1
-
 § 4
 c) gelegentliche Leistung
 Bei nur gelegentlich geleisteter Nacht-, Wochenend- oder Feiertagsarbeit bestimmt
-sich die Entschädigung nach der Überstundenregelung gemäss § 27 der Personalund Lohnverordnung (PLV) vom 25. September 2000 3).
+sich die Entschädigung nach der Überstundenregelung gemäss § 27 der Personalund Lohnverordnung (PLV) vom 25. September 2000 1).
 1
 
 § 5
@@ -88,50 +83,42 @@ Pikettdienst leisten Mitarbeitende, die sich auf dienstliche Anordnung hin ausse
 § 6
 b) Entschädigung
 1
-Die Entschädigung für Pikettdienst beträgt Fr. 3.– pro geleistete Stunde. 1)
+Die Entschädigung für Pikettdienst beträgt Fr. 3.– pro geleistete Stunde. *
 Dauer des Pikettdienstes in Stunden
 
 Entschädigung in Fr.
 
-4)
+2 bis 4 *
 
 …
 
-bis 12 4)
+bis 12 *
 
 …
 
-4)
+bis 18 *
 
 …
 
-bis 24 4)
+bis 24 *
 
 …
 
-2 bis 4
-
-bis 18
-
-1)
-2)
-3)
-4)
-
-2
-
-Fassung vom 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-25)
-Fassung vom 9. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010 S. 202)
-SAR 165.111
-Aufgehoben am 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-25)
-
-161.221
 2
 
 Für einzelne Berufsgruppen oder Organisationseinheiten kann der Regierungsrat in
 begründeten Fällen (namentlich aufgrund der Absehbarkeit der Piketteinsätze oder
-aufgrund der Arbeitsmarktsituation) abweichende Regelungen erlassen. 1)
+aufgrund der Arbeitsmarktsituation) abweichende Regelungen erlassen. *
+
+1)
+
+2
+
+SAR 165.111
+
+161.221
 3
+
 Der Einsatz im Rahmen des Dienstes wird wie folgt entschädigt:
 a)
 mit einer Zeitkompensation von 150 % der Einsatzzeit oder
@@ -143,7 +130,7 @@ Die Anstellungsbehörde entscheidet über die Entschädigungsart. Bei einem Eins
 wird mindestens eine Stunde entschädigt.
 5
 Der Arbeitsweg gilt als Einsatzzeit.
-§ 6bis 2) Einsatz aus der Freizeit
+§ 6bis * Einsatz aus der Freizeit
 Mitarbeitende, die in ihrer Freizeit infolge eines unvorhergesehenen Ereignisses zu
 einem Einsatz gelangen, werden mit einer Zeitkompensation von 150 % der Einsatzzeit entschädigt.
 2
@@ -176,85 +163,56 @@ Mitarbeitenden ist nach Einsätzen während dem Pikett- beziehungsweise Bereitsc
 
 1
 
-1)
-2)
-
-Fassung vom 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-25)
-Eingefügt durch Verordnung vom 8. September 2004, in Kraft seit 1. November 2004
-(AGS 2004 S. 116).
-
 3
 
 161.221
 2. Besondere Bestimmungen
 § 10
-Pauschale Entschädigungen für Pikettdienst 1)
+Pauschale Entschädigungen für Pikettdienst *
 1
-An Stelle von Entschädigungen gemäss § 6 erhalten eine jährliche Pauschalentschädigung für Pikettdienst: 2)
-a) 1) Polizeioffiziere
+An Stelle von Entschädigungen gemäss § 6 erhalten eine jährliche Pauschalentschädigung für Pikettdienst: *
+a) * Polizeioffiziere
 Fr. 4'000.–
-b) 3) Oberstaatsanwältinnen/Oberstaatsanwälte, Staatsanwältinnen/
-Staatsanwälte,
-AssistenzStaatsanwältinnen/Assistenz-Staatsanwälte und Jugendanwältinnen/Jugendanwälte
+b) * Oberstaatsanwältinnen/Oberstaatsanwälte, Staatsanwältinnen/ Staatsanwälte, Assistenz-Staatsanwältinnen/Assistenz-Staatsanwälte und Jugendanwältinnen/Jugendanwälte
 Fr. 4'000.–
-c) 4) …
-d) 4) …
-e) 1) Mitglieder der Anstaltsleitungen Jugendheim Aarburg
+c) * …
+d) * …
+e) * Mitglieder der Anstaltsleitungen Jugendheim Aarburg
 und Justizvollzugsanstalt Lenzburg
 Fr. 4'000.–
-f) 5) Mitarbeitende Vollzugsdienste und Bewährungshilfe
+f) * Mitarbeitende Vollzugsdienste und Bewährungshilfe
 Fr. 3'000.–
-g) 5) Mitglieder sowie Fachrichterinnen und Fachrichter von
+g) * Mitglieder sowie Fachrichterinnen und Fachrichter von
 Gerichten, welche Pikettdienst leisten, durch Beschluss
-des Leitungsorgans der Gerichte bis maximal
+der Justizleitung bis maximal
 Fr. 4'000.–
 2
 Die Anstellungsbehörde kann an Stelle einer Barauszahlung Freizeit in gleichem
-Umfang gewähren. 6)
+Umfang gewähren. *
 § 11
 Pikettdienst von Mitgliedern des kantonalen Führungsstabes
-1
 Mitglieder des kantonalen Führungsstabes erhalten eine jährliche Entschädigung
 für Pikettdienst von Fr. 500.–, sofern sie nicht bereits eine andere Pikettdienstpauschale erhalten.
+
+1
+
 § 12
 Pikettdienst im Strassenunterhalt
 Für Pikettdienst im Strassenunterhalt werden an Stelle von Entschädigungen gemäss § 6 folgende jährliche Pauschalentschädigungen ausgerichtet:
-a) 1) Für den Unterhalt an Kantonsstrassen während des Winterdienstes:
+a) * Für den Unterhalt an Kantonsstrassen während des Winterdienstes:
 Fr. 2'300.–
-b) 7) …
+b) * …
+c) * …
+d) * für den ganzjährigen Unterhalt von Kantonsstrassen als
+Strassenmeisterin/Strassenmeister und Leitung Elektrodienst:
+Fr. 3'000.–
+e) * für den ganzjährigen Elektrodienst an Kantonsstrassen:
+Fr. 1'900.–
 1
-
-1)
-2)
-
-3)
-4)
-5)
-6)
-
-7)
 
 4
 
-Fassung vom 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-25)
-Fassung gemäss Verordnung vom 8. September 2004, in Kraft seit 1. November 2004
-(AGS 2004 S. 116).
-Fassung vom 9. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010 S. 202)
-Aufgehoben am 9. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010 S. 202)
-Eingefügt am 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-25)
-Eingefügt durch Verordnung vom 8. September 2004, in Kraft seit 1. November 2004
-(AGS 2004 S. 116).
-Aufgehoben am 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-25)
-
 161.221
-c) 1) …
-d) 2) für den ganzjährigen Unterhalt von Kantonsstrassen als
-Strassenmeisterin/Strassenmeister und Leitung Elektrodienst:
-e) 2) für den ganzjährigen Elektrodienst an Kantonsstrassen:
-
-Fr. 3'000.–
-Fr. 1'900.–
-
 § 13
 Überwachung des Strassenzustandes ab Wohnort
 1
@@ -289,17 +247,12 @@ Einsatz bei Wahlen und Abstimmungen
 1
 Mitarbeitende der Staatskanzlei, die bei Wahlen und Abstimmungen an Samstagen
 und Sonntagen mitarbeiten, erhalten neben der Zeitgutschrift eine Entschädigung
-von Fr. 30.– pro Stunde. 2)
-
-1)
-2)
-
-Aufgehoben am 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-25)
-Fassung vom 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-25)
+von Fr. 30.– pro Stunde. *
 
 5
 
 161.221
+
 3. Schluss- und Übergangsbestimmungen
 § 18
 Aufhebung geltenden Rechts
@@ -343,6 +296,356 @@ AGS Bd. 10 S. 477; Bd. 12 S. 255; Bd. 13 S. 11
 AGS Bd. 8 S. 516; Bd. 9 S. 37; Bd. 10 S. 35, 501; Bd. 11 S. 223, 307; Bd. 12 S. 181, 533;
 Bd. 13 S. 471; 2001 S. 37
 AGS Bd. 8 S. 523; Bd. 10 S. 514; Bd. 12 S. 265
+
+161.221
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+08.09.2004
+08.09.2004
+08.09.2004
+08.09.2004
+08.09.2004
+09.06.2010
+09.06.2010
+09.06.2010
+09.06.2010
+16.11.2011
+16.11.2011
+16.11.2011
+
+Inkrafttreten
+01.11.2004
+01.11.2004
+01.11.2004
+01.11.2004
+01.11.2004
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+
+16.11.2011
+
+01.01.2012
+
+16.11.2011
+
+01.01.2012
+
+16.11.2011
+
+01.01.2012
+
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+27.06.2012
+
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+
+Element
+§ 1 Abs. 2
+§ 6bis
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 12 Abs. 1, lit. e)
+§ 3 Abs. 3
+§ 10 Abs. 1, lit. b)
+§ 10 Abs. 1, lit. c)
+§ 10 Abs. 1, lit. d)
+§ 3 Abs. 1
+§ 6 Abs. 1
+§ 6 Abs. 1, Tabelle, "2
+bis 4"
+§ 6 Abs. 1, Tabelle, "bis
+12"
+§ 6 Abs. 1, Tabelle, "bis
+18"
+§ 6 Abs. 1, Tabelle, "bis
+24"
+§ 6 Abs. 2
+§ 10
+§ 10 Abs. 1, lit. a)
+§ 10 Abs. 1, lit. e)
+§ 10 Abs. 1, lit. f)
+§ 10 Abs. 1, lit. g)
+§ 12 Abs. 1, lit. a)
+§ 12 Abs. 1, lit. b)
+§ 12 Abs. 1, lit. c)
+§ 12 Abs. 1, lit. d)
+§ 12 Abs. 1, lit. e)
+§ 17 Abs. 1
+§ 10 Abs. 1, lit. g)
+
+Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 2004 S. 116
+AGS 2004 S. 116
+AGS 2004 S. 116
+AGS 2004 S. 116
+AGS 2004 S. 116
+AGS 2010 S. 202
+AGS 2010 S. 202
+AGS 2010 S. 202
+AGS 2010 S. 202
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+
+aufgehoben
+
+AGS 2011/6-25
+
+aufgehoben
+
+AGS 2011/6-25
+
+aufgehoben
+
+AGS 2011/6-25
+
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2012/5-9
+
+7
+
+161.221
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 2
+§ 3 Abs. 1
+§ 3 Abs. 3
+§ 6 Abs. 1
+§ 6 Abs. 1, Tabelle, "2
+bis 4"
+§ 6 Abs. 1, Tabelle, "bis
+12"
+§ 6 Abs. 1, Tabelle, "bis
+18"
+§ 6 Abs. 1, Tabelle, "bis
+24"
+§ 6 Abs. 2
+§ 6bis
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 1, lit. a)
+§ 10 Abs. 1, lit. b)
+§ 10 Abs. 1, lit. c)
+§ 10 Abs. 1, lit. d)
+§ 10 Abs. 1, lit. e)
+§ 10 Abs. 1, lit. f)
+§ 10 Abs. 1, lit. g)
+§ 10 Abs. 1, lit. g)
+§ 10 Abs. 2
+§ 12 Abs. 1, lit. a)
+§ 12 Abs. 1, lit. b)
+§ 12 Abs. 1, lit. c)
+§ 12 Abs. 1, lit. d)
+§ 12 Abs. 1, lit. e)
+§ 12 Abs. 1, lit. e)
+§ 17 Abs. 1
+
+8
+
+Beschluss
+08.09.2004
+16.11.2011
+09.06.2010
+16.11.2011
+16.11.2011
+
+Inkrafttreten
+01.11.2004
+01.01.2012
+01.01.2011
+01.01.2012
+01.01.2012
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 2004 S. 116
+AGS 2011/6-25
+AGS 2010 S. 202
+AGS 2011/6-25
+AGS 2011/6-25
+
+16.11.2011
+
+01.01.2012
+
+aufgehoben
+
+AGS 2011/6-25
+
+16.11.2011
+
+01.01.2012
+
+aufgehoben
+
+AGS 2011/6-25
+
+16.11.2011
+
+01.01.2012
+
+aufgehoben
+
+AGS 2011/6-25
+
+16.11.2011
+08.09.2004
+16.11.2011
+08.09.2004
+16.11.2011
+09.06.2010
+09.06.2010
+09.06.2010
+16.11.2011
+16.11.2011
+16.11.2011
+27.06.2012
+08.09.2004
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+08.09.2004
+16.11.2011
+16.11.2011
+
+01.01.2012
+01.11.2004
+01.01.2012
+01.11.2004
+01.01.2012
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.11.2004
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.11.2004
+01.01.2012
+01.01.2012
+
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+
+AGS 2011/6-25
+AGS 2004 S. 116
+AGS 2011/6-25
+AGS 2004 S. 116
+AGS 2011/6-25
+AGS 2010 S. 202
+AGS 2010 S. 202
+AGS 2010 S. 202
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2012/5-9
+AGS 2004 S. 116
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2011/6-25
+AGS 2004 S. 116
+AGS 2011/6-25
+AGS 2011/6-25
 
 161.221
 
