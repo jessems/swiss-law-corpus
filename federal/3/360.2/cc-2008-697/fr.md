@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordonnance du 15 octobre 2008 sur le Système national d’enquête (Ordonnance SNE)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ judiciaire fédérale
 360.2
 
 (Ordonnance JANUS)
-du 15 octobre 2008 (Etat le 1er janvier 2010)
+du 15 octobre 2008 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 13, al. 1, et 15 de la loi fédérale du 7 octobre 1994 sur les Offices centraux
@@ -145,6 +145,7 @@ l’art. 2 LOC dans les domaines suivants:
 4
 5
 6
+7
 
 2
 
@@ -159,18 +160,18 @@ b.
 la reconnaissance et la lutte contre le crime organisé au sens des art. 7 et 8
 LOC et 337, al. 1, du code pénal (CP)6;
 
-RS 312.0
-RS 812.121
-RS 311.0
-
-Système informatisé de la Police judiciaire fédérale
-
-360.2
-
 c.
 
 la lutte contre la fausse monnaie, au sens de la Convention internationale du
 20 avril 1929 pour la répression du faux monnayage7;
+RS 312.0
+RS 812.121
+RS 311.0
+RS 0.311.51
+
+Système informatisé de la Police judiciaire fédérale
+
+360.2
 
 d.
 
@@ -216,8 +217,11 @@ police14.
 coopération avec d’autres Etats Schengen. Leur saisie et leur traitement se font
 conformément aux dispositions de la présente ordonnance et de l’ordonnance N-SIS
 du 7 mai 200815.
+5 Les autorités cantonales de poursuite pénale et les services de police criminelle des
 
-7
+cantons peuvent également traiter dans les sous-catégories «Journaux» et «Personnes
+et antécédents» de JANUS des données se rapportant à des infractions qui n’entrent
+pas dans la compétence fédérale et qui ne tombent pas sous le coup des dispositions
 8
 9
 10
@@ -227,7 +231,6 @@ du 7 mai 200815.
 14
 15
 
-RS 0.311.51
 RS 0.311.31
 RS 0.311.32
 RS 0.311.33
@@ -243,11 +246,6 @@ RS 362.0
 
 Coordination et prestation de service de la police
 
-5 Les autorités cantonales de poursuite pénale et les services de police criminelle des
-
-cantons peuvent également traiter dans les sous-catégories «Journaux» et «Personnes
-et antécédents» de JANUS des données se rapportant à des infractions qui n’entrent
-pas dans la compétence fédérale et qui ne tombent pas sous le coup des dispositions
 de la PPF16, de la LOC et de la LMSI. Ces données sont gérées séparément de celles
 désignées aux al. 1 à 4. Leur traitement se fait conformément aux dispositions cantonales.
 Art. 4
@@ -305,13 +303,7 @@ e.
 l’accomplissement des tâches telles que répertoires téléphoniques, extraits de
 presse, descriptifs des compétences de diverses administrations ou informations provenant de sources accessibles au public;
 
-RS 312.0
-
-Système informatisé de la Police judiciaire fédérale
-
 f.
-
-360.2
 
 «Rapport de situation» (LA), où sont enregistrés des rapports décrivant la
 situation nationale et internationale;
@@ -319,6 +311,12 @@ situation nationale et internationale;
 g.
 
 «Analyses» (AN), où sont enregistrés les résultats des mandats d’analyse;
+
+RS 312.0
+
+Système informatisé de la Police judiciaire fédérale
+
+360.2
 
 h.
 
@@ -385,19 +383,17 @@ Sous-catégorie «Gestion des affaires et des dossiers» (GA)
 gestion des documents et des dossiers de fedpol qui se rapportent à des affaires
 impliquant des personnes physiques, des personnes morales ou des objets. Il peut
 contenir toutes les communications, notamment les appels téléphoniques, les messages électroniques et les lettres, adressées à fedpol ou émanant de lui.
-
-5
-
-360.2
-
-Coordination et prestation de service de la police
-
 2 Il donne accès:
 
 a.
 
 aux documents informatisés se rapportant aux affaires traitées par la Police
 judiciaire fédérale, sous forme de textes ou d’images;
+5
+
+360.2
+
+Coordination et prestation de service de la police
 
 b.
 
@@ -456,6 +452,10 @@ n’a été enregistrée ne peuvent être traitées dans JANUS que si cela s’a
 
 les sous-catégories «Personnes et antécédents» et «Journaux» pour autant qu’elles
 soient en rapport avec une identité ou une affaire déjà traitée en vertu des al. 1 à 4.
+7 Seules les données énumérées à l’annexe 1 peuvent être traitées dans JANUS.
+8 Peuvent être traitées temporairement dans JANUS les données relatives à la coor-
+
+dination d’enquêtes internationales ou intercantonales au sens de l’art. 2, let. b,
 17
 
 6
@@ -466,10 +466,6 @@ Système informatisé de la Police judiciaire fédérale
 
 360.2
 
-7 Seules les données énumérées à l’annexe 1 peuvent être traitées dans JANUS.
-8 Peuvent être traitées temporairement dans JANUS les données relatives à la coor-
-
-dination d’enquêtes internationales ou intercantonales au sens de l’art. 2, let. b,
 LOC. Ces données sont traitées dans une catégorie particulière. Le service de
 contrôle procède à leur vérification au plus tard trois ans après la saisie et les efface
 si celles-ci ne peuvent être traitées conformément aux al. 1 à 7.
@@ -546,17 +542,16 @@ leurs compétences à la lutte contre le crime intercantonal ou international.
 électronique peuvent en outre être mises à la disposition des personnes qui apportent
 un soutien logistique ou organisationnel à la bonne marche de JANUS et contribuent
 à la gestion et à la formation de ses utilisateurs.
+4 La messagerie électronique, à l’exclusion des contenus de l’intranet JANUS, peut
+
+être utilisée par la Police judiciaire fédérale et par d’autres autorités chargées de
+tâches de poursuite pénale pour se communiquer des données de manière sécurisée.
 
 7
 
 360.2
 
 Coordination et prestation de service de la police
-
-4 La messagerie électronique, à l’exclusion des contenus de l’intranet JANUS, peut
-
-être utilisée par la Police judiciaire fédérale et par d’autres autorités chargées de
-tâches de poursuite pénale pour se communiquer des données de manière sécurisée.
 
 Section 3
 
@@ -595,6 +590,7 @@ le maintien de la sécurité intérieure et extérieure de la Suisse;
 21
 22
 23
+24
 
 8
 
@@ -616,6 +612,12 @@ i.
 
 le chef de projet et les administrateurs du système;
 
+j.
+
+le Domaine de direction Entraide judiciaire internationale de l’Office fédéral
+de la justice, uniquement en rapport avec des procédures d’entraide judiciaire au sens de la loi fédérale du 20 mars 1981 sur l’entraide internationale en
+matière pénale24.25
+
 Nouvelle teneur selon le ch. II 14 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
 renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
 Nouvelle teneur selon le ch. II 14 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
@@ -627,16 +629,11 @@ renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121
 RS 142.20
 Nouvelle teneur selon le ch. II 14 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
 renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+RS 351.1
 
 Système informatisé de la Police judiciaire fédérale
 
-j.
-
 360.2
-
-le Domaine de direction Entraide judiciaire internationale de l’Office fédéral
-de la justice, uniquement en rapport avec des procédures d’entraide judiciaire au sens de la loi fédérale du 20 mars 1981 sur l’entraide internationale en
-matière pénale24.25
 
 2 Les services de fedpol qui ne participent pas à la poursuite pénale, mais qui assurent le triage et la gestion des dossiers peuvent, pour accomplir leurs tâches légales,
 bénéficier d’un accès en ligne à JANUS limité à leurs besoins.
@@ -676,19 +673,6 @@ cantonales chargées de l’enquête peuvent leur refuser cet accès en ligne.
 service cantonal compétent peuvent étendre l’accès aux données en ligne à l’autorité
 correspondante du canton concerné. Ils prennent auparavant contact avec les autorités cantonales chargées de l’enquête.
 
-24
-25
-
-RS 351.1
-Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 6305).
-
-9
-
-360.2
-
-Coordination et prestation de service de la police
-
 Section 4
 
 Traitement des données
@@ -701,6 +685,18 @@ Saisie des données
 
 cantons introduisent eux-mêmes dans JANUS les données qu’ils ont recueillies. Ce
 faisant, ils déterminent les catégories d’antécédents et qualifient ces antécédents
+
+25
+
+Nouvelle teneur selon le ch. 15 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le
+1er janv. 2009 (RO 2008 6305).
+
+9
+
+360.2
+
+Coordination et prestation de service de la police
+
 comme étant fiables ou peu fiables en fonction de leur provenance, de leur mode
 d’obtention, de leur contenu et des données déjà disponibles.
 2 Les données destinées à la sous-catégorie «Personnes et antécédents», sauf celles
@@ -746,14 +742,7 @@ aux dispositions de la présente ordonnance.
 5 Fedpol précise les modalités de la vérification des données dans le règlement sur le
 
 traitement des données.
-
-10
-
-Système informatisé de la Police judiciaire fédérale
-
 Art. 16
-
-360.2
 
 Appréciation générale et périodique des données de la sous-catégorie
 «Personnes et antécédents»
@@ -763,6 +752,12 @@ Appréciation générale et périodique des données de la sous-catégorie
 données de la sous-catégorie «Personnes et antécédents» au plus tard tous les quatre
 ans après la saisie de la première donnée.
 2 Il examine en particulier:
+
+10
+
+Système informatisé de la Police judiciaire fédérale
+
+360.2
 
 a.
 
@@ -818,11 +813,6 @@ police administrative de la Confédération et des cantons, ainsi que les autori
 c.
 
 les organes de surveillance des frontières et les services douaniers;
-11
-
-360.2
-
-Coordination et prestation de service de la police
 
 d.
 
@@ -834,8 +824,14 @@ e.
 
 les contrôles des habitants et les autorités chargées de l’administration des
 registres du commerce, des registres d’état civil, des registres fiscaux, des
-registres de la circulation routière, des registres de l’aviation civile et des registres fonciers;
 
+11
+
+360.2
+
+Coordination et prestation de service de la police
+
+registres de la circulation routière, des registres de l’aviation civile et des registres fonciers;
 f.
 
 les autorités compétentes en matière de relations diplomatiques et consulaires;
@@ -878,23 +874,18 @@ Communication de données à d’autres destinataires
 
 motiver ses demandes d’entraide administrative, la Police judiciaire fédérale peut
 communiquer des données personnelles enregistrées dans JANUS à d’autres destinataires, à savoir:
-a.
 
 26
 
 12
 
+a.
+
 les autorités d’autres Etats exerçant des fonctions de poursuite pénale et de
 police, dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC
 sont remplies;
 
-RS 360.1
-
-Système informatisé de la Police judiciaire fédérale
-
 b.
-
-360.2
 
 les tribunaux internationaux, ainsi que les organisations internationales exerçant des fonctions de poursuite pénale et de police (notamment Europol et
 Interpol), dans la mesure où les conditions énumérées à l’art. 13, al. 2, LOC
@@ -908,6 +899,10 @@ d.
 
 l’Administration fédérale des finances;
 
+RS 360.1
+
+Système informatisé de la Police judiciaire fédérale
+
 e.
 
 l’Autorité fédérale de surveillance des marchés financiers27;
@@ -915,6 +910,8 @@ l’Autorité fédérale de surveillance des marchés financiers27;
 f.
 
 l’Autorité fédérale de surveillance des marchés financiers28;
+
+360.2
 
 g.
 
@@ -953,6 +950,8 @@ qu’elles en aient besoin dans l’accomplissement de leurs tâches légales:
 
 28
 
+29
+
 a.
 
 les autorités d’autres Etats exerçant des fonctions de poursuite pénale, pour
@@ -968,21 +967,6 @@ c.
 
 les autorités financières de la Confédération et des cantons, pour leurs enquêtes de police judiciaire dans le domaine fiscal;
 
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte. Précédemment: la Commission fédérale
-des banques.
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte. Précédemment: l’autorité de contrôle en
-matière de lutte contre le blanchiment d’argent.
-
-13
-
-360.2
-
-Coordination et prestation de service de la police
-
 d.
 
 l’Administration fédérale des finances, dans le cadre des procédures pénales
@@ -995,6 +979,21 @@ dans son activité de surveillance découlant de la législation sur les banques
 les bourses et les fonds de placement, s’il s’agit d’informations fiables qui
 sont nécessaires à une procédure ou de nature à entraîner l’ouverture d’une
 procédure;
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte. Précédemment: la Commission fédérale
+des banques.
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte. Précédemment: l’autorité de contrôle en
+matière de lutte contre le blanchiment d’argent.
+Précédemment: la Commission fédérale des banques.
+
+13
+
+360.2
+
+Coordination et prestation de service de la police
 
 f.
 
@@ -1041,20 +1040,6 @@ autorités de poursuite pénale et de police de leur canton. La Police judiciair
 de leur fiabilité et de leur actualité. Il ne peut les utiliser que dans le but en vue
 duquel elles lui ont été communiquées. Il doit être prévenu des restrictions d’emploi
 et du fait que la Police judiciaire fédérale se réserve le droit d’exiger des informations sur l’utilisation qui aura été faite de ces données.
-29
-30
-31
-
-14
-
-Précédemment: la Commission fédérale des banques.
-Précédemment: l’autorité de contrôle en matière de lutte contre le blanchiment d’argent.
-RS 955.0
-
-Système informatisé de la Police judiciaire fédérale
-
-360.2
-
 5 La communication, ainsi que le destinataire, l’objet et le motif de la demande de
 
 renseignements sont enregistrés dans JANUS.
@@ -1066,6 +1051,18 @@ Traitement de données dans des systèmes d’analyse externes
 
 externe spécifiquement destiné à l’analyse pour exécuter une mission d’analyse dont
 le contenu et la durée sont définis:
+30
+31
+
+14
+
+Précédemment: l’autorité de contrôle en matière de lutte contre le blanchiment d’argent.
+RS 955.0
+
+Système informatisé de la Police judiciaire fédérale
+
+360.2
+
 a.
 
 par la direction de la Police judiciaire fédérale; une telle mission ne peut être
@@ -1109,7 +1106,17 @@ Schengen sont effacées conformément à l’art. 45 de l’ordonnance N-SIS du 
 
 ports de police» qui ne sont pas mises en relation avec d’autres sous-systèmes ou
 sous-catégories sont effacées trois ans après la saisie.
+7 Les données des sous-catégories visées à l’art. 5, let. i et j, qui ne sont pas mises en
 
+relation avec d’autres sous-systèmes ou sous-catégories sont effacées dix ans après
+la saisie.
+Art. 23
+
+Communication de l’effacement des données
+
+Lorsque des données JANUS, à l’exclusion des données concernant des tierces
+personnes (art. 16, al. 3), sont effacées, le service de contrôle doit préalablement en
+informer l’organe ayant effectué la saisie.
 32
 33
 
@@ -1122,17 +1129,6 @@ RS 362.0
 
 Coordination et prestation de service de la police
 
-7 Les données des sous-catégories visées à l’art. 5, let. i et j, qui ne sont pas mises en
-
-relation avec d’autres sous-systèmes ou sous-catégories sont effacées dix ans après
-la saisie.
-Art. 23
-
-Communication de l’effacement des données
-
-Lorsque des données JANUS, à l’exclusion des données concernant des tierces
-personnes (art. 16, al. 3), sont effacées, le service de contrôle doit préalablement en
-informer l’organe ayant effectué la saisie.
 Art. 24
 
 Archivage
@@ -1158,13 +1154,6 @@ Art. 25
 Droit des personnes concernées à être renseignées
 
 Toute demande de renseignements concernant JANUS est régie par:
-
-34
-35
-36
-
-16
-
 a.
 
 l’art. 8 LSIP pour les données saisies en vertu de l’art. 3, al. 1;
@@ -1183,15 +1172,7 @@ d.
 
 le droit cantonal pour les données saisies en vertu de l’art. 3, al. 5.
 
-RS 235.1
-RS 152.1
-RS 0.362.2
-
-Système informatisé de la Police judiciaire fédérale
-
 Art. 26
-
-360.2
 
 Sécurité des données
 
@@ -1206,6 +1187,25 @@ Journalisation
 1 Tout traitement de données figurant dans JANUS est consigné dans un procès-
 
 verbal. Les procès-verbaux de journalisation sont conservés durant un an.
+
+34
+35
+36
+37
+38
+
+16
+
+RS 235.1
+RS 152.1
+RS 0.362.2
+RS 235.11
+RS 172.010.58
+
+Système informatisé de la Police judiciaire fédérale
+
+360.2
+
 2 Le DFJP précise, dans une directive, les modalités régissant l’évaluation de la
 
 journalisation du traitement des données.
@@ -1252,12 +1252,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 5 décembre 2008.
 
-37
-38
 39
 
-RS 235.11
-RS 172.010.58
 [RO 2002 96, 2006 941, 2007 6707]
 
 17
@@ -1266,12 +1262,4160 @@ RS 172.010.58
 
 Coordination et prestation de service de la police
 
-Annexes 1 et 240
+Annexes 140
 
 40
 
 18
 
-Les annexes 1 et 2 et leurs modifications ne sont publiées ni dans le RO, ni dans le RS.
-Des tirés à part peuvent être obtenus à l’OFCL, Vente des publications fédérales,
-3003 Berne.
+L’annexes 1 et ses modifications ne sont publiées ni au RO ni au RS. Des tirés à part
+peuvent être obtenus à l’OFCL, Vente des publications fédérales, 3003 Berne.
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Annexe 241
+(art. 11, al. 6)
+
+Matrice d’accès de JANUS
+Système d’appui aux enquêtes de police judiciaire de la Confédération (art. 10 et 18 LSIP)
+
+41
+
+19
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Gestion des affaires
+et des dossiers
+
+E-mail
+
+Informations
+policières
+
+Types et techniques
+de fausse monnaie
+
+Fausse
+monnaie
+
+Rapports de police
+
+Intranet
+
+Analyse
+(avec outil d’analyse)
+
+GA
+
+Evaluation JO
+(interne)
+
+ER
+
+Détail
+Journal
+
+RP
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+fedpol – Police judiciaire fédérale (PJF)
+C PJF + experts
+Officiers d’enquête
+Chefs de division
+Assistant d’officier d’enquête + assistant de C Div.
+Chef de commissariat + suppl.
+Enquêteur
+Collab. Coordination
+Collab., coordinateur, chef d’engagement, observateur
+C + collab. Fausse monnaie
+C + collab. Police scientifique
+Analyste PJF
+Superutilisateur PJF
+
+JO
+
+Identités
+et antécédents
+
+PV
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+G
+G
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+D
+–
+–
+–
+
+Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013
+(RO 2012 6731).
+
+360.2
+
+Coordination et prestation de service de la police
+
+Rapports de police
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Gestion des affaires
+et des dossiers
+
+E-mail
+
+Informations
+policières
+
+Types et techniques
+de fausse monnaie
+
+Fausse
+monnaie
+
+Analyse
+(avec outil d’analyse)
+
+Intranet
+
+Evaluation JO
+(interne)
+
+GA
+
+Détail
+Journal
+
+ER
+
+D
+D
+–
+A*
+
+G
+G
+–
+G
+
+D
+D
+–
+A*
+
+D
+D
+–
+A*
+
+G
+G
+–
+G
+
+–
+–
+–
+–
+
+A*
+A*
+–
+A*
+
+A*
+A*
+–
+A*
+
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+
+G
+G
+G
+G
+
+–
+–
+–
+–
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+–
+G
+–
+G
+–
+–
+
+–
+A*
+A*
+A*
+A*
+–
+–
+
+–
+A*
+A*
+A*
+A*
+–
+–
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+
+Légende:
+G (Get)
+= Interroger
+A (Add)
+= Interroger
+Saisir
+Modifier
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+D (Delete)
+= Interroger
+Saisir
+Modifier
+Effacer
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+20
+
+RP
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+C + collab. Service de contrôle KJI
+Mandant de projet
+SCOCI
+C + collab. Service de protection des témoins
+fedpol – Coopération policière internationale (CPI)
+C CPI
+Coopération policière opérationnelle (utilisateur)
+Coopération policière opérationnelle (superutilisateur)
+Centrale d’engagement (utilisateur)
+Centrale d’engagement (superutilisateur)
+Stratégie (C Div., C Dom., collab.)
+Soutien à la conduite
+
+JO
+
+Identités
+et antécédents
+
+PV
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Matrice d’accès de JANUS
+Système d’appui aux enquêtes de police judiciaire de la Confédération (art. 10 et 18 LSIP)
+
+21
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Gestion des affaires et
+des dossiers
+
+E-mail
+
+Informations
+policières
+
+Types et techniques de
+fausse monnaie
+
+Fausse
+monnaie
+
+Rapports de police
+
+Intranet
+
+Analyse
+(avec outil d’analyse)
+
+GA
+
+Evaluation JO
+(interne)
+
+ER
+
+Détail
+Journal
+
+RP
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+fedpol – Services
+Systèmes de police (analyste TI)
+Domaine Hooliganisme
+Offices centraux Explosifs, pyrotechnie et Armes
+KILA
+fedpol – Service fédéral de sécurité (SFS)
+C Div., rédacteur
+C + collab. GELA
+C + collab. SMRE, SVE, SIBEL
+fedpol – Etat-major
+Conseiller à la protection des données + suppl.
+Service juridique
+C + collab. MROS
+SRC
+Evaluation / Analyse
+Service des étrangers
+Saisie de données / Triage
+
+JO
+
+Identités et
+antécédents
+
+PV
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+D
+G
+–
+–
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+G
+–
+–
+–
+
+D
+A*
+–
+–
+
+D
+A*
+–
+–
+
+D
+A*
+A*
+A*
+
+D
+A
+A
+A
+
+D
+G
+G
+G
+
+D
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A*
+A*
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+P
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+–
+
+G
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+G
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+360.2
+
+Coordination et prestation de service de la police
+
+Rapports de police
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Gestion des affaires et
+des dossiers
+
+E-mail
+
+Informations
+policières
+
+Types et techniques de
+fausse monnaie
+
+Fausse
+monnaie
+
+Analyse
+(avec outil d’analyse)
+
+Intranet
+
+Evaluation JO
+(interne)
+
+GA
+
+Détail
+Journal
+
+ER
+
+Détail
+Contrôle téléphonique
+
+RP
+
+–
+G
+P
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+–
+G
+
+–
+–
+–
+
+Légende:
+G (Get)
+= Interroger
+= Interroger
+Saisir
+Modifier
+A (Add)
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+D (Delete)
+= Interroger
+Saisir
+Modifier
+Effacer
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+22
+
+AN
+
+Evaluation PV
+(interne)
+
+C + collab. SRC
+Conseiller à la protection des données SRC
+Domaine Sécurité
+
+JO
+
+Identités et
+antécédents
+
+PV
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Matrice d’accès de JANUS
+Système d’appui aux enquêtes de police judiciaire de la Confédération (art. 10 et 18 LSIP)
+
+23
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Identités et
+antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+Détail
+Journal
+
+Fausse
+monnaie
+
+Rapports de police
+
+Intranet
+
+Analyse
+(avec outil d’analyse)
+
+GA
+
+Evaluation JO
+(interne)
+
+ER
+
+Détail
+Journal
+
+RP
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+CSI – DFJP
+Développeur
+Corps de police cantonaux (Suisse)
+Superutilisateur JANUS
+Collab. des corps de police
+Analyste
+Assistant des corps de police
+Autres collab. des corps de police
+(TI, secrétariat, etc.)
+Soutien logistique et administratif
+Rédacteur web cantonal
+Autres autorités
+Juge d’instruction + Ministère public de
+la Confédération
+Juge d’instruction + Ministères publics
+cantonaux
+Surveillance de la correspondance par poste et
+télécommunication SCPT (CSI-DFJP)
+
+JO
+
+Identités et
+antécédents
+
+PV
+
+D
+
+G
+
+D
+
+D
+
+G
+
+D
+
+D
+
+D
+
+D
+
+A
+
+–
+
+D
+
+D*
+A*
+A*
+A*
+–
+
+G
+G
+G
+G
+–
+
+D*
+A*
+A*
+A*
+–
+
+D*
+A*
+A*
+A*
+–
+
+G
+G
+G
+G
+–
+
+G
+–
+G
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+G
+D*
+
+–
+–
+
+P
+
+–
+
+G
+
+G
+
+–
+
+G 1)
+
+–
+
+–
+
+–
+
+A
+
+G
+
+–
+
+P
+
+–
+
+G
+
+G
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+G
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+–
+
+–
+
+360.2
+
+Coordination et prestation de service de la police
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Identités et
+antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+Détail
+Journal
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A*
+
+A
+
+–
+
+–
+
+P
+P
+P
+P
+P
+P
+P
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+D*
+G
+
+–
+–
+
+Légende:
+G (Get)
+= Interroger
+1) Centrale d’analyse et d’évaluation (ZAP)
+A (Add)
+= Interroger
+Saisir
+Modifier
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+D (Delete)
+= Interroger
+Saisir
+Modifier
+Effacer
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+24
+
+Fausse
+monnaie
+
+Rapports de police
+
+Intranet
+
+Analyse
+(avec outil d’analyse)
+
+GA
+
+Evaluation JO
+(interne)
+
+ER
+
+Détail
+Journal
+
+RP
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+Office fédéral de la justice (OFJ), Domaine de
+direction Entraide judiciaire internationale
+Corps des gardes-frontière et autorités douanières
+Section Opérations, cmdt Cgfr
+Centrales d’engagement, cmdts rég. Cgfr
+Planification et engagement, cmdts rég. Cgfr
+Bureau de liaison / CCPD, Cgfr
+Resp. applications et processus, cmdt Cgfr
+Office central antifraude douanière, DGD
+Section antifraude douanière, Direction
+d’arrondissement des douanes
+Rédacteur web Cgfr
+Collab.
+
+JO
+
+Identités et
+antécédents
+
+PV
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Matrice d’accès de JANUS
+Système d’appui aux enquêtes de police judiciaire de la Confédération (art. 10 et 18 LSIP)
+
+Remise aux
+archives fédérales
+
+G
+D
+–
+G
+–
+
+D
+G
+–
+G
+–
+
+G
+D
+D
+G
+–
+
+–
+G
+–
+–
+D
+
+D
+
+D
+
+D
+
+D
+
+Légende:
+= Interroger
+G (Get)
+A (Add)
+= Interroger
+Saisir
+Modifier
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+= Interroger
+Saisir
+Modifier
+Effacer
+D (Delete)
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+25
+
+BAR
+
+Contrôle des
+données
+
+KONTR
+
+Gestion des
+utilisateurs
+
+fedpol
+Chef de projet + administrateur JANUS
+C + suppl. Service de contrôle KJI
+Collab. Service de contrôle KJI
+Conseiller à la protection des données + suppl.
+Archiviste fedpol
+CSI-DFJP
+Développeur
+
+ADMIN
+
+Journalisation
+
+PROT
+
+360.2
+
+Coordination et prestation de service de la police
+
+Matrice d’accès de JANUS
+Système de traitement des données relatives aux infractions fédérales (art. 11 et 18 LSIP)
+
+26
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Identités et
+antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+Détail
+Journal
+
+Fausse
+monnaie
+
+Rapports de police
+
+Intranet
+
+Analyse
+(avec outil d’analyse)
+
+GA
+
+Evaluation JO
+(interne)
+
+ER
+
+Détail
+Journal
+
+RP
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+fedpol – Police judiciaire fédérale (PJF)
+C PJF + experts
+Officiers d’enquête
+Chefs de division
+Assistant d’officier d’enquête + assistant de C Div.
+Chef de commissariat + suppl.
+Enquêteur
+Collab. Coordination
+Collab., coordinateur, chef d’engagement, observateur
+C + collab. Fausse monnaie
+C + collab. Police scientifique
+Analyste PJF
+Superutilisateur PJF
+C + collab. Service de contrôle KJI
+Mandant de projet
+SCOCI
+C+collab. Service de protection des témoins
+
+JO
+
+Identités et
+antécédents
+
+PV
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+D
+D
+–
+A*
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+–
+G
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+D
+D
+–
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+D
+D
+–
+A*
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+–
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+G
+G
+–
+G
+–
+–
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+–
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+–
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+D
+–
+–
+–
+–
+–
+–
+–
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Rapports de police
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Identités et
+antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+Détail
+Journal
+
+Fausse
+monnaie
+
+Analyse
+(avec outil d’analyse)
+
+Intranet
+
+Evaluation JO
+(interne)
+
+GA
+
+Détail
+Journal
+
+ER
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+–
+G
+–
+G
+–
+–
+
+–
+A*
+A*
+A*
+A*
+–
+–
+
+–
+A*
+A*
+A*
+A*
+–
+–
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+
+Légende:
+G (Get)
+= Interroger
+= Interroger
+Saisir
+Modifier
+A (Add)
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+D (Delete)
+= Interroger
+Saisir
+Modifier
+Effacer
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+27
+
+RP
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+fedpol – Coopération policière internationale (CPI)
+C CPI
+Coopération policière opérationnelle (utilisateur)
+Coopération policière opérationnelle (superutilisateur)
+Centrale d’engagement (utilisateur)
+Centrale d’engagement (superutilisateur)
+Stratégie (C Div., C Dom., collab.)
+Soutien à la conduite
+
+JO
+
+Identités et
+antécédents
+
+PV
+
+360.2
+
+Coordination et prestation de service de la police
+
+Matrice d’accès de JANUS
+Système de traitement des données relatives aux infractions fédérales (art. 11 et 18 LSIP)
+
+28
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Identités et
+antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+Détail
+Journal
+
+Fausse
+monnaie
+
+Rapports de police
+
+Intranet
+
+Analyse
+(avec outil d’analyse)
+
+GA
+
+Evaluation JO
+(interne)
+
+ER
+
+Détail
+Journal
+
+RP
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+fedpol – Services
+Systèmes de police (analyste TI)
+Domaine Hooliganisme
+Offices centraux Explosifs, pyrotechnie et Armes
+KILA
+fedpol – Service fédéral de sécurité (SFS)
+C Div., rédacteur
+C + collab. GELA
+C + collab. SMRE, SVE, SIBEL
+fedpol – Etat-major
+Conseiller à la protection des données + suppl.
+Service juridique
+C + collab. MROS
+SRC
+Evaluation / Analyse
+Service des étrangers
+Saisie de données / Triage
+
+JO
+
+Identités et
+antécédents
+
+PV
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+D
+–
+–
+–
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+G
+–
+–
+–
+
+D
+A*
+–
+–
+
+D
+A*
+–
+–
+
+D
+A*
+A*
+A*
+
+D
+A
+A
+A
+
+D
+G
+G
+G
+
+D
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A*
+A*
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+P
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+–
+
+G
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+G
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Rapports de police
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Identités et
+antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+Détail
+Journal
+
+Fausse
+monnaie
+
+Analyse
+(avec outil d’analyse)
+
+Intranet
+
+Evaluation JO
+(interne)
+
+GA
+
+Détail
+Journal
+
+ER
+
+Détail
+Contrôle téléphonique
+
+RP
+
+–
+G
+P
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+–
+G
+
+–
+–
+–
+
+Légende:
+= Interroger
+G (Get)
+A (Add)
+= Interroger
+Saisir
+Modifier
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+= Interroger
+Saisir
+Modifier
+Effacer
+D (Delete)
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+29
+
+AN
+
+Evaluation PV
+(interne)
+
+C + collab. SRC
+Conseiller à la protection des données SRC
+Domaine Sécurité
+
+JO
+
+Identités et
+antécédents
+
+PV
+
+360.2
+
+Coordination et prestation de service de la police
+
+Matrice d’accès de JANUS
+Système de traitement des données relatives aux infractions fédérales (art. 11 et 18 LSIP)
+
+30
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Identités et
+antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+Détail
+Journal
+
+Fausse
+monnaie
+
+Rapports de police
+
+Intranet
+
+Analyse
+(avec outil d’analyse)
+
+GA
+
+Evaluation JO
+(interne)
+
+ER
+
+Détail
+Journal
+
+RP
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+CSI – DFJP
+Développeur
+Corps de police cantonaux (Suisse)
+Superutilisateur JANUS
+Collab. des corps de police
+Analyste
+Assistant des corps de police
+Autres collab. des corps de police
+(TI, secrétariat, etc.)
+Soutien logistique et administratif
+Rédacteur web cantonal
+Autres autorités
+Juge d’instruction + Ministère public de
+la Confédération
+Juge d’instruction + Ministères publics
+cantonaux
+Surveillance de la correspondance par poste et
+télécommunication SCPT (CSI-DFJP)
+
+JO
+
+Identités et
+antécédents
+
+PV
+
+D
+
+G
+
+D
+
+D
+
+G
+
+D
+
+D
+
+D
+
+D
+
+A
+
+–
+
+D
+
+D*
+A*
+A*
+A*
+–
+
+G
+G
+G
+G
+–
+
+D*
+A*
+A*
+A*
+–
+
+D*
+A*
+A*
+A*
+–
+
+G
+G
+G
+G
+–
+
+G
+–
+G
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+G
+D*
+
+–
+–
+
+P
+
+–
+
+G
+
+G
+
+–
+
+G 1)
+
+–
+
+–
+
+–
+
+A
+
+G
+
+–
+
+P
+
+–
+
+G
+
+G
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+G
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+–
+
+–
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Procès-verbaux
+d’événements
+Journaux quotidiens
+
+Identités et
+antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+Détail
+Journal
+
+Fausse
+monnaie
+
+Rapports de police
+
+Intranet
+
+Analyse
+(avec outil d’analyse)
+
+GA
+
+Evaluation JO
+(interne)
+
+ER
+
+Détail
+Journal
+
+RP
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+Office fédéral de la justice (OFJ), Domaine de
+direction Entraide judiciaire internationale
+Corps des gardes-frontière et autorités douanières
+Section Opérations, cmdt Cgfr
+Centrales d’engagement, cmdts rég. Cgfr
+Planification et engagement, cmdts rég. Cgfr
+Bureau de liaison / CCPD, Cgfr
+Resp. applications et processus, cmdt Cgfr
+Office central antifraude douanière, DGD
+Section antifraude douanière, Direction
+d’arrondissement des douanes
+Rédacteur web Cgfr
+Collab.
+
+JO
+
+Identités et
+antécédents
+
+PV
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A*
+
+A
+
+–
+
+–
+
+P
+P
+P
+P
+P
+P
+P
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+D*
+G
+
+–
+–
+
+Légende:
+G (Get)
+= Interroger
+1) Centrale d’analyse et d’évaluation (ZAP)
+A (Add)
+= Interroger
+Saisir
+Modifier
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+D (Delete)
+= Interroger
+Saisir
+Modifier
+Effacer
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+31
+
+360.2
+
+Coordination et prestation de service de la police
+
+Matrice d’accès de JANUS
+Système de traitement des données relatives aux infractions fédérales (art. 11 et 18 LSIP)
+
+Remise aux
+archives fédérales
+
+G
+D
+–
+G
+–
+
+D
+G
+–
+G
+–
+
+G
+D
+D
+G
+–
+
+–
+G
+–
+–
+D
+
+D
+
+D
+
+D
+
+D
+
+Légende:
+G (Get)
+= Interroger
+= Interroger
+Saisir
+Modifier
+A (Add)
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+D (Delete)
+= Interroger
+Saisir
+Modifier
+Effacer
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+32
+
+BAR
+
+Contrôle des
+données
+
+KONTR
+
+Gestion des
+utilisateurs
+
+fedpol
+Chef de projet + administrateur JANUS
+C + suppl. Service de contrôle KJI
+Collab. Service de contrôle KJI
+Conseiller à la protection des données + suppl.
+Archiviste fedpol
+CSI-DFJP
+Développeur
+
+ADMIN
+
+Journalisation
+
+PROT
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Matrice d’accès de JANUS
+Système d’appui aux enquêtes menées par les cantons dans leur domaine de compétence en matière de poursuite pénale
+(art. 13 LSIP)
+
+33
+
+Détail
+Journal
+
+Evaluation JO
+(interne)
+
+Identités
+et antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+Intranet
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+fedpol – Police judiciaire fédérale (PJF)
+C PJF + experts
+Officiers d’enquête
+Chefs de division
+Assistant d’officier d’enquête + assistant de C Div.
+Chef de commissariat + suppl.
+Enquêteur
+Collab. Coordination
+Collab., coordinateur, chef d’engagement, observateur
+C + collab. Fausse monnaie
+C + collab. Police scientifique
+Analyste PJF
+Superutilisateur PJF
+C + collab. Service de contrôle KJI
+Mandant de projet
+SCOCI
+C+collab. Service de protection des témoins
+
+JO
+
+Identités
+et antécédents
+
+PV
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+D
+D
+–
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+–
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+D
+D
+–
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+D
+D
+–
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+–
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+G
+G
+–
+G
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+360.2
+
+Coordination et prestation de service de la police
+
+Détail
+Journal
+
+Evaluation JO
+(interne)
+
+Identités
+et antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+–
+G
+–
+G
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+
+Légende:
+= Interroger
+G (Get)
+A (Add)
+= Interroger
+Saisir
+Modifier
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+= Interroger
+Saisir
+Modifier
+Effacer
+D (Delete)
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+34
+
+Intranet
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+fedpol – Coopération policière internationale (CPI)
+C CPI
+Coopération policière opérationnelle (utilisateur)
+Coopération policière opérationnelle (superutilisateur)
+Centrale d’engagement (utilisateur)
+Centrale d’engagement (superutilisateur)
+Stratégie (C Div., C Dom., collab.)
+Soutien à la conduite
+
+JO
+
+Identités
+et antécédents
+
+PV
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Matrice d’accès de JANUS
+Système d’appui aux enquêtes menées par les cantons dans leur domaine de compétence en matière de poursuite pénale
+(art. 13 LSIP)
+
+35
+
+Détail
+Journal
+
+Evaluation JO
+(interne)
+
+Identités
+et antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+Intranet
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+fedpol – Services
+Systèmes de police (analyste TI)
+Domaine Hooliganisme
+Offices centraux Explosifs, pyrotechnie et Armes
+KILA
+fedpol – Service fédéral de sécurité (SFS)
+C Div., rédacteur
+C + collab. GELA
+C + collab. SMRE, SVE, SIBEL
+fedpol – Etat-major
+Conseiller à la protection des données + suppl.
+Service juridique
+C + collab. MROS
+SRC
+Evaluation / Analyse
+Service des étrangers
+Saisie de données / Triage
+
+JO
+
+Identités
+et antécédents
+
+PV
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+D
+–
+–
+–
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+G
+–
+–
+–
+
+D
+A
+A
+A
+
+D
+G
+G
+G
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+G
+P
+P
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+P
+P
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+360.2
+
+Coordination et prestation de service de la police
+
+Détail
+Journal
+
+Evaluation JO
+(interne)
+
+Identités
+et antécédents
+
+Evaluation PV
+(interne)
+
+Détail
+Contrôle téléphonique
+
+–
+P
+P
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+Légende:
+G (Get)
+= Interroger
+= Interroger
+Saisir
+Modifier
+A (Add)
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+D (Delete)
+= Interroger
+Saisir
+Modifier
+Effacer
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+36
+
+Intranet
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+C + collab. SRC
+Conseiller à la protection des données SRC
+Domaine Sécurité
+
+JO
+
+Identités
+et antécédents
+
+PV
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Matrice d’accès de JANUS
+Système d’appui aux enquêtes menées par les cantons dans leur domaine de compétence en matière de poursuite pénale
+(art. 13 LSIP)
+
+37
+
+Détail
+Journal
+
+Evaluation JO
+(interne)
+
+Analyse
+(avec outil d’analyse)
+
+E-mail
+
+Informations policières
+
+Intranet
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+CSI – DFJP
+Développeur
+Corps de police cantonaux (Suisse)
+Superutilisateur JANUS
+Collab. des corps de police
+Analyste
+Assistant des corps de police
+Autres collab. des corps de police (TI, secrétariat, etc.)
+Soutien logistique et administratif
+Rédacteur web cantonal
+Autres autorités
+Juge d’instruction + Ministère public de la Confédération
+Juge d’instruction + Ministères publics cantonaux
+Surveillance de la correspondance par poste et télécommunication
+SCPT (CSI-DFJP)
+Office fédéral de la justice (OFJ), Domaine de direction Entraide
+judiciaire internationale
+
+JO
+
+Identités
+et antécédents
+
+PV
+
+D
+
+G
+
+D
+
+D
+
+G
+
+D
+
+A
+
+–
+
+D*
+A*
+A*
+A*
+–
+P
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+G
+–
+G
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+–
+D*
+
+P
+P
+–
+
+–
+–
+–
+
+G
+G
+–
+
+G
+G
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+–
+
+360.2
+
+Coordination et prestation de service de la police
+
+Détail
+Journal
+
+Evaluation JO
+(interne)
+
+Analyse
+(avec outil d’analyse)
+
+E-mail
+
+Informations policières
+
+P
+P
+P
+P
+P
+P
+P
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+D*
+G
+
+Légende:
+G (Get)
+= Interroger
+A (Add)
+= Interroger
+Saisir
+Modifier
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+D (Delete)
+= Interroger
+Saisir
+Modifier
+Effacer
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+38
+
+Intranet
+
+Détail
+Contrôle téléphonique
+
+AN
+
+Evaluation PV
+(interne)
+
+Corps des gardes-frontière et autorités douanières
+Section Opérations, cmdt Cgfr
+Centrales d’engagement, cmdts rég. Cgfr
+Planification et engagement, cmdts rég. Cgfr
+Bureau de liaison / CCPD, Cgfr
+Resp. applications et processus, cmdt Cgfr
+Office central antifraude douanière, DGD
+Section antifraude douanière, Direction d’arrondissement des
+douanes
+Rédacteur web Cgfr
+Collab.
+
+JO
+
+Identités
+et antécédents
+
+PV
+
+360.2
+
+Système informatisé de la Police judiciaire fédérale
+
+Matrice d’accès de JANUS
+Système d’appui aux enquêtes menées par les cantons dans leur domaine de compétence en matière de poursuite pénale
+(art. 13 LSIP)
+
+Remise aux
+archives
+fédérales
+
+G*
+–
+
+–
+–
+
+G*
+–
+
+–
+D*
+
+G
+D
+–
+G
+–
+
+D
+G
+–
+G
+–
+
+G
+D
+D
+G
+–
+
+–
+G
+–
+–
+D
+
+D
+
+D
+
+D
+
+D
+
+Légende:
+G (Get)
+= Interroger
+A (Add)
+= Interroger
+Saisir
+Modifier
+A* (Add)
+= Interroger
+Saisir
+Modifier*
+D (Delete)
+= Interroger
+Saisir
+Modifier
+Effacer
+D* (Delete)
+= Interroger
+Saisir
+Modifier*
+Effacer*
+P (index national de police) = Interroger via l’index national de police, accès limité aux identités PV
+* = seulement des données de la même unité organisationnelle
+
+39
+
+BAR
+
+Contrôle des
+données
+
+KONTR
+
+Gestion des
+utilisateurs
+
+Corps de police cantonaux (Suisse)
+Conseiller cantonal à la protection des données + suppl.
+Archivistes des corps cantonaux de police
+fedpol
+Chef de projet + administrateur JANUS
+C + suppl. Service de contrôle KJI
+Collab. Service de contrôle KJI
+Conseiller à la protection des données + suppl.
+Archiviste fedpol
+CSI-DFJP
+Développeur
+
+ADMIN
+
+Journalisation
+
+PROT
+
+Coordination et prestation de service de la police
+
+40
+
+360.2
