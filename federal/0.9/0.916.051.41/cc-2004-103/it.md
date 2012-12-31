@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/103"
 title: "Accordo sotto forma di uno scambio di note del 31 gennaio 2003 tra la Confederazione Svizzera, da una parte, e il Principato del Liechtenstein, dall'altra, relativo al disciplinamento della partecipazione del Liechtenstein alle misure di sostegno del mercato e dei prezzi della politica agricola svizzera (con appendice e allegati)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ del mercato e dei prezzi della politica agricola svizzera
 Approvato dall’Assemblea federale l’11 dicembre 20032
 Entrato in vigore tramite scambio di note il 23 dicembre 2003
 
-(Stato 1° gennaio 2011)
+(Stato 1° gennaio 2013)
 
 Ambasciata
 del Principato del Liechtenstein
@@ -347,15 +347,6 @@ nell’allevamento di animali
 
 1999 448
 
-916.310.51
-
-Ordinanza del DFE del 7 dicembre 1998
-sull’importo dei contributi all’esportazione
-per il bestiame da allevamento
-
-1999 45
-2002 2681
-
 7
 
 0.916.051.41
@@ -367,6 +358,15 @@ RS n.
 Titolo dell’atto normativo
 
 CS/RU
+
+916.310.51
+
+Ordinanza del DFE7 del 7 dicembre 1998
+sull’importo dei contributi all’esportazione
+per il bestiame da allevamento
+
+1999 45
+2002 2681
 
 916.341
 
@@ -394,7 +394,7 @@ del prezzo del latte, OSL)
 
 916.350.21
 
-Ordinanza del DFE del 7 dicembre 1998
+Ordinanza del DFE8 del 7 dicembre 1998
 concernente l’importo degli aiuti per i
 latticini nonché le prescrizioni relative al
 settore del burro e all’importazione di latte
@@ -430,23 +430,32 @@ sono applicabili gli art. 13, 13a e 15
 910.1
 
 Legge federale del 29 aprile 1998 sull’agricoltura (Legge sull’agricoltura, LAgr)
+
+1998 3033
+2001 1539
+
 sono applicabili gli art. 12, 38–40, 166 cpv. 1
 e 2, 168–171, 173 cpv. 1 lett. c, d, e, o, cpv. 2,
 cpv. 3 lett. b, cpv. 4 e 5, art. 174–176, 178,
 cpv. 1–3, 180, 181 cpv. 1 e 2, 183 e 187
 cpv. 2 e 3
 
+7
 8
 
-1998 3033
-2001 1539
+8
+
+Ora: Dipartimento federale dell’economia, della formazione e della ricerca
+(vedi RU 2012 3631).
+Ora: Dipartimento federale dell’economia, della formazione e della ricerca
+(vedi RU 2012 3631).
 
 Misure di sostegno del mercato e dei prezzi della politica agricola.
 Acc. con il Liechtenstein
 
 0.916.051.41
 
-Allegato7
+Allegato9
 Voce/Designazione
 
 Tasso di
@@ -503,7 +512,7 @@ Economia zootecnica
 708.3600.230 Aiuti all’esportazione per il bestiame da allevamento
 e da reddito
 
-7
+9
 
 100
 100
