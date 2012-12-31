@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Justizgesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/29829/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/29834/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 31 mai 2010
 
 sur la justice (LJ)
-
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004 (Cst. cant.),
 notamment ses articles 120 à 128 ;
@@ -41,7 +40,9 @@ procédure pénale et de la procédure pénale applicable aux mineurs.
 3 La procédure et la juridiction administrative sont régies par le code de
 procédure et de juridiction administrative.
 Art. 2
+
 b) Droit civil et pénal cantonal
+
 Sous réserve des dispositions spéciales, l'application du droit civil cantonal
 et du droit pénal cantonal ainsi que des contraventions du droit communal
 est régie par les codes suisses de procédure civile et de procédure pénale,
@@ -66,6 +67,7 @@ c) les tribunaux civils, les tribunaux des prud'hommes et les tribunaux des
 baux ;
 d) le Tribunal cantonal.
 2 La juridiction pénale est exercée par :
+
 a) les préfets ;
 b) le Ministère public ;
 c) le Tribunal des mesures de contrainte ;
@@ -84,7 +86,9 @@ Fonction de juge
 CHAPITRE PREMIER
 Dispositions générales
 Art. 4
+
 Définitions
+
 Les juges sont des personnes qui disposent, seules ou de manière
 collégiale, d'une compétence décisionnelle en matière judiciaire, y compris
 les assesseur-e-s et les procureur-e-s.
@@ -108,37 +112,34 @@ Indépendance
 
 1 L'indépendance du Pouvoir judiciaire est garantie.
 2 Dans l'exercice de leur fonction, les autorités judiciaires ne sont soumises
-
 qu'à la loi.
+
 Art. 6
 
 Durée de la fonction et limite d'âge
 
 1 Les juges sont élus pour une durée indéterminée.
 2 Les fonctions des juges professionnels expirent à la fin de l'année civile
-
 au cours de laquelle ils ont atteint 65 ans révolus et celles des juges non
 professionnels, à la fin de l'année civile au cours de laquelle ils ont atteint
 70 ans révolus. Le Conseil de la magistrature peut admettre des exceptions
 pour des cas particuliers, notamment pour permettre au ou à la juge de
 mener à terme une affaire importante.
 3 La révocation (art. 107ss) est réservée.
+
 Art. 7
 
 Obligation de domicile
 
 1 Les juges doivent être domiciliés dans le canton.
 2 Les assesseur-e-s doivent être domiciliés dans la circonscription judiciaire
-
 concernée.
 3 Le Conseil de la magistrature peut autoriser des dérogations temporaires à
-
 cette règle, à la condition qu'il n'en résulte aucun préjudice pour
 l'administration de la justice.
+
 Art. 8
-
 Statut
-
 Sous réserve des dispositions contraires de la présente loi ou d'autres
 dispositions spéciales, les juges professionnels sont soumis à la législation
 sur le personnel de l'Etat.
@@ -148,6 +149,7 @@ Art. 9
 
 Eligibilité
 a) En général
+
 1 Sont éligibles en qualité de juges les personnes qui :
 
 3
@@ -164,6 +166,7 @@ la fonction de juge.
 2 En outre, les personnes de nationalité étrangère doivent être domiciliées
 dans le canton depuis au moins cinq ans.
 3 Les articles 16 et 17 sont réservés.
+
 Art. 10
 
 b) Formation
@@ -173,19 +176,18 @@ b) Formation
 d'avocate, soit être titulaires d'une licence ou d'un master en droit. Ils
 doivent faire preuve de connaissances pratiques suffisantes pour l'exercice
 de la fonction envisagée.
-2 Ces exigences ne s'appliquent pas aux juges de paix.
+2…
+
 Art. 11
 
 Procédure
 a) Principes
 Les juges sont élus par le Grand Conseil, sur le préavis du Conseil de la
 magistrature et à la suite d'une mise au concours.
+
 Art. 12
-
 b) Rôle du Conseil de la magistrature
-
 1 Le Conseil de la magistrature organise la mise au concours, vérifie les
-
 conditions d'éligibilité et préavise les candidatures à l'intention du Grand
 Conseil.
 2 Le Conseil de la magistrature examine les candidatures en tenant compte
@@ -194,29 +196,21 @@ des candidats et candidates.
 3 Il transmet les dossiers de candidature au Grand Conseil qui les remet à sa
 Commission de justice pour préavis.
 Art. 13
-
 c) Procédure devant le Grand Conseil
-
 1 Les juges sont élus au scrutin uninominal, parmi les personnes qui ont fait
-
 acte de candidature.
-Les élections sont préparées par la Commission de justice du Grand
+2 Les élections sont préparées par la Commission de justice du Grand
 Conseil.
-
-2
 
 4
 
-130.1
-
 Justice – L
 
+130.1
+
 Art. 14
-
 d) Serment ou promesse solennelle
-
 1 Avant d'entrer en fonction, les juges prêtent serment devant le Grand
-
 Conseil ou font devant lui la promesse solennelle de remplir fidèlement
 leurs fonctions.
 2 L'élection devient caduque lorsque la personne élue refuse de prêter
@@ -228,11 +222,8 @@ Séparation des pouvoirs
 Les juges professionnels ne peuvent ni être membres du Conseil d'Etat, ou
 du Grand Conseil, ni exercer la fonction de préfet.
 Art. 16
-
 Parenté
-
 1 Ne peuvent être membres simultanément de la même autorité judiciaire,
-
 au titre de juge, de greffier ou greffière :
 a) les parents en ligne directe ;
 b) les conjoints et les partenaires enregistrés ;
@@ -255,18 +246,15 @@ l'autorité judiciaire concernée.
 
 5
 
-130.1
-
 Justice – L
 
+130.1
+
 Art. 17
-
 Activités incompatibles
-
 1 Il est interdit aux juges d'exercer toute activité incompatible avec leur
-
 indépendance ou la dignité de leur fonction.
-Les juges professionnels ne peuvent exercer aucune autre activité
+2 Les juges professionnels ne peuvent exercer aucune autre activité
 rémunérée.
 3 Le Conseil de la magistrature peut autoriser les juges professionnels à
 exercer une autre activité rémunérée, à condition qu'il n'en résulte aucun
@@ -276,12 +264,10 @@ précitées sont remplies.
 4 Le Conseil de la magistrature peut confier à un ou une juge
 professionnel-le la même fonction dans plusieurs arrondissements
 judiciaires.
-2
-
 CHAPITRE 4
 Récusation
 Art. 18
-Les motifs et la procédure de récusation sont régis par les lois de
+1 Les motifs et la procédure de récusation sont régis par les lois de
 procédure applicables.
 2 Lorsque qu'une demande de récusation est contestée, il est statué sur la
 récusation :
@@ -299,7 +285,6 @@ plus le nombre de personnes lui permettant de statuer, le Conseil de la
 magistrature désigne autant de juges ad hoc qu'il est nécessaire pour
 permettre à l'autorité concernée de se prononcer sur la demande de
 récusation.
-1
 
 6
 
@@ -310,8 +295,11 @@ Justice – L
 TITRE III
 Organisation interne des autorités judiciaires et infrastructures
 Art. 19
+
 Nombre de juges et de collaborateurs et collaboratrices
+
 1 En vue d'une administration de la justice à la fois de qualité et diligente,
+
 chaque autorité judiciaire dispose d'un nombre suffisant de juges, de
 greffiers et greffières ainsi que de personnes chargées de tâches
 administratives.
@@ -337,11 +325,7 @@ magistrature procède à ladite désignation.
 3 Les dispositions particulières relatives à l'organisation du Tribunal
 cantonal et du Ministère public demeurent réservées.
 Art. 22
-
 b) Suppléance
-
-1
-
 En cas d'empêchement, chaque juge professionnel-le dispose d'un
 suppléant ou d'une suppléante ordinaire.
 2 Le suppléant ou la suppléante est choisi-e par le Conseil de la
@@ -352,11 +336,13 @@ manière convenable les dossiers du ou de la juge empêché-e. Les
 dispositions relatives à la désignation d'un remplaçant ou d'une remplaçante
 pour le ou la procureur-e général-e et les juges du Tribunal cantonal
 demeurent réservées.
+1
+
 7
 
-130.1
-
 Justice – L
+
+130.1
 
 3 En cas d'empêchement du suppléant ou de la suppléante ordinaire, un ou
 
@@ -383,14 +369,10 @@ que la législation lui attribue.
 et présentent des projets de jugement à l'attention de l'autorité appelée à
 statuer. Le règlement du Tribunal cantonal règle leur statut.
 Art. 24
-
 b) Statut
-
 1 Les greffiers ou greffières doivent être titulaires d'une licence ou d'un
-
 master en droit.
 2 Les greffiers ou greffières sont subordonnés à l'autorité à laquelle ils sont
-
 rattachés et à son président ou sa présidente et doivent se conformer à leurs
 directives.
 3 Les autorités judiciaires qui disposent de plusieurs greffiers ou greffières
@@ -411,17 +393,13 @@ régie par la législation sur le personnel de l'Etat.
 Justice – L
 
 Art. 26
-
 d) Empêchement de l'ensemble des greffiers et greffières
-
 En cas d'empêchement de l'ensemble des greffiers et greffières d'une
 autorité judiciaire, la personne qui dirige la procédure désigne un greffier
 ou une greffière ad hoc et l'assermente.
 Art. 27
 
 Huissiers et huissières
-
-1
 
 Dans la mesure où une autorité judiciaire dispose d'huissiers ou
 d'huissières, ceux-ci exercent les fonctions qui leur sont attribuées par
@@ -431,27 +409,23 @@ rattachés les directives nécessaires.
 général-e, de l'autorité à laquelle ils sont rattachés.
 3 Les huissiers et huissières peuvent être chargés de travaux de bureau au
 greffe de l'autorité à laquelle ils sont rattachés.
+1
+
 Art. 28
-
 Engagement du personnel
-
 1 Les greffiers et greffières, les collaborateurs et collaboratrices du greffe, les
-
 huissiers et huissières sont engagés conformément à la législation sur le
 personnel de l'Etat et sont assermentés par l'autorité à laquelle ils sont
 rattachés.
 2 Les collaborateurs et collaboratrices du greffe du Tribunal cantonal sont
 engagés par celui-ci.
 Art. 29
-
 Règlement d'organisation
-
-1
-
-Les autorités judiciaires précisent par voie réglementaire toutes les
+1 Les autorités judiciaires précisent par voie réglementaire toutes les
 questions relatives à leur organisation qui ne sont pas fixées par la loi. A
 défaut, le Tribunal cantonal édicte le règlement.
 2 Les articles 49 et 66 al. 2 sont réservés.
+
 Art. 30
 
 Information du public
@@ -465,7 +439,6 @@ judiciaire ;
 b) la mise en œuvre du droit d'accès aux documents officiels.
 2 Le Tribunal cantonal complète les présentes dispositions par voie
 réglementaire.
-
 9
 
 130.1
@@ -473,11 +446,8 @@ réglementaire.
 Justice – L
 
 Art. 31
-
 Infrastructures
-
 1 L'Etat met à la disposition des autorités judiciaires les infrastructures et
-
 tous les moyens nécessaires à l'administration de la justice.
 2 En cas de besoin, les communes sont tenues de fournir, aux frais de l'Etat,
 les locaux ou les immeubles nécessaires aux autorités judiciaires. S'il y a
@@ -494,8 +464,14 @@ Principe
 1 Sauf disposition contraire, la juridiction des autorités judiciaires s'étend à
 
 l'arrondissement dans lequel leur siège est situé.
-Les arrondissements judiciaires, correspondant aux districts
+2
+Les arrondissements judiciaires, correspondant
 administratifs, sont les suivants :
+
+aux
+
+districts
+
 a) l'arrondissement de la Sarine, avec siège du tribunal à Fribourg ;
 b) l'arrondissement de la Singine, avec siège du tribunal à Tafers ;
 c) l'arrondissement de la Gruyère, avec siège du tribunal à Bulle ;
@@ -509,7 +485,6 @@ et d'une justice de paix, qui ont leur siège dans les communes mentionnées
 4 Si les circonstances le justifient, la personne qui dirige la procédure peut
 décider à titre exceptionnel que les audiences se dérouleront ailleurs qu'au
 siège du tribunal.
-2
 
 10
 
@@ -518,9 +493,7 @@ siège du tribunal.
 Justice – L
 
 Art. 33
-
 Territoire cantonal
-
 La juridiction du Tribunal cantonal, du Tribunal des mesures de contrainte,
 du Tribunal pénal économique, du Tribunal pénal des mineurs et du
 Ministère public s'étend à l'ensemble du territoire cantonal.
@@ -531,6 +504,7 @@ Tribunaux des baux
 1 La juridiction en matière de bail est exercée par trois tribunaux des baux,
 
 à savoir :
+
 a) un tribunal pour le district de la Sarine, avec siège à Fribourg ;
 b) un tribunal pour les districts de la Singine et du Lac, avec siège à
 Tafers ;
@@ -550,14 +524,11 @@ Compétence
 
 administrative.
 2 Il juge en dernière instance cantonale toutes les contestations que la loi ne
-
 place pas dans la compétence définitive d'une autre autorité.
-Dans les cas prévus par la loi, le Tribunal cantonal juge en qualité
+3 Dans les cas prévus par la loi, le Tribunal cantonal juge en qualité
 d'instance cantonale unique.
 4 Il peut donner des recommandations aux autorités judiciaires en vue de
 procédés coordonnés et unifiés.
-3
-
 Art. 36
 
 Ressort et siège
@@ -575,21 +546,23 @@ Justice – L
 SECTION 2
 Composition du Tribunal
 Art. 37
+
 Juges cantonaux
+
 1 Le Tribunal cantonal est composé de douze à seize juges et au moins
+
 autant de suppléants ou suppléantes.
+
 2 La fonction de juge cantonal-e peut être exercée à mi-temps ; le nombre
+
 de postes à mi-temps est cependant limité à deux équivalents plein-temps
 au maximum.
+
 Art. 38
-
 Présidence et vice-présidence
-
 1 Le président ou la présidente du Tribunal cantonal est élu-e par le Grand
-
 Conseil pour une année. Il ou elle n'est pas immédiatement rééligible.
 2 Le vice-président ou la vice-présidente est nommé-e parmi les juges, pour
-
 une année, par le Tribunal cantonal.
 Art. 39
 
@@ -598,23 +571,18 @@ Secrétaire général-e
 1 Le Tribunal cantonal dispose d'un ou d'une secrétaire général-e. Cette
 
 personne doit être titulaire d'une licence ou d'un master en droit.
-Il ou elle peut être appelée à fonctionner en qualité de greffier ou
+2 Il ou elle peut être appelée à fonctionner en qualité de greffier ou
 greffière.
-
-2
-
 SECTION 3
 Organisation
 Art. 40
 Tribunal plénier
-Le Tribunal plénier est composé de l'ensemble des juges cantonaux
+1 Le Tribunal plénier est composé de l'ensemble des juges cantonaux
 ordinaires. Il traite les questions d'organisation et d'administration du
 Tribunal et exerce les attributions qui lui sont dévolues comme autorité
 d'engagement et de surveillance déléguée.
 2 Le Tribunal plénier ne peut siéger valablement ou décider par voie de
 circulation qu'avec la participation des deux tiers des juges.
-1
-
 Art. 41
 
 Commission administrative
@@ -624,16 +592,14 @@ Commission administrative
 a) du président ou de la présidente ;
 b) du vice-président ou de la vice-présidente ;
 c) des trois présidents ou présidentes de sections.
-
 12
+
+Justice – L
 
 130.1
 
-Justice – L
 2 Le ou la secrétaire général-e a voix consultative.
-3
-
-La commission administrative est responsable de l'administration du
+3 La commission administrative est responsable de l'administration du
 Tribunal. Elle est chargée :
 a) de régler les affaires administratives qui ne relèvent ni du Tribunal
 plénier ni du président ou de la présidente ;
@@ -641,14 +607,11 @@ b) d'approuver le budget établi par le ou la secrétaire général-e et de
 vérifier les comptes ;
 c) d'établir un cahier des charges des collaborateurs et collaboratrices du
 greffe ;
+
 d) de statuer sur les affaires qui lui sont déléguées par le Tribunal plénier.
 Art. 42
-
 Sections et présidence des sections
-
-1
-
-Le Tribunal cantonal est composé de trois sections : civile, pénale et
+1 Le Tribunal cantonal est composé de trois sections : civile, pénale et
 administrative.
 2 Le Tribunal plénier désigne, pour une année, les présidents ou présidentes
 de ces trois sections et leurs suppléants ou suppléantes.
@@ -661,12 +624,15 @@ a) En général
 1 Le Tribunal plénier fixe par voie réglementaire le nombre, la
 dénomination et les attributions des cours, selon ses besoins.
 2 La section civile comprend notamment :
+
 a) au moins une Cour d'appel ;
 b) la Cour de modération.
 3 La section pénale comprend notamment :
+
 a) la Cour d'appel pénal, en tant que juridiction d'appel ;
 b) la Chambre pénale, en tant qu'autorité de recours.
 4 La section administrative comprend notamment :
+
 a) au moins une Cour administrative ;
 b) la Cour fiscale ;
 c) la Cour des assurances sociales.
@@ -684,6 +650,7 @@ est rendue publique.
 6 Lors de la constitution des cours, le Tribunal plénier tient compte des
 compétences des juges et de la représentation des langues officielles.
 7 Chaque juge peut être appelé-e à siéger dans d'autres cours.
+
 Art. 44
 
 b) Fonctionnement
@@ -708,7 +675,9 @@ des décisions que s'ils sont constitués conformément à la loi. Les décision
 sont prises à la majorité absolue des voix.
 2 Dans les cours, chaque membre a l'obligation de se prononcer.
 3 Dans le Tribunal plénier, la voix du président ou de la présidente est
+
 prépondérante en cas d'égalité.
+
 Art. 47
 
 Unité de la jurisprudence
@@ -717,21 +686,16 @@ Unité de la jurisprudence
 
 cours, en particulier dans l'application du droit de procédure.
 2 En cas de besoin, le Tribunal plénier rend une décision de principe qui lie
-
 toutes les cours. Toutefois, lorsqu'une question de principe ne concerne
 qu'une section, celle-ci rend une décision qui lie les cours de cette section.
 Art. 48
-
 Publicité des jugements
-
 1 Le Tribunal cantonal assure, sous une forme appropriée, la publicité de
-
 ses jugements.
-Il publie notamment les principaux arrêts rendus par ses cours et les
+2 Il publie notamment les principaux arrêts rendus par ses cours et les
 décisions de principe prises par le Tribunal plénier.
 3 Il veille, ce faisant, à la protection de la personnalité des parties et des
 autres intervenants et intervenantes dans la procédure.
-2
 
 14
 
@@ -740,11 +704,8 @@ autres intervenants et intervenantes dans la procédure.
 Justice – L
 
 Art. 49
-
 Règlement du Tribunal
-
 1 Pour tout ce qui n'est pas réglé par la loi, le Tribunal cantonal détermine
-
 par voie réglementaire son organisation interne et la manière de rendre ses
 décisions.
 2 Le règlement peut déléguer certaines tâches ou compétences
@@ -762,14 +723,10 @@ Tribunal civil
 
 assesseur-e-s du tribunal d'arrondissement.
 2 Il connaît en première instance de toutes les causes civiles qui ne sont pas
-
 placées dans la compétence d'une autre autorité.
 Art. 51
-
 Juge unique
-
 1 Un président ou une présidente du tribunal d'arrondissement connaît en
-
 première instance en matière civile :
 a) des causes soumises à la procédure simplifiée (art. 243ss CPC) ;
 b) des causes soumises à la procédure sommaire (art. 248ss CPC), même
@@ -778,19 +735,12 @@ c) des autres causes pour lesquelles la loi prévoit la compétence de cette
 autorité.
 2 Les compétences des tribunaux des prud'hommes et de ceux des baux
 ainsi que de leurs présidents ou présidentes sont réservées.
-Art. 52
-
-Tribunal cantonal
-a) Juridiction de recours
-Le Tribunal cantonal connaît des causes civiles qui, en vertu de la loi, lui
-sont déférées par la voie du recours ou de l'appel.
-Art. 53
-
-b) Juridiction unique
-
-1 Le Tribunal cantonal est l'instance cantonale unique au sens des articles 5
-
-et 7 CPC.
+3 Le président ou la présidente du tribunal d’arrondissement connaît des
+mesures protectrices de l’union conjugale et, en cas de requête commune
+avec accord complet, des procédures de divorce ou de dissolution du
+partenariat enregistré. Il ou elle est par ailleurs compétent-e pour les
+audiences de conciliation prévues à l’article 291 CPC dans le cadre des
+procédures de divorce sur demande unilatérale.
 
 15
 
@@ -798,14 +748,28 @@ et 7 CPC.
 
 Justice – L
 
-2 Lorsqu'une cause porte sur des droits découlant de dispositions légales
+Art. 52
 
+Tribunal cantonal
+a) Juridiction de recours
+Le Tribunal cantonal connaît des causes civiles qui, en vertu de la loi, lui
+sont déférées par la voie du recours ou de l'appel.
+
+Art. 53
+
+b) Juridiction unique
+
+1 Le Tribunal cantonal est l'instance cantonale unique au sens des articles 5
+
+et 7 CPC.
+2 Lorsqu'une cause porte sur des droits découlant de dispositions légales
 pour l'application desquelles le Tribunal cantonal est compétent, comme
 instance cantonale unique, et sur des droits découlant d'autres dispositions
 légales, le Tribunal cantonal connaît du litige dans son ensemble.
 3 Un ou une juge délégué-e connaît des causes soumises à la procédure
-sommaire (art. 248ss CPC) et des autres causes prévues par la loi, même si
-le Tribunal cantonal est compétent pour statuer sur le fond.
+sommaire (art. 248ss CPC), d’une éventuelle tentative de conciliation et des
+autres causes prévues par la loi, même si le Tribunal cantonal est compétent
+pour statuer sur le fond.
 Art. 54
 
 Tribunal des prud'hommes
@@ -813,6 +777,7 @@ a) Attributions
 1 Le tribunal des prud'hommes statue en première instance sur les litiges de
 droit privé portant sur un contrat de travail.
 2 Le président ou la présidente du tribunal des prud'hommes connaît :
+
 a) des causes de nature pécuniaire dont la valeur litigieuse est inférieure à
 8000 francs ;
 b) des causes soumises à la procédure sommaire, même si le tribunal des
@@ -833,6 +798,13 @@ présidente et deux assesseur-e-s, dont l'un ou l'une représente les
 employeurs et l'autre, les travailleurs. Selon la nature de la cause, le
 président ou la présidente peut faire appel à des assesseur-e-s suppléants
 représentant la branche économique à laquelle appartiennent les parties.
+
+16
+
+130.1
+
+Justice – L
+
 Art. 56
 
 Tribunal des baux
@@ -843,12 +815,6 @@ contrat de bail à ferme non agricole portant sur une chose immobilière et
 ses accessoires, située dans le canton.
 2 Le président ou la présidente du tribunal des baux connaît :
 
-16
-
-130.1
-
-Justice – L
-
 a) des causes de nature pécuniaire dont la valeur litigieuse est inférieure à
 8000 francs ;
 b) des causes soumises à la procédure sommaire, même si le tribunal des
@@ -856,27 +822,41 @@ baux est compétent pour statuer sur le fond ;
 c) des procédures d'expulsion en matière de bail à loyer et de bail à ferme
 non agricole.
 Art. 57
+
 b) Composition et fonctionnement
+
 1 Le tribunal des baux se compose d'un président ou d'une présidente, de
+
 deux assesseur-e-s et de quatre assesseur-e-s suppléants.
-2 L'un ou l'une des assesseur-e-s et deux assesseur-e-s suppléants sont
+L'un ou l'une des assesseur-e-s et deux assesseur-e-s suppléants sont
 choisis au sein d'une organisation représentant les propriétaires, les autres
 au sein d'une association de défense des locataires.
 3 Le tribunal des baux siège à trois membres, à savoir le président ou la
 présidente et deux assesseur-e-s, dont l'un ou l'une représente les
 propriétaires et l'autre, les locataires.
+2
+
 Art. 58
 
 Justice de paix
 a) Attributions
-1 La justice de paix est l'autorité tutélaire au sens de la législation fédérale.
-2 Sous réserve des attributions du ou de la juge de paix, la justice de paix
-connaît de toutes les causes qui sont placées par la loi dans sa compétence,
-notamment en matière de successions et de droits réels.
+1 La justice de paix est l’autorité de protection de l’enfant et de l’adulte au
+sens du code civil suisse.
+2 Le ou la juge de paix exerce la juridiction gracieuse dans le domaine des
+successions. Il ou elle exerce en outre les compétences qui lui sont
+attribuées par la législation spéciale, notamment dans le domaine de la
+protection de l’enfant et de l’adulte et dans celui des droits réels.
 Art. 59
 b) Composition et fonctionnement
 La justice de paix siège à trois membres, à savoir un ou une juge de paix, qui
 dirige la procédure, et deux assesseur-e-s.
+
+17
+
+Justice – L
+
+130.1
+
 Art. 60
 
 Autorité de conciliation
@@ -886,34 +866,23 @@ de conciliation au sens des articles 197 et suivants CPC.
 2 A la demande d'une partie, un autre président ou une autre présidente est
 saisi-e de l'affaire au fond.
 Art. 61
-
 b) Bail à loyer et bail à ferme
-
 1 Pour les litiges relatifs aux baux à loyer ou à ferme d'habitations ou de
-
 locaux commerciaux, il existe trois autorités de conciliation, à savoir une
 pour le district de la Sarine, une pour les districts de la Singine et du Lac et
-
-17
-
-130.1
-
-Justice – L
-
 une pour les districts de la Gruyère, de la Glâne, de la Broye et de la
 Veveyse.
 2 Chaque autorité de conciliation se compose d'un président ou d'une
 présidente, de son suppléant ou de sa suppléante et de six assesseur-e-s.
 3 Les assesseur-e-s représentent paritairement les bailleurs et les locataires.
 4 L'autorité de conciliation siège sous la direction du président ou de la
+
 présidente, qui désigne à tour de rôle deux assesseur-e-s pour représenter
 les propriétaires et les locataires.
+
 Art. 62
-
 c) Egalité entre femmes et hommes
-
 1 Les litiges relevant de la loi fédérale du 24 mars 1995 sur l'égalité entre
-
 femmes et hommes (LEg) sont portés devant une autorité de conciliation
 dont la compétence couvre l'ensemble du territoire cantonal.
 2 L'autorité de conciliation se compose d'un président ou d'une présidente et
@@ -927,6 +896,13 @@ féminines.
 conciliation siège à quatre assesseur-e-s, soit deux hommes et deux
 femmes. Parmi les assesseur-e-s, deux représentent les employeurs, un ou
 une les travailleurs et un ou une les organisations féminines.
+
+18
+
+130.1
+
+Justice – L
+
 CHAPITRE 4
 Juridiction pénale
 SECTION 1
@@ -940,16 +916,11 @@ a) la Police cantonale ;
 b) le Ministère public et les juges des mineurs ;
 c) les autorités pénales compétentes en matière de contraventions,
 notamment les préfets ;
-
-18
-
-130.1
-
-Justice – L
-
 d) les autres autorités habilitées par la loi.
 Art. 64
+
 Tribunaux
+
 Ont des attributions judiciaires dans le cadre de la procédure pénale :
 a) le Tribunal des mesures de contrainte ;
 b) en première instance, le ou la juge de police, les tribunaux pénaux
@@ -963,12 +934,20 @@ Police cantonale
 Art. 65
 1 Les tâches de police sont exercées par la Police cantonale.
 2 Le Conseil d'Etat désigne les officiers et officières de la Police cantonale
+
 qui sont chargés d'exercer les fonctions que la présente loi confie aux
 officiers et officières de police judiciaire.
 3 Les attributions de la Police cantonale sont déterminées par la législation
 spéciale et par le code de procédure pénale. Dans les cas relevant de la
 juridiction fédérale, elles sont définies par l'article 27 CPP.
 4 L'organisation de la Police cantonale fait l'objet d'une loi spéciale.
+
+19
+
+130.1
+
+Justice – L
+
 SECTION 3
 Ministère public
 Art. 66
@@ -978,6 +957,7 @@ Organisation
 1 Le siège du Ministère public se trouve à Fribourg. Son ressort s'étend à
 
 l'ensemble du canton.
+
 2 Le Ministère public fixe par voie réglementaire son organisation et son
 
 fonctionnement dans la mesure où ils ne sont pas réglés dans la loi. Adopté
@@ -985,13 +965,6 @@ fonctionnement dans la mesure où ils ne sont pas réglés dans la loi. Adopté
 Conseil de la magistrature.
 3 Sur le préavis du Conseil de la magistrature, le Grand Conseil élit pour
 cinq ans, parmi les procureur-e-s, un ou une procureur-e général-e, de
-
-19
-
-130.1
-
-Justice – L
-
 même qu'un procureur général adjoint ou une procureure générale adjointe.
 Ils sont rééligibles une fois.
 Art. 67
@@ -1004,6 +977,7 @@ Procureur-e général-e
 fonction de la langue et du type d'affaire. Il ou elle veille à répartir de
 manière équitable la charge de travail.
 3 Il ou elle a notamment la compétence :
+
 a) de donner des instructions pour la bonne marche du Ministère public ;
 b) d'édicter des directives pour les procureur-e-s, la police et les autres
 autorités de poursuite pénale afin d'assurer l'exercice uniforme de
@@ -1018,11 +992,15 @@ f) d'exercer également les compétences attribuées aux procureur-e-s.
 procureur-e-s et des autres autorités pénales et approuve les ordonnances de
 non-entrée en matière, de suspension et de classement.
 Art. 68
-
 Suppléance
-
 Le procureur général adjoint ou la procureure générale adjointe supplée le
 ou la procureur-e général-e dans ses compétences et attributions.
+20
+
+130.1
+
+Justice – L
+
 Art. 69
 
 Procureur-e-s
@@ -1039,27 +1017,18 @@ Art. 70
 b) Statut
 
 1 Les procureur-e-s sont placés sur un pied d'égalité.
-
-20
-
-130.1
-
-Justice – L
-
 2 Le règlement du Ministère public prévoit des spécialisations, notamment
 
 en ce qui concerne les infractions contre l'intégrité sexuelle, la criminalité
 économique et la délinquance juvénile.
 Art. 71
-
 c) Procureur-e-s des mineurs
-
 1 Les procureur-e-s spécialisés en matière de délinquance juvénile forment
-
 le Ministère public des mineurs. Ils exercent toutes les tâches qui
 incombent à ce dernier conformément à la procédure pénale applicable aux
 mineurs.
 2 Ils peuvent également conduire des procédures contre des adultes.
+
 SECTION 4
 Tribunal des mesures de contrainte
 Art. 72
@@ -1070,20 +1039,24 @@ Statut
 
 CPP et 7 al. 1 let. a PPMin s'étend à l'ensemble du canton.
 2 Ce Tribunal peut être rattaché administrativement à un tribunal désigné
-
 par le Conseil d'Etat, dont il utilise aussi bien les infrastructures que le
 personnel pour accomplir les tâches qui lui sont dévolues ; les
 communications doivent lui être notifiées à cette adresse.
 3 Les décisions du Tribunal des mesures de contrainte sont rendues par un
 ou une juge unique.
 Art. 73
-
 Composition
+Le Tribunal des mesures de contrainte se compose de six juges
+professionnels, à savoir deux juges ordinaires et quatre suppléants ou
 
 1
 
-Le Tribunal des mesures de contrainte se compose de six juges
-professionnels, à savoir deux juges ordinaires et quatre suppléants ou
+21
+
+130.1
+
+Justice – L
+
 suppléantes. Le Tribunal des mesures de contrainte juge sans greffier ou
 greffière.
 2 D'autres juges professionnels, de même que des greffiers ou greffières
@@ -1095,13 +1068,6 @@ Indépendamment de ses attributions en matière de procédure pénale, le
 Tribunal des mesures de contrainte statue, en qualité d'instance cantonale
 unique, également sur les mesures de contrainte dans le domaine du droit
 des étrangers si la cause doit être jugée par une autorité judiciaire.
-
-21
-
-130.1
-
-Justice – L
-
 SECTION 5
 Tribunaux de première instance
 Art. 75
@@ -1132,20 +1098,6 @@ la sanction la plus lourde.
 devant lui peut déboucher sur une peine ou une mesure qui dépasse sa
 compétence, il transmet l'affaire au Tribunal pénal conformément à l'article
 334 CPP.
-4 La personne qui dirige la procédure au sein du Tribunal pénal peut
-transmettre l'affaire au juge de police lorsque le Tribunal pénal est
-manifestement incompétent, à la condition que toutes les parties aient
-donné leur accord à ce dessaisissement.
-Art. 77
-
-Tribunal pénal d'arrondissement
-
-1 Pour siéger, le tribunal pénal d'arrondissement est composé de quatre
-
-assesseur-e-s sous la présidence d'un ou d'une juge professionnel-le du
-tribunal d'arrondissement.
-2 Il se prononce en première instance sur toutes les affaires pénales qui ne
-relèvent pas de la compétence d'une autre autorité.
 
 22
 
@@ -1153,6 +1105,19 @@ relèvent pas de la compétence d'une autre autorité.
 
 Justice – L
 
+La personne qui dirige la procédure au sein du Tribunal pénal peut
+transmettre l'affaire au juge de police lorsque le Tribunal pénal est
+manifestement incompétent, à la condition que toutes les parties aient
+donné leur accord à ce dessaisissement.
+4
+
+Art. 77
+Tribunal pénal d'arrondissement
+1 Pour siéger, le tribunal pénal d'arrondissement est composé de quatre
+assesseur-e-s sous la présidence d'un ou d'une juge professionnel-le du
+tribunal d'arrondissement.
+2 Il se prononce en première instance sur toutes les affaires pénales qui ne
+relèvent pas de la compétence d'une autre autorité.
 Art. 78
 
 Tribunal pénal économique
@@ -1178,20 +1143,23 @@ sur des infractions contre le patrimoine ou des faux dans les titres, si leur
 examen requiert des connaissances économiques spéciales ou l'appréciation
 d'un grand nombre de moyens de preuve écrits.
 Art. 80
-
 c) Fonctionnement
-
 1 Pour siéger, le Tribunal pénal économique est formé du président ou de la
-
 présidente et de quatre assesseur-e-s.
-Le Tribunal pénal économique tient audience en principe au for de la
+2 Le Tribunal pénal économique tient audience en principe au for de la
 poursuite pénale. Il peut disposer des locaux attribués aux autres autorités
 judiciaires.
+
+23
+
+130.1
+
+Justice – L
+
 3 Le Tribunal pénal économique désigne son greffier ou sa greffière parmi
+
 ceux des autorités ordinaires ou engage une personne à cette fin pour la
 durée des procédures en cause.
-2
-
 Art. 81
 
 Tribunal pénal des mineurs
@@ -1202,13 +1170,6 @@ ressort s'étend à l'ensemble du territoire cantonal.
 exerce les compétences fixées par l'article 34 PPMin.
 3 Le siège du Tribunal pénal des mineurs se trouve à Fribourg. Le Tribunal
 peut disposer des locaux attribués aux autres autorités judiciaires.
-
-23
-
-130.1
-
-Justice – L
-
 Art. 82
 
 b) Composition et fonctionnement
@@ -1223,16 +1184,13 @@ deux assesseur-e-s.
 3 Les présidents ou présidentes peuvent également fonctionner en qualité
 d'assesseur-e-s en cas d'empêchement de ces derniers ou dernières.
 Art. 83
-
 c) Juges des mineurs
-
-1
-
-Les présidents ou présidentes du Tribunal pénal des mineurs sont
+1 Les présidents ou présidentes du Tribunal pénal des mineurs sont
 l'autorité d'instruction au sens de l'article 6 al. 2 PPMin.
 2 Ils exercent toutes les tâches attribuées aux autorités d'instruction par la
 procédure pénale applicable aux mineurs.
 3 Ils peuvent recourir à la médiation.
+
 Art. 84
 
 Préfets
@@ -1240,6 +1198,7 @@ Préfets
 1 Le préfet connaît des affaires que la législation spéciale place dans sa
 
 compétence.
+
 2 Lorsque la procédure porte exclusivement sur des infractions poursuivies
 
 sur plainte, le Ministère public transmet le dossier au préfet pour qu'il tente
@@ -1247,6 +1206,12 @@ la conciliation, sauf si cette démarche paraît d'emblée dépourvue de toute
 chance de succès.
 3 Le préfet fait mention du résultat de la procédure de conciliation au
 procès-verbal et transmet celui-ci au Ministère public.
+24
+
+Justice – L
+
+130.1
+
 SECTION 6
 Chambre pénale et Cour d'appel pénal
 Art. 85
@@ -1254,15 +1219,7 @@ Art. 85
 
 des articles 20 CPP et 7 al. 1 let. c PPMin.
 2 La Cour d'appel pénal du Tribunal cantonal est la juridiction d'appel au
-
 sens des articles 21 CPP et 7 al. 1 let. d PPMin.
-
-24
-
-Justice – L
-
-130.1
-
 CHAPITRE 5
 Juridiction administrative
 Art. 86
@@ -1292,6 +1249,13 @@ b) les allocations familiales et de maternité ;
 c) l'aide financière en matière d'assurance-maladie ;
 d) l'aide sociale et l'assistance en situation de détresse aux termes de
 l'article 12 de la Constitution fédérale du 18 avril 1999.
+
+25
+
+Justice – L
+
+130.1
+
 TITRE V
 Conseil de la magistrature
 CHAPITRE PREMIER
@@ -1300,11 +1264,7 @@ Art. 90
 1 Le Conseil de la magistrature est l'organe de surveillance des autorités
 
 judiciaires.
-25
 
-130.1
-
-Justice – L
 2 Il est indépendant des Pouvoirs législatif, exécutif et judiciaire.
 3 Est réservée la haute surveillance du Grand Conseil.
 
@@ -1328,12 +1288,15 @@ juridictionnelles est garantie.
 CHAPITRE 3
 Organisation et fonctionnement
 Art. 92
-
 En général
-
 1 Sous réserve des dispositions qui suivent, le Conseil de la magistrature
-
 règle son organisation et son fonctionnement.
+26
+
+130.1
+
+Justice – L
+
 Subsidiairement, les dispositions du règlement sur l'organisation et le
 fonctionnement des commissions de l'Etat sont applicables.
 
@@ -1348,15 +1311,7 @@ Membres
 pour une durée individuelle de cinq ans. Leur fonction cesse en outre de
 plein droit lorsqu'ils quittent l'autorité ou le groupe de personnes qu'ils
 représentent.
-
-26
-
-130.1
-
-Justice – L
-
 2 Les dispositions du code de procédure et de juridiction administrative
-
 relatives à la récusation s'appliquent par analogie aux membres du Conseil
 de la magistrature.
 Art. 94
@@ -1367,44 +1322,47 @@ Le Conseil de la magistrature désigne son président ou sa présidente et son
 vice-président ou sa vice-présidente pour une période de trois ans,
 renouvelable.
 Art. 95
-
 Secrétariat
-
 1 Le Conseil de la magistrature dispose d'un secrétariat comprenant un ou
-
 une secrétaire juriste et le personnel administratif nécessaire.
 2 Il engage les membres du secrétariat.
-3 Le statut des membres du secrétariat est régi par la législation sur le
+3 Le statut des
 
+membres du secrétariat est régi par la législation sur le
 personnel de l'Etat.
+
 Art. 96
-
 Délégation de tâches
-
-1
-
 Le Conseil de la magistrature peut confier à l'un ou plusieurs de ses
 membres l'instruction de procédures et la préparation de ses décisions.
 2 Pour les inspections, il peut procéder par délégation, de deux de ses
 membres au minimum.
+1
+
 Art. 97
 
 Séances
 
 1 Le Conseil de la magistrature tient séance autant de fois que nécessaire.
-2
 
 En cas d'urgence ou pour des objets de moindre importance, il peut
 décider par voie de circulation, sauf si l'un de ses membres s'y oppose.
+2
+
 Art. 98
 
 Secret de fonction
 
 Les membres du Conseil de la magistrature sont tenus au secret de fonction.
+
+27
+
+130.1
+
+Justice – L
+
 Art. 99
-
 Information du public
-
 Le Conseil de la magistrature, par son président ou sa présidente, informe
 le public sur son activité, périodiquement et chaque fois que la situation
 l'exige.
@@ -1414,20 +1372,17 @@ Rémunération
 
 La rémunération des membres du Conseil de la magistrature est réglée par
 le Conseil d'Etat.
-
-27
-
-130.1
-
-Justice – L
-
 TITRE VI
 Surveillance
 CHAPITRE PREMIER
 Autorités de surveillance
-Art. 101 Conseil de la magistrature
+Art. 101
+
+Conseil de la magistrature
+
 1 Les juges sont placés sous la surveillance du Conseil de la magistrature.
-2 Les autorités judiciaires fournissent à cette autorité un rapport annuel
+
+Les autorités judiciaires fournissent à cette autorité un rapport annuel
 d'activité et tout renseignement utile à l'accomplissement de ses fonctions.
 3 Le Conseil de la magistrature exerce sa surveillance d'office, sur la base
 des informations qu'il recueille, de plaintes ou de dénonciations.
@@ -1436,6 +1391,8 @@ autre mesure, il ouvre une procédure. Il en informe le Tribunal cantonal.
 5 Les autorités judiciaires signalent au Conseil de la magistrature les
 situations qui pourraient requérir l'intervention de cette autorité ou du
 Grand Conseil.
+2
+
 Art. 102 Autres autorités
 1 Le Conseil d'Etat exerce, par rapport aux autorités judiciaires, les
 compétences de gestion qui lui sont attribuées par la loi, notamment en
@@ -1445,6 +1402,12 @@ directives nécessaires et veillent à l'expédition régulière des affaires.
 3 Le contrôle financier des greffes des tribunaux, du Ministère public et des
 préfectures est exercé par le service chargé du contrôle des finances 1).
 1) Actuellement : Inspection des finances.
+
+28
+
+130.1
+
+Justice – L
 
 CHAPITRE 2
 Droit disciplinaire
@@ -1458,14 +1421,9 @@ soit par négligence, ou qui a une conduite incompatible avec la dignité de
 sa fonction est passible des sanctions disciplinaires suivantes :
 a) le rappel à l'ordre ;
 b) le blâme ;
-28
-
-130.1
-
-Justice – L
-
 c) la révocation disciplinaire.
 2 Le blâme peut être accompagné d'une menace de révocation.
+
 Art. 104
 
 Procédure
@@ -1486,11 +1444,13 @@ Compétence
 1 Le Conseil de la magistrature est compétent pour prononcer le rappel à
 
 l'ordre et le blâme.
+
 2 Lorsqu'il estime, au terme de l'enquête, que les faits peuvent justifier une
 
 révocation, il transmet le dossier au Grand Conseil qui le remet à la
 Commission de justice pour préavis.
 3 Il en informe le Tribunal cantonal.
+
 Art. 106
 
 Prescription
@@ -1502,8 +1462,18 @@ compter du jour où le Conseil de la magistrature a eu connaissance des faits
 2 Ce délai est suspendu pendant la durée d'une procédure pénale ainsi que
 pendant celle d'une procédure de recours dans le cadre d'une procédure
 disciplinaire.
-3 Dans tous les cas, le droit de prononcer une sanction disciplinaire se
+
+29
+
+130.1
+
+Justice – L
+
+Dans tous les cas, le droit de prononcer une sanction disciplinaire se
 prescrit par sept ans dès la commission de la faute.
+
+3
+
 CHAPITRE 3
 Révocation
 Art. 107
@@ -1513,13 +1483,6 @@ Motifs
 1 Outre le cas de révocation disciplinaire, le ou la juge est révoqué-e :
 
 a) si une condition d'éligibilité n'est plus remplie ;
-
-29
-
-130.1
-
-Justice – L
-
 b) en cas d'incapacité ou pour tout autre motif ne permettant pas son
 maintien en fonction ;
 c) si l'obligation de domicile selon l'article 7 n'est pas respectée.
@@ -1533,7 +1496,6 @@ Ouverture de la procédure
 
 Les dispositions de l'article 104 s'appliquent pour le surplus.
 2 Le Conseil de la magistrature peut prononcer la suspension provisoire de
-
 l'activité et du traitement de la personne concernée, conformément aux
 dispositions de la loi sur le personnel de l'Etat, applicables par analogie.
 3 Au terme de l'enquête, il transmet le dossier au Grand Conseil qui le
@@ -1542,44 +1504,46 @@ Art. 109
 
 Procédure devant le Grand Conseil
 
-1
-
 La Commission de justice examine le dossier, entend la personne
 concernée et fait une proposition au plenum.
+
+1
+
 2 Les débats ont lieu à huis clos et le vote, au bulletin secret.
-3 La décision est communiquée au Conseil de la magistrature. Elle est
+
+La décision est communiquée au Conseil de la magistrature. Elle est
 définitive.
+3
+
 CHAPITRE 4
 Responsabilité
 Art. 110 Responsabilité civile et pénale
-La responsabilité civile des magistrats et magistrates ainsi que des
+1 La responsabilité civile des magistrats et magistrates ainsi que des
 collaborateurs et collaboratrices de l'ordre judiciaire est régie par la loi sur
 la responsabilité civile des collectivités publiques et de leurs agents.
-2 Leur responsabilité pénale est réglée par les dispositions des lois pénales.
-1
-
-Art. 111
-
-Immunité
-
-1
-
-Sans l'autorisation du Grand Conseil, un ou une juge ne saurait être
-poursuivi-e pour des crimes ou des délits commis dans l'exercice de ses
-fonctions.
-2 La levée de l'immunité ne peut être requise que par l'autorité saisie de la
-dénonciation ou de l'affaire.
-
 30
 
 130.1
 
 Justice – L
 
-3 La procédure de levée de l'immunité est réglée par l'article 173 de la loi
+1bis Les cas de responsabilité civile réglés par le droit fédéral et soumis à la
 
+procédure civile demeurent réservés.
+
+2 Leur responsabilité pénale est réglée par les dispositions des lois pénales.
+
+Art. 111 Immunité
+Sans l'autorisation du Grand Conseil, un ou une juge ne saurait être
+poursuivi-e pour des crimes ou des délits commis dans l'exercice de ses
+fonctions.
+2 La levée de l'immunité ne peut être requise que par l'autorité saisie de la
+dénonciation ou de l'affaire.
+3 La procédure de levée de l'immunité est réglée par l'article 173 de la loi
 du 6 septembre 2006 sur le Grand Conseil. Le Conseil de la magistrature
 établit un rapport à l'intention du Grand Conseil.
+1
+
 CHAPITRE 5
 Surveillance administrative
 Art. 112
@@ -1590,7 +1554,6 @@ Objet
 
 la surveillance administrative du Conseil de la magistrature.
 2 Le Conseil de la magistrature peut déléguer au Tribunal cantonal, pour
-
 une durée limitée qui ne va pas au-delà de la législature, la surveillance
 administrative de ces autorités. Il reçoit alors sans retard une copie des
 rapports des inspections effectuées par le Tribunal cantonal.
@@ -1612,25 +1575,20 @@ personnel de l'Etat s'appliquent par analogie.
 3 Les autorités judiciaires sont tenues de communiquer au Conseil de la
 magistrature tous les renseignements et documents nécessaires à l'exercice
 de ses fonctions. Le secret de fonction ne peut lui être opposé.
-Art. 114
-
-Moyens d'intervention
-
-1 Le Conseil de la magistrature peut, à l'égard des autorités judiciaires,
-
-émettre des directives, donner des instructions et prendre toute autre mesure
-nécessaire.
-2 Il veille notamment à la formation continue des magistrats et magistrates
-du Pouvoir judiciaire.
-3 Il peut faire des propositions au Grand Conseil en vue d'améliorer le
-fonctionnement de la justice.
-
 31
 
 130.1
 
 Justice – L
 
+Art. 114 Moyens d'intervention
+1 Le Conseil de la magistrature peut, à l'égard des autorités judiciaires,
+émettre des directives, donner des instructions et prendre toute autre mesure
+nécessaire.
+2 Il veille notamment à la formation continue des magistrats et magistrates
+du Pouvoir judiciaire.
+3 Il peut faire des propositions au Grand Conseil en vue d'améliorer le
+fonctionnement de la justice.
 TITRE VII
 Dispositions de procédure
 CHAPITRE PREMIER
@@ -1639,8 +1597,10 @@ Art. 115
 
 Langue de la procédure
 a) En général
+
 1 La procédure a lieu en français ou en allemand.
 2 La procédure a lieu :
+
 a) dans les arrondissements de la Sarine, de la Gruyère, de la Glâne, de la
 Broye et de la Veveyse en français ;
 b) dans l'arrondissement de la Singine en allemand ;
@@ -1660,7 +1620,15 @@ b) Cas particuliers pour la procédure civile
 
 devant le Tribunal cantonal en instance unique, les parties peuvent convenir
 d'une des deux langues officielles comme langue de la procédure.
+
+32
+
+130.1
+
+Justice – L
+
 2 Il en va de même dans l'arrondissement de la Gruyère si l'une des parties a
+
 son domicile ou son siège à Jaun et que les parties choisissent d'un commun
 accord l'allemand comme langue de la procédure.
 Art. 117
@@ -1675,14 +1643,7 @@ allemande ou si elles y consentent.
 2 Dans l'arrondissement de la Gruyère, le ou la prévenu-e germanophone
 domicilié-e à Jaun a le choix entre l'allemand et le français comme langue
 de la procédure.
-32
-
-130.1
-
-Justice – L
-
 3 Dans l'arrondissement du Lac ainsi que dans les cas de l'alinéa 2, lorsque
-
 plusieurs prévenu-e-s ne parlent pas la même langue officielle, la langue de
 la procédure est la langue officielle que parle le ou la prévenu-e qui paraît
 encourir, dans le cas concret, la peine ou la mesure la plus grave.
@@ -1696,12 +1657,8 @@ Les autorités dont la compétence s'étend à l'ensemble du canton peuvent
 déroger aux règles des articles 115 al. 2 à 4 et 117 s'il n'en résulte aucun
 inconvénient grave pour les parties ou si, dans une procédure pénale, le ou
 la prévenu-e donne son accord.
-Art. 119
-
-e) Traduction
-
+Art. 119 e) Traduction
 1 La personne qui dirige la procédure renvoie, en principe, les écrits d'une
-
 partie qui ne sont pas rédigés dans la langue de la procédure, en invitant
 leur auteur-e à procéder dans cette langue et en l'avertissant que, s'il ou si
 elle ne le fait pas dans le délai fixé, l'autorité n'entrera pas en matière.
@@ -1713,19 +1670,6 @@ cette tâche, l'autorité fait appel, lors d'auditions, à un ou une interprète
 Art. 120 f) Contestations
 Les contestations sur la langue de la procédure sont tranchées par une
 décision incidente de la personne qui dirige la procédure.
-Art. 121
-
-Echéance des délais lors de jours fériés
-
-1 Pour toutes les procédures se déroulant dans le canton, lorsque le dernier
-
-jour d'un délai coïncide avec un samedi ou un dimanche, ou un autre jour
-férié, le délai expire le premier jour ouvrable suivant.
-2 Sont considérés comme jours fériés dans tout le canton : Nouvel-An,
-Pâques, Pentecôte et Noël, ainsi que le lendemain de ces jours, le VendrediSaint, l'Ascension, la Fête-Dieu, le 1er août, le 15 août, le 1er novembre et le
-8 décembre.
-3 L'alinéa 1 n'est pas applicable en matière pénale lorsque les délais se
-calculent en heures.
 
 33
 
@@ -1733,10 +1677,16 @@ calculent en heures.
 
 Justice – L
 
-Art. 122
-
-Publications officielles
-
+Art. 121 Echéance des délais lors de jours fériés
+1 Pour toutes les procédures se déroulant dans le canton, lorsque le dernier
+jour d'un délai coïncide avec un samedi ou un dimanche, ou un autre jour
+férié, le délai expire le premier jour ouvrable suivant.
+2 Sont considérés comme jours fériés dans tout le canton : Nouvel-An,
+Pâques, Pentecôte et Noël, ainsi que le lendemain de ces jours, le VendrediSaint, l'Ascension, la Fête-Dieu, le 1er août, le 15 août, le 1er novembre et le
+8 décembre.
+3 L'alinéa 1 n'est pas applicable en matière pénale lorsque les délais se
+calculent en heures.
+Art. 122 Publications officielles
 Les publications officielles cantonales requises ont lieu dans la Feuille
 officielle du canton de Fribourg et, en outre, si l'autorité l'estime nécessaire,
 dans d'autres journaux.
@@ -1771,7 +1721,13 @@ a) Principes
 1 Il peut être fait appel à une médiation en tout temps et dans toute
 procédure. La personne qui dirige la procédure peut limiter l'objet de la
 médiation.
-2 Pour les procédures familiales où les intérêts d'enfants sont touchés,
+34
+
+130.1
+
+Justice – L
+
+Pour les procédures familiales où les intérêts d'enfants sont touchés,
 notamment pour les questions de garde et de droit de visite, et que les deux
 parents sont d'accord, le ou la juge peut les renvoyer devant un médiateur ou
 une médiatrice familial-e chargé-e d'écouter et de conseiller les parties pour
@@ -1782,11 +1738,7 @@ réservées.
 4 Le Conseil d'Etat fixe par voie réglementaire les conditions pour
 l'admission à la pratique des médiateurs et médiatrices. Des offices de
 médiation peuvent être créés.
-34
-
-130.1
-
-Justice – L
+2
 
 Art. 126
 
@@ -1795,19 +1747,18 @@ b) Statut des médiateurs et médiatrices
 1 Les médiateurs et médiatrices sont indépendants et impartiaux. Ils sont
 
 soumis aux motifs de récusation de la procédure applicable.
+
 2 Il est interdit aux médiateurs et médiatrices de divulguer des faits dont ils
 
 ont eu connaissance dans l'exercice de leur mandat.
-Le médiateur ou la médiatrice familial-e devra posséder des
+3 Le médiateur ou la médiatrice familial-e devra posséder des
 connaissances approfondies en matière de psychologie de l'enfance,
 d'éducation des enfants ou de travail social.
 4 Le Conseil d'Etat fixe par voie réglementaire les autres devoirs des
 médiateurs et médiatrices, le droit applicable en matière de surveillance et
 le droit disciplinaire.
-3
-
 Art. 127 c) Frais
-Les frais de la médiation sont répartis selon le droit de procédure
+1 Les frais de la médiation sont répartis selon le droit de procédure
 applicable. Lorsque la médiation a abouti à un accord, cela peut être pris en
 considération dans la fixation des frais de procédure.
 2 Dans les affaires non pécuniaires relevant du droit de l'enfant et de la
@@ -1818,7 +1769,12 @@ l'assistance judiciaire sont remplies.
 3 Le Conseil d'Etat fixe par voie réglementaire le tarif des frais de la
 médiation ainsi que les indemnités versées aux médiateurs et médiatrices en
 cas d'assistance judiciaire.
-1
+
+35
+
+130.1
+
+Justice – L
 
 CHAPITRE 2
 Dispositions relatives à la procédure civile
@@ -1838,14 +1794,7 @@ tribunal des prud'hommes (art. 68 CPC)
 ou représenter par un représentant ou une représentante des milieux de
 propriétaires ou de locataires ou par le gérant ou la gérante de la chose
 louée.
-35
-
-130.1
-
-Justice – L
-
 2 Devant le tribunal des prud'hommes, les parties peuvent également se
-
 faire assister ou représenter par un représentant ou une représentante des
 syndicats ou des associations patronales.
 Art. 130
@@ -1859,41 +1808,49 @@ ou de la locataire et qu'il n'est pas luxueux.
 2 Si le tribunal doit faire face à des dépenses élevées, en particulier s'il a dû
 recourir à une expertise, les frais y relatifs peuvent être mis à la charge des
 parties, proportionnellement à l'issue du procès.
-Art. 131
-
-Conduite du procès (art. 124 CPC)
-
+Art. 131 Conduite du procès (art. 124 CPC)
 Dans les affaires relevant de la compétence d'une autorité collégiale, le
 président ou la présidente assume la conduite du procès si celle-ci n'est pas
 déléguée à l'un des membres du tribunal.
-Art. 132 Exécution (art. 343 CPC)
+Art. 132
+
+Exécution (art. 343 CPC)
+
 L'autorité compétente au sens de l'article 343 al. 3 CPC est la Police
 cantonale.
-Art. 133 Exécution des titres authentiques (art. 347ss CPC)
-1 Les titres authentiques sont établis par les notaires selon la procédure
-prévue par la loi sur le notariat.
-2 La requête d'exécution des titres authentiques au sens de l'article 350 al. 1
-CPC est adressée :
-a) au ou à la notaire qui a établi le titre qui doit être exécuté ou
-b) au ou à la notaire désigné-e par le service en charge du notariat 1).
-3 Le ou la notaire notifie la décision requise, conformément aux articles 136
-et suivants CPC.
-1) Actuellement : Service de la justice.
+Art. 133
 
-Art. 134 Arbitrage (art. 356 CPC)
-1 Une Cour d'appel du Tribunal cantonal est compétente pour statuer sur les
-recours et les demandes en révision et pour recevoir la sentence en dépôt et
-attester son caractère exécutoire au sens de l'article 356 al. 1 CPC.
-2 Dans tous les autres cas où la participation d'une juridiction publique se
-révèle indispensable dans une procédure d'arbitrage, notamment dans les
-cas prévus par l'article 356 al. 2 CPC, le président ou la présidente du
-tribunal d'arrondissement est compétent-e.
+Exécution des titres authentiques (art. 347ss CPC)
+
+1…
+2 La requête d'exécution des titres authentiques au sens de l'article 350 al. 1
+
+CPC est adressée :
+
+a) au ou à la notaire qui a établi le titre qui doit être exécuté ou
 36
 
 130.1
 
 Justice – L
 
+b) au ou à la notaire désigné-e par le service en charge du notariat 1).
+3 Le ou la notaire notifie la décision requise, conformément aux articles 136
+et suivants CPC.
+1) Actuellement : Service de la justice.
+
+Art. 134
+
+Arbitrage (art. 356 CPC)
+
+1 Une Cour d'appel du Tribunal cantonal est compétente pour statuer sur les
+
+recours et les demandes en révision et pour recevoir la sentence en dépôt et
+attester son caractère exécutoire au sens de l'article 356 al. 1 CPC.
+2 Dans tous les autres cas où la participation d'une juridiction publique se
+révèle indispensable dans une procédure d'arbitrage, notamment dans les
+cas prévus par l'article 356 al. 2 CPC, le président ou la présidente du
+tribunal d'arrondissement est compétent-e.
 CHAPITRE 3
 Dispositions relatives à la procédure pénale
 Art. 135 For (art. 39ss CPP)
@@ -1907,26 +1864,30 @@ exceptionnellement déléguer cette attribution à l'autorité provisoirement
 saisie de la cause.
 3 La compétence déterminée au niveau intercantonal ou supracantonal ne
 peut plus être remise en cause devant les autorités fribourgeoises.
-Art. 136
-
-Entraide judiciaire nationale (art. 43ss CPP)
-
-1
-
+Art. 136 Entraide judiciaire nationale (art. 43ss CPP)
 L'entraide judiciaire intercantonale en matière pénale relève du droit
 fédéral.
 2 L'entraide pour des infractions de droit cantonal est accordée sous réserve
 de réciprocité ; elle est régie par le droit fédéral et par les règles spéciales
 du droit cantonal.
+1
+
 Art. 137
 
 Entraide judiciaire internationale (art. 54s. CPP)
 
-1
-
 L'entraide judiciaire internationale en matière pénale relève du droit
 fédéral.
+1
+
+37
+
+130.1
+
+Justice – L
+
 2 Le ou la procureur-e général-e représente le canton de Fribourg dans les
+
 procédures de délégation ou d'acceptation de poursuites pénales avec des
 autorités étrangères, à moins que des traités internationaux ne prévoient une
 communication directe.
@@ -1940,13 +1901,6 @@ Art. 138
 Chronique judiciaire (art. 72 CPP)
 
 La chronique judiciaire fait l'objet d'un règlement du Tribunal cantonal.
-
-37
-
-130.1
-
-Justice – L
-
 Art. 139
 
 Information d'autorités (art. 75 et 84 CPP)
@@ -1977,24 +1931,6 @@ judiciaires.
 Art. 141 Qualité de partie (art. 104 al. 2 CPP)
 Dans une procédure pénale, une autorité peut se constituer partie dans la
 mesure où la loi le permet.
-Art. 142
-
-Conseil juridique
-a) Monopole de représentation des avocats et avocates
-(art. 127 CPP)
-La représentation en justice est réservée aux avocats et avocates inscrits aux
-registres et tableaux cantonaux.
-Art. 143
-
-b) Défense d'office (art. 132 et 133 CPP)
-
-1 La personne qui dirige la procédure désigne le ou la défenseur-e d'office
-
-parmi les avocats et avocates inscrits dans les registres cantonaux selon un
-système équitable de rotation.
-2 Les défenseur-e-s d'office sont indemnisés selon le tarif concernant les
-indemnités allouées aux défenseurs d'office en matière d'assistance
-judiciaire.
 
 38
 
@@ -2002,6 +1938,20 @@ judiciaire.
 
 Justice – L
 
+Art. 142
+
+Conseil juridique
+a) Monopole de représentation des avocats et avocates
+(art. 127 CPP)
+La représentation en justice est réservée aux avocats et avocates inscrits aux
+registres et tableaux cantonaux.
+Art. 143 b) Défense d'office (art. 132 et 133 CPP)
+1 La personne qui dirige la procédure désigne le ou la défenseur-e d'office
+parmi les avocats et avocates inscrits dans les registres cantonaux selon un
+système équitable de rotation.
+2 Les défenseur-e-s d'office sont indemnisés selon le tarif concernant les
+indemnités allouées aux défenseurs d'office en matière d'assistance
+judiciaire.
 Art. 144
 
 c) Avocat ou avocate de la première heure (art. 158 CPP)
@@ -2027,24 +1977,26 @@ Auditions (art. 142 CPP)
 
 un greffier ou une greffière. Il peut confier l'audition de victimes à la police.
 2 La délégation est exclue dans les procédures concernant des infractions
-
 graves.
 3 Sont qualifiées de graves les infractions pour lesquelles la loi prescrit une
-
 peine minimale de deux ans, des infractions ayant entraîné une mort
 d'homme ou d'autres infractions désignées par le Ministère public par voie
 réglementaire.
-Art. 146
 
-Mesures de protection (art. 156 CPP)
+39
 
+Justice – L
+
+130.1
+
+Art. 146 Mesures de protection (art. 156 CPP)
 1 La Direction chargée des relations avec le Pouvoir judiciaire peut prendre
-
 toute mesure qui lui paraît adéquate pour la protection des personnes, au
 sens de l'article 149 CPP, qui restent menacées au terme de la procédure.
 2 Elle peut en particulier les doter d'une identité d'emprunt au sens de
 l'article 288 al. 1 CPP et leur établir les documents nécessaires à cet égard.
 3 Le Conseil d'Etat règle les modalités.
+
 Art. 147 Production de dossiers (art. 194 CPP)
 Les autorités judiciaires peuvent accéder, par voie d'appel, aux données du
 service cantonal chargé des impôts directs 1) et aux données des offices de
@@ -2052,12 +2004,6 @@ poursuite, nécessaires pour fixer le montant de l'amende ou du jour-amende
 selon la situation économique de l'auteur-e. Le Conseil d'Etat fixe les
 modalités par voie de règlement.
 1) Actuellement : Service cantonal des contributions.
-
-39
-
-130.1
-
-Justice – L
 
 Art. 148
 
@@ -2078,14 +2024,17 @@ cavités du corps qu'il est impossible d'examiner sans l'aide d'un
 instrument ainsi que des perquisitions sans mandat (art. 241 al. 3 CPP) ;
 e) ordonner une observation dans des lieux librement accessibles (art. 282
 CPP).
-Art. 149
-
-b) Participation du public (art. 211 CPP)
-
+Art. 149 b) Participation du public (art. 211 CPP)
 1 En cas de participation du public aux recherches, la personne qui dirige la
-
 procédure peut prévoir une récompense pour les particuliers ayant
 contribué de manière utile à l'issue de la procédure. Le montant de celle-là
+
+40
+
+130.1
+
+Justice – L
+
 est fixé en accord avec le président ou la présidente de la Chambre pénale
 du Tribunal cantonal.
 2 Le Conseil d'Etat fixe par voie réglementaire les détails ainsi que les
@@ -2097,39 +2046,18 @@ c) Etablissement de détention (art. 234 CPP)
 La personne qui dirige la procédure décide si la personne détenue à titre
 provisoire ou pour des motifs de sûreté doit, pour des raisons médicales,
 être placée dans un hôpital ou une clinique psychiatrique.
-Art. 151
-
-d) Statut juridique des personnes détenues (art. 235 CPP)
-
+Art. 151 d) Statut juridique des personnes détenues (art. 235 CPP)
 Le Conseil d'Etat règle par voie réglementaire les droits et les obligations
 des personnes détenues, leurs droits de recours et les mesures disciplinaires.
-Art. 152
-
-e) Surveillance des établissements de détention
-
+Art. 152 e) Surveillance des établissements de détention
 La surveillance des établissements de détention est régie conformément à la
 législation spéciale.
-
-40
-
-Justice – L
-
-130.1
-
-Art. 153
-
-f) Exécution anticipée des peines et des mesures (art. 236 CPP)
-
+Art. 153 f) Exécution anticipée des peines et des mesures (art. 236 CPP)
 L'exécution anticipée des peines et des mesures est subordonnée à
 l'assentiment de l'autorité compétente en matière d'exécution conformément
 à la loi d'application du code pénal.
-Art. 154
-
-g) Mort suspecte (art. 253 CPP)
-
-1
-
-Chaque médecin est tenu-e d'annoncer sans délai les cas de morts
+Art. 154 g) Mort suspecte (art. 253 CPP)
+1 Chaque médecin est tenu-e d'annoncer sans délai les cas de morts
 suspectes à la police ou au Ministère public.
 2 Les conséquences d'une violation de cette obligation de communiquer
 sont fixées par la législation relative à la santé publique.
@@ -2142,20 +2070,21 @@ avec le service chargé des ressources humaines, les droits et les obligations
 des personnes privées engagées en qualité d'agents ou agentes infiltrés.
 2 Il ou elle négocie et conclut les contrats nécessaires.
 3 Les dispositions de la législation sur le personnel de l'Etat s'appliquent
+
 aux agents et agentes infiltrés ainsi qu'aux personnes de contact choisis
 parmi les agents et agentes de la Police cantonale.
-Art. 156
 
-Obligation de dénoncer (art. 302 CPP)
+41
 
+Justice – L
+
+130.1
+
+Art. 156 Obligation de dénoncer (art. 302 CPP)
 L'obligation de dénoncer incombant aux membres d'autres autorités est
 réglée par la législation spéciale.
-Art. 157
-
-Décisions judiciaires ultérieures indépendantes (art. 363 CPP)
-
+Art. 157 Décisions judiciaires ultérieures indépendantes (art. 363 CPP)
 1 L'autorité qui a rendu le jugement de première instance, ou, dans le cas
-
 d'une autorité collégiale, son président ou sa présidente, rend également les
 décisions judiciaires indépendantes ultérieures.
 2 Les décisions ultérieures au sens de l'article 363 al. 3 CPP sont prises par
@@ -2163,34 +2092,19 @@ l'autorité chargée de l'exécution pénale.
 Art. 158 Qualité pour recourir (art. 381 CPP)
 Ont qualité pour interjeter recours le ou la procureur-e en charge d'une
 affaire ainsi que le ou la procureur-e général-e.
-Art. 159
-
-Action récursoire (art. 420 CPP)
-
+Art. 159 Action récursoire (art. 420 CPP)
 1 La Direction chargée des relations avec le Pouvoir judiciaire est l'autorité
-
 compétente pour intenter une action récursoire au sens de l'article 420 CPP.
-
-41
-
-130.1
-
-Justice – L
-
 2 L'action récursoire de l'Etat aux termes de la loi sur la responsabilité
-
 civile des collectivités publiques et de leurs agents demeure réservée.
-Art. 160
-
-Exécution des peines et des mesures (art. 439 CPP)
-
-1
-
+Art. 160 Exécution des peines et des mesures (art. 439 CPP)
 Les autorités judiciaires communiquent à l'autorité d'application des
 sanctions pénales :
 a) une copie du dispositif écrit des jugements entrés en force et
 prononçant des peines privatives de liberté, des mesures et un travail
 d'intérêt général ;
+1
+
 b) une copie de ces jugements rédigés ou des ordonnances pénales ;
 c) une copie des expertises médicales.
 2 L'autorité d'application des sanctions pénales peut requérir la mise à sa
@@ -2200,14 +2114,21 @@ celles qui sont relatives aux sanctions pénales prononcées et au
 recouvrement des amendes et des peines pécuniaires.
 3 L'application et l'exécution des sanctions pénales sont régies pour le
 surplus par la loi d'application du code pénal.
-Art. 161
 
-Exécution de prestations financières (art. 442 CPP)
+42
 
+130.1
+
+Justice – L
+
+Art. 161 Exécution de prestations financières (art. 442 CPP)
 L'autorité chargée du recouvrement de prestations financières est celle qui a
 rendu le jugement ; cette compétence peut être transférée aux greffiers ou
 greffières.
-Art. 162 Publications officielles (art. 444 CPP)
+Art. 162
+
+Publications officielles (art. 444 CPP)
+
 Les publications officielles sont effectuées par les autorités pénales dont les
 décisions doivent être publiées.
 Art. 163
@@ -2220,12 +2141,6 @@ aux mineurs.
 2 Pour l'exécution des mesures et des sanctions, ils peuvent notamment
 recourir au service chargé de la protection de la jeunesse 1).
 1) Actuellement : Service de l'enfance et de la jeunesse.
-
-42
-
-130.1
-
-Justice – L
 
 TITRE VIII
 Dispositions finales
@@ -2240,6 +2155,7 @@ réélection ne comprend pas de mise au concours.
 2 Le Grand Conseil peut procéder à une réélection collective des juges dont
 la fonction n'a pas été mise au concours.
 3 La réélection a lieu avec effet à la date d'expiration de la fonction.
+
 Art. 165 b) Vice-présidents et vice-présidentes
 Les vice-présidents et vice-présidentes qui ont été élus avant l'entrée en
 vigueur de la présente loi doivent remplir les conditions d'éligibilité
@@ -2250,34 +2166,25 @@ c) Composition du Tribunal cantonal
 
 Jusqu'au 1er janvier 2013, le Tribunal cantonal est composé de :
 a) douze à seize juges et au moins autant de suppléants et suppléantes ;
-b) quatre assesseur-e-s auprès de la Cour fiscale, deux assesseur-e-s auprès
-de la Cour des assurances sociales et six assesseur-e-s suppléants.
-Art. 167
-
-d) Procureur-e général-e
-
-L'élection du premier ou de la première procureur-e général-e avant l'entrée
-en vigueur de la présente loi fait l'objet d'une mise au concours.
-Art. 168
-
-e) Procureur-e-s
-
-1
-
-Les magistrats et magistrates de l'Office des juges d'instruction et du
-Ministère public au bénéfice d'un engagement de durée indéterminée sont
-soumis à élection par le Grand Conseil aux postes de procureur-e-s au sens
-de l'article 69 de la présente loi. La procédure d'élection ne comprend pas
-de mise au concours.
-2 Cette procédure s'applique également aux magistrats et magistrates dont la
-réélection au sens de l'article 164 al. 1 n'a pas encore eu lieu.
-
 43
 
 130.1
 
 Justice – L
 
+b) quatre assesseur-e-s auprès de la Cour fiscale, deux assesseur-e-s auprès
+de la Cour des assurances sociales et six assesseur-e-s suppléants.
+Art. 167 d) Procureur-e général-e
+L'élection du premier ou de la première procureur-e général-e avant l'entrée
+en vigueur de la présente loi fait l'objet d'une mise au concours.
+Art. 168 e) Procureur-e-s
+1 Les magistrats et magistrates de l'Office des juges d'instruction et du
+Ministère public au bénéfice d'un engagement de durée indéterminée sont
+soumis à élection par le Grand Conseil aux postes de procureur-e-s au sens
+de l'article 69 de la présente loi. La procédure d'élection ne comprend pas
+de mise au concours.
+2 Cette procédure s'applique également aux magistrats et magistrates dont la
+réélection au sens de l'article 164 al. 1 n'a pas encore eu lieu.
 Art. 169
 
 f) Indemnités
@@ -2306,6 +2213,13 @@ e) la loi du 14 novembre 2007 d'organisation du Tribunal cantonal
 (LOTC) (RSF 131.1.1) ;
 f) la loi du 22 novembre 1972 sur la juridiction des prud'hommes (RSF
 132.1) ;
+
+44
+
+Justice – L
+
+130.1
+
 g) la loi du 18 mai 1989 instituant le tribunal des baux (LTB) (RSF
 132.2) ;
 h) la loi du 27 novembre 1973 sur la juridiction pénale des mineurs (RSF
@@ -2320,13 +2234,6 @@ l) le code du 28 avril 1953 de procédure civile (RSF 270.1) ;
 m) la loi du 11 février 1965 relative à l'expiration des délais (RSF 270.3) ;
 n) la loi du 19 mai 1971 modifiant le code du 28 avril 1953 de procédure
 civile (application du concordat sur l'arbitrage) (RSF 279.2) ;
-
-44
-
-130.1
-
-Justice – L
-
 o) la loi du 25 février 1893 accordant aux décisions de l'autorité
 administrative la force exécutoire prévue à l'article 80 de la loi fédérale
 sur la poursuite pour dettes et la faillite (RSF 28.3) ;
@@ -2340,35 +2247,17 @@ s) la loi du 28 février 1885 sur la libre circulation des agents de la police
 t) la loi du 22 novembre 1989 instituant une procédure simple et rapide en
 matière de protection des consommateurs et de concurrence déloyale
 (RSF 944.2).
-Art. 171
-
-Dénonciation de conventions intercantonales
-
-1
-
+Art. 171 Dénonciation de conventions intercantonales
 Le canton de Fribourg renonce à son adhésion aux conventions
 intercantonales suivantes :
 a) le concordat du 9 novembre 1974 sur l'entraide judiciaire en matière
 civile (RSF 274.1) ;
 b) le concordat du 10 mars 1977 sur l'exécution des jugements civils (RSF
 276.1) ;
-c) le concordat du 27 mars 1969 sur l'arbitrage (RSF 279.1) ;
-d) le concordat du 28 octobre 1971 sur l'entraide judiciaire pour
-l'exécution des prétentions de droit public (RSF 28.2) ;
-e) le concordat du 5 novembre 1992 sur l'entraide judiciaire et la
-coopération intercantonale en matière pénale (RSF 35.1).
-2 Le Conseil d'Etat est chargé de communiquer cette renonciation aux
-autorités et organisations concernées.
-Art. 172 Modifications
-Les lois suivantes sont modifiées selon les dispositions figurant dans
-l'annexe, qui fait partie intégrante de la présente loi :
-1. la loi du 7 février 2006 sur la statistique cantonale (LStat) (RSF 110.1) ;
-2. la loi du 13 novembre 2007 d'application de la loi fédérale sur les
-étrangers (LALEtr) (RSF 114.22.1) ;
-3. la loi du 6 avril 2001 sur l'exercice des droits politiques (LEDP) (RSF
-115.1) ;
 
 1
+
+c) le concordat du 27 mars 1969 sur l'arbitrage (RSF 279.1) ;
 
 45
 
@@ -2376,6 +2265,20 @@ Justice – L
 
 130.1
 
+d) le concordat du 28 octobre 1971 sur l'entraide judiciaire pour
+l'exécution des prétentions de droit public (RSF 28.2) ;
+e) le concordat du 5 novembre 1992 sur l'entraide judiciaire et la
+coopération intercantonale en matière pénale (RSF 35.1).
+2 Le Conseil d'Etat est chargé de communiquer cette renonciation aux
+autorités et organisations concernées.
+Art. 172 Modifications
+1 Les lois suivantes sont modifiées selon les dispositions figurant dans
+l'annexe, qui fait partie intégrante de la présente loi :
+1. la loi du 7 février 2006 sur la statistique cantonale (LStat) (RSF 110.1) ;
+2. la loi du 13 novembre 2007 d'application de la loi fédérale sur les
+étrangers (LALEtr) (RSF 114.22.1) ;
+3. la loi du 6 avril 2001 sur l'exercice des droits politiques (LEDP) (RSF
+115.1) ;
 4. la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers) (RSF
 122.70.1) ;
 5. la loi du 12 décembre 2002 sur la profession d'avocat (LAv) (RSF
@@ -2397,6 +2300,12 @@ l'acquisition d'immeubles par des personnes à l'étranger (RSF
 214.6.1) ;
 15. la loi du 9 mai 1996 d'application relative au bail à loyer et au bail à
 ferme non agricole (LABLF) (RSF 222.3.1) ;
+46
+
+Justice – L
+
+130.1
+
 16. la loi du 24 février 1987 d'application de la loi fédérale sur le bail à
 ferme agricole (RSF 222.4.3) ;
 17. la loi du 20 septembre 1967 sur le notariat (RSF 261.1) ;
@@ -2411,13 +2320,6 @@ aux victimes d'infractions (RSF 32.4) ;
 22. la loi du 23 mars 2004 sur la protection civile (LPCi) (RSF 52.1) ;
 23. la loi du 15 novembre 1990 sur la Police cantonale (RSF 551.1) ;
 24. la loi du 17 novembre 1999 sur les subventions (LSub) (RSF 616.1) ;
-
-46
-
-Justice – L
-
-130.1
-
 25. la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD) (RSF
 631.1) ;
 26. la loi du 10 mai 1963 sur les impôts communaux (RSF 632.1) ;
@@ -2439,6 +2341,13 @@ la protection des animaux (RSF 725.1) ;
 725.3) ;
 35. la loi du 12 novembre 1964 sur la police du feu et la protection contre
 les éléments naturels (RSF 731.0.1) ;
+
+47
+
+Justice – L
+
+130.1
+
 36. la loi du 6 mai 1965 sur l'assurance des bâtiments contre l'incendie et
 les autres dommages (RSF 732.1.1) ;
 37. la loi du 3 février 1966 sur l'assurance obligatoire du mobilier contre
@@ -2454,12 +2363,6 @@ navigation intérieure (RSF 785.1) ;
 810.2) ;
 44. la loi du 18 décembre 2009 sur les eaux (LCEaux) (RSF 812.1) ;
 45. la loi du 16 novembre 1999 sur la santé (RSF 821.0.1) ;
-47
-
-130.1
-
-Justice – L
-
 46. la loi du 13 juin 2007 sur la sécurité alimentaire (RSF 821.30.1) ;
 47. la loi du 14 novembre 1991 sur l'aide sociale (RSF 831.0.1) ;
 48. la loi du 26 septembre 1990 sur les allocations familiales (RSF 836.1) ;
@@ -2479,6 +2382,13 @@ mammifères, des oiseaux sauvages et de leurs biotopes (LCha) (RSF
 55. la loi du 15 mai 1979 sur la pêche (RSF 923.1) ;
 56. la loi du 25 septembre 1997 sur l'exercice du commerce (RSF 940.1) ;
 57. la loi du 6 novembre 1986 sur les réclames (RSF 941.2) ;
+
+48
+
+Justice – L
+
+130.1
+
 58. la loi du 19 février 1992 sur les appareils de jeu et les salons de jeu
 (RSF 946.1) ;
 59. la loi du 13 octobre 2005 sur le tourisme (LT) (RSF 951.1) ;
@@ -2491,20 +2401,12 @@ lois qui ne sont pas modifiées par la présente loi, notamment pour y
 introduire la formule standard renvoyant à la loi sur la justice. Si
 l'adaptation se fait après la publication de l'acte dans le Recueil officiel
 fribourgeois, un avis est publié dans ce dernier.
-Art. 173
-
-Referendum et entrée en vigueur
-
-1
-
+Art. 173 Referendum et entrée en vigueur
 La présente loi est soumise au referendum législatif. Elle n'est pas
 soumise au referendum financier.
+1
+
 2 Elle entre en vigueur le 1er janvier 2011.
-48
-
-Justice – L
-
-130.1
 
 ANNEXE
 Modifications de lois
