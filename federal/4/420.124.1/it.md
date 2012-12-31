@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/785"
 title: "Regolamento interno del 21 ottobre 2010 della Commissione per la tecnologia e l'innovazione (CTI)"
 short: "CTI"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/785/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-785-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/785/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-785-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e l’innovazione (CTI)
 
 420.124.1
 
-del 21 ottobre 2010 (Stato 1° gennaio 2011)
+del 21 ottobre 2010 (Stato 1° gennaio 2013)
 approvato dal Consiglio federale il 24 novembre 2010
 
 La Commissione per la tecnologia e l’innovazione (CTI),
@@ -177,9 +177,8 @@ Regolamento interno della CTI
 
 g.
 
-approva il programma pluriennale e i rimanenti affari all’attenzione del Dipartimento federale dell’economia e del Consiglio federale nonché le prese
-di posizione nell’ambito delle consultazioni interne all’Amministrazione.
-Può delegare questi compiti a un comitato presidenziale da essa designato;
+approva il programma pluriennale e i rimanenti affari all’attenzione Dipartimento federale dell’economia, della formazione e della ricerca3 e del Consiglio federale nonché le prese di posizione nell’ambito delle consultazioni
+interne all’Amministrazione. Può delegare questi compiti a un comitato presidenziale da essa designato;
 
 h.
 
@@ -238,10 +237,22 @@ Settori di promozione
 seguenti compiti:
 a.
 
+3
+
 deliberano in merito a domande concernenti:
 1. contributi fino a un milione di franchi per progetti di ricerca applicata e
 sviluppo,
 2. altre forme di sostegno da parte della CTI ai sensi della LPRI;
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
+
+3
+
+420.124.1
+
+Scienza e ricerca
 
 b.
 
@@ -250,11 +261,6 @@ valutano le domande di contribuzione per progetti di ricerca applicata e svilupp
 c.
 
 adottano le misure necessarie nell’ambito dei progetti sostenuti;
-3
-
-420.124.1
-
-Scienza e ricerca
 
 d.
 
@@ -329,6 +335,10 @@ d.
 
 redige i documenti che gli organi decisionali devono firmare;
 
+Regolamento interno della CTI
+
+420.124.1
+
 e.
 
 si occupa delle finanze, della contabilità e del personale nonché di tutti i rimanenti compiti amministrativi;
@@ -337,10 +347,6 @@ f.
 
 garantisce, d’intesa con la presidenza, il coordinamento all’interno della CTI
 nonché tra quest’ultima e la segreteria;
-
-Regolamento interno della CTI
-
-420.124.1
 
 g.
 
@@ -412,6 +418,12 @@ d.
 ha la competenza di concludere, modificare o risolvere i rapporti di lavoro,
 ad eccezione di quelli dei quadri (art. 16g cpv. 2 LPRI).
 
+5
+
+420.124.1
+
+Scienza e ricerca
+
 e.
 
 disciplina, d’intesa con i capiservizio, le supplenze all’interno della segreteria;
@@ -420,12 +432,6 @@ f.
 
 prepara i punti all’ordine del giorno per le riunioni della segreteria. Queste
 ultime sono da lui convocate.
-
-5
-
-420.124.1
-
-Scienza e ricerca
 
 Sezione 4: Riunioni in seno alla CTI e deliberazione
 Art. 13
@@ -480,19 +486,20 @@ Diritto di firma
 1 I contratti e le decisioni della presidenza recano la firma del presidente e del diret-
 
 tore della segreteria.
+
+6
+
+Regolamento interno della CTI
+
+420.124.1
+
 2 I contratti e le decisioni che rientrano nel campo di competenza dei singoli settori
 
 di promozione recano la firma del presidente del rispettivo settore di promozione e
 del direttore della segreteria.
 3 Per il resto, i diritti di firma sono disciplinati dalla presidenza.
 
-6
-
-Regolamento interno della CTI
-
 Art. 17
-
-420.124.1
 
 Esperti
 
@@ -512,7 +519,7 @@ lati al segreto d’ufficio per quanto riguarda i fatti confidenziali di cui son
 conoscenza durante l’esercizio delle loro attività a nome delle autorità federali.
 2 La ricusazione è disciplinata dall’articolo 10 della legge federale del 20 dicembre
 
-19683 sulla procedura amministrativa.
+19684 sulla procedura amministrativa.
 Art. 19
 
 Rapporti e informazione del pubblico
@@ -521,15 +528,15 @@ Rapporti e informazione del pubblico
 
 direttive strategiche della Confederazione sono state attuate e sugli effetti economici
 risultanti dall’attività di promozione. Il rapporto può anche contenere raccomandazioni rivolte alle unità amministrative attive nell’ambito della promozione
-dell’innovazione (art. 16f cpv. 5 LPRI e 10nbis cpv. 2 O-LPRI4).
+dell’innovazione (art. 16f cpv. 5 LPRI e 10nbis cpv. 2 O-LPRI5).
 2 La CTI e la segreteria informano il pubblico in merito alla loro attività.
 
 Sezione 6: Disposizione finale
 Art. 20
 Il presente regolamento entra in vigore il 1° gennaio 2011.
 
-3
 4
+5
 
 RS 172.021
 RS 420.11
