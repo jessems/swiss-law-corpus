@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "fr"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/19581/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 8 juillet 2008
 
 sur les bourses et les prêts d’études (RBPE)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 14 février 2008 sur les bourses et les prêts d’études (LBPE) ;
 Sur la proposition de la Direction de l’instruction publique, de la culture et
@@ -36,7 +35,9 @@ Formations reconnues (art. 3 LBPE)
 1 Seules les formations reconnues au sens de l’article 3 LBPE peuvent faire
 
 l’objet de subsides de formation (bourses et prêts d’études).
+
 2 Les formations doivent en outre respecter les conditions suivantes :
+
 a) elles sont dispensées sous forme de cours réglementés ;
 b) elles se déroulent soit à plein temps pour une durée de six mois au
 minimum, soit à temps partiel ou par modules et comprennent au
@@ -62,9 +63,7 @@ c) le stage obligatoire effectué avant le début de la formation ;
 d) les cours intensifs de langue, nécessaires aux études dans une université
 suisse.
 Art. 4
-
 Formations financées par des tiers
-
 Des subsides ne peuvent être octroyés pour une formation dont les coûts
 sont financés par des tiers tels que l’assurance-invalidité ou la Caisse
 publique de chômage.
@@ -83,6 +82,7 @@ maximaux sont fixés dans l’annexe. Ne sont pas pris en compte les frais
 liés à des cours facultatifs, à la location ou à l’achat d’outils,
 d’instruments ou d’appareils de toute nature.
 2 Les frais d’entretien comprennent :
+
 a) les frais d’entretien proprement dits, fixés sur la base de l’ordonnance
 fixant les normes de calcul de l’aide matérielle de la loi sur l’aide
 sociale et dont les montants maximaux figurent dans l’annexe ;
@@ -110,13 +110,17 @@ Bourses et prêts d'études – R
 CHAPITRE 2
 Conditions et modalités d’octroi des subsides
 Art. 6
+
 Domicile déterminant en matière de subsides (art. 10 LBPE)
+
 1 Le domicile déterminant en matière de subsides se trouve dans le canton
+
 si les parents de la personne en formation y ont leur domicile civil ou si la
-dernière autorité tutélaire compétente y a son siège. L’alinéa 4 est réservé.
-Si les personnes en formation sont de nationalité étrangère, leur père ou
-leur mère doit en outre être établi-e dans le canton ou être titulaire d’une
-autorisation de séjour. Les alinéas 4 et 5 sont réservés.
+dernière autorité de protection de l’enfant et de l’adulte compétente y a son
+siège. L’alinéa 4 est réservé. Si les personnes en formation sont de
+nationalité étrangère, leur père ou leur mère doit en outre être établi-e dans
+le canton ou être titulaire d’une autorisation de séjour. Les alinéas 4 et 5
+sont réservés.
 2 Si les parents sont séparés légalement ou divorcés, le domicile
 déterminant se trouve dans le canton si le parent qui exerce la garde ou qui
 l’a exercée jusqu’à la majorité de la personne en formation y a son domicile
@@ -149,14 +153,11 @@ formation, les subsides sont versés jusqu’à la fin de l’année de formatio
 
 Bourses et prêts d'études – R
 
-Art. 7
-
 44.11
 
+Art. 7
 Durée des subsides (art. 9 LBPE)
-
 1 Les subsides de formation sont versés sous forme de bourses pour la durée
-
 réglementaire de la formation concernée, prolongée de la manière suivante :
 a) pour une formation de niveau secondaire du deuxième degré, de deux
 semestres ;
@@ -198,8 +199,11 @@ Présentation des demandes
 1 La demande de bourse doit être présentée annuellement, à l’aide de la
 
 formule officielle, durant le premier semestre de l’année de formation.
+
 2 Si une demande est présentée au cours du second semestre, la bourse n’est
+
 due que pour cette période de formation.
+
 4
 
 Bourses et prêts d'études – R
@@ -211,6 +215,7 @@ Bourses et prêts d'études – R
 deux mois précédant la fin des cours de l’année de formation ou de la
 formation elle-même.
 4 La demande doit être accompagnée :
+
 a) de l’attestation d’immatriculation à la formation ou d’une copie du
 contrat d’apprentissage ;
 b) de l’avis de taxation ordinaire de la personne en formation et, le cas
@@ -229,7 +234,8 @@ de besoin, exiger la présentation de documents complémentaires.
 Art. 11
 Devoirs de la personne en formation (art. 14 LBPE)
 1 La demande est signée par la personne en formation et, si elle est mineure
-ou sous tutelle, également par son représentant ou sa représentante légal-e.
+ou sous curatelle de portée générale ou mandat pour cause d’inaptitude,
+également par son représentant ou sa représentante légal-e.
 2 Par leur signature, la personne en formation et, le cas échéant, son
 représentant ou sa représentante légal-e attestent :
 a) que les indications fournies sont complètes et conformes à la vérité ;
@@ -245,13 +251,13 @@ Art. 13
 Versement de la bourse
 Le montant de la bourse est versé par le Service, en principe en deux
 tranches. La première tranche est versée à la suite de la décision d’octroi, la
-seconde sur présentation, dans le délai fixé dans la décision d’octroi, d’une
 5
 
 Bourses et prêts d'études – R
 
 44.11
 
+seconde sur présentation, dans le délai fixé dans la décision d’octroi, d’une
 pièce officielle attestant que la formation est régulièrement suivie. A
 défaut, le montant dû jusqu’à la fin de l’année de formation est annulé.
 Art. 14
@@ -289,7 +295,6 @@ remariés, un budget séparé est établi pour chacun d’eux.
 4 La participation financière des autres personnes légalement tenues à
 l’entretien de la personne en formation est retenue d’une manière
 appropriée.
-
 6
 
 Bourses et prêts d'études – R
@@ -311,19 +316,37 @@ déterminée sur la base des revenus figurant sur l’avis de taxation de la
 période fiscale qui précède l’année de formation. Au revenu net sont
 ajoutés :
 a) pour le ou la contribuable salarié-e :
-– les autres primes et cotisations (3e pilier b), selon l’avis de taxation
-– les primes pour les formes reconnues de prévoyance individuelle
+–
+–
+
+les autres primes et cotisations (3e pilier b), selon l’avis de taxation
+les primes pour les formes reconnues de prévoyance individuelle
 liée (3e pilier a)
-– le rachat d’années d’assurances (2e pilier, caisse de pension)
-– les intérêts passifs privés pour la part qui excède 30 000 francs
-– les frais d’entretien d’immeubles privés pour la part qui excède
+
+–
+
+le rachat d’années d’assurances (2e pilier, caisse de pension)
+
+–
+–
+
+les intérêts passifs privés pour la part qui excède 30 000 francs
+les frais d’entretien d’immeubles privés pour la part qui excède
 15 000 francs ;
+
 b) pour le ou la contribuable indépendant-e :
-– les autres primes et cotisations (3e pilier b), selon l’avis de taxation
-– le rachat d’années d’assurances (2e pilier, caisse de pension) pour la
+–
+–
+
+les autres primes et cotisations (3e pilier b), selon l’avis de taxation
+le rachat d’années d’assurances (2e pilier, caisse de pension) pour la
 part qui excède 15 000 francs
-– les intérêts passifs privés pour la part qui excède 30 000 francs
-– les frais d’entretien d’immeubles privés pour la part qui excède
+
+–
+–
+
+les intérêts passifs privés pour la part qui excède 30 000 francs
+les frais d’entretien d’immeubles privés pour la part qui excède
 15 000 francs.
 2 Au revenu net sont également ajoutés les éventuels revenus non
 imposables.
@@ -369,11 +392,8 @@ formation peuvent être diminués d’un forfait jusqu’à 2000 francs par enfa
 en formation selon les disponibilités budgétaires de l’Etat et le nombre de
 bénéficiaires.
 Art. 18
-
 Fortune
-
 1 Les revenus pris en compte dans le budget de la famille sont majorés de
-
 5 % de la fortune imposable figurant sur l’avis de taxation de la période
 fiscale qui précède l’année de formation.
 2 En l’absence d’avis de taxation, il est procédé conformément à l’article 17
@@ -394,12 +414,10 @@ bénéficiaires.
 
 Bourses et prêts d'études – R
 
-Art. 20
-
 44.11
 
+Art. 20
 Supplément d’intégration
-
 Un supplément d’intégration, au sens de la législation sur l’aide sociale, de
 100 francs par mois est accordé sans condition à chaque membre de la
 famille.
@@ -418,7 +436,9 @@ l’Office fédéral de la statistique ; ils peuvent être augmentés d’un for
 jusqu’à 20 % selon les disponibilités budgétaires de l’Etat et le nombre de
 bénéficiaires.
 Art. 23
+
 Impôts
+
 Sont pris en compte les impôts communaux, cantonaux et fédéraux.
 Art. 24
 
@@ -501,12 +521,10 @@ officielle.
 
 Bourses et prêts d'études – R
 
-Art. 29
-
 44.11
 
+Art. 29
 Supplément d’intégration
-
 Un supplément d’intégration, au sens de la législation sur l’aide sociale, de
 100 francs par mois et par personne est accordé si la personne en formation
 est mariée ou est en partenariat enregistré et/ou si elle a un ou des enfants à
@@ -522,9 +540,7 @@ b) pour le doctorat et le stage effectués après une formation achevée.
 2 Le subside de formation prend également la forme du prêt pour une
 formation par correspondance.
 Art. 31
-
 Age de la personne en formation
-
 Les prêts ne sont accordés qu’aux personnes en formation qui sont
 majeures.
 Art. 32
@@ -535,19 +551,18 @@ Montants
 2 Le montant total des prêts accordés à une personne en formation ne peut
 
 dépasser 30 000 francs.
+
 Art. 33
-
 Présentation des demandes
-
-1
-
-La demande de prêt doit être présentée annuellement, à l’aide de la
+1 La demande de prêt doit être présentée annuellement, à l’aide de la
 formule officielle.
 2 Aucun prêt n’est accordé lorsque la demande est déposée durant les deux
 mois précédant la fin des cours de l’année de formation ou de la formation
 elle-même.
 Art. 34
+
 Devoirs de la personne en formation (art. 14 LBPE)
+
 Par sa signature, la personne en formation atteste :
 a) que les indications fournies sont complètes et conformes à la vérité ;
 b) avoir pris acte que toute modification de sa situation personnelle ou
@@ -562,38 +577,34 @@ Bourses et prêts d'études – R
 c) s’engager à utiliser le prêt perçu dans le seul but de la formation
 envisagée.
 Art. 35
-
 Décision (art. 20 LBPE)
-
 Le Service décide de l’octroi des prêts et communique sa décision à la
 personne en formation.
 Art. 36
-
 Versement du prêt
-
 Le montant du prêt est versé par le Service, en principe en deux tranches.
 La première tranche est versée à la suite de la signature du contrat de prêt,
 la seconde sur présentation, dans le délai fixé dans la décision d’octroi,
 d’une pièce officielle attestant que la formation est régulièrement suivie et,
 au besoin, de tout autre document requis par le Service.
 Art. 37
-
 Délai de remboursement
-
-1
-
-En principe, le remboursement commence un an après la fin de la
+1 En principe, le remboursement commence un an après la fin de la
 formation et doit être achevé en dix ans au plus tard.
 2 Le remboursement se fait par mensualités.
 3 Lors d’un retard dans le plan de remboursement, l’intégralité du solde du
+
 prêt est réclamée immédiatement.
 4 En cas d’abandon prématuré de la formation, le prêt doit être remboursé
 immédiatement.
 Art. 38
+
 Intérêts
+
 1 En principe, le prêt ne porte pas d’intérêts.
 2 Lorsque les délais de remboursement ne sont pas respectés, un intérêt de
 5 % peut être exigé.
+
 CHAPITRE 6
 Commission des subsides de formation
 Art. 39
@@ -602,6 +613,7 @@ Composition (art. 18 LBPE)
 compose d’un président ou d’une présidente, d’un vice-président ou d’une
 vice-présidente et de neuf membres nommés par le Conseil d’Etat.
 2 Elle comprend une personne représentant les milieux suivants :
+
 a) la formation professionnelle ;
 b) la formation secondaire du deuxième degré ;
 c) l’Université ;
@@ -631,6 +643,7 @@ présente.
 tranche en cas d’égalité. Si un membre le demande, le vote a lieu au
 bulletin secret.
 4 Les délibérations de la Commission font l’objet d’un procès-verbal.
+
 Art. 41
 
 Sous-commissions
@@ -643,6 +656,7 @@ compétences décisionnelles qui lui sont déléguées.
 sur convocation de leur président ou présidente nommé-e par la
 Commission.
 3 Les délibérations des sous-commissions font l’objet d’un procès-verbal.
+
 CHAPITRE 7
 Dispositions finales
 Art. 42
@@ -655,7 +669,9 @@ prêts de formation (RSF 44.11) est abrogé.
 2 Les règlements communaux relatifs à l’octroi de subsides de formation
 sont abrogés.
 Art. 43
+
 Entrée en vigueur
+
 Le présent règlement entre en vigueur le 1er septembre 2008.
 13
 
@@ -665,55 +681,75 @@ Bourses et prêts d'études – R
 
 14
 
-Bourses et prêts d'études – R
-
 44.11
+
+Bourses et prêts d'études – R
 
 ANNEXE
 Frais maximaux reconnus pour le calcul de la bourse
 1. BUDGET DE LA FAMILLE (art. 16 ss)
-Forfaits
-
 Maximum par an
 Fr.
 
+Forfaits
 Frais d’entretien de la famille
 (par mois) (art. 19)
 
 1 personne :
+
 960.–
-2 personnes :
-1 469.–
-3 personnes :
-1 786.–
-4 personnes :
-2 054.–
-5 personnes :
-2 323.–
-6 personnes :
-2 592.–
-7 personnes :
-2 862.–
-Par personne supplémentaire : 269.–
 
 11 520.–
+
+2 personnes :
+
+1 469.–
+
 17 628.–
+
+3 personnes :
+
+1 786.–
+
 21 432.–
+
+4 personnes :
+
+2 054.–
+
 24 648.–
+
+5 personnes :
+
+2 323.–
+
 27 876.–
+
+6 personnes :
+
+2 592.–
+
 31 104.–
+
+7 personnes :
+
+2 862.–
+
 34 332.–
+
+Par personne supplémentaire : 269.–
+
 3 228.–
 
 Supplément d’intégration
 
 1 200.–
 
-(par membre de la famille) (art. 20)
-
 Supplément monoparental d’intégration
 
 2 400.–
+
+(par membre de la famille) (art. 20)
 
 (avec un ou plusieurs enfants de moins de 16 ans) (art. 21)
 
@@ -721,22 +757,37 @@ Frais de logement de la famille
 (par mois) (art. 22)
 
 1 personne/3 pièces :
+
 950.–
-2 personnes/3 pièces :
-950.–
-3 personnes/4 pièces :
-1 163.–
-4 personnes/5 pièces :
-1 432.–
-5 personnes/6 pièces :
-1 667.–
-Par personne supplémentaire : 100.–
 
 11 400.–
+
+2 personnes/3 pièces :
+
+950.–
+
 11 400.–
+
+3 personnes/4 pièces :
+
+1 163.–
+
 13 956.–
+
+4 personnes/5 pièces :
+
+1 432.–
+
 17 184.–
+
+5 personnes/6 pièces :
+
+1 667.–
+
 20 004.–
+
+Par personne supplémentaire : 100.–
+
 1 200.–
 
 15
@@ -758,64 +809,104 @@ de l’établissement de formation
 (art. 5 al. 1 let. a)
 
 Frais accessoires
+
 (matériel didactique obligatoire, taxes d’inscription
 et d’examens, cours spécifiques) (art. 5 al. 1 let. b)
 
 Formation préparatoire
-Secondaire II
-Tertiaire
 
 800.–
+
+Secondaire II
+
 800.–
+
+Tertiaire
+
 1 000.–
 
 Frais d’entretien
+
 (par mois) (art. 5 al. 2 let. a et al. 3)
 
 1 personne :
+
 960.–
-2 personnes :
-1 469.–
-3 personnes :
-1 786.–
-4 personnes :
-2 054.–
-5 personnes :
-2 323.–
-6 personnes :
-2 592.–
-7 personnes :
-2 862.–
-Par personne supplémentaire : 269.–
 
 11 520.–
+
+2 personnes :
+
+1 469.–
+
 17 628.–
+
+3 personnes :
+
+1 786.–
+
 21 432.–
+
+4 personnes :
+
+2 054.–
+
 24 648.–
+
+5 personnes :
+
+2 323.–
+
 27 876.–
+
+6 personnes :
+
+2 592.–
+
 31 104.–
+
+7 personnes :
+
+2 862.–
+
 34 332.–
+
+Par personne supplémentaire : 269.–
+
 3 228.–
 
 Frais de logement
+
 (par mois) (art. 5 al. 2 let. b et al. 3)
 
 1 personne/1 pièce :
-2 personnes/2 pièces :
-3 personnes/3 pièces :
-4 personnes/4 pièces :
-5 personnes/5 pièces :
 
 570.–
-764.–
-950.–
-1 163.–
-1 432.–
 
 6 840.–
+
+2 personnes/2 pièces :
+
+764.–
+
 9 168.–
+
+3 personnes/3 pièces :
+
+950.–
+
 11 400.–
+
+4 personnes/4 pièces :
+
+1 163.–
+
 13 956.–
+
+5 personnes/5 pièces :
+
+1 432.–
+
 17 184.–
 
 16
@@ -824,6 +915,7 @@ Bourses et prêts d'études – R
 
 Forfaits
 Frais de transports publics
+(art. 5 al. 2 let. c)
 
 44.11
 Maximum par an
@@ -831,7 +923,6 @@ Fr.
 
 3 100.–
 
-(art. 5 al. 2 let. c)
 Prix de l’abonnement des transports publics du lieu
 de domicile au lieu de formation pour la période
 de formation
@@ -841,11 +932,11 @@ effectué à l’extérieur du canton
 
 2 000.–
 
-(art. 5 al. 2 let. d)
-
 Frais de repas pris à l’extérieur
 
 8.–
+
+(art. 5 al. 2 let. d)
 
 (si logement chez les parents) (art. 5 al. 3)
 Tarif par jour (38 semaines si la personne en formation est
@@ -854,8 +945,8 @@ apprentissage)
 
 Supplément d’intégration par personne
 
-1 200.–
-
 (si la personne est mariée et/ou a des enfants) (art. 29)
+
+1 200.–
 
 17
