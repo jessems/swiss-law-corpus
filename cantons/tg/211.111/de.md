@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.111"
 title: "Verordnung des Regierungsrates über das Zivilstandswesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.111/versions/459/show_as_json"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.111/versions/1496/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18461"
 format: "lexwork"
 ---
@@ -13,21 +13,21 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über das Zivilstandswesen
 
-vom 14.06.2005 (Stand 01.01.2011)
+vom 14.06.2005 (Stand 01.01.2013)
 
 # 1. Allgemeine Bestimmungen
 
 ###### § 1 Zweck
 
-<sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das Zivilstandswesen[^1] und ist in diesem Bereich Ausführungsvorschrift zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch[^2].
+<sup>1</sup> Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über das Zivilstandswesen und ist in diesem Bereich Ausführungsvorschrift zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch[^1].
 
 ###### § 2 \* Amtssitz
 
-<sup>1</sup> Die Zivilstandsämter der Bezirke haben ihren jeweiligen Amtssitz in Amriswil, Frauenfeld, Kreuzlingen, Sirnach und Weinfelden.[^3]
+<sup>1</sup> Die Zivilstandsämter der Bezirke haben ihren jeweiligen Amtssitz in Amriswil, Frauenfeld, Kreuzlingen, Sirnach und Weinfelden.[^2]
 
 ###### § 3 \* Veröffentlichung von Zivilstandsfällen
 
-<sup>1</sup> Unter Vorbehalt von Artikel 57 der Zivilstandsverordnung (ZStV)[^4] können die Gemeinden Geburten, Todesfälle, Trauungen und eingetragene Partnerschaften periodisch veröffentlichen.[^5]
+<sup>1</sup> Unter Vorbehalt von Artikel 57 der Zivilstandsverordnung (ZStV)[^3] können die Gemeinden Geburten, Todesfälle, Trauungen und eingetragene Partnerschaften periodisch veröffentlichen.[^4]
 
 ###### § 4 Mitteilung von Gerichtsurteilen
 
@@ -48,7 +48,7 @@ vom 14.06.2005 (Stand 01.01.2011)
 - 1. Erfassen ausländischer Entscheidungen oder Urkunden aus dem Ausland;
 - 2. Erfassen von Entscheiden der Verwaltungsbehörden;
 - 3. Erfassen von Verwaltungsverfügungen des Bundes oder von Bundesgerichtsurteilen;
-- 4. Beurkundung der testamentarischen Anerkennung eines Kindes (Artikel 260 Absatz 3 des Schweizerischen Zivilgesetzbuches[^6]).
+- 4. Beurkundung der testamentarischen Anerkennung eines Kindes (Artikel 260 Absatz 3 des Schweizerischen Zivilgesetzbuches[^5]).
 
 ###### § 7 Zivilstandsereignisse mit Auslandbezug
 
@@ -58,7 +58,7 @@ vom 14.06.2005 (Stand 01.01.2011)
 - 2. Beurkundung einer Kindesanerkennung;
 - 3. Entgegennahme einer Namenserklärung;
 - 4. Entgegennahme eines Gesuches um Durchführung des Ehevorbereitungsverfahrens;
-- 5. \* Entgegennahme eines Gesuches um Eintragung einer Partnerschaft.[^7]
+- 5. \* Entgegennahme eines Gesuches um Eintragung einer Partnerschaft.[^6]
 
 <sup>2</sup> Das Amt für Handelsregister und Zivilstandswesen kann ausländische Dokumente von einzelnen Staaten von der Prüfungspflicht ausnehmen.
 
@@ -76,19 +76,15 @@ vom 14.06.2005 (Stand 01.01.2011)
 
 <sup>1</sup> Das Amt für Handelsregister und Zivilstandswesen ist für die Ausstellung des Leichenpasses zuständig.
 
-<sup>2</sup> Das Amt für Handelsregister und Zivilstandswesen ist für die ausnahmsweise Bewilligung der Bestattung gemäss Artikel 36 Absatz 2 ZStV[^8] zuständig.[^9]
+<sup>2</sup> Das Amt für Handelsregister und Zivilstandswesen ist für die ausnahmsweise Bewilligung der Bestattung gemäss Artikel 36 Absatz 2 ZStV[^7] zuständig.[^8]
 
 ###### § 10 \* Findelkind
 
 <sup>1</sup> Wer ein Kind unbekannter Abstammung findet, hat umgehend die Kantonspolizei zu benachrichtigen.
 
-<sup>2</sup> Die Kantonspolizei tätigt die erforderlichen Ermittlungen und erstattet dem zuständigen Zivilstandsamt Meldung.[^10]
+<sup>2</sup> Die Kantonspolizei tätigt die erforderlichen Ermittlungen und erstattet dem zuständigen Zivilstandsamt Meldung.[^9]
 
-###### § 11 \* Gebühr für Trauung und Eintragung Partnerschaft
-
-<sup>1</sup> Für die Durchführung der Trauung wird keine Gebühr erhoben, wenn der Bräutigam oder die Braut im betroffenen Zivilstandskreis Wohnsitz hat.
-
-<sup>2</sup> Für die Beurkundung der eingetragenen Partnerschaft wird keine Gebühr erhoben, wenn eine der beiden Partnerinnen oder einer der beiden Partner im betroffenen Zivilstandskreis Wohnsitz hat.[^11]
+###### § 11 \* …
 
 ###### § 12 Register
 
@@ -100,7 +96,7 @@ vom 14.06.2005 (Stand 01.01.2011)
 
 ###### § 16 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung des Bundes auf den 1. Juli 2005 in Kraft.[^12]
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung des Bundes auf den 1. Juli 2005 in Kraft.[^10]
 
 ABl. 24/2005
 
@@ -115,19 +111,18 @@ ABl. 24/2005
 | § 9 | 04.05.2010 | 01.01.2011 | geändert | 18/2010 |
 | § 10 | 04.05.2010 | 01.01.2011 | geändert | 18/2010 |
 | § 11 | 28.11.2006 | 01.01.2007 | geändert | 48/2006 |
+| § 11 | 04.05.2010 | 01.01.2013 | aufgehoben | 51/2012 |
 | § 13 | 04.05.2010 | 01.01.2011 | aufgehoben | 18/2010 |
 | § 14 | 04.05.2010 | 01.01.2011 | aufgehoben | 18/2010 |
 | § 15 | 04.05.2010 | 01.01.2011 | aufgehoben | 18/2010 |
 
-[^1]: SR 211.112
-[^2]: 210.1
-[^3]: vom Bund genehmigt am 29. Juni 2010.
-[^4]: SR 211.112.2
-[^5]: vom Bund genehmigt am 3. Januar 2007.
-[^6]: SR 210
-[^7]: vom Bund genehmigt am 3. Januar 2007.
-[^8]: SR 211.112.2
+[^1]: 210.1
+[^2]: vom Bund genehmigt am 29. Juni 2010.
+[^3]: SR 211.112.2; Artikel 57 aufgehoben mit Wirkung seit 1. Juli 2017.
+[^4]: vom Bund genehmigt am 3. Januar 2007.
+[^5]: SR 210
+[^6]: vom Bund genehmigt am 3. Januar 2007.
+[^7]: SR 211.112.2
+[^8]: vom Bund genehmigt am 29. Juni 2010.
 [^9]: vom Bund genehmigt am 29. Juni 2010.
-[^10]: vom Bund genehmigt am 29. Juni 2010.
-[^11]: vom Bund genehmigt am 3. Januar 2007.
-[^12]: vom Bund genehmigt im August 2005.
+[^10]: vom Bund genehmigt im August 2005.
