@@ -5,28 +5,28 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/361"
 title: "Ordonnance du DEFR du 4 juillet 2000 sur l'obtention a posteriori du titre d'une haute école spécialisée (OOPT)"
 short: "OOPT"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20090501-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
+Ordonnance du DEFR
 sur l’obtention a posteriori du titre
 d’une haute école spécialisée1
 
 414.711.5
 
-du 4 juillet 2000 (Etat le 1er mai 2009)
+du 4 juillet 2000 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie,
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)2,
 vu la disposition transitoire B, al. 1, let. c, de la modification du 17 décembre 2004
-de la loi du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)2,
+de la loi du 6 octobre 1995 sur les hautes écoles spécialisées (LHES)3,
 vu l’art. 57, al. 1, de la loi fédérale du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration3,
+gouvernement et de l’administration4,
 vu l’art. 26 de l’ordonnance du 11 septembre 1996 sur les hautes écoles spécialisées
-(OHES)4,5
+(OHES)5,6
 arrête:
-Art. 16
+Art. 17
 
 Conditions d’obtention
 
@@ -45,32 +45,26 @@ b.
 qui peuvent justifier d’une pratique professionnelle reconnue de cinq ans au
 minimum ou de la fréquentation d’un cours postgrade de niveau universitaire.
 
-2 Dans les domaines d’études mentionnés à l’art. 1, al. 1, let. h à k, LHES, les con-
-
-ditions d’obtention d’un titre HES pour les titulaires d’un diplôme d’une école
-supérieure sont régies par l’art. 13 du règlement du 10 juin 1999 de la Conférence
-suisse des directeurs cantonaux de l’instruction publique concernant la reconnaissance des diplômes cantonaux des hautes écoles spécialisées7, dans la version du
-31 août 2004.
 RO 2000 2287
 1
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 sept. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 sept. 2005, en vigueur depuis le
 5 oct. 2005 (RO 2005 4655).
 2
-RS 414.71 in fine
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 3
-RS 172.010
+RS 414.71 in fine
 4
-RS 414.711
+RS 172.010
 5
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 sept. 2005, en vigueur depuis le
-5 oct. 2005 (RO 2005 4655).
+RS 414.711
 6
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 sept. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 sept. 2005, en vigueur depuis le
 5 oct. 2005 (RO 2005 4655).
 7
-Non publié au RO, ce règlement peut être obtenu auprès de l’Office fédéral de la
-formation professionnelle et de la technologie (OFFT), Effingerstrasse 27, 3003 Berne
-et consulté sur le site www.bbt.admin.ch.
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 sept. 2005, en vigueur depuis le
+5 oct. 2005 (RO 2005 4655).
 
 1
 
@@ -78,6 +72,12 @@ et consulté sur le site www.bbt.admin.ch.
 
 Haute école
 
+2 Dans les domaines d’études mentionnés à l’art. 1, al. 1, let. h à k, LHES, les con-
+
+ditions d’obtention d’un titre HES pour les titulaires d’un diplôme d’une école
+supérieure sont régies par l’art. 13 du règlement du 10 juin 1999 de la Conférence
+suisse des directeurs cantonaux de l’instruction publique concernant la reconnaissance des diplômes cantonaux des hautes écoles spécialisées8, dans la version du
+31 août 2004.
 3 Dans le domaine d’études mentionné à l’art. 1, al. 1, let. g, LHES, un titre HES
 
 peut être décerné aux personnes:
@@ -100,9 +100,9 @@ c.
 
 qui ont suivi un cours postgrade de niveau universitaire dans le domaine
 d’études de la santé ou qui peuvent justifier d’une autre formation continue
-équivalente (art. 3, al. 2).8
+équivalente (art. 3, al. 2).9
 
-Art. 29
+Art. 210
 
 Pratique professionnelle reconnue
 
@@ -113,9 +113,37 @@ du diplôme ETS, ESCEA, ESAA, ESEF ou EHL dans le champ professionnel
 pertinent.
 2 Est réputée pratique professionnelle reconnue pour les requérants du domaine de la
 
-santé (art. 1, al. 3), toute activité professionnelle exercée après le 1er juin 200110
-dans le champ professionnel pertinent.11
-Art. 312
+santé (art. 1, al. 3), toute activité professionnelle exercée après le 1er juin 200111
+dans le champ professionnel pertinent.12
+
+8
+
+9
+10
+11
+
+12
+
+2
+
+Ce R n’est puvlié ni au RO ni au RS. Il peut être obtenu auprès du Secrétariat d’Etat à la
+formation, à la recherche et à l’innovation (SEFRI), Effingerstrasse 27, 3003 Berne et
+consulté sur le site www.sbfi.admin.ch.
+Introduit par le ch. I de l’O du DEFR du 17 mars 2009, en vigueur depuis le 1er mai 2009
+(RO 2009 1501).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 sept. 2005, en vigueur depuis le
+5 oct. 2005 (RO 2005 4655).
+Entrée en vigueur de l’O du 17 mai 2001 de la Conférence des directeurs cantonaux des
+affaires sanitaires concernant la reconnaissance des diplômes cantonaux délivrés par les
+hautes écoles spécialisées dans le domaine de la santé.
+Introduit par le ch. I de l’O du DEFR du 17 mars 2009, en vigueur depuis le 1er mai 2009
+(RO 2009 1501).
+
+Obtention à posteriori du titre d’une haute école spécialisée
+
+Art. 313
+
+414.711.5
 
 Etendue des cours postgrades de niveau universitaire
 
@@ -127,38 +155,14 @@ le système européen de transfert et d’accumulation de crédits (ECTS).
 
 taire doit comprendre au minimum 200 leçons ou 10 crédits ECTS.
 3 Un crédit ECTS équivaut à un volume de travail de 25 à 30 heures.
-8
-9
-10
 
-11
-12
-
-2
-
-Introduit par le ch. I de l’O du DFE du 17 mars 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1501).
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 sept. 2005, en vigueur depuis le
-5 oct. 2005 (RO 2005 4655).
-Entrée en vigueur de l’O du 17 mai 2001 de la Conférence des directeurs cantonaux des
-affaires sanitaires concernant la reconnaissance des diplômes cantonaux délivrés par les
-hautes écoles spécialisées dans le domaine de la santé.
-Introduit par le ch. I de l’O du DFE du 17 mars 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1501).
-Nouvelle teneur selon le ch. I de l’O du DFE du 17 mars 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1501).
-
-Obtention à posteriori du titre d'une haute école spécialisée
-
-Art. 413
-
-414.711.5
+Art. 414
 
 Demande
 
-1 La demande doit être présentée à l’Office fédéral de la formation professionnelle et
+1 La demande doit être présentée au Secrétariat d’Etat à la formation, à la recherche
 
-de la technologie.
+et à l’innovation (SEFRI)15.
 2 Elle doit comprendre:
 
 a.
@@ -174,58 +178,59 @@ des indications relatives au diplôme et, si nécessaire, à la pratique profess
 
 diplôme, de la pratique professionnelle requise, et du cours postgrade de niveau
 universitaire ou de la formation continue équivalente.
-Art. 514
+Art. 516
 
 Examen de la demande et décision
 
-1 Lorsque l’office a un doute quant à la pratique professionnelle annoncée, il peut
+1 Lorsque le SEFRI a un doute quant à la pratique professionnelle annoncée, il peut
 
 demander au requérant de s’expliquer lors d’un entretien.
 2 Il décide de l’octroi du titre HES.
 
-Art. 615
+Art. 617
+
+13
+14
+15
+
+16
+
+17
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 mars 2009, en vigueur depuis le
+1er mai 2009 (RO 2009 1501).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 mars 2009, en vigueur depuis le
+1er mai 2009 (RO 2009 1501).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. II 2 de l’O du 12 sept. 2007 concernant l’abrogation et
+l’adaptation d’O dans le cadre de la réorganisation des commissions extraparlementaires,
+en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
+Abrogé par le ch. II 2 de l’O du 12 sept. 2007 concernant l’abrogation et l’adaptation d’O
+dans le cadre de la réorganisation des commissions extraparlementaires, avec effet au
+1er janv. 2008 (RO 2007 4525).
+
+3
+
+414.711.5
 Art. 7
+
+Haute école
 
 Titre
 
 1 Le requérant reçoit l’autorisation de porter le titre HES correspondant à sa forma-
 
 tion, en vertu des dispositions transitoires A de la modification du 14 septembre
-2005 de l’OHES.16
+2005 de l’OHES.18
 2 La personne qui reçoit l’autorisation de porter un titre HES ne peut plus se pré-
 
-valoir de l’ancien titre mentionné sur le diplôme en vertu de l’art. 1, al. 1, let. a.17
-3 L’office tient un registre des personnes auxquelles un titre HES a été décerné en
+valoir de l’ancien titre mentionné sur le diplôme en vertu de l’art. 1, al. 1, let. a.19
+3 Le SEFRI tient un registre des personnes auxquelles un titre HES a été décerné en
 
 vertu de la présente ordonnance.
-
-13
-14
-
-15
-
-16
-17
-
-Nouvelle teneur selon le ch. I de l’O du DFE du 17 mars 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1501).
-Nouvelle teneur selon le ch. II 2 de l’O du 12 sept. 2007 concernant l’abrogation et
-l’adaptation d’ordonnances dans le cadre de la réorganisation des commissions
-extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
-Abrogé par le ch. II 2 de l’O du 12 sept. 2007 concernant l’abrogation et l’adaptation
-d’ordonnances dans le cadre de la réorganisation des commissions extraparlementaires,
-avec effet au 1er janv. 2008 (RO 2007 4525).
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 sept. 2005, en vigueur depuis le
-5 oct. 2005 (RO 2005 4655).
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 sept. 2005, en vigueur depuis le
-5 oct. 2005 (RO 2005 4655).
-
-3
-
-414.711.5
 Art. 8
-
-Haute école
 
 Diplôme
 
@@ -233,7 +238,7 @@ Diplôme
 2 Il fait la demande lorsqu’il dépose sa requête.
 3 Les frais d’établissement du diplôme sont à sa charge.
 
-Art. 918
+Art. 920
 
 Dispositions transitoires
 
@@ -248,8 +253,14 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er octobre 2000.
 
 18
+19
+20
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 2 sept. 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 sept. 2005, en vigueur depuis le
+5 oct. 2005 (RO 2005 4655).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 sept. 2005, en vigueur depuis le
+5 oct. 2005 (RO 2005 4655).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 2 sept. 2005, en vigueur depuis le
 5 oct. 2005 (RO 2005 4655).
