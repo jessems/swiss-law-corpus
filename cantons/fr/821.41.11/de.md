@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.41.11"
 title: "Beschluss über die Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/20195/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20198/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4646"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 5. Dezember 2000
 
 über die Bekämpfung übertragbarer Krankheiten und
 weitere gesundheitspolizeiliche Massnahmen
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesundheitsgesetz vom 16. November 1999, insbesondere
 auf die Artikel 1, 31 und 118–123;
@@ -38,29 +37,31 @@ b) von ihrer behandelnden Ärztin oder ihrem behandelnden Arzt über die
 Folgen, die ihr Verhalten für sie selbst und für andere haben kann,
 informiert wurde, und
 c) durch ihr Verhalten die öffentliche Gesundheit gefährdet.
-2 Die behandelnde Ärztin oder der behandelnde Arzt muss die
+Die behandelnde Ärztin oder der behandelnde Arzt muss die
 Kantonsärztin oder den Kantonsarzt innert drei Tagen nach dem letzten
 Gespräch mit der erkrankten Person schriftlich informieren.
 3 Besteht die Gefahr, dass sich eine übertragbare Krankheit ausbreitet, so
 kann die Kantonsärztin oder der Kantonsarzt Absonderungsmassnahmen
 vorschreiben und die Mitwirkung der Gemeindebehörden verlangen. Im
-Fall von Zoonosen werden die Massnahmen zusammen mit dem
-Veterinäramt ergriffen.
+Fall von Zoonosen werden die Massnahmen zusammen mit dem Amt für
+2
+
 1
 
 Bekämpfung übertragbarer Krankheiten – B
 
-Art. 2
-
 821.41.11
 
+Lebensmittelsicherheit und Veterinärwesen / Kantonstierärztin oder
+Kantonstierarzt ergriffen.
+Art. 2
 b) Meldepflicht
-
 Über die übertragbaren Krankheiten hinaus, die nach der
 Bundesgesetzgebung gemeldet werden müssen, kann das Kantonsarztamt
 der Ärzteschaft sowie den Laboratorien für medizinische Analysen die
 Meldung weiterer Krankheiten vorschreiben, wenn es für die Wahrung der
-öffentlichen Gesundheit nötig ist. Das Veterinäramt kann bei Zoonosen
+öffentlichen Gesundheit nötig ist. Das Amt für Lebensmittelsicherheit und
+Veterinärwesen / Kantonstierärztin oder Kantonstierarzt kann bei Zoonosen
 gleich vorgehen.
 Art. 3
 
@@ -99,17 +100,14 @@ Ausschlusses.
 gemeinsamem Haushalt mit dem erkrankten Kind leben. Die Dauer des
 Ausschlusses für diese Kinder hängt von den Bedingungen der
 Absonderung des erkrankten Kindes ab.
-
 2
 
 Bekämpfung übertragbarer Krankheiten – B
 
-Art. 5
-
 821.41.11
 
+Art. 5
 c) Lehrpersonal und Dritte
-
 Die Dauer des Ausschlusses für Kinder, die in gemeinsamem Haushalt mit
 dem erkrankten Kind leben, gilt auch für Personen, die in Beziehung zu
 familienergänzenden Betreuungseinrichtungen und Schulen stehen, wie
@@ -133,8 +131,7 @@ Art. 8
 
 f) Wiederaufnahme und Arztzeugnis
 
-1 Die Wiederaufnahme in die familienergänzende Betreuungseinrichtung
-
+Die Wiederaufnahme in die familienergänzende Betreuungseinrichtung
 oder die Schule setzt voraus, dass der verantwortlichen Person der
 familienergänzenden Betreuungseinrichtung, der Lehrperson der
 Primarschulklasse oder der Schulleitung ein Arztzeugnis vorgelegt wird,
@@ -143,6 +140,8 @@ waren, die Krankheit nicht mehr übertragen können.
 2 Das Arztzeugnis, aufgrund dessen die genannten Personen die
 familienergänzende Betreuungseinrichtung oder die Schule wieder
 besuchen können, wird unter den folgenden Voraussetzungen erteilt:
+1
+
 a) Die vorgeschriebene Dauer des Ausschlusses wurde eingehalten.
 b) Aufgrund
 eines
@@ -153,13 +152,11 @@ Zusatzuntersuchungen kann auf die Genesung der Person geschlossen
 werden.
 c) Es wurden Desinfektionsmassnahmen ergriffen.
 Art. 9
-
 Allgemeine Hygiene
-
-1
-
 Privatpersonen sind verpflichtet, die Hygiene ihrer Einrichtungen,
 Wohnungen und ihres Eigentums sicherzustellen.
+
+1
 
 3
 
@@ -176,18 +173,20 @@ Art. 10
 Pilzkontrolle
 
 Wer wild wachsende Pilze, die von Privatpersonen zum Eigengebrauch
-gesammelt wurden, kontrollieren will, braucht eine Genehmigung des
-Kantonalen Laboratoriums. Die Kontrolleurinnen und Kontrolleure müssen
-über die gleiche Ausbildung wie die amtlichen Pilzkontrolleurinnen und kontrolleure verfügen und die verlangten Fortbildungskurse absolvieren.
+gesammelt wurden, kontrollieren will, braucht eine Genehmigung des Amts
+für Lebensmittelsicherheit und Veterinärwesen / Kantonschemikerin oder
+Kantonschemiker. Die Kontrolleurinnen und Kontrolleure müssen über die
+gleiche Ausbildung wie die amtlichen Pilzkontrolleurinnen und kontrolleure verfügen und die verlangten Fortbildungskurse absolvieren.
 Art. 11
 
 Inkrafttreten und Veröffentlichung
 
 1 Dieser Beschluss tritt am 1. Januar 2001 in Kraft.
-2
 
 Er wird im Amtsblatt veröffentlicht
 Gesetzessammlung aufgenommen.
+
+2
 
 und
 
