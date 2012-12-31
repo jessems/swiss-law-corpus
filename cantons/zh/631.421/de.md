@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.421"
 title: "Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/631.421-076.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/631.421-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21981"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,7 +12,7 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Verordnung der Finanzdirektion über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer
 
-(vom 22. Dezember 2011)[^1]
+(vom 12. November 2012)[^1]
 
 Die Finanzdirektion,
 
@@ -38,7 +38,7 @@ Für die Besteuerung von Personen, deren Einkünfte nach der Verordnung über di
 - b. der Abzug für erwerbsunfähige oder beschränkt erwerbsfähige Personen, die von der steuerpflichtigen Person unterhalten oder in erheblichem Masse unterstützt werden,
 - c. die Versicherungsprämien in Form von Beiträgen an die Alters- und Hinterlassenenvorsorge, an die Invalidenversicherung, an die Erwerbsausfallordnung, an die Arbeitslosenversicherung, an die berufliche Vorsorge sowie an die Nichtbetriebsunfallversicherung,
 - d. pauschalisierte Abzüge für die Berufskosten,
-- e. die Abzüge für Einlagen und Prämien für die Lebens- und Krankenversicherung sowie für Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihm unterhaltenen Personen.
+- e. die Abzüge für Einlagen und Prämien für die Lebens- und Krankenversicherung sowie für Zinsen von Sparkapitalien der steuerpflichtigen Person und der von ihr unterhaltenen Personen.
 
 ###### § 3 c. Kirchensteuer
 
@@ -66,7 +66,7 @@ Die Quellensteuer für ausländische Arbeitnehmende, die gemäss dem Bundesgeset
 
 ###### § 8 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 # Anhang zur Verordnung über die Tarife für quellensteuerpflichtige Arbeitnehmerinnen und Arbeitnehmer
 
@@ -84,7 +84,7 @@ Postfach
 
 bezogen oder unter www.steueramt.zh.ch eingesehen werden.
 
-[^1]: OS 67, 22; Begründung siehe ABl 2012, 16.
+[^1]: OS 67, 630; Begründung siehe ABl 2012-11-23.
 [^2]: LS 631.1.
 [^3]: LS 631.41.
 [^4]: SR 822.41.
