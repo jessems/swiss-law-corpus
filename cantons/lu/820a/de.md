@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "820a"
 title: "Personalreglement für das Luzerner Kantonsspital"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/58899/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/58900/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11145"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 820a
 Personalreglement
 für das Luzerner Kantonsspital
-vom 20. November 2007* (Stand 1. Januar 2012)
+vom 20. November 2007* (Stand 1. Januar 2013)
 
 Der Spitalrat des Luzerner Kantonsspitals,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -128,6 +128,143 @@ Bei Teilzeitbeschäftigung, Beendigung oder Nichterneuerung des Arbeitsverhältn
 wegen Arbeitsunfähigkeit und beim Altersrücktritt besteht ein anteilsmässiger Anspruch
 auf das Dienstaltersgeschenk.
 
+§ 4a 4
+
+Ruhezeit (in Kraft ab dem 1. Juli 2013)
+Den Angestellten ist eine tägliche Ruhezeit von mindestens elf aufeinanderfolgenden
+Stunden zu gewähren.
+1
+
+2
+Die Ruhezeit kann einmal in der Woche bis auf acht Stunden herabgesetzt werden,
+sofern die Dauer von elf Stunden im Durchschnitt von zwei Wochen eingehalten wird.
+
+4
+
+Eingefügt durch Änderung vom 8. November 2012, in Kraft ab dem 1. Juli 2013 (G 2012 312).
+
+4
+
+Nr. 820a
+
+§ 4b 5
+
+Nachtarbeit (in Kraft ab dem 1. Juli 2013)
+
+1
+
+Die Angestellten dürfen während maximal sieben aufeinanderfolgenden Nächten für
+Nachtarbeit eingesetzt werden. Ein Einsatz, der Nachtarbeit umfasst, darf mit Einschluss
+der Pausen den Zeitraum von 13 Stunden nicht überschreiten.
+2
+
+Die Ruhezeit nach geleisteter Nachtarbeit beträgt 11 Stunden. Im Anschluss an zwei
+bis fünf Tage Nachtarbeit ist den Angestellten eine ununterbrochene Ruhezeit von 48
+Stunden und nach sechs bis sieben Tagen Nachtarbeit eine Ruhezeit von 83 Stunden zu
+gewähren.
+
+§ 4c 6
+
+Pikettdienst am Arbeitsplatz
+
+Pikettdienst am Arbeitsplatz, der wegen der kurzen Interventionszeit am Arbeitsplatz
+geleistet wird, wird pro Stunde mit 20 Franken vergütet. Dieser Piketteinsatz wird von
+der zuständigen vorgesetzten Stelle angeordnet. Bei Bedarf ist den Angestellten ein
+Zimmer zur Verfügung zu stellen. Vor und im Anschluss an diesen Pikettdienst muss
+den Angestellten eine Ruhezeit von mindestens elf Stunden gewährt werden.
+
+§ 4d 7
+1
+
+Ferienanspruch und Ferienbezug
+
+Die Angestellten haben jedes Kalenderjahr Anspruch auf folgende Ferien:
+
+Massgebendes Alter:
+
+bis 20
+ab 21
+ab 50
+ab 60
+
+Ferienanspruch:
+
+29 Arbeitstage
+24 Arbeitstage
+29 Arbeitstage
+34 Arbeitstage
+
+2
+Die Ferien müssen grundsätzlich im laufenden Kalenderjahr bezogen werden. Die
+Vorgesetzten können der oder dem Angestellten die Übertragung eines Restanspruchs
+bis Ende Juni des folgenden Jahres aus besonderen Gründen bewilligen.
+3
+
+Im Weiteren gelten die Bestimmungen des kantonalen Personalrechts zu den Ferien.
+
+§ 4e 8
+
+Arbeitsfreie Tage
+
+Arbeitsfrei sind
+a. Sonntage,
+b. Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachten, Stephanstag.
+
+5
+
+Eingefügt durch Änderung vom 8. November 2012, in Kraft ab dem 1. Juli 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+8
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+6
+7
+
+Nr. 820a
+
+§ 4f 9
+
+5
+Bezug eines unbesoldeten Urlaubs
+
+Ein unbesoldeter Urlaub ist grundsätzlich nur für die (Mindest-)Dauer einer Wochenfrist
+von sieben Kalendertagen zu beziehen. Liegt der tageweise Bezug im beidseitigen Interesse und stehen keine betrieblichen Gründe dagegen, kann ausnahmsweise unbesoldeter
+Urlaub von einzelnen Tagen von der vorgesetzten Stelle beantragt werden.
+
+§ 4g 10
+
+Arbeitszeitsaldo
+Ein positiver oder negativer Arbeitszeitsaldo errechnet sich aus der Differenz zwischen
+der tatsächlich geleisteten und der täglichen Soll-Arbeitszeit.
+1
+
+2
+
+Der positive Arbeitszeitsaldo darf Ende Jahr 100 Stunden nicht überschreiten. Ein
+höherer Saldo ist weder vom Dezember auf den Januar übertragbar noch wird er ausbezahlt. In begründeten Fällen kann die Direktion Ausnahmen bewilligen.
+3
+
+Der negative Arbeitszeitsaldo darf Ende Jahr 50 Stunden nicht überschreiten. In
+begründeten Fällen kann die Direktion Ausnahmen oder im Einvernehmen mit den
+Angestellten unbesoldeten Urlaub bewilligen.
+
+§ 4h 11
+
+Überstunden
+
+1
+
+Als Überstunden gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan oder Schichtplan auf Anordnung durch die vorgesetzte Person, oder mit nachträglicher Bewilligung
+innert nützlicher Frist, über die persönliche Arbeitsverpflichtung hinaus geleistet wird.
+Die oder der Angestellte ist verpflichtet, in besonderen Fällen Überstunden in zumutbarem Ausmass zu leisten.
+
+2
+Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen, sobald das
+betrieblich möglich ist. In begründeten Fällen und im Einvernehmen mit den Angestellten ist auch eine Auszahlung mit Zuschlag von 25 Prozent möglich.
+3
+
+Der Anspruch auf Ausgleich oder Auszahlung muss spätestens ein Jahr nach der Leistung der Überstunden geltend gemacht werden.
+
 §5
 1
 
@@ -138,17 +275,27 @@ Das Luzerner Kantonsspital führt einen Personalhilfsfonds.
 
 Aus dem Fonds können bei sozialer Not, in Härtefällen, als Prozesshilfe oder zur
 Deckung schwerwiegender materieller Schäden, die den Angestellten erwachsen, finanzielle Leistungen gewährt werden.
-3
 
+9
+
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+
+10
+11
+
+6
+
+Nr. 820a
+
+3
 Der Direktor oder die Direktorin kann finanzielle Leistungen für nicht gedeckte Kosten
 aus Polizei- und Strafverfahren, die Mitarbeitenden aus beruflicher Tätigkeit erwachsen,
 ausserhalb des Personalhilfsfonds gewähren.
 
-4
-
 §6
 
-Nr. 820a
 Führung des Personalhilfsfonds
 
 1
@@ -171,11 +318,11 @@ der Direktor oder die Direktorin und über höhere Leistungen der Spitalrat. Die
 §7
 
 Leistungen des Personalhilfsfonds
-Unter den Voraussetzungen gemäss § 5 können den Angestellten oder den Bezügerinnen und Bezügern einer Alters- oder Invalidenrente der zuständigen Vorsorgeeinrichtung zinslose Darlehen gewährt oder Geldleistungen ausgerichtet werden. Die Kombination beider Leistungsarten ist möglich.
+
 1
 
+Unter den Voraussetzungen gemäss § 5 können den Angestellten oder den Bezügerinnen und Bezügern einer Alters- oder Invalidenrente der zuständigen Vorsorgeeinrichtung zinslose Darlehen gewährt oder Geldleistungen ausgerichtet werden. Die Kombination beider Leistungsarten ist möglich.
 2
-
 Art und Höhe der Leistungen richten sich insbesondere nach dem Grund des Gesuchs,
 nach der wirtschaftlichen Lage des Gesuchstellers oder der Gesuchstellerin, nach den
 persönlichen Umständen, nach der bisherigen Dauer des Arbeitsverhältnisses und nach
@@ -193,19 +340,40 @@ Das Mitspracherecht der Angestellten in Personalangelegenheiten ist mittels Pers
 
 Die Zusammenarbeit mit den Personalorganisationen ist gemäss § 61 des Personalgesetzes geregelt.
 
+Nr. 820a
+
 §9
 
+7
 Schlichtungsstelle
-Die Bestimmungen des Personalgesetzes über die Schlichtungsstelle sind für die Angestellten des Luzerner Kantonsspitals sinngemäss anwendbar.
 
-Nr. 820a
+Die Bestimmungen des Personalgesetzes über die Schlichtungsstelle sind für die Angestellten des Luzerner Kantonsspitals sinngemäss anwendbar.
 
 § 10
 
-5
 Besondere Versicherung für leitende Angestellte
 
 Der Spitalrat kann eine Zusatzvorsorge für leitende Angestellte abschliessen.
+
+§ 10a 12
+
+Lohnfortzahlung bei Krankheit
+Die Direktorin oder der Direktor des Luzerner Kantonsspitals kann für die Lohnfortzahlung bei Krankheit eine Krankentaggeldversicherung abschliessen.
+
+§ 10b 13
+
+Besondere Bestimmungen zum Besoldungssystem
+Die Löhne innerhalb einer Lohnklasse werden im Rahmen der verfügbaren Mittel in
+einem Lohnband leistungs- und erfahrungsabhängig gestreut. Der Spitalrat kann die
+Steigerung des Lohnbandes bis maximal 28,75 Prozent festlegen. Diese ist abhängig von
+der Zunahme der nutzbaren Erfahrung. Es bestehen 25 degressiv zunehmende Erfahrungsstufen.
+
+§ 10c 14
+
+Leistungsklasse
+
+Auf der Basis der individuellen Leistungsbeurteilung ist die Beförderung in eine Leistungsklasse möglich, welche eine Lohnklasse höher ist als die zugeordnete Lohnklasse
+einer Funktion.
 
 VI. Zuständigkeit
 § 11
@@ -223,8 +391,19 @@ Für die Anstellung und Entlassung aller übrigen Mitarbeitenden ist der Direkto
 die Direktorin zuständig. Er kann die Kompetenz mit Ausnahme der Co-Chefärztinnen
 und -ärzte sowie der Leitenden Ärztinnen und Ärzte dem Personaldienst delegieren.
 
+12
+13
+14
+
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+
+8
+
 § 12
 
+Nr. 820a
 Übrige Personalentscheide
 
 Zuständige Behörde für die übrigen Personalentscheide ist der Direktor oder die Direktorin. Er oder sie kann die Befugnis dem Personaldienst delegieren.
@@ -238,6 +417,7 @@ Für das ärztliche Personal gelten im Weiteren die Bestimmungen gemäss Anhang.
 
 VIII. Schlussbestimmungen
 § 14
+
 Inkrafttreten
 Das Personalreglement tritt am 1. Januar 2008 in Kraft. Es ist zu veröffentlichen.
 
@@ -246,9 +426,9 @@ Im Namen des Spitalrates des Luzerner Kantonsspitals
 Der Präsident: Hans Amrein
 Der Sekretär: Jürg Aebi
 
-6
-
 Nr. 820a
+
+9
 Anhang
 
 Sonderbestimmungen für Ärztinnen und Ärzte
@@ -274,9 +454,9 @@ Die Chefärztinnen und -ärzte erstellen ihre Stellenbeschreibung mit einem Orga
 
 Die Stellenbeschreibung mit Organisationsschema wird durch die administrative Leitung genehmigt.
 
-Nr. 820a
+10
 
-7
+Nr. 820a
 
 2.3 Fachliche Verantwortung
 Die Chefärztinnen und -ärzte sind verantwortlich für die fachgerechte ärztliche Untersuchung, Behandlung und Betreuung aller Patientinnen und Patienten ihrer Klinik oder
@@ -307,6 +487,7 @@ Im Weiteren gilt das Reglement über die Aus-, Weiter- und Fortbildungsfonds.
 
 2.6 Forschungstätigkeit
 1
+
 Das Luzerner Kantonsspital fördert im Rahmen seiner Möglichkeiten die Forschungstätigkeiten der Chefärztinnen und -ärzte.
 2
 
@@ -319,9 +500,9 @@ haben sie die Bewilligung des Direktors oder der Direktorin einzuholen.
 Forschungsvorhaben am Menschen unterliegen den Richtlinien der Schweizerischen
 Akademie der Medizinischen Wissenschaften.
 
-8
-
 Nr. 820a
+
+11
 
 2.7 Aus-, Weiter- und Fortbildung
 1
@@ -346,12 +527,10 @@ Die Chefärztinnen und -ärzte übernehmen auf Ersuchen der Chefärztinnen und -
 der Co-Chef-Ärztinnen und -Ärzte sowie der Leitenden Ärztinnen und Ärzte Konsilien
 und konsiliarische Beratungen in anderen internen Bereichen.
 2
-
 Externe Konsilien und konsiliarische Beratungen sind in Einzelfällen erlaubt. Regelmässige Konsilien und konsiliarische Beratungen bedürfen der Bewilligung des Direktors oder der Direktorin.
 
 2.10 Arzneimittelversorgung
 1
-
 Die Chefärztinnen und -ärzte haben alle stationären Patientinnen und Patienten über
 die Spitalapotheke mit Arzneimitteln zu versorgen.
 2
@@ -369,9 +548,9 @@ Veränderungen in ihrem Tätigkeitsbereich.
 Die Departementsleiterinnen und -leiter sind administrativ dem Direktor oder der
 Direktorin unterstellt.
 
-Nr. 820a
+12
 
-9
+Nr. 820a
 
 2
 
@@ -392,17 +571,19 @@ Der Spitalrat legt die Besoldung auf Antrag des Direktors oder der Direktorin fe
 
 2.15 Grundlohn
 Die Chefärztinnen und -ärzte haben für die Erfüllung ihrer Funktion Anspruch auf einen
-jährlichen festen Grundlohn von 200000 Franken, Indexstand 104,4 Punkte gemäss dem
-Landesindex der Konsumentenpreise (Mai 2000 = 100).
+jährlichen festen Grundlohn von 200000 Franken (Stand Mai 2000). Die Anpassung
+erfolgt gemäss der jährlichen generellen Lohnanpassung. 15
 
 2.16 Variabler Lohn
 1
+
 Bei der Festlegung des variablen Lohns werden berücksichtigt:
 a. die Marktsituation,
 b. die nutzbare Erfahrung,
-c. die Leistungserwartung, wie die Erfüllung der Funktion als Chefärztin oder Chefarzt
+c. der Aufgaben- und Verantwortungsbereich, 16
+d. die Leistungserwartung, wie die Erfüllung der Funktion als Chefärztin oder Chefarzt
 oder der zu erwartende Umsatz bei der privatärztlichen Tätigkeit,
-d. das Gesamtergebnis des Spitals und der eigenen Klinik bzw. des Instituts.
+e. das Gesamtergebnis des Spitals und der eigenen Klinik bzw. des Instituts.
 2
 Die administrativ vorgesetzte Stelle legt mit den Chefärztinnen und Chefärzten jährlich
 die zu erreichenden Ziele schriftlich fest.
@@ -412,14 +593,22 @@ Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ v
 hat, kann der Direktor oder die Direktorin nach Rücksprache mit dem Spitalrat bis
 maximal 20 Prozent weniger als den festgelegten variablen Lohn auszahlen.
 
+15
+
+Fassung gemäss Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Die bisherigen Absätze 1c und d wurden zu den Absätzen 1d und e.
+
+16
+
+Nr. 820a
+
+13
+
 4
 
 Ergibt das jährliche Beurteilungs- und Fördergespräch mit der administrativ vorgesetzten Stelle, dass der Chefarzt oder die Chefärztin die Ziele übertroffen hat, kann der
 Direktor oder die Direktorin nach Rücksprache mit dem Spitalrat bis maximal 20 Prozent mehr als den festgelegten variablen Lohn auszahlen.
-
-10
-
-Nr. 820a
 
 5
 
@@ -427,9 +616,9 @@ Der Spitalrat legt die Einzelheiten des Beurteilungs- und Fördergesprächs in e
 Weisung fest.
 
 6
-
 Ändern sich die Verhältnisse, die zur Festsetzung des variablen Lohns geführt haben,
-wesentlich, kann ihn der Spitalrat auf Antrag des Direktors oder der Direktorin anpassen.
+wesentlich, wie unter anderem bei Umstrukturierungen und Änderungen des Aufgabenund Verantwortungsbereichs, kann ihn der Spitalrat auf Antrag des Direktors oder der
+Direktorin anpassen. 17
 
 2.17 Zulagen
 1
@@ -439,12 +628,12 @@ a. die Übernahme einer Funktion in der Geschäftsleitung,
 b. die Absolvierung von Diensten, sofern die dafür aufgewendete Zeit nicht durch
 Freizeit im gleichen Ausmass ausgeglichen werden kann; der Hintergrunddienst ist
 mit dem Grundlohn gemäss 2.15 abgegolten.
-
 2
 
 Die Summe aller Zulagen eines Chefarztes oder einer Chefärztin darf pro Jahr gesamthaft 30 000 Franken nicht übersteigen.
 
 3
+
 Erfüllt der Chefarzt oder die Chefärztin die besondere Funktion oder die zusätzlich
 übertragenen Dienste nicht mehr persönlich, entfällt die Zulage im darauf folgenden
 Monat.
@@ -458,17 +647,18 @@ Soweit bei Arbeitsverhinderung wegen Arbeitsunfähigkeit oder Urlaub ein Besoldu
 der Besoldung, jedoch mindestens den Grundlohn und allfällige Zulagen und höchstens
 den doppelten Grundlohn.
 
-2.20 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chefärztinnen
-und Chefärzte gelten § 63 des Personalgesetzes und die Verordnung über die Luzerner
-Pensionskasse vom 11. Mai 1999 4.
-4
+17
 
-SRL Nr. 131
+Fassung gemäss Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+
+14
 
 Nr. 820a
 
-11
+2.20 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+Für die berufliche Alters-, Hinterlassenen- und Invalidenversicherung der Chefärztinnen
+und Chefärzte gelten § 63 des Personalgesetzes und die Verordnung über die Luzerner
+Pensionskasse vom 11. Mai 1999 18.
 
 2.21 Ferien
 1
@@ -502,12 +692,16 @@ Stellenbeschreibungen. Darin sind insbesondere die Stellvertretungen zu regeln.
 Die Stellenbeschreibung mit Organisationsschema ist vom Direktor oder von der
 Direktorin zu genehmigen.
 
-3.3 Unterstellung
-Die administrative Unterstellung richtet sich nach den internen Vorschriften.
+18
 
-12
+SRL Nr. 131
 
 Nr. 820a
+
+15
+
+3.3 Unterstellung
+Die administrative Unterstellung richtet sich nach den internen Vorschriften.
 
 3.4 Fachliche Verantwortung
 Die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte sind in
@@ -521,6 +715,7 @@ in der Stellenbeschreibung bleiben vorbehalten.
 Die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte sind
 verantwortlich für die Tätigkeit der ihnen zugeteilten Ärztinnen und Ärzte sowie der
 Unterassistentinnen und Unterassistenten.
+
 2
 
 Sie sind verantwortlich für die Tätigkeit des ihnen zugeteilten medizinischen Fachund Hilfspersonals sowie des Pflegepersonals, soweit es sich um medizinische Belange
@@ -532,8 +727,8 @@ handelt.
 Die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte beteiligen sich an der Aus-, Weiter- und Fortbildung der ihnen unterstellten Ärztinnen und
 Ärzte sowie der Unterassistentinnen und Unterassistenten ihrer Klinik oder Abteilung,
 ihres Instituts oder Dienstes.
-
 2
+
 Sie beteiligen sich an den Aus-, Weiter- und Fortbildungsveranstaltungen für das
 medizinische Fach- und Hilfspersonal sowie für das Pflegepersonal. Insbesondere erteilen sie Unterricht.
 
@@ -543,28 +738,27 @@ medizinische Fach- und Hilfspersonal sowie für das Pflegepersonal. Insbesondere
 Die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte haben
 in ihrem Aufgabenbereich gegenüber ihren Chefärztinnen und Chefärzten ein Antragsrecht für Anschaffungen, für die Errichtung und Besetzung von ärztlichen Stellen sowie
 für bauliche Veränderungen.
-
 2
 
 Die Chefärztinnen und Chefärzte vertreten die Anträge der Co-Chefärztinnen und CoChefärzte und der Leitenden Ärztinnen und Ärzte vor der zuständigen Stelle und geben
 gleichzeitig ihre Stellungnahme zu den Anträgen ab.
 
+16
+
 Nr. 820a
 
-13
-
-3.8 Grundlohn
+3.8 19 Grundlohn
 1
 
 Die Co-Chefärztinnen und Co-Chefärzte haben für die Erfüllung ihrer Funktion
-Anspruch auf einen jährlichen festen Grundlohn von 190 000 Franken, Indexstand 104,4
-Punkte gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100).
+Anspruch auf einen jährlichen festen Grundlohn von 190 000 Franken (Stand Mai 2000).
+Die Anpassung erfolgt gemäss der jährlichen generellen Lohnanpassung.
 
 2
 
 Die Leitenden Ärztinnen und Ärzte haben für die Erfüllung ihrer Funktion Anspruch
-auf einen jährlichen festen Grundlohn von 180 000 Franken, Indexstand 104,4 Punkte
-gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100).
+auf einen jährlichen festen Grundlohn von 180 000 Franken (Stand Mai 2000). Die
+Anpassung erfolgt gemäss der jährlichen generellen Lohnanpassung.
 
 3.9 Variabler Lohn
 1
@@ -572,10 +766,12 @@ gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100).
 Bei der Festlegung des variablen Lohns werden berücksichtigt:
 a. die Marktsituation,
 b. die nutzbare Erfahrung,
-c. die Leistungserwartung, wie die Erfüllung der Funktion als Co-Chefarzt oder CoChefärztin oder als Leitender Arzt oder Leitende Ärztin, und der zu erwartende
+c. der Aufgaben- und Verantwortungsbereich, 20
+d. die Leistungserwartung, wie die Erfüllung der Funktion als Co-Chefarzt oder CoChefärztin oder als Leitender Arzt oder Leitende Ärztin, und der zu erwartende
 Umsatz bei der privatärztlichen Tätigkeit,
-d. das Gesamtergebnis des Spitals und der eigenen Klinik bzw. des Instituts.
+e. das Gesamtergebnis des Spitals und der eigenen Klinik bzw. des Instituts.
 2
+
 Die administrativ vorgesetzte Stelle legt mit dem Co-Chefarzt oder der Co-Chefärztin
 oder dem Leitenden Arzt oder der Leitenden Ärztin jährlich die zu erreichenden Ziele
 schriftlich fest.
@@ -593,9 +789,21 @@ Der Spitalrat legt die Einzelheiten des Beurteilungs- und Fördergesprächs in e
 Weisung fest.
 
 6
-
 Ändern sich die Verhältnisse, die zur Festsetzung des variablen Lohns geführt haben,
-wesentlich, kann ihn der Direktor oder die Direktorin anpassen.
+wesentlich, wie unter anderem bei Umstrukturierungen und Änderungen des Aufgabenund Verantwortungsbereichs, kann ihn der Direktor oder die Direktorin anpassen. 21
+
+19
+
+Fassung gemäss Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Die bisherigen Absätze 1c und d wurden zu den Absätzen 1d und e.
+21
+Fassung gemäss Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+20
+
+Nr. 820a
+
+17
 
 3.10 Ferien
 1
@@ -607,10 +815,6 @@ Anspruch auf 30 Arbeitstage Ferien pro Kalenderjahr.
 
 Sie haben den Ferienbezug mit dem Chefarzt oder der Chefärztin abzusprechen.
 
-14
-
-Nr. 820a
-
 3.11 Rechtsverweis
 Im Übrigen gelten für die Co-Chefärztinnen und Co-Chefärzte und die Leitenden Ärztinnen und Ärzte die allgemeinen Rechte und Pflichten für Chefärztinnen und Chefärzte
 gemäss 2.5, 2.8–2.10, 2.13, 2.17–2.20 und 2.22.
@@ -618,12 +822,10 @@ gemäss 2.5, 2.8–2.10, 2.13, 2.17–2.20 und 2.22.
 4 Rechte und Pflichten bei privatärztlicher Tätigkeit
 4.1 Allgemeines
 1
-
 Bewilligungsinhaberinnen und -inhaber im Sinn der nachfolgenden Bestimmungen
 sind Chefärztinnen und Chefärzte, Co-Chefärztinnen und Co-Chefärzte und Leitende
 Ärztinnen und Ärzte.
 2
-
 Der Spitalrat erteilt die Bewilligung zur privatärztlichen Tätigkeit. Damit erhalten die
 Bewilligungsinhaberinnen und -inhaber die Befugnis, im Namen und auf Rechnung des
 Spitals privatärztliche Leistungen zu erbringen. Die Bewilligung kann sachlich und zeitlich eingeschränkt werden.
@@ -637,25 +839,26 @@ Beratungen
 c. die Erstattung von Gutachten.
 Die Arzneimittelabgabe ist keine privatärztliche Tätigkeit.
 4
-
 Die Bewilligungsinhaberinnen und -inhaber haben die privatärztliche Tätigkeit in den
 Räumen, mit den Einrichtungen und dem Personal ihrer Klinik oder Abteilung, ihres
 Instituts oder Dienstes auszuüben. Vorbehalten bleiben Konsilien und konsiliarische
 Beratungen.
+
+18
+
+Nr. 820a
+
 5
+
 Die Gebühren für die medizin-technischen und die ärztlichen Leistungen, die im
 Zusammenhang mit der privatärztlichen Tätigkeit erbracht werden, stehen dem Spital zu
 (exkl. Gutachter-Honorare, siehe Reglement Aus-, Weiter- und Fortbildungsfonds). Die
 Bewilligungsinhaberinnen und Bewilligungsinhaber werden für die persönlich erbrachten privatärztlichen Leistungen mit dem variablen Lohn gemäss 2.16 bzw. 3.9 entschädigt. Für die Berechnung der Gebühren gilt das Tarifreglement des Luzerner Kantonsspitals.
-6
 
+6
 Die Verwaltung des Spitals stellt für alle Leistungen aus der privatärztlichen Tätigkeit
 Rechnung und besorgt das Inkasso. Die Bewilligungsinhaberinnen und -inhaber haben
 ihr sofort nach Abschluss der Behandlung oder des Gutachtens die erbrachten Leistungen auf dem offiziellen Formular zu melden.
-
-Nr. 820a
-
-15
 
 B. Oberärztinnen und -ärzte
 1 Art der Anstellung
@@ -666,12 +869,15 @@ Das Arbeitsverhältnis ist öffentlich-rechtlich im Sinn von § 5 des Personalge
 wird in der Regel durch Wahl und deren Annahme begründet.
 
 2
+
 Das Arbeitsverhältnis ist in der Regel befristet und kann verlängert oder in ein unbefristetes Arbeitsverhältnis umgewandelt werden. Wird das Arbeitsverhältnis nach Ablauf
 von fünf Jahren verlängert, hat es die Wirkung eines unbefristeten Arbeitsverhältnisses.
 3
+
 In der Regel gelten die ersten drei Monate des befristeten und des unbefristeten
 Arbeitsverhältnisses als Probezeit. Die Probezeit entfällt in der Regel bei der Verlängerung oder Umgestaltung.
 4
+
 Das Arbeitsverhältnis kann in besonderen Fällen mit öffentlich-rechtlichem Vertrag
 begründet werden. Dieser kann hinsichtlich des Besoldungsanspruchs, der Vergütungen,
 der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses von diesem Personalreglement und vom Personalgesetz abweichen.
@@ -681,19 +887,13 @@ der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des A
 Die Chefärztin oder der Chefarzt erstellt eine Stellenbeschreibung für ihre Oberärztinnen und Oberärzte. Die Stellenbeschreibung ist dem Antrag auf Wahl einer Oberärztin
 oder eines Oberarztes beizulegen.
 
+Nr. 820a
+
+19
+
 2.2 Besoldung
 Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom
-24. Juni 2002 5 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 6, sofern in diesem Reglement nichts anderes geregelt ist.
-
-5
-6
-
-SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 73a. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-
-16
-
-Nr. 820a
+24. Juni 2002 22 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 23, sofern in diesem Reglement nichts anderes geregelt ist.
 
 2.3 Einreihung und Lohnfestlegung
 1
@@ -724,26 +924,27 @@ Entwicklung der nutzbaren Erfahrung fest.
 Die §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen mit Ausnahme
 von § 16 Absätze 2 und 3 sowie § 19 Absätze 1–3 nicht zur Anwendung.
 
-2.7 Arbeitszeit
-1
+22
+23
 
-Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002 7 und der Besoldungsverordnung für das Staatspersonal, sofern hier nichts anderes geregelt ist.
+SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+SRL Nr. 73a. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
 
-2
-Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 50 Stunden.
-Ende Kalenderjahr wird ein Arbeitszeitsaldo in dem Ausmass geschuldet beziehungsweise gutgeschrieben, um das die durchschnittliche Jahresarbeitszeit von 45 Stunden pro
-Woche unterschritten beziehungsweise von 55 Stunden pro Woche übertroffen wird.
-
-7
-
-SRL Nr. 52
+20
 
 Nr. 820a
 
-17
+2.7 Arbeitszeit
+1
 
+Die Arbeitszeit und der Pikettdienst richten sich nach den Bestimmungen der Personalverordnung vom 24. September 2002 24 und der Besoldungsverordnung für das
+Staatspersonal, sofern hier nichts anderes geregelt ist.
+2
+
+Die allgemeine wöchentliche Arbeitszeit beträgt im Jahresdurchschnitt 50 Stunden.
+Ende Kalenderjahr wird ein Arbeitszeitsaldo in dem Ausmass geschuldet beziehungsweise gutgeschrieben, um das die durchschnittliche Jahresarbeitszeit von 45 Stunden pro
+Woche unterschritten beziehungsweise von 55 Stunden pro Woche übertroffen wird.
 3
-
 Die allfällige Ausgleichung des positiven oder negativen Arbeitszeitsaldos über die
 Besoldung berechnet sich auf der Basis der allgemeinen wöchentlichen Arbeitszeit.
 4
@@ -756,7 +957,6 @@ Innert vier Wochen sind höchstens zwei Pikettdienste am Arbeitsplatz zu leisten
 Darüber hinaus geleistete Pikettdienste am Arbeitsplatz gelten als Arbeitszeit.
 
 6
-
 Die Zeitgutschrift für eine besoldete Abwesenheit beträgt pro Arbeitstag ein Fünftel
 der allgemeinen wöchentlichen Arbeitszeit.
 
@@ -773,14 +973,17 @@ C. Spitalfachärztinnen und -ärzte
 Der Spitalfacharzt oder die Spitalfachärztin wird für Dienstleistungen in einem
 bestimmten Fachgebiet auf unbestimmte Zeit gewählt. Die Wahl setzt in der Regel eine
 abgeschlossene ärztliche Fachausbildung voraus.
+24
+
+SRL Nr. 52
+
+Nr. 820a
+
+21
 
 1.2 Art und Begründung der Anstellung
 Das Anstellungsverhältnis zwischen dem Luzerner Kantonsspital und dem Spitalfacharzt oder der Spitalfachärztin ist ein öffentlich-rechtliches Arbeitsverhältnis im Sinn von
 § 5 des Personalgesetzes. Es wird durch Wahl und deren Annahme oder durch öffentlich-rechtlichen Vertrag begründet (§ 8 Personalgesetz).
-
-18
-
-Nr. 820a
 
 2 Rechte und Pflichten
 2.1 Stellenbeschreibung
@@ -790,6 +993,9 @@ Der Chefarzt oder die Chefärztin erstellen eine Stellenbeschreibung für ihre S
 Die Besoldung der Spitalfachärztinnen und Spitalfachärzte richtet sich nach den Funktionsketten «Spezialisierte Fachbearbeitung» und «Leitung spezialisierter Fachbereich»
 des Anhangs 1 der Besoldungsverordnung für das Staatspersonal.
 
+2.3 25 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+Die Spitalärztinnen und -ärzte sind bei der Vorsorgestiftung des Verbandes der schweizerischen Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert.
+
 D. Assistenzärztinnen und Assistenzärzte
 1 Allgemeines
 1.1 Art des Arbeitsverhältnisses
@@ -797,6 +1003,14 @@ D. Assistenzärztinnen und Assistenzärzte
 
 Das Arbeitsverhältnis ist öffentlich-rechtlich im Sinn von § 5 des Personalgesetzes. Es
 wird in der Regel durch Wahl und dessen Annahme begründet.
+
+25
+
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+
+22
+
+Nr. 820a
 
 2
 
@@ -807,10 +1021,6 @@ Arbeitsverhältnis umgewandelt werden.
 2.1 Besoldung
 Die Besoldung richtet sich nach der Besoldungsordnung für das Staatspersonal vom
 24. Juni 2002 sowie der Besoldungsverordnung für das Staatspersonal vom 24. September 2002.
-
-Nr. 820a
-
-19
 
 2.2 Einreihung und Lohnfestlegung
 1
@@ -832,16 +1042,25 @@ Die Lohnveränderung richtet sich nach den Vorgaben des Spitalrates.
 
 2
 
-... 8
+... 26
+
+26
+
+Aufgehoben durch Änderung vom 23. November 2011, in Kraft seit dem 1. Januar 2012
+(G 2011 359).
+
+Nr. 820a
+
+23
 
 2.5 Vergütungen
 1
 
 Die Vergütungen richten sich nach den zwingenden Vorschriften des Arbeitsgesetzes.
-Die §§ 16-19 der Besoldungsverordnung für das Staatspersonal kommen mit Ausnahme
-von § 16 Absätze 2 und 3 sowie § 19 Absätze 1 und 2 nicht zur Anwendung.
+Von den §§ 16–19 der Besoldungsverordnung für das Staatspersonal kommen nur § 16
+Absätze 2 und 3, § 18 Absatz 2 bezüglich Zeitgutschrift sowie § 19 Absätze 1 und 2 zur
+Anwendung. 27
 2
-
 Arbeitsbereitschaft im Spital gilt als Arbeitszeit. Die Wahlbehörde kann im Wahlbeschluss festlegen, dass für arbeitsfreie Zeit ab einer halben Stunde bei Arbeitsbereitschaft im Spital der Lohn um einen bestimmten Prozentsatz reduziert wird, höchstens
 aber um 30 Prozent.
 
@@ -853,35 +1072,51 @@ Bestimmungen des Arbeitsgesetzes.
 
 2
 
-Der Direktor oder die Direktorin legt die Soll-Arbeitszeit klinikweise zwischen 42 und
-50 Stunden pro Woche fest.
+Die wöchentliche Soll-Arbeitszeit ist die von der Assistenzärztin oder dem Assistenzarzt im Wochendurchschnitt geschuldete Arbeitszeit. Im Regelfall beträgt sie 48
+Stunden pro Woche. Die Dienstplanung und Zeitkompensation basiert auf dieser
+wöchentlichen Soll-Arbeitszeit. Die wöchentliche Soll-Arbeitszeit bestimmt zudem die
+durchschnittliche Jahresarbeitszeit. 28
+3
 
-8
-Aufgehoben durch Änderung vom 23. November 2011, in Kraft seit dem 1. Januar 2012
-(G 2011 359).
+Im Dienstplan wird die individuelle Soll-Arbeitszeit festgelegt. Die Berechnung der
+Zeitgutschriften für besoldete Abwesenheiten richtet sich nach der individuellen SollArbeitszeit. 29
+4
 
-20
+Als Überstunde gilt die Arbeitszeit, die bei der Arbeit nach Dienstplan auf Anordnung
+oder mit nachträglicher Genehmigung der vorgesetzten Person über die festgelegte individuelle Soll-Arbeitszeit hinaus geleistet wird. 30
+5
+Am Ende des Arbeitsverhältnisses ist ein Arbeitszeitsaldo in dem Ausmass geschuldet,
+um den er die durchschnittliche Jahresarbeitszeit von 42 Stunden pro Woche unterschreitet beziehungsweise von 50 Stunden pro Woche überschreitet. Allfällige Minderstunden und Überzeit, die sich aus dem geschuldeten Arbeitszeitsaldo ergeben, werden
+finanziell ausgeglichen. Ausnahmsweise kann ein solcher finanzieller Ausgleich auch in
+einem laufenden Anstellungsverhältnis stattfinden, sofern aus dienstlichen Gründen
+keine Kompensationsmöglichkeiten bestehen. Er wird jeweils am 30. November eines
+Kalenderjahres durchgeführt. 31
+
+27
+
+Fassung gemäss Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Fassung gemäss Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Fassung gemäss Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+30
+Fassung gemäss Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+31
+Fassung gemäss Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+28
+29
+
+24
 
 Nr. 820a
 
-3
-
-Bei Beendigung des Arbeitsverhältnisses ist ein Arbeitszeitsaldo in dem Ausmass
-geschuldet, um den er die durchschnittliche Jahresarbeitszeit von 42 Stunden pro Woche
-unterschreitet beziehungsweise 50 Stunden pro Woche übertrifft.
-4
-
-Der Wert einer Über- beziehungsweise Minderstunde berechnet sich auf der Basis
-einer 46-Stunden-Woche.
-
-5
-
-Die individuelle Arbeitszeit richtet sich nach Dienstplänen.
-
 6
 
-Die Berechnung von Zeitgutschriften für besoldete Abwesenheiten richtet sich nach
-der individuellen Soll-Arbeitszeit.
+Die geleistete Arbeitszeit muss von der Assistenzärztin oder dem Assistenzarzt durch
+das bereitgestellte System erfasst werden. Die vorgesetzte Person kontrolliert wöchentlich die täglich erfassten Arbeitszeiten. Sie kann eine Begründung für die erfasste Überstundenarbeit verlangen. Die Überstundenarbeit muss entsprechend von ihr angeordnet
+oder nachträglich genehmigt werden. Ohne ausdrücklichen Widerspruch der vorgesetzten Person bis zum 15. des Folgemonats gelten die erfassten Arbeitszeiten als genehmigt. 32
+7
+
+Der Wert einer Über- beziehungsweise Minderstunde berechnet sich auf der Basis
+einer 46-Stunden-Woche. 33
 
 2.7 Weiter- und Fortbildung
 1
@@ -896,3 +1131,9 @@ Interne Weiter- und Fortbildungen, die zur Erlangung oder Erhaltung eines Fachar
 2.8 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Die Assistenzärztinnen und Assistenzärzte sind bei der Vorsorgestiftung des Verbandes
 Schweizerischer Assistenz- und Oberärztinnen und -ärzte (VSAO) versichert.
+
+32
+33
+
+Fassung gemäss Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
+Eingefügt durch Änderung vom 8. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 312).
