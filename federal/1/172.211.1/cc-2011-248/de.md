@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Organisationsverordnung vom 20. April 2011 für das Eidgenössische Departement für auswärtige Angelegenheiten (OV-EDA)"
 short: "OV-EDA"
 lang: "de"
-version: "2011-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20110515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20110515-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ für auswärtige Angelegenheiten
 172.211.1
 
 (OV-EDA)
-vom 20. April 2011 (Stand am 15. Mai 2011)
+vom 20. April 2011 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -83,7 +83,8 @@ Bundeskanzlei und eidgenössische Departemente
 
 c.
 
-Es ist zuständig für die humanitäre Hilfe des Bundes und gestaltet in Zusammenarbeit mit dem Eidgenössischen Volkswirtschaftsdepartement
+Es ist zuständig für die humanitäre Hilfe des Bundes und gestaltet in
+Zusammenarbeit mit dem Eidgenössischen Volkswirtschaftsdepartement
 (EVD) die Entwicklungspolitik des Bundes.
 
 d.
@@ -150,7 +151,8 @@ Organisationsverordnung für das EDA
 b.
 
 Es plant, koordiniert, kontrolliert und initiiert die Departementsgeschäfte
-und begleitet insbesondere die wichtigen departementsübergreifenden Geschäfte.
+und begleitet insbesondere die wichtigen departementsübergreifenden
+Geschäfte.
 
 c.
 
@@ -181,7 +183,8 @@ Es nimmt den internen Beschwerdedienst des EDA wahr.
 
 i.
 
-Es stellt in Zusammenarbeit mit dem Eidgenössischen Departement des Innern die aussenpolitische Koordination im Bereich Kulturpolitik sicher.
+Es stellt in Zusammenarbeit mit dem Eidgenössischen Departement des
+Innern die aussenpolitische Koordination im Bereich Kulturpolitik sicher.
 
 2 Dem Generalsekretariat unterstellt ist die Interne Revision EDA (IR EDA). Diese
 
@@ -216,6 +219,7 @@ Weisungsbefugnisse gegenüber den Direktorinnen und Direktoren;
 
 Bundeskanzlei und eidgenössische Departemente
 
+d.3 ist zuständig für die Beziehungen zur Europäischen Union und nimmt departementsintern die dazugehörigen Aufsichtsaufgaben und für die Bundesverwaltung die entsprechenden Koordinationsaufgaben wahr.
 3 Das Staatssekretariat:
 
 a.
@@ -268,6 +272,8 @@ sicher.
 
 wahr:
 
+3
+
 4
 
 a.
@@ -284,6 +290,13 @@ In Absprache mit den zuständigen Departementen setzt sie friedenspolitische
 Massnahmen und Interventionen zum Schutz der Menschenrechte und der
 Demokratie um und bearbeitet Fragen der Sanktionenpolitik.
 
+Eingefügt durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
+
+Organisationsverordnung für das EDA
+
+172.211.1
+
 c.
 
 Sie wirkt in internationalen Organisationen und Gremien, wo die Federführung bei anderen Departementen liegt, bei der Bearbeitung politischer,
@@ -294,17 +307,14 @@ d.
 Sie bearbeitet Fragen im Zusammenhang mit der Stellung der Schweiz als
 Gastland internationaler Organisationen sowie der Präsenz von Schweizerinnen und Schweizern in internationalen Organisationen.
 
-Organisationsverordnung für das EDA
-
 e.
-
-Art. 8
-
-172.211.1
 
 Sie betreut die internationale Sicherheits- und Abrüstungspolitik, trägt zur
 Rüstungskontrolle bei, unterstützt die Departementsleitung im Bereich des
 Krisenmanagements und führt ein Analyse-, Dokumentations- und Planungszentrum sowie einen historischen Dienst.
+
+Art. 8
+
 Direktion für Völkerrecht
 
 1 Die Direktion für Völkerrecht (DV) behandelt Rechtsfragen, welche das Völker-
@@ -350,11 +360,13 @@ und namentlich die Beziehungen zum Fürstentum Liechtenstein.
 
 d.
 
-Sie betreut das Verfahren zum Abschluss von Staatsverträgen, führt die dazugehörige Dokumentation und nimmt Depositarfunktionen wahr.
+Sie betreut das Verfahren zum Abschluss von Staatsverträgen, führt die
+dazugehörige Dokumentation und nimmt Depositarfunktionen wahr.
 
 e.
 
-Sie übt die Aufsichts- und Vollzugsaufgaben in der Seeschifffahrt aus, betreut das Seerecht und führt die Delegation bei der Zentralkommission für
+Sie übt die Aufsichts- und Vollzugsaufgaben in der Seeschifffahrt aus,
+betreut das Seerecht und führt die Delegation bei der Zentralkommission für
 die Rheinschifffahrt.
 
 f.
@@ -365,21 +377,23 @@ g.
 
 Sie bearbeitet überdies folgende Aufgabenbereiche:
 1. Menschenrechte und humanitäres Völkerrecht; die Zuständigkeit anderer Departemente bleibt vorbehalten,
-2. Rechtsfragen der internationalen Sicherheit und Neutralität,
-3. diplomatisches und konsularisches Recht.
 
 5
 
 172.211.1
+2.
+3.
 Art. 9
 
 Bundeskanzlei und eidgenössische Departemente
 
+Rechtsfragen der internationalen Sicherheit und Neutralität,
+diplomatisches und konsularisches Recht.
 Direktion für Entwicklung und Zusammenarbeit
 
 1 Die Direktion für Entwicklung und Zusammenarbeit (DEZA) verfolgt die Ziele,
 
-die im Bundesgesetz vom 19. März 19763 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe und im Bundesgesetz vom 24. März 20064
+die im Bundesgesetz vom 19. März 19764 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe und im Bundesgesetz vom 24. März 20065
 über die Zusammenarbeit mit den Staaten Osteuropas festgelegt sind.
 2 Zur Verfolgung dieser Ziele erarbeitet sie zusammen mit dem Staatssekretariat für
 Wirtschaft (SECO) und dem EFD die Gesamtkonzeption des schweizerischen Beitrages an die internationale Entwicklungszusammenarbeit.
@@ -389,6 +403,40 @@ Katastrophenhilfe im Ausland.
 4 Sie führt das Kompetenzzentrum Verträge und Beschaffungen für das gesamte
 
 EDA.
+Art. 9a6
+
+Direktion für europäische Angelegenheiten
+
+1 Die Direktion für europäische Angelegenheiten ist das ständige Kompetenzzent-
+
+rum des Bundes für Fragen der europäischen Integration.
+2 Sie nimmt insbesondere folgende Funktionen wahr:
+
+a.
+
+Sie beobachtet und analysiert die Entwicklung der europäischen Integration,
+bereitet Entscheidungen in Angelegenheiten der europäischen Integration
+vor und instruiert die Mission der Schweiz bei der Europäischen Union.
+
+b.
+
+Sie bereitet Verträge mit der Europäischen Union vor, handelt sie in
+Zusammenarbeit mit den in der Sache zuständigen Stellen aus und koordiniert den Vollzug und die Weiterentwicklung der Verträge.
+
+c.
+
+Sie beobachtet und analysiert die Entwicklung des Europarechts.
+
+d.
+
+Sie koordiniert die Europapolitik für die gesamte Bundesverwaltung und
+berät diese in rechtlichen Angelegenheiten der europäischen Integration.
+
+e.
+
+Sie informiert über die schweizerische Politik der europäischen Integration,
+die europäische Integration im Allgemeinen und das Europarecht.
+
 Art. 10
 
 Direktion für Ressourcen
@@ -397,6 +445,21 @@ Direktion für Ressourcen
 
 rum des EDA in Ressourcenfragen. Sie stellt die Ressourcen sicher, steuert sie und
 erbringt die für eine ergebnisorientierte Betriebsführung erforderlichen Dienstleistungen.
+4
+5
+6
+
+6
+
+SR 974.0
+SR 974.1
+Eingefügt durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
+
+Organisationsverordnung für das EDA
+
+172.211.1
+
 2 Sie verfolgt dabei folgende Ziele:
 
 a.
@@ -411,8 +474,8 @@ Ausland angepasst ist.
 
 c.
 
-Sie schafft die Voraussetzungen für eine ergebnisorientierte und wirtschaftliche Betriebsführung in den schweizerischen Vertretungen im Ausland, indem sie geeignete Dienstleistungen erbringt und die nötigen Führungs- und
-Controllinginstrumente bereitstellt.
+Sie schafft die Voraussetzungen für eine ergebnisorientierte und wirtschaftliche Betriebsführung in den schweizerischen Vertretungen im Ausland,
+indem sie geeignete Dienstleistungen erbringt und die nötigen Führungsund Controllinginstrumente bereitstellt.
 
 d.
 
@@ -424,19 +487,7 @@ der Zentrale sicher.
 nicht den anderen Direktionen übertragen sind:
 a.
 
-3
-4
-
-6
-
 Sie bewirtschaftet Personal und Finanzen und erbringt Logistik- und Telematikdienstleistungen.
-
-SR 974.0
-SR 974.1
-
-Organisationsverordnung für das EDA
-
-172.211.1
 
 b.
 
@@ -452,15 +503,19 @@ das EDA; vorbehalten bleiben die Zuständigkeiten der Direktion für Völkerrech
 
 a.
 
-der Berater oder die Beraterin für Datenschutz und der Berater oder die Beraterin für das Öffentlichkeitsprinzip im EDA;
+der Berater oder die Beraterin für Datenschutz und der Berater oder die
+Beraterin für das Öffentlichkeitsprinzip im EDA;
 
 b.
 
 die Bundesreisezentrale.
 
-5 Die Bundesreisezentrale erbringt gemäss Leistungsauftrag des Bundesrats nament-
+5 Die Bundesreisezentrale erbringt namentlich folgende Leistungen zugunsten oder
 
-lich folgende Leistungen zugunsten oder im Auftrag des Bundes:
+im Auftrag des Bundes:
+
+7
+
 a.
 
 weltweite Reisedienstleistungen und Sicherstellung günstiger Reisekonditionen;
@@ -471,9 +526,17 @@ Dienstleistungen im Zusammenhang mit dem Vollzug der Weg- und Ausweisung auslän
 
 c.
 
-Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.
+Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.7
 
+Fassung gemäss Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3631).
+
+7
+
+172.211.1
 Art. 11
+
+Bundeskanzlei und eidgenössische Departemente
 
 Konsularische Direktion
 
@@ -501,17 +564,13 @@ Sie dient als Schnittstelle und Informationsdrehscheibe zwischen den Auslandvert
 
 d.
 
-Sie betreut konsularische Schutzfälle sowie Belange der Auslandschweizerinnen und Auslandschweizer; vorbehalten bleibt die Zuständigkeit des Eidgenössischen Justiz- und Polizeidepartements im Bereich der Auslandschweizerfürsorge und der internationalen Kindsentführungen.
+Sie betreut konsularische Schutzfälle sowie Belange der Auslandschweizerinnen und Auslandschweizer; vorbehalten bleibt die Zuständigkeit des
+Eidgenössischen Justiz- und Polizeidepartements im Bereich der Auslandschweizerfürsorge und der internationalen Kindsentführungen.
 
 e.
 
 Sie koordiniert und optimiert die Zusammenarbeit bei der Erbringung konsularischer Dienstleistungen innerhalb des Departements, mit anderen Bundesstellen und kantonalen Gremien sowie mit internationalen Partnern anderer
 Aussenministerien.
-7
-
-172.211.1
-
-Bundeskanzlei und eidgenössische Departemente
 
 4. Abschnitt: Schweizerische Vertretungen im Ausland
 Art. 12
@@ -533,67 +592,38 @@ leistungen.
 
 der Direktion für Ressourcen nach Artikel 10.
 
-5. Abschnitt: Integrationsbüro
-Art. 13
-1 Das Integrationsbüro ist das Kompetenzzentrum des Bundes für Fragen der euro-
-
-päischen Integration und in diesem Bereich im Sinne von Artikel 55 RVOG gemeinsames ständiges Koordinationsorgan des EDA und des EVD. Es bildet den Dienst
-für die Europäische Union (EU-Dienst) der Politischen Direktion im EDA und des
-SECO.
-2 Es ist unmittelbar den Staatssekretärinnen oder Staatssekretären des EDA und des
-
-EVD unterstellt.
-3 Es nimmt folgende Aufgaben wahr:
-
 8
-
-a.
-
-Es beobachtet und analysiert die europäische Integrationsentwicklung, bereitet Entscheidungen in Integrationsangelegenheiten vor und instruiert die
-Mission der Schweiz bei der Europäischen Union.
-
-b.
-
-Es bereitet Verträge mit der Europäischen Union vor, handelt sie in Zusammenarbeit mit den in der Sache zuständigen Stellen aus und koordiniert den
-Vollzug und die Weiterentwicklung der Verträge.
-
-c.
-
-Es beobachtet und analysiert die Entwicklung des Europarechtes.
-
-d.
-
-Es unterstützt in beratender und koordinierender Hinsicht die gesamte Bundesverwaltung in integrationspolitischen und integrationsrechtlichen Angelegenheiten.
-
-e.
-
-Es informiert über die schweizerische Integrationspolitik, die europäische
-Integration im Allgemeinen und das Europarecht.
 
 Organisationsverordnung für das EDA
 
 172.211.1
+
+5. Abschnitt: …
+Art. 138
 
 3. Kapitel: Schlussbestimmungen
 Art. 14
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 29. März 20005 für das Eidgenössische Departement für auswärtige Angelegenheiten wird aufgehoben.
+Die Organisationsverordnung vom 29. März 20009 für das Eidgenössische Departement für auswärtige Angelegenheiten wird aufgehoben.
 Art. 15
 
 Änderung bisherigen Rechts
 
-…6
+…10
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 
-5
-6
+8
+9
+10
 
+Aufgehoben durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
 [AS 2000 1239, 2002 1155 2056, 2006 2625, 2008 6419 Art. 8 Ziff. 2]
 Die Änderung kann unter AS 2011 1631 konsultiert werden.
 

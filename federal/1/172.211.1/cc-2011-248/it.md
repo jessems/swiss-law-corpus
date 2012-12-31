@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Ordinanza del 20 aprile 2011 sull'organizzazione del Dipartimento federale degli affari esteri (OOrg-DFAE)"
 short: "OOrg-DFAE"
 lang: "it"
-version: "2011-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20110515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20110515-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-248-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ degli affari esteri
 172.211.1
 
 (OOrg-DFAE)
-del 20 aprile 2011 (Stato 15 maggio 2011)
+del 20 aprile 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -208,13 +208,25 @@ rappresenta il capo del DFAE sul piano interno ed esterno;
 c.
 
 dispone, come rappresentante del capo del DFAE, di un ampio potere di
-impartire istruzioni ai direttori.
+impartire istruzioni ai direttori;
 
+d.3 è responsabile per le relazioni con l’Unione europea e assume i relativi compiti di vigilanza in seno al Dipartimento e i pertinenti compiti di coordinamento per l’Amministrazione federale.
 3 La Segreteria di Stato:
 
 a.
 
+3
+
 sviluppa strategie e concetti di politica estera;
+
+Introdotta dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
+dal 1° gen. 2013 (RU 2012 3631).
+
+3
+
+172.211.1
+
+Cancelleria federale e Dipartimenti federali
 
 b.
 
@@ -227,12 +239,6 @@ coordina le attività di politica estera all’interno del DFAE e fra i dipartim
 d.
 
 gestisce il servizio del protocollo.
-
-3
-
-172.211.1
-
-Cancelleria federale e Dipartimenti federali
 
 Sezione 3: Uffici
 Art. 7
@@ -262,6 +268,8 @@ finanziaria nonché della politica ambientale, sanitaria e scientifica.
 
 3 Nel perseguire tali obiettivi, la Direzione politica svolge le seguenti funzioni:
 
+4
+
 a.
 
 assicura la trasmissione degli affari fra le unità amministrative e le rappresentanze svizzere all’estero e la coordina, fatti salvi i settori specifici in cui
@@ -289,7 +297,11 @@ e.
 si occupa della politica internazionale in materia di sicurezza e disarmo, contribuisce al controllo degli armamenti, sostiene la direzione del Dipartimento
 nell’ambito della gestione delle crisi e gestisce un centro di analisi, documentazione e pianificazione, nonché un servizio storico.
 
+Organizzazione del DFAE
+
 Art. 8
+
+172.211.1
 
 Direzione del diritto internazionale pubblico
 
@@ -301,16 +313,10 @@ Svizzera.
 
 a.
 
-4
-
 provvede alla corretta interpretazione e applicazione delle norme del diritto
 internazionale pubblico da parte delle autorità svizzere;
 
-Organizzazione del DFAE
-
 b.
-
-172.211.1
 
 tutela i diritti e gli interessi della Svizzera derivanti dal diritto internazionale
 pubblico;
@@ -369,8 +375,19 @@ Direzione dello sviluppo e della cooperazione
 
 1 La Direzione dello sviluppo e della cooperazione (DSC) persegue gli obiettivi
 
-fissati nella legge federale del 19 marzo 19763 sulla cooperazione allo sviluppo e
-l’aiuto umanitario internazionali nonché nella legge federale del 24 marzo 20064
+fissati nella legge federale del 19 marzo 19764 sulla cooperazione allo sviluppo e
+
+4
+
+RS 974.0
+
+5
+
+172.211.1
+
+Cancelleria federale e Dipartimenti federali
+
+l’aiuto umanitario internazionali nonché nella legge federale del 24 marzo 20065
 sulla cooperazione con gli Stati dell’Europa dell’Est.
 2 Nel perseguire questi obiettivi essa elabora, d’intesa con la Segreteria di Stato
 dell’economia (SECO) e con il DFF, il programma globale del contributo svizzero
@@ -379,18 +396,40 @@ alla cooperazione internazionale allo sviluppo.
 
 in caso di catastrofe all’estero.
 4 Essa dirige infine il centro di competenza Contratti e acquisti per tutto il DFAE.
-3
-4
 
-RS 974.0
-RS 974.1
+Art. 9a6
 
-5
+Direzione degli affari europei
 
-172.211.1
+1 La Direzione degli affari europei è il centro di competenza permanente della Con-
+
+federazione per le questioni inerenti all’integrazione europea.
+2 Svolge segnatamente le seguenti funzioni:
+
+a.
+
+osserva e analizza l’evoluzione del processo di integrazione europea, prepara
+le decisioni in materia di integrazione europea e dà istruzioni alla Missione
+della Svizzera presso l’Unione europea;
+
+b.
+
+prepara e negozia accordi con l’Unione europea in collaborazione con i servizi competenti e coordina l’esecuzione e lo sviluppo degli accordi;
+
+c.
+
+osserva e analizza l’evoluzione del diritto europeo;
+
+d.
+
+coordina la politica europea per l’intera Amministrazione federale e offre
+consulenza a quest’ultima in merito alle questioni giuridiche relative al processo d’integrazione europea;
+
+e.
+
+informa sulla politica svizzera in materia di integrazione europea, sull’integrazione europea in generale e sul diritto europeo.
+
 Art. 10
-
-Cancelleria federale e Dipartimenti federali
 
 Direzione delle risorse
 
@@ -399,6 +438,11 @@ Direzione delle risorse
 DFAE per le questioni relative alle risorse. Essa assicura le risorse, le gestisce e
 fornisce le prestazioni necessarie per una gestione in funzione dei risultati.
 2 Persegue in merito i seguenti obiettivi:
+
+5
+6
+
+6
 
 a.
 
@@ -413,8 +457,15 @@ c.
 
 crea le premesse per una gestione in funzione dei risultati e parsimoniosa
 nelle rappresentanze svizzere all’estero fornendo prestazioni adeguate e mettendo a disposizione i necessari strumenti di direzione e di supervisione;
+RS 974.1
+Introdotto dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore
+dal 1° gen. 2013 (RU 2012 3631).
+
+Organizzazione del DFAE
 
 d.
+
+172.211.1
 
 sostiene le rappresentanze svizzere all’estero nell’adempimento dei loro
 compiti e assicura, per mezzo della logistica e di prestazioni informatiche, la
@@ -449,14 +500,9 @@ b.
 
 la Centrale viaggi della Confederazione.
 
-5 Conformemente
+5 La Centrale viaggi della Confederazione fornisce segnatamente le seguenti presta-
 
-al mandato di prestazioni del Consiglio federale, la Centrale
-viaggi della Confederazione fornisce segnatamente le seguenti prestazioni a profitto
-o su mandato della Confederazione:
-
-6
-
+zioni a profitto o su mandato della Confederazione:
 a.
 
 prestazioni di viaggio a livello mondiale, con garanzia di condizioni economicamente vantaggiose;
@@ -468,13 +514,9 @@ dell’espulsione di stranieri;
 
 c.
 
-prestazioni di servizi nell’ambito dell’organizzazione di conferenze.
-
-Organizzazione del DFAE
+prestazioni di servizi nell’ambito dell’organizzazione di conferenze.7
 
 Art. 11
-
-172.211.1
 
 Direzione consolare
 
@@ -484,6 +526,8 @@ Direzione consolare (DC) provvede affinché le prestazioni consolari siano
 efficienti e rispettose degli utenti.
 
 2 Nel perseguire questo obiettivo la Direzione consolare svolge le seguenti funzioni:
+
+7
 
 a.
 
@@ -499,6 +543,14 @@ c.
 
 funge da interfaccia e da piattaforma informativa tra le rappresentanze
 all’estero e gli interlocutori in Svizzera e all’estero;
+Nuovo testo giusta il n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
+vigore dal 1° gen. 2013 (RU 2012 3631).
+
+7
+
+172.211.1
+
+Cancelleria federale e Dipartimenti federali
 
 d.
 
@@ -528,69 +580,49 @@ autorità e gli uffici esteri.
 5 Sono sottoposte alla Direzione politica; sono fatte salve le funzioni della Direzione
 delle risorse di cui all’articolo 10.
 
-7
-
-172.211.1
-
-Cancelleria federale e Dipartimenti federali
-
-Sezione 5: Ufficio dell’integrazione
-Art. 13
-1 L’Ufficio dell’integrazione è il centro di competenze della Confederazione per le
-
-questioni concernenti l’integrazione europea e, in questo ambito, è l’organo comune
-permanente di coordinamento del DFAE e del DFE ai sensi dell’articolo 55 LOGA.
-Esso rappresenta il servizio per l’Unione europea (servizio UE) della Direzione
-politica del DFAE e della SECO.
-2 Esso è direttamente sottoposto al segretario di Stato del DFAE e del DFE.
-3 Esso svolge i seguenti compiti:
-
-a.
-
-osserva e analizza l’evoluzione dell’integrazione europea, prepara le decisioni in materia d’integrazione e impartisce istruzioni alla missione svizzera
-presso l’Unione europea;
-
-b.
-
-prepara trattati con l’Unione europea, li negozia in collaborazione con gli
-uffici competenti in materia e ne coordina l’esecuzione e l’ulteriore sviluppo;
-
-c.
-
-osserva e analizza l’evoluzione del diritto europeo;
-
-d.
-
-funge da consulente e coordinatore per l’intera Amministrazione federale
-nelle questioni politiche e giuridiche in materia d’integrazione;
-
-e.
-
-informa sulla politica d’integrazione svizzera, sull’integrazione europea in
-generale e sul diritto europeo.
+Sezione 5: …
+Art. 138
 
 Capitolo 3: Disposizioni finali
 Art. 14
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 29 marzo 20005 sull’organizzazione del Dipartimento federale degli
+L’ordinanza del 29 marzo 20009 sull’organizzazione del Dipartimento federale degli
 affari esteri è abrogata.
+
+8
+9
+
+8
+
+Abrogato dal n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con
+effetto dal 1° gen. 2013 (RU 2012 3631).
+[RU 2000 1239, 2002 1155 2055, 2006 2625, 2008 6419 art. 8 n. 2]
+
+Organizzazione del DFAE
+
 Art. 15
+
+172.211.1
 
 Modifica del diritto vigente
 
-...6
+…10
 Art. 16
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 maggio 2011.
 
-5
-6
+10
 
-8
-
-[RU 2000 1239, 2002 1155 2055, 2006 2625, 2008 6419 art. 8 n. 2]
 La mod. può essere consultata alla RU 2011 1631.
+
+9
+
+172.211.1
+
+10
+
+Cancelleria federale e Dipartimenti federali
