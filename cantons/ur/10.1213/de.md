@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1213"
 title: "PERSONALREGLEMENT für die kantonalen Lehrpersonen"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/86451/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/86452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17582"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.1213
 PERSONALREGLEMENT
 für die kantonalen Lehrpersonen (PRL)
-(vom 15. April 2008 1 ; Stand am 1. August 2008)
+(vom 15. April 2008 1 ; Stand am 1. Januar 2013)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 74 der Personalverordnung vom 15. Dezember 1999
@@ -129,8 +129,10 @@ bei den Fachlehrpersonen der Berufsfachschule, die Berufserfahrung im
 10.1213
 entsprechenden Bereich angemessen zu berücksichtigen. Tätigkeiten in der
 Pädagogik verwandten Bereichen wie Betreuung von Lernenden sind zur
-Hälfte anzurechnen. Pro Jahr Familienarbeit ist ein Vierteljahr anzurechnen.
-Die Einreihung ist mit dem Amt für Personal zu koordinieren.
+Hälfte anzurechnen. Pro Jahr anderweitige Berufserfahrung sowie Familienarbeit ist ein Vierteljahr anzurechnen. Die Einreihung ist mit dem Amt für
+Personal zu koordinieren. 5
+5 Absatz 4 findet keine Anwendung für die Zeitdauer der Ausbildungs- und
+Studienzeit. 6
 Artikel 8
 
 Besondere Anstellungsverhältnisse
@@ -208,22 +210,35 @@ Pflichtlektionen
 1 Als Untergymnasium im Sinne von Artikel 29a Absatz 2 Buchstabe a der
 
 Personalverordnung gelten die 1. bis und mit 2. Gymnasialklasse.
-2 Abweichend von Artikel 29a Absatz 2 der Personalverordnung betragen
+___________
+5
 
+Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 21. Dezember 2012).
+6
+Eingefügt durch RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 21. Dezember 2012).
+
+3
+
+10.1213
+2 Abweichend von Artikel 29a Absatz 2 der Personalverordnung betragen
 die Pflichtlektionen an der Kantonalen Mittelschule Uri:
 a) in den Fächern technisches Gestalten, Hauswirtschaft und Tastaturschreiben in der 1. bis und mit 3. Klasse: 27 Lektionen;
 b) Instrumentalunterricht: 40 Lektionen;
 c) Sport: 25 Lektionen.
-3
 
-10.1213
-Artikel 10
+Artikel 10 7
 
 Entschädigung für besondere Aufgaben
 
-Pro betreute Maturaarbeit und pro betreute selbstständige Arbeit in der
-Fachmittelschule (FMS) wird eine Entschädigung von 1000 Franken ausgerichtet. Wenn zwei Lehrpersonen die gleiche Arbeit betreuten, beträgt die
-Entschädigung pro Person 750 Franken.
+1 Pro begleitete Maturaarbeit wird eine Entschädigung von 1 000 Franken
+
+ausgerichtet. Wenn zwei Lehrpersonen die gleiche Arbeit begleiten, beträgt
+die Entschädigung pro Person 750 Franken.
+2 Nimmt eine Lehrperson im Rahmen einer Maturaarbeit ein Koreferat wahr,
+ohne die Arbeit zu begleiten, wird ihr pro Koreferat eine Entschädigung von
+250 Franken ausgerichtet.
 3. Abschnitt:
 
 Kantonale Berufsfachschule Uri
@@ -241,20 +256,51 @@ Entschädigung für besondere Aufgaben
 
 1 Für besondere Aufgaben werden folgende Entschädigungen ausgerichtet:
 
-a) Korrektur und Benotung der Selbständigen Vertiefungsarbeit: 150 Franken pro Arbeit;
-b) Korrektur und Benotung der Selbständigen Arbeit in der Ausbildung zur
-Detailhandelsfachfrau bzw. zum Detailhandelsfachmann: 150 Franken
-pro Arbeit;
+a) Korrektur und Benotung der Vertiefungsarbeit: 150 Franken pro Arbeit;
+ist ausnahmsweise eine zweite Korrektur durch eine zweite Lehrperson
+notwendig, wird auch für diese eine Entschädigung von 150 Franken
+ausgerichtet; 8
+b) Korrektur und Benotung der Selbstständigen Arbeit in der Ausbildung zur
+Detailhandelsfachfrau bzw. zum Detailhandelsfachmann: 300 Franken
+pro Arbeit; 9
 c) Betreuung der Selbständigen Arbeit im E Profil Kauffrau/Kaufmann: drei
 Einzellektionen pro Arbeit;
 d) Für die Arbeit als Korrektorin bzw. Korrektor bei der Selbständigen Arbeit
 im E Profil Kauffrau/Kaufmann: eine Einzellektion pro Arbeit;
+___________
+7
+
+Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 21. Dezember 2012).
+8
+Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 21. Dezember 2012).
+9
+Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 21. Dezember 2012).
+
+4
+
+10.1213
 e) Betreuung der Inderdisziplinären Arbeit im M Profil Kauffrau/Kaufmann:
 fünf Einzellektionen pro Arbeit;
 f) Für die Arbeit als Korrektorin bzw. Korrektor bei der Inderdisziplinären
 Arbeit im M Profil Kauffrau/Kaufmann: zwei Einzellektionen pro Arbeit.
 2 Die Schulkommission regelt die Entschädigung für die Mitarbeit im Qualifikationsverfahren, wenn sie umfangmässig den Auftrag gemäss Reglement
-über den beruflichen Auftrag der kantonalen Lehrpersonen 5 übersteigt.
+über den beruflichen Auftrag der kantonalen Lehrpersonen 10 übersteigt.
+Artikel 12a 11 Entschädigung für Kursleitungen im Rahmen der Erwachsenenbildung
+1 Die Entschädigungen für Kursleitungen im Rahmen der Erwachsenenbil-
+
+dung betragen pro Lektion:
+a) für Kurse mit 1 bis 4 Teilnehmenden generell 43 Franken;
+b) für die übrigen Kurse:
+- für Kursleitungen mit Ausbildung auf Stufe SVEB III, pädagogischer
+Ausbildung, Diplom als Fachlehrperson 82 Franken;
+- für Kursleitungen mit Ausbildung auf Stufe SVEB I 60 Franken.
+2 Zu den Ansätzen nach Absatz 1 wird eine Entschädigung für den Ferienanspruch und der 13. Monatslohn hinzugerechnet. Die Ansätze entsprechen
+dem Indexstand der Konsumentenpreise von 100 Punkten gemäss dem
+Landesindex der Konsumentenpreise per 1. Mai 1993. Die Ansätze werden
+jährlich der Teuerung so angepasst, wie der Regierungsrat das für die kantonalen Angestellten beschliesst.
 4. Abschnitt:
 
 Weiterbildung
@@ -266,25 +312,27 @@ Zweck
 1 Die Weiterbildung unterstützt die Lehrperson während der ganzen Dauer
 
 ihrer Berufstätigkeit, um ihre Fach-, Sozial- und Selbstkompetenz im Hinblick auf die Berufsausübung zu erhalten und zu erweitern.
+2 Sie fördert die Fähigkeit der Lehrperson, Neuerungen in der Schule umzusetzen und mit Lehrpersonen, Schulleitung, Erziehungsberechtigten und
+weiteren Ausbildungspartnern zusammenzuarbeiten.
+
 ___________
-5
+10
 
 RB 10.1219
+Eingefügt durch RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 21. Dezember 2012).
+11
 
-4
+5
 
 10.1213
-2 Sie fördert die Fähigkeit der Lehrperson, Neuerungen in der Schule umzu-
-
-setzen und mit Lehrpersonen, Schulleitung, Erziehungsberechtigten und
-weiteren Ausbildungspartnern zusammenzuarbeiten.
 Artikel 14
 
 Umfang und Art
 
 1 Der Umfang der schulinternen und individuellen Weiterbildung richtet sich
 
-nach dem Reglement über den beruflichen Auftrag der kantonalen Lehrpersonen 6 .
+nach dem Reglement über den beruflichen Auftrag der kantonalen Lehrpersonen 12 .
 2 Die Art und der konkrete Umfang der individuellen Weiterbildung werden
 im Gespräch zwischen Lehrperson und Schulleitung festgelegt. In diesem
 Rahmen und im Rahmen des entsprechenden Schulbudgets trägt der Kanton die Kosten der Weiterbildung.
@@ -316,15 +364,6 @@ Hochschule oder eines anderen Anbieters, oder
 b) aus einem individuellen, bewilligungspflichtigen Projekt.
 2 Ausgeschlossen sind Projekte, die auf eine andere schulische Funktion
 oder auf eine nicht schulische Tätigkeit vorbereiten oder dem Zweck gemäss Artikel 15 Absatz 3 nicht genügen.
-
-___________
-6
-
-RB 10.1219
-
-5
-
-10.1213
 Artikel 17
 
 c) Voraussetzungen
@@ -334,9 +373,21 @@ c) Voraussetzungen
 sind frühestens nach zehn Dienstjahren an einer
 kantonalen Schule im Kanton Uri möglich.
 2 Sie setzen die Bewilligung durch die zuständige Schulkommission voraus.
-3 Gesuche um Kostenübernahme müssen die persönliche Motivation, die
+
+___________
+12
+
+6
+
+RB 10.1219
+
+10.1213
+3 Gesuche
+
+um Kostenübernahme müssen die persönliche Motivation, die
 Zielsetzungen, die inhaltlichen Schwerpunkte, den gewünschten Zeitraum
 und ein Budget enthalten.
+
 Artikel 18
 
 d) Kosten und Kostenbeteiligung
@@ -355,7 +406,7 @@ Artikel 19
 
 Aufhebung bisherigen Rechts
 
-Das Personalreglement vom 19. Dezember 2000 für die kantonalen Lehrpersonen (PRL) 7 wird aufgehoben.
+Das Personalreglement vom 19. Dezember 2000 für die kantonalen Lehrpersonen (PRL) 13 wird aufgehoben.
 Artikel 20
 
 Inkrafttreten
@@ -369,65 +420,129 @@ Anhang
 Einreihung von Lehrpersonen in eine Lohnklasse
 
 ___________
-7
+13
 
 RB 10.1213
 
-6
+7
 
 10.1213
 Anhang
-Einreihung von Lehrpersonen in eine Lohnklasse nach Artikel 7
+Einreihung von Lehrpersonen in eine Lohnklasse nach Artikel 7 14
 Klasse
 
 Kantonale Mittelschule
 
+Kantonale Berufsfachschule
+
 7
 
-- Hochschulabschluss und Diplom für - Abgeschlossener Hochschulausbildung (Bachelor/Master) im Fachbedas höhere Lehramt oder eine andereich und Diplomabschluss EHB
-re fachliche und pädagogische Aus(früher SIBP) oder Diplom für das
-bildung mit gleichem Niveau
+- Lehrperson mit Hochschulabschluss
+(Lizenziat, Master of Arts oder
+Science oder gleichwertige Ausbildung) und Diplom für das höhere
+Lehramt oder einer anderen fachlichen und pädagogischen Ausbildung
+mit gleichem Niveau
+
+Lehrperson mit
+
 - Schulmusikdiplom II
-höhere Lehramt oder eine andere
 - Sportlehrdiplom II
-fachliche und pädagogische Ausbil- Lehrperson für Zeichnen mit Abdung mit gleichem Niveau
+
+6
+
+- Hochschulabschluss (Lizenziat,
+Master of Arts oder Science oder
+gleichwertige Ausbildung) und
+Diplomabschluss EHB (früher SIBP)
+oder Diplom für das höhere Lehramt
+oder einer anderen fachlichen und
+pädagogischen Ausbildung mit
+gleichem Niveau
+
+- Lehrperson für Zeichnen mit Abschluss für das höhere Lehramt
+
 - Sportlehrdiplom II
-schluss für das höhere Lehramt
-- Lehrperson mit abgeschlossener - Abgeschlossene Hochschulausbildung (Master) ohne DiplomabHochschulausbildung (Master) ohne
-schluss EHB
-Diplom für das höhere Lehramt
+
+- Lehrperson mit Hochschulabschluss
+(Lizenziat, Master of Arts oder
+Science oder gleichwertige Ausbildung) ohne Diplom für das höhere
+Lehramt
+
+- Lehrperson mit Hochschulabschluss
+(Lizenziat, Master of Arts oder
+Science oder gleichwertige Ausbildung) ohne Diplomabschluss EHB
+
+- Lehrperson mit Hochschulabschluss
+(Stufe Bachelor) und Diplomabschluss EHB oder eine andere
+pädagogische Ausbildung mit
+gleichem Niveau
+
+- Lehrperson mit Hochschulabschluss
+(Stufe Bachelor) und Diplomabschluss EHB oder eine andere
+pädagogische Ausbildung mit
+gleichem Niveau
 - Sportlehrperson ESSM
 - Lehrperson mit höherer Fachprüfung und Diplomabschluss EHB
 - Lehrpersonen mit Abschluss für die
 Sekundarstufe I und einer fachspezifischen Zusatzausbildung
-- Lehrperson mit Abschluss für die - Lehrperson mit Abschluss für die
-Sekundarstufe I
-Sekundarstufe I
-- Musiklehrperson mit Schulmusikdip- - Lehrperson mit höherer Fachprüfung und langjähriger Berufserfahlom I
-- Sportlehrperson ESSM (Unterricht 1.
-rung, ergänzt durch Didaktikkurse
-- Sportlehrperson I
-bis 3. Klasse)
-- Lehrperson für Zeichnen und Werken mit Abschluss nur für diese Fächer
-- Sportlehrperson I
-- Lehrpersonen mit höherer Fachprüfung, ergänzt durch Didaktikkurse
-- Lehrperson mit Abschluss für die
-Primarschulstufe und einer fachspezifischen Zusatzausbildung
-- Lehrperson für technisches Gestal- - übrige Lehrpersonen
-ten und Hauswirtschaft, welche beide Diplome besitzt.
-- Lehrperson technisches Gestalten
-- Lehrperson Hauswirtschaft
-
-6
 
 5
 
+- Lehrperson mit Abschluss für die
+Sekundarstufe I (Master)
+
+- Lehrperson mit Abschluss für die
+Sekundarstufe I (Master)
+
+- Musiklehrperson mit Schulmusikdiplom I
+
+- Lehrperson mit höherer Fachprüfung und langjähriger Berufserfahrung, ergänzt durch Didaktikkurse
+
+- Sportlehrperson ESSM
+(Unterricht 1. bis 3. Klasse)
+
+- Sportlehrperson I
+
+- Lehrperson für Zeichnen und Werken mit Abschluss nur für diese
+Fächer
+- Sportlehrperson I
+
+___________
+14
+
+Fassung gemäss RRB vom 11. Dezember 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 21. Dezember 2012).
+
+8
+
+10.1213
+Klasse
+
+Kantonale Mittelschule
+
 4
+
+Kantonale Berufsfachschule
+- Lehrpersonen mit höherer Fachprüfung, ergänzt durch Didaktikkurse
+- Lehrperson mit Abschluss für die
+Primarschulstufe und einer fachspezifischen Zusatzausbildung
 
 3
 
+- Lehrperson in Ausbildung mit Abschluss auf Bachelorstufe
+- Lehrperson für technisches Gestalten und Hauswirtschaft, welche
+beide Diplome besitzt.
+
 2
 
-Kantonale Berufsfachschule
+- Lehrperson in Ausbildung
 
-7
+- übrige Lehrpersonen
+- Lehrperson in Ausbildung mit Abschluss auf Bachelorstufe
+
+- Lehrperson in Ausbildung
+
+- Lehrperson technisches Gestalten
+- Lehrperson Hauswirtschaft
+
+9
