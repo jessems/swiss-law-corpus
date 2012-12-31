@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2012-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20121112/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20121112-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,9 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 12
-
-novembre 2012)
+du 29 novembre 2002 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -204,17 +202,14 @@ Art. 12
 
 Modification du droit en vigueur
 
+Les ordonnances mentionnées ci-après sont modifiées comme suit:
 ...9
 Art. 13
 
 Disposition transitoire
 
 Un certificat suisse est également confirmé par les autorités douanières si les diamants bruts se trouvaient en Suisse avant le 1er janvier 2003.
-Art. 14
 
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2003.
 7
 8
 9
@@ -228,9 +223,19 @@ Les mod. peuvent être consultées au RO 2002 4357.
 3
 
 946.231.11
+Art. 14
 
 Commerce extérieur
 
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2003.
+
+4
+
+Diamants bruts
+
+946.231.11
 Annexe10
 (art. 2, let. b)
 
@@ -290,14 +295,20 @@ Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
 10
 
-4
-
-Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200). Mise à
-jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
+Nouvelle teneur selon le ch. I de l’O du DEFR du 20 mai 2003 (RO 2003 1200). Mise à
+jour selon le ch. I des O du DEFR du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
 (RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075),
-du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juillet 2004
+du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juil. 2004
 (RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699),
 du 28 nov. 2006 (RO 2006 4865), du 19 fév. 2007 (RO 2007 509), du 24 mai 2007
 (RO 2007 2423), du 28 août 2007 (RO 2007 4155), du 11 déc. 2007 (RO 2007 6877), du
 27 janv. 2009 (RO 2009 489), du 30 janv. 2012 (RO 2012 613) et du 26 oct. 2012, en
 vigueur depuis le 12 nov. 2012 (RO 2012 5835).
+
+5
+
+946.231.11
+
+6
+
+Commerce extérieur
