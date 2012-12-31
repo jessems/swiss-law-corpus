@@ -1,368 +1,303 @@
 ---
 jurisdiction: "GR"
 number: "500.900"
-title: "Gesetz über die Organisation der Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch behinderte Menschen des Kantons Graubünden"
+title: "Gesetz über die Psychiatrischen Dienste Graubünden"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/45644/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/45653/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
 format: "pdf"
 ---
 
 500.900
 
-Legge sull’organizzazione dei servizi psichiatrici e
-dei pensionati cantonali per persone portatrici di
-handicap psichici del Cantone dei Grigioni (Legge
-sull’organizzazione della psichiatria)
-accettata dal Popolo il 10 giugno 2001 1)
+Legge sui Servizi psichiatrici dei Grigioni
+del 23 ottobre 2012 (stato 1 gennaio 2013)
 
-I.
+Il Gran Consiglio del Cantone dei Grigioni 1),
+visto l'art. 87 della Costituzione cantonale2),
+visto il messaggio del Governo del 3 luglio 20123),
+decide:
 
-Disposizioni generali
-
+1. Disposizioni generali
 Art. 1
-La presente legge disciplina la forma giuridica, i compiti e Oggetto
-l’organizzazione dei servizi psichiatrici e dei pensionati per persone portatrici di handicap psichici del Cantone.
+Oggetto
+1
+La presente legge disciplina la forma giuridica, i compiti e l'organizzazione dei
+Servizi psichiatrici dei Grigioni.
 Art. 2
-Con la denominazione “Servizi psichiatrici Grigioni” nasce un istituto Forma giuridica,
-denominazione e
-autonomo del diritto pubblico cantonale con sede a Coira.
-sede
+Forma giuridica, denominazione e sede
+1
+La denominazione "Servizi psichiatrici dei Grigioni" è riferita a un istituto autonomo di diritto pubblico cantonale con sede a Coira.
 Art. 3
+Mandato
 1
-I Servizi psichiatrici Grigioni garantiscono l’approvvigionamento psi- Compiti
-chiatrico degli adulti nel Cantone dei Grigioni per quanto riguarda le cure
-con ospedalizzazione, semiospedalizzazione e a titolo complementare le
-cure ambulatoriali nonché nel settore dei pensionati e dei laboratori per
-persone portatrici di handicap psichici. Essi offrono posti di formazione e
-di perfezionamento per medici assistenti, per professioni legate all’igiene
-pubblica e alla cura degli ammalati, per altre professioni del campo sanitario come pure per professioni sociopedagogiche.
+I Servizi psichiatrici dei Grigioni garantiscono un'assistenza psichiatrica sicura, efficace, riferita ai pazienti, moderna ed efficiente per adulti e, in via sussidiaria per
+adolescenti e bambini nel Cantone, a livello stazionario e, in via complementare, a
+livello ambulatoriale, con pari opportunità di accedere alle prestazioni.
 2
-I Servizi psichiatrici Grigioni possono essere incaricati di assolvere altri
-compiti.
-3
-I dettagli dell’offerta di prestazioni sono regolati dal Governo nel quadro
-di un mandato di prestazione.
-Art. 4
-I Servizi psichiatrici Grigioni sono autonomi nella propria organizza- Organizzazione,
-gestione
-zione e gestione aziendale.
-aziendale e
-1
+A questo scopo gestiscono cliniche psichiatriche, posti abitativi, lavorativi e in
+strutture diurne protetti per persone con disabilità psichica e forniscono un servizio
+di consulenza destinato agli ospedali pubblici del Cantone.
 
-contabile
+1)
+2)
+3)
 
-1) M del 17 ott. 2000, 515; PGC 2000/2001, 597
+PGC 2012/2013, 250
+CSC 110.100
+pagina 535
 
-1.1.2007
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 500.900
-
-Legge sull'organizzazione della psichiatria
-Essi tengono un conto annuale e una contabilità consolidata. A tal proposito essi si avvalgono dei principi del rendiconto regolare e tengono conto
-degli standard riconosciuti per la contabilità consolidata.
 3
-Il campo d’applicazione della legge sulla gestione finanziaria si limita ai
-principi della conformità alla legge, della parsimonia, dell’economicità,
-dell’efficacia e del finanziamento nonché del rendiconto regolare.
-2
 
-Libertà
-imprenditoriale
-
-Pensionati e
-laboratori
-
-Art. 5
+Essi offrono posti di formazione e di perfezionamento professionale per medici assistenti, per professioni legate alle cure infermieristico-sanitarie, per altre professioni
+sanitarie, come pure per professioni sociopedagogiche.
+4
+Ai Servizi psichiatrici dei Grigioni possono essere affidati altri compiti.
+5
+Il Governo fissa in accordo con i Servizi psichiatrici dei Grigioni gli obiettivi del
+proprietario.
+Art. 4
+Libertà imprenditoriale
 1
-I Servizi psichiatrici Grigioni sono liberi nella propria attività imprenditoriale, per quanto ciò sia conciliabile con i compiti e il mandato di prestazione.
+I Servizi psichiatrici dei Grigioni sono liberi nella propria attività imprenditoriale,
+per quanto ciò sia conciliabile con il loro mandato e gli obiettivi del proprietario.
 2
 Essi possono segnatamente:
-a) fornire prestazioni di servizio in tutti i settori a favore di terzi;
-b) collaborare con altri fornitori di prestazioni e gestire congiuntamente
-aziende di servizi,
-c) partecipare, con il consenso del Governo, ad aziende.
+a)
+fornire servizi per terzi;
+b)
+collaborare con altri fornitori di prestazioni e gestire congiuntamente aziende
+di servizi,
+c)
+partecipare, con il consenso del Governo, ad aziende.
+Art. 5
+Responsabilità
+1
+Il Cantone non risponde per gli impegni assunti dai Servizi psichiatrici dei Grigioni.
+
+2. Organizzazione
 Art. 6
+Organizzazione, gestione aziendale e contabile
 1
-I pensionati e i laboratori hanno una contabilità propria.
+I Servizi psichiatrici dei Grigioni sono autonomi nella propria organizzazione e gestione aziendale.
 2
-La resa dei conti si conforma alle prescrizioni della legislazione federale
-sull’assicurazione invalidità e della legislazione cantonale sulle persone
-portatrici di handicap.
-3
-I pensionati e i laboratori devono essere gestiti all’insegna dell’utilità
-pubblica. Eventuali eccedenze di utile devono essere utilizzate alla stregua
-di mezzi finanziari a destinazione vincolata.
-
-II.
-Organi
-
-Commissione
-amministrativa
-1. Composizione
-e nomina
-
-2
-
-Organi e personale
-
+La gestione contabile si conforma alle prescrizioni della legislazione in materia di
+assicurazione malattia, cura degli ammalati e integrazione dei disabili.
 Art. 7
-Sono organi dei Servizi psichiatrici Grigioni:
-a) la Commissione amministrativa,
-b) la Direzione,
-c) l’Ufficio di revisione.
-Art. 8
+Vigilanza
 1
-La Commissione amministrativa si compone di un massimo di sette
-membri.
+Il Governo è competente in particolare per:
+a)
+la nomina dei membri del Consiglio d'amministrazione e per la designazione
+del presidente e del vicepresidente;
+b)
+la nomina dell'ufficio di revisione;
+c)
+l'approvazione del rapporto annuale e del conto annuale;
+d)
+la rimunerazione del Consiglio d'amministrazione.
 2
-Il Governo nomina i membri e designa la o il Presidente.
-3
-Il mandato dura quattro anni.
-4
-I membri sono rieleggibili.
-
-1.1.2007
-
-Legge sull'organizzazione della psichiatria
+Il rapporto annuale e il conto annuale devono essere resi noti al Gran Consiglio.
+Art. 8
+Organi
+1
+Gli organi dei Servizi psichiatrici dei Grigioni sono:
+a)
+il Consiglio d'amministrazione;
+2
 
 500.900
+b)
+c)
+
+la direzione;
+l'ufficio di revisione.
 
 Art. 9
+Consiglio d'amministrazione
 1
-La Commissione amministrativa è competente per la gestione aziendale 2. Compiti
-strategica.
+Il Consiglio d'amministrazione conta tra cinque e sette membri.
 2
-Essa ha in particolare i seguenti compiti:
-a) vigilare sulla gestione aziendale operata dalla Direzione;
-b) deliberare in merito all’orientamento strategico;
-c) emanare il regolamento organizzativo;
-d) approvare il preventivo;
-e) votare, all’attenzione del Governo, il conto annuale e il rapporto annuale;
-f) nominare la Direzione.
+Gli competono in particolare gli affari seguenti:
+a)
+la gestione strategica dei Servizi psichiatrici dei Grigioni;
+b)
+la nomina e la destituzione, nonché la determinazione della retribuzione della
+direzione e dei responsabili delle unità aziendali;
+c)
+la vigilanza sulla direzione;
+d)
+l'approvazione del preventivo e il licenziamento del rapporto annuale e del
+conto annuale a destinazione del Governo;
+e)
+l'emanazione di direttive complementari alla legge sul personale;
+f)
+l'emanazione di disposizioni sull'organizzazione e sull'esercizio dei Servizi
+psichiatrici dei Grigioni;
+g)
+l'emanazione di disposizioni complementari alla legge sui Servizi psichiatrici
+dei Grigioni.
 Art. 10
-La Direzione è competente per la gestione aziendale operativa.
-
 Direzione
-
+1
+Alla direzione compete la gestione operativa dei Servizi psichiatrici dei Grigioni e
+la loro rappresentanza nei confronti di terzi.
+2
+Essa è competente per tutti gli affari che non sono delegati a un altro organo.
 Art. 11
+Ufficio di revisione
 1
-L’Ufficio di revisione verifica la contabilità secondo i principi generali Ufficio di
-riconosciuti e ne riferisce al Governo e alla Commissione amministrativa. revisione
-2
-L’Ufficio di revisione è nominato dal Governo.
-Art. 12 1)
-I rapporti di lavoro sono di diritto pubblico e si conformano alla legge sul Personale
-rapporto di lavoro dei collaboratori del Cantone dei Grigioni (Legge sul 1. In generale
-personale, LCPers) 2).
-Art.
-12a 3)
+L'ufficio di revisione controlla se la contabilità e il conto annuale corrispondono ai
+requisiti legali e presenta rapporto al Consiglio d'amministrazione e al Governo.
+
+3. Decisioni in materia di diritto del personale
+Art. 12
+Impugnazione
 1
-Dinanzi alla Commissione amministrativa possono essere impugnate con 2. Impugnabilità
-di decisioni in
-ricorso amministrativo
-materia di diritto
-a) decisioni in materia di diritto del personale della presidenza della del personale
-Commissione amministrativa e dalla Direzione;
-b) decisioni in materia di diritto del personale per le quali è ammessa
-l'impugnazione dinanzi al Tribunale amministrativo.
+Decisioni in materia di diritto del personale prese dai responsabili di unità amministrative possono essere impugnate con ricorso amministrativo alla direzione.
 2
-Le decisioni in materia di diritto del personale del Presidente della
-Direzione, che non sono impugnabili dinanzi alla Commissione amministrativa, devono essere impugnate dinanzi alla presidenza della
-Commissione amministrativa.
-
-1) Testo giusta art. 71 n. 1 della legge sul personale, CSC 170.400; entrato in
-
-vigore il 1° gen. 2007
-2) CSC 170.400
-3) Introduzione giusta art. 71 n. 1 della legge sul personale, CSC 170.400; entrata
-
-in vigore il 1° gen. 2007
-1.1.2007
+Decisioni in materia di diritto del personale prese dalla direzione nei confronti dei
+responsabili di unità amministrative possono essere impugnate da questi ultimi presso il Consiglio d'amministrazione.
+3
+Il ricorso al Consiglio d'amministrazione contro decisioni in materia di diritto del
+personale prese dalla direzione è ammesso unicamente se è esclusa l'impugnazione
+al Tribunale amministrativo.
 
 3
 
 500.900
-
-Legge sull'organizzazione della psichiatria
-3
-Le decisioni in materia di diritto del personale degli altri collaboratori,
-che non sono impugnabili dinanzi alla Commissione amministrativa,
-devono essere impugnate in prima istanza dinanzi al Presidente della
-Direzione e in seconda istanza dinanzi alla presidenza della Commissione
-amministrativa.
-
-III.
-Governo
-
-Gran Consiglio
-
+4. Finanziamento
 Art. 13
-1
-Il Governo esercita, per il tramite del Dipartimento, la vigilanza sui Servizi psichiatrici Grigioni.
-2
-Il Governo approva il rapporto annuale e il conto annuale.
-Art. 14
-Il rapporto annuale e il conto annuale devono essere resi noti al Gran Consiglio.
-
-IV.
 Mezzi
+1
+I mezzi necessari all'adempimento dei compiti vengono in particolare procurati tramite:
+a)
+compensi per servizi;
+b)
+contributi degli assicuratori malattia e dei Cantoni conformemente alla legislazione in materia di assicurazione malattia e di cura degli ammalati;
+c)
+contributi dei Cantoni e partecipazione ai costi delle persone assistite, confor memente alla legislazione in materia di integrazione dei disabili;
+d)
+contributi del Cantone in qualità di ente responsabile dei Servizi psichiatrici
+dei Grigioni;
+e)
+capitale di dotazione;
+f)
+riserve;
+g)
+l'accensione di mutui e crediti;
+h)
+proventi dal patrimonio;
+i)
+contributi e donazioni di terzi.
+2
+I contributi conformemente al capoverso 1 lettera d sono calcolati in particolare
+sulla base di eventuali costi di utilizzazione delle infrastrutture non compensati attraverso gli indennizzi convenuti o fissati per prestazioni stazionarie e ambulatoriali
+conformemente alla legislazione sull'assicurazione malattia.
+Art. 14
+Capitale di dotazione
+1
+Il Cantone conferisce ai Servizi psichiatrici dei Grigioni un capitale di dotazione di
+al massimo dieci milioni di franchi.
+2
+Su proposta dei Servizi psichiatrici dei Grigioni, il Governo decide l'ammontare del
+capitale di dotazione necessario per una gestione aziendale economica. In caso di riduzione del capitale di dotazione, sull'importo rimborsato va versato un supplemento
+in base al capitale proprio.
+3
+Al capitale di dotazione vanno applicati interessi conformi al mercato.
+Art. 15
+Riserve
+1
+Gli utili annuali vanno attribuiti alle riserve quale copertura per perdite future e uti lizzati a destinazione vincolata per il settore dal quale sono stati generati.
 
-Sussidi cantonali
+5. Rapporti giuridici
+Art. 16
+Diritto applicabile
+1
+I rapporti giuridici fra i Servizi psichiatrici dei Grigioni e i propri utenti si confor mano alle disposizioni del diritto privato.
 
 4
 
-Vigilanza
-
-Finanziamento
-
-Art. 15
-1
-I mezzi necessari all’assolvimento dei compiti vengono in particolare
-reperiti tramite:
-a) indennizzi per prestazioni di servizio;
-b) sussidi del Cantone giusta la legislazione sull’assicurazione malattia,
-sulla cura degli ammalati e sulle persone portatrici di handicap;
-c) sussidi della Confederazione;
-d) sussidi del Cantone in qualità di ente responsabile dei Servizi psichiatrici Grigioni;
-e) l‘accensione di mutui e crediti;
-f) proventi dal patrimonio;
-g) contributi e donazioni per mano di terzi.
-2
-Gli immobili necessari all’adempimento dei compiti sono messi a disposizione dal Cantone dietro pagamento di pigioni.
-Art. 16
-Il Cantone versa ai Servizi psichiatrici Grigioni sussidi nella misura dei
-crediti autorizzati. Esso può accordare i sussidi ordinari e quelli ai costi
-residui del conto d’esercizio in senso ampliato anche quali forfait commisurati alle prestazioni.
-2
-Il Governo emana delle istruzioni, in particolare in relazione alla procedura di allestimento del bilancio preventivo, all’assunzione di fondi in
-prestito, al versamento di anticipi e all’utilizzazione di eventuali eccedenze di utile.
-1
-
-1.1.2007
-
-Legge sull'organizzazione della psichiatria
-
-V.
-
 500.900
-
-Rapporti giuridici
-
+6. Disposizioni finali
 Art. 17
+Diritto di superficie
 1
-I rapporti giuridici fra i Servizi psichiatrici Grigioni e i propri utenti si Rapporti giuridici
-conformano alle disposizioni del diritto privato.
+Il Cantone concede ai Servizi psichiatrici dei Grigioni un diritto di superficie per sé
+stante e permanente sui fondi delle cliniche psichiatriche Waldhaus e Beverin, dei
+centri abitativi e occupazionali Montalin e Rothenbrunnen, nonché dei laboratori
+protetti di Coira e Rothenbrunnen necessari per adempiere il mandato loro conferito.
+Il diritto di superficie viene costituito per la durata di 50 anni. Esso può essere prolungato dalle parti contraenti. Il diritto di superficie non va sottoposto a interessi.
 2
-La responsabilità dei Servizi psichiatrici Grigioni si conforma alla legge
-sulla responsabilità delle autorità, dei funzionari e delle corporazioni di
-diritto pubblico; la responsabilità viene estesa alla negligenza lieve.
-
-VI.
-
-Disposizioni finali
-
+Esso trasferisce in proprietà condizionata ai Servizi psichiatrici, senza diritto a in dennizzo, tutti gli edifici e gli impianti che si trovano sui fondi conformemente al
+capoverso 1 sotto forma di conferimento in natura.
+3
+Il Governo disciplina contrattualmente con i Servizi psichiatrici dei Grigioni le
+condizioni quadro del diritto di superficie e dell'utilizzo, nonché della manutenzione
+degli edifici e degli impianti, come pure la partecipazione del Cantone a un'eventuale vendita degli edifici e degli impianti.
 Art. 18
-Il Governo emana le necessarie disposizioni d’esecuzione.
-
-Disposizioni
-d’esecuzione
-
+Abrogazione del diritto previgente
+1
+Con l'entrata in vigore della presente legge è abrogata la legge sull'organizzazione
+dei servizi psichiatrici e dei pensionati cantonali per persone portatrici di handicap
+psichici del Cantone dei Grigioni del 10 giugno 2001.
 Art. 19
-Al momento dell’entrata in vigore della legge il Governo adotta tutte le Costituzione
-misure necessarie alla conversione delle Cliniche psichiatriche cantonali
-Waldhaus e Beverin, dei pensionati e laboratori cantonali e dell’Azienda
-agricola Waldhaus nei Servizi psichiatrici Grigioni. Il Governo è legittimato a compiere tutti gli atti giuridici in relazione con suddetta conversione.
-Art. 20
-Con l’entrata in vigore della legge i Servizi psichiatrici Grigioni Personalità
-giuridica
-ottengono personalità giuridica.
-Art. 21
+Referendum, entrata in vigore
 1
-Con l’entrata in vigore della legge i Servizi psichiatrici Grigioni assu- Futura
-mono come valori contabili gli attivi e i passivi delle Cliniche psichiatri- amministrazione
-degli attivi e dei
-che cantonali Waldhaus e Beverin, dei pensionati e laboratori cantonali passivi
-per persone portatrici di handicap psichici e dell’Azienda agricola
-Waldhaus ad eccezione degli immobili.
+La presente legge è soggetta a referendum facoltativo 1).
 2
-Qualora i Servizi psichiatrici Grigioni non gestiscano più di propria
-mano singoli campi d’attività, i relativi attivi e passivi tornano al Cantone.
-Art. 22
-1
-In qualità di datore di lavoro i Servizi psichiatrici Grigioni rilevano la Prosieguo e
-dei
-gestione dei rapporti di servizio esistenti. I rapporti di servizio devono es- adeguamento
-rapporti giuridici
-sere riformulati in virtù delle nuove disposizioni al più tardi un anno dopo
-l’entrata in vigore della presente legge.
-2
-I Servizi psichiatrici Grigioni assumono i rapporti contrattuali concernenti le Cliniche psichiatriche cantonali Waldhaus e Beverin, i pensionati
+Il Governo stabilisce la data dell'entrata in vigore 2) della presente legge.
 
-1.1.2007
+1)
+2)
+
+Il termine di referendum è scaduto inutilizzato il 30 gennaio 2013
+Posta in vigore con DG dell'11 febbraio 2013 con effetto retroattivo al 1° gennaio 2013
 
 5
 
 500.900
 
-Legge sull'organizzazione della psichiatria
-e i laboratori cantonali e l’Azienda agricola Waldhaus e i diritti e i doveri
-nei confronti di terzi legittimati da suddetti contratti.
-3
-Alle decisioni emanate prima dell’entrata in vigore della presente legge e
-alle procedure pendenti è applicabile il diritto previgente.
-
-Modifica di atti
-legislativi
-
-Art. 23
-La seguente legge è modificata come segue:
-Legge sulla promozione della cura degli ammalati (Legge sulla
-cura degli ammalati) 1)
-Art. 2
-Il Cantone mantiene le cliniche psichiatriche, i pensionati e i laboratori per persone portatrici di handicap psichici nonché la Clinica
-Fontana di Coira, vale a dire gli istituti necessari
-all’approvvigionamento ospedaliero. La direzione aziendale delle
-cliniche psichiatriche, dei pensionati e laboratori è delegata ai Servizi psichiatrici Grigioni che sono strutturati alla stregua di un
-istituto di diritto pubblico.
-Art. 12 cpv. 2
-2
-Per quanto concerne le spese riconosciute di attrezzatura, il
-Cantone versa a tutti gli ospedali un sussidio del 50 percento,
-all’ospedale regionale con compiti sopraregionali l’80 percento
-per attrezzature sopraregionali, all’ospedale centrale il 90 percento
-per attrezzature puramente di centro e ai Servizi psichiatrici
-Grigioni un sussidio del 100 percento.
-Art. 18 cpv. 1 lett. c
-Il Cantone prende a suo carico le seguenti quote percentuali del
-disavanzo del conto d’esercizio in senso ristretto:
-c)
-Servizi psichiatrici Grigioni 100 percento.
-Art. 45
-Il Cantone si assume a titolo di sussidio d’esercizio il 100
-percento del disavanzo del conto d’esercizio in senso ristretto. Gli
-articoli 16 e 17 capoverso 1 fanno stato per analogia.
-
-1) CSC 506.000
+Tabella modifiche - Secondo decisione
+Decisione
+23.10.2012
 
 6
 
-1.1.2007
+Entrata in vigore
+01.01.2013
 
-Legge sull'organizzazione della psichiatria
+Elemento
+atto normativo
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
 
 500.900
 
-Art. 24
-La presente legge è posta in vigore 1) dal Governo dopo l’accettazione da Entrata in vigore
-parte del Popolo.
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
 
-1) Posta in vigore per il 1° gen. 2002 con DG del 18 giu. 2001. L’art. 12 è escluso
+Decisione
+23.10.2012
 
-dall’entrata in vigore.
-1.1.2007
+Entrata in vigore
+01.01.2013
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
 
 7
