@@ -4,27 +4,29 @@ sr: "412.101.220.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/127"
 title: "Ordonnance du SEFRI du 7 décembre 2004 sur la formation professionnelle initiale de spécialiste en restauration"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/127/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-127-20050101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/127/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-127-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
+Ordonnance du SEFRI1
 sur la formation professionnelle initiale
-spécialiste en restauration1
+spécialiste en restauration2
 
 412.101.220.06
 
-du 7 décembre 2004 (Etat le 22 février 2005)
+du 7 décembre 2004 (Etat le 1er janvier 2013)
 
 Entrée en vigueur le 1er janvier 2005
 
 1
+2
 
-La présente ordonnance n’est publiée ni au RO, ni au RS. Elle peut être obtenue auprès de
-l’Office fédéral des constructions et de la logistique, Vente des publications
-fédérales, 3003 Berne, www.bundespublikationen.ch. Le texte paraît sur Internet à
-l’adresse www.bbt.admin.ch (voir RO 2005 1035).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Cette O n’est publiée ni au RO ni au RS (RO 2005 1035). Commande du texte actuel:
+Office fédéral des constructions et de la logistique, Vente des publications fédérales,
+3003 Berne, www.publicationsfederales.ch. Téléchargement: www.sbfi.admin.ch.
 
 1
 
@@ -32,4 +34,4 @@ l’adresse www.bbt.admin.ch (voir RO 2005 1035).
 
 2
 
-Formation spéciale
+Formation professionnelle
