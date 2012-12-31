@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/103"
 title: "Vereinbarung in Form eines Notenaustauschs vom 31. Januar 2003 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik (mit Anlage und Anhängen)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,13 @@ Originaltext
 Vereinbarung
 in Form eines Notenaustauschs vom 31. Januar 2003
 zwischen der Schweizerischen Eidgenossenschaft und dem
-Fürstentum Liechtenstein zur Regelung der Beteilung
+Fürstentum Liechtenstein zur Regelung der Beteiligung
 Liechtensteins an Markt- und Preisstützungsmassnahmen
 der schweizerischen Landwirtschaftspolitik
 Von der Bundesversammlung genehmigt am 11. Dezember 20031
 In Kraft getreten durch Notenaustausch am 23. Dezember 2003
 
-(Stand am 1. Januar 2011)
+(Stand am 1. Januar 2013)
 
 Botschaft des
 Fürstentums Liechtenstein
@@ -97,17 +97,15 @@ Beitragsverfügungen sowie die Weiterleitung an die zuständigen schweizerischen
 
 b)
 
-die Auszahlung allfälliger Beiträge an liechtensteinische Antragsteller
-erfolgt direkt durch das Bundesamt für Landwirtschaft;
+die Auszahlung allfälliger Beiträge an liechtensteinische Antragsteller erfolgt direkt durch das Bundesamt für Landwirtschaft;
 
 c)
 
 die zuständigen Behörden und die beauftragten Stellen gewähren sich
-Zugriff auf Daten, soweit dies für den Vollzug dieser Vereinbarung
-erforderlich ist.
+Zugriff auf Daten, soweit dies für den Vollzug dieser Vereinbarung erforderlich ist.
 
-Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
-Landwirtschaftspolitik - Vereinb. mit Liechtenstein
+Beteiligung an Markt- und Preisstützungsmassnahmen der schweizerischen
+Landwirtschaftspolitik. Vereinb. mit Liechtenstein
 
 0.916.051.41
 
@@ -194,8 +192,8 @@ Fassung gemäss Notenaustausch vom 30. Nov. 2011, in Kraft seit 1. Jan. 2011
 Fassung gemäss Notenaustausch vom 30. Nov. 2011, in Kraft seit 1. Jan. 2011
 (AS 2011 6541).
 
-Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
-Landwirtschaftspolitik - Vereinb. mit Liechtenstein
+Beteiligung an Markt- und Preisstützungsmassnahmen der schweizerischen
+Landwirtschaftspolitik. Vereinb. mit Liechtenstein
 
 0.916.051.41
 
@@ -269,8 +267,8 @@ Gerne benützt das Departement auch diesen Anlass, um die Botschaft des Fürsten
 
 6
 
-Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
-Landwirtschaftspolitik - Vereinb. mit Liechtenstein
+Beteiligung an Markt- und Preisstützungsmassnahmen der schweizerischen
+Landwirtschaftspolitik. Vereinb. mit Liechtenstein
 
 0.916.051.41
 
@@ -326,14 +324,14 @@ Kartoffeln (Kartoffelverordnung)
 1999 77
 
 anwendbar sind Art. 4–17
-1999 415
-
 916.131.11
 
 Verordnung vom 7. Dezember 1998 über die
 Marktentlastungsmassnahmen bei Steinobst
 und die Verwertung von Kernobst
 (Verordnung über die Massnahmen bei Obst)
+
+1999 415
 
 916.151
 
@@ -361,11 +359,29 @@ die Gewährung von Beiträgen in der Tierzucht
 
 916.310.51
 
-Verordnung des EVD vom 7. Dezember 1998 über
+Verordnung des EVD7 vom 7. Dezember 1998 über
 die Höhe der Exportbeiträge für Zuchtvieh
 
 1999 45
 2002 2681
+
+7
+
+8
+
+Heute: des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)
+(siehe AS 2012 3631).
+
+Beteiligung an Markt- und Preisstützungsmassnahmen der schweizerischen
+Landwirtschaftspolitik. Vereinb. mit Liechtenstein
+
+0.916.051.41
+
+SR Nr.
+
+Titel des Erlasses
+
+BS/AS
 
 916.341
 
@@ -376,20 +392,6 @@ Schlachtvieh- und Fleischmarkt (Schlachtviehverordnung, SV)
 2001 314
 
 anwendbar sind Art. 7–13
-
-8
-
-Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
-Landwirtschaftspolitik - Vereinb. mit Liechtenstein
-
-0.916.051.41
-
-SR Nr.
-
-Titel des Erlasses
-
-BS/AS
-
 916.350.2
 
 Verordnung vom 7. Dezember 1998 über Zielpreis,
@@ -404,7 +406,7 @@ Zulagen und Beihilfen im Milchbereich
 
 916.350.21
 
-Verordnung des EVD vom 7. Dezember 1998
+Verordnung des EVD8 vom 7. Dezember 1998
 über die Höhe der Beihilfen für Milchprodukte
 sowie über Vorschriften für den Buttersektor
 und die Einfuhr von Vollmilchpulver
@@ -447,16 +449,21 @@ anwendbar sind Art. 12, 38–40, 166 Abs. 1 und 2,
 Bst. b, Abs. 4 und 5, Art. 174–176, 178 Abs. 1–3, 180,
 181 Abs. 1 und 2, 183 und 187 Abs. 2 und 3
 
+8
+
+Heute: des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)
+(siehe AS 2012 3631).
+
 9
 
 0.916.051.41
 
 Landwirtschaft
 
-Anhang7
+Anhang9
 Rubrik/Bezeichnung
 
-Liechten-steinischer
+Liechtensteinischer
 Beteiligungsansatz
 in Prozent
 
@@ -517,21 +524,21 @@ Viehwirtschaft
 100
 40
 
-7
+9
 
 10
 
 Bereinigt gemäss Notenaustausch vom 30. Nov. 2011, in Kraft seit 1. Jan. 2011
 (AS 2011 6541).
 
-Beteilung an Markt- und Preisstützungsmassnahmen der schweizerischen
-Landwirtschaftspolitik - Vereinb. mit Liechtenstein
+Beteiligung an Markt- und Preisstützungsmassnahmen der schweizerischen
+Landwirtschaftspolitik. Vereinb. mit Liechtenstein
 
 0.916.051.41
 
 Rubrik/Bezeichnung
 
-Liechten-steinischer
+Liechtensteinischer
 Beteiligungsansatz
 in Prozent
 
