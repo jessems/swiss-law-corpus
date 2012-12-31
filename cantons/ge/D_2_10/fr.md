@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 2 10"
 title: "Loi sur la caisse publique de prêts sur gages"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178356/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/178357/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31697"
 format: "pdf"
 ---
@@ -53,8 +53,8 @@ dépréciation éventuelle.
 5 Les reconnaissances sont nominatives; elles ne peuvent être cédées qu’avec l’autorisation de la caisse et pour des cas nettement motivés.
 Art. 7 Vente aux enchères
 1 La vente des gages non retirés dans les délais indiqués sur les reconnaissances se fait aux enchères publiques, en conformité avec les dispositions spéciales de la loi d'application
-du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, et d'après un état sommaire rendu exécutoire sans frais par une simple ordonnance du président du
-Tribunal civil.(2)
+du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, et d'après un état sommaire rendu exécutoire sans frais par une simple ordonnance du président du
+Tribunal civil.(3)
 2 Cette ordonnance et les numéros des reconnaissances sont publiés à deux reprises dans la Feuille d’avis officielle.
 3 La vente ne peut avoir lieu que huit jours après la seconde de ces publications.
 4 Les valeurs cotées (pièces, lingots, papiers-valeurs) peuvent être réalisées en banque; les bijoux détériorés ou de faible valeur peuvent être vendus à la fonte. Ces opérations ne
@@ -150,10 +150,13 @@ Entrée en vigueur
 
 17.11.2006
 28.11.2010
+11.10.2012
 
 27.01.2007
 01.01.2011
+01.01.2013
 
 Modifications :
 1. n.t. : 20
 2. n.t. : 7/1
+3. n.t. : 7/1
