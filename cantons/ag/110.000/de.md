@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2012-09-23"
-source: "https://www.lexfind.ch/tolv/123/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Aargau
-Vom 25. Juni 1980 (Stand 23. September 2012)
+Vom 25. Juni 1980 (Stand 1. Januar 2013)
 
 Das Aargauer Volk,
 in der Absicht,
@@ -238,6 +238,7 @@ Gemeinwesen vollen Ersatz des Schadens und allenfalls Genugtuung.
 § 24
 p) Verbot rückwirkender Erlasse
 Die Rückwirkung von Erlassen ist unzulässig, wenn sie zu einer unverhältnismässigen Belastung führt.
+
 1
 
 3. Die öffentlichen Aufgaben
@@ -610,7 +611,8 @@ gemischtwirtschaftlichen und privaten Unternehmungen beteiligen.
 § 59
 Stimmrecht
 1
-Stimmberechtigt sind alle Schweizer Bürgerinnen und Bürger, die das 18. Altersjahr zurückgelegt haben, im Kanton Aargau wohnen und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind. *
+Stimmberechtigt sind alle Schweizer Bürgerinnen und Bürger, die das 18. Altersjahr zurückgelegt haben, im Kanton Aargau wohnen und nicht wegen dauernder
+Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. *
 2
 Das Stimmrecht berechtigt und verpflichtet, an Wahlen und Abstimmungen sowie
 an Gemeindeversammlungen teilzunehmen.
@@ -632,12 +634,11 @@ c)
 den Regierungsrat,
 d)
 die Ständeräte,
-e)
-die Bezirksgerichtspräsidenten und die Bezirksrichter,
-f)
-die Friedensrichter und ihre Statthalter,
-g)
-die Bezirksamtmänner und ihre Stellvertreter,
+e) * die Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten sowie die
+Bezirksrichterinnen und Bezirksrichter mit Ausnahme der Fachrichterinnen
+und Fachrichter der Bezirksgerichte,
+f) * die Friedensrichterinnen und Friedensrichter,
+g) * …
 h)
 Gemeindebehörden gemäss den Bestimmungen dieser Verfassung und des
 Gesetzes,
@@ -646,16 +647,17 @@ weitere durch das Gesetz bezeichnete Behörden und Beamte.
 2
 Der Grosse Rat, der Verfassungsrat und die Einwohnerräte werden nach dem gleichen Verhältniswahlverfahren gewählt. Für die Wahl des Grossen Rates und des
 Verfassungsrates kann durch Gesetz ein Quorum festgelegt werden. *
-3
-Alle andern Behörden werden im Mehrheitswahlverfahren bestellt. *
 1
 
 12
 
 110.000
+3
+
+Alle andern Behörden werden im Mehrheitswahlverfahren bestellt. *
+
 § 62
 Obligatorische Volksabstimmungen
-1
 Der Volksabstimmung unterliegen in jedem Fall:
 a)
 Verfassungsänderungen,
@@ -673,6 +675,8 @@ Mitglieder des Grossen Rates den Grossratsbeschluss gleichwohl der Volksabstimmu
 2
 Beschlüsse der Gemeindeversammlung oder des Einwohnerrates unterliegen nach
 Massgabe von Gesetz und Gemeindeordnung der obligatorischen Volksabstimmung.
+1
+
 § 63
 Fakultative Volksabstimmungen
 Auf Begehren von 3'000 Stimmberechtigten werden der Volksabstimmung unterbreitet:
@@ -766,11 +770,13 @@ Die Organisation der Behörden richtet sich am Grundsatz der Gewaltenteilung aus
 Wählbarkeit, Unvereinbarkeit und Ausstand
 In den Grossen Rat, in den Regierungsrat, in die Gerichte und in die durch diese
 Verfassung festgesetzten Ämter sind die Stimmberechtigten des Kantons wählbar.
+Ausnahmen für die Gerichte bestimmt das Gesetz. *
 2
 Für Ämter, die besondere Kenntnisse erfordern, können zusätzliche Wählbarkeitsvoraussetzungen aufgestellt werden.
 3
 Niemand kann gleichzeitig Mitglied des Grossen Rates und des Regierungsrates
-oder Mitglied einer dieser Behörden und des Obergerichtes sein. Weitere Unvereinbarkeiten werden durch Gesetz festgelegt.
+oder Mitglied einer dieser Behörden und des Obergerichtes oder des Justizgerichtes
+sein. Weitere Unvereinbarkeiten werden durch Gesetz festgelegt. *
 4
 Wer in einem öffentlich-rechtlichen Dienstverhältnis des kantonalen Rechtes steht,
 kann dem Grossen Rat nicht angehören. Ausnahmen, die mit dem Grundsatz der
@@ -799,16 +805,18 @@ Landessprachen oder in englischer Sprache verkehren, wenn anderen Verfahrensbete
 § 72
 Öffentlichkeit
 Jede Person ist befugt, Einsicht in amtliche Akten zu nehmen. *
-2
-Die Verhandlungen des Grossen Rates und der Gerichte sind öffentlich. *
+
 1
 
 15
 
 110.000
-3
+2
 
+Die Verhandlungen des Grossen Rates und der Gerichte sind öffentlich. *
 Das Gesetz bezeichnet die durch die öffentlichen und privaten Interessen gebotenen Ausnahmen.
+
+3
 
 § 73
 Informationswesen
@@ -851,15 +859,15 @@ Der Grosse Rat ist die gesetzgebende und die oberste Aufsicht führende Behörde
 des Kantons.
 2
 Er besteht aus hundertvierzig Mitgliedern. *
+
+16
+
+110.000
 § 77
 2. Wahl
 1
 Das Volk bestellt den Grossen Rat nach dem Verhältniswahlverfahren.
-16
-
-110.000
 2
-
 Wahlkreise sind die Bezirke. Die Zuteilung der Sitze an die politischen Gruppierungen erfolgt entsprechend deren Wählerstärke im Kanton. *
 3
 Die Mandate werden nach Massgabe der Wohnbevölkerung auf die Wahlkreise
@@ -931,8 +939,12 @@ setzt die dem Kanton und seinen Anstalten zukommenden Gebühren fest,
 soweit Gesetze nichts anderes vorsehen,
 g)
 erlässt allgemein verbindliche Raumnutzungspläne des Kantons,
-h)
-wählt die Mitglieder und Präsidenten kantonaler Gerichte,
+h) * wählt
+1. * die Präsidentinnen und Präsidenten sowie die Mitglieder der für das
+ganze Kantonsgebiet zuständigen Gerichte, mit Ausnahme des
+Zwangsmassnahmengerichtes und der Schlichtungsstelle für Gleichstellungsfragen,
+2. * die Vizepräsidentin oder den Vizepräsidenten des Obergerichtes,
+3. * die stimmberechtigten Mitglieder der Justizleitung,
 i)
 verleiht das Kantonsbürgerrecht an Ausländer,
 k)
@@ -949,7 +961,6 @@ diese vor der Genehmigung oder dem endgültigen Abschluss vorzunehmen.
 a) Konstituierung
 1
 Das Präsidium des Grossen Rates besteht aus dem Präsidenten und zwei Vizepräsidenten. Der Präsident und die beiden Vizepräsidenten werden jährlich neu gewählt.
-
 § 84
 b) Kommissionen und Fraktionen
 Der Grosse Rat kann zur Vorbereitung der Beratungen Kommissionen aus seiner
@@ -959,22 +970,23 @@ Durch Gesetz können diesen Kommissionen bestimmte Entscheidungsbefugnisse
 aus den Zuständigkeiten des Grossen Rates übertragen werden. Dem Grossen Rat
 muss jedoch die Möglichkeit gewahrt bleiben, ein einzelnes Geschäft an sich zu
 ziehen.
-3
-Die Mitglieder des Grossen Rates können Fraktionen bilden. Diesen werden Beiträge ausgerichtet.
 1
 
 18
 
 110.000
+3
+
+Die Mitglieder des Grossen Rates können Fraktionen bilden. Diesen werden Beiträge ausgerichtet.
 § 85 * c) Vorschlagsrecht
 1
 Das Recht, dem Grossen Rat neue Gegenstände zur Beratung zu unterbreiten, haben die Mitglieder, die Fraktionen und ständigen Kommissionen des Grossen Rates,
-der Regierungsrat und das Leitungsorgan der Gerichte.
+der Regierungsrat und die Justizleitung. *
 § 86
 5. Organisationsrecht
 Soweit die Verfassung keine Bestimmungen enthält, werden die Grundzüge der
 Organisation des Grossen Rates und des Verkehrs zwischen dem Grossen Rat und
-dem Regierungsrat sowie dem Obergericht durch Gesetz geregelt.
+dem Regierungsrat sowie der Justizleitung durch Gesetz geregelt. *
 2
 Die weiteren Bestimmungen über die Geschäftsführung trifft der Grosse Rat in
 einer Geschäftsordnung.
@@ -1015,7 +1027,6 @@ ihn Gesetze für zuständig erklären,
 e)
 die Vornahme von Wahlen, soweit diese nicht anderen Organen übertragen
 sind.
-
 19
 
 110.000
@@ -1094,13 +1105,12 @@ ihnen zukommenden Gebühren fest.
 1
 Die Gerichte sind unabhängig und nur Gesetz und Recht unterworfen.
 2
-Sie sind gehalten, Erlassen die Anwendung zu versagen, die Bundesrecht oder
-kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
+Sie sind gehalten, Erlassen die Anwendung zu versagen, die Bundesrecht oder kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
 § 96
-2. Justizverwaltung und Leitung der Gerichte *
+2. Justizverwaltung *
 Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der Zuständigkeit
-anderer Behörden plant das Leitungsorgan der Gerichte die Tätigkeiten der Gerichte
-und setzt deren Budgets fest. Es vertritt die Gerichte im Verkehr mit anderen Behörden. *
+anderer Behörden plant die Justizleitung die Tätigkeiten der Gerichte, setzt deren
+Budgets fest und übt die Aufsicht aus. Sie vertritt die Gerichte im Verkehr mit anderen Behörden. *
 2
 Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversammlung angehören.
 1
@@ -1124,14 +1134,13 @@ Gericht kann für mehrere Gerichtsbarkeiten eingesetzt werden.
 Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt.
 Schiedsurteile können nach Massgabe des Gesetzes an staatliche Gerichte weitergezogen werden.
 5
-Das Leitungsorgan der Gerichte kann in der Form des Reglements Bestimmungen
-über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die Grundsätze der inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im Dekret
-festgelegt sein. *
+Die Justizleitung kann in der Form des Reglements Bestimmungen über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die Grundsätze der
+inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im Dekret festgelegt
+sein. *
 3
 
 § 98
 b) Zivilgerichte
-1
 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 a) * die Schlichtungsbehörden,
 b)
@@ -1143,6 +1152,8 @@ das Obergericht.
 2
 Arbeitsrechtliche, handelsrechtliche, mietrechtliche und versicherungsrechtliche
 Streitigkeiten können besonderen Gerichten zugewiesen werden. *
+1
+
 § 99
 c) Strafgerichte
 Die Strafgerichtsbarkeit wird ausgeübt durch:
@@ -1150,8 +1161,7 @@ a) * das Zwangsmassnahmengericht,
 abis) * die Bezirksgerichtspräsidenten,
 b)
 die Bezirksgerichte,
-c)
-die Jugendgerichte,
+c) * …
 d)
 das Obergericht.
 2
@@ -1164,13 +1174,9 @@ werden. *
 
 § 100 d) Verwaltungsgerichte
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
-a)
-Rekurs- und Schätzungskommissionen,
-b)
-das Versicherungsgericht,
-c)
-das Verwaltungsgericht.
-
+a) * das Spezialverwaltungsgericht,
+b) * das Obergericht,
+c) * das Justizgericht.
 1
 
 22
@@ -1179,10 +1185,11 @@ das Verwaltungsgericht.
 2
 
 Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Verwaltungsgerichten
-entscheidet das Verwaltungsgericht.
+entscheidet die Abteilung Verwaltungsgericht des Obergerichtes. *
 3
-Streitigkeiten über die Haftung von Kanton und Gemeinden sowie von Organisationen und Personen, die übertragene öffentliche Aufgaben erfüllen, entscheidet das
-Verwaltungsgericht. Das Gesetz kann Ausnahmen vorsehen. *
+Streitigkeiten über die Haftung von Kanton und Gemeinden sowie von Organisationen und Personen, die übertragene öffentliche Aufgaben erfüllen, entscheidet die
+Abteilung Verwaltungsgericht des Obergerichtes. Das Gesetz kann Ausnahmen
+vorsehen. *
 
 5.5. Ombudsmann
 § 101 Ombudsmann
@@ -1194,7 +1201,7 @@ Durch Gesetz kann das Amt des kantonalen Ombudsmannes geschaffen werden.
 § 102 Stellung und Aufgaben
 1
 Die Bezirke sind dezentralisierte Gebietsorganisationen des Kantons für Aufgaben
-der kantonalen Verwaltung, der Rechtspflege und für Wahlen. Es bestehen Bezirksgerichte und Bezirksämter.
+der kantonalen Verwaltung, der Rechtspflege und für Wahlen. Es bestehen Bezirksgerichte. *
 § 103 Bestand
 Der Kanton wird in die Bezirke Aarau, Baden, Bremgarten, Brugg, Kulm, Laufenburg, Lenzburg, Muri, Rheinfelden, Zofingen und Zurzach eingeteilt.
 2
@@ -1213,7 +1220,6 @@ Die Einwohnergemeinden versehen die Aufgaben von lokaler Bedeutung, soweit
 diese nicht in die Zuständigkeit anderer Organisationen fallen.
 3
 Die Ortsbürgergemeinden verwalten das Ortsbürgergut, unterstützen die Einwohnergemeinden und fördern das Kulturleben.
-
 23
 
 110.000
@@ -1523,25 +1529,27 @@ f)
 Die Stimmrechtsbescheinigung muss in Worten oder Ziffern die Zahl der
 bescheinigten Unterschriften angeben, datiert sein, die eigenhändige Unterschrift des Gemeindeschreibers sowie den Stempel des Bescheinigenden aufweisen.
 g)
-Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in litera c und d dieses Paragrafen genannten Voraussetzungen nicht erfüllt sind.
-Der Verweigerungsgrund ist auf der Unterschriftenliste anzugeben. Hat der
+Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in litera
+c und d dieses Paragrafen genannten Voraussetzungen nicht erfüllt sind. Der
+Verweigerungsgrund ist auf der Unterschriftenliste anzugeben. Hat der
 Stimmberechtigte mehrfach unterschrieben, so wird nur eine Unterschrift bescheinigt.
 h)
 Das Referendumsbegehren ist innerhalb der Referendumsfrist der Staatskanzlei einzureichen.
 i)
 Die Staatskanzlei kann Mängel der Bescheinigung vor und nach Ablauf der
 Referendumsfrist beheben lassen, soweit das Zustandekommen des Referendums davon abhängt.
-k)
-Ungültig sind Unterschriften auf Listen, welche die gestellten Erfordernisse
-nicht erfüllen oder nach Ablauf der Referendumsfrist eingereicht worden sind,
-sowie Unterschriften von Unterzeichnern, deren Stimmrecht nicht, ungültig
-oder zu Unrecht bescheinigt worden ist.
 
 30
 
 110.000
+k)
+
 l)
 
+Ungültig sind Unterschriften auf Listen, welche die gestellten Erfordernisse
+nicht erfüllen oder nach Ablauf der Referendumsfrist eingereicht worden sind,
+sowie Unterschriften von Unterzeichnern, deren Stimmrecht nicht, ungültig
+oder zu Unrecht bescheinigt worden ist.
 Nach Ablauf der Referendumsfrist stellt der Regierungsrat fest, ob das Referendum gültig zu Stande gekommen ist, und veröffentlicht die entsprechende
 Verfügung unter Angabe der Zahl der gültigen und ungültigen Unterschriften
 im Amtsblatt des Kantons Aargau.
@@ -1554,14 +1562,13 @@ im Amtsblatt des Kantons Aargau.
 3
 …*
 4
-Das Amtsjahr 2013 der in § 61 Abs. 1 lit. a, c, e und f genannten Behördenmitglieder sowie der Arbeitsgerichtspräsidentinnen und Arbeitsgerichtspräsidenten, deren
-Stellvertretung und der Schulrätinnen und Schulräte wird um drei Monate verkürzt.
-Die Amtsperiode endet am 31. Dezember 2016. Die nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2017. *
+Die Amtsperiode der in § 61 Abs. 1 lit. a, c, e und f genannten Behördenmitglieder,
+der Fachrichterinnen und Fachrichter der Bezirksgerichte sowie der Schulrätinnen
+und Schulräte, welche im Jahr 2013 beginnt, dauert bis 31. Dezember 2016. Die
+nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2017. *
 5
-Die am 1. Oktober 2013 beginnende Amtsperiode der vom Grossen Rat gewählten
-Behörden und Mitarbeitenden des Kantons wird um 15 Monate bis 31. Dezember
-2018 verlängert. Die nachfolgende vierjährige Amtsperiode beginnt am 1. Januar
-2019. *
+Die Amtsperiode der vom Grossen Rat gewählten Behörden und Mitarbeitenden
+des Kantons, welche im Jahr 2013 beginnt, dauert bis 31. Dezember 2018. Die nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2019. *
 
 Aarau, den 25. Juni 1980
 
@@ -1637,12 +1644,12 @@ Beschluss
 24.03.2009
 16.03.2010
 16.03.2010
+16.03.2010
+16.03.2010
 23.03.2010
 23.03.2010
 23.03.2010
 23.03.2010
-23.03.2010
-21.09.2010
 
 32
 
@@ -1701,14 +1708,14 @@ Inkrafttreten
 01.03.2010
 01.03.2010
 01.03.2010
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2013
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.07.2011
 
 Element
 § 59 Abs. 1
@@ -1765,14 +1772,14 @@ Element
 § 75 Abs. 2
 § 75 Abs. 3
 § 100 Abs. 3
+§ 61 Abs. 1, lit. g)
 § 71a
 § 99 Abs. 1, lit. a)
+§ 102 Abs. 1
 § 97 Abs. 1
 § 98 Abs. 1, lit. a)
 § 98 Abs. 1, lit. c)
 § 98 Abs. 1, lit. cbis)
-§ 98 Abs. 2
-§ 103 Abs. 2
 
 Änderung
 geändert
@@ -1829,14 +1836,14 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
 geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
-geändert
-geändert
 
 AGS Fundstelle
 AGS Bd. 13 S. 621
@@ -1893,23 +1900,47 @@ AGS 2010 S. 9
 AGS 2010 S. 9
 AGS 2010 S. 9
 AGS 2010 S. 9
+AGS 2010/5-2
+AGS 2010/5-6
+AGS 2010/5-6
+AGS 2010/5-2
 AGS 2010/5-6
 AGS 2010/5-6
 AGS 2010/5-6
 AGS 2010/5-6
-AGS 2010/5-6
-AGS 2010/5-6
-AGS 2010/5-6
-AGS 2011/3-3
 
 110.000
 Beschluss
+23.03.2010
+21.09.2010
 03.05.2011
 03.05.2011
 03.05.2011
 03.05.2011
 03.05.2011
 19.06.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 13.12.2011
 13.12.2011
 13.12.2011
@@ -1919,12 +1950,36 @@ Beschluss
 13.12.2011
 
 Inkrafttreten
+01.01.2011
+01.07.2011
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
 23.09.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.08.2012
 01.08.2012
 01.08.2012
@@ -1934,12 +1989,36 @@ Inkrafttreten
 01.08.2012
 
 Element
+§ 98 Abs. 2
+§ 103 Abs. 2
 § 132 Abs. 1
 § 132 Abs. 2
 § 132 Abs. 3
 § 132 Abs. 4
 § 132 Abs. 5
 § 55 Abs. 1, lit. g)
+§ 59 Abs. 1
+§ 61 Abs. 1, lit. e)
+§ 61 Abs. 1, lit. f)
+§ 69 Abs. 1
+§ 69 Abs. 3
+§ 82 Abs. 1, lit. h)
+§ 82 Abs. 1, lit. h), 1.
+§ 82 Abs. 1, lit. h), 2.
+§ 82 Abs. 1, lit. h), 3.
+§ 85 Abs. 1
+§ 86 Abs. 1
+§ 96
+§ 96 Abs. 1
+§ 97 Abs. 5
+§ 99 Abs. 1, lit. c)
+§ 100 Abs. 1, lit. a)
+§ 100 Abs. 1, lit. b)
+§ 100 Abs. 1, lit. c)
+§ 100 Abs. 2
+§ 100 Abs. 3
+§ 132 Abs. 4
+§ 132 Abs. 5
 § 51
 § 51 Abs. 1
 § 51 Abs. 1, lit. a)
@@ -1949,12 +2028,36 @@ Element
 § 51 Abs. 1, lit. e)
 
 Änderung
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1964,12 +2067,36 @@ aufgehoben
 aufgehoben
 
 AGS Fundstelle
+AGS 2010/5-6
+AGS 2011/3-3
 AGS 2011/6-3
 AGS 2011/6-3
 AGS 2011/6-3
 AGS 2011/6-3
 AGS 2011/6-3
 AGS 2012/7-7
+AGS 2012/6-2
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
 AGS 2012/4-2
 AGS 2012/4-2
 AGS 2012/4-2
@@ -2001,6 +2128,10 @@ Element
 § 55 Abs. 1, lit. g)
 § 55bis
 § 59 Abs. 1
+§ 59 Abs. 1
+§ 61 Abs. 1, lit. e)
+§ 61 Abs. 1, lit. f)
+§ 61 Abs. 1, lit. g)
 § 61 Abs. 2
 § 61 Abs. 3
 § 62 Abs. 1, lit. b)
@@ -2013,6 +2144,8 @@ Element
 § 63 Abs. 1, lit. f)
 § 63 Abs. 2, lit. c)
 § 63 Abs. 3
+§ 69 Abs. 1
+§ 69 Abs. 3
 § 70
 § 70 Abs. 2
 § 71a
@@ -2030,22 +2163,16 @@ Element
 § 79
 § 81
 § 81 Abs. 1
+§ 82 Abs. 1, lit. h)
+§ 82 Abs. 1, lit. h), 1.
+§ 82 Abs. 1, lit. h), 2.
+§ 82 Abs. 1, lit. h), 3.
 § 82 Abs. 1, lit. l)
 § 83
 § 85
+§ 85 Abs. 1
+§ 86 Abs. 1
 § 90 Abs. 3
-§ 90 Abs. 4
-§ 90 Abs. 5
-§ 91 Abs. 2bis, lit. b)
-§ 96
-§ 96 Abs. 1
-§ 97 Abs. 1
-§ 97 Abs. 5
-§ 98 Abs. 1, lit. a)
-§ 98 Abs. 1, lit. c)
-§ 98 Abs. 1, lit. cbis)
-§ 98 Abs. 2
-§ 99 Abs. 1, lit. a)
 
 34
 
@@ -2067,6 +2194,10 @@ Beschluss
 19.06.2011
 20.06.2000
 26.03.1991
+06.12.2011
+06.12.2011
+06.12.2011
+16.03.2010
 18.09.2007
 18.09.2007
 18.12.2001
@@ -2079,6 +2210,8 @@ Beschluss
 18.12.2001
 18.12.2001
 18.12.2001
+06.12.2011
+06.12.2011
 16.05.2000
 16.05.2000
 16.03.2010
@@ -2096,22 +2229,16 @@ Beschluss
 11.01.2005
 11.01.2005
 11.01.2005
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 11.01.2005
 11.01.2005
 11.01.2005
+06.12.2011
+06.12.2011
 11.01.2005
-11.01.2005
-11.01.2005
-18.12.2001
-11.01.2005
-11.01.2005
-23.03.2010
-11.01.2005
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-16.03.2010
 
 Inkrafttreten
 01.03.2011
@@ -2131,6 +2258,10 @@ Inkrafttreten
 23.09.2012
 01.07.2002
 10.10.1991
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.07.2008
 01.07.2008
 01.01.2003
@@ -2143,6 +2274,8 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2013
+01.01.2013
 01.07.2002
 01.07.2002
 01.01.2011
@@ -2160,22 +2293,16 @@ Inkrafttreten
 01.08.2005
 01.08.2005
 01.08.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.08.2005
 01.08.2005
 01.08.2005
+01.01.2013
+01.01.2013
 01.08.2005
-01.08.2005
-01.08.2005
-01.01.2003
-01.08.2005
-01.08.2005
-01.01.2011
-01.08.2005
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 
 Änderung
 geändert
@@ -2196,15 +2323,21 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
+geändert
+geändert
+aufgehoben
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 Titel geändert
@@ -2224,20 +2357,14 @@ eingefügt
 totalrevidiert
 Titel geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 totalrevidiert
 totalrevidiert
 geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
 geändert
 geändert
 
@@ -2259,6 +2386,10 @@ AGS 1999 S. 165
 AGS 2012/7-7
 AGS 2002 S. 140
 AGS Bd. 13 S. 621
+AGS 2012/6-2
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2010/5-2
 AGS 2008 S. 69
 AGS 2008 S. 69
 AGS 2002 S. 335
@@ -2271,6 +2402,8 @@ AGS 2002 S. 335
 AGS 2002 S. 335
 AGS 2002 S. 335
 AGS 2002 S. 335
+AGS 2012/6-1
+AGS 2012/6-1
 AGS 2002 S. 137
 AGS 2002 S. 137
 AGS 2010/5-6
@@ -2288,28 +2421,44 @@ AGS 2005 S. 195
 AGS 2005 S. 195
 AGS 2005 S. 195
 AGS 2005 S. 195
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
 AGS 2005 S. 195
 AGS 2005 S. 195
 AGS 2005 S. 195
+AGS 2012/6-1
+AGS 2012/6-1
 AGS 2005 S. 195
-AGS 2005 S. 195
-AGS 2005 S. 195
-AGS 2002 S. 335
-AGS 2005 S. 195
-AGS 2005 S. 195
-AGS 2010/5-6
-AGS 2005 S. 195
-AGS 2010/5-6
-AGS 2010/5-6
-AGS 2010/5-6
-AGS 2010/5-6
-AGS 2010/5-6
 
 110.000
 Element
+§ 90 Abs. 4
+§ 90 Abs. 5
+§ 91 Abs. 2bis, lit. b)
+§ 96
+§ 96
+§ 96 Abs. 1
+§ 96 Abs. 1
+§ 97 Abs. 1
+§ 97 Abs. 5
+§ 97 Abs. 5
+§ 98 Abs. 1, lit. a)
+§ 98 Abs. 1, lit. c)
+§ 98 Abs. 1, lit. cbis)
+§ 98 Abs. 2
+§ 99 Abs. 1, lit. a)
 § 99 Abs. 1, lit. abis)
+§ 99 Abs. 1, lit. c)
 § 99 Abs. 3
+§ 100 Abs. 1, lit. a)
+§ 100 Abs. 1, lit. b)
+§ 100 Abs. 1, lit. c)
+§ 100 Abs. 2
 § 100 Abs. 3
+§ 100 Abs. 3
+§ 102 Abs. 1
 § 103 Abs. 2
 § 108
 § 108 Abs. 1
@@ -2319,12 +2468,36 @@ Element
 § 132 Abs. 2
 § 132 Abs. 3
 § 132 Abs. 4
+§ 132 Abs. 4
+§ 132 Abs. 5
 § 132 Abs. 5
 
 Beschluss
+11.01.2005
+11.01.2005
+18.12.2001
+11.01.2005
+06.12.2011
+11.01.2005
+06.12.2011
+23.03.2010
+11.01.2005
+06.12.2011
+23.03.2010
+23.03.2010
+23.03.2010
+23.03.2010
+16.03.2010
 25.06.2002
+06.12.2011
 22.12.1998
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 24.03.2009
+06.12.2011
+16.03.2010
 21.09.2010
 20.05.2003
 20.05.2003
@@ -2334,12 +2507,36 @@ Beschluss
 03.05.2011
 03.05.2011
 03.05.2011
+06.12.2011
 03.05.2011
+06.12.2011
 
 Inkrafttreten
+01.08.2005
+01.08.2005
 01.01.2003
+01.08.2005
+01.01.2013
+01.08.2005
+01.01.2013
+01.01.2011
+01.08.2005
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2003
+01.01.2013
 01.01.2001
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.03.2010
+01.01.2013
+01.01.2013
 01.07.2011
 01.01.2004
 01.01.2004
@@ -2349,12 +2546,36 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
 01.01.2012
+01.01.2013
 
 Änderung
+geändert
 eingefügt
 eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -2364,12 +2585,36 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
 eingefügt
+geändert
 
 AGS Fundstelle
+AGS 2005 S. 195
+AGS 2005 S. 195
+AGS 2002 S. 335
+AGS 2005 S. 195
+AGS 2012/6-1
+AGS 2005 S. 195
+AGS 2012/6-1
+AGS 2010/5-6
+AGS 2005 S. 195
+AGS 2012/6-1
+AGS 2010/5-6
+AGS 2010/5-6
+AGS 2010/5-6
+AGS 2010/5-6
+AGS 2010/5-6
 AGS 2002 S. 353
+AGS 2012/6-1
 AGS 2000 S. 279
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
+AGS 2012/6-1
 AGS 2010 S. 9
+AGS 2012/6-1
+AGS 2010/5-2
 AGS 2011/3-3
 AGS 2003 S. 288
 AGS 2003 S. 288
@@ -2379,6 +2624,8 @@ AGS 2011/6-3
 AGS 2011/6-3
 AGS 2011/6-3
 AGS 2011/6-3
+AGS 2012/6-1
 AGS 2011/6-3
+AGS 2012/6-1
 
 35
