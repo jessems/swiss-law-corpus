@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Ordinanza del 25 febbraio 1998 concernente il materiale bellico (Ordinanza sul materiale bellico, OMB)"
 short: "OMB"
 lang: "it"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20121101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20121101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente il materiale bellico
 514.511
 
 (Ordinanza sul materiale bellico, OMB)
-del 25 febbraio 1998 (Stato 1° novembre 2012)
+del 25 febbraio 1998 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge del 13 dicembre 19961 sul materiale bellico (LMB);
@@ -143,7 +143,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 312).
 
-Materiale bellico. O
+Ordinanza sul materiale bellico
 
 514.511
 
@@ -283,7 +283,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Nuovo testo giusta il n. II 2
 dell’all. 4 all’O del 2 lug. 2008 sulle armi, in vigore dal 12 dic. 2008 (RU 2008 5525).
 
-Materiale bellico. O
+Ordinanza sul materiale bellico
 
 514.511
 
@@ -424,7 +424,7 @@ Nuova espressione giusta il n. II 2 dell’all. 4 all’O del 2 lug. 2008 sulle 
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 RS 514.54
 
-Materiale bellico. O
+Ordinanza sul materiale bellico
 
 Art. 9d23
 
@@ -567,7 +567,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1469).
 
-Materiale bellico. O
+Ordinanza sul materiale bellico
 
 514.511
 
@@ -710,7 +710,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 Nuovo testo giusta il n. 10 dell’all. 9 all’O del 1° nov. 2006 sulle dogane, in vigore dal
 1° mag. 2007 (RU 2007 1469).
 
-Materiale bellico. O
+Ordinanza sul materiale bellico
 
 514.511
 
@@ -726,8 +726,9 @@ ricevuto la merce;
 
 c.
 
-i contratti inerenti alle transazioni di beni immateriali, «know-how» compreso, concernenti materiale bellico.
+i contratti inerenti alle transazioni di beni immateriali, «know-how» compreso, concernenti materiale bellico;
 
+d.43 i documenti di trasporto con indicazione dei Paesi di transito.
 Art. 18
 
 Obbligo di diligenza
@@ -740,9 +741,9 @@ Art. 19
 Controllo
 
 1 La SECO esegue i controlli.
-2 Il controllo al confine incombe all’Amministrazione federale delle dogane.43
+2 Il controllo al confine incombe all’Amministrazione federale delle dogane.44
 
-Art. 2044
+Art. 2045
 
 Esame da parte dell’Ufficio centrale per la repressione
 delle attività illegali concernenti materiale bellico
@@ -750,7 +751,7 @@ delle attività illegali concernenti materiale bellico
 L’Ufficio centrale per la repressione delle attività illegali concernenti materiale
 bellico ha il compito, in particolare, di verificare se le forniture di materiale bellico
 sono arrivate nel luogo di destinazione previsto e autorizzato.
-Art. 2145
+Art. 2146
 
 Misure amministrative
 
@@ -765,11 +766,13 @@ di importazione oppure le prescrizioni o le disposizioni emanate in virtù della
 ritirare le autorizzazioni rilasciate, può rifiutare di prorogarle o di rinnovarle o
 rifiutare di rilasciare, per un periodo determinato, nuove autorizzazioni o certificati
 di importazione.
-
 43
 44
 45
+46
 
+Introdotta dal n. 2 dell’appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6781).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
 (RU 2008 5495).
 Nuovo testo giusta il n. 19 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
@@ -805,17 +808,20 @@ c.
 0,8 per cento del valore dei beni, ma almeno a 50 franchi e al massimo a
 5000 franchi per le autorizzazioni di importazione o di esportazione;
 
-d.46 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni
+d.47 200 franchi per le autorizzazioni di mediazione e di commercio, per le autorizzazioni generali d’importazione e di transito nonché per le autorizzazioni
 necessarie per la conclusione di un contratto giusta l’articolo 20 LMB;
 e.
 
-…47
+…48
 
-f.48 100 franchi per le autorizzazioni specifiche di transito.
+f.49
+
+100 franchi per le autorizzazioni specifiche di transito.
+
 2 Se il rilascio di un’autorizzazione comporta spese straordinarie, gli emolumenti
 
 giusta il capoverso 1 lettere a, b, d, f possono essere aumentati al massimo della
-metà.49
+metà.50
 3 Se le autorizzazioni di importazione o di esportazione non sono state utilizzate o lo
 
 sono state solo parzialmente oppure se i beni autorizzati sono stati rispediti, gli
@@ -825,18 +831,18 @@ dal rilascio dell’autorizzazione.
 4 Non è riscosso alcun emolumento per le autorizzazioni di importazione e di espor-
 
 tazione di materiale bellico destinato all’esercito svizzero, all’amministrazione
-federale delle dogane, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.50
+federale delle dogane, ai corpi di polizia svizzero e del Liechtenstein o a organizzazioni internazionali o ai loro uffici in Svizzera.51
 5 Non è riscosso alcun emolumento per le autorizzazioni di transito di:
 
-a.51 armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare
+a.52 armi da fuoco e relative munizioni che i tiratori o i cacciatori fanno transitare
 verosimilmente allo scopo di partecipare a gare, esercitazioni di tiro, istruzioni o battute di caccia in uno Stato terzo;
 
-46
 47
 48
 49
 50
 51
+52
 
 12
 
@@ -851,19 +857,16 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 12 dic. 2008
 (RU 2008 5495).
 
-Materiale bellico. O
-
-514.511
+Ordinanza sul materiale bellico
 
 b.
 
+514.511
+
 materiale bellico che deve essere fatto transitare dalla Svizzera nel quadro di
-procedure d’indagine di polizia o giudiziarie per inchieste in Stati terzi;52
+procedure d’indagine di polizia o giudiziarie per inchieste in Stati terzi;
 
-c.
-
-…53
-
+c.53 … 54
 6 Non è riscosso alcun emolumento per:
 
 a.
@@ -882,11 +885,11 @@ i controlli di cui all’articolo 19;
 d.
 
 le prestazioni di servizio, segnatamente le risposte a richieste di chiarimento,
-le ispezioni in aziende e le manifestazioni informative.54
+le ispezioni in aziende e le manifestazioni informative.55
 
 7 Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
 
-200455 sugli emolumenti.56
+200456 sugli emolumenti.57
 
 Sezione 8: Disposizioni finali
 Art. 23
@@ -901,20 +904,19 @@ Art. 24
 
 Abrogazione e modifica del diritto vigente
 
-L’ordinanza del 10 gennaio 197357 sul materiale bellico è abrogata.
+L’ordinanza del 10 gennaio 197358 sul materiale bellico è abrogata.
 Art. 25
 
 Disposizioni transitorie
 
-1 e 2 …58
-3 …59
+1 e 2 …59
+3 …60
 
 Art. 26
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1998.
-52
 53
 54
 55
@@ -922,10 +924,10 @@ La presente ordinanza entra in vigore il 1° aprile 1998.
 57
 58
 59
+60
 
+Abrogata dal n. I dell’O del 27 ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
-Introdotta dal n. I dell’O del 21 nov. 2001 (RU 2002 312). Abrogata dal n. I dell’O del 27
-ago. 2008, con effetto dal 12 dic. 2008 (RU 2008 5495).
 Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
 RS 172.041.1
 Introdotto dal n. I dell’O del 16 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2671).
@@ -942,7 +944,7 @@ del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con
 
 Equipaggiamento
 
-Allegato 160
+Allegato 161
 (art. 2)
 
 Elenco del materiale bellico
@@ -1033,16 +1035,14 @@ KM 18
 (Non contiene nessun KM; figura solo per mantenere il parallelismo
 con la numerazione della ML)
 
-60
+61
 
 14
 
 Aggiornato giusta il n. I dell’O del 25 ago. 1999 (RU 1999 2454) e il n. II dell’O del
 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 312).
 
-514.511
-
-Materiale bellico. O
+Ordinanza sul materiale bellico
 
 Voce
 
@@ -1051,6 +1051,8 @@ Descrizione dei beni
 KM 19
 
 Sistemi d’arma ad energia diretta (per es. sistemi a laser)
+
+514.511
 
 KM 20
 
@@ -1182,9 +1184,9 @@ distanza dei bersagli e sistemi d’inseguimento dei bersagli; dispositivi di lo
 fusion) e equipaggiamenti per l’integrazione di sensori (sensor
 integration equipment).
 
-514.511
+Ordinanza sul materiale bellico
 
-Materiale bellico. O
+514.511
 
 Voce
 
@@ -1300,9 +1302,9 @@ sono prodotti finiti e non loro componenti.
 
 18
 
-514.511
+Ordinanza sul materiale bellico
 
-Materiale bellico. O
+514.511
 
 Voce
 
@@ -1431,11 +1433,11 @@ b. apparecchiature di produzione di potenza immediatamente disponibile, di scher
 commutazione e di manipolazione del combustibile, interfacce elettriche fra l’alimentazione di energia, il cannone e le altre funzioni di
 comando della torretta;
 
-514.511
-
-Materiale bellico. O
+Ordinanza sul materiale bellico
 
 Voce
+
+514.511
 
 Descrizione dei beni
 
@@ -1572,9 +1574,7 @@ progettate per i sistemi d’arma a energia diretta:
 a. apparecchiature di produzione di potenza immediatamente disponibile, di immagazzinamento o di commutazione di energia, di condizionamento di potenza e di manipolazione combustibile;
 b. sistemi di acquisizione e di inseguimento del bersaglio;
 
-514.511
-
-Materiale bellico. O
+Ordinanza sul materiale bellico
 
 Voce
 
@@ -1591,6 +1591,8 @@ j.
 k.
 
 KM 20
+
+514.511
 
 sistemi in grado di valutare i danni al bersaglio, la distruzione o il
 fallimento della missione;
@@ -1650,7 +1652,7 @@ con la numerazione della ML)
 
 Equipaggiamento
 
-Allegato 261
+Allegato 262
 (art. 6 e 7)
 
 Elenco degli Stati per i quali non è richiesta alcuna
@@ -1681,54 +1683,54 @@ Stati Uniti d’America
 Svezia
 Ungheria
 
-61
+62
 
 24
 
 Aggiornato dal n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999 (RU 1999 2454).
 
-Materiale bellico. O
+Ordinanza sul materiale bellico
 
 514.511
-Allegato 362
+Allegato 363
 (art. 6a cpv. 4)
 
 Accordi di associazione alla normativa di Schengen
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-62
 63
 64
 65
 66
 67
+68
 
 a.
 
-l’Accordo del 26 ottobre 200463 tra la Confederazione Svizzera, l’Unione
+l’Accordo del 26 ottobre 200464 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-l’Accordo del 26 ottobre 200464 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+l’Accordo del 26 ottobre 200465 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-l’Accordo del 17 dicembre 200465 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+l’Accordo del 17 dicembre 200466 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-l’Accordo del 28 aprile 200566 tra la Confederazione Svizzera e il Regno di
+l’Accordo del 28 aprile 200567 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-il Protocollo del 28 febbraio 200867 tra la Confederazione Svizzera, l’Unione
+il Protocollo del 28 febbraio 200868 tra la Confederazione Svizzera, l’Unione
 europea, la Comunità europea e il Principato del Liechtenstein sull’adesione
 del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera,
 l’Unione europea e la Comunità europea riguardante l’associazione della

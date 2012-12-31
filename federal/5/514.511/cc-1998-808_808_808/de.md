@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/808_808_808"
 title: "Verordnung vom 25. Februar 1998 über das Kriegsmaterial (Kriegsmaterialverordnung, KMV)"
 short: "KMV"
 lang: "de"
-version: "2012-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20121101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20121101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/808_808_808/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-808_808_808-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 514.511
 
 (Kriegsmaterialverordnung, KMV)
-vom 25. Februar 1998 (Stand am 1. November 2012)
+vom 25. Februar 1998 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Kriegsmaterialgesetz vom 13. Dezember 19961 (KMG),
@@ -591,11 +591,15 @@ Bewilligungsbehörde
 1 Bewilligungsbehörde ist das SECO, unter Vorbehalt von Absatz 3.35
 2 …36
 2bis …37
+3 Die Zuständigkeit für Durchfuhren im Zusammenhang mit Überflugbewilligungen
 
+(Art. 3a der V vom 17. Okt. 198438 über die Wahrung der Lufthoheit) bleibt vorbehalten.
 34
 35
 36
 37
+
+38
 
 Fassung gemäss Anhang 4 Ziff. 10 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
@@ -606,17 +610,15 @@ Aufgehoben durch Ziff. I der V über das Kriegsmaterial vom 21. Nov. 2001
 Eingefügt durch Art. 50 Ziff. 3 der Waffenverordnung vom 21. Sept. 1998, in der Fassung
 vom 16. März 2001 (AS 2001 1009). Aufgehoben durch Ziff. I der V vom 21. Nov. 2001
 (AS 2001 312).
+[AS 1984 1195, 1997 814, 2001 509, 2003 253. AS 2005 1757 Art. 17 Bst. a]. Siehe
+heute: die V vom 23. März 2005 (SR 748.111.1).
 
 9
 
 514.511
+Art. 14
 
 Ausrüstung
-
-3 Die Zuständigkeit für Durchfuhren im Zusammenhang mit Überflugbewilligungen
-
-(Art. 3a der V vom 17. Okt. 198438 über die Wahrung der Lufthoheit) bleibt vorbehalten.
-Art. 14
 
 Verfahren
 (Art. 29 KMG)
@@ -658,8 +660,10 @@ Verbot der Übertragung und Gültigkeitsdauer
 2 Ein-, Aus- und Durchfuhreinzelbewilligungen sind ein Jahr gültig und können um
 
 höchstens sechs Monate verlängert werden.
+3 Generaleinfuhrbewilligungen und Generaldurchfuhrbewilligungen sind zwei Jahre
 
-38
+gültig. Wenn sie gestützt auf eine Grundbewilligung ausgestellt worden sind, verlieren sie mit dem Wegfall dieser Bewilligung ihre Gültigkeit.
+
 39
 40
 41
@@ -669,8 +673,6 @@ höchstens sechs Monate verlängert werden.
 
 10
 
-[AS 1984 1195, 1997 814, 2001 509, 2003 253. AS 2005 1757 Art. 17 Bst. a]. Siehe
-heute: die V vom 23. März 2005 (SR 748.111.1).
 Fassung gemäss Anhang 4 Ziff. II 20 der V vom 4. Dez. 2009 über den Nachrichtendienst
 des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
@@ -683,12 +685,9 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002 (AS
 
 Kriegsmaterialverordnung
 
-514.511
-
-3 Generaleinfuhrbewilligungen und Generaldurchfuhrbewilligungen sind zwei Jahre
-
-gültig. Wenn sie gestützt auf eine Grundbewilligung ausgestellt worden sind, verlieren sie mit dem Wegfall dieser Bewilligung ihre Gültigkeit.
 Art. 1644
+
+514.511
 
 Zollabfertigung
 
@@ -730,8 +729,9 @@ Bezüger;
 c.
 
 die Verträge über Geschäfte mit Immaterialgütern einschliesslich Know-how
-für Kriegsmaterial.
+für Kriegsmaterial;
 
+d.45 Transportdokumente mit Angaben zu den Durchfuhrstaaten.
 Art. 18
 
 Sorgfaltspflicht
@@ -743,20 +743,23 @@ Art. 19
 Kontrolle
 
 1 Das SECO führt die Kontrollen durch.
-2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.45
+2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.46
 
 44
 45
+46
 
 Fassung gemäss Anhang 4 Ziff. 10 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
+Eingefügt durch Beilage 2 Ziff. 2 der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6781).
 Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 12. Dez. 2008
 (AS 2008 5495).
 
 11
 
 514.511
-Art. 2046
+Art. 2047
 
 Ausrüstung
 
@@ -764,7 +767,7 @@ Prüfung durch die Zentralstelle zur Bekämpfung
 illegaler Kriegsmaterialgeschäfte
 
 Die Zentralstelle zur Bekämpfung illegaler Kriegsmaterialgeschäfte muss insbesondere prüfen, ob Lieferungen von Kriegsmaterial an den vorgesehenen und genehmigten Bestimmungsorten eingetroffen sind.
-Art. 2147
+Art. 2148
 
 Verwaltungsmassnahmen
 
@@ -799,22 +802,22 @@ c.
 für Ein- oder Ausfuhrbewilligungen: 0,8 Prozent des Güterwertes, jedoch
 mindestens 50 und höchstens 5000 Franken;
 
-d.48 für Vermittlungs-, Handels-, Generaleinfuhr- und Generaldurchfuhrbewilligungen sowie Bewilligungen eines Vertragsabschlusses nach Artikel 20
+d.49 für Vermittlungs-, Handels-, Generaleinfuhr- und Generaldurchfuhrbewilligungen sowie Bewilligungen eines Vertragsabschlusses nach Artikel 20
 KMG: 200 Franken;
 
-46
 47
 48
 49
 50
+51
 
 12
 
 e.
 
-…49
+…50
 
-f.50
+f.51
 
 für Durchfuhreinzelbewilligungen: 100 Franken.
 
@@ -836,7 +839,7 @@ Kriegsmaterialverordnung
 2 Die Gebühren nach Absatz 1 Buchstaben a, b, d und f können, sofern ausser-
 
 ordentliche Aufwendungen für die Erteilung der Bewilligung erforderlich sind, um
-höchstens die Hälfte erhöht werden.51
+höchstens die Hälfte erhöht werden.52
 3 Werden Ein- oder Ausfuhrbewilligungen nicht oder nur teilweise benutzt oder
 
 werden die bewilligten Güter zurückgesandt, so kann die zuviel erhobene Gebühr
@@ -846,10 +849,10 @@ werden.
 4 Für Ein- und Ausfuhrbewilligungen von Kriegsmaterial, das für die schweizerische
 
 Armee, die schweizerische Zollverwaltung, für schweizerische und liechtensteinische Polizeikorps oder für internationale Organisationen oder deren Büros in der
-Schweiz bestimmt ist, werden keine Gebühren erhoben.52
+Schweiz bestimmt ist, werden keine Gebühren erhoben.53
 5 Es werden keine Gebühren erhoben für Durchfuhrbewilligungen für:
 
-a.53 Feuerwaffen mit dazugehöriger Munition, die Schützen oder Jäger glaubhaft
+a.54 Feuerwaffen mit dazugehöriger Munition, die Schützen oder Jäger glaubhaft
 für Wett- oder Trainingsschiessen, eine Ausbildung oder für die Jagd in einem Drittstaat durchführen;
 b.
 
@@ -858,7 +861,7 @@ werden muss;
 
 c.
 
-…54
+…55.56
 
 6 Keine Gebühren werden erhoben für:
 
@@ -877,19 +880,19 @@ Kontrollen nach Artikel 19;
 
 d.
 
-Dienstleistungen, namentlich die Beantwortung von Anfragen, Firmenbesuche und Informationsveranstaltungen.55
+Dienstleistungen, namentlich die Beantwortung von Anfragen, Firmenbesuche und Informationsveranstaltungen.57
 
 7 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200456.57
-
-51
+8. September 200458.59
 52
 53
 54
 55
 56
 57
+58
+59
 
 Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
@@ -897,8 +900,10 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
 (AS 2002 312).
 Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 12. Dez. 2008
 (AS 2008 5495).
-Eingefügt durch Ziff. I der V vom 21. Nov. 2001 (AS 2002 312). Aufgehoben durch
-Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 12. Dez. 2008 (AS 2008 5495).
+Aufgehoben durch Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 12. Dez. 2008
+(AS 2008 5495).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2001, in Kraft seit 1. März 2002
+(AS 2002 312).
 Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2671).
 SR 172.041.1
@@ -923,13 +928,13 @@ Art. 24
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. Januar 197358 über das Kriegsmaterial wird aufgehoben.
+Die Verordnung vom 10. Januar 197360 über das Kriegsmaterial wird aufgehoben.
 Art. 25
 
 …
 
-1 und 2 …59
-3 …60
+1 und 2 …61
+3 …62
 
 Art. 26
 
@@ -937,9 +942,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 1998 in Kraft.
 
-58
-59
 60
+61
+62
 
 14
 
@@ -954,7 +959,7 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Kriegsmaterialverordnung
 
 514.511
-Anhang 161
+Anhang 163
 (Art. 2)
 
 Liste des Kriegsmaterials
@@ -1017,7 +1022,7 @@ KM 20
 KM 21
 KM 22
 
-61
+63
 
 Bereinigt gemäss Ziff. I der V vom 25. Aug. 1999 (AS 1999 2454) und II der V vom
 21. Nov. 2001, in Kraft seit 1. März 2002 (AS 2002 312).
@@ -1606,7 +1611,7 @@ zur ML)
 
 Ausrüstung
 
-Anhang 262
+Anhang 264
 (Art. 6 und 7)
 
 Liste der Länder, für die nach den Artikeln 6 und 7 KMV
@@ -1637,7 +1642,7 @@ Tschechische Republik
 Ungarn
 USA
 
-62
+64
 
 26
 
@@ -1647,44 +1652,44 @@ Bereinigt gemäss Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Okt. 1999
 Kriegsmaterialverordnung
 
 514.511
-Anhang 363
+Anhang 365
 (Art. 6a Abs. 4)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-63
-64
 65
 66
 67
 68
+69
+70
 
 a.
 
-Abkommen vom 26. Oktober 200464 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 200466 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-Abkommen vom 26. Oktober 200465 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 200467 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 200466 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200468 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 200567 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 200569 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 200868 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
+Protokoll vom 28. Februar 200870 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft, der
 Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
