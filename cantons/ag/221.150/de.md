@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.150"
 title: "Dekret über die Verfahrenskosten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/3922/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/3923/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1142"
 format: "pdf"
 ---
@@ -13,43 +13,36 @@ format: "pdf"
 
 Dekret
 über die Verfahrenskosten (Verfahrenskostendekret, VKD)
-Vom 24. November 1987 (Stand 1. Januar 2011)
+Vom 24. November 1987 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 96 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung,
 ZPO) vom 19. Dezember 2008 1), Art. 424 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 2), §§ 78 Abs. 2 und 82
-Abs. 1 lit. f der Kantonsverfassung sowie § 29 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember
-2007 3), 4)
+Abs. 1 lit. f der Kantonsverfassung sowie § 29 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 3),
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 1. Geltungsbereich
 1
-Dieses Dekret gilt für alle Verfahren der Rechtspflege einschliesslich des
-Strafbefehlsverfahrens sowie des Vorverfahrens in Strafsachen.
+Dieses Dekret gilt für alle Verfahren der Rechtspflege einschliesslich des Strafbefehlsverfahrens sowie des Vorverfahrens in Strafsachen.
 2
 Die in diesem Dekret verwendeten Personenbezeichnungen beziehen sich auf beide
-Geschlechter. 5)
+Geschlechter. *
 § 2
 2. Subsidiäres Recht
 1
-Art. 95 Abs. 1 und 2 ZPO gelten für alle Verfahren, für die nichts Besonderes
-bestimmt ist. 4)
+Art. 95 Abs. 1 und 2 ZPO gelten für alle Verfahren, für die nichts Besonderes bestimmt ist.
 
 1)
 2)
 3)
-4)
-5)
 
 SR 272
 SR 312.0
 SAR 271.200
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Eingefügt durch Ziff. 5 des Dekrets I über Massnahmen des Finanzpakets 1998 vom
-10. November 1998, in Kraft seit 1. Januar 1999 (AGS 1998 S. 265).
 
+* Änderungstabellen am Schluss des Erlasses
 AGS Bd. 12 S. 473
 
 1
@@ -58,278 +51,219 @@ AGS Bd. 12 S. 473
 2. Verfahrenskosten
 2.1. Pauschalen für das Schlichtungsverfahren, die
 Entscheidgebühren in Zivil- und Strafsachen sowie Gerichts- und
-Staatsgebühren in Verwaltungssachen 1)
+Staatsgebühren in Verwaltungssachen
 § 3
 1. Bemessung
 1
-Die in der Sache zuständige Instanz bemisst die Pauschale für das
-Schlichtungsverfahren, die Entscheidgebühr in Zivil- und Strafsachen sowie die
-Gerichts- oder Staatsgebühr in Verwaltungssachen innerhalb des vorgeschriebenen
-Rahmens nach dem Zeitaufwand und der Bedeutung der Sache. 1)
+Die in der Sache zuständige Instanz bemisst die Pauschale für das Schlichtungsverfahren, die Entscheidgebühr in Zivil- und Strafsachen sowie die Gerichts- oder
+Staatsgebühr in Verwaltungssachen innerhalb des vorgeschriebenen Rahmens nach
+dem Zeitaufwand und der Bedeutung der Sache.
 2
 In ausserordentlich zeitraubenden Fällen oder bei mutwilligem oder trölerischem
-Verhalten einer Partei kann die Pauschale für das Schlichtungsverfahren, die
-Entscheidgebühr in Zivil- und Strafsachen sowie die Gerichts- oder Staatsgebühr in
-Verwaltungssachen bis auf das Doppelte des vorgesehenen Höchstbetrages
-bemessen werden. 1)
+Verhalten einer Partei kann die Pauschale für das Schlichtungsverfahren, die Entscheidgebühr in Zivil- und Strafsachen sowie die Gerichts- oder Staatsgebühr in
+Verwaltungssachen bis auf das Doppelte des vorgesehenen Höchstbetrages bemessen werden.
 3
 Bedeutet die Pauschale für das Schlichtungsverfahren, die Entscheidgebühr in
 Zivil- und Strafsachen sowie die Gerichts- oder Staatsgebühr in Verwaltungssachen
-für die zahlungspflichtige Person eine untragbare Härte, kann sie angemessen
-reduziert werden. 1)
+für die zahlungspflichtige Person eine untragbare Härte, kann sie angemessen reduziert werden.
 § 4
 2. Streitwert
-1
-Für die Berechnung des Streitwerts gilt die ZPO. 1)
+Für die Berechnung des Streitwerts gilt die ZPO.
 2
-… 2)
+…
 3
-… 2)
+…
 4
-… 2)
+…
+1
+
 § 5
 3. Gebühr für Akteneinsicht
-1
 Dritten, denen Akteneinsicht gewährt wird, kann dafür eine Gebühr von bis zu
-Fr. 390.– auferlegt werden. 3)
+Fr. 390.– auferlegt werden. *
 2
 Spart der Dritte durch die Akteneinsicht erhebliche Kosten, namentlich wenn er in
 vom Staat bezahlte Expertisen Einblick erhält, so kann die Gebühr bis auf
-Fr. 6'510.– erhöht werden. 3)
+Fr. 6'510.– erhöht werden. *
 3
 Vorbehalten bleiben die Bestimmungen des Bundesrechts über die Gewährung
 unentgeltlicher Akteneinsicht an Sozialversicherungsträger.
-1)
-2)
-3)
+1
 
 2
-
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Fassung gemäss Verordnung über die Anpassung der frankenmässig festgesetzten Beträge
-des Verfahrenskostendekretes an die Teuerung vom 20. November 2002, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 442).
 
 221.150
 2.1.1. Zivilsachen
-§ 6 1) A. Verfahren vor dem Friedensrichter
+§ 6*
+1. Verfahren vor den Schlichtungsbehörden *
 1
-Die Pauschalen für das Schlichtungsverfahren betragen 2)
-a) 2) bei Erledigung der Streitsache durch Klageanerkennung,
+Die Pauschalen für das Schlichtungsverfahren betragen
+a)
+bei Erledigung der Streitsache durch Klageanerkennung,
 Vergleich oder Klagerückzug
 bis Fr. 300.–
-b) 2) für die Ausstellung eines Weisungsscheins
+b)
+für die Ausstellung eines Weisungsscheins
 Fr. 50.– bis Fr. 300.–
+c)
+für ein Urteil oder einen Urteilsvorschlag
 Fr. 100.– bis Fr. 500.–
-c) 2) für ein Urteil oder einen Urteilsvorschlag
-1. Ordentliches und vereinfachtes Verfahren 2)
 § 7
+2. Ordentliches und vereinfachtes Verfahren *
 1
-Der Grundansatz der Gerichtsgebühr beträgt: 1)
+Der Grundansatz der Gerichtsgebühr beträgt: *
 Streitwert in Fr.
-bis 6'500.–
-
-3)
 
 Grundansatz Fr.:
-900.– + 11,0 % des Strw. 2)
 
-6'501.– bis 13'000.– 3)
+bis 6'500.–
 
-1'160.– + 7,0 % des Strw. 2)
+900.– + 11,0 % des Strw.
 
-13'001.– bis 26'000.– 3)
+6'501.– bis 13'000.–
 
-1'290.– + 6,0 % des Strw. 2)
+1'160.– + 7,0 % des Strw.
 
-26'001.– bis 52'000.– 3)
+13'001.– bis 26'000.–
 
-1'290.– + 6,0 % des Strw. 2)
+1'290.– + 6,0 % des Strw.
 
-52'001.– bis 100'000.– 3)
+26'001.– bis 52'000.–
 
-770.– + 7 % des Strw. 2)
+1'290.– + 6,0 % des Strw.
 
-100'001.– bis 200'000.– 3)
+52'001.– bis 100'000.–
 
-4'270.– + 3,5 % des Strw. 2)
+770.– + 7 % des Strw.
 
-200'001.– bis 400'000.– 3)
+100'001.– bis 200'000.–
 
-6'870.– + 2,2 % des Strw. 2)
+4'270.– + 3,5 % des Strw.
 
-400'001.– bis 800'000.– 3)
+200'001.– bis 400'000.–
 
-9'670.– + 1,5 % des Strw. 2)
+6'870.– + 2,2 % des Strw.
 
-800'001.– bis 1'600'000.– 3)
+400'001.– bis 800'000.–
 
-13'670.– + 1,0 % des Strw. 2)
+9'670.– + 1,5 % des Strw.
 
-1'600'001.– bis 3'300'000.– 3)
+800'001.– bis 1'600'000.–
 
-21'670.– + 0,5 % des Strw. 2)
+13'670.– + 1,0 % des Strw.
 
-über 3'300'000.– 3)
+1'600'001.– bis 3'300'000.–
 
-28'270.– + 0,3 % des Strw. 2)
+21'670.– + 0,5 % des Strw.
+
+über 3'300'000.–
+
+28'270.– + 0,3 % des Strw.
 
 2
 
-… 4)
+…
 Erfordert das Verfahren ausserordentliche Aufwendungen, kann der Grundansatz
 um bis zu 50 % erhöht, bei nur geringen Aufwendungen um bis zu 50 % vermindert
 werden.
-3
-
-1)
-
-2)
-3)
-4)
-
-Fassung gemäss Verordnung über die Anpassung der frankenmässig festgesetzten Beträge
-des Verfahrenskostendekretes an die Teuerung vom 20. November 2002, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 442).
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Totalrevidiert am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-
-3
-
-221.150
 4
-
 In nicht vermögensrechtlichen Streitsachen beträgt die Entscheidgebühr Fr. 200.–
-bis Fr. 10'000.–. 1)
+bis Fr. 10'000.–. *
 5
 Sind im gleichen Verfahren vermögensrechtliche und nicht vermögensrechtliche
 Ansprüche zu beurteilen, so gilt der höhere der beiden Gebührenrahmen.
+3
+
+3
+
+221.150
 6
+
 Die Festsetzung familienrechtlicher Unterhalts- und Unterstützungsbeiträge sowie
 partnerschaftsrechtlicher Unterhaltsbeiträge gelten als nicht vermögensrechtliche
 Streitsachen. Für güterrechtliche Ansprüche gelten dagegen die Absätze 1, 3 und
-5. 2)
-§ 8 2) 2. Summarisches Verfahren und vorsorgliche Beweisabnahme
+5. *
+§ 8*
+3. Summarisches Verfahren *
 1
 Die Entscheidgebühr für die Durchführung des summarischen Verfahrens beträgt
-Fr. 200.– bis Fr. 12'000.–. In familienrechtlichen Streitsachen und in Verfahren
-gemäss Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher
-Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 2004 3) beträgt sie Fr. 200.– bis
-Fr. 1'500.–. 1)
-§ 9 4)
+Fr. 200.– bis Fr. 12'000.–. In familienrechtlichen Streitsachen und in Verfahren gemäss Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare
+(Partnerschaftsgesetz, PartG) vom 18. Juni 2004 1) beträgt sie Fr. 50.– bis
+Fr. 1'500.–. *
+§ 9
 
 …
 
-§ 10 5) 4. Revision
+§ 10 * 4. Revision
 1
 Die Entscheidgebühr für die Behandlung eines Revisionsgesuches beträgt Fr. 200.–
-bis Fr. 10'000.–. 1)
+bis Fr. 10'000.–.
 § 11
 5. Rechtsmittelverfahren
-1
 Die Entscheidgebühr für das Berufungsverfahren und das Beschwerdeverfahren
 vor dem Obergericht bemisst sich unter Vorbehalt von Absatz 1bis nach den für das
-erstinstanzliche Verfahren geltenden Vorschriften. 1)
+erstinstanzliche Verfahren geltenden Vorschriften.
 1bis
 Die Entscheidgebühr für das Beschwerdeverfahren vor dem Obergericht gegen
-ein Urteil der Schlichtungsbehörde beträgt Fr. 200.– bis Fr. 1'800.–. 6)
+ein Urteil der Schlichtungsbehörde beträgt Fr. 200.– bis Fr. 1'800.–.
 2
 Die Entscheidgebühr für das Beschwerdeverfahren gegen einen prozessleitenden
-Entscheid beträgt Fr. 200.– bis Fr. 1'800.–. 1)
-
-1)
-2)
-
-3)
-4)
-5)
-
-6)
-
-4
-
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Fassung gemäss Ziffer 4 des Dekrets über die Anpassungen der kantonalen Dekrete an das
-Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 248).
-SR 211.231
-Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Fassung gemäss Verordnung über die Anpassung der frankenmässig festgesetzten Beträge
-des Verfahrenskostendekretes an die Teuerung vom 20. November 2002, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 442).
-Eingefügt am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-
-221.150
+Entscheid beträgt Fr. 200.– bis Fr. 1'800.–. *
 3
-
 Die Entscheidgebühr für das Beschwerdeverfahren gegen ein Schiedsgerichtsurteil
-beträgt Fr. 200.– bis Fr. 10'000.–. 1)
+beträgt Fr. 200.– bis Fr. 10'000.–. *
+1
 
-§ 12 2) 6. Urteilserläuterung und -berichtigung 1)
-Für das Verfahren der Urteilserläuterung und -berichtigung kann eine
-Entscheidgebühr von Fr. 200.– bis Fr. 1'000.– erhoben werden, sofern das Gesuch
-abgewiesen wird. Wird das Gesuch gutgeheissen, so wird keine Gebühr erhoben. 1)
+§ 12 * 6. Urteilserläuterung und -berichtigung
+Für das Verfahren der Urteilserläuterung und -berichtigung kann eine Entscheidgebühr von Fr. 200.– bis Fr. 1'000.– erhoben werden, sofern das Gesuch abgewiesen
+wird. Wird das Gesuch gutgeheissen, so wird keine Gebühr erhoben.
 
 1
 
 § 13
-7. Gerichtskosten, Kürzung und Verzicht 1)
+7. Gerichtskosten, Kürzung und Verzicht
+Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn es gegenstandslos oder durch Klagerückzug oder -anerkennung oder durch Vergleich beendet
+wird, kann auf die Erhebung von Gerichtskosten ganz oder teilweise verzichtet werden. *
+
 1
-Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn es
-gegenstandslos oder durch Klagerückzug oder -anerkennung oder durch Vergleich
-beendet wird, kann auf die Erhebung von Gerichtskosten ganz oder teilweise
-verzichtet werden. 1)
+
+1)
+
+4
+
+SR 211.231
+
+221.150
 2
+
 Dies gilt auch in familienrechtlichen Verfahren und in Verfahren gemäss PartG,
-wenn eine Vereinbarung genehmigt wird. 3)
+wenn eine Vereinbarung genehmigt wird. *
 3
-Wenn das Urteil nicht begründet werden muss, reduzieren sich die
-Entscheidgebühren um 25 %. 4)
-§ 14 2) 8. Nichtstreitige Rechtssachen
-1
-Für Zivilsachen, die nicht in einem in der Zivilprozessordnung vorgesehenen
-Verfahren erledigt werden, beträgt die Entscheidgebühr Fr. 50.– bis Fr. 1'800.–. 1)
+Wenn das Urteil nicht begründet werden muss, reduzieren sich die Entscheidgebühren um 25 %.
+§ 14 * 8. Nichtstreitige Rechtssachen
+Für Zivilsachen, die nicht in einem in der Zivilprozessordnung vorgesehenen Verfahren erledigt werden, beträgt die Entscheidgebühr Fr. 50.– bis Fr. 1'800.–.
 2
 Vorbehalten bleiben folgende Gebührenansätze:
 a)
 Behandlung von öffentlichen Inventaren:
 Fr. 78.– bis Fr. 1'950.–
-b)
-Hinterlegung einer letztwilligen Verfügung oder eines
-Erbvertrages sowie deren Wiederaushändigung oder
-Übermittlung an eine ausserkantonale Behörde:
+b) * Hinterlegung, Wiederaushändigung oder Übermittlung
+an eine andere Behörde einer letztwilligen Verfügung,
+eines Erbvertrages, eines Vorsorgeauftrages oder einer
+Patientenverfügung einmalig:
 Fr. 39.–
 c)
-gerichtliche
-Aufzeichnung
-einer
-letztwilligen
-Verfügung:
+gerichtliche Aufzeichnung einer letztwilligen Verfügung:
 Fr. 39.– bis Fr. 130.–
+d) * Ausstellung eines Handlungsfähigkeitszeugnisses:
+Fr. 20.–
+3
+Bei einfachen Entscheiden und Vorkehren kann im Kindes- und Erwachsenenschutzrecht ganz oder teilweise auf die Erhebung einer Entscheidgebühr verzichtet
+werden. *
+1
 
-1)
-2)
-
-3)
-
-4)
-
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Fassung gemäss Verordnung über die Anpassung der frankenmässig festgesetzten Beträge
-des Verfahrenskostendekretes an die Teuerung vom 20. November 2002, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 442).
-Fassung gemäss Ziffer 4 des Dekrets über die Anpassungen der kantonalen Dekrete an das
-Partnerschaftsgesetz vom 14. November 2006, in Kraft seit 1. Januar 2007 (AGS 2006
-S. 249).
-Eingefügt am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-
-5
-
-221.150
 2.1.2. Strafsachen
-§ 15 1) 1. Strafbefehlsverfahren
+§ 15 * 1. Strafbefehlsverfahren
 1
 Die Gebühr für das Strafbefehlsverfahren einschliesslich des Vorverfahrens beträgt
 Fr. 39.– bis Fr. 1'560.–.
@@ -351,15 +285,17 @@ c)
 für den Beizug der Unfallgruppe zusätzlich Fr. 520.–
 3
 Im Jugendstrafverfahren beträgt die Gebühr Fr. 26.– bis Fr. 104.–.
-§ 16 1) 2. Verfahren vor Zwangsmassnahmengericht 2)
+§ 16 * 2. Verfahren vor Zwangsmassnahmengericht *
 1
-Das Zwangsmassnahmengericht kann in Entscheiden, die es auf Antrag der
-angeschuldigten oder angeklagten Person oder auf Antrag Dritter fällt, eine Gebühr
-von Fr. 50.– bis Fr. 500.– erheben. 2)
-§ 17 1) 3. Verfahren vor Einzelgericht, Bezirksgericht und Jugendgericht 2)
+Das Zwangsmassnahmengericht kann in Entscheiden, die es auf Antrag der angeschuldigten oder angeklagten Person oder auf Antrag Dritter fällt, eine Gebühr von
+Fr. 50.– bis Fr. 500.– erheben. *
+5
+
+221.150
+§ 17 * 3. Verfahren vor Bezirksgericht *
 1
 Die Gerichtsgebühr für das Strafverfahren vor dem Einzelgericht oder vor dem
-Bezirksgericht einschliesslich des Vorverfahrens beträgt Fr. 150.– bis Fr. 6'500.–. 2)
+Bezirksgericht einschliesslich des Vorverfahrens beträgt Fr. 150.– bis Fr. 6'500.–. *
 2
 Für die Tatbestandsaufnahme durch die Kantonspolizei bei Strassenverkehrsunfällen werden dabei pauschal berechnet:
 a)
@@ -379,244 +315,172 @@ für den Beizug der Unfallgruppe zusätzlich Fr. 520.–
 3
 Im Jugendstrafverfahren vor dem Jugendgericht beträgt die Gebühr Fr. 39.– bis
 Fr. 390.–.
-
-1)
-
-2)
-
-6
-
-Fassung gemäss Verordnung über die Anpassung der frankenmässig festgesetzten Beträge
-des Verfahrenskostendekretes an die Teuerung vom 20. November 2002, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 442).
-Fassung vom 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-5)
-
-221.150
-§ 18 1) 4. Verfahren vor Obergericht
-1
+§ 18 * 4. Verfahren vor Obergericht
 Die Gerichtsgebühr für das Berufungsverfahren und das Beschwerdeverfahren
 beträgt Fr. 65.– bis Fr. 10'420.–, im Jugendstrafverfahren Fr. 52.– bis Fr. 520.–.
 2
-… 2)
-§ 19 1) 5. Verkürztes Verfahren
+…*
 1
-Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn die
-Einsprache gegen einen Strafbefehl oder ein Rechtsmittel zurückgezogen wird, kann
-die Gerichtsgebühr bis auf Fr. 26.– gesenkt werden.
-§ 20 1) 6. Entscheide nach der Urteilsfällung
-1
-Die Gebühr für richterliche Entscheide nach der Urteilsfällung beträgt Fr. 39.– bis
-Fr. 650.–.
-§ 21 1) 7. Wiederaufnahmeverfahren
-Wird ein Wiederaufnahmegesuch abgewiesen, so beträgt die Gerichtsgebühr
-Fr. 65.– bis Fr. 1'300.–, im Jugendstrafverfahren Fr. 26.– bis Fr. 390.–.
+
+§ 19 * 5. Verkürztes Verfahren
+Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn die Einsprache gegen einen Strafbefehl oder ein Rechtsmittel zurückgezogen wird, kann die
+Gerichtsgebühr bis auf Fr. 26.– gesenkt werden.
 
 1
+
+§ 20 * 6. Entscheide nach der Urteilsfällung
+Die Gebühr für richterliche Entscheide nach der Urteilsfällung beträgt Fr. 39.– bis
+Fr. 650.–.
+
+1
+
+§ 21 * 7. Revisionsverfahren *
+Wird ein Revisionsgesuch abgewiesen, so beträgt die Gerichtsgebühr Fr. 65.– bis
+Fr. 1'300.–, im Jugendstrafverfahren Fr. 26.– bis Fr. 390.–. *
+
+1
+
+6
+
+221.150
 
 2.1.3. Verwaltungsrechtspflege
 § 22
 1. Gebührenrahmen
 1
-In der Verwaltungsrechtspflege betragen die Staatsgebühren: 1)
+In der Verwaltungsrechtspflege betragen die Staatsgebühren: *
 a)
 in den Beschwerdeverfahren vor Verwaltungsbehörden: Fr. 26.– bis
 Fr. 3'910.–
-b)
-für das Verfahren vor dem Steuerrekursgericht und den Schätzungs- und
-Rekurskommissionen: Fr. 26.– bis Fr. 6'510.–
+b) * für das Verfahren vor dem Spezialverwaltungsgericht: Fr. 26.– bis Fr. 6'510.–
 c)
 für das Verfahren vor dem Verwaltungsgericht sowie für das sozialversicherungsrechtliche Schiedsgerichtsverfahren: Fr. 26.– bis Fr. 10'420.–
-d)
-für das Verfahren vor dem Versicherungsgericht: Fr. 26.– bis Fr. 390.–
-soweit nach Bundesrecht eine Gebühr erhoben wird;
-e)
-für das Verfahren vor dem Rekursgericht im Ausländerrecht beziehungsweise
-vor der Präsidentin oder dem Präsidenten des Rekursgerichts im
-Ausländerrecht: Fr. 26.– bis Fr. 6'510.–
-
-1)
-
-2)
-
-Fassung gemäss Verordnung über die Anpassung der frankenmässig festgesetzten Beträge
-des Verfahrenskostendekretes an die Teuerung vom 20. November 2002, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 442).
-Aufgehoben am 16. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-5)
-
-7
-
-221.150
+d) * für das Verfahren vor dem Verwaltungsgericht in ausländerrechtlichen Angelegenheiten: Fr. 26.– bis Fr. 6'510.–
+e) * für das Verfahren vor dem Versicherungsgericht: Fr. 100.– bis Fr. 1'000.–
 2
-
-Das Verwaltungsgericht und das Rekursgericht im Ausländerrecht
-beziehungsweise die Präsidentin oder der Präsident des Rekursgerichts im
-Ausländerrecht können in den bei ihnen hängigen Fällen die von der Vorinstanz
-festgesetzten Gebühren reduzieren. 1)
+Das Verwaltungsgericht kann in den bei ihm hängigen Fällen die von der Vorinstanz festgesetzten Gebühren reduzieren. *
 § 23
 2. Verkürztes Verfahren
-1
 Wird ein Verfahren nicht vollständig durchgeführt, namentlich wenn es ohne
 Sachentscheid beendet wird, kann auf die Erhebung einer Staatsgebühr verzichtet
 werden.
+1
 
 2.1.4. Aufsichtsrechtliches Verfahren
 § 24
 Gebührenerhebung
 1
-Die Gerichtspräsidentin beziehungsweise der Gerichtspräsident und das
-Obergericht können für das aufsichtsrechtliche Verfahren bei mutwilliger Anzeige
-oder Beschwerdeführung sowie bei Ausfällung einer Disziplinarstrafe oder
-Anordnung einer Massnahme eine Gebühr von Fr. 100.– bis Fr. 1'500.– erheben. 2)
+Für das aufsichtsrechtliche Verfahren kann bei mutwilliger Anzeige oder Beschwerdeführung sowie bei Ausfällung einer Disziplinarstrafe oder Anordnung einer
+Massnahme eine Gebühr von Fr. 100.– bis Fr. 1'500.– erhoben werden. *
 2
-… 3)
+…
 
 2.2. Kanzleigebühr
 § 25
-1. Für verwaltungsrechtliche Entscheide 2)
+1. Für verwaltungsrechtliche Entscheide
 1
 In verwaltungsrechtlichen Verfahren wird für die Ausfertigung und die Zustellung
 des Endentscheides und der gesondert weiterziehbaren Zwischenentscheide eine
-Kanzleigebühr erhoben. 2)
+Kanzleigebühr erhoben.
 2
 Gebührenpflichtig sind die Originalausfertigung für die entscheidende Behörde
-sowie je eine Kopie für jede Partei, die Vertreter und die Vorinstanz bei
-Rechtsmittelverfahren, ferner die Umschläge für den Versand als Gerichtsurkunde.
-3
-Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 4).
-2. Für andere Verrichtungen
-§ 26
-1
-Für die Erstellung von Abschriften, Auszügen, Duplikaten, Kopien sowie für
-aufwendige Nachforschungen in Registern, Akten usw. wird eine Kanzleigebühr
-erhoben.
-1)
+sowie je eine Kopie für jede Partei, die Vertreter und die Vorinstanz bei Rechtsmittelverfahren, ferner die Umschläge für den Versand als Gerichtsurkunde.
 
-2)
-3)
-4)
-
-8
-
-Fassung gemäss § 47 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom 14. Januar
-1997, in Kraft seit 1. August 1997 (AGS 1997 S. 162).
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Verordnung über die Kanzleigebühren vom 14. Oktober 1991 (SAR 661.113)
+7
 
 221.150
-2
+3
 
 Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 1).
 
+§ 26
+2. Für andere Verrichtungen
+1
+Für die Erstellung von Abschriften, Auszügen, Duplikaten, Kopien sowie für aufwendige Nachforschungen in Registern, Akten usw. wird eine Kanzleigebühr erhoben.
+2
+Der Regierungsrat bestimmt durch Verordnung die Gebührenansätze 1).
 § 27
 3. Verzicht auf die Kanzleigebühr
-1
 In Verfahren der Verwaltungsrechtspflege und in aufsichtsrechtlichen Verfahren,
 für die keine Gerichts- oder Staatsgebühr erhoben wird, kann auf die Erhebung der
 Kanzleigebühren verzichtet werden.
+1
 
-2.3. Auslagen im Verfahren der Verwaltungsrechtspflege 2)
+2.3. Auslagen im Verfahren der Verwaltungsrechtspflege
 § 28
 1. Barauslagen
 1
 Die Barauslagen umfassen die im Verfahren entstandenen Kosten, namentlich für
-Porti, Telefone, Reisen und Verpflegung, Entschädigungen an Zeugen und
-Sachverständige, Publikationskosten usw. 2)
+Porti, Telefone, Reisen und Verpflegung, Entschädigungen an Zeugen und Sachverständige, Publikationskosten usw.
 
 2.4. Entschädigung der Zeugen, Auskunftspersonen und
-Sachverständigen 3)
+Sachverständigen
 § 29
 2. Entschädigung der Zeugen und Auskunftspersonen
 1
-Die Zeugen erhalten für das Erscheinen vor einer Behörde folgende
-Entschädigungen:
-a) 4) für die Zeitversäumnis einschliesslich der Reisezeit: Fr. 13.– pro Stunde;
-b) 4) für nachgewiesenen Lohn- oder Verdienstausfall kann an Stelle der
-Entschädigung gemäss lit. a eine solche von bis zu Fr. 65.– pro Stunde
-ausgerichtet werden;
+Die Zeugen erhalten für das Erscheinen vor einer Behörde folgende Entschädigungen:
+a) * für die Zeitversäumnis einschliesslich der Reisezeit: Fr. 13.– pro Stunde;
+b) * für nachgewiesenen Lohn- oder Verdienstausfall kann an Stelle der Entschädigung gemäss lit. a eine solche von bis zu Fr. 65.– pro Stunde ausgerichtet
+werden;
 c)
-eine Spesenentschädigung nach den für Dienstreisen des Staatspersonals
-geltenden Bestimmungen 5).
+eine Spesenentschädigung nach den für Dienstreisen des Staatspersonals geltenden Bestimmungen 2).
 2
-Auskunftspersonen erhalten eine Entschädigung nach denselben Ansätzen, in
-besonderen Fällen kann davon abgesehen werden.
-3. Entschädigung der Sachverständigen und Dolmetscher
-§ 30
-Die entscheidende Behörde bestimmt die Entschädigung der Sachverständigen und
-Übersetzerinnen und Übersetzer. 2)
-
-1
+Auskunftspersonen erhalten eine Entschädigung nach denselben Ansätzen, in besonderen Fällen kann davon abgesehen werden.
 
 1)
 2)
-3)
-4)
 
-5)
+8
 
 Verordnung über die Kanzleigebühren vom 14. Oktober 1991 (SAR 661.113)
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Eingefügt am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Fassung gemäss Verordnung über die Anpassung der frankenmässig festgesetzten Beträge
-des Verfahrenskostendekretes an die Teuerung vom 20. November 2002, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 442).
 SAR 165.170; SAR 165.171
 
-9
-
 221.150
-3. … 1)
-§ 31 1) …
+§ 30
+3. Entschädigung der Sachverständigen und Dolmetscher
+1
+Die entscheidende Behörde bestimmt die Entschädigung der Sachverständigen und
+Übersetzerinnen und Übersetzer.
+
+3. …
+§ 31
+
+…
 
 4. Kosten der eingestellten Strafuntersuchung
-§ 32 2) Gebühr für das Vorverfahren
+§ 32 * Gebühr für das Vorverfahren
 1
-Hat der Beschuldigte oder der Anzeiger die Kosten einer eingestellten
-Strafuntersuchung zu tragen, kann der Staatsanwalt bzw. der Jugendanwalt für die
-Durchführung des Verfahrens eine Gebühr von Fr. 26.– bis Fr. 390.– bzw. eine
-solche von Fr. 13.– bis Fr. 65.– verlangen und für die Einstellungsverfügung eine
-Kanzleigebühr gemäss § 25 erheben.
+Hat der Beschuldigte oder der Anzeiger die Kosten einer eingestellten Strafuntersuchung zu tragen, kann der Staatsanwalt bzw. der Jugendanwalt für die Durchführung des Verfahrens eine Gebühr von Fr. 26.– bis Fr. 390.– bzw. eine solche von
+Fr. 13.– bis Fr. 65.– verlangen und für die Einstellungsverfügung eine Kanzleigebühr gemäss § 25 erheben.
 
 5. Schlussbestimmungen
 § 33
 1. Anpassung an die Teuerung
 1
-Der Regierungsrat kann die frankenmässig festgesetzten Beträge durch
-Verordnung der Teuerung anpassen.
-2. Aufhebung bisherigen Rechts
+Der Regierungsrat kann die frankenmässig festgesetzten Beträge durch Verordnung der Teuerung anpassen.
 § 34
-Mit dem Inkrafttreten dieses Dekretes sind alle ihm widersprechenden
-Bestimmungen aufgehoben, insbesondere das Dekret über die Gebühren in Zivilund Strafsachen und die Entschädigung der Parteien, Zeugen und Sachverständigen
-vom 9. Januar 1968 3), sowie das Dekret über die Gebühren und Entschädigungen in
-den Verfahren gemäss Gesetz über die Verwaltungsrechtspflege vom 14. Oktober
-1969 4).
-
+2. Aufhebung bisherigen Rechts
+Mit dem Inkrafttreten dieses Dekretes sind alle ihm widersprechenden Bestimmungen aufgehoben, insbesondere das Dekret über die Gebühren in Zivil- und Strafsachen und die Entschädigung der Parteien, Zeugen und Sachverständigen vom
+9. Januar 1968 1), sowie das Dekret über die Gebühren und Entschädigungen in den
+Verfahren gemäss Gesetz über die Verwaltungsrechtspflege vom 14. Oktober
+1969 2).
 1
 
 § 35
-3. Übergangsbestimmung 5)
+3. Übergangsbestimmung
 1
 Für Verfahren, die nach altem Verfahrensrecht durchgeführt werden, gelten die
-bisherigen Bestimmungen dieses Dekretes. 5)
+bisherigen Bestimmungen dieses Dekretes.
 2
-… 1)
+…
 
 1)
 2)
 
-3)
-4)
-5)
-
-10
-
-Aufgehoben am 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
-Fassung gemäss Verordnung über die Anpassung der frankenmässig festgesetzten Beträge
-des Verfahrenskostendekretes an die Teuerung vom 20. November 2002, in Kraft seit
-1. Januar 2003 (AGS 2002 S. 442).
 AGS Bd. 6 S. 721; Bd. 8 S. 652
 AGS Bd. 7 S. 350; Bd. 8 S. 70
-Fassung vom 23. März 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-8)
+
+9
 
 221.150
 § 36
@@ -636,6 +500,516 @@ Inkrafttreten: 1. Januar 1988 1)
 
 1)
 
+10
+
 RRB vom 23. November 1987 (AGS Bd. 12 S. 401).
 
+221.150
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+14.01.1997
+10.11.1998
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+14.11.2006
+14.11.2006
+14.11.2006
+16.03.2010
+16.03.2010
+16.03.2010
+16.03.2010
+16.03.2010
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+
+Inkrafttreten
+01.08.1997
+01.01.1999
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 22 Abs. 2
+§ 1 Abs. 2
+§ 5 Abs. 1
+§ 5 Abs. 2
+§6
+§ 7 Abs. 1
+§ 7 Abs. 4
+§ 10
+§ 11 Abs. 2
+§ 11 Abs. 3
+§ 12
+§ 13 Abs. 1
+§ 14
+§ 15
+§ 16
+§ 17
+§ 18
+§ 19
+§ 20
+§ 21
+§ 22 Abs. 1
+§ 24 Abs. 1
+§ 29 Abs. 1, lit. a)
+§ 29 Abs. 1, lit. b)
+§ 32
+§ 7 Abs. 6
+§8
+§ 13 Abs. 2
+§ 16
+§ 16 Abs. 1
+§ 17
+§ 17 Abs. 1
+§ 18 Abs. 2
+§6
+§7
+§8
+§ 8 Abs. 1
+§ 14 Abs. 2, lit. b)
+§ 14 Abs. 2, lit. d)
+§ 14 Abs. 3
+§ 17
+§ 21
+§ 21 Abs. 1
+§ 22 Abs. 1, lit. b)
+§ 22 Abs. 1, lit. d)
+§ 22 Abs. 1, lit. e)
+§ 22 Abs. 2
+§ 24 Abs. 1
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 1997 S. 162
+AGS 1998 S. 265
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2006 S. 248
+AGS 2006 S. 249
+AGS 2006 S. 249
+AGS 2010/5-8
+AGS 2010/5-8
+AGS 2010/5-8
+AGS 2010/5-8
+AGS 2010/5-8
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+
 11
+
+221.150
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 2
+§ 5 Abs. 1
+§ 5 Abs. 2
+§6
+§6
+§7
+§ 7 Abs. 1
+§ 7 Abs. 4
+§ 7 Abs. 6
+§8
+§8
+§ 8 Abs. 1
+§ 10
+§ 11 Abs. 2
+§ 11 Abs. 3
+§ 12
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 14
+§ 14 Abs. 2, lit. b)
+§ 14 Abs. 2, lit. d)
+§ 14 Abs. 3
+§ 15
+§ 16
+§ 16
+§ 16 Abs. 1
+§ 17
+§ 17
+§ 17
+§ 17 Abs. 1
+§ 18
+§ 18 Abs. 2
+§ 19
+§ 20
+§ 21
+§ 21
+§ 21 Abs. 1
+§ 22 Abs. 1
+§ 22 Abs. 1, lit. b)
+§ 22 Abs. 1, lit. d)
+§ 22 Abs. 1, lit. e)
+§ 22 Abs. 2
+§ 22 Abs. 2
+§ 24 Abs. 1
+§ 24 Abs. 1
+§ 29 Abs. 1, lit. a)
+§ 29 Abs. 1, lit. b)
+§ 32
+
+12
+
+Beschluss
+10.11.1998
+20.11.2002
+20.11.2002
+20.11.2002
+06.12.2011
+06.12.2011
+20.11.2002
+20.11.2002
+14.11.2006
+14.11.2006
+06.12.2011
+06.12.2011
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+20.11.2002
+14.11.2006
+20.11.2002
+06.12.2011
+06.12.2011
+06.12.2011
+20.11.2002
+20.11.2002
+16.03.2010
+16.03.2010
+20.11.2002
+16.03.2010
+06.12.2011
+16.03.2010
+20.11.2002
+16.03.2010
+20.11.2002
+20.11.2002
+20.11.2002
+06.12.2011
+06.12.2011
+20.11.2002
+06.12.2011
+06.12.2011
+06.12.2011
+14.01.1997
+06.12.2011
+20.11.2002
+06.12.2011
+20.11.2002
+20.11.2002
+20.11.2002
+
+Inkrafttreten
+01.01.1999
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2013
+01.01.2013
+01.01.2003
+01.01.2003
+01.01.2007
+01.01.2007
+01.01.2013
+01.01.2013
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2007
+01.01.2003
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2003
+01.01.2003
+01.01.2011
+01.01.2011
+01.01.2003
+01.01.2011
+01.01.2013
+01.01.2011
+01.01.2003
+01.01.2011
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2013
+01.01.2013
+01.01.2003
+01.01.2013
+01.01.2013
+01.01.2013
+01.08.1997
+01.01.2013
+01.01.2003
+01.01.2013
+01.01.2003
+01.01.2003
+01.01.2003
+
+Änderung
+eingefügt
+geändert
+geändert
+totalrevidiert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+totalrevidiert
+Titel geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+totalrevidiert
+Titel geändert
+geändert
+totalrevidiert
+Titel geändert
+Titel geändert
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+
+AGS Fundstelle
+AGS 1998 S. 265
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2006 S. 248
+AGS 2006 S. 249
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2006 S. 249
+AGS 2002 S. 442
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2010/5-8
+AGS 2010/5-8
+AGS 2002 S. 442
+AGS 2010/5-8
+AGS 2012/6-4
+AGS 2010/5-8
+AGS 2002 S. 442
+AGS 2010/5-8
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2002 S. 442
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 2012/6-4
+AGS 1997 S. 162
+AGS 2012/6-4
+AGS 2002 S. 442
+AGS 2012/6-4
+AGS 2002 S. 442
+AGS 2002 S. 442
+AGS 2002 S. 442
