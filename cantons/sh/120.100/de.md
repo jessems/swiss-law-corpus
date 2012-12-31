@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "120.100"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/70737/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/70739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14012"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ Lebensmittel- und Sittenpolizei.
 Amtsblatt 1999, S. 1123.
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 1
 
@@ -65,7 +65,8 @@ g) die Feuerwehr;
 h) der Zivilschutz;
 i) die Sicherstellung der elementaren Lebensbedürfnisse, insbesondere die Versorgung und die Entsorgung, sowie der Schutz
 der Umwelt;
-k) das Sozialhilfe-, Vormundschafts- und Erbschaftswesen;
+k) das Sozialhilfewesen, die Führung von Berufsbeistandschaf28)
+ten, das Erbschaftswesen;
 l) das Schulwesen;
 m) die Förderung des kulturellen Lebens und der Volksgesundheit;
 n) die Raumplanung;
@@ -74,47 +75,44 @@ p) die Förderung der Volkswirtschaft.
 Art. 3
 Autonomie
 
-1 Die Gemeinden ordnen ihre Angelegenheiten im Rahmen der
+Die Gemeinden ordnen ihre Angelegenheiten im Rahmen der
 Verfassung, der Gesetze und des ihnen zustehenden Ermessens
 selbständig.
-2
-Sie erlassen eine Gemeindeverfassung und die für die Organisation und die Erfüllung ihrer Aufgaben notwendigen Gemeindereglemente.
+2 Sie erlassen eine Gemeindeverfassung und die für die Organisation und die Erfüllung ihrer Aufgaben notwendigen Gemeindereglemente.
+1
 
 Art. 4
 Steuern und
 weitere
 Abgaben
 
+Kanton und
+Gemeinden
+
+2
+
 1 Die Gemeinden erheben Steuern. Der Gemeindesteuerfuss wird
 mit dem Voranschlag festgesetzt.
 2 Die Gemeinde kann Gebühren und Beiträge erheben.
 
 Art. 5
-Kanton und
-Gemeinden
-
-Die Gemeinden unterstehen der Aufsicht des Kantons.
+1 Die Gemeinden unterstehen der Aufsicht des Kantons.
+2
 Der Kanton und Gemeinden können vereinbaren, einander einzelne Verwaltungsaufgaben gegen Entgelt zur Erledigung zu übertragen.
-3 Der Kanton beteiligt sich am Finanzausgleich zwischen den Gemeinden.
-1
-2
-
-2. Wahlen
-Art. 6
-Wahlverfahren
-
-2
-
-1
-Die Wahlen an der Urne oder in der Gemeindeversammlung werden, unter Vorbehalt von Art. 36, nach den Bestimmungen des
+3
+Der Kanton beteiligt sich am Finanzausgleich zwischen den Gemeinden.
 
 Schaffhauser Rechtsbuch 1997
 
+Gemeindegesetz
+
 120.100
 
-Gemeindegesetz
+2. Wahlen
+Art. 6
+1 Die Wahlen an der Urne oder in der Gemeindeversammlung wer- Wahlverfahren
+den, unter Vorbehalt von Art. 36, nach den Bestimmungen des
 2)
-
 Wahlgesetzes durchgeführt, Wahlen durch Behörden nach deren
 Geschäftsordnung.
 2 An der Urne werden gewählt:
@@ -129,33 +127,27 @@ nur wählbar ist, wer auch als Mitglied der Behörde gewählt worden
 ist. In diesem Fall sind die entsprechenden Funktionen durch die
 Stimmberechtigten auf dem Wahlzettel zusätzlich zu bezeichnen.
 Die Gemeindeverfassung regelt das Weitere.
+
 Art. 7
 Wahlfähigkeit
 Wählbar ist:
 a) in den Gemeinderat, den Einwohnerrat und die Schulbehörde,
 als Präsidentin oder Präsident und Vizepräsidentin oder Vizepräsident der Gemeindeversammlung sowie als Stimmenzählerin oder Stimmenzähler jede in der Gemeinde stimmberechtigte Person;
-b) für alle übrigen auf Amtsdauer gewählte Personen 20) oder als
+b) für alle übrigen auf Amtsdauer gewählte Personen oder als
 Mitglied einer Kommission, unter Vorbehalt von Art. 66, jede
-urteilsfähige Person, die nicht entmündigt ist.
+28)
+Person, die nicht unter umfassender Beistandschaft ist.
 Art. 8
-1
 Mitglieder des Gemeinderates und der Rechnungs- oder Ge- Unvereinschäftsprüfungskommission können nicht gleichzeitig der jeweils barkeiten
 anderen Behörde, die Mitglieder des Gemeinderates nicht dem
 Einwohnerrat angehören.
 2 Die im Dienst der Gemeinde stehenden Personen können nicht
 der Rechnungs- oder Geschäftsprüfungskommission und der Behörde angehören, der die entsprechende Aufsichtsbefugnis zukommt. Sie können aber Mitglieder des Einwohnerrates sein.
-
-Art. 9a
-
-24)
-
 1
-Schliessen sich Gemeinden zusammen, so können sie im Vertrag Gemeindeüber den Zusammenschluss vorsehen, für die laufende und eine zusammenschluss
-weitere Amtsperiode von den in diesem Gesetz oder im Gemeinde-
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 3
 
@@ -163,7 +155,15 @@ Schaffhauser Rechtsbuch 1997
 
 Gemeindegesetz
 
-recht festgelegten Obergrenzen für die Zahl von Behördemitglieder
+Art. 9a
+Gemeindezusammenschluss
+
+24)
+
+1
+Schliessen sich Gemeinden zusammen, so können sie im Vertrag
+über den Zusammenschluss vorsehen, für die laufende und eine
+weitere Amtsperiode von den in diesem Gesetz oder im Gemeinderecht festgelegten Obergrenzen für die Zahl von Behördemitglieder
 abzuweichen.
 2 Für die gleiche Zeit können sie im Vertrag den vor dem Zusammenschluss selbständigen Gemeinden feste Sitzansprüche im
 Gemeinderat, der Schulbehörde sowie der Bürgerkommission einräumen. In diesem Fall ist als Mitglied in die Behörde für den festen
@@ -174,7 +174,7 @@ hat.
 Art. 10
 Ausstand
 
-Ein Mitglied des Einwohnerrates oder seiner Kommissionen tritt
+1 Ein Mitglied des Einwohnerrates oder seiner Kommissionen tritt
 bei der Behandlung von Geschäften, die es persönlich betreffen, in
 den Ausstand. Die Gemeindeverfassung kann weitere Ausstandsgründe vorsehen.
 2
@@ -195,23 +195,20 @@ c) die Namen der Antragstellerinnen und Antragsteller und die Anträge;
 d) die Verhandlungen summarisch, die Beschlüsse im Wortlaut,
 bei Abstimmungen und Wahlen auch das Ergebnis;
 e) die Erwägungen, soweit ein Beschluss der Begründung bedarf.
-3
-Die Mitglieder der Gemeindebehörden und die stimmberechtigten
-Teilnehmerinnen und Teilnehmer der Gemeindeversammlung können kurze Erklärungen zu Protokoll geben.
 
 4
 
 Schaffhauser Rechtsbuch 1997
 
-1
-
 Art. 11
 1
 
-120.100
-
 Gemeindegesetz
 
+120.100
+
+3 Die Mitglieder der Gemeindebehörden und die stimmberechtigten
+Teilnehmerinnen und Teilnehmer der Gemeindeversammlung können kurze Erklärungen zu Protokoll geben.
 4 Das Protokoll ist von der Protokollführerin oder vom Protokollführer zu unterschreiben.
 5 Die Gemeindeorgane beschliessen über die Genehmigung des
 Protokolls gemäss Gemeindeverfassung oder nach ihrer Geschäftsordnung.
@@ -221,12 +218,13 @@ Die Protokolle der Gemeindeversammlung und der öffentlichen Sit- Einsicht in
 zungen des Einwohnerrates stehen den Stimmberechtigten zur Protokolle
 Einsicht auf der Gemeindekanzlei oder dem von der Gemeinde bestimmten Ort offen.
 Art. 13
-1 Die Gemeinden führen eine geordnete Sammlung ihrer in Kraft Sammlung der
+Die Gemeinden führen eine geordnete Sammlung ihrer in Kraft Sammlung der
 Gemeindestehenden allgemeinverbindlichen Erlasse.
 erlasse; Einsicht
 2 Wer in der Gemeinde wohnt und andere Personen, die ein Inte- und Bezug
 resse haben, können die Sammlung auf der Gemeindekanzlei oder
 dem von der Gemeinde bestimmten Ort einsehen sowie die Erlasse beziehen.
+1
 
 Art. 14
 1
@@ -241,17 +239,17 @@ von ihm eingesetzten Kommissionen entscheidet der Einwohnerrat,
 in den übrigen Fällen der Gemeinderat.
 
 Art. 15
+1 Eine Kommission besteht aus mindestens drei Mitgliedern.
 Kommissionen
-Eine Kommission besteht aus mindestens drei Mitgliedern.
+2
 Die Wahl erfolgt auf die verfassungsmässige Amtsdauer, wenn im
 Wahlbeschluss keine abweichende Regelung getroffen worden ist.
-3 Sofern nichts anderes bestimmt ist, konstituiert sich die Kommission selbst.
-1
-2
+3
+Sofern nichts anderes bestimmt ist, konstituiert sich die Kommission selbst.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
+1/2013
 
 5
 
@@ -408,9 +406,9 @@ privatrechtlichen oder gemischtwirtschaftlichen Unternehmungen oder Organisation
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 lehen an solche;
 Oberaufsicht über die Gemeindebehörden und über die Gemeindeverwaltung, einschliesslich Gemeindeanstalten;
@@ -427,16 +425,14 @@ unterliegt der Gemeindeabstimmung an der Urne.
 n)
 
 Art. 27
+1 Die Gemeindeversammlung tritt zusammen:
 Einberufung
-Die Gemeindeversammlung tritt zusammen:
 a) auf Einladung des Gemeinderates;
 b) auf Antrag eines Sechstels der Stimmberechtigten;
 c) auf Anordnung des Regierungsrates.
 2 Begehren gemäss Abs. 1 lit. b sind der Gemeindekanzlei mit den
 notwendigen Unterschriften und unter Angabe der Anträge schriftlich einzureichen. Der Gemeinderat hat die Versammlung innert
 zwei Monaten durchzuführen.
-1
-
 Art. 28
 Der Gemeinderat bereitet die Geschäfte der Gemeindeversamm- Vorbereitung
 der Geschäfte
@@ -512,9 +508,9 @@ ohne Stimmrecht erteilt werden, wenn die Versammlung damit einverstanden ist.
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 Art. 34
 1
@@ -553,7 +549,7 @@ Einwand erhoben, entscheidet die Versammlung.
 1
 
 Art. 37
-Die Versammlungsleitung und die Mitglieder des Gemeinderates Stimmrecht der
+1 Die Versammlungsleitung und die Mitglieder des Gemeinderates Stimmrecht der
 Versammlungssind stimmberechtigt.
 leitung und der
 2
@@ -563,13 +559,10 @@ oder der Gemeindeschreiber haben sich der Stimme zu enthalten
 bei der Abnahme der Rechnung sowie bei anderen Beschlüssen,
 die in Ausübung der Aufsichtsbefugnis der Gemeindeversammlung
 über den Gemeinderat oder die Gemeindeverwaltung ergehen.
-1
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
-
-11
+1/2008 11
 
 120.100
 
@@ -623,9 +616,9 @@ Befugnisse der Gemeindeversammlung zu.
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 Art. 42
 1
@@ -670,9 +663,7 @@ Sie kann in Form einer einfachen Anregung oder eines ausgearbeiteten Entwurfs ei
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
-
-13
+1/2008 13
 
 120.100
 
@@ -735,9 +726,9 @@ die Schlussabstimmung in der Gemeindeversammlung stattfindet.
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 3 Im übrigen sind die Art. 39 ff., mit Ausnahme der Bestimmungen
 über das Referendum und die Wahl der Rechnungs- oder Geschäftsprüfungskommission, anwendbar.
@@ -778,9 +769,7 @@ Referate fest und teilt sie seinen Mitgliedern zu.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
-
-15
+1/2008 15
 
 120.100
 
@@ -833,9 +822,9 @@ ausdrücklich zu Protokoll dagegen verwahrt haben.
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 2 Wer eine Sitzung ohne gültige Entschuldigung versäumt hat, haftet dennoch für die in derselben gefassten Beschlüsse, sofern er
 sich nicht in der nächsten Sitzung verwahrt.
@@ -873,9 +862,7 @@ mit dem Ratsmitglied, dessen Amtsbereich betroffen ist. Der Gemeinderat ist an d
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
-
-17
+1/2013 17
 
 120.100
 
@@ -923,19 +910,20 @@ oder Schreiber
 18
 
 1
-Die Gemeindeverfassung kann vorsehen, dass für bestimmte Geschäftsbereiche, insbesondere für das Vormundschafts- und Erbschaftswesen, besondere Schreiberinnen oder Schreiber bestimmt
-werden.
-2 Im Rahmen ihres Aufgabenbereichs kommen ihnen die Rechte
+Die Gemeindeverfassung kann vorsehen, dass für bestimmte Geschäftsbereiche, insbesondere für das Erbschaftswesen, besonde28)
+re Schreiberinnen oder Schreiber bestimmt werden.
+2
+Im Rahmen ihres Aufgabenbereichs kommen ihnen die Rechte
 und Pflichten der Gemeindeschreiberin oder des Gemeindeschreibers zu.
 
 Schaffhauser Rechtsbuch 1997
-
-120.100
 
 Gemeindegesetz
 
 Art. 65
 Der Gemeinderat regelt die Stellvertretung.
+
+120.100
 
 Stellvertretung
 
@@ -967,9 +955,7 @@ des Einwohnerrates, an denen die Rechnung beziehungsweise der
 
 Schaffhauser Rechtsbuch 1997
 
-1/2008
-
-19
+1/2008 19
 
 120.100
 
@@ -1011,9 +997,9 @@ den Einwohnerrat, allenfalls unter Vorbehalt des fakultativen Referendums, und d
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 Art. 73
 1
@@ -1052,9 +1038,7 @@ zu beschliessen. Sie ist nur zulässig:
 a) zur Speisung von Fonds, die das übergeordnete Recht vorschreibt;
 Schaffhauser Rechtsbuch 1997
 
-1/2008
-
-21
+1/2008 21
 
 120.100
 
@@ -1113,9 +1097,9 @@ Rechnung mittelfristig ausgleicht. Er kann niedriger angesetzt wer-
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 den, wenn der Ausfall durch Eigenkapital oder Vorfinanzierungen
 gedeckt ist.
@@ -1147,15 +1131,11 @@ Objektsteuer vorsehen, deren Ertrag zur Abschreibung der Investition in diesem Z
 nach kaufmännischen Grundsätzen bewertet und abgeschrieben.
 
 Art. 85
-Ein Bilanzfehlbetrag ist innert längstens fünf Jahren abzuschreiben.
+Ein Bilanzfehlbetrag ist innert längstens fünf Jahren abzuschreiben. Bilanzfehlbetrag
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
-
-Bilanzfehlbetrag
-
-23
+1/2010 23
 
 120.100
 
@@ -1206,9 +1186,9 @@ die in der Gemeinde ohne Begründung eines Wohnsitzes eine
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 selbstständige Erwerbstätigkeit aufnehmen oder eine solche aufgeben.
 3 Nicht meldepflichtig sind Personen, die sich ohne Begründung eines Wohnsitzes weniger als drei Monate zu einem besonderen
@@ -1252,18 +1232,15 @@ c) Logisgeber über die in ihrem Haushalt wohnenden Personen.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
-
-25
+1/2010 25
 
 120.100
 
 Gemeindegesetz
 
 Art. 92
-Wohnungsidentifikator und
+
 26)
-nummerierung
 
 1
 Industrielle Werke und andere Stellen, die über Daten zur Bestimmung oder Nachführung des Wohnungsidentifikators einer
@@ -1278,6 +1255,15 @@ Art. 93
 Straf26)
 bestimmung
 
+Wer seine Melde-, die Wahrheits- oder Auskunftspflicht verletzt,
+wird im Rahmen der Strafbefugnis des Gemeinderates mit Busse
+bestraft.
+Art. 94
+
+Übermittlung
+der Einwohnerregisterdaten
+bei Wegzug 26)
+
 26
 
 26)
@@ -1291,17 +1277,6 @@ Art. 95
 Bekanntgabe
 von Einwohner26)
 registerdaten
-
-26)
-
-Wer seine Melde-, die Wahrheits- oder Auskunftspflicht verletzt,
-wird im Rahmen der Strafbefugnis des Gemeinderates mit Busse
-bestraft.
-Art. 94
-
-Übermittlung
-der Einwohnerregisterdaten
-bei Wegzug 26)
 
 26)
 
@@ -1321,9 +1296,13 @@ auf die kantonale Plattform «Personendaten».
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
+Wohnungsidentifikator und
+26)
+nummerierung
 
 Gemeindegesetz
+
+120.100
 
 4 Der Regierungsrat regelt die weitere Bekanntgabe von Registerdaten an kantonale Stellen.
 
@@ -1367,9 +1346,7 @@ Die Bürgerkommission besteht aus der in der Gemeindeverfassung bestimmten Anzah
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
-
-27
+1/2010 27
 
 120.100
 
@@ -1419,9 +1396,9 @@ Art. 101
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 Art. 102
 An der Zusammenarbeit können sich nach den Grundsätzen dieses Beteiligung
@@ -1470,17 +1447,16 @@ Art. 106
 
 23)
 
-Die Verbandsordnung hat Bestimmungen zu enthalten über:
-a) Name, Sitz und Zweck des Verbandes;
 1
 
-Schaffhauser Rechtsbuch 1997
+Die Verbandsordnung hat Bestimmungen zu enthalten über:
+a) Name, Sitz und Zweck des Verbandes;
 
 Verbandsordnung
 
-1/2010
+Schaffhauser Rechtsbuch 1997
 
-29
+1/2010 29
 
 120.100
 
@@ -1544,11 +1520,11 @@ Haftungsgesetz.
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
 
 Art. 109
+
+120.100
 
 23)
 
@@ -1601,9 +1577,7 @@ bedarf der Genehmigung durch den Kantonsrat.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
-
-31
+1/2010 31
 
 120.100
 
@@ -1660,9 +1634,9 @@ Auskünfte zu erteilen.
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 Art. 117
 1
@@ -1701,9 +1675,7 @@ zum Ergebnis der Untersuchung zu äussern.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
-
-33
+1/2010 33
 
 120.100
 
@@ -1773,9 +1745,9 @@ Beschwerde
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 von Personen, die ein schutzwürdiges Interesse daran haben, mit
 Beschwerde beim Regierungsrat angefochten werden:
@@ -1821,9 +1793,7 @@ Zuständigkeiten bleiben vorbehalten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
-
-35
+1/2011 35
 
 120.100
 
@@ -1916,9 +1886,7 @@ wohnergemeinden zu erhebenden Einbürgerungsgebühren festge2
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
-
-37
+1/2010 37
 
 120.100
 
@@ -1975,9 +1943,9 @@ worden sind, behalten ihre Gültigkeit bei.
 
 Schaffhauser Rechtsbuch 1997
 
-120.100
-
 Gemeindegesetz
+
+120.100
 
 2 Die Reglemente der Bürgergemeinden sowie ihre Gebührenordnungen gelten bis zum Erlass der entsprechenden Reglemente
 durch die zuständigen Gemeindeorgane weiter.
@@ -2020,9 +1988,7 @@ gierungsrat in Kraft gesetzt.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
-
-39
+1/2013 39
 
 120.100
 
@@ -2051,7 +2017,6 @@ Fussnoten:
 16)
 18)
 19)
-20)
 21)
 22)
 23)
@@ -2059,6 +2024,8 @@ Fussnoten:
 26)
 
 27)
+
+28)
 
 40
 
@@ -2083,8 +2050,6 @@ Aufgehoben durch G vom 22. September 2003, in Kraft getreten am
 1. Januar 2004 (Amtsblatt 2003, S. 1387; 2004, S. 33).
 Fassung gemäss G vom 8. Dezember 2003, in Kraft getreten am 1.
 Januar 2005 (Amtsblatt 2003, S. 1747; 2004, S. 1918).
-Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar
-2005 (Amtsblatt 2004, S. 1825, S. 1875).
 Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
 Aufgehoben durch G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 735, S. 1263).
 Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1. Juli
@@ -2094,5 +2059,7 @@ Eingefügt durch G vom 22. Januar 2007, in Kraft getreten am 1. Juli
 Fassung gemäss G vom 27. Oktober 2008, in Kraft getreten am 1.
 April 2009 (Amtsblatt 2008, S. 1591, 2009, S. 290); von der Bundeskanzlei genehmigt am 16. März 2009.
 Eingefügt durch G vom 27. Oktober 2008, in Kraft getreten am 1. April 2009 (Amtsblatt 2008, S. 1591, 2009, S. 290); von der Bundeskanzlei genehmigt am 16. März 2009.
+Fassung gemäss G vom 21. November 2011, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2011, S. 1591, Amtsblatt 2012, S. 320).
 
 Schaffhauser Rechtsbuch 1997
