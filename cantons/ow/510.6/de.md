@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.6"
 title: "Gesetz über den Schutz bei häuslicher Gewalt"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/70065/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/70068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13825"
 format: "pdf"
 ---
@@ -12,27 +12,26 @@ format: "pdf"
 510.6
 Gesetz
 über den Schutz bei häuslicher Gewalt
-vom 21. Mai 20101
-
+vom 21. Mai 2010 (Stand 1. Januar 2013)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung von Artikel 28b Absatz 4 des
-Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)2,
+Zivilgesetzbuches vom 10. Dezember 1907 (ZGB)1),
 
 Schweizerischen
 
-gestützt auf Artikel 60 der Kantonsverfassung vom 19. Mai 19683,
+gestützt auf Artikel 60 der Kantonsverfassung vom 19. Mai 1968 2),
 beschliesst:
-
-I. Allgemeines
+1. Allgemeines
 Art. 1
 
 Zweck
 
-Zum Schutz gegen Gewalt, Drohungen oder Nachstellungen regelt dieses
-Gesetz die Zuständigkeit sowie das Verfahren bei der Ausweisung der
-verletzenden Person aus der gemeinsamen Wohnung.
+1
 
-II. Behörden
+Zum Schutz gegen Gewalt, Drohungen oder Nachstellungen regelt
+dieses Gesetz die Zuständigkeit sowie das Verfahren bei der Ausweisung
+der verletzenden Person aus der gemeinsamen Wohnung.
+2. Behörden
 Art. 2
 
 Aufsicht
@@ -46,6 +45,16 @@ ausgeübt.
 Das Sicherheits- und Justizdepartement kann in Weisungen
 insbesondere die Organisation, die Aufgaben sowie die Koordination der
 Beratungsstellen regeln.
+
+1
+2
+
+SR 220
+GDB 101.0
+
+OGS 2010, 34
+
+510.6
 Art. 3
 
 1. Polizei
@@ -57,15 +66,14 @@ Die Polizei ist zuständig für die sofortige Ausweisung gemäss Art. 28b
 Abs. 4 ZGB. Sie informiert die ausgewiesene Person über den räumlichen
 Bereich, auf welchen sich die Ausweisung und das Betretungsverbot
 beziehen, über die Folgen der Missachtung der polizeilichen Ausweisung
-(Art. 292 StGB4) und über den Termin der Einvernahme bei der
+(Art. 292 StGB3)) und über den Termin der Einvernahme bei der
 Staatsanwaltschaft.
-
 2
 
-Die Polizei nimmt der ausgewiesenen Person die Schlüssel zur Wohnung
-ab. Die ausgewiesene Person erhält Gelegenheit, die nötigen Gegenstände
-des persönlichen Bedarfs mitzunehmen. Sie gibt der Polizei eine
-Zustelladresse an.
+Die Polizei nimmt der ausgewiesenen Person die Schlüssel zur
+Wohnung ab. Die ausgewiesene Person erhält Gelegenheit, die nötigen
+Gegenstände des persönlichen Bedarfs mitzunehmen. Sie gibt der Polizei
+eine Zustelladresse an.
 Art. 4
 
 b. Informationspflichten
@@ -74,28 +82,12 @@ b. Informationspflichten
 
 Die Polizei informiert die gefährdete Person über den unmittelbaren
 Fortgang des Verfahrens und über geeignete Beratungsstellen.
-
 2
 
 Die Polizei kann die Verfügung betreffend die Ausweisung und das
 Betretungsverbot der zuständigen Beratungsstelle übermitteln, wenn die
-Einwilligung der verletzenden Person oder ein Fall von Art. 5 Abs. 4 dieses
-Gesetzes vorliegt. Nach Eingang der Mitteilung kontaktiert die
-
-1
-2
-3
-4
-
-ABl 2010, 1072
-SR 220
-GDB 101
-SR 311.0
-
-Gesetz über den Schutz bei häuslicher Gewalt
-
-510.6
-
+Einwilligung der verletzenden Person oder ein Fall von Art. 5 Abs. 4
+dieses Gesetzes vorliegt. Nach Eingang der Mitteilung kontaktiert die
 Beratungsstelle umgehend die verletzende Person. Lehnt diese eine
 Beratung ab, werden die übermittelten Unterlagen vernichtet.
 Art. 5
@@ -114,54 +106,50 @@ Ausweisung und das Betretungsverbot können längstens um 10 Tage
 verlängert werden. Die Staatsanwaltschaft erlässt unter Hinweis auf die
 Straffolgen von Art. 292 StGB einen schriftlichen und begründeten
 Entscheid.
+2
+
+Erscheint die ausgewiesene Person nicht zur Einvernahme, so
+entscheidet die Staatsanwaltschaft aufgrund der Aktenlage über die
+Ausweisung und das Betretungsverbot.
+3
 
 2
 
-Erscheint die ausgewiesene Person nicht zur Einvernahme, so entscheidet
-die Staatsanwaltschaft aufgrund der Aktenlage über die Ausweisung und
-das Betretungsverbot.
+SR 311.0
 
+510.6
 3
 
 Hat die ausgewiesene Person keine oder keine gültige Zustelladresse
 angegeben, so gilt die Verfügung betreffend die Ausweisung und das
 Betretungsverbot mit dem Erlass als eröffnet.
-
 4
 
 Weisungen im Sinne des Strafgesetzbuches, eine bestimmte Anzahl
-Beratungsstunden über den Umgang mit Gewalt zu absolvieren, können nur
-im Rahmen eines Strafverfahrens verfügt werden.
+Beratungsstunden über den Umgang mit Gewalt zu absolvieren, können
+nur im Rahmen eines Strafverfahrens verfügt werden.
 Art. 6
 
 b. Informationspflichten
 
 1
 
-Die Staatsanwaltschaft informiert die gefährdete Person unverzüglich über
-den Inhalt und die Dauer der Ausweisungsverfügung, über die Folgen einer
-Missachtung der Verfügung durch die ausgewiesene Person, über geeignete
-Beratungsstellen und über ihre rechtlichen Möglichkeiten sowie
-insbesondere
-über
-die
-Möglichkeit
-zur
-Anrufung
-des
+Die Staatsanwaltschaft informiert die gefährdete Person unverzüglich
+über den Inhalt und die Dauer der Ausweisungsverfügung, über die
+Folgen einer Missachtung der Verfügung durch die ausgewiesene
+Person, über geeignete Beratungsstellen und über ihre rechtlichen
+Möglichkeiten sowie insbesondere über die Möglichkeit zur Anrufung des
 Kantonsgerichtspräsidiums nach Art. 7 dieses Gesetzes.
-
 2
 
-Die Staatsanwaltschaft informiert die ausgewiesene Person über geeignete
-Beratungs- und Therapieangebote.
-
+Die Staatsanwaltschaft informiert die ausgewiesene Person über
+geeignete Beratungs- und Therapieangebote.
 3
 
-Sind vormundschaftliche Massnahmen zu prüfen, so meldet die
-Staatsanwaltschaft die Ausweisung unverzüglich der zuständigen
-Vormundschaftsbehörde oder bei Dringlichkeit der Vormundschaftsbehörde
-des Aufenthaltsorts der betroffenen Person.
+Sind Massnahmen des Kindes- und Erwachsenenschutzes zu prüfen, so
+meldet die Staatsanwaltschaft die Ausweisung unverzüglich der
+zuständigen Behörde oder bei Dringlichkeit der Behörde des
+Aufenthaltsorts der betroffenen Person. *
 Art. 7
 
 3. Kantonsgerichtspräsidium
@@ -172,48 +160,35 @@ Hat die gefährdete Person innert der von der Staatsanwaltschaft
 verlängerten Frist, spätestens aber innert sieben Tagen nach Erlass des
 Entscheids der Staatsanwaltschaft beim Kantonsgerichtspräsidium um
 Anordnung von Schutzmassnahmen nach Art. 28 ff., Art. 172 und 175 ff.
-ZGB oder Art. 275 f. der Zivilprozessordnung (ZPO)5 ersucht, so verlängern
-sich die Ausweisung und das Betretungsverbot bis zum Entscheid des
-Kantonsgerichtspräsidiums, längstens aber um zehn Tage.
-
+ZGB oder Art. 275 f. der Zivilprozessordnung (ZPO) 4) ersucht, so
+verlängern sich die Ausweisung und das Betretungsverbot bis zum
+Entscheid des Kantonsgerichtspräsidiums, längstens aber um zehn Tage.
 2
 
-Das
-Kantonsgerichtspräsidium
-informiert
-die
-Staatsanwaltschaft
+Das Kantonsgerichtspräsidium informiert die Staatsanwaltschaft
 unverzüglich über den Eingang des Gesuchs und teilt den Betroffenen die
 Verlängerung mit.
 
-5
+4
 
 SR 272
-
-Gesetz über den Schutz bei häuslicher Gewalt
+3
 
 510.6
-
-III. Verfahren
+3. Verfahren
 Art. 8
 
 Verweis
 
 1
 
-Das polizeiliche Verfahren sowie das Verfahren vor der Staatsanwaltschaft
-und
-der
-richtet
-sich
-nach
-dem
-Staatsverwaltungsgesetz6
-Verwaltungsverfahrensverordnung7.
+Das polizeiliche Verfahren sowie das Verfahren vor der
+Staatsanwaltschaft richtet sich nach dem Staatsverwaltungsgesetz 5) und
+der Verwaltungsverfahrensverordnung6).
 2
 
 Das Verfahren vor dem Kantonsgerichtspräsidium richtet sich nach der
-Zivilprozessordnung8, soweit nicht andere Verfahrensbestimmungen zur
+Zivilprozessordnung7), soweit nicht andere Verfahrensbestimmungen zur
 Anwendung gelangen.
 Art. 9
 
@@ -223,7 +198,8 @@ Rechtsmittel
 
 Gegen die Verfügung betreffend Ausweisung und Betretungsverbot der
 Staatsanwaltschaft kann beim Kantonsgerichtspräsidium Beschwerde
-erhoben werden. Der Beschwerde kommt keine aufschiebende Wirkung zu.
+erhoben werden. Der Beschwerde kommt keine aufschiebende Wirkung
+zu.
 2
 
 Der Entscheid des Kantonsgerichtspräsidiums kann beim Obergericht
@@ -238,32 +214,108 @@ Die Schutzmassnahmen der Staatsanwaltschaft werden von den
 rechtskräftig angeordneten und vollzogenen zivilrechtlichen Massnahmen
 abgelöst. In diesen Fällen teilen die Organe der Zivilrechtspflege ihre
 Entscheidungen der Staatsanwaltschaft mit.
-
 2
 
 Schutzmassnahmen werden durch die Anordnung strafprozessualer
 Zwangsmassnahmen nicht aufgehoben.
-
-IV. Schluss- und Übergangsbestimmungen
+4. Schluss- und Übergangsbestimmungen
 Art. 11
 
 Hängige Verfahren
 
-Dieses Gesetz findet auf alle Verfahren Anwendung, die im Zeitpunkt des
-Inkrafttretens hängig sind.
-Art. 12
+1
 
-Inkrafttreten
+Dieses Gesetz findet auf alle Verfahren Anwendung, die im Zeitpunkt
+des Inkrafttretens hängig sind.
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 9 Es unterliegt
-dem fakultativen Referendum.
-
+5
 6
 7
-8
-9
+
+4
 
 GDB 130.1
 GDB 133.21
 SR 272
-Vom Regierungsrat auf den 1. Januar 2011 in Kraft gesetzt (ABl 2010, 1328)
+
+510.6
+Art. 12
+
+Inkrafttreten
+
+1
+
+Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt. 8) Es
+unterliegt dem fakultativen Referendum.
+
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2010, 34
+geändert durch
+- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1.
+Januar 2013 (OGS 2012, 29 und 43)
+
+8
+
+Vom Regierungsrat auf den 1. Januar 2011 in Kraft gesetzt (OGS 2010, 42)
+5
+
+510.6
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+21.05.2010
+03.05.2012
+
+01.01.2011
+01.01.2013
+
+Erlass
+Art. 6 Abs. 3
+
+Erstfassung
+geändert
+
+OGS 2010, 34
+OGS 2012, 29
+
+6
+
+510.6
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+Art. 6 Abs. 3
+
+21.05.2010
+03.05.2012
+
+01.01.2011
+01.01.2013
+
+Erstfassung
+geändert
+
+OGS 2010, 34
+OGS 2012, 29
+
+7
