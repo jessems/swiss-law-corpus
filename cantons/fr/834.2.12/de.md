@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.12"
 title: "Beschluss über die Beurteilung des Pflege- und Betreuungsbedarfs"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/19198/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4456"
 format: "pdf"
 ---
@@ -99,8 +99,8 @@ Abhängigkeitsgrad sind Gegenstand eines schriftlichen Entscheids des
 Heims. Dieser enthält den Hinweis, dass er innert 30 Tagen seit Erhalt mit
 Beschwerde bei der Expertenkommission angefochten werden kann.
 2 Der Entscheid mit den Beurteilungsunterlagen wird der Heimbewohnerin
-oder dem Heimbewohner beziehungsweise ihrer oder seiner gesetzlichen
-Vertretung mitgeteilt. Der Krankenversicherer, die kantonale AHVAusgleichskasse, das Kantonsarztamt und das Sozialvorsorgeamt erhalten
+oder dem Heimbewohner beziehungsweise ihrem oder seinem gesetzlichen
+Vertreter mitgeteilt. Der Krankenversicherer, die kantonale AHVAusgleichskasse, das Kantonsarztamt und das Sozialvorsorgeamt erhalten
 eine Kopie des Entscheids ohne die Beilagen. Jedoch wird das ärztliche
 Zeugnis in verschlossenem Umschlag der Vertrauensärztin oder dem
 Vertrauensarzt des Krankenversicherers und der Kantonsärztin oder dem
@@ -123,7 +123,7 @@ oder des Heimbewohners nachhaltig und spürbar verbessert oder
 verschlechtert. Ohne eine solche Änderung bleibt der Abhängigkeitsgrad
 unverändert.
 2 Das Heim erstellt einen Bericht zuhanden der Heimbewohnerin oder des
-Heimbewohners beziehungsweise ihrer oder seiner gesetzlichen Vertretung,
+Heimbewohners beziehungsweise ihres oder seines gesetzlichen Vertreters,
 um eine Änderung des Abhängigkeitsgrades zu rechtfertigen. Dieser
 Bericht beruht auf den gleichen Voraussetzungen wie die Erstbeurteilung.
 Art. 8
