@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.1"
 title: "Verordnung zum Gesetz über Schule und Bildung"
 lang: "de"
-version: "2009-08-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/411.1/versions/332/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/411.1/versions/792/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2183"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Schule und Bildung
 
 (Schulverordnung)
 
-vom 26.03.2001 (Stand 01.08.2009)
+vom 26.03.2001 (Stand 01.01.2013)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -281,8 +281,8 @@ verordnet:
 - a) Disziplinarmassnahmen durch die Lehrenden;
 - b) Disziplinarmassnahmen und schriftliche Verwarnung durch die Schulleitung;
 - c) Ablehnung des Übertritts in ein freiwilliges Schuljahr oder Verfügung des Schulaustritts nach dem Besuch des achten Schuljahres gemäss Art. 21 Abs. 2;
-- d) Anordnung erzieherischer oder therapeutischer schulbegleitender Massnahmen durch die Schulkommission nach vorgängiger schriftlicher Verwarnung. Sind die Erziehungsberechtigten mit den Massnahmen nicht einverstanden, werden die Vormundschaftsbehörden informiert;
-- e) Antragstellung durch die Schulkommission an die Vormundschaftsbehörde oder Jugendanwaltschaft für entsprechende Massnahmen.
+- d) \* Anordnung erzieherischer oder therapeutischer schulbegleitender Massnahmen durch die Schulkommission nach vorgängiger schriftlicher Verwarnung. Sind die Erziehungsberechtigten mit den Massnahmen nicht einverstanden, wird die Kindes- und Erwachsenenschutzbehörde informiert;
+- e) \* Antragstellung durch die Schulkommission an die Kindes- und Erwachsenenschutzbehörde oder Jugendanwaltschaft für entsprechende Massnahmen.
 
 <sup>3</sup> Bei Massnahmen nach Abs. 2 lit. d können die Erziehungsberechtigten an den Kosten beteiligt werden.
 
@@ -326,7 +326,7 @@ verordnet:
 
 ###### Art. 30 Schulversäumnisse, Urlaub
 
-<sup>1</sup> Bei Schulversäumnissen von Lernenden haben deren Erziehungsberechtigte der Klassenlehrperson eine schriftliche Begründung einzureichen. Mündige Lernende unterzeichnen die Entschuldigung selber.
+<sup>1</sup> Bei Schulversäumnissen von Lernenden haben deren Erziehungsberechtigte der Klassenlehrperson eine schriftliche Begründung einzureichen. Volljährige Lernende unterzeichnen die Entschuldigung selber. \*
 
 <sup>2</sup> Gesuche um Beurlaubung von Lernenden sind rechtzeitig an die Schulleitung zu richten. Diese entscheidet über die Bewilligung.
 
@@ -611,6 +611,9 @@ Lf. Nr. / Abl. 1119
 | 02.06.2008 | 01.08.2009 | Art. 35a | eingefügt | 1084 / 2008, S. 495 |
 | 02.06.2008 | 01.08.2009 | Art. 35b | eingefügt | 1084 / 2008, S. 495 |
 | 02.06.2008 | 01.08.2009 | Art. 53 | totalrevidiert | 1090 / 2008, S. 500 |
+| 20.02.2012 | 01.01.2013 | Art. 26 Abs. 2, d) | geändert | 1207 / 2012, S. 262 |
+| 20.02.2012 | 01.01.2013 | Art. 26 Abs. 2, e) | geändert | 1207 / 2012, S. 262 |
+| 20.02.2012 | 01.01.2013 | Art. 30 Abs. 1 | geändert | 1207 / 2012, S. 262 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -661,7 +664,10 @@ Lf. Nr. / Abl. 1119
 | Art. 22 Abs. 1<sup>quater</sup> | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
 | Art. 22 Abs. 1<sup>quinquies</sup> | 02.06.2008 | 01.08.2009 | eingefügt | 1084 / 2008, S. 495 |
 | Art. 23 Abs. 2 | 24.09.2007 | 01.01.2008 | geändert | 1055 / 2007, S. 993 |
+| Art. 26 Abs. 2, d) | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
+| Art. 26 Abs. 2, e) | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 | Art. 29 | 02.06.2008 | 01.08.2009 | aufgehoben | 1090 / 2008, S. 500 |
+| Art. 30 Abs. 1 | 20.02.2012 | 01.01.2013 | geändert | 1207 / 2012, S. 262 |
 | Art. 30 Abs. 3 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
 | Art. 30 Abs. 4 | 02.06.2008 | 01.08.2009 | aufgehoben | 1084 / 2008, S. 495 |
 | Art. 33 Abs. 6 | 02.06.2008 | 01.08.2009 | geändert | 1084 / 2008, S. 495 |
