@@ -4,8 +4,8 @@ sr: "531.215.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/228"
 title: "Verordnung vom 9. Mai 2003 über die Pflichtlagerhaltung von Erdgas (Erdgaspflichtlagerverordnung)"
 lang: "de"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/228/20030701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-228-20030701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/228/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-228-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ Verordnung
 531.215.42
 
 (Erdgaspflichtlagerverordnung)
-vom 9. Mai 2003 (Stand am 3. Juni 2003)
+vom 9. Mai 2003 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 52, 53, 55 und 57 des Landesversorgungsgesetzes
 vom 8. Oktober 19821 (LVG),
 verordnet:
-
 Art. 1
 
 Obligatorische Lagerpflicht
@@ -63,15 +62,14 @@ SR 641.61
 1
 
 531.215.42
-
 Art. 4
 
 Wirtschaftliche Verteidigung
 
 Ausmass und Qualität der Pflichtlager
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD) bestimmt nach Anhören
-der beteiligten Wirtschaftskreise:
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)3
+bestimmt nach Anhören der beteiligten Wirtschaftskreise:
 a.
 
 diejenigen Waren des Anhangs, die an Pflichtlager gelegt werden müssen;
@@ -104,18 +102,15 @@ b.
 ein Ersatzpflichtlager in Form von Heizöl extraleicht selber zu halten oder
 durch einen geeigneten Dritten halten zu lassen.
 
-2 Das EVD bestimmt nach Anhören der beteiligten Wirtschaftskreise:
+2 Das WBF bestimmt nach Anhören der beteiligten Wirtschaftskreise:
 
 a.
 
-das Ausmass und die Qualität der Ersatzpflichtlager in Form von Heizöl
-extraleicht sowie die betrieblichen Anforderungen;
+das Ausmass und die Qualität der Ersatzpflichtlager in Form von Heizöl extraleicht sowie die betrieblichen Anforderungen;
 
 b.
 
-die Bemessungsgrundlagen, nach denen der Umfang der Beteiligung der
-Inverkehrbringer von Erdgas an der Ersatzpflichtlagerhaltung festgelegt
-wird.
+die Bemessungsgrundlagen, nach denen der Umfang der Beteiligung der Inverkehrbringer von Erdgas an der Ersatzpflichtlagerhaltung festgelegt wird.
 
 Art. 7
 
@@ -128,6 +123,8 @@ Waren nach Artikel 2 Absatz 1 mit.
 
 dem Inverkehrbringer durch Verfügung fest:
 
+3
+
 2
 
 a.
@@ -138,6 +135,9 @@ extraleicht;
 b.
 
 den Zeitpunkt der Anlegung des Pflichtlagers.
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Erdgaspflichtlagerverordnung
 
@@ -154,15 +154,16 @@ Art. 9
 Vollzug
 
 1 Das BWL und die EZV vollziehen diese Verordnung.
-2 Das
+2 Das WBF kann nach Anhören der beteiligten Wirtschaftskreise den Anhang än-
 
-EVD kann nach Anhören der beteiligten Wirtschaftskreise den Anhang
-ändern.
+dern.
 Art. 10
 
 Übergangsbestimmung
 
-Die EZV meldet dem BWL diejenigen Mengen Erdgas, die innerhalb von drei Jahren vor Inkrafttreten dieser Verordnung zum ersten Mal in Verkehr gebracht wurden.
+Die EZV meldet dem BWL diejenigen Mengen Erdgas, die innerhalb von drei
+Jahren vor Inkrafttreten dieser Verordnung zum ersten Mal in Verkehr gebracht
+wurden.
 Art. 11
 
 Inkrafttreten
