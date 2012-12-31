@@ -5,24 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/816"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'igiene nella macellazione (OIgM)"
 short: "OIgM"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20090101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/816/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-816-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DFE
+Ordinanza del DFI
 concernente l’igiene nella macellazione
 
 817.190.1
 
 (OIgM)
-del 23 novembre 2005 (Stato 1° gennaio 2009)
+del 23 novembre 2005 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
+Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 4 capoverso 4, 6 capoverso 5, 17 capoverso 5, 27 capoverso 4,
 30 capoverso 2, 34 capoverso 1, 39 capoverso 3 e 41 dell’ordinanza
-del 23 novembre 20051 concernente la macellazione e il controllo delle carni;
-visto l’articolo 303 dell’ordinanza del 27 giugno 19952 sulle epizoozie,3
+del 23 novembre 20052 concernente la macellazione e il controllo delle carni;
+visto l’articolo 303 dell’ordinanza del 27 giugno 19953 sulle epizoozie,4
 ordina:
 
 Sezione 1: Macelli
@@ -31,7 +31,7 @@ Art. 1
 Esigenze riguardanti i macelli
 
 I macelli devono soddisfare le esigenze di cui all’allegato 1.
-Art. 24
+Art. 25
 
 Sezione 2: Misure d’igiene nei macelli
 Art. 3
@@ -40,16 +40,19 @@ Per le misure d’igiene nei macelli fanno stato le prescrizioni di cui all’al
 Sezione 3: Procedura di controllo degli animali da macello
 Art. 4
 Per il controllo degli animali da macello fanno stato le prescrizioni di cui all’allegato 4.
-
 RU 2005 6591
 1
-RS 817.190
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
 2
-RS 916.401
+RS 817.190
 3
-Nuovo testo giusta l’art. 6 n. 2 dell’O del DFE del 16 mag. 2007 sui controlli OITE,
-in vigore dal 1° lug. 2007 (RS 916.443.106).
+RS 916.401
 4
+Nuovo testo giusta l’art. 6 n. 2 dell’O del DFI del 16 mag. 2007 sui controlli OITE,
+in vigore dal 1° lug. 2007 (RU 2007 2717).
+5
 Abrogato dal n. II 3 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
 (RU 2007 2711).
 
@@ -70,7 +73,7 @@ le parti di carcassa soggette al controllo secondo l’allegato 5.
 2 Gli organi devono essere presentati con i rispettivi linfonodi, se questi sono sogget-
 
 ti al controllo.
-3 Per le specialità gastronomiche il veterinario ufficiale5 può, caso per caso, autoriz-
+3 Per le specialità gastronomiche il veterinario ufficiale6 può, caso per caso, autoriz-
 
 zare deroghe al modo di presentazione.
 Art. 6
@@ -104,7 +107,7 @@ parti di un animale, tutti i risultati che differiscono dallo stato normale devo
 comunicati alla persona che prende la decisione finale.
 6 Per le specialità gastronomiche il veterinario ufficiale può, di caso in caso, autoriz-
 
-zare deroghe alle procedure di controllo.6
+zare deroghe alle procedure di controllo.7
 Art. 7
 
 Decisione
@@ -113,38 +116,35 @@ Decisione
 
 prodotti della macellazione dopo aver esaminato tutte le informazioni utili e i motivi
 di contestazione secondo l’allegato 7.
-
-5
-
-6
-
-2
-
-Nuova espr. giusta il n. 3 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RS 916.402). Di detta modifica é stato tenuto conto
-in tutto il presente testo.
-Introdotto dal n. I dell’O del DFE del 15 nov. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4811).
-
-Igiene nella macellazione
-
-817.190.1
-
 2 Il veterinario ufficiale può:
 
 a.
 
+6
+
+7
+
+2
+
 ordinare che, prima della loro eliminazione, le carcasse e le parti non idonee
 al consumo siano denaturate o contrassegnate in modo particolare;
+Nuova espr. giusta il n. 3 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561). Di detta mod. é tenuto conto in tutto
+il presente testo.
+Introdotto dal n. I dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4811).
+
+Igiene nella macellazione
 
 b.
 
-imporre condizioni per l’utilizzazione della carne di animali infortunati e
-macellati fuori dal macello.
-
 Art. 8
 
+817.190.1
+
+imporre condizioni per l’utilizzazione della carne di animali infortunati e
+macellati fuori dal macello.
 Bollatura della carne
 
 1 L’idoneità al consumo è dichiarata:
@@ -152,7 +152,7 @@ Bollatura della carne
 a.
 
 con un bollo di idoneità al consumo:
-1.7 apposto sui quarti o sui sesti degli animali della specie equina e bovina;
+1.8 apposto sui quarti o sui sesti degli animali della specie equina e bovina;
 è esclusa la carne di animali della specie bovina di età inferiore a sei
 settimane,
 2. apposto su ognuna delle mezzene dell’altro bestiame da macello; per gli
@@ -174,7 +174,7 @@ dell’animale interessato sarà commercializzata soltanto in caso di risultati 
 Forma e testo sono stabiliti nell’allegato 9.
 4 Per il bollo di idoneità al consumo e per tutte le bollature non ufficiali sono utiliz-
 
-zabili solo coloranti indelebili e ben visibili, ammessi dall’ordinanza del 23 novembre 20058 sugli additivi.
+zabili solo coloranti indelebili e ben visibili, ammessi dall’ordinanza del 23 novembre 20059 sugli additivi.
 
 Sezione 5: Disposizioni di natura organizzativa e tecnica
 Art. 9
@@ -187,25 +187,15 @@ in modo che per ogni carcassa e per le rispettive parti vi siano a disposizione 
 i seguenti intervalli di tempo per il controllo delle carni:
 a.
 
-7
 8
+9
 
 per gli animali della specie bovina di età superiore a sei
 settimane:
 
 4 minuti;
 
-Nuovo testo giusta il n. I dell’O del DFE del 29 ott. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5173).
-[RU 2005 6191. RU 2007 2977 art. 7]. Vedi ora l’O del 22 giu. 2007 (RS 817.022.31).
-
-3
-
-817.190.1
-
 b.
-
-Derrate alimentari e oggetti d’uso
 
 per gli animali della specie bovina di età inferiore a sei
 settimane:
@@ -218,7 +208,17 @@ per gli animali delle specie ovina e caprina:
 
 1 minuto;
 
+Nuovo testo giusta il n. I dell’O del DFI del 29 ott. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5173).
+[RU 2005 6191. RU 2007 2977 art. 7]. Vedi ora l’O del 22 giu. 2007 (RS 817.022.31).
+
+3
+
+817.190.1
+
 d.
+
+Derrate alimentari e oggetti d’uso
 
 per gli animali della specie suina (senza campionamento ai
 fini dell’esame trichinoscopico):
@@ -296,30 +296,29 @@ di contestazione secondo l’allegato 7, la carcassa deve essere eliminata come 
 l’allegato 7, devono essere presi in considerazione per decidere in merito
 all’utilizzabilità della carcassa. Il risultato favorevole dell’analisi microbiologica non
 è sufficiente da solo per dichiarare una carcassa senz’altro idonea al consumo.
-
-4
-
-Igiene nella macellazione
-
 Art. 11
-
-817.190.1
 
 Moduli
 
 Occorre utilizzare i seguenti moduli:
+
+4
+
 a.
 
 rapporto ufficiale sul prelevamento di campioni secondo l’allegato 10;
 
 b.
 
-contestazione all’atto del controllo degli animali da macello e delle carni
-secondo l’allegato 11;
+contestazione all’atto del controllo degli animali da macello e delle carni secondo l’allegato 11;
 
 c.
 
 rapporto d’ispezione secondo l’allegato 12;
+
+Igiene nella macellazione
+
+817.190.1
 
 d.
 
@@ -342,20 +341,20 @@ to 6 numeri 1 e 2, il limite d’età per i bovini è fissato a 6 mesi fino al 3
 2 Fino al 31 dicembre 2006, al posto del bollo di idoneità al consumo (allegato 9)
 
 può essere utilizzato il bollo per il controllo delle carni di cui all’allegato 5
-dell’ordinanza del 3 marzo 19959 sul controllo delle carni.
+dell’ordinanza del 3 marzo 199510 sul controllo delle carni.
 Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 3 marzo 199510 sul controllo delle carni è abrogata.
+L’ordinanza del 3 marzo 199511 sul controllo delle carni è abrogata.
 Art. 14
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-9
 10
+11
 
 [RU 1995 1703]
 [RU 1995 1703]
@@ -391,8 +390,7 @@ da pulire e da disinfettare:
 1. fino all’altezza massima di lavoro nei locali di macellazione, comunque
 almeno fino a un’altezza di 3 metri,
 2. fino all’altezza massima di immagazzinamento nei locali frigoriferi,
-3. fino all’altezza massima di lavoro negli ulteriori locali, comunque
-almeno fino a un’altezza di 2 metri;
+3. fino all’altezza massima di lavoro negli ulteriori locali, comunque almeno fino a un’altezza di 2 metri;
 
 c.
 
@@ -403,8 +401,7 @@ d.
 
 scarichi, sigillati in modo da evitare gli odori, situati:
 1. nel pavimento, muniti di griglia secondo il numero 1.10, oppure
-2. direttamente collegati alle installazioni dalle quali fuoriescono acque
-reflue.
+2. direttamente collegati alle installazioni dalle quali fuoriescono acque reflue.
 
 2 I pavimenti, le pareti e i soffitti devono poter essere puliti e disinfettati facilmente.
 3 Le esigenze di cui al capoverso 1 si applicano per analogia ai corridoi attraverso i
@@ -494,8 +491,7 @@ macchine frigorifere che consentano di raggiungere e mantenere le temperature pr
 
 b.
 
-un termometro; i locali con un volume superiore a 200 m3 devono essere
-dotati di un termometro registratore.
+un termometro; i locali con un volume superiore a 200 m3 devono essere dotati di un termometro registratore.
 
 1.6
 
@@ -522,8 +518,7 @@ dispositivi per l’erogazione di prodotti di pulizia e disinfezione;
 c.
 
 apparecchi igienici per asciugarsi le mani; gli asciugamani di carta devono
-essere impilati in un distributore; per gli asciugamani usati deve essere
-disponibile un recipiente.
+essere impilati in un distributore; per gli asciugamani usati deve essere disponibile un recipiente.
 
 1.7
 
@@ -584,13 +579,16 @@ Igiene nella macellazione
 
 817.190.1
 
-mente. Per la loro identificazione fa stato l’allegato 1 numero 12 dell’ordinanza del
-23 giugno 200411 concernente l’eliminazione dei sottoprodotti di origine animale.
-5 Nell’area del macello deve essere disponibile un luogo recintato per l’immagazzi-
+mente. Per la loro identificazione fa stato l’allegato 4 numero 11 dell’ordinanza del
+25 maggio 201112 concernente l’eliminazione dei sottoprodotti di origine animale13.
+5 Nell’area
 
-namento temporaneo dei prodotti del metabolismo (letame, contenuti del rumine,
-dello stomaco e dell’intestino), se essi non sono evacuati giornalmente. Questo
-luogo deve essere concepito in modo tale che le carcasse e i prodotti della macellazione non subiscano influssi dannosi. Deve inoltre essere provvisto di una protezione contro gli uccelli e gli animali infestanti e di un drenaggio.
+del macello deve essere disponibile un luogo recintato per
+l’immagazzinamento temporaneo dei prodotti del metabolismo (letame, contenuti
+del rumine, dello stomaco e dell’intestino), se essi non sono evacuati giornalmente.
+Questo luogo deve essere concepito in modo tale che le carcasse e i prodotti della
+macellazione non subiscano influssi dannosi. Deve inoltre essere provvisto di una
+protezione contro gli uccelli e gli animali infestanti e di un drenaggio.
 
 1.10
 
@@ -603,7 +601,7 @@ flottazione o di filtrazione) oppure di scarichi nel pavimento coperti da grigli
 una grandezza massima delle maglie di 1 cm2.
 2 Le sostanze solide ritenute devono essere eliminate conformemente all’ordinanza
 
-del 23 giugno 2004 concernente l’eliminazione dei sottoprodotti di origine animale.
+del 25 maggio 2011 concernente l’eliminazione dei sottoprodotti di origine animale14.
 
 2
 2.1
@@ -630,7 +628,9 @@ dei mezzi per il trasporto delle carni.
 
 disponibili installazioni separate:
 
-11
+12
+13
+14
 
 a.
 
@@ -642,6 +642,10 @@ un marciapiede con un’area di smistamento per i mezzi di trasporto destinati
 alla consegna delle carni, che consenta di evitare alterazioni dovute alla polvere, al calore e a influssi analoghi e sia separato dalla rampa per la consegna degli animali.
 
 RS 916.441.22
+Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004
+sulle pubblicazioni ufficiali (RS 170.512).
+Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004
+sulle pubblicazioni ufficiali (RS 170.512).
 
 9
 
@@ -809,7 +813,8 @@ canali di scolo per l’evacuazione dei prodotti del metabolismo;
 
 d.
 
-attrezzature per semplificare il controllo degli animali da macello e l’identificazione degli animali o di gruppi di animali;
+attrezzature per semplificare il controllo degli animali da macello e
+l’identificazione degli animali o di gruppi di animali;
 
 e.
 
@@ -884,8 +889,7 @@ sizione i locali e le installazioni seguenti:
 
 a.
 
-una stalla per la stabulazione sanitaria chiudibile a chiave o un settore separabile nella stalla, dotati di scarichi indipendenti, per isolare gli animali
-malati o sospettati di esserlo;
+una stalla per la stabulazione sanitaria chiudibile a chiave o un settore separabile nella stalla, dotati di scarichi indipendenti, per isolare gli animali malati o sospettati di esserlo;
 
 b.
 
@@ -967,8 +971,7 @@ cortile e i ratiti
 un locale apposito:
 a.
 
-togliere gli animali dai recipienti di trasporto, effettuare il controllo degli
-animali da macello e prepararli allo stordimento;
+togliere gli animali dai recipienti di trasporto, effettuare il controllo degli animali da macello e prepararli allo stordimento;
 
 b.
 
@@ -1004,10 +1007,10 @@ bili strutture che si possano chiudere a chiave.
 Igiene nella macellazione
 
 817.190.1
-Allegato 212
+Allegato 215
 (art. 2)
 
-12
+15
 
 Abrogato dal n. II 3 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
 (RU 2007 2711).
@@ -1018,7 +1021,7 @@ Abrogato dal n. II 3 dell’O del 16 mag. 2007, con effetto dal 1° lug. 2007
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 313
+Allegato 316
 (art. 3)
 
 Misure d’igiene nei macelli
@@ -1066,11 +1069,11 @@ entrare in contatto diretto con il suolo.
 4 Gli utensili, segnatamente i coltelli, devono essere conservati in un luogo pulito.
 5 I coltelli devono essere affilati in un settore apposito.
 
-13
+16
 
 16
 
-Aggiornato dal n. II cpv. 1 dell’O del DFE del 29 ott. 2008, in vigore dal 1° gen. 2009
+Aggiornato dal n. II cpv. 1 dell’O del DFI del 29 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5173).
 
 Igiene nella macellazione
@@ -1134,7 +1137,7 @@ devono essere presentate separatamente per il controllo delle carni;
 c.
 
 devono essere asportate, se del caso, conformemente alle disposizioni
-dell’ordinanza del 3 marzo 199514 sulla pesatura degli animali macellati.
+dell’ordinanza del 3 marzo 199517 sulla pesatura degli animali macellati.
 
 2.3
 
@@ -1143,7 +1146,7 @@ Misure d’igiene
 1 Gli animali devono essere dissanguati. Durante il dissanguamento, la trachea e
 
 l’esofago devono rimanere intatti, tranne nel caso di ovini non tosati.
-14
+17
 
 RS 817.190.4
 
@@ -1304,8 +1307,7 @@ caratteristica anomala, la testa e i visceri non devono accompagnare la carcassa
 
 b.
 
-altrimenti, la testa, ad eccezione delle zanne, dei palchi e delle corna, e i
-visceri, eccetto lo stomaco e gli intestini, devono accompagnare la carcassa;
+altrimenti, la testa, ad eccezione delle zanne, dei palchi e delle corna, e i visceri, eccetto lo stomaco e gli intestini, devono accompagnare la carcassa;
 
 c.
 
@@ -1386,7 +1388,7 @@ del numero 3.3.
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 415
+Allegato 418
 (art. 4)
 
 Controllo del bestiame da macello
@@ -1451,14 +1453,14 @@ Misure conseguenti al controllo degli animali da macello
 
 a.
 
-15
+18
 
 22
 
 sia contrassegnato ai fini di un esame più approfondito al momento del controllo delle carni;
 Aggiornato dal n. 3 dell’all. 2 dell’O del 24 gen. 2007 concernente la formazione,
 il perfezionamento e l’aggiornamento delle persone impiegate nel Servizio veterinario
-pubblico, in vigore dal 1° apr. 2007 (RS 916.402).
+pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
 
 Igiene nella macellazione
 
@@ -1508,7 +1510,7 @@ macello.
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 516
+Allegato 519
 (art. 5 cpv. 1)
 
 Preparazione della carcassa per il controllo delle carni
@@ -1565,7 +1567,7 @@ le zampe, se sono destinate ad uso alimentare.
 1.2.9
 1.2.10
 
-16
+19
 
 24
 
@@ -1583,10 +1585,10 @@ la cistifellea;
 la mammella: se non è destinata ad uso alimentare;
 gli organi genitali maschili.
 
-Aggiornato dal n. II dell’O del DFE del 15 nov. 2006 (RU 2006 4811), dal n. 3 dell’all. 2
+Aggiornato dal n. II dell’O del DFI del 15 nov. 2006 (RU 2006 4811), dal n. 3 dell’all. 2
 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento
-delle persone impiegate nel Servizio veterinario pubblico (RS 916.402) e dal n. II cpv. 1
-dell’O del DFE del 29 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5173).
+delle persone impiegate nel Servizio veterinario pubblico (RU 2007 561) e dal n. II cpv. 1
+dell’O del DFI del 29 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5173).
 
 Igiene nella macellazione
 
@@ -1901,7 +1903,7 @@ concernente la macellazione e il controllo delle carni.
 
 Igiene nella macellazione
 
-Allegato 617
+Allegato 620
 (art. 6 cpv. 1)
 
 Prescrizioni per il controllo delle carni
@@ -1937,7 +1939,7 @@ polmoni
 linfonodi bronchiali
 (Lnn. bifurcationis, Lnn. eparteriales)
 
-17
+20
 
 esame visivo, due estese incisioni parallele alla mandibola
 esame visivo, incisione lungo
@@ -1964,10 +1966,10 @@ dei bronchi nel terzo posteriore
 dei polmoni;
 esame visivo, incisione
 
-Aggiornato dal n. II dell’O del DFE del 15 nov. 2006 (RU 2006 4811), dal n. 3 dell’all. 2
+Aggiornato dal n. II dell’O del DFI del 15 nov. 2006 (RU 2006 4811), dal n. 3 dell’all. 2
 dell’O del 24 gen. 2007 concernente la formazione, il perfezionamento e l’aggiornamento
-delle persone impiegate nel Servizio veterinario pubblico (RS 916.402) e dal n. II cpv. 1
-dell’O del DFE del 29 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5173).
+delle persone impiegate nel Servizio veterinario pubblico (RU 2007 561) e dal n. II cpv. 1
+dell’O del DFI del 29 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5173).
 
 29
 
@@ -2050,8 +2052,10 @@ se la mammella è destinata
 all’uso alimentare: esame
 visivo,
 ciascuna metà della mammella
-deve essere aperta con un’incisione lunga e profonda fino alle
-cavità lattifere (Sinus lactiferes)
+deve essere aperta con
+un’incisione lunga e profonda
+fino alle cavità lattifere (Sinus
+lactiferes)
 linfonodi della mammella (Lnn. supra- se la mammella è destinata
 mammari) nelle vacche:
 all’uso alimentare: esame
@@ -2064,13 +2068,14 @@ connettivo
 
 Igiene nella macellazione
 
-1.13
-1.14
-1.15
-
 Parti della carcassa
 
 da effettuare:
+
+esame visivo
+esame visivo
+
+1.15
 
 ossa, articolazioni, guaine tendinee
 superficie della sezione della colonna
@@ -2078,12 +2083,6 @@ vertebrale
 superficie della sezione della colonna
 vertebrale
 zampe
-
-esame visivo
-esame visivo
-esame visivo
-se destinate ad uso alimentare:
-esame visivo
 
 2
 
@@ -2097,6 +2096,9 @@ linfonodi retrofaringei
 (Lnn. retropharyngeales)
 lingua
 anello linfatico della faringe, amigdale
+
+1.13
+1.14
 
 2.2
 
@@ -2118,6 +2120,9 @@ cuore e sangue
 
 diaframma
 
+esame visivo
+se destinate ad uso alimentare:
+esame visivo
 esame visivo
 esame visivo
 esame visivo, incisione
@@ -2379,6 +2384,8 @@ esame visivo
 esame visivo, palpazione
 esame visivo, palpazione
 
+4.16
+
 diaframma
 Fegato
 linfonodi periportali e pancreatici
@@ -2424,19 +2431,6 @@ vertebrale
 cotenna
 esame visivo
 
-4.6
-
-4.7
-4.8
-4.9
-4.10
-4.11
-
-4.12
-4.13
-4.14
-4.15
-4.16
 5
 
 Animali della specie equina
@@ -2449,6 +2443,19 @@ del caso, laringe
 mucose delle cavità nasali e delle loro
 ramificazioni
 lingua
+
+4.6
+
+4.7
+4.8
+4.9
+4.10
+4.11
+
+4.12
+4.13
+4.14
+4.15
 
 34
 
@@ -2654,8 +2661,8 @@ suina, orsi e nutrie
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 7
-(art. 7 cpv. 2)
+Allegato 721
+(art. 7 cpv. 1)
 
 Motivi di contestazione e misure nel controllo delle carni
 1
@@ -2670,6 +2677,8 @@ Carcassa intera non idonea al consumo
 1.1.1
 
 1.1.2
+
+21
 
 38
 
@@ -2707,8 +2716,9 @@ i. encefalopatie spongiformi trasmissibili;
 j. scrapie;
 k. actinobacillosi o actinomicosi generalizzata;
 l. infiammazione generalizzata dei nodi linfatici;
-m. tetano;
-n. erisipela dei suini;
+
+Aggiornato dal n. I dell’O del DFI del 12 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6847).
 
 Igiene nella macellazione
 
@@ -2725,6 +2735,8 @@ Igiene nella macellazione
 
 817.190.1
 
+m. tetano;
+n. erisipela dei suini;
 o. botulismo;
 p. listeriosi;
 malattie parassitarie:
@@ -2784,6 +2796,8 @@ base di agenti decontaminanti inammissibile.
 
 1.2.7
 
+1.2.8
+
 Derrate alimentari e oggetti d’uso
 
 Parti della carcassa non idonee al consumo
@@ -2818,6 +2832,8 @@ nonché sangue che, a causa dello stato di salute dell’animale da
 macello, può costituire un rischio per la salute;
 j. alterazioni ripugnanti;
 k. superamento di un valore limite per un determinato organo.
+parte di carne contenente il microchip, qualora quest’ultimo non possa
+essere asportato.
 
 1.3
 
@@ -2984,7 +3000,7 @@ Riproduzione del bollo di idoneità al consumo
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 918
+Allegato 922
 (art. 8)
 
 Bollo di idoneità al consumo
@@ -3016,18 +3032,18 @@ a. altezza delle lettere: almeno 0,8 cm
 b. altezza delle cifre: almeno 1 cm
 
 Il bollo di idoneità al consumo per la carne di suini non sottoposti ad esame trichinoscopico e provenienti da aziende di cui all’articolo 31 capoverso 4 dell’ordinanza del
-23 novembre 200519 concernente la macellazione e il controllo delle carni è ovale,
+23 novembre 200523 concernente la macellazione e il controllo delle carni è ovale,
 ha una larghezza di 4,5 cm, un’altezza di 2,7 cm e riporta il numero di controllo del
 macello. Il bollo per il controllo delle carni di cui all’allegato 5 dell’ordinanza del
-3 marzo 199520 sul controllo delle carni resta valido.
+3 marzo 199524 sul controllo delle carni resta valido.
 
-18
-19
-20
+22
+23
+24
 
 44
 
-Aggiornato dal n. II dell’O del DFE del 15 nov. 2006, in vigore dal 1° gen. 2007
+Aggiornato dal n. II dell’O del DFI del 15 nov. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4811).
 RS 817.190
 [RU 1995 1703]
@@ -3112,7 +3128,7 @@ Azienda detentrice di
 animali, numero BDTA
 
 Contestazione:
-Carcassa
+
 Misure immediate:
 
 Sequestro
@@ -3124,21 +3140,33 @@ Decisione:
 Liberazione
 senza condizioni
 Trattamento
-
-Parti
-____________________
-____________________
-Visto:
-____________________
-____________________
-
 Eliminazione
 come sottoprodotto di origine
 animale
 Altro
 
-____________________
-____________________
+Carcassa
+
+
+
+Parti
+ ____________________
+ ____________________
+Visto:
+
+
+
+
+ ____________________
+ ____________________
+
+
+
+ ____________________
+
+
+
+ ____________________
 
 Motivazione (vedi retro)
 Conferma di ricevuta:
@@ -3171,7 +3199,7 @@ Indicazione dei rimedi giuridici, vedi retro
 
 Igiene nella macellazione
 
-Allegato 1221
+Allegato 1225
 (art. 11 lett. c)
 Cantone:
 
@@ -3184,18 +3212,19 @@ Indirizzo: __________________________
 NPA/Luogo: _______________________
 Telefono: __________________________
 
-Revisioni
-Revisioni
-
-Autorizzazione d’esercizio
-manzo
-
 Veterinario ufficiale
 Cognome: _________________________
 Nome: ____________________________
 Indirizzo: __________________________
 NPA/Luogo: _______________________
 Telefono: __________________________
+
+Autorizzazione d’esercizio
+
+Revisioni
+Revisioni
+
+manzo
 
 pecora
 
@@ -3258,7 +3287,7 @@ Sì
 origine animale
 Locali/installazioni per i controlli ufficiali
 Sì
-21
+25
 
 Osservazioni
 
@@ -3302,7 +3331,7 @@ No
 
 ____________________________
 
-Nuovo testo giusta il n. II cpv. 2 dell’O del DFE del 29 ott. 2008, in vigore dal
+Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 29 ott. 2008, in vigore dal
 1° gen. 2009 (RU 2008 5173).
 
 47
@@ -3311,7 +3340,7 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del DFE del 29 ott. 2008, in vigore 
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 1322
+Allegato 1326
 (art. 11 lett. d)
 
 Certificato di sanità dopo il controllo degli animali da macello
@@ -3354,18 +3383,18 @@ Firma
 
 Timbro ufficiale
 
-22
+26
 
 48
 
-Aggiornato dal n. II cpv. 1 dell’O del DFE del 29 ott. 2008, in vigore dal 1° gen. 2009
+Aggiornato dal n. II cpv. 1 dell’O del DFI del 29 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5173).
 
 817.190.1
 
 Igiene nella macellazione
 
-Allegato 1423
+Allegato 1427
 (art. 11 lett. e)
 
 Certificato riguardante il controllo della selvaggina cacciata
@@ -3398,9 +3427,9 @@ Firma
 
 Timbro
 
-23
+27
 
-Aggiornato dal n. II cpv. 1 dell’O del DFE del 29 ott. 2008, in vigore dal 1° gen. 2009
+Aggiornato dal n. II cpv. 1 dell’O del DFI del 29 ott. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5173).
 
 49
