@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 30"
 title: "Loi sur les violences domestiques"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178600/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/178601/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31721"
 format: "pdf"
 ---
@@ -75,8 +75,8 @@ L’opposition peut être formulée directement auprès de l’officier de polic
 3 Une liste de lieux d'hébergement est remise à la personne éloignée.
 4 Accompagnée d'un policier, la personne éloignée peut emporter les objets dont elle a besoin. Si elle est éloignée d’un lieu dont elle dispose des moyens d’accès, elle est tenue de les
 remettre à la police.
-5 Lorsqu’un mineur ou une personne sous tutelle est susceptible d’être touché par les effets de la mesure, la police en informe le service de protection des mineurs, respectivement
-l’autorité tutélaire.
+5 Lorsqu’un mineur ou une personne sous curatelle de portée générale est susceptible d’être touché par les effets de la mesure, la police en informe le service de protection des
+mineurs, respectivement le Tribunal de protection de l’adulte et de l’enfant.(7)
 6 La police informe par écrit la personne éloignée et les personnes directement concernées de leurs droits.
 Art. 10(3) Entretien socio-thérapeutique et juridique
 1 La personne éloignée est tenue, dans un délai de 3 jours ouvrables après notification de la décision, de prendre contact et de convenir d’un entretien avec une institution habilitée à
@@ -126,10 +126,12 @@ Entrée en vigueur
 02.07.2010
 01.01.2011
 03.09.2012
+11.10.2012
 
 31.08.2010
 01.01.2011
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n.t. : 8/9, 8/11
@@ -139,3 +141,4 @@ n.t. : 8, 9, 10
 4. n.t. : 6/3
 5. n.t. : rectification selon 7C/1, B 2 05 (11/1, 11/2, 11/3)
 6. n.t. : rectification selon 7C/1, B 2 05 (6/2)
+7. n.t. : 9/5
