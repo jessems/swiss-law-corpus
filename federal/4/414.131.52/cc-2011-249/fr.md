@@ -4,8 +4,8 @@ sr: "414.131.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/249"
 title: "Ordonnance du 30 novembre 2010 de l'EPFZ concernant l'admission à l'École polytechnique fédérale de Zurich (Ordonnance d'admission à l'EPFZ)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/249/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-249-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/249/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-249-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’EPFZ
 concernant l’admission à l’Ecole polytechnique fédérale
 de Zurich
 (Ordonnance d’admission à l’EPFZ)
-du 30 novembre 2010 (Etat le 1er janvier 2011)
+du 30 novembre 2010 (Etat le 1er janvier 2013)
 
 La Direction de l’Ecole polytechnique fédérale de Zurich (Direction de l’école),
 vu l’art. 16 de la loi du 4 octobre 1991 sur les EPF1,
@@ -455,8 +455,7 @@ Confédération (HES);
 
 e.
 
-diplôme d’une école technique supérieure (ETS) avec titre d’une école supérieure (titre ES) délivré par l’Office fédéral de la formation professionnelle
-et de la technologie (OFFT);
+diplôme d’une école technique supérieure (ETS) avec titre d’une école supérieure (titre ES) délivré par le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)7;
 
 f.
 
@@ -485,6 +484,7 @@ Certificats de fin d’études étrangers
 nes titulaires d’un des certificats de fin d’études étrangers suivants:
 
 7
+8
 
 a.
 
@@ -496,8 +496,10 @@ b.
 
 en outre, pour les pays qui ont ratifié la Convention du 11 avril 1997 sur la
 reconnaissance des qualifications relatives à l’enseignement supérieur dans
-la région européenne7:
+la région européenne8:
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 0.414.8
 
 7
@@ -608,7 +610,7 @@ Modalités de l’examen
 Il définit les branches d’examen en accord avec l’EPFL.
 2 La matière de l’examen correspond aux objectifs des études définis dans l’ordon-
 
-nance du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale8, compte tenu des besoins particuliers de l’EPFZ.
+nance du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale9, compte tenu des besoins particuliers de l’EPFZ.
 3 L’examen
 
 d’admission a lieu en langue allemande pour autant qu’une langue
@@ -624,7 +626,7 @@ Admission après examen réduit
 Sont admises aux études préparant au bachelor, après avoir réussi l’examen réduit,
 les personnes titulaires d’un des diplômes suivants:
 
-8
+9
 
 a.
 
@@ -669,12 +671,12 @@ a.
 
 par la convention de prestations des 8 février/11 mars 2011 passée entre
 l’EPFZ et le Département fédéral de la défense, de la protection de la population et des sports pour le cycle d’études préparant au bachelor de sciences
-politiques (officier de carrière)9; et
+politiques (officier de carrière)10; et
 
 b.
 
 par l’art. 4, al. 2 et 3 de l’ordonnance du 24 septembre 2004 concernant
-l’Académie militaire à l’EPF de Zurich10.
+l’Académie militaire à l’EPF de Zurich11.
 
 Chapitre 4
 
@@ -706,8 +708,8 @@ candidats.
 universitaires préparant au master dans le système où il a été obtenu. Le recteur peut
 en outre exiger la preuve que l’étudiant avait une place d’études.
 
-9
 10
+11
 
 10
 
@@ -1017,7 +1019,7 @@ nouvelle immatriculation.
 
 tion dans la même filière d’études:
 
-11
+12
 
 a.
 
@@ -1033,7 +1035,7 @@ c.
 
 si l’examen de base doit être présenté dans une filière d’études préparant au
 bachelor, le retour n’est possible que si les délais requis pour l’examen de
-base selon l’art. 20 de l’ordonnance générale du 10 septembre 2002 concernant le contrôle des acquis à l’Ecole polytechnique fédérale de Zurich11 peuvent être respectés; les délais commencent à courir la première fois où
+base selon l’art. 20 de l’ordonnance générale du 10 septembre 2002 concernant le contrôle des acquis à l’Ecole polytechnique fédérale de Zurich12 peuvent être respectés; les délais commencent à courir la première fois où
 l’étudiant entre dans la filière d’études préparant au bachelor. Ils ne sont pas
 interrompus lorsque l’étudiant quitte l’EPFZ.
 
@@ -1166,7 +1168,7 @@ Art. 47
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 10 septembre 2002 concernant l’admission à l’EPFZ12 est abrogée.
+L’ordonnance du 10 septembre 2002 concernant l’admission à l’EPFZ13 est abrogée.
 Art. 48
 
 Dispositions transitoires
@@ -1176,7 +1178,7 @@ l’admission aux études assortie de l’obligation de présenter un examen d�
 n’ont pas encore passé celui-ci ou ne l’ont pas réussi une fois déjà avant le
 1er janvier 2011, recevront une nouvelle décision en vertu de la présente ordonnance.
 
-12
+13
 
 [RO 2003 3053]
 
