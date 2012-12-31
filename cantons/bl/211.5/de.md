@@ -3,219 +3,89 @@ jurisdiction: "BL"
 number: "211.5"
 title: "Dekret über die Kostentragung der amtlichen Vermessung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/10910/de"
+version: "2013-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.5/versions/65/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2902"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 211.5
 
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Dekret<br>über die Kostentragung der amtlichen Vermessung
 
-Dekret
-über die Kostentragung der amtlichen Vermessung
-Vom 19. Oktober 1995
+Vom 01.11.2012 (Stand 01.01.2013)
 
-Erlasstitel
+Der Landrat des Kantons Basel-Landschaft, gestützt auf § 170 Absatz 2 des Gesetzes vom 16. November 2006[^1] über die Einführung des Zivilgesetzbuches (EG ZGB), beschliesst:
 
-Dekret über die Kostentragung der amtlichen Vermessung
+###### § 1 Ersterhebung
 
-SGS-Nr.
+<sup>1</sup> Bei Ersterhebungen werden nach Abzug der Bundesabgeltung und der kantonalen Mehranforderung die verbleibenden Kosten je zu einem Drittel durch den Kanton, die Gemeinden und Grundeigentümerinnen oder Grundeigentümer getragen.
 
-211.5
+<sup>2</sup> Die Gemeinde kann den Beitrag der Grundeigentümerinnen oder Grundeigentümer vollständig übernehmen.
 
-GS-Nr.
+###### § 2 Erneuerung
 
-32.307
+<sup>1</sup> Bei Erneuerungen werden nach Abzug der Bundesabgeltung und der kantonalen Mehranforderung die verbleibenden Kosten zu 40% vom Kanton und zu 60% von der Gemeinde getragen.
 
-GS 32.307
+<sup>2</sup> Bei der Anordnung einer Neuerhebung eines Gebietes mit dauernder Bodenverschiebung gilt für die Übernahme der Kosten die Bestimmung über die Erneuerung.
 
-Erlassdatum 19. Oktober 1995 (Landratsprotokoll nicht elektronisch)
-In Kraft seit
+###### § 3 Kostentragung für kantonale Mehranforderungen
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf § 149 Absatz 2 in der
-Fassung vom 1. Juni 1972 des Gesetzes vom 30. Mai 1911 1 über die Einführung
-des Zivilgesetzbuches (EG ZGB), beschliesst:
+<sup>1</sup> Die erstmalige Übernahme der öffentlichen Wegrechte und der Baulinien im Rahmen der Ersterhebung oder Erneuerung werden zu 40% vom Kanton und zu 60% von der Gemeinde getragen.
 
-1. Januar 1995
+<sup>2</sup> Die Kosten für die Erhebung der Waldgrenzen in Bauzonen werden durch die Gemeinde getragen.
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
+###### § 4 Periodische Nachführung
 
-GS-Nr.
+<sup>1</sup> Die Kosten der periodischen Nachführung werden nach Abzug der Bundesabgeltung vom Kanton und der Gemeinde je zur Hälfte getragen.
 
-In Kraft seit
+<sup>2</sup> Die Grundeigentümerinnen und Grundeigentümer sowie die Eigentümerinnen und Eigentümer von selbständigen dauernden Rechten tragen die Kosten für im Rahmen der periodischen Nachführung durchgeführte Arbeiten, welche der laufenden Nachführung unterliegen und durch sie verursacht wurden.
 
-Bemerkungen
+###### § 5 Laufende Nachführung
 
-23.06.2005
+<sup>1</sup> Die Grundeigentümerinnen und Grundeigentümer sowie Eigentümerinnen und Eigentümer von selbständigen dauernden Rechten tragen die Kosten der von ihnen verursachten laufenden Nachführungen.
 
-35.709
+<sup>2</sup> Massgebend ist das Eigentum zum Zeitpunkt der Rechnungsstellung.
 
-01.01.2006
+<sup>3</sup> Die Kosten der übrigen laufenden Nachführung werden durch die Verursacherin oder durch den Verursacher getragen.
 
-LRV 2005-076
+###### § 6 Unterhalt
 
-08.11.2001
+<sup>1</sup> Der Kanton trägt die Kosten des Unterhalts der Lage- und Höhenfixpunkte 2 und der Kantonsgrenzzeichen.
 
-34.443
+<sup>2</sup> Die Gemeinde trägt die Kosten des Unterhalts der Lage- und Höhenfixpunkte 3 und der Gemeindegrenzzeichen.
 
-01.03.2002
+<sup>3</sup> Die Kosten des Unterhalts der Grenzzeichen der Liegenschaften werden durch die Verursacherin und den Verursacher getragen. Ist diese oder dieser nicht eruierbar, werden die Kosten durch die Grundeigentümerinnen und Grundeigentümer getragen.
 
-LRV 2001-022
+###### § 7 Besondere Anpassungen
 
-§1
+<sup>1</sup> Für besondere Anpassungen von aussergewöhnlich hohem nationalem Interesse (BANI) trägt der Kanton nach Abzug der Bundesabgeltung die Kosten.
 
-Kantonale Mehranforderungen
-(Artikel 7 Absatz 3 und Artikel 10 VAV)2
-1
-Der bundesrechtlich bestimmte Grunddatensatz wird durch folgende kantonale
-Mehranforderungen ergänzt:
-a. Höhenfixpunktnetz 3
-b. zusätzliche Informationsebene öffentliche W egrechte
-c. zusätzliche Informationsebene Baulinien
-d. zusätzliche Informationsebene Waldgrenzen in Bauzonen
-e. Miteigentumsanteile an Grundstücken auf der Informationsebene Liegenschaften
-f. Gebäudeart auf der Informationsebene Bodenbedeckung
-2
+###### § 8 Aufhebung bisheriges Rechtes
 
-Das Amt regelt die Datenbeschreibung
+<sup>1</sup> Das Dekret vom 19. Oktober 1995[^2] über die Kostentragung der amtlichen Vermessung wird aufgehoben.
 
-§2
-Ersterhebung
-Die nach Abzug des Bundesbeitrages verbleibenden Erstellungskosten für die
-Ersterhebung der amtlichen Vermessung werden wie folgt getragen:
-a. Informationsebene Fixpunkte (Lagefixpunktnetz 2 und Höhenfixpunktnetz 2):
-Kanton
-b. Informationsebene Baulinien: Kanton oder Gemeinde je nach Verursachung
-c. Informationsebene Waldgrenzen: Gemeinde
-d. Informationsebene Höhen: Kanton und Gemeinde je zur Hälfte
-e. übrige Informationsebenen: Kanton, Gemeinde und Grundeigentümer und
-Grundeigentümerinnen je zu einen Drittel
+###### § 9 Inkrafttreten
 
-1
+<sup>1</sup> Dieses Dekret tritt am 1. Januar 2013 in Kraft.
 
-1
-2
+GS 37.1113
 
-GS 16.104, SGS 211
-Verordnung vom 18. November 1992 über die amtliche Vermessung, SR 211.432.2
+# Anhänge
 
-76 - 1.1.2006
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/62)
 
-2
+# Änderungstabelle - Nach Beschlussdatum
 
-211.5
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 01.11.2012 | 01.01.2013 | Erlass | Erstfassung | GS 37.1113 |
 
-3
-3
+# Änderungstabelle - Nach Paragraf
 
-211.5
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 01.11.2012 | 01.01.2013 | Erstfassung | GS 37.1113 |
 
-2
-
-Bei der während oder nach einer Bodenverschiebung durchzuführenden Ersterhebung werden die nach Abzug des Bundesbeitrages verbleibenden Erstellungskosten für die übrigen Informationsebenen je zur Hälfte vom Kanton und
-von der Gemeinde getragen.
-3
-Die administrative Durchführung der Ersterhebung obliegt der Gemeinde.
-
-Die Gemeinde trägt die Kosten der laufenden Nachführung der Lage- und Höhenfixpunkte 3 sowie der Gemeindegrenze.
-4
-Der Kanton und die Gemeinde tragen je zur Hälfte die Kosten der übrigen
-laufenden Nachführungen.
-
-§3
-Erneuerung und Provisorische Numerisierung
-1
-Der Kanton und die Gemeinde tragen die nach Abzug des Bundesbeitrages
-verbleibenden Erstellungskosten für die Erneuerung der amtlichen Vermessung
-sowie für die provisorische Numerisierung zu 40% bzw. zu 60%.1
-2
-Die administrative Durchführung der Erneuerung obliegt der Gemeinde, diejenige der provisorischen Numerisierung dem Kanton.
-3
-Sind Erneuerungen Bestandteil eines mehrere oder alle Gemeinden umfassenden Gesamtprojektes, kann der Landrat die administrative Durchführung dem
-Kanton übertragen.2
-
-1
-
-§4
-Erstellungskosten
-1
-Die Erstellungskosten umfassen folgende Kosten:
-a. alle Kosten, die der Bund als beitragsberechtigt anerkennt
-b. die Kosten für kantonale Mehranforderungen
-c. die Kosten für die laufende Nachführung der amtlichen Vermessung, sofern
-die Arbeiten, welche die Nachführung verursachten, seit mehr als zwei Jahren fertiggestellt sind
-d. die Kosten für vertraglich geregelte Zusatzarbeiten und bewilligte Regiearbeiten
-e. die Kosten für den Kostenverteiler bei Belastung der Grundeigentümer und
-Grundeigentümerinnen
-f. die Kosten für die öffentliche Auflage und die Einspracheverhandlungen
-2
-Der Gemeinde steht für die Kosten gemäss Absatz 1 Buchstabe c der Rückgriff
-auf die Grundeigentümer und Grundeigentümerinnen oder ihre Rechtsnachfolger
-oder Rechtsnachfolgerinnen zu, wenn Bauten ohne Baubewilligung oder Bauanzeige erstellt wurden.
-
-§6
-Periodische Nachführung
-Der Kanton und die Gemeinde tragen je zur Hälfte die Kosten der periodischen
-Nachführung der amtlichen Vermessung.
-2
-Die Grundeigentümer und Grundeigentümerinnen oder ihre Rechtsnachfolger
-und Rechtsnachfolgerinnen tragen im Rahmen der periodischen Nachführung die
-Kosten derjenigen Daten, deren Nachführung sie verursachten.
-§7
-Grundeigentümer-Definition
-Als Grundeigentümer und Grundeigentümerinnen gelten:
-a. die Eigentümer und Eigentümerinnen der Liegenschaften
-b. die Eigentümer und Eigentümerinnen der in das Grundbuch aufgenommenen
-selbständigen und dauernden Rechte
-c. die Eigentümer und Eigentümerinnen der Miteigentumsanteile an Grundstücken.
-§8
-Rückerstattung der Investitionsbeteiligungsgebühren
-1
-Der Kanton erstattet der Gemeinde die Hälfte derjenigen Gebühren zurück, die
-er von den Benützern und Benützerinnen als Investitionsbeteiligung an der amtlichen Vermessung einnimmt.
-§9
-Weitergeltung bisherigen Rechts
-Die Kostentragung bei Erneuerungen, die vor dem 1. Januar 1995 begonnen
-wurden und die nicht der Verordnung des Bundesrates vom 18.November 1992 1
-über die amtliche Vermessung entsprechen, richtet sich nach dem bisherigen
-Recht.
-§ 10
-Schlussbestimmungen
-Der Landratsbeschluss vom 1. Juni 1972 2 zu § 149 des Gesetzes betreffend die
-Einführung des Schweizerischen Zivilgesetzbuches in der Fassung vom 1. Juni
-1972 wird aufgehoben.
-2
-Dieses Dekret tritt rückwirkend auf den 1. Januar 1995 in Kraft.
-
-1
-
-§5
-Laufende Nachführung
-Die Grundeigentümer und Grundeigentümerinnen oder ihre Rechtsnachfolger
-und Rechtsnachfolgerinnen tragen die Kosten der von ihnen verursachten laufenden Nachführungen der amtlichen Vermessung.
-2
-Der Kanton trägt die Kosten der laufenden Nachführung der Lage- und Höhenfixpunkte 2 sowie der Kantonsgrenze.
-
-1
-
-1
-2
-
-Fassung vom 23. Juni 2005 (GS 35.709), in Kraft seit 1. Januar 2006.
-Ergänzung vom 8. November 2001 (GS 34.443), in Kraft seit 1. März 2002.
-
-1
-2
-
-SR 211.432.2
-GS 24.816, SGS 211.5
-
-76 - 1.1.2006
+[^1]: GS 36.153, SGS 211
+[^2]: GS 32.307, SGS 211.5
