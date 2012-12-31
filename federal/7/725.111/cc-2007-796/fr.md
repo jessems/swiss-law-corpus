@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Ordonnance du 7 novembre 2007 sur les routes nationales (ORN)"
 short: "ORN"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20121001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les routes nationales
 725.111
 
 (ORN)
-du 7 novembre 2007 (Etat le 1er octobre 2012)
+du 7 novembre 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 7, al. 2, 21, al. 3, 41, al. 2, 44, al. 2, 49a, al. 3, 60 et 62a, al. 3, 5 et 7,
@@ -864,9 +864,9 @@ b.14 marchés de fournitures et de services d’une valeur égale ou supérieure
 
 12
 
-Nouvelle teneur selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4281).
-Nouvelle teneur selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4281).
 
 Routes nationales. O
@@ -879,7 +879,7 @@ Routes nationales. O
 5 Le DETEC adapte les valeurs seuils aux dispositions de l’Accord du 15 avril 1994
 
 sur les marchés publics (Accord GATT)15 en accord avec le Département fédéral de
-l’économie et le Département fédéral des finances. 16
+l’économie, de la formation et de la recherche16 et le Département fédéral des finances.17
 Art. 39
 
 Droit applicable
@@ -897,7 +897,7 @@ a.
 marchés de construction d’une valeur égale ou supérieure à 2 millions de
 francs;
 
-b.17 marchés de fournitures et de services d’une valeur égale ou supérieure à
+b.18 marchés de fournitures et de services d’une valeur égale ou supérieure à
 230 000 francs.
 2 L’OFROU dispose d’un délai d’un mois pour prendre une décision.
 3 L’OFROU doit être informé de tous les autres marchés avant le début des travaux,
@@ -906,7 +906,7 @@ avant la livraison des matériaux ou avant que la prestation n’ait été fourn
 4 Le
 
 DETEC adapte les valeurs visées à l’al. 1 aux dispositions de l’Accord
-GATT18.19
+GATT19.20
 
 Section 4
 
@@ -923,31 +923,35 @@ tiers, ainsi qu’à l’adjudication.
 2 L’OFROU doit être informé périodiquement de l’état des travaux par les cantons.
 
 Il peut définir la forme et le contenu du rapport dans des directives.
-3 Les cantons sont compétents pour l’achèvement du projet après la mise en service
-
-du tronçon concerné.
 
 15
 16
 17
 18
 19
+20
 
 RS 0.632.231.422
-Introduit par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4281).
-Nouvelle teneur selon le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4281).
 RS 0.632.231.422
-Introduit par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4281).
 
 13
 
 725.111
-Art. 42
 
 Travaux publics
+
+3 Les cantons sont compétents pour l’achèvement du projet après la mise en service
+
+du tronçon concerné.
+Art. 42
 
 Dépassement du devis
 
@@ -1072,7 +1076,7 @@ Sécurité dans les tunnels
 Art. 50
 Le DETEC édicte des instructions concernant la sécurité dans les tunnels. Pour ce
 faire, il se conforme aux dispositions de la directive 2004/54/CE du Parlement
-européen et du Conseil, du 29 avril 200420, concernant les exigences de sécurité
+européen et du Conseil, du 29 avril 200421, concernant les exigences de sécurité
 minimales applicables aux tunnels du réseau routier transeuropéen ou à une réglementation ultérieure.
 
 Section 3
@@ -1122,7 +1126,7 @@ Prescriptions de la police à l’égard de la centrale de gestion du trafic
 Dans les cas prévus à l’art. 3, al. 6, LCR, la centrale de gestion du trafic exécute les
 mesures ordonnées par la police relatives à la gestion opérationnelle ou à la régulation du trafic sur les routes nationales.
 
-20
+21
 
 16
 
@@ -1158,7 +1162,7 @@ droits réels limités;
 
 c.
 
-location et affermage. 21
+location et affermage. 22
 
 Art. 55
 
@@ -1197,9 +1201,9 @@ mises en service au moment de l’entrée en vigueur de la présente ordonnance 
 encore en suspens, la propriété n’est transférée à la Confédération qu’une fois ces
 procédures réglées.
 
-21
+22
 
-Introduit par le ch. I de l'O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4281).
 
 17
@@ -2658,8 +2662,8 @@ Kantonsgrenze Glarus
 St. Margrethen
 Rorschach
 Rorschach
-Kantonsgrenze Thurgau
 Tübach
+Kantonsgrenze Thurgau
 Oberbüren, Wil
 Kantonsgrenze Thurgau
 Uznach, Schmerikon Kantonsgrenze Zürich
@@ -2966,20 +2970,20 @@ I
 Sont abrogés:
 1.
 
-l’ordonnance du 18 décembre 1995 sur les routes nationales22;
+l’ordonnance du 18 décembre 1995 sur les routes nationales23;
 
 2.
 
 l’arrêté du Conseil fédéral du 18 septembre 1961 concernant les frais de
-l’adaptation d’ouvrages militaires à la construction des routes nationales23.
+l’adaptation d’ouvrages militaires à la construction des routes nationales24.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...24
+...25
 
-22
 23
 24
+25
 
 28
 

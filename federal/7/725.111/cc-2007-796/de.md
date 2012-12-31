@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Nationalstrassenverordnung vom 7. November 2007 (NSV)"
 short: "NSV"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20121001-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Nationalstrassenverordnung
 725.111
 
 (NSV)
-vom 7. November 2007 (Stand am 1. Oktober 2012)
+vom 7. November 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 7 Absatz 2, 21 Absatz 3, 41 Absatz 2, 44 Absatz 2, 49a
@@ -823,8 +823,9 @@ Liefer- und Dienstleistungsaufträge ab 230 000 Franken.
 3 Die andern Aufträge können freihändig vergeben werden.
 4 Das wirtschaftlich günstigste Angebot erhält den Zuschlag.
 5 Das UVEK passt die Schwellenwerte im Einvernehmen mit dem Eidgenössischen
-Volkswirtschaftsdepartement und dem Eidgenössischen Finanzdepartement den
-Vorgaben des Übereinkommens vom 15. April 199415 über das öffentliche Beschaffungswesen (GATT-Übereinkommen) an.16
+Departement für Wirtschaft, Bildung und Forschung15 und dem Eidgenössischen
+Finanzdepartement den Vorgaben des Übereinkommens vom 15. April 199416 über
+das öffentliche Beschaffungswesen (GATT-Übereinkommen) an.17
 
 Art. 39
 
@@ -835,7 +836,9 @@ Im Übrigen findet das kantonale Recht Anwendung.
 13
 14
 15
+
 16
+17
 
 12
 
@@ -843,6 +846,8 @@ Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4281).
 Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4281).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 SR 0.632.231.422
 Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4281).
@@ -862,7 +867,7 @@ a.
 
 Bauaufträge ab 2 Millionen Franken;
 
-b.17
+b.18
 
 Liefer- und Dienstleistungsaufträge ab 230 000 Franken.
 
@@ -872,7 +877,7 @@ Liefer- und Dienstleistungsaufträge ab 230 000 Franken.
 Lieferung oder Dienstleistungserbringung zur Kenntnis zu bringen.
 4 Das UVEK passt die Werte in Absatz 1 den Vorgaben des GATT-Übereinkom-
 
-mens18 an.19
+mens19 an.20
 
 4. Abschnitt: Ausführung
 Art. 41
@@ -901,14 +906,10 @@ Franken, so bedürfen diese der Zustimmung des ASTRA. Dasselbe gilt für vorauss
 3 Werden Pläne geändert oder Kosten überschritten, so muss dies dem ASTRA vor
 
 Beginn der Arbeiten gemeldet werden.
-Art. 43
 
-Schlussabrechnung und ausführungsgetreue Pläne
-
-Die Kantone haben dem ASTRA für jedes erstellte Objekt eine Schlussabrechnung
-einzureichen. Sie sorgen innert zwei Jahren nach Inbetriebnahme für die Anferti17
 18
 19
+20
 
 Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4281).
@@ -919,10 +920,14 @@ Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 13
 
 725.111
+Art. 43
 
 Öffentliche Werke
 
-gung der ausführungsgetreuen Dokumente (Pläne, elektronische Daten) aller Objekte und technischen Einrichtungen.
+Schlussabrechnung und ausführungsgetreue Pläne
+
+Die Kantone haben dem ASTRA für jedes erstellte Objekt eine Schlussabrechnung
+einzureichen. Sie sorgen innert zwei Jahren nach Inbetriebnahme für die Anfertigung der ausführungsgetreuen Dokumente (Pläne, elektronische Daten) aller Objekte und technischen Einrichtungen.
 Art. 44
 
 Dokumentation
@@ -1000,11 +1005,11 @@ baulichen Unterhalts zuständig.
 
 2. Abschnitt: Tunnelsicherheit
 Art. 50
-Das UVEK erlässt zur Tunnelsicherheit Weisungen. Dabei hält es sich an die Richtlinie 2004/54/EG des Europäischen Parlaments und des Rates vom 29. April 200420
+Das UVEK erlässt zur Tunnelsicherheit Weisungen. Dabei hält es sich an die Richtlinie 2004/54/EG des Europäischen Parlaments und des Rates vom 29. April 200421
 über Mindestanforderungen an die Sicherheit von Tunneln im transeuropäischen
 Strassennetz oder eine entsprechende Nachfolgeregelung.
 
-20
+21
 
 ABl. L 167 vom 30.4.2004, S. 39.
 
@@ -1083,7 +1088,7 @@ Begründung, Änderung und Aufhebung von Baurechten und anderen beschränkten di
 
 c.
 
-Vermietung und Verpachtung.21
+Vermietung und Verpachtung.22
 
 Art. 55
 
@@ -1127,7 +1132,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-21
+22
 
 Eingefügt durch Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4281).
@@ -2746,19 +2751,19 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 18. Dezember 199522 über die Nationalstrassen;
+Verordnung vom 18. Dezember 199523 über die Nationalstrassen;
 
 2.
 
-Bundesratsbeschluss vom 18. September 196123 über die Kosten von Anpassungen an militärischen Verteidigungsanlagen bei der Erstellung von Nationalstrassen.
+Bundesratsbeschluss vom 18. September 196124 über die Kosten von Anpassungen an militärischen Verteidigungsanlagen bei der Erstellung von Nationalstrassen.
 
 II
 Die nachstehenden Verordnungen werden wie folgt geändert:
-...24
+…25
 
-22
 23
 24
+25
 
 26
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Ordinanza del 7 novembre 2007 sulle strade nazionali (OSN)"
 short: "OSN"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20121001-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-796-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle strade nazionali
 725.111
 
 (OSN)
-del 7 novembre 2007 (Stato 1° ottobre 2012)
+del 7 novembre 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 7 capoverso 2, 21 capoverso 3, 41 capoverso 2, 44 capoverso 2, 49a
@@ -856,10 +856,12 @@ Strade nazionali. O
 725.111
 
 4 L’offerta più conveniente dal profilo economico ottiene l’appalto.
-5 D’intesa con il Dipartimento federale dell’economia e il Dipartimento federale
+5 D’intesa
 
-delle finanze, il DATEC adegua i valori soglia alle disposizioni dell’Accordo del
-15 aprile 199416 sugli appalti pubblici (Accordo GATT).17
+con il Dipartimento federale dell’economia, della formazione e della
+ricerca16 e il Dipartimento federale delle finanze, il DATEC adegua i valori soglia
+alle disposizioni dell’Accordo del 15 aprile 199417 sugli appalti pubblici (Accordo
+GATT).18
 Art. 39
 
 Diritto applicabile
@@ -877,10 +879,7 @@ a.
 
 le commesse edili a partire da 2 milioni di franchi;
 
-b.18
-
-le commesse per forniture e servizi a partire da 230 000 franchi.
-
+b.19 le commesse per forniture e servizi a partire da 230 000 franchi.
 2 L’USTRA decide dell’approvazione entro un mese.
 3 Le altre commesse devono essere rese note all’USTRA prima dell’inizio dei lavori
 
@@ -888,7 +887,7 @@ di costruzione oppure prima della fornitura o della prestazione di servizi.
 4 Il
 
 DATEC adegua i valori del capoverso 1 alle disposizioni dell’Accordo
-GATT19.20
+GATT20.21
 
 Sezione 4: Esecuzione
 Art. 41
@@ -904,21 +903,18 @@ può stabilire forma e contenuto del rapporto mediante istruzioni.
 3 I Cantoni sono competenti per la conclusione del progetto dopo l’apertura alla
 
 circolazione del tratto interessato.
-Art. 42
-
-Sorpasso del preventivo
-
-1 Occorre il consenso dell’USTRA per le modifiche del progetto dettagliato, rile-
-
-vanti dal profilo tecnico, che si rendono necessarie prima o durante la costruzione,
-oppure per le modifiche che provocano una spesa supplementare superiore a
 
 16
+
 17
 18
 19
 20
+21
 
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
 RS 0.632.231.422
 Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
 Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
@@ -929,9 +925,16 @@ Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2
 13
 
 725.111
+Art. 42
 
 Lavori pubblici
 
+Sorpasso del preventivo
+
+1 Occorre il consenso dell’USTRA per le modifiche del progetto dettagliato, rile-
+
+vanti dal profilo tecnico, che si rendono necessarie prima o durante la costruzione,
+oppure per le modifiche che provocano una spesa supplementare superiore a
 500 000 franchi. Ciò vale anche quando si prevedono notevoli sorpassi del preventivo.
 2 Il consenso dell’USTRA va ottenuto per tempo prima dell’inizio dei lavori.
 3 Il cambiamento dei piani o il superamento del preventivo devono essere annunciati
@@ -950,7 +953,7 @@ Documentazione
 
 Al momento della consegna devono essere disponibili i documenti necessari
 all’esercizio, alla sorveglianza e alla manutenzione di tutte le opere e le installazioni
-tecniche.21 Essi vanno consegnati all’USTRA.
+tecniche.22 Essi vanno consegnati all’USTRA.
 
 Sezione 5: Trasmissione della proprietà
 Art. 45
@@ -964,11 +967,11 @@ regolare le operazioni d’acquisto fondiario non ancora concluse.
 3 Con la conclusione del progetto, gli impegni vincolati alla costruzione sono tra-
 
 smessi alla Confederazione per successione universale. Il progetto è considerato
-concluso non appena terminata la consegna dell’opera senza che siano state riscontrate importanti manchevolezze.22 La Confederazione è legittimata a far valere
+concluso non appena terminata la consegna dell’opera senza che siano state riscontrate importanti manchevolezze.23 La Confederazione è legittimata a far valere
 pretese da contratti d’opera e mandati conferiti a imprese, ingegneri e architetti.
 
-21
 22
+23
 
 14
 
@@ -1037,7 +1040,7 @@ Sezione 2: Sicurezza nelle gallerie
 Art. 50
 1 Il DATEC emana istruzioni sulla sicurezza nelle gallerie. A tal fine si attiene alla
 
-direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 200423,
+direttiva 2004/54/CE del Parlamento europeo e del Consiglio, del 29 aprile 200424,
 relativa ai requisiti minimi di sicurezza per le gallerie della Rete stradale transeuropea, o a una regolamentazione successiva.
 
 Sezione 3: Gestione del traffico
@@ -1081,7 +1084,7 @@ La centrale di gestione del traffico attua le misure ordinate dalla polizia nei 
 cui all’articolo 3 capoverso 6 LCStr per la gestione operativa o la regolazione del
 traffico sulle strade nazionali.
 
-23
+24
 
 16
 
@@ -1114,7 +1117,7 @@ limitati;
 
 c.
 
-locazione e affitto.24
+locazione e affitto.25
 
 Art. 55
 
@@ -1150,7 +1153,7 @@ nazionali già aperte al traffico al momento dell’entrata in vigore della pres
 ordinanza, la proprietà è trasmessa alla Confederazione soltanto dopo regolamento
 delle procedure.
 
-24
+25
 
 Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4281).
 
@@ -2923,21 +2926,21 @@ I
 Sono abrogati i seguenti atti normativi:
 1.
 
-ordinanza del 18 dicembre 199525 sulle strade nazionali;
+ordinanza del 18 dicembre 199526 sulle strade nazionali;
 
 2.
 
-decreto del Consiglio federale del 18 settembre 196126 concernente le spese
+decreto del Consiglio federale del 18 settembre 196127 concernente le spese
 per l’adattamento di opere militari cagionate dalla costruzione delle strade
 nazionali.
 
 II
 Le seguenti ordinanze sono modificate come segue:
-...27
+...28
 
-25
 26
 27
+28
 
 28
 
