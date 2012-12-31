@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.511"
 title: "Décret fixant les émoluments judiciaires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/49505/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9346"
 format: "pdf"
 ---
@@ -224,8 +224,8 @@ d) à titre incident ou préjudiciel.
 4
 
 Elle perçoit un émolument de 50 à 500 points pour les décisions en
-matière de tutelle, de placement d'enfants, de bourses et d'assistance
-judiciaire gratuite.
+matière de protection de l'enfant et de l'adulte, de bourses et d'assistance
+judiciaire gratuite.5)
 Cour des
 assurances
 
@@ -514,8 +514,8 @@ La personne qui accompagne un enfant, un malade, un témoin âgé ou
 infirme, touche la même indemnité qu'un témoin.
 3
 
-Le tuteur, le conseil légal ou le curateur cité d'un prévenu indigent peut
-recevoir la même indemnité qu'un témoin.
+Le tuteur ou le curateur cité d'un prévenu indigent peut recevoir la même
+indemnité qu'un témoin.5)
 4
 
 Pour les auditions faites par une autorité judiciaire hors du Canton, le
@@ -594,11 +594,15 @@ Le secrétaire : Jean-Baptiste Maître
 
 3)
 4)
+5)
 
 RSJU 176.11
 Nouvelle teneur selon l'article 29 de la loi du 1er septembre 2010 relative à la justice
 pénale des mineurs (LPJM) (RSJU 182.51), en vigueur depuis le 1er janvier 2011
 1er janvier 2011
 RSJU 176.21
+Nouvelle teneur selon le ch. VII de la loi du 23 mai 2012 portant modification des actes
+législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection
+de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 
 10
