@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.11"
 title: "Verordnung zu den Disziplinarmassnahmen"
 lang: "de"
-version: "2003-08-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/411.11/versions/327/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/411.11/versions/801/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2422"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zu den Disziplinarmassnahmen
 
 (Disziplinarverordnung)
 
-vom 25.03.2003 (Stand 01.08.2003)
+vom 25.03.2003 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -58,11 +58,11 @@ Die Wegweisung vom Unterricht ist in Form einer Verfügung anzuordnen.
 
 <sup>2</sup> Die Schulleitung kann die Versetzung in eine andere Klasse verfügen oder der Schulkommission die Anordnung von Massnahmen nach Abs. 3 beantragen.
 
-<sup>3</sup> Die Schulkommission kann erzieherische oder therapeutische schulbegleitende Massnahmen nach vorgängiger schriftlicher Verwarnung anordnen. Sind die Erziehungsberechtigten mit den Massnahmen nicht einverstanden, werden die Vormundschaftsbehörden informiert. Die Erziehungsberechtigten können an den Kosten beteiligt werden.
+<sup>3</sup> Die Schulkommission kann erzieherische oder therapeutische schulbegleitende Massnahmen nach vorgängiger schriftlicher Verwarnung anordnen. Sind die Erziehungsberechtigten mit den Massnahmen nicht einverstanden, wird die Kindes- und Erwachsenenschutzbehörde informiert. Die Erziehungsberechtigten können an den Kosten beteiligt werden. \*
 
 <sup>4</sup> Die Schulkommission kann überdies:
 
-- a) der Vormundschaftsbehörde oder Jugendanwaltschaft entsprechende Massnahmen beantragen, oder
+- a) \* der Kindes- und Erwachsenenschutzbehörde oder Jugendanwaltschaft entsprechende Massnahmen beantragen, oder
 - b) dem Gemeinderat die Verfügung des Schulaustrittes nach dem Besuch des achten Schuljahres oder die Ablehnung des Übertrittes in ein freiwilliges Schuljahr beantragen.
 
 ###### Art. 5 Schulpsychologischer Dienst
@@ -96,12 +96,16 @@ Lf. Nr. / Abl. 830
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 25.03.2003 | 01.08.2003 | Erlass | Erstfassung | 830 |
+| 11.12.2012 | 01.01.2013 | Art. 4 Abs. 3 | geändert | 1241 / 2012, S. 1504 |
+| 11.12.2012 | 01.01.2013 | Art. 4 Abs. 4, a) | geändert | 1241 / 2012, S. 1504 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 25.03.2003 | 01.08.2003 | Erstfassung | 830 |
+| Art. 4 Abs. 3 | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
+| Art. 4 Abs. 4, a) | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
 
 [^1]: bGS 411.0
 [^2]: bGS 411.1
