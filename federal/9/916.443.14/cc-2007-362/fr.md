@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordonnance du 18 avril 2007 concernant l'importation d'animaux de compagnie (OIAC)"
 short: "OIAC"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20120601-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’importation d’animaux de compagnie
 (OIAC)
-du 18 avril 2007 (Etat le 1er juin 2012)
+du 18 avril 2007 (Etat le 1er juillet 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -74,11 +74,11 @@ RS 916.40
 Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
 (RO 2012 2865).
 3
-Nouvelle expression selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin
-2012 (RO 2012 2865). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle expression selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le
+1er juin 2012 (RO 2012 2865). Il a été tenu compte de cette mod. dans tout le texte.
 4
-Nouvelle expression selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin
-2012 (RO 2012 2865). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle expression selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le
+1er juin 2012 (RO 2012 2865). Il a été tenu compte de cette mod. dans tout le texte.
 
 1
 
@@ -223,14 +223,16 @@ chats et les furets provenant des Etats visés à l’art. 1, al. 1, let. a et b
 
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4191).
-Nouvelle expression selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin
-2012 (RO 2012 2865).
+Nouvelle expression selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le
+1er juin 2012 (RO 2012 2865).
 Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
 (RO 2012 2865).
 Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
 (RO 2012 2865).
-Le texte de cette norme peut être commandé auprès de l’Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-Le texte de cette norme peut être commandé auprès de l’Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+Le texte de cette norme peut être commandé auprès de l’Association suisse de
+normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+Le texte de cette norme peut être commandé auprès de l’Association suisse de
+normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 
 3
 
@@ -664,7 +666,6 @@ Guyane française, Guadeloupe, Martinique et Réunion
 Iles Féroé
 b. Autres Etats européens utilisant le passeport pour animal de compagnie:
 Andorre
-Croatie
 Islande
 Monaco
 Norvège
@@ -685,16 +686,18 @@ Bosnie et Herzégovine
 Canada
 Chili
 41
+
 42
 
 10
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 9 mai 2012, en vigueur depuis le 1er juin
-2012 (RO 2012 2865).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 9 mai 2012, en vigueur depuis le
+1er juin 2012 (RO 2012 2865). Mise à jour selon le ch. I al. 1 de l’O de l’OVF du
+26 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2141).
 R (CE) no 998/2003 du Parlement européen et du Conseil du 26 mai 2003 concernant les
 conditions de police sanitaire applicables aux mouvements non commerciaux d’animaux
 de compagnie, et modifiant la directive 92/65/CEE du Conseil, JO L 146 du 13.6.2003
-p. 1, modifié en dernier lieu par le R (UE) no 52/2012, JO L 18 du 21.1.2012, p. 1.
+p. 1, modifié en dernier lieu par le R (UE) no 517/2013, JO L 158 du 10.6.2013, p. 1.
 
 Importation d’animaux de compagnie
 
@@ -792,19 +795,19 @@ les poissons d’ornement,
 
 12
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 9 mai 2012, en vigueur depuis le 1er juin
-2012 (RO 2012 2865).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 9 mai 2012, en vigueur depuis le
+1er juin 2012 (RO 2012 2865).
 R (CE) no 998/2003 du Parlement européen et du Conseil du 26 mai 2003 concernant les
 conditions de police sanitaire applicables aux mouvements non commerciaux d’animaux
-de compagnie, et modifiant la directive 92/65/CEE du Conseil, JO L 146 du 13.6.2003 p.
-1, modifié en dernier lieu par le R (UE) no 52/2012, JO L 18 du 21.1.2012, p. 1.
-Directive 92/65/CEE du Conseil, du 13 juillet 1992, définissant les conditions de police
+de compagnie, et modifiant la directive 92/65/CEE du Conseil, JO L 146 du 13.6.2003
+p. 1, modifié en dernier lieu par le R (UE) no 52/2012, JO L 18 du 21.1.2012, p. 1.
+Directive 92/65/CEE du Conseil, du 13 juil. 1992, définissant les conditions de police
 sanitaire régissant les échanges et les importations dans la Communauté d’animaux, de
 spermes, d’ovules et d’embryons non soumis, en ce qui concerne les conditions de police
 sanitaire, aux réglementations communautaires spécifiques visées à l’annexe A section I
 de la directive 90/425/CEE, JO L 268 du 14.9.1992, p. 54, modifiée en dernier lieu par la
 D d’exécution 2012/112/UE, JO L 50 du 23.2.2012, p. 51.
-Directive 2009/158/CE du Conseil du 30 novembre 2009 relative aux conditions de police
+Directive 2009/158/CE du Conseil du 30 nov. 2009 relative aux conditions de police
 sanitaire régissant les échanges intracommunautaires et les importations en provenance
 des pays tiers de volailles et d’œufs à couver, JO L 343 du 22.12.2009, p. 74, modifiée en
 dernier lieu par la D d’exécution 2011/879/UE, JO L 343 du 23.12.2011, p. 105.
@@ -840,54 +843,48 @@ Oiseaux de compagnie (art. 17)
 Les conditions applicables sont définies dans les annexes II et III de la décision
 2007/25/CE50.
 
-47
-48
-
-49
-
-50
-
-Introduite par le ch. II al. 2 de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
-(RO 2012 2865).
-D 2003/803/CE de la Commission du 26 novembre 2003 établissant un passeport type
-pour les mouvements intracommunautaires de chiens, de chats et de furets, JO L 312 du
-27.11.2003, p. 1.
-D d’exécution 2011/874/UE de la Commission du 15 décembre 2011 établissant la liste
-des pays tiers et des territoires en provenance desquels les importations de chiens, de
-chats et de furets ainsi que les mouvements non commerciaux à destination de l’Union
-d’un nombre de chiens, de chats ou de furets supérieur à cinq sont autorisés, et établissant
-les modèles de certificats pour l’importation et les mouvements non commerciaux de ces
-animaux à destination de l’Union, JO L 343 du 23.12.2011, p. 65.
-D 2007/25/CE de la Commission du 22 décembre 2006 relative à certaines mesures de
-protection en relation avec l’influenza aviaire hautement pathogène et l’introduction dans
-la Communauté d’oiseaux de compagnie accompagnant leur propriétaire, JO L 8 du
-13.1.2007, p. 29, modifiée en dernier lieu par la D 2010/734/UE, JO L 316 du 2.12.2010,
-p. 10.
-
-13
-
-916.443.14
-
 3
-
-Agriculture
 
 Importation d’animaux de compagnie qui sont
 transportés ensuite dans un Etat membre de l’UE (art. 18)
 
 Les conditions applicables sont définies dans les art. 1 à 10 et dans les annexes I et II
 du règlement délégué (UE) no 1152/201151.
+47
+
+48
+
+49
+
+50
 
 51
 
-14
-
-R délégué (UE) no 1152/2011 de la Commission du 14 juillet 2011 complétant le R (CE)
+Introduite par le ch. II al. 2 de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2865). Mise à jour selon le ch. I al. 2 de l’O de l’OVF du 26 juin 2013, en
+vigueur depuis le 1er juil. 2013 (RO 2013 2141).
+D 2003/803/CE de la Commission du 26 nov. 2003 établissant un passeport type pour les
+mouvements intracommunautaires de chiens, de chats et de furets, JO L 312 du
+27.11.2003, p. 1.
+D d’exécution 2011/874/UE de la Commission du 15 déc. 2011 établissant la liste des
+pays tiers et des territoires en provenance desquels les importations de chiens, de chats et
+de furets ainsi que les mouvements non commerciaux à destination de l’Union d’un
+nombre de chiens, de chats ou de furets supérieur à cinq sont autorisés, et établissant les
+modèles de certificats pour l’importation et les mouvements non commerciaux de ces
+animaux à destination de l’Union, JO L 343 du 23.12.2011, p. 65.
+D 2007/25/CE de la Commission du 22 déc. 2006 relative à certaines mesures de protection en relation avec l’influenza aviaire hautement pathogène et l’introduction dans la
+Communauté d’oiseaux de compagnie accompagnant leur propriétaire, JO L 8 du
+13.1.2007, p. 29, modifiée en dernier lieu par le R (UE) no 519/2013, JO L 158 du
+10.6.2013, p. 74.
+R délégué (UE) no 1152/2011 de la Commission du 14 juil. 2011 complétant le R (CE)
 no 998/2003 du Parlement européen et du Conseil en ce qui concerne les mesures sanitaires préventives nécessaires à la lutte contre l’infestation des chiens par Echinococcusmultilocularis, JO L 296 du 15.11.2011, p. 6.
 
-Importation d’animaux de compagnie
+13
 
 916.443.14
+
+Agriculture
+
 Annexe 452
 (art. 12, al. 1bis, let. c)
 
@@ -900,15 +897,9 @@ l’Organisation mondiale de la santé animale.
 52
 53
 
+14
+
 Introduite par le ch. II al. 2 de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
 (RO 2012 2865).
 Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, version 2011;
 www.oie.int/fr/normes-internationales/manuel-terrestre/acces-en-ligne/
-
-15
-
-916.443.14
-
-16
-
-Agriculture
