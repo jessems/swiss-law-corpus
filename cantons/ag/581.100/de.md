@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.100"
 title: "Feuerwehrgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.100/versions/1343/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.100/versions/1663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/106"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Feuerwehrgesetz \*
 
 (FwG)
 
-Vom 23.03.1971 (Stand 01.01.2011)
+Vom 23.03.1971 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -130,7 +130,7 @@ beschliesst:
 
 <sup>1</sup> Vom aktiven Feuerwehrdienst sind befreit:
 
-- a) Mitglieder der eidgenössischen Räte, der eidgenössischen Gerichte, des Regierungsrates, der kantonalen Gerichte, Staatsanwälte, Bezirksamtmänner und ihre Stellvertreter, Gemeinderäte und Gemeindeschreiber, Seelsorger der Landeskirchen, Angestellte öffentlicher Verkehrsbetriebe und der Post-, Telefon- und Telegrafenbetriebe sowie Angehörige der Kantons- und Gemeindepolizei;
+- a) \* Mitglieder der eidgenössischen Räte, der eidgenössischen Gerichte, des Regierungsrates, der kantonalen Gerichte, Staatsanwälte, Gemeinderäte und Gemeindeschreiber, Seelsorger der Landeskirchen, Angestellte öffentlicher Verkehrsbetriebe und der Post-, Telefon- und Telegrafenbetriebe sowie Angehörige der Kantons- und Gemeindepolizei;
 - b) Personen, die wegen offensichtlicher körperlicher oder geistiger Gebrechen zum Feuerwehrdienst nicht befähigt sind oder sich nach vertrauensärztlichem Zeugnis nicht für den Feuerwehrdienst eignen;
 - c) werdende Mütter und Personen, die allein oder hauptverantwortlich Kinder bis zum vollendeten 15. Altersjahr, Behinderte, Betagte und Chronischkranke betreuen, soweit die Betreuung nicht in Ausübung einer beruflichen Tätigkeit erfolgt.
 
@@ -427,6 +427,7 @@ Bd. 8 S. 383
 | 20.03.2007 | 01.01.2008 | § 10 Abs. 3 | geändert | 2007 S. 328 |
 | 04.12.2007 | 01.01.2009 | § 37 Abs. 2 | geändert | 2008 S. 367 |
 | 24.03.2009 | 01.03.2010 | § 16 | aufgehoben | 2010 S. 18 |
+| 16.03.2010 | 01.01.2013 | § 9 Abs. 1, lit. a) | geändert | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 38 Abs. 3 | aufgehoben | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
@@ -449,6 +450,7 @@ Bd. 8 S. 383
 | § 8 | 05.03.1996 | 01.01.1997 | totalrevidiert | 1996 S. 322 |
 | § 8 Abs. 5 | 20.03.2007 | 01.01.2008 | eingefügt | 2007 S. 328 |
 | § 9 | 05.03.1996 | 01.01.1997 | totalrevidiert | 1996 S. 322 |
+| § 9 Abs. 1, lit. a) | 16.03.2010 | 01.01.2013 | geändert | 2010/5-03 |
 | § 10 Abs. 2 | 05.03.1996 | 01.01.1997 | geändert | 1996 S. 322 |
 | § 10 Abs. 3 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 328 |
 | § 10 Abs. 4 | 05.03.1996 | 01.01.1997 | aufgehoben | 1996 S. 322 |
