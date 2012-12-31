@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.26"
 title: "Verordnung über den Kostenersatz für polizeiliche Leistungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.26/versions/725/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.26/versions/1047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21134"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Kostenersatz für polizeiliche Leistungen
 
-Vom 11. Dezember 2007 (Stand 1. Januar 2008)
+Vom 11. Dezember 2007 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -27,26 +27,28 @@ beschliesst:
 
 ###### § 2 Stundenpauschalen
 
-<sup>1</sup> Für folgende Personalkategorien werden Stundenpauschalen festgelegt
+<sup>1</sup> … \*
 
-- a) ausgebildete Polizistinnen und Polizisten;
-- b) Sicherheitsassistentinnen und -assistenten;
-- c) Mitarbeitende des Verkehrskontrolldienstes;
-- d) Hilfspolizistinnen und -polizisten.
+<sup>2</sup> Die Stundenpauschalen betragen an Werktagen zwischen 06.00 Uhr und 20.00 Uhr pro eingesetzte Person für \*
 
-<sup>2</sup> Die Stundenpauschalen betragen für
+- a) \* ausgebildete Polizistinnen und Polizisten Fr. 100.–;
+  -  …
+  -  …
+- b) \* Sicherheitsassistentinnen und -assistenten Fr. 60.–;
+  -  …
+- c) \* Mitarbeitende des Verkehrskontrolldienstes Fr. 48.–;
+  -  …
+- d) \* Hilfspolizistinnen und -polizisten Fr. 36.–.
+  -  …
 
-- a) ausgebildete Polizistinnen und Polizisten
-  -  Fr. 120.– pro eingesetzte Person an Werktagen zwischen 06.00 Uhr und 20.00 Uhr;
-  -  Fr. 150.– pro eingesetzte Person an Sonn- und Feiertagen sowie zwischen 20.00 Uhr und 06.00 Uhr.
-- b) Sicherheitsassistentinnen und -assistenten
-  -  Fr. 95.– pro eingesetzte Person an Werktagen sowie an Sonn- und Feiertagen.
-- c) Mitarbeitende des Verkehrskontrolldienstes
-  -  Fr. 85.– pro eingesetzte Person an Werktagen sowie an Sonn- und Feiertagen.
-- d) Hilfspolizistinnen und -polizisten
-  -  Fr. 55.– pro eingesetzte Person an Werktagen sowie an Sonn- und Feiertagen.
+<sup>2a</sup> Pro eingesetzte Person wird ein Zuschlag von 25 % an Werktagen zwischen 20.00 Uhr und 06.00 Uhr und von 50 % an Sonn- und Feiertagen erhoben. \*
 
-<sup>3</sup> Mit den Stundenpauschalen sind die Personal-, Infrastruktur- und Materialkosten abgegolten.
+<sup>2b</sup> Die Stundenpauschalen für eingesetzte Diensthunde betragen \*
+
+- a) pro Diensthund der Kriminal- und Betäubungsmittelklasse Fr. 30.–;
+- b) pro Spezialhund Fr. 50.–.
+
+<sup>3</sup> Mit den Stundenpauschalen sind sämtliche Kosten abgegolten. \*
 
 <sup>4</sup> Für angebrochene Stunden wird bis 30 Minuten die Hälfte der jeweiligen Stundenpauschale in Rechnung gestellt, darüber hinaus die jeweilige volle Stundenpauschale.
 
@@ -96,12 +98,40 @@ GS 29, 549
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | GS 29, 549 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 1 | aufgehoben | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2 | geändert | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2, a) | geändert | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2, a), 1. | aufgehoben | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2, a), 2. | aufgehoben | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2, b) | geändert | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2, b), 1. | aufgehoben | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2, c) | geändert | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2, c), 1. | aufgehoben | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2, d) | geändert | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2, d), 1. | aufgehoben | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2a | eingefügt | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 2b | eingefügt | GS 31, 629 |
+| 18.09.2012 | 01.01.2013 | § 2 Abs. 3 | geändert | GS 31, 629 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | GS 29, 549 |
+| § 2 Abs. 1 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
+| § 2 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
+| § 2 Abs. 2, a) | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
+| § 2 Abs. 2, a), 1. | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
+| § 2 Abs. 2, a), 2. | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
+| § 2 Abs. 2, b) | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
+| § 2 Abs. 2, b), 1. | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
+| § 2 Abs. 2, c) | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
+| § 2 Abs. 2, c), 1. | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
+| § 2 Abs. 2, d) | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
+| § 2 Abs. 2, d), 1. | 18.09.2012 | 01.01.2013 | aufgehoben | GS 31, 629 |
+| § 2 Abs. 2a | 18.09.2012 | 01.01.2013 | eingefügt | GS 31, 629 |
+| § 2 Abs. 2b | 18.09.2012 | 01.01.2013 | eingefügt | GS 31, 629 |
+| § 2 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 31, 629 |
 
 [^1]: BGS 111.1
 [^2]: BGS 512.2
