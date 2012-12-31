@@ -4,8 +4,8 @@ sr: "901.022.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/887"
 title: "Ordinanza del 28 novembre 2007 sulla determinazione delle zone di applicazione in materia di agevolazioni fiscali"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/887/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-887-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/887/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-887-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,10 +13,10 @@ format: "pdf"
 Ordinanza
 sulla determinazione delle zone di applicazione in materia
 di agevolazioni fiscali
-del 28 novembre 2007 (Stato 1° gennaio 2008)
+del 28 novembre 2007 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
-visto l’articolo 3 capoverso 1 dell’ ordinanza del 28 novembre 20071 concernente la
+Il Dipartimento federale dell’economia, della formazione e della ricerca1,
+visto l’articolo 3 capoverso 1 dell’ ordinanza del 28 novembre 20072 concernente la
 concessione di agevolazioni fiscali in applicazione della politica regionale,
 ordina:
 Art. 1
@@ -57,6 +57,10 @@ Schwändi, Sool;
 
 RU 2007 6871
 1
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
+2
 RS 901.022
 
 1
