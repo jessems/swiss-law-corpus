@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "176.11"
 title: "Verordnung des Obergerichts zum Anwaltsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/93006/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/214338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18528"
 format: "pdf"
 ---
@@ -12,248 +12,542 @@ format: "pdf"
 176.11
 
 Verordnung des Obergerichts zum Anwaltsgesetz
-vom 13. Juni 2002 1)
+(Anwaltsverordnung, AnwV)
+vom 13. Juni 2002 (Stand 1. Januar 2013)
 
+1. Organisation und Verfahren *
 § 1
-2)1 Das Präsidium der Anwaltskommission führt das kantonale Anwaltsregister und die Liste der Staatsangehörigen von Mitgliedstaaten der EU
-oder der EFTA, die in der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen
-(EU/EFTA-Anwaltsliste).
-2
-Die Sekretärin oder der Sekretär führen das Protokoll und redigieren die
-Entscheide der Anwaltskommission.
-3
-Die Kanzlei der Anwaltskommission stellt Disziplinarzeugnisse sowie
-andere Bestätigungen aus.
-3)4 Für die Sammlung der Entscheide, die Aktenordnung und die
-Archivierung gelten sinngemäss die Bestimmungen, welche für das
-Obergericht Anwendung finden.
-5
-Das Präsidium bestimmt das Kanzleipersonal.
-§ 2
-1
-Das Präsidium leitet das Verfahren und trifft die notwendigen Massnahmen. Es legt nach Absprache mit den Mitgliedern die Termine der
-Sitzungen fest, lässt die Akten bei den Mitgliedern zirkulieren und kann
-eine Referentin oder einen Referenten bestimmen.
-2
-Die Kommission fällt ihre Entscheide nach mündlicher Beratung. Die
-Sekretärin oder der Sekretär nehmen mit Ausnahme der Anwaltsprüfungen an den Sitzungen teil und haben beratende Stimme. Über die
-Zulassung zur Anwaltsprüfung und die Entbindung vom Anwaltsgeheimnis sowie in einfachen Fällen kann die Kommission auf dem Zirkularweg
-entscheiden.
+Organisation der Anwaltskommission
+1 Das Präsidium der Anwaltskommission führt das kantonale Anwaltsregister und
+die Liste der Staatsangehörigen von Mitgliedstaaten der EU oder der EFTA, die in
+der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen (EU/EFTA-Anwaltsliste). *
+2 Die Sekretärin oder der Sekretär führen das Protokoll und redigieren die Entscheide der Anwaltskommission.
+3 Die Kanzlei der Anwaltskommission stellt Disziplinarzeugnisse sowie andere Bestätigungen aus.
+4 Für die Sammlung der Entscheide, die Aktenordnung und die Archivierung gelten
+sinngemäss die Bestimmungen, welche für das Obergericht Anwendung finden. *
+5 Das Präsidium bestimmt das Kanzleipersonal.
+§ 2*
+Verfahren der Anwaltskommission
+1 Das Präsidium leitet das Verfahren und trifft die notwendigen Massnahmen. Es legt
+nach Absprache mit den Mitgliedern die Termine der Sitzungen fest, lässt die Akten
+bei den Mitgliedern zirkulieren und kann eine Referentin oder einen Referenten bestimmen.
+2 Die Anwaltskommission fällt ihre Entscheide nach mündlicher Beratung. Die Mitglieder sind zur Stimmabgabe verpflichtet. Die Sekretärin oder der Sekretär nimmt
+mit Ausnahme der Anwaltsprüfungen und anderer Prüfungen an den Sitzungen teil
+und hat beratende Stimme.
+3 Über die Zulassung zur Anwaltsprüfung und zu anderen Prüfungen, die Bewertung
+schriftlicher Prüfungsarbeiten und die Entbindung vom Anwaltsgeheimnis sowie in
+einfachen Fällen kann die Anwaltskommission auf dem Zirkularweg entscheiden.
 
-Organisation
-der Anwaltskommission
-
-Verfahren
-der Anwaltskommission
-
-1) In Kraft gesetzt auf den 1. August 2002.
-2) Fassung gemäss V der Obergerichts vom 23. November 2011, in Kraft gesetzt
-
-auf den 1. Januar 2012.
-
-3) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
-
-1. Januar 2011.
-
-1/2012
+* Änderungstabelle am Schluss des Erlasses
 
 1
 
 176.11
 
-V des Obergerichts zum Anwaltsgesetz
+Anwaltsverordnung (AnwV)
 
-Für den Ausstand gilt § 7 des Verwaltungsrechtspflegegesetzes 1). Muss
-die Gesamtheit oder müssen so viele Mitglieder und Ersatzmitglieder den
-Ausstand beobachten, dass die Kommission nicht besetzt werden kann,
-bezeichnet die Rekurskommission in Anwaltssachen eine ausserordentliche Kommission.
-3
-
-Organisation
-und Verfahren
-der Rekurskommission in
-Anwaltssachen
-
-Zulassung zur
-Anwaltsprüfung
-
-Schriftliche
-Anwaltsprüfung
+Für den Ausstand gilt § 7 des Gesetzes über die Verwaltungsrechtspflege 1). Muss
+die Gesamtheit oder müssen so viele Mitglieder und Ersatzmitglieder den Ausstand
+beobachten, dass die Anwaltskommission nicht besetzt werden kann, bezeichnet die
+Rekurskommission in Anwaltssachen eine ausserordentliche Anwaltskommission.
+4
 
 § 3
-1
-Für die Organisation der Rekurskommission in Anwaltssachen gelten
-§§ 1 und 2 dieser Verordnung sinngemäss.
+Organisation und Verfahren der Rekurskommission in Anwaltssachen
+1 Für die Organisation der Rekurskommission in Anwaltssachen gelten § 1 und § 2
+dieser Verordnung sinngemäss.
+2 Für das Verfahren gelten die Bestimmungen über das Rekursverfahren gemäss dem
+Verwaltungsrechtspflegegesetz.
+
+2. Anwaltsprüfung und Anwaltspraktikum *
+§ 4*
+Zulassung zur Anwaltsprüfung
+1 Zur Anwaltsprüfung wird zugelassen, wer
+1.
+aufgrund von juristischen Studien über ein Hochschuldiplom verfügt (Doktorat, Lizentiat oder Master oder gleichwertiges Diplom eines Staates, mit dem
+die Schweiz die gegenseitige Anerkennung vereinbart hat);
+2.
+Praktika von mindestens 18 Monaten absolviert hat, davon mindestens sechs
+Monate bei einem thurgauischen Bezirksgericht und mindestens sechs Monate
+bei einem thurgauischen Anwaltsbüro. Anderweitige juristische Tätigkeit
+kann die Anwaltskommission ganz oder teilweise an das Praktikum anrechnen;
+3.
+keine Verlustscheine aufweist;
+4.
+keine strafrechtliche Verurteilung aufweist wegen Handlungen, die mit dem
+Anwaltsberuf nicht vereinbar sind und deren Eintrag noch nicht gelöscht wurde;
+5.
+im Zeitpunkt der Anmeldung und mindestens 18 Monate vorher ununterbrochenen Wohnsitz im Kanton Thurgau oder anrechenbare Berufstätigkeit im
+Kanton Thurgau von gleicher Dauer hat;
+6.
+eine schriftliche Erklärung abgibt, dass Behörden und Private gegenüber der
+Anwaltskommission zur Überprüfung der Zulassungsvoraussetzungen vom
+Amts- oder Berufsgeheimnis entbunden sind und entsprechende Akteneinsicht
+gewähren oder Auskunft erteilen können.
+2 Dem Präsidium der Anwaltskommission sind mit der Anmeldung einzureichen:
+Lebenslauf, Kopie des Hochschuldiploms, Praktikumsbestätigungen, aktueller Betreibungsregister- und Strafregisterauszug, Wohnsitzbescheinigung sowie die
+schriftliche Erklärung gemäss Abs. 1 Ziff. 6.
+1)
+
 2
-Für das Verfahren gelten die Bestimmungen über das Rekursverfahren
-gemäss dem Verwaltungsrechtspflegegesetz 1).
-§ 4
-Wer die Anwaltsprüfung ablegen will, hat dem Präsidium folgende
-Unterlagen einzureichen:
-1. Abschlusszeugnisse über absolvierte Hochschulstudien;
-2. Bestätigungen über absolvierte Praktika von 18 Monaten, darunter
-mindestens sechs Monate bei einem thurgauischen Gericht und
-mindestens sechs Monate bei einem thurgauischen Anwaltsbüro.
-Anderweitige juristische Tätigkeit kann die Kommission ganz oder
-teilweise an das Praktikum anrechnen;
-3. Erklärung, dass Behörden und Private gegenüber der Kommission
-zur Überprüfung der Zulassungsvoraussetzungen vom Amts- oder
-Berufsgeheimnis entbunden sind und entsprechende Akteneinsicht
-gewähren können;
-4. aktuelle Auszüge aus dem Straf- und Betreibungsregister.
-2
-Betrachtet die Kommission die Zulassungsvoraussetzungen als erfüllt,
-legt das Präsidium Termin und Ort der Prüfungen fest. Bei der Festsetzung
-der Termine ist soweit möglich auf die Wünsche der Kandidatinnen und
-Kandidaten Rücksicht zu nehmen.
-1
+
+RB 170.1
+
+Anwaltsverordnung (AnwV)
+
+176.11
+
+Betrachtet die Anwaltskommission die Zulassungsvoraussetzungen als erfüllt, legt
+das Präsidium Termin und Ort der Prüfungen fest.
+4 Bei der Festsetzung der Termine ist soweit möglich auf die Wünsche der Kandidatinnen und Kandidaten Rücksicht zu nehmen.
+3
 
 § 5
-1
-Die schriftliche Prüfung findet an zwei aufeinander folgenden Werktagen statt und dauert je einen halben Tag.
-2
-Wird die schriftliche Prüfung nicht bestanden, kann die Wiederholungsprüfung in der Regel frühestens nach sechs Monaten stattfinden.
-
-1) 170.1
-
-2
-
-1/2012
-
-V des Obergerichts zum Anwaltsgesetz
-
+Schriftliche Anwaltsprüfung
+1 Die schriftliche Prüfung findet an zwei aufeinander folgenden Werktagen statt und
+dauert je einen halben Tag.
+2 Wird die schriftliche Prüfung nicht bestanden, kann die Wiederholungsprüfung in
+der Regel frühestens nach sechs Monaten stattfinden.
 § 6
-1
-Nach der schriftlichen Prüfung wird über die Zulassung zur mündlichen
-Prüfung entschieden.
-2
-Die mündliche Prüfung findet spätestens drei Wochen nach der schriftlichen Prüfung statt und ist öffentlich. Sie dauert einen halben Tag.
-3
-Wird die mündliche Prüfung nicht bestanden, kann die Wiederholungsprüfung in der Regel frühestens nach sechs Monaten stattfinden. Die
-Kommission bestimmt aufgrund des Prüfungsergebnisses, ob auch die
-schriftliche Prüfung zu wiederholen ist. Ist dies nicht der Fall, muss die
-mündliche Prüfung innerhalb von zwei Jahren abgelegt werden; wird die
-mündliche Prüfung alsdann wieder nicht bestanden, muss auch die
-schriftliche Prüfung wiederholt werden.
+Mündliche Anwaltsprüfung
+1 Nach der schriftlichen Prüfung wird über die Zulassung zur mündlichen Prüfung
+entschieden.
+2 Die mündliche Prüfung findet spätestens drei Wochen nach der schriftlichen Prüfung statt und ist öffentlich. Sie dauert einen halben Tag.
+3 Wird die mündliche Prüfung nicht bestanden, kann die Wiederholungsprüfung in
+der Regel frühestens nach sechs Monaten stattfinden. Die Anwaltskommission bestimmt aufgrund des Prüfungsergebnisses, ob auch die schriftliche Prüfung zu wiederholen ist. Ist dies nicht der Fall, muss die mündliche Prüfung innerhalb von zwei
+Jahren abgelegt werden; wird die mündliche Prüfung alsdann wieder nicht bestanden, muss auch die schriftliche Prüfung wiederholt werden.
+§ 6a *
+Ergebnis der Prüfung
+1 Die Anwaltsprüfung wird als genügend oder ungenügend bewertet; eine Benotung
+erfolgt nicht.
+2 Wird ohne entschuldbaren Grund der festgelegte Prüfungstermin nicht angetreten,
+gilt die Prüfung als nicht bestanden.
+3 Wer ein Prüfungsergebnis verfälscht, namentlich durch Verwendung nicht erlaubter Hilfsmittel beeinflusst oder zu beeinflussen versucht, hat die Prüfung nicht bestanden.
 § 7
-Wird die Prüfung bestanden, erteilt die Kommission den Fähigkeitsausweis mit einer Urkunde und publiziert die Erteilung des Ausweises im
-Amtsblatt.
-§ 8
-Die Anwaltsprüfung erstreckt sich über folgende Gebiete des Bundesrechts und kantonalen Rechts: Zivilrecht einschliesslich Handelsrecht,
-Wertpapierrecht und kantonales Zivilrecht sowie Internationales Privatrecht, Privatversicherungsrecht, Grundzüge des Immaterialgüterrechts
-sowie des Wettbewerbs- und Kartellrechts, Strafrecht, Zivil- und Strafprozessrecht einschliesslich EMRK, Schuldbetreibungs- und Konkursrecht, Staats- und Verwaltungsrecht einschliesslich Steuerrecht und
-Enteignungsrecht sowie Planungs- und Baurecht, Grundzüge des Sozialversicherungsrechts, Anwaltsrecht.
-§ 9
-1
-Das Anwaltspraktikum soll einen möglichst umfassenden Einblick in die
-anwaltliche Tätigkeit gewährleisten. Einarbeitung und Einsatz der Praktikantinnen und Praktikanten sind auf diesen Ausbildungszweck auszurichten.
-1)2 Das Praktikum hat sich möglichst auf alle Bereiche des Zivil-, Strafund Verwaltungsverfahrens und die anwaltliche Beratung zu erstrecken.
-
-176.11
-
-Mündliche
-Anwaltsprüfung
-
 Fähigkeitsausweis
+1 Wird die Prüfung bestanden, erteilt die Anwaltskommission den Fähigkeitsausweis
+mit einer Urkunde und publiziert die Erteilung des Ausweises im Amtsblatt.
 
-Themen der
-Anwaltsprüfung
+3
 
+176.11
+§ 8*
+
+Anwaltsverordnung (AnwV)
+
+Themen der Anwaltsprüfung
+
+Geprüft werden Bundeszivilrecht einschliesslich Handelsrecht und Wertpapierrecht, kantonales Zivilrecht, Beurkundungs- und Beglaubigungsrecht, Internationales Privatrecht, Privatversicherungsrecht, Grundzüge des Immaterialgüterrechts sowie des Wettbewerbs- und Kartellrechts, Strafrecht, Zivil- und Strafprozessrecht einschliesslich EMRK, Schuldbetreibungs- und Konkursrecht, Staatsrecht des Bundes
+und des Kantons, Bundesverwaltungsrecht und kantonales Verwaltungsrecht, einschliesslich Steuer- und Enteignungsrecht sowie Planungs- und Baurecht, Grundzüge des Sozialversicherungsrechts, Anwaltsrecht.
+1
+
+§ 9
 Anwaltspraktikum
-
-1) Fassung gemäss V der Obergerichts vom 23. November 2011, in Kraft gesetzt
-
-auf den 1. Januar 2012.
-
-1/2012
-
-3
-
-176.11
-
-V des Obergerichts zum Anwaltsgesetz
-
-1)3 Die ausbildende Anwältin oder der ausbildende Anwalt leitet die Praktikantinnen und Praktikanten an, überprüft deren Arbeiten und bespricht
-sie mit ihnen.
-4
-Die Kommission kann im Zusammenhang mit dem Praktikum den
-Besuch von Kursen für obligatorisch erklären.
-
-Gegenrechtsvereinbarungen
-
-Eignungsprüfung
-und Gespräch zur
-Prüfung der
-beruflichen
-Fähigkeiten
-
-Anzeigepflicht
-
+1 Das Anwaltspraktikum soll einen möglichst umfassenden Einblick in die anwaltliche Tätigkeit gewährleisten. Einarbeitung und Einsatz der Praktikantinnen und Praktikanten sind auf diesen Ausbildungszweck auszurichten.
+2 Das Praktikum hat sich möglichst auf alle Bereiche des Zivil-, Straf- und Verwaltungsverfahrens und die anwaltliche Beratung zu erstrecken. *
+3 Die ausbildende Anwältin oder der ausbildende Anwalt leitet die Praktikantinnen
+und Praktikanten an, überprüft deren Arbeiten und bespricht sie mit ihnen. *
+4 Die Anwaltskommission kann im Zusammenhang mit dem Praktikum den Besuch
+von Kursen für obligatorisch erklären.
 § 10
-Die Kommission kann mit den zuständigen Behörden anderer Kantone
-Gegenrechtsvereinbarungen über die Zulassung von Praktikantinnen und
-Praktikanten zur Führung von Prozessen abschliessen. Die bestehenden
-Vereinbarungen bleiben in Kraft.
-§ 11
-1
-Zur Eignungsprüfung und zum Gespräch zur Prüfung der beruflichen
-Fähigkeiten gemäss Artikel 31 und 32 BGFA 2) wird zugelassen, wer über
-das Vorliegen der entsprechenden Voraussetzungen genügende Belege
-einreicht.
-2
-Die Eignungsprüfung wird mündlich abgenommen.
-§ 12 1)
-1
-Verstösst eine Anwältin oder ein Anwalt im Verfahren vor einer Behörde
-gegen seine Pflichten, hat diese Behörde die notwendigen disziplinarischen Anordnungen im Rahmen der Prozessordnungen zu treffen. Macht
-ein Verhalten disziplinarische Massnahmen nötig, die der Anwaltskommission vorbehalten sind, erstattet die betreffende Behörde Anzeige an die
-Kommission.
-2
-Disziplinarmassnahmen, die von Behörden gegenüber Anwältinnen und
-Anwälten verhängt werden, sind der Anwaltskommission mitzuteilen.
-3
-Die Betreibungsämter erstatten der Anwaltskommission Meldung, wenn
-sie gegen eine Anwältin oder einen Anwalt einen Verlustschein ausstellen.
+Gegenrechtsvereinbarungen
+1 Die Anwaltskommission kann mit den zuständigen Behörden anderer Kantone Gegenrechtsvereinbarungen über die Zulassung von Praktikantinnen und Praktikanten
+zur Führung von Prozessen abschliessen. Die bestehenden Vereinbarungen bleiben
+in Kraft.
 
-1) Fassung gemäss V der Obergerichts vom 23. November 2011, in Kraft gesetzt
-
-auf den 1. Januar 2012.
-
-2) SR 935.61
+3. Andere Prüfungen *
+§ 11 *
+Eignungsprüfung
+1 Zur Eignungsprüfung wird zugelassen, wer über das Vorliegen der entsprechenden
+Voraussetzungen genügende Belege einreicht. Ausserdem sind mit der Anmeldung
+einzureichen: Lebenslauf, Kopie des Hochschuldiploms, Zeugnisse über die bisherige juristische berufliche oder wissenschaftliche Tätigkeit.
+2 Die Sachgebiete der Eignungsprüfung werden von der Anwaltskommission im
+Rahmen der Prüfungsgebiete gemäss § 8 mit Schwergewicht auf die Gebiete festgelegt, die sich wesentlich von den im Herkunftsland geprüften Fächern unterscheiden.
+In der Regel werden Staats- und Verwaltungsrecht, Zivil- und Strafprozessrecht,
+Schuldbetreibungs- und Konkursrecht sowie Anwaltsrecht geprüft.
 
 4
 
-1/2012
-
-V des Obergerichts zum Anwaltsgesetz
-
-§ 12a 1)
-1
-Aufsichtsbeschwerden gegen Anwältinnen oder Anwälte werden von der
-Anwaltskommission als Anzeige entgegen genommen.
-2
-Die Person, welche die Anzeige eingereicht hat, ist am weiteren Verfahren nicht beteiligt und hat keinen Anspruch auf eine Orientierung über
-den Verfahrensausgang. Kosten dürfen dieser Person nur auferlegt werden, wenn die Anzeige böswillig oder mutwillig eingereicht wurde.
-§ 13
-Die Verordnung des Obergerichts über den Geschäftsgang der Anwaltskommission, die Anwaltsprüfung und das Anwaltspraktikum vom 12. November 1996 wird aufgehoben.
-§ 14
-Diese Verordnung tritt auf den 1. August 2002 in Kraft.
+Anwaltsverordnung (AnwV)
 
 176.11
 
-Disziplinarverfahren vor der
-Anwaltskommission
+Die Prüfungsfächer werden der Kandidatin oder dem Kandidaten spätestens drei
+Monate vor dem Prüfungstermin bekannt gegeben.
+4 In der Regel wird nur mündlich geprüft.
+5 § 6 Abs. 3 findet sinngemäss Anwendung.
+3
 
-Aufhebung
-bisherigen
-Rechtes
+§ 11a * Gespräch zur Prüfung der beruflichen Fähigkeiten
+1 Zum Gespräch wird zugelassen, wer über das Vorliegen der entsprechenden Voraussetzungen genügende Belege einreicht. Ausserdem sind mit der Anmeldung einzureichen: Lebenslauf, Kopie des Hochschuldiploms, Zeugnisse über die bisherige
+juristische berufliche oder wissenschaftliche Tätigkeit.
+2 Die Themen des Gesprächs werden von der Anwaltskommission im Rahmen der
+Prüfungsgebiete gemäss § 8 mit Schwergewicht in den Gebieten Staats- und Verwaltungsrecht, Zivil- und Strafprozessrecht sowie Schuldbetreibungs- und Konkursrecht
+festgelegt. Die Themen werden der Kandidatin oder dem Kandidaten spätestens drei
+Monate vor dem Gespräch bekannt gegeben.
+3 Zeigt das Gespräch ein unbefriedigendes Ergebnis, ordnet die Anwaltskommission
+die einmalige vollständige oder teilweise Wiederholung an.
 
-Inkrafttreten
-
-1) Fassung gemäss V der Obergerichts vom 23. November 2011, in Kraft gesetzt
-
-auf den 1. Januar 2012.
-
-1/2012
+4. Register und EU/EFTA-Anwaltsliste *
+§ 11b * Eintragungsgesuche
+1 Gesuche um Eintragung in das Anwaltsregister oder in die EU/EFTA-Anwaltsliste
+sind schriftlich einzureichen.
+2 Die zur Beurteilung der persönlichen Voraussetzungen eingereichten Belege dürfen
+nicht älter als drei Monate sein.
+3 Mit dem Gesuch ist der Nachweis der vorgeschriebenen Haftpflichtversicherung zu
+erbringen. Der Nachweis hat die ausdrückliche Verpflichtung der Versicherung zu
+enthalten, die Anwaltskommission über ein Aussetzen oder eine Beendigung der
+Versicherung oder über eine Herabsetzung der vorgeschriebenen Mindestdeckung
+umgehend in Kenntnis zu setzen.
+§ 11c *
+Haftpflichtversicherung
+1 Die Haftpflichtversicherung muss bei einer der Aufsicht des Bundes unterstehenden Versicherungseinrichtung abgeschlossen werden.
+2 Die Minimaldeckung der Haftpflichtversicherung bezieht sich auf Personen- und
+Sachschäden sowie auf Vermögensschäden.
 
 5
+
+176.11
+
+Anwaltsverordnung (AnwV)
+
+Die Haftpflichtversicherung muss so ausgestaltet sein, dass ein allenfalls vereinbarter Selbstbehalt für Vermögensschäden von der Versicherung dem Geschädigten gegenüber nicht geltend gemacht werden kann, und der Versicherungsschutz muss
+auch für Schäden bestehen, die während der Dauer der Berufsausübung verursacht
+werden, auch wenn sie erst nach deren Beendigung bekannt und angemeldet werden.
+3
+
+§ 11d * Meldepflicht und Überprüfung
+1 Wer im Anwaltsregister oder in der EU/EFTA-Anwaltsliste eingetragen ist, ist verpflichtet, das Wegfallen einer Eintragungsvoraussetzung und die Änderung der registrierten Daten der Anwaltskommission unverzüglich schriftlich zu melden.
+2 Das Präsidium der Anwaltskommission ist jederzeit berechtigt, bei entsprechenden
+Unklarheiten zur Überprüfung bei einer Anwältin oder einem Anwalt einen Betreibungsregisterauszug, einen Strafregisterauszug, Belege über die Führung einer
+Kanzlei im Kanton, eine aktuelle Erklärung zur anwaltlichen Unabhängigkeit oder
+einen aktuellen Versicherungsnachweis einzuverlangen.
+
+5. Beurkundung und Beglaubigung *
+§ 11e *
+Beurkundung und Beglaubigung
+1 Beurkundet werden rechtserhebliche Tatsachen und Rechtsverhältnisse, an deren
+Belegung in einer öffentlichen Urkunde ein schutzwürdiges Interesse besteht und
+deren rechtliche Bedeutung von der Urkundsperson überblickt wird.
+2 Für die Beurkundung und Beglaubigung gelten vorbehältlich des Bundesrechts und
+der nachfolgenden Bestimmungen die Vorschriften des Einführungsgesetzes zum
+Zivilgesetzbuch (EG ZGB)1). Die Bestimmungen der Verordnung des Regierungsrates über das Grundbuch- und Notariatswesen2) finden sinngemäss Anwendung.
+3 Die Anwältinnen und Anwälte beachten bei Beurkundungen und Beglaubigungen
+die Berufsregeln, insbesondere bei der Frage einer allfälligen Interessenkollision.
+4 Für Zeugen und andere bei der Beurkundung mitwirkende Personen gelten dieselben Ausstandsgründe wie für die Urkundsperson.
+5 Anwaltspraktikantinnen und Anwaltspraktikanten sind nicht berechtigt, Beurkundungen oder Beglaubigungen vorzunehmen.
+6 Die Anwältinnen und Anwälte haben für allfällige Apostillen oder Überbeglaubigungen ein Muster ihrer Unterschrift bei der Staatskanzlei zu hinterlegen.
+
+1)
+2)
+
+6
+
+RB 210.1
+RB 211.431
+
+Anwaltsverordnung (AnwV)
+
+§ 11f *
+
+176.11
+
+Funktionsbezeichnung, Formulare und Stempel
+
+Die Urkundsperson verwendet für öffentliche Urkunden ein Deckblatt, welches gemäss der vom Obergericht genehmigten elektronischen Formatvorlage auf urkundentauglichem, säurefreiem Papier hergestellt worden ist.
+2 Bei der Unterschrift sowie über den Einband verwendet die Urkundsperson einen
+Rundstempel (Urkundsstempel). Der Stempel enthält in der Mitte das Kantonswappen und in der Umschrift den Text «Öffentliche Urkundsperson». Die Bezeichnung
+«Notarin» oder «Notar» oder entsprechende Übersetzungen im Stempel und bei der
+Unterschrift sind nicht gestattet.
+3 Im Urkunds- oder Beglaubigungstext kann die Urkundsperson auf die ihr durch das
+kantonale Recht verliehene Beurkundungskompetenz und die massgebenden Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch 1) und des Anwaltsgesetzes2) hinweisen. Bei für den Gebrauch in fremdsprachigen Regionen bestimmten
+Dokumenten darf im übersetzten Text darauf hingewiesen werden, dass der Urkundsperson nach kantonalem Recht notarielle Funktionen zukommen.
+4 Anstelle des Urkundsstempels können Prägestempel oder Kleb- und Papiersiegel
+verwendet werden. Diese haben in ihrer Form dem Urkundsstempel zu entsprechen.
+Prägesiegel sind nicht zulässig.
+5 Für die Unterschrift dürfen keine Faksimile-Stempel verwendet werden.
+1
+
+§ 11g * Öffentliche Urkunden
+1 Jede öffentliche Urkunde ist mit einer Ordnungsnummer (Jahreszahl und Nummer
+innerhalb des Jahres) zu versehen. Mehrere gleichzeitig errichtete Ausfertigungen
+derselben öffentlichen Urkunde erhalten die gleiche Ordnungsnummer. Die Ordnungsnummer ist auch auf den zur Aktensammlung gehörenden Schriftstücken anzubringen und im Register einzutragen.
+2 Die öffentliche Urkunde soll zusammenhängend, leserlich und sauber abgefasst
+werden. Nicht allgemein gebräuchliche Abkürzungen sind zu unterlassen. Wichtige
+Zahlen sind ausser in Ziffern wenigstens einmal in Worten zu schreiben. Werden
+mehrere Exemplare einer öffentlichen Urkunde errichtet, ist die Zahl der Ausfertigungen anzugeben.
+3 Die Urkunde ist mit Ausnahme des bei der Urkundsperson verbleibenden Exemplars so in einem Einband zu heften, dass die einzelnen Teile nicht ohne weiteres
+voneinander getrennt werden können; Beilagen, die Bestandteil der Urkunde bilden,
+sind mit der Urkunde nach Möglichkeit ebenfalls zu verbinden. Alle Seiten oder Teile der Urkunde sind mit dem Urkundsstempel zu versehen.
+4 Die am Rechtsgeschäft Beteiligten sind jederzeit berechtigt, von öffentlichen Urkunden auf eigene Kosten Kopien zu verlangen.
+1)
+2)
+
+RB 210.1
+RB 176.1
+
+7
+
+176.11
+§ 11h *
+
+Anwaltsverordnung (AnwV)
+
+Beurkundungsregister, Beglaubigungskontrolle und Aktensammlung
+
+Die Anwältinnen und Anwälte führen ein Beurkundungsregister, eine Beglaubigungskontrolle und eine Aktensammlung.
+2 Anwaltskanzleien mit mehreren Anwältinnen oder Anwälten können Register,
+Kontrolle und Aktensammlung gemeinsam führen. Dabei müssen die einzelnen Beurkundungen und Beglaubigungen der beurkundenden Anwältin oder dem beurkundenden Anwalt zugeordnet werden können.
+3 Das Beurkundungsregister und die Beglaubigungskontrolle können in Papierform
+oder in elektronischer Form geführt werden. Die Aktensammlung wird in jedem Fall
+in Papierform geführt; öffentliche Urkunden dürfen nicht bloss in elektronischer
+Form aufbewahrt werden. Von elektronischen Registern und Kontrollen ist jährlich
+ein Ausdruck zu erstellen.
+4 Das Beurkundungsregister muss folgende Angaben enthalten: Die Ordnungsnummer des Geschäfts, die Personalien der Parteien oder ihrer Vertretung, die Art des
+beurkundeten Rechtsgeschäfts sowie das Datum und den Ort der Beurkundung. Das
+Beurkundungsregister dient zugleich als Verzeichnis der aufbewahrten öffentlichen
+Urkunden.
+5 Die Beglaubigungskontrolle enthält unter fortlaufender Nummerierung, die jedes
+Jahr neu beginnt, das Datum der Beglaubigung, die Bezeichnung des beglaubigten
+Schriftstücks sowie den Namen der Antragstellerin oder des Antragstellers.
+6 In die Aktensammlung ist für jedes Beurkundungsgeschäft ein chronologisch geordnetes Dossier samt Aktenverzeichnis zu legen. Das Dossier enthält mindestens
+eine Abschrift der öffentlichen Urkunde mit der Ordnungsnummer sowie gegebenenfalls weitere wichtige Belege.
+1
+
+§ 11i *
+Aktenaufbewahrung und Aktenübergabe
+1 Beurkundungsregister, Beglaubigungskontrolle und Aktensammlung sind dauernd
+aufzubewahren.
+2 Bei der Übergabe des Beurkundungsregisters, der Beglaubigungskontrolle und der
+Aktensammlung an die Nachfolgerin oder den Nachfolger oder gegebenenfalls an
+das Notariat ist eine Kopie des Verzeichnisses der übergebenen Unterlagen der Anwaltskommission einzureichen.
+3 Verlässt eine Anwältin oder ein Anwalt die Anwaltskanzlei, verbleiben im Fall von
+§ 11h Abs. 2 die von ihr oder ihm beurkundeten Unterlagen in der Kanzlei.
+4 Über die Akteneinsicht in die an das Notariat abgelieferten Unterlagen entscheidet
+das Notariat.
+
+8
+
+Anwaltsverordnung (AnwV)
+
+176.11
+
+6. Massnahmen gegenüber Anwältinnen und Anwälten *
+§ 12 *
+Anzeigepflicht
+1 Verstösst eine Anwältin oder ein Anwalt im Verfahren vor einer Behörde gegen
+seine Pflichten, hat diese Behörde die notwendigen disziplinarischen Anordnungen
+im Rahmen der Prozessordnungen zu treffen. Macht ein Verhalten disziplinarische
+Massnahmen nötig, die der Anwaltskommission vorbehalten sind, erstattet die
+betreffende Behörde Anzeige an die Anwaltskommission.
+2 Disziplinarmassnahmen, die von Behörden gegenüber Anwältinnen und Anwälten
+verhängt werden, sind der Anwaltskommission mitzuteilen.
+3 Die Betreibungsämter erstatten der Anwaltskommission Meldung, wenn sie gegen
+eine Anwältin oder einen Anwalt einen Verlustschein ausstellen.
+§ 12a * Disziplinarverfahren vor der Anwaltskommission
+1 Aufsichtsbeschwerden gegen Anwältinnen oder Anwälte werden von der Anwaltskommission als Anzeige entgegen genommen.
+2 Die Person, welche die Anzeige eingereicht hat, ist am weiteren Verfahren nicht
+beteiligt und hat keinen Anspruch auf eine Orientierung über den Verfahrensausgang. Kosten dürfen dieser Person nur auferlegt werden, wenn die Anzeige böswillig
+oder mutwillig eingereicht wurde.
+§ 12b * Besondere Verfahren
+1 Das Verfahren betreffend Löschung des Eintrags im Anwaltsregister oder in der
+EU/EFTA-Anwaltsliste von Amtes wegen, das Verfahren betreffend Entzug des Anwaltspatents sowie das Verfahren betreffend Aufsichtsbeschwerden wegen der Beurkundungs- und Beglaubigungstätigkeit richten sich sinngemäss nach den Bestimmungen über das Disziplinarverfahren.
+§ 12c *
+Instruktion
+1 Die Leitung des Schriftenwechsels, die Einladung zu einer Anhörung und der Beizug von Akten gilt nicht als Instruktion im Sinn von § 20 Abs. 4 des Anwaltsgesetzes1).
+
+1)
+
+RB 176.1
+
+9
+
+176.11
+
+Anwaltsverordnung (AnwV)
+
+7. Übergangs- und Schlussbestimmungen *
+§ 13
+Aufhebung bisherigen Rechtes
+1 Die Verordnung des Obergerichts über den Geschäftsgang der Anwaltskommission, die Anwaltsprüfung und das Anwaltspraktikum vom 12. November 1996 wird
+aufgehoben.
+§ 13a * Übergangsrecht zum Anwaltsregister
+1 Die am 1. Januar 2013 im Anwaltsregister oder der EU/EFTA-Anwaltsliste eingetragenen Anwältinnen und Anwälte haben dem Präsidium der Anwaltskommission
+innert drei Monaten nach Inkrafttreten dieser Verordnung einen Versicherungsnachweis im Sinn von § 11b Abs. 3 einzureichen. Wird auch innert angemessener Nachfrist kein oder kein genügender Nachweis eingereicht, ordnet die Anwaltskommission die Löschung des Eintrags im Anwaltsregister oder in der EU/EFTA-Anwaltsliste
+an.
+§ 14
+Inkrafttreten
+1 Diese Verordnung tritt auf den 1. August 2002 in Kraft.
+
+10
+
+176.11
+
+Anwaltsverordnung (AnwV)
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+Titel 1.
+§ 1 Abs. 1
+§ 1 Abs. 4
+§2
+Titel 2.
+§4
+§ 6a
+§8
+§ 9 Abs. 2
+§ 9 Abs. 3
+Titel 3.
+§ 11
+§ 11a
+Titel 4.
+§ 11b
+§ 11c
+§ 11d
+Titel 5.
+§ 11e
+§ 11f
+§ 11g
+§ 11h
+§ 11i
+Titel 6.
+§ 12
+§ 12a
+§ 12b
+§ 12c
+Titel 7.
+§ 13a
+
+Beschluss
+13.06.2002
+22.10.2012
+23.11.2011
+27.05.2010
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+23.11.2011
+23.11.2011
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+23.11.2011
+23.11.2011
+22.10.2012
+22.10.2012
+22.10.2012
+22.10.2012
+
+Inkrafttreten
+01.08.2002
+01.01.2013
+01.01.2012
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.12.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Amtsblatt
+keine Angabe
+45/2012
+50/2011
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+50/2011
+50/2011
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+45/2012
+50/2011
+50/2011
+45/2012
+45/2012
+45/2012
+45/2012
+
+11
