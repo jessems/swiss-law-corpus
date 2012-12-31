@@ -1,206 +1,151 @@
 ---
 jurisdiction: "UR"
 number: "20.2411"
-title: "VERORDNUNG betreffend die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung"
+title: "Verordnung über die Sozialversicherungsstelle Uri"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/87754/de"
+version: "2013-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/20.2411/versions/1029/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17796"
-format: "pdf"
+format: "lexwork"
 ---
 
 20.2411
-VERORDNUNG
-betreffend die Einführung des Bundesgesetzes
-über die Alters- und Hinterlassenenversicherung
-(LRB vom 26. April 19481; Stand am 1. Januar 2008)
+
+Verordnung<br>über die Sozialversicherungsstelle Uri
+
+Vom 04.04.2012 (Stand 01.01.2013)
 
 Der Landrat des Kantons Uri,
-in Ausführung des Bundesgesetzes vom 20. Dezember 1946 über die
-Alters- und Hinterlassenenversicherung2 (nachstehend Bundesgesetz
-genannt) und der Vollzugsverordnung3 des Bundesrates vom 31. Oktober
-1947, in Anwendung von Artikel 59 lit. e der Kantonsverfassung4,
+
+gestützt auf Artikel 61 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG, SR 831.10), auf Artikel 54 des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 (IVG, SR 831.20) und Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-A. Organisation
-Kantonale Ausgleichskasse
-Artikel 1
 
-Grundsatz
+###### Artikel 1 Ausgleichskasse Uri und IV-Stelle Uri
 
-1 Unter dem Namen «Ausgleichskasse des Kantons Uri» wird mit Sitz in Alt-
+<sup>1</sup> Die Ausgleichskasse Uri und die IV-Stelle Uri sind selbstständige öffentlich-rechtliche Anstalten des Kantons Uri mit Sitz in Altdorf.
 
-dorf eine kantonale Ausgleichskasse als selbständige, öffentliche Anstalt mit
-eigener Rechtspersönlichkeit errichtet und der Aufsicht einer vom Regierungsrat gewählten Kommission unterstellt. Sie hat die im Bundesgesetz
-und der dazugehörenden Vollzugsverordnung umschriebenen Aufgaben der
-Alters- und Hinterlassenenversicherung zu erfüllen.5
-2 Die Ausgleichskasse des Kantons Uri hat:6
-a) die Arbeitgeber über die Versicherungspflicht gemäss der Bundesgesetzgebung über die Unfallversicherung periodisch aufzuklären;
-b) die Einhaltung der Versicherungspflicht gemäss der Bundesgesetzgebung über die Unfallversicherung zu überwachen. Die Ausgleichskasse
-kann diese Aufgabe an Verbandsausgleichskassen übertragen;
-___________
-1
+<sup>2</sup> Sie erfüllen alle Aufgaben, die ihnen das Bundesrecht zuweist.
 
-AB vom 30. Dezember 1948
-SR 831.10
-3
-SR 831.101
-4
-RB 1.1101
-5
-Fassung gemäss LRB vom 9. November 1982, in Kraft gesetzt auf den 1. März 1983
-(AB vom 11. März 1983).
-6
-Eingefügt durch LRB vom 21. September 1983, in Kraft gesetzt auf den 1. Januar 1984
-(AB vom 28. September 1983).
-2
+###### Artikel 2 Sozialversicherungsstelle Uri
 
-1
+<sup>1</sup> Unter dem Namen «Sozialversicherungsstelle Uri» besteht eine selbstständige öffentlich-rechtliche Anstalt mit Sitz in Altdorf.
 
-20.2411
-c) Arbeitgeber, die ihrer Unfallversicherungspflicht nicht nachgekommen
-sind, der Ersatzkasse und der SUVA zu melden.
-3 Der Kasse können ausserdem weitere Aufgaben, insbesondere solche auf
-dem Gebiete des Wehrmanns- und Familienschutzes, übertragen werden.7
-Artikel 28
+<sup>2</sup> Sie fasst die Ausgleichskasse Uri, die IV-Stelle Uri und die Familienausgleichskasse Uri (RB 20.2511) in einer Verwaltungseinheit zusammen und sorgt für eine wirkungsvolle Zusammenarbeit unter ihnen.
 
-Hauptsitz, Zweigstellen
+<sup>3</sup> Der Kanton kann der Sozialversicherungsstelle Uri Aufgaben gegen volle Entschädigung übertragen.
 
-Die Ausgleichskasse gliedert sich in den Hauptsitz in Altdorf und in die
-Zweigstellen der Einwohnergemeinden. Für die im Dienste des Kantons stehenden Angestellten und Arbeiter besteht eine besondere Zweigstelle.
-Artikel 3
+<sup>4</sup> Die Verwaltungskosten der Sozialversicherungsstelle Uri tragen die Ausgleichskasse Uri, die IV-Stelle Uri und die Familienausgleichskasse Uri anteilig.
 
-Organe
+###### Artikel 3 Organe
 
-1 Die Organe der Ausgleichskasse sind:
+<sup>1</sup> Die Organe der Sozialversicherungsstelle Uri sind:
 
-a) die Aufsichtskommission;
-b) der Kassenleiter;
-c) die Zweigstellen.
-2 Die Aufgaben und Befugnisse der einzelnen Organe werden durch ein
-vom Regierungsrat zu erlassendes Kassenreglement bestimmt.
-Artikel 4
+- a) die Fachkommission
+- b) die Geschäftsleitung
+- c) der Vorsitzende oder die Vorsitzende der Geschäftsleitung
+- d) die Revisionsstelle
 
-Aufsichtskommission
+<sup>2</sup> Die Organe der Sozialversicherungsstelle Uri handeln unter Berücksichtigung von Artikel 6 Absatz 3 gleichzeitig als Organe der Ausgleichskasse Uri und der IV-Stelle Uri.
 
-1 Der Regierungsrat übt die Gesamtaufsicht über die Ausgleichskasse und
+###### Artikel 4 Fachkommission: Aufgaben
 
-deren Zweigstellen aus. Er bestellt hiefür aus seiner Mitte eine Kommission
-von drei Mitgliedern. Der Kassenleiter wohnt den Sitzungen mit beratender
-Stimme bei und führt das Protokoll.9
-2 Die Aufsichtskommission überwacht den Vollzug der für die Alters- und
-Hinterlassenenversicherung geltenden eidgenössischen und kantonalen
-Gesetze und Verordnungen. Sie trifft alle hiefür notwendigen Weisungen
-und Massnahmen.
-Artikel 5
+<sup>1</sup> Die Fachkommission ist das oberste Organ der Sozialversicherungsstelle Uri.
 
-Kassenleiter
+<sup>2</sup> Sie:
 
-Der Kassenleiter ist das geschäftsführende Organ und vertritt die Kasse. Er
-ist für die ordnungsgemässe Verwaltung der Ausgleichskasse verantwortlich. Die Amtskaution beträgt Fr. 4 000.—. Das zur Erfüllung der gestellten
-Aufgaben benötigte Personal wird durch den Regierungsrat gewählt.
+- a) bereitet für den Regierungsrat auf dem Gebiet der Sozialversicherung Reglemente und Beschlüsse vor
+- b) erlässt ein Geschäfts-, Anlage- und Unterschriftenreglement für die Sozialversicherungsstelle Uri und die einzelnen Sozialversicherungsträger
+- c) bestimmt die Organisation und die Ziele der Sozialversicherungsstelle Uri und der einzelnen Sozialversicherungsträger
+- d) setzt fest, in welcher Höhe und nach welchen Abstufungskriterien die Verwaltungskostenbeiträge (SR 831.10) an die Ausgleichskasse Uri erhoben werden
+- e) genehmigt unter Berücksichtigung einer allfälligen Stellungnahme des Regierungsrats und unter Vorbehalt des Bundesrechts den Gesamtvoranschlag der Sozialversicherungsstelle Uri und die Jahresrechnung der Ausgleichskasse Uri
+- f) genehmigt den Jahresbericht der Sozialversicherungsstelle Uri
+- g) wählt den Vorsitzenden oder die Vorsitzende der Geschäftsleitung und auf deren oder dessen Vorschlag die anderen Mitglieder der Geschäftsleitung
+- h) wählt eine Revisionsstelle, die die Anforderungen des Bundesrechts erfüllt
 
-___________
-7
+###### Artikel 5 Fachkommission: Zusammensetzung
 
-Fassung gemäss LRB vom 21. September 1983, in Kraft gesetzt auf den 1. Januar 1984
-(AB vom 28. September 1983).
-8
-Fassung gemäss LRB vom 15. Dezember 1999, in Kraft gesetzt auf den 1. Januar 2001
-(AB vom 24. Dezember 1999).
-9
-Fassung gemäss LRB vom 9. November 1982, in Kraft gesetzt auf den 1. März 1983
-(AB vom 11. März 1983).
+<sup>1</sup> Die Fachkommission setzt sich aus drei bis fünf Mitgliedern zusammen. Sie regelt ihre Konstituierung und Sitzungsordnung im Geschäftsreglement.
 
-2
+<sup>2</sup> Der Regierungsrat wählt die Mitglieder der Fachkommission auf die Dauer von vier Jahren und regelt ihre Entschädigung. Er ist mit einem Mitglied in der Fachkommission vertreten.
 
-20.2411
-Artikel 6
+<sup>3</sup> Das Personal der Sozialversicherungsstelle Uri und die Mitarbeitenden der gewählten Revisionsstelle sind in die Fachkommission nicht wählbar.
 
-Zweigstellen
+###### Artikel 6 Geschäftsleitung
 
-1 Jede
+<sup>1</sup> Die Geschäftsleitung ist das geschäftsführende Organ der Sozialversicherungsstelle Uri. Sie setzt sich aus mindestens drei von der Fachkommission gewählten Mitgliedern zusammen.
 
-politische Gemeinde errichtet eine Zweigstelle. Die Leiter werden
-durch den Gemeinderat gewählt unter Vorbehalt der Genehmigung durch
-die Aufsichtskommission.
-2 Der Gemeinderat übt die Aufsicht über die Zweigstellen aus und ist dem
-Kanton im Sinne von Artikel 70 des Bundesgesetzes hierüber verantwortlich.
-Artikel 7
+<sup>2</sup> Die Aufgaben und Kompetenzen der Geschäftsleitung sind, soweit sie nicht einem anderen Organ vorbehalten sind, im Geschäftsreglement umschrieben. Insbesondere sorgt sie dafür, dass das Controlling des Kantons gewährleistet ist.
 
-Verwaltungskosten
+<sup>3</sup> Die Vorsitzende oder der Vorsitzende der Geschäftsleitung ist die verantwortliche Leiterin oder der verantwortliche Leiter der Ausgleichskasse Uri und der IV-Stelle Uri. Sie oder er stellt eine zweckmässige Verwendung der finanziellen Mittel sicher, erarbeitet die Aufsichtsmittel, überwacht das operative Tagesgeschäft, verkehrt direkt mit den Behörden des Bundes und des Kantons und vertritt die Ausgleichskasse Uri und die IV-Stelle Uri nach aussen.
 
-1 Zur
+###### Artikel 7 Revisionsstelle
 
-Deckung der erwachsenden Aufgaben erhebt die Ausgleichskasse
-von den angeschlossenen Arbeitgebern, Selbständigerwerbenden und
-Nichterwerbstätigen einen Verwaltungskostenbeitrag, dessen Höhe vom
-Regierungsrat innert den gesetzlichen Normen bestimmt wird. Für Kassenmitglieder, die einen bestimmten Teil der Kontrollarbeiten selbst leisten,
-kann der Ansatz angemessen reduziert werden.
-2 Die Höhe dieser Beiträge, inklusive der Zuschüsse aus dem Ausgleichsfonds der Alters- und Hinterlassenenversicherung soll den finanziellen Betrieb der Kasse gewährleisten.
-Artikel 8
+<sup>1</sup> Die Revisionsstelle nimmt alle Prüfungshandlungen in der Sozialversicherungsstelle Uri vor, die ihr Bundesrecht und kantonales Recht vorschreiben. Sie berichtet der Fachkommission, den zuständigen Behörden von Bund und Kanton und der Geschäftsleitung der Sozialversicherungsstelle Uri über das Ergebnis ihrer Prüfung.
 
-Verwaltungskosten-Gewinnanteil
+<sup>2</sup> Die Kontrolle der Arbeitgeberinnen und Arbeitgeber, die der Ausgleichskasse Uri angeschlossen sind, richtet sich nach den Bestimmungen des AHVG und der Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (SR 831.101).
 
-Vom jährlichen Ertrag aus den Verwaltungskostenbeiträgen wird den Gemeinden ein Drittel zurückerstattet. Die Verteilung des Treffnisses erfolgt
-durch den Regierungsrat.
-Artikel 9
+###### Artikel 8 Aufsicht
 
-Erlass
+<sup>1</sup> Der Regierungsrat übt die übergeordnete Aufsicht über die Sozialversicherungsstelle Uri aus.
 
-An die vom Kanton an Stelle der Versicherten gemäss Artikel 11 Absatz 2
-des Bundesgesetzes zu zahlenden Beiträge, übernehmen die Wohnsitzgemeinden die Hälfte. Der Gemeinderat ist vor Erlass eines Versicherungsbeitrages anzuhören.
-Artikel 10
+<sup>2</sup> Die Fachkommission der Sozialversicherungsstelle Uri ist die Aufsichtskommission über die Ausgleichskasse Uri, die IV-Stelle Uri und die Familienausgleichskasse Uri im Verwaltungsbereich, soweit Bundesrecht oder andere Bestimmungen nicht etwas anderes vorsehen.
 
-Haftung
+###### Artikel 9 Zweigstellen
 
-Der Kanton haftet nicht für Verbindlichkeiten der Ausgleichskasse. Vorbehalten bleibt Artikel 70 des Bundesgesetzes. Dem Kanton steht das Rückgriffsrecht auf seine Funktionäre für die kantonale Kasse, und den Gemeinden für ihre Funktionäre in jenen Fällen zu, für die dem Bunde gegenüber
-eine Haftbarkeit besteht. Die strafrechtliche Verfolgung der Fehlbaren bleibt
-vorbehalten.
+<sup>1</sup> Jede Gemeinde errichtet eine Zweigstelle und bezeichnet unter Bekanntgabe an die Sozialversicherungsstelle Uri eine Zweigstellenleiterin oder einen Zweigstellenleiter.
 
-3
+<sup>2</sup> Mehrere Gemeinden können nach erfolgter Voranzeige an die Sozialversicherungsstelle Uri gemeinsam eine Zweigstelle führen.
 
-20.2411
-Artikel 1110
+<sup>3</sup> Die Aufgaben der Zweigstellen richten sich im Rahmen der bundesrechtlichen Ordnung (SR 831.101)) nach dem Bedürfnis der Sozialversicherungsstelle Uri. An den Durchführungskosten beteiligt sich die Ausgleichskasse Uri nicht.
 
-Beschwerdeinstanz
+<sup>4</sup> Die Gemeinden können der Sozialversicherungsstelle Uri die Aufgaben ihrer Zweigstellen entschädigungslos zur Durchführung übertragen.
 
-1 Das Obergericht ist die kantonale Rekurskommission im Sinne von Artikel
+###### Artikel 10 Haftung
 
-85 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung.
-Es beurteilt Verwaltungsgerichtsbeschwerden gegen die Verfügungen der
-Ausgleichskassen.
-2 Soweit die Bundesgesetzgebung nichts anderes bestimmt, richtet sich das
-Verfahren nach der Verordnung über die Verwaltungsrechtspflege11.
-Artikel 12
+<sup>1</sup> Der Kanton haftet nicht für Verbindlichkeiten und allfällige Verwaltungskostendefizite der Sozialversicherungsstelle Uri und ihrer Sozialversicherungsträger. Vorbehalten bleibt die Haftung des Kantons nach Massgabe des Bundesrechts und des kantonalen Rechts.
 
-Strafuntersuchungs- und Gerichtsbehörden
+<sup>2</sup> Der Kanton übernimmt die Haftung für Schäden im Sinne von Artikel 78 Absatz. 1 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (SR 830.1) und Artikel 70 Absatz 1 AHVG, die durch Mitarbeiterinnen und Mitarbeiter der Zweigstellen verursacht werden.
 
-1 Verfolgung und Beurteilung der nach Artikel 87, 88 und 89 des Bundesge-
+<sup>3</sup> Wird der Kanton schadenersatzpflichtig, steht ihm der Rückgriff zu auf die Organe und das Personal der Sozialversicherungsstelle Uri[^1] und auf die Gemeinde, deren Mitarbeiterinnen oder Mitarbeiter einen Schaden im Sinne von Absatz 2 verursacht haben.
 
-setzes mit Strafe bedrohten Handlungen obliegen den ordentlichen kantonalen Strafuntersuchungs- und Gerichtsbehörden.
-2 Alle rechtskräftigen Urteile sowie die Einstellungsverfügungen sind in vollständiger Ausfertigung der Bundesanwaltschaft und der Aufsichtskommission zuzustellen.
-B. Finanzierung
-Artikel 1312
-Artikel 1413
-C. Schlussbestimmungen
-Artikel 15
+###### Artikel 11 Personal
 
-Inkraftsetzung
+<sup>1</sup> Die Geschäftsleitung stellt das Personal der Sozialversicherungsstelle Uri an und regelt die Beendigung der Arbeitsverhältnisse. Im Übrigen gilt die Personalverordnung (PV, RB 2.4211).
 
-Diese Verordnung tritt nach Annahme durch den Landrat und nach Genehmigung durch den Bundesrat rückwirkend auf 1. Januar 1948 in Kraft.
+<sup>2</sup> Das Arbeitsverhältnis der Mitarbeiterinnen und Mitarbeiter der Ausgleichskasse Uri, der IV-Stelle Uri und der Familienausgleichskasse Uri wird auf den Zeitpunkt des Inkrafttretens dieser Verordnung in ein Arbeitsverhältnis mit der Sozialversicherungsstelle Uri umgewandelt. Vorbehalten bleibt Artikel 333 des Obligationenrechts (OR, SR 220).
 
-___________
-10
+###### Artikel 12 Erlass von Beiträgen
 
-Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 8. April 1994).
-11
-RB 2.2345
-12
-Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
-1. Januar 2008 (AB vom 5. Oktober 2007).
-13
-Aufgehoben durch LRB vom 24. September 2007, in Kraft gesetzt auf den
-1. Januar 2008 (AB vom 5. Oktober 2007).
+<sup>1</sup> Die Ausgleichskasse Uri hört den Gemeinderat der zuständigen Einwohnergemeinde oder eine von ihm bezeichnete Stelle und das Amt für Gesundheit zu Erlassgesuchen an, die beitragspflichtige Personen direkt bei ihr einreichen.
 
-4
+<sup>2</sup> Der erlassene Minimalbeitrag wird vom Kanton und der Wohnsitzgemeinde der beitragspflichtigen Person je zur Hälfte getragen.
+
+###### Artikel 13 Aufhebung bisherigen Rechts[^2]
+
+###### Artikel 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist vom Bund zu genehmigen[^3].
+
+<sup>2</sup> Diese Verordnung untersteht dem fakultativen Referendum.
+
+<sup>3</sup> Der Regierungsrat bestimmt, wann sie in Kraft tritt[^4].
+
+AB 13.04.2012
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 04.04.2012 | 01.01.2013 | Erlass | Erstfassung | AB 13.04.2012 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.04.2012 | 01.01.2013 | Erstfassung | AB 13.04.2012 |
+
+[^1]: Art. 5 Verfassung des Kantons Uri (RB 1.1101).
+[^2]: Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+[^3]: Vom Bund genehmigt am 14. August 2012.
+[^4]: Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 2013 (AB vom 30. November 2012).
