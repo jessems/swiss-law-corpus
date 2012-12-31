@@ -3,532 +3,298 @@ jurisdiction: "AG"
 number: "210.200"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/586/de"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.200/versions/1725/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/129"
-format: "pdf"
+format: "lexwork"
 ---
 
 210.200
 
 Einführungsgesetz zum Schweizerischen Obligationenrecht
+
 (EG OR)
-Vom 27. Dezember 1911 (Stand 1. Januar 2011)
+
+Vom 27.12.1911 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
-in Vollziehung des Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches
-vom 10. Dezember 1907 1),
-zum Vollzug und zur Ergänzung des Schweizerischen Obligationenrechtes 2)
+
+in Vollziehung des Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^1],
+
+zum Vollzug und zur Ergänzung des Schweizerischen Obligationenrechtes[^2]
+
 beschliesst:
 
-1. Erfüllung der Obligationen
-§ 1*
+# 1. Erfüllung der Obligationen
 
-…
+###### § 1 \* …
 
-§ 1a *
-1
-Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide
-Geschlechter.
+###### § 1a \*
 
-2. Kauf und Tausch
-§ 2
-1
-Die zuständige Behörde, bei der im Falle der Mängelrüge beim Viehhandel die
-Untersuchung des Tieres durch Sachverständige verlangt werden kann (202), ist der
-Gerichtspräsident. Er geht nach den Vorschriften der bundesrätlichen Verordnung
-vor (202 Abs. 3). *
-2
-…*
+<sup>1</sup> Die in diesem Gesetz verwendeten Personenbezeichnungen beziehen sich auf beide Geschlechter.
 
-1)
-2)
+# 2. Kauf und Tausch
 
-SR 210
-SR 220
+###### § 2
 
-* Änderungstabellen am Schluss des Erlasses
-AGS Bd. 1 S. 662
+<sup>1</sup> Die zuständige Behörde, bei der im Falle der Mängelrüge beim Viehhandel die Untersuchung des Tieres durch Sachverständige verlangt werden kann (202), ist die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident. Sie oder er geht nach den Vorschriften der bundesrätlichen Verordnung vor (202 Abs. 3). \*
 
-1
+<sup>2</sup> … \*
 
-210.200
-§ 3
-1
-Die zuständige Amtsstelle, die beim Verkauf übersandter, schnell in Verderbnis
-geratender Sachen mitzuwirken hat (204 Abs. 3), ist der Betreibungsbeamte.
-§ 4
-Wer ein landwirtschaftliches Gewerbe durch Kauf oder Tausch erwirbt, darf es
-nicht vor Ablauf von vier Jahren von der Eigentumsübertragung hinweg in Stücken
-weiter veräussern (218). 1)
-2
-Dieses Verbot findet keine Anwendung auf Baugebiet, auf Grundstücke, die sich in
-vormundschaftlicher Verwaltung befinden, und auf Grundstücke, die im Betreibungs- und Konkursverfahren versteigert werden. 1)
-3
-Der Regierungsrat kann, nach Anhörung des Gemeinderates, einen früheren Verkauf da gestatten, wo wichtige Gründe ihn rechtfertigen, wie namentlich, wenn es
-sich um den Verkauf durch die Erben des Käufers oder dergleichen handelt. 1)
-4
-Ein Verkauf, der diesen Vorschriften zuwiderläuft, ist nichtig und gibt kein Recht
-auf Eintragung in das Grundbuch. 1)
-1
+###### § 3
 
-§ 4bis * …
-§ 5
-1
-Zur Verschreibung einer freiwilligen öffentlichen Versteigerung von Liegenschaften (229 Abs. 2) ist nur zuständig, wer Verträge über die zu versteigernden Liegenschaften öffentlich beurkunden kann.
-2
-Dabei beziehen sich die gesetzlichen Ausschliessungsgründe der Urkundsperson
-nur auf ihr Verhältnis zum Versteigerer.
-3
-Die Bezeichnung des Leitenden (229 Abs. 3) steht dem Veräusserer frei.
-§ 6
-Versteigerungen jeder Art sind anfechtbar, wenn die vom Bundesgesetz aufgestellten Voraussetzungen (230) zutreffen, sowie namentlich in folgenden Fällen:
-1.
-wenn sie an staatlich anerkannten Sonn- und Feiertagen abgehalten werden,
-2.
-wenn sie bei Abhaltung in öffentlicher Wirtschaft über 23.00 Uhr ausgedehnt
-werden,
-3.
-wenn vom Verkäufer oder in seinem Auftrage Getränke, Speisen oder Geld
-verabreicht oder versprochen werden,
-4.
-wenn der Verkäufer Bieter angestellt hat.
-2
-…*
-1
+<sup>1</sup> Die zuständige Amtsstelle, die beim Verkauf übersandter, schnell in Verderbnis geratender Sachen mitzuwirken hat (204 Abs. 3), ist der Betreibungsbeamte.
 
-1)
+###### § 4 \* …
 
-2
+###### § 4<sup>bis</sup> \* …
 
-Dahingefallen auf Grund von Art. 50 des Bundesgesetzes über die Erhaltung des bäuerlichen Grundbesitzes vom 12. Juni 1951 (SR 211.412.11).
+###### § 5
 
-210.200
-§ 6bis * …
+<sup>1</sup> Zur Verschreibung einer freiwilligen öffentlichen Versteigerung von Liegenschaften (229 Abs. 2) ist nur zuständig, wer Verträge über die zu versteigernden Liegenschaften öffentlich beurkunden kann.
 
-3. Schenkung
-§ 7
-1
-Die zuständige Behörde, welche die Vollziehung einer im öffentlichen Interesse
-liegenden Auflage verlangen kann (246 Abs. 2), ist der Gemeinderat, sofern es sich
-um das Interesse der Gemeinde handelt, sonst aber der Regierungsrat.
+<sup>2</sup> Dabei beziehen sich die gesetzlichen Ausschliessungsgründe der Urkundsperson nur auf ihr Verhältnis zum Versteigerer.
 
-4. Miete und Pacht
-§ 8*
+<sup>3</sup> Die Bezeichnung des Leitenden (229 Abs. 3) steht dem Veräusserer frei.
 
-…
+###### § 6
 
-§ 9*
+<sup>1</sup> Versteigerungen jeder Art sind anfechtbar, wenn die vom Bundesgesetz aufgestellten Voraussetzungen (230) zutreffen, sowie namentlich in folgenden Fällen:
 
-…
+- 1. wenn sie an staatlich anerkannten Sonn- und Feiertagen abgehalten werden,
+- 2. wenn sie bei Abhaltung in öffentlicher Wirtschaft über 23.00 Uhr ausgedehnt werden,
+- 3. wenn vom Verkäufer oder in seinem Auftrage Getränke, Speisen oder Geld verabreicht oder versprochen werden,
+- 4. wenn der Verkäufer Bieter angestellt hat.
 
-5. Dienstvertrag
-§ 10
-1
-Normalarbeitsverträge (324) können, vorbehältlich bundesrätlicher Anordnung,
-vom Regierungsrat aufgestellt werden.
-2
-Der Regierungsrat überwacht auch die Ausführung der Bestimmungen über die
-Lehrverträge (325).
-§ 11 *
+<sup>2</sup> … \*
 
-…
+###### § 6<sup>bis</sup> \* …
 
-§ 11bis *
-Der Arbeitgeber hat den Arbeitnehmern wenigstens drei Wochen Ferien und den
-jugendlichen Arbeitnehmern bis zum vollendeten 19. Altersjahr wenigstens vier
-Wochen Ferien im Jahr zu gewähren.
+# 3. Schenkung
 
-1
+###### § 7
 
-5bis. Auftrag zur Ehe- oder zur Partnerschaftsvermittlung *
-§ 11ter *
-1
-Der Regierungsrat bestimmt die zum Vollzug der Aufsicht über die berufsmässige
-Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland notwendigen Behörden durch Verordnung.
+<sup>1</sup> Die zuständige Behörde, welche die Vollziehung einer im öffentlichen Interesse liegenden Auflage verlangen kann (246 Abs. 2), ist der Gemeinderat, sofern es sich um das Interesse der Gemeinde handelt, sonst aber der Regierungsrat.
 
-3
+# 4. Miete und Pacht
 
-210.200
-2
+###### § 8 \* …
 
-Das Verfahren richtet sich nach den Bestimmungen der Gesetzgebung über die
-Verwaltungsrechtspflege 1).
+###### § 9 \* …
 
-6. Kommission
-§ 12
-1
-Die zuständige Amtsstelle, die beim Verkauf des zugesandten, schnell in Verderbnis geratenden Kommissionsgutes mitzuwirken hat (427), ist der Betreibungsbeamte.
-§ 13
-Die Bewilligung zur Versteigerung des Kommissionsgutes (435) erteilt der Gerichtspräsident.
-1
+###### § 9a \*
 
-7. Frachtvertrag
-§ 14
-1
-Die zuständige Amtsstelle, die beim Verkauf des Frachtgutes mitzuwirken hat
-(444), ist der Betreibungsbeamte.
-§ 15
-Die amtliche Feststellung des Tatbestandes bei Frachtgütern, die schnellem Verderben ausgesetzt sind oder die darauf haftenden Kosten nicht decken (445), geschieht durch den Betreibungsbeamten.
+<sup>1</sup> In jedem Bezirk besteht eine paritätische Schlichtungsbehörde für Miete und Pacht gemäss Art. 200 Abs. 1 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008[^3]. Sie ist administrativ dem Bezirksgericht angegliedert.
 
-1
+<sup>2</sup> Der Regierungsrat regelt Organisation, Zuständigkeit und Verfahren durch Verordnung.
 
-§ 16
-Die Hinterlegung des Frachtgutes in dritte Hand oder dessen Verkauf (453) kann
-der Gerichtspräsident anordnen.
+# 5. Dienstvertrag
 
-1
+###### § 10
 
-8. Hinterlegungsvertrag
-§ 17
-1
-Die Bewilligung an öffentliche Lagergeschäfte zur Ausgabe von Warenpapieren
-(482) erteilt der Regierungsrat.
+<sup>1</sup> Normalarbeitsverträge (324) können, vorbehältlich bundesrätlicher Anordnung, vom Regierungsrat aufgestellt werden.
 
-1)
+<sup>2</sup> Der Regierungsrat überwacht auch die Ausführung der Bestimmungen über die Lehrverträge (325).
 
-4
+###### § 11 \* …
 
-SAR 271.200
+###### § 11<sup>bis</sup> \*
 
-210.200
-9. Spiel und Wette
-§ 18
-1
-Für die Bewilligung der Lotterie- und Ausspielgeschäfte (515) sind die Bestimmungen des aargauischen Lotteriegesetzes massgebend.
-2
-Der Regierungsrat ist jedoch ermächtigt, über Lotterien zu wohltätigen oder gemeinnützigen öffentlichen Zwecken und den Handel mit Prämienlosen besondere
-Vorschriften aufzustellen.
+<sup>1</sup> Der Arbeitgeber hat den Arbeitnehmern wenigstens drei Wochen Ferien und den jugendlichen Arbeitnehmern bis zum vollendeten 19. Altersjahr wenigstens vier Wochen Ferien im Jahr zu gewähren.
 
-10. Verpfründungsvertrag
-§ 19
-1
-Zuständig für die Genehmigung der Hausordnungen der Pfrundanstalten (524) ist
-der Regierungsrat.
+# 5<sup>bis</sup>. Auftrag zur Ehe- oder zur Partnerschaftsvermittlung \*
 
-11. Genossenschaften
-§ 20
-1
-Zur Anhebung der Klage auf Auflösung einer Genossenschaft wegen Widerrechtlichkeit oder Unsittlichkeit ihres Zweckes oder wegen mangelnder Organisation
-(710) 1) ist ausser den Beteiligten der Regierungsrat zuständig.
+###### § 11<sup>ter</sup> \*
 
-12. Wertpapiere *
-§ 21
-1
-Zur Aufnahme eines Wechselprotestes (814) 2) sind die Notare zuständig.
-§ 22 *
+<sup>1</sup> Der Regierungsrat bestimmt die zum Vollzug der Aufsicht über die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen aus dem Ausland notwendigen Behörden durch Verordnung.
 
-…
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege[^4].
 
-§ 23 *
+# 6. Kommission
 
-…
+###### § 12
 
-§ 23bis * …
+<sup>1</sup> Die zuständige Amtsstelle, die beim Verkauf des zugesandten, schnell in Verderbnis geratenden Kommissionsgutes mitzuwirken hat (427), ist der Betreibungsbeamte.
 
-1)
-2)
+###### § 13
 
-Heute: Art. 831 des Schweizerischen Obligationenrechts
-Heute: Art. 1035 des Schweizerischen Obligationenrechts
+<sup>1</sup> Die Bewilligung zur Versteigerung des Kommissionsgutes (435) erteilt die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident. \*
 
-5
+# 7. Frachtvertrag
 
-210.200
-13. Änderung und Aufhebung bisherigen Rechtes
-§ 24
-§ 25
-§ 26
-1
-Aufgehoben sind:
-1.
-die Wechselordnung für den Kanton Aargau vom 12. Hornung 1857,
-2.
-das Aargauische Gesetz über Schuldbetreibungen vom 10. März 1870 und die
-Vollziehungsverordnung hierzu vom 14. Heumonat 1870.
-§ 27
-Die bisherigen gesetzlichen Bestimmungen, die eine unbegrenzte Amtskaution
-verlangen, fallen dahin.
-2
-…*
-1
+###### § 14
 
-14. Schlussbestimmung
-§ 28
-1
-Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.
-2
-Diejenigen Bestimmungen desselben, die eine notwendige Ergänzung zur Ausführung des neuen Obligationenrechtes bilden, werden vorläufig als Verordnung vom 1.
-Januar 1912 hinweg in Kraft erklärt.
+<sup>1</sup> Die zuständige Amtsstelle, die beim Verkauf des Frachtgutes mitzuwirken hat (444), ist der Betreibungsbeamte.
+
+###### § 15
+
+<sup>1</sup> Die amtliche Feststellung des Tatbestandes bei Frachtgütern, die schnellem Verderben ausgesetzt sind oder die darauf haftenden Kosten nicht decken (445), geschieht durch den Betreibungsbeamten.
+
+###### § 16
+
+<sup>1</sup> Die Hinterlegung des Frachtgutes in dritte Hand oder dessen Verkauf (453) kann die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident anordnen. \*
+
+# 8. Hinterlegungsvertrag
+
+###### § 17
+
+<sup>1</sup> Die Bewilligung an öffentliche Lagergeschäfte zur Ausgabe von Warenpapieren (482) erteilt der Regierungsrat.
+
+# 9. Spiel und Wette
+
+###### § 18
+
+<sup>1</sup> Für die Bewilligung der Lotterie- und Ausspielgeschäfte (515) sind die Bestimmungen des aargauischen Lotteriegesetzes massgebend.
+
+<sup>2</sup> Der Regierungsrat ist jedoch ermächtigt, über Lotterien zu wohltätigen oder gemeinnützigen öffentlichen Zwecken und den Handel mit Prämienlosen besondere Vorschriften aufzustellen.
+
+# 10. Verpfründungsvertrag
+
+###### § 19
+
+<sup>1</sup> Zuständig für die Genehmigung der Hausordnungen der Pfrundanstalten (524) ist der Regierungsrat.
+
+# 11. Genossenschaften
+
+###### § 20
+
+<sup>1</sup> Zur Anhebung der Klage auf Auflösung einer Genossenschaft wegen Widerrechtlichkeit oder Unsittlichkeit ihres Zweckes oder wegen mangelnder Organisation (710)[^5] ist ausser den Beteiligten der Regierungsrat zuständig.
+
+# 12. Wertpapiere \*
+
+###### § 21
+
+<sup>1</sup> Zur Aufnahme eines Wechselprotestes (1035) sind die Urkundspersonen zuständig. \*
+
+###### § 22 \* …
+
+###### § 23 \* …
+
+###### § 23<sup>bis</sup> \* …
+
+# 13. Änderung und Aufhebung bisherigen Rechtes
+
+###### § 24
+
+###### § 25
+
+###### § 26
+
+<sup>1</sup> Aufgehoben sind:
+
+- 1. die Wechselordnung für den Kanton Aargau vom 12. Hornung 1857,
+- 2. das Aargauische Gesetz über Schuldbetreibungen vom 10. März 1870 und die Vollziehungsverordnung hierzu vom 14. Heumonat 1870.
+
+###### § 27
+
+<sup>1</sup> Die bisherigen gesetzlichen Bestimmungen, die eine unbegrenzte Amtskaution verlangen, fallen dahin.
+
+<sup>2</sup> … \*
+
+# 14. Übergangs- und Schlussbestimmungen \*
+
+###### § 27a \*
+
+<sup>1</sup> Die beim Inkrafttreten der Änderung von § 9a beim Bezirksamt hängigen Begehren um Durchführung eines Schlichtungsverfahrens sind der neu zuständigen Behörde zur Bearbeitung zu überweisen.
+
+###### § 28
+
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.
+
+<sup>2</sup> Diejenigen Bestimmungen desselben, die eine notwendige Ergänzung zur Ausführung des neuen Obligationenrechtes bilden, werden vorläufig als Verordnung vom 1. Januar 1912 hinweg in Kraft erklärt.
 
 Aarau, den 27. Dezember 1911
 
 Präsident des Grossen Rates
-MOOR
+
+Moor
+
 Staatsschreiber
-DR. SCHULTHESS
 
-Vom Bundesrat genehmigt am 26. Januar 1912.
-Inkrafttreten: 4. Februar 1912
+Dr. Schulthess
 
-6
+*Vom Bundesrat genehmigt am 26. Januar 1912.*
 
-210.200
+*Inkrafttreten: 4. Februar 1912*
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-06.03.1979
-18.12.1984
-18.12.1984
-18.12.1984
-18.12.1984
-18.12.1984
-18.12.1984
-18.12.1984
-02.07.2002
-02.07.2002
-25.02.2003
-25.02.2003
-25.02.2003
-22.02.2005
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
+Bd. 1 S. 662
 
-Inkrafttreten
-01.01.1980
-01.01.1988
-01.01.1988
-01.01.1988
-01.01.1988
-01.01.1988
-01.01.1988
-01.01.1988
-01.01.2003
-01.01.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.01.2006
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
+# Änderungstabelle - Nach Beschluss
 
-Element
-§ 11bis
-§ 6bis
-§ 8 Abs. 1
-§ 9 Abs. 1
-§ 11
-Titel 12.
-§ 22 Abs. 1
-§ 23bis
-§ 1a
-§ 27 Abs. 2
-§ 2 Abs. 1
-Titel 5bis.
-§ 11ter
-§ 4bis
-§1
-§ 2 Abs. 2
-§ 6 Abs. 2
-§ 6bis
-§8
-§9
-§ 22
-§ 23
-§ 23bis
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 27.12.1911 | 04.02.1912 | Erlass | Erstfassung | Bd. 1 S. 662 |
+| 06.03.1979 | 01.01.1980 | § 11<sup>bis</sup> | eingefügt | Bd. 10 S. 107 |
+| 18.12.1984 | 01.01.1988 | § 6<sup>bis</sup> | eingefügt | Bd. 12 S. 393 |
+| 18.12.1984 | 01.01.1988 | § 8 Abs. 1 | geändert | Bd. 12 S. 393 |
+| 18.12.1984 | 01.01.1988 | § 9 Abs. 1 | geändert | Bd. 12 S. 393 |
+| 18.12.1984 | 01.01.1988 | § 11 | aufgehoben | Bd. 12 S. 393 |
+| 18.12.1984 | 01.01.1988 | Titel 12. | geändert | Bd. 12 S. 393 |
+| 18.12.1984 | 01.01.1988 | § 22 Abs. 1 | geändert | Bd. 12 S. 393 |
+| 18.12.1984 | 01.01.1988 | § 23<sup>bis</sup> | eingefügt | Bd. 12 S. 393 |
+| 02.07.2002 | 01.01.2003 | § 1a | eingefügt | 2002 S. 387 |
+| 02.07.2002 | 01.01.2003 | § 27 Abs. 2 | aufgehoben | 2002 S. 387 |
+| 25.02.2003 | 01.09.2003 | § 2 Abs. 1 | geändert | 2003 S. 171 |
+| 25.02.2003 | 01.09.2003 | Titel 5<sup>bis</sup>. | eingefügt | 2003 S. 171 |
+| 25.02.2003 | 01.09.2003 | § 11<sup>ter</sup> | eingefügt | 2003 S. 171 |
+| 22.02.2005 | 01.01.2006 | § 4<sup>bis</sup> | aufgehoben | 2005 S. 563 |
+| 16.03.2010 | 01.01.2013 | § 9a | eingefügt | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | Titel 14. | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 27a | eingefügt | 2010/5-03 |
+| 23.03.2010 | 01.01.2011 | § 1 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 2 Abs. 2 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 6 Abs. 2 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 6<sup>bis</sup> | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 8 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 9 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 22 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 23 | aufgehoben | 2010/5-07 |
+| 23.03.2010 | 01.01.2011 | § 23<sup>bis</sup> | aufgehoben | 2010/5-07 |
+| 30.08.2011 | 01.01.2013 | § 21 Abs. 1 | geändert | 2012/4-01 |
+| 06.12.2011 | 01.01.2013 | § 2 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 4 | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 13 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 16 Abs. 1 | geändert | 2012/5-02 |
 
-Änderung
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+# Änderungstabelle - Nach Paragraph
 
-AGS Fundstelle
-AGS Bd. 10 S. 107
-AGS Bd. 12 S. 393
-AGS Bd. 12 S. 393
-AGS Bd. 12 S. 393
-AGS Bd. 12 S. 393
-AGS Bd. 12 S. 393
-AGS Bd. 12 S. 393
-AGS Bd. 12 S. 393
-AGS 2002 S. 387
-AGS 2002 S. 387
-AGS 2003 S. 171
-AGS 2003 S. 171
-AGS 2003 S. 171
-AGS 2005 S. 563
-AGS 2010/5-7
-AGS 2010/5-7
-AGS 2010/5-7
-AGS 2010/5-7
-AGS 2010/5-7
-AGS 2010/5-7
-AGS 2010/5-7
-AGS 2010/5-7
-AGS 2010/5-7
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.12.1911 | 04.02.1912 | Erstfassung | Bd. 1 S. 662 |
+| § 1 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 1a | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 387 |
+| § 2 Abs. 1 | 25.02.2003 | 01.09.2003 | geändert | 2003 S. 171 |
+| § 2 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 2 Abs. 2 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 4 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| § 4<sup>bis</sup> | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 563 |
+| § 6 Abs. 2 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 6<sup>bis</sup> | 18.12.1984 | 01.01.1988 | eingefügt | Bd. 12 S. 393 |
+| § 6<sup>bis</sup> | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 8 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 8 Abs. 1 | 18.12.1984 | 01.01.1988 | geändert | Bd. 12 S. 393 |
+| § 9 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 9 Abs. 1 | 18.12.1984 | 01.01.1988 | geändert | Bd. 12 S. 393 |
+| § 9a | 16.03.2010 | 01.01.2013 | eingefügt | 2010/5-03 |
+| § 11 | 18.12.1984 | 01.01.1988 | aufgehoben | Bd. 12 S. 393 |
+| § 11<sup>bis</sup> | 06.03.1979 | 01.01.1980 | eingefügt | Bd. 10 S. 107 |
+| Titel 5<sup>bis</sup>. | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 171 |
+| § 11<sup>ter</sup> | 25.02.2003 | 01.09.2003 | eingefügt | 2003 S. 171 |
+| § 13 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 16 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| Titel 12. | 18.12.1984 | 01.01.1988 | geändert | Bd. 12 S. 393 |
+| § 21 Abs. 1 | 30.08.2011 | 01.01.2013 | geändert | 2012/4-01 |
+| § 22 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 22 Abs. 1 | 18.12.1984 | 01.01.1988 | geändert | Bd. 12 S. 393 |
+| § 23 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 23<sup>bis</sup> | 18.12.1984 | 01.01.1988 | eingefügt | Bd. 12 S. 393 |
+| § 23<sup>bis</sup> | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
+| § 27 Abs. 2 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 387 |
+| Titel 14. | 16.03.2010 | 01.01.2013 | geändert | 2010/5-03 |
+| § 27a | 16.03.2010 | 01.01.2013 | eingefügt | 2010/5-03 |
 
-7
-
-210.200
-
-Änderungstabelle - Nach Paragraph
-Element
-§1
-§ 1a
-§ 2 Abs. 1
-§ 2 Abs. 2
-§ 4bis
-§ 6 Abs. 2
-§ 6bis
-§ 6bis
-§8
-§ 8 Abs. 1
-§9
-§ 9 Abs. 1
-§ 11
-§ 11bis
-Titel 5bis.
-§ 11ter
-Titel 12.
-§ 22
-§ 22 Abs. 1
-§ 23
-§ 23bis
-§ 23bis
-§ 27 Abs. 2
-
-8
-
-Beschluss
-23.03.2010
-02.07.2002
-25.02.2003
-23.03.2010
-22.02.2005
-23.03.2010
-18.12.1984
-23.03.2010
-23.03.2010
-18.12.1984
-23.03.2010
-18.12.1984
-18.12.1984
-06.03.1979
-25.02.2003
-25.02.2003
-18.12.1984
-23.03.2010
-18.12.1984
-23.03.2010
-18.12.1984
-23.03.2010
-02.07.2002
-
-Inkrafttreten
-01.01.2011
-01.01.2003
-01.09.2003
-01.01.2011
-01.01.2006
-01.01.2011
-01.01.1988
-01.01.2011
-01.01.2011
-01.01.1988
-01.01.2011
-01.01.1988
-01.01.1988
-01.01.1980
-01.09.2003
-01.09.2003
-01.01.1988
-01.01.2011
-01.01.1988
-01.01.2011
-01.01.1988
-01.01.2011
-01.01.2003
-
-Änderung
-aufgehoben
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-
-AGS Fundstelle
-AGS 2010/5-7
-AGS 2002 S. 387
-AGS 2003 S. 171
-AGS 2010/5-7
-AGS 2005 S. 563
-AGS 2010/5-7
-AGS Bd. 12 S. 393
-AGS 2010/5-7
-AGS 2010/5-7
-AGS Bd. 12 S. 393
-AGS 2010/5-7
-AGS Bd. 12 S. 393
-AGS Bd. 12 S. 393
-AGS Bd. 10 S. 107
-AGS 2003 S. 171
-AGS 2003 S. 171
-AGS Bd. 12 S. 393
-AGS 2010/5-7
-AGS Bd. 12 S. 393
-AGS 2010/5-7
-AGS Bd. 12 S. 393
-AGS 2010/5-7
-AGS 2002 S. 387
+[^1]: SR 210
+[^2]: SR 220
+[^3]: SR 272
+[^4]: SAR 271.200
+[^5]: Heute: Art. 831 des Schweizerischen Obligationenrechts
