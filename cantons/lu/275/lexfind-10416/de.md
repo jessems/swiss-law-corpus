@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/55338/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/55340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10416"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 275
 Verordnung
 über die Staatsanwaltschaft
-vom 14. Dezember 2010* (Stand 1. September 2012)
+vom 14. Dezember 2010* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4
@@ -70,10 +70,10 @@ Geschäftsleitung
 
 Die Geschäftsleitung unterstützt den Oberstaatsanwalt oder die Oberstaatsanwältin in
 der fachlichen und betrieblichen Leitung der Dienststelle.
-
 2
 Sie besteht aus dem Oberstaatsanwalt oder der Oberstaatsanwältin, den leitenden
-Staatsanwältinnen und -anwälten, dem leitenden Jugendanwalt oder der leitenden Jugendanwältin und dem Leiter oder der Leiterin der Zentralen Dienste.
+Staatsanwältinnen und -anwälten, dem leitenden Jugendanwalt oder der leitenden
+Jugendanwältin und dem Leiter oder der Leiterin der Zentralen Dienste.
 
 II. Aufgaben
 §4
@@ -94,14 +94,6 @@ Abteilungen,
 b. bei grosser Tragweite eines Falles,
 c. wenn die Anklageerhebung und -vertretung vor kantonalen Gerichten wegen grundsätzlicher Fragestellungen oder aus anderen wichtigen Gründen erforderlich ist. 5
 
-§5
-
-Aufgaben der untersuchungsführenden Abteilungen
-
-1
-
-Die Abteilung Spezialdelikte bearbeitet insbesondere Fälle aus dem Gebiet des kaufmännischen und wirtschaftlichen Verkehrs sowie der schweren Betäubungsmittel- und
-
 4
 5
 
@@ -110,14 +102,19 @@ Eingefügt durch Änderung vom 28. August 2012, in Kraft seit dem 1. September 2
 
 Nr. 275
 
-3
+§5
 
+3
+Aufgaben der untersuchungsführenden Abteilungen
+
+1
+
+Die Abteilung Spezialdelikte bearbeitet insbesondere Fälle aus dem Gebiet des kaufmännischen und wirtschaftlichen Verkehrs sowie der schweren Betäubungsmittel- und
 Vermögenskriminalität, die umfangreiche Untersuchungen erfordern oder in rechtlicher
 oder tatsächlicher Hinsicht komplex sind.
+
 2
-
 Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 6 zu erledigen sind (§ 71 OGB). 7
-
 3
 
 Die übrigen Abteilungen bearbeiten die Fälle ihres Gebietes, soweit sie nicht von der
@@ -137,6 +134,7 @@ Die Abteilungen erfassen die eingehenden Geschäfte und teilen sie nach der Reih
 -anwälten und den Übertretungsstrafrichterinnen und -richtern zu. Über die Zuteilung ist
 eine Kontrolle zu führen.
 2
+
 Vorbehalten bleibt eine andere Geschäftszuteilung durch den leitenden Staatsanwalt
 oder die leitende Staatsanwältin, den leitenden Jugendanwalt oder die leitende Jugendanwältin beziehungsweise den Oberstaatsanwalt oder die Oberstaatsanwältin.
 
@@ -157,9 +155,6 @@ g. Beauftragung der Polizei (ohne Zwangsmassnahmen),
 h. Erledigung von Korrespondenz,
 i. Durchführung von Vergleichsverhandlungen,
 j. Mitteilungen über den Abschluss der Untersuchung.
-2
-
-Der zuständige Staatsanwalt oder die zuständige Staatsanwältin kann den Staatsanwalts-Assistentinnen und -Assistenten im Einzelfall die Erledigung weiterer untergeordneter Untersuchungshandlungen übertragen.
 
 6
 7
@@ -169,9 +164,13 @@ Fassung gemäss Änderung vom 28. August 2012, in Kraft seit dem 1. September 20
 
 4
 
+Nr. 275
+
+2
+Der zuständige Staatsanwalt oder die zuständige Staatsanwältin kann den Staatsanwalts-Assistentinnen und -Assistenten im Einzelfall die Erledigung weiterer untergeordneter Untersuchungshandlungen übertragen.
+
 §8
 
-Nr. 275
 Stellvertretung und Pikett
 
 1
@@ -186,15 +185,13 @@ zur Pikettorganisation und stellt die Information der Polizei über den Pikettdi
 §9
 
 Aufgaben der Zentralen Dienste
-
-1
-
 Die Zentralen Dienste unterstützen den Oberstaatsanwalt oder die Oberstaatsanwältin
 insbesondere in der Planung, der Koordination und der Personalführung und besorgen
 das Controlling der Dienststelle.
 
-2
+1
 
+2
 Der zugeteilte Übertretungsstrafrichter oder die zugeteilte Übertretungsstrafrichterin
 nimmt die Aufgaben gemäss § 11 Absatz 2 wahr.
 
@@ -202,12 +199,10 @@ III. Besondere Verfahren
 § 10
 
 Übertretungsstrafverfahren
-
+Der Oberstaatsanwalt oder die Oberstaatsanwältin teilt die Übertretungsstrafrichterinnen und -richter den Abteilungen zu.
 1
 
-Der Oberstaatsanwalt oder die Oberstaatsanwältin teilt die Übertretungsstrafrichterinnen und -richter den Abteilungen zu.
 2
-
 Die Übertretungsstrafrichterinnen und -richter verfolgen und beurteilen die Übertretungen, die der Oberstaatsanwalt oder die Oberstaatsanwältin in einer Weisung bezeichnet.
 3
 
@@ -215,14 +210,17 @@ Der zuständige leitende Staatsanwalt oder die zuständige leitende Staatsanwäl
 komplexe Fälle einem Staatsanwalt oder einer Staatsanwältin zuteilen.
 
 § 11
+1
 
 Verfahren bei Ordnungsbussen
-
-1
 
 Die Luzerner Polizei leitet im Ordnungsbussenverfahren das ordentliche Strafverfahren
 gegen Erwachsene beim Übertretungsstrafrichter oder der Übertretungsstrafrichterin der
 Zentralen Dienste, gegen Jugendliche bei der Jugendanwaltschaft ein.
+
+Nr. 275
+
+5
 
 2
 Der Übertretungsstrafrichter oder die Übertretungsstrafrichterin bei den Zentralen
@@ -230,17 +228,13 @@ Diensten verwaltet die Ordnungsbussenverfahren und entscheidet in klaren Fällen
 oder sie übermittelt die Akten der zuständigen Abteilung der Staatsanwaltschaft, insbesondere wenn weiter gehende Untersuchungshandlungen erforderlich sind.
 
 § 12
-1
 
 Strafregisterdaten
 
+1
+
 Die Berechtigung von Behörden zur Eintragung, zur Abfrage und zur Entfernung von
 Daten aus dem automatisierten Strafregister sowie zum Einholen von Registerauszügen
-
-Nr. 275
-
-5
-
 richtet sich nach der eidgenössischen Verordnung über das Strafregister (VostraVerordnung) vom 29. September 2006 8.
 2
 
@@ -254,10 +248,9 @@ IV. Zusammenarbeit mit Behörden
 § 13
 
 Luzerner Polizei
-
+Der Oberstaatsanwalt oder die Oberstaatsanwältin kann der Luzerner Polizei allgemeine Weisungen über die Ermittlung und Untersuchung von Straftaten erteilen. Das Polizeikommando ist anzuhören. Die Weisungen sind dem Justiz- und Sicherheitsdepartement zur Kenntnis zu bringen.
 1
 
-Der Oberstaatsanwalt oder die Oberstaatsanwältin kann der Luzerner Polizei allgemeine Weisungen über die Ermittlung und Untersuchung von Straftaten erteilen. Das Polizeikommando ist anzuhören. Die Weisungen sind dem Justiz- und Sicherheitsdepartement zur Kenntnis zu bringen.
 2
 Die zuständigen Staatsanwältinnen und -anwälte, die Jugendanwältinnen und -anwälte
 sowie die Übertretungsstrafrichterinnen und -richter erteilen der Polizei fallbezogene
@@ -273,24 +266,28 @@ Mitteilungen an Behörden
 1
 
 Die Staatsanwaltschaft informiert über die Eröffnung und die Erledigung von Strafverfahren bei Verbrechen und Vergehen gemäss § 87 Absatz 2 OGB insbesondere
-a. das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Verhaltens beschuldigt wird, welche ihre Lehrtätigkeit beeinträchtigen könnte,
-b. die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte und
-wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem
-Gesundheitsgesetz vom 13. September 2005 9 eines strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
-c. die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische
-oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet.
 
 8
-9
 
 SR 331. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 800
 
 6
 
 Nr. 275
 
+a. das Bildungs- und Kulturdepartement, wenn eine Lehrperson eines strafbaren Verhaltens beschuldigt wird, welche ihre Lehrtätigkeit beeinträchtigen könnte,
+b. die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei
+Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte
+und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im
+Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben
+gemäss dem Gesundheitsgesetz vom 13. September 2005 9 eines strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
+c. die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische
+oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet,
+d. das Gesundheits- und Sozialdepartement, wenn eine Person, die gestützt auf die
+§§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989 10 betreut wird, eines
+strafbaren Verhaltens beschuldigt wird, welches den Betreuungsauftrag beeinträchtigen könnte 11.
 2
+
 Der Luzerner Polizei ist in der Regel durch Entscheid mitzuteilen, wie das Strafverfahren erledigt wurde, wenn die Polizei
 a. Massnahmen zu vollziehen hat,
 b. in gewerblichen und anderen Angelegenheiten als Bewilligungs- und Kontrollbehörde Strafanzeige eingereicht hat oder gestützt auf Strafentscheide verwaltungsrechtliche Massnahmen anordnen kann.
@@ -300,7 +297,7 @@ ergangenen Strafentscheide informieren.
 
 Die Staatsanwaltschaft informiert die Luzerner Polizei über Fälle gemäss Artikel 13
 Absatz 1e und f der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat)
-vom 2. April 2009 10. 11
+vom 2. April 2009 12. 13
 
 V. Aufsicht
 § 15
@@ -310,9 +307,27 @@ Die Aufsichtsbehörden informieren sich gegenseitig über wichtige aufsichtsrech
 Belange.
 1
 
+9
+
+SRL Nr. 800
+SRL Nr. 892
+Eingefügt durch Änderung vom 27. November 2012, in Kraft seit dem 1. Januar 2013 (G 2012 319).
+12
+SRL Nr. 354
+13
+Eingefügt durch Änderung vom 21. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 47).
+10
+11
+
+Nr. 275
+
+7
+
 2
 
-Das Justiz- und Sicherheitsdepartement ist insbesondere zu informieren, wenn Anhaltspunkte dafür bestehen, dass Angehörige der Strafverfolgungsbehörden in Ermittlungs- oder Untersuchungsverfahren dienstrechtliche Pflichten verletzt haben. Das Departement kann dem Regierungsrat die Einleitung einer Administrativuntersuchung
+Das Justiz- und Sicherheitsdepartement ist insbesondere zu informieren, wenn
+Anhaltspunkte dafür bestehen, dass Angehörige der Strafverfolgungsbehörden in Ermittlungs- oder Untersuchungsverfahren dienstrechtliche Pflichten verletzt haben. Das
+Departement kann dem Regierungsrat die Einleitung einer Administrativuntersuchung
 beantragen.
 
 § 16
@@ -333,16 +348,6 @@ Rahmen des Controllings Bericht über die Erfüllung des Leistungsauftrags. Das 
 Der Oberstaatsanwalt oder die Oberstaatsanwältin stellt den Jahresbericht auch dem
 Obergericht zu.
 
-10
-11
-
-SRL Nr. 354
-Eingefügt durch Änderung vom 21. Januar 2011, in Kraft seit dem 1. Februar 2011 (G 2011 47).
-
-Nr. 275
-
-7
-
 VI. Information der Öffentlichkeit
 § 17
 
@@ -353,19 +358,29 @@ Information
 Der Oberstaatsanwalt oder die Oberstaatsanwältin informiert die Öffentlichkeit über
 die Tätigkeit der Staatsanwaltschaft.
 2
+
 Er oder sie erlässt Richtlinien über die Information der Öffentlichkeit und der Medien
 durch die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen und -anwälte im
 polizeilichen Ermittlungsverfahren und im Untersuchungsverfahren. Vorbehalten bleibt
-Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 12.
+Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 14.
 3
-
-Im Übrigen gilt das Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November
-1997 13.
+Im Übrigen gilt das Reglement über die Information der Öffentlichkeit durch den
+Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November 1997 15.
 
 § 18
 
 Medienstelle
 Die Staatsanwaltschaft betreibt mit der Luzerner Polizei eine Medienstelle.
+
+14
+15
+
+SR 312.0 (AS 2010 1881)
+SRL Nr. 28
+
+8
+
+Nr. 275
 
 VII. Schlussbestimmungen
 § 19
@@ -373,7 +388,7 @@ VII. Schlussbestimmungen
 Aufhebung eines Erlasses
 
 Die Kantonale Verordnung zur eidgenössischen Verordnung über das Strafregister vom
-18. April 2000 14 wird aufgehoben.
+18. April 2000 16 wird aufgehoben.
 
 § 20
 
@@ -385,18 +400,15 @@ Luzern, 14. Dezember 2010
 Im Namen des Regierungsrates
 Der Präsident: Anton Schwingruber
 Der Staatsschreiber: Markus Hodel
-12
-13
-14
 
-SR 312.0 (AS 2010 1881)
-SRL Nr. 28
+16
+
 G 2000 188 (SRL Nr. 316)
 
-8
-
 Nr. 275
-Anhang
+
+9
+Anhang 17
 
 Zuteilung der Gemeinden zu den Abteilungen
 (§ 1 Abs. 2)
@@ -438,25 +450,21 @@ Udligenswil
 Vitznau
 Weggis
 
-Nebikon
-Neudorf
 Neuenkirch
 Nottwil
 Oberkirch
-Ohmstal
 Pfaffnau
-Pfeffikon
 Reiden
 Rickenbach
 Roggliswil
 Romoos
 Ruswil
 Schenkon
-
 Schlierbach
 Schötz
 Schüpfheim
 Sempach
+
 Sursee
 Triengen
 Ufhusen
@@ -469,31 +477,33 @@ Zell
 
 Abteilung 3 (Sitz Sursee)
 Alberswil
-Altbüron
-Altishofen
-Beromünster
-Büron
-Buttisholz
-Dagmersellen
-Doppleschwand
-Ebersecken
-Egolzwil
-Eich
-Entlebuch
-Escholzmatt
-Ettiswil
-
 Fischbach
+Altbüron
 Flühli
+Altishofen
 Gettnau
+Beromünster
 Geuensee
+Büron
 Grossdietwil
+Buttisholz
 Grosswangen
+Dagmersellen
 Hasle
+Doppleschwand
 Hergiswil
+Ebersecken
 Hildisrieden
+Egolzwil
 Knutwil
+Eich
 Luthern
-Marbach
+Entlebuch
 Mauensee
-Menznau
+Escholzmatt-Marbach Menznau
+Ettiswil
+Nebikon
+
+17
+
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
