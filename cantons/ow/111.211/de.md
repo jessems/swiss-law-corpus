@@ -3,246 +3,216 @@ jurisdiction: "OW"
 number: "111.211"
 title: "Ausführungsbestimmungen zur Bürgerrechtsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/70226/de"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/111.211/versions/213/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13866"
-format: "pdf"
+format: "lexwork"
 ---
 
 111.211
-Ausführungsbestimmungen
-zur Bürgerrechtsverordnung
-vom 8. November 2011 1
+
+Ausführungsbestimmungen<br>zur Bürgerrechtsverordnung
+
+vom 08.11.2011 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung des Bundesgesetzes über Erwerb und Verlust des Schweizer
-Bürgerrechts vom 29. September 1952 (BüG) 2, des Gesetzes über den
-Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts vom
-17. Mai 1992 (BRG) 3 sowie der Verordnung zum Gesetz über den Erwerb
-und den Verlust des Kantons- und Gemeindebürgerrechts vom 27. Januar
-2006 (BRV) 4,
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968 5,
+
+in Ausführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 29. September 1952 (BüG)[^1], des Gesetzes über den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts vom 17. Mai 1992 (BRG)[^2] sowie der Verordnung zum Gesetz über den Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts vom 27. Januar 2006 (BRV)[^3],
+
+gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^4],
+
 beschliesst:
 
-I. Sprachstandsanalyse
-Art. 1
+# 1. Sprachstandsanalyse
 
-Sprachkenntnisse
-a. Erfordernis
+###### Art. 1 Sprachkenntnisse a. Erfordernis
 
-Mit den kantonalen und kommunalen Lebensgewohnheiten, Sitten und
-Gebräuchen vertraut ist jene ausländische Person (Art. 14 Bst. b BüG, Art. 7
-BRG, Art. 18 BRV), die unter anderem über genügende Sprachkenntnisse
-verfügt.
-Art. 2
+<sup>1</sup> Mit den kantonalen und kommunalen Lebensgewohnheiten, Sitten und Gebräuchen vertraut ist jene ausländische Person (Art. 14 Bst. b BüG, Art. 7 BRG, Art. 18 BRV), die unter anderem über genügende Sprachkenntnisse verfügt.
 
-b. Inhalt
+###### Art. 2 b. Inhalt
 
-Genügende Sprachkenntnisse werden angenommen, wenn die
-gesuchstellende Person in der Amtssprache des Kantons für die Bereiche
-Hören und Sprechen die Minimalanforderung B1 ("Einstieg in die
-selbstständige Sprachverwendung") des Europäischen Sprachenportfolios
-erfüllt.
-Art. 3
+<sup>1</sup> Genügende Sprachkenntnisse werden angenommen, wenn die gesuchstellende Person in der Amtssprache des Kantons für die Bereiche Hören und Sprechen die Minimalanforderung B1 ("Einstieg in die selbstständige Sprachverwendung") des Europäischen Sprachenportfolios erfüllt.
 
-Sprachstandsanalyse
-a. Durchführung
+###### Art. 3 Sprachstandsanalyse a. Durchführung
 
-1
+<sup>1</sup> Die Sprachkenntnisse sind durch Sprachstandsanalysen nachzuweisen (Art. 8 und 9 BRV).
 
-Die Sprachkenntnisse sind durch Sprachstandsanalysen nachzuweisen
-(Art. 8 und 9 BRV).
+<sup>2</sup> Die Sprachstandsanalysen werden durch das Berufs- und Weiterbildungszentrum Obwalden (BWZ) durchgeführt und mit einem Ausweis über das Ergebnis der Analyse abgeschlossen.
 
-2
+<sup>3</sup> Lernschwächen oder Behinderungen, welche die Sprache beeinflussen, sind bei der Beurteilung angemessen zu berücksichtigen.
 
-Die Sprachstandsanalysen werden durch das Berufs- und Weiterbildungszentrum Obwalden (BWZ) durchgeführt und mit einem Ausweis über das
-Ergebnis der Analyse abgeschlossen.
-3
+###### Art. 4 b. Ausnahmen
 
-Lernschwächen oder Behinderungen, welche die Sprache beeinflussen,
-sind bei der Beurteilung angemessen zu berücksichtigen.
-Art. 4
+<sup>1</sup> Folgende Personen kann die Gemeinde von einer Überprüfung ausnehmen: \*
 
-b. Ausnahmen
+- a. Personen deutscher Muttersprache;
+- b. Personen, welche in der Schweiz die obligatorische Schulzeit ganz oder zu einem massgeblichen Teil absolviert haben;
+- c. Kinder, welche die Primarschule noch nicht abgeschlossen haben;
+- d. Personen mit einem entsprechenden Zertifikat einer anerkannten Sprachschule, wenn dieses nicht aus Anlass des Einbürgerungsverfahrens erstellt wurde;
+- e. Personen, die aus nachgewiesenen physischen oder psychischen Gründen unfähig sind, sich genügend Sprachkenntnisse anzueignen.
 
-1
+<sup>2</sup> Besteht im Nachhinein Grund zur Annahme, die gesuchsstellende Person verfüge doch nicht über ausreichende Sprachkenntnisse, so kann gleichwohl eine Sprachstandsanalyse angeordnet werden.
 
-Folgende Personen kann der Gemeinderat von einer Überprüfung
-ausnehmen:
-a. Personen deutscher Muttersprache;
+# 1a. Prüfung der staatsbürgerlichen Grundkenntnisse \*
 
-1
-2
-3
-4
-5
+###### Art. 4a \* Staatsbürgerliche Grundkenntnisse a. Erfordernis
 
-ABl 2011, 1971
-SR 141.0
-GDB 111.2
-GDB 111.21
-GDB 101
+<sup>1</sup> Mit den kantonalen und kommunalen Lebensgewohnheiten, Sitten und Gebräuchen vertraut ist überdies jene ausländische Person (Art. 14 Bst. b BüG, Art. 7 BRG, Art. 18 BRV), die Grundlagenkenntnisse über die örtlichen, kulturellen, politischen und gesellschaftlichen Verhältnisse hat.
 
-AB zur Bürgerrechtsverordnung
+###### Art. 4b \* b. Inhalt
 
-111.211
+<sup>1</sup> Die gesuchstellenden Personen haben sich über folgende staatsbürgerliche Grundkenntnisse der Schweiz, des Kantons und der Gemeinde auszuweisen:
 
-b. Personen, welche in der Schweiz die obligatorische Schulzeit ganz oder
-zu einem massgeblichen Teil absolviert haben;
-c. Kinder, welche die Primarschule noch nicht abgeschlossen haben;
-d. Personen mit einem entsprechenden Zertifikat einer anerkannten
-Sprachschule, wenn dieses nicht aus Anlass des Einbürgerungsverfahrens erstellt wurde;
-e. Personen, die aus nachgewiesenen physischen oder psychischen
-Gründen unfähig sind, sich genügend Sprachkenntnisse anzueignen.
-2
+- a. allgemeine Rechte und Pflichten, insbesondere jene, die aus dem Bürgerrecht fliessen;
+- b. Aufbau und Inhalt des Staats- und Gemeinwesens;
+- c. Geschichte und Geografie;
+- d. Lebensgewohnheiten, Sitten und Gebräuche.
 
-Besteht im Nachhinein Grund zur Annahme, die gesuchsstellende Person
-verfüge doch nicht über ausreichende Sprachkenntnisse, so kann gleichwohl
-eine Sprachstandsanalyse angeordnet werden.
-Art. 5
+###### Art. 4c \* Prüfung der staatsbürgerlichen Grundkenntnisse a. Vorbereitung
 
-c. Zeitpunkt
+<sup>1</sup> Das BWZ kann einen Vorbereitungskurs zur Erlangung der notwendigen staatsbürgerlichen Grundkenntnisse durchführen.
 
-1
+<sup>2</sup> Der Vorbereitungskurs ist für die gesuchstellenden Personen freiwillig.
 
-Die Sprachstandsanalyse ist vor Einreichung des Einbürgerungsgesuchs
-zu absolvieren.
+###### Art. 4d \* b. Durchführung
 
-2
+<sup>1</sup> Die staatsbürgerlichen Grundkenntnisse sind durch eine mündliche Prüfung nachzuweisen (Art. 8 und 9 BRV).
 
-Der Ausweis über das Ergebnis der Sprachstandsanalyse ist dem Gesuch
-als notwendige Unterlage (Art. 7 Abs. 2 BRV) beizulegen.
+<sup>2</sup> Die Prüfungen werden durch das BWZ durchgeführt und mit einem Ausweis über das Ergebnis der Prüfung abgeschlossen.
 
-II. Informationsveranstaltung
-Art. 6
+<sup>3</sup> Die konkreten Prüfungsinhalte werden vom Amt für Justiz regelmässig überprüft und nach Rücksprache mit dem BWZ den aktuellen Verhältnissen angepasst.
 
-Informationsveranstaltung
+###### Art. 4e \* c. Ausnahmen
 
-1
+<sup>1</sup> Folgende Personen kann die Gemeinde von einer Überprüfung ausnehmen:
 
-Gesuchstellende ausländische Personen haben vor der Einreichung ihres
-Gesuchs eine vom Kanton organisierte Informationsveranstaltung zu
-besuchen.
+- a. Kinder, welche die Primarschule noch nicht abgeschlossen haben;
+- b. Personen, die aus nachgewiesenen physischen oder psychischen Gründen unfähig sind, sich genügend staatsbürgerliche Grundkenntnisse anzueignen.
 
-2
+<sup>2</sup> Besteht im Nachhinein Grund zur Annahme, die gesuchsstellende Person verfüge doch über ausreichende physische oder psychische Fähigkeiten, sich staatsbürgerliche Grundkenntnisse anzueignen, so kann gleichwohl eine Prüfung angeordnet werden.
 
-Minderjährige (Art. 10 BRG) über 16 Jahren haben zusammen mit einer
-Person, welche die gesetzliche Vertretung inne hat, an der Veranstaltung
-teilzunehmen. Minderjährige unter 16 Jahren sind vom Besuch der
-Veranstaltung ausgeschlossen. An deren Stelle hat die Person, welche die
-gesetzliche Vertretung inne hat, an der Veranstaltung teilzunehmen.
+###### Art. 5 \* c. Zeitpunkt
 
-3
+<sup>1</sup> Die Sprachstandsanalyse und die Prüfung der staatsbürgerlichen Grundkenntnisse sind vor Einreichung des Einbürgerungsgesuchs zu absolvieren.
 
-Mit der Veranstaltung sollen die gesuchstellenden Personen insbesondere
-über die Voraussetzungen, das Verfahren und die Kosten der Einbürgerung
-informiert werden.
+<sup>2</sup> Der Vorbereitungskurs und die Prüfung betreffend die staatsbürgerlichen Grundkenntnisse können erst nach Beibringung des erforderlichen Ausweises über das Ergebnis der Sprachstandsanalyse oder einer Ausnahmebewilligung, die von genügenden Sprachkenntnissen ausgeht, absolviert werden.
 
-4
+<sup>3</sup> Die Ausweise über das Ergebnis der Sprachstandsanalyse und der Prüfung der staatsbürgerlichen Grundkenntnisse sind dem Gesuch als notwendige Unterlage (Art. 7 Abs. 2 BRV) beizulegen. Andernfalls sind dem Gesuch die entsprechenden Ausnahmebewilligungen beizulegen.
 
-Über den erfolgten Besuch der Veranstaltung wird eine Bestätigung
-ausgestellt. Die Bestätigung ist bei der Gesuchseinreichung als notwendige
-Unterlage beizulegen.
+<sup>4</sup> Das Amt für Justiz kann unvollständige Gesuche an die Gemeinden zur Ergänzung zurückweisen, sei es im Rahmen der Vorprüfung oder der Erteilung des Kantonsbürgerrechts.
 
-5
+# 2. Informationsveranstaltung
 
-Die Veranstaltung wird mindestens einmal im Jahr durchgeführt.
+###### Art. 6 Informationsveranstaltung
 
-III. Kosten
-Art. 7
+<sup>1</sup> Gesuchstellende ausländische Personen haben vor der Einreichung ihres Gesuchs und vor Absolvierung der Sprachstandsanalyse eine vom Kanton organisierte Informationsveranstaltung zu besuchen. \*
 
-Kantonales Verfahren
+<sup>2</sup> Minderjährige (Art. 10 BRG) über 16 Jahren haben zusammen mit einer Person, welche die gesetzliche Vertretung inne hat, an der Veranstaltung teilzunehmen. Minderjährige unter 16 Jahren sind vom Besuch der Veranstaltung ausgeschlossen. An deren Stelle hat die Person, welche die gesetzliche Vertretung inne hat, an der Veranstaltung teilzunehmen.
 
-1
+<sup>3</sup> Mit der Veranstaltung sollen die gesuchstellenden Personen insbesondere über die Voraussetzungen, das Verfahren und die Kosten der Einbürgerung informiert werden.
 
-Es gelten folgende pauschale Gebühren für Einbürgerungsgesuche:
-Fr.
-a. Einzelperson
-1 000.–
-b. Ehepaare
-1 600.–
-c. pro Kind (im Gesuch einbezogen)
-300.–
-d. unmündige, nichterwerbstätige Personen,
-Schüler, Studenten
-800.–
+<sup>4</sup> Über den erfolgten Besuch der Veranstaltung wird eine Bestätigung ausgestellt. Die Bestätigung ist bei der Gesuchseinreichung als notwendige Unterlage beizulegen.
 
-2
+<sup>5</sup> Die Veranstaltung wird mindestens einmal im Jahr durchgeführt.
 
-Für besonders umfangreiche Abklärungen im Zusammenhang mit einem
-Einbürgerungsgesuch kann entsprechend dem Aufwand die Gebühr
-angemessen erhöht werden, jedoch höchstens um das Doppelte.
+# 3. Kosten
 
-3
+###### Art. 7 \* Kantonales Verfahren
 
-Die Gebührenberechnung bezieht sich auf den Zeitpunkt der Einbürgerung.
-Ist das einbezogene Kind im Zeitpunkt der Einbürgerung mündig, gelten die
+<sup>1</sup> Es gelten folgende pauschale Gebühren für Einbürgerungsgesuche von ausländischen Personen (Beträge in Fr.):
 
-AB zur Bürgerrechtsverordnung
+- a. Einzelperson
+- b. Ehepaare
+- c. pro Kind (im Gesuch einbezogen)
+- d. unmündige, nichterwerbstätige Personen, Schüler, Studenten
 
-111.211
+<sup>2</sup> Es gelten folgende pauschale Gebühren für Einbürgerungsgesuche von Personen mit Schweizer Bürgerrecht (Beträge in Fr.):
 
-entsprechend höheren Ansätze. Ehepaare müssen im Zeitpunkt der
-Einbürgerung verheiratet sein.
-Art. 8
+- a. Einzelperson
+- b. Ehepaare
+- c. pro Kind (im Gesuch einbezogen)
+- d. unmündige, nichterwerbstätige Personen, Schüler, Studenten
 
-Sprachprüfung
+<sup>3</sup> Für besonders umfangreiche Abklärungen im Zusammenhang mit einem Einbürgerungsgesuch kann entsprechend dem Aufwand die Gebühr angemessen erhöht werden, jedoch höchstens um das Doppelte.
 
-Die Kosten der Sprachprüfung sind von der gesuchstellenden Person zu
-tragen. Sie betragen pro Prüfung Fr. 180.─ bis Fr. 250.─. Sie werden vom
-BWZ direkt in Rechnung gestellt.
-Art. 9
+<sup>4</sup> Die Gebührenberechnung bezieht sich auf den Zeitpunkt der Einbürgerung. Ist das einbezogene Kind im Zeitpunkt der Einbürgerung mündig, gelten die entsprechend höheren Ansätze. Ehepaare müssen im Zeitpunkt der Einbürgerung verheiratet sein.
 
-Erstellung des Führungsberichts
+###### Art. 8 \* Sprachstandsanalyse und Prüfung der staatsbürgerlichen Grundkenntnisse
 
-Die Kosten der Erstellung des Führungsberichts sind von der
-gesuchstellenden Person zu tragen. Sie berechnen sich pro Führungsbericht
-und entsprechend der Anzahl der darin abzuklärenden Personen sowie dem
-getätigten Aufwand. Die Kosten werden vom Polizeikommando direkt in
-Rechnung gestellt. Im Übrigen sind Ausführungsbestimmungen über die
-Kosten für Polizeidienste vom 11. Januar 2005 6 anwendbar.
+<sup>1</sup> Die Kosten der Sprachstandsanalyse und der Prüfung der staatsbürgerlichen Grundkenntnisse sind von der gesuchstellenden Person zu tragen. Sie werden vom BWZ direkt in Rechnung gestellt.
 
-IV. Schluss- und Übergangsbestimmungen
-Art. 10
+<sup>2</sup> Die Kosten betragen (Beiträge in Fr.):
 
-Änderung bisherigen Rechts
+- a. Sprachstandsanalyse
+- b. Prüfung der staatsbürgerlichen Grundkenntnisse
 
-Die Ausführungsbestimmungen über die Kosten für Polizeidienste vom
-11. Januar 2005 7 werden wie folgt geändert:
-Art. 13 Abs. 2
-2
+###### Art. 9 Erstellung des Führungsberichts
 
-Es werden folgende Gebühren verrechnet:
-a. Rapporte und Berichte, pro Seite schwarz-weiss/
-farbig
-b. Leumundsberichte
-c. Führungsberichte im Einbürgerungsverfahren
-d. Bewilligungen (nach Aufwand)
-e. Bestätigung für Versicherungen (ohne Rapport)
-Art. 11
+<sup>1</sup> Die Kosten der Erstellung des Führungsberichts sind von der gesuchstellenden Person zu tragen. Sie berechnen sich pro Führungsbericht und entsprechend der Anzahl der darin abzuklärenden Personen sowie dem getätigten Aufwand. Die Kosten werden vom Polizeikommando direkt in Rechnung gestellt. Im Übrigen sind Ausführungsbestimmungen über die Kosten für Polizeidienste vom 11. Januar 2005[^5] anwendbar.
 
-Fr.
-6.–/9.–
-35.– bis 110.–
-500.– bis 1 000.–
-55.– bis 530.–
-20.– bis 55.–
+# 4. Schluss- und Übergangsbestimmungen
 
-Übergangsbestimmung
+###### Art. 10 Änderung bisherigen Rechts
 
-Auf hängige Einbürgerungsgesuche, über die der Gemeinderat im Zeitpunkt
-des Inkrafttretens noch nicht beschlossen hat (Art. 12 Abs. 1 BRV), ist das
-neue Recht anwendbar. Ist schon eine Sprachprüfung durch die Gemeinde
-erfolgt oder liegen andere wichtige Gründe vor, kann der Gemeinderat
-einzelne hängige Gesuche dem alten Recht unterstellen.
-Art. 12
+<sup>1</sup> ...[^6]
 
-Inkrafttreten
+###### Art. 11 \* Übergangsbestimmung
 
-Diese Ausführungsbestimmungen treten am 1. Januar 2012 in Kraft.
+<sup>1</sup> Auf hängige Einbürgerungsgesuche, über die der Gemeinderat im Zeitpunkt des Inkrafttretens noch nicht beschlossen hat (Art. 12 Abs. 1 BRV), ist das neue Recht anwendbar. Ist schon eine Sprachprüfung oder eine Prüfung der staatsbürgerlichen Grundkenntnisse durch die Gemeinde erfolgt oder liegen andere wichtige Gründe vor, kann die Gemeinde einzelne hängige Gesuche dem alten Recht unterstellen. Für den Unterstellungsentscheid gilt Art. 5 Abs. 3 dieser Ausführungsbestimmungen.
 
-6
-7
+###### Art. 12 Inkrafttreten
 
-GDB 510.112
-GDB 510.112
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2012 in Kraft.
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2011, 63
+
+geändert durch
+
+- Nachtrag vom 11. Dezember 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 79)
+
+OGS 2011, 63
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 08.11.2011 | 01.01.2012 | Erlass | Erstfassung | OGS 2011, 63 |
+| 11.12.2012 | 01.01.2013 | Art. 4 Abs. 1 | geändert | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Titel 1a. | eingefügt | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Art. 4a | eingefügt | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Art. 4b | eingefügt | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Art. 4c | eingefügt | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Art. 4d | eingefügt | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Art. 4e | eingefügt | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Art. 5 | totalrevidiert | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Art. 6 Abs. 1 | geändert | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Art. 7 | totalrevidiert | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Art. 8 | totalrevidiert | OGS 2012, 79 |
+| 11.12.2012 | 01.01.2013 | Art. 11 | totalrevidiert | OGS 2012, 79 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.11.2011 | 01.01.2012 | Erstfassung | OGS 2011, 63 |
+| Art. 4 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | OGS 2012, 79 |
+| Titel 1a. | 11.12.2012 | 01.01.2013 | eingefügt | OGS 2012, 79 |
+| Art. 4a | 11.12.2012 | 01.01.2013 | eingefügt | OGS 2012, 79 |
+| Art. 4b | 11.12.2012 | 01.01.2013 | eingefügt | OGS 2012, 79 |
+| Art. 4c | 11.12.2012 | 01.01.2013 | eingefügt | OGS 2012, 79 |
+| Art. 4d | 11.12.2012 | 01.01.2013 | eingefügt | OGS 2012, 79 |
+| Art. 4e | 11.12.2012 | 01.01.2013 | eingefügt | OGS 2012, 79 |
+| Art. 5 | 11.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 79 |
+| Art. 6 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | OGS 2012, 79 |
+| Art. 7 | 11.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 79 |
+| Art. 8 | 11.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 79 |
+| Art. 11 | 11.12.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 79 |
+
+[^1]: SR 141.0
+[^2]: GDB 111.2
+[^3]: GDB 111.21
+[^4]: GDB 101.0
+[^5]: GDB 510.112
+[^6]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2011, 63 konsultiert werden
