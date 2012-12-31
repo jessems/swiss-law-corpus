@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.11.1"
 title: "RÈGLEMENT d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/91409/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/91413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18372"
 format: "pdf"
 ---
@@ -126,6 +126,23 @@ a. les prestations fournies par les organisations de soins à domiciles autoris�
 conditions d'exploitation des organisations de soins à domicile A(ci-après : OSAD);
 b. les prestations au sens de l'article 10, alinéa 2, lettres b) à d) et 20, alinéa 1 de la loi B, définies ci-dessous. Elles
 peuvent être précisées par des directives édictées par le SASH.
+Art. 5a
+Modalités de calcul
+1
+Le calcul du revenu déterminant pour l’octroi de la prestation s’effectue selon les principes établis par la loi sur
+l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales
+vaudoises A et par le règlement d’application y relatif (ci-après : RLHPS) B.
+2
+
+En présence d'une situation financière réelle s'écartant de 20 % de la dernière décision de taxation définitive disponible ou
+des déclarations précédentes du requérant et/ou en présence d'éléments personnels ou financiers (séparation, divorce
+notamment) qui sont intervenus depuis la même décision de taxation ou les mêmes déclarations, l’AVASAD se fonde sur
+cette situation et calcule le revenu déterminant sur la base des pièces justificatives, conformément à l'article 6 du RLHPS.
+3
+
+Pour calculer le droit à la prestation, l’AVASAD peut soustraire du revenu déterminant les charges propres au régime du
+maintien à domicile et qui ne figurent pas comme éléments déductibles dans la décision de taxation fiscale. Une directive
+du département énumère ces charges.
 Art. 6
 L'aide et le soutien
 1
@@ -160,6 +177,11 @@ L'information et le conseil social
 Les prestations d'information et de conseil social en faveur des personnes âgées ou handicapées sont offertes par les
 services sociaux privés reconnus. Sont réservées les prestations offertes par les centres médico-sociaux à leurs propres
 clients.
+
+Aide à l'hébergement médico-sociale
+
+850.11.1
+
 Art. 11
 Les mesures favorisant l'intégration sociale et l'entraide
 1
@@ -174,11 +196,6 @@ Le conseil spécialisé
 Le conseil spécialisé est fourni aux personnes handicapées qui emploient directement du personnel privé leur permettant
 de vivre à domicile. Il veille à promouvoir le respect des obligations légales en matière de droit du travail et à orienter le
 bénéficiaire en matière financière.
-
-Aide à l'hébergement médico-sociale
-
-850.11.1
-
 Art. 13
 Prestations d'auxiliaires de vie
 1
@@ -261,6 +278,11 @@ L'Etat peut participer à la prise en charge du loyer d'une UAT située en dehor
 muros). Il peut également participer, de manière ponctuelle, à la couverture des frais de pré-exploitation d'une UAT extra
 muros lors de son ouverture. Les conditions d'octroi et les modalités de la participation de l'Etat sont définies dans la
 directive citée à l'alinéa 2.
+
+850.11.1
+
+R. d'applic. LAPRAMS
+
 2ter
 
 Le montant de la participation financière de l'Etat pour les prestations socio-hôtelières est défini dans la Convention
@@ -273,10 +295,6 @@ La participation financière des personnes bénéficiaires des PC AVS/AI, du rev
 l'action sociale vaudoise A, ainsi que la participation financière de ces régimes sociaux et les modalités de la participation
 financière par le SASH, font l'objet d'une convention entre l'Etat - le département- et les établissements ou les organisations
 qui les représentent. A défaut, le Conseil d'Etat fixe ces participations par voie d'arrêté.
-
-850.11.1
-
-R. d'applic. LAPRAMS
 
 SECTION III
 
@@ -355,6 +373,11 @@ Modalités d'application (Art. 18 loi)
 1
 La durée du court séjour, qu'il soit effectué en une ou plusieurs fois, est en principe limitée à 30 jours par an. Le SASH est
 compétent pour statuer sur les demandes de prolongation.
+
+Aide à l'hébergement médico-sociale
+
+850.11.1
+
 2
 
 Le court séjour doit aboutir au retour à domicile de la personne. Lorsqu'un retour à domicile n'est pas réalisé et qu'un
@@ -368,18 +391,10 @@ court séjour, l'Etat contribue à son financement.
 2
 
 Les tarifs journaliers du court séjour incluent :
-a.
-b.
 
-la participation aux charges mobilières et immobilières ;
-les coûts des prestations socio-hôtelières.
-
-Aide à l'hébergement médico-sociale
-
-850.11.1
-
+a. la participation aux charges mobilières et immobilières ;
+b. les coûts des prestations socio-hôtelières.
 2bis
-
 L'établissement facture à la personne une participation forfaitaire de CHF 60.- par jour et l'Etat assume le solde des
 coûts. En cas de dépassement de la limite de 30 jours fixée à l'article 25 et lorsque la personne dispose d'une fortune notamment titres, placements, avoirs bancaires, numéraires ou tout autre élément de fortune - supérieure à CHF 100'000.au sens de sa dernière décision de taxation fiscale, le SASH ne participe pas à la prise en charge du solde des coûts et
 informe l'établissement qu'il doit alors facturer l'entier du prix de journée.
@@ -465,6 +480,11 @@ Le contrat type contient, notamment, les dispositions relatives aux prestations 
 l'article 29 ainsi que le tarif journalier à charge du résident, les modalités de paiement, les règles minimales relatives au
 logement et à son usage ainsi que des dispositions relatives au devoir d'information, en particulier sur l'accès aux
 prestations des régimes sociaux.
+
+850.11.1
+
+R. d'applic. LAPRAMS
+
 5
 
 L'octroi de l'autorisation d'exploiter est soumise à des émoluments fixés conformément au règlement fixant les
@@ -481,11 +501,6 @@ Les prestations socio-hôtelières fournies par les établissements médico-soci
 répondre aux besoins physiques, psychiques et sociaux du résident. Elles sont comprises dans un standard socio-hôtelier qui
 concerne les secteurs d'activité des établissements relatifs à l'administration et aux frais généraux, à la buanderie, à la
 cuisine, au service et à l'intendance, aux services techniques ainsi qu'à l'animation.
-
-850.11.1
-
-R. d'applic. LAPRAMS
-
 2
 
 Le standard socio-hôtelier des EMS est distinct de celui des homes non médicalisés; il constitue la base du tarif journalier.
@@ -567,6 +582,10 @@ assurances sociales ou des régimes sociaux, au sens de l'article 6 de la loi A.
 
 Le montant de l'aide individuelle est égal au revenu déterminant lorsque les charges sont supérieures aux ressources.
 
+Aide à l'hébergement médico-sociale
+
+850.11.1
+
 3
 
 N'ont pas droit à l'aide individuelle les requérants dont la fortune nette mobilière et immobilière, pour cette dernière selon
@@ -584,11 +603,6 @@ Affectation conforme
 1
 Les résidents ou leur représentant doivent affecter les prestations des assurances sociales et, en particulier des PC
 AVS/AI, au paiement de leurs frais d'hébergement.
-
-Aide à l'hébergement médico-sociale
-
-850.11.1
-
 Art. 39
 Aide individuelle sous forme de garantie particulière
 1
@@ -659,6 +673,10 @@ Caisse cantonale de compensation et l'Agence communale AVS de Lausanne).
 
 La demande de garantie particulière au sens de l'article 39 est remise au SASH.
 
+850.11.1
+
+R. d'applic. LAPRAMS
+
 Art. 45
 Dépôt de la demande
 1
@@ -674,11 +692,6 @@ Traitement de la demande
 1
 L'organe d'exécution PC examine les pièces justificatives et vérifie l'exactitude des renseignements avant de les
 transmettre au SASH.
-
-850.11.1
-
-R. d'applic. LAPRAMS
-
 2
 
 Les bénéficiaires de l'aide individuelle doivent annoncer tout changement de nature à modifier le droit à l'aide (notamment
@@ -710,9 +723,7 @@ comptes distincts pour chaque bénéficiaire. L'un pour les montants affectés �
 montants consacrés à ses biens propres, y compris les dépenses personnelles.
 
 TITRE IV
-Art. 50
-
-2
+Art. 50 2
 
 RECOURS ET DISPOSITIONS FINALES
 …
@@ -882,37 +893,37 @@ Règlement d'application de la loi du 24 janvier 2006 d'aide aux personnes
 recourant à l'action médico-sociale (RLAPRAMS)
 du 28.06.2006
 Préambule
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 1
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 3
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 5
 
 lien vers article
 
 Comm. A : Voir règlement du 08.01.2001 ﬁxant les conditions d'exploitation des organisations de soins à
-domicile ( RSV 801.15.1)
-Comm. B : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+domicile (RSV 801.15.1)
+Comm. B : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 5a
 
 lien vers article
 
 Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
-d'aide à la formation et au logement cantonales vaudoises ( RSV 850.03)
+d'aide à la formation et au logement cantonales vaudoises (RSV 850.03)
 Comm. B : Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
 coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
-cantonales vaudoises ( RSV 850.03.1)
+cantonales vaudoises (RSV 850.03.1)
 
 Art. 6
 
@@ -924,39 +935,39 @@ Art. 13
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 Comm. B : Ordonnance du 10.06.2005 sur le projet pilote «Budget d’assistance» (RS 831.203)
 
 Art. 17
 
 lien vers article
 
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 
 Art. 22
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 27
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 28
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
-Comm. B : Règlement du 08.01.2001 fixant les émoluments en matière administrative ( RSV 177.55.1)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
+Comm. B : Règlement du 08.01.2001 fixant les émoluments en matière administrative (RSV 177.55.1)
 
 Art. 30
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 31
 
@@ -981,7 +992,7 @@ Art. 35
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 36
 
@@ -993,13 +1004,13 @@ Art. 37
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 40
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 41
 
@@ -1012,22 +1023,22 @@ Art. 42
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 43
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 45
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
 
 Art. 50
 
 lien vers article
 
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
