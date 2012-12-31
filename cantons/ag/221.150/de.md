@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.150"
 title: "Dekret über die Verfahrenskosten"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.150/versions/1022/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.150/versions/1603/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1142"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Verfahrenskosten
 
 (Verfahrenskostendekret, VKD)
 
-Vom 24.11.1987 (Stand 01.01.2011)
+Vom 24.11.1987 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ### 2.1.1. Zivilsachen
 
-###### § 6 \* A. Verfahren vor dem Friedensrichter
+###### § 6 \* 1. Verfahren vor den Schlichtungsbehörden \*
 
 <sup>1</sup> Die Pauschalen für das Schlichtungsverfahren betragen
 
@@ -75,7 +75,7 @@ beschliesst:
 - b) für die Ausstellung eines Weisungsscheins
 - c) für ein Urteil oder einen Urteilsvorschlag
 
-###### § 7 1. Ordentliches und vereinfachtes Verfahren
+###### § 7 2. Ordentliches und vereinfachtes Verfahren \*
 
 <sup>1</sup> Der Grundansatz der Gerichtsgebühr beträgt: \*
 
@@ -103,9 +103,9 @@ beschliesst:
 
 <sup>6</sup> Die Festsetzung familienrechtlicher Unterhalts- und Unterstützungsbeiträge sowie partnerschaftsrechtlicher Unterhaltsbeiträge gelten als nicht vermögensrechtliche Streitsachen. Für güterrechtliche Ansprüche gelten dagegen die Absätze 1, 3 und 5. \*
 
-###### § 8 \* 2. Summarisches Verfahren und vorsorgliche Beweisabnahme
+###### § 8 \* 3. Summarisches Verfahren \*
 
-<sup>1</sup> Die Entscheidgebühr für die Durchführung des summarischen Verfahrens beträgt Fr. 200.– bis Fr. 12'000.–. In familienrechtlichen Streitsachen und in Verfahren gemäss Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 2004[^4] beträgt sie Fr. 200.– bis Fr. 1'500.–.
+<sup>1</sup> Die Entscheidgebühr für die Durchführung des summarischen Verfahrens beträgt Fr. 200.– bis Fr. 12'000.–. In familienrechtlichen Streitsachen und in Verfahren gemäss Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 2004[^4] beträgt sie Fr. 50.– bis Fr. 1'500.–. \*
 
 ###### § 9 …
 
@@ -142,8 +142,11 @@ beschliesst:
 <sup>2</sup> Vorbehalten bleiben folgende Gebührenansätze:
 
 - a) Behandlung von öffentlichen Inventaren:
-- b) Hinterlegung einer letztwilligen Verfügung oder eines Erbvertrages sowie deren Wiederaushändigung oder Übermittlung an eine ausserkantonale Behörde:
+- b) \* Hinterlegung, Wiederaushändigung oder Übermittlung an eine andere Behörde einer letztwilligen Verfügung, eines Erbvertrages, eines Vorsorgeauftrages oder einer Patientenverfügung einmalig:
 - c) gerichtliche Aufzeichnung einer letztwilligen Verfügung:
+- d) \* Ausstellung eines Handlungsfähigkeitszeugnisses:
+
+<sup>3</sup> Bei einfachen Entscheiden und Vorkehren kann im Kindes- und Erwachsenenschutzrecht ganz oder teilweise auf die Erhebung einer Entscheidgebühr verzichtet werden. \*
 
 ### 2.1.2. Strafsachen
 
@@ -167,7 +170,7 @@ beschliesst:
 
 <sup>1</sup> Das Zwangsmassnahmengericht kann in Entscheiden, die es auf Antrag der angeschuldigten oder angeklagten Person oder auf Antrag Dritter fällt, eine Gebühr von Fr. 50.– bis Fr. 500.– erheben. \*
 
-###### § 17 \* 3. Verfahren vor Einzelgericht, Bezirksgericht und Jugendgericht \*
+###### § 17 \* 3. Verfahren vor Bezirksgericht \*
 
 <sup>1</sup> Die Gerichtsgebühr für das Strafverfahren vor dem Einzelgericht oder vor dem Bezirksgericht einschliesslich des Vorverfahrens beträgt Fr. 150.– bis Fr. 6'500.–. \*
 
@@ -197,9 +200,9 @@ beschliesst:
 
 <sup>1</sup> Die Gebühr für richterliche Entscheide nach der Urteilsfällung beträgt Fr. 39.– bis Fr. 650.–.
 
-###### § 21 \* 7. Wiederaufnahmeverfahren
+###### § 21 \* 7. Revisionsverfahren \*
 
-<sup>1</sup> Wird ein Wiederaufnahmegesuch abgewiesen, so beträgt die Gerichtsgebühr Fr. 65.– bis Fr. 1'300.–, im Jugendstrafverfahren Fr. 26.– bis Fr. 390.–.
+<sup>1</sup> Wird ein Revisionsgesuch abgewiesen, so beträgt die Gerichtsgebühr Fr. 65.– bis Fr. 1'300.–, im Jugendstrafverfahren Fr. 26.– bis Fr. 390.–. \*
 
 ### 2.1.3. Verwaltungsrechtspflege
 
@@ -208,12 +211,12 @@ beschliesst:
 <sup>1</sup> In der Verwaltungsrechtspflege betragen die Staatsgebühren: \*
 
 - a) in den Beschwerdeverfahren vor Verwaltungsbehörden: Fr. 26.– bis Fr. 3'910.–
-- b) für das Verfahren vor dem Steuerrekursgericht und den Schätzungs- und Rekurskommissionen: Fr. 26.– bis Fr. 6'510.–
+- b) \* für das Verfahren vor dem Spezialverwaltungsgericht: Fr. 26.– bis Fr. 6'510.–
 - c) für das Verfahren vor dem Verwaltungsgericht sowie für das sozialversicherungsrechtliche Schiedsgerichtsverfahren: Fr. 26.– bis Fr. 10'420.–
-- d) für das Verfahren vor dem Versicherungsgericht: Fr. 26.– bis Fr. 390.– soweit nach Bundesrecht eine Gebühr erhoben wird;
-- e) für das Verfahren vor dem Rekursgericht im Ausländerrecht beziehungsweise vor der Präsidentin oder dem Präsidenten des Rekursgerichts im Ausländerrecht: Fr. 26.– bis Fr. 6'510.–
+- d) \* für das Verfahren vor dem Verwaltungsgericht in ausländerrechtlichen Angelegenheiten: Fr. 26.– bis Fr. 6'510.–
+- e) \* für das Verfahren vor dem Versicherungsgericht: Fr. 100.– bis Fr. 1'000.–
 
-<sup>2</sup> Das Verwaltungsgericht und das Rekursgericht im Ausländerrecht beziehungsweise die Präsidentin oder der Präsident des Rekursgerichts im Ausländerrecht können in den bei ihnen hängigen Fällen die von der Vorinstanz festgesetzten Gebühren reduzieren. \*
+<sup>2</sup> Das Verwaltungsgericht kann in den bei ihm hängigen Fällen die von der Vorinstanz festgesetzten Gebühren reduzieren. \*
 
 ###### § 23 2. Verkürztes Verfahren
 
@@ -223,7 +226,7 @@ beschliesst:
 
 ###### § 24 Gebührenerhebung
 
-<sup>1</sup> Die Gerichtspräsidentin beziehungsweise der Gerichtspräsident und das Obergericht können für das aufsichtsrechtliche Verfahren bei mutwilliger Anzeige oder Beschwerdeführung sowie bei Ausfällung einer Disziplinarstrafe oder Anordnung einer Massnahme eine Gebühr von Fr. 100.– bis Fr. 1'500.– erheben. \*
+<sup>1</sup> Für das aufsichtsrechtliche Verfahren kann bei mutwilliger Anzeige oder Beschwerdeführung sowie bei Ausfällung einer Disziplinarstrafe oder Anordnung einer Massnahme eine Gebühr von Fr. 100.– bis Fr. 1'500.– erhoben werden. \*
 
 <sup>2</sup> …
 
@@ -351,6 +354,21 @@ Bd. 12 S. 473
 | 16.03.2010 | 01.01.2011 | § 17 | Titel geändert | 2010/5-08 |
 | 16.03.2010 | 01.01.2011 | § 17 Abs. 1 | geändert | 2010/5-08 |
 | 16.03.2010 | 01.01.2011 | § 18 Abs. 2 | aufgehoben | 2010/5-08 |
+| 06.12.2011 | 01.01.2013 | § 6 | Titel geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 7 | Titel geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 8 | Titel geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 8 Abs. 1 | geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 14 Abs. 2, lit. b) | geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 14 Abs. 2, lit. d) | eingefügt | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 14 Abs. 3 | eingefügt | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 17 | Titel geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 21 | Titel geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 21 Abs. 1 | geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 22 Abs. 1, lit. b) | geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 22 Abs. 1, lit. d) | geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 22 Abs. 1, lit. e) | geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 22 Abs. 2 | geändert | 2012/6-04 |
+| 06.12.2011 | 01.01.2013 | § 24 Abs. 1 | geändert | 2012/6-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -361,10 +379,14 @@ Bd. 12 S. 473
 | § 5 Abs. 1 | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
 | § 5 Abs. 2 | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
 | § 6 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
+| § 6 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-04 |
+| § 7 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-04 |
 | § 7 Abs. 1 | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
 | § 7 Abs. 4 | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
 | § 7 Abs. 6 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 248 |
 | § 8 | 14.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 249 |
+| § 8 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-04 |
+| § 8 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
 | § 10 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
 | § 11 Abs. 2 | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
 | § 11 Abs. 3 | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
@@ -372,21 +394,32 @@ Bd. 12 S. 473
 | § 13 Abs. 1 | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
 | § 13 Abs. 2 | 14.11.2006 | 01.01.2007 | geändert | 2006 S. 249 |
 | § 14 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
+| § 14 Abs. 2, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
+| § 14 Abs. 2, lit. d) | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-04 |
+| § 14 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-04 |
 | § 15 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
 | § 16 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
 | § 16 | 16.03.2010 | 01.01.2011 | Titel geändert | 2010/5-08 |
 | § 16 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
 | § 17 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
 | § 17 | 16.03.2010 | 01.01.2011 | Titel geändert | 2010/5-08 |
+| § 17 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-04 |
 | § 17 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-08 |
 | § 18 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
 | § 18 Abs. 2 | 16.03.2010 | 01.01.2011 | aufgehoben | 2010/5-08 |
 | § 19 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
 | § 20 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
 | § 21 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
+| § 21 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-04 |
+| § 21 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
 | § 22 Abs. 1 | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
+| § 22 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
+| § 22 Abs. 1, lit. d) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
+| § 22 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
 | § 22 Abs. 2 | 14.01.1997 | 01.08.1997 | geändert | 1997 S. 162 |
+| § 22 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
 | § 24 Abs. 1 | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
+| § 24 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
 | § 29 Abs. 1, lit. a) | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
 | § 29 Abs. 1, lit. b) | 20.11.2002 | 01.01.2003 | geändert | 2002 S. 442 |
 | § 32 | 20.11.2002 | 01.01.2003 | totalrevidiert | 2002 S. 442 |
