@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/2038/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/2039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 1
 
 640.011
@@ -53,9 +53,10 @@ Der Mietwert selbstgenutzter Einfamilien- und Ferienhäuser, Eigentumswohnungen
 usw. beträgt 6,0 % des Steuerwertes. In der Grundstückschatzung noch nicht berücksichtigte Investitionen sind zu 70 % als zusätzlicher Steuerwert anzurechnen.
 2
 
-Der Mietwert für das Eigenheim, das der Steuerpflichtige an seinem Wohnsitz dauernd selbst bewohnt, beträgt 70 % des Mietwertes gemäss Abs. 1. Ein Unternutzungsabzug wird nicht gewährt.
+Der Mietwert für das Eigenheim, das der Steuerpflichtige an seinem Wohnsitz
+dauernd selbst bewohnt, beträgt 70 % des Mietwertes gemäss Abs. 1. Ein Unternutzungsabzug wird nicht gewährt.
 
-1 Mit Revisionen vom 12. September 2006, 7. November 2006 und 22. Juni 2010.
+1 Mit Revisionen vom 12. September 2006, 7. November 2006, 22. Juni 2010 und 5. Februar 2013.
 2 Eingefügt durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 3 Neue Artikelnummerierung durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 4 Abgeändert (Abs. 2) durch StKB vom 7. November 2006 (Inkrafttreten: 1. Januar 2007).
@@ -65,7 +66,7 @@ Mietwert
 (Art. 24 Abs. 2
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 640.011
 
@@ -73,8 +74,8 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 3
 
-Der Bruttomietwert selbstgenutzter Betriebsleiterwohnungen in Landwirtschaftsbetrieben ist nach den Bestimmungen der landwirtschaftlichen Pachtzinsgesetzgebung
-(LPG), bei Fehlen der entsprechenden Berechnungsgrundlagen nach den Richtlinien der Eidg. Steuerverwaltung festzulegen.
+Der Bruttomietwert selbstgenutzter Betriebsleiterwohnungen in Landwirtschaftsbetrieben ist nach den Bestimmungen der landwirtschaftlichen Pachtzinsgesetzgebung (LPG), bei Fehlen der entsprechenden Berechnungsgrundlagen nach den
+Richtlinien der Eidg. Steuerverwaltung festzulegen.
 Art. 3
 Berufskosten bei
 unselbständiger
@@ -124,7 +125,8 @@ wenn beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden 
 Art. 5
 c) Auswärtiger
 Wochenaufenthalt (Art. 29 Abs.
-1 lit. b und c StG)
+1 lit. b und c
+StG)
 
 1
 
@@ -140,7 +142,7 @@ den für die direkte Bundessteuer massgebenden Pauschalansätzen bestimmt.
 Als notwendige Mehrkosten der Unterkunft gelten die ortsüblichen Mietkosten für
 ein Zimmer.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 3
 
 640.011
@@ -182,8 +184,8 @@ Bei unselbständiger Nebenerwerbstätigkeit werden die notwendigen Berufskosten
 nach den für die direkte Bundessteuer massgebenden Pauschalansätzen abgezogen.
 2
 
-Nebenamtliche Behördenmitglieder von Kanton, Bezirk und Gemeinden können pro
-Jahr für allgemeine und besondere Aufwendungen pauschal 20 % des entsprechenden Nettoeinkommens (Entschädigungen, Sitzungsgelder etc.) abziehen. Der
+Nebenamtliche Behördenmitglieder von Kanton, Bezirk und Gemeinden können
+pro Jahr für allgemeine und besondere Aufwendungen pauschal 20 % des entsprechenden Nettoeinkommens (Entschädigungen, Sitzungsgelder etc.) abziehen. Der
 Abzug beträgt höchstens Fr. 10'000.—.
 
 f) Unselbständige Nebenerwerbstätigkeit
@@ -198,31 +200,30 @@ Art. 9
 1
 
 Die Abschreibungen können vom Buchwert oder vom Anschaffungswert vorgenommen werden. Die einmal gewählte Abschreibungsmethode ist grundsätzlich
-beizubehalten. Wird vom Anschaffungswert abgeschrieben, reduzieren sich die Abschreibungssätze um die Hälfte (lineare Abschreibung). Es kann höchstens bis zum
-Endwert (Liquidationswert) abgeschrieben werden (siehe Tabelle im Anhang).
+beizubehalten. Wird vom Anschaffungswert abgeschrieben, reduzieren sich die
+Abschreibungssätze um die Hälfte (lineare Abschreibung). Es kann höchstens bis
+zum Endwert (Liquidationswert) abgeschrieben werden (siehe Tabelle im Anhang).
 2
 
 Die zulässigen Normal-Abschreibungssätze auf Anlagevermögen geschäftlicher
 Betriebe entsprechen den für die direkte Bundessteuer massgebenden Ansätzen.
+3
 
-1 Abgeändert durch StKB vom 7. November 2006 (Inkrafttreten: 1. Januar 2007).
+Konnten in früheren Jahren infolge ungünstigem Geschäftsgang keine genügenden Abschreibungen vorgenommen werden und ist der Nachholbedarf ausgewie1 Abgeändert durch StKB vom 7. November 2006 (Inkrafttreten: 1. Januar 2007).
 
 Abschreibungen
 (Art. 31 Abs. 1
 lit. a und Abs. 3
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 640.011
 
 4
 
-3
-
-Konnten in früheren Jahren infolge ungünstigem Geschäftsgang keine genügenden
-Abschreibungen vorgenommen werden und ist der Nachholbedarf ausgewiesen,
-können diese im zeitlichen Rahmen der Verlustverrechnungsmöglichkeiten nachgeholt werden.
+sen, können diese im zeitlichen Rahmen der Verlustverrechnungsmöglichkeiten
+nachgeholt werden.
 4
 
 Vorbehältlich der nachstehenden Sofortabschreibungen sind die durch Überabschreibungen erzielten Vorteile durch einen einmaligen Zuschlag gemäss den Ansätzen im Anhang auszugleichen (Einmalerledigung).
@@ -242,8 +243,8 @@ lit. b StG)
 
 1
 
-Wertberichtigungen sind in der Steuererklärung auszuweisen und buchmässig jährlich anzupassen. Auf nicht vorschriftsgemäss ausgewiesenen Beständen besteht
-kein Anspruch auf Wertberichtigung.
+Wertberichtigungen sind in der Steuererklärung auszuweisen und buchmässig
+jährlich anzupassen. Auf nicht vorschriftsgemäss ausgewiesenen Beständen besteht kein Anspruch auf Wertberichtigung.
 2
 
 Ohne weitere Begründung können folgende Wertberichtigungen steuerlich berücksichtigt werden:
@@ -261,7 +262,7 @@ des letzten Geschäftsjahres anerkannt.
 4. Für nicht realisierte Kursverluste auf Wertschriften und Fremdwährungen ist
 eine Wertberichtigung auf den Kurs per Bilanzstichtag zulässig.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 5
 
 5.
@@ -292,9 +293,8 @@ StG)
 
 Art. 121
 Der Abzug für Versicherungsbeiträge und Zinsen von Sparkapitalien beträgt
-Fr. 5'800.— für gemeinsam steuerpflichtige Ehegatten, Fr. 2'900.— für übrige Steuerpflichtige und Fr. 600.— für jedes Kind, für das der Steuerpflichtige einen Kinderabzug geltend machen kann. Der Abzug erhöht sich um Fr. 1'000.— für Ehegatten
-und um Fr. 500.— für übrige Steuerpflichtige ohne Beiträge nach Art. 35 lit. d und e
-StG.
+Fr. 5'800.— für gemeinsam steuerpflichtige Ehegatten, Fr. 2'900.— für übrige Steuerpflichtige und Fr. 600.— für jedes Kind, für das der Steuerpflichtige einen Kinderabzug geltend machen kann. Der Abzug erhöht sich um Fr. 1'000.— für Ehegatten und um Fr. 500.— für übrige Steuerpflichtige ohne Beiträge nach Art. 35 lit. d
+und e StG.
 
 Versicherungsabzug (Art. 35
 Abs. 1 lit. g StG)
@@ -302,9 +302,9 @@ Abs. 1 lit. g StG)
 Art. 12bis2
 1
 
-Die Berechnung des inneren Werts erfolgt grundsätzlich gemäss dem Kreisschreiben Nr. 28 der Schweizerischen Steuerkonferenz vom 28. August 2008. In Fällen, in
-denen der Ertragswert mitberücksichtigt worden ist, wird in der Regel ein Einschlag
-von 20 % auf das Berechnungsergebnis in Abzug gebracht. Damit wird dem allgemeinen Unternehmerrisiko in pauschaler Weise Rechnung getragen.
+Die Berechnung des inneren Werts erfolgt grundsätzlich gemäss dem Kreisschreiben Nr. 28 der Schweizerischen Steuerkonferenz vom 28. August 2008. In Fällen,
+in denen der Ertragswert mitberücksichtigt worden ist, wird in der Regel ein Einschlag von 20 % auf das Berechnungsergebnis in Abzug gebracht. Damit wird dem
+allgemeinen Unternehmerrisiko in pauschaler Weise Rechnung getragen.
 2
 
 Der Einschlag von 20 % wird insbesondere nicht gewährt bei über mehrere Jahre
@@ -323,7 +323,7 @@ ohne Kurswert
 (Art. 42 Abs. 3
 StG)
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 640.011
 
@@ -343,6 +343,7 @@ Steuerbare Leistungen (Art. 81
 StG)
 
 Trinkgelder und Naturalleistungen werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
+Art. 15
 
 Quellensteuerabzug; Tarifarten
 und Tarifgestaltung (Art. 82
@@ -350,14 +351,12 @@ StG)
 
 1
 
-Art. 15
 Der Steuerabzug an der Quelle wird nach Tarifen bemessen für:
 a) ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige;
 b) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige sowie für
 ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige, die zusammen mit eigenen Kindern, die keine Einkommenssteuer entrichten, einen
 Haushalt führen;
-c) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die beide
-hauptberuflich in der Schweiz erwerbstätig sind;
+c) in rechtlich und tatsächlich ungetrennter Ehe lebende Steuerpflichtige, die beide hauptberuflich in der Schweiz erwerbstätig sind;
 d) Steuerpflichtige mit geringfügigen Nebenerwerbseinkünften;
 e) Steuerpflichtige mit Ersatzeinkünften, die die Versicherungseinrichtung nicht
 nach Massgabe des versicherten Verdienstes ausrichtet oder die neben allfälligen Erwerbseinkünften ausgerichtet werden können.
@@ -385,7 +384,7 @@ berücksichtigt oder auf Begehren nachträglich gewährt werden.
 
 1 Abgeändert durch StKB vom 12. September 2006 (Inkrafttreten: 1. Januar 2007).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 7
 
 640.011
@@ -404,6 +403,19 @@ Künstler, Sportler, Referenten
 und 4 StG)
 
 Art. 17bis1
+1
+
+Personen, die im Zeitpunkt des Zuflusses von geldwerten Vorteilen aus gesperrten
+Mitarbeiteroptionen (Art. 20bis Abs. 3 StG) im Ausland wohnhaft sind, werden für
+den geldwerten Vorteil anteilsmässig nach Art. 20bis Abs. 4 StG steuerpflichtig.
+
+Empfänger von
+Mitarbeiterbeteiligungen
+
+2
+
+Die Steuer für Staat, Bezirk und Gemeinde beträgt 18 Prozent des geldwerten Vorteils.
+Art. 17ter2
 Arbeitgeber haben die Beschäftigung von Personen, die nach Art. 80 und 85 StG
 quellensteuerpflichtig sind, der zuständigen Bezugsbehörde innert acht Tagen ab
 Stellenantritt mittels dem hierfür vorgesehenen Formular zu melden
@@ -433,10 +445,6 @@ Art. 20
 
 Die kantonale Steuerverwaltung bezeichnet die Zuständigkeiten in den einzelnen
 Aufgabengebieten, wie Steuerveranlagung, Steuerbezug, Verrechnungssteuer, allgemeine Dienste usw.
-
-Steuerbehörde
-(Art. 120 StG)
-
 2
 
 Die kantonale Steuerverwaltung führt insbesondere:
@@ -445,7 +453,24 @@ a) die notwendigen Register mit den Stammdaten aller Steuerpflichtigen und den
 elektronischen Datenbanken;
 b) führt ein Dossier für jeden Steuerpflichtigen mit den Unterlagen für die Veranlagung;
 c) Listen über die veranlagten und offenen Fälle.
+1 Eingefügt durch StKB vom 5. Februar 2013 (Inkrafttreten: 1. Januar 2013).
+2 Eingefügt durch StKB vom 22. Juni 2010 (Inkrafttreten: 1. Januar 2011). Neue Artikelnummerierung
+durch StKB vom 5. Februar 2013 (Inkrafttreten: 1. Januar 2013).
+
+Steuerbehörde
+(Art. 120 StG)
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+
+640.011
+
+8
+
 Art. 21
+Meldepflicht (Art.
+123 Abs. 2 und 3
+StG)
+
 Der kantonalen Steuerverwaltung sind insbesondere unverzüglich zu melden durch:
 a) die Einwohnerämter: alle Veränderungen im Einwohnerbestand, die Zu- und
 Wegzüge, Berufs-, Ausweis- und Adressänderungen;
@@ -453,55 +478,38 @@ b) die Zivilstandsämter: jede Geburt, Heirat, Scheidung und Todesfall;
 c) die Grundbuchämter: jede Handänderung von Grundstücken unter Beilage des
 Kauf- oder Übernahmevertrages sowie jede Abtrennung, Parzellierung und
 Stockwerkeigentumsbegründung;
-1 Eingefügt durch StKB vom 22. Juni 2010 (Inkrafttreten: 1. Januar 2011).
-
-Meldepflicht (Art.
-123 Abs. 2 und 3
-StG)
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-640.011
-
-d)
-e)
-f)
-g)
-h)
-i)
-
-8
-
-das Schatzungsamt: jede Schätzung von Grundstücken;
-das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister;
-das Amt für Ausländerfragen: alle Bewilligungen, die ausländischen Staatsangehörigen erteilt werden;
-die zuständigen Amtsstellen: alle Bewilligungen, die sie für die Ausübung einer
+d) das Schatzungsamt: jede Schätzung von Grundstücken;
+e) das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister;
+f) das Amt für Ausländerfragen: alle Bewilligungen, die ausländischen Staatsangehörigen erteilt werden;
+g) die zuständigen Amtsstellen: alle Bewilligungen, die sie für die Ausübung einer
 quellensteuerpflichtigen Erwerbstätigkeit erteilen oder bearbeiten;
-die Erbschaftsämter: die Verfügungen von Todes wegen;
-Gerichte und alle Amtsstellen von Staat und Bezirken: Tatsachen, die Anlass
+h) die Erbschaftsämter: die Verfügungen von Todes wegen;
+i) Gerichte und alle Amtsstellen von Staat und Bezirken: Tatsachen, die Anlass
 für die Einleitung eines Nachsteuerverfahrens sein können.
 Art. 22
 
 Rückerstattung
-des Kirchensteueranteils
-(Art.
-148 Abs. 3 StG)
+des
+Kirchensteueranteils
+(Art. 148 Abs. 3
+StG)
 
 Gehört der Steuerpflichtige keiner staatlich anerkannten Kirchgemeinde an, so hat
 ihm die kantonale Steuerverwaltung auf Gesuch hin die Kirchensteuer zurückzuerstatten. Dem Gesuch ist eine Bescheinigung über eine andere Religionszugehörigkeit oder den Austritt aus der bisherigen Kirchgemeinde beizulegen.
-Art. 23
 
 Nachsteuerzins
 (Art. 153 StG)
 
 Auf der Nachsteuer werden ab Fälligkeitstermin der nicht erhobenen Steuern Ausgleichszinsen geschuldet.
 
+Art. 23
+
+Art. 24
 Inventarpflicht
 (Art. 156 StG)
 
 1
 
-Art. 24
 Die Inventarbehörde entscheidet nach dem Tod eines Steuerpflichtigen über:
 a) die Aufnahme eines amtlichen Inventars;
 b) die Einreichung eines Erbeninventars;
@@ -517,20 +525,19 @@ Die Inventarbehörde ergänzt im Bedarfsfall diese Zusammenstellungen.
 Art. 25
 Inventargegenstand
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+9
+
+640.011
+
 1
 
 In das Inventar wird das Vermögen des Erblassers, seines in rechtlich ungetrennter
 Ehe lebenden Ehegatten und der unter seiner elterlichen Sorge stehenden minderjährigen Kinder nach Bestand und Wert am Todestag aufgenommen.
 2
 
-Tatsachen, die für die Veranlagung von Bedeutung sind, werden festgestellt und im
-Inventar vorgemerkt.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-9
-
-640.011
-
+Tatsachen, die für die Veranlagung von Bedeutung sind, werden festgestellt und
+im Inventar vorgemerkt.
 Art. 26
 1
 
@@ -568,15 +575,13 @@ des Nachlasses, die nicht im Inventar verzeichnet sind, so muss er diese innert
 zehn Tagen der Inventarbehörde bekanntgeben.
 4
 
-Der Inventaraufnahme müssen mindestens ein handlungsfähiger Erbe und der gesetzliche Vertreter unmündiger oder entmündigter Erben beiwohnen.
+Der Inventaraufnahme müssen mindestens ein handlungsfähiger Erbe und der
+gesetzliche Vertreter unmündiger oder entmündigter Erben beiwohnen.
 Art. 28
 1
 
 Dritte, die Vermögenswerte des Erblassers verwahrten oder verwalteten oder denen gegenüber der Erblasser geldwerte Rechte oder Ansprüche hatte, sind verpflichtet, den Erben zuhanden der Inventarbehörde auf Verlangen schriftlich alle
 damit zusammenhängenden Auskünfte zu erteilen.
-
-c) Auskunftsund Bescheinigungspflicht
-
 2
 
 Stehen der Erfüllung dieser Auskunftspflicht wichtige Gründe entgegen, kann der
@@ -584,7 +589,17 @@ Dritte die verlangten Angaben direkt der Inventarbehörde machen.
 3
 
 Im Übrigen gelten Art. 136, 137 und 141 StG sinngemäss.
+
+c) Auskunftsund Bescheinigungspflicht
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+
+640.011
+
+10
+
 Art. 29
+Inventarbehörde
 
 1
 
@@ -595,15 +610,6 @@ Inventaraufnahme und bei jeder Siegelung mitwirkt.
 Wird ein zivilrechtliches Inventar aufgenommen, ist die Erbschaftsbehörde (Art. 78
 ff. EG zum ZGB) Inventarbehörde im Sinne des Steuergesetzes. Die von dieser
 erstellten Inventare sind der Steuerverwaltung umgehend zur Kontrolle zuzustellen.
-
-Inventarbehörde
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
-
-640.011
-
-10
-
 Art. 30
 Zinsen und Bezugsuntergrenze
 (Art. 160 StG)
@@ -623,7 +629,7 @@ Inkrafttreten
 Dieser Beschluss tritt nach Annahme durch die Standeskommission am 1. Januar
 2001 in Kraft. Gleichzeitig wird der Standeskommissionsbeschluss vom 23. Dezember 1968 aufgehoben.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 640.011
 
@@ -645,47 +651,47 @@ Endwerte in
 Steuerwertes
 
 Wohnhäuser:
-50
-45
-2
 - auf Gebäude allein
-70
+2
 45
+50
+– auf Gebäude und Land zusammen
 1,5
-– auf Gebäude und Land zusammen
+45
+70
 Geschäftshäuser, Büro- und Ladengebäude
-20
-40
-4
 – auf Gebäude allein
-30
+4
 40
+20
+– auf Gebäude und Land zusammen
 3
-– auf Gebäude und Land zusammen
-Gebäude des Gastgewerbes und der Hotellerie
-20
-35
-6
-– auf Gebäude allein
-30
 40
-4
+30
+Gebäude des Gastgewerbes und der Hotellerie
+– auf Gebäude allein
+6
+35
+20
 – auf Gebäude und Land zusammen
+4
+40
+30
 Fabrik- und Gewerbegebäude, Lagerhäuser,
 Werkstätten, Garagen, Silogebäude
-0
-35
-8
 – auf Gebäude allein
-25
+8
 35
-7
+0
 – auf Gebäude und Land zusammen
+7
+35
+25
 Hochregallager und ähnliche Einrichtungen
 15
 25
-20
 Fahrnisbauten auf fremdem Grund und Boden; 20
+20
 Tank- und Containeranlagen, Wasserleitungen,
 Klima-, Belüftungs- und Kühlanlagen
 Geschäftsmobiliar, mobile Werkstatt- und
@@ -696,23 +702,24 @@ Apparate, Maschinen; Transportmittel ohne
 30
 0*
 Motor
+Motor- und Elektrofahrzeuge; Maschinen, die
 40
 0*
-Motor- und Elektrofahrzeuge; Maschinen, die
 erschwerten Bedingungen ausgesetzt sind;
-Büromaschinen; EDV-Anlagen (Hard- und Softare); immatrielle Werte (Patente, Verlags-,
+Büromaschinen; EDV-Anlagen (Hard- und
+Softare); immatrielle Werte (Patente, Verlags-,
 Konzessions-, Lizenzrechte, Goodwill); Sicherheitseinrichtungen, elektronische Mess- und
 Prüfgeräte
+Werkzeuge, Werkgeschirr, Geräte, Gebinde,
 45
 0*
-Werkzeuge, Werkgeschirr, Geräte, Gebinde,
 Gerüstmaterial, Paletten; Geschirr- und Wäsche im Gastgewerbe
 * Entsprechende Investitionen können ohne Ausgleichszuschlag sofort abgeschrieben werden.
 Der höhere Abschreibungssatz für Gebäude allein setzt voraus, dass Gebäude und
 Land von Beginn an separat bilanziert werden. Auf dem Land können in diesem Fall
 steuerlich keine Abschreibungen vorgenommen werden.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 640.011
 
