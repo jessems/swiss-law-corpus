@@ -3,229 +3,172 @@ jurisdiction: "NW"
 number: "232.2"
 title: "Gesetz über die Harmonisierung amtlicher Register"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/69027/de"
+version: "2013-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/232.2/versions/1550/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13483"
-format: "pdf"
+format: "lexwork"
 ---
 
-232.2 Gesetz über die Harmonisierung amtlicher Register (Kantonales
-Registerharmonisierungsgesetz, kRHG)
-vom 16. September 2009 1
+232.2
+
+Gesetz<br>über die Harmonisierung amtlicher Register
+
+(Kantonales Registerharmonisierungsgesetz, kRHG)
+
+vom 16.09.2009 (Stand 01.01.2013)
+
 Der Landrat von Nidwalden,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 23. Juni 2006 über die
-Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG)
-2 , Art. 50e Abs. 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung
-(AHVG) 3 sowie Art. 8 des Bundesgesetzes vom 22. Juni 2007 über die Volkszählung (Volkszählungsgesetz) 4 ,
+
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 23. Juni 2006 über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz, RHG)[^1], Art. 50e Abs. 3 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG)[^2] sowie Art. 8 des Bundesgesetzes vom 22. Juni 2007 über die Volkszählung (Volkszählungsgesetz)[^3],
+
 beschliesst:
-I.
 
-ALLGEMEINE BESTIMMUNGEN, ORGANISATION
+# 1 Allgemeine Bestimmungen, Organisation
 
-Art. 1
+###### Art. 1 Zweck, Geltungsbereich
 
-Zweck, Geltungsbereich
+<sup>1</sup> Dieses Gesetz bezweckt die Vereinfachung der Datenerhebung für die Statistik und des Austauschs von Personendaten zwischen den Registern.
 
-1 Dieses Gesetz bezweckt die Vereinfachung der Datenerhebung für die Statistik und des Austauschs von
-Personendaten zwischen den Registern.
-2 Es gilt für die Register gemäss Art. 2 RHG 2 sowie für die weiteren durch die Gesetzgebung oder vom
+<sup>2</sup> Es gilt für die Register gemäss Art. 2 RHG[^4] sowie für die weiteren durch die Gesetzgebung oder vom Regierungsrat bezeichneten amtlichen kantonalen und kommunalen Register.
 
-Regierungsrat bezeichneten amtlichen kantonalen und kommunalen Register.
-Art. 2
+###### Art. 2 Organisation 1. Regierungsrat
 
-Organisation
-1. Regierungsrat
+<sup>1</sup> Der Regierungsrat kann im Zusammenhang mit einer eidgenössischen Volkszählung beim Bund eine Aufstockung der Strukturerhebung und der thematischen Stichprobenerhebungen bestellen (Art. 8 Volkszählungsgesetz[^5]).
 
-1 Der Regierungsrat kann im Zusammenhang mit einer eidgenössischen Volkszählung beim Bund eine Aufstockung
-der Strukturerhebung und der thematischen Stichprobenerhebungen bestellen (Art. 8 Volkszählungsgesetz 4 ).
+###### Art. 3 2. Direktion
 
-Art. 3
+<sup>1</sup> Die Direktion vollzieht die Gesetzgebungen über die Registerharmonisierung und die Volkszählung, soweit Aufgaben nicht ausdrücklich einer anderen Instanz übertragen sind. Sie ist insbesondere zuständig für:
 
-2. Direktion
+- 1. die Datenlieferung an den Bund;
+- 2. die Koordination, Durchführung und Qualitätskontrolle der Harmonisierung der Register als zuständige Amtsstelle gemäss Art. 9 RHG[^6];
+- 3. die Bestimmung der Daten, auf welche die Berechtigten gemäss Art. 7 elektronisch zugreifen dürfen.
 
-Die Direktion vollzieht die Gesetzgebungen über die Registerharmonisierung und die Volkszählung, soweit Aufgaben
-nicht ausdrücklich einer anderen Instanz übertragen sind. Sie ist insbesondere zuständig für:
-1.
+###### Art. 4 3. Gemeinden
 
-die Datenlieferung an den Bund;
+<sup>1</sup> Die politischen Gemeinden führen die gemäss der Gesetzgebung vorgeschriebenen Register elektronisch.
 
-2.
+<sup>2</sup> Sie übermitteln die Daten ihrer Register an die kantonale Datenplattform und aktualisieren diese.
 
-die Koordination, Durchführung und Qualitätskontrolle der Harmonisierung der Register als zuständige Amtsstelle
-gemäss Art. 9 RHG 2 ;
+<sup>3</sup> Der Regierungsrat legt fest, welche Software für die Führung von Registern, die gestützt auf Bundesrecht oder kantonales Recht geführt werden, durch die Gemeinden zu verwenden ist.
 
-3.
+# 2 Kantonale Datenplattform
 
-die Bestimmung der Daten, auf welche die Berechtigten gemäss Art. 7 elektronisch zugreifen dürfen.
+###### Art. 5 Führung, Zweck
 
-Art. 4
+<sup>1</sup> Der Kanton führt eine kantonale Datenplattform (DPF) als zentrale Verwaltung der Personen-, Gebäude- und Wohnungsinformationen.
 
-3. Gemeinden
+<sup>2</sup> Die kantonale Datenplattform dient allen Zugriffsberechtigten als zentrale Datei im Abruf- oder Meldeverfahren sowie zu statistischen Zwecken.
 
-1 Die politischen Gemeinden führen die gemäss der Gesetzgebung vorgeschriebenen Register elektronisch.
-2 Sie übermitteln die Daten ihrer Register an die kantonale Datenplattform und aktualisieren diese.
-3 Der Regierungsrat legt fest, welche Software für die Führung von Registern, die gestützt auf Bundesrecht oder
-kantonales Recht geführt werden, durch die Gemeinden zu verwenden ist.
+<sup>3</sup> Der Regierungsrat kann die Führung der kantonalen Datenplattform Dritten übertragen.
 
-II.
+###### Art. 6 Inhalt
 
-KANTONALE DATENPLATTFORM
+<sup>1</sup> In der kantonalen Datenplattform werden die Daten der natürlichen und juristischen Personen mit ihren Zusatzdaten sowie die Gebäude- und Wohnungsdaten verwaltet und gespeichert.
 
-Art. 5
+<sup>2</sup> Der Eintrag einer natürlichen Person enthält die Daten gemäss Art. 6 RHG[^7] sowie:
 
-Führung, Zweck
+- 1. die DPF-Nummer
+- 2. Sperrvermerke nach Art. 15 des kantonalen Datenschutzgesetzes (kDSG)[^8];
+- 3. einen Personenidentifikator des Ehegatten oder der eingetragenen Partnerin beziehungsweise des eingetragenen Partners;
+- 4. \* bei Personen, die unter Beistandschaft oder Vormundschaft stehen, einen Personenidentifikator der dafür zuständigen Person.
 
-1 Der Kanton führt eine kantonale Datenplattform (DPF) als zentrale Verwaltung der Personen-, Gebäude- und
-Wohnungsinformationen.
-2 Die kantonale Datenplattform dient allen Zugriffsberechtigten als zentrale Datei im Abruf- oder Meldeverfahren sowie
-zu statistischen Zwecken.
-3 Der Regierungsrat kann die Führung der kantonalen Datenplattform Dritten übertragen.
+<sup>3</sup> Der Eintrag einer juristischen Person enthält folgende Daten, soweit sie vorliegen:
 
-Art. 6
+- 1. Firma und Adresse,
+- 2. bundesrechtlich vorgesehene Personenidentifikatoren oder Unternehmensnummern.
 
-Inhalt
+<sup>4</sup> Der Regierungsrat kann die Aufnahme weiterer Daten vorschreiben.
 
-1 In der kantonalen Datenplattform werden die Daten der natürlichen und juristischen Personen mit ihren Zusatzdaten
-sowie die Gebäude- und Wohnungsdaten verwaltet und gespeichert.
-2 Der Eintrag einer natürlichen Person enthält die Daten gemäss Art. 6 RHG 2 sowie:
+###### Art. 7 Zugriff
 
-1.
+<sup>1</sup> Die kantonalen Stellen, die Gemeinden und die mit der Erfüllung staatlicher Aufgaben betrauten Dritten haben im Abrufverfahren elektronischen Zugriff auf jene Daten der kantonalen Datenplattform, die zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich sind.
 
-die DPF-Nummer
+<sup>2</sup> Die Daten stehen allen Zugriffsberechtigten unentgeltlich zur Verfügung.
 
-2.
+<sup>3</sup> Die Direktion entscheidet im Einzelfall, wer auf welche Daten elektronischen Zugriff hat.
 
-Sperrvermerke nach Art. 15 des kantonalen Datenschutzgesetzes (kDSG) 5 ;
+###### Art. 8 Datenführung und ‑vernichtung
 
-3.
+<sup>1</sup> Die für die Führung eines Registers zuständige Instanz hat alle die Datenführung betreffenden Mutationen unverzüglich auf die kantonale Datenplattform zu übertragen.
 
-einen Personenidentifikator des Ehegatten oder der eingetragenen Partnerin beziehungsweise des eingetragenen
-Partners;
+<sup>2</sup> Die Übertragung hat ausschliesslich auf dem Weg der Datenlieferung in verschlüsselter elektronischer Form zu erfolgen.
 
-4.
+<sup>3</sup> Die Übertragung auf die kantonale Datenplattform entbindet die zuständigen Instanzen nicht von einer allfälligen Verpflichtung zur Führung oder Aufbewahrung von Daten in anderen Datensammlungen.
 
-von Personen, die unter Vormundschaft, Beiratschaft oder Beistandschaft stehen, einen Personenidentifikator der
-dafür zuständigen Person.
-3 Der Eintrag einer juristischen Person enthält folgende Daten, soweit sie vorliegen:
+###### Art. 9 Datenschutz
 
-1.
+<sup>1</sup> Für die Bearbeitung von Daten gelten die Vorschriften des kDSG[^9].
 
-Firma und Adresse,
+# 3 Besondere Register
 
-2.
+###### Art. 10 Gebäude- und Wohnungsregister, Strassenverzeichnis
 
-bundesrechtlich vorgesehene Personenidentifikatoren oder Unternehmensnummern.
-4 Der Regierungsrat kann die Aufnahme weiterer Daten vorschreiben.
+<sup>1</sup> Die Gemeinden führen ein gemäss den Vorgaben des Bundes und der Direktion anerkanntes kantonales Gebäude- und Wohnungsregister mit einem Verzeichnis aller Strassennamen.
 
-Art. 7
+<sup>2</sup> Im kantonalen Gebäuderegister werden Gebäude mit und ohne Wohnnutzung, provisorische Unterkünfte sowie Sonderbauten gemäss den Definitionen und Anforderungen des Merkmalkataloges des eidgenössischen Gebäude- und Wohnungsregisters geführt.
 
-Zugriff
+<sup>3</sup> Der Regierungsrat kann die Führung zusätzlicher Merkmale vorschreiben.
 
-1 Die kantonalen Stellen, die Gemeinden und die mit der Erfüllung staatlicher Aufgaben betrauten Dritten haben im
-Abrufverfahren elektronischen Zugriff auf jene Daten der kantonalen Datenplattform, die zur Erfüllung ihrer gesetzlichen
-Aufgaben erforderlich sind.
-2 Die Daten stehen allen Zugriffsberechtigten unentgeltlich zur Verfügung.
-3 Die Direktion entscheidet im Einzelfall, wer auf welche Daten elektronischen Zugriff hat.
+###### Art. 11 Versichertennummer gemäss AHVG[^10]
 
-Art. 8
+<sup>1</sup> Die erstmalige und umfassende Zuweisung und Bekanntgabe der Versichertennummer gemäss Art. 50e AHVG[^11] ist von den registerführenden Stellen gemäss Art. 2 Abs. 2 RHG[^12] zu verlangen.
 
-Datenführung und -vernichtung
+<sup>2</sup> Die mit dem Vollzug von kantonalem Recht betrauten Instanzen dürfen zur Erfüllung ihrer Aufgaben die Versichertennummer gemäss AHVG aufgabenbezogen systematisch verwenden. Sie darf gespeichert werden, soweit sie zur Erfüllung der gesetzlichen Aufgaben erforderlich ist.
 
-1 Die für die Führung eines Registers zuständige Instanz hat alle die Datenführung betreffenden Mutationen
-unverzüglich auf die kantonale Datenplattform zu übertragen.
-2 Die Übertragung hat ausschliesslich auf dem Weg der Datenlieferung in verschlüsselter elektronischer Form zu
-erfolgen.
-3 Die Übertragung auf die kantonale Datenplattform entbindet die zuständigen Instanzen nicht von einer allfälligen
-Verpflichtung zur Führung oder Aufbewahrung von Daten in anderen Datensammlungen.
+# 4 Finanzierung
 
-Art. 9
+###### Art. 12 Grundsatz
 
-Datenschutz
+<sup>1</sup> Der Kanton und die Gemeinden tragen die in ihrem Zuständigkeitsbereich anfallenden Kosten.
 
-1 Für die Bearbeitung von Daten gelten die Vorschriften des kDSG 5 .
+<sup>2</sup> Der Regierungsrat erlässt die erforderlichen Bestimmungen über die Abgeltung der Gemeinden für die Ein- und Nachführung der Gebäude- und Wohnungsidentifikatoren aus dem Beitrag des Bundes an die Registerführung der Kantone.
 
-III.
+###### Art. 13 Besondere Kosten
 
-BESONDERE REGISTER
+<sup>1</sup> Der Kanton trägt die Kosten für eine Aufstockung der Strukturerhebung und der thematischen Stichprobenerhebungen im Rahmen der Volkszählungen.
 
-Art. 10
+<sup>2</sup> Die Kosten für die Einrichtung und den Betrieb sowie für die Erweiterung der kantonalen Datenplattform gehen je zur Hälfte zu Lasten des Kantons und der Gemeinden.
 
-Gebäude- und Wohnungsregister, Strassenverzeichnis
+# 5 Schlussbestimmungen
 
-1 Die Gemeinden führen ein gemäss den Vorgaben des Bundes und der Direktion anerkanntes kantonales Gebäudeund Wohnungsregister mit einem Verzeichnis aller Strassennamen.
-2 Im kantonalen Gebäuderegister werden Gebäude mit und ohne Wohnnutzung, provisorische Unterkünfte sowie
-Sonderbauten gemäss den Definitionen und Anforderungen des Merkmalkataloges des eidgenössischen Gebäude- und
-Wohnungsregisters geführt.
-3 Der Regierungsrat kann die Führung zusätzlicher Merkmale vorschreiben.
+###### Art. 14 Vollzug
 
-Art. 11
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-Versichertennummer gemäss AHVG 3
+###### Art. 15 Inkrafttreten
 
-1 Die erstmalige und umfassende Zuweisung und Bekanntgabe der Versichertennummer gemäss Art. 50e AHVG 3 ist
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-von den registerführenden Stellen gemäss Art. 2 Abs. 2 RHG 2 zu verlangen.
-2 Die mit dem Vollzug von kantonalem Recht betrauten Instanzen dürfen zur Erfüllung ihrer Aufgaben die
-Versichertennummer gemäss AHVG aufgabenbezogen systematisch verwenden. Sie darf gespeichert werden, soweit
-sie zur Erfüllung der gesetzlichen Aufgaben erforderlich ist.
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^13] fest.
 
-IV.
+<sup>3</sup> Dieses Gesetz ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
 
-FINANZIERUNG
+A 2009, 1663; A 2010, 71
 
-Art. 12
+# Änderungstabelle - Nach Beschluss
 
-Grundsatz
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.09.2009 | 01.03.2010 | Erlass | Erstfassung | A 2009, 1663; A 2010, 71 |
+| 14.12.2011 | 01.01.2013 | Art. 6 Abs. 2, 4. | geändert | A 2011, 1743; A 2012, 558 |
 
-1 Der Kanton und die Gemeinden tragen die in ihrem Zuständigkeitsbereich anfallenden Kosten.
+# Änderungstabelle - Nach Artikel
 
-2 Der Regierungsrat erlässt die erforderlichen Bestimmungen über die Abgeltung der Gemeinden für die Ein- und
-Nachführung der Gebäude- und Wohnungsidentifikatoren aus dem Beitrag des Bundes an die Registerführung der
-Kantone.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.09.2009 | 01.03.2010 | Erstfassung | A 2009, 1663; A 2010, 71 |
+| Art. 6 Abs. 2, 4. | 14.12.2011 | 01.01.2013 | geändert | A 2011, 1743; A 2012, 558 |
 
-Art. 13
-
-Besondere Kosten
-
-1 Der Kanton trägt die Kosten für eine Aufstockung der Strukturerhebung und der thematischen
-Stichprobenerhebungen im Rahmen der Volkszählungen.
-2 Die Kosten für die Einrichtung und den Betrieb sowie für die Erweiterung der kantonalen Datenplattform gehen je zur
-Hälfte zu Lasten des Kantons und der Gemeinden.
-
-V.
-
-SCHLUSSBESTIMMUNGEN
-
-Art. 14
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 15
-
-Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens 1 fest.
-3 Dieses Gesetz ist dem Eidgenössischen Departement des Innern zur Kenntnis zu bringen.
-
-Endnoten
-1
-
-A 2009, 1663, A 2010, 71; Datum des Inkrafttretens: 1. März 2010
-
-2
-
-SR 431.02
-
-3
-
-SR 831.10
-
-4
-
-SR 431.112
-
-5
-
-NG 232.1
+[^1]: SR 431.02
+[^2]: SR 831.10
+[^3]: SR 431.112
+[^4]: SR 431.02
+[^5]: SR 431.112
+[^6]: SR 431.02
+[^7]: SR 431.02
+[^8]: NG 232.1
+[^9]: NG 232.1
+[^10]: SR 831.10
+[^11]: SR 831.10
+[^12]: SR 431.02
+[^13]: Datum des Inkrafttretens: 1. März 2010
