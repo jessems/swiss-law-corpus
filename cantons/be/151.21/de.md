@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.21"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128764/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/128767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22934"
 format: "pdf"
 ---
@@ -673,9 +673,11 @@ Beratung der Gesuche um Straferlass und um strafrechtliche Verfolgung,
 
 f
 
-Beschlussfassung, vorbehältlich des Zugsrechts des Grossen Rates, über die Bildung,
-Aufhebung oder Gebietsveränderung von Gemeinden nach den Vorschriften der
-Gemeindegesetzgebung,
+Vorberatung von Geschäften betreffend die Bildung, die Aufhebung, die Veränderung des
+Gebiets oder den Zusammenschluss von Gemeinden, wenn sich der Regierungsrat dagegen
+ausgesprochen hat, sowie von Geschäften betreffend die Anordnung von
+Gemeindezusammenschlüssen gemäss Artikel 108 Absatz 3 der Kantonsverfassung, [Fassung
+vom 23. 9. 2012]
 
 g
 
@@ -720,8 +722,8 @@ oder den Präsidenten auf Vorschlag der Fraktionen.
 
 Rates. Die Durchführung rechtlich geordneter Verfahren hindert sie nicht.
 Art. 26
-Verfahren
 
+Verfahren
 1 Die Untersuchungskommission bestimmt die für ihre Ermittlung erforderlichen verfahrensmässigen und
 
 personellen Vorkehren.
@@ -1641,3 +1643,5 @@ III.
 1. Diese Änderung tritt vorbehältlich Ziffer 2 am 1. Juni 2010 in Kraft.
 2. Die Artikel 23, 35, 37 und 68f GRG treten gleichzeitig mit dem Gesetz vom 11. Juni 2009 über die
 Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG) in Kraft [1. 1. 2011].
+23.9.2012 G
+Gemeindegesetz, BAG 12–83 (II.), in Kraft am 1. 1. 2013
