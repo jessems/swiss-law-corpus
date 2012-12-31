@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordinanza del 9 novembre 2005 sulla sorveglianza delle imprese di assicurazione private (Ordinanza sulla sorveglianza, OS)"
 short: "OS"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20090101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla sorveglianza delle imprese di assicurazione private
 (Ordinanza sulla sorveglianza, OS)
-del 9 novembre 2005 (Stato 1° gennaio 2009)
+del 9 novembre 2005 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge del 17 dicembre 20041 sulla sorveglianza degli assicuratori (LSA);
@@ -141,11 +141,9 @@ dell’impresa di assicurazione assuntrice e dagli abusi.
 
 2
 
-Nuovo testo giusta il n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-Nuova espressione giusta il n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.161). Di detta modifica è tenuto conto in
-tutto il presente testo.
+Nuovo testo giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+Nuova espr. giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta modifica è tenuto conto in tutto il
+presente testo.
 
 Ordinanza sulla sorveglianza
 
@@ -355,7 +353,8 @@ f.
 
 40 000 franchi per i rami assicurativi B9 e B17.
 
-Nuovo testo giusta il n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
+Nuovo testo giusta il n. II 11 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
+1° set. 2007 (RU 2007 3989).
 
 5
 
@@ -492,8 +491,7 @@ in funzione dei rischi cui è esposta l’impresa di assicurazione (capitale pre
 
 9
 
-Nuovo testo giusta il n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+Nuovo testo giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 7
 
@@ -1900,8 +1898,7 @@ adempiono le condizioni di cui all’articolo 87.
 
 Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
 RS 951.31
-Nuovo testo giusta il n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+Nuovo testo giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 Ordinanza sulla sorveglianza
 
@@ -2435,8 +2432,8 @@ Ordinanza sulla sorveglianza
 
 961.011
 
-Capitolo 5:14 ...
-Art. 112 a 116
+Capitolo 5: ...
+Art. 112 a 11614
 
 Capitolo 6: Ulteriori principi per l’esercizio dell’attività assicurativa
 Art. 117
@@ -2484,8 +2481,8 @@ stipulante non può superare la somma dei futuri premi.
 
 14
 
-Abrogato dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
+Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
 
 35
 
@@ -3297,7 +3294,8 @@ Art. 159
 
 Assicurazione di bambini
 
-Per l’assicurazione individuale o collettiva contro gli infortuni dei bambini l’articolo 131 si applica per analogia.
+Per l’assicurazione individuale o collettiva contro gli infortuni dei bambini
+l’articolo 131 si applica per analogia.
 47
 
 961.011
@@ -3390,7 +3388,8 @@ contenere una clausola secondo la quale la FINMA può controllare il trattamento
 b.
 
 prevedere che l’assicurato possa far valere le pretese risultanti dal contratto
-d’assicurazione della protezione giuridica unicamente nei confronti dell’impresa di gestione dei sinistri.
+d’assicurazione della protezione giuridica unicamente nei confronti
+dell’impresa di gestione dei sinistri.
 
 2 In caso di conflitto d’interessi, l’impresa di assicurazione non può impartire istru-
 
@@ -4282,8 +4281,7 @@ deve essere sottoposta per approvazione alla FINMA.
 
 20
 
-Nuova espressione giusta il n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.161).
+Nuova espr. giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 61
 
@@ -4320,28 +4318,28 @@ b.
 escludere determinate imprese dal calcolo del margine di solvibilità richiesto, per quanto la loro inclusione sia inopportuna o fuorviante.
 
 Titolo nono: ...
-Capitolo 1:21 ...
-Art. 207 e 208
+Art. 207 e 20821
+Art. 209 a 21422
 
-Capitolo 2:22 …
-Art. 209 a 214
+Titolo decimo: ...
+Art. 21523
 
 21
 22
+23
 
 62
 
-Abrogato dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
-Abrogato dall’art. 38 cpv. 2 dell’O del 15 ott. 2008 sugli emolumenti e sulle tasse della
-FINMA, con effetto dal 1° gen 2009 (RS 956.122).
+Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
+Abrogati dall’art. 38 cpv. 2 dell’O del 15 ott. 2008 sugli emolumenti e sulle tasse della
+FINMA, con effetto dal 1° gen 2009 (RU 2008 5343).
+Abrogato dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
 
 Ordinanza sulla sorveglianza
 
 961.011
-
-Titolo decimo:23 ...
-Art. 215
 
 Titolo undicesimo: Disposizioni transitorie e finali
 Art. 216
@@ -4376,25 +4374,31 @@ distribuzione delle eccedenze secondo l’articolo 130. L’aggiunta deve essere
 che, all’entrata in vigore, includono un’indennità di decesso nelle assicurazioni a
 prestazioni limitate in caso d’infortunio, malattia e invalidità, come l’assicurazione
 connessa con l’abbonamento a un periodico, possono continuare a offrire questa
-23
+indennità di decesso solo fino alla scadenza del contratto o fino alla sopravvenienza
+dell’evento assicurato. Per le casse malati riconosciute è fatto salvo l’articolo 14
+dell’ordinanza del 27 giugno 199529 sull’assicurazione malattie.
+11 a 15 ...30
 24
 25
 26
 27
 28
+29
+30
 
-Abrogato dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
-Abrogati dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
-Abrogate dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
-Abrogate dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
-Abrogato dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
-Abrogati dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
+Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
+Abrogate dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
+Abrogate dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
+Abrogato dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
+Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
+RS 832.102
+Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
 
 63
 
@@ -4402,10 +4406,6 @@ effetto dal 1° gen. 2009 (RS 956.161).
 
 Assicurazione privata
 
-indennità di decesso solo fino alla scadenza del contratto o fino alla sopravvenienza
-dell’evento assicurato. Per le casse malati riconosciute è fatto salvo l’articolo 14
-dell’ordinanza del 27 giugno 199529 sull’assicurazione malattie.
-11 a 15 ...30
 16 Gli articoli 175 e 176 si applicano a tutti i contratti d’assicurazione in corso dal
 momento dell’entrata in vigore della presente modifica del 18 ottobre 2006 e a tutti
 quelli conclusi dopo questa data.31
@@ -4417,8 +4417,6 @@ Diritto previgente: abrogazione
 
 I seguenti atti sono abrogati:
 
-29
-30
 31
 32
 
@@ -4429,6 +4427,8 @@ I seguenti atti sono abrogati:
 37
 38
 39
+40
+41
 
 64
 
@@ -4466,26 +4466,6 @@ dei compratori e della clientela;
 Ordinanza del 18 novembre 199239 concernente l’assicurazione della tutela
 giudiziaria (Protezione giuridica);
 
-RS 832.102
-Abrogati dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
-Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4425).
-Introdotto dal n. II 11 dell’ all. all’O del 22 ago. 2007 sui revisori (RS 221.302.3).
-Abrogato dal n. 11 dell'all. all'O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
-[RU 1978 1856, 1985 885, 1986 689 art. 6, 1988 116 n. II cpv. 1 lett. c]
-[RU 1998 84]
-[CS 10 305; RU 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
-1993 2614 3219, 1995 3867 all. n. 7, 1996 2243 n. I 38, 1998 84 all. n. 1, 1999 3671]
-[RU 1976 239]
-[RU 1980 53]
-[RU 1955 1014]
-[RU 1992 2355]
-
-Ordinanza sulla sorveglianza
-
-961.011
-
 8.
 
 Ordinanza del 18 novembre 199240 concernente l’assicurazione contro i
@@ -4495,6 +4475,25 @@ danni causati dagli elementi naturali;
 
 Ordinanza del 29 novembre 199341 sull’assicurazione diretta sulla vita
 (Ordinanza sull’assicurazione vita, OAssV);
+
+Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4425).
+Introdotto dal n. II 11 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989).
+Abrogato dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+[RU 1978 1856, 1985 885, 1986 689 art. 6, 1988 116 n. II cpv. 1 lett. c]
+[RU 1998 84]
+[CS 10 305; RU 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
+1993 2614 3219, 1995 3867 all. n. 7, 1996 2243 n. I 38, 1998 84 all. n. 1, 1999 3671]
+[RU 1976 239]
+[RU 1980 53]
+[RU 1955 1014]
+[RU 1992 2355]
+[RU 1992 2359, 1995 1063, 2000 24]
+[RU 1993 3230, 1996 2243 n. I 39, 1998 84 all. n. 2, 2003 4991, 2004 1615, 2005 2387]
+
+Ordinanza sulla sorveglianza
+
+961.011
 
 10. Ordinanza dell’8 settembre 199342 sull’assicurazione diretta diversa
 dall’assicurazione sulla vita (Ordinanza sull’assicurazione contro i danni,
@@ -4507,13 +4506,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-40
-41
 42
 43
 
-[RU 1992 2359, 1995 1063, 2000 24]
-[RU 1993 3230, 1996 2243 n. I 39, 1998 84 all. n. 2, 2003 4991, 2004 1615, 2005 2387]
 [RU 1993 2620, 1995 5690, 1998 84 all. n. 3, 2001 1286 n. II, 2003 4999, 2005 2389]
 [RU 1992 2380]
 
@@ -4816,7 +4811,7 @@ distribuzione costante le formule (2) e (4) coincidono.
 Ordinanza sulla sorveglianza
 
 961.011
-Allegato 3
+Allegato 344
 
 Valutazione conforme al mercato
 1.
@@ -4866,14 +4861,18 @@ valore di stima (Best-Estimate) degli impegni e dall’importo minimo secondo
 l’articolo 42 capoverso 4.
 2 Il Best-Estimate degli impegni è il valore atteso dei flussi di pagamenti futuri
 
-assicurati per contratto scontano con la curva di rendimento senza rischio (prestiti
-della Confederazione), tenendo conto dei seguenti principi:
+assicurati per contratto scontati con una curva di rendimento senza rischio, tenendo
+conto dei seguenti principi:
 a.
+
+44
 
 Completezza: vengono valutati tutti gli impegni, in particolare opzioni e
 garanzie implicite ed esplicite; al riguardo va osservato:
 1. le opzioni finanziarie devono essere valutate secondo metodi attuariali
 riconosciuti, tenendo conto delle peculiarità delle opzioni quali la durata o il comportamento dell’assicurato.
+
+Aggiornato dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7263).
 
 71
 
@@ -4902,9 +4901,6 @@ devono essere adeguatamente considerate.
 
 In caso di danni di cui non si conosce ancora l’entità deve essere costituita
 una riserva che ammonta al valore atteso del danno. Per danni già sopravvenuti ma non ancora annunciati (IBNyR) bisogna costituire una riserva adeguata.
-
-72
-
 b.
 
 Principio Best Estimate: la valutazione non comprende margini impliciti o
@@ -4921,3 +4917,10 @@ d.
 
 Trasparenza: i modelli, i parametri e gli scostamenti da basi riconosciute
 devono essere spiegati esplicitamente e presentati alla FINMA.
+
+3 Durante una fase straordinaria di bassi tassi d’interesse, per lo sconto di impegni
+
+esistenti la FINMA può autorizzare anche curve di rendimento a rischio, tenendo
+conto dei principi di cui al capoverso 2.
+
+72
