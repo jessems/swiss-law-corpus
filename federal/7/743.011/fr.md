@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/14"
 title: "Ordonnance du 21 décembre 2006 sur les installations à câbles transportant des personnes (Ordonnance sur les installations à câbles, OICa)"
 short: "OICa"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20100701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/14/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-14-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les installations à câbles transportant des personnes
 (Ordonnance sur les installations à câbles, OICa)
-du 21 décembre 2006 (Etat le 1er juillet 2010)
+du 21 décembre 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 26 de la loi fédérale du 23 juin 2006 sur les installations à câbles
@@ -108,7 +108,7 @@ Art. 4
 
 Installations soumises à autorisation cantonale
 
-1 ...5
+1 …5
 2 Une autorisation cantonale est nécessaire pour les téléskis et les petites installations
 
 à câbles, ainsi que pour les installations qui ne servent pas au transport régulier et
@@ -135,7 +135,7 @@ CE sur les installations à câbles6, les cantons peuvent édicter des dispositi
 2
 
 JO L 106 du 3.5.2000, p. 21 à 48
-Abrogé par l'art. 83 de l'O du 4 nov. 2009 sur le transport de voyageurs, avec effet au
+Abrogé par l’art. 83 de l’O du 4 nov. 2009 sur le transport de voyageurs, avec effet au
 1er janv. 2010 (RO 2009 6027).
 JO L 106 du 3.5.2000, p. 21 à 48
 
@@ -969,27 +969,22 @@ en danger l’exploitation ou d’autres voyageurs ne doivent pas être transpor
 13
 
 743.011
-Art. 49
+Art. 4914
 
 Installations à câbles
 
 Transport de marchandises dangereuses
 
-1 Les dispositions de l’ordonnance du 3 décembre 1996 relative au transport des
+Le transport des marchandises dangereuses est régi par les dispositions:
+a.
 
-marchandises dangereuses par chemin de fer (RSD)14 s’appliquent à l’acheminement
-des marchandises dangereuses.
-2 L’autorité qui délivre l’autorisation est l’autorité compétente au sens du Règlement
-concernant le transport international ferroviaire des marchandises dangereuses
-(RID)15.
-3 Elle peut autoriser des transports de marchandises dangereuses comprenant des
+de l’ordonnance du 31 octobre 2012 sur les contenants de marchandises
+dangereuses15; et
 
-emballages conformes à l’annexe A, partie 6, de l’accord européen du 30 septembre
-1957 relatif au transport international des marchandises dangereuses par route
-(ADR)16.
-4 L’Inspection fédérale des matières dangereuses est compétente pour les homologa-
+b.
 
-tions, ainsi que pour les contrôles initiaux et périodiques des emballages.
+de l’ordonnance du 31 octobre 2012 sur le transport de marchandises dangereuses par chemin de fer et par installation à câbles16.
+
 Art. 50
 
 Obligation d’enregistrement
@@ -1030,22 +1025,6 @@ Planification de la maintenance et du renouvellement
 1 L’entreprise de transport à câbles planifie comment la sécurité de l’installation et
 
 de ses éléments sera garantie pendant la durée d’exploitation prévue.
-
-14
-15
-16
-
-14
-
-RS 742.401.6
-Annexe I à la conv. du 9 mai 1980 relative aux transports internationaux ferroviaires,
-COTIF (RS 0.742.403.1).
-RS 0.741.621
-
-743.011
-
-Ordonnance
-
 2 L’évaluation des différents éléments de l’installation doit se faire compte tenu du
 
 système global.
@@ -1059,6 +1038,23 @@ Contrôles
 Les entreprises de transport à câbles veillent à ce que les contrôles ordonnés dans les
 prescriptions d’exploitation soient effectués dans les délais et selon les règles de
 l’art.
+14
+
+15
+16
+
+14
+
+Nouvelle teneur selon le ch. II 2 de l’annexe 3 à l’O du 31 oct. 2012 sur le transport de
+marchandises dangereuses par chemin de fer et par installation à câbles, en vigueur depuis
+le 1er janv. 2013 (RO 2012 6541).
+RS 930.111.4
+RS 742.412
+
+743.011
+
+Ordonnance
+
 Art. 54
 
 Recours à des tiers
@@ -1093,12 +1089,6 @@ demande de démantèlement de l’installation.
 3 L’autorité qui délivre l’autorisation ordonne dans quelle mesure l’état initial doit
 être rétabli.
 
-15
-
-743.011
-
-Installations à câbles
-
 Chapitre 4
 Section 1
 
@@ -1118,6 +1108,13 @@ L’autorité de surveillance détermine l’ampleur de la documentation à pré
 
 ment à l’autorité de surveillance leurs propres nouvelles connaissances susceptibles
 d’influer sur la sécurité de l’installation.
+
+15
+
+743.011
+
+Installations à câbles
+
 4 Pour le reste, l’ordonnance du 28 juin 2000 sur les enquêtes en cas d’accidents des
 
 transports publics17 est applicable sur les installations à câbles au bénéfice d’une
@@ -1166,11 +1163,6 @@ Comptabilité
 1 Au terme de chaque exercice, l’entreprise de transport à câbles doit présenter à
 
 l’autorité de surveillance:
-
-17
-
-16
-
 a.
 
 le compte d’exploitation;
@@ -1183,11 +1175,6 @@ c.
 
 les comptes des immobilisations et des amortissements ou le tableau des
 immobilisations corporelles.
-RS 742.161
-
-743.011
-
-Ordonnance
 
 2 Au début de son activité, elle doit présenter à l’autorité de surveillance les docu-
 
@@ -1198,6 +1185,22 @@ l’art. 49 de la loi fédérale du 20 décembre 1957 sur les chemins de fer (LC
 des contributions au sens de l’art. 56 LCdF, les livres comptables doivent être tenus
 selon les dispositions du chap. IX de la LCdF et de l’ordonnance du DETEC du
 18 décembre 1995 concernant la comptabilité des entreprises de transport concessionnaires19.
+
+17
+18
+19
+
+16
+
+RS 742.161
+RS 742.101
+[RO 1996 458, 1999 1425. RO 2011 351 art. 22]. Voir actuellement l’O du DETEC du
+18 janv. 2011 sur la comptabilité des entreprises concessionnaires (RS 742.221).
+
+743.011
+
+Ordonnance
+
 Art. 59
 
 Surveillance de la construction et de l’exploitation
@@ -1235,19 +1238,7 @@ et le Secrétariat d’Etat à l’économie (SECO) des mesures prises.
 5 Les autorités de surveillance peuvent gérer une banque de données sur les mesures
 
 prises et leurs justifications et informer le public.
-
-18
-19
-
-RS 742.101
-RS 742.221
-
-17
-
-743.011
 Art. 61
-
-Installations à câbles
 
 Surveillance du marché20
 
@@ -1258,6 +1249,27 @@ systèmes importants pour la sécurité mis sur le marché et, au besoin, préle
 2 Les compétences de l’autorité de surveillance sont régies par l’art. 10, al. 2 à 5, de
 
 la loi du 12 juin 2009 sur la sécurité des produits22.23
+
+20
+
+21
+
+22
+
+Nouvelle teneur selon le ch. I 5 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
+Nouvelle teneur selon le ch. I 5 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
+RS 930.11
+
+17
+
+743.011
+
+Installations à câbles
+
 3 Les autorités de surveillance s’informent réciproquement sans tarder et informent
 
 le SECO.
@@ -1281,19 +1293,6 @@ Exigences
 1 Pour le domaine considéré, les organismes d’évaluation de la conformité sont
 
 tenus:
-
-20
-
-21
-
-22
-23
-
-24
-25
-
-18
-
 a.
 
 d’être accrédités selon l’ordonnance du 17 juin 1996 sur l’accréditation et la
@@ -1304,23 +1303,6 @@ b.
 
 d’être reconnus par la Suisse dans le cadre d’un accord international et de
 justifier d’une assurance valable en Suisse contre les effets de la responsabilité civile.
-
-Nouvelle teneur selon le ch. I 5 de l'O du 11 juin 2010 portant adaptation d’ordonnances
-sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
-Nouvelle teneur selon le ch. I 5 de l'O du 11 juin 2010 portant adaptation d’ordonnances
-sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
-RS 930.11
-Nouvelle teneur selon le ch. I 5 de l'O du 11 juin 2010 portant adaptation d’ordonnances
-sectorielles dans le domaine de la sécurité des produits, en vigueur depuis le
-1er juillet 2010 (RO 2010 2749).
-RS 742.102
-RS 946.512
-
-743.011
-
-Ordonnance
 
 2 Quiconque se réfère aux documents d’un autre organisme que ceux mentionnés à
 
@@ -1333,6 +1315,25 @@ Droits et obligations
 
 Les organismes d’évaluation de la conformité ont les droits et les obligations prévus
 dans les annexes V et VII de la directive CE sur les installations à câbles26.
+
+23
+
+24
+25
+26
+
+18
+
+Nouvelle teneur selon le ch. I 5 de l’O du 11 juin 2010 portant adaptation d’O sectorielles
+dans le domaine de la sécurité des produits, en vigueur depuis le 1er juil. 2010
+(RO 2010 2749).
+RS 742.102
+RS 946.512
+JO L 106 du 3.5.2000, p. 21 à 48
+
+743.011
+
+Ordonnance
 
 Section 2
 
@@ -1379,21 +1380,7 @@ complexité et l’importance du projet sur le plan de la sécurité.
 2 Les experts doivent avoir réalisé ou examiné eux-mêmes des installations ou des
 
 sous-systèmes comparables.
-
-26
-27
-28
-
-JO L 106 du 3.5.2000, p. 21 à 48
-JO L 106 du 3.5.2000, p. 21 à 48
-JO L 106 du 3.5.2000, p. 21 à 48
-
-19
-
-743.011
 Art. 68
-
-Installations à câbles
 
 Indépendance
 
@@ -1402,7 +1389,19 @@ Indépendance
 d’autres fonctions.
 2 Ils doivent être indépendants du mandant sur le plan de l’organisation.
 
+27
+28
+
+JO L 106 du 3.5.2000, p. 21 à 48
+JO L 106 du 3.5.2000, p. 21 à 48
+
+19
+
+743.011
+
 Chapitre 6
+
+Installations à câbles
 
 Dispositions pénales
 
@@ -1436,15 +1435,6 @@ Art. 70
 Abrogation du droit en vigueur
 
 Sont abrogées:
-
-29
-30
-31
-32
-33
-
-20
-
 a.
 
 l’ordonnance du 10 mars 1986 sur la construction et l’exploitation de téléphériques et funiculaires à concession fédérale29;
@@ -1467,6 +1457,22 @@ e.
 l’ordonnance du 15 février 1957 sur la prévention des accidents lors de la
 construction et de l’exploitation de téléphériques et de funiculaires transportant des voyageurs sur des chantiers et dans des entreprises artisanales et
 industrielles33.
+
+Art. 71
+
+Modification d’autres ordonnances
+
+…34
+
+29
+30
+31
+32
+33
+34
+
+20
+
 [RO 1986 632, 1991 1476 art. 34 ch. 4, 1994 1233 art. 145, 1997 1008 annexe ch. 6,
 1999 754 annexe ch. 5, 2000 2103 annexe ch. II 3 2538 2777, 2005 4957]
 [RO 1978 1806, 1987 1052 art. 52 let. e, 1989 342, 1996 146 ch. I 7, 1997 2779 ch. II 50,
@@ -1474,17 +1480,11 @@ industrielles33.
 [RO 1972 672, 1974 1973, 1991 370 annexe ch. 5, 1999 704 ch. II 27]
 [RO 1961 937, 1972 2709]
 [RO 1957 146, 2002 3933]
+Les mod. peuvent être consultées au RO 2007 39.
 
 743.011
 
 Ordonnance
-
-Art. 71
-
-Modification d’autres ordonnances
-
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...34
 
 Section 2
 
@@ -1538,7 +1538,13 @@ jusqu’au 31 décembre 2010, d’un chapitre sur les installations à câbles �
 dans l’annexe 1 du traité du 21 juin 1999 entre la Confédération suisse et la
 Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluations de la conformité40.
 
-34
+Section 3
+
+Entrée en vigueur
+
+Art. 75
+La présente ordonnance entre en vigueur le 1er janvier 2007.
+
 35
 36
 37
@@ -1546,12 +1552,11 @@ Communauté européenne relatif à la reconnaissance mutuelle en matière d’é
 39
 40
 
-Les modifications peuvent être consultées au RO 2007 39.
 RS 743.121.1
 RS 743.121.2
 RS 743.121.3.
 RS 743.121.6
-Nouvelle teneur selon le ch. I de l'O du 19 mai 2010, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 19 mai 2010, en vigueur depuis le 1er janv. 2010
 (RO 2010 2173).
 RS 0.946.526.81
 
@@ -1559,20 +1564,8 @@ RS 0.946.526.81
 
 743.011
 
-Section 3
-
 Installations à câbles
 
-Entrée en vigueur
-
-Art. 75
-La présente ordonnance entre en vigueur le 1er janvier 2007.
-
-22
-
-Ordonnance
-
-743.011
 Annexe 1
 (art. 11)
 
@@ -1582,6 +1575,9 @@ d’approbation des plans
 
 fournir à l’autorité qui délivre l’autorisation les documents suivants permettant
 d’évaluer la sécurité:
+
+22
+
 1.
 
 Situation et conception globale, ainsi qu’aménagement de l’installation, avec
@@ -1632,12 +1628,12 @@ Expertises sur les influences de l’environnement, notamment les conditions
 du sol, du vent et de la neige, le danger de givre, la situation en matière
 d’avalanches, de chutes de pierres, de glissements de terrain, d’éboulis et
 d’incendies;
-23
 
-743.011
+Ordonnance
+
 9.
 
-Installations à câbles
+743.011
 
 Organisation de la construction et établissement des responsabilités concernant la construction de l’installation, notamment qui est responsable vis-àvis de l’entreprise de transport à câbles et pour quelles parties de l’installation en tant que planificateur, constructeur ou expert;
 
@@ -1650,9 +1646,6 @@ experts, ainsi que l’existence de leur assurance responsabilité civile;
 
 transport à câbles doit présenter à l’autorité d’approbation les documents suivants,
 nécessaires pour évaluer la sécurité:
-
-24
-
 1.
 
 Plan des forces des stations et des pylônes;
@@ -1661,9 +1654,11 @@ Plan des forces des stations et des pylônes;
 
 Base du projet.
 
+23
+
 743.011
 
-Ordonnance
+Installations à câbles
 
 Annexe 2
 (art. 16, let. a)
@@ -1673,6 +1668,9 @@ l’autorisation dans le cadre de la procédure d’approbation
 des plans
 L’autorité d’approbation procède, en fonction des risques et à l’aide de sondages,
 aux contrôles suivants dans le cadre de la procédure d’approbation des plans concernant la sécurité:
+
+24
+
 1.
 
 Sur la base des documents présentés, elle contrôle, sous l’angle de la sécurité, l’emplacement des éléments suivants de l’installation:
@@ -1704,12 +1702,9 @@ e. si les experts disposent des connaissances techniques et d’une expérience 
 f. les propositions des cantons quant à leur pertinence pour la sécurité,
 g. le rapport de sécurité.
 
-25
+Ordonnance
 
 743.011
-
-Installations à câbles
-
 Annexe 3
 (art. 26)
 
@@ -1764,4 +1759,10 @@ pour les travaux périodiques de maintenance, de contrôle et de surveillance;
 13. les rapports d’experts (art. 29);
 14. la preuve que l’installation est construite selon les prescriptions (art. 30).
 
+25
+
+743.011
+
 26
+
+Installations à câbles
