@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordonnance du 28 mars 2007 sur le contrôle de la circulation routière (OCCR)"
 short: "OCCR"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-296-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le contrôle de la circulation routière
 741.013
 
 (OCCR)
-du 28 mars 2007 (Etat le 1er janvier 2012)
+du 28 mars 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 30, al. 4, 55, al. 7, 56, al. 1, 57, al. 3, let. b, 103 et 106, al. 1,
@@ -307,7 +307,7 @@ i.12 du taux d’alcool dans l’haleine.
 Département fédéral de justice et police relatives à cette ordonnance.14
 2 Pour les contrôles effectués à l’aide de moyens techniques, l’OFROU fixe, en
 
-accord avec l’Office fédéral de métrologie:
+accord avec l’Institut fédéral de métrologie:15
 a.
 
 les modalités d’exécution et la procédure qui s’y rapporte;
@@ -322,15 +322,15 @@ d’erreur inhérentes aux appareils et aux mesures.
 fixe les exigences posées au personnel chargé des contrôles et de
 
 l’évaluation.
-4 L’OFROU peut délivrer un permis d’exploitation temporaire basé sur un rapport
+4 Pour l’expérimentation de nouveaux outils techniques, l’OFROU peut délivrer un
 
-d’essai de l’Office fédéral de métrologie pour l’expérimentation de nouveaux outils
-techniques et peut définir les marges de sécurité en fonction de la technique.15
-
+permis d’exploitation temporaire basé sur un rapport d’essai de l’Institut fédéral de
+métrologie et définir les marges de sécurité en fonction de la technique.16
 12
 13
 14
 15
+16
 
 4
 
@@ -339,8 +339,11 @@ Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 
 RS 941.210
 Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 2355).
+Nouvelle teneur selon le ch. I 2 de l’O du 7 déc. 2012 (Nouvelles bases légales en
+métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
 Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 2355).
+(RO 2011 2355). Nouvelle teneur selon le ch. I 2 de l’O du 7 déc. 2012 (Nouvelles bases
+légales en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7065).
 
 741.013
 
@@ -375,7 +378,7 @@ d’incapacité de conduire.
 5 Si le résultat du test préliminaire révèle la présence d’alcool ou que la police a
 
 renoncé à utiliser un appareil de test préliminaire, elle procède à un contrôle au
-moyen d’un éthylomètre.
+moyen d’un éthylomètre17.
 Art. 11
 
 Contrôle au moyen de l’éthylomètre
@@ -394,19 +397,21 @@ indications éventuelles du fabricant de l’appareil.
 2 Les contrôles doivent être effectués au moyen d’éthylomètres qui convertissent le
 
 taux d’alcool mesuré dans l’haleine (mg/l) avec un facteur de 2000 l/kg en taux
-d’alcool dans le sang (g/kg).16
+d’alcool dans le sang (g/kg).18
 3 L’OFROU règle le maniement des appareils utilisés pour contrôler le taux d’alcool
 
-au moyen de l’éthylomètre.17
+au moyen de l’éthylomètre.19
 4 Il y a lieu d’effectuer deux mesures. Si elles divergent de plus de 0,10 pour mille, il
 
 convient de procéder à deux nouvelles mesures. Si la différence dépasse de nouveau
 0,10 pour mille et s’il y a des indices de consommation d’alcool, il y a lieu d’ordonner une analyse de sang.
 5 L’incapacité de conduire est réputée établie si la personne concernée a conduit:
 
-16
 17
+18
+19
 
+Actuellement "éthylotest".
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 2355).
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
@@ -431,18 +436,18 @@ ou plus, mais de moins de 1,10, et qu’elle reconnaît cette valeur par sa sign
 
 6 Le non-respect de l’interdiction de consommer de l’alcool visée à l’art. 2, al. 5,
 
-OCR18 est réputé établi si le résultat inférieur des deux mesures correspond à un
+OCR20 est réputé établi si le résultat inférieur des deux mesures correspond à un
 taux d’alcool dans le sang de 0,10 pour mille ou plus, mais de moins de 0,50 pour
-mille, et que la personne concernée reconnaît cette valeur par sa signature.19
+mille, et que la personne concernée reconnaît cette valeur par sa signature.21
 Art. 12
 
 Analyse de sang et des urines
 
 1 Il y a lieu d’ordonner une analyse de sang lorsque:
 
-18
-19
 20
+21
+22
 
 6
 
@@ -457,7 +462,7 @@ motorisés ou de cyclomoteurs,
 moins de 0,80, pour les conducteurs de véhicules automobiles ou de
 0,50 pour mille ou plus, mais de moins de 1,10, pour les conducteurs de
 véhicules non motorisés ou de cyclomoteurs et que la personne concernée ne reconnaît pas les résultats obtenus,
-2bis.20 à un taux d’alcool dans le sang de 0,10 pour mille ou plus, mais de
+2bis.22 à un taux d’alcool dans le sang de 0,10 pour mille ou plus, mais de
 moins de 0,80 pour mille, pour les conducteurs de véhicules automobiles en trafic voyageurs transfrontalier soumis à concession ou à autorisation, et que la personne concernée ne reconnaît pas les résultats obtenus,
 3. à un taux d’alcool dans le sang d’au moins 0,30 pour mille et que la
 personne contrôlée est soupçonnée d’avoir conduit un véhicule en état
@@ -475,10 +480,10 @@ il n’est pas possible de procéder à un test préliminaire ou à un contrôle
 moyen de l’éthylomètre et qu’il existe des indices accréditant une incapacité
 de conduire.
 RS 741.11
-Introduit par le ch. I 1 de l’O du 4 nov. 2009 (première phase de la réforme des chemins
-de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
-Introduit par le ch. I 1 de l’O du 4 nov. 2009 (première phase de la réforme des chemins
-de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer
+2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer
+2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
 
 741.013
 
@@ -566,7 +571,7 @@ le retrait du permis, quant à leur portée sur la capacité de conduire, lorsqu
 a.
 
 il est prouvé que le sang contient une substance diminuant la capacité de
-conduire autre que l’alcool ou une substance visée à l’art. 2, al. 2, OCR21;
+conduire autre que l’alcool ou une substance visée à l’art. 2, al. 2, OCR23;
 
 b.
 
@@ -607,7 +612,7 @@ Procédure
 L’OFROU règle les autres exigences concernant la procédure de constatation de
 l’incapacité de conduire sous l’effet de l’alcool, de stupéfiants ou de médicaments.
 
-21
+23
 
 8
 
@@ -627,13 +632,13 @@ l’incapacité de conduire.
 Section 2
 Contrôle de la durée du travail, de la conduite et du repos
 des conducteurs professionnels de véhicules automobiles
-Art. 2022
+Art. 2024
 
 Contrôles
 
 1 La durée du travail, de la conduite et du repos des conducteurs de véhicules auto-
 
-mobiles soumis à l’OTR 123 et à l’OTR 224 font l’objet de contrôles.
+mobiles soumis à l’OTR 125 et à l’OTR 226 font l’objet de contrôles.
 2 Pour les conducteurs soumis à l’OTR 1, les autorités cantonales veillent à ce que,
 
 chaque année, des contrôles soient effectués sur au moins 3 % des jours de travail;
@@ -687,9 +692,9 @@ b.
 s’il y a soupçon d’une infraction commise par l’employeur.
 
 3 Les contrôles visés à l’al. 2 sont inclus dans les contrôles visés à l’art. 20.
-22
-23
 24
+25
+26
 
 Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 4929).
@@ -705,8 +710,8 @@ Circulation routière
 4 Au lieu de se dérouler sur place, le contrôle peut se faire sur la base de documents
 
 de contrôle. Si l’entreprise saisit toutes les données à l’aide des moyens de contrôle
-visés à l’art. 13, let. b, c et d, OTR 125 ou à l’art. 16a OTR 226, elle peut, en prenant
-les précautions nécessaires, les transmettre par voie électronique à l’autorité compétente, sous la forme demandée par cette dernière.27
+visés à l’art. 13, let. b, c et d, OTR 127 ou à l’art. 16a OTR 228, elle peut, en prenant
+les précautions nécessaires, les transmettre par voie électronique à l’autorité compétente, sous la forme demandée par cette dernière.29
 5 Si possible, l’évaluation se fonde sur les moyens de contrôle d’au moins un mois.
 6 Les contrôles portent sur les éléments suivants:
 
@@ -769,9 +774,9 @@ Contrôle des véhicules utilitaires
 
 1 Au moins une des procédures de contrôle suivantes doit être effectuée:
 
-25
-26
 27
+28
+29
 
 10
 
@@ -795,14 +800,14 @@ Contrôle
 
 2.
 
-le dernier contrôle subséquent effectué selon l’art. 33 OETV28 ou la
+le dernier contrôle subséquent effectué selon l’art. 33 OETV30 ou la
 législation étrangère;
 
 c.
 
 inspection technique visant à déceler les défauts d’entretien concernant un,
 plusieurs ou l’ensemble des points faisant l’objet du contrôle selon l’annexe
-I, ch. 10, de la directive 2000/30/CE29;
+I, ch. 10, de la directive 2000/30/CE31;
 
 d.
 
@@ -833,18 +838,18 @@ Art. 25
 
 Contrôle d’entretien du système antipollution
 
-1 Se fondant sur la fiche d’entretien (art. 35, al. 4, OETV30), la police contrôle si le
+1 Se fondant sur la fiche d’entretien (art. 35, al. 4, OETV32), la police contrôle si le
 
-détenteur des véhicules soumis à l’obligation d’entretien selon l’art. 59a OCR31 a
+détenteur des véhicules soumis à l’obligation d’entretien selon l’art. 59a OCR33 a
 fait effectuer le service d’entretien du système antipollution.
 2 Elle peut effectuer des contrôles subséquents des gaz d’échappement selon l’art. 36
 OETV sur la route et en collaboration avec l’autorité d’immatriculation.
 
-28
-29
-
 30
 31
+
+32
+33
 
 RS 741.41
 Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relative au
@@ -870,7 +875,7 @@ Contrôles routiers
 
 1 Le contrôle des transports de marchandises dangereuses doit se faire selon la liste
 
-de l’annexe I de la directive 95/50/CE32.
+de l’annexe I de la directive 95/50/CE34.
 2 Les autorités cantonales veillent à ce qu’une proportion représentative des trans-
 
 ports routiers de marchandises dangereuses soit soumise à des contrôles.
@@ -909,7 +914,7 @@ ne constitue pas un danger pour la sécurité. Ils sont adressés, en vue de leu
 
 peuvent être interdits ou les emballages saisis.
 
-32
+34
 
 12
 
@@ -977,7 +982,7 @@ taille;
 
 f.
 
-s’il conduit un véhicule automobile autorisé à circuler sans permis de circulation ni plaques de contrôle en vertu de l’art. 72 OAC33, et qu’un ou plusieurs motifs énumérés à l’art. 32 sont en cause.
+s’il conduit un véhicule automobile autorisé à circuler sans permis de circulation ni plaques de contrôle en vertu de l’art. 72 OAC35, et qu’un ou plusieurs motifs énumérés à l’art. 32 sont en cause.
 
 Art. 31
 
@@ -987,7 +992,7 @@ Saisie du permis d’élève conducteur ou du permis de conduire
 
 champ si le conducteur:
 
-33
+35
 
 a.
 
@@ -1096,7 +1101,7 @@ qui se trouvent manifestement dans un état non réglementaire.
 2 La saisie de plaques et de permis de circulation étrangers est également admissible
 
 si les permis ou les plaques sont utilisés abusivement. L’art. 60, ch. 4, 2e phrase, de
-l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules34 est réservé.
+l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules36 est réservé.
 3 Les mesures ordonnées selon l’al. 1 doivent être annulées lorsque le véhicule
 
 incriminé se trouve de nouveau dans l’état réglementaire. S’il n’est pas possible de
@@ -1132,10 +1137,10 @@ La police communique à l’autorité compétente dans le domaine de la circulat
 routière du canton de domicile de l’auteur les dénonciations pour cause d’infraction
 à des prescriptions en la matière. Il n’y a pas lieu de communiquer les dénonciations
 effectuées en vertu de l’art. 6, al. 3, dernière phrase, de la loi du 24 juin 1970 sur les
-amendes d’ordre35.
+amendes d’ordre37.
 
-34
-35
+36
+37
 
 RS 741.31
 RS 741.03
@@ -1241,7 +1246,7 @@ Communications à l’OFROU
 
 1 Les cantons communiquent annuellement à l’OFROU:
 
-36
+38
 
 a.
 
@@ -1260,7 +1265,7 @@ de repos au sens de l’art. 48, let. b, ch. 3;
 
 d.
 
-le nombre des entreprises établies sur leur territoire et de celles qui, soumises à l’OTR 136, ont été contrôlées;
+le nombre des entreprises établies sur leur territoire et de celles qui, soumises à l’OTR 138, ont été contrôlées;
 
 RS 822.221
 
@@ -1437,8 +1442,8 @@ Art. 50
 Disposition transitoire
 
 En dérogation à l’art. 20, seuls 2 % par année des jours de travail des conducteurs
-soumis à l’OTR 137 devront être contrôlés en 2008 et en 2009.
-Art. 50a38
+soumis à l’OTR 139 devront être contrôlés en 2008 et en 2009.
+Art. 50a40
 
 Disposition transitoire relative à la modification du 4 novembre 2009
 
@@ -1450,11 +1455,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-37
-38
+39
+40
 
 20
 
 RS 822.221
-Introduit par le ch. I 1 de l’O du 4 nov. 2009 (première phase de la réforme des chemins
-de fer 2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
+Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer
+2), en vigueur depuis le 1er janv. 2010 (RO 2009 5959).
