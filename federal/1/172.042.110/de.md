@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/490"
 title: "Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen (ZStGV)"
 short: "ZStGV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/490/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-490-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 172.042.110
 
 (ZStGV)
-vom 27. Oktober 1999 (Stand am 1. Januar 2011)
+vom 27. Oktober 1999 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 4 des Zivilgesetzbuches1 (ZGB),2
@@ -70,6 +70,14 @@ durch fehlerhaftes Verhalten eine zusätzliche Tätigkeit veranlasst.
 
 2 Wird eine Gebühr von mehreren Personen geschuldet, so haften diese solidarisch.
 
+Art. 3
+
+Gebührenfreiheit
+
+1 Behörden und Institutionen des Bundes, der Kantone und der Gemeinden sind von
+
+der Gebührenpflicht ausgenommen, es sei denn, die erbrachte Dienstleistung liege
+im unmittelbaren Interesse einer Privatperson. Vorbehalten sind weitere bundesrechtlich vorgesehene Fälle.
 AS 1999 3480
 1
 SR 210
@@ -81,16 +89,9 @@ Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2
 1
 
 172.042.110
-Art. 3
 
-Von der Bundesverwaltung erhobene Kosten und Gebühren
+Bundesrat und Bundesverwaltung
 
-Gebührenfreiheit
-
-1 Behörden und Institutionen des Bundes, der Kantone und der Gemeinden sind von
-
-der Gebührenpflicht ausgenommen, es sei denn, die erbrachte Dienstleistung liege
-im unmittelbaren Interesse einer Privatperson. Vorbehalten sind weitere bundesrechtlich vorgesehene Fälle.
 2 Die Kantone können vorsehen, dass die Gebühr für die Trauung oder die Beur-
 
 kundung einer eingetragenen Partnerschaft und für die in diesem Zusammenhang
@@ -103,7 +104,8 @@ Art. 4
 
 Anwendbare Gebührensätze
 
-Die Gebühren sind aufgeführt:
+1 Die Gebühren sind aufgeführt:
+
 a.
 
 im Anhang 1 für Leistungen, die hauptsächlich in der Zuständigkeit der
@@ -121,6 +123,9 @@ d.
 
 im Anhang 4 für Leistungen des Eidgenössischen Amtes für das Zivilstandswesen.
 
+2 Ohne anderslautende Bestimmung erheben die vorgenannten Behörden die in den
+
+Anhängen 1–4 aufgeführten Gebühren unabhängig von der hauptsächlichen Zuständigkeit.7
 Art. 5
 
 Gebührenbemessung
@@ -136,7 +141,7 @@ gelten teilweise beschriebene als ganze Seiten.
 enbemessung insbesondere der Zeitaufwand, die Komplexität und Bedeutung des
 Falles sowie die Interessen und das Verschulden der gebührenpflichtigen Person
 berücksichtigt.
-Art. 67
+Art. 68
 
 Gebührenzuschlag
 
@@ -146,6 +151,7 @@ Gebührenzuschlag
 5
 6
 7
+8
 
 2
 
@@ -160,15 +166,17 @@ um 100 Prozent, wenn:
 SR 211.112.2
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
+Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6451).
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 
-172.042.110
-
-Zivilstandswesen
+Gebühren im Zivilstandswesen
 
 1.
 2.
 3.
+
+172.042.110
 
 die Dienstleistung zwischen 18 Uhr und 7 Uhr, am Sonntag oder an
 einem allgemeinen Feiertag erbracht werden muss,
@@ -191,22 +199,22 @@ Auslagen
 1 Als
 
 Auslagen gelten Kosten, die im Zusammenhang mit einer Dienstleistung
-zusätzlich anfallen, namentlich:8
-a.9 Kosten für Porti und Telekommunikation;
+zusätzlich anfallen, namentlich:9
+a.10 Kosten für Porti und Telekommunikation;
 b.
 
 Reise- und Transportkosten;
 
-c.10 Kosten anderer Behörden oder Dritter, insbesondere für Bewilligungen,
+c.11 Kosten anderer Behörden oder Dritter, insbesondere für Bewilligungen,
 Abklärungen, Gutachten, Auskünfte, Übersetzungen und das Dolmetschen;
 d.
 
 Kosten für die Beschaffung von notwendigen Informationen und Dokumenten;
 
-e.11 Kosten für die Benützung des Lokals zur Durchführung der Trauung oder
+e.12 Kosten für die Benützung des Lokals zur Durchführung der Trauung oder
 zur Begründung einer eingetragenen Partnerschaft, wenn es sich nicht um
-einen Amtsraum des Zivilstandsamtes handelt (Art. 1a Abs. 4 ZStV12);
-f.13 Kosten für die Hülle zur Aufbewahrung von Zivilstandsurkunden.
+einen Amtsraum des Zivilstandsamtes handelt (Art. 1a Abs. 4 ZStV13);
+f.14 Kosten für die Hülle zur Aufbewahrung von Zivilstandsurkunden.
 2 Auslagen sind auch von den Behörden und Institutionen zu vergüten, die nach
 
 Artikel 3 von der Gebührenpflicht befreit sind. Ausgenommen sind kleine Beträge
@@ -214,9 +222,8 @@ sowie Kosten nach Absatz 1 Buchstabe a, wenn sie im direkten Kontakt zwischen
 der erbringenden und der durch diese Dienstleistung begünstigten Stelle entstehen.
 3 Auslagen, die in Anwendung des Behinderungsgleichstellungsgesetzes vom 13. De-
 
-zember 200214 entstehen, gehen zulasten des Zivilstandsamtes.15
+zember 200215 entstehen, gehen zulasten des Zivilstandsamtes.16
 
-8
 9
 10
 11
@@ -224,6 +231,7 @@ zember 200214 entstehen, gehen zulasten des Zivilstandsamtes.15
 13
 14
 15
+16
 
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
@@ -239,9 +247,9 @@ Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 
 
 172.042.110
 
-Von der Bundesverwaltung erhobene Kosten und Gebühren
+Bundesrat und Bundesverwaltung
 
-Art. 816
+Art. 817
 Art. 9
 
 Vorschuss und Zwischenabrechnung
@@ -254,11 +262,11 @@ Gebührenverfügung und Rechtsmittel
 1 Die Gebühr wird festgesetzt, sobald die Dienstleistung erbracht worden ist.
 2 Gegen die Gebührenverfügung kann Beschwerde bei der übergeordneten Verwal-
 
-tungseinheit erhoben werden. Die Artikel 89 und 90 ZStV17 sind anwendbar.18
+tungseinheit erhoben werden. Die Artikel 89 und 90 ZStV18 sind anwendbar.19
 3 Bei Gebührenverfügungen im Bereich der Auskunft aus dem Spenderdatenver-
 
 zeichnis richtet sich der Rechtsmittelweg nach dem Fortpflanzungsmedizingesetz
-vom 18. Dezember 199819.20
+vom 18. Dezember 199820.21
 Art. 11
 
 Zahlungsfrist
@@ -278,9 +286,9 @@ Den Umrechnungskurs bestimmen die Vertretungen nach Weisung des Eidgenössischen
 3 Soweit
 
 nicht Bundesstellen betroffen sind, richten sich die Gebühren für das
-Mahnwesen nach kantonalem Recht.21
+Mahnwesen nach kantonalem Recht.22
 
-Art. 1322
+Art. 1323
 
 Gebührenerlass oder -ermässigung und Verzicht auf Auslagenersatz
 
@@ -289,13 +297,13 @@ Gebührenerlass oder -ermässigung und Verzicht auf Auslagenersatz
 werden, namentlich:
 a.
 
-16
 17
 18
 19
 20
 21
 22
+23
 
 4
 
@@ -306,14 +314,14 @@ Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011
 SR 211.112.2
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 SR 810.11
-Eingefügt durch Art. 27 der Fortpflanzungsmedizinverordnung vom 4. Dez. 2000
-(AS 2000 3068).
+Eingefügt durch Art. 27 der Fortpflanzungsmedizinverordnung vom 4. Dez. 2000, in
+Kraft seit 1.Jan. 2001 (AS 2000 3068).
 Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3037).
 
-172.042.110
+Gebühren im Zivilstandswesen
 
-Zivilstandswesen
+172.042.110
 
 b.
 
@@ -339,7 +347,7 @@ Zwangsvollstreckung
 
 Gebührenverfügungen sind in der ganzen Schweiz den Gerichtsurteilen im Sinne
 von Artikel 80 des Bundesgesetzes über Schuldbetreibung und Konkurs vom
-11. April 188923 gleichgestellt.
+11. April 188924 gleichgestellt.
 Art. 15
 
 Verjährung
@@ -365,15 +373,15 @@ Art. 17
 
 Änderung bisherigen Rechts
 
-…24
+…25
 Art. 18
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
-23
 24
+25
 
 SR 281.1
 Die Änderungen können unter AS 1999 3480 konsultiert werden.
@@ -382,13 +390,13 @@ Die Änderungen können unter AS 1999 3480 konsultiert werden.
 
 172.042.110
 
-Von der Bundesverwaltung erhobene Kosten und Gebühren
+Bundesrat und Bundesverwaltung
 
-Anhang 125
+Anhang 126
 (Art. 4 Bst. a)
 
 Dienstleistungen der Zivilstandsämter
-Die Übertragung der Personenstandsdaten aus dem Familienregister in das Personenstandsregister (Art. 93 ZStV26) und die obligatorische Aufnahme von Daten
+Die Übertragung der Personenstandsdaten aus dem Familienregister in das Personenstandsregister (Art. 93 ZStV27) und die obligatorische Aufnahme von Daten
 (Art. 7, 8 ZStV) und Personen (Art. 15a Abs. 1 und 2 ZStV) in das Personenstandsregister sind gebührenfrei.
 Fr.
 
@@ -448,16 +456,18 @@ Familienschein:
 40
 10
 
-25
 26
+
+27
 
 6
 
-Fassung gemäss Ziff. II der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3037).
+Fassung gemäss Ziff. II der V vom 4. Juni 2010 (AS 2010 3037). Bereinigt gemäss Ziff.
+II der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013, Ziff. II 4.8 gültig bis zum 31. Dez.
+2013 (AS 2012 6451).
 SR 211.112.2
 
-Zivilstandswesen
+Gebühren im Zivilstandswesen
 
 172.042.110
 
@@ -523,16 +533,17 @@ Namensführung
 
 4.1
 
-Namenserklärung vor der Heirat, wenn sie ohne Durchführung
-des Ehevorbereitungsverfahrens oder erst nach dessen Abschluss
-abgegeben wird (Art. 12 Abs. 1 ZStV)
+Namenserklärung vor der Trauung (Art. 12 ZStV), wenn sie
+unabhängig vom Ehevorbereitungsverfahren abgegeben wird:
+– wenn die Erklärung gemeinsam abgegeben wird
+– wenn die Erklärung einzeln abgegeben wird, pro erklärende
+Person
 
-75
+60
 
 4.2
 
-Erklärung über die Namensführung nach gerichtlicher Auflösung
-der Ehe (Art. 13 Abs. 1 ZStV)
+Namenserklärung nach Auflösung der Ehe (Art. 13 ZStV)
 
 75
 
@@ -544,13 +555,58 @@ Eheschliessung bzw. des Vorverfahrens zur Begründung der eingetragenen Partners
 
 75
 
+75
+
 7
 
 172.042.110
 
-Von der Bundesverwaltung erhobene Kosten und Gebühren
+Bundesrat und Bundesverwaltung
 
 Fr.
+
+4.4
+
+Namenserklärung vor der Beurkundung der eingetragenen Partnerschaft (Art. 12a ZStV), wenn sie unabhängig vom Vorverfahren abgegeben wird:
+– wenn die Erklärung gemeinsam abgegeben wird
+– wenn die Erklärung einzeln abgegeben wird, pro erklärende
+Person
+
+60
+
+Namenserklärung nach Auflösung der eingetragenen Partnerschaft (Art. 13a ZStV)
+
+75
+
+Erklärung über den Namen des Kindes, sofern sie nicht mit der
+Geburtsmeldung erfolgt (Art. 37, 37a ZStV)
+
+75
+
+4.7
+
+Namenserklärung nach Artikel 14a ZStV
+
+75
+
+4.8
+
+Namenserklärung nach Artikel 14b ZStV:
+– wenn die Erklärung nach Artikel 13d Schlusstitel ZGB oder
+Artikel 37a des Partnerschaftsgesetzes vom 18. Juni 200428
+(PartG) gemeinsam abgegeben wird
+– wenn die Erklärung nach Artikel 13d Schlusstitel ZGB oder
+Artikel 37a PartG einzeln abgegeben wird, pro erklärende
+Person
+
+75
+
+4.5
+4.6
+
+75
+
+60
 
 5.
 
@@ -578,20 +634,19 @@ Zivilstandsamt (Art. 69 Abs. 1 ZStV)
 
 75
 
-Erklärung über die Erfüllung der Voraussetzungen für die
-Begründung der eingetragenen Partnerschaft (Art. 5 Abs. 3 des
-Partnerschaftsgesetzes vom 18. Juni 200427, PartG) bei einem
-mitwirkenden Zivilstandsamt (Art. 75h Abs. 1 ZStV)
+7.
+
+Erklärung über die Erfüllung der Voraussetzungen für die Begründung der eingetragenen Partnerschaft (Art. 5 Abs. 3 PartG)
+bei einem mitwirkenden Zivilstandsamt (Art. 75h Abs. 1 ZStV)
 
 75
+
+8.
 
 Erklärung betreffend nicht streitige Angaben über den Personenstand (Art. 41 ZGB; Art. 17 Abs. 1 ZStV), pro halbe Stunde
 
 75
 
-7.
-
-8.
 III.
 
 Ehe und eingetragene Partnerschaft
@@ -606,10 +661,23 @@ Vorbereitung der Eheschliessung und Vorverfahren zur Begründung der eingetragen
 
 Prüfung des Gesuches um Vorbereitung der Eheschliessung
 (Art. 63 Abs. 1 ZStV), Entgegennahme der Erklärungen über die
+
+28
+
+8
+
+SR 211.231
+
+Gebühren im Zivilstandswesen
+
+172.042.110
+
+Fr.
+
 Erfüllung der Voraussetzungen (Art. 98 Abs. 3 ZGB; Art. 65
-Abs. 1 ZStV) sowie der Erklärungen über die Namensführung
-(Art. 12 Abs. 2 und 14 Abs. 1 ZStV) und Mitteilung über den
-Abschluss (Art. 67 Abs. 2 ZStV) des Verfahrens:
+Abs. 1 ZStV) sowie der Erklärung über die Namensführung
+(Art. 12 oder 14 Abs. 1 ZStV) und Mitteilung über den Abschluss
+(Art. 67 Abs. 2 ZStV) des Verfahrens:
 – wenn beide Erklärungen über die Erfüllung der Voraussetzungen vom Zivilstandsamt entgegengenommen werden, bei dem
 das Gesuch eingereicht wird
 – wenn eine der beiden Erklärungen über die Erfüllung der
@@ -617,31 +685,23 @@ Voraussetzungen eingereicht wird (Art. 69 Abs. 1 oder 2
 ZStV)
 – wenn beide Erklärungen über die Erfüllung der Voraussetzungen zusammen mit einem schriftlichen Gesuch eingereicht
 werden (Art. 69 Abs. 2 ZStV)
+9.2
 
-27
+9.3
 
-8
-
-SR 211.231
+9.4
 
 150
 125
 100
 
-Zivilstandswesen
-
-172.042.110
-
-Fr.
-
-9.2
-
 Prüfung des Gesuches um Durchführung des Vorverfahrens zur
 Begründung der eingetragenen Partnerschaft (Art. 75b Abs. 1
 ZStV), Entgegennahme der Erklärungen über die Erfüllung der
 Voraussetzungen (Art. 5 Abs. 3 PartG; Art. 75d Abs. 1 ZStV)
-sowie Entgegennahme der Erklärung über die Unterstellung des
-Namens unter das Heimatrecht (Art. 14 Abs. 1 ZStV) und Mitteilung über den Abschluss (Art. 75f Abs. 2 ZStV) des Verfahrens:
+sowie der Erklärung über die Namensführung (Art. 12a oder 14
+Abs. 1 ZStV) und Mitteilung über den Abschluss (Art. 75f Abs. 2
+ZStV) des Verfahrens:
 – wenn beide Erklärungen über die Erfüllung der Voraussetzungen vom Zivilstandsamt entgegengenommen werden, bei dem
 das Gesuch eingereicht wird
 – wenn eine der beiden Erklärungen über die Erfüllung der
@@ -652,19 +712,18 @@ werden (Art. 75h Abs. 2 ZStV)
 
 100
 
-9.3
-
 Prüfung des Gesuches um Abkürzung der nach Artikel 100
 Absatz 2 ZGB vorgesehenen Frist und unverzügliche Durchführung der Trauung (Nottrauung)
 
 75
 
-9.4
-
 Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen
 Vertreters (Art. 64 Abs. 2 und 75c Abs. 2 ZStV)
 
 30
+
+150
+125
 
 10.
 
@@ -693,10 +752,15 @@ Ermächtigung zur Begründung der eingetragenen Partnerschaft
 
 Annullierung der Trauung oder der Beurkundung der eingetragenen Partnerschaft oder Verschiebung des Datums durch die
 Verlobten oder die Partnerinnen oder Partner weniger als zwei
+9
+
+172.042.110
+
+Bundesrat und Bundesverwaltung
+
+Fr.
+
 Arbeitstage vor dem vereinbarten Termin
-
-100
-
 11.
 
 Trauung oder Begründung der eingetragenen Partnerschaft
@@ -708,26 +772,10 @@ des Zivilstandsamtes, welches das Vorbereitungsverfahren
 ZStV) durchgeführt hat
 – Zuschlag für die Durchführung in einer nicht amtlichen
 Sprache des Zivilstandskreises ohne Beizug einer Dolmetscherin oder eines Dolmetschers
-
-150
-125
-
-75
-
-50
-50
-
-9
-
-172.042.110
-
-Von der Bundesverwaltung erhobene Kosten und Gebühren
-
-Fr.
-
 – Zuschlag für die Durchführung der Trauung oder der Beurkundung der eingetragenen Partnerschaft in einem anderen Trauungslokal als dem ordentlichen
 – Zuschlag für das Zurverfügungstellen von Trauzeugen, wenn
 diese nicht von den Verlobten gestellt werden, pro Trauzeuge
+
 IV.
 
 Bereinigung von beurkundeten Daten
@@ -740,6 +788,12 @@ in eigener Kompetenz der Zivilstandsbeamtin oder des Zivilstandsbeamten oder auf
 des Gerichts, wenn die betroffene Person ein Verschulden trifft,
 pro halbe Stunde
 
+100
+
+75
+
+50
+50
 50
 50
 
@@ -764,19 +818,27 @@ Dossier
 
 75
 
+15.
+
 Überprüfung ausländischer Dokumente, wenn der Arbeitsaufwand eine Viertelstunde übersteigt, pro halbe Stunde und Dossier
 
 75
+
+16.
 
 Beschaffung von Dokumenten aus dem Inland oder Ausland,
 pro Auftrag
 
 40
 
+17.
+
 Einholung einer Übersetzung für Urkunden, die nicht in einer
 schweizerischen Amtssprache abgefasst sind (Art. 3 Abs. 4 ZStV)
 
 20
+
+18.
 
 Vermittlung, Instruktion und Beauftragung einer Dolmetscherin
 oder eines Dolmetschers
@@ -786,12 +848,28 @@ oder eines Dolmetschers
 19.
 
 Befragung einer Person oder eines Paares zur Klärung von Tatsachen, die darauf hindeuten, dass die betroffene Person offensichtlich keine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und
+
+10
+
+Gebühren im Zivilstandswesen
+
+172.042.110
+
+Fr.
+
+20.
+
+21.
+
+22.
+23.
+
+VI.
+
 Ausländern umgehen will (Art. 97a ZGB; Art. 6 Abs. 2 PartG),
 wenn das Gesuch des betroffenen Paares wegen Rechtsmissbrauchs abgewiesen wird, pro halbe Stunde
 
 75
-
-20.
 
 Übermittlung einer Kopie per Fax oder mit elektronischer Post,
 zusätzlich zur Gebühr und den Auslagen für die Ausfertigung und
@@ -807,28 +885,19 @@ Verlangen:
 2
 30
 
-15.
-16.
-17.
-18.
-
-21.
-
-10
-
-Zivilstandswesen
-
-172.042.110
-
-Fr.
-
-22.
-VI.
-
 Erstellung einer Kopie eines Ausweises zu administrativen
 Zwecken (z.B. Pass, Identitätskarte, Ausländerausweis)
 
 kostenfrei
+
+Vorsorgeauftrag (Art. 23a ZStV):
+– Eintragung der Tatsache, dass eine Person einen Vorsorgeauftrag errichtet hat, und Eintragung des Hinterlegungsortes
+– Änderung des Eintrags
+– Löschung des Eintrags
+
+75
+75
+75
 
 Dienstleistungen aufgrund einer Kompetenzdelegation
 der kantonalen Aufsichtsbehörde im Zivilstandswesen
@@ -839,17 +908,17 @@ Zivilstandswesen erbracht werden, richten sich nach Anhang 2.
 
 172.042.110
 
-Von der Bundesverwaltung erhobene Kosten und Gebühren
+Bundesrat und Bundesverwaltung
 
-Anhang 228
+Anhang 229
 (Art. 4 Bst. b)
 
 Dienstleistungen der kantonalen Aufsichtsbehörden im
 Zivilstandswesen
 Die Verfügung über die Anerkennung einer ausländischen Entscheidung oder
 Urkunde über den Zivilstand gemäss Artikel 32 Absatz 1 des Bundesgesetzes vom
-18. Dezember 198729 über das Internationale Privatrecht (IPRG; Art. 45 Abs. 2
-Ziff. 4 ZGB; Art. 23 Abs. 1–2 ZStV30) und die Gutheissung der Beschwerde gegen
+18. Dezember 198730 über das Internationale Privatrecht (IPRG; Art. 45 Abs. 2
+Ziff. 4 ZGB; Art. 23 Abs. 1–2 ZStV31) und die Gutheissung der Beschwerde gegen
 die Verfügung einer Zivilstandsbeamtin oder eines Zivilstandsbeamten (Art. 90
 Abs. 1 ZStV) sind gebührenfrei.
 Fr.
@@ -915,9 +984,9 @@ Erstellung eines Rechtsgutachtens oder Erteilung einer Rechtsauskunft, pro halbe
 
 75
 
-28
 29
 30
+31
 
 12
 
@@ -926,7 +995,7 @@ Fassung gemäss Ziff. II der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
 SR 291
 SR 211.112.2
 
-Zivilstandswesen
+Gebühren im Zivilstandswesen
 
 172.042.110
 
@@ -948,9 +1017,9 @@ Zivilstandsamtes erbracht werden, richten sich nach Anhang 1.
 
 172.042.110
 
-Von der Bundesverwaltung erhobene Kosten und Gebühren
+Bundesrat und Bundesverwaltung
 
-Anhang 331
+Anhang 332
 (Art. 4 Bst. c)
 
 Dienstleistungen der schweizerischen Vertretungen im Ausland
@@ -997,39 +1066,45 @@ II.
 Entgegennahme von Erklärungen
 In der Gebühr inbegriffen ist die Beratung und Information
 bezüglich Voraussetzungen und Rechtswirkungen (Art. 5 Abs. 1
-Bst. a ZStV32)
+Bst. a ZStV33)
 
 3.
 
 Namenserklärungen
 
-3.1.
+3.1
 
-Namenserklärung vor der Heirat, sofern sie unabhängig vom
+Namenserklärung vor der Trauung, sofern sie unabhängig vom
 Gesuch um Vorbereitung der Eheschliessung (Art. 63 Abs. 2
-ZStV) oder der Erklärungen über die Voraussetzungen für die
+ZStV) oder von der Erklärung über die Voraussetzungen für die
 Eheschliessung (Art. 98 Abs. 3 ZGB; Art. 69 Abs. 2 ZStV)
-entgegengenommen wird
+entgegengenommen wird:
+– wenn die Erklärung gemeinsam abgegeben wird
+– wenn die Erklärung einzeln abgegeben wird, pro erklärende
+Person
 
-75
+60
 
-Erklärung über die Namensführung nach gerichtlicher Auflösung
-der Ehe (Art. 13 Abs. 2 ZStV)
+Namenserklärung nach Auflösung der Ehe (Art. 13 ZStV)
 
 75
 
 3.2
 
-31
 32
+
+33
 
 14
 
-Fassung gemäss Ziff. II der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3037).
+75
+
+Fassung gemäss Ziff. II der V vom 4. Juni 2010 (AS 2010 3037). Bereinigt gemäss Ziff.
+II der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013, Ziff. II 3.8 gültig bis zum 31. Dez.
+2013 (AS 2012 6451).
 SR 211.112.2
 
-Zivilstandswesen
+Gebühren im Zivilstandswesen
 
 172.042.110
 
@@ -1037,7 +1112,7 @@ Fr.
 
 3.3
 
-4.
+3.4
 
 Erklärung über die Unterstellung des Namens unter das Heimatrecht, sofern sie nicht gleichzeitig mit der Übermittlung einer
 ausländischen Entscheidung oder Urkunde über den Zivilstand
@@ -1045,11 +1120,50 @@ abgegeben wird (Art. 14 Abs. 2 ZStV)
 
 75
 
+Namenserklärung vor der Beurkundung der eingetragenen Partnerschaft, sofern sie unabhängig vom Gesuch um Durchführung
+des Vorverfahrens (Art. 75b Abs. 2 ZStV) oder von der Erklärung
+nach Artikel 75d Absatz 1 ZStV entgegengenommen wird:
+– wenn die Erklärung gemeinsam abgegeben wird
+– wenn die Erklärung einzeln abgegeben wird, pro erklärende
+Person
+
+60
+
+3.5
+
+Namenserklärung nach Auflösung der eingetragenen Partnerschaft (Art. 13a ZStV)
+
+75
+
+3.6
+
+Erklärung über den Namen des Kindes, sofern sie nicht mit der
+Geburtsmeldung erfolgt (Art. 37, 37a ZStV)
+
+75
+
+3.7
+
+Namenserklärung nach Artikel 14a ZStV
+
+75
+
+3.8
+
+Namenserklärung nach Artikel 14b ZStV:
+– wenn die Erklärung nach Artikel 13d Schlusstitel ZGB oder
+Artikel 37a PartG34 gemeinsam abgegeben wird
+– wenn die Erklärung nach Artikel 13d Schlusstitel ZGB oder
+Artikel 37a PartG einzeln abgegeben wird, pro erklärende Person
+
+60
+
 Erklärung über die Anerkennung eines Kindes (Art. 11 Abs. 6
 ZStV)
 
 75
 
+4.
 III.
 
 Vorbereitung der Eheschliessung und Vorverfahren zur
@@ -1066,22 +1180,44 @@ Entgegennahme des von den Brautleuten einzeln oder gemeinsam
 eingereichten Gesuches um Vorbereitung der Eheschliessung
 (Art. 63 Abs. 2 ZStV) und Entgegennahme der Erklärungen über
 die Erfüllung der Voraussetzungen für die Eheschliessung
-(Art. 98 Abs. 3 ZGB; Art. 69 Abs. 2 ZStV) sowie Entgegennahme der Namenserklärung vor der Heirat (Art. 12 Abs. 2 ZStV)
-oder der Erklärung über die Unterstellung des Namens unter das
+(Art. 98 Abs. 3 ZGB; Art. 69 Abs. 2 ZStV) sowie Entgegennahme der Namenserklärung vor der Trauung (Art. 12 ZStV) oder
+der Erklärung über die Unterstellung des Namens unter das
 Heimatrecht (Art. 14 Abs. 2 ZStV)
+
+5.2
+
+34
+
+75
+
+75
 
 150
 
 Entgegennahme des von den Partnerinnen oder Partnern einzeln
 oder gemeinsam eingereichten Gesuches um Vorbereitung zur
 Begründung der eingetragenen Partnerschaft (Art. 75b Abs. 2
+SR 211.231
+
+15
+
+172.042.110
+
+Bundesrat und Bundesverwaltung
+
+Fr.
+
 ZStV) und Entgegennahme der Erklärungen über die Erfüllung
 der Voraussetzungen für die Begründung der eingetragenen
-Partnerschaft (Art. 5 Abs. 3 PartG33; Art. 75h Abs. 2 ZStV) sowie
-die Erklärung über die Unterstellung des Namens unter das
-Heimatrecht (Art. 14 Abs. 2 ZStV)
+Partnerschaft (Art. 5 Abs. 3 PartG; Art. 75h Abs. 2 ZStV) sowie
+Entgegennahme der Namenserklärung vor der Beurkundung der
+eingetragenen Partnerschaft (Art. 12a ZStV) oder der Erklärung
+über die Unterstellung des Namens unter das Heimatrecht
+(Art. 14 Abs. 2 ZStV)
 
 150
+
+5.3
 
 Übersetzung und Beglaubigung ausländischer Dokumente sowie
 Bescheinigung der Richtigkeit von durch Drittpersonen vorgenommenen Übersetzungen, die im Rahmen der Vorbereitung der
@@ -1090,10 +1226,6 @@ Begründung der eingetragenen Partnerschaft vorgelegt werden
 müssen, pro halbe Stunde
 
 75
-
-5.2
-
-5.3
 
 6.
 
@@ -1106,24 +1238,12 @@ Dienstleistungen gemäss Ziffer 5.1 notwendig sind
 
 75
 
-6.2
-
 Übersetzung und Beglaubigung ausländischer Dokumente sowie
 Bescheinigung der Richtigkeit von durch Drittpersonen vorgenommenen Übersetzungen, die im Hinblick auf die Eheschliessung vorgelegt werden müssen, pro halbe Stunde
 
 75
 
-33
-
-SR 211.231
-
-15
-
-172.042.110
-
-Von der Bundesverwaltung erhobene Kosten und Gebühren
-
-Fr.
+6.2
 
 IV.
 
@@ -1162,9 +1282,9 @@ den nötigen Abklärungen, pro halbe Stunde
 
 172.042.110
 
-Zivilstandswesen
+Gebühren im Zivilstandswesen
 
-Anhang 434
+Anhang 435
 (Art. 4 Bst. d)
 
 Dienstleistungen des Eidgenössischen Amtes
@@ -1226,7 +1346,7 @@ Behandlung von Auskunftsgesuchen
 4.1
 
 Auskunft über die Personalien des Samenspenders gemäss Artikel 27 des Fortpflanzungsmedizingesetzes vom 18. Dezember
-199835, pro halbe Stunde
+199836, pro halbe Stunde
 
 75
 
@@ -1246,8 +1366,8 @@ Erstellen von Fotokopien:
 2
 30
 
-34
 35
+36
 
 100
 
@@ -1259,7 +1379,7 @@ SR 810.11
 
 172.042.110
 
-Von der Bundesverwaltung erhobene Kosten und Gebühren
+Bundesrat und Bundesverwaltung
 
 Fr.
 
