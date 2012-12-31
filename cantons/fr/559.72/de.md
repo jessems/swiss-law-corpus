@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "559.72"
 title: "Verordnung zur Organisation der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/30813/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/30815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6386"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 30. März 2010
 
 zur Organisation der Massnahmen gegen Gewalt anlässlich
 von Sportveranstaltungen
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 21. März 1997 über Massnahmen zur
 Wahrung der inneren Sicherheit (BWIS);
@@ -31,11 +30,8 @@ auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
-
 Allgemeines
-
 1 Diese Verordnung regelt das Verfahren und die zuständigen Behörden für
-
 die Anordnung und den Vollzug der Massnahmen, die in folgenden
 Erlassen vorgesehen sind:
 a) Konkordat über Massnahmen gegen Gewalt anlässlich von
@@ -46,25 +42,17 @@ zu diesem Konkordat (Beitrittsgesetz).
 Orte, an denen Sportveranstaltungen stattfinden (Sportklubs, Sportverbände
 oder -vereine; Stadien, Eis- oder Sporthallen) (Art. 2 Abs. 2 des
 Beitrittsgesetzes) werden in einer Spezialverordnung geregelt.
-
+3 Die Bestimmungen der Raumplanungs- und Baugesetzgebung und der
+Gesetzgebung über die öffentlichen Gaststätten bleiben vorbehalten.
 1
 
 Sportveranstaltungen, Massnahmen gegen Gewalt – V
 
 559.72
 
-3 Die Bestimmungen der Raumplanungs- und
-
-Baugesetzgebung und der
-Gesetzgebung über die öffentlichen Gaststätten und den Tanz bleiben
-vorbehalten.
 Art. 2
-
 Zuständigkeit der Oberamtmänner
-
-1
-
-Der Oberamtmann sorgt allgemein für den ordentlichen Ablauf der
+1 Der Oberamtmann sorgt allgemein für den ordentlichen Ablauf der
 Sportveranstaltungen. Er gewährleistet wenn nötig die Koordination der
 getroffenen Massnahmen, vor allem wenn mehrere insbesondere sportliche
 Veranstaltungen gleichzeitig stattfinden.
@@ -79,16 +67,13 @@ Sportveranstaltung;
 b) die Überprüfung der Rechtmässigkeit des von der Polizei angeordneten
 Polizeigewahrsams.
 Art. 3
-
 Zuständigkeit der Kantonspolizei
-
-1
-
-Die Kantonspolizei übt im Bereich der Sportveranstaltungen ihre
+1 Die Kantonspolizei übt im Bereich der Sportveranstaltungen ihre
 Aufgaben zur Vorbeugung und bei Einsätzen gemäss der Gesetzgebung
 über die Kantonspolizei aus. Sie vollzieht die vom Oberamtmann
 angeordneten Massnahmen.
 2 Die Kantonspolizei ist über einen Polizeioffizier zuständig für:
+
 a) die
 Anordnung
 der
@@ -106,6 +91,9 @@ e) die Weitergabe aller Informationen nach Artikel 13 Abs. 3 des
 Konkordats an das Bundesamt für Polizei;
 f) die Information der Behörden eines anderen Kantons in den im
 Konkordat vorgesehenen Fällen;
+g) die Weitergabe von Personendaten an die Organisatoren von
+Sportveranstaltungen in der Schweiz und die Ermächtigung dieser
+Organisatoren zur Weitergabe der Daten.
 
 2
 
@@ -113,35 +101,33 @@ Sportveranstaltungen, Massnahmen gegen Gewalt – V
 
 559.72
 
-g) die Weitergabe von Personendaten an die Organisatoren von
-Sportveranstaltungen in der Schweiz und die Ermächtigung dieser
-Organisatoren zur Weitergabe der Daten.
 Art. 4
-
 Verfahren und Rechtsmittel
-
 1 Die von der Kantonspolizei getroffenen Verfügungen sind unverzüglich
-
 dem zuständigen Oberamtmann zu melden.
+2
 Die Entscheide können gemäss dem Gesetz über die
 Verwaltungsrechtspflege mit Beschwerde angefochten werden. Die
 Zuständigkeit des Oberamtmannes zur Überprüfung der Rechtmässigkeit
 des Polizeigewahrsams (Art. 2 Abs. 4 des Beitrittsgesetzes) bleibt
 vorbehalten.
-
-2
-
 Art. 5
+
 Aufhebung
+
 Die Verordnung vom 19. Dezember 2006 über Massnahmen gegen Gewalt
 bei Sportveranstaltungen (SGF 550.13) wird aufgehoben.
 Art. 6
+
 Änderung
+
 Die Verordnung vom 22. Mai 2002 über die Massnahmen zur Wahrung der
 inneren Sicherheit (SGF 550.12) wird wie folgt geändert:
 …
 Art. 7
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Mai 2010 in Kraft.
 
 3

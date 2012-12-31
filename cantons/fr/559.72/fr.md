@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "559.72"
 title: "Verordnung zur Organisation der Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "fr"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/30813/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/30815/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6386"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 30 mars 2010
 
 organisant les mesures pour lutter contre la violence lors de
 manifestations sportives
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 21 mars 1997 instituant des mesures visant au
 maintien de la sûreté intérieure (LMSI) ;
@@ -31,12 +30,8 @@ Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête :
 Art. 1
-
 Généralités
-
-1
-
-La présente ordonnance détermine la procédure et les autorités
+1 La présente ordonnance détermine la procédure et les autorités
 compétentes pour ordonner et exécuter les mesures prévues par :
 a) le concordat instituant des mesures contre la violence lors de
 manifestations sportives (ci-après : le concordat) ;
@@ -56,8 +51,8 @@ Manifestations sportives, mesures pour lutter contre la violence – O
 
 3 Les dispositions de la législation sur l’aménagement du territoire et les
 
-constructions et de la législation sur les établissements publics et la danse
-sont réservées.
+constructions et de la législation sur les établissements publics sont
+réservées.
 Art. 2
 
 Attributions des préfets
@@ -78,11 +73,8 @@ risque ;
 b) vérifier si la garde à vue prononcée par la Police cantonale est conforme
 à la loi.
 Art. 3
-
 Attributions de la Police cantonale
-
 1 La Police cantonale exerce, en matière de manifestations sportives, ses
-
 tâches de prévention et d’intervention conformément à la législation sur la
 Police cantonale. Elle exécute les mesures ordonnées par le préfet.
 2 La Police cantonale, par un officier ou une officière de police, est
@@ -112,23 +104,19 @@ Art. 4
 
 Procédure et voies de droit
 
-1
-
 Les décisions prises par la Police cantonale sont immédiatement
 communiquées au préfet compétent.
 2 Les décisions sont sujettes à recours conformément au code de procédure
 et de juridiction administrative, sous réserve de la compétence préfectorale
 de vérifier la légalité de la garde à vue (art. 2 al. 4 de la loi d’adhésion).
+1
+
 Art. 5
-
 Abrogation
-
 L’ordonnance du 19 décembre 2006 concernant des mesures contre la
 violence lors de manifestations sportives (RSF 550.13) est abrogée.
 Art. 6
-
 Modification
-
 L’ordonnance du 22 mai 2002 sur les mesures visant au maintien de la
 sûreté intérieure (RSF 550.12) est modifiée comme il suit :
 …
