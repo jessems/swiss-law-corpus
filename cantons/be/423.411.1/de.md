@@ -1,221 +1,451 @@
 ---
 jurisdiction: "BE"
 number: "423.411.1"
-title: "Verordnung über die kulturellen Kommissionen"
+title: "Verordnung über die Organisation der kantonalen Kulturförderung und die Kulturkommissionen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/117645/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/117648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
 
 423.411.1
-7. Oktober 1998
+7. November 2012
 
 Verordnung
-über die kulturellen Kommissionen (KKV) [Titel Fassung vom 17. 12. 2008]
+über die Organisation der kantonalen Kulturförderung und die
+Kulturkommissionen (OKKV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 10 des Dekrets vom 11. März 1998 über die kulturellen Kommissionen (DKK [BSG
-423.411]),
+gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni 2012 (KKFG [BSG 423.11]),
 auf Antrag der Erziehungsdirektion,
 beschliesst:
-I. Fachkommissionen in den einzelnen Kulturbereichen [Titel Fassung vom 17. 12. 2008]
-Art. 1 [Fassung vom 17. 12. 2008]
-Anzahl, Art
-1 Die kantonalen Fachkommissionen, interkantonalen Fachkommissionen und privaten
-
-Fördereinrichtungen, die vom Regierungsrat beauftragt sind, fördern das kulturelle Schaffen in seinen
-verschiedenen Bereichen.
-2 Zu den Bereichen des kulturellen Schaffens zählen die Literatur, das Theater, der Tanz, die bildende
-
-Kunst, die Fotografie, die Architektur, die Musik, der Film, die Gestaltung und das Design.
-3 Es bestehen folgende kantonale Fachkommissionen:
+1. Gegenstand
+Art. 1
+1 Diese Verordnung regelt
 
 a
 
-deutschsprachige Literaturkommission,
+die Gewährung von Beiträgen aus dem Kulturförderungsfonds und die Bewirtschaftung des
+Fonds,
 
 b
 
-deutschsprachige Kommission für Theater und Tanz,
+die Ernennung von Kantonsvertreterinnen und Kantonsvertretern in Organe von
+Kulturinstitutionen und von kulturellen Organisationen,
 
 c
 
-Kunstkommission (bildende Kunst, Fotografie und Architektur),
+die Zuständigkeit für Massnahmen zugunsten besonderer Bedürfnisse der Fahrenden,
 
 d
 
-Musikkommission,
+die kantonalen Kulturkommissionen.
+
+2 Für die interkantonalen Kommissionen für kulturelle Fragen gelten die interkantonalen Vereinbarungen.
+
+2. Kulturförderungsfonds
+Art. 2
+Allgemeines
+1 Beiträge des Kantons im Sinn des KKFG mit Ausnahme der Betriebsbeiträge an bedeutende
+
+Kulturinstitutionen (Art. 17 und 18 KKFG) und allfälliger Beiträge an die regionale Organisation (Art. 20
+KKFG) werden aus dem Kulturförderungsfonds ausgerichtet.
+2 Sie betragen in der Regel höchstens 50 Prozent der anrechenbaren Kosten.
+3 Das Amt für Kultur informiert die Kulturschaffenden, die Kulturinstitutionen und kulturelle Organisationen
+
+in geeigneter Weise über das Gesuchsverfahren.
+Art. 3
+Zuständigkeiten
+1 Zuständig für die Gewährung von Beiträgen sind
+
+a
+
+bis zu einem Betrag von 10 000 Franken die für die deutschsprachige bzw. die
+französischsprachige Kulturförderung zuständigen Organisationseinheiten des Amtes für Kultur,
+
+b
+
+bis zu einem Betrag von 20 000 Franken das Amt für Kultur,
+
+c
+
+bis zu einem Betrag von 200 000 Franken die Erziehungsdirektion.
+
+2 Für Beiträge über 200 000 Franken gelten die verfassungsmässigen Ausgabenbefugnisse.
+
+Art. 4
+Bewirtschaftung
+Für die Anlage und Verwaltung des Kulturförderungsfonds und die Verwaltungskosten gelten die Artikel
+30 und 32 der Lotterieverordnung vom 20. Oktober 2004 (LV [BSG 935.520]) sinngemäss.
+Art. 5
+
+Koordination und Information
+1 Das Amt für Kultur und die Verwaltung des Lotteriefonds der Polizei- und Militärdirektion stellen durch
+
+geeignete Absprachen sicher, dass Beiträge aus dem Kulturförderungsfonds und aus dem Lotteriefonds
+koordiniert ausgerichtet und unerwünschte Doppelspurigkeiten vermieden werden.
+2 Sie stellen einander die erforderlichen Informationen rechtzeitig zur Verfügung.
+3 Sie informieren einander regelmässig insbesondere über
+
+a
+
+eingegangene Gesuche um Beiträge aus dem Kulturförderungsfonds und aus dem Lotteriefonds,
+
+b
+
+bewilligte Beiträge,
+
+c
+
+absehbare bedeutende Vorhaben, die den Kulturförderungsfonds oder den Lotteriefonds
+betreffen können.
+
+3. Kantonsvertreterinnen und Kantonsvertreter
+Art. 6
+Ernennung
+1 Der Regierungsrat ernennt die Kantonsvertreterinnen und Kantonsvertreter in die Leitungsorgane der
+
+folgenden Kulturinstitutionen:
+a
+
+Stiftung Bernisches Historisches Museum,
+
+b
+
+Stiftung Kunstmuseum Bern,
+
+c
+
+Stiftung Zentrum Paul Klee,
+
+d
+
+Stiftung Konzert Theater Bern.
+
+2 Er ernennt die Kantonsvertreterinnen und Kantonsvertreter in Organe der weiteren Kulturinstitutionen
+
+von mindestens nationaler Bedeutung und mit einem für die Schweiz einmaligen Angebot im Sinn von
+Artikel 17 KKFG.
+3 Die Erziehungsdirektion ernennt die Kantonsvertreterinnen und Kantonsvertreter in Organe der übrigen
+
+Kulturinstitutionen und der kulturellen Organisationen.
+Art. 7
+Amtsdauer, Altersgrenze, Aufgaben
+Die Amtsdauer, die Altersgrenze und die Aufgaben der Kantonsvertreterinnen und Kantonsvertreter
+richten sich nach der Verordnung vom 24. August 1994 über die Kantonsvertreterinnen und
+Kantonsvertreter [BSG 153.15], soweit für die Kulturinstitutionen und die kulturellen Organisationen keine
+anders lautenden besonderen Regelungen gelten.
+4. Massnahmen zugunsten der Fahrenden
+Art. 8
+Zuständigkeiten
+1 Massnahmen zugunsten besonderer Bedürfnisse der Fahrenden obliegen der zuständigen Stelle der
+
+Direktion, in deren Aufgabenbereich das betreffende Geschäft fällt.
+2 Die Zuständigkeit für die Gewährung von Beiträgen aus dem Lotteriefonds richtet sich nach der
+
+Lotteriegesetzgebung, die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsfonds
+richtet sich nach Artikel 3.
+Art. 9
+Arbeitsgruppe
+1 Die Justiz-, Gemeinde- und Kirchendirektion, die Polizei- und Militärdirektion, die Gesundheits- und
+
+Fürsorgedirektion und die Erziehungsdirektion setzen für die Planung und Umsetzung von Massnahmen
+zugunsten der Fahrenden eine gemeinsame Arbeitsgruppe ein.
+2 Die Arbeitsgruppe
+
+a
+
+plant Massnahmen zugunsten besonderer Bedürfnisse der Fahrenden,
+
+b
+
+koordiniert die Tätigkeiten der kantonalen Stellen und gegebenenfalls von Dritten,
+
+c
+
+prüft Gesuche um Beiträge oder andere Massnahmen zugunsten der Fahrenden,
+
+d
+
+stellt der für den Entscheid zuständigen Stelle Antrag.
+
+3 Die Arbeitsgruppe wird von der Justiz-, Gemeinde- und Kirchendirektion geleitet. Im Übrigen konstituiert
+
+sie sich selbst. Sie kann bei Bedarf Vertreterinnen und Vertreter kantonaler Stellen oder Dritte beiziehen.
+5. Kulturkommissionen
+5.1 Bestand
+Art. 10
+1 Kantonale Kulturkommissionen sind
+
+a
+
+die deutschsprachige Kommission für allgemeine kulturelle Fragen,
+
+b
+
+die französischsprachige Kommission für allgemeine kulturelle Fragen,
+
+c
+
+die Fachkommissionen für einzelne Kultursparten.
+
+2 Fachkommissionen sind
+
+a
+
+die deutschsprachige Literaturkommission,
+
+b
+
+die deutschsprachige Kommission für Theater und Tanz,
+
+c
+
+die Kunstkommission,
+
+d
+
+die Musikkommission,
 
 e
 
-Filmkommission.
+die Filmkommission.
 
-4 Für die interkantonalen Fachkommissionen und die privaten Fördereinrichtungen gelten die besonderen
+5.2 Aufgaben und Zusammenarbeit
+Art. 11
+Kulturkommissionen
+1 Die Kulturkommissionen beraten und unterstützen das Amt für Kultur in Fragen der Kulturförderung.
+2 Die Kommissionen
 
-Erlasse oder interkantonalen Vereinbarungen.
-Art. 2
-Allgemeine Aufgaben
-1 Die Fachkommissionen beschäftigen sich mit den in Artikel 2 DKK [BSG 423.411] genannten Aufgaben.
-2 Die Fachkommissionen können mit der Prüfung besonderer Fragen im Sinne von Artikel 15 des
+a
 
-Kulturförderungsgesetzes [BSG 423.11] betraut werden. Sie können von sich aus Anregungen und
-Vorschläge unterbreiten, die für ihren Wirkungskreis von Interesse sind.
-Art. 3
-Besondere Aufgaben der Kunstkommission [Fassung vom 17. 12. 2008]
-1 Neben den in Artikel 2 DKK [BSG 423.411] genannten Aufgaben arbeitet die Kunstkommission [Fassung
+erkennen, beobachten und würdigen neue Erscheinungsformen des kulturellen Wirkens,
 
-vom 17. 12. 2008] Anträge über die Verwendung des Kredits für Ankäufe von Kunstwerken durch den
+b
 
-Kanton aus.
-2 Sie berät die Bau-, Verkehrs- und Energiedirektion in den Belangen von «Kunst am Bau» sowie bei der
+beraten das Amt für Kultur im Hinblick auf eine zeitgemässe Kulturpolitik,
 
-Verwendung der zu diesem Zweck bereitgestellten Kredite.
-3 Sie ist vor dem Erlass von Regelungen der Bau-, Verkehrs- und Energiedirektion in den Belangen von
+c
 
-«Kunst am Bau» anzuhören. [Eingefügt am 17. 12. 2008]
-Art. 4 [Fassung vom 17. 12. 2008]
-Organisation
-1 Die deutschsprachige Literaturkommission und die deutschsprachige Kommission für Theater und Tanz
+fördern den Kontakt zwischen dem Amt für Kultur einerseits und Kulturschaffenden,
+Kulturinstitutionen und kulturellen Organisationen anderseits,
 
-setzen sich aus höchstens sieben Mitgliedern zusammen.
+d
 
-2 Die Kunstkommission setzt sich aus höchstens zehn Mitgliedern zusammen, von denen mindestens
+unterbreiten dem Amt für Kultur Vorschläge und Anträge, insbesondere betreffend Wettbewerbe,
+die Verleihung von Preisen und anderen Auszeichnungen und weitere besondere Massnahmen.
 
-zwei französischsprachig sind.
-3 Die Musikkommission setzt sich aus höchstens acht Mitgliedern zusammen, von denen mindestens
+3 Das Amt für Kultur kann die Kommissionen mit der Prüfung oder Vorbereitung besonderer Geschäfte
 
-eines französischsprachig ist.
-4 Die Filmkommission setzt sich aus höchstens sieben Mitgliedern zusammen, von denen mindestens
+beauftragen.
+4 Die Kommissionen haben keine Entscheidbefugnis und können Dritten keine entgeltlichen Aufträge
 
-eines französischsprachig ist.
-Art. 5 [Fassung vom 17. 12. 2008]
-Zusammensetzung
-1 Die Fachkommissionen setzen sich aus Fachleuten der jeweiligen Kulturbereiche zusammen.
-2 Die Kulturschaffenden, die Regionen, die Kulturbereiche sowie die beiden Geschlechter müssen
-
-angemessen vertreten sein.
-3 Die Wahl von ausserkantonalen Fachleuten in die Fachkommissionen ist möglich.
-4 Niemand kann gleichzeitig Mitglied von mehreren Fachkommissionen sein.
-
-Art. 6
-Unterkommissionen
-Die deutschsprachigen und die französischsprachigen Mitglieder der zweisprachigen Fachkommissionen
-können für ihre jeweilige Sprachregion eigene Unterkommissionen bilden. Diese konstituieren sich selber
-und können eigene Reglemente im Sinne von Artikel 5 DKK [BSG 423.411] erlassen.
-Art. 7
-Ernennung, Amtsdauer
-1 Die Mitglieder der Fachkommissionen werden auf Antrag der Erziehungsdirektion durch den
-
-Regierungsrat ernannt. Vor Ernennung der Mitglieder der Kunstkommission [Fassung vom 17. 12. 2008] ist
-die Bau-, Verkehrs- und Energiedirektion anzuhören.
-2 Der Regierungsrat bestimmt auf Antrag der Fachkommissionen die Kommissionspräsidentinnen und -
-
-präsidenten.
-3 Die Amtsdauer beträgt vier Jahre und kann einmal erneuert werden.
-
-II. Kommissionen für allgemeine kulturelle Fragen [Titel Fassung vom 17. 12. 2008]
-Art. 8
-1 Die deutschsprachige Kommission für allgemeine kulturelle Fragen setzt sich aus höchstens neun
-
-Mitgliedern zusammen, die durch den Regierungsrat ernannt werden, wobei jede der fünf [Fassung vom
-17. 12. 2008] deutsch- oder zweisprachigen Fachkommissionen ein Mitglied zur Ernennung [Fassung vom
-17. 12. 2008] vorschlägt.
-2 Die französischsprachige Kommission für allgemeine kulturelle Fragen setzt sich aus höchstens neun
-
-Mitgliedern zusammen, die durch den Regierungsrat ernannt werden, wobei jede der fünf [Fassung vom
-17. 12. 2008] französisch- oder zweisprachigen Fachkommissionen ein Mitglied zur Ernennung [Fassung
-vom 17. 12. 2008] vorschlägt. Die übrigen Mitglieder werden nach Anhörung des Rats für
-französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel (Art. 46 Abs. 1 Bst. e des
-Gesetzes vom 13. September 2004 über das Sonderstatut des Berner Juras und über die
-französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel [Sonderstatutsgesetz, SStG] [BSG
-102.1]) durch den Bernjurassischen Rat vorgeschlagen (Art. 26 Bst. b SStG). [Fassung vom 2. 11. 2005]
-3 Die Präsidentinnen oder Präsidenten der beiden Kommissionen für allgemeine kulturelle Fragen werden
-
-auf Antrag der Erziehungsdirektion durch den Regierungsrat ernannt. Sie können nicht gleichzeitig
-Mitglied einer Fachkommission sein. Im Übrigen organisieren sich die Kommissionen selbst. [Fassung vom
-17. 12. 2008]
-4 Die Amtsdauer beträgt vier Jahre und kann einmal erneuert werden.
-
-III. Gemeinsame Bestimmungen
-Art. 9 [Fassung vom 17. 12. 2008]
-Zusammenarbeit und Informationsaustausch
-
-1 Jede einsprachige Kommission stellt die Zusammenarbeit und den Informationsaustausch mit der
-
-entsprechenden anderssprachigen kantonalen oder interkantonalen Kommission sicher.
-2 Die kantonalen Fachkommissionen stellen die Zusammenarbeit und den Informationsaustausch
-
-untereinander sowie mit den interkantonalen Fachkommissionen und den privaten Fördereinrichtungen
-sicher, insbesondere in Bezug auf interdisziplinäre oder transdisziplinäre Kulturfragen.
-3 Das Amt für Kultur fördert und unterstützt die Zusammenarbeit und den Informationsaustausch.
-
-Art. 10
-Geschäftsstellen [Fassung vom 17. 12. 2008]
-1 Das Amt für Kultur der Erziehungsdirektion führt die Geschäftsstellen [Fassung vom 17. 12. 2008] der
-
-Kommissionen.
-2 Das Amt für Grundstücke und Gebäude [Fassung vom 20. 10. 2004] der Bau-, Verkehrs- und
-
-Energiedirektion führt die Geschäftsstelle der Kunstkommission [Fassung vom 17. 12. 2008] , wenn die
-Arbeiten Kunstprojekte [Fassung vom 17. 12. 2008] an oder in kantonalen Gebäuden und Anlagen
-betreffen.
-3 Die mit der Geschäftsführung beauftragten Mitarbeiterinnen und Mitarbeiter und bei Bedarf andere
-
-Personen, welche die zuständige Direktion vertreten, nehmen an den Kommissionssitzungen teil. Sie
-haben beratende Stimme und können Anträge stellen.
-Art. 11 [Fassung vom 17. 12. 2008]
-Entschädigungen
-1 Die Entschädigungen der Kommissionsmitglieder richten sich nach der Verordnung vom 2. Juli 1980
-
-über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen [BSG 152.256].
-2 Das Taggeld der freischaffenden oder selbständig erwerbenden Kommissionsmitglieder beträgt das
-
-Doppelte des Ansatzes gemäss der Verordnung über die Taggelder und Reiseentschädigungen der
-Mitglieder staatlicher Kommissionen.
-IV. Übergangs- und Schlussbestimmungen
+erteilen.
 Art. 12
-Mitglieder bisheriger Kommissionen
-Die Mitglieder der bisherigen kulturellen Kommissionen können ihr Mandat innerhalb der neuen
-Kommission, die sich mit dem entsprechenden Bereich befasst, zu Ende führen. Sie können für eine
-weitere Amtsperiode ernannt werden, sofern ihr Mandat noch nie erneuert worden ist.
-Art. 13
-Änderung eines Erlasses
-Die Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Erziehungsdirektion
-[Aufgehoben durch V vom 27. 11. 2002 über die Organisation und die Aufgaben der Erziehungsdirektion, BSG
-152.221.181] (Organisationsverordnung ERZ; OrV ERZ) wird wie folgt geändert:
+Kommissionen für allgemeine kulturelle Fragen
+1 Die deutschsprachige und die französischsprachige Kommission für allgemeine kulturelle Fragen
 
+befassen sich insbesondere mit spartenübergreifenden und interdisziplinären kulturellen Fragen.
+2 Sie sorgen für den kulturellen Austausch.
+3 Sie koordinieren die eigene Arbeit mit derjenigen der anderssprachigen Kommission für allgemeine
+
+kulturelle Fragen, der kantonalen Fachkommissionen und der interkantonalen Kommissionen für kulturelle
+Fragen.
+Art. 13
+
+Fachkommissionen
+Die Fachkommissionen nehmen die Aufgaben nach Artikel 11 für die ihnen zugewiesene Kultursparte
+wahr.
 Art. 14
+Besondere Aufgaben der Kunstkommission
+1 Die Kunstkommission berät die zuständigen Stellen des Kantons im Hinblick auf den Erwerb von
+
+Kunstwerken und in Fragen betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten und
+Anlagen.
+2 Die zuständigen Stellen hören die Kunstkommission vor der Erteilung von Aufträgen betreffend Kunst im
+
+öffentlichen Raum oder für öffentliche Bauten und Anlagen an.
+3 Die Bau-, Verkehrs- und Energiedirektion hört die Kunstkommission vor dem Erlass von Regelungen
+
+betreffend Kunst im öffentlichen Raum oder für öffentliche Bauten und Anlagen an.
+Art. 15
+Besondere Aufgaben der Filmkommission
+Die Filmkommission prüft insbesondere Gesuche im Bereich der Filmförderung.
+Art. 16
+Zusammenarbeit
+1 Die Kulturkommissionen arbeiten mit den andern kantonalen Kulturkommissionen und mit den
+
+interkantonalen Kommissionen für kulturelle Fragen zusammen.
+2 Das Amt für Kultur fördert die Zusammenarbeit unter den Kommissionen und den
+
+spartenübergreifenden Austausch.
+5.3 Organisation
+Art. 17
+Mitgliederzahl
+1 Die Kulturkommissionen bestehen aus fünf bis zehn Mitgliedern.
+2 Die Erziehungsdirektion bestimmt die Mitgliederzahl der einzelnen Kommissionen.
+
+Art. 18
+Ernennung
+1 Die Erziehungsdirektion ernennt die Mitglieder der Kulturkommissionen.
+2 Die Bau-, Verkehrs- und Energiedirektion wirkt bei der Ernennung der Mitglieder der Kunstkommission
+
+mit.
+Art. 19
+Fachkommissionen
+1 Die Fachkommissionen setzen sich aus Fachpersonen der betreffenden Kultursparte zusammen.
+2 Die Mehrheit der Kommissionsmitglieder ist im Kanton Bern wohnhaft oder überwiegend im Kanton Bern
+
+beruflich tätig.
+3 Die Erziehungsdirektion achtet auf eine angemessene Vertretung der Kulturschaffenden, der
+
+künstlerischen Ausdrucksformen der Sparte, der Regionen und der Geschlechter.
+4 In der Kunstkommission, der Musikkommission und der Filmkommission müssen die französische
+
+Sprache und die frankophone Kultur angemessen vertreten sein.
+5 Niemand darf gleichzeitig Mitglied von zwei Fachkommissionen sein.
+
+Art. 20
+Kommissionen für allgemeine kulturelle Fragen
+1 In der deutschsprachigen Kommission für allgemeine kulturelle Fragen sind die Fachkommissionen und
+
+die Organisationen, denen der Kanton im Sinn von Artikel 31 und 32 KKFG Aufgaben übertragen hat, mit
+
+je einer Person, in der Regel mit der Präsidentin oder dem Präsidenten, vertreten.
+2 In der französischsprachigen Kommission für allgemeine kulturelle Fragen sind die Kunstkommission,
+
+die Musikkommission und die Filmkommission sowie die interkantonalen Kommissionen für besondere
+Kultursparten mit je einer französischsprachigen Person vertreten. Der Bernjurassische Rat schlägt
+höchstens vier weitere Mitglieder aus dem Berner Jura bindend vor.
+3 Die Erziehungsdirektion hört vor der Ernennung von Mitgliedern der französischsprachigen Kommission
+
+für allgemeine kulturelle Fragen aus dem Amtsbezirk Biel den Rat für französischsprachige
+Angelegenheiten des zweisprachigen Amtsbezirks Biel an.
+Art. 21
+Amtsdauer
+1 Die Amtsdauer der Kommissionsmitglieder beträgt vier Jahre.
+2 Sie beginnt für jedes Kommissionsmitglied individuell mit der Ernennung.
+3 Die Kommissionsmitglieder können nach Ablauf der Amtsdauer für eine weitere Amtsdauer ernannt
+
+werden.
+Art. 22
+Präsidium
+1 Die Erziehungsdirektion ernennt auf Antrag der Kulturkommissionen deren Präsidentin oder
+
+Präsidenten.
+2 Die Präsidentinnen oder Präsidenten der deutschsprachigen und der französischsprachigen
+
+Kommission für allgemeine kulturelle Fragen dürfen nicht gleichzeitig Mitglied einer Fachkommission sein.
+Art. 23
+Beschlussfähigkeit, Beschlüsse
+1 Die Kulturkommissionen sind beschlussfähig, wenn die Mehrheit der Kommissionsmitglieder anwesend
+
+ist.
+2 Sie beschliessen mit der Mehrheit der Stimmenden. Die Präsidentin oder der Präsident stimmt mit und
+
+gibt im Fall der Stimmengleichheit den Stichentscheid.
+3 Die Kommissionen können Beschlüsse auf dem Zirkulationsweg fassen, wenn alle Mitglieder mit diesem
+
+Verfahren einverstanden sind.
+Art. 24
+Ausstand
+Die Pflicht zum Ausstand richtet sich nach Artikel 59 des Personalgesetzes vom 16. September 2004 (PG
+[BSG 153.01]).
+
+Art. 25
+Geschäftsstelle
+1 Das Amt für Kultur führt die Geschäftsstelle für die Kulturkommissionen, soweit diese Verordnung nichts
+
+anderes bestimmt oder das Amt und die Kommission im Einzelfall nichts anderes vereinbaren.
+2 Das Amt für Grundstücke und Gebäude der Bau-, Verkehrs- und Energiedirektion führt die
+
+Geschäftsstelle der Kunstkommission, soweit sich diese mit Aufträgen für Kunst im öffentlichen Raum oder
+für öffentliche Bauten und Anlagen befasst.
+Art. 26
+Verhältnis zur Verwaltung
+1 Die zuständige Stelle der zuständigen Direktion entscheidet über die Anträge der Kulturkommissionen.
+2 Die mit der Geschäftsführung beauftragten Mitarbeiterinnen und Mitarbeiter des Kantons (Art. 25)
+
+nehmen mit beratender Stimme und Antragsrecht an den Sitzungen der Kulturkommissionen teil. Die
+zuständige Stelle kann für bestimmte Geschäfte weitere Personen mit beratender Stimme und
+Antragsrecht an die Sitzungen entsenden.
+Art. 27
+
+Konstituierung
+1 Die Kulturkommissionen konstituieren sich im Rahmen der Vorgaben dieser Verordnung selbst.
+2 Sie können für ihre Organisation ein Reglement erlassen. Dieses unterliegt der Genehmigung durch die
+
+Erziehungsdirektion.
+5.4 Rechte und Pflichten der Kommissionsmitglieder
+Art. 28
+Personenbezogene Beiträge
+1 Die Mitglieder der Kulturkommissionen dürfen während ihrer Amtsdauer keine personenbezogenen
+
+Beiträge entgegennehmen und keine anderweitigen Vorteile erlangen, die in einem Zusammenhang mit
+der Tätigkeit der Kommission stehen.
+2 Sie dürfen Beiträge für eigene Vorhaben erst nach Ablauf ihrer Amtsdauer beantragen.
+
+Art. 29
+Taggeld und Auslagenersatz
+1 Die Mitglieder der Kulturkommissionen haben Anspruch auf ein Taggeld und auf Auslagenersatz nach
+
+Massgabe der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder
+staatlicher Kommissionen [BSG 152.256].
+2 Freischaffende und selbständigerwerbende Kommissionsmitglieder haben Anspruch auf ein doppeltes
+
+Taggeld.
+Art. 30
+Jahresentschädigungen
+1 Die Präsidentinnen und Präsidenten der Kulturkommissionen erhalten für ihre Funktion zusätzlich zum
+
+Taggeld eine Jahresentschädigung.
+2 Die Mitglieder von Kulturkommissionen können für aufwändige Aufgaben der Kommission zusätzlich
+
+zum Taggeld eine Jahresentschädigung erhalten.
+Art. 31
+Amtsgeheimnis, Annahme von Geschenken, Nebenbeschäftigung, Haftung
+Für das Amtsgeheimnis, die Annahme von Geschenken, die Nebenbeschäftigung und die Haftung gelten
+die Bestimmungen des PG.
+5.5 Besondere Gremien
+Art. 32
+1 Die zuständige Stelle der zuständigen Direktion kann für einzelne Aufgaben, insbesondere für die
+
+Durchführung von Wettbewerben, besondere nicht ständige Gremien wie namentlich eine Jury einsetzen.
+2 Für nicht ständige Gremien gelten die Artikel 23 bis 29 und 31 sinngemäss, soweit die zuständige Stelle
+
+im konkreten Fall nichts anderes anordnet.
+6. Übergangs- und Schlussbestimmungen
+Art. 33
+Hängige Verfahren
+Auf hängige Verfahren betreffend die Ausrichtung von Beiträgen finden ab dem Zeitpunkt des
+Inkrafttretens dieser Verordnung die Bestimmungen dieser Verordnung Anwendung.
+Art. 34
+Amtsdauer der Kommissionsmitglieder
+1 Die Mitglieder der bestehenden Kulturkommissionen bleiben bis zum Ablauf ihrer Amtsdauer gewählt.
+
+Die Beendigung der Amtsdauer richtet sich nach dieser Verordnung.
+2 Nach bisherigem Recht geleistete Amtsdauern werden für die Amtszeitbeschränkung nach Artikel 21
+
+Absatz 3 berücksichtigt.
+
+Art. 35
+Änderung von Erlassen
+Folgende Erlasse werden geändert:
+1. Verordnung vom 2. November 2005 über das Sonderstatut des Berner Juras und über die
+französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
+(Sonderstatutsverordnung, SStV [BSG 102.111]):
+2. Lotterieverordnung vom 20. Oktober 2004 (LV [BSG 935.520]):
+Art. 36
+Aufhebung eines Erlasses
+Die Verordnung vom 7. Oktober 1998 über die kulturellen Kommissionen (KKV) wird aufgehoben (BSG
+423.411.1).
+Art. 37
 Inkrafttreten
-Diese Verordnung tritt am 1. März 1999 in Kraft.
-Bern, 7. Oktober 1998
+Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+Bern, 7. November 2012
 Im Namen des Regierungsrates
-Der Präsident: Annoni
+Der Präsident: Rickenbacher
 Der Staatsschreiber: Nuspliger
 Anhang
-7.10.1998 V
-BAG 98–73, in Kraft am 1. 3. 1999
-Änderungen
-
-20.10.2004 V
-BAG 04–86, in Kraft am 1. 1. 2005
-2.11.2005 V
-Sonderstatutsverordnung, BAG 05–130 (Art. 23), in Kraft am 1. 1. 2006
-5.3.2008 V
-über die Organisation und die Aufgaben der Erziehungsdirektion, BAG 08–32 (II.), in Kraft am 1. 5. 2008
-17.12.2008 V
-BAG 09–8, in Kraft am 1. 1. 2009
-Übergangsbestimmungen
-1. Die laufende Amtsdauer der Mitglieder der bisherigen französischsprachigen
-Literaturkommission endet mit Inkrafttreten dieser Änderung.
-2. Die bisherigen deutschsprachigen Mitglieder der Kommission für Theater und Tanz beenden ihre
-laufende Amtsdauer. Die laufende Amtsdauer der französischsprachigen Mitglieder der
-Kommission endet mit Inkrafttreten dieser Änderung.
-3. Die Mitglieder der bisherigen Kommission für Kunst und Architektur beenden ihre laufende
-Amtsdauer als Mitglieder der Kunstkommission. Die Kunstkommission wird auf Inkrafttreten
-dieser Änderung ergänzt mit den zusätzlich vorgesehenen Mitgliedern.
-4. Die Mitglieder der bisherigen Kommission für Foto und Film sowie der Musikkommission
-beenden ihre laufende Amtsdauer. Sie werden nicht ersetzt, solange die maximale Anzahl
-Mitglieder gemäss dieser Änderung überschritten ist.
-5. Die laufende Amtsdauer der Mitglieder der bisherigen Kommission für angewandte Kunst endet
-mit Inkrafttreten dieser Änderung.
+7.11.2012 V
+BAG 12–105, in Kraft am 1. 1. 2013
