@@ -5,18 +5,15 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/785"
 title: "Règlement interne de la Commission pour la technologie et l'innovation (CTI) du 21 octobre 2010"
 short: "CTI"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/785/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-785-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/785/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-785-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Règlement interne
-de la Commission pour la technologie
-et l’innovation (CTI)
-
 420.124.1
-
-du 21 octobre 2010 (Etat le 1er janvier 2011)
+Règlement interne
+de la Commission pour la technologie et l’innovation (CTI)
+du 21 octobre 2010 (Etat le 1er janvier 2013)
 Approuvé par le Conseil fédéral le 24 novembre 2010
 
 La Commission pour la technologie et l’innovation (CTI),
@@ -148,6 +145,8 @@ La présidence assume les tâches suivantes:
 
 2
 
+2
+
 a.
 
 elle statue sur les demandes relatives à des projets de recherche appliquée et
@@ -168,10 +167,6 @@ d.
 elle coordonne les mesures d’encouragement avec le Fonds national suisse et
 les unités administratives de la Confédération (art. 16f, al. 4, LERI);
 
-Règlement interne de la CTI
-
-420.124.1
-
 e.
 
 elle veille au monitorage et au controlling dans le domaine de la CTI
@@ -181,13 +176,18 @@ l’innovation, O-LERI2);
 f.
 
 elle adopte le rapport d’activité annuel;
+RS 420.11
+
+Règlement interne de la CTI
+
+420.124.1
 
 g.
 
 elle adopte le programme pluriannuel, les autres dossiers à l’intention du
-Département fédéral de l’économie et du Conseil fédéral ainsi que les prises
-de position relatives à des consultations internes à l’administration. Elle peut
-déléguer ces tâches à un comité de présidence qu’elle aura désigné;
+Département fédéral de l’économie, de la formation et de la recherche3 et du
+Conseil fédéral ainsi que les prises de position relatives à des consultations
+internes à l’administration. Elle peut déléguer ces tâches à un comité de présidence qu’elle aura désigné;
 
 h.
 
@@ -239,16 +239,7 @@ présidence.
 3 Il confie la suppléance à un vice-président pour les cas d’empêchement.
 4 Il surveille l’activité du secrétariat (art. 16g, al. 4, LERI).
 
-2
-
-RS 420.11
-
-3
-
-420.124.1
 Art. 7
-
-Science et recherche
 
 Domaines d’encouragement
 
@@ -257,10 +248,20 @@ Domaines d’encouragement
 de compétence:
 a.
 
+3
+
 ils statuent sur des demandes qui concernent:
 1. des contributions en faveur de projets de recherche appliquée et de
 développement allant jusqu’à 1 million de francs,
 2. d’autres types de soutien par la CTI conformément à la LERI;
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+
+3
+
+420.124.1
+
+Science et recherche
 
 b.
 
@@ -324,18 +325,15 @@ le reste du personnel.
 
 3 Le directeur et les responsables de service constituent la direction.
 
-4
-
-Règlement interne de la CTI
-
 Art. 9
-
-420.124.1
 
 Tâches
 
 Le secrétariat prépare les dossiers de la CTI et exécute ses décisions (art. 16g, al. 1,
 LERI).Il assume notamment les tâches suivantes:
+
+4
+
 a.
 
 il organise les séances des organes de décision de la CTI et établit les procès-verbaux;
@@ -351,6 +349,10 @@ il soumet pour décision aux organes de décision de la CTI les dossiers relatif
 d.
 
 il rédige les documents qui doivent être signés par les organes de décision;
+
+Règlement interne de la CTI
+
+420.124.1
 
 e.
 
@@ -406,13 +408,7 @@ cours du secrétariat.
 
 la présidence et des domaines d’encouragement et y dispose d’une représentation
 adéquate.
-
-5
-
-420.124.1
 Art. 12
-
-Science et recherche
 
 Tâches du directeur
 
@@ -430,11 +426,16 @@ a.
 il représente, sur mandat du président, les intérêts de la CTI vis-à-vis de
 l’extérieur;
 
+5
+
+420.124.1
+
+Science et recherche
+
 b.
 
 il informe régulièrement la CTI et la présidence de l’activité du secrétariat et
-veille au flux d’informations au sein de la CTI en s’appuyant sur une
-conception élaborée par la présidence;
+veille au flux d’informations au sein de la CTI en s’appuyant sur une conception élaborée par la présidence;
 
 c.
 
@@ -484,12 +485,6 @@ délibérer valablement si la moitié au moins des membres est présente.
 
 nent leurs décisions à la majorité simple des membres présents; le président du
 domaine d’encouragement ou le président tranche en cas d’égalité des voix.
-6
-
-Règlement interne de la CTI
-
-420.124.1
-
 3 Les domaines d’encouragement, la présidence et l’assemblée des membres peuvent
 
 prendre leurs décisions par voie de circulation ou par le biais des moyens de télécommunication, à moins que trois membres au moins ne demandent une délibération
@@ -504,6 +499,12 @@ Procès-verbal
 
 noms des participants aux séances, les propositions soumises et les décisions prises,
 et résument la teneur des délibérations.
+6
+
+Règlement interne de la CTI
+
+420.124.1
+
 2 Chaque procès-verbal est signé par la personne qui l’a établi et par celle qui a
 
 conduit la séance.
@@ -545,18 +546,8 @@ tenus au secret de fonction en ce qui concerne les faits confidentiels qui parvi
 à leur connaissance dans le cadre de leur activité au sein des autorités fédérales.
 2 La récusation est régie par l’art. 10 de la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative3.
-
-3
-
-RS 172.021
-
-7
-
-420.124.1
+procédure administrative4.
 Art. 19
-
-Science et recherche
 
 Rapports et information du public
 
@@ -566,18 +557,26 @@ les directives stratégiques de la Confédération ont été mises en œuvre et 
 répercussions de l’activité d’encouragement sur l’économie nationale. Il peut en
 outre émettre des recommandations à l’intention des unités administratives actives
 dans le domaine de l’encouragement de l’innovation (art. 16f, al. 5, LERI et
-art. 10nbis, al. 2, O-LERI4).
+art. 10nbis, al. 2, O-LERI5).
 2 La CTI et le secrétariat informent le public de leurs activités.
 
+4
+5
+
+RS 172.021
+RS 420.11
+
+7
+
+420.124.1
+
 Section 6
+
+Science et recherche
 
 Disposition finale
 
 Art. 20
 Le présent règlement entre en vigueur le 1er janvier 2011.
 
-4
-
 8
-
-RS 420.11

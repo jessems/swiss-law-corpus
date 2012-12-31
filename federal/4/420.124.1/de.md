@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/785"
 title: "Geschäftsreglement vom 21. Oktober 2010 der Kommission für Technologie und Innovation (KTI)"
 short: "KTI"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/785/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-785-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/785/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-785-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Innovation (KTI)
 
 420.124.1
 
-vom 21. Oktober 2010 (Stand am 1. Januar 2011)
+vom 21. Oktober 2010 (Stand am 1. Januar 2013)
 vom Bundesrat genehmigt am 24. November 2010
 
 Die Kommission für Technologie und Innovation (KTI),
@@ -185,7 +185,9 @@ Es verabschiedet den jährlichen Tätigkeitsbericht.
 g.
 
 Es verabschiedet das Mehrjahresprogramm und die übrigen Geschäfte
-zuhanden des Eidgenössischen Volkswirtschaftsdepartements und des Bundesrates sowie die Stellungnahmen im Rahmen verwaltungsinterner Konsultationen. Es kann diese Aufgaben einem von ihm bestimmten Präsidiumsausschuss übertragen.
+zuhanden des Eidgenössischen Departement für Wirtschaft, Bildung und
+Forschung3 und des Bundesrates sowie die Stellungnahmen im Rahmen verwaltungsinterner Konsultationen. Es kann diese Aufgaben einem von ihm
+bestimmten Präsidiumsausschuss übertragen.
 
 h.
 
@@ -239,10 +241,12 @@ sidentin oder einen Vizepräsidenten mit der Stellvertretung.
 4 Die Präsidentin oder der Präsident beaufsichtigt die Tätigkeit der Geschäftsstelle
 
 (Art. 16g Abs. 4 FIFG).
-
 2
+3
 
 SR 420.11
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 
 3
 
@@ -332,7 +336,8 @@ Art. 9
 
 Aufgaben
 
-Die Geschäftsstelle bereitet die Geschäfte der KTI vor und vollzieht deren Beschlüsse (Art. 16g Abs. 1 FIFG). Sie nimmt insbesondere die folgenden Aufgaben wahr:
+Die Geschäftsstelle bereitet die Geschäfte der KTI vor und vollzieht deren Beschlüsse (Art. 16g Abs. 1 FIFG). Sie nimmt insbesondere die folgenden Aufgaben
+wahr:
 a.
 
 Sie organisiert die Sitzungen der Entscheidungsorgane der KTI und erstellt
@@ -417,9 +422,9 @@ Wissenschaft und Forschung
 
 Aufgaben der Direktorin oder des Direktors
 
-1 Die Direktorin oder der Direktor leitet die Geschäftsstelle und trägt die Verantwor-
+1 Die Direktorin oder der Direktor leitet die Geschäftsstelle und trägt die Verant-
 
-tung für deren Tätigkeiten.
+wortung für deren Tätigkeiten.
 2 Sie oder er bereitet zusammen mit der Präsidentin oder dem Präsidenten der KTI
 
 die Sitzungen der Mitgliederversammlung und des Präsidiums vor, namentlich die
@@ -551,7 +556,7 @@ Vertraulichkeit und Ausstand
 Expertinnen und Experten sind verpflichtet, das Amtsgeheimnis über vertrauliche
 Tatsachen zu wahren, die ihnen bei ihrer Tätigkeit für die Bundesbehörden zur
 Kenntnis gelangen.
-2 Für den Ausstand gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 19683
+2 Für den Ausstand gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 19684
 
 über das Verwaltungsverfahren.
 Art. 19
@@ -563,15 +568,15 @@ Berichterstattung und Information der Öffentlichkeit
 die strategischen Vorgaben des Bundes umgesetzt wurden und welche volkswirtschaftlichen Effekte aus der Fördertätigkeit resultieren. Der Bericht kann ausserdem
 Empfehlungen zuhanden von Verwaltungseinheiten enthalten, die im Bereich der
 Innovationsförderung tätig sind (Art. 16f Abs. 5 FIFG und Art. 10nbis Abs. 2
-V-FIFG4).
+V-FIFG5).
 2 Die KTI und die Geschäftsstelle informieren die Öffentlichkeit über ihre Tätigkeit.
 
 6. Abschnitt: Schlussbestimmung
 Art. 20
 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
 
-3
 4
+5
 
 8
 
