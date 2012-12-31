@@ -4,175 +4,109 @@ sr: "173.320.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/489"
 title: "Reglement vom 6. August 2007 über die Schlichtungsstelle des Bundesverwaltungsgerichts"
 lang: "de"
-version: "2008-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/489/20080601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-489-20080601-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/489/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-489-20130101-de-xml-5.xml"
+format: "akn"
 ---
 
-Reglement
-über die Schlichtungsstelle
-des Bundesverwaltungsgerichts
-
 173.320.11
 
-vom 6. August 2007 (Stand am 1. Juni 2008)
+Reglement <br>über die Schlichtungsstelle<br>des Bundesverwaltungsgerichts
 
-Das Bundesverwaltungsgericht,
-gestützt auf Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom
-17. Juni 20051 und
-auf die Artikel 1 Buchstabe a und 16 Absatz 5 des Geschäftsreglements vom
-17. April 20082 für das Bundesverwaltungsgericht,3
+vom 6. August 2007 (Stand am 1. Januar 2013)
+
+Das Bundesverwaltungsgericht (BVGer),
+
+gestützt auf Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^1] und <br>auf die Artikel 1 Buchstabe a und 16 Absatz 5 des Geschäftsreglements vom <br>17. April 2008[^2] für das Bundesverwaltungsgericht,[^3]
+
 beschliesst:
-Art. 1
 
-Grundsätze
+###### Art. 1 Grundsätze
 
-1 Die
+<sup>1</sup> Die Richter und Richterinnen begegnen sich mit gegenseitigem Anstand und Respekt, fördern ein gutes von Kollegialität geprägtes Arbeitsklima und legen Konflikte nach Möglichkeit selbst einvernehmlich bei.
 
-Richter und Richterinnen begegnen sich mit gegenseitigem Anstand und
-Respekt, fördern ein gutes von Kollegialität geprägtes Arbeitsklima und legen Konflikte nach Möglichkeit selbst einvernehmlich bei.
+<sup>2</sup> Sie üben ihre Funktion pflichtgemäss aus und unterlassen alles, was die Organisation, die Rechtsprechung und das Ansehen des Gerichts beeinträchtigen kann.
 
-2 Sie üben ihre Funktion pflichtgemäss aus und unterlassen alles, was die Organisa-
+###### Art. 2 Geltungsbereich
 
-tion, die Rechtsprechung und das Ansehen des Gerichts beeinträchtigen kann.
-Art. 2
+<sup>1</sup> Die Schlichtungsstelle vermittelt bei Konflikten innerhalb der Richterschaft.
 
-Geltungsbereich
+<sup>2</sup> Solche Konflikte können auch dann Gegenstand eines Schlichtungsverfahrens sein, wenn in der Sache ein anderes Gerichtsorgan zuständig ist.
 
-1 Die Schlichtungsstelle vermittelt bei Konflikten innerhalb der Richterschaft.
-2 Solche Konflikte können auch dann Gegenstand eines Schlichtungsverfahrens sein,
+###### Art. 2a[^4] Konstituierung und Vorsitz
 
-wenn in der Sache ein anderes Gerichtsorgan zuständig ist.
-Art. 3
+<sup>1</sup>
 
-Legitimation
+Die Schlichtungsstelle konstituiert sich selber und wählt aus ihren Mitgliedern:
 
-Alle Richter und Richterinnen, die direkt oder indirekt von einem Konflikt betroffen
-sind, können unbesehen ihrer Funktion die Schlichtungsstelle anrufen.
-Art. 4
+- a. die Vorsitzende oder den Vorsitzenden;
+- b. die Stellvertreterin oder den Stellvertreter.
 
-Einleitung des Verfahrens
+<sup>2</sup> Die Wahl erfolgt für zwei Jahre; die zweimalige Wiederwahl ist möglich.
 
-1 Die Schlichtungsstelle kann nur auf Antrag hin tätig werden.
-2 Der Antrag auf Einleitung eines Schlichtungsverfahrens ist bei einem Mitglied der
+###### Art. 3 Legitimation
 
-Schlichtungsstelle schriftlich einzureichen. Im Antrag sind die betroffenen Richter
-und Richterinnen und der Konflikt zu bezeichnen.
+Alle Richter und Richterinnen, die direkt oder indirekt von einem Konflikt betroffen sind, können unbesehen ihrer Funktion die Schlichtungsstelle anrufen.
 
-AS 2007 3775
-1
-SR 173.32
-2
-SR 173.320
-3
-Fassung gemäss Art. 38 Abs. 2 des Geschäftsreglements des BVGer vom 17. April 2008,
-in Kraft seit 1. Juni 2008 (SR 173.320.1).
+###### Art. 4 Einleitung des Verfahrens
 
-1
+<sup>1</sup> Die Schlichtungsstelle kann nur auf Antrag hin tätig werden.
 
-173.320.11
-Art. 5
+<sup>2</sup> Der Antrag auf Einleitung eines Schlichtungsverfahrens ist bei einem Mitglied der Schlichtungsstelle schriftlich einzureichen. Im Antrag sind die betroffenen Richter und Richterinnen und der Konflikt zu bezeichnen.
 
-Eidgenössische richterliche Behörden
+###### Art. 5 Instruktion
 
-Instruktion
+<sup>1</sup> Die Schlichtungsstelle bestimmt ein Mitglied für die Leitung des Verfahrens sowie allenfalls weitere Mitglieder als Beisitzende.
 
-1 Die Schlichtungsstelle bestimmt ein Mitglied für die Leitung des Verfahrens sowie
+<sup>2</sup> Das instruierende Mitglied gibt den vom Konflikt betroffenen Richtern und Richterinnen den Antrag sowie die Zusammensetzung des Schlichtungsgremiums bekannt.
 
-allenfalls weitere Mitglieder als Beisitzende.
-2 Das instruierende Mitglied gibt den vom Konflikt betroffenen Richtern und Richte-
+<sup>3</sup> Die im Antrag bezeichnete Gegenpartei erhält Gelegenheit zur schriftlichen Stellungnahme.
 
-rinnen den Antrag sowie die Zusammensetzung des Schlichtungsgremiums bekannt.
-3 Die im Antrag bezeichnete Gegenpartei erhält Gelegenheit zur schriftlichen Stel-
+<sup>4</sup> Das instruierende Mitglied lädt zur Schlichtungsverhandlung ausserhalb der Gerichtsräumlichkeiten ein.
 
-lungnahme.
-4 Das
+###### Art. 6 Ausschluss und Ablehnung
 
-instruierende Mitglied lädt zur Schlichtungsverhandlung ausserhalb der
-Gerichtsräumlichkeiten ein.
-Art. 6
+<sup>1</sup> Mitglieder der Schlichtungsstelle treten in den Ausstand, wenn sie in der Sache ein persönliches Interesse haben oder wenn sie aus anderen Gründen, insbesondere wegen besonderer Freundschaft oder persönlicher Feindschaft mit einer der beteiligten Konfliktparteien, befangen sein könnten.
 
-Ausschluss und Ablehnung
+<sup>2</sup> Die vom Konflikt betroffenen Richter und Richterinnen können Mitglieder der Schlichtungsstelle ohne Angabe von Gründen ablehnen.
 
-1 Mitglieder der Schlichtungsstelle treten in den Ausstand, wenn sie in der Sache ein
+###### Art. 7 Ablehnung der Teilnahme am Verfahren
 
-persönliches Interesse haben oder wenn sie aus anderen Gründen, insbesondere
-wegen besonderer Freundschaft oder persönlicher Feindschaft mit einer der beteiligten Konfliktparteien, befangen sein könnten.
-2 Die vom Konflikt betroffenen Richter und Richterinnen können Mitglieder der
+Die vom Konflikt betroffenen Richter und Richterinnen können die Teilnahme am Verfahren ohne Angabe von Gründen ablehnen. Die Schlichtungsstelle entscheidet, ob trotz Abwesenheit einzelner Konfliktbeteiligten eine Verhandlung durchgeführt wird.
 
-Schlichtungsstelle ohne Angabe von Gründen ablehnen.
-Art. 7
+###### Art. 8 Schlichtungsverhandlung
 
-Ablehnung der Teilnahme am Verfahren
+<sup>1</sup> Die Schlichtungsverhandlung wird auf übereinstimmenden Wunsch der vom Konflikt betroffenen Richter und Richterinnen protokollarisch festgehalten.
 
-Die vom Konflikt betroffenen Richter und Richterinnen können die Teilnahme am
-Verfahren ohne Angabe von Gründen ablehnen. Die Schlichtungsstelle entscheidet,
-ob trotz Abwesenheit einzelner Konfliktbeteiligten eine Verhandlung durchgeführt
-wird.
-Art. 8
+<sup>2</sup> Die Mitglieder der Schlichtungsstelle und die betroffenen Richter und Richterinnen verpflichten sich schriftlich, über Gegenstand und Gang des Verfahrens Stillschweigen zu bewahren.
 
-Schlichtungsverhandlung
+<sup>3</sup> Auf übereinstimmenden Wunsch der betroffenen Richter und Richterinnen kann die Schlichtungsverhandlung durch einen externen Mediator oder eine externe Mediatorin durchgeführt werden.
 
-1 Die
+<sup>4</sup> Im Rahmen der Schlichtungsverhandlungen kann das Schlichtungsgremium beziehungsweise der externe Mediator oder die externe Mediatorin den betroffenen Richtern und Richterinnen Empfehlungen abgeben und Lösungsvorschläge unterbreiten.
 
-Schlichtungsverhandlung wird auf übereinstimmenden Wunsch der vom
-Konflikt betroffenen Richter und Richterinnen protokollarisch festgehalten.
+<sup>5</sup> Das Ergebnis der Schlichtungsverhandlung wird schriftlich festgehalten, von allen Beteiligten unterzeichnet und den betroffenen Richtern und Richterinnen sowie dem Vorsitz der Schlichtungsstelle zugestellt.
 
-2 Die Mitglieder der Schlichtungsstelle und die betroffenen Richter und Richterinnen
+###### Art. 9 Mitteilung an Dritte
 
-verpflichten sich schriftlich, über Gegenstand und Gang des Verfahrens Stillschweigen zu bewahren.
-3 Auf übereinstimmenden Wunsch der betroffenen Richter und Richterinnen kann
+Das Schlichtungsgremium kann mit Einwilligung der betroffenen Richter und Richterinnen Dritte in geeigneter Form über das Ergebnis des Schlichtungsververfahrens informieren.
 
-die Schlichtungsverhandlung durch einen externen Mediator oder eine externe
-Mediatorin durchgeführt werden.
-4 Im Rahmen der Schlichtungsverhandlungen kann das Schlichtungsgremium bezie-
+###### Art. 10 Akten
 
-hungsweise der externe Mediator oder die externe Mediatorin den betroffenen
-Richtern und Richterinnen Empfehlungen abgeben und Lösungsvorschläge unterbreiten.
-5 Das Ergebnis der Schlichtungsverhandlung wird schriftlich festgehalten, von allen
+<sup>1</sup> Die Akten von abgeschlossenen Verfahren werden vom Vorsitz der Schlichtungsstelle während fünf Jahren aufbewahrt und anschliessend vernichtet.
 
-Beteiligten unterzeichnet und den betroffenen Richtern und Richterinnen sowie dem
-Vorsitz der Schlichtungsstelle zugestellt.
+<sup>2</sup> Mit Einwilligung der betroffenen Richter und Richterinnen dürfen die Akten an Dritte herausgegeben werden.
 
-2
+###### Art. 11 Kosten
 
-Schlichtungsstelle des Bundesverwaltungsgerichts
+<sup>1</sup> Das Verfahren vor der Schlichtungsstelle ist kostenlos.
 
-Art. 9
+<sup>2</sup> Entschädigungen werden keine ausgerichtet.
 
-173.320.11
-
-Mitteilung an Dritte
-
-Das Schlichtungsgremium kann mit Einwilligung der betroffenen Richter und Richterinnen Dritte in geeigneter Form über das Ergebnis des Schlichtungsververfahrens
-informieren.
-Art. 10
-
-Akten
-
-1 Die Akten von abgeschlossenen Verfahren werden vom Vorsitz der Schlichtungs-
-
-stelle während fünf Jahren aufbewahrt und anschliessend vernichtet.
-2 Mit Einwilligung der betroffenen Richter und Richterinnen dürfen die Akten an
-
-Dritte herausgegeben werden.
-Art. 11
-
-Kosten
-
-1 Das Verfahren vor der Schlichtungsstelle ist kostenlos.
-2 Entschädigungen werden keine ausgerichtet.
-
-Art. 12
-
-Inkrafttreten
+###### Art. 12 Inkrafttreten
 
 Dieses Reglement tritt rückwirkend auf den 1. Januar 2007 in Kraft.
 
-3
-
-173.320.11
-
-4
-
-Eidgenössische richterliche Behörden
+[^1]: SR 173.32
+[^2]: SR 173.320
+[^3]: Fassung gemäss Art. 38 Abs. 2 des Geschäftsreglements des BVGer vom 17. April 2008, in Kraft seit 1. Juni 2008 (AS 2008 2189).
+[^4]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 23. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5799).
