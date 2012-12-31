@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "141.1.2"
 title: "Chronologisches Verzeichnis der Gemeindezusammenschlüsse, -aufteilungen und -namensänderungen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/31341/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/31346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6467"
 format: "pdf"
 ---
@@ -598,6 +598,13 @@ Gemeinden Estavayer-le-Lac und Font
 2011
 
 121
+
+80. G vom 11. September 2012 über den Zusammenschluss
+der Gemeinden Büchslen und Murten
+
+2012
+
+082
 
 1922
 
