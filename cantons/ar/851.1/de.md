@@ -3,960 +3,434 @@ jurisdiction: "AR"
 number: "851.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/6609/de"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/851.1/versions/789/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1792"
-format: "pdf"
+format: "lexwork"
 ---
 
 851.1
 
-Gesetz
-über die öffentliche Sozialhilfe
+Gesetz<br>über die öffentliche Sozialhilfe
+
 (Sozialhilfegesetz, SHG)
-vom 24. September 2007 (Stand 1. Januar 2011)
+
+vom 24.09.2007 (Stand 01.01.2013)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 74 Abs. 2 der Kantonsverfassung1),
+
+gestützt auf Art. 74 Abs. 2 der Kantonsverfassung[^1],
+
 beschliesst:
 
-1. Abschnitt: Zweck und Geltungsbereich
+# (1.) 1. Abschnitt: Zweck und Geltungsbereich
 
-(1.)
+###### Art. 1
 
-Art. 1
-1
+<sup>1</sup> Dieses Gesetz regelt die Sozialhilfe, soweit diese nicht nach besonderen Erlassen geleistet wird.
 
-Dieses Gesetz regelt die Sozialhilfe, soweit diese nicht nach besonderen
-Erlassen geleistet wird.
-2
+<sup>2</sup> Die Sozialhilfe bezweckt die soziale und berufliche Integration und hat zum Ziel, soziale Notlagen von Personen zu verhindern, hilfsbedürftige Personen bei drohenden oder eingetretenen Notlagen zu unterstützen und die Möglichkeiten zur Selbsthilfe zu fördern[^2].
 
-Die Sozialhilfe bezweckt die soziale und berufliche Integration und hat zum
-Ziel, soziale Notlagen von Personen zu verhindern, hilfsbedürftige Personen
-bei drohenden oder eingetretenen Notlagen zu unterstützen und die Möglichkeiten zur Selbsthilfe zu fördern2).
-3
+<sup>3</sup> Die Unterstützung von Auslandschweizerinnen und -schweizern[^3], von Personen des Asylbereichs[^4], Ausländerinnen und Ausländern[^5] sowie Staatenlosen[^6] richtet sich nach besonderen Erlassen des Bundes und – soweit kantonales Recht möglich ist – nach den Bestimmungen dieses Gesetzes.
 
-Die Unterstützung von Auslandschweizerinnen und -schweizern3), von Personen des Asylbereichs4), Ausländerinnen und Ausländern5) sowie Staatenlosen6) richtet sich nach besonderen Erlassen des Bundes und – soweit kantonales Recht möglich ist – nach den Bestimmungen dieses Gesetzes.
+# (2.) 2. Abschnitt: Organisation der Sozialhilfe
 
-1)
+###### Art. 2 Grundsatz
 
-Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995 (KV, bGS 111.1)
-Vgl. Art. 39 KV
-Bundesgesetz vom 21. März 1973 über Fürsorgeleistungen an Auslandschweizer
-(SR 852.1)
-4)
-Asylgesetz vom 26. Juni 1998 (SR 142.31)
-5)
-Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (SR
-142.20)
-6)
-Bundesbeschluss vom 27. April 1972 betreffend die Genehmigung des Übereinkommens über die Rechtsstellung der Staatenlosen (SR 855.1)
-2)
-3)
+<sup>1</sup> Die Aufgaben der Sozialhilfe werden vom Kanton, von den Gemeinden und von anderen Organisationen erfüllt[^7].
 
-1002
+###### Art. 3 Örtliche Zuständigkeit
 
-1
+<sup>1</sup> Die Gewährung der Sozialhilfe an Personen mit Aufenthalt im Kanton obliegt der Gemeinde, in der die hilfsbedürftige Person ihren Unterstützungswohnsitz hat.
 
-851.1
+<sup>2</sup> Die Gewährung der Sozialhilfe obliegt der Aufenthaltsgemeinde, wenn kein Wohnsitz besteht oder wenn eine Person ausserhalb der Wohnsitzgemeinde auf sofortige Hilfe angewiesen ist.
 
-Ausserrhodische Gesetzessammlung
+<sup>3</sup> Unterstützungswohnsitz und Aufenthalt von hilfsbedürftigen Personen bestimmen sich nach den Vorschriften des Bundesrechts[^8].
 
-2. Abschnitt: Organisation der Sozialhilfe
-Art. 2
+<sup>4</sup> Die Unterstützung von Personen mit dem Bürgerrecht des Kantons und einer Gemeinde in Appenzell Ausserrhoden richtet sich innerkantonal sinngemäss nach den Bestimmungen des Bundesrechts. Innerhalb des Kantons besteht keine Ausgleichspflicht der Heimatgemeinde.
 
-(2.)
+###### Art. 4 Verbot der Abschiebung
 
-Grundsatz
+<sup>1</sup> Die zuständige Gemeinde darf eine hilfsbedürftige Person nicht veranlassen, aus der Gemeinde wegzuziehen, auch nicht durch Umzugsunterstützungen oder andere Begünstigungen, wenn es nicht im Interesse dieser Person liegt.
 
-1
+<sup>2</sup> Bei Widerhandlungen gegen dieses Verbot bleibt der Unterstützungswohnsitz am bisherigen Ort so lange bestehen, als die betroffene Person ihn ohne den behördlichen Einfluss voraussichtlich nicht verlassen hätte, längstens aber während fünf Jahren.
 
-Die Aufgaben der Sozialhilfe werden vom Kanton, von den Gemeinden und
-von anderen Organisationen erfüllt1).
-Art. 3
+###### Art. 5 Kanton a) Grundsätze
 
-Örtliche Zuständigkeit
+<sup>1</sup> Der Kanton erfüllt diejenigen Aufgaben, die nicht von den Gemeinden oder anderen Organisationen wahrgenommen werden.
 
-1
+<sup>2</sup> Dem Kanton obliegen insbesondere folgende Aufgaben:
 
-Die Gewährung der Sozialhilfe an Personen mit Aufenthalt im Kanton obliegt der Gemeinde, in der die hilfsbedürftige Person ihren Unterstützungswohnsitz hat.
-2
+- a) Festlegung der Grundsätze der Sozialhilfe und Aufsicht;
+- b) Planung und Koordination bedarfsgerechter Leistungsangebote und regelmässige Überprüfung der Wirkung und der Qualität der öffentlichen und öffentlich finanzierten Leistungsangebote von Kanton, Gemeinden und anderen Organisationen;
+- c) Förderung und Koordination von Prävention und sozialen Massnahmen im Kanton;
+- d) Vollzug der interkantonalen und internationalen Sozialhilfe;
+- e) Vollzug der Vorschriften über Personen des Asylbereichs, soweit dieser nicht durch die Gemeinden erfolgt;
+- f) Beratung von Gemeinden und Institutionen;
+- g) Führen einer Sozialhilfestatistik in Zusammenarbeit mit den Gemeinden.
 
-Die Gewährung der Sozialhilfe obliegt der Aufenthaltsgemeinde, wenn kein
-Wohnsitz besteht oder wenn eine Person ausserhalb der Wohnsitzgemeinde
-auf sofortige Hilfe angewiesen ist.
-3
+###### Art. 6 b) Zuständigkeit
 
-Unterstützungswohnsitz und Aufenthalt von hilfsbedürftigen Personen bestimmen sich nach den Vorschriften des Bundesrechts2).
-4
+<sup>1</sup> Das zuständige Departement beaufsichtigt den Vollzug dieses Gesetzes. Es führt als Dienstleistung für die Gemeinden eine Fachstelle.
 
-Die Unterstützung von Personen mit dem Bürgerrecht des Kantons und einer Gemeinde in Appenzell Ausserrhoden richtet sich innerkantonal sinngemäss nach den Bestimmungen des Bundesrechts. Innerhalb des Kantons
-besteht keine Ausgleichspflicht der Heimatgemeinde.
-Art. 4
+<sup>2</sup> Dieser Fachstelle obliegen insbesondere die nachfolgenden Aufgaben:
 
-Verbot der Abschiebung
+- a) Beratung und Unterstützung der Sozialhilfebehörden und der in der Sozialhilfe Tätigen;
+- b) Erlass von Empfehlungen zur Umsetzung der Sozialhilfe und Überprüfung des Vollzugs dieses Gesetzes zuhanden des Departementes;
+- c) Verkehr mit anderen Kantonen im Sinne des Bundesrechts[^9], soweit nicht das Departement zuständig ist;
+- d) Förderung der fachlichen Weiterbildung der in der Sozialhilfe Tätigen und Organisation von Informations- und Fortbildungsveranstaltungen.
 
-1
+<sup>3</sup> Der Fachstelle können mit Zustimmung des Regierungsrates und gegen entsprechende Kostenverrechnung weitere Aufgaben übertragen werden.
 
-Die zuständige Gemeinde darf eine hilfsbedürftige Person nicht veranlassen, aus der Gemeinde wegzuziehen, auch nicht durch Umzugsunterstützungen oder andere Begünstigungen, wenn es nicht im Interesse dieser
-Person liegt.
-2
+###### Art. 7 Gemeinden a) Grundsatz
 
-Bei Widerhandlungen gegen dieses Verbot bleibt der Unterstützungswohnsitz am bisherigen Ort so lange bestehen, als die betroffene Person ihn ohne
-den behördlichen Einfluss voraussichtlich nicht verlassen hätte, längstens
-aber während fünf Jahren.
+<sup>1</sup> Die Gemeinden stellen die Leistungsangebote für die Sozialhilfe bereit, soweit dieses Gesetz nichts anderes bestimmt, und überprüfen laufend die Wirkung der Leistungsangebote.
 
-1)
-2)
+###### Art. 8 b) Sozialhilfebehörde
 
-2
+<sup>1</sup> Jede Gemeinde bestellt eine Sozialhilfebehörde.
 
-Art. 39 Abs. 1 KV
-Bundesgesetz vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG; SR 851.1)
+<sup>2</sup> Die Sozialhilfebehörde nimmt strategische Aufgaben wahr und ist insbesondere verantwortlich für
 
-Ausserrhodische Gesetzessammlung
+- a) Massnahmen zur Ursachenbekämpfung und Prävention,
+- b) die Bereitstellung der erforderlichen Angebote und Mittel,
+- c) die Beurteilung grundsätzlicher Fragestellungen der Sozialhilfe.
 
-Art. 5
+<sup>3</sup> Die Sozialhilfebehörde ist ferner zuständig für
 
-851.1
+- a) die Anordnung von konkreten Massnahmen,
+- b) die Festsetzung und Gewährung von Leistungen.
 
-Kanton
-a) Grundsätze
+<sup>4</sup> Die Gemeinde kann die Kompetenzen nach Abs. 3 ganz oder teilweise an den Sozialdienst delegieren.
 
-1
+<sup>5</sup> Die Sozialhilfebehörde nimmt die Aufsicht über den Sozialdienst wahr.
 
-Der Kanton erfüllt diejenigen Aufgaben, die nicht von den Gemeinden oder
-anderen Organisationen wahrgenommen werden.
-2
+###### Art. 9 c) Sozialdienst
 
-Dem Kanton obliegen insbesondere folgende Aufgaben:
+<sup>1</sup> Jede Gemeinde stellt den Vollzug der Sozialhilfe sicher, indem sie zusammen mit anderen Gemeinden oder allein einen Sozialdienst betreibt. Eine Gemeinde oder mehrere Gemeinden können einen Sozialdienst auch zusammen mit Dritten führen.
 
-a)
-b)
+<sup>2</sup> Die Gemeinden organisieren sich in der Weise, dass sie bedarfsgerechte Sozialhilfe durch fachlich geeignete Personen anbieten.
 
-c)
-d)
-e)
-f)
-g)
+<sup>3</sup> Der Sozialdienst vollzieht die individuelle Sozialhilfe. Er nimmt operative Aufgaben wahr und ist insbesondere verantwortlich für
 
-Festlegung der Grundsätze der Sozialhilfe und Aufsicht;
-Planung und Koordination bedarfsgerechter Leistungsangebote und
-regelmässige Überprüfung der Wirkung und der Qualität der öffentlichen und öffentlich finanzierten Leistungsangebote von Kanton, Gemeinden und anderen Organisationen;
-Förderung und Koordination von Prävention und sozialen Massnahmen im Kanton;
-Vollzug der interkantonalen und internationalen Sozialhilfe;
-Vollzug der Vorschriften über Personen des Asylbereichs, soweit dieser nicht durch die Gemeinden erfolgt;
-Beratung von Gemeinden und Institutionen;
-Führen einer Sozialhilfestatistik in Zusammenarbeit mit den Gemeinden.
+- a) die Betreuung,
+- b) die Beratung,
+- c) die Abklärung der persönlichen und wirtschaftlichen Verhältnisse,
+- d) die Abklärung der geeigneten Massnahmen zur sozialen und beruflichen Integration, und er weist in diesem Zusammenhang auf bestehende Angebote hin,
+- e) die Geltendmachung von abgetretenen Ansprüchen gegenüber Dritten und von Rückerstattungen,
+- f) die Antragstellung an die Sozialhilfebehörde, soweit Verfügungen zu treffen sind.
 
-Art. 6
+###### Art. 10 Andere Organisationen
 
-b) Zuständigkeit
+<sup>1</sup> Andere Organisationen erfüllen die Aufgaben, die ihnen durch den Kanton oder die Gemeinden mittels Leistungsvereinbarungen übertragen worden sind.
 
-1
+# (3.) 3. Abschnitt: Grundprinzipien der Sozialhilfe
 
-Das zuständige Departement beaufsichtigt den Vollzug dieses Gesetzes.
-Es führt als Dienstleistung für die Gemeinden eine Fachstelle.
-2
+###### Art. 11
 
-Dieser Fachstelle obliegen insbesondere die nachfolgenden Aufgaben:
+<sup>1</sup> Die hilfsbedürftigen Personen haben Anspruch auf Achtung und Schutz ihrer Menschenwürde[^10] und auf rechtsgleiche Behandlung[^11]. Die Massnahmen der Behörden müssen verhältnismässig sein.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Sozialhilfeleistungen werden nur gewährt, soweit und solange sich die hilfsbedürftige Person nicht selber helfen kann[^12] oder Hilfe von dritter Seite nicht oder nicht rechtzeitig erhältlich ist.
 
-Beratung und Unterstützung der Sozialhilfebehörden und der in der
-Sozialhilfe Tätigen;
-Erlass von Empfehlungen zur Umsetzung der Sozialhilfe und Überprüfung des Vollzugs dieses Gesetzes zuhanden des Departementes;
-Verkehr mit anderen Kantonen im Sinne des Bundesrechts1), soweit
-nicht das Departement zuständig ist;
-Förderung der fachlichen Weiterbildung der in der Sozialhilfe Tätigen
-und Organisation von Informations- und Fortbildungsveranstaltungen.
+<sup>3</sup> Die Behörde ist zu einer Hilfeleistung nach den Besonderheiten und Bedürfnissen des Einzelfalles verpflichtet.
 
-3
+<sup>4</sup> Die Sozialhilfe hat für die Beseitigung einer individuellen, konkreten und aktuellen Notlage zu sorgen.
 
-Der Fachstelle können mit Zustimmung des Regierungsrates und gegen
-entsprechende Kostenverrechnung weitere Aufgaben übertragen werden.
-1)
+<sup>5</sup> Die Ursachen der Bedürftigkeit sind zu ermitteln und nach Möglichkeit zu beseitigen. Vorbeugende Hilfe und Selbsthilfe[^13] sind zu fördern.
 
-Vgl. Art. 29 des Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die
-Unterstützung Bedürftiger (ZUG, SR 851.1)
+# (4.) 4. Abschnitt: Individuelle Sozialhilfe
 
-3
+## (4.1.) I. Leistungsangebote
 
-851.1
-Art. 7
+###### Art. 12 Präventive Hilfe
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Präventive Hilfe soll gewährt werden, wenn dadurch eine drohende Notlage im Einzelfall ganz oder teilweise abgewehrt werden kann.
 
-Gemeinden
-a) Grundsatz
+<sup>2</sup> Kanton und Gemeinden fördern die Prävention und koordinieren ihre präventiven Massnahmen.
 
-1
+###### Art. 13 Persönliche Hilfe
 
-Die Gemeinden stellen die Leistungsangebote für die Sozialhilfe bereit, soweit dieses Gesetz nichts anderes bestimmt, und überprüfen laufend die
-Wirkung der Leistungsangebote.
-Art. 8
-1
+<sup>1</sup> Persönliche Hilfe umfasst Beratung und Betreuung und wird unabhängig von der wirtschaftlichen Situation der hilfsbedürftigen Person geleistet.
 
-b) Sozialhilfebehörde
+<sup>2</sup> Persönliche Hilfe wird erbracht, soweit entsprechender Bedarf bei der hilfsbedürftigen Person besteht.
 
-Jede Gemeinde bestellt eine Sozialhilfebehörde.
+<sup>3</sup> Die Sozialdienste erbringen die persönliche Hilfe selber oder vermitteln die hilfsbedürftige Person an andere Stellen weiter.
 
-2
+###### Art. 14 Wirtschaftliche Sozialhilfe a) Inhalt und Voraussetzungen
 
-Die Sozialhilfebehörde nimmt strategische Aufgaben wahr und ist insbesondere verantwortlich für
-a)
-b)
-c)
-3
+<sup>1</sup> Wirtschaftliche Sozialhilfe wird erbracht, soweit jemand für seinen Lebensunterhalt nicht ausreichend oder nicht rechtzeitig aus eigenen Mitteln aufkommen kann.
 
-Massnahmen zur Ursachenbekämpfung und Prävention,
-die Bereitstellung der erforderlichen Angebote und Mittel,
-die Beurteilung grundsätzlicher Fragestellungen der Sozialhilfe.
+<sup>2</sup> Wirtschaftliche Sozialhilfe besteht insbesondere aus Geld- und Sachleistungen sowie Kostengutsprachen.
 
-Die Sozialhilfebehörde ist ferner zuständig für
+<sup>3</sup> Die Sozialhilfeorgane der Gemeinden prüfen in jedem Einzelfall nach pflichtgemässem Ermessen, welche Form der wirtschaftlichen Sozialhilfe zu gewähren ist.
 
-a)
-b)
+###### Art. 15 b) Bemessung
 
-die Anordnung von konkreten Massnahmen,
-die Festsetzung und Gewährung von Leistungen.
+<sup>1</sup> Die wirtschaftliche Sozialhilfe deckt den Bedarf für einen angemessenen Lebensunterhalt im Sinne eines sozialen Existenzminimums.
 
-4
+<sup>2</sup> Der Regierungsrat regelt nach Anhörung der Gemeinden in einer Verordnung die Bemessung der wirtschaftlichen Sozialhilfe. Er kann anerkannte Richtlinien als verbindlich erklären.
 
-Die Gemeinde kann die Kompetenzen nach Abs. 3 ganz oder teilweise an
-den Sozialdienst delegieren.
-5
+###### Art. 16 c) Beginn und Dauer
 
-Die Sozialhilfebehörde nimmt die Aufsicht über den Sozialdienst wahr.
+<sup>1</sup> Wirtschaftliche Sozialhilfe wird ab Gesuchseinreichung ausgerichtet, falls die Voraussetzungen für die Unterstützung erfüllt sind. Sozialhilfeleistungen werden grundsätzlich nur zur Beseitigung einer bestehenden oder drohenden Notlage ausgerichtet.
 
-Art. 9
+<sup>2</sup> Sozialhilfeleistungen werden gewährt, solange die Bedürftigkeit der unterstützten Person andauert.
 
-c) Sozialdienst
+<sup>3</sup> Aus wichtigen Gründen kann rückwirkend wirtschaftliche Sozialhilfe gewährt werden.
 
-1
+<sup>4</sup> Schulden können ausnahmsweise übernommen werden, wenn dadurch eine bestehende oder drohende Notlage behoben oder vermieden werden kann.
 
-Jede Gemeinde stellt den Vollzug der Sozialhilfe sicher, indem sie zusammen mit anderen Gemeinden oder allein einen Sozialdienst betreibt. Eine
-Gemeinde oder mehrere Gemeinden können einen Sozialdienst auch zusammen mit Dritten führen.
-2
+###### Art. 17 Integrationsmassnahmen
 
-Die Gemeinden organisieren sich in der Weise, dass sie bedarfsgerechte
-Sozialhilfe durch fachlich geeignete Personen anbieten.
-3
+<sup>1</sup> Die Sozialhilfeorgane der Gemeinden prüfen zusammen mit der hilfsbedürftigen Person Massnahmen, die zur beruflichen und sozialen Integration beitragen. Sie setzen diese in geeigneter Weise um.
 
-Der Sozialdienst vollzieht die individuelle Sozialhilfe. Er nimmt operative
-Aufgaben wahr und ist insbesondere verantwortlich für
-a)
-b)
-c)
+## (4.2.) II. Rechte und Pflichten der hilfsbedürftigen Person
 
-4
+###### Art. 18 Abklärung des Sachverhalts
 
-die Betreuung,
-die Beratung,
-die Abklärung der persönlichen und wirtschaftlichen Verhältnisse,
+<sup>1</sup> Die hilfsbedürftige Person ist zur Mitwirkung bei der Beschaffung von Informationen sowie bei Untersuchungen verpflichtet, soweit dies für den Entscheid über die Gewährung der wirtschaftlichen Sozialhilfe geboten ist.
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Die hilfsbedürftige Person hat den zuständigen Stellen alle für die Beurteilung der wirtschaftlichen Sozialhilfe nötigen Angaben zu machen oder diese zur Einholung dieser Angaben bei Dritten schriftlich zu ermächtigen.
 
-d)
+###### Art. 19 Änderung der Verhältnisse
 
-e)
-f)
+<sup>1</sup> Die hilfsbedürftige Person ist verpflichtet, die zuständigen Stellen unverzüglich und unaufgefordert über Änderungen der persönlichen und wirtschaftlichen Verhältnisse zu informieren.
 
-851.1
+###### Art. 20 Aufnahme einer zumutbaren Tätigkeit
 
-die Abklärung der geeigneten Massnahmen zur sozialen und beruflichen Integration, und er weist in diesem Zusammenhang auf bestehende Angebote hin,
-die Geltendmachung von abgetretenen Ansprüchen gegenüber Dritten
-und von Rückerstattungen,
-die Antragstellung an die Sozialhilfebehörde, soweit Verfügungen zu
-treffen sind.
+<sup>1</sup> Die hilfsbedürftige Person ist verpflichtet, bei der beruflichen und sozialen Integration mitzuwirken, insbesondere eine ihr zumutbare Tätigkeit anzunehmen.
 
-Art. 10
+<sup>2</sup> Als zumutbare Tätigkeit gilt auch die Teilnahme an Beschäftigungs- und Integrationsmassnahmen.
 
-Andere Organisationen
+<sup>3</sup> Die Sozialdienste weisen auf Angebote anderer Stellen zur Unterstützung bei der Arbeitssuche hin.
 
-1
+###### Art. 21 Auflagen, Bedingungen und Weisungen
 
-Andere Organisationen erfüllen die Aufgaben, die ihnen durch den Kanton
-oder die Gemeinden mittels Leistungsvereinbarungen übertragen worden
-sind.
+<sup>1</sup> Die Gewährung von Sozialhilfeleistungen kann mit Auflagen, Bedingungen und Weisungen verbunden werden, die sich auf die zweckmässige Verwendung der Leistungen beziehen oder geeignet sind, die Lage der hilfsbedürftigen Person und ihrer Familie zu verbessern.
 
-3. Abschnitt: Grundprinzipien der Sozialhilfe
+###### Art. 22 Kürzung, Unterbrechung oder Entzug von Sozialhilfeleistungen
 
-(3.)
+<sup>1</sup> Unterstützungsleistungen können im Rahmen des verfassungsmässigen Rechtes auf Existenzsicherung verweigert, gekürzt, unterbrochen oder entzogen werden, wenn die hilfsbedürftige Person
 
-Art. 11
-1
+- a) ihre Informations- und Mitwirkungspflichten verletzt und namentlich keine, unvollständige oder falsche Auskünfte erteilt bzw. Unterlagen einreicht,
+- b) Leistungen nicht bestimmungsgemäss verwendet,
+- c) Auflagen und Weisungen nicht beachtet,
+- d) ihr zumutbare Arbeit ablehnt oder in anderer Weise die Wiedereingliederungsbemühungen nicht aktiv unterstützt.
 
-Die hilfsbedürftigen Personen haben Anspruch auf Achtung und Schutz ihrer Menschenwürde1) und auf rechtsgleiche Behandlung2). Die Massnahmen
-der Behörden müssen verhältnismässig sein.
-2
+<sup>2</sup> Vor dem Erlass einer solchen Massnahme ist die betroffene Person grundsätzlich auf die möglichen Folgen der Pflichtverletzung hinzuweisen, und es ist ihr Frist zur Pflichterfüllung anzusetzen.
 
-Sozialhilfeleistungen werden nur gewährt, soweit und solange sich die
-hilfsbedürftige Person nicht selber helfen kann3) oder Hilfe von dritter Seite
-nicht oder nicht rechtzeitig erhältlich ist.
-3
+<sup>3</sup> Wenn weitere Massnahmen angezeigt sind, hat die Sozialhilfebehörde im Einzelfall zu prüfen, ob der zuständigen Kindes- und Erwachsenenschutzbehörde Meldung zu machen ist. \*
 
-Die Behörde ist zu einer Hilfeleistung nach den Besonderheiten und Bedürfnissen des Einzelfalles verpflichtet.
-4
+###### Art. 23 Strafbestimmung
 
-Die Sozialhilfe hat für die Beseitigung einer individuellen, konkreten und
-aktuellen Notlage zu sorgen.
-5
+<sup>1</sup> Wer vorsätzlich für sich oder andere Personen durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig erwirkt, wird mit Busse bis zu Fr. 10 000.– bestraft.
 
-Die Ursachen der Bedürftigkeit sind zu ermitteln und nach Möglichkeit zu
-beseitigen. Vorbeugende Hilfe und Selbsthilfe4) sind zu fördern.
+<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
-1)
+<sup>3</sup> Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung[^14]. \*
 
-Vgl. Art. 4 KV
-Vgl. Art. 5 KV
-3)
-Vgl. Art. 26 Abs. 1 KV
-4)
-Vgl. Art. 39 Abs. 2 KV
-2)
+###### Art. 24 Verwandtenunterstützung
 
-5
+<sup>1</sup> Die Unterstützungspflicht der Verwandten von hilfsbedürftigen Personen richtet sich nach den Bestimmungen des Schweizerischen Zivilgesetzbuches[^15]. Die Unterhaltspflicht der Eltern und des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners bleibt vorbehalten.
 
-851.1
+<sup>2</sup> Die Sozialhilfeorgane der Gemeinden prüfen bei jedem Unterstützungsfall, ob unterstützungspflichtige Personen vorhanden sind und fordern diese gegebenenfalls zur Leistung der Verwandtenunterstützung auf.
 
-Ausserrhodische Gesetzessammlung
+<sup>3</sup> Kann mit unterstützungspflichtigen Personen keine einvernehmliche Lösung erzielt werden, entscheidet das Zivilgericht.
 
-4. Abschnitt: Individuelle Sozialhilfe
-I. Leistungsangebote
-Art. 12
+###### Art. 25 Sicherstellung
 
-(4.)
+<sup>1</sup> Verfügt die hilfsbedürftige Person über Grundeigentum oder andere Vermögenswerte, deren Realisierung nicht möglich oder nicht zumutbar ist, kann die Person verpflichtet werden, die bezogenen Leistungen ganz oder teilweise zurückzuerstatten, wenn diese Vermögenswerte realisierbar sind oder realisiert werden und eine Rückerstattung zumutbar ist.
 
-(4.1.)
+<sup>2</sup> Die Behörde kann zur Sicherstellung die Eintragung eines Pfandrechtes im Grundbuch verlangen oder andere geeignete Massnahmen zur Sicherstellung veranlassen.
 
-Präventive Hilfe
+###### Art. 26 Vorschusszahlungen
 
-1
+<sup>1</sup> Wirtschaftliche Sozialhilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung oder anderer Dritter gewährt wird, ist im Umfang der später erbrachten Leistungen zurückzuzahlen.
 
-Präventive Hilfe soll gewährt werden, wenn dadurch eine drohende Notlage im Einzelfall ganz oder teilweise abgewehrt werden kann.
-2
+<sup>2</sup> Die Gewährung von wirtschaftlicher Sozialhilfe kann davon abhängig gemacht werden, dass einer Drittauszahlung von Leistungen für den Zeitraum der Unterstützung und im Umfang der Vorschüsse an die bevorschussende Gemeinde zugestimmt wird und die Ansprüche auf Leistungen abgetreten werden.
 
-Kanton und Gemeinden fördern die Prävention und koordinieren ihre präventiven Massnahmen.
-Art. 13
+###### Art. 27 Rückerstattung a) Grundsatz
 
-Persönliche Hilfe
+<sup>1</sup> Rechtmässig bezogene Unterstützungsleistungen sind zurückzuerstatten,
 
-1
+- a) wenn sich die finanziellen Verhältnisse der hilfsbedürftigen Person wesentlich verbessert haben,
+- b) und wenn die Rückerstattung für sie zumutbar ist,
+- c) oder wenn sie bei ihrem Tode Vermögen hinterlässt.
 
-Persönliche Hilfe umfasst Beratung und Betreuung und wird unabhängig
-von der wirtschaftlichen Situation der hilfsbedürftigen Person geleistet.
-2
+<sup>2</sup> Personen, die wirtschaftliche Sozialhilfe bei vorhandenem Vermögen bezogen haben, sind zu deren Rückerstattung verpflichtet, wenn ihr Vermögen ganz oder teilweise realisierbar ist oder realisiert wird und wenn ihnen die Rückerstattung zugemutet werden kann.
 
-Persönliche Hilfe wird erbracht, soweit entsprechender Bedarf bei der hilfsbedürftigen Person besteht.
-3
+<sup>3</sup> Wer mit unwahren oder unvollständigen Angaben Unterstützungsleistungen erhalten hat, ist in jedem Fall zur Rückerstattung verpflichtet.
 
-Die Sozialdienste erbringen die persönliche Hilfe selber oder vermitteln die
-hilfsbedürftige Person an andere Stellen weiter.
-Art. 14
+<sup>4</sup> Der Rückerstattungsanspruch erstreckt sich auf Leistungen, die die hilfsbedürftige Person für sich, ihren Ehegatten, ihre eingetragene Partnerin oder ihren eingetragenen Partner oder ihre minderjährigen Kinder erhalten hat. \*
 
-Wirtschaftliche Sozialhilfe
-a) Inhalt und Voraussetzungen
+<sup>5</sup> Die Rückerstattungsverpflichtung geht bis zur Höhe des erhaltenen Erbteils auf die Erben über.
 
-1
+###### Art. 28 b) Geltendmachung des Anspruchs, Verwirkung
 
-Wirtschaftliche Sozialhilfe wird erbracht, soweit jemand für seinen Lebensunterhalt nicht ausreichend oder nicht rechtzeitig aus eigenen Mitteln aufkommen kann.
-2
+<sup>1</sup> Die zuständige Behörde fordert rückerstattungspflichtige Personen zur Rückerstattung auf. Sie strebt eine Vereinbarung über angemessene Rückerstattungsbeträge an. Kommt keine Vereinbarung zustande, sind Rückerstattungen mittels schriftlicher Verfügung geltend zu machen.
 
-Wirtschaftliche Sozialhilfe besteht insbesondere aus Geld- und Sachleistungen sowie Kostengutsprachen.
-3
+<sup>2</sup> Unterstützungen, die jemand vor dem vollendeten 18. Altersjahr oder bis zum ordentlichen Abschluss der Erstausbildung erhalten hat, dürfen bei dieser Person nicht zurückgefordert werden.
 
-Die Sozialhilfeorgane der Gemeinden prüfen in jedem Einzelfall nach
-pflichtgemässem Ermessen, welche Form der wirtschaftlichen Sozialhilfe zu
-gewähren ist.
-Art. 15
-1
+<sup>3</sup> Rückerstattungsforderungen sind ab der Geltendmachung der Rückforderung mittels Verfügung zu 5% verzinslich. Kommt eine Vereinbarung zustande, kann auf eine Verzinsung verzichtet werden. Wurde wirtschaftliche Sozialhilfe unrechtmässig bezogen, läuft die Verzinsung ab dem Bezug.
 
-b) Bemessung
+<sup>4</sup> Bedeutet die Rückerstattung eine besondere Härte, kann die zuständige Behörde den geschuldeten Betrag ganz oder teilweise stunden oder erlassen.
 
-Die wirtschaftliche Sozialhilfe deckt den Bedarf für einen angemessenen
-Lebensunterhalt im Sinne eines sozialen Existenzminimums.
+<sup>5</sup> Der Anspruch auf Rückerstattung verwirkt nach 15 Jahren, vom Zeitpunkt der letzten bezogenen Leistung an gerechnet. Ausgenommen sind Leistungen in Form von Darlehen und Vorschusszahlungen sowie Rückerstattungsverpflichtungen nach Art. 25 Abs. 1 und sichergestellte Rückerstattungsverpflichtungen gemäss Art. 25 Abs. 2 dieses Gesetzes.
 
-6
+## (5.3.) III. Verfahren
 
-Ausserrhodische Gesetzessammlung
+###### Art. 29 Einleitung des Verfahrens
 
-851.1
+<sup>1</sup> Ein Verfahren zur Abklärung von Ansprüchen auf Sozialhilfe wird durch die hilfsbedürftige Person selber oder durch die Gemeinde eingeleitet. Die Kenntnis einer Notlage kann aufgrund des Gesuchs einer Person oder auf andere Weise erfolgen.
 
-2
+<sup>2</sup> Die zuständige Stelle ermittelt den Sachverhalt gemäss den kantonalen Verfahrensvorschriften.
 
-Der Regierungsrat regelt nach Anhörung der Gemeinden in einer Verordnung die Bemessung der wirtschaftlichen Sozialhilfe. Er kann anerkannte
-Richtlinien als verbindlich erklären.
-Art. 16
+###### Art. 30 Verpflichtung zur Zusammenarbeit
 
-c) Beginn und Dauer
+<sup>1</sup> Um die Eingliederung der hilfsbedürftigen Personen und ihre finanzielle Unabhängigkeit zu fördern, arbeiten die Sozialhilfeorgane der Gemeinden mit anderen dafür zuständigen Stellen zusammen. Dazu gehören insbesondere die Organe der Arbeitslosenversicherung, der Ausgleichskasse und Invalidenversicherung sowie der Berufsbildung. Die zuständigen Stellen stimmen ihre Angebote an Eingliederungsmassnahmen aufeinander ab und nutzen gegenseitige Synergien.
 
-1
+###### Art. 31 Schweigepflicht, Amtshilfe, Datenschutz
 
-Wirtschaftliche Sozialhilfe wird ab Gesuchseinreichung ausgerichtet, falls
-die Voraussetzungen für die Unterstützung erfüllt sind. Sozialhilfeleistungen
-werden grundsätzlich nur zur Beseitigung einer bestehenden oder drohenden Notlage ausgerichtet.
-2
+<sup>1</sup> Die mit dem Vollzug dieses Gesetzes befassten Personen sind zur Verschwiegenheit über Wahrnehmungen und Anordnungen im Rahmen ihrer Tätigkeit verpflichtet.
 
-Sozialhilfeleistungen werden gewährt, solange die Bedürftigkeit der unterstützten Person andauert.
-3
+<sup>2</sup> Keine Schweigepflicht besteht im Einzelfall zwischen den Sozialhilfestellen der Gemeinden und des Kantons im Rahmen des gegenseitigen Geschäftsverkehrs.
 
-Aus wichtigen Gründen kann rückwirkend wirtschaftliche Sozialhilfe gewährt werden.
-4
+<sup>3</sup> Im Übrigen ist eine Bekanntgabe von Wahrnehmungen und Anordnungen an Behörden oder andere mit dem Vollzug dieses Gesetzes befasste Stellen zulässig,
 
-Schulden können ausnahmsweise übernommen werden, wenn dadurch
-eine bestehende oder drohende Notlage behoben oder vermieden werden
-kann.
-Art. 17
+- a) soweit eine gesetzliche Auskunfts- oder Amtshilfepflicht besteht oder
+- b) wenn eine Weitergabe im übergeordneten Interesse der hilfsbedürftigen Person geboten ist oder
+- c) wenn die betroffene Person schriftlich ihre Einwilligung erteilt hat.
 
-Integrationsmassnahmen
+<sup>4</sup> Eine Bekanntgabe von Wahrnehmungen und Anordnungen an andere Organisationen ist nur zulässig, wenn die betroffene Person schriftlich ihre Einwilligung erteilt hat.
 
-1
+<sup>5</sup> Vorbehalten bleiben im Übrigen die Bestimmungen über den Datenschutz[^16] sowie den strafrechtlichen Schutz des Amtsgeheimnisses[^17].
 
-Die Sozialhilfeorgane der Gemeinden prüfen zusammen mit der hilfsbedürftigen Person Massnahmen, die zur beruflichen und sozialen Integration
-beitragen. Sie setzen diese in geeigneter Weise um.
-II. Rechte und Pflichten der hilfsbedürftigen Person
-Art. 18
+###### Art. 32 Verkehr mit anderen Kantonen
 
-(4.2.)
+<sup>1</sup> Der Verkehr mit anderen Kantonen im Rahmen des Bundesrechts oder interkantonaler Vereinbarungen geht über das zuständige Departement.
 
-Abklärung des Sachverhalts
+###### Art. 33 Rechtsschutz
 
-1
+<sup>1</sup> Gegen Verfügungen der Sozialhilfebehörde kann Rekurs beim zuständigen Departement erhoben werden.
 
-Die hilfsbedürftige Person ist zur Mitwirkung bei der Beschaffung von Informationen sowie bei Untersuchungen verpflichtet, soweit dies für den Entscheid über die Gewährung der wirtschaftlichen Sozialhilfe geboten ist.
-2
+<sup>2</sup> Soweit die Gemeinde Kompetenzen an den Sozialdienst delegiert hat, ist gegen Verfügungen des Sozialdienstes der Rekurs an die Sozialhilfebehörde gegeben.
 
-Die hilfsbedürftige Person hat den zuständigen Stellen alle für die Beurteilung der wirtschaftlichen Sozialhilfe nötigen Angaben zu machen oder diese
-zur Einholung dieser Angaben bei Dritten schriftlich zu ermächtigen.
+###### Art. 34 Verfahrensbestimmungen
 
-7
+<sup>1</sup> Soweit dieses Gesetz oder andere Erlasse keine abweichenden Bestimmungen enthalten, richtet sich das Verfahren und der Rechtsschutz nach den Regelungen, die für das Verwaltungsverfahren im Kanton gelten[^18].
 
-851.1
-Art. 19
+# (5.) 5. Abschnitt: Finanzierung
 
-Ausserrhodische Gesetzessammlung
+###### Art. 35 Individuelle Sozialhilfe
 
-Änderung der Verhältnisse
+<sup>1</sup> Die Gemeinden finanzieren die Leistungen der individuellen Sozialhilfe nach diesem Gesetz, soweit sie diese bereitzustellen haben.
 
-1
+###### Art. 36 Integration in den Arbeitsmarkt
 
-Die hilfsbedürftige Person ist verpflichtet, die zuständigen Stellen unverzüglich und unaufgefordert über Änderungen der persönlichen und wirtschaftlichen Verhältnisse zu informieren.
-Art. 20
+<sup>1</sup> Der Kanton und die Gemeinden können Organisationen oder Projekte durch Beiträge unterstützen, die berufliche Qualifizierungsmassnahmen, Integrationshilfen in den Arbeitsmarkt oder Beschäftigungsprogramme anbieten.
 
-Aufnahme einer zumutbaren Tätigkeit
+<sup>2</sup> Für die Ausrichtung von wiederkehrenden Beiträgen werden in der Regel Leistungsvereinbarungen abgeschlossen.
 
-1
+<sup>3</sup> Kanton und Gemeinden können diese Leistungen auch selber anbieten.
 
-Die hilfsbedürftige Person ist verpflichtet, bei der beruflichen und sozialen
-Integration mitzuwirken, insbesondere eine ihr zumutbare Tätigkeit anzunehmen.
-2
+###### Art. 37 Beratungs- und Hilfsangebote
 
-Als zumutbare Tätigkeit gilt auch die Teilnahme an Beschäftigungs- und Integrationsmassnahmen.
-3
+<sup>1</sup> Der Kanton und die Gemeinden können Beiträge an Organisationen ausrichten, die spezielle Beratungs- und Hilfsangebote im sozialen Bereich anbieten.
 
-Die Sozialdienste weisen auf Angebote anderer Stellen zur Unterstützung
-bei der Arbeitssuche hin.
-Art. 21
+<sup>2</sup> Der Kanton kann seine Beiträge abhängig machen von angemessenen Beiträgen der Gemeinden.
 
-Auflagen, Bedingungen und Weisungen
+<sup>3</sup> Für die Ausrichtung von wiederkehrenden Beiträgen an Organisationen werden in der Regel Leistungsverträge abgeschlossen.
 
-1
+<sup>4</sup> Kanton und Gemeinden können diese Leistungen auch selber anbieten.
 
-Die Gewährung von Sozialhilfeleistungen kann mit Auflagen, Bedingungen
-und Weisungen verbunden werden, die sich auf die zweckmässige Verwendung der Leistungen beziehen oder geeignet sind, die Lage der hilfsbedürftigen Person und ihrer Familie zu verbessern.
-Art. 22
+###### Art. 38 Aus- und Weiterbildungsangebote
 
-Kürzung, Unterbrechung oder Entzug von Sozialhilfeleistungen
+<sup>1</sup> Kanton und Gemeinden können Aus- und Weiterbildungsangebote für Sozialhilfebehörden und Sozialdienste fördern und unterstützen.
 
-1
+# (6.) 6. Abschnitt: Besondere Bestimmungen für Personen des Asylbereichs (Asylsuchende, Schutzbedürftige, vorläufig Aufgenommene und anerkannte Flüchtlinge)
 
-Unterstützungsleistungen können im Rahmen des verfassungsmässigen
-Rechtes auf Existenzsicherung verweigert, gekürzt, unterbrochen oder entzogen werden, wenn die hilfsbedürftige Person
-a)
+###### Art. 39 Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene
 
-b)
-c)
-d)
-2
+<sup>1</sup> Die Unterstützung von Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung sowie von vorläufig Aufgenommenen richtet sich grundsätzlich nach diesem Gesetz, soweit das Bundesrecht oder das kantonale Recht nichts anderes vorsehen.
 
-ihre Informations- und Mitwirkungspflichten verletzt und namentlich
-keine, unvollständige oder falsche Auskünfte erteilt bzw. Unterlagen
-einreicht,
-Leistungen nicht bestimmungsgemäss verwendet,
-Auflagen und Weisungen nicht beachtet,
-ihr zumutbare Arbeit ablehnt oder in anderer Weise die Wiedereingliederungsbemühungen nicht aktiv unterstützt.
+<sup>2</sup> Der Kantonsrat ist aufgrund der besonderen Verhältnisse im Asylwesen befugt, durch Verordnung abweichende Vorschriften namentlich in den Bereichen Zuständigkeit, Verfahren, individuelle Sozialhilfe, Nothilfe, Kostentragung und Finanzierung zu erlassen.
 
-Vor dem Erlass einer solchen Massnahme ist die betroffene Person grundsätzlich auf die möglichen Folgen der Pflichtverletzung hinzuweisen, und es
-ist ihr Frist zur Pflichterfüllung anzusetzen.
+###### Art. 40 Anerkannte Flüchtlinge, Schutzbedürftige mit Aufenthalts- oder Niederlassungsbewilligung
 
-8
+<sup>1</sup> Die Unterstützung von Flüchtlingen und Schutzbedürftigen mit Aufenthalts- oder Niederlassungsbewilligung richtet sich nach diesem Gesetz, soweit das Bundesrecht nichts anderes vorsieht.
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Der Kanton kann mit einer Leistungsvereinbarung den Vollzug ganz oder teilweise übernehmen, wenn mindestens drei Viertel aller Gemeinden der Leistungsvereinbarung zustimmen. Die der Vereinbarung angeschlossenen Gemeinden tragen sämtliche Kosten. Der Kanton kann sich beteiligen.
 
-851.1
+<sup>3</sup> Die Weiterleitung von Bundesabgeltungen für Sozialhilfeleistungen an die Gemeinden richtet sich nach dem Asylgesetz, wenn keine Leistungsvereinbarung gemäss Abs. 2 abgeschlossen wurde.
 
-3
+# (7.) 7. Abschnitt: Sozialhilfestatistik
 
-Wenn weitere Massnahmen angezeigt sind, hat die Sozialhilfebehörde im
-Einzelfall zu prüfen, ob der zuständigen Vormundschaftsbehörde Meldung
-zu machen ist.
-Art. 23
+###### Art. 41
 
-Strafbestimmung
+<sup>1</sup> Kanton und Gemeinden führen eine Sozialhilfestatistik.
 
-1
+<sup>2</sup> Der Kanton kann sich an einer nationalen Sozialhilfestatistik beteiligen. Er übernimmt die Kosten. Die Gemeinden sind verpflichtet, die erforderlichen Daten zur Verfügung zu stellen.
 
-Wer vorsätzlich für sich oder andere Personen durch unwahre oder unvollständige Angaben, durch Verschweigen von veränderten Verhältnissen oder
-in anderer Weise Leistungen nach diesem Gesetz unrechtmässig erwirkt,
-wird mit Busse bis zu Fr. 10 000.– bestraft.
-2
+# (8.) 8. Abschnitt: Schluss- und Übergangsbestimmungen
 
-Versuch und Gehilfenschaft sind strafbar.
+###### Art. 42 Ausführungsbestimmungen
 
-3
+<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
-Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung1). *
-Art. 24
+###### Art. 43 Übergangsbestimmungen
 
-Verwandtenunterstützung
+<sup>1</sup> Gesuche und Verfahren, die bei Inkrafttreten dieses Gesetzes hängig sind, werden in formeller und materieller Hinsicht nach dem neuen Recht beurteilt.
 
-1
+<sup>2</sup> Die Rückerstattung von wirtschaftlicher Sozialhilfe, die vor dem Inkrafttreten dieses Gesetzes bezogen wurde, richtet sich nach dem neuen Recht. Die Verwirkungsfrist beginnt mit dem Inkrafttreten des neuen Gesetzes zu laufen.
 
-Die Unterstützungspflicht der Verwandten von hilfsbedürftigen Personen
-richtet sich nach den Bestimmungen des Schweizerischen Zivilgesetzbuches2). Die Unterhaltspflicht der Eltern und des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners bleibt vorbehalten.
-2
+###### Art. 44 Aufgehobenes Recht
 
-Die Sozialhilfeorgane der Gemeinden prüfen bei jedem Unterstützungsfall,
-ob unterstützungspflichtige Personen vorhanden sind und fordern diese gegebenenfalls zur Leistung der Verwandtenunterstützung auf.
-3
+<sup>1</sup> Aufgehoben wird das Gesetz vom 28. April 1974 über die öffentliche Fürsorge[^19].
 
-Kann mit unterstützungspflichtigen Personen keine einvernehmliche Lösung erzielt werden, entscheidet das Zivilgericht.
-Art. 25
+###### Art. 45 Referendum und Inkrafttreten
 
-Sicherstellung
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum[^20].
 
-1
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^21].
 
-Verfügt die hilfsbedürftige Person über Grundeigentum oder andere Vermögenswerte, deren Realisierung nicht möglich oder nicht zumutbar ist,
-kann die Person verpflichtet werden, die bezogenen Leistungen ganz oder
-teilweise zurückzuerstatten, wenn diese Vermögenswerte realisierbar sind
-oder realisiert werden und eine Rückerstattung zumutbar ist.
-2
+Lf. Nr. / Abl. 1002
 
-Die Behörde kann zur Sicherstellung die Eintragung eines Pfandrechtes im
-Grundbuch verlangen oder andere geeignete Massnahmen zur Sicherstellung veranlassen.
-1)
-2)
+# Änderungstabelle - Nach Beschluss
 
-Strafprozessordnung (StPO; SR 312.0)
-Vgl. Art. 328 ff. ZGB (SR 210)
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 24.09.2007 | 01.01.2008 | Erlass | Erstfassung | 1002 |
+| 13.09.2010 | 01.01.2011 | Art. 23 Abs. 3 | geändert | 1173 / 2010, S. 1124 |
+| 20.02.2012 | 01.01.2013 | Art. 22 Abs. 3 | geändert | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 27 Abs. 4 | geändert | 1206 / 2012, S. 246 |
 
-9
+# Änderungstabelle - Nach Artikel
 
-851.1
-Art. 26
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | 1002 |
+| Art. 22 Abs. 3 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
+| Art. 23 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+| Art. 27 Abs. 4 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 
-Ausserrhodische Gesetzessammlung
-
-Vorschusszahlungen
-
-1
-
-Wirtschaftliche Sozialhilfe, die als Vorschuss im Hinblick auf Leistungen einer Sozialversicherung oder anderer Dritter gewährt wird, ist im Umfang der
-später erbrachten Leistungen zurückzuzahlen.
-2
-
-Die Gewährung von wirtschaftlicher Sozialhilfe kann davon abhängig gemacht werden, dass einer Drittauszahlung von Leistungen für den Zeitraum
-der Unterstützung und im Umfang der Vorschüsse an die bevorschussende
-Gemeinde zugestimmt wird und die Ansprüche auf Leistungen abgetreten
-werden.
-Art. 27
-1
-
-Rückerstattung
-a) Grundsatz
-
-Rechtmässig bezogene Unterstützungsleistungen sind zurückzuerstatten,
-
-a)
-b)
-c)
-
-wenn sich die finanziellen Verhältnisse der hilfsbedürftigen Person wesentlich verbessert haben,
-und wenn die Rückerstattung für sie zumutbar ist,
-oder wenn sie bei ihrem Tode Vermögen hinterlässt.
-
-2
-
-Personen, die wirtschaftliche Sozialhilfe bei vorhandenem Vermögen bezogen haben, sind zu deren Rückerstattung verpflichtet, wenn ihr Vermögen
-ganz oder teilweise realisierbar ist oder realisiert wird und wenn ihnen die
-Rückerstattung zugemutet werden kann.
-3
-
-Wer mit unwahren oder unvollständigen Angaben Unterstützungsleistungen erhalten hat, ist in jedem Fall zur Rückerstattung verpflichtet.
-4
-
-Der Rückerstattungsanspruch erstreckt sich auf Leistungen, die die hilfsbedürftige Person für sich, ihren Ehegatten, ihre eingetragene Partnerin oder
-ihren eingetragenen Partner oder ihre unmündigen Kinder erhalten hat.
-5
-
-Die Rückerstattungsverpflichtung geht bis zur Höhe des erhaltenen Erbteils
-auf die Erben über.
-Art. 28
-1
-
-b) Geltendmachung des Anspruchs, Verwirkung
-
-Die zuständige Behörde fordert rückerstattungspflichtige Personen zur
-Rückerstattung auf. Sie strebt eine Vereinbarung über angemessene Rückerstattungsbeträge an. Kommt keine Vereinbarung zustande, sind Rückerstattungen mittels schriftlicher Verfügung geltend zu machen.
-
-10
-
-Ausserrhodische Gesetzessammlung
-
-851.1
-
-2
-
-Unterstützungen, die jemand vor dem vollendeten 18. Altersjahr oder bis
-zum ordentlichen Abschluss der Erstausbildung erhalten hat, dürfen bei dieser Person nicht zurückgefordert werden.
-3
-
-Rückerstattungsforderungen sind ab der Geltendmachung der Rückforderung mittels Verfügung zu 5% verzinslich. Kommt eine Vereinbarung zustande, kann auf eine Verzinsung verzichtet werden. Wurde wirtschaftliche Sozialhilfe unrechtmässig bezogen, läuft die Verzinsung ab dem Bezug.
-4
-
-Bedeutet die Rückerstattung eine besondere Härte, kann die zuständige
-Behörde den geschuldeten Betrag ganz oder teilweise stunden oder erlassen.
-5
-
-Der Anspruch auf Rückerstattung verwirkt nach 15 Jahren, vom Zeitpunkt
-der letzten bezogenen Leistung an gerechnet. Ausgenommen sind Leistungen in Form von Darlehen und Vorschusszahlungen sowie Rückerstattungsverpflichtungen nach Art. 25 Abs. 1 und sichergestellte Rückerstattungsverpflichtungen gemäss Art. 25 Abs. 2 dieses Gesetzes.
-III. Verfahren
-Art. 29
-
-(5.3.)
-
-Einleitung des Verfahrens
-
-1
-
-Ein Verfahren zur Abklärung von Ansprüchen auf Sozialhilfe wird durch die
-hilfsbedürftige Person selber oder durch die Gemeinde eingeleitet. Die
-Kenntnis einer Notlage kann aufgrund des Gesuchs einer Person oder auf
-andere Weise erfolgen.
-2
-
-Die zuständige Stelle ermittelt den Sachverhalt gemäss den kantonalen
-Verfahrensvorschriften.
-Art. 30
-
-Verpflichtung zur Zusammenarbeit
-
-1
-
-Um die Eingliederung der hilfsbedürftigen Personen und ihre finanzielle
-Unabhängigkeit zu fördern, arbeiten die Sozialhilfeorgane der Gemeinden
-mit anderen dafür zuständigen Stellen zusammen. Dazu gehören insbesondere die Organe der Arbeitslosenversicherung, der Ausgleichskasse und Invalidenversicherung sowie der Berufsbildung. Die zuständigen Stellen stimmen ihre Angebote an Eingliederungsmassnahmen aufeinander ab und nutzen gegenseitige Synergien.
-
-11
-
-851.1
-Art. 31
-
-Ausserrhodische Gesetzessammlung
-
-Schweigepflicht, Amtshilfe, Datenschutz
-
-1
-
-Die mit dem Vollzug dieses Gesetzes befassten Personen sind zur Verschwiegenheit über Wahrnehmungen und Anordnungen im Rahmen ihrer
-Tätigkeit verpflichtet.
-2
-
-Keine Schweigepflicht besteht im Einzelfall zwischen den Sozialhilfestellen
-der Gemeinden und des Kantons im Rahmen des gegenseitigen Geschäftsverkehrs.
-3
-
-Im Übrigen ist eine Bekanntgabe von Wahrnehmungen und Anordnungen
-an Behörden oder andere mit dem Vollzug dieses Gesetzes befasste Stellen
-zulässig,
-a)
-b)
-c)
-
-soweit eine gesetzliche Auskunfts- oder Amtshilfepflicht besteht oder
-wenn eine Weitergabe im übergeordneten Interesse der hilfsbedürftigen Person geboten ist oder
-wenn die betroffene Person schriftlich ihre Einwilligung erteilt hat.
-
-4
-
-Eine Bekanntgabe von Wahrnehmungen und Anordnungen an andere Organisationen ist nur zulässig, wenn die betroffene Person schriftlich ihre Einwilligung erteilt hat.
-5
-
-Vorbehalten bleiben im Übrigen die Bestimmungen über den Datenschutz1)
-sowie den strafrechtlichen Schutz des Amtsgeheimnisses2).
-Art. 32
-
-Verkehr mit anderen Kantonen
-
-1
-
-Der Verkehr mit anderen Kantonen im Rahmen des Bundesrechts oder interkantonaler Vereinbarungen geht über das zuständige Departement.
-Art. 33
-
-Rechtsschutz
-
-1
-
-Gegen Verfügungen der Sozialhilfebehörde kann Rekurs beim zuständigen
-Departement erhoben werden.
-2
-
-Soweit die Gemeinde Kompetenzen an den Sozialdienst delegiert hat, ist
-gegen Verfügungen des Sozialdienstes der Rekurs an die Sozialhilfebehörde gegeben.
-
-1)
-2)
-
-12
-
-Vgl. Gesetz vom 18. Juni 2001 über den Datenschutz (bGS 146.1)
-Art. 320 StGB (SR 311.0)
-
-Ausserrhodische Gesetzessammlung
-
-Art. 34
-
-851.1
-
-Verfahrensbestimmungen
-
-1
-
-Soweit dieses Gesetz oder andere Erlasse keine abweichenden Bestimmungen enthalten, richtet sich das Verfahren und der Rechtsschutz nach
-den Regelungen, die für das Verwaltungsverfahren im Kanton gelten3).
-
-5. Abschnitt: Finanzierung
-Art. 35
-
-(5.)
-
-Individuelle Sozialhilfe
-
-1
-
-Die Gemeinden finanzieren die Leistungen der individuellen Sozialhilfe
-nach diesem Gesetz, soweit sie diese bereitzustellen haben.
-Art. 36
-
-Integration in den Arbeitsmarkt
-
-1
-
-Der Kanton und die Gemeinden können Organisationen oder Projekte
-durch Beiträge unterstützen, die berufliche Qualifizierungsmassnahmen, Integrationshilfen in den Arbeitsmarkt oder Beschäftigungsprogramme anbieten.
-2
-
-Für die Ausrichtung von wiederkehrenden Beiträgen werden in der Regel
-Leistungsvereinbarungen abgeschlossen.
-3
-
-Kanton und Gemeinden können diese Leistungen auch selber anbieten.
-
-Art. 37
-
-Beratungs- und Hilfsangebote
-
-1
-
-Der Kanton und die Gemeinden können Beiträge an Organisationen ausrichten, die spezielle Beratungs- und Hilfsangebote im sozialen Bereich anbieten.
-2
-
-Der Kanton kann seine Beiträge abhängig machen von angemessenen
-Beiträgen der Gemeinden.
-3
-
-Für die Ausrichtung von wiederkehrenden Beiträgen an Organisationen
-werden in der Regel Leistungsverträge abgeschlossen.
-4
-
-Kanton und Gemeinden können diese Leistungen auch selber anbieten.
-
-3)
-
-Vgl. Gesetz vom 9. September 2002 über die Verwaltungsrechtspflege (bGS 143.1)
-
-13
-
-851.1
-Art. 38
-
-Ausserrhodische Gesetzessammlung
-
-Aus- und Weiterbildungsangebote
-
-1
-
-Kanton und Gemeinden können Aus- und Weiterbildungsangebote für Sozialhilfebehörden und Sozialdienste fördern und unterstützen.
-
-6. Abschnitt: Besondere Bestimmungen für Personen des
-Asylbereichs (Asylsuchende, Schutzbedürftige, vorläufig
-Aufgenommene und anerkannte Flüchtlinge)
-Art. 39
-
-(6.)
-
-Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung
-und vorläufig Aufgenommene
-
-1
-
-Die Unterstützung von Asylsuchenden und Schutzbedürftigen ohne Aufenthaltsbewilligung sowie von vorläufig Aufgenommenen richtet sich grundsätzlich nach diesem Gesetz, soweit das Bundesrecht oder das kantonale Recht
-nichts anderes vorsehen.
-2
-
-Der Kantonsrat ist aufgrund der besonderen Verhältnisse im Asylwesen
-befugt, durch Verordnung abweichende Vorschriften namentlich in den Bereichen Zuständigkeit, Verfahren, individuelle Sozialhilfe, Nothilfe, Kostentragung und Finanzierung zu erlassen.
-Art. 40
-
-Anerkannte Flüchtlinge, Schutzbedürftige mit Aufenthalts- oder
-Niederlassungsbewilligung
-
-1
-
-Die Unterstützung von Flüchtlingen und Schutzbedürftigen mit Aufenthaltsoder Niederlassungsbewilligung richtet sich nach diesem Gesetz, soweit das
-Bundesrecht nichts anderes vorsieht.
-2
-
-Der Kanton kann mit einer Leistungsvereinbarung den Vollzug ganz oder
-teilweise übernehmen, wenn mindestens drei Viertel aller Gemeinden der
-Leistungsvereinbarung zustimmen. Die der Vereinbarung angeschlossenen
-Gemeinden tragen sämtliche Kosten. Der Kanton kann sich beteiligen.
-3
-
-Die Weiterleitung von Bundesabgeltungen für Sozialhilfeleistungen an die
-Gemeinden richtet sich nach dem Asylgesetz, wenn keine Leistungsvereinbarung gemäss Abs. 2 abgeschlossen wurde.
-
-14
-
-Ausserrhodische Gesetzessammlung
-
-851.1
-
-7. Abschnitt: Sozialhilfestatistik
-
-(7.)
-
-Art. 41
-1
-
-Kanton und Gemeinden führen eine Sozialhilfestatistik.
-
-2
-
-Der Kanton kann sich an einer nationalen Sozialhilfestatistik beteiligen. Er
-übernimmt die Kosten. Die Gemeinden sind verpflichtet, die erforderlichen
-Daten zur Verfügung zu stellen.
-
-8. Abschnitt: Schluss- und Übergangsbestimmungen
-Art. 42
-1
-
-(8.)
-
-Ausführungsbestimmungen
-
-Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
-
-Art. 43
-
-Übergangsbestimmungen
-
-1
-
-Gesuche und Verfahren, die bei Inkrafttreten dieses Gesetzes hängig sind,
-werden in formeller und materieller Hinsicht nach dem neuen Recht beurteilt.
-2
-
-Die Rückerstattung von wirtschaftlicher Sozialhilfe, die vor dem Inkrafttreten dieses Gesetzes bezogen wurde, richtet sich nach dem neuen Recht.
-Die Verwirkungsfrist beginnt mit dem Inkrafttreten des neuen Gesetzes zu
-laufen.
-Art. 44
-
-Aufgehobenes Recht
-
-1
-
-Aufgehoben wird das Gesetz vom 28. April 1974 über die öffentliche Fürsorge1).
-Art. 45
-
-Referendum und Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum2).
-
-2
-
-Der Regierungsrat bestimmt das Inkrafttreten3).
-
-1)
-
-bGS 851.1 (aGS V/656)
-Die Referendumsfrist ist am 27. November 2007 unbenutzt abgelaufen.
-1. Januar 2008
-
-2)
-3)
-
-15
-
-851.1
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-13.09.2010
-
-16
-
-Inkrafttreten
-01.01.2011
-
-Element
-Art. 23 Abs. 3
-
-Änderung
-geändert
-
-Fundstelle
-1173 / Abl.
-2010, S. 1124
-
-Ausserrhodische Gesetzessammlung
-
-851.1
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 23 Abs. 3
-
-Beschluss
-13.09.2010
-
-Inkrafttreten
-01.01.2011
-
-Änderung
-geändert
-
-Fundstelle
-1173 / Abl.
-2010, S. 1124
-
-17
+[^1]: Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995 (KV, bGS 111.1)
+[^2]: Vgl. Art. 39 KV
+[^3]: Bundesgesetz vom 21. März 1973 über Fürsorgeleistungen an Auslandschweizer (SR 852.1)
+[^4]: Asylgesetz vom 26. Juni 1998 (SR 142.31)
+[^5]: Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (SR 142.20)
+[^6]: Bundesbeschluss vom 27. April 1972 betreffend die Genehmigung des Übereinkommens über die Rechtsstellung der Staatenlosen (SR 855.1)
+[^7]: Art. 39 Abs. 1 KV
+[^8]: Bundesgesetz vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG; SR 851.1)
+[^9]: Vgl. Art. 29 des Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (ZUG, SR 851.1)
+[^10]: Vgl. Art. 4 KV
+[^11]: Vgl. Art. 5 KV
+[^12]: Vgl. Art. 26 Abs. 1 KV
+[^13]: Vgl. Art. 39 Abs. 2 KV
+[^14]: Strafprozessordnung (StPO; SR 312.0)
+[^15]: Vgl. Art. 328 ff. ZGB (SR 210)
+[^16]: Vgl. Gesetz vom 18. Juni 2001 über den Datenschutz (bGS 146.1)
+[^17]: Art. 320 StGB (SR 311.0)
+[^18]: Vgl. Gesetz vom 9. September 2002 über die Verwaltungsrechtspflege (bGS 143.1)
+[^19]: bGS 851.1 (aGS V/656)
+[^20]: Die Referendumsfrist ist am 27. November 2007 unbenutzt abgelaufen.
+[^21]: 1. Januar 2008
