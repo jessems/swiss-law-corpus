@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.5"
 title: "Verordnung über das Grundstückdateninformationssystem"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/121101/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121115/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21888"
 format: "pdf"
 ---
@@ -239,17 +239,20 @@ d’accès restreint (profil d’utilisateur 18) leur permettant d’interroger 
 est limité aux données du territoire communal.
 
 Art. 14
-Administration des droits d'accès des collaborateurs et collaboratrices d'autorités cantonales [Teneur du
-27. 10. 2004]
-1 Les collaborateurs et collaboratrices d'autorités au sens de l'article 2, alinéa 2, lettre a demandent
+Octroi et administration des droits d'accès des collaborateurs et collaboratrices [Teneur du 17. 10. 2012]
+1 Les autorités au sens de l'article 2, alinéa 2 ainsi que les tiers au sens des articles 11a et 11b
 
-l'accès à GRUDIS à l'Office de gestion et de surveillance, à l'Office d'informatique et d'organisation ou à
-l'Office de l'information géographique. La demande doit être signée par le requérant ou la requérante et
-par son supérieur ou sa supérieure hiérarchique. [Teneur du 25. 1. 2012]
+demandent l'accès à GRUDIS pour leurs collaborateurs et collaboratrices à l'Office de gestion et de
+surveillance, à l'Office d'informatique et d'organisation ou à l'Office de l'information géographique. La
+demande doit porter la signature de l'autorité requérante ou du tiers, ainsi que du collaborateur ou de la
+collaboratrice. [Teneur du 17. 10. 2012]
 2 L'office compétent au sens de l'alinéa 1 examine la demande et attribue le profil d'utilisateur. Il peut
 
-assortir les droits d'accès de charges et de conditions, et en limiter la durée [Teneur du 14. 10. 2009] .
-3 Ils sont habilités à donner des mandats de radiation. [Teneur du 27. 10. 2004]
+assortir les droits d'accès de charges et de conditions, et en limiter la durée ainsi que la portée
+géographique [Teneur du 17. 10. 2012] .
+3 L'office compétent au sens de l'alinéa 1 est habilité [Teneur du 17. 10. 2012] à donner des mandats de
+
+radiation. [Teneur du 27. 10. 2004]
 4 Les opérations techniques de validation des profils d'utilisateurs accordés et de radiation dans
 
 l'administration des utilisateurs ressortissent à l'Office d'informatique et d'organisation [Teneur du 20. 6.
@@ -258,25 +261,22 @@ l'administration des utilisateurs ressortissent à l'Office d'informatique et d'
 
 utilisateurs et utilisatrices ainsi que sur leurs profils. Les données des anciens utilisateurs et utilisatrices
 sont conservées pendant au moins deux ans. [Teneur du 20. 6. 2007]
-Art. 15 [Teneur du 27. 10. 2004]
-Administration des droits d'accès d'autres personnes [Teneur du 27. 10. 2004]
-1 L'Office de gestion et de surveillance octroie par le biais d'une décision des droits d'accès aux
+Art. 15 [Teneur du 17. 10. 2012]
+Décision [Teneur du 17. 10. 2012]
+1 Si des autorités au sens de l'article 2, alinéa 2, lettres b à d ou des tiers au sens des articles 11a et 11b
 
-collaborateurs et collaboratrices d'autorités au sens de l’article 2, alinéa 2, lettres b, c et d [Teneur du 14.
-10. 2009] ainsi qu'à des tiers.
-2 Il examine la demande et peut assortir les droits d’accès de charges et de conditions. Il peut en
+déposent pour la première fois une demande d'octroi de droit d'accès pour leurs collaborateurs et
+collaboratrices, l'Office de gestion et de surveillance rend une décision.
+2 La décision mentionne au moins la base légale applicable, l'utilisation qui sera faite des données, les
 
-particulier restreindre ces droits en fonction de critères géographiques, et en limiter la durée [Teneur du 14.
-10. 2009].
-3 La décision mentionne au moins la base légale applicable, l'utilisation qui sera faite des données, des
-
-objets et des champs de données ainsi que les émoluments. Pour le surplus, la procédure et la protection
+profils d'utilisateur attribués aux collaborateurs et collaboratrices de l'autorité requérante ainsi que
+l'émolument au sens de l'article 18. Elle fait en outre référence aux devoirs ayant trait à l'organisation et
+aux conséquences d'une utilisation abusive des données. Pour le reste, la procédure et la protection
 juridique sont régies par la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)
 [RSB 155.21].
-4 L’Office d’informatique et d’organisation tient un répertoire qui renseigne en tout temps sur les
+3 ... [Abrogé le 17. 10. 2012]
+4 ... [Abrogé le 17. 10. 2012]
 
-utilisateurs et utilisatrices ainsi que sur leurs profils. Les données des anciens utilisateurs et utilisatrices
-sont conservées pendant au moins deux ans. [Teneur du 20. 6. 2007]
 Art. 15a
 ... [Abrogé le 25. 1. 2012]
 Art. 16
@@ -284,22 +284,17 @@ Enregistrement des accès
 Chaque interrogation est automatiquement enregistrée. Les enregistrements doivent être détruits après
 deux ans [Teneur du 20. 6. 2007] .
 3a. Réexamen et sanctions [Introduit le 27. 10. 2004]
-Art. 16a [Introduit le 27. 10. 2004]
-1 Les maîtres des données au sens de l'article 4 peuvent s'assurer du respect des règles d'accès et
-
-exiger a posteriori des utilisateurs et utilisatrices la preuve de la nécessité d'un accès aux données.
-2 Si un utilisateur ou une utilisatrice n'interroge pas le système d'information pendant six mois, son droit
-
-d'accès est radié.
-3 En cas d'abus, le droit d'accès est retiré.
-
+Art. 16a [Teneur du 17. 10. 2012]
+La responsabilité en matière de protection des données, la surveillance du traitement des données ainsi
+que les sanctions en cas d'abus sont régies par les dispositions de la législation cantonale sur la protection
+des données.
 4. Sécurité des données
 Art. 17
 En l'absence de prescriptions ou de directives cantonales détaillées sur la sécurité des données, les
 prescriptions et les directives concernant la sécurité des systèmes et des applications informatiques de la
 Confédération sont applicables par analogie.
-
 5. Emoluments
+
 Art. 18
 Sauf disposition contraire de la législation, un émolument est perçu pour l'accès à GRUDIS en application
 de l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur
@@ -321,11 +316,7 @@ GRUDIS affiche les données du registre foncier, de la Mensuration officielle, d
 personnes (GCP) et de l'Evaluation officielle.
 Profils
 
-1
-
-2
-
-3
+1 2 3
 
 4
 
@@ -498,14 +489,19 @@ X
 
 1.9
 
-Pièces justificatives X
-du registre foncier
+Pièces
+justificatives du
+registre foncier
+
+X
 
 1.10
 
 Description des
 affaires en cours
 de traitement
+
+X X X X X X X X X X
 
 X
 
@@ -528,8 +524,6 @@ affaire en cours de
 traitement
 
 X
-
-X X X X X X X X X X
 
 X
 
@@ -605,62 +599,13 @@ valeur officielle
 (totale) par
 immeuble
 
+X X X X X X X X
+
 3.3
 
 Détails sur la
+
 X X X X X X
-valeur officielle par
-objet
-
-3.4
-
-Mention des
-X X X X X X X X
-composantes de la
-valeur de
-rendement [dans la
-vue d'ensemble et
-dans la vue
-détaillée]
-
-3.5
-
-Contribuable
-X X X X X X
-(propriétaire) [dans
-la vue d'ensemble]
-
-X
-
-3.6
-
-Détails sur le ou la X X X X X X
-propriétaire et sur
-la personne
-assumant la
-représentation, le
-cas échéant, à
-l'égard de
-l'Intendance des
-impôts
-
-3.7
-
-Détails sur
-l'usufruitier ou
-l'usufruitière
-
-3.8
-
-Parts ou quotesX X X X
-parts d'immeubles
-dominants
-
-4.
-
-Affichage de
-données de la
-GCP
 
 X X X X X X X X X X
 
@@ -738,27 +683,85 @@ X
 
 X
 
-X
+[Teneur valeur officielle par
+du 17.
+objet
+10.
+2012]
 
-X
+3.4
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
+Mention des
 X X X X X X X X
+composantes de la
+valeur de
+rendement [dans la
+vue d'ensemble et
+dans la vue
+détaillée]
+
+3.5
+
+Contribuable
+X X X X X X
+(propriétaire) [dans
+la vue d'ensemble]
+
+X
+
+X
+
+X
+
+X
+
+3.6
+
+Détails sur le ou la X X X X X X
+propriétaire et sur
+la personne
+assumant la
+représentation, le
+cas échéant, à
+l'égard de
+l'Intendance des
+impôts
+
+X
+
+X
+
+X
+
+X
+
+3.7
+
+Détails sur
+l'usufruitier ou
+l'usufruitière
+
+X
+
+X
+
+X
+
+X
+
+3.8
+
+Parts ou quotesX X X X
+parts d'immeubles
+dominants
+
+X
+
+X
+
+X
+
+X
 
 X X X X X X
 
@@ -770,19 +773,15 @@ X
 
 X
 
-X
+4.
 
-X
-
-X
-
-X
+Affichage de
+données de la
+GCP
 
 4.1
 
 Date de naissance X X X X X X X X
-
-X
 
 4.2
 
@@ -851,14 +850,114 @@ permanents)
 5.6.1
 
 Recherche de
+
 X
-droits de gage
+X
+
+X X X X X X X X X X
+
+X X X X X X X X X X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+X
+
+[Teneur droits de gage
+du 17.
 immobilier dans le
+10.
 registre des droits
+2012]
 
 5.7
 
-Registre des autres X X X X
+Registre des
+X X X X
+autres
 bénéficiaires (en
 raison de
 servitudes/charges
@@ -882,98 +981,9 @@ lesquelles l'autorité
 est compétente)
 
 X
-
-X X X X X X X X X X
-
-X X X X X X X X X X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
 X
 
 X X X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
 
 X
 
@@ -1007,26 +1017,13 @@ entrées en force
 
 X X X X X X X X
 
-X
+5.12.1
 
-X
-
-X
-
-X
-
-5.12.1 Recherche
+Recherche
 X X X X
 d'affaires du
 registre foncier en
 cours de traitement
-
-X
-X
-
-X
-
-X X X X X
 
 5.13
 
@@ -1042,6 +1039,21 @@ registre des
 immeubles
 
 X
+
+X
+
+X
+
+X
+
+X
+X
+
+X
+
+X
+
+X X X X X
 
 X
 
@@ -1293,8 +1305,7 @@ Secteur production
 
 X
 
-Secteur droit et
-coordination
+Intendant ou
 
 X
 
@@ -1302,12 +1313,26 @@ X
 du 25. 1.
 2012]
 
+4.1.1.1
+
+[Introduit intendante des impôts
+le 17. 10. et assistant ou
+2012]
+assistante de
+
+l'intendant ou de
+l'intendante des impôts
 4.1.2
 [Teneur
 du 25. 1.
 2012]
 
 4.1.3
+
+Secteur droit et
+coordination
+
+X
 
 Secteur support
 
@@ -1323,6 +1348,26 @@ X
 
 [Introduit systèmes
 le 25. 1.
+2012]
+
+4.1.3.2
+
+Secteur Données et
+
+X
+
+[Introduit informations
+le 17. 10.
+2012]
+
+4.1.3.3
+
+Secteur Infrastructure
+
+X
+
+[Introduit et support
+le 17. 10.
 2012]
 
 4.1.4
@@ -1400,6 +1445,8 @@ Service cantonal des
 monuments
 historiques
 
+X
+
 6.
 
 Direction des travaux
@@ -1446,8 +1493,6 @@ du 25. 1.
 
 X
 
-X
-
 Section Citernes et
 
 X
@@ -1482,22 +1527,19 @@ coordination
 environnementale et
 de l'énergie (OCEE)
 
+X
+
 6.5
 
 Office des ponts et
-chaussées (OPC)
 
-X
-
-Arrondissements
-
-X
-
-[Teneur
-du 25. 1.
+[Teneur chaussées (OPC)
+du 17. 10.
 2012]
 
 6.5.1
+
+Arrondissements
 
 X
 
@@ -1523,11 +1565,11 @@ le 25. 1.
 
 Centre de prestations,
 
+X
+
 [Introduit sans la Division
 le 25. 1. Support
 2012]
-
-X
 
 6.6
 
@@ -1608,6 +1650,10 @@ municipales,
 intendances des
 impôts
 
+X
+
+X
+
 10.1.3
 
 Communes, avis de
@@ -1650,22 +1696,7 @@ Notaires inscrits au
 registre des notaires
 du canton de Berne
 
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
 14.
-[Teneur
-du 25. 1.
-2012]
 
 Centrales
 d'approvisionnement
@@ -1673,6 +1704,18 @@ et centres
 d'élimination des
 déchets (énergie,
 eau)
+
+[Teneur
+du 25. 1.
+2012]
+
+X
+
+X
+
+X
+
+X
 
 X
 
@@ -1753,6 +1796,8 @@ d'assurance du
 corps enseignant
 bernois)
 
+X
+
 17.
 
 Autorités de la
@@ -1790,6 +1835,8 @@ Inspection fédérale
 
 X
 
+X
+
 [Introduit des installations à
 le 25. 1. courant fort (ESTI)
 2012]
@@ -1797,11 +1844,6 @@ le 25. 1. courant fort (ESTI)
 Appendice
 18.12.2002 O
 ROB 03–15; en vigueur dès le 1. 3. 2003
-
-X
-
-X
-
 Modifications
 27.10.2004 O
 ROB 04–93; en vigueur dès le 1. 1. 2005 [Aprouvée par le Département fédéral de justice et police le 28 avril
@@ -1837,3 +1879,8 @@ tribunaux; en vigueur dès le 1. 1. 2011
 25.1.2012 O
 ROB 12–22; en vigueur dès le 1. 4. 2012 [Approuvée par le Département fédéral de justice et police le 21 mars
 2012; ROB 12–25]
+
+17.10.2012 O
+
+ROB 12–86; en vigueur dès le 1. 1. 2013 [Approuvée par le Département fédéral de justice et police le 10
+décembre 2012; ROB 13–4]
