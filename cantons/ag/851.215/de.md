@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.215"
 title: "Verordnung über den Betrieb des Informationssystems CaseNet im Bereich der häuslichen Gewalt"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5799/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1527"
 format: "pdf"
 ---
@@ -14,23 +14,20 @@ format: "pdf"
 Verordnung
 über den Betrieb des Informationssystems CaseNet im
 Bereich der häuslichen Gewalt (V CaseNet)
-Vom 17. November 2010 (Stand 1. Januar 2011)
+Vom 17. November 2010 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 46a Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die
-soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 1),
+gestützt auf § 46a Abs. 2 des Gesetzes über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001 1),
 beschliesst:
 
 1. Datenbearbeitung
 § 1
 Datenbekanntgabe durch die Kantonspolizei
 1
-In Fällen häuslicher Gewalt gibt die Kantonspolizei die aus den polizeilichen
-Informationssystemen stammenden erforderlichen Personendaten der Anlaufstelle
+In Fällen häuslicher Gewalt gibt die Kantonspolizei die aus den polizeilichen Informationssystemen stammenden erforderlichen Personendaten der Anlaufstelle
 gegen häusliche Gewalt (AHG) bekannt. Sie verwendet dafür ein Web-Formular.
 2
-Die Kantonspolizei erfasst folgende Personendaten im Web-Formular
-(Stammdaten):
+Die Kantonspolizei erfasst folgende Personendaten im Web-Formular (Stammdaten):
 a)
 Personalien der von Gewalt betroffenen Person: Name, Vorname, Geschlecht,
 Geburtsdatum, Heimatort, Adresse, Wohnort, Beruf, Telefonnummer, Status,
@@ -40,18 +37,17 @@ Geburtsdatum, Heimatort, Adresse, Wohnort, Beruf, Telefonnummer, Status,
 c)
 Personalien der minderjährigen Kinder von betroffenen Personen: Name,
 Vorname, Geschlecht, Geburtsdatum,
-d)
-Ereignis und dessen Folgen: Ort und Zeit des Polizeieinsatzes, zuständige
+d) * Ereignis und dessen Folgen: Ort und Zeit des Polizeieinsatzes, zuständige
 Polizeikraft, erfolgte Strafanzeige, getroffene Massnahmen wie Inhaftierung,
-Wegweisung oder Einweisung, Information der Gemeinde beziehungsweise
-der Vormundschaftsbehörde, Zustimmung der von Gewalt betroffenen Person
-zur Übermittlung der Daten an die Opferhilfestelle,
+Wegweisung oder Einweisung, Information der Gemeinde und der Kindesund Erwachsenenschutzbehörde, Zustimmung der von Gewalt betroffenen
+Person zur Übermittlung der Daten an die Opferhilfestelle,
 e)
 weitere für die Fallbearbeitung notwendige Personendaten.
 1)
 
 SAR 851.200
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2010/5-37
 
 1
@@ -63,12 +59,11 @@ Datenbearbeitung durch die AHG
 Die AHG führt im Informationssystem CaseNet für jede durch häusliche Gewalt
 betroffene Person ein elektronisches Dossier mit einer Fallnummer.
 2
-Sie ergänzt das elektronische Dossier mit weiteren für die Fallbearbeitung
-erforderlichen Personendaten (Zusatzdaten).
+Sie ergänzt das elektronische Dossier mit weiteren für die Fallbearbeitung erforderlichen Personendaten (Zusatzdaten).
 § 3
 Datenbekanntgabe an beteiligte Fachstellen
-Die AHG entscheidet fallweise über die Freigabe der gemäss § 2 erfassten
-Personendaten an folgende am Informationssystem CaseNet beteiligten Fachstellen:
+1
+Die AHG entscheidet fallweise über die Freigabe der gemäss § 2 erfassten Personendaten an folgende am Informationssystem CaseNet beteiligten Fachstellen:
 a)
 Beratungsstelle für Betroffene von häuslicher Gewalt Aargau,
 b)
@@ -82,34 +77,29 @@ Schulpsychologischer Dienst Aargau,
 f)
 Jugendpsychologischer Dienst Aargau.
 2
-Sie räumt den Mitarbeiterinnen und Mitarbeitern der beteiligten Fachstellen
-personenbezogen den Zugriff auf diejenigen im Informationssystem CaseNet
-erfassten Personendaten ein, die diese zur Erfüllung ihrer Aufgaben benötigen.
-1
-
+Sie räumt den Mitarbeiterinnen und Mitarbeitern der beteiligten Fachstellen personenbezogen den Zugriff auf diejenigen im Informationssystem CaseNet erfassten
+Personendaten ein, die diese zur Erfüllung ihrer Aufgaben benötigen.
 § 4
 Datenerfassung durch die beteiligten Fachstellen
-Die am Informationssystem CaseNet beteiligten Fachstellen sind berechtigt,
-weitere erforderliche Personendaten als Zusatzdaten im Informationssystem CaseNet
-zu erfassen.
+Die am Informationssystem CaseNet beteiligten Fachstellen sind berechtigt, weitere erforderliche Personendaten als Zusatzdaten im Informationssystem CaseNet zu
+erfassen.
 2
 Die von den beteiligten Fachstellen erfassten Personendaten werden lediglich der
 AHG bekannt gegeben.
 3
-Die beteiligten Fachstellen sind für die Richtigkeit der von ihnen im
-Informationssystem CaseNet erfassten Personendaten zuständig. Sie können diese
-Erfassungen abändern.
+Die beteiligten Fachstellen sind für die Richtigkeit der von ihnen im Informationssystem CaseNet erfassten Personendaten zuständig. Sie können diese Erfassungen
+abändern.
 1
 
 § 5
 Verantwortliche Stelle
-1
-Die Verantwortung für die Einhaltung des Datenschutzes beim Betrieb des
-Informationssystems CaseNet im Bereich der häuslichen Gewalt liegt bei der AHG.
+Die Verantwortung für die Einhaltung des Datenschutzes beim Betrieb des Informationssystems CaseNet im Bereich der häuslichen Gewalt liegt bei der AHG.
 2
 Sie kann das Hosting einem externen privaten Anbieter übertragen.
 3
 Für die Datenverwaltung im Informationssystem CaseNet ist die AHG zuständig.
+1
+
 § 6
 Rechte der betroffenen Personen
 1
@@ -126,13 +116,11 @@ SAR 150.700
 2
 
 Hat das Verfahren zu einem Freispruch geführt oder wurde es eingestellt, ist im
-Dossier der betroffenen Person auf Gesuch hin ein entsprechender Vermerk
-anzubringen.
+Dossier der betroffenen Person auf Gesuch hin ein entsprechender Vermerk anzubringen.
 
 § 7
 Statistik
-Die AHG ist berechtigt, die im Informationssystem CaseNet erfassten
-Personendaten in anonymisierter Form zu statistischen Zwecken zu verwenden.
+Die AHG ist berechtigt, die im Informationssystem CaseNet erfassten Personendaten in anonymisierter Form zu statistischen Zwecken zu verwenden.
 2
 Nicht anonymisierte Daten dürfen nur für interne Geschäftskontrollen und für die
 interne Geschäftsplanung verwendet werden.
@@ -143,32 +131,27 @@ interne Geschäftsplanung verwendet werden.
 Datensicherheit
 1
 Die beteiligten Fachstellen treffen je für ihren Bereich die geeigneten technischen
-und organisatorischen Massnahmen zum Schutz der Daten vor Einsicht- und
-Kenntnisnahme durch Unberechtigte.
+und organisatorischen Massnahmen zum Schutz der Daten vor Einsicht- und Kenntnisnahme durch Unberechtigte.
 2
 Die elektronische Datenübermittlung erfolgt verschlüsselt.
 § 9
 Kopieren von Daten
 1
-Die Personendaten aus dem Informationssystem CaseNet dürfen von den
-beteiligten Fachstellen nicht in andere Datensammlungen kopiert werden.
+Die Personendaten aus dem Informationssystem CaseNet dürfen von den beteiligten Fachstellen nicht in andere Datensammlungen kopiert werden.
 § 10
 Löschung
-1
 Die im Informationssystem CaseNet erfassten Personendaten sind zu löschen,
 wenn sie für die Aufgabenerfüllung der angeschlossenen Stellen nicht mehr benötigt
 werden, spätestens fünf Jahre nach Datum des Ereignisses im Sinne von § 1 Abs. 2
 lit. d. Vorbehalten bleiben die Bestimmungen über das Archivwesen.
 2
-Wird während dieser Frist ein weiteres Ereignis im Sinne von § 1 Abs. 2 lit. d
-gemeldet, verlängert sich die Dauer der Eintragung auf zehn Jahre nach Datum des
+Wird während dieser Frist ein weiteres Ereignis im Sinne von § 1 Abs. 2 lit. d gemeldet, verlängert sich die Dauer der Eintragung auf zehn Jahre nach Datum des
 ersten Ereignisses.
 3
-Ist eine Person unter mehreren Einträgen erfasst, werden lediglich jene Daten
-gelöscht, deren Aufbewahrungsdauer abgelaufen ist.
+Ist eine Person unter mehreren Einträgen erfasst, werden lediglich jene Daten gelöscht, deren Aufbewahrungsdauer abgelaufen ist.
 4
-Die Löschungen der im Informationssystem CaseNet erfassten Personendaten
-erfolgt ausschliesslich durch die AHG.
+Die Löschungen der im Informationssystem CaseNet erfassten Personendaten erfolgt ausschliesslich durch die AHG.
+1
 
 3
 
@@ -184,8 +167,48 @@ Aarau, 17. November 2010
 
 Regierungsrat Aargau
 Landammann
-BEYELER
+Beyeler
 Staatsschreiber
-DR. GRÜNENFELDER
+Dr. Grünenfelder
 
 4
+
+851.215
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.05.2012
+
+Inkrafttreten
+01.01.2013
+
+Element
+§ 1 Abs. 2, lit. d)
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2012/6-7
+
+5
+
+851.215
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 2, lit. d)
+
+6
+
+Beschluss
+30.05.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2012/6-7
