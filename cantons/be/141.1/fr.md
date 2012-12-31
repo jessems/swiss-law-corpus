@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/129188/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/129195/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
@@ -47,10 +47,10 @@ Le droit de vote en matière fédérale est régi par les dispositions y relativ
 Art. 4 [Teneur du 18. 1. 1994]
 Droit de vote en matière cantonale
 Le droit de vote en matière cantonale est régi par la Constitution cantonale [RSB 101.1].
-Art. 5 [Teneur du 10. 3. 1997]
+Art. 5 [Teneur du 1. 2. 2012]
 Exclusion du droit de vote [Teneur du 18. 1. 1994]
-Les personnes qui ont été interdites pour cause de maladie mentale ou de faiblesse d'esprit sont privées
-du droit de vote.
+Les personnes qui, en raison d'une incapacité durable de discernement, sont protégées par une curatelle
+de portée générale ou par un mandat pour cause d'inaptitude sont privées du droit de vote.
 Art. 6
 Lieu de l'exercice (domicile politique)
 1 Le droit de vote ne peut être exercé qu'au domicile politique.
@@ -331,25 +331,25 @@ région administrative du Jura bernois;
 région administrative du Seeland;
 3. cercle électoral de la Haute-Argovie:
 arrondissement administratif de la Haute-Argovie;
-4. cercle électoral de l’Emmental:
-arrondissement administratif de l’Emmental;
+4. cercle électoral de l'Emmental:
+arrondissement administratif de l'Emmental;
 5. cercle électoral du Mittelland septentrional:
-communes municipales énumérées à l’annexe 1;
+communes municipales énumérées à l'annexe 1;
 6. cercle électoral de Berne:
 commune municipale de Berne;
 7. cercle électoral du Mittelland méridional:
-communes municipales énumérées à l’annexe 2;
+communes municipales énumérées à l'annexe 2;
 8. cercle électoral de Thoune:
 arrondissement administratif de Thoune;
-9. cercle électoral de l’Oberland:
+9. cercle électoral de l'Oberland:
 arrondissements administratifs du Haut-Simmental-Gessenay, de Frutigen-Bas-Simmental,
-d’Interlaken-Oberhasli.
-2 Le Grand Conseil modifie l’annexe 1 ou l’annexe 2 lorsqu’il crée une commune ou en supprime une par
+d'Interlaken-Oberhasli.
+2 Le Conseil-exécutif procède aux adaptations de l'annexe 1 ou de l'annexe 2 requises suite à la création,
 
-voie d’arrêté.
-3 Le Conseil-exécutif adapte l’annexe 1 ou l’annexe 2 lorsqu’il approuve le changement de nom d’une
+à la suppression ou à la fusion de communes. Il adapte l'annexe 1 ou l'annexe 2 lorsqu'il approuve le
+changement de nom d'une commune. [Teneur du 23. 9. 2012]
+3 ... [Abrogé le 23. 9. 2012]
 
-commune.
 Art. 24c
 Répartition des mandats entre les cercles électoraux
 1. Procédure [Teneur du 22. 9. 2002]
@@ -1651,7 +1651,7 @@ municipales suivantes:
 45. Zollikofen,
 46. Zuzwil (BE).
 Annexe 2 [Introduite le 30. 11. 2008]
-à l'article 24b
+à l'article 24b LDP
 Le cercle électoral du Mittelland méridional au sens de l'article 24b se compose des communes
 municipales suivantes:
 1. ... [Abrogé le 24. 2. 2009]
@@ -1706,7 +1706,7 @@ municipales suivantes:
 46. Schlosswil,
 47. Tägertschi,
 48. Toffen,
-49. Trimstein,
+49. ... [Abrogé le 7. 11. 2012]
 50. Schwarzenburg, [Teneur du 19. 10. 2010]
 51. Wald (BE),
 52. Walkringen,
@@ -1795,3 +1795,10 @@ une commune municipale du nom de Schwarzenburg; en vigueur dès le 1. 1. 2011
 14.12.2011 L
 ROB 12–7 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
 vigueur dès le 1. 1. 2012
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
+23.9.2012 L
+ROB 12–83 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2013
+7.11.2012 L
+ROB 12–103 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA);
+en vigueur dès le 1. 1. 2013
