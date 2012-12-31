@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/710"
 title: "Ordonnance du 17 octobre 2007 sur le contrôle des produits chimiques utilisables à des fins civiles et militaires (Ordonnance sur le contrôle des produits chimiques, OCPCh)"
 short: "OCPCh"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le contrôle des produits chimiques utilisables
 946.202.21
 
 (Ordonnance sur le contrôle des produits chimiques, OCPCh)
-du 17 octobre 2007 (Etat le 1er janvier 2010)
+du 17 octobre 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 4, 11 et 22 de la loi du 13 décembre 1996 sur le contrôle des biens1,
@@ -113,8 +113,9 @@ Art. 3
 
 Mise à jour de l’annexe
 
-Le Département fédéral de l’économie (DFE) tient à jour et adapte les tableaux de
-produits chimiques lorsque des obligations internationales de la Suisse l’exigent.
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)4
+tient à jour et adapte les tableaux de produits chimiques lorsque des obligations
+internationales de la Suisse l’exigent.
 
 Section 2
 
@@ -153,12 +154,15 @@ l’activité soumise au permis, lorsque cette activité a lieu pour la premièr
 
 cription technique détaillée de l’unité de fabrication et des installations concernées,
 ainsi qu’une description des activités prévues.
-
 3
+4
 
 2
 
 RS 0.515.08
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 Ordonnance sur le contrôle des produits chimiques
 
@@ -597,7 +601,7 @@ la description détaillée de l’affectation prévue du produit chimique;
 
 d.
 
-la confirmation que le produit chimique ne sera pas utilisé à des fins contraires à la CAC4;
+la confirmation que le produit chimique ne sera pas utilisé à des fins contraires à la CAC5;
 
 e.
 
@@ -621,7 +625,7 @@ importées, et le pays de provenance de chacun. Cette obligation s’applique au
 mélanges mentionnés aux art. 18, al. 2, et 19, al. 2. Dans le cas de mélanges, il faut
 déclarer la part du produit chimique soumis à la déclaration obligatoire.
 
-4
+5
 
 8
 
@@ -646,7 +650,7 @@ Preuve de l’exportation exempte de permis
 
 1 L’exportateur de produits chimiques énumérés dans les chapitres 28, 29, 30 (uni-
 
-quement les numéros de tarif 3002.1000/9000), 34, 36 à 40, et 81 du tarif douanier5,
+quement les numéros de tarif 3002.1000/9000), 34, 36 à 40, et 81 du tarif douanier6,
 dont l’exportation n’est pas soumise au régime du permis, est tenu d’inscrire la
 mention «exempt de permis» sur la déclaration d’exportation.
 2 Sur demande du Secrétariat d’Etat à l’économie (SECO), l’exportateur doit être en
@@ -670,13 +674,13 @@ nation doit être apportée lors de l’introduction du produit chimique dans le
 douanier. Un délai peut être accordé dans des cas fondés.
 4 Le SECO interdit le transit s’il y a des raisons de supposer qu’il contrevient à la
 
-CAC6.
+CAC7.
 5 La sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de grande
 
 consommation ou d’un dépôt franc sous douane est assimilée à un transit.
 
-5
 6
+7
 
 RS 632.10 annexe
 RS 0.515.08
@@ -700,8 +704,8 @@ Service habilité à délivrer les permis
 
 sion politique, le SECO décide en accord avec les services compétents du Département fédéral des affaires étrangères et du Département fédéral de la défense, la
 protection de la population et des sports (DDPS), après avoir consulté le Service de
-renseignement de la Confédération. 7
-3 En cas de désaccord, le Conseil fédéral tranche, sur proposition du DFE.
+renseignement de la Confédération.8
+3 En cas de désaccord, le Conseil fédéral tranche, sur proposition du DEFR.
 
 Art. 25
 
@@ -712,13 +716,13 @@ Recours à des experts
 raux, notamment au Laboratoire Spiez (LS), à la Société suisse de l’industrie chimique (SSIC), à d’autres organisations spécialisées ou à des experts.
 2 Le personnel de ces organisations et les experts sont tenus de respecter le secret de
 
-fonction au sens de l’art. 320 du code pénal8.
+fonction au sens de l’art. 320 du code pénal9.
 Art. 26
 
 Service habilité à collecter les déclarations
 
 Le LS est le service technique qui, sur mandat du SECO, est chargé de collecter, de
-vérifier et de classer les déclarations conformément à la CAC9.
+vérifier et de classer les déclarations conformément à la CAC10.
 Art. 27
 
 Exigences en matière de demandes de permis et de déclarations
@@ -740,14 +744,14 @@ Conditions et charges
 
 Le permis peut être assorti de conditions et de charges.
 
-7
 8
 9
+10
 
 10
 
 Nouvelle teneur selon le ch. II 23 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 RS 311.0
 RS 0.515.08
 
@@ -759,7 +763,7 @@ Art. 29
 
 Refus du permis
 
-1 Le permis est refusé si l’activité envisagée est contraire à la CAC10.
+1 Le permis est refusé si l’activité envisagée est contraire à la CAC11.
 2 Le permis de fabrication, de traitement, de consommation ou de stockage de pro-
 
 duits chimiques du tableau 1 est refusé notamment si:
@@ -826,7 +830,7 @@ telle manière que les conditions d’un refus au sens de l’art. 29 sont rempl
 
 pas respectées.
 
-10
+11
 
 RS 0.515.08
 
@@ -842,7 +846,7 @@ Licence générale d’exportation
 Le SECO peut octroyer une licence générale d’exportation (LGE) pour l’exportation
 de produits chimiques des tableaux 2 et 3 de l’annexe si ces produits chimiques sont
 destinés à des utilisateurs finals ayant leur siège ou leur domicile dans un des Etats
-partie à la CAC11.
+partie à la CAC12.
 Art. 33
 
 Conditions régissant l’octroi de la licence générale d’exportation
@@ -852,7 +856,7 @@ Conditions régissant l’octroi de la licence générale d’exportation
 registre du commerce en Suisse ou au Liechtenstein qui peut démontrer:
 a.
 
-que les activités de l’utilisateur final sont compatibles avec la CAC12;
+que les activités de l’utilisateur final sont compatibles avec la CAC13;
 
 b.
 
@@ -873,8 +877,8 @@ a.
 b.
 
 aux dispositions en matière d’exportation, d’importation ou de transit de la
-loi fédérale du 13 décembre 1996 sur le matériel de guerre13, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures14 ou de la loi
-du 21 mars 2003 sur l’énergie atomique15.
+loi fédérale du 13 décembre 1996 sur le matériel de guerre14, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures15 ou de la loi
+du 21 mars 2003 sur l’énergie atomique16.
 
 Art. 34
 
@@ -887,11 +891,11 @@ accordée» ou «licence d’exportation non nécessaire» sur la déclaration e
 sont suffisantes.
 2 Le détenteur d’une LGE doit en outre:
 
-11
 12
 13
 14
 15
+16
 
 12
 
@@ -1009,7 +1013,7 @@ l’inspection, de la composition de l’équipe d’inspection ainsi que des no
 personnes qui forment l’équipe d’accompagnement.
 2 Les assujettis doivent permettre les inspections et y coopérer. Ils doivent notamment:
 
-16
+17
 
 14
 
@@ -1050,7 +1054,7 @@ conduite de l’inspection et qu’aucune considération de sécurité ne s’y 
 g.
 
 rassembler, sur demande de l’équipe d’accompagnement, lors d’inspections
-conduites dans le cadre de l’art. IX de la CAC16, les données concernant toute sortie de véhicule, que ce soit par voie terrestre, ou par la voie des eaux ou
+conduites dans le cadre de l’art. IX de la CAC17, les données concernant toute sortie de véhicule, que ce soit par voie terrestre, ou par la voie des eaux ou
 des airs, ou assister l’équipe d’accompagnement dans cette tâche;
 
 RS 0.515.08
@@ -1087,11 +1091,11 @@ Art. 41
 
 Compétences en matière d’inspection
 
-1 Si le déroulement des inspections prévues aux art. VI et IX de la CAC17 l’exige,
+1 Si le déroulement des inspections prévues aux art. VI et IX de la CAC18 l’exige,
 
 l’équipe d’inspection est autorisée notamment:
 
-17
+18
 
 a.
 
@@ -1199,9 +1203,9 @@ fournir une copie à l’assujetti.
 2 La responsabilité pour dommages imputables au comportement illégal des repré-
 
 sentants de la Confédération qui constituent l’équipe d’accompagnement est régie
-par la loi du 14 mars 1958 sur la responsabilité18.
+par la loi du 14 mars 1958 sur la responsabilité19.
 
-18
+19
 
 16
 
@@ -1239,12 +1243,12 @@ Abrogation du droit en vigueur
 Les actes mentionnés ci-après sont abrogés:
 1.
 
-l’ordonnance du 3 septembre 1997 sur le contrôle des produits chimiques19;
+l’ordonnance du 3 septembre 1997 sur le contrôle des produits chimiques20;
 
 2.
 
 l’ordonnance du DFE du 12 septembre 1997 sur le contrôle des produits
-chimiques20;
+chimiques21;
 
 Art. 45
 
@@ -1257,8 +1261,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-19
 20
+21
 
 [RO 1997 2090, 2000 187 art. 21 ch. 12, 2001 316, 2007 1469 annexe 4 ch. 64]
 RO 1997 2103, 1999 3058]
@@ -1272,8 +1276,8 @@ Commerce extérieur
 Annexe
 (art. 3)
 
-Tableaux de produits chimiques21
-(voir aussi ch. 1C350 de l’O du 25 juin 1997 sur le contrôle des biens22)
+Tableaux de produits chimiques22
+(voir aussi ch. 1C350 de l’O du 25 juin 1997 sur le contrôle des biens23)
 Tableau 1A
 
 1.
@@ -1286,9 +1290,9 @@ Tableau 1A
 
 5.
 
-21
-
 22
+
+23
 
 18
 
@@ -1297,7 +1301,7 @@ Produits chimiques toxiques
 N° CAS
 
 Alkyl (Me, Et, n-Pr ou i-Pr) phosphonofluoridates de O-alkyle
-(≤C10, y compris cycloalkyle)
+(C10, y compris cycloalkyle)
 ex. Sarin: méthylphosphonofluoridate de O-isopropyle
 Soman: méthylphosphonofluoridate de O-pinacolyle
 
@@ -1305,13 +1309,13 @@ Soman: méthylphosphonofluoridate de O-pinacolyle
 96-64-0
 
 N,N-dialkyl (Me, Et, n-Pr ou i-Pr) phosphoramidocyanidates de
-O-alkyle (≤C10, y compris cycloalkyle)
+O-alkyle (C10, y compris cycloalkyle)
 ex. Tabun: N,N-diméthylphosphoramidocyanidate de O-éthyle
 
 77-81-6
 
 Alkyl (Me, Et, n-Pr ou i-Pr) phosphonothioates de O-alkyle
-(H ou ≤C10, y compris cycloalkyle) et de S-2-dialkyle (Me, Et,
+(H ou C10, y compris cycloalkyle) et de S-2-dialkyle (Me, Et,
 n-Pr ou i-Pr) aminoéthyle et les sels alkylés ou protonés correspondants
 ex. VX: méthylphosphonothioate de O-éthyle et de
 S-2-diisopropylaminoéthyle
@@ -1400,7 +1404,7 @@ Difluorures d’alkyl (Me, Et, n-Pr ou i-Pr) phosphonyle
 ex. DF: difluorure de méthylphosphonyle
 
 10. Alkyl (Me, Et, n-Pr ou i-Pr) phosphonites de O-alkyle (H ou
-≤C10, y compris cycloalkyle) et de O-2-dialkyl (Me, Et, n-Pr ou
+C10, y compris cycloalkyle) et de O-2-dialkyl (Me, Et, n-Pr ou
 i-Pr) aminoéthyle et les sels alkylés ou protonés correspondants
 ex. QL: méthylphosphonite de O-éthyle et de
 O-2-diisopropylaminoéthyle
@@ -1447,7 +1451,7 @@ PFIB: 1,1,3,3,3-pentafluoro-2-(trifluorométhyl) propène
 
 3.
 
-BZ: benzilate de 3-quinuclidinyle (*)23
+BZ: benzilate de 3-quinuclidinyle (*)24
 
 6581-06-2
 
@@ -1521,7 +1525,7 @@ les sels protonés correspondants
 
 464-07-3
 
-23
+24
 
 20
 
