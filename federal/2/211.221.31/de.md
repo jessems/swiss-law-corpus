@@ -5,644 +5,286 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/639"
 title: "Bundesgesetz vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ)"
 short: "BG-HAÜ"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/639/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-639-20080801-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/639/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2002-639-20130101-de-xml-5.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-zum Haager Adoptionsübereinkommen
-und über Massnahmen zum Schutz des Kindes
-bei internationalen Adoptionen
-
 211.221.31
+
+Bundesgesetz<br>zum Haager Adoptionsübereinkommen<br>und über Massnahmen zum Schutz des Kindes <br>bei internationalen Adoptionen
 
 (BG-HAÜ)
-vom 22. Juni 2001 (Stand am 1. August 2008)
+
+vom 22. Juni 2001 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-in Ausführung des Übereinkommens vom 29. Mai 19931 über den Schutz von
-Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption
-(Haager Adoptionsübereinkommen, HAÜ),
-gestützt auf die Artikel 54 Absatz 1, 122 und 123 der Bundesverfassung2,
-nach Einsicht in die Botschaft des Bundesrates vom 19. Mai 19993,
+
+in Ausführung des Übereinkommens vom 29. Mai 1993[^1] über den Schutz von <br>Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption (Haager Adoptionsübereinkommen, HAÜ), <br>gestützt auf die Artikel 54 Absatz 1, 122 und 123 der Bundesverfassung[^2], <br>nach Einsicht in die Botschaft des Bundesrates vom 19. Mai 1999[^3],
+
 beschliesst:
 
-1. Kapitel: Gegenstand
-Art. 1
-1 Dieses Gesetz regelt das Verfahren zur Aufnahme eines Kindes nach dem Haager
+# 1. Kapitel: Gegenstand
 
-Adoptionsübereinkommen.
-2 Es sieht Massnahmen zum Schutz von Kindern aus dem Ausland vor, die von
+###### Art. 1
 
-Personen mit gewöhnlichem Aufenthalt in der Schweiz zur Adoption aufgenommen
-werden.
+<sup>1</sup> Dieses Gesetz regelt das Verfahren zur Aufnahme eines Kindes nach dem Haager Adoptionsübereinkommen.
 
-2. Kapitel: Vollzug des Haager Adoptionsübereinkommens
-1. Abschnitt: Zentrale Behörden
-Art. 2
+<sup>2</sup> Es sieht Massnahmen zum Schutz von Kindern aus dem Ausland vor, die von Personen mit gewöhnlichem Aufenthalt in der Schweiz zur Adoption aufgenommen werden.
 
-Zentrale Behörde des Bundes
+# 2. Kapitel: Vollzug des Haager Adoptionsübereinkommens
 
-1 Zentrale Behörde des Bundes ist die vom Bundesrat bezeichnete Verwaltungsstel-
+## 1. Abschnitt: Zentrale Behörden
 
-le.
+###### Art. 2 Zentrale Behörde des Bundes
 
-AS 2002 3988
-1
-SR 0.211.221.311
-2
-SR 101
-3
-BBl 1999 5795
+<sup>1</sup> Zentrale Behörde des Bundes ist die vom Bundesrat bezeichnete Verwaltungsstelle.
 
-1
+<sup>2</sup>
 
-211.221.31
+Sie hat die Aufgabe:
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+- a. die Mitteilungen und Berichte im grenzüberschreitenden Verkehr (Art. 6 Abs. 2, 9 Bst. a, d und e, 13, 15 Abs. 2, 16 Abs. 2, 17, 18, 20 und 21 Abs. 1 Bst. b HAÜ) zu übermitteln und entgegenzunehmen, soweit sie nicht die Zentralen Behörden der Kantone dazu ermächtigt hat;
+- b. die Zentralen Behörden der Kantone in Rechtsfragen zu beraten;
+- c. die Schweiz gegenüber ausländischen Zentralen Behörden zu vertreten;
+- d. allgemeine Weisungen über den Vollzug des Haager Adoptionsübereinkommens zu erlassen;
+- e. den Erfahrungsaustausch zwischen den Zentralen Behörden der Kantone, den Adoptionsvermittlungsstellen und den Bundesbehörden sowie die Koordination auf dem Gebiet des Adoptionswesens zu fördern.
 
-2 Sie hat die Aufgabe:
+###### Art. 3 Zentrale Behörden der Kantone
 
-a.
+<sup>1</sup> Zentrale Behörde eines Kantons ist die nach Artikel 316 Absatz 1<sup>bis</sup> des Zivilgesetzbuches[^4] (ZGB) bezeichnete Behörde (Art. 6 HAÜ).
 
-die Mitteilungen und Berichte im grenzüberschreitenden Verkehr (Art. 6
-Abs. 2, 9 Bst. a, d und e, 13, 15 Abs. 2, 16 Abs. 2, 17, 18, 20 und 21 Abs. 1
-Bst. b HAÜ) zu übermitteln und entgegenzunehmen, soweit sie nicht die
-Zentralen Behörden der Kantone dazu ermächtigt hat;
+<sup>2</sup>
 
-b.
+Soweit Artikel 2 nichts anderes bestimmt, ist sie für die Aufgaben zuständig, die das Haager Adoptionsübereinkommen den Zentralen Behörden zuweist, namentlich für:
 
-die Zentralen Behörden der Kantone in Rechtsfragen zu beraten;
+- a. die Untersuchung und das Erstellen der Berichte über die Eignung der künftigen Adoptiveltern und des Kindes zur Adoption (Art. 9 Bst. a, 15 Abs. 1, 16 Abs. 1 und 20 HAÜ);
+- b. den Entscheid, das Kind den künftigen Adoptiveltern anzuvertrauen, die Zustimmung zum entsprechenden Entscheid der ausländischen Zentralen Behörde sowie die Zustimmung zur Fortsetzung des Verfahrens (Art. 17 HAÜ);
+- c. den Entscheid über die Rückkehr des Kindes in seinen Heimatstaat (Art. 21 Abs. 1 Bst. c HAÜ);
+- d. die Ausstellung der Adoptionsbescheinigung (Art. 23 Abs. 1 HAÜ), wenn die Adoption in der Schweiz ausgesprochen worden ist.
 
-c.
+## 2. Abschnitt: Verfahren
 
-die Schweiz gegenüber ausländischen Zentralen Behörden zu vertreten;
+###### Art. 4 Einleitung des Verfahrens
 
-d.
+<sup>1</sup> Wer ein Kind aus einem Vertragsstaat adoptieren will, hat gegebenenfalls unter Mithilfe einer Adoptionsvermittlungsstelle bei der Zentralen Behörde des Kantons ein Gesuch um Erteilung einer vorläufigen Bewilligung zur Aufnahme eines Pflegekindes[^5] einzureichen.
 
-allgemeine Weisungen über den Vollzug des Haager Adoptionsübereinkommens zu erlassen;
+<sup>2</sup> Das Verfahren richtet sich nach der Verordnung vom 19. Oktober 1977[^6] über die Aufnahme von Pflegekindern (PAVO).
 
-e.
+###### Art. 5 Dossier über die Adoptiveltern
 
-den Erfahrungsaustausch zwischen den Zentralen Behörden der Kantone,
-den Adoptionsvermittlungsstellen und den Bundesbehörden sowie die Koordination auf dem Gebiet des Adoptionswesens zu fördern.
+<sup>1</sup>
 
-Art. 3
+Die Zentrale Behörde des Kantons erstellt ein Dossier über die künftigen Adoptiveltern. Es muss namentlich enthalten:
 
-Zentrale Behörden der Kantone
+- a. die vorläufige Bewilligung zur Aufnahme eines Pflegekindes[^7];
+- b. den Bericht über die künftigen Adoptiveltern (Art. 15 Abs. 1 HAÜ);
+- c. die nötigen Übersetzungen.
 
-1 Zentrale Behörde eines Kantons ist die nach Artikel 316 Absatz 1bis des Zivil-
+<sup>2</sup> Wird das Dossier von einer Adoptionsvermittlungsstelle vorbereitet, so prüft die Zentrale Behörde des Kantons, ob es vollständig und richtig ist, und veranlasst die nötigen Ergänzungen.
 
-gesetzbuches4 (ZGB) bezeichnete Behörde (Art. 6 HAÜ).
-2 Soweit Artikel 2 nichts anderes bestimmt, ist sie für die Aufgaben zuständig, die
+<sup>3</sup> Die Zentrale Behörde des Bundes prüft, ob das Dossier vollständig ist, und leitet die erforderlichen Dokumente an die Zentrale Behörde des Heimatstaates des Kindes weiter; stellt sie Mängel fest, so weist sie das Dossier an die Zentrale Behörde des Kantons zur Verbesserung zurück.
 
-das Haager Adoptionsübereinkommen den Zentralen Behörden zuweist, namentlich
-für:
-a.
+###### Art. 6 Einverständnis der Adoptiveltern
 
-die Untersuchung und das Erstellen der Berichte über die Eignung der künftigen Adoptiveltern und des Kindes zur Adoption (Art. 9 Bst. a, 15 Abs. 1,
-16 Abs. 1 und 20 HAÜ);
+Erhält die Zentrale Behörde des Kantons den Bericht über das Kind sowie den Nachweis, dass die erforderlichen Zustimmungen vorliegen (Art. 16 HAÜ), so vergewissert sie sich, dass die künftigen Adoptiveltern mit der Aufnahme des Kindes einverstanden sind (Art. 17 Bst. a HAÜ). Sie müssen eine entsprechende Erklärung unterzeichnen.
 
-b.
+###### Art. 7 Fortsetzung des Verfahrens
 
-den Entscheid, das Kind den künftigen Adoptiveltern anzuvertrauen, die
-Zustimmung zum entsprechenden Entscheid der ausländischen Zentralen
-Behörde sowie die Zustimmung zur Fortsetzung des Verfahrens (Art. 17
-HAÜ);
+<sup>1</sup> Die Zentrale Behörde des Kantons entscheidet nach Massgabe der Artikel 8 und 9, ob das Verfahren fortgesetzt wird (Art. 17 Bst. b und c HAÜ).
 
-c.
+<sup>2</sup> Sie übermittelt ihren Entscheid zusammen mit der Erklärung der künftigen Adoptiveltern (Art. 6) sowie den nötigen Übersetzungen der Zentralen Behörde des Bundes zwecks Weiterleitung an die Zentrale Behörde des Heimatstaates des Kindes.
 
-den Entscheid über die Rückkehr des Kindes in seinen Heimatstaat (Art. 21
-Abs. 1 Bst. c HAÜ);
+<sup>3</sup> Die Zentrale Behörde des Kantons benachrichtigt die Kindesschutzbehörde[^8] am Wohnsitz der künftigen Adoptiveltern.
 
-d.
+###### Art. 8 Voraussetzungen für die Fortsetzung des Verfahrens
 
-die Ausstellung der Adoptionsbescheinigung (Art. 23 Abs. 1 HAÜ), wenn
-die Adoption in der Schweiz ausgesprochen worden ist.
+<sup>1</sup>
 
-2. Abschnitt: Verfahren
-Art. 4
+Soll das Kind erst nach seiner Aufnahme in der Schweiz adoptiert werden, so wird das Verfahren fortgesetzt, wenn:
 
-Einleitung des Verfahrens
+- a. die Zentrale Behörde des Kantons als Pflegekinderaufsichtsbehörde den künftigen Adoptiveltern die Aufnahme des betreffenden Kindes nach den entsprechenden Bestimmungen der PAVO[^9] bewilligt; und
+- b. die Fremdenpolizei das Visum erteilt oder die Aufenthaltsbewilligung zusichert.
 
-1 Wer ein Kind aus einem Vertragsstaat adoptieren will, hat gegebenenfalls unter
+<sup>2</sup>
 
-Mithilfe einer Adoptionsvermittlungsstelle bei der Zentralen Behörde des Kantons
-ein Gesuch um Erteilung einer vorläufigen Bewilligung zur Aufnahme eines Pflegekindes einzureichen.
-4
+Soll das Kind vor der Ausreise in seinem Heimatstaat adoptiert werden, so wird das Verfahren fortgesetzt, wenn:
 
-2
+- a. die Zentrale Behörde des Kantons die Adoption im Heimatstaat (Art. 9) bewilligt; und
+- b. die Fremdenpolizei das Visum erteilt oder die Niederlassungs- oder Aufenthaltsbewilligung zusichert, falls die Adoption nicht den Erwerb des Schweizer Bürgerrechts bewirkt.
 
-SR 210
+<sup>3</sup> Soll das Kind in seinem Heimatstaat, aber nach seiner Aufnahme in der Schweiz adoptiert werden, so ist Absatz 1 anwendbar.
 
-BG zum Haager Adoptionsübereinkommen und
-über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen
+###### Art. 9 Bewilligung der Adoption im Heimatstaat
 
-211.221.31
+<sup>1</sup>
 
-2 Das Verfahren richtet sich nach der Verordnung vom 19. Oktober 19775 über die
-Aufnahme von Pflegekindern (PAVO).
+Die Zentrale Behörde des Kantons bewilligt die Adoption im Heimatstaat, wenn:
 
-Art. 5
+- a. das Kind wenigstens 16 Jahre jünger ist als die Adoptiveltern;
+- b. anzunehmen ist, die Adoption diene dem Wohl des Kindes, ohne andere Kinder der Adoptiveltern in unbilliger Weise zurückzusetzen;
+- c. die Adoptiveltern die Voraussetzungen nach den Artikeln 264*a* und 264*b* des Zivilgesetzbuches[^10] erfüllen; und
+- d. die Zentrale Behörde des Kantons sich vergewissert hat, dass die erforderlichen Zustimmungen vorliegen (Art. 4 Bst. c und d HAÜ).
 
-Dossier über die Adoptiveltern
+<sup>2</sup> Verlangt der Heimatstaat keine Pflegezeit vor einer Adoption und hatten die Adoptiveltern und das Kind noch keinen persönlichen Kontakt, so bewilligt die Zentrale Behörde des Kantons die Adoption nur unter der Auflage, dass die Adoptiveltern das Kind zuvor besuchen.
 
-1 Die Zentrale Behörde des Kantons erstellt ein Dossier über die künftigen Adoptiv-
+###### Art. 10 Einreise des Kindes
 
-eltern. Es muss namentlich enthalten:
-a.
+Bewirkt die Adoption im Heimatstaat den Erwerb des Schweizer Bürgerrechts, so stellt die Zentrale Behörde des Bundes ein Dokument aus, das dem Kind die Einreise in die Schweiz erlaubt.
 
-die vorläufige Bewilligung zur Aufnahme eines Pflegekindes;
+###### Art. 11 Meldepflicht
 
-b.
+<sup>1</sup> Die Adoptiveltern müssen die Einreise des Kindes unverzüglich der Zentralen Behörde des Kantons melden.
 
-den Bericht über die künftigen Adoptiveltern (Art. 15 Abs. 1 HAÜ);
+<sup>2</sup> Diese benachrichtigt die Kindesschutzbehörde, die Zentrale Behörde des Bundes und gegebenenfalls die Fremdenpolizei.
 
-c.
+###### Art. 12 Adoptionsbescheinigung
 
-die nötigen Übersetzungen.
+Ist das Kind in der Schweiz adoptiert worden, so stellt die Zentrale Behörde des Kantons die Adoptionsbescheinigung (Art. 23 Abs. 1 HAÜ) aus.
 
-2 Wird das Dossier von einer Adoptionsvermittlungsstelle vorbereitet, so prüft die
+###### Art. 13 Adoption von Kindern aus der Schweiz im Ausland
 
-Zentrale Behörde des Kantons, ob es vollständig und richtig ist, und veranlasst die
-nötigen Ergänzungen.
-3 Die Zentrale Behörde des Bundes prüft, ob das Dossier vollständig ist, und leitet
+<sup>1</sup> Soll ein Kind mit gewöhnlichem Aufenthalt in der Schweiz im Ausland adoptiert werden, so veranlasst die Zentrale Behörde des Kantons die Untersuchung (Art. 4 und 16 HAÜ).
 
-die erforderlichen Dokumente an die Zentrale Behörde des Heimatstaates des Kindes weiter; stellt sie Mängel fest, so weist sie das Dossier an die Zentrale Behörde
-des Kantons zur Verbesserung zurück.
-Art. 6
+<sup>2</sup> Sie vergewissert sich, dass die künftigen Adoptiveltern mit der Aufnahme des Kindes einverstanden sind (Art. 17 Bst. a HAÜ).
 
-Einverständnis der Adoptiveltern
+<sup>3</sup> Sie trifft den Entscheid über die Fortsetzung des Verfahrens (Art. 17 Bst. b und c HAÜ).
 
-Erhält die Zentrale Behörde des Kantons den Bericht über das Kind sowie den Nachweis, dass die erforderlichen Zustimmungen vorliegen (Art. 16 HAÜ), so vergewissert sie sich, dass die künftigen Adoptiveltern mit der Aufnahme des Kindes einverstanden sind (Art. 17 Bst. a HAÜ). Sie müssen eine entsprechende Erklärung
-unterzeichnen.
-Art. 7
+## 3. Abschnitt: Weitere Bestimmungen
 
-Fortsetzung des Verfahrens
+###### Art. 14 Auskunftspflicht
 
-1 Die Zentrale Behörde des Kantons entscheidet nach Massgabe der Artikel 8 und 9,
+Die zuständigen kantonalen Behörden erteilen der Zentralen Behörde des Bundes auf Verlangen Auskunft über die Verfahren, die sie in Anwendung des Haager Adoptionsübereinkommens durchführen.
 
-ob das Verfahren fortgesetzt wird (Art. 17 Bst. b und c HAÜ).
-2 Sie übermittelt ihren Entscheid zusammen mit der Erklärung der künftigen Adop-
+###### Art. 15 Gebühren
 
-tiveltern (Art. 6) sowie den nötigen Übersetzungen der Zentralen Behörde des Bundes zwecks Weiterleitung an die Zentrale Behörde des Heimatstaates des Kindes.
-3 Die Zentrale Behörde des Kantons benachrichtigt die Vormundschaftsbehörde am
+<sup>1</sup> Die Zentrale Behörde des Bundes erhebt für ihre Dienstleistungen eine Gebühr von den Adoptiveltern.
 
-Wohnsitz der künftigen Adoptiveltern.
-Art. 8
+<sup>2</sup> Sie kann von den Adoptiveltern die Bezahlung eines Vorschusses verlangen.
 
-Voraussetzungen für die Fortsetzung des Verfahrens
+<sup>3</sup> Der Bundesrat setzt die Gebühren fest.
 
-1 Soll das Kind erst nach seiner Aufnahme in der Schweiz adoptiert werden, so wird
+###### Art. 16 Rechtsmittel
 
-das Verfahren fortgesetzt, wenn:
+<sup>1</sup> …[^11]
 
-5
+<sup>2</sup> Die Zentrale Behörde des Bundes ist berechtigt, gegen Verfügungen der Zentralen Behörden der Kantone die Rechtsmittel des kantonalen und des eidgenössischen Rechts zu ergreifen.
 
-SR 211.222.338
+# 3. Kapitel: Massnahmen zum Schutz des Kindes bei internationalen Adoptionen
 
-3
+###### Art. 17 Beistandschaft bei Adoption vor der Einreise
 
-211.221.31
+<sup>1</sup> Ist das Kind vor seiner Einreise in die Schweiz adoptiert worden und ist zu erwarten, dass die Adoption in der Schweiz anerkannt wird, so ernennt die Kindesschutzbehörde dem Kind unverzüglich einen Beistand.
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+<sup>2</sup> Der Beistand unterstützt die Adoptiveltern in ihrer Sorge um das Kind mit Rat und Tat. Hat die Adoption die Rechtsbeziehungen des Kindes zu den leiblichen Eltern nicht erlöschen lassen, so hilft er den Adoptiveltern, wenn sie eine Adoption nach schweizerischem Recht anstreben (Art. 27 HAÜ).
 
-a.
+<sup>3</sup> Der Beistand erstattet der Kindesschutzbehörde spätestens ein Jahr nach seiner Ernennung Bericht über die Entwicklung des Adoptionsverhältnisses.
 
-die Zentrale Behörde des Kantons als Pflegekinderaufsichtsbehörde den
-künftigen Adoptiveltern die Aufnahme des betreffenden Kindes nach den
-entsprechenden Bestimmungen der PAVO6 bewilligt; und
+<sup>4</sup> Die Beistandschaft fällt spätestens 18 Monate nach der Mitteilung der Einreise des Kindes oder, falls keine Mitteilung erfolgt ist, nach ihrer Errichtung von Gesetzes wegen dahin. Vorbehalten bleibt die Anordnung von Kindesschutzmassnahmen nach den Artikeln 307 ff. des Zivilgesetzbuches[^12].
 
-b.
+###### Art. 18 Vormundschaft bei Adoption nach der Einreise
 
-die Fremdenpolizei das Visum erteilt oder die Aufenthaltsbewilligung zusichert.
+Wird das Kind erst nach seiner Einreise in die Schweiz adoptiert oder kann eine im Ausland ausgesprochene Adoption in der Schweiz nicht anerkannt werden, so ernennt ihm die Kindesschutzbehörde für die Dauer des Pflegeverhältnisses einen Vormund.
 
-2 Soll das Kind vor der Ausreise in seinem Heimatstaat adoptiert werden, so wird
+###### Art. 19 Massnahmen bei Aufnahme ohne Bewilligung
 
-das Verfahren fortgesetzt, wenn:
-a.
+<sup>1</sup> Ist ein Kind mit gewöhnlichem Aufenthalt im Ausland zum Zweck der späteren Adoption in der Schweiz aufgenommen worden, ohne dass die Voraussetzungen für die Einreise nach Artikel 17 des Haager Adoptionsübereinkommens und Artikel 8 dieses Gesetzes oder nach der PAVO[^13] erfüllt waren, so bringt die Pflegekinderaufsichtsbehörde des Kantons (Art. 316 Abs. 1<sup>bis</sup> ZGB[^14]) es unverzüglich in einer geeigneten Pflegefamilie oder in einem Heim unter. Erfordert es das Kindeswohl, so kann das Kind auch bei der Aufnahmefamilie bleiben, bis eine Lösung gefunden wird.
 
-die Zentrale Behörde des Kantons die Adoption im Heimatstaat (Art. 9)
-bewilligt; und
+<sup>2</sup> Rechtsmittel haben keine aufschiebende Wirkung.
 
-b.
+<sup>3</sup> Die Pflegekinderaufsichtsbehörde ordnet die Rückkehr des Kindes in seinen Heimatstaat an, wenn dies seinem Wohl dient. Bleibt das Kind in der Schweiz, so trifft die Kindesschutzbehörde[^15] die zur Wahrung des Kindeswohls erforderlichen Massnahmen.
 
-die Fremdenpolizei das Visum erteilt oder die Niederlassungs- oder Aufenthaltsbewilligung zusichert, falls die Adoption nicht den Erwerb des Schweizer Bürgerrechts bewirkt.
+###### Art. 20 Unterhaltspflicht
 
-3 Soll das Kind in seinem Heimatstaat, aber nach seiner Aufnahme in der Schweiz
+<sup>1</sup> Wer ein Kind mit gewöhnlichem Aufenthalt im Ausland mit oder ohne Zustimmung der zuständigen Behörde zur Adoption in der Schweiz aufnimmt, muss für dessen Unterhalt wie für den eines eigenen Kindes aufkommen. Die Artikel 276 ff. des Zivilgesetzbuches[^16] gelten sinngemäss.
 
-adoptiert werden, so ist Absatz 1 anwendbar.
-Art. 9
+<sup>2</sup> Ist unter Berücksichtigung der besonderen Umstände des Einzelfalls die Unterhaltspflicht für die pflichtige Person eine unbillige Belastung, so kann das Gericht sie ermässigen oder aufheben.
 
-Bewilligung der Adoption im Heimatstaat
+<sup>3</sup> Die Unterhaltspflicht erlischt, sobald das Kind von Drittpersonen adoptiert worden ist oder in seinen Heimatstaat zurückgekehrt ist.
 
-1 Die Zentrale Behörde des Kantons bewilligt die Adoption im Heimatstaat, wenn:
+# 4. Kapitel: Finanzhilfen
 
-a.
+###### Art. 21
 
-das Kind wenigstens 16 Jahre jünger ist als die Adoptiveltern;
-
-b.
-
-anzunehmen ist, die Adoption diene dem Wohl des Kindes, ohne andere
-Kinder der Adoptiveltern in unbilliger Weise zurückzusetzen;
-
-c.
-
-die Adoptiveltern die Voraussetzungen nach den Artikeln 264a und 264b
-des Zivilgesetzbuches7 erfüllen; und
-
-d.
-
-die Zentrale Behörde des Kantons sich vergewissert hat, dass die erforderlichen Zustimmungen vorliegen (Art. 4 Bst. c und d HAÜ).
-
-2 Verlangt der Heimatstaat keine Pflegezeit vor einer Adoption und hatten die Adop-
-
-tiveltern und das Kind noch keinen persönlichen Kontakt, so bewilligt die Zentrale
-Behörde des Kantons die Adoption nur unter der Auflage, dass die Adoptiveltern das
-Kind zuvor besuchen.
-Art. 10
-
-Einreise des Kindes
-
-Bewirkt die Adoption im Heimatstaat den Erwerb des Schweizer Bürgerrechts, so
-stellt die Zentrale Behörde des Bundes ein Dokument aus, das dem Kind die Einreise in die Schweiz erlaubt.
-Art. 11
-
-Meldepflicht
-
-1 Die Adoptiveltern müssen die Einreise des Kindes unverzüglich der Zentralen
-
-Behörde des Kantons melden.
-
-6
-7
-
-4
-
-SR 211.222.338
-SR 210
-
-BG zum Haager Adoptionsübereinkommen und
-über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen
-
-211.221.31
-
-2 Diese benachrichtigt die Vormundschaftsbehörde, die Zentrale Behörde des Bun-
-
-des und gegebenenfalls die Fremdenpolizei.
-Art. 12
-
-Adoptionsbescheinigung
-
-Ist das Kind in der Schweiz adoptiert worden, so stellt die Zentrale Behörde des
-Kantons die Adoptionsbescheinigung (Art. 23 Abs. 1 HAÜ) aus.
-Art. 13
-
-Adoption von Kindern aus der Schweiz im Ausland
-
-1 Soll ein Kind mit gewöhnlichem Aufenthalt in der Schweiz im Ausland adoptiert
-
-werden, so veranlasst die Zentrale Behörde des Kantons die Untersuchung (Art. 4
-und 16 HAÜ).
-2 Sie vergewissert sich, dass die künftigen Adoptiveltern mit der Aufnahme des
-
-Kindes einverstanden sind (Art. 17 Bst. a HAÜ).
-3 Sie trifft den Entscheid über die Fortsetzung des Verfahrens (Art. 17 Bst. b und c
-
-HAÜ).
-
-3. Abschnitt: Weitere Bestimmungen
-Art. 14
-
-Auskunftspflicht
-
-Die zuständigen kantonalen Behörden erteilen der Zentralen Behörde des Bundes
-auf Verlangen Auskunft über die Verfahren, die sie in Anwendung des Haager
-Adoptionsübereinkommens durchführen.
-Art. 15
-
-Gebühren
-
-1 Die Zentrale Behörde des Bundes erhebt für ihre Dienstleistungen eine Gebühr von
-
-den Adoptiveltern.
-2 Sie kann von den Adoptiveltern die Bezahlung eines Vorschusses verlangen.
-3 Der Bundesrat setzt die Gebühren fest.
-
-Art. 16
-
-Rechtsmittel
-
-1 …8
-2 Die Zentrale Behörde des Bundes ist berechtigt, gegen Verfügungen der Zentralen
-
-Behörden der Kantone die Rechtsmittel des kantonalen und des eidgenössischen
-Rechts zu ergreifen.
-
-8
-
-Aufgehoben durch Ziff. II 9 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-
-5
-
-211.221.31
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-3. Kapitel:
-Massnahmen zum Schutz des Kindes bei internationalen Adoptionen
-Art. 17
-
-Beistandschaft bei Adoption vor der Einreise
-
-1 Ist das Kind vor seiner Einreise in die Schweiz adoptiert worden und ist zu erwar-
-
-ten, dass die Adoption in der Schweiz anerkannt wird, so ernennt die Vormundschaftsbehörde dem Kind unverzüglich einen Beistand.
-2 Der Beistand unterstützt die Adoptiveltern in ihrer Sorge um das Kind mit Rat und
-
-Tat. Hat die Adoption die Rechtsbeziehungen des Kindes zu den leiblichen Eltern
-nicht erlöschen lassen, so hilft er den Adoptiveltern, wenn sie eine Adoption nach
-schweizerischem Recht anstreben (Art. 27 HAÜ).
-3 Der Beistand erstattet der Vormundschaftsbehörde spätestens ein Jahr nach seiner
-
-Ernennung Bericht über die Entwicklung des Adoptionsverhältnisses.
-4 Die Beistandschaft fällt spätestens 18 Monate nach der Mitteilung der Einreise des
-
-Kindes oder, falls keine Mitteilung erfolgt ist, nach ihrer Errichtung von Gesetzes
-wegen dahin. Vorbehalten bleibt die Anordnung von Kindesschutzmassnahmen nach
-den Artikeln 307 ff. des Zivilgesetzbuches9.
-Art. 18
-
-Vormundschaft bei Adoption nach der Einreise
-
-Wird das Kind erst nach seiner Einreise in die Schweiz adoptiert oder kann eine im
-Ausland ausgesprochene Adoption in der Schweiz nicht anerkannt werden, so
-ernennt ihm die Vormundschaftsbehörde für die Dauer des Pflegeverhältnisses einen
-Vormund.
-Art. 19
-
-Massnahmen bei Aufnahme ohne Bewilligung
-
-1 Ist ein Kind mit gewöhnlichem Aufenthalt im Ausland zum Zweck der späteren
-
-Adoption in der Schweiz aufgenommen worden, ohne dass die Voraussetzungen für
-die Einreise nach Artikel 17 des Haager Adoptionsübereinkommens und Artikel 8
-dieses Gesetzes oder nach der PAVO10 erfüllt waren, so bringt die Pflegekinderaufsichtsbehörde des Kantons (Art. 316 Abs. 1bis ZGB11) es unverzüglich in einer geeigneten Pflegefamilie oder in einem Heim unter. Erfordert es das Kindeswohl, so kann
-das Kind auch bei der Aufnahmefamilie bleiben, bis eine Lösung gefunden wird.
-2 Rechtsmittel haben keine aufschiebende Wirkung.
-3 Die Pflegekinderaufsichtsbehörde ordnet die Rückkehr des Kindes in seinen Hei-
-
-matstaat an, wenn dies seinem Wohl dient. Bleibt das Kind in der Schweiz, so trifft
-die vormundschaftliche Behörde die zur Wahrung des Kindeswohls erforderlichen
-Massnahmen.
-
-9
-10
-11
-
-6
-
-SR 210
-SR 211.222.338
-SR 210
-
-BG zum Haager Adoptionsübereinkommen und
-über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen
-
-Art. 20
-
-211.221.31
-
-Unterhaltspflicht
-
-1 Wer ein Kind mit gewöhnlichem Aufenthalt im Ausland mit oder ohne Zustim-
-
-mung der zuständigen Behörde zur Adoption in der Schweiz aufnimmt, muss für
-dessen Unterhalt wie für den eines eigenen Kindes aufkommen. Die Artikel 276 ff.
-des Zivilgesetzbuches12 gelten sinngemäss.
-2 Ist unter Berücksichtigung der besonderen Umstände des Einzelfalls die Unter-
-
-haltspflicht für die pflichtige Person eine unbillige Belastung, so kann das Gericht
-sie ermässigen oder aufheben.
-3 Die Unterhaltspflicht erlischt, sobald das Kind von Drittpersonen adoptiert worden
-
-ist oder in seinen Heimatstaat zurückgekehrt ist.
-
-4. Kapitel: Finanzhilfen
-Art. 21
 Der Bund kann privaten Institutionen Finanzhilfen gewähren für:
-a.
 
-die Dokumentation des ausländischen Adoptionsrechts;
+- a. die Dokumentation des ausländischen Adoptionsrechts;
+- b. wissenschaftliche Studien und Forschungsarbeiten auf dem Gebiet des Adoptionswesens.
 
-b.
+# 5. Kapitel: Strafbestimmungen
 
-wissenschaftliche Studien und Forschungsarbeiten auf dem Gebiet des
-Adoptionswesens.
+###### Art. 22 Aufnahme ohne Bewilligung und Widerhandlung gegen Auflagen
 
-5. Kapitel: Strafbestimmungen
-Art. 22
+<sup>1</sup>
 
-Aufnahme ohne Bewilligung und Widerhandlung gegen Auflagen
+Mit Busse bis zu 20 000 Franken wird bestraft, wer:[^17]
 
-1 Mit Busse bis zu 20 000 Franken wird bestraft, wer:13
+- a. ein Kind mit gewöhnlichem Aufenthalt in einem Vertragsstaat des Haager Adoptionsübereinkommens zum Zweck der späteren Adoption in der Schweiz aufnimmt, ohne dass die Bewilligungen nach Artikel 17 des Haager Adoptionsübereinkommens und Artikel 8 dieses Gesetzes vorliegen; oder
+- b. ein Kind mit gewöhnlichem Aufenthalt in einem anderen Staat zum Zweck der späteren Adoption in der Schweiz aufnimmt, ohne dass die Voraussetzungen für die Einreise nach der PAVO[^18] erfüllt sind.
 
-a.
+<sup>2</sup> Mit Busse wird bestraft, wer Auflagen oder Bedingungen zuwiderhandelt, welche die zuständige kantonale Behörde mit den Bewilligungen nach diesem Gesetz oder nach der Pflegekinderverordnung verknüpft hat.[^19]
 
-ein Kind mit gewöhnlichem Aufenthalt in einem Vertragsstaat des Haager
-Adoptionsübereinkommens zum Zweck der späteren Adoption in der
-Schweiz aufnimmt, ohne dass die Bewilligungen nach Artikel 17 des Haager
-Adoptionsübereinkommens und Artikel 8 dieses Gesetzes vorliegen; oder
+###### Art. 23 Verschaffen unstatthafter Vermögensvorteile
 
-b.
+Wer vorsätzlich den leiblichen Eltern oder anderen Sorgeberechtigten des Kindes, einer Behörde oder am Adoptionsverfahren beteiligten Personen unstatthafte Vermögens- oder sonstige Vorteile verschafft und damit bewirkt, dass das Kind ihm zum Zweck der Adoption anvertraut wird, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^20]
 
-ein Kind mit gewöhnlichem Aufenthalt in einem anderen Staat zum Zweck
-der späteren Adoption in der Schweiz aufnimmt, ohne dass die Voraussetzungen für die Einreise nach der PAVO14 erfüllt sind.
+###### Art. 24 Kinderhandel
 
-2 Mit Busse wird bestraft, wer Auflagen oder Bedingungen zuwiderhandelt, welche
+<sup>1</sup> Wer gegen das Versprechen eines unstatthaften Vermögens- oder eines sonstigen Vorteils an die leiblichen Eltern oder andere Sorgeberechtigte des Kindes, eine Behörde oder am Adoptionsverfahren beteiligte Personen bewirkt, dass ein Kind mit gewöhnlichem Aufenthalt im Ausland einer Person mit gewöhnlichem Aufenthalt in der Schweiz zum Zweck der Adoption anvertraut wird, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^21]
 
-die zuständige kantonale Behörde mit den Bewilligungen nach diesem Gesetz oder
-nach der Pflegekinderverordnung verknüpft hat.15
-12
-13
-14
-15
+<sup>2</sup> Handelt die Täterin oder der Täter gewerbsmässig oder als Mitglied einer Bande oder einer kriminellen Organisation, so ist die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren und Geldstrafe.[^22]
 
-SR 210
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-SR 211.222.338
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+###### Art. 25 Zuständigkeit
 
-7
+Die Verfolgung und die Beurteilung der Straftaten nach diesem Gesetz obliegen den Kantonen.
 
-211.221.31
-Art. 23
+# 6. Kapitel: Schlussbestimmungen
 
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-Verschaffen unstatthafter Vermögensvorteile
-
-Wer vorsätzlich den leiblichen Eltern oder anderen Sorgeberechtigten des Kindes,
-einer Behörde oder am Adoptionsverfahren beteiligten Personen unstatthafte Vermögens- oder sonstige Vorteile verschafft und damit bewirkt, dass das Kind ihm
-zum Zweck der Adoption anvertraut wird, wird mit Freiheitsstrafe bis zu drei Jahren
-oder Geldstrafe bestraft.16
-Art. 24
-
-Kinderhandel
-
-1 Wer gegen das Versprechen eines unstatthaften Vermögens- oder eines sonstigen
-
-Vorteils an die leiblichen Eltern oder andere Sorgeberechtigte des Kindes, eine
-Behörde oder am Adoptionsverfahren beteiligte Personen bewirkt, dass ein Kind mit
-gewöhnlichem Aufenthalt im Ausland einer Person mit gewöhnlichem Aufenthalt in
-der Schweiz zum Zweck der Adoption anvertraut wird, wird mit Freiheitsstrafe bis
-zu drei Jahren oder Geldstrafe bestraft.17
-2 Handelt die Täterin oder der Täter gewerbsmässig oder als Mitglied einer Bande
-
-oder einer kriminellen Organisation, so ist die Strafe Freiheitsstrafe von einem Jahr
-bis zu zehn Jahren und Geldstrafe.18
-Art. 25
-
-Zuständigkeit
-
-Die Verfolgung und die Beurteilung der Straftaten nach diesem Gesetz obliegen den
-Kantonen.
-
-6. Kapitel: Schlussbestimmungen
-Art. 26
-
-Ausführungsbestimmungen
+###### Art. 26 Ausführungsbestimmungen
 
 Der Bundesrat kann Ausführungsbestimmungen erlassen.
-Art. 27
 
-Übergangsbestimmungen
+###### Art. 27 Übergangsbestimmungen
 
-1 Dieses Gesetz gilt für alle hängigen Verfahren, es sei denn, dass im Zeitpunkt des
+<sup>1</sup> Dieses Gesetz gilt für alle hängigen Verfahren, es sei denn, dass im Zeitpunkt des Inkrafttretens des Haager Adoptionsübereinkommens bereits eine vorläufige Bewilligung zur Aufnahme eines Pflegekindes erteilt worden ist.
 
-Inkrafttretens des Haager Adoptionsübereinkommens bereits eine vorläufige Bewilligung zur Aufnahme eines Pflegekindes erteilt worden ist.
-2 Hängige
+<sup>2</sup> Hängige Gesuche um Erteilung einer solchen Bewilligung sind der Zentralen Behörde des Kantons zu überweisen.
 
-Gesuche um Erteilung einer solchen Bewilligung sind der Zentralen
-Behörde des Kantons zu überweisen.
+###### Art. 28 Referendum und Inkrafttreten
 
-16
-17
-18
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-8
-
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-
-BG zum Haager Adoptionsübereinkommen und
-über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen
-
-Art. 28
-
-211.221.31
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es tritt am Tag in Kraft, an dem das Haager Adoptionsübereinkommen für die
-
-Schweiz in Kraft tritt.19
-
-19
-
-Dieses Übereink. ist am 1. Jan. 2003 für die Schweiz in Kraft getreten.
-
-9
-
-211.221.31
-
-Ergänzungs- und Ausführungserlasse zum ZGB
+<sup>2</sup> Es tritt am Tag in Kraft, an dem das Haager Adoptionsübereinkommen für die Schweiz in Kraft tritt.[^23]
 
 Anhang
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-1. Das Bundesrechtspflegegesetz vom 16. Dezember 194320
-Ingress
-…
-Art. 44 Bst. d
-…
+…[^24]
 
-2. Das Zivilgesetzbuch21
-Ingress
-…
-Art. 264
-…
-
-20
-
-21
-
-10
-
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
-1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
-Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
-1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
-Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
-1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
-Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
-505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
-Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II, 2003 2133 Anhang
-Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang
-Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131
-Abs. 1]
-SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-BG zum Haager Adoptionsübereinkommen und
-über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen
-
-211.221.31
-
-Art. 268b Randtitel
-…
-Art. 268c
-…
-Art. 269c
-…
-Art. 316 Abs. 1bis
-…
-Schlusstitel, Art. 12cbis
-…
-
-3. Das Bundesgesetz vom 26. März 193122 über Aufenthalt und
-Niederlassung der Ausländer (ANAG)
-Ingress
-…
-Art. 7a
-…
-
-22
-
-[BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
-Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111 2262 Anhang Ziff. 1, 2000 1891 Ziff. IV 2,
-2002 685 Ziff. I 1 701 Ziff. I 1, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655
-Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197
-Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1.
-AS 2007 5437 Anhang Ziff. I]
-
-11
-
-211.221.31
-
-12
-
-Ergänzungs- und Ausführungserlasse zum ZGB
+[^1]: SR 0.211.221.311
+[^2]: SR 101
+[^3]: BBl 1999 5795
+[^4]: SR 210
+[^5]: Heute: Eignungsbescheinigung.
+[^6]: SR 211.222.338. Heute: Art. 6 der Adoptionsverordnung vom 29. Juni 2011 (AdoV; SR 211.221.36).
+[^7]: Heute: Eignungsbescheinigung.
+[^8]: Ausdruck gemäss Anhang Ziff. 7 Abs. 1 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^9]: SR 211.222.338. Heute: der AdoV (SR 211.221.36).
+[^10]: SR 210
+[^11]: Aufgehoben durch Ziff. II 9 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^12]: SR 210
+[^13]: SR 211.222.338. Heute: der AdoV (SR 211.221.36).
+[^14]: SR 210
+[^15]: Ausdruck gemäss Anhang Ziff. 7 Abs. 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^16]: SR 210
+[^17]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^18]: SR 211.222.338. Heute: der AdoV (SR 211.221.36).
+[^19]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^20]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^21]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^22]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^23]: Dieses Übereink. ist am 1. Jan. 2003 für die Schweiz in Kraft getreten.
+[^24]: Die Änderungen können unter AS 2002 3988 konsultiert werden.
