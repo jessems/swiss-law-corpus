@@ -1,1226 +1,674 @@
 ---
 jurisdiction: "JU"
 number: "414.75"
-title: "Arrêté portant approbation de la convention concernant la Haute Ecole ARC Berne-Jura-Neuchâtel"
+title: "Arrêté portant approbation de la convention du 24 mai 2012 sur la Haute Ecole ARC Berne-Jura-Neuchâtel"
 lang: "fr"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/47770/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8993"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-414.75
+Arrêté portant approbation de la convention du 24 mai 2012 sur la Haute Ecole ARC Berne-Jura-Neuchâtel
 
-Arrêté
-portant approbation de la convention concernant la Haute
-Ecole ARC Berne-Jura-Neuchâtel
-du 21 avril 2004
+du 24 octobre 2012
 
 Le Parlement de la République et Canton du Jura,
-vu le concordat intercantonal du 9 janvier 1997 créant une Haute Ecole
-Spécialisée de Suisse occidentale (HES-SO)1),
-vu la convention intercantonale du 6 juillet 2001 créant une Haute école
-spécialisée santé-social de Suisse romande (HES-S2)2),
-vu les articles 37, 78, lettre c, et 84, lettre b, de la Constitution cantonale3),
+
+vu la convention intercantonale du 26 mai 2011 sur la Haute Ecole spécialisée de Suisse occidentale (HES-SO)[^1],
+
+vu les articles 37, 78, lettre c, et 84, lettre b, de la Constitution cantonale[^2],
+
+vu l’article premier, alinéa 1, de la loi du 20 décembre 1979 sur l’approbation des traités, concordats et autres conventions[^3],
+
 arrête :
 
-.
+###### Article premier
 
-Article premier La convention du 14 octobre 2003 concernant la Haute
-Ecole ARC Berne-Jura-Neuchâtel est approuvée.
+La convention du 24 mai 2012 sur la Haute Ecole ARC Berne-Jura-Neuchâtel est approuvée.
 
-.
+###### Art. 2
 
-Art. 2 Le présent arrêté est soumis au référendum facultatif.
-Art. 3 Le Gouvernement fixe l'entrée en vigueur4) du présent arrêté.
-Delémont, le 21 avril 2004
+L'arrêté du 21 avril 2004 portant approbation de la convention concernant la Haute Ecole ARC Berne-Jura-Neuchâtel est abrogé.
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Pierre-André Comte
-Le vice-chancelier : Jean-Claude Montavon
+###### Art. 3
 
-1
+Le présent arrêté est soumis au référendum facultatif.
 
-414.75
+###### Art. 4
 
-Annexe 1
-.
+Le Gouvernement fixe l'entrée en vigueur[^4] du présent arrêté.
 
-Convention
-concernant la Haute Ecole ARC Berne-Jura-Neuchâtel
-du 14 octobre 2003
+Delémont, le 24 octobre 2012
+
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA La présidente : Corinne Juillerat Le secrétaire : Jean-Baptiste Maître
+
+Annexe Convention sur la Haute école ARC Berne-Jura-Neuchâtel
+
+du 24 mai 2012
 
 Les cantons de Berne, du Jura et de Neuchâtel,
-désireux de réunir en une seule haute école leurs unités de formation, de
-recherche et de développement dans les domaines d'activité des hautes
-écoles spécialisées régies par la loi fédérale du 6 octobre 1995 sur les hautes
-écoles spécialisées (LHES)5),
-vu le concordat intercantonal du 9 janvier 1997 créant une Haute Ecole
-Spécialisée de Suisse occidentale (HES-SO)1) et la convention intercantonale
-du 6 juillet 2001 créant la Haute école spécialisée santé-social de Suisse
-romande (HES-S2)2),
-conviennent de ce qui suit :
-
-CHAPITRE PREMIER : Généralités
-SECTION 1 : Buts de la convention
-But général
-
-Article premier 1 Les cantons de Berne (partie francophone), du Jura et de
-Neuchâtel créent par la présente convention la Haute Ecole ARC Berne-JuraNeuchâtel en regroupant l'ensemble de leurs institutions relevant du niveau
-des hautes écoles spécialisées en une entité unique.
-2
-
-Intégrée dans les réseaux existants des hautes écoles spécialisées de
-Suisse créés par les cantons de Berne, Fribourg, Vaud, Valais, Neuchâtel,
-Genève et Jura, la Haute Ecole ARC assume les missions d'une haute école.
-Objectifs
-particuliers
-
-Art. 2 La convention vise en particulier à :
-a) créer les bases de fonctionnement de la Haute Ecole ARC en la dotant
-d'une organisation interne apte à assumer, dans chaque domaine, les
-missions suivantes :
-− formation de base;
-− formation postgrade;
-2
-
-414.75
-− recherche appliquée, développement et prestations à des tiers;
-− collaboration avec d'autres institutions de formation et de recherche;
-b) définir les relations entre la Haute Ecole ARC et les hautes écoles
-spécialisées dont elle fait partie;
-c) définir les relations entre la Haute Ecole ARC et les trois cantons
-signataires, en particulier répartir les tâches liées à l'exploitation de la
-Haute Ecole ARC;
-d) régler les relations entre le canton-siège de la Haute Ecole ARC et les
-deux autres cantons dans la mesure où elles concernent la Haute Ecole
-ARC;
-e) régler d'autres aspects importants liés au fonctionnement de la Haute
-Ecole ARC.
-Rapports
-internes entre
-les cantons
-signataires
-
-Art. 3 La présente convention règle les rapports internes entre les cantons
-signataires et ne déploie pas d'effets externes à l'égard des hautes écoles
-spécialisées dont la Haute Ecole ARC fait partie.
-SECTION 2 : Subsidiarité de la convention
-Art. 4 1 Les dispositions de la présente convention sont subsidiaires par
-rapport au droit intercantonal régissant l'organisation et le fonctionnement des
-hautes écoles spécialisées dont la Haute Ecole ARC fait partie.
-2
-
-En cas de divergences, les normes du droit intercantonal l'emportent sur les
-dispositions de la présente convention.
-SECTION 3 : Terminologie
-Art. 5 1 Certains termes et abréviations utilisés dans le texte qui suit sont
-définis dans l'annexe jointe à la présente convention.
-2
-
-Le Comité stratégique peut en tout temps modifier ou compléter cette
-annexe.
-SECTION 4 : Nature juridique et sièges de la Haute Ecole ARC et de ses
-écoles
-
-Nature juridique
-et siège de la
-Haute Ecole
-ARC
-
-Art. 6 1 La Haute Ecole ARC est un établissement de droit public doté de la
-personnalité juridique.
-2
-
-Elle a son siège dans le canton de Neuchâtel.
-3
-
-414.75
-3
-
-Les sièges administratifs des écoles pour les domaines ingénierie,
-économie, arts appliqués, santé-social seront respectivement à Saint-Imier,
-Neuchâtel, La Chaux-de-Fonds et Delémont.
-Ecoles
-
-Art. 7 1 Les écoles de la Haute Ecole ARC n'ont pas la personnalité juridique.
-2
-
-Les organes de la Haute Ecole ARC définissent les activités et l'organisation
-interne des écoles dans le cadre du droit concordataire, des règlements et
-des décisions des HES-SO/S2.
-
-3
-
-Une école forme un tout du point de vue organisationnel et administratif; elle
-ne peut pas se subdiviser en entités dotées d'une organisation autonome.
 
-4
+vu les articles 48 et 63a de la Constitution fédérale du 18 avril 1999[^5],
 
-Elle peut toutefois créer des divisions, unités ou sections spécifiques en son
-sein pour autant qu'elles restent intégrées dans l'organisation de l'école et en
-dépendent du point de vue administratif. La conclusion de partenariats et
-d'accords de collaboration sectoriels par la Haute Ecole ARC demeure
-réservée.
-5
+vu l'article premier de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisés (LHES)[^6],
 
-Chaque école est dotée d'un siège administratif qui accueille la direction et
-l'administration.
-SECTION 5 : Champ d'activité de la Haute Ecole ARC
-Principe
+vu la convention intercantonale sur la Haute école spécialisée de Suisse occidentale (HES-SO) du 26 mai 2011[^1],
 
-Art. 8 La Haute Ecole ARC organise et réalise ses missions dans les
-domaines et filières définis dans le cadre des options et décisions prises par
-les organes des HES-SO/S2.
+vu la convention du 5 mars 2010 entre les cantons de Fribourg, de Vaud, du Valais, de Neuchâtel, de Genève et du Jura relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercatonales et des traités des cantons avec l'étranger (Convention sur la participation des Parlements, CoParl)[^7],
 
-Domaines
-assignés aux
-écoles
+arrêtent :
 
-Art. 9 En principe, la Haute Ecole ARC gère une école par domaine, chaque
-domaine pouvant englober une ou plusieurs filières.
-SECTION 6 : Localisation des activités
-Art. 10 1 Pour réaliser les missions liées à son domaine, l'école peut occuper
-un ou plusieurs lieux d'activité.
-2
+# CHAPITRE PREMIER : Dispositions générales
 
-Les lieux d'activité sont implantés sur le territoire des cantons signataires; ils
-sont déterminés par le Comité stratégique.
-
-4
-
-414.75
-
-SECTION 7 : Appellations utilisées par les écoles
-Principes
-
-Art. 11 1 Dans l'utilisation de leurs appellations, les écoles font apparaître
-leur appartenance à la Haute Ecole ARC.
-2
-
-Elles se dotent d'appellations qui caractérisent leurs activités spécifiques et
-qui leur permettent de se positionner de façon optimale par rapport à leurs
-marchés.
-Appellations
-spéciales
-
-Art. 12 1 L'école peut se servir d'appellations spéciales pour désigner une
-activité particulière rattachée à un ou plusieurs lieux d'activité.
-2
-
-De telles appellations spéciales doivent indiquer expressément le lien
-organisationnel entre l'école et ses activités particulières.
-
-Approbation des
-appellations
-spéciales
+*Cantons signataires et but général*
 
-Art. 13 Toutes les appellations utilisées par les écoles sont soumises à
-l'approbation du Comité stratégique.
-SECTION 8 : Concertation
+Article premier 1 Les cantons de Berne (pour la partie francophone), du Jura et de Neuchâtel (ci-après : "les cantons signataires") constituent pour une durée indéterminée la Haute école ARC (HE-ARC), conformément à la législation fédérale et intercantonale.
 
-Au niveau de la
-Haute Ecole
-ARC
+<sup>2</sup> Elle est une haute école de la HES-SO.
 
-Art. 14 1 Les organes décisionnels de la Haute Ecole ARC veillent à la
-concertation la plus large possible avec les étudiants et les étudiantes, le
-personnel et les partenaires des milieux de pratique professionnelle.
-2
+<sup>3</sup> Elle contribue de manière significative au rayonnement et au développement durable des cantons qui la composent notamment par la promotion de projets novateurs, la qualité de ses prestations, le haut niveau de compétences de ses diplômé-e-s et l'excellence de son personnel.
 
-A cet effet, ils peuvent consulter des organismes qui représentent les
-étudiants et les étudiantes, le personnel et les autres partenaires.
-
-Au niveau des
-écoles
-
-Art. 15 Les écoles assurent la participation des étudiants, des étudiantes et
-du personnel aux décisions qui touchent à la vie de l'école et à l'évaluation
-des activités.
-SECTION 9 : Relations entre la Haute Ecole ARC et les HES-SO/S2, les
-cantons signataires et les institutions de formation et de
-recherche
-
-Relations avec
-les HES-SO/S2
-
-Art. 16 1 Le droit concordataire définit les relations entre la Haute Ecole ARC
-et les HES-SO/S2.
-
-5
-
-414.75
-2
-
-Le Comité stratégique assume les fonctions concordataires de conseil
-d'établissement de la HES-SO et d'instance intercantonale de la HES-S2.
-
-3
-
-La Direction générale assume la fonction concordataire de direction
-d'établissement de la HES-SO.
-Relations avec
-les cantons
-signataires
+*Nature juridique et autonomie*
 
-Art. 17 La présente convention définit les compétences attribuées aux
-organes de la Haute Ecole ARC de manière exhaustive. Les autres
-compétences liées à la formation de niveau HES sur le territoire des cantons
-signataires demeurent auprès des autorités cantonales compétentes.
+Art. 2 1 La HE-ARC est un établissement intercantonal de droit public doté de la personnalité juridique.
 
-Services
-cantonaux
+2 Elle est autonome dans les limites de la convention intercantonale sur la HES-SO et de la présente convention, notamment dans le domaine de la recherche locale ainsi que de la formation postgrade et continue.
 
-Art. 18 1 Chaque canton désigne son représentant ou sa représentante, qui
-assure les relations avec la Haute Ecole ARC.
-2
-
-Ce représentant ou cette représentante veille à la sauvegarde des intérêts
-de son canton; il ou elle fait en particulier le lien entre l'exécutif de son canton
-et la Direction générale de la Haute Ecole ARC.
-Relations avec
-les cantons
-intéressés, les
-institutions de
-formation et de
-recherche
-a) relations avec
-d'autres cantons
-
-Art. 19 1 Afin d'instituer des collaborations avec d'autres cantons intéressés,
-le Comité stratégique peut, sous réserve des dispositions constitutionnelles
-des cantons, conclure des accords sectoriels permettant de réaliser en
-commun une ou plusieurs missions dans un domaine déterminé.
-
-b) relations avec
-les institutions de
-formation et de
-recherche
-
-Art. 20 Sous réserve des dispositions constitutionnelles des cantons, le
-Comité stratégique peut conclure des accords de collaboration avec des
-institutions de formation et de recherche; il peut déléguer cette compétence,
-de cas en cas, à la Direction générale.
-
-c) coordination
-des accords de
-collaboration
-
-Art. 21 Les prérogatives des organes de la HES-SO et de la HES-S2 en
-matière de coordination des accords de collaboration demeurent réservées.
-
-2
-
-Il peut, le cas échéant, conclure un accord sectoriel instituant une
-collaboration transfrontalière avec un ou plusieurs départements français.
-
-6
-
-414.75
-
-SECTION 10 : Responsabilité de la Haute Ecole ARC
-Art. 22 1 La Haute Ecole ARC répond du dommage causé illicitement à une
-tierce personne par ses organes ou ses collaborateurs ou collaboratrices
-dans l'exercice de leurs fonctions. Le lésé ou la lésée ne peut pas agir
-directement contre la personne ayant causé le dommage.
-2
-
-Lorsqu'elle répare un dommage causé à une tierce personne, la Haute
-Ecole ARC dispose d'une action récursoire contre la personne qui a agi par
-dol ou par négligence grave. L'action récursoire se prescrit par une année à
-partir du jour où la responsabilité de la Haute Ecole ARC a été reconnue par
-jugement, transaction, acquiescement ou d'une autre manière.
-3
-
-Pour le surplus, les dispositions sur la responsabilité des fonctionnaires du
-canton de Neuchâtel sont applicables par analogie.
-CHAPITRE II : Organes et services
-SECTION 1 : Organes décisionnels
-Art. 23 Les organes décisionnels de la Haute Ecole ARC sont :
-a) le Comité stratégique;
-b) la Direction générale.
-A. Le Comité stratégique
-Composition
-
-Art. 24 1 Le Comité stratégique est composé de trois membres.
-2
-
-Chaque canton désigne une ou un membre issu de l'exécutif.
-
-3
-
-La durée du mandat est de quatre ans. Les membres désignés sont
-rééligibles.
-4
-
-La ou le membre du Comité stratégique qui ne fait plus partie de l'exécutif de
-son canton quitte le Comité stratégique dès que la personne qui lui succède
-entre en fonction.
-5
-
-Les membres du Comité stratégique ne peuvent se faire représenter.
-
-7
-
-414.75
-
-Tâches
-
-Art. 25 Le Comité stratégique assume les tâches suivantes :
-a) déterminer la stratégie et le développement de la Haute Ecole ARC dans
-le cadre fixé par les organes des HES-SO/S2, en particulier au niveau des
-domaines, filières et missions;
-b) surveiller la mise en œuvre de la stratégie;
-c) adopter ou approuver les différents règlements internes, en particulier
-ceux qui définissent les tâches et le fonctionnement des organes de la
-Haute Ecole ARC;
-d) définir les tâches des directeurs ou des directrices de domaine et des
-responsables des fonctions transversales;
-e) approuver l'organisation interne et les activités des écoles ainsi que les
-appellations qu'elles utilisent;
-f) déterminer les lieux d'activité des écoles;
-g) répartir les ressources personnelles et matérielles de la Haute Ecole ARC
-sur les écoles;
-h) arrêter les différentes clés de répartition des contributions des cantons
-signataires;
-i) assurer les liens avec les cantons signataires au plan stratégique avec le
-concours des représentants cantonaux ou des représentantes cantonales;
-j) assumer les fonctions de droit concordataire assignées au conseil
-d'établissement, à l'instance intercantonale ou à tout autre organe
-concordataire de même niveau;
-k) assumer les autres tâches qui lui sont attribuées par la présente
-convention.
-
-Fonctionnement
-
-Art. 26 Le Comité stratégique adopte un règlement qui détermine son
-fonctionnement, notamment le mode de convocation, le déroulement des
-réunions, les formes des décisions à prendre et les tâches du Secrétariat.
-B. La Direction générale
-
-Composition
+3 C'est une institution à but non lucratif.
 
-Art. 27 1 La Direction générale se compose d'une Directrice générale ou d'un
-Directeur général, nommé par le Comité stratégique, assisté d'un Comité de
-direction.
-2
+<sup>4</sup> La HE-ARC a son siège administratif à Neuchâtel.
 
-Font partie du Comité de direction les directeurs ou les directrices de
-domaine, les responsables des fonctions transversales, le Secrétaire général
-ou la Secrétaire générale ainsi que le ou la responsable du Service des
-finances et ressources.
+*Domaines*
 
-Tâches
+Art. 3 1 La HE-ARC est organisée en domaines.
 
-Art. 28 1 La Direction générale assume les tâches qui lui incombent en tant
-qu'organe exécutif de la Haute Ecole ARC.
+2 Un domaine est une unité d'enseignement et de recherche regroupant la ou les différentes filières qui y sont rattachées.
 
-8
+3 Il forme un tout du point de vue organisationnel et administratif. Il n'a pas la personnalité juridique.
 
-414.75
-2
+4 Il ne peut pas se subdiviser en unités dotées d'une organisation autonome.
 
-Les tâches de la Direction générale sont fixées par un règlement qui définit
-également les attributions des directeurs ou directrices de domaine et des
-responsables des fonctions transversales.
+<sup>5</sup> Dans son appellation, il doit faire apparaître son appartenance à la HE-ARC.
 
-3
+<sup>6</sup> Les activités d'un domaine peuvent être réparties sur un ou plusieurs lieux d'activité.
 
-Fonctionnement
+###### Art. 4 Équilibre régional
 
-Le Comité stratégique adopte ce règlement.
+Les lieux d'activité sont déterminés par le Comité stratégique qui en garantit l'implantation dans chacun des cantons signataires.
 
-Art. 29 1 Le Comité stratégique détermine par voie de règlement le
-fonctionnement de la Direction générale, notamment le mode de convocation,
-le déroulement des réunions, les formes des décisions à prendre et les tâches
-du Secrétariat.
-2
+# CHAPITRE II : Relations avec la HES-SO
 
-Il précise en outre les tâches du Directeur général ou de la Directrice
-générale.
-3
+###### Art. 5 Mandats et contrat de prestations
 
-Le Directeur général ou la Directrice générale assume la responsabilité de la
-Direction générale qu'il ou qu'elle représente également.
-4
+<sup>1</sup> La HE-ARC met en œuvre les mandats de prestations prévus par la convention intercantonale sur la HES-SO et le contrat de prestations convenu avec le Comité stratégique.
 
-Il ou elle consulte le Comité de direction à la demande de l'un ou de l'une de
-ses membres ou s'il ou elle le juge opportun.
-SECTION 2 : Organes consultatifs
-Art. 30 Les organes consultatifs de la Haute Ecole ARC sont le Conseil
-consultatif, le Conseil du personnel et d'éventuels autres organes consultatifs
-créés par la suite.
-A. Conseil consultatif
-Composition
+<sup>2</sup> Dans ce cadre, elle fait usage de l'autonomie et de la marge de manœuvre dont elle dispose.
 
-Art. 31 1 Le Conseil consultatif est composé de onze à quinze membres
-désignés par le Comité stratégique.
-2
+###### Art. 6 Subsidiarité
 
-Chaque domaine de la Haute Ecole ARC est représenté par deux membres
-au moins. Les autres membres sont issus des milieux intéressés par les
-activités de la Haute Ecole ARC.
+Les compétences qui ne sont pas expressément attribuées à la HES-SO ou à la HE-ARC sont exercées par les autorités compétentes selon le droit intercantonal ou cantonal.
 
-Tâches
+###### Art. 7 Missions
 
-Art. 32 Le Conseil consultatif émet des recommandations au sujet de la
-politique générale de la Haute Ecole ARC dans le respect de celles émises
-par les organes consultatifs des HES-SO/S2.
+<sup>1</sup> La HE-ARC dispense un enseignement de niveau tertiaire universitaire axé sur la pratique et qui s'inscrit prioritairement dans le prolongement d'une formation professionnelle de base.
 
-9
+<sup>2</sup> La HE-ARC met en œuvre les missions que la convention intercantonale sur la HES-SO assigne à ses hautes écoles par les mandats de prestations ainsi que celles prévues par son contrat de prestations.
 
-414.75
+<sup>3</sup> Dans ce cadre, elle assure un soutien particulier au développement économique, social et environnemental de la région formée par les cantons signataires.
 
-Fonctionnement
+# CHAPITRE III : Relations entre les cantons et la HE-Arc
 
-Art. 33 Le Comité stratégique détermine le fonctionnement du Conseil
-consultatif par voie de règlement.
-B. Conseil du personnel
+## SECTION 1 : Dispositions générales
 
-Composition
+###### Art. 8 Contrat de prestations
 
-Art. 34 1 Le Conseil du personnel est composé de onze à quinze membres
-agréés par le Comité stratégique.
-2
+<sup>1</sup> Les cantons signataires concluent avec la HE-ARC un contrat de prestations quadriennal compatible avec la convention d'objectifs et les mandats de prestations prévus par la convention intercantonale sur la HES-SO.
 
-Les enseignantes et les enseignants de chaque domaine, les assistantes et
-les assistants, le personnel administratif et le personnel technique sont
-représentés par une ou un membre au moins au sein du Conseil du
-personnel.
-3
+<sup>2</sup> Le contrat de prestations définit notamment :
 
-Tâches
+- a) les missions de la HE-ARC et de ses domaines;
+- b) les axes de développements stratégiques, notamment dans la recherche ainsi que la formation postgrade et continue;
+- c) le plan financier et de développement (enveloppe globale assortie d'un engagement financier);
+- d) les objectifs et les indicateurs de mesure.
 
-Le Conseil du personnel peut s'organiser à l'interne par domaine.
+<sup>3</sup> Le contrat de prestation est signé par le Comité stratégique au nom des cantons signataires et par la directrice ou le directeur général-e au nom de la HE-ARC.
 
-Art. 35 1 Le Conseil du personnel se détermine sur les questions liées aux
-conditions de travail et de rémunération de la Haute Ecole ARC, en particulier
-lorsqu'il s'agit de les modifier.
-2
+###### Art. 9 Plan financier et de développement
 
-Il émet des avis et propositions liés à la politique de personnel de la Haute
-Ecole ARC.
+<sup>1</sup> Le plan financier et de développement, défini dans le contrat de prestations, constitue une enveloppe globale dans les limites du droit des cantons signataires. En cas de changements importants, les cantons signataires peuvent convenir d'un avenant au contrat de prestations.
 
-Fonctionnement
+<sup>2</sup> Le plan financier et de développement est établi dans le respect du chapitre X de la convention intercantonale sur la HES-SO et concerne les domaines d'activités dans lesquels la HE-ARC est compétente.
 
-Art. 36 Le Comité stratégique détermine le fonctionnement du Conseil du
-personnel par voie de règlement.
-C. Autres organes consultatifs
-Art. 37 1 Le Comité stratégique peut créer d'autres organes consultatifs.
-2
+<sup>3</sup> Les contributions des cantons au budget de la HE-ARC sont soumises à l'approbation des cantons signataires conformément à la procédure budgétaire propre à chaque canton.
 
-Il en définit les tâches et le fonctionnement.
+###### Art. 10 Rapport de gestion
 
-SECTION 3 : Organe de contrôle
-Art. 38 1 Le comité stratégique désigne l'organe de contrôle de la Haute
-Ecole ARC.
-2
+<sup>1</sup> Le Comité stratégique établit chaque année un rapport de gestion qui est transmis par les gouvernements aux parlements des cantons signataires.
 
-Il peut désigner le Service de l'inspection des finances du canton de
-Neuchâtel ou une société fiduciaire privée.
-10
+<sup>2</sup> Il est transmis en même temps que le rapport de la Commission interparlementaire prévu à l'article 13 de la présente convention.
 
-414.75
+<sup>3</sup> Le rapport de gestion porte sur les objectifs stratégiques de la HE-ARC et leur réalisation, l'évaluation des résultats du contrat de prestations, la planification financière pluriannuelle, le budget et les comptes annuels de la HE-ARC.
 
-SECTION 4 : Services administratifs de la Haute Ecole ARC
-Art. 39 1 Les services administratifs de la Haute Ecole ARC sont le
-Secrétariat général et le Service des finances et ressources.
-2
+###### Art. 11 Délégation de compétences normatives
 
-Le Comité stratégique peut créer d'autres services administratifs.
+<sup>1</sup> Les cantons signataires délèguent à la HE-ARC la possibilité d'édicter les règlements nécessaires à son activité et à son fonctionnement.
 
-A. Secrétariat général
-Statut
+<sup>2</sup> L'article 8 de la convention intercantonale sur la HES-SO[^1] demeure réservé.
 
-Art. 40 1 Le Secrétariat général est un service administratif de la Haute Ecole
-ARC.
-2
+## SECTION 2 : Contrôle interparlementaire (Commission interparlemen- taire)
 
-Il est dirigé par le Secrétaire général ou la Secrétaire générale et dispose du
-personnel nécessaire à son fonctionnement.
-Tâches
+###### Art. 12 Rôle et composition
 
-Art. 41 1 Les tâches du Secrétariat général sont fixées par un règlement qui
-définit également les attributions du Secrétaire général ou de la Secrétaire
-générale.
-2
-
-Fonctionnement
+<sup>1</sup> Les cantons signataires créent une commission chargée du contrôle de gestion interparlementaire de la HE-ARC.
 
-La Direction générale adopte ce règlement.
-
-Art. 42
-La Direction générale détermine par voie de règlement le
-fonctionnement du Secrétariat général, en particulier les tâches du personnel.
-B. Services des finances et ressources
-
-Statut
-
-Art. 43 1 Le Service des finances et ressources est un service administratif
-de la Haute Ecole ARC.
-2
+<sup>2</sup> Le chapitre IV de la convention du 5 mars 2010 sur la participation des Parlements[^5] est applicable aux cantons signataires.
 
-Il est dirigé par son ou sa responsable et dispose du personnel nécessaire à
-son fonctionnement.
-Tâches
-
-Art. 44 1 Les tâches du Service des finances et ressources sont fixées par un
-règlement qui définit également les attributions de son ou sa responsable.
-2
+<sup>3</sup> Chaque canton désigne cinq membres. Ils sont obligatoirement membres de la Commission interparlementaire HES-SO.
 
-La Direction générale adopte ce règlement.
+###### Art. 13 Compétences
 
-11
+<sup>1</sup> La Commission interparlementaire HE-ARC est compétente pour examiner le rapport de gestion annuel du Comité stratégique prévu à l'article 10 de la présente convention avant qu'il ne soit porté à l'ordre du jour des Parlements des cantons signataires.
 
-414.75
+<sup>2</sup> Dans tous les cas, la Commission interparlementaire HE-ARC est compétente pour examiner :
 
-Fonctionnement
+- a) les objectifs stratégiques;
+- b) le contrat de prestations;
+- c) la planification pluriannuelle;
+- d) le budget et les comptes de fonctionnement et d'investissement.
 
-Art. 45
-La Direction générale détermine par voie de règlement le
-fonctionnement du Service des finances et ressources, en particulier les
-tâches du personnel.
-CHAPITRE III : Personnel
-SECTION 1 : Statut harmonisé
-Art. 46 1 Le statut du personnel est adopté par le Comité stratégique.
-2
+<sup>3</sup> Elle établit un rapport écrit au moins une fois par an. Ce rapport est transmis aux parlements des cantons signataires.
 
-La Direction générale fait des propositions quant au statut du personnel de
-la Haute Ecole ARC en cohérence avec le statut harmonisé ou statut-cadre
-des HES-SO/S2.
+###### Art. 14 Mode de décision
 
-3
+<sup>1</sup> La Commission interparlementaire HE-ARC prend ses décisions à la majorité des membres présents.
 
-Elle assure la participation du personnel selon les règles régissant la
-concertation (art. 14 et 15 de la présente convention).
-4
+<sup>2</sup> Lorsqu'elle émet une recommandation à l'intention des Parlements concernés, le procès-verbal fait mention des résultats du vote au sein de chaque délégation cantonale.
 
-Le statut du personnel détermine le statut général du personnel. Il règle en
-particulier les questions suivantes :
-a) engagement, type de contrat, promotion, fin des rapports de travail;
-b) droits et devoirs du personnel;
-c) horaires de travail, évaluation des charges;
-d) congés;
-e) prévoyance professionnelle.
+###### Art. 15 Fonctionnement
 
-SECTION 2 : Phase transitoire
-Art. 47 Jusqu'à l'entrée en vigueur du statut du personnel de la Haute Ecole
-ARC, les conditions de travail et de rémunération sont régies par le statut
-provisoire (art. 81 de la présente convention).
-CHAPITRE IV : Etudiants et étudiantes
-SECTION 1 : Renvoi au droit concordataire
-Art. 48 Les conditions d'admission, d'études et d'examens sont régies par le
-droit concordataire.
+<sup>1</sup> La Commission interparlementaire HE-ARC se réunit aussi souvent que nécessaire mais au minimum deux fois par an.
 
-12
+<sup>2</sup> La séance inaugurale de la Commission interparlementaire HE-ARC est convoquée à l'initiative du bureau du Parlement neuchâtelois, qui fixe le lieu et l'heure de la réunion après avoir pris l'avis des bureaux des autres parlements. Il assure la présidence jusqu'à l'adoption du règlement prévu à l'alinéa 3 et à la désignation d'un-e président-e.
 
-414.75
+<sup>3</sup> Pour le surplus, elle s'organise elle-même et édicte son règlement.
 
-SECTION 2 : Compétence résiduelle de la Direction générale
-Art. 49 Dans la mesure où les règles régissant les HES-SO/S2 restent
-muettes ou incomplètes par rapport à une question particulière qui exige une
-réglementation, il incombe à la Direction générale d'édicter cette
-réglementation.
-CHAPITRE V : Financement
-SECTION 1 : Principes applicables aux contributions financières des
-cantons signataires
-Application
-du droit
-concordataire
+###### Art. 16 Représentation
 
-Art. 50 1 Les cantons signataires assurent le financement de la Haute Ecole
-ARC en s'acquittant des contributions dues en vertu du droit concordataire.
-2
+<sup>1</sup> Le Comité stratégique peut participer aux séances de la Commission interparlementaire HE-ARC. Dans ce cas, il est représenté par un de ses membres.
 
-Demeurent réservées les règles particulières applicables à la contribution
-proportionnelle au nombre d'étudiantes et d'étudiants reçus et à la prise en
-charge du solde non couvert du coût d'exploitation de la Haute Ecole ARC.
-Paiement de la
-contribution
+<sup>2</sup> Le Comité stratégique ne participe pas aux votes.
 
-Art. 51 Le canton de Neuchâtel, en sa qualité de canton-siège de la Haute
-Ecole ARC, paie la totalité de la contribution proportionnelle au nombre
-d'étudiantes et d'étudiants reçus qui compense l'avantage du site.
+<sup>3</sup> La Commission interparlementaire HE-ARC peut demander au Comité stratégique toute information et procéder avec son assentiment à des auditions.
 
-Répartition de la
-contribution
+# CHAPITRE IV : Principes de fonctionnement
 
-Art. 52 1 La contribution payée par le canton de Neuchâtel est répartie entre
-les cantons signataires sur la base des critères suivants :
-a) principalement, le nombre d'étudiantes et d'étudiants en formation de base
-reçus sur les différents lieux d'activité de la Haute Ecole ARC;
-b) à titre complémentaire, l'ampleur des activités liées au perfectionnement
-ainsi qu'à la recherche et au développement déployées sur les différents
-lieux d'activité.
-2
+###### Art. 17 Principes
 
-La pondération du critère principal et du critère complémentaire relève de la
-compétence du Comité stratégique.
+La HE-ARC met en œuvre les principes de fonctionnement qui lui sont assignés par la convention intercantonale sur la HES-SO ainsi que les principes spécifiques définis par la présente convention.
 
-3
+###### Art. 18 Participation
 
-Le Comité stratégique procède chaque année à la répartition de la
-contribution proportionnelle au nombre d'étudiantes et d'étudiants reçus entre
-les cantons signataires sur la base des critères énoncés et de leur
-pondération.
+<sup>1</sup> En application de l'article 14 de la convention intercantonale sur la HES-SO, la HE-ARC garantit la participation des étudiant-e-s ainsi que du personnel de la HE-ARC.
 
-13
+<sup>2</sup> A cet effet, la HE-ARC :
 
-414.75
-4
+- a) met en place le Conseil du personnel;
+- b) consulte les organismes représentant les étudiant-e-s, ainsi que le personnel sur toute question de portée générale les concernant;
+- c) associe les étudiant-e-s à la vie des domaines.
 
-Les modalités de refacturation exigent l'approbation du Comité stratégique
-de la HES-SO et de la HES-S2. Cette approbation demeure réservée.
+<sup>3</sup> En conformité à la convention intercantonale sur la HES-SO et à la présente convention, le Comité stratégique et la Direction générale déterminent dans un règlement l'étendue et les modalités de la participation des étudiant-e-s et du personnel de la HE-ARC.
 
-Répartition des
-excédents
+###### Art. 19 Concertation
 
-Art. 53 1 Les excédents sont déterminés par domaine sur la base de la
-comptabilité analytique de la Haute Ecole ARC.
-2
+<sup>1</sup> Afin d'assurer son ancrage régional et de stimuler l'innovation, la Direction générale de la HE-Arc peut mettre sur pied des groupes de concertation ad hoc pour traiter de thématiques spécifiques.
 
-Les excédents négatifs sont répartis entre les cantons signataires selon la
-clé applicable à la répartition de la contribution proportionnelle au nombre
-d'étudiantes et d'étudiants reçus par domaine.
-3
+<sup>2</sup> Dans ce cadre, elle peut faire appel à des personnes externes bénéficiant d'une expérience et d'une expertise dans ces thématiques.
 
-Dans la mesure où l'excédent négatif peut être attribué à un lieu d'activité
-déterminé, il est pris en charge par le canton de situation de ce lieu d'activité.
+###### Art. 20 Collaboration
 
-4
+<sup>1</sup> Au sein de la HES-SO, la HE-ARC participe aux efforts de collaboration, coordination et planification déployés dans l'espace de formation suisse et collabore activement avec les autres hautes écoles, en particulier celles de la HES-SO.
 
-Les excédents positifs restent acquis au domaine concerné.
+<sup>2</sup> Elle collabore également avec les institutions et les milieux professionnels concernés sur le plan régional, national et international.
 
-SECTION 2 : Allocation interne des ressources
-Ressources à
-allouer
+<sup>3</sup> Elle recherche et favorise la collaboration avec les institutions de l'espace transfrontalier et international de l'enseignement supérieur et de la recherche dans un but de complémentarité et d'émulation.
 
-Art. 54 1 Le Comité stratégique décide de l'allocation interne des ressources
-de la Haute Ecole ARC aux écoles dans le cadre de l'approbation du budget.
-2
+###### Art. 21 Qualité et contrôle interne
 
-On entend par ressources :
+<sup>1</sup> En application de l'article 40, lettre k, de la convention intercantonale sur la HES-SO[^1], la HE-ARC met en œuvre et applique les décisions des organes de la HES-SO concernant la gestion de la qualité et le système de contrôle interne (SCI).
 
-a) le forfait par étudiant et étudiante alloué par les HES-SO/S2;
-b) les taxes versées par les étudiants et les étudiantes;
-c) les crédits d'impulsion provenant des HES-SO/S2;
-d) les honoraires de mandats effectués pour des tiers;
-e) les autres recettes, y compris des dons et legs en faveur de la Haute
-Ecole ARC.
-Critères
-d'affectation
+<sup>2</sup> Pour les questions non réglées par la convention intercantonale sur la HES-SO, la HE-Arc se dote de ses propres standards et de son propre plan de qualité en tenant compte des normes existantes. Elle met en place un système de contrôle interne (SCI).
 
-Art. 55 1 Les forfaits par étudiant et étudiante et les taxes versées par les
-étudiants et les étudiantes sont affectés, en fonction de l'intensité de la prise
-en charge, aux activités des écoles qui les accueillent.
-2
+###### Art. 22 Propriété intellectuelle
 
-Les crédits d'impulsion sont affectés aux activités des écoles qui réalisent
-les programmes.
+<sup>1</sup> A l'exception des droits d'auteur sur les publications et les créations artistiques, la HE-ARC est titulaire des droits de propriété intellectuelle portant sur toutes les créations intellectuelles ainsi que les résultats de recherche obtenus dans l'exercice de leurs fonctions par les personnes ayant une relation contractuelle de travail avec la HE-ARC ainsi que dans le cadre de leurs études par les étudiant-e-s de la HE-ARC. Aux mêmes conditions, elle est titulaire des droits d'utilisation exclusifs portant sur les programmes informatiques (logiciels).
 
-3
+<sup>2</sup> La HE-ARC assure la protection et la valorisation des résultats de la recherche, notamment par des demandes de brevets et par leur exploitation commerciale directe ou l'octroi de licences.
 
-Les honoraires de mandats sont affectés aux activités des écoles qui ont
-réalisé les mandats.
-4
+<sup>3</sup> Une indemnité équitable est versée à l'auteur de l'invention si l'exploitation de celle-ci engendre des bénéfices.
 
-Les autres recettes sont réparties librement par la Direction générale, sous
-réserve des clauses, charges et conditions liées à des dons et legs.
+<sup>4</sup> Les droits sur les biens immatériels résultant de collaborations font l'objet de contrats spécifiques.
 
-14
+<sup>5</sup> Sous réserve des règles découlant de la convention intercantonale sur la HES-SO, les modalités applicables à la propriété intellectuelle font l'objet d'un règlement, notamment la valorisation des résultats de la recherche, la répartition et la cession des droits.
 
-414.75
+###### Art. 23 Mobilité
 
-SECTION 3 : Biens immobiliers
-Art. 56 1 Les immeubles et leur équipement utilisés pour les activités de la
-Haute Ecole ARC restent propriété des cantons signataires.
-2
+<sup>1</sup> La HE-ARC promeut la mobilité nationale et internationale des étudiant-e-s et du personnel.
 
-Les cantons signataires établissent des baux à loyer avec la Direction
-générale.
+<sup>2</sup> Les modalités d'application sont fixées dans un règlement de la Direction générale.
 
-CHAPITRE VI : Recours
-SECTION 1 : Contentieux concernant les étudiants et les étudiantes
-Etudiants et
-étudiantes HESSO
+###### Art. 24 Éthique et déontologie
 
-Art. 57 1 Les candidats et les candidates, ainsi que les étudiants et les
-étudiantes HES-SO peuvent recourir, en première instance, auprès de la
-Commission de recours de l'instance intercantonale.
-2
+<sup>1</sup> La HE-ARC se dote de règles d'éthique et de déontologie conformes à ses missions et se donne les moyens de veiller à leur respect.
 
-La procédure administrative neuchâteloise est applicable.
+<sup>2</sup> Les modalités d'application sont fixées dans un règlement de la Direction générale.
 
-3
+# CHAPITRE V : Responsabilité civile de la HE-ARC
 
-Les candidats et les candidates ainsi que les étudiants et les étudiantes
-HES-SO peuvent attaquer les décisions rendues par la Commission de
-recours de l'instance intercantonale auprès du Tribunal administratif
-neuchâtelois.
-Etudiants et
-étudiantes HESS2
+###### Art. 25 Responsabilité
 
-Art. 58 1 Les candidats et les candidates ainsi que les étudiants et les
-étudiantes HES-S2 peuvent recourir, en première instance, auprès de la
-Commission de recours de l'instance intercantonale de la Haute Ecole ARC.
-2
+<sup>1</sup> La HE-ARC répond du dommage causé sans droit à un tiers par ses organes et son personnel dans l'exercice de leurs fonctions.
 
-La procédure administrative neuchâteloise est applicable.
+<sup>2</sup> La personne lésée n'a aucune action envers la personne fautive.
 
-3
+<sup>3</sup> Lorsque la HE-ARC est tenue de réparer le dommage causé sans droit, elle dispose d'une action récursoire contre la personne fautive, même après la cessation des rapports de service, si elle a agi intentionnellement ou par négligence grave. L'action récursoire se prescrit par un an dès le jour où la responsabilité de la HE-ARC a été établie.
 
-Les candidats et les candidates ainsi que les étudiants et les étudiantes
-HES-S2 peuvent attaquer les décisions rendues par la Commission de
-recours de l'instance intercantonale auprès de la Commission de recours
-instituée par les article 42, alinéa 2, et 52 de la Convention HES-S2.
+<sup>4</sup> Le personnel répond envers la HE-ARC du dommage qu'il lui cause en violant intentionnellement ou par négligence grave les devoirs de sa fonction.
 
-15
+<sup>5</sup> Au surplus, la législation neuchâteloise sur la responsabilité des collectivités publiques et de leurs agents est applicable par analogie.
 
-414.75
+# CHAPITRE VI : Organisation de la HE-ARC
 
-SECTION 2 : Contentieux concernant les rapports de travail
-Commission de
-conciliation
+## SECTION 1 : Dispositions générales
 
-Art. 59 1 Les litiges qui opposent les membres du personnel de la Haute
-Ecole ARC en tant qu'employeur sont traités en premier lieu par une
-Commission de conciliation.
-2
+###### Art. 26 Organes et subdivisions
 
-Le Comité stratégique définit les tâches et le fonctionnement de la
-Commission de conciliation dans un règlement.
-Autorité de
-première
-instance
+<sup>1</sup> Les organes de la HE-ARC sont :
 
-Art. 60 1 Si la conciliation échoue, la Commission de conciliation en informe
-dans les dix jours la Commission de recours de l'instance intercantonale, qui
-rend alors une décision.
-2
+- a) le Comité stratégique;
+- b) la Direction générale.
 
-Tribunal
-administratif
+<sup>2</sup> Les organes consultatifs de la HE-ARC sont :
 
-La procédure administrative neuchâteloise est applicable.
+- a) le Conseil du personnel;
+- b) les groupes de concertation ad hoc.
 
-Art. 61 1 Un recours peut être interjeté contre les décisions de la Commission
-de recours de l'instance intercantonale auprès du Tribunal administratif
-neuchâtelois.
-2
+<sup>3</sup> Les unités d'enseignement et de recherche de la HE-ARC sont regroupées en domaines et dirigées par une directrice ou un directeur de domaine.
 
-La procédure administrative neuchâteloise est applicable.
+## SECTION 2 : Comité stratégique
 
-SECTION 3 : Commission de recours de l'instance intercantonale
-Composition
+###### Art. 27 Rôle et composition
 
-Art. 62 1 La Commission de recours de l'instance intercantonale est
-composée de trois membres titulaires issus des trois cantons signataires et de
-deux membres suppléants, disposant d'une formation juridique, nommés par
-le Comité stratégique.
-2
+<sup>1</sup> Le Comité stratégique est l'autorité de pilotage de la HE-ARC et exerce la haute surveillance politique dans les limites de l'autonomie conférée par la convention intercantonale sur la HES-SO.
 
-La Commission se constitue elle-même. Elle désigne son président et son
-vice-président.
-3
+<sup>2</sup> Il est composé de la cheffe ou du chef de département en charge du dossier HE-ARC de chaque canton signataire.
 
-La période de fonctionnement, renouvelable, est de quatre ans.
+<sup>3</sup> Les membres sont désignés selon la procédure cantonale en vigueur.
 
-4
+<sup>4</sup> A titre exceptionnel, les membres peuvent se faire représenter par une personne compétente de leur département. La représentation est en revanche exclue au Comité gouvernemental de la HES-SO.
 
-Le Comité stratégique nomme également un greffier ou une greffière, ainsi
-que son suppléant ou sa suppléante.
-Siège
+###### Art. 28 Compétences
 
-Art. 63 Le siège de la Commission de recours de l'instance intercantonale est
-au siège de la Haute Ecole ARC.
+Le Comité stratégique a en particulier les compétences suivantes :
 
-16
+- a) représenter les intérêts de la HE-ARC;
+- b) désigner un de ses membres pour représenter la HE-ARC et les cantons signataires au Comité gouvernemental de la HES-SO;
+- c) définir le contrat de prestations de la HE-ARC, y compris les objectifs stratégiques, sur la base des propositions de la Direction générale;
+- d) adopter les plans financiers et de développement ainsi que les budgets et les comptes de la HE-ARC;
+- e) définir les modalités de financement des investissements;
+- f) décider de l'affectation ou de la restitution de l'éventuel excédent positif;
+- g) créer et supprimer les lieux d'activité de la HE-ARC;
+- h) adopter les règlements qui lui sont dévolus selon la présente convention;
+- i) engager la directrice ou le directeur général-e avec le préavis du Rectorat de la HES-SO, ainsi que les directrices ou directeurs de domaine sur proposition de la directrice ou du directeur général-e;
+- j) désigner le ou les organes de contrôle selon l'article 40 de la présente convention;
+- k) mandater la Direction générale pour qu'elle mette sur pied un groupe de concertation ad hoc sur un objet particulier;
+- l) assumer les autres compétences qui lui sont attribuées par la présente convention ou les déléguer à la Direction générale.
 
-414.75
+###### Art. 29 Mode de décision
 
-Fonctionnement
+<sup>1</sup> Les décisions sont prises d'un commun accord.
 
-Art. 64 Sous réserve de la procédure administrative neuchâteloise, le Comité
-stratégique fixe par règlement le fonctionnement de la Commission de recours
-de l'instance intercantonale.
-CHAPITRE VII : Arbitrage
-Art. 65 1 Pour autant que les parties signataires n'aient pas pu s'entendre,
-elles soumettent tout litige découlant de l'interprétation ou de l'application de
-la présente convention à l'arbitrage d'un tribunal formé de trois arbitres.
-2
+<sup>2</sup> En principe, la directrice ou le directeur général-e assiste aux séances avec voie consultative.
 
-Chaque partie désigne un arbitre. Les arbitres choisissent l'arbitre qui
-préside le tribunal; ce dernier ou cette dernière doit être juriste.
+###### Art. 30 Fonctionnement
 
-3
+<sup>1</sup> Le Comité stratégique se réunit aussi souvent que nécessaire mais au minimum deux fois par an.
 
-En cas de désaccord entre les parties, la présidente ou le président du
-Tribunal arbitral est désigné par le président ou la présidente du Tribunal
-administratif du canton de Neuchâtel.
-4
+<sup>2</sup> Pour le surplus, il s'organise lui-même et édicte son règlement.
 
-Le Tribunal arbitral applique la procédure administrative neuchâteloise; il
-peut proposer une convention d'arbitrage aux parties.
-5
+## SECTION 3 : Direction générale
 
-Le Tribunal arbitral peut statuer selon l'équité.
+###### Art. 31 Rôle et composition
 
-6
+<sup>1</sup> La directrice ou le directeur général-e dirige la HE-ARC en concertation avec les autres membres de la Direction générale. Pour ce faire, elle ou il dispose de services centraux.
 
-Les cantons signataires sont liés par la décision motivée rendue par le
-Tribunal arbitral, sous réserve de la possibilité de déférer le litige au Tribunal
-fédéral par voie de réclamation de droit public dans les 30 jours dès la
-notification de la décision.
-7
+<sup>2</sup> Dans le cadre de la présente convention et de la convention intercantonale sur la HES-SO, la Direction générale veille en particulier à :
 
-La réclamation portant sur la validité ou sur l'interprétation de la clause
-d'arbitrage n'est pas soumise à ce délai.
+- a) encourager la mise en œuvre de projets innovateurs et transversaux entre ses différents domaines et assurer leur coordination;
+- b) favoriser le transfert de technologies en relation avec les activités de recherche et de développement.
 
-CHAPITRE VIII : Durée, dénonciation, évaluation
-SECTION 1 : Durée de la convention
-Durée illimitée
+<sup>3</sup> Elle est composée de la directrice ou du directeur général-e, des directrices ou directeurs de domaine, de la secrétaire ou du secrétaire général-e et de la ou du responsable du service des finances.
 
-Art. 66 La durée de la présente convention est illimitée.
+<sup>4</sup> Le règlement de la Direction générale détermine les fonctions des services centraux dont les responsables participent aux séances de la Direction générale avec voix consultative.
 
-17
+###### Art. 32 Compétences de la directrice ou du directeur général-e
 
-414.75
+La directrice ou le directeur général-e a les compétences suivantes :
 
-SECTION 2 : Dénonciation, conséquences
-Délai et forme de
-la dénonciation
+- a) représenter et valoriser la HE-ARC auprès de la HES-SO, en particulier au niveau du Comité directeur;
+- b) initier et signer les accords entre la HE-ARC et d'autres institutions de niveau régional, national et international selon le règlement de la Direction générale;
+- c) proposer au Comité stratégique l'engagement des directrices ou des directeurs de domaines;
+- d) fixer les orientations stratégiques et assurer en dernier ressort la gestion générale des ressources humaines ainsi que veiller à l'attractivité de l'activité professionnelle de la HE-ARC;
+- e) décider de l'organisation des services centraux et engager le personnel nécessaire;
+- f) gérer sur le plan administratif et financier les budgets attribués, les équipements et les infrastructures des services centraux;
+- g) assumer les autres compétences qui lui sont attribuées par la présente convention.
 
-Art. 67 1 Chaque partie signataire peut dénoncer la présente convention pour
-le début d'une année scolaire moyennant préavis écrit notifié au moins trois
-ans à l'avance au Comité stratégique.
-2
+###### Art. 33 Compétences de la Direction générale
 
-Le non-paiement des contributions financières par un canton vaut
-dénonciation.
+La Direction générale a les compétences suivantes :
 
-Conséquences
-de la
-dénonciation
+- a) proposer le contrat de prestations, y compris les objectifs stratégiques au Comité stratégique;
+- b) mettre en œuvre le contrat de prestations convenu avec le Comité stratégique et les mandats de prestations convenus avec la HES-SO;
+- c) mettre en œuvre l'ensemble des objectifs stratégiques qui lui sont assignés;
+- d) mettre en œuvre les décisions du Comité stratégique et des organes de la HES-SO;
+- e) définir sa stratégie de communication;
+- f) initier et signer des accords entre la HE-ARC et d'autres institutions de niveau régional, national et international selon son règlement;
+- g) prendre toutes les mesures utiles au développement de la HE-ARC, de ses domaines et de ses lieux d'activité, le cas échéant par le biais de règlements;
+- h) proposer les plans financiers et de développement ainsi que les budgets annuels;
+- i) gérer sur le plan administratif et financier les budgets attribués, les équipements et les infrastructures;
+- j) décider de l'allocation interne des ressources;
+- k) établir les comptes annuels;
+- l) élaborer le rapport de gestion et le soumettre au Comité stratégique;
+- m) gérer sur le plan opérationnel et engager le personnel de la HE-ARC;
+- n) proposer le statut du personnel, le règlement du personnel et le règlement des finances au Comité stratégique;
+- o) organiser et gérer le contrôle de gestion, notamment mettre en place et appliquer le système de contrôle interne (SCI);
+- p) mettre en place et appliquer le plan d'assurance qualité;
+- q) mettre sur pied des groupes de concertation ad hoc et établir leur mandat;
+- r) mettre en œuvre toute autre politique ou procédure découlant de la convention sur la HES-SO;
+- s) édicter son règlement d'organisation;
+- t) assumer les autres compétences qui lui sont attribuées par la présente convention.
 
-Art. 68 1 Le canton qui dénonce la présente convention doit assumer ses
-obligations financières tant qu'il reste partie à la convention.
-2
+###### Art. 34 Fonctionnement
 
-La convention reste en vigueur tant que deux cantons en font partie.
+<sup>1</sup> La Direction générale est présidée par la directrice ou le directeur général-e.
 
-3
+<sup>2</sup> La Direction générale préavise tous les objets qui relèvent de sa compétence. La décision finale appartient à la directrice ou au directeur général-e.
 
-Les étudiants et les étudiantes qui ont commencé leurs études avant la
-dénonciation peuvent les achever conformément à la présente convention
-malgré la dénonciation de la convention de la part du canton de leur
-provenance.
-Poursuite des
-activités
+<sup>3</sup> Au surplus, elle s'organise librement et édicte son règlement. Elle peut déléguer aux directrices ou directeurs de domaine certaines compétences, notamment en matière règlementaire.
 
-Art. 69 1 Si la convention est dénoncée par deux cantons au moins, les
-parties engagent des pourparlers afin de régler la poursuite des activités de la
-Haute Ecole ARC par voie de convention.
-2
+## SECTION 4 : Conseil du personnel
 
-En cas d'échec des pourparlers, les cantons signataires désignent la ou le
-commissaire qui est chargé d'assurer la poursuite des activités de la Haute
-Ecole ARC tant que les cantons signataires n'auront pas trouvé une personne
-reprenant ces activités. En cas de désaccord, le président ou la présidente du
-Tribunal administratif neuchâtelois désigne la ou le commissaire.
-3
+###### Art. 35 Composition
 
-Dans ce cas, les obligations financières des cantons signataires subsistent
-malgré la dénonciation jusqu'à la reprise des activités de la Haute Ecole ARC
-par une ou plusieurs autres entités.
-SECTION 3 : Evaluation
-Evaluation
-initiale
+<sup>1</sup> Le Conseil du personnel est composé de onze à quinze membres représentant le personnel élus par leurs pairs.
 
-Art. 70 Une première évaluation portant sur l'atteinte des objectifs fixés et la
-qualité des prestations est effectuée après cinq ans de fonctionnement de la
-Haute Ecole ARC.
+<sup>2</sup> Les enseignantes et les enseignants de chaque domaine, les assistantes et les assistants, le personnel administratif et le personnel technique sont représentés par un membre au moins au sein du Conseil du personnel.
 
-18
+###### Art. 36 Compétences
 
-414.75
+Le Conseil du personnel a les compétences suivantes :
 
-Evaluations
-ultérieures
+- a) émettre un préavis sur les questions liées aux conditions de travail et de rémunération de la HE-ARC;
+- b) participer à l'adoption du statut du personnel selon les modalités définies par la Direction générale;
+- c) émettre un préavis ou faire des propositions sur toute autre question de portée générale intéressant le personnel.
 
-Art. 71 Le Comité stratégique peut faire procéder à des évaluations
-ultérieures.
+###### Art. 37 Fonctionnement
 
-Coordination
+Le Conseil du personnel s'organise lui-même sur la base d'un règlement approuvé par le Comité stratégique.
 
-Art. 72 Le Comité stratégique veille à la coordination des évaluations avec
-celles entreprises par les HES-SO/S2.
-CHAPITRE IX : Haute surveillance parlementaire
-SECTION 1 : Rapports du Comité stratégique et procédure budgétaire
-Art. 73 1 Les parlementaires sont saisis chaque année par les Conseils d'Etat
-d'un rapport d'information établi par le Comité stratégique de la Haute Ecole
-ARC, portant sur :
-a) les objectifs stratégiques de la Haute Ecole ARC et leur réalisation;
-b) le budget annuel;
-c) les comptes annuels de la Haute Ecole ARC;
-d) les résultats de l'application de la convention.
-2
+## SECTION 5 : Groupes de concertation ad hoc
 
-En outre, les parlements sont saisis d'un rapport d'information portant sur :
+###### Art. 38 Rôle et composition
 
-a) le plan financier pluriannuel de la Haute Ecole ARC;
-b) la première évaluation de l'application de la présente convention à laquelle
-doit procéder le Comité stratégique dans un délai de cinq ans.
-3
+<sup>1</sup> Chaque fois qu'elle le juge nécessaire ou à la demande du Comité stratégique, la Direction générale peut mettre sur pied des groupes de concertation ad hoc chargés d'examiner des questions en relation avec la politique générale de la HE-ARC.
 
-Quant aux contributions des cantons signataires au budget de la Haute
-Ecole ARC, elles sont soumises à l'approbation des parlements,
-conformément à la procédure budgétaire propre à chaque canton.
-SECTION 2 : Commission interparlementaire
-Composition,
-tâches
+<sup>2</sup> Ces groupes de concertation ad hoc se composent de personnes issues des milieux intéressés par les activités de la HE-ARC.
 
-Art. 74 1 Les cantons signataires conviennent d'instituer une Commission
-interparlementaire composée de cinq députées ou députés par canton,
-désignés par chaque parlement selon la procédure qu'il applique à la
-désignation de ses commissions.
-2
+###### Art. 39 Compétences
 
-La Commission interparlementaire est chargée d'étudier le rapport annuel du
-Comité stratégique, le plan financier pluriannuel et la première évaluation par
-le Comité stratégique de l'application de la présente convention, avant que
-ceux-ci ne soient portés à l'ordre du jour des parlements.
+Les groupes de concertation ad hoc émettent des recommandations à l'intention de la Direction générale conformément au mandat qui leur est attribué.
 
-19
+## SECTION 6 : Organes de contrôle
 
-414.75
+###### Art. 40
 
-Présidence,
-déroulement des
-séances
+<sup>1</sup> Le ou les organes désignés par le Comité gouvernemental de la HES-SO sont chargés du contrôle de la comptabilité financière et analytique de la HE-ARC.
 
-1
-Art. 75
-Lors de sa première séance annuelle, la Commission
-interparlementaire se donne un président ou une présidente et un viceprésident ou une vice-présidente, qu'elle choisit pour une année et chacun ou
-chacune à tour de rôle dans la délégation de chaque canton signataire. En
-l'absence du président ou de la présidente et du vice-président ou de la viceprésidente, la Commission désigne un président ou une présidente de
-séance.
-2
+<sup>2</sup> Le Comité stratégique désigne l'organe de contrôle chargé d'effectuer le contrôle des activités de la HE-ARC non couvertes par l'alinéa premier. Dans la mesure du possible, il désigne l'un des organes de contrôle de la HES-SO.
 
-La séance inaugurale de la Commission interparlementaire est convoquée à
-l'initiative du bureau du Parlement neuchâtelois, qui fixe le lieu et la date de la
-réunion après avoir pris l'avis des bureaux des autres parlements.
-3
+# CHAPITRE VII : Étudiant-e-s
 
-Chaque délégation cantonale à la Commission interparlementaire se donne
-un rapporteur ou une rapporteuse.
-Votes
+###### Art. 41 Renvoi au droit intercantonal
 
-Art. 76 1 La Commission interparlementaire prend ses décisions à la majorité
-des députées et des députés présents.
-2
+Les aspects académiques, notamment les conditions d'admission, d'études et d'examens, sont régis par la convention intercantonale sur la HES-SO.
 
-Lorsqu'elle émet un préavis à l'intention des parlements, le procès-verbal fait
-mention des résultats du vote au sein de chaque délégation cantonale.
+###### Art. 42 Compétence résiduelle
 
-3
+<sup>1</sup> Dans la mesure où les règles régissant la HES-SO restent muettes ou incomplètes par rapport à une question particulière qui exige une réglementation, il incombe à la Direction générale de l'édicter.
 
-Le résultat de ses travaux est consigné dans un rapport adressé aux
-parlements.
-Représentation
-du Comité
-stratégique
+<sup>2</sup> La Direction générale peut déléguer sa compétence, notamment en matière d'examens, aux directrices ou directeurs de domaine.
 
-Art. 77 1 Le Comité stratégique de la Haute Ecole ARC est représenté aux
-séances de la Commission interparlementaire. Il ne participe cependant pas
-aux votes.
-2
+# CHAPITRE VIII : Personnel
 
-La Commission peut demander au Comité stratégique toutes informations et
-procéder avec son assentiment aux auditions utiles de fonctionnaires.
-Examen des
-rapports par les
-parlements
-
-Art. 78 1 Les bureaux des parlements portent chacun à l'ordre du jour de la
-prochaine assemblée utile le rapport du Comité stratégique, accompagné du
-rapport de la Commission interparlementaire.
-2
-
-Ces rapports sont remis aux députés et députées avant la session, selon la
-procédure propre à chaque assemblée.
-3
-
-Chaque assemblée est invitée à prendre acte du rapport du Comité
-stratégique, selon la procédure qui lui est propre.
-
-20
-
-414.75
-
-CHAPITRE X : Dispositions transitoires et finales
-SECTION 1 : Dispositions transitoires
-Changement de
-statut des écoles
-existantes
-
-Art. 79 1 Les écoles de niveau HES, situées sur les territoires des cantons de
-Neuchâtel, du Jura, et de la partie francophone du canton de Berne, font
-partie de la Haute Ecole ARC dès l'entrée en vigueur de la présente
-convention.
-2
-
-A partir de cette date, elles fonctionnent selon les règles posées par la
-présente convention, complétées par les dispositions prises par les organes
-de la Haute Ecole ARC. L'article 83 de la présente convention est réservé.
-3
+###### Art. 43
 
-En cas de besoin, la Haute Ecole ARC peut régler des questions de détail
-liées à la dévolution administrative des tâches par voie de convention passée
-entre le Comité stratégique et le gouvernement du canton signataire
-intéressé.
-Transfert des
-rapports
-conventionnels
+<sup>1</sup> Sous réserve des règles communes édictées par la HES-SO concernant le personnel de l'enseignement et de la recherche, le statut du personnel de la HE-ARC est approuvé par le Comité stratégique sur la base des propositions de la Direction générale. Les articles 18 et 36 de la présente convention demeurent réservés.
 
-Art. 80 1 De manière générale, les engagements contractuels passés avant
-l'entrée en vigueur de la présente convention entre les écoles et des tiers sont
-repris par la Haute Ecole ARC avec l'accord de ceux-ci, sauf si elle décide
-expressément de ne pas les reprendre. Dans ce cas, elle en informe les
-parties cocontractantes.
-2
-
-Les engagements contractuels passés avant l'entrée en vigueur de la
-présente convention entre des écoles intégrées dans la Haute Ecole ARC afin
-de régler la localisation de certaines activités ne sont pas transférés à la
-Haute Ecole ARC.
-
-Reprise des
-rapports de
-service et de
-travail
-
-Art. 81 1 La Haute Ecole ARC s'engage à reprendre les rapports de service
-et de travail liant les écoles regroupées en son sein, dès l'entrée en vigueur
-de la présente convention. La Haute Ecole ARC garantit à chaque
-collaborateur ou collaboratrice son emploi et son salaire nominal brut, à
-l'exclusion de tous autres droits (tâches attribuées, droits d'expectative au
-niveau salarial – notamment les annuités futures, les gratifications ou les
-indemnités – prestations du deuxième pilier, etc.). Ceux-ci feront l'objet d'une
-concertation au sens de l'article 82, alinéa 2, de la présente convention.
-2
-
-Chaque canton informe le personnel au préalable et de manière appropriée
-sur les modalités de la reprise des rapports de service et de travail.
-
-21
-
-414.75
-3
-
-Les collaborateurs et les collaboratrices des écoles intégrées dans la Haute
-Ecole ARC peuvent refuser la reprise de leurs rapports de service ou de
-travail. Le cas échéant, le droit du canton concerné s'applique.
-
-Délai
-d'harmonisation
-des règles
-régissant le
-statut du
-personnel
-
-Art. 82 1 Les conditions de travail et de salaire du personnel enseignant,
-administratif et technique de la Haute Ecole ARC sont harmonisées dans un
-délai de cinq ans.
-2
-
-Le Comité stratégique assure la concertation nécessaire entre les
-partenaires sociaux lors de l'élaboration et de la mise en œuvre du statut
-harmonisé du personnel.
-
-Délai
-d'adaptation du
-droit des cantons
-signataires
-
-Art. 83 Les cantons signataires adaptent leur droit en abrogeant les
-dispositions régissant l'organisation et le fonctionnement des écoles intégrées
-dans la Haute Ecole ARC dans un délai de trois ans dès l'entrée en vigueur
-de la présente convention.
-
-Résiliation des
-conventions
-intercantonales
-antérieures
-
-Art. 84 Les cantons signataires s'engagent à résilier les conventions
-antérieures à la présente qui portent sur l'organisation et la localisation des
-écoles de la Haute Ecole ARC dans un délai de trois ans dès l'entrée en
-vigueur de la présente convention.
-SECTION 2 : Dispositions finales
-
-Publication
-
-Art. 85 Les cantons signataires publient la présente convention dans leurs
-recueils législatifs respectifs.
-
-Entrée en
-vigueur
-
-Art. 86 La présente convention entre en vigueur le 1er août 2004 ou à une
-date ultérieure fixée par le Comité stratégique.
-
-La présente convention a été approuvée par le Comité stratégique de la
-Haute Ecole ARC lors de sa séance du 14 octobre 2003 à Delémont.
-
-22
-
-414.75
-
-Annexe 2
-(selon l'article 5 de la présente convention)
-TERMES UTILISES DANS LE TEXTE DE LA CONVENTION
-Signifient dans le texte de la convention :
-− Cantons signataires : les cantons de Berne, de Neuchâtel et du Jura;
-− Concordat HES-SO : concordat intercantonal créant une Haute Ecole
-Spécialisée de Suisse occidentale (HES-SO);
-− Convention HES-S2 : convention intercantonale créant la Haute école
-spécialisée santé-social de Suisse romande (HES-S2);
-− Domaine : ensemble des filières rattachées à une même catégorie de
-professions (p. ex. ingénierie, économie, arts appliqués, santé et social);
-− Droit concordataire : droit posé par le concordat HES-SO et la convention
-HES-S2, ou par le droit intercantonal qui succède à ces deux textes;
-− Ecole : entité intégrée dans la Haute Ecole ARC;
-− Filière : une ou plusieurs filières forment un domaine (p. ex. : les filières
-d'"économie d'entreprise" et d'"informatique de gestion" forment le domaine
-"Economie");
-− Haute Ecole ARC : Haute Ecole des cantons de Berne (partie francophone),
-du Jura et de Neuchâtel;
-− HES : haute école spécialisée;
-− HES-SO : Haute Ecole Spécialisée de Suisse occidentale;
-− HES-S2 : Haute école spécialisée santé-social de Suisse romande;
-− Les HES-SO/S2 : la Haute Ecole Spécialisée de Suisse occidentale et la
-Haute école spécialisée santé-social de Suisse romande, ou leurs
-successeurs juridiques;
-− Lieu d'activité : endroit où l'école déploie ses activités et assume ses
-missions;
-− Mission : type d'activité exercée par la Haute Ecole ARC et liée à chacun
-des domaines; en principe, le droit fédéral distingue quatre missions (art. 3
-LF-HES) : a) formation de base; b) perfectionnement; c) recherche
-appliquée, développement et prestations à des tiers; d) collaboration avec
-d'autres institutions de formation et de recherche.
-
-1)
-2)
-3)
-4)
-5)
-
-RSJU 414.71
-RSJU 414.73
-RSJU 101
-1er août 2004
-RS 414.71
-
-23
+<sup>2</sup> La Direction générale peut déléguer sa compétence en matière d'engagement de personnel aux directrices ou directeurs de domaine.
+
+<sup>3</sup> Les modalités de la procédure d'engagement sont définies dans le statut du personnel.
+
+# CHAPITRE IX : Médiation et protection contre le harcèlement
+
+###### Art. 44
+
+<sup>1</sup> La Direction générale met en place un dispositif de médiation et de protection contre le harcèlement pour ses employé-e-s et ses étudiant-e-s.
+
+<sup>2</sup> Le chapitre XI de la présente convention, le statut du personnel et le règlement des études demeurent réservés.
+
+# CHAPITRE X : Dispositions financières
+
+## SECTION 1 : Principes applicables aux contributions financières des cantons signataires
+
+###### Art. 45 Application de la convention intercantonale sur la HES-SO
+
+<sup>1</sup> Les cantons signataires assurent le financement de la HE-ARC en s'acquittant des contributions dues en vertu de la convention intercantonale sur la HES-SO.
+
+<sup>2</sup> Demeurent réservées les règles particulières applicables à la prise en charge du montant des charges non couvertes par les revenus et des investissements de la HE-ARC selon l'article 47.
+
+###### Art. 46 Répartition de la contribution payée à la HES-SO
+
+<sup>1</sup> La contribution payée à la HES-SO par les cantons signataires pour les étudiant-e-s envoyé-e-s et accueilli-e-s est répartie sur la base définie dans la convention intercantonale sur la HES-SO. La répartition de cette contribution entre les cantons signataires peut faire l'objet d'un règlement particulier intégré au contrat de prestations quadriennal.
+
+<sup>2</sup> Le droit de codécision des cantons signataires dans la convention HES-SO est réparti entre les cantons signataires en parts égales.
+
+###### Art. 47 Répartition de la contribution complémentaire payée à la HE-Arc et des charges d'infrastructure
+
+<sup>1</sup> Si nécessaire, une contribution complémentaire est payée directement à la HE-ARC par les cantons signataires afin de financer les éventuels excédents de charges.
+
+<sup>2</sup> La clé de répartition est fixée de la manière suivante : 60 % pour le Canton de Neuchâtel, 20 % pour le Canton du Jura et 20 % pour le Canton de Berne.
+
+###### Art. 48 Excédent positif
+
+<sup>1</sup> En cas d'excédent positif, le Comité stratégique peut en tout ou partie :
+
+- a) l'affecter à un fonds visant à compenser les fluctuations d'étudiant-e-s lors d'un exercice postérieur ou à un fonds destiné à financer des investissements d'équipements ou d'infrastructure ou tout autre projet de développement de la HE-ARC; et/ou
+- b) le restituer aux cantons signataires proportionnellement à leur contribution financière durant l'exercice concerné.
+
+<sup>2</sup> Les modalités d'affectation sont déterminées par le Comité stratégique.
+
+###### Art. 49 Allocation de ressources directes
+
+Le Comité stratégique peut également décider d'allouer des ressources directes à la HE-ARC pour la recherche et le développement ainsi que pour développer et gérer des prestations de services contribuant au rayonnement régional de cette dernière.
+
+## SECTION 2 : Principes applicables à la gestion financière de la HE-ARC
+
+###### Art. 50 Gestion financière et autonomie comptable
+
+La gestion financière de la HE-ARC est assurée par un système financier et comptable unifié et selon des procédures communes, transparentes, efficaces et efficientes sous réserve de la réglementation prévue par la convention intercantonale sur la HES-SO.
+
+###### Art. 51 Ressources de la HE-Arc
+
+Les ressources de la HE-ARC sont les suivantes :
+
+Sommes perçues directement :
+
+- a) les taxes d'études et contributions aux frais d'études payées par les étudiant-e-s;
+- b) revenus des travaux de recherche et autres prestations à des tiers privés ou publics;
+- c) les dons et legs;
+- d) les autres recettes, telles que les produits de mécénat et de parrainage régis par un règlement de la Direction générale, en faveur de la HE-ARC.
+
+Somme provenant de la HES-SO :
+
+- a) montants liés au nombre d'étudiant-e-s, différencié selon les filières d'études et les cycles de formation; autres montants liés aux missions HES.
+
+Sommes provenant du canton / région de la HE-ARC :
+
+- a) les cantons / régions financent directement la HE-ARC si celle-ci ne couvre pas ses charges avec les produits / revenus en raison des Conditions Locales Particulières;
+- b) les cantons / régions financent directement la HE-ARC pour les activités de recherche et autres missions relevant de la stratégie cantonale.
+
+## SECTION 3 : Biens immobiliers et investissements
+
+###### Art. 52
+
+<sup>1</sup> Les droits de propriété des bâtiments ne sont pas modifiés par la présente convention. Elle n'exclut pas que la HE-ARC acquière des immeubles en propriété.
+
+<sup>2</sup> La HE-ARC est propriétaire de ses équipements et les investissements les concernant sont à sa charge. Les investissements immobiliers peuvent être à la charge de la HE-ARC pour les immeubles dont elle est propriétaire.
+
+<sup>3</sup> Les modalités de financement et d'amortissements sont déterminées par le Comité stratégique.
+
+# CHAPITRE XI : Contentieux
+
+## SECTION 1 : Contentieux concernant les étudiant-e-s
+
+###### Art. 53
+
+<sup>1</sup> Les décisions de la HE-ARC concernant les candidat-e-s et les étudiant-e-s sont sujettes à réclamation. C'est une condition préalable à la procédure de recours prévue à l'alinéa 3.
+
+<sup>2</sup> La réclamation motivée est adressée par écrit à l'autorité qui l'a rendue dans les trente jours dès sa notification. La procédure de réclamation est gratuite. Au surplus, la procédure administrative neuchâteloise est applicable par analogie.
+
+<sup>3</sup> Les candidat-e-s, ainsi que les étudiant-e-s HES-SO peuvent recourir, en première instance, auprès de la Commission de recours HE-ARC. La procédure administrative neuchâteloise est applicable pour la procédure de recours devant la Commission de recours HE-ARC.
+
+<sup>4</sup> Les candidat-e-s ainsi que les étudiant-e-s HES-SO peuvent attaquer en deuxième instance les décisions rendues par la Commission de recours HE-Arc auprès de la Commission de recours prévue par la convention intercantonale sur la HES-SO.
+
+## SECTION 2 : Contentieux concernant les rapports de travail
+
+###### Art. 54 Autorité de première instance
+
+<sup>1</sup> Les litiges qui opposent les membres du personnel à la HE-ARC en tant qu'employeur sont traités en premier lieu par la Commission de recours HE-ARC.
+
+<sup>2</sup> La procédure administrative neuchâteloise est applicable.
+
+###### Art. 55 Autorité de recours
+
+<sup>1</sup> Un recours peut être interjeté contre les décisions de la Commission de recours HE-ARC auprès de la Cour de droit public du Tribunal cantonal.
+
+<sup>2</sup> La procédure administrative neuchâteloise est applicable.
+
+## SECTION 3 : Commission de recours HE-ARC
+
+###### Art. 56 Composition
+
+<sup>1</sup> La commission de recours HE-ARC est composée de trois membres titulaires issus des trois cantons signataires et de deux membres suppléants nommés par le Comité stratégique.
+
+<sup>2</sup> La Commission se constitue elle-même. Elle désigne sa présidente ou son président et sa vice-présidente ou son vice-président. Elles ou ils doivent disposer d'une formation juridique.
+
+<sup>3</sup> La période de fonctionnement, renouvelable, est de quatre ans.
+
+<sup>4</sup> Le Comité stratégique nomme également un greffier ou une greffière, ainsi que son suppléant ou sa suppléante.
+
+###### Art. 57 Siège
+
+Le siège de la Commission de recours HE-ARC est au siège de la HE-ARC.
+
+###### Art. 58 Fonctionnement
+
+Sous réserve de la procédure administrative neuchâteloise, le Comité stratégique fixe par règlement le fonctionnement de la Commission de recours HE-ARC.
+
+# CHAPITRE XII : Arbitrage
+
+###### Art. 59
+
+<sup>1</sup> Les cantons signataires soumettent leurs litiges découlant de l'interprétation et de l'application de la présente convention à l'arbitrage d'un tribunal formé de trois arbitres, pour autant qu'ils n'aient pas réussi à résoudre leur différend par voie de conciliation.
+
+<sup>2</sup> Chaque partie désigne un arbitre. Les deux arbitres choisissent le troisième qui préside le Tribunal. Il ou elle doit être juriste.
+
+<sup>3</sup> En cas de désaccord entre les parties, la présidente ou le président du Tribunal arbitral est désigné-e par la présidente ou le président du Tribunal administratif du Canton de Neuchâtel.
+
+<sup>4</sup> Le Tribunal arbitral peut statuer selon l'équité à défaut d'une base légale ou d'une règle de jurisprudence applicable.
+
+<sup>5</sup> Le Tribunal arbitral applique la procédure administrative neuchâteloise, sous réserve des dispositions impératives du Concordat du 27 août 1969 sur l'arbitrage. Il peut proposer une convention d'arbitrage aux parties.
+
+<sup>6</sup> Les cantons signataires sont liés par la décision motivée rendue par le Tribunal arbitral.
+
+# CHAPITRE XIII : Durée, évaluation, dénonciation
+
+## SECTION 1 : Durée
+
+###### Art. 60
+
+La durée de la présente convention est indéterminée.
+
+## SECTION 2 : Évaluation
+
+###### Art. 61
+
+<sup>1</sup> Le Comité stratégique invitera la Direction générale à procéder à une première évaluation de l'application de la convention dans un délai de quatre ans dès son entrée en vigueur.
+
+<sup>2</sup> Sur la base du rapport d'évaluation, le Comité stratégique invitera, le cas échéant, la Direction générale à prendre les mesures nécessaires dans les douze mois.
+
+<sup>3</sup> Le Comité stratégique veille à la coordination des évaluations avec celles de la HES-SO.
+
+## SECTION 3 : Dénonciation
+
+###### Art. 62 Délai et forme de la dénonciation
+
+Les cantons partenaires peuvent dénoncer la présente convention sur préavis écrit donné quatre ans à l'avance pour le début d'une année académique.
+
+###### Art. 63 Conséquences de la dénonciation
+
+<sup>1</sup> Pendant ce délai, les obligations financières des cantons sont maintenues.
+
+<sup>2</sup> La convention reste en vigueur tant que deux cantons en font partie.
+
+<sup>3</sup> Les étudiant-e-s du canton ayant dénoncé la convention qui ont commencé leurs études avant la dénonciation écrite de la présente convention peuvent les achever conformément à la convention et à ses dispositions d'application.
+
+###### Art. 64 Poursuite des activités
+
+<sup>1</sup> Si la convention est dénoncée par deux cantons au moins, les parties engagent des pourparlers afin de régler la poursuite des activités de la HE-ARC par voie de convention.
+
+<sup>2</sup> En cas d'échec des pourparlers, les cantons signataires désignent la ou le commissaire qui est chargé-e d'assurer la poursuite des activités de la HE-ARC tant que les cantons signataires n'auront pas trouvé une entité reprenant ces activités. En cas de désaccord, la présidente ou le président de la Cour de droit public du Tribunal cantonal désigne la ou le commissaire.
+
+<sup>3</sup> Dans ce cas, les obligations financières des cantons signataires subsistent malgré la dénonciation jusqu'à la reprise des activités de la HE-ARC par une ou plusieurs autres entités.
+
+# CHAPITRE XIV : Dispositions transitoires et finales
+
+###### Art. 65 Reprise de la législation d'exécution
+
+<sup>1</sup> La législation d'exécution de la convention du 14 octobre 2003 concernant la Haute école ARC Berne-Jura-Neuchâtel est intégralement reprise.
+
+<sup>2</sup> Il en va de même des engagements, droits et obligations contractés sous l'empire de ladite convention.
+
+<sup>3</sup> La législation d'exécution sera adaptée si nécessaire dans un délai de trois ans après l'entrée en vigueur de la convention par les organes compétents selon la présente convention.
+
+###### Art. 66 Adaptation des législations cantonales
+
+Les cantons signataires disposent d'un délai de deux ans dès l'entrée en vigueur de la présente convention pour adapter si nécessaire leur législation.
+
+###### Art. 67 Résiliation de la convention intercantonale antérieure
+
+L'approbation de la présente convention par le Comité stratégique vaut, le cas échéant, dénonciation de la convention du 14 mars 2003 concernant la Haute école ARC Berne-Jura-Neuchâtel.
+
+###### Art. 68 Entrée en vigueur
+
+La présente convention entrera en vigueur après son adoption par l'ensemble des cantons signataires à la date fixée par le Comité stratégique.
+
+Suivent les signatures
+
+[^1]: RSJU 414.71
+[^2]: RSJU 101
+[^3]: RSJU 111.1
+[^4]: 1er janvier 2013
+[^5]: RS 101
+[^6]: RS 414.71
+[^7]: RSJU 111.190
