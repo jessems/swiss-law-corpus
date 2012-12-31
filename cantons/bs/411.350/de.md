@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.350"
 title: "Verordnung für die Schulleitungen der Volksschulen"
 lang: "de"
-version: "2012-08-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.350/versions/2199/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.350/versions/2567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4701"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung für die Schulleitungen der Volksschulen
 
-Vom 26. Juni 2012 (Stand 13. August 2012)
+Vom 26. Juni 2012 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -212,7 +212,7 @@ beschliesst:
 - i) Sie entscheidet auf Antrag des Lehrpersonenteams über Massnahmen zum Nachteilsausgleich.
 - j) Sie ist zuständig für die Beurlaubung und die Dispensation von Schülerinnen und Schülern gemäss § 66 des Schulgesetzes und den Bestimmungen der Schulordnung.
 - k) Sie ist Disziplinarinstanz für Schülerinnen und Schüler und verhängt Sanktionen gemäss § 58 lit. b, c, d und e der Schulordnung. Sie kann zudem Schülerinnen und Schüler von fakultativen Fächern ausschliessen (§ 39 Schulordnung) oder nach der Bestimmung von § 60 Schulordnung ein Schulausschlussverfahren einleiten.
-- l) Sie meldet der Vormundschaftsbehörde Gefährdungen der Entwicklung von Schülerinnen und Schülern.
+- l) \* Sie meldet Gefährdungen der Entwicklung von Schülerinnen und Schülern der Kindes- und Erwachsenenschutzbehörde (KESB) oder gestützt auf § 8 Abs. 2 der Verordnung zum Kindes- und Erwachsenenschutzgesetz dem Kinder- und Jugenddienst (KJD), wenn eine Hilfestellung auf freiwilliger Basis erbracht werden kann.
 - m) Sie übernimmt die in der Schullaufbahnverordnung festgelegten Aufgaben für die Beurteilung und die Laufbahnentscheide der Schülerinnen und Schüler.
 - n) Sie bewilligt die von Lehrpersonen durchgeführten Anlässe wie Ausflüge, Exkursionen, Lager oder Sportveranstaltungen.
 - o) Sie kann schulinterne Anlässe für obligatorisch erklären.
@@ -292,11 +292,13 @@ KB 30.06.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 26.06.2012 | 13.08.2012 | Erlass | Erstfassung | KB 30.06.2012 |
+| 16.04.2013 | 01.01.2013 | § 16 Abs. 2, lit. l) | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.2012 | 13.08.2012 | Erstfassung | KB 30.06.2012 |
+| § 16 Abs. 2, lit. l) | 16.04.2013 | 01.01.2013 | geändert | - |
 
 [^1]: SG 410.100.
