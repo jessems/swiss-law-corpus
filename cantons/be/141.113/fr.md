@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128825/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/128831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -101,10 +101,10 @@ Personnes à inscrire
 
 ils ont atteint l'âge de voter et ont leur domicile politique dans la commune: [Teneur du 23. 10. 2002]
 1. en tant qu'ayants droit au vote en matière fédérale et en matière cantonale, tous les citoyens et
-citoyennes suisses qui ne sont pas interdits pour cause de maladie mentale ou de faiblesse
-d'esprit (art. 369 CCS [RS 210]) et qui ont leur domicile politique dans le canton de Berne, ainsi
-que les Suisses et les Suissesses de l'étranger qui ont désigné la commune comme commune
-de vote; [Teneur du 23. 10. 2002]
+citoyennes suisses qui ne sont pas protégés, en raison d'une incapacité durable de
+discernement, par une curatelle de portée générale ou par un mandat pour cause d'inaptitude et
+qui ont leur domicile politique dans le canton de Berne, ainsi que les Suisses et les Suissesses
+de l'étranger qui ont désigné la commune comme commune de vote; [Teneur du 24. 10. 2012]
 2. en tant qu'ayants droit au vote en matière communale, tous les citoyens et citoyennes suisses
 qui ont le droit de vote en matière cantonale, et qui sont domiciliés depuis trois mois dans la
 commune. [Teneur du 23. 10. 2002]
@@ -124,11 +124,7 @@ Domicile politique
 provisoires, etc.), n'obtient le domicile politique dans cette commune que s'il prouve par écrit qu'il n'est pas
 inscrit dans le registre des électeurs du lieu où est déposé l'acte d'origine.
 
-3 Les interdits ne peuvent se créer un domicile politique différent de leur domicile civil (siège de l'autorité
-
-tutélaire) que s'ils prouvent par écrit qu'ils ne sont pas inscrits dans le registre des électeurs de leur
-domicile civil ni dans le registre des électeurs du lieu où leur acte d'origine est déposé. [Teneur du 23. 10.
-2002]
+3 ... [Abrogé le 24. 10. 2012]
 4 Les prescriptions concernant les droits politiques des Suisses de l'étranger sont réservées. [Ancien
 
 alinéa 3]
@@ -218,8 +214,8 @@ requêtes déposées. Il leur octroie un délai de dix jours pour le dépôt d'u
 3 Avant une votation ou une élection, le délai de réponse peut être réduit de façon appropriée. Il ne doit
 
 toutefois pas être inférieur à trois jours.
-
 Art. 17
+
 Décision
 1 Le service chargé de la tenue du registre des électeurs statue sur la requête et donne connaissance de
 
@@ -289,8 +285,8 @@ Bourgeoisies dans les communes mixtes
 En application de la présente ordonnance et par analogie, les communes mixtes établissent une liste de
 leurs ayants droit au vote en matière bourgeoisiale (art. 121 [Teneur du 23. 10. 2002] de la loi sur les
 communes [RSB 170.11]).
-
 Art. 23
+
 Communes bourgeoises et corporations bourgeoises
 Les prescriptions de la présente ordonnance sont applicables par analogie à l'établissement et à la tenue
 des registres des électeurs des communes bourgeoises et des corporations bourgeoises.
@@ -337,3 +333,5 @@ Dispositions transitoires
 à 1.6.10 de l'annexe 1 de l'OReg ne s'applique qu'à partir du 1er janvier 2011.
 2. Les communes mettent en œuvre l'article 14, lettre h de l'ordonnance concernant le registre des
 électeurs jusqu'au 30 novembre 2011 au plus tard.
+24.10.2012 O
+ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
