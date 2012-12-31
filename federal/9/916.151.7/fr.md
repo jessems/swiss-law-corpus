@@ -4,8 +4,8 @@ sr: "916.151.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/79"
 title: "Ordonnance de l'OFAG du 17 janvier 2007 concernant la liste des cépages admis à la certification et à la production de matériel standard et l'assortiment des cépages (Ordonnance sur les cépages)"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20110601-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/79/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-79-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant la liste des cépages admis à la certification
 et à la production de matériel standard
 et l’assortiment des cépages
 (Ordonnance sur les cépages)
-du 17 janvier 2007 (Etat le 1er juin 2011)
+du 17 janvier 2007 (Etat le 1er janvier 2013)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 9, al. 3, de l’ordonnance du 7 décembre 1998 sur les semences1,
@@ -62,7 +62,7 @@ RS 916.151
 2
 RS 916.140
 3
-Nouvelle teneur de la phrase selon le ch. I de l'O de l'OFAG du 3 déc. 2008, en vigueur
+Nouvelle teneur de la phrase selon le ch. I de l’O de l’OFAG du 3 déc. 2008, en vigueur
 depuis le 1er janv. 2009 (RO 2008 6151).
 
 1
@@ -310,8 +310,26 @@ Rheinriesling B
 
 Savagnin blanc B
 Solaris B
+Sylvaner B
 
+7
+
+Admission provisoire selon art. 9, al. 6, de
+l’ordonnance du DEFR7 du 2 novembre 2006 sur les
+plants de vigne (RS 916.151.3)
 Ermitage/Hermitage/Marsanne blanche
+
+ENTAV 181
+RAC 19
+RAC 20
+RAC 21
+RMW 97-34
+
+Pinot noir N
+
+Pinotage N
+
+Synonyme/Remarques
 
 Rivaner
 
@@ -331,39 +349,36 @@ Weisser Riesling
 Heida/Païen/Weisser Traminer
 
 FR 240-75
-
-Sylvaner B
-RAC 39
-Syrah N
-
-Admission provisoire selon art. 9, al. 6, de
-l’ordonnance du DFE du 2 novembre 2006 sur les
-plants de vigne (RS 916.151.3)
-
-ENTAV 181
-RAC 19
-RAC 20
-RAC 21
-RMW 97-34
-
-Pinot noir N
-
-Pinotage N
-
-Synonyme/Remarques
-
 Gros Rhin/Grüner Sylvaner /
 Johannisberg/Rhin/Sylvaner
 
-ENTAV 470
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 5
 
 916.151.7
 
+Variété
+
 Agriculture
 
-Annexe 27
+Clone
+
+RAC 39
+Syrah N
+
+6
+
+ENTAV 470
+
+Synonyme/Remarques
+
+916.151.7
+
+Ordonnance sur les cépages
+
+Annexe 28
 (art. 2)
 
 Liste des variétés admises à la production de matériel standard
@@ -416,9 +431,7 @@ Isabella N
 Kerner B
 Königliche Magdalenen B
 Lafnetscha B
-7
-
-6
+8
 
 Synonyme
 
@@ -434,12 +447,14 @@ Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
 Gwäss
 
-Nouvelle teneur selon le ch. II de l'O de l'OFAG du 6 mai 2011, en vigueur depuis le
+Nouvelle teneur selon le ch. II de l’O de l’OFAG du 6 mai 2011, en vigueur depuis le
 1er juin 2011 (RO 2011 2169).
+
+7
 
 916.151.7
 
-Ordonnance sur les cépages
+Agriculture
 
 Variété
 
@@ -488,6 +503,8 @@ Zweigelt N
 
 Blauer Lemberger/Blaufränkisch/Lemberger
 
+8
+
 Muscat blanc/Muscat en Valais
 Moscato giallo/Muscat en Valais
 
@@ -502,13 +519,11 @@ Blauer Trollinger/Schiava/Vernatsch
 Petit Viognier/Vionnier
 Zweigeltrebe
 
-7
-
 916.151.7
 
-Agriculture
+Ordonnance sur les cépages
 
-Annexe 38
+Annexe 39
 (art. 3)
 
 Assortiment des cépages
@@ -624,9 +639,15 @@ Freisa
 Gamaret
 Gamay
 
-8
+9
 
-Nouvelle teneur selon le ch. II de l'O de l'OFAG du 3 déc. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. II de l’O de l’OFAG du 3 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6151).
 
-8
+9
+
+916.151.7
+
+10
+
+Agriculture
