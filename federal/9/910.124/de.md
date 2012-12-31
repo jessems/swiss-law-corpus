@@ -4,12 +4,12 @@ sr: "910.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/350"
 title: "Verordnung des WBF vom 11. Juni 1999 über die Mindestanforderungen an die Kontrolle der geschützten Ursprungsbezeichnungen und geografischen Angaben (Verordnung über die Kontrolle der GUB und GGA)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/350/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-350-20080101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/350/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-350-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des WBF
 über die Mindestanforderungen an die Kontrolle
 der geschützten Ursprungsbezeichnungen und
 geografischen Angaben
@@ -17,10 +17,10 @@ geografischen Angaben
 910.124
 
 (Verordnung über die Kontrolle der GUB und GGA)
-vom 11. Juni 1999 (Stand am 1. Januar 2008)
+vom 11. Juni 1999 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 18 Absatz 2 der GUB/GGA-Verordnung vom 28. Mai 19971,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
+gestützt auf Artikel 18 Absatz 2 der GUB/GGA-Verordnung vom 28. Mai 19972,
 verordnet:
 Art. 1
 
@@ -61,14 +61,14 @@ statistisch repräsentativen Stichprobe durchgeführt.
 3 Bei den geschützten geografischen Angaben (GGA) wird der Test des Endprodukts
 
 jährlich anhand einer statistisch repräsentativen Stichprobe der Unternehmen durchgeführt. Bei den geschützten Ursprungsbezeichnungen (GUB) wird er mindestens
-einmal jährlich in jedem Produktions-, Verarbeitungs- oder Veredelungsunternehmen durchgeführt, welches das Endprodukt in Verkehr bringt. Wenn ein Unternehmen die Produktion mehrerer Akteure in Verkehr bringt, wird der Test des Endprodukts an einer Probe der Warenlose jedes einzelnen Akteurs vorgenommen.2
+einmal jährlich in jedem Produktions-, Verarbeitungs- oder Veredelungsunternehmen durchgeführt, welches das Endprodukt in Verkehr bringt. Wenn ein Unterneh-
 
 AS 1999 2214
 1
-SR 910.12
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
-Fassung gemäss Ziff. I der V des EVD vom 16. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6115).
+SR 910.12
 
 1
 
@@ -76,6 +76,7 @@ Fassung gemäss Ziff. I der V des EVD vom 16. Nov. 2007, in Kraft seit 1. Jan. 2
 
 Landwirtschaft
 
+men die Produktion mehrerer Akteure in Verkehr bringt, wird der Test des Endprodukts an einer Probe der Warenlose jedes einzelnen Akteurs vorgenommen.3
 4 Unternehmen,
 
 welche Unregelmässigkeiten aufweisen, werden einer systematischen Nachkontrolle unterworfen.
@@ -109,8 +110,8 @@ Test des Endproduktes
 organoleptische Prüfung.
 2 Die organoleptische Prüfung dient dazu, die Übereinstimmung der Produkte mit
 
-der sensorischen Beschreibung im Pflichtenheft zu überprüfen.3
-3 ...4
+der sensorischen Beschreibung im Pflichtenheft zu überprüfen.4
+3 ...5
 4 Die Probenahme erfolgt unter der Verantwortung der Zertifizierungsstelle. Die
 
 organoleptische Prüfung wird durch die gesuchstellende Gruppierung, unter Verantwortung der Zertifizierungsstelle, durchgeführt.
@@ -120,16 +121,27 @@ Berichterstattung
 
 Die Zertifizierungsstelle liefert dem Bundesamt für Landwirtschaft jährlich für jede
 geschützte Bezeichnung einen Bericht, welcher folgende Angaben enthält:
+a.
 
 3
 4
+5
 
 2
 
-a.
-
 die Liste der kontrollierten Unternehmen, aufgegliedert nach den Kategorien
 «Produktion», «Verarbeitung» und «Veredelung»;
+
+Fassung gemäss Ziff. I der V des WBF vom 16. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6115).
+Fassung gemäss Ziff. I der V des WBF vom 16. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6115).
+Aufgehoben durch Ziff. I der V des WBF vom 16. Nov. 2007, mit Wirkung seit 1. Jan.
+2008 (AS 2007 6115).
+
+Verordnung über die Kontrolle der GUB und GGA
+
+910.124
 
 b.
 
@@ -139,16 +151,7 @@ c.
 
 die Anzahl und die Art der getroffenen Korrekturmassnahmen und der Entzüge von Zertifikaten für jede geschützte Bezeichnung.
 
-Fassung gemäss Ziff. I der V des EVD vom 16. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6115).
-Aufgehoben durch Ziff. I der V des EVD vom 16. Nov. 2007, mit Wirkung seit 1. Jan.
-2008 (AS 2007 6115).
-
-Verordnung über die Kontrolle der GUB und GGA
-
 Art. 7
-
-910.124
 
 Zugang zu Unternehmen und Unterlagen
 

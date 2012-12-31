@@ -4,12 +4,12 @@ sr: "910.124"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/350"
 title: "Ordinanza del DEFR dell' 11 giugno 1999 sulle esigenze minime relative al controllo delle denominazioni di origine e delle indicazioni geografiche protette (Ordinanza sul controllo delle DOP e delle IGP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/350/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-350-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/350/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-350-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DFE
+Ordinanza del DEFR
 sulle esigenze minime relative al controllo
 delle denominazioni di origine e delle indicazioni
 geografiche protette
@@ -17,10 +17,10 @@ geografiche protette
 910.124
 
 (Ordinanza sul controllo delle DOP e delle IGP)
-dell’11 giugno 1999 (Stato 1° gennaio 2008)
+dell’11 giugno 1999 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
-visto l’articolo 18 capoverso 2 dell’ordinanza DOP/IGP del 28 maggio 19971,
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
+visto l’articolo 18 capoverso 2 dell’ordinanza DOP/IGP del 28 maggio 19972,
 ordina:
 Art. 1
 
@@ -62,23 +62,27 @@ campione rappresentativo delle imprese.
 3 Per le indicazioni geografiche protette (IGP), il test del prodotto finale è eseguito
 ogni anno su un campione rappresentativo delle imprese. Per le denominazioni di
 origine protette (DOP), il test è eseguito almeno una volta all’anno per ogni impresa
-di produzione, di trasformazione o di elaborazione che mette in commercio il prodotto finale. Se un’impresa mette in commercio la produzione di diversi attori, il test
-del prodotto finale è eseguito sui lotti di ogni singolo attore.2
-4 Se si constata un’irregolarità, l’impresa è ricontrollata sistematicamente.
+di produzione, di trasformazione o di elaborazione che mette in commercio il pro-
 
 RU 1999 2214
 1
-RS 910.12
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
-Nuovo testo giusta il n. I dell’O del DFE del 16 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6115).
+RS 910.12
 
 1
 
 910.124
-Art. 3
 
 Agricoltura
+
+dotto finale. Se un’impresa mette in commercio la produzione di diversi attori, il test
+del prodotto finale è eseguito sui lotti di ogni singolo attore.3
+4 Se si constata un’irregolarità, l’impresa è ricontrollata sistematicamente.
+
+Art. 3
 
 Esigenze strutturali ed esigenze relative al processo
 
@@ -109,8 +113,8 @@ Test del prodotto finale
 nolettico.
 2 L’esame organolettico serve a verificare la conformità del prodotto alla descrizione
 
-sensoriale che figura nell’elenco degli obblighi.3
-3 ...4
+sensoriale che figura nell’elenco degli obblighi.4
+3 ...5
 4 Il prelievo di campioni avviene sotto la responsabilità dell’organismo di certifica-
 
 zione. L’esame organolettico è eseguito dal raggruppamento richiedente sotto la
@@ -120,6 +124,13 @@ Art. 6
 Rapporto
 
 L’organismo di certificazione fornisce annualmente all’Ufficio federale dell’agricoltura un rapporto per ogni denominazione protetta nel quale figurano:
+
+3
+4
+5
+
+2
+
 a.
 
 la lista delle imprese controllate, suddivise nelle categorie «produzione»,
@@ -133,34 +144,32 @@ c.
 
 il numero e il genere dei provvedimenti correttivi e dei ritiri di certificati per
 ogni denominazione protetta.
+Nuovo testo giusta il n. I dell’O del DEFR del 16 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6115).
+Nuovo testo giusta il n. I dell’O del DEFR del 16 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6115).
+Abrogato dal n. I dell’O del DEFR del 16 nov. 2007, con effetto dal 1° gen. 2008
+(RU 2007 6115).
+
+O sul controllo delle DOP e delle IGP
 
 Art. 7
+
+910.124
 
 Accesso alle imprese e ai documenti
 
 L’organismo di certificazione provvede affinché gli sia garantito:
 a.
 
-3
-4
-
-2
-
 l’accesso in qualsiasi momento alle imprese;
 
-Nuovo testo giusta il n. I dell’O del DFE del 16 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6115).
-Abrogato dal n. I dell’O del DFE del 16 nov. 2007, con effetto dal 1° gen. 2008
-(RU 2007 6115).
-
-O sul controllo delle DOP e delle IGP
-
 b.
-Art. 8
-
-910.124
 
 la consultazione di tutta la documentazione utile ai fini della certificazione.
+
+Art. 8
+
 Manuale di controllo
 
 1 L’organismo o gli organismi di certificazione, in collaborazione con
