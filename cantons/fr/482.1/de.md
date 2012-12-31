@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.1"
 title: "Gesetz über den Schutz der Kulturgüter"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/27476/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27479/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5907"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Gesetz
 vom 7. November 1991
 
 über den Schutz der Kulturgüter
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Gesetz vom 24. Mai 1991 über die kulturellen
 Angelegenheiten;
@@ -48,21 +47,19 @@ Zeuge der geistigen Tätigkeit, des Kunstschaffens oder des
 gesellschaftlichen Lebens von Bedeutung ist.
 2 Der Ausdruck unbewegliches Objekt bezeichnet eine Baute, eine bebaute
 Stätte oder eine historische oder archäologische Stätte.
-
 1
 
 Kulturgüterschutz – G
 
 482.1
 
-3 Der
-
-Ausdruck bewegliches Objekt bezeichnet eine bewegliche Sache
+Der Ausdruck bewegliches Objekt bezeichnet eine bewegliche Sache
 irgendwelcher Art.
+
+3
+
 Art. 4
-
 c) Geschütztes Kulturgut
-
 Der Ausdruck geschütztes Kulturgut bezeichnet ein Kulturgut, das gemäss
 diesem Gesetz oder der Gesetzgebung über die Raumplanung und die
 Baupolizei unter Schutz gestellt ist.
@@ -77,7 +74,9 @@ b) Subsidiarität
 Die Gemeinde und der Staat nehmen eine subsidiäre Verantwortung wahr,
 soweit es das öffentliche Interesse erfordert.
 Art. 7
+
 c) Gesetzmässigkeit
+
 Jede Eigentumsbeschränkung bedarf einer gesetzlichen Grundlage.
 Art. 8
 
@@ -92,9 +91,7 @@ Ausgenommen bei dringlichen Massnahmen muss der Eigentümer
 informiert und angehört werden, bevor ihm gegenüber eine Massnahme
 getroffen wird, die eine Beschränkung seines Eigentums beinhaltet.
 Art. 10
-
 f) Entschädigung
-
 Bei Enteignung und bei Eigentumsbeschränkungen, die einer Enteignung
 gleichkommen, ist eine gerechte und vollständige Entschädigung zu leisten.
 2. KAPITEL
@@ -116,8 +113,11 @@ Kulturgüterschutz – G
 durch Veröffentlichungen und durch die Erstellung und Nachführung einer
 Dokumentation zum kulturellen Erbe des Kantons Freiburg.
 2 Er kann Personen, welche die gleichen Ziele verfolgen, unterstützen.
-3 Er fördert und unterstützt die berufliche Grundausbildung und
+
+Er fördert und unterstützt die berufliche Grundausbildung und
 Weiterbildung in den Berufen des Kulturgüterschutzes.
+3
+
 Art. 12
 
 Beratung
@@ -136,12 +136,9 @@ anderer Personen sind.
 Arbeiten nicht vorschriftsgemäss ausgeführt werden; sie kann verweigert
 oder gekürzt werden, wenn die Finanzierung der Arbeiten leicht mit andern
 Beiträgen sichergestellt werden kann.
+
 Art. 14
-
 b) Form
-
-1
-
 Die Beteiligung des Staates erfolgt in Form von Subventionen.
 Ausnahmsweise kann sie auch in der Garantie eines Darlehens oder in der
 vollständigen oder teilweisen Übernahme der Zinsen und Kosten eines
@@ -152,6 +149,8 @@ Umstände dies rechtfertigen.
 3 Der Entscheid über die Subventionsgewährung kann auf der Grundlage
 von mehrjährigen Verpflichtungskrediten gemäss der Gesetzgebung über
 die Subventionen getroffen werden.
+1
+
 Art. 15
 
 c) Bedingungen und Auflagen
@@ -167,14 +166,11 @@ Subvention durch die Gemeinde oder Dritte abhängig gemacht werden.
 
 Kulturgüterschutz – G
 
-Art. 16
-
 482.1
 
+Art. 16
 d) Betrag
-
 1 Der Betrag der finanziellen Unterstützung bestimmt sich nach der Natur
-
 der Arbeiten; zu berücksichtigen sind namentlich:
 a) der Wert des Objektes als Kulturgut;
 b) die Kosten der Erhaltung oder der Restauration der charakteristischen
@@ -182,6 +178,7 @@ Elemente, die dem Objekt seinen Wert als Kulturgut verleihen;
 c) die Bedeutung der Stätte und die Lage des Objektes innerhalb der
 Stätte.
 2 Des Weiteren können berücksichtigt werden:
+
 a) die finanziellen Auswirkungen der auferlegten Schutzmassnahmen,
 Bedingungen und Auflagen;
 b) die von Dritten erbrachte finanzielle Unterstützung;
@@ -196,15 +193,17 @@ Art. 17
 
 e) Rückerstattung
 
-1
-
 Ausser in den ordentlichen Fällen des Widerrufs eines
 Subventionsentscheides verlangt der Staat dann eine teilweise oder
 vollständige Rückerstattung der gewährten Unterstützung, wenn der
 Eigentümer sein Gut innerhalb von zehn Jahren seit der Vorlegung der
 Schlussrechnung veräussert und einen steuerbaren Gewinn erzielt; der
 rückzuerstattende Betrag nimmt von Jahr zu Jahr ab.
+
+1
+
 2 Die Einzelheiten der Rückerstattung werden im Reglement festgelegt.
+
 Art. 18
 
 f) Zuständigkeit
@@ -214,6 +213,7 @@ f) Zuständigkeit
 den Staat liegt in der Zuständigkeit des Staatsrates, wenn die Ausgabe
 einen im Reglement bestimmten Betrag übersteigt; andernfalls entscheidet
 die Direktion, die für die Kultur zuständig ist 1) (die Direktion).
+
 2 Der Entscheid wird auf Antrag der Kulturgüterkommission getroffen.
 1) Heute: Direktion für Erziehung, Kultur und Sport.
 
@@ -228,7 +228,9 @@ Schutzmassnahmen
 1. ABSCHNITT
 Unterschutzstellung
 Art. 19
+
 Objekte
+
 Unter Schutz gestellt werden können:
 a) die unbeweglichen Kulturgüter sowie die Bestandteile und das Zubehör
 von unbeweglichen Objekten, soweit diese selber von Interesse sind;
@@ -246,12 +248,9 @@ Die unbeweglichen Kulturgüter werden mit den Mitteln und gemäss den
 Verfahren, die in der Raumplanungs- und Baugesetzgebung vorgesehen
 sind, unter Schutz gestellt.
 Art. 21
-
 b) Bewegliche Kulturgüter
-
-1
-
-Die Unterschutzstellung beweglicher Kulturgüter fällt in den
+1 Die
+Unterschutzstellung beweglicher Kulturgüter fällt in den
 Regelungsbereich des vorliegenden Gesetzes und obliegt dem Staat.
 2 Die beweglichen Kulturgüter werden gemäss dem vom Staatsrat
 vorgesehenen Verfahren unter Schutz gestellt. Der Staatsrat kann vorsehen,
@@ -269,6 +268,7 @@ Umfang des Schutzes
 
 eines Kulturgutes auf das Objekt in seiner Gesamtheit, das heisst bei
 unbeweglichen Objekten auf die äusseren und inneren Strukturen und
+
 5
 
 Kulturgüterschutz – G
@@ -305,7 +305,7 @@ vorgenommen werden.
 vorgesehenen Wirkungen vorbehalten.
 Art. 24
 b) Veräusserung geschützter beweglicher Kulturgüter
-juristischen Personen des öffentlichen Rechts, einschliesslich der
+1 Die juristischen Personen des öffentlichen Rechts, einschliesslich der
 juristischen Personen des Kirchenrechts, können bewegliche Kulturgüter,
 die unter Schutz stehen, nicht ohne Bewilligung der Direktion veräussern;
 die Direktion entscheidet auf Antrag der Kulturgüterkommission.
@@ -315,7 +315,6 @@ Kulturgut eng mit der Geschichte und der Identität seines Eigentümers
 verbunden ist oder wenn die Veräusserung aus anderen Gründen mit dem
 Kulturgüterschutz nicht vereinbar erscheint.
 3 Die Bewilligung kann mit Bedingungen oder Auflagen verbunden werden.
-1 Die
 
 6
 
@@ -341,8 +340,11 @@ ausüben.
 2 Für Kulturgüter, die zum religiösen Erbe gehören, kann das Vorkaufsrecht
 der Pfarrei (Kirchgemeinde) abgetreten werden.
 Art. 26
+
 b) Frist
+
 1 Die Frist zur Ausübung des Vorkaufsrechts beträgt drei Monate vom Tage
+
 an gerechnet, an dem der Staat oder die Gemeinde vom Verkauf Kenntnis
 erhalten hat. Das Recht erlischt mit dem Ablauf von fünf Jahren nach der
 Veräusserung.
@@ -356,6 +358,7 @@ von überragender Bedeutung ist, enteignen, um sicherzustellen, dass es:
 a) erhalten bleibt oder restauriert wird;
 b) einem öffentlichen Zweck gewidmet wird.
 2 Im Bedarfsfall können sie unbewegliche Objekte auch enteignen, um:
+
 a) die Gestaltung der Stätte oder der Umgebung eines Kulturgutes
 sicherzustellen;
 b) die Ausstattung oder den Bau von Räumlichkeiten für den Schutz der
@@ -363,6 +366,7 @@ Kulturgüter bei bewaffneten Konflikten und im Krisenfall zu
 gewährleisten.
 3 Die Gemeinde kann ihr Recht als erste ausüben.
 4 Das Gesetz über die Enteignung ist anwendbar.
+
 7
 
 Kulturgüterschutz – G
@@ -394,16 +398,12 @@ Drucker oder Hersteller, der Verleger und der Autor.
 Kontrolle der Restauration und des Handels
 Art. 30
 Kontrolle der Restauration
-Der Staat kann verlangen, dass über die Restaurationsarbeiten an
+1 Der Staat kann verlangen, dass über die Restaurationsarbeiten an
 geschützten Kulturgütern eine Dokumentation erstellt wird.
 2 Er kann die Restauration unter Schutz stehender beweglicher Kulturgüter
 einer Bewilligungspflicht unterstellen.
-1
-
 Art. 31
-
 Kontrolle des Handels
-
 Der Handel mit beweglichen Kulturgütern kann Bedingungen und Auflagen
 unterstellt werden, die zum Schutz der Güter oder zur Unterbindung
 widerrechtlichen Handels erforderlich sind.
@@ -417,7 +417,9 @@ Kulturgüterschutz – G
 4. ABSCHNITT
 Schutz bei bewaffneten Konflikten und im Krisenfall
 Art. 32
+
 Pflichten der Eigentümer und der Besitzer
+
 Der Eigentümer und der Besitzer eines Kulturgutes im Sinne des
 Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten
 Konflikten sind verpflichtet, Massnahmen zu treffen oder zuzulassen, um
@@ -451,21 +453,20 @@ Kulturgüter bei bewaffneten Konflikten und im Krisenfall betraut sind.
 5. ABSCHNITT
 Meldepflicht und vorsorgliche Massnahmen
 Art. 34
+
 Meldepflicht
+
 Wer ein Kulturgut entdeckt, muss dies unverzüglich der zuständigen
 Dienststelle melden.
 9
 
 Kulturgüterschutz – G
 
-Art. 35
-
 482.1
 
+Art. 35
 Vorsorgliche Massnahmen
-
 1 Wenn Gefahr besteht, dass ein Kulturgut Schaden nimmt, verlorengeht
-
 oder ausgeführt wird, wenn es als schutzbedürftig erscheint und noch nicht
 unter Schutz steht oder sich die getroffenen Massnahmen als unzureichend
 erweisen, so trifft die Direktion vorsorgliche Massnahmen wie:
@@ -510,7 +511,6 @@ Kulturgüterschutz – G
 
 das ausschliessliche
 vorbehalten.
-Art. 38
 
 Recht
 
@@ -522,10 +522,9 @@ der
 
 Ergebnisse
 
+Art. 38
 Recht des Staates auf Vornahme von Ausgrabungen
-
 1 Der Staat hat das Recht, die erforderlichen Ausgrabungen vorzunehmen,
-
 wenn noch verborgene Kulturgüter Gefahr laufen, infolge von Bauarbeiten
 oder aus andern Gründen zerstört zu werden oder verlorenzugehen.
 2 Besteht keine solche Gefahr, so können die erforderlichen Ausgrabungen
@@ -542,7 +541,7 @@ archäologischen Objekte fallen in das Eigentum des Staates, mit Ausnahme
 derjenigen, die zur Erhaltung am Ausgrabungsort gelassen werden.
 Art. 40
 Entschädigung und Vergütung
-1 Der Eigentümer wird für den durch die Ausgrabungen verursachten
+Der Eigentümer wird für den durch die Ausgrabungen verursachten
 Sachschaden entschädigt.
 2 Für anderen Schaden hat er Anspruch auf Entschädigung, wenn die
 Möglichkeit der Vornahme einer Ausgrabung nicht vorbehalten worden
@@ -552,15 +551,15 @@ Enteignung gleichkommt.
 Zivilgesetzbuches vorgesehene Vergütung vorbehalten.
 4 Kommt keine Einigung zustande, so werden die Entschädigung und die
 Vergütung vom Enteignungsrichter festgesetzt.
+1
+
 Art. 41
 
 Vorsorgliche Massnahmen
 
 Die vorsorglichen Massnahmen werden durch Artikel 35 geregelt.
 Art. 42
-
 Finanzierung
-
 Die vom Staat vorgenommenen Ausgrabungen werden von ihm finanziert.
 Der Staat kann Dritten, denen eine Bewilligung zur Vornahme von
 Ausgrabungen erteilt worden ist, Subventionen gewähren.
@@ -568,10 +567,11 @@ Art. 43
 
 Verfahren
 
-1
-
 Der Staatsrat erlässt Bestimmungen darüber, wer zuständig ist, über
 archäologische Ausgrabungen zu entscheiden. Zudem erlässt er
+
+1
+
 11
 
 Kulturgüterschutz – G
@@ -596,17 +596,17 @@ Kulturgüter geführt; bei Bedarf können Sonderverzeichnisse für
 eigenständige Kategorien von Kulturgütern erstellt werden.
 Art. 45
 b) Zweck
-1 Das Verzeichnis dient der Information des Eigentümers, der mit dem
+Verzeichnis dient der Information des Eigentümers, der mit dem
 Schutz der Kulturgüter beauftragten Behörden und der Öffentlichkeit.
 2 Das Verzeichnis der unbeweglichen Kulturgüter stellt eine der
 Grundlagen dar, denen die Gemeinden bei der Ausarbeitung und bei der
 Änderung der Ortsplanung Rechnung tragen. Die zuständigen Dienststellen
 der Direktion beraten die Gemeinden bei der Ausarbeitung und bei der
 Änderung der Pläne und der dazugehörenden Reglemente.
+1 Das
+
 Art. 46
-
 c) Verfahren
-
 Das Verzeichnis wird von der Kulturgüterkommission beschlossen und
 regelmässig nachgeführt.
 Art. 47
@@ -614,13 +614,15 @@ Art. 47
 d) Finanzierung
 
 1 Die Kosten für das Verzeichnis werden vom Staat getragen.
-2
 
 Die juristischen Personen des öffentlichen Rechts, einschliesslich
 derjenigen des Kirchenrechts, können durch Verfügung des Staatsrates zur
 Leistung eines Beitrages an die Kosten der Aufnahme der Kulturgüter, die
 in ihrem Eigentum stehen, herangezogen werden; der ihnen auferlegte
 Beitrag kann bis zur Hälfte der tatsächlichen Kosten betragen.
+
+2
+
 Art. 48
 
 Inventar der geschützten Kulturgüter
@@ -633,10 +635,10 @@ Kulturgüterschutz – G
 
 482.1
 
-2
-
 Das Inventar wird von den zuständigen Dienststellen der Direktion
 geführt.
+2
+
 6. KAPITEL
 Verstösse gegen Vorschriften
 Art. 49
@@ -646,11 +648,8 @@ Wiederinstandsetzungspflicht
 Wird ein geschütztes Kulturgut widerrechtlich beschädigt, so ist der
 Eigentümer verpflichtet, es in gehöriger Weise wieder instand zu setzen.
 Art. 50
-
 Ausführung durch den Staat oder einen Dritten
-
 1 Nimmt der Eigentümer eines geschützten Kulturgutes eine ihm aufgrund
-
 des vorliegenden Gesetzes auferlegte Aufgabe nicht wahr, so kann die
 Direktion die geeigneten Massnahmen auf Kosten des Eigentümers von
 einer Dienststelle des Staates oder von einem Dritten ausführen lassen. Die
@@ -660,7 +659,7 @@ gemahnt worden sein, es sei denn, das Kulturgut sei unmittelbar gefährdet.
 3 Werden die Kosten vom Staat vorgeschossen und betreffen die
 Massnahmen ein unbewegliches Objekt, so wird die Forderung des Staates
 gegen den Eigentümer durch ein gesetzliches Grundpfandrecht
-sichergestellt (Art. 324 EGZGB).
+sichergestellt (Art. 73 EGZGB).
 Art. 51
 
 Strafbestimmungen
@@ -672,9 +671,7 @@ Artikel 24, 25, 35 und 37 dieses Gesetzes verstösst.
 2 Die Fälle, in denen der Tatbestand einer schwerwiegenderen
 Rechtsverletzung erfüllt ist, bleiben vorbehalten.
 Art. 52
-
 Einziehung von Gegenständen und Vermögenswerten
-
 Der Artikel 58 des Schweizerischen Strafgesetzbuches über die Einziehung
 von Gegenständen und Vermögenswerten, die widerrechtlich erlangt
 worden sind, ist auf die in Artikel 51 erwähnten Handlungen sinngemäss
@@ -689,10 +686,16 @@ Kulturgüterschutz – G
 7. KAPITEL
 Organisation
 Art. 53
+
 Staatsrat
+
 Der Staatsrat übt die folgenden Befugnisse aus:
 a) Er übt die Oberaufsicht über den Kulturgüterschutz aus.
-b) Er erlässt die Ausführungsbestimmungen, namentlich die
+b) Er
+erlässt
+die
+Ausführungsbestimmungen,
+namentlich die
 Organisations- und die Verfahrensvorschriften.
 c) Er übt die übrigen Befugnisse aus, die ihm durch dieses Gesetz und die
 Ausführungsbestimmungen übertragen werden.
@@ -715,12 +718,8 @@ zugewiesen werden.
 1) Heute: Direktion für Erziehung, Kultur und Sport.
 
 Art. 55
-
 Dienststellen und Institutionen
-
-1
-
-Die Direktion umfasst die für die Ausübung ihrer Befugnisse
+1 Die Direktion umfasst die für die Ausübung ihrer Befugnisse
 erforderlichen Dienststellen.
 2 Die
 kulturellen Institutionen des Staates beteiligen sich am
@@ -733,19 +732,18 @@ a) Zusammensetzung
 1 Die Kulturgüterkommission (die Kommission) besteht aus einem
 Präsidenten, einem Vizepräsidenten und elf bis fünfzehn weiteren
 Mitgliedern, die alle vom Staatsrat ernannt werden.
-
 14
 
 Kulturgüterschutz – G
 
 482.1
 
-2
-
 Die am Kulturgüterschutz interessierten Kreise müssen in der
 Kommission vertreten sein.
 3 Der Direktionsvorsteher oder der von ihm bezeichnete Vertreter kann mit
 beratender Stimme an den Kommissionssitzungen teilnehmen.
+2
+
 Art. 57
 
 b) Organisation
@@ -759,6 +757,7 @@ dringliche Fälle.
 3 Zur Erfüllung besonderer Aufgaben kann der Staatsrat Subkommissionen
 schaffen. Diese werden von einem Kommissionsmitglied präsidiert.
 4 Der Staatsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
 Art. 58
 
 c) Befugnisse
@@ -796,8 +795,10 @@ Kulturgüterschutz – G
 8. KAPITEL
 Rechtsmittel
 Art. 59
+
 Einsprache und Beschwerde
-1 Gegen die Verfügungen der Direktion über die Gewährung einer
+
+Gegen die Verfügungen der Direktion über die Gewährung einer
 finanziellen Unterstützung kann innert dreissig Tagen bei der Direktion
 Einsprache erhoben werden.
 2 Gegen die Einspracheentscheide und die übrigen Entscheide der Direktion
@@ -807,6 +808,8 @@ erhoben werden.
 Gemeinden betreffend Kulturgüterschutz, die in Anwendung des
 Raumplanungs- und Baugesetzes getroffen wurden, Beschwerde zu
 erheben.
+1
+
 Art. 60
 
 Legitimation
@@ -815,9 +818,7 @@ Die Befugnis von Privatpersonen, ein Rechtsmittel gegen Entscheide im
 Bereich des Kulturgüterschutzes zu ergreifen, richtet sich nach dem Gesetz
 über die Verwaltungsrechtspflege.
 Art. 61
-
 b) Gemeinden
-
 Die Gemeinden sind berechtigt, gegen Entscheide im Bereiche des
 Kulturgüterschutzes Einsprache oder Beschwerde zu erheben, wenn sie an
 deren Aufhebung oder Änderung ein schutzwürdiges Interesse haben.
@@ -872,12 +873,8 @@ waren, gelten jetzt als geschützt im Sinne des vorliegenden Gesetzes.
 die Akten vor Inkrafttreten dieses Gesetzes öffentlich aufgelegt worden
 sind.
 Art. 68
-
 b) Raumplanungsmassnahmen
-
-1
-
-Die Kulturgüter, die in eine Schutzzone eingegliedert sind oder die
+1 Die Kulturgüter, die in eine Schutzzone eingegliedert sind oder die
 Gegenstand einer besonderen Schutzmassnahme im Sinne des
 Raumplanungs- und Baugesetzes waren, gelten jetzt, in den durch den
 Ortsplan und seine Vorschriften oder durch die Schutzmassnahme
@@ -893,34 +890,15 @@ Kulturgüterschutz – G
 dazugehörende Reglement auf das Inventar verweist und der Verweis in
 den öffentlich aufgelegten Akten enthalten war.
 Art. 69
-
 c) Inventar
-
-1
-
-Die in das Inventar im Sinne des alten Rechts aufgenommenen
+1 Die in das Inventar im Sinne des alten Rechts aufgenommenen
 Kulturgüter gelten jetzt als in das Verzeichnis aufgenommen. Artikel 68
 bleibt vorbehalten.
 2 Diejenigen dieser Kulturgüter, deren Aufnahme in das Inventar dem
 Eigentümer mitgeteilt worden ist, unterstehen zudem Artikel 195 Abs. 2
 des Raumplanungs- und Baugesetzes.
-Art. 70
-
-d) Dienstbarkeit (Art. 313 Abs. 2 EGZGB)
-
-1 Kulturgüter, die mit einer Dienstbarkeit im Sinne von Artikel 313 Abs. 2
-
-des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch belastet
-worden sind, gelten jetzt als geschützt im Sinne des vorliegenden Gesetzes.
-2 Der Staatsrat kann auf dem Reglementsweg oder von Fall zu Fall die
-ergänzenden Wirkungen der Unterschutzstellung festlegen.
-Art. 71
-e) Veräusserungsbefugnis (Art. 314 EGZGB)
-Die beweglichen Kulturgüter einer juristischen Person des öffentlichen
-Rechts im Sinne von Artikel 24 dieses Gesetzes unterstehen weiterhin den
-Bestimmungen von Artikel 314 des Einführungsgesetzes zum
-Schweizerischen Zivilgesetzbuch, bis die Anordnungen über die
-Unterschutzstellung dieser Güter in Kraft treten.
+Art. 70–71
+…
 Art. 72
 Vollzug und Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
@@ -935,9 +913,3 @@ Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
 Polizeidepartement am 21.12.2011 genehmigt worden.
 
 18
-
-Kulturgüterschutz – G
-
-482.1
-
-19

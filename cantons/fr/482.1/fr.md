@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.1"
 title: "Gesetz über den Schutz der Kulturgüter"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/27476/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27479/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5907"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 7 novembre 1991
 
 sur la protection des biens culturels
-
 Le Grand Conseil du canton de Fribourg
 Vu la loi du 24 mai 1991 sur les affaires culturelles ;
 Vu la loi fédérale du 6 octobre 1966 sur la protection des biens culturels en
@@ -53,14 +52,12 @@ Protection des biens culturels – L
 
 482.1
 
-3
-
 L’expression meuble désigne un objet mobilier, quelle qu’en soit la
 nature.
+3
+
 Art. 4
-
 c) Bien culturel protégé
-
 L’expression bien culturel protégé désigne tout bien culturel mis sous
 protection conformément à la présente loi ou à la législation sur
 l’aménagement du territoire et la police des constructions.
@@ -88,9 +85,7 @@ Le propriétaire doit être informé et a le droit d’être entendu avant qu’
 mesure comprenant une restriction de la propriété ne soit prise à son égard,
 sauf en cas de mesures urgentes.
 Art. 10
-
 f) Indemnisation
-
 En cas d’expropriation ou de restriction de la propriété équivalant à une
 expropriation, une juste et complète indemnité est due.
 CHAPITRE II
@@ -99,10 +94,9 @@ Art. 11
 
 Information, documentation et formation
 
-1
-
 L’Etat favorise la connaissance et le respect des biens culturels par
 l’enseignement, par les activités de ses institutions culturelles, par des
+1
 
 2
 
@@ -114,7 +108,9 @@ publications et par l’entretien d’une documentation sur le patrimoine
 culturel fribourgeois.
 2 Il peut apporter une aide aux personnes qui poursuivent les mêmes buts.
 3 Il encourage et soutient la formation de base et la formation continue
+
 professionnelles dans les métiers de la protection des biens culturels.
+
 Art. 12
 
 Conseil
@@ -134,11 +130,8 @@ d’autres personnes.
 réduite lorsque le financement des travaux peut être aisément assuré par
 d’autres contributions.
 Art. 14
-
 b) Forme
-
 1 La participation de l’Etat prend la forme de l’attribution de subventions.
-
 Exceptionnellement, elle peut aussi consister dans la garantie d’un emprunt
 ou dans la prise en charge, totale ou partielle, des intérêts et frais d’un
 emprunt.
@@ -163,20 +156,18 @@ subvention par la commune ou par des tiers.
 
 Protection des biens culturels – L
 
-Art. 16
-
 482.1
 
+Art. 16
 d) Montant
-
 1 Le montant de l’aide financière est déterminé en fonction de la nature des
-
 travaux, soit notamment :
 a) de la valeur de l’objet comme bien culturel ;
 b) du coût de la conservation ou de la restauration des éléments
 caractéristiques conférant à l’objet sa valeur de bien culturel ;
 c) de l’importance du site et de la situation de l’objet dans le site.
 2 Il peut être tenu compte en outre :
+
 a) des conséquences financières des mesures de protection, des conditions
 et des charges imposées ;
 b) de l’aide financière apportée par des tiers ;
@@ -187,13 +178,17 @@ objectifs fixés par la Confédération, le montant de l’aide financière est
 déterminé en fonction des moyens globaux obtenus dans le cadre d’une
 convention-programme.
 Art. 17
+
 e) Restitution
+
 1 Outre les cas ordinaires dans lesquels une décision de subvention peut être
+
 révoquée, l’Etat exige la restitution, totale ou partielle, de l’aide financière
 attribuée lorsque le propriétaire aliène son bien dans les dix ans qui suivent
 le dépôt des décomptes finals et qu’il réalise un gain imposable ; le montant
 de la restitution diminue d’année en année.
 2 Les modalités de la restitution sont fixées dans le règlement.
+
 Art. 18
 
 f) Compétence
@@ -217,7 +212,9 @@ Mesures de protection
 SECTION 1
 Mise sous protection
 Art. 19
+
 Objets
+
 Peuvent être mis sous protection :
 a) les biens culturels immeubles ainsi que les parties intégrantes et les
 accessoires qui présentent un intérêt propre ;
@@ -235,11 +232,8 @@ Les biens culturels immeubles sont mis sous protection par les instruments
 et selon les procédures de la législation sur l’aménagement du territoire et
 les constructions.
 Art. 21
-
 b) Meubles
-
 1 La mise sous protection des meubles relève de la présente loi et incombe à
-
 l’Etat.
 2 Les biens culturels meubles sont mis sous protection selon la procédure
 prévue par le Conseil d’Etat. Celui-ci peut prévoir une mise sous protection
@@ -251,12 +245,11 @@ Art. 22
 
 Etendue
 
-1
-
 Sauf disposition contraire, la protection d’un bien culturel s’étend à
 l’objet dans son ensemble, soit, pour les immeubles, aux structures et
 éléments extérieurs et intérieurs et, le cas échéant, aux abords, au site et aux
 objets archéologiques enfouis.
+1
 
 5
 
@@ -338,15 +331,19 @@ Expropriation d’immeubles
 
 immeuble protégé qui revêt une importance exceptionnelle pour le
 patrimoine culturel fribourgeois, pour en assurer :
+
 a) la conservation et la restauration ;
 b) l’affectation à un but d’intérêt public.
 2 Ils peuvent aussi, au besoin, recourir à l’expropriation d’immeubles pour
+
 assurer :
+
 a) l’aménagement du site ou des abords d’un bien culturel protégé ;
 b) l’aménagement ou la construction d’abris pour la protection de biens
 culturels en cas de conflit armé et de crise.
 3 La commune peut exercer son droit en premier.
 4 La loi sur l’expropriation est applicable.
+
 Art. 28
 
 Dépôt obligatoire des imprimés et enregistrements
@@ -378,11 +375,15 @@ subsidiairement, à l’imprimeur ou au producteur, à l’éditeur et à l’au
 SECTION 3
 Contrôle de la restauration et du commerce
 Art. 30
+
 Contrôle de la restauration
-1 L’Etat peut exiger la tenue d’une documentation sur les travaux de
+
+L’Etat peut exiger la tenue d’une documentation sur les travaux de
 restauration des biens culturels protégés.
 2 Il peut assujettir à autorisation la restauration de biens culturels meubles
 protégés.
+1
+
 Art. 31
 Contrôle du commerce
 Le commerce de biens culturels meubles peut être soumis à des conditions
@@ -399,7 +400,9 @@ sur la protection des biens culturels en cas de conflit armé, ont le devoir de
 prendre ou de permettre des mesures en vue d’en assurer la protection en
 cas de conflit armé et de crise conformément aux dispositions y relatives.
 Art. 33
+
 Tâches de l’Etat
+
 L’Etat assume les tâches suivantes :
 a) il établit l’inventaire des biens culturels d’importance nationale et
 régionale devant être protégés en priorité en cas de conflit armé et de
@@ -408,33 +411,24 @@ crise ; il fait également, sur préavis des communes concernées,
 
 Protection des biens culturels – L
 
-b)
-c)
-d)
-e)
-f)
-
-g)
-
 482.1
 
 l’inventaire des biens culturels d’importance locale qu’il entend
 soumettre aux dispositions fédérales ;
-il établit une documentation de sécurité relative aux objets inventoriés ;
-il aménage ou construit des abris pour les biens culturels dont il est
+b) il établit une documentation de sécurité relative aux objets inventoriés ;
+c) il aménage ou construit des abris pour les biens culturels dont il est
 propriétaire ou qui lui sont confiés ;
-il participe au financement de l’aménagement et de la construction
+d) il participe au financement de l’aménagement et de la construction
 d’abris destinés à des biens culturels protégés ;
-il préavise et transmet les demandes de subvention adressées à la
+e) il préavise et transmet les demandes de subvention adressées à la
 Confédération ;
-il organise la protection des biens culturels en cas de conflit armé et de
+f) il organise la protection des biens culturels en cas de conflit armé et de
 crise dans le contexte de la défense générale, et spécialement au sein de
 la protection civile ; il accomplit cette tâche en collaboration avec les
 communes et avec les organes chargés de la protection de la
 population ;
-il veille à la formation par les communes des personnes affectées à la
+g) il veille à la formation par les communes des personnes affectées à la
 protection des biens culturels en cas de conflit armé et de crise.
-
 SECTION 5
 Obligation d’avis et mesures provisoires
 Art. 34
@@ -461,20 +455,24 @@ Protection des biens culturels – L
 
 482.1
 
-2
-
 La mesure provisoire exerce des effets pendant trois mois ou, si une
 procédure de mise sous protection a été ouverte dans ce délai, jusqu’à
 l’entrée en vigueur de la décision relative à la mesure de protection.
 3 L’acte qui ne respecte pas une restriction du pouvoir de disposition est
 nul.
+2
+
 SECTION 6
 Délégation à des tiers
 Art. 36
 1 La commune et l’Etat peuvent confier à des tiers l’exercice, sous leur
+
 contrôle, de tâches déterminées de protection de biens culturels.
+
 2 La délégation à des tiers par décision de l’Etat est de la compétence du
+
 Conseil d’Etat.
+
 CHAPITRE IV
 Fouilles archéologiques
 Art. 37
@@ -510,22 +508,21 @@ sont laissés sur place pour y être conservés.
 
 Protection des biens culturels – L
 
-Art. 40
-
 482.1
 
+Art. 40
 Indemnisation
-
-1
-
-Le propriétaire est indemnisé pour les dégâts matériels résultant des
+1 Le propriétaire est indemnisé pour les dégâts matériels résultant des
 fouilles.
 2 Pour les autres dommages, il a droit à être indemnisé si l’éventualité
 d’effectuer des fouilles n’a pas été réservée ou s’il subit une restriction à sa
 propriété équivalant à une expropriation.
 3 L’indemnité prévue à l’article 724 al. 3 du code civil est en outre réservée.
-4 A défaut d’entente, les indemnités sont fixées par le juge de
+
+A défaut d’entente, les indemnités sont fixées par le juge de
 l’expropriation.
+4
+
 Art. 41
 
 Mesures provisoires
@@ -560,15 +557,11 @@ des catégories spécifiques de biens culturels.
 
 Protection des biens culturels – L
 
-Art. 45
-
 482.1
 
+Art. 45
 b) But
-
-1
-
-Le recensement vise un but d’information pour le propriétaire, les
+1 Le recensement vise un but d’information pour le propriétaire, les
 autorités chargées de la protection des biens culturels et le public.
 2 Le recensement des biens culturels immeubles constitue l’une des
 données de base dont les communes tiennent compte lors de l’élaboration et
@@ -587,18 +580,16 @@ d) Financement
 
 1 Les coûts du recensement sont supportés par l’Etat.
 2 Les personnes morales de droit public, y compris les personnes morales
-
 de droit canonique peuvent être appelées, par décision du Conseil d’Etat, à
 participer aux coûts du recensement des objets dont elles sont propriétaires,
 jusqu’à concurrence de la moitié des frais effectifs.
+
 Art. 48
-
 Inventaire des biens culturels protégés
-
 1 Les biens culturels protégés sont portés dans un inventaire, qui est établi
-
 par l’Etat.
 2 L’inventaire est tenu par les services concernés de la Direction.
+
 CHAPITRE VI
 Inobservation de prescriptions
 Art. 49
@@ -608,11 +599,8 @@ Devoir de remise en état
 Lorsqu’un bien culturel protégé subit une atteinte contraire au droit, le
 propriétaire doit le rétablir dans un état conforme.
 Art. 50
-
 Exécution par l’Etat ou par un tiers
-
 1 Lorsque le propriétaire d’un bien culturel protégé n’accomplit pas une
-
 tâche qui lui incombe en vertu de la présente loi, la Direction peut ordonner
 l’exécution des mesures appropriées par un service de l’Etat ou par un tiers
 aux frais du propriétaire. Les règles spéciales de police des constructions
@@ -625,11 +613,12 @@ Protection des biens culturels – L
 
 482.1
 
-3
-
 Si les frais sont avancés par l’Etat et que les mesures concernent un
 immeuble, la créance de l’Etat contre le propriétaire est garantie par une
-hypothèque légale (art. 324 LACC).
+hypothèque légale (art. 73 LACC).
+
+3
+
 Art. 51
 
 Dispositions pénales
@@ -640,17 +629,18 @@ et les constructions sont applicables à celui qui aura intentionnellement
 violé les dispositions des articles 24, 25, 35 et 37 de la présente loi.
 2 Sont réservés les cas dans lesquels les éléments constitutifs d’une
 infraction plus grave sont réunis.
+
 Art. 52
-
 Confiscation
-
 L’article 58 du code pénal suisse sur la confiscation d’objets et d’avantages
 pécuniaires obtenus illicitement est applicable par analogie aux infractions
 énoncées à l’article 51.
 CHAPITRE VII
 Organisation
 Art. 53
+
 Conseil d’Etat
+
 Le Conseil d’Etat exerce les attributions suivantes :
 a) il exerce la haute surveillance en matière de protection des biens
 culturels ;
@@ -686,13 +676,13 @@ Art. 55
 
 Services et institutions culturelles
 
-1
-
 La Direction comprend les services nécessaires à l’exercice de ses
 attributions.
 2 Les institutions culturelles de l’Etat concourent dans la mesure de leurs
 attributions à la protection des biens culturels, conformément aux
 dispositions qui les régissent.
+1
+
 Art. 56
 
 Commission des biens culturels
@@ -710,17 +700,22 @@ b) Organisation
 
 1 La Commission est rattachée administrativement à la Direction.
 2 Le bureau de la Commission est formé du président et de quatre autres
+
 membres de la commission désignés par le Conseil d’Etat. Il traite, par
 délégation de compétence, des objets d’importance secondaire et des cas
 urgents.
-3 Le Conseil d’Etat peut instituer des sous-commissions pour
+3 Le
+Conseil d’Etat peut instituer des sous-commissions pour
 l’accomplissement de tâches particulières. Elles sont présidées par des
 membres de la Commission.
 4 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires.
 
 Art. 58
+
 c) Attributions
+
 1 La Commission exerce les attributions suivantes :
+
 a) elle propose toute mesure propre à promouvoir la protection des biens
 culturels ;
 b) elle propose aux communes et au Conseil d’Etat les mesures de
@@ -752,8 +747,11 @@ aliénations illicites (art. 24).
 CHAPITRE VIII
 Voies de droit
 Art. 59
+
 Réclamation et recours
+
 1 Les décisions de la Direction relatives à l’attribution d’une aide financière
+
 peuvent, dans les trente jours, faire l’objet d’une réclamation à la Direction.
 2 Les décisions sur réclamation et les autres décisions de la Direction sont
 sujettes à recours conformément au code de procédure et de juridiction
@@ -774,12 +772,10 @@ juridiction administrative.
 
 Protection des biens culturels – L
 
-Art. 61
-
 482.1
 
+Art. 61
 b) Communes
-
 Les communes ont qualité pour agir contre les décisions relatives à la
 protection des biens culturels lorsqu’elles ont un intérêt digne de protection
 à leur annulation ou à leur modification.
@@ -802,24 +798,19 @@ a) Loi d’application du Code civil suisse
 La loi du 22 novembre 1911 d’application du code civil suisse pour le
 canton de Fribourg est modifiée comme il suit :
 ...
+
 Art. 64
-
 b) Loi sur les impôts cantonaux
-
 La loi du 7 juillet 1972 sur les impôts cantonaux est complétée comme il
 suit :
 ...
 Art. 65
-
 c) Loi sur l’aménagement du territoire et les constructions
-
 La loi du 9 mai 1983 sur l’aménagement du territoire et les constructions
 est modifiée comme il suit :
 ...
 Art. 66
-
 Abrogation
-
 La loi du 8 février 1974 sur le dépôt obligatoire des imprimés et des
 enregistrements destinés au public est abrogée.
 
@@ -839,11 +830,8 @@ présente loi.
 2 Les procédures de classement restent régies par l’ancien droit si le dossier
 a été mis à l’enquête publique avant l’entrée en vigueur de la présente loi.
 Art. 68
-
 b) Mesures d’aménagement
-
 1 Les biens culturels qui ont été compris dans une zone de protection ou qui
-
 ont fait l’objet d’une mesure particulière de protection au sens de la loi sur
 l’aménagement du territoire et les constructions sont désormais considérés
 comme mis sous protection, au sens de la présente loi, dans les limites
@@ -864,41 +852,22 @@ droit sont désormais considérés comme inscrits au recensement. L’article
 2 Ceux de ces biens dont l’inscription avait été communiquée au
 propriétaire sont en outre régis par l’article 195 al. 2 de la loi sur
 l’aménagement du territoire et les constructions.
-Art. 70
-
-d) Servitude (art. 313 al. 2 LACCS)
-
-1 Les biens culturels qui ont été grevés d’une servitude en vertu de l’article
-
-313 al. 2 de la loi d’application du code civil suisse sont désormais
-considérés comme mis sous protection au sens de la présente loi.
-2 Le Conseil d’Etat peut déterminer, par voie réglementaire ou de cas en
-cas, les effets complémentaires de la mise sous protection.
-Art. 71
-
-e) Autorisation d’aliéner (art. 314 LACCS)
-
-Les biens culturels meubles d’une personne morale de droit public au sens
-de l’article 24 de la présente loi restent régis par les dispositions de l’article
-314 de la loi d’application du code civil suisse jusqu’à l’entrée en vigueur
-des mesures relatives à la mise sous protection de ces biens.
-
-17
-
-Protection des biens culturels – L
-
+Art. 70 et 71
+…
 Art. 72
-
-482.1
-
 Exécution et entrée en vigueur
-
 Le Conseil d’Etat est chargé de l’exécution de la présente loi, dont il fixe la
 date d’entrée en vigueur. 1)
 1) Date d'entrée en vigueur : 1er septembre 1993, à l’exception de l’article 64
 
 dont l’entrée en vigueur est fixée au 1er janvier 1995 (ACE 17.3.1992, tel que
 modifié par l’arrêté du 22.2.1994).
+
+17
+
+Protection des biens culturels – L
+
+482.1
 
 Approbation
 La modification du 8.9.2011 a été approuvée par le Département fédéral de
