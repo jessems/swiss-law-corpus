@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/40959/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/40961/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ d) ... 3)
 3) Abrogazione giusta numero 11 dell'appendice alla OLACPP, FUC 2010, 4817;
 
 entrata in vigore il 1° gennaio 2011
-1.1.2011
+1.1.2013
 
 1
 
@@ -112,7 +112,7 @@ autisti; OLR1 3)) e dei conducenti professionali di veicoli leggeri per il trasp
 
 2
 
-1.1.2011
+1.1.2013
 
 OLALCStr
 
@@ -171,7 +171,7 @@ Pagamenti e accrediti vengono computati con le fatture non saldate.
 Non vengono addebitati né interessi rimuneratori, né interessi di mora.
 1) RS 741.621
 
-1.1.2011
+1.1.2013
 
 3
 
@@ -229,17 +229,17 @@ Art. 15
 1
 L'imposta di circolazione viene ridotta:
 a) 1)del 60 percento per veicoli a motore leggeri con emissioni massime
-di CO2 di 140 g/km;
+di CO2 di 130 g/km;
 b) 2)dell'80 percento per veicoli a motore leggeri con emissioni massime
-di CO2 di 120 g/km;
+di CO2 di 110 g/km;
 c) dell'80 percento per veicoli a motore pesanti della classe EURO con i
 limiti più severi ottenibile sul mercato svizzero.
-1) Testo giusta DG del 10 agosto 2010; entrato in vigore il 1° gennaio 2011
-2) Testo giusta DG del 10 agosto 2010; entrato in vigore il 1° gennaio 2011
+1) Testo giusta DG del 26giugno 2012; entrato in vigore il 1° gennaio 2013
+2) Testo giusta DG del 26giugno 2012; entrato in vigore il 1° gennaio 2013
 
 4
 
-1.1.2011
+1.1.2013
 
 OLALCStr
 
@@ -301,7 +301,7 @@ controllo.
 I comuni devono fatturare entro il 15 novembre le tasse e i premi riscossi. Essi tengono degli elenchi delle targhe di controllo distribuite e dei
 cambiamenti e li tengono a disposizione dell'Ufficio della circolazione.
 
-1.1.2011
+1.1.2013
 
 5
 
@@ -374,4 +374,4 @@ leggi cantonali
 
 6
 
-1.1.2011
+1.1.2013
