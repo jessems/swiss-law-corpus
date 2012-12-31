@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV)"
 short: "OCOV"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la taxe d’incitation sur les composés organiques volatils
 (OCOV)
-du 12 novembre 1997 (Etat le 1er janvier 2012)
+du 12 novembre 1997 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 35a et 35c de la loi fédérale du 7 octobre 19831 sur la protection
@@ -68,40 +68,85 @@ Section 2
 
 Exécution
 
-Art. 4
+Art. 42
 
 Autorités d’exécution
 
-1 La Direction générale des douanes exécute la présente ordonnance, à l’exception
+1 La Direction générale des douanes (DGD) exécute la présente ordonnance, pour
 
-des dispositions concernant la répartition du produit de la taxe.2
-1bis Elle fait appel, dans le cadre de cette exécution, à l’aide des cantons, dans la
-mesure où l’obligation d’acquitter la taxe ne concerne pas la Confédération. Les
-cantons vérifient en particulier les bilans de COV (art. 10).3
-2 L’Office fédéral de l’environnement4 (office) exécute les dispositions concernant
-la répartition du produit de la taxe. Il examine l’effet de la taxe sur la qualité de l’air
-et publie régulièrement les résultats obtenus. L’Administration fédérale des douanes
-met à la disposition de l’office les documents nécessaires à cet effet, notamment les
-bilans de COV.
-2bis Les autorités d’exécution reçoivent ensemble 1,5 % des recettes totales (produit
-brut) à titre de dédommagement pour leur travail.5
-3 En accord avec le Département fédéral des finances (DFF), le Département fédéral
+autant que la responsabilité ne revienne pas à l’Office fédéral de l’environnement
+(OFEV). Elle tient compte pour cela de l’avis d’expert de l’OFEV.
+2 L’OFEV:
+
+a.
+
+exécute les dispositions concernant la répartition du produit de la taxe
+(art. 23 à 23b);
+
+b.
+
+soutient la DGD dans l’exécution des dispositions relatives à l’exonération
+de la taxe liée à des mesures prises pour réduire les émissions (art. 9 à 9h);
+
+c.
+
+examine les effets sur la qualité de l’air de la taxe et de l’exonération de la
+taxe liée à des mesures prises pour réduire les émissions et publie régulièrement les résultats obtenus.
+
+3 La DGD met à la disposition de l’OFEV les documents nécessaires.
+4 Les cantons soutiennent les autorités d’exécution, pour autant que ce ne soit pas la
+
+Confédération qui est soumise à la taxe. Ils vérifient en particulier:
+a.
+
+les plans de mesures au sens de l’art. 9d et leur adaptation (art. 9f et 9g);
+
+b.
+
+la preuve au sens de l’art. 9h;
+
+c.
+
+les bilans de COV au sens de l’art. 10.
+
+5 Les autorités d’exécution reçoivent ensemble 1,5 % des recettes totales (produit
+
+brut) à titre de dédommagement pour leur travail.
+6 En accord avec le Département fédéral des finances (DFF), le Département fédéral
 
 de l’environnement, des transports, de l’énergie et de la communication (DETEC)
 édicte des prescriptions concernant l’indemnisation des cantons pour leur contribution à l’exécution de l’ordonnance.
-Art. 56
+Art. 53
 
 Commission d’experts pour la taxe d’incitation sur les COV
 
 1 Le Conseil fédéral désigne une commission d’experts composée de représentants
 
 de la Confédération, des cantons et des milieux intéressés, et nomme à la présidence
-un représentant de l’office. La commission d’experts comporte douze membres au
+un représentant de l’OFEV4. La commission d’experts comporte douze membres au
 plus.
+
+2
+3
+4
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+Nouvelle teneur selon le ch. I de l'O du 11 mai 2011, en vigueur depuis le 1er janv. 2012,
+(RO 2011 1951).
+Nouvelle expression selon le ch. I a de l’O du 27 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 3785). Il a été tenu compte de cette mod. dans tout le texte.
+
+Taxe d’incitation sur les composés organiques volatils
+
+814.018
+
 2 La commission d’experts conseille la Confédération et les cantons pour toutes les
 
-questions ayant trait à la taxe d’incitation sur les COV, notamment en ce qui
-concerne les modifications à apporter aux annexes et l’exécution de l’art. 9.
+questions ayant trait à la taxe d’incitation sur les COV, notamment en ce qui concerne les modifications à apporter aux annexes et l’exécution de l’exonération de la
+taxe liée à des mesures prises pour réduire les émissions.5
 Art. 6
 
 Contrôles
@@ -110,41 +155,16 @@ Contrôles
 
 ment préalable, en particulier auprès des assujettis à la taxe et des personnes tenues
 d’établir un bilan de COV ou qui soumettent une demande de remboursement.
-2
-3
-4
-
-5
-6
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
-Introduit par le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-Introduit par le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
-Nouvelle teneur selon le ch. I de l'O du 11 mai 2011, en vigueur depuis le 1er janv. 2012,
-(RO 2011 1951).
-
-Taxe d’incitation sur les composés organiques volatils
-
-814.018
-
 2 Tous les renseignements et documents nécessaires à l’exécution de la présente
 
 ordonnance doivent être fournis aux autorités d’exécution lorsqu’elles en font la
 demande.
 
-Section 37
+Section 36
 
 Taux de la taxe
 
-Art. 78
+Art. 77
 Le taux de la taxe est fixé à 3 francs par kilogramme de COV.
 
 Section 4
@@ -174,63 +194,267 @@ soumis à la taxe.
 3 Si les mélanges et les objets visés à l’al. 1, let. a et b, sont produits en Suisse, les
 
 COV qu’ils contiennent sont exonérés de la taxe sur demande du producteur.
-Art. 9
 
-Exonération de la taxe liée à des mesures prises pour réduire
-les émissions
-
-1
-
-Les COV utilisés dans des installations stationnaires au sens de l’art. 2, al. 1, et de
-l’annexe 1, ch. 32, de l’ordonnance du 16 décembre 1985 sur la protection de l’air
-(OPair)9 sont exonérés de la taxe jusqu’au 31 décembre 2012 à condition que:
-a.
-
+5
+6
 7
-8
-9
 
-grâce aux mesures prises, la quantité annuelle des émissions de COV provenant de ces installations soit inférieure d’au moins 50 % à la quantité maximale d’émissions admise pour un même volume de production en vertu de la
-limitation préventive des émissions prévue aux art. 3 et 4 OPair, et
-
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 604).
 Nouvelle teneur selon le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 1765).
-RS 814.318.142.1
 
 3
 
 814.018
-b.
+Art. 98
 
 Protection de l’équilibre écologique
 
-les installations d’épuration des effluents gazeux (installations d’épuration)
-utilisées à cet effet soient en bon état du point de vue technique et que leur
-disponibilité satisfasse aux valeurs suivantes pendant la durée d’exploitation:
-1. installations de récupération: 93 %,
-2. autres installations d’épuration des effluents gazeux: 95 %.10
+Exonération de la taxe liée à des mesures prises pour réduire
+les émissions
 
-1bis Si la disponibilité de l’installation d’épuration exigée à l’al. 1, let. b, n’a pas été
-atteinte au cours d’un exercice, en raison d’un événement extraordinaire, les COV
-libérés en dehors de la période d’arrêt sont exonérés de la taxe.11
-1ter Si la disponibilité de l’installation d’épuration exigée à l’al. 1, let. b, n’a pas été
-
-atteinte au cours d’un exercice en raison du remplacement de l’installation, les COV
-libérés en dehors de la période d’arrêt ne sont exonérés de la taxe que si:
+Les COV utilisés dans une installation stationnaire au sens de l’art. 2, al. 1, et de
+l’annexe 1, ch. 32, de l’ordonnance du 16 décembre 1985 sur la protection de l’air
+(OPair)9 sont exonérés de la taxe si:
 a.
 
-les autorités cantonales ont été informées au préalable de l’arrêt prévu de
-l’installation d’épuration, et que
+grâce aux mesures prises, la quantité annuelle des émissions de COV provenant de cette installation est inférieure d’au moins 50 % à la quantité maximale d’émissions admise pour un même volume de production en vertu de la
+limitation préventive des émissions prévue aux art. 3 et 4 OPair;
 
 b.
 
-les travaux de remplacement ont été effectués pendant les vacances
-d’entreprise ou pendant des périodes de faible production.12
+l’installation d’épuration des effluents gazeux (installation d’épuration) utilisée à cet effet est en bon état du point de vue technique et que sa disponibilité est de 95 % pendant la durée d’exploitation; et que
 
-2 Les COV ne sont exonérés de la taxe que si les émissions sont captées et évacuées
+c.
 
-conformément à l’art. 6 OPair.
+les émissions de COV de l’installation stationnaire qui ne sont pas dirigées
+vers l’installation d’épuration (émissions diffuses de COV), sont réduites
+selon l’annexe 3.
+
+Art. 9a10
+
+Groupes d’installations
+
+1 Si plusieurs installations stationnaires sont exploitées par la même personne, elles
+
+peuvent, sur demande, être réunies en un groupe d’installations. Ce groupe peut
+également inclure des installations dont les COV ne sont pas dirigés vers une installation d’épuration.
+2 S’agissant
+
+du respect des conditions d’exonération selon l’art. 9, un groupe
+d’installations est considéré comme une seule installation stationnaire.
+
+3 La composition d’un groupe d’installations ne peut être modifiée durant la période
+
+définie à l’art. 9c, al. 1, let. b. Sont exceptées les modifications liées à l’arrêt ou à la
+mise en service d’une installation stationnaire.
+4 Si
+
+des laboratoires dont les COV ne sont pas dirigés vers une installation
+d’épuration sont inclus dans le groupe d’installations, ils doivent déjà remplir les
+exigences de l’annexe 3 avant l’exonération de la taxe.
+Art. 9b11
+
+Evénements extraordinaires et remplacement
+de l’installation d’épuration
+
+1 Si la disponibilité de l’installation d’épuration exigée à l’art. 9, al. 1, let. b, n’a pas
+
+été atteinte au cours d’un exercice en raison d’un événement extraordinaire, les COV
+émis en dehors de la période d’arrêt dû à cet événement sont exonérés de la taxe si:
+
+8
+9
+10
+11
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+RS 814.318.142.1
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+
+Taxe d’incitation sur les composés organiques volatils
+
+814.018
+
+a.
+
+les conditions d’exonération selon l’art. 9 sont remplies en dehors de cette
+période;
+
+b.
+
+l’autorité cantonale a été immédiatement informée de l’événement extraordinaire; et que
+
+c.
+
+l’événement extraordinaire n’est pas dû à un entretien insuffisant ou à une
+exploitation inappropriée de l’installation d’épuration.
+
+2 Si la disponibilité de l’installation d’épuration exigée à l’art. 9, al. 1, let. b, n’a pas
+
+été atteinte au cours d’un exercice en raison du remplacement de l’installation, les
+COV émis en dehors de la période d’arrêt dû au remplacement de l’installation sont
+exonérés de la taxe si:
+a.
+
+les conditions d’exonération au sens de l’art. 9 sont remplies en dehors de
+cette période;
+
+b.
+
+l’autorité cantonale a été informée au préalable de l’arrêt prévu de l’installation d’épuration; et que
+
+c.
+
+les travaux de remplacement ont été effectués pendant les vacances d’entreprise ou pendant des périodes de faible production.
+
+Art. 9c12
+
+Réduction des émissions diffuses de COV
+
+1 La condition stipulée à l’art. 9, al. 1, let. c, est remplie si:
+
+a.
+
+l’installation stationnaire remplit déjà les exigences de l’annexe 3; ou si
+
+b.
+
+les émissions diffuses de COV de l’installation stationnaire sont réduites
+conformément à un plan de mesures approuvé par la DGD de manière à ce
+que l’installation stationnaire soit conforme aux exigences de l’annexe 3, au
+plus tard le 31 décembre 2017 (période de validité).
+
+2 Le DETEC adapte l’annexe 3 et la période de validité fixée à l’al. 1, let. b, tous les
+
+cinq ans, après avoir consulté les secteurs économiques concernés et les cantons. Il
+tient compte de l’évolution de la technique.
+Art. 9d13
+
+Plan de mesures
+
+1 Le plan de mesures exigé à l’art. 9c, al. 1, let. b, contient:
+
+12
+13
+
+a.
+
+des données sur l’état de mise en œuvre des exigences de l’annexe 3 (analyse
+de l’état actuel et de l’état à atteindre);
+
+b.
+
+les mesures planifiées;
+
+c.
+
+la durée planifiée pour la mise en œuvre des mesures;
+
+d.
+
+le potentiel de réduction des émissions de chaque mesure.
+
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+
+5
+
+814.018
+
+Protection de l’équilibre écologique
+
+2 Il doit garantir qu’au moins la moitié de la réduction des émissions prévue sera
+
+réalisée au cours des trois premières années de sa durée de validité.
+Art. 9e14
+
+Demande d’approbation du plan de mesures
+
+1 La demande d’approbation du plan de mesures doit être remise à l’autorité canto-
+
+nale au plus tard le 30 avril de l’année précédant l’exonération.
+2 La demande contient le plan de mesures. Les exploitants d’installations stationnai-
+
+res qui doivent remettre un bilan de COV selon l’art. 10, doivent le joindre au plan
+de mesures.
+Art. 9f15
+
+Adaptation du plan de mesures en cas de mesures
+ayant le même effet
+
+1 Le plan de mesures approuvé peut être adapté sur demande si une ou plusieurs
+
+mesures peuvent être remplacées par d’autres mesures ayant au moins le même effet.
+2 La demande d’adaptation doit être remise à l’autorité cantonale au plus tard six
+
+mois avant le début de l’exercice durant lequel le plan de mesures modifié doit être
+mis en œuvre.
+Art. 9g16
+
+Adaptation du plan de mesures en cas de modifications apportées
+à l’installation stationnaire
+
+1 Toute modification apportée à l’installation stationnaire qui a des répercussions sur
+
+les émissions diffuses de COV doit être immédiatement signalée à l’autorité cantonale.
+2 Le plan de mesures est adapté si nécessaire.
+
+Art. 9h17
+
+Preuve à fournir pour l’exonération de la taxe liée à des mesures
+prises pour réduire les émissions
+
+1 Quiconque désire bénéficier d’une exonération de la taxe au sens de l’art. 35a,
+
+al. 4, LPE doit prouver chaque année que les conditions d’exonération au sens de
+l’art. 9 sont remplies. Il faut en particulier prouver que:
+
+14
+15
+16
+17
+
+6
+
+a.
+
+l’installation stationnaire remplit les exigences de l’annexe 3; ou que
+
+b.
+
+les mesures prévues dans le plan de mesures approuvé ont été mises en
+œuvre dans les délais et que l’installation stationnaire remplit les autres
+exigences de l’annexe 3.
+
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+
+Taxe d’incitation sur les composés organiques volatils
+
+814.018
+
+2 La preuve doit être remise en même temps que le bilan de COV.
+3 Si la preuve ne peut être fournie, les COV utilisés dans l’installation stationnaire ne
+sont pas exonérés pour l’exercice concerné.
+
 Art. 10
 
 Bilan de COV
@@ -239,7 +463,7 @@ Bilan de COV
 
 al. 3, let. c, ou al. 4 LPE, ou d’une autorisation d’acquérir des COV temporairement
 non soumis à la taxe (art. 21) doit tenir une comptabilité des COV et établir un bilan
-de COV.13
+de COV.18
 2 Le bilan de COV comprend:
 
 a.
@@ -263,33 +487,13 @@ e.
 
 les émissions restantes.
 
-3 La Direction générale des douanes peut demander d’autres informations.
-4 Le bilan de COV doit être établi sur un formulaire officiel. La Direction générale
+3 La DGD peut demander d’autres informations.
+4 Le bilan de COV doit être établi sur un formulaire officiel. La DGD est habilitée à
 
-des douanes est habilitée à accepter d’autres formes.
+accepter d’autres formes.
+5 Si les frais liés à l’établissement des bilans de COV sont disproportionnés, la DGD
 
-10
-11
-12
-13
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
-Introduit par le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
-Introduit par le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
-
-Taxe d’incitation sur les composés organiques volatils
-
-814.018
-
-5 Si les frais liés à l’établissement des bilans de COV sont disproportionnés, la
-
-Direction générale des douanes peut accorder des exceptions aux al. 1 et 2.
+peut accorder des exceptions aux al. 1 et 2.
 
 Section 5
 
@@ -299,13 +503,16 @@ Art. 11
 
 Enregistrement
 
-Les personnes qui produisent des COV doivent se faire enregistrer à la Direction
-générale des douanes, qui tient un registre.
+Les personnes qui produisent des COV doivent se faire enregistrer à la DGD, qui
+tient un registre.
 Art. 12
 
 Naissance de la créance fiscale
 
 La créance fiscale naît:
+
+18
+
 a.
 
 pour les COV produits en Suisse, au moment où ils quittent l’entreprise productrice ou au moment où ils y sont utilisés;
@@ -316,50 +523,46 @@ pour les COV dont la taxe doit être payée ultérieurement selon l’art. 22,
 al. 2, au moment où le bénéficiaire utilise lui-même les COV ou les remet à
 des tiers.
 
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 604).
+
+7
+
+814.018
 Art. 13
+
+Protection de l’équilibre écologique
 
 Déclaration de taxe
 
 1 Les producteurs qui mettent dans le commerce ou utilisent eux-mêmes des COV,
 
-ainsi que les personnes qui pratiquent le commerce de gros de COV et qui sont autorisées à acquérir des COV temporairement non soumis à la taxe (art. 21, al. 2) doivent remettre une déclaration de taxe à la Direction générale des douanes jusqu’au
-15 du mois suivant le jour où naît la créance fiscale.14
+ainsi que les personnes qui pratiquent le commerce de gros de COV et qui sont autorisées à acquérir des COV temporairement non soumis à la taxe (art. 21, al. 2) doivent remettre une déclaration de taxe à la DGD jusqu’au 15 du mois suivant le jour
+où naît la créance fiscale.19
 2 Les personnes qui sont astreintes à s’acquitter ultérieurement de la taxe selon
 
 l’art. 22, al. 2, doivent remettre une déclaration de taxe à l’autorité cantonale compétente dans les six mois qui suivent la clôture de l’exercice.
 3 La déclaration de taxe contient des indications concernant la nature et les quantités
 
 de COV utilisés ou mis dans le commerce. Elle est établie sur un formulaire officiel.
-La Direction générale des douanes est habilitée à accepter d’autres formes.
+La DGD est habilitée à accepter d’autres formes.
 4 La déclaration de taxe sert de base à la détermination de la taxe. La vérification par
 
 les autorités compétentes est réservée.
 5 Quiconque remet une déclaration de taxe incomplète ou dépasse le délai imparti
 
-doit acquitter la taxe due majorée d’un intérêt moratoire.15
+doit acquitter la taxe due majorée d’un intérêt moratoire.20
 Art. 14
 
 Détermination de la taxe
 
 La taxe est déterminée en fonction de la quantité de COV enregistrée au moment de
 la naissance de la créance fiscale.
-
-14
-15
-
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
-Introduit par le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
-
-5
-
-814.018
 Art. 15
-
-Protection de l’équilibre écologique
 
 Taxation et délai de paiement
 
-1 La Direction générale des douanes fixe le montant de la taxe dans une décision.
+1 La DGD fixe le montant de la taxe dans une décision.
 2 Le délai de paiement est de 30 jours.
 3 Un intérêt moratoire est dû en cas de retard de paiement.
 
@@ -367,10 +570,9 @@ Art. 16
 
 Recouvrement des montants dus
 
-Si la Direction générale des douanes a, par erreur, omis de réclamer une taxe due,
-fixé une taxe insuffisante ou effectué un remboursement trop élevé, elle procède au
-recouvrement des montants dus dans un délai d’un an à compter de la publication de
-la décision.
+Si la DGD a, par erreur, omis de réclamer une taxe due, fixé une taxe insuffisante ou
+effectué un remboursement trop élevé, elle procède au recouvrement des montants
+dus dans un délai d’un an à compter de la publication de la décision.
 Art. 17
 
 Prescription de la créance fiscale
@@ -381,10 +583,22 @@ pris naissance.
 2 La prescription est interrompue:
 
 a.
+19
+20
+
+8
 
 lorsque la personne assujettie à la taxe reconnaît la créance fiscale;
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 604).
+Introduit par le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 604).
+
+Taxe d’incitation sur les composés organiques volatils
 
 b.
+
+814.018
 
 par tout acte par lequel les autorités compétentes font valoir la créance fiscale envers la personne assujettie à la taxe.
 
@@ -403,7 +617,7 @@ Conditions de remboursement
 
 1 La taxe n’est remboursée que si le bénéficiaire prouve que les COV ont été utilisés
 
-d’une manière qui les exonère de la taxe.16
+d’une manière qui les exonère de la taxe.21
 2 Les bénéficiaires doivent conserver tous les documents déterminants pour le rem-
 
 boursement de la taxe durant les cinq ans qui suivent le dépôt de la demande de
@@ -412,22 +626,8 @@ remboursement.
 cette règle les remboursements d’au moins 300 francs pour les COV exportés.
 3bis Plusieurs bénéficiaires peuvent se regrouper pour formuler une demande de
 remboursement commune. Le montant du remboursement est versé au représentant
-désigné par le groupe.17
-16
-17
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
-Introduit par le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
-
-Taxe d’incitation sur les composés organiques volatils
-
-814.018
-
-4 Le bénéficiaire doit prouver l’acquittement de la taxe.18
+désigné par le groupe.22
+4 Le bénéficiaire doit prouver l’acquittement de la taxe.23
 5 Dans la mesure où elles ne concernent pas des COV exportés, les demandes de
 
 remboursement ne peuvent être déposées qu’après la clôture de l’exercice.
@@ -448,13 +648,31 @@ Demande de remboursement
 1 Les demandes de remboursement de la taxe doivent être établies sur un formulaire
 
 officiel et déposées auprès:
+
+21
+22
+23
+
 a.
 
 des autorités cantonales compétentes;
 
 b.
 
-de la Direction générale des douanes, s’il s’agit de COV exportés.
+de la DGD, s’il s’agit de COV exportés.
+
+Nouvelle teneur selon le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 1765).
+Introduit par le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 1765).
+Nouvelle teneur selon le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 1765).
+
+9
+
+814.018
+
+Protection de l’équilibre écologique
 
 2 En ce qui concerne les COV exportés, la demande de remboursement doit com-
 
@@ -471,36 +689,19 @@ ou tout document permettant de calculer la quantité de COV exportés;
 
 c.
 
-les autres renseignements demandés par la Direction générale des douanes
-pour le calcul du montant du remboursement.
+les autres renseignements demandés par la DGD pour le calcul du montant
+du remboursement.
 
 Section 7
 Acquisition de COV temporairement non soumis à la taxe
-(procédure d’engagement formel)19
-Art. 2120
+(procédure d’engagement formel)24
+Art. 2125
 
 Autorisation
 
-1 La Direction générale des douanes peut autoriser des personnes à acquérir des
+1 La DGD peut autoriser des personnes à acquérir des COV temporairement non
 
-COV temporairement non soumis à la taxe si celles-ci s’engagent, pour au moins
-50 t de COV par an au total:
-
-18
-19
-20
-
-Nouvelle teneur selon le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 1765).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
-
-7
-
-814.018
-
-Protection de l’équilibre écologique
-
+soumis à la taxe si celles-ci s’engagent, pour au moins 50 t de COV par an au total:
 a.
 
 à les utiliser ou à les traiter d’une façon telle qu’ils ne puissent pénétrer dans
@@ -508,29 +709,57 @@ l’environnement; ou
 
 b.
 
-à les exporter.21
+à les exporter.26
 
-1a Elle peut aussi accorder cette autorisation à des personnes utilisant pour l’essentiel
-uniquement:
+1a …27
+1bis Elle peut aussi accorder cette autorisation à des personnes utilisant une substance
+figurant à l’annexe 1 de la présente ordonnance lorsqu’elles attestent:
 
 a.
 
-du styrène, lorsqu’elles attestent qu’elles utilisent au moins une tonne de cette substance par an; ou
+que la part de cette substance représente au moins 55 % de leur consommation totale de COV;
 
 b.
 
-une autre substance selon l’annexe 1 de la présente ordonnance, lorsqu’elles
-attestent qu’elles utilisent au moins une tonne de cette substance par an et
+qu’elles utilisent au moins une tonne de cette substance par an; et
+
+c.
+
 que celle-ci ne peut pénétrer dans l’environnement à la suite de la transformation chimique due aux procédés d’utilisation qu’à raison de 2 % au plus
-en moyenne.22
+en moyenne.28
 
 2 L’autorisation peut aussi être accordée aux personnes qui pratiquent le commerce
 
 de gros de COV et qui attestent qu’elles possèdent un stock moyen d’au moins 50 t
-de COV.23
-3 La déclaration d’engagement ou l’attestation doit être déposée auprès de la Direc-
+de COV.29
 
-tion générale des douanes.
+24
+25
+26
+27
+28
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 604).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 604).
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
+(RO 2002 3117).
+Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3049). Abrogé par le ch. I de l’O du
+27 juin 2012, avec effet au 1er janv. 2013 (RO 2012 3785).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+
+Taxe d’incitation sur les composés organiques volatils
+
+814.018
+
+3 La déclaration d’engagement ou l’attestation doit être déposée auprès de la DGD.
+4 La DGD tient un registre public des personnes autorisées à acquérir des COV
+
+temporairement non soumis à la taxe.30
 Art. 22
 
 Décompte
@@ -541,45 +770,20 @@ de COV à l’autorité cantonale au plus tard six mois après la clôture de l�
 2 Pour les COV utilisés de telle façon qu’ils ne sont pas exonérés de la taxe, la taxe
 
 doit être acquittée ultérieurement.
-3 …24
+3 …31
 4 Les documents relatifs à la procédure d’acquisition de COV temporairement non
 
 soumis à la taxe doivent être conservés durant les cinq ans qui suivent la remise du
-bilan de COV.25
-Art. 22a26
+bilan de COV.32
+Art. 22a33
 
 Rectification de la déclaration en douane
 
 La personne assujettie à l’obligation de déclarer qui demande une nouvelle taxation
-au sens de l’art. 34, al. 3, de la loi du 18 mars 2005 sur les douanes27 doit prouver
+au sens de l’art. 34, al. 3, de la loi du 18 mars 2005 sur les douanes34 doit prouver
 qu’une autorisation de se procurer des COV temporairement non soumis à la taxe
 existait au moment de la déclaration en douane initiale.
-21
-22
-23
-24
-25
-26
-27
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
-(RO 2002 3117).
-Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3049).
-Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
-(RO 2002 3117).
-Abrogé par le ch. I de l’O du 2 avril 2008, avec effet au 1er juin 2008 (RO 2008 1765).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
-Introduit par le ch. 43 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur
-depuis le 1er mai 2007 (RO 2007 1469).
-RS 631.0
-
-Taxe d’incitation sur les composés organiques volatils
-
-Art. 22b28
-
-814.018
+Art. 22b35
 
 Bilans de COV incomplets ou remise tardive
 
@@ -587,29 +791,55 @@ Bilans de COV incomplets ou remise tardive
 
 l’autorisation délivrée au sens de l’art. 21 est suspendue pendant trois ans à partir du
 début de l’exercice suivant.
-2 La Direction générale des douanes fixe une prolongation de délai pour la remise
+2 La DGD fixe une prolongation de délai pour la remise ultérieure d’un bilan de
 
-ultérieure d’un bilan de COV complet.
+COV complet.
 3 Un intérêt moratoire est dû sur la taxe devant être acquittée ultérieurement au sens
 
 de l’art. 22, al. 2, sur la base du bilan remis dans le délai prolongé. Il est dû à partir
 de l’échéance du délai de remise au sens de l’art. 22, al. 1.
+
+29
+30
+31
+32
+33
+34
+35
+
+Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002
+(RO 2002 3117).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+Abrogé par le ch. I de l’O du 2 avril 2008, avec effet au 1er juin 2008 (RO 2008 1765).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 604).
+Introduit par le ch. 43 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur
+depuis le 1er mai 2007 (RO 2007 1469).
+RS 631.0
+Introduit par le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er juin 2008
+(RO 2008 1765).
+
+11
+
+814.018
+
+Protection de l’équilibre écologique
+
 4 Si le délai prolongé au sens de l’al. 2 expire sans remise ultérieure de bilan, la
-Direction générale des douanes fixe la taxe devant être acquittée ultérieurement dans
-les limites de son pouvoir d’appréciation et en tenant compte des sorties de COV
-taxées les années précédentes.
+DGD fixe la taxe devant être acquittée ultérieurement dans les limites de son pouvoir d’appréciation et en tenant compte des sorties de COV taxées les années précédentes.
 
 Section 8
 
 Répartition du produit de la taxe
 
-Art. 2329
+Art. 2336
 
 Principe
 
 1 Les assureurs redistribuent le produit de la taxe à la population sur mandat et sous
 
-surveillance de l’office.
+surveillance de l’OFEV.
 2 La redistribution a lieu deux ans après (année de redistribution) sur la base du
 
 produit annuel de l’année de prélèvement.
@@ -619,23 +849,16 @@ produit annuel de l’année de prélèvement.
 a.
 
 ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du
-18 mars 1994 sur l’assurance-maladie (LAMal)30;
+18 mars 1994 sur l’assurance-maladie (LAMal)37;
 
 b.
 
 l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance
-militaire (LAM)31.
+militaire (LAM)38.
 
 5 Les assureurs redistribuent le produit annuel en montants égaux à toutes les per-
 
 sonnes qui, au cours de l’année de redistribution:
-
-28
-29
-
-30
-31
-
 a.
 
 sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1 ou 2,
@@ -645,31 +868,50 @@ b.
 
 sont domiciliées ou résident habituellement en Suisse.
 
-Introduit par le ch. I de l’O du 2 avril 2008, en vigueur depuis le 1er juin 2008
-(RO 2008 1765).
+6 Lorsque des personnes n’ont été assurées que temporairement auprès d’un assureur
+
+pendant l’année de redistribution, les montants sont redistribués au prorata de la
+durée d’affiliation.39
+7 Les assureurs déduisent les montants des primes exigibles durant l’année de redis-
+
+tribution.40
+
+36
+37
+38
+39
+40
+
+12
+
 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012,
-à l'exception de la 1re phrase de l'al. 7, en vigueur depuis le 1er janv. 2011
-(RO 2011 1951).
+sauf la 1re phrase de l’al. 7, en vigueur depuis le 1er janv. 2011 (RO 2011 1951).
 RS 832.10
 RS 833.1
+Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de
+CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de
+CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
 
-9
+Taxe d’incitation sur les composés organiques volatils
+
+Art. 23a41
 
 814.018
 
-Protection de l’équilibre écologique
+Versements aux assureurs
 
-6 Chaque assureur redistribue les montants à ses assurés en les déduisant de manière
+1 Le produit annuel est versé proportionnellement aux assureurs au plus tard le
 
-égale des primes exigibles durant l’année de redistribution. Il redistribue les montants au prorata de la durée d’affiliation aux personnes qu’il n’a assurées que temporairement pendant l’année de redistribution.
-7 Le produit annuel est versé proportionnellement aux assureurs au plus tard le
+30 juin de l’année de redistribution.
+2 L’élément déterminant pour le calcul de la part versée à chaque assureur est le
 
-30 juin de l’année de redistribution. L’élément déterminant pour le calcul de la part
-versée à chaque assureur est le nombre de ses assurés qui, au 1er janvier de l’année
-de redistribution, remplissent les conditions fixées à l’al. 5. La différence entre la
-part versée et la somme des montants effectivement redistribués est compensée
-l’année suivante.
-Art. 23a32
+nombre de ses assurés qui remplissent les conditions fixées à l’art. 23, al. 5, au
+1er janvier de l’année de redistribution.
+3 La différence entre la part versée et la somme des montants effectivement redistri-
+
+bués est compensée l’année suivante.
+Art. 23b42
 
 Organisation
 
@@ -689,12 +931,11 @@ de la somme des montants effectivement redistribués l’année précédente.
 
 temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de
 redistribution.
-Art. 23b33
+Art. 23c43
 
 Indemnisation des assureurs
 
-L’indemnisation des assureurs est régie par l’art. 25b de l’ordonnance du 8 juin 2007
-sur le CO234.
+L’indemnisation des assureurs est régie par l’art. 123 de l’ordonnance du 30 novembre 2012 sur le CO244.
 
 Section 9
 
@@ -704,44 +945,65 @@ Art. 24
 
 Disposition transitoire
 
-Les personnes qui produisent des COV doivent se faire enregistrer à la Direction
-générale des douanes dans un délai de trois mois à compter de l’entrée en vigueur de
-la présente ordonnance.
+Les personnes qui produisent des COV doivent se faire enregistrer à la DGD dans un
+délai de trois mois à compter de l’entrée en vigueur de la présente ordonnance.
 Art. 25
 
 Entrée en vigueur et première perception de la taxe d’incitation
 
 1 La présente ordonnance entre en vigueur le 1er janvier 1998.
-2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.35
-32
-33
-34
-35
+2 La taxe d’incitation est perçue pour la première fois le 1er janvier 2000.45
 
-10
+41
+42
+43
 
-Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 1951).
-Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2011
-(RO 2011 1951).
-RS 641.712
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998 (RO 1999 604).
+44
+
+Introduit par l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en
+vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+Anciennement art. 23a. Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 1951).
+Anciennement art. 23b. Introduit par le ch. I de l’O du 11 mai 2011 (RO 2011 1951).
+Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de
+CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+RS 641.711
+
+13
+
+814.018
+
+Protection de l’équilibre écologique
+
+Disposition transitoire de la modification du 27 juin 201246
+La demande d’approbation du plan de mesures en vue d’une exonération de la taxe
+en 2013 doit être déposée au plus tard le 30 avril 2013.
+
+45
+46
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999
+(RO 1999 604).
+RO 2012 3785
 
 814.018
 
 Taxe d’incitation sur les composés organiques volatils
 
-Annexe 136
+Annexe 147
 (art. 2, let. a)
 
 Liste positive des substances (composés organiques volatils
 [COV], soumis à la taxe)
-No du tarif37
+No de tarif48
 
 COV
 
 2915.2100
-ex382915.3980
+ex 2915.3980
+ex 2915.3980
 2915.3100
 2915.3980
 ex 2915.3980
@@ -761,6 +1023,7 @@ ex 2909.4390
 ex 2909.4390
 
 acide acétique
+akcétate de benzyle
 acétate de 2-n-butoxyéthyle
 acétate d’éthyle
 acétate d’isobutyle
@@ -802,14 +1065,14 @@ ex
 ex 2914.2200
 ex 2902.9099 + ex 3805.9000
 
-36
+47
 
-37
-38
+48
 
-No-CAS
+No CAS
 
 64-19-7
+140-11-4
 112-07-2
 141-78-6
 110-19-0
@@ -838,17 +1101,16 @@ divers
 99-87-6
 
 Nouvelle teneur selon le ch. II de l’O du 2 avril 2008 (RO 2008 1765 3433). Mise à jour
-selon le ch. 16 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes,
-en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+selon le ch. 16 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes
+(RO 2011 3331) et le ch. II al. 1 de l’O du 27 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 3785).
 RS 632.10 annexe
-«ex» signifie «dont»; en d’autres termes, seules les substances expressément
-mentionnées portant ce numéro de tarif sont soumises à la taxe sur les COV.
 
-11
+15
 
 814.018
 
-No du tarif
+No de tarif
 
 2903.1200
 ex 2909.1999
@@ -878,8 +1140,6 @@ ex
 ex
 ex
 ex
-ex
-ex
 
 2902.6090
 2912.1100
@@ -888,169 +1148,152 @@ ex
 2901.1099
 2901.1099
 2905.1980
+2914.4090
+
 2710.1299
-2902.1999
-2902.1999
-2902.1999
+ex 2902.1999
+ex 2902.1999
+ex 2902.1999
 
 2707.5090
 2905.1190
-ex 2909.4999
-ex 2909.4480
+
 *
 
-12
+16
 
 Protection de l’équilibre écologique
 
 COV
 
-No-CAS
+No CAS
 
 dichlorométhane (dichlorure de méthylène,
-75-09-2
 chlorure de méthylène)
 1,2-diéthoxyéthane (éther diéthylique
-629-14-1
 d’éthylèneglycol)
-110-71-4
 1,2-diméthoxyéthane
 1,4-dioxanne (dioxyde de diéthylène)
-123-91-1
-divers
 éther de pétrole ainsi que essence et ses
 fractions (mélanges d’hydrocarbures essentiellement non aromatiques)
-64-17-5
 éthanol, seulement s’il s’agit d’alcools
 impropres à la consommation
 (art. 31 de la loi fédérale sur l’alcool)
-éther de bis (2-éthoxyéthyle) (éther diéthylique 112-36-7
-de diéthylèneglycol)
-éther de bis (2-méthoxyéthyle) (éther diméthy- 111-96-6
-lique de diéthylèneglycol)
-60-29-7
+éther de bis (2-éthoxyéthyle) (éther diéthylique de diéthylèneglycol)
+éther de bis (2-méthoxyéthyle) (éther diméthylique de diéthylèneglycol)
 éther éthylique (oxyde de diéthyle, éther)
 éther diméthylique (oxyde de diméthyle)
-115-10-6
-108-20-3
 éther diisopropylique (oxyde de diisopropyle)
 éther di-n-propylique (oxyde de dipropyle)
-111-43-3
 1-éthoxypropane-2-ol (éther 1-éthylique
-1569-02-4
 d’alpha-propylèneglycol)
-110-80-5
 2-éthoxyéthanol (éther monoéthylique
 d’éthylèneglycol, éthylglycol)
-100-41-4
 éthylbenzène
 formaldehyde (méthanal)
-50-00-0
 formiate d’éthyle
-109-94-4
-107-31-3
 formiate de méthyle
 heptane
-142-82-5
 hexane
-110-54-3
 hexane-1-ol
-111-27-3
+4-hydroxy-4-méthylpentane-2-one
+(diacétone-alcool)
 huiles légères et préparations*
-divers
 D-limonène ([R]-p-mentha-1,8-diene)
-5989-27-5
-138-86-3
 DL-limonène ([RS]-p-mentha-1,8-diene)
 L-limonène ([S]-p-mentha-1,8-diene)
-5989-54-8
 D-, DL- et L-limonène d’essences terpéniques
 (p. ex. terpènes d’orange, dipentène)
 mélanges d’hydrocarbures aromatiques
-divers
 (entre autres solvant Naphta)
-67-56-1
 méthanol (alcool méthylique)
-1-méthoxypropane-2-ol (éther 1-méthylique
-107-98-2
-d’alpha-propylèneglycol)
-2-méthoxyéthanol (méthylglycol, méthyloxitol) 109-86-4
+
+75-09-2
 
 fractions dont le point d’ébullition ne dépasse pas 240 °C
 
+629-14-1
+110-71-4
+123-91-1
+divers
+64-17-5
+112-36-7
+111-96-6
+60-29-7
+115-10-6
+108-20-3
+111-43-3
+1569-02-4
+110-80-5
+100-41-4
+50-00-0
+109-94-4
+107-31-3
+142-82-5
+110-54-3
+111-27-3
+123-42-2
+divers
+5989-27-5
+138-86-3
+5989-54-8
+
+divers
+67-56-1
+
 Taxe d’incitation sur les composés organiques volatils
 
-814.018
-
-No du tarif
+No de tarif
 
 COV
 
-ex 2901.1099
-ex 2902.1999
-ex 2901.1099
+ex 2909.4999
+
+1-méthoxypropane-2-ol (éther 1-méthylique
+d’alpha-propylèneglycol)
+2-méthoxyéthanol (méthylglycol, méthyloxitol)
+2-(3-méthoxypropoxy)propane-1-ol
+2-méthylbutane (isopentane)
+méthylcyclohexane
+2-méthylpentane (isohexane)
+4-méthylpentane-2-one (méthyl isobutylcétone)
+2-méthylpropane-1-ol (isobutanol)
+2-méthylpropane (alcool isobutylique,
+isobutane)
+N-méthyl-2-pyrrolidone (1-méthyl-2-pyrrolidone,1-méthyl-2-pyrroli-dinone)
+Monométhyléther de dipropylènglycol
+(DPM) (mélanges d’isomères)
+pentane
+pentane-1-ol (alcool pentylique)
+pentane-2-ol (méthylpropylcarbinol)
+pentanols (mélanges d’isomères)
+pétrole*
+propane
+propane-1-ol (alcool propylique)
+propane-2-ol (alcool isopropylique)
+2-propoxyéthanol
+tetrachloroéthylène (perchloroéthylène)
+toluène
+trichloroéthylène
+tétrahydrofuranne (oxolanne)
+triméthylbenzènes (1,2,3-,1,2,4- et 1,3,5triméthylbenzène)
+
+ex 2909.4480
+ex
+ex
+ex
+ex
+
+2909.4999
+2901.1099
+2902.1999
+2901.1099
 2914.1300
+
 ex 2905.1490
 2711.1390 + ex 2901.1019
-
-2-méthylbutane (isopentane)
-78-78-4
-méthylcyclohexane
-108-87-2
-2-méthylpentane (isohexane)
-107-83-5
-4-méthylpentane-2-one (méthyl isobutylcétone) 108-10-1
-2-méthylpropane-1-ol (isobutanol)
-78-83-1
-2-méthylpropane (alcool isobutylique,
-75-28-5
-isobutane)
-872-50-4
-N-méthyl-2-pyrrolidone (1-méthyl-2-pyrrolidone,1-méthyl-2-pyrroli-dinone)
-pentane
-109-66-0
-pentane-1-ol (alcool pentylique)
-71-41-0
-pentane-2-ol (méthylpropylcarbinol)
-6032-29-7
-pentanols (mélanges d’isomères)
-divers
-pétrole*
-divers
-propane
-74-98-6
-propane-1-ol (alcool propylique)
-71-23-8
-propane-2-ol (alcool isopropylique)
-67-63-0
-2-propoxyéthanol
-2807-30-9
-100-42-5
-styrène
-tetrachloroéthylène (perchloroéthylène)
-127-18-4
-toluène
-108-88-3
-trichloroéthylène
-79-01-6
-tétrahydrofuranne (oxolanne)
-109-99-9
-triméthylbenzènes (1,2,3-,1,2,4- et 1,3,5526-73-8
-triméthylbenzène)
-95-63-6
-108-67-8
-white-spirits*
-divers
-95-47-6
-o-xylène
-m-xylène
-108-38-3
-p-xylène
-106-42-3
-divers
-xylènes (mélanges d’isomères)
-
 ex 2933.7900
+ex 2909.4999
 ex
 ex
 ex
@@ -1071,7 +1314,6 @@ ex
 2905.1290
 2905.1290
 2909.4480
-2902.5000
 2903.2300
 2707.2090 + 2902.3090
 2903.2200
@@ -1085,22 +1327,63 @@ ex
 
 *
 
-No-CAS
+white-spirits*
+o-xylène
+m-xylène
+p-xylène
+xylènes (mélanges d’isomères)
+
+814.018
+
+No CAS
+
+107-98-2
+109-86-4
+34590-94-8
+78-78-4
+108-87-2
+107-83-5
+108-10-1
+78-83-1
+75-28-5
+872-50-4
+divers
+109-66-0
+71-41-0
+6032-29-7
+divers
+divers
+74-98-6
+71-23-8
+67-63-0
+2807-30-9
+127-18-4
+108-88-3
+79-01-6
+109-99-9
+526-73-8
+95-63-6
+108-67-8
+divers
+95-47-6
+108-38-3
+106-42-3
+divers
 
 fractions dont le point d’ébullition ne dépasse pas 240 °C
 
-13
+17
 
 814.018
 
 Protection de l’équilibre écologique
 
-Annexe 239
+Annexe 249
 (art. 2, let. b)
 
 Liste positive des produits (mélanges et objets importés
 contenant des COV soumis à la taxe)
-No du tarif40
+No de tarif50
 
 Produit(s)/groupe(s) de produits
 
@@ -1146,8 +1429,6 @@ Extraits tannants d’origine végétale; tanins et leurs sels, éthers, esters 
 autres dérivés:
 – extrait de quebracho
 
-41
-
 1000
 2000
 ex 2208.
@@ -1165,23 +1446,22 @@ ex 2209. 0000
 2715. 0000
 3201.
 1000
-39
 
-40
-41
+49
 
-14
+50
+
+18
 
 Nouvelle teneur selon le ch. II de l’O du 2 avril 2008 (RO 2008 1765). Mise à jour selon
-le ch. 16 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur
-depuis le 1er janv. 2012 (RO 2011 3331).
+le ch. 16 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes
+(RO 2011 3331) et le ch. II al. 2 de l’O du 27 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 3785).
 RS 632.10 annexe
-«ex» signifie «dont»; en d’autres termes, seules les marchandises expressément
-mentionnées portant ce numéro de tarif sont soumises à la taxe sur les COV.
 
 Taxe d’incitation sur les composés organiques volatils
 
-No du tarif
+No de tarif
 
 Produit(s)/groupe(s) de produits
 
@@ -1279,13 +1559,13 @@ matière sèche
 – – outremer et ses préparations
 – – lithopone, autres pigments et préparations à base de sulfure de zinc
 
-15
+19
 
 814.018
 
 Protection de l’équilibre écologique
 
-No du tarif
+No de tarif
 
 Produit(s)/groupe(s) de produits
 
@@ -1322,7 +1602,7 @@ Produit(s)/groupe(s) de produits
 1900
 9000
 
-16
+20
 
 – – autres
 – produits inorganiques des types utilisés comme luminophores
@@ -1375,23 +1655,22 @@ concentrées ou sous forme solides:
 
 Taxe d’incitation sur les composés organiques volatils
 
-No du tarif
+No de tarif
 
 Produit(s)/groupe(s) de produits
 
 3301.
 
+1200
+1300
+1900
+2400
+2500
+2910
+2930
+
+2980
 9090
-3302.
-
-9000
-3303. 0000
-3304.
-
-1000
-2000
-3000
-9100
 9900
 3305.
 
@@ -1416,31 +1695,30 @@ Produit(s)/groupe(s) de produits
 4100
 4900
 
-Huiles essentielles (déterpénées ou non), y compris celles dites
-«concrètes» ou «absolues»; résinoïdes; oléorésines d’extraction; solutions
-concentrées d’huiles essentielles dans les graisses, les huiles fixes,
-les cires ou matières analogues, obtenues par enfleurage ou macération;
-sous-produits terpéniques résiduaires de la déterpénation des huiles
-essentielles; eaux distillées aromatiques et solutions aqueuses d’huiles
-essentielles:
-– autres
+Huiles essentielles (déterpénées ou non), y compris celles dites «concrètes» ou «absolues»; résinoïdes; oléorésines d’extraction; solutions concentrées d’huiles essentielles dans les graisses, les huiles fixes, les cires ou
+matières analogues, obtenues par enfleurage ou macération; sous-produits
+terpéniques résiduaires de la déterpénation des huiles essentielles; eaux
+distillées aromatiques et solutions aqueuses d’huiles essentielles:
+– huiles essentielles d’agrumes:
+– – d’orange
+– – de citron
 – – autres
-Mélanges de substances odoriférantes et mélanges (y compris les solutions
-alcooliques) à base d’une ou de plusieurs de ces substances, utilisés
-comme matières de base pour l’industrie; autres préparations à base de
-substances odoriférantes, des types utilisés pour la fabrication de
-boissons:
-– autres
-Parfums et eaux de toilette
-Produits de beauté ou de maquillage préparés et préparations pour
-l’entretien ou les soins de la peau, autres que les médicaments, y compris
-les préparations antisolaires et les préparations pour bronzer; préparations
-pour manucures ou pédicures:
-– produits de maquillage pour les lèvres
-– produits de maquillage pour les yeux
-– préparations pour manucures ou pédicures
-– autres:
-– – poudres, y compris les poudres compactes
+– huiles essentielles, autre que d’agrumes:
+– – de menthe poivrée (Mentha piperita)
+– – d’autres menthes
+– – autres:
+– – – huile d’eucalyptus et huile de santal
+– – – huiles d’absinthe, d’aiguilles de pin, d’anis, d’aspic, de badiane,
+de baume de gurjun, de bay, de bois de cabreuva, de bois de
+cèdre, de bois de gaïac, de bois de rose (y compris de linaloé du
+Mexique), de camphre, de cananga, de cannelle, de carvi,
+de citronnelle, de genévrier, de géranium, de girofle, de lavande
+ou de lavandin, de lemongrass, de litsea cubeba, de palmarosa,
+de patchouli, de petit-grain, de romarin, de rue, de sassafras,
+de shiu (de ho), de thym, de vétivier
+– – – autres
+– – autres:
+– – – autres
 – – autres
 Préparations capillaires:
 – shampooings
@@ -1471,13 +1749,13 @@ combustion
 – – autres
 – autres:
 
-17
+21
 
 814.018
 
 Protection de l’équilibre écologique
 
-No du tarif
+No de tarif
 
 Produit(s)/groupe(s) de produits
 
@@ -1506,7 +1784,7 @@ ex 3402.
 9100
 9900
 
-18
+22
 
 – – solutions liquides pour verres de contact ou pour yeux artificiels
 – – autres
@@ -1563,7 +1841,7 @@ des pelleteries ou d’autres matières
 
 Taxe d’incitation sur les composés organiques volatils
 
-No du tarif
+No de tarif
 
 814.018
 
@@ -1656,13 +1934,13 @@ chapitre:
 – – – autres
 – – fongicides:
 
-19
+23
 
 814.018
 
 Protection de l’équilibre écologique
 
-No du tarif
+No de tarif
 
 Produit(s)/groupe(s) de produits
 
@@ -1699,7 +1977,7 @@ Produit(s)/groupe(s) de produits
 1010
 1090
 
-20
+24
 
 – – – à base de soufre ou de composés cupriques
 – – – autres
@@ -1759,7 +2037,7 @@ ailleurs:
 
 Taxe d’incitation sur les composés organiques volatils
 
-No du tarif
+No de tarif
 
 814.018
 
@@ -1852,13 +2130,13 @@ hydrauliques de liquides pour freins et de liquides antigel
 – – autres
 – autres:
 
-21
+25
 
 814.018
 
 Protection de l’équilibre écologique
 
-No du tarif
+No de tarif
 
 Produit(s)/groupe(s) de produits
 
@@ -1909,7 +2187,7 @@ Produit(s)/groupe(s) de produits
 9990
 3906.
 
-22
+26
 
 – – pour l’alimentation des animaux
 – – autres
@@ -1969,7 +2247,7 @@ Polymères acryliques sous formes primaires:
 
 Taxe d’incitation sur les composés organiques volatils
 
-No du tarif
+No de tarif
 
 Produit(s)/groupe(s) de produits
 
@@ -2073,13 +2351,13 @@ sous formes primaires:
 
 814.018
 
-23
+27
 
 814.018
 
 Protection de l’équilibre écologique
 
-No du tarif
+No de tarif
 
 Produit(s)/groupe(s) de produits
 
@@ -2128,4 +2406,204 @@ primaires:
 0010
 0090
 
-24
+28
+
+814.018
+
+Taxe d’incitation sur les composés organiques volatils
+
+Annexe 351
+(art. 9, let. c)
+
+Réduction des émissions diffuses de COV
+1
+
+Exigences applicables à l’exploitation d’installations
+stationnaires
+Exigences générales
+Principe
+
+11
+111
+
+Tous les processus impliquant des COV doivent être optimisés afin de réduire les
+émissions diffuses de COV.
+
+112
+
+Captage et épuration des effluents gazeux
+
+1 Les processus doivent se faire dans des systèmes fermés, dans la mesure où l’état
+
+de la technique et les conditions d’exploitation le permettent et pour autant que cela
+soit économiquement supportable.
+2 Les effluents gazeux des systèmes fermés doivent être dirigés vers l’installation
+
+d’épuration.
+3 Les effluents gazeux issus de processus dans des systèmes non fermés doivent être
+
+dirigés vers l’installation d’épuration au moyen de hottes d’aspiration ou de systèmes d’aspiration à la source de forme adaptée et d’une puissance adéquate, soit
+directement, soit après que leur concentration en COV a été augmentée.
+4 Les effluents gazeux des locaux doivent être dirigés vers l’installation d’épuration,
+soit directement, soit après que leur concentration en COV a été augmentée.
+5 Les effluents gazeux selon les al. 2 à 4 doivent continuer d’être dirigés vers
+l’installation d’épuration après la fin de la production (fonctionnement post-production de l’installation d’épuration).
+6 Les al. 3 à 5 ne sont pas applicables s’il est établi que la concentration en COV des
+
+effluents gazeux est trop faible pour l’installation d’épuration.
+7 Le système d’évacuation des effluents gazeux doit faire l’objet d’un plan de main-
+
+tenance tenu à jour, qui définit en particulier comment garantir:
+
+51
+
+a.
+
+l’étanchéité du système d’évacuation des effluents gazeux; et
+
+b.
+
+le remplacement rapide des composants critiques pour le système.
+
+Introduite par le ch. II al. 3 de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 3785).
+
+29
+
+814.018
+
+113
+
+Protection de l’équilibre écologique
+
+Fermeture des récipients
+
+Les récipients contenant des COV doivent être équipés d’un dispositif de fermeture
+approprié.
+
+114
+
+Organisation du travail
+
+1 Des instructions de travail tenues à jour doivent régler l’utilisation correcte des
+
+solvants de manière à limiter les émissions de COV. Elles doivent également comprendre des règles de comportement en cas de fuite de solvants.
+2 Les collaborateurs doivent être régulièrement formés sur l’application des instruc-
+
+tions de travail.
+3 Le respect des instructions de travail doit être contrôlé régulièrement.
+
+115
+
+Documentation
+
+1 Un inventaire des sources d’émissions diffuses de COV et des flux entrants et
+sortants doit être dressé et tenu à jour. Il comprend notamment:
+
+a.
+
+un plan d’aération;
+
+b.
+
+une estimation des quantités de COV émis par chaque source.
+
+2 Les émissions diffuses de COV doivent être justifiées.
+
+12
+
+Exigences spécifiques aux processus
+
+En plus des exigences générales exposées au ch. 11, les exigences suivantes spécifiques aux processus doivent être respectées:
+Processus
+
+Exigence
+
+– Remplissage et transvasement
+
+– Dans la mesure où l’état de la technique et les conditions d’exploitation le permettent et pour autant que
+cela soit économiquement supportable: système de
+récupération des vapeurs
+– Sinon: diriger les effluents gazeux vers l’installation
+d’épuration au moyen de hottes d’aspiration ou de
+systèmes d’aspiration à la source de forme adaptée et
+d’une puissance adéquate
+– Dans les installations de mélange fermées: alimentation en solvants par un système fermé
+– Pour les autres processus de mélange: équiper les
+récipients d’un dispositif de fermeture étanche; diriger les fuites d’effluents gazeux vers l’installation
+d’épuration au moyen de hottes d’aspiration ou de
+systèmes d’aspiration à la source de forme adaptée et
+d’une puissance adéquate
+
+– Mélanges de substances
+
+30
+
+Taxe d’incitation sur les composés organiques volatils
+
+Processus
+
+Exigence
+
+– Séchage et cuisson lors
+de travaux d’impression, de
+contrecollage et de revêtement
+– Nettoyage de produits et
+de piècesa
+
+– En système fermé
+
+– Nettoyage de récipients et
+nettoyage en général
+– Entreposage
+
+– Elimination
+a
+
+814.018
+
+– Dans les installations de nettoyage fermées: séchage
+par ventilation ou sous vide
+– Dans les installations de nettoyage manuelles:
+asservissement du système de fermeture
+– Nettoyage et séchage hors système fermé uniquement
+dans des locaux fermés; entreposage des ustensiles
+de nettoyage contaminés avec des solvants dans des
+récipients fermés
+– Dans des récipients fermés ou en système fermé;
+équilibrage de la pression en dirigeant les effluents
+gazeux vers l’installation d’épuration ou au moyen
+d’une soupape de contrepression
+– Par une conduite menant au centre d’élimination ou
+dans des récipients fermés
+
+Lorsque des COV halogénés sont utilisés, l’annexe 2, ch. 87, OPair s’applique.
+
+13
+
+Exigences équivalentes
+
+Sur demande, les exigences de la présente annexe peuvent être remplacées par
+d’autres exigences si elles permettent de réduire les émissions diffuses de COV d’au
+moins autant.
+
+2
+
+Directives spécifiques aux branches
+
+1 Pour concrétiser les exigences de la présente annexe, l’OFEV édicte des directives
+
+spécifiques aux branches. Selon la branche, ces directives peuvent contenir des
+exigences supplémentaires.
+2 L’OFEV adapte les directives tous les cinq ans.
+3 Lorsqu’il adopte ou modifie les directives, l’OFEV consulte les cantons et les
+
+branches économiques concernées et tient compte de l’évolution de la technologie.
+
+31
+
+814.018
+
+32
+
+Protection de l’équilibre écologique
