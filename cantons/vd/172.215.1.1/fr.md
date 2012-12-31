@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/124557/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/124560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Adopté le 02.07.2012, entrée en vigueur le 01.07.2012 - Etat au 01.07.2012 (en vigueur)
+Adopté le 02.07.2012, entrée en vigueur le 01.07.2012 - Etat au 01.01.2013 (en vigueur)
 
 ARRÊTÉ
 172.215.1.1
@@ -23,7 +23,7 @@ vu l'article 14 du règlement du 2 juillet 2012 sur les départements de l'admin
 vu le préavis de la Chancellerie d'Etat
 arrête
 
-Art. 1
+Art. 1 1
 1
 
 Le Département de la sécurité et de l'environnement comprend les services suivants :
@@ -32,9 +32,7 @@ Le Département de la sécurité et de l'environnement comprend les services sui
 – Police cantonale
 – Service des automobiles et de la navigation
 – Service de la sécurité civile et militaire
-– Service des eaux, sols et assainissement
-– Service des forêts, de la faune et de la nature
-– Service de l'environnement et de l'énergie
+– Direction générale de l'environnement
 – Service de la consommation et des affaires vétérinaires.
 2
 Ce département comprend l'entité stratégique suivante : Bureau de l'égalité entre femmes et hommes.
@@ -90,10 +88,13 @@ Art. 5
 1
 
 Le Département de l'économie et du sport comprend les services suivants :
+–
+–
+
+Secrétariat général
+Service de l'emploi
 
 172.215.1.1
-–
-–
 –
 –
 –
@@ -101,8 +102,6 @@ Le Département de l'économie et du sport comprend les services suivants :
 
 A. composition des départements et noms des services
 
-Secrétariat général
-Service de l'emploi
 Service de l'agriculture
 Service de l'éducation physique et du sport
 Service de la population
@@ -141,15 +140,18 @@ Art. 9
 
 La Chancellerie d'Etat est chargée de l'exécution du présent arrêté qui entre en vigueur le 1er juillet 2012.
 
-172.215.1.1
-
 Tableau des modifications ( AdésA )
 
+172.215.1.1
+
 en vigueur
-Etat au 01.07.2012
+Etat au 01.01.2013
 
 Arrêté sur la composition des départements et les noms des
 services de l'administration (AdésA)
+
+172.215.1.1-01
+
 du 02.07.2012
 
 (RA/FAO 10.07.2012)
@@ -157,6 +159,29 @@ du 02.07.2012
 ev le 01.07.2012
 
 (RA/FAO 10.07.2012)
+
+modif. en
+
+(RA/FAO 25/28.12.2012)
+
+ev le 01.01.2013
+
+(RA/FAO 25/28.12.2012)
+
+bloc le 12.12.2012
+Actes liés
+Art.
+1
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 172.215.1.1
 
