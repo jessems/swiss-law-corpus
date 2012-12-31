@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "805.100"
-title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern, die Tages- und Nachtpflegestrukturen, die Sozialmedizinischen Zentren und die selbständigen Pflegefachpersonen"
+title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Alters- und Pflegeheime, die Wartebetten in den Spitälern, die Tages- und Nachtpflegestrukturen, die Sozialmedizinischen Zentren, die selbständigen Pflegefachpersonen und die Walliser Diabetes-Gesellschaft als Organisation für Krankenpflege und Hilfe zu Hause"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/99694/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/99695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19489"
 format: "pdf"
 ---
@@ -18,8 +18,11 @@ Kosten und der Restbeiträge der öffentlichen
 Hand für die Alters- und Pflegeheime, die
 Wartebetten in den Spitälern, die Tages- und
 Nachtpflegestrukturen, die Sozialmedizinischen
-Zentren und die selbständigen Pflegefachpersonen
-vom 18. Januar 2012
+Zentren, die selbständigen Pflegefachpersonen und
+die Walliser Diabetes-Gesellschaft als
+Organisation für Krankenpflege und Hilfe zu
+Hause
+vom 28. November 2012
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
 eingesehen das Bundesgesetz über die Krankenversicherung (KVG) vom 18.
@@ -45,24 +48,24 @@ b) die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im
 Wallis wohnhaften Versicherten, gemäss Artikel 1 Buchstabe a des
 Dekrets über die Finanzierung der Langzeitpflege.
 Art. 2
-Fakturierbare Kosten 2012
+Fakturierbare Kosten 2013
 1
 Für die Alters- und Pflegeheime betragen die fakturierbaren Kosten für die
 Pflegeleistungen pro Tag:
 a) bei einem Pflegebedarf bis 20 Minuten: 14.50 Franken;
-b) bei einem Pflegebedarf von 21 bis 40 Minuten: 30.50 Franken;
-c) bei einem Pflegebedarf von 41 bis 60 Minuten: 51 Franken;
-d) bei einem Pflegebedarf von 61 bis 80 Minuten: 72 Franken;
-e) bei einem Pflegebedarf von 81 bis 100 Minuten: 92 Franken;
-f) bei einem Pflegebedarf von 101 bis 120 Minuten: 114 Franken;
 
 805.100
--2g) bei einem Pflegebedarf von 121 bis 140 Minuten: 134.50 Franken;
-h) bei einem Pflegebedarf von 141 bis 160 Minuten: 153.50 Franken;
-i) bei einem Pflegebedarf von 161 bis 180 Minuten: 174 Franken;
-j) bei einem Pflegebedarf von 181 bis 200 Minuten: 194 Franken;
-k) bei einem Pflegebedarf von 201 bis 220 Minuten: 213 Franken;
-l) bei einem Pflegebedarf von mehr als 220 Minuten: 247 Franken.
+-2b) bei einem Pflegebedarf von 21 bis 40 Minuten: 30.50 Franken;
+c) bei einem Pflegebedarf von 41 bis 60 Minuten: 51 Franken;
+d) bei einem Pflegebedarf von 61 bis 80 Minuten: 71 Franken;
+e) bei einem Pflegebedarf von 81 bis 100 Minuten: 91 Franken;
+f) bei einem Pflegebedarf von 101 bis 120 Minuten: 111 Franken;
+g) bei einem Pflegebedarf von 121 bis 140 Minuten: 131 Franken;
+h) bei einem Pflegebedarf von 141 bis 160 Minuten: 151 Franken;
+i) bei einem Pflegebedarf von 161 bis 180 Minuten: 171 Franken;
+j) bei einem Pflegebedarf von 181 bis 200 Minuten: 191 Franken;
+k) bei einem Pflegebedarf von 201 bis 220 Minuten: 210 Franken;
+l) bei einem Pflegebedarf von mehr als 220 Minuten: 242 Franken.
 2
 Für die Sozialmedizinischen Zentren betragen die fakturierbaren Kosten für
 die Pflegeleistungen pro Stunde:
@@ -75,23 +78,30 @@ für die Pflegeleistungen pro Stunde:
 a) 87 Franken für die Leistungen der Abklärung und Beratung;
 b) 79 Franken für die Leistungen der Untersuchung und Behandlung;
 c) 70 Franken für die Leistungen der Grundpflege.
+4
+Für die Walliser Diabetes-Gesellschaft als Organisation für Krankenpflege
+und Hilfe zu Hause betragen die fakturierbaren Kosten für die Fusspflege bei
+Diabetikern pro Stunde:
+a) 87 Franken für die Leistungen der Abklärung und Beratung;
+b) 79 Franken für die Leistungen der Untersuchung und Behandlung;
+c) 70 Franken für die Leistungen der Grundpflege.
 Art. 3
-Restbeitrag 2012
+Restbeitrag 2013
 1
 Für die Alters- und Pflegeheime betragen die Restbeiträge an den
 Pflegekosten pro Tag:
-a) bei einem Pflegebedarf bis 20 Minuten: 5.20 Franken;
-b) bei einem Pflegebedarf von 21 bis 40 Minuten: 11.90 Franken;
-c) bei einem Pflegebedarf von 41 bis 60 Minuten: 23.10 Franken;
-d) bei einem Pflegebedarf von 61 bis 80 Minuten: 34.80 Franken;
-e) bei einem Pflegebedarf von 81 bis 100 Minuten: 45.50 Franken;
-f) bei einem Pflegebedarf von 101 bis 120 Minuten: 58.20 Franken;
-g) bei einem Pflegebedarf von 121 bis 140 Minuten: 69.40 Franken;
-h) bei einem Pflegebedarf von 141 bis 160 Minuten: 79.10 Franken;
-i) bei einem Pflegebedarf von 161 bis 180 Minuten: 90.30 Franken;
-j) bei einem Pflegebedarf von 181 bis 200 Minuten: 101 Franken;
-k) bei einem Pflegebedarf von 201 bis 220 Minuten: 110.70 Franken;
-l) bei einem Pflegebedarf von mehr als 220 Minuten: 135.40 Franken.
+a) bei einem Pflegebedarf bis 20 Minuten: 5.35 Franken;
+b) bei einem Pflegebedarf von 21 bis 40 Minuten: 12.20 Franken;
+c) bei einem Pflegebedarf von 41 bis 60 Minuten: 23.55 Franken;
+d) bei einem Pflegebedarf von 61 bis 80 Minuten: 34.40 Franken;
+e) bei einem Pflegebedarf von 81 bis 100 Minuten: 45.25 Franken;
+f) bei einem Pflegebedarf von 101 bis 120 Minuten: 56.10 Franken;
+g) bei einem Pflegebedarf von 121 bis 140 Minuten: 66.95 Franken;
+h) bei einem Pflegebedarf von 141 bis 160 Minuten: 77.80 Franken;
+i) bei einem Pflegebedarf von 161 bis 180 Minuten: 88.65 Franken;
+j) bei einem Pflegebedarf von 181 bis 200 Minuten: 99.50 Franken;
+k) bei einem Pflegebedarf von 201 bis 220 Minuten: 109.35 Franken;
+l) bei einem Pflegebedarf von mehr als 220 Minuten: 132.20 Franken.
 2
 Für die Sozialmedizinischen Zentren betragen die Restbeiträge an den
 Pflegekosten pro Stunde:
@@ -101,6 +111,15 @@ c) 15.40 Franken für die Leistungen der Grundpflege.
 3
 Für die selbständigen Pflegefachpersonen betragen die Restbeiträge an den
 Pflegekosten pro Stunde:
+
+805.100
+-3a) 7.20 Franken für die Leistungen der Abklärung und Beratung;
+b) 13.60 Franken für die Leistungen der Untersuchung und Behandlung;
+c) 15.40 Franken für die Leistungen der Grundpflege.
+4
+Für die Walliser Diabetes-Gesellschaft als Organisation für Krankenpflege
+und Hilfe zu Hause betragen die Restbeiträge an den Pflegekosten für die
+Fusspflege bei Diabetikern pro Stunde:
 a) 7.20 Franken für die Leistungen der Abklärung und Beratung;
 b) 13.60 Franken für die Leistungen der Untersuchung und Behandlung;
 c) 15.40 Franken für die Leistungen der Grundpflege.
@@ -108,13 +127,11 @@ Art. 4
 Wartebetten der Spitäler
 Die Finanzierung für die Alters- und Pflegeheime im Sinne des vorliegenden
 Beschlusses wird analog für die Wartebetten der Spitäler angewendet.
-
-805.100
--3Art. 5
+Art. 5
 Tages- oder Nachtpflegestrukturen
-Die fakturierbaren Kosten und die Restbeiträge für das Jahr 2012 für die
+Die fakturierbaren Kosten und die Restbeiträge für das Jahr 2013 für die
 Tages- oder Nachtpflegestrukturen werden vom Departement für Finanzen,
-Institutionen und Gesundheit (DFIG) auf Basis der effektiven Rechnung 2012
+Institutionen und Gesundheit (DFIG) auf Basis der effektiven Rechnung 2013
 der Institutionen festgelegt.
 Art. 6
 Ausserkantonale Behandlungen von Walliser Versicherten
@@ -124,11 +141,11 @@ diesem Beschluss festgelegt sind.
 Art. 7
 Schlussbestimmungen
 Das DFIG wird mit der Ausführung dieses Beschlusses beauftragt, welcher im
-Amtsblatt veröffentlicht wird. Er tritt am 1. Januar 2012 in Kraft und verfällt
+Amtsblatt veröffentlicht wird. Er tritt am 1. Januar 2013 in Kraft und verfällt
 beim Inkrafttreten des Gesetzes über die Langzeitpflege vom 14. September
-2011, jedoch spätestens am 31. Dezember 2012.
-So beschlossen im Staatsrat zu Sitten, den 18. Januar 2012.
-Der Präsident des Staatsrates: Jacques Melly
+2011, jedoch spätestens am 31. Dezember 2013.
+So beschlossen im Staatsrat zu Sitten, den 28. November 2012.
+Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
 Der Staatskanzler: Philipp Spörri
 
 Powered by TCPDF (www.tcpdf.org)
