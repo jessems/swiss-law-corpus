@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.05.2"
 title: "RÈGLEMENT d'organisation de la conduite de l'organisation policière vaudoise"
 lang: "fr"
-version: "2012-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/958cf899-b527-4a99-a414-5083200224b1/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/133.05.2?id=942a98f6-c300-4c79-a4e7-e03538d89138"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24278"
 format: "portal-html"
 ---
@@ -41,25 +41,25 @@ arrête
 
 ###### Art. 3
 
-<sup>1</sup> Le département en charge de la sécurité (ci-après : le département) exerce les prérogatives prévues par l'article 15 de la loi.
+<sup>1</sup> Le département en charge de la sécurité (ci-après : le département)[^2] exerce les prérogatives prévues par l'article 15 de la loi[^1].
 
 ## Section II Le Conseil cantonal de sécurité
 
 ###### Art. 4 Compétences
 
-<sup>1</sup> Le Conseil cantonal de sécurité exerce toutes les prérogatives que la loi lui confère et qui ne sont pas déléguées à la Direction opérationnelle ou à une autre autorité.
+<sup>1</sup> Le Conseil cantonal de sécurité exerce toutes les prérogatives que la loi[^1] lui confère et qui ne sont pas déléguées à la Direction opérationnelle ou à une autre autorité.
 
 <sup>2</sup> Il est assisté par un secrétaire qui assure le suivi des dossiers et la préparation des séances en coordination avec le chef de la Direction opérationnelle.
 
-###### Art. 5 Désignation des membres[^2]
+###### Art. 5 Désignation des membres[^3]
 
 <sup>1</sup> Les conseillers municipaux membres du Conseil cantonal de sécurité sont désignés au début de la législature communale.
 
 <sup>2</sup> Le conseiller municipal en charge du dicastère de la police de Lausanne est membre de plein droit du Conseil cantonal de sécurité.
 
-<sup>3</sup> Les communes au bénéfice d'une accréditation ou membres d'une association de communes, d'une fédération ou d'une agglomération au bénéfice d'une accréditation règlent la nomination de leur représentant au Conseil cantonal de sécurité sur proposition de la conférence des directeurs de polices municipales vaudoises (CDPMV).
+<sup>3</sup> Le représentant au Conseil cantonal de sécurité des communes au bénéfice d'une accréditation ou membres d'une association de communes, d'une fédération ou d'une agglomération au bénéfice d'une accréditation est désigné par la conférence des directeurs de polices municipales vaudoises (CDPMV).
 
-<sup>4</sup> Les communes sans police communale règlent sur proposition conjointe des associations faîtières des communes, soit l'Union des communes vaudoises (UCV) et l'Association des communes vaudoises (AdCV), la nomination de leur représentant au Conseil cantonal de sécurité.
+<sup>4</sup> Le représentant au Conseil cantonal de sécurité des communes sans police communale est désigné de concert par l'Union des communes vaudoises (UCV) et l'Association des communes vaudoises (AdCV).
 
 <sup>5</sup> Les représentants des communes restent en principe en fonction pour toute la durée de la législature.
 
@@ -89,7 +89,7 @@ arrête
 
 ###### Art. 8 Compétences
 
-<sup>1</sup> La Direction opérationnelle exerce toutes les prérogatives que la loi lui confère et qui ne sont pas déléguées à une autre autorité.
+<sup>1</sup> La Direction opérationnelle exerce toutes les prérogatives que la loi[^1] lui confère et qui ne sont pas déléguées à une autre autorité.
 
 <sup>2</sup> Elle est assistée par une cellule d'appui composée paritairement de cadres de la police cantonale et des polices communales. Si la situation l'exige, elle peut renforcer cette cellule et constituer des groupes de travail.
 
@@ -153,7 +153,7 @@ arrête
 
 ###### Art. 16 Travaux de mise en oeuvre
 
-<sup>1</sup> La Direction opérationnelle édicte toutes les directives nécessaires à la mise en œuvre de la loi et du présent règlement dans un délai de trois ans dès l'entrée en vigueur de la loi.
+<sup>1</sup> La Direction opérationnelle édicte toutes les directives nécessaires à la mise en œuvre de la loi[^1] et du présent règlement dans un délai de trois ans dès l'entrée en vigueur de la loi.
 
 <sup>2</sup> Les directives existantes avant l'entrée en vigueur de la loi demeurent applicables jusqu'à ce qu'elles soient remplacées par d'autres directives de la Direction opérationnelle.
 
@@ -170,5 +170,5 @@ arrête
 <sup>1</sup> Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2012.
 
 [^1]: Loi du 13.09.2011 sur l'organisation policière vaudoise (BLV 133.05)
-[^2]: Historique: Modif. 1 du 28.11.2012 (Modification Al. 3-4; entrée en vigueur au 01.01.2013)
-[^3]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 28.11.2012 (Modification Al. 3-4; entrée en vigueur au 01.01.2013)
