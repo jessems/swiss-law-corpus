@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20120701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 1er juillet 2012)
+du 30 octobre 2002 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -350,8 +350,9 @@ l’utilisation des moyens financiers.
 
 contributions de ses membres durant la durée de validité de l’obligation de cotisation
 des non-membres, les cotisations des non-membres sont réduites en conséquence.
-L’organisation informe le Département fédéral de l’économie des modifications de
-contribution. Le Département fédéral de l’économie adapte l’annexe en conséquence.6
+L’organisation informe le Département fédéral de l’économie, de la formation et de
+la recherche (DEFR)6 des modifications de contribution. Le DEFR adapte l’annexe
+en conséquence.7
 3 Elles ne doivent en aucun cas être affectées au financement de mesures dont les
 
 bénéfices sont réservés aux membres des interprofessions et des organisations de
@@ -360,14 +361,19 @@ producteurs.
 
 révision indépendant le contrôle de l’utilisation correcte des contributions versées
 par les non-membres. Le résultat des contrôles fait partie intégrante du rapport visé à
-l’art. 13.7
+l’art. 13.8
 
 5
 6
+
 7
+8
 
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5581).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5581).
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
@@ -398,8 +404,8 @@ Art. 13
 Obligation de rendre compte
 
 Les interprofessions et les organisations de producteurs dont les mesures d’entraide
-bénéficient d’une extension doivent présenter chaque année au Département fédéral
-de l’économie un rapport concernant la réalisation et l’effet des mesures.
+bénéficient d’une extension doivent présenter chaque année au DEFR un rapport
+concernant la réalisation et l’effet des mesures.
 Art. 14
 
 Transmission des données
@@ -421,7 +427,7 @@ Art. 15
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 sur les interprofessions et les organisations de
-producteurs8 est abrogée.
+producteurs9 est abrogée.
 Art. 16
 
 Dispositions transitoires
@@ -434,7 +440,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-8
+9
 
 6
 
@@ -443,7 +449,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2003.
 Interprofessions et organisations de producteurs
 
 919.117.72
-Annexe 19
+Annexe 110
 (art. 10)
 
 A. Interprofession du Gruyère
@@ -490,7 +496,7 @@ en ce qui concerne la teneur en eau, en matière grasse ou en sel, doivent acqui
 montants mentionnés dans la grille ci-dessous.
 Critères d’évaluation:
 
-9
+10
 
 a.
 
@@ -502,7 +508,7 @@ teneur en matière grasse dans l’extrait sec supérieure à 530 g/kg;
 
 Mise à jour selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6465), le ch. I de l’O du
 du 31 août 2011 (RO 2011 4347), le ch. II de l’O du 26 oct. 2011 (RO 2011 5481) et le
-ch. I de l’O du 23 mai 2012, en vigueur depuis le 1er juillet 2012 (RO 2012 3471).
+ch. I de l’O du 23 mai 2012, en vigueur depuis le 1er juil. 2012 (RO 2012 3471).
 
 7
 
@@ -589,7 +595,7 @@ utilisateurs de lait non-membres de l’interprofession du lait (IP Lait).
 2. Définitions
 a.
 
-Organisation de producteurs: organisation au sens de l’art. 4 de l’ordonnance du 10 novembre 2004 sur l’exemption du contingentement laitier2, en
+Organisation de producteurs: organisation au sens de l’art. 4 de l’ordonnance du 10 novembre 2004 sur l’exemption du contingentement laitier11, en
 vigueur jusqu’au 30 avril 2009;
 
 b.
@@ -605,11 +611,11 @@ cru;
 d.
 
 Utilisateur de lait: Utilisateur de lait au sens de l’art. 4 de l’ordonnance du
-7 décembre 1998 sur la terminologie agricole3.
+7 décembre 1998 sur la terminologie agricole12.
 
 3. Contrat d’achat de lait
 3.1 Les contrats d’achat de lait au sens de l’art. 36b, al. 2 de la loi du 29 avril 1998
-sur l’agriculture (LAgr)10 conclus par les producteurs de lait avec un utilisateur de
+sur l’agriculture (LAgr)13 conclus par les producteurs de lait avec un utilisateur de
 lait, une organisation de producteurs ou un groupement de producteurs doivent:
 a.
 
@@ -639,9 +645,9 @@ C
 3.2 Les utilisateurs de lait doivent passer un contrat sous forme écrite avec les
 marchands de lait, les organisations de producteurs et les groupements de producteurs. Le contrat doit:
 
-2
-3
-10
+11
+12
+13
 
 a.
 
@@ -750,7 +756,7 @@ L’obligation des non-membres de respecter les dispositions est applicable jusq
 
 Agriculture
 
-Annexe 211
+Annexe 214
 (art. 11)
 
 A. Organisation de producteurs Producteurs Suisses de Lait
@@ -800,14 +806,14 @@ la quantité de lait vendue aux utilisateurs par les producteurs.
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
 31 décembre 2015.
 
-11
+14
 
 12
 
 Mise à jour selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6465), le ch. I des O du 25
 fév. 2009 (RO 2009 883), du 18 nov. 2009 (RO 2009 5883), du 25 mai 2011
 (RO 2011 2417), du 31 août 2011 (RO 2011 4347), le ch. II de l’O du 26 oct. 2011
-(RO 2011 5481) et le ch. I de l’O du 23 mai 2012, en vigueur depuis le 1er juillet 2012
+(RO 2011 5481) et le ch. I de l’O du 23 mai 2012, en vigueur depuis le 1er juil. 2012
 (RO 2012 3471).
 
 Interprofessions et organisations de producteurs
@@ -838,7 +844,7 @@ d.
 Les contributions versées conformément au ch. 1 doivent être utilisées pour des
 mesures de communication liées au marketing de l’agriculture suisse conformément
 à l’art. 1 de l’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes
-de produits agricoles12.
+de produits agricoles15.
 3. Transmission de données
 L’office transmet sur demande à l’USP les adresses des détenteurs de bétail et les
 données concernant leurs cheptels.
@@ -862,7 +868,7 @@ b.
 (production d’œufs) ou 500 poules pondeuses sont assujettis à l’obligation de payer
 des contributions.
 
-12
+15
 
 [RO 1998 3205, 2000 187 art. 22 al. 1 ch. 23, 2002 4311, 2003 5415. RO 2006 2695
 art. 19]. Voir actuellement l’O du 9 juin 2006 sur la promotion des ventes de produits
@@ -1064,7 +1070,7 @@ est déterminante.
 1.2 Les encaveurs non-membres versent, par kilogramme de raisin encavé, une
 contribution annuelle de 0,55 centime à l’IVVS en tant qu’interprofession au sens de
 l’art. 2, al. 2. La déclaration d’encavage selon l’art. 29, al. 6, de l’ordonnance du
-14 novembre 2007 sur le vin13 de l’année qui précède l’encaissement est déterminante.
+14 novembre 2007 sur le vin16 de l’année qui précède l’encaissement est déterminante.
 1.3 Les non-membres sont libérés de l’obligation de payer la contribution lorsque le
 canton, une interprofession ou une organisation cantonale perçoit des contributions
 en faveur de la promotion selon ses propres dispositions auprès de tous les acteurs et
@@ -1085,7 +1091,7 @@ supracantonales membres de l’IVVS les adresses des producteurs et encaveurs.
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
 31 décembre 2014.
 
-13
+16
 
 RS 916.140
 
