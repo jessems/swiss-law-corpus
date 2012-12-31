@@ -4,8 +4,8 @@ sr: "741.437"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/596"
 title: "Verordnung des UVEK vom 21. August 2002 über Wartung und Nachkontrolle von Motorwagen betreffend Abgas- und Rauchemissionen"
 lang: "de"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/596/20051001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-596-20051001-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/596/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-596-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,12 @@ betreffend Abgas- und Rauchemissionen
 
 741.437
 
-vom 21. August 2002 (Stand am 27. September 2005)
+vom 21. August 2002 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
-gestützt auf Artikel 59a Absatz 5 der Verkehrsregelnverordnung
-vom 13. November 19621 (VRV)
-sowie auf Artikel 220 Absatz 1 Buchstabe b der Verordnung vom 19. Juni 19952
-über die technischen Anforderungen an Strassenfahrzeuge (VTS),
+gestützt auf Artikel 220 Absatz 1 Buchstabe b der Verordnung vom 19. Juni 19951
+über die technischen Anforderungen an Strassenfahrzeuge (VTS),2
 verordnet:
 
 1
@@ -44,29 +42,35 @@ Der Betrieb, der die Abgaswartung durchführt, muss kein eigenes
 Abgasmessgerät besitzen. Er muss jedoch dessen Verfügbarkeit glaubhaft
 machen können.
 
-1.1.3
+1.1.33
 
-Für Abgaswartungen an Fahrzeugen mit OBD-System (s. Ziff. 1.2.9)
-genügt es, wenn der Betrieb neben den in Artikel 35 Absatz 3 VTS verlangten Kenntnissen, Werkstattunterlagen, Werkzeugen und Einrichtungen über ein Gerät verfügt, das es erlaubt, den OBD-Fehlerspeicher auf
-Einträge zu überprüfen und anhand der gespeicherten Fehlercodes
-Defekte oder Störungen zu lokalisieren.
+…
 
 1.2
 
 Abgas-Wartungsdokument
 
-1.2.1
+1.2.14
 
 Inhalt und Form
 Das Abgas-Wartungsdokument muss mindestens die im Anhang aufgeführten Rubriken und Angaben in den drei Amtssprachen enthalten. In der
 formalen Gestaltung sind die Herausgeber frei; das Abgas-Wartungsdokument kann als Einheit im Serviceheft integriert sein.
-Die besonderen Bestimmungen für Katalysator-Fahrzeuge und OBDFahrzeuge gelten nur, wenn im Abgas-Wartungsdokument die entsprechende Bestätigung vorhanden ist.
+Die besonderen Bestimmungen für Katalysator-Fahrzeuge gelten nur,
+wenn im Abgas-Wartungsdokument die entsprechende Bestätigung
+vorhanden ist.
 
 AS 2002 3871
 1
-SR 741.11
-2
 SR 741.41
+2
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
+3
+Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 7141).
+4
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
 
 1
 
@@ -96,7 +100,7 @@ stellen.
 Abgabe bei Fehlen des Inhabers der Typengenehmigung oder des
 Markenvertreters; von der Typengenehmigung befreite Fahrzeuge
 
-1.2.3.13
+1.2.3.15
 
 Für Fahrzeuge, für die in der Schweiz kein Inhaber einer Typengenehmigung oder kein Markenvertreter besteht, kann das Wartungsdokument
 beispielsweise bei den unten aufgeführten Organisationen bezogen werden. Das Wartungsdokument ist nach den vorhandenen technischen Daten
@@ -117,9 +121,7 @@ Postfach 106, 3000 Bern 6
 
 1.2.3.2
 
-Für Fahrzeuge, die von der Typengenehmigung befreit sind, ist das
-Abgas-Wartungsdokument bei einem schweizerischen Vertreter der
-entsprechenden Fahrzeugmarke oder gemäss Ziffer 1.2.3.1 zu beschaffen.
+Für Fahrzeuge, die von der Typengenehmigung befreit sind, ist das Abgas-Wartungsdokument bei einem schweizerischen Vertreter der entsprechenden Fahrzeugmarke oder gemäss Ziffer 1.2.3.1 zu beschaffen.
 
 1.2.3.3
 
@@ -128,7 +130,7 @@ der Inhaber der schweizerischen Typengenehmigung die Übereinstimmung mit dem in
 dieser das Abgas-Wartungsdokument ausstellen. Die Angaben für den
 entsprechenden genehmigten Fahrzeugtyp sind massgebend.
 
-3
+5
 
 2
 
@@ -179,9 +181,9 @@ Verlorenes oder vollgeschriebenes Abgas-Wartungsdokument
 
 1.2.7.1
 
-Ist das Abgas-Wartungsdokument nicht mehr vorhanden oder vollgeschrieben, hat der Halter oder die Halterin beim Markenvertreter bzw.
-bei den unter Ziffer 1.2.3 genannten Organisationen ein neues Dokument
-mit den notwendigen Eintragungen zu beziehen.
+Ist das Abgas-Wartungsdokument nicht mehr vorhanden oder vollgeschrieben, hat der Halter oder die Halterin beim Markenvertreter bzw. bei
+den unter Ziffer 1.2.3 genannten Organisationen ein neues Dokument mit
+den notwendigen Eintragungen zu beziehen.
 
 1.2.7.2
 
@@ -217,27 +219,9 @@ Für Fahrzeuge, für die in der Schweiz kein Inhaber einer Typengenehmigung oder
 verantwortliche Person desjenigen Betriebes, in dem üblicherweise die
 Abgaswartung durchführt wird, die Bestätigung nach Ziffer 1.2.8.2 vornehmen.
 
-1.2.9
+1.2.96
 
-Bestimmen eines OBD-Fahrzeuges
-
-1.2.9.1
-
-Ein OBD-Fahrzeug im Sinne dieser Verordnung verfügt über ein On
-Board Diagnosesystem mit einer Fehlerfunktionsanzeige sowie einer Diagnoseanschluss-Schnittstelle gemäss der Richtlinie Nr. 70/220/EWG4 in
-der Fassung der Richtlinie Nr. 98/69/EG oder nach gleichwertigen Vorschriften (z.B. US-OBD II).
-
-1.2.9.2
-
-Für bereits im Verkehr stehende Fahrzeuge, welche über ein OBD-System verfügen, kann der Inhaber der schweizerischen Typengenehmigung
-oder der Markenvertreter ein neues OBD-Wartungsdokument ausstellen.
-
-1.2.9.3
-
-Für bereits im Verkehr stehende Fahrzeuge, welche über ein OBD-System verfügen und für die in der Schweiz kein Inhaber einer Typengenehmigung oder kein Markenvertreter besteht, können die unter Ziffer 1.2.3
-aufgeführten Organisationen ein neues OBD-Wartungsdokument ausstellen, sofern die für die Abgaswartung verantwortliche Person desjenigen
-Betriebes, in dem üblicherweise die Abgaswartung durchgeführt wird,
-bestätigt, dass das Fahrzeug die unter Ziffer 1.2.9.1 aufgeführten Bedingungen erfüllt.
+…
 
 1.3
 
@@ -267,17 +251,6 @@ Bei Fahrzeugen, die mit Tagesausweis und Tagesschildern oder Kollektiv-Fahrzeuga
 mitgeführt werden. Dies gilt nicht bei der amtlichen Zulassungsprüfung
 oder einer amtlichen Nachprüfung.
 
-4
-
-4
-
-SR 741.41 Anhang 2
-
-Wartung und Nachkontrolle von Motorwagen betreffend
-Abgas- und Rauchemissionen
-
-741.437
-
 1.4.2
 
 Fahrzeuge, die in der Schweiz erworben oder ausgeliefert werden und für
@@ -295,7 +268,19 @@ Ziffer 2.1.2 aufgeführten Bedingungen – massgebend.
 Bei Abgas-Nachkontrollen an Fahrzeugen mit OBD-System ist die Funktion der Fehlerfunktionsanzeige und der Fehlerspeicher auf allenfalls
 gespeicherte Fehlercodes zu überprüfen.
 
+6
+
+4
+
+Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 7141).
+
+Wartung und Nachkontrolle von Motorwagen betreffend
+Abgas- und Rauchemissionen
+
 1.5.1
+
+741.437
 
 Abgas-Nachkontrolle vor der ersten Inverkehrsetzung
 Vor der ersten Inverkehrsetzung ist eine Abgas-Nachkontrolle nach
@@ -304,7 +289,7 @@ innerhalb von 100 Betriebsstunden bei Fahrzeugen ohne Kilometerzähler,
 spätestens jedoch ein Jahr nach der ersten Inverkehrsetzung, durchzuführen. Die gemessenen Werte sind im Abgas-Wartungsdokument in der
 Rubrik «0–3000 km» oder «0–100 h» einzutragen.
 
-1.5.25
+1.5.27
 
 Abgas-Nachkontrollen durch die Zulassungsbehörden und die Polizei
 Sind bei Abgas-Nachkontrollen durch die Zulassungsbehörden und die
@@ -320,8 +305,13 @@ Bei Fahrzeugen mit Fremdzündungsmotor und OBD-System ist nebst der
 Messung der Abgasemissionen nach Ziffer 2.1.2 vorzunehmen. Liegen
 keine Angaben vor, darf der Wert für die CO-Emission 0,2 % vol nicht
 überschreiten.
+Bei Fahrzeugen mit Selbstzündungsmotor und OBD-System ist nebst der
+Überprüfung der Fehlerfunktionsanzeige und des Fehlerspeichers eine
+Messung der Rauchemission nach Ziffer 3.2.2 vorzunehmen. Der Trübungskoeffizient darf den auf der Genehmigungsplakette am Motor, auf
+der Typengenehmigung oder im Fahrzeugausweis eingetragenen Wert
+nicht überschreiten.
 
-5
+7
 
 Fassung gemäss Ziff. I der V des UVEK vom 22. Aug. 2005, in Kraft seit 1. Okt. 2005
 (AS 2005 4621).
@@ -332,12 +322,6 @@ Fassung gemäss Ziff. I der V des UVEK vom 22. Aug. 2005, in Kraft seit 1. Okt. 
 
 Strassenverkehr
 
-Bei Fahrzeugen mit Selbstzündungsmotor und OBD-System ist nebst der
-Überprüfung der Fehlerfunktionsanzeige und des Fehlerspeichers eine
-Messung der Rauchemission nach Ziffer 3.2.2 vorzunehmen. Der Trübungskoeffizient darf den auf der Genehmigungsplakette am Motor, auf
-der Typengenehmigung oder im Fahrzeugausweis eingetragenen Wert
-nicht überschreiten.
-
 2
 
 Bestimmungen für Fahrzeuge mit Fremdzündungsmotoren
@@ -346,11 +330,11 @@ Bestimmungen für Fahrzeuge mit Fremdzündungsmotoren
 
 Zu wartende Fahrzeugteile
 
-2.1.1
+2.1.18
 
-Bei der Abgaswartung von Fahrzeugen ohne OBD-System sind nach den
-Herstellerangaben mindestens die folgenden Teile zu prüfen, einzustellen
-und, wenn notwendig, instand zu stellen oder zu ersetzen:
+Bei der Abgaswartung sind nach den Herstellerangaben mindestens die
+folgenden Teile zu prüfen, einzustellen und, wenn notwendig, instand zu
+stellen oder zu ersetzen:
 – Luftfilter;
 – Gemischaufbereitungssystem;
 – Auspuffsystem;
@@ -360,8 +344,7 @@ Abgasrückführung, Lufteinblasevorrichtung, Katalysator und Lambdasonde);
 Zündzeitpunkt);
 – Kurbelgehäuse-Entlüftung;
 – Verdampfungskontrollsystem.
-Ausserdem ist die Leerlaufdrehzahl zu prüfen, einzustellen und zu
-messen.
+Ausserdem ist die Leerlaufdrehzahl zu prüfen, einzustellen und zu messen.
 Abschliessend sind die Emissionswerte (CO, CO2 und HC) im Leerlauf
 nach den Messbedingungen des Herstellers zu messen. Die im AbgasWartungsdokument eingetragenen Sollwerte müssen eingehalten sein.
 
@@ -378,32 +361,31 @@ ist. Erfolgt die Messung bei erhöhter Leerlaufdrehzahl unmittelbar nach
 der Messung im Leerlauf, so ist kein elektrischer Referenzabgleich des
 Abgasmessgerätes notwendig.
 
-2.1.3
+2.1.39
 
-Bei der Abgaswartung von Fahrzeugen mit OBD-System sind nach den
-Herstellerangaben mindestens folgende Teile/Systeme zu prüfen, und
-wenn notwendig, instand zu stellen oder zu ersetzen:
+…
+
+8
+9
 
 6
+
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
+Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 7141).
 
 741.437
 
 Wartung und Nachkontrolle von Motorwagen betreffend
 Abgas- und Rauchemissionen
 
-– Luftfilter;
-– Auspuffsystem;
-– Kurbelgehäuse-Entlüftung;
-– Verdampfungskontrollsystem;
-– Fehlerfunktionsanzeige.
-Ausserdem ist der OBD-Fehlerspeicher auf Einträge zu überprüfen und
-allfällige emissionsrelevante Defekte oder Störungen sind zu beheben.
-2.2
+2.210
 
 Sollwerte
-Im Wartungsdokument sind, ausgenommen bei Fahrzeugen mit OBDSystem, die vom Fahrzeughersteller angegebenen, bei betriebsbereitem
-Fahrzeug am Auspuffrohrende zu messenden Sollwerte einzutragen.
-Besondere Messbedingungen (z. B. Unterbrechung der Kurbelgehäuseentlüftung usw.) sind im Wartungsdokument aufzuführen.
+Im Wartungsdokument sind die vom Fahrzeughersteller angegebenen, bei
+betriebsbereitem Fahrzeug am Auspuffrohrende zu messenden Sollwerte
+einzutragen. Besondere Messbedingungen (z.B. Unterbrechung der Kurbelgehäuseentlüftung usw.) sind im Wartungsdokument aufzuführen.
 
 2.3
 
@@ -414,7 +396,7 @@ Richtwerte
 Fehlen einzelne oder alle Herstellerangaben, so sind für die betreffenden
 Rubriken die folgenden Richtwerte als Sollwerte einzutragen:
 – Leerlaufdrehzahl: max. 1000 min–1;
-– erhöhter Leerlauf: 2500 min–1 ± 100 min–1;
+– erhöhter Leerlauf: 2500 min–1  100 min–1;
 – Abgaswerte im Leerlauf:
 Fahrzeugzulassung
 
@@ -433,7 +415,7 @@ CO2
 1. Oktober 1986–30. September 1987/88
 ab 1. Oktober 1987 (Fahrzeuge nach der V
 vom 22. Okt. 1986 über die Abgasemissionen
-leichter Motorwagen (FAV 1)6 Gr. I
+leichter Motorwagen (FAV 1)11 Gr. I
 sowie Fahrzeuge der Klasse M1 bis 2500 kg
 Gesamtgewicht, Fahrzeuge der Klasse N1
 bis 1225 kg Leergewicht und Fahrzeuge der
@@ -441,44 +423,53 @@ Klasse M2)
 ab 1. Oktober 1988 (Fahrzeuge nach FAV 1
 Gr. II sowie die übrigen Fahrzeuge)
 
-≤3,5
-≤3,0
-≤2,51
-≤1,0
+3,5
+3,0
+2,51
+1,0
 
-≤500
-≤400
-≤3002
-≤200
+500
+400
+3002
+200
 
-≥11,5
-≥12,0
-≥12,01
-≥12,03
+11,5
+12,0
+12,01
+12,03
 
-≤0,5
+0,5
 
-≤100
+100
 
-≥12,03
+12,03
 
-≤1,0
+1,0
 
-≤200
+200
 
-≥12,03
+12,03
 
 1
 2
 3
 
-6
+2.3.2
+
+10
+11
 
 Fahrzeuge mit sekundärer Luftzufuhr (z. B. Luftpumpe, «Pulsair»):
-CO ≤1,5 % vol, CO2 = 4–12 % vol.
-Fahrzeuge mit einem Hubraum über 2500 cm3: HC ≤400 ppm.
+CO 1,5 % vol, CO2 = 4–12 % vol.
+Fahrzeuge mit einem Hubraum über 2500 cm3: HC 400 ppm.
 Fahrzeuge mit sekundärer Luftzufuhr: CO2 = 4–12 % vol.
 
+Höhere Sollwerte können in besonderen Einzelfällen von der autoschweiz (s. Ziff. 1.2.3.1) eingetragen werden (z.B. bei Fahrzeugen, die
+vom Nachweis über die Einhaltung der Abgasvorschriften befreit sind,
+oder wenn der Nachweis erbracht wird, dass die massgebenden Abgasvorschriften trotzdem eingehalten sind).
+
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
 SR 741.435.1
 
 7
@@ -487,33 +478,24 @@ SR 741.435.1
 
 Strassenverkehr
 
-2.3.2
-
-Höhere Sollwerte können in besonderen Einzelfällen von der autoschweiz (s. Ziff. 1.2.3.1) eingetragen werden (z.B. bei Fahrzeugen, die
-vom Nachweis über die Einhaltung der Abgasvorschriften befreit sind,
-oder wenn der Nachweis erbracht wird, dass die massgebenden Abgasvorschriften trotzdem eingehalten sind).
-
 2.4
 
 Abgasmessgeräte
 
-2.4.1
+2.4.112
 
 Es dürfen nur Messgeräte verwendet werden, die nach der Verordnung
-vom 20. Oktober 19937 über Abgasmessgeräte für Verbrennungsmotoren
-(VAMV) typengenehmigt und geeicht sind.
+des EJPD vom 19. März 200613 über Abgasmessgeräte für Verbrennungsmotoren zugelassen und geeicht sind.
 
-2.4.2
+2.4.214
 
-Als kurzfristiger Ersatz für ein sich in Reparatur befindliches AbgasMessgerät kann durch die Reparaturstelle ein Ersatz-Messgerät zur Verfügung gestellt werden. Die Verwendung dieser Geräte richtet sich nach
-den Vorschriften des Bundesamtes für Metrologie und Akkreditierung
-(metas).
+Reparierte Messgeräte sind nach der Messmittelverordnung vom
+15. Februar 200615 der zuständigen Stelle zur Nacheichung am Einsatzort
+zu melden.
 
-2.4.3
+2.4.316
 
-Das reparierte Messgerät ist nach der Verordnung vom 17. Dezember
-19848 über die Qualifizierung von Messmitteln (Eichverordnung) der
-zuständigen Eichbehörde zur Nacheichung am Einsatzort zu melden.
+…
 
 2.5
 
@@ -521,7 +503,7 @@ Fahrzeuge mit Zweitakt-Motoren
 
 2.5.1
 
-Bei Fahrzeugen mit Zweitakt-Motoren, die nicht der FAV 19 oder späteren Abgasvorschriften unterstehen, kann auf die Messung der Emissionswerte (CO, CO2 und HC) im Leerlauf verzichtet werden. Zur Durchführung der Abgaswartung sind bei solchen Fahrzeugen auch Personen
+Bei Fahrzeugen mit Zweitakt-Motoren, die nicht der FAV 117 oder späteren Abgasvorschriften unterstehen, kann auf die Messung der Emissionswerte (CO, CO2 und HC) im Leerlauf verzichtet werden. Zur Durchführung der Abgaswartung sind bei solchen Fahrzeugen auch Personen
 und Betriebe befugt, die nicht über Abgasmessgeräte verfügen, sofern die
 übrigen Voraussetzungen erfüllt sind.
 
@@ -546,14 +528,23 @@ Das Wartungsdokument dieser Fahrzeuge muss die vorgeschriebenen
 Angaben für jede Betriebsart enthalten. Es ist auch zulässig, für jede
 Betriebsart ein separates Wartungsdokument zu verwenden.
 
-7
-8
-9
+12
+13
+14
+15
+16
+17
 
 8
 
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
 SR 941.242
+Fassung gemäss Ziff. I der V v des UVEK om 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
 SR 941.210
+Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 7141).
 SR 741.435.1
 
 Wartung und Nachkontrolle von Motorwagen betreffend
@@ -565,44 +556,27 @@ Abgas- und Rauchemissionen
 
 Bestimmungen für Fahrzeuge mit Selbstzündungsmotoren
 
-3.1
+3.118
 
 Umfang der Wartung
-
-3.1.1
-
-Bei der Abgaswartung von Fahrzeugen ohne OBD-System sind nach den
-Herstellerangaben mindestens die folgenden Arbeiten auszuführen:
+Bei der Abgaswartung sind nach den Herstellerangaben mindestens die
+folgenden Arbeiten auszuführen:
 – eine Sichtprüfung von Ansaug- / Aufladesystem (inkl. Luftfilter),
 Einspritzanlage und Auspuffanlage auf Zustand und Dichtheit;
-– die Kontrolle auf Vorhandensein bzw. Unversehrtheit der im
-Wartungsdokument eingetragenen Plombierungen und Versiegelungen;
-– die Kontrolle von Förderbeginn, Vollastanschlag und, falls vorhanden,
+– die Kontrolle auf Vorhandensein bzw. Unversehrtheit der im Wartungsdokument eingetragenen Plombierungen und Versiegelungen;
+– die Kontrolle von Förderbeginn, Volllastanschlag und, falls vorhanden,
 anderen Einstelleinrichtungen der Einspritzpumpe;
 – die Kontrolle der Einspritzdüsen (falls erforderlich);
 – die Kontrolle der Leerlaufdrehzahl und der oberen Leerlaufdrehzahl
 ohne Last (Abregeldrehzahl);
 – die Prüfung auf Zustand und Funktion von Zusatzeinrichtungen wie
-z. B. Abgasrückführung oder Partikelfilter und der dazugehörenden
+Abgasrückführung oder Partikelfilter und der dazugehörenden
 Regeleinrichtungen;
 – die erforderlichen Einstellungen, Instandstellungen und allenfalls den
 Ersatz defekter Teile;
-– eine abschliessende Messung der Rauchemissionen bei freier
-Beschleunigung entsprechend dem nachstehend beschriebenen
-Verfahren; der im Abgas-Wartungsdokument eingetragene Sollwert
-darf nicht überschritten werden.
-
-3.1.2
-
-Bei der Abgaswartung von Fahrzeugen mit OBD-System sind nach den
-Herstellerangaben mindestens folgende Teile/Systeme zu prüfen und,
-wenn notwendig, instand zu stellen oder zu ersetzen:
-– Luftfilter;
-– Auspuffsystem;
-– Kurbelgehäuse-Entlüftung;
-– Fehlerfunktionsanzeige.
-Ausserdem ist der OBD-Fehlerspeicher auf Einträge zu überprüfen und
-allfällige emissionsrelevante Defekte oder Störungen sind zu beheben.
+– eine abschliessende Messung der Rauchemissionen bei freier Beschleunigung entsprechend dem in Ziffer 3.2 beschriebenen Verfahren;
+der im Abgas-Wartungsdokument eingetragene Sollwert darf nicht
+überschritten werden.
 
 3.2
 
@@ -619,19 +593,13 @@ normale Betriebstemperatur aufweisen.
 
 3.2.1.2
 
-Die Messung erfolgt am stehenden Fahrzeug, das Getriebe in Neutralstellung. Es muss handelsüblicher Treibstoff ohne rauchmindernde Zusätze
-verwendet werden.
+Die Messung erfolgt am stehenden Fahrzeug, das Getriebe in Neutralstellung. Es muss handelsüblicher Treibstoff ohne rauchmindernde Zusätze verwendet werden.
 
 3.2.1.3
 
 Die Auspuffanlage muss dicht sein. Verfügt ein Fahrzeug über mehrere
 Auspuffendrohre, ist an jedem eine Messreihe vorzunehmen. Massgebend
 ist die Messreihe mit dem höchsten Resultat.
-9
-
-741.437
-
-Strassenverkehr
 
 3.2.1.4
 
@@ -639,26 +607,38 @@ Bei Motoren mit zu- und abschaltbarer Aufladung hat die Rauchentnahme
 ohne und mit Aufladung zu erfolgen. Das festzuhaltende Messergebnis ist
 das höhere der beiden Messreihen.
 
+18
+
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
+
+9
+
+741.437
+
 3.2.2
 
+Strassenverkehr
+
 Messung nach der Trübungsmethode
-Werden die Rauchemissionen bei freier Beschleunigung als Trübungskoeffizient k (m–1) gemessen, so ist nach den gleichwertigen Anforderungen des Anhanges 5 des ECE-Reglements Nr. 2410, des Anhanges 4 der
-Richtlinie Nr. 72/306 des Rates vom 2. August 1972 zur Angleichung der
-Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die
+Werden die Rauchemissionen bei freier Beschleunigung als Trübungskoeffizient k (m–1) gemessen, so ist nach den gleichwertigen Anforderungen des Anhanges 5 des ECE-Reglements Nr. 2419, des Anhanges 4
+derRichtlinie Nr. 72/306 des Rates vom 2. August 1972 zur Angleichung
+der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die
 Emission verunreinigender Stoffe aus Dieselmotoren zum Antrieb von
-Fahrzeugen oder des Anhanges 4 der Richtlinie Nr. 77/537 des Rates vom
-28. Juni 1977 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über Massnahmen gegen die Emission verunreinigender Stoffe aus Dieselmotoren zum Antrieb von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern8 zu verfahren.
+Fahrzeugen oder des Anhanges 4 der Richtlinie Nr. 77/537 des Rates
+vom28. Juni 1977 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission verunreinigender Stoffe aus
+Dieselmotoren zum Antrieb von land- oder forstwirtschaftlichen Zugmaschinen auf Rädern8 zu verfahren.
 
 3.2.2.1
 
 Messgeräte
 
-3.2.2.1.1 Es dürfen nur Messgeräte verwendet werden, die nach der VAMV typengenehmigt sind.
-3.2.2.1.2 Als kurzfristiger Ersatz für ein sich in Reparatur befindliches AbgasMessgerät kann durch die Reparaturstelle ein Ersatz-Messgerät zur Verfügung gestellt werden. Die Verwendung dieser Geräte richtet sich nach
-den Vorschriften des metas.
-3.2.2.1.3 Das reparierte Messgerät ist nach der Eichverordnung der zuständigen
-Eichbehörde zur Nacheichung am Einsatzort zu melden.
+3.2.2.1.120 Es dürfen nur Messgeräte verwendet werden, die nach der Verordnung
+des EJPD vom 19. März 200621 über Abgasmessgeräte für Verbrennungsmotoren zugelassen und geeicht sind.
+3.2.2.1.222 Reparierte Messgeräte sind nach der Messmittelverordnung vom
+15. Februar 200623 der zuständigen Stelle zur Nacheichung am Einsatzort
+zu melden.
+3.2.2.1.324 …
 3.2.2.2
 
 Durchführung des Messung
@@ -669,16 +649,6 @@ handhaben.
 erreicht ist, wird das Gaspedal losgelassen, bis der Motor wieder den
 Leerlauf erreicht hat und das Messgerät wieder messbereit ist. Die Werte,
 die während des Leerlaufs des Motors auftreten, sind nicht zu berücksichtigen.
-
-10
-
-10
-
-SR 741.41 Anhang 2
-
-Wartung und Nachkontrolle von Motorwagen betreffend
-Abgas- und Rauchemissionen
-
 3.2.3
 
 Messung nach der Filtermethode (Bacharach)
@@ -686,6 +656,28 @@ Messung nach der Filtermethode (Bacharach)
 3.2.3.1
 
 Messgeräte
+
+19
+20
+21
+22
+23
+24
+
+10
+
+SR 741.41 Anhang 2
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
+SR 941.242
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
+SR 941.210
+Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 7141).
+
+Wartung und Nachkontrolle von Motorwagen betreffend
+Abgas- und Rauchemissionen
 
 741.437
 
@@ -695,9 +687,10 @@ der Bacharach-Russbildskala oder mit dem Bosch-Auswertegerät
 ETD 020.51 zu erfolgen.
 3.2.3.1.2 Der Unterhalt und die Kontrolle des Gerätes erfolgen nach der
 Gebrauchsanweisung des Herstellers und nach den Vorschriften des
-metas.
-3.2.3.1.3 Das Bundesamt für Strassen (ASTRA) kann in Absprache mit dem metas
-andere Geräte anerkennen, wenn sie gleichwertige Resultate erbringen.
+Eidgenössischen Instituts für Metrologie (METAS)25.
+3.2.3.1.3 Das Bundesamt für Strassen (ASTRA) kann in Absprache mit dem
+METAS andere Geräte anerkennen, wenn sie gleichwertige Resultate
+erbringen.
 3.2.3.2
 
 Durchführung der Messung
@@ -711,20 +704,19 @@ Leerlaufstellung zurückzubringen.
 3.2.3.3
 
 Anzahl der Messungen
-Es sind soviele Messungen vorzunehmen, bis drei aufeinanderfolgende
+Es sind so viele Messungen vorzunehmen, bis drei aufeinanderfolgende
 Schwärzungsbilder nicht um mehr als eine halbe Bacharach-Einheit
-voneinander abweichen; massgebend ist das dunkelste dieser drei Schwärzungsbilder.
+voneinander abweichen; massgebend ist das dunkelste dieser drei
+Schwärzungsbilder.
 
 3.3
 
 Sollwerte
 
-3.3.1
+3.3.126
 
-Im Wartungsdokument ist, ausgenommen bei Fahrzeugen mit OBDSystem, der in der Typengenehmigung (bei nicht typengenehmigten
-Fahrzeugen im Fahrzeugausweis) vermerkte Referenzwert plus eine
-Toleranz als Sollwert für die Rauchemission bei freier Beschleunigung
-einzutragen:
+Im Wartungsdokument ist der in der Typengenehmigung (bei nicht typengenehmigten Fahrzeugen im Fahrzeugausweis) vermerkte Referenzwert plus eine Toleranz als Sollwert für die Rauchemission bei freier
+Beschleunigung einzutragen:
 Trübungskoeffizient k ≤1 m–1;
 Toleranz = 0,3 m–1
 Trübungskoeffizient k >1 m–1;
@@ -732,11 +724,33 @@ Toleranz = k × 0,3
 Schwärzungszahl;
 Toleranz = 1 Bacharach
 
+25
+
+26
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
+
 11
 
 741.437
 
 Strassenverkehr
+
+3.3.1
+
+Im Wartungsdokument ist, ausgenommen bei Fahrzeugen mit OBDSystem, der in der Typengenehmigung (bei nicht typengenehmigten
+Fahrzeugen im Fahrzeugausweis) vermerkte Referenzwert plus eine
+Toleranz als Sollwert für die Rauchemission bei freier Beschleunigung
+einzutragen:
+Trübungskoeffizient k 1 m–1;
+Toleranz = 0,3 m–1
+Trübungskoeffizient k 1 m–1;
+Toleranz = k  0,3
+Schwärzungszahl;
+Toleranz = 1 Bacharach
 
 3.3.2
 
@@ -796,7 +810,7 @@ Abgas- und Rauchemissionen
 741.437
 
 Aufhebung von bisherigem Recht
-Die Verordnung vom 22. Dezember 199311 über Wartung und Nachkontrolle von Motorwagen betreffend Abgas- und Rauchemissionen wird
+Die Verordnung vom 22. Dezember 199327 über Wartung und Nachkontrolle von Motorwagen betreffend Abgas- und Rauchemissionen wird
 aufgehoben.
 
 5
@@ -804,7 +818,7 @@ aufgehoben.
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-11
+27
 
 [AS 1994 176, 1998 1788, 1999 3138]
 
@@ -814,7 +828,7 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 Strassenverkehr
 
-Anhang12
+Anhang28
 (Ziff. 1.2.1)
 
 Inhalt des Abgas-Wartungsdokuments
@@ -838,31 +852,30 @@ Documento sulla manutenzione relativa ai gas di scarico
 Weitere Angaben können aufgeführt werden.
 
 II. Gesetzliche Vorschriften
-Der für das zutreffende Fahrzeug massgebende Text von Artikel 59a (Pflichten des
-Halters) der Verkehrsregelnverordnung (VRV) muss aufgeführt werden (Abs. 1–4).
+Der für das zutreffende Fahrzeug massgebende Text der Artikel 59a–59c der Verkehrsregelnverordnung (VRV) muss aufgeführt werden.
 
 III. Herstellerangaben
 1. Fahrzeugdaten
 Marke
 Fahrzeugtyp
-Fahrgestell.-Nr.
+Fahrgestell-Nr.
 Motor-Kennzeichen
+2. Messbedingungen
 
-12
+bei Motorwagen mit Fremdzündungsmotor*
+
+28
 
 14
 
-Bereinigt durch Ziff. II der V des UVEK vom 22. Aug. 2005, in Kraft seit 1. Okt. 2005
-(AS 2005 4621).
+Fassung gemäss Ziff. II der V des UVEK vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7141).
 
 741.437
 
 Wartung und Nachkontrolle von Motorwagen betreffend
 Abgas- und Rauchemissionen
 
-2. Messbedingungen
-
-bei Motorwagen mit Fremdzündungsmotoren*
 3. Kontrollwerte
 
 Sollwert des Herstellers
@@ -876,7 +889,7 @@ Sollwert des Herstellers
 – CO % vol (von bis):
 – HC ppm (kleiner als):
 – CO2 % vol (grösser als):
-bei Motorwagen mit Selbstzündungsmotoren*
+bei Motorwagen mit Selbstzündungsmotor*
 3. Kontrollwerte
 – Förderbeginn
 – statisch (Hub Einspritzpumpe/KW)
@@ -885,172 +898,81 @@ bei Motorwagen mit Selbstzündungsmotoren*
 – obere Leerlaufdrehzahl ohne Last (min–1)
 (Abregeldrehzahl)
 4. Rauchemissionswerte
-– Trübungskoeffizient m-1) (maximal)
+– Trübungskoeffizient (m-1) (maximal)
 – Schwärzungszahl (Bacharach) (maximal)
 5. Plomben und Versiegelungen
 
-Bei Motorwagen mit OBD-System sind die Herstellerangaben nach den Ziffern 2–4
-nicht erforderlich.
 *
 
 je nach Motorart
 
 15
 
+Wartung und Nachkontrolle von Motorwagen betreffend Abgas- und Rauchemissionen
+
+741.437
+
+Abgas-Wartungsdokument (Beispiel)
+Für Motorwagen mit Fremdzündungsmotor
+
+gemessene Werte
+0–3000 km
+
 nach der Abgaswartung
 
-16
-
-Bestätigung
-Der Unterzeichnende bestätigt, die Abgaswartung nach Herstellervorschrift und unter Verwendung der vorgeschriebenen Prüfgeräte ausgeführt zu haben.
-
-Adresse/Stempel
-
+Kontrollwerte
+– Schliesswinkel (sofern erf.) (<)
+– Zündzeitpunkt vor/nach O.T.
+– mit Unterdruck (KW/min)
+– ohne Unterdruck (KW/min)
+– Leerlaufdrehzahl (min–1)
+Abgaswerte im Leerlauf
+– CO % vol.
+– HC ppm
 – CO2 % vol.
 km-Stand
 Datum
 Unterschrift
+Adresse/Stempel
+Bestätigung
+Die/der Unterzeichnende bestätigt, die Abgaswartung nach Herstellervorschrift und unter Verwendung der vorgeschriebenen Prüfgeräte ausgeführt zu haben.
 
-– HC ppm
-
-– CO % vol.
-
-Abgaswerte im Leerlauf
-
-– Leerlaufdrehzahl (min–1)
-
-– Zündzeitpunkt vor/nach O.T.
-– mit Unterdruck (KW/min)
-– ohne Unterdruck (KW/min)
-
-– Schliesswinkel (sofern erf.) (<)
-
-Kontrollwerte
-
-0–3000 km
-
-gemessene Werte
-
-Für Motorwagen mit Fremdzündungsmotoren ohne ODB-System
-
-Abgas-Wartungsdokument (Beispiel)
-
-Strassenverkehr
+16
 
 741.437
 
+Strassenverkehr
+
+Abgas-Wartungsdokument (Beispiel)
+Für Motorwagen mit Selbstzündungsmotor
+
+gemessene Werte
+0–3000 km (0–100 h)
+
 nach der Abgaswartung
 
-17
-
-Bestätigung
-Der Unterzeichnende bestätigt, die Abgaswartung nach Herstellervorschrift und unter Verwendung der vorgeschriebenen Prüfgeräte ausgeführt zu haben.
-
-Adresse/Stempel
-
-– Schwärzungszahl (Bacharach)
-km-Stand (bzw. Betriebs-Stunden)
-Datum
-Unterschrift
-
-– Trübungskoeffizient (min–1)
-
-Rauchemissionswerte
-
-– Leerlaufdrehzahl (min–1)
-
-– obere Leerlaufdrehzahl ohne Last
-(min–1) (Abregeldrehzahl)
-
+Kontrollwerte
 – Förderbeginn
 – statisch
 (Hub Einspritzpumpe/KW)
 – dynamisch (KW/min)
+– obere Leerlaufdrehzahl ohne Last
+(min–1) (Abregeldrehzahl)
+– Leerlaufdrehzahl (min–1)
+Rauchemissionswerte
+– Trübungskoeffizient (m–1)
+– Schwärzungszahl (Bacharach)
+km-Stand (bzw. Betriebsstunden)
+Datum
+Unterschrift
+Adresse/Stempel
+Bestätigung
+Die/der Unterzeichnende bestätigt, die Abgaswartung nach Herstellervorschrift und unter Verwendung der vorgeschriebenen Prüfgeräte ausgeführt zu haben.
 
-Kontrollwerte
-
-0–3000 km (0–100 h)
-
-gemessene Werte
-
-Für Motorwagen mit Selbstzündungsmotoren ohne ODB-System
-
-Abgas-Wartungsdokument (Beispiel)
-
-Wartung und Nachkontrolle von Motorwagen betreffend Abgas- und Rauchemissionen. V des UVEK
+17
 
 741.437
-
-□
-□
-□
-□
-□
-□
-
-; Kontollpunkt in Ordnung
-
-□
-□
-
-0–3000 km
-
-□
-□
-□
-□
-□
-□
-
-□
-□
-□
-□
-□
-□
 
 18
 
-*
-
-nur bei Fahrzeugen mit Fremdzündungsmotoren
-
-Bestätigung
-Der Unterzeichnende bestätigt, die Abgaswartung nach Herstellervorschrift und unter Verwendung der vorgeschriebenen Prüfgeräte ausgeführt zu haben.
-
-Adresse/Stempel
-
-Unterschrift
-
-Datum
-
-km-Stand
-
-– Fehlerspeicher
-
-– Fehlerfunktionsanzeige
-
-– Verdampfungskontrollsystem*
-
-– Kurbelgehäuseentlüftung
-
-– Auspuffsystem
-
-– Luftfilter
-
-Kontrollpunkte:
-
-Für Motorwagen mit OBD-System
-
-Abgas-Wartungsdokument (Beispiel)
-
 Strassenverkehr
-
-□
-□
-□
-□
-□
-□
-
-741.437
