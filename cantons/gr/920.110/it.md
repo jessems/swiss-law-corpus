@@ -3,745 +3,522 @@ jurisdiction: "GR"
 number: "920.110"
 title: "Kantonale Waldverordnung"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/39993/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/40005/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7772"
 format: "pdf"
 ---
 
 920.110
 
-Ordinanza cantonale forestale (OCFo) 1)
-emanata dal Gran Consiglio il 2 dicembre 1994 2)
-in base all'art. 53 della legge cantonale forestale 3)
+Ordinanza cantonale sulle foreste (OCFo)
+del 3 dicembre 2012 (stato 1 gennaio 2013)
 
-I.
+emanata dal Governo il 3 dicembre 2012
+visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e gli art. 9, 14 cpv. 1, 25, 35, 42 e
+56 cpv. 2 della legge cantonale sulle foreste2)
 
-Disposizioni generali
-
+1. Procedura di dissodamento
 Art. 1
+
+Permessi di dissodamento
+1. Approvazione
 1
-I boschi pascolati sono superfici a copertura sparsa, i quali oltre alla Forme speciali di
-bosco
-produzione di legna servono anche alla pascolazione del bestiame.
-4)
-2
-...
-3
-Le selve sono aggregati di castagni e noci, i quali servono contemporaneamente al ricavo di legna, frutti e fieno oppure come pascoli.
+I permessi di dissodamento richiedono l'approvazione del proprietario della foresta.
 Art. 2
+2. Compensazione in natura
 1
-Le parcelle boschive devono essere rilevate. Il proprietario deve rendere Conservazione
-visibili in modo adeguato e duraturo i segni di confini e il tracciato confi- del bosco
-nante e provvedere alla manutenzione.
+Quale compensazione in natura vengono di regola riconosciute le estensioni naturali del bosco e le superfici rimboschite volontariamente. Per i rimboschimenti devono essere utilizzate piante adatte al luogo.
 2
-Deve essere conservata la quota di copertura dei boschi pascolati, dei
-pascoli alberati e delle selve. La disposizione del popolamento può essere
-spostata localmente, se viene conservata la globalità delle funzioni.
+Nel caso di dissodamenti con una durata superiore a dieci anni, l'Ufficio può far
+menzionare nel registro fondiario l'obbligo di compensazione. Le spese del registro
+fondiario sono a carico del richiedente.
 Art. 3
-Le designazioni di persone, funzioni e professioni contenute nella Parificazione dei
-presente ordinanza si riferiscono ad ambedue i sessi, per quanto dal senso sessi
-dell'ordinanza non risulti altrimenti.
 
-1) Testo giusta DGC del 28 mar. 2000; M del 14 dic. 1999, 413; PGC 1999/2000,
+Garanzia
+1. Principio
+1
+Per i dissodamenti occorre prestare una garanzia della compensazione. Ciò avviene
+stipulando un vincolo di prestazione o tramite una garanzia finanziaria.
 
-939
-2) M del 21 giu. 1994, 343; PGC 1994/95, 379 (1a lettura), PGC 1994/95, 743 (2a
+1)
+2)
 
-lettura)
-3) CSC 920.100
-4) Abrogazione giusta DGC del 28 mar. 2000; M del 14 dic. 1999, 413; PGC
+CSC 110.100
+CSC 920.100
 
-1999/2000, 939
-1.1.2008
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 920.110
-
-Dissodamenti
-
-Autorizzazione di
-dissodamento
-
-OE della legge forestale
-
-II.
-
-Protezione del bosco
-
-1.
-
-DISSODAMENTO E ACCERTAMENTO DEL
-CARATTERE FORESTALE
-
 Art. 4
+2. Vincolo di prestazione
 1
-Per nuove costruzioni, trasformazioni e ampliamenti di edifici e impianti
-non forestali sono necessarie un'autorizzazione di dissodamento e una licenza edilizia giusta l'articolo 24 della legge federale sulla pianificazione
-del territorio 1) (procedura EFZ) oppure un'autorizzazione di
-dissodamento e una revisione della pianificazione locale nonché la licenza
-edilizia del comune.
-2 2)
-Se per piccoli edifici e impianti non forestali è necessaria una procedura EFZ, il coordinamento spetta all'Ufficio cantonale di
-pianificazione 3). Se una procedura EFZ non è necessaria, il progetto
-necessita dell'autorizzazione del comune.
-3
-I piccoli edifici e impianti non forestali sono circoscritti e di breve durata. Questi vengono definiti più dettagliatamente nelle disposizioni di attuazione da parte del Governo.
+In caso di enti di diritto pubblico quali Confederazione, Cantone e comuni, l'autorità competente per il rilascio dell'autorizzazione può garantire il rimboschimento
+compensativo stipulando un vincolo di prestazione. È esclusa la prestazione compensativa da parte di terzi.
 Art. 5
+
+3. Garanzia finanziaria
+a. Principio
 1
-Le autorizzazioni di dissodamento devono essere definite per quanto
-riguarda lo spazio e limitate dal profilo temporale. Per il rimboschimento
-sostitutivo deve essere definita l'ubicazione esatta.
+Se il rimboschimento compensativo non viene garantito tramite accordo di prestazioni, il richiedente deve depositare un'adeguata somma di denaro per il rimboschimento.
 2
-Se il proprietario del bosco non è contemporaneamente richiedente, il
-dissodamento necessita dell'approvazione del primo.
-3 4)
-Su autorizzazioni per l'allontanamento o per interventi nocivi
-sostanziali su siepi e boschetti campestri giusta l'articolo 2 capoverso 4
-della legge cantonale forestale (LCFo) decide il Dipartimento
-dell'educazione, cultura e protezione dell'ambiente. Se l’allontanamento o
-gli interventi nocivi sostanziali su siepi o boschetti campestri si trovano in
-relazione ad un progetto di costruzione al di fuori delle zone edificabili, la
-decisione al riguardo compete all’autorità competente per il rilascio del
-permesso EFZ.
-1) RS 700
-2) Testo giusta DGC del 28 mar. 2000; M del 14 dic. 1999, 413; PGC 1999/2000,
-
-939
-3) Ora Ufficio per lo sviluppo del territorio
-4) Testo giusta ordinanza sull’abrogazione e sull’adeguamento di atti normativi del
-
-Gran Consiglio in relazione alla revisione della legge sulla pianificazione
-territoriale del Cantone dei Grigioni (LPTC), AGS 2005, FUC_1629; entra in
-vigore contemporaneamente alla revisione della legge sulla pianificazione
-territoriale (LPTC) il 1° nov. 2005
-
-2
-
-1.1.2008
-
-OE della legge forestale
-
-920.110
-
+Se la superficie di dissodamento è inferiore ai 200 m² si rinuncia di norma a una
+garanzia finanziaria. L'autorità competente per il rilascio dell'autorizzazione decide
+in merito alle eccezioni.
 Art. 6
+b. Ufficio di deposito, interessi sul capitale e controllo
 1
-Quale compenso del dissodamento dovranno essere possibilmente rico- Compenso del
-nosciute estensioni boschive spontanee e superfici rimboschite volontaria- dissodamento
-mente. Per i rimboschimenti devono essere utilizzate piante stanziali.
+L'Ufficio designa l'ufficio di deposito per la garanzia finanziaria.
 2
-Nel caso di dissodamenti con una durata di validità superiore a dieci
-anni, l'obbligo di compensazione deve essere menzionato a registro fondiario.
+Gli aventi diritto possono disporre liberamente degli interessi sul capitale.
+3
+Il controllo sulle somme di denaro depositate spetta all'Ufficio.
 Art. 7
+c. Svincolo
 1
-L'ammontare della tassa di compensazione corrisponde alla differenza Tassa di
-tra i costi del compenso in natura equivalente e i costi della prestazione compensazione
-compensativa apportata. Sono determinanti le spese per la progettazione,
-l'acquisto terreni, l'impianto nonché la protezione e cura del rimboschimento sull'arco di dieci anni.
-2 1)
-Le richieste sull'utilizzazione di mezzi dal fondo di compensazione per
-dissodamenti devono essere presentate all'Ufficio competente.
-3
-Il Governo disciplina i dettagli nelle disposizioni d'attuazione.
-Art. 8 2)
-Nel caso di dissodamenti temporanei la compensazione viene disciplinata Compensazione
-di vantaggi
-nel quadro della procedura di dissodamento.
-notevoli
+Una volta fornita la prestazione compensativa, l'Ufficio svincola le somme di denaro depositate. Su domanda motivata possono essere concessi anche svincoli parziali.
+Art. 8
+4. Progetti di grande portata
+1
+Per progetti di grande portata con notevole impiego del bosco e lunga durata, con
+l'assistenza specialistica dell'Ufficio, può essere costituito un fondo di compensazione per i dissodamenti riferiti al progetto.
+2
+Gli interessi sul capitale confluiscono nel fondo.
+
+2. Procedura d'accertamento del carattere forestale
 Art. 9
-1 3)
-Il servizio competente per l'accertamento del carattere forestale è l'uffi- Accertamento del
-carattere forestale
-cio forestale regionale.
+Base per l'accertamento del carattere forestale
+1
+Per l'accertamento del carattere forestale sono determinanti le direttive approvate
+dal Dipartimento.
+
 2
-L'accertamento del carattere forestale viene concluso con una decisione
-di accertamento.
 
-2.
-
-BOSCO E PIANIFICAZIONE DEL TERRITORIO
-
+920.110
 Art. 10
+Coordinamento con la pianificazione delle utilizzazioni
 1
-Edifici e impianti forestali sono soprattutto le strade forestali, le vie per i Costruzioni e
-macchinari, le teleferiche permanenti, le officine forestali e le legnaie. impianti forestali
-Possono essere considerati tali anche ripari antivalanghe, opere contro la
-caduta di pietre e massi, arginature di torrenti, strutture di protezione
-1) Testo
-
-giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-2) Testo giusta DGC del 26 nov. 2000; vedi nota al titolo
-3) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-1.1.2008
-
-3
-
-920.110
-
-OE della legge forestale
-contro frane e scoscendimenti di terreno nonché drenaggi, protezione contro l'erosione, tunnel protettivi e sistemi di preallarme.
+I piani di utilizzazione con i margini della foresta iscritti vengono esposti pubblicamente e resi noti a norma dell'articolo 13 dell'ordinanza cantonale sulla pianificazione territoriale del 24 maggio 2005.
 2
-Le piccole costruzioni forestali sono segnatamente le vie di controllo, le
-vie di transito in stagione morta, le recinzioni protettive contro la selvaggina, i pozzi di spegnimento, le strutture protettive in legno e sasso e
-simili.
+Nel testo della pubblicazione va indicato che:
+a)
+il piano delle zone contiene i margini della foresta ai sensi dell'articolo 13 del la legge federale sulle foreste del 4 ottobre 1991 e che
+b)
+le opposizioni contro i margini della foresta devono essere sollevate in questa
+procedura, sotto pena di decadenza in caso di omissione.
 3
-Per teleferiche temporanee sono determinanti le disposizioni della legge
-federale sulla navigazione aerea. 1)
-Art.
+Le opposizioni contro gli accertamenti del carattere forestale vanno inviate all'Ufficio.
+Art. 11
+Costi nella procedura coordinata
+1
+I costi per la determinazione dei margini della foresta sono a carico del Cantone.
+2
+I costi per il geometra, nonché i costi per il trasferimento delle superfici e dei mar gini della foresta nei piani di utilizzazione sono a carico dei comuni.
 
-Progetti
-
+3. Costruzioni e impianti forestali
 Art. 12
-Le prescrizioni sui progetti vengono emanate dal Governo. Queste disciplinano i dettagli della procedura cantonale d'autorizzazione.
-2
-Sostanziali modifiche del progetto approvato presuppongono una ripetuta procedura d'esposizione e di approvazione.
+Concetto
 1
-
-Art.
-
-Delimitazione del
-bosco e zone
-edificabili
-
-13 3)
-
+Per costruzioni e impianti forestali si intendono in particolare ripari antivalanghe,
+opere contro la caduta di pietre e massi, arginature di torrenti e frane, nonché strade
+forestali, piste da esbosco, opere di evacuazione delle acque, gallerie artificiali, stazioni di misurazione, sistemi di preallarme, impianti fissi per il distacco di valanghe,
+centri di manutenzione forestali e impianti per la formazione forestale e per l'ecologia forestale.
+Art. 13
+Approvazione del progetto
+1
+La procedura per l'approvazione di progetti si svolge a livello di progetto preliminare.
+2
+I progetti di cura della foresta e le riserve forestali non sono sottoposti alla procedura di approvazione del progetto.
 Art. 14
+Progetto preliminare
 1
-Se nell'ambito della pianificazione delle utilizzazioni il bosco viene delimitato passando in giudicato, tale determinazione mantiene la validità. Rimangono riservate modifiche giusta l'articolo 13 capoverso 3 LFo. 4)
+Il progetto preliminare si basa su:
+a)
+piano di sviluppo del bosco;
+b)
+decisione di principio dell'Ufficio;
+c)
+conferma vincolante del committente.
 2
-Le superfici all'interno delle zone edificabili su cui nel lasso di tempo tra
-la delimitazione eseguita e la prossima revisione del piano delle utilizzazioni crescono degli alberi, non vengono considerate bosco.
+L'Ufficio dispone la pubblicazione sul Foglio ufficiale cantonale.
 
-3.
+3
 
-Accessibilità
-
-11 2)
-
-ACCESSO AL BOSCO E CIRCOLAZIONE AL SUO
-INTERNO
-
+920.110
 Art. 15
+Calcolo del sussidio cantonale
 1
-Quali limitazioni a lungo termine ai sensi dell'articolo 19 LCFo 5) fanno
-stato soprattutto le zone di quiete per la selvaggina, le zone di protezione
-della natura, le riserve boschive, i territori di protezione delle sorgenti e
-simili. Le limitazioni a breve termine sono soprattutto gli sbarramenti per
-il taglio degli alberi nonché le recinzioni per la protezione di rimboschimenti naturali.
-1) RS 748.0
-2) Abrogazione giusta DGC del 28 mar 2000; vedi nota al titolo
-3) Abrogazione giusta DGC del 28 mar 2000; vedi nota al titolo
-4) RS 921.0
-5) CSC 920.100
+Per il calcolo del sussidio cantonale, l'Ufficio allestisce una chiave di valutazione.
+Vanno considerati in particolare il tipo di progetto, l'importanza del progetto, le diffi coltà tecniche, nonché la capacità finanziaria dei richiedenti e l'assunzione delle spese residue da parte loro.
 
-4
-
-1.1.2008
-
-OE della legge forestale
-
-920.110
-
-Per grandi manifestazioni s'intendono tutti gli eventi organizzati che
-possono danneggiare notevolmente il bosco.
-3
-Il Governo emana direttive per l'attuazione di manifestazioni organizzate.
-2
-
+4. Foresta e pianificazione del territorio
 Art. 16
+Piccole costruzioni e piccoli impianti forestali
 1
-Il Dipartimento di giustizia, polizia e sanità 1) rilascia un regolamento Circolazione di
-modello concernente la circolazione su strade forestali con veicoli a mo- veicoli a motore
-tore.
-2
-Possono essere ammesse in modo particolare eccezioni ai sensi dell'articolo 20 LCFo 2) per l'utilizzazione di strade forestali da parte dei
-proprietari fondiari, dei fittavoli e dei fornitori.
-
-4.
-
-PROTEZIONE DEL BOSCO DA ALTRI INTERVENTI
-NOCIVI
-
+Piccole costruzioni e piccoli impianti forestali sono segnatamente sentieri, percorsi
+invernali, recinzioni per la protezione dalla selvaggina, laghetti antincendio, strutture
+di protezione in legno e pietra e depositi di legname.
 Art. 17
+
+Piccole costruzioni e impianti non forestali
+1. Concetto
 1
-Quali utilizzazioni nocive s'intendono soprattutto i pascoli boschivi, l'uti- Utilizzazioni
-lizzazione di strame, i diritti di superficie all'interno dell'area boschiva nocive
-nonché le servitù di mantenere basso il soprassuolo boschivo. La pascolazione e lo sfruttamento di strame in boschi pascolati, in pascoli alberati
-o in selve giusta l'articolo 1 non valgono quale utilizzazione nociva.
-2
-La pascolazione di bestiame grosso e minuto nei boschi sarà ammessa
-soltanto laddove esistono i rispettivi diritti.
-Art.
+Sono considerate piccoli costruzioni e impianti non forestali in particolare costruzioni annesse, tralicci, focolari, sentieri sportivi e didattici, condotte interrate, rifugi
+sui passi, mangiatoie per la selvaggina, alveari, dispositivi di fissaggio al suolo per
+le condotte in superficie, nonché lungo le strade e le linee ferroviarie, sbarramenti di
+torrenti e bacini di raccolta di materiale.
+Art. 18
+2. Principi della procedura
+1
+Il permesso di dissodamento necessario per costruzioni e impianti non forestali e il
+consenso dell'Ufficio necessario per piccole costruzioni e impianti non forestali vanno richiesti anche se per il progetto di costruzione non è necessaria un'autorizzazione
+secondo il diritto in materia di pianificazione del territorio.
 
-18 3)
-
+5. Protezione della foresta
+5.1. DANNI ALLA FORESTA, UTILIZZAZIONI NOCIVE E
+SOSTANZE PERICOLOSE PER L'AMBIENTE
 Art. 19
+
+Danni alla foresta
+1. Concetto
 1
-... 4)
-2
-... 5)
-3
-Lo spargimento di colaticcio nel bosco è vietato.
+Si è in presenza di danni alla foresta quando alberi e arbusti sono direttamente o in direttamente influenzati dall'uomo, da organismi e virus o da eventi naturali in modo
+tale che non sono più garantite le funzioni della foresta.
 
-Sostanze nocive
-all'ambiente
-
-1) Ora Dipartimento di giustizia, sicurezza e sanità
-2) CSC 920.100
-3) Abrogazione giusta DGC del 28 mar 2000; vedi nota al titolo
-4) Abrogazione giusta DGC del 28 mar 2000; vedi nota al titolo
-5) Abrogazione giusta DGC del 28 mar 2000; vedi nota al titolo
-
-1.1.2008
-
-5
-
-920.110
-
-OE della legge forestale
-4 1)
-L'autorità cantonale competente per il rilascio del permesso per
-l'utilizzazione di sostanze pericolose per l'ambiente giusta l'articolo 25
-OFo è l'ufficio forestale regionale.
-5
-... 2)
-
-III.
-Commissione di
-pericolo
-
-Pianificazione
-forestale
-
-Piano di sviluppo
-del bosco
-
-Piano aziendale
-forestale
-
-Protezione dalle catastrofi naturali
-
-Art. 20 3)
-La commissione di pericolo può essere costituita soltanto da specialisti. Il
-Governo disciplina i dettagli.
-
-IV.
-
-Cura e utilizzazione del bosco
-
-1.
-
-GESTIONE DEL BOSCO
-
-Art. 21
-Il Governo emana le necessarie prescrizioni per l'elaborazione e l'approvazione della pianificazione forestale.
-Art. 22
-1
-Il piano di sviluppo del bosco contiene almeno un'analisi dello stato del
-bosco, gli obiettivi a lungo termine (funzioni del bosco) e i provvedimenti
-generali di tipo selvicolturale, tecnico e infrastrutturale.
-2
-Esso tiene conto delle condizioni di ubicazione e del catasto dei pericoli.
-Art. 23
-1
-Il piano aziendale forestale contiene almeno un'analisi dello stato e dello
-sviluppo del bosco, l'elenco degli obiettivi, i provvedimenti selvicolturali,
-le prestazioni di servizio e le indicazioni di controllo.
-2 4)
-L'Ufficio competente può dichiarare vincolanti per il proprietario del
-bosco le parti del piano aziendale forestale d'interesse pubblico.
-
-1) Testo
-
-giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-2) Abrogazione giusta DGC del 28 mar 2000; vedi nota al titolo
-3) Testo giusta DGC del 28 mar 2000; vedi nota al titolo
-4) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-
-6
-
-1.1.2008
-
-OE della legge forestale
-
-920.110
-
-3
-L'Ispettorato forestale decide in merito a una revisione del piano aziendale forestale dopo aver sentito il proprietario del bosco. Al più tardi dopo
-20 anni avrà luogo un riesame e all'occorrenza una rielaborazione.
-
-Art. 24
-1
-Il piano aziendale costituisce di regola la base per gli sfruttamenti del Sfruttamento del
-legno
-legno.
-2 1)
-La pianificazione annuale delle utilizzazioni viene allestita dal
-sottispettore forestale d'intesa con l'ufficio forestale regionale.
-3 2)
-La martellatura è eseguita dall'ingegnere forestale regionale. Egli può
-affidare questo compito al sottoispettore forestale.
 4
-Il legname deve essere abbattuto secondo le istruzioni del sottispettore
-forestale. Nel caso di esecuzioni di lavori a cottimo e di tagli a ceppaia devono essere stabilite contrattualmente le necessarie prescrizioni di taglio.
-Nel caso di tagli a ceppaia è necessaria l'approvazione dell'ufficio forestale di circondario.
-5
-Il legname destinato alla vendita deve essere accertato e selezionato conformemente alla quantità dal sottispettorato forestale.
-6
-È vietata la consegna della legna dei lotti e del legname di tassazione in
-piedi.
-Art. 25
+
+920.110
+Art. 20
+2. Vigilanza
 1
-Appartengono alla specie delle eliofile giusta l'articolo 31 cpv. 2 LCFo i Divieto di taglio
-raso
-larici, i pini silvestri, le querce, i castagni e simili.
-3)
+Il servizio di vigilanza e di consulenza viene assunto dall'Ufficio. Lo stesso vale
+per l'esecuzione dell'ordinanza del 27 ottobre 2010 sulla protezione dei vegetali, se è
+interessata la foresta.
+Art. 21
+3. Incendi e costi di spegnimento
+1
+L'Ufficio assicura un servizio di allarme per incendi nella foresta.
 2
-Per boschi cedui ai sensi dell'articolo 31 capoverso 2 LCFo
-s'intendono le aree boschive, che a intervalli regolari vengono recise al
-piede su tutta la superficie per il ringiovanimento (boschi di polloni da
-ceppaia).
+Esso sostiene i proprietari di foreste nella lotta agli incendi.
 3
-Possono essere concesse deroghe al divieto di taglio raso anche per il
-ringiovanimento di ampie superfici di popolamenti forestali instabili, se lo
-stato del bosco non ammette altre soluzioni e rimane garantita la funzione
-protettiva.
+Il Cantone versa un contributo fino al 50 per cento per i costi di spegnimento com putabili in caso di incendi, se l'ammontare dei danni per evento supera i 5000 franchi.
+Art. 22
+4. Prevenzione ed eliminazione dei danni alla foresta
+1
+I proprietari di foreste sono tenuti a prevenire e a eliminare i danni alla foresta.
+2
+L'Ufficio ordina le misure necessarie atte alla prevenzione e alla riparazione di danni e vigila sulla loro esecuzione. In caso di omissione, può disporre l'esecuzione sostitutiva da parte di terzi con spese a carico del proprietario inadempiente.
+3
+Se necessario per garantire a lungo termine la funzione protettiva, i capoversi 1 e 2
+della presente disposizione valgono anche per le riserve forestali.
+Art. 23
+5. Eventi straordinari
+1
+In caso di eventi straordinari con grande produzione di legname, l'Ufficio stabilisce
+le priorità e i provvedimenti per la raccolta del legname e l'eliminazione dei danni.
+Art. 24
+Utilizzazioni nocive
+1
+Sono considerate utilizzazioni nocive segnatamente la pascolazione nella foresta, i
+diritti di superficie all'interno dell'area boschiva e le servitù limitanti l'altezza degli
+alberi, nonché l'allestimento e il mantenimento di mangiatoie per la selvaggina che
+non rientrano nei piani per la cura della selvaggina.
+2
+La pascolazione in boschi pascolati, su pascoli boscati o in selve non è considerata
+utilizzazione nociva.
+Art. 25
+Sostanze pericolose per l'ambiente
+1
+È vietato portare e depositare nella foresta letame, colaticcio, balle di insilato e si mili.
+2
+L'Ufficio è competente per il rilascio dell'autorizzazione per l'impiego di prodotti
+fitosanitari e fertilizzanti nella foresta.
 
-1) Testo
+5
 
-giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-2) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-3) CSC 920.100
-1.1.2008
+920.110
+5.2. CIRCOLAZIONE DI VEICOLI A MOTORE
+Art. 26
+Concetto di strada forestale
+1
+Sono considerate strade forestali le strade per la cui costruzione o per il cui ampliamento la Confederazione o il Cantone hanno versato contributi forestali.
+2
+Le piste sterrate non consolidate sono considerate suolo boschivo.
+Art. 27
+Eccezioni al divieto di circolazione
+1
+I comuni disciplinano in un atto normativo comunale le eccezioni al divieto di circolazione ai sensi dell'articolo 34 capoverso 3 della legge cantonale sulle foreste
+dell'11 giugno 2012.
+Art. 28
+Segnaletica
+1
+I divieti di circolazione su strade forestali devono essere segnalati a norma della legislazione sulla circolazione stradale federale e cantonale, in virtù di una decisione
+dell'autorità competente.
 
+6. Gestione della foresta
+Art. 29
+Principio
+1
+Dev'essere garantita la rigenerazione naturale della foresta con sufficienti alberi
+adatti al luogo.
+Art. 30
+Boschi pascolati e selve
+1
+I boschi pascolati sono superfici boschive che servono anche alla pascolazione.
+2
+Le selve sono zone boscate di castagni e noci che servono contemporaneamente al
+ricavo di legna, frutta e fieno oppure come pascoli.
+Art. 31
+Materiale di riproduzione forestale
+1
+Per semine e piantagioni nella foresta, nonché per rimboschimenti possono essere
+utilizzate soltanto sementi e piante sane e adatte al luogo.
+2
+L'Ufficio tiene un catasto dei boschi da seme e delle riserve genetiche.
+3
+La produzione di materiale di riproduzione forestale come sementi, arbusti non innestati, talee e simili per scopi commerciali è ammessa unicamente con il consenso
+del proprietario della foresta, nonché dell'Ufficio.
+Art. 32
+Sfruttamento del legno
+1
+La martellatura è eseguita dall'ingegnere forestale regionale. Egli può delegare questo compito al competente forestale di settore.
+6
+
+920.110
+2
+
+Il legname deve essere abbattuto secondo le istruzioni del forestale di settore. Nel
+caso di esecuzioni di lavori a cottimo e di tagli a ceppaia le prescrizioni di taglio
+vanno stabilite in un contratto scritto.
+3
+L'ufficio forestale del settore deve registrare la quantità del legname sfruttato.
+4
+L'Ufficio verifica il raggiungimento degli obiettivi di protezione della foresta.
+Art. 33
+Promozione delle vendite
+1
+In caso di sovraproduzione straordinaria, il Cantone può concedere sussidi per
+provvedimenti temporanei relativi alla pubblicità e alla promozione delle vendite
+presi in comune dall'economia forestale e del legno.
+Art. 34
+
+Riserve forestali
+1. Riserve forestali di protezione e riserve forestali speciali
+1
+Le riserve forestali di protezione sono foreste nelle quali non possono avvenire interventi forestali. Esse mirano alla conservazione di specie animali e vegetali che per
+la loro evoluzione hanno bisogno di uno sviluppo forestale naturale e indisturbato.
+Le riserve forestali di protezione servono inoltre all'osservazione dello sviluppo naturale della foresta.
+2
+Le riserve forestali speciali sono foreste nelle quali, con interventi forestali, si promuovono particolari forme di foresta, biocenosi o specie animali e vegetali.
+Art. 35
+2. Delimitazione di riserve forestali
+1
+Le riserve forestali vengono di regola delimitate nel quadro dei piani di sviluppo
+forestale.
+Art. 36
+3. Regolamentazioni nelle riserve forestali
+1
+Le riserve forestali di protezione devono essere stabilite per la durata di almeno 50
+anni e le riserve forestali speciali per la durata di almeno 30 anni.
+2
+Il Dipartimento e i proprietari di foreste disciplinano in un contratto di servitù in
+particolare gli obiettivi di protezione, le responsabilità, le misure di protezione e di
+manutenzione e l'ammontare del sussidio cantonale.
+
+7. Formazione e perfezionamento professionale degli operai
+forestali
+Art. 37
+Scopo della formazione
+1
+La formazione di base deve abilitare gli operai forestali a eseguire in modo sicuro e
+a regola d'arte i lavori con il legno.
+2
+L'offerta di perfezionamento professionale mira ad ampliare e a consolidare la for mazione di base.
 7
 
 920.110
+Art. 38
 
-Materiale di
-riproduzione
-forestale
-
-OE della legge forestale
-
-Art. 26 1)
+Formazione di base obbligatoria
+1. Competenza e organizzazione
 1
-L'Ufficio competente tiene un catasto cantonale dei popolamenti di raccolta dei semi e delle riserve genetiche.
+L'Ufficio organizza la formazione di base obbligatoria e determina gli obiettivi di
+apprendimento.
 2
-La produzione di materiale di riproduzione forestale come sementi,
-selvaggioni, talee e simili per scopi commerciali necessita del consenso
-del proprietario del bosco e dell'autorizzazione del competente Ufficio
-forestale regionale.
-
-2.
-Provvedimenti
-del Cantone
-
-Principi
-
-PREVENZIONE E RIPRISTINO DEI DANNI AL BOSCO
-
-Art. 27 2)
-L'Ufficio competente esegue dei rilevamenti per la valutazione dei danni
-al bosco.
-
-V.
-
-Provvedimenti promozionali
-
-1.
-
-FORMAZIONE PROFESSIONALE, CONSULENZA,
-RICERCA E RACCOLTA DI DATI
-
-Art.
-
-28 3)
-
-2.
-
-FINANZIAMENTO
-
-Art. 29
-1 4)
-Il conteggio viene allestito giusta il conteggio forestale aziendale o
-mediante singole pezze giustificative.
+La formazione di base obbligatoria viene svolta in collaborazione con le associazioni professionali e le organizzazioni interessate.
+Art. 39
+2. Offerta di corsi
+1
+La formazione di base obbligatoria trasmette le regole fondamentali della raccolta
+del legname. Essa comprende due corsi base di cinque giorni concernenti le tematiche del taglio del legname e dell'esbosco.
+Art. 40
+3. Conclusione della formazione
+1
+I corsi obbligatori si concludono con una valutazione del candidato. La valutazione
+viene effettuata da un esperto.
 2
-La quota del Cantone allo stipendio base riconosciuto dei sottispettori
-forestali ammonta al 15 percento.
+Se gli obiettivi di apprendimento non sono stati raggiunti, entro un anno si può
+chiedere una valutazione definitiva all'Ufficio. In questo caso gli esperti sono gli
+esperti dell'esame finale di tirocinio forestale. L'Ufficio decide in merito allo svolgi mento e alla valutazione.
+Art. 41
 
-1) Testo
-
-giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-2) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-3) Abrogazione giusta DGC del 28 mar 2000; vedi nota al titolo
-4) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
+Conferma
+1. Frequenza dei corsi
+1
+La frequenza dei corsi e le valutazioni degli operai forestali vengono confermate
+per iscritto dall'Ufficio.
+2
+La conferma li autorizza a svolgere interventi professionali nei lavori di raccolta
+del legname nel Cantone dei Grigioni e a frequentare corsi di perfezionamento.
+3
+Le conferme di altri Cantoni vengono riconosciute.
+Art. 42
+2. Formazione equivalente
+1
+Gli operai forestali che possono dimostrare una formazione nell'ambito del taglio
+del legname o dell'esbosco equivalente al corso di base obbligatorio ricevono
+dall'Ufficio, previa richiesta, la conferma necessaria. In casi dubbi, per simili conferme l'Ufficio può verificare le capacità.
+Art. 43
+Sussidio cantonale
+1
+Il Cantone si assume i costi residui, al massimo però il 50 per cento dei costi dei
+corsi, per la formazione e il perfezionamento professionale di operai forestali domi ciliati nel Cantone.
+2
+I costi residui risultano dopo deduzione del contributo federale, nonché dopo considerazione di ricavi dei corsi e di altri contributi.
 
 8
 
-1.1.2008
-
-OE della legge forestale
-
 920.110
+3
 
-3 1)
+I costi della valutazione supplementare da parte dell'Ufficio sono a carico del candidato.
+Art. 44
 
-In relazione all'amministrazione forestale tecnica della Città di Coira il
-sussidio del Cantone per i costi salariali dei forestali ammonta ad un
-massimo del 25 percento.
-Art. 30
+Formazione mancante
+1. Principio
 1
-I provvedimenti per la protezione dalle catastrofi naturali devono essere Sussidi in caso di
-rappresentati in un progetto corredato di preventivo e garanzia di finan- catastrofi naturali
-ziamento.
-2
-Quali provvedimenti aventi diritto a sussidio s'intendono l'allestimento e
-la riattazione di costruzioni e impianti di protezione come opere di premunizione dalla caduta di valanghe e sassi, rimboschimenti, valli, gallerie,
-opere di consolidamento contro scoscendimenti ed erosione, arginatura forestale di torrenti, allestimento di stazioni di misurazione, sistemi di preallarme, allestimento di catasti e carte dei pericoli e spostamento di
-costruzioni in posti sicuri.
-Art. 31
-Hanno diritto a sussidio soprattutto le misure per la sorveglianza del Sussidi alla
-e
-bosco e per la prevenzione di danni straordinari al bosco pregiudizievoli prevenzione
-riparazione dei
-alla conservazione del bosco, arrecati da fuoco, malattie, parassiti e so- danni al bosco
-stanze nocive.
-2
-Hanno diritto a sussidio anche i provvedimenti per il ripristino di danni
-al bosco giusta il capoverso 1 nonché le utilizzazioni forzate che ne conseguono.
+Per il taglio di legname e l'esbosco possono essere impiegati unicamente operai fo restali in possesso della relativa formazione.
+Art. 45
+2. Eccezioni
 1
+Gli operai forestali senza conferma di frequenza dei corsi e senza valutazioni pos sono essere impiegati per il taglio di legname e per l'esbosco sotto vigilanza, se si
+sono iscritti a un corso di base che si terrà entro un termine utile. Prima di iniziare il
+lavoro il datore di lavoro deve comunicare al committente i nominativi di questi operai.
+2
+Per il proprio fabbisogno, senza formazione di base minima possono essere sfruttati per persona e anno al massimo 30 metri cubi a tariffa di legno.
+Art. 46
+Controllo
+1
+I collaboratori responsabili del Cantone, dei comuni o degli enti forestali responsabili controllano il rispetto delle prescrizioni.
+2
+Essi possono ordinare la sospensione dei lavori se viene riscontrata la presenza di
+operai forestali privi del necessario attestato attivi nel taglio di legname o nell'esbo sco. Per il datore di lavoro non ne risulta alcun diritto a un indennizzo.
 
-Art. 32
-Sussidi alla
-Il Cantone versa sussidi per:
-gestione forestale
-a) cure minime, temporanee, necessarie per conservare la funzione protettiva del bosco e ordinate dalle autorità;
-b) misure selvicolturali in boschi diradati, instabili o distrutti, che hanno
-particolare funzione protettiva, il cui costo complessivo non è coperto
-e le quali sono ordinate dalle autorità;
-c) l'elaborazione delle basi per la pianificazione forestale;
-d) le misure selvicolturali temporanee, come la cura del bosco,
-l'utilizzazione e il trasporto di legname, il cui costo complessivo non
-è coperto o è particolarmente dispendioso per motivi di protezione
-della natura;
-e) la produzione di materiale di riproduzione forestale;
-f) la costruzione e il ripristino di strade forestali, vie per macchinari,
-piazzali di deposito per il legname, centri manutenzione e altri impianti immobili nonché per il rispettivo acquisto terreni risp. per
-l'espropriazione;
-1) Introduzione giusta DGC del 28 mar 2000; vedi nota al titolo
-
-1.1.2008
+8. Accordi di prestazioni, informazione e denuncia penale
+Art. 47
+Accordo di prestazioni
+1
+L'Ufficio è competente per la stipulazione degli accordi di prestazioni con gli enti
+forestali responsabili e per la garanzia dell'indennizzo.
+2
+La stipulazione di un accordo di prestazioni presuppone un'organizzazione di settore approvata dall'Ufficio. L'Ufficio decide in particolare se i volumi minimi d'impie go dei forestali sono soddisfatti.
+Art. 48
+Informazione
+1
+Il Cantone provvede a informare opportunamente le autorità, i proprietari di foreste, nonché l'opinione pubblica sulle funzioni e lo stato della foresta, nonché
+sull'economia forestale e del legno.
 
 9
 
 920.110
-
-OE della legge forestale
-g)
-h)
-i)
-k)
-l)
-
-Crediti
-d'investimento
+Art. 49
 
 Denuncia penale
-
-il miglioramento delle condizioni di gestione e l'istituzione di consorzi di gestione;
-la regolazione del percorso del bestiame;
-i provvedimenti temporanei relativi alla pubblicità e alla promozione
-delle vendite, presi in comune dall'economia forestale e del legno nel
-caso di sovrapproduzione straordinaria;
-la prevenzione dei danni causati dalla selvaggina giusta gli studi nel
-caso di ambienti della selvaggina in boschi con particolare funzione
-protettiva;
-l'allestimento, la protezione e la manutenzione delle riserve forestali
-con particolari interventi (riserve parziali).
-
-Art. 33
-1 1)
-L'Ufficio competente è il servizio di coordinamento per crediti
-d'investimento in relazione ai provvedimenti forestali.
+1. Principio
+1
+I forestali impiegati presso il Cantone, un comune o un ente forestale responsabile
+sono tenuti a denunciare infrazioni alla legislazione sulle foreste.
+Art. 50
+2. Infrazioni di poco conto
+1
+L'Ufficio risolve le infrazioni di poco conto alla legislazione sulle foreste ordinando ed esigendo il ripristino.
 2
-I crediti d'investimento possono essere concessi:
-a) sotto forma di credito di costruzione;
-b) per il finanziamento dei costi residui di provvedimenti sussidiabili;
-c) per l'acquisto di veicoli, macchine e attrezzature forestali nonché per
-la costruzione di impianti per l'esercizio forestale.
-3
-Non vengono concessi mutui inferiori a 10 000 franchi.
+In caso di recidiva devono essere denunciati anche casi di lieve entità.
 
-VI.
+9. Disposizioni finali
+Art. 51
+Abrogazione del diritto previgente
+1
+Con l'entrata in vigore della presente ordinanza sono abrogati i seguenti atti normativi:
+a)
+Disposizioni d'attuazione della legge cantonale forestale del 19 dicembre 1995
+(CSC 920.120);
+b)
+Disposizioni d'attuazione concernenti l'accertamento del carattere forestale del
+27 novembre 1995 (CSC 920.130);
+c)
+Disposizioni d'attuazione concernenti il rapporto di servizio per i sottoispettori
+forestali del 27 novembre 1995 (CSC 920.140).
+Art. 52
 
-Disposizioni penali
-
-Art.
-
-34 2)
-
-Art. 35 3)
-1 4)
-Il competente ingegnere forestale regionale risolve le violazioni di
-poca importanza della legislazione forestale ordinando ed esigendo il
-ripristino.
+Disposizioni transitorie
+1. Distanze dalla foresta
+1
+Per i piani di quartiere cresciuti in giudicato prima del 1996, le distanze minime
+dalla foresta conformemente all'articolo 29 della legge cantonale sulle foreste dell'11
+giugno 2012 non esplicano effetto giuridico.
+Art. 53
+2. Depositi forestali
+1
+I depositi forestali di privati, versati prima del 1996, possono essere svincolati
+dall'Ufficio, se non vi è più alcun obbligo in sospeso.
 2
-In caso di recidiva devono essere denunciati anche casi di poca importanza.
-
-1) Testo
-
-giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-2) Abrogazione giusta DGC del 28 mar. 2000; vedi nota al titolo
-3) Testo giusta DGC del 28 mar. 2000; vedi nota al titolo
-4) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
+I depositi forestali di enti di diritto pubblico versati prima del 1996 vengono svincolati dall'Ufficio. Ciò a condizione che i mezzi finanziari vengano impiegati con formemente alla decisione di deposito per rimboschimenti compensativi o per migliorie forestali.
+Art. 54
+Entrata in vigore
+1
+La presente ordinanza entra in vigore il 1° gennaio 2013.
 
 10
 
-1.1.2008
-
-OE della legge forestale
-
 920.110
 
-1)Il capo dell'Ufficio competente, gli ingegneri forestali cantonali e
-regionali, i sottispettori forestali e la Polizia cantonale sono tenuti d'ufficio
-a denunciare infrazioni alla legislazione forestale.
+Tabella modifiche - Secondo decisione
+Decisione
+03.12.2012
 
-3
+Entrata in vigore
+01.01.2013
 
-Art.
+Elemento
+atto normativo
 
-36 2)
+Cambiamento
+prima versione
 
-VII.
-
-Procedura ed esecuzione
-
-1.
-
-PROCEDURA
-
-Art. 37
-1
-Non può essere espropriata la proprietà fondiaria, se la concessione di Espropriazione
-una servitù porta all'obiettivo.
-2
-Contro la volontà dell'espropriato non può essere eseguita un’espropriazione duratura, se l'espropriazione temporanea è sufficiente a raggiungere
-lo scopo.
-
-2.
-
-ESECUZIONE
-
-Art. 38
-Il Governo emana le necessarie disposizioni d'attuazione.
-
-Competenza del
-Cantone
-
-Art. 39
-1 3)
-Di regola gli ingegneri forestali regionali vengono assunti dal Cantone. Organizzazione
-forestale
-2 4)
-Gli obblighi e i compiti degli ingegneri forestali regionali vengono
-disciplinati in un'istruzione di servizio che viene emanata dal Governo.
-3
-Il Governo emana un'istruzione di servizio per i sottispettori forestali e
-direttive concernenti la loro nomina, l'impiego e la retribuzione e approva
-gli statuti delle associazioni dei sottispettorati forestali.
-
-1) Testo
-
-giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-2) Abrogazione giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrata in vigore il 1° gen.
-2008
-3) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-4) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrato in vigore il 1° gen.
-2008
-1.1.2008
+Rimando AGS
+-
 
 11
 
 920.110
 
-OE della legge forestale
-Il Governo decide la ripartizione in sottispettorati in considerazione delle
-condizioni locali e dei compiti da assolvere. I proprietari del bosco
-devono essere ascoltati.
-5
-Il sottispettorato provvede ad un'organizzazione opportuna dell'esercizio
-forestale.
-6
-Il sottispettorato incarica dell'esecuzione dei compiti forestali guardie e
-operai forestali propri nonché lavoratori a cottimo o imprese forestali.
-L'ente è tenuto a impiegare lavoratori qualificati con formazione
-professionale comprovata e ad assumerli giusta le direttive delle
-associazioni di categoria.
-4
-
-Abrogazioni
-
-Art. 40
-Vengono abrogate le disposizioni che si contrappongono alla presente
-ordinanza, segnatamente:
-1. l'ordinanza d'esecuzione della legge forestale, emanata dal Gran Consiglio il 29 maggio 1963;
-2. l'articolo 23 dell'ordinanza del Gran Consiglio del 30 novembre 1989
-sull'incremento economico; 1)
-3. l'articolo 26 capoverso 2 dell'ordinanza d'esecuzione della legge cantonale sulla caccia, emanata dal Gran Consiglio il 28 febbraio
-1989. 2)
-Art.
-
-41 3)
-
-VIII. Disposizioni finali
-Entrata in vigore
-
-Art. 42
-1
-La presente ordinanza entra in vigore contemporaneamente alla legge
-cantonale forestale (LCFo). 4)
-2
-Prima della messa in vigore essa viene comunicata alla Confederazione.
-
-1) CSC 932.150
-2) CSC 740.010
-3) Abrogazione giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; entrata in vigore il 1° gen.
-2008
-4) CSC 920.100
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
 
 12
 
-1.1.2008
+Decisione
+03.12.2012
+
+Entrata in vigore
+01.01.2013
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-

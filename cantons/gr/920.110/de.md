@@ -3,673 +3,514 @@ jurisdiction: "GR"
 number: "920.110"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/39993/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/40005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7772"
 format: "pdf"
 ---
 
 920.110
 
-Kantonale Waldverordnung (KWaV) 1)
-Gestützt auf Art. 53 des kantonalen Waldgesetzes 2)
-vom Grossen Rat erlassen am 2. Dezember 1994 3)
+Kantonale Waldverordnung (KWaV)
+Vom 3. Dezember 2012 (Stand 1. Januar 2013)
 
-I.
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1), Art. 9, 14 Abs. 1, 25, 35, 42
+und 56 Abs. 2 des kantonalen Waldgesetzes2)
+von der Regierung erlassen am 3. Dezember 2012
 
-Allgemeine Bestimmungen
-
+1. Rodungsverfahren
 Art. 1
-1
-Weidwälder sind locker bestockte Flächen, die nebst der Holzerzeugung Sonderformen
-des Waldes
-auch der Viehweide dienen.
-4)
-2
-...
-3
-Selven sind Edelkastanien- oder Nussbaumbestockungen, die gleichzeitig der Holz-, Frucht- und Heugewinnung oder als Weide dienen.
-Art. 2
-1
-Die Waldparzellen sind zu vermarchen. Grenzzeichen und Grenzverlauf Erhaltung des
-sind durch den Eigentümer in geeigneter und dauerhafter Form kenntlich Waldes
-zu machen und zu unterhalten.
-2
-Der Bestockungsanteil der Weidwälder, Wytweiden und Selven ist zu erhalten. Die Anordnung der Bestockung kann örtlich verlegt werden, sofern die Gesamtheit der Funktionen erhalten bleibt.
-Art. 3
-Personen-, Funktions- und Berufsbezeichnungen in dieser Verordnung be- Gleichstellung
-ziehen sich auf beide Geschlechter, soweit sich aus dem Sinn der Verord- der Geschlechter
-nung nicht etwas anderes ergibt.
-
-1) Fassung gemäss GRB vom 28. März 2000; B vom 14. Dezember 1999, 413;
-
-GRP 1999/2000, 939
-2) BR 920.100
-3) B vom 21. Juni 1994, 343; GRP 1994/95, 379 (1. Lesung), GRP 1994/95, 743
-
-(2. Lesung)
-4) Aufhebung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-
-1.01.2008
-
-1
-
-920.110
-
-Rodungen
 
 Rodungsbewilligungen
+1. Zustimmung
+1
+Rodungsbewilligungen erfordern die Zustimmung der Waldeigentümerin oder des
+Waldeigentümers.
+Art. 2
+2. Realersatz
+1
+Als Realersatz werden in der Regel natürlich einwachsende oder freiwillig aufgeforstete Flächen anerkannt. Bei Aufforstungen sind standortgerechte Pflanzen zu
+verwenden.
+2
+Bei Rodungen mit einer Laufzeit von mehr als zehn Jahren kann das Amt die Verpflichtung zum Ersatz im Grundbuch anmerken lassen. Die grundbuchamtlichen
+Kosten hat die Gesuchstellerin oder der Gesuchsteller zu übernehmen.
+Art. 3
 
-Rodungsersatz
+Sicherstellung
+1. Grundsatz
+1
+Für Rodungen ist eine Sicherstellung des Ersatzes zu leisten. Dies erfolgt durch
+Abschluss einer Leistungsverpflichtung oder durch eine finanzielle Sicherstellung.
 
-Kantonale Waldverordnung (KWaV)
+1)
+2)
 
-II.
+BR 110.100
+BR 920.100
 
-Schutz des Waldes
+* Änderungstabellen am Schluss des Erlasses
 
-1.
+1
 
-RODUNG UND WALDFESTSTELLUNG
-
+920.110
 Art. 4
+2. Leistungsverpflichtung
 1
-Für den Neu-, Um- und Ausbau nichtforstlicher Bauten und Anlagen im
-Wald sind eine Rodungsbewilligung und eine Baubewilligung gemäss Artikel 24 des eidgenössischen Raumplanungsgesetzes 1) (BAB-Verfahren)
-oder eine Rodungsbewilligung und eine Revision der Ortsplanung sowie
-die Baubewilligung der Gemeinde erforderlich.
-2 2)
-Ist für nichtforstliche Kleinbauten und Kleinanlagen ein BAB-Verfahren erforderlich, obliegt die Koordination dem kantonalen Amt für Raumplanung 3). Ist ein BAB-Verfahren nicht notwendig, bedarf das Vorhaben
-der Bewilligung der Gemeinde.
-3
-Nichtforstliche Kleinbauten und Kleinanlagen sind räumlich oder zeitlich eng begrenzt. Sie werden in den Ausführungsbestimmungen der Regierung näher umschrieben.
+Die Bewilligungsbehörde kann bei öffentlich-rechtlichen Körperschaften wie
+Bund, Kanton und Gemeinden den Rodungsersatz durch Abschluss einer Leistungsverpflichtung sicherstellen. Davon ausgenommen ist die Ersatzleistung durch Dritte.
 Art. 5
-Rodungsbewilligungen sind räumlich zu begrenzen und zeitlich zu befristen. Für die Ersatzaufforstung ist der genaue Standort festzulegen.
-2
-Ist der Waldeigentümer mit dem Gesuchsteller nicht identisch, bedarf die
-Rodung der Zustimmung des ersteren.
-3 4)
-Über Bewilligungen zur Entfernung oder wesentlichen Beeinträchtigung von Hecken und Feldgehölzen gemäss Artikel 2 Absatz 4 des kantonalen Waldgesetzes (KWaG) entscheidet das Erziehungs-, Kultur- und
-Umweltschutzdepartement. Steht die Entfernung oder wesentliche Beeinträchtigung von Hecken oder Feldgehölzen im Zusammenhang mit einem
-Bauvorhaben aus-serhalb der Bauzonen, entscheidet darüber die für die
-Erteilung der BAB-Bewilligung zuständige Behörde.
-1
 
+3. Finanzielle Sicherstellung
+a) Grundsatz
+1
+Erfolgt die Sicherstellung des Rodungsersatzes nicht mittels Leistungsvereinbarung, hat die Gesuchstellerin oder der Gesuchsteller hierfür einen angemessenen
+Geldbetrag zu hinterlegen.
+2
+Bei einer Rodungsfläche unter 200 m² wird in der Regel auf eine finanzielle Sicherstellung verzichtet. Über Ausnahmen befindet die Bewilligungsbehörde.
 Art. 6
+b) Depositenstelle, Kapitalzinsen und Kontrolle
 1
-Als Rodungsersatz sollen nach Möglichkeit natürlich einwachsende und
-freiwillig aufgeforstete Flächen anerkannt werden. Bei Aufforstungen sind
-standortgerechte Pflanzen zu verwenden.
-1) SR 700
-2) Fassung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-3) Nunmehr Amt für Raumentwicklung
-4) Fassung gemäss VO über die Aufhebung und Anpassung grossrätlicher Erlasse
-
-im Zusammenhang mit der Revision des Raumplanungsgesetzes für den Kanton
-Graubünden (KRG), AGS 2005, KA_1629; tritt zusammen mit der Revision des
-Raumplanungsgesetzes (KRG) am 1. November 2005 in Kraft
-
+Das Amt bezeichnet die Depositenstelle für die finanzielle Sicherstellung.
 2
-
-1.01.2008
-
-Kantonale Waldverordnung (KWaV)
-
-920.110
-
-Bei Rodungen mit einer Laufzeit von mehr als zehn Jahren ist die Verpflichtung zum Ersatz im Grundbuch anzumerken.
-2
-
+Über die Kapitalzinsen können die Berechtigten frei verfügen.
+3
+Die Kontrolle über die hinterlegten Geldbeträge obliegt dem Amt.
 Art. 7
+c) Freigabe
 1
-Die Höhe der Ersatzabgabe entspricht der Differenz zwischen den Ko- Ersatzabgabe
-sten eines gleichwertigen Realersatzes und den Kosten der erbrachten Ersatzleistung. Massgebend sind die Auslagen für Projektierung, Landerwerb, Anlage sowie Schutz und Pflege der Aufforstung während zehn Jahren.
-2 1)
-Gesuche über die Verwendung von Mitteln aus dem Rodungs-Ersatzfonds sind an das zuständige Amt zu richten.
-3
-Die Einzelheiten regelt die Regierung in den Ausführungsbestimmungen.
-Art. 8 2)
-Bei temporären Rodungen wird der Ausgleich im Rahmen des Rodungs- Ausgleich von
-erheblichen
-verfahrens geregelt.
-Vorteilen
+Wird die Ersatzleistung erbracht, gibt das Amt die hinterlegten Geldbeträge frei.
+Auf begründetes Gesuch können auch Teilfreigaben gewährt werden.
+Art. 8
+4. Grossprojekte
+1
+Für Grossprojekte mit erheblicher Waldbeanspruchung und langer Zeitdauer kann
+ein projektbezogener Rodungsersatzfonds unter fachlicher Betreuung des Amtes eingerichtet werden.
+2
+Die Kapitalzinsen fliessen in den Fonds.
+
+2. Waldfeststellungsverfahren
 Art. 9
-1 3)
-Koordinationsstelle für die Waldfeststellung ist das regionale Amt für Waldfeststellung
-Wald.
-2
-Die Waldfeststellung ist mit einer Waldfeststellungsverfügung abzuschliessen.
-
-2.
-
-WALD UND RAUMPLANUNG
-
+Grundlage für die Waldfeststellung
+1
+Für die Waldfeststellung sind die vom Departement genehmigten Richtlinien
+massgebend.
 Art. 10
+Koordination mit der Nutzungsplanung
 1
-Forstliche Bauten und Anlagen sind namentlich Waldstrassen, Maschi- Forstliche Bauten
-nenwege, permanente Seilanlagen, forstliche Werkhöfe und Holzschöpfe. und Anlagen
-Darunter können auch Lawinen-, Steinschlag-, Felssturz-, Bach-, Rutschhang- und Rüfenverbauungen sowie Entwässerungen, Erosionsschutz,
-Schutzgalerien und Frühwarnsysteme fallen.
+Die Nutzungspläne mit den eingetragenen Waldgrenzen werden nach Massgabe
+von Artikel 13 der kantonalen Raumplanungsverordnung vom 24. Mai 2005 öffentlich aufgelegt und bekannt gegeben.
+
 2
-Forstliche Kleinbauten sind namentlich Begehungswege, Winterwege,
-Wildschutzzäune, Löschteiche, Verbauungen aus Holz und Stein und dergleichen.
-
-1) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
-
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-2) Fassung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-3) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
-
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-1.01.2008
-
-3
 
 920.110
+2
 
-Kantonale Waldverordnung (KWaV)
-Für temporäre Seilanlagen sind die Bestimmungen des eidgenössischen
-Luftfahrtgesetzes 1) massgebend.
+Im Publikationstext zur öffentlichen Auflage ist darauf hinzuweisen, dass:
+a)
+der Zonenplan die Waldgrenzen im Sinn von Artikel 13 des eidgenössischen
+Waldgesetzes vom 4. Oktober 1991 enthält und
+b)
+Einsprachen gegen die Waldgrenzen unter Verwirkungsfolge in diesem Verfahren zu erheben sind.
 3
+Einsprachen gegen Waldfeststellungen sind dem Amt zuzustellen.
+Art. 11
+Kosten im koordinierten Verfahren
+1
+Die Kosten für die Festlegung der Waldgrenzen trägt der Kanton.
+2
+Die Geometerkosten sowie die Kosten für die Übertragung der Waldflächen und
+Waldgrenzen in die Nutzungspläne gehen zu Lasten der Gemeinden.
 
-Art.
-
-Projektwesen
-
+3. Forstliche Bauten und Anlagen
 Art. 12
-Die Projektvorschriften werden durch die Regierung erlassen. Diese regelt die Details des kantonalen Bewilligungsverfahrens.
-2
-Wesentliche Änderungen des genehmigten Projektes bedingen ein erneutes Auflage- und Genehmigungsverfahren.
+Begriff
 1
-
-Art.
-
-Abgrenzung von
-Wald und
-Bauzonen
-
-13 3)
-
+Forstliche Bauten und Anlagen sind insbesondere Lawinen-, Steinschlag-, Felssturz-, Bach- und Rutschverbauungen sowie Waldstrassen, Maschinenwege, Entwässerungsanlagen, Galerien, Messstellen, Frühwarnsysteme, ortsfeste Anlagen zur Lawinenauslösung, forstliche Werkhöfe sowie Anlagen für die Waldschulung und
+Waldökologie.
+Art. 13
+Projektgenehmigung
+1
+Das Verfahren für die Projektgenehmigung wickelt sich auf Stufe Vorprojekt ab.
+2
+Waldpflegeprojekte und Waldreservate unterliegen nicht dem Projektgenehmigungsverfahren.
 Art. 14
+Vorprojekt
 1
-Wird Wald im Rahmen der Nutzungsplanung rechtskräftig ausgeschieden, behält diese Festlegung Gültigkeit. Vorbehalten bleiben Änderungen
-gemäss Artikel 13 Absatz 3 WaG 4).
+Das Vorprojekt stützt sich auf:
+a)
+den Waldentwicklungsplan;
+b)
+den Grundsatzentscheid des Amtes;
+c)
+die verbindliche Zusage der Bauherrschaft.
 2
-Die zwischen der vorgenommenen Abgrenzung und der nächsten Nutzungsplanrevision innerhalb der Bauzonen einwachsenden Flächen gelten
-nicht als Wald.
-
-3.
-Zugänglichkeit
-
-11 2)
-
-BETRETEN UND BEFAHREN DES WALDES
-
+Das Amt veranlasst die Ausschreibung im Kantonsamtsblatt.
 Art. 15
+Bemessung des Kantonsbeitrags
 1
-Als langfristige Einschränkungen im Sinne von Artikel 19 KWaG 5) gelten namentlich Ruhezonen für Wild, Naturschutzgebiete, Waldreservate,
-Quellschutzgebiete und dergleichen. Kurzfristige Einschränkungen sind
-namentlich Absperrungen von Holzschlägen sowie Einzäunungen zum
-Schutz von Verjüngungen.
-2
-Als grosse Veranstaltungen gelten alle organisierten Anlässe, die den
-Wald wesentlich beeinträchtigen können.
+Für die Bemessung des Kantonsbeitrags erstellt das Amt einen Bewertungsschlüssel. Zu berücksichtigen sind insbesondere die Projektart, die Bedeutung des Projekts,
+die technischen Schwierigkeiten sowie die Finanzkraft der Gesuchstellenden und deren Restkostenbelastung.
+
 3
-Die Regierung erlässt Richtlinien für die Durchführung von organisierten Veranstaltungen.
-
-1) SR 748.0
-2) Aufhebung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-3) Aufhebung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-4) SR 921.0
-5) BR 920.100
-
-4
-
-1.01.2008
-
-Kantonale Waldverordnung (KWaV)
 
 920.110
-
+4. Wald und Raumplanung
 Art. 16
-Das Justiz-, Polizei- und Sanitätsdepartement 1) erlässt ein Musterregle- Motorfahrzeugverkehr
-ment betreffend das Befahren von Waldstrassen mit Motorfahrzeugen.
-2
-Ausnahmen im Sinne von Artikel 20 KWaG 2) können namentlich zugelassen werden für die Benützung der Waldstrassen durch Grundeigentümer, Pächter, Zubringer.
+Forstliche Kleinbauten und Kleinanlagen
 1
-
-4.
-
-SCHUTZ VOR ANDEREN BEEINTRÄCHTIGUNGEN
-
+Forstliche Kleinbauten und Kleinanlagen sind namentlich Begehungswege, Winterwege, Wildschutzzäune, Löschteiche, Verbauungen aus Holz und Stein sowie Holzlagerplätze.
 Art. 17
+
+Nichtforstliche Kleinbauten und Kleinanlagen
+1. Begriff
 1
-Als nachteilige Nutzungen gelten namentlich die Waldbeweidung, die Nachteilige
-Streuenutzung, die Waldsuperfizies sowie Niederhalteservitute. Bewei- Nutzungen
-dung und Streuenutzung in Weidwäldern, auf bestockten Weiden oder in
-Selven gemäss Artikel 1 gelten nicht als nachteilige Nutzungen.
-2
-Die Waldbeweidung durch Gross- und Kleinvieh darf nur dort ausgeübt
-werden, wo entsprechende Rechte bestehen.
-Art.
+Nichtforstliche Kleinbauten und Kleinanlagen sind insbesondere Anbauten, Masten, Feuerstellen, Sport- und Lehrpfade, erdverlegte Leitungen, Passhütten, Wildfutterstellen, Bienenhäuser, Niederhaltungen bei oberirdischen Leitungen sowie entlang
+von Strassen und Bahnen, Wildbachsperren und Geschiebesammler.
+Art. 18
+2. Verfahrensgrundsätze
+1
+Die für nichtforstliche Bauten und Anlagen erforderliche Rodungsbewilligung beziehungsweise die für nichtforstliche Kleinbauten und Kleinanlagen nötige Zustimmung des Amtes sind auch dann einzuholen, wenn das Bauvorhaben keiner Bewilligung nach Raumplanungsrecht bedarf.
 
-18 3)
-
+5. Schutz des Waldes
+5.1. WALDSCHÄDEN, NACHTEILIGE NUTZUNGEN UND
+UMWELTGEFÄHRDENDE STOFFE
 Art. 19
+
+Waldschäden
+1. Begriff
 1
-Umweltgefähr... 4)
-dende Stoffe
-2
-... 5)
-3
-Das Ausbringen von Jauche im Wald ist verboten.
-4 6)
-Zuständige kantonale Behörde für die Bewilligung zur Verwendung
-umweltgefährdender Stoffe gemäss Artikel 25 WaV ist das regionale Amt
-für Wald.
-5
-... 7)
-
-1) Nunmehr Departement für Justiz, Sicherheit und Gesundheit
-2) BR 920.100
-3) Aufhebung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-4) Aufhebung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-5) Aufhebung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-6) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
-
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-7) Aufhebung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-
-1.01.2008
-
-5
-
-920.110
-
-Kantonale Waldverordnung (KWaV)
-
-III.
-Gefahrenkommissionen
-
-Forstliche
-Planung
-
-Waldentwicklungsplan
-
-Schutz vor Naturereignissen
-
-Art. 20 1)
-In die Gefahrenkommission dürfen nur Fachleute Einsitz nehmen. Einzelheiten regelt die Regierung.
-
-IV.
-
-Pflege und Nutzung
-
-1.
-
-BEWIRTSCHAFTUNG DES WALDES
-
+Waldschäden liegen vor, wenn Waldbäume und Sträucher durch den Menschen,
+durch Organismen und Viren oder durch Naturereignisse direkt oder indirekt so stark
+beeinflusst werden, dass die Waldfunktionen nicht mehr gewährleistet sind.
+Art. 20
+2. Überwachung
+1
+Der Überwachungs- und Beratungsdienst wird durch das Amt wahrgenommen.
+Gleiches gilt für den Vollzug der eidgenössischen Pflanzenschutzverordnung vom
+27. Oktober 2010, wenn Wald betroffen ist.
 Art. 21
-Die Regierung erlässt die notwendigen Vorschriften für die Ausarbeitung
-und Genehmigung der forstlichen Planung.
-Art. 22
+3. Waldbrände und Löschkosten
 1
-Der Waldentwicklungsplan enthält mindestens eine Analyse des Waldzustandes, die langfristigen Ziele (Waldfunktionen) und die generellen
-Massnahmen waldbaulicher, technischer und infrastruktureller Art.
-2
-Er berücksichtigt die Standortverhältnisse und den Gefahrenkataster.
-Art. 23
-Der forstliche Betriebsplan enthält mindestens eine Analyse des Waldzustandes und der Waldentwicklung, die Zielvorgabe, die waldbaulichen
-Massnahmen, die Dienstleistungen, die Holznutzung und die Kontrollanweisung.
-2 2)
-Das zuständige Amt kann die im öffentlichen Interesse liegenden Teile
-des forstlichen Betriebsplanes für den Waldeigentümer als verbindlich erklären.
-3
-Das Forstinspektorat entscheidet nach Anhören des Waldeigentümers
-über eine Revision des forstlichen Betriebsplanes. Spätestens nach 20 Jahren findet eine Überprüfung und nötigenfalls eine Überarbeitung statt.
+Das Amt gewährleistet einen Warndienst für Brände im Wald.
 
-Forstlicher
-Betriebsplan
-
-1
-
-Holznutzungen
-
-1
-
-Art. 24
-Grundlage für die Holznutzungen bildet in der Regel der Betriebsplan.
-2 3)
-Die jährliche Nutzungsplanung wird durch den Revierförster unter
-Beizug des regionalen Amtes für Wald erstellt.
-1) Fassung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-2) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
-
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-3) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
-
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-
-6
-
-1.01.2008
-
-Kantonale Waldverordnung (KWaV)
+4
 
 920.110
+2
 
-1)Die Anzeichnung erfolgt durch den Regionalforstingenieur. Er kann
-diese Aufgabe dem Revierförster übertragen.
-4
-Das Holz ist nach Anleitung des Revierförsters zu schlagen. Bei Arbeitsausführung im Akkord und bei Stockschlägen sind die erforderlichen
-Schlagvorschriften vertraglich festzulegen. Bei Stockschlägen ist die Zustimmung des Kreisforstamtes erforderlich.
-5
-Das in den Verkauf gelangende Holz ist vom Revierforstamt mengenmässig zu erfassen und zu sortieren.
-6
-Die Abgabe von Los- und Taxholz auf dem Stock ist verboten.
+Es unterstützt die Waldeigentümerinnen und Waldeigentümer bei der Bekämpfung
+von Waldbränden.
 3
-
+An die anrechenbaren Löschkosten bei Waldbränden entrichtet der Kanton einen
+Beitrag bis zu 50 Prozent, sofern die Schadensumme pro Ereignis mehr als 5000
+Franken beträgt.
+Art. 22
+4. Verhüten und Beheben von Waldschäden
+1
+Die Waldeigentümerinnen und Waldeigentümer sind verpflichtet, Waldschäden zu
+verhindern und zu beheben.
+2
+Das Amt ordnet die erforderlichen Massnahmen zur Verhütung und Behebung von
+Schäden an und überwacht deren Vollzug. Im Unterlassungsfall kann es die Ersatzvornahme durch Dritte auf Kosten der säumigen Waldeigentümerinnen oder Waldeigentümer anordnen.
+3
+Erfordert es die nachhaltige Erfüllung der Schutzfunktion, gelten die Absätze 1 und
+2 dieser Bestimmung auch für Waldreservate.
+Art. 23
+5. Ausserordentliche Ereignisse
+1
+Bei ausserordentlichen Ereignissen mit grossem Holzanfall bestimmt das Amt die
+Prioritäten und Massnahmen für die Holzernte und die Schadensbehebung.
+Art. 24
+Nachteilige Nutzungen
+1
+Als nachteilige Nutzungen gelten namentlich die Waldbeweidung, die Waldsuperfizies und Niederhalteservitute sowie die Einrichtung und der Betrieb von Wildfutter stellen ausserhalb von Hegekonzepten.
+2
+Die Beweidung in Weidwäldern, auf bestockten Weiden oder in Selven gilt nicht
+als nachteilige Nutzung.
 Art. 25
+Umweltgefährdende Stoffe
 1
-Zu den Lichtbaumarten gemäss Artikel 31 Absatz 2 KWaG 2) gehören Kahlschlagverbot
-Lärchen, Föhren, Eichen, Kastanien und dergleichen.
+Das Zuführen von Mist, Jauche, Siloballen und dergleichen sowie deren Lagerung
+im Wald sind verboten.
 2
-Als Niederwälder gemäss Artikel 31 Absatz 2 KWaG gelten Waldungen,
-die zur Verjüngung in regelmässigen Zeitabständen flächenweise auf den
-Stock gesetzt werden (Stockausschlagwälder).
+Das Amt ist zuständig für die Erteilung der Bewilligung zur Anwendung von Pflanzenschutzmittel und Dünger im Wald.
+
+5.2. MOTORFAHRZEUGVERKEHR
+Art. 26
+Begriff der Waldstrasse
+1
+Als Waldstrassen gelten Strassen, für deren Bau oder Ausbau Bund oder Kanton
+Forstbeiträge entrichtet haben.
+2
+Unbefestigte Erdwege gelten als Waldboden.
+
+5
+
+920.110
+Art. 27
+Ausnahmen vom Fahrverbot
+1
+Die Gemeinden regeln in einem kommunalen Erlass Ausnahmen vom Fahrverbot
+im Sinn von Artikel 34 Absatz 3 des kantonalen Waldgesetzes vom 11. Juni 2012.
+Art. 28
+Signalisation
+1
+Fahrverbote auf Waldstrassen sind nach Massgabe der eidgenössischen und kantonalen Strassenverkehrsgesetzgebung gestützt auf eine Verfügung der zuständigen
+Behörde zu signalisieren.
+
+6. Waldbewirtschaftung
+Art. 29
+Grundsatz
+1
+Die natürliche Verjüngung des Waldes mit ausreichend standortgerechten Baumarten ist sicherzustellen.
+Art. 30
+Weidwälder und Selven
+1
+Weidwälder sind Waldflächen, die auch der Beweidung dienen.
+2
+Selven sind Edelkastanien- oder Nussbaumbestockungen, die gleichzeitig der
+Holz-, Frucht- und Heugewinnung oder als Weide dienen.
+Art. 31
+Forstliches Vermehrungsgut
+1
+Für Saaten und Pflanzungen im Wald sowie für Aufforstungen darf nur gesundes
+und standortgerechtes Saat- und Pflanzengut verwendet werden.
+2
+Das Amt führt einen Kataster der Samenerntenbestände und der Genreservate.
 3
-Ausnahmebewilligungen vom Kahlschlagverbot können auch zur Verjüngung von grossflächig instabilen Waldbeständen erteilt werden, sofern
-der Zustand des Waldes keine andere Lösung zulässt und die Schutzfunktion gewährleistet bleibt.
-Art. 26 3)
+Die Gewinnung von forstlichem Vermehrungsgut wie Saatgut, Wildlinge, Stecklinge und dergleichen zu gewerblichen Zwecken ist nur mit Zustimmung der Waldeigentümerin oder des Waldeigentümers sowie des Amtes gestattet.
+Art. 32
+Holznutzung
 1
-Das zuständige Amt führt einen kantonalen Kataster der Samenerntebe- Forstliches
-Vermehrungsgut
-stände und der Genreservate.
+Die Anzeichnung erfolgt durch die Regionalforstingenieurin oder den Regionalforstingenieur. Sie oder er kann diese Aufgabe der zuständigen Revierförsterin oder
+dem zuständigen Revierförster übertragen.
 2
-Die Gewinnung von forstlichem Vermehrungsgut wie Saatgut, Wildlinge, Stecklinge und dergleichen zu gewerblichen Zwecken bedarf des
-Einverständnisses des Waldeigentümers und der Bewilligung durch das
-zuständige regionale Amt für Wald.
+Das Holz ist nach Anleitung der Revierförsterin oder des Revierförsters zu schla gen. Bei Arbeitsausführung im Akkord und bei Stockschlägen sind die Schlagvorschriften in einem schriftlichen Vertrag festzulegen.
+3
+Das Revierforstamt hat das genutzte Holz mengenmässig zu erfassen.
+4
+Das Amt überprüft die Erreichung der Waldpflegeziele.
 
-2.
+6
 
-VERHÜTUNG UND BEHEBUNG VON WALDSCHÄDEN
+920.110
+Art. 33
+Absatzförderung
+1
+Der Kanton kann bei aussergewöhnlichem Holzanfall der Wald- und Holzwirtschaft Beiträge an befristete und gemeinsame Massnahmen für Werbung und Absatzförderung gewähren.
+Art. 34
 
-Art. 27 4)
-Zur Beurteilung der Waldschäden führt das zuständige Amt Erhebungen Massnahmen des
-Kantons
-durch.
-1) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
+Waldreservate
+1. Natur- und Sonderwaldreservate
+1
+Naturwaldreservate sind Wälder, in denen keine forstlichen Eingriffe erfolgen dürfen. Sie bezwecken die Erhaltung von Tier- und Pflanzenarten, welche zu ihrer Entfaltung auf eine natürliche und ungestörte Waldentwicklung angewiesen sind. Naturwaldreservate dienen zudem der Beobachtung der natürlichen Waldentwicklung.
+2
+Sonderwaldreservate sind Wälder, in denen mit forstlichen Eingriffen besondere
+Waldformen, Lebensgemeinschaften oder Tier- und Pflanzenarten gefördert werden.
+Art. 35
+2. Ausscheidung von Waldreservaten
+1
+Waldreservate werden in der Regel im Rahmen der Waldentwicklungspläne ausgeschieden.
+Art. 36
+3. Regelungen in Waldreservaten
+1
+Naturwaldreservate sind für die Dauer von mindestens 50 Jahren und Sonderwald reservate für die Dauer von mindestens 30 Jahren festzulegen.
+2
+Das Departement und die Waldeigentümerinnen beziehungsweise Waldeigentümer
+regeln insbesondere die Schutzziele, die Verantwortlichkeiten, die Schutz- und Unterhaltsmassnahmen und die Höhe des Kantonsbeitrags im Rahmen eines Dienstbarkeitsvertrags.
 
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-2) BR 920.100
-3) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
+7. Aus- und Weiterbildung der Waldarbeiterinnen und
+Waldarbeiter
+Art. 37
+Zweck der Ausbildung
+1
+Die Grundausbildung soll die Waldarbeiterinnen und Waldarbeiter dazu befähigen,
+Holzarbeiten sicher und fachgerecht zu verrichten.
+2
+Das Weiterbildungsangebot soll die Grundausbildung erweitern und festigen.
+Art. 38
 
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-4) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
-
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-1.01.2008
-
+Obligatorische Grundausbildung
+1. Zuständigkeit und Organisation
+1
+Das Amt organisiert die obligatorische Grundausbildung und bestimmt die Lernziele.
+2
+Die obligatorische Grundausbildung erfolgt in Zusammenarbeit mit den Berufsverbänden und interessierten Organisationen.
 7
 
 920.110
-
-Grundsätze
-
-Kantonale Waldverordnung (KWaV)
-
-V.
-
-Förderungsmassnahmen
-
-1.
-
-AUSBILDUNG, BERATUNG, FORSCHUNG UND
-GRUNDLAGENBESCHAFFUNG
-
-Art.
-
-28 1)
-
-2.
-
-FINANZIERUNG
-
-Art. 29
-1 2)
-Die Abrechnung erfolgt gemäss forstlicher Betriebsabrechnung oder
-mittels Einzelbelegen.
-2
-Der Anteil des Kantons an das anerkannte Grundgehalt der Revierförster
-beträgt 15 Prozent.
-3 3)
-Bei der technischen Forstverwaltung der Stadt Chur beträgt der Beitrag des Kantons an die Lohnkosten der Förster im Maximum 25 Prozent.
-Art. 30
-Die Massnahmen zum Schutze vor Naturereignissen sind in einem Projekt mit Kostenvoranschlag und Finanzierungsausweis darzulegen.
-2
-Als beitragsberechtigte Massnahmen gelten die Erstellung und Wiederinstandstellung von Schutzbauten und -anlagen wie Lawinenverbauungen,
-Steinschlagverbauungen, Aufforstungen, Dämme, Galerien, Rutsch- und
-Erosionsverbau, forstlicher Bachverbau, Einrichten von Messstellen,
-Frühwarnsysteme, Erstellen von Gefahrenkataster und -karten und Versetzung von Bauten an sichere Orte.
-
-Beiträge zum
-Schutz vor Naturereignissen
-
+Art. 39
+2. Kursangebot
 1
-
-Beiträge zur
-Verhütung und
-Behebung von
-Waldschäden
-
+Die obligatorische Grundausbildung vermittelt die Grundregeln der Holzernte. Sie
+umfasst zwei fünftägige Grundkurse zu den Themen Holzhauerei und Holzbringung.
+Art. 40
+3. Abschluss der Ausbildung
 1
-
-Art. 31
-Beitragsberechtigt sind namentlich Massnahmen zur Überwachung des
-Waldes und zur Verhütung von ausserordentlichen Waldschäden durch
-Feuer, Krankheiten, Schädlinge und Schadstoffe, welche die Erhaltung
-des Waldes gefährden.
+Die obligatorischen Kurse werden mit einer Bewertung der Kandidatin oder des
+Kandidaten abgeschlossen. Die Beurteilung erfolgt durch eine Fachperson.
 2
-Beitragsberechtigt sind auch Massnahmen zur Behebung von Waldschäden gemäss Absatz 1 sowie die sich daraus ergebenden Zwangsnutzungen.
+Wurden die Lernziele nicht erreicht, so kann innert Jahresfrist eine abschliessende
+Bewertung beim Amt beantragt werden. Fachpersonen sind in diesen Fällen die Prüfungsexpertinnen und Prüfungsexperten der forstlichen Lehrabschlussprüfung. Über
+die Durchführung der Bewertung entscheidet das Amt.
+Art. 41
 
-1) Aufhebung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-2) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
+Bestätigung
+1. Kursbesuche
+1
+Kursbesuche und Bewertungen werden den Waldarbeiterinnen und Waldarbeitern
+durch das Amt schriftlich bestätigt.
+2
+Die Bestätigung berechtigt sie zum gewerbsmässigen Einsatz bei Holzerntearbeiten
+im Kanton Graubünden sowie zum Besuch von Weiterbildungskursen.
+3
+Bestätigungen anderer Kantone werden anerkannt.
+Art. 42
+2. Gleichwertige Ausbildung
+1
+Waldarbeiterinnen und Waldarbeiter, welche eine dem obligatorischen Grundkurs
+gleichwertige Ausbildung in der Holzhauerei oder Holzbringung nachweisen können, erhalten auf Ersuchen die erforderliche Bestätigung durch das Amt. In Zwei felsfällen kann das Amt für solche Bestätigungen die Befähigung überprüfen.
+Art. 43
+Kantonsbeitrag
+1
+Der Kanton übernimmt bei der Aus- und Weiterbildung von Waldarbeiterinnen und
+Waldarbeitern mit Wohnsitz im Kanton die Hälfte der Restkosten, höchstens jedoch
+50 Prozent der Kurskosten.
+2
+Die Restkosten ergeben sich durch Abzug des Bundesbeitrags sowie durch Anrechnung von Kurserträgen und anderweitigen Beiträgen.
+3
+Die Kosten der zusätzlichen Bewertung durch das Amt gegen zu Lasten der Kandidatin oder des Kandidaten.
+Art. 44
 
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-3) Einfügung gemäss GRB vom 28. März 2000; siehe FN zu Titel
+Fehlende Ausbildung
+1. Grundsatz
+1
+Für die Holzhauerei und die Holzbringung dürfen nur Waldarbeiterinnen und Waldarbeiter eingesetzt werden, welche entsprechend ausgebildet sind.
 
 8
 
-1.01.2008
-
-Kantonale Waldverordnung (KWaV)
-
 920.110
-
-Art. 32
-Beiträge zur
-Der Kanton leistet Beiträge an:
-Bewirtschaftung
-a) befristete, minimale Pflegemassnahmen, die zur Erhaltung der Schutz- des Waldes
-funktion erforderlich sind und von den Behörden angeordnet werden;
-b) waldbauliche Massnahmen in verlichteten, instabilen und zerstörten
-Wäldern mit besonderer Schutzfunktion, wenn die Gesamtkosten
-nicht gedeckt sind und diese Massnahmen von den Behörden angeordnet werden;
-c) die Erarbeitung forstlicher Planungsgrundlagen;
-d) befristete, waldbauliche Massnahmen wie Pflege, Holznutzung und
-Holzbringung, wenn die Gesamtkosten nicht gedeckt oder diese Massnahmen aus Gründen des Naturschutzes besonders aufwendig sind;
-e) die Gewinnung von forstlichem Vermehrungsgut;
-f) die Erstellung und die Wiederinstandstellung von Waldstrassen, Maschinenwegen, Holzlagerplätzen, Werkhöfen und von weiteren ortsfesten Anlagen sowie an den damit zusammenhängenden Landerwerb
-bzw. an die Enteignung;
-g) die Verbesserung der Bewirtschaftungsbedingungen und die Schaffung von Bewirtschaftungsgemeinschaften;
-h) die Regelung des Weidganges;
-i) befristete gemeinsame Massnahmen der Wald- und Holzwirtschaft
-für Werbung und Absatzförderung bei aussergewöhnlichem Holzanfall;
-k) die Wildschadenverhütung gemäss Konzepten bei Wildeinstandsgebieten in Wäldern mit besonderer Schutzfunktion;
-l) Einrichtung, Schutz und Unterhalt von Reservaten mit besonderen
-Eingriffen (Teilreservate).
-Art. 33
-1 1)
-Koordinationsstelle für Investitionskredite im Zusammenhang mit Investitionskredite
-forstlichen Massnahmen ist das zuständige Amt.
+Art. 45
+2. Ausnahmen
+1
+Waldarbeiterinnen und Waldarbeiter ohne Bestätigung der Kursbesuche und Bewertungen dürfen für die Holzhauerei oder Holzbringung unter Aufsicht eingesetzt
+werden, sofern sie sich für einen innert nützlicher Frist stattfindenden Grundkurs angemeldet haben. Die Arbeitgeberin oder der Arbeitgeber hat diese der Auftraggeberin oder dem Auftraggeber vor Aufnahme der Arbeit zu melden.
 2
-Investitionskredite können wie folgt gewährt werden:
-a) als Baukredit;
-b) zur Finanzierung von Restkosten subventionierter Massnahmen;
-c) zur Anschaffung forstlicher Fahrzeuge, Maschinen, Geräte sowie für
-die Erstellung von forstbetrieblichen Anlagen.
-3
-Darlehen unter 10 000 Franken werden nicht gewährt.
+Für den Eigenbedarf dürfen ohne minimale Grundausbildung pro Person und Jahr
+höchstens 30 Tariffestmeter Holz genutzt werden.
+Art. 46
+Kontrolle
+1
+Die verantwortlichen Mitarbeitenden des Kantons, der Gemeinden oder der Revierträgerschaften überwachen die Einhaltung der Vorschriften.
+2
+Sie können die Einstellung der Arbeiten anordnen, wenn Waldarbeiterinnen oder
+Waldarbeiter ohne die erforderliche Bestätigung bei Holzhauerei- oder Holzbringungsarbeiten angetroffen werden. Daraus entsteht der Arbeitgeberin oder dem
+Arbeitgeber kein Anspruch auf Entschädigung.
 
-1) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
+8. Leistungsvereinbarungen, Information und Strafanzeige
+Art. 47
+Leistungsvereinbarung
+1
+Das Amt ist zuständig für den Abschluss der Leistungsvereinbarungen mit den Revierträgerschaften und die Zusicherung der Abgeltung.
+2
+Der Abschluss einer Leistungsvereinbarung setzt eine vom Amt genehmigte Revierorganisation voraus. Das Amt entscheidet insbesondere, ob die minimalen Försterpensen erfüllt sind.
+Art. 48
+Information
+1
+Der Kanton sorgt für eine zweckmässige Information der Behörden, der Waldeigentümerinnen und Waldeigentümer sowie der Öffentlichkeit über die Funktionen
+und den Zustand des Waldes sowie über die Wald- und Holzwirtschaft.
+Art. 49
 
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-1.01.2008
-
+Strafanzeige
+1. Grundsatz
+1
+Försterinnen und Förster, welche beim Kanton, bei einer Gemeinde oder bei einer
+Revierträgerschaft eine Anstellung haben, sind verpflichtet, Widerhandlungen gegen
+die Waldgesetzgebung anzuzeigen.
+Art. 50
+2. Geringfügige Widerhandlungen
+1
+Geringfügige Widerhandlungen gegen die Forstgesetzgebung erledigt das Amt, indem es die Wiederherstellung anordnet und durchsetzt.
 9
 
 920.110
-
-Strafanzeige
-
-Enteignung
-
-Kantonale Waldverordnung (KWaV)
-
-VI.
-
-Strafbestimmungen
-
-Art.
-
-34 1)
-
-Art. 35 2)
-1 3)
-Unwesentliche Zuwiderhandlungen gegen die Waldgesetzgebung erledigt der zuständige Regionalforstingenieur, indem er die Wiederherstellung anordnet und durchsetzt.
 2
+
 Im Wiederholungsfall sind auch Bagatellfälle zur Anzeige zu bringen.
-3 4)
-Der Vorsteher des zuständigen Amtes, die kantonalen Forst- und Regionalforstingenieure, die Revierförster und die Kantonspolizei sind von
-Amtes wegen verpflichtet, Widerhandlungen gegen die Waldgesetzgebung
-anzuzeigen.
-Art.
 
-36 5)
-
-VII.
-
-Verfahren und Vollzug
-
-1.
-
-VERFAHREN
-
-Art. 37
+9. Schlussbestimmungen
+Art. 51
+Aufhebung bisherigen Rechts
 1
-Das Grundeigentum darf nicht entzogen werden, wenn die Einräumung
-einer Dienstbarkeit zum Ziele führt.
+Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
+a)
+Ausführungsbestimmungen zum kantonalen Waldgesetz vom 19. Dezember
+1995 (BR 920.120);
+b)
+Ausführungsbestimmungen betreffend Waldfeststellung vom 27. November
+1995 (BR 920.130);
+c)
+Ausführungsbestimmungen betreffend Dienstverhältnis der Revierförster vom
+27. November 1995 (BR 920.140).
+Art. 52
+
+Übergangsbestimmungen
+1. Waldabstände
+1
+Bei Quartierplänen, die vor 1996 rechtskräftig geworden sind, entfalten die mini malen Waldabstände gemäss Artikel 29 des kantonalen Waldgesetzes vom 11. Juni
+2012 keine Rechtswirkung.
+Art. 53
+2. Forstdepositen
+1
+Forstdepositen von Privatpersonen, welche vor 1996 hinterlegt wurden, können
+durch das Amt freigegeben werden, sofern keine offenen Verpflichtungen mehr bestehen.
 2
-Gegen den Willen des Enteigneten darf nicht für die Dauer enteignet
-werden, wenn eine temporäre Enteignung zur Erreichung des Zweckes
-genügt.
-
-2.
-Zuständigkeit des
-Kantons
-
-VOLLZUG
-
-Art. 38
-Die Regierung erlässt die erforderlichen Ausführungsbestimmungen.
-
-1) Aufhebung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-2) Fassung gemäss GRB vom 28. März 2000; siehe FN zu Titel
-3) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
-
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-4) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
-
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-5) Aufgehoben gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
-
-Umsetzung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft
-getreten.
+Forstdepositen öffentlich-rechtlicher Körperschaften, welche vor 1996 hinterlegt
+wurden, werden durch das Amt freigegeben. Voraussetzung hierfür ist, dass die finanziellen Mittel gemäss Depositenverfügung für Rodungsersatzmassnahmen oder
+für Forstverbesserungen verwendet werden.
+Art. 54
+Inkrafttreten
+1
+Diese Verordnung tritt auf den 1. Januar 2013 in Kraft.
 
 10
 
-1.01.2008
-
-Kantonale Waldverordnung (KWaV)
-
 920.110
 
-Art. 39
-1)Die Regionalforstingenieure werden in der Regel vom Kanton ange- Forstorganisation
-stellt.
-2 2)
-Die Pflichten und Aufgaben der Regionalforstingenieure werden in einer Dienstinstruktion geregelt. Diese wird von der Regierung erlassen.
-3
-Die Regierung erlässt eine Dienstinstruktion für Revierförster und Richtlinien über deren Wahl, Anstellung und Besoldung und genehmigt die
-Statuten der Forstrevierverbände.
-4
-Die Regierung beschliesst die Reviereinteilung unter Berücksichtigung
-der örtlichen Verhältnisse und der zu erfüllenden Aufgaben. Die Waldeigentümer sind anzuhören.
-5
-Die Revierträgerschaft sorgt für eine zweckmässige Organisation des
-Forstbetriebes.
-6
-Die Revierträgerschaft lässt die forstlichen Arbeiten durch eigene Forstwarte und Waldarbeiter sowie durch Akkordanten oder Forstunternehmungen ausführen. Sie ist gehalten, ausgebildete und ausgewiesene Fachkräfte
-einzusetzen und diese gemäss den Richtlinien der Fachverbände anzustellen.
-1
+Änderungstabelle - Nach Beschluss
+Beschluss
+03.12.2012
 
-Art. 40
-Dieser Verordnung widersprechende Bestimmungen sind aufgehoben, ins- Aufhebung
-bisherigen
-besondere:
-Rechtes
-1. die grossrätliche Vollziehungsverordnung zum Forstgesetz vom 29.
-Mai 1963; 3)
-2. Artikel 23 der grossrätlichen Verordnung über die Wirtschaftsförderung vom 30. November l989; 4)
-3. Artikel 26 Absatz 2 der grossrätlichen Vollziehungsverordnung zum
-kantonalen Jagdgesetz vom 28. Februar 1989. 5)
-Art.
+Inkrafttreten
+01.01.2013
 
-41 6)
+Element
+Erlass
 
-1) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
+Änderung
+Erstfassung
 
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-2) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umset-
-
-zung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft getreten.
-3) AGS 1964, 419 und Änderungen gemäss Sachwortregister BR
-4) BR 932.150
-5) BR 740.010
-6) Aufgehoben gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
-
-Umsetzung des NFA-GR vom 9. Januar 2007, 1937, am 1. Januar 2008 in Kraft
-getreten.
-1.01.2008
+AGS Fundstelle
+-
 
 11
 
 920.110
 
-Kantonale Waldverordnung (KWaV)
-
-VIII. Schlussbestimmungen
-Inkrafttreten
-
-Art. 42
-1
-Diese Verordnung tritt gleichzeitig mit dem kantonalen Waldgesetz
-(KWaG) 1) in Kraft.
-2
-Sie wird vor der Inkraftsetzung dem Bund mitgeteilt.
-
-1) BR 920.100
+Änderungstabelle - Nach Artikel
+Element
+Erlass
 
 12
 
-1.01.2008
+Beschluss
+03.12.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
