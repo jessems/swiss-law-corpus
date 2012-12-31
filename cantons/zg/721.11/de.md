@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/105462/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/105474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
 format: "pdf"
 ---
+
+Kanton Zug
 
 721.11
 
 Planungs- und Baugesetz
 (PBG)
-Vom 26. November 1998 (Stand 1. Januar 2012)
+Vom 26. November 1998 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung1) und auf § 41 Bst. b der Kantonsverfassung2),
@@ -390,7 +392,9 @@ Regionalpläne lösen gemeinsame planerische Aufgaben von Gemeinden
 im einzelnen, wo sich die gemeindlichen Pläne anders nicht befriedigend
 aufeinander abstimmen lassen.
 2
-Regionalpläne sind Sondernutzungspläne in Teilgebieten zweier oder mehrerer Gemeinden. Sie gehen den gemeindlichen Zonenplänen vor und können Bestandteile von Baulinien-, Strassen- und Bebauungsplänen enthalten.
+Regionalpläne sind Sondernutzungspläne in Teilgebieten zweier oder
+mehrerer Gemeinden. Sie gehen den gemeindlichen Zonenplänen vor und
+können Bestandteile von Baulinien-, Strassen- und Bebauungsplänen enthalten.
 3
 Der Kanton führt die Regionalplanung auf Antrag einer Gemeinde durch.
 Er beteiligt die direktbetroffenen Gemeinden an der Planungsarbeit.
@@ -481,10 +485,10 @@ Auf Begehren der Beteiligten oder des Gemeinderates wird die Entschädigung von 
 § 32d *
 Erschliessung mit Kommunikationsanlagen
 1
-Der Gemeinderat kann bei privaten oder öffentlichen Gebäuden mit grossem Publikumsverkehr verlangen, dass auf Kosten der Bauherrschaft die
-notwendigen Kommunikationsanlagen zu installieren sind, damit auch im
-Notfall eine Verbindung zu den Organisationen des Bevölkerungsschutzes
-gewährleistet ist.
+Der Gemeinderat kann bei privaten oder öffentlichen Gebäuden mit
+grossem Publikumsverkehr verlangen, dass auf Kosten der Bauherrschaft
+die notwendigen Kommunikationsanlagen zu installieren sind, damit auch
+im Notfall eine Verbindung zu den Organisationen des Bevölkerungsschutzes gewährleistet ist.
 
 5. Sicherung von Planungen
 § 33
@@ -550,7 +554,8 @@ Erlass von kantonalen Zonen- und Sondernutzungsplänen sowie
 von gemeindlichen Erschliessungs-, Baulinien- und
 Strassenplänen *
 1
-Sollen kantonale Zonen- und Sondernutzungspläne oder gemeindliche Erschliessungs-, Baulinien- und Strassenpläne erlassen, geändert oder aufgehoben werden, holt die zuständige Behörde die erforderlichen Mitberichte
+Sollen kantonale Zonen- und Sondernutzungspläne oder gemeindliche
+Erschliessungs-, Baulinien- und Strassenpläne erlassen, geändert oder aufgehoben werden, holt die zuständige Behörde die erforderlichen Mitberichte
 ein, bzw. lässt ihren Entwurf von der Baudirektion vorprüfen. Die Vorprüfung ist innert 30 Tagen vorzunehmen, danach wird der bereinigte Entwurf
 in der betreffenden Gemeinde während 30 Tagen öffentlich aufgelegt. Die
 Betroffenen sind soweit möglich direkt zu benachrichtigen. Für die Gewährleistung des rechtlichen Gehörs ist die Amtsblattpublikation massgebend. *
@@ -630,6 +635,9 @@ Regierungsrat haben innerhalb von drei Monaten zu erfolgen, sofern keine
 Beschwerden eingereicht worden sind.
 3
 Ändert der Regierungsrat gemeindliche Bauvorschriften im Genehmigungsverfahren oder hebt er sie ganz oder teilweise auf, hat er seinen Beschluss zweimal im Amtsblatt zu publizieren und während 30 Tagen öffentlich aufzulegen.
+4
+Die Genehmigung nach Abs. 1 ist nach den Vorschriften über den Kataster
+der öffentlich-rechtlichen Eigentumsbeschränkungen zu veröffentlichen. *
 § 43
 Genehmigung gemeindlicher Richtpläne
 1
@@ -781,7 +789,7 @@ Verfahren und Entscheide
 1
 Im Landumlegungsverfahren entscheidet das Durchführungsorgan über die
 Einleitung des Verfahrens, über die Neuzuteilung samt Entschädigungen
-und Kostenverteilung sowie über eine allfällige Bauverpflichtung 1).
+und Kostenverteilung sowie über eine allfällige Bauverpflichtung1).
 2
 Im Grenzbereinigungsverfahren entscheidet die zuständige Behörde über
 die Anordnung und über den Bereinigungsplan.
@@ -1137,14 +1145,14 @@ SR 700
 § 74
 Verwaltung und Nachführung von raumbezogenen Daten
 1
-Der Regierungsrat lässt von der befugten Dienststelle der kantonalen Verwaltung oder durch Dritte die kantonalen und gemeindlichen raumbezogenen Daten elektronisch registrieren, nachführen und bewirtschaften. Auf
-dem Weg der elektronischen Übermittlung von der befugten Stelle ausgefertigte Pläne gelten als Originalpläne. *
+Die Genehmigung nach Abs. 1 ist nach den Vorschriften über den Kataster
+der öffentlich-rechtlichen Eigentumsbeschränkungen zu veröffentlichen. *
 2
 Die Gemeinden sind verpflichtet, dem Kanton ihre raumbezogenen Daten
 in digitaler Form zu übermitteln, sobald sie Gegenstand eines Vorprüfungsoder Genehmigungsverfahrens bilden. *
 3
-Der Regierungsrat kann Dritten gestatten, ihre den Kanton oder die Gemeinden berührenden raumbezogenen Daten der kantonalen Dienststelle zur
-Bewirtschaftung einzureichen.
+Auf dem Weg der elektronischen Übermittlung von der befugten Stelle
+ausgefertigte Pläne gelten als Originalpläne. *
 § 75
 
 Änderung bisherigen Rechts1)
@@ -1177,6 +1185,7 @@ Inkrafttreten am 1. Januar 2000
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+26.11.1998
 27.03.2003
 27.03.2003
 27.03.2003
@@ -1212,16 +1221,15 @@ Beschluss
 30.06.2011
 30.06.2011
 30.06.2011
-30.06.2011
 
 Inkrafttreten
+01.01.2000
 07.06.2003
 07.06.2003
 07.06.2003
 07.06.2003
 07.06.2003
 07.06.2003
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1253,6 +1261,7 @@ Inkrafttreten
 01.01.2012
 
 Element
+Erlass
 § 10 Abs. 2
 § 13 Abs. 2, b)
 § 24
@@ -1288,9 +1297,9 @@ Titel 4.1.
 § 31a
 § 32
 Titel 4.2.
-§ 32a
 
 Änderung
+Erstfassung
 geändert
 geändert
 totalrevidiert
@@ -1325,17 +1334,16 @@ eingefügt
 totalrevidiert
 eingefügt
 totalrevidiert
-eingefügt
 eingefügt
 
 GS Fundstelle
+GS 26, 423
 GS 27, 759
 GS 27, 759
 GS 27, 759
 GS 27, 759
 GS 27, 759
 GS 27, 759
-GS 31, 221
 GS 31, 221
 GS 31, 221
 GS 31, 221
@@ -1402,10 +1410,13 @@ Beschluss
 30.06.2011
 30.06.2011
 30.06.2011
+30.06.2011
 27.10.2011
 27.10.2011
 27.10.2011
 27.10.2011
+29.03.2012
+29.03.2012
 
 30
 
@@ -1446,8 +1457,12 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
 
 Element
+§ 32a
 § 32b
 § 32c
 § 32d
@@ -1484,8 +1499,11 @@ Element
 § 64 Abs. 2
 § 65 Abs. 2
 § 69 Abs. 2
+§ 42 Abs. 4
+§ 74 Abs. 1
 
 Änderung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1522,8 +1540,11 @@ geändert
 aufgehoben
 geändert
 geändert
+eingefügt
+geändert
 
 GS Fundstelle
+GS 31, 221
 GS 31, 221
 GS 31, 221
 GS 31, 221
@@ -1560,11 +1581,32 @@ GS 31, 377
 GS 31, 377
 GS 31, 377
 GS 31, 377
+GS 31, 507
+GS 31, 507
+
+721.11
+Beschluss
+29.03.2012
+
+Inkrafttreten
+01.01.2013
+
+Element
+§ 74 Abs. 3
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 31, 507
+
+31
 
 721.11
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 § 2 Abs. 1
 §3
 §4
@@ -1600,9 +1642,11 @@ Titel 4.1.
 Titel 4.2.
 § 32a
 § 32b
-§ 32c
+
+32
 
 Beschluss
+26.11.1998
 30.06.2011
 30.06.2011
 30.06.2011
@@ -1638,9 +1682,9 @@ Beschluss
 30.06.2011
 30.06.2011
 30.06.2011
-30.06.2011
 
 Inkrafttreten
+01.01.2000
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1671,7 +1715,6 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 07.06.2003
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1679,6 +1722,7 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+Erstfassung
 geändert
 totalrevidiert
 totalrevidiert
@@ -1711,12 +1755,12 @@ totalrevidiert
 totalrevidiert
 eingefügt
 totalrevidiert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 26, 423
 GS 31, 221
 GS 31, 221
 GS 31, 221
@@ -1752,12 +1796,10 @@ GS 31, 221
 GS 31, 221
 GS 31, 221
 GS 31, 221
-GS 31, 221
-
-31
 
 721.11
 Element
+§ 32c
 § 32d
 § 33 Abs. 1
 § 34 Abs. 1
@@ -1768,6 +1810,7 @@ Element
 § 39
 § 41 Abs. 3
 § 42
+§ 42 Abs. 4
 § 44
 § 45
 § 46
@@ -1793,9 +1836,8 @@ Element
 § 72 Abs. 4
 § 73
 § 74 Abs. 1
+§ 74 Abs. 1
 § 74 Abs. 2
-
-32
 
 Beschluss
 30.06.2011
@@ -1809,6 +1851,8 @@ Beschluss
 30.06.2011
 30.06.2011
 30.06.2011
+29.03.2012
+30.06.2011
 30.06.2011
 30.06.2011
 30.06.2011
@@ -1833,6 +1877,7 @@ Beschluss
 30.06.2011
 30.06.2011
 30.06.2011
+29.03.2012
 30.06.2011
 
 Inkrafttreten
@@ -1847,6 +1892,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1871,9 +1918,11 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
 01.01.2012
 
 Änderung
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1884,6 +1933,7 @@ eingefügt
 totalrevidiert
 geändert
 totalrevidiert
+eingefügt
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -1910,6 +1960,7 @@ eingefügt
 totalrevidiert
 geändert
 geändert
+geändert
 
 GS Fundstelle
 GS 31, 221
@@ -1922,6 +1973,8 @@ GS 31, 221
 GS 31, 221
 GS 31, 221
 GS 31, 221
+GS 31, 221
+GS 31, 507
 GS 31, 221
 GS 31, 221
 GS 31, 221
@@ -1947,4 +2000,25 @@ GS 27, 759
 GS 31, 221
 GS 31, 221
 GS 31, 221
+GS 31, 507
 GS 31, 221
+
+33
+
+721.11
+Element
+§ 74 Abs. 3
+
+34
+
+Beschluss
+29.03.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 31, 507
