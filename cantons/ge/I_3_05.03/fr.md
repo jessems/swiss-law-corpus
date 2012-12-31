@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05.03"
 title: "Règlement concernant les spectacles et divertissements"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172702/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/172703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31168"
 format: "pdf"
 ---
@@ -63,7 +63,7 @@ Toutes les requêtes doivent être formulées par écrit. Elles ne sont recevabl
 l'article 1 du présent règlement.
 Art. 5 Pièces à produire
 A toute demande d’autorisation d’exploiter un salon de jeux, le requérant doit joindre les documents suivants (art. 13, al. 1, de la loi) :
-a) une attestation du Tribunal tutélaire(5) certifiant qu’il a le plein exercice des droits civils (art. 9, lettre b, de la loi); (6)
+a) une attestation du Tribunal de protection de l'adulte et de l'enfant certifiant qu'il a le plein exercice des droits civils (art. 9, lettre b, de la loi); (20)
 b) un extrait du casier judiciaire central (art. 9, lettre c, de la loi);
 c) le contrat de bail relatif aux locaux s’il n’en est lui-même propriétaire (art. 9, lettre d, de la loi);
 d) l’accord du propriétaire du fonds de commerce s’il n’en est lui-même propriétaire (art. 9, lettre d, de la loi);
@@ -230,6 +230,7 @@ R concernant les spectacles et divertissements
 18.05.2010
 03.11.2010
 03.09.2012
+12.12.2012
 
 18.12.2007
 11.11.2008
@@ -238,6 +239,7 @@ R concernant les spectacles et divertissements
 18.05.2010
 11.11.2010
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n.t. : 16/2-3
@@ -262,3 +264,4 @@ a. : 3° cons., titre I, 1/2-1/3 ( d. : 1/4 >> 1/2), titre II, chap. I du titre 
 17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
 18. n.t. : 27
 19. n.t. : rectification selon 7C/1, B 2 05 (14)
+20. n.t. : 5/a
