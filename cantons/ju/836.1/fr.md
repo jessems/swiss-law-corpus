@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "836.1"
 title: "Loi portant introduction à la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/47442/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8910"
 format: "pdf"
 ---
@@ -36,17 +36,10 @@ CHAPITRE II : Allocations familiales
 Montants
 
 Art. 3 1 L’allocation pour enfant s’élève à 250 francs par mois.
-2
+2 L’allocation de formation professionnelle s’élève à 300 francs par mois.
+3 L’allocation de naissance et l’allocation d’adoption s’élèvent à 850 francs.
+4 Le Gouvernement adapte les montants ci-dessus au renchérissement selon
 
-L’allocation de formation professionnelle s’élève à 300 francs par mois.
-
-3
-
-L’allocation de naissance et l’allocation d’adoption s’élèvent à 850 francs.
-
-4
-
-Le Gouvernement adapte les montants ci-dessus au renchérissement selon
 le principe arrêté à l’article 5, alinéa 3, LAFam1).
 Allocations
 familiales aux
@@ -62,19 +55,15 @@ si aucune prestation complémentaire à l’AVS/AI n’est perçue.
 1
 
 836.1
-2
+2 Sont également considérées comme personnes sans activité lucrative au
 
-Sont également considérées comme personnes sans activité lucrative au
 sens de la loi fédérale sur l’assurance-vieillesse et survivants (LAVS)2) :
-a) les personnes exerçant une activité lucrative qui n’ont pas droit aux
-allocations familiales pour personnes exerçant une activité lucrative selon
-l’article 13, alinéa 3, 2ème phrase, LAFam1);
+a) …11);
 b) les personnes n’exerçant pas d’activité lucrative qui touchent une rente de
 vieillesse de l’AVS;
 c) les personnes au bénéfice d’indemnités journalières de l’assuranceinvalidité;
 d) les jeunes n’exerçant pas d’activité lucrative qui ne sont pas encore
 soumis à l’obligation de cotiser à l’AVS.
-
 CHAPITRE III : Caisses de compensation pour allocations familiales
 SECTION 1 :
 
@@ -88,23 +77,16 @@ Art. 5 1 Sous la désignation de "Caisse d’allocations familiales du canton du
 Jura" (ci-après : "la Caisse"), il est créé en la forme d’un établissement
 autonome de droit public une caisse cantonale de compensation pour
 allocations familiales dont le siège est à Saignelégier.
-2
+2 La Caisse a la personnalité juridique et dispose de sa fortune propre.
+3 La gestion de la Caisse est confiée à la Caisse de compensation du canton
 
-La Caisse a la personnalité juridique et dispose de sa fortune propre.
-
-3
-
-La gestion de la Caisse est confiée à la Caisse de compensation du canton
 du Jura.
+4 L’organisation, l’exécution, la surveillance et la responsabilité sont réglées
 
-4
-
-L’organisation, l’exécution, la surveillance et la responsabilité sont réglées
 par la loi portant introduction de la loi fédérale du 20 décembre 1946 sur
 l’assurance-vieillesse et survivants3), ainsi que par l’ordonnance d’exécution
 de la loi du 26 octobre 1978 portant introduction de la loi fédérale sur
 l’assurance-vieillesse et survivants4).
-
 Tâches
 
 Art. 6 1 Il incombe en particulier à la Caisse de contrôler l’affiliation de tous
@@ -120,9 +102,8 @@ lucrative mentionnées à l’article 4.
 
 836.1
 
-3
+3 La Caisse présente au Département de la Santé et des Affaires sociales,
 
-La Caisse présente au Département de la Santé et des Affaires sociales,
 pour approbation, un rapport sur son activité et sur le bouclement des
 comptes.
 SECTION 2 : Caisses de compensation pour allocations familiales
@@ -140,22 +121,19 @@ Tâches
 Art. 8 1 Les caisses de compensation pour allocations familiales procèdent à
 l’affiliation de tous les assujettis affiliés à la caisse de compensation AVS dont
 elles dépendent pour leur gestion.
-2
+2 Elles peuvent affilier les assujettis dont la caisse de compensation AVS ne
 
-Elles peuvent affilier les assujettis dont la caisse de compensation AVS ne
 gère pas de caisse de compensation pour allocations familiales.
-3
+3 Elles communiquent à la Caisse d’allocations familiales du canton du Jura
 
-Elles communiquent à la Caisse d’allocations familiales du canton du Jura
 un état de leurs affiliés et toute modification survenue dans celui-ci.
-4
-
 Elles tiennent une comptabilité propre à l’exécution de la présente loi
 conformément aux prescriptions comptables de la législation fédérale relative
 à l’AVS.
-5
+4
 
-Elles présentent à l’Office cantonal des assurances sociales, dans les délais
+5 Elles présentent à l’Office cantonal des assurances sociales, dans les délais
+
 impartis, un rapport sur leur activité et sur le bouclement de leurs comptes,
 leurs rapports de révision, ainsi que d’autres renseignements, requis par ce
 dernier.
@@ -163,9 +141,8 @@ Surveillance
 
 Art. 9 1 Le Département de la Santé et des Affaires sociales exerce la
 surveillance des caisses de compensation pour allocations familiales.
-2
+2 En cas de violation grave et répétée des dispositions légales par une caisse,
 
-En cas de violation grave et répétée des dispositions légales par une caisse,
 le Département de la Santé et des Affaires sociales ordonne les mesures
 nécessaires au rétablissement d’une gestion conforme à la loi.
 
@@ -179,14 +156,11 @@ Art. 10 1 Les associations fondatrices des caisses répondent, en leur qualité
 de garants de l’activité des organes d’exécution de leur caisse, des
 dommages causés illicitement par leurs organes d’exécution ou par leur
 personnel.
-2
+2 Le Département de la Santé et des Affaires sociales rend une décision sur
 
-Le Département de la Santé et des Affaires sociales rend une décision sur
 les demandes en réparation.
+3 Les personnes agissant en tant qu’organes ou agents d’une caisse, d’un
 
-3
-
-Les personnes agissant en tant qu’organes ou agents d’une caisse, d’un
 organe de révision ou de contrôle ou auxquelles sont confiées des tâches
 dans le cadre de la législation sur les allocations familiales, sont soumises à
 la même responsabilité pénale que les membres des organes d’exécution et
@@ -197,21 +171,17 @@ Tâches
 Art. 11 1 Les caisses de compensation pour allocations familiales pourvoient
 aux tâches que leur assignent les prescriptions de droit fédéral en matière
 d’allocations familiales et de la présente loi.
-2
+2 Elles remettent à l’Office cantonal des assurances sociales les statistiques
 
-Elles remettent à l’Office cantonal des assurances sociales les statistiques
 relatives à leur activité exercée dans le Canton, en particulier celles exigées
 conformément à l’article 27, alinéa 2, LAFam1).
-
 3
 
-Les caisses fixent le taux de cotisation de leurs assujettis.
+Les caisses fixent un taux de cotisation identique pour tous leurs
+assujettis.12)
+4 Les caisses peuvent assumer d’autres tâches conformément à l’article 17,
 
-4
-
-Les caisses peuvent assumer d’autres tâches conformément à l’article 17,
 alinéa 2, lettre l, LAFam1).
-
 Révision
 
 Art. 12 Chaque caisse de compensation pour allocations familiales doit être
@@ -255,7 +225,7 @@ des cotisations
 Art. 15 Les assujettis prennent en charge les cotisations dues à la caisse de
 compensation pour allocations familiales à laquelle ils sont affiliés.
 CHAPITRE V : Financement
-SECTION 1 : Salariés exerçant une activité lucrative non agricole
+SECTION 1 : Personnes exerçant une activité lucrative non agricole12)
 
 Cotisations
 
@@ -263,13 +233,12 @@ Art. 16 1 Les cotisations perçues servent uniquement au versement des
 allocations familiales, à la couverture des frais d’administration de la caisse, à
 la constitution d’un fonds de réserve légal ainsi qu’au financement de la
 contribution au fonds de surcompensation découlant de la présente loi.
-2
-
 Le taux de cotisation des assujettis est d’au maximum 4 pour cent des
 revenus soumis à cotisations dans l’AVS.
-3
+2
 
-Les cotisations nécessaires pour l’accomplissement d’autres tâches doivent
+3 Les cotisations nécessaires pour l’accomplissement d’autres tâches doivent
+
 être perçues en sus et clairement identifiées.
 
 5
@@ -288,11 +257,9 @@ les affiliés du Canton à ces caisses.
 La gestion du fonds de surcompensation est confiée à la Caisse de
 compensation du canton du Jura. Les frais administratifs engendrés par la
 gestion de ce fonds sont couverts par le fonds.
-3
+3 La surveillance du bon fonctionnement de la surcompensation est exercée
 
-La surveillance du bon fonctionnement de la surcompensation est exercée
 par la commission consultative en matière d’allocations familiales.
-
 4
 
 Le Gouvernement fixe, par voie d’ordonnance, les modalités de la
@@ -336,22 +303,20 @@ familiales.
 6
 
 836.1
-2
+2 La commission consultative est composée de sept membres nommés par le
 
-La commission consultative est composée de sept membres nommés par le
 Gouvernement pour la législature.10)
 3
 
 Les employeurs, comprenant des représentants des caisses de
 compensation pour allocations familiales, et les salariés y sont équitablement
 représentés.
-4
+4 Le gérant de la Caisse d’allocations familiales du canton du Jura préside la
 
-Le gérant de la Caisse d’allocations familiales du canton du Jura préside la
 commission consultative.
-5
+5 La
 
-La commission est consultée sur les questions liées à l'application de la
+commission est consultée sur les questions liées à l'application de la
 présente législation.
 Droit
 complémentaire
@@ -413,29 +378,23 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : François-Xavier Boillat
 Le secrétaire : Jean-Claude Montavon
-
 1)
 
 RS 836.2
 RS 831.10
-3)
-RSJU 831.10
-4)
-RSJU 831.101
-5)
-RSJU 651
-6)
-RSJU 413.12
-7)
-RS 311.0
-8)
-Texte inséré dans ladite loi
-9)
-Pour l'article 7 : 1er août 2008
+3) RSJU 831.10
+4) RSJU 831.101
+5) RSJU 651
+6) RSJU 413.12
+7) RS 311.0
+8) Texte inséré dans ladite loi
+9) Pour l'article 7 : 1er août 2008
 Pour les autres articles : 1er janvier 2009
-10)
-Nouvelle teneur selon le ch. XXIII de la loi du 1er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+10) Nouvelle teneur selon le ch. XXIII de la loi du 1 er septembre 2010 modifiant les actes
+législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
+11) Abrogée par le ch. I de la loi du 5 septembre 2012, en vigueur depuis le 1er janvier 2013
+12) Nouvelle teneur selon le ch. I de la loi du 5 septembre 2012, en vigueur depuis le
+1er janvier 2013
 2)
 
 8
