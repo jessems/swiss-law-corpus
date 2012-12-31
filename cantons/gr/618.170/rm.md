@@ -3,121 +3,60 @@ jurisdiction: "GR"
 number: "618.170"
 title: "Gebührentarif für arbeitsmarktliche Überprüfung von Ausländergesuchen"
 lang: "rm"
-version: "1995-02-01"
-source: "https://www.lexfind.ch/tolv/43852/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/263337/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8163"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-618.170
+Tariffa da taxas per l'examinaziun da dumondas da persunas estras en connex cun il martgà da lavur
 
-Tariffa da taxas per l'examinaziun da dumondas da
-persunas estras en connex cun il martgà da lavur
-sa basond sin l'art. 12 al. 2 lit. 1 ed al. 3 da l'ordinaziun dal cussegl federal
-davart las taxas tar la lescha federala davart la dimora ed il domicil dals
-esters dals 20 da matg 1987 1)
-relaschada da la regenza ils 20 da december 1994
-Art. 1
-Las taxas per patrunas e per patruns per repartiziuns da contingents impor- Repartiziuns da
-contingents a
-tan:
-manaschis
-a) en cas da permissiuns per 1 onn
-1 unitad da contingent
-fr. 250.–
-per mintga ulteriura unitad da contingent
-fr. 100.–
-b) en cas da permissiuns stagiunaras
-1 unitad da contingent
-fr. 80.–
-per mintga ulteriura unitad da contingent
-fr. 30.–
-per l'industria da construcziun tenor disposiziun, independentamain dal dumber da las unitads da contingent repartidas
-fr. 100.–
-c) en cas da permissiuns per ina dimora curta (art. 20
-OLE)
-1 unitad da contingent
-fr. 80.–
-per mintga ulteriura unitad da contingent
-fr. 50.–
-Art. 2
-Las taxas per patrunas e per patruns importan:
-a) per examinar dumondas per permissiuns per 1 onn,
-per dumonda
-b) per examinar dumondas per permissiuns stagiunaras, per dumonda
-c) per examinar dumondas per permissiuns per ina dimora curta, per dumonda
-d) per examinar dumondas per permissiuns da cunfinarias e da cunfinaris, per dumonda
-e) per examinar dumondas per l'occupaziun da requirentas e da requirents d'asil, da persunas admessas
-provisoricamain e.u.v., per dumonda
+dals 27-11-2012 (versiun dals 01-01-2013)
 
-Taxas da
-tractament
+sa basond sin l'art. 9 da l'ordinaziun dals 24 d'october 2007 davart las taxas tar la lescha federala davart las persunas estras (OT-LEst)[^1]
 
-fr. 200.–
-fr.
+relaschada da la regenza ils 27 da november 2012
 
-30.–
+###### Art. 1 Dumondas per conceder l'emprima giada permissiuns
 
-fr.
+<sup>1</sup> Per examinar dumondas vegnan incassadas las suandantas taxas per dumonda:
 
-30.–
+- a) permissiuns da dimora fr. 200.–
+- b) permissiuns da dimora curta fr. 100.–
+- c) permissiuns da dimora curta per furnir in servetsch transcunfinal
+  - 1. per l'emprima persuna fr. 80.–
+  - 2. per mintga ulteriura persuna fr. 30.–
 
-fr.
+###### Art. 2 Dumondas per prolungar permissiuns
 
-30.–
+<sup>1</sup> Per dumondas da prolungar ina permissiun da dimora sco er da prolungar u da renovar ina permissiun da dimora curta vegn incassada ina taxa dad 80 francs per dumonda.
 
-fr.
+###### Art. 3 Cas ch'èn cumbinads cun spezialmain blera lavur
 
-30.–
+<sup>1</sup> Per cas ch'èn cumbinads cun spezialmain blera lavur en connex cun conceder l'emprima giada ina permissiun u cun prolungar u renovar permissiuns da dimora e da dimora curta vegn pretendì in supplement da 50 pertschient.
 
-1) CS 142.241
+###### Art. 4 Ulteriuras disposiziuns
 
-1-7-2005
+<sup>1</sup> Las taxas per ulteriuras disposiziuns vegnan calculadas tenor temp impundì.
 
-1
+###### Art. 5 Aboliziun dal dretg vertent
 
-618.170
+<sup>1</sup> La tariffa da taxas per l'examinaziun da dumondas da persunas estras en connex cun il martgà da lavur dals 20 da december 1994 vegn abolida.
 
-Tariffa da taxas per l'examinaziun da dumondas da persunas estras
-f)
+###### Art. 6 Entrada en vigur
 
-g)
-h)
-i)
-k)
+<sup>1</sup> Questa ordinaziun entra en vigur il 1. da schaner 2013.
 
-Entrada en vigur
+Tabella da las modificaziuns - tenor conclus
 
-per examinar dumondas per prolungaziuns, per la
-midada da plazza, per l'entrada en plazza e per la
-midada dal chantun e per il consentiment, per dumonda
-per examinar dumondas per midar permissiuns stagiunaras en permissiuns per 1 onn, per dumonda
-per disposiziuns da refusa
-tut tenor il temp impundì max.
-per examinar dumondas per permissiuns per l'entrada anticipada en l'industria da construcziun, per dumonda
-per mesiras tenor l'art. 55 OLE
-tut tenor il temp impundì max.
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 27-11-2012 | 01-01-2013 | relasch | emprima versiun | - |
 
-fr.
+Tabella da las modificaziuns - tenor element
 
-30.–
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 27-11-2012 | 01-01-2013 | emprima versiun | - |
 
-fr.
-
-70.–
-
-fr. 250.–
-fr.
-
-50.–
-
-fr. 250.–
-
-Art. 3
-Questa ordinaziun entra en vigur il 1. da favrer 1995 1).
-
-1) publitgada en il fegl uffizial dal chantun dals 13 da schaner 1995
-
-2
-
-1-7-2005
+[^1]: CS 142.209
