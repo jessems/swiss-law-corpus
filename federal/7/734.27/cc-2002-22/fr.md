@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (Ordonnance sur les installations à basse tension, OIBT)"
 short: "OIBT"
 lang: "fr"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20120701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20120701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les installations électriques à basse tension
 734.27
 
 (Ordonnance sur les installations à basse tension, OIBT)
-du 7 novembre 2001 (Etat le 1er juillet 2012)
+du 7 novembre 2001 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 55, ch. 3, de la loi du 24 juin 1902 sur les installations électriques
@@ -138,7 +138,7 @@ des eaux usées;
 RS 742.141.1
 RS 743.011
 Nouvelle teneur selon le ch. II 3 de l’annexe 2 à l’O du 16 nov. 2011, en vigueur depuis le
-1er juillet 2012 (RO 2011 6233).
+1er juil. 2012 (RO 2011 6233).
 
 Installations électriques à basse tension
 
@@ -202,8 +202,8 @@ que leur utilisation correcte ne soit pas perturbée exagérément par d’autre
 
 International Electrotechnical Commission
 Comité Européen de Normalisation Electrotechnique
-La liste des normes ainsi que leurs textes sont disponibles au Centre suisse d’information
-pour les règles techniques (switec), Mühlebachstrasse 54, 8008 Zürich
+La liste des normes ainsi que leurs textes sont disponibles auprès de l’Association suisse
+de normalisation, Bürglistr. 29, 8400 Winterthour (www.snv.ch).
 
 3
 
@@ -341,17 +341,17 @@ a réussi un examen comparable à l’examen professionnel supérieur
 d’installateur électricien dans un pays affilié au CENELEC acceptant la
 réciprocité et peut justifier d’au moins trois ans d’activité pratique en Suisse
 dans les travaux d’installation sous la surveillance d’une personne du métier.
-En cas de doute, l’Inspection décide, après consultation de l’Office fédéral
-de la formation professionnelle et de la technologie (OFFT); elle peut
-ordonner un examen.
+En cas de doute, l’Inspection décide, après consultation du Secrétariat d’Etat
+à la formation, à la recherche et à l’innovation (SEFRI)12; elle peut ordonner
+un examen.
 
 2 Les détails de l’examen pratique sont réglés par la Commission des examens pro-
 
-fessionnels et de maîtrise USIE12/AES13 avec la participation de l’OFFT. Différents
+fessionnels et de maîtrise USIE13/AES14 avec la participation du SEFRI. Différents
 sujets d’examen peuvent être définis en fonction de la formation préalable; les branches des normes, des techniques de mesure et du contrôle des installations font toujours l’objet d’un examen.
-3 Après avoir consulté l’OFFT, l’Inspection détermine les équivalences entre forma-
+3 Après avoir consulté le SEFRI, l’Inspection détermine les équivalences entre
+formations et statue sur les professions apparentées à celle de monteur ou de dessinateur-électricien.
 
-tions et statue sur les professions apparentées à celle de monteur ou de dessinateurélectricien.
 Art. 9
 
 Autorisation accordée à des entreprises
@@ -372,7 +372,9 @@ offrent toute garantie qu’elles se conformeront aux prescriptions de la prése
 sation générale d’installer est accordée seulement:
 
 12
+
 13
+14
 
 6
 
@@ -388,6 +390,9 @@ c.
 
 si le responsable occupe cette fonction dans trois entreprises, au plus.
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 Union suisse des installateurs-électriciens
 Association des entreprises électriques suisses
 
@@ -403,16 +408,13 @@ Organisation de l’entreprise
 
 du métier à plein temps pour 20 contrôleurs/chefs monteurs-électriciens, monteursélectriciens, électriciens de montage, apprentis ou auxiliaires occupés à des travaux
 d’installations.
-2
-
-Cette condition s’applique également aux succursales autonomes.
-
+2 Cette condition s’applique également aux succursales autonomes.
 3 L’exécution de travaux d’installation ne doit être confiée qu’aux collaborateurs:
 
 a.
 
 qui possèdent un certificat fédéral de capacité de monteur électricien ou un
-diplôme équivalent; l’Inspection se prononce sur l’équivalence de la formation, après avoir consulté l’OFFT; ou
+diplôme équivalent; l’Inspection se prononce sur l’équivalence de la formation, après avoir consulté le SEFRI; ou
 
 b.
 
@@ -705,9 +707,8 @@ Sécurité au travail
 
 734.27
 
-1
+1 En règle générale, les travaux sur des installations électriques ne doivent être
 
-En règle générale, les travaux sur des installations électriques ne doivent être
 effectués que lorsqu’elles sont hors tension. A cet effet, les opérations suivantes doivent être exécutées sur la partie de l’installation concernée:
 a.
 
@@ -730,17 +731,14 @@ e.
 
 protéger des parties voisines restées sous tension.
 
-2
+2 Sont seuls autorisés à travailler sur des installations électriques sous tension les
 
-Sont seuls autorisés à travailler sur des installations électriques sous tension les
 monteurs électriciens titulaires d’un certificat fédéral de capacité ou les personnes
 justifiant d’une formation équivalente. Ils doivent être spécialement instruits et
 équipés selon les connaissances les plus récentes pour l’exécution de tels travaux.
-
-3
-
-Les travaux sur des installations électriques sous tension doivent être effectués par
+3 Les travaux sur des installations électriques sous tension doivent être effectués par
 deux personnes. L’une d’elles sera désignée comme responsable.
+
 Art. 23
 
 Obligation en cas d’autorisation générale d’installer
@@ -756,18 +754,14 @@ Art. 24
 
 Première vérification et contrôle final propre à l’entreprise
 
-1
+1 Une première vérification doit être effectuée avant la mise en service, parallèle-
 
-Une première vérification doit être effectuée avant la mise en service, parallèlement à la construction d’installations ou de parties d’installations électriques.
+ment à la construction d’installations ou de parties d’installations électriques.
+2 Avant la remise au propriétaire, un contrôle final propre à l’entreprise doit être
 
-2
-
-Avant la remise au propriétaire, un contrôle final propre à l’entreprise doit être
 exécuté par une personne du métier selon l’art. 8 ou par un contrôleur/chef monteurélectricien, et les résultats sont consignés dans un rapport de sécurité.
+3 Si plusieurs entreprises ayant chacune son responsable technique, ont travaillé sur
 
-3
-
-Si plusieurs entreprises ayant chacune son responsable technique, ont travaillé sur
 une installation électrique, le contrôle final propre à l’entreprise doit être fait ou
 supervisé par la personne désignée par le propriétaire comme étant responsable de
 l’ensemble de l’installation. Cette personne établit et signe le rapport de sécurité.
@@ -840,10 +834,10 @@ tenue pour le contrôle technique.
 
 4 L’accréditation des organismes d’inspection est régie par l’ordonnance du 17 juin
 
-1996 sur l’accréditation et la désignation14. Le département peut fixer les exigences
+1996 sur l’accréditation et la désignation15. Le département peut fixer les exigences
 techniques relatives à l’accréditation; il consulte à cet effet l’Inspection et les organisations professionnelles.
 
-14
+15
 
 12
 
@@ -997,18 +991,20 @@ vant, mais pendant cinq ans au moins.
 4 Ils tiennent un registre des installations électriques qu’ils alimentent qui doit indi-
 
 quer:
-a.
-14
 
-l’emplacement et le propriétaire de l’installation;
+14
 
 Installations électriques à basse tension
 
-734.27
+a.
+
+l’emplacement et le propriétaire de l’installation;
 
 b.
 
 la périodicité des contrôles;
+
+734.27
 
 c.
 
@@ -1035,7 +1031,7 @@ Tâches de l’Inspection
 
 1 L’Inspection supervise et assiste les autres organes de contrôle et les exploitants de
 
-réseaux15 dans la surveillance du contrôle des installations et peut ordonner des
+réseaux16 dans la surveillance du contrôle des installations et peut ordonner des
 mesures nécessaires à cet effet.
 2 Elle contrôle les installations électriques selon l’art. 32, al. 2, si le propriétaire n’a
 
@@ -1064,8 +1060,7 @@ est conforme aux prescriptions de la présente ordonnance et aux règles de la t
 
 connectée à un réseau de distribution à basse tension pour l’injection dans une installation fixe, le propriétaire remet le rapport de sécurité à l’Inspection lors de la
 mise en service.
-
-15
+16
 
 Lire: «... les autres organes de contrôle et les titulaires d’une autorisation temporaire»,
 conformément aux versions allemande et italienne, qui ont la teneur suivante:
@@ -1208,8 +1203,8 @@ Emoluments
 
 L’Inspection perçoit des émoluments pour les contrôles et les décisions prises en
 vertu de la présente ordonnance selon les art. 9 et 10 de l’ordonnance du 7 décembre
-1992 sur l’Inspection fédérale des installations à courant fort16.
-16
+1992 sur l’Inspection fédérale des installations à courant fort17.
+17
 
 RS 734.24
 
@@ -1246,13 +1241,13 @@ Art. 43
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 6 septembre 1989 sur les installations électriques à basse tension17
+L’ordonnance du 6 septembre 1989 sur les installations électriques à basse tension18
 est abrogée.
 Art. 44
 
 Dispositions transitoires
 
-1 et 2 ...18
+1 et 2 ...19
 3 Les attestations de personnes du métier délivrées restent valables.
 4 Les personnes habilitées à contrôler des installations selon l’ancien droit peuvent
 
@@ -1267,8 +1262,8 @@ trôle d’une installation prévu par l’ancien droit n’a pas encore eu lieu
 l’entrée en vigueur de la présente ordonnance, il sera exécuté selon les anciennes
 prescriptions:
 
-17
 18
+19
 
 18
 
@@ -1381,7 +1376,7 @@ commercial de personnes ou de marchandises,
 électriques, telles que les filtres, les sites d’essai et les générateurs
 d’ozone, à l’exception des éclairages au néon et des installations à
 rayons X à usage non médical,
-4.19 les installations électriques qui ne sont pas spécifiquement ferroviaires des chemins de fer et des autres entreprises de transport
+4.20 les installations électriques qui ne sont pas spécifiquement ferroviaires des chemins de fer et des autres entreprises de transport
 concessionnaires reliées au système de mise à la terre du chemin
 de fer ou de l’entreprise de transport, même si elles ne sont pas
 alimentées par le chemin de fer ou l’entreprise en question et pour
@@ -1389,8 +1384,8 @@ autant qu’elles ne soient pas soumises au contrôle selon la let. b,
 ch. 3.
 2.
 
-19
 20
+21
 
 Installations électriques soumises au contrôle d’un organe indépendant du
 constructeur de l’installation:
@@ -1404,7 +1399,7 @@ d’habitation,
 3. les installations électriques exposées à des substances corrosives,
 4. les installations électriques des stations-service et des ateliers de
 réparation de véhicules,
-5.20 les installations électriques des locaux à affectation médicale de la
+5.21 les installations électriques des locaux à affectation médicale de la
 catégorie 2,
 6. les installations électriques des ouvrages souterrains, tels que les
 tunnels et les cavernes,

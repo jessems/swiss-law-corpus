@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Verordnung vom 7. November 2001 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV)"
 short: "NIV"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20120701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 734.27
 
 (Niederspannungs-Installationsverordnung, NIV)
-vom 7. November 2001 (Stand am 1. Juli 2012)
+vom 7. November 2001 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 55 Ziffer 3 des Elektrizitätsgesetzes vom
@@ -190,21 +190,20 @@ Verträglichkeit.10
 4 Für den Schutz vor nichtionisierender Strahlung gelten die Bestimmungen der Ver-
 
 ordnung vom 23. Dezember 199911 über den Schutz vor nichtionisierender Strahlung.
+
 6
 7
 8
-
 9
 10
 11
 
 International Electrotechnical Commission
 Comité Européen de Normalisation ELECtrotechnique
-Die Liste der Titel der Normen sowie deren Texte können beim Schweizerischen
-Informationszentrum für technische Regeln (switec), Mühlebachstrasse 54, 8008 Zürich,
-bezogen werden.
+Die Liste der Titel der Normen sowie deren Texte können bezogen werden bei der
+Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur, www.snv.ch.
 SR 734.5
-Fassung gemäss Anhang 3 Ziff. II 5 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit 1. Jan. 2010 (SR 734.5).
+Fassung gemäss Anhang 3 Ziff. II 5 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit 1. Jan. 2010 (AS 2009 6243).
 SR 814.710
 
 3
@@ -307,21 +306,24 @@ f.
 
 eine mit der höheren Fachprüfung als Elektro-Installateur vergleichbare Prüfung in einem Land abgelegt hat, welches Mitglied der CENELEC ist und
 Gegenrecht hält, sowie eine dreijährige Praxis im Installieren in der Schweiz
-unter Aufsicht einer fachkundigen Person nachweist. Das Inspektorat entscheidet in Zweifelsfällen nach Anhören des Bundesamtes für Berufsbildung
-und Technologie (BBT); es kann eine Prüfung anordnen.
+unter Aufsicht einer fachkundigen Person nachweist. Das Inspektorat entscheidet in Zweifelsfällen nach Anhören des Staatsekretariats für Bildung,
+Forschung und Innovation (SBFI)13; es kann eine Prüfung anordnen.
 
 2 Die Einzelheiten der Praxisprüfung werden von der Berufs- und Meisterprüfungs-
 
-kommission VSEI13/VSE14 unter Mitwirkung des BBT festgelegt. Dabei können je
+kommission VSEI14/VSE15 unter Mitwirkung des SBFI festgelegt. Dabei können je
 nach Art der Vorbildung verschiedene Prüfungsinhalte definiert werden; die Fachbereiche Normen, Messtechnik und Installationskontrolle sind in jedem Fall zu
 prüfen.
 3 Über die Gleichwertigkeit einer Ausbildung und über die dem Elektromonteur oder
 
--zeichner nahestehenden Berufe entscheidet das Inspektorat nach Anhören des BBT.
-
+-zeichner nahestehenden Berufe entscheidet das Inspektorat nach Anhören des SBFI.
 13
-14
 
+14
+15
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Verband Schweizerischer Elektro-Installationsfirmen
 Verband Schweizerischer Elektrizitätsunternehmen
 
@@ -377,7 +379,7 @@ werden, welche:
 a.
 
 über das eidgenössische Fähigkeitszeugnis als Elektromonteur verfügen oder
-einen gleichwertigen Abschluss besitzen; über die Gleichwertigkeit entscheidet das Inspektorat nach Anhören des BBT; oder
+einen gleichwertigen Abschluss besitzen; über die Gleichwertigkeit entscheidet das Inspektorat nach Anhören des SBFI; oder
 
 b.
 
@@ -796,7 +798,7 @@ werden.
 
 4 Die Akkreditierung der Inspektionsstellen richtet sich nach der Akkreditierungs-
 
-und Bezeichnungsverordnung vom 17. Juni 199615. Das Departement kann die fachlichen Anforderungen für die Akkreditierung festlegen; es hört hiefür das Inspektorat und die Fachorganisationen an.
+und Bezeichnungsverordnung vom 17. Juni 199616. Das Departement kann die fachlichen Anforderungen für die Akkreditierung festlegen; es hört hiefür das Inspektorat und die Fachorganisationen an.
 Art. 27
 
 Kontrollbewilligung
@@ -847,7 +849,7 @@ geeignete und kalibrierte Mess- und Kontrollgeräte vorhanden sind.
 Bewilligung ist unbefristet und nicht übertragbar. Sie gilt für die ganze
 Schweiz.
 
-15
+16
 
 12
 
@@ -1146,7 +1148,7 @@ Gebühren
 
 Für die Kontrolltätigkeit und für Verfügungen nach dieser Verordnung erhebt das
 Inspektorat Gebühren nach den Artikeln 9 und 10 der Verordnung vom 7. Dezember
-199216 über das Eidgenössische Starkstrominspektorat.
+199217 über das Eidgenössische Starkstrominspektorat.
 Art. 42
 
 Strafbestimmungen
@@ -1172,10 +1174,10 @@ Art. 43
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. September 198917 über elektrische Niederspannungsinstallationen wird aufgehoben.
+Die Verordnung vom 6. September 198918 über elektrische Niederspannungsinstallationen wird aufgehoben.
 
-16
 17
+18
 
 SR 734.24
 [AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
@@ -1191,7 +1193,7 @@ Art. 44
 
 Übergangsbestimmungen
 
-1 und 2 …18
+1 und 2 …19
 3 Nach bisherigem Recht ausgestellte Anerkennungen der Fachkundigkeit behalten
 
 ihre Gültigkeit.
@@ -1229,7 +1231,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-18
+19
 
 18
 
