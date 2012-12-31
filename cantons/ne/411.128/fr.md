@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "411.128"
-title: "Règlement concernant la maturité spécialisée santé"
+title: "Règlement concernant la maturité spécialisée santé de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/64275/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/64277/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12306"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ juillet
 2011
 
 Règlement
-concernant la maturité spécialisée santé
+concernant la maturité spécialisée santé de l'Ecole
+supérieure Numa-Droz du Lycée Jean-Piaget1)
 
-Etat en
-août 2011
+Etat au
+1er janvier 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports de la République et Canton de Neuchâtel,
@@ -32,7 +33,7 @@ CHAPITRE PREMIER
 Dispositions générales
 Principe
 
-Article premier 1Le Département de l'éducation, de la culture et des sports
+Article premier2) 1Le Département de l'éducation, de la culture et des sports
 (ci-après: le département) délivre un certificat de maturité spécialisée santé (ciaprès: MSSA) aux candidats qui ont suivi et réussi l'ensemble des cours
 théoriques et pratiques, les stages pratiques et le travail de maturité
 spécialisée.
@@ -40,6 +41,12 @@ spécialisée.
 
 La MSSA est une formation d'une année destinée aux étudiants certifiés d'une
 école de culture générale (ci-après: ECG).
+3
+
+Dans le canton de Neuchâtel, le certificat de culture générale est délivré par
+l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget. Il est régi par le
+règlement de la filière du certificat de culture générale de l'Ecole supérieure
+Numa-Droz du Lycée Jean-Piaget.
 Définition
 
 Art. 2 La MSSA atteste les connaissances, les savoir-faire et l'aptitude
@@ -57,7 +64,19 @@ directive séparée;
 séparées;
 – un travail de maturité (TMS) en lien avec le domaine santé, selon les
 critères définis dans une directive séparée.
+1)
 
+er
+
+Modifié par A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 janvier 2013
+o
+FO 2011 N 32
+2)
+Modifié par A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1er janvier 2013
+
+1
+
+411.128
 CHAPITRE 2
 Organisation de la formation
 Inscription à la
@@ -66,13 +85,6 @@ MSSA
 Art. 4 Les candidats doivent s'inscrire auprès du secrétariat de l'ECG dans le
 délai fixé.
 
-o
-
-FO 2011 N 32
-
-1
-
-411.128
 Admission à la
 formation
 
@@ -89,20 +101,26 @@ de base théoriques et de préparation de stages, 10 semaines de cours
 pratiques, 14 semaines de stages pratiques et 4 semaines consacrées au
 travail de maturité spécialisée.
 
+Déroulement de la
+formation
+
+Art. 6a3)
+
 Stages pratiques
 
 Art. 7 Les étudiants doivent effectuer des stages pratiques, équivalents plein
 temps, d'une durée totale de 14 semaines comme suit:
+
+Le déroulement de la formation fait l'objet de directives séparées.
+
 – 6 semaines de stages non spécifiques à trouver par les étudiants et à
 effectuer selon les trois périodes du calendrier de la MSSA;
 – 8 semaines consécutives de stages spécifiques au domaine socio-sanitaire.
-
 Stages pratiques
 non spécifiques
 
-Art. 8 Les stages pratiques non spécifiques doivent être effectués au plus
-tard jusqu'à fin juillet de l'année de formation, dans les trois périodes
-suivantes:
+Art. 84) Les stages pratiques non spécifiques doivent être effectués au plus
+tard jusqu'à fin juin de l'année de formation, dans les trois périodes suivantes:
 – après l'obtention du CECG et avant le début des cours théoriques et
 pratiques;
 – pendant l'année MSSA selon le calendrier prévu;
@@ -132,6 +150,17 @@ approfondit une problématique en lien avec le stage spécifique.
 
 Il se compose de deux parties:
 
+3)
+4)
+
+2
+
+er
+
+Introduit par A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 janvier 2013
+modifié par A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1er janvier 2013
+
+411.128
 – le rapport de stage spécifique évalué dans le cadre de la validation de la
 pratique professionnelle, dont il représente une des composantes;
 – un travail de recherche et une analyse réflexive approfondie à partir d'une
@@ -147,9 +176,6 @@ professionnel du domaine socio-sanitaire. Il est défendu oralement.
 
 Les modalités sont précisées dans une directive séparée.
 
-2
-
-411.128
 Fraude ou plagiat
 
 Art. 12 Toute fraude, tentative de fraude ou plagiat est passible d'une
@@ -211,23 +237,25 @@ conclusions et les moyens de preuve éventuels.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19791), s'applique pour le surplus.
+19795), s'applique pour le surplus.
+5)
+
+RSN 152.130
+
+3
+
+411.128
 Entrée en vigueur
 
 Art. 17
 2012.
+2
 
 1
 
 Le présent règlement entre en vigueur à la rentrée scolaire 2011-
 
-2
-
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil
 systématique de la législation neuchâteloise.
 
-1)
-
-RSN 152.130
-
-3
+4
