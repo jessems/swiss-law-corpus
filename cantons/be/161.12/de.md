@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.12"
 title: "Dekret betreffend die Verfahrenskosten und die Verwaltungsgebühren der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132821/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/132827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23662"
 format: "pdf"
 ---
@@ -19,10 +19,11 @@ Gerichtsbehörden und der Staatsanwaltschaft
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Artikel 21, 68 und 91 des Einführungsgesetzes vom 11. Juni 2009 zur
 Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZJS) [BSG 271.1],
-die Artikel 68 und 75 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen
-(FLG) [BSG 620.0] und Artikel 59 Absatz 1 des Gesetzes vom 3. Oktober 1965 über die Enteignung [BSG
-711.0],
-auf Antrag des Regierungsrates,
+Artikel 71 Absatz 5 des Gesetzes vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG)
+[BSG 213.316], die Artikel 68 und 75 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen
+und Leistungen (FLG) [BSG 620.0] und Artikel 59 Absatz 1 des Gesetzes vom 3. Oktober 1965 über die
+Enteignung [BSG 711.0],
+auf Antrag des Regierungsrates, [Ingress Fassung vom 1. 12. 2011]
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
@@ -57,8 +58,8 @@ Bemessungsgrundsätze
 Wo das Dekret einen Rahmen festlegt, bemessen sich die Verfahrenskosten und Verwaltungsgebühren
 nach dem gesamten Zeit- und Arbeitsaufwand, der Bedeutung des Geschäfts sowie der wirtschaftlichen
 Leistungsfähigkeit der Kostenpflichtigen.
-Art. 6
 
+Art. 6
 2. Erhöhung
 1 In besonders umfangreichen und zeitraubenden Geschäften, bei querulatorischer Prozessführung sowie
 
@@ -96,7 +97,7 @@ Erhebung und Bezug
 1 Die Verfahrenskosten werden durch die jeweils in der Sache zuständige Gerichtsbehörde oder
 
 Staatsanwaltschaft erhoben.
-2 Der Bezug auf dem Wege der Schuldbetreibung erfolgt durch die Stabstelle für Ressourcen der
+2 Der Bezug auf dem Wege der Schuldbetreibung erfolgt durch die Stabsstelle für Ressourcen der
 
 Justizleitung. Das Obergericht und das Verwaltungsgericht können mit der Finanzdirektion vereinbaren,
 dass diese Aufgabe durch deren zuständige Stelle erfüllt wird.
@@ -206,6 +207,7 @@ Kosten erhoben, wenn das Verfahren bös- oder mutwillig angestrengt worden ist.
 3.2 Vorverfahren
 Art. 15
 Untersuchung durch eine regionale Staatsanwaltschaft
+
 Taxpunkte
 
 Für die Durchführung einer Untersuchung durch 200 bis 15 000
@@ -257,11 +259,11 @@ Taxpunkte
 Wird aufgrund einer Einsprache ein
 Beweisverfahren durchgeführt, so werden
 höchstens erhoben
+Art. 20
+Weitere Entscheide der Staatsanwaltschaft
 
 3 000
 
-Art. 20
-Weitere Entscheide der Staatsanwaltschaft
 Taxpunkte
 
 Für Entscheide, welche die Staatsanwaltschaft
@@ -855,9 +857,10 @@ Artikeln 319 ff. ZPO werden erhoben
 
 300 bis 7 500
 
-2 Auf Beschwerdeverfahren, in denen das Obergericht in Anwendung des VRPG [BSG 155.21]
+2 Für Entscheide über Beschwerden in Angelegenheiten des Kindes- und Erwachsenenschutzes sowie
 
-entscheidet, findet der Tarif von Artikel 51 sinngemäss Anwendung.
+auf Beschwerdeverfahren, in denen das Obergericht in Anwendung des VRPG entscheidet, findet der Tarif
+von Artikel 51 sinngemäss Anwendung. [Fassung vom 1. 12. 2011]
 5.7 Entscheide über Revisionsgesuche
 Art. 47
 
@@ -1086,13 +1089,13 @@ oder als Übersetzerinnen oder Übersetzer vorgeladen werden.
 3 Begleiterinnen und Begleiter von Kindern und von kranken, alten oder gebrechlichen Zeuginnen oder
 
 Zeugen erhalten die gleiche Entschädigung wie eine Zeugin oder ein Zeuge.
-4 Dem vorgeladenen Mitglied einer Vormundschaftsbehörde einer unbemittelten angeschuldigten Person
+4 Der vorgeladenen Beiständin oder dem vorgeladenen Beistand [Fassung vom 1. 12. 2011] einer
 
-kann die gleiche Entschädigung wie einer Zeugin oder einem Zeugen ausgerichtet werden.
+unbemittelten angeschuldigten Person kann die gleiche Entschädigung wie einer Zeugin oder einem
+Zeugen ausgerichtet werden.
 5 Unbemittelten Zeuginnen und Zeugen kann die Reise- und Verpflegungsentschädigung vorgeschossen
 
 werden.
-
 Art. 58
 Sachverständigenentschädigung
 1 Von den Gerichtsbehörden oder der Staatsanwaltschaft beauftragte Sachverständige werden nach
@@ -1149,8 +1152,8 @@ verwaltungsunabhängiger Verwaltungsjustizbehörden (GebD VJB) (BSG 155.261),
 4. Dekret vom 4. September 1997 über die Gebühren in der Jugendrechtspflege (GebDJRP) (BSG
 328.2).
 Art. 63
-Inkrafttreten
 
+Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 Bern, 24. März 2010
 Im Namen des Grossen Rates
@@ -1161,3 +1164,6 @@ Inkraftsetzung auf den 1. Januar 2011
 Anhang
 24.3.2010 D
 BAG 10–55, in Kraft am 1. 1. 2011
+Änderungen
+1.12.2011 D
+BAG 12–46, in Kraft am 1. 1. 2013

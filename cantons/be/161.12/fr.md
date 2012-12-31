@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.12"
 title: "Dekret betreffend die Verfahrenskosten und die Verwaltungsgebühren der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132821/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/132827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23662"
 format: "pdf"
 ---
@@ -19,8 +19,10 @@ procédure, DFP)
 Le Grand Conseil du canton de Berne,
 vu les articles 21, 68 et 91 de la loi du 11 juin 2009 portant introduction du code de procédure civile, du
 code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs (LiCPM) [RSB
-271.1], les articles 68 et 75 de la loi du 26 mars 2002 sur le pilotage des finances et des prestations (LFP)
-[RSB 620.0] et l'article 59, alinéa 1 de la loi du 3 octobre 1965 sur l'expropriation [RSB 711.0] ,
+271.1], l'article 71, alinéa 5 de la loi du 1er février 2012 sur la protection de l'enfant et de l'adulte (LPAE)
+[RSB 213.316], les articles 68 et 75 de la loi du 26 mars 2002 sur le pilotage des finances et des
+prestations (LFP) [RSB 620.0] et l'article 59, alinéa 1 de la loi du 3 octobre 1965 sur l'expropriation [RSB
+711.0], [Teneur du 1. 12. 2011]
 sur proposition du Conseil-exécutif,
 arrête:
 1. Dispositions générales
@@ -55,6 +57,7 @@ Lorsque le présent décret fixe un barème-cadre, les frais de procédure et le
 sont fixés compte tenu du temps et du travail requis, de l'importance de l'affaire et de la capacité
 économique de la personne assujettie.
 Art. 6
+
 2. Augmentation
 1 Dans les affaires particulièrement volumineuses et absorbantes, en cas de conduite procédurière ou
 
@@ -199,7 +202,6 @@ public régional, y compris la procédure devant le
 tribunal régional des mesures de contrainte et la
 procédure visant à déterminer le for, l'émolument
 est de
-
 Art. 16
 Instruction menée par un ministère public cantonal
 Points
@@ -261,7 +263,6 @@ indépendante, l'émolument est de
 3.4 Participation du Ministère public à la procédure judiciaire
 Art. 21
 Pour la soutenance de l'accusation devant la première instance ou l'instance supérieure, l'émolument est,
-
 Points
 
 a
@@ -445,7 +446,6 @@ d'explication ou de rectification, l'émolument peut
 être de
 4. Emoluments dans la juridiction pénale des mineurs
 Art. 30
-
 Instruction
 1
 Points
@@ -505,8 +505,6 @@ c
 en procédure de révision au sens 150 à 300
 de l'article 41 PPMin, de
 
-150 à 800
-
 Art. 33
 Jugements et décisions rendus en procédure d'appel ou de recours
 Points
@@ -515,6 +513,9 @@ Pour les jugements et décisions rendus en
 150 à 800
 procédure d'appel ou de recours, l'émolument est
 de
+
+150 à 800
+
 Art. 34
 Décisions rendues en procédure ultérieure et en procédure gratuite
 1 Pour les décisions judiciaires ultérieures et les décisions d'exécution, l'émolument est,
@@ -633,7 +634,6 @@ inférieur au minimum lorsque la valeur litigieuse a été calculée en applicat
 code de procédure civil suisse du 19 décembre 2008 (CPC) [FF 2009 21] .
 Art. 37
 2. Litiges non patrimoniaux
-
 Pour les litiges non patrimoniaux,
 Points
 
@@ -840,7 +840,6 @@ n'est pas susceptible d'être
 
 inférieur au minimum lorsque la valeur litigieuse a été calculée en application de l'article 92, alinéa 2 CPC.
 Art. 45
-
 Litiges non patrimoniaux
 Pour les litiges non patrimoniaux,
 Points
@@ -858,9 +857,10 @@ l'émolument est de
 
 300 à 7 500
 
-2 Le barème de l'article 51 s'applique par analogie aux procédures de recours dans lesquelles la Cour
+2 Le tarif de l'article 51 s'applique par analogie aux décisions sur recours dans le domaine de la protection
 
-suprême statue en application de la LPJA.
+de l'enfant et de l'adulte ainsi qu'aux procédures de recours dans lesquelles la Cour suprême statue en
+application de la LPJA. [Teneur du 1. 12. 2011]
 5.7 Décisions sur des demandes en révision
 Art. 47
 Pour les décisions rendues sur des demandes en révision,
@@ -890,6 +890,7 @@ Pour les décisions sur recours et sur demande en 500 à 10 000
 révision (art. 356, al. 1, lit. a CPC), l'émolument
 est de
 Art. 50
+
 Affaires au sens de l'article 356, alinéa 2 CPC
 Points
 
@@ -898,7 +899,6 @@ CPC, l'émolument est de
 6. Emoluments dans les affaires de droit public
 6.1 Procédures devant le Tribunal administratif
 Art. 51
-
 Les émoluments perçus pour les jugements rendus par le Tribunal administratif sont,
 Points
 
@@ -980,6 +980,8 @@ b
 se situe entre 5 000 et 20 000
 francs, de
 
+100 à 1 000
+
 c
 
 se situe entre 20 000 et 500 000 500 à 3 000
@@ -994,11 +996,9 @@ e
 
 dépasse un million de francs, de 7000 à 20 000
 
-2
-
-100 à 1 000
-
 2 000 à 10 000
+
+2
 
 Les émoluments perçus pour les jugements
 rendus sont, en l'absence de valeur d'estimation,
@@ -1080,9 +1080,9 @@ d'experts ou d'expertes, ou d'interprètes.
 3 Les personnes qui accompagnent des enfants, des malades ou des témoins âgés ou infirmes touchent
 
 la même indemnité qu'un témoin.
-4 Le membre de l'autorité tutélaire d'une personne inculpée indigente qui a été cité peut toucher la même
+4 Le curateur cité ou la curatrice citée d'une personne inculpée indigente peut toucher la même indemnité
 
-indemnité qu'un témoin.
+qu'un témoin. [Teneur du 1. 12. 2011]
 5 Les indemnités de déplacement et de repas peuvent être avancées aux témoins indigents.
 
 Art. 58
@@ -1140,7 +1140,6 @@ Les actes législatifs suivants sont abrogés:
 justice administrative indépendantes de l'administration (DEmo TAJA) (RSB 155.261),
 2. décret du 7 novembre 1996 sur les émoluments des tribunaux civils (DEmoCiv) (RSB 278.1),
 3. décret du 7 novembre 1996 fixant les émoluments en matière pénale (DEmoPén) (RSB 328.1),
-
 4. décret du 4 septembre 1997 fixant les émoluments dans le régime applicable aux mineurs
 délinquants (DEmoRM) (RSB 328.2).
 Art. 63
@@ -1155,3 +1154,7 @@ entrée en vigueur le 1er janvier 2011
 Appendice
 24.3.2010 D
 ROB 10–55; en vigueur dès le 1. 1. 2011
+Modification
+1.12.2011 D
+ROB 12–46; D sur l'adaptation de décrets à la loi sur la protection de l'enfant et de l'adulte; en vigueur dès
+le 1. 1. 2013
