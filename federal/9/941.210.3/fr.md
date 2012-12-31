@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/296"
 title: "Ordonnance du DFJP du 22 avril 2011 sur les instruments de mesure des effluents par les installations de chauffage (OIMEC)"
 short: "OIMEC"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/296/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-296-20110701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/296/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-296-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ par les installations de chauffage
 941.210.3
 
 (OIMEC)
-du 22 avril 2011 (Etat le 1er juillet 2011)
+du 22 avril 2011 (Etat le 1er janvier 2013)
 
 Le Département fédéral de justice et police (DFJP),
-vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 relative à la métrologie1,
-et les art. 5, al. 2, 8, al. 2, 16, al. 2, 24, al. 3, et 33 de l’ordonnance du 15 février
-2006 sur les instruments de mesure (O sur les instruments de mesure)2,
+vu les art. 5, al. 2, 8, al. 2, 16, al. 2, 24, al. 3, et 33 de l’ordonnance du
+15 février 2006 sur les instruments de mesure (ordonnance sur les instruments
+de mesure)1,2
 arrête:
 
 Section 1
@@ -67,26 +67,26 @@ Art. 3
 Définitions
 
 Dans la présente ordonnance, on entend par:
-a.
-
-installation de chauffage: installation fixe produisant de l’énergie ou de la
-chaleur par combustion conformément à l’annexe 3, ch. 1, al. 1, OPair4;
 
 RO 2011 2177
 1
-RS 941.20
-2
 RS 941.210
+2
+Nouvelle teneur selon le ch. I 4 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 3
-RS 814.318.142.1
-4
 RS 814.318.142.1
 
 1
 
 941.210.3
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+a.
+
+installation de chauffage: installation fixe produisant de l’énergie ou de la
+chaleur par combustion conformément à l’annexe 3, ch. 1, al. 1, OPair4;
 
 b.
 
@@ -147,8 +147,11 @@ Exigences de base
 Les instruments de mesure des effluents par les installations de chauffage à l’huile et
 au gaz doivent satisfaire aux exigences de base conformément à l’annexe 1 de
 l’ordonnance sur les instruments de mesure et à l’annexe 1 de la présente ordonnance.
+4
 
 2
+
+RS 814.318.142.1
 
 Instruments de mesure des effluents par les installations de chauffage
 
@@ -159,9 +162,9 @@ Art. 5
 Procédure de mise sur le marché
 
 Les instruments de mesure des effluents par les installations de chauffage à l’huile et
-au gaz doivent faire l’objet d’une approbation ordinaire, délivrée par l’Office fédéral
-de métrologie (METAS) et d’une vérification initiale, conformément à l’annexe 5 de
-l’ordonnance sur les instruments de mesure, délivrée par METAS ou par un laboratoire de vérification autorisé.
+au gaz doivent faire l’objet d’une approbation ordinaire, délivrée par l’Institut fédéral de métrologie (METAS)5 et d’une vérification initiale, conformément à l’annexe
+5 de l’ordonnance sur les instruments de mesure, délivrée par METAS ou par un
+laboratoire de vérification autorisé.
 Art. 6
 
 Procédure de maintien de la stabilité des mesures
@@ -210,13 +213,18 @@ Les instruments de mesure des effluents par les installations de chauffage au bo
 doivent faire l’objet d’une approbation ordinaire, délivrée par METAS, et d’une
 vérification initiale conformément à l’annexe 5 de l’ordonnance sur les instruments
 de mesure, délivrée par METAS ou par un laboratoire de vérification autorisé.
+5
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 3
 
 941.210.3
 Art. 9
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Procédure de maintien de la stabilité des mesures
 
@@ -274,7 +282,7 @@ La présente ordonnance entre en vigueur le 1er juillet 2011.
 Instruments de mesure des effluents par les installations de chauffage
 
 941.210.3
-Annexe 1
+Annexe 16
 (art. 4)
 
 Exigences spécifiques pour les instruments de mesure
@@ -283,7 +291,7 @@ A
 
 Normes applicables
 Si aucune exigence spécifique n’est indiquée, les exigences définies par les
-normes SN EN 50379-1:20045 et SN EN 50379-2:20046 s’appliquent.
+normes SN EN 50379-1:20047 et SN EN 50379-2:20048 s’appliquent.
 
 B
 
@@ -299,11 +307,12 @@ Concentrations volumiques pour les composants des effluents gazeux
 
 1.2
 
-5
-
 6
-
 7
+
+8
+
+9
 
 Composants (analyte)
 
@@ -331,30 +340,30 @@ de 0 à 20 %
 
 Indice de suie
 – L’indice de suie est déterminé conformément à l’annexe A de la norme
-SN EN 267:2010 (D)7. Compris entre 1 et 10, cet indice est généré par
+SN EN 267:2010 (D)9. Compris entre 0 et 9, cet indice est généré par
 comparaison avec une échelle et est exprimé en chiffres entiers.
-
+Mise à jour selon le ch. I 4 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales en
+métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 SN EN 50379-1:2004, exigences relatives aux appareils électriques portables utilisés
 pour la mesure des paramètres de combustion des installations de chauffage.
 Partie 1: exigences générales et procédures de contrôle. La norme peut être obtenue
 auprès de l’Association suisse de normalisation SNV, 8400 Winterthour. Elle peut être
-également consultée gratuitement auprès de l’Office fédéral de métrologie, 3003 Berne.
+également consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne.
 SN EN 50379-2:2004, exigences relatives aux appareils électriques portables utilisés
 pour la mesure des paramètres de combustion des installations de chauffage.
 Partie 2: exigences relatives aux performances de fonctionnement des appareils lors de
 mesures et d’évaluations obligatoires. La norme peut être obtenue auprès de l’Association
 suisse de normalisation SNV, 8400 Winterthour. Elle peut être également consultée
-gratuitement auprès de l’Office fédéral de métrologie, 3003 Berne.
+gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne.
 SN EN 267:2010 fr; «Brûleurs automatiques à air soufflé pour combustibles liquides». Le
 texte de la norme peut être obtenu auprès de l’Association suisse de normalisation (SNV),
-8400 Winterthour. La norme peut également être consultée gratuitement auprès de
-l’Office fédéral de métrologie, 3003 Berne.
+8400 Winterthour; www.snv.ch. La norme peut également être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne-Wabern.
 
 5
 
 941.210.3
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 –
 
@@ -478,7 +487,7 @@ compensée par la pompe dans la plage d’erreurs maximales tolérées.
 
 941.210.3
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 2
 (art. 6)
@@ -581,7 +590,7 @@ justification d’ajustage, l’identification de la personne compétente, habil
 
 941.210.3
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 3
 (art. 7)
@@ -592,7 +601,7 @@ A
 
 Normes applicables
 Si aucune exigence spécifique n’est indiquée, les exigences définies par les
-normes SN EN 50379-1:20048 et SN EN 50379-2:20049 s’appliquent.
+normes SN EN 50379-1:200410 et SN EN 50379-2:200411 s’appliquent.
 
 B
 
@@ -625,9 +634,9 @@ Les valeurs des conditions de fonctionnement nominales doivent être transmises 
 
 2.1
 
-8
+10
 
-9
+11
 
 10
 
@@ -641,13 +650,13 @@ SN EN 50379-1:2004, exigences relatives aux appareils électriques portables uti
 pour la mesure des paramètres de combustion des installations de chauffage.
 Partie 1: exigences générales et procédures de contrôle. La norme peut être obtenue
 auprès de l’Association suisse de normalisation SNV, 8400 Winterthour. Elle peut être
-également consultée gratuitement auprès de l’Office fédéral de métrologie, 3003 Berne.
+également consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne.
 SN EN 50379-2:2004, exigences relatives aux appareils électriques portables utilisés
 pour la mesure des paramètres de combustion des installations de chauffage.
 Partie 2: exigences relatives aux performances de fonctionnement des appareils lors de
 mesures et d’évaluations obligatoires. La norme peut être obtenue auprès de l’Association
 suisse de normalisation SNV, 8400 Winterthour. Elle peut être également consultée
-gratuitement auprès de l’Office fédéral de métrologie, 3003 Berne.
+gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne.
 
 Instruments de mesure des effluents par les installations de chauffage
 
@@ -691,7 +700,7 @@ altérées par des modules de mesure supplémentaires.
 
 4.2
 
-Les temps de réponse spécifiés dans la norme SN EN 50379-1:200410
+Les temps de réponse spécifiés dans la norme SN EN 50379-1:200412
 s’appliquent aux changements positifs et aux changements négatifs brutaux
 de la concentration volumique.
 
@@ -717,19 +726,19 @@ Les gaz s’échappant de l’appareil doivent pouvoir être écartés sans infl
 En conclusion d’une mesure et avant toute déconnexion, les capteurs doivent
 être nettoyés abondamment avec de l’air frais.
 
-10
+12
 
 SN EN 50379-1:2004, exigences relatives aux appareils électriques portables utilisés
 pour la mesure des paramètres de combustion des installations de chauffage.
 Partie 1: exigences générales et procédures de contrôle. La norme peut être obtenue
 auprès de l’Association suisse de normalisation SNV, 8400 Winterthour. Elle peut être
-également consultée gratuitement auprès de l’Office fédéral de métrologie, 3003 Berne.
+également consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne.
 
 11
 
 941.210.3
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 4
 (art. 9)
@@ -816,4 +825,4 @@ assurer le scellage de l’instrument de mesure.
 
 14
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles

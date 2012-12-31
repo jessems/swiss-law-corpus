@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/296"
 title: "Verordnung des EJPD vom 22. April 2011 über Abgasmessmittel für Feuerungsanlagen (VAMF)"
 short: "VAMF"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/296/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-296-20110701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/296/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-296-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,11 @@ Verordnung des EJPD
 941.210.3
 
 (VAMF)
-vom 22. April 2011 (Stand am 1. Juli 2011)
+vom 22. April 2011 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771 über
-das Messwesen
-und die Artikel 5 Absatz 2, 8 Absatz 2, 16 Absatz 2, 24 Absatz 3 sowie 33
-der Messmittelverordnung vom 15. Februar 20062 (Messmittelverordnung),
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 16 Absatz 2, 24 Absatz 3 und 33 der
+Messmittelverordnung vom 15. Februar 20061 (Messmittelverordnung),2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -72,11 +70,15 @@ b.
 
 Öl: Heizöl «Extra leicht» nach Anhang 5 Ziffer 11 Absatz 1 LRV;
 
+c.
+
+Holz: Holzbrennstoffe nach Anhang 5 Ziffer 31 Absatz 1 LRV;
+
 AS 2011 2177
 1
-SR 941.20
-2
 SR 941.210
+2
+Fassung gemäss Ziff. I 4 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 3
 SR 814.318.142.1
 4
@@ -86,11 +88,7 @@ SR 814.318.142.1
 
 941.210.3
 
-Handel
-
-c.
-
-Holz: Holzbrennstoffe nach Anhang 5 Ziffer 31 Absatz 1 LRV;
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 d.
 
@@ -136,8 +134,8 @@ Art. 5
 Verfahren für das Inverkehrbringen
 
 Abgasmessmittel für Öl- und Gasfeuerungen bedürfen einer ordentlichen Zulassung
-durch das Bundesamt für Metrologie (METAS) und einer Ersteichung nach
-Anhang 5 der Messmittelverordnung durch das METAS oder eine ermächtigte
+durch das Eidgenössische Institut für Metrologie (METAS)5 und einer Ersteichung
+nach Anhang 5 der Messmittelverordnung durch das METAS oder eine ermächtigte
 Eichstelle.
 Art. 6
 
@@ -148,7 +146,12 @@ Verfahren zur Erhaltung der Messbeständigkeit
 für Öl- und Gasfeuerungen müssen folgenden Verfahren zur
 Erhaltung der Messbeständigkeit unterzogen werden:
 
+5
+
 2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Abgasmessmittel für Feuerungsanlagen
 
@@ -220,7 +223,7 @@ verlängern oder verkürzen, wenn die messtechnischen Eigenschaften der verwende
 
 941.210.3
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 4. Abschnitt: Schlussbestimmungen
 Art. 10
@@ -247,14 +250,14 @@ Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 
 Abgasmessmittel für Feuerungsanlagen
 
-Anhang 1
+Anhang 16
 (Art. 4)
 
 Spezifische Anforderungen an Abgasmessmittel für Öl- und Gasfeuerungen
 A
 
 Massgebende Normen
-Sofern keine spezifischen Anforderungen vermerkt sind, gelten die Anforderungen nach den Normen SN EN 50379-1:20045 und SN EN 50379-2:20046.
+Sofern keine spezifischen Anforderungen vermerkt sind, gelten die Anforderungen nach den Normen SN EN 50379-1:20047 und SN EN 50379-2:20048.
 
 B
 
@@ -270,11 +273,12 @@ Volumenkonzentrationen für Abgaskomponenten
 
 1.2
 
-5
-
 6
-
 7
+
+8
+
+9
 
 Komponente (Analyt)
 
@@ -302,25 +306,24 @@ von 0 bis 20 %
 
 Russzahl
 – Die Russzahl bestimmt sich nach Anhang A der Norm SN EN
-267:2010 (D)7. Sie umfasst den Bereich von 1–10 und wird durch Vergleich mit einer Skala in ganzen Zahlen angegeben.
-
+267:2010 (D)9. Sie umfasst den Bereich von 0–9 und wird durch Vergleich mit einer Skala in ganzen Zahlen angegeben.
+Bereinigt gemäss Ziff. I 4 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 SN EN 50379-1:2004, Anforderungen an tragbare elektrische Geräte zur Messung von
 Verbrennungsparametern von Heizungsanlagen. Teil 1: Allgemeine Anforderungen und
-Prüfverfahren. Die Norm kann kostenlos eingesehen werden beim Bundesamt für Metrologie, 3003 Bern oder bezogen werden bei der Schweiz Normenvereinigung (SNV), 8400
-Winterthur; www.snv
+Prüfverfahren. Die Norm kann beim Eidgenössischen Institut für Metrologie, 3003 Bern
+kostenlos eingesehen oder bei der Schweiz. Normen-Vereinigung (SNV), 8400 Winterthur (www.snv.ch) bezogen werden.
 SN EN 50379-2:2004, Anforderungen an tragbare elektrische Geräte zur Messung von
-Verbrennungsparametern von Heizungsanlagen. Teil 2: Anforderungen an das Betriebsverhalten von Geräten für den Einsatz bei gesetzlich geregelten Messungen und Beurteilungen. Die Norm kann kostenlos eingesehen werden beim Bundesamt für Metrologie,
-3003 Bern oder bezogen werden bei der Schweiz Normenvereinigung (SNV), 8400 Winterthur; www.snv
+Verbrennungsparametern von Heizungsanlagen. Teil 2: Anforderungen an das Betriebsverhalten von Geräten für den Einsatz bei gesetzlich geregelten Messungen und Beurteilungen. Die Norm kann beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen oder bei der Schweiz. Normen-Vereinigung (SNV), 8400 Winterthur
+(www.snv.ch) bezogen werden.
 SN EN 267:2010 de, Automatische Brenner mit Gebläse für flüssige Brennstoffe. Die
-Norm kann kostenlos eingesehen werden beim Bundesamt für Metrologie, 3003 Bern
-oder bezogen werden bei der Schweiz Normenvereinigung (SNV), 8400 Winterthur;
-www.snv
+Norm kann beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen oder bei der Schweiz. Normen-Vereinigung (SNV), 8400 Winterthur (www.snv.ch)
+bezogen werden.
 
 5
 
 941.210.3
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 –
 
@@ -441,7 +444,7 @@ Fehlergrenzen durch die Pumpe kompensiert werden.
 
 941.210.3
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 2
 (Art. 6)
@@ -536,7 +539,7 @@ Diese Sensoren tragen als Zeichen der Justierung eine Markierung der Fachperson,
 
 941.210.3
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 3
 (Art. 7)
@@ -546,7 +549,7 @@ für Holzfeuerungen
 A
 
 Massgebende Normen
-Sofern keine spezifischen Anforderungen vermerkt sind, gelten die Anforderungen nach den Normen SN EN 50379-1:20048 und SN EN 50379-2:20049.
+Sofern keine spezifischen Anforderungen vermerkt sind, gelten die Anforderungen nach den Normen SN EN 50379-1:200410 und SN EN 503792:200411.
 
 B
 
@@ -580,9 +583,9 @@ anzugeben:
 
 2.1
 
-8
+10
 
-9
+11
 
 10
 
@@ -594,11 +597,11 @@ Für die klimatischen, mechanischen und elektromagnetischen Einflussgrössen:
 
 SN EN 50379-1:2004, Anforderungen an tragbare elektrische Geräte zur Messung von
 Verbrennungsparametern von Heizungsanlagen. Teil 1: Allgemeine Anforderungen und
-Prüfverfahren. Die Norm kann kostenlos eingesehen werden beim Bundesamt für Metrologie, 3003 Bern oder bezogen werden bei der Schweiz Normenvereinigung (SNV), 8400
-Winterthur, www.snv
+Prüfverfahren. Die Norm kann beim Eidgenössischen Institut für Metrologie, 3003 Bern
+kostenlos eingesehen oder bei der Schweiz. Normen-Vereinigung (SNV), 8400 Winterthur (www.snv.ch) bezogen werden.
 SN EN 50379-2:2004, Anforderungen an tragbare elektrische Geräte zur Messung von
-Verbrennungsparametern von Heizungsanlagen. Teil 2: Anforderungen an das Betriebsverhalten von Geräten für den Einsatz bei gesetzlich geregelten Messungen und Beurteilungen. Die Norm kann kostenlos eingesehen werden beim Bundesamt für Metrologie,
-3003 Bern oder bezogen werden bei der Schweiz Normenvereinigung (SNV), 8400 Winterthur, www.snv
+Verbrennungsparametern von Heizungsanlagen. Teil 2: Anforderungen an das Betriebsverhalten von Geräten für den Einsatz bei gesetzlich geregelten Messungen und Beurteilungen. Die Norm kann beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen oder bei der Schweiz. Normen-Vereinigung (SNV), 8400 Winterthur
+(www.snv.ch) bezogen werden.
 
 941.210.3
 
@@ -641,7 +644,7 @@ Die Eigenschaften der Abgasmessmittel dürfen durch zusätzliche Messmodule nich
 
 4.2
 
-Die in der Norm SN EN 50379-1:200410 vermerkten Ansprechzeiten gelten
+Die in der Norm SN EN 50379-1:200412 vermerkten Ansprechzeiten gelten
 für sprunghafte positive und negative Änderungen der Volumenkonzentration.
 
 4.3
@@ -664,18 +667,18 @@ ohne dass dadurch die Messwerte beeinflusst werden.
 
 Im Anschluss an eine Messung und vor jeder Abschaltung müssen die Sensoren ausreichend mit Frischluft gespült werden.
 
-10
+12
 
 SN EN 50379-1:2004, Anforderungen an tragbare elektrische Geräte zur Messung von
 Verbrennungsparametern von Heizungsanlagen. Teil 1: Allgemeine Anforderungen und
-Prüfverfahren. Die Norm kann kostenlos eingesehen werden beim Bundesamt für Metrologie, 3003 Bern oder bezogen werden bei der Schweiz Normenvereinigung (SNV), 8400
-Winterthur, www.snv
+Prüfverfahren. Die Norm kann beim Eidgenössischen Institut für Metrologie, 3003 Bern
+kostenlos eingesehen oder bei der Schweiz. Normen-Vereinigung (SNV), 8400 Winterthur (www.snv.ch) bezogen werden.
 
 11
 
 941.210.3
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 4
 (Art. 9)
@@ -758,4 +761,4 @@ die zur Sicherung der Messmittel ermächtigt ist.
 
 14
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
