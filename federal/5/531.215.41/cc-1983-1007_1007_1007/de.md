@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Verordnung vom 6. Juli 1983 über die Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,12 @@ von flüssigen Treib- und Brennstoffen
 
 531.215.41
 
-vom 6. Juli 1983 (Stand am 1. Januar 2012)
+vom 6. Juli 1983 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 27, 52 und 55 des Landesversorgungsgesetzes1
-sowie auf die Artikel 42 Absatz 3 und 71 Absatz 1 des Zollgesetzes2 (ZG),
+sowie auf die Artikel 42 Absatz 3 und 71 Absatz 1 des Zollgesetzes vom
+1. Oktober 19252 (ZG),
 verordnet:
 Art. 1
 
@@ -84,7 +85,10 @@ AS 1983 1007
 1
 SR 531
 2
-SR 631.0
+[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
+7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248
+Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411
+Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
 3
 Siehe SR 632.10 Anhang
 
@@ -124,6 +128,9 @@ ex
 1910
 2010
 3010
+4110
+4210
+4310
 
 2
 
@@ -183,14 +190,14 @@ Cyclische Kohlenwasserstoffe:
 – – andere alicyclische
 – – Benzol
 – – Toluol
+– – o-Xylol
+– – m-Xylol
+– – p–Xylol
 
 Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen
 
 Tarifnummer3
 
-4110
-4210
-4310
 4410
 6010
 7010
@@ -233,9 +240,6 @@ ex
 
 Warenbezeichnung
 
-– – o-Xylol
-– – m-Xylol
-– – p–Xylol
 – – Xylol-Isomerengemische
 – – Ethylbenzol
 – – Cumol
@@ -320,10 +324,10 @@ Art. 2
 Bewilligungsverfahren
 
 1 Es werden Einzelbewilligungen erteilt.
-2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann nach Anhören des
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)6
+kann nach Anhören des Eidgenössischen Finanzdepartementes (EFD) anordnen, dass
+die Bewilligungen nach dem Generallizenzverfahren erteilt werden.
 
-Eidgenössischen Finanzdepartementes (EFD) anordnen, dass die Bewilligungen nach
-dem Generallizenzverfahren erteilt werden.
 Art. 3
 
 Bedingungen für die Bewilligungserteilung
@@ -336,19 +340,21 @@ schluss und der Erfüllung eines Vertrages abhängig gemacht, worin sich der Imp
 zelbewilligungen oder Generallizenzen erteilt werden, wenn sich der Importeur
 durch Unterzeichnung einer Verpflichtung bereit erklärt, die gleichen finanziellen
 Leistungen zu erbringen, wie sie sich aus dem Pflichtlagervertrag ergeben würden.
-
 4
 
 5
+6
 
 4
 
 Fassung gemäss Ziff. I der V vom 30. Nov. 1987 (AS 1987 2338). Bereinigt gemäss Art. 3
-Ziff. 5 der V vom 25. Okt. 1995 (AS 1995 4932), Anhang Ziff. 6 der V vom
-3. Juli 2001 (AS 2001 2091), Anhang 4 Ziff. II 4 der V vom 28. Juni 2006
-(AS 2006 2995) und Anhang 3 Ziff. 5 der V vom 22. Juni 2011 über die Änderung des
-Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 975).
-Aufgehoben durch Ziff. I der V vom 30. Nov. 1987 (AS 1987 2338).
+Ziff. 5 der V vom 25. Okt. 1995 (AS 1995 4932), Anhang Ziff. 6 der V vom 3. Juli 2001
+(AS 2001 2091), Anhang 4 Ziff. II 4 der V vom 28. Juni 2006 (AS 2006 2995) und Anhang 3 Ziff. 5 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit
+1. Jan. 2012 (AS 2011 975).
+Aufgehoben durch Ziff. I der V vom 30. Nov. 1987, mit Wirkung seit 1. Jan. 1988
+(AS 1987 2338).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Pflichtlagerhaltung von flüssigen Treib- und Brennstoffen
 
@@ -361,13 +367,13 @@ Generallizenzen
 
 Das Bundesamt kann von sich aus oder auf Antrag der Carbura Einzelbewilligungen
 oder Generallizenzen entziehen oder verweigern, wenn der Importeur die an die
-Bewilligung oder Generallizenz geknüpften Bedingungen betreffend Pflichtlagerhaltung6 oder die Verpflichtungen im Zusammenhang mit der Befreiung von der
+Bewilligung oder Generallizenz geknüpften Bedingungen betreffend Pflichtlagerhaltung7 oder die Verpflichtungen im Zusammenhang mit der Befreiung von der
 Lagerhaltungspflicht verletzt oder nicht erfüllt.
 Art. 5
 
 Ausmass und Qualität der Pflichtlager
 
-Das EVD bestimmt nach Anhören der beteiligten Wirtschaftskreise:
+Das WBF bestimmt nach Anhören der beteiligten Wirtschaftskreise:
 a.
 
 die Waren, die gelagert werden müssen;
@@ -387,51 +393,52 @@ Art. 7
 
 Meldepflicht
 
-1 Der Pflichtlagerhalter muss periodisch, entsprechend den Weisungen des EVD,
+1 Der Pflichtlagerhalter muss periodisch, entsprechend den Weisungen des WBF,
 
 seine gesamten Lagerbestände (Pflichtlager und freiwillig angelegte Vorräte) an den
 in Artikel 1 aufgeführten Waren melden.
 2 Die Erdölraffinerien müssen, entsprechend den Weisungen der Carbura, die Wa-
 
-renmengen je Abnehmer monatlich melden.7
-Art. 88
-Art. 9
+renmengen je Abnehmer monatlich melden.8
+Art. 89
 
-Schlussbestimmungen
-
-1 Das EVD und das EFD werden mit dem Vollzug beauftragt.
-2 Es werden aufgehoben:
-
-1.
-
-6
 7
 8
 9
 
-der Bundesratsbeschluss vom 7. Juli 19619 über die Vorratsanhaltung an
-flüssigen Treib- und Brennstoffen;
-
 AS 1983 1180
 Eingefügt durch Anhang Ziff. 3 der Mineralölsteuerverordnung vom 20. Nov. 1996,
-in Kraft seit 1. Januar 1997 (AS 1996 3393).
-Aufgehoben durch Anhang Ziff. 3 der Mineralölsteuerverordnung vom 20. Nov. 1996
-(AS 1996 3393)
-[AS 1961 542, 1974 2011]
+in Kraft seit 1. Jan. 1997 (AS 1996 3393).
+Aufgehoben durch Anhang Ziff. 3 der Mineralölsteuerverordnung vom 20. Nov. 1996,
+mit Wirkung seit 1. Jan. 1997 (AS 1996 3393).
 
 5
 
 531.215.41
+Art. 9
+
+Wirtschaftliche Verteidigung
+
+Schlussbestimmungen
+
+1 Das WBF und das EFD werden mit dem Vollzug beauftragt.
+2 Es werden aufgehoben:
+
+1.
+
+der Bundesratsbeschluss vom 7. Juli 196110 über die Vorratsanhaltung an
+flüssigen Treib- und Brennstoffen;
+
 2.
 
-der Bundesratsbeschluss vom 8. Februar 195710 betreffend zinsfreie Privatlagerung von Treibstoff-Pflichtvorräten.
+der Bundesratsbeschluss vom 8. Februar 195711 betreffend zinsfreie Privatlagerung von Treibstoff-Pflichtvorräten.
 
 3 Diese Verordnung tritt am 1. September 1983 in Kraft.
 
 10
+11
 
 6
 
-Wirtschaftliche Verteidigung
-
+[AS 1961 542, 1974 2011]
 [AS 1957 136]

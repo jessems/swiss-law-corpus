@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ obbligatorie di carburanti e combustibili liquidi
 
 531.215.41
 
-del 6 luglio 1983 (Stato 1° gennaio 2012)
+del 6 luglio 1983 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52 e 55 della legge dell’8 ottobre 19821
 sull’approvvigionamento del Paese (LAP);
-visti gli articoli 42 capoverso 3 e 71 capoverso 1 della legge federale sulle dogane2 (LD),
+visti gli articoli 42 capoverso 3 e 71 capoverso 1 della legge federale del 1° ottobre 19252
+sulle dogane (LD),
 ordina:
 Art. 1
 
@@ -53,9 +54,6 @@ ex
 9990
 2709.
 
-0010
-0090
-
 Designazione della merce
 
 Oli ed altri prodotti provenienti dalla distillazione dei catrami di
@@ -79,16 +77,18 @@ secondo il metodo ASTM D 86
 – – oli di creosoto
 – – altri
 Oli greggi di petrolio o di minerali bituminosi:
-– destinati a essere utilizzati come carburante
-– altri
 
 RU 1983 1007
 1
 RS 531
 2
-RS 631.0
+[CS 6 475; RU 1956 639, 1959 1400 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
+1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997
+2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n.
+II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005
+sulle dogane (RS 631.0).
 3
-RS 632.10, all.
+RS 632.10, allegato
 
 1
 
@@ -96,6 +96,8 @@ RS 632.10, all.
 
 Voce di tariffa
 
+0010
+0090
 2710.
 
 1211
@@ -130,8 +132,6 @@ ex
 4210
 4310
 4410
-6010
-7010
 
 2
 
@@ -139,6 +139,8 @@ Difesa economica
 
 Designazione della merce
 
+– destinati a essere utilizzati come carburante
+– altri
 Oli di petrolio o di minerali bituminosi, diversi dagli oli greggi;
 preparazioni non nominate né comprese altrove, contenenti in peso
 70 % o più di oli di petrolio o di minerali bituminosi e delle quali
@@ -192,13 +194,13 @@ Idrocarburi ciclici:
 – – m-xilene
 – – p-xilene
 – – miscele di isomeri dello xilene
-– – etilbenzene
-– – cumene
 
 Costituzione di scorte obbligatorie di carburanti e combustibili liquidi
 
 Voce di tariffa
 
+6010
+7010
 2902. 9010
 2905.
 1110
@@ -240,6 +242,8 @@ ex
 
 Designazione della merce
 
+– – etilbenzene
+– – cumene
 – – altri
 Alcoli aciclici e loro derivati alogenati, solfonati, nitrati o nitrosi:
 – destinati a essere utilizzati come carburante
@@ -324,10 +328,10 @@ Art. 2
 Procedura
 
 1 Sono rilasciati permessi individuali.
-2 Udito
+2 Udito il Dipartimento federale delle finanze (DFF), il Dipartimento Dipartimento
 
-il Dipartimento federale delle finanze (DFF), il Dipartimento federale
-dell’economia (DFE)6 può disporre che i permessi siano rilasciati giusta la procedura della licenza generale.
+federale dell’economia, della formazione e della ricerca (DEFR)6 può disporre che i
+permessi siano rilasciati giusta la procedura della licenza generale.
 Art. 3
 
 Condizioni per il rilascio del permesso
@@ -363,9 +367,10 @@ n. 5 dell’O del 25 ott. 1995 (RU 1995 4932), dal n. 6 dell’all. all’O del 
 (RU 2001 2091), dal n. II 4 dell’all. 4 all’O del 28 giu. 2006 (RU 2006 2995) e dal n. 5
 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore
 dal 1° gen. 2012 (RU 2011 3331).
-Abrogato dal n. I dell’O del 30 nov. 1987 (RU 1987 2338).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è
-tenuto conto in tutto il presente testo.
+Abrogato dal n. I dell’O del 30 nov. 1987, con effetto dal 1° gen. 1988 (RU 1987 2338).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 Costituzione di scorte obbligatorie di carburanti e combustibili liquidi
 
@@ -375,7 +380,7 @@ Art. 5
 
 Volume e qualità delle scorte obbligatorie
 
-Udite le cerchie economiche interessate, il DFE determina:
+Udite le cerchie economiche interessate, il DEFR determina:
 a.
 
 le merci che devono essere immagazzinate;
@@ -397,7 +402,7 @@ Annuncio obbligatorio
 1 Il depositario della scorta obbligatoria deve indicare periodicamente la quantità
 
 complessiva delle sue scorte (sia volontarie sia obbligatorie) di merci menzionate
-nell’articolo 1, conformemente alle istruzioni del DFE.
+nell’articolo 1, conformemente alle istruzioni del DEFR.
 2 Le raffinerie notificano mensilmente le quantità di merci per acquirente, secondo le
 
 istruzioni della CARBURA.7
@@ -406,7 +411,7 @@ Art. 9
 
 Disposizioni finali
 
-1 Il DFE e il DFF sono incaricati dell’esecuzione.
+1 Il DEFR e il DFF sono incaricati dell’esecuzione.
 2 Sono abrogati:
 
 1.
@@ -427,7 +432,7 @@ il decreto del Consiglio federale dell’8 febbraio 195710 concernente il deposi
 Introdotto dal n. 3 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli oli
 minerali, in vigore dal 1° gen. 1997 (RU 1996 3393).
 Abrogato dal n. 3 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli oli
-minerali (RU 1996 3393).
+minerali, con effetto dal 1° gen. 1997 (RU 1996 3393).
 [RU 1961 564, 1974 2011]
 [RU 1957 146]
 
