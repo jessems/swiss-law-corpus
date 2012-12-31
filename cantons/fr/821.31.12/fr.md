@@ -3,241 +3,150 @@ jurisdiction: "FR"
 number: "821.31.12"
 title: "Verordnung über das Personal für die Schlachttier- und Fleischhygieneuntersuchungen"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/30369/fr"
+version: "2013-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.31.12/versions/7439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6316"
-format: "pdf"
+format: "lexwork"
 ---
 
 821.31.12
-Ordonnance
-du 1er juillet 2008
 
-concernant le personnel du contrôle de l’abattage des
-animaux et de l’hygiène des viandes
+Ordonnance concernant le personnel du contrôle de l'abattage des animaux et de l'hygiène des viandes
 
-Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 13 juin 2007 sur la sécurité alimentaire ;
-Vu la loi du 17 octobre 2001 sur le personnel de l’Etat (LPers) ;
-Vu le règlement du 17 décembre 2002 du personnel de l’Etat (RPers) ;
-Vu le règlement du 7 janvier 1986 sur l’horaire du personnel de l’Etat ;
-Considérant :
-Les conditions de travail particulières du personnel étatique au sein
-d’entreprises privées soumises à des contraintes commerciales exigent que
-soient édictées des normes spéciales pour la gestion de ce personnel. Ces
-dispositions dérogent, au besoin, au RPers et au règlement sur l’horaire du
-personnel de l’Etat.
-Sur la proposition de la Direction des institutions, de l’agriculture et des
-forêts,
+du 01.07.2008 (version entrée en vigueur le 01.01.2013)
 
-Arrête :
-CHAPITRE PREMIER
-Dispositions générales
-Art. 1
-Objet et champ d’application
-1 La présente ordonnance fixe les règles de gestion et les dispositions
-spéciales relatives aux droits et obligations des collaborateurs et
-collaboratrices affectés au contrôle de l’abattage des animaux et des
-viandes et faisant partie du personnel du Service vétérinaire (ci-après : le
-Service).
-2 Elle s’applique aux personnes exerçant les fonctions de vétérinaire
-officiel-le et d’auxiliaire officiel-le rattachées aux abattoirs de Marmy SA,
-à Estavayer-le-Lac, et de Micarna SA, à Courtepin (ci-après : les abattoirs).
-1
+Le Conseil d'Etat du canton de Fribourg
 
-Hygiène des viandes, personnel de contrôle – O
+Vu la loi du 13 juin 2007 sur la sécurité alimentaire;
 
-821.31.12
+Vu la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
 
-3
+Vu le règlement du 17 décembre 2002 du personnel de l'Etat (RPers);
 
-Pour le personnel de l’Etat rattaché exceptionnellement à d’autres
-abattoirs, la présente ordonnance s’applique dans la mesure compatible
-avec les spécificités des entreprises concernées. Les dérogations
-éventuellement nécessaires sont décidées par la Direction des institutions,
-de l’agriculture et des forêts.
-Art. 2
+Vu le règlement du 7 janvier 1986 sur l'horaire du personnel de l'Etat;
 
-Subordination
+Considérant:
 
-1 Les auxiliaires et les vétérinaires officiels sont rattachés aux abattoirs
+Les conditions de travail particulières du personnel étatique au sein d'entreprises privées soumises à des contraintes commerciales exigent que soient édictées des normes spéciales pour la gestion de ce personnel. Ces dispositions dérogent, au besoin, au RPers et au règlement sur l'horaire du personnel de l'Etat.
 
-visés à l’article 1 al. 2 et sont placés sous l’autorité du ou de la vétérinaire
-officiel-le responsable du contrôle d’abattage des animaux et de l’hygiène
-des viandes dans ces abattoirs (ci-après : le vétérinaire-chef de site).
-2 En cas de besoin et afin que l’organisation des contrôles d’abattage
-d’animaux et de l’hygiène des viandes sur le plan cantonal soit facilitée,
-chaque collaborateur ou chaque collaboratrice peut être appelé-e par le
-vétérinaire-chef de site ou par le Service à exercer ses fonctions dans un
-autre abattoir ou à accomplir d’autres activités au sein du Service. Pour ces
-activités, le collaborateur ou la collaboratrice est placé-e sous l’autorité
-compétente responsable desdites activités.
-3 Les coûts des activités selon l’alinéa 2 sont imputés respectivement à
-l’abattoir concerné ou au Service.
-Art. 3
+Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
-Relations avec les abattoirs
+Arrête:
 
-1
+# 1 Dispositions générales
 
-D’une manière générale, les relations entre l’Etat et la direction des
-abattoirs sont gérées par le ou la vétérinaire cantonal-e, les compétences
-légales relevant de la Direction des institutions, de l’agriculture et des
-forêts étant réservées.
-2 Les questions d’ordre technique et organisationnel ainsi que la conduite
-du personnel sont réglées directement par les vétérinaires-chefs de site.
-Dans la mesure du possible, ceux-ci prennent en compte les exigences
-particulières liées au fonctionnement des abattoirs.
-Art. 4
+###### Art. 1 Objet et champ d'application
 
-Application des réglementations des abattoirs
+<sup>1</sup> La présente ordonnance fixe les règles de gestion et les dispositions spéciales relatives aux droits et obligations des collaborateurs et collaboratrices affectés au contrôle de l'abattage des animaux et des viandes et faisant partie du personnel du Service de la sécurité alimentaire et des affaires vétérinaires, par le ou la vétérinaire cantonal-e (ci-après: le Service).
 
-1 Le personnel se conforme à la réglementation ou aux directives de gestion
+<sup>2</sup> Elle s'applique aux personnes exerçant les fonctions de vétérinaire officiel-le et d'auxiliaire officiel-le rattachées aux abattoirs de Marmy SA, à Estavayer-le-Lac, et de Micarna SA, à Courtepin (ci-après: les abattoirs).
 
-des abattoirs, notamment au règlement de l’entreprise, dans la mesure où
-ces dispositions ne sont pas contraires à la législation cantonale et qu’elles
-ne se heurtent pas à l’exécution de sa mission.
-2 Sont en particulier applicables les dispositions en matière d’hygiène, de
-sécurité, de protection de la santé, de protection personnelle, de premiers
-secours, de comportement et d’ordre au sein de l’entreprise.
-3 Les vétérinaires-chefs de site sont chargés d’informer le personnel sur la
-réglementation des abattoirs.
-2
+<sup>3</sup> Pour le personnel de l'Etat rattaché exceptionnellement à d'autres abattoirs, la présente ordonnance s'applique dans la mesure compatible avec les spécificités des entreprises concernées. Les dérogations éventuellement nécessaires sont décidées par la Direction des institutions, de l'agriculture et des forêts.
 
-Hygiène des viandes, personnel de contrôle – O
+###### Art. 2 Subordination
 
-Art. 5
+<sup>1</sup> Les auxiliaires et les vétérinaires officiels sont rattachés aux abattoirs visés à l'article 1 al. 2 et sont placés sous l'autorité du ou de la vétérinaire officiel-le responsable du contrôle d'abattage des animaux et de l'hygiène des viandes dans ces abattoirs (ci-après: le vétérinaire-chef de site).
 
-821.31.12
+<sup>2</sup> En cas de besoin et afin que l'organisation des contrôles d'abattage d'animaux et de l'hygiène des viandes sur le plan cantonal soit facilitée, chaque collaborateur ou chaque collaboratrice peut être appelé-e par le vétérinaire-chef de site ou par le Service à exercer ses fonctions dans un autre abattoir ou à accomplir d'autres activités au sein du Service. Pour ces activités, le collaborateur ou la collaboratrice est placé-e sous l'autorité compétente responsable desdites activités.
 
-Activités annexes
+<sup>3</sup> Les coûts des activités selon l'alinéa 2 sont imputés respectivement à l'abattoir concerné ou au Service.
 
-1 A la demande des abattoirs et avec l’accord du Service, le personnel de
+###### Art. 3 Relations avec les abattoirs
 
-contrôle peut accomplir des activités complémentaires de contrôle que les
-abattoirs ont mises en place en vue d’améliorer la qualité et l’hygiène de
-leur production.
-2 Les coûts y relatifs sont mis à la charge des abattoirs.
-CHAPITRE 2
-Temps de travail
-Art. 6
+<sup>1</sup> D'une manière générale, les relations entre l'Etat et la direction des abattoirs sont gérées par le ou la vétérinaire cantonal-e, les compétences légales relevant de la Direction des institutions, de l'agriculture et des forêts étant réservées.
 
-Horaire
+<sup>2</sup> Les questions d'ordre technique et organisationnel ainsi que la conduite du personnel sont réglées directement par les vétérinaires-chefs de site. Dans la mesure du possible, ceux-ci prennent en compte les exigences particulières liées au fonctionnement des abattoirs.
 
-1 L’horaire de travail est fixé par le vétérinaire-chef de site, en fonction de
+###### Art. 4 Application des réglementations des abattoirs
 
-l’activité des entreprises.
-2 Il est communiqué au plus tard le jeudi soir pour la semaine suivante.
-3 Les situations spéciales, notamment les cas d’urgence, sont réservées.
+<sup>1</sup> Le personnel se conforme à la réglementation ou aux directives de gestion des abattoirs, notamment au règlement de l'entreprise, dans la mesure où ces dispositions ne sont pas contraires à la législation cantonale et qu'elles ne se heurtent pas à l'exécution de sa mission.
 
-Art. 7
+<sup>2</sup> Sont en particulier applicables les dispositions en matière d'hygiène, de sécurité, de protection de la santé, de protection personnelle, de premiers secours, de comportement et d'ordre au sein de l'entreprise.
 
-Jours chômés
+<sup>3</sup> Les vétérinaires-chefs de site sont chargés d'informer le personnel sur la réglementation des abattoirs.
 
-1 Les collaborateurs et collaboratrices peuvent être tenus d’accomplir une
+###### Art. 5 Activités annexes
 
-partie de leur horaire de travail durant les jours chômés.
-2 La direction des abattoirs annonce au plus tard un mois à l’avance les
+<sup>1</sup> A la demande des abattoirs et avec l'accord du Service, le personnel de contrôle peut accomplir des activités complémentaires de contrôle que les abattoirs ont mises en place en vue d'améliorer la qualité et l'hygiène de leur production.
 
-jours chômés durant lesquels les entreprises seront en activité.
-Art. 8
+<sup>2</sup> Les coûts y relatifs sont mis à la charge des abattoirs.
 
-Enregistrement du temps de travail
+# 2 Temps de travail
 
-1 Le temps de travail du personnel est saisi selon le système de timbrage,
+###### Art. 6 Horaire
 
-avec les appareils des abattoirs.
-2 A la fin de chaque mois, les abattoirs fournissent les données au Service.
+<sup>1</sup> L'horaire de travail est fixé par le vétérinaire-chef de site, en fonction de l'activité des entreprises.
 
-Art. 9
+<sup>2</sup> Il est communiqué au plus tard le jeudi soir pour la semaine suivante.
 
-Calcul du temps de travail
+<sup>3</sup> Les situations spéciales, notamment les cas d'urgence, sont réservées.
 
-1 Pour le calcul du temps de travail et en complément de l’article 6 al. 1 let.
+###### Art. 7 Jours chômés
 
-a du règlement du 7 janvier 1986 sur l’horaire du personnel de l’Etat,
-comptent comme temps de travail :
-a) les heures enregistrées selon l’article 8 ci-dessus, auxquelles est ajouté
-le temps nécessaire au déplacement du personnel à l’intérieur de
-l’abattoir et au changement d’habits, selon les directives du Service. Le
-temps ajouté aux heures enregistrées ne peut toutefois pas dépasser
-vingt minutes par jour ;
-b) les pauses imposées par les entreprises, sous réserve de l’alinéa 2.
+<sup>1</sup> Les collaborateurs et collaboratrices peuvent être tenus d'accomplir une partie de leur horaire de travail durant les jours chômés.
 
-3
+<sup>2</sup> La direction des abattoirs annonce au plus tard un mois à l'avance les jours chômés durant lesquels les entreprises seront en activité.
 
-Hygiène des viandes, personnel de contrôle – O
+###### Art. 8 Enregistrement du temps de travail
 
-821.31.12
+<sup>1</sup> Le temps de travail du personnel est saisi selon le système de timbrage, avec les appareils des abattoirs.
 
-2 Les pauses réservées aux repas du matin et du soir (trente minutes chacun)
+<sup>2</sup> A la fin de chaque mois, les abattoirs fournissent les données au Service.
 
-et de midi (quarante-cinq minutes) sont décomptées du temps de travail.
-Art. 10
+###### Art. 9 Calcul du temps de travail
 
-Répartition du temps de travail
+<sup>1</sup> Pour le calcul du temps de travail et en complément de l'article 6 al. 1 let. a du règlement du 7 janvier 1986 sur l'horaire du personnel de l'Etat, comptent comme temps de travail:
 
-1 Le temps de travail dû par chaque collaborateur ou chaque collaboratrice
+- a) les heures enregistrées selon l'article 8 ci-dessus, auxquelles est ajouté le temps nécessaire au déplacement du personnel à l'intérieur de l'abattoir et au changement d'habits, selon les directives du Service. Le temps ajouté aux heures enregistrées ne peut toutefois pas dépasser vingt minutes par jour;
+- b) les pauses imposées par les entreprises, sous réserve de l'alinéa 2.
 
-selon son contrat de travail est réparti sur l’année civile.
-2 Le vétérinaire-chef de site établit un décompte intermédiaire à l’intention
+<sup>2</sup> Les pauses réservées aux repas du matin et du soir (trente minutes chacun) et de midi (quarante-cinq minutes) sont décomptées du temps de travail.
 
-du ou de la vétérinaire cantonal-e qu'il informe, au besoin, des mesures
-prises en vue de respecter le temps de travail convenu.
-3 La différence entre la durée effective et la durée de travail contractuelle
-est, en principe, reportée sur l’année suivante à raison d’un quart de la
-durée contractuelle annuelle. En cas de différence supérieure au quart
-précité, les mesures suivantes sont adoptées :
-a) lorsque la différence est négative sans que le collaborateur ou la
-collaboratrice en soit responsable, la part dépassant le quart est payée
-en tant que temps de travail ;
-b) lorsque la différence est positive et que le travail effectué a été
-nécessité par les besoins du service, elle peut être payée sous forme
-d’heures supplémentaires ou, si l’organisation du travail le justifie,
-reportée partiellement ou totalement sur l’année suivante.
-4 Lorsque l’application des principes fixés à l’alinéa 3 entraîne des
-difficultés importantes d’organisation, des dérogations peuvent être
-décidées par la Direction des institutions, de l’agriculture et des forêts, sur
-le préavis du ou de la vétérinaire cantonal-e.
-CHAPITRE 3
-Indemnités
-Art. 11
-1 Le personnel est mis au bénéfice des indemnités suivantes :
+###### Art. 10 Répartition du temps de travail
 
-Fr.
+<sup>1</sup> Le temps de travail dû par chaque collaborateur ou chaque collaboratrice selon son contrat de travail est réparti sur l'année civile.
 
-a) Indemnités pour disponibilité hors service et horaire
-irrégulier, par mois et proportionnellement au temps
-d’activité
-b) Indemnité de subsistance
-– pour le repas principal pris sur le lieu de travail, si
-l’horaire de travail de l’entreprise impose une pause
-inférieure à trois quarts d’heure
+<sup>2</sup> Le vétérinaire-chef de site établit un décompte intermédiaire à l'intention du ou de la vétérinaire cantonal-e qu'il informe, au besoin, des mesures prises en vue de respecter le temps de travail convenu.
 
-110.–
+<sup>3</sup> La différence entre la durée effective et la durée de travail contractuelle est, en principe, reportée sur l'année suivante à raison d'un quart de la durée contractuelle annuelle. En cas de différence supérieure au quart précité, les mesures suivantes sont adoptées:
 
-15.–
+- a) lorsque la différence est négative sans que le collaborateur ou la collaboratrice en soit responsable, la part dépassant le quart est payée en tant que temps de travail;
+- b) lorsque la différence est positive et que le travail effectué a été nécessité par les besoins du service, elle peut être payée sous forme d'heures supplémentaires ou, si l'organisation du travail le justifie, reportée partiellement ou totalement sur l'année suivante.
 
-4
+<sup>4</sup> Lorsque l'application des principes fixés à l'alinéa 3 entraîne des difficultés importantes d'organisation, des dérogations peuvent être décidées par la Direction des institutions, de l'agriculture et des forêts, sur le préavis du ou de la vétérinaire cantonal-e.
 
-Hygiène des viandes, personnel de contrôle – O
+# 3 Indemnités
 
-821.31.12
+###### Art. 11
 
-–
+<sup>1</sup> Le personnel est mis au bénéfice des indemnités suivantes:
 
-pour le repas du matin lorsque l’activité a débuté
-avant 6 heures sur le lieu de travail
-10.–
-– pour le repas du soir lorsque l’activité dure au-delà
-de 19 heures
-10.–
-2 Le déplacement sur un autre site d’abattoir que celui auquel est rattaché-e
-le collaborateur ou la collaboratrice est considéré comme déplacement de
-service.
-CHAPITRE 4
-Entrée en vigueur
-Art. 12
-Cette ordonnance entre en vigueur avec effet rétroactif au 1er janvier 2008.
+- a) Indemnités pour disponibilité hors service et horaire irrégulier, par mois et proportionnellement au temps d'activité:
+- b) Indemnité de subsistance:
+  -  pour le repas principal pris sur le lieu de travail, si l'horaire de travail de l'entreprise impose une pause inférieure à trois quarts d'heure:
+  -  pour le repas du matin lorsque l'activité a débuté avant 6 heures sur le lieu de travail:
+  -  pour le repas du soir lorsque l'activité dure au-delà de 19 heures:
 
-5
+<sup>2</sup> Le déplacement sur un autre site d'abattoir que celui auquel est rattaché-e le collaborateur ou la collaboratrice est considéré comme déplacement de service.
+
+# 4 Entrée en vigueur
+
+###### Art. 12
+
+<sup>1</sup> Cette ordonnance entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2008.
+
+2008_076
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 01.07.2008 | Acte | acte de base | 01.01.2008 | 2008_076 |
+| 03.12.2012 | Art. 1 | modifié | 01.01.2013 | 2012_115 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 01.07.2008 | 01.01.2008 | 2008_076 |
+| Art. 1 | modifié | 03.12.2012 | 01.01.2013 | 2012_115 |
