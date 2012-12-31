@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.110"
 title: "Gesundheitsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83804/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16971"
 format: "pdf-layout"
 ---
@@ -376,21 +376,23 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte, Z
 
 <sup>3</sup> Unheilbar kranke und sterbende Menschen haben Anspruch auf eine angepasste Betreuung sowie auf Linderung ihrer Leiden und Schmerzen nach den Grundsätzen der Palliativmedizin und -pflege.
 
-###### § 39 2. Selbstbestimmung Grundsatz a)
+###### § 39[^16] 2. Selbstbestimmung – a) Grundsatz
 
-<sup>1</sup> Sämtliche medizinischen und pflegerischen Massnahmen bedürfen der Zustimmung der Patientin oder des Patienten, bei Urteilsunfähigen der gesetzlichen Vertretung.
+<sup>1</sup> Sämtliche medizinischen und pflegerischen Massnahmen bedürfen der Zustimmung der Patientin oder des Patienten.
 
-<sup>2</sup> Bei Urteilsunfähigen, die keine gesetzliche Vertretung haben oder von deren gesetzlichen Vertretung die Zustimmung nicht zeitgerecht eingeholt werden kann, wird die Zustimmung zu den nach anerkannten Berufsregeln indizierten Massnahmen vermutet.
+<sup>2</sup> Die Vertretung von urteilsunfähigen Personen bei medizinischen Massnahmen richtet sich nach Art. 377 ff. ZGB.
 
-<sup>3</sup> Patientenverfügungen sind im Rahmen der Rechtsordnung zu beachten. Der Regierungsrat kann darüber nähere Bestimmungen erlassen, insbesondere über die Gültigkeit der Patientenverfügungen sowie die Informations- und Anhörungsrechte im Falle einer Urteilsunfähigkeit.
+<sup>3</sup> Für den Gegenstand, die Errichtung und die Wirkungen von Patientenverfügungen gelten die Bestimmungen von Art. 370 ff. ZGB.
 
-###### § 40 b) Ausnahme
+###### § 40[^17] b) Ausnahme
 
 <sup>1</sup> Zwangsmassnahmen wie physischer Zwang, Fixation, Isolation und Zwangsmedikation dürfen nur angeordnet werden, um eine unmittelbare schwere Gefährdung des Lebens oder der Gesundheit der Patientin, des Patienten oder Dritter abzuwenden oder eine schwerwiegende akute Störung des Zusammenlebens zu beseitigen.
 
 <sup>2</sup> Die Anordnung von Zwangsmassnahmen ist Ärztinnen und Ärzten vorbehalten; ausnahmsweise dürfen Fixation oder Isolation auch durch die für den Pflegedienst verantwortliche Person angeordnet werden.
 
 <sup>3</sup> Zwangsmassnahmen dürfen solange angewandt werden, als die Notsituation andauert oder deren Wiedereintritt mit hoher Wahrscheinlichkeit zu erwarten ist. Sie sind in der Krankengeschichte detailliert festzuhalten.
+
+<sup>4</sup> Für Zwangsmassnahmen gegenüber Personen, die fürsorgerisch untergebracht worden sind, gelten Art. 433 ff. ZGB.
 
 ###### § 41 c) Rechtsschutz
 
@@ -406,11 +408,11 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte, Z
 
 <sup>3</sup> Vorbehalten bleiben die gesetzlichen Auskunftspflichten.
 
-###### § 43 4. Einsicht in die Krankengeschichte
+###### § 43[^18] 4. Einsicht in die Krankengeschichte
 
 <sup>1</sup> Die Patientin oder der Patient kann Einsicht in die Krankengeschichte und die dazu gehörenden Unterlagen nehmen oder Kopien davon verlangen.
 
-<sup>2</sup> Dieses Recht steht bei unmündigen oder entmündigten Personen auch der gesetzlichen Vertretung zu, soweit urteilsfähige Patientinnen oder Patienten dem nicht widersprechen.
+<sup>2</sup> Dieses Recht steht bei minderjährigen oder unter umfassender Beistandschaft stehenden Personen auch der gesetzlichen Vertretung zu, soweit urteilsfähige Patientinnen oder Patienten dem nicht widersprechen. Ebenso steht dieses Recht der mit einem Vorsorgeauftrag oder einer Patientenverfügung beauftragten Person zu.
 
 <sup>3</sup> Nicht dem Einsichtsrecht unterliegen persönliche Notizen der behandelnden Personen sowie Angaben, die diesen von aussenstehenden Dritten anvertraut worden sind und die unter dem Schutz des Berufs- oder Amtsgeheimnisses stehen.
 
@@ -430,11 +432,13 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte, Z
 
 <sup>3</sup> Sie haben das Recht, im Rahmen der Hausordnung und soweit es der Gesundheitszustand zulässt, Besuche zu empfangen.
 
-###### § 46 2. Beschränkungen
+###### § 46[^19] 2. Beschränkungen
 
 <sup>1</sup> Einschränkungen der Bewegungsfreiheit und ähnliche Massnahmen sind gegen den Willen der Patientin oder des Patienten nur bei einer unmittelbaren und ernsthaften Selbst- oder Drittgefährdung zulässig.
 
 <sup>2</sup> Die Massnahmen sind so kurz wie möglich zu halten und in der Krankengeschichte detailliert festzuhalten.
+
+<sup>3</sup> Für Einschränkungen der Bewegungsfreiheit bei Aufenthalten in Wohn- oder Pflegeeinrichtungen gelten Art. 383 ff. ZGB.
 
 ###### § 47 3. Entlassung
 
@@ -442,7 +446,7 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte, Z
 
 <sup>2</sup> Besteht eine Patientin oder ein Patient gegen den ärztlichen Rat auf Entlassung, kann eine schriftliche Bestätigung verlangt werden.
 
-###### § 48[^16] 4. Obduktion
+###### § 48[^20] 4. Obduktion
 
 <sup>1</sup> Eine Obduktion darf vorgenommen werden, sofern die Zustimmung der Verstorbenen oder des Verstorbenen vorliegt oder an deren Stelle nächste Angehörige, die Lebenspartnerin oder der Lebenspartner zustimmen.
 
@@ -452,11 +456,11 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte, Z
 
 ###### § 49 1. Verwaltungsverfahren
 
-<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^17]
+<sup>1</sup> Das Verfahren für den Erlass und die Anfechtung von Verfügungen und Entscheiden richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^21]
 
 <sup>2</sup> Abweichende Bestimmungen dieser Verordnung und des Bundesrechts bleiben vorbehalten.
 
-###### § 50[^18] 2. Verwaltungsmassnahmen
+###### § 50[^22] 2. Verwaltungsmassnahmen
 
 <sup>1</sup> Das zuständige Amt kann alle Verwaltungsmassnahmen treffen, die zum Vollzug dieser Verordnung sowie der Ausführungserlasse erforderlich sind, und dafür polizeiliche Hilfe in Anspruch nehmen.
 
@@ -467,11 +471,11 @@ Verschreibungspflichtige Arzneimittel dürfen nur durch Ärztinnen und Ärzte, Z
 - c) Einrichtungen, Geräte, Drucksachen und Stoffe vorsorglich einziehen, wenn eine unmittelbare Gefahr für die öffentliche Gesundheit droht, und deren Verwertung oder Vernichtung anordnen, wenn mit einer dauernden Gefährdung zu rechnen ist;
 - d) die Anpassung oder Schliessung von Räumen anordnen, die für die Ausübung der beruflichen Tätigkeit nicht geeignet oder für Patientinnen und Patienten nicht zumutbar sind.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen der Schweizerischen Strafprozessordnung.[^19]
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen der Schweizerischen Strafprozessordnung.[^23]
 
 ###### § 51 3. Gebühren
 
-Für die Behandlung von Gesuchen und den Erlass von Verfügungen werden Gebühren nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^20] erhoben
+Für die Behandlung von Gesuchen und den Erlass von Verfügungen werden Gebühren nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^24] erhoben.
 
 ###### § 52 4. Kantonales Schiedsgericht – a) Besetzung und Beschlussfähigkeit
 
@@ -489,13 +493,13 @@ Für die Behandlung von Gesuchen und den Erlass von Verfügungen werden Gebühre
 
 <sup>3</sup> Die Schiedsrichterinnen und Schiedsrichter werden durch die Präsidentin oder den Präsidenten des Verwaltungsgerichts in ihr Amt eingewiesen und vereidigt.
 
-###### § 54[^21] c) Verfahren
+###### § 54[^25] c) Verfahren
 
 Das Verfahren richtet sich, soweit es nicht bundesrechtlich geregelt ist, nach den Bestimmungen für die verwaltungsgerichtliche Klage gemäss der Verordnung über die Verwaltungsrechtspflege und nach den Bestimmungen der Justizverordnung.
 
 # VIII. Straf-, Übergangs- und Schlussbestimmungen
 
-###### § 55[^22] 1. Strafbestimmungen
+###### § 55[^26] 1. Strafbestimmungen
 
 <sup>1</sup> Mit Busse bis zu 100 000 Franken wird bestraft:
 
@@ -543,11 +547,11 @@ Das Verfahren richtet sich, soweit es nicht bundesrechtlich geregelt ist, nach d
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-- a) Verordnung über die Volksschulen vom 25. Januar 1973[^23]
+- a) Verordnung über die Volksschulen vom 25. Januar 1973[^27]
 
 § 61 Abs. 3 Der Regierungsrat ist befugt, Vereinbarungen über den Besuch von Schulen und Heimen, über die Weiter- und Fortbildung der Lehrer, über gemeinsame Lehrmittel und weitere dem Vollzug dieser Verordnung dienende Massnahmen abzuschliessen und finanzielle Verpflichtungen einzugehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
-- b) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 24 1983
+- b) Verordnung über die Berufsbildung und Berufsberatung vom 19. Mai 28 1983
 
 § 2 Abs. 3 Er kann im Rahmen dieser Verordnung Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
@@ -557,21 +561,21 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 § 52 Abs. 3 (neu) Dazu kann der Regierungsrat Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
-- c) Verordnung über die Mittelschulen vom 9. Mai 1973[^25]
+- c) Verordnung über die Mittelschulen vom 9. Mai 1973[^29]
 
 § 31 Abs. 4 Der Regierungsrat kann mit Dritten Vereinbarungen, welche Kantonseinwohnern den Besuch von Mittelschulen ermöglichen oder erleichtern, abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
-- d) Gesetz über die Landwirtschaft vom 5. Februar 1976[^26]
+- d) Gesetz über die Landwirtschaft vom 5. Februar 1976[^30]
 
 § 4 Abs. 2 und 3 (neu)[^2] Er kann hiezu eigene Schulen führen.
 
 <sup>3</sup> Der Regierungsrat kann mit Dritten hierüber auch Vereinbarungen abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
-- e) Verordnung über das landwirtschaftliche Bildungs- und Beratungswesen vom 18. Oktober 1978[^27]
+- e) Verordnung über das landwirtschaftliche Bildungs- und Beratungswesen vom 18. Oktober 1978[^31]
 
 § 21 Abs. 3 (neu) Er kann dazu Vereinbarungen mit Dritten abschliessen und finanzielle Verpflichtungen eingehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
-- f) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^28]
+- f) Kantonale Verordnung zum Bundesgesetz über den Wald vom 21. Oktober 1998[^32]
 
 § 19 Abs. 3 Ziff. 5 5. der Abschluss von Vereinbarungen über die forstliche Aus-, Weiter- und Fortbildung. Vorbehalten bleibt die Zuständigkeit des Kantonsrates für Verträge, die Investitionsbeiträge oder die Beteiligung an interkantonalen Trägerschaften vorsehen.
 
@@ -579,9 +583,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- a) die Verordnung über das Gesundheitswesen im Kanton Schwyz vom 9. September 1971;[^29]
-- b) die Verordnung über die schiedsgerichtliche Erledigung von Streitigkeiten zwischen Krankenkassen einerseits und Ärzten, Apothekern, Chiropraktoren, Hebammen, medizinischen Hilfspersonen, Laboratorien oder Heilanstalten anderseits vom 7. April 1965;[^30]
-- c) § 14 der Verordnung über den Verkehr mit Heilmitteln vom 6. Juni 1974.[^31]
+- a) die Verordnung über das Gesundheitswesen im Kanton Schwyz vom 9. September 1971;[^33]
+- b) die Verordnung über die schiedsgerichtliche Erledigung von Streitigkeiten zwischen Krankenkassen einerseits und Ärzten, Apothekern, Chiropraktoren, Hebammen, medizinischen Hilfspersonen, Laboratorien oder Heilanstalten anderseits vom 7. April 1965;[^34]
+- c) § 14 der Verordnung über den Verkehr mit Heilmitteln vom 6. Juni 1974.[^35]
 
 <sup>2</sup> Der Regierungsrat wird ermächtigt, nach Inkrafttreten des Bundesgesetzes über die Heilmittel alle mit diesem Bundesgesetz in Widerspruch stehenden Erlasse und Bestimmungen des kantonalen Rechts aufzuheben.
 
@@ -591,9 +595,9 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^32]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^36]
 
-[^1]: GS 20-364 mit Änderungen vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l), vom 18. November 2009 (JV, GS 22-82aj sowie GS 22-80) und vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102c).
+[^1]: GS 20-364 mit Änderungen vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61l), vom 18. November 2009 (JV, GS 22-82aj sowie GS 22-80), vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102c) und vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14j).
 [^2]: SRSZ 100.000.
 [^3]: Abs. 2 Bst. b und g (neu) in der Fassung vom 18. November 2009.
 [^4]: Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21; Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe vom 3. Oktober 1951, SR 812.121.
@@ -608,20 +612,24 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^13]: Fassung vom 18. November 2009 (Abs. 2 neu).
 [^14]: Fassung vom 18. November 2009 (Abs. 3 neu).
 [^15]: Abs. 3 neu eingefügt am 18. November 2009.
-[^16]: Abs. 2 in der Fassung vom 18. November 2009.
-[^17]: SRSZ 234.110.
-[^18]: Abs. 3 in der Fassung vom 18. November 2010.
-[^19]: SRSZ 233.110.
-[^20]: SRSZ 173.111.
-[^21]: Fassung vom 18. November 2010.
-[^22]: Abs. 1 in der Fassung vom 15. Februar 2006.
-[^23]: SRSZ 611.210.
-[^24]: SRSZ 622.110.
-[^25]: SRSZ 623.110.
-[^26]: SRSZ 312.100.
-[^27]: SRSZ 622.120.
-[^28]: SRSZ 313.110.
-[^29]: GS 16-79.
-[^30]: GS 15-117.
-[^31]: SRSZ 573.210.
-[^32]: In Kraft getreten am 1. Januar 2004 (Abl 2003 1514); Änderungen vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 18. November 2009 am 1. Januar 2010 und 1. Mai 2010 (§ 9a) (Abl 2010 67) sowie am 1. Januar 2011 (Änderungen JV) und vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418).
+[^16]: Fassung vom 14. September 2011.
+[^17]: Abs. 4 neu eingefügt am 14. September 2011.
+[^18]: Abs. 2 in der Fassung vom 14. September 2011.
+[^19]: Abs. 3 neu eingefügt am 14. September 2011.
+[^20]: Abs. 2 in der Fassung vom 18. November 2009.
+[^21]: SRSZ 234.110.
+[^22]: Abs. 3 in der Fassung vom 18. November 2010.
+[^23]: SRSZ 233.110.
+[^24]: SRSZ 173.111.
+[^25]: Fassung vom 18. November 2010.
+[^26]: Abs. 1 in der Fassung vom 15. Februar 2006.
+[^27]: SRSZ 611.210.
+[^28]: SRSZ 622.110.
+[^29]: SRSZ 623.110.
+[^30]: SRSZ 312.100.
+[^31]: SRSZ 622.120.
+[^32]: SRSZ 313.110.
+[^33]: GS 16-79.
+[^34]: GS 15-117.
+[^35]: SRSZ 573.210.
+[^36]: In Kraft getreten am 1. Januar 2004 (Abl 2003 1514); Änderungen vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 18. November 2009 am 1. Januar 2010 und 1. Mai 2010 (§ 9a) (Abl 2010 67) sowie am 1. Januar 2011 (Änderungen JV), vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418) und vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) in Kraft getreten.
