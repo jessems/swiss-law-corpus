@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "811.11"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/80033/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/80034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16161"
 format: "pdf"
 ---
 
 811.11
 Gesundheitsgesetz
-Vom 27. Januar 1999 (Stand 1. April 2012)
+Vom 27. Januar 1999 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 100 und 101 der Kantonsverfassung vom 8. Juni 1986 1)
@@ -319,23 +319,19 @@ b)
 bei schriftlicher Bewilligung des Departementes als Aufsichtsbehörde im Sinne von Art. 321 Ziffer 2 StGB;
 c)
 wenn eine gesetzliche Anzeigepflicht oder ein gesetzliches Anzeigerecht besteht (§ 19);
-d)
-zur Durchsetzung von Honorarforderungen in Betreibungs- und Gerichtsverfahren gegenüber den Geheimnisberechtigten oder zur Verteidigung in zivil- und strafrechtlichen Verfahren. Die Befreiung vom
-Berufsgeheimnis erstreckt sich nur auf Daten, die prozessual von Bedeutung sind;
+d)*
+zur Durchsetzung von Honorarforderungen in Betreibungs- und Gerichtsverfahren gegenüber den Geheimnisberechtigten oder zur Verteidigung in zivil- und strafrechtlichen Verfahren sowie in Verfahren
+medizinischer Staatshaftung. Die Befreiung vom Berufsgeheimnis erstreckt sich nur auf Daten, die prozessual von Bedeutung sind;
 3
 Die Aussageverweigerungsrechte des Bundesrechts bleiben vorbehalten.*
-
-6
-
-811.11
 § 19
 10. Anzeigepflicht und Anzeigerecht
 1
 Die Inhaber und Inhaberinnen einer Bewilligung haben aussergewöhnliche Todesfälle unverzüglich den zuständigen Behörden zu melden. Sie sind
-ermächtigt, die Vormundschaftsbehörde zu benachrichtigen, wenn ihnen
-Missstände zur Kenntnis gelangen, die ein Einschreiten zum Zwecke des
-Kinderschutzes und der Jugendfürsorge erfordern.
-2
+ermächtigt, die Kindes- und Erwachsenenschutzbehörde zu benachrichtigen, wenn eine Person hilfsbedürftig erscheint.*
+6
+
+811.11
 Sie sind ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den zuständigen Behörden Wahrnehmungen zu melden, die auf ein
 Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
 2bis
@@ -343,6 +339,8 @@ Sie sind zu Meldungen für wissenschaftliche Untersuchungen gemäss §
 7, insbesondere für die Erstellung und Führung des Krebsregisters, verpflichtet, sofern die betroffene Person der Weitergabe der Daten ausdrücklich zugestimmt hat.*
 3
 Vorbehalten bleiben die spezialrechtlichen Meldepflichten.
+2
+
 § 20
 11. Aufzeichnungspflicht
 1
@@ -377,18 +375,32 @@ Im Interesse des öffentlichen Gesundheitswesens kann in Ausnahmefällen
 die Berufsausübungsbewilligung auch Personen mit einem gleichwertigen
 anderen Diplom erteilt werden. Die Bewilligungen können mit Auflagen
 über Art, Dauer und Ort der Tätigkeit verbunden werden.
-
-7
-
-811.11
 § 24
 c) Beistandspflicht und Notfalldienst
 1
 Die Medizinalpersonen sind verpflichtet, in dringenden Fällen Beistand zu
 leisten.
 2
-Sie haben für eine zweckmässige Organisation der Notfalldienste zu sorgen. Das zuständige Departement kann Weisungen erlassen, insbesondere
-die Inhaber und Inhaberinnen einer Bewilligung zur Teilnahme verpflichten.
+Ärzte und Ärztinnen sowie Zahnärzte und Zahnärztinnen sind verpflichtet, sich an einem regionalen Notfalldienst zu beteiligen. Das Departement
+kann Weisungen erlassen, insbesondere weitere Medizinalpersonen zur
+Teilnahme an einem regionalen Notfalldienst verpflichten.*
+7
+
+811.11
+Die vom Regierungsrat bezeichneten Berufsverbände sind ermächtigt, bei
+allen notfalldienstpflichtigen Angehörigen ihrer Berufsgruppe, welche keinen Notfalldienst leisten, eine zweckgebundene Ersatzabgabe zu erheben.*
+4
+Die Ersatzabgabe beträgt 300 Franken bis 1'000 Franken pro Notfalldienst
+und maximal 15'000 Franken pro Jahr. Die Höhe richtet sich nach dem Umfang der von den Angehörigen der Berufsgruppe jährlich zu leistenden
+Notfalldienste.*
+5
+Der Regierungsrat regelt die Einzelheiten der Ersatzabgabe, insbesondere
+Bemessung und Verwendung, in einer Verordnung.*
+6
+Verfügungen der Berufsverbände über die Ersatzabgabe können innert
+10 Tagen mit Beschwerde beim Departement angefochten werden.*
+3
+
 § 25
 
 2. Tarifanwendung für unterstützungsbedürftige Patienten und
@@ -510,58 +522,51 @@ Sämtliche medizinischen und pflegerischen Massnahmen (insbesondere
 körperliche Eingriffe, Untersuchungen und Behandlungen) bedürfen der
 Zustimmung der Patienten und Patientinnen.
 § 35
-b) Nicht urteilsfähige Patienten und Patientinnen
+Urteilsfähige Patienten und Patientinnen unter Beistandschaft*
 1
-Sind Patienten oder Patientinnen nicht urteilsfähig, hat deren gesetzlicher Vertreter oder gesetzliche Vertreterin die Einwilligung für medizinische Massnahmen zu erteilen. Verweigern diese die Zustimmung, kann die
-behandelnde Heilperson an die Vormundschaftsbehörde gelangen, die
-über die Zustimmung entscheidet.
+Sind urteilsfähige Patienten oder Patientinnen verbeiständet, ist bei grösseren oder mit erheblichem Risiko verbundenen medizinischen Eingriffen
+ihr Beistand oder ihre Beiständin zu informieren.*
 2
-Auf die Zustimmung des gesetzlichen Vertreters oder der gesetzlichen
-Vertreterin kann verzichtet werden, wenn Gefahr droht und die Zustimmungsberechtigten nicht rechtzeitig erreichbar sind oder deren Entscheid
-nicht rechtzeitig eintrifft.
+Wenn der Patient oder die Patientin es aus wichtigen Gründen verlangt,
+können Informationen unterbleiben, soweit diese nicht für die Mandatsführung zwingend notwendig sind. Der Arzt oder die Ärztin hält im Patientendossier fest, aus welchen Gründen eine Information unterblieben
+ist.*
 3
-Fehlt ein gesetzlicher Vertreter oder eine gesetzliche Vertreterin, ist das
-Interesse des Patienten oder der Patientin und deren mutmasslicher Wille
-massgebend. Die Meinung der nächsten Angehörigen und des Lebenspartners oder der Lebenspartnerin ist zu berücksichtigen.
+Bei Personen unter umfassender Beistandschaft ist der Beistand oder die
+Beiständin in jedem Falle über wesentliche medizinische Eingriffe zu informieren.*
 4
-Ein in urteilsfähigem Zustand zum Voraus geäusserter Wille ist zu respektieren.
+…*
 § 36
-
-c) Urteilsfähige, nicht handlungsfähige Patienten und Patientinnen
+Urteilsfähige, minderjährige Patienten und Patientinnen*
 1
-Sind Patienten oder Patientinnen urteilsfähig, aber unmündig oder entmündigt, ist bei grösseren oder mit erheblichem Risiko verbundenen Eingriffen auch ihr gesetzlicher Vertreter oder ihre gesetzliche Vertreterin zu
-informieren.
+Sind urteilsfähige Patienten oder Patientinnen minderjährig, ist bei grösseren oder mit erheblichem Risiko verbundenen medizinischen Eingriffen
+die gesetzliche Vertretung zu informieren.*
 2
-Diese Information kann unterbleiben, wenn der Patient oder die Patientin dies aus wichtigen Gründen verlangt oder der Entmündigungsgrund in
-keinem Zusammenhang mit dem medizinischen Eingriff steht.
+Wenn der Patient oder die Patientin es aus wichtigen Gründen verlangt,
+können Informationen unterbleiben. Der Arzt oder die Ärztin hält im Patientendossier fest, aus welchen Gründen eine Information unterblieben
+ist.*
+§ 36bis* Besonderer Schutz urteilsunfähiger oder minderjähriger Personen*
+1
+Urteilsunfähigen oder minderjährigen Personen dürfen keine Organe,
+Gewebe und Zellen entnommen werden.*
 
 10
 
 811.11
-§ 36bis* d) Besonderer Schutz urteilsunfähiger oder unmündiger Personen
-1
-Urteilsunfähigen oder unmündigen Personen dürfen keine Organe,
-Gewebe und Zellen entnommen werden.
-2
 Ausnahmen gemäss Artikel 13 Absatz 2 Buchstabe I des Bundesgesetzes
 über die Transplantation von Organen, Geweben und Zellen 1) werden
 durch das Departement des Innern erteilt. Der Regierungsrat regelt das
 Verfahren auf dem Verordnungsweg.
+2
+
 § 37
 
 7. Ablehnung durch den Patienten oder die Patientin, Patientenverfügung
 1
 Lehnt der Patient oder die Patientin bzw. der Vertreter oder die Vertreterin eine medizinische Massnahme ab, haben sie dies auf Verlangen der behandelnden Heilperson unterschriftlich zu bestätigen und sie bzw. den Spitalträger von der Haftung zu entbinden.
 2
-Eine vom Patienten oder der Patientin verfasste Verfügung, in der er oder
-sie lebensverlängernde Massnahmen ablehnt, ist verbindlich.
+Für die Patientenverfügung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches2).*
 3
-Die Patientenverfügung ist unbeachtlich,
-a)
-soweit eine gewünschte Massnahme gegen eine gesetzliche Vorschrift verstösst;
-b)
-wenn konkrete Anhaltspunkte dafür bestehen, dass der Patient oder
-die Patientin in der Zwischenzeit den Willen geändert hat.
+…*
 § 38
 8. Ablehnung durch die Heilperson
 1
@@ -584,26 +589,26 @@ Obduktion zur Sicherung der Diagnose anordnen, insbesondere wenn Verdacht auf ei
 2
 Vorbehalten bleibt die Obduktion nach Artikel 253 der Schweizerischen
 Strafprozessordnung.*
-
-1)
-
-SR 810.21.
-
-11
-
-811.11
 § 42
 12. Beanstandung und Beschwerde
 1
 Beanstandungen und Beschwerden über Verstösse gegen die Patientenrechte sind zu richten an:
 a)
 das Departement gegenüber den Bewilligungsinhabern und -inhaberinnen gemäss §§ 22, 26, 27 und 28, bei Privatspitälern, Altersund Pflegeheimen sowie Spitex-Organisationen;
-b)*
-die Solothurner Spitäler AG gegenüber ihrem Personal.
+b)* die Solothurner Spitäler AG gegenüber ihrem Personal.
 2
 Vorbehalten bleiben strafrechtliche Massnahmen sowie Klagen nach dem
 Verantwortlichkeitsgesetz bei öffentlichen Institutionen bzw. zivilrechtliche Klagen in den übrigen Fällen.
 
+1)
+2)
+
+SR 810.21.
+SR 210.
+
+11
+
+811.11
 6. Spitäler, Laboratorien und
 Ausbildungsstätten für Berufe der
 Gesundheitspflege
@@ -646,10 +651,6 @@ der interne Notfalldienst im Rahmen ihres medizinischen Konzeptes
 gewährleistet ist.
 3
 Ist eine dieser Voraussetzungen nicht mehr gegeben, wird die Bewilligung nach erfolgloser Verwarnung entzogen.
-
-12
-
-811.11
 § 49
 
 V. Besondere Patientenrechte und -pflichten für Spitäler und andere stationäre und teilstationäre Einrichtungen
@@ -664,6 +665,10 @@ b) Grundsätzliche Patientenrechte und -pflichten
 1
 Folgende Bereiche sind in einer Verordnung zu regeln: Besuchsrechte, die
 Beanspruchung seelsorgerischer und fürsorgerischer Betreuung, allgemeine Pflichten, sowie die Eintrittsinformation.
+
+12
+
+811.11
 § 51
 c) Entlassung
 1
@@ -695,40 +700,55 @@ Der freiwillige Eintritt in eine Klinik für psychisch Kranke bedarf eines
 § 53
 b) Zwangsweise Einweisung
 1
-Für die zwangsweise Einweisung in eine psychiatrische Klinik oder eine
-andere ärztlich geleitete Institution und die Verweigerung der Entlassung
-gelten die Artikel 397 a-f, 314 a und 405 a des Schweizerischen Zivilgesetzbuches sowie die kantonalen Einführungsbestimmungen.
+Für die zwangsweise Unterbringung in eine psychiatrische Klinik oder
+eine andere ärztlich geleitete Institution und die Verweigerung der Entlassung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches 1) sowie die kantonalen Einführungsbestimmungen.*
 § 54
-c) Beschränkungen
+c) Einschränkung der Bewegungsfreiheit*
 1
-Die Freiheit der Patienten und Patientinnen darf nur eingeschränkt werden, sofern dies zum Schutz der Gesundheit oder Sicherheit des Betroffenen oder von Dritten erforderlich ist.
+Für Einschränkungen der Bewegungsfreiheit von urteilsunfähigen Patienten und Patientinnen gelten sinngemäss die Bestimmungen des Schweizerischen Zivilgesetzbuches2) über Wohn- und Pflegeeinrichtungen.*
+2
+Zuständig zur Anordnung von bewegungseinschränkenden Massnahmen
+gemäss Artikel 438 des Schweizerischen Zivilgesetzbuches 3) sind in Einrichtungen mit ärztlicher Leitung die diensthabenden Kaderärzte und Kaderärztinnen sowie die Heimärzte und Heimärztinnen.*
+3
+In Einrichtungen ohne ärztliche Leitung sind Massnahmen zur Einschränkung der Bewegungsfreiheit von Kaderpersonen aus dem pflegerischen
+Bereich anzuordnen. Die Einrichtungen bezeichnen die dafür zuständigen
+Funktionen und melden dies der Kindes- und Erwachsenenschutzbehörde
+am Sitz der Einrichtung. Der behandelnde Arzt oder die behandelnde Ärztin ist vor der Anordnung der Massnahme zwingend miteinzubeziehen.*
+4
+…*
+1)
+2)
+3)
+
+SR 210.
+SR 210.
+SR 210.
 
 13
 
 811.11
-Die Anwendung von Zwangsmassnahmen wie physischer Zwang, Fixation,
-Isolation und Zwangsmedikation ist auf Notfälle zu beschränken. Diese
-Massnahmen dürfen nur angewendet werden, um eine unmittelbare Gefahr für Leib und Leben des Patienten oder der Patientin sowie Dritter
-abzuwenden oder eine schwerwiegende akute Störung des Zusammenlebens zu beseitigen.
+§ 54bis* d) Anordnungen von Behandlungen
+1
+Für Behandlungen von Patienten und Patientinnen ohne deren Zustimmung gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches 1)
+über die fürsorgerische Unterbringung.
+2
+In Einrichtungen mit ärztlicher Leitung gelten als Chefärzte und Chefärztinnen der Abteilung gemäss Artikel 434 des Schweizerischen Zivilgesetzbuches2) die diensthabenden Kaderärzte und Kaderärztinnen und die Heimärzte und Heimärztinnen.
 3
-Zwangsmassnahmen dürfen nur so lange angewendet werden, als die
-Notsituation andauert. Sie sind in den Krankenunterlagen festzuhalten,
-insbesondere Art und Dauer der Massnahme, Gründe und verantwortliche
-Person.
-4
-Der mündliche und schriftliche Verkehr des Patienten oder der Patientin
+In Einrichtungen ohne ärztliche Leitung sind Behandlungen ohne Zustimmung des Patienten oder der Patientin ausgeschlossen.
+§ 55
+e) Beschränkung der Kontakte*
+1
+Der mündliche oder schriftliche Verkehr des Patienten oder der Patientin
 mit ihren Angehörigen und Dritten kann ärztlicher Kontrolle unterstellt
 und eingeschränkt werden, sofern es zum Schutz des Patienten oder der
-Patientin sowie von Drittpersonen notwendig ist. Davon ausgenommen ist
-der Verkehr mit Behörden und Rechtsvertretern oder Rechtsvertreterinnen.
+Patientin sowie Drittpersonen notwendig ist. Davon ausgenommen ist der
+Verkehr mit Behörden und Rechtsvertreterinnen oder Rechtsvertretern.*
 2
-
-§ 55
-d) Rechtsschutz
-1
-Die Anordnung einer Massnahme gemäss § 54 kann mittels Beschwerde
-an die für die gerichtliche Beurteilung von fürsorgerischen Freiheitsentziehungen zuständige Instanz weitergezogen werden. Bei Zwangsmassnahmen in Notfällen kann der Patient oder die Patientin eine nachträgliche
-gerichtliche Überprüfung verlangen.
+Die betroffene Person oder eine ihr nahestehende Person kann gegen
+eine solche Massnahme jederzeit die Kindes- und Erwachsenenschutzbehörde am Sitz der Einrichtung anrufen.*
+3
+Erachtet die Kindes- und Erwachsenenschutzbehörde die Massnahme als
+unangemessen, so hebt sie diese unverzüglich auf oder passt sie an.*
 
 6.2. Ausbildungsstätten für Gesundheitsberufe,
 Laboratorien und andere Einrichtungen der
@@ -750,7 +770,13 @@ Die Bewilligung wird erteilt, wenn sich Leitung und Personal über die
 notwendigen fachlichen Fähigkeiten ausweisen, die erforderlichen Ausrüstungen vorhanden sind und eine gute Betriebsführung gewährleistet ist.
 Sind Teile dieser Voraussetzungen nicht mehr gegeben, so wird die Bewilligung nach erfolgloser Verwarnung entzogen.
 
+1)
+2)
+
 14
+
+SR 210.
+SR 210.
 
 7. Massnahmen gegen übertragbare
 Krankheiten
@@ -1070,6 +1096,8 @@ Element
 09.11.2011
 09.11.2011
 09.11.2011
+25.01.2012
+25.01.2012
 
 01.01.2006
 01.01.2006
@@ -1101,6 +1129,8 @@ Element
 01.04.2012
 01.04.2012
 01.04.2012
+01.01.2013
+01.01.2013
 
 § 18 Abs. 2
 § 23 Abs. 1
@@ -1132,6 +1162,35 @@ Titel 3bis
 § 63 Abs. 1, f)
 § 63 Abs. 1, g)
 § 63 Abs. 2
+§ 19 Abs. 1
+§ 35
+
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 35 Abs. 4
+§ 36
+
+25.01.2012
+25.01.2012
+
+01.01.2013
+01.01.2013
+
+§ 36 Abs. 1
+§ 36 Abs. 2
 
 Änderung
 aufgehoben
@@ -1172,6 +1231,17 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2011, 31
@@ -1193,8 +1263,147 @@ GS 2011, 31
 GS 2011, 31
 GS 2011, 31
 GS 2011, 31
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
 
 19
+
+811.11
+Beschluss
+25.01.2012
+
+Inkrafttreten
+01.01.2013
+
+Element
+§ 36bis
+
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+§ 36bis Abs. 1
+§ 37 Abs. 2
+§ 37 Abs. 3
+§ 53 Abs. 1
+§ 54
+
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+§ 54 Abs. 1
+§ 54 Abs. 2
+§ 54 Abs. 3
+§ 54 Abs. 4
+§ 54bis
+§ 55
+
+25.01.2012
+25.01.2012
+25.01.2012
+29.08.2012
+29.08.2012
+29.08.2012
+29.08.2012
+29.08.2012
+29.08.2012
+
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+§ 55 Abs. 1
+§ 55 Abs. 2
+§ 55 Abs. 3
+§ 18 Abs. 2, d)
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 24 Abs. 4
+§ 24 Abs. 5
+§ 24 Abs. 6
+
+20
+
+Änderung
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 52
+GS 2012, 56
+GS 2012, 56
+GS 2012, 56
+GS 2012, 56
+GS 2012, 56
 
 811.11
 * Änderungstabelle - Nach Artikel
@@ -1241,11 +1450,83 @@ Inkrafttreten
 01.01.2006
 
 § 18 Abs. 2
+§ 18 Abs. 2, d)
 § 18 Abs. 3
+§ 19 Abs. 1
 § 19 Abs. 2bis
 § 23 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 24 Abs. 4
+§ 24 Abs. 5
+§ 24 Abs. 6
 § 26 Abs. 3
+§ 35
+
+23.08.2005
+29.08.2012
+10.03.2010
+25.01.2012
+09.11.2011
+23.08.2005
+29.08.2012
+29.08.2012
+29.08.2012
+29.08.2012
+29.08.2012
+09.11.2011
+25.01.2012
+
+01.01.2006
+01.01.2013
+01.01.2011
+01.01.2013
+01.04.2012
+01.01.2006
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.04.2012
+01.01.2013
+
+§ 35 Abs. 1
+§ 35 Abs. 2
+§ 35 Abs. 3
+§ 35 Abs. 4
+§ 36
+
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+§ 36 Abs. 1
+§ 36 Abs. 2
 § 36bis
+§ 36bis
+
+25.01.2012
+25.01.2012
+26.11.2006
+25.01.2012
+
+01.01.2013
+01.01.2013
+01.01.2007
+01.01.2013
+
+§ 36bis Abs. 1
+§ 37 Abs. 2
+§ 37 Abs. 3
 § 41 Abs. 2
 § 42 Abs. 1, b)
 § 44
@@ -1254,24 +1535,11 @@ Inkrafttreten
 § 47
 § 51bis
 § 51ter
-§ 63 Abs. 1
-§ 63 Abs. 1, a)
-§ 63 Abs. 1, b)
-§ 63 Abs. 1, c)
-§ 63 Abs. 1, d)
-§ 63 Abs. 1, e)
-§ 63 Abs. 1, f)
-§ 63 Abs. 1, g)
-§ 63 Abs. 2
-§ 64 Abs. 3
-§ 65 Abs. 3
+§ 53 Abs. 1
 
-23.08.2005
-10.03.2010
-09.11.2011
-23.08.2005
-09.11.2011
-26.11.2006
+25.01.2012
+25.01.2012
+25.01.2012
 10.03.2010
 26.11.2006
 12.05.2004
@@ -1280,24 +1548,11 @@ Inkrafttreten
 12.05.2004
 26.11.2006
 09.11.2011
-10.03.2010
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-09.11.2011
-10.03.2010
-26.11.2006
+25.01.2012
 
-01.01.2006
-01.01.2011
-01.04.2012
-01.01.2006
-01.04.2012
-01.01.2007
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2011
 01.01.2007
 01.01.2006
@@ -1306,19 +1561,7 @@ Inkrafttreten
 01.01.2006
 01.01.2007
 01.04.2012
-01.01.2011
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.04.2012
-01.01.2011
-01.01.2007
-
-20
+01.01.2013
 
 Änderung
 eingefügt
@@ -1336,16 +1579,166 @@ Sachüberschrift
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2012, 52
+GS 2012, 8
+GS 2011, 31
+GS 2012, 56
+GS 2012, 56
+GS 2012, 56
+GS 2012, 56
+GS 2012, 56
+GS 2011, 31
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2011, 31
+GS 2012, 8
+
+21
+
+811.11
+Element
+§ 54
+
+Beschluss
+25.01.2012
+
+Inkrafttreten
+01.01.2013
+
+§ 54 Abs. 1
+§ 54 Abs. 2
+§ 54 Abs. 3
+§ 54 Abs. 4
+§ 54bis
+§ 55
+
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+§ 55 Abs. 1
+§ 55 Abs. 2
+§ 55 Abs. 3
+§ 63 Abs. 1
+§ 63 Abs. 1, a)
+§ 63 Abs. 1, b)
+§ 63 Abs. 1, c)
+§ 63 Abs. 1, d)
+§ 63 Abs. 1, e)
+§ 63 Abs. 1, f)
+§ 63 Abs. 1, g)
+§ 63 Abs. 2
+§ 64 Abs. 3
+§ 65 Abs. 3
+
+25.01.2012
+25.01.2012
+25.01.2012
+10.03.2010
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+10.03.2010
+26.11.2006
+
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.01.2011
+01.01.2007
+
+22
+
+Änderung
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Sachüberschrift
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1361,17 +1754,16 @@ geändert
 eingefügt
 
 GS Fundstelle
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
-GS 2011, 31
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
+GS 2012, 8
 GS 2011, 31
 GS 2011, 31
 GS 2011, 31
