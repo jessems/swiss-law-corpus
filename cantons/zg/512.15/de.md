@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "512.15"
 title: "Verordnung über Datenbearbeitungssysteme für die Polizei"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/115842/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/115854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21188"
 format: "pdf"
 ---
+
+Kanton Zug
 
 512.15
 
 Verordnung
 über Datenbearbeitungssysteme für die Polizei
-Vom 16. Dezember 2008 (Stand 1. Januar 2009)
+Vom 16. Dezember 2008 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung1), sowie in Vollziehung von §§ 37 ff. des Polizeigesetzes vom 30. November 20062) und § 8
@@ -25,7 +27,8 @@ beschliesst:
 § 1
 Gegenstand
 1
-Diese Verordnung regelt den Betrieb und die Benützung der elektronischen Datenbearbeitungssysteme für die Polizei.
+Diese Verordnung regelt den Betrieb und die Benützung der elektronischen
+Datenbearbeitungssysteme für die Polizei.
 2
 Diese Systeme
 a) verwalten Personen- und Falldaten;
@@ -34,8 +37,8 @@ c) dienen dem Erstellen und Bearbeiten von Berichten.
 § 2
 Zweck
 1
-Die elektronischen Datenbearbeitungssysteme führen zu rationellen Arbeitsabläufen, stellen den zeitgerechten Informations- und Datenaustausch
-sicher und ermöglichen eine effiziente Datenbearbeitung.
+Die elektronischen Datenbearbeitungssysteme führen zu rationellen
+Arbeitsabläufen, stellen den zeitgerechten Informations- und Datenaustausch sicher und ermöglichen eine effiziente Datenbearbeitung.
 2
 Mit ihnen dürfen nur Daten bearbeitet werden, die zur Erfüllung der gesetzlichen Aufgaben unerlässlich sind.
 
@@ -138,7 +141,8 @@ durch die Logisgebenden elektronisch übermittelten Angaben.
 Waffenverwaltung
 1
 Die Waffenverwaltung enthält Angaben über
-a) Personen, die eine Waffe besitzen oder im Zusammenhang mit Waffen ein Gesuch stellen;
+a) Personen, die eine Waffe besitzen oder im Zusammenhang mit Waffen
+ein Gesuch stellen;
 b) Angaben zu Waffen im Sinne des Waffenrechts;
 
 1)
@@ -159,8 +163,7 @@ Die elektronische Aktenaufbewahrung ist ein Dokumentenverwaltungssystem für Rap
 § 14
 Aufbewahrung, Archivierung, Vernichten von Daten
 1
-Die Polizei vernichtet Falldaten, ohne sie dem Staatsarchiv anzubieten, soweit dies durch Rechtsvorschriften verlangt wird, die dem Archivgesetz
-vorgehen.
+Die Polizei vernichtet Falldaten, ohne sie dem Staatsarchiv anzubieten, soweit dies durch Rechtsvorschriften verlangt wird, die dem Archivgesetz vorgehen.
 2
 Die übrigen Falldaten sind dem Staatsarchiv nach Ablauf der Aufbewahrungsfrist gemäss Absatz 5 oder nach Eintreten der Verfolgungs- und Vollstreckungsverjährung anzubieten. Hat das Staatsarchiv die Falldaten übernommen oder die Übernahme abgelehnt, werden die Daten bei der Polizei
 gelöscht.
@@ -176,9 +179,10 @@ Im Übrigen werden Personen- und Falldaten nach Ablauf der folgenden
 Zeitdauer vernichtet:
 a) Verschollene Personen: nach 120 Jahren;
 b) aussergewöhnliche Todesfälle, Vermisstenereignisse, entwichene oder
-entlaufene Personen, Grossereignisse und Katastrophen: nach 20 Jahren;
+entlaufene Personen, Grossereignisse und Katastrophen: nach 20
+Jahren;
 c) Ausweisverluste: nach 15 Jahren;
-d) Suizidversuche, fürsorgerische Freiheitsentziehungen, Aufenthaltsnachforschungen, Leumunds-, Informations- und Bürgerrechtsberichte, Berichte und Zuschriften und Hotelmeldedaten: nach 10 Jahren;
+d) * Suizidversuche, fürsorgerische Unterbringungen, Aufenthaltsnachforschungen, Leumunds-, Informations- und Bürgerrechtsberichte, Berichte und Zuschriften und Hotelmeldedaten: nach 10 Jahren;
 e) Fundsachen ohne Delikt, Personen- und Fahrzeugmeldekarten, übrige
 Berichte und Arbeitskarteieinträge: nach 5 Jahren.
 
@@ -285,3 +289,53 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
 7
+
+512.15
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+16.12.2008
+27.11.2012
+
+8
+
+Inkrafttreten
+01.01.2009
+01.01.2013
+
+Element
+Erlass
+§ 14 Abs. 5, d)
+
+Änderung
+Erstfassung
+geändert
+
+GS Fundstelle
+GS 29, 1045
+GS 31, 687
+
+512.15
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+§ 14 Abs. 5, d)
+
+Beschluss
+16.12.2008
+27.11.2012
+
+Inkrafttreten
+01.01.2009
+01.01.2013
+
+Änderung
+Erstfassung
+geändert
+
+GS Fundstelle
+GS 29, 1045
+GS 31, 687
+
+9
