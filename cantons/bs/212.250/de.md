@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.250"
 title: "Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien"
 lang: "de"
-version: "2012-03-25"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.250/versions/2111/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.250/versions/2557/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3838"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien \*
 
-Vom 9. September 1997 (Stand 25. März 2012)
+Vom 9. September 1997 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -45,17 +45,17 @@ gestützt auf § 54 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
 
 <sup>1</sup> Das zuständige Departement fördert das Pflegekinderwesen im Sinne von Art. 3 Abs. 2 der Bundesverordnung über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO) und erlässt die entsprechenden Richtlinien und Weisungen.
 
-###### § 5 Rechtshilfe
+###### § 5 \* Rechtshilfe
 
-<sup>1</sup> Die kantonalen Behörden und Amtsstellen leisten den zuständigen Institutionen Amts- und Rechtshilfe. Die Institutionen sind berechtigt, zum Wohl des Kindes insbesondere beim Gesundheitsamt[^3] und der dazugehörenden Fachstelle für Alkohol- und Drogenfragen[^4], bei der Psychiatrischen Universitäts-Poliklinik, bei der Psychiatrischen Universitätsklinik sowie bei der Vormundschaftsbehörde Auskünfte über Pflege- und Tageseltern einzuholen.
+<sup>1</sup> Die kantonalen Behörden und Amtsstellen leisten den zuständigen Institutionen Amts- und Rechtshilfe. Die Institutionen sind berechtigt, zum Wohl des Kindes insbesondere bei den Gesundheitsdiensten und der dazugehörenden Abteilung Sucht, beim Kinder- und Jugenddienst, bei der Psychiatrischen Universitäts-Poliklinik, bei den Universitären Psychiatrischen Kliniken sowie bei der Kindes- und Erwachsenenschutzbehörde (KESB) Auskünfte über Pflege- und Tageseltern einzuholen.
 
 ###### § 6 Kantonsbeiträge
 
 <sup>1</sup> Für die Betreuung eines Kindes können gestützt auf die kantonale Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen (Kinderbetreuungsverordnung) Kantonsbeiträge beantragt werden.
 
-###### § 7 Auskunftspflicht und Aufsicht
+###### § 7 \* Auskunftspflicht und Aufsicht
 
-<sup>1</sup> Eltern, Pflegeeltern oder Heimpersonal sind verpflichtet, den für die Aufsicht zuständigen Instanzen jederzeit die erforderlichen Auskünfte zu erteilen; Gefährdungen sind der Vormundschaftsbehörde zu melden.
+<sup>1</sup> Eltern, Pflegeeltern oder Heimpersonal sind verpflichtet, den für die Aufsicht zuständigen Instanzen jederzeit die erforderlichen Auskünfte zu erteilen; Gefährdungen sind der KESB oder gestützt auf § 8 Abs. 2 der Verordnung zum Kindes- und Erwachsenenschutzgesetz dem Kinder- und Jugenddienst (KJD), wenn eine Hilfestellung auf freiwilliger Basis erbracht werden kann, zu melden.
 
 ###### § 8
 
@@ -186,7 +186,7 @@ gestützt auf § 54 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
 
 <sup>1</sup> Mit der Wirksamkeit dieser Verordnung wird die Verordnung des Kantons Basel-Stadt über die Aufnahme von Pflegekindern vom 11. April 1978 aufgehoben.
 
-<sup>2</sup> In der Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen (Kinderbetreuungsverordnung) vom 25. Oktober 1988[^5] lautet § 15 neu:[^6]
+<sup>2</sup> In der Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen (Kinderbetreuungsverordnung) vom 25. Oktober 1988[^3] lautet § 15 neu:[^4]
 
 ###### § 27 Wirksamkeit
 
@@ -213,6 +213,8 @@ KB 13.09.1997
 | 20.03.2012 | 25.03.2012 | § 17 | Titel geändert | - |
 | 20.03.2012 | 25.03.2012 | § 17 Abs. 2 | aufgehoben | - |
 | 20.03.2012 | 25.03.2012 | § 17 Abs. 3 | geändert | - |
+| 16.04.2013 | 01.01.2013 | § 5 | totalrevidiert | - |
+| 16.04.2013 | 01.01.2013 | § 7 | totalrevidiert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -223,6 +225,8 @@ KB 13.09.1997
 | § 2 Abs. 1 | 23.12.2003 | 01.01.2004 | aufgehoben | - |
 | § 3 Abs. 2 | 09.08.2011 | 01.01.2012 | geändert | - |
 | § 4 | 23.12.2003 | 01.01.2004 | Titel geändert | - |
+| § 5 | 16.04.2013 | 01.01.2013 | totalrevidiert | - |
+| § 7 | 16.04.2013 | 01.01.2013 | totalrevidiert | - |
 | § 9 | 15.01.2008 | 01.01.2008 | Titel geändert | - |
 | § 9 Abs. 2 | 20.03.2012 | 25.03.2012 | aufgehoben | - |
 | § 10 | 23.12.2003 | 01.01.2004 | aufgehoben | - |
@@ -236,7 +240,5 @@ KB 13.09.1997
 
 [^1]: SG 211.100.
 [^2]: SR 211.222.338.
-[^3]: § 5: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000.
-[^4]: § 5: Heutige Bezeichnung: Alkohol- und Suchtberatung.
-[^5]: SG 212.470.
-[^6]: § 26 Abs. 2: Diese Änderung wird hier nicht abgedruckt.
+[^3]: SG 212.470.
+[^4]: § 26 Abs. 2: Diese Änderung wird hier nicht abgedruckt.
