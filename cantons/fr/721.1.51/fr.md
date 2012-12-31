@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.51"
 title: "Beschluss über das Sammeln von Pilzen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20579/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4711"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Arrêté
 du 9 juin 1998
 
 concernant la cueillette des champignons
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 1er juillet 1966 sur la protection de la nature et du
 paysage et son ordonnance du 16 janvier 1991 ;
@@ -38,10 +37,13 @@ Art. 1
 3 Il est interdit à quiconque de cueillir en un jour plus de deux kilos de
 
 champignons de toutes espèces.
+
 4 La destruction intentionnelle des champignons est interdite.
+
 Art. 2
-1 Les gardes-faune et le personnel forestier sont chargés de veiller à
+Les gardes-faune et le personnel forestier sont chargés de veiller à
 l’application du présent arrêté.
+1
 
 1
 
@@ -51,6 +53,7 @@ l’application du présent arrêté.
 constitutifs des infractions, identifier leurs auteurs et les dénoncer au juge
 compétent.
 3 Ils ont notamment le droit, en tout temps :
+
 a) d’examiner le contenu des sacs, paniers et autres récipients ainsi que
 celui des véhicules ;
 b) de confisquer les champignons cueillis illicitement.
@@ -60,7 +63,6 @@ peut, pour les besoins de l’enseignement ou de la recherche scientifique,
 accorder des dérogations aux dispositions du présent arrêté.
 Art. 4
 1 Les dispositions du présent arrêté s’appliquent à toutes les espèces de
-
 champignons croissant à l’état sauvage sur l’ensemble du territoire
 cantonal, à l’exception des champignons qui ont poussé dans les jardins et
 dans les vergers situés à proximité des habitations.
@@ -68,9 +70,14 @@ dans les vergers situés à proximité des habitations.
 dans certaines régions du canton (réserves naturelles, réserves
 mycologiques, etc.) demeurent réservées.
 Art. 5
-La personne qui contrevient à l’une des interdictions énoncées dans l’article
-1 est passible d’une amende. La peine est prononcée par le préfet,
-conformément à la loi sur la justice.
+1 La personne qui contrevient à l’interdiction énoncée dans l’article 1 est
+
+passible d’une amende, conformément aux dispositions du droit fédéral.
+
+2 La poursuite et le jugement de cette infraction ont lieu conformément à la
+
+loi sur la justice.
+
 Art. 6
 L’arrêté du 27 mars 1979 concernant la cueillette des champignons (RSF
 721.1.51) est abrogé.
@@ -80,3 +87,7 @@ Art. 7
 imprimé en livrets.
 
 2
+
+721.1.51
+
+3
