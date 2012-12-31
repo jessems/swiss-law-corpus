@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Ordonnance du 5 décembre 2008 concernant la gestion de l'immobilier et la logistique de la Confédération (OILC)"
 short: "OILC"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-857-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-857-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la logistique de la Confédération
 172.010.21
 
 (OILC)
-du 5 décembre 2008 (Etat le 1er janvier 2011)
+du 5 décembre 2008 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du
@@ -79,7 +79,7 @@ RS 725.11
 
 172.010.21
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 la prise de conscience des coûts, ainsi qu’à encourager un comportement économique, compte tenu en particulier des coûts du cycle de vie.
 2 Dans le domaine de la gestion de l’immobilier, elle vise les objectifs stratégiques
@@ -151,7 +151,7 @@ a.
 avec la délégation administrative de l’Assemblée fédérale sur la collaboration dans les domaines de la gestion de l’immobilier en faveur de
 l’Assemblée fédérale et des Services du Parlement;
 
-Gestion de l'immobilier et logistique de la Confédération
+Gestion de l’immobilier et logistique de la Confédération
 
 172.010.21
 
@@ -234,7 +234,7 @@ Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1e
 
 172.010.21
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 c.
 
@@ -313,7 +313,7 @@ l’affectation principale.
 
 4
 
-Gestion de l'immobilier et logistique de la Confédération
+Gestion de l’immobilier et logistique de la Confédération
 
 172.010.21
 
@@ -382,14 +382,14 @@ les tâches suivantes:
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-http://www.bbl.admin.ch/kbob/00493/00495/index.html?lang=fr
+de cette mod. dans tout le texte.
+www.bbl.admin.ch/kbob > publications > recommandations sur la construction durable
 
 5
 
 172.010.21
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 a.
 
@@ -421,15 +421,17 @@ tous les projets et processus de la gestion de l’immobilier; le DFF est compé
 4 Dans le domaine du pilotage opérationnel des projets, les SCI assument en parti-
 
 culier les tâches suivantes:
-
-6
-
-a.
-
-fourniture d’immeubles, désinvestissement et gestion commerciale des
+a.16 fourniture d’immeubles, désinvestissement et gestion commerciale des
 ouvrages, comprenant notamment l’acquisition, y compris les coopérations
 en la matière, la gestion des locaux et des surfaces, la comptabilité des
-ouvrages et la gestion des contrats;
+ouvrages et la gestion des contrats. L’OFCL et armasuisse respectent les
+dispositions relatives au controlling des achats contenues dans l’ordonnance
+du 24 octobre 2012 sur l’organisation des marchés publics de l’administration fédérale17;
+
+16
+17
+
+6
 
 b.
 
@@ -452,24 +454,27 @@ e.
 
 appel d’offres et réalisation, comprenant la direction des phases d’appel
 d’offres, de comparaison des offres, d’adjudication, de projet d’exécution,
+
+Nouvelle teneur selon l’art. 39 al. 2 de l’O du 24 oct. 2012 sur l’organisation des marchés
+publics de l’administration fédérale, en vigueur depuis le 1er janv. 2013 (RO 2012 5935).
+RS 172.056.15
+
+Gestion de l’immobilier et logistique de la Confédération
+
+172.010.21
+
 d’exécution, de mise en service et de fin des travaux, compte tenu des coûts
 du cycle de vie du bâtiment;
-
 f.
 
 consommation des ressources, comprenant la gestion des ressources et des
 aspects environnementaux, ainsi que l’établissement de rapports périodiques
 sur la consommation des ressources (chaleur, électricité, eau, déchets) par
 surface de référence énergétique et par bâtiment (compte tenu des éléments
-du parc immobilier permettant une évaluation probante) et sur la planifi-
-
-Gestion de l'immobilier et logistique de la Confédération
-
-172.010.21
-
-cation des mesures; ces renseignements sont mis à la disposition des OU
+du parc immobilier permettant une évaluation probante) et sur la planification des mesures; ces renseignements sont mis à la disposition des OU
 intéressées dans le cadre du programme RUMBA (gestion des ressources et
 management environnemental de l’administration fédérale).
+
 Art. 10
 
 Besoins des OU
@@ -497,7 +502,7 @@ les Chambres fédérales et conformément aux directives du département compét
 les SCI peuvent traiter eux-mêmes toutes les affaires relevant de leur domaine de
 compétence. Il s’agit en particulier:
 
-16
+18
 
 a.
 
@@ -522,12 +527,19 @@ de la location et de l’affermage d’immeubles pour l’administration fédér
 e.
 
 de la conclusion d’opérations de leasing dans le cadre de l’art. 52 de
-l’ordonnance du 5 avril 2006 sur les finances de la Confédération16;
+l’ordonnance du 5 avril 2006 sur les finances de la Confédération18;
 
 f.
 
 de la définition imposée de standards applicables à la construction, à l’attribution de surfaces, à l’aménagement intérieur, ainsi qu’à la gestion et à
 l’exploitation d’immeubles;
+RS 611.01
+
+7
+
+172.010.21
+
+Organisation de l’administration fédérale
 
 g.
 
@@ -537,14 +549,6 @@ h.
 
 de l’attribution ferme d’immeubles et de locaux aux OU après consultation
 des départements concernés;
-
-RS 611.01
-
-7
-
-172.010.21
-
-Organisation de l'administration fédérale
 
 i.
 
@@ -614,7 +618,7 @@ ques et s’informent mutuellement de toutes les affaires importantes.
 
 8
 
-Gestion de l'immobilier et logistique de la Confédération
+Gestion de l’immobilier et logistique de la Confédération
 
 172.010.21
 
@@ -687,7 +691,7 @@ les principes de la stratégie du portefeuille;
 172.010.21
 b.
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 la planification des investissements (planification pluriannuelle, fourchette
 des investissements);
@@ -738,11 +742,11 @@ Droits et obligations des OU dans le cadre de la collaboration
 
 1 Les OU de l’administration fédérale au sens des art. 7 et 7a, al. 1, let. a et b,
 
-OLOGA17 doivent commander l’ensemble de leurs prestations à l’OFCL. 18
+OLOGA19 doivent commander l’ensemble de leurs prestations à l’OFCL. 20
 2 Les OU de l’administration fédérale au sens de l’art. 7a , al. 1, let. c et d, OLOGA,
 
 les organisations ou personnes extérieures à l’administration visées à l’art. 6, al. 3,
-première phrase, OLOGA et les autres administrations publiques peuvent commander leurs prestations à l’OFCL par le biais d’une convention. 19
+première phrase, OLOGA et les autres administrations publiques peuvent commander leurs prestations à l’OFCL par le biais d’une convention. 21
 3 Les OU collaborent avec l’OFCL pour atteindre les objectifs visés à l’art. 2 dans
 
 les domaines suivants:
@@ -770,9 +774,9 @@ preuves du caractère économique des processus d’exploitation.
 4 Elles informent régulièrement l’OFCL sur:
 
 a.
-17
-18
 19
+20
+21
 
 10
 
@@ -783,7 +787,7 @@ Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigu
 Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 
-Gestion de l'immobilier et logistique de la Confédération
+Gestion de l’immobilier et logistique de la Confédération
 
 172.010.21
 
@@ -834,22 +838,22 @@ leurs droits et obligations dans un accord général de niveau de service; ils s
 sur leurs droits et obligations définis dans la présente ordonnance.
 2 Les modalités de l’accord sont régies par les directives et instructions relatives à la
 
-gestion budgétaire et comptable de la Confédération qui sont émises par l’Administration fédérale des finances20.
+gestion budgétaire et comptable de la Confédération qui sont émises par l’Administration fédérale des finances22.
 Art. 21
 
 Règles particulières
 
 Des règles particulières s’appliquent à:
 
-20
-21
 22
+23
+24
 
 a.
 
 la gestion des places de stationnement; elle est réglée dans l’ordonnance du
 20 mai 1992 concernant l’attribution de places de stationnement dans
-l’administration fédérale21;
+l’administration fédérale23;
 
 b.
 
@@ -859,7 +863,7 @@ réglées dans une convention entre l’OFCL et l’Office fédéral du personne
 c.
 
 l’utilisation et l’exploitation de logements de service; elles sont réglées par
-l’art. 90 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération22.
+l’art. 90 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération24.
 
 www.accounting.admin.ch
 RS 172.058.41
@@ -869,7 +873,7 @@ RS 172.220.111.3
 
 172.010.21
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Section 5
 
@@ -955,7 +959,7 @@ c.
 
 l’Office fédéral des transports.
 
-Gestion de l'immobilier et logistique de la Confédération
+Gestion de l’immobilier et logistique de la Confédération
 
 172.010.21
 
@@ -1047,7 +1051,7 @@ construction durable.
 
 172.010.21
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 4 Dans le cadre de la gestion de l’immobilier, elle peut:
 
@@ -1123,13 +1127,13 @@ Pilotage financier
 Les SCI établissent chaque année pour leur domaine de compétence une planification des investissements continue sur quatre ans ainsi qu’une planification des investissements à plus long terme pour la gestion de l’immobilier.
 14
 
-Gestion de l'immobilier et logistique de la Confédération
+Gestion de l’immobilier et logistique de la Confédération
 
 Chapitre 3
 
 Logistique
 
-Art. 3023
+Art. 3025
 
 Champ d’application
 
@@ -1137,7 +1141,7 @@ Champ d’application
 
 1 Le présent chapitre s’applique à l’administration fédérale au sens des art. 7 et 7a,
 
-al. 1, let. a et b, OLOGA24.
+al. 1, let. a et b, OLOGA26.
 2 Les bénéficiaires des prestations et les services demandeurs ci-après qui ne relè-
 
 vent pas de l’al. 1 peuvent, en s’appuyant sur des conventions, obtenir de l’OFCL
@@ -1148,7 +1152,7 @@ a.
 unités de l’administration fédérale visées à l’art. 7a, al. 1, let. c et d,
 OLOGA;
 
-b.25 tribunaux fédéraux et Ministère public de la Confédération;
+b.27 tribunaux fédéraux et Ministère public de la Confédération;
 c.
 
 organisations ou personnes extérieures à l’administration visées à l’art. 6,
@@ -1164,7 +1168,7 @@ Tâches et compétences de l’OFCL
 
 1 L’OFCL est le fournisseur unique de prestations pour l’administration fédérale au
 
-sens des art. 7 et 7a, al. 1, let. a et b, OLOGA26 durant toutes les phases du processus de logistique. 27
+sens des art. 7 et 7a, al. 1, let. a et b, OLOGA28 durant toutes les phases du processus de logistique. 29
 2 Il décide de sa propre production et de ses achats, y compris des coopérations
 
 d’achat.
@@ -1172,22 +1176,22 @@ d’achat.
 
 constitue un service d’achat central de la Confédération selon l’art. 3 de
 l’ordonnance du 22 novembre 2006 sur l’organisation des marchés publics de la
-Confédération28.
+Confédération30.
 4 Il assume le contrôle de gestion des achats pour l’administration fédérale au sens
 
 des art. 7 et 7a, al. 1, let. a et b, OLOGA, et fournit les instruments nécessaires à ce
-contrôle. 29
+contrôle. 31
 5 Il sert de service spécialisé et d’organe de normalisation pour les équipements de
 
 bureau et l’aménagement des locaux, ainsi que pour les publications de la Confédération.
-
-23
-24
 25
 26
 27
 28
 29
+30
+
+31
 
 Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
@@ -1197,7 +1201,9 @@ Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1e
 RS 172.010.1
 Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
-RS 172.056.15
+[RO 2006 5613, 2007 2547, 2009 6149 ch. III 2, 2010 3175 annexe 3 ch. 3, 2011 6093
+annexe ch. 2. RO 2012 5935 art. 39 al. 1]. Voir actuellement l’O du 24 oct. 2012 sur
+l’organisation des marchés publics de l’administration fédérale (RS 172.056.15).
 Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 
@@ -1205,7 +1211,7 @@ Nouvelle teneur selon le ch. 1 de l’annexe 3 à l’O du 30 juin 2010, en vigu
 
 172.010.21
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 6 Il constitue le service central d’achat et de diffusion des publications fédérales et
 
@@ -1274,7 +1280,7 @@ entre le gestionnaire de portefeuille de l’OFCL et le LI OU pour les questions
 tions de l’OFCL tranche.
 16
 
-Gestion de l'immobilier et logistique de la Confédération
+Gestion de l’immobilier et logistique de la Confédération
 
 Art. 34
 
@@ -1302,7 +1308,7 @@ Gestion commerciale des bâtiments
 (imputation de prestations)
 
 En cas de différend dans la gestion commerciale des bâtiments (imputation de prestations), la procédure d’escalade s’applique conformément aux directives et instructions relatives à la gestion budgétaire et comptable de la Confédération qui sont
-émises par l’Administration fédérale des finances30.
+émises par l’Administration fédérale des finances32.
 Art. 36
 
 Exploitation des immeubles
@@ -1331,7 +1337,7 @@ Logistique
 
 du côté de l’OFCL, au premier niveau:
 
-30
+32
 
 a.
 
@@ -1343,14 +1349,14 @@ b.
 le chef de la division des achats, pour les processus liés à l’acquisition sur
 mandat;
 
-www.accounting.admin.ch
+http://intranet.accounting.admin.ch (Intranet de l'Administration fédérale)
 
 17
 
 172.010.21
 c.
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 le chef du secteur Centre média de la Confédération, pour les processus liés
 à la production sur mandat.
@@ -1395,25 +1401,28 @@ l’exécution de la présente ordonnance dans le domaine de la gestion de l’i
 Les art. 8 et 27 sont réservés.
 2 L’OFCL édicte des instructions pour le domaine de la logistique. Est réservée
 
-l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale31.
+l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale33.
 Art. 42
 
 Abrogation du droit en vigueur
 
 L’ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et la
-logistique de la Confédération32 est abrogée.
+logistique de la Confédération34 est abrogée.
 
-31
-32
+33
+
+34
 
 18
 
-RS 172.010.58
+[RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2. RO 2011 6093 art. 29
+al. 1]. Voir actuellement l’O du 9 déc. 2011 sur l’informatique et la télécommunication
+dans l’administration fédérale (RS 172.010.58).
 [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047
 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2,
 2007 2819 5957 annexe 4 ch. II 1]
 
-Gestion de l'immobilier et logistique de la Confédération
+Gestion de l’immobilier et logistique de la Confédération
 
 Art. 43
 
@@ -1425,6 +1434,21 @@ La présente ordonnance entre en vigueur le 1er janvier 2009.
 
 19
 
+172.010.21
+
+Organisation de l'administration fédérale
+
+Annexe 1
+(art. 8, al. 5)
+
+Responsabilités en matière de gestion de l’immobilier dans le domaine des EPF
+(diagramme de fonctions)
+Dispositions complémentaires concernant les responsabilités dans la gestion de l’immobilier du domaine des EPF
+Légende:
+A
+D
+E
+
 Approbation définitive
 Décision, resp. niveau de décision
 Exécution
@@ -1433,8 +1457,40 @@ C
 i
 K
 
-20
+Tâche/activité
 
+Collaboration
+Droit à l’information
+Contrôle
+Périodicité
+
+Parlement
+
+P
+SCI
+CF
+
+Proposition
+Services de la construction et des immeubles
+AFF
+
+OFCL
+
+i
+
+D2
+
+i
+
+K
+A
+
+DFI
+
+Conseil des EPF
+SCI du domaine des EPF
+
+A. Gestion stratégique de l’immobilier
 a. Planification/pilotage
 Schémas généraux des espaces (études pour le long
 terme et estimation des besoins financiers);
@@ -1445,106 +1501,43 @@ Planification des investissements (4 ans)
 Elaboration et actualisation, schéma général pour le
 maintien de la valeur et de la fonction
 Normes et standards
+20
 
-A. Gestion stratégique de l’immobilier
+continue
 
-Tâche/activité
-
-A
-D
-E
-
-Légende:
-
+annuelle
+4 ans
 continue
 
 i
 
-Annexe 1
-(art. 8, al. 5)
-
-172.010.21
-
 i
 
-K
-A
-
-D2
-
-OFCL
-
 i
-
-DFI
-
-D
-
-D
-D
 
 D1
 
-Conseil des EPF
-SCI du domaine des EPF
-
-Proposition
-Services de la construction et des immeubles
-AFF
-
-annuelle
-4 ans
-
 i
 
-CF
+D
+D
+D
 
-i
+172.010.21
 
-i
+Gestion de l'immobilier et logistique de la Confédération
 
-Parlement
-
-P
-SCI
-
-continue
+Tâche/activité
 
 Périodicité
 
-Collaboration
-Droit à l’information
-Contrôle
-
-Dispositions complémentaires concernant les responsabilités dans la gestion de l’immobilier du domaine des EPF
-
-Responsabilités en matière de gestion de l’immobilier dans le domaine des EPF
-(diagramme de fonctions)
-
-Organisation de l'administration fédérale
+Cofinancement avec des moyens de tiers: élaboration et tenue de conventions-cadre
 
 4 ans
-
-annuelle
-
-Cofinancement avec des moyens de tiers: élaboration et tenue de conventions-cadre
 
 b. Mise en œuvre
 Programme des constructions comme partie du
 message sur le budget
-
-21
-
-a. Planification/pilotage
-Planification de l’entretien des ouvrages individuels
-Demande de crédit de charges pour la fourniture de
-surfaces
-Transfert entre le crédit d’investissement (CI) et
-le crédit de financement (+/– 10 % de CI)
-
-B. Gestion opérationnelle de l’immobilier
-
-annuelle
 
 annuelle
 
@@ -1557,90 +1550,99 @@ Rapport du niveau portefeuille général, y compris
 annuelle
 valeurs indicatives
 
-Périodicité
-
-Tâche/activité
-
-Gestion de l'immobilier et logistique de la Confédération
-
-A
-
-i
-
-A
-
 Parlement
 
-D
-
-D4
+A
 
 CF
 
-i
-
-D2
+D4
 
 i
-E
-
-i
-
-i
-
-K
-
-K
-K
-
-D2
-
-C/D
-
-OFCL
-
-i
-i
-
-K
-
-C/D
 
 AFF
 
-A
-
-C
-
-i
-
-i
-i
-
-D3
+OFCL
 
 DFI
-
-E/D1
-
-E
-C
-
-E/D
-
-D
-E/D
-
-D1
-
-E/D
 
 Conseil des EPF
 SCI du domaine des EPF
 
+C/D
+
+C/D
+
+K
+
+D2
+
+D3
+
+D1
+
+i
+i
+
+K
+K
+
+i
+i
+
+D
+E/D
+
+i
+
+i
+
+i
+
+E/D
+
+K
+
+i
+E
+
+C
+
+E
+C
+
+i
+
+D2
+
+A
+
+E/D1
+
+E/D
+
+B. Gestion opérationnelle de l’immobilier
+a. Planification/pilotage
+Planification de l’entretien des ouvrages individuels
+Demande de crédit de charges pour la fourniture de
+surfaces
+Transfert entre le crédit d’investissement (CI) et
+le crédit de financement (+/– 10 % de CI)
+
+21
+
+annuelle
+annuelle
+
+A
+
+D
+
 172.010.21
 
-22
+Organisation de l'administration fédérale
+
+Tâche/activité
 
 b. Mise en œuvre
 Achat < 10 millions de fr.
@@ -1661,97 +1663,96 @@ conditionnels
 Tenue du compte des investissements/du bilan
 Répercussion des coûts des surfaces
 
-Tâche/activité
+22
 
-Organisation de l'administration fédérale
+Périodicité
 
 Parlement
 
-C
+selon besoins
+selon besoins A
 
-i
+CF
 
-E
-E
+AFF
 
-i
-
-E
-
-trimestrielle
-trimestrielle
-
-K
-
-i
-
-trimestrielle
-
-A1
-E/D
-
-E/D
-E/D1
-
-Conseil des EPF
-SCI du domaine des EPF
-
-E/P
-E
-E
-E
-
-D
-K
-K
-K
-
-i
+OFCL
 
 DFI
 
-D
+D3
+
+K
+
+D2
+
 i
-i
-i
+
+selon besoins
+selon besoins
 
 A2
 A
 
-D2
+Conseil des EPF
+SCI du domaine des EPF
 
-OFCL
+E/D
+E/D1
+A1
+E/D
+
+selon besoins
+selon besoins
+
+E/D
+E/D
 
 selon besoins
 continue
 mensuelle
 continue
 
+D
+i
+i
+i
+
+D
+K
+K
 K
 
-AFF
+E/P
+E
+E
+E
 
-E/D
-E/D
+trimestrielle
 
-D3
+i
 
-CF
+K
 
-selon besoins
-selon besoins
+E
 
-selon besoins
-selon besoins
+trimestrielle
+trimestrielle
 
-selon besoins
-selon besoins A
+i
 
-Périodicité
+E
+E
+
+C
+
+i
 
 172.010.21
 
-23
+Gestion de l'immobilier et logistique de la Confédération
+
+Tâche/activité
 
 c. Rapports
 Rapports trimestriels, changement de valeur, compte
@@ -1762,53 +1763,50 @@ Indicateurs pour la gestion opérationnelle de
 l’immobilier
 Statistique de la construction pour l’OFS
 
-Tâche/activité
-
-Gestion de l'immobilier et logistique de la Confédération
-
-i
-i
-
-annuelle
-
-K
-
-K
-
-OFCL
-
-annuelle
-
-i
-
-AFF
-
-annuelle
-
-CF
-
-i
-
-Parlement
-
-trimestrielle
+23
 
 Périodicité
 
+Parlement
+
+CF
+
+AFF
+
+OFCL
+
 DFI
-
-E
-
-E
-
-E
-
-E
 
 Conseil des EPF
 SCI du domaine des EPF
 
-172.010.21
+trimestrielle
+
+i
+
+K
+
+E
+
+annuelle
+
+i
+
+K
+
+E
+
+annuelle
+
+i
+
+E
+
+annuelle
+
+i
+
+E
 
 172.010.21
 
