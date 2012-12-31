@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.100/versions/1422/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.100/versions/1524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Waldgesetz des Kantons Aargau
 
 (AWaG)
 
-Vom 01.07.1997 (Stand 01.01.2012)
+Vom 01.07.1997 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -102,7 +102,7 @@ beschliesst:
 - a) Kosten des Rodungsersatzes und allfällige Ersatzabgabe;
 - b) voraussichtliche Kosten der Rekultivierung (Wiederaufforstung).
 
-<sup>3</sup> Der Entscheid des zuständigen Departementes unterliegt der Beschwerde an die Schätzungskommission gemäss Baugesetzgebung[^3].
+<sup>3</sup> Der Entscheid des zuständigen Departements unterliegt der Beschwerde an das Spezialverwaltungsgericht. \*
 
 <sup>4</sup> Das Departement kann von der pflichtigen Person eine Sicherheitsleistung verlangen.
 
@@ -258,7 +258,7 @@ beschliesst:
 
 ###### § 26a \* Programmvereinbarungen mit dem Bund
 
-<sup>1</sup> Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 36–38 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991[^4].
+<sup>1</sup> Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 36–38 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991[^3].
 
 # 5. Organisation und Verfahren
 
@@ -312,9 +312,9 @@ beschliesst:
 
 ###### § 33 Rechtsschutz
 
-<sup>1</sup> Für den Rechtsschutz bei Verfügungen und öffentlich-rechtlichen Verträgen gelten neben Art. 46 WaG die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege[^5].
+<sup>1</sup> Für den Rechtsschutz bei Verfügungen und öffentlich-rechtlichen Verträgen gelten neben Art. 46 WaG die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege[^4].
 
-<sup>2</sup> Gegen letztinstanzliche Entscheide der Verwaltungsbehörden kann Verwaltungsgerichtsbeschwerde erhoben werden.
+<sup>2</sup> Gegen letztinstanzliche Entscheide der Verwaltungsbehörden oder gegen Entscheide des Spezialverwaltungsgerichts kann Verwaltungsgerichtsbeschwerde erhoben werden. \*
 
 ###### § 34 Vorsorgliche Massnahmen
 
@@ -330,7 +330,7 @@ beschliesst:
 
 <sup>1</sup> Wird in Verletzung einer Vorschrift des Waldrechts des Bundes, des vorliegenden Gesetzes oder eines zugehörigen Ausführungserlasses oder in Missachtung einer auf eine solche Vorschrift gestützten Verfügung oder Entscheidung ein unrechtmässiger Zustand geschaffen, ordnet die zuständige Behörde dessen Beseitigung an.
 
-<sup>2</sup> Die Vollstreckung von Verfügungen oder vertraglichen Massnahmen richtet sich nach den Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege[^6].
+<sup>2</sup> Die Vollstreckung von Verfügungen oder vertraglichen Massnahmen richtet sich nach den Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege[^5].
 
 ###### § 36 Verwaltungsstrafe
 
@@ -348,7 +348,7 @@ beschliesst:
 
 <sup>5</sup> Die Verfolgungsverjährung beträgt fünf Jahre.
 
-<sup>6</sup> Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^7] Anwendung.
+<sup>6</sup> Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen Strafgesetzbuches[^6] Anwendung.
 
 ###### § 37 Verhältnis zum Verwaltungszwang
 
@@ -373,7 +373,7 @@ beschliesst:
 
 <sup>2</sup> Die Kosten der Anmerkung trägt in den Fällen von Absatz 1 lit. a das interessierte Gemeinwesen und in den Fällen von Absatz 1 lit. b die Empfängerin oder der Empfänger der Rodungsbewilligung.
 
-<sup>3</sup> Der Regierungsrat kann auf dem Verordnungsweg gemäss Art. 962 ZGB[^8] weitere Anmerkungen im Grundbuch vorsehen. \*
+<sup>3</sup> Der Regierungsrat kann auf dem Verordnungsweg gemäss Art. 962 ZGB[^7] weitere Anmerkungen im Grundbuch vorsehen. \*
 
 ###### § 40 Inkrafttreten
 
@@ -387,14 +387,14 @@ beschliesst:
 
 <sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-- a) das Forstgesetz vom 29. Februar 1860[^9];
-- b) das Gesetz über Beiträge an ausserordentliche Massnahmen bei Waldschäden vom 14. Januar 1986[^10].
+- a) das Forstgesetz vom 29. Februar 1860[^8];
+- b) das Gesetz über Beiträge an ausserordentliche Massnahmen bei Waldschäden vom 14. Januar 1986[^9].
 
-<sup>2</sup> Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^11] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^10] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-<sup>3</sup> Das Gesetz über die Ortsbürgergemeinden vom 19. Dezember 1978[^12] wird wie folgt geändert:
+<sup>3</sup> Das Gesetz über die Ortsbürgergemeinden vom 19. Dezember 1978[^11] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -416,7 +416,7 @@ i.V. Meier
 
 *Vom Bund genehmigt am 27. November 1997.*
 
-*Inkrafttreten: 1. März 1999*[^13]
+*Inkrafttreten: 1. März 1999*[^12]
 
 1999 S. 1
 
@@ -434,16 +434,20 @@ i.V. Meier
 | 24.05.2011 | 01.01.2012 | § 26 Abs. 1 | geändert | 2011/6-07 |
 | 24.05.2011 | 01.01.2012 | § 39 Abs. 1 | geändert | 2011/6-07 |
 | 24.05.2011 | 01.01.2012 | § 39 Abs. 3 | geändert | 2011/6-07 |
+| 06.12.2011 | 01.01.2013 | § 8 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 33 Abs. 2 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.1997 | 01.03.1999 | Erstfassung | 1999 S. 1 |
+| § 8 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 26 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 26a | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 337 |
 | § 30 Abs. 2 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 30 Abs. 3 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
+| § 33 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 36 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 420 |
 | § 38 Abs. 2 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 420 |
 | § 38 Abs. 2 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
@@ -452,14 +456,13 @@ i.V. Meier
 
 [^1]: SR 921.0
 [^2]: SR 921.01
-[^3]: SAR 713.100
-[^4]: SR 921.0
+[^3]: SR 921.0
+[^4]: SAR 271.200
 [^5]: SAR 271.200
-[^6]: SAR 271.200
-[^7]: SR 311.0
-[^8]: SR 210
-[^9]: AGS Bd. 1 S. 192
-[^10]: AGS Bd. 12 S. 30; 1995 S. 146
-[^11]: AGS Bd. 14 S. 309, 454, 566 (SAR 713.100)
-[^12]: AGS Bd. 10 S. 209 (SAR 171.200)
-[^13]: RRB vom 16. Dezember 1998 (AGS 1999 S. 15)
+[^6]: SR 311.0
+[^7]: SR 210
+[^8]: AGS Bd. 1 S. 192
+[^9]: AGS Bd. 12 S. 30; 1995 S. 146
+[^10]: AGS Bd. 14 S. 309, 454, 566 (SAR 713.100)
+[^11]: AGS Bd. 10 S. 209 (SAR 171.200)
+[^12]: RRB vom 16. Dezember 1998 (AGS 1999 S. 15)
