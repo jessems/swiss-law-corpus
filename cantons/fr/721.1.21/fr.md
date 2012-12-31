@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.21"
 title: "Beschluss über den Schutz von Weinbergschnecken"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23556/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/23558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5345"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Arrêté
 du 24 mars 1981
 
 relatif à la protection des escargots
-
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 19, 20 et 24 de la loi fédérale du 1er juillet 1966 sur la
 protection de la nature et du paysage et l’article 25 de son ordonnance
@@ -51,18 +50,23 @@ l’enseignement ou de la science, accorder des dérogations à cette
 disposition.
 Art. 3
 1 Les gardes-faune sont chargés de veiller au respect de cette interdiction.
-2 Ils sont tenus de prendre les mesures utiles pour établir les faits
+
+Ils sont tenus de prendre les mesures utiles pour établir les faits
 constitutifs d’infractions et en identifier les auteurs qu’ils ont l’obligation
 de dénoncer.
+
+2
+
 3 Ils ont notamment le droit, en tout temps :
+
 a) d’examiner le contenu des sacs, paniers et autres récipients, de même
 que de vérifier celui des véhicules ;
 b) de confisquer les escargots ramassés illicitement.
-
 Art. 4
-La personne qui contrevient à l’interdiction énoncée dans l’article 1 est
-passible d’une amende. La peine est prononcée par le préfet, conformément
-à la loi sur la justice.
+1 La personne qui contrevient à l’interdiction énoncée dans l’article 1 est
+passible d’une amende, conformément aux dispositions du droit fédéral.
+2 La poursuite et le jugement de cette infraction ont lieu conformément à la
+loi sur la justice.
 Art. 5
 1 Le présent arrêté entre en vigueur le 1er avril 1981.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et

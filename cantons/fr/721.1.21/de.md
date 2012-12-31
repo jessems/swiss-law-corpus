@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.21"
 title: "Beschluss über den Schutz von Weinbergschnecken"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23556/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/23558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5345"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Beschluss
 vom 24. März 1981
 
 über den Schutz von Weinbergschnecken
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 19, 20 und 24 des Bundesgesetzes vom 1. Juli 1966
 über den Natur- und Heimatschutz und Artikel 25 der
@@ -57,12 +56,12 @@ Das Amt für Wald, Wild und Fischerei kann zu wissenschaftlichen oder
 Unterrichtszwecken Ausnahmen von diesem Verbot gestatten.
 Art. 3
 1 Die Wildhüter-Fischereiaufseher sind mit der Aufsicht über dieses Verbot
-
 beauftragt.
-Sie haben die Massnahmen zur Feststellung des Tatbestandes bei
+2 Sie haben die Massnahmen zur Feststellung des Tatbestandes bei
 Übertretungen und zur Identifizierung der Fehlbaren zu ergreifen; sie
 müssen die Fehlbaren anzeigen.
 3 Sie sind insbesondere berechtigt, jederzeit:
+
 a) den Inhalt von Säcken, Körben und anderen Behältern zu untersuchen
 sowie jenen von Fahrzeugen zu kontrollieren;
 b) die
@@ -71,16 +70,20 @@ gesammelten
 Weinbergschnecken
 zu
 beschlagnahmen.
-2
-
 Art. 4
-Wer gegen das Verbot nach Artikel 1 verstösst, wird mit Busse bestraft.
-Die Strafe wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
+Wer gegen das Verbot nach Artikel 1 verstösst, wird nach den
+Bestimmungen des Bundesrechts mit Busse bestraft.
+
+1
+
+2 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+
 Art. 5
 1 Dieser Beschluss tritt am 1. April 1981 in Kraft.
-2
 
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+2
 
 2
