@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "280.07.1"
 title: "RÈGLEMENT concernant les représentants professionnels autorisés conformément à l'article 27, alinéa 2, LP"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/97546/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/97550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19157"
 format: "pdf"
 ---
@@ -36,12 +36,9 @@ Art. 2 1
 1
 
 Il peut:
-a.
-b.
-
-requérir toutes les opérations de poursuite et toutes les mesures qui sont dans la compétence des offices de
+a. requérir toutes les opérations de poursuite et toutes les mesures qui sont dans la compétence des offices de
 poursuites et de faillites,
-représenter ou assister les parties dans les procédures de plainte devant les autorités de surveillance,
+b. représenter ou assister les parties dans les procédures de plainte devant les autorités de surveillance,
 
 Art. 3
 1
@@ -49,38 +46,25 @@ Art. 3
 Nul ne peut représenter ou assister professionnellement les parties au sens du présent règlement s'il n'est au bénéfice d'une
 autorisation du Tribunal cantonal.
 2
-
 Seules les personnes physiques peuvent bénéficier d'une telle autorisation.
-
 3
-
 L'article 13 de la loi sur la profession d'agent d'affaires breveté Aest applicable par analogie.
-
-Art. 4
+Art. 4 3
 1
 
 Pour être autorisé à pratiquer, il faut :
-1.
-2.
-3.
-4.
-5.
-6.
-
-justifier de ses aptitudes professionnelles ;
-avoir l'exercice des droits civils ;
-fournir au Tribunal cantonal la garantie prévue par le présent règlement ;
-n'avoir été, dans les cinq ans précédant la demande d'autorisation de pratiquer, sous le coup d'aucun acte de
-défaut de biens, provisoire ou définitif ;
-produire un certificat de bonnes moeurs et un extrait du casier judiciaire ;
-s'acquitter d'un émolument de 200 francs.
-
+1. justifier de ses aptitudes professionnelles ;
+2. avoir l'exercice des droits civils ;
+3. être assuré en responsabilité civile professionnelle conformément aux exigences de la loi sur la profession d'agent
+d'affaires breveté A ;
+4. n'avoir été, dans les cinq ans précédant la demande d'autorisation de pratiquer, sous le coup d'aucun acte de défaut
+de biens, provisoire ou définitif ;
+5. produire un certificat de bonnes moeurs et un extrait du casier judiciaire ;
+6. s'acquitter d'un émolument de 200 francs.
 2
-
 Celui qui se prévaut d'une autorisation délivrée par un autre canton produira en outre toutes pièces utiles indiquant les
 conditions auxquelles il a obtenu cette autorisation et permettant de vérifier ses aptitudes professionnelles et sa moralité.
 3
-
 Le Tribunal cantonal peut refuser l'autorisation de pratiquer aux candidats qui n'offrent pas des garanties suffisantes quant
 à leurs aptitudes professionnelles et leur moralité.
 Art. 5
@@ -98,23 +82,20 @@ Art. 6
 
 Lorsque les conditions sont remplies, le Tribunal cantonal délivre une autorisation et convoque le candidat afin de lui faire
 prêter la promesse suivante:
-– «Vous promettez de vous acquitter de votre profession avec dignité, en représentant professionnel loyal et
-probe, et de ne jamais employer des moyens qui pourraient blesser l'ordre public et les moeurs.
+– «Vous promettez de vous acquitter de votre profession avec dignité, en représentant professionnel loyal et probe, et
+de ne jamais employer des moyens qui pourraient blesser l'ordre public et les moeurs.
 – Vous promettez de ne vous charger d'aucune cause que, d'après vos lumières, vous réputerez mal fondée.
-– Vous promettez d'observer fidèlement, dans l'exercice de votre profession, les lois et arrêtés qui y sont relatifs,
-de conserver soigneusement tous les actes, titres et documents qui pourraient vous être confiés par vos
-mandants, d'être diligent et exact dans la gestion de leurs intérêts et de leur rendre bon et fidèle compte.»
+– Vous promettez d'observer fidèlement, dans l'exercice de votre profession, les lois et arrêtés qui y sont relatifs, de
+conserver soigneusement tous les actes, titres et documents qui pourraient vous être confiés par vos mandants, d'être
+diligent et exact dans la gestion de leurs intérêts et de leur rendre bon et fidèle compte.»
 2
-
 Cette lecture terminée, le représentant professionnel lève la main et prononce les mots «je le promets».
-
 Art. 7
 1
 
 Après l'assermentation, le Tribunal cantonal inscrit le représentant autorisé au tableau qu'il dresse et tient à jour à cet effet
 et publie l'autorisation dans la Feuille des avis officiels.
 2
-
 Le représentant autorisé qui renonce à pratiquer en informe le Tribunal cantonal, qui procède à la radiation du tableau et à
 une publication.
 Art. 8
@@ -124,41 +105,35 @@ Lorsque les circonstances le justifient (décès du représentant autorisé, abs
 cantonal peut désigner un suppléant choisi parmi les représentants autorisés inscrits au tableau et le charger de sauvegarder
 les intérêts des clients et, le cas échéant, de résilier les mandats du représentant autorisé défaillant.
 2
-
 Les frais du représentant autorisé suppléant sont supportés par le représentant autorisé suppléé ou ses ayants cause et, à
 leur défaut, par l'Etat.
-Art. 9
+Art. 9 3
 1
 
 Si les conditions prévues à l'article 4, alinéa 1, ne sont plus remplies ou que toute autre circonstance le justifie, le Tribunal
 cantonal retire ou suspend l'autorisation de pratiquer. Le représentant autorisé a le droit d'être entendu.
 2
-
 Le Tribunal cantonal désigne un représentant autorisé suppléant et publie sa décision.
-
 3
+Il applique par analogie les articles 28 à 30 de la loi sur la profession d'agent d'affaires breveté.
+Art. 10 2, 3
 
-Les articles 28 à 31 de la loi sur la profession d'agent d'affaires breveté Asont applicables par analogie.
+…
 
-Art. 10 2
-1
-
-Pour couvrir la responsabilité découlant de son activité professionnelle, le représentant autorisé remet au Tribunal
-cantonal une garantie de 200'000 francs.
-2
-
-Les dispositions légales relatives à la garantie fournie par les agents d'affaires brevetés sont applicables par analogie.
-
-Art. 11
+Art. 11 3
 1
 
 Les représentants autorisés sont tenus aux devoirs prévus aux articles 47 à 50 et 51 à 53 de la loi sur la profession d'agent
 d'affaires breveté A.
-Art. 12
+2
+Le Tribunal cantonal est compétent pour lever le secret professionnel (art. 48 1bis LPAg).
+Art. 12 3
 1
 
-Les articles 3a, 5, 6, 7, 8, 9, alinéas 1, 3 et 4, 10 et 11 de la loi sur la profession d'agent d'affaires breveté Asont applicables
-par analogie.
+Les articles 5, 6, 7, 8, 9, alinéas 1 et 3, 10 et 11 de la loi sur la profession d'agent d'affaires breveté sont applicables par
+analogie.
+2
+Le Tribunal cantonal applique par analogie l'article 11a de la loi sur la profession d'agent d'affaires breveté.
 Art. 13
 1
 
@@ -166,12 +141,12 @@ Le présent règlement entre en vigueur le 1er septembre 1997.
 
 Appouvé par le Département fédéral de justice et police le 8 juillet 1998.
 
+en vigueur
+Etat au 01.01.2013
+
 Tableau des modifications ( RRPLP )
 
 280.07.1
-
-en vigueur
-Etat au 01.01.2013
 
 Règlement concernant les représentants professionnels autorisés
 conformément à l'article 27, alinéa 2, LP (RRPLP)
@@ -187,6 +162,7 @@ ev le 01.09.1997
 (RA/FAO 1997 365)
 
 modif. en
+bloc le 07.04.1998
 
 (RA/FAO 1998 208)
 
@@ -194,83 +170,124 @@ ev le 01.07.1998
 
 (RA/FAO 1998 208)
 
-bloc le 07.04.1998
 Cette modification a été approuvée par le Département fédéral de justice et police le 8 juillet 1998.
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-1c
-Abrogation
 2
+
+Alinéa(s)
+1c
 
 280.07.1-02
 
+En vigueur le
+
+Etat
+Abrogation
+
 modif. en
+bloc le 02.03.2004
 
 (RA/FAO 2004 209)
+
+historique
 
 ev le 01.07.2004
 
-historique
-
 (RA/FAO 2004 209)
 
-bloc le 02.03.2004
 Cette modification a été approuvée par le Département fédéral de justice et police le 6 décembre 2004.
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-1
-Modification
 10
+
+Alinéa(s)
+1
 
 280.07.1-03
 
-modif. en
-
-(RA/FAO 14.12.2012)
-
-ev le 01.01.2013
-
-historique
-
-(RA/FAO 14.12.2012)
-
-bloc le 20.11.2012
-Actes liés
-Art.
-4
-9
-10
-11
-12
-12
-
-Alinéa(s)
-1 ch.3
-3
-2
-1
-2
-
 En vigueur le
 
 Etat
 Modification
+
+modif. en
+bloc le 20.11.2012
+
+(RA/FAO 14.12.2012)
+
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 14.12.2012)
+Actes liés
+
+Art.
+4
+
+Alinéa(s)
+1 ch.3
+
+9
+
+3
+
+En vigueur le
+
+10
+
+Etat
 Modification
+
+historique
+
+Modification
+
+historique
+
 Abrogation
-Introduction
-Modification
+
+historique
+
+11
+
+2
+
 Introduction
 
 historique
+
+12
+
+1
+
+Modification
+
 historique
+
+12
+
+2
+
+Introduction
+
 historique
-historique
-historique
-historique
+
+280.07.1-99
+Art.
+
+acte
+abrogé le 07.11.2017
+Alinéa(s)
+
+(RA/FAO 15.12.2017)
+
+En vigueur le
+
+ev le 01.01.2018
+
+Etat
+
+(RA/FAO 15.12.2017)
 
 280.07.1
 
@@ -283,12 +300,13 @@ lien vers acte en vigueur
 Règlement concernant les représentants professionnels autorisés
 conformément à l'article 27, alinéa 2, LP (RRPLP)
 du 15.07.1997
+
 Préambule
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 Comm. B : Loi du 05.09.1944 sur la représentation des parties ( RSV 176.11). Abrogé par décrêt
 du 16.12.2009
-Comm. C : Actuellement loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-Comm. D : Règlement du 07.07.1992 d'administration de l'ordre judiciaire ( RSV 173.01.3)
+Comm. C : Actuellement loi du 09.06.2015 sur la profession d'avocat (RSV 177.11)
+Comm. D : Règlement du 07.07.1992 d'administration de l'ordre judiciaire (RSV 173.01.3)
 
 Art. 1
 
@@ -300,28 +318,28 @@ Art. 3
 
 lien vers article
 
-Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
+Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
+Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
 
 Art. 9
 
 lien vers article
 
-Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
+Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
 
 Art. 11
 
 lien vers article
 
-Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
+Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
 
 Art. 12
 
 lien vers article
 
-Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
+Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
