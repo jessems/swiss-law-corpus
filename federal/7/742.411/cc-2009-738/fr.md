@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/738"
 title: "Ordonnance du 4 novembre 2009 sur le transport de marchandises par les entreprises de chemin de fer et de navigation (Ordonnance sur le transport de marchandises, OTM)"
 short: "OTM"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/738/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-738-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/738/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-738-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,24 +17,19 @@ de chemin de fer et de navigation
 742.411
 
 (Ordonnance sur le transport de marchandises, OTM)
-du 4 novembre 2009 (Etat le 1er janvier 2010)
+du 4 novembre 2009 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 1, 5, al. 1, 9, al. 3, 10, al. 4, et 17 de la loi fédérale
 du 19 décembre 2008 sur le transport de marchandises (LTM)1,
 arrête:
-Art. 1
+Art. 12
 
 Transport de marchandises dangereuses
 
-1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-
-communication édicte les prescriptions applicables au transport de marchandises
-dangereuses par des entreprises de transport ferroviaire, à câble et de navigation
-selon l’art. 1, al. 1, LTM dans le trafic national et international, et il édicte les dispositions d’exécution.
-2 L’entreprise peut restreindre le chargement et le déchargement de marchandises
-
-dangereuses à certaines stations et à certains terminaux.
+Les entreprises de chemin de fer, de transport à câbles ou de navigation visées à
+l’art. 1, al. 1, LTM peuvent restreindre le chargement et le déchargement de
+marchandises dangereuses à certaines stations et à certains terminaux.
 Art. 2
 
 Délais de livraison
@@ -54,9 +49,10 @@ pour les marchandises:
 1. jusqu’à 200 kilomètres, 36 heures,
 2. à partir de 200 kilomètres, 48 heures.
 
-3 Si un changement d’écartement intervient au cours du transport, le délai de livrai-
+3 Si
 
-son est, pour chaque changement d’écartement, prolongé de:
+un changement d’écartement intervient au cours du transport, le délai de
+livraison est, pour chaque changement d’écartement, prolongé de:
 a.
 
 12 heures pour les messageries;
@@ -65,13 +61,20 @@ b.
 
 24 heures pour les marchandises.
 
-4 Sont réputés jours fériés, et entraînent à ce titre une suspension du délai de livrai-
+4 Sont
 
-son, le Nouvel An, le Vendredi saint, le lundi de Pâques, l’Ascension, le lundi de
-Pentecôte, le 1er août, Noël et le 26 décembre, ainsi que les jours fériés cantonaux.
+réputés jours fériés, et entraînent à ce titre une suspension du délai de
+livraison, le Nouvel An, le Vendredi saint, le lundi de Pâques, l’Ascension, le lundi
+de Pentecôte, le 1er août, Noël et le 26 décembre, ainsi que les jours fériés
+cantonaux.
+
 RO 2009 6025
 1
 RS 742.41
+2
+Nouvelle teneur selon le ch. II 1 de l’annexe 3 à l’O du 31 oct. 2012 sur le transport de
+marchandises dangereuses par chemin de fer et par installation à câbles, en vigueur depuis
+le 1er janv. 2013 (RO 2012 6541).
 
 1
 
@@ -95,10 +98,11 @@ doit le remettre au plus vite au personnel de l’entreprise.
 à une récompense. Elle est tenue d’assurer, avec le soin approprié, la garde de l’objet
 trouvé.
 3 Elle doit avertir le propriétaire de l’objet, si elle le connaît.
-4 Si l’objet n’est pas réclamé dans les trois mois, l’entreprise est en droit de le vendre aux enchères. Si la valeur de l’objet trouvé est inférieure ou égale à 50 francs,
-l’entreprise peut le vendre aux enchères ou de gré à gré après un mois. Toute mise
-aux enchères doit être annoncée au public. Le produit de la vente aux enchères ou de
-la vente de gré à gré se substitue à l’objet.
+4 Si l’objet n’est pas réclamé dans les trois mois, l’entreprise est en droit de le
+vendre aux enchères. Si la valeur de l’objet trouvé est inférieure ou égale à 50
+francs, l’entreprise peut le vendre aux enchères ou de gré à gré après un mois. Toute
+mise aux enchères doit être annoncée au public. Le produit de la vente aux enchères
+ou de la vente de gré à gré se substitue à l’objet.
 5 Les objets trouvés périssables ou dont la garde est onéreuse peuvent être mis en
 
 vente immédiatement. Le produit de la vente se substitue à l’objet.
@@ -112,14 +116,14 @@ Art. 6
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 5 novembre 1986 sur le transport public2 est abrogée.
+L’ordonnance du 5 novembre 1986 sur le transport public3 est abrogée.
 Art. 7
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-2
+3
 
 2
 
