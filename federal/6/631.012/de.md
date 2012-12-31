@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20121201-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Dezember 2012)
+vom 4. April 2007 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -726,7 +726,9 @@ Jan. 2012 (AS 2012 701), vom 29. Febr. 2012 (AS 2012 953), vom 27. März 2012
 (AS 2012 2581), der V der OZD vom 29. Mai 2012 (AS 2012 3135), vom 26. Juni 2012
 (AS 2012 3779), vom 27. Juli 2012 (AS 2012 4171), vom 27. Aug. 2012 (AS 2012 4581),
 der V des EFD vom 21. Sept. 2012 (AS 2012 5273), der V der OZD vom 26. Sept. 2012
-(AS 2012 5419) und vom 28. Nov. 2012, in Kraft seit 1. Dez. 2012 (AS 2012 6799).
+(AS 2012 5419), vom 28. Nov. 2012 (AS 2012 6799), der V des EFD vom 9. Nov. 2012
+(AS 2012 6289), und der V der OZD vom 19. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS
+2013 25).
 SR 632.10 Anhang
 
 631.012
@@ -785,10 +787,6 @@ Bruteier
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur Herstellung von
 Tierfutter für andere
 als landwirtschaftliche
@@ -803,7 +801,13 @@ Hausgeflügel)
 zur Herstellung von
 Gelatine
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 ––.10
+
+—.10
 
 zur Herstellung von
 Tierfutter für andere
@@ -841,8 +845,6 @@ Produkten
 zur Mastkükenproduktion
 
 50.—
-
-—.10
 
 —.10
 
@@ -1064,7 +1066,7 @@ Hartweizen
 zur Herstellung von
 Futtermittelenzymen
 
-3.—
+frei
 
 6.37
 
@@ -1310,7 +1312,7 @@ Fr. je 100 kg
 brutto
 
 frei
-1.50
+frei
 frei
 20.—
 20.—
@@ -1378,15 +1380,6 @@ Ernährung ohne
 Futtermittelanfall
 zu technischen
 Zwecken
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-4.50
-10.—
-10.—
-
 zu technischen
 Zwecken
 zu technischen
@@ -1397,7 +1390,18 @@ Futtermittelanfall
 zu technischen
 Zwecken
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+4.50
+10.—
+10.—
+
 40.—
+40.—
+10.—
+10.—
 
 zur menschlichen
 Ernährung ohne
@@ -1423,14 +1427,11 @@ zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
 
-40.—
-10.—
 10.—
 
 10.—
 10.—
 
-10.—
 6.40
 
 631.012
@@ -1469,10 +1470,6 @@ in Flocken oder gemahlen
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur Herstellung von
 fertigen Haferprodukten
 für die menschliche
@@ -1483,7 +1480,14 @@ Futtermittelanfall
 zur Herstellung von
 Cornflakes
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 —.60
+
+10.—
+––.20
 
 zu technischen
 Zwecken
@@ -1522,9 +1526,6 @@ die menschliche
 Ernährung
 zu technischen
 Zwecken
-
-10.—
-––.20
 
 40.—
 10.—
@@ -1993,9 +1994,9 @@ Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren.)
 
-140.20
-
 1.—
+
+140.20
 
 139.75
 
@@ -2824,8 +2825,8 @@ Rohzucker, fest, unbearbeitet, ohne
 13 00
 14 00
 1702.
-Glukose, fest, chemisch rein oder nicht
-30 29
+Glukose, fest, chemisch rein oder
+30 29 nicht
 30 38
 1702.
 Glukosesirup
@@ -3539,6 +3540,8 @@ Stickerei
 
 ––.10
 
+25.—
+
 Ausbrennstoff für die
 Stickerei
 
@@ -3560,8 +3563,6 @@ gewerbsmässige
 Stickerei
 
 ––.10
-
-25.—
 
 ––.10
 
@@ -3604,11 +3605,19 @@ g, jedoch nicht mehr als 120 g
 Gewebe aus Baumwolle, roh oder
 12 00/ rohcremiert, mit einem Quadratmeter19 00 gewicht von mehr als 120 g
 5209.
+Gewebe aus Baumwolle, mit einem
+1100 Anteil an Baumwolle von
+1200 85 Gewichtsprozent oder mehr
+5209.
 11 00/
 19 00
 5210.
 11 00
 19 00
+5211.
+Gewebe aus Baumwolle, mit einem
+1100 Anteil an Baumwolle von weniger als
+1200 85 Gewichtsprozent
 5211.
 11 00/
 19 00
@@ -3630,20 +3639,15 @@ Einzelverkauf
 5402.
 Multifilament-Garne aus Polyester, im
 20 00 Titerbereich von 220 bis 5500 Dezitex
-
 5208.
+
+5402.
+
+36
 
 Cordura, texturierte Garne aus
 31 00 Polyamid, mit einem Titer von
 180 bis 370 dtex
-5402.
-Cordura, texturierte Garne aus Polya32 00 mid, mit einem Titer von 560 dtex
-5402.
-Synthetische Filamentgarne (Elasto44 00 merfäden) aus Polyurethan, roh,
-49 00 gebleicht oder weiss mattiert, unge59 00 zwirnt, nicht texturiert, nicht in Aufmachung für den Einzelverkauf
-5402.
-
-36
 
 Zollansatz
 Fr. je 100 kg
@@ -3657,6 +3661,16 @@ gewerbsmässige
 Stickerei
 
 20.—
+
+zur Herstellung von
+Schleifmittelunterlagen
+
+––.10
+
+zur Herstellung von
+Schleifmittelunterlagen
+
+––.10
 
 zur Herstellung von
 Seilen, Kordeln,
@@ -3674,18 +3688,9 @@ Weben
 
 ––.50
 
-zum Zwirnen oder
-Weben
-zum Umspinnen oder
-Umzwirnen
-
-40.—
-
 10.—
 
 55.—
-
-10.—
 
 631.012
 
@@ -3695,32 +3700,19 @@ Tarifnummer
 
 Warenbezeichnung
 
-Verwendung
-
 5402.
 
+Cordura, texturierte Garne aus Polya32 00 mid, mit einem Titer von 560 dtex
+5402.
+Synthetische Filamentgarne (Elasto44 00 merfäden) aus Polyurethan, roh,
+49 00 gebleicht oder weiss mattiert, unge59 00 zwirnt, nicht texturiert, nicht in Aufmachung für den Einzelverkauf
+5402.
 Synthetische Filamentgarne
-
-zur Herstellung von
-Kautschukfäden und
--kordeln, mit Spinnstoffen überzogen der
-Tarifnummer 5604.1000
-oder Bindfäden (Schnüren), Seilen und Tauen
-der Tarifnummer 5607
-zur Herstellung von
-Kautschukfäden und
--kordeln, mit Spinnstoffen überzogen der
-Tarifnummer 5604.1000
-oder Bindfäden (Schnüren), Seilen und Tauen
-der Tarifnummer 5607
-zum Umspinnen oder
-Umzwirnen
-
-5403.
-
 31 00
 33 00
 45 00
+
+5403.
 
 10 00
 
@@ -3759,9 +3751,36 @@ Gewebe aus synthetischen
 71 00
 72 00
 81 00
-82 00
-91 00
-92 00
+
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+zum Zwirnen oder
+Weben
+zum Umspinnen oder
+Umzwirnen
+
+40.—
+
+zur Herstellung von
+Kautschukfäden und
+-kordeln, mit Spinnstoffen überzogen der
+Tarifnummer 5604.1000
+oder Bindfäden (Schnüren), Seilen und Tauen
+der Tarifnummer 5607
+zur Herstellung von
+Kautschukfäden und
+-kordeln, mit Spinnstoffen überzogen der
+Tarifnummer 5604.1000
+oder Bindfäden (Schnüren), Seilen und Tauen
+der Tarifnummer 5607
+zum Umspinnen oder
+Umzwirnen
+
+––.10
 
 zur Herstellung von
 Bürsten- und Pinselwaren, Besen und Staubwischern
@@ -3778,16 +3797,13 @@ Tarifnummer 6302
 gewerbsmässige
 Stickerei
 
-Zollansatz
-Fr. je 100 kg
-brutto
+30.—
 
-––.10
+10.—
 
 ––.10
 
 10.—
-30.—
 
 ––.50
 ––.10
@@ -3798,15 +3814,17 @@ brutto
 
 631.012
 
-Zollordnung im Allgemeinen
-
 Tarifnummer
+
+Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
 Verwendung
 
-5407.
+Zollansatz
+Fr. je 100 kg
+brutto
 
 Gewebe aus Filamentgarnen aus
 Polyvinylalkohol, roh oder gefärbt,
@@ -3819,27 +3837,36 @@ Stickerei
 
 30.—
 
+5408.
+
 gewerbsmässige
 Stickerei
 
 70.—
 
-zur Herstellung von
-Kautschukfäden und
--kordeln, mit Spinnstoffen überzogen der
-Tarifnummer 5604.1000
-oder Bindfäden (Schnüren), Seilen und Tauen
-der Tarifnummer 5607
-zur Herstellung von
-Kautschukfäden und
--kordeln, mit Spinnstoffen überzogen der
-Tarifnummer 5604.1000
-oder Bindfäden (Schnüren), Seilen und Tauen
-der Tarifnummer 5607
-gewerbsmässige
-Stickerei
-
 ––.10
+
+5510.
+
+zur Herstellung von
+Kautschukfäden und
+-kordeln, mit Spinnstoffen überzogen der
+Tarifnummer 5604.1000
+oder Bindfäden (Schnüren), Seilen und Tauen
+der Tarifnummer 5607
+zur Herstellung von
+Kautschukfäden und
+-kordeln, mit Spinnstoffen überzogen der
+Tarifnummer 5604.1000
+oder Bindfäden (Schnüren), Seilen und Tauen
+der Tarifnummer 5607
+zur Herstellung von
+Schleifmittelunterlagen
+
+82 00
+91 00
+92 00
+5407.
 
 71 00
 72 00
@@ -3847,8 +3874,6 @@ Stickerei
 82 00
 91 00
 92 00
-
-5408.
 
 Gewebe aus künstlichen Filamentgar21 00 nen, einschliesslich Gewebe aus Er31 00 zeugnissen der Nr. 5405, roh,
 gebleicht oder weiss mattiert
@@ -3858,14 +3883,16 @@ Garne aus synthetischen Kurzfasern
 99 10
 99 20
 
-5510.
+5512.
 
 11 00
 
 Garne aus künstlichen Kurzfasern
 
+Gewebe aus synthetischen Kurzfasern,
+1100 mit einem Anteil an PolyesterKurzfasern von 85 Gewichtsprozent
+oder mehr, roh oder gebleicht
 5512.
-
 Gewebe aus synthetischen Kurzfasern,
 11 00 roh, gebleicht oder gefärbt
 19 10
@@ -3880,19 +3907,12 @@ Quadratmetergewicht von
 Gewebe aus Polyester-Kurzfasern
 11 00
 
-5513.
-5514.
-
 38
 
-11 00/
-29 00
-11 00/
-29 00
+gewerbsmässige
+Stickerei
 
-Zollansatz
-Fr. je 100 kg
-brutto
+––.10
 
 ––.10
 
@@ -3910,14 +3930,6 @@ Tarifnummer 6302
 
 ––.10
 
-– nicht mehr als 170 g
-
-50.—
-
-– mehr als 170 g
-
-50.—
-
 631.012
 
 Zollerleichterungsverordnung
@@ -3926,8 +3938,23 @@ Tarifnummer
 
 Warenbezeichnung
 
-5515.
+5513.
 
+– nicht mehr als 170 g
+
+5514.
+
+11 00/
+29 00
+
+Gewebe aus synthetischen Kurzfasern,
+1100 mit einem Anteil an solchen Fasern
+1200 von weniger als 85 Gewichtsprozent
+5514.
+– mehr als 170 g
+11 00/
+29 00
+5515.
 Andere Gewebe aus synthetischen
 11 10 Kurzfasern, roh, gebleicht oder gefärbt
 11 20
@@ -3970,23 +3997,18 @@ Andere gewirkte oder gestrickte Stoffe
 21 00 aus Baumwolle
 23 00
 
-6006.
-
-Andere gewirkte oder gestrickte Stoffe
-31 00 aus synthetischen Fasern
-33 00
-
-6210.
-
-Bekleidung aus Vliesstoff aus
-10 00 Polypropylen oder Polyethylen,
-für den Einmalgebrauch
-
 Verwendung
 
 Zollansatz
 Fr. je 100 kg
 brutto
+
+50.—
+zur Herstellung von
+Schleifmittelunterlagen
+
+––.10
+50.—
 
 gewerbsmässige
 Stickerei
@@ -4017,23 +4039,10 @@ Heizvorrichtung) der
 Tarifnummer 6301 oder
 von Bettwäsche der
 Tarifnummer 6302
-zur Konfektion von
-Bettdecken (andere als
-solche mit elektrischer
-Heizvorrichtung) der
-Tarifnummer 6301 oder
-von Bettwäsche der
-Tarifnummer 6302
-zur Verwendung in
-Spitälern und Kliniken
 
 ––.10
 
 38.—
-
-––.10
-
-40.––
 
 39
 
@@ -4044,6 +4053,18 @@ Tarifnummer
 Zollordnung im Allgemeinen
 
 Warenbezeichnung
+
+6006.
+
+Andere gewirkte oder gestrickte Stoffe
+31 00 aus synthetischen Fasern
+33 00
+
+6210.
+
+Bekleidung aus Vliesstoff aus
+10 00 Polypropylen oder Polyethylen,
+für den Einmalgebrauch
 
 6307.
 
@@ -4098,24 +4119,6 @@ Bijouterie- und Juwelierwaren und
 Gold- und Silberschmiedewaren
 11 90 und Teile davon, aus Silber
 
-7114.
-
-Gold- und Silberschmiedwaren und
-19 90 Teile davon, aus anderen Edelmetallen
-
-7115.
-7204.
-
-90 20
-
-Andere Waren aus Gold oder Platin
-
-Gebrauchte Automobile aus Eisen
-49 00 oder Stahl
-7217.
-Draht aus Eisen oder nicht legiertem
-10 10 Stahl
-
 40
 
 Verwendung
@@ -4123,6 +4126,18 @@ Verwendung
 Zollansatz
 Fr. je 100 kg
 brutto
+
+zur Konfektion von
+Bettdecken (andere als
+solche mit elektrischer
+Heizvorrichtung) der
+Tarifnummer 6301 oder
+von Bettwäsche der
+Tarifnummer 6302
+zur Verwendung in
+Spitälern und Kliniken
+
+––.10
 
 zur Verwendung in
 Spitälern und Kliniken
@@ -4168,6 +4183,56 @@ von Edelmetallen
 zum Einschmelzen und
 zur Wiedergewinnung
 von Edelmetallen
+
+40.––
+
+27.—
+8.––
+8.––
+8.––
+8.––
+8.––
+8.––
+8.––
+
+631.012
+
+Zollerleichterungsverordnung
+
+Tarifnummer
+
+7114.
+7115.
+
+Warenbezeichnung
+
+Gold- und Silberschmiedwaren und
+19 90 Teile davon, aus anderen Edelmetallen
+90 20
+
+Andere Waren aus Gold oder Platin
+
+7204.
+
+Gebrauchte Automobile aus Eisen
+49 00 oder Stahl
+7217.
+Draht aus Eisen oder nicht legiertem
+10 10 Stahl
+7225.
+Elektrobleche aus Siliciumstahl, in
+11 11/ Tafeln oder Bändern, ohne Rücksicht
+19 90 auf die Breite
+7226.
+7601.
+7605.
+
+Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
 zum Einschmelzen und
 zur Wiedergewinnung
 von Edelmetallen
@@ -4180,66 +4245,17 @@ zum Shreddern
 
 zur Herstellung
 von Drahtstiften
-
-––.10
-
-27.—
-
-8.––
-8.––
-8.––
-8.––
-8.––
-8.––
-8.––
-8.––
-frei
-
-631.012
-
-Zollerleichterungsverordnung
-
-Tarifnummer
-
-7225.
-
-7226.
-7601.
-7605.
-
-Warenbezeichnung
-
-Elektrobleche aus Siliciumstahl, in
-11 11/ Tafeln oder Bändern, ohne Rücksicht
-19 90 auf die Breite
-
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zum Bau des
 elektrischen Teiles
 von Maschinen und
 Apparaten
 
+––.10
+
+8.––
+frei
+
 —.20
-
-zum Pressen, Walzen
-oder Ziehen
-zum Ziehen und
-zur industriellen
-Weiterverarbeitung
-zum Einbau in Motortransportkarren für die
-Landwirtschaft der
-Tarifnummer 8704
-zum Einbau in
-Maschinen, Apparate
-und mechanische Geräte
-des Kapitels 84
-
-10.—
 
 11 11/
 19 90
@@ -4259,6 +4275,20 @@ Diesel- oder Halbdieselmotoren
 20 90 der zum Antrieb von Fahrzeugen
 des Kapitels 87 verwendeten Art
 
+zum Pressen, Walzen
+oder Ziehen
+zum Ziehen und
+zur industriellen
+Weiterverarbeitung
+zum Einbau in Motortransportkarren für die
+Landwirtschaft der
+Tarifnummer 8704
+zum Einbau in
+Maschinen, Apparate
+und mechanische Geräte
+des Kapitels 84
+
+10.—
 —.60
 21.––
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20121201-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er décembre 2012)
+du 4 avril 2007 (Etat le 1er janvier 2013)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -768,9 +768,10 @@ du 21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
 (RO 2012 953), du 27 mars 2012 (RO 2012 1603), de la DGD du 25 avril 2012
 (RO 2012 2395), du DFF du 27 avril 2012 (RO 2012 2581), de la DGD du 29 mai 2012,
 (RO 2012 3135), du 26 juin 2012 (RO 2012 3779), du 27 juil. 2012 (RO 2012 4171), du
-27 août 2012 (RO 2012 4581), du DFF du 21 sept. 2012 (RO 2012 5273), de la DGD du
-26 sept. 2012 (RO 2012 5419) et du 28 nov. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6799).
+27 août 2012 (RO 2012 4581), du DFF du 21 sept. 2012 (RO 2012 5273), de la DGD
+du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
+9 nov. 2012 (RO 2012 6289) et de la DGD du 19 déc. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2013 25).
 RS 632.10 annexe
 
 11
@@ -833,6 +834,10 @@ n’excédant pas 100 g et d’une longueur n’excédant pas 20 cm
 
 Emploi
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
@@ -855,6 +860,9 @@ lapins et les volailles
 domestiques)
 pour la fabrication
 de gélatine
+
+—.10
+
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
@@ -879,15 +887,10 @@ pour l’élevage piscicole
 de poissons de
 consommation
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 —.10
 
 —.10
 
-—.10
 —.10
 
 —.10
@@ -922,43 +925,6 @@ d’engraissement
 œufs de transformation
 destinés à l’industrie
 alimentaire
-
-50.—
-
-œufs de transformation
-destinés à l’industrie
-alimentaire, pour la
-production de jaunes
-d’œufs liquides entrant
-dans la fabrication
-industrielle de produits
-du numéro de tarif
-2103.9000
-pour la fabrication
-industrielle de produits
-du numéro du
-tarif 2103.9000
-pour la fabrication de
-fourrages pour animaux
-autres que de rente
-(Sont considérés comme animaux de rente:
-les animaux des espèces
-chevaline, bovine,
-porcine, ovine et
-caprine, ainsi que les
-lapins et les volailles
-domestiques)
-pour la production de
-fleurs coupées par
-forçage
-pour la fabrication de
-succédanés du café
-pour la fabrication de
-confitures
-pour la fabrication
-de spiritueux
-
-1.—
 
 0405.
 0407.
@@ -1014,13 +980,50 @@ Cerises
 29 10
 29 11
 
+œufs de transformation
+destinés à l’industrie
+alimentaire, pour la
+production de jaunes
+d’œufs liquides entrant
+dans la fabrication
+industrielle de produits
+du numéro de tarif
+2103.9000
+pour la fabrication
+industrielle de produits
+du numéro du
+tarif 2103.9000
+pour la fabrication de
+fourrages pour animaux
+autres que de rente
+(Sont considérés comme animaux de rente:
+les animaux des espèces
+chevaline, bovine,
+porcine, ovine et
+caprine, ainsi que les
+lapins et les volailles
+domestiques)
+pour la production de
+fleurs coupées par
+forçage
+pour la fabrication de
+succédanés du café
+pour la fabrication de
+confitures
+pour la fabrication
+de spiritueux
+
 Taux du droit
 Fr. par 100 kg
 brut
 
+50.—
+
 20.––
 1.—
 35.—
+
+1.—
 
 1.—
 
@@ -1163,7 +1166,7 @@ L’allégement douanier est octroyé si,
 en moyenne, au cours d’un trimestre
 civil, au moins 64 % de produits de la
 mouture sont extraits du blé dur et
-utilisés conformément à l’engagement
+utilisés conformément à l'engagement
 d’emploi.
 1001.
 Froment (blé) tendre
@@ -1222,7 +1225,7 @@ pour la fabrication
 d’enzymes pour les
 fourrages
 
-3.—
+exempt
 
 pour la fabrication de
 farine de gonflement
@@ -1271,7 +1274,7 @@ exempt
 1.85
 ––.10
 —.50
-––.85
+0.85
 
 —.60
 
@@ -1416,7 +1419,7 @@ exempt
 
 exempt
 
-1.50
+exempt
 
 exempt
 
@@ -1610,6 +1613,8 @@ corn flakes
 
 10.—
 
+—.60
+
 pour usages techniques
 
 1.—
@@ -1646,11 +1651,9 @@ pour l’alimentation
 humaine
 pour usages techniques
 
-––.35
+—.35
 
 6.40
-
-—.60
 
 10.—
 —.20
@@ -1761,12 +1764,11 @@ techniques
 pour usages techniques
 pour usages techniques
 pour usages techniques
-pour l’extraction
-d’huile et la fabrication
-industrielle de produits
-du no de tarif 2103.9000
-pour l’extraction
-d’huile et la fabrication
+pour l’extraction d’huile
+et la fabrication industrielle de produits du
+no de tarif 2103.9000
+pour l’extraction d’huile
+et la fabrication
 industrielle de produits
 du numéro du tarif
 2103.9000
@@ -1782,7 +1784,7 @@ brut
 10.—
 exempt
 
-exemp
+exempt
 
 1.85
 
@@ -1813,8 +1815,8 @@ Emploi
 
 Graines de tournesol
 
-pour l’extraction
-d’huile et la fabrication
+pour l’extraction d’huile
+et la fabrication
 industrielle de produits
 du numéro du tarif
 2103.9000
@@ -2170,10 +2172,6 @@ huiles ou fractions du no 1509
 
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 pour raffinage subséquent et puis fabrication
 de graisses et huiles
 alimentaires
@@ -2185,7 +2183,13 @@ pour la fabrication
 de graisses et d’huiles
 alimentaire
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 140.90
+
+144.90
 
 pour la fabrication
 de graisses et d’huiles
@@ -2200,8 +2204,6 @@ pour usages techniques
 pour usages techniques
 
 1.—
-
-144.90
 
 23
 
@@ -3027,7 +3029,8 @@ pour usages techniques
 
 2.—
 
-utilisé comme substance nutritive pour les
+utilisé comme substance
+nutritive pour les
 bactéries lors de la
 fabrication de produits
 pharmaceutiques
@@ -3044,9 +3047,8 @@ industrielle
 pour la mise en œuvre
 industrielle
 pour la mise en œuvre
-et conditionnement
-dans des récipients
-hermétiquement fermés
+et conditionnement dans
+des récipients hermétiquement fermés
 n’excédant pas 5 kg
 ainsi que fabrication
 industrielle de poudre
@@ -3115,6 +3117,7 @@ Jus de raisin, non concentré, non
 61 11 fermenté, sans addition d’alcool, en
 récipients d’une contenance
 excédant 3 l
+
 2009.
 
 Jus autres que de fruits tropicaux,
@@ -3273,6 +3276,15 @@ d’extraits,
 de poudre et de flocons
 pour l’industrie alimentaire
 pour la mise en œuvre
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+1.—
+
+10.—
+
 pour la fabrication
 industrielle de produits
 du numéro du tarif
@@ -3287,6 +3299,9 @@ condiments pour
 potages, etc.)
 pour la fabrication de
 gommes à mâcher
+
+10.—
+
 pour la mise en œuvre,
 autre que pour la
 fabrication de boissons
@@ -3310,22 +3325,13 @@ pour l’utilisation
 comme adjuvant de
 panification
 
-Taux du droit
-Fr. par 100 kg
-brut
-
-1.—
-
-10.—
-10.—
+4.—
 
 ––.10
 ––.10
 20.—
 
 ––.10
-
-4.—
 
 18.—
 
@@ -3350,11 +3356,9 @@ Préparations d’aliments pour animaux
 90 81 sans valeur nutritive
 90 82 Remarque:
 90 89
-Indiquer dans la déclaration en
-douane d’importation le nom du
-produit selon l’autorisation de la
-Station de recherche Agroscope
-Liebefeld-Posieux ALP.
+Indiquer dans la déclaration en douane d’importation le nom du produit
+selon l’autorisation de la Station de
+recherche Agroscope LiebefeldPosieux ALP.
 2903.
 Chloroforme (trichlorométhane),
 13 00 technique
@@ -3422,11 +3426,10 @@ raffinage ou synthèse
 pour la fabrication de
 cétènes ou de dicétènes
 pour la fabrication de
-produits auxiliaires
-pour l’industrie textile,
-ainsi que pour
-l’enduction de papiers
-dits «autocopiants»
+produits auxiliaires pour
+l’industrie textile, ainsi
+que pour l’enduction de
+papiers dits «autocopiants»
 pour la mise en œuvre
 
 1.50
@@ -3581,6 +3584,11 @@ ou de présentoirs
 
 ––.10
 
+—.10
+
+––.10
+––.10
+
 pour la fabrication
 de cartons d’emballages
 ou de présentoirs
@@ -3594,11 +3602,6 @@ cigarettes (hinge
 lid/HL)
 
 6.—
-
-—.10
-
-––.10
-––.10
 
 631.012
 
@@ -3759,9 +3762,20 @@ Tissus de coton
 23 00
 
 5209.
+5209.
 5210.
 5211.
+5211.
 5212.
+5402.
+
+Tissus de coton, contenant au moins
+11 00 85 % en poids de coton
+12 00
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 broderie industrielle
 
@@ -3782,6 +3796,13 @@ couvertures de lits
 du tarif 6301 ou de
 linge de lit du numéro
 du tarif 6302
+pour la fabrication de
+supports pour abrasifs
+
+––.10
+
+pour la fabrication de
+supports pour abrasifs
 
 ––.10
 
@@ -3792,8 +3813,15 @@ pour le guipage
 
 ––.50
 
+––.10
+
+11 00/
+19 00
 11 00
 19 00
+Tissus de coton, contenant moins de
+11 00 85 % en poids de coton
+12 00
 11 00/
 19 00
 11 00
@@ -3812,40 +3840,18 @@ au détail
 5402.
 Fils de multifilaments de polyester,
 20 00 titrant de 220 à 5500 décitex
-Cordura, fils texturés de polyamide,
-31 00 titrant de 180 à 370 dtex
-5402.
-Cordura, fils texturés de polyamide,
-32 00 titrant de 560 dtex
 
 38
-
-Taux du droit
-Fr. par 100 kg
-brut
-
-11 00/
-19 00
-
-5402.
-
-5402.
 
 Emploi
 
 pour la fabrication de
 cordes, cordelettes,
 rubans et sangles
-pour le retordage ou le
-tissage
-pour le retordage ou le
-tissage
 
 10.—
 
 ––.50
-55.—
-40.—
 
 631.012
 
@@ -3855,6 +3861,14 @@ No du tarif
 
 Désignation de la marchandise
 
+5402.
+
+Cordura, fils texturés de polyamide,
+31 00 titrant de 180 à 370 dtex
+5402.
+Cordura, fils texturés de polyamide,
+32 00 titrant de 560 dtex
+5402.
 Fils de filaments synthétiques
 44 00 (élastomères) en polyuréthane, écrus,
 49 00 blanchis ou matés en blanc, simples,
@@ -3866,35 +3880,7 @@ Fils de filaments synthétiques
 33 00
 45 00
 
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
-5402.
-
-pour le guipage
-
-10.—
-
-––.10
-
 5403.
-
-pour la fabrication de
-fils et cordes de caoutchouc, recouverts de
-textiles du numéro du
-tarif 5604.1000 ou de
-fils, ficelles et cordages
-du numéro du tarif 5607
-pour la fabrication de
-fils et cordes de caoutchouc, recouverts de
-textiles du numéro du
-tarif 5604.1000 ou de
-fils, ficelles et cordages
-du numéro du tarif 5607
-pour le guipage
 
 Fils à haute ténacité en rayonne
 10 00 viscose
@@ -3917,6 +3903,70 @@ Lames de polypropylène fibrillées
 Tissus obtenus à partir de fils à haute
 10 00 ténacité de nylon ou d'autres polyamides ou de polyester
 
+Emploi
+
+pour le retordage ou le
+tissage
+pour le retordage ou le
+tissage
+pour le guipage
+
+pour la fabrication de
+fils et cordes de caoutchouc, recouverts de
+textiles du numéro du
+tarif 5604.1000 ou de
+fils, ficelles et cordages
+du numéro du tarif 5607
+pour la fabrication de
+fils et cordes de caoutchouc, recouverts de
+textiles du numéro du
+tarif 5604.1000 ou de
+fils, ficelles et cordages
+du numéro du tarif 5607
+pour le guipage
+pour la fabrication
+d’ouvrages de brosserie,
+pinceaux, balais et
+plumeaux
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+pour la confection de
+couvertures de lits
+(autres que les couvertures chauffantes
+électriques) du numéro
+du tarif 6301 ou de
+linge de lit du numéro
+du tarif 6302
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+55.—
+40.—
+10.—
+
+––.10
+
+––.10
+
+10.—
+30.—
+
+––.50
+––.10
+
+39
+
+631.012
+
+No du tarif
+
+Régime général
+
+Désignation de la marchandise
+
 5407.
 
 Tissus de fils de filaments synthéti41 00 ques, écrus, blanchis, matés en blanc
@@ -3933,45 +3983,7 @@ Tissus de fils de filaments synthéti41 00 ques, écrus, blanchis, matés en bla
 82 00
 91 00
 92 00
-
-pour la fabrication
-d’ouvrages de brosserie,
-pinceaux, balais et
-plumeaux
-pour la fabrication de
-cordes, cordelettes,
-rubans et sangles
-pour la confection de
-couvertures de lits
-(autres que les couvertures chauffantes
-électriques) du numéro
-du tarif 6301 ou de
-linge de lit du numéro
-du tarif 6302
-broderie industrielle
-
-––.10
-
-10.—
-30.—
-
-––.50
-––.10
-
-100.—
-
-39
-
-631.012
-
-No du tarif
-
-Régime général
-
-Désignation de la marchandise
-
 5407.
-
 Tissus de fils de filaments en alcool
 71 00 de polyvinyle, écrus ou teints, d’un
 72 00 poids n’excédant pas 50 g par m2
@@ -3991,22 +4003,35 @@ Fils de fibres synthétiques disconti21 00 nues
 
 5510.
 
-5512.
-
 11 00
+
+5512.
 
 Fils de fibres artificielles discontinues
 
+Tissus de fibres synthétiques disconti11 00 nues contenant au moins 85 % en
+poids de fibres discontinues de
+polyester, écrus ou blanchis
+5512.
 Tissus de fibres synthétiques
 11 00 discontinues, écrus, blanchis ou teints
 19 10
 21 00
+29 10
+91 00
+99 10
+
+40
 
 Emploi
 
 Taux du droit
 Fr. par 100 kg
 brut
+
+broderie industrielle
+
+100.—
 
 tissus de fond pour la
 broderie chimique
@@ -4029,6 +4054,11 @@ textiles du numéro du
 tarif 5604.1000 ou de
 fils, ficelles et cordages
 du numéro du tarif 5607
+pour la fabrication de
+supports pour abrasifs
+
+––.10
+
 broderie industrielle
 
 ––.10
@@ -4037,9 +4067,14 @@ broderie industrielle
 
 50.—
 
-29 10
-91 00
-99 10
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
 Tissus de fibres synthétiques
 discontinues, écrus, blanchis ou teints,
 d’un poids par m2
@@ -4049,13 +4084,18 @@ Tissus en fibres discontinues de
 
 5513.
 5514.
-
-40
+5514.
 
 11 00/
 29 00
 11 00/
 29 00
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 broderie industrielle
 pour la confection de
@@ -4076,16 +4116,9 @@ du tarif 6302
 
 50.—
 
-631.012
-
-Ordonnance sur les allégements douaniers
-
-No du tarif
-
-Désignation de la marchandise
-
+Tissus de fibres synthétiques disconti11 00 nues, contenant moins de 85 % en
+12 00 poids de ces fibres
 5515.
-
 Autres tissus de fibres synthétiques
 11 10 discontinues, écrus, blanchis ou teints
 11 20
@@ -4119,32 +4152,11 @@ Rubans en tissu de fibres synthétiques
 Bonneterie de jute, imprégnée de
 91 00 caoutchouc naturel par immersion, en
 pièces
-5911.
-Etoffes pour cardes, avec intercalation
-10 00 ou recouvrement de caoutchouc ou de
-matières similaires
-6006.
-Autres étoffes de bonneterie de coton
-21 00
-23 00
 
-6006.
+pour la fabrication de
+supports pour abrasifs
 
-Autres étoffes de bonneterie de fibres
-31 00 synthétiques
-33 00
-
-6210.
-
-Vêtements en nontissés de
-10 00 polypropylène ou de polyéthylène,
-à usage unique
-
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
+––.10
 
 broderie industrielle
 
@@ -4159,10 +4171,43 @@ fermetures à glissière
 pour la fabrication
 d’antidérapants pour
 tapis
+
+104.––
+38.—
+
+41
+
+631.012
+
+No du tarif
+
+Régime général
+
+Désignation de la marchandise
+
+Etoffes pour cardes, avec intercalation
+10 00 ou recouvrement de caoutchouc ou de
+matières similaires
+6006.
+Autres étoffes de bonneterie de coton
+21 00
+23 00
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+5911.
+
 pour la fabrication de
 garnitures de cardes
 
-104.––
+5. —
+––.10
+
+6006.
 
 pour la confection de
 couvertures de lits
@@ -4180,28 +4225,54 @@ linge de lit du numéro
 du tarif 6302
 pour utilisation dans les
 hôpitaux et cliniques
-
-––.10
-
-38.—
-5. —
-
-––.10
+pour utilisation dans les
+hôpitaux et cliniques
 
 40.––
 
-41
+pour la prévention des
+pandémies
 
-631.012
+40.––
 
-No du tarif
+pour l’effilochage ou la
+fabrication de chiffons
 
-Régime général
+—.03
 
-Désignation de la marchandise
+pour la fabrication de
+patins à glace ou à
+roulettes
+pour la fabrication de
+filtres
 
+48.—
+
+pour la fonte et la
+récupération des métaux
+précieux
+pour la fonte et la
+récupération des métaux
+précieux
+pour la fonte et la
+récupération des métaux
+précieux
+pour la fonte et la
+récupération des métaux
+précieux
+
+8.––
+
+Autres étoffes de bonneterie de fibres
+31 00 synthétiques
+33 00
+
+6210.
+
+Vêtements en nontissés de
+10 00 polypropylène ou de polyéthylène,
+à usage unique
 6307.
-
 Autres articles confectionnés
 90 99 en nontissés de polypropylène ou de
 polyéthylène, à usage unique
@@ -4228,7 +4299,8 @@ Argent, sous formes mi-ouvrées
 7108.
 7110.
 7110.
-7113.
+
+42
 
 13 00
 
@@ -4240,6 +4312,26 @@ Platine, sous formes brutes ou en
 29 00
 
 Palladium
+
+––.10
+
+40.––
+
+27.—
+
+8.––
+8.––
+8.––
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+7113.
+
+Désignation de la marchandise
 
 Articles de bijouterie ou de joaillerie
 11 00 et leurs parties, en argent
@@ -4254,7 +4346,6 @@ Articles d'orfèvrerie et leurs parties,
 11 90 en argent
 7114.
 7115.
-7204.
 
 Articles d’orfèvrerie et leurs parties,
 19 90 en autres métaux précieux
@@ -4262,110 +4353,59 @@ Articles d’orfèvrerie et leurs parties,
 
 Autres ouvrages en or ou en platine
 
+7204.
+
 Véhicules automobiles, usagés, en fer
 49 00 ou en acier
 7217.
 Fils en fer ou en aciers non alliés
 10 10
+7225.
+Tôles magnétiques en acier au sili11 11/ cium,
+19 90 en feuilles ou en bandes, sans égard à
+la largeur
+7226.
+11 11/
+19 90
+7601.
+Aluminium sous forme brute
+20 00
+7605.
+Fils en aluminium
+21 00
+8408.
 
-42
+Moteurs à piston, à allumage par
+20 10 compression (moteur diesel)
+
+8408.
+
+Moteurs diesel ou semi-diesel
+20 90 des types utilisés pour la propulsion
+de véhicules du chap. 87
 
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
-
-pour utilisation dans les
-hôpitaux et cliniques
-
-40.––
-
-pour la prévention des
-pandémies
-
-40.––
-
-pour l’effilochage ou la
-fabrication de chiffons
-
-—.03
-
-pour la fabrication de
-patins à glace ou à
-roulettes
-pour la fabrication de
-filtres
-
-48.—
-
 pour la fonte et la
 récupération des métaux précieux
 pour la fonte et la
-récupération des métaux précieux
+récupération des métaux
+précieux
 pour la fonte et la
 récupération des métaux précieux
 pour la fonte et la
-récupération des métaux précieux
+récupération des métaux
+précieux
 pour la fonte et la
-récupération des métaux précieux
-pour la fonte et la
-récupération des métaux précieux
-pour la fonte et la
-récupération des métaux précieux
-pour la fonte et la
-récupération des métaux précieux
-pour la fonte et la
-récupération des métaux précieux
+récupération des métaux
+précieux
 pour découpage au
 shredder
 pour la fabrication de
 pointes en fil de fer
-
-8.––
-
-27.—
-
-8.––
-8.––
-8.––
-8.––
-8.––
-8.––
-8.––
-8.––
-exempt
-––.10
-
-631.012
-
-Ordonnance sur les allégements douaniers
-
-No du tarif
-
-7225.
-
-7226.
-7601.
-7605.
-
-Désignation de la marchandise
-
-Tôles magnétiques en acier au sili11 11/ cium,
-19 90 en feuilles ou en bandes, sans égard à
-la largeur
-
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
 construction de parties
 électriques de machines
 et d’appareils
-
-—.20
 
 pour matriçage,
 laminage ou étirage
@@ -4382,27 +4422,20 @@ des machines, appareils
 et engins mécaniques
 du chap. 84
 
+Taux du droit
+Fr. par 100 kg
+brut
+
+8.––
+8.––
+8.––
+8.––
+8.––
+exempt
+––.10
+—.20
+
 10.—
-
-11 11/
-19 90
-20 00
-21 00
-
-Aluminium sous forme brute
-Fils en aluminium
-
-8408.
-
-Moteurs à piston, à allumage par
-20 10 compression (moteur diesel)
-
-8408.
-
-Moteurs diesel ou semi-diesel
-20 90 des types utilisés pour la propulsion
-de véhicules du chap. 87
-
 —.60
 21.––
 
