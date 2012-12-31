@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.31"
 title: "Reglement betreffend das Naturschutzgebiet des Pérolles-Sees"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20556/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4708"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 31 mai 1983
 
 concernant la réserve naturelle du lac de Pérolles
-
 Préambule
 La région du lac de Pérolles présente, aussi bien par ses paysages d’une
 beauté remarquable que par sa flore et sa faune particulièrement riches, un
@@ -42,6 +41,7 @@ Règlement
 I. Périmètre de protection
 Art. 1
 1 Est déclaré «réserve naturelle du lac de Pérolles», le territoire situé sur les
+
 communes de Fribourg, Pierrafortscha, Marly et Villars-sur-Glâne, du
 
 1
@@ -68,6 +68,7 @@ Art. 3
 1 La pêche n’est autorisée que depuis le bord du lac et de la Sarine, à
 l’exclusion des rives en bordure des roselières.
 2 La chasse est interdite.
+
 Art. 4
 Toute navigation est interdite, sauf pour les besoins de l’exploitation des
 Entreprises électriques fribourgeoises, de la police et du sauvetage.
@@ -115,8 +116,8 @@ La surveillance de la réserve est réglée par l’article 9 de l’arrêté du
 Art. 9
 1 La personne qui contrevient à l’une des interdictions énoncées dans les
 
-articles 2 à 5 est passible d’une amende. La peine est prononcée par le
-préfet, conformément à la loi sur la justice.
+articles 2 à 5 est passible d’une amende. La poursuite et le jugement de ces
+infractions ont lieu conformément à la loi sur la justice.
 2 L’application des dispositions pénales prévues par la loi fédérale sur la
 protection de la nature et du paysage est réservée.
 Art. 10
