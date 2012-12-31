@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2012-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20121221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20121221-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -97,34 +97,18 @@ oder zur Verwendung in Syrien sind verboten.
 
 Anhang 1, die zur internen Repression benützt werden können, nach Syrien oder zur
 Verwendung in Syrien sind verboten.
-2bis Der Kauf, die Beschaffung, die Einfuhr und Durchfuhr von Rüstungsgütern aller
-Art, einschliesslich Waffen und Munition, Militärfahrzeugen und -ausrüstung,
-paramilitärischer Ausrüstung sowie Zubehör und Ersatzteilen dafür, aus oder mit
-Ursprung in Syrien sind verboten.2
-3 Die
+3 Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleis-
 
-Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlungsdiensten und technischer Beratung, die Gewährung von
-Finanzmitteln sowie die Bereitstellung und Vermittlung von Versicherungen und
-Rückversicherungen im Zusammenhang mit dem Kauf, dem Verkauf, der Beschaffung, der Lieferung, der Ein-, Aus- und Durchfuhr, der Herstellung oder der Verwendung von Gütern nach den Absätzen 1–2bis sind verboten.3
-
+tungen, Vermittlungsdiensten und technischer Beratung, sowie die Gewährung von
+Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr, der
+Durchfuhr, der Herstellung oder der Verwendung von Gütern nach den Absätzen 1
+und 2 sind verboten.
 4 Das
 
 Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
 zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) Ausnahmen von den Verboten nach den Absätzen 1–3 bewilligen für:
 
 2
-3
-
-2
-
-Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-
-Massnahmen gegenüber Syrien
-
-946.231.172.7
 
 a.
 
@@ -141,13 +125,17 @@ c.
 
 Jagd- und Sportwaffen sowie Munition, Zubehör und Ersatzteile dafür.
 
+Massnahmen gegenüber Syrien
+
+946.231.172.7
+
 5 Die
 
 vorübergehende Ausfuhr von Schutzkleidung, einschliesslich kugelsicherer
 Westen und Helme, zur persönlichen Verwendung durch das Personal der Vereinten
 Nationen, der Europäischen Union oder des Bundes, durch Medienvertreterinnen
 und -vertreter sowie durch humanitäres Personal ist von den Verboten nach den
-Absätzen 1, 2 und 3 ausgenommen.4
+Absätzen 1–3 ausgenommen.
 Art. 3
 
 Verbote betreffend Erdöl und Erdölprodukte
@@ -180,18 +168,7 @@ gewähren. Ausgenommen sind Verträge, die vor dem 1. Oktober 2011 abgeschlossen
 der Exploration, Förderung oder Raffination von Erdöl beteiligt sind, zu erwerben
 oder auszuweiten und mit ihnen Jointventures zu gründen. Ausgenommen sind
 Verträge, die vor dem 1. Oktober 2011 abgeschlossen wurden.
-
-4
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-
-3
-
-946.231.172.7
 Art. 4
-
-Aussenhandel
 
 Verbote betreffend Ausrüstung und Technologie zur Erschliessung
 und Förderung von Erdöl und Erdgas, zur Raffination von Erdöl und
@@ -214,6 +191,13 @@ Verbote betreffend die Stromerzeugung
 1 Es ist verboten, syrischen Personen oder Organisationen, die am Bau neuer Kraft-
 
 werke zur Stromerzeugung beteiligt sind, Darlehen oder Kredite zu gewähren oder
+
+3
+
+946.231.172.7
+
+Aussenhandel
+
 technische Unterstützung und Finanzmittel für den Bau neuer Kraftwerke bereitzustellen.
 2 Es ist verboten, Beteiligungen an syrischen Personen oder Organisationen, die am
 
@@ -222,11 +206,9 @@ Bau neuer Kraftwerke zur Stromerzeugung beteiligt sind, zu erwerben oder auszuwe
 
 Technologie nach Anhang 4 zur Verwendung für den Bau von neuen Kraftwerken
 zur Stromerzeugung nach Syrien sind verboten.
-4 Die Erbringung von technischer und finanzieller Hilfe sowie die Bereitstellung von
+4 Die Erbringung von technischer und finanzieller Hilfe im Zusammenhang mit dem
 
-Versicherungen und Rückversicherungen im Zusammenhang mit dem Verkauf, der
-Lieferung, der Ausfuhr und der Durchfuhr von Ausrüstung und Technologie nach
-Anhang 4 ist verboten.5
+Verkauf, der Lieferung, der Ausfuhr und der Durchfuhr von Ausrüstung und Technologie nach Anhang 4 ist verboten.
 5 Zur Erfüllung bestehender Verträge kann das SECO nach Rücksprache mit den
 
 zuständigen Stellen des EDA Ausnahmen von den Verboten nach den Absätzen 3
@@ -245,18 +227,6 @@ Personen oder Organisationen sind verboten.
 2 Die Erbringung von technischer Hilfe oder Vermittlungsdiensten sowie die Ge-
 
 währung von Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung, der
-
-5
-
-4
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-
-Massnahmen gegenüber Syrien
-
-946.231.172.7
-
 Ausfuhr, der Durchfuhr, der Bereitstellung, der Herstellung, der Wartung oder der
 Verwendung von Gütern nach Absatz 1 sind verboten.
 3 Es ist verboten, für syrische Personen oder Organisationen oder für solche, die auf
@@ -276,10 +246,16 @@ Es ist verboten, auf die syrische Landeswährung lautende neue Banknoten und
 Münzen, die in der Schweiz gedruckt beziehungsweise geprägt wurden, der syrischen Zentralbank zu liefern, zu verkaufen oder ihr sonst wie zukommen zu lassen
 und in diesem Zusammenhang finanzielle oder technische Hilfe bereitzustellen.
 Art. 8
+Es ist verboten:
+
+4
 
 Verbote betreffend Edelmetalle und Diamanten
 
-Es ist verboten:
+Massnahmen gegenüber Syrien
+
+946.231.172.7
+
 a.
 
 Edelmetalle und Diamanten nach Anhang 6 direkt oder indirekt an die syrische Regierung, öffentliche Einrichtungen, Unternehmen und Agenturen, die
@@ -303,12 +279,6 @@ Verbote der Lieferung von Luxusgütern
 
 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Luxusgütern nach
 Anhang 8 nach Syrien sind verboten.
-
-5
-
-946.231.172.7
-
-Aussenhandel
 
 3. Abschnitt:
 Sperrung von Vermögenswerten und Bereitstellungsverbot
@@ -342,20 +312,20 @@ eines Gerichts, einer Verwaltungsstelle oder eines Schiedsgerichts sind; oder
 
 d.
 
-Wahrung schweizerischer Interessen;
-
-e.6
-
-finanziellen Unterstützung syrischer Staatsbürger, die nicht in Anhang 7
-aufgeführt sind und die in der Schweiz:
-1. eine allgemeine oder berufliche Ausbildung durchlaufen, oder
-2. in der akademischen Forschung tätig sind.
+Wahrung schweizerischer Interessen.
 
 4 Das SECO kann die Freigabe von gesperrten Geldern und wirtschaftlichen Res-
 
 sourcen der syrischen Zentralbank oder von gesperrten Geldern und wirtschaftlichen
 Ressourcen, die von der syrischen Zentralbank gehalten werden, oder die Bereitstellung von Geldern und wirtschaftlichen Ressourcen für die syrische Zentralbank
 ausnahmsweise bewilligen für:
+
+5
+
+946.231.172.7
+
+Aussenhandel
+
 a.
 
 die Versorgung von Kredit- und Finanzinstituten mit Liquidität für die Finanzierung von Handelsgeschäften;
@@ -373,19 +343,7 @@ dieser Verordnung verbotenen Aktivität beiträgt.
 
 den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements
 (EFD).
-
-6
-
-6
-
-Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-
-Massnahmen gegenüber Syrien
-
 Art. 11
-
-946.231.172.7
 
 Verbote betreffend die Europäische Investitionsbank
 
@@ -434,6 +392,8 @@ Verbotene Bankbeziehungen mit Syrien
 
 1 Banken ist es verboten:
 
+6
+
 a.
 
 ein Konto bei einer syrischen Bank zu eröffnen;
@@ -441,6 +401,10 @@ ein Konto bei einer syrischen Bank zu eröffnen;
 b.
 
 eine neue Korrespondenzbeziehung zu einer syrischen Bank aufzunehmen;
+
+Massnahmen gegenüber Syrien
+
+946.231.172.7
 
 c.
 
@@ -461,12 +425,7 @@ b.
 
 eine Beteiligung oder ein sonstiges Eigentumsrecht an einer Bank zu erwerben.
 
-7
-
-946.231.172.7
 Art. 14
-
-Aussenhandel
 
 Verbote betreffend Versicherungen und Rückversicherungen
 
@@ -500,37 +459,27 @@ oder Rückversicherungsvereinbarungen, die vor Inkrafttreten
 dieser Verordnung geschlossen wurden, dürfen erfüllt werden.
 
 4. Abschnitt: Weitere Beschränkungen
-Art. 157
+Art. 15
 
-Verbote betreffend den Luftverkehr
+Verbote betreffend Frachtflüge
 
-1 Schweizer Flughäfen sind für alle von der Syrian Arab Airlines durchgeführten
+1 Schweizer Flughäfen sind für alle von syrischen Luftverkehrsunternehmen durch-
 
-Flüge gesperrt.
-2 Sie sind zudem für alle von syrischen Luftverkehrsunternehmen durchgeführten
+geführten Frachtflüge gesperrt, ausgenommen sind gemischte Passagier- und Frachtflüge.
+2 Frachtflüge zu humanitären Zwecken sind gestattet.
 
-Frachtflüge gesperrt, ausgenommen sind gemischte Passagier- und Frachtflüge.
-3 Flüge zu humanitären Zwecken sind gestattet.
+7
 
+946.231.172.7
 Art. 16
+
+Aussenhandel
 
 Verbot der Erfüllung bestimmter Forderungen
 
 Es ist verboten, Forderungen von syrischen Personen oder Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückgehen, dessen Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung verhindert
 oder beeinträchtigt wurde.
-
-7
-
-8
-
-Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-
-Massnahmen gegenüber Syrien
-
 Art. 17
-
-946.231.172.7
 
 Ein- und Durchreiseverbot
 
@@ -559,9 +508,11 @@ Kontrolle und Vollzug
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 2–
 
 14 und 16.
-2 Das Bundesamt für Zivilluftfahrt überwacht den Vollzug der Massnahmen nach
+2 Das
 
-Artikel 15.8
+Bundesamt für Zivilluftfahrt überwacht die Massnahmen betreffend die
+Frachtflüge nach Artikel 15.
+
 3 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 17.
 4 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 5 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
@@ -585,27 +536,23 @@ Strafbestimmungen
 
 1 Wer gegen die Artikel 2–17 verstösst, wird nach Artikel 9 EmbG bestraft.
 2 Wer gegen Artikel 19 verstösst, wird nach Artikel 10 EmbG bestraft.
-3 Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt;
-
-dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 8
 
-Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
-(AS 2013 55).
-
-9
+Massnahmen gegenüber Syrien
 
 946.231.172.7
 
-Aussenhandel
+3 Verstösse nach den Absätzen 1 und 2 werden vom SECO verfolgt und beurteilt;
+
+dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Mai 20119 über Massnahmen gegenüber Syrien wird
+Die Verordnung vom 18. Mai 20112 über Massnahmen gegenüber Syrien wird
 aufgehoben.
 Art. 22
 
@@ -613,22 +560,23 @@ Inkrafttreten
 
 Diese Verordnung tritt am 9. Juni 2012 in Kraft.
 
-9
-
-10
+2
 
 [AS 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
 
-Massnahmen gegenüber Syrien
+9
 
 946.231.172.7
+
+Aussenhandel
+
 Anhang 1
 (Art. 2 Abs. 2)
 
 Güter, die zur internen Repression verwendet werden können
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199810 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199711 (GKV) erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19983 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 19974 (GKV) erfasst werden.
 
 2
 
@@ -673,18 +621,18 @@ b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
 c. Nitroglykol;
 d. Pentaerythrittetranitrat (PETN);
 
+3
+4
+
 10
-11
 
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
 www.seco.admin.ch > Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten.
 
-11
+Massnahmen gegenüber Syrien
 
 946.231.172.7
-
-Aussenhandel
 
 e. Pikrylchlorid;
 f. 2,4,6-Trinitrotoluol (TNT).
@@ -752,11 +700,11 @@ um körperliche Schmerzen oder Leiden zu verursachen.
 11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
 Daumenschellen.
 
-12
-
-Massnahmen gegenüber Syrien
+11
 
 946.231.172.7
+
+Aussenhandel
 
 12
 
@@ -790,12 +738,11 @@ aufgeführten Güter.
 Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung der
 in dieser Liste aufgeführten Güter.
 
-13
+12
+
+Massnahmen gegenüber Syrien
 
 946.231.172.7
-
-Aussenhandel
-
 Anhang 2
 (Art. 3 Abs. 1)
 
@@ -836,11 +783,12 @@ Asphaltite und Asphaltgesteine
 Bituminöse Mischungen auf der Grundlage von Naturasphalt oder
 Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z.B. Asphaltmastix, Verschnittbitumen)
 
-14
-
-Massnahmen gegenüber Syrien
+13
 
 946.231.172.7
+
+Aussenhandel
+
 Anhang 3
 (Art. 4 Abs. 1)
 
@@ -875,11 +823,11 @@ noch für die für Patentanmeldungen erforderlichen Mindestinformationen.
 -flugzeuge, besonders konstruiert oder angepasst für die Erhebung von Daten für die
 Erdöl- und Erdgasexploration, sowie besonders konstruierte Bestandteile hierfür.
 2. Sensoren, besonders konstruiert zur Durchführung von Arbeiten in Erdgas- und
-Erdölbohrlöchern, einschliesslich Sensoren für Messungen während des Bohrvor15
+Erdölbohrlöchern, einschliesslich Sensoren für Messungen während des Bohrvor14
+
+Massnahmen gegenüber Syrien
 
 946.231.172.7
-
-Aussenhandel
 
 gangs, sowie zugehörige Ausrüstung, besonders konstruiert zur Erhebung und Speicherung der von diesen Sensoren übermittelten Daten.
 3. Bohrausrüstung, ausgelegt für Gesteinsbohrungen speziell zur Exploration oder
@@ -921,11 +869,11 @@ für Erdgastankstellen (Tankstellen für komprimiertes Erdgas/CNG), sowie besond
 10. Steuerungsausrüstung für die Unterwasserproduktion und deren Bestandteile,
 die den «API- und ISO-Spezifikationen» für die Verwendung in Erdöl- und Erdgasbohrlöchern entsprechen.
 
-16
-
-Massnahmen gegenüber Syrien
+15
 
 946.231.172.7
+
+Aussenhandel
 
 Technische Anmerkung:
 Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen» auf die
@@ -961,11 +909,11 @@ Erstverarbeitung von aus einem Erdöl- und/oder Erdgasbohrloch gefördertem Roh�
 1. «Software», besonders entwickelt zur Erfassung und Auswertung von Daten aus
 seismischen, elektromagnetischen, magnetischen oder schwerkraftbezogenen Untersuchungen zur Feststellung der Prospektivität in Bezug auf Erdöl- oder Erdgasvorkommen.
 
-17
+16
+
+Massnahmen gegenüber Syrien
 
 946.231.172.7
-
-Aussenhandel
 
 2. «Software», besonders entwickelt zur Speicherung, Analyse und Auswertung von
 Daten aus Bohrung und Förderung zum Zwecke der Bewertung der physischen
@@ -1007,11 +955,11 @@ Verunreinigungen wie Salz, Feststoffen und Wasser aus Rohöl, sowie besonders
 konstruierte Bestandteile hierfür.
 8. Sämtliche Crackanlagen, einschliesslich Hydrocrackanlagen, und Kokereien,
 besonders konstruiert zur Umwandlung von Vakuumgasölen oder Vakuumrückständen, sowie besonders konstruierte Bestandteile hierfür.
-18
-
-Massnahmen gegenüber Syrien
+17
 
 946.231.172.7
+
+Aussenhandel
 
 9. Wasserstoffbehandler, besonders konstruiert zur Entschwefelung von Benzin,
 Dieselschnitten und Kerosin, sowie besonders konstruierte Bestandteile hierfür.
@@ -1054,11 +1002,11 @@ Schwimmdachtanks.
 besonders konstruiert zur Beförderung von Kohlenwasserstoffen und Injektionsflüssigkeiten, Wasser oder Gas.
 18. Flexible Hochdruck-Rohrleitungen für Über- und Unterwasseranwendungen.
 
-19
+18
+
+Massnahmen gegenüber Syrien
 
 946.231.172.7
-
-Aussenhandel
 
 19. Isomerisierungsausrüstung, besonders konstruiert zur Herstellung von hochoktanigem Benzin unter Zufuhr leichter Kohlenwasserstoffe, sowie besonders konstruierte Bestandteile hierfür.
 2. B. Prüf- und Inspektionsgeräte
@@ -1098,11 +1046,11 @@ Dazu zählen Ethyl-Tert-Butylether (ETBE) (CAS 637-92-3) und Methyl-Tert-Butylet
 1. «Software», besonders entwickelt zur «Verwendung» in Erdgasverflüssigungsanlagen oder bestimmten Untereinheiten solcher Anlagen.
 2. «Software», besonders entwickelt zur «Entwicklung», «Herstellung» oder «Verwendung» von Erdölraffinerien (einschliesslich deren Untereinheiten).
 
-20
-
-Massnahmen gegenüber Syrien
+19
 
 946.231.172.7
+
+Aussenhandel
 
 2. E. Technologie
 1. «Technologie» zur Aufbereitung und Reinigung von Roh-Erdgas (Dehydratisierung, Gasaufbereitung, Beseitigung von Verunreinigungen).
@@ -1117,12 +1065,11 @@ Raffinerien «unverzichtbar» ist, wie etwa:
 6.2. Technologie zum katalytischen Reformieren und zur Isomerisierung,
 6.3. Technologie zum katalytischen und thermischen Cracken.
 
-21
+20
+
+Massnahmen gegenüber Syrien
 
 946.231.172.7
-
-Aussenhandel
-
 Anhang 4
 (Art. 5 Abs. 3 und 4)
 
@@ -1145,11 +1092,12 @@ ex 8501
 Alle Elektromotoren und elektrischen Generatoren mit einer
 Leistung von mehr als 3 MW oder 5000 kVA
 
-22
-
-Massnahmen gegenüber Syrien
+21
 
 946.231.172.7
+
+Aussenhandel
+
 Anhang 5
 (Art. 6 Abs. 1)
 
@@ -1171,6 +1119,9 @@ Software, die allgemein zugänglich ist.
 
 «Ausrüstung, Technologie und Software zu Überwachungszwecken» umfasst Folgendes:
 A. Liste der Ausrüstungen
+
+22
+
 –
 
 Ausrüstung für tiefe Paketinspektion
@@ -1196,25 +1147,24 @@ Ausrüstung für die Ferneinbringung von Computerviren
 
 Sprechererkennungs- und Sprecherverarbeitungsausrüstung
 
-23
+Massnahmen gegenüber Syrien
+
+–
+–
+–
+–
+–
+–
+–
+–
 
 946.231.172.7
-–
-–
-–
-–
-–
-–
-–
-–
 
-Aussenhandel
-
-IMSI12, MSISDN13, IMEI14 und TMSI15 Abhör- und Überwachungsausrüstung
+IMSI5, MSISDN6, IMEI7 und TMSI8 Abhör- und Überwachungsausrüstung
 Taktische Ausrüstung zum Abhören und zur Überwachung von
-SMS16/GSM17/GPS18/GPRS19/UMTS20/ CDMA21/PSTN22
-Ausrüstung zum Abhören und zur Überwachung von DHCP23/SMTP24 und
-GTP25-Informationen
+SMS9/GSM10/GPS11/GPRS12/UMTS13/ CDMA14/PSTN15
+Ausrüstung zum Abhören und zur Überwachung von DHCP16/SMTP17 und
+GTP18-Informationen
 Ausrüstung für die Mustererkennung und die Erstellung von Musterprofilen
 Ferngesteuerte Forensikausrüstung
 Ausrüstung für die semantische Verarbeitung
@@ -1229,26 +1179,25 @@ Buchstabe A beschriebenen Ausrüstung.
 Ausrüstung, Technologie und Software, die unter diese Kategorien fällt, ist nur
 insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Beschreibung für «Systeme für das Abhören und die Überwachung des Internets, des
 Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
+Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung, Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und Archivierung
+von Gesprächsinhalten oder Netzdaten.
+5
 
+6
+
+7
+
+8
+9
+10
+11
 12
-
 13
-
 14
-
 15
 16
 17
 18
-19
-20
-21
-22
-23
-24
-25
-
-24
 
 IMSI: International Mobile Subscriber Identity. Eindeutiger Identifizierungscode für
 jedes Mobilfunkgerät, der fest in der SIM-Karte integriert ist und die Identifizierung der
@@ -1274,14 +1223,7 @@ DHCP: Dynamic Host Configuration Protocol
 SMTP: Simple Mail Transfer Protocol
 GTP: GPRS Tunneling Protocol
 
-Massnahmen gegenüber Syrien
-
-946.231.172.7
-
-Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung, Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und Archivierung
-von Gesprächsinhalten oder Netzdaten.
-
-25
+23
 
 946.231.172.7
 
@@ -1330,13 +1272,13 @@ Abfälle und Schrott, von Edelmetallen oder Edelmetallplattierungen; andere Abf�
 Edelmetallverbindungen enthaltend, wie sie hauptsächlich
 zur Wiedergewinnung von Edelmetallen verwendet werden.
 
-26
+24
 
 946.231.172.7
 
 Massnahmen gegenüber Syrien
 
-Anhang 726
+Anhang 719
 (Art. 10 Abs. 1 und 17 Abs. 1)
 
 Natürliche Personen, Unternehmen und
@@ -1391,7 +1333,7 @@ Hafiz Makhluf
 (alias Hafez
 Makhlouf)
 
-26
+19
 
 geboren am 2.4.1971
 in Damaskus;
@@ -1431,7 +1373,7 @@ Bereinigt gemäss Ziff. I Abs. 1 der V des WBF vom 16. Juli (AS 2012 4061), Ziff
 V des WBF vom 13. Aug. 2012 (AS 2012 4375), vom 30. Aug. 2012 (AS 2012 4615) und
 vom 25. Okt. 2012, in Kraft seit 27. Okt. 2012 (AS 2012 5841).
 
-27
+25
 
 946.231.172.7
 
@@ -1538,7 +1480,7 @@ geboren am 10.4.1937
 Diplomatenpass-Nr.
 0002250
 
-28
+26
 
 Leiter der politischen Sicherheit in
 Banyas; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten in Baida.
@@ -1681,7 +1623,7 @@ Brigadebefehlshaber; Generalbefehlshaber des Korps der iranischen Revolutionsgar
 an der Bereitstellung von Ausrüstungen und Unterstützung für das
 syrische Regime für das gewaltsame Vorgehen gegen Demonstranten in Syrien.
 
-29
+27
 
 946.231.172.7
 
@@ -1749,7 +1691,7 @@ Ali Habib Mahmoud
 
 geboren 1939 in Tartous
 
-30
+28
 
 Funktion bzw. Gründe
 
@@ -1874,7 +1816,7 @@ Präsident Bashar Al-Assad und
 von Mahir Al-Assad; massgeblicher Entscheidungsträger innerhalb des Regimes in Bezug auf die
 Repression gegen die Zivilbevölkerung.
 
-31
+29
 
 946.231.172.7
 
@@ -1915,7 +1857,7 @@ Mohammed Jabir
 
 Samir Hassan
 
-32
+30
 
 Aussenhandel
 
@@ -2059,7 +2001,7 @@ militärischen Nachrichtenwesens,
 Abteilung Dera’a; verantwortlich
 für die Gewalt gegen Demonstranten in Dera’a.
 
-33
+31
 
 946.231.172.7
 
@@ -2099,7 +2041,7 @@ Zuhair Hamad
 
 Amar Ismael
 
-34
+32
 
 Aussenhandel
 
@@ -2241,7 +2183,7 @@ Regierung ist er mitverantwortlich
 für das gewaltsame Vorgehen des
 Regimes gegen die Zivilbevölkerung.
 
-35
+33
 
 946.231.172.7
 
@@ -2345,7 +2287,7 @@ Damaskus und Umgebung, u.a. in
 Mo’adamiyeh, Douma (Duma),
 Abasiyeh, zu schiessen.
 
-36
+34
 
 946.231.172.7
 
@@ -2440,7 +2382,7 @@ militärischen Operationen in
 Homs; erteilte den Befehl, auf
 Demonstranten in Homs zu schiessen.
 
-37
+35
 
 946.231.172.7
 
@@ -2478,7 +2420,7 @@ Hassan
 104. Mohamed Heikmat
 Ibrahim
 
-38
+36
 
 Aussenhandel
 
@@ -2623,7 +2565,7 @@ Steht in Verbindung mit dem
 Regime und dessen gewaltsamen
 Vorgehen gegen die Zivilbevölkerung.
 
-39
+37
 
 946.231.172.7
 
@@ -2713,7 +2655,7 @@ Dib Khamees)
 119. Omar Ibrahim
 Ghalawanji
 
-40
+38
 
 geboren 1954 in Tartus
 
@@ -2827,7 +2769,7 @@ Nachrichtendienstes der Landstreitkräfte. Verantwortlich für die
 Folterung inhaftierter Regimegegner. An der Repression gegen
 Zivilisten beteiligt.
 
-41
+39
 
 946.231.172.7
 
@@ -2852,7 +2794,7 @@ Mahmoud
 
 137. Qusay Mihoub
 
-42
+40
 
 Aussenhandel
 
@@ -2963,7 +2905,7 @@ Zentralgefängnis von Idlib an dort
 inhaftierten Regimegegnern
 vorgenommen wurden.
 
-43
+41
 
 946.231.172.7
 
@@ -3030,7 +2972,7 @@ Salem Hassan)
 149. Ghassan Jaoudat
 Ismail
 
-44
+42
 
 Geburtsjahr: 1960
 Geburtsort:
@@ -3115,7 +3057,7 @@ Joumaa an der Repressionspolitik
 des Regimes gegen Regimegegner
 beteiligt.
 
-45
+43
 
 946.231.172.7
 
@@ -3146,7 +3088,7 @@ Yahiya Mo’alla
 163. Dr. Hazwan Al
 Wez
 
-46
+44
 
 Aussenhandel
 
@@ -3262,7 +3204,7 @@ für die gewaltsame Unterdrückung
 der Zivilbevölkerung durch das
 Regime.
 
-47
+45
 
 946.231.172.7
 
@@ -3302,7 +3244,7 @@ Mahmud Ma’ruf,
 Sleiman Maarouf,
 Mahmoud Soleiman Maarouf)
 
-48
+46
 
 im Besitz eines britischen
 Reisepasses
@@ -3452,7 +3394,7 @@ beteiligte staatliche Stelle Syriens.
 Unmittelbar an der Repression
 beteiligte staatliche Stelle Syriens.
 
-49
+47
 
 946.231.172.7
 
@@ -3468,7 +3410,7 @@ Name
 
 15.
 
-50
+48
 
 Adresse
 
@@ -3652,7 +3594,7 @@ unterstützt.
 Fernsehkanal, der sich an Desinformationskampagnen und Aufstachelung zu Gewalt gegen
 Demonstranten beteiligt.
 
-51
+49
 
 946.231.172.7
 
@@ -3686,7 +3628,7 @@ gegen Demonstranten dient.
 
 28.
 
-52
+50
 
 Al Watan Newspaper,
 Damaskus, Duty Free
@@ -3854,7 +3796,7 @@ der Finanzierung des Regimes.
 Staatliche Bank; beteiligt sich an
 der Finanzierung des Regimes.
 
-53
+51
 
 946.231.172.7
 
@@ -3883,7 +3825,7 @@ Regime.
 
 40.
 
-54
+52
 
 Syrian Lebanese Commercial Bank Building, 6th
 Floor, Makdessi Street,
@@ -4057,7 +3999,7 @@ Auf diese Weise hat die SIIB dazu
 beigetragen, das syrische Regime
 finanziell zu unterstützen.
 
-55
+53
 
 946.231.172.7
 
@@ -4142,7 +4084,7 @@ Tel: +963112240774
 52. Syrian Arab Airlines (alias SAA,
 alias Syrian Air)
 
-56
+54
 
 Drex Technologies ist vollständig
 im Besitz von Rami Makhlouf, der
@@ -4213,13 +4155,13 @@ infolge der EU-Sanktionen gegen
 die syrische Regierung verbotenem Handel mit Gütern mit
 doppeltem Verwendungszweck.
 
-57
+55
 
 946.231.172.7
 
 Aussenhandel
 
-Anhang 827
+Anhang 820
 (Art. 9)
 
 Luxusgüter
@@ -4273,9 +4215,9 @@ ex 7118 90
 ex 8214, ex 8215,
 ex 9370
 
-27
+20
 
-58
+56
 
 Zigarren und Zigarillos mit einem Verkaufspreis von mehr als
 Fr. 15.–/Stück
@@ -4379,7 +4321,7 @@ Verkaufspreis von mehr als Fr. 20 000.–
 Uhren und Teile davon mit einem Verkaufspreis von mehr als
 Fr. 1000.–/Stück
 
-59
+57
 
 946.231.172.7
 
@@ -4414,7 +4356,7 @@ ex 9504 30,
 ex 9504 40 00,
 ex 9504 90 80
 
-60
+58
 
 Aussenhandel
 
