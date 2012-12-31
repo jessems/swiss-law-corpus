@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.445"
 title: "Weisung des Regierungsrates betreffend Beschaffung und Abgabe von Geodaten sowie Nutzung des geografischen Informationssystems"
 lang: "de"
-version: "2010-04-02"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.445/versions/493/show_as_json"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.445/versions/565/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18169"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Weisung des Regierungsrates betreffend Beschaffung und Abgabe von Geodaten sowie
 
 (Geoinformationsweisung)
 
-vom 30.03.2010 (Stand 02.04.2010)
+vom 30.03.2010 (Stand 01.01.2013)
 
 ###### § 1 Geltungsbereich
 
@@ -27,47 +27,19 @@ vom 30.03.2010 (Stand 02.04.2010)
 
 ###### § 2 Begriffe
 
-<sup>1</sup> Die Bedeutung der in dieser Weisung verwendeten Begriffe entspricht den Definitionen des Bundesgesetzes über die Geoinformation[^2]. Insbesondere bedeuten:
-
-- 1. Geodaten: raumbezogene Daten, die mit einem bestimmten Zeitbezug die Ausdehnung und Eigenschaften bestimmter Räume und Objekte beschreiben, insbesondere deren Lage, Beschaffenheit, Nutzung und Rechtsverhältnisse;
-- 2. Geoinformationen: raumbezogene Informationen, die durch die Verknüpfung von Geodaten gewonnen werden;
-- 3. Geobasisdaten: Geodaten, die auf einem rechtsetzenden Erlass des Bundes, des Kantons oder einer Gemeinde beruhen;
-- 4. Georeferenzdaten: Geobasisdaten, die für weitere Geodaten als geometrische Grundlage dienen;
-- 5. Geodatenmodelle: Abbildungen der Wirklichkeit, welche Struktur und Inhalt von Geodaten systemunabhängig festlegen.
+<sup>1</sup> Die Bedeutung der in dieser Weisung verwendeten Begriffe entspricht den Definitionen des Bundesgesetzes über die Geoinformation[^2]. \*
 
 ###### § 3 Zuständigkeit
-
-<sup>1</sup> Die Zuständigkeit für das Erheben, Nachführen und Verwalten der Geobasisdaten richtet sich nach der Fachgesetzgebung.
 
 ###### § 4 Zentrale Datenabgabestelle
 
 <sup>1</sup> Zentrale kantonale Datenabgabestelle ist das Amt für Geoinformation.
 
-<sup>2</sup> Die Geobasisdaten werden durch folgende Geodienste zugänglich und nutzbar gemacht:
-
-- 1. Darstellungsdienste: alle öffentlich zugänglichen Geobasisdaten;
-- 2. Download-Dienste: die im Geobasisdaten-Katalog entsprechend bezeichneten Geobasisdaten.
-
-<sup>3</sup> Das Amt für Geoinformation bestimmt die Geodienste von kantonalem Interesse und legt im Einvernehmen mit der zuständigen Amtsstelle die Inhalte fest.
+<sup>2–3</sup> … \*
 
 ###### § 5 Harmonisierung
 
-<sup>1</sup> Die qualitativen und technischen Anforderungen an Geodaten sind so festzulegen, dass ein einfacher Austausch und eine breite Nutzung möglich sind.
-
 ###### § 6 Geobasisdaten
-
-<sup>1</sup> Das Amt für Geoinformation erstellt nach den Angaben der zuständigen Amtsstellen einen Katalog der Geobasisdaten des Kantons mit den jeweiligen Zugangsberechtigungen.
-
-<sup>2</sup> Es regelt im Einvernehmen mit der zuständigen Amtsstelle die qualitativen und technischen Anforderungen an Geobasisdaten, insbesondere:
-
-- 1. die Geodatenmodelle;
-- 2. die Darstellungsmodelle;
-- 3. den Detaillierungsgrad;
-- 4. die Qualität;
-- 5. das Erheben und Nachführen;
-- 6. den Austausch;
-- 7. die räumliche Abgrenzung;
-- 8. die Datenhaltung.
 
 ###### § 7 GIS-Fachstelle
 
@@ -107,7 +79,7 @@ vom 30.03.2010 (Stand 02.04.2010)
 - 1. Erarbeitung und Überwachung der GIS-Strategie;
 - 2. Aufsicht über die Führung der Geodaten-Infrastruktur der kantonalen Verwaltung;
 - 3. Koordination mit der Informatik-Kommission;
-- 4. Festlegung der zur Anwendung kommenden Normen und Standards.
+- 4. \* …
 
 ###### § 10 Projektablauf
 
@@ -151,7 +123,7 @@ vom 30.03.2010 (Stand 02.04.2010)
 
 <sup>1</sup> Das Amt für Geoinformation budgetiert jährlich einen Betrag für Beteiligungen an Projekten zur Datenbeschaffung.
 
-<sup>2</sup> Der Budgetantrag des Amtes für Geoinformation erfolgt in Absprache mit der Geoinformatik-Kommission.
+<sup>2</sup> Der Budgetantrag des Amtes für Geoinformation erfolgt in Absprache mit der Geoinformations-Kommission. \*
 
 ###### § 14 ...[^3]
 
@@ -166,8 +138,22 @@ ABl. 13/2010
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 30.03.2010 | 02.04.2010 | Erstfassung | ABl. 13/2010 |
+| § 2 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | ABl. 51/2012 |
+| § 2 Abs. 1, 1. | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 2 Abs. 1, 2. | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 2 Abs. 1, 3. | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 2 Abs. 1, 4. | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 2 Abs. 1, 5. | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 3 Abs. 1 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 4 Abs. 2 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 4 Abs. 3 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 5 Abs. 1 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 6 Abs. 1 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 6 Abs. 2 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 9 Abs. 4, 4. | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
+| § 13 Abs. 2 | 18.12.2012 | 01.01.2013 | geändert | ABl. 51/2012 |
 
 [^1]: 172.31
 [^2]: SR 510.62
 [^3]: Aufhebung bisherigen Rechtes, ABl. 2010, Seite 847.
-[^4]: In Kraft getreten am 2. April 2012.
+[^4]: In Kraft getreten am 2. April 2010.
