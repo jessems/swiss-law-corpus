@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.41.11"
 title: "Beschluss über die Bekämpfung übertragbarer Krankheiten und weitere gesundheitspolizeiliche Massnahmen"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/20195/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20198/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4646"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 5 décembre 2000
 
 sur la lutte contre les maladies transmissibles et autres
 mesures de police sanitaire
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 16 novembre 1999 sur la santé, en particulier les articles
 premier et 31 ainsi que les articles 118 à 123 ;
@@ -42,23 +41,23 @@ la patiente.
 3 Le ou la médecin cantonal-e peut imposer des mesures d’isolement en cas
 de risque de propagation de maladies transmissibles et solliciter le concours
 des autorités communales. En cas de zoonoses, les mesures sont prises avec
-le Service vétérinaire.
+le Service de la sécurité alimentaire et des affaires vétérinaires, par le ou la
+vétérinaire cantonal-e.
 
 1
 
 Lutte contre les maladies transmissibles – A
 
-Art. 2
-
 821.41.11
 
+Art. 2
 b) Déclaration obligatoire
-
 Outre les maladies transmissibles dont la déclaration est obligatoire selon la
 législation fédérale, le Service du médecin cantonal peut imposer aux
 médecins ainsi qu’aux laboratoires d’analyses médicales l’obligation de
 déclarer d’autres maladies lorsque la sauvegarde de la santé publique
-l’exige. Le Service vétérinaire peut en faire de même pour les zoonoses.
+l’exige. Le Service de la sécurité alimentaire et des affaires vétérinaires, par
+le ou la vétérinaire cantonal-e, peut en faire de même pour les zoonoses.
 Art. 3
 
 Evictions scolaires
@@ -92,25 +91,21 @@ des évictions scolaires fixée en annexe du présent arrêté.
 commun avec l’enfant malade. La durée de l’éviction pour ces enfants
 dépend des conditions d’isolement de l’enfant malade.
 Art. 5
-
 c) Personnel enseignant et tiers
-
 La durée de l’éviction relative aux enfants vivant en ménage commun avec
 l’enfant malade s’étend également aux personnes qui sont en relation avec
-les structures d’accueil extrafamilial et les établissements scolaires, soit le
 2
 
 Lutte contre les maladies transmissibles – A
 
 821.41.11
 
+les structures d’accueil extrafamilial et les établissements scolaires, soit le
 personnel enseignant ou d’encadrement ou le personnel déployant une
 activité au service de la structure d’accueil ou de l’école, ainsi qu’à d’autres
 tiers éventuels.
 Art. 6
-
 d) Information du Service du médecin cantonal
-
 Le ou la médecin traitant-e informe immédiatement le Service du médecin
 cantonal lorsqu’il ou elle prononce une éviction scolaire, en indiquant le
 cercle des personnes concernées.
@@ -123,7 +118,7 @@ direction des structures d’accueil extrafamilial et des établissements
 scolaires.
 Art. 8
 f) Réadmission et certificat médical
-La réadmission dans la structure d’accueil extrafamilial ou dans
+1 La réadmission dans la structure d’accueil extrafamilial ou dans
 l’établissement scolaire est subordonnée à la présentation, à la personne
 responsable de la structure d’accueil extrafamilial, à l’enseignant ou à
 l’enseignante titulaire de la classe primaire ou au directeur ou à la directrice
@@ -137,31 +132,25 @@ a) la durée prévue de l’éviction scolaire a été respectée ;
 b) une visite de l’enfant malade ainsi que d’autres éventuels examens
 complémentaires ont permis de conclure à sa guérison ;
 c) des mesures de désinfection ont été prises.
-1
-
 Art. 9
-
 Hygiène générale
-
 1 Les particuliers ont l’obligation d’assurer l’hygiène de leurs installations,
-
 habitations et propriétés.
-
 2 Les communes effectuent des contrôles et adoptent au besoin les mesures
-
 qui s’imposent, les frais étant à la charge des propriétaires.
 
-Art. 10
-Contrôle des champignons sauvages
-La tâche des contrôleurs et contrôleuses des champignons sauvages récoltés
-par des particuliers et destinés à leur propre consommation fait l’objet d’un
 3
 
 Lutte contre les maladies transmissibles – A
 
 821.41.11
 
-agrément du Laboratoire cantonal. Les contrôleurs et contrôleuses doivent
+Art. 10
+Contrôle des champignons sauvages
+La tâche des contrôleurs et contrôleuses des champignons sauvages récoltés
+par des particuliers et destinés à leur propre consommation fait l’objet d’un
+agrément du Service de la sécurité alimentaire et des affaires vétérinaires,
+par le ou la chimiste cantonal-e. Les contrôleurs et contrôleuses doivent
 disposer de la même formation que les contrôleurs et contrôleuses officiels
 et suivre les cours de perfectionnement requis.
 Art. 11
