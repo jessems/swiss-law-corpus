@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.4"
 title: "Gesetz über die Sanitätsnotruf-Zentrale 144"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/20703/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20707/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4740"
 format: "pdf"
 ---
@@ -13,7 +13,8 @@ format: "pdf"
 Gesetz
 vom 4. Dezember 2008
 
-über die Sanitätsnotruf-Zentrale 144
+über die Sanitätsnotruf-Zentrale 144 1)
+1) Verlängert bis 31. Dezember 2015 durch die Verordnung vom 18.12.2012.
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Gesundheitsgesetz vom 16. November 1999;
@@ -22,7 +23,9 @@ auf Antrag dieser Behörde,
 
 beschliesst:
 Art. 1
+
 Gegenstand
+
 Dieses Gesetz regelt die Organisation, den Betrieb und die Finanzierung
 der Sanitätsnotruf-Zentrale 144 (die Zentrale).
 Art. 2
@@ -52,18 +55,16 @@ Aufgaben der Gemeindeverbände
 Die Gemeindeverbände für die sozialmedizinischen Dienste organisieren
 die Ambulanzdienste allein oder in Zusammenarbeit nach Bezirk oder
 Region. Insbesondere legen sie in Absprache mit der kantonalen
-Kommission für sanitätsdienstliche Notmassnahmen die Einsatzzonen der
-Ambulanzdienste fest.
 1
 
 Sanitätsnotruf-Zentrale 144 – G
 
-Art. 6
-
 821.0.4
 
+Kommission für sanitätsdienstliche Notmassnahmen die Einsatzzonen der
+Ambulanzdienste fest.
+Art. 6
 Finanzierung
-
 Die Betriebskosten der Zentrale werden durch ein Globalbudget finanziert.
 Dieses geht, nach Abzug der Beteiligung Dritter, zu Lasten des Staates.
 Art. 7
@@ -90,42 +91,40 @@ Fragen, die mit der Führung der Zentrale verbunden sind. Sie sorgt dafür,
 dass die Zentrale ihren Auftrag wirksam, rationell und wirtschaftlich
 erfüllt.
 3 Insbesondere hat sie folgende Aufgaben:
+
 a) Sie organisiert die Zentrale in allem, was die Einrichtung, die
 Ausrüstung und das Personal angeht.
 b) Sie nimmt Stellung zu den Jahresvoranschlägen und -rechnungen der
 Zentrale.
 c) Sie arbeitet bei der Organisation der Ambulanzdienste mit.
-d) Sie unterbreitet sämtliche in diesem Zusammenhang nötigen
+d) Sie unterbreitet sämtliche in diesem Zusammenhang
 Vorschläge dem Staatsrat.
+
+nötigen
+
 Art. 8
-
 b) Arbeitsweise
-
 1 Die Aufsichtskommission tritt so oft wie nötig zusammen, mindestens
-
 jedoch zweimal jährlich.
-Sie unterbreitet jährlich bis zum 31. März dem Staatsrat ihren
+2 Sie unterbreitet jährlich bis zum 31. März dem Staatsrat ihren
 Tätigkeitsbericht zur Genehmigung.
 3 Das Sekretariat der Aufsichtskommission wird von der Zentrale geführt.
-4 Die Aufwendungen für die Aufsichtskommission werden aus dem Budget
-der Zentrale finanziert.
-2
 
 2
 
 Sanitätsnotruf-Zentrale 144 – G
 
-Art. 9
-
 821.0.4
 
+4 Die Aufwendungen für die Aufsichtskommission werden aus dem Budget
+
+der Zentrale finanziert.
+
+Art. 9
 Schlussbestimmungen
-
 1 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
-
 dem Finanzreferendum.
 2 Es gilt bis zum 31. Dezember 2012. Der Staatsrat kann die Geltungsdauer
-
 um drei Jahre verlängern.
 3 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 2009 (StRB 20.1.2009).
