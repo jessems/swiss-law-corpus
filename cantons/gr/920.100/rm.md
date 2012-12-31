@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "920.100"
 title: "Kantonales Waldgesetz"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/40085/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/40105/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7781"
 format: "pdf"
 ---
@@ -12,1104 +12,823 @@ format: "pdf"
 920.100
 
 Lescha chantunala davart il guaud (LCG)
-sa basond sin l'art. 50 da la lescha federala davart il guaud (LG) 1)
-acceptada dal pievel ils 25 da zercladur 1995 2)
+dals 11-06-2012 (versiun dals 01-01-2013)
 
-I.
+Il cussegl grond dal chantun Grischun1),
+sa basond sin l'art. 50 da la lescha federala davart il guaud 2) e sin l'art. 31 al. 1 da la
+constituziun chantunala3),
+suenter avair gì invista da la missiva da la regenza dals 28 da favrer 2012 4),
+concluda:
 
-Disposiziuns generalas
-
+1. Disposiziuns generalas
 Art. 1
 Intent
-Questa lescha ha l'intent da:
-a) mantegnair il guaud a moda qualitativa e quantitativa;
-b) d'accumplir il meglier pussaivel las funcziuns dal guaud, spezialmain
-la funcziun da protecziun;
-c) da proteger il guaud sco biocenosa natirala;
-d) da promover e da mantegnair l'economia forestala e da laina.
+1
+Questa lescha ha l'intent:
+a)
+da mantegnair il guaud en moda qualitativa e quantitativa;
+b)
+d'ademplir las funcziuns dal guaud;
+c)
+da proteger il guaud sco biocenosa natirala;
+d)
+da cultivar il guaud en moda persistenta;
+e)
+da promover e da mantegnair l'economia forestala e l'economia da laina.
 Art. 2
-1
 Noziun dal guaud
-... )
+1
+Per ch'ina populaziun forestala valia sco guaud, ston vegnir ademplids ils
+suandants criteris minimals:
+a)
+extensiun sin ina surfatscha dad 800 m²;
+b)
+ladezza minimala da 12 m;
+c)
+vegliadetgna da 20 onns.
 2
-Per ch'ina populaziun forestala vala sco guaud, ston vegnir accumplids
-ils suandants criteris minimals:
-a) ina extensiun da la surfatscha da 800 m2;
-b) ina ladezza minimala da 12 m;
-c) la vegliadetgna da 20 onns.
-3 )
-Populaziuns forestalas cun ina extensiun da passa 500 m2 valan sco
-guaud, sch'ellas accumplischan ina funcziun da guaud.
-4 )
-Sche las populaziuns forestalas han impurtantas funcziuns da
-protecziun u dal bainstar, pon ils criteris minimals vegnir sutpassads.
-Saivs vivas e chagliom champester na valan betg sco guaud. Lur
-allontanament u lur reducziun essenziala basegna ina permissiun.
-
-1) CS 921.0
-2) M dals 21 da zercladur 1994, 343; PCG 1994/95, 379 (emprima lectura), PCG
-
-1994/95, 743 (segunda lectura)
-tenor conclus dal pievel dals 26 da november 2000; M dals 14 da
-december 1999, 413; PCG 1999/2000, 939
-4) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
-al. 1
-5) numer da l’alinea tenor conclus dal pievel dals 26 da november 2000; vesair A
-tar l’art. 2 al. 1
-3) abolì
-
-1-1-2011
-
-1
-
-920.100
-
-Mantegniment
-dal guaud
-
-Egualitad da las
-schlattainas
-
-Noziun da la
-runcada
-
-Permissiun
-excepziunala
-
-Lescha chantunala davart il guaud (LCG)
-
-Art. 3
-1
-Il guaud sto vegnir cultivà a lunga durada. La repartiziun dal guaud na
-duai per regla betg vegnir midada areguard il spazi.
-2
-Ils proprietaris da guaud ed il servetsch forestal procuran cun ina tgira e
-cultivaziun correspundenta dal guaud che las funcziuns da protecziun,
-d'utilisaziun e dal bainstar dal guaud vegnian ademplidas a lunga durada.
-Art. 4
-Las indicaziuns davart las persunas, las funcziuns e las professiuns en
-questa lescha sa refereschan a domaduas schlattainas, uschenavant ch'i na
-resulta nagut auter or dal senn da questa lescha.
-
-II.
-
-Protecziun dal guaud
-
-1.
-
-RUNCADA E DETERMINAZIUN DAL GUAUD
-
-Art. 5
-1
-Ina runcada è il diever da terren da guaud per intents nunforestals.
-2
-Ina runcada permanenta è l'alienaziun permanenta da terren da guaud
-cun ina prestaziun da cumpensaziun en in auter lieu.
-3
-Ina runcada temporara è l'alienaziun limitada da terren da guaud. La
-prestaziun da cumpensaziun posteriura succeda al lieu.
-4
-Na sco runcada vala il diever da terren da guaud per:
-a) edifizis e stabiliments forestals;
-b) edifizis pitschens forestals;
-c) edifizis pitschens e stabiliments pitschens nunforestals.
-5 1)
-Il terren duvrà resta en mintga cas suttamess a la legislaziun davart il
-guaud.
-Art. 6
-1
-... 2 )
-2 3)
-Permissiuns excepziunalas per runcar pon vegnir concedidas, sche
-l'interess general per in project stat sur l'interess per il mantegniment dal
-guaud.
-
-1) numer da l’alinea tenor conclus dal pievel dals 26 da november 2000; vesair A
-
-tar l’art. 2 al. 1
-2) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-3) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
-
-al. 1
-
-2
-
-1-1-2011
-
-Lescha chantunala davart il guaud (LCG)
-
-920.100
-
-Art. 7
-1 1)
-L'autoritad chantunala cumpetenta per conceder las permissiuns Cumpetenza
-excepziunalas è il departament.
-2 2)
-Dumondas da runcar ston vegnir inoltradas a l'uffizi forestal regiunal.
-Art. 8
-1 3)
-Dumondas da runcar vegnan publitgadas en il fegl uffizial ed èn Exposiziun
-publica,
-exponidas durant 30 dis en la vischnanca pertutgada.
-publicaziun,
-2
-Recurs ston vegnir drizzads entaifer il termin d'exposiziun al recurs
-departament.
-3
-Il dretg da recurrer ha quel che po contestar sin basa da la LG 4) ina
-permissiun da runcar concedida.
-4
-Il departament tracta ils recurs e decida davart la dumonda da runcar.
-Art.
-
-9 5)
-
-Art. 10
-1
-Cumpensaziun da
-... 6)
-runcada
-2
-... 7)
-3
-Avant che cumenzar a runcar po vegnir pretendì ina garanzia da la
-cumpensaziun.
-Art. 11
-1
-Sch'i vegn desistì excepziunalmain d'ina cumpensaziun reala da la Taxa da
-cumpensaziun
-medema valur, sto vegnir pajada ina taxa da cumpensaziun en munaida.
-2
-La taxa da cumpensaziun vegn consegnada ad in fond chantunal da
-cumpensaziun per runcadas. Il diever da quels meds succeda en la
-medema vischnanca u regiun per mesiras da mantegniment, meglierament
-e tgira dal guaud u per plantar da nov in guaud da protecziun.
-
-1) versiun tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
-
-al. 1
-2) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1629, entrà en vigur il 1. da schaner 2008
-3) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
-al. 1
-4) CS 921.0
-5) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
-CUL 2006, FUC 3330; entrà en vigur il 1. da schaner 2007
-6) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-7) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-1-1-2011
-
-3
-
-920.100
-
-Gulivaziun
-
-Determinaziun
-dal guaud
-
-Lescha chantunala davart il guaud (LCG)
-
-Art. 12
-1
-... 1)
-2 2)
-Ils avantatgs che resultan da la permissiun da runcar ston vegnir
-cumpensads dal chaschunader e correspundan a 50 pertschient da la
-differenza da la valur dal bain immobigliar avant e suenter la runcada.
-3
-Ils meds da la gulivaziun d'avantatgs considerabels en connex cun
-runcadas vegnan assegnads al fond da cumpensaziun da runcadas.
-Art. 13
-Cumpetent per relaschar disposiziuns davart la determinaziun dal guaud
-en il singul cas è il departament. Sche la dumonda per ina constataziun dal
-guaud stat en connex cun ina dumonda da runcar, sa drizza la cumpetenza
-tenor l'artitgel 7.
-2
-Cumpetent per la determinaziun dal guaud tranter zonas da construcziun
-e guaud è il departament. Per quel intent po el far diever da l'exposiziun
-dal plan d'utilisaziun tenor la lescha chantunala davart la planisaziun dal
-territori u el po exequir in'atgna procedura d'exposiziun dal plan. Las
-determinaziuns dal guaud ch'èn cuntegnidas en ils plans da preschentaziun
-entran en vigur, sche ed uschenavant ch'i na vegn betg recurrì entaifer il
-termin d'exposiziun al departement e sch'ina disposiziun formala dal
-departament vegn relaschada.
-3
-… 3)
-4
-Ils custs van a donn e cust dal petent.
-5 4)
-Cunter l'approvaziun dal project po vegnir fatg recurs entaifer 30 dis a
-la dretgira administrativa chantunala.
-1
-
-2.
-Edifizis e
-stabiliments
-forestals en il
-guaud
-
-GUAUD E PLANISAZIUN DAL TERRITORI
-
-Art. 14
-1
-Edifizis e stabiliments forestals en il guaud suttastattan ad ina procedura
-d'approvaziun dal project speziala. Cumpetenta è la regenza che prenda en
-la medema procedura la decisiun da subvenziun.
-2
-L'approvaziun dal project ha cun resguard dals edifizis e stabiliments
-cumpigliads da la procedura l'effect d'ina planisaziun d'utilisaziun e d'ina
-
-1) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-2) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
-
-al. 1
-3) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
-
-CUL 2006, FUC 3330; entrà en vigur il 1. da schaner 2007
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3330; entrà en vigur il 1. da schaner 2007
-
-4) versiun
-
-4
-
-1-1-2011
-
-Lescha chantunala davart il guaud (LCG)
-
-920.100
-
-permissiun da construcziun. Tar vias da guaud e dustanzas vala quest
-effect er areguard eventualas parts ch'èn situadas ordaifer l'areal da guaud.
-3 1)
-Cunter il project che sto vegnir exponì publicamain po vegnir fatg
-recurs en scrit a la regenza entaifer il termin d'exposiziun da 30 dis.
-L'exposiziun dal project ha lieu en la vischnanca pertutgada.
-4
-Il dretg da recurrer ha:
-a) tgi ch'è tangà dal project e po far valair in interess degn da vegnir
-protegì per abolir u midar quel;
-b) la vischnanca pertutgada;
-c) las organisaziuns naziunalas da protecziun da l'ambient, sche ed
-uschenavant ch'ellas han er il dretg da far recurs da dretg
-administrativ al tribunal federal.
-5
-Encunter l'approvaziun dal project po vegnir fatg recurs entaifer 20 dis a
-la dretgira administrativa chantunala.
-6
-Edifizis e stabiliments forestals pitschens permetta la vischnanca da
-domicil.
-7 2)
-L'uffizi forestal regiunal ed il proprietari da guaud ston vegnir
-consultads.
-Art. 15
-1
-Edifizis e stabiliments nunforestals en il guaud basegnan, ultra da la Edifizis e
-nunpermissiun da runcar, er ina permissiun excepziunala tenor la lescha stabiliments
-forestals en il
-federala davart la planisaziun dal territori dals 22 da zercladur 1979 guaud
-(LPT). 3)
-2
-La regenza regla la coordinaziun cunvegnenta da las proceduras.
-Art. 16
-1
-Edifizis e
-... 4)
-stabiliments
-2 5)
-Permissiuns excepziunalas tenor la lescha davart la planisaziun dal pitschens nunterritori basegnan l'approvaziun da l'uffizi forestal regiunal. Eventualas forestals en il
-guaud
-cundiziuns forestalas ston vegnir integradas en la permissiun excepziunala
-tenor la lescha davart la planisaziun dal territori.
-1) versiun
-
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
-(LGA); CUL 2006, FUC 3330; entrà en vigur il 1. da schaner 2007
-2) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630, entrà en vigur il 1. da schaner 2008
-3) CS 700
-4) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
-al. 1
-5) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630, entrà en vigur il 1. da schaner 2008
-1-1-2011
-
-5
-
-920.100
-
-Lescha chantunala davart il guaud (LCG)
-
-Art. 17
-1 )
-Integraziun dal
-L'attribuziun da guaud ad ina zona d'utilisaziun basegna ina permissiun
-guaud en ils plans
-da
-runcar.
-d'utilisaziun
-2
-La supraposiziun da guaud cun utilisaziuns supplementaras è mo
-permessa, sche las funcziuns dal guaud na vegnan quatras betg
-pregiuditgadas considerablamain.
-
-Cunfinaziun
-tranter guaud e
-zonas da
-construcziun
-
-Art. 18
-1
-Sa basond sin determinaziuns dal guaud legalmain valaivlas u
-disposiziuns davart la determinaziun dal guaud en il senn da l'artitgel 13
-da questa lescha ston ils cunfins dal guaud vegnir inscrits exactamain en
-ils plans da zonas en il sectur da las zonas da construcziun.
-2
-... )
-3
-Ils detagls davart la procedura regla la regenza.
-
-3.
-Accessibladad
-
-ACCESS E CHARRAR TRAS IL GUAUD
-
-Art. 19
-1
-... 3)
-2
-... 4)
-3 5)
-Restricziuns a curt termin da l'accessibladad dal guaud pon vegnir
-fixadas da la vischnanca.
-4
-Restricziuns a lung termin vegnan fixadas en il rom da la planisaziun
-forestala u en ils differents projects.
-5 6)
-En las selvas da nuschers e da chastagners èsi resalvà als proprietaris
-da cleger fritgs.
-6 7)
-L'organisaziun da grondas occurrenzas en il guaud basegna ina
-permissiun da la vischnanca cumpetenta. Quella è er responsabla per las
-controllas correspundentas. Ils proprietaris da guaud e l'uffizi forestal
-regiunal ston vegnir consultads.
-1) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
-
-al. 1
-2) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-3) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-4) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-5) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
-
-al. 1
-6) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
-
-al. 1
-7) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-
-6
-
-1-1-2011
-
-Lescha chantunala davart il guaud (LCG)
-
-920.100
-
-Art. 20
-1
-Da vias da guaud e da terren da guaud dastga vegnir fatg diever cun Traffic da
-vehichels a motor sulettamain per intents forestals en ils cas excepziunals vehichels a motor
-fixads tenor la legislaziun federala.
-2
-Ultra da las excepziuns fixadas da la confederaziun è permess il diever
-da vias da guaud senza permissiun per:
-a) l'agricultura e l'alpicultura;
-b) accumplir incumbensas publicas.
-3
-Las vischnancas pon permetter ulteriuras excepziuns e far dependentas
-quellas da la concessiun d'ina permissiun.
-4 1)
-L'execuziun è chaussa da las vischnancas.
-
-4.
-
-PROTECZIUN ENCUNTER AUTRAS
-PREGIUDICAZIUNS
-
-Art. 21
-1
-Utilisaziuns che pregiuditgeschan las funcziuns u la cultivaziun dal Utilisaziuns
-dischavantagiusas
-guaud n'èn betg permessas.
-2
-Dretgs d'utilisaziun dischavantagius existents ston vegnir substituids,
-sche necessari tras expropriaziun.
-3
-Sch'impurtants interess publics stattan sur quels da las funcziuns da
-guaud, po il departament cumpetent permetter excepziuns cun las
-cundiziuns correspundentas.
-4
-Questas excepziuns ston vegnir circumscrittas materialmain, localmain e
-temporalmain.
-Art. 22
-1
-Las vischnancas reglan la distanza d'edifizis e stabiliments envers il Distanza dal
-guaud
-guaud en il rom da la planisaziun d'utilisaziun.
+Populaziuns forestalas cun in'extensiun da passa 500 m² valan sco guaud, sch'ellas
+adempleschan ina funcziun da guaud.
+1)
 2)
-2
-La regenza fixescha las distanzas minimalas.
-Art. 23
+3)
+4)
+
+PCG 2011/2012, 1308
+CS 921.0
+DG 110.100
+pagina 1639
+
+* tabellas da las modificaziuns a la fin dal relasch
+
 1
-En temps da privel pli grond d'incendis da guaud èsi scumandà da far Privel d'incendis
-mintga fieu en il guaud u en sia vischinanza. Il servetsch forestal da guaud
-chantunal derasa la communicaziun dal privel.
+
+920.100
+3
+
+En cas che populaziuns forestalas adempleschan funcziuns da bainstar e da
+protecziun impurtantas, pon vegnir sutpassads ils criteris minimals da l'alinea 1.
+4
+Sco furmas spezialas dal guaud valan en spezial guauds da pastgira e selvas.
+Art. 3
+Procedura da protesta
+1
+Sche questa lescha na dispona betg autramain, valan per la procedura da protesta
+las disposiziuns da la procedura chantunala da recurs administrativ confurm al senn.
 2
-Il chantun sustegna ils proprietaris da guaud a cumbatter incendis da
+Tgi che na fa betg protesta, è exclus da l'ulteriura procedura.
+
+2. Procedura da runcar e determinaziun dal guaud
+2.1. PROCEDURA DA RUNCADA
+Art. 4
+Cumpetenza
+1
+L'autoritad chantunala cumpetenta per conceder las permissiuns da runcar è il
+departament. Resalvadas restan disposiziuns divergentas da cumpetenza e da
+procedura en auters relaschs giuridics chantunals.
+Art. 5
+
+Procedura
+1. exposiziun publica
+1
+L'uffizi expona publicamain las dumondas da runcar durant 30 dis. L'exposiziun
+sto er avair lieu en las vischnancas pertutgadas.
+2
+L'exposiziun sto vegnir publitgada en l'organ da publicaziun uffizial dal chantun ed
+il medem mument en las vischnancas en la moda usitada là.
+Art. 6
+2. Protestas
+1
+Protestas ston vegnir inoltradas al departament entaifer il termin d'exposiziun, e
+quai en scrit e cun ina curta motivaziun.
+2
+Il dretg da far protesta ha, tgi ch'è tangà dal project da runcada e po far valair in
+interess degn da vegnir protegì u tgi ch'è autorisà tenor il dretg federal da far
+protesta. Il dretg da far protesta han er las vischnancas pertutgadas.
+3
+Davart las protestas decida l'autoritad chantunala cumpetenta en il rom da la
+decisiun da runcada.
+Art. 7
+Cumpensaziun da la runcada
+1
+En il rom da la permissiun da runcar po l'autoritad chantunala cumpetenta ordinar
+ina garanzia per la cumpensaziun da la runcada.
+
+2
+
+920.100
+Art. 8
+Gulivaziun
+1
+Avantatgs che resultan tras permissiuns da runcar ston vegnir indemnisads tras las
+persunas favurisadas. Els correspundan a 50 pertschient da la differenza da valur dal
+bain immobigliar avant e suenter la runcada. Ils pajaments da gulivaziun vegnan
+pretendids ed incassads dal chantun.
+2
+Ils pajaments da gulivaziun vegnan attribuids ad in fond da cumpensaziun per
+runcadas. Quests meds finanzials ston vegnir duvrads a favur da mesiras per il
+mantegniment dal guaud.
+Art. 9
+Ulteriuras regulaziuns
+1
+La regenza regla ils detagls da la procedura da runcada e relascha las disposiziuns
+necessarias davart la cumpensaziun da la runcada e davart ils pajaments da
+gulivaziun.
+
+2.2. DETERMINAZIUN DAL GUAUD
+Art. 10
+Determinaziun dal guaud en il cas singul
+1
+Tgi che cumprova in interess degn da vegnir protegì, po inoltrar al servetsch
+forestal chantunal ina dumonda da determinaziun dal guaud.
+2
+La determinaziun dal guaud sa referescha a quella surfatscha, da la quala il caracter
+forestal è dispitaivel.
+3
+Tgi ch'è tangà da la determinaziun dal guaud e po avair in interess degn da vegnir
+protegì vi da la decisiun davart la determinaziun dal guaud, sto vegnir tadlà
+ordavant.
+4
+La procedura per la determinaziun dal guaud vegn terminada tras ina disposiziun
+dal departament. Questa decisiun sto vegnir communitgada a las petentas ed als
+petents, a las ulteriuras persunas pertutgadas, a la vischnanca sco er ad autras
+persunas che han il dretg da far recurs tenor il dretg federal.
+Art. 11
+
+Determinaziun dal guaud en il rom da la planisaziun d'utilisaziun
+1. obligaziun da determinaziun
+1
+Cun relaschar e cun reveder plans d'utilisaziun tenor il dretg da la planisaziun dal
+territori vegn la cunfinaziun dal guaud e da las zonas d'utilisaziun fatga a norma dal
+dretg federal.
+2
+Ils plans d'utilisaziun cun las surfatschas da guaud e cun ils cunfins dal guaud
+inscrits ston vegnir exponids publicamain e rendids enconuschents a norma da la
+legislaziun chantunala davart la planisaziun dal territori.
+
+3
+
+920.100
+Art. 12
+2. Protestas
+1
+Protestas cunter determinaziuns dal guaud ston vegnir inoltradas al departament
+entaifer il termin d'exposiziun, e quai en scrit e cun ina curta motivaziun.
+2
+Il dretg da far protesta ha, tgi ch'è tangà da la determinaziun dal guaud e po far
+valair in interess degn da vegnir protegì u tgi ch'è autorisà tenor il dretg federal da
+far protesta. Il dretg da far protesta han er las vischnancas pertutgadas.
+3
+Il departament tracta ils recurs e decida davart la determinaziun dal guaud.
+Art. 13
+3. cunfinaziun tranter guaud e zonas d'utilisaziun
+1
+Ils cunfins dal guaud ch'èn vegnids determinads cun vigur legala ston vegnir
+inscrits en ils plans d'utilisaziun da las vischnancas.
+2
+Novas populaziuns forestalas ordaifer quests cunfins dal guaud na valan betg sco
 guaud.
-1) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
+Art. 14
+Ulteriuras regulaziuns
+1
+La regenza regla ils detagls da la procedura per la determinaziun dal guaud.
+2
+Cumpetent per la determinaziun dal guaud è il departament.
 
-al. 1
-2) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
+3. Edifizis e stabiliments forestals
+Art. 15
 
-al. 1
-1-1-2011
+Procedura ordinaria
+1. approvaziun dal project
+1
+Per edifizis e per stabiliments forestals dovri ina procedura d'approvaziun dal
+project. Cumpetenta per l'approvaziun è la regenza, che decida en la medema
+procedura er davart la contribuziun chantunala.
+2
+Per ils edifizis e per ils stabiliments cumpigliads da la procedura ha l'approvaziun
+dal project l'effect d'ina planisaziun d'utilisaziun e d'ina permissiun da construcziun.
+En cas da vias da guaud e da rempars vala quest effect er per las parts ch'èn situadas
+ordaifer l'areal da guaud.
+Art. 16
+2. exposiziun publica
+1
+L'uffizi expona publicamain durant 30 dis ils projects d'exposiziun sco er las
+dumondas per ulteriuras permissiuns che dovran ina coordinaziun. L'exposiziun sto
+er avair lieu en la vischnanca pertutgada.
+2
+L'exposiziun sto vegnir publitgada en l'organ da publicaziun uffizial dal chantun ed
+il medem mument en las vischnancas en la moda usitada là.
 
+4
+
+920.100
+Art. 17
+3. restricziun dal dretg da disponer ed obligaziun d'annunzia
+1
+A partir dal di da la publicaziun uffiziala da la cundiziun dovri ina permissiun
+supplementara dal departament per projects da construcziun che sa chattan entaifer il
+territori cumpiglià dal project forestal. En connex cun la procedura simplifitgada
+tenor l'artitgel 22 è questa permissiun supplementara necessaria a partir da la
+communicaziun en scrit. Quella vegn concedida, sch'il project da construcziun n'ha
+naginas consequenzas engrevgiantas per l'acquist da terren u per la realisaziun dal
+project forestal.
+2
+Las vischnancas ston annunziar a l'uffizi immediatamain ed en scrit projects da
+construcziun correspundents.
+Art. 18
+4. protestas
+1
+Protestas ston vegnir inoltradas al departament entaifer il termin d'exposiziun da 30
+dis, e quai en scrit e cun ina curta motivaziun.
+2
+Il dretg da far protesta ha, tgi ch'è tangà dal project d'exposiziun e po far valair in
+interess degn da vegnir protegì vi da l'aboliziun u vi da la midada da quel u tgi ch'è
+autorisà tenor il dretg federal da far protesta. Il dretg da far protesta han er las
+vischnancas pertutgadas.
+3
+I pon vegnir fatgas valair:
+a)
+objecziuns cunter il project d'exposiziun e cunter las dumondas per ulteriuras
+permissiuns ch'èn colliadas cun quel sco er cunter in'eventuala expropriaziun e
+cunter sia dimensiun;
+b)
+dumondas d'indemnisaziun, en spezial pretensiuns per ils dretgs che vegnan
+fatgs valair ed autras pretensiuns che resultan dal dretg chantunal
+d'expropriaziun.
+4
+Dretgs che n'èn betg enumerads en la tabella davart l'acquist dals dretgs e che
+vegnan pertutgads dal project pon vegnir annunziads fin a la fin da la tractativa da
+reconciliaziun en il plan per l'acquist da terren.
+Art. 19
+5. decisiun
+1
+La regenza decida en in conclus coordinà davart las protestas cunter il project e
+davart l'approvaziun dal project d'exposiziun.
+2
+Cun la decisiun d'approvaziun dal project conceda la regenza per regla er tut las
+ulteriuras permissiuns necessarias.
+3
+Approvaziuns da projects valan 5 onns ed èn liantas per mintgina e per mintgin.
+Art. 20
+6. dretg d'expropriaziun ed indemnisaziun
+1
+Cun l'approvaziun dal project vala il dretg d'expropriaziun sco concedì. Las
+dumondas d'indemnisaziun vegnan rectifitgadas en la procedura per l'acquist da
+terren tenor las disposiziuns dal dretg chantunal d'expropriaziun.
+
+5
+
+920.100
+2
+
+Ils dretgs reals vi da bains immobigliars ch'i dovra per construir e per mantegnair
+ils edifizis ed ils stabiliments forestals sco er ulteriurs dretgs vegnan indemnisads da
+las proprietarias e dals proprietaris da las ovras tenor las disposiziuns dal dretg
+chantunal d'expropriaziun.
+Art. 21
+7. midadas da project
+1
+Sch'igl è necessari da far midadas essenzialas vi dal project suenter la decisiun
+d'approvaziun, sto vegnir fatga ina nova exposiziun, nun ch'i sajan avant maun las
+premissas da la procedura simplifitgada tenor l'artitgel 22.
+Art. 22
+Procedura simplifitgada
+1
+En cas da projects u da midadas da project che sa restrenschan ad in tschert territori
+poi vegnir desistì d'ina exposiziun publica, sche paucas proprietarias e paucs
+proprietaris da bains immobigliars ch'èn cleramain determinabels èn pertutgads, sche
+nagins interess da terzas persunas degns da vegnir protegids n'èn tangads e sch'i na
+resultan naginas consequenzas considerablas per il territori e per l'ambient.
+2
+En tals cas communitgescha l'uffizi – en enclegientscha cun las vischnancas – en
+scrit il project u las midadas dal project a las proprietarias ed als proprietaris dals
+bains immobigliars, a terzas persunas pertutgadas sco er ad organisaziuns che han il
+dretg da far recurs. Entaifer 30 dis pon quellas e quels prender invista dals
+documents dal project e far protesta.
+3
+Per la procedura da protesta e per l'approvaziun dal project valan las disposiziuns
+da la procedura ordinaria confurm al senn.
+Art. 23
+Mantegniment
+1
+Il mantegniment ordinari d'edifizis e da stabiliments forestals è chaussa da las
+proprietarias e dals proprietaris da las ovras.
+2
+L'uffizi regla la controlla ed il mantegniment da las ovras.
+3
+Per renovaziuns e per reparaturas d'ovras existentas na dovri betg ina procedura
+d'approvaziun dal project.
+Art. 24
+Mesiras immediatas
+1
+Las vischnancas èn autorisadas da prender mesiras immediatas. Questas mesiras
+ston vegnir exequidas en enclegientscha cun l'uffizi, uschenavant che l'urgenza
+permetta quai.
+2
+Las mesiras immediatas cuntegnan tut las mesiras urgentas per cumbatter in donn
+directamain smanatschant u creschent en cas d'eveniments da la natira. Da quai fan
+part en spezial mesiras da segirezza e rumidas en cas da lavinas, da bovas e d'auas
+grondas.
+3
+Eventualas permissiuns necessarias pon vegnir dumandadas posteriuramain.
+
+6
+
+920.100
+Art. 25
+Ulteriuras regulaziuns
+1
+La regenza designescha ils edifizis ed ils stabiliments forestals e regla ils detagls da
+la procedura d'approvaziun dal project.
+
+4. Guaud e planisaziun dal territori
+Art. 26
+Edifizis e stabiliments pitschens forestals
+1
+Edifizis e stabiliments pitschens forestals en il guaud vegnan permess da la
+vischnanca. L'uffizi sto vegnir consultà ordavant.
+Art. 27
+Edifizis e stabiliments betg forestals
+1
+Per edifizis e per stabiliments betg forestals en il guaud dovri ina permissiun da
+runcar.
+2
+Per edifizis e per stabiliments betg forestals en il guaud scroda da la permissiun da
+runcar. Permissiuns EOZ premettan il consentiment da l'uffizi.
+Art. 28
+Zonas da privel
+1
+La determinaziun da las zonas da privel è chaussa da l'uffizi.
+2
+Las zonas da privel vegnan determinadas en la procedura dal plan d'utilisaziun
+tenor il dretg chantunal davart la planisaziun dal territori.
+3
+La regenza elegia las cumissiuns che han da giuditgar las zonas da privel.
+Art. 29
+
+Distanza dal guaud
+1. princip
+1
+La distanza minimala d'edifizis e da stabiliments importa 10 meters visavi il guaud
+aut e 5 meters visavi il guaud bass.
+Art. 30
+2. excepziuns
+1
+Sin basa da novas lingias da construcziun u da novas lingias da furmaziun per
+construir pon las vischnancas prevair en cas excepziunals distanzas dal guaud pli
+pitschnas. Questas distanzas ston vegnir determinadas en la planisaziun d'utilisaziun.
+2
+Edifizis e stabiliments existents en il sectur da la distanza dal guaud pon vegnir
+auzads, engrondids, provedids cun construcziuns annexas u reconstruids en il
+medem lieu suenter ina destrucziun u suenter ina demoliziun, sche la distanza dal
+guaud na vegn betg reducida tras quai e sche quai è admissibel a norma dal dretg da
+construcziun e da planisaziun.
+3
+Per edifizis e per stabiliments sutterrans, per edifizis pitschens, per pitgas d'auta
+tensiun e per chaussas sumegliantas pon las autoritads cumpetentas dar permissiuns
+excepziunalas en il rom da la procedura directiva. L'uffizi sto vegnir consultà
+ordavant.
 7
 
 920.100
-
-Lescha chantunala davart il guaud (LCG)
-
-III.
-Privels da la
-natira
-
-Princips da
-cultivaziun
-
-Planisaziun
-forestala
-
-Plan per il svilup
-dal guaud
-
+5. Protecziun dal guaud
+Art. 31
 Protecziun cunter eveniments da la natira
-
-Art. 24
 1
-Là, nua che la protecziun dals umans e da valurs materialas
-considerablas pretenda quai, ston ils territoris pertutgads vegnir segirads
-tras rempars cunter lavinas, bovas, erosiuns e crudada da crappa.
-Medemamain ston vegnir garantidas las dustanzas forestalas d'uals.
+Là, nua che la protecziun d'umans e da valurs materialas considerablas pretenda
+quai, ston ils territoris correspundents vegnir segirads tras mesiras adattadas.
 2
-La zavrada da zonas da privel è chaussa dal servetsch chantunal forestal.
+En cas d'in privel d'incendi dal guaud pli grond èsi scumandà da far fieu en il
+guaud u en sia vischinanza. La situaziun da privel sto vegnir communitgada tras
+l'uffizi a la publicitad en furma adequata.
+Art. 32
+Utilisaziuns dischavantagiusas
+1
+Utilisaziuns che restrenschan la funcziun u la cultivaziun dal guaud n'èn betg
+admissiblas. Dretgs d'utilisaziun dischavantagius existents ston vegnir substituids. Il
+departament permetta excepziuns.
+Art. 33
+Accessibladad
+1
+Il guaud è da princip accessibel a la publicitad. En cas d'interess publics
+predominants pon las vischnancas relaschar restricziuns.
+2
+Occurrenzas grondas en il guaud dastgan vegnir realisadas mo cun ina permissiun
+da las vischnancas cumpetentas.
+Art. 34
+Traffic motorisà
+1
+En il guaud e sin las vias da guaud dastgi vegnir charrà cun vehichels a motor mo
+per intents forestals.
+2
+Senza permissiun dastgi vegnir charrà sin las vias da guaud en il rom da la
+legislaziun federala, per intents agriculs sco er per ademplir incumbensas publicas.
 3
-Il decret da plans da zonas da privel succeda en la procedura dal plan
-d'utilisaziun tenor la lescha davart la planisaziun dal territori per il
-chantun Grischun. 1)
+Las vischnancas pon permetter ulteriuras excepziuns e suttametter quellas ad
+in'obligaziun da dumandar ina permissiun.
 4
-La regenza numna las cumissiuns per giuditgar las zonas da privel.
-
-IV.
-
-Tgira ed utilisaziun dal guaud
-
-1.
-
-CULTIVAZIUN E PLANISAZIUN FORESTALA
-
-Art. 25
+L'execuziun da questa disposiziun è chaussa da las vischnancas.
+Art. 35
+Ulteriuras regulaziuns
 1
-Il guaud sto vegnir cultivà en moda persistenta ed uschia ch'el tegna
-quint da las pretensiuns da l'effect da protecziun, dal provediment cun
-laina e d'ina selvicultura che resguarda la natira.
-2
-Sche la funcziun da protecziun pretenda quai, garantescha il chantun la
-tgira minimala dal guaud.
-Art. 26
-La cultivaziun dal guaud vegn reglada tras la planisaziun forestala. Ses
-resultats ston vegnir fixads en in plan per il svilup dal guaud ed in plan da
-manaschi forestal.
-Art. 27
-1
-Il plan per il svilup dal guaud regla per tut las surfatschas ed ordaifer il
-manaschi ils aspects da la cultivaziun dal guaud ch'èn en l'interess public.
-El vegn elavurà sut la direcziun dal servetsch forestal chantunal e cun
-consultaziun da las vischnancas.
-2 2)
-Il plan per il svilup dal guaud vegn exponì durant 30 dis per l'invista
-tar l'uffizi cumpetent ed en las vischnancas pertutgadas.
-3
-La publicaziun vegn fatga en il fegl uffizial dal chantun.
-1) DG 801.100
-2) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
+La regenza relascha las disposiziuns necessarias per realisar occurrenzas grondas
+en il guaud e regla ils ulteriurs detagls per la protecziun dal guaud.
 
 8
 
-1-1-2011
-
-Lescha chantunala davart il guaud (LCG)
-
 920.100
-
-1)Objecziuns e propostas ston vegnir drizzadas entaifer il termin
-d'exposiziun a l'uffizi cumpetent.
-5
-Il plan per il svilup dal guaud basegna il consentiment da las vischnancas
-pertutgadas sco er l'approvaziun da la regenza. El è liant per las autoritads.
-4
-
-Art. 28
-Il plan da manaschi forestal regla la cultivaziun dal guaud en detagl. Las Plan da manaschi
-forestal
-directivas dal plan per il svilup dal guaud ston vegnir resguardadas lien.
-2 2)
-In plan da manaschi forestal sto vegnir elavurà da tut ils proprietaris da
-guaud cun ina surfatscha da guaud da passa 40 hectaras e per tut ils
-guauds cun ina funcziun speziala da protecziun. Il plan da manaschi
-basegna l'approvaziun da l'uffizi cumpetent.
-3
-Renunzias d'utilisaziun e l'ordinaziun da mesiras da tgira minimalas ston
-per regla vegnir cumprovadas en il plan da manaschi.
+6. Planisaziun forestala e cultivaziun dal guaud
+6.1. PLANISAZIUN FORESTALA
+Art. 36
+Princip
 1
-
-Art. 29
-Per observar il svilup natiral dal guaud, per mantegnair la diversitad da Reservats da
-las spezias da fauna e flora e per mantegnair furmas d'utilisaziun spezialas guaud
-pon vegnir zavrads reservats da guaud.
+Decisiva per la cultivaziun dal guaud è la planisaziun forestala.
 2
-La zavrada sto succeder en il plan per il svilup dal guaud.
+Objects da la planisaziun forestala èn il plan per il svilup dal guaud ed il plan da
+manaschi.
 3
-Reservats da guaud basegnan il consentiment dal proprietari dal guaud.
-1
+La regenza regla ils detagls da la planisaziun forestala.
+Art. 37
 
-Art. 30
+Plan per il svilup dal guaud
+1. object ed effect giuridic
 1
-Per utilisar la laina e per intervenziuns da tgira en il guaud public è per Utilisaziun da la
-laina
-regla necessaria ina permissiun da l'uffizi forestal.
+Il plan per il svilup dal guaud regla la cultivaziun dal guaud en moda
+intermanaschiala e per l'entira surfatscha.
 2
-En il guaud privat po il proprietari utilisar la laina senza permissiun da
-l'uffizi forestal:
-a) per l'agen basegn fin a 3 m3 per onn e hectara en enclegientscha cun
-il selvicultur da revier;
-b) per la rumida da laina terrada da la naiv e dal vent, premess ch'i na
-vegnan pretendidas naginas contribuziuns.
-Art. 31
-Tagls cumplets ed utilisaziuns da la laina che sumeglian a tagls cumplets Scumond da tagls
-cumplets
-èn scumandads.
+El cuntegna almain in'analisa dal stadi dal guaud, las finamiras da las funcziuns dal
+guaud a lunga vista sco er las mesiras generalas da gener selvicultural, tecnic ed
+infrastructural. El sto er resguardar las relaziuns dal lieu ed ils privels da la natira.
+3
+Il plan per il svilup dal guaud sto vegnir acceptà da las vischnancas pertutgadas ed
+approvà da la regenza. El è liant per las autoritads.
+Art. 38
+2. exposiziun publica
 1
-
-1) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-2) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-1-1-2011
+Il plan per il svilup dal guaud vegn exponì publicamain durant 30 dis tar l'uffizi ed
+en las vischnancas pertutgadas. La publicaziun da l'exposiziun ha lieu en l'organ da
+publicaziun uffizial dal chantun.
+2
+Entaifer il termin d'exposiziun po mintgina u mintgin far propostas ed objecziuns.
+Davart quellas decida la regenza en il rom da l'approvaziun dal plan per il svilup dal
+guaud.
+Art. 39
+Plan da manaschi
+1
+Il plan da manaschi regla la cultivaziun dal guaud tras ils manaschis forestals. El
+sto vegnir stabilì da tut las proprietarias e da tut ils proprietaris da guaud cun ina
+surfatscha da passa 40 hectaras.
+2
+Il plan da manaschi cuntegna almain in'analisa dal stadi dal guaud e dal svilup dal
+guaud sin plaun dal manaschi sco er las finamiras correspundentas per las mesiras
+selviculturalas e per l'utilisaziun da la laina. El regla la controlla dal success.
+3
+Il plan da manaschi sto vegnir approvà da l'uffizi.
 
 9
 
 920.100
+6.2. CULTIVAZIUN DAL GUAUD
+Art. 40
 
-Lescha chantunala davart il guaud (LCG)
-Exclusas da quest scumond èn tenor lescha federala las mesiras
-prevesidas per regiuvnar las spezias da plantas dependentas da blera
-glisch sco er l'utilisaziun tenor surfatscha dal guaud bass.
-3 1)
-Permissiuns excepziunalas vegnan concedidas da l'uffizi cumpetent.
-2
-
-Repopulaziun
-forestala da
-cleragls
-
-Semenza da
-multiplicaziun
-forestala
-
-Alienaziun e
-partiziun
-
-Art. 32
-Cleragls ch'èn resultads d'intervenziuns u d'eveniments da la natira, che
-pericliteschan la stabilitad dal guaud cun ina funcziun speziala da
-protecziun ston vegnir repopulads cun spezias da plantas e da chaglias
-confurmas al lieu, sch'il regiuvnament na succeda betg en moda natirala.
-Art. 33
+Cultivaziun
+1. princips
 1
-Per semnar e plantar en guauds existents ed en emplantaziuns dastgan
-vegnir duvradas mo semenza e plantas saunas e confurmas al lieu.
+La cultivaziun dal guaud sto resguardar adequatamain las pretensiuns da l'effect da
+protecziun, da l'utilisaziun da la laina e dal bainstar.
 2
-Areguard la derivanza, il diever, il commerzi e la preservaziun da la
-semenza da multiplicaziun forestala èn decisivas las prescripziuns da la
-confederaziun.
-3
-Per obtegnair semenza mantegna il chantun curtins forestals sco er in
-indriz da sgranellar.
-Art. 34
-L'alienaziun da guaud en proprietad da vischnancas e corporaziuns da
-dretg public e la partiziun da guaud basegnan la permissiun dal
-departament.
+Sche la funcziun da protecziun pretenda quai, garantescha il chantun la tgira
+minimala dal guaud.
+Art. 41
+2. diever da la laina e material da reproducziun forestala
+1
+La basa per duvrar la laina è il plan da manaschi.
 2
-Sche l'alienaziun u la partiziun basegna a medem temp ina permissiun
-tenor la lescha federala davart il dretg funsil puril dals 4 d'october 1991 2),
-vegnan unidas las proceduras per dar la permissiun e terminadas tras ina
-decisiun generala.
+Per duvrar la laina e per far intervenziuns da tgira en il guaud dovri ina permissiun
+dal servetsch forestal.
 3
-Guauds privats cun ina surfatscha totala da main che duas hectaras na
-dastgan betg vegnir partids.
+En il guaud privat dastgan las proprietarias ed ils proprietaris duvrar senza
+permissiun da l'uffizi forestal fin a 3 meters cubics laina per onn e per hectara per
+l'agen diever, sch'ellas ed els na dumondan naginas contribuziuns. Il diever pretenda
+ordavant in'enclegientscha cun l'uffizi forestal da revier.
 4
-… 3)
+Il chantun po manar curtins forestals ed indrizs per gudagnar semenza.
+Art. 42
+3. ulteriuras regulaziuns
 1
-
-1) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-2) CS 211.412.11
-3) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
-CUL 2006, FUC 3330; entrà en vigur il 1. da schaner 2007
+La regenza regla ils detagls da la cultivaziun dal guaud. En spezial designescha ella
+las excepziuns dal scumond da tagls cumplets e relascha las disposiziuns ch'èn
+necessarias per restabilir terren niv sco er per prevegnir e per eliminar donns vi dal
+guaud.
+Art. 43
+Reservats da guaud
+1
+Per observar il svilup natiral dal guaud sco er per mantegnair la diversitad da las
+spezias da la fauna e da la flora e furmas d'utilisaziun spezialas pon vegnir
+determinads reservats da guaud.
+2
+Reservats da guaud ston vegnir approvads da las proprietarias e dals proprietaris da
+guaud.
+3
+Per garantir las contribuziuns e per concluder ils contracts correspundents è
+cumpetent il departament.
+Art. 44
+Alienaziun e partiziun
+1
+L'alienaziun da guaud ch'è en proprietad da vischnancas e da corporaziuns da dretg
+public sco er la partiziun da guaud vegnan approvadas dal departament.
+2
+Guauds privats cun ina surfatscha totala da main che 2 hectaras na dastgan per
+regla betg vegnir partids. Davart excepziuns motivadas decida il departament.
 
 10
 
-1-1-2011
-
-Lescha chantunala davart il guaud (LCG)
-
-2.
-
 920.100
-
-PREVENZIUN E REPARAZIUN DA DONNS DA
-GUAUD
-
-Art. 35
+7. Mesiras da promoziun
+7.1. MESIRAS DA PROMOZIUN GENERALAS
+Art. 45
+Scolaziun e cussegliaziun
 1
-Il chantun sustegna en collavuraziun cun la confederaziun mesiras per Mesiras dal
-chantun
-prevegnir e reparar donns da guaud.
+L'uffizi promova, surveglia e coordinescha la scolaziun e la furmaziun
+supplementara dal persunal forestal. Il chantun surpiglia maximalmain 50
+pertschient dals custs renconuschids.
 2
-La regenza relascha prescripziuns davart la prevenziun e la reparaziun da
-donns da guaud.
+Il chantun po sa participar a lieus da scolaziun dal persunal forestal e sustegnair
+quels cun meds finanzials.
 3
-Il servetsch forestal chantunal elavura en il rom da la planisaziun
-forestala u aifer projects forestals concepts per la prevenziun e la
-reparaziun da donns da guaud.
-4
-L'effectiv da selvaschina sto vegnir regulà tenor las relaziuns localas
-uschia che l'adempliment a lunga durada da las funcziuns dal guaud resta
-garantì. Spezialmain sto esser garantì il regiuvnament cun spezias da
-plantas adattadas al lieu, e quai senza mesiras da protecziun.
-5
-Ils proprietaris da guaud èn obligads da realisar en collavuraziun cun las
-instanzas chantunalas ils concepts per prevegnir e reparar donns da guaud.
-Art. 36
+El procura per la cussegliaziun gratuita da las proprietarias e dals proprietaris da
+guaud.
+Art. 46
+Retschertgas scientificas
 1
-En cas da catastrofas, en cas da periclitaziun d'umans u da valurs Disposiziuns
-en
-materialas considerablas pon las vischnancas prender en enclegientscha extraordinarias
-cas da catastrofas
-cun il servetsch forestal chantunal immediatamain tut las mesiras
-necessarias.
+Per retschertgas scientificas en il sectur da l'economia forestala e da l'economia da
+laina sco er per la registraziun da datas davart il guaud po il chantun pajar
+contribuziuns.
+Art. 47
+Transferiment d'incumbensas ad uniuns
+1
+Il chantun po surdar ad associaziuns chantunalas e regiunalas incumbensas che
+servan a la cultivaziun dal guaud ed a l'utilisaziun da la laina.
 2
-Eventualas permissiuns necessarias pon vegnir dumandadas
-posteriuramain.
+La premissa per conceder contribuziuns chantunalas è la conclusiun d'ina cunvegna
+da prestaziun.
 
-V.
+7.2. CONTRIBUZIUNS CHANTUNALAS
+Art. 48
 
 Mesiras da promoziun
-
-1.
-
-SCOLAZIUN, CUSSEGLIAZIUN, PROCURAZIUN
-DALS DOCUMENTS DA BASA
-
-Art. 37
+1. princip
 1
-Il chantun promova, surveglia e coordinescha la scolaziun ed il Scolaziun e
-perfecziunament dal persunal forestal. El sa participescha a la fundaziun cussegliaziun
-che maina la scola interchantunala da selviculturs Maiavilla (SIS).
+A norma dal dretg federal po il chantun conceder contribuziuns per mesiras da
+promoziun en ils secturs da la protecziun cunter privels da la natira, dal guaud da
+protecziun, da la diversitad biologica dal guaud e da la cultivaziun dal guaud.
+Art. 49
+2. import e garanzia da las contribuziuns
+1
+Per mesiras da protecziun cunter privels da la natira e per l'adempliment da las
+funcziuns dal guaud da protecziun paja il chantun contribuziuns da maximalmain 80
+pertschient dals custs renconuschids.
 2
-La regenza relascha prescripziuns davart la scolaziun minimala da
-lavurers da guaud.
-3
-Il chantun procura per la cussegliaziun gratuita dals proprietaris da
-guaud, sche questa è en l'interess public.
-4
-Il chantun promova la scolaziun ed exercizis per cumbatter incendis da
-guaud.
-
-1-1-2011
-
+Per mesiras per mantegnair e per meglierar la diversitad biologica en il guaud sco
+er per mesiras per meglierar la rentabilitad da la cultivaziun dal guaud paja il
+chantun contribuziuns da maximalmain 70 pertschient dals custs renconuschids.
 11
 
 920.100
+3
 
-Lescha chantunala davart il guaud (LCG)
-
-Perscrutaziuns
-scientificas,
-retschertgas
-
-Art. 38
+En cas extraordinaris cun in interess chantunal predominant pon las contribuziuns
+vegnir auzadas fin a 100 pertschient dals custs renconuschids.
+4
+Las contribuziuns vegnan garantidas en il rom da projects forestals u sin basa da
+cunvegnas da prestaziun.
+Art. 50
+Contribuziuns per cultivar il guaud d'utilisaziun
 1
-Il chantun po sustegnair perscrutaziuns scientificas en ils secturs da
-l'economia da guaud e da laina.
+Il chantun po pajar contribuziuns per la tgira dal guaud giuven, per la
+determinaziun dal guaud e da la pastgira, per l'avertura dal guaud sco er per las
+ulteriuras mesiras ch'èn previsas en ils plans per il svilup dal guaud.
 2
-Vi da retschertgas davart il stadi, la cultivaziun dal guaud e sumegliantas
-chaussas po il chantun pajar contribuziuns.
-
-Transferiment
-d'incumbensas ad
-associaziuns
-
-Infurmaziun
-
-Art. 39
-Il chantun po transferir incumbensas ad associaziuns chantunalas e
-regiunalas che servan a la cultivaziun dal guaud ed a l'utilisaziun da la
-laina ed el po pajar contribuziuns persuenter.
-Art. 40
-Il chantun procura per ina infurmaziun cunvegnenta da las autoritads, dals
-proprietaris da guaud e da la publicitad davart las funcziuns ed il stadi dal
-guaud sco er davart l'economia forestala e da laina.
-
-2.
-Mesiras cun dretg
-da contribuziuns
-
-Import da las
-contribuziuns
-
-FINANZIAZIUN
-
-Art. 41 1)
-A norma dal dretg federal po il chantun conceder contribuziuns per
-mesiras da promoziun en ils secturs da la protecziun cunter eveniments da
-la natira, dal guaud da protecziun, da la diversitad biologica dal guaud e
-da la cultivaziun dal guaud.
-Art. 41a 2)
-1
-Per mesiras da protecziun cunter privels da la natira e per ch'il guaud
-adempleschia sia funcziun da protecziun pajan la confederaziun ed il
-chantun contribuziuns da maximalmain 80 pertschient dals custs
+La contribuziun dal chantun vegn fixada en spezial tenor l'impurtanza e tenor la
+rentabilitad dal project. Ella importa maximalmain 50 pertschient dals custs
 renconuschids.
+Art. 51
+Contribuziuns per prevegnir e per reparar donns dal guaud
+1
+Il dretg da survegnir contribuziuns han en spezial mesiras per survegliar il guaud
+sco er per prevegnir e per eliminar donns dal guaud extraordinaris tras fieu, tras
+malsognas, tras parasits, tras substanzas nuschaivlas e tras eveniments da la natira
+che pericliteschan il mantegniment dal guaud.
 2
-Per mesiras per mantegnair e per meglierar la diversitad biologica en il
-guaud sco er per mesiras per meglierar la rentabilitad da la cultivaziun dal
-guaud pajan la confederaziun ed il chantun contribuziuns da maximalmain
-70 pertschient dals custs renconuschids.
+En cas da guauds cun ina funcziun da protecziun u cun ina diversitad biologica
+pregnanta po il chantun pajar contribuziuns a la prevenziun cunter donns da
+selvaschina en il rom da concepts correspundents.
+3
+Las contribuziuns importan maximalmain 80 pertschient dals custs renconuschids.
+Art. 52
+Planisaziun forestala
+1
+Ils custs per elavurar ils plans per il svilup dal guaud vegnan surpigliads dal
+chantun.
+2
+Cun far il plan da manaschi surpiglia il chantun ils custs che resultan per la
+registraziun da la basa tar ils guauds che han ina funcziun da protecziun e ch'èn d'ina
+impurtanza ecologica impurtanta. Ils ulteriurs custs van sin donn e cust da las
+proprietarias e dals proprietaris da guaud.
+Art. 53
+Credits d'investiziun
+1
+Per conceder credits d'investiziun è cumpetent l'uffizi. Quests credits vegnan pajads
+a norma da la legislaziun forestala federala.
 
-1) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-2) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
+8. Organisaziun forestala
+Art. 54
+Servetsch forestal chantunal
+1
+La scheffa u il schef da l'uffizi maina e surveglia il servetsch forestal chantunal.
 
 12
 
-1-1-2011
-
-Lescha chantunala davart il guaud (LCG)
-
 920.100
-
-Art. 41b 1)
-Als proprietaris da guaud u ad auters furniturs da prestaziuns garantescha Garanzia da
-il chantun contribuziuns per mesiras da promoziun tenor ils artitgels 41 e contribuziuns
-41a da questa lescha, e quai sin basa da cunvegnas da prestaziun u en il
-rom da projects forestals.
-Art. 42 2)
+Art. 55
+Reviers forestals ed instituziuns responsablas per il revier
 1
-Il chantun po pajar contribuziuns per la tgira dal guaud giuven, per Guaud
-zavradas da guaud e da pastgira, per l'avertura dal guaud sco er per las d'utilisaziun
-ulteriuras mesiras ch'èn previsas en ils plans per il svilup dal guaud.
+Las surfatschas da guaud vegnan divididas en reviers forestals cun ina instituziun
+responsabla per il revier.
 2
-La contribuziun dal chantun vegn fixada tenor la forza finanziala da las
-vischnancas e tenor l'impurtanza dal project. Ella importa maximalmain
-50 pertschient dals custs renconuschids.
-Art. 42a 3)
-Il chantun surpiglia maximalmain 35 pertschient dals custs renconuschids Persunal forestal
-per la scolaziun e per la furmaziun supplementara dal persunal forestal.
-Art. 42b 4)
+La regenza approvescha la divisiun en reviers, resguardond las relaziuns regiunalas
+e las incumbensas che ston vegnir ademplidas. Las proprietarias ed ils proprietaris
+da guaud ston vegnir tadlads ordavant.
+3
+L'instituziun responsabla per il revier procura per in'organisaziun cunvegnenta dal
+revier forestal. Ses statuts ston vegnir approvads da l'uffizi.
+4
+A la direcziun da reviers forestals dastgan vegnir admessas mo persunas cun ina
+scolaziun forestala superiura. Tecnicamain e professiunalmain èn ellas suttamessas a
+l'uffizi.
+Art. 56
+
+Transferiment d'incumbensas suveranas
+1. princip
 1
-Ils custs per elavurar ils plans per il svilup dal guaud vegnan surpigliads Planisaziun
-forestala
-dal chantun.
+A las instituziuns responsablas per ils reviers vegnan transferidas incumbensas
+suveranas da surveglianza, da controlla e d'execuziun. Questas incumbensas vegnan
+indemnisadas en il rom da cunvegnas da prestaziun.
 2
-Ils custs per far ils plans da manaschi forestal van a quint dals proprietaris da guaud.
-Art.
-
-43 – 45 5)
-
-Art. 46
-... )
-
+Per garantir l'indemnisaziun e per concluder las cunvegnas da prestaziun è
+cumpetent il departament. Quel po surdar questas cumpetenzas dal tuttafatg u per
+part a l'uffizi.
+3
+Las vischnancas pon relaschar urdens forestals. Quels ston vegnir approvads da
+l'uffizi.
+Art. 57
+2. indemnisaziun
 1
-
-Credits
-
-1) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-2) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-3) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-4) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-5) abolì tenor il conclus dal pievel dals 26 da november 2000; vesair A tar l'art. 2
-al. 1
-6) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-1-1-2011
+Decisivs per calcular la contribuziun chantunala èn ils custs da las instituziuns
+responsablas per ils reviers.
+2
+La contribuziun chantunala per las incumbensas suveranas da surveglianza, da
+controlla e d'execuziun èn structuradas en ina contribuziun da basa che
+indemnisescha a norma da la surfatscha dal guaud ina part dals custs fundamentals,
+ed en ina indemnisaziun tenor prestaziun per las mesiras da tgira dal guaud che las
+instituziuns responsablas per ils reviers furneschan effectivamain tenor ina cunvegna
+da prestaziun.
+3
+Sch'i vegnan furnidas ulteriuras prestaziuns per incarica u en enclegientscha cun
+l'uffizi, ston quellas vegnir indemnisadas separadamain. Quai èn particularmain
+prestaziuns en il sectur dals privels da la natira.
+Art. 58
+3. adempliment manglus ed execuziun d'uffizi
+1
+Sch'ina instituziun responsabla per il revier n'ademplescha betg sias obligaziuns,
+vegnan reducidas u stritgadas las contribuziuns. En cas grevs po vegnir pronunziada
+in'execuziun d'uffizi.
 
 13
 
 920.100
+2
 
-Lescha chantunala davart il guaud (LCG)
-2 1)
-Ils credits d'investiziun vegnan liberads dal chantun ch'è responsabel
-per la garanzia da la restituziun.
-3
-... 2)
-
-VI.
-Surpassaments
-
-Persecuziun
-penala:
-autoritad
-cumpetenta
-
-Disposiziuns penalas
-
-Art. 47
+L'execuziun d'uffizi vegn realisada tras l'uffizi u tras ina persuna incumbensada da
+l'uffizi. Ils custs vegnan adossads a l'instituziun responsabla per il revier negligenta.
+Art. 59
+Cuminanzas da cultivaziun
 1
-Tgi che violescha sapientivamain questa lescha u ils decrets e las
-disposiziuns che sa basan sin quella vegn chastià cun ina multa fin a
-10 000 francs, sche la violaziun na vegn betg gia chastiada tenor dretg
+Il chantun sustegna la fundaziun da cuminanzas da cultivaziun sco er mesiras per
+meglierar las cundiziuns da cultivaziun; per quest intent po el pajar contribuziuns.
+2
+L'import da la contribuziun sa drizza tenor la rentabilitad e tenor l'efficacitad da las
+mesiras.
+
+9. Procedura penala
+Art. 60
+Disposiziuns penalas
+1
+Tgi che cuntrafa sapientivamain u per negligientscha a questa lescha u a relaschs
+ed a disposiziuns che sa basan sin quella, vegn chastià cun ina multa fin 40 000
+francs, sch'il surpassament na vegn betg gia chastià tenor il dretg federal. L'emprova
+e la cumplicitad èn chastiablas.
+2
+En cas levs poi vegnir desistì d'in chasti.
+3
+Relaziuns da substituziun vegnan giuditgadas tenor l'artitgel 29 dal cudesch penal
+svizzer. Per multas e per custs stat buna solidaricamain la persuna giuridica, la
+societad u la collectivitad da persunas.
+4
+Las vischnancas pon chastiar cuntravenziuns cunter il dretg communal sco
+surpassaments, sche quellas n'èn betg gia chastiablas tenor il dretg federal u
+chantunal.
+Art. 61
+Autoritads penalas
+1
+Surpassaments tenor l'artitgel 34 vegnan giuditgads da las vischnancas,
+uschenavant ch'i vegn applitgada la procedura da multas disciplinaras tenor il dretg
 federal.
 2
-Sche l'autur dal delict agescha per negligientscha munta la multa fin
-5 000 francs.
-3
-... 3)
-4 4)
-En cas levs poi vegnir desistì d'in chasti.
-5 5)
-Las vischnancas pon chastiar cuntravenziuns cunter il dretg communal
-communal sco surpassaments, sche quellas n'èn betg gia chastiablas tenor
-dretg federal u chantunal.
-Art. 48 6)
-Surpassaments da las prescripziuns da l'artitgel 20 da questa lescha
-vegnan giuditgads da las vischnancas, uschenavant che la procedura federala da multas disciplinaras vegn applitgada.
-2
-La persecuziun ed il giudicament da las ulteriuras cuntravenziuns cunter
-il dretg forestal èn chaussa da las autoritads penalas ordinarias.
+La persecuziun ed il giudicament da las ulteriuras cuntravenziuns cunter il dretg
+forestal èn chaussa da las autoritads penalas ordinarias.
+Art. 62
+Restabiliment ed execuziun d'uffizi
 1
-
-1) versiun tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2
-
-al. 1
-2) abolì tenor conclus dal pievel dals 26 da november 2000; vesair A tar l’art. 2 al. 1
-3) versiun tenor la cifra 30 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en
-
-vigur il 1. da schaner 2011
-4) versiun tenor la cifra 30 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en
-
-vigur il 1. da schaner 2011
-5) integrà tenor la cifra 30 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en
-
-vigur il 1. da schaner 2011
-6) versiun tenor la cifra 30 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en
-
-vigur il 1. da schaner 2011
+Il departament po ordinar ch'il stadi legal vegnia restabilì.
+2
+En cas d'omissiun ha lieu in'execuziun d'uffizi sin donn e cust da las persunas che
+fissan obligadas da restabilir il stadi legal.
 
 14
 
-1-1-2011
-
-Lescha chantunala davart il guaud (LCG)
-
-Art.
-
 920.100
-
-49 1)
-
-Art. 50
-Sch'in obligà n'ademplescha betg la mesira ordinada en il senn da questa Execuziun
-lescha entaifer il termin fixà, succeda l'execuziun d'uffizi tras il servetsch d'uffizi
-forestal chantunal sin donn e cust da l'obligà.
-
-VII.
-
-Procedura ed execuziun
-
-1.
-
-PROCEDURA
-
-Art.
-
-51 2)
-
-Art. 52
+10. Disposiziuns finalas
+Art. 63
+Aboliziun dal dretg vertent
 1
-Sche mesiras per mantegnair il guaud u la construcziun d'edifizis e Expropriaziun
-stabiliments per l'avertura dal guaud sco er per proteger cunter eveniments
-da la natira pretendan quai, pon chantun, vischnancas e corporaziuns da
-dretg public far diever dal dretg chantunal d'expropriaziun.
+La lescha chantunala davart il guaud dals 25 da zercladur 1995 vegn abolida.
+Art. 64
+Disposiziun transitorica
+1
+Per plans d'utilisaziun ch'èn anc vegnids relaschads u revedids senza cunfinar il
+guaud e las zonas da construcziun tenor l'artitgel 11, vala vinavant la noziun
+dinamica dal guaud. En quest cas vegn il guaud determinà avant la realisaziun da
+projects da construcziun concrets.
+Art. 65
+
+Midada dal dretg vertent1)
+
+Art. 66
+Entrada en vigur
+1
+Questa lescha è suttamessa al referendum facultativ 2).
 2
-Sch'il chantun n'è betg patrun, vegn la permissiun d'expropriaziun dada
-dal departament.
-3
-Sche l'object da l'expropriaziun s'extenda sin il territori da plirs chantuns,
-è applitgabel il dretg d'expropriaziun da la confederaziun.
+La regenza fixescha il termin da l'entrada en vigur da questa lescha 3).
 
-2.
+1)
+2)
 
-EXECUZIUN
+3)
 
-Art. 53 3)
-Il cussegl grond regla ils detagls en in'ordinaziun. En spezial relascha el Cumpetenzas
-las disposiziuns davart la protecziun dal guaud, davart la protecziun cunter
-eveniments da la natira, davart la tgira e l'utilisaziun dal guaud, davart la
-finanziaziun da las mesiras da promoziun e fixescha il chasti per cuntravenziuns cunter la legislaziun dal guaud en cas da bagatella.
-
-1) abolì tenor la cifra 30 da l'agiunta tar la LItCPP, FUC 2010, 2444; entrà en vigur
-
-il 1. da schaner 2011
-2) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
-
-CUL 2006, FUC 3331; entrà en vigur il 1. da schaner 2007
-3) versiun tenor CCG dals 18 d'avrigl 2007; PCG 2006/2007, 981; M pertutgant la
-
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937; CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-1-1-2011
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+Il termin da referendum è scadì ils 19 da settember 2012. Entaifer quest termin n'èn vegnids
+inoltrads nagins referendums.
+mess en vigur cun CR dals 6 da november 202 per il 1. da schaner 2013
 
 15
 
 920.100
 
-Cumpetenza da
-las vischnancas
-
-Organisaziun
-forestala
-
-Lescha chantunala davart il guaud (LCG)
-
-Art. 54
-1 1)
-Las vischnancas pon relaschar en accordanza cun il dretg surordinà in
-urden da guaud communal. Quel basegna l'approvaziun da l'uffizi
-cumpetent.
-2
-Sch'ina vischnanca na relascha betg in urden da guaud, vala l'urden da
-guaud normativ dal chantun.
-Art. 55
-2)Ils organs dal servetsch forestal èn l'uffizi cumpetent sco er ils uffizis
-regiunals forestals ed ils uffizis forestals da revier.
-2
-Entaifer ils cirquits forestals èn las surfatschas da guaud divididas en
-reviers forestals.
-3 3)
-Il schef da l'uffizi cumpetent maina e surveglia il servetsch forestal.
-4 4)
-Sco manaders d'in uffizi forestal regiunal pon vegnir elegids mo
-inschigners forestals ch'èn en possess dal certificat federal d'elegibladad
-per in uffizi forestal superiur.
-5
-Sco manaders d'in revier forestal pon vegnir emploiads mo selviculturs
-diplomads.
-1
-
-VIII. Disposiziuns finalas
-Aboliziun dal
-dretg vertent
-
-Art. 56
-Disposiziuns che cuntrafan a questa lescha èn abolidas, spezialmain:
-1. la lescha forestala dal chantun Grischun dals 6 d'october 1963; 5)
-2. l'artitgel 3 litera a cifra 7 da la lescha per promover l'economia
-publica en il chantun Grischun dals 23 da settember 1990. 6)
-
-1) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-
-realisaziun da la NGF-GR dals 9 da schaner 200, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-2) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-3) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-4) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1630; entrà en vigur il 1. da schaner 2008
-5) CUL 1964, 410
-6) DG 932.100
+Tabella da las modificaziuns - tenor conclus
+Conclus
+11-06-2012
 
 16
 
-1-1-2011
+Entrada en vigur
+01-01-2013
 
-Lescha chantunala davart il guaud (LCG)
+Element
+relasch
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
 
 920.100
 
-Art. 57
-1
-Per las proceduras pendentas il mument da l'entrada en vigur da questa Disposiziuns
-lescha vala il nov dretg. L'autoritad cumpetenta tenor il dretg vegl transitorias
-liquidescha la procedura pendenta.
-2
-Sch'il relasch u la revisiun da plans d'utilisaziun èn anc succedids senza
-la determinaziun dal guaud e da las zonas da construcziun tenor l'artitgel
-13 da questa lescha, vala vinavant la noziun dinamica dal guaud tenor il
-dretg vegl. Determinaziuns dal guaud ston succeder en quest cas en
-cumbinaziun cun projects da construcziun concrets.
-3
-Dretgs d'utilisaziun negativs existents ston vegnir substituids entaifer 20
-onns suenter l'entrada en vigur da questa lescha.
-4
-Dretgs da pasculaziun dispitaivels ston vegnir reglads entaifer 20 onns
-suenter l'entrada en vigur da questa lescha. En cas da basegn po la regenza
-decretar la substituziun.
-5
-Ils urdens da guaud existents da las vischnancas ston vegnir adattads al
-nov dretg entaifer tschintg onns.
-Art. 58
-La regenza metta en vigur 1) questa lescha suenter l’acceptaziun tras il Entrada en vigur
-pievel e l'approvaziun tras la confederaziun 2).
+Tabella da las modificaziuns - tenor element
+Element
+relasch
 
-1) messa en vigur cun CR dals 26 da settember 1995 per il 1. da schaner 1996
-2) approvada cun la decisiun dal DFI dals 17 da mars 1995
+Conclus
+11-06-2012
 
-1-1-2011
+Entrada en vigur
+01-01-2013
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
 
 17
