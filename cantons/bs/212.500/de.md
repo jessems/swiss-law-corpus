@@ -3,93 +3,73 @@ jurisdiction: "BS"
 number: "212.500"
 title: "Verordnung über die Ausbildung der mit Kindesanhörungen und Kindesvertretung beauftragten Personen"
 lang: "de"
-version: "2001-09-02"
-source: "https://www.lexfind.ch/tolv/11544/de"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.500/versions/2559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2993"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kindesanhörungen/-vertretung: Verordnung
-
 212.500
 
-Verordnung über die Ausbildung der mit Kindesanhörungen
-und Kindesvertretung beauftragten Personen
-Vom 28. August 2001 (Stand 2. September 2001)
+Verordnung über die Ausbildung der mit Kindesanhörungen und Kindesvertretung beauftragten Personen
+
+Vom 28. August 2001 (Stand 1. Januar 2013)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf § 28d EGzZGB vom 27. April 1911 1),
+
+gestützt auf § 28d EGzZGB vom 27. April 1911[^1],
+
 beschliesst:
 
-§ 1.
+###### § 1 \* Grundsatz
 
-Grundsatz
+<sup>1</sup> Wer mit Kindesanhörungen gemäss Art. 298 ZPO und Art. 314a ZGB betraut ist oder wer mit der Kindesvertretung gemäss Art. 299 ZPO und Art. 314a<sup>bis</sup> ZGB beauftragt wird, hat sich über eine geeignete Ausbildung auszuweisen.
 
-Wer mit Kindesanhörungen gemäss Art. 144 2) und Art. 314 Ziff. 1
-ZGB betraut ist oder wer mit der Kindesvertretung gemäss Art. 146ff.
-ZGB 3) beauftragt wird, hat sich über eine geeignete Ausbildung auszuweisen.
-1
+###### § 2 Kindesanhörung
 
-§ 2.
+<sup>1</sup> Personen, die in einfachen Fällen Kindesanhörungen durchführen, haben durch geeignete Aus- oder Weiterbildung Kenntnisse in Entwicklungspsychologie, Familiensystemen und Gesprächsführung zu erwerben.
 
-Kindesanhörung
+<sup>2</sup> Betraut gemäss Art. 298 ZPO das Gericht oder gemäss Art. 314a ZGB die Kindes- und Erwachsenenschutzbehörde (KESB) in schwierigen Fällen Dritte mit der Kindesanhörung, müssen diese über eine psychologische, psychiatrische oder fürsorgerische Grundausbildung verfügen. \*
 
-Personen, die in einfachen Fällen Kindesanhörungen durchführen,
-haben durch geeignete Aus- oder Weiterbildung Kenntnisse in Entwicklungspsychologie, Familiensystemen und Gesprächsführung zu
-erwerben.
-2
-Betraut gemäss Art. 144 Abs. 2 ZGB 4) das Gericht oder gemäss Art.
-314 Ziff. 1 ZGB die vormundschaftliche Behörde in schwierigen Fällen Dritte mit der Kindesanhörung, müssen diese über eine psychologische, psychiatrische oder fürsorgerische Grundausbildung verfügen.
-1
+###### § 3 Kindesvertretung
 
-§ 3.
+<sup>1</sup> Das Gericht respektive die KESB betraut mit der Kindesvertretung eine in fürsorgerischen und rechtlichen Fragen erfahrene Person als Beiständin oder als Beistand. \*
 
-Kindesvertretung
+<sup>2</sup> Zum Beistand kann nur ernannt werden,
 
-Die Vormundschaftsbehörde 5) betraut mit der Kindesvertretung
-eine in fürsorgerischen und rechtlichen Fragen erfahrene Person als
-Beistand.
-2
-Zum Beistand kann nur ernannt werden,
-– wer über eine juristische Grundausbildung mit durch geeignete Ausoder Weiterbildung erworbenen Kenntnissen des anwendbaren Prozessrechtes und der Entwicklungspsychologie, der Familiensysteme
-und der Gesprächsführung verfügt oder
-– wer über eine psychologische, psychiatrische oder fürsorgerische
-Grundausbildung mit durch geeignete Aus- oder Weiterbildung erworbenen Kenntnissen des Familien- und Prozessrechts verfügt.
-1
+– wer über eine juristische Grundausbildung mit durch geeignete Aus- oder Weiterbildung erworbenen Kenntnissen des anwendbaren Prozessrechtes und der Entwicklungspsychologie, der Familiensysteme und der Gesprächsführung verfügt oder
 
-SG 211.100.
-§ 1: Heute Art. 298 ZPO vom 19. 12. 2008 (SR 272).
-§ 1: Heute Art. 299 f. ZPO vom 19. 12. 2008 (SR 272).
-4)
-§ 2 Abs. 2: Heute Art. 298 ZPO vom 19. 12. 2008 (SR 272).
-5)
-§ 3 Abs. 1: Heute das Gericht. Siehe Art. 299 ZPO vom 19. 12. 2008 (SR
-272).
-1)
-2)
-3)
+– wer über eine psychologische, psychiatrische oder fürsorgerische Grundausbildung mit durch geeignete Aus- oder Weiterbildung erworbenen Kenntnissen des Familien- und Prozessrechts verfügt.
 
-1
+<sup>3</sup> Über die Erfüllung der Voraussetzungen entscheidet das Gericht respektive die KESB. \*
 
-212.500
+###### § 4 Übergangsbestimmung
 
-Personen- und Familienrecht
+<sup>1</sup> Diese Bestimmungen gelten für Kindesanhörungen und Kindesvertretungen, die nach dem Wirksamwerden dieser Verordnung angeordnet werden.
 
-Über die Erfüllung der Voraussetzungen entscheidet die Vormundschaftsbehörde 6)
-3
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^2]
 
-§ 4.
+KB 01.09.2001
 
-Übergangsbestimmung
+# Änderungstabelle - Nach Beschluss
 
-Diese Bestimmungen gelten für Kindesanhörungen und Kindesvertretungen, die nach dem Wirksamwerden dieser Verordnung angeordnet werden.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 28.08.2001 | 02.09.2001 | Erlass | Erstfassung | KB 01.09.2001 |
+| 16.04.2013 | 01.01.2013 | § 1 | totalrevidiert | - |
+| 16.04.2013 | 01.01.2013 | § 2 Abs. 2 | geändert | - |
+| 16.04.2013 | 01.01.2013 | § 3 Abs. 1 | geändert | - |
+| 16.04.2013 | 01.01.2013 | § 3 Abs. 3 | geändert | - |
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 7)
+# Änderungstabelle - Nach Artikel
 
-§ 3 Abs. 3: Heute das Gericht. Siehe Art. 299 ZPO vom 19. 12. 2008 (SR
-272).
-7)
-Wirksam seit 2. 9. 2001.
-6)
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.08.2001 | 02.09.2001 | Erstfassung | KB 01.09.2001 |
+| § 1 | 16.04.2013 | 01.01.2013 | totalrevidiert | - |
+| § 2 Abs. 2 | 16.04.2013 | 01.01.2013 | geändert | - |
+| § 3 Abs. 1 | 16.04.2013 | 01.01.2013 | geändert | - |
+| § 3 Abs. 3 | 16.04.2013 | 01.01.2013 | geändert | - |
 
-2
+[^1]: SG 211.100.
+[^2]: Wirksam seit 2. 9. 2001.
