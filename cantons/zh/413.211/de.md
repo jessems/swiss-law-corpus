@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.211"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/119714/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/119716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21693"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Schulkommission teilnehmende Personen.
 § 5. 1 Die Mitglieder der Schulkommission haben Antrags- und Beschlüsse
 Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 1
 
@@ -125,7 +125,7 @@ Jahren; Wiederwahl ist zweimal möglich.
 § 13. Der Gesamtkonvent beschliesst insbesondere über den Zuständigkeit
 Schulbetrieb betreffende Regelungen, sofern diese nicht in die Kompetenzen der Schulleitung, der Schulkommission oder anderer übergeordneter Behörden eingreifen.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 3
 
@@ -174,7 +174,7 @@ hat die oder der Vorsitzende den Stichentscheid.
 4. Eltern
 Zusammenarbeit
 
-§ 19. Eltern mündiger Schülerinnen und Schüler werden auch
+§ 19. Eltern volljähriger10 Schülerinnen und Schüler werden auch
 ohne deren Zustimmung über wichtige Schulangelegenheiten informiert, sofern sie für den Unterhalt dieser Schülerinnen und Schüler
 aufkommen.
 4
@@ -210,7 +210,7 @@ Mitwirkung bei den Aufnahme- und Abschlussprüfungen an Mittelschulen.
 rungsrat gestützt auf § 197 des Unterrichtsgesetzes4 den Titel einer
 Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
 
-1. 10. 12 - 78
+1. 1. 13 - 79
 
 5
 
@@ -249,6 +249,8 @@ LS 413.111.
 2005.
 9 Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 230; ABl 2012, 1053). In Kraft
 seit 1. August 2012.
+10 Fassung gemäss RRB vom 7. November 2012 (OS 67, 607; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
 2
 
 6
