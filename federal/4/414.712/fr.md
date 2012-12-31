@@ -4,20 +4,20 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Ordonnance du DEFR du 2 septembre 2005 concernant les filières d'études, les études postgrades et les titres dans les hautes écoles spécialisées"
 lang: "fr"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20111101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.712
-Ordonnance du DFE
+Ordonnance du DEFR
 concernant les filières d’études, les études postgrades
 et les titres dans les hautes écoles spécialisées
-du 2 septembre 2005 (Etat le 1er novembre 2011)
+du 2 septembre 2005 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie,
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1
 vu les art. 7, al. 3, 8, al. 2, let. a et c, et 16, al. 3, de la loi du 11 septembre 1996
-sur les hautes écoles spécialisées1,
+sur les hautes écoles spécialisées2,
 arrête:
 
 Section 1
@@ -52,6 +52,10 @@ aptitude à suivre ces dernières.
 
 RO 2005 4659
 1
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+2
 RS 414.71
 
 1
@@ -68,7 +72,7 @@ Etendue des études
 selon le Système européen de transfert et d’accumulation de crédits (European
 Credit Transfer System, ECTS). Un crédit correspond à un volume de travail effectué en 25 à 30 heures, conformément à l’art. 2, al. 2, de la version du 1er avril 2004
 des directives du 5 décembre 2002 pour la mise en oeuvre de la Déclaration de
-Bologne dans les hautes écoles spécialisées et pédagogiques2 émises par le Conseil
+Bologne dans les hautes écoles spécialisées et pédagogiques3 émises par le Conseil
 des hautes écoles spécialisées.
 2 Les études postgrades se terminent par un travail de master.
 
@@ -109,7 +113,7 @@ la HES]).
 un diplôme de master reconnu par la Confédération, les HES peuvent
 octroyer les titres protégés ci-après:
 
-2
+3
 
 2
 
@@ -125,10 +129,9 @@ b.
 orientation en [désignation de l’orientation]» (abréviation: M A [nom de la
 HES]).
 
-Non publiées au RO, ces directives peuvent être obtenues auprès de l’Office fédéral de la
-formation professionnelle et de la technologie, Effingerstrasse 27, 3003 Berne et
-consultées sur le site de la Conférence suisse des directeurs cantonaux de l’instruction
-publique (www.cdip.ch).
+Non publiées au RO, ces directives peuvent être obtenues auprès du Secrétariat d’Etat à la
+formation, à la recherche et à l’innovation (SEFRI), Effingerstrasse 27, 3003 Berne et
+consultées sur le site de la Conférence suisse des directeurs cantonaux de l’instruction publique (www.cdip.ch).
 
 Filières d'études, études postgrades et titres dans les hautes écoles spécialisées
 
@@ -182,7 +185,7 @@ La présente ordonnance entre en vigueur le 5 octobre 2005.
 
 Haute école
 
-Annexe3
+Annexe4
 (art. 2)
 
 Domaines d’études et filières d’études du cycle bachelor
@@ -234,15 +237,15 @@ d. Agriculture et économie
 forestière
 (Agriculture and Forestry)
 
-3
+4
 
 4
 
 Agronomie (Agronomy)
 Foresterie (Forestry)
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 13 janv. 2011 (RO 2011 289). Mise à jour
-selon le ch. I de l’O du DFE du 30 sept. 2011, en vigueur depuis le 1er nov. 2011
+Nouvelle teneur selon le ch. I de l’O du DEFR du 13 janv. 2011 (RO 2011 289). Mise à
+jour selon le ch. I de l’O du DEFR du 30 sept. 2011, en vigueur depuis le 1er nov. 2011
 (RO 2011 4569).
 
 Filières d'études, études postgrades et titres dans les hautes écoles spécialisées
