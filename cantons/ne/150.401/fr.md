@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.401"
 title: "Règlement d'exécution de la loi sur le guichet sécurisé unique"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61150/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/61151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11562"
 format: "pdf"
 ---
@@ -18,11 +18,10 @@ Règlement d'exécution
 de la loi sur le guichet sécurisé unique (RELGSU)
 
 Etat au
-er
-1 janvier 2011
+1er janvier 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20041);
+vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 2004 1);
 sur la proposition de la conseillère d'Etat, cheffe du Département des finances
 et des affaires sociales,
 arrête:
@@ -75,9 +74,7 @@ préalablement un contrat de collaboration avec le Conseil d’Etat.
 Le contrat de collaboration précise les clauses organisationnelles, financières
 et techniques de collaboration entre l’autorité cantonale ou communale et
 l'Etat.
-o
-
-FO 2004 N 101
+FO 2004 No 101
 1)
 RSN 150.40
 2)
@@ -131,17 +128,13 @@ l’étranger.
 Apostille
 
 Art. 6a5) L’apposition de l’apostille sur les contrats signés conformément aux
-règles de la Convention de La Haye, du 5 octobre 19616) est autorisée pour les
+règles de la Convention de La Haye, du 5 octobre 1961 6) est autorisée pour les
 Suissesses et les Suisses de l’étranger habitant trop loin d’une représentation
 suisse.
-1
-
-Le contrat d’utilisation, dont la signature a été valablement légalisée
-ou apposée, est adressé à la chancellerie d'Etat en double exemplaire.
 
 Conclusion du
-Art. 7
-contrat d’utilisation
+Art. 7 1Le contrat d’utilisation, dont la signature a été valablement légalisée
+contrat d’utilisation ou apposée, est adressé à la chancellerie d'Etat en double exemplaire.
 2
 
 Après examen des conditions requises, la chancellerie d’Etat signe le contrat
@@ -175,9 +168,13 @@ La chancellerie d'Etat informe l'exploitant de la conclusion de tout nouveau
 contrat d’utilisation.
 b) exploitant
 
-Art. 9 L'exploitant transmet à l'utilisateur les informations à posséder sur soi,
-à savoir une carte à numéros.
+Art. 97) 1L'exploitant transmet à l'utilisateur l'élément d'authentification à
+posséder sur soi, à savoir une carte à numéros ou un code à usage unique
+transmis par SMS.
+2
 
+L'exploitant valide les certificats d'authentification fournis par une autorité
+reconnue par lui (SuisseID, AdminPKI).
 Représentants
 légaux
 
@@ -234,6 +231,17 @@ h) les prestations autorisées.
 
 Le registre des utilisateurs est accessible à la chancellerie d’Etat, à l’exploitant
 et aux partenaires.
+
+7)
+
+er
+
+Modifié par A du 14 novembre 2012 (FO 2012 N°46) avec effet rétroactif au 1 décembre
+2012
+
+3
+
+150.401
 3
 
 Tout utilisateur peut demander à consulter les informations du registre qui le
@@ -244,10 +252,6 @@ procurations
 Art. 14 1Le registre des procurations du GSU contient au moins les
 indications suivantes:
 a) le mandataire;
-
-3
-
-150.401
 b) le mandant;
 c) la date de la procuration;
 d) le statut de la procuration;
@@ -304,20 +308,21 @@ du GSU.
 
 Après 18 mois d'archivage, l'exploitant détruit l'historique temporaire des
 transactions.
+
+4
+
+150.401
 5
 
 Aucune donnée personnelle associée aux transactions n'étant conservée,
 l'exploitant ne peut donner aucune information sur les données transmises par
 le GSU.
 
-4
-
-150.401
 CHAPITRE 5
 Sécurité
 Audit de sécurité
 
-Art. 177) 1Le contrôle cantonal des finances est chargé d’effectuer, au
+Art. 178) 1Le contrôle cantonal des finances est chargé d’effectuer, au
 minimum tous les 4 ans, un audit de sécurité du GSU.
 2
 
@@ -374,6 +379,14 @@ entrée en fonction.
 
 La prestation de serment s'énonce par la formule: "Je jure (ou je promets) de
 remplir fidèlement et consciencieusement les devoirs de ma charge".
+
+8)
+
+Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
+
+5
+
+150.401
 Serveurs
 extrêmement
 sensibles
@@ -386,13 +399,6 @@ sont:
 Les serveurs extrêmement sensibles au sens de l'article 16 LGSU
 
 a) les serveurs qui enregistrent les votes cryptés;
-7)
-
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
-
-5
-
-150.401
 b) les serveurs qui gèrent les données liées aux droits d'accès des utilisateurs
 du GSU.
 2
@@ -418,19 +424,24 @@ d) l'accès aux locaux est contrôlé de manière électronique.
 CHAPITRE 6
 Émoluments
 Signature du
-Art. 218) 1L’apposition de la signature sur le contrat d’utilisation devant la
-contrat d’utilisation chancellerie d’Etat ou l'administration communale est gratuite.
+Art. 219)
+contrat d’utilisation
+
+1
+
+L’apposition de la signature sur le contrat d’utilisation devant la
+chancellerie d’Etat ou l'administration communale est gratuite.
 2
 
 L'émolument perçu pour la légalisation de la signature par les notaires est
 déterminé par l'article 13 de l'arrêté fixant le tarif des émoluments des notaires,
-du 20 janvier 19829).
+du 20 janvier 198210).
 3
 
 L'émolument perçu pour la légalisation de la signature par les juges du
 Tribunal d'instance est déterminé par l'article 23, lettre b, de l'arrêté temporaire
 fixant les tarifs des frais, des émoluments de chancellerie et des dépens en
-matière civile, pénale et administrative du 22 décembre 201010).
+matière civile, pénale et administrative du 22 décembre 2010 11).
 Gestion
 administrative
 
@@ -442,6 +453,20 @@ l’envoi des droits d’accès.
 Pour chaque attribution de droits d’accès supplémentaires aux personnes
 dûment autorisées par les utilisateurs signataires des personnes morales, un
 émolument de 20 francs sera perçu par la chancellerie d’Etat.
+
+9)
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+RSN 166.31
+11)
+RSN 164.11
+10)
+
+6
+
+150.401
 3
 
 Pour toute demande de renouvellement des droits d’accès perdus, un
@@ -452,19 +477,6 @@ prestations
 
 Art. 23 1Les coûts des prestations sont fixés et facturés par les partenaires
 aux utilisateurs, sur la base d'émoluments déterminés.
-8)
-
-er
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-RSN 166.31
-10)
-RSN 164.11
-9)
-
-6
-
-150.401
 2
 
 Ces coûts font l'objet d'une réglementation spéciale.
@@ -486,7 +498,7 @@ Art. 26
 
 1
 
-Le présent règlement entre en vigueur le 1er janvier 2005.
+Le présent règlement entre en vigueur le 1 er janvier 2005.
 
 2
 
