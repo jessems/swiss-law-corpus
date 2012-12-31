@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111"
 title: "Ordonnance sur l'action sociale"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/46795/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/46796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8795"
 format: "pdf"
 ---
@@ -414,7 +414,7 @@ remise de bon.
 
 Si le bénéficiaire se révèle incapable de gérer l'aide reçue et qu'une aide
 personnelle à cet effet s'avère insuffisante, l'autorité d'aide sociale informe
-l'autorité tutélaire.
+l'Autorité de protection de l'enfant et de l'adulte.6)
 
 Octroi de
 garanties
@@ -476,11 +476,11 @@ d'autres cantons.
 b) Demande de
 placement
 
-Art. 41 1 Sous réserve des cas de privation de liberté à des fins
-d'assistance ou de placements judiciaires, l'autorité ou l'organisme public ou
-privé qui entend effectuer un placement doit requérir préalablement
-l'autorisation du Service de l'action sociale. Sauf cas de péril en la demeure,
-aucun placement ne peut être effectué avant l'autorisation de ce dernier.
+Art. 41 1 Sous réserve des cas de placements à des fins d'assistance ou de
+placements judiciaires, l'autorité ou l'organisme public ou privé qui entend
+effectuer un placement doit requérir préalablement l'autorisation du Service
+de l'action sociale. Sauf cas de péril en la demeure, aucun placement ne
+peut être effectué avant l'autorisation de ce dernier.6)
 
 8
 
@@ -509,8 +509,8 @@ placement chargé de veiller aux conditions d'accueil et aux intérêts de celle
 
 Il peut être renoncé à la désignation d'un référent de placement lorsque la
 sauvegarde des intérêts de la personne placée est déjà assurée de manière
-suffisante par son représentant légal, par une mesure d'ordre tutélaire ou
-d'une autre manière.
+suffisante par son représentant légal, par une mesure de protection ou
+d'une autre manière.6)
 3
 
 Demeure réservée la réglementation applicable au placement d'enfants.
@@ -796,6 +796,8 @@ Le chancelier : Sigismond Jacquod
 
 5)
 
+6)
+
 RS 851.1
 RSJU 850.1
 Nouvelle teneur selon le ch. l de l'ordonnance du 29 novembre 2005, en vigueur depuis
@@ -804,5 +806,7 @@ Introduit par le ch. l de l'ordonnance du 29 novembre 2005, en vigueur depuis le
 février 2006
 Nouvelle teneur selon le ch. Xll de l'ordonnance du 6 mars 2007 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+Nouvelle teneur selon l'article 33 de l'ordonnance du 11 décembre 2012 concernant la
+protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
 
 14
