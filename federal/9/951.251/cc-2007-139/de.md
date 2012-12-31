@@ -4,8 +4,8 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/139"
 title: "Verordnung vom 28. Februar 2007 über die Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen"
 lang: "de"
-version: "2007-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20070715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20070715-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bürgschaftsorganisationen
 
 951.251
 
-vom 28. Februar 2007 (Stand am 15. Juli 2007)
+vom 28. Februar 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 12 Absatz 1 des Bundesgesetzes vom 6. Oktober 20061
@@ -29,7 +29,8 @@ Gesuch um Anerkennung
 
 1 Das Gesuch um Anerkennung einer gewerbeorientierten Bürgschaftsorganisation
 
-(Organisation) ist an das Eidgenössische Volkswirtschaftsdepartement (Departement) zu richten.
+(Organisation) ist an das Eidgenössische Departement für Wirtschaft, Bildung und
+Forschung (WBF)2 zu richten.
 2 Es enthält:
 
 a.
@@ -49,9 +50,9 @@ einen Geschäftsplan mit dem Budget des laufenden Jahres und den Finanzplänen f
 ten, so weist sie nach, dass diese die Gewährung von Bürgschaften nicht beeinträchtigen.
 Art. 2
 
-Entscheid des Departements
+Entscheid des WBF
 
-1 Das Departement entscheidet über die Anerkennung einer Organisation.
+1 Das WBF entscheidet über die Anerkennung einer Organisation.
 2 Es anerkennt nur so viele Organisationen, wie für eine zweckmässige und kosten-
 
 günstige Förderung des gewerbeorientierten Bürgschaftswesens nötig sind.
@@ -59,12 +60,15 @@ günstige Förderung des gewerbeorientierten Bürgschaftswesens nötig sind.
 AS 2007 699
 1
 SR 951.25
+2
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 1
 
 951.251
 
-Kredit
+Kreditinstitute
 
 2. Abschnitt: Regeln der Verbürgung
 Art. 3
@@ -82,8 +86,7 @@ Sorgfaltspflicht
 a.
 
 abklären, ob:
-1. die gesuchstellende Person in persönlicher und beruflicher Hinsicht
-kreditwürdig ist,
+1. die gesuchstellende Person in persönlicher und beruflicher Hinsicht kreditwürdig ist,
 2. Marktleistungen, Ertragskraft und Perspektiven des nutzniessenden
 Betriebs finanziell nachhaltig sind,
 3. die gesuchstellende Person nicht bereits von einer anderen Organisation
@@ -128,7 +131,7 @@ Beteiligung von Bürgschaftsnehmerinnen und Bürgschaftsnehmern
 möglich Sicherheiten bereit. Die Organisation kann ihrerseits von bürgschaftsnehmenden Personen weitere Sicherstellung verlangen.
 2
 
-Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen -V
+Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen. V
 
 951.251
 
@@ -158,9 +161,9 @@ Art. 10
 
 Vertrag
 
-1 Das Departement schliesst mit einer anerkannten Organisation einen öffentlich-
+1 Das WBF schliesst mit einer anerkannten Organisation einen öffentlich-rechtlichen
 
-rechtlichen Vertrag über die Finanzhilfen ab.
+Vertrag über die Finanzhilfen ab.
 2 Im Vertrag werden insbesondere festgelegt:
 
 a.
@@ -197,7 +200,7 @@ Bürgschaftsvolumens nach Artikel 8 Absatz 2 des Gesetzes.
 951.251
 Art. 11
 
-Kredit
+Kreditinstitute
 
 Festlegung des Verlustbeitrags
 
@@ -248,24 +251,23 @@ Art. 15
 
 Nachrangige Darlehen
 
-1 Zur Förderung ihrer Tätigkeiten kann das Departement anerkannten Organisatio-
+1 Zur Förderung ihrer Tätigkeiten kann das WBF anerkannten Organisationen auf
 
-nen auf Gesuch hin nachrangige Darlehen zur Verfügung stellen, wenn der Bund ein
-besonderes Interesse an der Erfüllung der Aufgabe hat.
+Gesuch hin nachrangige Darlehen zur Verfügung stellen, wenn der Bund ein besonderes Interesse an der Erfüllung der Aufgabe hat.
 2 Nachrangige Darlehen werden nur gewährt, wenn die Organisation nachweist, dass
 
 die ihr zumutbaren Selbsthilfemassnahmen und Finanzierungsmöglichkeiten ausgeschöpft wurden.
 
 4
 
-Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen -V
+Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen. V
 
 951.251
 
 4. Abschnitt: Finanzierung
 Art. 16
 Über Kreditfreigaben aus Rahmenkrediten nach Artikel 8 Absatz 1 des Gesetzes
-entscheidet das Departement.
+entscheidet das WBF.
 
 5. Abschnitt: Kontrolle und Aufsicht
 Art. 17
@@ -289,7 +291,7 @@ zu erstatten.
 
 2 Sie müssen ihre Jahresrechnung von Revisorinnen oder Revisoren prüfen lassen,
 
-welche die Anforderungen nach der Verordnung vom 15. Juni 19922 über die fachlichen Anforderungen an besonders befähigte Revisoren erfüllen.
+welche die Anforderungen nach der Verordnung vom 15. Juni 19923 über die fachlichen Anforderungen an besonders befähigte Revisoren erfüllen.
 Art. 18
 
 Aufsicht
@@ -306,16 +308,16 @@ Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Ausführungsverordnung vom 9. Dezember 19493 zum Bundesbeschluss über die
+Die Ausführungsverordnung vom 9. Dezember 19494 zum Bundesbeschluss über die
 Förderung der gewerblichen Bürgschaftsgenossenschaften sowie die Verordnung
-vom 15. Oktober 19984 betreffend die Übernahme von Verlusten bei Bürgschaften
+vom 15. Oktober 19985 betreffend die Übernahme von Verlusten bei Bürgschaften
 mit erhöhtem Risiko werden aufgehoben.
 
-2
 3
 4
+5
 
-SR 221.302
+[AS 1992 1210. AS 2007 3989 Anhang Ziff. I]. Siehe heute: die Revisionsaufsichtsverordnung vom 22. Aug. 2007 (SR 221.302.3).
 [AS 1949 II 1660, 1968 252, 1998 2732, 2000 187 Art. 22 Abs. 1 Ziff. 28]
 [AS 1998 2644]
 
@@ -324,24 +326,24 @@ SR 221.302
 951.251
 Art. 20
 
-Kredit
+Kreditinstitute
 
 Übergangsbestimmungen
 
 Bürgschaften, die vor dem Inkrafttreten dieser Verordnung gewährt wurden, werden
-weiterhin auf der Basis der Ausführungsverordnung vom 9. Dezember 19495 zum
+weiterhin auf der Basis der Ausführungsverordnung vom 9. Dezember 19496 zum
 Bundesbeschluss über die Förderung der gewerblichen Bürgschaftsgenossenschaften
-sowie der Verordnung vom 15. Oktober 19986 betreffend die Übernahme von Verlusten bei Bürgschaften mit erhöhtem Risiko behandelt.
+sowie der Verordnung vom 15. Oktober 19987 betreffend die Übernahme von Verlusten bei Bürgschaften mit erhöhtem Risiko behandelt.
 Art. 21
 
 Inkrafttreten
 
 1 Die Artikel 1, 2 und 10 treten am 15. März 2007 in Kraft.
-2 Das Inkrafttreten der übrigen Artikel wird zu einem späteren Zeitpunkt festgelegt.7
+2 Das Inkrafttreten der übrigen Artikel wird zu einem späteren Zeitpunkt festgelegt.8
 
-5
 6
 7
+8
 
 6
 

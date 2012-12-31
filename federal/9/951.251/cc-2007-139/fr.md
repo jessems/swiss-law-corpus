@@ -4,8 +4,8 @@ sr: "951.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/139"
 title: "Ordonnance du 28 février 2007 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises"
 lang: "fr"
-version: "2007-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20070715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20070715-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/139/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-139-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ moyennes entreprises
 
 951.251
 
-du 28 février 2007 (Etat le 15 juillet 2007)
+du 28 février 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 12, al. 1, de la loi fédérale du 6 octobre 2006 sur les aides financières aux
@@ -34,7 +34,7 @@ Demande de reconnaissance
 1 La demande de reconnaissance d’une organisation de cautionnement en faveur des
 
 petites et moyennes entreprises (organisation) est à adresser au Département fédéral
-de l’économie (département).
+de l’économie, de la formation et de la recherche (DEFR)2.
 2 Elle contient:
 
 a.
@@ -55,22 +55,27 @@ financiers des trois exercices suivants.
 prouver que ces activités ne nuisent pas à l’octroi de cautionnements.
 Art. 2
 
-Décision du département
+Décision du DEFR
 
-1 Le département décide de la reconnaissance d’une organisation.
+1 Le DEFR décide de la reconnaissance d’une organisation.
 2 Il reconnaît autant d’organisations que cela est nécessaire pour une promotion
 
-efficace et économique du cautionnement en faveur des petites et moyennes entreprises.
+efficace et économique du cautionnement en faveur des petites et moyennes
+entreprises.
 
 RO 2007 699
 1
 RS 951.25
+2
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 1
 
 951.251
 
-Crédit
+Instituts de crédit
 
 Section 2
 
@@ -95,23 +100,28 @@ a.
 qu’elles vérifient si:
 1. le requérant est digne d’obtenir un crédit des points de vue personnel et
 professionnel,
-2. la compétitivité, le rendement et les perspectives de l’entreprise bénéficiaire sont financièrement durables,
+2. la compétitivité, le rendement et les perspectives de l’entreprise
+bénéficiaire sont financièrement durables,
 3. le requérant ne bénéficie pas d’un cautionnement octroyé par une autre
 organisation au sens de la loi et la Confédération ne lui a pas accordé
 une autre aide financière ou des indemnités pour le même projet;
 
 b.
 
-que l’octroi de plusieurs cautionnements à un même requérant soit exceptionnel et que ces cautionnements additionnés ne dépassent pas 500 000
-francs;
+que l’octroi de plusieurs cautionnements à un même requérant soit
+exceptionnel et que ces cautionnements additionnés ne dépassent pas
+500 000 francs;
 
 c.
 
-que l’octroi simultané de cautionnements à différentes entreprises étroitement liées du point de vue économique ou personnel soit une exception;
+que l’octroi simultané de cautionnements à différentes entreprises
+étroitement liées du point de vue économique ou personnel soit une
+exception;
 
 d.
 
-qu’elles ne fassent pas dépendre l’octroi de cautionnements de la sollicitation d’autres prestations.
+qu’elles ne fassent pas dépendre l’octroi de cautionnements de la
+sollicitation d’autres prestations.
 
 Art. 5
 
@@ -129,7 +139,7 @@ délai de dix ans au plus.
 
 2
 
-Aides financières aux organisations de cautionnement en faveur des PME - O
+Aides financières aux organisations de cautionnement en faveur des PME. O
 
 Art. 7
 
@@ -137,10 +147,12 @@ Art. 7
 
 Participation des bénéficiaires
 
-1 Quiconque sollicite un cautionnement doit, autant que possible, fournir des garan-
+1 Quiconque
 
-ties à la banque créancière. L’organisation peut, de son côté, exiger des bénéficiaires
-d’autres garanties.
+sollicite un cautionnement doit, autant que possible, fournir des
+garanties à la banque créancière. L’organisation peut, de son côté, exiger des
+bénéficiaires d’autres garanties.
+
 2 Les bénéficiaires doivent participer de manière équitable aux risques ainsi qu’aux
 
 frais d’octroi et de surveillance des cautionnements.
@@ -169,11 +181,9 @@ Art. 10
 
 Convention
 
-1 Le
+1 Le DEFR conclut avec l’organisation reconnue une convention de droit public sur
 
-département conclut avec l’organisation reconnue une convention de droit
-public sur les aides financières.
-
+les aides financières.
 2 La convention fixe en particulier:
 
 a.
@@ -183,7 +193,8 @@ doivent fournir;
 
 b.
 
-des objectifs mesurables pour le développement du volume des cautionnements, des nouvelles cautions et des taux de pertes;
+des objectifs mesurables pour le développement du volume des
+cautionnements, des nouvelles cautions et des taux de pertes;
 
 c.
 
@@ -205,19 +216,17 @@ de la loi afin de limiter le volume des cautionnements.
 
 3 Une convention est en principe conclue pour une période de quatre ans.
 
+3
+
+951.251
 Art. 11
+
+Instituts de crédit
 
 Détermination de la contribution à la couverture des pertes
 
 Pour le calcul du montant de la contribution à la couverture des pertes, les éléments
 déterminants sont:
-
-3
-
-951.251
-
-Crédit
-
 a.
 
 le montant maximum indiqué dans le contrat de cautionnement, déduction
@@ -232,12 +241,15 @@ Art. 12
 
 Frais administratifs
 
-1 La Confédération participe au financement des frais administratifs des organisa-
+1 La
 
-tions pour autant qu’ils ne soient pas couverts par les cantons.
-2 Les objectifs de l’art. 10, al. 2, let. b, sont déterminants pour la fixation des contri-
+Confédération participe au financement des frais administratifs des
+organisations pour autant qu’ils ne soient pas couverts par les cantons.
 
-butions aux frais administratifs.
+2 Les
+
+objectifs de l’art. 10, al. 2, let. b, sont déterminants pour la fixation des
+contributions aux frais administratifs.
 Art. 13
 
 Décompte
@@ -254,7 +266,9 @@ Versements
 
 1 Les aides financières sont versées dans les limites des crédits figurant au budget
 
-annuel. Avant la fixation des montants définitifs et sur la base d’estimations crédibles, des avances peuvent être versées jusqu’à concurrence de 80 % de l’aide financière.
+annuel. Avant la fixation des montants définitifs et sur la base d’estimations
+crédibles, des avances peuvent être versées jusqu’à concurrence de 80 % de l’aide
+financière.
 2 Les aides financières peuvent également, à titre fiduciaire et à des fins précises,
 être versées à une organisation centrale.
 3 La
@@ -265,25 +279,30 @@ Art. 15
 
 Prêts de rang subordonné
 
-1 Afin de soutenir leurs activités, le département peut, sur requête, allouer aux orga-
+1 Afin
 
-nisations reconnues des prêts de rang subordonné si la Confédération a un intérêt
-particulier à l’accomplissement des mandats assignés.
+de soutenir leurs activités, le DEFR peut, sur requête, allouer aux
+organisations reconnues des prêts de rang subordonné si la Confédération a un
+intérêt particulier à l’accomplissement des mandats assignés.
+
 2 Les prêts de rang subordonné ne sont alloués que si l’organisation prouve que les
 
 mesures d’entraide que l’on peut raisonnablement exiger d’elle et les possibilités de
 financement ont été épuisées.
 
+4
+
+Aides financières aux organisations de cautionnement en faveur des PME. O
+
 Section 4
+
+951.251
 
 Financement
 
 Art. 16
 L’ouverture de crédits dans les limites des crédits-cadres relève de la décision du
-département, conformément à l’art. 8, al. 1, de la loi.
-4
-
-Aides financières aux organisations de cautionnement en faveur des PME - O
+DEFR, conformément à l’art. 8, al. 1, de la loi.
 
 Section 5
 
@@ -292,8 +311,6 @@ Contrôle et surveillance
 Art. 17
 
 Contrôle
-
-951.251
 
 1 Les organisations sont tenues:
 
@@ -314,7 +331,8 @@ pertes sur cautionnements.
 
 2 Elles doivent faire examiner leurs comptes annuels par des réviseurs qui répondent
 
-aux exigences de l’ordonnance du 15 juin 1992 sur les qualifications professionnelles des réviseurs particulièrement qualifiés2.
+aux exigences de l’ordonnance du 15 juin 1992 sur les qualifications
+professionnelles des réviseurs particulièrement qualifiés3.
 Art. 18
 
 Surveillance
@@ -335,45 +353,48 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-Le règlement d’exécution du 9 décembre 1949 de l’arrêté fédéral tendant à encourager les coopératives de cautionnement des arts et métiers3 et l’ordonnance du
-15 octobre 1998 concernant le remboursement des pertes sur cautionnements comportant des risques élevés4 sont abrogés.
-Art. 20
+Le règlement d’exécution du 9 décembre 1949 de l’arrêté fédéral tendant à
+encourager les coopératives de cautionnement des arts et métiers4 et l’ordonnance du
+15 octobre 1998 concernant le remboursement des pertes sur cautionnements
+comportant des risques élevés5 sont abrogés.
 
-Dispositions transitoires
-
-Les cautionnements octroyés avant l’entrée en vigueur de la présente ordonnance
-sont régis par les dispositions du règlement d’exécution du 9 décembre 1949 de
-l’arrêté fédéral tendant à encourager les coopératives de cautionnement des arts et
-métiers5 et de l’ordonnance du 15 octobre 1998 concernant le remboursement des
-pertes sur cautionnements comportant des risques élevés6.
-
-2
 3
 4
 5
-6
 
-RS 221.302
-[RO 1949 II 1764, 1968 267, 1998 2732, 2000 187 art. 22 al. 1 ch. 28]
-[RO 1998 2644]
+[RO 1992 1210. RO 2007 3989 annexe ch. I]. Voir actuellement l’O du 22 août 2007 sur
+la surveillance de la révision (RS 221.302.3).
 [RO 1949 II 1764, 1968 267, 1998 2732, 2000 187 art. 22 al. 1 ch. 28]
 [RO 1998 2644]
 
 5
 
 951.251
-Art. 21
+Art. 20
 
-Crédit
+Instituts de crédit
+
+Dispositions transitoires
+
+Les cautionnements octroyés avant l’entrée en vigueur de la présente ordonnance
+sont régis par les dispositions du règlement d’exécution du 9 décembre 1949 de
+l’arrêté fédéral tendant à encourager les coopératives de cautionnement des arts et
+métiers6 et de l’ordonnance du 15 octobre 1998 concernant le remboursement des
+pertes sur cautionnements comportant des risques élevés7.
+Art. 21
 
 Entrée en vigueur
 
 1 Les art. 1, 2 et 10 entrent en vigueur le 15 mars 2007.
-2 L’entrée en vigueur des autres articles sera fixée ultérieurement.7
+2 L’entrée en vigueur des autres articles sera fixée ultérieurement.8
 
+6
 7
+8
 
 6
 
-Cette entrée en vigueur a été fixée au 15 juillet 2007 par l’art. unique al. 2 de l’O du
+[RO 1949 II 1764, 1968 267, 1998 2732, 2000 187 art. 22 al. 1 ch. 28]
+[RO 1998 2644]
+Cette entrée en vigueur a été fixée au 15 juil. 2007 par l’art. unique al. 2 de l’O du
 27 juin 2007 (RO 2007 3363).
