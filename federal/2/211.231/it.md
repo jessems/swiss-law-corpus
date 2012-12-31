@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Legge federale del 18 giugno 2004 sull'unione domestica registrata di coppie omosessuali (Legge sull'unione domestica registrata, LUD)"
 short: "LUD"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di coppie omosessuali
 211.231
 
 (Legge sull’unione domestica registrata, LUD)
-del 18 giugno 2004 (Stato 1° gennaio 2011)
+del 18 giugno 2004 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 38 capoverso 2, 112 capoverso 1, 113 capoverso 1, 119 capoverso 2,
@@ -52,15 +52,17 @@ Condizioni
 1 Entrambi i partner devono aver compiuto il diciottesimo anno di età ed essere
 
 capaci di discernimento.
-2 Gli interdetti necessitano del consenso del rappresentante legale. Possono adire il
-
-giudice contro il diniego di tale consenso.
+2 ...3
 
 RU 2005 5685
 1
 RS 101
 2
 FF 2003 1165
+3
+Abrogato dal n. 8 dell’all. alla LF del 19 dic. 2008 (Protezione degli adulti, diritto
+delle persone e diritto della filiazione), con effetto dal 1° gen. 2013 (RU 2011 725;
+FF 2006 6391).
 
 1
 
@@ -95,7 +97,7 @@ scritto.
 dello stato civile di soddisfare le condizioni di registrazione dell’unione domestica.
 4 I partner che non hanno la cittadinanza svizzera devono provare la legalità del loro
 
-soggiorno in Svizzera durante la procedura preliminare.3
+soggiorno in Svizzera durante la procedura preliminare.4
 Art. 6
 
 Esame
@@ -105,29 +107,29 @@ Esame
 se non sussistono impedimenti.
 2 L’ufficiale dello stato civile si rifiuta di procedere se uno dei partner manifesta-
 
-mente non intende creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.4
+mente non intende creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.5
 3 Nei casi di cui al capoverso 2, l’ufficiale dello stato civile sente i partner e può
 
-sollecitare informazioni da altre autorità o terzi.5
+sollecitare informazioni da altre autorità o terzi.6
 4 L’ufficio dello stato civile comunica all’autorità competente l’identità dei partner
 
-che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.6
-
-3
+che non hanno fornito la prova della legalità del loro soggiorno in Svizzera.7
 
 4
+
 5
 6
+7
 
 2
 
 Introdotto dal n. II 2 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in
 caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145
 2159).
-Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore
-dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore
-dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen.
+2008 (RU 2007 5437; FF 2002 3327).
+Introdotto dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen.
+2008 (RU 2007 5437; FF 2002 3327).
 Introdotto dal n. II 2 della LF del 12 giu. 2009 (Impedire la conclusione di matrimoni in
 caso di soggiorno irregolare), in vigore dal 1° gen. 2011 (RU 2010 3057; FF 2008 2145
 2159).
@@ -170,7 +172,8 @@ b.
 
 l’unione domestica è stata registrata in violazione dell’articolo 4;
 
-c.7 uno dei partner sposi non intendeva creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri.
+c.8 uno dei partner non intendeva creare una comunione di vita bensì eludere le
+disposizioni relative all’ammissione e al soggiorno degli stranieri.
 2 Durante l’unione domestica registrata l’azione di annullamento è promossa d’uffi-
 
 cio dall’autorità competente nel domicilio dei partner.
@@ -202,10 +205,10 @@ relativa sentenza.
 
 per analogia le disposizioni concernenti gli effetti dello scioglimento giudiziale
 dell’unione domestica registrata.
-7
+8
 
-Introdotta dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore
-dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
+Introdotta dal n. II 5 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen.
+2008 (RU 2007 5437; FF 2002 3327).
 
 3
 
@@ -220,6 +223,14 @@ Art. 12
 Assistenza e rispetto
 
 I partner si devono assistenza e rispetto reciproci.
+Art. 12a9
+
+Cognome
+
+1 Ciascun partner conserva il proprio cognome.
+2 Al momento della registrazione dell’unione domestica, i partner possono tuttavia
+
+dichiarare all’ufficiale dello stato civile di voler assumere un cognome comune; possono scegliere tra il cognome da celibe o nubile di uno di loro.
 Art. 13
 
 Mantenimento
@@ -267,6 +278,17 @@ il proprio consenso per malattia, assenza o analoghi motivi.
 3 Con i propri atti ciascun partner obbliga sé stesso e, in quanto non ecceda il potere
 
 di rappresentanza in modo riconoscibile dai terzi, solidalmente anche l’altro.
+9
+
+4
+
+Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
+1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+
+Unione domestica registrata
+
+211.231
+
 4 Se un partner eccede il suo potere di rappresentare l’unione domestica o se ne
 
 dimostra incapace, il giudice, ad istanza dell’altro, può privarlo in tutto o in parte
@@ -279,13 +301,9 @@ Obbligo d’informazione
 1 Ciascun partner è tenuto a informare l’altro, a domanda, sui suoi redditi, la sua
 
 sostanza e i suoi debiti.
-4
+2 Ad istanza di parte, il giudice può obbligare un partner o terzi a fornire le informa-
 
-Unione domestica registrata
-
-211.231
-
-2 Ad istanza di parte, il giudice può obbligare un partner o terzi a fornire le informazioni occorrenti e a produrre i documenti necessari.
+zioni occorrenti e a produrre i documenti necessari.
 3 Rimane salvo il segreto professionale degli avvocati, dei notai, dei medici, degli
 
 ecclesiastici e dei loro ausiliari.
@@ -335,6 +353,13 @@ Inventario
 1 Ciascun partner può in ogni tempo chiedere all’altro di concorrere alla compilazio-
 
 ne per atto pubblico di un inventario dei loro beni rispettivi.
+
+5
+
+211.231
+
+Disposizioni di complemento e d’applicazione del CC
+
 2 Questo inventario si presume esatto se compilato entro un anno dal conferimento
 
 dei beni.
@@ -344,13 +369,7 @@ Mandato di amministrazione
 
 Se un partner affida all’altro l’amministrazione dei suoi beni, si applicano, salvo
 diverso accordo, le disposizioni sul mandato.
-
-5
-
-211.231
 Art. 22
-
-Disposizioni di complemento e d’applicazione del CC
 
 Restrizione del potere di disporre
 
@@ -388,7 +407,7 @@ Convenzione patrimoniale
 
 tazione speciale per il caso in cui l’unione domestica registrata sia sciolta. Possono
 segnatamente convenire che i beni siano divisi secondo le norme del regime della
-partecipazione agli acquisti (art. 196–219 del Codice civile8, CC).
+partecipazione agli acquisti (art. 196–219 del Codice civile10, CC).
 2 Tali convenzioni non devono pregiudicare la porzione legittima dei discendenti di
 
 un partner.
@@ -397,14 +416,7 @@ un partner.
 se del caso, dal rappresentante legale.
 4 Gli articoli 185 e 193 CC si applicano per analogia.
 
-Sezione 3: Effetti particolari
-Art. 26
-
-Esclusione del matrimonio
-
-Chi è vincolato da un’unione domestica registrata non può contrarre matrimonio.
-
-8
+10
 
 6
 
@@ -412,9 +424,15 @@ RS 210
 
 Unione domestica registrata
 
-Art. 27
-
 211.231
+
+Sezione 3: Effetti particolari
+Art. 26
+
+Esclusione del matrimonio
+
+Chi è vincolato da un’unione domestica registrata non può contrarre matrimonio.
+Art. 27
 
 Figli del partner
 
@@ -424,7 +442,7 @@ del suo obbligo di mantenimento e nell’esercizio dell’autorità parentale e 
 salvaguardati.
 2 In caso di sospensione della vita comune o di scioglimento dell’unione domestica
 
-registrata, l’autorità tutoria può, alle condizioni di cui all’articolo 274a CC9, conferire il diritto di intrattenere relazioni personali.
+registrata, l’autorità tutoria può, alle condizioni di cui all’articolo 274a CC11, conferire il diritto di intrattenere relazioni personali.
 Art. 28
 
 Adozione e medicina riproduttiva
@@ -458,16 +476,7 @@ Un partner può domandare lo scioglimento dell’unione domestica registrata se 
 momento della proposizione dell’azione i partner vivono separati da almeno un
 anno.
 
-Sezione 2: Effetti
-Art. 31
-
-Diritto successorio
-
-1 Dallo scioglimento dell’unione domestica registrata i partner cessano di essere
-
-eredi legittimi l’uno dell’altro.
-
-9
+11
 
 RS 210
 
@@ -477,6 +486,22 @@ RS 210
 
 Disposizioni di complemento e d’applicazione del CC
 
+Sezione 2: Effetti
+Art. 30a12
+
+Cognome
+
+Il partner che ha cambiato cognome in occasione della registrazione dell’unione
+domestica conserva il nuovo cognome anche dopo lo scioglimento della stessa; può
+tuttavia dichiarare in ogni tempo all’ufficiale dello stato civile di voler riprendere il
+proprio cognome da celibe o nubile.
+Art. 31
+
+Diritto successorio
+
+1 Dallo scioglimento dell’unione domestica registrata i partner cessano di essere
+
+eredi legittimi l’uno dell’altro.
 2 Non possono avanzare pretese per disposizioni a causa di morte fatte prima della
 
 litispendenza della procedura di scioglimento.
@@ -514,6 +539,18 @@ partner provvede da sé al proprio mantenimento.
 2 Il partner che ha limitato la sua attività lucrativa, o non ne ha esercitata alcuna, a
 
 causa della ripartizione dei compiti durante l’unione domestica registrata può esigere
+
+12
+
+8
+
+Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal
+1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+
+Unione domestica registrata
+
+211.231
+
 dall’altro adeguati contributi di mantenimento finché non sia in grado di provvedere
 da sé al proprio mantenimento grazie all’esercizio di un’attività lucrativa.
 3 Un partner può inoltre esigere contributi di mantenimento adeguati se si trova in
@@ -522,20 +559,10 @@ stato di bisogno in seguito allo scioglimento dell’unione domestica registrata
 può ragionevolmente pretendere dall’altro, dato l’insieme delle circostanze, il versamento di contributi di mantenimento.
 4 Per il rimanente si applicano per analogia gli articoli 125 capoverso 3 e 126–132
 
-CC10 concernenti l’obbligo di mantenimento dopo il divorzio.
+CC13 concernenti l’obbligo di mantenimento dopo il divorzio.
 
-10
-
-8
-
-RS 210
-
-Unione domestica registrata
-
-211.231
-
-Sezione 3:11 …
-Art. 35
+Sezione 3: …
+Art. 3514
 
 Capitolo 5: Disposizioni finali
 Art. 36
@@ -547,7 +574,15 @@ Art. 37
 
 Coordinamento con modifiche di altre leggi
 
-…12
+…15
+Art. 37a16
+
+Disposizione transitoria della modifica del 30 settembre 2011
+
+Se l’unione domestica è stata registrata prima dell’entrata in vigore della modifica
+del 30 settembre 2011 del Codice civile, i partner possono, entro un anno dall’entrata in vigore di tale modifica, dichiarare all’ufficiale dello stato civile di voler
+assumere un cognome comune; possono scegliere tra il cognome da celibe o nubile
+di uno di loro.
 Art. 38
 
 Referendum ed entrata in vigore
@@ -556,13 +591,17 @@ Referendum ed entrata in vigore
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Data dell’entrata in vigore: 1° gennaio 2007
+13
+14
+15
+16
 
-11
-12
-
-Abrogata dal n. II 4 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+RS 210
+Abrogato dal n. II 4 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Le disp. di coordinazione possono essere consultate alla RU 2005 5885.
+Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore
+dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
 
 9
 
@@ -575,10 +614,10 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
-…13
+…17
 
-13
+17
 
 10
 
-Le modifiche possono essere consultate alla RU 2005 5685.
+Le mod. possono essere consultate alla RU 2005 5685.

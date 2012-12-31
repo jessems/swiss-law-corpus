@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Loi fédérale du 18 juin 2004 sur le partenariat enregistré entre personnes du même sexe (Loi sur le partenariat, LPart)"
 short: "LPart"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ du même sexe
 211.231
 
 (Loi sur le partenariat, LPart)
-du 18 juin 2004 (Etat le 1er janvier 2011)
+du 18 juin 2004 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 38, al. 2, 112, al. 1, 113, al. 1, 119, al. 2, 121, al. 1, 122, al. 1, 123, al. 1,
@@ -57,22 +57,24 @@ Art. 3
 Conditions
 
 1 Les deux partenaires doivent être âgés de 18 ans et capables de discernement.
-2 L’interdit doit avoir le consentement de son représentant légal. En cas de refus de
-
-la part de ce dernier, il peut en appeler au juge.
+2 …3
 
 RO 2005 5685
 1
 RS 101
 2
 FF 2003 1192
+3
+Abrogé par le ch. 8 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des
+personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725;
+FF 2006 6635).
 
 1
 
 211.231
 Art. 4
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
 
 Empêchements
 
@@ -103,7 +105,7 @@ admise en la forme écrite.
 ment auprès de l’office de l’état civil qu’ils remplissent les conditions de l’enregistrement du partenariat.
 4 Les partenaires qui ne sont pas citoyens suisses doivent établir la légalité de leur
 
-séjour en Suisse au cours de la procédure préliminaire.3
+séjour en Suisse au cours de la procédure préliminaire.4
 Art. 6
 
 Examen
@@ -114,27 +116,27 @@ n’existe pas de motifs d’empêchement.
 2 L’officier de l’état civil refuse son concours lorsque l’un des partenaires ne veut
 
 manifestement pas mener une vie commune, mais éluder les dispositions sur
-l’admission et le séjour des étrangers.4
+l’admission et le séjour des étrangers.5
 3 Dans les cas visés à l’al. 2, il entend les partenaires et peut demander des rensei-
 
-gnements auprès d’autres autorités ou de tiers.5
+gnements auprès d’autres autorités ou de tiers.6
 4 L’office de l’état civil communique à l’autorité compétente l’identité des partenai-
 
-res qui n’ont pas établi la légalité de leur séjour en Suisse. 6
+res qui n’ont pas établi la légalité de leur séjour en Suisse. 7
 
-3
 4
 5
 6
+7
 
 2
 
 Introduit par le ch. II 2 de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour
 irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247 2261).
-Introduit par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
-Introduit par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+Introduit par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+Introduit par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
 Introduit par le ch. II 2 de la LF du 12 juin 2009 (Empêcher les mariages en cas de séjour
 irrégulier), en vigueur depuis le 1er janv. 2011 (RO 2010 3057; FF 2008 2247 2261).
 
@@ -176,7 +178,7 @@ b.
 
 le partenariat a été enregistré en violation de l’art. 4;
 
-c.7
+c.8
 
 l’un des partenaires ne veut pas mener une vie commune, mais éluder les
 dispositions sur l’admission et le séjour des étrangers.
@@ -208,16 +210,16 @@ l’annulation.
 
 tions sur la dissolution judiciaire du partenariat enregistré s’appliquent par analogie.
 
-7
+8
 
-Introduite par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers,
-en vigueur depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
+Introduite par le ch. II 5 de l’annexe à la LF du 16 déc. 2005 sur les étrangers, en vigueur
+depuis le 1er janv. 2008 (RO 2007 5437; FF 2002 3469).
 
 3
 
 211.231
 
-Dispositions complémentaires et d'exécution du CC
+Dispositions complémentaires et d’exécution du CC
 
 Chapitre 3
 Section 1
@@ -230,6 +232,15 @@ Art. 12
 Assistance et respect
 
 Les partenaires se doivent l’un à l’autre assistance et respect.
+Art. 12a9
+
+Nom
+
+1 Chacun des partenaires conserve son nom.
+2 Lors de l’enregistrement du partenariat, les partenaires peuvent toutefois déclarer à
+
+l’officier de l’état civil vouloir porter un nom commun; ils peuvent choisir entre le
+nom de célibataire de l’un ou de l’autre.
 Art. 13
 
 Entretien
@@ -268,9 +279,20 @@ pendant la vie commune.
 
 a.
 
-lorsqu’il y a été autorisé par son partenaire ou par le juge, ou
+9
+
+4
+
+lorsqu’il y a été autorisé par son partenaire ou par le juge; ou
+
+Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis
+le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+
+Loi sur le partenariat
 
 b.
+
+211.231
 
 lorsque l’affaire ne souffre aucun retard et que son partenaire est empêché de
 donner son consentement par la maladie, l’absence ou d’autres causes analogues.
@@ -284,14 +306,7 @@ pour les tiers.
 montre incapable de l’exercer, le juge peut, à la requête de l’autre, lui retirer tout ou
 partie de ses pouvoirs. Le retrait des pouvoirs n’est opposable aux tiers de bonne foi
 qu’après avoir été publié sur l’ordre du juge.
-
-4
-
-Loi sur le partenariat
-
 Art. 16
-
-211.231
 
 Devoir de renseigner
 
@@ -344,6 +359,13 @@ Preuve
 1 Quiconque allègue qu’un bien appartient à l’un ou à l’autre des partenaires est tenu
 
 d’en établir la preuve.
+
+5
+
+211.231
+
+Dispositions complémentaires et d’exécution du CC
+
 2 A défaut de preuve, le bien est présumé appartenir en copropriété aux deux parte-
 
 naires.
@@ -357,13 +379,7 @@ ment d’un inventaire de leurs biens respectifs par acte authentique.
 2 L’exactitude de cet inventaire est présumée lorsqu’il a été dressé dans l’année à
 
 compter du jour de l’apport des biens.
-
-5
-
-211.231
 Art. 21
-
-Dispositions complémentaires et d'exécution du CC
 
 Mandat d’administration
 
@@ -407,7 +423,17 @@ Convention sur les biens
 
 le cas de la dissolution du partenariat enregistré. Ils peuvent notamment convenir
 que les biens seront partagés selon les règles du régime de la participation aux
-acquêts (art. 196 à 219 du code civil, CC8).
+acquêts (art. 196 à 219 du code civil, CC10).
+10
+
+6
+
+RS 210
+
+Loi sur le partenariat
+
+211.231
+
 2 La convention ne peut porter atteinte à la réserve des descendants de l’un ou l’autre
 
 des partenaires.
@@ -416,14 +442,6 @@ des partenaires.
 échéant, par le représentant légal.
 4 Les art. 185 et 193 CC sont applicables par analogie.
 
-8
-
-6
-
-RS 210
-
-Loi sur le partenariat
-
 Section 3
 
 Effets particuliers
@@ -431,8 +449,6 @@ Effets particuliers
 Art. 26
 
 Mariage
-
-211.231
 
 Une personne liée par un partenariat enregistré ne peut se marier.
 Art. 27
@@ -447,7 +463,7 @@ droits des parents sont garantis dans tous les cas.
 2 En cas de suspension de la vie commune ou en cas de dissolution du partenariat
 
 enregistré, un partenaire peut se voir accorder par l’autorité tutélaire le droit d’entretenir des relations personnelles avec l’enfant de l’autre partenaire en vertu de
-l’art. 274a CC9.
+l’art. 274a CC11.
 Art. 28
 
 Adoption et procréation médicalement assistée
@@ -472,6 +488,17 @@ mûre réflexion et de leur plein gré et qu’une convention sur les effets de 
 2 Si ces conditions sont réalisées, le juge prononce la dissolution du partenariat
 
 enregistré.
+
+11
+
+RS 210
+
+7
+
+211.231
+
+Dispositions complémentaires et d’exécution du CC
+
 3 Les partenaires peuvent demander au juge par requête commune qu’il règle, dans
 
 le jugement qui prononce la dissolution, les effets de la dissolution sur lesquels
@@ -483,20 +510,17 @@ Demande unilatérale
 Un partenaire peut demander la dissolution du partenariat enregistré si, au moment
 du dépôt de la demande, les partenaires ont vécu séparés pendant un an au moins.
 
-9
-
-RS 210
-
-7
-
-211.231
-
-Dispositions complémentaires et d'exécution du CC
-
 Section 2
 
 Effets
 
+Art. 30a12
+
+Nom
+
+Le partenaire qui a changé de nom lors de l’enregistrement du partenariat conserve
+ce nom après la dissolution; il peut toutefois déclarer en tout temps à l’officier de
+l’état civil vouloir reprendre son nom de célibataire.
 Art. 31
 
 Droit successoral
@@ -526,7 +550,19 @@ d’entretien due à son partenaire, par acomptes limités au montant du loyer m
 3 Aux conditions de l’al. 1, le juge peut attribuer à l’un des partenaires un droit
 
 d’habitation de durée limitée sur le logement commun qui appartient à l’autre partenaire, moyennant une indemnité équitable ou une déduction équitable de la contribution d’entretien. Lorsque des faits nouveaux importants l’exigent, le droit d’habitation est restreint ou supprimé.
+
+12
+
+8
+
+Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis
+le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
+
+Loi sur le partenariat
+
 Art. 33
+
+211.231
 
 Prévoyance professionnelle
 
@@ -552,21 +588,15 @@ outre, un partenaire peut demander une contribution d’entretien équitable
 lorsqu’il tombe dans le dénuement en raison de la dissolution du partenariat enregistré et que le versement de la contribution peut être raisonnablement imposé à son
 ex-partenaire, compte tenu des circonstances.
 
-8
-
-Loi sur le partenariat
-
-211.231
-
-4 Au demeurant, les art. 125, al. 3, et 126 à 132 CC10 concernant l’entretien après le
+4 Au demeurant, les art. 125, al. 3, et 126 à 132 CC13 concernant l’entretien après le
 
 divorce sont applicables par analogie.
 
-Section 311
+Section 3
 
-...
+…
 
-Art. 35
+Art. 3514
 
 Chapitre 5
 
@@ -581,7 +611,32 @@ Art. 37
 
 Coordination avec la modification d’autres actes législatifs
 
-... 12
+…15
+
+13
+14
+15
+
+RS 210
+Abrogé par le ch. II 4 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011
+(RO 2010 1739; FF 2006 6841).
+Les disp. de coordination peuvent être consultées au RO 2005 5685.
+
+9
+
+211.231
+Art. 37a16
+
+Dispositions complémentaires et d’exécution du CC
+
+Disposition transitoire relative à la modification du
+30 septembre 2011
+
+Lorsque le partenariat a été enregistré avant l’entrée en vigueur de la modification
+du 30 septembre 2011 du code civil, les partenaires peuvent, dans le délai d’un an à
+compter de l’entrée en vigueur de la modification, déclarer à l’officier de l’état civil
+vouloir porter un nom commun; ils peuvent choisir entre le nom de célibataire de
+l’un ou de l’autre.
 Art. 38
 
 Référendum et entrée en vigueur
@@ -589,34 +644,34 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200713
+Date de l’entrée en vigueur: 1er janvier 200717
+
+16
+17
 
 10
-11
-12
-13
 
-RS 210
-Abrogée par le ch. II 4 de l'annexe 1 au code de procédure civile du 19 déc. 2008,
-avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-Les dispositions de coordination peuvent être consultées au RO 2005 5685.
+Introduit par le ch. II 2 de la LF du 30 sept. 2011 (Nom et droit de cité), en vigueur depuis
+le 1er janv. 2013 (RO 2012 2569; FF 2009 6843 6851).
 ACF du 9 déc. 2005
 
-9
+Loi sur le partenariat
 
 211.231
-
-Dispositions complémentaires et d'exécution du CC
-
 Annexe
 (art. 36)
 
 Modification du droit en vigueur
-Les actes législatifs mentionnés ci-après sont modifiés comme suit:
-...14
+…18
 
-14
+18
 
-10
+Les mod. peuvent être consultées au RO 2005 5685.
 
-Les modifications peuvent être consultées au RO 2005 5685.
+11
+
+211.231
+
+12
+
+Dispositions complémentaires et d’exécution du CC
