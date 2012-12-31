@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.21"
 title: "Personalgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/8995/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/8996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2481"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Personalgesetz
 (PG)
-vom 24. Oktober 2005 (Stand 1. Januar 2008)
+vom 24. Oktober 2005 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 69 der Verfassung des Kantons Appenzell A.Rh. vom
@@ -41,23 +41,22 @@ Geltungsbereich
 1
 
 Dieses Gesetz gilt für alle Angestellten des Kantons einschliesslich seiner
-Anstalten und Betriebe, soweit nicht übergeordnetes Recht etwas anderes
-vorsieht.
+Anstalten und Betriebe sowie der AR Informatik AG, soweit nicht übergeordnetes Recht etwas anderes vorsieht. *
 2
 
 Es gilt nicht für:
 
 a)
 
-1)
-
 die von den Stimmberechtigten oder vom Kantonsrat gewählten Personen, wie namentlich den Landammann, die Mitglieder des Kantonsrates, des Regierungsrates, der Gerichte und der Kommissionen, mit
 Ausnahme der Ratschreiberin oder des Ratschreibers, der Staatsanwältin oder des Staatsanwaltes und der Leiterin oder des Leiters des
 Parlamentsdienstes;
 
-KV (bGS 111.1)
+1)
 
-936
+KV (bGS 111.1)
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 936
 
 1
 
@@ -131,7 +130,8 @@ Der Kantonsrat kann den Regierungsrat ermächtigen, mit der Vertretung
 der betroffenen Angestellten Verhandlungen zu führen.
 3
 
-Der Gesamtarbeitsvertrag bedarf der Zustimmung der Vertretung der betroffenen Angestellten und der Genehmigung des Kantonsrates.
+Der Gesamtarbeitsvertrag bedarf der Zustimmung der Vertretung der
+betroffenen Angestellten und der Genehmigung des Kantonsrates.
 III. Personalpolitik und Sozialpartnerschaft
 Art. 6
 
@@ -227,7 +227,9 @@ Die Ratschreiberin oder der Ratschreiber ist zuständig für Anstellung und
 Kündigung der Angestellten der Kantonskanzlei, sofern nicht der Regierungsrat zuständig ist.
 4
 
-Im Übrigen erfolgen Anstellungen und Kündigungen durch die Departementsvorsteherin oder den Departementsvorsteher. Bei Anstalten und Betrieben nach Abs. 1 lit. c kann der Regierungsrat diese Befugnis durch Verordnung an deren Leitung delegieren.
+Im Übrigen erfolgen Anstellungen und Kündigungen durch die Departementsvorsteherin oder den Departementsvorsteher. Bei Anstalten und
+Betrieben nach Abs. 1 lit. c kann der Regierungsrat diese Befugnis durch
+Verordnung an deren Leitung delegieren.
 5
 
 Abweichende Vorschriften in anderen Gesetzen bleiben vorbehalten.
@@ -255,9 +257,9 @@ b)
 
 der Angestellten nach Art. 73 lit. c KV. Die Befugnisse nach Art. 8 Abs.
 2 obliegen dem Regierungsrat.
-der Angestellten nach Art. 73 lit. d KV. Die Befugnisse nach Art. 8 Abs.
-2 obliegen dem Büro des Kantonsrates. Es kann die Befugnisse ganz
-oder teilweise an das Präsidium des Kantonsrates oder die Ratschreiberin oder den Ratschreiber delegieren.
+der Angestellten nach Art. 73 lit. d KV. Die Befugnisse nach
+Art. 8 Abs. 2 obliegen dem Büro des Kantonsrates. Es kann die Befugnisse ganz oder teilweise an das Präsidium des Kantonsrates oder die
+Ratschreiberin oder den Ratschreiber delegieren.
 
 2
 
@@ -850,7 +852,7 @@ Personalvorsorge
 
 1
 
-Der Kanton führt nach den Vorschriften des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge5) unter dem Namen
+Der Kanton führt nach den Vorschriften des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge 5) unter dem Namen
 «Pensionskasse AR» eine selbständige Vorsorgeeinrichtung des öffentlichen Rechts.
 2
 
@@ -1087,8 +1089,8 @@ b)
 
 142.21
 
-hinterbliebene minderjährige Kinder, sofern keine Auszahlung nach lit.
-a erfolgt.
+hinterbliebene minderjährige Kinder, sofern keine Auszahlung nach
+lit. a erfolgt.
 
 2
 
@@ -1196,7 +1198,8 @@ Sporttage, Armeemeisterschaften, Gebirgskurse, Leiterkurse oder Jungschützenkur
 werden. Sofern das Erwerbsersatzgesetz1) für solche Kurse eine Entschädigung vorsieht, wird diese an die Angestellten weitergeleitet.
 2
 
-Für längere internationale Einsätze kann Angestellten bezahlter Urlaub gewährt werden.
+Für längere internationale Einsätze kann Angestellten bezahlter Urlaub
+gewährt werden.
 1)
 
 20
@@ -1265,6 +1268,7 @@ in Form von:
 a)
 
 Lohnfortzahlung bei Verhinderung der Arbeitsleistung;
+
 21
 
 142.21
@@ -1622,7 +1626,7 @@ Ausführungsvorschriften
 
 1
 
-Der Kantonsrat erlässt die Besoldungsverordnung4) sowie die Verordnung
+Der Kantonsrat erlässt die Besoldungsverordnung 4) sowie die Verordnung
 über die Pensionskasse des Kantons Appenzell Ausserrhoden5) und der Regierungsrat erlässt die übrigen Ausführungsvorschriften.
 Art. 74
 
@@ -1834,20 +1838,23 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 20.08.2007
+04.06.2012
 
 Inkrafttreten
 01.01.2008
+01.01.2013
 
 Element
-Art. 48 Abs. 1,
-abis)
+Art. 48 Abs. 1, abis)
+Art. 2 Abs. 1
 
 Änderung
 eingefügt
+geändert
 
-Fundstelle
-999 / Abl.
-2007, S. 837
+Lf. Nr. / Abl.
+999 / 2007, S. 837
+1223 / 2012, S. 724
 
 31
 
@@ -1857,20 +1864,23 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
-Art. 48 Abs. 1,
-abis)
+Art. 2 Abs. 1
+Art. 48 Abs. 1, abis)
 
 32
 
 Beschluss
+04.06.2012
 20.08.2007
 
 Inkrafttreten
+01.01.2013
 01.01.2008
 
 Änderung
+geändert
 eingefügt
 
-Fundstelle
-999 / Abl.
-2007, S. 837
+Lf. Nr. / Abl.
+1223 / 2012, S. 724
+999 / 2007, S. 837
