@@ -4,19 +4,17 @@ sr: "351.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318"
 title: "Ordonnance du 1<sup>er</sup> décembre 1986 concernant le Bureau central national Interpol Bern (Ordonnance Interpol)"
 lang: "fr"
-version: "2008-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318/20081205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2318_2318_2318-20081205-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/2318_2318_2318/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-2318_2318_2318-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
+351.21
 Ordonnance
 concernant le Bureau central national
 Interpol Bern
-
-351.21
-
 (Ordonnance Interpol)1
-du 1er décembre 1986 (Etat le 5 décembre 2008)
+du 1er décembre 1986 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse
 vu les art. 350 à 353 du code pénal suisse (CP)2,3
@@ -58,8 +56,6 @@ a.
 
 il coopère à la prévention et à la répression des actes délictueux en procédant
 à des échanges d’informations de police judiciaire avec les BCN d’autres
-Etats et le Secrétariat général d’Interpol6, d’une part, et avec les autorités
-suisses de poursuite pénale, d’autre part;
 
 RO 1986 2318
 1
@@ -77,9 +73,6 @@ loi fédérale sur les systèmes d’information de police de la Confédération
 depuis le 5 déc. 2008 (RO 2008 4943).
 5
 Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2001 3316).
-6
-Nouvelle expression selon le ch. I de l’O du 11 mars 2005 (RO 2005 1351). Il a été tenu
-compte de cette modification dans tout le présent texte.
 
 1
 
@@ -87,6 +80,8 @@ compte de cette modification dans tout le présent texte.
 
 Entraide judiciaire
 
+Etats et le Secrétariat général d’Interpol6, d’une part, et avec les autorités
+suisses de poursuite pénale, d’autre part;
 b.
 
 il coordonne l’échange d’informations et de données signalétiques (notamment les empreintes digitales, les profils d’ADN et les photographies) entre
@@ -137,9 +132,8 @@ d’Interpol
 
 BCN peut procéder à l’échange d’informations avec le Secrétariat général
 d’Interpol et les BCN d’autres Etats par l’intermédiaire du système d’information
-policière d’Interpol et télécharger en outre des données provenant des banques de
-données du Secrétariat général.
 
+6
 7
 
 8
@@ -150,10 +144,11 @@ données du Secrétariat général.
 
 2
 
+Nouvelle expression selon le ch. I de l’O du 11 mars 2005 (RO 2005 1351). Il a été tenu
+compte de cette mod. dans tout le texte.
 Nouvelle expression selon le ch. I 11 de l’O du 15 oct. 2008 sur les adaptations découlant
 de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943). Il a été tenu compte de cette modification dans tout
-le présent texte.
+depuis le 5 déc. 2008 (RO 2008 4943). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3316).
 Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
@@ -166,6 +161,8 @@ Ordonnance Interpol
 
 351.21
 
+policière d’Interpol et télécharger en outre des données provenant des banques de
+données du Secrétariat général.
 2 Le BCN est en droit de rendre accessible au moyen d’une procédure d’appel des
 
 données relatives à des personnes et à des objets. Les données sensibles et les profils
@@ -177,8 +174,9 @@ nes et à des objets dans une banque de données autonome du Secrétariat géné
 d’Interpol. Les données sensibles et les profils de la personnalité ne peuvent être
 enregistrés que si une base légale suffisante le prévoit.
 4 Le BCN peut permettre aux autorités de poursuite pénale de la Confédération et des
-cantons d’accéder au système d’information policière d’Interpol. Les modalités sont
-fixées dans un règlement d’utilisation.
+cantons et au Service de protection des témoins de l’Office fédéral de la police
+d’accéder en ligne au système d’information policière d’Interpol. Les modalités sont
+fixées dans un règlement de traitement.12
 
 Art. 3
 
@@ -205,24 +203,19 @@ renseignements au BCN d’autres pays, ou au Secrétariat général d’Interpol
 2 La compétence des cantons de correspondre directement avec des organes de police
 
 étrangers dans les limites de l’art. 35, al. 2, de l’ordonnance du 24 février 1982 sur
-l’entraide pénale internationale12 demeure garantie.
+l’entraide pénale internationale13 demeure garantie.
 Art. 5
 
 Collaboration avec les autorités fédérales
 
 Le Ministère public de la Confédération peut demander des informations à d’autres
-pays par l’entremise du BCN dans les procédures pénales conduites selon la loi fédérale du 15 juin 1934 sur la procédure pénale13 ainsi qu’aux fins de prévenir des actes
-délictueux soumis à la juridiction fédérale.
-Art. 6
+pays par l’entremise du BCN dans les procédures pénales conduites selon la loi fédé-
 
-Collaboration avec le secteur privé
-
-Pour prévenir ou élucider des actes délictueux, le BCN peut donner des renseignements à des personnes physiques et morales, et leur demander des informations:
 12
 13
 
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
 RS 351.11
-RS 312.0
 
 3
 
@@ -230,6 +223,13 @@ RS 312.0
 
 Entraide judiciaire
 
+rale du 15 juin 1934 sur la procédure pénale14 ainsi qu’aux fins de prévenir des actes
+délictueux soumis à la juridiction fédérale.
+Art. 6
+
+Collaboration avec le secteur privé
+
+Pour prévenir ou élucider des actes délictueux, le BCN peut donner des renseignements à des personnes physiques et morales, et leur demander des informations:
 a.
 
 pour parer à un danger imminent; ou
@@ -239,14 +239,14 @@ b.
 si la communication est dans l’intérêt des personnes en cause et si celles-ci
 ont donné leur accord ou si les circonstances permettent de le présumer.
 
-Art. 714
+Art. 715
 
 Système informatisé de gestion et d’indexation de dossiers et
 de personnes (IPAS)
 
 Le BCN est relié au système informatisé IPAS de fedpol, dans lequel sont enregistrés
 les échanges d’informations relatifs aux affaires traitées dans le cadre d’Interpol.
-Art. 815
+Art. 816
 
 Casier judiciaire informatisé VOSTRA
 
@@ -265,10 +265,38 @@ Système informatisé de véhicules à moteur (MOFIS)
 
 (MOFIS) du Groupe de la logistique de l’Etat-major général du Département fédéral
 de la défense, de la protection de la population et des sports, en vue de la recherche
-internationale des véhicules à moteur volés.16
+internationale des véhicules à moteur volés.17
 2 Pour procéder aux comparaisons avec les avis de recherche, le BCN peut obtenir du
 
 MOFIS les données suivantes:
+14
+
+15
+
+16
+
+17
+
+4
+
+[RS 3 295; RO 1971 777 III ch. 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979
+1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 appendice ch. 7,
+2000 505 ch. I 3 2719 ch. II 3 2725, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2
+3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205
+annexe ch. 10, 2007 6087, 2008 1607 annexe ch. I 4989 annexe 1 ch. 6 5463 annexe ch. 3,
+2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le code de
+procédure pénale suisse du 5 oct. 2007 (RS 312.0).
+Nouvelle teneur selon le ch. I 11 de l’O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
+Nouvelle teneur selon le ch. I 11 de l’O du 15 oct. 2008 sur les adaptations découlant de la
+loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
+depuis le 5 déc. 2008 (RO 2008 4943).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 3316).
+
+Ordonnance Interpol
+
 a.
 
 marque, numéro de châssis et signe distinctif;
@@ -281,39 +309,20 @@ c.
 
 dernier détenteur connu: nom, prénom, date de naissance et adresse.
 
+351.21
+
 3 Si le BCN constate qu’un véhicule volé à l’étranger est immatriculé en Suisse, il
 
 communique ce fait aux autorités étrangères de poursuite pénale qui ont lancé l’avis
 de recherche.
 
-14
-
-15
-
-16
-
-4
-
-Nouvelle teneur selon le ch. I 11 de l’O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943).
-Nouvelle teneur selon le ch. I 11 de l’O du 15 oct. 2008 sur les adaptations découlant de la
-loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
-depuis le 5 déc. 2008 (RO 2008 4943).
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 3316).
-
-Ordonnance Interpol
-
 Section 2
 
 Traitement des informations de police
 
-Art. 1017
+Art. 1018
 
 Modalités de l’échange d’informations
-
-351.21
 
 1 Les échanges d’informations n’ont trait qu’à des informations de police au sens de
 
@@ -344,7 +353,7 @@ incombe au chef du BCN.
 5 Le BCN ne peut communiquer à des Etats étrangers des données concernant des
 
 requérants d’asile, des réfugiés, des personnes à protéger ou des personnes provisoirement admises qu’après consultation de l’Office fédéral des migrations.
-Art. 10a18
+Art. 10a19
 
 Demandes du Secrétariat général d’Interpol
 
@@ -352,13 +361,21 @@ Demandes du Secrétariat général d’Interpol
 
 le délai fixé conformément au droit national. Cette règle est notamment valable pour
 les demandes concernant:
-
-17
-18
-
 a.
 
+18
+19
+
 la destruction de données de la Suisse enregistrées auprès du Secrétariat général;
+
+Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
+Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
+
+5
+
+351.21
+
+Entraide judiciaire
 
 b.
 
@@ -374,15 +391,6 @@ d.
 
 le téléchargement, par de nouveaux services, de données de la Suisse enregistrées auprès du Secrétariat général.
 
-Nouvelle teneur selon le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
-Introduit par le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
-
-5
-
-351.21
-
-Entraide judiciaire
-
 2 La décision relative aux demandes visées à l’al. 1, let. b à d, nécessite l’accord du
 
 chef du BCN.
@@ -396,23 +404,23 @@ Exactitude des informations de police
 
 1 Le BCN garantit l’exactitude et l’actualité des informations de police qu’il trans-
 
-met.19
+met.20
 2 Si une information de police se révèle être inexacte ou dépassée, le BCN demande
 
 au Secrétariat général d’Interpol et aux BCN des autres pays de la modifier, pour
 autant qu’il la leur a transmise. Le BCN signale au Secrétariat général d’Interpol que
 les données à détruire doivent être intégralement éliminées et que la conservation de
-certains éléments de données dans une banque de données distincte n’est pas autorisée.20
+certains éléments de données dans une banque de données distincte n’est pas autorisée.21
 3 Le BCN communique aux organes suisses compétents les rectifications apportées
 
 par le Secrétariat général d’Interpol.
-Art. 1221
+Art. 1222
 
 Archivage des dossiers du BCN
 
 Tous les dossiers dont le BCN n’a plus besoin en permanence sont proposés aux
 Archives fédérales en vue de leur archivage, conformément à la loi fédérale du
-26 juin 1998 sur l’archivage22.
+26 juin 1998 sur l’archivage23.
 
 Section 3
 
@@ -425,16 +433,6 @@ Droit d’accès
 1 Toute personne peut demander au BCN des renseignements sur les informations de
 
 police la concernant. A cet effet elle adressera au fedpol une requête par écrit,
-accompagnée d’une pièce de légitimation officielle (passeport, carte d’identité,
-permis de conduire).
-2 La communication de renseignements est régie par le droit de la collectivité publi-
-
-que (autre Etat, Confédération, canton) dont les autorités mènent ou ont mené
-l’enquête pénale. Le fedpol transmet la requête à l’autorité compétente pour décision.
-3 Si le fedpol a conduit la procédure et qu’elle n’a pas été déléguée à un canton, c’est
-
-le fedpol qui statue sur la requête.23
-19
 20
 21
 22
@@ -447,23 +445,30 @@ Phrase introduite par le ch. I de l’O du 11 mars 2005 (RO 2005 1351).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 3316).
 RS 152.1
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation
-du Bureau central de police dans l’Office fédéral de la police [RO 1992 1618].
 
 Ordonnance Interpol
 
 351.21
 
+accompagnée d’une pièce de légitimation officielle (passeport, carte d’identité,
+permis de conduire).
+2 La communication de renseignements est régie par le droit de la collectivité publi-
+
+que (autre Etat, Confédération, canton) dont les autorités mènent ou ont mené
+l’enquête pénale. Le fedpol transmet la requête à l’autorité compétente pour décision.
+3 Si le fedpol a conduit la procédure et qu’elle n’a pas été déléguée à un canton, c’est
+
+le fedpol qui statue sur la requête.24
 4 Un renseignement peut être refusé si une poursuite pénale, l’exécution de la peine
 
 ou la prévention des crimes par la police l’exige.
 5 Le droit d’accès aux informations de recherche est régi par l’ordonnance RIPOL du
 
-15 octobre 200824.25
+15 octobre 200825.26
 6 Le droit d’accès aux données déposées au Secrétariat général d’Interpol est régi par
 
 le règlement du 7 octobre 2004 relatif au contrôle des informations et à l’accès aux
-fichiers d’Interpol (annexe 3 de la présente ordonnance).26
+fichiers d’Interpol (annexe 3 de la présente ordonnance).27
 Art. 14
 
 Droit à la rectification et à la destruction
@@ -471,7 +476,7 @@ Droit à la rectification et à la destruction
 1 Toute personne concernée peut demander au BCN la rectification ou la destruction
 
 des informations de police la concernant, si elle rend vraisemblable qu’elles sont
-inexactes ou qu’elles ont été versées à tort dans les dossiers de police.27
+inexactes ou qu’elles ont été versées à tort dans les dossiers de police.28
 2 A cet effet elle adressera au fedpol une requête par écrit, accompagnée d’une pièce
 
 de légitimation officielle (passeport, carte d’identité, permis de conduire).
@@ -481,32 +486,23 @@ Etat, Confédération, canton) dont les autorités mènent ou ont mené l’enqu
 Le fedpol transmet la requête à l’autorité compétente pour décision.
 4 Si le fedpol a conduit la procédure et qu’elle n’a pas été déléguée à un canton, c’est
 
-le fedpol qui statue sur la requête.28
+le fedpol qui statue sur la requête.29
 5 La rectification et la destruction des informations de recherche sont régies par
 
-l’ordonnance RIPOL du 15 octobre 200829.30
-Art. 15
-
-Procédure
-
-1 Le fedpol, le Ministère public de la Confédération et les autorités cantonales com-
-
-pétentes communiquent par écrit leurs décisions aux requérants qui demandent un
-renseignement, la rectification ou la destruction d’informations. En cas de refus, ils
-indiquent brièvement les motifs et les voies de droit.31
-2 Les autorités cantonales communiquent leurs décisions définitives au fedpol.
+l’ordonnance RIPOL du 15 octobre 200830.31
 
 24
 25
-
 26
+
 27
 28
 29
 30
-
 31
 
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation
+du Bureau central de police dans l’Office fédéral de la police [RO 1992 1618].
 RS 361.0
 Nouvelle teneur selon le ch. I 11 de l’O du 15 oct. 2008 sur les adaptations découlant de la
 loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
@@ -520,15 +516,22 @@ RS 361.0
 Nouvelle teneur selon le ch. I 11 de l’O du 15 oct. 2008 sur les adaptations découlant de la
 loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur
 depuis le 5 déc. 2008 (RO 2008 4943).
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation
-du Bureau central de police dans l’Office fédéral de la police [RO 1992 1618].
 
 7
 
 351.21
+Art. 15
 
 Entraide judiciaire
 
+Procédure
+
+1 Le fedpol, le Ministère public de la Confédération et les autorités cantonales com-
+
+pétentes communiquent par écrit leurs décisions aux requérants qui demandent un
+renseignement, la rectification ou la destruction d’informations. En cas de refus, ils
+indiquent brièvement les motifs et les voies de droit.32
+2 Les autorités cantonales communiquent leurs décisions définitives au fedpol.
 3 Les dispositions générales de la procédure fédérale s’appliquent aux recours contre
 
 les décisions des autorités fédérales ainsi qu’aux recours contre les décisions cantonales de dernière instance.
@@ -540,7 +543,7 @@ Surveillance et sécurité des données
 Art. 16
 1 Le conseiller à la protection des données près le fedpol exerce la surveillance du
 
-traitement des données personnelles par le BCN.32
+traitement des données personnelles par le BCN.33
 2 Le fedpol règle les autorisations d’accès aux données et aux locaux de travail et
 
 veille à les rendre inaccessibles aux personnes non autorisées.
@@ -550,18 +553,21 @@ Section 5
 Dispositions finales
 
 Art. 17
-1 L’arrêté du Conseil fédéral du 26 janvier 196233 concernant la prise en charge par
+1 L’arrêté du Conseil fédéral du 26 janvier 196234 concernant la prise en charge par
 le Ministère public de la Confédération des tâches d’un «Bureau central national»
 OIPC (Interpol) est abrogé.
-2 La présente ordonnance entre en vigueur le 1er janvier 1987 …34.35
+2 La présente ordonnance entre en vigueur le 1er janvier 1987 …35.36
 
 32
 33
 34
 35
+36
 
 8
 
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 19 août 1992 relative à l’incorporation
+du Bureau central de police dans l’Office fédéral de la police [RO 1992 1618].
 Nouvelle teneur selon l’art. 36 ch. 7 de l’O du 14 juin 1993 relative à la loi fédérale sur la
 protection des données (RS 235.11).
 Non publié au RO.
@@ -685,9 +691,9 @@ e.
 
 Ordonnance Interpol
 
-351.21
-
 f.
+
+351.21
 
 adopter les résolutions et adresser des recommandations aux Membres sur les
 questions relevant de la compétence de l’Organisation;
@@ -1009,7 +1015,7 @@ deux tiers.
 Entraide judiciaire
 
 Dispositions transitoires
-Art. 4536
+Art. 4537
 Tous les organismes qui ont représenté les pays mentionnés à l’appendice sont considérés comme Membres de l’Organisation à moins que, dans un délai de six mois, à
 partir de la mise en vigueur du présent Statut, ils ne déclarent, par l’intermédiaire de
 l’autorité gouvernementale compétente, ne pouvoir accepter le présent Statut.
@@ -1028,7 +1034,7 @@ dévolus à l’Organisation.
 Art. 49
 Dans le présent Statut:
 
-36
+37
 
 18
 
@@ -1081,7 +1087,7 @@ Le présent Statut entrera en vigueur le 13 juin 1956.
 
 Entraide judiciaire
 
-Appendice37
+Appendice38
 
 Liste des pays auxquels seront applicables
 les dispositions de l’art. 45 du Statut
@@ -1124,7 +1130,7 @@ Canada
 Cap-Vert
 République centrafricaine
 Chili
-37
+38
 
 20
 
@@ -1290,7 +1296,7 @@ Zimbabwe
 
 Entraide judiciaire
 
-Annexe 238
+Annexe 239
 Texte original
 
 Règlement sur le traitement d’informations
@@ -1300,7 +1306,7 @@ Entré en vigueur le 1er janvier 2004
 
 Art. 1
 
-38
+39
 
 22
 
@@ -1723,8 +1729,7 @@ Secrétariat général peut être traitée dans les fichiers de l’Organisation
 seulement si:
 1. les conditions de traitement visées au présent Règlement et aux textes
 auxquels il renvoie sont réunies, et
-2. sous réserve des restrictions liées à son traitement, imposées par la
-source de l’information.
+2. sous réserve des restrictions liées à son traitement, imposées par la source de l’information.
 
 b)
 
@@ -1875,6 +1880,10 @@ d)
 
 e)
 
+10.2
+
+10.3
+
 tral national concerné par l’information s’il n’est pas la source de
 l’information, et entreprend toute autre démarche appropriée en vue de
 s’assurer que ces critères sont effectivement remplis. Dans ce cas,
@@ -1893,8 +1902,6 @@ finalité de la base concernée, la nature des informations pouvant y être
 enregistrées et les modalités de traitement d’informations dans ladite
 base, conformément à l’art. 22 b) 2 ci-après.
 
-10.2
-
 Dispositions propres aux informations particulièrement sensibles
 a) Une information particulièrement sensible ne peut être traitée, sous
 quelque forme et sur quelque support que ce soit, que si:
@@ -1907,9 +1914,6 @@ par l’Organisation,
 jugement ou commentaire discriminatoire.
 b) Le traitement de ces informations fera l’objet de règles d’application,
 conformément à l’art. 22 b) 4 ci-après.
-
-10.3
-
 Dispositions propres aux informations extraites
 Le Secrétariat général ne peut recopier une information dans une extraction
 (comme il a été défini à l’art. 6.1 b) 2 ci-dessus) que si les conditions suivantes sont réunies:
@@ -2004,8 +2008,7 @@ b)
 
 au plus tard, six mois avant l’échéance de la date limite d’examen de la
 nécessité de conserver une information concernant une personne faisant
-l’objet d’une notice ou recherchée, pour demander à la source de l’information si elle estime que son maintien dans les fichiers de l’Organisation
-reste nécessaire et pertinent, et
+l’objet d’une notice ou recherchée, pour demander à la source de l’information si elle estime que son maintien dans les fichiers de l’Organisation reste nécessaire et pertinent, et
 
 c)
 
@@ -2228,9 +2231,9 @@ alors.
 
 La conservation d’éléments d’une information
 a) Lorsque le Secrétariat général détruit une information, il peut néanmoins conserver:
-1. les éléments strictement nécessaires à l’identification de la personne qu’elle concerne, le nom de sa source et le type de criminalité en question, dans le but d’orienter une entité demanderesse vers
-la source de l’information, sauf si cette source s’est expressément
-opposée à la conservation de tels éléments d’information;
+1. les éléments strictement nécessaires à l’identification de la personne qu’elle concerne, le nom de sa source et le type de criminalité
+en question, dans le but d’orienter une entité demanderesse vers la
+source de l’information, sauf si cette source s’est expressément opposée à la conservation de tels éléments d’information;
 2. les éléments d’une information permettant d’éviter tout traitement
 non autorisé ou erroné de ladite information;
 3. les informations nécessaires à la poursuite de tout but légitime, au
@@ -2257,8 +2260,8 @@ Les conditions et les cas de communication d’une information
 Dispositions générales
 a) Sous réserve du respect des dispositions du présent règlement et des textes auxquels il renvoie, le Secrétariat général peut communiquer une
 information aux conditions cumulatives suivantes:
-1. pour répondre aux finalités de la coopération policière internationale visées à l’art. 3 du présent règlement, et dans les limites de
-son art. 2,
+1. pour répondre aux finalités de la coopération policière internationale visées à l’art. 3 du présent règlement, et dans les limites de son
+art. 2,
 2. soit sur demande motivée, soit de sa propre initiative, à un Bureau
 central national, un service national autorisé, une entité internationale autorisée ou une entité privée autorisée, étant entendu que:
 
@@ -2572,9 +2575,8 @@ Entraide judiciaire
 Art. 23
 
 la confidentialité et la sécurité de l’information (cf. art. 8 et 9 ci-dessus),
-les modalités de traitement d’informations dans chaque catégorie de
-base de données, notamment pour les fichiers d’analyse criminelle
-(cf. art. 10.1 e) ci-dessus),
+les modalités de traitement d’informations dans chaque catégorie de base de données, notamment pour les fichiers d’analyse criminelle (cf. art.
+10.1 e) ci-dessus),
 les modalités de traitement d’informations dans tout autre but légitime
 (cf. art. 3.2 b) ci-dessus),
 les modalités de traitement d’informations particulièrement sensibles
@@ -2611,7 +2613,7 @@ Le présent règlement entrera en vigueur au 1er janvier 2004.
 
 Ordonnance Interpol
 
-Annexe 339
+Annexe 340
 Texte original
 
 Règlement
@@ -2634,7 +2636,7 @@ Art. 1
 
 Le rôle de la Commission
 
-39
+40
 
 a)
 
@@ -2864,8 +2866,7 @@ Ordonnance Interpol
 c)
 
 En cas de désaccord avec le Secrétariat général sur une opération ou un projet de traitement d’informations à caractère personnel, la Commission peut
-en informer le Comité exécutif, afin qu’il puisse éventuellement prendre
-toute mesure appropriée.
+en informer le Comité exécutif, afin qu’il puisse éventuellement prendre toute mesure appropriée.
 
 d)
 
@@ -2876,8 +2877,7 @@ du Comité exécutif, elle peut le présenter à l’Assemblée générale.
 
 e)
 
-La Commission décide de la réponse à adresser aux requérants et leur
-adresse sa réponse.
+La Commission décide de la réponse à adresser aux requérants et leur adresse sa réponse.
 
 f)
 
