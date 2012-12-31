@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.015"
 title: "Ausführungsbestimmungen zur Steuergesetzgebung"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/43108/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/43113/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8081"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ dell'ultimo domicilio del testatore.
 7) CSC 720.000
 8) CSC 720.000
 
-1.7.2011
+1.1.2013
 
 1
 
@@ -133,7 +133,7 @@ con effetto al 1° gennaio 2011
 
 2
 
-1.7.2011
+1.1.2013
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
@@ -192,7 +192,7 @@ franchi per anno civile sono esenti da imposte;
 
 1) CSC 720.000
 
-1.7.2011
+1.1.2013
 
 3
 
@@ -260,7 +260,7 @@ Per la deduzione di spese di amministrazione e di manutenzione di immobili priva
 
 4
 
-1.7.2011
+1.1.2013
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 a)
@@ -277,17 +277,16 @@ locativo proprio, se l'edificio ha più di dieci anni.
 Art. 17
 In caso di sottoutilizzazione l'importo forfettario per la manutenzione 2. Sottoutilizdeve essere calcolato partendo dal valore locativo proprio decurtato della zazione
 deduzione per sottoutilizzazione.
-Art. 18
-Nei rapporti di concubinato si presume che il concubino con il reddito VIII. Deduzione
-per i figli: concunetto maggiore provveda in misura principale al mantenimento dei figli.
+Art. 18 1)
+Nei rapporti di concubinato con figli comuni si presume che il concubino VIII. Deduzione
+i figli: concucon il reddito netto maggiore provveda in misura principale al per
 binato (art. 38
-
+mantenimento dei figli.
 cpv. 1 lett. d LIG)
-
 Art. 19
 Se il figlio vive alternamente nell'economia domestica della madre, IX. Tariffa per
 rispettivamente del padre e nessun genitore può dedurre gli alimenti per coniugati
-figli, lo sgravio ai sensi dell'articolo 39 capoverso 3 LIG 1) viene di regola
+figli, lo sgravio ai sensi dell'articolo 39 capoverso 3 LIG 2) viene di regola
 concesso al genitore con il reddito superiore.
 Art. 20
 1
@@ -299,16 +298,17 @@ Cantone e comuni ognuno il 45 percento;
 Chiese di Stato il 10 percento.
 2
 La ripartizione fra i comuni avviene conformemente all'articolo 105d
-capoverso 2 LIG 2).
+capoverso 2 LIG 3).
 3
 Per la distribuzione degli introiti fiscali alle due Chiese di Stato viene
 applicata la stessa chiave utilizzata per la ripartizione dell'imposta di
 culto.
 
-1) CSC 720.000
+1) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
 2) CSC 720.000
+3) CSC 720.000
 
-1.7.2011
+1.1.2013
 
 5
 
@@ -370,7 +370,7 @@ La data della chiusura dei conti non deve essere spostata per motivi prevalentem
 
 6
 
-1.7.2011
+1.1.2013
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
@@ -425,7 +425,7 @@ L'Amministrazione cantonale delle imposte calcola le tariffe mensili secondo il 
 3) Abrogazione giusta DG del 1° marzo 2011; entrata in vigore retroattivamente
 
 con effetto al 1° gennaio 2011
-1.7.2011
+1.1.2013
 
 7
 
@@ -487,7 +487,7 @@ Cantone e comune ognuno il 45 percento;
 Chiesa di Stato il 10 percento.
 1
 
-1.7.2011
+1.1.2013
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
@@ -523,35 +523,36 @@ fissa in Svizzera, è tassato secondo la procedura ordinaria.
 dall'estero
 Art. 31
 1 1)
-I contribuenti secondo l'articolo 98 capoverso 1 lettera a LIG possono, VII. Correzione
-per quanto non sia applicata alcuna aliquota fissa d'imposta, presentare della tariffa
-domanda scritta di correzione della tariffa all'Amministrazione cantonale
+I contribuenti secondo l'articolo 98 capoverso 1 lettera a LIG, nonché i VII. Correzione
+quasi residenti secondo l'articolo 98 capoverso 1 lettera b possono, per della tariffa
+quanto non sia applicata alcuna aliquota fissa d'imposta, presentare domanda scritta di correzione della tariffa all'Amministrazione cantonale
 delle imposte entro la fine di marzo dell'anno civile che segue la scadenza
 della prestazione. In questo modo, nella misura in cui non siano già
 considerati nella tariffa, possono essere fatti valere deduzioni connesse al
-reddito, interessi passivi, contributi di mantenimento, contributi alla previdenza vincolata, spese per malattia e infortunio, spese per invalidità, nonché spese per la custodia dei figli.
+reddito, spese professionali aumentate, interessi passivi, contributi di
+mantenimento, contributi alla previdenza vincolata, spese per malattia e
+infortunio, spese per invalidità, nonché spese per la custodia dei figli.
 2
 Non viene eseguita alcuna correzione della tariffa per contribuenti con
 una tassazione ordinaria successiva.
-3 2)
-Il capoverso 1 vale anche per i contribuenti secondo l'articolo 98 capoverso 1 lettera b LIG, se vengono qualificati come quasi residenti.
+3
+... 2)
 
-1) Testo giusta DG del 1° marzo 2011; entrato in vigore retroattivamente con
+1) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
+2) Abrogazione giusta DG del 18 dicembre 2012; entrata in vigore il 1° gennaio
 
-effetto al 1° gennaio 2011
-2) Testo giusta DG del 1° marzo 2011; entrato in vigore retroattivamente con
-
-effetto al 1° gennaio 2011
-1.7.2011
+2013
+1.1.2013
 
 9
 
 720.015
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
-4 1)
 
-Per il resto, per la procedura fa stato l'articolo 42 per analogia.
+4
+
+1)Per il resto, per la procedura fa stato l'articolo 42 per analogia.
 
 2.
 
@@ -611,7 +612,7 @@ effetto al 1° gennaio 2011
 
 10
 
-1.7.2011
+1.1.2013
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 b)
@@ -662,7 +663,7 @@ c) la tariffa C0 per lavoratori coniugati di sesso maschile.
 1) CSC 720.000
 2) CSC 720.000
 
-1.7.2011
+1.1.2013
 
 11
 
@@ -725,7 +726,7 @@ effetto al 1° gennaio 2011
 
 12
 
-1.7.2011
+1.1.2013
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
@@ -765,21 +766,51 @@ Art. 48
 La dichiarazione d'imposta deve essere inoltrata anche se una persona fi- Dichiarazione
 d'imposta
 sica o giuridica è imponibile nei Grigioni in misura solo limitata.
-(art. 127 cpv. 1
-LIG)
+1. Obbligo di presentare la dichiarazione (art. 127
+cpv. 1 LIG) 2)
+
+Art. 48a 3)
+1
+L'Amministrazione delle imposte è autorizzata ad ammettere l'inoltro 2. Inoltro per via
+della dichiarazione d'imposta per via elettronica a partire dal periodo fi- elettronica
+(art. 127
+scale 2012. Il contribuente può scegliere tra l'inoltro per via cartacea e cpv. 2 LIG)
+l'inoltro per via elettronica.
+2
+Per la dichiarazione d'imposta 2012, l'Amministrazione cantonale delle
+imposte può prevedere una fase sperimentale.
+
+1) CSC 720.000
+2) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
+3) Introduzione giusta DG del 18 dicembre 2012; entrata in vigore il 1° gennaio
+
+2013
+1.1.2013
+
+13
+
+720.015
+
+Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
 3.
+I. Riscossione
+delle imposte
+(art. 153 cpv. 1
+lett. a LIG)
+
+II. Fatturazione
+elettronica
+(art. 152
+cpv. 5 LIG)
 
 RISCOSSIONE E GARANZIA
 
 Art. 49
 1
-La prima rata dell'imposta sul reddito e sulla sostanza per il rispettivo I. Riscossione
-imposte
-anno fiscale deve essere pagata a fine febbraio dell'anno successivo delle
-(art. 153 cpv. 1
+La prima rata dell'imposta sul reddito e sulla sostanza per il rispettivo
+anno fiscale deve essere pagata a fine febbraio dell'anno successivo
 all'anno fiscale.
-lett. a LIG)
 2
 La seconda rata dell'imposta sul reddito e sulla sostanza per il rispettivo
 anno fiscale deve essere pagata a fine aprile dell'anno successivo all'anno
@@ -787,40 +818,65 @@ fiscale.
 3
 La scadenza media dell'imposta sul reddito e sulla sostanza del rispettivo
 anno fiscale è il 31 marzo dell'anno successivo all'anno fiscale.
-
-1) CSC 720.000
-
-1.7.2011
-
-13
-
-720.015
-
-Disposizioni esecutive della legislazione sulle imposte (DELIG)
+4
 In caso di importi esigui l'Amministrazione delle imposte può rinunciare
 a emettere una fattura fiscale provvisoria.
+Art. 49a 1)
+L'Amministrazione cantonale delle imposte è autorizzata, a partire
+dall'anno civile 2013 e dopo l'annuncio del contribuente, a inviare le fatture per via elettronica.
 
-4
+Art. 49b 2)
+1
+III. Pagamento
+Un pagamento anticipato ai sensi dell'articolo 153 capoverso 4 LIG e
+anticipato dell'im- un'eventuale eccedenza vengono accreditati o versati ai venditori.
+posta sugli utili
+2
+da sostanza imSe da una vendita non risulta un'imposta sugli utili da sostanza immobimobiliare
+liare, bensì un'imposta sul reddito, il pagamento anticipato non viene
+(art. 153
+cpv. 4 LIG)
+remunerato con interessi.
 
-II. Tasse di
+IV. Tasse di
 diffida e di
 esecuzione
 (art. 154a cpv. 2,
-155 cpv. 1 LIG)
-III. Tassazione
+155 cpv. 1 LIG) 3)
+V. Tassazione
 zero (art. 156a
-LIG)
+LIG) 4)
 
 Art. 50
+1
 La tassa per la seconda diffida ammonta a 30 franchi.
 2
 La tassa di esecuzione ammonta a 50 franchi.
+Art. 51
+5)Per i beneficiari di prestazioni complementari ai sensi della legge federale sulle prestazioni complementari all'assicurazione per la vecchiaia, i
+superstiti e l'invalidità 6), nonché per i beneficiari di prestazioni ai sensi
 1
 
-Art. 51
-1)Per i beneficiari di prestazioni complementari ai sensi della legge federale sulle prestazioni complementari all'assicurazione per la vecchiaia, i
-superstiti e l'invalidità 2), nonché per i beneficiari di prestazioni ai sensi
-dell'articolo 1 della legge cantonale sull'assistenza alle persone nel bisogno 3) può essere emanata su richiesta una tassazione zero, se la sostanza
+1) Introduzione giusta DG del 18 dicembre 2012; entrata in vigore il 1° gennaio
+
+2013
+2) Introduzione giusta DG del 18 dicembre 2012; entrata in vigore il 1° gennaio
+
+2013
+3) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
+4) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° gennaio 2013
+5) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
+6) RS 831.30
+
+14
+
+1.1.2013
+
+Disposizioni esecutive della legislazione sulle imposte (DELIG)
+
+720.015
+
+dell'articolo 1 della legge cantonale sull'assistenza alle persone nel bisogno 1) può essere emanata su richiesta una tassazione zero, se la sostanza
 determinante ammonta a meno di 25 000 franchi (persone sole),
 rispettivamente 40 000 franchi (coniugati).
 2
@@ -828,24 +884,22 @@ La sostanza determinante si compone dalla sostanza netta più la differenza tra 
 l'ultima stima ufficiale.
 3
 Con la richiesta secondo il capoverso 1, il contribuente rinuncia a far valere il suo diritto all'imposta preventiva.
-1
 
 4.
-Amministrazione
-cantonale delle
-imposte e uffici
-fiscali comunali
-(art. 104 cpv. 4
-LIFD)
 
 AUTORITÀ
 
 Art. 52
 1
+Amministrazione
 All'Amministrazione cantonale delle imposte compete:
-a) la riscossione delle imposte alla fonte secondo LIFD 4), nella misura
+cantonale delle
+a) la riscossione delle imposte alla fonte secondo LIFD 2), nella misura imposte e uffici
+fiscali comunali
 in cui ciò non rientra nella sfera di competenze dei comuni;
-b) ... 5)
+(art. 104 cpv. 4
+b) ... 3)
+LIFD)
 c) il perseguimento in caso di sottrazioni d'imposta e di violazioni degli
 obblighi procedurali conformemente all'articolo 182 capoverso 4
 LIFD;
@@ -853,23 +907,7 @@ LIFD;
 Agli uffici fiscali comunali compete la riscossione delle imposte alla
 fonte secondo gli articoli 83, 91, 92 e 97 LIFD.
 
-1) Testo giusta DG del 22 dicembre 2009; entrato in vigore il 1° gennaio 2010
-2) RS 831.30
-3) CSC 546.250
-4) RS 642.11
-5) Abrogazione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
-
-2010
-
-14
-
-1.7.2011
-
-Disposizioni esecutive della legislazione sulle imposte (DELIG)
-
 5.
-
-720.015
 
 COLLABORAZIONE E INDENNITÀ DEI COMUNI
 
@@ -884,35 +922,68 @@ cantonale delle imposte;
 c) conservare gli atti fiscali secondo le istruzioni dell'Amministrazione
 cantonale delle imposte. L'Amministrazione cantonale delle imposte
 può prescrivere un'archiviazione elettronica.
-Art. 54
-1
-I comuni che tassano un numero minimo di casi e che dispongono di II. Requisiti
-per la
-collaboratori debitamente formati possono collaborare alla tassazione minimi
+
+1) CSC 546.250
+2) RS 642.11
+3) Abrogazione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
+
+2010
+1.1.2013
+
+15
+
+720.015
+
+II. Requisiti
+minimi per la
 tassazione
-dell'imposta sul reddito e sulla sostanza.
 (art. 170 cpv. 1
 LIG)
+
+III. Possibilità di
+scelta
+(art. 170 cpv. 2
+LIG)
+
+IV. Collaborazione alla tassazione
+(art. 170 cpv. 1
+LIG)
+
+V. Indennità
+1. Controllo degli
+incartamenti in
+arrivo
+
+2. Rilevamento
+preliminare
+
+16
+
+Disposizioni esecutive della legislazione sulle imposte (DELIG)
+
+Art. 54
+1
+I comuni che tassano un numero minimo di casi e che dispongono di
+collaboratori debitamente formati possono collaborare alla tassazione
+dell'imposta sul reddito e sulla sostanza.
 2
 Il comune deve tassare almeno 500 casi per collaboratore comunale.
 3
 In casi fondati su motivi specifici, l'Amministrazione delle imposte può
 autorizzare delle deroghe.
 Art. 55
-1
-Il comune può chiedere di tassare il 50, 60, 70 o l'80 percento dei casi. III. Possibilità di
-La scelta deve essere operata per la durata di tre anni. Nei primi tre anni è scelta
-(art. 170 cpv. 2
+Il comune può chiedere di tassare il 50, 60, 70 o l'80 percento dei casi.
+La scelta deve essere operata per la durata di tre anni. Nei primi tre anni è
 possibile una modifica attuabile per l'anno fiscale successivo.
-LIG)
 2
 In casi fondati su motivi specifici, l'Amministrazione delle imposte può
 accordare una quota maggiore, purché non ne consegua una complicazione dei processi lavorativi.
+1
+
 Art. 56
-Secondo le istruzioni dell'Amministrazione delle imposte, i comuni che IV. Collaborazione alla tassazione
+Secondo le istruzioni dell'Amministrazione delle imposte, i comuni che
 collaborano alla tassazione devono:
-(art. 170 cpv. 1
-a) accertare tutti i fatti rilevanti e archiviare tutta la documentazione per LIG)
+a) accertare tutti i fatti rilevanti e archiviare tutta la documentazione per
 la tassazione, nonché verificare formalmente le indicazioni personali
 sui moduli principali e secondari in arrivo;
 b) tassare le persone esercitanti un'attività lucrativa dipendente, i contribuenti imponibili in misura limitata, nonché le persone che non
@@ -921,20 +992,6 @@ persone esercitanti un'attività lucrativa indipendente;
 c) mettere a disposizione del commissario fiscale e dei suoi collaboratori locali di lavoro adatti dotati dell'infrastruttura informatica
 necessaria, nonché il personale qualificato necessario per il disbrigo
 dei lavori di segretariato.
-
-1.7.2011
-
-15
-
-720.015
-
-Disposizioni esecutive della legislazione sulle imposte (DELIG)
-
-V. Indennità
-1. Controllo degli
-incartamenti in
-arrivo
-
 Art. 57
 1
 Se è prescritta l'archiviazione elettronica, il controllo degli incartamenti
@@ -942,21 +999,18 @@ in arrivo ha luogo unitamente all'archiviazione.
 2
 Per il controllo degli incartamenti in arrivo il comune riceve un'indennità
 di 7 franchi per ogni caso iscritto a registro, tuttavia almeno 1 000 franchi.
-
-2. Rilevamento
-preliminare
-
-3. Tassazione da
-parte del comune
-(art. 171 cpv. 1
-LIG)
-
 Art. 58
 1
 I comuni che collaborano alla tassazione sono tenuti a rilevare in via
 preliminare tutti i dati di tutte le dichiarazioni fiscali che pervengono loro.
 I comuni che non collaborano alla tassazione possono assumersi il rilevamento preliminare, se sono allacciati al sistema di tassazione elettronico
 (EVA).
+1.1.2013
+
+Disposizioni esecutive della legislazione sulle imposte (DELIG)
+
+720.015
+
 2
 Per il rilevamento preliminare manuale il comune riceve 7 franchi per
 ogni caso. L'indennità non viene versata in aggiunta all'indennità per la
@@ -964,10 +1018,16 @@ tassazione.
 3
 Il rilevamento preliminare effettuato tramite codici a barre o scanner non
 viene indennizzato.
+
 Art. 59
+1
+3. Tassazione da
 Il comune riceve, per ogni caso da esso stesso tassato, un'indennità di
+parte del comune
 45 franchi
 per il 50% dei casi
+(art. 171 cpv. 1
+LIG)
 50 franchi
 per il 60% dei casi
 55 franchi
@@ -982,81 +1042,40 @@ contribuenti coloro che esercitano un'attività lucrativa indipendente.
 3
 Qualora le indennità da versare secondo il capoverso 1 superino l'importo a disposizione secondo l'articolo 171 capoverso 1 LIG 1) le aliquote
 ai sensi del capoverso 1 devono essere ridotte proporzionalmente.
-1
 
 6.
-I. Imposte sul
-reddito e sulla
-sostanza
 
 INDENNIZZO DEL CANTONE
 
 Art. 60
 1
-Per la tassazione, effettuata dall'Amministrazione cantonale delle imposte, dell'imposta sul reddito e sulla sostanza non si richiede ai comuni
+Per la tassazione, effettuata dall'Amministrazione cantonale delle impo- I. Imposte sul
+e sulla
+ste, dell'imposta sul reddito e sulla sostanza non si richiede ai comuni reddito
+sostanza
 alcun indennizzo.
 2
 Per la tassazione delle persone fisiche tassate secondo il dispendio i comuni pagano 150 franchi per ogni caso.
-
-1) CSC 720.000
-
-16
-
-1.7.2011
-
-Disposizioni esecutive della legislazione sulle imposte (DELIG)
-
-720.015
-
 Art. 61
 1
 I comuni indennizzano l'Amministrazione cantonale delle imposte per la II. Imposta sugli
 da sostanza
 tassazione e la riscossione dell'imposta sugli utili da sostanza immobiliare utili
 immobiliare
-con una forfettaria per caso di 90 franchi.
 (art. 30 cpv. 1
+con una forfettaria per caso di 90 franchi.
 LImpCC)
 2
 La forfettaria per caso deve essere pagata anche in caso di una tassazione
 zero e di una sostituzione di beni.
 3
-Un pagamento degli arretrati ai sensi dell'articolo 52 capoverso 2 LIG 1)
+Un pagamento degli arretrati ai sensi dell'articolo 52 capoverso 2 LIG 2)
 non da diritto a un indennizzo.
 
-V.
-
-Imposta preventiva, computo globale d'imposta,
-rimborso e computo della trattenuta supplementare
-d'imposta USA 2)
-
-Art. 62
-La domanda di rimborso sull'elenco dei titoli, rispettivamente sul rispet- I. Rimborso
-tivo modulo deve essere inoltrata contemporaneamente alla dichiarazione 1. Domanda
-d'imposta.
-Art. 63
-1
-L'Amministrazione cantonale delle imposte esamina le domande di rim- 2. Decisione
-borso ad essa pervenute, analizza i fatti, adotta tutte le misure necessarie
-per il calcolo corretto del diritto di rimborso e prende una decisione.
-2
-Nel caso dell'imposta preventiva, l'Amministrazione cantonale delle
-imposte può effettuare un rimborso provvisorio. La relativa decisione non
-deve essere motivata e non è impugnabile.
-Art. 64
-Il rimborso degli importi computabili (computo globale d'imposta), non- II. Rimborso o
-(art. 72
-ché della trattenuta supplementare d'imposta USA avviene in base alla computo
-LIG)
-legge cantonale sulle imposte.
-
 1) CSC 720.000
-2) Cfr. art. 73 cpv. 1 LIP (RS 642.21), art. 15 e segg. dell'ordinanza sul computo
+2) CSC 720.000
 
-globale d'imposta (RS 672.201), nonché art. 11 e segg. dell'ordinanza
-concernente la convenzione svizzero-americana di doppia imposizione
-(RS 672.933.61)
-1.7.2011
+1.1.2013
 
 17
 
@@ -1064,54 +1083,107 @@ concernente la convenzione svizzero-americana di doppia imposizione
 
 Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
+V.
+
+I. Rimborso
+1. Domanda
+
+2. Decisione
+
+II. Rimborso o
+computo (art. 72
+LIG)
+
 III. Addebito al
 Cantone e ai
 comuni
 
+Imposta preventiva, computo globale d'imposta,
+rimborso e computo della trattenuta supplementare
+d'imposta USA 1)
+
+Art. 62
+La domanda di rimborso sull'elenco dei titoli, rispettivamente sul rispettivo modulo deve essere inoltrata contemporaneamente alla dichiarazione
+d'imposta.
+Art. 63
+1
+L'Amministrazione cantonale delle imposte esamina le domande di rimborso ad essa pervenute, analizza i fatti, adotta tutte le misure necessarie
+per il calcolo corretto del diritto di rimborso e prende una decisione.
+2
+Nel caso dell'imposta preventiva, l'Amministrazione cantonale delle
+imposte può effettuare un rimborso provvisorio. La relativa decisione non
+deve essere motivata e non è impugnabile.
+Art. 64
+Il rimborso degli importi computabili (computo globale d'imposta), nonché della trattenuta supplementare d'imposta USA avviene in base alla
+legge cantonale sulle imposte.
 Art. 65
 La quota del computo globale d'imposta che non è a carico della
 Confederazione secondo l'articolo 20 dell'ordinanza del Consiglio federale
-sul computo globale d'imposta 1) viene addebitata in parti uguali al Cantone e al comune di domicilio del richiedente.
+sul computo globale d'imposta 2) viene addebitata in parti uguali al Cantone e al comune di domicilio del richiedente.
 
-I. Diritto
-transitorio
-1. In generale 6)
+1) Cfr. art. 73 cpv. 1 LIP (RS 642.21), art. 15 e segg. dell'ordinanza sul computo
 
-2. Imposta comunale sugli utili da
-sostanza immobiliare (art. 6 cpv. 4
-LImpCC)
+globale d'imposta (RS 672.201), nonché art. 11 e segg. dell'ordinanza
+concernente la convenzione svizzero-americana di doppia imposizione
+(RS 672.933.61)
+2) RS 672.201
+
+18
+
+1.1.2013
+
+Disposizioni esecutive della legislazione sulle imposte (DELIG)
 
 VI.
 
-... 2)
+... 1)
 
 Art.
 
-66 3)
+66 2)
 
 Art.
 
-67 4)
+67 3)
 
 Art.
 
-68 5)
+68 4)
 
 VII.
 
 Disposizioni finali
 
-Art. 69
-Per i casi del periodo fiscale 2007, nonché dei periodi fiscali precedenti, si
-applicano le disposizioni di diritto sostanziale delle disposizioni esecutive
-della legge sulle imposte del 13 febbraio 2001.
-Art. 69a 7)
-La tassazione e la riscossione dell'imposta comunale sugli utili da
-sostanza immobiliare la cui fattispecie causante l'imposizione è avvenuta
-prima del 1° gennaio 2009 avvengono da parte del comune competente.
-Lo stesso vale per decisioni su opposizione, su ricorso e altre decisioni.
+720.015
 
-1) RS 672.201
+Art. 69
+Per i casi del periodo fiscale 2007, nonché dei periodi fiscali precedenti, si I. Diritto
+applicano le disposizioni di diritto sostanziale delle disposizioni esecutive transitorio
+1. In generale 5)
+della legge sulle imposte del 13 febbraio 2001.
+Art. 69a 6)
+La tassazione e la riscossione dell'imposta comunale sugli utili da 2. Imposta comusugli utili da
+sostanza immobiliare la cui fattispecie causante l'imposizione è avvenuta nale
+sostanza immobiprima del 1° gennaio 2009 avvengono da parte del comune competente. liare (art. 6 cpv. 4
+LImpCC)
+Lo stesso vale per decisioni su opposizione, su ricorso e altre decisioni.
+Art. 69b 7)
+La tassazione dell'imposta sugli immobili del periodo fiscale 2008 e dei 3. Imposta sugli
+(art. 19
+periodi fiscali precedenti avviene per le persone giuridiche da parte del immobili
+cpv. 1 LImpCC)
+comune, per le persone fisiche da parte dell'autorità che secondo la legge
+fiscale è competente per le imposte dirette.
+Art. 70
+1
+Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2008.
+
+II. Entrata in
+vigore
+
+1) Abrogazione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
+
+2010
 2) Abrogazione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
 
 2010
@@ -1121,45 +1193,28 @@ Lo stesso vale per decisioni su opposizione, su ricorso e altre decisioni.
 4) Abrogazione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
 
 2010
-5) Abrogazione giusta DG del 22 dicembre 2009; entrata in vigore il 1° gennaio
-
-2010
-6) Testo giusta DG del 22 dicembre 2009; posto in vigore retroattivamente al 1°
+5) Testo giusta DG del 22 dicembre 2009; posto in vigore retroattivamente al 1°
 
 gennaio 2009
+6) Introduzione giusta DG del 22 dicembre 2009; posta in vigore retroattivamente
+
+al 1° gennaio 2009
 7) Introduzione giusta DG del 22 dicembre 2009; posta in vigore retroattivamente
 
 al 1° gennaio 2009
+1.1.2013
 
-18
-
-1.7.2011
-
-Disposizioni esecutive della legislazione sulle imposte (DELIG)
+19
 
 720.015
 
-Art. 69b 1)
-La tassazione dell'imposta sugli immobili del periodo fiscale 2008 e dei 3. Imposta sugli
-(art. 19
-periodi fiscali precedenti avviene per le persone giuridiche da parte del immobili
-cpv. 1 LImpCC)
-comune, per le persone fisiche da parte dell'autorità che secondo la legge
-fiscale è competente per le imposte dirette.
-Art. 70
-1
-Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2008. II. Entrata in
-vigore
-2
+Disposizioni esecutive della legislazione sulle imposte (DELIG)
 Con l'entrata in vigore delle presenti disposizioni esecutive vengono
-2) fatto salvo l'artiabrogate le disposizioni esecutive del 13 febbraio 2001
-colo 69.
+abrogate le disposizioni esecutive del 13 febbraio 2001 1) fatto salvo l'articolo 69.
+2
 
-1) Introduzione giusta DG del 22 dicembre 2009; posta in vigore retroattivamente
+1) AGS 2001 nel FUC 2001, 914 e modifiche giusta registro AGS
 
-al 1° gennaio 2009
-2) AGS 2001 nel FUC 2001, 914 e modifiche giusta registro AGS
+20
 
-1.7.2011
-
-19
+1.1.2013
