@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/816"
 title: "Ordonnance du DETEC du 24 novembre 2006 sur l'attestation du type de production et de l'origine de l'électricité (OAOr)"
 short: "OAOr"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20111001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ et de l’origine de l’électricité
 730.010.1
 
 (OAOr1)
-du 24 novembre 2006 (Etat le 1er octobre 2011)
+du 24 novembre 2006 (Etat le 1er janvier 2013)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication,
-vu les art. 1d, al. 2, et 1e, al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie
-(OEne)2,
+de la communication (DETEC),
+vu les art. 1d, al. 6, et 1e, al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie
+(OEne)2,3
 arrête:
 Art. 1
 
@@ -33,30 +33,23 @@ Objet
 duction et de l’origine de l’électricité (garantie d’origine).
 2 Elle règle par ailleurs la procédure d’enregistrement, d’établissement, de surveil-
 
-lance du transfert et d’annulation de la garantie d’origine.3
+lance du transfert et d’annulation de la garantie d’origine.4
 Art. 2
 
 Garantie d’origine
 
-1 …4
+1 …5
 2 La période de production déterminante pour la saisie de la quantité d’électricité
 
-produite et injectée dans le réseau est d’un mois civil, d’un trimestre ou d’une année
-civile.5
+produite est d’un mois civil pour les installations d’une puissance de raccordement
+supérieure à 30 kVA, et d’un mois civil, d’un trimestre civil ou d’une année civile
+pour les autres installations.6
 3 La garantie d’origine comprend notamment:
 
-a.
-
-la quantité d’électricité6 produit en kWh;
-
+a.7 la quantité d’électricité produite en kWh;
 b.
 
 la période de production en mois;
-
-c.
-
-la mention des agents énergétiques utilisés pour produire l’électricité
-conformément à l’appendice 4, ch. 1.3, OEne;
 
 RO 2006 5361
 1
@@ -65,21 +58,31 @@ Sigle introduit par le ch. I de l’O du DETEC du 17 août 2011, en vigueur depu
 2
 RS 730.01
 3
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 oct. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5825).
+4
 Nouvelle teneur selon le ch. I de l’O du DETEC du 17 août 2011, en vigueur depuis le
 1er oct. 2011 (RO 2011 4103).
-4
-Abrogé par le ch. I de l’O du DETEC du 18 mars 2008 (RO 2008 1221).
 5
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 mars 2008 (RO 2008 1221).
+Abrogé par le ch. I de l’O du DETEC du 18 mars 2008, avec effet au 1er avril 2008
+(RO 2008 1221).
 6
-Nouvelle expression selon le ch. I de l’O du DETEC du 17 août 2011, en vigueur depuis
-le 1er oct. 2011 (RO 2011 4103).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 oct. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5825).
+7
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 oct. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5825).
 
 1
 
 730.010.1
 
 Energie
+
+c.
+
+la mention des agents énergétiques utilisés pour produire l’électricité
+conformément à l’appendice 4, ch. 1.3, OEne;
 
 d.
 
@@ -104,34 +107,35 @@ lieu, l’exploitant du réseau approvisionné via le point de mesure.
 période de production correspondante perd sa validité. Une garantie d’origine pour
 laquelle la période de production correspond au mois de janvier, de février, de mars
 ou d’avril ou au premier trimestre ne perd sa validité qu’à la fin du mois de mai de
-l’année suivante.7
+l’année suivante.8
 5 L’Office fédéral de l’énergie (OFEN) édicte des directives déterminant la forme de
 
 la garantie d’origine; préalablement il offre la possibilité aux milieux intéressés de
-donner leur avis.8
-Art. 3
+donner leur avis.9
+Art. 310
 
-Données de l’installation
+Enregistrement de l’installation de production
 
-1 Le producteur qui veut faire établir une garantie d’origine doit préalablement faire
-
-enregistrer l’installation de production correspondante par l’émetteur.
-2 Les indications visées à l’art. 2, al. 3, let. c à f, constituent la base de l’enregistre-
+1 Les indications visées à l’art. 2, al. 3, let. c à f, constituent la base de l’enregistre-
 
 ment de l’installation. Elles doivent être certifiées par un laboratoire d’évaluation de
 la conformité accrédité pour ce domaine (auditeur). Pour les installations dont la
-puissance de raccordement est inférieure à 30 kVA et pour les installations qui font
-déjà l’objet de contrats au sens de l’art. 28a de la loi du 26 juin 1998 sur l’énergie9,
-une attestation de l’exploitant de la station de mesure suffit, à condition que ce
-dernier soit juridiquement distinct du producteur.10
+puissance de raccordement est de 30 kVA au plus et pour les installations qui font
+déjà l’objet de contrats au sens de l’art. 28a de la loi du 26 juin 1998 sur l’énergie11,
+un certificat de conformité de l’exploitant de la station de mesure suffit, à condition
+que ce dernier soit juridiquement distinct du producteur.
+2 L’émetteur vérifie régulièrement les données des installations et les données de
+
+production. A cet effet, il peut procéder à des contrôles sur place et demander un
+renouvellement périodique du certificat de conformité visé à l’al. 1.
 3 Le producteur doit annoncer immédiatement à l’émetteur toute modification des
 
 données de l’installation de production concernée.
 
-7
 8
 9
 10
+11
 
 2
 
@@ -139,14 +143,23 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 17 août 2011, en vigueur de
 1er oct. 2011 (RO 2011 4103).
 Introduit par le ch. I de l’O du DETEC du 17 août 2011, en vigueur depuis le
 1er oct. 2011 (RO 2011 4103).
+Nouvelle teneur selon le ch. I de l’O du 18 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5801).
 RS 730.0
-Nouvelle teneur selon le ch. I de l’O du DETEC du 18 mars 2008 (RO 2008 1221).
 
 Attestation du type de production et de l’origine de l’électricité
 
-Art. 411
+Art. 3a12
 
 730.010.1
+
+Exceptions à l’obligation de faire enregistrer l’installation
+et de disposer d’une garantie d’origine
+
+Les installations exploitées pendant 50 heures par année au maximum sont libérées
+de l’obligation de faire enregistrer l’installation. Aucune garantie d’origine n’est
+requise non plus pour ce type d’installations.
+Art. 413
 
 Données de production
 
@@ -194,7 +207,7 @@ c.
 à la fin du mois de mars de l’année suivante pour les enregistrements
 annuels.
 
-Art. 4a12
+Art. 4a14
 
 Comment déterminer la quantité d’électricité produite en cas de
 recours au pompage-turbinage
@@ -203,6 +216,24 @@ recours au pompage-turbinage
 
 d’une future production d’électricité, la quantité d’électricité produite est calculée de
 la manière suivante: la quantité d’électricité utilisée pour actionner les pompes,
+
+12
+13
+14
+
+Introduit par le ch. I de l’O du DETEC du 18 oct. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5825).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 17 août 2011, en vigueur depuis le
+1er oct. 2011 (RO 2011 4103).
+Introduit par le ch. I de l’O du DETEC du 18 mars 2008, en vigueur depuis le 1er avril
+2008 (RO 2008 1221).
+
+3
+
+730.010.1
+
+Energie
+
 multipliée par un coefficient d’efficacité de 83 %, est déduite de la quantité
 d’électricité injectée.
 2 Un éventuel solde négatif de la période précédente est aussi déduit.
@@ -213,19 +244,8 @@ teur peut demander à l’OFEN l’application d’une valeur moins élevée. Ce
 élevée pour que la saisie des garanties d’origine ne porte jamais que sur la quantité
 d’électricité imputable à des sources naturelles.
 4 Le producteur peut en tout temps appliquer un coefficient d’efficacité plus élevé.
-11
-12
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 17 août 2011, en vigueur depuis le
-1er oct. 2011 (RO 2011 4103).
-Introduit par le ch. I de l’O du DETEC du 18 mars 2008 (RO 2008 1221).
-
-3
-
-730.010.1
 Art. 5
-
-Energie
 
 Emetteur
 
@@ -235,7 +255,7 @@ ment de la garantie d’origine.
 2 Il gère une base de données contenant toutes les indications nécessaires à l’enre-
 
 gistrement et à la gestion des données ainsi qu’à l’enregistrement, à l’établissement,
-à la surveillance du transfert et à l’annulation des garanties d’origine.13
+à la surveillance du transfert et à l’annulation des garanties d’origine.15
 3 Il est tenu d’enregistrer, pour chaque kWh, une garantie d’origine dans une base de
 
 données.
@@ -248,29 +268,18 @@ document électronique avec signature électronique.
 cité qu’il a certifié par une garantie d’origine donnée.
 7 Il ne perçoit les coûts de l’enregistrement que s’ils dépassent dix francs par an et
 
-par installation.14
-8 …15
+par installation.16
+8 …17
 9 Il exerce l’ensemble de ses activités à un coût raisonnable et de manière transpa-
 
-rente. L’OFEN16 surveille et contrôle ces activités ainsi que les coûts engendrés.
+rente. L’OFEN18 surveille et contrôle ces activités ainsi que les coûts engendrés.
 L’émetteur est tenu de mettre à la disposition de l’OFEN tous les documents et
 toutes les informations nécessaires à cette fin.
-Art. 6
 
-Disposition transitoire
-
-L’OFEN octroie un acte d’habilitation de durée limitée à un autre organisme compétent l’autorisant à émettre des garanties d’origine, aussi longtemps qu’aucun laboratoire d’évaluation de la conformité accrédité au sens de l’art. 21a, al. 1, let. a, OEne
-n’est disponible comme émetteur et que l’exécution correcte de la présente ordonnance ne peut être garantie autrement.
-Art. 7
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 20 décembre 2006.
-
-13
-14
 15
 16
+17
+18
 
 4
 
@@ -278,7 +287,50 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 17 août 2011, en vigueur de
 1er oct. 2011 (RO 2011 4103).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 17 août 2011, en vigueur depuis le
 1er oct. 2011 (RO 2011 4103).
-Abrogé par le ch. I de l’O du DETEC du 18 mars 2008 (RO 2008 1221).
+Abrogé par le ch. I de l’O du DETEC du 18 mars 2008, avec effet au 1er avril 2008
+(RO 2008 1221).
 Nouvelle expression selon le ch. I de l’O du DETEC du 17 août 2011, en vigueur depuis
-le 1er oct. 2011 (RO 2011 4103). Il a été tenu compte de cette modification dans tout le
-présent texte.
+le 1er oct. 2011 (RO 2011 4103). Il a été tenu compte de cette mod. dans tout le texte.
+
+Attestation du type de production et de l’origine de l’électricité
+
+Art. 619
+
+730.010.1
+
+Dispositions transitoires
+
+1 L’OFEN octroie un acte d’habilitation de durée limitée à un autre organisme
+
+compétent l’autorisant à émettre des garanties d’origine, aussi longtemps qu’aucun
+laboratoire d’évaluation de la conformité accrédité au sens de l’art. 21a, al. 1, let. a,
+OEne n’est disponible comme émetteur et que l’exécution correcte de la présente
+ordonnance ne peut être garantie autrement.
+2 Pour les installations dont la puissance de raccordement est de 300 kVA au plus,
+
+qui ont été mises en service avant le 1er janvier 2013 et qui présentent une consommation propre (alimentation auxiliaire y comprise) se montant à 20 % au plus de la
+quantité d’électricité produite, l’énergie injectée (principe de la mesure du surplus)
+peut être enregistrée dans la garantie d’origine, en dérogation à l’art. 2, al. 3, let. a.
+3 Sur
+
+demande, l’OFEN peut libérer de l’obligation d’enregistrement visée à
+l’art. 1d, al. 2, OEne les installations retirées définitivement du réseau d’ici à fin juin
+2014.
+Art. 7
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 20 décembre 2006.
+
+19
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 18 oct. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5825).
+
+5
+
+730.010.1
+
+6
+
+Energie
