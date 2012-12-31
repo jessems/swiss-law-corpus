@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 10.01"
 title: "Règlement sur l’occupation des eaux publiques"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179379/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/179383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31806"
 format: "pdf"
 ---
@@ -45,73 +45,74 @@ Les ouvrages prévus à l’article 3, alinéa 1, lettre a, sont cadastrés par 
 officielle(7), du 9 juin 1997, aux frais du requérant, dès l’achèvement des travaux. Une copie du tableau de cadastration est remise au département, afin de permettre le calcul de la
 redevance.
 Art. 5 (2) Redevances
-1 Les installations faites sur les eaux publiques sont soumises au paiement des redevances suivantes : (10)
+1 Les installations faites sur les eaux publiques sont soumises au paiement des redevances suivantes :
 Redevances annuelles
-a) terrasses, abris, garages, par m2 de surface occupée
+a) terrasse, abris, garages, par m2 de surface occupée
 
-25 F
+30 F
 
 b) digues, brise-lames, jetées, éperons, escaliers, crépines et ouvrages nécessaires à la dérivation ou au prélèvement d'eau, par mètre linéaire de développement
 
-16 F
+19 F
 
 c) enrochements le long du bord par mètre linéaire de développement, à l’exclusion de ceux qui sont destinés à protéger les terrains contre l’érosion
 
-8F
+10 F
 
 d) passerelles et débarcadères :
-1° concessionnaires de transports, débarcadères pour forts tonnages, pontons
+1° concessionnaire de transports, débarcadère pour fort tonnage, ponton, par objet
 plus le développement, le mètre linéaire
 
-203 F
-4F
+243 F
+5 F(13)
 
 2° industriels notamment cafés (sans louage de bateaux)
-plus le développement, le mètre linéaire
+plus le développement le mètre linéaire
 
-101 F
-4F
+121 F
+5F
 
 3° particuliers
 
-51 F
+61 F
 
 plus le développement, le mètre linéaire
 
-4F
+5F
 
 e) slips, glissières, par mètre linéaire
 
-10 F
+12 F
 
 f) palissades, pieux ou grilles séparatives
 
-51 F
+61 F(12)
 
-2 Les pontons, radeaux et autres embarcations nécessaires à des travaux lacustres sont soumis au paiement des redevances suivantes : (10)
+2 Les pontons, radeaux et autres embarcations nécessaires à des travaux lacustres sont soumis au paiement des redevances suivantes :
 Redevances annuelles
 a) sur estacade, par mètre linéaire
 
-203 F
+243 F
 
-b) au large (pour 3 pontons au maximum) 507 F
+b) au large (pour 3 pontons au maximum) 606 F (13)
 3 Les activités commerciales ou sportives dans ou en bordure des eaux publiques, telles les terrasses de café et installations analogues, sont soumises au paiement d'une redevance
-annuelle de 53 F par m 2 de surface occupée. (10)
-4 Pour l'adaptation en 2011, le niveau de l'indice s'élève à 104,1 points. (10)
-5 Les installations provisoires et occasionnelles sont soumises au paiement des redevances suivantes : (10)
+annuelle de 64 F par m 2 de surface occupée. (13)
+4 Pour l'adaptation en 2013, le niveau de l'indice s'élève à 103,8 points. (13)
+5 Les installations provisoires et occasionnelles sont soumises au paiement des redevances suivantes :
 Redevances fixes
-a) pour une durée de 7 jours maximum, par m 2 10 F
+a) pour une durée de 7 jours maximum, par m 2
 b) pour une durée de 8 jours et plus, par m 2
 
-45 F
+12 F
+54 F(13)
 
 6 Tout changement d'adresse du bénéficiaire doit être communiqué, dans les 14 jours, au département. (10)
 7 Les redevances prévues à l'article 20 du règlement fixant le tarif des empiètements sur ou sous le domaine public, du 21 décembre 1988, sont prélevées par le département. (10)
 
 Chapitre II Dispositions diverses
 Art. 6 (2)
-[Art. 7, 8, 9] (6)
 
+[Art. 7, 8, 9] (6)
 [Art. 10, 11, 12, 13] (2)
 Art. 14(6)
 Art. 15(2) Emoluments
@@ -182,8 +183,12 @@ Entrée en vigueur
 01.01.2011
 
 03.09.2012
+05.09.2012
+10.04.2013
 
 03.09.2012
+01.01.2013
+01.01.2013
 
 Modifications et commentaire :
 1. n. : 5/2
@@ -202,3 +207,5 @@ a. changement de la référence du règlement (anc. L 1 05.04)
 10. n. : (d. : 5/3-4 >> 5/6-7) 5/3, 5/4, 5/5;
 n.t. : 5/1, 5/2
 11. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+12. n.t. : 5/1
+13. n.t. : 5/1d 1°, 5/2, 5/3, 5/4, 5/5
