@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "204"
 title: "Verordnung über die Aufnahme von Pflegekindern"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/180909/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/180911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32109"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 204
 Verordnung
 über die Aufnahme von Pflegekindern
-vom 25. September 2001* (Stand 1. Oktober 2004)
+vom 25. September 2001* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 8 Absatz 3, 33 Absatz 3 und 98 Absatz 2d des Einführungsgesetzes
@@ -21,21 +21,19 @@ auf Antrag des Justiz-, Gemeinde- und Kulturdepartementes,
 beschliesst:
 
 I. Behörden und Zuständigkeiten
-§1
+§ 13
 
-Vormundschaftsbehörde
+Gemeinderat
 
 1
 
-Die Vormundschaftsbehörde ist zuständig für
-a. die Erteilung und den Widerruf der Bewilligungen für Pflegekinder in Familienpflege (Art. 4 und 11 der Verordnung über die Aufnahme von Kindern zur Pflege und
-zur Adoption vom 19. Oktober 1977, PAVO 3, 4),
+Der Gemeinderat ist zuständig für
+a. die Erteilung und den Widerruf der Bewilligungen für Pflegekinder in Familienpflege (Art. 316 ZGB 4 und Art. 4 und 11 der Verordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977, PAVO 5),
 b. die Entgegennahme der Meldungen über die Aufnahme von Pflegekindern in Tagespflege (Art. 12 PAVO),
 c. die Erteilung und den Widerruf der Bewilligungen zur Führung von Kinderkrippen,
 Kinderhorten und dergleichen (Art. 13 Abs. 1b PAVO),
 d. die Bezeichnung der Aufsichtsperson (Art. 10 PAVO),
-e. die Aufsicht über die Familien- und Tagespflege, Kinderkrippen, Kinderhorte und
-dergleichen.
+e. die Aufsicht über die Familien- und die Tagespflege, die Kinderkrippen, Kinderhorte und dergleichen (Art. 10, 12 Abs. 2 und 19 PAVO).
 * G 2001 448
 1
 SRL Nr. 200
@@ -43,10 +41,11 @@ SRL Nr. 200
 Fassung des Ingresses gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004
 (G 2004 428).
 3
-SR 211.222.338. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
 4
-Fassung des Verordnungstitels gemäss Änderung vom 21. September 2004, in Kraft seit dem
-1. Oktober 2004 (G 2004 428).
+SR 210
+5
+SR 211.222.338. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 2
 
@@ -57,10 +56,11 @@ Der Gemeinderat kann die Erfüllung der Aufgaben nach Absatz 1 einer Dienststell
 Gemeindeverwaltung übertragen.
 3
 
-Die Entscheide der Dienststelle gelten bezüglich des Rechtsschutzes als Entscheide der
-Vormundschaftsbehörde (§ 35 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch, EGZGB 5).
+Die Entscheide der Dienststelle gelten bezüglich des Rechtsschutzes als Entscheide des
+Gemeinderates (§ 11 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch,
+EGZGB 6).
 
-§ 26
+§ 27
 
 Regierungsstatthalterin oder Regierungsstatthalter des Amtes Luzern
 
@@ -69,8 +69,8 @@ Regierungsstatthalterin oder Regierungsstatthalter des Amtes Luzern
 Die Regierungsstatthalterin oder der Regierungsstatthalter des Amtes Luzern ist zuständig für die Bewilligung der Pflegekinderaufnahme zum Zweck der späteren Adoption.
 2
 
-Sie oder er zieht für die Abklärung des Sachverhalts die Vormundschaftsbehörde am
-Wohnort der gesuchstellenden Personen oder geeignete Fachpersonen bei. Die Vormundschaftsbehörde wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen auferlegt werden kann.
+Sie oder er zieht für die Abklärung die Gemeinde, in welcher die gesuchstellende Person Wohnsitz hat, oder geeignete Fachpersonen bei. Die Gemeinde wird für ihre Mitarbeit angemessen entschädigt, sofern die Entschädigung den gesuchstellenden Personen
+auferlegt werden kann. 8
 
 §3
 
@@ -88,17 +88,19 @@ Die Aufgaben der Aufsichtsperson ergeben sich aus Artikel 10 PAVO.
 
 2
 
-Die Aufsichtsperson erstattet der Vormundschaftsbehörde alle zwei Jahre Bericht und
-wendet sich unverzüglich an die Vormundschaftsbehörde, wenn besondere Massnahmen
-erforderlich sind.
+Die Aufsichtsperson erstattet der Gemeinde alle zwei Jahre Bericht und wendet sich
+unverzüglich an diese, wenn besondere Massnahmen erforderlich sind. 9
 
-5
+6
 
 SRL Nr. 200
 Fassung gemäss Änderung vom 21. September 2004, in Kraft seit dem 1. Oktober 2004
 (G 2004 428).
-
-6
+8
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
+9
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 353).
+7
 
 Nr. 204
 
@@ -116,8 +118,9 @@ oder Behandlung tagsüber und nachts aufnimmt, untersteht den Bestimmungen über
 Heimpflege.
 2
 
-Für heil- und sozialpädagogische Pflegefamilien gelten die Vorschriften der entsprechenden Verordnung 7.
+Für heil- und sozialpädagogische Pflegefamilien gelten die Vorschriften der entsprechenden Verordnung 10.
 3
+
 Nicht als Heime im Sinn dieser Verordnung gelten Internate und andere Schulen mit
 Übernachtungsmöglichkeiten.
 
@@ -129,18 +132,18 @@ PAVO.
 2
 
 Für Heime und heimähnliche Institutionen, die Aufgaben des zivilrechtlichen Kindesschutzes, des Strafrechts, der Invalidenversicherung und der Jugendhilfe erfüllen, gelten
-die Bestimmungen des Heimfinanzierungsgesetzes vom 16. September 1986 8 und der
+die Bestimmungen des Heimfinanzierungsgesetzes vom 16. September 1986 11 und der
 besonderen öffentlich-rechtlichen Bestimmungen.
 
 V. Schlussbestimmungen
 §7
 
 Aufhebung eines Erlasses
-Die Verordnung über die Aufnahme von Pflegekindern (Kantonale Pflegekinderverordnung) vom 12. Juni 1978 9 wird aufgehoben.
+Die Verordnung über die Aufnahme von Pflegekindern (Kantonale Pflegekinderverordnung) vom 12. Juni 1978 12 wird aufgehoben.
 
-7
-8
-9
+10
+11
+12
 
 SRL Nr. 895
 SRL Nr. 894
@@ -154,7 +157,7 @@ Nr. 204
 
 Inkrafttreten
 
-Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes 10 am 1. Januar 2002
+Die Verordnung tritt unter Vorbehalt der Genehmigung des Bundes 13 am 1. Januar 2002
 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 25. September 2001
@@ -162,6 +165,6 @@ Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
 
-10
+13
 
 Vom Bund genehmigt am 4. Dezember 2001.
