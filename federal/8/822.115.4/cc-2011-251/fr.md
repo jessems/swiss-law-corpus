@@ -4,23 +4,23 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordonnance du DEFR du 21 avril 2011 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20120401-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
+Ordonnance du DEFR
 concernant les dérogations à l’interdiction
 du travail de nuit et du dimanche pendant
 la formation professionnelle initiale
 
 822.115.4
 
-du 21 avril 2011 (Etat le 1er avril 2012)
+du 21 avril 2011 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie (DFE),
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection
-des jeunes travailleurs1,
+des jeunes travailleurs2,
 arrête:
 Art. 1
 
@@ -77,21 +77,27 @@ hôtellerie-gastronomie-tourisme.
 2 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
 
 formation âgées d’au moins 16 ans révolus:
-a.
-
-les personnes en formation sont autorisées à travailler jusqu’à 23 heures et,
-dix nuits par an, jusqu’à 1 heure au maximum;
 
 RO 2011 1661
 1
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+2
 RS 822.115
 
 1
 
 822.115.4
-b.
 
 Protection des travailleurs
+
+a.
+
+les personnes en formation sont autorisées à travailler jusqu’à 23 heures et,
+dix nuits par an, jusqu’à 1 heure au maximum;
+
+b.
 
 elles sont autorisées à travailler jusqu’à 20 heures les veilles de cours donnés
 par l’école professionnelle et les veilles de cours interentreprises.
@@ -156,6 +162,8 @@ Commerce de détail dans la boulangerie, la pâtisserie et la confiserie
 
 1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
+2
+
 a.
 
 gestionnaire du commerce de détail CFC dans la branche de formation et
@@ -166,12 +174,14 @@ b.
 assistante du commerce de détail AFP/assistant du commerce de détail AFP
 dans la branche de formation et d’examen boulangerie/pâtisserie/confiserie.
 
+Dérogations à l’interdiction du travail de nuit et du dimanche pendant
+la formation professionnelle initiale
+
+822.115.4
+
 2 Les personnes en formation sont autorisées à travailler le dimanche dans les limites
 
 ci-dessous:
-
-2
-
 a.
 
 dès 16 ans révolus: au maximum un dimanche par mois;
@@ -180,12 +190,7 @@ b.
 
 dès 17 ans révolus: au maximum deux dimanches par mois.
 
-Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale
-
 Art. 5
-
-822.115.4
 
 Branche de la technologie laitière industrielle
 
@@ -260,6 +265,13 @@ d’une durée au moins égale.
 3 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
 
 formation dans les autres spécialisations:
+
+3
+
+822.115.4
+
+Protection des travailleurs
+
 a.
 
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
@@ -271,11 +283,6 @@ b.
 les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
 travailler au maximum cinq nuits par semaine et au maximum 60 nuits par
 an, dont quinze nuits jusqu’à 1 heure et quinze nuits à partir de 3 heures;
-3
-
-822.115.4
-
-Protection des travailleurs
 
 c.
 
@@ -334,6 +341,8 @@ Garde d’animaux et soins aux animaux
 
 1 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
+4
+
 a.
 
 professionnelle du cheval CFC/professionnel du cheval CFC (soins aux chevaux, monte classique, chevaux d’allures, sport de course, monte western);
@@ -346,19 +355,16 @@ c.
 
 gardienne d’animaux CFC/gardien d’animaux CFC.
 
+Dérogations à l’interdiction du travail de nuit et du dimanche pendant
+la formation professionnelle initiale
+
+822.115.4
+
 2 Les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
 
 travailler au maximum un dimanche sur deux et au maximum la moitié des jours
 fériés de l’année assimilés à un dimanche.
-
-4
-
-Dérogations à l’interdiction du travail de nuit et du dimanche pendant
-la formation professionnelle initiale
-
 Art. 10
-
-822.115.4
 
 Secteur de la santé
 
@@ -386,7 +392,7 @@ e.
 assistante en médecine vétérinaire CFC/assistant en médecine vétérinaire
 CFC;
 
-f.2
+f.3
 
 aide en soins et accompagnement AFP.
 
@@ -427,15 +433,10 @@ Technique de la scène
 1 Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en
 
 formation dans la formation professionnelle initiale de techniscéniste CFC:
-a.
 
-2
+3
 
-les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
-travailler au maximum cinq nuits par semaine et au maximum dix nuits par
-an;
-
-Introduit par le ch. I de l'O du DFE du 3 fév. 2012, en vigueur depuis le 1er avril 2012
+Introduit par le ch. I de l’O du DEFR du 3 fév. 2012, en vigueur depuis le 1er avril 2012
 (RO 2012 927)
 
 5
@@ -443,6 +444,12 @@ Introduit par le ch. I de l'O du DFE du 3 fév. 2012, en vigueur depuis le 1er a
 822.115.4
 
 Protection des travailleurs
+
+a.
+
+les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
+travailler au maximum cinq nuits par semaine et au maximum dix nuits par
+an;
 
 b.
 
@@ -473,8 +480,8 @@ Art. 13
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DFE du 29 mai 2008 concernant les dérogations à l’interdiction du
-travail de nuit et du dimanche pendant la formation professionnelle initiale3 est
+L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction
+du travail de nuit et du dimanche pendant la formation professionnelle initiale4 est
 abrogée.
 Art. 14
 
@@ -482,7 +489,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 mai 2011.
 
-3
+4
 
 6
 
