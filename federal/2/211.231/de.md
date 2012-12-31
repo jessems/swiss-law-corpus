@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Bundesgesetz vom 18. Juni 2004 über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG)"
 short: "PartG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-782-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ gleichgeschlechtlicher Paare
 211.231
 
 (Partnerschaftsgesetz, PartG)
-vom 18. Juni 2004 (Stand am 1. Januar 2011)
+vom 18. Juni 2004 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 38 Absatz 2, 112 Absatz 1, 113 Absatz 1, 119 Absatz 2,
@@ -51,15 +51,17 @@ Voraussetzungen
 1 Beide Partnerinnen oder Partner müssen das 18. Altersjahr zurückgelegt haben und
 
 urteilsfähig sein.
-2 Eine entmündigte Person braucht die Zustimmung ihres gesetzlichen Vertreters. Sie
-
-kann gegen die Verweigerung dieser Zustimmung das Gericht anrufen.
+2 …3
 
 AS 2005 5685
 1
 SR 101
 2
 BBl 2003 1288
+3
+Aufgehoben durch Anhang Ziff. 8 des BG vom 19. Dez. 2008 (Erwachsenenschutz,
+Personenrecht und Kindesrecht), mit Wirkung seit 1. Jan. 2013 (AS 2011 725;
+BBl 2006 7001).
 
 1
 
@@ -98,7 +100,7 @@ Eintragung einer Partnerschaft erfüllen.
 4 Partnerinnen oder Partner, die nicht Schweizerbürgerinnen oder Schweizerbürger
 
 sind, müssen während des Vorverfahrens ihren rechtmässigen Aufenthalt in der
-Schweiz nachweisen.3
+Schweiz nachweisen.4
 Art. 6
 
 Prüfung
@@ -109,17 +111,17 @@ Eintragungshindernisse vorliegen.
 2 Die Zivilstandsbeamtin oder der Zivilstandsbeamte tritt auf das Gesuch nicht ein,
 
 wenn eine der Partnerinnen oder einer der Partner offensichtlich keine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt
-von Ausländerinnen und Ausländern umgehen will.4
+von Ausländerinnen und Ausländern umgehen will.5
 3 In den Fällen nach Absatz 2 hört die Zivilstandsbeamtin oder der Zivilstandsbeamte
 
-die Partnerinnen oder Partner an und kann bei anderen Behörden oder bei Drittpersonen Auskünfte einholen.5
+die Partnerinnen oder Partner an und kann bei anderen Behörden oder bei Drittpersonen Auskünfte einholen.6
 4 Das Zivilstandsamt teilt der zuständigen Behörde die Identität von Partnerinnen
 
-oder Partnern mit, die ihren rechtmässigen Aufenthalt in der Schweiz nicht nachgewiesen haben.6
-3
+oder Partnern mit, die ihren rechtmässigen Aufenthalt in der Schweiz nicht nachgewiesen haben.7
 4
 5
 6
+7
 
 2
 
@@ -167,7 +169,7 @@ b.
 
 bei der Eintragung Artikel 4 verletzt wurde;
 
-c.7
+c.8
 
 eine der Partnerinnen oder einer der Partner nicht eine Lebensgemeinschaft
 begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von
@@ -191,7 +193,7 @@ lensmangels, spätestens aber vor Ablauf von fünf Jahren seit der Eintragung ei
 
 fortsetzen.
 
-7
+8
 
 Eingefügt durch Anhang Ziff. II 5 des BG vom 16. Dez. 2005 über Ausländerinnen und
 Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
@@ -219,6 +221,15 @@ Art. 12
 Beistand und Rücksicht
 
 Die beiden Partnerinnen oder Partner leisten einander Beistand und nehmen aufeinander Rücksicht.
+Art. 12a9
+
+Name
+
+1 Die Partnerinnen oder Partner behalten ihren Namen.
+2 Bei der Eintragung der Partnerschaft können sie aber gegenüber der Zivilstands-
+
+beamtin oder dem Zivilstandsbeamten erklären, dass sie den Ledignamen der einen
+Partnerin oder des einen Partners als gemeinsamen Namen tragen wollen.
 Art. 13
 
 Unterhalt
@@ -246,29 +257,33 @@ beschränken.
 2 Kann die Zustimmung nicht eingeholt werden oder wird sie ohne triftigen Grund
 
 verweigert, so kann das Gericht angerufen werden.
+
+9
+
+4
+
+Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit
+1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+
+Partnerschaftsgesetz
+
 Art. 15
+
+211.231
 
 Vertretung der Gemeinschaft
 
-1 Jede
+1 Jede Partnerin und jeder Partner vertritt während des Zusammenlebens die Ge-
 
-Partnerin und jeder Partner vertritt während des Zusammenlebens die
-Gemeinschaft für deren laufende Bedürfnisse.
-
+meinschaft für deren laufende Bedürfnisse.
 2 Für die übrigen Bedürfnisse der Gemeinschaft kann eine Partnerin oder ein Partner
 
 diese nur vertreten, wenn:
 a.
 
-4
-
 die Ermächtigung der andern Person oder des Gerichts vorliegt; oder
 
-Partnerschaftsgesetz
-
 b.
-
-211.231
 
 das Interesse der Gemeinschaft keinen Aufschub des Geschäfts duldet und die
 andere Person wegen Krankheit, Abwesenheit oder aus ähnlichen Gründen
@@ -319,6 +334,12 @@ andere das Zusammenleben grundlos ablehnt.
 
 an oder hebt sie auf.
 
+5
+
+211.231
+
+Ergänzungs- und Ausführungserlasse zum Zivilgesetzbuch
+
 2. Abschnitt: Vermögensrecht
 Art. 18
 
@@ -328,13 +349,7 @@ Vermögen
 2 Jede Partnerin und jeder Partner haftet für eigene Schulden mit dem eigenen Ver-
 
 mögen.
-
-5
-
-211.231
 Art. 19
-
-Ergänzungs- und Ausführungserlasse zum Zivilgesetzbuch
 
 Beweis
 
@@ -386,7 +401,13 @@ Partner zumutbar ist.
 
 2 Die Forderung ist sicherzustellen, wenn die Umstände dies erfordern.
 
+6
+
+Partnerschaftsgesetz
+
 Art. 24
+
+211.231
 
 Zuweisung von Miteigentum
 
@@ -394,14 +415,7 @@ Steht ein Vermögenswert im Miteigentum der beiden Partnerinnen oder Partner und
 weist die eine Person ein überwiegendes Interesse nach, so kann sie bei Auflösung der
 eingetragenen Partnerschaft neben den übrigen gesetzlichen Massnahmen die ungeteilte Zuweisung dieses Vermögenswerts gegen Entschädigung der anderen Person
 verlangen.
-
-6
-
-Partnerschaftsgesetz
-
 Art. 25
-
-211.231
 
 Vermögensvertrag
 
@@ -409,8 +423,7 @@ Vermögensvertrag
 
 besondere Regelung vereinbaren für den Fall, dass die eingetragene Partnerschaft
 aufgelöst wird. Namentlich können sie vereinbaren, dass das Vermögen gemäss den
-Bestimmungen über die Errungenschaftsbeteiligung (Art. 196–219 Zivilgesetzbuch8,
-ZGB) geteilt wird.
+Bestimmungen über die Errungenschaftsbeteiligung (Art. 196–219 Zivilgesetzbuch10, ZGB) geteilt wird.
 2 Solche Vereinbarungen dürfen die Pflichtteile der Nachkommen einer Partnerin
 
 oder eines Partners nicht beeinträchtigen.
@@ -437,7 +450,7 @@ Weise bei und vertritt sie, wenn die Umstände es erfordern. Elternrechte bleibe
 jedoch in allen Fällen gewahrt.
 2 Die Vormundschaftsbehörde kann unter den Voraussetzungen von Artikel 274a
 
-ZGB 9 bei Aufhebung des Zusammenlebens und bei Auflösung der eingetragenen
+ZGB11 bei Aufhebung des Zusammenlebens und bei Auflösung der eingetragenen
 Partnerschaft einen Anspruch auf persönlichen Verkehr einräumen.
 Art. 28
 
@@ -446,17 +459,8 @@ Adoption und Fortpflanzungsmedizin
 Personen, die in einer eingetragenen Partnerschaft leben, sind weder zur Adoption
 noch zu fortpflanzungsmedizinischen Verfahren zugelassen.
 
-4. Kapitel: Gerichtliche Auflösung der eingetragenen Partnerschaft
-1. Abschnitt: Voraussetzungen
-Art. 29
-
-Gemeinsames Begehren
-
-1 Verlangen die beiden Partnerinnen oder Partner gemeinsam die Auflösung der ein-
-
-getragenen Partnerschaft, so hört das Gericht sie an und prüft, ob das Begehren auf
-8
-9
+10
+11
 
 SR 210
 SR 210
@@ -467,6 +471,15 @@ SR 210
 
 Ergänzungs- und Ausführungserlasse zum Zivilgesetzbuch
 
+4. Kapitel: Gerichtliche Auflösung der eingetragenen Partnerschaft
+1. Abschnitt: Voraussetzungen
+Art. 29
+
+Gemeinsames Begehren
+
+1 Verlangen die beiden Partnerinnen oder Partner gemeinsam die Auflösung der ein-
+
+getragenen Partnerschaft, so hört das Gericht sie an und prüft, ob das Begehren auf
 freiem Willen und reiflicher Überlegung beruht und ob eine Vereinbarung über die
 Auflösung genehmigt werden kann.
 2 Trifft dies zu, so spricht das Gericht die Auflösung der eingetragenen Partnerschaft
@@ -485,6 +498,13 @@ verlangen, wenn die Partnerinnen oder Partner zum Zeitpunkt der Klageerhebung se
 mindestens einem Jahr getrennt leben.
 
 2. Abschnitt: Folgen
+Art. 30a12
+
+Name
+
+Die Person, die ihren Namen bei der Eintragung der Partnerschaft geändert hat, behält
+diesen Namen nach der Auflösung; sie kann aber jederzeit gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass sie wieder ihren
+Ledignamen tragen will.
 Art. 31
 
 Erbrecht
@@ -501,7 +521,20 @@ Zuteilung der gemeinsamen Wohnung
 
 1 Ist eine Person aus wichtigen Gründen auf die gemeinsame Wohnung angewiesen,
 
-so kann das Gericht ihr die Rechte und Pflichten aus dem Mietvertrag allein übertragen, sofern dies der Partnerin oder dem Partner billigerweise zugemutet werden
+so kann das Gericht ihr die Rechte und Pflichten aus dem Mietvertrag allein über-
+
+12
+
+8
+
+Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit
+1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+
+Partnerschaftsgesetz
+
+211.231
+
+tragen, sofern dies der Partnerin oder dem Partner billigerweise zugemutet werden
 kann.
 2 Die bisherige Mieterin oder der bisherige Mieter haftet solidarisch für den Mietzins
 
@@ -520,13 +553,7 @@ Art. 33
 Berufliche Vorsorge
 
 Die während der Dauer der eingetragenen Partnerschaft erworbenen Austrittsleistungen in der beruflichen Vorsorge werden nach den Bestimmungen des Scheidungsrechts über die berufliche Vorsorge geteilt.
-8
-
-Partnerschaftsgesetz
-
 Art. 34
-
-211.231
 
 Unterhaltsbeitrag
 
@@ -541,13 +568,25 @@ kann von ihrer Partnerin oder ihrem Partner angemessene Unterhaltsbeiträge verl
 
 die Auflösung der eingetragenen Partnerschaft in Bedürftigkeit gerät und der Partnerin oder dem Partner die Bezahlung von Unterhaltsbeiträgen nach den gesamten
 Umständen zugemutet werden kann.
-4 Im Übrigen sind die Artikel 125 Absatz 3 sowie 126–132 ZGB10 über den nach-
+4 Im Übrigen sind die Artikel 125 Absatz 3 sowie 126–132 ZGB13 über den nach-
 
 ehelichen Unterhalt sinngemäss anwendbar.
 
-3. Abschnitt:11
-Art. 35
-Aufgehoben
+3. Abschnitt: …
+Art. 3514
+
+13
+14
+
+SR 210
+Aufgehoben durch Anhang 1 Ziff. II 4 der Zivilprozessordnung vom 19. Dez. 2008, mit
+Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+
+9
+
+211.231
+
+Ergänzungs- und Ausführungserlasse zum Zivilgesetzbuch
 
 5. Kapitel: Schlussbestimmungen
 Art. 36
@@ -559,7 +598,15 @@ Art. 37
 
 Koordination mit Änderungen anderer Erlasse
 
-…12
+…15
+Art. 37a16
+
+Übergangsbestimmung zur Änderung vom 30. September 2011
+
+Wurde die Partnerschaft vor dem Inkrafttreten der Änderung vom 30. September
+2011 des Zivilgesetzbuches eingetragen, so können die Partnerinnen oder Partner
+binnen Jahresfrist seit dem Inkrafttreten dieser Änderung gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass sie den Ledignamen der
+einen Partnerin oder des einen Partners als gemeinsamen Namen tragen wollen.
 Art. 38
 
 Referendum und Inkrafttreten
@@ -567,34 +614,37 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:13 1. Januar 2007
+Datum des Inkrafttretens: 1. Januar 200717
+
+15
+16
+17
 
 10
-11
-12
-13
 
-SR 210
-Aufgehoben durch Anhang 1 Ziff. II 4 der Zivilprozessordnung vom 19. Dez. 2008, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Die Koordinationsbestimmungen können unter AS 2005 5685 konsultiert werden.
+Eingefügt durch Ziff. II 2 des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit
+1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 BRB vom 9. Dez. 2005
 
-9
+Partnerschaftsgesetz
 
 211.231
-
-Ergänzungs- und Ausführungserlasse zum Zivilgesetzbuch
-
 Anhang
 (Art. 36)
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…14
+…18
 
-14
-
-10
+18
 
 Die Änderungen können unter AS 2005 5685 konsultiert werden.
+
+11
+
+211.231
+
+12
+
+Ergänzungs- und Ausführungserlasse zum Zivilgesetzbuch
