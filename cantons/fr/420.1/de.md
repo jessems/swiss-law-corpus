@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.1"
 title: "Gesetz über die Berufsbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/19482/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4513"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Gesetz
 vom 13. Dezember 2007
 
 über die Berufsbildung (BBiG)
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 13. Dezember 2002 über die
 Berufsbildung (BBG);
@@ -39,13 +38,10 @@ b) kantonale Massnahmen im Bereich der beruflichen Grundbildung, der
 höheren Berufsbildung und der berufsorientierten Weiterbildung zu
 schaffen.
 2 Die Spezialgesetzgebung bleibt vorbehalten.
+
 Art. 2
-
 Ziele
-
-1
-
-Dieses Gesetz hat zum Ziel, die Bundesgesetzgebung über die
+1 Dieses Gesetz hat zum Ziel, die Bundesgesetzgebung über die
 Berufsbildung, insbesondere auch in Bezug auf die Vorbereitung auf die
 berufliche Grundbildung, die eidgenössische Berufsmatur und die
 berufsorientierte Weiterbildung, anzuwenden und inhaltlich zu ergänzen.
@@ -60,6 +56,7 @@ Berufsbildung – G
 dieses Gesetz insbesondere:
 a) die Zusammenarbeit der kantonalen Behörden mit den Organisationen
 der Arbeitswelt fördern;
+
 b) die Koordination mit den anderen Kantonen sicherstellen;
 c) die kantonale Berufsbildungspolitik umsetzen und alle Partner der
 Berufsbildung darin einbeziehen;
@@ -82,12 +79,15 @@ des Bundesrechts, der interkantonalen Vereinbarungen und der kantonalen
 Gesetzgebung.
 2 Sie fördert die Weiterentwicklung der Berufsbildung im Kanton.
 3 Sie übt die Befugnisse aus, die das Bundesrecht der kantonalen Behörde
+
 überträgt, sofern das vorliegende Gesetz oder das dazugehörige Reglement
 keine anders lautenden Bestimmungen enthalten.
 1) Heute: Volkswirtschaftsdirektion.
 
 Art. 4
+
 b) Besondere Befugnisse
+
 Die Direktion ist ausserdem zuständig:
 a) nach Einwilligung des Staatsrats mit Anbietern der Berufsbildung
 Verträge abzuschliessen;
@@ -111,12 +111,8 @@ Reglement übertragen werden.
 1) Heute: Amt für Berufsbildung.
 
 Art. 6
-
 b) Besondere Aufgaben
-
-1
-
-Das Amt sorgt dafür, dass die Massnahmen zur Entwicklung der
+1 Das Amt sorgt dafür, dass die Massnahmen zur Entwicklung der
 Berufsbildung umgesetzt werden, indem es insbesondere die Partner der
 Berufsbildung veranlasst, neue Ausbildungsplätze zu schaffen.
 2 Es informiert, berät und betreut alle Partner der Berufsbildung und die
@@ -133,11 +129,8 @@ wissenschaftlichen Kreise sind in der Kommission angemessen vertreten.
 1) Heute: Amt für Berufsberatung und Erwachsenenbildung.
 
 Art. 8
-
 b) Arbeitsweise
-
 1 Die Vorsteherin oder der Vorsteher der für die Berufsbildung zuständigen
-
 Direktion präsidiert die Berufsbildungskommission.
 2 Das Amt führt das Sekretariat.
 3 Im Übrigen richtet sich die Funktionsweise der Kommission nach dem
@@ -152,7 +145,9 @@ c) Rolle und Aufgaben
 
 und des Amts und verfügt über die Entscheidungskompetenzen, die ihr
 dieses Gesetz überträgt.
+
 2 Sie hat namentlich folgende Aufgaben:
+
 a) Sie nimmt Stellung zur Berufsbildungspolitik und zur Reglementierung
 der Berufsbildung.
 3
@@ -179,12 +174,8 @@ Berufsbildung im Kanton zu unterstützen.
 2 Zu diesem Zweck schafft und speist sie einen Fonds zugunsten der
 Berufsbildung.
 Art. 11
-
 b) Mitglieder und Statuten
-
-1
-
-Die Mitglieder der Vereinigung sind der Staat, alle Gemeinden des
+1 Die Mitglieder der Vereinigung sind der Staat, alle Gemeinden des
 Kantons und die Organisationen der Arbeitswelt, deren Vertreter gemäss
 den Statuten paritätisch bezeichnet werden.
 2 Die Statuten der Vereinigung müssen dem Staatsrat zur Genehmigung
@@ -202,8 +193,9 @@ Praktikum
 sowie
 die
 Weiterbildungszentren gelten als Berufsbildungszentren des Kantons.
-2 Die Berufsbildungszentren sind dem Amt unterstellt.
 1
+
+2 Die Berufsbildungszentren sind dem Amt unterstellt.
 
 Art. 13
 
@@ -233,6 +225,7 @@ oder von der Bildung zusätzlicher Klassen befreien und Dritte mit der
 Erteilung des obligatorischen Unterrichts und der anderen Kurse
 beauftragen.
 5 Der Staatsrat erlässt Bestimmungen über das Kursangebot.
+
 Art. 14
 
 Andere Aufgaben
@@ -255,7 +248,9 @@ sich aus den Direktorinnen und Direktoren der Berufsbildungszentren
 zusammen.
 2 Die Konferenz ist dem Amt unterstellt.
 3 Sie erlässt ihr eigenes Reglement, das sie dem Amt zur Genehmigung
+
 unterbreitet, und stellt das Sekretariat sicher.
+
 Art. 16
 
 b) Aufgaben
@@ -265,7 +260,6 @@ a) Sie stellt die Koordination zwischen den Berufsbildungszentren und
 dem Amt sicher.
 b) Sie legt dem Amt alle Projekte oder strategischen Dossiers der
 Berufsbildungszentren vor.
-
 5
 
 Berufsbildung – G
@@ -276,9 +270,7 @@ c) Sie harmonisiert die Aufgaben, die den Berufsbildungszentren
 gemeinsam sind.
 d) Sie koordiniert die Aktivitäten der Berufsbildungszentren.
 Art. 17
-
 Schulkalender
-
 Auf Antrag der Konferenz legt das Amt den Schulkalender und die Daten
 der Qualifikationsverfahren fest.
 4. KAPITEL
@@ -287,14 +279,15 @@ Art. 18
 
 Recht auf Information
 
-1
-
 Die Lernenden haben das Recht, vom Amt und von den anderen
 Anbietern der Berufsbildung über Angelegenheiten informiert zu werden,
 die sie betreffen.
 2 Sie können ausserdem verlangen, im Rahmen dieser Angelegenheiten
 angehört zu werden.
+1
+
 3 Die Meinung der Lernenden ist soweit möglich zu berücksichtigen.
+
 Art. 19
 
 Pflichten der Lernenden
@@ -303,18 +296,20 @@ Pflichten der Lernenden
 
 besuchen und an den begleitenden Angeboten teilzunehmen, die von den
 Berufsbildungszentren organisiert werden.
+
 2 Der Staatsrat erlässt Bestimmungen über die Pflichten der Lernenden.
 3 Im Übrigen kommen die geltenden Gesetzesbestimmungen, insbesondere
+
 das Obligationenrecht, zur Anwendung.
 Art. 20
 
 Didaktisches Material und Lehrmittel
 
-1
-
 Die Lernenden tragen die gesamten Kosten für die Anschaffung von
 didaktischem Material und Lehrmitteln, die für die angestrebte Ausbildung
 nötig sind; besondere Ausnahmen bleiben vorbehalten.
+1
+
 2 Der Staatsrat erlässt die besonderen Bestimmungen.
 
 6
@@ -329,8 +324,11 @@ Ausbildungsstruktur
 Berufliche Grundbildung
 1. Allgemeine Bestimmungen
 Art. 21
+
 Information über die Anforderungen
+
 1 Das Amt sorgt dafür, dass die Personen, die eine berufliche Grundbildung
+
 absolvieren
 möchten,
 sowie
@@ -344,22 +342,16 @@ diese mit den Fähigkeiten der Lernenden übereinstimmt.
 2 Besondere Beachtung wird Personen geschenkt, die mit Schwierigkeiten
 konfrontiert oder behindert sind.
 Art. 22
-
 Vorbereitung auf die berufliche Grundbildung
-
 1 Der Staatsrat ergreift Massnahmen, um die Personen, die am Ende der
-
 obligatorischen Schulzeit Bildungsdefizite aufweisen, namentlich in der
 Kenntnis einer Amtssprache, auf die berufliche Grundbildung
 vorzubereiten, und erlässt besondere Bestimmungen hierfür.
 2 Liegen keine besonderen Bestimmungen vor, so sind die Artikel über die
 berufliche Grundbildung anwendbar.
 Art. 23
-
 Personen mit grösseren Schwierigkeiten oder Behinderte
-
 1 Das Amt bietet zugunsten der Lernenden mit grösseren Schwierigkeiten
-
 und ihrer Anbieter der Bildung in beruflicher Praxis eine
 Betreuungsstruktur an. Dieses Angebot erstreckt sich wenn nötig auf
 Behinderte.
@@ -385,11 +377,7 @@ Finanzhilfe gewährt werden.
 4 Der Staatsrat erlässt ergänzende Bestimmungen über die direkten
 Finanzhilfen.
 Art. 24
-
 Informationsaustausch zwischen Anbietern
-
-1
-
 Falls der Erfolg einer Ausbildung insbesondere wegen mangelnder
 Leistungen oder unpassendem Verhalten der lernenden Person gefährdet
 ist, können die Anbieter der schulischen Bildung und die Anbieter der
@@ -398,6 +386,8 @@ gegebenenfalls ihres gesetzlichen Vertreters die nötigen Informationen
 austauschen.
 2 Der Staatsrat definiert den Rahmen und die Bedingungen dieses
 Informationsaustauschs.
+1
+
 2. Bildung in beruflicher Praxis
 Art. 25
 
@@ -415,9 +405,7 @@ begrenzt werden.
 Eine definitive Bildungsbewilligung wird erteilt, wenn alle
 Bewilligungsvoraussetzungen dauerhaft erfüllt sind.
 Art. 26
-
 b) Bewilligungsentzug
-
 Das Amt kann die Bildungsbewilligung insbesondere dann entziehen, wenn
 die Bewilligungsvoraussetzungen nicht mehr erfüllt sind.
 
@@ -425,22 +413,18 @@ die Bewilligungsvoraussetzungen nicht mehr erfüllt sind.
 
 Berufsbildung – G
 
-Art. 27
-
 420.1
 
+Art. 27
 c) Ablauf der Bewilligung
-
 1 Anbieter der Bildung in beruflicher Praxis, die während fünf aufeinander
-
 folgenden Jahren keine Lernenden mit einem Lehrvertrag angestellt haben,
 verlieren automatisch die Bildungsbewilligung.
 2 Das Amt kann auf Antrag eine Verlängerung bewilligen.
+
 Art. 28
 
 Lehrvertrag
-
-1
 
 Das Amt genehmigt den Lehrvertrag auf Antrag der zuständigen
 Lehraufsichtskommission.
@@ -448,18 +432,24 @@ Lehraufsichtskommission.
 einstellt oder in Schwierigkeiten gerät, sorgt das Amt dafür, dass die
 begonnene berufliche Grundbildung wenn möglich normal zu Ende geführt
 werden kann.
+1
+
 Art. 29
 
 Ausbildung der Berufsbildnerinnen und Berufsbildner
 
-1
-
 Das Amt sorgt für die Ausbildung der Berufsbildnerinnen und
 Berufsbildner und stellt den Personen, die die Anforderungen der
 Berufsbildungsverordnung des Bundes erfüllen, einen Ausweis aus.
+1
+
 2 Es organisiert und überwacht diese Ausbildung.
-3 Es kann die Organisation der Kurse und den Unterricht Dritten
+
+Es kann die Organisation der Kurse und den Unterricht Dritten
 übertragen.
+
+3
+
 3. Schulische Bildung
 Art. 30
 
@@ -483,19 +473,17 @@ Lehrbetriebe.
 
 Berufsbildung – G
 
-Art. 32
-
 420.1
 
+Art. 32
 b) Direktion und Reglement
-
 1 Jede Berufsfachschule wird auf administrativer und pädagogischer Ebene
-
 von einer Direktorin oder einem Direktor geleitet, die oder der gegenüber
 dem Amt verantwortlich ist.
 2 Die Berufsfachschulen stellen ein Schulreglement mit Bestimmungen
 über die Hausordnung auf.
 3 Die Direktion genehmigt die Schulreglemente auf Antrag des Amts.
+
 Art. 33
 c) Disziplin
 Lernende, die absichtlich oder fahrlässig gesetzliche oder
@@ -536,11 +524,11 @@ die
 Verhütung
 von
 Haushaltsunfällen und die Gesundheitsvorsorge.
+
 2 Der Staatsrat erlässt die besonderen Bestimmungen.
+
 Art. 36
-
 f) Personal
-
 Das Verwaltungspersonal und das Lehrpersonal der Berufsfachschulen
 unterstehen der Gesetzgebung über das Staatspersonal; die Bestimmungen
 dieses Gesetzes bleiben vorbehalten.
@@ -549,30 +537,31 @@ dieses Gesetzes bleiben vorbehalten.
 
 Berufsbildung – G
 
-Art. 37
-
 420.1
 
+Art. 37
 g) Lehrpersonen
-
 1 Die Lehrpersonen werden von der Direktion auf Vorschlag der Leitung
-
 der betroffenen Berufsfachschule und auf Antrag des Amts angestellt.
 2 Für befristete Anstellungen oder für Stellvertretungen ist die Schulleitung
-
 zuständig.
 Art. 38
 
 h) Rücktritt
 
-1
-
 Lehrpersonen mit einem unbefristeten Anstellungsvertrag können ihr
 Vertragsverhältnis unter Beachtung einer sechsmonatigen Kündigungsfrist
 auflösen.
+
+1
+
 2 Der Rücktritt muss auf das Ende eines Schuljahres erfolgen.
-3 Ein Rücktritt auf einen anderen Zeitpunkt kann nur aus wichtigen
+
+Ein Rücktritt auf einen anderen Zeitpunkt kann nur aus wichtigen
 Gründen oder nach Absprache zwischen den Parteien eingereicht werden.
+
+3
+
 Art. 39
 
 Ausbildungsort
@@ -606,7 +595,6 @@ Schaffung dieser Kurse und stellt insbesondere die Koordination mit den
 Berufsfachschulen sicher.
 3 Falls ein Kurs nicht angeboten werden kann, sorgt das Amt für die
 Durchführung eines geeigneten überbetrieblichen Kurses, insbesondere
-
 11
 
 Berufsbildung – G
@@ -624,6 +612,7 @@ Kursbesuch
 
 verpflichtet, die überbetrieblichen Kurse ebenfalls im Kanton zu besuchen,
 es sei denn, diese werden hier nicht angeboten.
+
 Art. 43
 
 Befreiung
@@ -637,20 +626,26 @@ Art. 44
 Aufsichtskompetenz
 
 1 Das Amt übt die Aufsicht über die Grundbildung aus.
-2
 
 Es ist das Entscheidungsorgan bei Streitfällen im Sinne des
 Bundesgesetzes zwischen den Anbietern der Bildung in beruflicher Praxis
 und den Lernenden.
 3 Das Amt kann die gesamte Aufsichtstätigkeit oder einen Teil davon an
 Lehraufsichtskommissionen oder an Dritte übertragen.
+2
+
 Art. 45
 
 Lehraufsichtskommissionen
 a) Errichtung und Arbeitsweise
+
 1 Das Amt setzt Lehraufsichtskommissionen ein.
-2 Der Staatsrat erlässt die Bestimmungen über die Arbeitsweise der
+
+Der Staatsrat erlässt die Bestimmungen über die Arbeitsweise der
 Lehraufsichtskommissionen.
+
+2
+
 Art. 46
 
 b) Zusammensetzung
@@ -665,18 +660,16 @@ Berufsbildungskommission über das Amt die Personen vor, die im
 betroffenen Berufsfeld tätig sind.
 3 In jeder Lehraufsichtskommission muss ferner soweit möglich auf Antrag
 des Amts mindestens eine Lehrperson der Berufsfachschulen vertreten sein.
+
 12
 
 Berufsbildung – G
 
-Art. 47
-
 420.1
 
+Art. 47
 c) Aufgaben
-
 1 Im Rahmen des Berufs oder der Berufe, für die sie eingesetzt wurden,
-
 haben die Lehraufsichtskommissionen folgende Aufgaben:
 a) Sie geben dem Amt ein Gutachten ab über die Erteilung der
 Bildungsbewilligung.
@@ -738,7 +731,9 @@ an die in der Weiterbildung tätigen Institutionen.
 8. KAPITEL
 Qualifikationsverfahren, Ausweise und Titel
 Art. 51
+
 Grundsatz
+
 Das Amt führt alle Qualifikationsverfahren zur Erlangung von
 Fähigkeitszeugnissen, Berufsattesten und Titeln einschliesslich der
 Anerkennung von informell erbrachten Bildungsleistungen durch und fasst
@@ -770,30 +765,26 @@ a) Einsetzung
 1 Das Amt setzt Qualifikationskommissionen ein und ernennt ihre
 Mitglieder.
 2 Die Qualifikationskommissionen sind dem Amt angegliedert.
+
 Art. 53
-
 b) Zusammensetzung
-
 1 Jede Qualifikationskommission setzt sich aus höchstens elf Mitgliedern
-
 zusammen.
-Soweit möglich müssen die Organisationen der Arbeitswelt in jeder
+2 Soweit möglich müssen die Organisationen der Arbeitswelt in jeder
 Kommission paritätisch vertreten sein und schlagen zu diesem Zweck dem
 Amt die Personen vor, die im entsprechenden Berufsfeld tätig sind.
-
-2
-
 14
 
 Berufsbildung – G
 
 420.1
 
-3
-
 In jeder Qualifikationskommission muss ausserdem soweit möglich
 mindestens eine Lehrperson der Berufsfachschulen vertreten sein, die vom
 Qualifikationsverfahren betroffen sind.
+
+3
+
 Art. 54
 
 c) Aufgaben
@@ -815,11 +806,8 @@ Zwischenprüfungen
 Die Berufsbildungszentren können insbesondere im Hinblick auf eine
 Promotion Zwischenprüfungen organisieren.
 Art. 56
-
 Berufsbildungszentren
-
 1 Falls keine Qualifikationskommission eingesetzt werden konnte, kann das
-
 Amt den Berufsbildungszentren oder Dritten die Aufgaben der
 Qualifikationskommissionen übertragen.
 2 Das qualifizierte Personal der Berufsbildungszentren kann in jedem Fall
@@ -829,8 +817,10 @@ Art. 57
 Anerkennung von Bildungsleistungen
 Die Bestimmungen über die Qualifikationsverfahren gelten für die
 Verfahren zur Anerkennung von informell erbrachten Bildungsleistungen.
-2 Der Staatsrat erlässt die weiteren Bestimmungen.
+
 1
+
+2 Der Staatsrat erlässt die weiteren Bestimmungen.
 
 Art. 58
 
@@ -839,12 +829,8 @@ a) Grundsatz
 Die Material-, Reise-, Verpflegungs- und Unterkunftskosten während dem
 Qualifikationsverfahren gehen zu Lasten der Lernenden.
 Art. 59
-
 b) Ausnahme
-
-1
-
-Bei Qualifikationsverfahren im Rahmen einer betrieblich organisierten
+1 Bei Qualifikationsverfahren im Rahmen einer betrieblich organisierten
 Grundbildung gehen die damit verbundenen Kosten zu Lasten der Anbieter
 der Bildung in beruflicher Praxis, falls das Qualifikationsverfahren nicht
 am Arbeitsort oder am Unterrichtsort stattfindet.
@@ -858,19 +844,16 @@ Berufsbildung – G
 2 Die Kosten, die durch den Materialkauf und die Raummiete entstehen,
 
 gehen zu Lasten der Anbieter der Bildung in beruflicher Praxis.
+
 Art. 60
-
 Veröffentlichung
-
 Die Namen und Vornamen sowie der erlernte Beruf von Personen, die ein
 Fähigkeitszeugnis, ein Berufsattest oder einen anderen Titel nach
 Bundesgesetzgebung über die Berufsbildung erlangt haben, dürfen
 veröffentlicht werden, sofern sich die betroffenen Lernenden damit
 einverstanden erklärt haben.
 Art. 61
-
 Angaben auf den Abschlussurkunden
-
 Der Staatsrat legt die Angaben fest, die auf den Fähigkeitszeugnissen,
 Berufsattesten und anderen Titeln nach Abschluss der Ausbildung
 aufgeführt werden.
@@ -879,7 +862,9 @@ Finanzierung
 9. KAPITEL
 Grundsätze
 Art. 62
+
 Pauschalbeiträge des Bundes
+
 Die vom Bund geleisteten Pauschalbeiträge dienen einzig zur
 Finanzierung der durch die Bundesgesetzgebung definierten Aufgaben.
 2 Der Staatsrat verteilt diese Pauschalbeiträge gestützt auf die Kriterien der
@@ -900,11 +885,12 @@ Finanzierung durch den Staat
 1 Der Staat gewährleistet die Finanzierung der Berufsbildung im Kanton;
 
 anders lautende Gesetzesbestimmungen bleiben vorbehalten.
-2 Der Staat kann sich ebenfalls an der Finanzierung von Projekten und
-
+Der Staat kann sich ebenfalls an der Finanzierung von Projekten und
 anderen Massnahmen beteiligen, die auf Vereinbarungen oder Verträgen
 über die interkantonale Zusammenarbeit im Bereich der Berufsbildung
 beruhen.
+
+2
 
 16
 
@@ -916,8 +902,10 @@ Berufsbildung – G
 Infrastrukturen für die betrieblich organisierte Grundbildung und die
 Weiterbildung
 Art. 64
+
 Finanzierung und Verwaltung der Infrastrukturen
-1 Die Vereinigung finanziert und verwaltet die Infrastrukturen für die
+
+Die Vereinigung finanziert und verwaltet die Infrastrukturen für die
 betrieblich organisierte Grundbildung und die Weiterbildung.
 2 Die laufenden Ausgaben und die Investitionen für diese Infrastrukturen
 werden von der Vereinigung unter Berücksichtigung der finanziellen
@@ -925,6 +913,8 @@ Möglichkeiten der öffentlichen Hand festgelegt.
 3 Die durch die Vereinigung getätigten Ausgaben unterstehen der
 Finanzkontrolle des Staats gemäss den Bestimmungen des Gesetzes über
 den Finanzhaushalt des Staats.
+1
+
 Art. 65
 Anteil der Pauschalbeiträge zugunsten der Vereinigung
 Jedes Jahr wird der Vereinigung ein Teil der vom Bund zugunsten des
@@ -950,20 +940,18 @@ Vorbereitung einer betrieblich organisierten Grundbildung und im
 Besitz eines Lehrvertrags;
 d) 25 % zu Lasten der Arbeitgeber in Form von Arbeitgeberbeiträgen.
 2 Der Anteil der Pauschalbeiträge des Bundes für die Gebäudemiete wird
+
 abgezogen.
 
 17
 
 Berufsbildung – G
 
-Art. 67
-
 420.1
 
+Art. 67
 b) Investitionsausgaben
-
 1 Der Staat beteiligt sich höchstens zu 30 % an den Gesamtkosten für den
-
 Erwerb und den Bau neuer Infrastrukturen, die von der Vereinigung
 beschlossen werden.
 2 Der Finanzierungsplan dieser Investitionen wird von der Vereinigung
@@ -972,15 +960,17 @@ Art. 68
 
 Arbeitgeberbeitrag
 a) Erhebung
-1 Der Arbeitgeberbeitrag wird von allen Arbeitgebern im Sinne der
-Gesetzgebung über die Familienzulagen entrichtet.
+1 Der Arbeitgeberbeitrag wird von allen Arbeitgebern und allen
+Selbstständigerwerbenden im Sinne der Gesetzgebung über die
+Familienzulagen entrichtet.
 2 Auf den Löhnen des landwirtschaftlichen Personals und der
 Forstwartinnen und Forstwarte wird kein Arbeitgeberbeitrag erhoben.
 3 Dieser Beitrag wird in Promille der für die Familienzulagen verbindlichen
 Lohnsummen berechnet. Der Beitragssatz wird vom Staatsrat festgesetzt.
+
 Art. 69
 b) Überschuss
-Übersteigen die Arbeitgeberbeiträge den Anteil zu Lasten der
+1 Übersteigen die Arbeitgeberbeiträge den Anteil zu Lasten der
 Arbeitgeber, so wird der Überschuss an eine Stiftung zurückerstattet, die
 zur Förderung der Berufsbildung, zur Vervollständigung und Verbesserung
 der technischen Einrichtungen der Berufsbildungszentren und Werkstätten
@@ -988,11 +978,12 @@ der überbetrieblichen Kurse, zur Unterstützung von Informations- und
 Förderungskampagnen der Berufsbildung sowie zur Förderung der
 beruflichen Weiterbildung in all ihren Formen geschaffen wird.
 2
+
 Der Staat ist im Stiftungsrat vertreten.
-3
 Die begünstigte Stiftung unterbreitet dem Staatsrat einen jährlichen
 Tätigkeitsbericht.
-1
+
+3
 
 Art. 70
 c) Inkasso und Einsprache
@@ -1018,13 +1009,12 @@ Berufsbildung – G
 2 Der Staatsrat kann die Höhe der Subventionen als Prozentsatz der vom
 
 Bund für diese Fälle gewährten Pauschalbeiträge vorsehen.
+
 12. KAPITEL
 Schulgelder und Gebühren
 Art. 72
 
 Grundsatz
-
-1
 
 Für den Besuch eines Berufsbildungszentrums wird ein Schulgeld
 erhoben, ausser die Unentgeltlichkeit wird durch das Bundesrecht, eine
@@ -1032,7 +1022,10 @@ interkantonale Vereinbarung oder das vorliegende Gesetz vorgeschrieben.
 2 Für die Qualifikationsverfahren, unter Vorbehalt von Artikel 41 BBG,
 und für die besonderen Leistungen der Direktion, des Amts oder der
 Berufsbildungszentren werden Gebühren erhoben.
+1
+
 3 Der Staatsrat legt die Schulgelder und Gebühren fest.
+
 Art. 73
 
 Unentgeltlicher obligatorischer Unterricht
@@ -1041,8 +1034,8 @@ a) Berufsfachschulen
 einschliesslich
 des
 Berufsmaturitätsunterrichts,
-der durch
-die
+der
+durch die
 Bildungsverordnungen definiert und von den Berufsfachschulen des
 Kantons erteilt wird, ist unentgeltlich für alle Lernenden mit einem
 Lehrvertrag, die ihre Bildung in beruflicher Praxis hauptsächlich im Kanton
@@ -1058,8 +1051,6 @@ Art. 74
 
 b) Lehrwerkstätten und Schulen mit Praktikum
 
-1
-
 Der obligatorische Unterricht der Grundbildung einschliesslich des
 Berufsmaturitätsunterrichts, der von einer Lehrwerkstätte oder Schule mit
 Praktikum erteilt wird, ist unentgeltlich für alle Lernenden mit einem
@@ -1067,6 +1058,7 @@ Lehrvertrag.
 2 Für den Berufsmaturitätsunterricht, der von einer Lehrwerkstätte oder
 Schule mit Praktikum erteilt wird, kann bei Personen ohne Lehrvertrag ein
 Schulgeld erhoben werden.
+1
 
 19
 
@@ -1081,21 +1073,17 @@ solche geltenden Institution ausserhalb des Kantons angeboten wird, falls
 die kantonalen Institutionen oder die von der Direktion anerkannten
 Institutionen diesen ebenfalls anbieten.
 Art. 75
-
 Leistungen durch Dritte
-
 1 Die von Dritten festgelegten Gebühren für ihre Leistungen im Rahmen
-
 von Aufträgen, die ihnen in Anwendung dieses Gesetzes erteilt werden,
 müssen vom Auftraggeber genehmigt werden.
 2 Dritte kassieren ihre Gebühren direkt bei den Leistungsempfängerinnen
 und Leistungsempfängern ein; besondere Vereinbarungen bleiben
 vorbehalten.
 3 Für die Zahlung der Gebühren wird keine Staatsgarantie gewährt.
+
 Art. 76
-
 Zahlung
-
 Die Schulgelder, Gebühren und Taxen werden von den Empfängerinnen
 und Empfängern der entsprechenden Leistungen bezahlt; anders lautende
 Bestimmungen der Gesetzgebung des Bundes oder des Kantons oder
@@ -1115,22 +1103,20 @@ herbeizuführen.
 1
 
 Art. 78
+
 Verfolgung und Beurteilung
+
 Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 
 20
 
 Berufsbildung – G
 
-Art. 79
-
 420.1
 
+Art. 79
 Rechtsmittel
-
-1
-
-Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
+1 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
 2 Gegen die Entscheide des Amts muss jedoch vorgängig innerhalb von
@@ -1153,16 +1139,12 @@ Das bisherige Recht bleibt für Disziplinarverfahren gültig, die bei
 Inkrafttreten dieses Gesetzes hängig sind, ausser die neuen Bestimmungen
 fallen für die direkt betroffenen Personen günstiger aus.
 Art. 82
-
 Änderung bisherigen Rechts
-
 Das Gesetz vom 22. November 1972 über die Gewerbegerichtsbarkeit (SGF
 132.1) wird wie folgt abgeändert:
 …
 Art. 83
-
 Aufhebung bisherigen Rechts
-
 Das Einführungsgesetz vom 19. September 1985 zum Bundesgesetz über
 die Berufsbildung (SGF 420.1) wird aufgehoben.
 Art. 84
@@ -1170,9 +1152,12 @@ Art. 84
 Inkrafttreten und Referendum
 
 1 Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 1)
-2 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
 
+Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
 dem Finanzreferendum.
+
+2
+
 1) Datum des Inkrafttretens: 1. Januar 2008 (StRB 29.1.2007).
 
 21
