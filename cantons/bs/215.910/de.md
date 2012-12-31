@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.910"
 title: "Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Basler Ausbaugewerbe"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/18519/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/18521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4330"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesamtarbeitsvertrag: Ausbaugewerbe
 Regierungsratsbeschluss betreffend
 Allgemeinverbindlicherklärung von Bestimmungen des
 Gesamtarbeitsvertrages (GAV) für das Basler Ausbaugewerbe
-Vom 12. Juli 2005 1) (Stand 1. September 2012)
+Vom 12. Juli 2005 1) (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 2),
 beschliesst:
