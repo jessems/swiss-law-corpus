@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Tierschutzgesetz vom 16. Dezember 2005 (TSchG)"
 short: "TSchG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Tierschutzgesetz
 455
 
 (TSchG)
-vom 16. Dezember 2005 (Stand am 1. Januar 2011)
+vom 16. Dezember 2005 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 80 Absätze 1 und 2 sowie 120 Absatz 2
@@ -129,13 +129,16 @@ Ausbildung und Information
 1 Der Bund kann die Aus- und Weiterbildung der Personen, die mit Tieren umgehen,
 
 fördern.
-2 Er sorgt für die Information der Bevölkerung über Tierschutzfragen.
 
 2
 
 455
 
 Tierschutzgesetz
+
+1bis Der Bundesrat kann vorsehen, dass bestimmte Aus- und Weiterbildungen vom
+Bund oder den Kantonen anerkannt werden.8
+2 Der Bund sorgt für die Information der Öffentlichkeit über Tierschutzfragen.9
 
 2. Kapitel: Umgang mit Tieren
 1. Abschnitt: Tierhaltung
@@ -154,22 +157,52 @@ der technischen Entwicklung Vorschriften über das Halten von Tieren, namentlich
 Mindestanforderungen. Er verbietet Haltungsarten, die den Grundsätzen des Tierschutzes widersprechen.
 3 Er kann die Anforderungen festlegen an die Aus- und Weiterbildung der Tierhalte-
 
-rinnen und Tierhalter sowie der Personen, die Tiere ausbilden.
+rinnen und Tierhalter sowie der Personen, die Tiere ausbilden oder Pflegehandlungen an ihnen vornehmen.10
 Art. 7
 
-Melde- und Bewilligungspflicht
+Melde- und Bewilligungspflicht, Verbote11
 
-1 Der Bundesrat kann bestimmte Haltungsarten und das Halten bestimmter Tierarten
+1 Der Bundesrat kann bestimmte Haltungsarten, das Halten bestimmter Tierarten
 
-für melde- oder bewilligungspflichtig erklären.
+sowie bestimmte Pflegehandlungen an Tieren für melde- oder bewilligungspflichtig
+erklären.12
 2 Das Inverkehrbringen serienmässig hergestellter Aufstallungssysteme und Stallein-
 
 richtungen für Nutztiere unterliegt einer Bewilligung des Bundes. Die Bewilligung
 wird nur erteilt, wenn die Systeme und Einrichtungen den Anforderungen einer tiergerechten Haltung entsprechen. Der Bundesrat regelt das Bewilligungsverfahren und
 bestimmt, für welche Nutztiere es anwendbar ist. Er kann für bestimmte Haltungsarten Ausnahmen von der Bewilligungspflicht vorsehen.
+
+8
+9
+10
+11
+12
+
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+
+3
+
+455
+
+Natur- und Heimatschutz
+
 3 Das gewerbsmässige und private Halten von Wildtieren, die besondere Ansprüche
 
-an Haltung und Pflege stellen, bedarf einer Bewilligung.
+an Haltung und Pflege stellen, bedarf einer Bewilligung. Der Import von Delfinen
+und anderen Walartigen (Cetacea) ist verboten.13
+4 Der Bundesrat kann das Inverkehrbringen und das Verwenden schmerzverursa-
+
+chender Hilfsmittel und Geräte für die Ausbildung und die Kontrolle von Tieren für
+melde- oder bewilligungspflichtig erklären oder verbieten.14
 Art. 8
 
 Investitionsschutz
@@ -181,12 +214,6 @@ Art. 9
 Tierpflegepersonal
 
 Der Bundesrat kann bestimmen, in welchen Bereichen ausserhalb der Landwirtschaft der Einsatz von Tierpflegerinnen und Tierpflegern erforderlich ist.
-
-3
-
-455
-
-Natur- und Heimatschutz
 
 2. Abschnitt: Tierzucht und gentechnische Veränderungen
 Art. 10
@@ -200,8 +227,9 @@ bedingten oder damit verbundenen Schmerzen, Leiden, Schäden oder Verhaltensstö
 2 Der Bundesrat erlässt Vorschriften über das Züchten und Erzeugen von Tieren und
 
 bestimmt die Kriterien zur Beurteilung der Zulässigkeit von Zuchtzielen und Reproduktionsmethoden; dabei berücksichtigt er die Würde des Tieres. Er kann die Zucht,
-das Erzeugen und das Halten von Tieren mit bestimmten Merkmalen, insbesondere
-Abnormitäten in Körperbau und Verhalten, verbieten.
+das Erzeugen, das Halten, die Ein-, Durch- und Ausfuhr sowie das Inverkehrbringen
+von Tieren mit bestimmten Merkmalen, insbesondere Abnormitäten in Körperbau
+und Verhalten, verbieten.15
 Art. 11
 
 Bewilligungspflicht für gentechnisch veränderte Tiere
@@ -211,8 +239,26 @@ Bewilligungspflicht für gentechnisch veränderte Tiere
 handelt, braucht eine kantonale Bewilligung. Wer solche Tiere zum Zweck der
 Forschung, der Therapie und der Diagnostik erzeugt, züchtet, hält oder mit ihnen
 handelt, benötigt eine kantonale Bewilligung nach Artikel 19 Absatz 1. In den
+
+13
+14
+15
+
+4
+
+Zweiter Satz eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit
+1. Jan. 2013 (AS 2012 6279; BBl 2011 7055).
+
+455
+
+Tierschutzgesetz
+
 anderen Fällen richtet sich das Bewilligungsverfahren nach den Bestimmungen über
-Tierversuche und nach dem Gentechnikgesetz vom 21. März 20038.
+Tierversuche und nach dem Gentechnikgesetz vom 21. März 200316.
 2 Der Bundesrat legt nach Anhören der interessierten Kreise, der Eidgenössischen
 
 Ethikkommission für die Biotechnologie im Ausserhumanbereich, der Eidgenössischen Fachkommission für biologische Sicherheit und der Eidgenössischen Kommission für Tierversuche Kriterien für die Güterabwägung beim Erzeugen, Züchten,
@@ -228,24 +274,15 @@ ligungsverfahren vorsehen, namentlich wenn feststeht, dass bei den Tieren durch 
 Erzeugungs- und Zuchtmethoden keine Schmerzen, Leiden, Schäden oder Verhaltensstörungen auftreten und auch sonst der Würde des Tieres Rechnung getragen
 wird.
 Art. 12
-1 Gentechnisch
 
 Meldepflicht
+
+1 Gentechnisch
 
 veränderte Tiere, die durch das Erzeugen oder durch die Zucht
 Schmerzen, Leiden, Schäden oder Verhaltensstörungen erleiden oder deren Würde
 auf eine andere Weise verletzt wird, müssen der kantonalen Behörde gemeldet
 werden.
-
-8
-
-4
-
-SR 814.91
-
-455
-
-Tierschutzgesetz
 
 2 Die kantonale Behörde leitet diese Meldungen der kantonalen Kommission für
 
@@ -253,27 +290,52 @@ Tierversuche weiter und entscheidet auf Grund des Antrags über die Zulässigkei
 weiteren Zucht.
 3 Der Bundesrat regelt die Einzelheiten der Meldung.
 
-3. Abschnitt: Handel mit Tieren
-Art. 13
+3. Abschnitt: Verkehr mit Tieren und Tierprodukten17
+Art. 1318
 
-Bewilligung
+Bewilligungs- und Meldepflicht
 
-Der gewerbsmässige Handel mit Tieren und das Verwenden lebender Tiere zur Werbung bedürfen einer Bewilligung.
+1 Der gewerbsmässige Handel mit Tieren und das Verwenden lebender Tiere zur
+
+Werbung bedürfen einer Bewilligung.
+2 Der Bundesrat kann überregionale Veranstaltungen mit Tieren für melde- oder
+
+bewilligungspflichtig erklären.
+
+16
+17
+18
+
+SR 814.91
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+
+5
+
+455
+
+Natur- und Heimatschutz
+
 Art. 14
 
-Internationaler Handel
+Bedingungen, Einschränkungen und Verbote19
 
 1 Der Bundesrat kann aus Gründen des Tierschutzes und des Artenschutzes die Ein-,
 
 Durch- und Ausfuhr von Tieren und Tierprodukten an Bedingungen knüpfen, einschränken oder verbieten. Vorbehalten bleibt die Einfuhr von Koscher- und von
 Halalfleisch, um eine ausreichende Versorgung der jüdischen und der islamischen
 Gemeinschaft mit solchem Fleisch sicherzustellen. Die Einfuhr- und die Bezugsberechtigung sind Angehörigen dieser Gemeinschaften und ihnen zugehörigen juristischen Personen und Personengesellschaften vorbehalten.
-2 Die Einfuhr von Hunde- und Katzenfellen sowie von daraus hergestellten Pro-
+2 Die Ein-, Durch- und Ausfuhr von Katzen- und Hundefellen und daraus hergestell-
 
-dukten ist verboten.
+ten Produkten sowie der Handel mit solchen Fellen und Produkten sind verboten.20
 
 4. Abschnitt: Tiertransporte
 Art. 15
+
+Grundsätze21
+
 1 Tiertransporte sind schonend und ohne unnötige Verzögerung durchzuführen. Die
 
 Fahrzeit ab Verladeplatz beträgt höchstens sechs Stunden. Der Bundesrat erlässt die
@@ -281,6 +343,39 @@ Ausnahmebestimmungen.
 2 Er regelt nach Anhörung der Branchenorganisationen die Anforderungen an die
 
 Aus- und Weiterbildung des mit dem gewerbsmässigen Transport betrauten Personals.
+Art. 15a22
+
+Internationale Tiertransporte
+
+1 Wer gewerbsmässig internationale Tiertransporte durchführt, bedarf einer Bewilli-
+
+gung.
+2 Der Bundesrat kann festlegen, welche internationalen Normen bei internationalen
+
+Tiertransporten zu beachten sind.
+3 Rinder, Schafe, Ziegen, Schweine, Schlachtpferde und Schlachtgeflügel dürfen nur
+
+im Bahn- oder Luftverkehr durch die Schweiz durchgeführt werden.
+
+19
+20
+21
+22
+
+6
+
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+
+455
+
+Tierschutzgesetz
 
 5. Abschnitt: Eingriffe an Tieren
 Art. 16
@@ -288,11 +383,6 @@ Schmerzverursachende Eingriffe dürfen nur unter allgemeiner oder örtlicher
 Schmerzausschaltung von einer fachkundigen Person vorgenommen werden. Der
 Bundesrat bestimmt die Ausnahmen. Er bestimmt, welche Personen als fachkundig
 gelten. Vorbehalten bleiben die Bestimmungen dieses Gesetzes über Tierversuche.
-5
-
-455
-
-Natur- und Heimatschutz
 
 6. Abschnitt: Tierversuche
 Art. 17
@@ -337,6 +427,13 @@ Artikel 17.
 
 Kenntnisgewinn dem Tier unverhältnismässige Schmerzen, Leiden oder Schäden
 zufügt oder es in unverhältnismässige Angst versetzt.
+
+7
+
+455
+
+Natur- und Heimatschutz
+
 Art. 20
 
 Durchführung der Versuche
@@ -351,11 +448,130 @@ kann und keine geeigneten Alternativmethoden vorhanden sind.
 3 Der Bundesrat regelt die weiteren Anforderungen an die Durchführung der Ver-
 
 suche.
-6
+Art. 20a23
+
+6a. Abschnitt:24
+Informationssystem im Bereich der Tierversuche
+Art. 20b
+
+Zweck und Inhalt
+
+1 Der Bund betreibt zur Unterstützung der gesetzlichen Aufgaben von Bund und
+
+Kantonen im Bereich der Tierversuche ein Informationssystem.
+2 Das Informationssystem enthält die folgenden Personendaten:
+
+a.
+
+Daten zu administrativen und strafrechtlichen Verfolgungen und Sanktionen;
+
+b.
+
+Daten zu Bewilligungen und zur Überwachung von Tierversuchen;
+
+c.
+
+Daten zu Bewilligungen und zur Überwachung von Versuchstierhaltungen,
+-zuchten und -handlungen;
+
+d.
+
+Daten zu Meldungen von belasteten Tierlinien oder -stämmen;
+
+e.
+
+Daten zur Aus-, Weiter- und Fortbildung;
+
+f.
+
+Daten, die zur Publikation der Tierversuchsstatistik erforderlich sind;
+
+g.
+
+Daten, die zur Anwender- und Systemverwaltung erforderlich sind.
+
+Art. 20c
+
+Zugriffsrechte
+
+1 Die folgenden Personen dürfen im Rahmen ihrer gesetzlichen Aufgaben Personen-
+
+daten, insbesondere besonders schützenswerte Personendaten sowie Persönlichkeitsprofile, bearbeiten und im Abrufverfahren auf diese Daten zugreifen:
+a.
+
+23
+24
+
+8
+
+die Mitarbeiterinnen und Mitarbeiter des Bundesamtes für Veterinärwesen
+(BVET), die Aufgaben im Zusammenhang mit der Oberaufsicht wahrnehmen;
+
+Noch nicht in Kraft.
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
 
 455
 
 Tierschutzgesetz
+
+b.
+
+die Mitarbeiterinnen und Mitarbeiter der kantonalen Bewilligungsbehörden
+in ihrem Zuständigkeitsbereich;
+
+c.
+
+die Mitglieder der kantonalen Kommissionen für Tierversuche in ihrem
+Zuständigkeitsbereich;
+
+d.
+
+die Mitarbeiterinnen und Mitarbeiter der Institute, Laboratorien sowie Versuchstierhaltungen, -zuchten und -handlungen in ihrem Zuständigkeitsbereich.
+
+2 Die Mitarbeiterinnen und Mitarbeiter der kantonalen Bewilligungsbehörden und
+
+die Mitglieder der kantonalen Kommissionen für Tierversuche dürfen im Rahmen
+ihrer gesetzlichen Aufgaben im Abrufverfahren Daten zu Bewilligungsgesuchen und
+-entscheiden aus anderen Kantonen einsehen.
+Art. 20d
+
+Gebühren
+
+Der Bund erhebt für die Benützung des Informationssystems durch die Kantone
+Gebühren. Der Bundesrat setzt die Gebühren fest.
+Art. 20e
+
+Ergänzende Regelungen
+
+Der Bundesrat regelt:
+a.
+
+die Zusammenarbeit mit den Kantonen;
+
+b.
+
+den Datenkatalog;
+
+c.
+
+die Verantwortlichkeiten für die Datenbearbeitung;
+
+d.
+
+die Zugriffsrechte, namentlich den Umfang der Zugriffe im Abrufverfahren;
+
+e.
+
+die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen organisatorischen und technischen Massnahmen, namentlich die Voraussetzungen für die Zugriffserteilung;
+
+f.
+
+die Archivierung;
+
+g.
+
+die Aufbewahrungs- und die Löschungsfrist.
 
 7. Abschnitt: Schlachten von Tieren
 Art. 21
@@ -369,6 +585,12 @@ stellen.
 4 Er regelt nach Anhörung der Branchenorganisationen die Anforderungen an die
 
 Aus- und Weiterbildung des Schlachthofpersonals.
+
+9
+
+455
+
+Natur- und Heimatschutz
 
 3. Kapitel: Forschung
 Art. 22
@@ -402,15 +624,13 @@ die aus anderen Gründen unfähig sind, Tiere zu halten oder zu züchten.
 2 Ein solches von einem Kanton ausgesprochenes Verbot ist in der ganzen Schweiz
 
 gültig.
-3 Die zuständige Bundesbehörde führt ein Verzeichnis der ausgesprochenen Ver-
+3 Das BVET führt ein Verzeichnis der ausgesprochenen Verbote. Dieses kann von
 
-bote. Dieses kann von den kantonalen Behörden, die für das Aussprechen der Verbote zuständig sind, eingesehen werden, wenn der Verdacht besteht, dass zugezogene Personen Tierhaltevorschriften dieses Gesetzes verletzen.
-7
+den kantonalen Fachstellen nach Artikel 33 zur Erfüllung ihrer gesetzlichen Aufgaben eingesehen werden.25
+4 Der Bundesrat kann völkerrechtliche Verträge über den gegenseitigen Austausch
 
-455
-
-Natur- und Heimatschutz
-
+von Informationen über ausgesprochene Verbote abschliessen. Er kann vorsehen,
+dass im Ausland ausgesprochene Verbote in der Schweiz anwendbar sind.26
 Art. 24
 
 Behördliches Einschreiten
@@ -419,32 +639,48 @@ Behördliches Einschreiten
 
 gungen gehalten werden, so schreitet die zuständige Behörde unverzüglich ein. Sie
 kann die Tiere vorsorglich beschlagnahmen und auf Kosten der Halterin oder des
+
+25
+26
+
+10
+
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+
+455
+
+Tierschutzgesetz
+
 Halters an einem geeigneten Ort unterbringen; wenn nötig lässt sie die Tiere verkaufen oder töten. Sie kann dafür die Hilfe der Polizeiorgane in Anspruch nehmen.
 2 Ein Verwertungserlös fällt nach Abzug der Verfahrenskosten der Halterin oder
 
 dem Halter zu.
-3 Werden strafbare vorsätzliche Verstösse gegen die Vorschriften dieses Gesetzes
+3 Werden strafbare Verstösse gegen die Vorschriften dieses Gesetzes festgestellt, so
 
-festgestellt, so erstatten die für den Vollzug von Tierschutzvorschriften zuständigen
-Behörden Strafanzeige.
-Art. 25
+erstatten die für den Vollzug zuständigen Behörden Strafanzeige.27
+4 In leichten Fällen können die für den Vollzug zuständigen Behörden auf eine
+
+Strafanzeige verzichten.28
+Art. 2529
 
 Behördenbeschwerde
 
-1 Gegen Verfügungen der kantonalen Behörden betreffend Tierversuche stehen der
+1 Gegen Verfügungen der kantonalen Behörden betreffend Tierversuche stehen dem
 
-zuständigen Bundesbehörde die Rechtsmittel des kantonalen und des eidgenössischen Rechts zu.
-2 Die kantonalen Behörden eröffnen ihre Entscheide sofort der zuständigen Bundes-
+BVET die Rechtsmittel des kantonalen und des eidgenössischen Rechts zu.
+2 Die kantonalen Behörden eröffnen ihre Entscheide sofort dem BVET.
 
-behörde.
-
-5. Kapitel: Strafbestimmungen9
+5. Kapitel: Strafbestimmungen
 Art. 26
 
 Tierquälerei
 
-1 Mit Gefängnis oder mit Busse wird bestraft, wer vorsätzlich:
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätz-
 
+lich:30
 a.
 
 ein Tier misshandelt, vernachlässigt, es unnötig überanstrengt oder dessen
@@ -469,43 +705,54 @@ e.
 ein im Haus oder im Betrieb gehaltenes Tier aussetzt oder zurücklässt in der
 Absicht, sich seiner zu entledigen.
 
-2 Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Haft oder Busse bis
+2 Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Geldstrafe bis zu 180
 
-zu 20 000 Franken.
+Tagessätzen.31
+27
+28
+29
+30
+31
 
-9
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
 
-8
-
-Die angedrohten Strafen sind in Anwendung von Art. 333 Abs. 2–5 des Strafgesetzbuches
-(SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu
-interpretieren.
+11
 
 455
 
-Tierschutzgesetz
+Natur- und Heimatschutz
 
-Art. 27
+Art. 2732
 
-Widerhandlungen im internationalen Handel
+Widerhandlungen im Verkehr mit Tieren und Tierprodukten
 
-1 Mit Gefängnis oder mit Busse wird bestraft, wer Tiere oder tierische Erzeugnisse
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer Tiere oder
 
-nach den Anhängen I–III des Übereinkommens vom 3. März 197310 über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen entgegen
-dem Übereinkommen vorsätzlich ein- oder ausführt, durch das Land befördert oder
-in Besitz nimmt. Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Haft
-oder Busse bis zu 20 000 Franken.
-2 Mit Haft oder mit Busse bis zu 20 000 Franken wird bestraft, wer Vorschriften
+Tierprodukte nach den Anhängen I–III des Übereinkommens vom 3. März 197333
+über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und
+Pflanzen entgegen dem Übereinkommen vorsätzlich ein-, durch- oder ausführt oder
+in Besitz nimmt. Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe
+Geldstrafe bis zu 180 Tagessätzen.
+2 Mit Busse bis zu 20 000 Franken wird bestraft, wer im Verkehr mit Tieren und
 
-über den internationalen Handel (Art. 14) vorsätzlich verletzt. Versuch, Gehilfenschaft und Anstiftung sind strafbar. Handelt die Täterin oder der Täter fahrlässig, so
-ist die Strafe Busse bis zu 20 000 Franken.
+Tierprodukten Bedingungen, Einschränkungen oder Verbote nach Artikel 14 vorsätzlich missachtet. Versuch, Gehilfenschaft und Anstiftung sind strafbar. Handelt
+die Täterin oder der Täter fahrlässig, so ist die Strafe Busse.
 Art. 28
 
 Übrige Widerhandlungen
 
-1 Mit Haft oder mit Busse wird bestraft, sofern nicht Artikel 26 anwendbar ist, wer
+1 Mit Busse bis zu 20 000 Franken wird bestraft, sofern nicht Artikel 26 anwendbar
 
-vorsätzlich:
+ist, wer vorsätzlich:34
 a.
 
 die Vorschriften über die Tierhaltung missachtet;
@@ -533,15 +780,42 @@ Tiere vorschriftswidrig schlachtet;
 
 g.
 
-andere durch das Gesetz oder die Verordnung verbotene Handlungen an Tieren vornimmt.
+andere durch das Gesetz oder die Verordnung verbotene Handlungen an Tieren vornimmt;
 
+h.35 vorschriftswidrig gewerbsmässig mit Tieren handelt;
+i.36 vorschriftswidrig lebende Tiere zur Werbung verwendet.
 2 Versuch, Gehilfenschaft und Anstiftung sind strafbar. Handelt die Täterin oder der
 
-Täter fahrlässig, so ist die Strafe Haft oder Busse bis zu 20 000 Franken.
-3 Mit
+Täter fahrlässig, so ist die Strafe Busse.37
 
-Busse wird bestraft, wer durch Unterlassung oder in anderer Weise dem
-Gesetz, den darauf beruhenden Vorschriften oder einer unter Hinweis auf die Strafandrohung dieses Artikels eröffneten Verfügung vorsätzlich oder fahrlässig zuwiderhandelt.
+32
+33
+34
+35
+36
+37
+
+12
+
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+SR 0.453
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+
+455
+
+Tierschutzgesetz
+
+3 Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig gegen eine Ausführungs-
+
+vorschrift, deren Missachtung für strafbar erklärt worden ist, oder eine unter Hinweis auf die Strafandrohung dieses Artikels an ihn gerichtete Verfügung verstösst.38
 Art. 29
 
 Verjährung
@@ -552,37 +826,58 @@ Art. 30
 
 Juristische Personen und Handelsgesellschaften
 
-Artikel 6 des Bundesgesetzes vom 22. März 197411 über das Verwaltungsstrafrecht
+Artikel 6 des Bundesgesetzes vom 22. März 197439 über das Verwaltungsstrafrecht
 ist anwendbar.
-10
-11
+Art. 3140
 
-SR 0.453
+Strafverfolgung
+
+1 Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
+2 Das BVET verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 1. Es
+
+verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die bei der Ein-,
+Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das
+Zollgesetz vom 18. März 200541 oder das Mehrwertsteuergesetz vom 12. Juni
+200942 vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+3 Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb
+
+der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das
+Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009
+vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+4 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine
+
+durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 9. Oktober 199243, das Tierseuchengesetz vom 1. Juli 196644,
+das Jagdgesetz vom 20. Juni 198645 oder das Bundesgesetz vom 21. Juni 199146
+über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte
+Strafe angewendet; diese kann angemessen erhöht werden.
+
+38
+39
+40
+41
+42
+43
+44
+45
+46
+
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
 SR 313.0
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+SR 631.0
+SR 641.20
+SR 817.0
+SR 916.40
+SR 922.0
+SR 923.0
 
-9
+13
 
 455
 
 Natur- und Heimatschutz
-
-Art. 31
-
-Strafverfolgung
-
-1 Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone. …12
-2 Die zuständige Bundesbehörde untersucht und beurteilt Widerhandlungen nach
-
-Artikel 27. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom
-18. März 200513 vor, so führt die Eidgenössische Zollverwaltung die Untersuchung
-durch und trifft den Strafbescheid.
-3 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die
-
-Bundesbehörde zu verfolgende Widerhandlung gegen das Zollgesetz vom 18. März
-2005, das Lebensmittelgesetz vom 9. Oktober 199214, das Tierseuchengesetz vom
-1. Juli 196615, das Jagdgesetz vom 20. Juni 198616 oder das Bundesgesetz vom
-21. Juni 199117 über die Fischerei dar, so wird die für die schwerste Widerhandlung
-verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
 
 6. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
@@ -590,51 +885,76 @@ Art. 32
 
 Vollzug durch Bund und Kantone
 
-1 Der Bundesrat erlässt die Vollzugsvorschriften. Er kann die zuständige Bundes-
+1 Der Bundesrat erlässt die Vollzugsvorschriften. Er kann das BVET ermächtigen,
 
-behörde ermächtigen, Ausführungsvorschriften technischer Art zu erlassen.
+Ausführungsvorschriften technischer Art zu erlassen.47
 2 Der Vollzug obliegt den Kantonen, sofern das Gesetz nichts anderes vorsieht. Sie
 
 können den Vollzug regionalisieren.
+2bis Der Bundesrat kann die Kantone verpflichten, den Bund über Vollzugsmass-
+
+nahmen und über Kontroll- und Untersuchungsergebnisse zu informieren.48
 3 Der Bundesrat bestimmt, in welchem Umfang die Tierhaltungen kontrolliert wer-
 
 den müssen, und wie die Durchführung der Tierversuche überwacht werden muss.
 Die Kontrolle der Tierhaltungsbetriebe und die entsprechenden Datenerhebungen
 müssen mit den Kontrollen koordiniert werden, welche in der Gesetzgebung über
 Landwirtschaft, Tierseuchen und Lebensmittel verlangt werden.
-4 Der Bundesrat regelt die Aus- und Weiterbildung der Vollzugsbehörden.
-5 Der
+4 Der Bundesrat regelt die Aus- und Weiterbildung der Personen, die Funktionen
 
-Vollzug an der Zollgrenze, die Durchführung des Bewilligungsverfahrens
-nach Artikel 7 Absatz 2 und die Überwachung des internationalen Handels mit
-Tieren und Tierprodukten sind Sache des Bundes.
+beim Vollzug dieses Gesetzes wahrnehmen.49
+5 Die Durchführung des Bewilligungsverfahrens nach Artikel 7 Absatz 2, die Über-
+
+wachung der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen sowie die Überwachung des Verkehrs mit Tieren und
+Pflanzen geschützter Arten nach dem Übereinkommen vom 3. März 197350 über den
+internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen sind
+Sache des Bundes.51
+Art. 32a52
+
+Internationale Zusammenarbeit
+
+Der Bundesrat kann völkerrechtliche Verträge abschliessen über die Ausbildung, die
+Durchführung von Kontrollen und den Informationsaustausch im Bereich des Tierschutzes.
+
+47
+48
+49
+50
+51
+52
+
+14
+
+Fassung des zweiten Satzes gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan.
+2013 (AS 2012 6279; BBl 2011 7055).
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+SR 0.453
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+
+455
+
+Tierschutzgesetz
+
+Art. 32b53
+
+Einsprache
+
+1 Verfügungen des BVET können mit Einsprache angefochten werden.
+2 Der Einsprache kann die aufschiebende Wirkung entzogen werden.
+3 Die Einsprachefrist beträgt 10 Tage.
+
 Art. 33
 
 Kantonale Fachstelle
 
 Die Kantone errichten je eine Fachstelle unter der Verantwortung der Kantonstierärztin oder des Kantonstierarztes, die geeignet ist, den Vollzug dieses Gesetzes und
 der gestützt darauf erlassenen Vorschriften sicherzustellen.
-12
-13
-14
-15
-16
-17
-
-10
-
-Aufgehoben durch Anhang Ziff. II 12 des Strafbehördenorganisationsgesetzes vom
-19. März 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-SR 631.0
-SR 817.0
-SR 916.40
-SR 922.0
-SR 923.0
-
-455
-
-Tierschutzgesetz
-
 Art. 34
 
 Kantonale Kommission für Tierversuche
@@ -652,18 +972,46 @@ Eidgenössische Kommission für Tierversuche
 
 1 Der Bundesrat bestellt eine aus Fachleuten zusammengesetzte Kommission für
 
-Tierversuche, welche die zuständige Bundesbehörde berät und den Kantonen für
-Grundsatzfragen und für umstrittene Fälle zur Verfügung steht.
+Tierversuche. Diese berät das BVET und steht den Kantonen für Grundsatzfragen
+und für umstrittene Fälle zur Verfügung.54
 2 Die Eidgenössische Kommission für Tierversuche arbeitet mit der Eidgenössischen
 
 Ethikkommission für die Biotechnologie im Ausserhumanbereich zusammen.
+Art. 35a55
+
+Prüfungskommissionen
+
+1 Der Bundesrat kann Prüfungskommissionen ernennen, die Prüfungen durchführen
+
+von Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.
+2 Die Prüfungskommissionen eröffnen die Prüfungsergebnisse in Form einer Verfü-
+
+gung.
+3 Der Bundesrat kann die Durchführung von Prüfungen an die Kantone delegieren.
+
+53
+54
+55
+
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+
+15
+
+455
+
+Natur- und Heimatschutz
+
 Art. 36
 
 Tierversuchsstatistik
 
-Die zuständige Bundesbehörde veröffentlicht jährlich eine Statistik über sämtliche in
-der Schweiz durchgeführten Tierversuche. Sie informiert die Öffentlichkeit über
-Fragen betreffend Tierversuche und über gentechnische Veränderungen an Tieren.
+Das BVET veröffentlicht jährlich eine Statistik über sämtliche in der Schweiz
+durchgeführten Tierversuche.56 Sie informiert die Öffentlichkeit über Fragen betreffend Tierversuche und über gentechnische Veränderungen an Tieren.
 Art. 37
 
 Zielvereinbarung
@@ -694,25 +1042,23 @@ Zutrittsrecht
 Die mit dem Vollzug dieses Gesetzes beauftragten Behörden haben Zutritt zu den
 Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren; dabei haben sie die
 Eigenschaft der Organe der gerichtlichen Polizei.
-
-11
-
-455
-
-Natur- und Heimatschutz
-
 Art. 40
 
 Oberaufsicht des Bundes
 
 Die Oberaufsicht des Bundes über den Vollzug dieses Gesetzes durch die Kantone
-obliegt dem Eidgenössischen Volkswirtschaftsdepartement.
+obliegt dem Eidgenössischen Departement des Innern57.
 Art. 41
 
 Gebühren
 
 1 Sofern das Gesetz nichts anderes bestimmt, ist sein Vollzug gebührenfrei.
 2 Die Kantone sind ermächtigt, Gebühren zu erheben für:
+
+56
+57
+
+16
 
 a.
 
@@ -721,6 +1067,15 @@ Bewilligungen und Verfügungen;
 b.
 
 Kontrollen, die zu Beanstandungen geführt haben;
+
+Fassung gemäss Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+Ausdruck gemäss Ziff. I 14 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+455
+
+Tierschutzgesetz
 
 c.
 
@@ -736,9 +1091,9 @@ Kantonale Vorschriften
 1 Soweit dieses Gesetz zu seiner Ausführung der Ergänzung durch kantonales Recht
 
 bedarf, sind die Kantone verpflichtet, die entsprechenden Vorschriften aufzustellen.
-2 Die Kantone bringen die Ausführungsvorschriften dem Eidgenössischen Volks-
+2 Die Kantone bringen die Ausführungsvorschriften dem Eidgenössischen Departe-
 
-wirtschaftsdepartement zur Kenntnis.
+ment des Innern zur Kenntnis.
 
 2. Abschnitt:
 Aufhebung bisherigen Rechts und Übergangsbestimmungen
@@ -746,7 +1101,7 @@ Art. 43
 
 Aufhebung bisherigen Rechts
 
-Das Tierschutzgesetz vom 9. März 197818 wird aufgehoben.
+Das Tierschutzgesetz vom 9. März 197858 wird aufgehoben.
 Art. 44
 
 Übergangsbestimmung zu Art. 16
@@ -758,41 +1113,111 @@ Art. 45
 
 Übergangsbestimmung zum Rechtsschutz
 
-Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 200519 wird der
+Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 200559 wird der
 Rechtsschutz in Ergänzung zu den allgemeinen Bestimmungen über die Bundesrechtspflege wie folgt geregelt: Die Rekurskommission EVD beurteilt Beschwerden
-gegen Verfügungen des Bundesamtes für Veterinärwesen.
-18
-19
+gegen Verfügungen des BVET.
+Art. 45a60
 
-12
+Koordinationsbestimmung
+
+Unabhängig davon, ob das Bundesgesetz vom 16. März 201261 über den Verkehr
+mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom
+15. Juni 2012 des TSchG zuerst in Kraft tritt, werden die Artikel 27 Absatz 1, 31
+sowie 32 Absatz 5 TSchG mit Inkrafttreten des später in Kraft tretenden Gesetzes
+sowie bei gleichzeitigem Inkrafttreten wie folgt geändert:
+
+58
+59
+60
+61
 
 [AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
 2006 2197 Anhang Ziff. 45]
 SR 173.32. Dieses Gesetz ist am 1. Jan. 2007 in Kraft getreten.
+Eingefügt durch Ziff. I des BG vom 15. Juni 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6279; BBl 2011 7055).
+BBl 2012 3465
+
+17
+
+455
+
+Natur- und Heimatschutz
+
+Art. 27 Abs. 1
+Aufgehoben
+Art. 31
+
+Strafverfolgung
+
+1 Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
+2 Das BVET verfolgt und beurteilt Widerhandlungen nach Artikel 27 Absatz 2, die
+
+bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung
+gegen das Zollgesetz vom 18. März 200562 oder das Mehrwertsteuergesetz vom
+12. Juni 200963 vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die
+Widerhandlungen.
+3 Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb
+
+der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das
+Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009
+vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+4 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine
+durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 201264 über den Verkehr mit Tieren und Pflanzen geschützter
+Arten, das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni
+2009, das Lebensmittelgesetz vom 9. Oktober 199265, das Tierseuchengesetz vom
+1. Juli 196666, das Jagdgesetz vom 20. Juni 198667 oder das Bundesgesetz vom
+21. Juni 199168 über die Fischerei dar, so wird die für die schwerste Widerhandlung
+angedrohte Strafe angewendet; diese kann angemessen erhöht werden.
+
+Art. 32 Abs. 5
+5 Die Durchführung des Bewilligungsverfahrens nach Artikel 7 Absatz 2 und die
+
+Überwachung der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten an den
+zugelassenen Grenzkontrollstellen sind Sache des Bundes.
+
+3. Abschnitt: Referendum und Inkrafttreten
+Art. 46
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+
+62
+63
+64
+65
+66
+67
+68
+
+18
+
+SR 631.0
+SR 641.20
+BBl 2012 3465
+SR 817.0
+SR 916.40
+SR 922.0
+SR 923.0
 
 Tierschutzgesetz
 
 455
 
-3. Abschnitt: Referendum und Inkrafttreten
-Art. 46
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Es wird im Bundesblatt veröffentlicht, erst wenn die Volksinitiative «für einen
-zeitgemässen Tierschutz (Tierschutz-Ja!)» zurückgezogen oder abgelehnt wird20.
+zeitgemässen Tierschutz (Tierschutz-Ja!)» zurückgezogen oder abgelehnt wird69.
 3 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. September 200821
+Datum des Inkrafttretens: 1. September 200870
 
-20
-21
+69
+70
 
 Die Volksinitiative wurde zurückgezogen (siehe BBl 2006 355).
 BRB vom 23. April 2008
 
-13
+19
 
 455
 
-14
+20
 
 Natur- und Heimatschutz
