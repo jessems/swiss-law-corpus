@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.155.1"
 title: "Vollzugsverordnung zur Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132708/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/132710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23641"
 format: "pdf"
 ---
@@ -16,7 +16,9 @@ VVO zur Taxordnung des Universitätsspitals Zürich
 Vollzugsverordnung
 zur Taxordnung des Universitätsspitals Zürich
 (vom 28. Oktober 2011)1
-Die Spitaldirektion beschliesst:
+Die Spitaldirektion,
+gestützt auf § 29 der Taxordnung USZ vom 25. März 20092,5
+beschliesst:
 
 A. Allgemeine Bestimmungen
 a.
@@ -35,7 +37,7 @@ wenn eine Patientin oder ein Patient stirbt.
 2 Alle übrigen Behandlungen gelten als ambulante Behandlungen.
 
 § 2. Weitere Leistungen, soweit sie nicht bereits durch die Grund- Sondertaxe bzw. die Entschädigung für die Basisleistung abgegolten sind, wer- leistungen
-den gemäss § 9 der Taxordnung USZ2 wie folgt verrechnet:
+den gemäss § 9 der Taxordnung USZ2 wie folgt verrechnet:5
 Leistung:
 
 Taxe:
@@ -54,29 +56,29 @@ sowie von der Patientin oder vom Patienten
 gewünschte Arzneimittel, die nicht im
 Zusammenhang mit der Spitalbehandlung
 stehen
-3. Fremdtransport
-4. Transport und Transportbegleitung, soweit nicht
-bereits durch die Grundtaxe bzw. die Entschädigung für die Basisleistung abgegolten
-5.a Versäumte, unentschuldigte ambulante
-Konsultationen
+3.a Fremdtransport
+3.b Repatriierung ins Ausland
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 Einstandspreis, zuzüglich
 20%
 
 Rechnungsbetrag
-Fr. 60 pro Person
-und Stunde
-Fr. 80, zuzüglich Kosten
-von Substanzen, die nicht
-mehr verwendet werden
-können
+nach Aufwand
+
 1
 
 813.155.1
 
 VVO zur Taxordnung des Universitätsspitals Zürich
+
+4.
+
+Transportbegleitung, soweit nicht bereits
+durch die Grundtaxe bzw. die Entschädigung für die Basisleistung abgegolten
+5.a Versäumte, unentschuldigte ambulante
+Konsultationen
 
 5.b Versäumte, unentschuldigte ambulante
 Konsultationen Gruppensitzungen
@@ -94,14 +96,17 @@ in der Pauschale enthalten
 a. Kosten für Telekommunikationsdienstleistungen, wie Telefon/Internet
 b. Todesfallkosten
 c. Abklärung der Garantieverhältnisse,
-Übersetzungen, Dolmetscherleistungen,
-Ermitteln von Nachbetreuungsplätzen usw.
-d. Instandstellung von Einrichtungen
-e. Begleitung der Patientin oder des Patienten
-an den Wohnort, zu Ämtern oder dergleichen
+USZ-intern erbrachte Dolmetscherleistungen und Übersetzungen, Ermitteln
+von Nachbetreuungsplätzen usw.
 
 2
 
+Fr. 100 pro Person
+und Stunde
+Fr. 80, zuzüglich Kosten
+von Substanzen, die nicht
+mehr verwendet werden
+können
 Fr. 40
 nach Analysenliste:
 Fr. 60
@@ -130,30 +135,32 @@ Fr. 0.60 plus Gebühren
 nach Aufwand
 Fr. 100 pro Stunde
 
-Rechnungsbetrag
-Fr. 60 pro Person
-und Stunde
-
 813.155.1
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
+d. USZ-extern erbrachte Dolmetscherleistungen
+und Übersetzungen
+e. Instandstellung von Einrichtungen
+f. Begleitung der Patientin oder des Patienten
+an den Wohnort, zu Ämtern oder dergleichen
 12. Geburtsvorbereitungskurse
-a. Atmen, Bewegen, Entspannen (8 × 75 Min.)
+a. Yoga in der Schwangerschaft (8 × 75 Min.)
 b. Geburtsvorbereitung Paare (4 × 2 Std.)
-c. Geburtsvorbereitung Wochenende (11 Std.)
+c. Geburtsvorbereitung in deutscher Sprache
+am Wochenende (10 Std.)
 d. Geburtsvorbereitung im Wasser für Frauen
-(6 × 70 Min.)
-e. Geburtsvorbereitung im Wasser für Paare
-(6 × 70 Min.)
-f. Neugeborenen-Pflege einzeln (3 Std.)
-g. Neugeborenen-Pflege Paare (3 Std.)
-h. Rückbildung (8 × 75 Min.)
-i. Wassergewöhnung (10 × 30 Min.)
-k. Geburtsvorbereitung Wochenende in Englisch
+(6 × 80 Min.)
+e. Neugeborenen-Pflege einzeln (3 Std.)
+f. Neugeborenen-Pflege Paare (3 Std.)
+g. Rückbildung (8 × 75 Min.)
+h. Geburtsvorbereitung Wochenende in Englisch
 einzeln (11 Std.)
-l. Geburtsvorbereitung Wochenende in Englisch
+i. Geburtsvorbereitung Wochenende in Englisch
 Paare (11 Std.)
+j. Geburtsvorbereitung bei geplantem Kaiserschnitt (2 × 3 Std.)
+Einzeln
+Paare
 13. Kosmetische Behandlungen
 14. Weitere Leistungen, z. B. Psychologen
 15. Sitzwache
@@ -165,18 +172,23 @@ sind
 mit der stationären Behandlung abgegeben
 werden
 
+nach Aufwand
+Rechnungsbetrag
+Fr. 100 pro Person
+und Stunde
 pro Kurs in Franken
 220
 300
 420
 180
-320
 100
 140
 220
-260
 230
 420
+
+150
+280
 Rechnungsbetrag
 Fr. 100 pro Stunde
 Fr. 60 pro Stunde
@@ -189,21 +201,22 @@ der Originalpackung
 
 § 3. Schulunterricht wird den Schulgemeinden zu den Ansätzen Schulunterricht
 der Bildungsdirektion verrechnet.
-§ 4. Im Rechnungsverkehr zwischen Zahlungspflichtigen und dem Kleinbeträge
-Spital können Saldobeträge bis zu Fr. 20 ausgebucht werden. Beträge
+§ 4.5 Im Rechnungsverkehr zwischen Zahlungspflichtigen und dem Kleinbeträge
+Spital können Saldobeträge bis zu Fr. 50 ausgebucht werden. Beträge
 zugunsten des Zahlungspflichtigen können beim Spital abgeholt werden.
-§ 5. Schuldet eine Patientin oder ein Patient dem Spital Taxen, Ablehnung von
-Patientinnen
-wird sie oder er nicht aufgenommen, ausgenommen in Notfällen.
-oder Patienten
-
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 3
 
 813.155.1
+Ablehnung von
+Patientinnen
+oder Patienten
 
 VVO zur Taxordnung des Universitätsspitals Zürich
+
+§ 5. Schuldet eine Patientin oder ein Patient dem Spital Taxen,
+wird sie oder er nicht aufgenommen, ausgenommen in Notfällen.
 
 B. Ambulante Behandlungen
 Ambulant Basis
@@ -229,7 +242,7 @@ Chirurgie
 und weitere
 Leistungen
 
-§ 8. 1 In der Kategorie ambulant Basis werden für folgende Eingriffe nachstehende Fallpauschalen verrechnet (in Franken):
+§ 8. 1 In der Kategorie ambulant Basis werden für folgende Eingriffe und Leistungen nachstehende Fallpauschalen/Pauschalen verrechnet (in Franken):5
 a. Face Lift partiell
 
 4 500
@@ -260,37 +273,37 @@ e. Laparoskopische Sterilisation
 
 f.
 
-3 200
-2 900
-
 Eigenfettunterspritzung
 Celulite Single Procedure Set
+
+3 200
+2 900
 
 g. Botulinumtoxin Behandlungen
 Stirne
 Stirne und Augen
 einzelne kleine Region
 Hyperhidrosetherapie Achseln
-Hyperhidrosetherapie Hände und Füsse
-Filler
-Bei Kombination mehrerer Botulinumtoxinbehandlungen Preisreduktion
-
-4
 
 400
 450
 150
 700
-1 200
-450
-100
+
+4
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
+Hyperhidrosetherapie Hände und Füsse
+Filler
+Bei Kombination mehrerer Botulinumtoxinbehandlungen Preisreduktion
 h. Xanthelasmen Entfernung einseitig
 Xanthelasmen Entfernung beidseitig
 
 813.155.1
+1 200
+450
+100
 300
 500
 
@@ -310,10 +323,12 @@ k. Vaso Vasostomie
 
 6 500
 
-l.
-
-Hodenbiopsie
+l. Hodenbiopsie
 1 500
+m. PraenaTest®
+1 500
+n. Excor Mobile Gerätewechsel
+7 000
 2 Für die Kombination mehrerer Eingriffe werden deren Taxen wie
 folgt verrechnet:
 a. Kombination mehrerer ästhetischer Eingriffe
@@ -341,21 +356,24 @@ jeweiligen Fallschwere pro stationäre Behandlung ermittelten Wert
 multipliziert und ergibt den Rechnungsbetrag aus der Grundtaxe.
 2 Bei Leistungen nach § 13 dieser Verordnung berechnet sich die
 Grundtaxe ausschliesslich nach den dort genannten Ansätzen.
-§ 10. Besondere diagnostische oder therapeutische Leistungen, die Zusätzlich
-im Bereich der obligatorischen Krankenpflegeversicherung im Sinne verrechenbare
-von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung3 Grundleistungen
-nicht oder teilweise nicht in den allgemeinen Pauschalen enthalten
-sind (z.B. im SwissDRG Tarif unbewertete Transplantationsleistungen,
-Psychiatriepflege), werden gesondert in Rechnung gestellt.
 
-1. 1. 12 - 75
+1. 4. 13 - 80
 
 5
 
 813.155.1
+Zusätzlich
+verrechenbare
+Grundleistungen
 
 VVO zur Taxordnung des Universitätsspitals Zürich
 
+§ 10. Besondere diagnostische oder therapeutische Leistungen, die
+im Bereich der obligatorischen Krankenpflegeversicherung im Sinne
+von Art. 49 Abs. 2 des Bundesgesetzes über die Krankenversicherung3
+nicht oder teilweise nicht in den allgemeinen Pauschalen enthalten
+sind (z. B. im SwissDRG Tarif unbewertete Transplantationsleistungen,
+Psychiatriepflege), werden gesondert in Rechnung gestellt.
 § 11. Die Spital-Baserate beträgt (in Franken pro Fall):
 
 Spital-Baserate
@@ -411,8 +429,7 @@ Patienten
 a. Im SwissDRG Tarif unbewertete Transplantationsleistungen werden
 nach den Ansätzen (Gesamtkosten) gemäss den gesamtschweizerisch geltenden Verträgen über die Fallabwicklung und Abgeltung
 von nicht durch SwissDRG geregelten Leistungen im Zusammenhang mit der Transplantation von Soliden Organen und hämatopoietischen Stammzellen abgegolten,
-b. weitere Eingriffe gemäss nachstehenden Fallpreispauschalen (in
-Franken):
+b.5 weitere Eingriffe, Leistungen und Implantate gemäss nachstehenden Fallpreispauschalen (in Franken):
 1. Face Lift partiell
 4 500
 2. Rhinoplastik (einfach)
@@ -423,9 +440,9 @@ Franken):
 2 200
 5. Mammareduktionsplastik (beidseits)
 9 200
-6. Mammaaugmentationsplastik, Mammadeformität
+6. Mammaaugmentationsplastik*, Mammadeformität*
 6 200
-7. Mammaimplantatewechsel
+7. Mammaimplantatewechsel*
 4 400
 8. Abdominoplastik
 9 200
@@ -433,6 +450,13 @@ Franken):
 5 000
 10. Face Lift Total
 9 900
+
+6
+
+VVO zur Taxordnung des Universitätsspitals Zürich
+
+813.155.1
+
 11. Rhinoplastik
 7 800
 12. Liposuction eine Region
@@ -445,12 +469,6 @@ Franken):
 5 800
 16. Oberschenkellift (beidseitig)
 9 900
-6
-
-VVO zur Taxordnung des Universitätsspitals Zürich
-
-813.155.1
-
 17. Narben-/Weichteilkorrektur klein
 3 200
 18. Narben-/Weichteilkorrektur mittel
@@ -483,20 +501,44 @@ Laparoskopieeingriffen oder bei Kaiserschnitt)
 1 000
 O-Arm/Iso-C pro weitere Region
 200
-2 Für die Durchführung eines einseitigen Eingriffs bei einer Pauschale, die beide Seiten umfasst, werden 75% der Pauschale verrechnet.
-3 Für die Kombination mehrerer Eingriffe und für die Korrektur
+32. Mitra Clip (pro Clip)
+37 000
+33. Excor Mobile Gerätewechsel
+7 000
+34. PraenaTest®
+1 500
+35. Einlage Spirale während geplantem Eingriff**
+30
+36. Einlage Implanon während geplantem Eingriff**
+50
+2 Bei Eingriffen gemäss § 13 lit. b mit Implantaten werden diese
+separat verrechnet.4
+* Brustimplantat (pro Implantat)
+900
+** Verrechnung von Spirale oder
+Implanon zusätzlich
+Preis je nach Modell
+3 Für die Durchführung eines einseitigen Eingriffs bei einer Pauschale, die beide Seiten umfasst, werden 75% der Pauschale verrechnet.
+4 Für die Kombination mehrerer Eingriffe und für die Korrektur
 ästhetischer Operationen richten sich die Preise nach § 8 Abs. 2 und 3
 dieser Verordnung.
-§ 14. 1 Die Zusatztaxen nach § 14 der Taxordnung USZ betragen Zusatztaxe
+1. 4. 13 - 80
+
+7
+
+813.155.1
+Zusatztaxe
+
+VVO zur Taxordnung des Universitätsspitals Zürich
+
+§ 14. 1 Die Zusatztaxen nach § 14 der Taxordnung USZ betragen
 (in Franken pro Tag):
-Zürcherische
+Zürcherische Schweizerische
 Patientinnen
+Patientinnen
+und
 und
 Patienten
-
-Schweizerische
-Patientinnen
-und
 Patienten
 
 Ausländische
@@ -514,15 +556,6 @@ Privatabteilung
 1070
 2 Wenn der Patient / die Patientin auf der Intensiv-Verbrennungsoder Sterilpflegestation liegt, wird während dieser Zeit die Zusatztaxe
 nicht verrechnet.
-
-1. 1. 12 - 75
-
-7
-
-813.155.1
-
-VVO zur Taxordnung des Universitätsspitals Zürich
-
 Verlegung
 
 § 15. Bei einer Überweisung in ein anderes Spital und bei einer
@@ -550,6 +583,10 @@ Inkrafttreten
 OS 66, 945; Begründung siehe ABl 2011, 3203.
 LS 813.155.
 3 SR 832.10.
+4 Eingefügt durch B vom 12. Dezember 2012 (OS 68, 76; ABl 2012-12-21). In
+Kraft seit 1. Januar 2013.
+5 Fassung gemäss B vom 12. Dezember 2012 (OS 68, 76; ABl 2012-12-21). In
+Kraft seit 1. Januar 2013.
 2
 
 8
