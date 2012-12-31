@@ -4,316 +4,173 @@ sr: "935.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/642"
 title: "Legge federale del 20 giugno 2003 sulla promozione del settore alberghiero"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/642/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-642-20070101-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/642/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2003-642-20130101-it-xml-5.xml"
+format: "akn"
 ---
 
-Legge federale
-sulla promozione del settore alberghiero
-
 935.12
 
-del 20 giugno 2003 (Stato 13 giugno 2006)
+Legge federale<br>sulla promozione del settore alberghiero
+
+del 20 giugno 2003 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 75 e 103 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 20 settembre 20022,
+
+visti gli articoli 75 e 103 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 20 settembre 2002[^2],
+
 decreta:
-Art. 1
 
-Principio
+###### Art. 1 Principio
 
-1 La Confederazione promuove la concessione di crediti al settore alberghiero con lo
+<sup>1</sup> La Confederazione promuove la concessione di crediti al settore alberghiero con lo scopo di mantenerne e migliorarne la competitività e la continuità.
 
-scopo di mantenerne e migliorarne la competitività e la continuità.
-2 A tale scopo, essa sostiene l’attività della Società svizzera di credito alberghiero
+<sup>2</sup> A tale scopo, essa sostiene l’attività della Società svizzera di credito alberghiero (Società) con sede a Zurigo.
 
-(Società) con sede a Zurigo.
-Art. 2
+###### Art. 2 Forma giuridica della Società
 
-Forma giuridica della Società
+La Società è una società cooperativa di diritto pubblico ai sensi dell’articolo 829 del Codice delle obbligazioni[^3].
 
-La Società è una società cooperativa di diritto pubblico ai sensi dell’articolo 829 del
-Codice delle obbligazioni3.
-Art. 3
+###### Art. 3 Compiti della Società
 
-Compiti della Società
+<sup>1</sup> La Società concede mutui secondo le disposizioni della presente legge.
 
-1 La Società concede mutui secondo le disposizioni della presente legge.
-2 Essa può assumere altri compiti, ad esempio la consulenza d’economia aziendale
+<sup>2</sup> Essa può assumere altri compiti, ad esempio la consulenza d’economia aziendale per gli alberghi.
 
-per gli alberghi.
-Art. 4
+###### Art. 4 Scopo dei mutui
 
-Scopo dei mutui
+<sup>1</sup>
 
-1 La Società può concedere mutui per:
+La Società può concedere mutui per:
 
-a.
+- a. il rinnovamento di un’azienda alberghiera o la sua sostituzione con una nuova costruzione;
+- b. la costruzione di nuove aziende alberghiere;
+- c. il rinnovamento o la costruzione d’alloggi per il personale e locali di lavoro come anche l’impianto di attrezzature alberghiere interaziendali;
+- d. agevolare l’acquisto di aziende alberghiere;
+- e. rinnovi per eliminare barriere architettoniche per i disabili.
 
-il rinnovamento di un’azienda alberghiera o la sua sostituzione con una nuova costruzione;
+<sup>2</sup> Anziché concedere nuovi mutui, la Società può rilevare quelli esistenti.
 
-b.
+###### Art. 5 Limitazione alle regioni turistiche e alle stazioni balneari
 
-la costruzione di nuove aziende alberghiere;
+<sup>1</sup>
 
-c.
+I mutui sono destinati esclusivamente ad aziende:
 
-il rinnovamento o la costruzione d’alloggi per il personale e locali di lavoro
-come anche l’impianto di attrezzature alberghiere interaziendali;
+- a. nelle regioni turistiche;
+- b. nelle stazioni balneari.
 
-d.
+<sup>2</sup> Sono regioni turistiche le regioni e le località in cui il turismo ha importanza essenziale ed è sottoposto a notevoli fluttuazioni stagionali. Il Consiglio federale designa tali regioni e località dopo aver sentito i Cantoni,.
 
-agevolare l’acquisto di aziende alberghiere;
+<sup>3</sup> La Società può accordare eccezioni per regioni le cui condizioni sono simili a quelle delle regioni turistiche.
 
-e.
-
-rinnovi per eliminare barriere architettoniche per i disabili.
-
-2 Anziché concedere nuovi mutui, la Società può rilevare quelli esistenti.
-
-RU 2003 4311
-1
-RS 101
-2
-FF 2002 6379
-3
-RS 220
-
-1
-
-935.12
-
-Servizi
-
-Art. 5
-
-Limitazione alle regioni turistiche e alle stazioni balneari
-
-1 I mutui sono destinati esclusivamente ad aziende:
-
-a.
-
-nelle regioni turistiche;
-
-b.
-
-nelle stazioni balneari.
-
-2 Sono regioni turistiche le regioni e le località in cui il turismo ha importanza
-essenziale ed è sottoposto a notevoli fluttuazioni stagionali. Il Consiglio federale
-designa tali regioni e località dopo aver sentito i Cantoni,.
-3 La Società può accordare eccezioni per regioni le cui condizioni sono simili a quel-
-
-le delle regioni turistiche.
-Art. 6
-
-Condizioni per la concessione dei mutui
+###### Art. 6 Condizioni per la concessione dei mutui
 
 La Società può concedere mutui qualora:
-a.
 
-il debitore sia capace e degno di fiducia;
+- a. il debitore sia capace e degno di fiducia;
+- b. i redditi attesi siano sufficienti a sostenere tutte le spese d’esercizio e a finanziare il rinnovamento corrente dell’azienda.
 
-b.
+###### Art. 7 Limite dei mutui e della garanzia
 
-i redditi attesi siano sufficienti a sostenere tutte le spese d’esercizio e a
-finanziare il rinnovamento corrente dell’azienda.
+<sup>1</sup> La somma dei mutui concessi in conformità dell’articolo 4 capoverso 1 e dei crediti di grado anteriore o uguale non deve superare il valore reddituale presumibile dopo il rinnovamento. Se circostanze particolari lo giustificano, può essere preso a fondamento un altro valore.
 
-Art. 7
+<sup>2</sup> Il Consiglio federale disciplina i dettagli.
 
-Limite dei mutui e della garanzia
+###### Art. 8 Interesse e ammortamento
 
-1 La somma dei mutui concessi in conformità dell’articolo 4 capoverso 1 e dei
+<sup>1</sup> La Società stabilisce saggi d’interesse per quanto possibile favorevoli. Può prevedere una partecipazione al risultato dell’azienda sostenuta con il mutuo.
 
-crediti di grado anteriore o uguale non deve superare il valore reddituale presumibile
-dopo il rinnovamento. Se circostanze particolari lo giustificano, può essere preso a
-fondamento un altro valore.
-2 Il Consiglio federale disciplina i dettagli.
+<sup>2</sup> Quando stabilisce i saggi d’interesse, essa prende in considerazione il rendimento dei prestiti della Confederazione, la situazione del mercato e le possibilità finanziarie della Società.
 
-Art. 8
+<sup>3</sup> I mutui devono essere ammortati il più presto possibile. Di regola, il termine d’ammortamento non deve superare 20 anni.
 
-Interesse e ammortamento
+###### Art. 9 Garanzia e controllo
 
-1 La Società stabilisce saggi d’interesse per quanto possibile favorevoli. Può preve-
+<sup>1</sup> I mutui devono essere garantiti da pegno immobiliare o altrimenti, salvo circostanze speciali.
 
-dere una partecipazione al risultato dell’azienda sostenuta con il mutuo.
-2 Quando stabilisce i saggi d’interesse, essa prende in considerazione il rendimento
+<sup>2</sup> La Società si fa concedere dal debitore la facoltà di fare controlli e d’esaminare i libri in ogni tempo. Essa lo obbliga a tenere una contabilità ordinata.
 
-dei prestiti della Confederazione, la situazione del mercato e le possibilità finanziarie della Società.
-3 I mutui devono essere ammortati il più presto possibile. Di regola, il termine
+###### Art. 10 Tasse
 
-d’ammortamento non deve superare 20 anni.
-Art. 9
+<sup>1</sup> La Società riscuote tasse per la trattazione delle domande di mutuo e per i controlli secondo l’articolo 9 capoverso 2.
 
-Garanzia e controllo
+<sup>2</sup> Essa stabilisce le tasse nel suo regolamento.
 
-1 I mutui devono essere garantiti da pegno immobiliare o altrimenti, salvo circostan-
+###### Art. 11 Capitale sociale
 
-ze speciali.
-2 La Società si fa concedere dal debitore la facoltà di fare controlli e d’esaminare i
+<sup>1</sup> Il capitale sociale della Società è di 12 milioni di franchi almeno, di cui 6 forniti dalla Confederazione e almeno 6 da terzi. Il valore nominale delle quote sociali è di 500 franchi.
 
-libri in ogni tempo. Essa lo obbliga a tenere una contabilità ordinata.
+<sup>2</sup> L’interesse pagato sul capitale sociale non deve superare il 4 per cento.
 
-2
+###### Art. 12 Organizzazione e attività della Società
 
-Promozione del settore alberghiero – LF
+<sup>1</sup> I particolari circa l’organizzazione e l’attività della Società sono disciplinati nelle disposizioni d’esecuzione del Consiglio federale, nello statuto e nel regolamento. Lo statuto, il regolamento e le loro modifiche devono essere approvati dal Consiglio federale.
 
-Art. 10
+<sup>2</sup> Nell’assemblea generale ogni membro della Società ha diritto a tanti voti quante sono le sue quote.
 
-935.12
+<sup>3</sup> Il presidente e la metà degli altri membri dell’amministrazione sono nominati dal Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^4] e possono essere revocati soltanto da quest’ultimo.
 
-Tasse
+<sup>4</sup> Ove la presente legge, le disposizioni d’esecuzione del Consiglio federale e lo statuto non dispongano altrimenti, sono applicabili le disposizioni del Codice delle obbligazioni[^5] sulla società cooperativa di diritto privato.
 
-1 La Società riscuote tasse per la trattazione delle domande di mutuo e per i controlli
+###### Art. 13[^6]
 
-secondo l’articolo 9 capoverso 2.
-2 Essa stabilisce le tasse nel suo regolamento.
+###### Art. 14 Finanziamento della Società
 
-Art. 11
+<sup>1</sup> La Confederazione può concedere alla Società mutui senza interesse entro i limiti dei crediti stanziati.
 
-Capitale sociale
+<sup>2</sup> La Società può inoltre procurarsi capitale di terzi da cerchie interessate o sul mercato finanziario.
 
-1 Il capitale sociale della Società è di 12 milioni di franchi almeno, di cui 6 forniti
+<sup>3</sup> La Confederazione sopperisce alle perdite della Società sui mutui che le ha concesso, per quanto siano adempiute le condizioni della presente legge e la Società abbia osservato i suoi obblighi di diligenza. La Confederazione non risponde per eventuali impegni giusta il capoverso 2.
 
-dalla Confederazione e almeno 6 da terzi. Il valore nominale delle quote sociali è di
-500 franchi.
-2 L’interesse pagato sul capitale sociale non deve superare il 4 per cento.
+###### Art. 15 Esenzione fiscale
 
-Art. 12
+<sup>1</sup> La Società è esente dalle imposte sul reddito e sulla sostanza.
 
-Organizzazione e attività della Società
+<sup>2</sup> Le quote sociali emesse dalla Società non sono sottoposte alla tassa federale di bollo sulle emissioni.
 
-1 I particolari circa l’organizzazione e l’attività della Società sono disciplinati nelle
+###### Art. 16 Vigilanza ed esecuzione
 
-disposizioni d’esecuzione del Consiglio federale, nello statuto e nel regolamento. Lo
-statuto, il regolamento e le loro modifiche devono essere approvati dal Consiglio
-federale.
-2 Nell’assemblea generale ogni membro della Società ha diritto a tanti voti quante
+<sup>1</sup> La Società sottostà alla vigilanza del Consiglio federale; esso informa l’Assemblea federale sull’attività della Società nel rapporto di gestione.
 
-sono le sue quote.
-3 Il presidente e la metà degli altri membri dell’amministrazione sono nominati dal
+<sup>2</sup> Il DEFR veglia affinché i fondi che la Confederazione fornisce alla Società in virtù della presente legge siano impiegati in conformità della loro destinazione. La Società presenta ogni anno un rapporto sulla sua attività al DEFR.
 
-Dipartimento federale dell’economia (DFE) e possono essere revocati soltanto da
-quest’ultimo.
-4 Ove la presente legge, le disposizioni d’esecuzione del Consiglio federale e lo
-statuto non dispongano altrimenti, sono applicabili le disposizioni del Codice delle
-obbligazioni4 sulla società cooperativa di diritto privato.
+<sup>3</sup> Nel rimanente, la Segreteria di Stato dell’economia[^7] provvede all’esecuzione della presente legge.
 
-Art. 135
-Art. 14
+###### Art. 17 Scioglimento della Società
 
-Finanziamento della Società
+<sup>1</sup> La deliberazione dell’assemblea generale di sciogliere la Società sottostà all’approvazione del Consiglio federale.
 
-1 La Confederazione può concedere alla Società mutui senza interesse entro i limiti
+<sup>2</sup> In caso di scioglimento della Società, sono dapprima estinti i debiti, regolati gli impegni derivanti dalle fideiussioni e restituite le quote sociali fino, al massimo, all’ammontare del valore nominale. L’eventuale saldo attivo è impiegato, sotto la vigilanza della Confederazione, per altre misure di promozione dell’industria alberghiera stagionale e delle stazioni climatiche.
 
-dei crediti stanziati.
-2 La Società può inoltre procurarsi capitale di terzi da cerchie interessate o sul mer-
+###### Art. 18 Valutazione
 
-cato finanziario.
-3 La Confederazione sopperisce alle perdite della Società sui mutui che le ha conces-
+<sup>1</sup> Il Consiglio federale provvede a valutare scientificamente le misure secondo la presente legge.
 
-so, per quanto siano adempiute le condizioni della presente legge e la Società abbia
-osservato i suoi obblighi di diligenza. La Confederazione non risponde per eventuali
-impegni giusta il capoverso 2.
+<sup>2</sup> Il DEFR riferisce al Consiglio federale quattro anni dopo l’entrata in vigore e gli sottopone proposte circa l’ulteriore procedere.
 
-4
-5
+###### Art. 19 Diritto previgente: abrogazione
 
-RS 220
-Abrogato dal n. 130 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, con effetto dal 1° gen. 2007 (RS 173.32).
+La legge federale del 1° luglio 1966[^8] per il promovimento del credito all’industria alberghiera e alle stazioni climatiche è abrogata.
 
-3
+###### Art. 20 Disposizioni transitorie
 
-935.12
-Art. 15
+Mutui e fideiussioni concessi prima dell’entrata in vigore della presente legge sono mantenuti fino alla loro scadenza alle condizioni stabilite per contratto conformemente al diritto previgente. Per le fideiussioni la Società può riscuotere un premio. Essa lo stabilisce nel proprio regolamento.
 
-Servizi
+###### Art. 21 Referendum ed entrata in vigore
 
-Esenzione fiscale
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-1 La Società è esente dalle imposte sul reddito e sulla sostanza.
-2 Le quote sociali emesse dalla Società non sono sottoposte alla tassa federale di
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-bollo sulle emissioni.
-Art. 16
+Data dell’entrata in vigore: 15 dicembre 2003[^9]
 
-Vigilanza ed esecuzione
-
-1 La Società sottostà alla vigilanza del Consiglio federale; esso informa l’Assemblea
-
-federale sull’attività della Società nel rapporto di gestione.
-2 Il DFE veglia affinché i fondi che la Confederazione fornisce alla Società in virtù
-
-della presente legge siano impiegati in conformità della loro destinazione. La Società presenta ogni anno un rapporto sulla sua attività al DFE.
-3 Nel rimanente, il Segretariato di Stato dell’economia provvede all’esecuzione della
-
-presente legge.
-Art. 17
-
-Scioglimento della Società
-
-1 La deliberazione dell’assemblea generale di sciogliere la Società sottostà all’ap-
-
-provazione del Consiglio federale.
-2 In caso di scioglimento della Società, sono dapprima estinti i debiti, regolati gli
-
-impegni derivanti dalle fideiussioni e restituite le quote sociali fino, al massimo,
-all’ammontare del valore nominale. L’eventuale saldo attivo è impiegato, sotto la
-vigilanza della Confederazione, per altre misure di promozione dell’industria alberghiera stagionale e delle stazioni climatiche.
-Art. 18
-
-Valutazione
-
-1 Il Consiglio federale provvede a valutare scientificamente le misure secondo la
-
-presente legge.
-2 Il DFE riferisce al Consiglio federale quattro anni dopo l’entrata in vigore e gli
-
-sottopone proposte circa l’ulteriore procedere.
-Art. 19
-
-Diritto previgente: abrogazione
-
-La legge federale del 1° luglio 19666 per il promovimento del credito all’industria
-alberghiera e alle stazioni climatiche è abrogata.
-Art. 20
-
-Disposizioni transitorie
-
-Mutui e fideiussioni concessi prima dell’entrata in vigore della presente legge sono
-mantenuti fino alla loro scadenza alle condizioni stabilite per contratto conformemente al diritto previgente. Per le fideiussioni la Società può riscuotere un premio.
-Essa lo stabilisce nel proprio regolamento.
-6
-
-4
-
-[RU 1966 1699, 1976 67, 1988 884, 1992 288 all. n. 60, 1995 3517 n. I 15, 1998 1822,
-2000 187 art. 12]
-
-Promozione del settore alberghiero – LF
-
-Art. 21
-
-935.12
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 15 dicembre 20037
-
-7
-
-DCF del 26 nov. 2003 (RU 2003 4315)
-
-5
-
-935.12
-
-6
-
-Servizi
+[^1]: RS 101
+[^2]: FF 2002 6379
+[^3]: RS 220
+[^4]: Nuova espr. giusta il n. I 30 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
+[^5]: RS 220
+[^6]: Abrogato dal n. 130 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197, 1069; FF 2001 3764). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+[^8]: [RU 1966 1699; 1976 67; 1988 884; 1992 288 all. n. 60; 1995 3517 n. I 15; 1998 1822; 2000 187 art. 12]
+[^9]: DCF del 26 nov. 2003.

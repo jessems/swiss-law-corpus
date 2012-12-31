@@ -4,325 +4,172 @@ sr: "935.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/642"
 title: "Loi fédérale du 20 juin 2003 sur l'encouragement du secteur de l'hébergement"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/642/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-642-20070101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/642/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-642-20130101-fr-xml-5.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur l’encouragement du secteur de l’hébergement
-
 935.12
 
-du 20 juin 2003 (Etat le 13 juin 2006)
+Loi fédérale <br>sur l’encouragement du secteur de l’hébergement
+
+du 20 juin 2003 (État le 1<sup>er</sup> janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 75 et 103 de la Constitution1,
-vu le message du Conseil fédéral du 20 septembre 20022,
+
+vu les art. 75 et 103 de la Constitution[^1],<br>vu le message du Conseil fédéral du 20 septembre 2002[^2],
+
 arrête:
-Art. 1
 
-Principe
+###### Art. 1 Principe
 
-1 La Confédération encourage, dans les limites de la présente loi, l’octroi de crédits
+<sup>1</sup> La Confédération encourage, dans les limites de la présente loi, l’octroi de crédits pour le secteur de l’hébergement afin de maintenir et d’améliorer sa compétitivité et sa durabilité.
 
-pour le secteur de l’hébergement afin de maintenir et d’améliorer sa compétitivité et
-sa durabilité.
-2 Elle soutient à cet effet l’activité de la Société suisse de crédit hôtelier (société),
+<sup>2</sup> Elle soutient à cet effet l’activité de la Société suisse de crédit hôtelier (société), qui a son siège à Zurich.
 
-qui a son siège à Zurich.
-Art. 2
+###### Art. 2 Forme juridique de la société
 
-Forme juridique de la société
+La société est une société coopérative de droit public au sens de l’art. 829 du code des obligations[^3].
 
-La société est une société coopérative de droit public au sens de l’art. 829 du code
-des obligations3.
-Art. 3
+###### Art. 3 Tâches de la société
 
-Tâches de la société
+<sup>1</sup> La société accorde des prêts conformément à la présente loi.
 
-1 La société accorde des prêts conformément à la présente loi.
-2 Elle peut assumer d’autres tâches, comme le conseil en matière d’exploitation
+<sup>2</sup> Elle peut assumer d’autres tâches, comme le conseil en matière d’exploitation hôtelière.
 
-hôtelière.
-Art. 4
+###### Art. 4 Buts des prêts
 
-Buts des prêts
+<sup>1</sup>
 
-1 La société peut accorder des prêts pour:
+La société peut accorder des prêts pour:
 
-a.
+- a. la modernisation d’un établissement d’hébergement ou son remplacement par une nouvelle construction;
+- b. la construction de nouveaux établissements d’hébergement;
+- c. la modernisation ou la construction de logements pour le personnel et de locaux de travail, ainsi que l’aménagement d’équipements collectifs pour plusieurs établissements d’hébergement;
+- d. l’acquisition d’établissements d’hébergement;
+- e. les travaux pour l’élimination des barrières architecturales nuisant aux personnes handicapées.
 
-la modernisation d’un établissement d’hébergement ou son remplacement
-par une nouvelle construction;
+<sup>2</sup> Au lieu d’accorder de nouveaux prêts, la société peut reprendre des prêts existants.
 
-b.
+###### Art. 5 Régions touristiques et stations thermales
 
-la construction de nouveaux établissements d’hébergement;
+<sup>1</sup>
 
-c.
+Les prêts sont destinés exclusivement:
 
-la modernisation ou la construction de logements pour le personnel et de
-locaux de travail, ainsi que l’aménagement d’équipements collectifs pour
-plusieurs établissements d’hébergement;
+- a. aux régions touristiques;
+- b. aux stations thermales.
 
-RO 2003 4311
-1
-RS 101
-2
-FF 2002 6655
-3
-RS 220
+<sup>2</sup> Sont réputées régions touristiques les régions et localités où le tourisme est un domaine d’activité essentiel et subit de profondes fluctuations saisonnières. Le Conseil fédéral désigne ces régions et localités après avoir entendu les cantons.
 
-1
+<sup>3</sup> La société peut permettre des exceptions pour des régions où les conditions sont semblables à celles des régions touristiques.
 
-935.12
-
-Services
-
-d.
-
-l’acquisition d’établissements d’hébergement;
-
-e.
-
-les travaux pour l’élimination des barrières architecturales nuisant aux personnes handicapées.
-
-2 Au lieu d’accorder de nouveaux prêts, la société peut reprendre des prêts existants.
-
-Art. 5
-
-Régions touristiques et stations thermales
-
-1 Les prêts sont destinés exclusivement:
-
-a.
-
-aux régions touristiques;
-
-b.
-
-aux stations thermales.
-
-2 Sont réputées régions touristiques les régions et localités où le tourisme est un
-
-domaine d’activité essentiel et subit de profondes fluctuations saisonnières. Le
-Conseil fédéral désigne ces régions et localités après avoir entendu les cantons.
-3 La société peut permettre des exceptions pour des régions où les conditions sont
-
-semblables à celles des régions touristiques.
-Art. 6
-
-Conditions mises à l’octroi de prêts
+###### Art. 6 Conditions mises à l’octroi de prêts
 
 La société peut octroyer des prêts lorsque:
-a.
 
-le débiteur est compétent et digne de confiance;
+- a. le débiteur est compétent et digne de confiance;
+- b. les rendements escomptés suffisent à couvrir l’ensemble des frais d’exploitation et à financer la modernisation courante de l’établissement.
 
-b.
+###### Art. 7 Limite des prêts et de la garantie
 
-les rendements escomptés suffisent à couvrir l’ensemble des frais d’exploitation et à financer la modernisation courante de l’établissement.
+<sup>1</sup> Les prêts consentis en vertu de l’art. 4, al. 1, et les créances antérieures de même rang ne peuvent pas dépasser ensemble la valeur de rendement escomptée après la modernisation. Si des circonstances particulières le justifient, une autre valeur peut servir de référence.
 
-Art. 7
+<sup>2</sup> Le Conseil fédéral fixe les modalités.
 
-Limite des prêts et de la garantie
+###### Art. 8 Intérêts et amortissements
 
-1 Les prêts consentis en vertu de l’art. 4, al. 1, et les créances antérieures de même
+<sup>1</sup> La société fixe des intérêts aussi favorables que possible. Elle peut prévoir une participation au résultat de l’établissement qui a bénéficié du prêt.
 
-rang ne peuvent pas dépasser ensemble la valeur de rendement escomptée après la
-modernisation. Si des circonstances particulières le justifient, une autre valeur peut
-servir de référence.
-2 Le Conseil fédéral fixe les modalités.
+<sup>2</sup> Elle fixe les intérêts en tenant compte du rendement des emprunts de la Confédération, de la situation du marché et de ses propres moyens financiers.
 
-Art. 8
+<sup>3</sup> Les prêts accordés doivent être amortis le plus rapidement possible. En règle générale, le délai d’amortissement ne dépasse pas 20 ans.
 
-Intérêts et amortissements
+###### Art. 9 Sûretés et contrôles
 
-1 La société fixe des intérêts aussi favorables que possible. Elle peut prévoir une
+<sup>1</sup> A moins de circonstances spéciales, les prêts doivent être garantis par gage immobilier ou d’une autre manière.
 
-participation au résultat de l’établissement qui a bénéficié du prêt.
-2 Elle fixe les intérêts en tenant compte du rendement des emprunts de la Confédé-
+<sup>2</sup> La société doit obtenir du débiteur qu’il l’autorise à faire des contrôles et à consulter ses comptes en tout temps. Elle exige qu’il tienne une comptabilité régulière.
 
-ration, de la situation du marché et de ses propres moyens financiers.
-3 Les prêts accordés doivent être amortis le plus rapidement possible. En règle géné-
+###### Art. 10 Emoluments
 
-rale, le délai d’amortissement ne dépasse pas 20 ans.
-Art. 9
+<sup>1</sup> La société perçoit des émoluments pour l’examen des demandes de prêts et pour les contrôles prévus à l’art. 9, al. 2.
 
-Sûretés et contrôles
+<sup>2</sup> Elle fixe les émoluments dans son règlement.
 
-1 A moins de circonstances spéciales, les prêts doivent être garantis par gage immo-
+###### Art. 11 Capital social
 
-bilier ou d’une autre manière.
-2
+<sup>1</sup> Le capital social est de 12 millions de francs au moins, dont 6 millions sont fournis par la Confédération et 6 millions au moins par des tiers. La valeur nominale des parts sociales est de 500 francs.
 
-Encouragement du secteur de l'hébergement - LF
+<sup>2</sup> Les intérêts payés sur le capital social ne peuvent dépasser 4 %.
 
-935.12
+###### Art. 12 Organisation et activité de la société
 
-2 La société doit obtenir du débiteur qu’il l’autorise à faire des contrôles et à consul-
+<sup>1</sup> L’organisation et l’activité de la société sont précisées dans les dispositions d’exécution du Conseil fédéral, dans les statuts et dans le règlement de la société. Les statuts et toute modification des statuts et du règlement de la société sont soumis à l’approbation du Conseil fédéral.
 
-ter ses comptes en tout temps. Elle exige qu’il tienne une comptabilité régulière.
-Art. 10
+<sup>2</sup> Chaque membre de la société dispose à l’assemblée générale d’autant de voix qu’il possède de parts sociales.
 
-Emoluments
+<sup>3</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^4] désigne le président et la moitié des autres administrateurs; il peut seul les révoquer.
 
-1 La société perçoit des émoluments pour l’examen des demandes de prêts et pour
+<sup>4</sup> A moins que la présente loi, les dispositions d’exécution du Conseil fédéral ou les statuts n’en disposent autrement, les dispositions du code des obligations[^5] sur les sociétés coopératives de droit privé sont applicables.
 
-les contrôles prévus à l’art. 9, al. 2.
-2 Elle fixe les émoluments dans son règlement.
+###### Art. 13[^6]
 
-Art. 11
+###### Art. 14 Financement de la société
 
-Capital social
+<sup>1</sup> La Confédération peut octroyer à la société des prêts sans intérêts dans les limites des crédits accordés.
 
-1 Le capital social est de 12 millions de francs au moins, dont 6 millions sont fournis
+<sup>2</sup> La société peut aussi lever des fonds dans les milieux intéressés ou sur le marché des capitaux.
 
-par la Confédération et 6 millions au moins par des tiers. La valeur nominale des
-parts sociales est de 500 francs.
-2 Les intérêts payés sur le capital social ne peuvent dépasser 4 %.
+<sup>3</sup> La Confédération prend à sa charge les pertes que subit la société sur les prêts qu’elle lui a accordés si les conditions posées par la présente loi sont remplies et si la société s’est acquittée de son devoir de diligence. Elle ne répond pas des engagements visés à l’al. 2.
 
-Art. 12
+###### Art. 15 Exonération fiscale
 
-Organisation et activité de la société
+<sup>1</sup> La société est exonérée des impôts sur le revenu et la fortune.
 
-1 L’organisation
+<sup>2</sup> Les parts sociales émises par la société ne sont pas soumises au droit de timbre fédéral.
 
-et l’activité de la société sont précisées dans les dispositions
-d’exécution du Conseil fédéral, dans les statuts et dans le règlement de la société.
-Les statuts et toute modification des statuts et du règlement de la société sont soumis
-à l’approbation du Conseil fédéral.
-2 Chaque membre de la société dispose à l’assemblée générale d’autant de voix qu’il
+###### Art. 16 Surveillance et exécution
 
-possède de parts sociales.
-3 Le Département fédéral de l’économie (DFE) désigne le président et la moitié des
+<sup>1</sup> La société est soumise à la surveillance du Conseil fédéral, qui informe l’Assemblée fédérale sur l’activité de la société dans son rapport de gestion.
 
-autres administrateurs; il peut seul les révoquer.
-4 A moins que la présente loi, les dispositions d’exécution du Conseil fédéral ou les
+<sup>2</sup> Le DEFR veille à ce que les fonds mis à la disposition de la société par la Confédération en vertu de la présente loi soient employés conformément à leur destination. La société remet chaque année au DEFR un rapport sur son activité.
 
-statuts n’en disposent autrement, les dispositions du code des obligations4 sur les
-sociétés coopératives de droit privé sont applicables.
-Art. 135
-Art. 14
+<sup>3</sup> Pour le surplus, le Secrétariat d’Etat à l’économie assure l’exécution de la présente loi.
 
-Financement de la société
+###### Art. 17 Dissolution de la société
 
-1 La Confédération peut octroyer à la société des prêts sans intérêts dans les limites
+<sup>1</sup> La décision de l’assemblée générale portant dissolution de la société est subordonnée à l’approbation du Conseil fédéral.
 
-des crédits accordés.
-2 La société peut aussi lever des fonds dans les milieux intéressés ou sur le marché
+<sup>2</sup> En cas de dissolution, la société paie ses dettes, puis s’acquitte des engagements résultant de ses cautionnements et rembourse les parts sociales jusqu’à concurrence de leur valeur nominale. S’il reste un solde actif, il est affecté, sous la surveillance de la Confédération, à d’autres mesures d’encouragement en faveur de l’hôtellerie saisonnière et des stations touristiques.
 
-des capitaux.
+###### Art. 18 Evaluation
 
-4
-5
+<sup>1</sup> Le Conseil fédéral veille à l’évaluation scientifique des mesures prévues par la présente loi.
 
-RS 220
-Abrogé par le ch. 130 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+<sup>2</sup> Le DEFR présente un rapport au Conseil fédéral quatre ans après l’entrée en vigueur de la présente loi et lui soumet des propositions.
 
-3
+###### Art. 19 Abrogation du droit en vigueur
 
-935.12
+La loi fédérale du 1<sup>er</sup> juillet 1966 sur l’encouragement du crédit à l’hôtellerie et aux stations de villégiature[^7] est abrogée.
 
-Services
+###### Art. 20 Dispositions transitoires
 
-3 La Confédération prend à sa charge les pertes que subit la société sur les prêts
+Les prêts et cautionnements accordés avant l’entrée en vigueur de la présente loi courent jusqu’à leur échéance aux conditions convenues par contrat en fonction de l’ancien droit. La société peut prélever une prime sur les cautionnements. Elle la fixe dans son règlement.
 
-qu’elle lui a accordés si les conditions posées par la présente loi sont remplies et si la
-société s’est acquittée de son devoir de diligence. Elle ne répond pas des engagements visés à l’al. 2.
-Art. 15
+###### Art. 21 Référendum et entrée en vigueur
 
-Exonération fiscale
+<sup>1</sup> La présente loi est sujette au référendum.
 
-1 La société est exonérée des impôts sur le revenu et la fortune.
-2 Les parts sociales émises par la société ne sont pas soumises au droit de timbre
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-fédéral.
-Art. 16
+Date de l’entrée en vigueur: 15 décembre 2003[^8]
 
-Surveillance et exécution
-
-1 La
-
-société est soumise à la surveillance du Conseil fédéral, qui informe
-l’Assemblée fédérale sur l’activité de la société dans son rapport de gestion.
-
-2 Le DFE veille à ce que les fonds mis à la disposition de la société par la Confédé-
-
-ration en vertu de la présente loi soient employés conformément à leur destination.
-La société remet chaque année au DFE un rapport sur son activité.
-3 Pour le surplus, le Secrétariat d’Etat à l’économie assure l’exécution de la présente
-
-loi.
-
-Art. 17
-
-Dissolution de la société
-
-1 La décision de l’assemblée générale portant dissolution de la société est subordon-
-
-née à l’approbation du Conseil fédéral.
-2 En cas de dissolution, la société paie ses dettes, puis s’acquitte des engagements
-
-résultant de ses cautionnements et rembourse les parts sociales jusqu’à concurrence
-de leur valeur nominale. S’il reste un solde actif, il est affecté, sous la surveillance
-de la Confédération, à d’autres mesures d’encouragement en faveur de l’hôtellerie
-saisonnière et des stations touristiques.
-Art. 18
-
-Evaluation
-
-1 Le Conseil fédéral veille à l’évaluation scientifique des mesures prévues par la pré-
-
-sente loi.
-2 Le DFE présente un rapport au Conseil fédéral quatre ans après l’entrée en vigueur
-
-de la présente loi et lui soumet des propositions.
-Art. 19
-
-Abrogation du droit en vigueur
-
-La loi fédérale du 1er juillet 1966 sur l’encouragement du crédit à l’hôtellerie et aux
-stations de villégiature6 est abrogée.
-
-6
-
-4
-
-[RO 1966 1715, 1976 67, 1988 884, 1992 288 annexe ch. 60, 1995 3517 ch. I 15,
-2000 187 art. 12]
-
-Encouragement du secteur de l'hébergement - LF
-
-Art. 20
-
-935.12
-
-Dispositions transitoires
-
-Les prêts et cautionnements accordés avant l’entrée en vigueur de la présente loi
-courent jusqu’à leur échéance aux conditions convenues par contrat en fonction de
-l’ancien droit. La société peut prélever une prime sur les cautionnements. Elle la fixe
-dans son règlement.
-Art. 21
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 15 décembre 20037
-
-7
-
-ACF du 26 nov. 2003 (RO 2003 4315).
-
-5
-
-935.12
-
-6
-
-Services
+[^1]: RS 101
+[^2]: FF 2002 6655
+[^3]: RS 220
+[^4]: Nouvelle expression selon le ch. I 30 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: RS 220
+[^6]: Abrogé par le ch. 130 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197, 1069; FF 2001 4000).
+[^7]: [RO 1966 1715; 1976 67; 1988 884; 1992 288 annexe ch. 60; 1995 3517 ch. I 15; 2000 187 art. 12]
+[^8]: ACF du 26 nov. 2003
