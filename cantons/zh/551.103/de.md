@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.103"
 title: "Verordnung über das Polizei-Informationssystem POLIS"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/551.103-062.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/551.103-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21770"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,7 +42,7 @@ Betreiber von POLIS sind die Kantonspolizei und die Stadtpolizeien Zürich und W
 
 <sup>2</sup> POLIS dient folgenden Zwecken:
 
-- a. Erfüllung der Aufgaben gemäss § 72 a Abs. 1–3 des Gerichtsverfassungsgesetzes[^3],
+- a. Erfüllung der Aufgaben gemäss § 72 a Abs. 1–3 des Gerichtsverfassungsgesetzes,
 - b. Erstellen von Berichten und Lagebeurteilungen,
 - c. Festhalten von ungesicherten Sachverhalten (Arbeitsregister),
 - d. Dokumentation polizeilichen Handelns,
@@ -109,7 +109,7 @@ Der Datensatz über das Geschäft (Falldatensatz) kann folgende Daten enthalten:
 - m. Arbeitsort,
 - n. Konfession,
 - o. Anzahl Kinder,
-- p. Vormund,
+- p. [^3] Vormundin oder Vormund bzw. Beiständin oder Beistand,
 - q. Ausweispapier,
 - r. Foto, Haarfarbe, Grösse,
 - s. Telefon/Fax/Mobiltelefon usw. (Kommunikationsmittel),
@@ -287,15 +287,15 @@ Diese Verordnung tritt zusammen mit dem Polizeiorganisationsgesetz[^2] in Kraft[
 
 # Anhang
 
-## Personalien in Polizeiakten
+# Personalien in Polizeiakten
 
 <sup>1</sup> Die einheitliche Anwendung von Personendaten in den Akten der Polizei unterscheidet zwischen
 
-## einfachen
+# einfachen
 
 und
 
-## erweiterten
+# erweiterten
 
 Personalien. Die Darstellung der Datenfelder ist durch das POLIS vorgegeben.
 
@@ -303,13 +303,13 @@ Personalien. Die Darstellung der Datenfelder ist durch das POLIS vorgegeben.
 
 <sup>3</sup> Erweiterte Personalien werden insbesondere für die Personenqualifikationen «Angeschuldigt», «Beteiligt», «Entwichen», «Vermisst» oder «Verstorben» erhoben.
 
-## Juristische Personen
+# Juristische Personen
 
 Firma/Institution Firmenname, Filiale bzw. Name der Institution Branche
 
 Für Vertreter/Vertreterinnen von juristischen Personen werden die einfachen Personalien mit Funktion (z. B. Geschäftsführer) und die Geschäftsadressangaben verwendet.
 
-## Einfache Personalien
+# Einfache Personalien
 
 | Name | Die Doppelnamen sind nach schweizerischem Recht zu erfassen, ohne Bindestrich |
 |---|---|
@@ -318,7 +318,9 @@ Für Vertreter/Vertreterinnen von juristischen Personen werden die einfachen Per
 | Vorname | Zuerst Rufname dann alle übrigen Vornamen |
 | Geboren | Tag, Monat, Jahr |
 | Heimatort | Nur bei schweizerischen Staatsangehörigen zu erfassen, wobei alle Bürgerorte aufzuführen sind |
-| Nationalität Bei allen Personen die Staatsangehörigkeit Beruf Strasse, Hausnummer Ort PLZ, Ort (Stadt Zürich zusätzlich Stadtkreis) Adresszusatz |  |
+| Nationalität Beruf Strasse, Hausnummer | Bei allen Personen die Staatsangehörigkeit |
+| Ort | PLZ, Ort (Stadt Zürich zusätzlich Stadtkreis) |
+| Adresszusatz |  |
 | Telefon, Fax | Hierunter fallen auch E-Mail-Adressen |
 | Weitere nach Bedarf zur Verfügung stehende Untertitel: |  |
 | Sprache | Nur bei Fremdsprachigen. Die Verständigungssprache ist aufzuführen |
@@ -329,7 +331,7 @@ Für Vertreter/Vertreterinnen von juristischen Personen werden die einfachen Per
 | Versicherung | Firma und Agentur |
 | Bemerkungen | Hinweise oder sonstige Anmerkungen |
 
-## Erweiterte Personalien
+# Erweiterte Personalien[^3]
 
 | Name | Die Doppelnamen sind nach schweizerischem Recht zu erfassen, ohne Bindestrich |
 |---|---|
@@ -347,14 +349,14 @@ Für Vertreter/Vertreterinnen von juristischen Personen werden die einfachen Per
 | Ehegatte/Lebenspartner/Lebenspartnerin | Vorname, Familienname und Geburtsname des gegenwärtigen, des geschiedenen oder verstorbenen Ehegatten bzw. des Lebenspartners, der Lebenspartnerin |
 | Anzahl Kinder |  |
 | Militär Einteilung/ Grad | Nur bei Schweizer Bürgern/Bürgerinnen, die sich zur Tatzeit im Militärdienst befanden |
-| Vormund/in | Name/Adresse des Vormundes/der Vormundin, gegebenenfalls der Amtsvormundschaft |
+| Vormundin/Vormund | Name/Adresse der Vormundin/des Vormundes, gegebenenfalls der Kindes- und Erwachsenenschutzbehörde |
+
+| Beiständin/Beistand | Name/Adresse der Beiständin/des Beistandes, gegebenenfalls der Kindes- und Erwachsenenschutzbehörde |
+|---|---|
 | Strasse, Hausnummer |  |
 | Ort | PLZ, Ort (Stadt Zürich zusätzlich Stadtkreis) |
-
-Adresszusatz
-
+| Adresszusatz |  |
 | Telefon, Fax | Hierunter fallen auch E-Mail-Adressen |
-|---|---|
 | Ausweis | Bei Ausländern/Ausländerinnen: ausländerrechtlicher Status (illegal, B, C, F, N), Ausweis-Nr., Ausstellungsort und -datum, Gültigkeitsdauer |
 | Weitere nach Bedarf zur Verfügung stehende Untertitel: |  |
 | Sprache | Nur bei Fremdsprachigen. Die Verständigungssprache ist aufzuführen |
@@ -365,7 +367,7 @@ Adresszusatz
 
 [^1]: OS 60, 484; ABl 2005, 1563.
 [^2]: LS 551.1.
-[^3]: LS 211.1.
+[^3]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 610; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
 [^4]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 336; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
 [^5]: LS 170.4.
 [^6]: LS 170.41.
