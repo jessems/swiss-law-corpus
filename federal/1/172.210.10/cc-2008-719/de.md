@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Organisationsverordnung vom 29. Oktober 2008 für die Bundeskanzlei (OV-BK)"
 short: "OV-BK"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für die Bundeskanzlei
 172.210.10
 
 (OV-BK)
-vom 29. Oktober 2008 (Stand am 1. Januar 2010)
+vom 29. Oktober 2008 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 Absatz 2 des Regierungs- und
@@ -54,6 +54,10 @@ c.
 Sie stellt eine langfristige und koordinierte Informations- und Kommunikationspolitik auf Regierungsstufe sicher und sorgt für eine möglichst rasche
 Information über die Beschlüsse des Bundesrates.
 
+4 Sie erfüllt zudem die Vollzugsaufgaben, die ihr von der Gesetzgebung übertragen
+
+werden; namentlich:
+
 AS 2008 5153
 1
 SR 172.010
@@ -66,9 +70,6 @@ SR 172.010.1
 
 Bundeskanzlei und eidgenössische Departemente
 
-4 Sie erfüllt zudem die Vollzugsaufgaben, die ihr von der Gesetzgebung übertragen
-
-werden; namentlich:
 a.
 
 sorgt sie dafür, dass die Volksrechte im Rahmen von Bundesverfassung3 und
@@ -80,11 +81,7 @@ b.
 veröffentlicht sie die Rechtstexte und die übrigen nach der Publikationsgesetzgebung zu veröffentlichenden Texte so schnell wie möglich und in der
 gebotenen Qualität;
 
-c.
-
-erbringt sie die Übersetzungs- und Terminologie- sowie die Koordinationsdienstleistungen nach der Verordnung vom 19. Juni 19954 über das Übersetzungswesen in der allgemeinen Bundesverwaltung und vollzieht die ihr von
-der Sprachengesetzgebung übertragenen Aufgaben.
-
+c.4 erbringt sie die Sprachdienstleistungen und erfüllt die Koordinationsaufgaben nach der Sprachdiensteverordnung vom 14. November 20125 und vollzieht die ihr von der Sprachengesetzgebung übertragenen Aufgaben.
 Art. 2
 
 Handlungsgrundsätze
@@ -119,20 +116,7 @@ ein und achtet auf die Gleichbehandlung der Amtssprachen.
 2 Sie sorgt für die Qualität der zur Veröffentlichung bestimmten Texte und weiterer
 
 wichtiger Texte in den Amtssprachen.
-
-3
-4
-
-2
-
-SR 101
-SR 172.081
-
-Organisationsverordnung für die Bundeskanzlei
-
 Art. 4
-
-172.210.10
 
 Rechtsetzungsbegleitung und betreute Rechtsbereiche
 
@@ -141,10 +125,25 @@ Rechtsetzungsbegleitung und betreute Rechtsbereiche
 dere:
 a.
 
+3
+4
+5
+
+2
+
 stellt sie Grundsätze der formalen Gestaltung der Erlasse auf und sorgt
 dafür, dass diese eingehalten werden;
 
+SR 101
+Fassung gemäss Art. 17 der Sprachdiensteverordnung vom 14. Nov. 2012, in Kraf seit
+1. Jan. 2013 (AS 2012 6457).
+SR 172.081
+
+Organisationsverordnung für die Bundeskanzlei
+
 b.
+
+172.210.10
 
 sorgt sie in Zusammenarbeit mit dem Bundesamt für Justiz dafür, dass die
 Erlasse des Bundes in allen Amtssprachen inhaltlich und formal übereinstimmen, sach- und adressatengerecht, kohärent und für die Bürgerinnen und
@@ -219,11 +218,6 @@ Funktion;
 c.
 
 Titel und Anrede;
-3
-
-172.210.10
-
-Bundeskanzlei und eidgenössische Departemente
 
 d.
 
@@ -240,6 +234,11 @@ Post- und E-Mail-Adresse;
 g.
 
 verwendete Kommunikationsprotokolle und Teile von Verschlüsselungsinformationen.
+3
+
+172.210.10
+
+Bundeskanzlei und eidgenössische Departemente
 
 5 Sie gewährt verwaltungsextern einen Online-Zugang auf die Personendaten der-
 
@@ -253,7 +252,7 @@ ihr Einverständnis zur erweiterten Veröffentlichung ihrer Daten jederzeit wide
 Art. 6
 
 Veröffentlichung der Verwaltungspraxis der Bundesbehörden und
-von externen Studien, Evaluationen und Berichten5
+von externen Studien, Evaluationen und Berichten6
 
 1 Die Bundeskanzlei veröffentlicht in Zusammenarbeit mit den betroffenen Stellen
 
@@ -266,18 +265,29 @@ VPB). Sie veröffentlicht die VPB periodisch in elektronischer Form.
 
 erstellte Studien, Evaluationen und Berichte veröffentlicht werden können. Die
 Veröffentlichung erfolgt zusammen mit Angaben insbesondere über die auftraggebende Stelle, die Auftragnehmerin oder den Auftragnehmer, die Kosten und das
-belastete Budget. Sie erfolgt dezentral durch die Departemente und Bundesämter.6
-Art. 6a7
+belastete Budget. Sie erfolgt dezentral durch die Departemente und Bundesämter.7
+Art. 6a8
 
 Elektronisches Behördenportal
 
 Die Bundeskanzlei kann der Öffentlichkeit auf elektronischem Weg das Informationsangebot und die Dienstleistungen von Behörden des Bundes, der Kantone und
 der Gemeinden sowie von weiteren Organisationen, die staatliche Aufgaben wahrnehmen, erschliessen. Die Zusammenarbeit zwischen Bund und Kantonen und die
 finanzielle Beteiligung der Kantone werden mit öffentlich-rechtlichen Vereinbarungen geregelt.
+Art. 7
 
-5
+Weitere Zuständigkeiten im Informations- und
+Kommunikationsbereich
+
+1 Die Bundeskanzlei unterstützt die Departemente und die Bundesämter auf deren
+
+Wunsch bei der Wahrnehmung ihrer Kommunikationsaufgaben.
+2 Sie ist für die Pflege des einheitlichen Erscheinungsbildes der Bundesverwaltung
+
+zuständig.
+
 6
 7
+8
 
 4
 
@@ -290,19 +300,8 @@ Eingefügt durch Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Organisationsverordnung für die Bundeskanzlei
 
-Art. 7
-
 172.210.10
 
-Weitere Zuständigkeiten im Informations- und
-Kommunikationsbereich
-
-1 Die Bundeskanzlei unterstützt die Departemente und die Bundesämter auf deren
-
-Wunsch bei der Wahrnehmung ihrer Kommunikationsaufgaben.
-2 Sie ist für die Pflege des einheitlichen Erscheinungsbildes der Bundesverwaltung
-
-zuständig.
 3 Sie betreibt das Medienzentrum Bundeshaus.
 4 Sie betreibt zusammen mit den Parlamentsdiensten das Politforum Käfigturm.
 5 Sie vertritt die Interessen der Departemente bei der Parlamentsbibliothek.
@@ -322,9 +321,9 @@ Staatskanzleien und der Organisationen, die öffentliche Aufgaben im Interesse d
 b.
 
 die Ausstellung der Apostille nach Artikel 2 des Haager Übereinkommens
-vom 5. Oktober 19618 zur Befreiung ausländischer öffentlicher Urkunden
+vom 5. Oktober 19619 zur Befreiung ausländischer öffentlicher Urkunden
 von der Beglaubigung und nach dem Bundesbeschlusses vom 27. April
-19729 betreffend die Genehmigung des genannten Übereinkommens.
+197210 betreffend die Genehmigung des genannten Übereinkommens.
 
 Art. 9
 
@@ -342,18 +341,6 @@ sorgt zusammen mit dem Eidgenössischen Departement für Verteidigung,
 Bevölkerungsschutz und Sport für die Aufrechterhaltung der Betriebsbereitschaft
 der geschützten Anlagen des Bundes.
 
-8
-9
-
-SR 0.172.030.4
-AS 1973 347
-
-5
-
-172.210.10
-
-Bundeskanzlei und eidgenössische Departemente
-
 3. Abschnitt:
 Verwaltungseinheit der dezentralen Bundesverwaltung
 Art. 10
@@ -364,12 +351,24 @@ Bundeskanzlei administrativ zugeordnet.
 
 gebung.
 
+9
+10
+
+SR 0.172.030.4
+AS 1973 347
+
+5
+
+172.210.10
+
+Bundeskanzlei und eidgenössische Departemente
+
 4. Abschnitt: Schlussbestimmungen
 Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 5. Mai 199910 für die Bundeskanzlei wird aufgehoben.
+Die Organisationsverordnung vom 5. Mai 199911 für die Bundeskanzlei wird aufgehoben.
 Art. 12
 
 Änderung bisherigen Rechts
@@ -381,7 +380,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-10
+11
 
 6
 
@@ -394,46 +393,15 @@ Anhang
 (Art. 12)
 
 Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
+…12
 
-1. Publikationsverordnung vom 17. November 200411
-Art. 16a
-…
-Art. 29 Abs. 3
-…
-
-2. Verordnung vom 10. September 196912 über die Kosten und
-Entschädigungen im Verwaltungsverfahren
-Art. 18
-…
-
-3. Verordnung vom 19. Juni 199513 über das Übersetzungswesen
-in der allgemeinen Bundesverwaltung
-Gliederungstitel vor Art. 12a
-
-…
-Art. 12a
-…
-Gliederungstitel vor Art. 13
-…
-
-11
 12
-13
 
-SR 170.512.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 172.041.0. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 172.081. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderungen können unter AS 2008 5153 konsultiert werden.
 
 7
 
 172.210.10
-Art. 13 Sachüberschrift
-Aufgehoben
-Gliederungstitel vor Art. 14
-…
-Gliederungstitel vor Art. 16
-…
 
 8
 
