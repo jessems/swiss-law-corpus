@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "922.1"
 title: "Gesetz über Jagd und Vogelschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128738/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/128740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22938"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Zeiten zu verbieten.
 3 Für Wildschaden in diesen Gebieten haftet die Gemeinde.
 4 Die Gemeinde sorgt in ihren Wildschongebieten für die Wildhut.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -113,7 +113,7 @@ Pächter erstrecken sich in diesem Fall auf das ganze Gebiet.
 Schongebiete. Die Direktion kann geeignete Personen mit dem Abschuss schädlicher Vögel betrauen.
 2 Sie trifft die nötigen Anordnungen für den Wildschutz auf diesen
 Seen.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 3
 
@@ -123,12 +123,10 @@ Gesetz über Jagd und Vogelschutz
 
 § 11. 1 Von der Pacht eines Jagdreviers und vom Besitz eines
 Jagdpasses sind ausgeschlossen:
-a. Unmündige, Bevormundete und Verbeiständete,
+a.32 Minderjährige und Verbeiständete,
 b. Personen, die für sich oder ihre Angehörigen öffentliche Unterstützung beziehen oder eine solche nicht zurückerstattet haben,
-c.20 Personen, auf welche infolge Konkurses oder fruchtloser Pfändung Verlustscheine bestehen, sofern sie nicht den Nachweis
-erbringen, dass diese durch Zahlung, Verjährung, Nachlass oder
-Verzicht der Gläubiger hinfällig geworden sind, sowie Personen,
-gegen die der Konkurs mangels Aktiven eingestellt worden ist,
+c.20 Personen, auf welche infolge Konkurses oder fruchtloser Pfändung
+Verlustscheine bestehen, sofern sie nicht den Nachweis erbringen, dass diese durch Zahlung, Verjährung, Nachlass oder Verzicht der Gläubiger hinfällig geworden sind, sowie Personen, gegen die der Konkurs mangels Aktiven eingestellt worden ist,
 d. Personen, die mit der Bezahlung von Steuern im Verzug sind,
 e. Personen, die durch rechtskräftiges Urteil von der Jagdberechtigung ausgeschlossen sind,
 f.
@@ -138,9 +136,9 @@ g. Personen, die sich nicht über die erforderlichen jagdlichen Fähigkeiten aus
 h. Personen, die durch ihr Verhalten bewiesen haben, dass sie die
 Schusswaffe unvorsichtig führen,
 i.
-Personen, die einmal wegen schwerer oder mehrmals wegen
-leichter Verletzung der Jagd- und Fischereivorschriften oder
-wegen Missachtung von jagdlichen Vorschriften im Zusammenhang mit seuchenpolizeilichen Massnahmen bestraft worden sind,
+Personen, die einmal wegen schwerer oder mehrmals wegen leichter Verletzung der Jagd- und Fischereivorschriften oder wegen
+Missachtung von jagdlichen Vorschriften im Zusammenhang mit
+seuchenpolizeilichen Massnahmen bestraft worden sind,
 k. Personen, die wegen eines Verbrechens oder wegen eines vorsätzlich begangenen Vergehens zu einer Freiheitsstrafe verurteilt
 worden sind.
 2 In den Fällen gemäss lit. h, i und k hat die zuständige Direktion21
@@ -173,8 +171,7 @@ einen Wochenpass bewerben, sind von der Jägerprüfung befreit.
 4 Der Regierungsrat erlässt die Prüfungsvorschriften5 und bestellt
 eine Prüfungskommission.
 5 Der Regierungsrat kann mit andern Kantonen und mit Nachbarländern Gegenrechtserklärungen über die Anerkennung von Fähigkeitsausweisen austauschen.
-§ 15. Jagdpass und Jagdkarte sind den mit der Jagdaufsicht
-betrauten Personen auf Verlangen vorzuweisen.
+§ 15. Jagdpass und Jagdkarte sind den mit der Jagdaufsicht betrauten Personen auf Verlangen vorzuweisen.
 § 16.25 1 Jagdpässe werden für das ganze Jahr, für einzelne Wochen
 oder Tage ausgestellt.
 2 Die zuständige Direktion setzt die Gebühren fest. Sie betragen
@@ -190,7 +187,7 @@ er nicht hätte verabfolgt werden dürfen.
 Schaden, den er oder die von ihm dabei verwendeten Hunde verursachen. Er ist verpflichtet, sich für den Schaden bei einer in der
 Schweiz konzessionierten Versicherungsgesellschaft zu versichern.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 5
 
@@ -270,7 +267,7 @@ ist die Jagd verboten.
 2 Bei der Jagd darf die Schussabgabe nicht aus einem Motorfahrzeug erfolgen. Das Fahrzeug darf auch nicht als Deckung oder als Auflage für das Gewehr benützt werden.
 3 Die Jagd auf Wasservögel aus einem Boot mit laufendem Motor
 ist untersagt.17
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 7
 
@@ -283,9 +280,7 @@ Gesetz über Jagd und Vogelschutz
 Pächter über, so darf der alte Pächter ohne Bewilligung des neuen
 keine Rehgeissen mehr erlegen.
 § 31. 1 Das Einfangen und Erlegen von geschütztem Wild, das
-vorsätzliche Zerstören von Nestern und Bruten des Jagdgeflügels
-während der Brutzeit sowie das Ausnehmen der Eier desselben sind
-verboten.
+vorsätzliche Zerstören von Nestern und Bruten des Jagdgeflügels während der Brutzeit sowie das Ausnehmen der Eier desselben sind verboten.
 2 Haarwild darf nur in öffentlichen Wildgärten, Vögel dürfen nur in
 öffentlichen Volieren gefangengehalten werden. Die zuständige Direktion21 kann Privatpersonen mit Zustimmung des Jagdpächters das Einfangen und Gefangenhalten von jagdbaren Tieren gestatten.
 3 Die zuständige Direktion21 kann die Bewilligung zur Ausübung
@@ -330,8 +325,7 @@ verfolgen, ist verboten.
 § 34. Gefallenes Wild gehört dem Pächter, in Schongebieten dem
 Staat oder der Gemeinde, die das Schongebiet geschaffen hat.
 § 35. 1 Die Revierpächter haben jährlich nach beendeter Jagdzeit
-der zuständigen Direktion21 Art und Zahl der in ihren Revieren
-erlegten oder als Fallwild aufgefundenen Tiere mitzuteilen.
+der zuständigen Direktion21 Art und Zahl der in ihren Revieren erlegten oder als Fallwild aufgefundenen Tiere mitzuteilen.
 2 Die zuständige Direktion21 regelt die Einzelheiten für die Bestandesmeldungen über die jagdbaren und die geschützten Tiere.
 § 36. 1 Die Verwendung von mehr als zweischüssigen automatischen Waffen, Repetierschrotwaffen, Schrotflinten mit grösserem
 Kaliber als 12, Luftgewehren und Luftpistolen sowie von Flobert- und
@@ -344,7 +338,7 @@ im Innern von Gebäuden, unter Vordächern und in eingefriedigten
 Geflügelhöfen und Kleintierhaltungen unter Verwendung von Kastenfallen gestattet. Sie können dieses Recht jagdberechtigten Personen
 des betreffenden Reviers übertragen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 9
 
@@ -401,9 +395,8 @@ Weinlese verschlossen. Vorbehalten ist der Abschuss von Dachsen.
 Füchsen, Iltissen10, Mardern, Eichhörnchen10, Elstern, Eichelhähern, Krähen12 sowie von Haus- und Feldsperlingen im Umkreis
 von 100 Metern von ihren Wohn- und Wirtschaftsgebäuden. Einsam gelegene Gebäude können als Wohn- und Wirtschaftsgebäude
 nur gelten, wenn und solange sie dauernd bewohnt oder mit Haustieren besetzt sind, die täglicher Wartung bedürfen;
-– zur Zeit der Fruchtreife das Erlegen von Amseln, Drosseln14,
-Staren sowie von Haus- und Feldsperlingen in Weinbergen, Obstund Beerenpflanzungen, von Dachsen in Weinbergen und von
-Eichhörnchen10 in Obstgärten;
+– zur Zeit der Fruchtreife das Erlegen von Amseln, Drosseln14, Staren sowie von Haus- und Feldsperlingen in Weinbergen, Obst- und
+Beerenpflanzungen, von Dachsen in Weinbergen und von Eichhörnchen10 in Obstgärten;
 – das Erlegen von Haus- und Feldsperlingen, Wildtauben13 und verwilderten Haustauben, Krähen12 und wilden Enten15 in Getreideäckern, Gärtnereien und Gemüsefeldern zu Zeiten, in denen sie
 daselbst Schaden anrichten können;
 – das Erlegen von Haus- und Feldsperlingen sowie Krähen12 in eingefriedigten Geflügelhöfen und Kleintierhaltungen;
@@ -414,7 +407,7 @@ kann den Gemeinden das Recht einräumen, den Bestand an verwilderten Haustauben 
 Schäden an Bauwerken oder im Interesse der Hygiene erforderlich
 ist.
 2 Für den bei der Ausübung dieser Befugnisse entstehenden Schaden sind die Grundbesitzer haftbar.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 11
 
@@ -422,12 +415,10 @@ ist.
 
 Gesetz über Jagd und Vogelschutz
 
-3 Grundeigentümer, Pächter und Verwalter von Gutsbetrieben
-können diese Befugnisse Angehörigen, die mit ihnen in Hausgemeinschaft leben, übertragen, sofern diese das 18. Altersjahr vollendet
-haben und Gewähr für untadelige Ausübung bieten. Verwalter von
-Gutsbetrieben können diese Befugnisse überdies einem entsprechend
-ausgewiesenen Stellvertreter übertragen. Für den bei Ausübung dieser
-Befugnisse entstehenden Schaden sind Grundeigentümer oder Pächter und bevollmächtigte Personen solidarisch haftbar.
+3 Grundeigentümer, Pächter und Verwalter von Gutsbetrieben können diese Befugnisse Angehörigen, die mit ihnen in Hausgemeinschaft
+leben, übertragen, sofern diese das 18. Altersjahr vollendet haben und
+Gewähr für untadelige Ausübung bieten. Verwalter von Gutsbetrieben können diese Befugnisse überdies einem entsprechend ausgewiesenen Stellvertreter übertragen. Für den bei Ausübung dieser Befugnisse entstehenden Schaden sind Grundeigentümer oder Pächter und
+bevollmächtigte Personen solidarisch haftbar.
 4 Grundeigentümer und Pächter können diese Befugnisse jagdberechtigten Personen des betreffenden Reviers, für Rebberge auch
 den Traubenwächtern übertragen. Die bevollmächtigten Personen
 sind für den entstehenden Schaden haftbar.
@@ -461,8 +452,8 @@ Gesetz über Jagd und Vogelschutz
 3 Aus dem kantonalen Wildschadenfonds werden dem Pächter zurückerstattet:
 1. 100% für Schäden durch geschütztes Wild,
 2. bis 80% für Schäden durch Wildschweine und Eichhörnchen9,
-3. bis 70% für Schäden durch jagdbares Raubwild und jagdbare
-Vögel, ausgenommen Fasane.
+3. bis 70% für Schäden durch jagdbares Raubwild und jagdbare Vögel,
+ausgenommen Fasane.
 4 Die Schadenersatzpflicht kann ermässigt oder aufgehoben werden, wenn der Geschädigte zweckmässige und zumutbare Abwehrmassnahmen unterlassen hat.
 5 Von der Wildschadenvergütung sind ausgeschlossen:
 1. Schäden durch bundesrechtlich geschützte Vögel,
@@ -476,18 +467,19 @@ werden darf und diese nicht erteilt worden ist,
 Massnahmen zur Verhütung der Wildschäden im Wald. Ein von der
 zuständigen Direktion festzusetzender Beitrag an das Material und die
 Erstellungskosten geeigneter Abwehrmittel wird vom Staat und vom
-Jagdpächter je zur Hälfte getragen. Der Rest geht zu Lasten des Waldeigentümers. Der Anteil des Staates wird dem kantonalen Wildschadenfonds belastet.27
+Jagdpächter je zur Hälfte getragen. Der Rest geht zulasten des Waldeigentümers. Der Anteil des Staates wird dem kantonalen Wildschadenfonds belastet.27
 2 Auf Begehren des Bewirtschafters, der seine durch das Wild gefährdeten Obst- und Gemüsekulturen in der offenen Flur zweckmässig
-einzäunen will, übernimmt der Staat die Kosten des Zaunmaterials zu
-Lasten des kantonalen Wildschadenfonds. In derart geschützten Kulturen besteht ein Anspruch auf Wildschadenvergütung nur, wenn der
+einzäunen will, übernimmt der Staat die Kosten des Zaunmaterials
+zulasten des kantonalen Wildschadenfonds. In derart geschützten Kulturen besteht ein Anspruch auf Wildschadenvergütung nur, wenn der
 Bewirtschafter den Zaun ordnungsgemäss unterhalten hat.
-3 Für Wildschadenverhütungsmassnahmen im Rahmen eines naturnahen Waldbaues ohne Flächenschutzmassnahmen sowie an besonders wildschadengefährdeten Orten in der offenen Flur kann vom
-Staat ein Beitrag geleistet werden.
+3 Für Wildschadenverhütungsmassnahmen im Rahmen eines naturnahen Waldbaues ohne Flächenschutzmassnahmen sowie an besonders
+wildschadengefährdeten Orten in der offenen Flur kann vom Staat ein
+Beitrag geleistet werden.
 § 46.30 Können sich der Geschädigte und der Jagdpächter über
 einen Wildschaden nicht einigen, entscheidet die zuständige Direktion.
 §§ 47 und 48.31
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 13
 
@@ -499,17 +491,17 @@ IV. Vogelschutz
 § 49. Alle Vogelarten, die nicht nach der Gesetzgebung des Bundes oder Kantons jagdbar sind, stehen unter öffentlichem Schutz.
 § 50. 1 Die geschützten Vögel dürfen, soweit nicht Gesetze oder
 Verordnungen Ausnahmen gestatten, weder gefangen noch getötet,
-noch feilgeboten, veräussert oder erworben, noch der Eier oder Jungen beraubt werden. Widerrechtliche und vorsätzliche Zerstörung
-ihrer Nester während der Brutzeit ist strafbar.
+noch feilgeboten, veräussert oder erworben, noch der Eier oder Jungen
+beraubt werden. Widerrechtliche und vorsätzliche Zerstörung ihrer
+Nester während der Brutzeit ist strafbar.
 2 Der Kauf und Verkauf von Bälgen und Federn einheimischer,
 geschützter Vögel zu Modezwecken ist verboten. Die Präparatoren
 sind verpflichtet, den Behörden auf Verlangen über die Herkunft der
 von ihnen präparierten Vögel Auskunft zu geben.
 3 Die zuständige Direktion21 kann mit Zustimmung der Bundesbehörden und des betreffenden Pächters einzelnen zuverlässigen Sachverständigen die Bewilligung erteilen, zu wissenschaftlichen Zwecken
 geschützte Vögel zu fangen oder zu erlegen und Nester und Eier von
-jagdbaren und von geschützten Vögeln zu sammeln, vorausgesetzt,
-dass die Sachverständigen kein Gewerbe daraus machen und der
-zuständigen Direktion21 Bericht erstatten.
+jagdbaren und von geschützten Vögeln zu sammeln, vorausgesetzt, dass
+die Sachverständigen kein Gewerbe daraus machen und der zuständigen Direktion21 Bericht erstatten.
 § 51. 1 Die Direktion29 unterstützt Massnahmen zur Erhaltung und
 Vermehrung der geschützten Vogelarten, insbesondere durch Anlage
 von Vogelschutzgebieten, Schonung von Schilf- und Gebüschgruppen,
@@ -519,8 +511,7 @@ gewähren.19
 2 Bei Meliorationen, Bodenverbesserungen usw. soll soweit möglich für zweckmässigen Ersatz der verschwindenden Nistgelegenheiten
 für Vögel und für Schutzstätten des Wildes gesorgt werden.
 § 52. Die Erziehungsbehörden sorgen dafür, dass die Jugend mit
-den freilebenden Tieren bekannt gemacht und zu ihrer Schonung
-angehalten wird.
+den freilebenden Tieren bekannt gemacht und zu ihrer Schonung angehalten wird.
 
 V. Jagdaufsicht
 § 53. 1 Die zuständige Direktion21 verwaltet das Jagdregal und
@@ -563,7 +554,7 @@ den Statthalterämtern.
 unerlaubter Jagd gebrauchten Waffen und Fanggeräte sind zu beschlagnahmen. Die zuständige Direktion21 bestimmt, was mit den beschlagnahmten Gegenständen zu geschehen hat. Der Jagdfrevler hat in
 Pachtrevieren dem Jagdpächter, in Schongebieten dem Staate beziehungsweise der Gemeinde den Wert des gefrevelten Wildes zu vergüten.
 § 58.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 15
 
@@ -640,6 +631,8 @@ In Kraft seit 1. Januar 2011.
 31 Aufgehoben durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen
 Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 587; ABl 2009,
 1489). In Kraft seit 1. Januar 2011.
-1. 1. 11 - 71
+32 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
+vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+1. 1. 13 - 79
 
 17
