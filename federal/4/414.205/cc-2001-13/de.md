@@ -4,8 +4,8 @@ sr: "414.205"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/13"
 title: "Vereinbarung vom 14. Dezember 2000 zwischen dem Bund und den Universitätskantonen über die Zusammenarbeit im universitären Hochschulbereich"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/13/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-13-20010101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/13/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-13-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Hochschulbereich
 
 414.205
 
-vom 4. Dezember 2000 (Stand am 16. Januar 2001)
+vom 14. Dezember 2000 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Universitätsförderungsgesetz vom 8. Oktober 19991 (UFG),
@@ -47,9 +47,9 @@ Art. 3
 
 Ziele
 
-1 Um die Qualität von Lehre und Forschung zu fördern, setzen sich der Bund und
+1 Um die Qualität von Lehre und Forschung zu fördern, setzen sich der Bund und die
 
-die Universitätskantone ein für:
+Universitätskantone ein für:
 a.
 
 die Bildung von Netzwerken und Kompetenzzentren im Hochschulbereich;
@@ -57,6 +57,11 @@ die Bildung von Netzwerken und Kompetenzzentren im Hochschulbereich;
 b.
 
 den Wettbewerb unter den universitären Hochschulen;
+
+c.
+
+günstige Rahmenbedingungen für die internationale Zusammenarbeit im
+Hochschulbereich;
 
 AS 2001 67
 1
@@ -67,15 +72,9 @@ In der AS nicht veröffentlicht.
 1
 
 414.205
+d.
 
 Hochschule
-
-c.
-
-günstige Rahmenbedingungen für die internationale Zusammenarbeit im
-Hochschulbereich;
-
-d.
 
 die Umsetzung des Wissens im Forschungsbereich.
 
@@ -83,7 +82,8 @@ die Umsetzung des Wissens im Forschungsbereich.
 
 a.
 
-den Studierenden unter Vorbehalt der Voraussetzungen für die Immatrikulation und der entsprechenden Bestimmungen in der Interkantonalen Universitätsvereinbarung vom 20. Februar 19973 das Studium ihrer Wahl ermöglichen;
+den Studierenden unter Vorbehalt der Voraussetzungen für die Immatrikulation und der entsprechenden Bestimmungen in der Interkantonalen Universitätsvereinbarung vom 20. Februar 19973 das Studium ihrer Wahl
+ermöglichen;
 
 b.
 
@@ -124,10 +124,6 @@ Zusammensetzung
 
 1 Mitglieder der Schweizerischen Universitätskonferenz sind:
 
-3
-
-2
-
 a.
 
 die Erziehungsdirektorinnen und Erziehungsdirektoren der Universitätskantone;
@@ -139,19 +135,26 @@ werden;
 
 c.
 
-die Staatssekretärin oder der Staatssekretär für Wissenschaft und Forschung;
+die Staatssekretärin oder der Staatssekretär4 für Bildung, Forschung und Innovation;
 
 d.
 
 die Präsidentin oder der Präsident des ETH-Rates.
 
+2 Mit beratender Stimme nehmen an den Sitzungen teil:
+
+3
+4
+
+2
+
 SR 414.23
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Erlass berücksichtigt.
 
 Zusammenarbeit im universitären Hochschulbereich
 
 414.205
-
-2 Mit beratender Stimme nehmen an den Sitzungen teil:
 
 a.
 
@@ -159,12 +162,11 @@ die Präsidentin oder der Präsident der Rektorenkonferenz;
 
 b.
 
-die Direktorin oder der Direktor des Bundesamtes für Bildung und Wissenschaft;
+die Vizedirektorin oder der Vizedirektor des Bereichs Bildung im Staatssekretariat für Bildung, Forschung und Innovation;
 
 c.
 
-die Direktorin oder der Direktor des Bundesamtes für Berufsbildung und
-Technologie.
+…5.
 
 3 Weitere Personen können eingeladen werden, mit beratender Stimme an den Sit-
 
@@ -195,7 +197,8 @@ gewährt projektgebundene Beiträge;
 c.
 
 beurteilt periodisch die Zuteilung der Nationalen Forschungsschwerpunkte
-unter dem Gesichtspunkt einer gesamtschweizerischen Aufgabenteilung unter den Hochschulen;
+unter dem Gesichtspunkt einer gesamtschweizerischen Aufgabenteilung
+unter den Hochschulen;
 
 d.
 
@@ -225,7 +228,8 @@ für eine ausgeglichene Arbeitsteilung im universitären Hochschulbereich.
 
 3 Sie informiert über die einschlägigen Geschäfte regelmässig:
 
-4
+5
+6
 
 a.
 
@@ -233,12 +237,13 @@ die Vereinbarungspartner;
 
 b.
 
-die Kommission Universitätsvereinbarung nach Artikel 16 der Interkantonalen Universitätsvereinbarung vom 20. Februar 19974;
+die Kommission Universitätsvereinbarung nach Artikel 16 der Interkantonalen Universitätsvereinbarung vom 20. Februar 19976;
 
 c.
 
 die EDK.
 
+Diese Bestimmung ist ab 1. Jan. 2013 gegenstandslos.
 SR 414.23
 
 3
@@ -307,9 +312,11 @@ Beschlüsse
 
 1 Jedes Mitglied der Schweizerischen Universitätskonferenz verfügt über eine Stimme.
 2 Die Beschlüsse nach Artikel 5 Absatz 4 und Artikel 6 Absatz 1 Buchstaben a und
+
 c–f werden mit qualifiziertem Mehr von zwei Dritteln der Stimmen aller Mitglieder
 gefasst. Diese Beschlüsse sind rechtsgültig, sofern die Mitglieder der Schweizerischen Universitätskonferenz, die ihnen zustimmen, mehr als die Hälfte der Studierenden repräsentieren, die an den in der Schweizerischen Universitätskonferenz vertretenen universitären Hochschulen immatrikuliert sind.
 3 Die Beschlüsse nach Artikel 6 Absatz 1 Buchstabe b werden mit einfachem Mehr
+
 der Stimmen aller Mitglieder gefasst. Sie müssen überdies die Zustimmung jener
 Mitglieder finden, die an den Projekten finanziell beteiligt sind.
 4 Die übrigen Beschlüsse werden mit einfachem Mehr der Stimmen aller Mitglieder
@@ -328,7 +335,8 @@ Rechtsmittel
 
 1 Die
 
-Beschlüsse der Schweizerischen Universitätskonferenz nach Artikel 6 Absatz 1 Buchstaben b und d können bei einer Schiedsinstanz angefochten werden.
+Beschlüsse der Schweizerischen Universitätskonferenz nach Artikel 6
+Absatz 1 Buchstaben b und d können bei einer Schiedsinstanz angefochten werden.
 
 2 Die Schiedsinstanz besteht aus drei Mitgliedern. Das Eidgenössische Justiz- und
 
@@ -337,10 +345,12 @@ bestimmen je ein Mitglied; diese bestimmen selber das dritte Mitglied. Die Amtsd
 3 Die Schiedsinstanz organisiert sich selbst; das Sekretariat wird von der Präsidentin
 
 oder dem Präsidenten wahrgenommen.
-4 Das Verfahren vor der Schiedsinstanz richtet sich im Übrigen nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 19685.
+4 Das Verfahren vor der Schiedsinstanz richtet sich im Übrigen nach dem Verwal-
+
+tungsverfahrensgesetz vom 20. Dezember 19687.
 5 Die Entscheidungen der Schiedsinstanz können nach Artikel 98 Buchstabe e des
 
-Bundesrechtspflegegesetzes vom 16. Dezember 19436 beim Bundesgericht mittels
+Bundesrechtspflegegesetzes vom 16. Dezember 19438 beim Bundesgericht mittels
 Verwaltungsgerichtsbeschwerde angefochten werden.
 Art. 10
 
@@ -350,8 +360,12 @@ Zusammenarbeit mit dem Fachhochschulbereich
 
 Organen im Fachhochschulbereich zusammen.
 2 Sie gibt zusammen mit diesen Organen Empfehlungen ab für den Übertritt von den
+
 Fachhochschulen zu den universitären Hochschulen und umgekehrt.
 3 Sie fördert:
+
+7
+8
 
 a.
 
@@ -369,6 +383,27 @@ d.
 
 ein gemeinsames Vorgehen im Bereich der Qualitätssicherung.
 
+SR 172.021
+[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
+767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
+1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
+Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665 Ziff.
+II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5, 1992
+288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
+1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
+Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art.
+11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003
+2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985
+Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art.
+131 Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
+
+5
+
+414.205
+
+Hochschule
+
 3. Abschnitt: Rektorenkonferenz der Schweizer Universitäten
 Art. 11
 
@@ -377,20 +412,7 @@ Bezeichnung
 Gemeinsames Organ der Leitungen der schweizerischen universitären Hochschulen
 nach Artikel 8 UFG und Artikel 8 des Konkordats ist die Rektorenkonferenz der
 Schweizer Universitäten.
-
-5
-6
-
-SR 172.021
-SR 173.110
-
-5
-
-414.205
-
 Art. 12
-
-Hochschule
 
 Zusammensetzung
 
@@ -420,7 +442,8 @@ mit den in Artikel 3 genannten Zielen in Zusammenhang stehen.
 
 a.
 
-Sie bereitet Beschlüsse der Schweizerischen Universitätskonferenz nach Artikel 6 Absatz 1 Buchstabe a vor.
+Sie bereitet Beschlüsse der Schweizerischen Universitätskonferenz nach
+Artikel 6 Absatz 1 Buchstabe a vor.
 
 b.
 
@@ -429,8 +452,8 @@ Artikel 6 Absatz 1 Buchstaben b–f vorgängig Stellung.
 
 c.
 
-Sie erarbeitet zuhanden der Schweizerischen Universitätskonferenz und
-nach deren Weisungen die Universitätsplanung.
+Sie erarbeitet zuhanden der Schweizerischen Universitätskonferenz und nach
+deren Weisungen die Universitätsplanung.
 
 d.
 
@@ -441,9 +464,8 @@ e.
 Sie setzt jene Beschlüsse der Schweizerischen Universitätskonferenz, die in
 die Zuständigkeit der Mitglieder der Rektorenkonferenz gehören, um.
 
-3 Die Rektorenkonferenz ergreift überdies
+3 Die Rektorenkonferenz ergreift überdies im Rahmen der Zuständigkeiten ihrer
 
-im Rahmen der Zuständigkeiten ihrer
 Mitglieder Massnahmen und Initiativen, die sie für die Förderung der Ziele einer
 gemeinsamen Universitätspolitik als nützlich erachtet, insbesondere zur Gestaltung
 der Studienpläne und zur Vergleichbarkeit von Abschlüssen. Sie informiert die
@@ -469,14 +491,14 @@ Art. 15
 Kommissionen und Arbeitsgruppen
 
 Die Schweizerische Universitätskonferenz und die Rektorenkonferenz können
-Kommissionen und Arbeitsgruppen einsetzen sowie Expertinnen und Experten beauftragen.
+Kommissionen und Arbeitsgruppen einsetzen sowie Expertinnen und Experten
+beauftragen.
 Art. 16
 
 Generalsekretariate
 
-1 Die Schweizerische Universitätskonferenz und
+1 Die Schweizerische Universitätskonferenz und die Rektorenkonferenz verfügen
 
-die Rektorenkonferenz verfügen
 über je ein Generalsekretariat. Die Sekretariate arbeiten eng zusammen. Sie haben
 ihren Sitz in Bern.
 2 Jede Konferenz ernennt einen Generalsekretär oder eine Generalsekretärin.
@@ -505,9 +527,9 @@ Art. 18
 
 Konstituierung
 
-1 Der Bund und die Universitätskantone setzen ein unabhängiges Organ für Akkre-
+1 Der Bund und die Universitätskantone setzen ein unabhängiges Organ für Akkredi-
 
-ditierung und Qualitätssicherung im universitären Hochschulbereich (Organ) ein.
+tierung und Qualitätssicherung im universitären Hochschulbereich (Organ) ein.
 2 Die Schweizerische Universitätskonferenz erlässt für das Organ eine Geschäftsord-
 
 nung. Das Organ organisiert und verwaltet sich im Rahmen dieser Geschäftsordnung
@@ -517,7 +539,6 @@ selbst. Es verfügt über eine eigene Rechnung. Es hat seinen Sitz in Bern.
 7
 
 414.205
-
 Art. 19
 
 Hochschule
@@ -539,12 +560,15 @@ Es umschreibt die Anforderungen an die Qualitätssicherung und prüft regelmäss
 
 b.
 
-Es unterbreitet Vorschläge für ein gesamtschweizerisches Verfahren der Akkreditierung für die Institutionen, die für sich eine solche für einzelne ihrer
-Studiengänge oder insgesamt beantragen.
+Es unterbreitet Vorschläge für ein gesamtschweizerisches Verfahren der
+Akkreditierung für die Institutionen, die für sich eine solche für einzelne
+ihrer Studiengänge oder insgesamt beantragen.
 
 c.
 
-Es führt, gestützt auf die von der Schweizerischen Universitätskonferenz erlassenen Richtlinien, Akkreditierungsverfahren durch für Institutionen, welche für sich eine Akkreditierung beantragen.
+Es führt, gestützt auf die von der Schweizerischen Universitätskonferenz
+erlassenen Richtlinien, Akkreditierungsverfahren durch für Institutionen,
+welche für sich eine Akkreditierung beantragen.
 
 d.
 
@@ -563,10 +587,11 @@ Es kann im Rahmen des Jahresprogrammes und in Absprache mit der Rektorenkonferen
 5 Es kann gegen Entgelt weitere Leistungen für die Vereinbarungspartner oder für
 
 Dritte in deren eigenem Zuständigkeitsbereich erbringen.
-6 Die Geschäftsstelle des Organs erteilt Auskünfte über die Akkreditierung von Insti-
+6 Die
 
-tutionen und Studiengängen sowie in Abstimmung mit der Rektorenkonferenz über
-die Anerkennung schweizerischer und ausländischer Studienabschlüsse.
+Geschäftsstelle des Organs erteilt Auskünfte über die Akkreditierung von
+Institutionen und Studiengängen sowie in Abstimmung mit der Rektorenkonferenz
+über die Anerkennung schweizerischer und ausländischer Studienabschlüsse.
 Art. 20
 
 Organisation
@@ -585,12 +610,11 @@ einer Geschäftsstelle.
 
 Gebiet der universitären Akkreditierung; davon müssen zwei aus dem Ausland
 stammen.
-3 Die Präsidentin oder der Präsident und die übrigen Mitglieder des wissenschaftli-
+3 Die Präsidentin oder der Präsident und die übrigen Mitglieder des wissenschaft-
 
-chen Beirats werden auf Antrag der Rektorenkonferenz von der Schweizerischen
+lichen Beirats werden auf Antrag der Rektorenkonferenz von der Schweizerischen
 Universitätskonferenz auf eine Amtsperiode von vier Jahren gewählt. Einmalige
 Wiederwahl ist möglich.
-
 8
 
 Zusammenarbeit im universitären Hochschulbereich
@@ -648,9 +672,10 @@ g.
 
 vertritt das Organ an internationalen Konferenzen im Bereich Akkreditierung und Qualitätssicherung.
 
-3 Die übrigen Zuständigkeiten und Aufgaben sind in der Geschäftsordnung des Or-
+3 Die
 
-gans festgehalten.
+übrigen Zuständigkeiten und Aufgaben sind in der Geschäftsordnung des
+Organs festgehalten.
 Art. 22
 
 Personal
@@ -669,9 +694,11 @@ Finanzierung
 schen Universitätskonferenz ausgelöst werden, zur Hälfte vom Bund und zur Hälfte
 von den Universitätskantonen getragen.
 2 Die Universitätskantone legen den Verteilungsschlüssel unter sich fest.
-3 Das Organ erhebt Gebühren für die erbrachten Leistungen nach Artikel 19 Ab-
+3 Das
 
-satz 5. Diese müssen grundsätzlich kostendeckend sein und werden in der Geschäftsordnung des Organs geregelt.
+Organ erhebt Gebühren für die erbrachten Leistungen nach Artikel 19
+Absatz 5. Diese müssen grundsätzlich kostendeckend sein und werden in der
+Geschäftsordnung des Organs geregelt.
 
 9
 
@@ -691,20 +718,20 @@ Inkrafttreten
 
 Universitätskantone sie unterzeichnet haben. Sie bleibt rechtsgültig, solange diese
 Bedingung erfüllt ist.
-2 Der Bundesrat bestimmt im Einvernehmen mit den dieser Vereinbarung beigetretenen Universitätskantonen das Inkrafttreten.
+2 Der Bundesrat bestimmt im Einvernehmen mit den dieser Vereinbarung beigetre-
 
+tenen Universitätskantonen das Inkrafttreten.
 Art. 25
 
 Kündigung
 
 Die vorliegende Vereinbarung kann von jedem Vereinbarungspartner unter Beachtung einer Kündigungsfrist von drei Jahren auf Ende eines Kalenderjahres gekündigt
 werden.
-
 (Es folgen die Unterschriften)
-Datum des Inkrafttretens: 1. Januar 20017
+Datum des Inkrafttretens: 1. Januar 20019
 
-7
+9
 
 10
 
-BRB vom 4. Dez. 2000 (AS 2001 77)
+BRB vom 4. Dez. 2000
