@@ -4,93 +4,56 @@ sr: "837.056.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/275"
 title: "Ordinanza del DEFR del 18 giugno 2003 concernente le tariffe di rimborso delle spese causate dalla frequentazione di corsi organizzati nell'ambito dell'assicurazione contro la disoccupazione"
 lang: "it"
-version: "2003-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/275/20030701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-275-20030701-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/275/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2003-275-20130101-it-xml-5.xml"
+format: "akn"
 ---
 
 837.056.2
-Ordinanza del DFE
-concernente le tariffe di rimborso delle spese causate
-dalla frequentazione di corsi organizzati nell’ambito
-dell’assicurazione contro la disoccupazione
-del 18 giugno 2003 (Stato 1° luglio 2003)
 
-Il Dipartimento federale dell’economia pubblica,
-visto l’articolo 85 capoverso 3 dell’ordinanza del 31 agosto 19831 sull’assicurazione
-contro la disoccupazione (OADI),
+Ordinanza del DEFR<br>concernente le tariffe di rimborso delle spese causate<br>dalla frequentazione di corsi organizzati nell’ambito dell’assicurazione contro la disoccupazione
+
+del 18 giugno 2003 (Stato 1° gennaio 2013)
+
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^1],
+
+visto l’articolo 85 capoverso 3 dell’ordinanza del 31 agosto 1983[^2] sull’assicurazione contro la disoccupazione (OADI),
+
 ordina:
 
-Art. 1
+###### Art. 1 Tariffe concernenti le spese di vitto nel luogo del corso
 
-Tariffe concernenti le spese di vitto nel luogo del corso
+<sup>1</sup>
 
-1 Il rimborso delle spese di vitto nel luogo del corso ammonta a:
+Il rimborso delle spese di vitto nel luogo del corso ammonta a:
 
-a.
+- a. 5 franchi per la prima colazione consumata all’esterno;
+- b. 15 franchi per il pasto principale consumato all’esterno.
 
-5 franchi per la prima colazione consumata all’esterno;
+<sup>2</sup> Se il partecipante a un corso può consumare i pasti al prezzo di costo in una mensa aziendale o in uno stabilimento analogo, il rimborso ammonta a 10 franchi per un pasto principale.
 
-b.
+###### Art. 2 Tariffe concernenti le spese di alloggio nel luogo del corso
 
-15 franchi per il pasto principale consumato all’esterno.
+<sup>1</sup> Il rimborso delle spese di alloggio nel luogo del corso ammonta a 300 franchi il mese.
 
-2 Se il partecipante a un corso può consumare i pasti al prezzo di costo in una mensa
+<sup>2</sup> Al partecipante a un corso che deve alloggiare in albergo a causa della breve durata del corso o per altri motivi di forza maggiore è rimborsato l’80 per cento delle spese attestate, ma al massimo 80 franchi per notte.
 
-aziendale o in uno stabilimento analogo, il rimborso ammonta a 10 franchi per un
-pasto principale.
-Art. 2
+<sup>3</sup> Il capoverso 2 non è applicabile al sussidio per le spese di soggiorno settimanale.
 
-Tariffe concernenti le spese di alloggio nel luogo del corso
+###### Art. 3 Tariffe concernenti le spese di viaggio
 
-1 Il rimborso delle spese di alloggio nel luogo del corso ammonta a 300 franchi il
+Il rimborso delle spese di viaggio in caso di utilizzazione di un veicolo privato ammonta per chilometro a:
 
-mese.
-2 Al partecipante a un corso che deve alloggiare in albergo a causa della breve durata
+- a. 50 centesimi per le autovetture;
+- b. 25 centesimi per le motociclette;
+- c. 10 centesimi per i ciclomotori.
 
-del corso o per altri motivi di forza maggiore è rimborsato l’80 per cento delle spese
-attestate, ma al massimo 80 franchi per notte.
-3 Il capoverso 2 non è applicabile al sussidio per le spese di soggiorno settimanale.
+###### Art. 4 Abrogazione del diritto previgente ed entrata in vigore
 
-Art. 3
+<sup>1</sup> L’ordinanza del 3 dicembre 1990[^3] concernente le tariffe di rimborso delle spese causate dalla frequentazione di corsi organizzati nell’ambito dell’assicurazione contro la disoccupazione è abrogata.
 
-Tariffe concernenti le spese di viaggio
+<sup>2</sup> La presente ordinanza entra in vigore il 1° luglio 2003.
 
-Il rimborso delle spese di viaggio in caso di utilizzazione di un veicolo privato
-ammonta per chilometro a:
-a.
-
-50 centesimi per le autovetture;
-
-b.
-
-25 centesimi per le motociclette;
-
-c.
-
-10 centesimi per i ciclomotori.
-
-RU 2003 1852
-1
-RS 837.02
-
-1
-
-837.056.2
-
-Art. 4
-
-Assicurazione contro la disoccupazione
-
-Abrogazione del diritto previgente ed entrata in vigore
-
-1 L’ordinanza del 3 dicembre 19902 concernente le tariffe di rimborso delle spese
-
-causate dalla frequentazione di corsi organizzati nell’ambito dell’assicurazione contro la disoccupazione è abrogata.
-2 La presente ordinanza entra in vigore il 1° luglio 2003.
-
-2
-
-2
-
-[RU 1990 2047]
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^2]: RS 837.02
+[^3]: [RU 1990 2047]
