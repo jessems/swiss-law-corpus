@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/71179/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/71180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -575,13 +575,13 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Anhang
 
 Durchführung der Prämienverbilligung im
-Jahre 2012 32)
+Jahre 2013 36)
 1.
 
 Selbstbehalt
 
 Ein Anspruch auf Beiträge zur Prämienverbilligung kann geltend
-gemacht werden, wenn die anrechenbaren Prämien 17,5 Prozent
+gemacht werden, wenn die anrechenbaren Prämien 19,0 Prozent
 des anrechenbaren Einkommens übersteigen.
 
 2.
@@ -591,22 +591,22 @@ Verfahren
 
 1 Die Richtprämien gemäss § 11 des Dekrets (Jahresprämien)
 werden für die Prämienregion 1 (Stadt Schaffhausen und Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1986 und älter
-Fr. 4’488.—
-b) Personen der Jahrgänge 1987 - 1993
-Fr. 4’092.—
-c) Kinder (Jahrgänge 1994 und jünger)
+a) Personen der Jahrgänge 1987 und älter
+Fr. 4’596.—
+b) Personen der Jahrgänge 1988 - 1994
+Fr. 4’272.—
+c) Kinder (Jahrgänge 1995 und jünger)
 Fr. 1’068.—
 2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1986 und älter
-Fr. 4’200.—
-b) Personen der Jahrgänge 1987 - 1993
-Fr. 3’780.—
-c) Kinder (Jahrgänge 1994 und jünger)
+a) Personen der Jahrgänge 1987 und älter
+Fr. 4’284.—
+b) Personen der Jahrgänge 1988 - 1994
+Fr. 3’912.—
+c) Kinder (Jahrgänge 1995 und jünger)
 Fr. 996.—
 3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
 § 12 des Dekretes wird auf die Steuerfaktoren abgestellt, die an
-einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2012 verfügbar
+einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2013 verfügbar
 sind.
 
 3.
@@ -614,21 +614,22 @@ sind.
 Versand Antragsformulare
 
 Antragsformulare sind durch die AHV-Ausgleichskasse in der
-Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12
-des Dekrets die folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1986 und älter
-Fr. 25’075.—
-b) Alleinstehende Jahrgang 1987 bis 1991
-Fr. 22’815.—
+Prämienregion 1 jenen direkt besteuerten Personen zuzustellen,
+deren anrechenbares Einkommen im Sinne von § 12 des Dekrets
+die folgenden Grenzwerte unterschreitet:
+a) Alleinstehende Jahrgang 1987 und älter
+Fr. 23'660.—
+b) Alleinstehende Jahrgang 1988 bis 1992
+Fr. 21'950.—
 c) Verheiratete (gemeinsam besteuert)
-Fr. 50’720.—
-d) Zuschlag pro Kind Jahrgang 1994 und jünger
-Fr. 6'105.—
-e) Zuschlag pro Kind Jahrgang 1992 / 1993
-Fr. 23’385.—
+Fr. 47'850.—
+d) Zuschlag pro Kind Jahrgang 1995 und jünger
+Fr. 5'620.—
+e) Zuschlag pro Kind Jahrgang 1993 / 1994
+Fr. 22'485.—
 2 Für die Prämienregion 2 gelten folgende Grenzwerte:
-a) Alleinstehende Jahrgang 1986 und älter
-Fr. 23’430.—
+a) Alleinstehende Jahrgang 1987 und älter
+Fr. 22'020.—
 1
 
 12
@@ -637,27 +638,27 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-b) Alleinstehende Jahrgang 1987 bis 1991
+b) Alleinstehende Jahrgang 1988 bis 1992
 c) Verheiratete (gemeinsam besteuert)
-d) Zuschlag pro Kind Jahrgang 1994 und jünger
-e) Zuschlag pro Kind Jahrgang 1992 / 1993
+d) Zuschlag pro Kind Jahrgang 1995 und jünger
+e) Zuschlag pro Kind Jahrgang 1993 / 1994
 
 4.
 
 832.111
 
-Fr. 21’030.—
-Fr. 47’430.—
-Fr. 5'695.—
-Fr. 21’600.—
+Fr. 20'060.—
+Fr. 44'570.—
+Fr. 5'240.—
+Fr. 20'590.—
 
 Fristen
 
 Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2012;
-b) ordentliche Frist zur Einreichung der Anträge: 30. Juni 2012;
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2013;
+b) ordentliche Frist zur Einreichung der Anträge: 30. Juni 2013;
 c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
-15. August 2012.
+15. August 2013.
 
 5.
 
@@ -723,6 +724,8 @@ am 1. Januar 2012 (Amtsblatt 2011, S. 1736).
 2012 (Amtsblatt 2012, S. 745).
 35) Fassung gemäss RRB vom 22. Mai 2012, in Kraft getreten am 1.
 Juni 2012 (Amtsblatt 2012, S. 745).
+36) Fassung gemäss RRB vom 27. November 2012, in Kraft getreten
+am 1. Januar 2013 (Amtsblatt 2012, S. 1779).
 
 14
 
