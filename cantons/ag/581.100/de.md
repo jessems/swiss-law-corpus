@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.100"
 title: "Feuerwehrgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/494/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/106"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 581.100
 
 Feuerwehrgesetz * (FwG)
-Vom 23. März 1971 (Stand 1. Januar 2011)
+Vom 23. März 1971 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 27 der Kantonsverfassung, *
@@ -87,7 +87,14 @@ Führung der nötigen Kontrollen,
 3.
 Aufstellung des Arbeitsprogrammes,
 4. * Sorge für die Dienstbereitschaft der Mannschaft sowie der Geräte und Einrichtungen und jährliche Berichterstattung hierüber an den Gemeinderat zuhanden der Aargauischen Gebäudeversicherung,
+
+1
+
+2
+
+581.100
 5.
+
 Anträge an den Gemeinderat betreffend:
 a)
 Organisation und Ausrüstung,
@@ -99,16 +106,9 @@ d)
 Versicherung der Feuerwehr,
 e)
 Ernennung von Chargierten,
-
-1
-
-2
-
-581.100
 f)
-g)
-
 Besuch von Kursen,
+g)
 jährliche schriftliche Orientierung der Bevölkerung über die Feuermeldeorganisation.
 
 § 6a * Kostentragung
@@ -150,6 +150,10 @@ jährlichen Pflichtersatzes.
 Die Rekrutierung verpflichtet zur Leistung des aktiven Dienstes.
 6
 Nichtpflichtige können freiwillig Feuerwehrdienst leisten.
+
+3
+
+581.100
 § 8*
 Pflichtersatz, Bemessung
 1
@@ -161,10 +165,6 @@ Der Pflichtersatz beträgt 2 ‰ des steuerbaren Einkommens, mindestens Fr. 30.�
 höchstens Fr. 300.–. Er wird durch die Steuerkommission nach dem für die direkten
 Steuern geltenden Verfahren festgesetzt.
 3
-
-581.100
-3
-
 Er wird bei in tatsächlich und rechtlich ungetrennter Ehe lebenden Ehegatten für
 beide zusammen vom steuerbaren Einkommen der Ehegatten erhoben. Ist nur ein
 Ehegatte ersatzabgabepflichtig, wird der Pflichtersatz von der Hälfte des Einkommens der Ehegatten erhoben.
@@ -176,9 +176,7 @@ Diese Regelungen sind bei eingetragenen Partnerschaften sinngemäss anwendbar. *
 § 9*
 Befreiung vom aktiven Feuerwehrdienst
 Vom aktiven Feuerwehrdienst sind befreit:
-a)
-Mitglieder der eidgenössischen Räte, der eidgenössischen Gerichte, des Regierungsrates, der kantonalen Gerichte, Staatsanwälte, Bezirksamtmänner und
-ihre Stellvertreter, Gemeinderäte und Gemeindeschreiber, Seelsorger der Landeskirchen, Angestellte öffentlicher Verkehrsbetriebe und der Post-, Telefonund Telegrafenbetriebe sowie Angehörige der Kantons- und Gemeindepolizei;
+a) * Mitglieder der eidgenössischen Räte, der eidgenössischen Gerichte, des Regierungsrates, der kantonalen Gerichte, Staatsanwälte, Gemeinderäte und Gemeindeschreiber, Seelsorger der Landeskirchen, Angestellte öffentlicher Verkehrsbetriebe und der Post-, Telefon- und Telegrafenbetriebe sowie Angehörige der Kantons- und Gemeindepolizei;
 b)
 Personen, die wegen offensichtlicher körperlicher oder geistiger Gebrechen
 zum Feuerwehrdienst nicht befähigt sind oder sich nach vertrauensärztlichem
@@ -198,7 +196,13 @@ dienstuntauglich geworden ist, ist von der Leistung des Pflichtersatzes befreit.
 2
 Ebenso wird vom Pflichtersatz befreit, wer gestützt auf § 9 lit. b dieses Gesetzes
 keinen aktiven Feuerwehrdienst leistet. *
+1
+
+4
+
+581.100
 3
+
 Bei Ausscheiden aus dem aktiven Feuerwehrdienst wird der Pflichtersatz des
 Dienstpflichtigen oder, falls dieser in tatsächlich und rechtlich ungetrennter Ehe lebt,
 des Ehepaares wie folgt herabgesetzt: *
@@ -213,22 +217,14 @@ nach 20 Jahren Dienst um 80 %.
 Diese Regelung gilt auch bei eingetragenen Partnerschaften.
 4
 …*
-1
-
 § 11
 Einteilung der Mannschaft
 Bei der Rekrutierung und Einteilung ist auf die Eignung und nach Möglichkeit auf
 die Berufsverhältnisse und die persönlichen Wünsche Rücksicht zu nehmen.
-
-1
-
-4
-
-581.100
 2
-
 Jeder Dienstleistende ist verpflichtet, den ihm aufgetragenen Dienst und die ihm
 überbundene Charge zu übernehmen sowie die vorgeschriebenen Kurse zu besuchen.
+1
 
 § 12
 Krankheit und Unfall, Versicherung
@@ -266,9 +262,14 @@ i)
 die Versicherung der Feuerwehren,
 k)
 die Ordnungsbussen.
-2
-Das Reglement bedarf der Genehmigung durch die Aargauische Gebäudeversicherung. *
 1
+
+5
+
+581.100
+2
+
+Das Reglement bedarf der Genehmigung durch die Aargauische Gebäudeversicherung. *
 
 § 14
 Ordnungsbussen
@@ -287,9 +288,6 @@ Ein allfälliger Überschuss ist für Zwecke der Feuerwehr und zur Förderung de
 Löschwesens zurückzustellen.
 1
 
-5
-
-581.100
 2.3. Haftpflicht der Gemeinde
 § 16 *
 
@@ -315,9 +313,15 @@ Das Material und die Einrichtungen sind stets einsatzbereit zu halten und in jed
 Durch die Organisation von Piketten mit besonderen Gruppenalarmeinrichtungen
 ist der rasche Einsatz sicherzustellen. Soweit möglich sind mehrere Gemeinden in
 einer Alarmstelle zusammenzufassen.
+
+6
+
+581.100
 3
+
 Die Funktionsfähigkeit der Löscheinrichtungen, insbesondere der Löschreserve
 und der Alarmeinrichtungen, ist periodisch zu kontrollieren.
+
 § 19
 Besondere Löscheinrichtungen
 In grösseren gewerblichen und industriellen Betrieben sowie ohne Rücksicht auf
@@ -330,12 +334,8 @@ verantwortlich.
 Zu deren Handhabung ist das nötige Bedienungspersonal zu bestellen und auszubilden.
 1
 
-6
-
-581.100
 § 20
 Betriebsfeuerwehren und Löschgruppen
-1
 Wo es die Aargauische Gebäudeversicherung als notwendig erachtet, sind besondere Betriebsfeuerwehren oder Löschgruppen zu organisieren. Für diese sind Reglemente zu erlassen, welche der Genehmigung durch die Aargauische Gebäudeversicherung bedürfen. *
 2
 Alle Einrichtungen dieser Art sowie die Übungen der Betriebsfeuerwehren und
@@ -351,29 +351,13 @@ Aargauische Gebäudeversicherung endgültig. *
 Löschgruppen werden dort gebildet, wo der Feuerwehreinsatz der Betriebsangehörigen lediglich während der ordentlichen Arbeitszeit sichergestellt ist. Der Dienst in
 einer Löschgruppe entbindet nicht von der Feuerwehrpflicht in der Wohngemeinde
 gemäss § 7 Abs. 1.
+1
 
 2.5. Ausbildung der Feuerwehren
 § 21
 Allgemeines
 1
 Für die Ausbildung der Feuerwehr sind die von der Aargauischen Gebäudeversicherung als anwendbar erklärten Reglemente massgebend. *
-§ 22
-Ausbildung der Chargierten und Spezialisten
-Die Aargauische Gebäudeversicherung führt Kurse durch zur Ausbildung von
-Feuerwehrinstruktoren, Chargierten und mit einer Spezialaufgabe betrauten Feuerwehrpflichtigen. Sie kann hiefür Fachverbände zur Mithilfe beiziehen. *
-2
-Den Kursteilnehmern wird auf Kosten der Aargauischen Gebäudeversicherung ein
-Sold ausgerichtet, dessen Höhe vom Verwaltungsrat festgesetzt wird. *
-3
-Die Gemeinden haben eine angemessene Verdienstausfallentschädigung zu entrichten. Der Regierungsrat erlässt hiefür Richtlinien.
-1
-
-§ 23
-Inspektionen
-Die Aargauische Gebäudeversicherung ordnet periodisch Inspektionen der Feuerwehren an. *
-
-1
-
 1)
 
 Heute: § 7 Abs. 4
@@ -381,9 +365,24 @@ Heute: § 7 Abs. 4
 7
 
 581.100
+§ 22
+Ausbildung der Chargierten und Spezialisten
+1
+Die Aargauische Gebäudeversicherung führt Kurse durch zur Ausbildung von
+Feuerwehrinstruktoren, Chargierten und mit einer Spezialaufgabe betrauten Feuerwehrpflichtigen. Sie kann hiefür Fachverbände zur Mithilfe beiziehen. *
+2
+Den Kursteilnehmern wird auf Kosten der Aargauischen Gebäudeversicherung ein
+Sold ausgerichtet, dessen Höhe vom Verwaltungsrat festgesetzt wird. *
+3
+Die Gemeinden haben eine angemessene Verdienstausfallentschädigung zu entrichten. Der Regierungsrat erlässt hiefür Richtlinien.
+§ 23
+Inspektionen
+Die Aargauische Gebäudeversicherung ordnet periodisch Inspektionen der Feuerwehren an. *
+
+1
+
 § 24
 Übungsdienst
-1
 Die Ausbildung in der Gemeinde obliegt dem Feuerwehrkommandanten und den
 Chargierten.
 2
@@ -402,6 +401,8 @@ Die Übungen sind auf das ganze Jahr zu verteilen. Auf die Arbeitszeit der Feuer
 4
 Der Besuch sämtlicher von den zuständigen Organen angeordneten Übungen ist
 obligatorisch.
+1
+
 § 25
 Betreten von Liegenschaften
 Die Feuerwehr ist berechtigt, unter möglichster Schonung des Eigentums private
@@ -414,15 +415,18 @@ und öffentliche Liegenschaften zu betreten.
 Alarmierung
 1
 Jedermann ist verpflichtet, einen wahrgenommenen Brandausbruch sofort der öffentlich bekannt gemachten Alarmstelle zu melden.
+
+8
+
+581.100
 § 27
 Art der Alarmierung
+1
 Die Alarmierung der Feuerwehr erfolgt durch den Feuerwehrkommandanten, seinen Stellvertreter oder durch die Alarmstelle. Der Feuerwehrkommandant ist dafür
 verantwortlich, dass die Alarmierung zu jeder Tages- und Nachtzeit sichergestellt
 ist.
 2
 Über das arbeitsfreie Wochenende sowie an allgemeinen Feiertagen und bei besonderen Anlässen ist ein Pikettdienst zu organisieren.
-1
-
 § 28
 Kommandoverhältnisse auf dem Schadenplatz
 Auf dem Schadenplatz führt der Feuerwehrkommandant den Befehl. Jedermann ist
@@ -432,9 +436,6 @@ Auf dem Schadenplatz anwesende Mitglieder des Gemeinderates sind verpflichtet,
 das Feuerwehrkommando in seinen Anordnungen zu unterstützen.
 1
 
-8
-
-581.100
 § 29
 Vermeidung von Gebäudeschäden
 1
@@ -468,12 +469,16 @@ der Aargauischen Gebäudeversicherung einen Rapport auf vorgeschriebenem Formula
 2
 Er meldet der Aargauischen Gebäudeversicherung nach Formular die Ereignisse,
 die zum Einsatz der Feuerwehr Anlass gegeben haben. *
+9
+
+581.100
 § 33 *
 
 …
 
 § 34
 Nachbarliche Hilfeleistung
+1
 Jede Gemeinde hat bei Wehrdiensten, die nicht weiter als 6 km von ihrer Grenze
 nötig werden, auf Verlangen mit ihrer Feuerwehr unentgeltliche Hilfe zu leisten.
 2
@@ -483,11 +488,6 @@ dem Feuerwehrkommandanten der betroffenen Gemeinde den Schadenplatz verlassen.
 3
 Die Aargauische Gebäudeversicherung kann Feuerwehren, welche bei Wehrdiensten durch besonders raschen Einsatz einer anderen Gemeinde Hilfe geleistet haben,
 eine Prämie bezahlen. *
-1
-
-9
-
-581.100
 § 35
 Stützpunktfeuerwehren für regionalen Einsatz
 1
@@ -517,7 +517,12 @@ gegen Entschädigung zu requirieren. Für allfälligen Schaden haftet die Gemein
 Beschwerdeweg
 1
 Verfügungen und Entscheide der mit dem Vollzug dieses Gesetzes betrauten Behörden und Amtsstellen können mit Beschwerde angefochten werden.
+
+10
+
+581.100
 2
+
 Die Beschwerden sind innert 30 Tagen, von der Zustellung an gerechnet, einzureichen, und zwar gegen Verfügungen und Entscheide: *
 a)
 der Feuerwehrkommission beim Gemeinderat,
@@ -531,12 +536,7 @@ des Amtes beim Regierungsrat.
 Strafen
 1
 Wer den Bestimmungen dieses Gesetzes und den dazu erlassenen Vollzugsvorschriften zuwiderhandelt, wird, sofern nicht eine andere Strafbestimmung anwendbar ist, mit Busse bis zu Fr. 1'000.– bestraft.
-
-10
-
-581.100
 2
-
 Wurde eine Widerhandlung im Geschäftsbetrieb einer juristischen Person oder
 einer Handelsgesellschaft ohne juristische Persönlichkeit begangen, so finden die
 Strafbestimmungen auf die juristischen Personen oder Handelsgesellschaften Anwendung. Die Mitglieder der Verwaltung einer juristischen Person und die geschäftsführenden Teilhaber einer Handelsgesellschaft ohne juristische Persönlichkeit
@@ -552,12 +552,23 @@ Gesetzes über das Feuerwehrwesen sowie alle weitern widersprechenden Vorschrift
 
 1
 
+1)
+2)
+3)
+
+AGS Bd. 1 S. 518
+AGS Bd. 1 S. 550
+AGS Bd. 2 S. 303
+
+11
+
+581.100
+
 § 40
 Inkrafttreten und Vollzug
+1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er
 ist mit dem Vollzug beauftragt.
-
-1
 
 Aarau, den 23. März 1971
 
@@ -567,19 +578,13 @@ Staatsschreiber
 DR. SUTER
 
 Angenommen in der Volksabstimmung vom 21. November 1971.
-Inkrafttreten: 1. Januar 1973 4)
+Inkrafttreten: 1. Januar 1973 1)
 
 1)
-2)
-3)
-4)
 
-AGS Bd. 1 S. 518
-AGS Bd. 1 S. 550
-AGS Bd. 2 S. 303
+12
+
 § 31 der Vollziehungsverordnung (heute: Verordnung) zum Gesetz über das Feuerwehrwesen vom 18. Dezember 1972 (AGS Bd. 8 S. 407); aufgehoben (AGS 1996 S. 412).
-
-11
 
 581.100
 
@@ -625,8 +630,7 @@ Beschluss
 04.12.2007
 24.03.2009
 16.03.2010
-
-12
+16.03.2010
 
 Inkrafttreten
 01.01.1997
@@ -668,6 +672,7 @@ Inkrafttreten
 01.01.2008
 01.01.2009
 01.03.2010
+01.01.2013
 01.01.2011
 
 Element
@@ -710,6 +715,7 @@ Ingress
 § 10 Abs. 3
 § 37 Abs. 2
 § 16
+§ 9 Abs. 1, lit. a)
 § 38 Abs. 3
 
 Änderung
@@ -752,6 +758,7 @@ eingefügt
 geändert
 geändert
 aufgehoben
+geändert
 aufgehoben
 
 AGS Fundstelle
@@ -795,6 +802,9 @@ AGS 2007 S. 328
 AGS 2008 S. 367
 AGS 2010 S. 18
 AGS 2010/5-3
+AGS 2010/5-3
+
+13
 
 581.100
 
@@ -815,6 +825,7 @@ Ingress
 §8
 § 8 Abs. 5
 §9
+§ 9 Abs. 1, lit. a)
 § 10 Abs. 2
 § 10 Abs. 3
 § 10 Abs. 4
@@ -841,6 +852,8 @@ Ingress
 § 37 Abs. 2
 § 38 Abs. 3
 
+14
+
 Beschluss
 05.03.1996
 05.03.1996
@@ -857,6 +870,7 @@ Beschluss
 05.03.1996
 20.03.2007
 05.03.1996
+16.03.2010
 05.03.1996
 20.03.2007
 05.03.1996
@@ -899,6 +913,7 @@ Inkrafttreten
 01.01.1997
 01.01.2008
 01.01.1997
+01.01.2013
 01.01.1997
 01.01.2008
 01.01.1997
@@ -943,6 +958,7 @@ eingefügt
 totalrevidiert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -983,6 +999,7 @@ AGS 1996 S. 322
 AGS 1996 S. 322
 AGS 2007 S. 328
 AGS 1996 S. 322
+AGS 2010/5-3
 AGS 1996 S. 322
 AGS 2007 S. 328
 AGS 1996 S. 322
@@ -1008,5 +1025,3 @@ AGS 2007 S. S. 173
 AGS 2007 S. S. 173
 AGS 2008 S. 367
 AGS 2010/5-3
-
-13
