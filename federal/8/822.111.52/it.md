@@ -4,22 +4,22 @@ sr: "822.111.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/127"
 title: "Ordinanza del DEFR del 20 marzo 2001 sui lavori pericolosi o gravosi durante la gravidanza e la maternità (Ordinanza sulla protezione della maternità)"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/127/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-127-20081001-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/127/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-127-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DFE
+Ordinanza del DEFR
 sui lavori pericolosi o gravosi
 durante la gravidanza e la maternità
 
 822.111.52
 
 (Ordinanza sulla protezione della maternità)
-del 20 marzo 2001 (Stato 1° ottobre 2008)
+del 20 marzo 2001 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
-visto l’articolo 62 capoverso 4 dell’ordinanza 1 del 10 maggio 20001 concernente
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
+visto l’articolo 62 capoverso 4 dell’ordinanza 1 del 10 maggio 20002 concernente
 la legge sul lavoro (OLL 1),
 ordina:
 
@@ -44,20 +44,22 @@ le persone incaricate di verificare l’efficacia delle misure di protezione pre
 conformemente all’articolo 62 capoverso 1 OLL 1.
 
 Sezione 2: Verifica delle misure di protezione
-Art. 22
+Art. 23
 
 Principio
 
 1 La valutazione dello stato di salute della donna incinta o della madre allattante
 
 nell’ambito della verifica dell’efficacia delle misure di protezione adottate giusta
-l’articolo 62 capoverso 2 OLL 1 spetta al medico curante che segue la lavoratrice
-durante la gravidanza.
 RU 2001 935
 1
-RS 822.111
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
-Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+RS 822.111
+3
+Nuovo testo giusta il n. I dell’O del DEFR del 17 set. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4487).
 
 1
@@ -66,6 +68,8 @@ Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ot
 
 Tutela dei lavoratori
 
+l’articolo 62 capoverso 2 OLL 1 spetta al medico curante che segue la lavoratrice
+durante la gravidanza.
 2 Il medico effettua un esame medico di idoneità della donna incinta o della madre
 
 allattante. Per la valutazione, egli considera:
@@ -133,14 +137,14 @@ Protezione della maternità
 822.111.52
 
 Capitolo 2: Valutazione dei rischi e motivi di esclusione
-Sezione 1: Criteri di valutazione del pericolo3
-Art. 54
+Sezione 1: Criteri di valutazione del pericolo4
+Art. 55
 
 Sospetto di pericolo
 
 Se i criteri di valutazione di cui agli articoli 7–13 sono adempiuti, si presume un
 pericolo per la salute della madre e del bambino.
-Art. 65
+Art. 66
 
 Valutazione dei criteri
 
@@ -156,7 +160,7 @@ Spostamento di carichi pesanti
 
 di gravidanza, lo spostamento regolare di carichi superiori ai 5 kg e lo spostamento
 occasionale di carichi superiori ai 10 kg, nonché l’azionamento di strumenti meccanici come leve o manovelle richiedente l’esercizio in qualsiasi direzione di una forza
-massima corrispondente al sollevamento o al trasporto di un carico superiore rispettivamente a 5 o 10 kg.6
+massima corrispondente al sollevamento o al trasporto di un carico superiore rispettivamente a 5 o 10 kg.7
 2 A partire dal 7° mese di gravidanza, le donne incinte non devono più spostare cari-
 
 chi pesanti giusta il capoverso 1.
@@ -171,18 +175,18 @@ lavoro metta a disposizione della lavoratrice un abbigliamento adeguato alla sit
 occorre inoltre tenere conto di fattori quali l’umidità dell’aria, l’aerazione e la durata
 di esposizione.
 
-3
 4
 5
 6
+7
 
-Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del DEFR del 17 set. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4487).
-Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del DEFR del 17 set. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4487).
-Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del DEFR del 17 set. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4487).
-Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del DEFR del 17 set. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4487).
 
 3
@@ -199,14 +203,14 @@ alla 16a settimana successiva al parto che comportano movimenti o posizioni sfav
 continuamente rannicchiato o di stare piegato in avanti, nonché le attività che implicano una posizione fissa del corpo senza possibilità di movimento. Rientrano in
 questo contesto anche gli effetti di forze esterne sul corpo provocati da urti, scosse e
 vibrazioni.
-Art. 107
+Art. 108
 
 Microrganismi
 
 1 In
 
 caso di esposizione a microrganismi dei gruppi 2–4 secondo l’allegato 2.1
-dell’ordinanza del 25 agosto 19998 sulla protezione dei lavoratori dal pericolo derivante da microorganismi (OPLM) occorre valutare, nell’ambito di una valutazione
+dell’ordinanza del 25 agosto 19999 sulla protezione dei lavoratori dal pericolo derivante da microorganismi (OPLM) occorre valutare, nell’ambito di una valutazione
 dei rischi, il pericolo per la salute della madre e del bambino in considerazione delle
 attività, del sistema immunitario della lavoratrice e delle misure di protezione adottate. Occorre garantire che una tale esposizione non sia pregiudizievole alla madre o
 al bambino.
@@ -224,8 +228,6 @@ che non vi è alcun pericolo per la salute della madre e del bambino.
 
 di donne incinte e di madri allattanti; sono eccettuati i casi in cui è provato che la
 lavoratrice è sufficientemente protetta mediante immunizzazione.
-
-...9
 Art. 1110
 
 Lavori sottoposti al rumore
@@ -233,27 +235,7 @@ Lavori sottoposti al rumore
 Le donne incinte non devono essere occupate in posti di lavoro in cui il livello della
 pressione acustica è superiore o uguale a 85 dB(A) (LEX 8 h). Le esposizioni agli
 infrasuoni o agli ultrasuoni devono essere valutate separatamente.
-
-7
-8
-9
-10
-
-4
-
-Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4487).
-RS 832.321
-Abrogato dal n. I dell'O del DFE del 17 set. 2008, con effetto dal 1° ott. 2008
-(RU 2008 4487).
-Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4487).
-
-Protezione della maternità
-
 Art. 12
-
-822.111.52
 
 Lavori sottoposti agli effetti di radiazioni ionizzanti
 
@@ -261,6 +243,23 @@ Lavori sottoposti agli effetti di radiazioni ionizzanti
 
 tato lo stato di gravidanza e fino al termine della stessa, l’equivalente di dose alla
 superficie dell’addome non deve superare 2 mSv, e la dose efficace in seguito a
+
+8
+9
+10
+
+4
+
+Nuovo testo giusta il n. I dell’O del DEFR del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
+RS 832.321
+Nuovo testo giusta il n. I dell’O del DEFR del 17 set. 2008, in vigore dal 1° ott. 2008
+(RU 2008 4487).
+
+Protezione della maternità
+
+822.111.52
+
 incorporazione, 1 mSv (art. 36 cpv. 2 dell’O del 22 giu. 199411 sulla radioprotezione).
 2 Le donne allattanti non possono svolgere lavori con sostanze radioattive che pos-
 
@@ -308,7 +307,7 @@ legati ad attività pericolose o gravose ai sensi degli articoli 7 a 13 o se si 
 14
 
 RS 814.501
-Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del DEFR del 17 set. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4487).
 RS 813.11
 Originaria Sez. 3.
@@ -373,7 +372,7 @@ allattante può essere occupata.
 6
 
 Originaria Sez. 4.
-Nuovo testo giusta il n. I dell'O del DFE del 17 set. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del DEFR del 17 set. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4487).
 RS 822.116
 

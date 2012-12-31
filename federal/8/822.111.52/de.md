@@ -4,22 +4,22 @@ sr: "822.111.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/127"
 title: "Verordnung des WBF vom 20. März 2001 über gefährliche und beschwerliche Arbeiten bei Schwangerschaft und Mutterschaft (Mutterschutzverordnung)"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/127/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-127-20081001-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/127/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-127-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des WBF
 über gefährliche und beschwerliche Arbeiten
 bei Schwangerschaft und Mutterschaft
 
 822.111.52
 
 (Mutterschutzverordnung)
-vom 20. März 2001 (Stand am 1. Oktober 2008)
+vom 20. März 2001 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 62 Absatz 4 der Verordnung 1 vom 10. Mai 20001
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
+gestützt auf Artikel 62 Absatz 4 der Verordnung 1 vom 10. Mai 20002
 zum Arbeitsgesetz (ArGV 1),
 verordnet:
 
@@ -43,20 +43,21 @@ die Personen, welche die Wirksamkeit der getroffenen Schutzmassnahmen
 nach Artikel 62 Absatz 1 ArGV 1 überprüfen.
 
 2. Abschnitt: Überprüfung von Schutzmassnahmen
-Art. 22
+Art. 23
 
 Grundsatz
 
 1 Die Beurteilung des Gesundheitszustandes der schwangeren Frau oder der stillen-
 
 den Mutter im Rahmen der Überprüfung der Wirksamkeit von getroffenen Schutzmassnahmen nach Artikel 62 Absatz 2 ArGV 1 ist durch den Arzt oder die Ärztin
-vorzunehmen, der oder die im Rahmen der Schwangerschaft die Arbeitnehmerin
-medizinisch betreut.
 AS 2001 935
 1
-SR 822.111
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
-Fassung gemäss Ziff. I der V des EVD vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
+SR 822.111
+3
+Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4487).
 
 1
@@ -65,6 +66,8 @@ Fassung gemäss Ziff. I der V des EVD vom 17. Sept. 2008, in Kraft seit 1. Okt. 
 
 Arbeitnehmerschutz
 
+vorzunehmen, der oder die im Rahmen der Schwangerschaft die Arbeitnehmerin
+medizinisch betreut.
 2 Der Arzt oder die Ärztin nimmt eine Eignungsuntersuchung an der schwangeren
 
 Frau oder der stillenden Mutter vor. Er oder sie berücksichtigt bei der Beurteilung:
@@ -123,27 +126,21 @@ Kostentragung
 
 Der Arbeitgeber trägt die Kosten für die Aufwendungen nach den Artikeln 2 und 3.
 
+2
+
+Mutterschutzverordnung
+
+822.111.52
+
 2. Kapitel: Risikobeurteilung und Ausschlussgründe
 1. Abschnitt: Beurteilungskriterien der Gefährdung
-Art. 53
+Art. 54
 
 Vermutung der Gefährdung
 
 Sind die Voraussetzungen nach den Artikeln 7–13 erfüllt, wird eine Gefährdung von
 Mutter und Kind vermutet.
-
-3
-
-2
-
-Fassung gemäss Ziff. I der V des EVD vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4487).
-
-Mutterschutzverordnung
-
 Art. 6
-
-822.111.52
 
 Gewichtung der Kriterien
 
@@ -160,7 +157,7 @@ Bewegen schwerer Lasten
 Schwangerschaftsmonats das regelmässige Versetzen von Lasten von mehr als 5 kg
 oder das gelegentliche Versetzen von Lasten von mehr als 10 kg sowie bei der
 Bedienung mechanischer Hilfsmittel wie Hebeln und Kurbeln ein maximaler Kraftaufwand in beliebiger Richtung, der dem Heben oder dem Tragen einer Last von
-mehr als 5 beziehungsweise 10 kg entspricht.4
+mehr als 5 beziehungsweise 10 kg entspricht.5
 2 Ab dem siebten Schwangerschaftsmonat dürfen Schwangere schwere Lasten im
 
 Sinn von Absatz 1 nicht mehr bewegen.
@@ -179,29 +176,32 @@ Bewegungen und Körperhaltungen,
 die zu vorzeitiger Ermüdung führen
 
 Als gefährlich oder beschwerlich gelten während der Schwangerschaft und bis zur
-16. Woche nach der Niederkunft Tätigkeiten, die mit häufig auftretenden ungünstigen Bewegungen oder Körperhaltungen verbunden sind, wie z. B. sich erheblich
-Strecken oder Beugen, dauernd Kauern oder sich gebückt Halten sowie Tätigkeiten
-mit fixierten Körperhaltungen ohne Bewegungsmöglichkeit. Ebenso gehören dazu
-äussere Krafteinwirkungen auf den Körper wie Stösse, Vibrationen und Erschütterungen.
+16. Woche nach der Niederkunft Tätigkeiten, die mit häufig auftretenden ungünsti4
+5
 
-4
-
-Fassung gemäss Ziff. I der V des EVD vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
+Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4487).
+Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4487).
 
 3
 
 822.111.52
-Art. 105
 
 Arbeitnehmerschutz
+
+gen Bewegungen oder Körperhaltungen verbunden sind, wie z. B. sich erheblich
+Strecken oder Beugen, dauernd Kauern oder sich gebückt Halten sowie Tätigkeiten
+mit fixierten Körperhaltungen ohne Bewegungsmöglichkeit. Ebenso gehören dazu
+äussere Krafteinwirkungen auf den Körper wie Stösse, Vibrationen und Erschütterungen.
+Art. 106
 
 Mikroorganismen
 
 1 Bei
 
 einer Exposition gegenüber Mikroorganismen der Gruppen 2–4 nach
-Anhang 2.1 der Verordnung vom 25. August 19996 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen (SAMV)
+Anhang 2.1 der Verordnung vom 25. August 19997 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen (SAMV)
 muss im Rahmen einer Risikobeurteilung die Gesundheitsgefährdung für Mutter und
 Kind im Kontext der Tätigkeiten, des Immunstatus der Arbeitnehmerin und der
 getroffenen Schutzmassnahmen bewertet werden. Es ist sicherzustellen, dass eine
@@ -219,13 +219,11 @@ dass sowohl für die Mutter als auch für das Kind eine Gesundheitsgefährdung a
 3 Beim Umgang mit Mikroorganismen der Gruppe 3 oder 4 ist eine Beschäftigung
 
 von schwangeren Frauen und stillenden Müttern nicht zulässig; davon ausgenommen sind Fälle, in denen nachgewiesen ist, dass die Arbeitnehmerin durch Immunisierung ausreichend dagegen geschützt ist.
-
-...7
 Art. 118
 
 Einwirkung von Lärm
 
-Schwangere dürfen an Arbeitsplätzen mit einem Schalldruckpegel von ≥ 85 dB(A)
+Schwangere dürfen an Arbeitsplätzen mit einem Schalldruckpegel von ≥85 dB(A)
 (LEX 8 Std) nicht beschäftigt werden. Belastungen durch Infra- oder Ultraschall sind
 gesondert zu beurteilen.
 Art. 12
@@ -237,8 +235,6 @@ Arbeiten unter Einwirkung von ionisierender Strahlung
 exponierte Frauen die Äquivalentdosis an der Oberfläche des Abdomens 2 mSv und
 die effektive Dosis als Folge einer Inkorporation 1 mSv nicht überschreiten (Art. 36
 Abs. 2 Strahlenschutzverordnung vom 22. Juni 19949).
-
-5
 6
 7
 8
@@ -246,12 +242,10 @@ Abs. 2 Strahlenschutzverordnung vom 22. Juni 19949).
 
 4
 
-Fassung gemäss Ziff. I der V des EVD vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
+Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4487).
 SR 832.321
-Aufgehoben durch Ziff. I der V des EVD vom 17. Sept. 2008, mit Wirkung seit 1. Okt.
-2008 (AS 2008 4487).
-Fassung gemäss Ziff. I der V des EVD vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
+Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4487).
 SR 814.501
 
@@ -314,7 +308,7 @@ von der Arbeitnehmerin nicht beeinflusst werden kann.
 12
 13
 
-Fassung gemäss Ziff. I der V des EVD vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
+Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4487).
 SR 813.11
 Ursprünglich 3. Abschn.
@@ -379,6 +373,6 @@ Diese Verordnung tritt am 1. April 2001 in Kraft.
 
 6
 
-Fassung gemäss Ziff. I der V des EVD vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
+Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4487).
 SR 822.116
