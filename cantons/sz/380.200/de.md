@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.200"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für Kinder"
 lang: "de"
-version: "1987-01-01"
-source: "https://www.lexfind.ch/tolv/83277/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16862"
 format: "pdf-layout"
 ---
@@ -29,9 +29,9 @@ beschliesst:
 
 # II. Bevorschussung
 
-###### § 2 Anspruch
+###### § 2[^4] Anspruch
 
-Das unmündige Kind hat Anspruch auf Vorschuss, wenn der zu Unterhaltsbeiträgen verpflichtete Elternteil seiner Unterhaltspflicht trotz angemessener Inkassoversuche nicht rechtzeitig nachkommt.
+Das minderjährige Kind hat Anspruch auf Vorschuss, wenn der zu Unterhaltsbeiträgen verpflichtete Elternteil seiner Unterhaltspflicht trotz angemessener Inkassoversuche nicht rechtzeitig nachkommt.
 
 ###### § 3 Gegenstand
 
@@ -80,7 +80,7 @@ Gegen Verfügungen und Entscheide der Fürsorgebehörde kann nach den Vorschrift
 
 ###### § 9 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes wird § 6 Buchstabe d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^4] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird § 6 Buchstabe d des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^5] aufgehoben.
 
 ###### § 10 Volksabstimmung
 
@@ -88,12 +88,13 @@ Dieses Gesetz wird der Volksabstimmung unterbreitet.
 
 ###### § 11 Inkrafttreten, Vollzug
 
-<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.[^5]
+<sup>1</sup> [^6] Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 <sup>2</sup> Er wird mit dem Vollzug beauftragt und erlässt die hiefür erforderlichen Vorschriften.
 
-[^1]: GS 17-552.
+[^1]: GS 17-552 mit Änderung vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14h).
 [^2]: Angenommen in der Volksabstimmung vom 22. September 1985 mit 12 997 Ja gegen 12 879 Nein (Abl 1985 838).
 [^3]: SR 210.
-[^4]: SRSZ 210.100.
-[^5]: Am 1. Januar 1987 in Kraft getreten (GS 17-554).
+[^4]: Fassung vom 14. September 2011.
+[^5]: SRSZ 210.100.
+[^6]: Am 1. Januar 1987 in Kraft getreten (GS 17-554); Änderung vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) in Kraft getreten.
