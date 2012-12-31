@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "350.115"
 title: "Reglement über die Versicherungsprämien und die Brandschutzabgaben"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/9658/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/9661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2702"
 format: "pdf"
 ---
@@ -28,12 +28,12 @@ Erlass-Datum
 
 In Kraft seit
 
-1. Januar 2011 (rw)
+1. Januar 2011
 
 Inkrafttreten der
 letzten Änderung
 
---
+1. Januar 2013
 
 > Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
@@ -50,8 +50,9 @@ GS 37.0466
 Die Verwaltungskommission der Basellandschaftlichen Gebäudeversicherung,
 gestützt auf § 6 Absatz 3 des Sachversicherungsgesetzes vom 12. Januar 1981 1 ,
 beschliesst:
-§1
-Der Index der Versicherungswerte für das Jahr 2011 beträgt 130 Punkte.
+§ 12
+Der Index der Versicherungswerte für das Jahr 2013 beträgt 137 Punkte.
+
 §2
 1
 Die Grundprämien je tausend Franken Versicherungswert für die Feuer- und
@@ -73,10 +74,12 @@ in Gebäudeklasse 2 eingestuft;
 e. Für jedes Objekt wird eine Mindestabgabe von 3.35 Franken pro Jahr erhoben.
 
 1
+2
 
 GS 27.690, SGS 350
+Fassung vom 21. September 2012 (GS 37.1110), in Kraft seit 1. Januar 2013.
 
-87 - 1.9.2011
+90 - 1.1.2013
 
 2
 
@@ -188,4 +191,4 @@ pro Objekt
 
 GS 33.935, SGS 350.115
 
-87 - 1.9.2011
+90 - 1.1.2013
