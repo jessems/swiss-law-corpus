@@ -3,127 +3,115 @@ jurisdiction: "NW"
 number: "866.112"
 title: "Reglement über die Ausgabe von Partizipationsscheinen der Nidwaldner Kantonalbank"
 lang: "de"
-version: "2002-11-12"
-source: "https://www.lexfind.ch/tolv/63261/de"
+version: "2013-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/866.112/versions/673/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12056"
-format: "pdf"
+format: "lexwork"
 ---
 
-866.112 Reglement über die Ausgabe von Partizipationsscheinen der Nidwaldner
-Kantonalbank (Partizipations-Reglement)
-vom 25. April 1988 1
+866.112
+
+Reglement<br>über die Ausgabe von Partizipationsscheinen der Nidwaldner Kantonalbank
+
+(Partizipations-Reglement)
+
+vom 11.12.2012 (Stand 01.01.2013)
+
 Der Bankrat,
-gestützt auf Art. 15 Absatz 2 Ziffer 9 4 des Gesetzes vom 29. April 1982 über die Nidwaldner Kantonalbank
-(Kantonalbankgesetz) 2 ,
+
+gestützt auf Art. 15 Abs. 2 Ziff. 2 des Gesetzes vom 25. April 1982 über die Nidwaldner Kantonalbank (Kantonalbankgesetz)[^1],
+
 beschliesst:
-§ 1
 
-Ausgabe von Partizipationsscheinen
+###### § 1 Ausgabe von Partizipationsscheinen
 
-1 Die Nidwaldner Kantonalbank kann durch die Ausgabe von Partizipationsscheinen Partizipationskapital schaffen und
-erhöhen.
-2 Das Partizipationskapital bildet Eigenkapital der Bank. Es darf höchstens einen Viertel des Dotationskapitals
+<sup>1</sup> Die Nidwaldner Kantonalbank kann durch die Ausgabe von Partizipationsscheinen Partizipationskapital schaffen und erhöhen.
 
-erreichen. 3
-3 Die Partizipationsscheine lauten auf den Inhaber. Sie können in Einzelurkunden oder in Zertifikaten über mehrere
-Partizipationsscheine ausgegeben werden.
-4 Die Ausgabe von Partizipationsscheinen kann auch mit einer Optionsanleihe verbunden werden.
+<sup>2</sup> Das Partizipationskapital bildet Eigenkapital der Bank. Es darf höchstens einen Viertel des Dotationskapitals erreichen. Vorbehalten bleibt die verhältnismässige Anpassung dieser Begrenzung, wenn Dotationskapital in PS-Kapital umgewandelt wird.
 
-§ 2
+<sup>3</sup> Die Partizipationsscheine lauten auf den Inhaber. Sie können in Einzelurkunden oder in Zertifikaten über mehrere Partizipationsscheine ausgegeben werden. Die Titel werden nicht ausgeliefert und haben keine Couponsbogen.
 
-Rechtsstellung der Partizipanten
+<sup>4</sup> Die Ausgabe von Partizipationsscheinen kann auch mit einer Wandel- oder Optionsanleihe verbunden werden.
 
-1 Den Partizipanten stehen die üblichen Vermögensrechte zu, insbesondere der Anspruch auf Dividende und
-Bezugsrechte. Sie haben jedoch keine Mitwirkungsrechte.
-2 Die Partizipanten sind zur Bezahlung des in den Ausgabebedingungen festgelegten Betrages verpflichtet.
+###### § 2 Rechtsstellung der Partizipanten
 
-§ 3
+<sup>1</sup> Den Partizipanten stehen die üblichen Vermögensrechte zu, insbesondere der Anspruch auf Dividende und Bezugsrechte. Sie haben jedoch keine Mitwirkungsrechte.
 
-Dividende
+<sup>2</sup> Die Partizipanten sind zur Bezahlung des in den Ausgabebedingungen festgelegten Betrages verpflichtet.
 
-1 Die Partizipanten haben Anspruch auf eine Dividende, sofern das Dotationskapital verzinst wird.
-2 Die Dividende der Partizipationsscheine wird gemäss Art. 31a des Kantonalbankgesetzes bestimmt.
+###### § 3 Dividende
 
-§ 4
+<sup>1</sup> Die Partizipanten haben Anspruch auf eine Dividende, sofern auch auf dem Dotationskapital eine Dividende bezahlt wird.
 
-Bezugsrecht
+<sup>2</sup> Die Dividende der Partizipationsscheine wird gemäss Art. 31 des Kantonalbankgesetzes[^2] bestimmt.
 
-1 Die Partizipanten sind bei einer Erhöhung des Partizipationskapitals berechtigt, im Verhältnis des Nennwertes ihrer
-bisherigen Beteiligung neue Partizipationsscheine zu beziehen.
-2 Der Bankrat kann das Bezugsrecht zur Sicherstellung der Ansprüche aus Optionsanleihen einschränken.
+###### § 4 Bezugsrecht
 
-§ 5
+<sup>1</sup> Die Partizipanten sind bei einer Erhöhung des Partizipationskapitals berechtigt, im Verhältnis des Nennwertes ihrer bisherigen Beteiligung neue Partizipationsscheine zu beziehen.
 
-Agio
+<sup>2</sup> Der Bankrat kann das Bezugsrecht zur Sicherstellung der Ansprüche aus Wandel- und Optionsanleihen einschränken.
 
-Der bei der Ausgabe von Partizipationsscheinen nach Abzug der Ausgabekosten erzielte Mehrerlös (Agio) wird den
-offenen Reserven zugewiesen.
-§ 6
+<sup>3</sup> Bei Umwandlung von Dotationskapital in Partizipationskapital entfällt das Bezugsrecht.
 
-Kotierung
+###### § 5 Agio
 
-Bis zu einer allfälligen Kotierung der Partizipationsscheine an einer oder mehreren Börsen ist die Kantonalbank für einen
-Handel für ihre Partizipationsscheine besorgt.
-§ 7
+<sup>1</sup> Der bei der Ausgabe von Partizipationsscheinen nach Abzug der Ausgabekosten erzielte Mehrerlös (Agio) wird den offenen Reserven zugewiesen.
 
-Information des Partizipanten
+###### § 6 Kotierung
 
-1 Den Partizipanten wird auf Verlangen der Geschäftsbericht sowie das vorliegende Reglement ausgehändigt.
-2 Die Nidwaldner Kantonalbank kann die Partizipanten zu Versammlungen einladen und sie über den Geschäftsverlauf
-und die finanzielle Situation der Bank orientieren.
-3 Die Beantwortung von Fragen erfolgt nur an dieser Versammlung und unter Wahrung des Bank- und
-Geschäftsgeheimnisses.
-4 Der Versammlung der Partizipanten kommt nur eine Informations- und keine Organfunktion zu. Sie kann
-insbesondere keine verbindlichen Beschlüsse fassen.
+<sup>1</sup> Bis zu einer allfälligen Kotierung der Partizipationsscheine an einer oder mehreren Börsen ist die Kantonalbank für einen Handel für ihre Partizipationsscheine besorgt.
 
-§ 8
+###### § 7 Informationen des Partizipanten
 
-Zuständigkeiten
+<sup>1</sup> Den Partizipanten wird auf Verlangen der Geschäftsbericht sowie das vorliegende Reglement ausgehändigt.
 
-1 Der Bankrat beschliesst gemäss Art. 15 Absatz 2 Ziffer 9b 5 des Kantonalbankgesetzes über die Höhe des
+<sup>2</sup> Die Nidwaldner Kantonalbank kann die Partizipanten zu Versammlungen einladen und sie über den Geschäftsverlauf und die finanzielle Situation der Bank orientieren.
 
-Partizipationsscheinkapitals und den Zeitpunkt der Ausgabe von Partizipationsscheinen. Er entscheidet auch über den
-Nennwert, den Ausgabekurs und die Dividende und setzt das Bezugsrecht im Sinne von § 4 fest.
-2 Die Direktion legt die übrigen Ausgabemodalitäten fest, insbesondere die Zeichnungsfrist, die Einzahlungsfrist und
-die Einzahlungsstellen.
-3 Der Bankrat kann für Partizipationsscheine, die von Mitarbeitern der Nidwaldner Kantonalbank gezeichnet werden,
-limitiert für eine bestimmte Anzahl Scheine einen Vorzugspreis festsetzen.
-4 Der Präsident des Bankrates leitet die Versammlungen der Partizipanten.
+<sup>3</sup> Die Beantwortung von Fragen erfolgt nur an dieser Versammlung und unter Wahrung des Bank- und Geschäftsgeheimnisses.
 
-§ 9
+<sup>4</sup> Der Versammlung der Partizipanten kommt nur eine Informations- und keine Organfunktion zu. Sie kann insbesondere keine verbindlichen Beschlüsse fassen.
 
-Mitteilungen
+###### § 8 Zuständigkeiten
 
-Einladungen und Mitteilungen an die Partizipanten erfolgen durch einmalige Veröffentlichung im Schweizerischen
-Handelsamtsblatt und im Amtsblatt des Kantons Nidwalden.
-§ 10
+<sup>1</sup> Der Bankrat beschliesst gemäss Art. 4b Abs. 3 des Kantonalbankgesetzes[^3] über die Höhe des Partizipationsscheinkapitals und den Zeitpunkt der Ausgabe von Partizipationsscheinen. Er entscheidet auch über den Nennwert, den Ausgabekurs und die Dividende und setzt das Bezugsrecht im Sinne von § 4 fest.
 
-... 3
+<sup>2</sup> Über die Umwandlung von Dotationskapital in Partizipationskapital entscheidet der Landrat auf Antrag des Regierungsrates. Nach einer Umwandlung von Dotationskapital in Partizipationskapital darf das Partizipationskapital höchstens die Hälfte des Dotationskapitals erreichen.
 
-§ 11
+<sup>3</sup> Die Geschäftsleitung legt die übrigen Ausgabemodalitäten fest, insbesondere die Zeichnungsfrist, die Einzahlungsfrist und die Einzahlungsstellen.
 
-Rechtskraft
+<sup>4</sup> Der Bankrat kann für Partizipationsscheine, die von Mitarbeitern der Nidwaldner Kantonalbank gezeichnet werden, limitiert für eine bestimmte Anzahl Scheine einen Vorzugspreis festsetzen.
 
-1 Dieses Reglement tritt mit der Genehmigung durch den Landrat in Kraft.
-2 Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+<sup>5</sup> Der Präsident des Bankrates leitet die Versammlungen der Partizipanten.
 
-Endnoten
-1
+###### § 9 Mitteilungen
 
-A 1988, 1208; vom Landrat genehmigt am 25. Mai 1988, A 1988, 1205
+<sup>1</sup> Einladungen und Mitteilungen an die Partizipanten erfolgen durch einmalige Veröffentlichung im Schweizerischen Handelsamtsblatt und im Amtsblatt des Kantons Nidwalden.
 
-2
+###### § 10 Aufhebung bisherigen Rechts
 
-NG 866.1
+<sup>1</sup> Das Reglement vom 25. April 1988 über die Ausgabe von Partizipationsscheinen der Nidwaldner Kantonalbank (Partizipations-Reglement)[^4] wird aufgehoben.
 
-3
+###### § 11 Rechtskraft
 
-Fassung gemäss Beschluss des Bankrates vom 12. November 2002, A 2002, 1914
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2013 in Kraft.
 
-4
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-heute: Art. 15 Abs. 2 Ziff. 2
+A 2012, 1955
 
-5
+# Änderungstabelle - Nach Beschluss
 
-heute: Art. 15 Abs. 2 Ziff. 7
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 11.12.2012 | 01.01.2013 | Erlass | Erstfassung | A 2012, 1955 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.12.2012 | 01.01.2013 | Erstfassung | A 2012, 1955 |
+
+[^1]: NG 866.1
+[^2]: NG 866.1
+[^3]: NG 866.1
+[^4]: A 1988, 1208; A 2002, 1914
