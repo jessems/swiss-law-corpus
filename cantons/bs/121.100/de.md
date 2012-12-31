@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.100"
 title: "Bürgerrechtsgesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/14890/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/14892/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3542"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bürgerrechtsgesetz
 121.100
 
 Bürgerrechtsgesetz 1) (BüRG)
-Vom 29. April 1992 (Stand 1. Juli 2012)
+Vom 29. April 1992 (Stand 1. Januar 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag des Regierungsrates, beschliesst aufgrund des § 24 der
 Verfassung vom 2. Dezember 1889 2):
@@ -164,14 +164,12 @@ Bürgerrecht
 b)
 
 mit allgemeinen Lebensgewohnheiten und wichtigen öffentlichen Institutionen in Gemeinde, Kanton und Bund vertraut
-sind, die schweizerische Demokratie bejahen und die geltende
-Rechtsordnung respektieren;
+sind, die schweizerische Demokratie bejahen und die geltende Rechtsordnung respektieren;
 c)
 ihren privaten und öffentlich-rechtlichen Verpflichtungen
 nachkommen.
 d) 6) nachweislich über Kenntnisse der deutschen Sprache in Wort
-und Schrift verfügen, um sich über allgemeine Themen auszutauschen und behördliche Informationen in der Hauptsache
-zu verstehen. Auf erhebliche Lern- und Leistungsschwierigkeiten sowie Behinderungen wird Rücksicht genommen.
+und Schrift verfügen, um sich über allgemeine Themen auszutauschen und behördliche Informationen in der Hauptsache zu verstehen. Auf erhebliche Lern- und Leistungsschwierigkeiten sowie Behinderungen wird Rücksicht genommen.
 2
 Die Einbürgerungsbehörden führen die notwendigen Erhebungen
 durch. Die Bewerberinnen und Bewerber haben wahrheitsgemäss
@@ -194,9 +192,10 @@ bleibt vorbehalten, wenn ausländische Eheleute an verschiedenen Orten eingebür
 Kinder, die im Zeitpunkt der Einreichung des Gesuches noch unmündig sind, werden in der Regel in die Einbürgerung der Eltern
 oder eines Elternteils einbezogen.
 2
-Sind die Bewerberinnen oder Bewerber nicht oder nicht allein Inhaberinnen oder Inhaber der elterlichen Sorge 8), ist die Einwilligung des
-(Mit-)Inhabers bzw. der (Mit-)Inhaberin der elterlichen Sorge 9) bzw.
-der Person, welche die Vormundschaft übernommen hat, und der vormundschaftlichen Aufsichtsbehörde (Art. 422 Ziff. 2 ZGB) erforderlich.
+Sind die Bewerberinnen oder Bewerber nicht oder nicht allein Inhaberinnen oder Inhaber der elterlichen Sorge, ist die Einwilligung der
+(Mit-)Inhaberin bzw. des (Mit-)Inhabers der elterlichen Sorge bzw.
+der Person, welche die Vormundschaft übernommen hat, und der
+Kindes- und Erwachsenenschutzbehörde (Art. 265 Abs. 3 ZGB) erforderlich. 8)
 3
 Über 16 Jahre alte Kinder haben zudem ihren Willen auf Erwerb des
 Kantons- und Gemeindebürgerrechts schriftlich zu erklären.
@@ -215,9 +214,7 @@ Volksabstimmung vom 27. 11. 2011 (wirksam seit 1. 7. 2012; Geschäftsnr.
 § 14 samt Titel in der Fassung von Abschnitt II. 1. des GRB vom 18. 10. 2006
 (wirksam seit 1. 1. 2007; Geschäftsnr. 05.1156).
 8)
-§ 15 Abs. 2: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-9)
-§ 15 Abs. 2: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
+§ 15 Abs. 2 in der Fassung von § 27 Abs. 2 lit. a des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Ge schäftsnr. 11.8011).
 6)
 
 4
@@ -236,7 +233,7 @@ Im übrigen sind die §§ 13 und 15 sinngemäss anzuwenden.
 1
 
 Zweites Kapitel: Besondere Vorschriften
-§ 17. 10)
+§ 17. 9)
 
 Wohnsitzfristen
 
@@ -246,16 +243,16 @@ zwei Jahren in dieser Gemeinde wohnen.
 Die Aufnahme erfolgt gegen Entrichtung kommunaler und kantonaler Gebühren.
 1
 
-§ 18. 11)
-§ 19. 12)
+§ 18. 10)
+§ 19. 11)
 
 2. Ohne Anspruch auf Bürgerrechtserteilung
 
-§ 20. 13)
+§ 20. 12)
 
 3. Abwesenheit
 
-§ 21. 14)
+§ 21. 13)
 
 4. Verzicht auf die bisherigen Bürgerrechte bei Einbürgerung
 
@@ -273,15 +270,15 @@ oder gerichtlich dauernd getrennt ist.
 
 § 17 samt Titel in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7.
 2012; Geschäftsnr. 08.2131).
-11)
-§ 18 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
-12)
-§ 19 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
-13)
-§ 20 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
-14)
-§ 21 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
 10)
+§ 18 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
+11)
+§ 19 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
+12)
+§ 20 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
+13)
+§ 21 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
+9)
 
 5
 
@@ -290,7 +287,7 @@ oder gerichtlich dauernd getrennt ist.
 Bürgerrecht
 
 Wohnsitz in einer der Gemeinden des Kantons ist nicht erforderlich;
-§ 13 Abs. 1 lit. a und c kommen zur Anwendung. 15)
+§ 13 Abs. 1 lit. a und c kommen zur Anwendung. 14)
 3
 Die Wiedereinbürgerung einer Baslerbürgerin, die das Schweizerbürgerrecht verloren hat, richtet sich nach Bundesrecht.
 2
@@ -304,14 +301,14 @@ während ihrer Unmündigkeit durch die Entlassung der Eltern das
 Baslerbürgerrecht verloren haben.
 2
 Wohnsitz in einer der Gemeinden des Kantons ist erforderlich; § 13
-kommt zur Anwendung. 16)
+kommt zur Anwendung. 15)
 3
 Erklären die Bewerberinnen oder Bewerber bei der Einreichung des
 Gesuches, auf ihre bisherigen Kantons- und Gemeindebürgerrechte
 zu verzichten, so reduziert sich die Höhe der kantonalen Kanzleigebühr.
 4
 Die Wiedereinbürgerung von Kindern, die mit der Inhaberin oder
-dem Inhaber der elterlichen Sorge 17) aus dem Schweizerbürgerrecht
+dem Inhaber der elterlichen Sorge 16) aus dem Schweizerbürgerrecht
 entlassen worden sind, richtet sich nach Bundesrecht.
 1
 
@@ -341,15 +338,15 @@ der Tag massgebend, an dem das Gesuch eingereicht worden ist.
 a)
 1
 
-Â§ 22 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-GeschÃ¤ftsnr. 08.2131).
-Â§ 23 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-GeschÃ¤ftsnr. 08.2131).
-17)
-§ 23 Abs. 4: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-15)
-
+§ 22 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
+Geschäftsnr. 08.2131).
+§ 23 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
+Geschäftsnr. 08.2131).
 16)
+§ 23 Abs. 4: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
+14)
+
+15)
 
 6
 
@@ -367,7 +364,7 @@ so fällt das Gesuch dahin.
 Stellt ein Ehepaar gemeinsam ein Gesuch und stirbt die Ehegattin
 oder der Ehegatte, so wird das Verfahren für den Ehepartner bzw. die
 Ehepartnerin weitergeführt, wie wenn die bzw. der Verstorbene noch
-leben würde. Dasselbe gilt sinngemäss für eine eingetragene Partnerschaft. 18)
+leben würde. Dasselbe gilt sinngemäss für eine eingetragene Partnerschaft. 17)
 1
 
 § 26.
@@ -387,9 +384,9 @@ Die Verleihung des Gemeindebürgerrechts bedarf, ausser im Falle
 der Aufnahme einer Kantonsbürgerin oder eines Kantonsbürgers in
 ein weiteres Gemeindebürgerrecht, der Bestätigung durch die kantonalen Behörden. Diese schliesst die Verleihung des Kantonsbürgerrechts in sich.
 2
-Für die Erteilung des Kantonsbürgerrechts ist der Regierungsrat zuständig. 19)
+Für die Erteilung des Kantonsbürgerrechts ist der Regierungsrat zuständig. 18)
 3
-… 20)
+… 19)
 1
 
 § 28.
@@ -414,16 +411,16 @@ dadurch nicht schutzwürdige Interessen des Gemeinwesens oder von
 Privatpersonen beeinträchtigt werden.
 1
 
-Â§ 25 Abs. 2 in der Fassung von Abschnitt II. 1. des GRB vom 18. 10. 2006
-(wirksam seit 1. 1. 2007; GeschÃ¤ftsnr. 05.1156).
-Â§ 27 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-GeschÃ¤ftsnr. 08.2131).
-20)
-Â§ 27 Abs. 3 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-GeschÃ¤ftsnr. 08.2131).
-18)
-
+§ 25 Abs. 2 in der Fassung von Abschnitt II. 1. des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Geschäftsnr. 05.1156).
+§ 27 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
+Geschäftsnr. 08.2131).
 19)
+§ 27 Abs. 3 aufgehoben durch GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
+Geschäftsnr. 08.2131).
+17)
+
+18)
 
 7
 
@@ -433,7 +430,7 @@ Bürgerrecht
 
 Beharrt die Bewerberin oder der Bewerber auf einem Entscheid und
 wird das Gesuch in der Folge tatsächlich abgewiesen, so ist der Abweisungsgrund schriftlich mitzuteilen. Die Eröffnung erfolgt durch
-das zuständige Departement. 21)
+das zuständige Departement. 20)
 4
 Der Name einer Auskunftsperson ist nur bekannt zu geben, wenn
 sich die Auskunft als bewusst wahrheitswidrig oder böswillig übertrieben erweist.
@@ -444,9 +441,9 @@ sich die Auskunft als bewusst wahrheitswidrig oder böswillig übertrieben erwei
 7. Wirksamkeit
 
 Der Beschluss des Regierungsrates macht die Bürgerrechtserteilung
-wirksam. 22)
+wirksam. 21)
 2
-Er wird im Kantonsblatt veröffentlicht. 23)
+Er wird im Kantonsblatt veröffentlicht. 22)
 3
 Der Bürgerbrief wird vom Regierungsrat und vom zuständigen Bürgerrat ausgestellt.
 1
@@ -478,22 +475,22 @@ Baslerbürgerinnen und Baslerbürger, die das Bürgerrecht eines anderen Kantons
 dem Kantonsbürgerrecht. Die Entlassung aus dem Kantonsbürgerrecht hat ohne weiteres auch den Verlust der Gemeindebürgerrechte
 zur Folge. Für Unmündige gilt § 16 sinngemäss.
 2
-Eheleute und eingetragene Partnerinnen und Partner werden gemeinsam oder einzeln entlassen. 24)
+Eheleute und eingetragene Partnerinnen und Partner werden gemeinsam oder einzeln entlassen. 23)
 1
 
-Â§ 29 Abs. 3 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-GeschÃ¤ftsnr. 08.2131).
-Â§ 30 Abs. 1 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-GeschÃ¤ftsnr. 08.2131).
-23)
-Â§ 30 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
-GeschÃ¤ftsnr. 08.2131).
-24)
-Â§ 33 Abs. 2 in der Fassung von Abschnitt II. 1. des GRB vom 18. 10. 2006
-(wirksam seit 1. 1. 2007; GeschÃ¤ftsnr. 05.1156).
-21)
-
+§ 29 Abs. 3 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
+Geschäftsnr. 08.2131).
+§ 30 Abs. 1 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
+Geschäftsnr. 08.2131).
 22)
+§ 30 Abs. 2 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012;
+Geschäftsnr. 08.2131).
+23)
+§ 33 Abs. 2 in der Fassung von Abschnitt II. 1. des GRB vom 18. 10. 2006
+(wirksam seit 1. 1. 2007; Geschäftsnr. 05.1156).
+20)
+
+21)
 
 8
 
@@ -501,7 +498,7 @@ Bürgerrechtsgesetz
 
 121.100
 
-In die Entlassung werden die unter der elterlichen Sorge 25) der Gesuchstellerin oder des Gesuchstellers stehenden Kinder einbezogen,
+In die Entlassung werden die unter der elterlichen Sorge 24) der Gesuchstellerin oder des Gesuchstellers stehenden Kinder einbezogen,
 über 16 Jahre alte Kinder jedoch nur mit ihrer Zustimmung.
 3
 
@@ -553,7 +550,7 @@ Die Nichtigerklärung erfolgt durch Beschluss des Regierungsrates.
 Dieser kann die Nichtigkeit des Bürgerrechtserwerbs auch auf Angehörige ausdehnen.
 1
 
-25)
+24)
 
 § 33 Abs. 3: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
 
@@ -565,7 +562,7 @@ Bürgerrecht
 
 4. Abschnitt: Rechtsmittel
 A. Rekursfähige Entscheide
-§ 38. 26)
+§ 38. 25)
 Gegen letztinstanzliche Einbürgerungsentscheide der Bürgergemeinden kann gemäss den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) Rekurs an den Regierungsrat ergriffen werden.
 2
 Gegen Entscheide des Regierungsrates steht den Betroffenen der
@@ -601,7 +598,7 @@ Die Bürgergemeinden sind ermächtigt, die von ihnen zu erhebenden
 Kanzleigebühren und Abgaben selbst festzusetzen.
 1
 
-26)
+25)
 
 § 38 in der Fassung des GRB vom 8. 2. 2012 (wirksam seit 1. 7. 2012; Ge schäftsnr. 08.2131).
 
@@ -626,9 +623,9 @@ die Bestimmungen des neuen Rechts günstiger sind, sind diese anzuwenden.
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
 wird nach Eintritt der Rechtskraft rückwirkend auf den 1. Januar
-1992 wirksam. 27)
+1992 wirksam. 26)
 
-27)
+26)
 
 Publiziert am 6. 5. 1992.
 
