@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20120901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20120901-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° settembre 2012)
+del 25 giugno 1997 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -125,7 +125,7 @@ Obbligo del permesso
 1 Chiunque intende esportare beni degli allegati 2, 3 e 5 necessita, per ogni Paese di
 
 destinazione, di un permesso d’esportazione della Segreteria di Stato dell’economia
-(SECO)7.8
+(SECO)7. 8
 
 6
 7
@@ -135,13 +135,13 @@ destinazione, di un permesso d’esportazione della Segreteria di Stato dell’e
 2
 
 RS 632.14
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in
-tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con
+effetto dal 1° gen. 2013.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
-Ordinanza sul controllo dei beni a duplice impiego
+O sul controllo dei beni a duplice impiego
 
 946.202.1
 
@@ -177,9 +177,12 @@ già stato rilasciato un permesso d’esportazione o per i quali sono previste a
 sono o potrebbero essere destinati allo sviluppo, alla produzione o all’impiego di armi
 ABC o di sistemi vettori destinati all’impiego di armi ABC o alla costruzione di
 impianti per armi ABC o dei loro sistemi vettori.
-4 La SECO decide in merito all’esportazione entro 14 giorni dalla notifica. Se ne-
+4 La
 
-cessario tale termine può essere prorogato. Fino alla decisione della SECO l’esportazione è vietata.
+SECO decide in merito all’esportazione entro 14 giorni dalla notifica. Se
+necessario tale termine può essere prorogato. Fino alla decisione della SECO
+l’esportazione è vietata.
+
 5 Conformemente
 
 all’articolo 15 capoverso 1 lettera b della legge federale del
@@ -296,7 +299,7 @@ tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
-Ordinanza sul controllo dei beni a duplice impiego
+O sul controllo dei beni a duplice impiego
 
 946.202.1
 
@@ -447,7 +450,7 @@ Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
-Ordinanza sul controllo dei beni a duplice impiego
+O sul controllo dei beni a duplice impiego
 
 946.202.1
 
@@ -550,7 +553,7 @@ Confederazione (SIC).34
 
 2 Se non è possibile giungere a un accordo, decide il Consiglio federale su proposta
 
-del Dipartimento federale dell’economia35.
+del Dipartimento federale dell’economia, della formazione e della ricerca35.
 Art. 17
 
 Consulenza tecnica di periti
@@ -562,7 +565,7 @@ Società svizzera delle industrie chimiche (SSIC) o ad altre organizzazioni comp
 nonché a periti.36
 2 Il personale delle organizzazioni competenti e i periti sono tenuti al segreto d’ufficio
 
-in virtù dell’articolo 320 del Codice penale37.
+in virtù dell’articolo 320 del Codice penale.37
 
 Sezione 5: Obblighi dell’esportatore
 Art. 18
@@ -572,12 +575,11 @@ Riferimento ai controlli internazionali delle esportazioni
 Chiunque esporta beni per mezzo di un PGO o di un PGS o chiunque esporta beni che
 non necessitano di alcun permesso conformemente all’articolo 13 capoverso 1 è
 tenuto a menzionare sui documenti commerciali, quali conferme di ordini e fatture
-relativi all’esportazione, il riferimento seguente «Questi beni soggiacciono a controlli
-internazionali delle esportazioni», o un riferimento di contenuto equivalente.
 
 33
 34
 35
+
 36
 37
 
@@ -587,16 +589,20 @@ Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane
 1° mag. 2007 (RU 2007 1469).
 Nuovo testo giusta il n. II 22 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
 informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 RS 311.0
 
-Ordinanza sul controllo dei beni a duplice impiego
-
-Art. 1938
+O sul controllo dei beni a duplice impiego
 
 946.202.1
+
+relativi all’esportazione, il riferimento seguente «Questi beni soggiacciono a controlli
+internazionali delle esportazioni», o un riferimento di contenuto equivalente.
+Art. 1938
 
 Indicazione del numero del permesso all’atto dell’esportazione
 
@@ -622,9 +628,9 @@ Art. 2141
 
 Conservazione dei documenti
 
-Tutti i documenti necessari per l’esportazione devono essere conservati per cinque
-anni a partire dalla data dell’imposizione doganale e presentati, su richiesta, alle
-autorità competenti.
+Tutti i documenti necessari per l’esportazione devono essere conservati per dieci anni
+a partire dalla data dell’imposizione doganale e presentati, su richiesta, alle autorità
+competenti.
 
 Capitolo 3: Importazione e transito
 Sezione 1: Importazione
@@ -635,36 +641,33 @@ Certificato di importazione
 1 La SECO rilascia per l’importazione di beni, su richiesta scritta dell’importatore, un
 
 certificato ufficiale di importazione, se:42
-a.
 
-lo Stato che fornisce i beni lo richiede espressamente, e
-
-b.43 il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
 38
 39
 40
 41
 42
-43
 
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
 dal 1° mag. 2007 (RU 2007 1469).
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
 dal 1° mag. 2007 (RU 2007 1469).
-RS 632.10, all.
-Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
-dal 1° mag. 2007 (RU 2007 1469).
+RS 632.10, All.
+Nuovo testo giusta il n. 4 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6781).
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 349).
 
 9
 
 946.202.1
+a.
 
 Commercio
 
+lo Stato che fornisce i beni lo richiede espressamente, e
+
+b.43 il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
 2 Esso può subordinare il rilascio dei certificati di importazione all’esibizione di prove
 
 relative all’importazione considerata (copie di ordini ecc.) e all’impiego finale dei
@@ -708,28 +711,29 @@ Art. 25
 accertamenti.46
 2 Per quanto il Paese d’origine limiti l’esportazione di beni degli allegati 2, 3 e 5, il
 transito di tali beni è vietato se la persona autorizzata a disporne non è in grado di
-provare che la fornitura di beni verso il nuovo Paese destinatario avviene conformemente alle prescrizioni del Paese d’origine. La prova non deve essere esibita se i
-beni sono destinati a un Paese menzionato nell’allegato 4.47
+provare che la fornitura di beni verso il nuovo Paese destinatario avviene confor-
 
+43
 44
 45
 46
-47
 
 10
 
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 349).
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
 dal 1° mag. 2007 (RU 2007 1469).
 Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
-Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
-(RU 2002 349).
 
-Ordinanza sul controllo dei beni a duplice impiego
+O sul controllo dei beni a duplice impiego
 
 946.202.1
 
+memente alle prescrizioni del Paese d’origine. La prova non deve essere esibita se i
+beni sono destinati a un Paese menzionato nell’allegato 4.47
 3 La prova della fornitura giuridicamente conforme verso il nuovo Paese destinatario
 
 deve essere addotta al momento dell’entrata dei beni nel territorio doganale svizzero.
@@ -766,14 +770,15 @@ tale che sono adempiute le condizioni per il rifiuto secondo gli articoli 6 o 11
 tificati di importazione rilasciati oppure rifiutare per un periodo determinato il rilascio
 di ulteriori permessi di esportazione e certificati di importazione a chiunque non
 rispetti le condizioni e gli oneri connessi con i permessi e i certificati di importazione
-o le prescrizioni e le disposizioni emanate in virtù della legge del 13 dicembre 1996
-sul controllo dei beni a duplice impiego.
 
+47
 48
 49
 50
 51
 
+Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
+(RU 2002 349).
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
 dal 1° mag. 2007 (RU 2007 1469).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 349).
@@ -787,6 +792,9 @@ in vigore dal 1° gen. 2010 (RU 2009 6937).
 946.202.1
 
 Commercio
+
+o le prescrizioni e le disposizioni emanate in virtù della legge del 13 dicembre 1996
+sul controllo dei beni a duplice impiego.
 
 Capitolo 5: Disposizioni finali
 Art. 28
@@ -844,7 +852,7 @@ La presente ordinanza entra in vigore il 1° ottobre 1997.
 [RU 1993 2268]
 Le mod. possono essere consultate alla RU 1997 1704 e 2002 349.
 
-Ordinanza sul controllo dei beni a duplice impiego
+O sul controllo dei beni a duplice impiego
 
 946.202.1
 Allegati 1 – 358
@@ -853,11 +861,11 @@ Allegati 1 – 358
 58
 
 I testi di questi all. non sono pubblicati né nella RU né nella RS (vedi RU 2012 1773 4353).
-Sono disponibili su Internet all'indirizzo www.seco.admin.ch>Temi>Politica economica
+Sono disponibili su Internet all’indirizzo www.seco.admin.ch>Temi>Politica economica
 esterna>Controlli delle esportazioni>Prodotti industriali (dual use) e beni militari speciali
 (Licensing)> Legge e elenchi dei beni. Possono anche essere chiesti alla SECO, settore
 Controlli all’esportazione/Prodotti industriali, Holzikofenweg 36, 3003 Berna o consultati
-presso tale sede durante gli orari d'ufficio usuali.
+presso tale sede durante gli orari d’ufficio usuali.
 
 13
 
@@ -906,7 +914,7 @@ Ungheria
 Nuovo testo giusta il n. I dell’O del DFE del 1° lug. 2005, in vigore dal 1° ago. 2005
 (RU 2005 3537).
 
-Ordinanza sul controllo dei beni a duplice impiego
+O sul controllo dei beni a duplice impiego
 
 946.202.1
 Allegato 560

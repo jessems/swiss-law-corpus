@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordonnance du 25 juin 1997 sur l'exportation, l'importation et le transit des biens utilisables à des fins civiles et militaires et des biens militaires spécifiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20120901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20120901-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et des biens militaires spécifiques
 946.202.1
 
 (Ordonnance sur le contrôle des biens, OCB)
-du 25 juin 1997 (Etat le 1er septembre 2012)
+du 25 juin 1997 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle
@@ -102,8 +102,9 @@ l’entretien (vérification), la réparation, la révision et la rénovation;
 d.
 
 technologie: les informations spécifiques, non accessibles au public ou ne
-servant pas à la recherche scientifique fondamentale, sous la forme de la documentation technique ou de l’assistance technique, qui sont nécessaires au
-développement, à la production ou à l’utilisation;
+servant pas à la recherche scientifique fondamentale, sous la forme de la
+documentation technique ou de l’assistance technique, qui sont nécessaires
+au développement, à la production ou à l’utilisation;
 
 e.
 
@@ -299,8 +300,8 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2002 349).
 Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
-Nouvelle expression selon le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
-en vigueur depuis le 12 déc. 2008 (RO 2008 5525). Il a été tenu compte de cette
+Nouvelle expression selon le ch. II 3 de l’annexe 4 à l’O du 2 juil. 2008 sur les armes, en
+vigueur depuis le 12 déc. 2008 (RO 2008 5525). Il a été tenu compte de cette
 mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
@@ -448,7 +449,7 @@ en vigueur depuis le 1er fév. 2005 (RO 2005 601).
 RS 514.51
 RS 946.201
 RS 732.1
-Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 349).
+Abrogé par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 349).
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
@@ -460,7 +461,8 @@ Ordonnance sur le contrôle des biens
 
 c.
 
-les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste répond au code 101-399, si la valeur des biens expédiés ne dépasse pas
+les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste
+répond au code 101-399, si la valeur des biens expédiés ne dépasse pas
 1000 francs;
 
 d.
@@ -519,9 +521,9 @@ de la frontière.
 28
 29
 
-Introduite par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
+Introduite par le ch. II 3 de l’annexe 4 à l’O du 2 juil. 2008 sur les armes,
 en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
-Introduit par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
+Introduit par le ch. II 3 de l’annexe 4 à l’O du 2 juil. 2008 sur les armes,
 en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
@@ -563,7 +565,7 @@ et de la communication après avoir consulté le Service de renseignement de la
 Confédération (SRC).32
 2 S’il n’est pas possible de parvenir à une entente, le Conseil fédéral tranche, sur
 
-proposition du Département fédéral de l’économie33.
+proposition du Département fédéral de l’économie, de la formation et de la recherche33.
 Art. 17
 
 Recours à des experts aux fins d’expertises techniques
@@ -592,7 +594,8 @@ Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur le
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. II 22 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
 renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 RS 311.0
@@ -644,7 +647,7 @@ Art. 2139
 
 Conservation des documents
 
-Tous les documents nécessaires à l’exportation doivent être conservés pendant cinq
+Tous les documents nécessaires à l’exportation doivent être conservés pendant dix
 ans après la date du placement sous régime douanier et être remis sur demande aux
 autorités compétentes.
 
@@ -658,8 +661,8 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2002 349).
 Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. 4 de l’appendice 2 à l’O du 21 nov. 2012, en vigueur depuis
+le 1er janv. 2013 (RO 2012 6781).
 
 9
 
@@ -777,7 +780,7 @@ en transit lors de visites officielles annoncées et en possession d’armes et 
 48
 49
 
-Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 349).
+Abrogé par le ch. I de l’O du 21 nov. 2001, avec effet au 1er mars 2002 (RO 2002 349).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
@@ -953,7 +956,7 @@ Ukraine
 
 59
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 1er juillet 2005, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 1er juil. 2005, en vigueur depuis le
 1er août 2005 (RO 2005 3537).
 
 15
@@ -997,7 +1000,7 @@ conçus.
 Introduite par le ch. II al. 3 de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 [RO 1998 2549, 2001 1009, 2002 319 2671, 2003 5143, 2005 2695 ch. II 4, 2007 1469
-annexe 4 ch. 11. RO 2008 5525 annexe 4 ch. I 1]. Voir actuellement l’O du 2 juillet 2008
+annexe 4 ch. 11. RO 2008 5525 annexe 4 ch. I 1]. Voir actuellement l’O du 2 juil. 2008
 (RS 514.541).
 RS 941.41
 
@@ -1048,7 +1051,7 @@ Protocole du 28 février 2008 entre la Confédération suisse, l’Union europé
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
 développement de l’acquis de Schengen68.
 
-Introduite par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
+Introduite par le ch. II 3 de l’annexe 4 à l’O du 2 juil. 2008 sur les armes,
 en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
 RS 0.362.31
 RS 0.362.1
