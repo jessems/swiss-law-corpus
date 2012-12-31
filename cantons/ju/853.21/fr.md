@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "853.21"
 title: "Loi sur la politique de la jeunesse"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/50691/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/50692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9579"
 format: "pdf"
 ---
@@ -83,8 +83,8 @@ personnes concernées et du principe de subsidiarité.
 3
 
 L'enfant a le droit d'exprimer librement son opinion sur toute question le
-concernant; son avis est pris en considération en tenant compte de son âge
-et de son degré de maturité.
+concernant; son avis est pris en considération en tenant compte de son âge et
+de son degré de maturité.
 SECTION 2 : Des diverses mesures
 Promotion de la
 jeunesse
@@ -175,8 +175,8 @@ L’encadrement y est assuré par des animateurs socio-culturels.
 
 Art. 11 1 La protection de la jeunesse consiste en aide volontaire et en
 mesures de droit civil et de droit pénal. Elle relève des organismes publics ou
-privés œuvrant dans ce domaine, des autorités de tutelle, des tribunaux civils
-et du Tribunal des mineurs.
+privés œuvrant dans ce domaine, de l'autorité de protection de l'enfant et de
+l'adulte, des tribunaux civils et du Tribunal des mineurs.10)
 2
 
 L'aide volontaire, ponctuelle ou suivie, est apportée à la demande de
@@ -186,22 +186,25 @@ l'éducation, de la formation et de l'insertion professionnelle, dans le cadre d
 leurs attributions.
 3
 
-Les mesures de droit civil sont ordonnées par les autorités de tutelle et les
-tribunaux civils et exécutées par les services sociaux régionaux et les
-institutions éducatives et médicales cantonales et extracantonales et, le cas
-échéant, par les privés désignés à cet effet. Demeurent réservées les
-compétences d'autres organismes dans les cas d'urgence.
+Les mesures de droit civil sont ordonnées par l'autorité de protection de
+l'enfant et de l'adulte et par les tribunaux civils; elles sont exécutées par les
+services sociaux régionaux et les institutions éducatives et médicales
+cantonales et extracantonales et, le cas échéant, par les privés désignés à cet
+effet. Demeurent réservées les compétences d'autres organismes dans les
+cas d'urgence.10)
 4
 
 Les mesures de droit pénal sont ordonnées et exécutées par le Tribunal des
 mineurs, en collaboration, le cas échéant, avec les institutions éducatives et
 médicales cantonales et extracantonales.
+
 Droit d'aviser
 
-Art. 12 Toute personne qui constate ou dispose d'éléments fondés pour
+Art. 1210) Toute personne qui constate ou dispose d'éléments fondés pour
 présumer qu'un enfant est victime de mauvais traitements, de quelque nature
 que ce soit, ou ne reçoit pas les soins et l'attention commandés par les
-circonstances, a le droit d'en informer l'autorité tutélaire.
+circonstances, a le droit d'en informer l'autorité de protection de l'enfant et de
+l'adulte.
 
 Obligation de
 signaler
@@ -210,7 +213,8 @@ Art. 13 1 Tout agent public cantonal ou communal qui acquiert connaissance,
 dans l'exercice de ses fonctions, qu'un enfant est victime de mauvais
 traitements, de quelque nature que ce soit, ou ne reçoit pas les soins et
 l'attention commandés par les circonstances, est tenu d'en informer l'autorité
-tutélaire ou son supérieur hiérarchique à l'intention de cette dernière.
+de protection de l'enfant et de l'adulte ou son supérieur hiérarchique à
+l'intention de cette dernière.10)
 
 4
 
@@ -224,8 +228,8 @@ signaler échoit à la direction, au responsable ou au personnel désigné à ce
 effet.
 3
 
-L'autorité tutélaire avise, s'il y a lieu, les autorités de justice pénale.
-
+L'autorité de protection de l'enfant et de l'adulte avise, s'il y a lieu, les
+autorités de justice pénale.10)
 4
 
 Demeurent réservées les règles fédérales et cantonales en matière d'aide
@@ -252,10 +256,10 @@ administratives cantonales et communales, les autorités scolaires, le corps
 enseignant, les associations d'aide à l'enfance, les organisations de jeunesse,
 les associations socio-culturelles et sportives, les associations de parents, le
 Centre d'orientation scolaire et professionnelle et de psychologie scolaire, les
-services sociaux régionaux, les autorités de tutelle, les autorités judiciaires, le
-Centre médico-psychologique, l’Office de la culture, l’Office des sports, la
-Police, les infirmières scolaires, les professionnels de la santé et les autres
-services spécialisés privés ou publics.
+services sociaux régionaux, l'autorité de protection de l'enfant et de l'adulte,
+les autorités judiciaires, le Centre médico-psychologique, l’Office de la culture,
+l’Office des sports, la Police, les infirmières scolaires, les professionnels de la
+santé et les autres services spécialisés privés ou publics.10)
 3
 
 Il informe la population sur les organismes publics et privés qui sont actifs
@@ -265,15 +269,15 @@ dans le domaine de la jeunesse et fournissent des mesures d'aide.
 Il exerce toutes les tâches découlant de la présente loi qui ne sont pas
 expressément attribuées à une autre autorité.
 
+5
+
+853.21
+
 Parlement de la
 jeunesse
 
 Art. 16 1 Il est créé un Parlement de la jeunesse composé de trente membres
 représentant la jeunesse de tout le Canton.
-
-5
-
-853.21
 2
 
 Les membres sont élus dans les écoles du degré secondaire ll du Canton ou
@@ -327,15 +331,15 @@ forme de sollicitation.
 La sollicitation est transmise par le Secrétariat du Parlement au
 Gouvernement, qui en examine la validité. En cas d’invalidation, le
 Gouvernement la classe sans suite et en informe le Parlement de la jeunesse.
+
+6
+
+853.21
 3
 
 Le Gouvernement traite les sollicitations qui sont de son ressort. Il transmet
 au Parlement celles qui sont de la compétence de ce dernier, accompagnées
 d’un rapport explicatif et de propositions sur la suite à donner.
-
-6
-
-853.21
 4
 
 Dès réception de la sollicitation, le Gouvernement informe dans un délai de
@@ -501,5 +505,9 @@ Texte inséré dans ladite loi
 
 Nouvelle teneur selon le ch. XXV de la loi du 1er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+10)
+Nouvelle teneur selon le ch. XXIV de la loi du 23 mai 2012 portant modification des actes
+législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
+l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 
 10
