@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Legge federale dell'8 novembre 1934 sulle banche e le casse di risparmio (Legge sulle banche, LBCR)"
 short: "LBCR"
 lang: "it"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20120301-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle banche e le casse di risparmio
 952.0
 
 (Legge sulle banche, LBCR)1
-dell’8 novembre 1934 (Stato 1° marzo 2012)
+dell’8 novembre 1934 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34ter, 64 e 64bis della Costituzione federale2;
@@ -136,7 +136,7 @@ Introdotto dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609). Nuov
 giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, in
 vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
-Legge sulle banche
+L sulle banche
 
 952.0
 
@@ -246,7 +246,8 @@ b.
 
 operano prevalentemente nel settore finanziario; e
 
-Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+Abrogato dal n. I della LF del 18 mar. 1994, con effetto dal 1° feb. 1995 (RU 1995 246;
+FF 1993 I 609).
 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995 (RU 1995 246;
 FF 1993 I 609).
 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995 (RU 1995 246;
@@ -263,7 +264,7 @@ in vigore dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
 Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
 in vigore dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
 
-Legge sulle banche
+L sulle banche
 
 c.
 
@@ -373,21 +374,22 @@ banca né lo lasci presumere;
 c.
 
 …37
-
 Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
 in vigore dal 1° gen. 2006 (RU 2005 5269; FF 2003 3233).
 Introdotto dal n. II 6 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori
 (RU 2005 5269; FF 2003 3233). Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla
 vigilanza dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5207 5205;
 FF 2006 2625).
-Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885).
+Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 809;
+FF 1970 I 885).
 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
 finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° lug. 1995
 (RU 1995 2109; FF 1994 IV 923).
-Abrogata dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+Abrogata dal n. I della LF del 18 mar. 1994, con effetto dal 1° feb. 1995 (RU 1995 246;
+FF 1993 I 609).
 
-Legge sulle banche
+L sulle banche
 
 952.0
 
@@ -505,9 +507,10 @@ Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971 (R
 825 art. 1; FF 1970 I 885).
 Vedi anche le disp. fin. della mod. del 18 mar. 1994 (RU 1995 246) alla fine del presente
 testo.
-Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+Abrogato dal n. I della LF del 18 mar. 1994, con effetto dal 1° feb. 1995 (RU 1995 246;
+FF 1993 I 609).
 
-Legge sulle banche
+L sulle banche
 
 952.0
 
@@ -557,7 +560,8 @@ Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971 (R
 825 art. 1; FF 1970 I 885).
 Vedi anche le disp. fin. della mod. del 18 mar. 1994 (RU 1995 246) alla fine del presente
 testo.
-Abrogato dal n. I della LF del 18 mar. 1994 (RU 1995 246; FF 1993 I 609).
+Abrogato dal n. I della LF del 18 mar. 1994, con effetto dal 1° feb. 1995 (RU 1995 246;
+FF 1993 I 609).
 Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 809
 825 art. 1; FF 1970 I 885).
 Introdotto dal n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995 (RU 1995 246;
@@ -572,31 +576,81 @@ con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 Credito
 
-Capo quarto: Conti annuali e bilanci
+Capo quarto:57 Presentazione dei conti
 Art. 6
-1 Le banche devono allestire per ogni esercizio un rapporto di gestione che com-
 
-prenda i conti annuali ed il rapporto annuale. Il Consiglio federale stabilisce in quali
-casi debba inoltre essere allestito un conto di gruppo.57
-2 Il rapporto di gestione deve essere allestito conformemente alle disposizioni del
-Codice delle obbligazioni (CO)58 e a quelle della presente legge. Ove la situazione
-generale lo esiga, il Consiglio federale può autorizzare deroghe. La sua decisione
-verrà pubblicata.59
-3 Il Consiglio federale designa le banche che devono allestire una chiusura interme-
+Allestimento delle chiusure contabili
 
-dia.60
-4 I conti annuali, i conti di gruppo e le chiusure intermedie devono essere pubblicati
+1 Le banche devono allestire per ogni esercizio un rapporto di gestione; questo si
 
-o resi accessibili al pubblico.61
-5 Il Consiglio federale stabilisce quali elementi devono figurare nei conti annuali, nei
+compone di:
+a.
 
-conti di gruppo e nelle chiusure intermedie e prescrive in quale forma ed entro quali
-termini essi debbano essere pubblicati o resi accessibili al pubblico.62
-6 I capoversi 3 e 4 non si applicano ai banchieri privati che non si rivolgono al pub-
+il conto annuale;
 
-blico per raccogliere depositi di capitali.
+b.
 
-Capo quinto:63 Banche di rilevanza sistemica
+la relazione annuale;
+
+c.
+
+il conto di gruppo.
+
+2 Le banche devono allestire almeno semestralmente una chiusura intermedia.
+3 Il rapporto di gestione e la chiusura intermedia devono essere allestiti confor-
+
+memente alle disposizioni del titolo trentesimosecondo del Codice delle obbligazioni58, alla presente legge e alle rispettive disposizioni di esecuzione.
+4 In situazioni straordinarie, il Consiglio federale può prevedere deroghe al capo-
+
+verso 3.
+Art. 6a
+
+Pubblicità
+
+1 Il rapporto di gestione dev’essere reso accessibile al pubblico.
+2 Le chiusure intermedie devono essere rese accessibili al pubblico in quanto lo
+
+prevedano le disposizioni di esecuzione della presente legge.
+3 I capoversi 1 e 2 non si applicano ai banchieri privati che non si rivolgono al pub-
+
+blico per raccogliere depositi di capitali. È fatto salvo l’articolo 958e capoverso 2 del
+Codice delle obbligazioni59.
+Art. 6b
+
+Disposizioni di esecuzione
+
+1 Il Consiglio federale emana disposizioni di esecuzione concernenti la forma, il
+
+contenuto e la pubblicazione dei rapporti di gestione e delle chiusure intermedie.
+2 Il Consiglio federale può derogare alle disposizioni del Codice delle obbligazioni60
+concernenti la contabilità commerciale e la presentazione dei conti se le particolarità
+dell’attività bancaria o la protezione dei creditori lo giustificano e la situazione
+economica è esposta in modo equivalente.
+3 Il Consiglio federale può autorizzare la FINMA a emanare disposizioni di esecu-
+
+zione negli ambiti di portata ridotta, segnatamente negli ambiti prevalente-mente
+tecnici.
+4 Alle condizioni di cui al capoverso 2, la FINMA può limitare l’utilizzazione in
+
+ambito bancario delle norme contabili riconosciute dal Consiglio federale.
+57
+58
+59
+60
+
+10
+
+Nuovo testo giusta il n. 7 dell’all. alla LF del 23 dic. 2011 (Diritto contabile), in vigore
+dal 1° gen. 2013 (RU 2012 6679; FF 2008 1321).
+RS 220
+RS 220
+RS 220
+
+952.0
+
+L sulle banche
+
+Capo quinto:61 Banche di rilevanza sistemica
 Art. 7
 
 Definizione e scopo
@@ -609,35 +663,7 @@ merati finanziari dominati dal settore bancario il cui dissesto danneggerebbe no
 disposizioni del presente capo perseguono lo scopo di ridurre ulteriormente i rischi
 che le banche di rilevanza sistemica costituiscono per la stabilità del sistema finanziario svizzero, di assicurare il mantenimento delle funzioni importanti dal punto di
 vista economico e di evitare l’erogazione di aiuti statali.
-57
-58
-59
-60
-61
-62
-63
-
-10
-
-Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246; FF 1993 I 609).
-RS 220
-Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246; FF 1993 I 609).
-Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246; FF 1993 I 609).
-Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246; FF 1993 I 609).
-Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246; FF 1993 I 609).
-Nuovo testo giusta il n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel
-settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-
-Legge sulle banche
-
 Art. 8
-
-952.0
 
 Criteri e determinazione della rilevanza sistemica
 
@@ -682,7 +708,20 @@ Esigenze particolari
 1 Le banche di rilevanza sistemica devono soddisfare esigenze particolari. L’esten-
 
 sione e il contenuto di dette esigenze dipendono dal grado di rilevanza sistemica
-della banca interessata. Queste esigenze devono essere proporzionate, devono prendere in considerazione le loro ripercussioni sulla banca interessata e sulla concorrenza e devono tenere conto degli standard riconosciuti a livello internazionale.
+della banca interessata. Queste esigenze devono essere proporzionate, devono pren-
+
+61
+
+Nuovo testo giusta il n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel
+settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+
+11
+
+952.0
+
+Credito
+
+dere in considerazione le loro ripercussioni sulla banca interessata e sulla concorrenza e devono tenere conto degli standard riconosciuti a livello internazionale.
 2 Le banche di rilevanza sistemica devono in particolare:
 
 a.
@@ -702,14 +741,9 @@ b.
 
 disporre di liquidità che garantiscano loro una migliore capacità di assorbire
 forti oscillazioni di liquidità rispetto alle banche che non hanno rilevanza
-11
-
-952.0
-
-Credito
-
 sistemica, in modo da riuscire a rispettare i propri obblighi di pagamento
 anche in una situazione eccezionalmente difficile;
+
 c.
 
 ripartire i rischi in modo tale da limitare i rischi di controparte e la concentrazione di rischi;
@@ -741,6 +775,9 @@ esigenze di cui all’articolo 9 capoverso 2 lettera d.
 4 Dopo aver consultato la Banca nazionale e la FINMA, il Consiglio federale disci-
 
 plina:
+
+12
+
 a.
 
 le esigenze particolari di cui all’articolo 9 capoverso 2;
@@ -749,10 +786,14 @@ b.
 
 i criteri di valutazione della prova di cui al capoverso 2;
 
+952.0
+
+L sulle banche
+
 c.
 
 le misure che può ordinare la FINMA nel caso in cui non venga prodotta la
-prova di cui al capoverso 2.64
+prova di cui al capoverso 2.62
 
 Art. 10a
 
@@ -766,11 +807,6 @@ durata di tale sostegno, misure concernenti le retribuzioni.
 2 Tenuto conto della situazione economica della banca e del sostegno accordato, il
 
 Consiglio federale può in particolare:
-
-64
-
-12
-
 a.
 
 vietare del tutto o in parte il versamento di retribuzioni variabili;
@@ -779,19 +815,13 @@ b.
 
 ordinare adeguamenti del sistema di retribuzione.
 
-Vedi anche la disp. trans. della mod. del 30 set. 2011 alla fine del presente testo.
-
-Legge sulle banche
-
-952.0
-
 3 Le banche di rilevanza sistemica e le loro società madri hanno l’obbligo di preve-
 
 dere nei loro sistemi di retribuzione una riserva vincolante che consente di limitare il
 diritto alla retribuzione variabile qualora sia accordato un sostegno statale ai sensi
 del presente articolo.
 
-Capo sesto:65 Capitale supplementare
+Capo sesto:63 Capitale supplementare
 Art. 11
 
 Principi
@@ -820,8 +850,22 @@ caso in cui si verifichi un evento determinante (prestiti con rinuncia al credit
 rafforzare la base di capitale proprio nonché per prevenire o superare una crisi della
 banca.
 4 Il capitale raccolto conformemente alle disposizioni del presente capo mediante
-l’emissione di prestiti obbligatoriamente convertibili o di prestiti con rinuncia al credito può essere computato nei fondi propri richiesti, nella misura in cui lo consentano la presente legge e le relative disposizioni d’esecuzione. Il computo presuppone l’approvazione delle condizioni di emissione da parte della FINMA.
+l’emissione di prestiti obbligatoriamente convertibili o di prestiti con rinuncia al cre-
 
+62
+63
+
+Vedi anche la disp. trans. della mod. del 30 set. 2011 alla fine del presente testo.
+Nuovo testo giusta il n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel
+settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+
+13
+
+952.0
+
+Credito
+
+dito può essere computato nei fondi propri richiesti, nella misura in cui lo consentano la presente legge e le relative disposizioni d’esecuzione. Il computo presuppone l’approvazione delle condizioni di emissione da parte della FINMA.
 Art. 12
 
 Capitale di riserva
@@ -835,20 +879,9 @@ indica l’ammontare nominale dell’aumento di capitale a cui può procedere il
 gravi motivi, il consiglio d’amministrazione può sopprimere il diritto di
 opzione degli azionisti o dei partecipanti, segnatamente se questo consente il collocamento rapido e semplice delle azioni o dei buoni di partecipazione. In tal caso le
 nuove azioni o i nuovi buoni di partecipazione sono emessi alle condizioni di mercato. I disaggi sono ammessi per quanto rientrino nell’interesse della società nella
-
-65
-
-Nuovo testo giusta il n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel
-settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-
-13
-
-952.0
-
-Credito
-
 prospettiva di un collocamento rapido e completo delle azioni o dei buoni di partecipazione.
-3 Per il resto, si applicano le disposizioni del Codice delle obbligazioni66 sull’au-
+
+3 Per il resto, si applicano le disposizioni del Codice delle obbligazioni64 sull’au-
 
 mento autorizzato del capitale, eccezion fatta per le seguenti:
 a.
@@ -881,6 +914,11 @@ prestiti obbligatoriamente convertibili sono convertiti in azioni o in buoni di 
 2 L’assemblea generale può limitare nello statuto l’ammontare nominale dell’au-
 
 mento condizionale del capitale. Essa stabilisce nello statuto:
+
+64
+
+14
+
 a.
 
 il numero, il tipo e il valore nominale delle azioni e dei buoni di partecipazione;
@@ -897,6 +935,12 @@ d.
 
 la limitazione della trasferibilità delle nuove azioni nominative e dei nuovi
 buoni di partecipazione nominativi.
+
+RS 220
+
+L sulle banche
+
+952.0
 
 3 Il consiglio d’amministrazione è abilitato, nel limiti stabiliti dalle disposizioni
 
@@ -919,20 +963,9 @@ d.
 il rapporto di conversione o le regole per definirlo.
 
 4 I prestiti obbligatoriamente convertibili sono offerti in sottoscrizione agli azionisti
-
 e ai partecipanti proporzionalmente alla loro partecipazione. Se i prestiti obbligatoriamente convertibili sono emessi alle condizioni di mercato o con un disaggio
 necessario a garantire un collocamento rapido e completo, l’assemblea generale può
 escludere il diritto preferenziale di sottoscrizione degli azionisti e dei partecipanti.
-66
-
-14
-
-RS 220
-
-Legge sulle banche
-
-952.0
-
 5 Se si verifica l’evento determinante per la conversione, il consiglio d’amministra-
 
 zione lo attesta immediatamente con atto pubblico. Questo menziona il numero,
@@ -945,7 +978,7 @@ registro di commercio. Il blocco del registro è escluso.
 7 Il capitale azionario e il capitale di partecipazione aumentano all’atto della delibe-
 
 razione del consiglio d’amministrazione. Nel contempo si estinguono i crediti derivanti dai prestiti obbligatoriamente convertibili.
-8 Le disposizioni del Codice delle obbligazioni67 sull’aumento condizionale del capi-
+8 Le disposizioni del Codice delle obbligazioni65 sull’aumento condizionale del capi-
 
 tale non si applicano, eccezion fatta per le seguenti:
 a.
@@ -961,34 +994,14 @@ c.
 
 articolo 653i (abrogazione).
 
-Art. 1468
+Art. 1466
 
-Capo settimo: Depositi a risparmio e valori depositati69
-Art. 15
-1 I depositi designati con l’espressione «risparmio»70 in qualunque combinazione di
-parole possono essere accettati soltanto dalle banche che pubblicano i loro conti.
-Tutte le altre imprese non sono legittimate ad accettare depositi a risparmio e non
-hanno il diritto di utilizzare l’espressione «risparmio» nella ragione sociale, nella
-designazione dello scopo sociale e nella pubblicità d’affari in relazione con i depositi
-effettuati presso di loro.71
-2 e 3 ... 72
-
-67
-68
-69
-70
-71
-72
+65
+66
 
 RS 220
-Abrogato dal n. 11 dell’all. alla L del 3 ott. 2003 sulla fusione, con effetto dal 1° lug.
-2004 (RU 2004 2617; FF 2000 3765).
-Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
-(RU 1995 246; FF 1993 I 609).
-Abrogati dal n. 17 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
+Abrogato dal n. 11 dell’all. alla L del 3 ott. 2003 sulla fusione, con effetto dal
+1° lug. 2004 (RU 2004 2617; FF 2000 3765).
 
 15
 
@@ -996,8 +1009,18 @@ Abrogati dal n. 17 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 
 
 Credito
 
-Art. 1673
-Per valori depositati ai sensi dell’articolo 37d della legge si intendono:74
+Capo settimo: Depositi a risparmio e valori depositati67
+Art. 15
+1 I depositi designati con l’espressione «risparmio»68 in qualunque combinazione di
+parole possono essere accettati soltanto dalle banche che pubblicano i loro conti.
+Tutte le altre imprese non sono legittimate ad accettare depositi a risparmio e non
+hanno il diritto di utilizzare l’espressione «risparmio» nella ragione sociale, nella
+designazione dello scopo sociale e nella pubblicità d’affari in relazione con i depositi
+effettuati presso di loro.69
+2 e 3 ... 70
+
+Art. 1671
+Per valori depositati ai sensi dell’articolo 37d della legge si intendono:72
 1.
 
 le cose mobili e i titoli depositati dai clienti;
@@ -1013,10 +1036,38 @@ le pretese tendenti a forniture da parte di terzi, di cui la banca può disporre
 liberamente, derivanti da operazioni in contanti, da operazioni a termine scadute, da operazioni di copertura o da operazioni per conto dei clienti deponenti.
 
 Capo ottavo: …
-Art. 1775
+Art. 1773
 
-Capo nono: Vigilanza e verifica76
-Art. 1877
+67
+68
+69
+70
+71
+72
+73
+
+16
+
+Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+Nuovo testo giusta il n. I della LF del 18 mar. 1994, in vigore dal 1° feb. 1995
+(RU 1995 246; FF 1993 I 609).
+Abrogati dal n. 17 dell’all. della LF del 16 dic. 1994, con effetto dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767; FF 2002 7175).
+Abrogato dal n. 5 dell’all. alla L del 3 ott. 2008 sui titoli contabili, con effetto dal
+1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+
+L sulle banche
+
+952.0
+
+Capo nono: Vigilanza e verifica74
+Art. 1875
 1 Le banche, i gruppi finanziari e i conglomerati finanziari incaricano una società di
 
 audit abilitata di effettuare una verifica annuale. La società di audit verifica se essi:
@@ -1037,61 +1088,29 @@ doppioni in ambito di verifica.
 
 della verifica, sulla forma del rendiconto e sulle esigenze poste alla società di audit.
 Essa può autorizzare la FINMA a emanare prescrizioni negli ambiti tecnici.
+Art. 19 a 2276
 
-73
+Capo decimo: Vigilanza77
+Art. 2378
+La FINMA può effettuare verifiche dirette presso banche, gruppi bancari e conglomerati finanziari se ciò è necessario in considerazione della loro importanza economica, della complessità della fattispecie da chiarire o per il collaudo di modelli
+interni.
+Art. 23bis 79
+1 e 2 … 80
+
 74
+
 75
 76
-
 77
+78
+79
+80
 
-16
-
-Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767; FF 2002 7175).
-Abrogato dal n. 5 dell’all. alla L del 3 ott. 2008 sui titoli contabili, con effetto dal
-1° gen. 2010 (RU 2009 3577; FF 2006 8533).
 Nuova espressione giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
 mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
 finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-
-Legge sulle banche
-
-952.0
-
-Art. 19 a 2278
-
-Capo decimo: Vigilanza79
-Art. 2380
-La FINMA può effettuare verifiche dirette presso banche, gruppi bancari e conglomerati finanziari se ciò è necessario in considerazione della loro importanza economica, della complessità della fattispecie da chiarire o per il collaudo di modelli
-interni.
-Art. 23bis 81
-1 e 2 … 82
-3 La FINMA è autorizzata a trasmettere alle altre autorità svizzere di vigilanza sui
-
-mercati finanziari e alla Banca nazionale le informazioni e i documenti non accessibili al pubblico necessari all’adempimento dei loro compiti.83
-4 Essa collabora con la Banca nazionale alla vigilanza sui sistemi di pagamento e sui
-
-sistemi di gestione delle operazioni su titoli sottoposti alla presente legge. Coordina
-le sue attività con quelle della Banca nazionale e sente quest’ultima prima di pronunciare una decisione.84
-Art. 23ter 85
-Ai fini dell’esecuzione dell’articolo 3 capoversi 2 lettera cbis e 5 della presente legge,
-la FINMA può in particolare sospendere il diritto di voto vincolato alle azioni o alle
-quote di un azionista o di un socio avente una partecipazione qualificata.
-
-78
-79
-80
-81
-82
-83
-84
-85
-
 Abrogati dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
 con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
@@ -1102,13 +1121,6 @@ Introdotto dal n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 1971 (R
 825 art. 1; FF 1970 I 885).
 Abrogati dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
 con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale, in vigore dal 1°
-mag. 2004 (RU 2004 1985; FF 2002 5413).
-Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale, in vigore dal 1°
-mag. 2004 (RU 2004 1985; FF 2002 5413).
-Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885). Nuovo testo
-giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 17
 
@@ -1116,8 +1128,19 @@ in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 Credito
 
-Art. 23quater 86
-Art. 23quinquies 87
+3 La FINMA è autorizzata a trasmettere alle altre autorità svizzere di vigilanza sui
+
+mercati finanziari e alla Banca nazionale le informazioni e i documenti non accessibili al pubblico necessari all’adempimento dei loro compiti.81
+4 Essa collabora con la Banca nazionale alla vigilanza sui sistemi di pagamento e sui
+
+sistemi di gestione delle operazioni su titoli sottoposti alla presente legge. Coordina
+le sue attività con quelle della Banca nazionale e sente quest’ultima prima di pronunciare una decisione.82
+Art. 23ter 83
+Ai fini dell’esecuzione dell’articolo 3 capoversi 2 lettera cbis e 5 della presente legge,
+la FINMA può in particolare sospendere il diritto di voto vincolato alle azioni o alle
+quote di un azionista o di un socio avente una partecipazione qualificata.
+Art. 23quater 84
+Art. 23quinquies 85
 1 La revoca, da parte della FINMA, dell’autorizzazione d’esercizio a una banca
 
 determina lo scioglimento delle persone giuridiche e delle società in nome collettivo
@@ -1125,38 +1148,32 @@ e in accomandita e la radiazione dal registro di commercio delle ditte individua
 FINMA designa il liquidatore e ne sorveglia l’attività.
 2 Sono fatte salve le misure di cui al capo undicesimo.
 
-Art. 23sexies 88
-Art. 23septies 89
+Art. 23sexies 86
+Art. 23septies 87
 1 Se, nell’ambito di verifiche dirette eseguite in Svizzera, le autorità estere di vigi-
 
 lanza sui mercati finanziari intendono accedere a informazioni legate direttamente o
-indirettamente alle operazioni relative all’amministrazione di beni o ai depositi di
-singoli clienti, la FINMA rileva essa stessa le informazioni e le trasmette alle autorità richiedenti.
-2 La procedura è disciplinata dalla legge federale del 20 dicembre 196890 sulla pro-
+81
+82
+83
 
-cedura amministrativa.
-Art. 23octies 91
-Art. 2492
-1 …93
-2 Nelle procedure previste nei capi undicesimo e dodicesimo della presente legge
+84
 
-i creditori e i proprietari di una banca possono interporre ricorso solo contro
+85
+
 86
 
 87
 
-88
-
-89
-
-90
-91
-
-92
-93
-
 18
 
+Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale, in vigore dal 1°
+mag. 2004 (RU 2004 1985; FF 2002 5413).
+Introdotto dal n. II 5 dell’all. alla L del 3 ott. 2003 sulla Banca nazionale, in vigore dal 1°
+mag. 2004 (RU 2004 1985; FF 2002 5413).
+Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885). Nuovo testo
+giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Introdotto dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885). Abrogato
 dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
 con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
@@ -1169,6 +1186,45 @@ dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Introdotto dal n. I della LF del 22 apr. 1999 (RU 1999 2405; FF 1998 3007). Nuovo testo
 giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
 in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+L sulle banche
+
+952.0
+
+indirettamente alle operazioni relative all’amministrazione di beni o ai depositi di
+singoli clienti, la FINMA rileva essa stessa le informazioni e le trasmette alle autorità richiedenti.
+2 La procedura è disciplinata dalla legge federale del 20 dicembre 196888 sulla pro-
+
+cedura amministrativa.
+Art. 23octies 89
+Art. 2490
+1 …91
+2 Nelle procedure previste nei capi undicesimo e dodicesimo della presente legge
+
+i creditori e i proprietari di una banca possono interporre ricorso solo contro
+l’omologazione del piano di risanamento e contro atti di realizzazione. In queste
+procedure è escluso il ricorso secondo l’articolo 17 della legge federale
+dell’11 aprile 188992 sulla esecuzione e sul fallimento (LEF).93
+3 I ricorsi interposti nelle procedure previste nei capi undicesimo e dodicesimo non
+hanno effetto sospensivo. Il giudice dell’istruzione può, su domanda, accordare
+l’effetto sospensivo. La concessione dell’effetto sospensivo è esclusa per ricorsi
+interposti contro l’omologazione del piano di risanamento.94
+4 In caso di accoglimento del ricorso di un creditore o di un proprietario contro
+
+l’omologazione del piano di risanamento, il giudice può unicamente accordare
+un’indennità.95
+
+88
+89
+
+90
+91
+92
+93
+94
+
+95
+
 RS 172.021
 Introdotto dal n. I della LF del 3 ott. 2003 (RU 2004 2767; FF 2002 7175). Abrogato dal
 n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari, con effetto
@@ -1177,24 +1233,24 @@ Nuovo testo giusta il n. I della LF dell’11 mar. 1971, in vigore dal 1° lug. 
 (RU 1971 809 825 art. 1; FF 1970 I 885).
 Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
 con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+RS 281.1
+Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004 (RU 2004 2767
+2776; FF 2002 7175).
+Introdotto dal n. I 16 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi
+alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
+federale (RU 2006 5599; FF 2006 7109). Nuovo testo giusta il n. I della LF del 30 set.
+2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012
+(RU 2012 811; FF 2011 4211).
+Introdotto dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
+finanziario), in vigore dal 1° apr. 2012 (RU 2012 811; FF 2011 4211).
 
-Legge sulle banche
+19
 
 952.0
 
-l’omologazione del piano di risanamento e contro atti di realizzazione. In queste
-procedure è escluso il ricorso secondo l’articolo 17 della legge federale
-dell’11 aprile 188994 sulla esecuzione e sul fallimento (LEF).95
-3 I ricorsi interposti nelle procedure previste nei capi undicesimo e dodicesimo non
-hanno effetto sospensivo. Il giudice dell’istruzione può, su domanda, accordare
-l’effetto sospensivo. La concessione dell’effetto sospensivo è esclusa per ricorsi
-interposti contro l’omologazione del piano di risanamento.96
-4 In caso di accoglimento del ricorso di un creditore o di un proprietario contro
+Credito
 
-l’omologazione del piano di risanamento, il giudice può unicamente accordare
-un’indennità.97
-
-Capo undicesimo:98 Misure in caso di rischio d’insolvenza
+Capo undicesimo:96 Misure in caso di rischio d’insolvenza
 Art. 25
 
 Condizioni
@@ -1213,62 +1269,42 @@ una procedura di risanamento conformemente agli articoli 28–32;
 
 c.
 
-il fallimento99 della banca (fallimento della banca) conformemente agli articoli 33–37g.
+il fallimento97 della banca (fallimento della banca) conformemente agli articoli 33–37g.
 
 2 Le misure di protezione possono essere ordinate indipendentemente o in relazione
 
 a un risanamento o a un fallimento.
-3 Le disposizioni concernenti la procedura concordataria (art. 293–336 LEF100), la
+3 Le disposizioni concernenti la procedura concordataria (art. 293–336 LEF98), la
 
-moratoria nel diritto della società anonima (art. 725–725a del CO101) e l’avviso al
-giudice (art. 729b cpv. 2102 del CO) non sono applicabili alle banche.
-
-94
-95
-
-RS 281.1
-Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004 (RU 2004 2767
-2776; FF 2002 7175).
-96
-Introdotto dal n. I 16 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi
-alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo
-federale (RU 2006 5599; FF 2006 7109). Nuovo testo giusta il n. I della LF del 30 set.
-2011 (Rafforzamento della stabilità nel settore finanziario), in vigore dal 1° mar. 2012
-(RU 2012 811; FF 2011 4211).
-97
-Introdotto dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
-finanziario), in vigore dal 1° apr. 2012 (RU 2012 811; FF 2011 4211).
-98
-Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767; FF 2002 7175).
-99
-Nuovo espr. giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore
-dal 1° set. 2011 (RU 2011 3919; FF 2010 3513). Di detta mod. é tenuto conto in tutto il
-presente testo.
-100 RS 281.1
-101 RS 220
-102 Ora: art. 728c cpv. 3.
-
-19
-
-952.0
-
-Credito
-
+moratoria nel diritto della società anonima (art. 725–725a del CO99) e l’avviso al
+giudice (art. 729b cpv. 2100 del CO) non sono applicabili alle banche.
 4 Gli ordini della FINMA riguardano l’intero patrimonio della banca, con attivi e
 
-passivi, e le relazioni contrattuali, si trovino essi in Svizzera o all’estero.103
+passivi, e le relazioni contrattuali, si trovino essi in Svizzera o all’estero.101
 Art. 26
 
 Misure di protezione
 
-1 La FINMA può decidere misure di protezione; in particolare può:104
+1 La FINMA può decidere misure di protezione; in particolare può:102
 
 a.
 
 impartire istruzioni agli organi della banca;
 
-b.105 designare un incaricato dell’inchiesta;
+b.103 designare un incaricato dell’inchiesta;
+
+96
+97
+
+98
+99
+100
+101
+102
+103
+
+20
+
 c.
 
 privare gli organi della facoltà di rappresentanza o revocarli;
@@ -1286,6 +1322,25 @@ f.
 
 vietare alla banca di effettuare versamenti, di accettare pagamenti o di effettuare transazioni di valori mobiliari;
 
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767; FF 2002 7175).
+Nuovo espr. giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore
+dal 1° set. 2011 (RU 2011 3919; FF 2010 3513). Di detta mod. é tenuto conto in tutto il
+presente testo.
+RS 281.1
+RS 220
+Ora: art. 728c cpv. 3.
+Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+952.0
+
+L sulle banche
+
 g.
 
 chiudere la banca;
@@ -1299,7 +1354,7 @@ concedere una moratoria e una proroga delle scadenze, tranne che per i crediti c
 attuarle o per proteggere terzi.
 3 Se la FINMA non decide altrimenti circa il corso degli interessi, una moratoria ha
 
-gli effetti previsti nell’articolo 297 LEF106.
+gli effetti previsti nell’articolo 297 LEF104.
 Art. 27
 
 Protezione del sistema
@@ -1308,43 +1363,21 @@ Protezione del sistema
 
 mento o di regolamento di transazioni di valori mobiliari sulle misure che intende
 prendere conformemente ai capi undicesimo e dodicesimo nonché sul momento
-preciso della loro entrata in vigore.107
+preciso della loro entrata in vigore.105
 2 L’istruzione data da una persona che partecipa a un sistema di pagamento o di
 
 gestione delle operazioni su titoli, nei confronti della quale è stata ordinata una tale
 misura, è giuridicamente vincolante ed efficace nei confronti di terzi se:
 a.
 
-103
-104
-105
-106
-107
-
-20
-
 è stata introdotta nel sistema prima che fosse ordinata la misura ed è divenuta irrevocabile secondo le regole dello stesso; o
 
-Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-RS 281.1
-Nuovo testo giusta il n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel
-settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-
-Legge sulle banche
-
 b.
-
-952.0
 
 è stata eseguita il giorno operativo, definito secondo le regole del sistema,
 durante il quale la misura è stata ordinata, sempre che il gestore del sistema
 fornisca la prova che non aveva o non doveva avere conoscenza della misura
-ordinata.108
+ordinata.106
 
 2bis Il capoverso 2 si applica se:
 
@@ -1354,14 +1387,34 @@ il gestore del sistema è sottoposto a vigilanza o sorveglianza in Svizzera; o
 
 b.
 
-il contratto di partecipazione è retto dal diritto svizzero.109
+il contratto di partecipazione è retto dal diritto svizzero.107
 
 3 La vincolatività giuridica di precedenti accordi di compensazione o di realizza-
 
 zione mediante trattative private di garanzie sotto forma di valori mobiliari o di altri
 strumenti finanziari negoziati su un mercato rappresentativo rimane impregiudicata
-da tutti gli ordini di cui ai capi undicesimo e dodicesimo della presente legge. 110
-Art. 28111
+da tutti gli ordini di cui ai capi undicesimo e dodicesimo della presente legge. 108
+
+104
+105
+
+RS 281.1
+Nuovo testo giusta il n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel
+settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+106 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+107 Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+108 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+
+21
+
+952.0
+
+Credito
+
+Art. 28109
 
 Procedura di risanamento
 
@@ -1374,13 +1427,13 @@ di risanamento.
 3 Può incaricare una persona (incaricato del risanamento) di elaborare un piano di
 
 risanamento.
-Art. 29112
+Art. 29110
 
 Risanamento della banca
 
 In caso di risanamento della banca il piano di risanamento deve garantire che, eseguito il risanamento, la banca adempia le condizioni di autorizzazione e le altre
 disposizioni legali.
-Art. 30113
+Art. 30111
 
 Continuazione di servizi bancari
 
@@ -1391,41 +1444,24 @@ prescindere dalla sopravvivenza della banca interessata.
 
 banca, con attivi e passivi, e le relazioni contrattuali siano trasferiti ad altri soggetti
 di diritto o a una banca transitoria.
-108
+3 In caso di trasferimento delle relazioni contrattuali, del patrimonio della banca o di
+
+parte di esso, l’assuntore subentra al posto della banca dopo l’omologazione del
+piano di risanamento. La legge del 3 ottobre 2003112 sulla fusione non è applicabile.113
+Art. 31114
+
+Omologazione del piano di risanamento
+
+1 La FINMA omologa il piano di risanamento segnatamente se esso:
+
 109
 110
 111
 112
 113
+114
 
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-
-21
-
-952.0
-
-Credito
-
-3 In caso di trasferimento delle relazioni contrattuali, del patrimonio della banca o di
-
-parte di esso, l’assuntore subentra al posto della banca dopo l’omologazione del
-piano di risanamento. La legge del 3 ottobre 2003114 sulla fusione non è applicabile.115
-Art. 31116
-
-Omologazione del piano di risanamento
-
-1 La FINMA omologa il piano di risanamento segnatamente se esso:
+22
 
 a.
 
@@ -1439,16 +1475,32 @@ c.
 
 tiene conto della priorità degli interessi dei creditori rispetto a quelli dei proprietari, nonché del grado dei creditori;
 
-d.117 tiene adeguatamente conto dei legami giuridici o economici tra gli attivi, i
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+RS 221.301
+Nuovo testo giusta il n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel
+settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+
+952.0
+
+L sulle banche
+
+d.115 tiene adeguatamente conto dei legami giuridici o economici tra gli attivi, i
 passivi e le relazioni contrattuali.
 2 L’accordo dell’assemblea generale della banca non è necessario.
 3 Se l’insolvenza della banca non può essere altrimenti eliminata, il piano di risana-
 
 mento può prevedere la riduzione del capitale proprio esistente e la costituzione di
 nuovo capitale proprio, nonché la conversione di capitale di terzi in capitale proprio.
-4 La FINMA rende noti i principi del piano di risanamento.118
+4 La FINMA rende noti i principi del piano di risanamento.116
 
-Art. 31a119
+Art. 31a117
 
 Rifiuto del piano di risanamento
 
@@ -1459,41 +1511,11 @@ il quale essi possono rifiutarlo.
 2 Se i creditori che rappresentano più della metà dell’ammontare complessivo dei
 
 crediti allibrati rientranti nella terza classe secondo l’articolo 219 capoverso 4
-LEF120 rifiutano il piano di risanamento, la FINMA ordina il fallimento conformemente agli articoli 33–37g.
+LEF118 rifiutano il piano di risanamento, la FINMA ordina il fallimento conformemente agli articoli 33–37g.
 3 Il presente articolo non si applica al risanamento di una banca di rilevanza siste-
 
-mica.121
-114
-115
-116
-117
-118
-119
-120
-121
-
-22
-
-RS 221.301
-Nuovo testo giusta il n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel
-settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-Introdotta dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
-finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-Introdotto dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
-finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-RS 281.1
-Introdotto dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
-finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-
-Legge sulle banche
-
-Art. 31b122
-
-952.0
+mica.119
+Art. 31b120
 
 Compensazione
 
@@ -1510,32 +1532,28 @@ Esercizio di pretese
 1 Non appena la FINMA ha omologato il piano di risanamento, la banca ha il diritto
 
 di domandare la revocazione di negozi giuridici conformemente agli articoli 285–
-292 LEF123.
-2 Se il piano di risanamento esclude per la banca il diritto di domandare la revoca-
+292 LEF121.
 
-zione di negozi giuridici conformemente al capoverso 1, tale revocazione può essere
-chiesta da ogni creditore nella misura in cui il piano di risanamento attenti ai suoi
-diritti.
-2bis La revocazione secondo gli articoli 285–292 LEF è esclusa nei confronti di atti
-giuridici effettuati in esecuzione di un piano di risanamento omologato dalla
-FINMA.124
-3 Per il calcolo dei termini conformemente agli articoli 286–288 LEF è determinante
+115
+116
+117
+118
+119
+120
+121
 
-il momento dell’omologazione del piano di risanamento. Se la FINMA ha precedentemente deciso una misura di protezione conformemente all’articolo 26 capoverso 1
-lettere e–h, fa stato il momento dell’emanazione di questa decisione.
-3bis Il diritto di domandare la revocazione si prescrive in due anni dall’omologazione
-del piano di risanamento.125
-4 Per l’esercizio di pretese fondate sulla responsabilità conformemente all’articolo 39, i capoversi 1 e 2 si applicano per analogia.
-
-122
-
+Introdotta dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
+finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 Introdotto dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
 finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-123 RS 281.1
-124 Introdotto dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
-finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-125 Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
 1° set. 2011 (RU 2011 3919; FF 2010 3513).
+RS 281.1
+Introdotto dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
+finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+Introdotto dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
+finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+RS 281.1
 
 23
 
@@ -1543,11 +1561,27 @@ finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 
 Credito
 
-Capo dodicesimo:126
+2 Se il piano di risanamento esclude per la banca il diritto di domandare la revoca-
+
+zione di negozi giuridici conformemente al capoverso 1, tale revocazione può essere
+chiesta da ogni creditore nella misura in cui il piano di risanamento attenti ai suoi
+diritti.
+2bis La revocazione secondo gli articoli 285–292 LEF è esclusa nei confronti di atti
+giuridici effettuati in esecuzione di un piano di risanamento omologato dalla
+FINMA.122
+3 Per il calcolo dei termini conformemente agli articoli 286–288 LEF è determinante
+
+il momento dell’omologazione del piano di risanamento. Se la FINMA ha precedentemente deciso una misura di protezione conformemente all’articolo 26 capoverso 1
+lettere e–h, fa stato il momento dell’emanazione di questa decisione.
+3bis Il diritto di domandare la revocazione si prescrive in due anni dall’omologazione
+del piano di risanamento.123
+4 Per l’esercizio di pretese fondate sulla responsabilità conformemente all’articolo 39, i capoversi 1 e 2 si applicano per analogia.
+
+Capo dodicesimo:124
 Fallimento di banche insolventi (fallimento di banche)
 Art. 33
 
-Ordine di fallimento e nomina dei liquidatori del fallimento127
+Ordine di fallimento e nomina dei liquidatori del fallimento125
 
 1 Se non vi è alcuna prospettiva di risanamento o se il risanamento è fallito, la
 
@@ -1565,13 +1599,36 @@ Effetti e svolgimento
 
 1 L’ordine di fallimento ha gli effetti di una dichiarazione di fallimento secondo gli
 
-articoli 197–220 LEF128.
+articoli 197–220 LEF126.
 2 Fatte salve le disposizioni seguenti, il fallimento deve essere effettuato conforme-
 
 mente agli articoli 221–270 LEF.
+122
+123
+124
+125
+
+126
+
+24
+
+Introdotto dal n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel settore
+finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+Originario avanti art. 29. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal
+1° lug. 2004 (RU 2004 2767; FF 2002 7175).
+Nuovo espr. giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513). Di detta mod. é tenuto conto in tutto il presente testo.
+RS 281.1
+
+952.0
+
+L sulle banche
+
 3 La FINMA può prendere decisioni e disposizioni derogatorie.
 
-Art. 35129
+Art. 35127
 
 Assemblea dei creditori e comitato dei creditori
 
@@ -1596,38 +1653,21 @@ Trattamento dei crediti; graduatoria
 
 visione della graduatoria; al riguardo deve essere salvaguardato nella misura del
 possibile il segreto professionale secondo l’articolo 47.
-
-126
-
-Originario avanti art. 29. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal
-1° lug. 2004 (RU 2004 2767; FF 2002 7175).
-127 Nuovo espr. giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513). Di detta mod. é tenuto conto in tutto il presente testo.
-128 RS 281.1
-129 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-
-24
-
-Legge sulle banche
-
 Art. 37
-
-952.0
 
 Impegni assunti con le misure di protezione
 
 Gli impegni che la banca ha legittimamente assunto per la durata delle misure di cui
 all’articolo 26 capoverso 1 lettere e–h sono soddisfatti, in caso di fallimento, prima
 di tutti gli altri.
-Art. 37a130
+Art. 37a128
 
 Depositi privilegiati
 
 1 I depositi a nome del depositante, incluse le obbligazioni di cassa depositate presso
 
 una banca a nome del depositante, sono collocati, sino all’importo massimo di
-100 000 franchi per creditore, nella seconda classe secondo l’articolo 219 capoverso 4 LEF131.
+100 000 franchi per creditore, nella seconda classe secondo l’articolo 219 capoverso 4 LEF129.
 2 Il Consiglio federale può adeguare l’importo massimo di cui al capoverso 1 alla
 
 svalutazione monetaria.
@@ -1639,9 +1679,24 @@ parte della FINMA non sono privilegiati.
 una sola volta.
 5 I crediti delle fondazioni bancarie riconosciute come istituti di previdenza secondo
 
-l’articolo 82 della legge federale del 25 giugno 1982132 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, e i crediti delle fondazioni di libero
+l’articolo 82 della legge federale del 25 giugno 1982130 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, e i crediti delle fondazioni di libero
+127
+
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+128 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+129 RS 281.1
+130 RS 831.40
+
+25
+
+952.0
+
+Credito
+
 passaggio riconosciute come istituti di libero passaggio secondo la legge del 17
-dicembre 1993133 sul libero passaggio sono considerati depositi dei singoli intestatari della previdenza e dei singoli assicurati. Essi sono privilegiati sino all’importo
+dicembre 1993131 sul libero passaggio sono considerati depositi dei singoli intestatari della previdenza e dei singoli assicurati. Essi sono privilegiati sino all’importo
 massimo fissato nel capoverso 1, indipendentemente dagli altri depositi dei singoli
 intestatari della previdenza e dei singoli assicurati.
 6 Le banche devono detenere costantemente crediti coperti in Svizzera o altri attivi
@@ -1650,7 +1705,7 @@ situati in Svizzera in ragione del 125 per cento dei loro depositi privilegiati.
 FINMA può aumentare questa quota; in casi giustificati può concedere deroghe, in
 particolare agli istituti che, a causa della struttura delle loro attività, dispongono di
 una copertura equivalente.
-Art. 37b134
+Art. 37b132
 
 Pagamento immediato
 
@@ -1658,38 +1713,17 @@ Pagamento immediato
 
 diatamente, fuori dalla graduatoria ed escludendo qualsiasi compensazione, con gli
 attivi liquidi disponibili.
-
-130
-131
-132
-133
-134
-
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-RS 281.1
-RS 831.40
-RS 831.42
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-
-25
-
-952.0
-
-Credito
-
 2 La FINMA fissa nei singoli casi l’importo massimo dei depositi pagabili immedia-
 
 tamente. Essa tiene conto dell’ordine degli altri creditori secondo l’articolo 219
-LEF135.
-Art. 37c136
-Art. 37d137
+LEF133.
+Art. 37c134
+Art. 37d135
 
 Separazione di valori depositati
 
 I valori depositati di cui all’articolo 16 sono separati dalla massa conformemente
-agli articoli 17 e 18 della legge del 3 ottobre 2008138 sui titoli contabili. In caso di
+agli articoli 17 e 18 della legge del 3 ottobre 2008136 sui titoli contabili. In caso di
 sottodotazione si applica l’articolo 19 della legge 3 ottobre 2008 sui titoli contabili.
 Art. 37e
 
@@ -1701,6 +1735,30 @@ FINMA.
 3 La FINMA prende le disposizioni necessarie per chiudere la procedura. Rende
 
 pubblicamente nota la chiusura.
+
+131
+132
+133
+134
+135
+136
+
+26
+
+RS 831.42
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+RS 281.1
+Abrogato da n. I della LF del 18 mar. 2011 (Garanzia dei depositi), con effetto dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+Nuovo testo giusta il n. 5 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
+1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+RS 957.1
+
+952.0
+
+L sulle banche
+
 Art. 37f
 
 Coordinamento con le procedure estere
@@ -1713,7 +1771,7 @@ organi esteri.
 
 fallimento della banca, tale parte, dedotte le spese, è imputata al dividendo che gli
 spetta nella procedura svizzera.
-Art. 37g139
+Art. 37g137
 
 Riconoscimento di decreti di fallimento e di misure esteri
 
@@ -1724,29 +1782,10 @@ di insolvenza pronunciati all’estero nei confronti di banche.
 
 sizione della massa di insolvenza estera il patrimonio situato in Svizzera, se nella
 procedura estera di insolvenza:
-
-135
-136
-
-RS 281.1
-Abrogato da n. I della LF del 18 mar. 2011 (Garanzia dei depositi), con effetto dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-137 Nuovo testo giusta il n. 5 dell'all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
-1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-138 RS 957.1
-139 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-
-26
-
-Legge sulle banche
-
-952.0
-
 a.
 
 i crediti garantiti da pegno e i crediti privilegiati, ai sensi dell’articolo 219
-LEF140, di creditori domiciliati in Svizzera sono trattati in maniera equivalente; e
+LEF138, di creditori domiciliati in Svizzera sono trattati in maniera equivalente; e
 
 b.
 
@@ -1761,9 +1800,9 @@ cui la banca ha la sua sede effettiva.
 nella graduatoria possono essere menzionati anche creditori della terza classe secondo l’articolo 219 capoverso 4 LEF e creditori domiciliati all’estero.
 5 Per il rimanente si applicano gli articoli 166–175 della legge federale del 18 dicem-
 
-bre 1987141 sul diritto internazionale privato.
+bre 1987139 sul diritto internazionale privato.
 
-Capo tredicesimo:142 Garanzia dei depositi
+Capo tredicesimo:140 Garanzia dei depositi
 Art. 37h
 
 Principio
@@ -1771,14 +1810,36 @@ Principio
 1 Le banche si impegnano a garantire i depositi privilegiati di cui all’articolo 37a
 
 capoverso 1 presso le succursali svizzere. Le banche che possiedono tali depositi
-sono obbligate ad aderire a tal fine all’autodisciplina delle banche.143
+sono obbligate ad aderire a tal fine all’autodisciplina delle banche.141
+
+137
+138
+139
+140
+141
+
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+RS 281.1
+RS 291
+Originario avanti art. 36. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore
+dal 1° lug. 2004 (RU 2004 2767; FF 2002 7175).
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+
+27
+
+952.0
+
+Credito
+
 2 L’autodisciplina deve essere approvata dalla FINMA.
 3 L’autodisciplina è approvata se:
 
-a.144 assicura il pagamento dei depositi garantiti entro 20 giorni lavorativi dal ricevimento della comunicazione concernente la decisione di misure secondo
+a.142 assicura il pagamento dei depositi garantiti entro 20 giorni lavorativi dal ricevimento della comunicazione concernente la decisione di misure secondo
 l’articolo 26 capoverso 1 lettere e–h o del fallimento secondo gli articoli 33–
 37g;
-b. 145 prevede un importo massimo di 6 miliardi di franchi per tutti gli impegni
+b. 143 prevede un importo massimo di 6 miliardi di franchi per tutti gli impegni
 contributivi in sospeso;
 c.
 
@@ -1788,33 +1849,11 @@ liquidità costante che supera la liquidità legale.
 4 Il Consiglio federale può adeguare l’importo di cui al capoverso 3 lettera b se
 
 particolari circostanze lo esigono.
-
-140
-141
-142
-
-RS 281.1
-RS 291
-Originario avanti art. 36. Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore
-dal 1° lug. 2004 (RU 2004 2767; FF 2002 7175).
-143 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-144 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-145 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-
-27
-
-952.0
-
-Credito
-
 5 Se l’autodisciplina non soddisfa le condizioni di cui ai capoversi 1–3, il Consiglio
+
 federale disciplina la garanzia dei depositi in un’ordinanza. Stabilisce in particolare
 il responsabile della garanzia dei depositi e fissa i contributi delle banche.
-
-Art. 37i146
+Art. 37i144
 
 Attivazione della garanzia dei depositi
 
@@ -1839,7 +1878,23 @@ i depositi garantiti non sono interessati dalla misura di protezione.
 4 Il termine di cui al capoverso 2 è interrotto se e finché la misura di protezione
 
 ordinata o il fallimento non sono esecutivi.
-Art. 37j147
+
+142
+
+Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+143 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+144 Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+
+28
+
+952.0
+
+L sulle banche
+
+Art. 37j145
 
 Modo di procedere e cessione legale
 
@@ -1855,7 +1910,7 @@ garanzia dei depositi.
 4 Il responsabile della garanzia dei depositi subentra nei diritti dei depositanti in
 
 misura corrispondente ai pagamenti.
-Art. 37k148
+Art. 37k146
 
 Scambio di dati
 
@@ -1866,26 +1921,10 @@ necessari alla tutela dei suoi compiti.
 
 responsabile della garanzia dei depositi fornisce tutte le informazioni alla
 FINMA, nonché all’incaricato dell’inchiesta, all’incaricato del risanamento o al
-
-146
-
-Nuovo testo giusta il n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-147 Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-148 Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
-1° set. 2011 (RU 2011 3919; FF 2010 3513).
-
-28
-
-Legge sulle banche
-
-952.0
-
 liquidatore del fallimento e trasmette loro tutti i documenti necessari all’attuazione
 della garanzia dei depositi.
 
-Capo tredicesimo a:149 Averi non rivendicati
+Capo tredicesimo a:147 Averi non rivendicati
 Art. 37l
 1 Una banca può trasferire averi non rivendicati a un’altra banca senza il consenso
 
@@ -1900,44 +1939,14 @@ nei confronti dei terzi gli interessi dei creditori degli averi non rivendicati.
 
 rivendicati.
 
-Capo quattordicesimo: Responsabilità e disposizioni penali150
-Art. 38151
-1 Per i banchieri privati la responsabilità civile è retta dal CO152.
-2 Alle altre banche è applicabile l’articolo 39.
-
-Art. 39153
-1 La responsabilità dei fondatori di una banca, degli organi di gestione, direzione
-
-generale, vigilanza e controllo come pure dei liquidatori e delle società di audit154
-nominate dalla banca è retta dalle disposizioni del diritto della società anonima
-(art. 752–760 del CO155).
-2 …156
-
-149
-150
-
-151
-152
-153
-154
-155
-156
+145
 
 Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
 1° set. 2011 (RU 2011 3919; FF 2010 3513).
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459: FF 1999 1669).
-Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-RS 220
-Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
-(RU 2004 2767; FF 2002 7175).
-Nuova espressione giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
-mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-RS 220
-Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+146 Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+147 Introdotto dal n. I della LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
 
 29
 
@@ -1945,8 +1954,20 @@ con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 
 Credito
 
-Art. 40 a 45157
-Art. 46158
+Capo quattordicesimo: Responsabilità e disposizioni penali148
+Art. 38149
+1 Per i banchieri privati la responsabilità civile è retta dal CO150.
+2 Alle altre banche è applicabile l’articolo 39.
+
+Art. 39151
+1 La responsabilità dei fondatori di una banca, degli organi di gestione, direzione
+generale, vigilanza e controllo come pure dei liquidatori e delle società di audit152
+nominate dalla banca è retta dalle disposizioni del diritto della società anonima
+(art. 752–760 del CO153).
+2 …154
+
+Art. 40 a 45155
+Art. 46156
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
 que, intenzionalmente:
@@ -1966,7 +1987,43 @@ non allestisce e non pubblica il conto annuale o il bilancio intermedio conforme
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la pena
 
 pecuniaria è di almeno 45 aliquote giornaliere.
-Art. 47159
+
+148
+
+149
+150
+151
+152
+153
+154
+155
+156
+
+30
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459: FF 1999 1669).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+RS 220
+Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2004
+(RU 2004 2767; FF 2002 7175).
+Nuova espressione giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei
+mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+RS 220
+Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2004 (RU 2004 2767;
+FF 2002 7175).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+L sulle banche
+
+952.0
+
+Art. 47157
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
 que, intenzionalmente:
@@ -1993,26 +2050,9 @@ di dare informazioni all’autorità e di testimoniare in giudizio.
 6 Il perseguimento e il giudizio delle azioni punibili in conformità di queste disposi-
 
 zioni competono ai Cantoni. Sono applicabili le disposizioni generali del Codice
-penale160.
-
-157
-
-Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2004 (RU 2004 2767;
-FF 2002 7175).
-158 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-159 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-160 RS 311.0
-
-30
-
-Legge sulle banche
-
-952.0
-
-Art. 48161
-Art. 49162
+penale158.
+Art. 48159
+Art. 49160
 1 È punito con la multa sino a 500 000 franchi chiunque, intenzionalmente:
 
 a.
@@ -2033,30 +2073,62 @@ senza disporre dell’autorizzazione legale necessaria.
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la multa
 
 è di almeno 10 000 franchi.
-Art. 50163
-Art. 50bis 164
-Art. 51165
-Art. 51bis 166
+
+157
+
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+158 RS 311.0
+159 Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+160 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+31
+
+952.0
+
+Credito
+
+Art. 50161
+Art. 50bis 162
+Art. 51163
+Art. 51bis 164
 
 Capo quindicesimo: Disposizioni transitorie e finali
-Art. 52167
+Art. 52165
 Al più tardi tre anni dopo l’entrata in vigore dei capi quinto e sesto della modifica
 del 30 settembre 2011, e in seguito ogni due anni, il Consiglio federale esamina le
 disposizioni interessate paragonando la loro attuazione con quella delle norme
+internazionali corrispondenti all’estero. Esso ne riferisce all’Assemblea federale e
+presenta gli eventuali bisogni di modifica di leggi e di ordinanze.
+Art. 53
+1 Con l’entrata in vigore della presente legge sono abrogati:
+
+a.166 le disposizioni cantonali sulle banche, ad eccezione di quelle che si riferiscono alle banche cantonali, le disposizioni che disciplinano il commercio, a
+titolo professionale, delle cartevalori, come anche le disposizioni concernenti
+la vigilanza sul rispetto delle norme di diritto cantonale contro gli abusi in
+materia d’interesse;
+b.
+
+l’articolo 57 del titolo finale del Codice civile svizzero167.
+
+2 Le disposizioni cantonali sul privilegio legale in favore dei depositi a risparmio
+
+cessano di essere valide se, entro tre anni a contare dall’entrata in vigore della presente legge, non sono state sostituite da nuove disposizioni che siano conformi agli
+articoli 15 e 16.
 161
 162
+
 163
 164
 
 165
 166
-
 167
 
-Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+32
+
 Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
 con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Introdotto dal n. 22 dell’all. al DPA (RU 1974 1857; FF 1971 I 727). Abrogato dal n. 15
@@ -2069,45 +2141,45 @@ dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finan
 effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Nuovo testo giusta il n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel
 settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
+Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+RS 210
 
-31
+L sulle banche
 
 952.0
 
-Credito
-
-internazionali corrispondenti all’estero. Esso ne riferisce all’Assemblea federale e
-presenta gli eventuali bisogni di modifica di leggi e di ordinanze.
-Art. 53
-1 Con l’entrata in vigore della presente legge sono abrogati:
-
-a.168 le disposizioni cantonali sulle banche, ad eccezione di quelle che si riferiscono alle banche cantonali, le disposizioni che disciplinano il commercio, a
-titolo professionale, delle cartevalori, come anche le disposizioni concernenti
-la vigilanza sul rispetto delle norme di diritto cantonale contro gli abusi in
-materia d’interesse;
-b.
-
-l’articolo 57 del titolo finale del Codice civile svizzero169.
-
-2 Le disposizioni cantonali sul privilegio legale in favore dei depositi a risparmio
-
-cessano di essere valide se, entro tre anni a contare dall’entrata in vigore della presente legge, non sono state sostituite da nuove disposizioni che siano conformi agli
-articoli 15 e 16.
-Art. 54170
-Art. 55171
+Art. 54168
+Art. 55169
 Art. 56
 Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore ed emana
 le disposizioni necessarie per la sua esecuzione.
-Data dell’entrata in vigore: 1° marzo 1935172
+Data dell’entrata in vigore: 1° marzo 1935170
 
-Disposizioni finali della modifica del 21 marzo 1971173
+Disposizioni finali della modifica del 21 marzo 1971171
 1 Le banche e le società finanziarie fondate prima dell’entrata in vigore della presen-
 
-te legge174 non devono sollecitare una nuova autorizzazione per continuare l’attività.
+te legge172 non devono sollecitare una nuova autorizzazione per continuare l’attività.
 2 Le società finanziarie che d’ora in poi soggiacciono alla presente legge devono
 
 notificarsi alla Commissione delle banche entro tre mesi a contare dall’entrata in
 vigore della legge.
+3 Le banche e le società finanziarie devono adeguarsi, nel biennio successivo all’en-
+
+trata in vigore della presente legge, alle prescrizioni dell’articolo 3 capoverso 2 lettere a, c e d e a quelle dell’articolo 3bis capoverso 1 lettera c173, altrimenti l’autorizzazione può essere revocata.
+4 Per tener conto del carattere particolare delle società finanziarie e delle casse di
+
+credito a termine differito, il Consiglio federale è autorizzato a emanare prescrizioni
+speciali.
+
+Disposizioni finali della modifica del 18 marzo 1994174
+1 Le persone fisiche o giuridiche che, al momento dell’entrata in vigore della modi-
+
+ficazione del 18 marzo 1994 della presente legge, detengono depositi del pubblico
+illegittimi ai sensi dell’articolo 1 capoverso 2, devono rimborsarli entro due anni
+dall’entrata in vigore della modificazione. La Commissione delle banche può, se
+sussistono circostanze particolari, prolungare o abbreviare il termine nei singoli casi.
+
 168
 169
 170
@@ -2116,37 +2188,23 @@ vigore della legge.
 173
 174
 
-32
-
-Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-RS 210
-Abrogato dal n. 17 dell’all. della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
-Abrogato dal n. I della LF dell’11 mar. 1971 (RU 1971 809; FF 1970 I 885).
+Abrogato dal n. 17 dell’all. della LF del 16 dic. 1994, con effetto dal 1° gen. 1997 (RU
+1995 1227; FF 1991 III 1).
+Abrogato dal n. I della LF dell’11 mar. 1971, con effetto dal 1° lug. 1971
+(RU 1971 809; FF 1970 I 885).
 DCF del 26 feb. 1935 (RU 51 151).
 RU 1971 809; FF 1970 I 885
 Questa L è entrata in vigore il 1° lug. 1971 (art. 1 del DCF del 24 giu. 1971 –
 RU 1971 825).
+Questa disp. è abrogata.
+RU 1995 246; FF 1993 I 609
 
-Legge sulle banche
+33
 
 952.0
 
-3 Le banche e le società finanziarie devono adeguarsi, nel biennio successivo all’en-
+Credito
 
-trata in vigore della presente legge, alle prescrizioni dell’articolo 3 capoverso 2 lettere a, c e d e a quelle dell’articolo 3bis capoverso 1 lettera c175, altrimenti l’autorizzazione può essere revocata.
-4 Per tener conto del carattere particolare delle società finanziarie e delle casse di
-
-credito a termine differito, il Consiglio federale è autorizzato a emanare prescrizioni
-speciali.
-
-Disposizioni finali della modifica del 18 marzo 1994176
-1 Le persone fisiche o giuridiche che, al momento dell’entrata in vigore della modi-
-
-ficazione del 18 marzo 1994 della presente legge, detengono depositi del pubblico
-illegittimi ai sensi dell’articolo 1 capoverso 2, devono rimborsarli entro due anni
-dall’entrata in vigore della modificazione. La Commissione delle banche può, se
-sussistono circostanze particolari, prolungare o abbreviare il termine nei singoli casi.
 2 Le società finanziarie di carattere bancario che, prima dell’entrata in vigore della
 
 presente modificazione e con l’autorizzazione della Commissione delle banche, si
@@ -2160,7 +2218,7 @@ no soddisfare le disposizioni dell’articolo 3 capoverso 2 lettere cbis e d e d
 4 capoverso 2bis.
 4 Entro tre anni dall’entrata in vigore della presente modificazione, i Cantoni devono
 
-garantire l’osservanza delle disposizioni dell’articolo 3a177 capoverso 1 e
+garantire l’osservanza delle disposizioni dell’articolo 3a175 capoverso 1 e
 dell’articolo 18 capoverso 1. Ove la vigilanza ai sensi dell’articolo 3a capoverso 2
 fosse trasferita alla Commissione delle banche prima dello spirare di questo termine,
 la condizione posta dall’articolo 18 capoverso 1 deve essere soddisfatta al momento
@@ -2176,25 +2234,10 @@ presente modificazione.
 7 Entro tre mesi dall’entrata in vigore della presente modificazione, le banche orga-
 
 nizzate secondo il diritto svizzero devono annunciare alla Commissione delle banche
-
-175
-176
-177
-
-Questa disp. è abrogata.
-RU 1995 246; FF 1993 I 609
-Oggi, questo art. ha un nuovo testo.
-
-33
-
-952.0
-
-Credito
-
 tutte le filiali, succursali, agenzie ed uffici di rappresentanza che hanno istituito
 all’estero.
 
-Disposizioni finali della modifica del 22 aprile 1999178
+Disposizioni finali della modifica del 22 aprile 1999176
 1 Le banche cantonali già sottoposte integralmente alla vigilanza della Commissione
 
 delle banche al momento dell’entrata in vigore della presente legge sono considerate
@@ -2208,7 +2251,19 @@ l’assenso del Cantone.
 assimilata alla partecipazione del Cantone secondo l’articolo 3a purché questi non
 riduca la sua partecipazione.
 
-Disposizioni finali della modifica del 3 ottobre 2003179
+175
+176
+
+34
+
+Oggi, questo art. ha un nuovo testo.
+RU 1999 2405; FF 1998 3007
+
+L sulle banche
+
+952.0
+
+Disposizioni finali della modifica del 3 ottobre 2003177
 1 Entro un anno dall’entrata in vigore della presente modifica, l’autodisciplina deve
 
 essere presentata alla Commissione delle banche per approvazione.
@@ -2217,7 +2272,7 @@ essere presentata alla Commissione delle banche per approvazione.
 trata in vigore della presente modifica, per la liquidazione così come per la moratoria
 per le banche o la moratoria concordataria è determinante il diritto anteriore.
 
-Disposizioni finali della modifica del 17 dicembre 2004180
+Disposizioni finali della modifica del 17 dicembre 2004178
 1 Chiunque gestisce effettivamente a partire dalla Svizzera un gruppo finanziario o
 
 un conglomerato finanziario senza gestire una banca in Svizzera deve annunciarsi
@@ -2230,25 +2285,15 @@ nuove prescrizioni entro due anni dall’entrata in vigore della presente modifi
 
 motivata.
 
-178
-179
-180
-
-34
-
-RU 1999 2405; FF 1998 3007
-RU 2004 2767; FF 2002 7175
-RU 2005 5269; FF 2003 3233
-
-Legge sulle banche
-
-952.0
-
-Disposizione transitoria della modifica del 30 settembre 2011181
+Disposizione transitoria della modifica del 30 settembre 2011179
 La prima adozione delle norme di cui all’articolo 10 capoverso 4 dev’essere sottoposta per approvazione all’Assemblea federale.
 
-181
+177
+178
+179
 
+RU 2004 2767; FF 2002 7175
+RU 2005 5269; FF 2003 3233
 RU 2012 811; FF 2011 4211
 
 35
