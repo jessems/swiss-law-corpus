@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AG"
 number: "152.200"
-title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht"
+title: "Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/2345/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/2346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/803"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ format: "pdf"
 Gesetz
 über die Organisation des Grossen Rates und über den
 Verkehr zwischen dem Grossen Rat, dem Regierungsrat
-und dem Obergericht (Geschäftsverkehrsgesetz, GVG)
-Vom 19. Juni 1990 (Stand 1. Januar 2012)
+und der Justizleitung * (Geschäftsverkehrsgesetz, GVG)
+Vom 19. Juni 1990 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 86 Abs. 1 der Kantonsverfassung,
@@ -134,7 +134,7 @@ Der Präsident bereitet die Sitzungen des Grossen Rates und des Büros vor, leit
 sie und sorgt für ihren geordneten Verlauf.
 2
 Er vertritt den Grossen Rat nach aussen und führt den Geschäftsverkehr mit dem
-Regierungsrat sowie dem Obergericht.
+Regierungsrat sowie der Justizleitung. *
 3
 Der Präsident kann sich durch den ersten oder zweiten Vizepräsidenten vertreten
 lassen. *
@@ -206,8 +206,7 @@ Die Kommissionen haben die Öffentlichkeit über wichtige Angelegenheiten von
 § 16
 Parlamentarische Untersuchungskommission
 Wenn Vorkommnisse von grosser Tragweite der besonderen Klärung bedürfen,
-kann der Grosse Rat nach Anhören des Regierungsrates bzw. des Obergerichtes eine
-parlamentarische Untersuchungskommission bestellen.
+kann der Grosse Rat nach Anhören des Regierungsrats beziehungsweise der Justizleitung eine parlamentarische Untersuchungskommission bestellen. *
 2
 Die parlamentarische Untersuchungskommission ermittelt die Sachverhalte und
 beschafft weitere Beurteilungsgrundlagen. Sie erstattet dem Grossen Rat Bericht und
@@ -260,18 +259,15 @@ Das Büro stellt den Ratssekretär und die weiteren Mitarbeiter des Parlamentsdi
 
 § 21 * Übrige Dienste
 Der Regierungsrat stellt dem Grossen Rat und dessen Organen die für ihre Tätigkeit erforderlichen Dienste in Ergänzung zum Parlamentsdienst zur Verfügung.
-
+2
+Das Büro, in dringenden Fällen das Präsidium des Grossen Rates, kann beim
+Rechtsdienst des Regierungsrates Rechtsauskünfte einholen. Der Regierungsrat ist
+darüber in Kenntnis zu setzen.
 1
 
 5
 
 152.200
-2
-
-Das Büro, in dringenden Fällen das Präsidium des Grossen Rates, kann beim
-Rechtsdienst des Regierungsrates Rechtsauskünfte einholen. Der Regierungsrat ist
-darüber in Kenntnis zu setzen.
-
 3. Informationsrechte und Amtsverschwiegenheit
 3.1. Ratsmitglieder und Angehörige des Parlamentsdienstes *
 § 22
@@ -293,32 +289,32 @@ auch auf die Angehörigen des Parlamentsdienstes. *
 Akteneinsicht
 1
 Die Kommissionen haben zur Beurteilung der ihnen zugewiesenen Geschäfte das
-Recht, die zweckdienlichen Auskünfte einzuholen und nach Anhören des Regierungsrates bzw. des Obergerichtes in die erforderlichen Amtsakten Einsicht zu nehmen.
+Recht, die zweckdienlichen Auskünfte einzuholen und nach Anhören des Regierungsrats beziehungsweise der Justizleitung in die erforderlichen Amtsakten Einsicht zu nehmen. *
 2
 Soweit es zur Wahrung eines Amtsgeheimnisses, zur Wahrung schutzwürdiger
-persönlicher Interessen oder aus Rücksicht auf ein noch nicht abgeschlossenes Verfahren unerlässlich ist, kann der Regierungsrat bzw. das Obergericht an Stelle einer
-Aktenherausgabe einen zusammenfassenden Bericht erstatten.
+persönlicher Interessen oder aus Rücksicht auf ein noch nicht abgeschlossenes Verfahren unerlässlich ist, kann der Regierungsrat beziehungsweise die Justizleitung an
+Stelle einer Aktenherausgabe einen zusammenfassenden Bericht erstatten. *
 3
 Hält eine grossrätliche Kommission nach Vorlage eines zusammenfassenden Berichtes an ihrem Begehren auf Aktenherausgabe fest, sind ihr die Akten zu überweisen.
 § 24 * Amtsverschwiegenheit
 Mitarbeiter des Kantons können durch den Regierungsrat für die Erteilung von
 Auskünften vom Amtsgeheimnis entbunden und zur Herausgabe von Amtsakten
 ermächtigt werden.
-
+2
+Den Mitarbeitern des Kantons darf aus ihren wahrheitsgemässen Äusserungen
+keinerlei Nachteil erwachsen.
 1
 
 6
 
 152.200
-2
-
-Den Mitarbeitern des Kantons darf aus ihren wahrheitsgemässen Äusserungen
-keinerlei Nachteil erwachsen.
 3
+
 In Bezug auf die vom Regierungsrat, von Mitarbeitern des Kantons oder Sachverständigen gemachten Äusserungen und herausgegebenen geheimen Amtsakten sind
 die Mitglieder der Kommissionen und die Mitarbeiter des Parlamentsdienstes zur
 Geheimhaltung verpflichtet. Der Regierungsrat bestimmt im einzelnen Fall, auf
 welche Äusserungen oder Aktenstücke diese Bestimmung anwendbar ist.
+
 § 25
 Parlamentarische Untersuchungskommission
 Einer parlamentarischen Untersuchungskommission sind auf ihr Begehren alle
@@ -625,7 +621,7 @@ nur in begründeten Fällen abgewichen werden darf. 1)
 3
 Unzulässig ist ein Auftrag, der auf Einzelfallentscheide im Personalbereich, auf
 eine in gesetzlich geordnetem Verfahren zu treffende Verwaltungsverfügung oder
-einen Beschwerdeentscheid einwirkt. 2)
+einen Beschwerdeentscheid einwirkt. 1)
 4
 Der Regierungsrat zeigt dem Grossen Rat in seiner Stellungnahme zum Auftrag die
 Konsequenzen der Umsetzung auf, insbesondere die Auswirkungen auf die Aufgaben- und Finanzplanung. Er kann dem Grossen Rat Anträge für Vorentscheide unterbreiten.
@@ -639,7 +635,7 @@ bestimmte Begehren oder Beanstandungen enthält und keine besondere Rechtsform
 aufweist.
 
 6. Geschäftsverkehr zwischen dem Grossen Rat, seinen
-Kommissionen und dem Regierungsrat sowie dem Obergericht
+Kommissionen und dem Regierungsrat sowie der Justizleitung *
 6.1. Regierungsrat
 § 49a * Geschäftsplanung
 1
@@ -655,9 +651,7 @@ Jedes Geschäft an den Grossen Rat enthält eine erläuternde Botschaft und die 
 1
 
 1)
-2)
 
-Berichtigung: AGS 2005 S. 474
 Berichtigung: AGS 2005 S. 474
 
 13
@@ -736,19 +730,19 @@ Die Kommissionen können verwaltungsunabhängige Fachleute oder nach Absprache m
 Weicht eine Kommission in einem Geschäft von den Anträgen des Regierungrates
 ab, ist dieser spätestens nach Abschluss der Beratungen zur Stellungnahme einzuladen.
 
-6.3. Obergericht
+6.3. Justizleitung *
 § 58
-Vorlagen des Obergerichtes
+Vorlagen der Justizleitung *
 1
-Vorlagen des Obergerichtes sind dem Grossen Rat über den Regierungsrat unverändert zum Beschluss vorzulegen. *
+Vorlagen der Justizleitung sind dem Grossen Rat über den Regierungsrat unverändert zum Beschluss vorzulegen. *
 2
 Der Regierungsrat kann Bemerkungen und abweichende Anträge formulieren. *
 3
-Der Präsident des Obergerichtes ist bei den Beratungen des Rates über den Aufgaben- und Finanzplan, das Budget, den Jahresbericht und die weiteren Vorlagen der
-richterlichen Behörden anwesend und hat das Recht, Anträge zu stellen. Er ist in der
+Ein Mitglied der Justizleitung ist bei den Beratungen des Rats über den Aufgabenund Finanzplan, das Budget, den Jahresbericht und die weiteren Vorlagen der richterlichen Behörden anwesend und hat das Recht, Anträge zu stellen. Es ist in der
 Regel auch zu den Sitzungen der vorberatenden Kommission einzuladen. *
 4
-Im Übrigen gelten die §§ 82–89 des Gerichtsorganisationsgesetzes vom 11. Dezember 1984 1).
+Im Übrigen gelten die §§ 28 ff. des Gerichtsorganisationsgesetzes (GOG) vom
+6. Dezember 2011 1). *
 
 6bis. Entschädigungen der Mitglieder des Grossen Rates *
 § 58a * Grundentschädigung, Sitzungsgeld und Spesenentschädigung
@@ -767,7 +761,7 @@ Der Beschluss über die Höhe des Sitzungsgeldes und der Grundentschädigung unt
 
 1)
 
-SAR 155.100
+SAR 155.200
 
 15
 
@@ -801,8 +795,8 @@ Inkrafttreten: 1. August 1991
 
 16
 
-AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11 S.
-52, 449, 475; Bd. 13 S. 21, 171
+AGS Bd. 7 S. 477; Bd. 8 S. 276, 783; Bd. 9 S. 363, 389, 466, 615; Bd. 10 S. 378; Bd. 11
+S. 52, 449, 475; Bd. 13 S. 21, 171
 AGS Bd. 13 S. 570
 
 152.200
@@ -1136,6 +1130,17 @@ Beschluss
 23.03.2010
 03.05.2011
 03.05.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 
 18
 
@@ -1144,15 +1149,48 @@ Inkrafttreten
 01.01.2011
 01.01.2012
 01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 58b
 § 25 Abs. 2
 § 2 Abs. 1
 § 40 Abs. 3
+Erlasstitel
+§ 10 Abs. 2
+§ 16 Abs. 1
+§ 23 Abs. 1
+§ 23 Abs. 2
+Titel 6.
+Titel 6.3.
+§ 58
+§ 58 Abs. 1
+§ 58 Abs. 3
+§ 58 Abs. 4
 
 Änderung
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1162,14 +1200,27 @@ AGS 2009 S. 162
 AGS 2010/5-7
 AGS 2011/6-5
 AGS 2011/6-5
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
 
 152.200
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlasstitel
 § 2 Abs. 1
 § 2 Abs. 1
 § 3 Abs. 2
+§ 10 Abs. 2
 § 10 Abs. 3
 § 10 Abs. 4
 § 11 Abs. 1
@@ -1177,6 +1228,7 @@ Element
 § 12 Abs. 2
 § 13
 § 15 Abs. 2
+§ 16 Abs. 1
 § 18 Abs. 1
 § 18 Abs. 2, lit. a)
 § 19 Abs. 2
@@ -1189,6 +1241,8 @@ Titel 3.1.
 § 22 Abs. 2
 § 22 Abs. 3
 § 22 Abs. 4
+§ 23 Abs. 1
+§ 23 Abs. 2
 § 24
 § 25 Abs. 2
 § 25 Abs. 2
@@ -1218,22 +1272,19 @@ Titel 3.1.
 § 42 Abs. 4
 § 44 Abs. 2
 § 48
+Titel 6.
 § 49a
 § 50 Abs. 2
 § 50 Abs. 3
 § 50 Abs. 4
 § 52
-§ 53
-§ 54
-§ 56 Abs. 2
-§ 57 Abs. 2
-§ 58 Abs. 1
-§ 58 Abs. 2
 
 Beschluss
+06.12.2011
 08.06.2004
 03.05.2011
 11.01.2005
+06.12.2011
 11.01.2005
 11.01.2005
 11.01.2005
@@ -1241,6 +1292,7 @@ Beschluss
 11.01.2005
 11.01.2005
 24.10.2006
+06.12.2011
 11.01.2005
 11.01.2005
 11.01.2005
@@ -1253,6 +1305,8 @@ Beschluss
 11.01.2005
 11.01.2005
 11.01.2005
+06.12.2011
+06.12.2011
 11.01.2005
 11.01.2005
 23.03.2010
@@ -1282,22 +1336,19 @@ Beschluss
 11.01.2005
 08.06.2004
 11.01.2005
+06.12.2011
 11.01.2005
 11.01.2005
 04.12.2007
 04.12.2007
-11.01.2005
-11.01.2005
-11.01.2005
-11.01.2005
-11.01.2005
-11.01.2005
 11.01.2005
 
 Inkrafttreten
+01.01.2013
 01.11.2004
 01.01.2012
 01.08.2005
+01.01.2013
 01.04.2006
 01.04.2006
 01.04.2006
@@ -1305,6 +1356,7 @@ Inkrafttreten
 01.08.2005
 01.08.2005
 01.07.2008
+01.01.2013
 01.08.2005
 01.08.2005
 01.08.2005
@@ -1317,6 +1369,8 @@ Inkrafttreten
 01.08.2005
 01.08.2005
 01.08.2005
+01.01.2013
+01.01.2013
 01.08.2005
 01.08.2005
 01.01.2011
@@ -1346,16 +1400,11 @@ Inkrafttreten
 01.08.2005
 01.11.2004
 01.08.2005
+01.01.2013
 01.08.2005
 01.08.2005
 01.09.2008
 01.09.2008
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
 01.08.2005
 
 Änderung
@@ -1367,7 +1416,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -1381,6 +1433,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -1410,22 +1464,19 @@ geändert
 eingefügt
 geändert
 totalrevidiert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
 
 AGS Fundstelle
+AGS 2012/5-2
 AGS 2004 S. 124
 AGS 2011/6-5
 AGS 2005 S. 203
+AGS 2012/5-2
 AGS 2005 S. 203
 AGS 2005 S. 203
 AGS 2005 S. 203
@@ -1433,6 +1484,7 @@ AGS 2005 S. 203
 AGS 2005 S. 203
 AGS 2005 S. 203
 AGS 2008 S. 65
+AGS 2012/5-2
 AGS 2005 S. 203
 AGS 2005 S. 203
 AGS 2005 S. 203
@@ -1445,6 +1497,8 @@ AGS 2005 S. 203
 AGS 2005 S. 203
 AGS 2005 S. 203
 AGS 2005 S. 203
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2005 S. 203
 AGS 2005 S. 203
 AGS 2010/5-7
@@ -1474,23 +1528,29 @@ AGS 2005 S. 203
 AGS 2005 S. 203
 AGS 2004 S. 124
 AGS 2005 S. 203
+AGS 2012/5-2
 AGS 2005 S. 203
 AGS 2005 S. 203
 AGS 2008 S. 205
 AGS 2008 S. 205
-AGS 2005 S. 203
-AGS 2005 S. 203
-AGS 2005 S. 203
-AGS 2005 S. 203
-AGS 2005 S. 203
-AGS 2005 S. 203
 AGS 2005 S. 203
 
 19
 
 152.200
 Element
+§ 53
+§ 54
+§ 56 Abs. 2
+§ 57 Abs. 2
+Titel 6.3.
+§ 58
+§ 58 Abs. 1
+§ 58 Abs. 1
+§ 58 Abs. 2
 § 58 Abs. 3
+§ 58 Abs. 3
+§ 58 Abs. 4
 Titel 6bis.
 § 58a
 § 58b
@@ -1499,17 +1559,50 @@ Titel 6bis.
 
 Beschluss
 11.01.2005
+11.01.2005
+11.01.2005
+11.01.2005
+06.12.2011
+06.12.2011
+11.01.2005
+06.12.2011
+11.01.2005
+11.01.2005
+06.12.2011
+06.12.2011
 24.02.2009
 24.02.2009
 24.02.2009
 
 Inkrafttreten
 01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.01.2013
+01.01.2013
+01.08.2005
+01.01.2013
+01.08.2005
+01.08.2005
+01.01.2013
+01.01.2013
 01.04.2009
 01.04.2009
 01.04.2009
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1517,6 +1610,17 @@ eingefügt
 
 AGS Fundstelle
 AGS 2005 S. 203
+AGS 2005 S. 203
+AGS 2005 S. 203
+AGS 2005 S. 203
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2005 S. 203
+AGS 2012/5-2
+AGS 2005 S. 203
+AGS 2005 S. 203
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2009 S. 162
 AGS 2009 S. 162
 AGS 2009 S. 162
