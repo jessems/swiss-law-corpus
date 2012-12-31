@@ -4,446 +4,221 @@ sr: "842.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/325"
 title: "Ordinanza del DEFR del 19 maggio 2004 sulle cooperative di costruzione di alloggi per il personale della Confederazione"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/325/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-325-20080101-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/325/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2004-325-20130101-it-xml-5.xml"
+format: "akn"
 ---
 
-Ordinanza del DFE
-sulle cooperative di costruzione di alloggi per
-il personale della Confederazione
-
 842.18
 
-del 19 maggio 2004 (Stato 1° gennaio 2008)
+Ordinanza del DEFR<br>sulle cooperative di costruzione di alloggi per <br>il personale della Confederazione
 
-Il Dipartimento federale dell’economia,
-visto l’articolo 60 capoverso 1 dell’ordinanza del 26 novembre 20031 concernente
-la promozione dell’alloggio (OPrA),
+del 19 maggio 2004 (Stato 1° gennaio 2013)
+
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^1],
+
+visto l’articolo 60 capoverso 1 dell’ordinanza del 26 novembre 2003[^2] concernente <br>la promozione dell’alloggio (OPrA),
+
 ordina:
-Art. 1
 
-Scopo
+###### Art. 1 Scopo
 
-1 La presente ordinanza disciplina la gestione del mutuo concesso alle cooperative di
+<sup>1</sup> La presente ordinanza disciplina la gestione del mutuo concesso alle cooperative di costruzione di alloggi per il personale della Confederazione (cooperative). Essa intende garantire che i mezzi forniti alle cooperative dalla Confederazione o dalla Cassa pensioni della Confederazione (PUBLICA), siano impiegati conformemente alle disposizioni e che la gestione delle cooperative avvenga secondo principi unitari. Essa garantisce in particolare la disponibilità di abitazioni a prezzi ragionevoli e, nei limiti del possibile, la loro locazione innanzitutto alle persone di cui all’articolo 4.
 
-costruzione di alloggi per il personale della Confederazione (cooperative). Essa
-intende garantire che i mezzi forniti alle cooperative dalla Confederazione o dalla
-Cassa pensioni della Confederazione (PUBLICA), siano impiegati conformemente
-alle disposizioni e che la gestione delle cooperative avvenga secondo principi unitari. Essa garantisce in particolare la disponibilità di abitazioni a prezzi ragionevoli
-e, nei limiti del possibile, la loro locazione innanzitutto alle persone di cui all’articolo 4.
-2 Nel quadro delle disposizioni giuridiche le cooperative beneficiano di una gestione
+<sup>2</sup> Nel quadro delle disposizioni giuridiche le cooperative beneficiano di una gestione cooperativa autonoma.
 
-cooperativa autonoma.
-Art. 2
-
-Campo d’applicazione
+###### Art. 2 Campo d’applicazione
 
 La presente ordinanza si applica alle cooperative che:
-a.
 
-hanno ottenuto mutui in virtù del decreto federale del 7 ottobre 19472 inteso
-a promuovere la costruzione di alloggi per il personale della Confederazione
-o che hanno un contratto di diritto di superficie con la Confederazione;
-oppure
+- a. hanno ottenuto mutui in virtù del decreto federale del 7 ottobre 1947[^3] inteso a promuovere la costruzione di alloggi per il personale della Confederazione o che hanno un contratto di diritto di superficie con la Confederazione; oppure
+- b. hanno ottenuto mutui concessi dalla PUBLICA.
 
-b.
+###### Art. 3 Competenze
 
-hanno ottenuto mutui concessi dalla PUBLICA.
+<sup>1</sup> L’Ufficio federale delle abitazioni (Ufficio federale) è competente per la gestione dei mutui accordati alle cooperative conformemente all’articolo 2 e per l’amministrazione degli affari correnti con le cooperative.
 
-Art. 3
+<sup>2</sup> L’Ufficio federale delle costruzioni e della logistica (UFCL) è competente per la gestione dei diritti di superficie, in particolare l’incasso dei canoni del diritto di superficie, l’adeguamento dei canoni del diritto di superficie, la sorveglianza della scadenza dei contratti di superficie, l’esercizio della riversione pattuita per contratto nonché l’autorizzazione delle modifiche allo statuto giuridico dei terreni in diritto di superficie.
 
-Competenze
-
-1 L’Ufficio federale delle abitazioni (Ufficio federale) è competente per la gestione
-
-dei mutui accordati alle cooperative conformemente all’articolo 2 e per l’amministrazione degli affari correnti con le cooperative.
-2 L’Ufficio federale delle costruzioni e della logistica (UFCL) è competente per la
-gestione dei diritti di superficie, in particolare l’incasso dei canoni del diritto di
-superficie, l’adeguamento dei canoni del diritto di superficie, la sorveglianza della
-
-RU 2004 2699
-1
-RS 842.1
-2
-[CS 10 945; RU 1958 97. FF 1994 III 821 n. I 1]
-
-1
-
-842.18
-
-Condizioni d'abitazione
-
-scadenza dei contratti di superficie, l’esercizio della riversione pattuita per contratto
-nonché l’autorizzazione delle modifiche allo statuto giuridico dei terreni in diritto di
-superficie.
-Art. 4
-
-Locazione
+###### Art. 4 Locazione
 
 Le abitazioni vanno locate in primo luogo a:
-a.
 
-dipendenti dell’Amministrazione federale generale, della Swisscom, de La
-Posta, delle FFS e della RUAG,
+- a. dipendenti dell’Amministrazione federale generale, della Swisscom, de La Posta, delle FFS e della RUAG,
+- b. dipendenti di organizzazioni affiliate alla cassa pensioni PUBLICA;
+- c. persone che, prima del pensionamento, erano impiegate presso l’Amministrazione federale generale o presso aziende e organizzazioni di cui alle lettere a e b.
 
-b.
+###### Art. 5 Certificati di partecipazione
 
-dipendenti di organizzazioni affiliate alla cassa pensioni PUBLICA;
+Gli statuti delle cooperative devono prevedere che i dividendi siano limitati conformemente all’articolo 6 capoverso 1 lettera a della legge federale del 27 giugno 1973[^4] sulle tasse di bollo.
 
-c.
+###### Art. 6 Mutui obbligatori
 
-persone che, prima del pensionamento, erano impiegate presso l’Amministrazione federale generale o presso aziende e organizzazioni di cui alle
-lettere a e b.
+<sup>1</sup> Le cooperative possono esigere dei mutui dai locatari.
 
-Art. 5
+<sup>2</sup> Gli statuti delle cooperative devono prevedere l’importo massimo dei mutui.
 
-Certificati di partecipazione
+###### Art. 7 Fondi della previdenza professionale
 
-Gli statuti delle cooperative devono prevedere che i dividendi siano limitati conformemente all’articolo 6 capoverso 1 lettera a della legge federale del 27 giugno 19733
-sulle tasse di bollo.
-Art. 6
+Le cooperative devono prevedere che, in caso di uscita dalla cooperativa, i fondi della previdenza professionale che i locatari hanno versato alla cooperativa, vengano trasferiti ad un’altra cooperativa o ad un altro organismo di costruzione di cui l’assicurato stesso usa un’abitazione oppure a un istituto di previdenza professionale.
 
-Mutui obbligatori
+###### Art. 8 Pigione commisurata ai costi
 
-1 Le cooperative possono esigere dei mutui dai locatari.
-2 Gli statuti delle cooperative devono prevedere l’importo massimo dei mutui.
+<sup>1</sup> Di norma le cooperative locano le proprie abitazioni ad una pigione commisurata ai costi sostenuti.
 
-Art. 7
+<sup>2</sup>
 
-Fondi della previdenza professionale
+I costi sostenuti computabili sono in particolare:
 
-Le cooperative devono prevedere che, in caso di uscita dalla cooperativa, i fondi
-della previdenza professionale che i locatari hanno versato alla cooperativa, vengano
-trasferiti ad un’altra cooperativa o ad un altro organismo di costruzione di cui
-l’assicurato stesso usa un’abitazione oppure a un istituto di previdenza professionale.
-Art. 8
+- a. gli interessi sul capitale investito proprio e mutuato;
+- b. il canone del diritto di superficie;
+- c. gli ammortamenti;
+- d. le spese di manutenzione e i contributi al fondo di rinnovamento;
+- e. le spese di gestione;
+- f. il supplemento rischio;
+- g. gli oneri e le imposte legati all’oggetto.
 
-Pigione commisurata ai costi
+<sup>3</sup> Per le persone di cui all’articolo 4 il tasso d’interesse sul capitale concesso dalla Confederazione si basa sul contratto di mutuo della Confederazione con la cooperativa. Per le altre persone, il tasso d’interesse massimo può essere calcolato secondo l’articolo 11 capoverso 1.
 
-1 Di norma le cooperative locano le proprie abitazioni ad una pigione commisurata
+<sup>4</sup> Il tasso d’interesse sul capitale proprio investito dalla cooperativa non deve superare il tasso d’interesse usuale delle ipoteche di primo grado.
 
-ai costi sostenuti.
-2 I costi sostenuti computabili sono in particolare:
+<sup>5</sup> Per i costi secondo il capoverso 2 lettere d–g può essere calcolato un importo forfetario.
 
-3
+<sup>6</sup> Le cooperative provvedono affinché i mezzi destinati alla manutenzione e al rinnovo siano utilizzati conformemente a quanto previsto e ne informano l’Ufficio federale.
 
-2
+<sup>7</sup> Le cooperative possono fissare riduzioni e supplementi giustificati dalle qualità particolari delle abitazioni.
 
-a.
+###### Art. 9 Controllo delle pigioni
 
-gli interessi sul capitale investito proprio e mutuato;
+<sup>1</sup> L’Ufficio federale è competente nei casi di contestazione delle pigioni. Esso cerca di indurre le parti a un accordo. Se le parti non si accordano, l’Ufficio federale emana una decisione formale.
 
-b.
+<sup>2</sup> La procedura davanti all’Ufficio federale è gratuita; in caso di procedura intentata sconsideratamente, le spese procedurali possono essere totalmente o parzialmente a carico della parte temeraria.
 
-il canone del diritto di superficie;
+<sup>3</sup> Le decisioni dell’Ufficio federale sono impugnabili dinanzi al Tribunale amministrativo federale.[^5]
 
-c.
+<sup>4</sup> Per la verifica delle spese accessorie sono competenti le autorità di conciliazione secondo il Codice delle obbligazioni[^6] (CO).
 
-gli ammortamenti;
+<sup>5</sup> Le cooperative informano in forma adeguata i locatari in merito a queste competenze.
 
-d.
+###### Art. 10 Obbligo d’informazione nel caso di rinnovi
 
-le spese di manutenzione e i contributi al fondo di rinnovamento;
+<sup>1</sup> Nel caso di rinnovi che implicano un adeguamento delle pigioni, le cooperative forniscono all’Ufficio federale informazioni sul progetto e sui costi probabili.
 
-e.
+<sup>2</sup> A conclusione dei lavori di rinnovo, le cooperative informano l’Ufficio federale in merito ai costi sostenuti e alle nuove pigioni.
 
-le spese di gestione;
-RS 641.10
+###### Art. 11 Interessi e ammortamento dei mutui
 
-Cooperative di costruzione di alloggi per il personale della Confederazione
+<sup>1</sup> Il tasso d’interesse massimo per i mutui concessi a una cooperativa dalla PUBLICA corrisponde al tasso più basso della fascia di tassi applicati dalla Banca cantonale bernese alle ipoteche di primo grado a tasso variabile, aumentato di 0,25 punti percentuali.
 
-f.
+<sup>2</sup> Il tasso d’interesse massimo per i mutui della Confederazione secondo il paragrafo 1, è diminuito al massimo di un punto percentuale. Nel caso di importanti cambiamenti della situazione economica, l’Ufficio federale può adeguare la riduzione.
 
-il supplemento rischio;
+<sup>3</sup> Se per i mutui della Confederazione esistenti al momento dell’entrata in vigore della presente ordinanza vige una riduzione d’interesse superiore, il tasso è aumentato dello 0,5 per cento ogni anno, a partire dal 2005, fino a raggiungere il saggio di cui al capoverso 2.
 
-g.
+<sup>4</sup> I mutui ipotecari vanno ammortizzati in misura adeguata.
 
-gli oneri e le imposte legati all’oggetto.
+<sup>5</sup> Gli interessi e gli ammortamenti vanno corrisposti semestralmente alla data di scadenza degli interessi.
 
-842.18
+###### Art. 12 Interessi di mora
 
-3 Per le persone di cui all’articolo 4 il tasso d’interesse sul capitale concesso dalla
+Le date di scadenza degli interessi valgono come scadenze di pagamento in generale. In caso di ritardo nei pagamenti, alla cooperativa debitrice può essere addebitato sugli interessi e sui versamenti di capitale scaduti un tasso di mora superiore di un punto percentuale al tasso d’interesse massimo secondo l’articolo 11 capoverso 1 a decorrere dalla data di scadenza.
 
-Confederazione si basa sul contratto di mutuo della Confederazione con la cooperativa. Per le altre persone, il tasso d’interesse massimo può essere calcolato secondo
-l’articolo 11 capoverso 1.
-4 Il tasso d’interesse sul capitale proprio investito dalla cooperativa non deve supera-
+###### Art. 13 Pagamenti
 
-re il tasso d’interesse usuale delle ipoteche di primo grado.
-5 Per i costi secondo il capoverso 2 lettere d–g può essere calcolato un importo
+I pagamenti correnti per gli interessi e gli ammortamenti sono effettuati mediante conto corrente postale.
 
-forfetario.
-6 Le cooperative provvedono affinché i mezzi destinati alla manutenzione e al rinno-
+###### Art. 14 Rendiconto
 
-vo siano utilizzati conformemente a quanto previsto e ne informano l’Ufficio federale.
-7 Le cooperative possono fissare riduzioni e supplementi giustificati dalle qualità
+<sup>1</sup> Le cooperative presentano una relazione sulla gestione conformemente ai principi di cui agli articoli 662–670 CO[^7], composta dal conto annuale (conto economico, bilancio e allegato) e da un rapporto annuale.
 
-particolari delle abitazioni.
-Art. 9
+<sup>2</sup> La struttura del conto annuale deve rispettare, in linea di principio, le raccomandazioni del piano contabile tipo elaborato dall’Ufficio federale all’attenzione delle organizzazioni di utilità pubblica attive nella costruzione di abitazioni.
 
-Controllo delle pigioni
+###### Art. 15 Obbligo di fornire informazioni
 
-1 L’Ufficio federale è competente nei casi di contestazione delle pigioni. Esso cerca
+<sup>1</sup> Le cooperative sono tenute a partecipare alle inchieste condotte ogni anno dall’Ufficio federale, a compilare a tale scopo l’apposito questionario dell’Ufficio e a inoltrarlo insieme alla relazione sulla gestione e al rapporto di revisione.
 
-di indurre le parti a un accordo. Se le parti non si accordano, l’Ufficio federale
-emana una decisione formale.
-2 La procedura davanti all’Ufficio federale è gratuita; in caso di procedura intentata
+<sup>2</sup> Le cooperative forniscono all’Ufficio federale tutte le informazioni riguardanti i mutui concessi o i terreni messi a disposizione in diritto di superficie e, su domanda, mettono a disposizione del medesimo la documentazione pertinente.
 
-sconsideratamente, le spese procedurali possono essere totalmente o parzialmente a
-carico della parte temeraria.
-3 Le decisioni dell’Ufficio federale sono impugnabili dinanzi al Tribunale amministrativo federale.4
-4 Per la verifica delle spese accessorie sono competenti le autorità di conciliazione
+###### Art. 16 Indennizzo degli organi
 
-secondo il Codice delle obbligazioni5 (CO).
-5 Le cooperative informano in forma adeguata i locatari in merito a queste compe-
+<sup>1</sup> Le indennità a favore degli organi delle cooperative sono calcolate in funzione dei compiti e dell’onere di lavoro e non possono superare gli importi usuali.
 
-tenze.
-Art. 10
+<sup>2</sup> L’attribuzione di quote di utili è esclusa.
 
-Obbligo d’informazione nel caso di rinnovi
+<sup>3</sup> L’importo totale delle indennità deve rimanere entro limiti ragionevoli e figurare nella contabilità.
 
-1 Nel caso di rinnovi che implicano un adeguamento delle pigioni, le cooperative
+###### Art. 17[^8] Obbligo di revisione
 
-forniscono all’Ufficio federale informazioni sul progetto e sui costi probabili.
-2 A conclusione dei lavori di rinnovo, le cooperative informano l’Ufficio federale in
+<sup>1</sup> L’obbligo di revisione è disciplinato dal CO[^9].
 
-merito ai costi sostenuti e alle nuove pigioni.
+<sup>2</sup> L’Ufficio federale esige una revisione limitata di cooperative che nell’ambito dell’articolo 727*a* CO hanno rinunciato a una revisione. La revisione deve essere effettuata da una persona indipendente munita di un’abilitazione dell’Autorità federale di sorveglianza dei revisori.
 
-4
-5
+<sup>3</sup> Se una cooperativa secondo il capoverso 2 dispone al massimo di 30 abitazioni che beneficiano dell’aiuto della Confederazione, l’Ufficio federale può autorizzare un controllo sommario del conto annuale conformemente alle disposizioni dell’Ufficio stesso, se la persona esaminante è in possesso delle conoscenze necessarie.
 
-Nuovo testo giusta il n. I dell’O del DFE del 6 dic. 2007 (RU 2007 7127).
-RS 220
+###### Art. 18 Mantenimento della destinazione
 
-3
+Per garantire il mantenimento della destinazione, il divieto di cambiamento della destinazione e la restrizione del diritto di alienazione sono menzionati a registro fondiario quali restrizioni di diritto pubblico della proprietà per gli immobili e le abitazioni sussidiate, conformemente all’articolo 60 capoverso 2 OPrA.
 
-842.18
-Art. 11
+###### Art. 19 Trapasso di proprietà
 
-Condizioni d'abitazione
+<sup>1</sup> Il trapasso di proprietà di un immobile o di parti di un immobile deve essere autorizzato dall’Ufficio federale.
 
-Interessi e ammortamento dei mutui
+<sup>2</sup> Per i terreni in diritto di superficie, l’Ufficio federale domanda l’autorizzazione all’UFCL.
 
-1 Il
+<sup>3</sup> L’autorizzazione è accordata in presenza di motivi importanti.
 
-tasso d’interesse massimo per i mutui concessi a una cooperativa dalla
-PUBLICA corrisponde al tasso più basso della fascia di tassi applicati dalla Banca
-cantonale bernese alle ipoteche di primo grado a tasso variabile, aumentato di
-0,25 punti percentuali.
+<sup>4</sup> Di norma deve essere pattuito un prezzo corrispondente al prezzo di mercato.
 
-2 Il tasso d’interesse massimo per i mutui della Confederazione secondo il para-
+<sup>5</sup> Le autorità che accordano l’autorizzazione si accertano che le condizioni giuridiche, statutarie e contrattuali siano rispettate.
 
-grafo 1, è diminuito al massimo di un punto percentuale. Nel caso di importanti
-cambiamenti della situazione economica, l’Ufficio federale può adeguare la riduzione.
-3 Se per i mutui della Confederazione esistenti al momento dell’entrata in vigore
-della presente ordinanza vige una riduzione d’interesse superiore, il tasso è aumentato dello 0,5 per cento ogni anno, a partire dal 2005, fino a raggiungere il saggio di
-cui al capoverso 2.
-4 I mutui ipotecari vanno ammortizzati in misura adeguata.
-5 Gli interessi e gli ammortamenti vanno corrisposti semestralmente alla data di
+<sup>6</sup> Sono equiparate al trapasso di proprietà modifiche importanti allo stato dell’immobile, segnatamente la parcellizzazione e la suddivisione in proprietà per piani.
 
-scadenza degli interessi.
-Art. 12
+###### Art. 20 Ricavo della liquidazione e guadagno
 
-Interessi di mora
+<sup>1</sup> In caso di liquidazione della cooperativa, il ricavo della liquidazione deve essere destinato alla Confederazione per scopi di utilità pubblica nella costruzione di abitazioni.
 
-Le date di scadenza degli interessi valgono come scadenze di pagamento in generale.
-In caso di ritardo nei pagamenti, alla cooperativa debitrice può essere addebitato
-sugli interessi e sui versamenti di capitale scaduti un tasso di mora superiore di un
-punto percentuale al tasso d’interesse massimo secondo l’articolo 11 capoverso 1 a
-decorrere dalla data di scadenza.
-Art. 13
+<sup>2</sup> In caso di vendita di abitazioni, il guadagno risultante deve essere destinato alla Confederazione.
 
-Pagamenti
+<sup>3</sup> Il guadagno risultante non deve essere rimborsato se la cooperativa dimostra di utilizzarlo per finanziare lavori intesi a preservare in buono stato altre abitazioni oggetto dell’aiuto federale, per alimentare il fondo di rinnovamento per queste abitazioni o per la realizzazione di nuove abitazioni a prezzi moderati.
 
-I pagamenti correnti per gli interessi e gli ammortamenti sono effettuati mediante
-conto corrente postale.
-Art. 14
+###### Art. 21 Rimborso dei mutui
 
-Rendiconto
+Dopo la scadenza del contratto di mutuo o dopo il rimborso anticipato dei mutui concessi dalla Confederazione o dalla PUBLICA, rimane in vigore l’annotazione di cui all’articolo 18 e si continuano ad applicare gli articoli 19 e 20.
 
-1 Le cooperative presentano una relazione sulla gestione conformemente ai principi
+###### Art. 22 Fusione
 
-di cui agli articoli 662–670 CO6, composta dal conto annuale (conto economico,
-bilancio e allegato) e da un rapporto annuale.
-2 La struttura del conto annuale deve rispettare, in linea di principio, le raccomandazioni del piano contabile tipo elaborato dall’Ufficio federale all’attenzione delle
-organizzazioni di utilità pubblica attive nella costruzione di abitazioni.
+<sup>1</sup> Di norma, le cooperative possono effettuare fusioni solo con altre organizzazioni di utilità pubblica attive nella costruzione di abitazioni.
 
-Art. 15
-1 Le
+<sup>2</sup> La fusione deve essere preliminarmente autorizzata dall’Ufficio federale. Per i terreni in diritto di superficie l’Ufficio federale chiede anche l’autorizzazione dell’UFCL.
 
-Obbligo di fornire informazioni
+<sup>3</sup> Se a seguito della fusione la cooperativa cessa di esistere, il contratto di fusione deve prevedere che le disposizioni della presente ordinanza si applichino anche alla nuova società.
 
-cooperative sono tenute a partecipare alle inchieste condotte ogni anno
-dall’Ufficio federale, a compilare a tale scopo l’apposito questionario dell’Ufficio e
-a inoltrarlo insieme alla relazione sulla gestione e al rapporto di revisione.
+###### Art. 23 Statuti delle cooperative
 
-6
+Le cooperative devono inviare le modifiche degli statuti all’Ufficio federale per approvazione. Dopo la modifica, un esemplare dei nuovi statuti deve essere inoltrato all’Ufficio federale.
 
-4
+###### Art. 24 Diritto previgente: abrogazione
 
-RS 220
+Le direttive del 7 settembre 1977 del Dipartimento federale delle finanze e delle dogane per la costruzione di alloggi su base cooperativistica a favore del personale federale[^10], nonché le pertinenti disposizioni esecutive del 1° novembre 1985 sono abrogate.
 
-Cooperative di costruzione di alloggi per il personale della Confederazione
+###### Art. 25 Disposizioni transitorie
 
-842.18
+<sup>1</sup> Una relazione sulla gestione conformemente ai principi dell’articolo 14 dovrà essere presentata la prima volta per l’esercizio 2005.
 
-2 Le cooperative forniscono all’Ufficio federale tutte le informazioni riguardanti i
+<sup>2</sup> Le cooperative devono adeguare i loro statuti entro il 31 dicembre 2005.
 
-mutui concessi o i terreni messi a disposizione in diritto di superficie e, su domanda,
-mettono a disposizione del medesimo la documentazione pertinente.
-Art. 16
+<sup>3</sup> Le riduzioni dell’interesse per i mutui correnti accordati alle cooperative con i fondi della PUBLICA si applicano fino al 31 dicembre 2004. In seguito si applicherà il tasso d’interesse conformemente all’articolo 11 capoverso 1 della presente ordinanza.
 
-Indennizzo degli organi
-
-1 Le indennità a favore degli organi delle cooperative sono calcolate in funzione dei
-
-compiti e dell’onere di lavoro e non possono superare gli importi usuali.
-2 L’attribuzione di quote di utili è esclusa.
-3 L’importo totale delle indennità deve rimanere entro limiti ragionevoli e figurare
-
-nella contabilità.
-Art. 177
-
-Obbligo di revisione
-
-1 L’obbligo di revisione è disciplinato dal CO8.
-2 L’Ufficio
-
-federale esige una revisione limitata di cooperative che nell’ambito
-dell’articolo 727a CO hanno rinunciato a una revisione. La revisione deve essere
-effettuata da una persona indipendente munita di un’abilitazione dell’Autorità federale di sorveglianza dei revisori.
-
-3 Se una cooperativa secondo il capoverso 2 dispone al massimo di 30 abitazioni che
-
-beneficiano dell’aiuto della Confederazione, l’Ufficio federale può autorizzare un
-controllo sommario del conto annuale conformemente alle disposizioni dell’Ufficio
-stesso, se la persona esaminante è in possesso delle conoscenze necessarie.
-Art. 18
-
-Mantenimento della destinazione
-
-Per garantire il mantenimento della destinazione, il divieto di cambiamento della
-destinazione e la restrizione del diritto di alienazione sono menzionati a registro
-fondiario quali restrizioni di diritto pubblico della proprietà per gli immobili e le
-abitazioni sussidiate, conformemente all’articolo 60 capoverso 2 OPrA.
-Art. 19
-
-Trapasso di proprietà
-
-1 Il trapasso di proprietà di un immobile o di parti di un immobile deve essere auto-
-
-rizzato dall’Ufficio federale.
-2 Per i terreni in diritto di superficie, l’Ufficio federale domanda l’autorizzazione
-
-all’UFCL.
-3 L’autorizzazione è accordata in presenza di motivi importanti.
-4 Di norma deve essere pattuito un prezzo corrispondente al prezzo di mercato.
-5 Le autorità che accordano l’autorizzazione si accertano che le condizioni giuridi-
-
-che, statutarie e contrattuali siano rispettate.
-
-7
-8
-
-Nuovo testo giusta il n. I dell’O del DFE del 6 dic. 2007 (RU 2007 7127).
-RS 220
-
-5
-
-842.18
-
-Condizioni d'abitazione
-
-6 Sono equiparate al trapasso di proprietà modifiche importanti allo stato dell’im-
-
-mobile, segnatamente la parcellizzazione e la suddivisione in proprietà per piani.
-Art. 20
-
-Ricavo della liquidazione e guadagno
-
-1 In caso di liquidazione della cooperativa, il ricavo della liquidazione deve essere
-
-destinato alla Confederazione per scopi di utilità pubblica nella costruzione di abitazioni.
-2 In caso di vendita di abitazioni, il guadagno risultante deve essere destinato alla
-
-Confederazione.
-3 Il guadagno risultante non deve essere rimborsato se la cooperativa dimostra di
-
-utilizzarlo per finanziare lavori intesi a preservare in buono stato altre abitazioni
-oggetto dell’aiuto federale, per alimentare il fondo di rinnovamento per queste
-abitazioni o per la realizzazione di nuove abitazioni a prezzi moderati.
-Art. 21
-
-Rimborso dei mutui
-
-Dopo la scadenza del contratto di mutuo o dopo il rimborso anticipato dei mutui
-concessi dalla Confederazione o dalla PUBLICA, rimane in vigore l’annotazione di
-cui all’articolo 18 e si continuano ad applicare gli articoli 19 e 20.
-Art. 22
-
-Fusione
-
-1 Di norma, le cooperative possono effettuare fusioni solo con altre organizzazioni di
-
-utilità pubblica attive nella costruzione di abitazioni.
-2 La fusione deve essere preliminarmente autorizzata dall’Ufficio federale. Per i
-
-terreni in diritto di superficie l’Ufficio federale chiede anche l’autorizzazione
-dell’UFCL.
-3 Se a seguito della fusione la cooperativa cessa di esistere, il contratto di fusione
-
-deve prevedere che le disposizioni della presente ordinanza si applichino anche alla
-nuova società.
-Art. 23
-
-Statuti delle cooperative
-
-Le cooperative devono inviare le modifiche degli statuti all’Ufficio federale per
-approvazione. Dopo la modifica, un esemplare dei nuovi statuti deve essere inoltrato
-all’Ufficio federale.
-Art. 24
-
-Diritto previgente: abrogazione
-
-Le direttive del 7 settembre 1977 del Dipartimento federale delle finanze e delle
-dogane per la costruzione di alloggi su base cooperativistica a favore del personale
-federale9, nonché le pertinenti disposizioni esecutive del 1° novembre 1985 sono
-abrogate.
-
-9
-
-6
-
-Non pubblicate nella RU.
-
-Cooperative di costruzione di alloggi per il personale della Confederazione
-
-Art. 25
-
-842.18
-
-Disposizioni transitorie
-
-1 Una
-
-relazione sulla gestione conformemente ai principi dell’articolo 14 dovrà
-essere presentata la prima volta per l’esercizio 2005.
-
-2 Le cooperative devono adeguare i loro statuti entro il 31 dicembre 2005.
-3 Le riduzioni dell’interesse per i mutui correnti accordati alle cooperative con i
-fondi della PUBLICA si applicano fino al 31 dicembre 2004. In seguito si applicherà
-il tasso d’interesse conformemente all’articolo 11 capoverso 1 della presente ordinanza.
-
-Art. 26
-
-Entrata in vigore
+###### Art. 26 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° giugno 2004.
 
-7
-
-842.18
-
-8
-
-Condizioni d'abitazione
+[^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^2]: RS 842.1
+[^3]: [CS 10 945; RU 1958 97. FF 1994 III 821 n. I 1]
+[^4]: RS 641.10
+[^5]: Nuovo testo giusta il n. I dell’O del DEFR del 6 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 7127).
+[^6]: RS 220
+[^7]: RS 220
+[^8]: Nuovo testo giusta il n. I dell’O del DEFR del 6 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 7127).
+[^9]: RS 220
+[^10]: Non pubblicate nella RU.
