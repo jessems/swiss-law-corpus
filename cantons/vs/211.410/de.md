@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.410"
 title: "Reglement über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2007-11-23"
-source: "https://www.lexfind.ch/tolv/96961/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/96964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19086"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Reglement
 über den Erwerb von Grundstücken durch
 Personen im Ausland
-vom 21. November 2007
+vom 21. November 2012
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz vom 16. Dezember 1983 über den Erwerb von
 Grundstücken durch Personen im Ausland (BewG) und seine Verordnung
@@ -23,7 +23,8 @@ vom 1. Oktober 1984 (BewV);
 eingesehen das Gesetz vom 31. Januar 1991 betreffend die Anwendung des
 Bundesgesetzes vom 16. Dezember 1983 über den Erwerb von Grundstücken
 durch Personen im Ausland (kBewG);
-auf Antrag des Departements für Volkswirtschaft und Raumplanung,
+auf Antrag des Departements für Volkswirtschaft, Energie und
+Raumentwicklung,
 beschliesst:
 
 1. Abschnitt:
@@ -41,22 +42,25 @@ Die Kommission ist beschlussfähig, wenn die Mehrheit der Mitglieder
 anwesend ist.
 3
 Das Sekretariat der Kommission wird durch das Departement für
-Volkswirtschaft und Raumentwicklung geführt.
+Volkswirtschaft, Energie und Raumentwicklung geführt.
 Art. 2
 Verwaltungsbehörden
 1
-Das Rechts- und Verwaltungsamt der Dienststelle für Grundbuchämter und
-Geomatik ist die zuständige Behörde, die über die Bewilligungspflicht, die
-Bewilligung und den Widerruf einer Bewilligung oder Auflage entscheidet.
+Das Rechtsamt der Dienststelle für Grundbuchämter und Geomatik ist die
+zuständige Behörde, die über die Bewilligungspflicht, die Bewilligung und
+den Widerruf einer Bewilligung oder Auflage entscheidet.
 2
-Die Dienststelle für innere Angelegenheiten ist die beschwerdeberechtigte
-Behörde, die den Widerruf einer Bewilligung oder die Einleitung eines
-Strafverfahrens verlangen und auf Beseitigung des rechtswidrigen Zustandes
-klagen kann.
+Die Dienststelle für innere und kommunale Angelegenheiten ist die
+beschwerdeberechtigte Behörde, die den Widerruf einer Bewilligung oder die
+Einleitung eines Strafverfahrens verlangen und auf Beseitigung des
+rechtswidrigen Zustandes klagen kann.
 3
 Die Vormeinung in Bezug auf Projekte von kantonaler Bedeutung werden
 durch die zuständige Behörde nach Konsultation des Vorstehers des
-Departements für Volkswirtschaft und Raumentwicklung abgegeben.
+Departements für Volkswirtschaft, Energie und Raumentwicklung abgegeben.
+
+211.410
+-2-
 
 2. Abschnitt:
 
@@ -66,11 +70,9 @@ Art. 3
 Touristische Orte
 Die touristischen Orte gemäss Artikel 2 kBewG sind im Anhang 1 dieses
 Reglements aufgeführt.
-
-211.410
--2Art. 4
+Art. 4
 Bescheinigung
-Die Dienststelle für Raumplanung ist die zuständige Behörde für die
+Die Dienststelle für Raumentwicklung ist die zuständige Behörde für die
 Bestimmung, ob ein Grundstück in einem touristischen Ort liegt und erstellt
 dafür eine Bescheinigung.
 
@@ -106,8 +108,12 @@ Art. 7
 
 Grundsatz der Verbesserung des Belegungsgrades und des
 Mehrwertes
+1
 Projekte, welche einen optimalen Belegungsgrad garantieren oder einen
 lokalen Mehrwert schaffen, werden prioritär behandelt.
+2
+Bewilligungsgesuchen für Wohnungen, die Gegenstand umfangreicher
+Renovationsarbeiten bilden, wird Priorität eingeräumt.
 Art. 8
 
 Grundsatz des sinnvollen Gleichgewichts zwischen bestehenden
@@ -124,7 +130,9 @@ Ferienwohnungen anzustreben.
 2
 Es wird dabei neben touristischen Interessen, die jeweilige spezifische Lage
 des lokalen Baugewerbes berücksichtigt.
-Art. 9
+
+211.410
+-3Art. 9
 
 Grundsatz
 des
@@ -139,9 +147,8 @@ Wohnsitz im Ausland ein ausgeglichenes Verhältnis gewahrt werden.
 Auf Grund dieses Grundsatzes dürfen die den Erstellern zugeteilten
 Kontingente für eine Gesamtheit von Ferienwohnungen (Art. 9 kBewG), die
 in Anhang 2 dieses Reglements festgelegten Grenzen nicht überschreiten.
-
-211.410
--3Mehrere Gesamtheiten von Ferienwohnungen können indes für die
+3
+Mehrere Gesamtheiten von Ferienwohnungen können indes für die
 Anwendung dieser Skalen zusammengefasst werden. In diesem Fall muss es
 sich um Gesamtheiten handeln, die durch den gleichen Ersteller auf
 unmittelbar angrenzenden Parzellen gebaut und die Bauarbeiten müssen ohne
@@ -149,20 +156,13 @@ Unterbruch ausgeführt werden.
 4
 Der Ersteller im Sinne von Artikel 6 Buchstabe a kBewG muss zwingend als
 Eigentümer im Grundbuch eingetragen sein.
-3
-
-Art. 10
-Grundsatz der Raumplanungskonformität
-Die Gesuche aus Gemeinden, welche Massnahmen ergriffen respektive
-eingeleitet haben, um die Entwicklung der Zweitwohnungen unter Kontrolle
-zu behalten, sind bevorzugt zu behandeln.
 
 4. Abschnitt:
 
 Zuteilung von Kontingentseinheiten für
 Projekte von kantonaler Bedeutung
 
-Art. 11
+Art. 10
 Zuteilung
 1
 Gemäss der kantonalen Tourismuspolitik und unter Berücksichtigung einer
@@ -190,19 +190,7 @@ Artikel 12 ff. des Reglements verteilt.
 Zuteilung von Kontingentseinheiten
 zugunsten übriger Projekte
 
-Art. 12
-Verwendung der Kontingentseinheiten
-1
-Die Kontingentseinheiten zugunsten übriger Projekte müssen in den
-Regionen zu 60 Prozent für neue Gesuche von neuen Wohnungen und 40
-Prozent für den Abbau von hängigen Gesuchen und bei deren Fehlen für
-bestehende Wohnungen verwendet werden.
-2
-Die Einheiten des Zusatzkontingents werden ausschliesslich zum Abbau von
-hängigen Gesuchen verwendet.
-
-211.410
--4Art. 13
+Art. 11
 Kriterien für die regionale Verteilung
 1
 Die Kommission legt die regionale Verteilung gemäss Artikel 3 kBewG fest.
@@ -211,7 +199,9 @@ Mit dem Ziel die ausländische Nachfrage nach dem Erwerb von
 Ferienwohnungen und anderseits das touristische Potential an angebotenen
 und genutzten Betten in den verschiedenen Regionen in Betracht zu ziehen,
 berücksichtigt die Kommission drei Kriterien und deren Gewichtung:
-a) Anzahl an Ausländer erteilte Bewilligungen seit 1998 mit einer
+
+211.410
+-4a) Anzahl an Ausländer erteilte Bewilligungen seit 1998 mit einer
 Gewichtung von 60 Prozent;
 b) Anzahl zur Nutzung verfügbare touristische Betten mit einer Gewichtung
 von 30 Prozent;
@@ -230,17 +220,18 @@ genutzt wurden, sind auf die anderen Regionen aufzuteilen.
 
 Zuteilung innerhalb der Region
 
-Art. 14
+Art. 12
 Zuteilungsmethode
 Innerhalb jeder einzelnen Region erfolgt die Zuteilung der Einheiten auf
-Grund der eingegangenen Gesuche, der in Abschnitt 3 festgelegten
-Grundsätze und Prioritäten und gemäss Artikel 12 dieses Reglements.
-Art. 15
+Grund der eingegangenen Gesuche und der in den Artikeln 6 bis 9 dieses
+Reglements festgelegten Grundsätze und Prioritäten.
+Art. 13
 Berücksichtigung zusätzlicher Elemente bei Wartelisten
 Innerhalb einer Region, in der grosse Nachfrage herrscht und lange
 Wartelisten bestehen, erfolgt die Zuteilung der Kontingente unter
 Berücksichtigung der folgenden Elemente:
-a) Zeitpunkt der Einreichung der Gesuche;
+a) Zeitpunkt, an dem das Dossier durch die zuständige Dienststelle als
+komplett erachtet wird;
 b) Gesuche für neue Wohnungen in Gemeinden mit schwacher Nachfrage;
 c) Gesuche für Ersteller von mehreren Wohnungen, auf die die Kommission
 bereits eingetreten ist;
@@ -251,7 +242,7 @@ e) Zuteilungen in den vergangenen Jahren.
 
 Verfahren und Fristen
 
-Art. 16
+Art. 14
 Absichtserklärung
 1
 Die Kontingentszuteilung erfolgt durch die zuständige Behörde, nach
@@ -264,12 +255,12 @@ Behörde festgelegt.
 Öffentlich beurkundete Verträge, wie Kaufverträge, Kaufvorverträge,
 Pfandrechtsverträge zur Sicherung eines Grundstückerwerbes oder alle
 anderen Verträge, die den Erwerb von Grundstücken im Sinne von Artikel 4
-
-211.410
--5BewG als Ferienwohnungen an Personen im Ausland betreffen und ein
+BewG als Ferienwohnungen an Personen im Ausland betreffen und ein
 Kontingent benötigen, dürfen nicht beurkundet oder abgeschlossen werden,
 bevor ein Kontingent zugesichert wurde.
-Art. 17
+
+211.410
+-5Art. 15
 Gesuch um Zuteilung einer Kontingentseinheit
 1
 Die Gesuchsteller gemäss Artikel 5 und 6 kBewG haben ihr Gesuch bei der
@@ -277,7 +268,7 @@ zuständigen Behörde einzureichen.
 2
 Ein Gesuch gilt dann als formgerecht hinterlegt, wenn die von der
 zuständigen Behörde einverlangten Akten vorliegen.
-Art. 18
+Art. 16
 Zusicherung einer Kontingentseinheit
 1
 Die Kommission behandelt nur formgerecht eingereichte Gesuche.
@@ -286,7 +277,7 @@ Im Anschluss an die Sitzungen der Kommission erteilt die zuständige
 Behörde den Gesuchstellern eine Kontingentszusicherung.
 3
 Die Gültigkeitsdauer der Zusicherung beträgt ein Monat.
-Art. 19
+Art. 17
 Zuteilung einer Kontingentseinheit
 1
 Innert Monatsfrist muss der Notar das dem Kontingent unterliegende
@@ -301,7 +292,7 @@ Die Kontingentseinheit wird mit der Bewilligung erteilt.
 5
 Der Inhalt der Bewilligung muss inhaltlich mit der Absichtserklärung
 übereinstimmen.
-Art. 20
+Art. 18
 Vorprüfung von Projekten kantonaler Bedeutung
 1
 Die Gesuche auf Vorprüfung zur Reservation eines Kontingentes für
@@ -310,25 +301,23 @@ Behörde einzureichen.
 2
 Die Kontingentsreservation verfällt, wenn sie nicht innert fünf Jahren
 gebraucht wird.
-Art. 21
+Art. 19
 Übertragungsverbot
 Die Absichtserklärung und die Kontingentszusicherung sind nicht übertragbar.
-Art. 22
+Art. 20
 Wiederveräusserungsfrist
 Die in Artikel 5 Buchstabe b kBewG (Wiederverkäufer) genannte Frist ist für
-das ganze Kantonsgebiet auf zehn Jahre festgesetzt.
+das ganze Kantonsgebiet auf fünf Jahre festgesetzt.
 
 8. Abschnitt:
 
 Schluss- und Übergangsbestimmung
 
-Art. 23
+Art. 21
 Statistik
 Die Grundbuchverwalter melden der zuständigen Behörde die Eintragungen
 (Art. 20 BewV).
-
-211.410
--6Art. 24
+Art. 22
 Übergangsbestimmung
 Gemäss Änderung Anhang I zur Verordnung über den Erwerb von
 Grundstücken durch Personen im Ausland (BewV), in Kraft auf den 1.
@@ -339,20 +328,20 @@ dem
 Kanton
 Wallis
 zusätzlichen
-Bewilligungskontingente zugeteilt. Diese werden nach den alten
-Bestimmungen verteilt.
-Art. 25
+
+211.410
+-6Bewilligungskontingente zugeteilt.
+Art. 23
 Aufhebung
 Das Reglement über den Erwerb von Grundstücken durch Personen im
-Ausland vom 3. Juli 1991 sowie alle diesem Reglement widersprechenden
-Bestimmungen, namentlich der Entscheid des Staatsrates vom 13. Dezember
-2006, sind aufgehoben.
-Art. 26
+Ausland vom 21. November 2007 sowie alle diesem Reglement
+widersprechenden Bestimmungen sind aufgehoben.
+Art. 24
 Inkrafttreten
-Das Reglement tritt am 23. November 2007 in Kraft.
-So beschlossen im Staatsrat zu Sitten, den 21. November 2007.
-Der Präsident des Staatsrates: Jean-Jacques Rey-Bellet
-Der Staatskanzler: Henri v. Roten
+Das Reglement tritt am 1. Januar 2013 in Kraft.
+So beschlossen im Staatsrat zu Sitten, den 21. November 2012.
+Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
+Der Staatskanzler: Philipp Spörri
 
 211.410
 -7-

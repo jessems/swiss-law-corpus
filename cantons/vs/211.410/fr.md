@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.410"
 title: "Reglement über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "fr"
-version: "2007-11-23"
-source: "https://www.lexfind.ch/tolv/96961/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/96964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19086"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Règlement
 sur l'acquisition d'immeubles par des personnes à
 l'étranger
-du 21 novembre 2007
+du 21 novembre 2012
 Le Conseil d'Etat du Canton du Valais
 vu la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des
 personnes à l'étranger (LFAIE) et son ordonnance du 1er octobre 1984
@@ -23,8 +23,8 @@ personnes à l'étranger (LFAIE) et son ordonnance du 1er octobre 1984
 vu la loi du 31 janvier 1991 réglant l'application de la loi fédérale du 16
 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger
 (LAIE);
-sur la proposition du Département de l'économie et du territoire,
-arrête:
+sur la proposition du Département de l’économie, de l'énergie et du territoire,
+décide:
 
 Section 1:
 
@@ -33,14 +33,16 @@ Organisation
 Art. 1
 Commission
 1
-La commission acquisition d'immeubles par des personnes à l'étranger
+La commission acquisition d’immeubles par des personnes à l’étranger
 (ci-après commission) se compose de sept à neuf membres choisis dans les
-milieux touristiques et économiques ainsi que dans l'Administration cantonale.
+milieux touristiques et économiques ainsi que dans l’Administration
+cantonale.
 2
 La commission fonctionne valablement lorsque la majorité de ses membres
 sont présents.
 3
-Son secrétariat est assuré par le Département de l'économie et du territoire.
+Son secrétariat est assuré par le Département de l’économie, de l'énergie et
+du territoire.
 Art. 2
 Autorités administratives
 1
@@ -49,13 +51,16 @@ géomatique est l'autorité compétente chargée de statuer sur l'assujettisseme
 au régime de l'autorisation, sur l'octroi de l'autorisation ainsi que sur la
 révocation d'une autorisation ou d'une charge.
 2
-Le Service des affaires intérieures est l'autorité habilitée à recourir, à requérir
-la révocation d'une autorisation ou l'ouverture d'une procédure pénale et à agir
-en cessation de l'état illicite.
+Le Service des affaires intérieures et communales est l’autorité habilitée à
+recourir, à requérir la révocation d’une autorisation ou l’ouverture d’une
+procédure pénale et à agir en cessation de l’état illicite.
 3
-Les préavis relatifs aux projets d'intérêt cantonal sont donnés par l'autorité
-compétente après consultation du Chef du Département de l'économie et du
-territoire.
+Les préavis relatifs aux projets d’intérêt cantonal sont donnés par l’autorité
+compétente après consultation du chef du Département de l’économie, de
+l'énergie et du territoire.
+
+211.410
+-2-
 
 Section 2:
 
@@ -65,13 +70,11 @@ Art. 3
 Lieux touristiques
 Les lieux touristiques au sens de l'article 2 LAIE sont énumérés dans l'annexe
 1 du présent règlement.
-
-211.410
--2Art. 4
+Art. 4
 Attestation
-Le Service de l'aménagement du territoire est l'autorité compétente pour
+Le Service du développement territorial est l’autorité compétente pour
 déterminer si un immeuble est sis dans un lieu touristique et établit
-l'attestation y relative.
+l’attestation y relative.
 
 Section 3:
 
@@ -102,9 +105,13 @@ soumises préalablement au Conseil d'Etat par l'autorité compétente, une fois 
 commission entendue.
 Art. 7
 Principe de l'amélioration du taux d'occupation et de la plus-value
-Les projets qui garantissent un taux optimal d'occupation par leur mode
-d'exploitation, ou qui génèrent une importante plus-value locale, seront traités
+1
+Les projets qui garantissent un taux optimal d’occupation par leur mode
+d’exploitation, ou qui génèrent une importante plus-value locale, seront traités
 en priorité.
+2
+Les demandes visant l'octroi d'une autorisation pour un logement devant faire
+l'objet de rénovations importantes seront favorisées.
 Art. 8
 
 Principe du rapport équilibré entre anciens et nouveaux logements
@@ -115,7 +122,9 @@ contingent en faveur de logements de vacances existants et nouveaux.
 2
 Les intérêts touristiques ainsi que la situation spécifique du marché de la
 construction locale doivent être pris en considération.
-Art. 9
+
+211.410
+-3Art. 9
 
 Principe du rapport équilibré entre propriétaires suisses et
 propriétaires à l'étranger
@@ -125,29 +134,22 @@ doit être respecté.
 2
 En vertu de ce principe, les contingents attribués aux constructeurs pour un
 ensemble de logements de vacances (art. 9 LAIE) ne doivent pas dépasser les
-limites fixées dans l'annexe 2 du présent règlement.
+limites fixées dans l’annexe 2 du présent règlement.
 3
 Plusieurs ensembles de logements de vacances peuvent être regroupés. Dans
 ce cas, il doit s'agir d'ensembles exécutés par les mêmes constructeurs sur des
 parcelles contiguës et les travaux de construction doivent s'être poursuivis
-
-211.410
--3sans interruption.
+sans interruption.
 4
 Le constructeur au sens de l'article 6 lettre a LAIE doit impérativement être
 le propriétaire inscrit au Registre foncier.
-Art. 10
-Principe de la conformité avec l'aménagement du territoire
-Les demandes émanant des communes qui ont pris, respectivement initié, des
-mesures en vue de maîtriser le développement des résidences secondaires
-seront favorisées.
 
 Section 4:
 
 Attribution d'unités de contingent pour des projets
 d'intérêt cantonal
 
-Art. 11
+Art. 10
 Attribution
 1
 Selon la politique cantonale du tourisme et dans le respect d’un
@@ -167,24 +169,14 @@ Un projet d’intérêt cantonal doit contenir au moins dix unités de logements
 de vacances.
 3
 Les unités du contingent non attribuées au 30 avril seront utilisées
-conformément aux articles 12 et suivants du présent règlement.
+conformément aux articles 11 et suivants du présent règlement.
 
 Section 5:
 
 Attribution d'unités de contingent pour les autres
 projets
 
-Art. 12
-Utilisation des unités de contingent
-1
-Les unités de contingent affectées aux autres projets doivent être utilisées
-dans les régions selon la clé de répartition suivante: 60 pour cent pour les
-nouveaux projets de nouveaux logements et 40 pour cent pour la réduction du
-nombre de dossiers en suspens, à défaut, pour les anciens logements.
-2
-Les unités de contingent supplémentaires sont utilisées exclusivement à la
-réduction du nombre de dossiers en suspens.
-Art. 13
+Art. 11
 Répartition régionale
 1
 La commission fixe la répartition régionale conformément à l'article 3 LAIE.
@@ -193,11 +185,11 @@ Dans le but de prendre en considération la demande étrangère en acquisition
 de logement de vacances et le potentiel touristique en lits offerts et exploités
 dans les différentes régions, la commission retient trois critères avec leur
 pondération, à savoir:
+a) le nombre d'autorisations délivrées à des étrangers depuis 1998 avec une
+pondération de 60 pour cent,
 
 211.410
--4a) le nombre d'autorisations délivrées à des étrangers depuis 1998 avec une
-pondération de 60 pour cent,
-b) le nombre de lits touristiques mis en location avec une pondération de 30
+-4b) le nombre de lits touristiques mis en location avec une pondération de 30
 pour cent,
 c) le montant des taxes d'hébergement calculé sur l'année précédente avec
 une pondération de dix pour cent.
@@ -215,20 +207,21 @@ Section 6:
 Attribution des unités de contingent à l'intérieur des
 régions
 
-Art. 14
+Art. 12
 Méthode d'attribution
 A l'intérieur de chaque région, la répartition des unités de contingent est
-effectuée sur la base des requêtes présentées, des critères et priorités fixés à la
-section 3 et conformément à l'article 12 du présent règlement.
-Art. 15
+effectuée sur la base des requêtes présentées, des critères et priorités fixés aux
+articles 6 à 9 du présent règlement.
+Art. 13
 Eléments complémentaires pris en compte en cas de liste d'attente
 A l'intérieur d'une région avec forte demande dont il résulte une importante
 liste d'attente, la répartition des unités de contingent est effectuée en prenant
 en compte les éléments complémentaires suivants:
-a) date du dépôt de la requête,
+a) date à laquelle le dossier est considéré comme complet par le service
+compétent,
 b) requêtes pour des nouveaux logements émanant de communes avec faible
 demande,
-c) promotions sur plusieurs appartements sur lesquelles la Commission est
+c) promotions sur plusieurs appartements sur lesquelles la commission est
 déjà entrée en matière,
 d) partage des travaux,
 e) attribution des années précédentes.
@@ -237,7 +230,7 @@ Section 7:
 
 Procédure et délais
 
-Art. 16
+Art. 14
 Déclaration d'intention
 1
 L'attribution d'unité de contingent par l'autorité compétente s'effectue, une
@@ -247,15 +240,15 @@ d'acquisition d'un logement de vacances.
 Les exigences relatives à la déclaration d'intention seront fixées par l'autorité
 compétente.
 3
-Tout acte authentique comme l'acte de vente, de promesse de vente, d'actes
-de gage assurant une acquisition d'immeuble, ou tout autre acte concernant
-une acquisition d'immeubles au sens de l'article 4 LFAIE portant sur des
-logements de vacances à des personnes à l'étranger à imputer sur le
-contingent, ne peut être stipulé ou conclu qu'après obtention de la garantie
-d'une unité de contingent.
+Tout acte authentique comme l’acte de vente, de promesse de vente, d’actes
+de gage assurant une acquisition d’immeuble, ou tout autre acte concernant
+une acquisition d’immeubles au sens de l’article 4 LFAIE portant sur des
+logements de vacances à des personnes à l’étranger à imputer sur le
+contingent, ne peut être stipulé ou conclu qu’après obtention de la garantie
+d’une unité de contingent.
 
 211.410
--5Art. 17
+-5Art. 15
 Requête d'attribution d'une unité de contingent
 1
 Les requérants, au sens des articles 5 et 6 LAIE, doivent déposer leur
@@ -263,7 +256,7 @@ demande auprès de l'autorité compétente.
 2
 La requête n'est considérée comme valablement déposée que si elle est
 accompagnée de toutes les pièces exigées pas l'autorité compétente.
-Art. 18
+Art. 16
 Garantie d'une unité de contingent
 1
 La commission se prononce uniquement sur des demandes valablement
@@ -273,7 +266,7 @@ Suite aux séances de la commission, l'autorité compétente délivre une
 garantie d'unité de contingent.
 3
 Cette garantie a une durée de validité d'un mois.
-Art. 19
+Art. 17
 Attribution d'une unité de contingent
 1
 Dans le délai d'un mois, le notaire doit stipuler l'acte soumis au contingent et
@@ -288,7 +281,7 @@ caduque.
 L'unité de contingent est attribuée avec l'autorisation.
 5
 Le contenu de l'autorisation doit correspondre à la déclaration d'intention.
-Art. 20
+Art. 18
 Examen préalable pour des projets d'intérêt cantonal
 1
 Les requêtes en vue d'obtenir une réservation de contingent pour des projets
@@ -296,42 +289,41 @@ d'intérêt cantonal, sont également à présenter à l'autorité compétente.
 2
 La réservation de contingent se périme lorsque ce dernier n'est pas utilisé
 dans un délai de cinq ans.
-Art. 21
+Art. 19
 Intransmissibilité des documents
 La déclaration d'intention et la garantie d'une unité du contingent ne sont pas
 transmissibles.
-Art. 22
+Art. 20
 Délai de revente
 Le délai de possession requis à l'article 5 lettre b LAIE (revendeurs) est fixé à
-dix ans sur tout le territoire cantonal.
+cinq ans sur tout le territoire cantonal.
 
 Section 8:
 
 Dispositions transitoires et finales
 
-Art. 23
+Art. 21
 Statistique
-Les conservateurs du registre foncier communiquent les inscriptions (art. 20
-OAIE) à l'autorité compétente.
-Art. 24
+Les conservateurs du Registre foncier communiquent les inscriptions (art. 20
+OAIE) à l’autorité compétente.
+Art. 22
 Disposition transitoire
-Le canton du Valais reçoit des contingents d'autorisation supplémentaires sur
-la base de la modification de l'annexe I de l'OAIE, entrée en vigueur le 1er
+Le canton du Valais reçoit des contingents d’autorisation supplémentaires sur
+la base de la modification de l'annexe I de l’OAIE, entrée en vigueur le 1er
 
 211.410
--6décembre 2007. Ces contingents seront attribués conformément aux anciennes
-dispositions.
-Art. 25
+-6décembre 2007.
+Art. 23
 Abrogation
-Le règlement sur l'acquisition d'immeubles par des personnes à l'étranger du 3
-juillet 1991 est abrogé, ainsi que toutes les dispositions contraires au présent
-règlement, notamment la décision du Conseil d'Etat du 13 décembre 2006.
-Art. 26
+Le règlement sur l’acquisition d’immeubles par des personnes à l’étranger du
+21 novembre 2007 est abrogé, ainsi que toutes les dispositions contraires au
+présent règlement.
+Art. 24
 Entrée en vigueur
-Le présent règlement entre en vigueur le 23 novembre 2007.
-Ainsi décidé en Conseil d'Etat à Sion, le 21 novembre 2007.
-Le président du Conseil d'Etat: Jean-Jacques Rey-Bellet
-Le chancelier d'Etat: Henri v.Roten
+Le présent règlement entre en vigueur le 1er janvier 2013.
+Ainsi décidé en Conseil d'Etat à Sion, le 21 novembre 2012.
+La présidente du Conseil d’Etat: Esther Waeber-Kalbermatten
+Le chancelier d'Etat: Philipp Spörri
 
 211.410
 -7-
@@ -626,7 +618,7 @@ Trois quarts
 211.410
 - 12 -
 
-Annexe 3 (Art. 13 du règlement)
+Annexe 3 (Art. 11 du règlement)
 Répartition régionale
 Régions
 
