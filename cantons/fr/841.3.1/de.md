@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.1"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28517/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28521/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6057"
 format: "pdf"
 ---
@@ -14,35 +14,32 @@ Gesetz
 vom 16. November 1965
 
 über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 19. März 1965
 Ergänzungsleistungen
 zur
 Alters-,
 HinterlassenenInvalidenversicherung und dessen Vollziehungsbestimmungen;
-gestützt auf die Botschaft des Staatsrates vom 5. Oktober 1965;
-auf Antrag dieser Behörde,
 
 über
 und
+
+gestützt auf die Botschaft des Staatsrates vom 5. Oktober 1965;
+auf Antrag dieser Behörde,
 
 beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-
 Anspruchsberechtigte
-
-1
-
 Personen, die ihren Wohnsitz im Kanton Freiburg haben und die
 Voraussetzungen des Bundesgesetzes erfüllen, haben Anspruch auf
 Ergänzungsleistungen zur AHV und zur IV.
 2 Der Aufenthalt in einem Heim, einem Spital oder einer andern Anstalt
-und die behördliche oder vormundschaftliche Versorgung einer mündigen
-oder entmündigten Person in Familienpflege begründen keine neue
-Zuständigkeit.
+und die behördliche Unterbringung einer Person in Familienpflege
+begründen keine neue Zuständigkeit.
+1
+
 Art. 2
 
 Zuständigkeiten des Kantons
@@ -88,10 +85,10 @@ Art. 5 und 6
 2. KAPITEL
 Höhe und Auszahlung der Leistungen
 Art. 7
-…
 
 Höhe der Leistungen
 
+…
 Art. 8
 
 Auszahlung der Leistungen
@@ -112,7 +109,9 @@ Ergänzungsleistungen zur AHV/IV – G
 3. KAPITEL
 Organisation und Verfahren
 Art. 11
+
 Kantonale Amtsstelle
+
 Die Durchführung dieses Gesetzes wird
 Ausgleichskasse (die AHV-Kasse) übertragen.
 Art. 12
@@ -125,8 +124,6 @@ AHV-
 
 Gesuch und Entscheid
 
-1
-
 Gesuche um Ergänzungsleistungen sind beim Gemeinderat der
 Wohnsitzgemeinde des Gesuchstellers einzureichen.
 2 Der Gemeinderat prüft, ob die Angaben richtig und vollständig sind, und
@@ -134,6 +131,8 @@ Wohnsitzgemeinde des Gesuchstellers einzureichen.
 eröffnet.
 3 Die Gemeinden tragen die Kosten, die ihnen aus der Durchführung dieses
 Gesetzes entstehen.
+1
+
 Art. 13
 
 Auskunfts- und Schweigepflicht
@@ -168,11 +167,15 @@ Ergänzungsleistungen zur AHV/IV – G
 
 b) durch einen Beitrag des Kantons und der Gemeinden.
 Art. 15
+
 Anteil des Staates und der Gemeinden
+
 1 Der Kanton übernimmt 75 % des Beitrags nach Artikel 14 Bst. b.
 2 Der Restbetrag wird von der Gesamtheit der Gemeinden übernommen.
+
 Die Aufteilung erfolgt im Verhältnis zu ihrer zivilrechtlichen Bevölkerung,
 die aufgrund der letzten vom Staatsrat erlassenen Zahlen bestimmt wird.
+
 5. KAPITEL
 Rechtspflege und Strafbestimmungen
 Art. 16
@@ -181,17 +184,11 @@ Verfügungen
 
 …
 Art. 17
-
 Rechtsmittel
-
 1 Das Kantonsgericht ist die zuständige Behörde für Beschwerden gegen
-
 Einspracheentscheide der kantonalen AHV-Ausgleichskasse.
-Unter Vorbehalt der Bestimmungen des Bundesrechts richtet sich das
+2 Unter Vorbehalt der Bestimmungen des Bundesrechts richtet sich das
 Verfahren nach dem Gesetz über die Verwaltungsrechtspflege.
-
-2
-
 Art. 18
 …
 Art. 19
@@ -217,24 +214,19 @@ und Hinterbliebene, abgeändert und ergänzt durch das Gesetz vom
 
 Ergänzungsleistungen zur AHV/IV – G
 
-Art. 22
-
 841.3.1
 
+Art. 22
 Übergangsbestimmung
-
 1 Bis zum 31. Dezember 2015 übernimmt der Staat 100 % des Beitrages
-
 nach Artikel 14 Bst. b.
 2 In dieser Zeit wird der Artikel 15 nicht angewendet.
 
 Art. 23
-
 Inkrafttreten
-
 Dieses Gesetz tritt am 1. Januar 1966 in Kraft. Der Staatsrat ist mit seiner
 Ausführung beauftragt.
-⎯⎯⎯⎯⎯⎯⎯
+
 
 Genehmigung
 Dieses Gesetz ist vom Bundesrat am 27.12.1965 genehmigt worden.
