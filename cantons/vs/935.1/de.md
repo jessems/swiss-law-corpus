@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.1"
 title: "Gesetz über den Tourismus"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/98344/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/98347/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19274"
 format: "pdf"
 ---
@@ -71,11 +71,12 @@ Aufgaben des Dachverbandes des Tourismus
 -2Der Dachverband des Tourismus hat namentlich die Aufgaben:
 a) sich an den Arbeiten zur Festlegung der kantonalen Tourismuspolitik zu
 beteiligen;
-b) die Interessen des kantonalen Tourismus zu vertreten und zu verteidigen;
-c) die Werbung für den kantonalen Tourismus sicherzustellen;
-d) die Entwicklung des Tourismusmarktes zu analysieren;
-e) mit den anderen Wirtschaftszweigen an der Förderung der Walliser
-Wirtschaft mitzuarbeiten;
+b) die Interessen
+des kantonalen Tourismus zu vertreten und zu verteidigen;
+c) aufgehoben;2
+d) die Entwicklung
+des Tourismusmarktes zu analysieren;
+e) aufgehoben2
 f) die notwendige Koordination mit den nationalen und internationalen
 Tourismusorganisationen sicherzustellen.
 2
@@ -118,22 +119,25 @@ der Leistungsfähigkeit, der Rationalisierung der Verwaltungsarbeiten, der
 Optimierung des Mitteleinsatzes und der Harmonisierung der Werbung
 geschaffenen Organisationen erfüllen die ihnen in diesem Sinne übertragenen
 Aufgaben.
-
-935.1
--3Art. 9
+Art. 9
 Aufgaben der Regionen
 Die Regionen erfüllen die Aufgaben, die ihnen von den Gemeinden für die
 Entwicklung des Tourismus in der Region übertragen wurden und
-koordinieren
+
+935.1
+-3koordinieren
 namentlich
 die
 Verwirklichung
-der
-in
-ihren
 Entwicklungsprogrammen enthaltenen Projekte.
 
 3. Kapitel:
+
+der
+
+in
+
+ihren
 
 Organisationen von allgemeinem Interesse
 
@@ -148,19 +152,28 @@ Die Homologierung seiner Statuten durch den Staatsrat verleiht dem
 Dachverband ein öffentliches Interesse. Die Anforderungen für diese
 Anerkennung werden auf dem Verordnungswege festgelegt.
 3
-Der Staat ist von Rechts wegen in seinen Organen vertreten.
-Art. 11
-Aufsicht
-Der Dachverband unterbreitet dem Staatsrat alljährlich seinen
-Kostenvoranschlag und seine Jahresrechnung zur Genehmigung und bringt
-ihm sein Tätigkeitsprogramm und seinen Jahresbericht zur Kenntnis.
+Aufgehoben2
+Art. 11 2
+
+Kompetenzübertragung
+
+1
+
+Der Staatsrat kann dem Dachverband zusätzlich zu den in Artikel 4
+vorgesehenen Aufgaben Vollzugsaufgaben des kantonalen Tourismusgesetzes
+übertragen.
+2
+Diese Aufgaben, die Modalitäten der Kompetenzdelegation sowie die
+Finanzierung werden in Form eines Leistungsvertrags festgelegt.
+Der Dachverband unterbreitet dem Staatsrat alljährlich einen
+Tätigkeitsbericht.
 Art. 12
 Einnahmequellen
-Die Einnahmen des Dachverbandes des Tourismus stammen aus:
-a) seinem Anteil an der Beherbergungs- oder Tourismusförderungstaxe;
+Die Einnahmen2 des Dachverbandes des Tourismus stammen aus:
+a) aufgehoben
 b) den Mitgliederbeiträgen;
-c) einem jährlichen Staatsbeitrag von mindestens einem Drittel der unter
-Buchstabe a) vorgesehenen Mittel, wenigstens aber 1 200 000 Franken;
+c) Beiträgen des Staates auf der Basis von Leistungsverträgen gemäss Artikel
+11 Absatz 2;2
 d) anderen, in seinen Statuten vorgesehenen Einnahmen.
 
 2. Verkehrsverein
@@ -183,10 +196,10 @@ Verkehrsvereinen vorbehalten.
 5
 Wo kein offiziell anerkannter Verkehrsverein besteht, können eine oder
 mehrere Gemeinden die Schaffung eines dem Gemeinderat unterstellten
-örtlichen Büros für Tourismus beantragen. Die Bestimmungen über die
 
 935.1
--4Verkehrsvereine sind sinngemäss anwendbar.
+-4örtlichen Büros für Tourismus beantragen. Die Bestimmungen über die
+Verkehrsvereine sind sinngemäss anwendbar.
 Art. 14
 Aufsicht
 1
@@ -241,11 +254,11 @@ Besuch sind. Angehörige sind Personen, die zur grosselterlichen Parantel
 gehören und deren Ehegatten;
 c) die Kinder unter sechs Jahren; zwischen sechs und sechzehn bezahlen sie
 die halbe Taxe;
-d) die Schüler, Lehrlinge und Studenten der vom Staat Wallis anerkannten
-und subventionierten Schulen während der Schulperiode;
 
 935.1
--5e) die Patienten und Insassen von Spitälern, Altersheimen, Pflegeheimen und
+-5d) die Schüler, Lehrlinge und Studenten der vom Staat Wallis anerkannten
+und subventionierten Schulen während der Schulperiode;
+e) die Patienten und Insassen von Spitälern, Altersheimen, Pflegeheimen und
 Fürsorgeanstalten die vom Staat Wallis bewilligt sind;
 f) die Angehörigen der Armee, des Zivilschutzes, der Feuerwehr sowie
 ähnlicher Dienste sofern sie im Dienst stehen.
@@ -337,8 +350,7 @@ verwendet.
 2
 Er dient der Finanzierung der Tourismuswerbung.
 3
-Er geht zu zwei Dritteln an den Dachverband des Tourismus und zu einem
-Drittel an den Verkehrsverein.
+Er geht vollständig an den betreffenden Verkehrsverein.2
 
 3. Tourismusförderungstaxe
 Art. 27
@@ -374,11 +386,8 @@ Art. 30
 Verwendung
 Der Ertrag aus der Tourismusförderungstaxe ist im Interesse der
 Unterworfenen zu verwenden.
-Art. 31
-Beteiligung
-Wo die Tourismusförderungstaxe eingeführt ist, überweist die Gemeinde oder
-gegebenenfalls der Verkehrsverein, dem Dachverband einen Betrag, der 2/3
-des rechnerischen Ertrages der Beherbergungstaxe entspricht.
+Art. 31 2
+Aufgehoben
 
 4. Öffentliche Beihilfen
 Art. 32
@@ -423,17 +432,17 @@ Aus- und Weiterbildung
 Der Staat bestimmt, in Zusammenarbeit mit den interessierten Kreisen, die
 Grund- und Weiterbildung in den Berufen die mit dem Tourismus in
 Beziehung stehen.
+2
+Bei Bedarf unterstützt und koordiniert er durch öffentliche Schulen und
+Kurse die diesbezüglichen Vorhaben.
 
 935.1
--8Bei Bedarf unterstützt und koordiniert er durch öffentliche Schulen und
-Kurse die diesbezüglichen Vorhaben.
-3
-Er erleichtert den Zugang zu diesen Berufen indem er
+-8Er erleichtert den Zugang zu diesen Berufen indem er
 Übertrittsmöglichkeiten von einem Bildungsweg in einen anderen schafft.
 4
 Er ist dafür besorgt, dass die Tourismuswirtschaft bereits in die Programme
 der obligatorischen Schule eingebaut wird.
-2
+3
 
 Art. 35
 Zusammenarbeit und Anerkennung von Titeln
@@ -559,18 +568,23 @@ Zeitpunkt des Inkrafttretens.
 Der Präsident des Grossen Rates: Jean-René Fournier
 Die Schriftführer: Herbert Marty, Florian Boisset
 Titel und Änderungen
-G über den Tourismus vom 9. Februar 1996
 1
-Änderung vom 11. Oktober 2007: a.: Art. 36
-bis 39
-a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
+
+Änderung vom 11.10.2007
+Fassung gemäss Ziff. II/2 des Gesetzes über
+die Schaffung der Walliser Gesellschaft zur
+Standortpromotion vom 14.06.2012
+2
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
 GS/VS 1996, 135
 Abl. Nr. 45/2007
+Abl. Nr. 26 und
+51/2012
 
 Inkrafftreten
 1.11.1996
-1.5.2008
+1.05.2008
+1.01.2013
