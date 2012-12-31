@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/59355/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/59357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 777
 Verordnung
 zum Gesetz über die Verkehrsabgaben
 und den Vollzug des eidgenössischen Strassenverkehrsrechtes (Strassenverkehrsverordnung)
-vom 9. Dezember 1986* (Stand 1. Januar 2010)
+vom 9. Dezember 1986* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben
@@ -25,14 +25,15 @@ I. Allgemeine Bestimmungen
 § 15
 
 Grundsätzliche Zuständigkeit
+
+1
+
 Das Strassenverkehrsamt vollzieht das Strassenverkehrsrecht und das Gesetz über die
 Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom
 15. März 1994, wenn nichts anderes vorgesehen ist.
-1
-
 2
 
-Die Dienststelle Verkehr und Infrastruktur 6 vollzieht die Strassensignalisationsverordnung vom 5. September 19797. Besondere Regelungen bleiben vorbehalten.
+Die Dienststelle Verkehr und Infrastruktur 6 vollzieht die Strassensignalisationsverordnung vom 5. September 1979 7. Besondere Regelungen bleiben vorbehalten.
 
 * G 1986 262. Fassung des Titels gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar
 2000 (G 1999 338).
@@ -54,24 +55,31 @@ Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000
 Nr. 777
 
 3
+
 Die Luzerner Polizei 8 ist die zuständige Behörde für die Bewilligung von sportlichen
 Veranstaltungen nach Artikel 52 des eidgenössischen Strassenverkehrsgesetzes vom 19.
 Dezember 1958 9. 10
 
-§ 211
+§ 2 11
 
 Aufsicht
+
 Das zuständige Departement übt die Aufsicht aus. Es kann Weisungen erlassen.
 
 §3
+
 Automatisierte Verfügungen
+
 Automatisierte Verkehrssteuer-, Abgaben- und Gebührenverfügungen erfordern keine
 Unterschrift.
 
 II. Verkehrssteuern
-§ 412
+§ 4 12
 
 Steueransätze für besondere Fahrzeugarten
+
+1
+
 Die jährlichen Verkehrssteuern betragen für:
 a. Leichtmotorfahrzeuge, Kleinmotorräder, landw. Motorfahrzeuge
 b. Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung
@@ -80,7 +88,6 @@ c. Arbeitsanhänger, landwirtschaftliche Anhänger sowie Anhänger
 an Motorrädern, Kleinmotorrädern, Leicht-, Klein- und
 dreirädrigen Motorfahrzeugen
 d. Motorfahrräder
-1
 
 Fr. 50.– 13
 Fr. 50.–
@@ -128,12 +135,11 @@ Nr. 777
 3
 Für Fahrräder und Motorfahrräder mit elektrischem Antrieb wird keine Steuer erhoben. 17
 
-§ 4a18
+§ 4a 18
 
 Reduzierte Steuer
 Die Verkehrssteuer nach § 13 des Gesetzes beträgt für Fahrzeuge mit Elektro-, Gas-,
 Wasserstoff-, Brennstoffzellen- oder Hybridantrieb 20 Prozent des tiefsten Steueransatzes der entsprechenden Fahrzeugart.
-
 1
 
 2
@@ -141,7 +147,7 @@ Wasserstoff-, Brennstoffzellen- oder Hybridantrieb 20 Prozent des tiefsten Steue
 Fahrzeughalter, welche die Steuervergünstigung beanspruchen, haben nachzuweisen,
 dass die Voraussetzungen erfüllt sind.
 
-§ 4b19
+§ 4b 19
 
 Wechselschilder
 Die jährliche Verkehrssteuer für Wechselschilder beträgt für
@@ -178,12 +184,12 @@ Fr. 15.–
 Für Fahrzeuge, die mit Tagesausweisen bei volkstümlichen Veranstaltungen eingesetzt
 werden, wird keine Steuer erhoben.
 
-§ 4d21
+§ 4d 21
 
 16
+
 Gemäss Änderung vom 19. Dezember 1995, in Kraft seit dem 1. Januar 1996 (G 1995 544), wurden
 die Unterabsätze a und c neu gefasst und Absatz 2 eingefügt.
-17
 Eingefügt durch Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
 18
 Fassung gemäss Änderung vom 21. Juni 2002, in Kraft seit dem 1. Januar 2003 (G 2002 177).
@@ -193,6 +199,7 @@ Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994
 Eingefügt durch Änderung vom 9. August 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 175).
 21
 Aufgehoben durch Änderung vom 21. Februar 2003, in Kraft seit dem 1. April 2003 (G 2003 25)
+17
 
 4
 
@@ -201,6 +208,9 @@ Nr. 777
 § 4e 22
 
 Abgabe für Sonderbewilligungen
+
+1
+
 Die jährliche Abgabe für Dauerbewilligungen beträgt für
 a. Ausnahmefahrzeuge und Ausnahmetransporte mit
 Gewichtsüberschreitung
@@ -211,7 +221,6 @@ Gewichtsüberschreitung
 b. Ausnahmefahrzeuge und Ausnahmetransporte mit
 Massüberschreitung (Breite, Länge, Höhe)
 c. Ausnahmen vom Sonntags- und Nachtfahrverbot
-1
 
 Fr. 120.–
 Fr. 240.–
@@ -221,13 +230,10 @@ Fr. 120.–
 Fr. 120.–
 
 2
-
 Keine Abgabe wird erhoben für landwirtschaftliche Fahrzeuge, Fahrzeuge im werkinternen Verkehr und Raupenfahrzeuge.
-
 3
 
 Die Abgabe wird ab Beginn des Monats berechnet, in dem die Bewilligung erteilt wurde.
-
 4
 Bei vorzeitiger definitiver Rückgabe der Dauerbewilligung werden über den laufenden
 Monat hinaus bezahlte Abgaben zurückerstattet.
@@ -235,13 +241,14 @@ Monat hinaus bezahlte Abgaben zurückerstattet.
 
 Bei Fahrzeugwechsel werden bereits bezahlte Abgaben angerechnet.
 
-§ 4f23
+§ 4f 23
 
 Steuerzuschlag
+
 Der Steuerzuschlag nach § 14 des Gesetzes wird für leichte Motorwagen auf 30 Prozent
 festgelegt.
 
-§ 524
+§ 5 24
 
 Steuererlass oder Steuerermässigung
 Anspruch auf Erlass oder Ermässigung der Verkehrssteuer nach § 6 Absatz 1a und b
@@ -264,39 +271,41 @@ Nr. 777
 
 5
 
-III. Bezug der Steuern, Abgaben und Gebühren25
-§ 626
+III. Bezug der Steuern, Abgaben und Gebühren 25
+§ 6 26
 
 Beginn und Ende der Steuerpflicht
-Die Steuerpflicht beginnt am Tag der amtlichen Zulassung des Fahrzeugs oder in dem
-Zeitpunkt, in dem ein Fahrzeug mit luzernischen Kontrollschildern hätte versehen werden müssen. Sie endet mit dem Tag, an dem der Halter die Kontrollschilder zurückgibt.
+
 1
 
+Die Steuerpflicht beginnt am Tag der amtlichen Zulassung des Fahrzeugs oder in dem
+Zeitpunkt, in dem ein Fahrzeug mit luzernischen Kontrollschildern hätte versehen werden müssen. Sie endet mit dem Tag, an dem der Halter die Kontrollschilder zurückgibt.
 2
 
 Die Verkehrssteuer ist ungeachtet des Zeitpunkts der Rückgabe der Kontrollschilder
 für mindestens 15 Tage zu entrichten.
 
-§ 727
+§ 7 27
 
 Steuerberechnung
-Die Steuer wird nach den im nationalen Fahrzeugausweis eingetragenen Angaben berechnet.
+
 1
 
+Die Steuer wird nach den im nationalen Fahrzeugausweis eingetragenen Angaben berechnet.
 2
 
 1000 cm3 Hubraum entsprechen 5,093 Steuer-PS. Bei Fahrzeugen mit Elektro- oder
 Solarantrieb entspricht die angegebene Dauerleistung des Motors in Kilowatt der Anzahl
 Steuer-PS.
 
-§ 828
+§ 8 28
 
 Bezug
-Das Strassenverkehrsamt stellt für die Bezahlung der Abgaben Rechnung und legt die
-Zahlungsfristen fest. In Härtefällen kann die Frist auf Gesuch hin erstreckt werden. 29
 
 1
 
+Das Strassenverkehrsamt stellt für die Bezahlung der Abgaben Rechnung und legt die
+Zahlungsfristen fest. In Härtefällen kann die Frist auf Gesuch hin erstreckt werden. 29
 2
 
 Die abgabepflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung unentgeltlich einen beschwerdefähigen Entscheid verlangen.
@@ -309,12 +318,14 @@ Die abgabepflichtige Person kann innert zehn Tagen seit Zustellung der Rechnung 
 
 Die Beträge werden auf ganze Franken berechnet, wobei Bruchteile bis 49 Rappen abgerundet und Bruchteile ab 50 Rappen aufgerundet werden.
 
-§ 8a31
+§ 8a 31
 
 Barzahlung
+
+1
+
 Tagesausweise und Fahrzeugausweise bei provisorischer Immatrikulation von Fahrzeugen werden nur gegen Barzahlung der für die Gültigkeitsdauer geschuldeten Steuern
 und Abgaben erteilt.
-1
 
 25
 
@@ -338,44 +349,48 @@ Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 20
 Nr. 777
 
 2
+
 Das Strassenverkehrsamt kann von der abgabepflichtigen Person in weiteren begründeten Fällen (wie ausserkantonaler Wohnsitz, Zahlungsrückstände, Minderjährigkeit) Barzahlung verlangen.
 
-§ 932
+§ 9 32
 
 Zahlungsverzug
-Bei Nichteinhaltung der Zahlungsfrist wird die abgabepflichtige Person gemahnt. Nach
-erfolgloser Mahnung erlässt das Strassenverkehrsamt eine Zahlungsverfügung; die Bearbeitungsgebühr beträgt Fr. 30.–.
+
 1
 
+Bei Nichteinhaltung der Zahlungsfrist wird die abgabepflichtige Person gemahnt. Nach
+erfolgloser Mahnung erlässt das Strassenverkehrsamt eine Zahlungsverfügung; die Bearbeitungsgebühr beträgt Fr. 30.–.
 2
 Wird die Abgabe nach Zustellung der Zahlungsverfügung nicht entrichtet, werden der
 Fahrzeugausweis und die Kontrollschilder verweigert oder entzogen.
 
-§ 1033
+§ 10 33
 
 Rückerstattung und Gutschrift
+
+1
+
 Werden die Kontrollschilder hinterlegt, werden dem Halter die bezahlten und nicht
 verfallenen Verkehrssteuern mit einer Anzeige gutgeschrieben oder zurückerstattet. Gutschriften sind auf Verlangen auszuzahlen.
-1
 
 2
 
 Gutschriften werden bei einer Mutation verrechnet. Sie werden nicht verzinst.
 
-§ 1134
+§ 11 34
 
 Kleinbeträge
 Forderungen von weniger als 5 Franken werden nicht in Rechnung gestellt. Kundenguthaben von weniger als 5 Franken (nach Abzug der Zustellspesen) werden nicht zurückerstattet.
 
-§ 1235
+§ 12 35
 
 Verjährung
-Die Forderungen verjähren fünf Jahre nach Ablauf des Kalenderjahrs, in dem sie fällig
-geworden sind.
+
 1
 
+Die Forderungen verjähren fünf Jahre nach Ablauf des Kalenderjahrs, in dem sie fällig
+geworden sind.
 2
-
 Irrtümlich bezahlte Verkehrssteuern, Abgaben und Gebühren kann der Pflichtige innert
 fünf Jahren zurückfordern.
 
@@ -394,21 +409,22 @@ Nr. 777
 7
 
 IV. Medizinische und psychologische
-Untersuchungen36
-§ 1337
+Untersuchungen 36
+§ 13 37
 
 Zuständige Personen und Stellen
-Das Strassenverkehrsamt ernennt die Ärztinnen und Ärzte, die vertrauensärztliche Untersuchungen von Fahrzeugführerinnen und -führern vornehmen dürfen.
 
 1
 
+Das Strassenverkehrsamt ernennt die Ärztinnen und Ärzte, die vertrauensärztliche Untersuchungen von Fahrzeugführerinnen und -führern vornehmen dürfen.
 2
 
 Es bezeichnet die Stellen, die verkehrsmedizinische und verkehrspsychologische Eignungsuntersuchungen vornehmen dürfen.
 
-§ 1438
+§ 14 38
 
 Voraussetzungen
+
 Zu Vertrauensärztinnen oder -ärzten können Personen ernannt werden, die mindestens
 folgende Voraussetzungen erfüllen:
 a. Facharzttitel für Allgemeinmedizin oder Innere Medizin,
@@ -416,17 +432,18 @@ b. mehrjährige Berufserfahrung als Facharzt oder Fachärztin in der Allgemeinme
 oder der Inneren Medizin,
 c. Berufsausübungsbewilligung für den Kanton Luzern als Arzt oder Ärztin.
 
-§ 14a39
+§ 14a 39
 
 Bewerbungsverfahren
 Wer sich als Vertrauensarzt oder -ärztin bewirbt, hat dem Strassenverkehrsamt ein
 schriftliches Gesuch mit Nachweisen über die Ausbildung, die bisherigen medizinischen
 Tätigkeiten und die Berufsausübungsbewilligung einzureichen.
 
-§ 14b40
+§ 14b 40
 1
 
 Ernennung
+
 Die Ernennung zum Vertrauensarzt oder zur Vertrauensärztin erfolgt durch Verfügung.
 
 2
@@ -458,14 +475,19 @@ Nr. 777
 
 V. Verkehrsunterricht
 § 15
+
 Anordnung der Teilnahme
+
 Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, die Teilnahme am Verkehrsunterricht anordnen.
+
 § 16
+
 Durchführung
+
 Das Strassenverkehrsamt organisiert den Verkehrsunterricht. Es zieht Fachleute bei.
 
-VI. Kontrollschilder41
-§ 16a42
+VI. Kontrollschilder 41
+§ 16a 42
 
 Ausgabe
 Kontrollschilder dürfen nur vom Strassenverkehrsamt bezogen werden. Sie werden
@@ -477,10 +499,12 @@ Schilder.
 Unleserliche oder verbogene Kontrollschilder werden auf Kosten des Fahrzeughalters
 ersetzt.
 
-§ 16b43
+§ 16b 43
 
 Hinterlegung
-Werden Kontrollschilder hinterlegt, bleiben sie für zwei Jahre auf den Namen des Halters reserviert, sofern nicht unwiderruflich darauf verzichtet wird.
+
+Werden Kontrollschilder hinterlegt, bleiben sie für mindestens ein Jahr auf den Namen
+des Halters reserviert.
 
 § 16c 44
 1
@@ -498,7 +522,7 @@ c. bei Übernahme von Geschäftsfahrzeugen infolge Kauf, Umstrukturierung, Namen
 
 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 539).
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 373).
 44
 Eingefügt durch Änderung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001 (G 2000 408).
 45
@@ -512,40 +536,42 @@ Nr. 777
 
 d. bei Firmengründungen, wenn der Gründer sein privates Fahrzeug in die Firma einbringt und diese im Handelsregister eingetragen ist.
 
-VII. Strassensignalisation46
+VII. Strassensignalisation 46
 1. Zuständigkeit 47
-§ 1748
+§ 17 48
 
 Dienststelle Verkehr und Infrastruktur
-Die Dienststelle Verkehr und Infrastruktur ist auf den öffentlichen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten.
+
 1
 
+Die Dienststelle Verkehr und Infrastruktur ist auf den öffentlichen Strassen für Verkehrsanordnungen zuständig. Besondere Regelungen bleiben vorbehalten.
 2
 
 Die Änderung der allgemeinen Höchstgeschwindigkeiten auf Nationalstrassen ist Sache des Regierungsrates.
 
-§ 1849
+§ 18 49
 
 Gemeinden
+
 Die Gemeinden sind ausser auf Nationalstrassen 50 und Kantonsstrassen 51 sowie in deren
 Verknüpfungsbereich mit anderen Strassen für Verkehrsanordnungen zuständig, sofern
 ihnen der Regierungsrat auf Gesuch hin die Kompetenz dazu erteilt hat.
 
-§ 1952
+§ 19 52
 
 Polizei
+
+1
+
 Die Polizei trifft Verkehrsanordnungen zur sofortigen Abwendung von Gefahren im
 Strassenverkehr, zur kurzfristigen Bekämpfung von hohen Luftschadstoffbelastungen
 infolge austauscharmer Wetterlagen sowie bei Veranstaltungen wie Umzügen, Märkten
 und Sportanlässen. 53
-1
-
 2
 
 Sollen solche Anordnungen länger als acht Tage gelten, sind sie von der zuständigen
 Behörde zu genehmigen.
 3
-
 Die Polizei ist für die Verkehrsinformation zuständig und überwacht die Baustellensignalisation. 54
 
 46
@@ -573,15 +599,15 @@ Fassung gemäss Änderung vom 4. April 2006, in Kraft seit dem 1. Mai 2006 (G 20
 
 Nr. 777
 
-§§ 20–2255
+§§ 20–22 55
 
 2. Verfahren 56
-§ 2357
+§ 23 57
 
 Veranstaltungen
 Bei Veranstaltungen, die einen Einsatz von mehr als sieben Personaleinsatztagen vorsehen, haben die Veranstalter zuhanden der Polizei ein Verkehrskonzept zu erstellen.
 
-§ 23a58
+§ 23a 58
 
 Bauunternehmen
 Bauunternehmen müssen Arbeiten, die sich auf den Strassenverkehr auswirken, mindestens zehn Tage vor deren Beginn der für die Signalisation zuständigen Behörde melden. Diese trifft die erforderlichen Anordnungen.
@@ -591,24 +617,26 @@ Bauunternehmen müssen Arbeiten, die sich auf den Strassenverkehr auswirken, min
 Die Meldepflicht entfällt für Baustellen, die mit Gefahrensignalen, Abschrankungen
 oder Drehkellen genügend gesichert werden können.
 
-§ 23b59
+§ 23b 59
 
 Meldepflicht
 Die Gemeinden melden Verkehrsanordnungen über Fahrverbote, Mass- und Gewichtsbeschränkungen sowie Änderungen von Höchstgeschwindigkeiten mindestens 20 Tage
 vor deren Veröffentlichung der Dienststelle Verkehr und Infrastruktur und stellen ihr die
 erforderlichen Unterlagen zu.
 
-§ 2460
+§ 24 60
 
 Veröffentlichung
+
 Verkehrsanordnungen nach Artikel 107 Absatz 1 der Strassensignalisationsverordnung
 sind im Kantonsblatt zu veröffentlichen.
 
-§ 2561
+§ 25 61
 
 55
-Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999
-338).
+
+Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000
+(G 1999 338).
 56
 Eingefügt durch Änderung vom 27. November 1987, in Kraft seit dem 1. Januar 1988 (G 1987 300).
 57
@@ -620,34 +648,35 @@ Eingefügt durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 200
 60
 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
 61
-Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999
-338).
+Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000
+(G 1999 338).
 
 Nr. 777
 
+§ 26 62
+
 11
-
-§ 2662
-
 Einsprachen
+
 Über Einsprachen nach Artikel 106 Absatz 1 der Strassensignalisationsverordnung entscheidet die Behörde, die für die Anordnung der Signale und Markierungen zuständig
 ist.
 
-§ 26a63
+§ 26a 63
 
 Beschwerden
-Verkehrsanordnungen und Einspracheentscheide können beim Verwaltungsgericht angefochten werden. 64
 
 1
 
+Verkehrsanordnungen und Einspracheentscheide können beim Verwaltungsgericht angefochten werden. 64
 2
 
 Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der
 Gemeinden anzufechten.
 
-§ 26b65
+§ 26b 65
 
 Verzeichnis
+
 Die Behörden führen über ihre Verkehrsanordnungen ein Verzeichnis.
 
 § 26c 66
@@ -656,21 +685,19 @@ Ausführung von Verkehrsanordnungen
 Bei National- und Kantonsstrassen führt die Dienststelle Verkehr und Infrastruktur, bei
 den übrigen Strassen die Gemeinde die Verkehrsanordnungen aus.
 
-§ 26d67
+§ 26d 67
 
 Gebühren
 Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeitund Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
-
 1
 
 2
-
-Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 198268 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
+Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 68 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
 3
 
 Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege 69 zur Anwendung gelangt.
 
-§ 2770
+§ 27 70
 62
 
 Fassung gemäss Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999 338).
@@ -695,25 +722,25 @@ Nr. 777
 
 VIII. Arbeits- und Ruhezeit der berufsmässigen
 Motorfahrzeugführer und -führerinnen 71
-§ 27a72
+§ 27a 72
 1
-
 Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeitsund Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni
-199573 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 198174 (ARV 2).
+1995 73 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981 74 (ARV 2).
 2
 
 Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
 
 IX. Schlussbestimmungen
-§ 2875
+§ 28 75
 
 Aufhebung bisherigen Rechts
 Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des
-eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 198376 wird aufgehoben.
+eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983 76 wird aufgehoben.
 
-§ 2977
+§ 29 77
 
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 9. Dezember 1986
@@ -721,8 +748,8 @@ Im Namen des Regierungsrates
 Der Schultheiss: Muff
 Der Staatsschreiber: Schwegler
 70
-Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000 (G 1999
-338).
+Aufgehoben durch Änderung vom 7. Dezember 1999, in Kraft seit dem 1. Januar 2000
+(G 1999 338).
 71
 Eingefügt durch Änderung vom 5. Februar 1999, in Kraft seit dem 1. März 1999 (G 1999 17).
 72
