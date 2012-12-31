@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/822"
 title: "Ordinanza del 23 novembre 2011 concernente i contributi all'esportazione di prodotti agricoli trasformati (Ordinanza sui contributi all'esportazione)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di prodotti agricoli trasformati
 632.111.723
 
 (Ordinanza sui contributi all’esportazione)
-del 23 novembre 2011 (Stato 1° gennaio 2012)
+del 23 novembre 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 10 della legge federale del 13 dicembre 19741 su l’importazione e
@@ -81,11 +81,12 @@ Tariffa doganale svizzera
 2 Per i prodotti di uova delle voci 0408.1110/1190, 0408.1910/1990, 0408.9110/9190
 
 e 0408.9910/9990 il Dipartimento federale delle finanze (DFF) può, d’intesa con il
-Dipartimento federale dell’economia (DFE), concedere contributi all’esportazione.
+Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) 3 ,
+concedere contributi all’esportazione.
 3 Per gli zuccheri e le melasse delle voci 1701, 1702 e 1703 (eccettuati zuccheri,
 
 sciroppi e melasse, aromatizzati o colorati, fruttosio e maltosio chimicamente puri
-nonché zucchero di canna greggio) il DFF può, d’intesa con il DFE, concedere
+nonché zucchero di canna greggio) il DFF può, d’intesa con il DEFR, concedere
 contributi all’esportazione. Non sono concessi contributi per le esportazioni di questi
 prodotti di base verso Stati membri dell’UE.
 Art. 2
@@ -97,7 +98,7 @@ Condizioni
 colo 1:
 a.
 
-sono esportati sotto forma di prodotti alimentari dei capitoli 15–22 della tariffa doganale3; e
+sono esportati sotto forma di prodotti alimentari dei capitoli 15–22 della tariffa doganale4; e
 
 b.
 
@@ -123,7 +124,7 @@ Art. 3
 
 Ripartizione in categorie di prodotti di base
 
-Il DFF può, d’intesa con il DFE, ripartire i mezzi a disposizione per i contributi
+Il DFF può, d’intesa con il DEFR, ripartire i mezzi a disposizione per i contributi
 all’esportazione tra le categorie dei latticini di base, dei cereali di base e di altri
 prodotti di base.
 Art. 4
@@ -131,14 +132,19 @@ Art. 4
 Riduzioni dei contributi
 
 Per esportazioni a destinazione di determinati Paesi che offrono condizioni particolari
-atte ad agevolare l’importazione il DFF può, d’intesa con il DFE, fissare contributi
+atte ad agevolare l’importazione il DFF può, d’intesa con il DEFR, fissare contributi
 meno elevati per i rispettivi prodotti di base o rinunciare completamente alla concessione di contributi.
 
 3
 
+4
+
 2
 
-RS 632.10 Allegato
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con
+effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+RS 632.10, Allegato
 
 Ordinanza sui contributi all’esportazione
 
@@ -156,7 +162,7 @@ differenze tra i prezzi nazionali e quelli esteri dei prodotti di base.
 
 prezzi svizzeri dei prodotti di base e quelli dell’UE. Le aliquote dei contributi
 all’esportazione non devono superare le differenze di prezzo in conformità delle
-disposizioni contenute nella tabella III del Protocollo n. 2 del 22 luglio 19724 riguardante taluni prodotti agricoli trasformati.
+disposizioni contenute nella tabella III del Protocollo n. 2 del 22 luglio 19725 riguardante taluni prodotti agricoli trasformati.
 3 Per le esportazioni verso Stati non membri dell’UE, sono determinanti le differenze
 tra i prezzi svizzeri dei prodotti di base e quelli del mercato mondiale.
 4 Le aliquote dei contributi all’esportazione non devono superare le aliquote di dazio
@@ -167,17 +173,17 @@ Art. 6
 
 Calcolo delle aliquote dei contributi all’esportazione
 
-1 Il DFE rileva i prezzi rappresentativi dei prodotti di base per calcolare le aliquote dei
+1 Il DEFR rileva i prezzi rappresentativi dei prodotti di base per calcolare le aliquote
 
-contributi all’esportazione.
+dei contributi all’esportazione.
 2 L’aliquota dei contributi all’esportazione per i latticini di base è calcolata in fun-
 
 zione del tenore di grasso del latte e di proteine del latte. Per calcolare le aliquote dei
 contributi all’esportazione per il grasso del latte e le proteine del latte sono determinanti le differenze di prezzo dei prodotti di riferimento, ossia latte scremato in
-polvere, latte intero in polvere e burro. Il DFF stabilisce, d’intesa con il DFE, il
+polvere, latte intero in polvere e burro. Il DFF stabilisce, d’intesa con il DEFR, il
 metodo di calcolo dei contributi all’esportazione. Eventuali aiuti volti a promuovere
 lo smercio di latticini sul mercato interno sono detratti dalle aliquote calcolate.
-3 In deroga al capoverso 2 il DFF può, d’intesa con il DFE, calcolare per alcuni
+3 In deroga al capoverso 2 il DFF può, d’intesa con il DEFR, calcolare per alcuni
 
 latticini di base aliquote dei contributi all’esportazione che non si riferiscono al tenore
 di grasso dei componenti lattei, ma al tenore di grasso del prodotto di base.
@@ -192,7 +198,7 @@ all’esportazione è calcolata sulla base dell’aliquota di dazio per le uova 
 l’aliquota del contributo all’esportazione corrisponde all’aliquota di dazio applicabile
 all’importazione di tali prodotti di base.
 
-4
+5
 
 RS 0.632.401.2
 
@@ -211,7 +217,7 @@ Art. 7
 
 Determinazione delle aliquote dei contributi all’esportazione
 
-1 Il DFF stabilisce, d’intesa con il DFE, le aliquote dei contributi all’esportazione.
+1 Il DFF stabilisce, d’intesa con il DEFR, le aliquote dei contributi all’esportazione.
 2 Le aliquote dei contributi all’esportazione sono verificate regolarmente. Esse sono
 
 adeguate se variazioni di prezzo importanti lo rendono necessario.
@@ -468,8 +474,8 @@ Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 22 dicembre 20045 sui contributi all’esportazione è abrogata.
-5
+L’ordinanza del 22 dicembre 20046 sui contributi all’esportazione è abrogata.
+6
 
 [RU 2005 533, 2006 867 all. n. 1, 2007 1469 all. 4 n. 16]
 

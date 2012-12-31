@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/822"
 title: "Verordnung vom 23. November 2011 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten (Ausfuhrbeitragsverordnung)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/822/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-822-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ aus Landwirtschaftsprodukten
 632.111.723
 
 (Ausfuhrbeitragsverordnung)
-vom 23. November 2011 (Stand am 1. Januar 2012)
+vom 23. November 2011 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 10 des Bundesgesetzes vom 13. Dezember 19741
@@ -66,8 +66,6 @@ Keime von Weizen, Roggen und Mengkorn
 
 Eiprodukte der Zolltarif-Nummern 0408.1110/1190, 0408.1910/1990,
 0408.9110/9190 und 0408.9910/9990 kann das Eidgenössische Finanzdepartement
-(EFD) im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement
-(EVD) Ausfuhrbeiträge gewähren.
 
 AS 2011 5939
 1
@@ -81,11 +79,13 @@ SR 172.010
 
 Schweizerischer Zolltarif
 
+(EFD) im Einvernehmen mit dem Eidgenössische Departement für Wirtschaft,
+Bildung und Forschung (WBF)3 Ausfuhrbeiträge gewähren.
 3 Für Zucker und Melassen der Zolltarif-Nummern 1701, 1702 und 1703 (ausge-
 
 nommen Zucker, Sirupe und Melassen, aromatisiert oder gefärbt, Fructose und
 Maltose chemisch rein sowie Roh-Rohrzucker) kann das EFD im Einvernehmen mit
-dem EVD Ausfuhrbeiträge gewähren. Für Ausfuhren nach EU-Mitgliedstaaten
+dem WBF Ausfuhrbeiträge gewähren. Für Ausfuhren nach EU-Mitgliedstaaten
 werden für diese Grundstoffe keine Ausfuhrbeiträge gewährt.
 Art. 2
 
@@ -95,7 +95,7 @@ Voraussetzungen
 
 a.
 
-in Form von Nahrungsmitteln der Kapitel 15–22 des Zolltarifs3 ausgeführt
+in Form von Nahrungsmitteln der Kapitel 15–22 des Zolltarifs4 ausgeführt
 werden; und
 
 b.
@@ -123,13 +123,27 @@ Art. 3
 
 Aufteilung der finanziellen Mittel auf die Grundstoffkategorien
 
-Das EFD kann im Einvernehmen mit dem EVD die für die Ausfuhrbeiträge verfügbaren Mittel aufgrund des jeweiligen Mittelbedarfs im Vorjahr auf die Kategorien
+Das EFD kann im Einvernehmen mit dem WBF die für die Ausfuhrbeiträge verfügbaren Mittel aufgrund des jeweiligen Mittelbedarfs im Vorjahr auf die Kategorien
 «Milchgrundstoffe», «Getreidegrundstoffe» und «Andere» aufteilen.
 Art. 4
 
 Beitragsreduktionen
 
-Für die Ausfuhr nach Bestimmungsländern mit besonderen, die Einfuhr erleichternden Bedingungen kann das EFD im Einvernehmen mit dem EVD für die entsprechenden Grundstoffe tiefere Beiträge festlegen oder auf die Gewährung von Beiträgen ganz verzichten.
+Für die Ausfuhr nach Bestimmungsländern mit besonderen, die Einfuhr erleichternden Bedingungen kann das EFD im Einvernehmen mit dem WBF für die entsprechenden Grundstoffe tiefere Beiträge festlegen oder auf die Gewährung von Beiträgen ganz verzichten.
+
+3
+
+4
+
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+SR 632.10 Anhang
+
+Ausfuhrbeitragsverordnung
+
+632.111.723
 
 2. Abschnitt: Ausfuhrbeitragsansätze
 Art. 5
@@ -139,22 +153,11 @@ Grundsätze
 1 Die Ausfuhrbeiträge kompensieren im Rahmen der verfügbaren Mittel die Unter-
 
 schiede zwischen den inländischen und den ausländischen Grundstoffpreisen.
-
-3
-
-2
-
-SR 632.10 Anhang
-
-Ausfuhrbeitragsverordnung
-
-632.111.723
-
 2 Für
 
 Ausfuhren nach EU-Mitgliedstaaten sind die Unterschiede zwischen den
 inländischen und den EU-Grundstoffpreisen massgebend. Die Ausfuhrbeitragsansätze dürfen die Preisunterschiede gemäss den Bestimmungen in der Tabelle III des
-Protokolls Nr. 2 vom 22. Juli 19724 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse nicht überschreiten.
+Protokolls Nr. 2 vom 22. Juli 19725 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse nicht überschreiten.
 3 Für Ausfuhren nach anderen Ländern als EU-Mitgliedstaaten sind die Unterschiede
 
 zwischen den inländischen Preisen und den Weltmarktpreisen der Grundstoffe
@@ -169,19 +172,19 @@ Berechnung der Ausfuhrbeitragsansätze
 
 1 Das
 
-EVD erhebt die repräsentativen Grundstoffpreise für die Berechnung der
+WBF erhebt die repräsentativen Grundstoffpreise für die Berechnung der
 Ausfuhrbeitragsansätze.
 
 2 Für
 
 die Milchgrundstoffe wird der Ausfuhrbeitragsansatz bezogen auf die im
 Grundstoff enthaltene Menge der Milchbestandteile Milchfett und Milchprotein
-berechnet. Für die Berechnung der Ausfuhrbeitragsansätze für Milchfett und Milchprotein sind die Preisunterschiede der Referenzprodukte Magermilchpulver, Vollmilchpulver und Butter massgebend. Das EFD legt im Einvernehmen mit dem EVD
+berechnet. Für die Berechnung der Ausfuhrbeitragsansätze für Milchfett und Milchprotein sind die Preisunterschiede der Referenzprodukte Magermilchpulver, Vollmilchpulver und Butter massgebend. Das EFD legt im Einvernehmen mit dem WBF
 die Methode zur Berechnung der Ausfuhrbeiträge fest. Allfällige Beihilfen zur
 Förderung des Inlandabsatzes von Milchprodukten werden von den errechneten
 Beitragsansätzen abgezogen.
 
-3 Abweichend von Absatz 2 kann das EFD im Einvernehmen mit dem EVD für
+3 Abweichend von Absatz 2 kann das EFD im Einvernehmen mit dem WBF für
 
 einzelne Milchgrundstoffe Ausfuhrbeitragsansätze berechnen, die sich nicht auf die
 im Grundstoff enthaltenen Milchbestandteile, sondern auf die Unterschiede zwischen den inländischen und den ausländischen Preisen des entsprechenden Grundstoffes beziehen.
@@ -194,26 +197,27 @@ des Zollansatzes für Verarbeitungseier für die Nahrungsmittelindustrie ermitte
 6 Bei Zucker und Melassen nach Artikel 1 Absatz 3 entspricht der Ausfuhrbeitrags-
 
 ansatz dem bei der Einfuhr dieser Grundstoffe zu entrichtenden Zollansatz.
-7 Bei
 
-Keimen von Weizen, Roggen und Mengkorn der Zolltarif-Nummern
-ex 1104.3089 entspricht der Ausfuhrbeitragsansatz dem Zollansatz für Weizenkeime
-zur Teilentfettung für die menschliche Ernährung der Zolltarif-Nummer 1104.3089.
-
-4
+5
 
 SR 0.632.401.2
 
 3
 
 632.111.723
-Art. 7
 
 Schweizerischer Zolltarif
 
+7 Bei
+
+Keimen von Weizen, Roggen und Mengkorn der Zolltarif-Nummern
+ex 1104.3089 entspricht der Ausfuhrbeitragsansatz dem Zollansatz für Weizenkeime
+zur Teilentfettung für die menschliche Ernährung der Zolltarif-Nummer 1104.3089.
+Art. 7
+
 Festlegung der Ausfuhrbeitragsansätze
 
-1 Das EFD legt im Einvernehmen mit dem EVD die Ausfuhrbeitragsansätze fest.
+1 Das EFD legt im Einvernehmen mit dem WBF die Ausfuhrbeitragsansätze fest.
 2 Die Ausfuhrbeitragsansätze werden regelmässig überprüft. Sie werden geändert,
 
 wenn wesentliche Preisänderungen eine Anpassung notwendig machen.
@@ -268,7 +272,14 @@ die den reservierten Betrag ausgeschöpft haben.
 
 des Beitragsjahrs kein Gesuch um Ausfuhrbeiträge eingereicht wurde, können diese
 Beträge nach Absatz 5 verwendet werden.
+
+4
+
+Ausfuhrbeitragsverordnung
+
 Art. 10
+
+632.111.723
 
 Gewährung der Beiträge
 
@@ -276,12 +287,6 @@ Gewährung der Beiträge
 2 Ein Gesuch einreichen können die Hersteller der ausgeführten Verarbeitungser-
 
 zeugnisse.
-4
-
-Ausfuhrbeitragsverordnung
-
-632.111.723
-
 3 Das Gesuch ist auf dem amtlichen Formular mit den folgenden Dokumenten einzu-
 
 reichen:
@@ -356,14 +361,10 @@ Schweizerischer Zolltarif
 Ausfuhren nach EU-Mitgliedstaaten mit anschliessender
 Beförderung in ein Drittland
 
-1 Für
+1 Für Verarbeitungserzeugnisse, die nach EU-Mitgliedstaaten ausgeführt und an-
 
-Verarbeitungserzeugnisse, die nach EU-Mitgliedstaaten ausgeführt und
-anschliessend in ein Drittland befördert werden, ohne in den zollrechtlich freien
-Verkehr der EU gelangt zu sein, wird zusätzlich der Unterschied zwischen dem
-Beitrag für Ausfuhren nach EU-Mitgliedstaaten und dem Beitrag für Ausfuhren
-nach Drittländern gewährt.
-
+schliessend in ein Drittland befördert werden, ohne in den zollrechtlich freien Verkehr der EU gelangt zu sein, wird zusätzlich der Unterschied zwischen dem Beitrag
+für Ausfuhren nach EU-Mitgliedstaaten und dem Beitrag für Ausfuhren nach Drittländern gewährt.
 2 Gesuche um Ausfuhrbeiträge können innerhalb von sechs Monaten nach der Aus-
 
 fuhr aus der Schweiz eingereicht werden. Die Gesuchsteller müssen in geeigneter
@@ -460,14 +461,14 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Ausfuhrbeitragsverordnung vom 22. Dezember 20045 wird aufgehoben.
+Die Ausfuhrbeitragsverordnung vom 22. Dezember 20046 wird aufgehoben.
 Art. 22
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-5
+6
 
 [AS 2005 533, 2006 867 Anhang Ziff. 1, 2007 1469 Anhang 4 Ziff. 16]
 
