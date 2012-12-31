@@ -1,220 +1,157 @@
 ---
 jurisdiction: "SG"
 number: "331.538"
-title: "Regierungsbeschluss über die Prämienverbilligung 2012 für Personen im Kanton St.Gallen"
+title: "Regierungsbeschluss über die Prämienverbilligung 2013 für Personen im Kanton St.Gallen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/72812/de"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.538/versions/915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14408"
-format: "pdf"
+format: "lexwork"
 ---
 
 331.538
 
-Regierungsbeschluss
-über die Prämienverbilligung 2012 für Personen im Kanton
-St.Gallen
-vom 6. Dezember 2011 1
+Regierungsbeschluss<br>über die Prämienverbilligung 2013 für Personen im Kanton St.Gallen
+
+vom 04.12.2012 (Stand 01.01.2013)
+
 Die Regierung des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 19 der Verordnung zum Einführungsgesetz zur
-Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19952
-als Beschluss:
 
-I. Referenzprämien
-Prämienregionen
-a) Grundsatz
-Art. 1.
-1
-Für Prämienverbilligung werden regionale Referenzprämien nach Massgabe
-der vom Bundesamt für Gesundheit festgelegten Prämienregionen
-angewendet.
-b) Zugehörigkeit
-Art. 2.
-1 Die Zugehörigkeit zur Prämienregion richtet sich nach dem
-steuerrechtlichen Wohnsitz am 1. Januar des Jahres der Prämienverbilligung.
-2 Für Zuzügerinnen und Zuzüger aus dem Ausland sowie für erwerbstätige
-vorläufig aufgenommene Ausländerinnen und Ausländer (Ausweis F),
-erwerbstätige Asylsuchende (Ausweis N) und Kurzaufenthalterinnen und
-Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer
-ab einem Jahr richtet sich die Referenzprämie nach dem steuerrechtlichen
-Wohnsitz im Zeitpunkt der Antragstellung. Eine Änderung in der
-Zugehörigkeit zur Prämienregion wird im Folgejahr berücksichtigt.
-Höhe
-Art. 3.
-1
-Region 1 Region 2 Region 3
-Fr.
-Fr.
-Fr.
+gestützt auf Art. 19 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^1]
 
-a) für eine erwachsene Perseon
-b) für eine erwachsene Person bis zum vollendeten
-25. Altersjahr, wenn deren Versicherer eine Ermässigung
-nach Art. 61 Abs. 3 des Bundesgesetzes über die
-Krankenversicherung vom 18. März 19943gewährt
+als Beschluss:[^2]
 
-3534.3294.-
+# (1.) I. Referenzprämien
 
-3258.3005.-
+###### Art. 1 Prämienregionen a) Grundsatz
 
-3153.2873.-
+<sup>1</sup> Für die Prämienverbilligung werden regionale Referenzprämien nach Massgabe der vom Bundesamt für Gesundheit festgelegten Prämienregionen angewendet.
 
-c) für ein Kind
+###### Art. 2 b) Zugehörigkeit
 
-836.-
+<sup>1</sup> Die Zugehörigkeit zur Prämienregion richtet sich nach dem steuerrechtlichen Wohnsitz am 1. Januar des Jahres der Prämienverbilligung.
 
-761.-
+<sup>2</sup> Für Zuzügerinnen und Zuzüger aus dem Ausland sowie für erwerbstätige vorläufig aufgenommene Ausländerinnen und Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N) und Kurzaufenthalterinnen und Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer ab einem Jahr richtet sich die Referenzprämie nach dem steuerrechtlichen Wohnsitz im Zeitpunkt der Antragstellung. Eine Änderung in der Zugehörigkeit zur Prämienregion wird im Folgejahr berücksichtigt.
 
-744.-
+###### Art. 3 Höhe
 
-II. Belastungsgrenzen
-Massgebendes Einkommen
-Art. 4.
-1 Das massgebende Einkommen wird nach Art. 12 bis 14 der Verordnung
-zum Einführungsgesetz zur Bundesgesetzgebung über die
-Krankenversicherung vom 12. Dezember 19954 bestimmt.
-Höhe
-Art. 5.
-1 Die Belastungsgrenzen in Prozent betragen:
-massgebendes Einkommen
-(in Franken)
-(in Prozent)
+<sup>1</sup> Die regionalen Referenzprämien betragen:[^3]
 
-a) für Alleinstehende ohne Kinder
+- a) für eine erwachsene Person
+  -  Region 1: Fr. 3619.–
+  -  Region 2: Fr. 3358.–
+  -  Region 3: Fr. 3224.–
+- b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr
+  -  Region 1: Fr. 3402.–
+  -  Region 2: Fr. 3101.–
+  -  Region 3: Fr. 2987.–
+- c) für ein Kind
+  -  Region 1: Fr. 831.–
+  -  Region 2: Fr. 770.–
+  -  Region 3: Fr. 748.–
 
-b) für Verheiratete ohne Kinder
+# (2.) II. Belastungsgrenzen
 
-c) für Alleinstehende mit Kindern
+###### Art. 4 Massgebendes Einkommen
 
-bis 7 500.7 501.- bis 12 500.ab 12 501.bis 10 000.10 001.- bis 15 000.ab 15 001.bis 10 000.-
+<sup>1</sup> Das massgebende Einkommen wird nach Art. 12 bis 14 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^4] bestimmt.
 
-10,1
-12,1
-13,1
-10,1
-12,1
-13,1
-10,1
+###### Art. 5 Höhe
 
-d) für Verheiratete mit Kindern
+<sup>1</sup> Die Belastungsgrenzen in Prozent betragen:[^5]
 
-10 001.- bis 15 000.ab 15 001.bis 15 000.15 001.- bis 20 000.ab 20 001.-
+- a) für Alleinstehende ohne Kinder
+  -  massgebendes Einkommen bis Fr. 7 500.–: 11,3 Prozent
+  -  massgebendes Einkommen von Fr. 7 501.– bis Fr. 12 500.–: 13,3 Prozent
+  -  massgebendes Einkommen ab Fr. 12 501.–: 14,3 Prozent
+- b) für Verheiratete ohne Kinder
+  -  massgebendes Einkommen bis Fr. 10 000.–: 11,3 Prozent
+  -  massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 13,3 Prozent
+  -  massgebendes Einkommen ab Fr. 15 001.–: 14,3 Prozent
+- c) für Alleinstehende mit Kindern
+  -  massgebendes Einkommen bis Fr. 10 000.–: 11,3 Prozent
+  -  massgebendes Einkommen von Fr. 10 001.– bis Fr. 15 000.–: 13,3 Prozent
+  -  massgebendes Einkommen ab Fr. 15 001.–: 15,3 Prozent
+- d) für Verheiratete mit Kindern
+  -  massgebendes Einkommen bis Fr. 15 000.–: 11,3 Prozent
+  -  massgebendes Einkommen von Fr. 15 001.– bis Fr. 20 000.–: 13,3 Prozent
+  -  massgebendes Einkommen ab Fr. 20 001.–: 15,3 Prozent
 
-12,1
-14,1
-10,1
-12,1
-14,1
+# (3.) III. Obergrenze des Einkommens
 
-III. Obergrenze des Einkommens
-Betrag
-a) bei zivilrechtlichem Wohnsitz im Kanton
-Art. 6.
-1 Die massgebende Obergrenze des Reineinkommens zur Verbilligung der
-Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes über die
-Krankenversicherung vom 18. März 19945 beträgt bei Personen mit
-zivilrechtlichem Wohnsitz im Kanton:
-Fr.
+###### Art. 6 Betrag a) bei zivilrechtlichem Wohnsitz im Kanton
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+<sup>1</sup> Die massgebende Obergrenze des Reineinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1<sup>bis</sup> des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^6] beträgt bei Personen mit zivilrechtlichem Wohnsitz im Kanton:
 
-für Alleinstehende ohne Kinder
-für Alleinstehende mit einem Kind
-für Alleinstehende mit zwei Kindern
-für Alleinstehende mit drei Kindern
-für Alleinstehende mit vier Kindern
-für Alleinstehende mit fünf und mehr Kindern
-für Verheiratete ohne Kinder
-für Verheiratete mit einem Kind
-für Verheiratete mit zwei Kindern
-für Verheiratete mit drei Kindern
-für Verheiratete mit vier Kindern
-für Verheiratete mit fünf und mehr Kindern
+- a) für Alleinstehende ohne Kinder: Fr. 25 000.–
+- b) für Alleinstehende mit einem Kind: Fr. 45 000.–
+- c) für Alleinstehende mit zwei Kindern: Fr. 47 500.–
+- d) für Alleinstehende mit drei Kindern: Fr. 50 000.–
+- e) für Alleinstehende mit vier Kindern: Fr. 52 500.–
+- f) für Alleinstehende mit fünf und mehr Kindern: Fr. 55 000.–
+- g) für Verheiratete ohne Kinder: Fr. 35 000.–
+- h) für Verheiratete mit einem Kind: Fr. 70 000.–
+- i) für Verheiratete mit zwei Kindern: Fr. 72 500.–
+- j) für Verheiratete mit drei Kindern: Fr. 75 000.–
+- k) für Verheiratete mit vier Kindern: Fr. 77 500.–
+- l) für Verheiratete mit fünf und mehr Kindern: Fr. 80 000.–
 
-25 000.45 000.47 500.50 000.52 500.55 000.35 000.70 000.72 500.75 000.77 500.80 000.-
+<sup>2</sup> Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^7] werden sachgemäss angewendet.
 
-2 Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur
+###### Art. 7 b) bei Jahresaufenthalt
 
-Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19956
-werden sachgemäss angewendet.
+<sup>1</sup> Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994[^8] beträgt bei quellenbesteuerten Personen mit fremdenpolizeilicher Bewilligung zum Jahresaufenthalt im Kanton:
 
-b) bei Jahresaufenthalt
-Art. 7.
-1
-Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der
-Referenzprämien nach Art. 65 Abs. 1 des Bundesgesetzes über die
-Krankenversicherung vom 18. März 19947 beträgt bei quellenbesteuerten
-Personen mit fremdenpolizeilicher Bewilligung zum Jahresaufenthalt im
-Kanton:
-Fr.
+<sup>2</sup>
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+- a) für Alleinstehende ohne Kinder: Fr. 33 400.–
+- b) für Alleinstehende mit einem Kind: Fr. 60 000.–
+- c) für Alleinstehende mit zwei Kindern: Fr. 63 400.–
+- d) für Alleinstehende mit drei Kindern: Fr. 66 700.–
+- e) für Alleinstehende mit vier Kindern: Fr. 70 000.–
+- f) für Alleinstehende mit fünf und mehr Kindern: Fr. 73 400.–
+- g) für Verheiratete ohne Kinder: Fr. 46 700.–
+- h) für Verheiratete mit einem Kind: Fr. 93 400.–
+- i) für Verheiratete mit zwei Kindern: Fr. 96 700.–
+- j) für Verheiratete mit drei Kindern: Fr. 100 000.–
+- k) für Verheiratete mit vier Kindern: Fr. 103 400.–
+- l) für Verheiratete mit fünf und mehr Kindern: Fr. 106 700.–
 
-für Alleinstehende ohne Kinder
-für Alleinstehende mit einem Kind
-für Alleinstehende mit zwei Kindern
-für Alleinstehende mit drei Kindern
-für Alleinstehende mit vier Kindern
-für Alleinstehende mit fünf und mehr Kindern
-für Verheiratete ohne Kinder
-für Verheiratete mit einem Kind
-für Verheiratete mit zwei Kindern
-für Verheiratete mit drei Kindern
-für Verheiratete mit vier Kindern
-für Verheiratete mit fünf und mehr Kindern
+<sup>3</sup> Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 1995[^9] werden sachgemäss angewendet.
 
-33 400.60 000.63 400.66 700.70 000.73 400.46 700.93 400.96 700.100 000.103 400.106 700.-
+# (4.) IV. Schlussbestimmungen
 
-2 Art. 12 Abs. 3 und 4 der Verordnung zum Einführungsgesetz zur
+###### Art. 8 Aufhebung bisherigen Rechts
 
-Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19958
-werden sachgemäss angewendet.
+<sup>1</sup> Der Regierungsbeschluss über die Prämienverbilligung 2012 für Personen im Kanton St.Gallen vom 6. Dezember 2011[^10] wird aufgehoben.
 
-IV. Schlussbestimmungen
-Aufhebung bisherigen Rechts
-Art. 8.
-1 Der Regierungsbeschluss über die Prämienverbilligung 2011 für Personen
-im Kanton St.Gallen vom 7. Dezember 20109 wird aufgehoben.
-Vollzugsbeginn
-Art. 9.
-1
-Dieser Erlass wird ab 1. Januar 2012 angewendet.
-Die Präsidentin der Regierung:
-Karin Keller-Sutter
+###### Art. 9 Vollzugsbeginn
 
-Der Staatssekretär:
-Canisius Braun
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2013 angewendet.
 
-1 Im Amtsblatt veröffentlicht am 19. Dezember 2011, ABl 2011, 3538 ff.; in
-Vollzug ab 1. Januar2012.
-2 sGS 331.111.
-3 SR 832.10.
-4 sGS 331.111.
-5 SR 832.10.
-6 sGS 331.111.
-7 SR 832.10.
-8 sGS 331.111.
-9 nGS 46-11 (sGS 331.538).
+nGS 48–31
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 48–31 | 04.12.2012 | 01.01.2013 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 04.12.2012 | 01.01.2013 | Erlass | Grunderlass | 48–31 |
+
+[^1]: sGS 331.111.
+[^2]: Im Amtsblatt veröffentlicht am 17. Dezember 2012, ABl 2012, 3812 ff.; in Vollzug ab 1. Januar 2013.
+[^3]: Im ursprünglichen Erlasstext war die tabellarische Auflistung in Bst. a bis c nicht mit Aufzählungszeichen versehen. Die Ziffern wurden im September 2013 aus technischen Gründen hinzugefügt.
+[^4]: sGS 331.111.
+[^5]: Im ursprünglichen Erlasstext war die tabellarische Auflistung in Bst. a bis d nicht mit Aufzählungszeichen versehen. Die Ziffern wurden im September 2013 aus technischen Gründen hinzugefügt.
+[^6]: SR 832.10.
+[^7]: sGS 331.111.
+[^8]: SR 832.10.
+[^9]: sGS 331.111.
+[^10]: nGS 47–10
