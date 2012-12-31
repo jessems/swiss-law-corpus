@@ -4,8 +4,8 @@ sr: "921.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085"
 title: "Reglement vom 2. August 1994 über die praktisch-forstliche Ausbildung von Hochschulabsolventinnen oder Hochschulabsolventen im forstlichen Bereich"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20080101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Reglement
 über die praktisch-forstliche Ausbildung
 von Hochschulabsolventinnen oder Hochschulabsolventen
 im forstlichen Bereich1
-vom 2. August 1994 (Stand am 1. Januar 2008)
+vom 2. August 1994 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation, 2
+Kommunikation,2
 gestützt auf die Artikel 36 und 37 der Verordnung vom 30. November 19923
 über den Wald (Waldverordnung, WaV),
 verordnet:
@@ -47,28 +47,34 @@ a.
 mit der Tätigkeit im öffentlichen Forstdienst vertraut werden;
 
 abis.5 Einblick in andere Tätigkeiten im forstlichen Bereich gewinnen;
-b.
-
-zur Übernahme von Führungsfunktionen ausgebildet werden;
 
 AS 1994 2085
 1
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
 2
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
 3
 SR 921.01
 4
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
 5
-Eingefügt durch Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
+Eingefügt durch Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
 
 1
 
 921.211.1
-c.
 
 Forstwesen
+
+b.
+
+zur Übernahme von Führungsfunktionen ausgebildet werden;
+
+c.
 
 den Umgang mit Behörden, Waldbesitzerinnen und Waldbesitzern sowie der
 Bevölkerung lernen und ausüben können.
@@ -128,26 +134,28 @@ einen Bachelor-Abschluss in Umweltnaturwissenschaften mit Vertiefung
 Wald und Landschaft der ETH Zürich erworben sowie die im Rahmen des
 Masterstudiums Umweltnaturwissenschaften der ETH Zürich vorgeschriebene Berufspraxis (30 Kreditpunkte) erfolgreich absolviert hat;
 
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
+
+Praktisch-forstliche Ausbildung von Hochschulabsolventinnen oder
+Hochschulabsolventen im forstlichen Bereich. R des UVEK
+
 c.
+
+921.211.1
 
 90 Kreditpunkte (inkl. Berufspraxis von 30 Kreditpunkten) im Rahmen des
 Masterstudiums Umweltnaturwissenschaften mit Major in Wald- und Landschaftsmanagement an der ETH Zürich erworben hat.
-
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-
-Praktisch-forstliche Ausbildung von Hochschulabsolventinnen
-oder Hochschulabsolventen
-
-921.211.1
 
 2 Die entsprechenden Nachweise sind der Kommission spätestens einen Monat nach
 
 Beginn des Praktikums einzureichen.
 3 Die Gleichwertigkeitsanerkennung von ausländischen Diplomen erfolgt gestützt
 
-auf Artikel 5 der Fachhochschulverordnung vom 11. September 19968 für den Fachhochschulbereich durch das BBT und für den universitären Bereich durch die
-Schweizerische Rektorenkonferenz (CRUS).
+auf Artikel 5 der Fachhochschulverordnung vom 11. September 19968 für den Fachhochschulbereich durch das Staatssekretariat für Bildung, Forschung und Innovation9 und für den universitären Bereich durch die Schweizerische Rektorenkonferenz
+(CRUS).
 Art. 5
 
 Praktikumsorte
@@ -157,14 +165,14 @@ Praktikumsorte
 Schweiz zu absolvieren.
 2 Der zu absolvierende Wahlpflichtteil kann im forstlichen oder in einem forstver-
 
-wandten Bereich im In- oder Ausland absolviert werden. 9
+wandten Bereich im In- oder Ausland absolviert werden.10
 Art. 6
 
 Voranmeldung und definitive Anmeldung
 
 1 Die Voranmeldung hat spätestens sechs Monate vor Beginn des Praktikums an die
 
-Kommission zu erfolgen, worauf die Kommission den Lehrort für den obligatorischen Teil sowie ein Kommissionsmitglied als Expertin oder Experten zuteilt. 10
+Kommission zu erfolgen, worauf die Kommission den Lehrort für den obligatorischen Teil sowie ein Kommissionsmitglied als Expertin oder Experten zuteilt. 11
 2 Die definitive Anmeldung hat spätestens zwei Monate vor Beginn des Praktikums
 
 an die Kommission zu erfolgen. Gleichzeitig ist ihr die Praktikumsplanung einzureichen, welche einen Überblick über den zeitlichen, örtlichen und inhaltlichen Ablauf
@@ -177,26 +185,23 @@ Aufgaben der Praktikantinnen und Praktikanten
 
 a.
 
+8
+9
+
+10
+11
+
 nach der Zuteilung des Lehrortes des obligatorischen Praktikumsteils mit der
 Lehrkraft und der Expertin oder dem Experten Verbindung aufzunehmen,
 um den Beginn sowie den zeitlichen und den inhaltlichen Ablauf des Praktikums abzusprechen;
 
-b.11 den zeitlichen Ablauf sowie die detaillierten Ausbildungsprogramme für den
-obligatorischen Praktikumsteil und die einzelnen Blöcke des noch zu absolvierenden Wahlpflichtteils jeweils eine Woche nach Beginn der Expertin oder dem Experten einzureichen;
-c.
-
-8
-9
-10
-11
-
-der Expertin oder dem Experten jede wesentliche Änderung des zeitlichen
-oder inhaltlichen Ablaufs des Praktikums vorgängig zu melden;
-
 SR 414.711
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
 
 3
 
@@ -204,10 +209,17 @@ Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
 
 Forstwesen
 
-d.12 über den obligatorischen Praktikumsteil und die einzelnen Blöcke des noch
+b.12 den zeitlichen Ablauf sowie die detaillierten Ausbildungsprogramme für den
+obligatorischen Praktikumsteil und die einzelnen Blöcke des noch zu absolvierenden Wahlpflichtteils jeweils eine Woche nach Beginn der Expertin oder dem Experten einzureichen;
+c.
+
+der Expertin oder dem Experten jede wesentliche Änderung des zeitlichen
+oder inhaltlichen Ablaufs des Praktikums vorgängig zu melden;
+
+d.13 über den obligatorischen Praktikumsteil und die einzelnen Blöcke des noch
 zu absolvierenden Wahlpflichtteils je einen Schlussbericht zu verfassen und
 ihnen die ausgearbeiteten Projekte, Berichte und Abhandlungen über besondere Probleme beizulegen;
-e.13 die von den Lehrkräften visierten Schlussberichte und Beilagen spätestens
+e.14 die von den Lehrkräften visierten Schlussberichte und Beilagen spätestens
 drei Wochen nach Abschluss des obligatorischen Praktikumsteils und der
 einzelnen Blöcke des noch zu absolvierenden Wahlpflichtteils der Expertin
 oder dem Experten zuzustellen.
@@ -228,14 +240,38 @@ Kommission die ganze oder teilweise Wiederholung des obligatorischen Teils des
 Praktikums anordnen.
 3 Der Inhaberin oder dem Inhaber des Praktikumsausweises stellt die Kommission
 
-bei Vorlage des Zeugnisses über den erfolgreichen Abschluss eines Hochschulstudiums im forstlichen Bereich zusätzlich das Wählbarkeitszeugnis aus. 14
+bei Vorlage des Zeugnisses über den erfolgreichen Abschluss eines Hochschulstudiums im forstlichen Bereich zusätzlich das Wählbarkeitszeugnis aus. 15
 
 3. Abschnitt: Kommission
-Art. 915
+Art. 916
 
 Zusammensetzung
 
 1 Die Kommission setzt sich zusammen aus:
+
+12
+13
+14
+15
+16
+
+4
+
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
+
+Praktisch-forstliche Ausbildung von Hochschulabsolventinnen oder
+Hochschulabsolventen im forstlichen Bereich. R des UVEK
+
+921.211.1
 
 a.
 
@@ -252,24 +288,7 @@ mindestens einer Vertreterin oder einem Vertreter einer Hochschule im forstliche
 2 Die Vertreterin oder der Vertreter des Bundesamtes führt das Präsidium.
 3 Das Bundesamt führt das Sekretariat der Kommission.
 
-12
-13
-14
-15
-
-4
-
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-
-Praktisch-forstliche Ausbildung von Hochschulabsolventinnen
-oder Hochschulabsolventen
-
 Art. 10
-
-921.211.1
 
 Aufgaben der Kommission
 
@@ -282,7 +301,7 @@ führt diese Kurse in Zusammenarbeit mit den Kantonen durch.
 3 Sie bietet in Zusammenarbeit mit den Kantonen und Verbänden Kurse für Prakti-
 
 kantinnen und Praktikanten an.
-4 ... 16
+4 ... 17
 5 Sie beurteilt die berufliche Eignung der Praktikantinnen und Praktikanten aufgrund
 
 des Antrages der Expertin oder des Experten (Art. 12 Abs. 3 Bst. e).
@@ -307,14 +326,25 @@ Expertinnen und Experten
 
 eines Kreisforstamtes oder eines anderen höheren Amtes im öffentlichen Forstdienst
 tätig ist und bereits Praktikantinnen und Praktikanten ausgebildet hat oder wer mit
-hoher Fachkompetenz in einem anderen forstlichen Bereich tätig ist. 17
+hoher Fachkompetenz in einem anderen forstlichen Bereich tätig ist.18
 2 Eine Expertin oder ein Experte betreut in der Regel höchstens vier Praktikantinnen
 
 oder Praktikanten.
-3 Die Expertinnen und Experten haben:
-
-16
 17
+18
+
+Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2006, mit Wirkung seit 12. Dez.
+2006 (AS 2006 5241).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
+
+5
+
+921.211.1
+
+Forstwesen
+
+3 Die Expertinnen und Experten haben:
 
 a.
 
@@ -335,15 +365,7 @@ d.
 
 zuhanden der Kommission für jede Praktikantin und jeden Praktikanten einen Bericht abzufassen;
 
-Aufgehoben durch Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-
-5
-
-921.211.1
 e.
-
-Forstwesen
 
 aufgrund ihres Berichtes und der Beurteilung durch die Lehrkräfte (Art. 15
 Abs. 3) einen Antrag auf Erteilung oder Nichterteilung des Praktikumsausweises zu stellen.
@@ -385,7 +407,20 @@ Stellen und Lehrkräfte für den Wahlpflichtteil des Praktikums
 
 Expertin oder vom Experten auf Vorschlag der Praktikantin oder des Praktikanten
 bewilligt, sofern die Stellen Gewähr dafür bieten, dass die Ausbildungsziele erreicht
-werden können. 18
+werden können.19
+
+19
+
+6
+
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
+
+Praktisch-forstliche Ausbildung von Hochschulabsolventinnen oder
+Hochschulabsolventen im forstlichen Bereich. R des UVEK
+
+921.211.1
+
 2 Den Lehrkräften des Wahlpflichtteils wird der Besuch eines Ausbildungskurses für
 
 Lehrkräfte empfohlen.
@@ -398,20 +433,7 @@ Aufgaben der Lehrkräfte
 entsprechend auszubilden. Dabei ist die praktische Anwendung des im Studium erworbenen Wissens in möglichst allen forstlichen Disziplinen zu gewährleisten.
 2 Die Lehrkräfte haben zusammen mit den Praktikantinnen und Praktikanten in der
 
-ersten Woche des obligatorischen Teils und der einzelnen Blöcke des noch zu absolvierenden Wahlpflichtteils den zeitlichen Ablauf und die detaillierten Ausbildungsprogramme zu erstellen. 19
-18
-19
-
-6
-
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
-
-Praktisch-forstliche Ausbildung von Hochschulabsolventinnen
-oder Hochschulabsolventen
-
-921.211.1
-
+ersten Woche des obligatorischen Teils und der einzelnen Blöcke des noch zu absolvierenden Wahlpflichtteils den zeitlichen Ablauf und die detaillierten Ausbildungsprogramme zu erstellen.20
 3 Sie haben innert vier Wochen nach Beendigung des Praktikums zuhanden der Expertin oder des Experten eine Beurteilung der beruflichen Fähigkeiten der Praktikantin oder des Praktikanten zu erstellen und diese der Praktikantin oder dem Praktikanten mitzuteilen.
 4 Eine Lehrkraft darf jeweils nur eine Praktikantin oder einen Praktikanten betreuen.
 
@@ -420,9 +442,9 @@ Art. 16
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 23. Mai 197320 über das forstliche Praktikum wird aufgehoben.
-Art. 1721
-Art. 17a22
+Das Reglement vom 23. Mai 197321 über das forstliche Praktikum wird aufgehoben.
+Art. 1722
+Art. 17a23
 
 Übergangsbestimmung zur Änderung vom 30. November 2006
 
@@ -437,11 +459,15 @@ Dieses Reglement tritt am 1. Juli 1995 in Kraft.
 20
 21
 22
+23
 
+Fassung gemäss Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
 [AS 1973 968]
 Aufgehoben durch Ziff. V 22 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-Eingefügt durch Ziff. I der V des UVEK vom 30. Nov. 2006 (AS 2006 5241).
+Eingefügt durch Ziff. I der V des UVEK vom 30. Nov. 2006, in Kraft seit 12. Dez. 2006
+(AS 2006 5241).
 
 7
 
