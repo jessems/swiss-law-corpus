@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "851.111"
 title: "Arrêté portant adaptation des limites de revenu et de fortune ainsi que du montant maximal des avances en matière d'avance et de versement provisionnel de contributions d'entretien"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45267/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/45268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8436"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ vu l’article 11 de l’ordonnance du 5 décembre 2000 concernant l’avance et
 versement provisionnel de contributions d’entretien (OARPA)2),
 considérant que les montants de référence destinés à la couverture des besoins
 vitaux pour les prestations complémentaires à l’assurance-vieillesse, survivants
-et invalidité ont été adaptés avec effet au 1er janvier 2011,4)
+et invalidité ont été adaptés avec effet au 1er janvier 2013,4)
 considérant que l'indice suisse des prix à la consommation a passé de 99,6
 points en janvier 2000 à 105,9 points en octobre 2006, de sorte que la condition
 d'indexation se trouve ainsi réalisée,
@@ -48,12 +48,12 @@ limite de fortune, en général (art. 5, al. 1, OARPA)
 limite de fortune, pour les enfants (art. 5, al. 1, OARPA)
 
 2 127 francs;
-3 183 francs5);
-829 francs5);
-552 francs5);
-276 francs5);
+3 195 francs5);
+836 francs5);
+557 francs5);
+279 francs5);
 744 francs;
-2 455 francs5);
+2 469 francs5);
 319 francs;
 31 898 francs;
 10 633 francs.
@@ -71,18 +71,17 @@ b) pour les deux premiers enfants, par enfant
 c) pour les troisième et quatrième enfants, par enfant
 d) dès le cinquième enfant, par enfant
 
-794 francs5);
-829 francs5);
-552 francs5);
-276 francs5).
+800 francs5);
+836 francs5);
+557 francs5);
+279 francs5).
 
 3
 
 La part des montants n'entrant pas en compte pour l'adaptation en fonction
 de l'évolution des montants destinés à la couverture des besoins vitaux définis
-par l'article 4 de l'ordonnance du 17 décembre 1997 sur les prestations
-complémentaires à l'assurance-vieillesse, survivants et invalidité3) (art. 11
-OARPA) est adaptée comme il suit :
+par l'article 10, alinéa 1, lettre a, de la loi fédérale du 6 octobre 2006 sur les
+prestations complémentaires à l'AVS et à l'AI3) est adaptée comme il suit6) :
 1 595 francs;
 797 francs.
 
@@ -107,14 +106,20 @@ Le chancelier : Sigismond Jacquod
 
 5)
 
+6)
+
 RSJU 851.1
 RSJU 851.11
-RSJU 831.301
+RS 831.30
 Nouvelle teneur du préambule selon le ch. I de l'arrêté du 16 décembre 2008, en vigueur
 depuis le 1er janvier 2009. Nouvelle teneur du préambule selon le ch. I de l'arrêté du 7
-décembre 2010, en vigueur depuis le 1er janvier 2011.
+décembre 2010, en vigueur depuis le 1er janvier 2011. Nouvelle teneur du préambule
+selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1er janvier 2013.
 Nouvelle teneur selon le ch. I de l'arrêté du 16 décembre 2008, en vigueur depuis le
 1er janvier 2009. Nouvelle teneur selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur
-depuis le 1er janvier 2011.
+depuis le 1er janvier 2011. Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012,
+en vigueur depuis le 1er janvier 2013.
+Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le 1er
+janvier 2013
 
 2
