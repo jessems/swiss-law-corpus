@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131299/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/131311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -59,8 +59,15 @@ KAIO: Amt für Informatik und Organisation des Kantons Bern,
 
 h
 
+UID: Unternehmens-Identifikationsnummer nach Artikel 3 Absatz 1 Buchstabe a des
+Bundesgesetzes vom 18. Juni 2010 über die Unter-nehmens-Identifikationsnummer (UIDG [SR
+431.03]), [Fassung vom 24. 10. 2012]
+
+i
+
 VN: Versichertennummer nach Artikel 50c des Bundesgesetzes vom 20. Dezember 1946 über
-die Alters- und Hinterlassenenversicherung (AHVG [SR 831.10]),
+die Alters- und Hinterlassenenversicherung (AHVG [SR 831.10]). [Entspricht dem bisherigen
+Buchstaben h]
 
 2 Im Übrigen gelten in dieser Verordnung die Begriffsbestimmungen des RHG und des RegG.
 
@@ -83,6 +90,7 @@ jeweiligen Gemeindemitglieder betreffen.
 5 Im Rahmen der Zugriffsberechtigungen dürfen Personendaten nur zur Erfüllung der jeweiligen
 
 gesetzlichen Aufgaben bearbeitet werden.
+
 Art. 3
 Benutzerkonti
 1 Die zugriffsberechtigten Behörden üben ihre Berechtigungen durch ihre Organe und Mitglieder aus.
@@ -158,7 +166,6 @@ fortlaufend, jedoch mindestens einmal pro Arbeitstag, für alle anderen Ereignis
 
 2.2 Datenübermittlung durch die Gemeinden
 Art. 8
-
 Form der Datenübermittlung
 1 Die Übermittlung der Daten der Gemeinden auf die GERES-Plattform erfolgt über das BEWAN (Art. 10).
 2 Sie erfolgt mittels einer Registerführungssoftware, die über eine Schnittstelle verfügt, die durch das
@@ -292,7 +299,7 @@ Aufgabenbereichen,
 c
 
 die Burgergemeinden Aarberg, Bern (inkl. Zünfte), Biel, Bözingen, Burgdorf und Thun für die
-Erfüllung ihrer Aufgaben im Vormundschafts- und Sozialbereich,
+Erfüllung ihrer Aufgaben im Sozialbereich [Fassung vom 24. 10. 2012] ,
 
 d
 
@@ -302,7 +309,8 @@ Wahrnehmung seiner Aufgaben im Bereich des Zivilstandswesens,
 e
 
 das Amt für Bevölkerungsschutz, Sport und Militär für die Rekrutierung von Wehr- und
-Zivildienstpflichtigen,
+Zivildienstpflichtigen sowie für den Vollzug der Vorschriften über die Wehrpflichtersatzabgabe,
+[Fassung vom 24. 10. 2012]
 
 f
 
@@ -336,8 +344,25 @@ l
 die Koordinationsstelle Strafregister und DNA der Justizleitung für Eintragungen im StrafregisterInformationssystem VOSTRA, [Eingefügt am 26. 10. 2011]
 
 m die Sanitätsnotrufzentrale nach Artikel 53 des Spitalversorgungsgesetzes vom 5. Juni 2005
-(SpVG) [BSG 812.11] für die Identifikation von Patientinnen und Patienten und ihrer Angehörigen.
-[Eingefügt am 26. 10. 2011]
+(SpVG) [Aufgehoben durch Spitalversorgungsgesetz vom 13. 6. 2013, BSG 812.11] für die
+Identifikation von Patientinnen und Patienten und ihrer Angehörigen, [Eingefügt am 26. 10. 2011]
+n
+
+das Kantonsarztamt für die Beurteilung von Kostengutsprachegesuchen für ausserkantonale
+Behandlungen von krankenversicherten Personen mit Wohnsitz im Kanton gemäss Artikel 41
+Absatz 3 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) [SR
+832.10], [Eingefügt am 24. 10. 2012]
+
+o
+
+die Kindes- und Erwachsenenschutzbehörden für die Erfüllung ihrer gesetzlichen Aufgaben,
+[Eingefügt am 24. 10. 2012]
+
+p
+
+das Mittelschul- und Berufsbildungsamt für seine Aufgaben im Bereich der Bildung in beruflicher
+Praxis. [Eingefügt am 24. 10. 2012]
+
 2 Der Zugang durch die in Absatz 1 Buchstaben c und h genannten Burger- und Kirchgemeinden erfolgt
 
 nur, soweit die Berechtigungseinschränkung gemäss Artikel 4 Absatz 4 umgesetzt werden kann, indem
@@ -384,6 +409,7 @@ Die Aufsicht über die Gemeinden im Bereich der Gesetzgebung über die Harmonisi
 Register richtet sich nach der Gemeindegesetzgebung.
 3. Zentrale Personenverwaltung (ZPV)
 Art. 17
+
 Führung der ZPV-Nummer
 1 Die folgenden Register führen die ZPV-Nummer:
 
@@ -580,6 +606,7 @@ Allgemeine Zuständigkeiten
 Das KAIO erfüllt, wo nötig in Zusammenarbeit mit anderen Stellen der Kantonsverwaltung, die sich aus
 dem RegG und seinen Ausführungsbestimmungen ergebenden Aufgaben des Kantons, wo die
 vorerwähnten Erlasse oder die weitere Gesetzgebung nichts anderes bestimmen. Insbesondere
+
 a
 
 ist es die für die Koordination, Durchführung und Qualitätskontrolle der Registerharmonisierung
@@ -617,6 +644,25 @@ h
 
 betreibt es eine Clearingstelle zum Einholen der Zustimmung für Änderungen von Daten in der
 ZPV (Art. 20).
+
+Art. 22a [Eingefügt am 24. 10. 2012]
+Datenbekanntgabe
+1 Das KAIO kann einzelfallweise im Rahmen der Artikel 10 oder 15 des Datenschutzgesetzes vom 19.
+
+Februar 1986 (KDSG [BSG 152.04]) Daten aus der GERES-Plattform oder der ZPV an Behörden bekannt
+geben.
+2 Es kann regelmässig bekannt geben:
+
+a
+
+an die von der Gesundheits- und Fürsorgedirektion mit der Durchführung von Programmen zur
+Früherkennung von Brustkrebs durch Mammografie beauftragten Organisationen: Daten für die
+Kontaktaufnahme mit den Frauen der betroffenen Altersgruppe,
+
+b
+
+an das Amt für Bevölkerungsschutz, Sport und Militär: Zustelladressen von Kindern zum Zweck
+der Information über Programme im Bereich Sport und Gesundheit.
 
 Art. 23
 Informationssicherheit und Datenschutz
@@ -658,6 +704,7 @@ der Technik und bewährter Normen.
 5 Es sorgt für eine angemessene Ausbildung der Benutzerinnen und Benutzer der GERES-Plattform und
 
 der ZPV.
+
 Art. 24
 Fachliche Weisungen
 1 Das KAIO erlässt die für die Harmonisierung der kantonalen Register notwendigen fachlichen
@@ -685,7 +732,6 @@ GERES-Plattform tauglich und zugelassen ist.
 Art. 26
 Antragsberechtigung
 Antragsberechtigt ist, wer nachweisen kann, dass er
-
 a
 
 eine Schnittstelle zwischen der GERES-Plattform und einer Gemeinderegisterführungssoftware
@@ -815,6 +861,7 @@ Art. 33
 Der Kanton kann den Gemeinden Hardware, die er ihnen vor dem Inkrafttreten dieser Verordnung zur
 Erfüllung von Aufgaben im Steuer- und Registerwesen zur Nutzung zur Verfügung gestellt hat, kostenlos
 oder gegen Entgelt überlassen.
+
 Art. 34
 Weitere Übergangsbestimmungen
 1 Das KAIO hebt GERES- und ZPV-Benutzerkonti, die beim Inkrafttreten dieser Verordnung bereits
@@ -849,7 +896,6 @@ Umsetzungsberichterstattung durch die Gemeinden
 1 Die Gemeinden melden dem KAIO zuhanden des Bundesamtes für Statistik alle drei Monate, erstmals
 
 am 1. Juli 2008,
-
 a
 
 wie der Stand der Nachführung und Bereinigung der Daten im GWR, im Einwohnerregister und in
@@ -886,25 +932,23 @@ Die Verordnung vom 14. Dezember 2005 über den Datenabgleich mit den Finanzinfor
 (Finanzdatenabgleichsverordnung, FDAV) (BSG 152.041.2) wird aufgehoben.
 Art. 38
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Juni 2008 in Kraft.
 Bern, 12. März 2008
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Departement des Innern zur Kenntnis genommen am 8. Mai 2008.
-Anhang 1 [Fassung vom 26. 10. 2011]
+Anhang 1 [Fassung vom 24. 10. 2012]
 zu Artikel 2, 3, 6, 14 und 34
 GERES-Berechtigungen
 Nr.
 
 Merkmale
 
-Berechtigte Behörden
-1
-
-2
-
-3 4 5 6 7 8 9 10 11 12 13 14 15
+Berechtigte
+Behörden
+1 2 3 4 5 6 7 8 8a 9 10 11 12 13 14 15 16 17 18
 
 1.
 
@@ -918,28 +962,16 @@ Meldeverhältnis Hauptwohnsitz
 
 Versichertennummer nach AHVG
 
-M M L L L L L L L
+MMLLLLLLL L
 
 L
+
+1.1.2
 
 Identifikationsnummer der
 Einwohnerkontrolle
 
-M M L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-1.1.2
-
-L
-
-L
-
-L
+MML
 
 L
 
@@ -947,7 +979,39 @@ L
 
 ZPV-Nummer
 
-M M L L L L L
+MMLLLLL
+
+1.1.4
+
+Geburtsdatum (TT.MM.JJJJ)
+
+MMLLLLLLL LL L L L L L L L L
+
+1.1.5
+
+Geburtsjahr (JJJJ)
+
+MML
+
+1.1.6
+
+Geschlecht
+
+MMLLLLLLL LL L L L L L L L L
+
+1.1.7
+
+Amtlicher Name
+
+MMLLLLLLL LL L L L L L L L L
+
+1.1.8
+
+Datum der Änderung des Familiennamens M M
+
+L
+
+L
 
 L L
 
@@ -955,63 +1019,17 @@ L
 
 L
 
-1.1.4
-
-Geburtsdatum (TT.MM.JJJJ)
-
-M M L L L L L L L L
-
-L
-
-1.1.5
-
-Geburtsjahr (JJJJ)
-
-M M L
-
-L
-
-L
-
-1.1.6
-
-Geschlecht
-
-M M L L L L L L L L
-
-L
-
-Amtlicher Name
-
-M M L L L L L L L L
-
-L
-
-1.1.8
-
-Datum der Änderung des
-Familiennamens
-
-M M
-
-L
-
-L
-
-L
-
-L
-
 1.1.9
 
-Datum der Änderung des
-Nachnamens
+Datum der Änderung des Nachnamens
 
-M M
+MM
+
+L
 
 L
 
-L
+L L
 
 L
 
@@ -1021,27 +1039,33 @@ L
 
 Rufname
 
-M M L L
+MMLL
+
+LL
+
+L
 
 L L
 
-L
-
-L
+L L L
 
 1.1.11
 
 Vornamen
 
-M M L L L L L L L L
-
-L
+MMLLLLLLL LL L L L L L L L L
 
 1.1.12
 
 Initial des Rufnamens
 
-M M L
+MML
+
+L
+
+L
+
+L
 
 L
 
@@ -1051,15 +1075,23 @@ L
 
 Geburtsname
 
-M M L
+MML
+
+LL
+
+L
 
 L L
+
+L L
+
+L
 
 1.1.14
 
 Konfession
 
-M M L L
+MMLL
 
 L
 
@@ -1067,10 +1099,9 @@ L
 
 1.1.15
 
-Datum der Änderung der
-Konfession
+Datum der Änderung der Konfession
 
-M M L L
+MMLL
 
 L
 
@@ -1080,145 +1111,60 @@ L
 
 Korrespondenzsprache
 
-M M L L L L L L L L
-
-L
-
-L
+MMLLLLLLL LL L L L
 
 1.1.17
 
 Name für die Anschrift
 
-M M L L L L
+MMLLLL
 
-L
-
-L
+L L
 
 1.1.18
 
 Lediger Name
 
-M M L
+MML
+
+L
+
+L L
+
+L L
+
+L
 
 1.1.19
 
 Staatsangehörigkeit
 
+MMLLLLLLL
+
+L L
+
+L
+
+L L
+
+1.1.20
+
 Datum der Änderung der
+Staatsangehörigkeit
 
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
+MMLLLLLLL
 
 L L
 
-[Fassung
-vom 1. 7.
-2009]
+L L L
 
-1.1.7
-[Fassung
-vom 1. 7.
-2009]
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-L L
-
-L
-L
-
-L
-
-L
-
-M M L L L L L L
-
-L
-
-L
-
-L
-
-M M L L L L L L
-
-L
-
-L
+1.1.21
 
 Todesdatum
 
-M M L L L L L L
+MMLLLLLLL
 
-L
+L L L
 
 L
 
@@ -1226,17 +1172,23 @@ L
 
 Todesort
 
-M M L
+MML
+
+L
+
+L
 
 1.1.23
 
 Trennung
 
-M M L L
+MMLL
 
-L L
+LL
 
 L
+
+L L
 
 L
 
@@ -1248,11 +1200,13 @@ L
 
 Datum der Trennung
 
-M M L L
+MMLL
 
-L L
+LL
 
 L
+
+L L
 
 L
 
@@ -1262,18 +1216,10 @@ L
 
 1.1.25
 
-Auflösungsgrund (einer
-eingetragener Partnerschaft)
+Auflösungsgrund (einer eingetragener
+Partnerschaft)
 
-M M L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-1.1.20
+MML
 
 L
 
@@ -1281,19 +1227,42 @@ L
 
 L
 
-[Fassung Staatsangehörigkeit
-vom 1. 7.
-2009]
+L
 
-1.1.21
+LL
+
+LL
+
+L LL L
 
 L
 
-[Fassung
-vom 1. 7.
-2009]
+LL
 
 L L
+
+L L L
+
+L L
+L
+
+L
+
+L
+
+L L L
+
+L
+
+L
+
+L L
+
+L L
+
+L L
+
+L L L
 
 L
 
@@ -1301,27 +1270,33 @@ L
 
 1.1.26
 
-Nummer des Zentralen
-Ausländerregisters
+Nummer des Zentralen Ausländerregisters M M L L
 
-M M L L
-
-L L
+LL
 
 1.1.27
 
 Zivilstand
 
-M M L L
+MMLL
+
+LL
+
+L
 
 L L
 
 1.1.28
 
-Datum der letzten
-Zivilstandsänderung
+Datum der letzten Zivilstandsänderung
 
-M M L L
+MMLL
+
+L
+
+L
+
+L L
 
 L
 
@@ -1329,68 +1304,40 @@ L
 
 Datum der Volljährigkeit
 
-M M
+MM
+
+L
+
+L
+
+L
 
 L
 
 1.2
 
-Adressdaten einer
-niedergelassenen Person
+Adressdaten einer niedergelassenen
+Person
 
 1.2.1
 
 Wohnadresse
 
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M M L L L L L L L L
-
-L
-
-L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
+MMLLLLLLL LL L L L L L L L L
 
 1.2.2
 
-administrative Wohnungsnummer M M L L
+Administrative Wohnungsnummer
 
-L
-
-[Fassung vom 1. 7. 2009]
+MMLL
 
 1.2.3
 
 Gebäudeidentifikator
 
-M M L L
+MMLL
 
-L
+L L
 
 L
 
@@ -1398,9 +1345,9 @@ L
 
 Wohnungsidentifikator
 
-M M L L
+MMLL
 
-L
+L L
 
 L
 
@@ -1408,7 +1355,7 @@ L
 
 Datum Zuweisung GWR-Nr.
 
-M M
+MM
 
 1.3
 
@@ -1418,17 +1365,18 @@ Haupterwerb
 
 Arbeitgeber (Firma)
 
-M M L L L
+MMLLL
+
+L
 
 L
 
 1.3.2
 
-Erwerbsart (Landwirt /
-unselbständig / selbstständig /
-erwerbslos)
+Erwerbsart (Landwirt / unselbständig /
+selbstständig / erwerbslos)
 
-M M L L L
+MMLLL
 
 L
 
@@ -1436,27 +1384,23 @@ L
 
 Berufsbezeichnung
 
-M M L
+MML
 
 1.3.4
 
-Berufscode des Bundesamtes für
-Statistik
-
-M M L L L
+Berufscode des Bundesamtes für Statistik M M L L L
 
 1.3.5
 
-Gültigkeitsperiode des
-Haupterwerbs
+Gültigkeitsperiode des Haupterwerbs
 
-M M L L L
+MMLLL
 
 1.3.6
 
 Arbeitsort
 
-M M L L L
+MMLLL
 
 L
 
@@ -1468,60 +1412,39 @@ Nebenerwerb
 
 Arbeitgeber (Firma)
 
-M M L L L
+MMLLL
 
 L
 
 1.4.2
 
 Erwerbsart (Landwirt/
-
-M M L L L
-
-L
+MMLLL
+unselbstständig/selbstständig/erwerbslos)
 
 L
-
-L L
-
-L
-
-L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-[Fassung unselbstständig/selbstvom 1. 7. ständig/erwerbslos)
-2009]
 
 1.4.3
 
 Berufsbezeichnung
 
-M M L
+L
 
 1.4.4
 
-Berufscode des Bundesamtes für
-Statistik
-
-M M L L L
+Berufscode des Bundesamtes für Statistik M M L L L
 
 1.4.5
 
-Gültigkeitsperiode des
-Nebenerwerbs
+Gültigkeitsperiode des Nebenerwerbs
 
-M M L L L
+MMLLL
 
 1.4.6
 
 Arbeitsort
 
-M M L L L
+MMLLL
 
 1.5
 
@@ -1530,24 +1453,25 @@ E-Mail, Telefon, Fax
 1.5.1
 
 Bezeichnung der E-Mail-Adresse
-(Privat/Geschäftlich)
 
-M M L
-
-L
+MML
 
 L
 
-L
+L L
 
 L
 
 1.5.2
 
 Bezeichnung der Telefaxnummer
-(Privat/Geschäftlich)
+(Privat/geschäftlich)
 
-M M L
+MML
+
+L
+
+L
 
 L
 
@@ -1556,9 +1480,15 @@ L
 1.5.3
 
 Bezeichnung der Telefonnummer
-(Privat/Geschäftlich/Mobile)
+(Privat/geschäftlich/Mobile)
 
-M M L
+MML
+
+LL
+
+L
+
+L
 
 L L
 
@@ -1566,7 +1496,13 @@ L L
 
 E-Mail-Adresse
 
-M M L
+MML
+
+L
+
+L L
+
+L
 
 L
 
@@ -1574,7 +1510,13 @@ L
 
 Telefaxnummer
 
-M M L
+MML
+
+L
+
+L
+
+L
 
 L
 
@@ -1582,11 +1524,15 @@ L
 
 Telefonnummer
 
-M M L
+MML
 
-L L
+LL
 
 L
+
+L
+
+L L
 
 1.6
 
@@ -1594,11 +1540,45 @@ Bürgerrechtsangaben
 
 1.6.1
 
-Nummer des Bundesamtes für
-Flüchtlinge (nur ausländische
-Personen mit N-, S-, und FBewilligungen)
+Nummer des Bundesamtes für Flüchtlinge M M L
+(nur ausländische Personen mit N-, S-,
+und F-Bewilligungen)
 
-M M L
+MML
+
+L
+
+L
+
+L
+
+L L
+
+L
+
+L
+
+LL
+
+LL
+
+L
+
+L
+
+L
+
+L L
+
+L
+
+L
+
+L L
+
+L L L
+
+L
 
 L
 
@@ -1608,10 +1588,12 @@ L
 
 1.6.2
 
-Kantonale Referenznummer
-gemäss Aufenthaltsgesuch
+Kantonale Referenznummer gemäss
+Aufenthaltsgesuch
 
-M M L
+MML
+
+L
 
 L
 
@@ -1621,10 +1603,12 @@ L
 
 1.6.3
 
-Städtische Referenznummer (nur
-der Städte Bern und Thun)
+Städtische Referenznummer (nur der
+Städte Bern und Thun)
 
-M M L
+MML
+
+L
 
 L
 
@@ -1636,7 +1620,7 @@ L
 
 Art des Ausweises (Pass/ID)
 
-M M L
+MML
 
 L
 
@@ -1646,10 +1630,9 @@ L
 
 1.6.5
 
-Datum der Ausstellung des
-Ausweises
+Datum der Ausstellung des Ausweises
 
-M M L
+MML
 
 L
 
@@ -1657,7 +1640,9 @@ L
 
 1.6.6
 
-Datum des Verfalls des Ausweises M M L
+Datum des Verfalls des Ausweises
+
+MML
 
 L
 
@@ -1665,46 +1650,41 @@ L
 
 1.6.7
 
-Ausländerkategorie (Ausweis A, B, M M L L L
-etc.)
+Ausländerkategorie (Ausweis A, B, usw.)
+
+MMLLL
 
 L
 
-L
-
-L
+L L
 
 1.6.8
 
-Datum der Ausstellung der
-Bewilligung
+Datum der Ausstellung der Bewilligung
 
-M M L L L
-
-L
+MMLLL
 
 L
 
-L
+L L
 
 1.6.9
 
 Datum der Einreise
 
-M M L L L
+MMLLL
 
 L
 
-L
-
-L
+L L
 
 1.6.10
 
-Gültig-bis-Datum der
-Ausländerkategorie
+Gültig-bis-Datum der Ausländerkategorie
 
-M M L
+MML
+
+L
 
 L
 
@@ -1714,99 +1694,59 @@ L
 
 Anzahl der Heimatorte
 
-M M L
+MML
 
-L L L
+LLL
 
 1.6.12
 
 Einbürgerungsdatum
 
-M M L L L L
+MMLLLL
 
 1.6.13
 
 Heimatorte
 
+MML
+
+LLLLL LL L
+
 1.6.14
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-M M L
-
-L L L L L L
-
-L
 
 Begründung des Bürgerrechts
 (Abstammung/ Einbürgerung)
 
-M M L
+MML
 
-L L
+LL
 
 1.6.15
 
-Weitere Angaben zum Heimatort
-(z.B. Burgergemeinde)
+Weitere Angaben zum Heimatort (z.B.
+Burgergemeinde)
 
-M M L
+MML
 
-L L
+LL
 
 1.6.16
 
-Adresssperre (Art. 13 Abs. 3
-KDSG)
+Adresssperre (Art. 13 Abs. 3 KDSG)
 
-M M L L L L
+MMLLLL
 
-L L
-
-L
+LL L
 
 L
 
 1.6.17
 
-Auskunftssperre (Art. 1 3 Abs. 1
-KDSG)
+Auskunftssperre (Art. 1 3 Abs. 1 KDSG)
 
-M M L L L L
+MMLLLL
 
-L L
-
-L
+LL L
 
 L
 
@@ -1814,13 +1754,13 @@ L
 
 Geburtsland
 
-M M L
+MML
 
 L
 
 L
 
-L
+L L
 
 L
 
@@ -1830,13 +1770,13 @@ L
 
 Geburtsort
 
-M M L
+MML
 
 L
 
 L
 
-L
+L L
 
 L
 
@@ -1846,11 +1786,7 @@ L
 
 Muttersprache
 
-M M L
-
-L
-
-L
+MML
 
 L
 
@@ -1858,19 +1794,15 @@ L
 
 Amtlicher Name der Mutter
 
-M M L
+MML
 
 L
 
 L
 
-L
+L L L
 
-L
-
-L
-
-L
+L L
 
 L
 
@@ -1878,45 +1810,31 @@ L
 
 Vornamen der Mutter
 
-M M L
+MML
 
 L
 
 L
 
-L
+L L L
+
+L L
 
 L
-
-L
-
-L
-
-L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
 
 1.6.23
 
 Amtlicher Name des Vaters
 
-M M L
+MML
 
 L
 
 L
 
-L
+L L L
 
-L
-
-L
-
-L
+L L
 
 L
 
@@ -1924,19 +1842,15 @@ L
 
 Vorname des Vaters
 
-M M L
+MML
 
 L
 
 L
 
-L
+L L L
 
-L
-
-L
-
-L
+L L
 
 L
 
@@ -1945,7 +1859,7 @@ L
 Niederlassungsart
 (Niederlassung/Aufenthalt)
 
-M M L
+MML
 
 L
 
@@ -1953,34 +1867,34 @@ L
 
 Schriftensperre
 
-M M L
+MML
 
 L
 
 1.6.27
 
 Steuerpflicht (normale
-M M L L L
-Steuerpflicht/quellensteuerpflichtig/
-keine Steuerpflicht)
+Steuerpflicht/quellensteuerpflichtig/ keine
+Steuerpflicht)
+
+MMLLL
 
 L
 
 1.6.28
 
-Datum Gültig ab Zugehörigkeit
-Familie
+Gültig-ab-Datum Zugehörigkeit Familie
 
-M M L L L
+MMLLL
 
 L
 
 1.6.29
 
-Versichertennummer nach AHVG
-des Familienoberhauptes
+Versichertennummer nach AHVG des
+Familienoberhauptes
 
-M M L L L
+MMLLL
 
 L
 
@@ -1990,7 +1904,7 @@ Identifikationsnummer der
 Einwohnerkontrolle des
 Familienoberhauptes
 
-M M
+MM
 
 L
 
@@ -1998,19 +1912,18 @@ L
 
 1.6.31
 
-ZPV-Nummer des
-Familienoberhauptes
+ZPV-Nummer des Familienoberhauptes
 
-M M L L L
+MMLLL
 
 L
 
 1.6.32
 
-Datum Gültig ab Zugehörigkeit
+Gültig-ab-Datum Zugehörigkeit
 Haushaltvorstand
 
-M M
+MM
 
 L
 
@@ -2018,10 +1931,58 @@ L
 
 1.6.33
 
-Versichertennummer nach AHVG
-des Haushaltsvorstandes
+Versichertennummer nach AHVG des
+Haushaltsvorstandes
 
-M M L
+MML
+
+L
+
+L
+
+L
+
+L
+L
+
+L L
+
+L L
+
+L
+L
+
+L L
+
+L
+L L
+
+L
+L
+
+L L
+
+L
+
+L
+
+L
+
+L L
+
+L L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+L
 
 L
 
@@ -2033,7 +1994,7 @@ Identifikationsnummer der
 Einwohnerkontrolle des
 Haushaltsvorstandes
 
-M M
+MM
 
 L
 
@@ -2041,10 +2002,9 @@ L
 
 1.6.35
 
-ZPV-Nummer des
-Haushaltsvorstandes
+ZPV-Nummer des Haushaltsvorstandes
 
-M M L
+MML
 
 L
 
@@ -2058,122 +2018,81 @@ Umzug/Wegzug/Zuzug
 
 Umzug
 
-1.7.1.1
+1.7.1.1 Adresstyp Umzug
+(Niederlassungsadresse/
+Aufenthaltsadresse)
 
-Adresstyp Umzug
+MMLLLLLLL
 
-L
-
-L
-
-L
+L L
 
 L
 
-L
+L L
 
-M M L L L L L L
+1.7.1.2 Umzugsdatum
 
-L
+MMLLLLLLL
 
-L
-
-L
-
-M M L L L L L L
+L L
 
 L
 
-L
+L L
+
+1.7.2.1 Datum der Abmeldung
+
+MML
+
+LLLLL
+
+L L
+
+L L
+
+L L
+
+1.7.2.2 Wegzugsdatum
+
+MMLLLLLLL
+
+L L
+
+L L
+
+L L L
+
+1.7.2.3 Zielgemeinde
+
+MMLLLLLLL
+
+L L
+
+L L
+
+L L L
+
+1.7.2.4 Verwaltungsabteilung der Gemeinde
+
+MMLLL
 
 L
 
-[Fassung (Niederlassungsadresse/
-vom 1. 7. Aufenthaltsadresse)
-2009]
+1.7.2.5 Wegzugskanton
 
-1.7.1.2
+MMLLL
 
-Umzugsdatum
+LLL
 
-[Fassung
-vom 1. 7.
-2009]
+L L
 
-1.7.2
+L L
 
-Wegzug
+L L
 
-1.7.2.1
+1.7.2.6 Zielstaat
 
-Datum der Abmeldung
-
-M M L
-
-L L L L
-
-L
-
-L
-
-L
-
-L
-
-Wegzugsdatum
-
-M M L L L L L L
-
-L
-
-L
-
-L
-
-L
-
-Zielgemeinde
-
-M M L L L L L L
-
-L
-
-L
-
-L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-1.7.2.2
-[Fassung
-vom 1. 7.
-2009]
-
-1.7.2.3
-[Fassung
-vom 1. 7.
-2009]
-
-1.7.2.4
-
-Verwaltungsabteilung der
-Gemeinde
-
-M M L L L
-
-L
-
-L
-
-1.7.2.5
-
-Wegzugskanton
-
-M M L L L
+MMLLLLLLL
 
 L L
 
@@ -2181,91 +2100,89 @@ L
 
 L
 
-L
+1.7.2.7 Zielort Ausland
 
-Zielstaat
-
-M M L L L L L L
+MMLLLLL
 
 L
 
-L
+L L
 
-L
+LLLLL
 
-1.7.2.7
+L L
 
-Zielort Ausland
-
-M M L L L L L
-
-L
-
-L
+1.7.2
 
 1.7.3
 
+Wegzug
+
+L
+
+L
+
+L L
+
+L
+
 Zuzug
 
-1.7.3.1
+1.7.3.1 Datum der Anmeldung
 
-Datum der Anmeldung
-
-M M L
-
-L L L L
+MML
 
 L
 
-L
+L L
 
-Zuzugsdatum
+1.7.3.2 Zuzugsdatum
 
-M M L L L L L L
+MMLLLLLLL
 
-L
+L L L L L
 
-L
+L L L
 
-L
+1.7.3.3 Herkunftsgemeinde
 
-Herkunftsgemeinde
+MMLLLLLLL
 
-M M L L L L L L
-
-L
+L L L
 
 L
 
-L
+L L L
 
-Zuzugskanton
+1.7.3.4 Zuzugskanton
 
-M M L L L L L L
+MMLLLLLLL
 
-L
+L L L L L
 
-L
+L L
 
-L
+1.7.3.5 Herkunftsstaat
 
-Herkunftsstaat
+MMLLLLLLL
 
-M M L L L L L L
+L L
 
-L
+L L
 
-L
+L L
 
-1.7.3.6
+1.7.3.6 Herkunftsort Ausland
 
-Herkunftsort Ausland
-
-M M L L L L L
+MMLLLLL
 
 L
 
+L L L
+
 L
+
+L L
 
 2.
 
@@ -2277,14 +2194,15 @@ Gemeinden Nebenwohnsitz
 
 2.1.1
 
-Gültigkeitsperiode des
-Nebenwohnsitzes
+Gültigkeitsperiode des Nebenwohnsitzes
 
-M M L
+MML
 
-L L
+LL
 
 L
+
+L L
 
 L
 
@@ -2292,11 +2210,13 @@ L
 
 Wohnadresse
 
-M M L
+MML
 
-L L
+LL
 
 L
+
+L L
 
 L
 
@@ -2304,11 +2224,11 @@ L
 
 Auslandort
 
-M M L
+MML
+
+LL
 
 L L
-
-L
 
 L
 
@@ -2316,11 +2236,11 @@ L
 
 Land
 
-M M L
+MML
 
-L L
+LL
 
-L L
+LL L
 
 L
 
@@ -2328,7 +2248,9 @@ L
 
 Gebäudeidentifikator
 
-M M L
+MML
+
+L
 
 L
 
@@ -2336,98 +2258,47 @@ L
 
 Wohnungsidentifikator
 
-M M L
+MML
+
+L
 
 L
 
 3.
 
-Angaben zur Beziehung zu
-anderen Personen
+Angaben zur Beziehung zu anderen
+Personen
 
 3.1
 
-Angaben zu Adoptivkindern (für
-jedes Adoptivkind)
+Angaben zu Adoptivkindern (für jedes
+Adoptivkind)
 
 3.1.1
 
 Versichertennummer nach AHVG
 
-M M L
+MML
 
 3.1.2
 
 Identifikationsnummer der
 Einwohnerkontrolle
 
-M M L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-1.7.2.6
-[Fassung
-vom 1. 7.
-2009]
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-1.7.3.2
-
-L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-1.7.3.3
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-1.7.3.4
-
-L
-
-L
-
-L
-
-L
-
-[Fassung
-vom 1. 7.
-2009]
-
-1.7.3.5
-[Fassung
-vom 1. 7.
-2009]
-
-L
-
-L
-
-L
+MML
 
 3.1.3
 
 ZPV-Nummer
 
-M M L
+MML
+
+L
+
+L
+L
+
+L
 
 L
 
@@ -2435,7 +2306,9 @@ L
 
 Datum der Adoption
 
-M M L
+MML
+
+L
 
 L
 
@@ -2445,7 +2318,9 @@ L
 
 Geburtsdatum (TT.MM.JJJJ)
 
-M M L
+MML
+
+L
 
 L
 
@@ -2455,7 +2330,9 @@ L
 
 Geburtsjahr (JJJJ)
 
-M M L
+MML
+
+L
 
 L
 
@@ -2465,7 +2342,9 @@ L
 
 Amtlicher Name
 
-M M L
+MML
+
+L
 
 L
 
@@ -2475,7 +2354,9 @@ L
 
 Rufname
 
-M M L
+MML
+
+L
 
 L
 
@@ -2485,7 +2366,9 @@ L
 
 Vorname
 
-M M L
+MML
+
+L
 
 L
 
@@ -2495,7 +2378,9 @@ L
 
 Wohnadresse
 
-M M L
+MML
+
+L
 
 L
 
@@ -2503,17 +2388,19 @@ L
 
 3.1.11
 
-administrative Wohnungsnummer M M L
+Administrative Wohnungsnummer
+
+MML
 
 L
-
-[Fassung vom 1. 7. 2009]
 
 3.1.12
 
 Auslandort
 
-M M L
+MML
+
+L
 
 L
 
@@ -2521,7 +2408,9 @@ L
 
 Land
 
-M M L
+MML
+
+L
 
 L
 
@@ -2529,105 +2418,120 @@ L
 
 Gebäudeidentifikator
 
-M M L
+MML
 
 3.1.15
 
 Wohnungsidentifikator
 
-M M L
+MML
 
 3.1.16
 
 Identifikationsnummer der
-Einwohnerkontrolle des neuen
-Elternteils
+Einwohnerkontrolle des neuen Elternteils
 
-M M L
+MML
 
 3.1.17
 
-ZPV-Nummer des neuen
-Elternteils
+ZPV-Nummer des neuen Elternteils
 
-M M L
+MML
 
 L
 
 3.2
 
-Angaben zum
-Sorgerechtsinhaber
+Angaben zum Sorgerechtsinhaber
 
 3.2.1
 
-Versichertennummer nach AHVG
-des Adoptivkindes
+Versichertennummer nach AHVG des
+Adoptivkindes
 
-M M L
+MML
 
-L L
+LL
 
 3.2.2
 
 Identifikationsnummer der
 Einwohnerkontrolle
 
-M M L
+MML
 
 3.2.3
 
 ZPV-Nummer
 
-M M L
+MML
 
-L L
+LL
 
 3.2.4
 
 Datum gültig ab Sorgerecht
 
-M M L
+MML
 
-L L
-
-L
-
-L
+LL
 
 3.2.5
 
 Geburtsdatum (TT.MM.JJJJ)
 
-M M L
-
-L L
-
-L
-
-L
+MML
 
 3.2.6
 
 Geburtsjahr (JJJJ)
 
-M M L
-
-L L
-
-L
-
-L
-
 3.2.7
+
+L
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+LL
+
+L
+
+L
+
+L
+
+MML
+
+LL
+
+L
+
+L
+
+L
 
 Amtlicher Name
 
-M M L
+MML
+
+LL
 
 L L
-
-L
 
 L
 
@@ -2637,11 +2541,11 @@ L
 
 Rufname
 
-M M L
+MML
+
+LL
 
 L L
-
-L
 
 L
 
@@ -2651,11 +2555,11 @@ L
 
 Vornamen
 
-M M L
+MML
+
+LL
 
 L L
-
-L
 
 L
 
@@ -2665,11 +2569,11 @@ L
 
 Wohnadresse
 
-M M L
+MML
+
+LL
 
 L L
-
-L
 
 L
 
@@ -2677,25 +2581,23 @@ L
 
 3.2.11
 
-administrative Wohnungsnummer M M L
+Administrative Wohnungsnummer
 
-L L
+MML
+
+LL
 
 L
-
-L
-L
-L
-
-[Fassung vom 1. 7. 2009]
 
 3.2.12
 
 Auslandort
 
-M M L
+MML
 
-L L
+LL
+
+L
 
 L
 
@@ -2703,9 +2605,11 @@ L
 
 Land
 
-M M L
+MML
 
-L L
+LL
+
+L
 
 L
 
@@ -2713,7 +2617,7 @@ L
 
 Gebäudeidentifikator
 
-M M L
+MML
 
 L
 
@@ -2721,7 +2625,7 @@ L
 
 Wohnungsidentifikator
 
-M M L
+MML
 
 L
 
@@ -2735,13 +2639,13 @@ eingetragenen Partner
 Datum des Beginns der Ehe oder
 Partnerschaft
 
-M M L L
+MMLL
 
 L
 
 L
 
-L
+L L
 
 L
 
@@ -2749,7 +2653,9 @@ L
 
 Versichertennummer nach AHVG
 
-M M L L
+MMLL
+
+L
 
 L
 
@@ -2762,13 +2668,19 @@ L
 Identifikationsnummer der
 Einwohnerkontrolle
 
-M M L
+MML
 
 3.3.4
 
 ZPV-Nummer
 
-M M L L
+MMLL
+
+L
+
+L
+
+L
 
 L
 
@@ -2776,7 +2688,29 @@ L
 
 Geburtsdatum (TT.MM.JJJJ)
 
-M M L L
+MMLL
+
+L
+
+L
+
+L L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+L
+
+L
 
 L
 
@@ -2784,24 +2718,38 @@ L
 
 Geburtsjahr (JJJJ)
 
-M M L
+MML
+
+L
+
+L
+
+L L
+
+L
+
+L
 
 L
 
 3.3.7
 
-Gemeindenummer des
-Bundesamtes für Statistik
+Gemeindenummer des Bundesamtes für
+Statistik
 
-M M L
+MML
 
 3.3.8
 
 Geschlecht
 
-M M L L
+MMLL
 
 L
+
+L
+
+L L
 
 L
 
@@ -2813,13 +2761,15 @@ L
 
 Amtlicher Name
 
-M M L L
+MMLL
 
 L
 
 L
 
-L
+L L
+
+L L L
 
 L
 
@@ -2827,9 +2777,13 @@ L
 
 Rufname
 
-M M L L
+MMLL
 
 L
+
+L
+
+L L
 
 L
 
@@ -2841,13 +2795,15 @@ L
 
 Vornamen
 
-M M L L
+MMLL
 
 L
 
 L
 
-L
+L L
+
+L L L
 
 L
 
@@ -2855,11 +2811,13 @@ L
 
 Wohnadresse
 
-M M L L
+MMLL
 
 L
 
 L
+
+L L
 
 L
 
@@ -2867,61 +2825,19 @@ L
 
 3.3.13
 
-administrative Wohnungsnummer M M L L
+Administrative Wohnungsnummer
+
+MMLL
 
 L
 
 L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-L
-
-L
-
-L
-L
-L
-
-[Fassung vom 1. 7. 2009]
 
 3.3.14
 
 Auslandort
 
-M M L
-
-L
-
-L
+MML
 
 L
 
@@ -2929,9 +2845,7 @@ L
 
 Land
 
-M M L L
-
-L
+MMLL
 
 L
 
@@ -2939,7 +2853,7 @@ L
 
 Gebäudeidentifikator
 
-M M L
+MML
 
 L
 
@@ -2947,7 +2861,7 @@ L
 
 Wohnungsidentifikator
 
-M M L
+MML
 
 L
 
@@ -2955,7 +2869,13 @@ L
 
 Initial des Rufnamens
 
-M M L
+MML
+
+L
+
+L
+
+L
 
 L
 
@@ -2963,9 +2883,13 @@ L
 
 Staatsangehörigkeit
 
-M M L
+MML
 
 L
+
+L
+
+L L L
 
 L
 
@@ -2975,11 +2899,13 @@ L
 
 Trennung Partner
 
-M M L L
+MMLL
 
 L
 
 L
+
+L L
 
 L
 
@@ -2991,11 +2917,13 @@ L
 
 Datum der Trennung Partner
 
-M M L L
+MMLL
 
 L
 
 L
+
+L L
 
 L
 
@@ -3007,7 +2935,7 @@ L
 
 Auflösungsgrund
 
-M M L
+MML
 
 L
 
@@ -3015,105 +2943,147 @@ L
 
 Zivilstand
 
-M M L L
+MMLL
 
 L
 
 3.3.24
 
-Datum der letzten
-Zivilstandsänderung
+Datum der letzten Zivilstandsänderung
 
-M M L L
+MMLL
 
 3.4
 
-Angaben zu
-vormundschaftlichen Organen
+Angaben über Massnahmen und
+Organe des Kindes- und
+Erwachsenenschutzes
 
 3.4.1
 
-Vormundschaftliche Angaben
-im Allgemeinen
-
-3.4.1.1
-
-Versichertennummer nach AHVG
-
-M M L
-
-L L
-
-3.4.1.2
-
-Identifikationsnummer der
-Einwohnerkontrolle
-
-M M L
+Angaben über die Massnahme
 
 L
 
-3.4.1.3
+L
+L
 
-ZPV-Nummer
+L
+L
 
-M M L
+L
 
-L L
+L
 
-3.4.1.4
+L
 
-Vertretungsart
-(Vormund/Beistand/Beirat)
+L
 
-M M L
+L
 
-L L
+L
 
-3.4.1.5
+L
+L
 
-Gültigkeitsperiode der
-M M L
-vormundschaftlichen Massnahme
-
-L L
-
-3.4.1.6
-
-Hinweis zur vormundschaftlichen
-Massnahme
-
-M M L
-
-L L
-
-3.4.1.7
-
-Artikel des ZGB der
-M M L
-vormundschaftlichen Massnahme
+L
 
 L L
 
 L
 
+L L
+
+L
+
+3.4.1.1 Versichertennummer nach AHVG der mit
+der Massnahme beauftragten Person
+
+MML
+
+LL
+
+3.4.1.2 Identifikationsnummer der
+Einwohnerkontrolle der mit der
+Massnahme beauftragten Person
+
+MML
+
+L
+
+3.4.1.3 ZPV-Nummer der mit der Massnahme
+beauftragten Person
+
+MML
+
+LL
+
+L
+
+3.4.1.4 Art des Auftrags
+MML
+(Vormundin/Vormund/Beiständin/Beistand)
+
+LL
+
+L
+
+3.4.1.5 Gültigkeitsperiode der Massnahme
+
+MML
+
+LL
+
+3.4.1.6 Hinweis zur Massnahme
+
+MML
+
+LL
+
+L
+
+3.4.1.7 Artikel des Zivilgesetzbuches, der die
+Massnahme regelt
+
+MML
+
+LL
+
+L
+
+3.4.2.1 Geburtsdatum (TT.MM.JJJJ)
+
+MML
+
+LL
+
+L
+
+L
+
+L
+
+L L
+
+3.4.2.2 Geburtsjahr (JJJJ)
+
+MML
+
+LL
+
+L
+
 L
 
 L
 
 L
-L
 
-L
+3.4.2.3 amtlicher Name
 
-L
-L
+MML
 
-L
-
-L
-
-L
+LL
 
 L
 
@@ -3123,7 +3093,13 @@ L
 
 L
 
-L
+L L
+
+3.4.2.4 Rufname
+
+MML
+
+LL
 
 L
 
@@ -3133,344 +3109,322 @@ L
 
 L
 
-L
-
-L
-
-L
-
-L
+L L
 
 3.4.2
 
-Angaben zur Vormundschaft
-betreffend die natürliche Person
+L
 
-3.4.2.1
+L
 
-Geburtsdatum (TT.MM.JJJJ)
+L
 
-M M L
+L L
+L
+
+L L L
+
+L
+
+L
+
+L L L
+
+L
+
+L
+
+L L L
+
+L
+
+Angaben über die von der Massnahme
+betroffene Person
+
+3.4.2.5 Vornamen
+
+MML
+
+LL
+
+L
+
+L
+
+L
+
+L
 
 L L
 
+3.4.2.6 Wohnadresse
+
+MML
+
+LL
+
+L
+
 L
 
 L
 
-3.4.2.2
-
-Geburtsjahr (JJJJ)
-
-M M L
+L
 
 L L
 
-L
+3.4.2.7 Administrative Wohnungsnummer
+
+MML
+
+LL
 
 L
 
-3.4.2.3
+3.4.2.8 Auslandort
 
-amtlicher Name
+MML
 
-M M L
+LL
 
-L L
+3.4.2.9 Land
 
-L
+MML
 
-L
+LL
 
-L
+3.4.2.10 Gebäudeidentifikator
 
-3.4.2.4
+MML
 
-Rufname
+3.4.2.11 Wohnungsidentifikator
 
-M M L
-
-L L
-
-L
-
-L
-
-L
-
-3.4.2.5
-
-Vornamen
-
-M M L
-
-L L
-
-L
-
-L
-
-L
-
-3.4.2.6
-
-Wohnadresse
-
-M M L
-
-L L
-
-L
-
-L
-
-L
-
-3.4.2.7
-
-administrative Wohnungsnummer M M L
-
-L L
-
-L
-
-[Fassung vom 1. 7. 2009]
-
-3.4.2.8
-
-Auslandort
-
-M M L
-
-L L
-
-L
-
-3.4.2.9
-
-Land
-
-M M L
-
-L L
-
-L
-
-3.4.2.10
-
-Gebäudeidentifikator
-
-M M L
-
-3.4.2.11
-
-Wohnungsidentifikator
-
-M M L
+MML
 
 3.4.3
 
-Angaben zur
-vormundschaftlichen Behörde
+L
 
-3.4.3.1
+L
+L
 
-Bezeichnung der Behörde
-
-M M L
-
-L L
+L
 
 L
 
 L
 
-3.4.3.2
+L
 
-Korrespondenzsprache
+L
 
-M M L
+L
+L
 
-L L
+Angaben zur Kindes- und
+Erwachsenenschutzbehörde
+
+3.4.3.1 Bezeichnung der Behörde
+
+MML
+
+LL
 
 L
 
 L
 
-3.4.3.3
-
-Liquidationsdatum
-
-M M L
-
-L L
+L
 
 L
 
-3.4.3.4
+3.4.3.2 Korrespondenzsprache
 
-Rechtsform
+MML
 
-M M L
-
-L L
-
-L
-
-3.4.3.5
-
-Adresszusatz
-
-M M L
-
-L L
+LL
 
 L
 
 L
 
-3.4.3.6
+L
 
-Hausnummer
+L
 
-M M L
+3.4.3.3 Liquidationsdatum
 
-L L
+MML
+
+LL
 
 L
 
 L
 
-3.4.3.7
+L
 
-Ort
+3.4.3.4 Rechtsform
 
-M M L
+MML
 
-L L
+LL
 
 L
 
 L
 
-3.4.3.8
+L
 
-Postleitzahl
+3.4.3.5 Adresszusatz
 
-M M L
+MML
 
-L L
+LL
 
 L
 
 L
 
-3.4.3.9
+L
 
-Strassenbezeichnung
+L
 
-M M L
+3.4.3.6 Hausnummer
 
-L L
+MML
+
+LL
 
 L
 
 L
 
-3.4.3.10
-
-administrative Wohnungsnummer M M L
-
-L L
+L
 
 L
 
-[Fassung vom 1. 7. 2009]
+3.4.3.7 Ort
 
-3.4.3.11
+MML
 
-Auslandort
-
-M M L
-
-L L
+LL
 
 L
 
-3.4.3.12
-
-Land
-
-M M L
-
-L L
+L
 
 L
 
-3.4.3.13
+L
 
-Gebäudeidentifikator
+3.4.3.8 Postleitzahl
 
-M M L
+MML
 
-3.4.3.14
+LL
 
-Wohnungsidentifikator
+L
 
-M M L
+L
+
+L
+
+L
+
+3.4.3.9 Strassenbezeichnung
+
+MML
+
+LL
+
+L
+
+L
+
+L
+
+L
+
+3.4.3.10 Administrative Wohnungsnummer
+
+MML
+
+LL
+
+L
+
+3.4.3.11 Auslandort
+
+MML
+
+LL
+
+L
+
+L
+
+L
+
+3.4.3.12 Land
+
+MML
+
+LL
+
+L
+
+L
+
+L
+
+3.4.3.13 Gebäudeidentifikator
+
+MML
+
+3.4.3.14 Wohnungsidentifikator
+
+MML
 
 3.5
 
-Angaben zu einer
-Kontaktperson (Vertretung)
+Angaben zu einer Kontaktperson
+(Vertretung)
 
 3.5.1
 
-Kontaktperson Natürliche
-Person (Vertretung)
+Kontaktperson natürliche Person
+(Vertretung)
 
-3.5.1.1
-
-Versichertennummer nach AHVG
-der Kontaktperson
-
-M M L L
-
-L
-
-3.5.1.2
-
-Identifikationsnummer der
-Einwohnerkontrolle der
+3.5.1.1 Versichertennummer nach AHVG der
 Kontaktperson
 
-M M L
-
-L
-
-3.5.1.3
-
-ZPV-Nummer der Kontaktperson
-
-M M L L
-
-L
-
-3.5.1.4
-
-Amtlicher Name
-
-M M L L
+MMLL
 
 L
 
 L
 
-3.5.1.5
+3.5.1.2 Identifikationsnummer der
+Einwohnerkontrolle der Kontaktperson
 
-Rufname
+MML
 
-M M L L
+L
+
+L
+
+3.5.1.3 ZPV-Nummer der Kontaktperson
+
+MMLL
+
+L
+
+L
+
+3.5.1.4 Amtlicher Name
+
+MMLL
 
 L
 
@@ -3478,154 +3432,147 @@ L
 
 L
 
-3.5.1.6
+L
 
-Vornamen
+3.5.1.5 Rufname
 
-M M L L
+MMLL
 
 L
 
 L
 
-3.5.1.7
+L
 
-Wohnadresse
+L
 
-M M L L
+3.5.1.6 Vornamen
+
+MMLL
 
 L
 
 L
 
-3.5.1.8
-
-Auslandort
-
-M M L
+L
 
 L
 
-3.5.1.9
+3.5.1.7 Wohnadresse
 
-Land
+MMLL
 
-M M L L
+L
+
+L
+
+L
+
+L
+
+3.5.1.8 Auslandort
+
+MML
+
+L
+
+L
+
+L
+
+3.5.1.9 Land
+
+MMLL
+
+L
+
+L
 
 L
 
 3.5.2
 
-Kontaktperson Juristische
-Person oder Körperschaften,
+Kontaktperson juristische Person oder
+Körperschaften,
 Personengemeinschaften und
 Einzelfirmen (Vertretung)
 
-3.5.2.1
+3.5.2.1 ZPV-Nummer
 
-ZPV-Nummer
-
-M M L L
+MMLL
 
 L
 
-3.5.2.2
+3.5.2.2 Versichertennummer nach AHVG der
+Kontaktperson
 
-Versichertennummer nach AHVG
-
-M M L L
-
-L
-
-[Fassung der Kontaktperson
-vom 1. 7.
-2009]
-
-3.5.2.3
-
-Bezeichnung der Behörde
-
-M M L L
+MMLL
 
 L
 
-3.5.2.4
+3.5.2.3 Bezeichnung der Behörde
 
-Korrespondenzsprache
-
-M M L
+MMLL
 
 L
 
-3.5.2.5
+3.5.2.4 Korrespondenzsprache
 
-Rechtsform
-
-M M L
+MML
 
 L
 
-3.5.2.6
+3.5.2.5 Rechtsform
 
-Adresszusatz
-
-M M L L
+MML
 
 L
 
-3.5.2.7
+3.5.2.6 Adresszusatz
 
-Hausnummer
-
-M M L L
+MMLL
 
 L
 
-3.5.2.8
+3.5.2.7 Hausnummer
 
-Ort
-
-M M L L
+MMLL
 
 L
 
-3.5.2.9
+3.5.2.8 Ort
 
-Postleitzahl
-
-M M L L
+MMLL
 
 L
 
-3.5.2.10
+3.5.2.9 Postleitzahl
 
-Strassenbezeichnung
-
-M M L L
+MMLL
 
 L
 
-3.5.2.11
+3.5.2.10 Strassenbezeichnung
 
-administrative Wohnungsnummer M M L L
-
-L
-
-[Fassung vom 1. 7. 2009]
-
-3.5.2.12
-
-Auslandort
-
-M M L
+MMLL
 
 L
 
-3.5.2.13
+3.5.2.11 Administrative Wohnungsnummer
 
-Land
+MMLL
 
-M M L L
+L
+
+3.5.2.12 Auslandort
+
+MML
+
+L
+
+3.5.2.13 Land
+
+MMLL
 
 L
 
@@ -3635,8 +3582,7 @@ Zustelladresse
 
 4.1
 
-Adresstyp
-(Postfach/Zustelladresse)
+Adresstyp (Postfach/Zustelladresse)
 
 4.2
 
@@ -3644,7 +3590,22 @@ Zustelladresse (Postfach)
 
 4.2.1
 
-M M L L
+MMLL
+
+L LL L
+
+L
+
+L
+
+L L
+
+Gültigkeitsperiode der Zustelladresse
+(Postfach)
+
+MMLL
+
+L
 
 L L
 
@@ -3652,62 +3613,49 @@ L
 
 L
 
-L
-
-Gültigkeitsperiode der
-Zustelladresse (Postfach)
-
-M M L L
-
-L
-
-L
-
-L
-
-L
+L L
 
 4.2.2
 
 Postfach
 
-M M L L
+MMLL
+
+L LL L
+
+L
+
+L
 
 L L
-
-L
-
-L
-
-L
 
 4.2.3
 
 Ort
 
-M M L L
+MMLL
+
+L LL L
+
+L
+
+L
 
 L L
-
-L
-
-L
-
-L
 
 4.2.4
 
 Postleitzahl
 
-M M L L
+MMLL
+
+L LL L
+
+L
+
+L
 
 L L
-
-L
-
-L
-
-L
 
 4.3
 
@@ -3715,78 +3663,119 @@ Zustelladresse
 
 4.3.1
 
-Gültigkeitsperiode der
-Zustelladresse
+Gültigkeitsperiode der Zustelladresse
 
-M M L L L
-
-L
+MMLLL
 
 L
 
 L
 
+L L
+
 L
 
 L
+
+L L
 
 4.3.2
 
 Adresszusatz
 
-M M L L L
+MMLLL
 
 L
 
 L
 
-L
+L L
 
 L
 
 L
+
+L L
 
 4.3.3
 
 Hausnummer
 
-M M L L L
+MMLLL
+
+L
+
+L LL L L L
 
 L
 
 L L
-
-L
-
-L
-
-L
-
-L
 
 4.3.4
 
 Ort
 
-M M L L L
+MMLLL
+
+L
+
+L LL L L L
 
 L
 
 L L
-
-L
-
-L
-
-L
-
-L
 
 4.3.5
 
 Postleitzahl
 
-M M L L L
+MMLLL
+
+L
+
+L LL L
+
+L
+
+L
+
+L L
+
+4.3.6
+
+Strassenbezeichnung
+
+MMLLL
+
+L
+
+L L
+
+L L L
+
+L
+
+L L
+
+4.3.7
+
+Administrative Wohnungsnummer
+
+MMLLL
+
+L L
+
+L
+
+L
+
+4.3.8
+
+Auslandort
+
+MML
+
+L
 
 L
 
@@ -3796,70 +3785,31 @@ L
 
 L
 
-L
-
-4.3.6
-
-Strassenbezeichnung
-
-M M L L L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-4.3.7
-
-administrative Wohnungsnummer M M L L L
-
-L
-
-L
-
-L
-L
-
-[Fassung vom 1. 7. 2009]
-
-4.3.8
-
-Auslandort
-
-M M L
-
-L
-
-L
-
-L
-
-L
+L L
 
 4.3.9
 
 Land
 
-M M L L L
+MMLLL
+
+L
+
+L L
 
 L
 
 L
 
-L
+L L
 
 4.3.10
 
 Gebäudeidentifikator
 
-M M L
+MML
+
+L
 
 L
 
@@ -3867,14 +3817,15 @@ L
 
 Wohnungsidentifikator
 
-M M L
+MML
+
+L
 
 L
 
 5.
 
-Merkmale aus dem
-Stimmregister
+Merkmale aus dem Stimmregister
 
 5.1
 
@@ -3884,7 +3835,7 @@ Stimm- und Wahlrecht
 
 Passives Wahlrecht
 
-M M
+MM
 
 L
 
@@ -3892,7 +3843,7 @@ L
 
 Stimm- und Wahlrecht Bund
 
-M M
+MM
 
 L
 
@@ -3900,7 +3851,7 @@ L
 
 Stimm- und Wahlrecht Kanton
 
-M M
+MM
 
 L
 
@@ -3908,7 +3859,9 @@ L
 
 Stimm- und Wahlrecht Region
 
-M M
+MM
+
+L
 
 L
 
@@ -3916,7 +3869,7 @@ L
 
 Stimm- und Wahlrecht Gemeinde
 
-M M
+MM
 
 L
 
@@ -3927,68 +3880,67 @@ Kurzbezeichnung und Nummer)
 
 5.2.1
 
-Wahlkreis für Stimm- und
-Wahlrecht Bund
-
-M M
+Wahlkreis für Stimm- und Wahlrecht Bund M M
 
 L
 
 5.2.2
 
-Wahlkreis für Stimm- und
-Wahlrecht Kanton
+Wahlkreis für Stimm- und Wahlrecht
+Kanton
 
-M M
+MM
 
 L
 
 5.2.3
 
-Wahlkreis für Stimm- und
-Wahlrecht Region
+Wahlkreis für Stimm- und Wahlrecht
+Region
 
-M M
+MM
 
 L
 
 5.2.4
 
-Wahlkreis für Stimm- und
-Wahlrecht Gemeinde
+Wahlkreis für Stimm- und Wahlrecht
+Gemeinde
 
-M M
+MM
 
 L
 
 5.3
 
-Auslandschweizerinnen und schweizer
+Auslandschweizerinnen und -schweizer
 
 5.3.1
 
-Auslandschweizerin oder schweizer (ja/nein)
+Auslandschweizerin oder -schweizer
+(ja/nein)
 
-M M
+MM
 
 L
 
 5.3.2
 
-Für Auslandschweizerinnen und schweizer: Datum der Eintragung
-ins Stimmregister oder der
-Erneuerung des Stimmrechts
+Für Auslandschweizerinnen und schweizer: Datum der Eintragung ins
+Stimmregister oder der Erneuerung des
+Stimmrechts
 
-M M
+MM
 
 L
 
 5.3.3
 
-Für Auslandschweizerinnen und - M M
-schweizer: Datum, an dem das
+Für Auslandschweizerinnen und schweizer: Datum, an dem das
 Stimmrecht erlischt, wenn es nicht
 erneuert wurde
+
+MM
 
 L
 
@@ -4002,13 +3954,10 @@ Behörden:
 4. Steuerverwaltung des Kantons Bern
 5. Ausgleichskasse des Kantons Bern
 6. Burgergemeinden und bürgerliche Korporationen gemäss Artikel 14 Buchstabe c
-
-L
-
-L
-
 7. Amt für Migration und Personenstand [Fassung vom 30. 6. 2010]
 8. Amt für Bevölkerungsschutz, Sport und Militär (BSM) [Eingefügt am 1. 7. 2009]
+8a. Die für die Wehrpflichtersatzabgabe zuständige Organisationseinheit des Amtes für
+Bevölkerungsschutz, Sport und Militär [Eingefügt am 24. 10. 2012]
 9. Abteilung Wahlen und Abstimmungen der Staatskanzlei und ihre Beauftragten [Eingefügt am 30.
 6. 2010]
 
@@ -4018,6 +3967,10 @@ L
 13. Amt für Sozialversicherungen [Eingefügt am 26. 10. 2011]
 14. Koordinationsstelle Strafregister und DNA [Eingefügt am 26. 10. 2011]
 15. Sanitätsnotrufzentrale [Eingefügt am 26. 10. 2011]
+16. Kantonsarztamt [Eingefügt am 24. 10. 2012]
+17. Kindes- und Erwachsenenschutzbehörde [Eingefügt am 24. 10. 2012]
+18. Mittelschul- und Berufsbildungsamt [Eingefügt am 24. 10. 2012]
+
 Anhang 2
 zu Artikel 2, 3 und 34
 ZPV-Profile
@@ -4352,12 +4305,6 @@ L
 
 M
 
-L
-
-L
-
-9
-
 1.2.15
 
 Angabe, ob eine Ehe getrennt
@@ -4418,12 +4365,26 @@ L
 
 M
 
+L
+
+L
+
+L
+
+9
+
 1.2.19
+[Fassung
+vom 1. 7.
+2009]
+
+1.2.20
 
 Nummer des früheren
 L
 Zentralen Ausländerregisters
 des Bundes
+Gültigkeitsperiode der
 
 L
 
@@ -4432,16 +4393,6 @@ L
 L
 
 M
-
-[Fassung
-vom 1. 7.
-2009]
-
-1.2.20
-
-Gültigkeitsperiode der
-
-L
 
 L
 
@@ -4610,16 +4561,19 @@ M
 Gültigkeitsperiode der Daten
 über juristische Personen
 
-1.4
-
-Angaben zu
-Körperschaften,
-Personengemeinschaften
-und Einzelfirmen
-
-1.4.1
+L
 
 L
+
+L
+
+L
+
+M
+
+1.3.11
+
+UnternehmensIdentifikationsnummer (UID)
 
 L
 
@@ -4630,6 +4584,38 @@ L
 L
 
 M
+
+Status des Eintrags im UIDRegister
+
+L
+
+L
+
+L
+
+L
+
+M
+
+[Eingefügt
+am 24. 10.
+2012]
+
+1.3.12
+[Eingefügt
+am 24. 10.
+2012]
+
+L
+
+1.4
+
+Angaben zu
+Körperschaften,
+Personengemeinschaften
+und Einzelfirmen
+
+1.4.1
 
 Bezeichnung der
 Körperschaft,
@@ -4744,9 +4730,7 @@ M
 
 Liquidationsdatum
 
-L
-
-L
+1.4.9
 
 L
 
@@ -4755,8 +4739,6 @@ L
 L
 
 M
-
-1.4.9
 
 Firmenidentifikationsnummer L
 des Eidgenössischen Amtes
@@ -4800,9 +4782,58 @@ L
 
 L
 
+M
+
+1.4.12
+
+UnternehmensIdentifikationsnummer (UID)
+
+L
+
+L
+
+L
+
 L
 
 M
+
+Status des Eintrags im UIDRegister
+
+L
+
+L
+
+L
+
+L
+
+M
+
+L
+
+L
+
+L
+
+M
+
+L
+
+L
+
+L
+
+M
+
+[Eingefügt
+am 24. 10.
+2012]
+
+1.4.13
+[Eingefügt
+am 24. 10.
+2012]
 
 2.
 
@@ -4821,19 +4852,9 @@ Strassenbezeichnung,
 Hausnummer, Postleitzahl,
 Ort)
 
-L
-
-L
-
-L
-
-L
-
-M
-
 2.1.2
 
-administrative
+Administrative
 Wohnungsnummer [Fassung
 
 L
@@ -4842,7 +4863,7 @@ L
 
 L
 
-M
+L
 
 L
 
@@ -4955,7 +4976,7 @@ M
 
 2.2.4
 
-administrative
+Administrative
 Wohnungsnummer [Fassung
 
 L
@@ -5108,7 +5129,7 @@ M
 
 2.3.2
 
-administrative
+Administrative
 Wohnungsnummer [Fassung
 
 L
@@ -5245,7 +5266,7 @@ M
 
 2.4.4
 
-administrative
+Administrative
 Wohnungsnummer [Fassung
 
 L
@@ -5431,8 +5452,6 @@ L
 
 M
 
-M
-
 2.5.4
 
 Ort
@@ -5446,6 +5465,8 @@ L
 L
 
 L
+
+M
 
 M
 
@@ -5730,92 +5751,133 @@ L
 M
 
 4.2
-
-Vormundschaftsbeziehung
-für natürliche Personen
+[Fassung
+vom 24. 10.
+2012]
 
 4.2.1
-
-ZPV-Nummer des
-Vormundes (inkl. den
-Merkmalen 1.1.2, 1.2.3, 1.2.7,
-1.2.15, 1.2.17, 1.3.1,
-1.4.1,2.1.1 -2.1.3,2.2.2-2.2.6)
-
-L
-
-L
-
-M
+[Fassung
+vom 24. 10.
+2012]
 
 4.2.2
-
-ZPV-Nummer des Mündels
-(inkl. den Merkmalen 1.1.2,
-1.2.3, 1.2.4, 1.2.7, 1.2.15,
-1.2.17, 2.1.1 -2.1.4)
-
-L
-
-L
-
-M
+[Fassung
+vom 24. 10.
+2012]
 
 4.2.3
-
-Gültigkeitsperiode der
-Vormundschaftsbeziehung
-(Sicht natürliche Person)
-
-L
-
-L
-
-M
+[Fassung
+vom 24. 10.
+2012]
 
 4.3
-
-Vormundschaftsbeziehung
-für Behörden
+[Fassung
+vom 24. 10.
+2012]
 
 4.3.1
-
-ZPV-Nummer des
-Vormundes (inkl. den
-Merkmalen 1.1.2, 1.2.3, 1.2.7,
-1.2.15, 1.2.17, 1.3.1,
-1.4.1,2.2.1, 2.2.2-2.2.8)
-
-L
-
-L
-
-M
+[Fassung
+vom 24. 10.
+2012]
 
 4.3.2
-
-ZPV-Nummer des Mündels
-(inkl. den Merkmalen 1.1.2,
-1.2.3, 1.2.7, 1.2.15, 1.2.17,
-2.1.1 - 2.1.3)
-
-L
-
-L
-
-M
+[Fassung
+vom 24. 10.
+2012]
 
 4.3.3
+[Fassung
+vom 24. 10.
+2012]
 
-Gültigkeitsperiode
-Vormundschaftsbeziehung
-(Sicht Behörde)
+Vormundschaft oder
+Beistandschaft durch eine
+Privatperson
+ZPV-Nummer der
+Vormundin/des
+Vormundes/der
+Beiständin/des Beistandes
+(inkl. der Merkmale 1.1.2,
+1.2.3, 1.2.7, 1.2.15, 1.2.17,
+1.3.1, 1.4.1, 2.1.1–2.1.3,
+2.2.2–2.2.6)
 
 L
 
 L
 
 M
+
+ZPV-Nummer der unter
+Vormundschaft oder
+umfassender Beistandschaft
+stehenden Person (inkl. der
+Merkmale 1.1.2, 1.2.3, 1.2.4,
+1.2.7, 1.2.15, 1.2.17, 2.1.1–
+2.1.4)
+
+L
+
+L
+
+M
+
+Gültigkeitsperiode der
+Vormundschafts- oder
+Beistandschaftsbeziehung
+(Sicht der beauftragten
+Person)
+
+L
+
+L
+
+M
+
+ZPV-Nummer der
+Vormundin/des
+Vormundes/der
+Beiständin/des Beistandes
+(inkl. der Merkmale 1.1.2,
+1.2.3, 1.2.7, 1.2.15, 1.2.17,
+1.3.1, 1.4.1, 2.1.1, 2.2.2–
+2.2.8)
+
+L
+
+L
+
+M
+
+ZPV-Nummer der unter
+Vormundschaft oder
+umfassender Beistandschaft
+stehenden Person (inkl. der
+Merkmale 1.1.2, 1.2.3, 1.2.7,
+1.2.15, 1.2.17, 2.1.1–2.1.3)
+
+L
+
+L
+
+M
+
+Gültigkeitsperiode der
+Vormundschafts- oder
+Beistandschaftsbeziehung
+(Sicht der beauftragten
+Person)
+
+L
+
+L
+
+M
+
+Vormundschaft oder
+Beistandschaft durch eine
+behördlich oder
+berufsmässig tätige Person
 
 Legende:
 M: Lese- und Schreibberechtigung
@@ -5849,8 +5911,9 @@ Erweiterte Auskunft
 
 5
 
-Erweiterte Auskunft mit
-Vormundschaftsbeziehungen
+Erweiterte Auskunft mit Angaben über
+Vormundschaften und umfassende
+Beistandschaften [Fassung vom 24. 10. 2012]
 
 6
 
@@ -5866,7 +5929,9 @@ Mutation von Standarddaten
 
 9
 
-Mutation von Vormundschaftsdaten
+Mutation von Daten zu Vormundschaften und
+umfassenden Beistandschaften [Fassung vom 24.
+10. 2012]
 
 Anhang 3 [Fassung vom 30. 6. 2010]
 zu Artikel 2 und 34
@@ -5983,38 +6048,9 @@ L
 4.2 [Fassung Amt für Sozialversicherungen L
 vom 26. 10.
 (ASV) *
-
-L
-L
-
 2011]
 
-4.3
-
-Ausgleichskasse des
-Kantons Bern (AKB)*
-
-5.
-
-Polizei- und Militärdirektion L
-(POM)
-
-5.1
-[Aufgehoben
-am 30. 6.
-2010]
-
-5.2
-5.2.1...
-[Aufgehoben
-am 26. 10.
-2011]
-
-Amt für Migration und
-Personenstand *
-
 L
-
 L
 
 6
@@ -6024,6 +6060,35 @@ L
 8
 
 9
+
+4.3
+
+Ausgleichskasse des
+Kantons Bern (AKB)*
+
+L
+
+5.
+
+Polizei- und Militärdirektion L
+(POM)
+
+L
+
+5.1
+[Aufgehoben
+am 30. 6.
+2010]
+
+5.2
+
+Amt für Migration und
+Personenstand *
+
+5.2.1...
+[Aufgehoben
+am 26. 10.
+2011]
 
 5.2.2
 
@@ -6132,26 +6197,39 @@ M
 [Eingefügt am Auftragsverhältnis
 1. 7. 2009]
 
-6.2
-
-Amt für Informatik und
+6.2 [Fassung Amt für Informatik und
+vom 24. 10.
 Organisation (KAIO)
 
 L
 
-6.2.1
+L
 
-Abteilung Applikations- und
-Datenmanagement
+M
 
 L
+
+L
+
+L
+
+L
+
+M
+
+M
+
+2012]
+
+6.2.1...
+[Aufgehoben
+am 24. 10.
+2012]
 
 6.2.2
-
-Abteilung IT-Management
-FIN
-
-L
+[Aufgehoben
+am 24. 10.
+2012]
 
 6.2.3
 
@@ -6164,6 +6242,10 @@ L
 
 Erziehungsdirektion (ERZ) L
 *
+
+M
+
+M
 
 7.1
 
@@ -6228,31 +6310,6 @@ Regierungsstatthalterämter
 
 L
 
-L
-
-M
-
-L
-
-L
-
-M
-
-M
-
-L
-L
-
-L
-
-L
-
-L
-
-M
-
-M
-
 9.2
 
 Betreibungs- und
@@ -6299,6 +6356,10 @@ L
 10.4
 
 Koordinationsstelle
+
+L
+
+L
 
 L
 
@@ -6368,8 +6429,6 @@ M
 
 M
 
-M
-
 [Eingefügt am Bern, Biel und Thun
 1. 7. 2009]
 
@@ -6401,6 +6460,8 @@ Religionsgemeinschaften
 L
 
 L
+
+M
 
 Legende:
 M: Zuordnung des entsprechenden Profils gemäss Anhang 2, welches Lese- und Schreibberechtigungen
@@ -6475,3 +6536,5 @@ spätestens am 30. November 2011 um.
 BAG 11–120, in Kraft am 1. 1. 2012
 26.10.2011 V
 BAG 11–129, in Kraft am 1. 1. 2012
+24.10.2012 V
+BAG 12–96, in Kraft am 1. 1. 2013
