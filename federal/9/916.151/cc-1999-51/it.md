@@ -4,8 +4,8 @@ sr: "916.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/51"
 title: "Ordinanza del 7 dicembre 1998 concernente la produzione e la commercializzazione del materiale vegetale di moltiplicazione (Ordinanza sul materiale di moltiplicazione)"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20110701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/51/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-51-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ del materiale vegetale di moltiplicazione
 916.151
 
 (Ordinanza sul materiale di moltiplicazione)1
-del 7 dicembre 1998 (Stato 1° luglio 2010)
+del 7 dicembre 1998 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 148a capoverso 3, 159a, 160 capoversi 1–5, 161, 162, 164 e 177
@@ -51,7 +51,7 @@ con i quali la Svizzera non ha convenuto il riconoscimento reciproco delle dispo
 
 RU 1999 420
 1
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2327).
 2
 RS 910.1
@@ -62,7 +62,7 @@ Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003 concernente la modifica d
 in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
 (RU 2003 4793).
 5
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2327).
 
 1
@@ -133,14 +133,14 @@ qualsiasi altra varietà nota, indipendentemente dall’origine, artificiale o
 naturale, della varietà iniziale da cui deriva,
 2. le cui caratteristiche possono essere riconosciute e descritte con precisione;
 
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2327).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2327).
+
+Ordinanza sulle sementi
 
 916.151
-
-O sulle sementi
 
 d.
 
@@ -187,17 +187,9 @@ Paese d’esportazione o di un servizio accreditato.
 
 documenti di cui al capoverso 4 vengono respinte o, se sussiste un pericolo, distrutte.
 
-Sezione 2: Catalogo ed elenco delle varietà
-Art. 4
-
-Catalogo delle varietà
-
-1 Il Dipartimento federale dell’economia (Dipartimento) determina le specie per le
-
-quali è allestito un catalogo delle varietà.
 8
 
-Introdotto dal n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2399).
+Introdotto dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2399).
 
 3
 
@@ -205,11 +197,19 @@ Introdotto dal n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 201
 
 Agricoltura
 
+Sezione 2: Catalogo ed elenco delle varietà
+Art. 4
+
+Catalogo delle varietà
+
+1 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)9
+
+determina le specie per le quali è allestito un catalogo delle varietà.
 2 Esso disciplina la procedura relativa all’esame delle varietà e all’ammissione nel
 catalogo nonché il diritto di accesso ai documenti.
 3 L’Ufficio federale è autorizzato a emanare il catalogo delle varietà tramite ordi-
 
-nanza.9
+nanza.10
 Art. 5
 
 Condizioni di ammissione
@@ -234,11 +234,10 @@ momento;
 d.
 
 la designazione delle varietà adempie le esigenze di cui all’articolo 6 della
-legge del 20 marzo 197510 sulla protezione delle novità vegetali.
+legge del 20 marzo 197511 sulla protezione delle novità vegetali.
 
-2 Il Dipartimento può prevedere deroghe alle condizioni di ammissione segnata-
+2 Il DEFR può prevedere deroghe alle condizioni di ammissione segnatamente per:
 
-mente per:
 a.
 
 le varietà destinate esclusivamente alla commercializzazione all’estero, fatte
@@ -256,12 +255,33 @@ d.
 
 le componenti di varietà e i miscugli di linee;
 
-e.11 le varietà di graminacee da foraggio destinate esclusivamente ad uso non
+e.12 le varietà di graminacee da foraggio destinate esclusivamente ad uso non
 agricolo.
 3 Esso può stabilire condizioni specifiche relative al valore agronomico e di utilizza-
 
 zione; per determinate specie può fissare condizioni supplementari a quelle di cui nel
 capoverso 1.
+
+9
+
+10
+11
+12
+
+4
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011
+(RU 2011 2399).
+RS 232.16
+Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 943).
+
+Ordinanza sulle sementi
+
+916.151
+
 4 A titolo eccezionale, l’Ufficio federale può ammettere una varietà che non adempie
 le condizioni di cui al capoverso 3 se presenta caratteristiche positive che compensano ampiamente determinate lacune.
 
@@ -272,22 +292,6 @@ Selezione per la conservazione
 1 Il costitutore o il suo rappresentante sottopongono all’Ufficio federale le descri-
 
 zioni dei metodi di selezione per la conservazione di cui all’articolo 5 capoverso 1
-
-9
-10
-11
-
-4
-
-Nuovo testo giusta il n. I dell'O del 25 mag. 2011, in vigore dal 1° lug. 2011
-(RU 2011 2399).
-RS 232.16
-Introdotto dal n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 943).
-
-916.151
-
-O sulle sementi
-
 lettera c. L’Ufficio federale riconosce il metodo se questo consente di mantenere la
 varietà conforme alla descrizione depositata all’atto dell’ammissione.
 2 La selezione per la conservazione può essere effettuata all’estero se il controllo
@@ -295,9 +299,9 @@ varietà conforme alla descrizione depositata all’atto dell’ammissione.
 praticato è parificato a quello esistente in Svizzera.
 Art. 7
 
-Durata dell’ammissione nel catalogo delle varietà12
+Durata dell’ammissione nel catalogo delle varietà13
 
-1 Una varietà è ammessa per dieci anni nel catalogo delle varietà.13
+1 Una varietà è ammessa per dieci anni nel catalogo delle varietà.14
 2 L’ammissione di una varietà può essere rinnovata per periodi di dieci anni nella
 
 misura in cui siano sempre adempiute le condizioni relative alla distinzione, alla stabilità e all’omogeneità.
@@ -323,30 +327,17 @@ c.
 
 su domanda del costitutore o del suo rappresentante, salvo se rimane garantita una selezione per la conservazione;
 
-d.14 se la varietà produce effetti collaterali inaccettabili per le persone, gli animali o l’ambiente;
-e.15 se le condizioni per l’applicazione delle misure preventive secondo l’articolo 148a capoverso 1 LAgr sono adempiute.
-Art. 9
+d.15 se la varietà produce effetti collaterali inaccettabili per le persone, gli animali o l’ambiente;
+e.16 se le condizioni per l’applicazione delle misure preventive secondo l’articolo 148a capoverso 1 LAgr sono adempiute.
 
-Elenco delle varietà
-
-1 Il Dipartimento determina le specie per le quali è allestito un elenco; esso fissa le
-
-condizioni per l’ammissione e lo stralcio.
-2 Esso
-
-disciplina la procedura relativa all’esame delle varietà e all’ammissione
-nell’elenco nonché il diritto di accesso ai documenti.
-
-3 L’Ufficio federale è competente di emanare elenchi delle varietà.
-
-12
 13
 14
 15
+16
 
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2327).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2327).
 Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
 Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
@@ -354,15 +345,29 @@ Introdotta dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2
 5
 
 916.151
-Art. 9a16
+Art. 9
 
 Agricoltura
+
+Elenco delle varietà
+
+1 Il DEFR determina le specie per le quali è allestito un elenco; esso fissa le condi-
+
+zioni per l’ammissione e lo stralcio.
+2 Esso
+
+disciplina la procedura relativa all’esame delle varietà e all’ammissione
+nell’elenco nonché il diritto di accesso ai documenti.
+
+3 L’Ufficio federale è competente di emanare elenchi delle varietà.
+
+Art. 9a17
 
 Varietà geneticamente modificate
 
 1 Il materiale di una varietà geneticamente modificata può essere commercializzato
 
-soltanto se la varietà è autorizzata.17
+soltanto se la varietà è autorizzata.18
 2 Se per la coltivazione viene utilizzata una varietà geneticamente modificata, anche
 
 le varietà da essa risultanti sono considerate geneticamente modificate, tranne nei
@@ -372,8 +377,8 @@ casi in cui è provato che la modificazione genetica non vi è più contenuta.
 geneticamente modificata, è necessaria una nuova autorizzazione.
 4 Il materiale di piante geneticamente modificate che non deve essere commercializ-
 
-zato come varietà necessita parimenti di un’autorizzazione.18
-Art. 9b19
+zato come varietà necessita parimenti di un’autorizzazione.19
+Art. 9b20
 
 Procedura d’autorizzazione per le varietà geneticamente
 modificate
@@ -381,12 +386,40 @@ modificate
 1 Le domande d’autorizzazione per le varietà geneticamente modificate devono
 essere presentate all’Ufficio federale.
 2 Oltre alle esigenze poste dalla presente ordinanza, i documenti relativi alla domanda devono soddisfare anche le esigenze di cui all’articolo 28 dell’ordinanza del
-10 settembre 200820 sull’emissione deliberata nell’ambiente (OEDA).21
+10 settembre 200821 sull’emissione deliberata nell’ambiente (OEDA).22
 3 L’Ufficio federale dirige e coordina la procedura d’autorizzazione tenuto conto
 
 dell’OEDA. Effettua gli esperimenti in pieno campo eventualmente necessari per il
-rilascio dell’autorizzazione soltanto se questi adempiono le esigenze dell’OEDA.22
+rilascio dell’autorizzazione soltanto se questi adempiono le esigenze dell’OEDA.23
 4 L’Ufficio federale rilascia l’autorizzazione per la messa in commercio soltanto se:
+
+17
+18
+19
+20
+21
+22
+23
+
+6
+
+Introdotto dal n. 3 dell’all. 5 all’O del 25 ago. 1999 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° nov. 1999 (RU 1999 2748).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2000, in vigore dal 1° lug. 2000
+(RU 2000 1646).
+Nuovo testo giusta il n. I dell’O del 5 giu. 2000, in vigore dal 1° lug. 2000
+(RU 2000 1646).
+Introdotto dal n. 3 dell’all. 5 all’O del 25 ago. 1999 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° nov. 1999 (RU 1999 2748).
+RS 814.911
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+
+Ordinanza sulle sementi
+
+916.151
 
 a.
 
@@ -401,39 +434,11 @@ la messa in commercio della varietà è stata autorizzata dalle autorità compet
 
 le condizioni di cui all’articolo 148a capoverso 1 LAgr sono adempiute,
 l’Ufficio federale può rifiutare l’autorizzazione, vincolarla a oneri o a condizioni
-oppure ritirarla per una varietà geneticamente modificata già in commercio.23
-
-16
-17
-18
-19
-20
-21
-22
-23
-
-6
-
-Introdotto dal n. 3 dell’all. 5 all’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° nov. 1999 (RU 1999 2748).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2000 (RU 2000 1646).
-Nuovo testo giusta il n. I dell’O del 5 giu. 2000 (RU 2000 1646).
-Introdotto dal n. 3 dell’all. 5 all’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° nov. 1999 (RU 1999 2748).
-RS 814.911
-Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
-
-916.151
-
-O sulle sementi
+oppure ritirarla per una varietà geneticamente modificata già in commercio.24
 
 Sezione 3:
 Certificazione, produzione, commercializzazione e divieto di
-utilizzazione24
+utilizzazione25
 Art. 10
 
 Categorie di materiale
@@ -467,18 +472,23 @@ materiale CAC (Conformitas Agraria Communitatis).
 2 Il materiale di prebase, il materiale di base e il materiale certificato costituiscono il
 
 materiale certificato in senso lato (s.l.).
-3 Per determinate specie, il Dipartimento può limitare la produzione e la commer-
+3 Per
 
-cializzazione a talune categorie.
+determinate specie, il DEFR può limitare la produzione e la commercializzazione a talune categorie.
+
 4 Per determinate specie, esso può definire il materiale di prebase mediante sinonimi.
-5 Il Dipartimento disciplina le esigenze specifiche che devono adempiere le diffe-
+5 Il
 
-renti categorie.
+DEFR disciplina le esigenze specifiche che devono adempiere le differenti
+categorie.
 Art. 11
 
 Certificazione del materiale
 
 1 Può essere certificato (s.l.) solo:
+
+24
+25
 
 a.
 
@@ -492,24 +502,9 @@ c.
 
 il materiale derivante direttamente da un materiale di categoria superiore
 secondo le norme di filiazione specifiche della specie;
-
-d.25 il materiale proveniente da colture di moltiplicazione che adempiono le esigenze di produzione;
-e.26 il materiale che adempie le esigenze in materia di composizione applicabili
-alla propria categoria.
-1bis Il Dipartimento può prevedere che il materiale di varietà ammesse o annunciate
-
-per l’ammissione in un catalogo estero o internazionale oppure in un elenco estero o
-internazionale possa essere certificato (s.l.), se le disposizioni per l’ammissione delle
-24
-25
-26
-
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4921).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2327).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2327).
 
 7
 
@@ -517,11 +512,18 @@ Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
 
 Agricoltura
 
+d.26 il materiale proveniente da colture di moltiplicazione che adempiono le esigenze di produzione;
+e.27 il materiale che adempie le esigenze in materia di composizione applicabili
+alla propria categoria.
+1bis Il DEFR può prevedere che il materiale di varietà ammesse o annunciate per
+
+l’ammissione in un catalogo estero o internazionale oppure in un elenco estero o
+internazionale possa essere certificato (s.l.), se le disposizioni per l’ammissione delle
 varietà in un simile catalogo o in un simile elenco sono equivalenti alle disposizioni
-della presente ordinanza e delle prescrizioni legali emanate in virtù della stessa.27
+della presente ordinanza e delle prescrizioni legali emanate in virtù della stessa.28
 2 Esso stabilisce le norme specifiche di filiazione e le esigenze che devono adem-
 
-piere le colture di moltiplicazione e le partite di materiale.28
+piere le colture di moltiplicazione e le partite di materiale.29
 3 Esso disciplina la procedura applicabile alla certificazione delle partite di mate-
 
 riale.
@@ -535,76 +537,80 @@ scimento giusta l’articolo 160 capoverso 2 della LAgr.
 2 Ottiene il riconoscimento per la produzione di materiale certificato (s.l.) chiunque
 
 dispone del personale e dell’attrezzatura che garantiscono una qualità di lavoro soddisfacente a tutti i livelli di produzione.
-3 Il Dipartimento fissa le esigenze applicabili alle aziende di produzione e disciplina
+3 Il DEFR fissa le esigenze applicabili alle aziende di produzione e disciplina la
 
-la procedura di riconoscimento.
+procedura di riconoscimento.
 4 Esso stabilisce le condizioni che regolano la produzione di miscugli.
 
 Art. 13
 
 Produzione di materiale non certificato (s.l.)
 
-1 Il Dipartimento può disciplinare esigenze specifiche applicabili alla produzione di
+1 Il DEFR può disciplinare esigenze specifiche applicabili alla produzione di mate-
 
-materiale commerciale, di materiale standard o di materiale CAC o ai miscugli e alle
+riale commerciale, di materiale standard o di materiale CAC o ai miscugli e alle
 partite di materiale delle suddette categorie.
 2 Esso può ordinare che le aziende che producono determinate specie soggiacciano
 
 al riconoscimento e stabilire le esigenze applicabili ai terreni di produzione. Disciplina la relativa procedura.
+
+26
+27
+28
+29
+
+8
+
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2327).
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+
+Ordinanza sulle sementi
+
 Art. 14
+
+916.151
 
 Condizioni per la commercializzazione
 
 1 Il materiale può essere commercializzato se:
 
-a.29 adempie le esigenze fissate per la relativa specie e categoria;
+a.30 adempie le esigenze fissate per la relativa specie e categoria;
 b.
 
 adempie le esigenze della legislazione in materia di protezione dei vegetali;
 
-c.30 la sua varietà figura in un catalogo delle varietà, se tale catalogo esiste per la
+c.31
+
+la sua varietà figura in un catalogo delle varietà, se tale catalogo esiste per la
 specie in questione o, se si tratta di specie per le quali è allestito un elenco
 delle varietà, essa figura in tale elenco.
-1bis Il Dipartimento può prevedere che il materiale di varietà ammesse o annunciate
 
-per l’ammissione in un catalogo estero o internazionale oppure in un elenco estero o
-27
-28
-29
-30
+1bis Il DEFR può prevedere che il materiale di varietà ammesse o annunciate per
 
-8
-
-Introdotto dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2327).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2327).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2327).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2327).
-
-916.151
-
-O sulle sementi
-
+l’ammissione in un catalogo estero o internazionale oppure in un elenco estero o
 internazionale possa essere commercializzato, se le disposizioni per l’ammissione
 delle varietà in un simile catalogo o in un simile elenco sono equivalenti alle disposizioni della presente ordinanza e delle prescrizioni legali emanate in virtù della
-stessa.31
-2 Il Dipartimento può prevedere deroghe per la conservazione e l’utilizzazione delle
+stessa.32
+2 Il DEFR può prevedere deroghe per la conservazione e l’utilizzazione delle risorse
 
-risorse fitogenetiche per l’alimentazione e l’agricoltura, per le varietà sperimentali,
-per la ricerca o per determinati casi di importanza minore.
+fitogenetiche per l’alimentazione e l’agricoltura, per le varietà sperimentali, per la
+ricerca o per determinati casi di importanza minore.
 3 In caso di difficoltà temporanee di approvvigionamento generale, l’Ufficio federale
 può autorizzare la commercializzazione di materiale ausiliario che non corrisponde
 interamente alle esigenze.
 4 Il materiale può essere commercializzato solo se imballato e caratterizzato confor-
 
 memente alle esigenze fissate nell’articolo 17.
-5 Il Dipartimento stabilisce le norme applicabili durante il periodo in cui il materiale
+5 Il DEFR stabilisce le norme applicabili durante il periodo in cui il materiale di una
 
-di una varietà può essere commercializzato dopo che è scaduta la sua ammissione
-nel catalogo delle varietà.
-Art. 14a32
+varietà può essere commercializzato dopo che è scaduta la sua ammissione nel
+catalogo delle varietà.
+Art. 14a33
 
 Presenza d’impurità costituite da organismi geneticamente
 modificati
@@ -620,30 +626,17 @@ di tutte le misure prese in materia di garanzia della qualità.
 
 deve prendere tutti i provvedimenti previsti nel capoverso 1 per impedire la presenza
 di impurità costituite da organismi geneticamente modificati non autorizzati.
-3 Una partita di materiale che contiene meno dello 0,5 per cento di materiale prove-
-
-niente da una varietà geneticamente modificata non autorizzata e la cui compatibilità
-con l’ambiente è stata constatata secondo l’OEDA33 o in una procedura estera equivalente in condizioni paragonabili può essere commercializzata senza autorizzazione
-conformemente all’articolo 9a, se:34
-a.35 gli organismi geneticamente modificati sono autorizzati in virtù dell’articolo
-22 dell’ordinanza del 23 novembre 200536 sulle derrate alimentari e sugli
-oggetti d’uso, quando la varietà in questione è destinata alla fabbricazione di
-
+30
 31
 32
 33
-34
-35
-36
 
-Introdotto dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2327).
-Introdotto dal n. I dell’O del 5 giu. 2000 (RU 2000 1646).
-RS 814.911
-Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-Nuovo testo giusta il n. 10 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata
-nell'ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-RS 817.02
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2327).
+Introdotto dal n. I dell’O del 5 giu. 2000, in vigore dal 1° lug. 2000 (RU 2000 1646).
 
 9
 
@@ -651,13 +644,21 @@ RS 817.02
 
 Agricoltura
 
+3 Una partita di materiale che contiene meno dello 0,5 per cento di materiale prove-
+
+niente da una varietà geneticamente modificata non autorizzata e la cui compatibilità
+con l’ambiente è stata constatata secondo l’OEDA34 o in una procedura estera equivalente in condizioni paragonabili può essere commercializzata senza autorizzazione
+conformemente all’articolo 9a, se:35
+a.36 gli organismi geneticamente modificati sono autorizzati in virtù dell’articolo
+22 dell’ordinanza del 23 novembre 200537 sulle derrate alimentari e sugli
+oggetti d’uso, quando la varietà in questione è destinata alla fabbricazione di
 generi alimentari, additivi o ausiliari tecnologici ai sensi di detta ordinanza o
 di prodotti che servono a fabbricarne; o
 b.
 
 gli organismi geneticamente modificati figurano sulla lista degli alimenti per
 animali OGM, prevista nell’articolo 6 capoverso 1 dell’ordinanza del
-26 maggio 199937 concernente la produzione e la messa in commercio degli
+26 maggio 199938 concernente la produzione e la messa in commercio degli
 alimenti per animali, quando la varietà in questione è destinata alla fabbricazione di prodotti di base o di alimenti semplici ai sensi di detta ordinanza, o
 
 c.
@@ -668,7 +669,7 @@ la varietà in questione è destinata soltanto alla fabbricazione di materia pri
 
 approvazione da parte dell’Ufficio federale dell'ambiente (UFAM) e
 dell’Ufficio federale della sanità pubblica, l’Ufficio federale pubblica una lista degli
-organismi geneticamente modificati che soddisfano le esigenze di cui al capoverso 3.38
+organismi geneticamente modificati che soddisfano le esigenze di cui al capoverso 3.39
 
 5 Se, per una determinata specie, la norma di purezza varietale minima è superiore al
 
@@ -681,62 +682,71 @@ del materiale geneticamente modificato.
 del capoverso 3 presenti un rischio per l’ambiente o indirettamente per l’essere
 umano, l’Ufficio federale, previa approvazione dell’UFAM, annulla la tolleranza per
 questo organismo.
+
+34
+35
+36
+37
+38
+
+39
+
+10
+
+RS 814.911
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+Nuovo testo giusta il n. 10 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+RS 817.02
+[RU 1999 1780 2748 all. 5 n. 6, 2001 3294 n. II 14, 2002 4065, 2003 4927, 2005 973
+2695 n. II 19 5555, 2007 4477 n. IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011
+2405. RU 2011 5409 art. 77]. Vedi ora l'O del 26 ott. 2011 (RS 916.307).
+Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze
+in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
+(RU 2003 4793).
+
+Ordinanza sulle sementi
+
 Art. 15
 
-Importazione di materiale prodotto all’estero39
+916.151
 
-1 Il materiale prodotto all’estero può essere importato in Svizzera se: 40
+Importazione di materiale prodotto all’estero40
+
+1 Il materiale prodotto all’estero può essere importato in Svizzera se: 41
 
 a.
 
 le esigenze del Paese d’origine relative alla produzione e alla commercializzazione sono parificate a quelle definite nella presente ordinanza e nelle
 disposizioni emanate in virtù della stessa;
 
-b.41 la varietà è ammessa nel catalogo delle varietà o nell’elenco delle varietà;
-c.42 si tratta di una deroga in virtù dell’articolo 14 capoverso 2.
+b.42 la varietà è ammessa nel catalogo delle varietà o nell’elenco delle varietà;
+c.43 si tratta di una deroga in virtù dell’articolo 14 capoverso 2.
 2 L’Ufficio federale tiene un elenco dei Paesi le cui esigenze sono parificate a quelle
 
 definite nel capoverso 1 lettera a.
+3 Il DEFR può prevedere che il materiale di varietà ammesse o annunciate per
 
-37
-38
-
-39
-40
-41
-42
-
-10
-
-RS 916.307
-Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze
-in relazione con la legge sull’ingegneria genetica, in vigore dal 1° gen. 2004
-(RU 2003 4793).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2327).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2327).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2327).
-Introdotta dal n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2327).
-
-916.151
-
-O sulle sementi
-
-3 Per alcune specie il Dipartimento può autorizzare la commercializzazione di materiali di varietà ammesse in un catalogo di un altro Paese o in un catalogo internazionale, qualora le disposizioni sull’ammissione delle varietà in un tale catalogo siano
-equivalenti alle disposizioni della presente ordinanza.43
-3 Il Dipartimento può prevedere che il materiale di varietà ammesse o annunciate per
 l’ammissione in un catalogo estero o internazionale oppure in un elenco estero o
 internazionale possa essere importato, se le disposizioni per l’ammissione delle
 varietà in un simile catalogo o in un simile elenco sono equivalenti alle disposizioni
 della presente ordinanza e delle prescrizioni legali emanate in virtù della stessa.44
+3 Il DEFR può prevedere che il materiale di varietà ammesse o annunciate per
 
+l’ammissione in un catalogo estero o internazionale oppure in un elenco estero o
+internazionale possa essere importato, se le disposizioni per l’ammissione delle
+varietà in un simile catalogo o in un simile elenco sono equivalenti alle disposizioni
+della presente ordinanza e delle prescrizioni legali emanate in virtù della stessa.
+4 Se le esigenze del Paese d’origine non adempiono le condizioni di cui al capoverso
+
+1 lettera a, il Dipartimento può sottoporre ad autorizzazione l’importazione di determinate categorie di materiale. L’Ufficio federale autorizza l’importazione di
+materiale, se questo adempie le esigenze della presente ordinanza e delle disposizioni emanate in virtù della stessa.
 Art. 1645
 
 Obbligo di domandare il riconoscimento
 
-Il Dipartimento può sottoporre all'obbligo del riconoscimento le aziende che commercializzano materiale di specie che hanno un’importanza particolare.
+Il DEFR può sottoporre all'obbligo del riconoscimento le aziende che commercializzano materiale di specie che hanno un’importanza particolare.
 Art. 17
 
 Imballaggio e caratterizzazione
@@ -745,33 +755,24 @@ Imballaggio e caratterizzazione
 
 commercializzato. Le indicazioni riportate sull’etichetta devono essere indelebili e in
 una lingua ufficiale.
-2 Il Dipartimento può esigere che il materiale non certificato (s.l.) possa essere
-
-commercializzato soltanto se munito di un’etichetta ufficiale o di un documento del
-fornitore.
-3 Ogni trattamento, chimico e di altro tipo, del materiale deve essere menzionato
-
-sull’etichetta ufficiale, su un’etichetta del fornitore o sull’imballaggio, conformemente alle disposizioni dell’ordinanza del 23 giugno 199946 sui prodotti fitosanitari.47
-4 Le etichette degli imballaggi contenenti materiale ausiliario devono indicare che si
-
-tratta di materiale che risponde a requisiti minori.
-
+40
+41
+42
 43
 44
 45
-46
-47
 
-Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2002
-(RU 2002 943).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2327).
-Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° lug. 2010
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2327).
-[RU 1999 2045 2748 all. 5 n. 4, 2003 4793 n. I 6 5421, 2004 627 4089, 2005 81.
-RU 2005 3035 art. 68]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
-Nuovo testo giusta l’all. 2 n. 7 dell’O del 23 giu. 1999 sui prodotti fitosanitari,
-in vigore dal 1° ago. 1999 (RU 1999 2045).
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Introdotta dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2327).
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
+Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2327).
 
 11
 
@@ -779,16 +780,28 @@ in vigore dal 1° ago. 1999 (RU 1999 2045).
 
 Agricoltura
 
+2 Il DEFR può esigere che il materiale non certificato (s.l.) possa essere commercia-
+
+lizzato soltanto se munito di un’etichetta ufficiale o di un documento del fornitore.
+3 Ogni trattamento, chimico e di altro tipo, del materiale deve essere menzionato
+
+sull’etichetta ufficiale, su un’etichetta del fornitore o sull’imballaggio, conformemente alle disposizioni dell’ordinanza del 23 giugno 199946 sui prodotti fitosanitari.47
+4 Le etichette degli imballaggi contenenti materiale ausiliario devono indicare che si
+
+tratta di materiale che risponde a requisiti minori.
 4bis Sulle etichette destinate agli imballaggi di materiale geneticamente modificato
+
 deve figurare l’indicazione «X geneticamente modificato». Tuttavia, per gli imballaggi di materiale contenente tracce involontarie di organismi geneticamente modificati i quali sono stati autorizzati o risultano omologati ai sensi dell’articolo 14a
 capoverso 3 tale indicazione non è necessaria, a condizione che la percentuale di
 dette tracce non superi lo 0,5 per cento.48
 5 L’imballaggio di materiale certificato (s.l.) deve essere chiuso in modo che, se
 
 aperto, il sistema di chiusura o l’etichetta ufficiale siano danneggiati.
-6 Il Dipartimento può imporre condizioni supplementari relative alla caratterizza-
+6 Il
 
-zione, all’imballaggio e alla relativa chiusura. Per determinate specie, esso può prevedere deroghe concernenti l’imballaggio e la relativa chiusura.
+DEFR può imporre condizioni supplementari relative alla caratterizzazione,
+all’imballaggio e alla relativa chiusura. Per determinate specie, esso può prevedere
+deroghe concernenti l’imballaggio e la relativa chiusura.
 Art. 17a49
 
 Divieto di utilizzazione
@@ -797,6 +810,27 @@ Se una varietà è stralciata dal catalogo conformemente all’articolo 8 letter
 l’autorizzazione per una varietà geneticamente modificata è rifiutata o ritirata,
 l’Ufficio federale può emanare un divieto immediato di utilizzazione per la varietà
 interessata se gli effetti collaterali possono avere gravi conseguenze.
+
+46
+47
+48
+
+49
+
+12
+
+[RU 1999 2045 2748 all. 5 n. 4, 2003 4793 n. I 6 5421, 2004 627 4089, 2005 81.
+RU 2005 3035 art. 68]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
+Nuovo testo giusta l’all. 2 n. 7 dell’O del 23 giu. 1999 sui prodotti fitosanitari,
+in vigore dal 1° ago. 1999 (RU 1999 2045).
+Introdotto dal n. 3 dell’all. 5 all’O del 25 ago. 1999 sull’emissione deliberata
+nell’ambiente (RU 1999 2748). Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica,
+in vigore dal 1° gen. 2004 (RU 2003 4793).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
+
+Ordinanza sulle sementi
+
+916.151
 
 Sezione 4: …
 Art. 1850
@@ -808,45 +842,22 @@ Art. 19
 Statistica della commercializzazione
 
 Su domanda dell’Ufficio federale, i produttori e le aziende che producono, confezionano o commercializzano materiale devono dichiarare le quantità commercializzate, in particolare se il materiale proviene da varietà geneticamente modificate.
-
-48
-
-49
-50
-51
-
-12
-
-Introdotto dal n. 3 dell’all. 5 all’O del 25 ago. 1999 sull’emissione deliberata
-nell’ambiente (RU 1999 2748). Nuovo testo giusta il n. I 5 dell’O del 19 nov. 2003
-concernente la modifica di ordinanze in relazione con la legge sull’ingegneria genetica,
-in vigore dal 1° gen. 2004 (RU 2003 4793).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4921).
-Abrogato dal n. II dell’O del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3809).
-Introdotto dal n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
-relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. II dell’O
-del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3809).
-
-916.151
-
-O sulle sementi
-
 Art. 20
 
 Procedura di opposizione
 
 Per i controlli relativi all’esecuzione della presente ordinanza e delle disposizioni
-emanate in virtù della stessa, il Dipartimento può stabilire una procedura di opposizione contro le decisioni di prima istanza.
+emanate in virtù della stessa, il DEFR può stabilire una procedura di opposizione
+contro le decisioni di prima istanza.
 
 Sezione 6: Disposizioni finali
 Art. 21
 
-Competenze del Dipartimento
+Competenze del DEFR
 
-1 Il Dipartimento emana disposizioni d’esecuzione della presente ordinanza. Esso
+1 Il DEFR emana disposizioni d’esecuzione della presente ordinanza. Esso tiene
 
-tiene conto delle prescrizioni e delle norme corrispondenti delle organizzazioni
-internazionali.
+conto delle prescrizioni e delle norme corrispondenti delle organizzazioni internazionali.
 2 Esso può delegare determinati controlli alle autorità cantonali di polizia.
 
 Art. 22
@@ -862,6 +873,21 @@ assisterlo nei suoi compiti di controllo.
 3 Esso può nominare comitati tecnici composti di rappresentanti delle cerchie inte-
 
 ressate che lo consigliano nell’esecuzione della presente ordinanza e delle disposizioni emanate in virtù della stessa.
+
+50
+51
+
+Abrogato dal n. II dell’O del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3809).
+Introdotto dal n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
+relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. II dell’O
+del 25 giu. 2008, con effetto dal 1° gen. 2009 (RU 2008 3809).
+
+13
+
+916.151
+
+Agricoltura
+
 4 Esso può prelevare, far prelevare o esigere campioni e analizzarli o farli analizzare
 
 a spese delle aziende che fanno certificare, producono o commercializzano il materiale.
@@ -879,17 +905,11 @@ La presente ordinanza entra in vigore il 1° gennaio 1999.
 52
 53
 
+14
+
 Abrogato dal n. IV 68 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotto dal n. I 5 dell’O del 19 nov. 2003 concernente la modifica di ordinanze in
 relazione con la legge sull’ingegneria genetica (RU 2003 4793). Abrogato dal n. IV 68
 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale,
 con effetto dal 1° gen. 2008 (RU 2007 4477).
-
-13
-
-916.151
-
-14
-
-Agricoltura
