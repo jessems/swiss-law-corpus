@@ -4,8 +4,8 @@ sr: "0.973.241.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/378"
 title: "Accord-cadre du 20 décembre 2007 entre le Conseil fédéral suisse et le Gouvernement de la République de Hongrie concernant la mise en uvre du programme de coopération helvético-hongrois visant à réduire les disparités économiques et sociales au sein de l'Union européenne élargie (avec annexes)"
 lang: "fr"
-version: "2008-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20080522/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20080522-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ et sociales au sein de l’Union européenne élargie
 Conclu le 20 décembre 2007
 Entré en vigueur par échange de notes le 22 mai 2008
 
-(Etat le 22 mai 2008)
+(Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse
 (ci-après «la Suisse»)
@@ -157,8 +157,9 @@ la Suisse accepte d’allouer une contribution non remboursable d’un montant m
 suisses) à la Hongrie pour une période d’engagement de cinq ans et une période de
 paiement de dix ans, à compter de la date d’approbation de la contribution par le
 Parlement suisse, le 14 juin 2007.
-2. La Suisse accepte les soumissions de propositions de projet final selon l’annexe 24, chap. 2, pour l’engagement de fonds jusqu’à deux mois avant la fin de la
-période d’engagement.
+2. La Suisse accepte les soumissions de propositions de projet final selon
+l’annexe 24, chap. 2, pour l’engagement de fonds jusqu’à deux mois avant la fin de
+la période d’engagement.
 3. Les fonds non engagés durant la période d’engagement ne seront plus disponibles
 pour le Programme de coopération helvético-hongrois.
 Art. 4
@@ -316,7 +317,7 @@ et
 
 –
 
-le Département fédéral de l’économie, agissant par le truchement du Secrétariat d’Etat à l’économie (SECO),
+le Département fédéral de l’économie6, agissant par le truchement du Secrétariat d’Etat à l’économie (SECO),
 
 à agir en son nom pour mettre en œuvre le Programme de coopération helvéticohongrois.
 Les projets sont assignés à l’une ou l’autre institution en fonction de ses domaines
@@ -340,6 +341,11 @@ l’accord de projet concerné, la procédure d’attribution du marché ou les 
 résultant, ou pour prendre toute mesure rectificative prévue par le droit applicable.
 
 6
+
+6
+
+Actuellement: Département fédéral de l’économie, de la formation et de la recherche (voir
+RO 2012 3631).
 
 0.973.241.81
 

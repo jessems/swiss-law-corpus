@@ -4,8 +4,8 @@ sr: "0.973.241.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/378"
 title: "Rahmenabkommen vom 20. Dezember 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Ungarn betreffend die Durchführung des schweizerisch-ungarischen Zusammenarbeitsprogramms zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union (mit Anhängen)"
 lang: "de"
-version: "2008-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20080522/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20080522-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/378/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-378-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ innerhalb der erweiterten Europäischen Union
 Abgeschlossen am 20. Dezember 2007
 In Kraft getreten durch Notenaustausch am 22. Mai 2008
 
-(Stand am 22. Mai 2008)
+(Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat
 (nachfolgend als «Schweiz» bezeichnet)
@@ -42,9 +42,8 @@ fördern;
 angesichts der Tatsache, dass der Schweizerische Bundesrat in einer Vereinbarung
 mit der Europäischen Gemeinschaft mit Datum vom 27. Februar 20062 die Absicht
 äusserte, dass die Schweiz einen Beitrag in Höhe von bis zu 1 000 000 000 Franken
-(eine Milliarde Franken) zur Verringerung der wirtschaftlichen und sozialen
-Ungleichheiten innerhalb der erweiterten EU leisten will (nachfolgend bezeichnet
-als «Vereinbarung»);
+(eine Milliarde Franken) zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU leisten will (nachfolgend bezeichnet als
+«Vereinbarung»);
 sind wie folgt übereingekommen:
 
 AS 2008 2725
@@ -102,9 +101,7 @@ im Zusammenhang mit der Durchführung von Projekten durch Projektträger
 
 –
 
-«Projektträger» jede öffentliche Behörde, jedes öffentliche oder private
-Unternehmen sowie jede Organisation, die von den Parteien anerkannt und
-befugt ist, ein bestimmtes, im Rahmen des vorliegenden Abkommens finanziertes Projekt durchzuführen;
+«Projektträger» jede öffentliche Behörde, jedes öffentliche oder private Unternehmen sowie jede Organisation, die von den Parteien anerkannt und befugt ist, ein bestimmtes, im Rahmen des vorliegenden Abkommens finanziertes Projekt durchzuführen;
 
 –
 
@@ -141,10 +138,9 @@ Art. 2
 
 Ziele
 
-1. Die Parteien fördern die Verringerung der wirtschaftlichen und sozialen
-Ungleichheiten innerhalb der erweiterten EU durch gemeinsam genehmigte Projekte, die in Einklang mit der Vereinbarung und dem Konzeptrahmen für das
-schweizerisch-ungarische Zusammenarbeitsprogramm gemäss Anhang 13 dieses
-Abkommens stehen.
+1. Die Parteien fördern die Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten EU durch gemeinsam genehmigte Projekte,
+die in Einklang mit der Vereinbarung und dem Konzeptrahmen für das schweizerisch-ungarische Zusammenarbeitsprogramm gemäss Anhang 13 dieses Abkommens
+stehen.
 2. Das Ziel dieses Abkommens besteht darin, einen Rahmen mit Regeln und Verfahren für die Planung und Durchführung der Zusammenarbeit zwischen den Parteien zu schaffen.
 Art. 3
 
@@ -276,15 +272,12 @@ Art. 8
 Jährliche Treffen und Berichte
 
 1. Zur Sicherstellung einer wirksamen Durchführung des schweizerischungarischen Zusammenarbeitsprogramms vereinbaren die Parteien jährliche Treffen.
-Das erste Treffen ist spätestens ein Jahr nach Beginn der Anwendung dieses
-Abkommens abzuhalten.
+Das erste Treffen ist spätestens ein Jahr nach Beginn der Anwendung dieses Abkommens abzuhalten.
 2. Ungarn organisiert die Treffen in Zusammenarbeit mit der Schweiz. Die NKS
 legt einen Monat vor dem Treffen einen Jahresbericht vor. Der Bericht behandelt
 mindestens die in Anhang 2 aufgelisteten Aspekte.
 3. Nach der letzten Auszahlung im Rahmen dieses Abkommens legt Ungarn der
-Schweiz einen Schlussbericht mit einer Auswertung zur Zielerreichung dieses
-Abkommens und einer abschliessenden Finanzaufstellung zur Verwendung des
-Beitrags vor, die auf den Rechnungsprüfungen der Projekte basiert.
+Schweiz einen Schlussbericht mit einer Auswertung zur Zielerreichung dieses Abkommens und einer abschliessenden Finanzaufstellung zur Verwendung des Beitrags vor, die auf den Rechnungsprüfungen der Projekte basiert.
 
 5
 
@@ -307,7 +300,7 @@ durch die Direktion für Entwicklung und Zusammenarbeit (DEZA),
 
 –
 
-das Eidgenössische Volkswirtschaftsdepartement, vertreten durch das
+das Eidgenössische Volkswirtschaftsdepartement6, vertreten durch das
 Staatssekretariat für Wirtschaft (SECO),
 
 und
@@ -339,11 +332,13 @@ Schlussbestimmungen
 1. Die Anhänge 1, 2 und 3 sind Bestandteil dieses Abkommens.
 2. Streitigkeiten im Zusammenhang mit der Anwendung dieses Abkommens sind
 auf diplomatischem Weg zu lösen.
-3. Jede Änderung an diesem Abkommen bedarf der schriftlichen Form und des
-beiderseitigen Einverständnisses der Parteien in Einklang mit ihren entsprechenden
-Verfahren. Jede Änderung an den Anhängen 1, 2 und 3 dieses Abkommens bedarf
 
 6
+
+6
+
+Heute: das Eidgenössische Departement für Wirtschaft, Bildung und Forschung
+(siehe AS 2012 3631).
 
 Durchführung des Zusammenarbeitsprogramms zur Verringerung
 der wirtschaftlichen und sozialen Ungleichheiten innerhalb der
@@ -351,6 +346,9 @@ erweiterten Europäischen Union. Rahmenabkommen mit Ungarn
 
 0.973.241.81
 
+3. Jede Änderung an diesem Abkommen bedarf der schriftlichen Form und des
+beiderseitigen Einverständnisses der Parteien in Einklang mit ihren entsprechenden
+Verfahren. Jede Änderung an den Anhängen 1, 2 und 3 dieses Abkommens bedarf
 der schriftlichen Form und setzt das beidseitige Einverständnis der in Artikel 9
 aufgeführten zuständigen Behörden voraus.
 4. Dieses Abkommen kann jederzeit von einer der beiden Parteien mit einer sechs
