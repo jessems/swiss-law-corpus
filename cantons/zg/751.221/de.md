@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.221"
 title: "Verordnung über die Gebühren im Strassenverkehr"
 lang: "de"
-version: "2006-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.221/versions/1025/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.221/versions/1067/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20262"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren im Strassenverkehr
 
-Vom 13. Dezember 2005 (Stand 1. Januar 2006)
+Vom 13. Dezember 2005 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -30,7 +30,10 @@ beschliesst:
 - 1.1 Bearbeitung eines Ausweisgesuchs generell: Fr. 50.–
 - 1.2. Duplikat von Ausweisen in Papierformat: Fr. 40.–
 - 1.3. Verlängerung von Ausweisen: Fr. 25.–
-- 1.4. Gebührenfrei sind
+- 1.4. \* Parkkarte für Gehbehinderte:
+  -  Erstmalige Ausstellung: Fr. 50.–
+  -  Verlängerung: Fr. 25.–
+- 1.5 \* Gebührenfrei sind
   -  die Einträge von Adressänderungen
   -  Namensänderungen infolge einer Änderung im Zivilstand
 
@@ -47,9 +50,9 @@ beschliesst:
 
 <sup>1</sup>
 
-- 3.1. Führerausweis im Kreditkartenformat (FAK), erstmalige Ausstellung; Eintrag einer neuen Führerkategorie: Fr. 60.–
-- 3.2. Ersatz FAK (Änderungen, Aufhebung der Befristung, Verlust, medizinische Auflage): Fr. 40.–
-- 3.3. Internationaler Führerausweis: Fr. 60.–
+- 3.1. \* Führerausweis im Kreditkartenformat (FAK): Erstmalige Ausstellung; Eintrag einer neuen Führerkategorie: Fr. 50.–
+- 3.2. \* Ersatz FAK (Änderungen, Aufhebung der Befristung, Verlust, Auflagen): Fr. 30.–
+- 3.3. \* Internationaler Führerausweis: Fr. 40.–
 - 3.4. Gesuchsprüfung und Umschreibung eines ausländischen Führerausweises: Fr. 95.–
 - 3.5. Ausweis für Ausbildner von Lastwagenführer-Lehrlingen: Gesuch, Bewilligung und Ausstellung: Fr. 50.–
 
@@ -57,18 +60,20 @@ beschliesst:
 
 <sup>1</sup>
 
-- 4.1. Ausstellung (gilt für alle Arten): Fr. 50.–
+- 4.1. \* Ausstellung (gilt für alle Arten): Fr. 45.–
 - 4.2. Wiedereinlösung eines deponierten Kontrollschildes: Fr. 35.–
 - 4.3. Änderungen im Fahrzeugausweis: Fr. 25.–
 - 4.4. Versicherungswechsel: Fr. 35.–
-- 4.5. Eintrag «Halterwechsel verboten»: Fr. 40.–
+- 4.5. \* Eintrag und Löschung Halterwechsel verboten:
+  -  Schaltergeschäfte: Fr. 40.–
+  -  Anträge über Clearingstelle: Fr. 10.–
 - 4.6. Internationaler Zulassungsschein: Fr. 50.–
 
 ###### Ziff. 5 Verschiedene Gebühren
 
 <sup>1</sup>
 
-- 5.1. Bestätigungen und Dienstleistungen zuhanden anderer Behörden: Fr. 35.–
+- 5.1. \* Bestätigungen, Registerauszüge und weitere Dienstleistungen: Fr. 35.–
 - 5.2. Einzug der Kontrollschilder bzw. des Fahrzeugausweises durch die Polizei: Fr. 150.–
 - 5.3. Einzug des Führerausweises durch die Polizei: Fr. 150.–
 - 5.4. Entzugsverfügung Fahrzeugausweis und Kontrollschilder: Fr. 100.– bis Fr. 400.–
@@ -91,6 +96,7 @@ beschliesst:
 - 5.19. Gebührenfrei ist die Übertragung der Kontrollschilder im Todesfall auf den/die überlebende/n Ehe- rsp. registrierte/n Partner/in, auf die Kinder oder auf die Eltern der verstorbenen Person
 - 5.20. Mitteilung Aussetzen der Haftpflichtversicherung: Fr. 35.–
 - 5.21. Übrige, nicht ausdrücklich erwähnte Verfügungen und Dienstleistungen aller Art: Fr. 50.– bis Fr. 400.–
+- 5.22. \* Rückzug eines Betreibungsbegehrens: Fr. 30.–
 
 # 2. B. Prüfungsgebühren
 
@@ -100,7 +106,7 @@ beschliesst:
 
 - 6.1. Die Prüfungsgebühren werden nach dem zeitlichen Aufwand festgelegt. Der Stundenansatz beträgt:
   -  Führerprüfung: Fr. 120.–
-  -  Fahrzeugprüfung: Fr. 144.–
+  -  Fahrzeugprüfung: Fr. 160.–
 - 6.2. Das Strassenverkehrsamt setzt die Dauer der Führer- und Fahrzeugprüfungen im Rahmen der interkantonalen Richtlinien fest.
 - 6.3. Theoretische Führerprüfungen Gebühr für:
   -  Gruppenweise Theorieprüfung (alle Kategorien und Zusatztheorien) pro Person: Fr. 40.–
@@ -113,11 +119,9 @@ beschliesst:
   -  Gebühr für die Verschiebung eines Termins für Fahrzeug- oder Führerprüfungen, ausser bei Verschiebungen per Internet: Fr. 15.–
 - 6.6. Fahrzeugprüfungen nach Beanstandungen
   -  mit Aufgebot (feste Termineinheit)
-  -  ohne Aufgebot (Kurzprüfung beim Strassenverkehrsamt): Fr. 30.–
+  -  ohne Aufgebot (Kurzprüfung beim Strassenverkehrsamt: Fr. 32.–
   -  ohne Aufgebot (Reparaturbestätigungsverfahren; RBV): Fr. 20.–
-- 6.7. Fahrlehrerprüfungen
-  -  Die Gebühren werden gemäss Reglement der interkantonalen Fahrlehrerprüfungskommission festgesetzt.
-  -  Prüfung des Gesuchs um Zulassung zur Fahrlehrerausbildung: Fr. 100.–
+- 6.7. \* …
 
 # 3. C. Bewilligungen für Spezialfahrten und zur Selbstabnahme
 
@@ -177,6 +181,9 @@ beschliesst:
 - 10.3. Gewichtsüberschreitung
   -  Die Grundgebühr für eine Einzelbewilligung beim Überschreiten des zulässigen Gesamtgewichtes beträgt bei einem Gesamtgewicht über 40 t: Fr. 80.–
   -  Für je weitere angebrochene 10 t ab 50 t: Fr. 20.–
+- 10.4. \* Massüberschreitungen
+  -  ab Fahrzeughöhe 4.5 m zusätzlich zur Grundgebühr: Fr. 40.–
+  -  ab Fahrzeugbreite 3.5 m zusätzlich zur Grundgebühr: Fr. 40.–
 
 ###### Ziff. 11 Besondere Bewilligungen und Aufwendungen
 
@@ -184,12 +191,8 @@ beschliesst:
 
 - 11.1. Jahresbewilligungen für landwirtschaftliche Ausnahmefahrzeuge, Art. 161 Abs. 1 VTS (gültig für ein Kalenderjahr): Fr. 100.–
 - 11.2. Jahresbewilligungen für Raupenfahrzeuge, Art. 9 Abs. 3 VTS und Art. 26 Abs. 1 VTS (gültig für ein Kalenderjahr): Fr. 100.–
-- 11.3. Polizeibegleitung von Ausnahmefahrzeugen und -transporten
-  -  für jede von der Polizei eingesetzte Person pro Stunde: Fr. 120.–
-  -  angebrochene Stunden werden anteilsmässig in Rechnung gestellt; pro gefahrenen Kilometer werden in Rechnung gestellt Fr. 1.50
-- 11.4. Personentransporte durch die Polizei
-  -  für jede von der Polizei eingesetzte Person pro Stunde: Fr. 120.–
-  -  angebrochene Stunden werden anteilsmässig in Rechnung gestellt: pro gefahrenen Kilometer werden in Rechnung gestellt Fr. 1.50
+- 11.3. \* …
+- 11.4. \* …
 
 # 5. E. Massnahmen
 
@@ -214,12 +217,50 @@ GS 28, 571
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 13.12.2005 | 01.01.2006 | Erlass | Erstfassung | GS 28, 571 |
+| 06.11.2012 | 01.01.2013 | Ziff. 1 Abs. 1, 1.4. | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 1 Abs. 1, 1.4., a) | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 1 Abs. 1, 1.4., b) | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 1 Abs. 1, 1.5 | eingefügt | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 3 Abs. 1, 3.1. | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 3 Abs. 1, 3.2. | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 3 Abs. 1, 3.3. | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 4 Abs. 1, 4.1. | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 4 Abs. 1, 4.5. | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 4 Abs. 1, 4.5., a) | eingefügt | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 4 Abs. 1, 4.5., b) | eingefügt | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 5 Abs. 1, 5.1. | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 5 Abs. 1, 5.22. | eingefügt | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 6 Abs. 1, 6.1., b) | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 6 Abs. 1, 6.6., b) | geändert | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 6 Abs. 1, 6.7. | aufgehoben | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 10 Abs. 1, 10.4. | eingefügt | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 11 Abs. 1, 11.3. | aufgehoben | GS 31, 667 |
+| 06.11.2012 | 01.01.2013 | Ziff. 11 Abs. 1, 11.4. | aufgehoben | GS 31, 667 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.2005 | 01.01.2006 | Erstfassung | GS 28, 571 |
+| Ziff. 1 Abs. 1, 1.4. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 1 Abs. 1, 1.4., a) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 1 Abs. 1, 1.4., b) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 1 Abs. 1, 1.5 | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
+| Ziff. 3 Abs. 1, 3.1. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 3 Abs. 1, 3.2. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 3 Abs. 1, 3.3. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 4 Abs. 1, 4.1. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 4 Abs. 1, 4.5. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 4 Abs. 1, 4.5., a) | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
+| Ziff. 4 Abs. 1, 4.5., b) | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
+| Ziff. 5 Abs. 1, 5.1. | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 5 Abs. 1, 5.22. | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
+| Ziff. 6 Abs. 1, 6.1., b) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 6 Abs. 1, 6.6., b) | 06.11.2012 | 01.01.2013 | geändert | GS 31, 667 |
+| Ziff. 6 Abs. 1, 6.7. | 06.11.2012 | 01.01.2013 | aufgehoben | GS 31, 667 |
+| Ziff. 10 Abs. 1, 10.4. | 06.11.2012 | 01.01.2013 | eingefügt | GS 31, 667 |
+| Ziff. 11 Abs. 1, 11.3. | 06.11.2012 | 01.01.2013 | aufgehoben | GS 31, 667 |
+| Ziff. 11 Abs. 1, 11.4. | 06.11.2012 | 01.01.2013 | aufgehoben | GS 31, 667 |
 
 [^1]: BGS 111.1
 [^2]: BGS 751.22
