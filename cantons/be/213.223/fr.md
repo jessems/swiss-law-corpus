@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.223"
 title: "Pflegekinderverordnung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/121810/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22002"
 format: "pdf"
 ---
@@ -15,115 +15,178 @@ format: "pdf"
 Ordonnance
 réglant le placement d'enfants
 Le Conseil-exécutif du canton de Berne,
-vu l'article 316 du Code civil suisse (CCS) [RS 210],
-vu l'ordonnance fédérale du 19 octobre 1977 réglant le placement d'enfants à des fins d'entretien et en vue
-d'adoption (OPEE) [RS 211.222.338], [Préambule selon teneur du 3. 12. 2003]
+vu l'article 316 du Code civil suisse (CCS) [RS 210] et l'ordonnance fédérale du 19 octobre 1977 sur le
+placement d'enfants (OPE) [RS 211.222.338], [Teneur du 18. 12. 2013]
 sur proposition de la Direction de la justice,
 arrête:
 I. Principe
-Art. 1
+Art. 1 [Teneur du 18. 12. 2013]
 Protection des mineurs
-1 La présente ordonnance a pour but de protéger les enfants mineurs placés hors du ménage parental
+1 La présente ordonnance a pour but de protéger les mineurs placés hors du ménage parental. Elle est
 
-[Teneur du 14. 11. 1990] . Elle est édictée en complément à l'ordonnance fédérale du 19 octobre 1977
-réglant le placement d'enfants à des fins d'entretien et en vue d'adoption (OPEE) [RS 211.222.338]
-(appelée ci-après ordonnance fédérale). [Teneur du 3. 12. 2003]
-2 Le placement de tels enfants ou adolescents est soumis à l'autorisation et à la surveillance de l'autorité
+édictée en complément à l'ordonnance fédérale du 19 octobre 1977 sur le placement d'enfants (OPE).
+2 Le placement de mineurs au sens de l'alinéa 1 requiert une autorisation et est soumis à une
 
-tutélaire.
+surveillance.
 II. Placement chez des parents nourriciers
-Art. 2
-Définition et champ d'application
-1 Sont placés auprès de parents nourriciers tous les enfants mineurs (appelés ci-après enfants confiés
+Art. 2 [Teneur du 18. 12. 2013]
+Définition [Teneur du 18. 12. .2013]
+1 Est considérée comme un placement chez des parents nourriciers la prise en charge de trois mineurs
 
-aux soins de tiers) qui sont confiés pendant plus de trois mois ou pour une période indéterminée à d’autres
-personnes que les parents pour qu’ils en prennent soin et qu’ils les éduquent à titre onéreux ou gracieux.
-[Teneur du 30. 1. 2008]
-2 Sont également considérés comme confiés aux soins de tiers les enfants qui sont placés chez les
+au maximum par des personnes autres que leurs parents dans leur propre ménage.
+2 Est également considérée comme un placement chez des parents nourriciers la prise en charge d'une
 
-grands-parents ou d'autres parents pour que ceux-ci en prennent soin et les éduquent.
-3 Sont soumis aux mêmes dispositions les enfants de nationalité étrangère ainsi que les enfants adoptifs
+fratrie de quatre mineurs au maximum.
+3 Est également considérée comme un placement chez des parents nourriciers la prise en charge
 
-jusqu'au moment du prononcé de leur adoption.
+d'enfants par leurs grands-parents ou d'autres membres de la parenté pour que ceux-ci en prennent soin
+et les éduquent.
+4 Le placement familial a pour but de fournir à l'enfant concerné des soins et une éducation.
+
 Art. 3
-Régime de l'autorisation
-1 Le placement d'enfants est soumis aux conditions énumérées à l'article 5 de l'ordonnance fédérale et à
+Autorisation [Teneur du 18. 12. .2013]
+1 Conformément à l'article 4 OPE, le placement chez des parents nourriciers est soumis à autorisation.
 
-autorisation. [Teneur du 14. 11. 1990]
-2 Le même régime s'applique également pour les parents nourriciers de nationalité étrangère ainsi que
+[Teneur du 18. 12. .2013]
+2 Sont soumis aux mêmes dispositions les parents nourriciers de nationalité étrangère, les enfants de
 
-pour les cas cités à l'article 4, 2e alinéa, de l'ordonnance fédérale.
-3 Les parents nourriciers doivent présenter une demande d'autorisation à l'autorité tutélaire de leur
+nationalité étrangère ainsi que les enfants adoptifs jusqu'au moment du prononcé de leur adoption.
+[Teneur du 18. 12. .2013]
+3 L'autorisation est délivrée pour un enfant déterminé; elle n'est pas valable pour d'autres parents
 
-domicile avant d'accueillir l'enfant; la demande peut être écrite ou orale.
-4 L'autorité tutélaire peut charger une commission spéciale ou un service social public de délivrer
+nourriciers ni pour d'autres enfants et peut être limitée dans le temps et assortie de charges et de
+conditions. [Teneur du 18. 12. .2013]
+4 Une autorisation peut également être délivrée sans que l'enfant à accueillir ne soit connu (autorisation
 
-l'autorisation de placement d'enfants domiciliés en Suisse; la mission sociale de ce service public doit être
-son activité principale. [Teneur du 14. 11. 1990]
-5 L'autorité concédante doit déterminer si les conditions d'accueil sont remplies conformément à l'article 7
+générale). Si un enfant est accueilli sur cette base, une autorisation au sens de l'alinéa 3 est en outre
+nécessaire. [Teneur du 18. 12. .2013]
+5 ... [Abrogé le 18. 12. 2013]
+6 ... [Abrogé le 18. 12. 2013]
 
-de l'ordonnance fédérale. L'autorisation est délivrée pour un enfant déterminé; elle n'est pas valable pour
-d'autres parents nourriciers ni pour d'autres enfants, elle peut être limitée dans le temps et assortie de
-charges et de conditions. Les parents nourriciers doivent signaler à l'autorité concédante tout changement
-important qui affecte les conditions de placement (art. 9 de l'ordonnance fédérale). [Teneur du 14. 11. 1990]
-6 L’enfant concerné doit être entendu personnellement par l’autorité concédante ou par un tiers qu’elle
+Art. 3a [Introduit le 18. 12. 2013]
+Conditions de l'autorisation
+Le placement d'enfants est soumis aux conditions énumérées à l'article 5 OPE.
 
-aura mandaté, pour autant que son âge ou d’autres motifs importants ne s’y opposent pas. [Introduit le 30.
-1. 2008]
+Art. 3b [Introduit le 18. 12. 2013]
+Procédure
+1 Les parents nourriciers doivent présenter une demande d'autorisation à l'autorité de protection de
 
-Art. 4 [Teneur du 14. 11. 1990]
+l'enfant et de l'adulte de leur domicile ou à l'autorité bourgeoisiale de protection de l'enfant et de l'adulte
+avant d'accueillir l'enfant.
+2 L'autorité concédante doit déterminer si les conditions d'accueil sont remplies conformément à l'article 7
+
+OPE.
+3 L'enfant concerné doit être entendu personnellement par l'autorité concédante ou par un tiers qu'elle
+
+aura mandaté, pour autant que son âge ou d'autres motifs importants ne s'y opposent pas.
+Art. 3c [Introduit le 18. 12. 2013]
+Interventions de crise
+1 L'autorisation au sens de l'article 4, alinéa 2 OPE est de nature générale et n'est pas délivrée pour un
+
+enfant déterminé. Les conditions et la procédure sont régies par les articles 3a et 3b.
+2 Si le séjour, dans le cadre de l'intervention de crise, dure plus d'une semaine, il convient d'en avertir
+
+sans délai l'autorité de protection de l'enfant et de l'adulte compétente.
+3 Si le séjour se prolonge au-delà de six mois, une autorisation au sens de l'article 3, alinéa 3 est
+
+nécessaire.
+Art. 3d [Introduit le 18. 12. 2013]
+Placements en fin de semaine et pendant les vacances
+Toute personne qui souhaite accueillir régulièrement des enfants chez elle pendant les fins de semaines
+ou les vacances doit être titulaire d'une autorisation, indépendamment de la durée du placement. Celle-ci
+est de nature générale et n'est pas délivrée pour un enfant déterminé. Les conditions et la procédure sont
+régies par les articles 3a et 3b.
+Art. 4 [Teneur du 18. 12. 2013]
 Procédure pour le placement d'enfants de nationalité étrangère
-1 Avant d'accueillir l'enfant, les futurs parents nourriciers doivent demander par écrit à l'autorité tutélaire,
+1 Avant d'accueillir l'enfant, les futurs parents nourriciers doivent demander par écrit à l'Office cantonal
 
-au service social compétent ou à l'autorité de surveillance de leur domicile à l'intention de l'Office cantonal
-des mineurs l'autorisation d'accueillir un enfant de nationalité étrangère ayant vécu jusqu'alors à l'étranger.
-2 L'Office cantonal des mineurs charge un expert d'effectuer l'enquête sociale et de réunir les documents
+des mineurs, en joignant les pièces nécessaires, l'autorisation d'accueillir un enfant de nationalité
+étrangère ayant vécu jusqu'alors à l'étranger.
+2 L'Office cantonal des mineurs charge un expert ou une experte d'effectuer l'enquête sociale auprès des
 
-nécessaires auprés des requérants. Il peut procéder à des enquêtes supplémentaires.
+personnes requérantes. En règle générale, une enquête est également menée dans le pays d'origine de
+l'enfant.
+3 En plus de l'aptitude des parents nourriciers, l'existence d'un motif important, conformément à l'article 6,
+
+alinéa 1 OPE, est examinée. Il existe un motif important notamment lorsque
+a
+
+l'ensemble des circonstances, en particulier la situation dans le pays d'origine de l'enfant, laisse
+prévoir que l'accueil de l'enfant servira au mieux le bien de celui-ci et qu'il n'existe aucune autre
+solution dans son pays d'origine;
+
+b
+
+l'accueil n'est pas dicté par des considérations économiques uniquement;
+
+c
+
+l'accueil ne doit pas seulement permettre la formation de l'enfant et que
+
+d
+
+les futurs parents nourriciers, en plus des conditions générales prévues par l'article 5 OPE,
+disposent de temps et de moyens financiers suffisants et qu'ils entretiennent déjà une relation
+avec l'enfant à accueillir.
+
+4 L'autorisation est délivrée uniquement si les documents mentionnés à l'article 6, alinéas 2 et 3 OPE sont
+
+présentés.
+5 L'Office cantonal des mineurs demande à l'autorité de protection de l'enfant et de l'adulte du domicile
+
+des parents nourriciers d'instituer pour l'enfant une curatelle de représentation conformément à l'article
+306, alinéa 2 CCS ou une tutelle conformément aux articles 327a ss CCS.
+6 Il exerce la surveillance sur ces placements. Il peut déléguer certaines tâches à l'autorité de protection
+
+de l'enfant et de l'adulte du domicile des parents nourriciers.
 Art. 4a [Introduit le 3. 12. 2003]
+
 Procédure pour l'accueil d'enfants en vue de leur adoption
 1 Les futurs parents adoptifs doivent demander par écrit à l'Office cantonal des mineurs l'autorisation
 
 d'accueillir un enfant en vue de son adoption.
-2 La procédure est régie par les articles 11a ss de l'ordonnance fédérale [RS 211.222.338].
+2 La procédure est régie par l'ordonnance fédérale du 29 juin 2011 sur l'adoption (OAdo) [RS 211.221.36].
 
-Art. 5
+[Teneur du 24. 10. 2012]
+3 La surveillance au sens de l'article 10, alinéa 1 OAdo est exercée par l'Office cantonal des mineurs. Il
+
+peut déléguer certaines tâches à l'autorité de protection de l'enfant et de l'adulte du domicile des futurs
+parents adoptifs. [Introduit le 18. 12. 2013]
+Art. 5 [Teneur du 18. 12. 2013]
 Retrait de l'autorisation
-1 Le retrait de l'autorisation est régi par l'article 11 ou par l'article 11j de l'ordonnance fédérale [RS
-
-211.222.338]; il est prononcé par l'autorité concédante. [Teneur du 3. 12. 2003]
-2 Les parties concernées doivent avoir le droit d'être entendues lors de la procédure de retrait.
-
+Le retrait de l'autorisation est régi par l'article 11 OPE. Il est prononcé par l'autorité concédante.
 III. Placement à la journée
 Art. 6 [Teneur du 14. 11. 1990]
-Obligation de s’annoncer [Teneur du 26. 10. 2005]
-Les personnes qui, publiquement, s’offrent à accueillir régulièrement dans leur foyer, à la journée et
-contre rémunération, des enfants âgés de moins de douze ans doivent l’annoncer à l’autorité tutélaire.
-[Teneur du 26. 10. 2005]
+Obligation de s'annoncer [Teneur du 26. 10. 2005]
+Les personnes qui, publiquement, s'offrent à accueillir régulièrement dans leur foyer, à la journée et
+contre rémunération, des enfants âgés de moins de douze ans doivent l'annoncer à l'autorité de protection
+de l'enfant et de l'adulte. [Teneur du 24. 10. 2012]
 2 ... [Abrogé le 26. 10. 2005]
 3 Sont réservées les dispositions relatives au placement chez des parents nourriciers et au placement
 
 dans des institutions.
 Art. 6a
 ... [Abrogé le 26. 10. 2005]
-Art. 7
+Art. 7 [Teneur du 24. 10. 2012]
 Surveillance
-1 Le placement à la journée est soumis à la surveillance de l'autorité tutélaire.
-2 Lorsqu’il est impossible de remédier à des manques ou de surmonter des difficultés en prenant d’autres
+1 Le placement à la journée est soumis à la surveillance de l'autorité de protection de l'enfant et de l'adulte
 
-mesures, ou que celles-ci apparaissent d’emblée insuffisantes, l’autorité tutélaire interdit aux parents
-nourriciers d’accueillir d’autres enfants; elle en informe les représentants légaux de ces enfants. [Teneur
-du 26. 10. 2005]
+du domicile des parents nourriciers. [Teneur du 18. 12. 2013]
+2 Lorsqu'il est impossible de remédier à des manques ou de surmonter des difficultés au moyen d'autres
 
+mesures, ou que celles-ci apparaissent d'emblée insuffisantes, l'autorité de protection de l'enfant et de
+l'adulte interdit aux parents de jour de continuer à accueillir des enfants; elle en informe les représentants
+légaux des enfants concernés.
 IV. Placement dans des institutions
 Art. 8
 Définition et champ d'application
-Sont considérées, entre autres, comme institutions au sens de l'article 13, alinéa 1 de l'ordonnance
-fédérale [RS 211.222.338]:
+Sont en particulier considérés, comme institutions au sens de l'article 13, alinéa 1 OPE [Teneur du 18. 12.
+2013]
+
 a
 
-les parents nourriciers qui accueillent plus de trois enfants même s'ils ne gardent certains d'entre
-eux que pendant la journée;
+les parents nourriciers qui accueillent plus de trois enfants même s'ils ne prennent en charge
+certains d'entre eux que pendant la journée [Teneur du 18. 12. 2013] ;
 
 b
 
@@ -131,7 +194,8 @@ les parents de jour qui accueillent plus de cinq enfants; [Teneur du 3. 12. 2003
 
 c
 
-les homes et les foyers de vacances privés pour enfants, pouvant accueillir plus de trois enfants;
+les homes privés pour enfants et pour adolescents pouvant accueillir plus de trois mineurs;
+[Teneur du 18. 12. 2013]
 
 d
 
@@ -149,7 +213,8 @@ moins de douze ans et doués d'une intelligence moyenne;
 
 g
 
-les crèches privées pouvant héberger plus de trois enfants âgés de moins de douze ans;
+les structures d'accueil collectif de jour privées [Teneur du 18. 12. 2013] pouvant héberger plus de
+trois enfants âgés de moins de douze ans;
 
 h
 
@@ -162,19 +227,22 @@ Régime de l'autorisation
 1 Sont soumises à autorisation les personnes désirant diriger une des institutions mentionnées à l'article
 
 8.
-2 L'article 13, 2e alinéa, de l'ordonnance fédérale [RS 211.222.338] est applicable pour toute dérogation à
+2 L'article 13, 2e alinéa, OPE [Teneur du 18. 12. 2013] est applicable pour toute dérogation à ce régime.
 
-ce régime.
 Art. 10
 Conditions requises pour l'autorisation
-1 L'autorisation n'est délivrée que si les conditions mentionnées à l'article 15 de l'ordonnance fédérale [RS
+1 L'autorisation n'est délivrée que si les conditions mentionnées à l'article 15 OPE [Teneur du 18. 12. 2013]
 
-211.222.338] sont remplies.
+sont remplies.
 2 Sont en outre réservées les prescriptions de la police du feu, des constructions et de la protection des
 
 eaux ainsi que, pour les différents types d'institutions, les directives et instructions de l'Office cantonal des
 mineurs constituant l'autorité de surveillance pour exploitation, les exigences minimales requises en
 matière de construction et de prévention sanitaire.
+3 L'Office cantonal des mineurs peut notamment vérifier que la structure tarifaire est appropriée et exiger
+
+que l'institution revête une forme juridique particulière, notamment lorsqu'elle occupe plusieurs sites ou
+qu'elle dispose d'un nombre de places d'accueil important. [Introduit le 18. 12. 2013]
 Art. 10a [Introduit le 12. 11. 2008]
 Conditions requises pour l’autorisation dans le cas d’organisations assimilables à des foyers
 Les organisations assimilables à un foyer se voient accorder une autorisation lorsque
@@ -229,30 +297,32 @@ Demande d'autorisation
 1 La demande d'autorisation d'exploitation doit être présentée à l'Office cantonal des mineurs.
 2 La demande doit contenir tous les éléments énumérés à l'article 14 de l'ordonnance fédérale [RS
 
-211.222.338]; en vertu de l'article 15 de l'ordonnance fédérale, les requérants doivent justifier des
+211.222.338]; en vertu de l'article 15 OPE [Teneur du 18. 12. 2013] , les requérants doivent justifier des
 
 conditions requises et présenter une recommandation du conseil communal du lieu d'établissement.
+
 3 L'Office cantonal des mineurs tient des formules de demande d'autorisation à la disposition des
 
 personnes intéressées.
 Art. 12
 Autorisation
-1 L'autorisation est délivrée par l'Office cantonal des mineurs au directeur de l'établissement, le cas
+1 L'autorisation est délivrée par l'Office cantonal des mineurs à la direction de l'institution. Elle peut l'être
 
-échéant, avec avis à l'organisme responsable de l'établissement.
+au nom de plusieurs personnes. [Teneur du 18. 12. 2013]
 2 L'autorisation détermine combien et quelle sorte de pensionnaires l'institution a le droit d'accueillir; elle
 
 peut être délivrée à titre d'essai, limitée dans le temps ou assortie de charges et de conditions.
-3 Tout changement de directeur exige le renouvellement de l'autorisation d'exploitation.
+3 Tout changement au sein de la direction de l'institution ou d'un site exige le renouvellement de
 
+l'autorisation. [Teneur du 18. 12. 2013]
 Art. 13
 Surveillance
 1 L'Office cantonal des mineurs est chargé de surveiller le placement d'enfants dans des institutions et de
 
 prodiguer ses conseils à la direction de l'établissement.
-2 En complément à l'article 19 de l'ordonnance fédérale [RS 211.222.338], la surveillance comprend les
+2 En complément à l'article 19 OPE [Teneur du 18. 12. 2013] , la surveillance comprend les tâches
 
-tâches suivantes:
+suivantes:
 a
 
 veiller à ce que les conditions requises pour ouvrir et tenir un établissement soient remplies,
@@ -268,7 +338,7 @@ les installations;
 
 d
 
-tenir à jour la liste des mineurs (art. 17 de l'ordonnance fédérale).
+tenir à jour la liste des mineurs (art. 17 OPE [Teneur du 18. 12. 2013] ).
 
 3 L'Office effectue en règle générale des visites improvisées pour assurer ses tâches de surveillance.
 4 Pour remplir ses tâches, l'Office cantonal des mineurs peut faire appel aux services spécialisés
@@ -294,84 +364,110 @@ l'impression générale de l'exploitation.
 
 Art. 14
 Retrait de l'autorisation
-Le retrait de l'autorisation d'exploitation est régi par l'article 20 de l'ordonnance fédérale [RS 211.222.338],
-il est prononcé par l'Office cantonal des mineurs.
+Le retrait de l'autorisation d'exploitation est régi par l'article 20 OPE [Teneur du 18. 12. 2013] , il est
+prononcé par l'Office cantonal des mineurs.
+IVa. Prestations fournies dans le cadre d'un placement chez des parents nourriciers [Introduit le 18.
+12. 2013]
+
+Art. 14a [Introduit le 18. 12. 2013]
+Régime de l'autorisation
+1 Toute personne ne bénéficiant pas d'une autorisation d'exploitation conformément à l'article 9 et qui,
+
+dans le cadre du placement chez des parents nourriciers, fournit l'une ou plusieurs des prestations
+suivantes, doit être titulaire d'une autorisation:
+a
+
+le recrutement de familles d'accueil pour des mineurs,
+
+b
+
+la recherche de places d'accueil pour des mineurs,
+
+c
+
+le suivi sociopédagogique de placements.
+
+2 Le régime de l'autorisation s'applique à tous les prestataires dont le siège ou le domicile se situe dans le
+
+canton de Berne.
+
+3 Au surplus, les articles 20a ss OPE s'appliquent par analogie.
+
+Art. 14b [Introduit le 18. 12. 2013]
+Conditions de l'autorisation
+L'autorisation est délivrée lorsque les prestataires ainsi que leurs collaborateurs et leurs collaboratrices,
+de par leur personnalité, leur formation et leur expérience professionnelle, sont aptes à assumer la tâche
+prévue et offrent des garanties que l'exercice de l'activité servira la protection des mineurs placés dans
+des familles d'accueil.
+Art. 14c [Introduit le 18. 12. 2013]
+Compétence et procédure
+1 L'octroi de l'autorisation et l'exercice de la surveillance relèvent de la compétence de l'Office cantonal
+
+des mineurs.
+2 La demande d'octroi d'une autorisation doit être remise par écrit, accompagnée d'un programme
+
+pédagogique, d'un programme d'organisation et d'exploitation ainsi que des autres documents
+nécessaires.
+3 L'autorisation est établie au nom de la direction. Elle peut être assortie de charges et de conditions.
+
+Art. 14d [Introduit le 18. 12. 2013]
+Obligation d'annoncer
+1 Doivent être annoncées toutes les autres offres de prestataires dont le siège ou le domicile se situe
+
+dans le canton de Berne, en particulier:
+a
+
+la formation et le perfectionnement des parents nourriciers,
+
+b
+
+les conseils et les thérapies destinés aux enfants placés.
+
+2 La réception de l'annonce et l'exercice de la surveillance relèvent de la compétence de l'Office cantonal
+
+des mineurs.
+3 Au surplus, les dispositions des articles 20a OPE sont applicables.
+
 V. Organisation et tâches des organes compétents
-Art. 15
-Autorité tutélaire et surveillance du placement d'enfants
-1 L'autorité tutélaire surveille tous les placements d'enfants dans la commune au sens des articles 1 à 7
+Art. 15 [Teneur du 24. 10. 2012]
+Autorités de surveillance [Teneur du 24. 10. 2012]
+1 Les autorités cantonales de protection de l'enfant et de l'adulte surveillent tous les placements d'enfants
 
-de la présente ordonnance. Pour assumer ses tâches, elle se conforme aux instructions de l'Office
-cantonal des mineurs.
-2 L'autorité tutélaire charge une personne ad hoc (préposée à la surveillance) ou une commission
+auprès de parents nourriciers domiciliés sur leur territoire de compétence.
+2 L'autorité bourgeoisiale de protection de l'enfant et de l'adulte surveille les placements d'enfants auprès
 
-spéciale de surveiller et de prêter assistance pour le placement d'enfants.
-3 Si les communes disposent de propres services sociaux ou si elles se sont rattachées à un service
+de parents nourriciers qui sont ressortissants des communes bourgeoises en vertu de l'article 4, alinéa 1
+de la loi du 1er février 2012 sur la protection de l'enfant et de l'adulte (LPEA) [RSB 213.316].
+3 Les autorités de surveillance se conforment, dans l'accomplissement de leurs tâches, aux directives et
 
-social public de la région, elles peuvent charger ce service de surveiller et de prêter assistance pour le
-placement d'enfants. Il peut être également fait appel à des auxiliaires volontaires pour divers travaux de
-surveillance et de garde dans l'immédiat.
-4 La surveillance peut se limiter à un enregistrement de l'arrivée ou du départ de l'enfant confié aux soins
-
-de tiers si l'enfant bénéficie d'une assistance suffisante du service social de sa commune de domicile, de
-sa tutelle ou d'un autre service social public d'aide à l'enfance. Un engagement mutuel s'avère
-indispensable pour le placement de l'enfant. Les responsables de l'établissement peuvent être tenus de
-dresser, au moins une fois par an, un rapport sur le lien nourricier pour l'autorité de surveillance du lieu de
-placement.
-5 L'Office cantonal des mineurs se tient à la disposition des communes pour les aider à résoudre des
-
-problèmes difficiles. [Teneur du 3. 7. 1985]
+aux instructions de l'Office cantonal des mineurs. [Teneur du 18. 12. 2013]
 Art. 16
-Constitution de dossiers
-1 L'autorité concédante se charge de constituer les dossiers relatifs aux procédures d'autorisation relevant
-
-de sa compétence; l'autorité de surveillance compétente se charge de constituer les dossiers relatifs à la
-surveillance. [Teneur du 14. 11. 1990]
-2 ... [Abrogé le 14. 11. 1990]
-
+... [Abrogé le 24. 10. 2012]
 Art. 17
-Inspecteurs du placement d'enfants
 ... [Abrogé le 3. 7. 1985]
 Art. 18
 Office cantonal des mineurs
 1 L'Office cantonal des mineurs supervise l'application de toutes les dispositions prescrites par la présente
 
-ordonnance et par l'ordonnance fédérale [RS 211.222.338].
-2 L'Office cantonal des mineurs peut faire appel à des spécialistes (médecins, psychologues, police du
+ordonnance et par les ordonnances fédérales [Teneur du 24. 10. 2012] .
+2 Il peut faire appel à des spécialistes (médecins, psychologues, police du feu, inspecteurs des denrées
 
-feu, inspecteurs des denrées alimentaires, etc.), ainsi qu'aux autorités de surveillance des placements
-d'enfants (personnes préposées à la surveillance, commission d'experts et services sociaux). [Teneur du 3.
-7. 1985]
+alimentaires, etc.). [Teneur du 24. 10. 2012]
 3 Il incombe à l'Office cantonal des mineurs d'appuyer les efforts déployés pour la protection des mineurs
 
-au sens de la présente ordonnance ainsi que de l'article 3, 2e alinéa, de l'ordonnance fédérale.
-VI. Entraide juridique et administrative
+au sens de la présente ordonnance ainsi que de l'article 3, 2e alinéa, OPE [Teneur du 18. 12. 2013] .
+4 L'Office cantonal des mineurs peut édicter des directives contraignantes. [Introduit le 18. 12. 2013]
+
+VI. ... [Abrogé le 24. 10. 2012]
 Art. 19
-Procédure de recours
-1 Les décisions prises par les autorités de surveillance des enfants confiés aux soins de tiers (personnes
-
-préposées à la surveillance, commissions spéciales, services sociaux) peuvent faire l'objet d'un recours à
-l'autorité tutélaire.
-2 Les décisions prises par les autorités tutélaires ainsi que celles prises par l'Office cantonal des mineurs
-
-peuvent faire l'objet d'un recours auprès de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques [Teneur du 10. 11. 1993] .
-3 Les décisions sur recours rendues par la Direction de la justice, des affaires communales et des affaires
-
-ecclésiastiques peuvent être attaquées devant la Cour suprême [Teneur du 27. 10. 2010] (art. 26c, al. 3 de
-la loi du 28 mai 1911 sur l'introduction du Code civil suisse [LiCCS] [RSB 211.1]). [Teneur du 3. 12. 2003]
-4 Pour le reste, la procédure est régie par les dispositions de la loi sur la justice administrative [RSB
-
-155.21]. [Teneur du 3. 7. 1985]
-
+... [Abrogé le 24. 10. 2012]
 VII. Dispositions pénales
 Art. 20 [Teneur du 14. 11. 1990]
 Contraventions
-
 1 Une amende allant jusqu'à 1000 francs est infligée à toute personne qui, intentionnellement ou par
 
 négligence, enfreint la présente ordonnance ou une décision rendue en vertu de celle-ci.
-2 Le juge pénal connaît de toute contravention au sens de l'article 26 de l'ordonnance fédérale ou du
+2 Le juge pénal connaît de toute contravention au sens de l'article 26 OPE [Teneur du 18. 12. 2013] ou du
 
 premier alinéa du présent article.
 VIII. Dispositions transitoires et finales
@@ -382,7 +478,7 @@ l'ordonnance du 17 juin 1949 concernant l'installation et l'exploitation de home
 abrogées.
 Art. 22
 Droit transitoire
-L'article 28 de l'ordonnance fédérale [RS 211.222.338] réglemente le droit transitoire.
+L'article 28 OPE [Teneur du 18. 12. 2013] réglemente le droit transitoire.
 Art. 23
 Entrée en vigueur
 La présente ordonnance entre en vigueur immédiatement.
@@ -422,7 +518,16 @@ ROB 05–128; en vigueur dès le 1. 1. 2006
 ROB 08–29; en vigueur dès le 1. 5. 2008
 12.11.2008 O
 ROB 08–128; en vigueur dès le 1. 2. 2009
-
 27.10.2010 O
 ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
 tribunaux; en vigueur dès le 1. 1. 2011
+24.10.2012 O
+ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
+18.12.2013 O
+ROB 14–17; en vigueur dès le 1. 3. 2014
+Dispositions transitoires
+1. Une demande d'octroi d'une autorisation doit être déposée jusqu'au 1er juin 2014 auprès de
+l'autorité compétente pour les offres ou les placements déjà existants qui, à partir du 1er mars
+2014, sont nouvellement soumis à autorisation.
+2. L'autorité compétente doit être informée d'ici le 1er juin 2014 des nouvelles offres devant
+obligatoirement être annoncées.
