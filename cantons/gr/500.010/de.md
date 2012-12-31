@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/45842/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/45847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ Produktenamen.
 
 1) BR 110.100
 
-1.01.2012
+01.01.2013
 
 1
 
@@ -119,7 +119,7 @@ vom 13. April 2010; am 1. Mai 2010 in Kraft getreten.
 
 2
 
-1.01.2012
+01.01.2013
 
 Verordnung zum Gesundheitsgesetz
 
@@ -169,14 +169,13 @@ Die Meldung hat folgende Angaben beziehungsweise Unterlagen zu umfassen:
 1) BR 500.000
 2) Fassung gemäss RB vom 28. Juni 2011; am 1. Juli 2011 in Kraft getreten.
 
-1.01.2012
+01.01.2013
 
 3
 
 500.010
 
 Verordnung zum Gesundheitsgesetz
-
 a) die anzubauende Sorte;
 b) die Herkunft des Saatgutes;
 c) die genaue Örtlichkeit und Grösse der Anbaufläche;
@@ -214,114 +213,211 @@ den Vorgaben des Gesundheitsamtes zu strukturieren.
 Art. 12
 Die Bewilligungen sind auf eine Dauer von maximal vier Jahren zu befristen.
 
-2.
+2. 1)
 Personal Pflege
 und Betreuung
-
-SPITÄLER, KLINIKEN UND GEBURTSHÄUSER 1)
 
 Art. 13
 1
 Pflegerische Verrichtungen dürfen nur von Fach- und Assistenzpersonal
 des Fachbereichs Pflege und Betreuung vorgenommen werden.
-2
-Als Fachpersonal des Fachbereichs Pflege und Betreuung gelten: Pflegefachfrau oder Pflegefachmann mit Ausbildung FA SRK, Fachfrau oder
-Fachmann Gesundheit FaGe, Pflegefachfrau oder Pflegefachmann DN I,
-dipl. Pflegefachfrau oder dipl. Pflegefachmann DN II (PsyKP, AKP), dipl.
-Pflegefachfrau HF oder dipl. Pflegefachmann HF; Fachfrau oder Fachmann Betreuung FaBe, Betagtenbetreuerin oder Betagtenbetreuer (EFZ
-1) Einfügung gemäss RB vom 1. November 2011; am 1. Januar 2012 in Kraft
+2 2)
+Als Fachpersonal des Fachbereichs Pflege und Betreuung gelten: Dipl.
+Pflegefachfrau HF oder dipl. Pflegefachmann HF; dipl. Pflegefachfrau
+1) Aufgehoben gemäss Art. 35b der Verordnung zum Gesetz über die Förderung
 
-getreten
+der Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+2) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 
 4
 
-1.01.2012
+01.01.2013
 
 Verordnung zum Gesundheitsgesetz
 
 500.010
 
-oder SODK-Anerkennung) sowie Hauspflegerin oder Hauspfleger EFZ
-oder gelernte Hauspflegerin mit kantonaler Anerkennung und einer vom
-Gesundheitsamt anerkannten Weiterbildung in Behandlungspflege und
-Medikamentenlehre und Personen mit SRK-anerkanntem ausländischem
-Diplom oder gleichwertiger Ausbildung.
-3
+oder dipl. Pflegefachmann DN II (PsyKP, AKP), Pflegefachfrau oder
+Pflegefachmann DN I, Fachfrau oder Fachmann Gesundheit FaGe,
+Krankenpflegerin oder Krankenpfleger mit Ausbildung FA SRK, Fachfrau
+oder
+Fachmann
+Betreuung
+FaBe,
+Betagtenbetreuerin
+oder
+Betagtenbetreuer (EFZ oder SODK-Anerkennung) sowie Hauspflegerin
+oder Hauspfleger EFZ oder gelernte Hauspflegerin mit kantonaler
+Anerkennung und einer vom Gesundheitsamt anerkannten ergänzenden
+Ausbildung in Pathophysiologie, Medizinaltechnik und Pharmakologie
+und Personen mit SRK-anerkanntem ausländischem Diplom.
+3 1)
 Als Assistenzpersonal des Fachbereichs Pflege und Betreuung gelten:
-Pflegehelferin oder Pflegehelfer SRK, Pflegeassistentin oder Pflegeassistent, Betagtenbetreuerin oder Betagtenbetreuer (EFZ oder SODK-Anerkennung) sowie Hauspflegerin oder Hauspfleger EFZ oder gelernte Hauspflegerin mit kantonaler Anerkennung oder gleichwertige Ausbildung.
-Art. 13a 1)
-1
+Assistentin Gesundheit und Soziales, Pflegehelferin oder Pflegehelfer
+SRK, Pflegeassistentin oder Pflegeassistent, Betagtenbetreuerin oder
+Betagtenbetreuer (EFZ oder SODK-Anerkennung) sowie Hauspflegerin
+oder Hauspfleger EFZ ohne ergänzende Ausbildung oder gelernte
+Hauspflegerin mit kantonaler Anerkennung.
+
+2.
+
+SPITÄLER, KLINIKEN UND GEBURTSHÄUSER 2)
+
+Art. 13a 3)
+1 4)
 Die Spitäler, Kliniken und Geburtshäuser erfüllen die quantitativen BewilligungsAnforderungen in personeller Hinsicht, wenn der für eine angemessene voraussetzungen
-Behandlung, Pflege und Betreuung der Bewohnerinnen und Bewohner,
-für die Qualitätssicherung und für die Betreuung der Lernenden
-notwendige Personalbestand vorhanden ist.
-2
-Die Spitäler, Kliniken und Geburtshäuser sind verpflichtet, Lehrstellen
-und Praktikumsplätze in dem vom Amt pro Einrichtung vorgegebenen
-Umfang bereitzustellen.
+Behandlung und Pflege der Patientinnen und Patienten, die
+Qualitätssicherung und die Betreuung der Lernenden notwendige
+Personalbestand vorhanden ist.
+2 5)
+Die Spitäler und Kliniken sind verpflichtet, pro Vollzeitstelle in der
+Pflege und Betreuung 11.9 Aus- und Weiterbildungswochen für Pflegeund Betreuungsberufe zu erbringen.
 
-3.
+1) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
 
-PFLEGEHEIME, PFLEGEGRUPPEN UND PFLEGEWOHNUNGEN 2)
-
-Art. 14
-Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen Bewilligungsvoraussetzungen
-die Anforderungen in räumlicher Hinsicht, wenn:
-1. Räumlich
-a) die räumliche Ausgestaltung der Norm SN 521 500 "Behindertengerechtes Bauen" des Schweizerischen Invalidenverbandes, den Merkblättern 7/95 und 5/98 der Schweizerischen Fachstelle für behindertengerechtes Bauen sowie den Anforderungen des Gesundheitsamtes
-an Räume und Freianlagen sowie an Dementenstationen von subventionierten Alters- und Pflegeheimen entspricht. Das Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen;
-b) das Raumkonzept auf das Betriebskonzept abgestimmt ist.
-Art.
-
-15
-2. Betrieblich
-
-1) Einfügung gemäss RB vom 1. November 2011; am 1. Januar 2012 in Kraft
-
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+2) Einfügung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+3) Einfügung gemäss RB vom 1. November 2011; am 1. Januar 2012 in Kraft
 getreten
-2) Neue Nummerierung als Folge des Gliederungstitels 2; am 1. Januar 2012 in
-
-Kraft getreten
-1.01.2012
+4) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+5) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+01.01.2013
 
 5
 
 500.010
 
 Verordnung zum Gesundheitsgesetz
+3 1)
+Die Spitäler und Kliniken sind verpflichtet, für die übrigen Berufe im
+Gesundheitswesen Lehrstellen und Praktikumsplätze in dem vom Amt
+vorgegebenen Umfang bereitzustellen.
+4 2)
+Das Gesundheitsamt kann im Einzelfall Ausnahmen vorsehen.
 
+3.
+
+Bewilligungsvoraussetzungen
+1. Räumlich
+
+2. Betrieblich
+
+PFLEGEHEIME, PFLEGEGRUPPEN UND PFLEGEWOHNUNGEN 3)
+
+Art. 14
+Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen
+die Anforderungen in räumlicher Hinsicht, wenn:
+a) 4)die räumliche Ausgestaltung der Norm SIA 500 "Hindernisfreie
+Bauten", den Merkblättern 7/10 und 5/98 der Schweizerischen
+Fachstelle für behindertengerechtes Bauen sowie den Anforderungen
+des Gesundheitsamtes an Räume und Freianlagen sowie an
+Dementenstationen von Alters- und Pflegeheimen entspricht. Das
+Gesundheitsamt kann im Einzelfall Ausnahmen bewilligen;
+b) 5)das Raumkonzept auf die Konzepte zum Betrieb und zur Pflege
+und Betreuung abgestimmt ist.
+Art. 15
 Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen
 die Anforderungen in betrieblicher Hinsicht, wenn sie:
-a) über ein Betriebs- sowie ein Pflege- und Betreuungskonzept zur angemessenen Pflege und Betreuung der Bewohnerinnen und Bewohner einschliesslich Demenzkranke verfügen;
-b) die ärztliche Versorgung der Bewohnerinnen und Bewohner durch
-eine Ärztin oder einen Arzt gewährleisten;
-c) über eine Heimärztin oder einen Heimarzt verfügen;
-d) die psychiatrische Betreuung der Bewohnerinnen und Bewohner gewährleisten;
-e) über eine Konsiliarapothekerin oder Konsiliarapotheker verfügen;
-f) in der Pflege und Betreuung rund um die Uhr Fachpersonal einsetzen;
-g) über die für die Pflege und Betreuung der Bewohnerinnen und Bewohner notwendigen Einrichtungen, Geräte und Hilfsmittel verfügen.
+a) 6)über ein Betriebs- sowie ein Pflege- und Betreuungskonzept zur
+angemessenen Pflege und Betreuung der verschiedenen Bewohnerkategorien im Heim verfügen;
 
-3. Personell
-a) Qualitativ
+1) Einfügung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+2) Einfügung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+3) Neue Nummerierung als Folge des Gliederungstitels 2; am 1. Januar 2012 in
+Kraft getreten
+4) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+5) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+6) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 
 6
 
+01.01.2013
+
+Verordnung zum Gesundheitsgesetz
+b)
+c)
+d)
+e)
+f)
+g)
+
+500.010
+
+die ärztliche Versorgung der Bewohnerinnen und Bewohner durch
+eine Ärztin oder einen Arzt gewährleisten;
+über eine Heimärztin oder einen Heimarzt verfügen;
+1)die psychiatrische Betreuung der Bewohnerinnen und Bewohner
+gewährleisten und über einen konsiliarischen psychiatrischen Dienst
+verfügen;
+über eine Konsiliarapothekerin oder Konsiliarapotheker verfügen;
+in der Pflege und Betreuung rund um die Uhr Fachpersonal einsetzen;
+über die für die Pflege und Betreuung der Bewohnerinnen und Bewohner notwendigen Einrichtungen, Geräte und Hilfsmittel verfügen.
+
 Art. 16
 1
-Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen
+Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen 3. Personell
+a) Qualitativ
 die qualitativen Anforderungen in personeller Hinsicht, wenn:
 a) die Leiterin oder der Leiter des Angebotes über ein vom Gesundheitsamt anerkanntes Diplom als Heimleiterin oder Heimleiter oder eine
 gleichwertige Ausbildung verfügt;
-b) die Leiterin oder der Leiter des Fachbereichs Pflege und Betreuung
-über ein eidgenössisches Diplom als Pflegefachperson oder ein gleichwertiges Diplom, eine vom Gesundheitsamt anerkannte Weiterbildung
-im Führungsbereich und eine vom Gesundheitsamt anerkannte Weiterbildung in der Pflege und Begleitung von Menschen mit psychischen
-Erkrankungen verfügt;
+b) 2)die Leiterin oder der Leiter des Fachbereichs Pflege und Betreuung
+über ein eidgenössisches Diplom als Pflegefachperson oder ein
+gleichwertiges Diplom, eine vom Gesundheitsamt anerkannte
+Weiterbildung im Führungsbereich und eine vom Gesundheitsamt
+anerkannte Weiterbildung in Gerontologie verfügt;
 c) die Leiterin oder der Leiter der Abteilung oder der Tagesstruktur für
 Demenzkranke über ein eidgenössisches Diplom als Pflegefachperson
 oder ein gleichwertiges Diplom sowie eine vom Gesundheitsamt anerkannte Zusatzausbildung in Psychogeriatrie verfügt;
-d) der Anteil des Fachpersonals 40 Prozent des gemäss Artikel 17 minimal erforderlichen Personals des Fachbereichs Pflege und Betreuung
-beträgt;
-e) 20 Prozent des gemäss Artikel 17 minimal erforderlichen Personals
+d) 3)die Mitarbeitenden in der Pflege- und Betreuung der Abteilung oder
+der Tagesstruktur für Demenzkranke Weiterbildungen und
+Kompetenzen im Bereich der Psychogeriatrie nachweisen können;
+e) 4)der Anteil des Fachpersonals 40 Prozent des gemäss Artikel 17
+minimal erforderlichen Personals des Fachbereichs Pflege beträgt;
+
+1) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+2) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+3) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+4) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+01.01.2013
+
+7
+
+500.010
+
+Verordnung zum Gesundheitsgesetz
+1)für die Aktivierung und Betreuung eine dafür ausgebildete
+Fachperson zuständig ist;
+g) 2)20 Prozent des gemäss Artikel 17 minimal erforderlichen Personals
 des Fachbereichs Pflege und Betreuung über eine Diplomausbildung
 in Pflege und Betreuung verfügen.
 2
@@ -329,89 +425,121 @@ Das Gesundheitsamt kann befristete Ausnahmen gewähren, sofern der
 Betrieb nachweist, dass er nicht oder nicht ausreichend den Anforderungen entsprechendes Personal rekrutieren konnte. 85 Prozent des gemäss
 Artikel 17 notwendigen Personalbestandes dürfen dabei nicht unterschritten werden.
 
-1.01.2012
+f)
+
+b) Quantitativ
+
+Art. 17
+1 3)
+Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfüllen die quantitativen Anforderungen in personeller Hinsicht, wenn der für
+eine angemessene Pflege und Betreuung der Bewohnerinnen und Bewohner, die Qualitätssicherung und die Betreuung der Lernenden notwendige
+Personalbestand vorhanden ist ist und die von der Regierung festgelegte
+Anzahl an Ausbildungs- und Praktikumsplätzen für Gesundheits- und Sozialberufe zur Verfügung gestellt wird.
+2 4)
+Der notwendige Personalbestand ergibt sich aus der Summe des
+Zeitaufwandes für die KVG-pflichtigen Pflegeleistungen aller
+Bewohnerinnen und Bewohner gemäss Einstufung nach BESA LK 2010.
+3
+Auf dem sich aus Absatz 2 ergebenden Personalbestand sind folgende
+Zuschläge vorzunehmen:
+a) 5)18 Prozent für Betreuungsleistungen, die vom Personal Pflege und
+Betreuung ausgeführt werden;
+
+1) Einfügung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+2) Einfügung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+3) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
+1. Januar 2011 in Kraft getreten
+4) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+5) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+
+8
+
+01.01.2013
 
 Verordnung zum Gesundheitsgesetz
 
 500.010
 
-Art. 17
-1)Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen erfül- b) Quantitativ
-len die quantitativen Anforderungen in personeller Hinsicht, wenn der für
-eine angemessene Pflege und Betreuung der Bewohnerinnen und Bewohner, die Qualitätssicherung und die Betreuung der Lernenden notwendige
-Personalbestand vorhanden ist ist und die von der Regierung festgelegte
-Anzahl an Ausbildungs- und Praktikumsplätzen für Gesundheits- und Sozialberufe zur Verfügung gestellt wird.
-2
-Der notwendige Personalbestand ist wie folgt zu ermitteln:
-Multiplikation der BESA-Punkte aller Bewohnerinnen und Bewohner des
-Vorjahres mit dem für eine angemessene Pflege erforderlichen Zeitaufwand von drei Minuten und sechs Sekunden (oder 186 Sekunden) pro Tag
-pro BESA-Punkt.
-3
-Auf dem sich aus Absatz 2 ergebenden Personalbestand sind folgende
-Zuschläge vorzunehmen:
-a) 15 Prozent für nicht KVG-pflichtige Leistungen;
-b) zehn Minuten Zeitaufwand pro Tag und Bewohnerin oder Bewohner
-der BESA-Stufe 0.
+1)fünf Minuten Zeitaufwand pro Tag und Bewohnerin oder Bewohner der Pflegebedarfsstufe 0.
 4
 Auf dem sich aus Absatz 3 ergebenden Personalbestand sind folgende
 Zuschläge vorzunehmen:
 a) zehn Prozent für die nichtproduktive Zeit;
 b) zehn Prozent für die Gewährung von Zeitgutschriften für den Nachtdienst (23.00 Uhr bis 06.00 Uhr);
-c) vier Prozent pro Stelle für die Qualitätssicherung und die Personalführung auf Stationsebene;
-d) 0.1 Stelle pro Lernende der Ausbildungsgänge Pflege und Betreuung;
-e) 0.2 Stellen pro Bewohnerin oder Bewohner von anerkannten Angeboten für Demenzkranke.
+c) ... 2)
+d) 3)0.1 Stelle pro Lernende der Ausbildungsgänge Pflege und
+Betreuung.
+e) ... 4)
 5
 Die Arbeitsleistungen von Lernenden der Ausbildungsgänge Pflege und
 Betreuung wird zu 30 Prozent angerechnet.
-6 2)
+6 5)
 Die Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen
 sind verpflichtet:
 a) Lehrstellen pro Lehrjahr für Fachfrau oder Fachmann Gesundheit
 (FaGe) im Umfang von mindestens einem Zwanzigstel des für eine
 angemessene Pflege und Betreuung notwendigen Personalbestandes
 bereitzustellen;
-1
-
-1) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
-
-1. Januar 2011 in Kraft getreten
-2) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
-
-1. Januar 2011 in Kraft getreten
-1.01.2012
-
-7
-
-500.010
-
-Verordnung zum Gesundheitsgesetz
+b) Praktiku;splätze pro Lehrjahr HF Pflege im Umfang von mindestens
+einem Sechzigstel des für eine angemessene Pflege und Betreuung
+notwendigen Personalbestandes bereitzustellen.
+7 6)
+Das Gesundheitsamt kann im Einzelfall Ausnahmen vorsehen.
 
 b)
 
-Praktiku;splätze pro Lehrjahr HF Pflege im Umfang von mindestens
-einem Sechzigstel des für eine angemessene Pflege und Betreuung
-notwendigen Personalbestandes bereitzustellen.
-7 1)
-Das Gesundheitsamt kann im Einzelfall Ausnahmen vorsehen.
+1) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
 
-4. Qualitätsvorgaben
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+2) Aufgehoben gemäss Art. 35b der Verordnung zum Gesetz über die Förderung
+der Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+3) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+4) Aufgehoben gemäss Art. 35b der Verordnung zum Gesetz über die Förderung
+der Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+5) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
+1. Januar 2011 in Kraft getreten
+6) Neue Absatznummerierung als Folge der Einfügung von Absatz 6
+01.01.2013
 
-Art. 18
-Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen haben folgende Qualitätsvorgaben zu erfüllen:
-a) der Betrieb setzt ein prozessorientiertes Qualitätsmanagementsystem
-ein, welches Standards zu den vom Gesundheitsamt festgelegten Bereichen beinhaltet. Das Qualitätsmanagementsystem muss von einer
-von der Schweizerischen Akkreditierungsstelle für das Gesundheitswesen akkreditierten Stelle zertifiziert sein;
-b) der Betrieb gewährleistet eine angemessene Pflege- und Betreuungsqualität;
-c) 2)die Mitarbeitenden absolvieren im Umfang von mindestens einem
-Prozent der geleisteten Stunden interne oder externe Wieterbildungen.
+9
+
+500.010
+
+4. Qualitätsmanagement
+
+Verordnung zum Gesundheitsgesetz
+
+Art. 18 1)
+Alters- und Pflegeheime, Pflegegruppen und Pflegewohnungen haben ein
+prozessorientiertes Qualitätsmanagement einzusetzen, welches Standards
+zu den vom Gesundheitsamt festgelegten Bereichen beinhaltet. Die
+Überprüfung des QMS erfolgt durch eine für diesen Bereich von der
+schweizerischen Akkreditierungsstelle anerkannte Firma.
 
 4.
 
 Bewilligungsvoraussetzungen
 1. Betrieblich
 
+2. Personell
+a) Qualitativ
+
 DIENSTE DER HÄUSLICHEN PFLEGE UND
-BETREUUNG 3)
+BETREUUNG 2)
 
 Art. 19
 Die Dienste der häuslichen Pflege und Betreuung erfüllen die Anforderungen in betrieblicher Hinsicht, wenn:
@@ -423,42 +551,44 @@ Krisensituation gerechnet werden muss, kurzfristig ein Pikettdienst
 rund um die Uhr bereitgestellt werden kann;
 d) eine diplomierte Pflegefachperson während den ordentlichen Pflegezeiten dem zur Pflege eingesetzten Personal für die Anleitung und
 Begleitung zur Verfügung steht.
+Art. 20
+1
+Die Dienste der häuslichen Pflege und Betreuung erfüllen die Anforderungen in personeller Hinsicht, wenn:
+a) ... 3)
+b) die Leiterin oder der Leiter des Fachbereiches Pflege und Betreuung
+über ein eidgenössisches Diplom als Pflegefachperson sowie über ein
+vom Gesundheitsamt anerkanntes Nachdiplom in Pflege oder eine
+gleichwertige Weiterbildung verfügt;
 
-1) Neue Absatznummerierung als Folge der Einfügung von Absatz 6
-2) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
+1) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
 
-1. Januar 2011 in Kraft getreten
-3) Neue Nummerierung als Folge des Gliederungstitels 2; am 1. Januar 2012 in
-
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+2) Neue Nummerierung als Folge des Gliederungstitels 2; am 1. Januar 2012 in
 Kraft getreten
+3) Aufgehoben gemäss Art. 35b der Verordnung zum Gesetz über die Förderung
+der Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 
-8
+10
 
-1.01.2012
+01.01.2013
 
 Verordnung zum Gesundheitsgesetz
 
 500.010
 
-Art. 20
-Die Dienste der häuslichen Pflege und Betreuung erfüllen die Anforde- 2. Personell
-a) Qualitativ
-rungen in personeller Hinsicht, wenn:
-a) die Geschäftsleiterin oder der Geschäftsleiter über eine abgeschlossene vom Gesundheitsamt anerkannte betriebswirtschaftliche oder
-eine gleichwertige Ausbildung verfügt;
-b) die Leiterin oder der Leiter des Fachbereiches Pflege und Betreuung
-über ein eidgenössisches Diplom als Pflegefachperson sowie über ein
-vom Gesundheitsamt anerkanntes Nachdiplom in Pflege oder eine
-gleichwertige Weiterbildung verfügt;
-c) die Einsatzleiterin oder der Einsatzleiter über ein eidgenössisches
-Diplom als Pflegefachperson, eine vom Gesundheitsamt anerkannte
-Weiterbildung als Einsatzleiterin oder Einsatzleiter sowie eine Schulung zur Abklärung des Bedarfes an Pflege und Betreuung nachweisen kann;
+1)die Einsatzleiterin oder der Einsatzleiter über ein eidgenössisches
+Diplom als Pflegefachperson, eine Weiterbildung in Personalführung
+sowie eine Schulung zur Abklärung des Bedarfes an Pflege und
+Betreuung nachweisen kann;
 d) das pflegerische und betreuerische Assistenzpersonal im Minimum
 den Pflegehelferinnenkurs des Schweizerischen Roten Kreuzes absolviert hat.
 2
 Das Gesundheitsamt kann befristete Ausnahmen bei den Weiterbildungserfordernissen von litera b und c gewähren, sofern der Dienst nachweist,
 dass er nicht diese Anforderungen erfüllendes Personal rekrutieren konnte.
-1
+
+c)
 
 Art. 21
 Die Dienste der häuslichen Pflege und Betreuung erfüllen die quantitati- b) Quantitativ
@@ -468,87 +598,106 @@ b) pro Vollzeitstelle vier Stellenprozent für die Qualitätssicherung und
 die Personalführung vorhanden sind;
 c) pro Lernende der Ausbildungsgänge Pflege und Betreuung 0.1 Stelle
 für deren Begleitung vorhanden sind;
-d) 1)Lehrstellen pro Lehrjahr für Fachfrau oder Fachmann Gesundheit
+d) 2)Lehrstellen pro Lehrjahr für Fachfrau oder Fachmann Gesundheit
 (FaGe) im Umfang von mindestens einem Zwanzigstel des effektiven
 Personalbestandes für Pflege und Betreuung bereitstellen;
-e) 2)Praktikumsplätze pro Lehrjahr für die ersten zwei Lehrjahre HF
+e) 3)Praktikumsplätze pro Lehrjahr für die ersten zwei Lehrjahre HF
 Pflege im Umfang von mindestens einem Sechzigstel des effektiven
 Personalbestandes für Pflege und Betreuung bereitstellen.
+Art. 22
+Die Dienste der häuslichen Pflege und Betreuung haben folgende Quali- 3. Qualitätsvorgaben
+tätsvorgaben zu erfüllen:
+4)die Dienste setzen ein prozessorientiertes Qualitätsmanagementsysa)
+tem ein, welches Standards zu den vom Gesundheitsamt festgelegten
+Bereichen beinhaltet;
 
-1) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
+1) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
 
-1. Januar 2011 in Kraft getreten
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 2) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
-
 1. Januar 2011 in Kraft getreten
-1.01.2012
+3) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
+1. Januar 2011 in Kraft getreten
+4) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
+Januar 2011 in Kraft getreten
+01.01.2013
 
-9
+11
 
 500.010
 
-3. Qualitätsvorgaben
-
 Verordnung zum Gesundheitsgesetz
 
-Art. 22
-Die Dienste der häuslichen Pflege und Betreuung haben folgende Qualitätsvorgaben zu erfüllen:
-a) 1)die Dienste setzen ein prozessorientiertes Qualitätsmanagementsystem ein, welches Standards zu den vom Gesundheitsamt festgelegten
-Bereichen beinhaltet;
-b) die Mitarbeitenden absolvieren im Umfang von mindestens einem
-Prozent der geleisteten Stunden interne oder externe Weiterbildungen;
-c) die Personalstruktur ist derart gestaltet, dass pflegerische Leistungen
-gemäss Artikel 7 Absatz 2 litera b der Krankenpflege-Leistungsverordnung zu maximal 15 Prozent von pflegerischem Assistenzpersonal
-verrichtet werden;
-d) die Personalstruktur ist derart gestaltet, dass pflegerische Leistungen
-gemäss Artikel 7 Absatz 2 litera c der Krankenpflege-Leistungsverordnung zu maximal 75 Prozent von pflegerischem Assistenzpersonal
-verrichtet werden.
+b)
+c)
+
+d)
 
 III.
 
-Qualitätsmessungen
+Qualitätsmessungen/
+-bericht
+
+Tätigkeitsgebiet
+
+... 1)
+die Personalstruktur ist derart gestaltet, dass pflegerische Leistungen
+gemäss Artikel 7 Absatz 2 litera b der Krankenpflege-Leistungsverordnung zu maximal 15 Prozent von pflegerischem Assistenzpersonal
+verrichtet werden;
+die Personalstruktur ist derart gestaltet, dass pflegerische Leistungen
+gemäss Artikel 7 Absatz 2 litera c der Krankenpflege-Leistungsverordnung zu maximal 75 Prozent von pflegerischem Assistenzpersonal
+verrichtet werden.
 
 Qualitätsbeurteilung der Einrichtungen der Gesundheitspflege, der Geburtshäuser und der Angebote zur
 Pflege und Betreuung 2)
 
 Art. 22a 3)
+1
 Die Einrichtungen der Gesundheitspflege, die Geburtshäuser, die Angebote zur stationären Pflege und Betreuung von betagten und pflegebedürftigen Personen sowie die Dienste der häuslichen Pflege und Betreuung haben sich an den von der Regierung festgelegten Qualitätsmessungen von gesamtschweizerischen Organisationen zu beteiligen.
-
-1) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
-
-Januar 2011 in Kraft getreten
-2) Fassung gemäss RB vom 1. November 2011; am 1. Januar 2012 in Kraft
-
-getreten
-3) Fassung gemäss RB vom 1. November 2011; am 1. Januar 2012 in Kraft
-
-getreten
-
-10
-
-1.01.2012
-
-Verordnung zum Gesundheitsgesetz
+2
+Die Spitäler haben dem Gesundheitsamt einen Qualitätsbericht nach der
+Vorlage von H+ Die Spitäler der Schweiz einzureichen.
 
 IV.
 
-Berufsausübungsbewilligungen 1)
+Berufsausübungsbewilligungen 4)
 
 1.
 
 ALLGEMEINE BESTIMMUNGEN
 
-500.010
-
 Art. 23
 1
-Personen, die im Besitze einer Berufsausübungsbewilligung sind, haben Tätigkeitsgebiet
+Personen, die im Besitze einer Berufsausübungsbewilligung sind, haben
 sich bei der Ausübung ihres Berufes auf das ihrer berufsspezifischen Ausund Weiterbildung entsprechendes Tätigkeitsgebiet zu beschränken.
+
+1) Aufgehoben gemäss Art. 35b der Verordnung zum Gesetz über die Förderung
+
+der Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+2) Fassung gemäss RB vom 1. November 2011; am 1. Januar 2012 in Kraft
+getreten
+3) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+4) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
+Januar 2011 in Kraft getreten
+
+12
+
+01.01.2013
+
+Verordnung zum Gesundheitsgesetz
+
+500.010
+
 2
 Wenn die Behandlung des Zustandes einer Person ihre berufsspezifischen Kenntnisse und Fähigkeiten übersteigt, sind sie verpflichtet, eine
 Person beizuziehen, die über die entsprechenden berufsspezifischen
 Kenntnisse und Fähigkeiten verfügt.
-Art. 23a 2)
+
+Art. 23a 1)
 Die Aufgabe einer bewilligungspflichtigen Tätigkeit im Kanton und der Meldepflicht
 Wechsel des Praxisstandortes sind dem Amt innert 20 Tagen zu melden.
 
@@ -558,70 +707,61 @@ BESTIMMUNGEN ZU EINZELNEN BERUFEN
 
 Art.
 
-24 – 25 3)
+24 – 25 2)
 
 Art. 26
 1
 Bei Komplikationen während der Schwangerschaft, der Geburt oder des Hebamme/EntWochenbettes ist die Hebamme beziehungsweise der Entbindungspfleger bindungspfleger;
-Berufspflichten 4
+Berufspflichten 3
 )
 verpflichtet, eine Ärztin beziehungsweise einen Arzt beizuziehen.
 2
 Aussergewöhnliche Befunde bei Mutter und Kind hat sie beziehungsweise er unverzüglich einer Ärztin beziehungsweise einem Arzt zu melden.
 3
 Bei Totgeburten ist die Hebamme beziehungsweise der Entbindungspfleger verpflichtet, den Bezirksarzt beziehungsweise die Bezirksärztin zu benachrichtigen.
-
-1) Fassung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am 1.
-
-Januar 2011 in Kraft getreten
-2) Einfügung gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
+Art. 27
+Die Bewilligung zur Berufsausübung als Naturheilpraktikerin beziehungs- Naturheilpraktikerin/Naturheilweise als Naturheilpraktiker wird Personen erteilt, die sich ausweisen:
+praktiker
+a) für den Fachbereich Homöopathie: über eine Registrierung beim Er- 1. Bewilligungsfahrungsmedizinischen Register, die erfolgreiche Absolvierung der voraussetzungen
+Prüfung beim Verein Schweizerische Homöopathie Prüfung oder den
+Wieterbildungstitel der Foederatio Pharmaceutica Helvetiae in Klassischer Homöopathie;
+b) für den Fachbereich Traditionelle Chinesische Medizin: über eine Registrierung beim Erfahrungsmedizinischen Register oder die erfolgreiche Absolvierung der Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin;
+1) Einfügung gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
 
 2011 in Kraft getreten
-3) Aufgehoben gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
+2) Aufgehoben gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
 
 2011 in Kraft getreten
 gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar 2011
 in Kraft getreten
 
-4) Fassung
+3) Fassung
 
-1.01.2012
+01.01.2013
 
-11
+13
 
 500.010
 
-Naturheilpraktikerin/Naturheilpraktiker
-1. Bewilligungsvoraussetzungen
+Verordnung zum Gesundheitsgesetz
+c)
 
 2. Bewilligungserteilung
 
-3. Anwendung
-von Arzneimitteln
-
-4. Berufspflichten
-
-12
-
-Verordnung zum Gesundheitsgesetz
-
-Art. 27
-Die Bewilligung zur Berufsausübung als Naturheilpraktikerin beziehungsweise als Naturheilpraktiker wird Personen erteilt, die sich ausweisen:
-a) für den Fachbereich Homöopathie: über eine Registrierung beim Erfahrungsmedizinischen Register, die erfolgreiche Absolvierung der
-Prüfung beim Verein Schweizerische Homöopathie Prüfung oder den
-Wieterbildungstitel der Foederatio Pharmaceutica Helvetiae in Klassischer Homöopathie;
-b) für den Fachbereich Traditionelle Chinesische Medizin: über eine Registrierung beim Erfahrungsmedizinischen Register oder die erfolgreiche Absolvierung der Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin;
-c) für den Fachbereich Traditionelle Europäische Naturheilkunde: über
+für den Fachbereich Traditionelle Europäische Naturheilkunde: über
 eine Registrierung beim Erfahrungsmedizinischen Register oder die
 erfolgreiche Absolvierung der Prüfung bei der Schulprüfungs- und
 Anerkennungskommission der Naturärztevereinigung der Schweiz.
+
 Art. 28
 Die Bewilligung zur Berufsausübung als Naturheilpraktikerin beziehungsweise als Naturheilpraktiker wird im Umfang der Registrierung beim erfahrungsmedizinischen Register beziehungsweise der durch Experten der
 betreffenden Berufsorganisation geprüften Methode oder Methodengruppe erteilt.
+
 Art. 29
 1
+3. Anwendung
 Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist die
-Anwendung von nicht verschreibungspflichtigen zugelassenen oder nicht
+von Arzneimitteln Anwendung von nicht verschreibungspflichtigen zugelassenen oder nicht
 zulassungspflichtigen Arzneimitteln wie folgt gestattet:
 a) im Fachbereich Homöopathie für homöopathische Arzneimittel;
 b) im Fachbereich Traditionelle Chinesische Medizin für Arzneimittel
@@ -634,32 +774,24 @@ Verwendung von verschreibungspflichtigen Arzneimitteln zu empfehlen.
 Sie beziehungsweise er hat die schriftliche Empfehlung von Arzneimitteln
 der Abgabekategorien C bis E als "Arzneimittelempfehlung" zu kennzeichnen.
 Art. 30
-Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist es
+4. Berufspflichten Der Naturheilpraktikerin beziehungsweise dem Naturheilpraktiker ist es
 untersagt:
+a) Blutentnahmen und Injektionen vorzunehmen oder anderweitige
+Praktiken anzuwenden, die Körperverletzungen und Blutungen zur
+Folge haben. Ausgenommen sind das blutige Schröpfen, das Baunscheidtieren und das Ansetzen von Blutegeln;
+b) Substanzen und physikalische Mittel anzuwenden, welche die Gesundheit gefährden;
+c) medizinische Interventionen sowie chirurgische und geburtshilfliche
+Verrichtungen vorzunehmen;
+d) übertragbare meldepflichtige Krankheiten, einschliesslich Geschlechtskrankheiten, zu behandeln;
+e) Manipulationen an der Wirbelsäule und am Bewegungsapparat vorzunehmen;
+f) amtliche Gutachten, Zeugnisse und Bescheinigungen auszustellen.
+14
 
-1.01.2012
+01.01.2013
 
 Verordnung zum Gesundheitsgesetz
 
-a)
-
 500.010
-
-Blutentnahmen und Injektionen vorzunehmen oder anderweitige
-Praktiken anzuwenden, die Körperverletzungen und Blutungen zur
-Folge haben. Ausgenommen sind das blutige Schröpfen, das Baunscheidtieren und das Ansetzen von Blutegeln;
-Substanzen und physikalische Mittel anzuwenden, welche die Gesundheit gefährden;
-medizinische Interventionen sowie chirurgische und geburtshilfliche
-Verrichtungen vorzunehmen;
-übertragbare meldepflichtige Krankheiten, einschliesslich Geschlechtskrankheiten, zu behandeln;
-Manipulationen an der Wirbelsäule und am Bewegungsapparat vorzunehmen;
-amtliche Gutachten, Zeugnisse und Bescheinigungen auszustellen.
-
-b)
-c)
-d)
-e)
-f)
 
 Art. 31
 Die Bewilligung zur psychotherapeutischen Tätigkeit wird Bewerberinnen Psychothera
@@ -684,33 +816,34 @@ Art. 33
 1
 Die Tätigkeit als Osteopathin oder als Osteopath bedarf einer Bewilli- Ostheopatie
 gung.
-
-1) Aufgehoben gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
-
-2011 in Kraft getreten
-1.01.2012
-
-13
-
-500.010
-
-Verordnung zum Gesundheitsgesetz
-
-Die Berufsausübungsbewilligung als Osteopathin beziehungsweise Osteopath wird erteilt, wenn die Bewerberin beziehungsweise der Bewerber das
-interkantonale Diplom besitzt und die weiteren Voraussetzungen nach Artikel 30 des Gesundheitsgesetzes 1) erfüllt.
-
 2
+Die Berufsausübungsbewilligung als Osteopathin beziehungsweise Osteopath wird erteilt, wenn die Bewerberin beziehungsweise der Bewerber das
+interkantonale Diplom besitzt und die weiteren Voraussetzungen nach Artikel 30 des Gesundheitsgesetzes 2) erfüllt.
 
 3.
-Dauer
+
+STELLVERTRETUNG
 
 Art. 34
 1
+Dauer
 Die Stellvertretungsbewilligung wird bis zu einem Jahr erteilt.
 2
 Die Bewilligung zur vorübergehenden Führung der Praxis einer verstorbenen Person wird bis zu einem Jahr erteilt.
 3
 Die Bewilligung kann verlängert werden.
+1) Aufgehoben gemäss Art. 12 Abs. 2 VOzEGzHMG, BR 500.510; am 1. Januar
+
+2011 in Kraft getreten
+2) BR 500.000
+
+01.01.2013
+
+15
+
+500.010
+
+Verordnung zum Gesundheitsgesetz
 
 4.
 Arzneimittelabgabe durch
@@ -719,19 +852,22 @@ Arzneimittelabgabe durch
 Notfalldienst der
 Apotheken
 
-Übergangsbedingungen
-1. Bewilligungen
-
-STELLVERTRETUNG
-
-RECHTE UND PFLICHTEN
-
 Art. 35
 Die kleinste Originalpackung bestimmt sich nach dem Arzneimittelkompendium der Schweiz.
 Art. 36
 Der kontinuierliche Notfalldienst ist gewährleistet, wenn eine Inhaberin
 beziehungsweise ein Inhaber eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms als Apothekerin oder Apotheker rund um die
 Uhr telefonisch erreichbar und die Medikamentenabgabe innert 30 Minuten sichergestellt ist.
+
+V.
+Übergangsbestimmungen 2)
+
+Naturheilkunde
+
+RECHTE UND PFLICHTEN
+
+Schlussbestimmungen 1)
+
 Art. 37
 1
 Die Berufsausübung, welche sich auf eine vor Inkrafttreten dieser Verordnung erteilte Bewilligung stützt, ist weiterhin im Rahmen der erteilten
@@ -741,31 +877,33 @@ Angebote zur stationären Pflege und Betreuung von Langzeitpatienten
 und von betagten Personen sowie von Diensten der häuslichen Pflege und
 Betreuung haben bis spätestens 31. Dezember 2010 die Bewilligungsvoraussetzungen gemäss Artikel 14 ff. beziehungsweise Artikel 19 ff. zu
 erfüllen.
-
 Art. 38
-2. Naturheilkunde Personen, die vor dem 1. April 2006 gestützt auf die Reglemente oder Statuten des shp, der SBO-TCM oder der SPAK von der Prüfung befreit wur-
+Personen, die vor dem 1. April 2006 gestützt auf die Reglemente oder Statuten des shp, der SBO-TCM oder der SPAK von der Prüfung befreit wurden, wird die Bewilligung zur Berufsausübung ohne Erfüllung der Bewilligungsvoraussetzungen gemäss Artikel 27 erteilt.
 
-1) BR 500.000
+1) Einfügung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
 
-14
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+2) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 
-1.01.2012
+16
+
+01.01.2013
 
 Verordnung zum Gesundheitsgesetz
 
 500.010
 
-den, wird die Bewilligung zur Berufsausübung ohne Erfüllung der Bewilligungsvoraussetzungen gemäss Artikel 27 erteilt.
-
-V.
-
-Schlussbestimmungen 1)
-
+V. 1)
 Art. 38a 2)
-Die Vorgabe gemäss Artikel 22 Litera a ist bis spätestens ab 1. Januar 3. Dienste der
+Die Vorgabe von Artikel 13a ist bis 31. Dezember 2013 zu erfüllen.
+
+Dienste der
 häuslichen Pflege
-2013 zu erfüllen.
 und Betreuung
+
 Art. 39
 1
 Die Verordnung zum Gesundheitsgesetz vom 28. März 2006 3) wird auf- Aufhebung
@@ -776,14 +914,14 @@ Rechts,
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-1) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
+1) Aufgehoben gemäss Art. 35b der Verordnung zum Gesetz über die Förderung
 
-1. Januar 2011 in Kraft getreten
-2) Einfügung gemäss Artikel 35b VO zum Krankenpflegegesetz, BR 506.060, am
-
-1. Januar 2011 in Kraft getreten
+der Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
+2) Fassung gemäss Art. 35b der Verordnung zum Gesetz über die Förderung der
+Krankenpflege und der Betreuung von betagten und pflegebedürftigen
+Personen, BR 506.060; am 1. Januar 2013 in Kraft getreten.
 3) AGS 2006, KA 1173, AGS 2008, KA 441 und AGS 2008, KA 1602
+01.01.2013
 
-1.01.2012
-
-15
+17
