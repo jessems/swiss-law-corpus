@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "351"
 title: "Gewaltschutzgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/351-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/351-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23422"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -144,13 +144,13 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 # E. Flankierende Massnahmen
 
-###### § 15 Informations- und Mitteilungspflichten
+###### § 15[^8] Informations- und Mitteilungspflichten
 
-<sup>1</sup> Leben Unmündige im Haushalt der gefährdeten oder gefährdenden Person, so teilt die Polizei die angeordneten Schutzmassnahmen der zuständigen Vormundschaftsbehörde mit.
+<sup>1</sup> Leben Minderjährige im Haushalt der gefährdeten oder gefährdenden Person, so teilt die Polizei die angeordneten Schutzmassnahmen der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) mit.
 
 <sup>2</sup> Die Polizei informiert die gefährdete und die gefährdende Person über das weitere Verfahren und die spezialisierten Beratungsstellen. Sie übermittelt die Verfügung, mit der die Schutzmassnahmen angeordnet worden sind, sowie allenfalls weitere notwendige Unterlagen je einer Beratungsstelle für gefährdete und gefährdende Personen.
 
-<sup>3</sup> Die polizeilichen und haftrichterlichen Akten werden den Organen der Vormundschaftsbehörden und der Zivilrechtspflege auf Anfrage zugestellt.
+<sup>3</sup> Die polizeilichen und haftrichterlichen Akten werden der KESB und den Organen der Zivilrechtspflege auf Anfrage zugestellt.
 
 ###### § 16 Beratungsstellen
 
@@ -178,7 +178,7 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 Das
 
-Gerichtsverfassungsgesetz vom 13. Juni 1976[^8] wird wie folgt geändert: . . .[^9]
+Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie folgt geändert: . . .[^9]
 
 [^1]: OS 61, 445. Inkrafttreten: 1. April 2007.
 [^2]: ABl 2005, 762.
@@ -187,5 +187,5 @@ Gerichtsverfassungsgesetz vom 13. Juni 1976[^8] wird wie folgt geändert: . . .[
 [^5]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^6]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^7]: SR 312.0.
-[^8]: LS 211.1.
+[^8]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 [^9]: Text siehe OS 61, 445.
