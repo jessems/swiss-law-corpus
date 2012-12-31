@@ -4,469 +4,211 @@ sr: "946.202.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2100_2100_2100"
 title: "Verordnung vom 17. Mai 1995 über die Durchführung von Versandkontrollen"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2100_2100_2100/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2100_2100_2100-20070101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2100_2100_2100/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1995-2100_2100_2100-20130101-de-xml-6.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Durchführung von Versandkontrollen
-
 946.202.8
 
-vom 17. Mai 1995 (Stand am 18. Juli 2006)
+Verordnung<br>über die Durchführung von Versandkontrollen
+
+vom 17. Mai 1995 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 19971,
-in Ausführung des WTO-Übereinkommens vom 15. April 19942 über Kontrollen vor
-dem Versand (Übereinkommen),
-in Ausführung von Artikel 271 des Strafgesetzbuches3,4
+
+gestützt auf Artikel 46*a* des Regierungs- und Verwaltungsorganisationsgesetzes <br>vom 21. März 1997[^1], <br>in Ausführung des WTO-Übereinkommens vom 15. April 1994[^2] <br>über Kontrollen vor dem Versand (Übereinkommen), <br>in Ausführung von Artikel 271 des Strafgesetzbuches[^3],[^4]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Diese Verordnung gilt für Versandkontrollen, die auf schweizerischem Gebiet von
-einer Versandkontrollstelle im Auftrag eines anderen Staates im Rahmen von
-Importkontrollprogrammen durchgeführt werden.
-Art. 2
+Diese Verordnung gilt für Versandkontrollen, die auf schweizerischem Gebiet von einer Versandkontrollstelle im Auftrag eines anderen Staates im Rahmen von Importkontrollprogrammen durchgeführt werden.
 
-Begriff
+###### Art. 2 Begriff
 
-Mit Versandkontrollen wird geprüft, ob die zur Ausfuhr bestimmten Waren hinsichtlich Qualität, Menge und Preis, einschliesslich der Wechselkurse und der finanziellen Bedingungen, mit den Spezifikationen des jeweiligen Vertrages zwischen
-Importeur und Exporteur übereinstimmen und ob die Waren den im jeweiligen Vertrag vereinbarten Normen oder, wenn solche Normen fehlen, den einschlägigen
-internationalen Normen entsprechen.
-Art. 3
+Mit Versandkontrollen wird geprüft, ob die zur Ausfuhr bestimmten Waren hinsichtlich Qualität, Menge und Preis, einschliesslich der Wechselkurse und der finanziellen Bedingungen, mit den Spezifikationen des jeweiligen Vertrages zwischen Importeur und Exporteur übereinstimmen und ob die Waren den im jeweiligen Vertrag vereinbarten Normen oder, wenn solche Normen fehlen, den einschlägigen internationalen Normen entsprechen.
 
-Bewilligung
+###### Art. 3 Bewilligung
 
-1 Für Versandkontrollen braucht es eine Bewilligung.
-2 Zuständig für die Erteilung der Bewilligung ist das Eidgenössische Volkswirt-
+<sup>1</sup> Für Versandkontrollen braucht es eine Bewilligung.
 
-schaftsdepartement (Departement). Es entscheidet auf Antrag des Staatssekretariats
-für Wirtschaft (SECO)5.
+<sup>2</sup> Zuständig für die Erteilung der Bewilligung ist das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^5]. Es entscheidet auf Antrag des Staatssekretariats für Wirtschaft (SECO)[^6].
 
-AS 1995 2100
-1
-SR 172.010
-2
-SR 0.632.20
-3
-SR 311.0
-4
-Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2713 2921).
-5
-Ausdruck gemäss Art. 21 Ziff. 13 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
-(AS 2000 187).
+###### Art. 4 Bewilligungsgrundsätze
 
-1
+<sup>1</sup>
 
-946.202.8
-Art. 4
+Die Bewilligung wird erteilt, wenn die Versandkontrollstelle:
 
-Aussenhandel
+- a. als Gesellschaft nach schweizerischem Recht konstituiert ist,
+- b. nachweist, dass keine Interessenkonflikte im Sinne von Artikel 2 Ziffer 14 des Übereinkommens bestehen und dass sie nicht von einem ausländischen Staat beherrscht wird;
+- c. über die notwendige Infrastruktur und das nötige Fachwissen verfügt; und
+- d. Gewähr bietet, dass sie die Bestimmungen des Übereinkommens und dieser Verordnung erfüllt.
 
-Bewilligungsgrundsätze
+<sup>2</sup> Bei der Einreichung des Bewilligungsgesuches hat die Versandkontrollstelle dem WBF alle Bestimmungen des Kontrollauftrages mitzuteilen. Ausgenommen bleiben Bestimmungen über Vergütungen. Ferner hat die Versandkontrollstelle der Bewilligungsbehörde unaufgefordert alle späteren Änderungen des Kontrollauftrages mitzuteilen.
 
-1 Die Bewilligung wird erteilt, wenn die Versandkontrollstelle:
+###### Art. 5 Geltungsdauer der Bewilligung
 
-a.
+<sup>1</sup> Die Bewilligung gilt so lange wie der betreffende Kontrollauftrag.
 
-als Gesellschaft nach schweizerischem Recht konstituiert ist,
+<sup>2</sup> Wird der Kontrollauftrag geändert, so bedarf es keiner neuen Bewilligung, sofern er weiterhin den Vorschriften dieser Verordnung entspricht.
 
-b.
+###### Art. 6 Widerruf der Bewilligung
 
-nachweist, dass keine Interessenkonflikte im Sinne von Artikel 2 Ziffer 14
-des Übereinkommens bestehen und dass sie nicht von einem ausländischen
-Staat beherrscht wird;
+<sup>1</sup>
 
-c.
+Die Bewilligung wird widerrufen, wenn die Versandkontrollstelle:
 
-über die notwendige Infrastruktur und das nötige Fachwissen verfügt; und
+- a. die Grundsätze nach Artikel 4 Absatz 1 Buchstaben a–c nicht einhält;
+- b. den übrigen Vorschriften dieser Verordnung schwerwiegend oder wiederholt zuwiderhandelt.
 
-d.
+<sup>2</sup> Bei anderen Zuwiderhandlungen gegen diese Verordnung kann die Bewilligung widerrufen werden.
 
-Gewähr bietet, dass sie die Bestimmungen des Übereinkommens und dieser
-Verordnung erfüllt.
+# 2. Abschnitt: Durchführung der Versandkontrollen
 
-2 Bei der Einreichung des Bewilligungsgesuches hat die Versandkontrollstelle dem
+###### Art. 7 Nichtdiskriminierung und Transparenz
 
-Departement alle Bestimmungen des Kontrollauftrages mitzuteilen. Ausgenommen
-bleiben Bestimmungen über Vergütungen. Ferner hat die Versandkontrollstelle der
-Bewilligungsbehörde unaufgefordert alle späteren Änderungen des Kontrollauftrages mitzuteilen.
-Art. 5
+<sup>1</sup> Die Versandkontrollen sind auf nichtdiskriminierende Weise durchzuführen.
 
-Geltungsdauer der Bewilligung
+<sup>2</sup> Die Versandkontrollstellen haben die Exporteure über die Modalitäten der Kontrolle zu unterrichten.
 
-1 Die Bewilligung gilt so lange wie der betreffende Kontrollauftrag.
-2 Wird der Kontrollauftrag geändert, so bedarf es keiner neuen Bewilligung, sofern
+###### Art. 8 Wirtschaftsinformationen
 
-er weiterhin den Vorschriften dieser Verordnung entspricht.
-Art. 6
+<sup>1</sup>
 
-Widerruf der Bewilligung
+Die Versandkontrollstellen dürfen von den Exporteuren keine Informationen verlangen betreffend:
 
-1 Die Bewilligung wird widerrufen, wenn die Versandkontrollstelle:
+- a. Fertigungsdaten im Zusammenhang mit patentierten, zum Patent angemeldeten, lizenzierten oder geheimen Verfahren;
+- b. unveröffentlichte technische Daten oder andere als für den Nachweis der Übereinstimmung mit technischen Vorschriften oder Normen notwendige Daten;
+- c. die interne Preisbildung, einschliesslich der Herstellungskosten;
+- d. die Gewinnspannen;
+- e. die Bedingungen der Verträge zwischen den Exporteuren und ihren Lieferanten, ausser wenn es der Versandkontrollstelle sonst nicht möglich ist, die Kontrolle durchzuführen. In solchen Fällen verlangt die Kontrollstelle nur die für diesen Zweck erforderlichen Auskünfte.
 
-a.
+<sup>2</sup> Die Versandkontrollstellen haben die von den Exporteuren erteilten Informationen, soweit diese nicht in der Öffentlichkeit bekannt sind, als vertrauliche Wirtschaftsinformationen zu behandeln. Vertrauliche Wirtschaftsinformationen dürfen der ausländischen Regierung oder Verwaltung, in deren Auftrag die Kontrolle erfolgt, nur soweit mitgeteilt werden, als solche Informationen für Kreditbriefe, andere Zahlungsformen oder für Zollzwecke, Einfuhrlizenzverfahren und Devisenkontrollen üblicherweise notwendig sind.
 
-die Grundsätze nach Artikel 4 Absatz 1 Buchstaben a–c nicht einhält;
+###### Art. 9 Vorläufige Prüfung der Preise
 
-b.
+Auf Antrag der Exporteure nehmen die Versandkontrollstellen vor dem Zeitpunkt der physischen Kontrolle eine vorläufige Prüfung der Preise im Sinne von Artikel 2 vor. Das Prüfungsergebnis ist den Exporteuren unverzüglich schriftlich mitzuteilen. Die Nichtanerkennung des Preises bedarf einer genauen Begründung.
 
-den übrigen Vorschriften dieser Verordnung schwerwiegend oder wiederholt
-zuwiderhandelt.
+###### Art. 10 Prüfergebnis
 
-2 Bei anderen Zuwiderhandlungen gegen diese Verordnung kann die Bewilligung
+<sup>1</sup> Die Versandkontrollstellen führen die Kontrollen möglichst ohne Verzögerung durch.
 
-widerrufen werden.
+<sup>2</sup> Nach Abschluss der Kontrollen erstellen sie innerhalb von fünf Arbeitstagen entweder einen Schlussbericht oder erläutern schriftlich und detailliert die Gründe für die Nichterstellung dieses Berichts.
 
-2. Abschnitt: Durchführung der Versandkontrollen
-Art. 7
+<sup>3</sup> Den Exporteuren ist Gelegenheit zu geben, ihren Standpunkt schriftlich darzulegen.
 
-Nichtdiskriminierung und Transparenz
+<sup>4</sup> Wird kein Schlussbericht erstellt, so ist auf Ersuchen des Exporteurs eine neue Kontrolle zum beiderseits frühestmöglichen Zeitpunkt zu vereinbaren.
 
-1 Die Versandkontrollen sind auf nichtdiskriminierende Weise durchzuführen.
-2 Die Versandkontrollstellen haben die Exporteure über die Modalitäten der Kon-
+###### Art. 11 Prüfung des Vertragspreises
 
-trolle zu unterrichten.
-Art. 8
+<sup>1</sup> Die Versandkontrollstelle darf einen zwischen Exporteur und Importeur vereinbarten Vertragspreis nur dann zurückweisen, wenn sie nachweist, dass ihr Entscheid aufgrund eines Prüfungsverfahrens zustandegekommen ist, das den Anforderungen der Absätze 2–5 genügt.
 
-Wirtschaftsinformationen
+<sup>2</sup>
 
-1 Die Versandkontrollstellen dürfen von den Exporteuren keine Informationen ver-
+Für das Prüfungsverfahren gilt:
 
-langen betreffend:
+- a. Es dürfen nur Preise für gleiche oder gleichartige Waren verglichen werden, die zur Ausfuhr aus der Schweiz etwa zur selben Zeit unter konkurrierenden und vergleichbaren Verkaufsbedingungen in Übereinstimmung mit den üblichen Handelspraktiken und nach Berücksichtigung etwaiger Standardpreisnachlässe angeboten werden.
+- b. Beim Vergleich sind die einschlägigen Wirtschaftsfaktoren des Einfuhrlandes und der für den Preisvergleich herangezogenen Länder zu berücksichtigen, jedoch nicht so, dass willkürlich der niedrigste Preis festgelegt wird.
+- c. In jeder Phase des Prüfungsverfahrens gibt die Versandkontrollstelle dem Exporteur Gelegenheit, den Vertragspreis zu begründen.
 
-2
+<sup>3</sup> Bei der Preisprüfung berücksichtigt die Versandkontrollstelle die Bedingungen des Kaufvertrages und die allgemein für das Geschäft geltenden Faktoren, wie Handelsstufe und Verkaufsmenge, Lieferfristen, Lieferbedingungen, Preisstaffelungsklauseln, Qualitätsspezifikationen, spezielle Merkmale des Modells, besondere Versand- oder Verpackungsspezifikationen, Auftragsumfang, Kassaverkäufe, saisonbedingte Einflüsse, Lizenz- oder andere Gebühren für Rechte an geistigem Eigentum sowie Dienstleistungen, die im Rahmen des Vertrages erbracht werden, sofern sie nicht üblicherweise getrennt fakturiert werden, sowie bestimmte, den vom Exporteur festgelegten Preis beeinflussende Faktoren.
 
-Durchführung von Versandkontrollen
+<sup>4</sup> Die Prüfung der Transportkosten darf sich nur auf den Transport auf schweizerischem Gebiet und die im jeweiligen Vertrag vereinbarte Beförderungsart beziehen.
 
-946.202.8
+<sup>5</sup>
 
-a.
+Bei der Prüfung des Vertragspreises dürfen nicht herangezogen werden:
 
-Fertigungsdaten im Zusammenhang mit patentierten, zum Patent angemeldeten, lizenzierten oder geheimen Verfahren;
+- a. der Verkaufspreis inländischer Waren im Einfuhrland;
+- b. der Preis von Ausfuhrwaren aus einem anderen Land als der Schweiz;
+- c. die Produktionskosten;
+- d. willkürliche oder fiktive Preise oder Werte.
 
-b.
+###### Art. 12 Verfahren bei Streitigkeiten
 
-unveröffentlichte technische Daten oder andere als für den Nachweis der
-Übereinstimmung mit technischen Vorschriften oder Normen notwendige
-Daten;
+<sup>1</sup> Die Versandkontrollstellen führen Verfahren für die Entgegennahme und Prüfung der von Exporteuren eingelegten Beschwerden sowie für die Entscheidung hierüber ein.
 
-c.
+<sup>2</sup>
 
-die interne Preisbildung, einschliesslich der Herstellungskosten;
+Diese Verfahren richten sich nach folgenden Grundsätzen:
 
-d.
+- a. Die Versandkontrollstellen bestimmen einen oder mehrere Vertreter, die während der normalen Bürozeit dort, wo sie ein Verwaltungsbüro für die Versandkontrolle unterhalten, Einsprachen oder Beschwerden der Exporteure entgegennehmen, prüfen und darüber entscheiden.
+- b. Die Exporteure übermitteln den hierfür bestimmten Vertretern schriftlich die erforderlichen Angaben zum betreffenden Geschäft und zur Beschwerde sowie einen Lösungsvorschlag.
+- c. Die Vertreter prüfen die Beschwerden des Exporteurs und treffen so rasch wie möglich nach Erhalt der unter Buchstabe b bezeichneten Unterlagen eine Entscheidung.
 
-die Gewinnspannen;
+<sup>3</sup> Im übrigen ist für die Beilegung von Streitigkeiten zwischen Exporteuren und Versandkontrollstellen Artikel 13 anwendbar, soweit die Versandkontrollstellen im Auftrag von WTO-Mitgliedern tätig sind.
 
-e.
+###### Art. 13 Unabhängige Prüfungsstelle
 
-die Bedingungen der Verträge zwischen den Exporteuren und ihren Lieferanten, ausser wenn es der Versandkontrollstelle sonst nicht möglich ist, die
-Kontrolle durchzuführen. In solchen Fällen verlangt die Kontrollstelle nur
-die für diesen Zweck erforderlichen Auskünfte.
+<sup>1</sup> Die Versandkontrollstellen und die Exporteure haben Streitigkeiten möglichst einvernehmlich zu lösen.
 
-2 Die Versandkontrollstellen haben die von den Exporteuren erteilten Informationen,
+<sup>2</sup>
 
-soweit diese nicht in der Öffentlichkeit bekannt sind, als vertrauliche Wirtschaftsinformationen zu behandeln. Vertrauliche Wirtschaftsinformationen dürfen der ausländischen Regierung oder Verwaltung, in deren Auftrag die Kontrolle erfolgt, nur
-soweit mitgeteilt werden, als solche Informationen für Kreditbriefe, andere Zahlungsformen oder für Zollzwecke, Einfuhrlizenzverfahren und Devisenkontrollen
-üblicherweise notwendig sind.
-Art. 9
+Sofern keine einvernehmliche Lösung zustande kommt, kann jede Partei frühestens zwei Arbeitstage nach Einreichung der Beschwerde nach Artikel 12 die Streitigkeit einer unabhängigen Prüfungsstelle nach Artikel 4 des Übereinkommens unterbreiten. Hierbei kommt folgendes Verfahren zur Anwendung:
 
-Vorläufige Prüfung der Preise
+- a. Will ein Exporteur oder eine Versandkontrollstelle eine Streitigkeit anhängig machen, so befasst er oder sie die Prüfungsstelle und beantragt die Einsetzung einer Sondergruppe. Die Prüfungsstelle sorgt für die Einsetzung der Sondergruppe. Diese besteht aus drei Mitgliedern, die so ausgewählt werden, dass unnötige Kosten und Verzögerungen vermieden werden. Das erste Mitglied wird von der betreffenden Versandkontrollstelle aus der Gruppe nach Artikel 4 Buchstabe b Ziffer i) des Übereinkommens ausgewählt, vorausgesetzt, dass es nicht mit dieser Stelle verbunden ist. Das zweite Mitglied wird vom betreffenden Exporteur aus der Gruppe nach Artikel 4 Buchstabe b Ziffer ii) des Übereinkommens ausgewählt, vorausgesetzt, dass es nicht mit dem Exporteur verbunden ist. Das dritte Mitglied wird von der vorgenannten unabhängigen Stelle aus der Gruppe nach Artikel 4 Buchstabe b Ziffer iii) des Übereinkommens ausgewählt. Der unabhängige Handelsexperte aus der Gruppe iii) der im Übereinkommen enthaltenen Liste kann nicht abgelehnt werden.
+- b. Der aus der Gruppe nach Artikel 4 Buchstabe b Ziffer iii) des Übereinkommens ausgewählte unabhängige Handelsexperte leitet die Sondergruppe. Er trifft die notwendigen Entscheidungen, um eine rasche Streitbeilegung durch die Sondergruppe sicherzustellen. Die Sondergruppe entscheidet mit einfachem Mehr.
+- c. Sofern die Streitparteien eine entsprechende Vereinbarung treffen, kann die Prüfungsstelle einen unabhängigen Handelsexperten aus der Gruppe nach Artikel 4 Buchstabe b Ziffer iii) des Übereinkommens auswählen, um über die betreffende Streitigkeit zu entscheiden.
+- d. Gegenstand der Prüfung ist es, festzustellen, ob im Verlauf der strittigen Kontrolle die Parteien die Bestimmungen dieser Verordnung und des Übereinkommens eingehalten haben. Das Verfahren wird ohne Verzögerungen durchgeführt und bietet beiden Parteien die Gelegenheit, ihre Stellungnahmen persönlich oder schriftlich vorzutragen.
+- e. Die Entscheidung über die Streitigkeit wird binnen acht Arbeitstagen nach dem Antrag auf unabhängige Prüfung gefällt und den Streitparteien mitgeteilt. Diese Frist kann von den Streitparteien einvernehmlich verlängert werden. Die Sondergruppe oder der unabhängige Handelsexperte teilt die Kosten unter Berücksichtigung des Sachverhalts auf.
+- f. Die Entscheidung der Sondergruppe oder des Handelsexperten über die Streitigkeit ist für die Streitparteien bindend.
+- g. Die Sondergruppe oder der Handelsexperte entscheidet endgültig.
 
-Auf Antrag der Exporteure nehmen die Versandkontrollstellen vor dem Zeitpunkt
-der physischen Kontrolle eine vorläufige Prüfung der Preise im Sinne von Artikel 2
-vor. Das Prüfungsergebnis ist den Exporteuren unverzüglich schriftlich mitzuteilen.
-Die Nichtanerkennung des Preises bedarf einer genauen Begründung.
-Art. 10
-1 Die
-
-Prüfergebnis
-
-Versandkontrollstellen führen die Kontrollen möglichst ohne Verzögerung
-
-durch.
-2 Nach Abschluss der Kontrollen erstellen sie innerhalb von fünf Arbeitstagen ent-
-
-weder einen Schlussbericht oder erläutern schriftlich und detailliert die Gründe für
-die Nichterstellung dieses Berichts.
-3 Den Exporteuren ist Gelegenheit zu geben, ihren Standpunkt schriftlich darzu-
-
-legen.
-4 Wird kein Schlussbericht erstellt, so ist auf Ersuchen des Exporteurs eine neue
-
-Kontrolle zum beiderseits frühestmöglichen Zeitpunkt zu vereinbaren.
-Art. 11
-
-Prüfung des Vertragspreises
-
-1 Die Versandkontrollstelle darf einen zwischen Exporteur und Importeur vereinbar-
-
-ten Vertragspreis nur dann zurückweisen, wenn sie nachweist, dass ihr Entscheid
-aufgrund eines Prüfungsverfahrens zustandegekommen ist, das den Anforderungen
-der Absätze 2–5 genügt.
-
-3
-
-946.202.8
-
-Aussenhandel
-
-2 Für das Prüfungsverfahren gilt:
-
-a.
-
-Es dürfen nur Preise für gleiche oder gleichartige Waren verglichen werden,
-die zur Ausfuhr aus der Schweiz etwa zur selben Zeit unter konkurrierenden
-und vergleichbaren Verkaufsbedingungen in Übereinstimmung mit den üblichen Handelspraktiken und nach Berücksichtigung etwaiger Standardpreisnachlässe angeboten werden.
-
-b.
-
-Beim Vergleich sind die einschlägigen Wirtschaftsfaktoren des Einfuhrlandes und der für den Preisvergleich herangezogenen Länder zu berücksichtigen, jedoch nicht so, dass willkürlich der niedrigste Preis festgelegt wird.
-
-c.
-
-In jeder Phase des Prüfungsverfahrens gibt die Versandkontrollstelle dem
-Exporteur Gelegenheit, den Vertragspreis zu begründen.
-
-3 Bei der Preisprüfung berücksichtigt die Versandkontrollstelle die Bedingungen des
-
-Kaufvertrages und die allgemein für das Geschäft geltenden Faktoren, wie Handelsstufe und Verkaufsmenge, Lieferfristen, Lieferbedingungen, Preisstaffelungsklauseln, Qualitätsspezifikationen, spezielle Merkmale des Modells, besondere Versandoder Verpackungsspezifikationen, Auftragsumfang, Kassaverkäufe, saisonbedingte
-Einflüsse, Lizenz- oder andere Gebühren für Rechte an geistigem Eigentum sowie
-Dienstleistungen, die im Rahmen des Vertrages erbracht werden, sofern sie nicht
-üblicherweise getrennt fakturiert werden, sowie bestimmte, den vom Exporteur festgelegten Preis beeinflussende Faktoren.
-4 Die Prüfung der Transportkosten darf sich nur auf den Transport auf schweizeri-
-
-schem Gebiet und die im jeweiligen Vertrag vereinbarte Beförderungsart beziehen.
-5 Bei der Prüfung des Vertragspreises dürfen nicht herangezogen werden:
-
-a.
-
-der Verkaufspreis inländischer Waren im Einfuhrland;
-
-b.
-
-der Preis von Ausfuhrwaren aus einem anderen Land als der Schweiz;
-
-c.
-
-die Produktionskosten;
-
-d.
-
-willkürliche oder fiktive Preise oder Werte.
-
-Art. 12
-
-Verfahren bei Streitigkeiten
-
-1 Die Versandkontrollstellen führen Verfahren für die Entgegennahme und Prüfung
-
-der von Exporteuren eingelegten Beschwerden sowie für die Entscheidung hierüber
-ein.
-2 Diese Verfahren richten sich nach folgenden Grundsätzen:
-
-4
-
-a.
-
-Die Versandkontrollstellen bestimmen einen oder mehrere Vertreter, die
-während der normalen Bürozeit dort, wo sie ein Verwaltungsbüro für die
-Versandkontrolle unterhalten, Einsprachen oder Beschwerden der Exporteure entgegennehmen, prüfen und darüber entscheiden.
-
-b.
-
-Die Exporteure übermitteln den hierfür bestimmten Vertretern schriftlich die
-erforderlichen Angaben zum betreffenden Geschäft und zur Beschwerde
-sowie einen Lösungsvorschlag.
-
-Durchführung von Versandkontrollen
-
-c.
-
-946.202.8
-
-Die Vertreter prüfen die Beschwerden des Exporteurs und treffen so rasch
-wie möglich nach Erhalt der unter Buchstabe b bezeichneten Unterlagen eine
-Entscheidung.
-
-3 Im übrigen ist für die Beilegung von Streitigkeiten zwischen Exporteuren und Ver-
-
-sandkontrollstellen Artikel 13 anwendbar, soweit die Versandkontrollstellen im
-Auftrag von WTO-Mitgliedern tätig sind.
-Art. 13
-
-Unabhängige Prüfungsstelle
-
-1 Die Versandkontrollstellen und die Exporteure haben Streitigkeiten möglichst ein-
-
-vernehmlich zu lösen.
-2 Sofern keine einvernehmliche Lösung zustande kommt, kann jede Partei frühestens
-
-zwei Arbeitstage nach Einreichung der Beschwerde nach Artikel 12 die Streitigkeit
-einer unabhängigen Prüfungsstelle nach Artikel 4 des Übereinkommens unterbreiten. Hierbei kommt folgendes Verfahren zur Anwendung:
-a.
-
-Will ein Exporteur oder eine Versandkontrollstelle eine Streitigkeit anhängig
-machen, so befasst er oder sie die Prüfungsstelle und beantragt die Einsetzung einer Sondergruppe. Die Prüfungsstelle sorgt für die Einsetzung der
-Sondergruppe. Diese besteht aus drei Mitgliedern, die so ausgewählt werden,
-dass unnötige Kosten und Verzögerungen vermieden werden. Das erste Mitglied wird von der betreffenden Versandkontrollstelle aus der Gruppe nach
-Artikel 4 Buchstabe b Ziffer i) des Übereinkommens ausgewählt, vorausgesetzt, dass es nicht mit dieser Stelle verbunden ist. Das zweite Mitglied wird
-vom betreffenden Exporteur aus der Gruppe nach Artikel 4 Buchstabe b Ziffer ii) des Übereinkommens ausgewählt, vorausgesetzt, dass es nicht mit
-dem Exporteur verbunden ist. Das dritte Mitglied wird von der vorgenannten
-unabhängigen Stelle aus der Gruppe nach Artikel 4 Buchstabe b Ziffer iii)
-des Übereinkommens ausgewählt. Der unabhängige Handelsexperte aus der
-Gruppe iii) der im Übereinkommen enthaltenen Liste kann nicht abgelehnt
-werden.
-
-b.
-
-Der aus der Gruppe nach Artikel 4 Buchstabe b Ziffer iii) des Übereinkommens ausgewählte unabhängige Handelsexperte leitet die Sondergruppe. Er
-trifft die notwendigen Entscheidungen, um eine rasche Streitbeilegung durch
-die Sondergruppe sicherzustellen. Die Sondergruppe entscheidet mit einfachem Mehr.
-
-c.
-
-Sofern die Streitparteien eine entsprechende Vereinbarung treffen, kann die
-Prüfungsstelle einen unabhängigen Handelsexperten aus der Gruppe nach
-Artikel 4 Buchstabe b Ziffer iii) des Übereinkommens auswählen, um über
-die betreffende Streitigkeit zu entscheiden.
-
-d.
-
-Gegenstand der Prüfung ist es, festzustellen, ob im Verlauf der strittigen
-Kontrolle die Parteien die Bestimmungen dieser Verordnung und des Übereinkommens eingehalten haben. Das Verfahren wird ohne Verzögerungen
-durchgeführt und bietet beiden Parteien die Gelegenheit, ihre Stellungnahmen persönlich oder schriftlich vorzutragen.
-
-5
-
-946.202.8
-
-Aussenhandel
-
-e.
-
-Die Entscheidung über die Streitigkeit wird binnen acht Arbeitstagen nach
-dem Antrag auf unabhängige Prüfung gefällt und den Streitparteien mitgeteilt. Diese Frist kann von den Streitparteien einvernehmlich verlängert
-werden. Die Sondergruppe oder der unabhängige Handelsexperte teilt die
-Kosten unter Berücksichtigung des Sachverhalts auf.
-
-f.
-
-Die Entscheidung der Sondergruppe oder des Handelsexperten über die
-Streitigkeit ist für die Streitparteien bindend.
-
-g.
-
-Die Sondergruppe oder der Handelsexperte entscheidet endgültig.
-
-Art. 14
-
-Aufträge von Nichtmitgliedern der WTO
+###### Art. 14 Aufträge von Nichtmitgliedern der WTO
 
 Für Versandkontrollen, die von Nichtmitgliedern der WTO in Auftrag gegeben werden, gelten zusätzlich die folgenden Bestimmungen:
-a.
 
-Die Versandkontrollstellen dürfen in der Schweiz keine Angaben zum Zwecke der Zollveranlagung oder der Sicherstellung von Einfuhrzöllen im auftraggebenden Staat überprüfen oder entsprechende Berichte zuhanden dieses
-Staates verfassen.
+- a. Die Versandkontrollstellen dürfen in der Schweiz keine Angaben zum Zwecke der Zollveranlagung oder der Sicherstellung von Einfuhrzöllen im auftraggebenden Staat überprüfen oder entsprechende Berichte zuhanden dieses Staates verfassen.
+- b. Die Gründe für die Verweigerung einer Unbedenklichkeitsbescheinigung dürfen dem auftraggebenden Staat nicht bekannt gegeben werden, es sei denn, der schweizerische Exporteur stimme der Bekanntgabe ausdrücklich zu.
+- c. Die Versandkontrollstellen und die Exporteure haben Streitigkeiten möglichst einvernehmlich zu lösen. Kommt keine einvernehmliche Lösung zustande, so können sie die Streitigkeit der in Artikel 4 des Übereinkommens genannten unabhängigen Prüfungsstelle unterbreiten oder, falls diese zur Streitschlichtung nicht befugt ist, einer anderweitigen unabhängigen Prüfungsstelle. Die Versandkontrollstellen haben die nötigen Vorkehren zu treffen, dass die betreffende Prüfungsstelle verfügbar ist. Für das Verfahren ist Artikel 13 Absatz 2 Buchstaben a–f sinngemäss anwendbar.
 
-b.
+# 3. Abschnitt: Publikation, Auskunftspflicht, Gebühren und Rechtsschutz
 
-Die Gründe für die Verweigerung einer Unbedenklichkeitsbescheinigung
-dürfen dem auftraggebenden Staat nicht bekannt gegeben werden, es sei
-denn, der schweizerische Exporteur stimme der Bekanntgabe ausdrücklich
-zu.
+###### Art. 15 Publikation
 
-c.
+Jährlich wird eine Liste der Versandkontrollstellen und der Länder, auf die sich die Bewilligung bezieht, veröffentlicht.
 
-Die Versandkontrollstellen und die Exporteure haben Streitigkeiten möglichst einvernehmlich zu lösen. Kommt keine einvernehmliche Lösung
-zustande, so können sie die Streitigkeit der in Artikel 4 des Übereinkommens genannten unabhängigen Prüfungsstelle unterbreiten oder, falls diese
-zur Streitschlichtung nicht befugt ist, einer anderweitigen unabhängigen Prüfungsstelle. Die Versandkontrollstellen haben die nötigen Vorkehren zu treffen, dass die betreffende Prüfungsstelle verfügbar ist. Für das Verfahren ist
-Artikel 13 Absatz 2 Buchstaben a–f sinngemäss anwendbar.
+###### Art. 16 Auskunftspflicht
 
-3. Abschnitt: Publikation, Auskunftspflicht, Gebühren
-und Rechtsschutz
-Art. 15
+Der Gesuchsteller muss wahrheitsgetreue und vollständige Angaben machen sowie dem WBF alle zweckdienlichen Auskünfte und Einsicht in die Unterlagen und Belege gewähren.
 
-Publikation
+###### Art. 17 Gebührenpflicht
 
-Jährlich wird eine Liste der Versandkontrollstellen und der Länder, auf die sich die
-Bewilligung bezieht, veröffentlicht.
-Art. 16
+<sup>1</sup> Die Versandkontrollstellen müssen für die Bewilligung eine Gebühr bezahlen. Diese beträgt je aufgewendete Stunde 100 Franken.
 
-Auskunftspflicht
+<sup>2</sup> Das WBF verfügt die Gebühr zusammen mit der Erteilung der Bewilligung.
 
-Der Gesuchsteller muss wahrheitsgetreue und vollständige Angaben machen sowie
-dem Departement alle zweckdienlichen Auskünfte und Einsicht in die Unterlagen
-und Belege gewähren.
+<sup>3</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^7].[^8]
 
-6
+###### Art. 18 Rechtsschutz
 
-Durchführung von Versandkontrollen
+<sup>1</sup> Gegen Bewilligungsentscheide des WBF kann innert 30 Tagen Beschwerde beim Bundesrat nach den Artikeln 72 ff. des Bundesgesetzes vom 20. Dezember 1968[^9] über das Verwaltungsverfahren erhoben werden.
 
-Art. 17
+<sup>2</sup> …[^10]
 
-946.202.8
+<sup>3</sup> Im Übrigen gelten die Bestimmungen der Bundesverwaltungsrechtspflege.
 
-Gebührenpflicht
+# 4. Abschnitt: Schlussbestimmungen
 
-1 Die
+###### Art. 19 Übergangsbestimmung
 
-Versandkontrollstellen müssen für die Bewilligung eine Gebühr bezahlen.
-Diese beträgt je aufgewendete Stunde 100 Franken.
+Bewilligungen für Versandkontrollen, die vor dem Inkrafttreten dieser Verordnung erteilt worden sind, bleiben gemäss den in den einzelnen Bewilligungen genannten Bedingungen und Auflagen gültig.
 
-2 Das Departement verfügt die Gebühr zusammen mit der Erteilung der Bewilligung.
-3 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
-
-8. September 20046.7
-Art. 18
-
-Rechtsschutz
-
-1 Gegen Bewilligungsentscheide des Departements kann innert 30 Tagen Beschwer-
-
-de beim Bundesrat nach den Artikeln 72 ff. des Bundesgesetzes vom 20. Dezember
-19688 über das Verwaltungsverfahren erhoben werden.
-2 ...9
-3 Im übrigen gelten die Bestimmungen der Bundesverwaltungsrechtspflege.
-
-4. Abschnitt: Schlussbestimmungen
-Art. 19
-
-Übergangsbestimmung
-
-Bewilligungen für Versandkontrollen, die vor dem Inkrafttreten dieser Verordnung
-erteilt worden sind, bleiben gemäss den in den einzelnen Bewilligungen genannten
-Bedingungen und Auflagen gültig.
-Art. 20
-
-Inkrafttreten
+###### Art. 20 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1995 in Kraft.
 
-6
-7
-8
-9
-
-SR 172.041.1
-Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2713 2921).
-SR 172.021
-Aufgehoben durch Ziff. I der V vom 16. Juni 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 2713 2921).
-
-7
-
-946.202.8
-
-8
-
-Aussenhandel
+[^1]: SR 172.010
+[^2]: SR 0.632.20
+[^3]: SR 311.0
+[^4]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2713 2921).
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^6]: Ausdruck gemäss Art. 21 Ziff. 13 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999 (AS 2000 187).
+[^7]: SR 172.041.1
+[^8]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2713 2921).
+[^9]: SR 172.021
+[^10]: Aufgehoben durch Ziff. I der V vom 16. Juni 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 2713 2921).
