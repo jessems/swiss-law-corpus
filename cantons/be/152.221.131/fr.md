@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/127263/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/127272/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -73,7 +73,7 @@ l
 
 assurance sociale (sans l'assurance-accidents ni l'assurance-chômage),
 
-m ... [Abrogée le 22. 10. 2008]
+m surveillance des autorités de protection de l'enfant et de l'adulte, [Teneur du 24. 10. 2012]
 n
 
 barreau et notariat,
@@ -139,7 +139,7 @@ c
 
 Office du registre du commerce.
 
-4 Les préfectures sont rattachées administrativement à la Direction. [Teneur du 14. 10. 2009]
+4 Les préfectures ainsi que les autorités de protection de l'enfant et de l'adulte sont rattachées administrativement à la Direction.
 5 ... [Abrogé le 14. 10. 2009]
 
 Art. 4
@@ -432,9 +432,11 @@ exerce la haute surveillance sur le placement d'enfants;
 
 c
 
-est l'autorité délivrant les autorisations et assurant la surveillance en rapport avec le placement chez des parents nourriciers
-l'article 316 CCS [RS 210]; [Teneur du 3. 12. 2003]
+est l'autorité délivrant les autorisations et assurant la surveillance dans le domaine du placement d'enfants pour [Teneur du 1
+1. les enfants ayant vécu jusqu'alors à l'étranger;
 
+2. les institutions de prise en charge d'enfants et d'adolescents, dans la mesure où aucune autre Direction n'est compétent
+3. les prestations fournies dans le cadre du placement chez des parents nourriciers;
 d
 
 est l'autorité cantonale unique au sens de l'article 316, alinéa 1bis CCS chargée de délivrer l'autorisation d'accueillir des enfan
@@ -451,7 +453,7 @@ est responsable de la direction et de l'exploitation de la station d'observation
 
 g
 
-conseille et assiste les autorités de tutelle et les tribunaux relevant de son domaine de compétence;
+accomplit les tâches relevant de la surveillance des autorités de protection de l'enfant et de l'adulte; [Teneur du 24. 10. 2012]
 
 h
 
@@ -472,13 +474,11 @@ prépare la législation dans son domaine;
 m s'occupe, dans son domaine d'activité, de la planification des tâches et des ressources, de leur exécution et des rapports y re
 n
 
-autorise l'institution à titre exceptionnel de commissions de tutelle et approuve la création d'arrondissements de tutelle ainsi q
-à 3e al. LiCCS [RSB 211.1]); [Introduite le 29. 10. 1997]
+... [Abrogée le 24. 10. 2012]
 
 o
 
-approuve les règlements communaux au sens de l'article 7, 2e alinéa de la loi du 22 novembre 1989 sur la privation de liberté
-mesures de l'assistance personnelle [RSB 213.316]. [Introduite le 29. 10. 1997]
+... [Abrogée le 24. 10. 2012]
 
 p
 
@@ -535,11 +535,14 @@ Art. 15 [Teneur du 22. 10. 2008]
 Art. 16
 Office des assurances sociales (OAS) [Teneur du 26. 10. 2011]
 L'Office des assurances sociales [Teneur du 26. 10. 2011]
-
 a à ... [Abrogées le 26. 10. 2011]
 c
-d met en œuvre le régime de l'assurance-maladie obligatoire selon l'article 6 de la loi fédérale du 18 mars 1994 sur l'assurance
+
+d
+
+met en œuvre le régime de l'assurance-maladie obligatoire selon l'article 6 de la loi fédérale du 18 mars 1994 sur l'assurance
 réduction des primes des caisses-maladie selon l'article 65 LAMal; [Ancienne lettre c]
+
 e
 
 ... [Abrogée le 26. 10. 2011]
@@ -666,3 +669,7 @@ ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'admini
 ROB 11–129; O sur l'adaptation d'ordonnances à la réforme structurelle de la prévoyance professionnelle; en vigueur dès le 1. 1.
 16.11.2011 O
 ROB 12–2 (art. 12); O sur la Commission pour l'enfance et la jeunesse (OCEJ); en vigueur dès le 1. 3. 2012
+24.10.2012 O
+ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
+18.12.2013 O
+ROB 14–17 (II.); O réglant le placement d'enfants; en vigueur dès le 1. 3. 2014
