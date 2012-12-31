@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.11"
 title: "Reglement über die Gymnasialausbildung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/26997/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27000/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5853"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Reglement
 vom 15. April 1998
 
 über die Gymnasialausbildung (GAR)
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. April 1991 über den Mittelschulunterricht
 (MSG);
@@ -35,19 +34,36 @@ auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten,
 beschliesst:
 1. Allgemeine Bestimmungen
 Art. 1
+
 Zweck und Geltungsbereich
+
 Dieses Reglement legt die Bestimmungen über die Gymnasialausbildung in
 den folgenden Schulen fest:
-– Kollegium St. Michael;
-– Kollegium Gambach;
-– Kollegium Heilig Kreuz;
-– Kollegium des Südens.
+–
+
+Kollegium St. Michael;
+
+–
+
+Kollegium Gambach;
+
+–
+
+Kollegium Heilig Kreuz;
+
+–
+
+Kollegium des Südens.
+
 2. Aufnahme und Verteilung der Schülerinnen und Schüler
 Art. 2
-Aufnahme- und Übertrittsbedingungen
-1 Aufgenommen werden können Schülerinnen und Schüler, welche die
-Bedingungen erfüllen, die in den besonderen Bestimmungen über die
 
+Aufnahme- und Übertrittsbedingungen
+
+1 Aufgenommen
+
+werden können Schülerinnen und Schüler, welche die
+Bedingungen erfüllen, die in den besonderen Bestimmungen über die
 1
 
 Gymnasialausbildung – R
@@ -92,6 +108,7 @@ b) Die übrigen Schülerinnen und Schüler werden auf die Kollegien Sankt
 Michael, Heilig Kreuz und Gambach verteilt, in denen der Unterricht in
 beiden Amtssprachen des Kantons erteilt wird.
 2 Bei der Verteilung der Schülerinnen und Schüler werden berücksichtigt:
+
 a) die Aufteilung der Schwerpunktfächer unter den Kollegien der Stadt
 Freiburg;
 b) die Aufnahmekapazität jedes Kollegiums;
@@ -99,9 +116,9 @@ c) soweit möglich der Wohnort der Schülerin oder des Schülers und der
 Anschluss an die öffentlichen Verkehrsmittel.
 2
 
-Gymnasialausbildung – R
-
 412.1.11
+
+Gymnasialausbildung – R
 
 3 Die globale Verteilung der Schülerinnen und Schüler auf die kantonalen
 
@@ -114,13 +131,13 @@ Mitteilung und Entscheid
 1 Sobald die globale Verteilung von der Direktion genehmigt wurde, teilt
 
 die betreffende Rektorin oder der betreffende Rektor den Eltern oder der
-mündigen Schülerin beziehungsweise dem mündigen Schüler den
+volljährigen Schülerin beziehungsweise dem volljährigen Schüler den
 Aufnahmeentscheid mit und gibt dabei das Kollegium an, in dem die
 Schülerin oder der Schüler aufgenommen wurde.
 2 Wird die Aufnahme abgelehnt, teilt die Rektorenkonferenz ihren
-Entscheid sofort den Eltern, der mündigen Schülerin oder dem mündigen
-Schüler mit, ohne den Entscheid über die Verteilung der Schülerinnen und
-Schüler auf die Kollegien abzuwarten.
+Entscheid sofort den Eltern, der volljährigen Schülerin oder dem
+volljährigen Schüler mit, ohne den Entscheid über die Verteilung der
+Schülerinnen und Schüler auf die Kollegien abzuwarten.
 Art. 7
 
 Aufnahme während des Schuljahrs
@@ -139,9 +156,12 @@ Der
 mit
 einer
 interdisziplinären
-Perspektive
-konzipierte
 Gymnasiallehrplan umfasst:
+
+Perspektive
+
+konzipierte
+
 a) die Grundlagenfächer:
 – Im
 Studienbereich
@@ -192,20 +212,16 @@ verschiedenen Studienbereiche gemäss Artikel 11 MAR.
 demjenigen der Humanwissenschaften werden die Fächer in enger
 Koordination unterrichtet, um den fächerübergreifenden Unterricht zu
 fördern.
-2bis Gemäss den
-Richtlinien der Direktion führen die Schulen
+2bis
+Gemäss den Richtlinien der Direktion führen die Schulen
 interdisziplinäre Projekte ein und unterstützen solche.
 3 Der Lehrplan umfasst ebenfalls den Unterricht der Freifächer, namentlich
 den Basisunterricht in Englisch und Italienisch, für diejenigen Schülerinnen
 und Schüler, welche diese Fächer weder als Grundlagenfächer noch als
 Schwerpunktfach gewählt haben.
 Art. 9
-
 Grundsätze für die Auswahl
-
-1
-
-Eine Sprache, die als Grundlagenfach belegt wird, kann nicht als
+1 Eine Sprache, die als Grundlagenfach belegt wird, kann nicht als
 Schwerpunktfach gewählt werden.
 2 Es kann nicht das gleiche Fach als Schwerpunktfach und Ergänzungsfach
 gewählt werden.
@@ -227,11 +243,8 @@ Gymnasialausbildung – R
 6…
 
 Art. 10
-
 Maturaarbeit
-
 1 Jede Schülerin und jeder Schüler muss allein oder in Gruppenarbeit eine
-
 Maturaarbeit ausführen.
 2 Es handelt sich dabei um eine selbständige Arbeit eines gewissen
 Umfangs, die in einem Exposé oder einem schriftlichen Kommentar und
@@ -241,11 +254,8 @@ Direktion festgelegt.
 4 Bei der Maturaarbeit werden die Projektumsetzung, die schriftliche Arbeit
 und die mündliche Präsentation bewertet und benotet.
 Art. 11
-
 Zweisprachigkeit
-
 1 Jedes Kollegium bietet den Schülerinnen und Schülern die Möglichkeit,
-
 an Aktivitäten teilzunehmen, die mit dem Gebrauch der anderen
 Amtssprache des Kantons verbunden sind.
 2 Eine zweisprachige Ausbildung nach den Kriterien für die Erlangung des
@@ -263,15 +273,21 @@ künstlerischen oder sportlichen Tätigkeit mit der Ausbildung besser
 vereinbar ist.
 4. Beförderung im Gymnasialunterricht
 Art. 13
+
 Unterrichtsfächer
+
 1 Für die Beförderung in die nächsthöhere Stufe sind alle Unterrichtsfächer
+
 nach Artikel 8 Abs. 1 Bst. a–d massgebend.
 2 Der Sport wird benotet; diese Note steht im Zeugnis, sie wird jedoch
 weder für die Beförderung noch beim Durchschnitt berücksichtigt.
 Art. 14
 Bewertung
-1 Die Leistungen und die Arbeit der Schülerinnen und Schüler werden
+Leistungen und die Arbeit der Schülerinnen und Schüler werden
 kontinuierlich anhand von Noten bewertet. Die beste Note ist 6, die
+
+1 Die
+
 5
 
 Gymnasialausbildung – R
@@ -302,12 +318,10 @@ berechnet.
 5 Ein informatives Zwischenzeugnis wird am Ende des ersten Semesters
 erteilt.
 Art. 16
-
 Beförderungsbedingungen
-
 1 Die Beförderung am Ende des 1. und 2. Jahres in die nächsthöhere Stufe
-
 ist erreicht, wenn:
+
 a) der allgemeine Durchschnitt in allen Fächern mindestens 4,00 beträgt;
 b) der Durchschnitt in der Erstsprache, der zweiten Landessprache und in
 Mathematik mindestens 4,00 beträgt;
@@ -322,7 +336,6 @@ wenn:
 a) die doppelte Summe aller Notenabweichungen von 4 nach unten nicht
 grösser ist als die Summe aller Notenabweichungen von 4 nach oben
 (Grundsatz der doppelten Kompensation);
-
 6
 
 Gymnasialausbildung – R
@@ -359,12 +372,10 @@ unter Artikel 16 dieses Reglements erwähnten Durchschnitte 3,50 nicht
 erreichen.
 3 Die Rektorin oder der Rektor entscheidet über die Fälle höherer Gewalt,
 die insbesondere durch Krankheit oder Unfall verursacht sein können.
+
 Art. 20
-
 Richtungswechsel
-
 1 Ausser bei ausserordentlichen Umständen können die Schülerinnen und
-
 Schüler, die das wünschen, das Schwerpunktfach, ein Grundlagenfach
 (zweite Landessprache, 3. Sprache, Kunst) oder das Mathematikniveau nur
 am Ende des ersten Ausbildungsjahres im betreffenden Fach wechseln. In
@@ -384,6 +395,7 @@ Gymnasialausbildung – R
 5. Selbständigkeit und Verantwortung
 Art. 21
 1 Die Kollegien und Gymnasialausbildungen werden so organisiert, dass die
+
 Selbständigkeit der Schülerinnen und Schüler und ihr Sinn für
 Verantwortung
 und
@@ -406,8 +418,11 @@ Jedes Kollegium erlässt ein internes Reglement, das der Genehmigung
 durch die Direktion bedarf.
 6. Verkauf von Waren und Veröffentlichungen
 Art. 23
+
 Bewilligung
+
 1 Der Verkauf von Waren, die Verbreitung von Geschriebenem und das
+
 Anbringen von Anschlägen von den Mitgliedern des Kollegiums oder von
 Drittpersonen muss vorgängig von der Rektorin oder vom Rektor bewilligt
 werden.
@@ -421,12 +436,11 @@ Art. 24
 
 Zulassungsentscheide
 
-1
-
 Innert 10 Tagen nach Mitteilung kann bei der Rektorenkonferenz
 Einsprache erhoben werden:
 a) gegen den Entscheid über die Zulassung an ein bestimmtes Kollegium
 (Art. 6 Abs. 1 dieses Reglements);
+1
 
 8
 
@@ -459,14 +473,16 @@ Art. 27
 Für Schülerinnen und Schüler, die im Schuljahr
 Abschlussklasse besuchen, gilt bisheriges Recht.
 Art. 28–31
-...
-Art. 32
 
 2009/10
 
 die
 
 Übergangsbestimmungen
+
+...
+Art. 32
+
 Inkrafttreten und Veröffentlichung
 
 1 Dieses Reglement tritt am 15. August 1998 in Kraft.

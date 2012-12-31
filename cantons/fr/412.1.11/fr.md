@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.11"
 title: "Reglement über die Gymnasialausbildung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/26997/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5853"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 15 avril 1998
 
 sur les études gymnasiales (REG)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 11 avril 1991 sur l’enseignement secondaire supérieur
 (LESS) ;
@@ -31,13 +30,26 @@ culturelles,
 Arrête :
 I. Dispositions générales
 Art. 1
+
 But et champ d’application
+
 Le présent règlement fixe les dispositions régissant les études gymnasiales
 dans les écoles suivantes :
-– Collège Saint-Michel ;
-– Collège de Gambach ;
-– Collège Sainte-Croix ;
-– Collège du Sud.
+–
+
+Collège Saint-Michel ;
+
+–
+
+Collège de Gambach ;
+
+–
+
+Collège Sainte-Croix ;
+
+–
+
+Collège du Sud.
 
 1
 
@@ -47,8 +59,11 @@ Etudes gymnasiales – R
 
 II. Admission et répartition des élèves
 Art. 2
+
 Conditions d’admission et de passage
+
 1 Sont admissibles les élèves qui satisfont aux conditions prévues par les
+
 dispositions particulières d’admission et de passage des écoles du cycle
 d’orientation aux écoles du degré secondaire supérieur.
 2 Les élèves provenant d’écoles publiques d’autres cantons peuvent être
@@ -90,6 +105,7 @@ b) les autres élèves sont répartis entre le Collège Saint-Michel, le Collèg
 Sainte-Croix et le Collège de Gambach, collèges où l’enseignement est
 donné dans les deux langues officielles du canton.
 2 La répartition des élèves tient compte :
+
 a) du partage des options spécifiques entre les collèges sis en ville de
 Fribourg ;
 2
@@ -105,13 +121,16 @@ d’accès par les transports publics.
 chaque année par la Conférence des recteurs. Elle est soumise à
 l’approbation de la Direction.
 Art. 6
+
 Communication de la décision
-1 Une fois la répartition globale approuvée par la Direction, le recteur
+fois la répartition globale approuvée par la Direction, le recteur
 concerné communique aux parents ou à l’élève majeur la décision
 d’admission, avec indication du collège où l’élève est admis.
 2 Lorsque l’admission est refusée, la Conférence des recteurs communique
 immédiatement la décision aux parents ou à l’élève majeur, sans attendre la
 décision de répartition des élèves entre les collèges.
+1 Une
+
 Art. 7
 Admission en cours d’année
 1 Le recteur d’un collège est compétent pour décider de l’admission d’un
@@ -123,10 +142,11 @@ Art. 8
 
 Généralités
 
-1
-
 Le plan d’études de l’enseignement gymnasial, conçu dans une
 perspective interdisciplinaire, comprend :
+
+1
+
 a) les disciplines fondamentales :
 – dans le domaine des langues : la langue I ou langue d’enseignement
 (français ou allemand selon la section linguistique), la langue II (la
@@ -139,7 +159,6 @@ philosophie ;
 – dans le domaine des arts : arts visuels ou musique ;
 b) l’option spécifique, soit l’une des disciplines suivantes : latin I
 (débutants), latin II (avancés), grec, italien, espagnol, anglais, physique
-
 3
 
 Etudes gymnasiales – R
@@ -198,18 +217,17 @@ Travail de maturité
 
 1 Chaque élève doit effectuer, seul ou en groupe, un travail de maturité.
 2 Il s’agit d’un travail autonome d’une certaine importance, qui fera l’objet
+
 d’un exposé ou d’un commentaire rédigé et d’une présentation orale.
-3 Les modalités d’exécution du travail de maturité sont fixées par la
+Les modalités d’exécution du travail de maturité sont fixées par la
 Direction.
 4 Le travail de maturité est évalué et noté sur la base de la mise en œuvre du
 projet, du document déposé et de la présentation orale.
+3
 
 Art. 11
-
 Bilinguisme
-
 1 Chaque collège offre aux élèves la possibilité de participer à des activités
-
 impliquant l’usage de l’autre langue officielle du canton.
 2 Une formation bilingue répondant aux critères de l’attribution d’une
 mention « bilingue » est offerte aux élèves qui le souhaitent. Les conditions
@@ -231,7 +249,6 @@ Disciplines d’enseignement
 
 les disciplines et branches énumérées à l’article 8 al. 1 let. a à d.
 2 L’éducation physique fait l’objet d’une note figurant dans le bulletin, mais
-
 ne compte ni pour la promotion ni pour la moyenne.
 Art. 14
 
@@ -249,15 +266,11 @@ d’une évaluation notée.
 
 Etudes gymnasiales – R
 
-Art. 15
-
 412.1.11
 
+Art. 15
 Note annuelle et bulletin intermédiaire
-
-1 Dans
-
-chaque discipline, la note annuelle est la moyenne établie sur
+1 Dans chaque discipline, la note annuelle est la moyenne établie sur
 l’ensemble des résultats obtenus par l’élève au cours de l’année. Elle est
 exprimée en points ou en demi-points.
 2 Toutefois, en établissant cette note, le maître peut tenir compte de
@@ -268,10 +281,15 @@ enseignée.
 4 Dans les options spécifiques qui comprennent plusieurs disciplines, la
 moyenne est calculée selon la part d’enseignement de chacune d’entre elles.
 5 Un bulletin intermédiaire indicatif est donné à la fin du premier semestre.
+
 Art. 16
+
 Conditions de promotion
+
 1 La promotion en fin de première et de deuxième année au degré supérieur
+
 est obtenue si :
+
 a) la moyenne générale de toutes les branches est de 4,00 au minimum ;
 b) la moyenne des résultats obtenus en langue I, langue II et
 mathématiques est de 4,00 au minimum ;
@@ -282,6 +300,7 @@ générale, une note inférieure à 2.
 2 La moyenne générale est fondée sur l’ensemble de notes de toutes les
 branches du programme annuel.
 3 La promotion en fin de troisième année au degré supérieur est obtenue si :
+
 a) le double de la somme de tous les écarts vers le bas par rapport à la note
 4 n’est pas supérieur à la somme simple de tous les écarts vers le haut
 par rapport à cette même note (principe de la double compensation) ;
@@ -296,18 +315,14 @@ générale, une note inférieure à 2.
 
 Etudes gymnasiales – R
 
-Art. 17
-
 412.1.11
 
+Art. 17
 Pouvoir de décision
-
 Après délibérations des maîtres de la classe, le recteur décide de la
 promotion ou de la non-promotion.
 Art. 18
-
 Circonstances exceptionnelles
-
 Le recteur peut accorder la promotion lorsque, pour cause de maladie ou de
 circonstances indépendantes de la volonté de l’élève, les résultats ne
 répondraient pas aux conditions prévues à l’article 16.
@@ -326,11 +341,8 @@ inférieur à 3,50.
 3 Le recteur statue sur les cas de force majeure causés, notamment, par la
 maladie ou un accident.
 Art. 20
-
 Changement d’orientation
-
 1 Sauf circonstances exceptionnelles, l’élève qui désire changer d’option
-
 spécifique, de branche dans les disciplines fondamentales (langue II, langue
 III, domaine des arts) ou de niveau de mathématiques ne peut le faire qu’au
 terme de la première année d’enseignement de cette branche. L’autorisation
@@ -340,13 +352,15 @@ s’il a obtenu sa promotion. Il doit en outre prouver qu’il sera capable d’
 poursuivre ses études avec profit. Le recteur décide dans chaque cas.
 V. Autonomie et responsabilité
 Art. 21
-1 Les collèges et les études gymnasiales sont organisés de façon à
+Les collèges et les études gymnasiales sont organisés de façon à
 promouvoir l’autonomie des élèves, leur sens des responsabilités et de la
 solidarité. Une attention particulière est portée à leur capacité de travailler
 en groupe.
 2 Dans cet esprit, chaque élève prend une part active à la vie du collège et
 s’engage à assumer ses responsabilités en travaillant avec sérieux et
 régularité.
+1
+
 7
 
 Etudes gymnasiales – R
@@ -365,8 +379,11 @@ Chaque collège édicte, sous réserve de l’approbation de la Direction, un
 règlement interne.
 VI. Vente de marchandises et publications
 Art. 23
+
 Autorisation
+
 1 La vente de marchandises, la diffusion d’écrits et la pose d’affiches, par
+
 des membres du collège ou des tiers, sont soumises à une autorisation
 préalable du recteur.
 2 Toute publication, distribuée ou affichée, doit être nommément signée par
@@ -389,8 +406,11 @@ règlement).
 2 La nouvelle décision de la Conférence des recteurs peut, dans les dix jours
 dès sa communication, faire l’objet d’un recours à la Direction
 Art. 25
+
 Décision refusant la promotion
+
 1 La décision refusant la promotion à la fin de l’année scolaire peut faire
+
 l’objet, dans les dix jours dès sa communication, d’une réclamation auprès
 du recteur.
 2 La nouvelle décision du recteur peut, dans les dix jours dès sa
@@ -404,14 +424,12 @@ Etudes gymnasiales – R
 
 VIII. Dispositions finales
 Art. 26
-…
 
 Abrogation
 
+…
 Art. 27
-
 Dispositions transitoires
-
 L’ancien droit s’applique aux élèves qui, durant l’année scolaire 2009/10,
 sont en classe terminale.
 Art. 28 à 31
@@ -420,7 +438,9 @@ Dispositions transitoires
 
 ...
 Art. 32
+
 Entrée en vigueur et publication
+
 1 Ce règlement entre en vigueur le 15 août 1998.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 imprimé en livrets.
