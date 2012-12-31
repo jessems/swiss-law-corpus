@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "821.12"
 title: "Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/821.12-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/821.12-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22555"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -153,7 +153,7 @@ beschliesst:
 
 ###### Art. 12[^5] Krankentaggeldversicherung
 
-<sup>1</sup> Der Arbeitgeber hat zu Gunsten des Arbeitnehmers eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)[^6] abzuschliessen.
+<sup>1</sup> Der Arbeitgeber hat zugunsten des Arbeitnehmers eine Krankentaggeldversicherung im Sinne von Art. 67 ff. des Bundesgesetzes über die Krankenversicherung (KVG)[^6] abzuschliessen.
 
 <sup>2</sup> Zu versichern ist ein pro Arbeitsjahr einmal aufgeschobenes Krankentaggeld in der Höhe von 80% des bei Versicherungsbeginn vereinbarten Bar- und Naturallohnes ab dem 31. Krankheitstag. Das Krankengeld ist stets der eingetretenen Lohnentwicklung anzupassen. Die Versicherung hat das Taggeld, höchstens 720 Tage innerhalb von 900 aufeinander folgenden Tagen, zu bezahlen, auch wenn das Arbeitsverhältnis vor Krankheitsende aufgelöst wird.
 
@@ -199,7 +199,7 @@ Soweit der Arbeitgeber seinen Pflichten zur Versicherung des Arbeitnehmers gegen
 
 ###### Art. 16 Sozialversicherungsbeiträge
 
-Der Arbeitgeber hat vom Bruttolohn (Barlohn und Naturallohn) des Arbeitnehmers die vorgeschriebenen AHV-, IV-, EO- und ALV-Beiträge an die Ausgleichskasse abzuliefern. Die Prämien gehen je zur Hälfte zu Lasten des Arbeitgebers und des Arbeitnehmers. Die Beiträge an die Familienausgleichskassen und die Verwaltungskosten trägt der Arbeitgeber. Die Beitragspflicht beginnt am 1. Januar des Kalenderjahres, das der Vollendung des 17. Altersjahres folgt.
+Der Arbeitgeber hat vom Bruttolohn (Barlohn und Naturallohn) des Arbeitnehmers die vorgeschriebenen AHV-, IV-, EO- und ALV-Beiträge an die Ausgleichskasse abzuliefern. Die Prämien gehen je zur Hälfte zulasten des Arbeitgebers und des Arbeitnehmers. Die Beiträge an die Familienausgleichskassen und die Verwaltungskosten trägt der Arbeitgeber. Die Beitragspflicht beginnt am 1. Januar des Kalenderjahres, das der Vollendung des 17. Altersjahres folgt.
 
 ###### Art. 17 Vorstellung, Probezeit
 
@@ -213,7 +213,7 @@ Der Arbeitgeber hat vom Bruttolohn (Barlohn und Naturallohn) des Arbeitnehmers d
 
 <sup>2</sup> Der Arbeitnehmer verlässt die Stelle am letzten Tag der Kündigungsfrist; fällt dieser auf einen Sonntag oder Feiertag, so ist der Austritt auf den vorangehenden Werktag vorzuverlegen.
 
-<sup>3</sup> Die fristlose Auflösung des Arbeitsverhältnisses nach Art. 337 und 337 a OR bleibt vorbehalten. Die fristlose Entlassung eines minderjährigen oder bevormundeten Arbeitnehmers ist seinem gesetzlichen Vertreter vorgängig anzuzeigen.
+<sup>3</sup> Die fristlose Auflösung des Arbeitsverhältnisses nach Art. 337 und 337 a OR bleibt vorbehalten. Die fristlose Entlassung eines minderjährigen oder vollumfänglich verbeiständeten[^10] Arbeitnehmers ist seinem gesetzlichen Vertreter vorgängig anzuzeigen.
 
 <sup>4</sup> Der Kündigende muss die Kündigung schriftlich begründen, wenn die andere Partei dies verlangt.
 
@@ -277,7 +277,7 @@ Der Arbeitgeber hat vom Bruttolohn (Barlohn und Naturallohn) des Arbeitnehmers d
 
 Die Regelung in Art. 7 Abs. 1 gilt nur bei mindestens 50% Arbeitszeit.
 
-###### Art. 26[^10] Krankentaggeldversicherung
+###### Art. 26[^11] Krankentaggeldversicherung
 
 Der Arbeitgeber hat die Leistungen gemäss Art. 12 Abs. 2 zu versichern und übernimmt mindestens die Hälfte der Prämien der Krankentaggeldversicherung.
 
@@ -305,9 +305,9 @@ Der erste Monat nach Dienstantritt gilt als Probezeit, während welcher es jeder
 
 # C. Rechtspflege
 
-###### Art. 31[^11] Streitigkeiten
+###### Art. 31[^12] Streitigkeiten
 
-Das Verfahren bei allen Streitigkeiten aus hauswirtschaftlichen Arbeitsverhältnissen richtet sich nach den Bestimmungen der ZPO[^12].
+Das Verfahren bei allen Streitigkeiten aus hauswirtschaftlichen Arbeitsverhältnissen richtet sich nach den Bestimmungen der ZPO[^13].
 
 # D. Schlussbestimmungen
 
@@ -343,6 +343,7 @@ Die Vertreter der Arbeitgeber und Arbeitnehmer treffen sich auf Wunsch einer Par
 [^7]: Eingefügt durch RRB vom 29. Januar 2003 (OS 58, 14). In Kraft seit 1. März 2003.
 [^8]: SR 832.20.
 [^9]: SR 831.40.
-[^10]: Fassung gemäss RRB vom 22. Oktober 2003 (OS 58, 237). In Kraft seit 1. Januar 2004.
-[^11]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 819; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^12]: SR 272.
+[^10]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 618; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^11]: Fassung gemäss RRB vom 22. Oktober 2003 (OS 58, 237). In Kraft seit 1. Januar 2004.
+[^12]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 819; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^13]: SR 272.
