@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.13"
 title: "Informationsreglement der Zivil-, Straf- und Jugendgerichtsbehörden"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123782/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/123786/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22264"
 format: "pdf"
 ---
@@ -145,9 +145,9 @@ secrétariat du tribunal, à moins que des dispositions légales contraires ou d
 s'y opposent. Les documents peuvent exceptionnellement être disponibles sous une forme anonymisée.
 2 Les décisions rendues dans le cadre de procédures de conciliation, de procédures sommaires écrites,
 
-de procédures du droit de la famille, ainsi que celles rendues par la Commission de recours en matière de
-privation de liberté à des fins d'assistance et l'Autorité de surveillance en matière de poursuite pour dettes
-et de faillite ne sont pas rendues accessibles au public.
+de procédures du droit de la famille, ainsi que celles rendues par l'Autorité de surveillance en matière de
+poursuite pour dettes et de faillite et par le Tribunal de la protection de l'enfant et de l'adulte ne sont pas
+rendues accessibles au public. [Teneur du 14. 12. 2012]
 3 Sur demande et contre émoluments, les considérants élaborés dans le cadre de procédures selon
 
 l'alinéa 1 sont remis sous forme anonymisée.
@@ -317,3 +317,7 @@ le secrétaire général: Kohler
 Appendice
 12.11.2010 R
 ROB 11–72; en vigueur dès le 1. 1. 2011
+Modification
+14.12.2012 R
+ROB 13–8; R sur l'organisation judiciaire liée à l'exécution du droit de la protection de l'enfant et de
+l'adulte; en vigueur dès le 1. 1. 2013

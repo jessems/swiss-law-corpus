@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.13"
 title: "Informationsreglement der Zivil-, Straf- und Jugendgerichtsbehörden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/123782/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/123786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22264"
 format: "pdf"
 ---
@@ -137,8 +137,9 @@ Interessen entgegenstehen. Die Dokumente können ausnahmsweise anonymisiert werd
 
 2 Entscheide in Schlichtungsverfahren, schriftlichen Summarverfahren, familienrechtlichen Verfahren
 
-sowie der Rekurskommission für fürsorgerische Freiheitsentziehungen und der Aufsichtsbehörde in
-Betreibungs- und Konkurssachen werden der Öffentlichkeit nicht zugänglich gemacht.
+sowie der Aufsichtsbehörde in Betreibungs- und Konkurssachen und des Kindes- und
+Erwachsenenschutzgerichts werden der Öffentlichkeit nicht zugänglich gemacht. [Fassung vom 14. 12.
+2012]
 3 Auf Anfrage und gegen Gebühr werden erstellte Erwägungen in den Verfahren gemäss Absatz 1 in
 
 anonymisierter Form abgegeben.
@@ -195,6 +196,7 @@ Obergericht ein schriftliches Gesuch um Akkreditierung einreichen.
 Voraussetzungen für die Eintragung in das Berufsregister erfüllt; dem Gesuch sind nebst Lebenslauf, Foto
 und E-Mail-Adresse die entsprechenden Unterlagen wie Presseausweis und Bestätigung der Arbeitgeberin
 oder des Arbeitgebers oder dergleichen beizulegen.
+
 3 Die Akkreditierung wird verweigert, wenn begründete Zweifel an der Vertrauenswürdigkeit der
 
 Gesuchstellerin oder des Gesuchstellers bestehen.
@@ -269,8 +271,8 @@ Gerichte melden dem Obergericht festgestellte Verstösse.
 
 verantwortlich, wenn an ihrer Stelle nicht akkreditierte Drittpersonen von den Gerichtsbehörden erhaltene
 Informationen bearbeiten.
-Art. 22
 
+Art. 22
 Zulassung im Einzelfall
 1 Die Verfahrensleitung ist befugt, Medienschaffende, die sich mit einem Presseausweis und einer
 
@@ -307,3 +309,6 @@ Der Generalsekretär: Kohler
 Anhang
 12.11.2010 R
 BAG 11–72, in Kraft am 1. 1. 2011
+Änderungen
+14.12.2012 R
+BAG 13–8, in Kraft am 1. 1. 2013
