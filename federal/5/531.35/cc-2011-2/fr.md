@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/2"
 title: "Ordonnance du 10 décembre 2010 sur l'organisation d'exécution de l'approvisionnement économique du pays dans la branche électricité (OEBE)"
 short: "OEBE"
 lang: "fr"
-version: "2011-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/2/20110115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-2-20110115-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/2/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-2-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,14 @@ Ordonnance
 sur l’organisation d’exécution de l’approvisionnement
 économique du pays dans la branche électricité
 (OEBE)
-du 10 décembre 2010 (Etat le 15 janvier 2011)
+du 10 décembre 2010 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
-vu les art. 52 et 55 de la loi du 8 octobre 1982 sur l’approvisionnement
-du pays1,
+vu les art. 52 et 55 de la loi du 8 octobre 1982 sur l’approvisionnement du pays1,
 vu l’art. 15, al. 1, de la loi du 23 mars 2007 sur l’approvisionnement
 en électricité (LApEl)2,
 arrête:
+
 Art. 1
 
 Tâches incombant à l’Association des entreprises électriques suisses
@@ -76,7 +76,9 @@ Art. 5
 
 Indemnisations
 
-1 Le Département fédéral de l’économie fixe l’indemnisation de l’AES.
+1 Le Département fédéral de l’économie, de la formation et de la recherche3 fixe
+
+l’indemnisation de l’AES.
 2 Dès lors qu’ils sont nécessaires aux préparatifs et à l’exécution des mesures visées
 
 à l’art. 1, al. 1, les coûts incombant à chaque entreprise électrique sont considérés
@@ -94,7 +96,7 @@ Art. 7
 
 Abrogation de la législation précédente
 
-L’ordonnance du 17 février 1993 sur l’organisation d’exécution de l’approvisionnement économique du pays dans le domaine de l’industrie électrique3 est abrogée.
+L’ordonnance du 17 février 1993 sur l’organisation d’exécution de l’approvisionnement économique du pays dans le domaine de l’industrie électrique4 est abrogée.
 Art. 8
 
 Entrée en vigueur
@@ -102,7 +104,10 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 15 janvier 2011.
 
 3
+4
 
 2
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [RO 1993 857, 2003 2167 annexe ch. 2]

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/2"
 title: "Ordinanza del 10 dicembre 2010 sull'organizzazione di esecuzione dell'approvvigionamento economico del Paese nell'ambito dell'industria dell'energia elettrica (OEIE)"
 short: "OEIE"
 lang: "it"
-version: "2011-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/2/20110115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-2-20110115-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/2/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-2-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ nell’ambito dell’industria dell’energia elettrica
 531.35
 
 (OEIE)
-del 10 dicembre 2010 (Stato 15 gennaio 2011)
+del 10 dicembre 2010 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 52 e 55 della legge dell’8 ottobre 19821 sull’approvvigionamento
@@ -79,7 +79,9 @@ Art. 5
 
 Indennizzi
 
-1 Il Dipartimento federale dell’economia stabilisce l’indennizzo dell’AES.
+1 Il Dipartimento federale dell’economia, della formazione e della ricerca3 stabilisce
+
+l’indennizzo dell’AES.
 2 I costi sostenuti dalle singole aziende per la preparazione e l’esecuzione di provve-
 
 dimenti di cui all’articolo 1 capoverso 1 sono considerati costi di rete computabili ai
@@ -96,7 +98,7 @@ Art. 7
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 febbraio 19933 sull’organizzazione di esecuzione dell’approvvigionamento economico del Paese nell’ambito dell’industria dell’energia elettrica è
+L’ordinanza del 17 febbraio 19934 sull’organizzazione di esecuzione dell’approvvigionamento economico del Paese nell’ambito dell’industria dell’energia elettrica è
 abrogata.
 Art. 8
 
@@ -106,6 +108,11 @@ La presente ordinanza entra in vigore il 15 gennaio 2011.
 
 3
 
+4
+
 2
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 [RU 1993 857, 2003 2167 all. n. 2]

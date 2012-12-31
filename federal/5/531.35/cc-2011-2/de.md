@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/2"
 title: "Verordnung vom 10. Dezember 2010 über die Vollzugsorganisation der wirtschaftlichen Landesversorgung im Bereiche der Elektrizitätswirtschaft (VOEW)"
 short: "VOEW"
 lang: "de"
-version: "2011-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/2/20110115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-2-20110115-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/2/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-2-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Vollzugsorganisation der wirtschaftlichen
 Landesversorgung im Bereiche der Elektrizitätswirtschaft
 (VOEW)
-vom 10. Dezember 2010 (Stand am 15. Januar 2011)
+vom 10. Dezember 2010 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 52 und 55 des Landesversorgungsgesetzes
@@ -78,9 +78,9 @@ Art. 5
 
 Entschädigungen
 
-1 Das Eidgenössische Volkswirtschaftsdepartement legt die Entschädigung des VSE
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung3 legt die
 
-fest.
+Entschädigung des VSE fest.
 2 Die notwendigen Kosten der einzelnen Unternehmen zur Vorbereitung und zum
 
 Vollzug von Massnahmen nach Artikel 1 Absatz 1 gelten als anrechenbare Netzkosten im Sinne von Artikel 15 StromVG.
@@ -97,7 +97,7 @@ Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 17. Februar 19933 über die Vollzugsorganisation der wirtschaftlichen Landesversorgung im Bereiche der Elektrizitätswirtschaft wird aufgehoben.
+Die Verordnung vom 17. Februar 19934 über die Vollzugsorganisation der wirtschaftlichen Landesversorgung im Bereiche der Elektrizitätswirtschaft wird aufgehoben.
 Art. 8
 
 Inkrafttreten
@@ -106,6 +106,10 @@ Diese Verordnung tritt am 15. Januar 2011 in Kraft.
 
 3
 
+4
+
 2
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 [AS 1993 857, 2003 2167 Anhang Ziff. 2]
