@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/615_623_547"
 title: "Ordinanza del 26 gennaio 1972 sul lavoro nelle imprese di trasporti pubblici (Ordinanza concernente la legge sulla durata del lavoro, OLDL)"
 short: "OLDL"
 lang: "it"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20111201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/615_623_547/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-615_623_547-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul lavoro nelle imprese di trasporti pubblici
 822.211
 
 (Ordinanza concernente la legge sulla durata del lavoro, OLDL)1
-del 26 gennaio 1972 (Stato 1° dicembre 2011)
+del 26 gennaio 1972 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21 e 23 della legge federale dell’8 ottobre 19712
@@ -140,7 +140,7 @@ privati e devono essere previamente approvate dall’autorità di vigilanza.
 
 2
 
-Introdotto dal n. I dell'O del 1° ott. 2010, in vigore dal 1° dic. 2010 (RU 2010 4797).
+Introdotto dal n. I dell’O del 1° ott. 2010, in vigore dal 1° dic. 2010 (RU 2010 4797).
 Nuova espr. giusta il n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959). Di detta mod. è tenuto conto
 in tutto il presente testo.
@@ -360,7 +360,7 @@ servizio di guardabarriere, di almeno 20 minuti.
 28
 
 Introdotto dal n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987 (RU 1987 738).
-Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+Introdotto dal n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
 Introdotto dal n. I dell’O del 1° nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4545).
 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 Nuovo testo giusta il n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle
@@ -589,9 +589,9 @@ Nuovo testo giusta il n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma 
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 Nuovo testo giusta il n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-Abrogata dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
-Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
+Abrogata dal n. I dell’O del 2 nov. 2005, con effetto dal 1° dic. 2005 (RU 2005 5039).
+Introdotto dal n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
 
 Durata del lavoro. OLDL
 
@@ -654,12 +654,12 @@ luogo di domicilio devono, se possibile, avere una durata superiore ad un’ora.
 
 Nuovo testo giusta il n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
-Nuovo testo giusta il n. I dell'O del 1° ott. 2010, in vigore dal 1° dic. 2010 (RU 2010 4797).
+Nuovo testo giusta il n. I dell’O del 1° ott. 2010, in vigore dal 1° dic. 2010 (RU 2010 4797).
 Nuovo testo giusta il n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle
 ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
 Abrogata dal n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
 con effetto dal 1° gen. 2010 (RU 2009 5959).
-Introdotto dal n. I dell'O del 1° ott. 2010, in vigore dal 1° dic. 2010 (RU 2010 4797).
+Introdotto dal n. I dell’O del 1° ott. 2010, in vigore dal 1° dic. 2010 (RU 2010 4797).
 Introdotto dal n. I dell’O del 1° nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 4545).
 
 9
@@ -799,7 +799,7 @@ eccezionalmente essere tenuto a svolgere lavoro notturno durante 4 settimane con
 
 Nuovo testo giusta il n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008
 (RU 2008 5093 5403).
-Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+Introdotto dal n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
 Introdotto dal n. I dell’O del 22 ott. 2008, in vigore dal 1° dic. 2008 (RU 2008 5093 5403).
 
 11
@@ -868,7 +868,7 @@ capoverso 6.60
 12
 
 Nuovo testo giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
-Nuovo testo giusta il n. I dell'O del 1° ott. 2010, in vigore dal 1° dic. 2010 (RU 2010 4797).
+Nuovo testo giusta il n. I dell’O del 1° ott. 2010, in vigore dal 1° dic. 2010 (RU 2010 4797).
 Nuovo testo giusta il n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6077).
 Introdotto dal n. I dell’O del 11 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6077).
@@ -933,7 +933,7 @@ imperativi, devono essere compensati giusta le disposizioni dell’articolo 15 c
 
 Nuovo testo del per. giusta il n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004
 (RU 2004 4175).
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
 
 13
 
@@ -1142,10 +1142,10 @@ federale del 13 marzo 1964 sul lavoro e gli articoli 43–45 dell’ordinanza 1 
 
 16
 
-Nuovo testo giusta il n. 6 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile
-(RU 1996 2685).
+Nuovo testo giusta il n. 6 dell’appendice 3 all’O dell’11 set. 1996 sul servizio civile, in vigore dal
+1° ott. 1996 (RU 1996 2685).
 Nuovo testo giusta l’art. 106 cpv. 2 dell’O del 19 dic. 1983 sulla prevenzione degli
-infortuni (RU 1983 1968).
+infortuni, in vigore dal 1° gen. 1984 (RU 1983 1968).
 RS 832.20
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
 RS 822.11
@@ -1182,7 +1182,8 @@ nazionale svizzero di assicurazione contro gli infortuni.75
 
 Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni76 può emanare le disposizioni esecutive di questo articolo in collaborazione con
 l’Istituto nazionale svizzero di assicurazione contro gli infortuni e d’intesa con il
-Dipartimento federale dell’interno e il Dipartimento federale dell’economia77.
+Dipartimento federale dell’interno e il Dipartimento federale dell’economia, della
+formazione e della ricerca77.
 
 V. Protezione speciale78
 Art. 25
@@ -1201,13 +1202,16 @@ occupati, in modo autonomo, soltanto dopo i 18 anni compiuti.
 75
 76
 77
+
 78
 79
 
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con
+effetto dal 1° gen. 2013.
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987 (RU 1987 738).
 Abrogato dal n. I 9 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2),
 con effetto dal 1° gen. 2010 (RU 2009 5959).
@@ -1340,7 +1344,7 @@ purché non superi 12 ore nella media annuale. È applicabile l’articolo 10 ca
 84
 85
 
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005 (RU 2005 5039).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° dic. 2005 (RU 2005 5039).
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° giu. 1987 (RU 1987 738).
 
 19
@@ -1400,11 +1404,11 @@ contro gli infortuni.
 20
 
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4228).
-[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l'O del 25 nov.
-1998 sull'organizzazione del Governo e dell'Amministrazione (RS 172.010.1).
+[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l’O del 25 nov.
+1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
 Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
 Introdotto dal n. I dell’O del 1° set. 2004, in vigore dal 1° ott. 2004 (RU 2004 4175).
-Abrogato dal n. I dell’O del 27 ott. 1993 (RU 1993 2918).
+Abrogato dal n. I dell’O del 27 ott. 1993, con effetto dal 1° gen. 1994 (RU 1993 2918).
 [CS 8 155; RU 1951 1075, 1956 1351, 1957 182]
 [CS 8 175; RU 1951 1077, 1956 1353]
 [CS 8 207]
@@ -1423,7 +1427,7 @@ Entrata in vigore
 
 95
 
-Abrogati dal n. I dell’O del 12 ago. 1981 (RU 1981 1122).
+Abrogati dal n. I dell’O del 12 ago. 1981, con effetto dal 1° gen. 1983 (RU 1981 1122).
 
 21
 
