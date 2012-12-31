@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/116693/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/116709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -457,7 +457,7 @@ que le degré d'occupation ait été de 50 pour cent au moins;
 
 c
 
-es membres du corps enseignant qui ont interrompu leur activité professionnelle afin de s'acquitter de leurs
+les membres du corps enseignant qui ont interrompu leur activité professionnelle afin de s'acquitter de leurs
 obligations parentales (jusqu'aux 16 ans révolus de l'enfant le plus jeune) voient cette interruption prise en
 compte à raison de 50 pour cent de sa durée.
 
@@ -676,31 +676,40 @@ en tout plus de 50 pour cent [Teneur du 3. 3. 2010] de degré d'occupation.
 5.4.1 Congé payé
 Art. 49
 Congés payés de courte durée et autres congés payés
-1 La direction de l’école peut accorder des congés payés de courte durée au corps enseignant dans les cas suivants:
+1 La direction d'école accorde au corps enseignant des congés payés de courte durée dans les cas suivants: [Teneur
+
+du 17. 10. 2012]
 
 a
 
-maladie ou décès d'un proche parent: quatre jours ouvrés au maximum;
+maladie subite et grave ou décès d'un proche parent: quatre jours ouvrés au maximum, [Teneur du 17. 10.
+2012]
 
 b
 
-mariage, partenariat enregistré, naissance de son propre enfant, adoption ou déménagement: deux jours
-ouvrés au maximum;
+propre mariage, partenariat enregistré, naissance de son propre enfant, adoption ou déménagement: deux
+jours ouvrés au maximum, [Teneur du 17. 10. 2012]
 
 c
 
-obligations familiales ou personnelles urgentes dont l’enseignant ou l’enseignante ne peut s’acquitter en
-dehors des heures de classe: le temps jugé nécessaire.
+obligations familiales ou personnelles urgentes dont l'enseignant ou l'enseignante ne peut s'acquitter en
+dehors des heures de classe: le temps jugé nécessaire,
 
-2 Des congés payés de courte durée ne peuvent être accordés au total que jusqu’à concurrence de six jours ouvrés
+d
 
-par année scolaire en fonction du degré d’occupation.
-3 En plus du maximum de congés payés visé à l’alinéa 2, la direction d’école peut accorder d’autres congés payés
+journée d'information obligatoire destinée aux personnes astreintes au service militaire ou restitution du
+matériel personnel lors de la libération des obligations militaires: un jour ouvré au maximum. [Introduite le 17.
+10. 2012]
 
-dans les cas suivants:
+2 Des congés payés de courte durée ne peuvent être accordés au total que jusqu'à concurrence de six jours ouvrés
+
+par année scolaire en fonction du degré d'occupation.
+3 En plus du maximum de congés payés visé à l'alinéa 2, la direction d'école accorde d'autres congés payés dans les
+
+cas suivants: [Teneur du 17. 10. 2012]
 a
 
-participation à une journée cantonale d’enseignants et d’enseignantes: un jour ouvré;
+participation à une journée cantonale d'enseignants et d'enseignantes: un jour ouvré;
 
 b
 
@@ -710,19 +719,19 @@ dix jours ouvrés au maximum;
 
 c
 
-membres de la direction ou du comité de section d’organisations professionnelles ou d’associations du
-personnel de l’administration cantonale: trois jours ouvrés au maximum;
+membres de la direction ou du comité de section d'organisations professionnelles ou d'associations du
+personnel de l'administration cantonale: trois jours ouvrés au maximum;
 
 d
 
-assemblée des délégués d’une organisation professionnelle, d’une association du personnel de
-l’administration cantonale ou d’une institution de prévoyance: deux jours ouvrés au maximum.
+assemblée des délégués d'une organisation professionnelle, d'une association du personnel de
+l'administration cantonale ou d'une institution de prévoyance: deux jours ouvrés au maximum.
 
-4 La suppléance doit si possible être réglée au niveau interne de l’école.
-5 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation et l’Office de l’enseignement
+4 La suppléance doit si possible être réglée au niveau interne de l'école.
+5 L'Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation et l'Office de l'enseignement
 
-secondaire du 2e degré et de la formation professionnelle peuvent octroyer d’autres congés payés si ceux-ci
-présentent un intérêt pour l’école. Ils précisent alors à qui incombent les frais de remplacement.
+secondaire du 2e degré et de la formation professionnelle peuvent octroyer d'autres congés payés si ceux-ci
+présentent un intérêt pour l'école. Ils précisent alors à qui incombent les frais de remplacement.
 Art. 50
 Activités relevant des intérêts majeurs de l'école
 1 Selon les possibilités de l'école, les membres du corps enseignant de l'école obligatoire et de l'école enfantine
@@ -753,9 +762,9 @@ respectent leur personnalité et leur apprennent à agir de manière responsable
 2 Dans l’exercice de leur activité, les membres du corps enseignant jouissent d’une liberté conforme aux prescriptions
 
 légales ainsi qu’au projet de l’école et à ses prescriptions en matière de qualité.
+
 Art. 53
 Enseignement
-
 1 L’enseignement comprend notamment la planification, la préparation, l’organisation, la dispensation des cours et
 
 leur évaluation.
@@ -811,9 +820,9 @@ Les membres du corps enseignant se perfectionnent pour cultiver et développer l
 leurs compétences pédagogiques et psychologiques, leur savoir-faire en matière de méthodologie et de didactique
 ainsi que leurs compétences humaines, améliorer le travail en équipe et contribuer au développement de l’école en
 tant qu’organisation.
+
 6.4 Répartition du temps de travail
 Art. 60
-
 Répartition en pour-cent du temps de travail annuel
 1 Les membres du corps enseignant doivent consacrer quelque 85 pour cent de leur temps de travail annuel aux
 
@@ -883,9 +892,9 @@ conditions et climat de travail à l’école.
 
 tâches visées à l’article 89 et sur les points visés à l’alinéa 2.
 Art. 65
+
 Documentation et archivage des résultats
 Les résultats de l’examen des objectifs ainsi que les nouveaux objectifs et mesures convenus sont consignés par
-
 écrit. Chacun des interlocuteurs ou interlocutrices en prend connaissance en apposant sa signature, et les documents
 sont versés au dossier personnel du collaborateur ou de la collaboratrice.
 Art. 66
@@ -1013,6 +1022,7 @@ l’enseignement secondaire du 2e degré et de la formation professionnelle.
 Les autres annexes sont fixées par la commission des congés de formation ou par la section compétente de l’Office de
 l’enseignement secondaire du 2e degré et de la formation professionnelle.
 Art. 75
+
 Admission ou rejet des demandes
 1 La commission des congés de formation pour la partie germanophone du canton propose à l'Office de
 
@@ -1156,11 +1166,11 @@ préjudice à l’accomplissement soigneux et réglé de leur mandat.
 2 Il y a préjudice notamment en cas de conflit d’intérêts ou si l’enseignant ou l’enseignante est mise à contribution
 
 durablement et considérablement. Sont également proscrites les activités annexes qui sont incompatibles avec
+
 l’activité d’enseignement.
 3 Les membres du corps enseignant sont tenus d’aviser l’autorité d’engagement de toutes les activités annexes
 
 rémunérées et de tous les faits pouvant nécessiter une autorisation. Les données particulièrement dignes de
-
 protection ou soumises au secret de fonction ne doivent pas être communiquées.
 Art. 86
 Autorisation obligatoire
@@ -1236,9 +1246,9 @@ b
 dans des dispositions de la législation spéciale pour le cycle secondaire II et les écoles supérieures.
 
 9.2 Pools
+
 Art. 91
 Pool de direction
-
 1 Pour l'accomplissement des tâches de direction d'école, un pool de direction exprimé en pourcentages de degré
 
 d'occupation est fixé. Un pool distinct est prévu pour la direction de l'enseignement spécialisé de l'école obligatoire et
@@ -1324,7 +1334,6 @@ d’autres fonctions non mentionnées dans la présente ordonnance.
 
 l’enseignement secondaire du 2e degré et de la formation professionnelle peut relever d’une classe le traitement alloué
 à la direction d’école.
-
 3 Les membres du corps enseignant qui sont rétribués par le truchement du pool général ou du pool informatique se
 
 voient appliquer la classe de traitement ainsi que les échelons préliminaires et les échelons dont ils bénéficient en tant
@@ -1379,6 +1388,7 @@ correspondant à leur expérience professionnelle dans son ensemble.
 3 Les autres membres du corps enseignant garderont leur classe de traitement actuelle lors de leur transfert dans le
 
 nouveau système de rémunération. Ils accèdent à l’échelon préliminaire ou à l’échelon de traitement identique ou
+
 immédiatement supérieur aux échelons dans lesquels se situait le traitement brut qu’ils percevaient jusqu’alors.
 4 Le classement des membres du corps enseignant est adapté sur demande pour le mois suivant si:
 
@@ -2116,3 +2126,5 @@ acquise dans les institutions de prise en charge, d'éducation ou de formation a
 ROB 11–49 (II.); O sur la Haute école spécialisée bernoise (OHESB); en vigueur dès le 1. 8. 2011
 18.1.2012 O
 ROB 12–18; en vigueur dès le 1. 8. 2012
+17.10.2012 O
+ROB 12–93 (II.); O sur le personnel (OPers); en vigueur dès le 1. 1. 2013
