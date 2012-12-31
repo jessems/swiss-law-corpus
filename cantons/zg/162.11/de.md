@@ -3,16 +3,18 @@ jurisdiction: "ZG"
 number: "162.11"
 title: "Geschäftsordnung des Verwaltungsgerichtes"
 lang: "de"
-version: "2012-06-28"
-source: "https://www.lexfind.ch/tolv/103655/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/243146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19962"
 format: "pdf"
 ---
 
+Kanton Zug
+
 162.11
 
 Geschäftsordnung des Verwaltungsgerichtes
-Vom 14. Januar 1977 (Stand 28. Juni 2012)
+Vom 14. Januar 1977 (Stand 1. Januar 2013)
 
 Das Verwaltungsgericht des Kantons Zug,
 gestützt auf § 56 des Gesetzes über die Verwaltungsrechtspflege vom
@@ -69,14 +71,14 @@ Rahmen des Personalgesetzes.
 10. * Beurteilung von grundsätzlichen Rechtsfragen, die ihm von einer
 Kammer oder vom Präsidenten vorgelegt werden.
 11. * Aufsicht über die Schätzungskommission und Genehmigung der Geschäftsordnung der Schätzungskommission gemäss den §§ 61 Abs. 3
-und 61a Abs. 4 des Planungs- und Baugesetzes1).
+und 61a Abs. 4 des Planungs- und Baugesetzes2).
 2
 Für die Behandlung von Verwaltungsgeschäften ist das Gesamtgericht bei
 Anwesenheit von mindestens fünf Richtern beschlussfähig. Die Wahl der
 Beamten und Angestellten erfolgt nach den Vorschriften von § 26 des
-Kantonsratsbeschlusses über die Geschäftsordnung des Regierungsrates2). *
+Kantonsratsbeschlusses über die Geschäftsordnung des Regierungsrates3). *
 3
-Die Anstellung der Mitarbeiterinnen und Mitarbeiter erfolgt nach den Vorschriften von § 4 ff. des Personalgesetzes3). *
+Die Anstellung der Mitarbeiterinnen und Mitarbeiter erfolgt nach den Vorschriften von § 4 ff. des Personalgesetzes4). *
 § 4
 Organisation
 1
@@ -86,12 +88,12 @@ die verwaltungsrechtliche Kammer;
 2.
 die abgaberechtliche Kammer;
 3.
-die sozialverischerungsrechtliche Kammer;
+die sozialversicherungsrechtliche Kammer;
 4. * die fürsorgerechtliche Kammer.
 
-1)
 2)
 3)
+4)
 
 2
 
@@ -116,7 +118,7 @@ Die verwaltungsrechtliche Kammer beurteilt:
 die Streitigkeiten vorwiegend vermögensrechtlicher Art nach kantonalem Recht gemäss § 76 des Verwaltungsrechtspflegegesetzes, ausgenommen Beschwerden gegen Verfügungen der Familienausgleichskassen (§ 76 Ziffer 1 des Verwaltungsrechtspflegegesetzes);
 3. * die verwaltungsrechtlichen Klagen aus Streitigkeiten zwischen Körperschaften des öffentlichen Rechts sowie zwischen Privaten und Körperschaften des öffentlichen Rechts gemäss § 80 und § 81 des Verwaltungsrechtspflegegesetzes.
 4. * Beschwerden und Haftüberprüfungen im Zusammenhang mit Entfernungs-, Fernhalte- und Zwangsmassnahmen gemäss §§ 64 ff. des
-Bundesgesetzes über die Ausländerinnen und Ausländer 1) in Einzelrichterkompetenz.
+Bundesgesetzes über die Ausländerinnen und Ausländer 5) in Einzelrichterkompetenz.
 § 6
 Abgaberechtliche Kammer
 1
@@ -134,7 +136,7 @@ Die sozialversicherungsrechtliche Kammer beurteilt:
 1.
 die Beschwerden gegen die Verfügungen der Familienausgleichskassen gemäss § 76 Ziffer 1 des Verwaltungsrechtspflegegesetzes;
 
-1)
+5)
 
 SR 142.20
 
@@ -149,7 +151,11 @@ einzige kantonale Gerichtsbehörde vorschreibt (§ 82 des Verwaltungsrechtspfleg
 § 7bis *
 Fürsorgerechtliche Kammer
 1
-Die fürsorgerechtliche Kammer beurteilt Beschwerden wegen fürsorgerischer Freiheitsentziehung und Zwangsmassnahmen im Gesundheitswesen. *
+Die fürsorgerechtliche Kammer beurteilt: *
+1. * Beschwerden gegen fürsorgerische Unterbringungen;
+2. * Beschwerden gegen Entscheide der Kindes- und Erwachsenenschutzbehörde;
+3. * Beschwerden gegen die Anordnung von Zwangsmassnahmen gemäss
+Gesundheitsgesetz.
 § 8
 Beurteilung
 1
@@ -175,14 +181,13 @@ die Auferlegung von Ordnungsbussen gemäss § 33 des Verwaltungsrechtspflegegese
 die Vertretung des Gerichtes nach aussen;
 6.
 die Gewährung von Rechtshilfe in Angelegenheiten der Verwaltungsgerichtsbarkeit und der Entscheid über Aktenedition an andere Behörden;
-7. * Die Erledigung der anfallenden Verwaltungsgeschäfte, soweit diese
-nicht in die Zuständigkeit des Gesamtgerichtes fallen.
 
 4
 
 162.11
+7. * Die Erledigung der anfallenden Verwaltungsgeschäfte, soweit diese
+nicht in die Zuständigkeit des Gesamtgerichtes fallen.
 2
-
 Ist ein Geschäft einer Kammer zugewiesen, so übt ihr Vorsitzender hinsichtlich der Verfahrensleitung und Verfahrenserledigung alle Befugnisse
 aus, welche die Gesetzgebung oder diese Geschäftsordnung, insbesondere
 in § 9 Abs. 1 Ziff. 2 bis 4 und Ziff. 6, §§ 11 und 12 sowie §§ 17 bis 32, dem
@@ -212,16 +217,16 @@ Ersatzmitglieder
 1
 Der Präsident zieht ein Ersatzmitglied bei, wenn ein Mitglied des Gerichtes verhindert ist oder wenn es angezeigt erscheint, ein Ersatzmitglied mit
 besonderen Fachkenntnissen beizuziehen; im zweiten Fall ist das Einverständnis des zu ersetzenden Mitgliedes notwendig.
+
+5
+
+162.11
 § 13
 Generalsekretär und Gerichtsschreiber *
 1
 Der Generalsekretär ist dem Präsidenten unterstellt. Er leitet die gesamte
 Tätigkeit der Gerichtskanzlei und ist der Gerichtsschreiber des Gesamtgerichts. *
-5
-
-162.11
 2
-
 An den Sitzungen der einzelnen Kammern nimmt ein Gerichtsschreiber
 teil, der beratende Stimme und das Recht hat, Anträge zu stellen. Der Gerichtsschreiber ist für die Redaktion der Entscheide der entsprechenden
 Kammer verantwortlich. *
@@ -239,7 +244,7 @@ beim Gericht zu arbeiten wünschen.
 2
 Die Auditoren können im Verfahren vor Einzelrichter und im Beweisverfahren zur Protokollführung beigezogen werden.
 3
-Die Vorschriften der Geschäftsordnung des Obergerichtes für die Gerichtskanzlei, die die Auditoren betreffen, sind sinngemäss anwendbar. 1)
+Die Vorschriften der Geschäftsordnung des Obergerichtes für die Gerichtskanzlei, die die Auditoren betreffen, sind sinngemäss anwendbar.6)
 
 2. Geschäftsgang
 § 16
@@ -250,7 +255,16 @@ rasche Erledigung der Geschäfte.
 § 17
 Einberufung des Gerichtes
 1
-Der Präsident versammelt das Gericht und ergänzt es allenfalls durch Ersatzleute.
+Der Präsident versammelt das Gericht und ergänzt es allenfalls durch
+Ersatzleute.
+
+6)
+
+6
+
+BGS 161.113
+
+162.11
 § 18
 Leitung des Verfahrens
 1
@@ -260,16 +274,7 @@ Wiederherstellung der aufschiebenden Wirkung gemäss § 66 Abs. 2
 des Verwaltungsrechtspflegegesetzes;
 2.
 Auferlegung eines Kostenvorschusses gemäss § 26 des Verwaltungsrechtspflegegesetzes;
-
-1)
-
-6
-
-BGS 161.113
-
-162.11
 3.
-
 Erlass dringlicher einstweiliger Verfügungen gemäss § 15 Abs. 2 des
 Verwaltungsrechtspflegegesetzes und vorsorglicher Massnahmen gemäss § 17 des Verwaltungsrechtspflegegesetzes;
 4.
@@ -290,7 +295,8 @@ einen Urteilsentwurf.
 § 20
 Beurteilung als Einzelrichter, in Dreier- oder Fünferbesetzung *
 1
-Die verwaltungsrechtliche Kammer urteilt in Fünferbesetzung, über Administrativmassnahmen gemäss SVG in Dreierbesetzung. *
+Die verwaltungsrechtliche Kammer urteilt in Fünferbesetzung, über
+Administrativmassnahmen gemäss SVG in Dreierbesetzung. *
 2
 Die abgaberechtliche, die sozialversicherungsrechtliche und die fürsorgerechtliche Kammer urteilen in Dreierbesetzung, sofern nicht ein Mitglied
 der Dreierkammer die Beurteilung in Fünferbesetzung verlangt. *
@@ -303,6 +309,10 @@ Vollmacht
 1
 Parteivertreter haben als Ausweis eine Vollmacht zu den Akten zu legen;
 eine solche kann jederzeit nachgefordert werden.
+
+7
+
+162.11
 § 22
 Eingaben
 1
@@ -311,10 +321,6 @@ mindestens im Doppel.
 2
 Fehlende Ausfertigungen werden nachverlangt oder auf Kosten der Partei
 erstellt.
-
-7
-
-162.11
 § 23
 Vorladung
 1
@@ -345,17 +351,19 @@ Die Akten erledigter Fälle werden den Einlegern zurückgegeben, im Übrigen nac
 Präsenzpflicht der Richter
 1
 Kein Mitglied darf ohne zureichende Gründe einer Gerichtssitzung fernbleiben.
+
+8
+
+162.11
 § 27
 Verhandlung
 1
 Bei einer öffentlichen Verhandlung kann der Präsident Personen, die Ruhe
 und Ordnung stören, wegweisen, in Fällen wiederholter grober Ordnungsstörungen auch Parteien und Parteivertreter.
 2
-Bild- und Tonaufnahmen sind unzulässig, soweit sie nicht vom Gericht angeordnet sind; eine solche Anordnung ist vorgängig den Parteien zur Kenntnis zu bringen.
-
-8
-
-162.11
+Bild- und Tonaufnahmen sind unzulässig, soweit sie nicht vom Gericht
+angeordnet sind; eine solche Anordnung ist vorgängig den Parteien zur
+Kenntnis zu bringen.
 § 28
 Beratung und Abstimmung
 1
@@ -387,6 +395,10 @@ Wirkung erteilen.
 3
 Wird der Rechtsspruch durch die Erläuterung verändert, so werden die
 Rechtsmittelfristen neu eröffnet.
+
+9
+
+162.11
 § 32
 Urteil – Berichtigung
 1
@@ -402,9 +414,6 @@ Fällung des angefochtenen Urteils nicht mitgewirkt hatten, zur Prüfung
 2
 Die beiden Richter unterbreiten ihren Antrag dem Gesamtgericht, das über
 das Revisionsgesuch entscheidet.
-9
-
-162.11
 § 34
 Veröffentlichung von grundsätzlichen Urteilen
 1
@@ -417,12 +426,12 @@ werden.
 § 35
 Inkrafttreten
 1
-Diese Geschäftsordnung tritt mit der Genehmigung durch den Kantonsrat 1)
+Diese Geschäftsordnung tritt mit der Genehmigung durch den Kantonsrat 7)
 in Kraft. Sie gilt auch für die bereits anhängigen Verfahren.
 2
 Diese Geschäftsordnung ist in die Gesetzessammlung aufzunehmen.
 
-1)
+7)
 
 10
 
@@ -433,6 +442,7 @@ und am 28. Nov.1996 (GS 25, 453).
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+14.01.1977
 07.11.1991
 07.11.1991
 07.11.1991
@@ -468,9 +478,9 @@ Beschluss
 31.01.2012
 31.01.2012
 31.01.2012
-31.01.2012
 
 Inkrafttreten
+27.01.1977
 26.03.1992
 26.03.1992
 26.03.1992
@@ -506,9 +516,9 @@ Inkrafttreten
 28.06.2012
 28.06.2012
 28.06.2012
-28.06.2012
 
 Element
+Erlass
 § 3 Abs. 1, 4.
 § 3 Abs. 1, 5.
 § 3 Abs. 1, 6.
@@ -544,9 +554,9 @@ Element
 § 3 Abs. 1, 7.
 § 3 Abs. 1, 11.
 § 3 Abs. 3
-§ 5 Abs. 1, 4.
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -580,11 +590,11 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 21, 3
 GS 24, 21
 GS 24, 21
 GS 24, 21
@@ -620,7 +630,6 @@ GS 30, 57
 GS 31, 575
 GS 31, 575
 GS 31, 575
-GS 31, 575
 
 11
 
@@ -632,10 +641,20 @@ Beschluss
 31.01.2012
 31.01.2012
 31.01.2012
+31.01.2012
+31.01.2012
+31.01.2012
+31.01.2012
+31.01.2012
 
 12
 
 Inkrafttreten
+28.06.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 28.06.2012
 28.06.2012
 28.06.2012
@@ -644,6 +663,11 @@ Inkrafttreten
 28.06.2012
 
 Element
+§ 5 Abs. 1, 4.
+§ 7bis Abs. 1
+§ 7bis Abs. 1, 1.
+§ 7bis Abs. 1, 2.
+§ 7bis Abs. 1, 3.
 § 13
 § 13 Abs. 1
 § 13 Abs. 2
@@ -652,6 +676,11 @@ Element
 § 20 Abs. 3
 
 Änderung
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -666,11 +695,17 @@ GS 31, 575
 GS 31, 575
 GS 31, 575
 GS 31, 575
+GS 31, 575
+GS 31, 575
+GS 31, 575
+GS 31, 575
+GS 31, 575
 
 162.11
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 § 1 Abs. 2
 § 1 Abs. 3
 § 3 Abs. 1, 2.
@@ -696,19 +731,19 @@ Element
 § 7 Abs. 1, 3.
 § 7bis
 § 7bis Abs. 1
+§ 7bis Abs. 1
+§ 7bis Abs. 1, 1.
+§ 7bis Abs. 1, 2.
+§ 7bis Abs. 1, 3.
 § 9 Abs. 1, 7.
 § 9 Abs. 2
 § 10 Abs. 1
 § 10 Abs. 2
 § 13
 § 13 Abs. 1
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 2
-§ 13 Abs. 3
-§ 20
 
 Beschluss
+14.01.1977
 31.10.1996
 31.10.1996
 31.10.1996
@@ -734,19 +769,19 @@ Beschluss
 31.10.1996
 07.11.1991
 23.10.2007
+31.01.2012
+31.01.2012
+31.01.2012
+31.01.2012
 07.11.1991
 31.10.1996
 31.10.1996
 31.10.1996
 31.01.2012
 07.11.1991
-31.01.2012
-23.10.2007
-31.01.2012
-07.11.1991
-31.01.2012
 
 Inkrafttreten
+27.01.1977
 28.11.1996
 28.11.1996
 28.11.1996
@@ -772,19 +807,19 @@ Inkrafttreten
 28.11.1996
 26.03.1992
 01.01.2008
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 26.03.1992
 28.11.1996
 28.11.1996
 28.11.1996
 28.06.2012
 26.03.1992
-28.06.2012
-01.01.2008
-28.06.2012
-26.03.1992
-28.06.2012
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -811,18 +846,18 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
 
 GS Fundstelle
+GS 21, 3
 GS 25, 451
 GS 25, 451
 GS 25, 451
@@ -848,22 +883,26 @@ GS 30, 57
 GS 25, 451
 GS 24, 21
 GS 29, 681
+GS 31, 575
+GS 31, 575
+GS 31, 575
+GS 31, 575
 GS 24, 21
 GS 25, 451
 GS 25, 451
 GS 25, 451
 GS 31, 575
 GS 24, 21
-GS 31, 575
-GS 29, 681
-GS 31, 575
-GS 24, 21
-GS 31, 575
 
 13
 
 162.11
 Element
+§ 13 Abs. 1
+§ 13 Abs. 2
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 20
 § 20 Abs. 1
 § 20 Abs. 2
 § 20 Abs. 2
@@ -874,6 +913,11 @@ Element
 14
 
 Beschluss
+31.01.2012
+23.10.2007
+31.01.2012
+07.11.1991
+31.01.2012
 31.10.1996
 31.10.1996
 31.01.2012
@@ -882,6 +926,11 @@ Beschluss
 29.01.2004
 
 Inkrafttreten
+28.06.2012
+01.01.2008
+28.06.2012
+26.03.1992
+28.06.2012
 28.11.1996
 28.11.1996
 28.06.2012
@@ -893,11 +942,21 @@ Inkrafttreten
 geändert
 geändert
 geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 31, 575
+GS 29, 681
+GS 31, 575
+GS 24, 21
+GS 31, 575
 GS 25, 451
 GS 25, 451
 GS 31, 575
