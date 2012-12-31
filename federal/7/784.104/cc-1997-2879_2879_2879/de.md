@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV)"
 short: "AEFV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Fernmeldebereich
 784.104
 
 (AEFV)
-vom 6. Oktober 1997 (Stand am 1. Januar 2010)
+vom 6. Oktober 1997 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12b, 28 Absätze 2 und 2bis, 59 Absatz 3, 62 und 64 Absatz 2
@@ -46,6 +46,9 @@ berücksichtigt dabei die Auswirkungen, welche die Änderung für die Inhaberinn
 der Adressierungselemente zur Folge haben wird. Es unterbreitet die Änderung der
 nationalen Nummerierungspläne der Eidgenössischen Kommunikationskommission
 (Kommission) zur Genehmigung.
+3 Es benachrichtigt die Inhaberinnen der Adressierungselemente mindestens 24
+
+Monate vor einer wichtigen Änderung der Nummerierungspläne und mindestens sechs
 
 AS 1997 2879
 1
@@ -62,12 +65,8 @@ Ausdruck gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Fernmeldeverkehr
 
-3 Es benachrichtigt die Inhaberinnen der Adressierungselemente mindestens 24
-
-Monate vor einer wichtigen Änderung der Nummerierungspläne und mindestens sechs
 Monate vor einer wichtigen Änderung der Vorschriften über die Verwaltung der
 Kommunikationsparameter. In dringenden Fällen oder für weniger wichtige Änderungen sind kürzere Fristen zulässig.
-
 4 Vor der Festlegung oder vor wichtigen Änderungen der Nummerierungspläne kon-
 
 sultiert das BAKOM die interessierten Kreise.
@@ -115,6 +114,7 @@ die Verwaltungsgebühren nicht bezahlt werden.
 
 Schweiz bezeichnen, an welche insbesondere Mitteilungen, Vorladungen und Verfügungen rechtsgültig zugestellt werden können.7
 5 …8
+
 4
 5
 6
@@ -186,6 +186,9 @@ Nutzungszweck
 1 Die Inhaberin darf die ihr zugeteilten Adressierungselemente nur für die bei der
 
 Zuteilung festgelegten Zwecke verwenden.
+2 Sie kann beim BAKOM die Bewilligung für die Abänderung des Nutzungszwecks
+
+der ihr zugeteilten Adressierungselemente beantragen. Die Bewilligung wird nur
 
 9
 10
@@ -199,9 +202,6 @@ Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 
 Fernmeldeverkehr
 
-2 Sie kann beim BAKOM die Bewilligung für die Abänderung des Nutzungszwecks
-
-der ihr zugeteilten Adressierungselemente beantragen. Die Bewilligung wird nur
 erteilt, wenn der neue Nutzungszweck die Bedingungen für die Zuteilung der entsprechenden Adressierungselemente erfüllt.
 Art. 9
 
@@ -250,10 +250,12 @@ Adressierungselemente ausser Betrieb gesetzt werden.
 
 verstorben ist oder infolge Konkurs oder Liquidation aus dem Handelsregister
 gelöscht wurde.15
+
 11
 12
 13
 14
+15
 
 4
 
@@ -263,6 +265,7 @@ Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. April 2003 (AS 2003 397).
 Fassung gemäss Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. April 2002
 (AS 2002 273).
 Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
+Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 
 Adressierungselemente im Fernmeldebereich
 
@@ -314,12 +317,10 @@ erteilt oder ausgefertigt. Es legt diese Dauer nach der Art und der Bedeutung de
 übertragenen Verwaltung und Zuteilung der Adressierungselemente fest.
 2 Es kann die Bewilligung oder den Vertrag erneuern.
 
-15
 16
 17
 18
 
-Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 Fassung gemäss Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. April 2002
@@ -712,8 +713,7 @@ Preis der Dienste
 1 Die Registerbetreiberin setzt die Preise für ihre Dienste auf Grund der entstande-
 
 nen Kosten und der Notwendigkeit fest, einen angemessenen Gewinn zu erzielen.
-Nur die Kosten einer effizient arbeitenden Dienstleistungserbringerin werden
-berücksichtigt.
+
 28
 29
 30
@@ -724,7 +724,8 @@ berücksichtigt.
 Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 SR 291
-SR 0.275.11
+[AS 1991 2435 2436, 1993 2058, 1998 1469, 2005 3567, 2007 1339). Siehe heute: das
+Übereinkommen vom 30. Okt. 2007 (SR 0.275.12).
 Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Fassung gemäss
 Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
@@ -735,6 +736,8 @@ Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5845).
 
 Fernmeldeverkehr
 
+Nur die Kosten einer effizient arbeitenden Dienstleistungserbringerin werden
+berücksichtigt.
 2 Führt die kostenbasierte Berechnung jedoch zu im internationalen Vergleich relativ
 
 tiefen Preisen, die der guten Führung und dem Ruf der Domain «.ch» schaden können, legt die Registerbetreiberin ihre Preise so fest, dass sie zwar günstig sind, aber
@@ -777,10 +780,6 @@ Dritten zuteilen und verwalten wollen und die diesbezüglichen technischen und
 administrativen Voraussetzungen erfüllen, ein Grosshandelsangebot zu unterbreiten.
 Dieses Angebot muss bezüglich des Preises und des angebotenen Dienstes attraktiv
 sein.
-2 Die
-
-Registerbetreiberin darf die Überlassung eines Domain-Namens durch die
-Inhaberin oder den Inhaber an einen Dritten, dem ein Grosshandelsangebot unterbreitet wurde, nicht von der Bezahlung eines Preises, administrativen Voraussetzun-
 
 34
 35
@@ -797,8 +796,12 @@ Adressierungselemente im Fernmeldebereich
 
 784.104
 
-gen oder einer Kündigungsfrist abhängig machen, die ein Verhinderungsgrund für
+2 Die
+
+Registerbetreiberin darf die Überlassung eines Domain-Namens durch die
+Inhaberin oder den Inhaber an einen Dritten, dem ein Grosshandelsangebot unterbreitet wurde, nicht von der Bezahlung eines Preises, administrativen Voraussetzungen oder einer Kündigungsfrist abhängig machen, die ein Verhinderungsgrund für
 eine solche Überlassung wären.
+
 3 Die Registerbetreiberin veröffentlicht die allgemeinen Geschäftsbedingungen und
 
 den Preis ihres Grosshandelsangebots.
@@ -845,18 +848,13 @@ Verwaltung und Zuteilung der Domain-Namen
 henfolge der Gesuchseingänge zu.
 2 Sie überprüft die Berechtigung zur Verwendung alphanumerischer Bezeichnungen
 
-von Domain-Namen nicht. Streitigkeiten über private Rechte von Dritten auf alphanumerische Bezeichnungen von Domain-Namen werden nach den zivilrechtlichen
-Bestimmungen geregelt.39
-
-36
+von Domain-Namen nicht. Streitigkeiten über private Rechte von Dritten auf alpha36
 37
 38
-39
 
 Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 
 13
 
@@ -864,6 +862,8 @@ Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 
 Fernmeldeverkehr
 
+numerische Bezeichnungen von Domain-Namen werden nach den zivilrechtlichen
+Bestimmungen geregelt.39
 3 Artikel 4 Absätze 2, 3 Buchstaben a, abis und c und 4, die Artikel 5, 7 Absatz 2,
 
 Artikel 8, 9 und 11 Absatz 1 Buchstabe c und 3 gelten nicht für die Verwaltung und
@@ -896,7 +896,9 @@ Blockierung eines Domain-Namens bei Missbrauchsverdacht
 1 Die Registerbetreiberin muss einen Domain-Namen blockieren und die diesbezüg-
 
 liche Zuweisung zu einem Namenserver aufheben:
+a.
 
+39
 40
 41
 42
@@ -904,17 +906,11 @@ liche Zuweisung zu einem Namenserver aufheben:
 
 14
 
-a.
-
 wenn der begründete Verdacht besteht, dass dieser Domain-Name benutzt
 wird:
 1. um mit unrechtmässigen Methoden an schützenswerte Daten zu gelangen, oder
 2. um schädliche Software zu verbreiten, und
-
-b.
-
-wenn eine in der Bekämpfung der Cyberkriminalität vom BAKOM anerkannte Stelle die Blockierung beantragt hat.
-
+Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5845).
 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
@@ -926,7 +922,11 @@ Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Adressierungselemente im Fernmeldebereich
 
+b.
+
 784.104
+
+wenn eine in der Bekämpfung der Cyberkriminalität vom BAKOM anerkannte Stelle die Blockierung beantragt hat.
 
 2 Wenn die Bedingungen gemäss Absatz 1 Buchstabe a erfüllt sind, aber der Antrag
 
@@ -981,21 +981,19 @@ rensvorschriften und die Ernennung der Mitglieder, die den Streit entscheiden,
 bedürfen der Genehmigung des BAKOM. Dieses hört zuvor das Eidgenössische
 Institut für Geistiges Eigentum und das Bundesamt für Justiz an.
 4 Die Klage bei einem Zivilrichter bleibt vorbehalten.
+
+15
+
+784.104
+
+Fernmeldeverkehr
+
 5 Die
 
 Registerbetreiberin kann die vom Streitbeilegungsdienst getroffenen Entscheide veröffentlichen oder veröffentlichen lassen. Die Veröffentlichung kann über
 ein Abrufverfahren erfolgen.44
 
-44
-
-Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
-
-15
-
-784.104
 Art. 14h
-
-Fernmeldeverkehr
 
 Öffentlich zugängliche Angaben
 
@@ -1038,9 +1036,8 @@ Art. 14i
 Das BAKOM überprüft periodisch, ob das System der einzigen Registerbetreiberin
 nach den Artikeln 14ff. den gesellschaftlichen und wirtschaftlichen Bedürfnissen
 und dem Stand der Technik entspricht.
-Art. 15
-Aufgehoben
 
+44
 45
 46
 47
@@ -1048,6 +1045,7 @@ Aufgehoben
 
 16
 
+Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 691).
@@ -1059,6 +1057,9 @@ Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 Adressierungselemente im Fernmeldebereich
 
 784.104
+
+Art. 15
+Aufgehoben
 
 3. Abschnitt:49 Kurznummern für SMS- und MMS-Dienste
 Art. 15a
@@ -1118,11 +1119,6 @@ b.
 Sammlung und Aktualisierung der Daten über die Inhaberinnen und Inhaber
 der von ihnen zugeteilten Kurznummern für SMS- und MMS-Dienste;
 
-c.
-
-Sicherstellung einer effizienten Verwaltung der Kurznummern für SMS- und
-MMS-Dienste, namentlich durch die Einrichtung eines Systems für die Wiederverwendung von nicht oder nicht mehr verwendeten Nummern.
-
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5845).
@@ -1131,8 +1127,12 @@ In Kraft seit 1. Okt. 2005.
 17
 
 784.104
+c.
 
 Fernmeldeverkehr
+
+Sicherstellung einer effizienten Verwaltung der Kurznummern für SMS- und
+MMS-Dienste, namentlich durch die Einrichtung eines Systems für die Wiederverwendung von nicht oder nicht mehr verwendeten Nummern.
 
 2 Sie definieren die Kurznummernbereiche, die ausschliesslich der Bereitstellung
 von Diensten mit erotischen oder pornografischen Inhalten vorbehalten sind, und
@@ -1253,8 +1253,8 @@ ten.61
 60
 61
 
-Empfehlung der ITU-T. Diese Empfehlung kann bei der Internationalen Fernmeldeunion,
-Place des Nations, 1211 Genève 20, bezogen werden.
+Empfehlung der ITU-T. Sie kann bei der Internationalen Fernmeldeunion, Place des
+Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093).
 Fassung gemäss Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726).
@@ -1568,7 +1568,7 @@ Betrieb genommen, so gilt sie als widerrufen und kann vom BAKOM sofort neu
 Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève, bezogen werden.
+1211 Genève, bezogen werden; siehe auch: siehe auch: www.itu.int/rec/T-REC-E/en
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 3385).
@@ -1888,7 +1888,6 @@ Zuteilung
 der Gesuchstellerin einen Zehntel-DNIC zu, wenn
 diese einen nationalen oder regionalen paketvermittelten Datenübertragungsdienst
 anbietet und dieser Dienst nach der ITU-T-Empfehlung X.753 mit den entsprechenden internationalen Diensten verbunden ist.
-
 2 Der Antrag muss die folgenden Angaben enthalten:
 
 a.
@@ -1923,8 +1922,8 @@ sind.105
 104
 
 Fassung gemäss Ziff. I der V vom 19. Febr. 2003 (AS 2003 397).
-Empfehlung der ITU-T. Diese Empfehlung kann bei der Internationalen Fernmeldeunion,
-Place des Nations, 1211 Genève 20, bezogen werden.
+Empfehlung der ITU-T. Sie kann bei der Internationalen Fernmeldeunion, Place des
+Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 105 Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
 
 28
@@ -2063,11 +2062,11 @@ für die Zuteilung zuständige internationale Stelle weiter.
 30
 
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
+1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation,
 1, rue de Varembé, 1211 Genève 20, bezogen werden.
-Diese Norm kann bei der Schweizerischen Normenvereinigung, Mühlebachstrasse 54,
-8008 Zürich, bezogen werden.
+Die Texte dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
+für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 1211 Genève 20, bezogen werden.
 Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation,
@@ -2143,19 +2142,19 @@ Eingangs und solange für die Schweiz zugeteilte ISPC vorhanden sind.
 Fassung gemäss Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726).
 Fassung gemäss Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726).
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
+1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 Diese Norm kann beim Zentralsekretariat der Internationalen Normierungsorganisation,
 1, rue de Varembé, 1211 Genève 20, bezogen werden.
 Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
+1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 378).
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 378).
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691).
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
+1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 
 31
 
@@ -2224,11 +2223,11 @@ Interlock Codes vorhanden sind.
 32
 
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
+1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 Fassung gemäss Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 378).
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
+1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5845).
 Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 4775).
@@ -2236,7 +2235,7 @@ Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4775).
 Eingefügt durch Ziff. I der V vom 14. Dez. 1998, in Kraft seit 1. Febr. 1999
 (AS 1999 378).
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
+1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 
 Adressierungselemente im Fernmeldebereich
 
@@ -2252,17 +2251,25 @@ Mobile Network Code nach der ETS-Norm 300 392-1 des ETSI133 zu.
 2 Es bearbeitet die Gesuche für die Zuteilung eines T-MNC in der Reihenfolge ihres
 
 Eingangs und solange für die Schweiz zugeteilte T-MNC vorhanden sind.
+Art. 47c134
+
+Zuteilung von Rufzeichen für die Übertragung von Daten
+auf den Frequenzen des Jedermannsfunks
+
+Auf Antrag teilt das BAKOM ein Rufzeichen nach Anhang 42 des Radioreglements
+vom 17. November 1995135 für die Übertragung von Daten auf den Frequenzen des
+Jedermannsfunks zu, wie es das Datenfunk-Protokoll (Packet Radio) verlangt.
 Art. 48
 
 Zuteilung eines Hersteller-Codes
 
 Auf Antrag teilt das BAKOM einen Hersteller-Code nach der ITU-T-Empfehlung
-T.35134 zu.
-Art. 49135
+T.35136 zu.
+Art. 49137
 
 Zuteilung eines Unternehmer-Codes
 
-1 Wer einen Unternehmer-Code nach der ITU-T Empfehlung M.1400136 benutzen
+1 Wer einen Unternehmer-Code nach der ITU-T Empfehlung M.1400138 benutzen
 
 will, muss diesen beim BAKOM beantragen.
 2 Erfüllt das Gesuch die erforderlichen Bedingungen, leitet es das BAKOM an die
@@ -2285,24 +2292,25 @@ teilten Kommunikationsparameter nicht mehr benutzt.
 
 Zuteilung ausschlaggebend waren.
 
-5. Kapitel: Schlussbestimmungen
-1. Abschnitt: Vollzug
-Art. 52
-1 Das BAKOM erlässt die notwendigen administrativen und technischen Vorschrif-
-
-ten und bestimmt, welche Version der in dieser Verordnung zitierten internationalen
-Normen und Empfehlungen für die Schweiz gilt.
 132
 133
+134
+135
+136
+137
+138
 
 Eingefügt durch Ziff. I der V vom 31. Okt. 2001 (AS 2001 2726).
 Diese Norm kann beim Europäischen Institut für Telekommunikationsnormen,
 650, route des Lucioles, 06921 Sophia Antipolis, Frankreich, bezogen werden.
-134 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève 20, bezogen werden.
-135 Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
-136 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
-1211 Genève, bezogen werden.
+Eingefügt durch Ziff. 1 der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6581).
+SR 0.784.403.1
+Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
+1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
+Fassung gemäss Ziff. I der V vom 5. April 2000 (AS 2000 1093).
+Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
+1211 Genève, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
 
 33
 
@@ -2310,20 +2318,27 @@ Diese Norm kann beim Europäischen Institut für Telekommunikationsnormen,
 
 Fernmeldeverkehr
 
+5. Kapitel: Schlussbestimmungen
+1. Abschnitt: Vollzug
+Art. 52
+1 Das BAKOM erlässt die notwendigen administrativen und technischen Vorschrif-
+
+ten und bestimmt, welche Version der in dieser Verordnung zitierten internationalen
+Normen und Empfehlungen für die Schweiz gilt.
 2 Es kann internationale Vereinbarungen technischen und administrativen Inhalts,
 
 die in den Anwendungsbereich dieser Verordnung fallen, abschliessen.
-3 …137
+3 …139
 
 2. Abschnitt: Übergangsbestimmungen
-Art. 53138
+Art. 53140
 
 Anpassung der allgemeinen Bedingungen der Registerbetreiberin
 für die der Domain «.ch» untergeordneten Domain-Namen
 
 Die Registerbetreiberin passt die allgemeinen Bedingungen ihres Dienstleistungsangebots an und legt sie dem BAKOM innert drei Monaten nach Inkrafttreten von
 Artikel 14f Absatz 3bis und Artikel 14fbis zur Genehmigung vor (Art. 14c Abs. 2).
-Art. 54139
+Art. 54141
 
 Kurznummern
 
@@ -2334,41 +2349,40 @@ Wird innerhalb eines Kalenderjahres die Zahl von 500 000 Anrufen nicht erreicht,
 wird die betreffende Nummer innert Jahresfrist endgültig ausser Betrieb gesetzt. Die
 Nummern dürfen weder übernommen noch auf andere Inhaberinnen übertragen
 werden.
-Art. 54a140
-Art. 55 und 56 141
-Art. 56a 142
-Art. 56b und 56c 143
+Art. 54a142
+Art. 55 und 56 143
 
-137
-138
 139
 140
-141
-142
-143
+
+Aufgehoben durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5845).
+141 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5845).
+142 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Aufgehoben durch
+Ziff. I der V vom 9. März 2007 (AS 2007 1039).
+143 Aufgehoben durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 
 34
-
-Aufgehoben durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5845).
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5845).
-Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Aufgehoben durch
-Ziff. I der V vom 9. März 2007 (AS 2007 1039).
-Aufgehoben durch Ziff. I der V vom 9. März 2007 (AS 2007 1039).
-Eingefügt durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 273). Aufgehoben durch
-Ziff. I der V vom 9. März 2007 (AS 2007 1039).
-Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Aufgehoben durch
-Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 
 Adressierungselemente im Fernmeldebereich
 
 784.104
 
+Art. 56a 144
+Art. 56b und 56c 145
+
 3. Abschnitt: Inkrafttreten
 Art. 57
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+
+144
+
+Eingefügt durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 273). Aufgehoben durch
+Ziff. I der V vom 9. März 2007 (AS 2007 1039).
+145 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Aufgehoben durch
+Ziff. I der V vom 9. März 2007 (AS 2007 1039).
 
 35
 
@@ -2376,7 +2390,7 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 Fernmeldeverkehr
 
-Anhang144
+Anhang146
 (Art. 1)
 
 Begriffe und Abkürzungen
@@ -2399,7 +2413,7 @@ mit einer IP-Adresse die Identifikation einer insbesondere aus Netzrechnern oder
 -servern bestehenden Internet-Domain sowie der Benutzerrechner, die an den Verbindungen in diesem Netz beteiligt sind, ermöglicht.
 DSA (Directory System Agent)
 
-144
+146
 
 36
 
