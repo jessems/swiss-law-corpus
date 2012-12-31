@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "833.311"
 title: "Verordnung über die berufliche Vorsorge"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/3296/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/3298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1006"
 format: "pdf"
 ---
@@ -13,147 +13,57 @@ format: "pdf"
 
 Verordnung
 über die berufliche Vorsorge
-Vom 19. Dezember 1983 (Stand 1. Januar 2012)
+Vom 19. Dezember 1983 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf Art. 97 Abs. 2 des Bundesgesetzes über die berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982 1), § 38 des Ein–
-führungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März
+gestützt auf Art. 97 Abs. 2 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982 1), § 38 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. März
 1911 2) und auf das Dekret über die durch den Staat zu beziehenden Gebühren vom
-23. November 1977 3), 4)
+23. November 1977 3), *
 beschliesst:
-§ 1 4)
-1
+§ 1*
 Die Aufsicht über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen
 (Art. 61 Abs. 1 BVG, Art. 89bis Abs. 6 ZGB) der kantonalen Aufsicht unterliegen,
-wird durch die BVG- und Stiftungsaufsicht Aargau (BVSA) ausgeübt. 5)
+wird durch die BVG- und Stiftungsaufsicht Aargau (BVSA) ausgeübt. *
+1
+
 § 2
 1
-… 6)
+…*
 2
-Die BVSA erfüllt die der kantonalen Aufsichtsbehörde im BVG und seinen Ausführungsbestimmungen sowie im ZGB übertragenen Aufgaben und führt das kant–
-onale Register für die berufliche Vorsorge. 5)
-
-1)
-2)
-3)
-4)
-
-5)
-6)
-
-SR 831.40
-SAR 210.100
-SAR 661.110
-Fassung gemäss Verordnung vom 25. September 2002, in Kraft seit 1. Januar 2003
-(AGS 2002 S. 425).
-Fassung vom 29. Juni 2011, in Kraft seit 1. Januar 2012 (AGS 2011/4-5)
-Aufgehoben am 29. Juni 2011, in Kraft seit 1. Januar 2012 (AGS 2011/4-5)
-
-AGS Bd. 11 S. 127
-
-1
-
-833.311
+Die BVSA erfüllt die der kantonalen Aufsichtsbehörde im BVG und seinen Ausführungsbestimmungen sowie im ZGB übertragenen Aufgaben und führt das kantonale Register für die berufliche Vorsorge. *
 § 3
 1
 Die Vorsorgeeinrichtungen haben der kantonalen Aufsichtsbehörde spätestens
 sechs Monate nach Abschluss des Geschäftsjahres unaufgefordert den jährlichen
 Bericht mit den notwendigen Unterlagen zur Kontrolle einzureichen.
-2
-Die BVSA kann für die Berichterstattung die Verwendung bestimmter Formulare
-vorschreiben. 1)
-§ 4
-1
-Die BVSA erhebt für ihre Tätigkeit nach Massgabe des Aufwandes folgende
-Gebühren: 1)
-a) 2) eine jährliche Grundgebühr für die Ausübung der Aufsicht bei einem Brutto–
-vermögen (ohne Rückkaufswerte von Versicherungen)
-1.
-bis Fr. 100'000.–
-Fr. 200.– bis Fr. 300.–
-2.
-bis Fr. 500'000.–
-Fr. 300.– bis Fr. 600.–
-3.
-bis Fr. 1'000'000.–
-Fr. 400.– bis Fr. 800.–
-4.
-bis Fr. 5'000'000.–
-Fr. 500.– bis Fr. 1'000.–
-5.
-bis Fr. 10'000'000.–
-Fr. 750.– bis Fr. 1'500.–
-6.
-bis Fr. 15'000'000.–
-Fr. 1'000.– bis Fr. 2'000.–
-7.
-über Fr. 15'000'000.–
-Fr. 1'200.– bis Fr. 2'400.–
-abis) 2) sowie einen Zuschlag für Jahresprämien aus Versicherungsverhältnissen,
-welche die Einrichtung in eigenem Namen zu Gunsten ihrer Destinatärinnen
-und Destinatäre eingegangen ist,
-1.
-bis Fr. 50'000.–
-Fr. 200.–
-2.
-bis Fr. 100'000.–
-Fr. 300.–
-3.
-über Fr. 100'000.–
-Fr. 400.–
-b) 2) Übernahme der Aufsicht
-Fr. 50.– bis Fr. 300.–
-c) 2) Registrierung
-Fr. 200.– bis Fr. 2'000.–
-d)
-Änderung oder Löschung eines Registereintrages
-Fr. 200.–
-e)
-Abgabe eines Registerauszuges
-Fr. 20.–
-f)
-Genehmigung des Schlussberichtes
-Fr. 200.– bis Fr. 2'000.–
-g)
-Aufhebung einer Vorsorgeeinrichtung
-Fr. 200.– bis Fr. 2'000.–
-h) 2) Aufwendungen für nicht angeschlossene
-Arbeitgeberinnen und Arbeitgeber
-Fr. 50.– bis Fr. 250.–
-i)
-Urkundenänderung
-Fr. 50.– bis Fr. 500.–
-k)
-Anordnung von Massnahmen zur Behebung von
-Mängeln
-Fr. 200.– bis Fr. 2'000.–
 
 1)
 2)
+3)
 
-2
+SR 831.40
+SAR 210.100
+SAR 661.110
 
-Fassung vom 29. Juni 2011, in Kraft seit 1. Januar 2012 (AGS 2011/4-5)
-Fassung gemäss Verordnung vom 14. Juli 1999, in Kraft seit 1. September 1999 (AGS 1999
-S. 175).
+* Änderungstabellen am Schluss des Erlasses
+AGS Bd. 11 S. 127
+
+1
 
 833.311
-l) 1) Zulassung von Firmen und Personen als Kontrollstellen
-und Expertinnen und Experten gemäss Art. 33 lit. d
-BVV 2 2)
-Fr. 500.–
-1)
-Fr. 50.– bis Fr. 300.–
-m) Reglementsprüfung
-n) 1) Wechsel zu einer anderen Aufsichtsbehörde
-Fr. 50.– bis Fr. 300.–
-Fr. 200.– bis Fr. 2'000.–
-o) 1) Mitwirkung bei Gesamt- oder Teilliquidationen
+2
+
+Die BVSA kann für die Berichterstattung die Verwendung bestimmter Formulare
+vorschreiben. *
+§ 4*
+
+…
+
 § 5
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt am
 1. Januar 1984 in Kraft; § 3 tritt am 1. Januar 1985 in Kraft.
+
+1
 
 Aarau, den 19. Dezember 1983
 
@@ -163,12 +73,234 @@ SCHMID
 Staatsschreiber
 SIEBER
 
-1)
+2
 
-2)
+833.311
 
-Eingefügt durch Verordnung vom 14. Juli 1999, in Kraft seit 1. September 1999 (AGS 1999
-S. 175).
-SR 831.441.1
+Änderungstabelle - Nach Beschluss
+Beschluss
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+25.09.2002
+25.09.2002
+10.08.2005
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+29.06.2011
+27.06.2012
+
+Inkrafttreten
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.01.2003
+01.01.2003
+01.09.2005
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+
+Element
+§ 3 Abs. 2
+§ 4 Abs. 1
+§ 4 Abs. 1, lit. a)
+§ 4 Abs. 1, lit. abis)
+§ 4 Abs. 1, lit. b)
+§ 4 Abs. 1, lit. c)
+§ 4 Abs. 1, lit. h)
+§ 4 Abs. 1, lit. l)
+§ 4 Abs. 1, lit. m)
+§ 4 Abs. 1, lit. n)
+§ 4 Abs. 1, lit. o)
+Ingress
+§1
+§ 2 Abs. 1
+§ 1 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 2
+§ 4 Abs. 1
+§4
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+
+AGS Fundstelle
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 2002 S. 425
+AGS 2002 S. 425
+AGS 2005 S. 444
+AGS 2011/4-5
+AGS 2011/4-5
+AGS 2011/4-5
+AGS 2011/4-5
+AGS 2011/4-5
+AGS 2012/5-8
 
 3
+
+833.311
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+§1
+§ 1 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 2
+§ 3 Abs. 2
+§4
+§ 4 Abs. 1
+§ 4 Abs. 1
+§ 4 Abs. 1, lit. a)
+§ 4 Abs. 1, lit. abis)
+§ 4 Abs. 1, lit. b)
+§ 4 Abs. 1, lit. c)
+§ 4 Abs. 1, lit. h)
+§ 4 Abs. 1, lit. l)
+§ 4 Abs. 1, lit. m)
+§ 4 Abs. 1, lit. n)
+§ 4 Abs. 1, lit. o)
+
+4
+
+Beschluss
+25.09.2002
+25.09.2002
+29.06.2011
+10.08.2005
+29.06.2011
+29.06.2011
+14.07.1999
+29.06.2011
+27.06.2012
+14.07.1999
+29.06.2011
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+14.07.1999
+
+Inkrafttreten
+01.01.2003
+01.01.2003
+01.01.2012
+01.09.2005
+01.01.2012
+01.01.2012
+01.09.1999
+01.01.2012
+01.01.2013
+01.09.1999
+01.01.2012
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+01.09.1999
+
+Änderung
+geändert
+totalrevidiert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2002 S. 425
+AGS 2002 S. 425
+AGS 2011/4-5
+AGS 2005 S. 444
+AGS 2011/4-5
+AGS 2011/4-5
+AGS 1999 S. 175
+AGS 2011/4-5
+AGS 2012/5-8
+AGS 1999 S. 175
+AGS 2011/4-5
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
+AGS 1999 S. 175
