@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Loi d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48579/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/48581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -479,37 +479,56 @@ pénal suisse8) :
 
 1.
 
-article 36, alinéas 1 et 5 : Conversion d'une peine pécuniaire en une peine
-privative de liberté;
-2. article 36, alinéa 5 : Notification d’un avertissement comminatoire de
+article 36, alinéas 1 et 5 : Conversion d'une peine pécuniaire en une
+peine privative de liberté;
+2.
+article 36, alinéa 5 : Notification d’un avertissement comminatoire de
 conversion en une peine privative de liberté;
-3. article 38 : Fixation d'un délai pour l'accomplissement d'un travail d’intérêt
-général;
-4. article 39, alinéa 1 : Fixation de conditions et de charges en vue de
+3.
+article 38 : Fixation d'un délai pour l'accomplissement d'un travail
+d’intérêt général;
+4.
+article 39, alinéa 1 : Fixation de conditions et de charges en vue de
 l'accomplissement d'un travail d'intérêt général et notification d’un
 avertissement comminatoire de conversion d’un travail d’intérêt général
 en une peine pécuniaire ou en une peine privative de liberté;
-5. article 59, alinéa 4 : Requête de prolongation de la mesure;
-6. article 60, alinéa 4 : Requête de prolongation de la mesure;
-7. article 62, alinéa 4 : Requête de prolongation du délai d'épreuve;
-8. article 62a, alinéa 3 : Requête de réintégration;
-9. article 62c, alinéa 4 : Requête d'internement;
-10. article 62c, alinéa 5 : Avis aux autorités de tutelle;
-11. article 63, alinéa 4 : Requête de prolongation du traitement ambulatoire;
-12. article 64a, alinéa 2 : Requête de prolongation du délai d'épreuve;
-13. article 64a, alinéa 3 : Requête de réintégration;
-14. article 64b, alinéa 1, lettre b : Requête de traitement thérapeutique
+5.
+article 59, alinéa 4 : Requête de prolongation de la mesure;
+6.
+article 60, alinéa 4 : Requête de prolongation de la mesure;
+7.
+article 62, alinéa 4 : Requête de prolongation du délai d'épreuve;
+8.
+article 62a, alinéa 3 : Requête de réintégration;
+9.
+article 62c, alinéa 4 : Requête d'internement;
+10.16) article 62c, alinéa 5 : Avis à l'autorité de protection de l'enfant et de
+l'adulte;
+11.
+article 63, alinéa 4 : Requête de prolongation du traitement
+ambulatoire;
+12.
+article 64a, alinéa 2 : Requête de prolongation du délai d'épreuve;
+13.
+article 64a, alinéa 3 : Requête de réintégration;
+14.
+article 64b, alinéa 1, lettre b : Requête de traitement thérapeutique
 institutionnel;
-15. article 87, alinéa 3 : Requête de prolongation de l'assistance de probation
-et des règles de conduite, requête de nouvelles règles de conduite;
-16. article 106, alinéa 5 : Conversion de l’amende en une peine privative de
-liberté de substitution;
-17. article 107, alinéa 3 : Notification d’un avertissement comminatoire de
-conversion d’un travail d’intérêt général en une amende.
-
+15.
+article 87, alinéa 3 : Requête de prolongation de l'assistance de
+probation et des règles de conduite, requête de nouvelles règles de
+conduite;
+16.
+article 106, alinéa 5 : Conversion de l’amende en une peine privative
+de liberté de substitution;
 8
 
 321.1
+17.
+
+article 107, alinéa 3 : Notification d’un avertissement comminatoire de
+conversion d’un travail d’intérêt général en une amende.
+
 5
 
 Le Service juridique est le service cantonal de coordination pour le
@@ -1107,6 +1126,10 @@ RSJU 186.1
 RSJU 831.10
 15) er
 1 janvier 2011
+16)
+Nouvelle teneur selon le ch. XIIl de la loi du 23 mai 2012 portant modification des actes
+législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
+l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 2)
 
 19
