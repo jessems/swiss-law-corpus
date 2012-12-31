@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Legge federale dell' 11 dicembre 2009 sulla promozione della cultura (Legge sulla promozione della cultura, LPCu)"
 short: "LPCu"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione della cultura
 442.1
 
 (Legge sulla promozione della cultura, LPCu)
-dell’11 dicembre 2009 (Stato 1° gennaio 2012)
+dell’11 dicembre 2009 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 69 capoverso 2 e 70 capoverso 3 della Costituzione federale1;
@@ -232,7 +232,7 @@ RS 171.10).
 Promozione della cultura
 
 Sezione 2: Misure promozionali e di sostegno
-Art. 9
+Art. 912
 
 Sicurezza sociale degli operatori culturali
 
@@ -245,7 +245,7 @@ alla cassa pensioni dell’operatore culturale che riceve l’aiuto finanziario;
 
 b.
 
-a un’altra forma previdenziale dello stesso ai sensi dell’articolo 82 capoverso 2 della legge federale del 25 giugno 198212 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
+a un’altra forma previdenziale dello stesso ai sensi dell’articolo 82 capoverso 2 della legge federale del 25 giugno 198213 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 2 Il Consiglio federale stabilisce la percentuale di cui al capoverso 1.
 
@@ -280,6 +280,7 @@ Premi, riconoscimenti e acquisti
 La Confederazione può:
 
 12
+13
 
 4
 
@@ -295,6 +296,7 @@ c.
 
 acquistare opere d’arte.
 
+In vigore dal 1° gen. 2013.
 RS 831.40
 
 442.1
@@ -346,7 +348,7 @@ culturali particolari che essa fornisce in quanto sede dell’Assemblea federale
 Consiglio federale.
 Art. 19
 
-Promozione della mediazione artistica13
+Promozione della mediazione artistica14
 
 La Confederazione può prendere misure affinché un’opera o una produzione artistica sia resa più accessibile al pubblico.
 Art. 20
@@ -355,7 +357,7 @@ Creazione artistica
 
 La Confederazione promuove la creazione artistica, segnatamente mediante:
 
-13
+14
 
 a.
 
@@ -412,7 +414,7 @@ Misure di sostegno
 1 Le misure di cui agli articoli 10, 12, 13, 14, 15, 16 capoversi 1 e 2 lettera a, 17 e 18
 
 nonché le misure di mediazione a esse direttamente connesse sono di competenza
-dell’Ufficio federale della cultura.14
+dell’Ufficio federale della cultura.15
 2 Le misure di cui agli articoli 11, 16 capoverso 2 lettera b, 19, 20 e 21 sono di com-
 
 petenza della Fondazione Pro Helvetia (art. 31–45).
@@ -434,7 +436,7 @@ Aiuti finanziari e altre forme di sostegno
 buti a fondo perso, garanzie di deficit, contributi in conto interessi, fideiussioni,
 prestazioni in natura o mutui rimborsabili condizionatamente.
 
-14
+15
 
 6
 
@@ -451,7 +453,7 @@ zioni, nonché mediante l’assunzione di patronati o mediante altre prestazioni
 finanziarie.
 3 Gli aiuti finanziari possono essere accordati anche mediante un contratto di presta-
 
-zioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 199015 sui
+zioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 199016 sui
 sussidi.
 Art. 26
 
@@ -490,7 +492,7 @@ limiti di spesa per i settori della promozione disciplinati in leggi speciali;
 c.
 
 un credito quadro secondo l’articolo 16a della legge federale del 1° luglio
-196616 sulla protezione della natura e del paesaggio per il settore della protezione del paesaggio e della conservazione dei monumenti storici.
+196617 sulla protezione della natura e del paesaggio per il settore della protezione del paesaggio e della conservazione dei monumenti storici.
 
 Art. 28
 
@@ -503,8 +505,8 @@ tura di cui agli articoli 10, 12, 13, 14, 15, 16 capoversi 1 e 2 lettera a, 17 e
 
 criteri determinanti per la promozione.
 
-15
 16
+17
 
 RS 616.1
 RS 451
@@ -643,12 +645,12 @@ i.
 
 emana il regolamento interno e l’ordinanza sui sussidi della Fondazione.
 
-6 L’articolo 6a della legge del 24 marzo 200017 sul personale federale (LPers) si
+6 L’articolo 6a della legge del 24 marzo 200018 sul personale federale (LPers) si
 
 applica per analogia agli onorari e alle altre condizioni contrattuali convenute con i
 membri del consiglio di fondazione.
 
-17
+18
 
 RS 172.220.1
 
@@ -694,7 +696,7 @@ Ufficio di revisione
 2 Il mandato, lo statuto, le qualifiche, l’indipendenza, la durata del mandato e il ren-
 
 diconto dell’ufficio di revisione sono retti per analogia dagli articoli 727–731a del
-Codice delle obbligazioni18, fatto salvo il capoverso 3.
+Codice delle obbligazioni19, fatto salvo il capoverso 3.
 3 L’ufficio di revisione rende conto del risultato della sua verifica al consiglio di
 
 fondazione e al Consiglio federale.
@@ -715,7 +717,7 @@ entità e i programmi di una certa importanza propri alla Fondazione.
 
 regolamento interno della Fondazione.
 
-18
+19
 
 10
 
@@ -743,7 +745,7 @@ Personale
 contratti di diritto privato.
 2 La Fondazione tiene conto, nella sua politica del personale, degli articoli 4 e 5
 
-LPers19.
+LPers20.
 3 L’articolo 6a LPers si applica per analogia allo stipendio e alle altre condizioni
 contrattuali convenute con il direttore e con gli altri membri della direzione.
 4 La rimunerazione, le prestazioni accessorie e le altre condizioni contrattuali sono
@@ -779,7 +781,7 @@ dizioni di mercato per garantirle la solvibilità necessaria all’adempimento d
 
 e la Fondazione.
 
-19
+20
 
 RS 172.220.1
 
@@ -872,12 +874,14 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 201220
-Art. 9: entra in vigore ulteriormente
+Data dell’entrata in vigore: 1° gennaio 201221
+Art. 9: 1° gennaio 201322
 
-20
+21
+22
 
 DCF del 20 dic. 2011
+DCF del 7 nov. 2012 (RU 2012 6077).
 
 13
 
@@ -893,49 +897,49 @@ I
 Sono abrogati:
 1.
 
-la legge federale del 19 dicembre 200321 sull’erogazione di aiuti finanziari
+la legge federale del 19 dicembre 200323 sull’erogazione di aiuti finanziari
 alla Fondazione Bibliomedia;
 
 2.
 
-la legge federale del 20 marzo 200822 sull’erogazione di aiuti finanziari al
+la legge federale del 20 marzo 200824 sull’erogazione di aiuti finanziari al
 Museo svizzero dei trasporti;
 
 3.
 
-la legge federale del 16 dicembre 200523 sull’erogazione di aiuti finanziari
+la legge federale del 16 dicembre 200525 sull’erogazione di aiuti finanziari
 all’Associazione Memoriav;
 
 4.
 
-la risoluzione federale del 22 dicembre 188724 per il promovimento e l’incoraggiamento delle arti nella Svizzera;
+la risoluzione federale del 22 dicembre 188726 per il promovimento e l’incoraggiamento delle arti nella Svizzera;
 
 5.
 
-il decreto federale del 18 dicembre 191725 sull’incoraggiamento e l’incremento dell’arte applicata (arte decorativa e industriale);
+il decreto federale del 18 dicembre 191727 sull’incoraggiamento e l’incremento dell’arte applicata (arte decorativa e industriale);
 
 6.
 
-la legge federale del 17 dicembre 196526 concernente la Fondazione «Pro
+la legge federale del 17 dicembre 196528 concernente la Fondazione «Pro
 Helvetia»;
 
 7.
 
-la legge federale del 7 ottobre 199427 concernente la Fondazione «Un futuro
+la legge federale del 7 ottobre 199429 concernente la Fondazione «Un futuro
 per i nomadi svizzeri».
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-...28
+…30
 
-21
-22
 23
 24
 25
 26
 27
 28
+29
+30
 
 14
 
