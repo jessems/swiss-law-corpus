@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "161"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/126674/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/126677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22647"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ im betreffenden Gemeinwesen politischen Wohnsitz hat,
 von der Ausübung der politischen Rechte auf Bundesebene nicht
 ausgeschlossen ist.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -150,7 +150,7 @@ welche Aufgaben des Regierungsrates durch die Direktion wahrgenommen werden.
 § 13.18 Bei der Wahl des Kantonsrates unterstützen die Kreiswahl- Kreiswahlvorsteherschaft
 vorsteherschaften die wahlleitende Behörde.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 3
 
@@ -245,7 +245,7 @@ e. die erforderlichen statistischen Auswertungen vornimmt.
 Verfügung gestellt. Sie sind verpflichtet, es bei allen Urnenwahlen und
 -abstimmungen auf der Ebene des Kantons und der Bezirke zu verwenden.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 5
 
@@ -324,7 +324,7 @@ d. die Leiterin oder den Leiter der Finanzkontrolle gegenüber jedem
 Amt und jeder andern Anstellung auf der Ebene des Kantons oder
 eines Bezirks.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 7
 
@@ -412,7 +412,7 @@ mit der Konstituierung des neu gewählten Organs, bei Organen mit
 einem Mitglied mit dem Amtsantritt.
 3 Die Amtsdauer endet mit dem Beginn der Amtsdauer des erneuerten Organs.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 9
 
@@ -516,7 +516,7 @@ Gemeindeversammlung vorsieht:
 2. Gesundheitsbehörde (Mitglieder),
 3. Gemeindeammänner und Betreibungsbeamte,
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 11
 
@@ -525,11 +525,10 @@ Gemeindeversammlung vorsieht:
 Gesetz über die politischen Rechte (GPR)
 
 c. durch die Gemeindeversammlung, sofern die Gemeindeordnung
-keine Urnenwahl vorsieht:
-1. Vormundschaftsbehörde (Mitglieder),
-2. übrige Kommissionen mit selbstständigen Verwaltungsbefugnissen (Mitglieder),
-3. Wahlbüro (Mitglieder),
-4.25 die von den Stimmberechtigten zu wählenden Mitglieder der
+keine Urnenwahl vorsieht:29
+1. übrige Kommissionen mit selbstständigen Verwaltungsbefugnissen (Mitglieder),
+2. Wahlbüro (Mitglieder),
+3.25 die von den Stimmberechtigten zu wählenden Mitglieder der
 Organe eines Zweckverbandes, vorbehältlich abweichender
 Bestimmungen des Zweckverbandes.
 2 Für folgende Organe kann die Gemeindeordnung die Wahl oder
@@ -565,17 +564,20 @@ Wahlkreise
 § 43. 1 Die Mitglieder der Organe werden im Gebiet des Gemeinwesens gewählt, für das sie zuständig sind. Vorbehalten bleiben abweichende Wahlkreiseinteilungen für die Wahl des Kantonsrates.18
 2 Gemeinden mit Grossem Gemeinderat können in ihrer Gemeindeordnung das Gemeindegebiet in mehrere Wahlkreise aufteilen.
 
+Zeitpunkt
+der Wahlen
+a. Erneuerungswahl
+
+§ 44. 1 Im Jahr, in dem die Amtsdauer abläuft, findet für das
+gesamte Organ eine Erneuerungswahl statt.
+2 Der erste Wahlgang findet zwischen Januar und April, bei kommunalen Organen zwischen Januar und Juni statt.21
+
 12
 
 Gesetz über die politischen Rechte (GPR)
 
 161
 
-§ 44. 1 Im Jahr, in dem die Amtsdauer abläuft, findet für das Zeitpunkt
-der Wahlen
-gesamte Organ eine Erneuerungswahl statt.
-2 Der erste Wahlgang findet zwischen Januar und April, bei kom- a. Erneuerungswahl
-munalen Organen zwischen Januar und Juni statt.21
 § 45. 1 Tritt während der Amtsdauer eine Vakanz ein, wird eine b. Ersatzwahlen
 Ersatzwahl durchgeführt.
 2 Bei Organen mit mehreren Mitgliedern findet keine Ersatzwahl
@@ -606,20 +608,18 @@ lichung eine Frist von 40 Tagen an, innert welcher Wahlvorschläge bei a. Einrei
 ihr eingereicht werden können.
 2 Die Gemeindeordnung kann für kommunale Wahlen eine kürzere Frist vorsehen.
 3 Die Wahlvorschläge können eingesehen werden.
+§ 50. 1 Auf einem Wahlvorschlag dürfen höchstens so viele wähl- b. Inhalt
+bare Personen genannt sein, als Stellen zu besetzen sind.
+2 Jede Person darf höchstens auf einem der Wahlvorschläge und
+dort höchstens einmal genannt sein.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 13
 
 161
 
 Gesetz über die politischen Rechte (GPR)
-
-b. Inhalt
-
-§ 50. 1 Auf einem Wahlvorschlag dürfen höchstens so viele wählbare Personen genannt sein, als Stellen zu besetzen sind.
-2 Jede Person darf höchstens auf einem der Wahlvorschläge und
-dort höchstens einmal genannt sein.
 
 c. Unterzeichnung und
 Vertretung
@@ -700,7 +700,7 @@ einen Sonntag zwischen dem Weihnachts- und dem Berchtoldstag.
 2 Die Wahl- und Abstimmungstage werden, soweit möglich, mit
 jenen des Bundes zusammengelegt.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 15
 
@@ -786,7 +786,7 @@ Abstimmungsempfehlung des Parlaments und die Abstimmungsempfehlung des Exekutivo
 2 In Gemeinden ohne Grossen Gemeinderat werden neben den
 Angaben gemäss Abs. 1 lit. a und c die wesentlichen Vor- und Nachteile der Vorlage sowie die Anträge des Gemeinderates und der Rechnungsprüfungskommission in den Beleuchtenden Bericht aufgenommen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 17
 
@@ -881,7 +881,7 @@ d.21 unter den massgebenden Stimmen bei Abstimmungen:
 e. unter den massgebenden Stimmen bei Wahlen: die Zahl der Stimmen, die jede kandidierende Person erhalten hat.
 21
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 19
 
@@ -972,7 +972,7 @@ Protokoll festgehalten, das von der Präsidentin oder dem Präsidenten
 und von der Sekretärin oder dem Sekretär der wahlleitenden Behörde
 unterzeichnet wird.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 21
 
@@ -1083,7 +1083,7 @@ kreise und dort höchstens zweimal genannt sein.
 a. Inhalt
 2 Die vorgeschlagene Person muss schriftlich bestätigen, die Kandidatur anzunehmen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 23
 
@@ -1175,7 +1175,7 @@ kandidierende Person erhalten hat (Kandidatenstimmen), und die
 Zahl der Zusatzstimmen jeder Liste,
 c. die Summe der Kandidaten- und Zusatzstimmen jeder Liste (Parteistimmen).
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 25
 
@@ -1275,7 +1275,7 @@ ihrer Vereidigung.
 sind die Wahlvorschläge bis spätestens am elften Donnerstag vor dem
 Wahltag (73. Tag) der Direktion einzureichen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 27
 
@@ -1371,7 +1371,7 @@ allen Teilen konkret formulierter Beschlussentwurf in seiner endgültigen, vollz
 3 Eine Initiative in der Form der allgemeinen Anregung umschreibt
 das Begehren, ohne den Konkretisierungsgrad gemäss Abs. 2 zu erreichen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 29
 
@@ -1459,7 +1459,7 @@ Anliegen der Initiative enthält und noch ein sinnvolles Ganzes ergibt.
 Bereinigung des Initiativtextes beschliessen, sofern die Mehrheit der
 Mitglieder des Initiativkomitees den Änderungen zustimmt.
 2 Der bereinigte Text wird dem Initiativkomitee zugestellt und veröffentlicht.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 31
 
@@ -1544,7 +1544,7 @@ und einen Gegenvorschlag, findet eine Volksabstimmung über die beiden Vorlagen 
 der Kantonsrat den Gegenvorschlag vorziehe.
 4 Der Kantonsrat beschliesst innert der in der Verordnung bezeichneten Frist.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 33
 
@@ -1637,7 +1637,7 @@ Entscheid des
 a. bei Initiativen in der Form des ausgearbeiteten Entwurfs: Zustim- Kantonsrates
 mung oder Ablehnung der Initiative,
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 35
 
@@ -1728,7 +1728,7 @@ zusammengezählt.
 3 Für die Gültigkeit eines Referendums mit Gegenvorschlag gelten
 im Übrigen die Bestimmungen über Volksinitiativen sinngemäss.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 37
 
@@ -1818,7 +1818,7 @@ h. Gesetz über die Zürcher Kantonalbank: § 14 Abs. 3.
 § 156. Mit Inkrafttreten dieses Gesetzes werden das Wahlgesetz Aufhebung bisvom 4. September 1983 und das Initiativgesetz vom 1. Juni 1969 auf- herigen Rechts
 gehoben.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 39
 
@@ -1899,6 +1899,8 @@ Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 568; ABl 2009,
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 28 Fassung gemäss G über die Unterstellung der Steuerrekurskommissionen und
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
-1. 1. 11 - 71
+29 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
+vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+1. 1. 13 - 79
 
 41
