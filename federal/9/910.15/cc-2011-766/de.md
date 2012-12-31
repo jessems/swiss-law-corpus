@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/766"
 title: "Verordnung vom 26. Oktober 2011 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (Kontrollkoordinationsverordnung, VKKL)"
 short: "VKKL"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/766/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-766-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/766/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-766-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Landwirtschaftsbetrieben
 910.15
 
 (Kontrollkoordinationsverordnung, VKKL)
-vom 26. Oktober 2011 (Stand am 1. Januar 2012)
+vom 26. Oktober 2011 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Absatz 3 des Tierschutzgesetzes vom 16. Dezember 20051,
@@ -314,7 +314,7 @@ Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
 Kontrollkoordinationsverordnung
 
-Anhang 1
+Anhang 120
 (Art. 3 Abs. 1)
 
 Maximaler Abstand zwischen den Grundkontrollen
@@ -332,7 +332,7 @@ Bereiche betreffend die Lebensmittelsicherheit und den Tierschutz
 Hygiene in der pflanzlichen
 Primärproduktion
 
-Verordnung vom 23. November 200520 4 Jahre
+Verordnung vom 23. November 200521 4 Jahre
 über die Primärproduktion
 
 Hygiene in der tierischen PrimärVerordnung vom 23. November 2005
@@ -345,37 +345,37 @@ Hygiene in der Milchproduktion
 Verordnung vom 23. November 2005
 über die Primärproduktion
 Milchprüfungsverordnung vom
-20. Oktober 201021
+20. Oktober 201022
 
 4 Jahre
 
 Tierarzneimittel
 
 Tierarzneimittelverordnung vom
-18. August 200422
+18. August 200423
 
 4 Jahre
 
 Tiergesundheit und Tierseuchen
 
 Tierseuchenverordnung vom 27. Juni
-199523
+199524
 
 4 Jahre
 
 Tierverkehr
 
 TVD-Verordnung vom 26. Oktober
-201124
+201125
 
 4 Jahre
 
 Tierschutz
 
 Tierschutzverordnung vom 23. April
-200825
+200826
 Direktzahlungsverordnung vom
-7. Dezember 199826
+7. Dezember 199827
 
 4 Jahre
 
@@ -386,7 +386,10 @@ Direktzahlungsverordnung vom
 24
 25
 26
+27
 
+Bereinigt gemäss Anhang 2 Ziff. 1 der Tierzuchtverordnung vom 31. Okt. 2012, in Kraft
+seit 1. Jan. 2013 (AS 2012 6407).
 SR 916.020
 SR 916.351.0
 SR 812.212.27
@@ -412,7 +415,7 @@ Grundkontrollen
 Gewässerschutz
 
 Gewässerschutzverordnung
-vom 28. Oktober 199827
+vom 28. Oktober 199828
 
 4 Jahre
 
@@ -438,31 +441,29 @@ vom 7. Dezember 1998
 Sömmerungsbeiträge
 
 Sömmerungsbeitragsverordnung
-vom 14. November 200728
+vom 14. November 200729
 
 12 Jahre
 
 Ackerbaubeiträge
 
 Ackerbaubeitragsverordnung
-vom 7. Dezember 199829
+vom 7. Dezember 199830
 
 4 Jahre
 
 Anbindehaltung von
 Freibergerpferden
 
-Tierzuchtverordnung vom
-14. November 200730
-
-4 Jahre
+Tierzuchtverordnung vom 31. Oktober 4 Jahre
+201231
 
 Andere Bereiche
 
-27
 28
 29
 30
+31
 
 6
 
@@ -479,9 +480,9 @@ Anhang 2
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…31
+…32
 
-31
+32
 
 Die Änderungen können unter AS 2011 5297 konsultiert werden.
 
