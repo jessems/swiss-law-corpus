@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.113"
 title: "Verordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.113/versions/1291/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.113/versions/1537/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1217"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Stiftungsaufsicht
 
-Vom 25.03.1985 (Stand 01.01.2012)
+Vom 25.03.1985 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -110,36 +110,13 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-###### § 15 Gebühren
-
-<sup>1</sup> Die Gebühr für die Ermittlung der Aufsichtsbehörde beträgt Fr. 50.– bis Fr. 300.–. \*
-
-<sup>2</sup> Die Aufsichtsbehörden erheben nach Massgabe des Aufwandes folgende Gebühren: \*
-
-- a) \* eine jährliche Grundgebühr für die Ausübung der Aufsicht, bei einem Bruttovermögen
-  -  bis Fr. 100'000.–
-  -  bis Fr. 500'000.–
-  -  bis Fr. 1'000'000.–
-  -  bis Fr. 5'000'000.–
-  -  über Fr. 5'000'000.–
-- b) Übernahme der Aufsicht
-- c) Genehmigung von Reglementsänderungen
-- d) \* …
-- e) Genehmigung der Schlussabrechnung und Ermächtigung zur Löschung im Handelsregister
-- f) Anordnung von Massnahmen zur Behebung von Mängeln
-
-<sup>3</sup> Die Änderungs- und Aufhebungsbehörden erheben folgende Gebühren: \*
-
-- a) Änderung der Stiftungsurkunde
-- b) Aufhebung einer Stiftung
-
-<sup>4</sup> Im Beschwerdeverfahren gilt das Dekret vom 14. Oktober 1969 über die Gebühren und Entschädigungen in den Verfahren gemäss Gesetz über die Verwaltungsrechtspflege[^4].
+###### § 15 \* …
 
 ###### § 16 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Mai 1985 in Kraft.
 
-<sup>2</sup> Die Verordnung über die Aufsicht über die Stiftungen vom 22. Januar 1926[^5] ist aufgehoben.
+<sup>2</sup> Die Verordnung über die Aufsicht über die Stiftungen vom 22. Januar 1926[^4] ist aufgehoben.
 
 Aarau, den 25. März 1985
 
@@ -183,6 +160,7 @@ Bd. 11 S. 482
 | 29.06.2011 | 01.01.2012 | § 1b Abs. 2 | aufgehoben | 2011/4-05 |
 | 29.06.2011 | 01.01.2012 | § 2 Abs. 3 | geändert | 2011/4-05 |
 | 29.06.2011 | 01.01.2012 | § 14 Abs. 1 | aufgehoben | 2011/4-05 |
+| 27.06.2012 | 01.01.2013 | § 15 | aufgehoben | 2012/5-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -207,6 +185,7 @@ Bd. 11 S. 482
 | § 13 Abs. 2 | 25.09.2002 | 01.01.2003 | aufgehoben | 2002 S. 405 |
 | § 14 | 25.09.2002 | 01.01.2003 | totalrevidiert | 2002 S. 405 |
 | § 14 Abs. 1 | 29.06.2011 | 01.01.2012 | aufgehoben | 2011/4-05 |
+| § 15 | 27.06.2012 | 01.01.2013 | aufgehoben | 2012/5-08 |
 | § 15 Abs. 1 | 25.09.2002 | 01.01.2003 | geändert | 2002 S. 405 |
 | § 15 Abs. 2 | 14.07.1999 | 01.09.1999 | geändert | 1999 S. 173 |
 | § 15 Abs. 2, lit. a) | 14.07.1999 | 01.09.1999 | geändert | 1999 S. 173 |
@@ -216,5 +195,4 @@ Bd. 11 S. 482
 [^1]: SR 210
 [^2]: SAR 210.100
 [^3]: SR 831.40
-[^4]: AGS Bd. 7 S. 350; heute: Dekret über die Verfahrenskosten (Verfahrenskostendekret, VKD) vom 24. November 1987, in Kraft seit 1. Januar 1988 (SAR 221.150).
-[^5]: AGS Bd. 2 S. 332
+[^4]: AGS Bd. 2 S. 332
