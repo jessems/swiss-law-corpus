@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/416"
 title: "Ordonnance du 9 juin 2006 sur l'aide à la promotion des ventes de produits agricoles (Ordonnance sur la promotion des ventes de produits agricoles, OPVA)"
 short: "OPVA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-416-20070101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/416/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-416-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’aide à la promotion des ventes de produits agricoles
 (Ordonnance sur la promotion des ventes de produits agricoles, OPVA)
-du 9 juin 2006 (Etat le 4 juillet 2006)
+du 9 juin 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 12, al. 4, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -133,8 +133,7 @@ Produits agricoles
 
 a.
 
-les denrées issues de la production végétale et de la garde d’animaux de
-rente;
+les denrées issues de la production végétale et de la garde d’animaux de rente;
 
 b.
 
@@ -219,10 +218,10 @@ Identité visuelle commune
 1 Les projets organisés à l’échelle nationale, avec des marchés cibles dans le pays et
 
 à l’étranger, ne donnent droit à une aide que si le message communiqué fait clairement référence à l’origine suisse des produits.
-2 Le Département fédéral de l’économie (DFE) définit les exigences que doivent
+2 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)3
 
-remplir les mesures de communication bénéficiant d’un soutien en ce qui concerne
-l’identité visuelle commune.
+définit les exigences que doivent remplir les mesures de communication bénéficiant
+d’un soutien en ce qui concerne l’identité visuelle commune.
 Art. 8
 
 Montant et type des aides financières
@@ -234,6 +233,12 @@ projets régionaux réalisés dans le cadre de projets organisés à l’échell
 pour d’autres sous-projets qui ne sont pas accessibles à tous les fournisseurs du
 même produit à l’échelle nationale.
 3 Les aides financières sont allouées par voie de décision.
+
+3
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 3
 
@@ -502,9 +507,9 @@ Art. 19
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 sur l’aide à la promotion des ventes de produits
-agricoles3 est abrogée.
+agricoles4 est abrogée.
 
-3
+4
 
 [RO 1998 3205, 2000 187 art. 22 al. 1 ch. 23, 2002 4311, 2003 5415]
 
@@ -522,9 +527,9 @@ Dispositions transitoires
 droit s’applique aux demandes concernant des projets organisés à
 l’échelle nationale et supra-régionale destinés à être réalisés en 2007.
 
-2 Le DFE doit édicter jusqu’à fin août 2007 au plus tard les dispositions concernant
-
+2 Le DEFR doit édicter jusqu’à fin août 2007 au plus tard les dispositions concernant
 les exigences visées à l’art. 7, al. 2.
+
 Art. 21
 
 Entrée en vigueur
