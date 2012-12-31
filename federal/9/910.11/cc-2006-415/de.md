@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Verordnung vom 16. Juni 2006 über Gebühren des Bundesamtes für Landwirtschaft (GebV-BLW)"
 short: "GebV-BLW"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120401-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.11
 
 (GebV-BLW)
-vom 16. Juni 2006 (Stand am 1. April 2012)
+vom 16. Juni 2006 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -107,7 +107,7 @@ Art. 5
 Gebührenzuschlag
 
 Für Dienstleistungen und Verfügungen, die auf Ersuchen dringlich oder ausserhalb
-der normalen Arbeitszeit verrichtet werden, kann das Bundesamt Zuschläge bis zu
+der normalen Arbeitszeit verrichtet werden, kann das BLW Zuschläge bis zu
 50 Prozent erheben.
 Art. 5a13
 
@@ -189,15 +189,15 @@ Prüfung zur Verlängerung von erteilten Bewilligungen
 1.4
 
 Ausstellen eines Nachweises gemäss Artikel 16b Absatz 2
-Buchstabe b der Verordnung des EVD vom
-22. September 199717 über die biologische Landwirtschaft
+Buchstabe b der Verordnung des WBF17 vom
+22. September 199718 über die biologische Landwirtschaft
 
 50
 
 2
 
 Landwirtschaftliche Zonen-Verordnung vom
-7. Dezember 199818:
+7. Dezember 199819:
 
 2.1
 
@@ -220,7 +220,7 @@ der Zonengrenzen (Art. 6); mehrere Gesuchsteller
 2.3
 3
 
-Verordnung des BLW vom 7. Dezember 199819
+Verordnung des BLW vom 7. Dezember 199820
 über die Kontrolle von Traubenmosten, Traubensäften
 und Weinen für die Ausfuhr:
 
@@ -229,27 +229,24 @@ und Weinen für die Ausfuhr:
 Grundanalyse für die Qualitätsprüfung für Traubenmost und
 Traubensaft (Art. 2 Abs. 1 Bst. a)
 
-180
-
-3.2
-
-Grundanalyse für die Qualitätsprüfung für Wein und teilweise
-vergorenen Traubenmost (Art. 2 Abs. 1 Bst. b)
-
-250
-
 15
 
 16
 17
+
 18
 19
+20
+
+180
 
 Bereinigt gemäss Art. 61 Ziff. 2 der Pflanzenschutzverordnung vom 27. Okt. 2010
 (AS 2010 6167), Art. 85 Ziff. 2 der Pflanzenschutzmittelverordnung vom 12. Mai 2010
 (AS 2010 2331) und Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. April 2012
 (AS 2011 5293).
 SR 910.18
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 SR 910.181
 SR 912.1
 SR 916.145.211
@@ -262,7 +259,13 @@ Landwirtschaft
 
 Franken
 
+3.2
 3.3
+
+Grundanalyse für die Qualitätsprüfung für Wein und teilweise
+vergorenen Traubenmost (Art. 2 Abs. 1 Bst. b)
+
+250
 
 Zusätzliche Analysen (Art. 2 Abs. 2)
 a. Sorbinsäure, HPLC
@@ -273,7 +276,7 @@ b. Asche allein, Gravimetrie
 
 4
 
-Saatgutverordnung vom 7. Dezember 199820:
+Saatgutverordnung vom 7. Dezember 199821:
 
 4.1
 
@@ -300,8 +303,8 @@ b. Klee- und Gräserarten
 
 5
 
-Saat- und Pflanzgut-Verordnung des EVD vom
-7. Dezember 199821:
+Saat- und Pflanzgut-Verordnung des WBF vom
+7. Dezember 199822:
 
 5.1
 
@@ -340,25 +343,16 @@ Nachkontrollanbau pro Probe
 
 6
 
-Pflanzenschutzmittelverordnung vom 12. Mai 201022:
+Pflanzenschutzmittelverordnung vom 12. Mai 201023:
 
 6.1
 
 Behandlung eines Gesuchs für die Bewilligung eines Pflanzenschutzmittels, für das Unterlagen nach den Anhängen 5 und 6
 eingereicht werden müssen
 
-2500
-
-Behandlung eines Gesuchs um Bewilligung eines Pflanzenschutzmittels, für das sämtliche Unterlagen nach Anhang 6
-eingereicht werden müssen
-
-1400
-
-6.2
-
-20
 21
 22
+23
 
 4
 
@@ -366,11 +360,18 @@ SR 916.151
 SR 916.151.1
 SR 916.161
 
+2500
+
 Gebühren des Bundesamtes für Landwirtschaft
 
 910.11
 
 Franken
+
+6.2
+
+Behandlung eines Gesuchs um Bewilligung eines Pflanzenschutzmittels, für das sämtliche Unterlagen nach Anhang 6
+eingereicht werden müssen
 
 6.3
 
@@ -388,6 +389,8 @@ Versuche im Rahmen der Prüfung eines Gesuchs
 (Art. 24 Abs. 3) und Kontrollanalysen (Art. 80 Abs. 1):
 a. chemische und physikalisch-chemische Analysen
 b. biologische Analysen
+
+1400
 
 400–1000
 
@@ -410,14 +413,14 @@ Erteilung einer Verkaufserlaubnis (Art. 43)
 
 7
 
-Dünger-Verordnung vom 10. Januar 200123:
+Dünger-Verordnung vom 10. Januar 200124:
 
 7.1
 
 Behandlung eines Antrags um Aufnahme eines Düngertyps
 in die Düngerliste (Art. 7)
 
-7.2
+200
 
 Behandlung eines Gesuchs für die Bewilligung eines Düngers
 (Art. 10)
@@ -441,13 +444,13 @@ Cr, Cu, Hg, Mo, Ni, Pb, Zn
 
 570
 
-200
+7.2
 
 590
 
 8
 
-Futtermittel-Verordnung vom 26. Mai 199924:
+Futtermittel-Verordnung vom 26. Mai 199925:
 
 8.1
 
@@ -457,29 +460,21 @@ Zusatzstoffe und Diätfuttermittel (Art. 5 und 7)
 
 100
 
-8.2
-
 Behandlung eines Gesuchs um Aufnahme
 in die GVO-Futtermittelliste (Art. 6)
 
 1400
-
-8.3
 
 Behandlung eines Gesuchs für die Bewilligung
 eines Futtermittels (Art. 8)
 
 1400
 
-8.4
+8.2
+8.3
 
-Erteilung einer Zweitbewilligung mit Einwilligung der
-Inhaberin oder des Inhabers der Erstbewilligung (Art. 9)
-
-700
-
-23
 24
+25
 
 SR 916.171
 [AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927,
@@ -495,11 +490,20 @@ Landwirtschaft
 
 Franken
 
+8.4
+
+Erteilung einer Zweitbewilligung mit Einwilligung der
+Inhaberin oder des Inhabers der Erstbewilligung (Art. 9)
+
+700
+
 8.5
 
 Behandlung eines Gesuchs für eine Zweitbewilligung
 ohne Einwilligung der Inhaberin oder des Inhabers
 der Erstbewilligung (Art. 9)
+
+1400
 
 8.6
 
@@ -509,7 +513,7 @@ berechnet
 
 9
 
-Pflanzenschutzverordnung vom 27. Oktober 201025:
+Pflanzenschutzverordnung vom 27. Oktober 201026:
 
 9.1
 
@@ -536,13 +540,11 @@ b. zusätzlich für jede Teilsendung
 50
 10
 
-25
+26
 
 6
 
 SR 916.20
-
-1400
 
 70
 50
@@ -551,7 +553,7 @@ SR 916.20
 
 Gebühren des Bundesamtes für Landwirtschaft
 
-Anhang 226
+Anhang 227
 (Art. 4 Abs. 1 und Art. 5a)
 
 Gebühren für den Bezug von Milchdaten und Auswertungen
@@ -567,8 +569,8 @@ inkl. MWST
 
 2
 
-26
 27
+28
 
 Einzelbetriebliche Milchdaten
 Einzelbetriebliche Daten über die Milchproduktion
@@ -601,7 +603,7 @@ Keine Gebühren werden erhoben
 a. von Meldepflichtigen, die selber gemeldete Milchdaten
 beziehen
 b. beim Bezug von Milchdaten nach den Anhängen 1 und 2
-der Verordnung vom 30. Oktober 200227 über die Branchen- und Produzentenorganisationen
+der Verordnung vom 30. Oktober 200228 über die Branchen- und Produzentenorganisationen
 Standardauswertungen
 Jahresabonnement für den Zugang zur Auswertungsplattform
 des BLW, um Standardauswertungen der folgenden Bereiche
