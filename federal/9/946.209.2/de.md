@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Verordnung vom 19. März 2002 über Massnahmen gegenüber Simbabwe"
 lang: "de"
-version: "2012-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20120323/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20120323-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.209.2
 
-vom 19. März 2002 (Stand am 23. März 2012)
+vom 19. März 2002 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20021
@@ -224,7 +224,7 @@ Airbags.
 
 4
 
-Fassung gemäss Ziff. I der V des EVD vom 1. April 2009 (AS 2009 1523). Bereinigt
+Fassung gemäss Ziff. I der V des WBF vom 1. April 2009 (AS 2009 1523). Bereinigt
 gemäss Ziff. I Abs. 1 der V vom 23. Febr. 2010, in Kraft seit 26. Febr. 2010
 (AS 2010 739).
 SR 514.511
@@ -439,7 +439,7 @@ verantwortlich sind, Unterschlupf
 in den regionalen und nationalen
 Hauptquartieren der MDC zu
 
-Fassung gemäss Ziff. I der V des EVD vom 21. März 2012, in Kraft seit 23. März 2012
+Fassung gemäss Ziff. I der V des WBF vom 21. März 2012, in Kraft seit 23. März 2012
 (AS 2012 1529).
 
 7
@@ -1434,9 +1434,8 @@ Mudonhi,
 Hilfsinspektor der Polizei- Direkt an der Terrorkampagne in
 Buhera 2008 vor und nach den
 Columbus
-einheit «Zimbabwe
+einheit «Zimbabwe Republic Police».
 Wahlen beteiligt.
-Republic Police».
 
 946.209.2
 
@@ -2015,6 +2014,10 @@ Sigauke, David
 
 Sikosana, Absolom
 
+108.
+
+Tarumbwa,
+
 22
 
 Gründe für die Eintragung
@@ -2032,10 +2035,10 @@ der Kriegsveteranen,
 Mittäterschaft bei der
 geb. 31.12.1970
 Planung oder Leitung und Ausführung repressiver staatlicher
-Massnahmen. Beteiligt an
-Gewaltakten gegen MDCAnhänger in Makoni, Bikita,
-Masvingo und Guto, insbesondere im Zusammenhang mit der
-Durchführung eines OutreachProgramms 2010.
+Massnahmen. Beteiligt an Gewaltakten gegen MDC-Anhänger
+in Makoni, Bikita, Masvingo und
+Guto, insbesondere im Zusammenhang mit der Durchführung
+eines Outreach-Programms 2010.
 Kabinettschef (Nachfolger Mit der ZANU-PF-Fraktion der
 von Charles Utete), geb.
 Regierung verbunden. Wies im
@@ -2071,6 +2074,7 @@ eng verbunden. Drohte 2011 mit
 der Entfesselung von Gewalt,
 sollten die Sanktionen nicht
 aufgehoben werden.
+Brigadegeneral, ManicaAls hochrangiger Offizier direkt
 
 946.209.2
 
@@ -2082,12 +2086,9 @@ Amt, sonstige Angaben
 
 Gründe für die Eintragung
 
-108.
-
-Tarumbwa,
 Nathaniel Charles
 
-Brigadegeneral, Manicaland und Süd-Mutare, geb.
+land und Süd-Mutare, geb.
 6.10.1960; Personalausweis-Nr. 63-849216W75
 
 109.
@@ -2106,7 +2107,6 @@ Polizeikommissars,
 Polizeichef von Harare;
 geb. 20.11.1962; Personalausweis-Nr. 08-260467S04
 
-Als hochrangiger Offizier direkt
 an der Terrorkampagne vor und
 während der Wahlen beteiligt.
 2007/2008 verantwortlich für die
@@ -2248,8 +2248,7 @@ Avenue, Harare, Simbabwe
 Weitere Informationen
 
 Im Besitz von Didymus Mutasa;
-Mitbeteiligung von Grace
-Mugabe.
+Mitbeteiligung von Grace Mugabe.
 Im Besitz von Saviour
 Kasukuwere.
 

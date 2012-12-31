@@ -4,15 +4,15 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2012-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20120323/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20120323-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209.2
 Ordinanza
 che istituisce provvedimenti nei confronti dello Zimbabwe
-del 19 marzo 2002 (Stato 23 marzo 2012)
+del 19 marzo 2002 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sull’applicazione
@@ -157,7 +157,7 @@ La presente ordinanza entra in vigore il 20 marzo 2002.
 9
 10
 
-Abrogati dal n. I dell’O del 30 ott. 2002 (RU 2002 3976).
+Abrogati dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3976).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3976).
 
@@ -220,10 +220,10 @@ d) tetranitrato di pentaeritrite (PETN);
 
 11
 
-Nuovo testo giusta il n. I dell’O del DFE del 1° apr. 2009, in vigore dal 15 apr. 2009
+Nuovo testo giusta il n. I dell’O del DEFR del 1° apr. 2009, in vigore dal 15 apr. 2009
 (RU 2009 1523).
 RS 514.511
-(RS 946.202.1. L'all. 3 può essere consultato sul sito Internet seguente (SECO):
+RS 946.202.1. L’all. 3 può essere consultato sul sito Internet seguente (SECO):
 www.seco.admin.ch (> Temi > Politica economica esterna > Controlli delle esportazioni
 > Prodotti industriali > Leggi e elenchi dei beni).
 
@@ -447,7 +447,7 @@ delle violenze commesse durante
 le elezioni nelle sedi nazionali e
 provinciali del partito.
 
-Nuovo testo giusta il n. I dell'O del DFE del 21 mar. 2012, in vigore dal 23 mar. 2012
+Nuovo testo giusta il n. I dell’O del DEFR del 21 mar. 2012, in vigore dal 23 mar. 2012
 (RU 2012 1529).
 
 7
