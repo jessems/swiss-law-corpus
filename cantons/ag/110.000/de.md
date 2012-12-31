@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2012-09-23"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1678/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 23.09.2012)
+Vom 25.06.1980 (Stand 01.01.2013)
 
 Das Aargauer Volk,
 
@@ -437,7 +437,7 @@ gibt sich nachstehende Verfassung:
 
 ###### § 59 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind alle Schweizer Bürgerinnen und Bürger, die das 18. Altersjahr zurückgelegt haben, im Kanton Aargau wohnen und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind. \*
+<sup>1</sup> Stimmberechtigt sind alle Schweizer Bürgerinnen und Bürger, die das 18. Altersjahr zurückgelegt haben, im Kanton Aargau wohnen und nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. \*
 
 <sup>2</sup> Das Stimmrecht berechtigt und verpflichtet, an Wahlen und Abstimmungen sowie an Gemeindeversammlungen teilzunehmen.
 
@@ -455,9 +455,9 @@ gibt sich nachstehende Verfassung:
 - b) den Verfassungsrat,
 - c) den Regierungsrat,
 - d) die Ständeräte,
-- e) die Bezirksgerichtspräsidenten und die Bezirksrichter,
-- f) die Friedensrichter und ihre Statthalter,
-- g) die Bezirksamtmänner und ihre Stellvertreter,
+- e) \* die Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten sowie die Bezirksrichterinnen und Bezirksrichter mit Ausnahme der Fachrichterinnen und Fachrichter der Bezirksgerichte,
+- f) \* die Friedensrichterinnen und Friedensrichter,
+- g) \* …
 - h) Gemeindebehörden gemäss den Bestimmungen dieser Verfassung und des Gesetzes,
 - i) weitere durch das Gesetz bezeichnete Behörden und Beamte.
 
@@ -536,11 +536,11 @@ gibt sich nachstehende Verfassung:
 
 ###### § 69 Wählbarkeit, Unvereinbarkeit und Ausstand
 
-<sup>1</sup> In den Grossen Rat, in den Regierungsrat, in die Gerichte und in die durch diese Verfassung festgesetzten Ämter sind die Stimmberechtigten des Kantons wählbar.
+<sup>1</sup> In den Grossen Rat, in den Regierungsrat, in die Gerichte und in die durch diese Verfassung festgesetzten Ämter sind die Stimmberechtigten des Kantons wählbar. Ausnahmen für die Gerichte bestimmt das Gesetz. \*
 
 <sup>2</sup> Für Ämter, die besondere Kenntnisse erfordern, können zusätzliche Wählbarkeitsvoraussetzungen aufgestellt werden.
 
-<sup>3</sup> Niemand kann gleichzeitig Mitglied des Grossen Rates und des Regierungsrates oder Mitglied einer dieser Behörden und des Obergerichtes sein. Weitere Unvereinbarkeiten werden durch Gesetz festgelegt.
+<sup>3</sup> Niemand kann gleichzeitig Mitglied des Grossen Rates und des Regierungsrates oder Mitglied einer dieser Behörden und des Obergerichtes oder des Justizgerichtes sein. Weitere Unvereinbarkeiten werden durch Gesetz festgelegt. \*
 
 <sup>4</sup> Wer in einem öffentlich-rechtlichen Dienstverhältnis des kantonalen Rechtes steht, kann dem Grossen Rat nicht angehören. Ausnahmen, die mit dem Grundsatz der Gewaltenteilung vereinbar sind, bestimmt das Gesetz.
 
@@ -643,7 +643,10 @@ gibt sich nachstehende Verfassung:
 - e) regelt die vom Kanton ausgerichteten Besoldungen, Pensionen, Ruhegehälter und allfällige Invaliden- und Hinterbliebenenrenten,
 - f) setzt die dem Kanton und seinen Anstalten zukommenden Gebühren fest, soweit Gesetze nichts anderes vorsehen,
 - g) erlässt allgemein verbindliche Raumnutzungspläne des Kantons,
-- h) wählt die Mitglieder und Präsidenten kantonaler Gerichte,
+- h) \* wählt
+  -  die Präsidentinnen und Präsidenten sowie die Mitglieder der für das ganze Kantonsgebiet zuständigen Gerichte, mit Ausnahme des Zwangsmassnahmengerichtes und der Schlichtungsstelle für Gleichstellungsfragen,
+  -  die Vizepräsidentin oder den Vizepräsidenten des Obergerichtes,
+  -  die stimmberechtigten Mitglieder der Justizleitung,
 - i) verleiht das Kantonsbürgerrecht an Ausländer,
 - k) übt das Begnadigungsrecht aus,
 - l) \* regelt durch Dekret das öffentliche Beschaffungswesen.
@@ -666,11 +669,11 @@ gibt sich nachstehende Verfassung:
 
 ###### § 85 \* c) Vorschlagsrecht
 
-<sup>1</sup> Das Recht, dem Grossen Rat neue Gegenstände zur Beratung zu unterbreiten, haben die Mitglieder, die Fraktionen und ständigen Kommissionen des Grossen Rates, der Regierungsrat und das Leitungsorgan der Gerichte.
+<sup>1</sup> Das Recht, dem Grossen Rat neue Gegenstände zur Beratung zu unterbreiten, haben die Mitglieder, die Fraktionen und ständigen Kommissionen des Grossen Rates, der Regierungsrat und die Justizleitung. \*
 
 ###### § 86 5. Organisationsrecht
 
-<sup>1</sup> Soweit die Verfassung keine Bestimmungen enthält, werden die Grundzüge der Organisation des Grossen Rates und des Verkehrs zwischen dem Grossen Rat und dem Regierungsrat sowie dem Obergericht durch Gesetz geregelt.
+<sup>1</sup> Soweit die Verfassung keine Bestimmungen enthält, werden die Grundzüge der Organisation des Grossen Rates und des Verkehrs zwischen dem Grossen Rat und dem Regierungsrat sowie der Justizleitung durch Gesetz geregelt. \*
 
 <sup>2</sup> Die weiteren Bestimmungen über die Geschäftsführung trifft der Grosse Rat in einer Geschäftsordnung.
 
@@ -761,9 +764,9 @@ gibt sich nachstehende Verfassung:
 
 <sup>2</sup> Sie sind gehalten, Erlassen die Anwendung zu versagen, die Bundesrecht oder kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
 
-###### § 96 2. Justizverwaltung und Leitung der Gerichte \*
+###### § 96 2. Justizverwaltung \*
 
-<sup>1</sup> Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der Zuständigkeit anderer Behörden plant das Leitungsorgan der Gerichte die Tätigkeiten der Gerichte und setzt deren Budgets fest. Es vertritt die Gerichte im Verkehr mit anderen Behörden. \*
+<sup>1</sup> Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der Zuständigkeit anderer Behörden plant die Justizleitung die Tätigkeiten der Gerichte, setzt deren Budgets fest und übt die Aufsicht aus. Sie vertritt die Gerichte im Verkehr mit anderen Behörden. \*
 
 <sup>2</sup> Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversammlung angehören.
 
@@ -777,7 +780,7 @@ gibt sich nachstehende Verfassung:
 
 <sup>4</sup> Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt. Schiedsurteile können nach Massgabe des Gesetzes an staatliche Gerichte weitergezogen werden.
 
-<sup>5</sup> Das Leitungsorgan der Gerichte kann in der Form des Reglements Bestimmungen über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die Grundsätze der inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im Dekret festgelegt sein. \*
+<sup>5</sup> Die Justizleitung kann in der Form des Reglements Bestimmungen über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die Grundsätze der inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im Dekret festgelegt sein. \*
 
 ###### § 98 b) Zivilgerichte
 
@@ -798,7 +801,7 @@ gibt sich nachstehende Verfassung:
 - a) \* das Zwangsmassnahmengericht,
 - a<sup>bis</sup>) \* die Bezirksgerichtspräsidenten,
 - b) die Bezirksgerichte,
-- c) die Jugendgerichte,
+- c) \* …
 - d) das Obergericht.
 
 <sup>2</sup> Das Gesetz kann kantonale Verwaltungsstellen und Gemeindebehörden ermächtigen, geringfügige Bussen auszufällen.
@@ -809,13 +812,13 @@ gibt sich nachstehende Verfassung:
 
 <sup>1</sup> Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
-- a) Rekurs- und Schätzungskommissionen,
-- b) das Versicherungsgericht,
-- c) das Verwaltungsgericht.
+- a) \* das Spezialverwaltungsgericht,
+- b) \* das Obergericht,
+- c) \* das Justizgericht.
 
-<sup>2</sup> Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Verwaltungsgerichten entscheidet das Verwaltungsgericht.
+<sup>2</sup> Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Verwaltungsgerichten entscheidet die Abteilung Verwaltungsgericht des Obergerichtes. \*
 
-<sup>3</sup> Streitigkeiten über die Haftung von Kanton und Gemeinden sowie von Organisationen und Personen, die übertragene öffentliche Aufgaben erfüllen, entscheidet das Verwaltungsgericht. Das Gesetz kann Ausnahmen vorsehen. \*
+<sup>3</sup> Streitigkeiten über die Haftung von Kanton und Gemeinden sowie von Organisationen und Personen, die übertragene öffentliche Aufgaben erfüllen, entscheidet die Abteilung Verwaltungsgericht des Obergerichtes. Das Gesetz kann Ausnahmen vorsehen. \*
 
 ## 5.5. Ombudsmann
 
@@ -829,7 +832,7 @@ gibt sich nachstehende Verfassung:
 
 ###### § 102 Stellung und Aufgaben
 
-<sup>1</sup> Die Bezirke sind dezentralisierte Gebietsorganisationen des Kantons für Aufgaben der kantonalen Verwaltung, der Rechtspflege und für Wahlen. Es bestehen Bezirksgerichte und Bezirksämter.
+<sup>1</sup> Die Bezirke sind dezentralisierte Gebietsorganisationen des Kantons für Aufgaben der kantonalen Verwaltung, der Rechtspflege und für Wahlen. Es bestehen Bezirksgerichte. \*
 
 ###### § 103 Bestand
 
@@ -1069,9 +1072,9 @@ gibt sich nachstehende Verfassung:
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Das Amtsjahr 2013 der in § 61 Abs. 1 lit. a, c, e und f genannten Behördenmitglieder sowie der Arbeitsgerichtspräsidentinnen und Arbeitsgerichtspräsidenten, deren Stellvertretung und der Schulrätinnen und Schulräte wird um drei Monate verkürzt. Die Amtsperiode endet am 31. Dezember 2016. Die nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2017. \*
+<sup>4</sup> Die Amtsperiode der in § 61 Abs. 1 lit. a, c, e und f genannten Behördenmitglieder, der Fachrichterinnen und Fachrichter der Bezirksgerichte sowie der Schulrätinnen und Schulräte, welche im Jahr 2013 beginnt, dauert bis 31. Dezember 2016. Die nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2017. \*
 
-<sup>5</sup> Die am 1. Oktober 2013 beginnende Amtsperiode der vom Grossen Rat gewählten Behörden und Mitarbeitenden des Kantons wird um 15 Monate bis 31. Dezember 2018 verlängert. Die nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2019. \*
+<sup>5</sup> Die Amtsperiode der vom Grossen Rat gewählten Behörden und Mitarbeitenden des Kantons, welche im Jahr 2013 beginnt, dauert bis 31. Dezember 2018. Die nachfolgende vierjährige Amtsperiode beginnt am 1. Januar 2019. \*
 
 Aarau, den 25. Juni 1980
 
@@ -1152,8 +1155,10 @@ Bd. 10 S. 561
 | 24.03.2009 | 01.03.2010 | § 75 Abs. 2 | geändert | 2010 S. 9 |
 | 24.03.2009 | 01.03.2010 | § 75 Abs. 3 | geändert | 2010 S. 9 |
 | 24.03.2009 | 01.03.2010 | § 100 Abs. 3 | eingefügt | 2010 S. 9 |
+| 16.03.2010 | 01.01.2013 | § 61 Abs. 1, lit. g) | aufgehoben | 2010/5-02 |
 | 16.03.2010 | 01.01.2011 | § 71a | eingefügt | 2010/5-06 |
 | 16.03.2010 | 01.01.2011 | § 99 Abs. 1, lit. a) | geändert | 2010/5-06 |
+| 16.03.2010 | 01.01.2013 | § 102 Abs. 1 | geändert | 2010/5-02 |
 | 23.03.2010 | 01.01.2011 | § 97 Abs. 1 | geändert | 2010/5-06 |
 | 23.03.2010 | 01.01.2011 | § 98 Abs. 1, lit. a) | geändert | 2010/5-06 |
 | 23.03.2010 | 01.01.2011 | § 98 Abs. 1, lit. c) | geändert | 2010/5-06 |
@@ -1166,6 +1171,28 @@ Bd. 10 S. 561
 | 03.05.2011 | 01.01.2012 | § 132 Abs. 4 | eingefügt | 2011/6-03 |
 | 03.05.2011 | 01.01.2012 | § 132 Abs. 5 | eingefügt | 2011/6-03 |
 | 19.06.2011 | 23.09.2012 | § 55 Abs. 1, lit. g) | eingefügt | 2012/7-07 |
+| 06.12.2011 | 01.01.2013 | § 59 Abs. 1 | geändert | 2012/6-02 |
+| 06.12.2011 | 01.01.2013 | § 61 Abs. 1, lit. e) | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 61 Abs. 1, lit. f) | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 69 Abs. 1 | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 69 Abs. 3 | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 82 Abs. 1, lit. h) | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 82 Abs. 1, lit. h), 1. | eingefügt | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 82 Abs. 1, lit. h), 2. | eingefügt | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 82 Abs. 1, lit. h), 3. | eingefügt | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 85 Abs. 1 | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 86 Abs. 1 | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 96 | Titel geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 96 Abs. 1 | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 97 Abs. 5 | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 99 Abs. 1, lit. c) | aufgehoben | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 100 Abs. 1, lit. a) | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 100 Abs. 1, lit. b) | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 100 Abs. 1, lit. c) | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 100 Abs. 2 | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 100 Abs. 3 | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 132 Abs. 4 | geändert | 2012/6-01 |
+| 06.12.2011 | 01.01.2013 | § 132 Abs. 5 | geändert | 2012/6-01 |
 | 13.12.2011 | 01.08.2012 | § 51 | Titel geändert | 2012/4-02 |
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1 | geändert | 2012/4-02 |
 | 13.12.2011 | 01.08.2012 | § 51 Abs. 1, lit. a) | geändert | 2012/4-02 |
@@ -1196,6 +1223,10 @@ Bd. 10 S. 561
 | § 55 Abs. 1, lit. g) | 19.06.2011 | 23.09.2012 | eingefügt | 2012/7-07 |
 | § 55<sup>bis</sup> | 20.06.2000 | 01.07.2002 | eingefügt | 2002 S. 140 |
 | § 59 Abs. 1 | 26.03.1991 | 10.10.1991 | geändert | Bd. 13 S. 621 |
+| § 59 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-02 |
+| § 61 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
+| § 61 Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
+| § 61 Abs. 1, lit. g) | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-02 |
 | § 61 Abs. 2 | 18.09.2007 | 01.07.2008 | geändert | 2008 S. 69 |
 | § 61 Abs. 3 | 18.09.2007 | 01.07.2008 | eingefügt | 2008 S. 69 |
 | § 62 Abs. 1, lit. b) | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 335 |
@@ -1208,6 +1239,8 @@ Bd. 10 S. 561
 | § 63 Abs. 1, lit. f) | 18.12.2001 | 01.01.2003 | eingefügt | 2002 S. 335 |
 | § 63 Abs. 2, lit. c) | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 335 |
 | § 63 Abs. 3 | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 335 |
+| § 69 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
+| § 69 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 | § 70 | 16.05.2000 | 01.07.2002 | Titel geändert | 2002 S. 137 |
 | § 70 Abs. 2 | 16.05.2000 | 01.07.2002 | eingefügt | 2002 S. 137 |
 | § 71a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-06 |
@@ -1225,25 +1258,41 @@ Bd. 10 S. 561
 | § 79 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 195 |
 | § 81 | 11.01.2005 | 01.08.2005 | Titel geändert | 2005 S. 195 |
 | § 81 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 195 |
+| § 82 Abs. 1, lit. h) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
+| § 82 Abs. 1, lit. h), 1. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-01 |
+| § 82 Abs. 1, lit. h), 2. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-01 |
+| § 82 Abs. 1, lit. h), 3. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-01 |
 | § 82 Abs. 1, lit. l) | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 195 |
 | § 83 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 195 |
 | § 85 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 195 |
+| § 85 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
+| § 86 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 | § 90 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 195 |
 | § 90 Abs. 4 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 195 |
 | § 90 Abs. 5 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 195 |
 | § 91 Abs. 2<sup>bis</sup>, lit. b) | 18.12.2001 | 01.01.2003 | eingefügt | 2002 S. 335 |
 | § 96 | 11.01.2005 | 01.08.2005 | Titel geändert | 2005 S. 195 |
+| § 96 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-01 |
 | § 96 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 195 |
+| § 96 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 | § 97 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-06 |
 | § 97 Abs. 5 | 11.01.2005 | 01.08.2005 | eingefügt | 2005 S. 195 |
+| § 97 Abs. 5 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 | § 98 Abs. 1, lit. a) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-06 |
 | § 98 Abs. 1, lit. c) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-06 |
 | § 98 Abs. 1, lit. c<sup>bis</sup>) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-06 |
 | § 98 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-06 |
 | § 99 Abs. 1, lit. a) | 16.03.2010 | 01.01.2011 | geändert | 2010/5-06 |
 | § 99 Abs. 1, lit. a<sup>bis</sup>) | 25.06.2002 | 01.01.2003 | eingefügt | 2002 S. 353 |
+| § 99 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-01 |
 | § 99 Abs. 3 | 22.12.1998 | 01.01.2001 | eingefügt | 2000 S. 279 |
+| § 100 Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
+| § 100 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
+| § 100 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
+| § 100 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 | § 100 Abs. 3 | 24.03.2009 | 01.03.2010 | eingefügt | 2010 S. 9 |
+| § 100 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
+| § 102 Abs. 1 | 16.03.2010 | 01.01.2013 | geändert | 2010/5-02 |
 | § 103 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-03 |
 | § 108 | 20.05.2003 | 01.01.2004 | Titel geändert | 2003 S. 288 |
 | § 108 Abs. 1 | 20.05.2003 | 01.01.2004 | geändert | 2003 S. 288 |
@@ -1253,7 +1302,9 @@ Bd. 10 S. 561
 | § 132 Abs. 2 | 03.05.2011 | 01.01.2012 | aufgehoben | 2011/6-03 |
 | § 132 Abs. 3 | 03.05.2011 | 01.01.2012 | aufgehoben | 2011/6-03 |
 | § 132 Abs. 4 | 03.05.2011 | 01.01.2012 | eingefügt | 2011/6-03 |
+| § 132 Abs. 4 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 | § 132 Abs. 5 | 03.05.2011 | 01.01.2012 | eingefügt | 2011/6-03 |
+| § 132 Abs. 5 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 
 [^1]: Inkrafttreten: 1. Januar 1982
 [^2]: AGS Bd. 1 S. 1; Bd. 5 S. 325; Bd. 7 S. 107, 197, 681, 804; Bd. 9 S. 248, 487; Bd. 10 S. 167
