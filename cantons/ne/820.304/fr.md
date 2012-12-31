@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.304"
 title: "Règlement relatif au remboursement des frais de maladie et des frais résultant de l'invalidité en matière de prestations complémentaires"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/64186/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/64188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12280"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ résultant de l'invalidité en matière de prestations
 complémentaires (RFMPC)
 
 Etat au
-er
-1 juillet 2011
+1er janvier 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les prestations complémentaires à l'AVS et à l'AI (LPC),
@@ -66,14 +65,11 @@ Période
 déterminante pour
 le remboursement
 
-Art. 4 1Les frais de maladie, d'invalidité et de moyens auxiliaires, dûment
-établis, ne sont remboursés que pour l'année civile au cours de laquelle le
-traitement ou l'achat a eu lieu. Cette réglementation s'applique par analogie
-lorsqu'il s'agit de frais se rapportant à un séjour passager dans un home.
-
-o
-
-FO 2010 N 51
+Art. 45) 1Les frais de maladie, d’invalidité et de moyens auxiliaires, dûment
+établis, ne sont remboursés que pour l’année civile au cours de laquelle le
+traitement ou l’achat a eu lieu. Cette réglementation s’applique par analogie
+lorsqu’il s’agit de frais se rapportant à un séjour passager dans un EMS.
+FO 2010 No 51
 1)
 RS 831.30
 2)
@@ -82,6 +78,8 @@ RS 831.301
 RSN 820.30
 4)
 RSN 820.301
+5)
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
 
 1
 
@@ -169,7 +167,7 @@ d'assistance
 Participation aux
 coûts
 
-Art. 9 La participation prévue par l'article 64 de la loi fédérale sur l'assurancemaladie (LAMaI), du 18 mars 19945), aux coûts des prestations remboursées
+Art. 9 La participation prévue par l'article 64 de la loi fédérale sur l'assurancemaladie (LAMaI), du 18 mars 19946), aux coûts des prestations remboursées
 par l'assurance obligatoire des soins en vertu de l'article 24 LAMal est
 remboursée.
 
@@ -178,13 +176,16 @@ franchise à option
 
 Art. 10 Si une personne opte pour une assurance avec une franchise plus
 élevée au sens de l'article 93 de l'ordonnance sur l'assurance-maladie
-(OAMal), du 27 juin 19956), la participation aux coûts remboursée s'élève à
+(OAMal), du 27 juin 19957), la participation aux coûts remboursée s'élève à
 1000 francs par année au plus.
 
-Frais de traitement Art. 11 1Sous réserve de l'alinéa 3, les frais de traitement dentaire sont
+Frais de traitement Art. 11
 dentaire
-remboursés dans la mesure où il s'agit d'un traitement simple, économique et
 
+1
+
+Sous réserve de l'alinéa 3, les frais de traitement dentaire sont
+remboursés dans la mesure où il s'agit d'un traitement simple, économique et
 adéquat.
 2
 
@@ -204,50 +205,53 @@ supérieur à ce montant a été effectué sans approbation préalable du devis.
 
 Les devis et factures à présenter doivent contenir tous les éléments exigés
 par le tarif LAA/LAMal/AM/AI/1994.
-Frais pour produits Art. 12
+Frais pour produits Art. 128) Les frais supplémentaires, dûment établis, occasionnés par un
 diététiques
+régime alimentaire coûteux prescrit par un médecin et indispensable à la
 
-Les frais supplémentaires, dûment établis, occasionnés par un régime
-alimentaire coûteux prescrit par un médecin et indispensable à la survie de la
-personne assurée sont considérés comme frais de maladie si ladite personne
-ne vit ni dans un home, ni dans un hôpital. Un montant annuel forfaitaire de
-2100 francs est remboursé.
-
+survie de la personne assurée sont considérés comme frais de maladie si
+ladite personne ne vit ni dans un EMS, ni dans un établissement spécialisé, ni
+dans un hôpital. Un montant annuel forfaitaire de 2.100 francs est remboursé.
 Frais se rapportant Art. 13 En cas de séjour passager dans un hôpital, le montant pour la
 à un séjour
 nourriture prévu à l’article 11 du règlement fédéral sur l'assurance-vieillesse et
 passager dans un
-survivants (RAVS), du 31 octobre 19477), est porté en déduction de la
+survivants (RAVS), du 31 octobre 19479), est porté en déduction de la
 hôpital
 
 participation aux coûts selon l'article 9.
 
-Frais se rapportant Art. 14 1Les frais afférents à un séjour de convalescence prescrit par le
+Frais se rapportant Art. 1410) 1Les frais afférents à un séjour de convalescence prescrit par le
 à un séjour de
-médecin sont remboursés, après déduction d'un montant approprié pour les
+médecin sont remboursés, après déduction d’un montant approprié pour les
 convalescence
 frais de nourriture, conformément à l’article 13, si le séjour de convalescence
 1. En général
-
-s'est effectué dans un home ou dans un hôpital.
-5)
 6)
-7)
 
 RS 832.10
 RS 832.102
+8)
+er
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+9)
 RS 831.101
+10)
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013
+7)
 
 3
 
 820.304
+s’est effectué dans un EMS, dans un établissement spécialisé ou dans un
+hôpital.
 2
 
-Ce sont les taxes journalières maximales reconnues par arrêtés du Conseil
-d’Etat qui sont applicables.
+C'est la taxe d’hébergement arrêtée par le Conseil d’Etat qui est applicable.
+
 2. Cas particulier
 
-Art. 158) Pour les séjours de convalescence n'excédant pas un mois par
+Art. 1511) Pour les séjours de convalescence n'excédant pas un mois par
 année dans une institution reconnue au sens de la convention intercantonale
 relative aux institutions sociales (CIIS), du 13 décembre 2002, le prix de
 pension coûtant de l'institution reconnu par le service des institutions pour
@@ -313,13 +317,11 @@ organisation SPITEX reconnue, ainsi que le profil de la personne à engager. Si
 l'organe compétent n'est pas consulté ou si ses directives ne sont pas
 respectées, les frais ne sont pas remboursés.
 
-8)
+11)
 
 4
 
-er
-
-Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1er juillet 2011
 
 820.304
 Frais de soins et
@@ -348,12 +350,12 @@ séjournant dans
 des structures de
 jour
 
-Art. 20 1Les frais d'aide, de soins et de tâches d'assistance afférents à des
-invalides séjournant dans un home de jour, un atelier d'occupation ou une
+Art. 2012) 1Les frais d’aide, de soins et de tâches d’assistance afférents à des
+invalides séjournant dans un foyer de jour, un atelier d’occupation ou une
 structure de jour analogue sont remboursés:
 a) si la personne invalide y séjourne plus de cinq heures par jour, et
-b) si la structure de jour relève d'une institution publique ou d'une institution
-privée reconnue d'utilité publique.
+b) si la structure de jours relève d’une institution publique ou d’une institution
+reconnue d’utilité publique.
 2
 
 Les frais pris en compte sont limités à 45 francs au plus par journée passée
@@ -362,10 +364,11 @@ par la personne invalide dans la structure de jour.
 
 Aucun frais n'est remboursé:
 
-a) en cas de rémunération en espèces d'une occupation supérieure à 50
-francs par mois;
-b) en cas de séjour dans un home avec calcul de la prestation complémentaire
-au sens de l'article 10, alinéa 2, LPC.
+a) en cas de rémunération en espèces d'une occupation supérieure à
+50 francs par mois;
+b) en cas de séjour dans un EMS ou dans un établissement spécialisé avec
+calcul de la prestation complémentaire au sens de l’article 10, alinéa 2,
+LPC.
 Frais de transport
 
 Art. 21 1Les frais de transport dûment établis sont remboursés s'ils ont été
@@ -379,12 +382,17 @@ correspondant aux tarifs des transports publics pour le trajet le plus direct. S
 handicap oblige la personne assurée à recourir à un autre moyen de transport
 et dûment certifié par un médecin, les frais correspondants sont remboursés.
 Dans ce cadre, on peut rembourser les frais selon les taux suivants:
-a) voiture privée remise ou amortie par l'AI
-b) voiture privée
-c) taxi
+a) voiture privée remise ou amortie
+par l'AI
 
 25 centimes par km;
+
+b) voiture privée
+
 65 centimes par km;
+
+c) taxi
+
 frais effectifs.
 
 3
@@ -396,12 +404,22 @@ Frais de pédicure
 Art. 22 Les frais de pédicure, prescrits par un médecin, pour les
 pensionnaires de home au bénéfice d’une allocation pour impotent de degré
 moyen ou grave, sont remboursés, si la fortune nette est inférieur à la
-franchise légale de Fr. 25'000.- pour une personne seule et Fr. 40'000.- pour
-un couple.
+
+12)
+
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013
 
 5
 
 820.304
+franchise légale de 25.000 francs pour une personne seule et 40.000 francs
+pour un couple.
+Taxe d'entrée
+
+Art. 22a13) La taxe d’entrée selon l’article 16 du règlement provisoire
+d’exécution de la loi sur le financement des établissements médico-sociaux
+(RelFinEMS) est remboursée.
+
 CHAPITRE 3
 Moyens auxiliaires et appareils auxiliaires
 Droit
@@ -419,7 +437,7 @@ Les bénéficiaires de prestations complémentaires ont en outre droit à un
 remboursement équivalant au tiers de la contribution fournie par l'AVS en
 faveur des moyens auxiliaires:
 a) qui figurent dans l'annexe de l'ordonnance concernant la remise de moyens
-auxiliaires par l'assurance-vieillesse (OMAV), du 28 août 19789); et
+auxiliaires par l'assurance-vieillesse (OMAV), du 28 août 197814); et
 b) pour lesquels l'AVS a fourni une contribution.
 3
 
@@ -455,6 +473,18 @@ adéquat.
 
 Les frais de ces examens et expertises sont réputés frais au sens de l'article
 14, alinéa 1, lettre f, LPC.
+
+13)
+14)
+
+6
+
+er
+
+Introduit par A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 janvier 2013
+RS 831.135.1
+
+820.304
 Remise et reprise
 d'appareils
 provenant de
@@ -468,13 +498,6 @@ d'un appareil neuf.
 La reprise, l'entreposage et la réutilisation des moyens et appareils auxiliaires
 remis en prêt sont régis par les prescriptions de l'assurance-invalidité.
 
-9)
-
-6
-
-RS 831.135.1
-
-820.304
 CHAPITRE 4
 Dispositions finales
 Application
