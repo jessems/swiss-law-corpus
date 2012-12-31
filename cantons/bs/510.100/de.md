@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "510.100"
 title: "Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/14304/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/14306/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3434"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Polizeigesetz
 
 Gesetz betreffend die Kantonspolizei des Kantons Basel-Stadt
 (Polizeigesetz, PolG1))
-Vom 13. November 1996 (Stand 1. Mai 2010)
+Vom 13. November 1996 (Stand 1. Januar 2013)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag seiner Kommission,
 beschliesst:
@@ -44,24 +44,26 @@ Sie hilft Menschen, die unmittelbar an Leib und Leben bedroht oder anderweitig i
 3.
 Sie trifft Massnahmen zur Erhöhung der Sicherheit im Strassenverkehr sowie bei grösseren öffentlichen Veranstaltungen.
 4.
-Sie trifft Massnahmen zur Verhütung und zur Verfolgung von
-Straftaten sowie vorsorgliche Massnahmen für eine zweckmässige Strafverfolgung.
+Sie trifft Massnahmen zur Verhütung und zur Verfolgung
+von Straftaten sowie vorsorgliche Massnahmen für eine
+zweckmässige Strafverfolgung.
 5.
 Sie leistet den Verwaltungs- und Justizbehörden Amts- und
-Vollzugshilfe, soweit die polizeiliche Mithilfe in Gesetzen und
-Verordnungen vorgesehen oder zu deren Erfüllung erforderlich ist.
+Vollzugshilfe, soweit die polizeiliche Mithilfe in Gesetzen
+und Verordnungen vorgesehen oder zu deren Erfüllung erforderlich ist.
 6.
 Sie erfüllt weitere ihr durch Gesetz übertragene Aufgaben.
 2
 Der Schutz privater Rechte obliegt der Kantonspolizei nur dann,
 wenn deren Bestand glaubhaft gemacht wird, wenn gerichtlicher
 Schutz nicht rechtzeitig zu erlangen ist und wenn ohne polizeiliche
-Hilfe die Verwirklichung des Rechts vereitelt oder wesentlich erschwert werden könnte.
+Hilfe die Verwirklichung des Rechts vereitelt oder wesentlich
+erschwert werden könnte.
 1
 
 1)
 
-Titel: Abkürzung redkationell ergänzt.
+Titel: Abkürzung redaktionell ergänzt.
 
 1
 
@@ -170,8 +172,8 @@ wenn
 1.
 eine schwere Störung oder eine gegenwärtige erhebliche Gefahr abzuwehren ist;
 2.
-Massnahmen gegen die pflichtigen Personen gemäss § 10 nicht
-rechtzeitig möglich oder erfolgversprechend sind;
+Massnahmen gegen die pflichtigen Personen gemäss § 10
+nicht rechtzeitig möglich oder erfolgversprechend sind;
 3.
 die Personen ohne erhebliche eigene Gefährdung und ohne
 Verletzung höherwertiger Pflichten in Anspruch genommen
@@ -609,8 +611,8 @@ Die Polizei übermittelt die Adresse der gefährdeten sowie der weggewiesenen Pe
 Beratungsstellen. Wünscht eine Person keine Beratung, werden die
 von der Polizei übermittelten Daten von den Beratungsstellen vernichtet.
 3
-Erscheinen vormundschaftliche oder andere Massnahmen, insbesondere im Bereich Kindes- und Jugendschutz, angezeigt, so macht die
-Polizei Meldung an die zuständige Behörde.
+Erscheinen Kindes- oder Erwachsenenschutzmassnahmen angezeigt,
+so macht die Polizei Meldung an die zuständige Behörde. 8)
 1
 
 § 37a beigefügt durch GRB vom 21. 3. 2007 (wirksam seit 1. 7. 2007; Ratschlag Nr. 06.1574.01/01.6809.04,
@@ -623,6 +625,8 @@ Kommissionsbericht Nr. 06.1574.02/01.6809.05).
 § 37c beigefügt durch GRB vom 21. 3. 2007 (wirksam seit 1. 7. 2007;
 Ratschlag Nr. 06.1574.01/01.6809.04,
 Kommissionsbericht Nr. 06.1574.02/01.6809.05).
+8)
+§ 37 Abs. 3 in der Fassung von § 27 Abs. 2 lit. p des Kindes- und Erwachse nenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Ge schäftsnr. 11.0811).
 5)
 
 10
@@ -631,7 +635,7 @@ Kommissionsbericht Nr. 06.1574.02/01.6809.05).
 
 Polizeigesetz
 
-§ 37d. 8)
+§ 37d. 9)
 
 Verlängerung der Wegweisung und des Rückkehrverbotes
 
@@ -647,7 +651,7 @@ und teilt den Betroffenen die Verlängerung mit.
 Die Wegweisungs- und Rückkehrverbotsverfügung fällt bei Anordnung von zivilrechtlichen Schutzmassnahmen dahin.
 1
 
-§ 37e. 9)
+§ 37e. 10)
 
 Rechtsschutz
 
@@ -660,7 +664,7 @@ Die Überprüfung der Wegweisungs- und Rückkehrverbotsverfügung
 erfolgt im summarischen Verfahren. Die Anhörung der Parteien kann
 schriftlich oder mündlich erfolgen. Das Verfahren ist kostenpflichtig.
 4
-Das Einzelgericht des Zivilgerichts entscheidet innert drei Arbeitstagen seit Eingang der Beschwerde. Der Entscheid unterliegt dem Rekurs an das Verwaltungsgericht. 10)
+Das Einzelgericht des Zivilgerichts entscheidet innert drei Arbeitstagen seit Eingang der Beschwerde. Der Entscheid unterliegt dem Rekurs an das Verwaltungsgericht. 11)
 5
 Bei Aufhebung der Wegweisungs- und Rückkehrverbotsverfügung
 fällt eine bereits gewährte Verlängerung der Wegweisung im Sinn von
@@ -678,22 +682,22 @@ Stelle zuzuführen.
 Die Kantonspolizei ist berechtigt, Unmündige oder Entmündigte,
 die sich der elterlichen oder der behördlichen Aufsicht entziehen oder
 von einem ihnen zugewiesenen Pflegeplatz entweichen, der Inhaberin
-oder dem Inhaber der elterlichen Sorge 11) oder der zuständigen Behörde zuzuführen.
+oder dem Inhaber der elterlichen Sorge 12) oder der zuständigen Behörde zuzuführen.
 1
 
 § 37d beigefügt durch GRB vom 21. 3. 2007 (wirksam seit 1. 7. 2007;
 Ratschlag Nr. 06.1574.01/01.6809.04,
 Kommissionsbericht Nr. 06.1574.02/01.6809.05).
-9)
+10)
 § 37e eingefügt durch GRB vom 21. 3. 2007 (wirksam seit 1. 7. 2007;
 Ratschlag Nr. 06.1574.01/01.6809.04,
 Kommissionsbericht Nr. 06.1574.02/01.6809.05);
-10)
+11)
 § 37e Abs. 4 in der Fassung von Abschn. II. Ziff. 7 des GRB vom 14. 10. 2009
 (wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
-11)
+12)
 § 38 Abs. 2: Begriff «elterliche Gewalt» ersetzt durch «elterliche Sorge» anlässlich der Änderung des ZGB vom 26. 6. 1998 (neues Scheidungsrecht).
-8)
+9)
 
 11
 
@@ -773,7 +777,7 @@ Polizeigesetz
 
 die Kantonspolizei an der Durchsetzung vollstreckbarer Anordnungen hindern.
 
-§ 42a. 12)
+§ 42a. 13)
 
 Befristeter Platzverweis
 
@@ -820,7 +824,7 @@ sie vermisst wird.
 Die Ausschreibung wird widerrufen, sobald der Grund entfallen ist.
 1
 
-12)
+13)
 
 § 42a beigefügt durch GRB vom 15. 10. 2008 (wirksam seit 1. 4. 2009;
 Ratschlag Nr. 08.0568.01, Kommissionsbericht Nr. 08.0568.02).
@@ -828,7 +832,7 @@ Ratschlag Nr. 08.0568.01, Kommissionsbericht Nr. 08.0568.02).
 13
 
 510.100
-§ 43a. 13)
+§ 43a. 14)
 
 Polizei
 
@@ -884,7 +888,7 @@ Soweit es die Umstände zulassen, ist die Anwendung unmittelbaren
 Zwangs vorher anzudrohen. Die Androhung hat so rechtzeitig zu erfolgen, dass die betroffenen Personen noch von sich aus den polizeilichen Anordnungen nachkommen können.
 1
 
-13)
+14)
 
 § 43a eingefügt durch GRB vom 11. 11. 2009 (wirksam seit 1. 5. 2010;
 Ratschlag Nr. 09.0907.01).
@@ -915,26 +919,30 @@ Schusswaffengebrauch
 
 Die Kantonspolizei hat, wenn andere verfügbare Mittel nicht ausreichen, in einer den Umständen angemessenen Weise, von der Schusswaffe Gebrauch zu machen:
 1.
-Wenn sie mit einem gefährlichen Angriff unmittelbar bedroht
-oder gefährlich angegriffen wird;
+Wenn sie mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen wird;
 2.
 wenn andere Personen mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen werden;
 3.
 wenn dienstliche Aufgaben nicht anders als durch Waffengebrauch auszuführen sind, und
 a)
-wenn Personen, welche ein schweres Verbrechen oder
-ein schweres Vergehen begangen haben, mit denen sie
-andere Menschen an Leib und Leben verletzt, gefährdet oder bedroht haben, oder einer solchen Tat dringend verdächtigt sind, sich der Festnahme oder einem
-bereits angeordneten Freiheitsentzug durch Flucht zu
-entziehen versuchen; oder
+wenn Personen, welche ein schweres Verbrechen
+oder ein schweres Vergehen begangen haben, mit
+denen sie andere Menschen an Leib und Leben verletzt, gefährdet oder bedroht haben, oder einer solchen Tat dringend verdächtigt sind, sich der Festnahme oder einem bereits angeordneten Freiheitsentzug
+durch Flucht zu entziehen versuchen; oder
 b)
 wenn sie aufgrund erhaltener Informationen oder eigener Feststellungen annehmen darf oder muss, dass
-Personen für andere eine unmittelbare drohende Gefahr an Leib und Leben darstellen und sich der Festnahme oder einem bereits angeordneten Freiheitsentzug durch Flucht zu entziehen versuchen; oder
+Personen für andere eine unmittelbare drohende
+Gefahr an Leib und Leben darstellen und sich der
+Festnahme oder einem bereits angeordneten
+Freiheitsentzug durch Flucht zu entziehen versuchen; oder
 c)
 zur Befreiung von Geiseln; oder
 d)
-zur Verhinderung eines unmittelbar drohenden schweren Verbrechens oder schweren Vergehens an Einrichtungen, die der Allgemeinheit dienen oder die für
-die Allgemeinheit wegen ihrer Verletzlichkeit eine besondere Gefahr bilden.
+zur Verhinderung eines unmittelbar drohenden
+schweren Verbrechens oder schweren Vergehens an
+Einrichtungen, die der Allgemeinheit dienen oder
+die für die Allgemeinheit wegen ihrer Verletzlichkeit
+eine besondere Gefahr bilden.
 2
 Dem Schusswaffengebrauch hat ein deutlicher Warnruf vorauszugehen, sofern der Zweck und die Umstände es zulassen.
 3
@@ -961,8 +969,8 @@ Durchsuchung von Sachen
 
 Die Kantonspolizei kann Fahrzeuge und andere Sachen durchsuchen, wenn
 1.
-sie sich im Gewahrsam einer Person befinden, die gemäss § 45
-durchsucht werden darf;
+sie sich im Gewahrsam einer Person befinden, die gemäss §
+45 durchsucht werden darf;
 2.
 Verdacht besteht, dass sich in ihnen eine Person befindet, die
 widerrechtlich festgehalten wird, die festgenommen oder in
@@ -1041,7 +1049,7 @@ Die Sachen werden gekennzeichnet und in amtliche Verwahrung genommen.
 Verwertung, Vernichtung
 
 Eine sichergestellte Sache darf – unter Vorbehalt der Bestimmungen
-der Strafprozessordnung 14) – verwertet werden, wenn
+der Strafprozessordnung 15) – verwertet werden, wenn
 1.
 sie von der berechtigten Person trotz Aufforderung nicht innert drei Monaten abgeholt wird. Die Verwertungsfolge ist in
 der Abholungsaufforderung anzudrohen;
@@ -1087,7 +1095,7 @@ der Kosten abhängig gemacht werden. Wird die Bezahlung nach erfolgloser Ansetzu
 Verwertung erfolgen.
 1
 
-14)
+15)
 
 § 54 Abs. 1: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO
 vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
@@ -1246,7 +1254,8 @@ Entzug der Bewilligung
 Die Kantonspolizei kann die Bewilligung entziehen bzw. aberkennen, wenn
 1.
 die Voraussetzungen für die Erteilung nicht mehr gegeben
-sind oder nachträglich ein Verweigerungsgrund bekannt wird;
+sind oder nachträglich ein Verweigerungsgrund bekannt
+wird;
 2.
 Inhaberinnen oder Inhaber oder deren Organe bei der Ausübung ihrer Tätigkeiten zu berechtigten Klagen Anlass geben.
 1
@@ -1284,8 +1293,6 @@ die technischen Aufschaltbedingungen;
 bei welchen Risiken eine technisch ausgelöste direkte Alarmierung der Kantonspolizei zulässig ist;
 3.
 die Massnahmen bei einer Häufung von Fehlalarmen;
-4.
-die Gebühren.
 1
 
 20
@@ -1294,8 +1301,10 @@ die Gebühren.
 
 Polizeigesetz
 
+4.
 § 68.
 
+die Gebühren.
 Übertragung von polizeilichen Aufgaben
 
 Der Regierungsrat kann polizeiliche Aufgaben durch Vertrag an die
@@ -1356,7 +1365,7 @@ Ausführungsbestimmungen
 
 Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
 2
-Die Kantonspolizei erlässt aufgrund dieses Gesetzes und der Strafprozessordnung 15) die notwendigen Dienstvorschriften.
+Die Kantonspolizei erlässt aufgrund dieses Gesetzes und der Strafprozessordnung 16) die notwendigen Dienstvorschriften.
 1
 
 § 73.
@@ -1378,13 +1387,13 @@ Wer eine Tätigkeit nach § 62 ausübt, hat innert einem Jahr nach Inkrafttreten
 Inkrafttreten
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt. 16)
+wird vom Regierungsrat nach Eintritt der Rechtskraft wirksam erklärt. 17)
 1
 
 § 72 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO
 vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
-16)
+17)
 §§ 1–32, 34–37 und 38–75 wirksam seit 1. 7 1997, § 33 wirksam seit 1. 7. 1999.
-15)
+16)
 
 22
