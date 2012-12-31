@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "212.1"
 title: "Vollziehungsverordnung über das Zivilstandswesen"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/212.1/versions/887/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/212.1/versions/1097/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20551"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung über das Zivilstandswesen
 
 (Kantonale Zivilstandsverordnung, kant. ZStV)
 
-Vom 28. April 1981 (Stand 1. Januar 2009)
+Vom 28. April 1981 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -119,9 +119,9 @@ beschliesst:
 
 ###### § 21 Findelkind
 
-<sup>1</sup> Die Zuger Polizei meldet die Auffindung eines Findelkindes dem Zivilstandsamt, der Vormundschaftsbehörde und dem Untersuchungsrichteramt. \*
+<sup>1</sup> Die Zuger Polizei meldet die Auffindung eines Findelkindes dem Zivilstandsamt, der Kindes- und Erwachsenenschutzbehörde (KESB) und dem Untersuchungsrichteramt. \*
 
-<sup>2</sup> Die Vormundschaftsbehörde gibt dem Findelkind einen Familiennamen und einen Vornamen. \*
+<sup>2</sup> Die KESB gibt dem Findelkind einen Familiennamen und einen Vornamen. \*
 
 <sup>3</sup> Das Untersuchungsrichteramt stellt Erhebungen an über die Abstammung und den Geburtsort des Findelkindes und teilt das Ergebnis dem Zivilstandsamt mit. \*
 
@@ -210,6 +210,8 @@ GS 22, 49
 | 02.10.2007 | 01.01.2008 | § 23 | totalrevidiert | GS 29, 349 |
 | 08.07.2008 | 01.01.2009 | § 1 | totalrevidiert | GS 29, 847 |
 | 08.07.2008 | 01.01.2009 | § 2 | totalrevidiert | GS 29, 847 |
+| 27.11.2012 | 01.01.2013 | § 21 Abs. 1 | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 21 Abs. 2 | geändert | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -238,7 +240,9 @@ GS 22, 49
 | § 19 | 18.05.2004 | 01.07.2004 | aufgehoben | GS 28, 121 |
 | § 20 | 18.05.2004 | 01.07.2004 | aufgehoben | GS 28, 121 |
 | § 21 Abs. 1 | 18.05.2004 | 01.07.2004 | geändert | GS 28, 121 |
+| § 21 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 21 Abs. 2 | 18.04.2004 | 01.07.2004 | geändert | GS 28, 121 |
+| § 21 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 21 Abs. 3 | 11.07.2000 | 26.08.2000 | eingefügt | GS 26, 699 |
 | § 22 Abs. 1 | 18.05.2004 | 01.07.2004 | geändert | GS 28, 121 |
 | § 22 Abs. 2 | 11.07.2000 | 26.08.2000 | geändert | GS 26, 699 |
