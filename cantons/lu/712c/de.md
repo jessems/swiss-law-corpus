@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "712c"
 title: "Verordnung zum Schutz der Moore"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/60776/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/60778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11501"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 712c
 Verordnung
 zum Schutz der Moore
-vom 2. November 1999* (Stand 1. März 2012)
+vom 2. November 1999* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 23 Absatz 1 des Gesetzes über den Natur- und Landschaftsschutz vom
@@ -67,7 +67,7 @@ M22 im Massstab 1:5000 vom 2. November 1999, im Schutzplan M21 im Massstab
 Die im Plan M20 mit «Alg» bezeichneten Flächen sind geschützte Amphibienlaichgebiete.
 3
 Die Schutzpläne sind Bestandteil dieser Verordnung. Sie liegen in den Gemeinden
-Ballwil, Entlebuch, Escholzmatt, Flühli, Hasle, Hohenrain, Marbach, Root und
+Ballwil, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Hohenrain, Root und
 Schüpfheim, auf deren Gebiet sich die Moore oder Amphibienlaichgebiete befinden,
 und in der Dienststelle Landwirtschaft und Wald 5 zur Einsicht auf. 6
 
@@ -108,7 +108,7 @@ Gemäss Änderung vom 18. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 200
 den §§ 2, 5, 11 und 16–18 die Bezeichnung «Dienststelle Umwelt und Energie» durch «Dienststelle
 Landwirtschaft und Wald» ersetzt.
 6
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 349).
 
 Nr. 712c
 
@@ -148,6 +148,7 @@ Die Bewirtschafterinnen und Bewirtschafter pflegen und bewirtschaften die gesch�
 2
 
 Die Dienststelle Landwirtschaft und Wald kann mit den Bewirtschafterinnen und Bewirtschaftern Pflege- und Bewirtschaftungsvereinbarungen abschliessen.
+
 3
 
 Ist der Schutz wegen besonderer Verhältnisse oder neuer Erkenntnisse nicht mehr gewährleistet, sind die Vereinbarungen anzupassen.
@@ -234,6 +235,7 @@ Nr. 712c
 5
 
 4
+
 Die Massnahmen für die naturgemässe Waldbewirtschaftung werden in Absprache mit
 dem Bewirtschafter oder der Bewirtschafterin von der Dienststelle Landwirtschaft und
 Wald fallweise festgelegt. 10
@@ -244,6 +246,7 @@ Wald fallweise festgelegt. 10
 Mähen
 In der Zone Mahd und in der Zone mit leichter Düngung (ohne Pufferzonen) ist die
 Vegetation einmal pro Jahr zu schneiden.
+
 1
 
 2
@@ -291,7 +294,6 @@ Beweiden
 Die Bewirtschafterinnen und Bewirtschafter wählen eine Bestossung, die dem Standort
 und der Ertragsfähigkeit der Weideflächen angepasst ist. Sie sorgen dafür, dass durch
 das Weiden keine Trittschäden entstehen. Die Bestossung ist wenn nötig anzupassen.
-
 1
 
 2
