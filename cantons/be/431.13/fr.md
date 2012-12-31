@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "431.13"
 title: "Verordnung über die Erziehungsberatung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/116014/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/116017/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21206"
 format: "pdf"
 ---
@@ -81,8 +81,8 @@ d'un représentant ou d'une représentante du corps médical,
 
 e
 
-d'un représentant ou d'une représentante du domaine des tutelles ou de la protection de
-l'enfance.
+d'un représentant ou d'une représentante du domaine de la protection de l'enfant et de l'adulte
+[Teneur du 24. 10. 2012] .
 
 2 Le chef ou la cheffe de la Section du service psychologique pour enfants et adolescents de l'Office de
 
@@ -130,8 +130,8 @@ que les questions de locaux et d'infrastructures;
 d
 
 soutiennent la collaboration entre les services psychologiques pour enfants et adolescents et les
-SPP, les inspections scolaires régionales, le corps médical, les écoles, les autorités de tutelle et
-les institutions du domaine psychosocial et
+SPP, les inspections scolaires régionales, le corps médical, les écoles, les autorités de protection
+de l'enfant et de l'adulte [Teneur du 24. 10. 2012] et les institutions du domaine psychosocial et
 
 e
 
@@ -167,3 +167,6 @@ le chancelier: Nuspliger
 Appendice
 24.3.2010 O
 ROB 10–30; en vigueur dès le 1. 1. 2011
+Modification
+24.10.2012 O
+ROB 12–97 (art. 15); O sur la protection de l'enfant et de l'adulte (OPEA); en vigueur dès le 1. 1. 2013
