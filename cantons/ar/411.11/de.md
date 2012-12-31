@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.11"
 title: "Verordnung zu den Disziplinarmassnahmen"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/8748/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/8749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2422"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ format: "pdf"
 Verordnung
 zu den Disziplinarmassnahmen
 (Disziplinarverordnung)
-vom 25. März 2003 (Stand 1. August 2003)
+vom 25. März 2003 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 22 Abs. 3 und Art. 19 Abs. 3 des Gesetzes vom 24. September 2000 über Schule und Bildung1) sowie Art. 26 und Art. 21 Abs. 2 und
+gestützt auf Art. 22 Abs. 3 und Art. 19 Abs. 3 des Gesetzes vom 24. Sep tember 2000 über Schule und Bildung1) sowie Art. 26 und Art. 21 Abs. 2 und
 3 der Verordnung vom 26. März 2001 zum Gesetz über Schule und Bildung2),
 verordnet:
 Art. 1
@@ -48,20 +48,21 @@ Kollektiv- und Körperstrafen sind nicht erlaubt.
 Art. 3
 1
 
+Disziplinarmassnahmen durch Lehrende und Schulleitungen
+
 Lehrende können insbesondere folgende Massnahmen anordnen:
 
 a)
-1)
-2)
-
-Disziplinarmassnahmen durch Lehrende und Schulleitungen
 
 mündliche oder schriftliche Ermahnung;
 
+1)
+
 bGS 411.0
 bGS 411.1
-
-830
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 830
+2)
 
 1
 
@@ -104,20 +105,16 @@ der Schulkommission die Anordnung von Massnahmen nach Abs. 3 beantragen.
 
 Die Schulkommission kann erzieherische oder therapeutische schulbegleitende Massnahmen nach vorgängiger schriftlicher Verwarnung anordnen.
 Sind die Erziehungsberechtigten mit den Massnahmen nicht einverstanden,
-werden die Vormundschaftsbehörden informiert. Die Erziehungsberechtigten
-können an den Kosten beteiligt werden.
+wird die Kindes- und Erwachsenenschutzbehörde informiert. Die Erziehungsberechtigten können an den Kosten beteiligt werden. *
 4
 
 Die Schulkommission kann überdies:
 
-a)
+a) * der Kindes- und Erwachsenenschutzbehörde oder Jugendanwaltschaft
+entsprechende Massnahmen beantragen, oder
 b)
-
-der Vormundschaftsbehörde oder Jugendanwaltschaft entsprechende
-Massnahmen beantragen, oder
 dem Gemeinderat die Verfügung des Schulaustrittes nach dem Besuch des achten Schuljahres oder die Ablehnung des Übertrittes in ein
 freiwilliges Schuljahr beantragen.
-
 Art. 5
 1
 
@@ -174,3 +171,57 @@ Die Verordnung tritt am 1. August 2003 in Kraft.
 VRPG (bGS 143.1)
 
 3
+
+411.11
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+11.12.2012
+11.12.2012
+
+4
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+
+Element
+Art. 4 Abs. 3
+Art. 4 Abs. 4, a)
+
+Änderung
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
+
+Ausserrhodische Gesetzessammlung
+
+411.11
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 4 Abs. 3
+Art. 4 Abs. 4, a)
+
+Beschluss
+11.12.2012
+11.12.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
+
+5
