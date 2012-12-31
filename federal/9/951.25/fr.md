@@ -4,8 +4,8 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Loi fédérale du 6 octobre 2006 sur les aides financières aux organisations de cautionnement en faveur des PME"
 lang: "fr"
-version: "2007-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20070715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20070715-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ moyennes entreprises
 
 951.25
 
-du 6 octobre 2006 (Etat le 15 juillet 2007)
+du 6 octobre 2006 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 103 de la Constitution1,
@@ -75,7 +75,7 @@ FF 2006 2915
 
 951.25
 
-Crédit
+Instituts de crédit
 
 Section 2
 
@@ -156,7 +156,7 @@ RS 952.0
 RS 901.2
 RS 837.0
 
-Aides financières aux organisations de cautionnement en faveur des PME - LF
+Aides financières aux organisations de cautionnement en faveur des PME. LF
 
 951.25
 
@@ -196,10 +196,10 @@ Art. 9
 
 Reconnaissance et surveillance
 
-1 Le Département fédéral de l’économie (département) reconnaît sur demande les
+1 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)7
 
-organisations qui remplissent les conditions fixées aux art. 3 et 4. La reconnaissance
-peut être assortie de charges.
+reconnaît sur demande les organisations qui remplissent les conditions fixées aux
+art. 3 et 4. La reconnaissance peut être assortie de charges.
 2 Il contrôle si les conditions et les charges sont respectées. A cet effet, les organisa-
 
 tions bénéficiaires mettent à sa disposition les informations nécessaires.
@@ -210,21 +210,28 @@ Art. 10
 
 Voies de droit
 
-Les décisions du département peuvent faire l’objet d’un recours au Tribunal administratif fédéral.
+Les décisions du DEFR peuvent faire l’objet d’un recours au Tribunal administratif
+fédéral.
+
+7
+
+Nouvelle expression selon le ch. I 37 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
+de cette mod. dans tout le texte.
+
+3
+
+951.25
 
 Section 4
+
+Instituts de crédit
 
 Evaluation
 
 Art. 11
 Le Conseil fédéral fait rapport régulièrement à l’Assemblée fédérale sur l’efficacité,
 l’opportunité et le caractère économique de la présente loi.
-
-3
-
-951.25
-
-Crédit
 
 Section 5
 
@@ -235,9 +242,9 @@ Art. 12
 Exécution
 
 1 Le Conseil fédéral édicte les dispositions d’exécution.
-2 Le département est chargé de l’exécution de la présente loi. Il peut déléguer à des
+2 Le DEFR est chargé de l’exécution de la présente loi. Il peut déléguer à des tiers
 
-tiers des tâches d’exécution de la loi.
+des tâches d’exécution de la loi.
 3 La délégation de tâches d’exécution s’effectue par mandat de prestations.
 
 Art. 13
@@ -246,20 +253,10 @@ Abrogation et modification du droit en vigueur
 
 1 L’arrêté fédéral du 22 juin 1949 tendant à encourager les coopératives de caution-
 
-nement des arts et métiers7 est abrogé.
+nement des arts et métiers8 est abrogé.
 2 Les actes mentionnés ci-après sont modifiés comme suit:
 
-1. Loi fédérale du 25 juin 1976 encourageant l’octroi de cautionnements
-et de contributions au service de l’intérêt dans les régions de montagne8
-Art. 10, al. 4
-...
-2. Loi du 25 juin 1982 sur l’assurance-chômage9
-Art. 71a, al. 2
-...
-Art. 71b, al. 2
-...
-Art 71d, al. 1
-...
+...9
 Art. 14
 
 Disposition transitoire
@@ -267,24 +264,7 @@ Disposition transitoire
 Les cautionnements accordés avant l’entrée en vigueur de la présente loi continuent
 à être traités sur la base de l’arrêté fédéral du 22 juin 1949 tendant à encourager les
 coopératives de cautionnement des arts et métiers10.
-
-7
-8
-9
-10
-
-4
-
-RO 1949 II 1761, 1968 100
-RS 901.2. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 837.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RO 1949 II 1761, 1968 100
-
-Aides financières aux organisations de cautionnement en faveur des PME - LF
-
 Art. 15
-
-951.25
 
 Référendum et entrée en vigueur
 
@@ -295,16 +275,16 @@ Date de l’entrée en vigueur
 Art. 1 à 12: 15 mars 200711
 Art. 13 à 15: 15 juillet 200712
 
+8
+9
+10
 11
 12
 
-ACF du 28 fév. 2007 (RO 2007 697)
+4
+
+[RO 1949 II 1761, 1968 100]
+Les mod. peuvent être consultées au RO 2007 693.
+[RO 1949 II 1761, 1968 100]
+ACF du 28 fév. 2007
 Art. unique, al. 1 de l’O du 27 juin 2007 (RO 2007 3363)
-
-5
-
-951.25
-
-6
-
-Crédit
