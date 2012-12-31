@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/378"
 title: "Ordonnance du DEFR du 18 juin 2010 sur l'exécution de la surveillance du marché conformément à la section 5 de l'ordonnance sur la sécurité des produits (OComp-OSPro)"
 short: "OComp-OSPro"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-378-20100701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/378/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-378-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 930.111.5
-Ordonnance du DFE
+Ordonnance du DEFR
 sur l’exécution de la surveillance
 du marché conformément à la section 5 de l’ordonnance
 sur la sécurité des produits
-du 18 juin 2010 (Etat le 1er juillet 2010)
+du 18 juin 2010 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie (DFE),
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu les art. 20, al. 2, 21, al. 3, et 26 de l’ordonnance du 19 mai 2010 sur la sécurité
-des produits (OSPro)1,
-vu l’art. 13b, al. 1, de l’ordonnance du 23 juin 1999 sur les ascenseurs2,
+des produits (OSPro)2,
+vu l’art. 13b, al. 1, de l’ordonnance du 23 juin 1999 sur les ascenseurs3,
 arrête:
 Art. 1
 
@@ -62,20 +62,23 @@ Art. 2
 
 Dans la présente ordonnance, le terme «entreprise» revêt le même sens que dans
 l’art. 1, al. 2, de l’ordonnance du 19 décembre 1983 sur la prévention des accidents
-(OPA)3.
+(OPA)4.
 Art. 3
 
 Compétences
 
 L’annexe de la présente ordonnance règle quel organe de contrôle est compétent
 pour quelle catégorie de produits.
-
 RO 2010 2867
 1
-RS 930.111
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 2
-RS 819.13
+RS 930.111
 3
+RS 819.13
+4
 RS 832.30
 
 1
@@ -109,10 +112,10 @@ Art. 7
 
 Financement par le supplément de prime
 
-Les organes d’exécution de la loi fédérale du 20 mars 1981 sur l’assuranceaccidents4 qui, conformément aux art. 22 à 24 OSPro, effectuent la surveillance du
+Les organes d’exécution de la loi fédérale du 20 mars 1981 sur l’assuranceaccidents5 qui, conformément aux art. 22 à 24 OSPro, effectuent la surveillance du
 marché dans les entreprises financent leurs dépenses par le supplément de prime
 pour la prévention des accidents et maladies professionnels conformément à
-l’art. 91, let. f, OPA5, lorsque les recettes des émoluments perçus sur la base de
+l’art. 91, let. f, OPA6, lorsque les recettes des émoluments perçus sur la base de
 l’OSPro ne suffisent pas à couvrir leurs frais.
 Art. 8
 
@@ -128,17 +131,17 @@ Art. 9
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 août 2005 sur les compétences dans l’exécution de la LSIT6 est
-abrogée.
+L’ordonnance du DFE du 23 août 2005 sur les compétences dans l’exécution de la
+législation sur la sécurité des installations et appareils techniques et sur son financement7 est abrogée.
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2010.
 
-4
 5
 6
+7
 
 2
 
@@ -158,7 +161,7 @@ Catégories de produits et organes de contrôle compétents
 Catégorie de produits
 
 a. machines et quasi-machines, en particulier
-celles visées à l’art. 1, al. 3, de l’ordonnance du 2 avril 2008 sur les machines7:
+celles visées à l’art. 1, al. 3, de l’ordonnance du 2 avril 2008 sur les machines8:
 1. dans les entreprises, à l’exception des
 produits visés au ch. 3,
 2. hors des entreprises, en particulier dans
@@ -189,7 +192,7 @@ médical,
 3. au soudage, au coupage et aux procédés
 apparentés utilisant le gaz;
 
-7
+8
 
 Organe de contrôle compétent
 
@@ -241,11 +244,11 @@ accidents (bpa)
 
 d. récipients à pression et équipements sous
 pression, en particulier ceux visés par
-l’ordonnance du 20 novembre 2002 relative aux équipements sous pression8 et par
+l’ordonnance du 20 novembre 2002 relative aux équipements sous pression9 et par
 l’ordonnance du 20 novembre 2002 sur les
-récipients à pression simples9;
+récipients à pression simples10;
 e. ascenseurs visés à l’art. 1 de l’ordonnance
-du 23 juin 1999 sur les ascenseurs10:
+du 23 juin 1999 sur les ascenseurs11:
 1. dans les entreprises,
 2. hors des entreprises;
 
@@ -279,9 +282,9 @@ des let. a à g de la présente annexe:
 1. dans les entreprises, à l’exception des
 produits visés au ch. 3,
 
-8
 9
 10
+11
 
 4
 
