@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.150.10"
 title: "Arrêté d'exécution de la loi du 10 novembre 1920 concernant les émoluments"
 lang: "fr"
-version: "2012-05-02"
-source: "https://www.lexfind.ch/tolv/53804/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/53805/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10118"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi du 10 novembre 1920 concernant
 les émoluments
 
 Etat au
-2 mai 2012
+1er janvier 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 arrête:
@@ -104,7 +104,7 @@ Retrait d'une autorisation .............................................
 2.000.–
 1.000.–
 
-3. Commerce des agents thérapeutiques / dispositifs médicaux3)
+3. Commerce des agents thérapeutiques / dispositifs médicaux 3)
 Autorisation d'ouvrir et exploiter, y compris le
 renouvellement
 – une pharmacie publique, une pharmacie d'hôpital ...
@@ -172,7 +172,7 @@ Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet immédiat
 250.–
 
 152.150.10
-5. Interruption de grossesse4)
+5. Interruption de grossesse 4)
 6.5)
 c) Police du commerce
 1. Commerce des vins
@@ -256,7 +256,7 @@ loi sur les améliorations structurelles dans l'agriculture (LASA), du 10
 novembre 1999, un émolument de 120 francs est perçu.
 Art. 1b9) 1Les décisions formatrices ou de constatation rendues en application
 de l'article 10, alinéa 1, lettres a, b et d, de la loi d'introduction de la loi fédérale
-sur le bail à ferme agricole, du 14 octobre 198610), sont soumises à un
+sur le bail à ferme agricole, du 14 octobre 1986 10), sont soumises à un
 émolument de 50 francs; celles rendues en application des lettres c, e et f, à
 un émolument de 120 francs.
 2
@@ -551,9 +551,71 @@ Art. 1g17) Les travaux d'expertise dans les domaines mentionnés aux articles
 1a à 1e et qui ne font pas l'objet d'une décision, ainsi que les travaux
 d'expertise sollicités en matière agricole, sont soumis à un émolument calculé
 selon le temps consacré sur la base d'un tarif horaire de 120 francs hors taxes.
-Art. 218) Les divers émoluments perçus par les départements sont fixés
+Recouvrement
+
+Art. 1h18) 1L'office du contentieux général dans le cadre de ses activités de
+recouvrement est habilité à facturer au débiteur les émoluments suivants:
+a. Pour chaque introduction d'une réquisition de poursuite ......
+b. Pour chaque ouverture d'un dossier lié à un propriétaire
+immobilier ............................................................................
+c. Pour des facilités de paiement, hors plan de désendettement et
+par dossier, dont le montant dû est supérieur ou égal à
+Fr. 5.000.- ............................................................................
+d. Pour des facilités de paiement de propriétaires immobiliers, hors
+plan de désendettement et par dossier, dont le montant dû est
+supérieur ou égal à Fr. 5.000.- .............................................
+e. Pour chaque demande de radiation de poursuite ..................
+f. Pour des recherches, par heure de travail ............................
+g. Pour des travaux administratifs exceptionnels, par heure de
+travail ....................................................................................
+h. Pour chaque décompte hors procédure dont le montant cumulé
+de créances est inférieur à Fr. 5.000.- ...................................
+i. Pour chaque décompte hors procédure dont le montant cumulé
+de créances est supérieur ou égal à Fr. 5.000.- ...................
+j. Dans le cadre du traitement de la convention de
+désendettement, une avance de frais forfaitaire de Fr. 600.- sera
+demandée pour les créances dont le montant cumulé ne
+dépasse pas Fr. 500.000.-; un complément de Fr. 100.- est
+prélevé pour toute tranche supplémentaire de créance de
+Fr. 100.000.-.
+
+30.–
+50.–
+
+30.–
+80.–
+50.–
+80.–
+150.–
+50.–
+100.–
+
+2
+
+L'office du contentieux général peut percevoir les émoluments par avance.
+
+3
+
+Les émoluments liés au recouvrement sont assimilés à un titre exécutoire au
+sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
+Art. 219) Les divers émoluments perçus par les départements sont fixés
 comme suit:
-a) 19)
+
+16)
+
+Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
+96)
+17)
+o
+Teneur selon A du 12 décembre 1994 (FO 1994 N 97) et A du 13 décembre 2006 (FO 2006
+N° 96)
+18)
+Introduit par A du 16 janvier 2013 (FO 2013 N° 3) avec effet rétroactif au 1er janvier 2013
+
+6
+
+152.150.10
+a) 20)
 b) taxes et émoluments perçus en application de la loi sur la police cantonale,
 du 23 mars 1988, et du règlement d'exécution de ladite loi, du 19 avril 1989:
 
@@ -579,24 +641,6 @@ rapport ou d'un dossier);
 ou suite à une perte de chargement sur autoroute ou semi-autoroute
 nécessitant la fermeture d'une voie; y compris les remorquages effectués
 par le personnel du garage;
-
-16)
-
-Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
-96)
-17)
-o
-Teneur selon A du 12 décembre 1994 (FO 1994 N 97) et A du 13 décembre 2006 (FO 2006
-N° 96)
-18)
-Teneur selon A du 25 août 2004 (FO 2004 N° 67), A du 24 mai 2006 (FO 2006 N° 39) et A
-du 15 novembre 2006 (FO 2006 N° 88)
-19)
-Abrogé par R du 4 novembre 1992 (RLN XVI 551)
-
-6
-
-152.150.10
 – traitement des données d'un enregistreur de données (RAG 1000/2000 ou
 autre).
 Tarif de 80 francs par heure / homme:
@@ -617,6 +661,16 @@ Tarif de 100 francs par prestation:
 – utilisation d'un éthylomètre ou d'un test de dépistage de la drogue et des
 médicaments avec résultat positif;
 – ivresse au volant sans accident
+19)
+
+Teneur selon A du 25 août 2004 (FO 2004 N° 67), A du 24 mai 2006 (FO 2006 N° 39) et A
+du 15 novembre 2006 (FO 2006 N° 88)
+20)
+Abrogé par R du 4 novembre 1992 (RLN XVI 551)
+
+7
+
+152.150.10
 Tarif de 50 francs par prestation:
 – arrangement lors d'un accident;
 – utilisation d'une balance pour poids lourds, en cas de surcharge, (sauf si
@@ -638,15 +692,18 @@ Tarif de 100 francs par prestation:
 Tarif de 70 francs par prestation:
 – croquis hors rapport (SIJ).
 Tarif de 50 francs par prestation:
-– fourniture de cassettes vidéo;
-– fourniture d'une cassette audio;
-– fourniture de supports informatiques (DVD ou CD);
+–
+–
+–
+–
+–
 
-7
+fourniture de cassettes vidéo;
+fourniture d'une cassette audio;
+fourniture de supports informatiques (DVD ou CD);
+fourniture de sable absorbant (Milloïl), par sac;
+bande de marquage, par rouleau.
 
-152.150.10
-– fourniture de sable absorbant (Milloïl), par sac;
-– bande de marquage, par rouleau.
 Tarif de 25 francs par prestation:
 – piquets de clôture, les 100 pièces.
 Tarif de 10 francs par prestation:
@@ -663,6 +720,10 @@ Tarif de 20 francs par prestation:
 – taxe de base pour une moto.
 Tarif de 2 francs par kilomètre:
 – utilisation d'une automobile.
+
+8
+
+152.150.10
 Tarif de 1 fr.50 par kilomètre:
 – utilisation d'une moto;
 – utilisation d'une automobile ou d'une moto pour des engagements à
@@ -682,22 +743,10 @@ de la sécurité et des finances, service de la comptabilité.
 L'établissement de forfaits autres que ceux prévus ci-devant est de la
 compétence du commandant de la police cantonale ou du chef de section
 concerné.
-Art. 2a20)
-Art. 2b21)
-Art. 2c22)
-
-20)
-
-Abrogé par A du 4 juillet 1983 (RLN IX 322)
-Abrogé par A du 4 juillet 1983 (RLN IX 322)
-22)
-Abrogé par A du 4 juillet 1983 (RLN IX 322)
-21)
-
-8
-
-152.150.10
-Art. 323) 1Le Conseil d'Etat, les départements, la chancellerie d'Etat et les
+Art. 2a21)
+Art. 2b22)
+Art. 2c23)
+Art. 324) 1Le Conseil d'Etat, les départements, la chancellerie d'Etat et les
 unités administratives qui en dépendent perçoivent, pour les diverses
 déclarations, autorisations et attestations qu'ils sont appelés à délivrer et qui
 ne sont pas prévues par le présent arrêté ou par d'autres dispositions légales
@@ -713,13 +762,31 @@ d'autres dispositions légales ou réglementaires.
 L'émolument peut dépasser ces montants lorsque l'intervention de
 l'administration se heurte à des difficultés considérables ou nécessite un travail
 particulièrement important.
-Art. 3a24) Lorsqu'un émolument comprend un minimum et un maximum, il est
+Art. 3a25) Lorsqu'un émolument comprend un minimum et un maximum, il est
 fixé dans chaque cas selon les instructions émises par le département
 compétent.
-Art. 3b25) Pour toutes les décisions prises par la police cantonale en tant
+Art. 3b26) Pour toutes les décisions prises par la police cantonale en tant
 qu’autorité compétente au sens de la LArm, de l’OArm et de son arrêté
 d’exécution, les émoluments suivants seront perçus:
 a) décision de séquestre provisoire, selon l’OArm (annexe 1,
+21)
+
+Abrogé par A du 4 juillet 1983 (RLN IX 322)
+Abrogé par A du 4 juillet 1983 (RLN IX 322)
+23)
+Abrogé par A du 4 juillet 1983 (RLN IX 322)
+24)
+Teneur selon A du 11 décembre 1989 (RLN XIV 381) et A du 8 septembre 2004 (FO 2004 N°
+71)
+25)
+Introduit par A du 30 décembre 1977 (RLN VI 824)
+26)
+Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
+22)
+
+9
+
+152.150.10
 let. j) ........................................................................................
 b) décision de séquestre définitif et frais de mise en vente /
 de destruction .........................................................................
@@ -731,9 +798,9 @@ d) décision de séquestre définitif après séquestre provisoire .......
 100 francs
 100 francs
 
-Art. 3c26) Pour la délivrance d’une attestation pour perte de documents
+Art. 3c27) Pour la délivrance d’une attestation pour perte de documents
 d’identité par la police cantonale, le montant de 30 francs sera perçu.
-Art. 3d27) La police cantonale percevra un montant propre au type de
+Art. 3d28) La police cantonale percevra un montant propre au type de
 véhicule séquestré et placé sous sa garde:
 motocycle .............................................................................
 voiture automobile légère ......................................................
@@ -743,27 +810,10 @@ voiture automobile légère ....................................................
 ou 7 francs/jour
 véhicule lourd ....................................................................... 540 francs/mois
 ou 21 francs/jour
-
-23)
-
-Teneur selon A du 11 décembre 1989 (RLN XIV 381) et A du 8 septembre 2004 (FO 2004 N°
-71)
-24)
-Introduit par A du 30 décembre 1977 (RLN VI 824)
-25)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-26)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-27)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-
-9
-
-152.150.10
-Art. 3e28) La police cantonale neuchâteloise perçoit la somme de 5 francs
+Art. 3e29) La police cantonale neuchâteloise perçoit la somme de 5 francs
 pour les badges simples et de 20 francs pour les badges muni d’une carte
 électronique, destinés aux collaborateurs des autres services de l’Etat.
-Art. 3f29) Pour toutes les décisions prises par la police cantonale concernant
+Art. 3f30) Pour toutes les décisions prises par la police cantonale concernant
 les demandes d’autorisation en matière d’utilisation d’explosifs, les
 émoluments suivants seront perçus:
 autorisation d’utilisation annuelle .................................................
@@ -774,19 +824,39 @@ diverses attestations ..........................................................
 50 francs
 20 francs
 
-Art. 3g30)
+Art. 3g31)
 Avis au plaignant .........................................................................
 
 30 francs
 
-Art. 431)
-Art. 4a32)
+Art. 432)
+Art. 4a33)
 Art. 5 Sont abrogées toutes dispositions contraires au présent arrêté,
 notamment:
 1. le tableau annexé au règlement d’exécution, du 17 mai 1901, de la loi sur
 l’exercice des professions ambulantes, du 24 janvier 1888
 2. l'arrêté du 18 janvier 1907 fixant la taxe à percevoir pour les
 cinématographes et trottoirs roulants;
+27)
+
+Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
+Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
+29)
+Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
+30)
+Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
+31)
+Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
+32)
+o
+Abrogé par A du 13 décembre 1993 (FO 1993 N 98)
+33)
+Abrogé par A du 4 mars 1985 (RLN XI 15)
+28)
+
+10
+
+152.150.10
 3. l'arrêté du 29 janvier 1909 fixant le tarif des émoluments à percevoir pour
 les autorisations de loteries et de tombolas;
 4. l'arrêté du 12 mai 1916 concernant les émoluments de chancellerie, de
@@ -804,31 +874,14 @@ itinérant;
 10. l'arrêté du 8 août 1919 modifiant et complétant celui, du 12 mai 1916,
 concernant les émoluments de chancellerie, de préfecture et de
 départements.
-
-28)
-
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-30)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
-31)
-o
-Abrogé par A du 13 décembre 1993 (FO 1993 N 98)
-32)
-Abrogé par A du 4 mars 1985 (RLN XI 15)
-29)
-
-10
-
-152.150.10
 Art. 6 Le présent arrêté entrera en vigueur le 15 janvier 1921.
 
-Disposition transitoire à la modification du 11 avril 198433)
+Disposition transitoire à la modification du 11 avril 198434)
 Le présent arrêté entre en vigueur:
-– dans les cas des articles 1 et 3, le 1er janvier 1984;
-– dans le cas de l'article 2, le 1er mai 1984.
+– dans les cas des articles 1 et 3, le 1 er janvier 1984;
+– dans le cas de l'article 2, le 1 er mai 1984.
 
-33)
+34)
 
 RLN X 158
 
