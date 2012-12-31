@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-187-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ indennità di perdita di guadagno
 834.11
 
 (OIPG)
-del 24 novembre 2004 (Stato 1° gennaio 2012)
+del 24 novembre 2004 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale
@@ -628,16 +628,13 @@ a.
 
 che applica l’accordo del 21 giugno 199911 tra la Confederazione svizzera,
 da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
+
 RS 0.142.112.681
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
-di applicazione del regolamento (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal Regolamento (CE) n. 118/97 del Consiglio, del
-2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal Regolamento
-(CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999, pag. 1).
-RS 0.831.109.268.1/.11 Una versione consolidata provvisoria del testo dei regolamenti
-(CEE) n. 1408/71 e n. 574/72, ivi comprese le modifiche introdotte mediante il
-regolamento (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale
-delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta
-Ufficiale della Comunità europea.
+R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del R (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal
+R (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal R (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12
+feb. 1999, pag. 1).
+Una versione consolidata provvisoria del testo dei R (CEE) n. 1408/71 e n. 574/72, ivi
+comprese le mod. introdotte mediante il R (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
 RS 0.142.112.681
 
 9
@@ -698,16 +695,13 @@ ha comunque, pur avendo già perso il diritto a percepire il salario, diritto al
 
 10
 
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
-di applicazione del regolamento (CEE) n. 1408/71, GU L 74 del
-27 mar. 1972, pag. 1 (parimenti codificato dal Regolamento (CE) n. 118/97 del Consiglio,
-del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal Regolamento (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del
-12 feb. 1999, pag. 1).
-RS 0.831.109.268.1/.11 Una versione consolidata provvisoria del testo dei regolamenti
-(CEE) n. 1408/71 e n. 574/72, ivi comprese le modifiche introdotte mediante il
-regolamento (CE) del Consiglio n. 307/1999, può essere richiesta all’Ufficio federale
-delle assicurazioni sociali, 3003 Berna. Fa fede solo la versione pubblicata sulla Gazzetta
-Ufficiale della Comunità europea.
+R (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di applicazione del R (CEE) n. 1408/71, GU L 74 del 27 mar. 1972, pag. 1 (parimenti codificato dal
+R (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997, pag. 1); modificato da ultimo dal R (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del 12
+feb. 1999, pag. 1).
+Una versione consolidata provvisoria del testo dei R (CEE) n. 1408/71 e n. 574/72, ivi
+comprese le mod. introdotte mediante il regolamento (CE) del Consiglio n. 307/1999, può
+essere richiesta all’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa fede solo la
+versione pubblicata sulla Gazzetta Ufficiale della Comunità europea.
 RS 837.0
 
 834.11
@@ -778,16 +772,17 @@ dipendente, il datore di lavoro è tenuto ad attestare, mediante il formulario p
 l’esercizio del diritto all’indennità, il salario determinante per il calcolo della stessa,
 il salario versato durante il periodo di diritto all’indennità nonché la durata
 dell’impiego.
-3 Per la madre che, al momento del parto, è disoccupata o incapace al lavoro, ma che
 
-prima del periodo di disoccupazione o di incapacità al lavoro ha esercitato
-un’attività lucrativa, l’ultimo datore di lavoro attesta, sul formulario per l’esercizio
 11
 
 834.11
 
 Indennità per perdita di guadagno
 
+3 Per la madre che, al momento del parto, è disoccupata o incapace al lavoro, ma che
+
+prima del periodo di disoccupazione o di incapacità al lavoro ha esercitato
+un’attività lucrativa, l’ultimo datore di lavoro attesta, sul formulario per l’esercizio
 del diritto all’indennità, il salario determinante per il calcolo della stessa nonché la
 durata dell’impiego.
 Art. 35
@@ -812,55 +807,48 @@ Contributi
 
 1 I contributi ammontano allo 0,5 per cento del reddito dell’attività lucrativa. Nei
 
-limiti della tavola scalare di cui agli articoli 16 e 21 OAVS, i contributi sono calcolati come segue:
+limiti della tavola scalare giusta gli articoli 16 e 21 OAVS17, i contributi sono calcolati come segue:
 Reddito annuo dell’attività lucrativa
 di almeno fr.
 
 ma inferiore a fr.
 
-9 300
-16 900
-21 200
-23 500
-25 800
-28 100
-30 400
-32 700
-35 000
-37 300
-39 600
-41 900
-44 200
-46 500
-48 800
-51 100
-53 400
+9 400
+17 200
+21 700
+24 000
+26 300
+28 600
+30 900
+33 200
+35 500
+37 800
+40 100
+42 400
+44 700
 
-16 900
-21 200
-23 500
-25 800
-28 100
-30 400
-32 700
-35 000
-37 300
-39 600
-41 900
-44 200
-46 500
-48 800
-51 100
-53 400
-55 700
+17 200
+21 700
+24 000
+26 300
+28 600
+30 900
+33 200
+35 500
+37 800
+40 100
+42 400
+44 700
+47 000
 
 15
 16
+17
 
 12
 
-Tasso di contributo in percentuale del reddito
-dell’attività lucrativa
+Tasso di contributo in percentuale
+del reddito dell’attività lucrativa
 
 0,269
 0,276
@@ -875,22 +863,42 @@ dell’attività lucrativa
 0,365
 0,378
 0,397
-0,417
-0,436
-0,455
-0,474
 
 RS 831.10
-Nuovo testo giusta il n. I dell'O del 24 set. 2010, vigore dal 1° gen. 2011 fino
+Nuovo testo giusta il n. I dell’O del 24 set. 2010, vigore dal 1° gen. 2011 fino
 al 31 dic. 2015 (RU 2010 4589).
+RS 831.101
 
 834.11
 
 Ordinanza
 
+Reddito annuo dell’attività lucrativa
+di almeno fr.
+
+ma inferiore a fr.
+
+47 000
+49 300
+51 600
+53 900
+
+49 300
+51 600
+53 900
+56 200
+
+Tasso di contributo in percentuale
+del reddito dell’attività lucrativa
+
+0,417
+0,436
+0,455
+0,474. 18
+
 2 Le persone che non esercitano un’attività lucrativa versano un contributo da 23 a
 
-1150 franchi annui. Gli articoli 28–30 OAVS si applicano per analogia.17
+1150 franchi annui. Gli articoli 28–30 OAVS si applicano per analogia.19
 Art. 37
 
 Conteggio dei contributi per i lavoratori salariati
@@ -907,7 +915,7 @@ ta di guadagno e per l’assicurazione contro la disoccupazione prelevati sull�
 direttamente assieme al rimborso dell’indennità o attraverso un accredito ad hoc.
 3 I contributi per gli assegni familiari nell’agricoltura versati dal datore di lavoro
 
-sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF18. La cassa
+sulla base dell’indennità gli vengono rimborsati o assieme a quest’ultima o attraverso un accredito ad hoc, conformemente all’articolo 18 capoverso 1 LAF20. La cassa
 di compensazione addebita il montante corrispondente al conto dei contributi prelevati in virtù della LAF.
 4 La cassa di compensazione deduce dalle indennità che versa o direttamente a
 lavoratori salariati oppure a datori di lavoro non soggetti all’obbligo di versare
@@ -920,9 +928,29 @@ persona assicurata come reddito da attività lucrativa.
 tori salariati.
 6
 
-L’articolo 34d OAVS19 concernente il salario di poco conto non è applicabile.20
+L’articolo 34d OAVS21 concernente il salario di poco conto non è applicabile.22
 
+18
+19
+20
+21
+22
+
+Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 fino
+al 31 dic. 2015 (RU 2012 6349).
+Nuovo testo giusta il n. 3 dell’all. all’O del 19 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4759).
+RS 836.1
+RS 831.101
+Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5191).
+
+13
+
+834.11
 Art. 38
+
+Indennità per perdita di guadagno
 
 Conteggio dei contributi per i lavoratori indipendenti
 e per le persone che non esercitano un’attività lucrativa
@@ -933,26 +961,7 @@ e per le persone che non esercitano un’attività lucrativa
 l’assicurazione per l’invalidità e per l’indennità di perdita di guadagno applicando la
 stessa aliquota valida per i lavoratori salariati. Inscrive l’indennità soggetta a contributi sul conto individuale della persona assicurata come reddito da attività lucrativa.
 2 Sull’assegno per spese di custodia non sono prelevati contributi.
-
-17
-18
-19
-20
-
-Nuovo testo giusta il n. 3 dell'all. all'O del 19 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4759).
-RS 836.1
-RS 831.101
-Nuovo testo giusta il n. I dell'O del 30 set. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5191).
-
-13
-
-834.11
-
-Indennità per perdita di guadagno
-
-3 L’articolo 19 OAVS21 concernente le rimunerazioni di poco momento provenienti
+3 L’articolo 19 OAVS23 concernente le rimunerazioni di poco momento provenienti
 da attività accessorie non è applicabile.
 
 Art. 39
@@ -968,7 +977,7 @@ Crediti per restituzione di rendite irrecuperabili
 (art. 20 LIPG)
 
 Ai crediti per restituzione di rendite irrecuperabili è applicato l’articolo 79bis
-OAVS22.
+OAVS24.
 Art. 41
 
 Copertura delle spese di amministrazione
@@ -988,25 +997,11 @@ Disposizioni applicabili
 
 Se la LIPG e la presente ordinanza non stabiliscono altrimenti, sono applicabili per
 analogia le disposizioni del capo quarto come pure degli articoli 34–43, 200–203,
-205–211, 212bis e 213 OAVS23.
+205–211, 212bis e 213 OAVS25.
 
-Capitolo 4: Disposizioni finali
-Art. 43
-
-Esecuzione
-
-1 Il Dipartimento federale dell’interno è incaricato dell’esecuzione.
-2 Può emanare disposizioni d’esecuzione concernenti gli organi di esecuzione come
-
-pure, d’accordo con il Dipartimento federale della difesa, della protezione della
-popolazione e dello sport e il Dipartimento federale dell’economia, raccomandazioni
-rivolte ai contabili dell’esercito e della protezione civile, ai responsabili per
-l’organizzazione della formazione di monitori per Gioventù e Sport (G+S) e agli
-organi responsabili dell’esecuzione del servizio civile.
-
-21
-22
 23
+24
+25
 
 14
 
@@ -1018,6 +1013,18 @@ RS 831.101
 
 Ordinanza
 
+Capitolo 4: Disposizioni finali
+Art. 43
+
+Esecuzione
+
+1 Il Dipartimento federale dell’interno è incaricato dell’esecuzione.
+2 Può emanare disposizioni d’esecuzione concernenti gli organi di esecuzione come
+
+pure, d’accordo con il Dipartimento federale della difesa, della protezione della
+popolazione e dello sport e il Dipartimento federale dell’economia, della formazione
+e della ricerca26, raccomandazioni rivolte ai contabili dell’esercito e della protezione
+civile, ai responsabili per l’organizzazione della formazione di monitori per Gioventù e Sport (G+S) e agli organi responsabili dell’esecuzione del servizio civile.
 Art. 44
 
 Diritto previgente: abrogazione
@@ -1025,19 +1032,19 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 24 dicembre 195924 sulle indennità per perdita di guadagno
+ordinanza del 24 dicembre 195927 sulle indennità per perdita di guadagno
 (OIPG)
 
 2.
 
-ordinanza del 31 luglio 197225 sulle indennità per perdita di guadagno ai
+ordinanza del 31 luglio 197228 sulle indennità per perdita di guadagno ai
 partecipanti ai corsi per monitori di «Gioventù e Sport»
 
 Art. 45
 
 Modifica del diritto vigente
 
-…26
+…29
 Art. 46
 
 Disposizione transitoria
@@ -1051,11 +1058,16 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2005.
 
-24
-
-25
 26
 
+27
+
+28
+29
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 [RU 1959 2240, 1964 332, 1969 324, 1973 2056 2153, 1976 63, 1981 1020 art. 5,
 1983 919 art. 5, 1987 1397, 1992 1842, 1994 2177, 1996 2685 app. 3 n. 9, 1999 1854,
 2002 723 all. 2 n. 8 3350 3942, 2003 5215 n. II, 2004 4377]
