@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.200"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.200/versions/1416/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/271.200/versions/1595/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1397"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz, VRPG)
 
-Vom 04.12.2007 (Stand 01.01.2011)
+Vom 04.12.2007 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -151,10 +151,10 @@ beschliesst:
 
 <sup>3</sup> Unter Vorbehalt von Sonderbestimmungen in anderen Erlassen können vor den Verwaltungsjustizbehörden, ausgenommen dem Versicherungsgericht, nur Anwältinnen oder Anwälte eine Partei verbeiständen oder vertreten. Hievon sind ausgenommen \*
 
-- a) \* das Handeln eines Ehegatten für den andern, von eingetragenen Partnern füreinander, von Eltern für mündige Kinder und umgekehrt sowie von Geschwistern füreinander,
+- a) \* das Handeln eines Ehegatten für den andern, von eingetragenen Partnern füreinander, von Eltern für volljährige Kinder und umgekehrt sowie von Geschwistern füreinander,
 - b) \* bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften ausser dem Handeln von Organen auch das Handeln eines Mitglieds eines Organs in einer mündlichen Verhandlung,
 - c) \* das Handeln eines Prokuristen,
-- d) \* das Handeln von handlungsfähigen Personen im erst- und zweitinstanzlichen Verfahren in Schuldbetreibungs- und Konkurssachen gemäss § 20 Abs. 1 und 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005[^1].
+- d) \* …
 
 <sup>4</sup> Wer ordentliches Mitglied einer Behörde ist, kann vor dieser nicht als Beistand oder Vertretung handeln.
 
@@ -325,7 +325,7 @@ beschliesst:
 
 <sup>2</sup> Unter den gleichen Voraussetzungen kann einer Partei eine unentgeltliche Rechtsvertretung bestellt werden, wenn es die Schwere einer Massnahme oder die Rechtslage rechtfertigt und die Vertretung zur gehörigen Wahrung der Interessen der Partei notwendig ist.
 
-<sup>2<sup>bis</sup></sup> Auf gemeinsames Gesuch kann den Parteien nach den Bestimmungen des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EG ZPO) vom 23. März 2010[^2] eine unentgeltliche Mediation bewilligt werden. \*
+<sup>2<sup>bis</sup></sup> Auf gemeinsames Gesuch kann den Parteien nach den Bestimmungen des Einführungsgesetzes zur Schweizerischen Zivilprozessordnung (EG ZPO) vom 23. März 2010[^1] eine unentgeltliche Mediation bewilligt werden. \*
 
 <sup>3</sup> Im Übrigen gelten die Bestimmungen des Zivilprozessrechts. \*
 
@@ -430,6 +430,8 @@ beschliesst:
 
 <sup>2</sup> Sie ist unter Vorbehalt einer anderslautenden Weisung der entscheidkompetenten Behörde berechtigt, alle notwendigen Anordnungen zu treffen und Beweise abzunehmen, um das Verfahren zum Sachentscheid zu führen.
 
+<sup>3</sup> Endet das Verfahren durch Vergleich, Klageanerkennung, Klagerückzug oder aus anderen Gründen ohne Entscheid, schreibt sie es ab. \*
+
 ###### § 48 Bindung an Beschwerdebegehren
 
 <sup>1</sup> Die Verwaltungsbehörden sind an die Beschwerdebegehren nicht gebunden. Zum Nachteil der beschwerdeführenden Partei können sie aber den angefochtenen Entscheid nur ändern, wenn dies in den Beschwerdebegehren verlangt wird, die Voraussetzungen des Widerrufs gegeben sind oder andere Vorschriften dies vorsehen. Die Betroffenen sind vorher anzuhören.
@@ -461,11 +463,11 @@ beschliesst:
 
 <sup>1</sup> Mit Beschwerde können unter Vorbehalt besonderer gesetzlicher Bestimmungen alle Mängel des Verfahrens und des angefochtenen Entscheids geltend gemacht werden.
 
-### 4.2.4. Beschwerde an ein Spezialverwaltungsgericht
+### 4.2.4. Beschwerde an das Spezialverwaltungsgericht \*
 
 ###### § 53 Geltungsbereich und Verfahren
 
-<sup>1</sup> Die Beschwerde an ein Spezialverwaltungsgericht ist in den vom Gesetz vorgesehenen Fällen zulässig.
+<sup>1</sup> Die Beschwerde an das Spezialverwaltungsgericht ist in den vom Gesetz vorgesehenen Fällen zulässig. \*
 
 <sup>2</sup> Das Verfahren richtet sich unter Vorbehalt besonderer Bestimmungen nach den Regeln für das verwaltungsgerichtliche Beschwerdeverfahren. Für die Beschwerdegründe gilt § 52.
 
@@ -473,7 +475,7 @@ beschliesst:
 
 ###### § 54 Grundsatz und Ausnahmen
 
-<sup>1</sup> Gegen letztinstanzliche Entscheide der Verwaltungsbehörden und, wenn vorgesehen, gegen Entscheide der Spezialverwaltungsgerichte ist die Verwaltungsgerichtsbeschwerde zulässig.
+<sup>1</sup> Gegen letztinstanzliche Entscheide der Verwaltungsbehörden und gegen Entscheide des Spezialverwaltungsgerichts ist die Verwaltungsgerichtsbeschwerde zulässig. \*
 
 <sup>2</sup> Ausgeschlossen ist die Beschwerde in folgenden Sachbereichen:
 
@@ -503,7 +505,7 @@ beschliesst:
 <sup>3</sup> Die Rüge der Unangemessenheit ist zulässig
 
 - a) bei Sprungbeschwerden,
-- b) bei der Fürsorgerischen Freiheitsentziehung,
+- b) \* …
 - c) bei Erteilung und Entzug von Führerausweisen,
 - d) bei Immissionen,
 - e) bei der Kostenverteilung zwischen Personen des öffentlichen Rechts,
@@ -529,17 +531,17 @@ beschliesst:
 
 <sup>1</sup> Die Beschwerde an das Versicherungsgericht ist in den vom Gesetz vorgesehenen Fällen zulässig.
 
-<sup>2</sup> Wenn das Verfahren nicht bundesrechtlich geregelt ist, richtet es sich nach den Art. 27–54 und 56–61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^3], im Übrigen nach den Regeln über das verwaltungsgerichtliche Beschwerdeverfahren. Sonderbestimmungen in anderen Erlassen bleiben vorbehalten.
+<sup>2</sup> Wenn das Verfahren nicht bundesrechtlich geregelt ist, richtet es sich nach den Art. 27–54 und 56–61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^2], im Übrigen nach den Regeln über das verwaltungsgerichtliche Beschwerdeverfahren. Sonderbestimmungen in anderen Erlassen bleiben vorbehalten.
 
 ## 4.3. Verwaltungsrechtliche Klagen
 
-### 4.3.1. Klage an ein Spezialverwaltungsgericht
+### 4.3.1. Klage an das Spezialverwaltungsgericht \*
 
 ###### § 59 Zuständigkeit
 
-<sup>1</sup> Die Klage an ein Spezialverwaltungsgericht ist in den vom Gesetz vorgesehenen Fällen zulässig.
+<sup>1</sup> Die Klage an das Spezialverwaltungsgericht ist in den vom Gesetz vorgesehenen Fällen zulässig. \*
 
-<sup>2</sup> Sind in Sachgebieten Spezialverwaltungsgerichte für Beschwerdeentscheide eingesetzt, erstreckt sich deren Zuständigkeit auch auf das Klageverfahren.
+<sup>2</sup> Ist in Sachgebieten das Spezialverwaltungsgericht für Beschwerdeentscheide eingesetzt, erstreckt sich dessen Zuständigkeit auch auf das Klageverfahren. \*
 
 <sup>3</sup> Das Verfahren richtet sich unter Vorbehalt besonderer Bestimmungen nach den Regeln für das Klageverfahren vor Verwaltungsgericht.
 
@@ -549,9 +551,9 @@ beschliesst:
 
 <sup>1</sup> Das Verwaltungsgericht urteilt als einzige Instanz über
 
-- a) Streitigkeiten aus verwaltungsrechtlichen Verträgen, wenn nicht ein Spezialverwaltungsgericht zuständig ist,
+- a) \* Streitigkeiten aus verwaltungsrechtlichen Verträgen, wenn nicht das Spezialverwaltungsgericht zuständig ist,
 - b) Streitigkeiten über Konzessionen sowie über wohlerworbene Rechte an öffentlichen Sachen, wenn nicht die Verwaltungsgerichtsbeschwerde zulässig ist,
-- c) vermögensrechtliche Streitigkeiten, an denen der Kanton, eine Gemeinde oder eine öffentlich-rechtliche Körperschaft oder Anstalt des kantonalen oder kommunalen Rechts beteiligt ist, wenn nicht die Verwaltungsgerichtsbeschwerde gegeben oder ein Zivil- oder ein Spezialverwaltungsgericht zuständig ist,
+- c) \* vermögensrechtliche Streitigkeiten, an denen der Kanton, eine Gemeinde oder eine öffentlich-rechtliche Körperschaft oder Anstalt des kantonalen oder kommunalen Rechts beteiligt ist, wenn nicht die Verwaltungsgerichtsbeschwerde gegeben oder ein Zivilgericht oder das Spezialverwaltungsgericht zuständig ist,
 - d) öffentlich-rechtliche Streitigkeiten in anderen Angelegenheiten, wenn in Rechtspositionen von Privaten eingegriffen wird, ohne dass ein Entscheid ergeht oder Klage vor einer anderen Instanz erhoben werden kann.
 
 ###### § 61 Vorverfahren
@@ -564,7 +566,7 @@ beschliesst:
 
 <sup>1</sup> Das mit der Instruktion betraute Mitglied des Verwaltungsgerichts kann den Parteien einen schriftlichen Vergleichsvorschlag zur Stellungnahme unterbreiten oder sie zu einer Vermittlungsverhandlung einladen.
 
-###### § 63 Verweisung auf die Zivilprozessordnung
+###### § 63 Verweisung auf das Zivilprozessrecht \*
 
 <sup>1</sup> Im Übrigen kommen die Bestimmungen des Zivilprozessrechts sinngemäss zur Anwendung. \*
 
@@ -672,7 +674,7 @@ beschliesst:
 
 ###### § 78 Geld- und Sicherheitsleistungen
 
-<sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide werden nach den Vorschriften des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^4] vollstreckt. Sie stehen einschliesslich derjenigen der landeskirchlichen Organe gemäss Art. 80 Abs. 2 des Bundesgesetzes vollstreckbaren gerichtlichen Urteilen gleich.
+<sup>1</sup> Auf Geldzahlung oder Sicherheitsleistung lautende Entscheide werden nach den Vorschriften des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^3] vollstreckt. Sie stehen einschliesslich derjenigen der landeskirchlichen Organe gemäss Art. 80 Abs. 2 des Bundesgesetzes vollstreckbaren gerichtlichen Urteilen gleich.
 
 ###### § 79 Vollstreckung von Klageentscheiden
 
@@ -684,7 +686,7 @@ beschliesst:
 
 <sup>2</sup> Die Behörde hat sich bei der Vollstreckung des mildesten jeweils geeigneten Zwangsmittels zu bedienen; sie kann Dritte beauftragen und polizeiliche Hilfe in Anspruch nehmen.
 
-<sup>3</sup> Anstelle oder neben den in Absatz 1 genannten Zwangsmitteln kann die für den Fall des Ungehorsams vorgesehene Strafe angedroht werden. Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung gemäss Art. 292 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^5] angedroht werden.
+<sup>3</sup> Anstelle oder neben den in Absatz 1 genannten Zwangsmitteln kann die für den Fall des Ungehorsams vorgesehene Strafe angedroht werden. Enthält der angewendete Erlass keine Strafbestimmung, kann die Bestrafung gemäss Art. 292 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^4] angedroht werden.
 
 ###### § 81 Zwangsandrohung
 
@@ -730,7 +732,7 @@ i.V. Ommerli
 
 *Ablauf der Referendumsfrist: 9. Juni 2008*
 
-*Inkrafttreten: 1. Januar 2009*[^6]
+*Inkrafttreten: 1. Januar 2009*[^5]
 
 2008 S. 329
 
@@ -755,6 +757,19 @@ i.V. Ommerli
 | 23.03.2010 | 01.01.2011 | § 63 Abs. 1 | geändert | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 64 Abs. 3 | geändert | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 79 Abs. 1 | geändert | 2010/5-07 |
+| 06.12.2011 | 01.01.2013 | § 14 Abs. 3, lit. a) | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 14 Abs. 3, lit. d) | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 47 Abs. 3 | eingefügt | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | Titel 4.2.4. | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 53 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 54 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 55 Abs. 3, lit. b) | aufgehoben | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | Titel 4.3.1. | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 59 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 59 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 60 Abs. 1, lit. a) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 60 Abs. 1, lit. c) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 63 | Titel geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -765,22 +780,34 @@ i.V. Ommerli
 | § 13 Abs. 2, lit. b) | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 14 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 14 Abs. 3, lit. a) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 14 Abs. 3, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 14 Abs. 3, lit. b) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
 | § 14 Abs. 3, lit. c) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
 | § 14 Abs. 3, lit. d) | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 14 Abs. 3, lit. d) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 24 Abs. 4 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 26 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 34 | 23.03.2010 | 01.01.2011 | Titel geändert | 2010/5-07 |
 | § 34 Abs. 2<sup>bis</sup> | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
 | § 34 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 47 Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| Titel 4.2.4. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 53 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 54 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 54 Abs. 2, lit. a) | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 259 |
+| § 55 Abs. 3, lit. b) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/6-03 |
+| Titel 4.3.1. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 59 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 59 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 60 Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 60 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 63 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
 | § 63 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 64 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 79 Abs. 1 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 
-[^1]: SAR 231.200
-[^2]: SAR 221.200
-[^3]: SR 830.1
-[^4]: SR 281.1
-[^5]: SR 311.0
-[^6]: RRB vom 21. Mai 2008 (AGS 2008 S. 376)
+[^1]: SAR 221.200
+[^2]: SR 830.1
+[^3]: SR 281.1
+[^4]: SR 311.0
+[^5]: RRB vom 21. Mai 2008 (AGS 2008 S. 376)
