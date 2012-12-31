@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "850.111.1"
 title: "Arrêté fixant les normes applicables en matière d'aide sociale"
 lang: "fr"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/49268/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9297"
 format: "pdf"
 ---
@@ -613,9 +613,10 @@ des parents et
 allocations
 familiales
 
-Art. 39 1 L'autorité tutélaire arrête la contribution des parents au montant
-déterminé pour les placements à l'Institut St-Germain, selon l'arrêté annuel du
-Département fixant les prix de pension dans les institutions jurassiennes.
+Art. 39 1 L'Autorité de protection de l'enfant et de l'adulte arrête la contribution
+des parents au montant déterminé pour les placements à l'Institut St-Germain,
+selon l'arrêté annuel du Département fixant les prix de pension dans les
+institutions jurassiennes.5)
 2
 
 Lorsque les parents ne disposent pas de revenus ou ne disposent que de
@@ -661,11 +662,15 @@ Le chancelier : Sigismond Jacquod
 3)
 4)
 
+5)
+
 RSJU 850.1
 RSJU 832.115
 RS 210
 Nouveaux montants selon le ch. I de l'arrêté du 7 décembre 2010, en vigueur depuis le 1er
 février 2011
+Nouvelle teneur selon l'article 34 de l'ordonnance du 11 décembre 2012 concernant la
+protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
 
 11
 
