@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "800.011"
 title: "Standeskommissionsbeschluss über die Pflegefinanzierung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5769/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5771/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1520"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 800.011
 
@@ -17,7 +17,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2011
 
 Standeskommissionsbeschluss
 über die Pflegefinanzierung
-vom 30. November 2010
+vom 30. November 20101
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 38b Abs. 1 des Gesundheitsgesetzes vom 26. April 1998 sowie
@@ -26,18 +26,17 @@ beschliesst:
 
 l. Kostenbeteiligung von Patienten und Kanton
 Art. 1
-Die Patienten* beteiligen sich an den ambulanten Pflegeleistungen. Von der Patientenbeteiligung ausgenommen sind Leistungen der Akut- und Übergangspflege.
 1
 
+Die Patienten* beteiligen sich an den ambulanten Pflegeleistungen. Von der Patientenbeteiligung ausgenommen sind Leistungen der Akut- und Übergangspflege.
 2
 
-Die Patientenbeteiligung beträgt je Tag höchstens die Hälfte des bundesrechtlichen
-Maximums, gerundet auf 10 Rappen. Die Kostenbeteiligung bleibt auf eine Stunde
-pro Tag beschränkt und ist pro rata geschuldet.
+Die Patientenbeteiligung beträgt je Tag höchstens die Hälfte des bundesrechtlichen Maximums, gerundet auf 10 Rappen. Die Kostenbeteiligung bleibt auf eine
+Stunde pro Tag beschränkt und ist pro rata geschuldet.
 
 Patientenbeteiligung an ambulanter Pflege
 
-Art. 2
+Art. 22
 Der Kanton legt für die Leistungen nach Art. 7 Abs. 2 der Verordnung des EDI über
 Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September
 1995 (KLV) die Restkosten und die Finanzierung im Sinne von Art. 25a Abs. 1 des
@@ -90,12 +89,14 @@ Grundpflege
 
 --
 
+1 Mit Revision vom 4. Dezember 2012.
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+2 Abgeändert (lit. c) durch StKB vom 4. Dezember 2012 (Inkrafttreten: 1. Januar 2013).
 
 Restkosten und
 Finanzierung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 800.011
 
@@ -179,15 +180,16 @@ Minuten
 Pflegebedarf
 BESAPunkte
 
-normativ anrechenbare
-Pflegekosten
-pro Tag
+normativ anrechenbare Pflegekosten pro
+Tag
 
 Anteil Krankenversicherer (Art. 7a
 KLV)
 
-Anteil Patient (Art.
-25a Abs. 5
+Anteil
+Patient
+(Art. 25a
+Abs. 5
 KVG)
 
 Anteil
@@ -199,7 +201,7 @@ Kanton
 
 1-6
 
-10.50
+10.80
 
 9.00
 
@@ -213,7 +215,7 @@ Kanton
 
 7 - 13
 
-30.00
+32.40
 
 18.00
 
@@ -227,13 +229,13 @@ Kanton
 
 14 - 19
 
-49.50
+54.00
 
 27.00
 
 ≤ 21.60
 
-0.90
+5.40
 
 4
 
@@ -241,13 +243,13 @@ Kanton
 
 20 - 26
 
-69.00
+75.60
 
 36.00
 
 ≤ 21.60
 
-11.40
+18.00
 
 5
 
@@ -255,13 +257,13 @@ Kanton
 
 27 - 32
 
-88.50
+97.20
 
 45.00
 
 ≤ 21.60
 
-21.90
+30.60
 
 6
 
@@ -269,13 +271,13 @@ Kanton
 
 33 - 39
 
-108.00
+118.80
 
 54.00
 
 ≤ 21.60
 
-32.40
+43.20
 
 7
 
@@ -283,13 +285,13 @@ Kanton
 
 40 - 45
 
-127.50
+140.40
 
 63.00
 
 ≤ 21.60
 
-42.90
+55.80
 
 8
 
@@ -297,13 +299,13 @@ Kanton
 
 46 - 52
 
-147.00
+162.00
 
 72.00
 
 ≤ 21.60
 
-53.40
+68.40
 
 9
 
@@ -311,13 +313,13 @@ Kanton
 
 53 - 58
 
-166.50
+183.60
 
 81.00
 
 ≤ 21.60
 
-63.90
+81.00
 
 10
 
@@ -325,13 +327,13 @@ Kanton
 
 59 - 65
 
-186.00
+205.20
 
 90.00
 
 ≤ 21.60
 
-74.40
+93.60
 
 11
 
@@ -339,13 +341,13 @@ Kanton
 
 66 - 71
 
-205.50
+226.80
 
 99.00
 
 ≤ 21.60
 
-84.90
+106.20
 
 12
 
@@ -353,25 +355,25 @@ Kanton
 
 > 72
 
-225.00
+248.40
 
 108.00
 
 ≤ 21.60
 
-95.40
+118.80
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Art. 3
+Beiträge an
+Akut- und Übergangspflege
+
+Der Kanton beteiligt sich an den zwischen Krankenversicherern und Leistungserbringern vereinbarten Vergütungen für die Akut- und Übergangspflege mit 55 %.
+Die Restkosten gehen zu Lasten der Krankenversicherer.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 3
 
 800.011
-
-Art. 3
-Der Kanton beteiligt sich an den zwischen Krankenversicherern und Leistungserbringern vereinbarten Vergütungen für die Akut- und Übergangspflege mit 55 %. Die
-Restkosten gehen zu Lasten der Krankenversicherer.
-
-Beiträge an
-Akut- und Übergangspflege
 
 II. Organisationen mit Leistungsauftrag
 
@@ -423,19 +425,19 @@ den Beträgen zulasten Versicherer, Leistungsbezüger und Kanton.
 
 Die Kantonsbeiträge an die Kosten der Pflege werden direkt zwischen den Leistungserbringern und dem Kanton abgerechnet. Eine Verrechnung gegenüber den
 Versicherten oder den Versicherern ist ausgeschlossen.
+4
+
+Die Leistungsbezüger erhalten eine entsprechend reduzierte Rechnung, auf der
+jedoch die Beiträge von Kanton und Krankenversicherern ersichtlich sein müssen.
 
 Leistungsverrechnung
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 800.011
 
 4
 
-4
-
-Die Leistungsbezüger erhalten eine entsprechend reduzierte Rechnung, auf der
-jedoch die Beiträge von Kanton und Krankenversicherern ersichtlich sein müssen.
 IV. Schlussbestimmung
 
 Art. 7
