@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/142"
 title: "Regolamento di previdenza del 27 novembre 2008 per gli impiegati e i beneficiari di rendite della Cassa di previdenza PUBLICA (RP-PUBLICA)"
 short: "RP-PUBLICA"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/142/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-142-20120701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/142/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-142-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,15 @@ Regolamento di previdenza
 per gli impiegati e i beneficiari di rendite della
 Cassa di previdenza PUBLICA1
 (RP-PUBLICA)
-del 27 novembre 2008 (Stato 1° luglio 2012)
+del 27 novembre 2008 (Stato 1° gennaio 2013)
 
 1
 
-Questo R fa parte del contratto d’affiliazione del 27 nov. 2008 alla Cassa di previdenza
-PUBLICA (FF 2009 7995, 2010 8109, 2012 1263). Il testo e le sue mod. non sono
-pubblicati né nella RU né nella RS (RU 2012 891). Copie possono essere richieste presso
-PUBLICA o all’indirizzo Internet: www.publica.ch > Casse di previdenza
+Questo R di previdenza fa parte del contratto d’affiliazione del 27 nov. 2008 alla
+Cassa di previdenza PUBLICA (FF 2009 7995, 2010 8109, 2012 1263, 2013 2267).
+Non è pubblicato né nella RU né nella RS (RU 2012 891, 2013 1017). Può essere
+richiesto presso PUBLICA. Il testo è pure disponibile in Internet all’indirizzo
+www.publica.ch > Casse di previdenza.
 
 1
 
