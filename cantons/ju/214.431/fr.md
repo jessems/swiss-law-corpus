@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "214.431"
 title: "Décret sur l'établissement d'inventaires"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/46872/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/46874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8810"
 format: "pdf"
 ---
@@ -40,8 +40,8 @@ II. Exceptions
 
 L'inventaire successoral ou public tient lieu au besoin d'inventaire fiscal.
 
-Art. 27) 1 Il n'est en général pas dressé d'inventaire successoral ou fiscal au
-décès d'une personne qui, à sa mort, bénéficiait de prestations d'aide
+Art. 27) 1 Il n'est en général pas dressé d'inventaire successoral ou fiscal
+au décès d'une personne qui, à sa mort, bénéficiait de prestations d'aide
 sociale ni lorsqu'un compte final de tutelle ou de curatelle est établi.
 2
 
@@ -80,8 +80,8 @@ et Administration de district. Celle-ci fait également dresser l'inventaire
 public prescrit par l'article 592 du Code civil suisse (art. 9a LiCC).
 3
 
-L'inventaire public selon l'article 398, alinéa 3, du Code civil suisse est
-ordonné par l'autorité tutélaire de surveillance.
+L'inventaire public selon l'article 405, alinéa 3, du Code civil suisse est
+ordonné par l'autorité de protection de l'enfant et de l'adulte.14)
 V. Organes
 1. Autorité de
 surveillance
@@ -105,8 +105,8 @@ prescriptions de la législation sur le notariat; les article 66 et 67 ci-après
 sont réservés.
 2
 
-Toute plainte est présentée au Département de la Justice11). Celui-ci peut,
-au besoin, remplacer le notaire par un autre.
+Toute plainte est présentée au Département de la Justice11). Celui-ci
+peut, au besoin, remplacer le notaire par un autre.
 c) Emoluments
 
 Art. 7 1 Les contestations visant le montant des honoraires et débours
@@ -115,8 +115,9 @@ régissant le notariat.
 2
 
 L'administrateur de la masse, chaque héritier, le tuteur, le curateur,
-l'autorité tutélaire et, quand les frais sont à la charge de l'Etat, le Service
-des contributions, peuvent demander la taxation de la note.
+l'autorité de protection de l'enfant et de l'adulte et, quand les frais sont à la
+charge de l'Etat, le Service des contributions, peuvent demander la
+taxation de la note.14)
 
 2
 
@@ -124,28 +125,29 @@ des contributions, peuvent demander la taxation de la note.
 
 V. Secret
 
-Art. 8 1 Tous les organes officiels coopérant à la procédure des scellés et à
-l'établissement de l'inventaire sont tenus d'observer le secret à l'égard des
-tiers sur leurs constatations.
+Art. 8 1 Tous les organes officiels coopérant à la procédure des scellés et
+à l'établissement de l'inventaire sont tenus d'observer le secret à l'égard
+des tiers sur leurs constatations.
 2
 
-Il n'y a pas de secret envers les autorités fiscales et de justice fiscale de la
-Confédération, du canton et des communes. D'autres autorités et offices ont
-le droit d'obtenir des renseignements quand ceux-ci leur sont nécessaires
-dans l'accomplissement de tâches officielles.
+Il n'y a pas de secret envers les autorités fiscales et de justice fiscale de
+la Confédération, du canton et des communes. D'autres autorités et offices
+ont le droit d'obtenir des renseignements quand ceux-ci leur sont
+nécessaires dans l'accomplissement de tâches officielles.
 3
 
-S'il est fait état d'un intérêt légitime, les héritiers peuvent être indiqués aux
-personnes prouvant avoir des créances envers le défunt.
+S'il est fait état d'un intérêt légitime, les héritiers peuvent être indiqués
+aux personnes prouvant avoir des créances envers le défunt.
 SECTION 2 : Procédure des scellés
 I. Cas de scellés
 
 Art. 9 1 Une procédure des scellés est introduite au décès d'une personne
 lorsque :
-a) cette personne vivait seule et ne faisait pas l'objet d'une mesure
-tutélaire;
+a)14) cette personne vivait seule et ne faisait pas l'objet d'une mesure de
+protection;
 b) un de ses héritiers le demande;
-c) le Service des contributions requiert cette mesure;
+c)
+le Service des contributions requiert cette mesure;
 d) l'autorité communale compétente juge cette mesure opportune.7)
 2
 
@@ -164,14 +166,14 @@ communale appose les scellés.
 III. Communication du décès
 
 Art. 11 1 Les officiers de l'état civil sont tenus de communiquer à l'autorité
-communale compétente, dès qu'ils en ont connaissance, tout décès qui leur
-est déclaré. La communication se fait par envoi d'un avis officiel ou, en cas
-d'urgence, de toute autre manière.7)
+communale compétente, dès qu'ils en ont connaissance, tout décès qui
+leur est déclaré. La communication se fait par envoi d'un avis officiel ou, en
+cas d'urgence, de toute autre manière.7)
 2
 
 Le préposé aux sellés indique sur l'avis reçu les jour et heure de la
-communication, en certifiant cette mention par sa signature. Il annexe ladite
-pièce au procès-verbal de scellés.
+communication, en certifiant cette mention par sa signature. Il annexe
+ladite pièce au procès-verbal de scellés.
 
 3
 
@@ -219,8 +221,8 @@ personnes qu'il représentait dans leurs obligations fiscales.
 Si des clefs de coffres-forts, de trésors, etc., se trouvent sous la garde de
 tiers, le préposé aux scellés se les fait délivrer et les met sous scellés, ou
 bien il les prend en garde. Il informe les tiers, par lettre recommandée, qu'il
-leur est interdit, jusqu'à établissement de l'inventaire, de disposer des biens
-conservés par eux.
+leur est interdit, jusqu'à établissement de l'inventaire, de disposer des
+biens conservés par eux.
 3
 
 Tous avoirs et dépôts du défunt, ou des personnes qu'il représentait dans
@@ -243,10 +245,10 @@ VII. Conservation
 des objets
 
 Art. 15 1 La personne préposée aux scellés place dans un meuble ou un
-local, sur lequel elle appose les scellés, les papiers-valeurs, objets précieux,
-documents, collections et clefs qui ont été découverts, si cette mesure est
-nécessaire pour assurer l'établissement de l'inventaire. Elle peut aussi les
-déposer auprès de la Recette et Administration de district.7)
+local, sur lequel elle appose les scellés, les papiers-valeurs, objets
+précieux, documents, collections et clefs qui ont été découverts, si cette
+mesure est nécessaire pour assurer l'établissement de l'inventaire. Elle
+peut aussi les déposer auprès de la Recette et Administration de district.7)
 2
 
 Relativement au choix des meubles ou locaux à mettre sous scellés, on
@@ -259,8 +261,8 @@ dans tous les cas.
 VIII. Exceptions
 
 Art. 16 1 Les polices d'assurance-vie, d'assurance-rente et d'assuranceaccidents seront laissées aux héritiers et bénéficiaires, afin qu'ils puissent
-faire valoir leurs droits, une fois que leur existence, leur montant et les noms
-des intéressés ont été consignés au procès-verbal de scellés.
+faire valoir leurs droits, une fois que leur existence, leur montant et les
+noms des intéressés ont été consignés au procès-verbal de scellés.
 2
 
 Les espèces seront laissées à la disposition des proches aux besoins
@@ -271,33 +273,35 @@ consignées au procès-verbal.
 3
 
 Au cas où la procédure des scellés de livres d'affaires nuirait à la
-continuation d'une entreprise, elle peut être remplacée par d'autres mesures
-appropriées, telles que l'établissement d'un procès-verbal précis concernant
-le caractère, l'étendue et le contenu essentiel desdits livres.
+continuation d'une entreprise, elle peut être remplacée par d'autres
+mesures appropriées, telles que l'établissement d'un procès-verbal précis
+concernant le caractère, l'étendue et le contenu essentiel desdits livres.
 IX. Procès verbal
 de scellés
 
 Art. 17 1 Le préposé dresse au sujet de la procédure des scellés un
 procès-verbal énonçant les formalités observées, le lieu où les objets sont
-conservés (art. 14, al. 2, et art. 15, al. 1), ainsi que les noms des personnes
-qui ont assisté à l'opération. Les héritiers et représentants d'héritiers, qui ont
-participé à la procédure des scellés, doivent signer le procès-verbal; s'ils
-refusent, ce fait y sera consigné.
+conservés (art. 14, al. 2, et art. 15, al. 1), ainsi que les noms des
+personnes qui ont assisté à l'opération. Les héritiers et représentants
+d'héritiers, qui ont participé à la procédure des scellés, doivent signer le
+procès-verbal; s'ils refusent, ce fait y sera consigné.
 2
 
-Le procès-verbal énoncera également si, lors de la procédure des scellés,
-il n'a été trouvé aucun autre objet que ceux qui servaient à l'usage
-personnel du défunt, et de même, si ce dernier ne possédait pas de revenu.
-X. Remise du
-procès-verbal
-
-Art. 18 1 Le préposé aux scellés envoie son procès-verbal à la commune, à
-l'intention de la Recette et Administration de district, en règle générale dans
-les vingt-quatre heures qui suivent la procédure des scellés.
+Le procès-verbal énoncera également si, lors de la procédure des
+scellés, il n'a été trouvé aucun autre objet que ceux qui servaient à l'usage
+personnel du défunt, et de même, si ce dernier ne possédait pas de
+revenu.
 
 5
 
 214.431
+
+X. Remise du
+procès-verbal
+
+Art. 18 1 Le préposé aux scellés envoie son procès-verbal à la commune,
+à l'intention de la Recette et Administration de district, en règle générale
+dans les vingt-quatre heures qui suivent la procédure des scellés.
 2
 
 …9)
@@ -309,11 +313,12 @@ Administration de district, en y joignant un extrait du registre d'impôts.
 XI. Registre des
 scellés
 
-Art. 197) L'autorité communale compétente tient un registre des procédures
-de scellés effectuées. Elle y mentionne la date du décès, de l'exécution de
-la procédure des scellés, de l'apposition des scellés et, cas échéant, de leur
-levée, ainsi que celle de l'envoi du procès-verbal à la Recette et
-administration de district.
+Art. 197)
+L'autorité communale compétente tient un registre des
+procédures de scellés effectuées. Elle y mentionne la date du décès, de
+l'exécution de la procédure des scellés, de l'apposition des scellés et, cas
+échéant, de leur levée, ainsi que celle de l'envoi du procès-verbal à la
+Recette et administration de district.
 SECTION 3 : Etablissement de l'inventaire
 
 I. Ordonnance
@@ -324,12 +329,12 @@ héritiers
 Art. 207) 1 Quand les conditions d'un inventaire successoral ou fiscal sont
 remplies, la Recette et Administration de district en informe les héritiers
 connus. Elle attire leur attention sur leur droit de requérir un inventaire
-public dans le délai légal (art. 580 CC) et les invite à proposer le notaire qui
-devra dresser l'inventaire.
+public dans le délai légal (art. 580 CC) et les invite à proposer le notaire
+qui devra dresser l'inventaire.
 2
 
-Lorsqu'aucun héritier ne demande l'inventaire public dans les huit jours, la
-Recette et Administration de district ordonne l'inventaire successoral ou
+Lorsqu'aucun héritier ne demande l'inventaire public dans les huit jours,
+la Recette et Administration de district ordonne l'inventaire successoral ou
 fiscal et désigne le notaire. Elle notifie sa décision aux héritiers connus, au
 notaire, ainsi qu'à la commune de domicile du défunt.
 3
@@ -352,19 +357,19 @@ Administration de district charge le notaire proposé par les héritiers de
 dresser l'inventaire et lui remet le dossier. Lorsque les héritiers ne
 proposent aucun notaire ou en proposent plusieurs, la Recette et
 Administration de district désigne le notaire.7)
-2
-
-S'il est ordonné un inventaire public, la Recette et Administration de district
-communique au notaire le nom de l'administrateur de la masse.
 
 6
 
 214.431
+2
 
+S'il est ordonné un inventaire public, la Recette et Administration de
+district communique au notaire le nom de l'administrateur de la masse.
 3
 
 Les héritiers peuvent, dans les dix jours, recourir auprès du juge
 administratif contre la décision de la Recette et Administration de district. 7)
+
 3. Lieu et
 moment où
 l'inventaire est
@@ -374,16 +379,16 @@ Art. 22 1 Le notaire procède sans retard à l'inventaire.
 2
 
 Il informe les héritiers, au moins trois jours à l'avance, des lieu, date et
-heure de l'inventaire, en les invitant à y participer. Il sera tenu compte autant
-que possible des vœux des héritiers concernant ce moment.
+heure de l'inventaire, en les invitant à y participer. Il sera tenu compte
+autant que possible des vœux des héritiers concernant ce moment.
 3
 
-Si les héritiers font défaut et ne sont pas non plus représentés, l'inventaire
-peut néanmoins être dressé.
+Si les héritiers font défaut et ne sont pas non plus représentés,
+l'inventaire peut néanmoins être dressé.
 4
 
-L'établissement de l'inventaire a lieu dans le logement du défunt, dans ses
-locaux d'affaires et en général partout où ses biens peuvent être
+L'établissement de l'inventaire a lieu dans le logement du défunt, dans
+ses locaux d'affaires et en général partout où ses biens peuvent être
 déterminés.
 II. Obligation de
 renseigner
@@ -416,39 +421,41 @@ sera dressé procès-verbal en deux exemplaires, dont l'un est envoyé à la
 Recette et Administration de district et l'autre au Service des contributions.
 2
 
-Au cas où les opérations ne peuvent pas être achevées, et que les scellés
-ont été apposés, le notaire les fait apposer à nouveau.
+Au cas où les opérations ne peuvent pas être achevées, et que les
+scellés ont été apposés, le notaire les fait apposer à nouveau.
+
+7
+
+214.431
 3
 
 La Recette et Administration de district prend les mesures nécessaires
 pour que l'inventaire puisse être dressé d'une manière répondant aux
 conditions de fait. Les articles 64 et 65 sont réservés.
-
-7
-
-214.431
 4
 
 Les héritiers peuvent, dans les trente jours, recourir auprès du juge
-administratif contre les décisions de la Recette et Administration de district.7)
+administratif contre les décisions de la Recette et Administration de
+district.7)
 III. Levée des
 scellés
 
-Art. 25 1 Le préposé aux scellés commence par lever les scellés. Il établit à
-ce sujet un certificat constatant si les scellés étaient intacts au moment de
-leur levée. Ce certificat sera joint à l'inventaire.
+Art. 25 1 Le préposé aux scellés commence par lever les scellés. Il établit
+à ce sujet un certificat constatant si les scellés étaient intacts au moment
+de leur levée. Ce certificat sera joint à l'inventaire.
 2
 
 Si les scellés sont fortement endommagés, le préposé examine
-immédiatement par qui et dans quelles circonstances ils l'ont été. Le résultat
-de cette enquête est consigné dans un procès-verbal et, si les conditions
-sont remplies, il sera porté plainte pénale pour bris de scellés (art. 66).
+immédiatement par qui et dans quelles circonstances ils l'ont été. Le
+résultat de cette enquête est consigné dans un procès-verbal et, si les
+conditions sont remplies, il sera porté plainte pénale pour bris de scellés
+(art. 66).
 3
 
+Le préposé aux scellés n'assiste pas aux autres opérations de
+l'inventaire.
 IV. Etendue de
 l'inventaire
-
-Le préposé aux scellés n'assiste pas aux autres opérations de l'inventaire.
 
 Art. 26 1 L'inventaire doit indiquer d'une manière complète la succession,
 ainsi que la fortune des personnes que le défunt représentait dans leurs
@@ -460,9 +467,9 @@ mobilière et immobilière.
 3
 
 L'inventaire mentionnera par qui sont conservés, après la prise
-d'inventaire, les papiers-valeurs, fonds en espèces, monnaies et collections
-dont il est question (art. 11, al. 2, de l'ordonnance du 6 décembre 1978
-portant exécution de la loi sur le notariat5)).
+d'inventaire, les papiers-valeurs, fonds en espèces, monnaies et
+collections dont il est question (art. 11, al. 2, de l'ordonnance du 6
+décembre 1978 portant exécution de la loi sur le notariat5)).
 4
 
 Au décès d'une personne mariée ou d'un partenaire enregistré, le notaire
@@ -477,6 +484,10 @@ Art. 27 1 Le notaire fait un état de tous les biens dont il a constaté
 l'existence. Si cet état ne peut pas être clos immédiatement, le notaire
 procède aux recherches et investigations encore nécessaires. Il lui est
 loisible de faire apposer à nouveau les scellés.
+
+8
+
+214.431
 2
 
 L'inventaire doit être dressé en la forme authentique, conformément aux
@@ -488,10 +499,6 @@ foncière
 
 Art. 28 Les immeubles sont inscrits selon les énonciations du registre
 foncier, avec la valeur officielle.
-
-8
-
-214.431
 
 2. Mobilier de
 ménage,
@@ -530,8 +537,8 @@ des contributions relativement au mode de procéder.
 4. Titres et avoirs
 
 Art. 31 1 Les titres sont portés sur l'état chacun pour soi, avec mention du
-débiteur, de la valeur nominale et de la cote ou du montant de la créance, y
-compris les intérêts courus et, si possible, le numéro du titre.
+débiteur, de la valeur nominale et de la cote ou du montant de la créance,
+y compris les intérêts courus et, si possible, le numéro du titre.
 2
 
 Lorsque des titres ou d'autres valeurs sont détenus par des tiers dans un
@@ -543,9 +550,14 @@ l'inventaire, ou d'y faire procéder par l'organe compétent dudit canton.
 
 Au cas où pareils biens sont administrés par un tiers, les héritiers seront
 invités à produire une liste exacte, délivrée par lui, de tous les titres et
-autres objets de valeur ainsi gérés ou conservés, avec toutes les indications
-nécessaires pour l'inscription à l'inventaire. Le tiers certifiera par sa
-signature que la liste est complète. Celle-ci sera versée au dossier.
+autres objets de valeur ainsi gérés ou conservés, avec toutes les
+indications nécessaires pour l'inscription à l'inventaire. Le tiers certifiera
+par sa signature que la liste est complète. Celle-ci sera versée au dossier.
+
+9
+
+214.431
+
 5. Créances,
 avoir d'affaires
 
@@ -553,18 +565,14 @@ Art. 32 Les créances et l'avoir d'affaires seront déterminés à l'aide des
 livres domestiques ou d'affaires, des autres écritures et des indications des
 hoirs, membres de la famille et employés du défunt.
 
-9
-
-214.431
-
 6. Prétentions
 d'assurance
 
 Art. 33 Les polices ou autres justifications se rapportant aux assurances
-seront présentées. On portera à l'inventaire les indications suivantes : genre
-de l'assurance, numéro de la police, montant de l'assurance et valeur de
-rachat, conclusion et date d'échéance, nom et adresse de l'assureur et de
-l'assuré ou du bénéficiaire.
+seront présentées. On portera à l'inventaire les indications suivantes :
+genre de l'assurance, numéro de la police, montant de l'assurance et
+valeur de rachat, conclusion et date d'échéance, nom et adresse de
+l'assureur et de l'assuré ou du bénéficiaire.
 
 7. Bétail
 
@@ -590,29 +598,29 @@ comptabilité régulière.
 
 Les postes de marchandises d'une certaine importance sont mentionnés
 séparément, avec leur estimation; ceux de moindre importance, ainsi que
-les objets isolés de valeur minime, sont estimés sommairement en un poste
-collectif.
+les objets isolés de valeur minime, sont estimés sommairement en un
+poste collectif.
 10. Parts à des
 sociétés et
 communautés
 
-Art. 37 1 Les parts du défunt à la fortune de sociétés en nom collectif ou en
-commandite sont déterminées à l'aide du bilan, du contrat de société et des
-conventions complémentaires éventuelles.
+Art. 37 1 Les parts du défunt à la fortune de sociétés en nom collectif ou
+en commandite sont déterminées à l'aide du bilan, du contrat de société et
+des conventions complémentaires éventuelles.
 2
 
 Les parts de communautés du défunt, ou des personnes qu'il représentait
-dans les obligations fiscales, seront indiquées séparément dans l'inventaire,
-pour le montant de leur valeur.
+dans les obligations fiscales, seront indiquées séparément dans
+l'inventaire, pour le montant de leur valeur.
 11. Droits non
 échus
 
-Art. 38 Les droits non échus à l'égard d'assurances en cas de vieillesse ou
-d'invalidité et en faveur des survivants (caisses de pensions) ou découlant
-d'assurances de groupes, seront portés à l'inventaire, et évalués, avec
-mention des nom et domicile de l'assureur et du bénéficiaire, de la date du
-contrat et du commencement de l'assurance ainsi que de la valeur de
-rachat.
+Art. 38 Les droits non échus à l'égard d'assurances en cas de vieillesse
+ou d'invalidité et en faveur des survivants (caisses de pensions) ou
+découlant d'assurances de groupes, seront portés à l'inventaire, et
+évalués, avec mention des nom et domicile de l'assureur et du bénéficiaire,
+de la date du contrat et du commencement de l'assurance ainsi que de la
+valeur de rachat.
 
 10
 
@@ -628,9 +636,9 @@ de la délivrance. Les donations faites au cours des dix dernières années
 avant le décès seront également indiquées.
 2
 
-Quand la question donne lieu à contestation ou ne peut pas être élucidée,
-on se bornera à mentionner si des avancements d'hoirie ont été consentis,
-et dans quelle mesure.
+Quand la question donne lieu à contestation ou ne peut pas être
+élucidée, on se bornera à mentionner si des avancements d'hoirie ont été
+consentis, et dans quelle mesure.
 VIII. Usufruit
 
 Art. 40 S'il existe des biens grevés d'usufruit au profit de tiers, de même
@@ -642,9 +650,9 @@ IX. Dettes
 Art. 41 1 Les dettes seront déterminées selon leur état au jour du décès,
 d'après le registre foncier, les rôles de l'impôt, les livres domestiques et
 d'affaires, les contrats de prêt et autres actes, quittances pour intérêts de
-prêts et capitaux, etc. L'inventaire énoncera le genre de la dette, les nom et
-domicile du créancier, la cause et le montant de la dette, le taux d'intérêt et
-l'échéance, ainsi que les sûretés fournies en garantie. Les moyens de
+prêts et capitaux, etc. L'inventaire énoncera le genre de la dette, les nom
+et domicile du créancier, la cause et le montant de la dette, le taux d'intérêt
+et l'échéance, ainsi que les sûretés fournies en garantie. Les moyens de
 preuve seront indiqués. On mentionnera de même les cautionnements et
 autres engagements du défunt envers des tiers.
 2
@@ -655,8 +663,8 @@ Administration de district.
 X. Clôture
 1. En général
 
-Art. 42 1 Une fois déterminés l'actif et le passif, l'inventaire est clos, le bilan
-en est tiré et l'expédition de l'état des biens est établie.
+Art. 42 1 Une fois déterminés l'actif et le passif, l'inventaire est clos, le
+bilan en est tiré et l'expédition de l'état des biens est établie.
 2
 
 Les constatations de l'inventaire sont valables même quand ce dernier
@@ -672,8 +680,8 @@ Chaque héritier peut demander qu'une copie lui soit remise, à ses frais.
 
 5
 
-La minute de l'inventaire et ses années sont conservées par le notaire, en
-tant que ces dernières ne doivent pas être remises aux hoirs.
+La minute de l'inventaire et ses années sont conservées par le notaire,
+en tant que ces dernières ne doivent pas être remises aux hoirs.
 
 11
 
@@ -683,17 +691,20 @@ tant que ces dernières ne doivent pas être remises aux hoirs.
 héritiers
 
 Art. 43 La Recette et Administration de district informe les héritiers, par
-lettre recommandée, de la clôture de l'inventaire, quand ils n'en ont pas déjà
-connaissance pour avoir signé ce document. Lorsque le défunt avait son
-dernier domicile civil dans le canton, les héritiers sont rendus attentifs à leur
-faculté de répudier la succession dans le délai légal.
+lettre recommandée, de la clôture de l'inventaire, quand ils n'en ont pas
+déjà connaissance pour avoir signé ce document. Lorsque le défunt avait
+son dernier domicile civil dans le canton, les héritiers sont rendus attentifs
+à leur faculté de répudier la succession dans le délai légal.
 
 3. Communication à l'autorité
-tutélaire
+de protection de
+l'enfant et de
+l'adulte
 
-Art. 44 Dans les cas de l'article 55, chiffres 1, 2 et 4, de la loi sur
-l'introduction de Code civil suisse, le notaire doit en outre soumettre
-l'inventaire à l'autorité tutélaire.
+Art. 4414) Dans les cas de l'article 55, alinéa 1, lettres a, b et d, de la loi
+d'introduction du Code civil suisse2), le notaire doit en outre soumettre
+l'inventaire à l'autorité de protection de l'enfant et de l'adulte.
+
 SECTION 4 : Dispositions particulières concernant le bénéfice
 d'inventaire et l'inventaire public
 
@@ -714,9 +725,10 @@ l'établissement de l'inventaire, sur la proposition non obligatoire des
 héritiers, un administrateur qui a les droits et les devoirs d'un curateur.
 2
 
-S'il s'agit de tutelle ou de curatelle, l'administrateur de la masse est
-remplacé par le tuteur ou le curateur. Il est loisible à l'autorité tutélaire de
-proposer le notaire.
+S'il s'agit d'une tutelle ou d'une curatelle comprenant une gestion de
+biens, l'administrateur de la masse est remplacé par le tuteur ou le
+curateur. Il est loisible à l'autorité de protection de l'enfant et de l'adulte de
+proposer le notaire.14)
 3
 
 La Recette et Administration de district exerce la surveillance sur les
@@ -727,30 +739,31 @@ héritiers.
 Art. 47 1 L'administrateur se fait remettre les biens de la succession par le
 fonctionnaire chargé de la procédure des scellés et, avec la coopération
 d'un notaire nommé par la Recette et Administration de district sur la
-proposition non obligatoire des héritiers, dresse l'inventaire selon les formes
-légales.
+proposition non obligatoire des héritiers, dresse l'inventaire selon les
+formes légales.
 2
 
 A cette fin, l'administrateur de la masse, le tuteur ou le curateur, doivent
-mettre le notaire en mesure de prendre connaissance de l'état des biens de
-la succession ou du pupille et lui fournir tous renseignements nécessaires.
-III. Délai
-
-Art. 48 1 L'inventaire doit être clos dans les soixante jours après qu'il a été
-ordonné.
+mettre le notaire en mesure de prendre connaissance de l'état des biens
+de la succession ou de la personne protégée et lui fournir tous
+renseignements nécessaires.14)
 
 12
 
 214.431
+
+III. Délai
+
+Art. 48 1 L'inventaire doit être clos dans les soixante jours après qu'il a été
+ordonné.
 2
 
 Si ce délai n'est pas observé, la Recette et Administration de district
 informe le Département de la Justice11).
-
 IV. Administration
 
-Art. 49 1 L'administrateur gère la succession jusqu'à ce que les héritiers se
-soient déclarés (art. 588 CC).
+Art. 49 1 L'administrateur gère la succession jusqu'à ce que les héritiers
+se soient déclarés (art. 588 CC).
 2
 
 Les objets mobiliers faciles à soustraire, l'argent comptant et les titres
@@ -786,11 +799,16 @@ présent décret. Pour les immeubles, la valeur vénale est mentionnée en
 plus de la valeur officielle; au besoin, il est fait appel à un expert.7)
 2
 
-S'il s'agit d'un inventaire de tutelle, le notaire invite à participer aux
-opérations l'autorité tutélaire, le tuteur ou le curateur et le pupille, pour
-autant que ce dernier soit âgé d'au moins seize ans et capable de
-discernement; s'il s'agit d'un inventaire successoral, l'administrateur et les
-héritiers.
+S'il s'agit d'un inventaire de tutelle ou de curatelle, le notaire invite à
+participer aux opérations l'autorité de protection de l'enfant et de l'adulte, le
+tuteur ou le curateur et la personne protégée, pour autant que cette
+dernière soit âgée d'au moins seize ans et capable de discernement; s'il
+s'agit d'un inventaire successoral, l'administrateur et les héritiers.14)
+
+13
+
+214.431
+
 VI. Passif
 1. Sommation de
 produire
@@ -798,10 +816,6 @@ produire
 Art. 52 1 Les dettes sont déterminées selon l'article 41 du présent décret.
 Toutefois les dettes de cautionnement et frais de confection de l'inventaire
 seront indiqués à part.
-
-13
-
-214.431
 2
 
 L'administrateur et le notaire publient la sommation de produire (art. 582
@@ -819,16 +833,16 @@ demande un récépissé de sa production.
 2. Prorogation du
 délai
 
-Art. 53 La Recette et Administration de district statue sur les demandes de
-prorogation de délai formées en vertu de l'article 587, alinéa 2, du Code civil
-suisse.
+Art. 53 La Recette et Administration de district statue sur les demandes
+de prorogation de délai formées en vertu de l'article 587, alinéa 2, du Code
+civil suisse.
 
 3. Remise des
 productions au
 notaire
 
-Art. 54 A l'expiration du délai de production, la Recette et Administration de
-district remet au notaire les productions reçues.
+Art. 54 A l'expiration du délai de production, la Recette et Administration
+de district remet au notaire les productions reçues.
 
 VII. Clôture
 1. Dépôt de
@@ -860,14 +874,16 @@ qui en donne récépissé.
 
 La Recette et Administration de district tient registre des inventaires
 publics qu'elle ordonne.
-VIII. Emoluments
-
-Art. 57 Les émoluments pour l'autorisation et l'établissement de l'inventaire
-public seront fixés par un décret du Parlement.
 
 14
 
 214.431
+
+VIII. Emoluments
+
+Art. 57
+Les émoluments pour l'autorisation et l'établissement de
+l'inventaire public seront fixés par un décret du Parlement.
 
 IX. Successions
 en déshérence
@@ -890,13 +906,14 @@ Art. 607) 1 Les frais de l'inventaire successoral ou de l'inventaire fiscal sont
 à la charge de la succession et, si elle ne suffit pas, des héritiers.
 2
 
-Les frais de l'inventaire fiscal ou de l'inventaire successoral qui en tient lieu
-sont à la charge de l'Etat lorsque la fortune brute ne dépasse pas 35 000
-francs.
+Les frais de l'inventaire fiscal ou de l'inventaire successoral qui en tient
+lieu sont à la charge de l'Etat lorsque la fortune brute ne dépasse pas
+35 000 francs.
 3
 
-Les frais de l'inventaire public incombent au pupille ou à la succession et,
-si cette dernière ne suffit pas, aux héritiers qui l'ont demandé.
+Les frais de l'inventaire public incombent à la personne au bénéfice d'une
+mesure de protection ou à la succession et, si cette dernière ne suffit pas,
+aux héritiers qui l'ont demandé.14)
 II. Procédure des
 scellés
 
@@ -917,8 +934,15 @@ des prescriptions concernant ces émoluments. Le Département de la
 Justice établit au besoin des directives à ce sujet.
 3
 
-Les émoluments perçus par les notaires pour l'établissement d'inventaires
-sont fixés dans la législation sur le notariat.
+Les émoluments perçus par les notaires pour
+d'inventaires sont fixés dans la législation sur le notariat.
+
+l'établissement
+
+15
+
+214.431
+
 IV. Administrateur de la masse
 et estimateurs
 
@@ -930,11 +954,6 @@ nette.
 
 La Recette et Administration de district fixe de même l'indemnité due aux
 estimateurs appelés pour l'inventaire.
-
-15
-
-214.431
-
 SECTION 6 : Dispositions pénales
 I. Infractions lors
 de la procédure
@@ -952,8 +971,8 @@ est passible d'une amende allant jusqu'à 200 francs.
 2. Procédure
 
 Le préposé aux scellés ou le notaire avisent la Recette et Administration
-de district des infractions intervenues lors de la procédure des scellés ou de
-l'établissement de l'inventaire.
+de district des infractions intervenues lors de la procédure des scellés ou
+de l'établissement de l'inventaire.
 3
 
 La Recette et Administration de district entend la personne dénoncée et
@@ -961,8 +980,8 @@ statue. Elle notifie sa décision à l'intéressé, au dénonciateur et au Servi
 des contributions.
 4
 
-L'intéressé peut, dans les trente jours, recourir auprès du juge administratif
-contre cette décision.7)
+L'intéressé peut, dans les trente jours, recourir auprès du juge
+administratif contre cette décision.7)
 3. Infractions en
 matière
 d'inventaire
@@ -991,20 +1010,33 @@ l'autorité disciplinaire dont elles relèvent.
 
 La répression des infractions pénales demeure réservée.
 
-SECTION 7 : Dispositions finales
-I. Exécution
-
-Art. 68 Le Gouvernement édicte les prescriptions d'exécution nécessaires.
-
 16
 
 214.431
+
+SECTION 7 : Dispositions finales
+I. Exécution
+
+Art. 68
+Le
+nécessaires.
 
 II. Entrée en
 vigueur
 
 Art. 69 Le Gouvernement fixe la date de l'entrée en vigueur6) du présent
 décret.
+
+Gouvernement
+
+édicte
+
+les
+
+prescriptions
+
+d'exécution
+
 Delémont, le 6 décembre 1978
 
 AU NOM DE L'ASSEMBLEE CONSTITUANTE
@@ -1037,14 +1069,24 @@ Abrogé par le ch. l du décret du 22 septembre 2004, en vigueur depuis le 1er j
 RSJU 176.21
 11)
 Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990 (RSJU 172.111), en vigueur depuis le 15
-janvier 1991
+l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991
+(RSJU 172.111)
 12)
 RS 211.231
-13)
-Nouvelle teneur selon le ch. XVlll de l'annexe à la loi du 22 novembre 2006 portant
-application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
-(RSJU 211.2), en vigueur depuis le 1er janvier 2007
 2)
 
 17
+
+214.431
+
+13)
+
+Nouvelle teneur selon le ch. XVlll de l'annexe à la loi du 22 novembre 2006 portant
+application de la loi fédérale sur le partenariat enregistré entre personnes du même
+sexe, en vigueur depuis le 1er janvier 2007 (RSJU 211.2)
+14)
+Nouvelle teneur selon le ch. XI de la loi du 23 mai 2012 portant modification des actes
+législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection
+de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+
+18
