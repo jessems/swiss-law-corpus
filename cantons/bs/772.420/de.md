@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.420"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend die Nutzung des Netzes für elektrische Energie"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/19993/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Netznutzung elektrische Energie: Gebührentarif
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend
 die Nutzung des Netzes für elektrische Energie 1)
-Vom 4. Juli 2011 (Stand 1. Januar 2012)
+Vom 4. Juli 2011 (Stand 1. Januar 2013)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes
 über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar
@@ -75,9 +75,8 @@ in Rechnung gestellt.
 6
 Die Tarife für elektrische Energie sind im Gebührentarif für elektrische Energie geregelt.
 7
-Die IWB können zu gross oder zu klein dimensionierte Messeinrichtungen von Netznutzerinnen und Netznutzern auf die tatsächlich bezogene Leistung jederzeit zu Lasten der Netznutzerin resp. des Netznutzers umbauen lassen. Die jährliche Höchstleistung bei einer Bezügersicherung von grösser oder gleich 300 A muss mindestens 145 kW
-betragen. Wird dies nicht erreicht, so wird der Tarif in diesem Fall
-entsprechend angepasst.
+Die IWB können zu gross oder zu klein dimensionierte Messeinrichtungen von Netznutzerinnen und Netznutzern auf die tatsächlich bezogene Leistung jederzeit zu Lasten der Netznutzerin resp. des Netznutzers umbauen lassen. Die jährliche Höchstleistung bei einer Bezügersicherung von grösser oder gleich 300A muss mindestens 145 kW
+betragen. 3)
 5
 
 § 3.
@@ -132,51 +131,55 @@ Gemäss §§ 17–27 Energiegesetz vom 9. September 1998 erhebt der
 Kanton zusätzlich eine Lenkungsabgabe in Rp./kWh.
 1
 
+3)
+
 2
 
-772.420
+§ 2 Abs. 7 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit
+1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
 
 Netznutzung elektrische Energie: Gebührentarif
+
+772.420
 
 Die Finanzierung der bundesrechtlich vorgeschriebenen kostendekenden Einspeisevergütung (KEV) wird zusätzlich zu den Netznutzungsentgelten erhoben.
 4
 
 § 8.
 
-Gebühren und Kosten für Systemdienstleistungen, öffentliche
-Beleuchtung, Uhren und Leistungen
+Gebühren und Kosten für Systemdienstleistungen, öffentliche Beleuchtung, Uhren und Leistungen
 
 Die Kosten für Leistungen an den Kanton Basel-Stadt in den Bereichen öffentliche Beleuchtung und öffentliche Uhren sowie die Finanzierung der ungedeckten Kosten der Solarstrombörse gemäss § 7
 Energiegesetz vom 9. September 1998 werden zusätzlich zu den Netznutzungsentgelten gemäss den folgenden Abs. 2 und 3 erhoben:
 2
 Kosten für öffentliche Beleuchtung und Uhren und Finanzierung der
-ungedeckten Kosten der Solarstrombörse:
+ungedeckten Kosten der Solarstrombörse: 4)
 a)
 Netzebene 3
-0.25 Rp./kWh
+0.32 Rp./kWh
 b)
 Netzebene 5
-0.46 Rp./kWh
+0.53 Rp./kWh
 c)
-Netzebene 7
-0.46 Rp./kWh
-(mit Leistungsmessung und Absicherung >=300 A)
+Netzebene 7 (mit Leistungsmessung und Absicherung >=300
+A)
+0.53 Rp./kWh
 d)
-Netzebene 7
-0.80 Rp./kWh
-(mit Leistungsmessung und Absicherung <300 A und >100 A)
+Netzebene 7 (mit Leistungsmessung und Absicherung <300
+A und >100 A)
+0.90 Rp./kWh
 e)
-Netzebene 7
-0.80 Rp./kWh
-(ohne Leistungsmessung und Absicherung <100 A Zone 1)
+Netzebene 7 (ohne Leistungsmessung und Absicherung <100
+A Zone 1)
+0.90 Rp./kWh
 f)
-Netzebene 7
-0.80 Rp./kWh
-(ohne Leistungsmessung und Absicherung <100 A Zone 2)
+Netzebene 7 (ohne Leistungsmessung und Absicherung <100
+A Zone 2)
+0.90 Rp./kWh
 3
-Kosten für Systemdienstleistungen an die Swissgrid:
-- Systemdienstleistung
-0.46 Rp./kWh
+Kosten für Systemdienstleistungen an die Swissgrid: 5)
+Systemdienstleistung
+0.31 Rp./kWh
 1
 
 II. Netznutzungsentgelt Netzebene 7 (Niederspannungsebene)
@@ -190,156 +193,139 @@ mit direktem Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugstel
 richten sich nach den folgenden §§ 10 bis 12.
 1
 
-§ 10.
-1
+§ 8 Abs. 2 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit
+1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
+5)
+§ 8 Abs. 3 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit
+1. 1. 2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung. Siehe diesbezüglich Anhang.
+4)
 
-§ 11.
+3
+
+772.420
+§ 10. 6)
 1
 
 Einfachtarif
 
-Der Einfachtarif beträgt
-a)
-bis und mit 7500 kWh
-b)
-ab 7500 kWh
+Der Einfachtarif beträgt 10.30 Rp./kWh
 
-11.00 Rp./kWh
-9.80 Rp./kWh
+§ 11. 7)
+1
+
+Energie- und Wasserversorgung
 
 Doppeltarif
 
 Der Doppeltarif beträgt
 a)
-als Normaltarif bis und mit 4500 kWh
-
-12.00 Rp./kWh
-
-3
-
-772.420
-
-Energie- und Wasserversorgung
-
-b)
+als Normaltarif
 c)
-d)
-
-als Normaltarif ab 4500 kWh
-als Spartarif bis und mit 4500 kWh
-als Spartarif ab 4500 kWh
+als Spartarif
 
 § 12.
 
-Minimalentgelt
+11.20 Rp./kWh
+3.80 Rp./kWh
 
-10.90 Rp./kWh
-4.10 Rp./kWh
-3.70 Rp./kWh
+Minimalentgelt
 
 Für jede Bezugsstelle werden mindestens CHF 8 pro Monat in Rechnung gestellt.
 1
 
 B. Netzebene 7 mit Leistungsmessung
-1. Absicherungen kleiner 300 A
-§ 13.
+1. … 8)
+§ 13. 9)
 
 Definition
 
 Die Bestimmungen dieser Netzebene kommen beim Verteilnetz
-kleiner 1000 Volt AC mit direktem Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugsstelle mit einer Bezügersicherung
-grösser oder gleich 100 A bis kleiner 300 A zur Anwendung. Die Tarife richten sich nach den folgenden §§ 14 bis 16.
+kleiner 1'000 Volt AC mit direktem Anschluss an das öffentliche Versorgungsnetz sowie einer Bezugsstelle mit einer Bezügersicherung
+grösser oder gleich 100A zur Anwendung. Die Tarife richten sich
+nach den folgenden §§ 14 bis 16.
 1
 
-§ 14.
+§ 14. 10)
 1
 
 Doppeltarif
 
 Der Doppeltarif beträgt
 a)
-als Normaltarif
+als Normaltarif bis und mit 40'000 kWh
 b)
-als Spartarif
+als Normaltarif ab 40'000 kWh
+c)
+als Spartarif bis und mit 40'000 kWh
+d)
+als Spartarif ab 40'000 kWh
 
-§ 15.
+6.60 Rp./kWh
+4.10 Rp./kWh
+3.10 Rp./kWh
+2.00 Rp./kWh
 
-Leistungstarif
-
-Die viertelstündige monatliche
-7.70 CHF/kW verrechnet.
-1
-
-§ 16.
-
-6.90 Rp./kWh
-3.20 Rp./kWh
-
-Höchstleistung
-
-wird
-
-mit
-
-Minimalentgelt
-
-Für jede Bezugsstelle werden mindestens CHF 50 pro Monat in
-Rechnung gestellt.
-1
-
-2. Absicherungen grösser oder gleich 300 A
-§ 17.
-
-Definition
-
-Die Bestimmungen kommen zur Anwendung, wenn die gesamte
-Energie in Niederspannung kleiner 1000 Volt AC mit einer Bezügersicherung grösser oder gleich 300 A erfolgt. Die Tarife richten sich
-nach den folgenden §§ 18 bis 20.
-2
-Wird die Messung auf der Mittelspannungsebene (Netzebene 5) vorgenommen, werden der Netznutzerin resp. dem Netznutzer die Transformationsverluste gutgeschrieben.
-1
+§ 10 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+7)
+§ 11 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+8)
+Abschnittstitel 1 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam
+seit 1. 1. 2013).
+9)
+§ 13 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+10)
+§ 14 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+6)
 
 4
 
-772.420
-
 Netznutzung elektrische Energie: Gebührentarif
 
-§ 18.
+772.420
+
+§ 15. 11)
 1
 
-Doppeltarif
-
-Der Doppeltarif beträgt
+Die viertelstündige monatliche Höchstleistung beträgt:
 a)
-als Normaltarif
+bis und mit 27 MW
+7.40 CHF/kW
 b)
-als Spartarif
+ab 27 MW
+4.80 CHF/kW
 
-§ 19.
-
-Leistungstarif
-
-Die viertelstündige monatliche
-5.00 CHF/kW verrechnet.
-1
-
-§ 20.
-
-4.30 Rp./kWh
-2.10 Rp./kWh
-
-Höchstleistung
-
-wird
-
-mit
+§ 16.
 
 Minimalentgelt
 
 Für jede Bezugsstelle werden mindestens CHF 50 pro Monat in
 Rechnung gestellt.
 1
+
+2. … 12)
+§ 17. 13)
+
+Definition
+
+§ 18. 14)
+
+Doppeltarif
+
+§ 19. 15)
+
+Leistungstarif
+
+§ 20. 16)
+
+Minimalentgelt
 
 C. Baustellen und temporäre Netznutzerinnen und Netznutzer auf
 Netzebene 7
@@ -351,13 +337,42 @@ Baustellen und temporäre Netznutzerinnen und Netznutzer werden
 immer auf der Netzebene 7 mit Energie versorgt.
 1
 
-§ 22.
+§ 15 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+12)
+Abschnitt 2 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit
+1. 1. 2013).
+13)
+§ 17 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+14)
+§ 18 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+15)
+§ 19 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+16)
+§ 20 aufgehoben durch VR-Beschluss vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+11)
+
+5
+
+772.420
+§ 22. 17)
+
+Energie- und Wasserversorgung
 
 Einfachtarif
 
 Für Baustellen und temporäre Netznutzerinnen und Netznutzer mit
-einer Bezugstelle mit einer Bezügersicherung bis und mit 100 A wird
-ein Einfachtarif festgelegt. Er beträgt 11.00 Rp./kWh.
+einer Bezugstelle mit einer Bezügersicherung bis und mit 100A wird
+ein Einfachtarif festgelegt. Er beträgt 10.30 Rp./kWh.
 1
 
 § 23.
@@ -377,12 +392,6 @@ Die Kosten der Montage und Demontage der Messeinrichtungen
 werden von den IWB zusätzlich in Rechnung gestellt.
 1
 
-5
-
-772.420
-
-Energie- und Wasserversorgung
-
 D. Pauschalen auf Netzebene 7
 § 25.
 Ist die Installation eines Messzählers unverhältnismässig, können die
@@ -401,7 +410,7 @@ die Netznutzerinnen und Netznutzer die Energie direkt ab Mittelspannung (11'700 
 bis 29.
 1
 
-§ 27.
+§ 27. 18)
 1
 
 Doppeltarif
@@ -409,21 +418,37 @@ Doppeltarif
 Der Doppeltarif beträgt
 a)
 als Normaltarif
+
+3.60 Rp./kWh
+
+§ 22 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+18)
+§ 27 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+17)
+
+6
+
+772.420
+
+Netznutzung elektrische Energie: Gebührentarif
+
 b)
+§ 28. 19)
+
 als Spartarif
-
-§ 28.
-
 Leistungstarif
 
 Die viertelstündige monatliche
-4.50 CHF/kW verrechnet.
+4.30 CHF/kW verrechnet.
 1
 
 § 29.
 
-3.80 Rp./kWh
-2.00 Rp./kWh
+1.90 Rp./kWh
 
 Höchstleistung
 
@@ -447,13 +472,7 @@ die Netznutzerinnen und Netznutzer die Energie direkt ab Hochspannung (50'000/15
 mit Transformierung nutzen. Die Tarife richten sich nach den folgenden §§ 31 bis 33.
 1
 
-6
-
-772.420
-
-Netznutzung elektrische Energie: Gebührentarif
-
-§ 31.
+§ 31. 20)
 1
 
 Doppeltarif
@@ -464,18 +483,18 @@ als Normaltarif
 b)
 als Spartarif
 
-§ 32.
+§ 32. 21)
 
 Leistungstarif
 
 Die viertelstündige monatliche
-2.90 CHF/kW verrechnet.
+2.80 CHF/kW verrechnet.
 1
 
 § 33.
 
-2.20 Rp./kWh
-1.40 Rp./kWh
+2.10 Rp./kWh
+1.30 Rp./kWh
 
 Höchstleistung
 
@@ -488,6 +507,25 @@ Minimalentgelt
 Für jede Bezugsstelle werden mindestens CHF 1'000 pro Monat in
 Rechnung gestellt.
 1
+
+§ 28 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+20)
+§ 31 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+21)
+§ 32 in der Fassung des VR-Beschlusses vom 20. 6. 2012 (wirksam seit 1. 1.
+2013). Abschn. II. dieses Beschlusses enthält eine Übergangsbestimmung.
+Siehe diesbezüglich Anhang.
+19)
+
+7
+
+772.420
+
+Energie- und Wasserversorgung
 
 V. Netznutzungsentgelt Netzebene «öffentlicher Verkehr»
 (Gleichspannungsebene)
@@ -513,4 +551,24 @@ Anteil nach dem 1. Januar 2012, welcher mit den in diesen Ausführungsbestimmung
 Schlussbestimmung
 Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt werden die Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend Netznutzungsentgelte vom 10. Dezember 2010 aufgehoben.
 
-7
+8
+
+Netzunutzun elektrische Energie: Gebührentarif
+
+Anhang
+
+772.420
+
+Anhang
+Übergangsbestimmung aus Abschn. II des VR-Beschlusses vom
+20. 6. 2012 (wirksam seit 1. 1. 2013) betreffend §§ 2 Abs. 7, 8 Abs.
+2 und 3, 10, 11, 13, 14, 15, 17, 18, 19, 20, 22, 27, 28, 31 und 32:
+Die Verrechnung von Bezügen, die vor und nach Wirksamwerden
+dieser Änderung getätigt wurden, beruht auf der Annahme eines
+gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
+Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2013, der zu
+den damals gültigen Tarifen in Rechnung gestellt wird, und in einen
+Anteil nach dem 1. Januar 2013, welcher mit den in dieser Änderung
+festgelegten Tarifen in Rechnung gestellt wird.
+
+1
