@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/28639/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28640/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
@@ -1577,7 +1577,7 @@ erheben.
 der öffentlichen Auflage der Beitragstabelle Eigentümerin des Grundstücks
 war.
 5 Die Bezahlung des Beitrags und der entsprechenden Zinsen wird durch
-ein gesetzliches Grundpfandrecht sichergestellt (Art. 324 EGZGB).
+ein gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB).
 Art. 104 Erschliessungsanspruch
 1 Erschliesst die Gemeinde die Bauzonen nicht innerhalb der im
 Erschliessungsprogramm
@@ -1681,7 +1681,7 @@ Grundeigentümerinnen und -eigentümer vollen Realersatz erhalten.
 Barausgleichs- und Entschädigungszahlungen werden auf die
 Grundeigentümerschaft im Verhältnis zum erzielten Vorteil verteilt. Diese
 Kosten werden durch ein gesetzliches Grundpfandrecht sichergestellt (Art.
-324 EGZGB).
+73 EGZGB).
 Art. 109
 
 c) Neuer Zustand
@@ -2647,7 +2647,7 @@ Androhung durchgeführt werden.
 kann mit Beschwerde angefochten werden. Es kann nur Willkür gerügt
 werden.
 4 Die Kosten für die Ersatzvornahme werden durch ein gesetzliches
-Grundpfandrecht sichergestellt (Art. 324 EGZGB).
+Grundpfandrecht sichergestellt (Art. 73 EGZGB).
 Art. 172
 
 Wiederaufbau aus Gründen der Siedlungsgestaltung

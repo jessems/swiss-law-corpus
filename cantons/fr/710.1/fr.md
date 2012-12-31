@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.1"
 title: "Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/28639/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6073"
 format: "pdf"
 ---
@@ -1469,7 +1469,7 @@ travaux.
 4 Le débiteur ou la débitrice de la contribution est le ou la propriétaire du
 fonds à la date de la mise à l’enquête publique du tableau des contributions.
 5 Le paiement de la contribution et de ses intérêts est garanti par une
-hypothèque légale (art. 324 LACC).
+hypothèque légale (art. 73 LACC).
 Art. 104 Droit à l’équipement
 1 Si la commune n’équipe pas les terrains en zone à bâtir dans les délais
 prévus par le programme d’équipement, les propriétaires peuvent faire
@@ -1558,7 +1558,7 @@ propriétaires reçoivent une pleine compensation réelle.
 3 Les frais occasionnés par l’exécution du remaniement, les compensations
 en espèces et les indemnisations sont répartis entre les propriétaires,
 proportionnellement aux avantages retirés. Ces frais sont garantis par une
-hypothèque légale (art. 324 LACC).
+hypothèque légale (art. 73 LACC).
 Art. 109
 
 c) Nouvel état
@@ -2419,7 +2419,7 @@ sommation préalable.
 3 Le montant des frais selon le décompte final peut faire l’objet d’un
 recours limité à l’arbitraire.
 4 Les frais d’exécution par substitution sont garantis par une hypothèque
-légale (art. 324 LACC).
+légale (art. 73 LACC).
 
 47
 
