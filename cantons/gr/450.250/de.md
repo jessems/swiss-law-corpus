@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "450.250"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/51327/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/51329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9744"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 4) Einfügung gemäss Art. 1 Ziff. 7 der Verordnung betreffend die Übertragung von
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
-1.01.2009
+01.01.2013
 
 1
 
@@ -85,7 +85,6 @@ wurde.
 Erfolgt ein Wechsel der Ausbildung infolge von Krankheit, Unfall oder
 Schwangerschaft, so ist die neu begonnene Ausbildung beitragsberechtigt.
 Art. 4
-1
 Für die Intensiv-Deutschkurse am Landwirtschaftlichen Bildungs- und
 Beratungszentrum Plantahof in Landquart können an Personen, welche
 die obligatorische Schulzeit abgeschlossen haben, Ausbildungsbeiträge
@@ -94,6 +93,8 @@ gewährt werden.
 Für Ausbildungen von Geistlichen, welche nicht der Glaubensrichtung
 einer kantonal öffentlichrechtlich anerkannten Landeskirche oder Religionsgemeinschaft angehören, kann die Regierung Ausbildungsbeiträge
 gewähren.
+1
+
 Art. 4a 2)
 Das Departement kann mit Dritten vereinbaren, dass die Fachstelle gegen
 Entschädigung Aufgaben für diese im Rahmen ihres Aufgabenbereiches
@@ -108,7 +109,7 @@ Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 
 2
 
-1.01.2009
+01.01.2013
 
 Stipendienverordnung
 
@@ -158,7 +159,7 @@ Ausbildungsstätte anerkannt und von dieser an die zu erbringende Ausbildungslei
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
-1.01.2009
+01.01.2013
 
 3
 
@@ -212,7 +213,7 @@ b) für «Kost und Logis bei den Eltern mit mindestens 5 Mittagessen pro
 Woche auswärts» 3 000 Franken;
 c) für «Kost und Logis bei den Eltern» 2 000 Franken.
 
-1.01.2009
+01.01.2013
 
 Stipendienverordnung
 
@@ -264,7 +265,7 @@ Art. 16
 1
 Bei der Ermittlung der anrechenbaren Kosten für den Besuch ausserkan- 2. Besuch aussertonaler Mittelschulen wird auf die Kosten abgestellt, welche sich beim kantonaler
 Mittelschulen
-1.01.2009
+01.01.2013
 
 5
 
@@ -315,13 +316,14 @@ Partners für dessen Lebensunterhalt zugestanden. Dieser Betrag erhöht
 sich je Kind um 5 000 Franken. Übersteigt der Bruttoerwerb des Partners
 50 000 Franken zuzüglich 5 000 Franken je Kind, wird die Differenz vollumfänglich als Einnahme berücksichtigt.
 
-1.01.2009
+01.01.2013
 
 Stipendienverordnung
 
 450.250
 
 Art. 20
+1
 Massgebend sind das Einkommen der Eltern gemäss Veranlagungsverfü- Elternbeitrag
 Berechnungsgung für die direkte Bundessteuer und deren satzbestimmendes Vermögen 1.
 grundlage
@@ -345,8 +347,6 @@ e) im Wohnsitzland der Eltern oder eines Elternteils besteht kein geordnetes Sys
 5
 Bei erheblichen Veränderungen der totalen Einkünfte kann auf die aktuellen Verhältnisse abgestellt werden. Als erhebliche Veränderung werden mindestens 20 Prozent vorausgesetzt. Bei Eintreten dieser Situation
 kann die entsprechende Verfügung auf Gesuch hin revidiert werden.
-1
-
 Art. 21
 1
 Sind die Eltern getrennt oder geschieden, wird auf die massgebenden 2. Eltern getrennt,
@@ -359,7 +359,7 @@ und die massgebenden Vermögen der Eltern zu berücksichtigen. Das jeweilig mass
 Bruttoeinkünfte eines Elternteils sowie dessen Ehepartners. Das Einkommen und das Vermögen des nicht elterlichen Ehepartners werden für die
 Errechnung des zumutbaren Elternbeitrages nicht berücksichtigt.
 
-1.01.2009
+01.01.2013
 
 7
 
@@ -418,7 +418,7 @@ Studierende von Familien mit vier oder mehr Kindern erhalten eine Reduktion des 
 mindestens vier Kinder die obligatorische Schulzeit noch nicht abgeschlossen haben oder in nachobligatorischer Ausbildung sind.
 1
 
-1.01.2009
+01.01.2013
 
 Stipendienverordnung
 
@@ -470,7 +470,7 @@ Hälfte erfolgen. In Härtefällen kann auf die Rückforderung von provisorisch 
 3
 Bei der Rückforderung von Stipendien wird auf die Erhebung von Zinsen und Verzugszinsen verzichtet.
 
-1.01.2009
+01.01.2013
 
 9
 
@@ -508,8 +508,8 @@ An Personen in Erstausbildung auf der Tertiärstufe können im letzten
 Ausbildungsjahr Darlehen gewährt werden.
 3
 An Personen in Erstausbildung auf der Sekundarstufe II können in Ausnahmefällen im letzten Ausbildungsjahr Darlehen gewährt werden.
-Art. 32
-Darlehen werden nur an in Ausbildung stehende mündige Personen gewährt.
+Art. 32 2)
+Darlehen werden nur an in Ausbildung stehende volljährige Personen gewährt.
 Art. 33
 Gesuche um Darlehen können nach Ausbildungsbeginn und während der
 gesamten Ausbildungsdauer eingereicht werden.
@@ -518,11 +518,6 @@ gesamten Ausbildungsdauer eingereicht werden.
 Gewährung von
 Darlehen
 1. Grundlagen
-
-2. Höchstlimiten
-für Einkünfte und
-Vermögen der
-Eltern
 
 BEMESSUNG UND AUSZAHLUNG
 
@@ -533,33 +528,35 @@ Darlehen werden für jedes Ausbildungsjahr separat gewährt.
 Als Entscheidungsgrundlage für die Gewährung von Darlehen dienen
 unter anderem die aktuellen Einkommens- und Vermögensverhältnisse der
 gesuchstellenden Person und deren Eltern sowie die mutmasslichen Ausbildungs- und Lebenshaltungskosten.
-Art. 35
-Das Total der Einkünfte der Eltern gemäss Veranlagungsverfügung für
-die direkte Bundessteuer und deren gesamtes Reinvermögen dürfen folgende Höchstlimiten nicht übersteigen:
-
-1
 
 1) Fassung gemäss Art. 1 Ziff. 7 der Verordnung betreffend die Übertragung von
 
 Befugnissen der Regierung auf die Departemente und Dienststellen, BR
 170.340; am 1. Januar 2009 in Kraft getreten.
+2) Fassung gemäss Art. 39 der Verordnung zum Kindes- und Erwachsenenschutz,
+BR 215.010; am 1. Januar 2013 in Kraft getreten.
 
 10
 
-1.01.2009
+01.01.2013
+
+Stipendienverordnung
 
 450.250
 
-Stipendienverordnung
-a)
-
-Sekundarstufe II:
+Art. 35
+1
+Das Total der Einkünfte der Eltern gemäss Veranlagungsverfügung für 2. Höchstlimiten
+Einkünfte und
+die direkte Bundessteuer und deren gesamtes Reinvermögen dürfen fol- für
+Vermögen der
+gende Höchstlimiten nicht übersteigen:
+Eltern
+a) Sekundarstufe II:
 Einkünfte
-Reinvermögen
-
 80 000 Franken;
+Reinvermögen
 150 000 Franken;
-
 b)
 
 Tertiärstufe:
@@ -604,19 +601,22 @@ Nach Ausbildungsabschluss sind folgende Raten in Prozent des gewährten Darlehen
 8 Prozent im fünften Jahr.
 Danach ist die restliche Schuld innert sieben Jahren in Absprache mit der
 Fachstelle und auf der Basis eines Abzahlungsplanes zurückzuzahlen.
-Art. 39
-Die Regierung kann Darlehensnehmern und Darlehensnehmerinnen nach Erlass
-Ausbildungsabschluss auf Gesuch hin die restliche Darlehensschuld erlassen, wenn sie seit Ausbildungsabschluss fünf Jahre im Kanton Graubünden steuerpflichtig waren und die vorgeschriebenen Rückzahlungen erfolgt sind.
-1.01.2009
+
+01.01.2013
 
 11
 
 450.250
 
+Erlass
+
 Abbruch
 
 Stipendienverordnung
 
+Art. 39
+Die Regierung kann Darlehensnehmern und Darlehensnehmerinnen nach
+Ausbildungsabschluss auf Gesuch hin die restliche Darlehensschuld erlassen, wenn sie seit Ausbildungsabschluss fünf Jahre im Kanton Graubünden steuerpflichtig waren und die vorgeschriebenen Rückzahlungen erfolgt sind.
 Art. 40
 Bei Abbruch der Ausbildung sind die für den nicht absolvierten Ausbildungsabschnitt bereits ausbezahlten Darlehen innerhalb eines Jahres seit
 Ausbildungsabbruch zurückzuerstatten. In begründeten Fällen können andere Rückzahlungsmodalitäten festgelegt werden.
@@ -650,11 +650,10 @@ b) Richtlinien für die Ausrichtung von Stipendien vom 18. Oktober
 c) Reglement über die Ausrichtung von Beiträgen aus dem ChristianSchmid-Fonds vom 19. Juni 1978 3) (BR 450.360)
 Art. 44
 Diese Verordnung tritt auf Beginn des Schuljahres 2007/08 in Kraft.
-
 1) AGS 1974, 595; AGS 1998, 4220; AGS 2004, KA 3586 und AGS 2006, KA 373
 2) AGS 2004, KA 3587; AGS 2006, KA 374;
 3) AGS 1978, 315; AGS 1998, 4224
 
 12
 
-1.01.2009
+01.01.2013
