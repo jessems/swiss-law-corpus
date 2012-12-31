@@ -3,174 +3,111 @@ jurisdiction: "TG"
 number: "836.4"
 title: "Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/92550/de"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.4/versions/605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18483"
-format: "pdf"
+format: "lexwork"
 ---
 
 836.4
 
-Gesetz über die Inkassohilfe für familienrechtliche
-Unterhaltsbeiträge und die Bevorschussung von
-Kinderalimenten
-vom 7. März 2007 1)
+Gesetz über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten
 
-I.
+vom 07.03.2007 (Stand 01.01.2013)
 
-Allgemeines
+# 1. Allgemeines
 
-§ 1
-Dieses Gesetz regelt die Zuständigkeit, das Verfahren und die Anspruchsvoraussetzungen für die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten.
-§ 2
-1
-Zuständig für die Inkassohilfe und die Bevorschussung ist die Politische
-Gemeinde am zivilrechtlichen Wohnsitz des Unterhaltsgläubigers oder der
-Unterhaltsgläubigerin.
-2
-Für die Durchführung können auch private Organisationen beigezogen
-werden.
-§ 3
-Inkassohilfe oder Bevorschussung können der Unterhaltsgläubiger oder
-die Unterhaltsgläubigerin sowie der gesetzliche Vertreter oder die gesetzliche Vertreterin geltend machen.
-§ 4
-Inkassohilfe oder Bevorschussung sind ausgeschlossen, wenn der Gesuchsteller oder die Gesuchstellerin die Mitwirkungspflicht trotz Mahnung
-verletzt.
+###### § 1 Inhalt
 
-Inhalt
+<sup>1</sup> Dieses Gesetz regelt die Zuständigkeit, das Verfahren und die Anspruchsvoraussetzungen für die Inkassohilfe für familienrechtliche Unterhaltsbeiträge und die Bevorschussung von Kinderalimenten.
 
-Zuständigkeit
+###### § 2 Zuständigkeit
 
-Geltendmachung
+<sup>1</sup> Zuständig für die Inkassohilfe und die Bevorschussung ist die Politische Gemeinde am zivilrechtlichen Wohnsitz des Unterhaltsgläubigers oder der Unterhaltsgläubigerin.
 
-Mitwirkungspflicht
+<sup>2</sup> Für die Durchführung können auch private Organisationen beigezogen werden.
 
-1) In Kraft gesetzt auf den 1. Januar 2008.
+###### § 3 Geltendmachung
 
-1/2008
+<sup>1</sup> Inkassohilfe oder Bevorschussung können der Unterhaltsgläubiger oder die Unterhaltsgläubigerin sowie der gesetzliche Vertreter oder die gesetzliche Vertreterin geltend machen.
 
-1
+###### § 4 Mitwirkungspflicht
 
-836.4
+<sup>1</sup> Inkassohilfe oder Bevorschussung sind ausgeschlossen, wenn der Gesuchsteller oder die Gesuchstellerin die Mitwirkungspflicht trotz Mahnung verletzt.
 
-Inkassohilfe für familienrechtliche Unterhaltsbeiträge - G
+# 2. Inkassohilfe
 
-II.
-Anspruch
+###### § 5 Anspruch
 
-§ 5
-Personen, denen gerichtlich oder vertraglich festgesetzte familienrechtliche Unterhaltsbeiträge zustehen, haben Anspruch auf unentgeltliche
-Inkassohilfe.
+<sup>1</sup> Personen, denen gerichtlich oder vertraglich festgesetzte familienrechtliche Unterhaltsbeiträge zustehen, haben Anspruch auf unentgeltliche Inkassohilfe.
 
-III.
-Voraussetzungen
+# 3. Bevorschussung
 
-Höhe
+###### § 6 Voraussetzungen
 
-Inkassohilfe
+<sup>1</sup> Gehen elterliche Unterhaltsbeiträge für minderjährige Kinder nicht rechtzeitig ein, kann bei der zuständigen Gemeinde ein Vorschuss verlangt werden. Der Unterhaltsbeitrag muss in einem rechtskräftigen Urteil oder in einem von der Kindes- und Erwachsenenschutzbehörde genehmigten Vertrag festgesetzt sein. \*
 
-Bevorschussung
+<sup>2</sup> Der Vorschuss wird ausgerichtet, soweit die anrechenbaren Einnahmen
 
-§ 6
-1
-Gehen elterliche Unterhaltsbeiträge für unmündige Kinder nicht rechtzeitig ein, kann bei der zuständigen Gemeinde ein Vorschuss verlangt
-werden. Der Unterhaltsbeitrag muss in einem rechtskräftigen Urteil oder
-in einem von der Vormundschaftsbehörde genehmigten Vertrag festgesetzt
-sein.
-2
-Der Vorschuss wird ausgerichtet, soweit die anrechenbaren Einnahmen
-1. des nicht zu Unterhaltszahlungen verpflichteten Elternteils, bei dem
-das Kind wohnt, und
-2. des Kindes, sowie
-3. des Stiefelternteils, oder
-4. des Lebenspartners oder der Lebenspartnerin
-die anerkannten Ausgaben nicht decken oder nicht gute Vermögensverhältnisse vorliegen. Die anrechenbaren Einnahmen sowie die anerkannten Ausgaben bestimmen sich nach der Gesetzgebung über die
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 1), wobei die Erwerbseinkünfte zu 100 Prozent abzüglich
-eines monatlichen Freibetrags von Fr. 400.– pro Haushalt angerechnet
-werden.
-3
-Lebt der nicht zu Unterhaltszahlungen verpflichtete Elternteil länger als
-ein Jahr mit einem Partner oder einer Partnerin in Wohngemeinschaft,
-gelten diese als dessen Lebenspartner oder Lebenspartnerin.
-§ 7
-1
-Aus der Differenz zwischen den anerkannten Ausgaben und den anrechenbaren Einnahmen ergibt sich der bevorschussungsberechtigte Betrag.
+- 1. des nicht zu Unterhaltszahlungen verpflichteten Elternteils, bei dem das Kind wohnt, und
+- 2. des Kindes, sowie
+- 3. des Stiefelternteils, oder
+- 4. des Lebenspartners oder der Lebenspartnerin die anerkannten Ausgaben nicht decken oder nicht gute Vermögensverhältnisse vorliegen. Die anrechenbaren Einnahmen sowie die anerkannten Ausgaben bestimmen sich nach der Gesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^1], wobei die Erwerbseinkünfte zu 100 Prozent abzüglich eines monatlichen Freibetrags von Fr. 400.– pro Haushalt angerechnet werden.
 
-1) 831.3; SR 831.30; SR 831.301
+<sup>3</sup> Lebt der nicht zu Unterhaltszahlungen verpflichtete Elternteil länger als ein Jahr mit einem Partner oder einer Partnerin in Wohngemeinschaft, gelten diese als dessen Lebenspartner oder Lebenspartnerin.
 
-2
+###### § 7 Höhe
 
-1/2008
+<sup>1</sup> Aus der Differenz zwischen den anerkannten Ausgaben und den anrechenbaren Einnahmen ergibt sich der bevorschussungsberechtigte Betrag.
 
-Inkassohilfe für familienrechtliche Unterhaltsbeiträge - G
+<sup>2</sup> Als Vorschuss wird höchstens der gerichtlich oder vertraglich festgesetzte Unterhaltsbeitrag ausgerichtet. Der Vorschuss darf den Höchstbetrag der Waisenrente gemäss der Gesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung nicht übersteigen.
 
-836.4
+###### § 8 Ausschluss
 
-Als Vorschuss wird höchstens der gerichtlich oder vertraglich festgesetzte Unterhaltsbeitrag ausgerichtet. Der Vorschuss darf den Höchstbetrag der Waisenrente gemäss der Gesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung nicht übersteigen.
-2
+<sup>1</sup> Kein Anspruch auf Bevorschussung besteht, wenn:
 
-§ 8
-Kein Anspruch auf Bevorschussung besteht, wenn:
-1. das Kind seinen gewöhnlichen Aufenthalt im Ausland hat;
-2. das Kind seinen Unterhalt selbst bestreiten kann;
-3. der Unterhalt des Kindes rechtsverbindlich anderweitig gesichert ist;
-4. das Kind dauernd bei keinem der beiden Elternteile wohnt;
-5. die Eltern des Kindes zusammen wohnen.
-§ 9
-1
-Bezahlt der Schuldner oder die Schuldnerin bevorschusste Unterhaltsbeiträge oder beerbt ihn oder sie der Alimentengläubiger oder die Alimentengläubigerin, sind die Vorschüsse im Rahmen der Begünstigung
-zurückzuerstatten.
-2
-Zu Unrecht bezogene Bevorschussungen sind samt Zins zurückzuerstatten.
-3
-Die Verjährungsfrist für Rückerstattungsansprüche beträgt fünf Jahre.
-Diese Frist beginnt zu laufen, sobald die zuständige Behörde Kenntnis
-vom unrechtmässigen Bezug oder der Erbschaft erhalten hat.
+- 1. das Kind seinen gewöhnlichen Aufenthalt im Ausland hat;
+- 2. das Kind seinen Unterhalt selbst bestreiten kann;
+- 3. der Unterhalt des Kindes rechtsverbindlich anderweitig gesichert ist;
+- 4. das Kind dauernd bei keinem der beiden Elternteile wohnt;
+- 5. die Eltern des Kindes zusammen wohnen.
 
-IV.
+###### § 9 Rückerstattung
 
-Rechtsmittel
+<sup>1</sup> Bezahlt der Schuldner oder die Schuldnerin bevorschusste Unterhaltsbeiträge oder beerbt ihn oder sie der Alimentengläubiger oder die Alimentengläubigerin, sind die Vorschüsse im Rahmen der Begünstigung zurückzuerstatten.
 
-Übergangs- und Schlussbestimmungen
+<sup>2</sup> Zu Unrecht bezogene Bevorschussungen sind samt Zins zurückzuerstatten.
 
-§ 11
-Die §§ 13 bis 16 des Gesetzes über die öffentliche Sozialhilfe vom 29.
-März 1984 werden aufgehoben.
+<sup>3</sup> Die Verjährungsfrist für Rückerstattungsansprüche beträgt fünf Jahre. Diese Frist beginnt zu laufen, sobald die zuständige Behörde Kenntnis vom unrechtmässigen Bezug oder der Erbschaft erhalten hat.
 
-1/2008
+# 4. Rechtsschutz
 
-Rückerstattung
+###### § 10 Rechtsmittel
 
-Rechtsschutz
+<sup>1</sup> Gegen Entscheide der Gemeinden über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge oder Bevorschussung von Kinderalimenten kann innert 20 Tagen beim zuständigen Departement Rekurs erhoben werden.
 
-§ 10
-Gegen Entscheide der Gemeinden über die Inkassohilfe für familienrechtliche Unterhaltsbeiträge oder Bevorschussung von Kinderalimenten
-kann innert 20 Tagen beim zuständigen Departement Rekurs erhoben werden.
+# 5. Übergangs- und Schlussbestimmungen
 
-V.
+###### § 11 Änderung bisherigen Rechtes
 
-Ausschluss
+<sup>1</sup> Die §§ 13 bis 16 des Gesetzes über die öffentliche Sozialhilfe vom 29. März 1984 werden aufgehoben.
 
-Änderung
-bisherigen
-Rechtes
+###### § 12 Laufende Bevorschussungen
 
-3
+<sup>1</sup> Laufende Bevorschussungen werden nach neuem Recht beurteilt.
 
-836.4
+###### § 13 Inkrafttreten
 
-Laufende
-Bevorschussungen
-Inkrafttreten
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^2].
 
-4
+ABl. 11/2007
 
-Inkassohilfe für familienrechtliche Unterhaltsbeiträge - G
+# Änderungstabelle - Nach Paragraph
 
-§ 12
-Laufende Bevorschussungen werden nach neuem Recht beurteilt.
-§ 13
-Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden
-Zeitpunkt in Kraft.
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 07.03.2007 | 01.01.2008 | Erstfassung | ABl. 11/2007 |
+| § 6 Abs. 1 | 29.02.2012 | 01.01.2013 | geändert | 10/2012 |
 
-1/2008
+[^1]: 831.3; SR 831.30; SR 831.301
+[^2]: In Kraft gesetzt auf den 1. Januar 2008.
