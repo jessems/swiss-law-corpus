@@ -3,71 +3,73 @@ jurisdiction: "SO"
 number: "811.13"
 title: "Verordnung über die Amteiärzte und Amteiärztinnen"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/77384/de"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.13/versions/4049/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15526"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.13
-Verordnung über die Amteiärzte und
-Amteiärztinnen
-Vom 21. Juni 2004 (Stand 1. Oktober 2004)
+
+Verordnung über die Amteiärzte und Amteiärztinnen
+
+Vom 21.06.2004 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 2 und 68 des Gesundheitsgesetzes vom 27. Januar 19991) sowie §§ 60 und 61 der Strafprozessordnung vom 7. Juni 1970
-beschliesst:
-§ 1
-Anstellung
-1
-Pro Amtei wird ein Amteiarzt oder eine Amteiärztin sowie ein Stellvertreter oder eine Stellvertreterin angestellt.
-2
-Die Amteiärzte und Amteiärztinnen und ihre Stellvertreter oder Stellvertreterinnen unterstehen administrativ dem Gesundheitsamt.
-§ 2
-Aufgabenbereich
-1
-Die Amteiärzte und Amteiärztinnen haben folgende Aufgabenbereiche:
-a)
-Legalinspektionen;
-b)
-Fürsorgerische Freiheitsentziehung;
-c)
-Untersuchung von Personen auf Hafterstehungsfähigkeit;
-d)
-Untersuchung von Personen auf Körperverletzung, Misshandlung
-und Missbrauch;
-e)
-Bekämpfung von Epidemien;
-f)
-Massnahmen im Zusammenhang mit der Ausschaffung von Asylsuchenden.
-2
-Das Gesundheitsamt kann den Amteiärzten und Amteiärztinnen weitere
-Aufgaben zuweisen.
-§ 3
-Entschädigung
-1
-Die Amteiärzte und Amteiärztinnen erhalten eine jährliche Pauschalentschädigung von 3'500 Franken, ihre Stellvertreter und Stellvertreterinnen
-eine solche von 3'000 Franken. Diese Pauschalentschädigung umfasst insbesondere die Teilnahme an den vom Gesundheitsamt festgelegten Aus-,
-Weiter- und Fortbildungsveranstaltungen.
-2
-Die Pikettentschädigung beträgt 60 Franken pro Tag.
-3
-Die Entschädigung für den Einsatz erfolgt durch die jeweiligen Kostenträger aufgrund der geltenden schweizerischen Tarifbestimmungen.
-§ 4
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Oktober 2004 in Kraft. Vorbehalten
-bleibt das Einspruchsrecht des Kantonsrates.
-1)
 
-BGS 811.11.
+gestützt auf §§ 2 und 68 des Gesundheitsgesetzes vom 27. Januar 1999[^1] sowie §§ 60 und 61 der Strafprozessordnung vom 7. Juni 1970
+
+beschliesst:
+
+###### § 1 Anstellung
+
+<sup>1</sup> Pro Amtei wird ein Amteiarzt oder eine Amteiärztin sowie ein Stellvertreter oder eine Stellvertreterin angestellt.
+
+<sup>2</sup> Die Amteiärzte und Amteiärztinnen und ihre Stellvertreter oder Stellvertreterinnen unterstehen administrativ dem Gesundheitsamt.
+
+###### § 2 Aufgabenbereich
+
+<sup>1</sup> Die Amteiärzte und Amteiärztinnen haben folgende Aufgabenbereiche:
+
+- a) Legalinspektionen;
+- b)\* Fürsorgerische Unterbringung;
+- c) Untersuchung von Personen auf Hafterstehungsfähigkeit;
+- d) Untersuchung von Personen auf Körperverletzung, Misshandlung und Missbrauch;
+- e) Bekämpfung von Epidemien;
+- f) Massnahmen im Zusammenhang mit der Ausschaffung von Asylsuchenden.
+
+<sup>2</sup> Das Gesundheitsamt kann den Amteiärzten und Amteiärztinnen weitere Aufgaben zuweisen.
+
+###### § 3 Entschädigung
+
+<sup>1</sup> Die Amteiärzte und Amteiärztinnen erhalten eine jährliche Pauschalentschädigung von 3'500 Franken, ihre Stellvertreter und Stellvertreterinnen eine solche von 3'000 Franken. Diese Pauschalentschädigung umfasst insbesondere die Teilnahme an den vom Gesundheitsamt festgelegten Aus-, Weiter- und Fortbildungsveranstaltungen.
+
+<sup>2</sup> Die Pikettentschädigung beträgt 60 Franken pro Tag.
+
+<sup>3</sup> Die Entschädigung für den Einsatz erfolgt durch die jeweiligen Kostenträger aufgrund der geltenden schweizerischen Tarifbestimmungen.
+
+###### § 4 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Oktober 2004 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+
+Die Einspruchsfrist ist am 16. September 2004 unbenutzt abgelaufen.
+
+Publiziert im Amtsblatt vom 1. Oktober 2004.
 
 GS 099, 169
 
-1
+# \* Änderungstabelle - Nach Beschluss
 
-811.13
-Die Einspruchsfrist ist am 16. September 2004 unbenutzt abgelaufen.
-Publiziert im Amtsblatt vom 1. Oktober 2004.
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 21.06.2004 | 01.10.2004 | Erlass | Erstfassung | GS 099, 169 |
+| 03.09.2012 | 01.01.2013 | § 2 Abs. 1, b) | geändert | GS 2012, 55 |
 
-2
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.06.2004 | 01.10.2004 | Erstfassung | GS 099, 169 |
+| § 2 Abs. 1, b) | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+
+[^1]: BGS 811.11.
