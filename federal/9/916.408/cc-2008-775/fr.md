@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/775"
 title: "Ordonnance du 29 octobre 2008 concernant le Système d'information du Service vétérinaire public (OSISVET)"
 short: "OSISVET"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/775/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-775-20090101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/775/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-775-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ du Service vétérinaire public
 916.408
 
 (OSISVET)
-du 29 octobre 2008 (Etat le 1er janvier 2009)
+du 29 octobre 2008 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 54a de la loi du 1er juillet 1966 sur les épizooties (LFE)1,
@@ -505,9 +505,9 @@ Sécurité informatique
 1 Les mesures garantissant la sécurité informatique sont régies par l’ordonnance du
 
 26 septembre 2003 sur l’informatique dans l’administration fédérale4.
-2 L’OVF veille à ce que les dispositions régissant la sécurité informatique du sys-
+2 L’OVF veille à ce que les dispositions régissant la sécurité informatique du systè-
 
-tème soient intégrées dans les conventions d’utilisation passées avec les cantons et
+me soient intégrées dans les conventions d’utilisation passées avec les cantons et
 dans les contrats de maintenance du système conclus avec des tiers.
 3 Les cantons veillent à la sécurité informatique dans leur domaine d’activité.
 
@@ -522,10 +522,13 @@ Archivage et effacement des données
 
 3
 4
+
 5
 
 RS 235.1
-RS 172.010.58
+[RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491. RO 2011
+6093 art. 29 al. 1]. Voir actuellement: l’O du 9 déc. 2011 sur l’informatique dans
+l’administration fédérale (RS 172.010.58).
 RS 152.1
 
 7
@@ -564,20 +567,17 @@ Art. 24
 
 Exécution
 
-Le DFE peut édicter des dispositions d’exécution.
+Le Département fédéral de l’intérieur6 peut édicter des dispositions d’exécution.
 Art. 25
 
 Abrogation du droit en vigueur
 
-L’art. 65b de l’ordonnance du 27 juin 1995 sur les épizooties6 est abrogé.
+L’art. 65b de l’ordonnance du 27 juin 1995 sur les épizooties7 est abrogé.
 Art. 26
 
 Modification du droit en vigueur
 
-L’ordonnance du 23 avril 2008 sur la protection des animaux7 est modifiée comme
-suit:
-Art. 212a
-...
+...8
 Art. 27
 
 Entrée en vigueur
@@ -586,11 +586,14 @@ La présente ordonnance entre en vigueur le 1er janvier 2009.
 
 6
 7
+8
 
 8
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 916.401; RO 2006 5217
-RS 455.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+La mod. peut être consultée au RO 2008 5589.
 
 916.408
 
@@ -641,7 +644,7 @@ CO-OFSP
 Collaborateur de l’OFSP qui accomplit des tâches en rapport avec
 les autorisations d’exploiter selon l’art. 13 de l’ordonnance du
 23 novembre 2005 sur les denrées alimentaires et les objets usuels
-(ODAlOUs)8
+(ODAlOUs)9
 
 CO-OFAG
 
@@ -656,21 +659,22 @@ Sources des données
 1
 
 Données visées à l’art. 15, al. 1, let. f de l’ordonnance du
-7 décembre 1998 sur les données agricoles9;
+7 décembre 1998 sur les données agricoles10;
 
 2
 
 Banque de données sur le trafic des animaux (BDTA),
 conformément aux art. 3 et 4 de l’ordonnance du 23 novembre 2005
-sur la BDTA10;
+sur la BDTA11;
 
-8
 9
 10
+11
 
 RS 817.02
 RS 919.117.71
-RS 916.404
+[RO 2005 5573, 2007 4477 ch. IV 75 4659 ch. II 6167 annexe ch. 3, 2008 2275 ch. II 2
+3579 5879, 2009 4255 annexe ch. 1, 2010 2531. RO 2011 5453 annexe 2 ch. I]. Voir actuellement: l’O du 26 oct. 2011 (RS 916.404.1)
 
 9
 
@@ -682,7 +686,7 @@ Agriculture
 
 Registre des entreprises et des établissements (REE), conformément
 à l’annexe de l’ordonnance du 30 juin 1993 sur le Registre des
-entreprises et des établissements11;
+entreprises et des établissements12;
 
 4
 
@@ -693,12 +697,12 @@ vétérinaire cantonale);
 
 Banque de données des laboratoires de diagnostic de l’OVF,
 conformément à l’art. 312, al. 4 de l’ordonnance du 27 juin 1995
-sur les épizooties12;
+sur les épizooties13;
 
 6
 
 Cartes nationales et géotechniques selon l’annexe 1 de l’ordonnance
-du 21 mai 2008 sur la géoinformation13 (identificateurs 42 et 48);
+du 21 mai 2008 sur la géoinformation14 (identificateurs 42 et 48);
 
 7
 
@@ -758,9 +762,9 @@ Somme d’actions se rapportant à une unité; le SISVET contient
 plusieurs types de cas, p. ex.: manquements, cas d’épizootie,
 demandes d’autorisation, etc.
 
-11
 12
 13
+14
 
 10
 
@@ -845,10 +849,128 @@ de rente, un abattoir ou un détenteur d’animaux.
 
 11
 
+916.408
+
+Agriculture
+
+3
+
 Droits d’accès
 
-12
+Type d’accès et contenu
 
+Provenance
+des données
+
+Utilisateurs
+Admin.
+OVF
+
+COOVF
+
+Admin.
+AVC
+
+COAVC
+
+Autres
+CO
+
+COUFAL
+
+COOFSP
+
+COOFAG
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+B
+B
+
+B
+B
+
+B
+B
+
+B
+B
+
+A
+B
+A
+A
+A
+
+A
+B
+A
+A
+A
+
+A
+B
+A
+A
+A
+
+A
+B
+A
+A
+A
+
+B
+B
+A
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+
+A
+
+B
+
+B
+
+B
+
+B
+
+1. Données fixes
 1.1 Informations générales sur l’unité (exploitation ou personne):
 Nom du l’unité1
 – Adresse de domicile (personne)
@@ -868,16 +990,7 @@ Statut de l’unité dans le système
 – Actif
 – Inactif
 
-1. Données fixes
-
-Type d’accès et contenu
-
-3
-
-Agriculture
-
-1, 2, 4
-2, 4
+12
 
 1, 2, 3, 4
 4
@@ -892,127 +1005,22 @@ Agriculture
 1, 4
 1, 4
 
-Provenance
-des données
-
-A
-A
-
-A
-B
-A
-A
-A
-A
-
-A
-B
-A
-A
-A
-A
-
-COOVF
-
-A
-A
-
-Admin.
-OVF
-
-Utilisateurs
-
-A
-
-A
-B
-A
-A
-A
-
-A
-A
-
-Admin.
-AVC
-
-A
-
-A
-B
-A
-A
-A
-
-A
-A
-
-COAVC
-
-B
-
-B
-B
-A
-B
-B
-
-B
-B
-
-Autres
-CO
-
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-
-COUFAL
-
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-
-COOFSP
-
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-
-COOFAG
+1, 2, 4
+2, 4
 
 916.408
 
-13
+Système d'information du Service vétérinaire public
 
-1.4 Désignation de l’unité: exploitation (catégorie)
-Catégorie: exploitation BDTA/exploitation SIPA
-Catégorie de l’exploitation selon la législation sur les épizooties,
-la protection des animaux, les denrées alimentaires ou
-l’agriculture (p. ex. abattoir, élevage d’animaux de compagnie,
-local de préparation d’aliments pour animaux)
+Type d’accès et contenu
 
+1.2 Numéro d’identification
+Numéro d’identification SISVET (généré automatiquement)
+Numéro BDTA1
+Numéro cantonal d’identification1 (personne ou exploitation)
+Numéro attribué par l’autorité vétérinaire
+Numéro REE1
+Numéro SIPA1 de la personne ou du type d’exploitation
 1.3 Désignation de l’unité: personne (catégorie)
 Catégorie: personne BDTA/personne SIPA
 Nature de la fonction officielle selon la législation sur les
@@ -1023,49 +1031,37 @@ Nature de la fonction non officielle selon la législation sur les
 ou l’agriculture (p. ex. responsable de l’exploitation d’alpage,
 conseiller agricole)
 Autres désignations (unité administrative, ressources projet)
+1.4 Désignation de l’unité: exploitation (catégorie)
+Catégorie: exploitation BDTA/exploitation SIPA
+Catégorie de l’exploitation selon la législation sur les épizooties,
+la protection des animaux, les denrées alimentaires ou
+l’agriculture (p. ex. abattoir, élevage d’animaux de compagnie,
+local de préparation d’aliments pour animaux)
 
-1.2 Numéro d’identification
-Numéro d’identification SISVET (généré automatiquement)
-Numéro BDTA1
-Numéro cantonal d’identification1 (personne ou exploitation)
-Numéro attribué par l’autorité vétérinaire
-Numéro REE1
-Numéro SIPA1 de la personne ou du type d’exploitation
+13
 
-Type d’accès et contenu
+Provenance
+des données
 
-Système d'information du Service vétérinaire public
-
-A
-
-4
-B
-A
-
-A
-
-1, 4
-
-1, 2
-1, 4
-
-B
-A
-
-B
-B
-A
-A
-B
-B
-
+Utilisateurs
 Admin.
 OVF
 
-Utilisateurs
+COOVF
 
-1, 2
-4
+Admin.
+AVC
+
+COAVC
+
+Autres
+CO
+
+COUFAL
+
+COOFSP
+
+COOFAG
 
 7
 2
@@ -1074,18 +1070,12 @@ Utilisateurs
 3
 1
 
-Provenance
-des données
-
+B
 B
 A
-
 A
-
-A
-
 B
-A
+B
 
 B
 B
@@ -1094,17 +1084,12 @@ A
 B
 B
 
-COOVF
-
+B
 B
 A
-
 A
-
-A
-
 B
-A
+B
 
 B
 B
@@ -1113,185 +1098,283 @@ A
 B
 B
 
-Admin.
-AVC
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+1, 2
+4
 
 B
 A
 
-A
-
-A
-
 B
 A
 
 B
-B
 A
-A
-B
-B
 
-COAVC
+B
+A
 
 B
 D
 
-D
+B
+B
+
+B
+B
+
+B
+B
+
+1, 4
+
+A
+
+A
+
+A
+
+A
 
 D
 
 B
+
+B
+
+B
+
+4
+
+A
+
+A
+
+A
+
+A
+
+D
+
+B
+
+B
+
+B
+
+1, 2
+1, 4
+
+B
+A
+
+B
+A
+
+B
+A
+
+B
+A
+
+B
 D
 
 B
 B
-B
-B
-B
-B
-
-Autres
-CO
-
-B
-B
-
-B
-
-B
 
 B
 B
 
 B
 B
-B
-B
-B
-B
-
-COUFAL
-
-B
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-COOFSP
-
-B
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-COOFAG
 
 916.408
 
-14
+Agriculture
 
-6, 4
-
-4
+Type d’accès et contenu
 
 1.5 Caractéristique de la catégorie (personne)
 Informations utiles pour l’exécution en rapport avec
 une catégorie donnée (p. ex. cours suivis, date d’obtention
 d’un diplôme, profession)
-
 1.6 Cartes géographiques
 Cartes géographiques avec une représentation des exploitations
+
+14
 
 Provenance
 des données
 
-Type d’accès et contenu
-
-Agriculture
-
-A
-
-A
-
+Utilisateurs
 Admin.
 OVF
 
-Utilisateurs
-
-A
-
-A
-
 COOVF
-
-A
-
-A
 
 Admin.
 AVC
 
-A
-
-A
-
 COAVC
-
-E
-
-F
 
 Autres
 CO
 
-B
-
-F
-
 COUFAL
-
-B
-
-F
 
 COOFSP
 
+COOFAG
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F
+
+F
+
+F
+
+F
+
+6, 4
+
+A
+
+A
+
+A
+
+A
+
+E
+
+B
+
+B
+
+B
+
+916.408
+
+Système d'information du Service vétérinaire public
+
+Type d’accès et contenu
+
+Provenance
+des données
+
+Utilisateurs
+Admin.
+OVF
+
+COOVF
+
+Admin.
+AVC
+
+COAVC
+
+Autres
+CO
+
+COUFAL
+
+COOFSP
+
+COOFAG
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F
+
+F
+
+F
+
+F
+
+4
+
+B
+
+B
+
+B
+
 B
 
 F
 
-COOFAG
+B
 
-916.408
+F
 
-15
+F
 
+2, 5, 9
+
+A, B
+
+A, B
+
+A, B
+
+A, B
+
+B
+
+F
+
+F
+
+F
+
+2. Données collectées dans le cadre de l’exécution
+2.1 Détails complémentaires concernant l’unité
 2.1.1 Remarques
 Remarques se rapportant uniquement à l’exécution
 Projets auxquels l’unité participe (vue d’ensemble automatiquement affichée par le système):
@@ -1319,111 +1402,13 @@ diarrhée virale bovine (BVD)
 du laboratoire, numéro de référence attribué par le laboratoire,
 méthode, matériel, espèce animale)
 
-2.1 Détails complémentaires concernant l’unité
-
-2. Données collectées dans le cadre de l’exécution
-
-Type d’accès et contenu
-
-Système d'information du Service vétérinaire public
-
-A
-B
-
-A, B
-
-4
-
-2, 5, 9
-
-Admin.
-OVF
-
-Utilisateurs
-
-4
-
-Provenance
-des données
-
-A, B
-
-B
-
-A
-
-COOVF
-
-A, B
-
-B
-
-A
-
-Admin.
-AVC
-
-A, B
-
-B
-
-A
-
-COAVC
-
-B
-
-F
-
-F
-
-Autres
-CO
-
-F
-
-B
-
-F
-
-COUFAL
-
-F
-
-F
-
-F
-
-COOFSP
-
-F
-
-F
-
-F
-
-COOFAG
+15
 
 916.408
 
-16
+Agriculture
 
-A
-
-A
-
-4
-
-B
-
-Admin.
-OVF
-
-Utilisateurs
-
-1, 2, 4
-
-7
+Type d’accès et contenu
 
 2.1.3 Tâche effectuée sur l’unité (vue d’ensemble)
 – Date
@@ -1432,7 +1417,6 @@ Utilisateurs
 – Evènement à l’origine de l’action (cas ou projet)
 – Nom de l’unité responsable de l’accomplissement de l’action
 – Date prévue de la fin de l’action
-
 2.2 Détails de la tâche
 2.2.1 Animaux
 – Nom de la banque de données d’où proviennent les
@@ -1449,89 +1433,90 @@ santé animale (OIE)
 – Date d’apparition du foyer
 – Numéro d’identification du cas
 
+16
+
 Provenance
 des données
 
-Type d’accès et contenu
-
-Agriculture
-
-A
-
-A
-
-B
+Utilisateurs
+Admin.
+OVF
 
 COOVF
-
-A, B
-
-A
-
-B
 
 Admin.
 AVC
 
-A, B
-
-A
-
-B
-
 COAVC
-
-B
-
-F
-
-F
 
 Autres
 CO
 
-B
-
-B
-
-B
-
 COUFAL
-
-F
-
-F
-
-F
 
 COOFSP
 
+COOFAG
+
+7
+
+B
+
+B
+
+B
+
+B
+
 F
 
 B
 
 F
 
-COOFAG
-
-916.408
-
-A
-
-A
-
-4
-
-4
-
-17
-
-A
+F
 
 1, 2, 4
 
-Admin.
-OVF
+A
+
+A
+
+A
+
+A
+
+F
+
+B
+
+F
+
+B
+
+4
+
+A
+
+A
+
+A, B
+
+A, B
+
+B
+
+B
+
+F
+
+F
+
+916.408
+
+Système d'information du Service vétérinaire public
+
+Type d’accès et contenu
 
 2.2.3 Relations
 – Type de relation
@@ -1564,76 +1549,90 @@ nouvelle, renouvellement
 – Issue de la demande
 – Remarques
 
-Utilisateurs
+17
 
 Provenance
 des données
 
-Type d’accès et contenu
-
-Système d'information du Service vétérinaire public
-
-A
-
-A
-
-C
+Utilisateurs
+Admin.
+OVF
 
 COOVF
-
-A
-
-A
-
-C
 
 Admin.
 AVC
 
-A
-
-A
-
-C
-
 COAVC
-
-C
-
-B
-
-B
-
-B2
-
-B2
-
-C, E
-
-COUFAL
 
 Autres
 CO
 
-B2
-
-B4
-
-F
-
-B3
-
-B3
-
-COOFAG
-
-B2
+COUFAL
 
 COOFSP
 
+COOFAG
+
+1, 2, 4
+
+A
+
+C
+
+C
+
+C
+
+B2
+
+B2
+
+B2
+
+B2
+
+4
+
+A
+
+A
+
+A
+
+A
+
+C, E
+
+B
+
+B3
+
+B4
+
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+B
+
+B3
+
+F
+
 916.408
 
-18
+Agriculture
+
+Type d’accès et contenu
 
 – Date de clôture
 – Nom de la personne qui a clos le dossier
@@ -1667,73 +1666,72 @@ déclencheur
 – Remarques
 – Saisie des manquements et des actions
 
-Type d’accès et contenu
-
-Agriculture
-
-A
-
-A
-
-4
-
-Admin.
-OVF
-
-Utilisateurs
-
-4
+18
 
 Provenance
 des données
 
-A
-
-A
+Utilisateurs
+Admin.
+OVF
 
 COOVF
-
-A
-
-A
 
 Admin.
 AVC
 
-A
-
-A
-
 COAVC
-
-C
-
-C
 
 Autres
 CO
+
+COUFAL
+
+COOFSP
+
+COOFAG
+
+4
+
+A
+
+A
+
+A
+
+A
 
 C
 
 B
 
-COUFAL
-
 F
 
 F
 
-COOFSP
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+C
 
 F
 
 F
-
-COOFAG
 
 916.408
 
-19
+Système d'information du Service vétérinaire public
+
+Type d’accès et contenu
 
 – Manquements:
 – Détails sur les manquements
@@ -1761,92 +1759,72 @@ déclencheur
 – Date de clôture du cas
 – Nom de la personne qui a clos le cas
 
-Type d’accès et contenu
-
-Système d'information du Service vétérinaire public
-
-A
-
-A
-
-4
-
-Admin.
-OVF
-
-Utilisateurs
-
-4
+19
 
 Provenance
 des données
 
-A
-
-A
+Utilisateurs
+Admin.
+OVF
 
 COOVF
-
-A
-
-A
 
 Admin.
 AVC
 
-A
-
-A
-
 COAVC
-
-C
-
-C
 
 Autres
 CO
+
+COUFAL
+
+COOFSP
+
+COOFAG
+
+4
+
+A
+
+A
+
+A
+
+A
 
 C
 
 B
 
-COUFAL
-
 F
 
 F
 
-COOFSP
+4
+
+A
+
+A
+
+A
+
+A
+
+C
+
+C
 
 F
 
 F
-
-COOFAG
 
 916.408
 
-A
+Agriculture
 
-A
-
-A
-
-4
-
-4
-
-4
-
-20
-
-A
-
-4
-
-Admin.
-OVF
+Type d’accès et contenu
 
 2.2.5 Autorisations (masque d’ensemble)
 – Numéro de l’autorisation
@@ -1879,96 +1857,108 @@ OVF
 – Date de la fin de l’épizootie
 – Cas à l’origine de l’épizootie
 
-Utilisateurs
+20
 
 Provenance
 des données
 
-Type d’accès et contenu
-
-Agriculture
-
-A
-
-A
-
-A
-
-A
+Utilisateurs
+Admin.
+OVF
 
 COOVF
-
-A
-
-A
-
-A
-
-A
 
 Admin.
 AVC
 
-A
-
-A
-
-A
-
-A
-
 COAVC
-
-F, E
-
-F
-
-F, E
-
-C
 
 Autres
 CO
 
-F, E
-
-B
-
-F, E
-
-B
-
 COUFAL
 
-F
+COOFSP
 
-F
+COOFAG
 
-F
+4
 
-F
+A
 
-F
+A
 
-F
+A
+
+A
+
+C
+
+B
 
 B4
 
 F
 
-COOFAG
+4
 
-COOFSP
+A
+
+A
+
+A
+
+A
+
+F, E
+
+F, E
+
+F
+
+F
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F
+
+B
+
+F
+
+F
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F, E
+
+F, E
+
+F
+
+F
 
 916.408
 
-21
+Système d'information du Service vétérinaire public
 
-2.3 Animaux (BDTA)
-2.3.1 Liste des animaux de l’exploitation
-– Numéro BDTA d’identification de l’animal
-– Nom de l’animal
-– Date de naissance de l’animal
+Type d’accès et contenu
 
 – Unité cible
 – Date du début de la surveillance
@@ -1994,97 +1984,63 @@ COOFSP
 unité élaborés par l’autorité d’exécution
 Documents relatifs à une unité élaborés dans le cadre de cas
 d’exécution
+2.3 Animaux (BDTA)
+2.3.1 Liste des animaux de l’exploitation
+– Numéro BDTA d’identification de l’animal
+– Nom de l’animal
+– Date de naissance de l’animal
 
-Type d’accès et contenu
-
-Système d'information du Service vétérinaire public
-
-A, C
-
-4
-
-B
-
-B
-
-7
-
-2, 4
-
-A
-
-Admin.
-OVF
-
-Utilisateurs
-
-4
+21
 
 Provenance
 des données
 
-B
-
-C
-
-B
-
-A
+Utilisateurs
+Admin.
+OVF
 
 COOVF
-
-B
-
-C
-
-B
-
-A
 
 Admin.
 AVC
 
-B
-
-C
-
-B
-
-A
-
 COAVC
-
-F
-
-F
-
-F
-
-F, E
 
 Autres
 CO
 
-B
-
-F
-
-F
-
-F, E
-
 COUFAL
-
-F
-
-F
-
-F
-
-F
 
 COOFSP
 
+COOFAG
+
+4
+
+A
+
+A
+
+A
+
+A
+
+F, E
+
+F, E
+
+F
+
+F
+
+7
+
+B
+
+B
+
+B
+
 B
 
 F
@@ -2093,21 +2049,49 @@ F
 
 F
 
-COOFAG
+F
+
+4
+
+A, C
+
+C
+
+C
+
+C
+
+F
+
+F
+
+F
+
+F
+
+2, 4
+
+B
+
+B
+
+B
+
+B
+
+F
+
+B
+
+F
+
+B
 
 916.408
 
-22
+Agriculture
 
-3. Données système
-– Listes de référence
-– Configurations système pour le déroulement des tâches
-d’exécution (profiles)
-– Formulaires de saisie des données
-
-4, 9
-
-2
+Type d’accès et contenu
 
 – Sexe: femelle?: oui/non
 – Race
@@ -2119,7 +2103,6 @@ son lieu de séjour est inconnu)
 – Numéro BDTA d’identification de l’exploitation
 – Direction du déplacement des animaux
 – Identification des animaux
-
 2.4 Projet Bluetongue Campagne de vaccination
 – Nombre de moutons et de chèvres ainsi que date
 de la vaccination et vaccin utilisé
@@ -2129,187 +2112,181 @@ de la vaccination et vaccin utilisé
 – Statut vaccinal de l’animal
 – Dates de vaccination et vaccins utilisés
 – Remarques concernant l’animal
+3. Données système
+– Listes de référence
+– Configurations système pour le déroulement des tâches
+d’exécution (profiles)
+– Formulaires de saisie des données
+
+22
 
 Provenance
 des données
 
-Type d’accès et contenu
-
-Agriculture
-
-A
-
-A
-
-B
-
+Utilisateurs
 Admin.
 OVF
 
-Utilisateurs
+COOVF
+
+Admin.
+AVC
+
+COAVC
+
+Autres
+CO
+
+COUFAL
+
+COOFSP
+
+COOFAG
+
+2
 
 B
+
+B
+
+B
+
+B
+
+F
+
+B
+
+F
+
+B
+
+4, 9
+
+A
 
 C
 
-B
+A
 
-COOVF
+A
 
-B
+F
+
+F
+
+F
+
+F
 
 A
 
 B
 
-Admin.
-AVC
+B
 
 B
 
-A
+B
 
 B
 
-COAVC
-
 B
 
-F
-
-F
-
-Autres
-CO
-
 B
-
-F
-
-B
-
-COUFAL
-
-B
-
-F
-
-F
-
-COOFSP
-
-B
-
-F
-
-B
-
-COOFAG
 
 916.408
 
-23
+Système d'information du Service vétérinaire public
 
-2
-3
-4
-
-A
-
-A
-
-A
-
-Admin.
-OVF
-
-Utilisateurs
-
-F
-
-A
-
-F
-
-COOVF
-
-A
-
-A
-
-A
-
-Admin.
-AVC
-
-F
-
-A
-
-F
-
-COAVC
-
-F
-
-F
-
-F
-
-Autres
-CO
-
-F
-
-A
-
-F
-
-COUFAL
-
-F
-
-A
-
-F
-
-COOFSP
-
-F
-
-A
-
-F
-
-COOFAG
-
-916.408
-
-Aucun droit de modification des données importées de la banque de données de l’OFAG (SIPA), de la BDTA ou du REE ou provenant de l’Office fédéral de la
-statistique.
-Seules les relations tirées de la banque de données SIPA ou de la BDTA s’affichent.
-Accès uniquement aux données relatives aux autorisations selon l’art. 13 ODAlOUs.
-Accès uniquement aux données relatives aux cas de manquements à la protection des animaux.
-
-4
-
-4.3 Réglage de la configuration utilisateur par l’administrateur
-Réglage de la configuration utilisateur des collaborateurs par
-l’administrateur
-
-1
-
-4
-
-4
+Type d’accès et contenu
 
 Provenance
 des données
+
+Utilisateurs
+Admin.
+OVF
+
+COOVF
+
+Admin.
+AVC
+
+COAVC
+
+Autres
+CO
+
+COUFAL
+
+COOFSP
+
+COOFAG
+
+4
+
+A
+
+F
+
+A
+
+F
+
+F
+
+F
+
+F
+
+F
 
 4.2 Propre configuration utilisateur
 Réglage de la propre configuration utilisateur par l’utilisateur
 lui-même
 
+4
+
+A
+
+A
+
+A
+
+A
+
+F
+
+A
+
+A
+
+A
+
+4.3 Réglage de la configuration utilisateur par l’administrateur
+Réglage de la configuration utilisateur des collaborateurs par
+l’administrateur
+
+4
+
+A
+
+F
+
+A
+
+F
+
+F
+
+F
+
+F
+
+F
+
+4. Données utilisateurs
 4.1 Gestion des données utilisateurs
 – Réglages de l’accès au système: nom d’utilisateur, domaine,
 actif
@@ -2322,11 +2299,18 @@ des résultats des recherches
 – Préférences des paramètres de sécurité (attribution des rôles
 dans le système)
 
-4. Données utilisateurs
+1
+2
+3
+4
 
-Type d’accès et contenu
+23
 
-Système d'information du Service vétérinaire public
+Aucun droit de modification des données importées de la banque de données de l’OFAG (SIPA), de la BDTA ou du REE ou provenant de l’Office fédéral de la
+statistique.
+Seules les relations tirées de la banque de données SIPA ou de la BDTA s’affichent.
+Accès uniquement aux données relatives aux autorisations selon l’art. 13 ODAlOUs.
+Accès uniquement aux données relatives aux cas de manquements à la protection des animaux.
 
 916.408
 
