@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "160.01"
 title: "LOI sur l'exercice des droits politiques"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/110029/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/110039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20601"
 format: "pdf"
 ---
@@ -58,10 +58,10 @@ a. le droit de vote comprend le droit de prendre part aux élections et votation
 demandes d'initiative et de référendum;
 b. toute désignation de personne, de statut ou de fonction vise indifféremment un homme ou une femme.
 Art. 3
-Exclusion 8
+Exclusion 8, 16
 1
-Les personnes interdites pour cause de maladie mentale ou de faiblesse d'esprit (art. 369 du Code civil A) sont privées du
-droit de vote.
+Les personnes faisant l'objet d'une curatelle de portée générale pour cause de trouble psychique ou de déficience mentale
+(art. 390 et 398 du Code civil A) sont privées du droit de vote.
 2
 
 Elles peuvent être intégrées ou réintégrées dans le corps électoral, par décision de la municipalité de leur commune de
@@ -75,7 +75,7 @@ La municipalité statue sans retard sur la requête par une décision motivée, 
 Le Conseil d'Etat règle la procédure pour le surplus.
 
 Art. 4
-Domicile politique
+Domicile politique 16
 1
 Le domicile politique est la commune où l'électeur a son domicile civil et s'est annoncé à l'autorité locale.
 2
@@ -89,7 +89,7 @@ Peuvent se constituer un domicile politique à leur lieu de résidence moyennant
 a.
 b.
 
-les personnes sous tutelle ;
+les personnes au bénéfice d'une mesure de curatelle de portée générale ;
 les personnes séjournant à leur lieu de travail durant la semaine, notamment les étudiants.
 
 Art. 5
@@ -97,11 +97,7 @@ Qualité d'électeur 5
 1
 Sont électeurs en matière cantonale les Suisses, hommes et femmes, âgés de dix-huit ans révolus et qui ont leur domicile
 politique dans le canton.
-
-160.01
 2
-
-L. exercice des droits politiques
 
 Sont électeurs en matière communale :
 a. les Suisses, hommes et femmes, âgés de dix-huit ans révolus et qui ont leur domicile politique dans la
@@ -109,6 +105,10 @@ commune;
 b. les personnes étrangères, hommes et femmes, âgées de 18 ans révolus, domiciliées dans la commune, qui
 résident en Suisse au bénéfice d'une autorisation depuis dix ans au moins et sont domiciliées dans le canton
 depuis trois ans au moins.
+
+160.01
+
+L. exercice des droits politiques
 
 3
 
@@ -174,7 +174,7 @@ Calendrier
 1
 Les élections et votations populaires ont lieu aux dates fixées par la loi ou par l'autorité compétente.
 Art. 10
-Convocation 4, 10
+Convocation 4, 10, 15
 1
 Le Conseil d'Etat convoque les électeurs pour les scrutins fédéraux, cantonaux ainsi que pour les élections générales dans
 les communes.
@@ -199,10 +199,6 @@ le lundi de la septième semaine avant le jour du scrutin en cas de votations ou
 complémentaires jointes à une votation ;
 le lundi de la sixième semaine avant le scrutin en cas d'élections communales complémentaires isolées.
 
-Exercice des droits politiques
-
-160.01
-
 Art. 11
 Organisation
 1
@@ -218,7 +214,10 @@ Chaque commune constitue un bureau électoral, composé du président et des scr
 
 Le département peut autoriser les communes à diviser les bureaux en sections.
 
+Exercice des droits politiques
 3
+
+160.01
 
 Le président du conseil préside le bureau.
 
@@ -316,11 +315,6 @@ Le droit de vote peut également être exercé par voie postale, de n'importe qu
 
 Le vote peut être exercé dès réception du matériel; l'enveloppe de transmission doit parvenir au greffe au plus tard le
 vendredi précédant le jour du scrutin.
-
-160.01
-
-L. exercice des droits politiques
-
 3
 
 Pour les élections dans les communes à conseil général, l'exercice du droit est limité au premier tour du premier scrutin en
@@ -339,6 +333,10 @@ bureau de vote.
 3
 
 L'article 17b, alinéa 3, est applicable.
+
+160.01
+
+L. exercice des droits politiques
 
 Art. 17d
 Vote des malades 4
@@ -418,11 +416,6 @@ pas le visa du bureau électoral ou ne contient aucun bulletin.
 
 Si l'enveloppe est partiellement vide, les bulletins présents sont pris en compte dans le dépouillement; les bulletins
 manquants ne le sont pas.
-
-Exercice des droits politiques
-
-160.01
-
 5
 
 Le bureau électoral transmet le matériel non pris en compte au greffe municipal, pour conservation jusqu'à l'échéance du
@@ -433,9 +426,14 @@ Dispositions d'exécution 4
 Le Conseil d'Etat édicte par voie réglementaire Aou d'arrêté les dispositions d'exécution utiles concernant la mise en
 oeuvre des différents modes de vote et la prise en charge des frais de production, de conditionnement et de distribution du
 matériel de vote.
+
+Exercice des droits politiques
+
 Art. 22 4
 
 TITRE II
+
+160.01
 
 …
 
@@ -449,7 +447,7 @@ Pour toutes les votations, l'autorité compétente fait imprimer le matériel de
 – le bulletin de vote comportant les questions posées aux électeurs;
 – une enveloppe de vote gommée destinée à contenir les bulletins de vote (un au maximum par scrutin en cours).
 Art. 24
-Explications officielles 1, 4, 5
+Explications officielles 1, 4, 5, 15
 1
 Pour les votations cantonales, les textes soumis au peuple sont imprimés et envoyés aux électeurs, avec le matériel de
 vote, avant l'ouverture du vote par correspondance. Ils sont généralement inclus dans une brochure explicative éditée par la
@@ -484,7 +482,7 @@ Lors d'un vote sur une initiative et un contre-projet, l'électeur peut exprimer
 contre-projet dans l'hypothèse où l'un et l'autre seraient acceptés; à cet effet, il coche soit la case «initiative», soit la case
 «contre-projet».
 Art. 26
-Dépouillement 4, 5, 11
+Dépouillement 4, 5, 11, 15
 1
 Après la clôture du scrutin, le bureau électoral communal procède au dépouillement et se détermine sur la validité des
 bulletins de vote.
@@ -512,11 +510,6 @@ Art. 27
 Bulletins blancs 4
 1
 Sont blancs les bulletins ne portant aucune inscription, ou qu'un tiret.
-
-160.01
-
-L. exercice des droits politiques
-
 Art. 28
 Bulletins nuls 4, 5, 9
 1
@@ -529,6 +522,11 @@ d. sont illisibles;
 e. sont en surnombre, sauf si leur contenu est identique. Si les bulletins en surnombre ont un contenu identique, le
 bureau tient compte d'un seul d'entre eux; dans le cas contraire, il n'en comptabilise qu'un seul comme bulletin
 nul.
+
+160.01
+
+L. exercice des droits politiques
+
 2
 
 …
@@ -611,10 +609,6 @@ local de vote, muni de sa signature et de son sceau.
 
 Toute autre liste doit être exclue de ce local.
 
-Exercice des droits politiques
-
-160.01
-
 Art. 36
 Matériel officiel 4
 1
@@ -637,6 +631,11 @@ Le règlement d'application Afixe les exigences relatives au contenu et à la fo
 
 Dans les communes à conseil général, l'impression des bulletins n'est obligatoire que pour le premier tour du premier
 scrutin.
+
+Exercice des droits politiques
+
+160.01
+
 Art. 37
 Frais d'impression des bulletins électoraux 4, 5, 8, 14
 1
@@ -710,11 +709,6 @@ l'établissement des résultats.
 
 En cas d'élection selon le système majoritaire à deux tours, les bulletins blancs sont considérés comme valables pour le
 calcul de la majorité absolue.
-
-160.01
-
-L. exercice des droits politiques
-
 Art. 42 4
 
 …
@@ -737,6 +731,11 @@ Système électoral 3, 8
 1
 Le Grand Conseil est composé de cent cinquante députés, élus par le peuple selon le système de la représentation
 proportionnelle.
+
+160.01
+
+L. exercice des droits politiques
+
 Art. 45
 Arrondissements électoraux 3, 12
 1
@@ -805,11 +804,6 @@ s'adressant notamment aux partis politiques, pour assurer le déroulement et le 
 
 Le bureau d'arrondissement se réunit le jour du scrutin; il récapitule les résultats transmis par les bureaux communaux,
 procède à la répartition des sièges et proclame les élus.
-
-Exercice des droits politiques
-
-160.01
-
 Art. 47a
 Bureau d'arrondissement subdivisé{3} 12
 1
@@ -832,6 +826,10 @@ considéré comme mandataire et le suivant comme suppléant.
 4
 
 Chaque liste doit être accompagnée d'une déclaration d'acceptation signée par chaque candidat.
+
+Exercice des droits politiques
+
+160.01
 
 5
 
@@ -863,11 +861,11 @@ Nul ne peut être candidat sur plus d'une liste.
 En cas d'infraction à cette règle, les candidatures sont nulles.
 
 Art. 52
-Retrait/ajout d'une candidature
+Retrait/ajout d'une candidature 15
 1
 Nul ne peut retirer ou ajouter sa candidature après le dépôt de la liste.
 Art. 53
-Mise au point des listes 4, 11, 12
+Mise au point des listes 4, 11, 12, 15
 1
 Le greffe municipal du chef-lieu d'arrondissement (ou de sous-arrondissement) prend note de l'heure du dépôt des listes ;
 une fois que toutes les listes ont été déposées, il leur attribue un numéro d'ordre qui est déterminé par tirage au sort devant
@@ -905,11 +903,6 @@ Art. 54
 
 L'apparentement doit être indiqué sur les bulletins officiels de parti reproduisant les listes; à défaut, il n'en est pas tenu
 compte pour la répartition des sièges entre les listes.
-
-160.01
-
-L. exercice des droits politiques
-
 b) dans les arrondissements subdivisés : 3, 12
 ba) Principes
 1
@@ -935,6 +928,11 @@ Publication des listes 12
 1
 Le greffe municipal du chef-lieu d'arrondissement (ou de sous-arrondissement) fait afficher au pilier public de chaque
 commune les listes définitives, pourvues de leur dénomination, de leur numéro d'ordre et de leur apparentement.
+
+160.01
+
+L. exercice des droits politiques
+
 Art. 56
 Défaut de liste
 1
@@ -1003,11 +1001,7 @@ Art. 61
 1
 Le bureau d'arrondissement élimine d'emblée toutes les listes qui n'ont pas recueilli 5% au moins du total des suffrages
 valables émis dans l'arrondissement (quorum).
-
-Exercice des droits politiques
 2
-
-160.01
 
 Ces listes ainsi que les suffrages qu'elles ont obtenus ne sont plus pris en compte dans les opérations qui suivent.
 b) Répartition des sièges
@@ -1024,6 +1018,11 @@ c. si tous les sièges ne sont pas attribués, les sièges restants sont attribu
 élevés;
 d. en cas d'égalité des restes, les sièges sont attribués aux listes qui ont obtenu le moins de sièges à la lettre b. En
 cas d'égalité, le sort décide.
+
+Exercice des droits politiques
+
+160.01
+
 bb) à l'intérieur des groupes de listes apparentées
 4
 
@@ -1091,11 +1090,7 @@ sièges obtenus, plus un. Les chiffres de pondération des listes du sous-arrond
 le nombre de sièges obtenus. En divisant le premier quotient par le second, on obtient pour chaque liste un nombre relatif
 (double quotient). Le transfert du siège surnuméraire s'effectue au sein d'un groupe de listes conjointes et au détriment de la
 liste qui enregistre le nombre relatif le plus élevé. En cas d'égalité des nombres relatifs, le sort décide.
-
-160.01
 2
-
-L. exercice des droits politiques
 
 Si plusieurs sièges doivent être transférés, les données de départ sont reconsidérées après chaque transfert.
 
@@ -1115,6 +1110,10 @@ Les candidats non élus sont réputés suppléants dans l'ordre des suffrages no
 3
 
 En cas d'égalité des suffrages nominatifs, le sort détermine le rang.
+
+160.01
+
+L. exercice des droits politiques
 
 Art. 63
 Sièges en surnombre
@@ -1194,11 +1193,6 @@ Art. 71
 Publication des listes 4
 1
 Le département publie les listes définitives dans la Feuille des avis officiels.
-
-Exercice des droits politiques
-
-160.01
-
 Art. 72
 Manière de voter
 1
@@ -1219,6 +1213,10 @@ Le suffrage donné à une personne éligible qui n'est pas candidat officiel est
 4
 
 Le nom des candidats en surnombre est biffé à commencer par le dernier inscrit.
+
+Exercice des droits politiques
+
+160.01
 
 Art. 73
 Procès-verbal 4
@@ -1288,12 +1286,8 @@ Vacance de siège pendant la législature
 En cas de vacance de siège pendant la législature, il est procédé à une élection complémentaire dans un délai de soixante
 jours, selon le système majoritaire à deux tours.
 
-160.01
-
-L. exercice des droits politiques
-
 Chapitre IV
-5
+Art. 79 5
 
 …
 
@@ -1301,11 +1295,9 @@ Art. 80 5
 
 …
 
-Art. 79
-
 Chapitre V
 
-Election des députés au Conseil des Etats
+...
 
 Elections communales
 
@@ -1323,13 +1315,14 @@ Système électoral 4, 10
 Le conseil communal est élu en principe selon le système proportionnel; un règlement communal peut toutefois instaurer
 le système majoritaire à deux tours.
 2
+3
 
 Le changement du mode de scrutin peut aussi être proposé par voie d'initiative populaire.
 
-3
-
 Le mode d'élection du conseil communal ne peut être changé après le 30 juin de l'année qui précède celle de l'élection
 générale.
+
+160.01
 4
 
 La commune forme l'arrondissement électoral.
@@ -1345,6 +1338,8 @@ Le peuple élit d'abord les membres de la municipalité; il choisit ensuite le s
 7
 
 Les dispositions de la loi sur les communes Asont réservées.
+
+L. exercice des droits politiques
 
 Art. 82
 Renvoi 6, 10
@@ -1370,7 +1365,7 @@ b. de trois électeurs dans le système majoritaire.
 Le bureau fait afficher les listes déposées au pilier public.
 
 Art. 84
-Election du syndic 4, 10
+Election du syndic 4, 10, 15
 1
 Les listes de candidats doivent être déposées au greffe municipal au plus tard le mardi de la troisième semaine précédant
 l'élection à 12 heures précises.
@@ -1405,11 +1400,7 @@ Les suppléants à élire dans les communes à conseil communal élu au système
 
 Le conseil communal peut fixer un nombre supérieur de suppléants à élire; il en décide au plus tard le 30 juin de l'année
 qui précède le renouvellement intégral des autorités communales.
-
-Exercice des droits politiques
 3
-
-160.01
 
 Ces suppléants sont élus par le peuple en un seul tour, à la majorité relative.
 
@@ -1432,6 +1423,8 @@ Le délai pour le dépôt des listes est fixé au plus tard au lundi de la quatr
 
 L'article 84, alinéa 3, est applicable.
 
+Exercice des droits politiques
+
 TITRE IV
 
 INITIATIVE ET RÉFÉRENDUM
@@ -1439,6 +1432,8 @@ INITIATIVE ET RÉFÉRENDUM
 Chapitre I
 
 Initiative en matière cantonale
+
+160.01
 
 Art. 88
 Unité de rang, de forme et de matière 7
@@ -1506,12 +1501,8 @@ L'électeur doit apposer de sa main et lisiblement sur la liste ses nom(s), pré
 
 Il ne peut signer qu'une fois la même initiative.
 
-160.01
-
-L. exercice des droits politiques
-
 Art. 92
-Dépôt des listes de signatures 8
+Dépôt des listes de signatures 8, 15
 1
 Le comité ou les signataires remettent les listes de signatures au greffe municipal pour attestation, au plus tard quatre mois
 après la publication de l'initiative dans la Feuille des avis officiels.
@@ -1539,6 +1530,10 @@ Le motif du refus est indiqué sur la liste de signatures.
 5
 
 L'attestation concernant la qualité d'électeur des signataires peut être donnée collectivement pour plusieurs listes.
+
+160.01
+
+L. exercice des droits politiques
 
 Art. 94
 Délai de transmission 8
@@ -1571,7 +1566,7 @@ Transmission au Grand Conseil
 1
 Si l'initiative a abouti, elle est transmise le plus tôt possible au Grand Conseil par le Conseil d'Etat.
 Art. 97a
-Validité de l'initiative 7
+Validité de l'initiative 7, 15
 1
 Le Grand Conseil statue sur la validité des initiatives. Il constate la nullité de celles qui :
 a. sont contraires au droit supérieur ;
@@ -1609,11 +1604,6 @@ si, en cas de retrait de l'initiative, le contre-projet est soumis au vote du pe
 
 Si le contre-projet est de rang législatif, le Grand Conseil fixe dans le décret ordonnant la convocation des électeurs si, en
 cas de retrait de l'initiative, le contre-projet devient loi et est soumis au référendum facultatif, ou s'il devient caduc.
-
-Exercice des droits politiques
-
-160.01
-
 Art. 99
 Initiative tendant à la révision totale de la Constitution
 1
@@ -1643,6 +1633,11 @@ Art. 101
 Initiative conçue en termes généraux tendant à la révision partielle de la Constitution
 1
 L'initiative doit désigner le contenu des dispositions constitutionnelles dont elle demande l'élaboration ou la modification.
+
+Exercice des droits politiques
+
+160.01
+
 2
 
 Lorsqu'elle est approuvée par le Grand Conseil, celui-ci élabore les dispositions demandées et les soumet au vote du
@@ -1718,11 +1713,7 @@ Mode de scrutin en cas de contre-projet 8
 1
 Lorsque le Grand Conseil a opposé un contre-projet à une initiative constitutionnelle ou législative rédigée de toutes
 pièces, le corps électoral se prononce simultanément sur l'initiative et sur le contre-projet.
-
-160.01
 2
-
-L. exercice des droits politiques
 
 En cas de contre-projet à l'initiative rédigée de toutes pièces, trois questions figurent sur le bulletin de vote :
 1. Acceptez-vous l'initiative populaire ?
@@ -1745,6 +1736,11 @@ Référendum obligatoire
 1
 Le Conseil d'Etat organise, dans les six mois dès leur adoption par le Grand Conseil ou par l'Assemblée constituante, la
 votation sur les actes soumis au référendum obligatoire.
+
+160.01
+
+L. exercice des droits politiques
+
 Art. 105
 Référendum facultatif 11
 1
@@ -1816,11 +1812,6 @@ termes généraux ou exclusivement sous celle d'un projet rédigé de toutes pi�
 
 L'unité de rang est respectée lorsque l'initiative contient des propositions relevant d'une seule catégorie d'actes pour
 lesquels l'initiative est autorisée.
-
-Exercice des droits politiques
-
-160.01
-
 Art. 106c
 Forme 9
 1
@@ -1836,7 +1827,11 @@ Annonce de l'initiative 9
 1
 Toute demande d'initiative doit être annoncée au greffe municipal avant la récolte des signatures par au moins cinq
 électeurs constituant le comité.
+
+Exercice des droits politiques
 2
+
+160.01
 
 Elle est présentée sous la forme d'un projet de liste de signatures contenant les indications suivantes :
 a. le titre et le texte de l'initiative ainsi que la question à soumettre aux électeurs qui doit pouvoir être résolue par
@@ -1919,11 +1914,7 @@ Aboutissement 9
 1
 La municipalité détermine dans les quinze jours si l'initiative a recueilli dans le délai le nombre requis de signatures
 valables.
-
-160.01
 2
-
-L. exercice des droits politiques
 
 Elle affiche sa décision au pilier public en indiquant le nombre de signatures valables et en informe le comité d'initiative.
 
@@ -1935,7 +1926,11 @@ préavis et la mention des délais de traitement.
 Art. 106m Validité de l'initiative 9
 1
 Le conseil général ou communal statue sur la validité des initiatives.
+
+160.01
 2
+
+L. exercice des droits politiques
 
 Il constate la nullité de celles qui :
 a. sont contraires au droit supérieur;
@@ -2027,10 +2022,6 @@ Si l'initiative a abouti, elle est obligatoirement soumise dans les six mois au 
 
 Le conseil général ou communal peut lui opposer un contre-projet et émettre une recommandation de vote.
 
-Exercice des droits politiques
-
-160.01
-
 Art. 106s
 Effets 9
 1
@@ -2043,12 +2034,16 @@ Renvoi 9
 1
 Les règles relatives à l'initiative générale en matière communale s'appliquent pour le surplus.
 
+Exercice des droits politiques
+
 Chapitre IIIbis
 
-Initiative en matière intercommunale
+160.01
+
+Initiative en matière intercommunale 15
 
 Art. 106u
-Principe et objet
+Principe et objet 15
 1
 Dans les associations de communes, une fraction du corps électoral peut, dans les formes et dans les limites prévues par la
 loi, déposer une demande d'initiative populaire portant sur :
@@ -2067,7 +2062,7 @@ la modification du nombre des membres du conseil intercommunal ;
 la modification du nombre des membres du comité de direction.
 
 Art. 106v
-Exceptions
+Exceptions 15
 1
 Ne peuvent pas faire l'objet d'une demande d'initiative :
 a.
@@ -2083,19 +2078,19 @@ les nominations et les élections ;
 les règlements qui concernent l'organisation et le fonctionnement du conseil intercommunal ou ses rapports
 avec le comité de direction.
 
-Art. 106w Annonce de la demande
+Art. 106w Annonce de la demande 15
 1
 L'article 114 de la présente loi est applicable par analogie.
 Art. 106x
-Attestation et transmission
+Attestation et transmission 15
 1
 L'article 115 de la présente loi est applicable.
 Art. 106y
-Renvoi
+Renvoi 15
 1
 Pour le surplus, les articles 106b, 106c, et 106e à 106p sont applicables par analogie.
 Art. 106z
-Fédérations et agglomérations
+Fédérations et agglomérations 15
 1
 Dans les fédérations de communes et les agglomérations, le droit d'initiative s'exerce aux conditions des articles 106u
 à 106y de la présente loi, applicables par analogie.
@@ -2103,7 +2098,7 @@ Dans les fédérations de communes et les agglomérations, le droit d'initiative
 Chapitre IV
 
 Référendum en matière communale
-7, 9
+7, 9, 15
 
 Art. 107
 Objet
@@ -2129,11 +2124,6 @@ h. les décisions négatives qui maintiennent l'état de choses existant.
 
 Si le conseil communal entend soumettre spontanément une décision au vote du peuple, il doit en décider séance tenante;
 l'article 109 de la présente loi est applicable par analogie.
-
-160.01
-
-L. exercice des droits politiques
-
 5
 
 Lorsque le conseil communal, à la majorité des trois quarts des votants, admet que la décision qu'il prend revêt un
@@ -2145,20 +2135,26 @@ Budget
 La demande de référendum relative au budget précise les rubriques de la classification administrative qui font l'objet de
 cette demande; les électeurs se prononcent séparément sur chacune d'elles.
 Art. 109
-Affichage
+Affichage 15
 1
 La municipalité fait afficher au pilier public les objets soumis au référendum dans les trois jours qui suivent :
+
+160.01
+
+L. exercice des droits politiques
+
 a.
 b.
-c.
 
 leur adoption par le conseil communal s'il s'agit de décisions qui ne sont pas soumises à approbation cantonale ;
 la publication de leur approbation dans la Feuille des avis officiels s'il s'agit de décisions soumises à
 approbation cantonale ;
 la notification de leur approbation préalable s'il s'agit de plans d'affectation et de leurs règlements.
 
+c.
+
 Art. 110
-Annonce de la demande 9
+Annonce de la demande 9, 15
 1
 La demande de référendum doit être annoncée par écrit à la municipalité, accompagnée d'un projet de liste de signatures,
 par cinq électeurs constituant le comité.
@@ -2184,7 +2180,7 @@ texte de la demande de référendum sont affichés au pilier public.
 …
 
 Art. 110a
-Dépôt des listes de signatures
+Dépôt des listes de signatures 15
 1
 Les listes de signatures doivent être déposées au greffe municipal dans les vingt jours qui suivent la publication prévue à
 l'article 109, signée par 15% des électeurs de la commune, 10% dans les communes de plus de 50'000 électeurs.
@@ -2246,10 +2242,6 @@ qui suivent leur adoption.
 
 Chaque municipalité fait aussi afficher ces objets au pilier public communal.
 
-Exercice des droits politiques
-
-160.01
-
 Art. 114
 Annonce de la demande
 1
@@ -2270,6 +2262,10 @@ suivent la publication dans la Feuille des avis officiels.
 5
 
 Le délai court même si l'affichage a été omis dans les communes.
+
+Exercice des droits politiques
+
+160.01
 
 Art. 115
 Attestation et transmission
@@ -2297,7 +2293,7 @@ associées.
 Le préfet récapitule les résultats et les publie dans la Feuille des avis officiels.
 
 Art. 116a
-Fédérations et agglomérations
+Fédérations et agglomérations 15
 1
 Dans les fédérations de communes et les agglomérations, les décisions adoptées par le conseil de fédération,
 respectivement par le conseil d'agglomération, sont soumises au référendum.
@@ -2320,7 +2316,7 @@ RECOURS CONTRE LES ELECTIONS ET VOTATIONS 7
 Recours au Conseil d'Etat ou au Grand Conseil 7
 
 Art. 117
-Principe 7
+Principe 7, 15
 1
 Toute contestation relative à la préparation, au déroulement ou au résultat d'une élection ou d'une votation, ainsi qu'aux
 demandes d'initiative et de référendum peut faire l'objet d'un recours.
@@ -2361,11 +2357,6 @@ Le recours s'exerce par écrit et contient un exposé sommaire des faits, les mo
 
 En matière d'élection ou de votation, le recourant doit rendre vraisemblable que la nature et l'importance des irrégularités
 dont il fait état ont pu influencer de façon déterminante le résultat.
-
-160.01
-
-L. exercice des droits politiques
-
 Art. 121
 Instruction 7
 1
@@ -2378,6 +2369,10 @@ Les parties peuvent être représentées.
 3
 
 Une fois l'instruction close, le dossier est transmis à l'autorité compétente pour décision.
+
+160.01
+
+L. exercice des droits politiques
 
 4
 
@@ -2468,11 +2463,7 @@ Elle rend son arrêt dans les deux mois qui suivent le dépôt du recours.
 
 L'arrêt est notifié aux parties et fait l'objet d'une publication officielle.
 
-Exercice des droits politiques
-
 SECTION II
-
-160.01
 
 RECOURS CONTRE LES DÉCISIONS RELATIVES A LA VALIDITÉ D'UNE INITIATIVE POPULAIRE 7
 
@@ -2485,6 +2476,11 @@ Art. 123h
 Qualité pour agir 7, 9
 1
 Tout membre du corps électoral cantonal a qualité pour recourir à l'encontre de la décision du Grand Conseil.
+
+Exercice des droits politiques
+
+160.01
+
 2
 
 Tout membre du corps électoral communal a qualité pour recourir à l'encontre de la décision du conseil général ou
@@ -4011,14 +4007,14 @@ lien vers acte en vigueur
 Loi sur l'exercice des droits politiques (LEDP)
 du 16.05.1989
 Préambule
-Comm. A : Actuellement Constitution du 14.04.2003 du Canton de Vaud ( RSV 101.01)
+Comm. A : Actuellement Constitution du 14.04.2003 du Canton de Vaud (RSV 101.01)
 
 Art. 1
 
 lien vers article
 
 Comm. A : Voir règlement du 25.03.2002 d’application de la loi du 16.05.1989 sur l'exercice des droits
-politiques ( RSV 160.01.1)
+politiques (RSV 160.01.1)
 
 Art. 3
 
@@ -4031,7 +4027,7 @@ Art. 6
 lien vers article
 
 Comm. A : Règlement du 25.03.2002 d’application de la loi du 16.05.1989 sur l'exercice des droits
-politiques ( RSV 160.01.1)
+politiques (RSV 160.01.1)
 
 Art. 10
 
@@ -4044,14 +4040,14 @@ Art. 21
 lien vers article
 
 Comm. A : Règlement du 25.03.2002 d’application de la loi du 16.05.1989 sur l'exercice des droits
-politiques ( RSV 160.01.1)
+politiques (RSV 160.01.1)
 
 Art. 36
 
 lien vers article
 
 Comm. A : Règlement du 25.03.2002 d’application de la loi du 16.05.1989 sur l'exercice des droits
-politiques ( RSV 160.01.1)
+politiques (RSV 160.01.1)
 
 Art. 37
 
@@ -4063,13 +4059,13 @@ Art. 45
 
 lien vers article
 
-Comm. A : Loi du 30.05.2006 sur le découpage territorial ( RSV 132.15)
+Comm. A : Loi du 30.05.2006 sur le découpage territorial (RSV 132.15)
 
 Art. 81a
 
 lien vers article
 
-Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
+Comm. A : Loi du 28.02.1956 sur les communes (RSV 175.11)
 
 Art. 89
 
@@ -4081,7 +4077,7 @@ Art. 106
 
 lien vers article
 
-Comm. A : Loi du 28.02.1956 sur les communes ( RSV 175.11)
+Comm. A : Loi du 28.02.1956 sur les communes (RSV 175.11)
 Comm. B : En application de l'art.3 de la loi du 30.05.2006 (FAO 16.06.2006) une demande d'initiative
 populaire en faveur du rattachement d'une commune à un autre district ne peut être déposée
 qu'un an après l'entrée en vigueur de la loi, soit le 01.09.2007
@@ -4093,17 +4089,17 @@ Art. 123e
 
 lien vers article
 
-Comm. A : Loi du 05.10.2004 sur la juridiction constitutionnelle ( RSV 173.32)
+Comm. A : Loi du 05.10.2004 sur la juridiction constitutionnelle (RSV 173.32)
 
 Art. 123k
 
 lien vers article
 
-Comm. A : Loi du 05.10.2004 sur la juridiction constitutionnelle ( RSV 173.32)
+Comm. A : Loi du 05.10.2004 sur la juridiction constitutionnelle (RSV 173.32)
 
 Art. 124
 
 lien vers article
 
-Comm. A : Loi du 19.05.2009 sur les contraventions ( RSV 312.11)
+Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
 Comm. B : Voir art. 279 à 284 du Code pénal suisse du 21.12.1937 (RS 311.0)
