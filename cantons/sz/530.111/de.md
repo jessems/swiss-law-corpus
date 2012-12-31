@@ -1,272 +1,438 @@
 ---
 jurisdiction: "SZ"
 number: "530.111"
-title: "Vollzugsverordnung zur Verordnung über die Schadenwehr"
+title: "Vollzugsverordnung zur Verordnung über den Feuerschutz"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/81846/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/81847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16604"
 format: "pdf-layout"
 ---
 
-# Vollzugsverordnung zur Verordnung über die Schadenwehr[^1]
+# Vollzugsverordnung zur Verordnung über den Feuerschutz[^1]
 
-(Vom 7. Februar 1995)
+(Vom 26. März 2013)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 35 der Verordnung über die Schadenwehr vom 27. Januar 1994,[^2]
+gestützt auf § 4 Abs. 2 und § 49 Abs. 3 der Verordnung über den Feuerschutz vom 12. Dezember 2012 (FSV),[^2]
 
 beschliesst:
 
-# I. Vorbeugender Brandschutz
+# I. Zuständigkeiten
 
-A. Bewilligungspflichtige Anlagen
+###### § 1
 
-###### § 1 1. Normale Brandgefahr
+<sup>1</sup> Das Sicherheitsdepartement ist das zuständige Departement.
 
-Gebäude und Räume im Sinne von § 6 Abs. 1 Buchstabe a der Verordnung sind:
+<sup>2</sup> Das Amt für Militär, Feuer- und Zivilschutz ist das zuständige Amt.
 
-- a) Wohngebäude (ohne gewerbliche Nutzung) bis und mit fünf Erd- und Obergeschossen;
-- b) Fahrzeugeinstellräume bis und mit 19 Fahrzeugplätzen;
-- c) Landwirtschaftliche Bauten bis 1000 m<sup>3</sup> Inhalt nach SIA;
-- d) alle übrigen Gebäude, Räume und Anlagen, die von § 2 nicht erfasst werden.
+# II. Vorbeugender Brandschutz
 
-###### § 2[^3] 2. Hohe Brand- und Personengefahr
+## A. Brandschutzbewilligungspflicht
 
-Gebäude, Anlagen und Einrichtungen im Sinne von § 6 Abs. 2 der Verordnung sind:
+###### § 2 1. Normale Brandgefahr
 
-- a) Mehrfamilienhäuser mit drei und mehr Erd- und Obergeschossen mit brennbarem Tragwerk;
-- b) Wohngebäude mit sechs und mehr Erd- und Obergeschossen in Massivbauweise;
-- c) Fahrzeugeinstellräume mit 20 und mehr Fahrzeugplätzen;
-- d) Landwirtschaftliche Bauten ab 1000 m<sup>3</sup> Gebäudevolumen;
-- e) Gewerbe-, Industrie- und Bürogebäude, Lagerhallen (ab 100 m<sup>2</sup> Nutzfläche);
-- f) Einkaufsgeschäfte (ab 100 m<sup>2</sup> Verkaufsfläche), Apotheken, Drogerien;
-- g) Hotels, Berg- und Skihäuser, Massenlager;
-- h) Restaurants, Saalbauten, Jugendlokale, Dancings und dergleichen;
-- i) Theater, Kinos, Ausstellungs- und Markthallen;
-- k) Spitäler, Kliniken und dergleichen, Internate, Kinder-, Alters- und Pflegeheime;
-- l) Kirchen, Schulhäuser, Turn- und Sporthallen;
-- m) Flüssiggas-Lager und Abfüllanlagen;
-- n) Indoorfeuerwerke.
+Gebäude und Gebäudeteile mit normaler Brandgefahr im Sinne von § 11 Abs. 1 Bst. a FSV sind:
 
-###### § 3[^4] 3. Verfahren
+- a) Wohngebäude bis und mit fünf Erd- und Obergeschossen;
+- b) Fahrzeugeinstellräume bis zu einer Grundfläche von 600 m<sup>2</sup>;
+- c) landwirtschaftliche Bauten;
+- d) Photovoltaikanlagen bei Gebäuden und Anlagen nach Bst. a – c;
+- e) alle übrigen Gebäude, Räume und Anlagen, die nicht von § 3 erfasst werden.
 
-Feuerpolizeiliche Bewilligungsgesuche sind der Gemeinde einzureichen. Gesuche gemäss § 2 sind mit den Unterlagen an die kantonale Baukontrolle zuhanden des Amtes für Militär, Feuer- und Zivilschutz weiterzuleiten.
+###### § 3 2. Hohe Brandgefahr und grosse Personengefährdung
+
+Als Gebäude und Gebäudeteile mit hoher Brandgefahr und grosser Personengefährdung im Sinne von § 11 Abs. 2 FSV gelten:
+
+- a) Mehrfamilienhäuser mit sechs und mehr Erd- und Obergeschossen;
+- b) Fahrzeugeinstellräume ab einer Grundfläche von 600 m<sup>2</sup>;
+- c) Beherbergungsbetriebe wie Hotels, Internate, Berg- und Skihäuser sowie Massenlager;
+- d) Spitäler, Kliniken und dergleichen sowie Alters-, Pflege- und Kinderheime, Kinderkrippen und –tagesstätten;
+- e) Restaurants, Saalbauten, Jugendlokale, Dancings und dergleichen;
+- f) Theater, Kinos, Ausstellungs- und Markthallen;
+- g) Kirchen, Schulhäuser, Turn-, Sport- und Mehrzweckhallen;
+- h) Gewerbe-, Industrie- und Bürogebäude sowie Lagerhallen ab 300 m<sup>2</sup> Nutzfläche;
+- i) Verkaufsgeschäfte ab 300 m<sup>2</sup> Verkaufsfläche;
+- j) Biogasanlagen;
+- k) Flüssiggas-Lager und festinstallierte Flüssiggas-Installationen;
+- l) Photovoltaikanlagen bei Gebäuden und Anlagen nach Bst. a – k;
+- m) Indoorfeuerwerke bei Festanlässen.
+
+###### § 4 3. Brandschutznachweis
+
+<sup>1</sup> Wird in der Baubewilligung die Erteilung einer technischen Bewilligung vorbehalten, sind die nach den geltenden Brandschutzvorschriften erforderlichen baulichen, technischen, organisatorischen und abwehrenden Brandschutzmassnahmen in einem Brandschutznachweis zu konkretisieren.
+
+<sup>2</sup> Der Gesuchsteller hat den Brandschutznachweis mit den verlangten Unterlagen und Plänen spätestens vier Wochen vor Baubeginn der zuständigen Bewilligungsbehörde zur Prüfung einzureichen.
+
+<sup>3</sup> Die Genehmigung des Brandschutznachweises und die Baufreigabe erfolgt im Rahmen der technischen Bewilligung.
 
 ## B. Brandschutzkontrolle
 
-###### § 4[^5] 1. Organisation
+###### § 5 1. Zuständigkeit
 
-<sup>1</sup> Die Brandschutzkontrolle wird durch die von der feuerpolizeilichen Bewilligungsinstanz bezeichneten Feuerschauer, bzw. Brandschutzsachverständigen durchgeführt. Sie haben die vom Amt für Militär, Feuer- und Zivilschutz vorgeschriebenen Kurse zu besuchen und erfolgreich abzuschliessen.
+<sup>1</sup> Die Brandschutzkontrolle wird durch die von den zuständigen Bewilligungsbehörden bezeichneten kommunalen oder kantonalen Brandschutzexperten durchgeführt.
 
-<sup>2</sup> Die Gemeinden erstatten dem Amt für Militär, Feuer- und Zivilschutz jährlich einen Bericht über die durchgeführten Brandschutzkontrollen.
+<sup>2</sup> Für spezielle Kontrollen kann das Amt Fachstellen oder Privatfirmen mit Spezialkenntnissen beauftragen.
 
-###### § 5[^6] 2. Durchführung
+###### § 6 2. Anforderungen
 
-<sup>1</sup> Bei Neu- und Umbauten ist die Brandschutzkontrolle nach Fertigstellung durchzuführen. Für bestehende Bauten und Anlagen kann sie stichprobenweise angeordnet werden.
+<sup>1</sup> Die Brandschutzexperten haben die vom Amt vorgeschriebenen Kurse zu besuchen und erfolgreich abzuschliessen.
+
+<sup>2</sup> Die Gemeinden erstatten dem Amt jährlich Bericht über die Tätigkeiten ihrer Brandschutzexperten.
+
+###### § 7 3. Kontrollbericht
+
+<sup>1</sup> Nach der Bauvollendung hat die Bauherrschaft die vollständige und mängelfreie Umsetzung der erforderlichen Brandschutzmassnahmen gemäss der Baubewilligung bzw. der technischen Bewilligung in einem Kontrollbericht zu bescheinigen.
+
+<sup>2</sup> Der Kontrollbericht ist dem zuständigen kommunalen oder kantonalen Brandschutzexperten vor Bezug der Baute oder Inbetriebnahme der Anlage einzureichen.
+
+<sup>3</sup> Der zuständige Brandschutzexperte prüft den Kontrollbericht und ordnet unter Vorbehalt der Bauabnahme nach § 88 des Planungs- und Baugesetzes vom 14. Mai 1987[^3] und soweit erforderlich die Brandschutzkontrolle an.
+
+###### § 8 4. Durchführung
+
+<sup>1</sup> Die Brandschutzkontrolle ist nach den Weisungen des Amtes wie folgt durchzuführen:
+
+- a) bei Neu- und Umbauten soweit notwendig nach der Fertigstellung;
+- b) bei bestehenden Bauten und Anlagen stichprobeweise.
 
 <sup>2</sup> Das Ergebnis der Brandschutzkontrolle ist in einem Rapport festzuhalten.
 
-<sup>3</sup> Das Sicherheitsdepartement kann nähere Weisungen über die Durchführung der Kontrollen erlassen.
+###### § 9 5. Mitwirkung der Eigentümer- und Nutzerschaft
 
-###### § 6 3. Mitwirkung der Anlageeigentümer
+<sup>1</sup> Die Brandschutzkontrolle ist der Eigentümer- oder Nutzerschaft des Gebäudes oder der Anlage rechtzeitig anzuzeigen.
 
-Die Brandschutzkontrolle ist dem Anlageeigentümer rechtzeitig anzuzeigen. Er ist verpflichtet, selbst oder durch eine Stellvertretung Zutritt zu den Kontrollobjekten zu gewähren und auf Verlangen Auskunft zu geben.
+<sup>2</sup> Sie sind verpflichtet, selbst oder durch eine Stellvertretung Zutritt zu den Kontrollobjekten zu gewähren und auf Verlangen Auskunft zu geben.
 
-###### § 7 4. Kosten
+###### § 10 6. Mängelbehebung und Nachkontrolle
 
-Die Kosten für die angeordneten Kontrollen, inklusive Nachkontrollen, sind vom Eigentümer, bzw. Veranstalter zu tragen.
+<sup>1</sup> Eine erfolgte Mängelbehebung ist dem zuständigen Brandschutzexperten schriftlich mitzuteilen.
+
+<sup>2</sup> Soweit erforderlich wird eine Nachkontrolle durchgeführt.
+
+<sup>3</sup> Der Aufwand für die Nachkontrolle wird der Eigentümer- oder Nutzerschaft zusätzlich in Rechnung gestellt.
 
 ## C. Reinigung und Kontrolle der Feuerungsanlagen
 
-###### § 8[^7] 1. Pflichten der Anlageeigentümer
+###### § 11 1. Pflichten der Anlageeigentümer
 
-<sup>1</sup> Die Anlageeigentümer haben die in Gebrauch stehenden Feuerungsanlagen, die mit festen oder flüssigen Brennstoffen betrieben werden, mindestens einmal jährlich durch einen ausgebildeten Kaminfeger kontrollieren und sofern notwendig reinigen zu lassen.
+<sup>1</sup> Die Anlageeigentümer haben die in Gebrauch stehenden Feuerungsanlagen zu kontrollieren und sofern notwendig reinigen zu lassen:
 
-<sup>2</sup> Feuerungsanlagen, die mit gasförmigen Brennstoffen betrieben werden, sind mindestens alle zwei Jahre durch einen Fachmann kontrollieren und sofern notwendig reinigen zu lassen.
+- a) die mit festen oder flüssigen Brennstoffen betriebenen Anlagen mindestens einmal jährlich durch einen ausgebildeten Kaminfeger;
+- b) die mit gasförmigen Brennstoffen betriebenen Anlagen mindestens alle zwei Jahre durch eine anerkannte Fachperson.
 
-<sup>3</sup> Das Sicherheitsdepartement kann für spezielle Gruppen von Feuerungsanlagen die Reinigungsintervalle verkürzen oder verlängern.
+<sup>2</sup> Das Amt kann die Reinigungsintervalle für spezielle Gruppen von Feuerungsanlagen verkürzen oder verlängern.
 
-<sup>4</sup> Die Anlageeigentümer haben der Bewilligungsinstanz den Reinigungsnachweis nach Absatz 1 vorzulegen.
+<sup>3</sup> Die Anlageeigentümer haben den zuständigen Brandschutzexperten auf Verlangen den Reinigungsnachweis nach Abs. 1 vorzulegen.
 
-###### § 9 2. Pflichten der Kaminfeger
+###### § 12 2. Pflichten der Kaminfeger und anerkannten Fachpersonen
 
-Die Kaminfeger sind verpflichtet, die ihnen obliegenden Arbeiten fachmännisch auszuführen. Sie haben insbesondere
+<sup>1</sup> Die Kaminfeger und anerkannten Fachpersonen sind verpflichtet, die ihnen obliegenden Arbeiten fachmännisch auszuführen.
 
-- a) die Feuerungsanlagen zu kontrollieren und, soweit vorgeschrieben, zu reinigen;
-- b) im Rahmen der Kaminfegerarbeiten festgestellte Mängel der Baubewilligungsinstanz zu melden;
-- c) der feuerpolizeilichen Bewilligungsinstanz auf Verlangen hin eine Liste der kontrollierten und gereinigten Anlagen vorzulegen.
+<sup>2</sup> Sie haben insbesondere:
 
-# Il. Brand- und Schadenbekämpfung
+- a) die Feuerungsanlagen zu kontrollieren und soweit notwendig zu reinigen;
+- b) im Rahmen der Kontroll- und Reinigungsarbeiten festgestellte Mängel dem Anlageeigentümer und dem zuständigen Brandschutzexperten zu melden;
+- c) dem zuständigen Brandschutzexperten auf Verlangen eine Liste der kontrollierten und gereinigten Anlagen vorzulegen.
 
-## A. Ersatzabgabe und Feuerwehrbeitrag
+# III. Abwehrender Brandschutz
 
-###### § 10 1. Bemessung der Ersatzabgabe
+## A. Gemeindefeuerwehren
 
-<sup>1</sup> Die Gemeinden erheben die Ersatzabgabe individuell nach dem steuerpflichtigen Einkommen. Sie sind befugt, dafür eine nach Einkommensstufen festzusetzende Pauschale zu verlangen.
+###### § 13 1. Weitere Aufgaben der Feuerwehr
 
-<sup>2</sup> Grundlage für die Erhebung der Ersatzabgabe bildet die rechtskräftige Steuerveranlagung.
+<sup>1</sup> Der Gemeinderat entscheidet über die Übertragung des Seerettungsdienstes und des sanitätsdienstlichen Ersteinsatzelementes an die Feuerwehr und schafft die erforderlichen organisatorischen und betrieblichen Voraussetzungen.
 
-###### § 11 2. Bemessung des Feuerwehrbeitrages
+<sup>2</sup> Er bleibt für die Aufsicht und den Vollzug der Aufgaben des Seerettungsdienstes und des sanitätsdienstlichen Ersteinsatzelementes zuständig.
 
-Grundlage für die Bemessung des Feuerwehrbeitrages bildet der Neubauwert gemäss rechtskräftiger Schätzungsverfügung der kantonalen Steuerverwaltung. Für Gebäude, die nicht eingeschätzt sind, veranlagt der Gemeinderat den Neubauwert aufgrund der Brandversicherungsschatzung.
+###### § 14 2. Feuerwehrpflicht
+
+<sup>1</sup> Als Feuerwehrdienst im Sinne von § 26 Abs. 1 FSV gilt auch die Erfüllung der Aufgaben des Seerettungsdienstes und des sanitätsdienstlichen Ersteinsatzelementes durch Angehörige der Feuerwehr.
+
+<sup>2</sup> Die im Seerettungsdienst oder im sanitätsdienstlichen Ersteinsatzelement eingesetzten Feuerwehrangehörigen erfüllen die Vorgaben gemäss § 26 Abs. 2 FSV, indem sie:
+
+- a) die Feuerwehrausbildung abschliessen;
+- b) und zusätzlich die vom Gemeinderat für den Seerettungsdienst bzw. vom Departement des Innern für das sanitätsdienstliche Ersteinsatzelement vorgeschriebenen Aus- und Weiterbildungen sowie Übungen absolvieren.
+
+<sup>3</sup> Von der Feuerwehrpflicht befreit sind nach § 27 Abs. 1 Bst. c und f FSV:
+
+- a) Personen, welche 25 Jahre aktiven Feuerwehrdienst in einer anerkannten Feuerwehr in der Schweiz nachweisen;
+- b) Angehörige des Seerettungsdienstes und des sanitätsdienstlichen Ersteinsatzelementes der Wohnsitzgemeinde.
 
 ## B. Stützpunktfeuerwehren
 
-###### § 12 1. Bestimmung
+###### § 15 1. Zuständigkeit
 
-Als Stützpunktfeuerwehren des Types A werden die Feuerwehren der Gemeinden Schwyz und Freienbach, und als Stützpunktfeuerwehren des Types B die Feuerwehren der Bezirke Küssnacht und Einsiedeln bestimmt.
+<sup>1</sup> Als Stützpunktfeuerwehren mit Chemiewehr werden die Feuerwehren der Gemeinden Schwyz und Freienbach eingesetzt.
 
-###### § 13 2. Entschädigung
+<sup>2</sup> Als Stützpunktfeuerwehren ohne Chemiewehr werden die Feuerwehren der Bezirke Küssnacht und Einsiedeln eingesetzt.
 
-<sup>1</sup> Der Kanton entschädigt die Gemeinden für die Betriebskosten der Stützpunktfeuerwehren anteilsmässig mit einer jährlichen Kostenpauschale. Diese richtet sich nach den Aufgaben und den im Durchschnitt über mehrere Jahre ausgewiesenen Mehrkosten der Stützpunktfeuerwehren.
+###### § 16 2. Entschädigung
 
-<sup>2</sup> Der Standortvorteil wird angemessen in Abzug gebracht.
+<sup>1</sup> Der Kanton entschädigt die Gemeinden für die Betriebskosten der Stützpunktfeuerwehren anteilsmässig mit einer jährlichen Kostenpauschale.
 
-###### § 14[^8] 3. Kostentragung bei Einsätzen
+<sup>2</sup> Diese Pauschale richtet sich nach dem Aufgaben- und Einsatzbereich sowie den im Durchschnitt über die letzten zwei Vorjahre ausgewiesenen Mehrkosten der Stützpunktfeuerwehren.
 
-<sup>1</sup> Leisten die Stützpunktfeuerwehren den Feuerwehren anderer Gemeinden Hilfe, können sie den Einsatzgemeinden für die Kosten der Verpflegung und des Verbrauchsmaterials Rechnung stellen. Die übrigen Einsatzkosten sind durch die Beitragsleistungen des Kantons nach § 13 und § 17 Abs. 2 Buchstabe c abgegolten.
+###### § 17 3. Kostentragung bei Hilfeleistungen
 
-<sup>2</sup> Vorbehalten bleibt die Überwälzung von Einsatzkosten an den Verursacher nach § 14 der Verordnung über die Schadenwehr.
+<sup>1</sup> Leisten die Stützpunktfeuerwehren den Feuerwehren anderer Gemeinden Hilfe, können sie den Einsatzgemeinden für die Kosten der Verpflegung und des Verbrauchsmaterials Rechnung stellen.
 
-## C. Alarmierung[^9]
+<sup>2</sup> Die übrigen Einsatzkosten sind durch die Beitragsleistungen des Kantons abgegolten.
 
-###### § 14a[^10] Geltungsbereich
+<sup>3</sup> Vorbehalten bleibt die Überwälzung von Einsatzkosten an den Verursacher nach § 23 Abs. 2 FSV.
+
+## C. Strahlenwehr
+
+###### § 18
+
+<sup>1</sup> Der Betrieb eines Strahlenwehrstützpunktes für das Einsatzgebiet des Kantons Schwyz wird im Rahmen der Zusammenarbeit mit den Zentralschweizer Kantonen geregelt.
+
+<sup>2</sup> Die Alarmierung und das Aufgebot bei Gefährdungen und Schadenfällen richten sich nach der kantonalen Feuerschutzgesetzgebung.
+
+<sup>3</sup> Das Amt bezeichnet einen kantonalen Strahlenwehrexperten, welcher insbesondere folgende Aufgaben wahrnimmt:
+
+- a) er ist die fachliche Ansprechperson für Behörden, Führungsstäbe, Feuerwehren und Private für Belange der Strahlenwehr;
+- b) er erlässt Weisungen für die Aus- und Weiterbildung;
+- c) er ist für die Einsatzplanung und die Übungen verantwortlich.
+
+## D. Ausbildung
+
+###### § 19 Ernennung und Beförderung
+
+<sup>1</sup> Die Ernennung und Beförderung in den entsprechenden Dienstgrad darf erst erfolgen, wenn die vorgeschriebenen Aus- und Weiterbildungskurse mit Fähigkeitszeugnissen abgeschlossen sind.
+
+<sup>2</sup> In begründeten Ausnahmefällen können Kaderfunktionen oder Kommandos ad interim ausgeübt werden. Die notwendigen Aus- und Weiterbildungskurse müssen bei der nächsten Gelegenheit nachgeholt werden.
+
+## E. Alarmierung
+
+###### § 20 1. Geltungsbereich
 
 Die Alarmierung gilt für:
 
 - a) alle Feuerwehren im Kanton Schwyz;
-- b) alle weiteren Einsatzformationen, die von der Alarmzentrale des Kantons Schwyz aufgeboten werden.
+- b) alle weiteren Einsatzformationen, die von der kantonalen Alarmzentrale aufgeboten werden.
 
-###### § 14b[^11] Zuständigkeiten – a) Amtsstellen
+###### § 21 2. Zuständigkeiten – a) Alarmzentrale
 
 <sup>1</sup> Die Einsatzzentrale der Kantonspolizei ist die kantonale Alarmzentrale.
 
-<sup>2</sup> Das Amt für Militär, Feuer- und Zivilschutz besorgt die weiteren Vollzugsaufgaben im Zusammenhang mit dem Betrieb der Alarmierung, soweit kein anderes Organ als zuständig erklärt wird.
+<sup>2</sup> Das Amt besorgt die weiteren Vollzugsaufgaben im Zusammenhang mit dem Betrieb der Alarmierung, soweit kein anderes Organ als zuständig erklärt wird.
 
-###### § 14c[^12] b) Departement
+###### § 22 b) Departement
 
 <sup>1</sup> Das Sicherheitsdepartement erlässt Richtlinien über:
 
 - a) den Betrieb der Alarmierung;
-- b) das Alarmierungsaufgebot der Feuerwehren und der weiteren Einsatzformationen;
-- c) die Kompetenzen, Abläufe und Mittel zur Übermittlung der Alarmmeldungen und Erreichbarkeit der Bereitschafts- und Einsatzdienste.
+- a) das Alarmierungsaufgebot der Feuerwehren und der weiteren Einsatzformationen;
+- c) die Kompetenzen, Abläufe und Mittel zur Übermittlung der Alarmmeldungen und die Erreichbarkeit der Bereitschafts- und Einsatzdienste.
 
 <sup>2</sup> Die Anforderungen und die Beschaffung der Kommunikations- bzw. Alarmierungsmittel richten sich im Übrigen nach dem Raum- und Ausrüstungskonzept für die Feuerwehren.
 
-###### § 14d[^13] Finanzierung
+###### § 23 3. Finanzierung
 
 <sup>1</sup> Die Wartungs-, Unterhalts-, Alarmierungs- und Abonnementskosten für den Betrieb der Alarmierung auf der Einsatzzentrale werden nach Anzahl der einzelnen Anschlüsse auf die aufgeschalteten Organisationen verteilt.
 
 <sup>2</sup> Für die Beschaffung der Alarmierungsmittel werden Beiträge des Kantons gemäss dem Raum- und Ausrüstungskonzept für die Feuerwehren ausgerichtet.
 
-# III. Kantonsbeiträge
+## F. Feuerwehrinspektorat
 
-###### § 15 1. Grundlage
+###### § 24
 
-<sup>1</sup> Der Regierungsrat legt in einem Raum- und Ausrüstungskonzept die beitragsberechtigten Bauten, Fahrzeuge und Gerätschaften und deren Normkosten fest. Er berücksichtigt dabei die Grösse, die Bedeutung sowie den Aufgaben- und Einsatzbereich der einzelnen Gemeindefeuerwehren.
+Das kantonale Feuerwehrinspektorat überprüft periodisch Organisation, Alarmierung, Führung, Aus- und Weiterbildung, Beförderung, Ausrüstung, Gerätschaften, Löschmittel, Versicherungen, Feuerwehrhaushalt und allgemeine Bereitschaft der Gemeinde- und Betriebsfeuerwehren.
 
-<sup>2</sup> Die Kantonsbeiträge werden aufgrund dieses Konzeptes sowie der Normkosten zugesichert und ausgerichtet.
+# IV. Finanzierung des Feuerschutzes
 
-###### § 16 2. Beitragsberechtigung
+## A. Ersatzabgabe und Feuerwehrbeitrag
 
-<sup>1</sup> Beitragsberechtigt sind der Neu- und Erweiterungsbau von Feuerwehrlokalen sowie die Beschaffung von Fahrzeugen, Lösch- und Rettungsgeräten der Gemeindefeuerwehren, sofern sie dem Raum- und Ausrüstungskonzept entsprechen, die technischen Anforderungen erfüllen und das Bedürfnis nachgewiesen ist.
+###### § 25 1. Ersatzabgabe
 
-<sup>2</sup> Kleingeräte, Unterhalt und Betrieb sind nicht beitragsberechtigt.
+<sup>1</sup> Grundlage für die Bemessung der Ersatzabgabe bildet das kantonal steuerbare Einkommen gemäss der letzten rechtskräftigen Steuerveranlagung.
 
-###### § 17[^14] 3. Beitragshöhe
+<sup>2</sup> Liegt keine rechtskräftige Steuerveranlagung vor, ist die Ersatzabgabe aufgrund der aktuellen Einkommensverhältnisse zu ermitteln.
 
-<sup>1</sup> Der Grundbeitrag an beitragsberechtigte Bau- und Beschaffungsvorhaben der Gemeinden beträgt 25 % der Normkosten.
+<sup>3</sup> Ersatzabgabepflichtige, die in ungetrennter Ehe oder eingetragener Partnerschaft leben, haben eine gemeinsame Ersatzabgabe zu entrichten.
 
-<sup>2</sup> Zum Grundbeitrag wird ein Zusatzbeitrag zugesichert und ausgerichtet, wenn ein regionaler Nutzen erzielt werden kann. Der Zusatzbeitrag beträgt:
+###### § 26 2. Feuerwehrbeitrag
 
-- a) 10 % für jene Bau- und Beschaffungsvorhaben, die zufolge der vertraglichen Zusammenarbeit der Feuerwehren mehrerer Gemeinden einmalig erforderlich sind;
-- b) 20 % für jene Bau- und Beschaffungsvorhaben, die zufolge des Zusammenschlusses der Feuerwehren mehrerer Gemeinden einmalig erforderlich sind;
-- c) 25 % für die Bau- und Beschaffungsvorhaben von Stützpunktfeuerwehren, die sie für ihre besonderen Aufgaben benötigen.
+<sup>1</sup> Massgebend sind die Eigentumsverhältnisse am 31. Dezember des vorausgehenden Jahres.
 
-###### § 18[^15] 4. Beitragsverfahren – a) Gesuch
+<sup>2</sup> Grundlage für die Bemessung des Feuerwehrbeitrages bildet der Neubauwert gemäss letzter rechtskräftiger Schätzungsverfügung der kantonalen Steuerverwaltung.
 
-<sup>1</sup> Die Gesuche um Kantonsbeiträge sind dem Amt für Militär, Feuer- und Zivilschutz einzureichen.
+<sup>3</sup> Für Gebäude, die nicht eingeschätzt sind, veranlagt der Gemeinderat den Neubauwert aufgrund der Brandversicherungsschatzung.
 
-<sup>2</sup> Das Amt für Militär, Feuer- und Zivilschutz prüft die Gesuche und kann dazu die erforderlichen Unterlagen verlangen.
+###### § 27 3. Amtshilfe
 
-<sup>3</sup> Eingabefrist für Beitragszusicherungen für das Folgejahr ist jeweils der 31. März.
+Die kantonale Steuerverwaltung und die kommunalen Steuerämter sind verpflichtet, den für die Bemessung und Veranlagung der Ersatzabgabe und des Feuerwehrbeitrages zuständigen Stellen die zu diesem Zweck erforderlichen Steuerdaten bekannt zu geben.
 
-###### § 19[^16] b) Beitragszusicherung
+B. Kantonsbeiträge
 
-<sup>1</sup> Nach der Prüfung stellt das Sicherheitsdepartement Antrag. Der Regierungsrat sichert die Kantonsbeiträge zu.
+###### § 28 1. Grundlage
 
-<sup>2</sup> Mit dem Bau darf erst begonnen und Beschaffungen dürfen erst vorgenommen werden, wenn die Zusicherung des Regierungsrates erfolgt ist. Wird diese Bedingung nicht eingehalten, entfällt die Beitragsberechtigung.
+<sup>1</sup> Der Regierungsrat legt im Raum- und Ausrüstungskonzept für die Feuerwehren die beitragsberechtigten Bauten, Fahrzeuge, Gerätschaften und Ausrüstungen sowie deren Normpreise fest.
 
-###### § 20[^17] c) Auszahlung
+<sup>2</sup> Er berücksichtigt dabei die Grösse, die Bedeutung, den Aufgaben- und Einsatzbereich der einzelnen Gemeinde- und Betriebsfeuerwehren sowie den Nutzen für die Zusammenarbeit der Feuerwehren.
 
-<sup>1</sup> Das Amt für Militär, Feuer- und Zivilschutz weist nach der Inbetriebnahme des Baus, der Fahrzeuge oder Geräte die Auszahlung der Kantonsbeiträge an. Es kann zuvor eine Bauabnahme durchführen oder die Einhaltung von technischen Anforderungen kontrollieren.
+<sup>3</sup> Die Kantonsbeiträge werden aufgrund dieses Konzeptes sowie der Normpreise zugesichert und ausgerichtet.
+
+###### § 29 2. Beitragsberechtigung
+
+<sup>1</sup> Beitragsberechtigte Bau- und Beschaffungsvorhaben sind:
+
+- a) der Neubau sowie die Erweiterung von Feuerwehrlokalen;
+- b) die Beschaffung von Fahrzeugen für die Feuerwehr;
+- c) die Beschaffung von persönlichen Ausrüstungen, Kommunikationsmitteln, Lösch- und Rettungsmaterial für die Gemeinde- und Betriebsfeuerwehren.
+
+<sup>2</sup> Unterhalt und Betrieb sind nicht beitragsberechtigt.
+
+<sup>3</sup> Die Ausrichtung der Beiträge setzt voraus, dass:
+
+- a) das Bedürfnis für das Vorhaben und dessen Eignung nachgewiesen werden;
+- b) und die technischen Anforderungen und der Ersatzturnus gemäss dem Raum- und Ausrüstungskonzept für die Feuerwehren erfüllt sind.
+
+###### § 30 3. Beitragshöhe – a) Grundbeitrag
+
+<sup>1</sup> Der Grundbeitrag an beitragsberechtigte Bau- und Beschaffungsvorhaben der Gemeinden und Betriebe beträgt 25 Prozent der Normkosten.
+
+<sup>2</sup> Für Kleinmaterial wird ein jährlicher Sockelbeitrag ausgerichtet.
+
+###### § 31 b) Zusatzbeitrag
+
+<sup>1</sup> Zum Grundbeitrag wird ein Zusatzbeitrag zugesichert und ausgerichtet, wenn ein regionaler Nutzen erzielt werden kann.
+
+<sup>2</sup> Der Zusatzbeitrag beträgt:
+
+- a) 10 Prozent für jene Bau- und Beschaffungsvorhaben, die zufolge der vertraglichen Zusammenarbeit der Feuerwehren mehrerer Gemeinden einmalig erforderlich sind;
+- b) 20 Prozent für jene Bau- und Beschaffungsvorhaben, die zufolge des Zusammenschlusses der Feuerwehren mehrerer Gemeinden einmalig erforderlich sind;
+- c) 25 Prozent für die Bau- und Beschaffungsvorhaben von Stützpunktfeuerwehren, die sie für ihre besonderen Aufgaben benötigen.
+
+###### § 32 4. Beitragsverfahren – a) Gesuch
+
+<sup>1</sup> Das begründete Gesuch für Kantonsbeiträge ist mit den erforderlichen Unterlagen dem Amt zur Prüfung einzureichen.
+
+<sup>2</sup> Dem Gesuch für Bauvorhaben nach § 29 Abs. 1 Bst. a sind die Planunterlagen, die Kubaturen- und Flächenberechnungen, die Kostenberechnung sowie der entsprechende Gemeinderatsbeschluss beizulegen.
+
+<sup>3</sup> Dem Gesuch für Beschaffungsvorhaben nach § 29 Abs. 1 Bst. b sind die gültige Offerte und der entsprechende Gemeinderatsbeschluss beizulegen.
+
+###### § 33 b) Fristen
+
+<sup>1</sup> Bei Beschaffungsvorhaben nach § 29 Abs. 1 Bst. c ist das Gesuch für Beitragszusicherungen bis am 31. März einzureichen.
+
+<sup>2</sup> Bei den übrigen Beschaffungs- und Bauvorhaben ist die Einreichung des Gesuches grundsätzlich an keine Frist gebunden. Dem Amt ist für die Budget- und Finanzplanung jedoch bis am 31. März eine Vororientierung über das Vorhaben einzureichen.
+
+###### § 34 c) Beitragszusicherung
+
+<sup>1</sup> Der Regierungsrat sichert die Kantonsbeiträge zu.
+
+<sup>2</sup> Die Beitragsberechtigung entfällt, wenn mit dem Bau begonnen oder die Beschaffung bestellt wird, bevor die Zusicherung des Regierungsrates erfolgt ist.
+
+###### § 35 d) Überprüfung
+
+<sup>1</sup> Für die Auszahlung der zugesicherten Kantonsbeiträge sind dem Amt die Schlussabrechnungen einzureichen.
+
+<sup>2</sup> Das Amt führt eine Abnahme der Baute, Fahrzeuge und Gerätschaften durch, kontrolliert die Einhaltung der technischen Anforderungen und erstellt ein Abnahmeprotokoll.
+
+<sup>3</sup> Werden die Bauvorgaben oder die technischen Mindestanforderungen gemäss Raum- und Ausrüstungskonzept nicht eingehalten, erfolgt eine Reduktion der Kantonsbeiträge.
+
+###### § 36 e) Auszahlung
+
+<sup>1</sup> Das Amt weist die Auszahlung der zugesicherten oder reduzierten Kantonsbeiträge an, unabhängig davon, ob dem Gesuchsteller Mehr- oder Minderkosten entstanden sind.
 
 <sup>2</sup> Die Auszahlung kann in Teilbeträgen erfolgen und richtet sich nach den verfügbaren Voranschlagskrediten.
 
-<sup>3</sup> Zur Auszahlung gelangt der zugesicherte Kantonsbeitrag unabhängig davon, ob Mehr- oder Minderkosten entstanden sind.
+###### § 37 f) Auflagen
 
-###### § 21[^18] d) Auflagen
+Bauten und Beschaffungen, an welche Kantonsbeiträge ausgerichtet worden sind, müssen für kantonale Ausbildungskurse unentgeltlich zur Verfügung gestellt werden.
 
-<sup>1</sup> Fahrzeuge und Geräte, an die Kantonsbeiträge ausgerichtet worden sind, müssen für kantonale Ausbildungskurse unentgeltlich zur Verfügung gestellt werden.
+C. Finanzierung weiterer Aufgaben der Gemeindefeuerwehren
 
-<sup>2</sup> Das Amt für Militär, Feuer- und Zivilschutz darf Einblick in die Schlussabrechnungen von Bauten und Beschaffungen verlangen.
+###### § 38
 
-# IV. Anerkennung von technischen Vorschriften
+<sup>1</sup> Die Finanzierung des Seerettungsdienstes und des sanitätsdienstlichen Ersteinsatzelementes als weitere Aufgaben der Feuerwehr ist von der Spezialfinanzierung des Feuerschutzwesens ausgenommen.
 
-###### § 22[^19] Brandschutznorm
+<sup>2</sup> Es werden für diese weiteren Aufgaben keine Kantonsbeiträge ausgerichtet.
 
-Die von der Interkantonalen Vereinigung zum Abbau technischer Handelshemmnisse (IVTH) beschlossenen Brandschutzvorschriften, Ausgabe vom 10. Juni 2004, werden als grundsätzlich verbindlich erklärt.
+<sup>3</sup> Die Gemeinden haben Angehörige der Feuerwehr, welche im Seerettungsdienst oder im sanitätsdienstlichen Ersteinsatzelement eingesetzt sind, angemessen zu entschädigen und ausreichend zu versichern.
 
-# V. Zuständigkeit
+## D. Gebühren
 
-###### § 23[^20] 1. Departement
+###### § 39
 
-Das Sicherheitsdepartement ist zuständiges Departement.
+Die Gebührenansätze für die gebührenpflichtigen Tätigkeiten des Amtes richten sich nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz vom 20. Januar 1975[^4] sowie nach den besonderen Gebührentarifen.
 
-###### § 24[^21] 2. Amt
+# V. Übergangs- und Schlussbestimmungen
 
-Das Amt für Militär, Feuer- und Zivilschutz ist zuständiges Amt.
+###### § 40 1. Übergangsbestimmungen
 
-# Vl. Übergangs- und Schlussbestimmungen
+<sup>1</sup> Feuerwehrpflichtige, die vor Inkrafttreten der Verordnung über die Schadenwehr vom 27. Januar 1994[^5] von den Gemeinden aufgrund bisher geltender Gemeindereglemente von der Feuerwehrpflicht befreit wurden, bleiben befreit.
 
-###### § 25 1. Übergangsbestimmungen
+<sup>2</sup> Bisherige Beitragszusicherungen gemäss § 31 der Verordnung über die Schadenwehr vom 27. Januar 1994[^6] und §§ 15 ff. der Vollzugsverordnung zur Verordnung über die Schadenwehr vom 7. Februar 1995[^7] fallen dahin, wenn die entsprechenden Bau- und Beschaffungsvorhaben bis zum 31. Dezember 2014 nicht ausgeführt und abgerechnet sind.
 
-<sup>1</sup> Feuerwehrpflichtige, die von den Gemeinden aufgrund der bisher geltenden Gemeindereglemente von der Feuerwehrpflicht befreit wurden, bleiben befreit.
+<sup>3</sup> Die Feuerwehrreglemente der Gemeinden und Betriebe mit Betriebsfeuerwehren sind bis zum 31. Dezember 2013 an die neuen Vorschriften anzupassen und dem Regierungsrat zur Genehmigung einzureichen.
 
-<sup>2</sup> Beitragszusicherungen gemäss § 23 der Verordnung über die Feuerpolizei und das Feuerwehrwesen im Kanton Schwyz vom 25. Oktober 1974 fallen dahin, wenn die entsprechenden Vorhaben bis zum 31. Dezember 1997 nicht ausgeführt und abgerechnet sind.
+###### § 41 2. Aufhebung bisherigen Rechts
 
-<sup>3</sup> Die Feuerwehrreglemente der Gemeinden sind bis zum Inkrafttreten der Verordnung über die Schadenwehr den neuen Vorschriften anzupassen.
+Mit dem Inkrafttreten dieser Vollzugsverordnung wird die Vollzugsverordnung zur Verordnung über die Schadenwehr vom 7. Februar 1995[^8] aufgehoben.
 
-###### § 26 2. Schlussbestimmungen
+###### § 42 3. Änderung von Erlassen
 
-<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Die nachstehenden Erlasse werden wie folgt geändert:
 
-<sup>2</sup> Sie tritt auf den 1. Januar 1996 in Kraft.[^22]
+# a) Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei vom 11. September 2007[^9]
 
-<sup>3</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung werden die Ausführungsvorschriften zur Verordnung über die Feuerpolizei und das Feuerwehrwesen im Kanton Schwyz vom 24. Februar 1975[^23] aufgehoben.
+###### § 5 Bst. k
 
-[^1]: GS 19-30 mit Änderungen vom 30. März 1999 (GS 19-392), vom 5. November 2002 (GS 20-337), vom 3. November 2004 (GS 20-602), vom 17. Juni 2008 (GS 22-22u) und vom 17. Mai 2011 (GS 23-5).
+(Dem Sicherheitsdepartement sind folgende Aufgaben zugeteilt:)
+
+- k) Feuerschutz, Störfallvorsorge, Katastrophenhilfe,
+
+Bst. a) bis j) sowie l) unverändert.
+
+# b) Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und Gemeinden vom 19. Dezember 1995[^10]
+
+###### § 5 Abs. 1
+
+([^1] Als Spezialfinanzierung sind zu führen:)
+
+- a) Feuerschutzwesen;
+
+Bst. b) bis k) unverändert.
+
+# c) Vollzugsverordnung zur Personal- und Besoldungsverordnung vom 4. Dezember 2007[^11]
+
+###### § 33 Bst. g
+
+(Als Dienstabwesenheit werden anerkannt:)
+
+- g) Feuerwehrdienst.
+
+Bst. a) bis f) unverändert.
+
+# d) Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an den Volksschulen vom 10. Dezember 2002[^12]
+
+###### § 33 Bst. g
+
+(Als Dienstabwesenheit werden anerkannt:)
+
+- g) Feuerwehrdienst.
+
+Bst. a) bis f) unverändert.
+
+###### § 43 4. Inkrafttreten
+
+<sup>1</sup> Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+
+<sup>2</sup> Sie tritt rückwirkend auf den 1. Januar 2013 in Kraft.[^13]
+
+[^1]: GS 23-69.
 [^2]: SRSZ 530.110.
-[^3]: Bst. a und b in der Fassung vom und Bst. n neu eingefügt am 3. November 2004; bisherige Bst. b bis l wurden zu Bst. c bis m.
-[^4]: Fassung vom 17. Juni 2008.
-[^5]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
-[^6]: Abs. 3 in der Fassung vom 17. Juni 2008.
-[^7]: Abs. 3 in der Fassung vom 17. Juni 2008.
-[^8]: Fassung vom 5. November 2002.
-[^9]: Neu eingefügt am 17. Mai 2011.
-[^10]: Neu eingefügt am 17. Mai 2011.
-[^11]: Neu eingefügt am 17. Mai 2011.
-[^12]: Neu eingefügt am 17. Mai 2011.
-[^13]: Neu eingefügt am 17. Mai 2011.
-[^14]: Fassung vom 5. November 2002.
-[^15]: Abs. 1 und 2 in der Fassung vom 17. Juni 2008.
-[^16]: Abs. 1 in der Fassung vom 17. Juni 2008.
-[^17]: Abs. 1 in der Fassung vom 17. Juni 2008.
-[^18]: Abs. 2 in der Fassung vom 17. Juni 2008.
-[^19]: Fassung vom 3. November 2004.
-[^20]: Fassung vom 17. Juni 2008.
-[^21]: Fassung vom 17. Juni 2008.
-[^22]: Die Änderungen vom 30. März 1999 sind am 1. Januar 1999, vom 5. November 2002 am 15. November 2002 (Abl 2002 1892), vom 3. November 2004 am 1. Januar 2005, vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 17. Mai 2011 am 1. Juni 2011 (Abl 2011 1065) in Kraft getreten.
-[^23]: GS 16-663.
+[^3]: SRSZ 400.100.
+[^4]: SRSZ 173.111.
+[^5]: GS 18-381.
+[^6]: GS 18-381.
+[^7]: GS 19-30.
+[^8]: GS 18-381.
+[^9]: SRSZ 143.111.
+[^10]: SRSZ 153.111.
+[^11]: SRSZ 145.111.
+[^12]: SRSZ 612.111.
+[^13]: Abl 2013 812.
