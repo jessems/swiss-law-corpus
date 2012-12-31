@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2007-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/3528/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/4057/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesundheitsgesetz
 
-Vom 28.06.1999 (Stand 01.07.2007)
+Vom 28.06.1999 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -80,6 +80,8 @@ beschliesst:
 
 <sup>1</sup> Um eine Bewilligung zur Berufsausübung zu erhalten, ist der Nachweis einer Berufshaftpflichtversicherung zu erbringen.
 
+<sup>2</sup> Eine Versicherungsdeckung muss während der gesamten Dauer der Berufstätigkeit gewährleistet sein.\*
+
 ###### § 9 c) Hygienebestimmungen
 
 <sup>1</sup> Die Hygienebestimmungen für das Material und den Unterhalt der Räume für die Berufsausübung sind einzuhalten.
@@ -92,7 +94,22 @@ beschliesst:
 
 ###### § 11\* Erlöschen der Bewilligung
 
-<sup>1</sup> Eine erteilte Bewilligung erlischt mit der Aufgabe der Berufstätigkeit.
+<sup>1</sup> Eine erteilte Berufsausübungsbewilligung erlischt\*
+
+- a)\* mit der Aufgabe der Berufstätigkeit;
+- b)\* wenn die Berufstätigkeit nicht innert 12 Monaten seit der Bewilligungserteilung aufgenommen wird;
+- c)\* mit dem Tod der Bewilligungsinhaberin oder des Bewilligungsinhabers;
+- d)\* mit dem Ablauf einer Befristung.
+
+<sup>2</sup> Eine erteilte Betriebsbewilligung erlischt\*
+
+- a) mit der Aufgabe des Betriebs;
+- b) wenn der Betrieb nicht innert 12 Monaten seit der Bewilligungserteilung aufgenommen wird;
+- c) bei einem Wechsel der fachlich verantwortlichen Person;
+- d) mit dem Tod der fachlich verantwortlichen Person;
+- e) im Zeitpunkt des Untergangs der juristischen Person;
+- f) mit der Konkurseröffnung;
+- g) mit dem Ablauf einer Befristung.
 
 ###### § 12 Übergangsrecht (§ 65 Gesundheitsgesetz)
 
@@ -133,7 +150,7 @@ beschliesst:
 
 <sup>3</sup> Die Anstellungen haben sich auf höchstens 4 Stellen und 200 Stellenprozente für Medizinalpersonen sowie auf höchstens 8 Stellen und 400 Stellenprozente für die übrigen Heilpersonen zu beschränken. Für bestehende Praxen, die zum Zeitpunkt des Inkrafttretens dieser Bestimmung höhere Maximalzahlen aufweisen, gelten diese als Höchstgrenze. Die Inhaber und Inhaberinnen haben dem Gesundheitsamt die angestellten Mitarbeiter und Mitarbeiterinnen inklusive deren Beschäftigungsgrad zu melden.
 
-<sup>4</sup> Die Stellvertretung durch einen angestellten Mitarbeiter oder eine angestellte Mitarbeiterin der gleichen Berufsgattung ist während einer Abwesenheit bis zu höchstens 75 Arbeitstagen pro Jahr ohne Bewilligung zulässig, sofern jene die Voraussetzungen für die selbständige Berufsausübung erfüllen.\*
+<sup>4</sup> Die Stellvertretung durch einen angestellten Mitarbeiter oder eine angestellte Mitarbeiterin der gleichen Berufsgattung ist während einer Abwesenheit bis zu höchstens 90 Arbeitstagen pro Jahr ohne Bewilligung zulässig, sofern der Mitarbeiter oder die Mitarbeiterin die Voraussetzungen für die selbständige Berufsausübung erfüllt.\*
 
 ###### § 17 Unselbständige Mitarbeiter und Mitarbeiterinnen\*
 
@@ -144,6 +161,14 @@ beschliesst:
 ###### § 17<sup>bis</sup>\* Unselbständige Mitarbeiter und Mitarbeiterinnen
 
 <sup>1</sup> Die §§ 16 bis 17 gelten sinngemäss auch für die Tätigkeit von angestellten Fachpersonen in Spitälern und anderen Institutionen der Gesundheitspflege mit Ausnahme von § 16 Abs. 3 und 4.
+
+###### § 17<sup>ter</sup>\* Notfalldienst (§ 24 Gesundheitsgesetz)
+
+<sup>1</sup> Die einzelnen Notfalldienste können in Einheiten eingeteilt und nach Dauer, Tages- oder Nachtzeit, Wochentag und weiteren Kriterien angemessen gewichtet werden.
+
+<sup>2</sup> Die Einnahmen aus der Ersatzabgabe sind zweckgebunden und müssen für die Sicherstellung des Notfalldienstes verwendet werden. Dies beinhaltet auch die Kosten für den administrativen Aufwand bzw. die Organisation des Notfalldienstes.
+
+<sup>3</sup> Beschwerden gegen Verfügungen der Berufsverbände über die Ersatzabgabe werden vom Departement entschieden. Gegen Entscheide des Departements kann innert 10 Tagen beim Verwaltungsgericht Beschwerde eingereicht werden.
 
 ## 2.2. Psychotherapeuten und Psychotherapeutinnen (§ 26 Gesundheitsgesetz)
 
@@ -538,13 +563,25 @@ beschliesst:
 - k) Laborkonzept (sofern eigenes Labor vorgesehen);
 - l) Hygienekonzept;
 - m) Organisation des Heilmittelwesens;
-- n) Umgang mit labilen Blutprodukten.
+- n)\* Umgang mit labilen Blutprodukten;
+- o)\* Auszug aus dem Handelsregister;
+- p)\* Nachweis über den Abschluss einer Haftpflichtversicherung.
 
 ###### § 79 2. Andere Einrichtungen der Gesundheitspflege
 
 <sup>1</sup> Das Bewilligungsgesuch ist schriftlich beim Gesundheitsamt einzureichen.
 
 <sup>2</sup> § 78 dieser Verordnung findet sinngemäss Anwendung.
+
+###### § 79<sup>bis</sup>\* 2. Fachlich verantwortliche Person
+
+<sup>1</sup> Die Einrichtungen der Gesundheitspflege werden von einer fachlich verantwortlichen Person geleitet. Die fachlich verantwortliche Person muss über eine Bewilligung für die selbständige Tätigkeit im entsprechenden Fachgebiet verfügen.
+
+<sup>2</sup> Die fachlich verantwortliche Person ist für eine einwandfreie Betriebsführung sowie für die Einhaltung der gesetzlichen Vorschriften verantwortlich.
+
+<sup>3</sup> Die fachlich verantwortliche Person muss die fachgerechte Lagerung, Überwachung und Abgabe von Heilmitteln gewährleisten.
+
+<sup>4</sup> Bei Abwesenheit hat die fachlich verantwortliche Person für eine Stellvertretung zu sorgen. Eine Stellvertretung ist nur durch Personen zulässig, welche die Voraussetzungen für eine selbständige Berufsausübung erfüllen.
 
 ## 3.4. Besondere Patientenrechte und -pflichten für Spitäler und andere stationäre und teilstationäre Einrichtungen (§ 50 Gesundheitsgesetz)
 
@@ -639,6 +676,19 @@ GS 94, 823
 | 27.03.2007 | 01.07.2007 | § 75 | aufgehoben | - |
 | 27.03.2007 | 01.07.2007 | § 76 | aufgehoben | - |
 | 27.03.2007 | 01.07.2007 | § 77 | aufgehoben | - |
+| 18.09.2012 | 01.01.2013 | § 8 Abs. 2 | eingefügt | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 11 Abs. 1 | geändert | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 11 Abs. 1, a) | eingefügt | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 11 Abs. 1, b) | eingefügt | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 11 Abs. 1, c) | eingefügt | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 11 Abs. 1, d) | eingefügt | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 11 Abs. 2 | eingefügt | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 16 Abs. 4 | geändert | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 17<sup>ter</sup> | eingefügt | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 78 Abs. 2, n) | geändert | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 78 Abs. 2, o) | eingefügt | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 78 Abs. 2, p) | eingefügt | GS 2012, 66 |
+| 18.09.2012 | 01.01.2013 | § 79<sup>bis</sup> | eingefügt | GS 2012, 66 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -646,12 +696,21 @@ GS 94, 823
 |---|---|---|---|---|
 | Erlass | 28.06.1999 | 01.01.2000 | Erstfassung | GS 94, 823 |
 | § 3 Abs. 2, f) | 27.03.2007 | 01.07.2007 | geändert | - |
+| § 8 Abs. 2 | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
 | § 11 | 27.03.2007 | 01.07.2007 | totalrevidiert | - |
+| § 11 Abs. 1 | 18.09.2012 | 01.01.2013 | geändert | GS 2012, 66 |
+| § 11 Abs. 1, a) | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
+| § 11 Abs. 1, b) | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
+| § 11 Abs. 1, c) | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
+| § 11 Abs. 1, d) | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
+| § 11 Abs. 2 | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
 | § 15 | 12.12.2005 | 01.04.2006 | totalrevidiert | - |
 | § 16 | 12.12.2005 | 01.04.2006 | totalrevidiert | - |
 | § 16 Abs. 4 | 27.03.2007 | 01.07.2007 | geändert | - |
+| § 16 Abs. 4 | 18.09.2012 | 01.01.2013 | geändert | GS 2012, 66 |
 | § 17 | 12.12.2005 | 01.04.2006 | Sachüberschrift geändert | - |
 | § 17<sup>bis</sup> | 12.12.2005 | 01.04.2006 | eingefügt | - |
+| § 17<sup>ter</sup> | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
 | § 24 Abs. 2 | 27.03.2007 | 01.07.2007 | geändert | - |
 | § 26<sup>bis</sup> | 12.12.2005 | 01.04.2006 | eingefügt | - |
 | § 33 | 27.03.2007 | 01.07.2007 | totalrevidiert | - |
@@ -675,6 +734,10 @@ GS 94, 823
 | § 75 | 27.03.2007 | 01.07.2007 | aufgehoben | - |
 | § 76 | 27.03.2007 | 01.07.2007 | aufgehoben | - |
 | § 77 | 27.03.2007 | 01.07.2007 | aufgehoben | - |
+| § 78 Abs. 2, n) | 18.09.2012 | 01.01.2013 | geändert | GS 2012, 66 |
+| § 78 Abs. 2, o) | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
+| § 78 Abs. 2, p) | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
+| § 79<sup>bis</sup> | 18.09.2012 | 01.01.2013 | eingefügt | GS 2012, 66 |
 
 [^1]: Binnenmarktgesetz (BGBM); SR 943.02.
 [^2]: SR 832.102.
