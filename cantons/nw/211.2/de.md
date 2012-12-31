@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.2"
 title: "Gesetz zum Schutz der Persönlichkeit"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/68771/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/68774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13428"
 format: "pdf"
 ---
@@ -180,10 +180,10 @@ Mitteilungspflichten
 
 Art. 13
 
-Vormundschaftsbehörden
+Kindes- und Erwachsenenschutzbehörde 10
 
-Leben Unmündige im Haushalt der betroffenen Personen, teilt die Polizei die angeordnete Massnahme der zuständigen
-Vormundschaftsbehörde unverzüglich mit.
+Leben Minderjährige im Haushalt der betroffenen Person, teilt die Polizei die angeordnete Massnahme der Kindes- und
+Erwachsenenschutzbehörde unverzüglich mit.
 Art. 14
 
 Kantonsgericht 7
@@ -308,3 +308,7 @@ SR 272
 9
 
 NG 261.11
+
+10
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
