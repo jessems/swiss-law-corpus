@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "836.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/836.1-065.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/836.1-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -48,29 +48,29 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 <sup>3</sup> Der Regierungsrat passt die Mindestansätze der Teuerung an. Art. 5 Abs. 3 FamZG gilt sinngemäss.
 
-# B. Familienzulagen für Arbeitnehmende
+# B. Familienzulagen für Erwerbstätige[^9]
 
-###### § 5 Finanzierung
+###### § 5[^9] Finanzierung
 
-<sup>1</sup> Die Familienzulagen für Arbeitnehmende und die Verwaltungskosten werden durch Beiträge der Arbeitgebenden und der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender finanziert.
+<sup>1</sup> Die Familienzulagen für Erwerbstätige und die Verwaltungskosten werden durch Beiträge der Arbeitgebenden, der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender und der Selbstständigerwerbenden finanziert.
 
-<sup>2</sup> Jede Familienausgleichskasse legt die Höhe des Beitragssatzes fest. Sie berücksichtigt dabei ihren Bedarf für die Familienzulagen, für die Deckung der Verwaltungskosten und für die Äufnung der Schwankungsreserve.
+<sup>2</sup> Jede Familienausgleichskasse legt die Höhe der Beitragssätze fest. Sie berücksichtigt dabei ihren Bedarf für die Familienzulagen, für die Deckung der Verwaltungskosten und für die Äufnung der Schwankungsreserve.
 
-###### § 6 Pflichten der Kassen und Arbeitgebenden
+###### § 6[^9] Pflichten
 
-<sup>1</sup> Jede Familienausgleichskasse informiert die Arbeitnehmenden entweder direkt oder durch die angeschlossenen Arbeitgebenden über ihren Anspruch auf Zulagen.
+<sup>1</sup> Jede Familienausgleichskasse informiert die Erwerbstätigen direkt oder durch die angeschlossenen Arbeitgebenden über ihren Anspruch auf Zulagen.
 
 <sup>2</sup> Unabhängig davon informieren die Arbeitgebenden ihre Arbeitnehmenden über den Anspruch.
 
-<sup>3</sup> Die Arbeitgebenden machen der Familienausgleichskasse alle für die Ausrichtung der Zulagen notwendigen Angaben und bringen die erforderlichen Bescheinigungen über das Arbeitsverhältnis der Arbeitnehmenden, die Zulagen beanspruchen, bei.
+<sup>3</sup> Die Arbeitgebenden, die Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender und die Selbstständigerwerbenden machen der Familienausgleichskasse alle für die Ausrichtung der Zulagen notwendigen Angaben und bringen die erforderlichen Bescheinigungen bei.
 
-<sup>4</sup> Die Arbeitgebenden leiten Meldungen der Arbeitnehmenden, die ihren Anspruch beeinflussen, ohne Verzug an die Familienausgleichskasse weiter.
+<sup>4</sup> Sie leiten Meldungen, die ihren Anspruch beeinflussen können, unverzüglich an die Familienausgleichskasse weiter.
 
-###### § 7 Geltendmachung der Zulagen
+###### § 7[^9] Geltendmachung der Zulagen
 
-<sup>1</sup> Die Arbeitnehmenden beantragen die Ausrichtung von Zulagen bei der zuständigen Familienausgleichskasse. Der Antrag kann stellvertretend durch die Arbeitgebenden gestellt werden.
+<sup>1</sup> Die Erwerbstätigen beantragen die Ausrichtung von Zulagen bei der zuständigen Familienausgleichskasse. Für Arbeitnehmende kann der Antrag durch ihre Arbeitgebenden gestellt werden.
 
-<sup>2</sup> Die Arbeitnehmenden teilen der Familienausgleichskasse oder dem Arbeitgebenden unverzüglich jede Veränderung mit, die ihren Anspruch beeinflussen könnte.
+<sup>2</sup> Die Erwerbstätigen teilen der Familienausgleichskasse unverzüglich jede Veränderung mit, die ihren Anspruch beeinflussen könnte. Die Arbeitnehmenden können diese Mitteilung gegenüber den Arbeitgebenden vornehmen.
 
 # C. Familienzulagen für Nichterwerbstätige
 
@@ -79,7 +79,7 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 <sup>1</sup> Nichterwerbstätige beantragen die Ausrichtung von Zulagen bei der nach § 20 zuständigen Familienausgleichskasse jeweils für längstens zwölf Monate. Sie legen die für die Prüfung der Berechtigung notwendigen Unterlagen bei, insbesondere:
 
 - a. die in den vorangehenden zwölf Monaten zuletzt eingereichte Steuererklärung,
-- b. eine Bescheinigung der zuständigen Gemeinde, dass keine Ergänzungsleistungen im Sinne des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006 (ELG)[^9] bezogen werden.
+- b. eine Bescheinigung der zuständigen Gemeinde, dass keine Ergänzungsleistungen im Sinne des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006 (ELG)[^10] bezogen werden.
 
 <sup>2</sup> Zuständige Gemeinde gemäss Abs. 1 lit. b ist jene Gemeinde, die für die Ausrichtung der Ergänzungsleistungen zuständig wäre.
 
@@ -93,19 +93,17 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 Der Kanton finanziert die Familienzulagen für Nichterwerbstätige.
 
-###### § 10 Arbeitnehmende mit niedrigem Einkommen
-
-Die Bestimmungen des FamZG und des vorliegenden Gesetzes über Nichterwerbstätige finden auch Anwendung auf Arbeitnehmende, die das Erwerbseinkommen gemäss Art. 13 Abs. 3 zweiter Satz FamZG nicht erreichen.
+###### § 10[^11]
 
 # D. Durchführungsorgane
 
 ###### § 11 Anmeldung
 
-Familienausgleichskassen nach Art. 14 lit. c FamZG melden sich bei der Direktion an.
+Familienausgleichskassen nach Art. 14 Bst.[^9] c FamZG melden sich bei der Direktion an.
 
 ###### § 12 Anerkennung
 
-<sup>1</sup> Als Durchführungsorgane nach Art. 14 lit. a FamZG werden Familienausgleichskassen anerkannt, wenn sie
+<sup>1</sup> Als Durchführungsorgane nach Art. 14 Bst.[^9] a FamZG werden Familienausgleichskassen anerkannt, wenn sie
 
 - a. von einer Arbeitgeberorganisation getragen werden,
 - b. mindestens 500 Arbeitnehmende umfassen,
@@ -117,7 +115,7 @@ Familienausgleichskassen nach Art. 14 lit. c FamZG melden sich bei der Direktion
 
 ###### § 13 Kantonale Kasse – a. Rechtsnatur
 
-Die kantonale Familienausgleichskasse nach Art. 14 lit. b FamZG ist eine öffentlich-rechtliche Anstalt des Kantons mit eigener Rechtspersönlichkeit.
+Die kantonale Familienausgleichskasse nach Art. 14 Bst.[^9] b FamZG ist eine öffentlich-rechtliche Anstalt des Kantons mit eigener Rechtspersönlichkeit.
 
 ###### § 14 b. Führung
 
@@ -125,11 +123,11 @@ Die kantonale Familienausgleichskasse nach Art. 14 lit. b FamZG ist eine öffent
 
 <sup>2</sup> Die zuständigen Organe der SVA Zürich handeln bei der Erfüllung der Aufgaben aus diesem Gesetz als Organe und unter dem Namen der kantonalen Familienausgleichskasse.
 
-<sup>3</sup> Die §§ 2–13 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 20. Februar 1994 (EG AHVG/IVG)[^10] werden sinngemäss angewendet, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält.
+<sup>3</sup> Die §§ 2–13 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 20. Februar 1994 (EG AHVG/IVG)[^12] werden sinngemäss angewendet, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält.
 
-###### § 15 c. Beitragssatz
+###### § 15[^9] c. Beitragssätze
 
-Der Aufsichtsrat legt den Beitragssatz fest.
+Der Aufsichtsrat legt die Beitragssätze fest.
 
 ###### § 16 d. Haftung
 
@@ -176,7 +174,7 @@ Die Familienausgleichskassen können die Festsetzung und Auszahlung der Zulagen 
 
 <sup>1</sup> Der Anschluss an eine Familienausgleichskasse richtet sich nach der bereits bestehenden Mitgliedschaft bei der AHV-Ausgleichskasse.
 
-<sup>2</sup> Ist eine Arbeitgeberin oder ein Arbeitgeber Mitglied eines Verbandes, der eine Familienausgleichskasse nach Art. 14 lit. a FamZG führt, schliesst sie oder er sich in der Regel dieser Kasse an.
+<sup>2</sup> Gehören Arbeitgebende, Arbeitnehmende nicht beitragspflichtiger Arbeitgebender oder Selbstständigerwerbende einem Verband an, der eine Familienausgleichskasse nach Art. 14 Bst. a FamZG führt, schliessen sie sich in der Regel dieser Kasse an.[^9]
 
 ###### § 21 Aufsicht
 
@@ -232,9 +230,9 @@ Das Kinderzulagengesetz (KZG) vom 8. Juni 1958 wird aufgehoben.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 1998[^11]: . . .[^12]
-- b. Gesetz über das Sozialversicherungsgericht vom 7. März 1993[^13]: . . .[^12]
-- c. Landwirtschaftsgesetz (LG) vom 2. September 1979[^14]: . . .[^12]
+- a. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 1998[^13]: . . .[^14]
+- b. Gesetz über das Sozialversicherungsgericht vom 7. März 1993[^15]: . . .[^14]
+- c. Landwirtschaftsgesetz (LG) vom 2. September 1979[^16]: . . .[^14]
 
 ###### § 28 Übergangsbestimmung
 
@@ -250,9 +248,11 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^6]: SR 831.10.
 [^7]: SR 836.2.
 [^8]: SR 836.21.
-[^9]: SR 831.30.
-[^10]: LS 831.1.
-[^11]: LS 177.10.
-[^12]: Text siehe OS 64, 142.
-[^13]: LS 212.81.
-[^14]: LS 910.1.
+[^9]: Fassung gemäss G vom 3. September 2012 (OS 67, 636; ABl 2012, 154). In Kraft seit 1. Januar 2013.
+[^10]: SR 831.30.
+[^11]: Aufgehoben durch G vom 3. September 2012 (OS 67, 636; ABl 2012, 154). In Kraft seit 1. Januar 2013.
+[^12]: LS 831.1.
+[^13]: LS 177.10.
+[^14]: Text siehe OS 64, 142.
+[^15]: LS 212.81.
+[^16]: LS 910.1.
