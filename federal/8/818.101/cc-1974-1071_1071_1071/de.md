@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071"
 title: "Bundesgesetz vom 18. Dezember 1970 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)"
 short: "EpG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20080801-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Menschen
 818.101
 
 (Epidemiengesetz)
-vom 18. Dezember 1970 (Stand am 1. August 2008)
+vom 18. Dezember 1970 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 118 Absatz 2, 119, 120 und 123 der
@@ -49,20 +49,20 @@ AS 1974 1071
 SR 101
 2
 Fassung gemäss Anhang Ziff. 7 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 3
 BBl 1970 I 381
 4
 SR 818.102
 5
-Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995 (AS 1997 1155 1174;
+Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995 (AS 1997 1155;
 BBl 1993 II 1445). Fassung gemäss Anhang Ziff. 7 des Gentechnikgesetzes vom
-21. März 2003, in Kraft seit 1. Jan. 2004 (SR 814.91).
+21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 6
 SR 814.91
 7
 Eingefügt durch Anhang Ziff. 7 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (SR 814.91).
+1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 
 1
 
@@ -121,17 +121,17 @@ Krankheiten amtlich beauftragte Personal die Möglichkeit erhält, sich
 fachlich aus- und weiterzubilden.
 
 Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
 ganzen Erlass berücksichtigt.
 Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 
 Epidemiengesetz
 
@@ -178,25 +178,28 @@ Krankheiten aus dem Ausland eingeschleppt werden.
 2 Er kann die Kantone beauftragen, einzelne Massnahmen durchzufüh-
 
 ren.
-
 14
 
 15
 
 16
 17
+
 18
 
 Eingefügt durch Anhang des BB vom 22. März 1996 über die Kontrolle von Blut,
-Blutprodukten und Transplantaten (SR 818.111). Fassung gemäss Anhang Ziff. II 6 des
-Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (SR 812.21).
+Blutprodukten und Transplantaten (AS 1996 2296; BBl 1995 II 985). Fassung gemäss
+Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002
+(AS 2001 2790; BBl 1999 3453).
 Eingefügt durch Anhang des BB vom 22. März 1996 über die Kontrolle von Blut,
-Blutprodukten und Transplantaten (SR 818.111). Fassung gemäss Anhang Ziff. II 6 des
-Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (SR 812.21).
+Blutprodukten und Transplantaten (AS 1996 2296; BBl 1995 II 985). Fassung gemäss
+Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002
+(AS 2001 2790; BBl 1999 3453).
 Fassung gemäss Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
-1. Jan. 2002 (SR 812.21).
+1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
 Fassung gemäss Ziff. I des BG vom 6. Okt. 2006 (Versorgung der Bevölkerung mit
-Heilmitteln), in Kraft bis zum 31. Dez. 2012 (AS 2006 4137; BBl 2006 5605).
+Heilmitteln), in Kraft bis zum 31. Dez. 2012 (AS 2006 4137; BBl 2006 5605). Die Geltungsdauer wird durch BG vom 14. Dez. 2012 bis zum Inkrafttreten des Epidemiengesetzes vom 28. Sept. 2012 (BBl 2012 8157) verlängert, längstens aber bis zum
+31. Dez. 2016 (AS 2012 7281; BBl 2012 9009).
 SR 531
 
 3
@@ -465,7 +468,7 @@ erkrankten Personen zu identifizieren.
 
 Fassung gemäss Ziff. III 2 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
 
 7
 
@@ -526,9 +529,9 @@ ist.
 8
 
 Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 
 818.101
 
@@ -601,13 +604,13 @@ d.
 vorschreiben, dass Erreger gekennzeichnet werden müssen.
 
 Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 Aufgehoben durch Anhang Ziff. 7 des Gentechnikgesetzes vom 21. März 2003, mit
-Wirkung seit 1. Jan. 2004 (SR 814.91).
+Wirkung seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 
 9
 
@@ -649,7 +652,6 @@ Bevölkerung mit Heilmitteln nach Artikel 6.
 2 Die Übernahme der Kosten der Heilmittel richtet sich im Falle der
 
 Abgabe nach den Voraussetzungen:
-a.
 
 26
 
@@ -660,32 +662,36 @@ a.
 30
 31
 32
-33
 
 10
 
-des Bundesgesetzes vom 18. März 199433 über die Krankenversicherung;
-
-Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995 (AS 1997 1155 1174;
+Eingefügt durch Anhang Ziff. 5 des BG vom 21. Dez. 1995 (AS 1997 1155;
 BBl 1993 II 1445). Fassung gemäss Anhang Ziff. 7 des Gentechnikgesetzes vom
-21. März 2003, in Kraft seit 1. Jan. 2004 (SR 814.91).
+21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 SR 814.91
-Aufgehoben durch Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000
-(SR 812.21).
+Aufgehoben durch Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000, mit
+Wirkung seit 1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
 Eingefügt durch Anhang des BB vom 22. März 1996 über die Kontrolle von Blut,
-Blutprodukten und Transplantaten (SR 818.111). Aufgehoben durch Anhang Ziff. II 6 des
-Heilmittelgesetzes vom 15. Dez. 2000 (SR 812.21).
+Blutprodukten und Transplantaten (AS 1996 2296; BBl 1995 II 985). Aufgehoben durch
+Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000, mit Wirkung seit
+1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
 Aufgehoben durch Anhang Ziff. II 3 des Chemikaliengesetzes vom 15. Dez. 2000,
-in Kraft seit 1. Aug. 2005 (SR 813.1; AS 2005 2293).
+mit Wirkung seit 1. Aug. 2005 (AS 2004 4763, 2005 2293; BBl 2000 687).
 Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984 über die Aufhebung von
 Bagatellsubventionen im Gesundheitswesen (AS 1985 1992; BBl 1981 III 737).
 Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Versorgung der Bevölkerung mit
 Heilmitteln), in Kraft bis zum 31. Dez. 2012 (AS 2006 4137; BBl 2006 5605).
-SR 832.10
+Die Geltungsdauer wird durch BG vom 14. Dez. 2012 bis zum Inkrafttreten des
+Epidemiengesetzes vom 28. Sept. 2012 (BBl 2012 8157) verlängert, längstens aber bis
+zum 31. Dez. 2016 (AS 2012 7281; BBl 2012 9009).
 
 818.101
 
 Epidemiengesetz
+
+a.
+
+des Bundesgesetzes vom 18. März 199433 über die Krankenversicherung;
 
 b.
 
@@ -730,6 +736,13 @@ im Fall von ausserordentlichen Umständen zusichert.
 Art. 32c37
 Schadensdeckung
 
+33
+34
+35
+36
+
+37
+
 1 Der Bund kann sich verpflichten, dem Hersteller eines Heilmittels
 
 nach Artikel 6 den Schaden zu decken, für den dieser als Folge einer
@@ -737,21 +750,20 @@ vom Bund empfohlenen oder angeordneten Verwendung einstehen
 muss, wenn die hinreichende Versorgung der Bevölkerung im Fall von
 ausserordentlichen Umständen nicht anders gewährleistet werden
 kann.
-2 Der Umfang und die Modalitäten der Schadensdeckung werden in
 
-einer Vereinbarung zwischen dem Bund und dem Hersteller festgelegt.
-
-34
-35
-36
-37
-
+SR 832.10
 SR 832.20
 SR 833.1
 Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Versorgung der Bevölkerung mit
 Heilmitteln), in Kraft bis zum 31. Dez. 2012 (AS 2006 4137; BBl 2006 5605).
+Die Geltungsdauer wird durch BG vom 14. Dez. 2012 bis zum Inkrafttreten des
+Epidemiengesetzes vom 28. Sept. 2012 (BBl 2012 8157) verlängert, längstens aber bis
+zum 31. Dez. 2016 (AS 2012 7281; BBl 2012 9009).
 Eingefügt durch Ziff. I des BG vom 6. Okt. 2006 (Versorgung der Bevölkerung mit
 Heilmitteln), in Kraft bis zum 31. Dez. 2012 (AS 2006 4137; BBl 2006 5605).
+Die Geltungsdauer wird durch BG vom 14. Dez. 2012 bis zum Inkrafttreten des
+Epidemiengesetzes vom 28. Sept. 2012 (BBl 2012 8157) verlängert, längstens aber bis
+zum 31. Dez. 2016 (AS 2012 7281; BBl 2012 9009).
 
 11
 
@@ -759,6 +771,9 @@ Heilmitteln), in Kraft bis zum 31. Dez. 2012 (AS 2006 4137; BBl 2006 5605).
 
 Krankheitsbekämpfung
 
+2 Der Umfang und die Modalitäten der Schadensdeckung werden in
+
+einer Vereinbarung zwischen dem Bund und dem Hersteller festgelegt.
 Art. 33
 Kosten
 zu Lasten
@@ -778,7 +793,6 @@ Widerhandlungen
 38
 39
 40
-41
 
 12
 
@@ -821,30 +835,19 @@ h.
 
 Erreger in Verkehr bringt, ohne den Abnehmer so zu informieren und anzuweisen, dass dieser beim Umgang mit den Erregern den Menschen nicht gefährdet (Art. 29b Abs. 1);
 
-i.
-
-…41
-
 Aufgehoben durch Anhang Ziff. 95 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 311.0
 Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Aufgehoben durch Anhang Ziff. 7 des Gentechnikgesetzes vom 21. März 2003,
-mit Wirkung seit 1. Jan. 2004 (SR 814.91).
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 
 818.101
 
 Epidemiengesetz
 
-k.
-
-…42
-
-l.
-
-…43.44
-
+i.41 …
+k.42 …
+l.43 …44
 2 Mit Busse wird bestraft,45 wer vorsätzlich oder fahrlässig den Be-
 
 stimmungen der Artikel 5 Absätze 1bis und 1ter, 7 Absatz 1, 10, 11, 21
@@ -868,33 +871,38 @@ des Tuberkulosegesetzes
 
 Das Bundesgesetz vom 13. Juni 192847 betreffend Massnahmen gegen
 die Tuberkulose wird wie folgt geändert:
-Art. 2–5
-Aufgehoben
-Art. 8
-Aufgehoben
-Art. 13
-Aufgehoben
-Art. 14 Abs. 1 Bst. a
-Aufgehoben
+…48
+Art. 38
 
+Ausführungsbestimmungen
+
+41
 42
 43
 44
 45
 46
 47
+48
 
+1 Der Bundesrat erlässt die notwendigen Ausführungsbestimmungen
+
+nach Anhören der Kantone und der zuständigen Fachkreise.
+
+Aufgehoben durch Anhang Ziff. 7 des Gentechnikgesetzes vom 21. März 2003,
+mit Wirkung seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Aufgehoben durch Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000
-(SR 812.21).
+(AS 2001 2790; BBl 1999 3453).
 Aufgehoben durch Ziff. II 34 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
 Fassung gemäss Anhang Ziff. 5 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997
-(AS 1997 1155 1174; BBl 1993 II 1445).
+(AS 1997 1155; BBl 1993 II 1445).
 Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 Fassung gemäss Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
-1. Jan. 2002 (SR 812.21).
+1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
 SR 818.102. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+Die Änderung kann unter AS 1974 1071 konsultiert werden.
 
 13
 
@@ -902,22 +910,10 @@ SR 818.102. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 Krankheitsbekämpfung
 
-Art. 16
-…
-Art. 17
-…
-Art. 20
-Aufgehoben
-Art. 38
-Ausführungsbestimmungen
-
-1 Der Bundesrat erlässt die notwendigen Ausführungsbestimmungen
-
-nach Anhören der Kantone und der zuständigen Fachkreise.
 2 Die Kantone erlassen die Ausführungsbestimmungen für ihr Gebiet;
 
-…48.
-Art. 38a49
+…49.
+Art. 38a50
 Art. 39
 Inkrafttreten,
 Aufhebung bisherigen Rechts
@@ -929,22 +925,23 @@ Gesetzes.
 
 2 Auf diesen Zeitpunkt werden die mit dem Gesetz in Widerspruch
 
-stehenden eidgenössischen und kantonalen Bestimmungen, insbesondere das Bundesgesetz vom 2. Juli 188650 betreffend Massnahmen
+stehenden eidgenössischen und kantonalen Bestimmungen, insbesondere das Bundesgesetz vom 2. Juli 188651 betreffend Massnahmen
 gegen gemeingefährliche Epidemien, aufgehoben.
-Datum des Inkrafttretens: 1. Juli 197451
+Datum des Inkrafttretens: 1. Juli 197452
 
-48
 49
-
 50
+
 51
+52
 
 14
 
 Zweiter Halbsatz aufgehoben durch Ziff. II 405 des BG vom 15. Dez. 1989 über die
 Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333).
 Eingefügt durch Anhang des BB vom 22. März 1996 über die Kontrolle von Blut,
-Blutprodukten und Transplantaten (SR 818.111). Aufgehoben durch Anhang Ziff. II 6 des
-Heilmittelgesetzes vom 15. Dez. 2000 (SR 812.21).
+Blutprodukten und Transplantaten (AS 1996 2296; BBl 1995 II 985). Aufgehoben durch
+Anhang Ziff. II 6 des Heilmittelgesetzes vom 15. Dez. 2000 (AS 2001 2790;
+BBl 1999 3453).
 [BS 4 345; AS 1959 931 Art. 11 Bst. a]
-Abs. 2 des BRB vom 17. Juni 1974 (AS 1974 1080).
+Abs. 2 des BRB vom 17. Juni 1974
