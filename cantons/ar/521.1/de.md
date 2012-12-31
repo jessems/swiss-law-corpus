@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "521.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-10-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/521.1/versions/621/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/521.1/versions/786/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2096"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeigesetz
 
-vom 13.05.2002 (Stand 01.10.2011)
+vom 13.05.2002 (Stand 01.01.2013)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -144,7 +144,7 @@ beschliesst:
 
 <sup>2</sup> Die in Gewahrsam genommene Person ist über den Grund dieser Massnahme sowie über ihre Rechte so bald als möglich in Kenntnis zu setzen; sie hat insbesondere das Recht, eine Person ihres Vertrauens benachrichtigen zu lassen.
 
-<sup>3</sup> Jugendliche können anstelle von Polizeigewahrsam den Erziehungsberechtigten am Wohnort übergeben werden, unter Auferlegung der verursachten Kosten. Der zuständigen Vormundschaftsbehörde kann vom Vorfall Mitteilung gemacht werden. \*
+<sup>3</sup> Jugendliche können anstelle von Polizeigewahrsam den Erziehungsberechtigten am Wohnort übergeben werden, unter Auferlegung der verursachten Kosten. Der Kindes- und Erwachsenenschutzbehörde kann vom Vorfall Mittteilung gemacht werden. \*
 
 <sup>4</sup> Vorbehalten bleibt der Polizeigewahrsam nach Art. 8 f. des Konkordates über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^7]. Über dessen Anordnung entscheidet die Kantonspolizei. \*
 
@@ -172,7 +172,7 @@ beschliesst:
 
 <sup>1</sup> Die Kantonspolizei informiert die Betroffenen schriftlich über die Tragweite der angeordneten Massnahmen. Sie informiert die Gewaltbetroffenen namentlich über die Opferhilfe und allfällige weitere für die Betreuung von Opfern zuständigen Stellen, die weggewiesene Personen insbesondere über Beratungs- und Therapieangebote.
 
-<sup>2</sup> Kommen vormundschaftliche Massnahmen in Betracht, meldet die Kantonspolizei die Wegweisung so bald als möglich der Vormundschaftsbehörde des Wohnortes oder bei Dringlichkeit des Aufenthaltsortes der betroffenen Person.
+<sup>2</sup> Kommen kindes- oder erwachsenenschutzrechtliche Massnahmen in Betracht, meldet die Kantonspolizei die Wegweisung so bald als möglich der Kindes- und Erwachsenenschutzbehörde. \*
 
 ###### Art. 20 Rechtsschutz
 
@@ -182,10 +182,10 @@ beschliesst:
 
 ###### Art. 21 Ausschreibung
 
-<sup>1</sup> Die Kantonspolizei kann zusätzlich zu den Bestimmungen des Gesetzes über den Strafprozess[^9] eine Person, deren Aufenthaltsort nicht bekannt ist, ausschreiben, wenn
+<sup>1</sup> Die Kantonspolizei kann zusätzlich zu den Bestimmungen des Gesetzes über den Strafprozess[^9] eine Person, deren Aufenthaltsort nicht bekannt ist, ausschreiben, wenn \*
 
 - a) die Voraussetzungen für den polizeilichen Gewahrsam gegeben sind,
-- b) sie aus einer Anstalt entwichen ist, in der sie sich aus strafrechtlichen, vormundschaftlichen oder fürsorgerischen Gründen aufzuhalten hat, oder
+- b) \* sie aus einer Anstalt entwichen ist, in der sie sich aus strafrechtlichen, kindes- oder erwachsenenschutzrechtlichen oder fürsorgerischen Gründen aufzuhalten hat, oder
 - c) sie vermisst ist.
 
 <sup>2</sup> Die Ausschreibung wird widerrufen, sobald der Grund entfällt.
@@ -252,9 +252,9 @@ beschliesst:
 
 <sup>4</sup> Eine missbräuchliche Verwendung des Bildmaterials ist durch geeignete technische und organisatorische Massnahmen auszuschliessen. Einzelheiten regelt die Verordnung.
 
-###### Art. 25 Zuführung unmündiger, entmündigter und eingewiesener Personen
+###### Art. 25 Zuführung \*
 
-<sup>1</sup> Die Kantonspolizei ist berechtigt, unmündige, entmündigte oder in eine Anstalt eingewiesene Personen, die sich der elterlichen oder der behördlichen Aufsicht entzogen haben, den Erziehungsberechtigten, der zuständigen Behörde oder Anstalt zuzuführen.
+<sup>1</sup> Die Kantonspolizei ist berechtigt, minderjährige, unter umfassender Beistandschaft stehende oder in einer Anstalt eingewiesene Personen, die sich der elterlichen oder der behördlichen Aufsicht entzogen haben, den Erziehungsberechtigten, der zuständigen Behörde oder Anstalt zuzuführen. \*
 
 ###### Art. 26 Unmittelbarer Zwang
 
@@ -530,6 +530,12 @@ Lf. Nr. / Abl. 774
 | 06.06.2011 | 01.10.2011 | Art. 20 Abs. 1 | geändert | 1191/ 2011, S. 238 |
 | 06.06.2011 | 01.10.2011 | Art. 22b Abs. 2 | geändert | 1191/ 2011, S. 238 |
 | 06.06.2011 | 01.10.2011 | Art. 31a | eingefügt | 1191/ 2011, S. 238 |
+| 20.02.2012 | 01.01.2013 | Art. 16 Abs. 3 | geändert | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 19 Abs. 2 | geändert | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 21 Abs. 1 | geändert | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 21 Abs. 1, b) | geändert | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 25 | Titel geändert | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 25 Abs. 1 | geändert | 1206 / 2012, S. 246 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -542,6 +548,7 @@ Lf. Nr. / Abl. 774
 | Art. 15a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 16 Abs. 1, d) | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
 | Art. 16 Abs. 3 | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
+| Art. 16 Abs. 3 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 16 Abs. 4 | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 17 | 14.09.2009 | 15.03.2010 | Titel geändert | 1144 / 2009, S. 1226 |
 | Art. 17 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
@@ -551,14 +558,19 @@ Lf. Nr. / Abl. 774
 | Art. 17a Abs. 2 | 06.06.2011 | 01.10.2011 | geändert | 1191/ 2011, S. 238 |
 | Art. 18 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
 | Art. 18 Abs. 2 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
+| Art. 19 Abs. 2 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 20 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
 | Art. 20 Abs. 1 | 06.06.2011 | 01.10.2011 | geändert | 1191/ 2011, S. 238 |
+| Art. 21 Abs. 1 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
+| Art. 21 Abs. 1, b) | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 22 Abs. 1, d) | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 22 Abs. 3 | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 22a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 22b | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 22b Abs. 2 | 06.06.2011 | 01.10.2011 | geändert | 1191/ 2011, S. 238 |
 | Art. 24a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
+| Art. 25 | 20.02.2012 | 01.01.2013 | Titel geändert | 1206 / 2012, S. 246 |
+| Art. 25 Abs. 1 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 28a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 31a | 06.06.2011 | 01.10.2011 | eingefügt | 1191/ 2011, S. 238 |
 | Art. 37 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
@@ -577,7 +589,7 @@ Lf. Nr. / Abl. 774
 [^6]: Art. 17 ff.
 [^7]: bGS 521.4
 [^8]: SR 210
-[^9]: Art. 99 Abs. 2 Strafprozessordnung (bGS 321.1)
+[^9]: heute: Art. 210 der Schweizerischen Strafprozessordnung (StPO; 312.0)
 [^10]: Vgl. Bussenkatalog für die Bussenerhebung auf der Stelle durch die Kantonspolizei (bGS 323.1)
 [^11]: Art. 4 ff. Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen (bGS 521.4)
 [^12]: bGS 321.1
