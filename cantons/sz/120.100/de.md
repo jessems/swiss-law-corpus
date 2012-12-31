@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "120.100"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/83395/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83400/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16883"
 format: "pdf-layout"
 ---
@@ -37,7 +37,7 @@ Das Stimmrecht wird in eidgenössischen Angelegenheiten durch die Bundesverfassu
 
 ###### § 4[^5] 2. Ausschluss vom Stimmrecht
 
-Vom Stimmrecht ist ausgeschlossen, wer wegen Geisteskrankheit oder Geistesschwäche (Art. 369 ZGB) entmündigt ist.
+Vom Stimmrecht ist ausgeschlossen, wer wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft steht oder durch eine vorsorgebeauftragte Person vertreten wird.
 
 ###### § 5[^6] 3. Stimmrechtsausübung
 
@@ -546,11 +546,11 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 
 <sup>3</sup> Der Regierungsrat erlässt die zum Vollzug erforderlichen Vorschriften.
 
-[^1]: GS 15-797 mit Änderungen vom 6. Juni 1974 (GS 16-472), vom 27. Januar 1993 (GS 18-335), vom 16. September 1998 (GS 19-323), vom 10. Februar 1999 (GS 19-358), vom 25. Mai 2005 (GS 21-25), vom 23. November 2005 (GS 21-39), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61i) und vom 13. Dezember 2006 (GOG, GS 21-120a).
+[^1]: GS 15-797 mit Änderungen vom 6. Juni 1974 (GS 16-472), vom 27. Januar 1993 (GS 18-335), vom 16. September 1998 (GS 19-323), vom 10. Februar 1999 (GS 19-358), vom 25. Mai 2005 (GS 21-25), vom 23. November 2005 (GS 21-39), vom 15. Februar 2006 (Rechtspflegeerlasse, GS 21-61i), vom 13. Dezember 2006 (GOG, GS 21-120a) und vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14b).
 [^2]: Angenommen in der Volksabstimmung vom 6. Juni 1971 mit 7 152 Ja gegen 3 973 Nein (Abl 1971 526). Änderungen vom 27. Januar 1993 angenommen in der Volksabstimmung vom 6. Juni 1993 mit 16 967 Ja gegen 14 826 Nein (AbI 1993 735), vom 10. Februar 1999 angenommen in der Volksabstimmung vom 18. April 1999 mit 17 996 Ja gegen 14 403 Nein (Abl 1999 621), vom 25. Mai 2005 angenommen in der Volksabstimmung vom 25. September 2005 mit 31 371 Ja gegen 15 643 Nein (Abl 2005 1556) und vom 23. November 2005 angenommen in der Volksabstimmung vom 12. Februar 2006 mit 24 402 Ja gegen 8 263 Nein (Abl 2006 274).
 [^3]: Abs. 2 in der Fassung vom 13. Dezember 2006.
 [^4]: Aufgehoben am 10. Februar 1999.
-[^5]: Fassung vom 27 Januar 1993.
+[^5]: Fassung vom 14. September 2011.
 [^6]: Fassung vom 10. Februar 1999.
 [^7]: Fassung vom 10. Februar 1999.
 [^8]: Fassung vom 10. Februar 1999.
@@ -609,4 +609,4 @@ Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse a
 [^61]: SRSZ 152.100.
 [^62]: GS 10-30.
 [^63]: GS 11-241.
-[^64]: 1. Juli 1971 (GS 15-807); Änderungen vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075), vom 23. November 2005 am 1. April 2006 (Abl 2006 466), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090) und vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802) in Kraft gesetzt.
+[^64]: 1. Juli 1971 (GS 15-807); Änderungen vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 25. Mai 2005 am 1. Januar 2006 (Abl 2005 2075), vom 23. November 2005 am 1. April 2006 (Abl 2006 466), vom 15. Februar 2006 am 1. Januar 2007 (Abl 2006 2090), vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802) und vom 14. September 2011 am 1. Januar 2013 (Abl 2012 2962) in Kraft gesetzt.
