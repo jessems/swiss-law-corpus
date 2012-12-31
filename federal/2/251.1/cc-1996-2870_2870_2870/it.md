@@ -4,8 +4,8 @@ sr: "251.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2870_2870_2870"
 title: "Regolamento interno del 1° luglio 1996 della Commissione della concorrenza"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2870_2870_2870/20090201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2870_2870_2870-20090201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2870_2870_2870/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2870_2870_2870-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ della Commissione della concorrenza
 
 251.1
 
-del 1° luglio 1996 (Stato 1° febbraio 2009)
+del 1° luglio 1996 (Stato 1° gennaio 2013)
 Approvato dal Consiglio federale il 30 settembre 1996
 
 La Commissione della concorrenza,
@@ -36,7 +36,7 @@ la Commissione;
 
 b.
 
-...2
+…2
 
 c.
 
@@ -143,8 +143,8 @@ Nuovo testo giusta n. I dell’O della Commissione del 15 dic. 2008, approvata d
 14 gen. 2009 e in vigore dal 1° feb. 2009 (RU 2009 355).
 Introdotto dal n. I dell’O della Commissione del 15 dic. 2008, approvata dal CF il
 14 gen. 2009 e in vigore dal 1° feb. 2009 (RU 2009 355).
-Abrogato dal n. I dell’O della Commisione del 15 dic. 2008, approvata dal CF il 14 gen.
-2009 e con effetto dal 1° feb. 2009 (RU 2009 355).
+Abrogato dal n. I dell’O della Commisione del 15 dic. 2008, approvata dal CF il
+14 gen. 2009 e con effetto dal 1° feb. 2009 (RU 2009 355).
 Nuovo testo giusta n. I dell’O della Commissione del 15 dic. 2008, approvata dal CF il
 14 gen. 2009 e in vigore dal 1° feb. 2009 (RU 2009 355).
 
@@ -205,12 +205,12 @@ servizio degli impiegati della segreteria a partire dalla diciottesima classe di
 
 Nuovo testo giusta n. I dell’O della Commissione del 15 dic. 2008, approvata dal CF il
 14 gen. 2009 e in vigore dal 1° feb. 2009 (RU 2009 355).
-Abrogato dal n. I dell’O della Commisione del 15 dic. 2008, approvata dal CF il 14 gen.
-2009 e con effetto dal 1° feb. 2009 (RU 2009 355).
+Abrogato dal n. I dell’O della Commisione del 15 dic. 2008, approvata dal CF il
+14 gen. 2009 e con effetto dal 1° feb. 2009 (RU 2009 355).
 Nuovo testo giusta n. I dell’O della Commissione del 15 dic. 2008, approvata dal CF il
 14 gen. 2009 e in vigore dal 1° feb. 2009 (RU 2009 355).
-Abrogato dal n. I dell’O della Commisione del 15 dic. 2008, approvata dal CF il 14 gen.
-2009 e con effetto dal 1° feb. 2009 (RU 2009 355).
+Abrogato dal n. I dell’O della Commisione del 15 dic. 2008, approvata dal CF il
+14 gen. 2009 e con effetto dal 1° feb. 2009 (RU 2009 355).
 Nuovo testo giusta n. I dell’O della Commissione del 15 dic. 2008, approvata dal CF il
 14 gen. 2009 e in vigore dal 1° feb. 2009 (RU 2009 355).
 Nuovo testo giusta n. I dell’O della Commissione del 15 dic. 2008, approvata dal CF il
@@ -536,15 +536,16 @@ Art. 24
 Contabilità
 
 Per quanto attiene alla contabilità, la Commissione è considerata alla stregua di
-un’unità amministrativa del Dipartimento federale dell’economia pubblica; quest’ultimo include nel preventivo i costi per il personale e il materiale.
+un’unità amministrativa del Dipartimento federale dell’economia, della formazione e
+della ricerca37; quest’ultimo include nel preventivo i costi per il personale e il materiale.
 
 Capitolo 4: Disposizioni finali
 Art. 25
 
 Abrogazione del diritto previgente
 
-Il regolamento della Commissione dei cartelli del 24 febbraio 198637 è abrogato.
-Art. 2638
+Il regolamento della Commissione dei cartelli del 24 febbraio 198638 è abrogato.
+Art. 2639
 Art. 27
 
 Entrata in vigore
@@ -553,11 +554,16 @@ Il presente regolamento entra in vigore il 1° novembre 1996.
 
 36
 37
+
 38
+39
 
 8
 
 RS 943.02
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 [RU 1986 977]
 Abrogato dal n. I dell’O della Commissione del 15 dic. 2008, approvata dal CF il
 14 gen. 2009 e con effetto dal 1° feb. 2009 (RU 2009 355).

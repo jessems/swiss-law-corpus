@@ -4,8 +4,8 @@ sr: "251.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2870_2870_2870"
 title: "Règlement interne du 1<sup>er</sup> juillet 1996 de la Commission de la concurrence"
 lang: "fr"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2870_2870_2870/20090201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2870_2870_2870-20090201-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2870_2870_2870/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2870_2870_2870-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ interne de la Commission de la concurrence
 
 251.1
 
-du 1er juillet 1996 (Etat le 1er février 2009)
+du 1er juillet 1996 (Etat le 1er janvier 2013)
 approuvé par le Conseil fédéral le 30 septembre 1996
 
 La Commission de la concurrence,
@@ -574,7 +574,8 @@ Art. 2439
 Comptabilité
 
 Du point de vue comptable, la commission est rattachée administrativement au
-Département fédéral de l’économie; celui-ci inscrit le coût du personnel et du matériel au budget.
+Département fédéral de l’économie, de la formation et de la recherche40; celui-ci
+inscrit le coût du personnel et du matériel au budget.
 
 Chapitre 4
 
@@ -584,31 +585,34 @@ Art. 25
 
 Abrogation du droit en vigueur
 
-Le règlement du 24 février 198640 de la Commission des cartels est abrogé.
+Le règlement du 24 février 198641 de la Commission des cartels est abrogé.
 
 38
 39
 40
+41
 
 8
 
 RS 943.02
 Nouvelle teneur selon le ch. I de l’O de la commission du 15 déc. 2008, approuvée par le
 CF le 14 janv. 2009 et en vigueur depuis le 1er fév. 2009 (RO 2009 355).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 [RO 1986 977]
 
 Commission de la concurrence. Règlement interne
 
 251.1
 
-Art. 2641
+Art. 2642
 Art. 27
 
 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er novembre 1996.
 
-41
+42
 
 Abrogé par le ch. I de l’O de la commission du 15 déc. 2008, approuvée par le CF le
 14 janv. 2009 et avec effet au 1er fév. 2009 (RO 2009 355).
