@@ -4,405 +4,221 @@ sr: "842.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/325"
 title: "Verordnung des WBF vom 19. Mai 2004 über Wohnbaugenossenschaften des Bundespersonals"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/325/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-325-20080101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/325/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2004-325-20130101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung des EVD
-über Wohnbaugenossenschaften
-des Bundespersonals
-
 842.18
 
-vom 19. Mai 2004 (Stand am 1. Januar 2008)
+Verordnung des WBF <br>über Wohnbaugenossenschaften <br>des Bundespersonals
 
-Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 60 Absatz 1 der Wohnraumförderungsverordnung vom
-26. November 20031 (WFV),
+vom 19. Mai 2004 (Stand am 1. Januar 2013)
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^1],
+
+gestützt auf Artikel 60 Absatz 1 der Wohnraumförderungsverordnung vom 26. November 2003[^2]<sup></sup>(WFV),
+
 verordnet:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-1 Diese Verordnung regelt die Verwaltung der Hypothekardarlehen, die den Wohn-
+<sup>1</sup> Diese Verordnung regelt die Verwaltung der Hypothekardarlehen, die den Wohnbaugenossenschaften des Bundespersonals (WBG) aus Mitteln des Bundes oder der Pensionskasse des Bundes PUBLICA (PUBLICA) gewährt wurden. Sie stellt sicher, dass diese Darlehen bestimmungsgemäss eingesetzt werden und dass die Verwaltung der WBG nach einheitlichen Grundsätzen erfolgt. Sie gewährleistet namentlich, dass Wohnungen zu angemessenen Preisen verfügbar sind und soweit möglich an Personen nach Artikel 4 vermietet werden.
 
-baugenossenschaften des Bundespersonals (WBG) aus Mitteln des Bundes oder der
-Pensionskasse des Bundes PUBLICA (PUBLICA) gewährt wurden. Sie stellt sicher,
-dass diese Darlehen bestimmungsgemäss eingesetzt werden und dass die Verwaltung der WBG nach einheitlichen Grundsätzen erfolgt. Sie gewährleistet namentlich,
-dass Wohnungen zu angemessenen Preisen verfügbar sind und soweit möglich an
-Personen nach Artikel 4 vermietet werden.
-2 Im Rahmen der rechtlichen Bestimmungen wird den WBG eine autonome genos-
+<sup>2</sup> Im Rahmen der rechtlichen Bestimmungen wird den WBG eine autonome genossenschaftliche Verwaltung gewährt.
 
-senschaftliche Verwaltung gewährt.
-Art. 2
-
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
 Diese Verordnung gilt für WBG, die:
-a.
 
-gestützt auf den Bundesbeschluss vom 7. Oktober 19472 über Wohnungsfürsorge für Bundespersonal Darlehen erhalten haben oder einen gültigen Baurechtsvertrag mit dem Bund haben; oder
+- a. gestützt auf den Bundesbeschluss vom 7. Oktober 1947[^3] über Wohnungsfürsorge für Bundespersonal Darlehen erhalten haben oder einen gültigen Baurechtsvertrag mit dem Bund haben; oder
+- b. aus Mitteln von PUBLICA Darlehen erhalten haben.
 
-b.
+###### Art. 3 Zuständigkeiten
 
-aus Mitteln von PUBLICA Darlehen erhalten haben.
+<sup>1</sup> Das Bundesamt für Wohnungswesen (Bundesamt) ist zuständig für die Verwaltung der Darlehen, die den WBG nach Artikel 2 gewährt wurden, sowie den Geschäftsverkehr mit den WBG.
 
-Art. 3
+<sup>2</sup> Das Bundesamt für Bauten und Logistik (BBL) ist zuständig für die Bewirtschaftung der Baurechte, namentlich das Inkasso der Baurechtszinsen, die Anpassung der Baurechtszinsen, die Überwachung der Fälligkeit der Baurechtsverträge, die Durchführung des vertraglich vereinbarten Heimfalls sowie die Genehmigung von Veränderungen im rechtlichen Bestand der Baurechtsgrundstücke.
 
-Zuständigkeiten
-
-1 Das Bundesamt für Wohnungswesen (Bundesamt) ist zuständig für die Verwaltung
-
-der Darlehen, die den WBG nach Artikel 2 gewährt wurden, sowie den Geschäftsverkehr mit den WBG.
-2 Das Bundesamt für Bauten und Logistik (BBL) ist zuständig für die Bewirtschaf-
-
-tung der Baurechte, namentlich das Inkasso der Baurechtszinsen, die Anpassung der
-Baurechtszinsen, die Überwachung der Fälligkeit der Baurechtsverträge, die Durchführung des vertraglich vereinbarten Heimfalls sowie die Genehmigung von Veränderungen im rechtlichen Bestand der Baurechtsgrundstücke.
-AS 2004 2699
-1
-SR 842.1
-2
-[BS 10 964; AS 1958 93. BBl 1994 III 895 Ziff. I 1]
-
-1
-
-842.18
-
-Wohnverhältnisse
-
-Art. 4
-
-Vermietung
+###### Art. 4 Vermietung
 
 Die Wohnungen sind in erster Linie zu vermieten an:
-a.
 
-Bedienstete der allgemeinen Bundesverwaltung, der Swisscom, der Post, der
-SBB und der RUAG;
+- a. Bedienstete der allgemeinen Bundesverwaltung, der Swisscom, der Post, der SBB und der RUAG;
+- b. Bedienstete von Organisationen, die PUBLICA angeschlossen sind;
+- c. Personen, die vor ihrer Pensionierung bei der allgemeinen Bundesverwaltung sowie Betrieben und Organisationen nach den Buchstaben a und b angestellt waren.
 
-b.
+###### Art. 5 Anteilscheine
 
-Bedienstete von Organisationen, die PUBLICA angeschlossen sind;
+Die Statuten der WBG müssen vorsehen, dass die Dividende gemäss Artikel 6 Absatz 1 Buchstabe a des Bundesgesetzes vom 27. Juni 1973[^4] über die Stempelabgaben beschränkt ist.
 
-c.
+###### Art. 6 Pflichtdarlehen
 
-Personen, die vor ihrer Pensionierung bei der allgemeinen Bundesverwaltung sowie Betrieben und Organisationen nach den Buchstaben a und b angestellt waren.
+<sup>1</sup> Die WBG können von den Mieterinnen und Mietern Darlehen verlangen.
 
-Art. 5
+<sup>2</sup> Die Statuten der WBG müssen einen Höchstbetrag der Darlehen vorsehen.
 
-Anteilscheine
+###### Art. 7 Mittel der beruflichen Vorsorge
 
-Die Statuten der WBG müssen vorsehen, dass die Dividende gemäss Artikel 6
-Absatz 1 Buchstabe a des Bundesgesetzes vom 27. Juni 19733 über die Stempelabgaben beschränkt ist.
-Art. 6
+Die WBG müssen vorsehen, dass Mittel der beruflichen Vorsorge, welche Mieterinnen und Mieter einer WBG einbezahlt haben, bei Austritt aus der Genossenschaft entweder einer anderen Wohnbaugenossenschaft oder einem anderen Wohnbauträger, von der oder dem die versicherte Person eine Wohnung selbst benutzt, oder einer Einrichtung der beruflichen Vorsorge überwiesen werden.
 
-Pflichtdarlehen
+###### Art. 8 Kostenmiete
 
-1 Die WBG können von den Mieterinnen und Mietern Darlehen verlangen.
-2 Die Statuten der WBG müssen einen Höchstbetrag der Darlehen vorsehen.
+<sup>1</sup> Die WBG vermieten ihre Wohnungen grundsätzlich zu den Selbstkosten.
 
-Art. 7
+<sup>2</sup>
 
-Mittel der beruflichen Vorsorge
+Als Selbstkosten können namentlich geltend gemacht werden:
 
-Die WBG müssen vorsehen, dass Mittel der beruflichen Vorsorge, welche Mieterinnen und Mieter einer WBG einbezahlt haben, bei Austritt aus der Genossenschaft
-entweder einer anderen Wohnbaugenossenschaft oder einem anderen Wohnbauträger, von der oder dem die versicherte Person eine Wohnung selbst benutzt, oder
-einer Einrichtung der beruflichen Vorsorge überwiesen werden.
-Art. 8
+- a. Zinsen für das investierte Fremd- und Eigenkapital;
+- b. Baurechtszins;
+- c. Amortisationen;
+- d. Unterhaltskosten sowie Einlagen in den Erneuerungsfonds;
+- e. Verwaltungskosten;
+- f. Risikozuschlag;
+- g. mit der Sache verbundene Lasten und öffentliche Abgaben.
 
-Kostenmiete
+<sup>3</sup> Für Personen nach Artikel 4 ist für das vom Bund gewährte Fremdkapital der Zinssatz gemäss Darlehensvertrag des Bundes mit der WBG massgebend. Für alle anderen Personen kann der Höchstzinssatz nach Artikel 11 Absatz 1 berechnet werden.
 
-1 Die WBG vermieten ihre Wohnungen grundsätzlich zu den Selbstkosten.
-2 Als Selbstkosten können namentlich geltend gemacht werden:
+<sup>4</sup> Das von der WBG investierte Eigenkapital darf höchstens zum Zinssatz der marktüblichen Hypothek im ersten Rang verzinst werden.
 
-3
+<sup>5</sup> Für die Kosten nach Absatz 2 Buchstaben d–g kann eine Pauschale angerechnet werden.
 
-2
+<sup>6</sup> Die WBG sorgen für eine bestimmungsgemässe Verwendung der für den Unterhalt und die Erneuerung bestimmten Mittel und erteilen dem Bundesamt die entsprechenden Auskünfte.
 
-a.
+<sup>7</sup> Die WBG können Zuschläge und Abschläge auf Grund von speziellen Qualitätsmerkmalen der Wohnungen festlegen.
 
-Zinsen für das investierte Fremd- und Eigenkapital;
+###### Art. 9 Mietzinsüberprüfung
 
-b.
+<sup>1</sup> Bei der Anfechtung von Mietzinsen ist das Bundesamt zuständig. Es versucht, unter den Parteien eine Einigung herbeizuführen. Kommt keine Einigung zu Stande, so erlässt das Bundesamt eine Verfügung.
 
-Baurechtszins;
+<sup>2</sup> Das Verfahren vor dem Bundesamt ist kostenlos; bei mutwilliger Prozessführung kann die fehlbare Partei zur gänzlichen oder teilweisen Übernahme der Verfahrenskosten verpflichtet werden.
 
-c.
+<sup>3</sup> Verfügungen des Bundesamtes unterliegen der Beschwerde an das Bundesverwaltungsgericht.[^5]
 
-Amortisationen;
+<sup>4</sup> Für die Überprüfung der Nebenkosten sind die Schlichtungsbehörden nach dem Obligationenrecht[^6] (OR) zuständig.
 
-d.
+<sup>5</sup> Die WBG haben die Mieterschaft über die Zuständigkeiten in geeigneter Form zu informieren.
 
-Unterhaltskosten sowie Einlagen in den Erneuerungsfonds;
+###### Art. 10 Informationspflicht bei Erneuerungen
 
-e.
+<sup>1</sup> Bei Erneuerungen, die zu einer Anpassung des Mietzinses führen, haben die WBG das Bundesamt über das Vorhaben und die zu erwartenden Kosten zu informieren.
 
-Verwaltungskosten;
+<sup>2</sup> Nach Abschluss der Erneuerungsarbeiten haben die WBG das Bundesamt über die angefallenen Kosten und die neuen Mietzinse zu orientieren.
 
-f.
+###### Art. 11 Verzinsung und Amortisation der Darlehen
 
-Risikozuschlag;
+<sup>1</sup> Als Höchstzinssatz für die aus Mitteln von PUBLICA an eine WBG gewährten Darlehen gilt der untere Rand des Zinsbandes der Berner Kantonalbank für variable Hypotheken im ersten Rang, erhöht um 0,25 Prozentpunkte.
 
-g.
+<sup>2</sup> Für die Darlehen des Bundes wird der Höchstzinssatz nach Absatz 1 um höchstens 1 Prozent reduziert. Bei wesentlichen Änderungen der Wirtschaftslage kann das Bundesamt die Verbilligung anpassen.
 
-mit der Sache verbundene Lasten und öffentliche Abgaben.
+<sup>3</sup> Besteht bei Darlehen des Bundes zum Zeitpunkt des Inkrafttretens dieser Verordnung noch eine höhere Zinsvergünstigung, wird der Zinssatz ab 2005 um 0,5 Prozent pro Jahr angehoben, bis der Satz nach Absatz 2 erreicht ist.
 
-SR 641.10
+<sup>4</sup> Die Hypothekardarlehen sind in angemessenem Umfang zu amortisieren.
 
-Wohnbaugenossenschaften des Bundespersonals
+<sup>5</sup> Zinsen und Amortisationen sind halbjährlich auf die Zinstermine zu leisten.
 
-842.18
+###### Art. 12 Verzugszinse
 
-3 Für Personen nach Artikel 4 ist für das vom Bund gewährte Fremdkapital der
+Die Zinstermine gelten als Verfalltage. Bei verspäteter Zahlung kann der Schuldnerin für verfallene Zinsen und Kapitalzahlungen mit Ablauf des Verfalltages ein Verzugszins von 1 Prozent über dem Höchstzinssatz nach Artikel 11 Absatz 1 belastet werden.
 
-Zinssatz gemäss Darlehensvertrag des Bundes mit der WBG massgebend. Für alle
-anderen Personen kann der Höchstzinssatz nach Artikel 11 Absatz 1 berechnet
-werden.
-4 Das von der WBG investierte Eigenkapital darf höchstens zum Zinssatz der markt-
-
-üblichen Hypothek im ersten Rang verzinst werden.
-5 Für die Kosten nach Absatz 2 Buchstaben d–g kann eine Pauschale angerechnet
-
-werden.
-6 Die WBG sorgen für eine bestimmungsgemässe Verwendung der für den Unterhalt
-
-und die Erneuerung bestimmten Mittel und erteilen dem Bundesamt die entsprechenden Auskünfte.
-7 Die WBG können Zuschläge und Abschläge auf Grund von speziellen Qualitäts-
-
-merkmalen der Wohnungen festlegen.
-Art. 9
-
-Mietzinsüberprüfung
-
-1 Bei der Anfechtung von Mietzinsen ist das Bundesamt zuständig. Es versucht,
-
-unter den Parteien eine Einigung herbeizuführen. Kommt keine Einigung zu Stande,
-so erlässt das Bundesamt eine Verfügung.
-2 Das Verfahren vor dem Bundesamt ist kostenlos; bei mutwilliger Prozessführung
-
-kann die fehlbare Partei zur gänzlichen oder teilweisen Übernahme der Verfahrenskosten verpflichtet werden.
-3 Verfügungen des Bundesamtes unterliegen der Beschwerde an das Bundesverwal-
-
-tungsgericht.4
-4 Für die Überprüfung der Nebenkosten sind die Schlichtungsbehörden nach dem
-
-Obligationenrecht5 (OR) zuständig.
-5 Die WBG haben die Mieterschaft über die Zuständigkeiten in geeigneter Form zu
-
-informieren.
-Art. 10
-
-Informationspflicht bei Erneuerungen
-
-1 Bei Erneuerungen, die zu einer Anpassung des Mietzinses führen, haben die WBG
-
-das Bundesamt über das Vorhaben und die zu erwartenden Kosten zu informieren.
-2 Nach Abschluss der Erneuerungsarbeiten haben die WBG das Bundesamt über die
-
-angefallenen Kosten und die neuen Mietzinse zu orientieren.
-Art. 11
-
-Verzinsung und Amortisation der Darlehen
-
-1 Als Höchstzinssatz für die aus Mitteln von PUBLICA an eine WBG gewährten
-
-Darlehen gilt der untere Rand des Zinsbandes der Berner Kantonalbank für variable
-Hypotheken im ersten Rang, erhöht um 0,25 Prozentpunkte.
-4
-5
-
-Fassung gemäss Ziff. I der V des EVD vom 6. Dez. 2007 (AS 2007 7127).
-SR 220
-
-3
-
-842.18
-
-Wohnverhältnisse
-
-2 Für die Darlehen des Bundes wird der Höchstzinssatz nach Absatz 1 um höchstens
-
-1 Prozent reduziert. Bei wesentlichen Änderungen der Wirtschaftslage kann das
-Bundesamt die Verbilligung anpassen.
-3 Besteht bei Darlehen des Bundes zum Zeitpunkt des Inkrafttretens dieser Verord-
-
-nung noch eine höhere Zinsvergünstigung, wird der Zinssatz ab 2005 um 0,5 Prozent pro Jahr angehoben, bis der Satz nach Absatz 2 erreicht ist.
-4 Die Hypothekardarlehen sind in angemessenem Umfang zu amortisieren.
-5 Zinsen und Amortisationen sind halbjährlich auf die Zinstermine zu leisten.
-
-Art. 12
-
-Verzugszinse
-
-Die Zinstermine gelten als Verfalltage. Bei verspäteter Zahlung kann der Schuldnerin für verfallene Zinsen und Kapitalzahlungen mit Ablauf des Verfalltages ein
-Verzugszins von 1 Prozent über dem Höchstzinssatz nach Artikel 11 Absatz 1
-belastet werden.
-Art. 13
-
-Zahlungsverkehr
+###### Art. 13 Zahlungsverkehr
 
 Der laufende Zahlungsverkehr für Zinsen und Amortisationen wird über ein Postcheckkonto abgewickelt.
-Art. 14
 
-Rechnungslegung
+###### Art. 14 Rechnungslegung
 
-1 Die WBG haben einen Geschäftsbericht nach den Grundsätzen der Artikel 662
+<sup>1</sup> Die WBG haben einen Geschäftsbericht nach den Grundsätzen der Artikel 662 bis 670 OR[^7] zu erstellen, bestehend aus der Jahresrechnung (Erfolgsrechnung, Bilanz und Anhang) und einem Jahresbericht.
 
-bis 670 OR6 zu erstellen, bestehend aus der Jahresrechnung (Erfolgsrechnung,
-Bilanz und Anhang) und einem Jahresbericht.
-2 Für die Gliederung der Jahresrechnung sind grundsätzlich die vom Bundesamt in
+<sup>2</sup> Für die Gliederung der Jahresrechnung sind grundsätzlich die vom Bundesamt in einem Muster-Kontenplan für die Bauträger des gemeinnützigen Wohnungsbaus empfohlenen Anforderungen zu beachten.
 
-einem Muster-Kontenplan für die Bauträger des gemeinnützigen Wohnungsbaus
-empfohlenen Anforderungen zu beachten.
-Art. 15
+###### Art. 15 Auskunftspflicht
 
-Auskunftspflicht
+<sup>1</sup> Die WBG sind verpflichtet, sich an den jährlichen Erhebungen des Bundesamtes zu beteiligen, zu diesem Zweck den entsprechenden Fragebogen des Bundesamtes auszufüllen und diesen zusammen mit dem Geschäftsbericht und dem Revisionsbericht einzureichen.
 
-1 Die WBG sind verpflichtet, sich an den jährlichen Erhebungen des Bundesamtes
+<sup>2</sup> Die WGB erteilen dem Bundesamt jede weitere Auskunft im Zusammenhang mit dem gewährten Darlehen oder dem zur Verfügung gestellten Baurechtsgrundstück und gewähren Einsicht in die entsprechenden Unterlagen.
 
-zu beteiligen, zu diesem Zweck den entsprechenden Fragebogen des Bundesamtes
-auszufüllen und diesen zusammen mit dem Geschäftsbericht und dem Revisionsbericht einzureichen.
-2 Die WGB erteilen dem Bundesamt jede weitere Auskunft im Zusammenhang mit
+###### Art. 16 Entschädigung der Organe
 
-dem gewährten Darlehen oder dem zur Verfügung gestellten Baurechtsgrundstück
-und gewähren Einsicht in die entsprechenden Unterlagen.
-Art. 16
+<sup>1</sup> Die Entschädigung der Organe der WBG richtet sich nach den Aufgaben und der Arbeitsbelastung und darf die üblichen Ansätze nicht übersteigen.
 
-Entschädigung der Organe
+<sup>2</sup> Die Ausrichtung von Tantiemen ist ausgeschlossen.
 
-1 Die Entschädigung der Organe der WBG richtet sich nach den Aufgaben und der
+<sup>3</sup> Die Gesamtsumme der Entschädigungen muss sich in einem vertretbaren Rahmen halten und ist in der Rechnung auszuweisen.
 
-Arbeitsbelastung und darf die üblichen Ansätze nicht übersteigen.
-6
+###### Art. 17[^8] Revisionspflicht
 
-4
+<sup>1</sup> Die Revisionspflicht richtet sich nach dem OR[^9].
 
-SR 220
+<sup>2</sup> Das Bundesamt verlangt eine eingeschränkte Revision von WBG, die im Rahmen von Artikel 727*a* OR auf eine Revision verzichtet haben. Die Revision ist durch eine unabhängige Person mit einer Zulassung durch die Eidgenössische Revisionsaufsichtsbehörde durchzuführen.
 
-Wohnbaugenossenschaften des Bundespersonals
+<sup>3</sup> Verfügt eine WBG nach Absatz 2 über höchstens 30 mit Bundeshilfe geförderte Wohnungen, so kann das Bundesamt eine prüferische Durchsicht der Jahresrechnung nach den Vorgaben des Bundesamtes gestatten, wenn die prüfende Person die nötige Sachkunde hat.
 
-842.18
+###### Art. 18 Zweckerhaltung
 
-2 Die Ausrichtung von Tantiemen ist ausgeschlossen.
-3 Die Gesamtsumme der Entschädigungen muss sich in einem vertretbaren Rahmen
+Zur Sicherung der Zweckerhaltung werden nach Artikel 60 Absatz 2 WFV im Grundbuch auf den geförderten Wohnungen und Liegenschaften ein Zweckentfremdungsverbot und eine Veräusserungsbeschränkung als öffentlich-rechtliche Eigentumsbeschränkungen angemerkt.
 
-halten und ist in der Rechnung auszuweisen.
-Art. 177
+###### Art. 19 Handänderung
 
-Revisionspflicht
+<sup>1</sup> Die Handänderung einer Liegenschaft oder von Teilen einer Liegenschaft muss vom Bundesamt genehmigt werden.
 
-1 Die Revisionspflicht richtet sich nach dem OR8.
-2 Das Bundesamt verlangt eine eingeschränkte Revision von WBG, die im Rahmen
+<sup>2</sup> Bei Baurechtsgrundstücken holt das Bundesamt die Genehmigung des BBL ein.
 
-von Artikel 727a OR auf eine Revision verzichtet haben. Die Revision ist durch eine
-unabhängige Person mit einer Zulassung durch die Eidgenössische Revisionsaufsichtsbehörde durchzuführen.
-3 Verfügt eine WBG nach Absatz 2 über höchstens 30 mit Bundeshilfe geförderte
+<sup>3</sup> Die Genehmigung kann erteilt werden, wenn wichtige Gründe vorliegen.
 
-Wohnungen, so kann das Bundesamt eine prüferische Durchsicht der Jahresrechnung nach den Vorgaben des Bundesamtes gestatten, wenn die prüfende Person die
-nötige Sachkunde hat.
-Art. 18
+<sup>4</sup> In der Regel muss ein marktüblicher Preis vereinbart werden.
 
-Zweckerhaltung
+<sup>5</sup> Die Bewilligungsbehörden stellen sicher, dass die rechtlichen, statutarischen und vertraglichen Bedingungen eingehalten werden.
 
-Zur Sicherung der Zweckerhaltung werden nach Artikel 60 Absatz 2 WFV im
-Grundbuch auf den geförderten Wohnungen und Liegenschaften ein Zweckentfremdungsverbot und eine Veräusserungsbeschränkung als öffentlich-rechtliche Eigentumsbeschränkungen angemerkt.
-Art. 19
+<sup>6</sup> Der Handänderung gleichgestellt sind massgebliche Änderungen im Bestand, namentlich Parzellierungen und Aufteilung in Stockwerkeigentum.
 
-Handänderung
+###### Art. 20 Liquidationserlös und Gewinn
 
-1 Die Handänderung einer Liegenschaft oder von Teilen einer Liegenschaft muss
+<sup>1</sup> Bei Auflösung einer WBG muss der Liquidationserlös dem Bund für Zwecke des gemeinnützigen Wohnungsbaus abgeliefert werden.
 
-vom Bundesamt genehmigt werden.
-2 Bei Baurechtsgrundstücken holt das Bundesamt die Genehmigung des BBL ein.
-3 Die Genehmigung kann erteilt werden, wenn wichtige Gründe vorliegen.
-4 In der Regel muss ein marktüblicher Preis vereinbart werden.
-5 Die Bewilligungsbehörden stellen sicher, dass die rechtlichen, statutarischen und
+<sup>2</sup> Beim Verkauf von Wohnungen muss der resultierende Gewinn dem Bund abgeliefert werden.
 
-vertraglichen Bedingungen eingehalten werden.
-6 Der
+<sup>3</sup> Der resultierende Gewinn muss nicht rückerstattet werden, wenn die WBG nachweist, dass sie ihn für die Erhaltung der Substanz anderer geförderter Wohnungen verwendet, in den Erneuerungsfonds für diese Wohnungen einlegt oder für die Erstellung von neuen preisgünstigen Wohnungen einsetzt.
 
-Handänderung gleichgestellt sind massgebliche Änderungen im Bestand,
-namentlich Parzellierungen und Aufteilung in Stockwerkeigentum.
-Art. 20
+###### Art. 21 Rückzahlung der Darlehen
 
-Liquidationserlös und Gewinn
+Nach Ablauf des Darlehensvertrages oder nach vorzeitiger Rückzahlung der aus Mitteln des Bundes oder von PUBLICA gewährten Darlehen bleibt die Anmerkung nach Artikel 18 bestehen und die Artikel 19 und 20 finden weiterhin Anwendung.
 
-1 Bei Auflösung einer WBG muss der Liquidationserlös dem Bund für Zwecke des
+###### Art. 22 Fusion
 
-gemeinnützigen Wohnungsbaus abgeliefert werden.
-2 Beim Verkauf von Wohnungen muss der resultierende Gewinn dem Bund abgelie-
+<sup>1</sup> Die WGB darf in der Regel nur mit einem anderen gemeinnützigen Wohnbauträger fusionieren.
 
-fert werden.
+<sup>2</sup> Die Fusion muss vom Bundesamt vorgängig genehmigt werden. Bei Baurechtsgrundstücken holt das Bundesamt zusätzlich die Genehmigung des BBL ein.
 
-7
-8
+<sup>3</sup> Geht die WBG bei der Fusion unter, so muss der Fusionsvertrag vorsehen, dass die Bestimmungen dieser Verordnung auch für die übernehmende Gesellschaft gelten.
 
-Fassung gemäss Ziff. I der V des EVD vom 6. Dez. 2007 (AS 2007 7127).
-SR 220
+###### Art. 23 Statuten der WBG
 
-5
+Die WBG müssen Statutenanpassungen dem Bundesamt zur Genehmigung einreichen. Nach der Anpassung ist dem Bundesamt ein Exemplar der neuen Statuten zuzustellen.
 
-842.18
+###### Art. 24 Aufhebung bisherigen Rechts
 
-Wohnverhältnisse
+Die Richtlinien des Eidgenössischen Finanz- und Zolldepartements vom 7. September 1977[^10] für den genossenschaftlichen Wohnungsbau zugunsten des Bundespersonals sowie die dazugehörigen Ausführungsbestimmungen vom 1. November 1985 werden durch diese Verordnung ersetzt.
 
-3 Der resultierende Gewinn muss nicht rückerstattet werden, wenn die WBG nach-
+###### Art. 25 Übergangsbestimmungen
 
-weist, dass sie ihn für die Erhaltung der Substanz anderer geförderter Wohnungen
-verwendet, in den Erneuerungsfonds für diese Wohnungen einlegt oder für die
-Erstellung von neuen preisgünstigen Wohnungen einsetzt.
-Art. 21
+<sup>1</sup> Ein Geschäftsbericht nach den Grundsätzen von Artikel 14 ist erstmals für das Geschäftsjahr 2005 zu erstellen.
 
-Rückzahlung der Darlehen
+<sup>2</sup> Die WBG müssen die bestehenden Statuten bis zum 31. Dezember 2005 anpassen.
 
-Nach Ablauf des Darlehensvertrages oder nach vorzeitiger Rückzahlung der aus
-Mitteln des Bundes oder von PUBLICA gewährten Darlehen bleibt die Anmerkung
-nach Artikel 18 bestehen und die Artikel 19 und 20 finden weiterhin Anwendung.
-Art. 22
+<sup>3</sup> Die Zinsvergünstigungen für die bestehenden aus Mitteln von PUBLICA an WBG gewährten Darlehen gelten bis zum 31. Dezember 2004. Anschliessend werden die Darlehen nach Artikel 11 Absatz 1 dieser Verordnung verzinst.
 
-Fusion
-
-1 Die WGB darf in der Regel nur mit einem anderen gemeinnützigen Wohnbauträger
-
-fusionieren.
-2 Die Fusion muss vom Bundesamt vorgängig genehmigt werden. Bei Baurechts-
-
-grundstücken holt das Bundesamt zusätzlich die Genehmigung des BBL ein.
-3 Geht die WBG bei der Fusion unter, so muss der Fusionsvertrag vorsehen, dass die
-
-Bestimmungen dieser Verordnung auch für die übernehmende Gesellschaft gelten.
-Art. 23
-
-Statuten der WBG
-
-Die WBG müssen Statutenanpassungen dem Bundesamt zur Genehmigung einreichen. Nach der Anpassung ist dem Bundesamt ein Exemplar der neuen Statuten
-zuzustellen.
-Art. 24
-
-Aufhebung bisherigen Rechts
-
-Die Richtlinien des Eidgenössischen Finanz- und Zolldepartements vom 7. September 19779 für den genossenschaftlichen Wohnungsbau zugunsten des Bundespersonals sowie die dazugehörigen Ausführungsbestimmungen vom 1. November 1985
-werden durch diese Verordnung ersetzt.
-Art. 25
-
-Übergangsbestimmungen
-
-1 Ein Geschäftsbericht nach den Grundsätzen von Artikel 14 ist erstmals für das
-
-Geschäftsjahr 2005 zu erstellen.
-2 Die WBG müssen die bestehenden Statuten bis zum 31. Dezember 2005 anpassen.
-3 Die Zinsvergünstigungen für die bestehenden aus Mitteln von PUBLICA an WBG
-
-gewährten Darlehen gelten bis zum 31. Dezember 2004. Anschliessend werden die
-Darlehen nach Artikel 11 Absatz 1 dieser Verordnung verzinst.
-Art. 26
-
-Inkrafttreten
+###### Art. 26 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2004 in Kraft.
-9
 
-6
-
-In der AS nicht veröffentlicht.
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^2]: SR 842.1
+[^3]: [BS 10 964; AS 1958 93. BBl 1994 III 895 Ziff. I 1]
+[^4]: SR 641.10
+[^5]: Fassung gemäss Ziff. I der V des WBF vom 6. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7127).
+[^6]: SR 220
+[^7]: SR 220
+[^8]: Fassung gemäss Ziff. I der V des WBF vom 6. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7127).
+[^9]: SR 220
+[^10]: In der AS nicht veröffentlicht.
