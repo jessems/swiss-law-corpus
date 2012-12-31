@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "731.0.1"
 title: "Gesetz betreffend die Feuerpolizei und den Schutz gegen Elementarschäden"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/18345/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/18351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4289"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 12 novembre 1964
 
 sur la police du feu et la protection contre les éléments
 naturels
-
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d’Etat du 17 janvier 1964 ;
 Sur la proposition de cette autorité,
@@ -24,25 +23,29 @@ Décrète :
 CHAPITRE PREMIER
 Généralités – Organisation
 Art. 1
+
 Objet de la loi
+
 1 La présente loi a pour objet la protection des personnes, des animaux et
+
 des biens ainsi que de l’environnement contre le feu, les éléments naturels
 et d’autres événements dommageables.
 2 Elle comprend les mesures destinées à prévenir les incendies et autres
 dommages et les mesures destinées à combattre les sinistres.
+
 Art. 2
-
 Caractère impératif
-
-1
-
 Les particuliers ne peuvent pas, par convention privée, déroger
 valablement aux prescriptions de la présente loi, en particulier aux
 prescriptions de construction, sauf disposition contraire expresse.
 2 L’autorité compétente peut accorder des dérogations dans les limites et
 aux conditions prévues par la loi et les règlements d’exécution.
+1
+
 Art. 3
+
 Organes d’application
+
 Les autorités chargées de l’application de la loi sont :
 a) le Conseil d’Etat ;
 abis) la Direction en charge de la police du feu et de la protection contre les
@@ -55,23 +58,15 @@ Actuellement : Direction de la sécurité et de la justice.
 
 Police du feu – L
 
-b)
-c)
-d)
-e)
-
 731.0.1
 
-le préfet ;
-le conseil communal ;
-la commission locale du feu ;
-l’Etablissement cantonal d’assurance des bâtiments (dénommé ci-après
+b) le préfet ;
+c) le conseil communal ;
+d) la commission locale du feu ;
+e) l’Etablissement cantonal d’assurance des bâtiments (dénommé ci-après
 « l’Etablissement »).
-
 Art. 4
-
 Le Conseil d’Etat
-
 Le Conseil d’Etat exerce la haute surveillance en matière de police du feu
 et de protection contre les éléments naturels, en particulier :
 a) il édicte les règlements cantonaux d’exécution ;
@@ -85,11 +80,8 @@ La Direction compétente
 
 La Direction compétente délivre et retire les concessions de ramonage.
 Art. 5
-
 Le préfet
-
 1 Le préfet exerce, dans le district, la surveillance en matière de police du
-
 feu et de protection contre les éléments naturels, en particulier :
 a) il donne son préavis au Conseil d’Etat, à la Direction compétente et à
 l’Etablissement dans les cas prévus par la loi et les règlements ;
@@ -149,11 +141,8 @@ c) est organe d’exécution pour toutes les questions en rapport avec la
 prévention et la lutte contre l’incendie et les éléments naturels ;
 d) fixe le tarif des émoluments pour les actes qu’il accomplit.
 Art. 9
-
 Règlement cantonal
-
 1 Le Conseil d’Etat fixe, par voie réglementaire, les prescriptions de détail
-
 concernant la police du feu et la protection contre les éléments naturels, en
 particulier sur :
 a) la construction, l’équipement et l’utilisation des bâtiments et autres
@@ -173,21 +162,32 @@ e) la lutte contre les sinistres.
 tels que :
 – l’Association des établissements cantonaux d’assurance-incendie
 (AEAI) ;
-– la Société suisse des ingénieurs et des architectes (SIA) ;
-– l’Association suisse des électriciens (ASE) ;
-– l’Office central suisse pour l’importation des carburants liquides
+–
+
+la Société suisse des ingénieurs et des architectes (SIA) ;
+
+–
+–
+
+l’Association suisse des électriciens (ASE) ;
+l’Office central suisse pour l’importation des carburants liquides
 (Carbura) ;
-– la Société suisse de l’industrie du gaz et des eaux (SSIGE).
+
+–
+
+la Société suisse de l’industrie du gaz et des eaux (SSIGE).
+
 3 Il peut prescrire l’application des normes, directives et recommandations
+
 qui sont émises, en matière de défense contre l’incendie et les éléments
 naturels, par la Coordination suisse des sapeurs-pompiers.
 CHAPITRE II
 Construction, équipement et utilisation des bâtiments
 Art. 10
-...
 
 Demandes de permis
 
+...
 Art. 11
 
 Implantation
@@ -197,16 +197,13 @@ dangers d’avalanches, de glissements de terrains, d’éboulements de rochers,
 de chutes de pierres, d’inondations, de hautes eaux et autres éléments
 naturels.
 Art. 12
-
 Prescriptions réglementaires
-
-1
-
-Le règlement détermine les prescriptions régissant la construction,
+1 Le règlement détermine les prescriptions régissant la construction,
 l’équipement et l’utilisation des bâtiments et autres ouvrages ou
 installations nouveaux ou existants, en particulier en fonction du genre, de
 l’affectation et de l’importance de ceux-ci.
 2 Il fixe notamment les exigences concernant :
+
 a) la situation et l’accessibilité des bâtiments ;
 b) les matériaux, les parties de construction et les systèmes porteurs ;
 4
@@ -215,24 +212,17 @@ Police du feu – L
 
 731.0.1
 
-c)
-d)
-e)
-f)
-
-les compartiments coupe-feu ;
-les voies d’évacuation ;
-les installations techniques des bâtiments ;
-les installations et les mesures de protection et de lutte contre l’incendie
+c) les compartiments coupe-feu ;
+d) les voies d’évacuation ;
+e) les installations techniques des bâtiments ;
+f) les installations et les mesures de protection et de lutte contre l’incendie
 et la foudre ;
 g) la classification, la production, la transformation, l’entreposage et le
 transport des matières et marchandises dangereuses.
 Art. 13 à 20
 ...
 Art. 21
-
 Dérogations
-
 L’établissement peut compléter ou réduire les mesures découlant des
 dispositions visées par le présent chapitre si, dans un cas particulier, le
 danger d’incendie ou celui qui est dû aux éléments naturels s’écarte à tel
@@ -251,8 +241,6 @@ Art. 23
 
 Entretien des bâtiments
 
-1
-
 Tout propriétaire a l’obligation de maintenir lui-même, et de faire
 maintenir par ses locataires, son bâtiment dans un état d’entretien et d’ordre
 qui diminue au maximum les risques d’incendie et de dommages dus aux
@@ -260,10 +248,13 @@ forces de la nature.
 2 L’inobservation de cette prescription peut entraîner le paiement d’une
 surprime d’assurance, l’exclusion de l’assurance ou, en cas de sinistre,
 l’application des mesures prévues par la loi sur l’assurance des bâtiments.
+1
+
 Art. 24
 Interdiction de faire du feu
-1 En cas de danger imminent, la commission locale du feu prononce
+En cas de danger imminent, la commission locale du feu prononce
 l’interdiction de faire du feu dans les installations défectueuses.
+1
 
 5
 
@@ -287,28 +278,29 @@ consolidation nécessaires à prévenir les incendies et les dommages que
 pourraient causer les forces de la nature.
 2 Si, dans le délai convenable fixé par le préfet, le propriétaire n’obtempère
 pas à l’ordre reçu, la commune peut faire exécuter les travaux aux frais du
-propriétaire ; le paiement en est garanti par une hypothèque légale (art. 324
+propriétaire ; le paiement en est garanti par une hypothèque légale (art. 73
 LACC).
 Art. 26
-
 Travaux de protection générale
-
-1
-
-Le Conseil d’Etat peut prescrire à une commune ou à d’autres
+1 Le Conseil d’Etat peut prescrire à une commune ou à d’autres
 corporations de droit public, des travaux spéciaux de protection contre les
 forces de la nature, tels que murs, barrages, digues, canalisations, etc.
 2 Il fixe la répartition des frais.
+
 CHAPITRE IV
 Ramonage
 Art. 27
+
 Principes
-1 Le ramonage périodique des foyers, chaudières, tuyaux, cheminées,
+
+Le ramonage périodique des foyers, chaudières, tuyaux, cheminées,
 chambres à fumer et autres installations à feux est obligatoire. Il est exécuté
 par un ramoneur au bénéfice d’une concession.
 2 Tout propriétaire ou locataire a l’obligation de faire ramoner les
 installations de sa maison ou de son appartement, lors même qu’il
 déclarerait les avoir ramonées lui-même.
+1
+
 Art. 28
 
 Cantonnements de ramonage
@@ -339,7 +331,9 @@ Art. 29
 
 Concession de ramonage
 a) Octroi
+
 1 Pour obtenir une concession, le requérant doit :
+
 a) avoir l’exercice des droits civils ;
 b) être titulaire d’un diplôme de maîtrise fédérale ou d’un diplôme
 reconnu équivalent par l’autorité compétente ;
@@ -370,18 +364,15 @@ selon la loi fédérale sur l’assurance-vieillesse et survivants.
 
 Police du feu – L
 
-Art. 29b
-
 731.0.1
 
-c) Retrait
-
+Art. 29b c) Retrait
 1 Sur le préavis de l’Etablissement, la concession peut être retirée au maître
-
 ramoneur qui viole, intentionnellement ou par négligence, ses obligations.
 Sauf dans les cas graves, la sanction administrative doit être précédée d’un
 avertissement formel.
 2 La concession doit être retirée lorsque le maître ramoneur :
+
 a) ne remplit plus les conditions prévues pour l’octroi de la concession;
 b) contrevient gravement ou à plusieurs reprises à ses obligations.
 3 Les sanctions pénales demeurent réservées.
@@ -407,6 +398,7 @@ de surveillance.
 2 Il a l’obligation de signaler immédiatement, par écrit, au propriétaire les
 défectuosités, dégradations et non-conformités constatées.
 3 En cas de danger d’incendie, il doit en plus informer sans délai, par écrit :
+
 a) la commission locale du feu concernée ;
 b) l’inspecteur du feu concerné.
 4 Il doit dénoncer à l’inspecteur du feu concerné toute personne qui refuse
@@ -426,12 +418,12 @@ Police du feu – L
 
 731.0.1
 
-2
-
 Le montant de la couverture d’assurance est fixé dans le règlement
 d’exécution.
 3 Le maître ramoneur fournit à l’Etablissement une copie du contrat
 d’assurance.
+2
+
 Art. 32
 
 Tarif de ramonage
@@ -447,8 +439,6 @@ Art. 32a
 
 Surveillance des ramoneurs et mesures administratives
 
-1
-
 La surveillance de l’activité des ramoneurs est exercée par
 l’Etablissement.
 2 Si le ramoneur viole ses obligations concernant la fréquence du ramonage
@@ -461,6 +451,8 @@ l’exécution immédiate du travail, l’exécution du travail aux frais du
 ramoneur ou l’exécution du travail par un tiers, aux frais du ramoneur.
 4 Il peut proposer à l’autorité compétente de décider d’un avertissement ou
 du retrait de la concession.
+1
+
 CHAPITRE V
 Défense contre l’incendie
 SECTION 1
@@ -476,12 +468,10 @@ efficace en cas de sinistre.
 
 Police du feu – L
 
-Art. 34
-
 731.0.1
 
+Art. 34
 Groupement de communes
-
 Sur préavis de l’Etablissement, le préfet peut, sous certaines conditions,
 autoriser ou obliger plusieurs communes à organiser en commun le service
 de défense contre l’incendie.
@@ -492,6 +482,7 @@ a) Tâches
 1 Dans chaque district, un corps de sapeurs-pompiers remplit, en plus de ses
 tâches locales, les tâches d’un centre de renfort.
 2 Ces tâches sont les suivantes :
+
 a) l’appui aux corps locaux, lorsqu’un sinistre dépasse leurs possibilités ;
 b) l’intervention pour le sauvetage de personnes, lorsqu’elle nécessite des
 engins spéciaux ;
@@ -509,12 +500,8 @@ fonctionnement des centres de renfort.
 3 Il peut déléguer à l’Etablissement la compétence de régler, par des
 directives, l’engagement des centres de renfort ainsi que l’instruction des
 sapeurs-pompiers qui leur sont attribués.
-Art. 35b
-
-c) Financement
-
+Art. 35b c) Financement
 1 L’Etablissement prend en charge les frais d’investissement et les frais de
-
 fonctionnement qui résultent, pour les communes-siège, de
 l’accomplissement des tâches de centre de renfort.
 2 Les communes-siège participent à ces frais, dans la mesure où leurs corps
@@ -527,14 +514,11 @@ de frais par l’Etat, par les communes ou par des tiers.
 
 Police du feu – L
 
-Art. 36
-
 731.0.1
 
+Art. 36
 Règlement communal
-
 1 Les communes établissent un règlement sur le service de défense contre
-
 l’incendie.
 2 Ce règlement est soumis à l’approbation du préfet qui demande le préavis
 de l’Etablissement.
@@ -542,16 +526,15 @@ Art. 37
 
 Equipement et matériel
 
-1
-
 Les communes fournissent l’équipement des sapeurs-pompiers, le
 matériel, les engins et les locaux nécessaires.
+1
+
 2…
+
 Art. 38
 
 Mesures spéciales dans établissements à risque
-
-1
 
 Le règlement d’exécution détermine les mesures que les exploitants
 d’établissements doivent prendre sur le plan du personnel pour assurer une
@@ -563,6 +546,8 @@ d’extinction ou, si nécessaire, de sapeurs-pompiers d’entreprise.
 L’établissement peut aussi obliger les établissements dont l’exploitation
 présente des dangers d’incendie spéciaux à s’affilier à un service de
 prévention contre l’incendie.
+1
+
 Art. 39
 Service de garde
 1 Le conseil communal peut organiser des services de surveillance, tels que
@@ -613,15 +598,13 @@ charge des communes. Celles-ci ont le droit de réclamer le remboursement
 de leurs frais aux auteurs de l’incendie par malveillance ou négligence
 grave ou à leurs instigateurs.
 Art. 42
-
 Sinistres en dehors de la commune
-
 1 Les communes sont tenues de porter secours aux localités voisines s’il se
-
 déclare un incendie important et si leur aide est requise.
 2 Les communes qui sollicitent les services particuliers d’autres communes
 en supportent les frais.
 3 Les conventions entre communes sont réservées.
+
 Art. 43
 
 Obligation de faire le service
@@ -639,18 +622,16 @@ les limites d’âge peuvent être fixées à 18 et à 60 ans.
 
 Police du feu – L
 
-Art. 44
-
 731.0.1
 
+Art. 44
 Incorporation
-
 1 Les communes déterminent les classes d’âge qui sont astreintes au service
-
 de défense contre l’incendie, en tenant compte des besoins.
 2 Elles incorporent dans le corps des sapeurs-pompiers un nombre
 d’hommes et de femmes suffisant pour obtenir l’effectif nécessaire.
 3 Nul ne peut exiger son incorporation dans le corps des sapeurs-pompiers.
+
 Art. 45
 
 Taxe d’exemption
@@ -669,9 +650,7 @@ Exemption du service et du paiement de la taxe
 
 …
 Art. 47
-
 Réquisition de véhicules
-
 Sur réquisition de l’autorité communale, les propriétaires de véhicules de
 tous genres et de chevaux sont tenus de les mettre à disposition des sapeurspompiers en cas de sinistre ou d’exercice. Il leur est alloué une indemnité
 équitable.
@@ -715,6 +694,7 @@ Infrastructures d’eau potable et réserves d’eau
 
 nécessaires pour assurer leur défense contre l’incendie sur l’ensemble de
 leur territoire, à savoir :
+
 a) par les infrastructures d’eau potable ;
 b) par la création et l’entretien de réserves et de prises d’eau en rapport
 avec les objets à défendre.
@@ -724,43 +704,56 @@ des interventions s’imposent sur ces infrastructures.
 CHAPITRE Vbis
 Voies de droit
 Art. 49b
-1 Les décisions prises en application de la présente loi sont sujettes à
+Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
+1
+
 2 Les articles 24 al. 2 et 32 al. 2 sont réservés.
+
 CHAPITRE VI
 Dispositions pénales
 Art. 50
+
 Contraventions
+
 1 Est puni d’une amende de 50 à 2000 francs celui qui contrevient aux
+
 prescriptions de la présente loi ou des dispositions d’exécution.
+
 2 Est puni d’une amende de 50 à 500 francs celui qui refuse de servir dans
+
 un corps de sapeurs-pompiers.
+
 14
 
 Police du feu – L
 
 731.0.1
 
-3
-
 L’instigateur et le complice sont punissables comme l’auteur de
 l’infraction.
+
+3
+
 4…
+
 Art. 51
 
 Procédure
 
 L'amende est prononcée par le préfet conformément à la loi sur la justice.
 Art. 52
-...
 
 Répartition de l’amende
 
+...
 CHAPITRE VII
 Dispositions finales et transitoires
 Art. 53
+
 Abrogation
+
 Dès l’entrée en vigueur de la présente loi, toutes les dispositions contraires
 sont abrogées, en particulier la loi du 22 novembre 1945 sur la police du
 feu et des constructions.
@@ -782,9 +775,7 @@ dans le domaine de la police du feu (ramonage) et de l'assurance
 immobilière, pour arrêter le nombre et l’étendue des cantonnements de
 ramonage, en application de l’article 28.
 Art. 55
-
 Entrée en vigueur
-
 Le Conseil d’Etat est chargé de l’exécution de la présente loi, dont il fixe la
 date d’entrée en vigueur. 1)
 1) Promulgation par arrêté du 29.12.1964.
