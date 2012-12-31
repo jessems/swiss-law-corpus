@@ -3,28 +3,28 @@ jurisdiction: "SZ"
 number: "270.110"
 title: "Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82287/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/82289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16695"
 format: "pdf"
 ---
 
 270.110
-Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs1
+Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs 1
 (Vom 25. Oktober 1974)
 
 Der Kantonsrat des Kantons Schwyz, 2
 in Ausführung des Bundesgesetzes über Schuldbetreibung und Konkurs vom
-11. April 1889,3
+11. April 1889, 3
 in Ausführung von Art. 4 Abs. 1 des Bundesgesetzes über die Schuldbetreibung
 gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen
-Rechts vom 4. Dezember 1947,4
+Rechts vom 4. Dezember 1947, 4
 in Ausführung der Art. 166 ff. des Bundesgesetzes über das Internationale
-Privatrecht vom 18. Dezember 1987,5
+Privatrecht vom 18. Dezember 1987, 5
 in Ausführung der Art. 31 ff. des Lugano-Übereinkommens über die gerichtliche
 Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und
-Handelssachen vom 16. September 1988,6
-gestützt auf § 40 Buchstabe h der Kantonsverfassung,7
+Handelssachen vom 16. September 1988, 6
+gestützt auf § 40 Buchstabe h der Kantonsverfassung, 7
 
 beschliesst:
 I. Betreibungs- und Konkursorgane
@@ -32,7 +32,6 @@ I. Betreibungs- und Konkursorgane
 
 Betreibungskreise
 
-1
 Jede Gemeinde bildet einen Betreibungskreis. Der Gemeinderat wählt den
 Betreibungsbeamten und den Stellvertreter.
 2
@@ -43,6 +42,7 @@ Regierungsrates.
 Der Regierungsrat vereinigt, wenn es die Verhältnisse erfordern, Gemeinden in
 einem Betreibungskreis. Er bezeichnet die Wahlbehörde nach Anhören der beteiligten Gemeinden sowie die untere Aufsichtsbehörde und regelt die Besoldung
 des Betreibungsbeamten.
+1
 
 §29
 
@@ -54,9 +54,8 @@ zusammenschliessen. Die von den Bezirksräten getroffene Vereinbarung bedarf
 der Genehmigung des Regierungsrates.
 3
 Der Regierungsrat vereinigt, wenn es die Verhältnisse erfordern, Notariatskreise
-in einem gemeinsamen Konkurskreis. Er bezeichnet die Wahlbehörde nach
-Anhören der beteiligten Bezirke sowie die untere Aufsichtsbehörde und regelt
-die Besoldung der Konkursbeamten.
+in einem gemeinsamen Konkurskreis. Er bezeichnet die Wahlbehörde nach Anhören der beteiligten Bezirke sowie die untere Aufsichtsbehörde und regelt die
+Besoldung der Konkursbeamten.
 1
 2
 
@@ -64,11 +63,11 @@ die Besoldung der Konkursbeamten.
 
 Betreibungs- und Konkursbeamte
 
-1
 Jeder Betreibungsbeamte ist verpflichtet, die Wahl als Stellvertreter für einen
 benachbarten Betreibungskreis anzunehmen.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 1
 
@@ -118,6 +117,7 @@ Die Betreibungs- und Konkursbeamten beziehen die tarifgemässen Gebühren.
 Die Gemeinwesen können den Betreibungs- und Konkursbeamten eine feste
 Besoldung ausrichten. In diesem Fall werden die Gebühren zuhanden der Kasse
 des Gemeinwesens bezogen.
+
 1
 2
 
@@ -146,6 +146,7 @@ Aufsichtsbehörden
 Der Bezirksgerichtspräsident ist untere Aufsichtsbehörde.
 Das Kantonsgericht ist obere Aufsichtsbehörde. Es führt den Amtsuntersuch
 durch.
+
 1
 2
 
@@ -183,13 +184,15 @@ und Klagen Dritter, welche aufgrund von Art. 268a OR die Herausgabe von
 Retentionsgegenständen verlangen;
 c) Widerspruchsklagen (Art. 107, 108 SchKG) sowie Klagen über die Lasten
 auf einer zu versteigernden Liegenschaft (Art. 140 SchKG);
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 3
 
 270.110
-d) Klagen über den Anschluss von Ehegatten, Kindern, Mündeln, Verbeiständeten und Pfründern an einer Pfändung (Art. 111 SchKG, Art. 334 ZGB, Art.
-529 OR) sowie Einsprachen von Ehegatten und Kindern des Schuldners gegen die Pfändung ihres Erwerbs und der Erträgnisse ihres Vermögens;
+d) Klagen über den Anschluss von Ehegatten, Kindern, Personen unter einer
+Massnahme des Kindes- und Erwachsenenschutzes und Pfründern an einer
+Pfändung (Art. 111 SchKG, Art. 334 ZGB, Art. 529 OR) sowie Einsprachen
+von Ehegatten und Kindern des Schuldners gegen die Pfändung ihres Erwerbs und der Erträgnisse ihres Vermögens;
 e) Klagen über die Anfechtung des vom Betreibungsamt entworfenen Kollokationsplanes (Art. 148, 157 SchKG);
 f) Klagen über Eigentumsansprachen und Anfechtung des Kollokationsplanes
 im Konkurs und im Verfahren betreffend Nachlassvertrag mit Vermögensabtretung (Art. 242, 250, 251 und 321 SchKG);
@@ -215,8 +218,8 @@ Nachlassbehörde nach Art. 293-350 SchKG ist das Kantonsgericht.
 
 Betreibung gegen öffentlich-rechtliche Körperschaften
 
-Das Sicherheitsdepartement besorgt die Verrichtungen des Betreibungsamtes
-bei Betreibungen gegen Körperschaften des kantonalen öffentlichen Rechts.
+Das Sicherheitsdepartement besorgt die Verrichtungen des Betreibungsamtes bei
+Betreibungen gegen Körperschaften des kantonalen öffentlichen Rechts.
 § 17 26
 
 Formulare
@@ -241,8 +244,8 @@ a) das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs, v
 b) der Beschluss vom 11. August 1894 betreffend die kostenfreie Abgabe der
 Protokolle und Formulare für die Betreibungs- und Konkursämter; 30
 c) die kantonale Vollzugsverordnung vom 10. Mai 1971 zum Bundesgesetz
-über die Schuldbetreibung gegen Gemeinden und andere Körperschaften
-des kantonalen öffentlichen Rechts. 31
+über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des
+kantonalen öffentlichen Rechts. 31
 § 20 32
 
 Fakultatives Referendum
@@ -260,16 +263,18 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 34
 1
 
 1
+
 GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS
-19-165), vom 27. Oktober 1999 (GS 19-448) und vom 18. November 2009 (Justizverordnung,
-GS 22-82x).
+19-165), vom 27. Oktober 1999 (GS 19-448) vom 18. November 2009 (Justizverordnung, GS
+22-82x) und vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch,
+GS 23-14f).
 2
 Ingress in der Fassung vom 27. Oktober 1993.
 3
 SR 281.1.
 4
+
 SR 282.11.
-5
 SR 291.
 6
 SR 0.275.11.
@@ -298,49 +303,64 @@ Bisheriger § 7 wurde zu § 9, Fassung (neu) vom 12. Dezember 1996.
 17
 Gliederungstitel in der Fassung vom 12. Dezember 1996.
 18
-Bisheriger § 8 wurde zu § 10, Fassung (Abs. 1 und 2 und Randtitel neu) vom 12, Dezember
+Bisheriger § 8 wurde zu § 10, Fassung (Abs. 1 und 2 und Randtitel neu) vom 12. Dezember
 1996.
+5
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 5
 
 270.110
 19
+
 § 11 neu eingefügt am 12. Dezember 1996, in Kraft getreten am 1. Januar 1998 (Abl 1997
 1828).
 20
 Fassung vom 18. November 2009.
 21
-Fassung vom 18. November 2009.
+Fassung vom 18. November 2009; Abs. 1 Bst. f in der Fassung vom 14. September 2011.
 22
 Fassung vom 18. November 2009.
 23
-Bisheriger § 13 wurde zu § 15, Fassung (neu) vom 12. Dezember 1996.
 24
+
+Bisheriger § 13 wurde zu § 15, Fassung (neu) vom 12. Dezember 1996.
 Aufgehoben am 18. November 2009.
+
 25
+
 Fassung vom 18. November 2009.
-26
 Fassung vom 12. Dezember 1996.
 27
 Fassung vom 18. November 2009.
+26
+
 28
-Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
 29
+
+Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
 GS 8-47, 9-204, 13-77, 162, 14-82.
+
 30
+
 GS 2-291.
+
 31
+
 GS 16-56.
+Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
+
 32
-Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
 33
+
 Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
-34
 Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am
 1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391), vom
-27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846) und vom 18. November 2009 am 1.
-Januar 2011 (Abl 2010 1508).
+27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. November 2009 am 1. Januar
+2011 (Abl 2010 1508) und vom 14. November 2011 am 1. Januar 2013 (Abl 2012 2962) in
+Kraft getreten.
+
+34
 
 6
