@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.200"
 title: "Gesetz über die öffentliche Sozialhilfe und die soziale Prävention"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/37/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/38/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die öffentliche Sozialhilfe und die soziale Prävention
 (Sozialhilfe- und Präventionsgesetz, SPG)
-Vom 6. März 2001 (Stand 1. Juli 2011)
+Vom 6. März 2001 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 25 und 39 der Kantonsverfassung,
@@ -303,14 +303,13 @@ Der Regierungsrat legt die Ausnahmen fest.
 Die Erbinnen und Erben der unterstützten Person sind höchstens im Umfang der
 empfangenen Erbschaft, und soweit sie dadurch bereichert sind, zur Rückerstattung
 verpflichtet.
-
+4
+Rückerstattungsforderungen sind unverzinslich.
 6
 
 851.200
-4
 5
 
-Rückerstattungsforderungen sind unverzinslich.
 Besondere Bestimmungen des Bundesrechts bleiben vorbehalten.
 
 § 21
@@ -433,9 +432,9 @@ Die Elternschaftsbeihilfe ist nicht rückerstattungspflichtig.
 § 31
 Zuständigkeit und Kostenbeteiligung
 1
-Die Inkassohilfe im Sinne von Art. 131 Abs. 1 und Art. 290 ZGB sowie für die
-über die Mündigkeit hinausgehenden Unterhaltsansprüche liegt in der Zuständigkeit
-der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten Person.
+Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB sowie für die über die
+Volljährigkeit hinausgehenden Unterhaltsansprüche liegt in der Zuständigkeit der
+Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten Person. *
 2
 Die Gemeinde kann diese Aufgabe an eine geeignete Amtsstelle oder private Institution übertragen.
 3
@@ -445,6 +444,11 @@ anspruchsberechtigten Person eine Gebühr. Der Regierungsrat regelt die Einzelhe
 9
 
 851.200
+4
+
+Die Inkassohilfe gemäss dem internationalen Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom 20. Juni 1956 1) liegt in der
+Zuständigkeit der Gemeinde am zivilrechtlichen Wohnsitz der anspruchsberechtigten beziehungsweise unterhaltspflichtigen Person. *
+
 3.5. Bevorschussung von Unterhaltsbeiträgen für Kinder
 § 32
 Grundsatz
@@ -453,9 +457,8 @@ Die Bevorschussung von Unterhaltsbeiträgen dient dem Kindeswohl und soll die
 nachteiligen Folgen bei Säumnis des zu Unterhaltsbeiträgen verpflichteten Elternteils mindern.
 § 33
 Anspruchsvoraussetzungen
-Unmündige und Personen in Ausbildung bis zum vollendeten 20. Altersjahr haben
-unter Vorbehalt von § 34 Anspruch auf Bevorschussung der Unterhaltsbeiträge,
-wenn
+Minderjährige und Personen in Ausbildung bis zum vollendeten 20. Altersjahr
+haben unter Vorbehalt von § 34 Anspruch auf Bevorschussung der Unterhaltsbeiträge, wenn *
 a)
 der unterhaltsbeitragspflichtige Elternteil seiner Unterhaltspflicht nicht oder
 nicht rechtzeitig nachkommt,
@@ -467,11 +470,11 @@ d) * sowohl die voraussichtlichen Jahreseinkünfte als auch das Reinvermögen
 gemäss steuerrechtlichen Vorgaben des nicht unterhaltsbeitragspflichtigen Elternteils und des Kindes unter den vom Regierungsrat festzulegenden Grenzbeträgen liegen. Einkünfte und Vermögen des Stiefelternteils oder derjenigen
 Person, mit welcher der Elternteil in stabiler eheähnlicher Beziehung lebt, sind
 anzurechnen.
-
 1
 
 § 34
 Ausnahmen
+1
 Kein Anspruch auf Bevorschussung der Unterhaltsbeiträge besteht, wenn
 a)
 der Unterhalt des Kindes anderweitig gesichert ist, namentlich wenn Dritte
@@ -480,35 +483,37 @@ b)
 die Eltern und das Kind zusammenwohnen oder
 c)
 das Kind sich überwiegend im Ausland aufhält.
-
-1
-
 § 35
 Höhe der Bevorschussung
 Die Höhe der Bevorschussung richtet sich nach dem massgeblichen Rechtstitel. Sie
 darf den Betrag der maximalen einfachen Waisenrente nach der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung nicht überschreiten.
+
+1
+
+1)
+
+10
+
+SR 0.274.15
+
+851.200
 2
+
 DieBevorschussung und die voraussichtlichen Jahreseinkünfte dürfen zusammen
 den vom Regierungsrat gemäss § 33 lit. d festgesetzten Einkommensgrenzbetrag
 nicht überschreiten. Andernfalls wird die Bevorschussung entsprechend gekürzt.
-1
 
 § 36
 Zuständigkeit und Verfahren
 Die Gemeinde am zivilrechtlichen Wohnsitz des Kindes entscheidet auf Gesuch
 über die Bevorschussung.
-
-1
-
-10
-
-851.200
 2
-
 Bevorschusst werden die nach der Gesuchstellung fällig werdenden Unterhaltsbeiträge. Im Zeitpunkt der Gesuchstellung ausstehende Beiträge werden auf drei Monate zurück bevorschusst.
 3
 Die Durchführung der Bevorschussung kann privaten Organisationen übertragen
 werden.
+1
+
 § 37
 Rückforderung
 Die Gemeinde fordert die ausgerichtete Bevorschussung beim unterhaltsbeitragspflichtigen Elternteil zurück.
@@ -525,8 +530,8 @@ Erbschaft und soweit dadurch eine Bereicherung vorliegt. § 22 gilt sinngemäss.
 § 38
 Vernachlässigung von Unterhaltspflichten
 Das Antragsrecht bei Vernachlässigung von Unterhaltspflichten gemäss Art. 217
-Abs. 2 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 1) steht den
-Sozial- und Vormundschaftsbehörden der Gemeinden zu.
+Abs. 2 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 1)
+steht den Sozialbehörden der Gemeinden sowie der Kindes- und Erwachsenenschutzbehörde zu. *
 
 1
 
@@ -538,12 +543,6 @@ Die Gemeinde kann, soweit möglich in Zusammenarbeit mit Privaten und anderen
 Gemeinden, für eine bedarfsgerechte Bereitstellung von Einrichtungen der familienergänzenden Kinderbetreuung, wie zum Beispiel Tagespflegeplätze, Kinderkrippen
 und Tagesschulen, sorgen. Sie regelt die Kostenbeteiligung der Benützenden unter
 Berücksichtigung sozialer Aspekte.
-§ 40
-Notunterkünfte für Obdachlose
-Die Gemeinde erstellt und betreibt bei Bedarf selbst oder gemeinsam mit andern
-Gemeinden Notunterkünfte für Obdachlose. Sie kann diese Aufgaben Dritten übertragen und regelt die Kostenbeteiligung der Benützenden.
-
-1
 
 1)
 
@@ -552,13 +551,19 @@ SR 311.0
 11
 
 851.200
+§ 40
+Notunterkünfte für Obdachlose
+1
+Die Gemeinde erstellt und betreibt bei Bedarf selbst oder gemeinsam mit andern
+Gemeinden Notunterkünfte für Obdachlose. Sie kann diese Aufgaben Dritten übertragen und regelt die Kostenbeteiligung der Benützenden.
 § 41
 Beschäftigungsprogramme
-1
 Die Gemeinden können Arbeitslosen, die ihre Ansprüche auf Taggelder der Arbeitslosenversicherung ausgeschöpft oder keine Taggeldansprüche besessen haben,
 die Teilnahme an Beschäftigungsprogrammen ermöglichen.
 2
 Die Kosten der Teilnahme an einem Beschäftigungsprogramm sind nicht rückerstattungspflichtig.
+1
+
 § 41a * Massnahmen gegen häusliche Gewalt
 1
 Kanton und Gemeinden treffen Massnahmen gegen häusliche Gewalt. Diese umfassen
@@ -580,6 +585,10 @@ vollständig oder teilweise.
 1
 Der Kanton und die Gemeinden können die Wiedereingliederung von stellensuchenden Personen, die Sozialhilfe beziehen, mit Einarbeitungszuschüssen an Arbeitgebende fördern. Der Regierungsrat regelt die begrenzte Dauer und Höhe der Einarbeitungszuschüsse an Arbeitgebende durch Verordnung.
 
+12
+
+851.200
+
 4. Behörden
 § 42
 Kanton
@@ -594,20 +603,14 @@ Planung, Förderung und Koordination privater und öffentlicher sozialer Tätigk
 d)
 Weiterbildung der in der Sozialhilfe tätigen Personen sowie der Mitglieder der
 Sozialbehörden;
-e)
-Führung von Statistiken in Zusammenarbeit mit den Gemeinden.
-
-12
-
-851.200
+e) * Führung von Statistiken in Zusammenarbeit mit den Gemeinden;
+f) * Umsetzung des Rechtshilfeverfahrens gemäss internationalem Übereinkommen über die Geltendmachung von Unterhaltsansprüchen im Ausland vom
+20. Juni 1956 als kantonale Empfangs- und Übermittlungsstelle. Diese beauftragt die gemäss § 31 Abs. 4 zuständige Gemeinde.
 2
-
 Der Kanton kann Aufgaben an Dritte übertragen.
+3
 Der Kanton kann im Rahmen von Leistungsvereinbarungen gegen kostendeckende
 Entschädigung Aufgaben der Gemeinden auf deren Gesuch hin erfüllen. *
-
-3
-
 § 43
 Gemeinde
 Die Gemeinde führt einen Sozialdienst.
@@ -631,14 +634,16 @@ Sie fördert und koordiniert die private soziale Tätigkeit in der Gemeinde und 
 Zusammenarbeit von öffentlichen und privaten Sozialinstitutionen.
 1
 
+13
+
+851.200
 § 45
 Schweigepflicht
+1
 Personen, die sich mit dem Vollzug dieses Gesetzes befassen, unterstehen dem
 Amtsgeheimnis.
 2
 Das Amtsgeheimnis bleibt auch nach Beendigung der Tätigkeit bestehen.
-1
-
 § 46
 Amtshilfe und Datenschutz
 1
@@ -653,17 +658,11 @@ Daten von Personen, die Leistungen nach diesem Gesetz geltend machen, beziehen
 oder erhalten haben, können von zuständigen Stellen weitergegeben werden. Die
 Weitergabe ist nur zulässig, wenn die Aufgabe der weitergebenden Stelle oder der
 empfangenden Stelle es erfordert oder dies im Einzelfall im Interesse der betroffenen Person liegt und deren Zustimmung vorliegt oder vorausgesetzt werden kann.
-
-13
-
-851.200
 4
-
 Im Streitfall entscheidet die zuständige kantonale Instanz.
+5
 Die Weitergabe personenbezogener Daten durch die Gemeinde an den Kanton zu
 Statistikzwecken erfolgt in anonymisierter Form.
-5
-
 § 46a * Datenbank im Bereich häuslicher Gewalt
 1
 Die im Bereich häuslicher Gewalt tätigen Fachstellen gemäss § 41a betreiben gemeinsam eine Datenbank und können untereinander die für die Aufgabenerfüllung
@@ -689,7 +688,12 @@ der Beschäftigungsprogramme.
 2
 Die Kosten der materiellen Hilfe gemäss § 51 Abs. 1 lit. b–d werden der Gemeinde
 vom Kanton voll vergütet.
+
+14
+
+851.200
 3
+
 An die übrigen Kosten vergütet der Kanton der Gemeinde einen prozentualen Anteil, dessen Höhe sich bemisst nach
 a)
 der Anzahl der Fälle, bezogen auf die Bevölkerung der Gemeinde, sowie
@@ -708,17 +712,8 @@ Massnahmen gegen häusliche Gewalt gemäss § 41a Abs. 1 lit. b–d, soweit nich
 andere Erlasse besondere Finanzierungen vorsehen.
 3
 Der Regierungsrat legt den Anteil der einzelnen Gemeinden jährlich nach Massgabe der jeweiligen Einwohnerzahl fest. § 47 Abs. 4 ist sinngemäss anwendbar.
-
-1)
-
-14
-
-Heute: Statistik Aargau
-
-851.200
 § 48
 Begriffe
-1
 Als Fall im Sinne von § 47 Abs. 3 lit. a gilt die Ausrichtung von Leistungen gemäss § 47 Abs. 1 an eine Person oder Personengemeinschaft (Unterstützungseinheit)
 innerhalb eines Kalenderjahres.
 2
@@ -726,6 +721,8 @@ Als Nettoaufwändungen im Sinne von § 47 Abs. 3 lit. b gelten die innerhalb ein
 Kalenderjahres ausgerichteten Leistungen gemäss § 47 Abs. 1 abzüglich der im
 gleichen Zeitraum eingegangenen Zahlungen, insbesondere Rückerstattungen,
 Rückzahlungen oder Kostenersatz.
+1
+
 § 49
 Beitragshöhe
 Der kantonale Beitrag gemäss § 47 Abs. 3 lit. a beträgt zwischen 5 % und 30 %,
@@ -743,9 +740,18 @@ Sie ist verpflichtet, die zur Prüfung des Gesuches erforderlichen Auskünfte zu
 erteilen und Akteneinsicht zu gewähren.
 3
 Die zuständige kantonale Behörde entscheidet über die Höhe des Beitrages.
-4
-Die Gemeinden erhalten Akontozahlungen in der Höhe von 80 % des Vorjahresbeitrages. Die Auszahlung erfolgt vierteljährlich.
 1
+
+1)
+
+Heute: Statistik Aargau
+
+15
+
+851.200
+4
+
+Die Gemeinden erhalten Akontozahlungen in der Höhe von 80 % des Vorjahresbeitrages. Die Auszahlung erfolgt vierteljährlich.
 
 § 51
 Kanton
@@ -770,12 +776,8 @@ Er beteiligt sich auf der Grundlage von Leistungsvereinbarungen an privaten Inst
 …*
 1
 
-15
-
-851.200
 § 52
 Gemeinde
-1
 Die Gemeinde trägt die Kosten für
 a)
 die Infrastruktur und den Betrieb des kommunalen oder regionalen Sozialdienstes,
@@ -786,6 +788,9 @@ die Inkassohilfe,
 d) * die weiteren Massnahmen der sozialen Prävention gemäss den §§ 39 und 40
 vorbehältlich der Leistungen des Kantons gemäss § 51 Abs. 2,
 e) * die an Arbeitgebende ausgerichteten Einarbeitungszuschüsse.
+
+1
+
 § 53
 Kostenersatz
 1
@@ -802,8 +807,13 @@ Beiträge an Institutionen der Sozialhilfe und der sozialen Prävention
 Kanton und Gemeinden können durch die Gewährung von Beiträgen oder durch
 den Abschluss von Leistungsverträgen private Institutionen, die im Rahmen dieses
 Gesetzes tätig sind, fördern und unterstützen.
+16
+
+851.200
 2
+
 Vorbehalten bleiben besondere Subventionsbestimmungen.
+
 § 55
 Schulgelder
 Für die Ausbildung von Personen, die im Rahmen dieses Gesetzes tätig sind, kann
@@ -819,18 +829,15 @@ der Kanton Schulgelder ganz oder teilweise übernehmen.
 
 …
 
-16
-
-851.200
-
 7. Rechtsschutz
 § 58
 Rechtsmittel
 1
 Verfügungen und Entscheide der Sozialbehörden können mit Beschwerde beim
-Bezirksamt angefochten werden.
+zuständigen Departement angefochten werden. *
 2
-Die Entscheide des Bezirksamtes können an das Verwaltungsgericht weitergezogen werden.
+Die Entscheide des zuständigen Departements können an das Verwaltungsgericht
+weitergezogen werden. *
 2bis
 Im Verfahren vor Verwaltungsgericht gelten keine Rechtsstillstandsfristen. *
 3
@@ -853,11 +860,18 @@ betreffend Übertretungen.
 3
 Besondere Strafbestimmungen bleiben vorbehalten.
 
+1)
+
+SAR 271.200
+
+17
+
+851.200
 9. Übergangs- und Schlussbestimmungen
 § 60
 Übergangsrecht
 1
-Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936 2) dauernd durch ihn unterstützten Personen mit
+Der Kanton bleibt weiterhin Kostenträger für die nach dem Gesetz über die Armenfürsorge vom 12. März 1936 1) dauernd durch ihn unterstützten Personen mit
 Aargauer Bürgerrecht.
 2
 Auf die im Zeitpunkt des Inkrafttretens dieses Gesetzes hängigen Gesuche und
@@ -866,17 +880,7 @@ um Ansprüche oder Leistungen für die Zeit vor dem Inkrafttreten geht.
 3
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes beim Regierungsrat hängigen
 Beschwerdeverfahren werden durch diesen zu Ende geführt.
-1)
-2)
-
-SAR 271.200
-AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
-
-17
-
-851.200
 4
-
 Die Zuständigkeit zur Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandtenunterstützung sowie die Vereinnahmung der daraus resultierenden Geldbeträge verbleiben bezüglich jener Leistungen, deren Kosten der Kanton
 getragen hat, bis zum Ablauf von 5 Jahren seit Inkrafttreten dieses Gesetzes beim
 Kanton, wobei der Rechtsschutz sich nach dem bisherigen Recht richtet. Diese Zuständigkeit verbleibt darüber hinaus beim Kanton, wenn
@@ -888,7 +892,7 @@ der Kanton eine schriftliche Rückerstattungsverpflichtung, eine pfandrechtliche
 5
 Bestehende Therapieeinrichtungen im Sinne von § 15 Abs. 1 haben innert
 6 Monaten nach Inkrafttreten dieses Gesetzes ein Gesuch um Bewilligungserteilung
-einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes 1) als
+einzureichen. Sie gelten bis zum Entscheid des Gesundheitsdepartementes 2) als
 anerkannt.
 6
 Bewilligungspflichtige stationäre Einrichtungen mit sozialer Zweckbestimmung im
@@ -896,46 +900,40 @@ Sinne von § 57 haben innert 6 Monaten nach Inkrafttreten dieses Gesetzes ein Ge
 7
 Stationären Einrichtungen mit sozialer Zweckbestimmung, die bereits vor Inkrafttreten dieses Gesetzes in Betrieb waren, kann bei Vorliegen wichtiger Gründe die
 Bewilligung unter erleichterten Bedingungen erteilt werden.
-§ 61
-Aufhebung und Änderung bisherigen Rechts
-Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
-a)
-das Sozialhilfegesetz vom 2. März 1982 2) mit Ausnahme der §§ 42 und 44;
-b)
-das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom
-12. November 1946 3);
-c)
-das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915 4).
-2
-Das Gesundheitsgesetz (GesG) vom 10. November 1987 5) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-3
-Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 9. Juli 1968 6) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-1
+8
+Die beim Inkrafttreten der Änderung von § 58 Abs. 1 und 2 beim Bezirksamt hängigen Beschwerden sind der neu zuständigen Behörde zur Bearbeitung zu überweisen. *
 
 1)
 2)
-3)
-4)
-5)
-6)
 
 18
 
+AGS Bd. 2 S. 560; Bd. 7 S. 221; Bd. 10 S. 200, 310 (aufgehoben: AGS Bd. 11 S. 26)
 Heute: Departement Gesundheit und Soziales
-AGS Bd. 11 S. 13; 1995 S. 146
-AGS Bd. 3 S. 479; Bd. 5 S. 303
-AGS Bd. 2 S. 128; Bd. 10 S. 310
-AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
-AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
 
 851.200
-4
 
+§ 61
+Aufhebung und Änderung bisherigen Rechts
+1
+Mit Inkrafttreten dieses Gesetzes werden aufgehoben:
+a)
+das Sozialhilfegesetz vom 2. März 1982 1) mit Ausnahme der §§ 42 und 44;
+b)
+das Gesetz über die unentgeltliche Geburtshilfe und die gesundheitliche Vorsorge für vorschulpflichtige Kinder (Säuglingsfürsorgegesetz) vom
+12. November 1946 2);
+c)
+das Gesetz über die Trinkerfürsorge vom 28. Dezember 1915 3).
+2
+Das Gesundheitsgesetz (GesG) vom 10. November 1987 4) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+3
+Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
+VRPG) vom 9. Juli 1968 5) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+4
 Das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom
-27. März 1911 1) wird wie folgt geändert:
+27. März 1911 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 62
 Änderung von bundesrechtlichen Bestimmungen
@@ -947,12 +945,32 @@ ist und dabei keine erhebliche Entscheidungsfreiheit besteht.
 Vollzug
 1
 Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+
+1)
+2)
+3)
+4)
+5)
+6)
+
+AGS Bd. 11 S. 13; 1995 S. 146
+AGS Bd. 3 S. 479; Bd. 5 S. 303
+AGS Bd. 2 S. 128; Bd. 10 S. 310
+AGS Bd. 12 S. 533; aufgehoben (AGS 2009 S. 215)
+AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
+AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497,
+596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367
+(SAR 210.100)
+
+19
+
+851.200
+
 § 64
 Publikation und Inkrafttreten
+1
 Dieses Gesetz ist nach Annahme durch das Volk in der Gesetzessammlung zu
 publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-1
 
 Aarau, 6. März 2001
 
@@ -962,18 +980,13 @@ Staatsschreiber
 i.V. MEIER
 
 Angenommen in der Volksabstimmung vom 10. Juni 2001.
-Inkrafttreten: 1. Januar 2003 2)
+Inkrafttreten: 1. Januar 2003 1)
 
 1)
 
-2)
+20
 
-AGS Bd. 1 S. 603; Bd. 7 S. 219; Bd. 8 S. 196; Bd. 9 S. 511; Bd. 10 S. 201, 305, 496, 497,
-596; Bd. 11 S. 27, 79, 479; Bd. 12 S. 390, 499; 1995 S. 138; 1999 S. 116, 367
-(SAR 210.100)
 RRB vom 6. März 2002 (AGS 2002 S. 275)
-
-19
 
 851.200
 
@@ -1003,6 +1016,9 @@ Beschluss
 18.03.2008
 16.03.2010
 16.03.2010
+16.03.2010
+16.03.2010
+16.03.2010
 18.01.2011
 18.01.2011
 18.01.2011
@@ -1010,8 +1026,12 @@ Beschluss
 18.01.2011
 18.01.2011
 18.01.2011
-
-20
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 
 Inkrafttreten
 01.01.2003
@@ -1038,6 +1058,9 @@ Inkrafttreten
 01.01.2009
 01.01.2011
 01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
 01.07.2011
 01.07.2011
 01.07.2011
@@ -1045,6 +1068,12 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 51 Abs. 3
@@ -1071,6 +1100,9 @@ Element
 § 59 Abs. 1
 § 46a
 § 47 Abs. 4
+§ 58 Abs. 1
+§ 58 Abs. 2
+§ 60 Abs. 8
 § 27 Abs. 1, lit. d)
 § 27 Abs. 1, lit. e)
 § 41b
@@ -1078,6 +1110,12 @@ Element
 § 43 Abs. 4
 § 52 Abs. 1, lit. d)
 § 52 Abs. 1, lit. e)
+§ 31 Abs. 1
+§ 31 Abs. 4
+§ 33 Abs. 1
+§ 38 Abs. 1
+§ 42 Abs. 1, lit. e)
+§ 42 Abs. 1, lit. f)
 
 Änderung
 aufgehoben
@@ -1105,9 +1143,18 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -1137,6 +1184,9 @@ AGS 2009 S. 99
 AGS 2008 S. 419
 AGS 2010/5-3
 AGS 2010/5-3
+AGS 2010/5-3
+AGS 2010/5-3
+AGS 2010/5-3
 AGS 2011/3-17
 AGS 2011/3-17
 AGS 2011/3-17
@@ -1144,6 +1194,14 @@ AGS 2011/3-17
 AGS 2011/3-17
 AGS 2011/3-17
 AGS 2011/3-17
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
+
+21
 
 851.200
 
@@ -1159,9 +1217,15 @@ Element
 § 19 Abs. 5
 § 27 Abs. 1, lit. d)
 § 27 Abs. 1, lit. e)
+§ 31 Abs. 1
+§ 31 Abs. 4
+§ 33 Abs. 1
 § 33 Abs. 1, lit. d)
+§ 38 Abs. 1
 § 41a
 § 41b
+§ 42 Abs. 1, lit. e)
+§ 42 Abs. 1, lit. f)
 § 42 Abs. 3
 § 43 Abs. 4
 § 46 Abs. 1
@@ -1176,10 +1240,15 @@ Element
 § 52 Abs. 1, lit. e)
 § 56
 § 57
+§ 58 Abs. 1
+§ 58 Abs. 2
 § 58 Abs. 2bis
 § 58 Abs. 3
 § 58 Abs. 4
 § 59 Abs. 1
+§ 60 Abs. 8
+
+22
 
 Beschluss
 20.03.2007
@@ -1192,9 +1261,15 @@ Beschluss
 22.06.2004
 18.01.2011
 18.01.2011
+06.12.2011
+06.12.2011
+06.12.2011
 09.05.2006
+06.12.2011
 08.01.2008
 18.01.2011
+06.12.2011
+06.12.2011
 18.01.2011
 18.01.2011
 08.01.2008
@@ -1209,10 +1284,13 @@ Beschluss
 18.01.2011
 02.05.2006
 26.06.2007
+16.03.2010
+16.03.2010
 04.12.2007
 04.12.2007
 04.12.2007
 18.03.2008
+16.03.2010
 
 Inkrafttreten
 01.01.2008
@@ -1225,9 +1303,15 @@ Inkrafttreten
 01.01.2005
 01.07.2011
 01.07.2011
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2007
+01.01.2013
 01.07.2009
 01.07.2011
+01.01.2013
+01.01.2013
 01.07.2011
 01.07.2011
 01.07.2009
@@ -1242,10 +1326,13 @@ Inkrafttreten
 01.07.2011
 01.01.2007
 01.01.2008
+01.01.2013
+01.01.2013
 01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2013
 
 Änderung
 eingefügt
@@ -1260,6 +1347,12 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1275,10 +1368,13 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2007 S. 329
@@ -1291,9 +1387,15 @@ AGS 2004 S. 190
 AGS 2004 S. 190
 AGS 2011/3-17
 AGS 2011/3-17
+AGS 2012/6-3
+AGS 2012/6-3
+AGS 2012/6-3
 AGS 2006 S. 148
+AGS 2012/6-3
 AGS 2009 S. 99
 AGS 2011/3-17
+AGS 2012/6-3
+AGS 2012/6-3
 AGS 2011/3-17
 AGS 2011/3-17
 AGS 2009 S. 99
@@ -1308,9 +1410,10 @@ AGS 2011/3-17
 AGS 2011/3-17
 AGS 2006 S. 133
 AGS 2007 S. 356
+AGS 2010/5-3
+AGS 2010/5-3
 AGS 2008 S. 373
 AGS 2008 S. 373
 AGS 2008 S. 373
 AGS 2008 S. 419
-
-21
+AGS 2010/5-3
