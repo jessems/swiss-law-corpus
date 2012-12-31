@@ -1,16 +1,16 @@
 ---
 jurisdiction: "ZH"
 number: "410.8"
-title: "Verordnung über die Fachstelle Sport und die Sportkommission"
+title: "Verordnung über das Sportamt und die Sportkommission"
 lang: "de"
-version: "2006-11-01"
-source: "https://zh.odat.ch/cc/410.8-055.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/410.8-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22719"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Fachstelle Sport[^1] und die Sportkommission
+Verordnung über das Sportamt und die Sportkommission[^1]
 
 (vom 3. November 1999)[^2]
 
@@ -22,7 +22,7 @@ Die Bearbeitung der allgemeinen Sportbelange und der Sportförderung des Kantons
 
 ###### § 2
 
-Die Sicherheitsdirektion[^3] verfügt über eine Fachstelle Sport[^1]. Diese hat namentlich folgende Aufgaben:
+Die Sicherheitsdirektion verfügt über ein Sportamt. Dieses hat namentlich folgende Aufgaben:[^1]
 
 - a. Sportförderung gemäss Konzept des Regierungsrates in Zusammenarbeit mit dem Bundesamt für Sport, den entsprechenden kantonalen Amtsstellen, den Städten und Gemeinden, dem Zürcher Kantonalverband für Sport, den Sport- und Jugendverbänden sowie anderen Institutionen im Bereich des Sports,
 - b. Vollzug von Jugend + Sport, eingeschlossen die Durchführung von Kursen zur Aus- und Weiterbildung der Leiterinnen und Leiter,
@@ -37,7 +37,7 @@ Die Führung des kantonalen Sportzentrums kann durch die Sicherheitsdirektion[^3
 
 <sup>1</sup> Die Sicherheitsdirektion[^3] ernennt auf Amtsdauer des Regierungsrates eine Sportkommission und bezeichnet deren Vorsitz. Der Kommission obliegt die Beratung der Direktion in Sportbelangen sowie die Unterstützung der Zusammenarbeit zwischen den verschiedenen mit Sportaufgaben betrauten Behörden, Institutionen und Verbänden im Kanton Zürich.
 
-<sup>2</sup> Das Sekretariat der Sportkommission wird durch die Fachstelle Sport[^1] geführt.
+<sup>2</sup> Das Sekretariat der Sportkommission wird durch das Sportamt geführt.[^1]
 
 ###### § 5
 
@@ -49,6 +49,6 @@ Der Sportkommission gehören je eine Vertreterin oder ein Vertreter der Bildungs
 
 <sup>2</sup> Auf den gleichen Zeitpunkt wird die Verordnung über Jugend + Sport vom 28. September 1994 aufgehoben.
 
-[^1]: Fassung gemäss RRB vom 20. September 2006 (OS 61, 354; ABl 2006, 1324). In Kraft seit 1. November 2006.
+[^1]: Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 493; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
 [^2]: OS 55, 504.
 [^3]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
