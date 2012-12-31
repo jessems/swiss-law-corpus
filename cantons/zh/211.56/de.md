@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.56"
 title: "Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119974/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/119977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21727"
 format: "pdf"
 ---
@@ -24,8 +24,7 @@ a. die Kantonspolizei bei Personen ausländischer Nationalität, denen
 am Flughafen Zürich die Einreise in die Schweiz nicht gestattet
 wird,
 b. das Migrationsamt in den übrigen Fällen.
-2 Die Kantonspolizei ist ausserhalb der Präsenzzeiten des Migrationsamts befugt, stellvertretend für dieses zu handeln. Das Migrationsamt bestätigt solche Anordnungen der Kantonspolizei am nächsten
-Arbeitstag oder ersetzt sie durch eigene Anordnungen.
+2 Die Kantonspolizei ist ausserhalb der Präsenzzeiten des Migrationsamts befugt, stellvertretend für dieses zu handeln. Das Migrationsamt bestätigt solche Anordnungen der Kantonspolizei am nächsten Arbeitstag oder ersetzt sie durch eigene Anordnungen.
 3 Die Polizeiorgane wirken beim Vollzug mit.
 § 2.6
 
@@ -42,7 +41,7 @@ AuG3.
 discher Nationalität wird eine von ihr bezeichnete Drittperson in der einer Vertrauensperson
 Schweiz über die Festnahme orientiert.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -72,7 +71,7 @@ Minderjährige
 
 § 8.5 Richtet sich ein Verfahren gegen Minderjährige und kann
 keine Person mit elterlicher Sorge oder eine anderweitige gesetzliche
-Vertretung umgehend erreicht werden, wird die Vormundschaftsbehörde benachrichtigt.
+Vertretung umgehend erreicht werden, wird die Kindes- und Erwachsenenschutzbehörde7 benachrichtigt.
 
 II. Ausländerrechtliche Haft4
 Haftanordnung
@@ -87,8 +86,8 @@ Haftüberprüfung
 § 10. 1 Die zuständige kantonale Behörde überweist die Haftanordnung samt Akten zur Überprüfung an die richterliche Behörde,
 sofern das AuG3 die Haftüberprüfung zwingend vorsieht.5
 2 Die Haftüberprüfung erfolgt bis spätestens 96 Stunden nach der
-polizeilichen Festnahme, der Ablösung einer vorangehenden strafrechtlichen durch eine ausländerrechtliche Haft oder dem Wechsel
-zwischen zwei verschiedenen ausländerrechtlichen Haftarten.
+polizeilichen Festnahme, der Ablösung einer vorangehenden strafrechtlichen durch eine ausländerrechtliche Haft oder dem Wechsel zwischen
+zwei verschiedenen ausländerrechtlichen Haftarten.
 
 2
 
@@ -127,8 +126,10 @@ In Kraft seit 1. Januar 2007.
 Kraft seit 1. Januar 2008.
 6 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 769; ABl 2010, 2429).
 In Kraft seit 1. Januar 2011.
+7 Fassung gemäss RRB vom 7. November 2012 (OS 67, 600; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
 2
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 3
