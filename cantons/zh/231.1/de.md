@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/127593/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/127605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ für die Beurkundung von eingetragenen Partnerschaften unentgeltlich
 mindestens ein Lokal zur Verfügung. Daneben kann sie weitere Lokale
 festlegen und deren Benützung gegen Entgelt vorsehen.
 
-1. 1. 11 - 71
+1. 1. 15 - 87
 
 1
 
@@ -126,7 +126,7 @@ Aufsichtsbehörde übertragenen und folgende weitere Aufgaben zu:
 a. Inspektion der Zivilstandsämter,
 b. fachliche Unterstützung der Zivilstandsämter,
 c. Benutzerverwaltung für Infostar und Vergabe der Benutzerrechte,
-1. 1. 11 - 71
+1. 1. 15 - 87
 
 3
 
@@ -207,7 +207,7 @@ meindeamt zur Prüfung zu unterbreiten.
 2 Das Gemeindeamt kann von der Vorlegungspflicht ganz oder teilweise befreien.
 § 17.11 1 Wer ein ausgesetztes Kind unbekannter oder unsicherer Findelkinder
 Herkunft findet, macht der Polizei des Fundortes sofort Anzeige.
-2 Diese benachrichtigt umgehend das Zivilstandsamt und den Gemeinderat des Fundortes und Letzterer die Vormundschaftsbehörde.
+2 Diese benachrichtigt umgehend das Zivilstandsamt und den Gemeinderat des Fundortes und Letzterer die Kindes- und Erwachsenenschutzbehörde14.
 3 Der Gemeinderat gibt dem Kind Familien- und Vorname, bestimmt
 dessen Geburtstermin und erteilt ihm das Gemeindebürgerrecht.
 4 Der Beschluss des Gemeinderates ist dem Zivilstandsamt des
@@ -219,10 +219,10 @@ verstorben sind (Bestattungsamt).
 unterschriebene Meldung unverzüglich und im Original dem zuständigen Zivilstandsamt zu.10
 § 19. 1 Für die Todesbescheinigung verwendet die Ärztin oder der Todesbescheinigung
 Arzt das entsprechende Formular.
-2 Das Zivilstandsamt übermittelt dem Bestattungsamt der letzen
+2 Das Zivilstandsamt übermittelt dem Bestattungsamt der letzten
 Wohnsitzgemeinde der oder des Verstorbenen eine Kopie der Todesbescheinigung, wenn die Person in einem Spital oder in einem Pflegeheim starb oder wenn es sich um einen Fall von § 20 handelt.
 
-1. 1. 11 - 71
+1. 1. 15 - 87
 
 5
 
@@ -267,15 +267,17 @@ alle lebenden Personen abzuschliessen.11
 3 In erster Priorität werden Personendaten aufgrund eines zivilstandsamtlichen Ereignisses oder aufgrund eines Rückerfassungsauftrages aus einem anderen Zivilstandskreis in das neue System übertragen.
 4 Die Zivilstandsämter erstatten jährlich Bericht an das Gemeindeamt über den Stand der Rückerfassung in ihrem Zivilstandskreis.11
 
+Inkrafttreten
+
+§ 24. 1 Diese Verordnung tritt nach Genehmigung5 durch den
+Bund auf den 1. Januar 2005 in Kraft.
+2 § 15 tritt mit Art. 22 und 43 Abs. 1–3 ZStV4 in Kraft.
+
 6
 
 Kantonale Zivilstandsverordnung (ZVO)
 
 231.1
-
-§ 24. 1 Diese Verordnung tritt nach Genehmigung5 durch den Inkrafttreten
-Bund auf den 1. Januar 2005 in Kraft.
-2 § 15 tritt mit Art. 22 und 43 Abs. 1–3 ZStV4 in Kraft.
 
 Übergangsbestimmung zur Änderung vom 24. November 2010
 (OS 65, 1008)
@@ -310,9 +312,13 @@ In Kraft seit 1. Januar 2011.
 2666). In Kraft seit 1. Januar 2011.
 13 Fassung gemäss RRB vom 7. Dezember 2010 (OS 65, 1014; ABl 2010, 2965).
 In Kraft seit 1. Januar 2011.
+14 Fassung gemäss RRB vom 7. November 2012 (OS 67, 601; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
+15 Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+16 Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
 2
 
-1. 1. 11 - 71
+1. 1. 15 - 87
 
 7
 
@@ -340,12 +346,11 @@ Knonau, Maschwanden, Mettmenstetten,
 Obfelden, Ottenbach, Rifferswil, Stallikon
 und Wettswil a. A.
 
-Bauma
+Bauma16
 
 Bauma
 
-Bäretswil, Bauma, Fischenthal,
-Sternenberg und Wila
+Bäretswil, Bauma, Fischenthal und Wila
 
 Bezirk
 Andelfingen
@@ -498,16 +503,15 @@ Wetzikon
 Gossau, Grüningen, Hinwil, Seegräben
 und Wetzikon
 
-Winterthur
+Winterthur15
 
 Winterthur
 
-Altikon, Bertschikon, Brütten, Dägerlen,
-Dättlikon, Dinhard, Elgg, Ellikon an der
-Thur, Elsau, Hagenbuch, Hettlingen,
-Hofstetten, Neftenbach, Pfungen,
-Rickenbach, Schlatt, Seuzach, Turbenthal,
-Wiesendangen, Winterthur und Zell
+Altikon, Brütten, Dägerlen, Dättlikon,
+Dinhard, Elgg, Ellikon an der Thur, Elsau,
+Hagenbuch, Hettlingen, Hofstetten,
+Neftenbach, Pfungen, Rickenbach,
+Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell
 
 Zollikon
 
@@ -521,6 +525,6 @@ Zürich
 
 Zürich
 
-1. 1. 11 - 71
+1. 1. 15 - 87
 
 9
