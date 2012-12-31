@@ -1,46 +1,51 @@
 ---
 jurisdiction: "ZG"
 number: "161.811"
-title: "Kantonsratsbeschluss betreffend Festsetzung der Zahl der hauptamtlichen Mitglieder im Obergericht für den Rest der Amtsperiode 2007 – 2012"
+title: "Kantonsratsbeschluss betreffend Festsetzung der Zahl der Voll-, Teil und Nebenämter im Obergericht für die Amtsperiode 2013–2018"
 lang: "de"
-version: "2010-05-06"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.811/versions/2788/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.811/versions/2790/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20009"
 format: "lexwork"
 ---
 
 161.811
 
-Kantonsratsbeschluss betreffend Festsetzung der Zahl der hauptamtlichen Mitglieder im Obergericht für den Rest der Amtsperiode 2007 – 2012
+Kantonsratsbeschluss betreffend Festsetzung der Zahl der Voll-, Teil- und Nebenämter im Obergericht für die Amtsperiode 2013–2018
 
-Vom 6. Mai 2010 (Stand 6. Mai 2010)
+Vom 26. Januar 2012 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. l Ziff. 2 der Kantonsverfassung[^1],
+gestützt auf § 41 Bst. l Ziff. 2 der Kantonsverfassung[^1] und § 14 Abs. 3 des Gerichtsorganisationsgesetzes[^2],
 
 beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Die Zahl der hauptamtlichen Mitglieder im Obergericht wird für den Rest der Amtsperiode 2007 – 2012 auf fünf festgesetzt.
+<sup>1</sup> Die Zahl der vollamtlichen Mitglieder im Obergericht wird für die Amtsperiode 2013 – 2018 auf fünf festgesetzt.
 
 ###### § 2
 
+<sup>1</sup> Die Zahl der nebenamtlichen Mitglieder im Obergericht wird für die Amtsperiode 2013 – 2018 auf zwei festgesetzt.
+
+###### § 3
+
 <sup>1</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht.
 
-GS 30, 481
+GS 31, 401
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 06.05.2010 | 06.05.2010 | Erlass | Erstfassung | GS 30, 481 |
+| 26.01.2012 | 01.01.2013 | Erlass | Erstfassung | GS 31, 401 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 06.05.2010 | 06.05.2010 | Erstfassung | GS 30, 481 |
+| Erlass | 26.01.2012 | 01.01.2013 | Erstfassung | GS 31, 401 |
 
 [^1]: BGS 111.1
+[^2]: BGS 161.1
