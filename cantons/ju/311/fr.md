@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "311"
 title: "Loi sur l’introduction du Code pénal suisse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45320/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/45322/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8450"
 format: "pdf"
 ---
@@ -267,13 +267,15 @@ Le Service de la santé reçoit l'annonce prévue à l'article 119, alinéa 5,
 du Code pénal suisse2). Il détermine le contenu de l'annonce dans le
 respect de l'anonymat de la femme concernée et du secret médical.
 
-Autorités d'aide
-sociale et de
-tutelle
+Autorités de
+l'action sociale et
+de la protection
+de l'enfant et de
+l'adulte
 
-Art. 255) Les autorités cantonales (notamment : le Service de l'aide
-sociale) et communales chargées de l'aide sociale, qui fournissent des
-secours à l'intéressé, ainsi que les autorités de tutelle, ont qualité pour
+Art. 255)15) Les autorités chargées de l'action sociale (notamment : le
+Service de l'action sociale), qui fournissent des secours à l'intéressé,
+ainsi que l'autorité de protection de l'enfant et de l'adulte, ont qualité pour
 porter plainte en cas de violation d'une obligation d'entretien (art. 217
 CP).
 Art. 26 à 26b13)
@@ -365,6 +367,10 @@ pénale suisse du 16 juin 2010 (RSJU 321.1), en vigueur depuis le 1er janvier 20
 Nouvelle teneur selon l'article 58, alinéa 2, de la loi d'introduction du Code de
 procédure pénale suisse du 16 juin 2010 (RSJU 321.1), en vigueur depuis le
 1er janvier 2011
+15)
+Nouvelle teneur selon le ch. XIl de la loi du 23 mai 2012 portant modification des
+actes législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la
+protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 2)
 
 6
