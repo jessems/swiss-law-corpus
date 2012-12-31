@@ -4,8 +4,8 @@ sr: "414.205.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/147"
 title: "Direttive della Conferenza universitaria svizzera del 7 dicembre 2006 per la garanzia della qualità nelle scuole universitarie svizzere (Direttive per la garanzia della qualità)"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/147/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-147-20070101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/147/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-147-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ scuole universitarie svizzere
 414.205.2
 
 (Direttive per la garanzia della qualità)
-del 7 dicembre 2006 (Stato 1° gennaio 2007)
+del 7 dicembre 2006 (Stato 1° gennaio 2013)
 
 Preambolo
 La Conferenza universitaria svizzera (CUS),
@@ -145,9 +145,11 @@ Art. 4
 Verifica periodica secondo l’articolo 6 delle direttive sulla procedura
 di riconoscimento del diritto ai sussidi giusta la LAU
 
-Su mandato della Segreteria di Stato per l’educazione e la ricerca (SER), l’OAQ
-verifica periodicamente, nel quadro di procedure istituzionali, se le scuole universitarie soddisfano gli standard. Nell’ambito di queste procedure vengono verificati
-anche alcuni esempi di applicazione a livello di cicli di studio per garantire il raggiungimento degli obiettivi delle presenti direttive.
+Su mandato della Segreteria di Stato per la formazione, la ricerca e l’innovazione
+(SEFRI)3, l’OAQ verifica periodicamente, nel quadro di procedure istituzionali, se
+le scuole universitarie soddisfano gli standard. Nell’ambito di queste procedure
+vengono verificati anche alcuni esempi di applicazione a livello di cicli di studio per
+garantire il raggiungimento degli obiettivi delle presenti direttive.
 Art. 5
 
 Raccomandazioni dell’OAQ per l’attuazione e l’applicazione
@@ -163,16 +165,23 @@ Art. 6
 Pubblicazione dei rapporti sui controlli della qualità
 
 L’OAQ inoltra alle istituzioni coinvolte nei controlli della qualità, segnatamente la
-scuola universitaria, il Cantone di competenza, la SER e la CUS, il rapporto degli
-esperti ed il suo rapporto finale. L’OAQ pubblica i propri rapporti finali d’intesa con
-la CUS.
+scuola universitaria, il Cantone di competenza, la SEFRI e la CUS, il rapporto degli
+
+3
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 3
 
 414.205.2
-Art. 7
 
 Scuola universitaria
+
+esperti ed il suo rapporto finale. L’OAQ pubblica i propri rapporti finali d’intesa con
+la CUS.
+Art. 7
 
 Entrata in vigore
 
