@@ -3,14 +3,15 @@ jurisdiction: "NW"
 number: "613.11"
 title: "Vollziehungsverordnung zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/65216/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/65218/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12618"
 format: "pdf"
 ---
 
-613.11 Vollziehungsverordnung zum Gesetz über den Feuerschutz
-(Feuerschutzverordnung)
+613.11 Vollziehungsverordnung zum Gesetz über den Feuerschutz (Feuerschutzverordnung, FSV)
+25
+
 vom 14. Oktober 1978 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 61 des Gesetzes vom 29. April 1973 über den
@@ -23,14 +24,12 @@ ORGANISATION
 A.
 
 Politische Gemeinde
+Zusammenarbeit von Gemeinden 25
 
 § 1
 
-Zusammenarbeit von Gemeinden
-
 Wenn mehrere Gemeinden bestimmte Aufgaben des Feuerschutzgesetzes 2 , wie die Ölwehr usw., gemeinsam erfüllen,
-haben sie entsprechende Vereinbarungen abzuschliessen, die der Genehmigung durch die zuständige Direktion 15
-bedürfen.
+haben sie entsprechende Vereinbarungen abzuschliessen, die der Genehmigung des Regierungsrates bedürfen.
 § 2
 
 Gemeinderat
@@ -40,9 +39,9 @@ Gemeindefeuerwehr.
 2 Er legt den Aktivbürgern ein Reglement über die Organisation und das Verfahren des öffentlichen Feuerschutzes in
 der Gemeinde zur Beschlussfassung vor, das zu seiner Gültigkeit der Genehmigung durch den Regierungsrat bedarf.
 3 Der Gemeinderat wählt auf die verfassungsmässige Amtsdauer nebst den im Feuerschutzgesetz 2 bezeichneten
-
 Feuerschutzorganen den Präsidenten und Sekretär der Feuerschutzkommission sowie den Feuerwehrkommandanten
 und dessen Stellvertreter.
+
 § 3
 
 Feuerschutzkommission
@@ -91,11 +90,9 @@ a)
 
 Organisation und Ausrüstung der Feuerwehr sowie Beseitigung allfälliger Mängel der Bereitschaft;
 
-b)
+b) 25
 
-Festsetzung der Entschädigungen, soweit diese nicht in dieser Verordnung beziehungsweise im
-Feuerschutzreglement der Gemeinde festgelegt sind oder durch den Regierungsrat oder die Kantonale
-Sachversicherung festgelegt werden;
+…
 
 c)
 
@@ -220,8 +217,8 @@ dergleichen dürfen nicht überbrückt werden;
 12.
 
 elektrische Verbrauchsapparate aller Art dürfen nicht so aufgestellt werden, dass eine Entzündungsgefahr für
-Gebäudeteile und andere Gegenstände besteht.
 
+Gebäudeteile und andere Gegenstände besteht.
 § 8
 
 Feuern im Freien und Feuerwerk 17
@@ -291,9 +288,10 @@ Turnhallen, Warenhäuser und Zeughäuser.
 Bewilligungsgesuche 17
 
 1 Die Bewilligungsgesuche in Feuerschutzangelegenheiten sind gemäss der Baugesetzgebung 6 mit den
-erforderlichen Beilagen beim Gemeinderat einzureichen.
 
-2 Die Bewilligungsgesuche gemäss Art. 15 Abs. 1 Ziff. 3-5 des Feuerschutzgesetzes 2 sind beim Amt für Feuerschutz
+erforderlichen Beilagen beim Gemeinderat einzureichen.
+2 Die Bewilligungsgesuche gemäss Art. 15 Abs. 1 Ziff. 3–5 des Feuerschutzgesetzes 2 sind beim Amt für Feuerschutz
+
 einzureichen, wenn nicht gleichzeitig eine Baubewilligung durch die Gemeinde zu erteilen ist.
 
 § 16a
@@ -308,6 +306,7 @@ Bewilligungsverfahren 17
 1. Gemeinde
 
 1 Bei Bewilligungen gemäss Art. 15 Abs. 1 Ziff. 1 und 2 des Feuerschutzgesetzes 2 prüft das Amt für Feuerschutz die
+
 Gesuchsunterlagen und beantragt in seiner Begutachtung dem Gemeinderat die vorzukehrenden Massnahmen.
 2 Der Gemeinderat hat die Bedingungen und Auflagen, die vom Amt für Feuerschutz beantragt werden, in die
 Baubewilligung aufzunehmen.
@@ -370,13 +369,12 @@ Zertifikationsnachweise 17
 Waren, technischen Einrichtungen, Apparaten oder Geräten, für die kein Nachweis vorliegt und über deren
 brandschutztechnische Beschaffenheit Unklarheit besteht, durch eine Prüfung oder ein Gutachten einer anerkannten
 Prüfstelle und die Zertifizierung durch eine akkreditierte Zertifizierungsstelle nachgewiesen wird.
-
 2 Dabei stützt sich das Amt für Feuerschutz auf das jährlich neu erscheinende Schweizerische Brandschutzregister der
 Vereinigung Kantonaler Feuerversicherungen.
 
 § 24
 
-... 22
+… 22
 
 § 25
 
@@ -384,7 +382,6 @@ Brandschutznormen und –richtlinien 22
 1. Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse (IVTH) 23
 
 1 Bei Bauten und Anlagen gelten die vom Interkantonalen Organ Technische Handelshemmnisse gestützt auf Art. 6
-
 IVTH 23 als verbindlich erklärten Brandschutznormen und Brandschutzrichtlinien.
 2 Die Brandschutznormen und die Brandschutzrichtlinien können zum Selbstkostenpreis beim Amt für Feuerschutz
 bezogen werden.
@@ -438,11 +435,11 @@ Dokumentation Nr. 81.
 2 Die vorstehenden Vorschriften können gegen Verrechnung der Selbstkosten beim Amt für Feuerschutz bezogen
 werden.
 
-§ 27 - 64
+§ 27 –64
 D.
 § 65
 
-... 17
+… 17
 
 Feuerschau
 Aufgaben
@@ -480,16 +477,16 @@ Durchführung 17
 
 In Zusammenarbeit mit den Kaminfegern im Sinne von § 77 wird die Durchführung der Feuerschau der kantonalen
 Sachversicherung übertragen.
-
 § 67
 
 2. zeitlich
 
 In Gebäuden, die ausschliesslich Wohnzwecken dienen, ist die Feuerschau alle fünf Jahre durchzuführen.
+
 § 68 und 69
 § 70
 
-... 17
+… 17
 
 Mängelbehebung
 
@@ -524,7 +521,6 @@ haben oder einen gleichwertigen ausländischen Ausweis besitzen.
 Verantwortlichkeit
 
 1 Die Kaminfeger sind für die beruflichen Verrichtungen ihrer Gesellen und Lehrlinge nach den Bestimmungen des
-
 Obligationenrechts 8 verantwortlich.
 2 Darüber hinaus sind die Gesellen und Lehrlinge für ihre Verrichtungen auch persönlich verantwortlich.
 
@@ -572,17 +568,12 @@ Anlagen mit ganzjährigem Betrieb: dreimal
 
 bb)
 
-Anlagen mit reinem Winterbetrieb
-
-: zweimal
+Anlagen mit reinem Winterbetrieb: zweimal
 
 Anlagen mit gasförmigen Brennstoffen:
 ca)
 
 Gasheizkessel mit Gebläsebrenner: einmal
-
-d)
-2.
 
 cb)
 
@@ -591,6 +582,9 @@ Gasheizkessel mit atmosphärischem Brenner: einmal
 cc)
 
 Gasabzugsrohre und Gaskamine: einmal
+
+d)
+2.
 
 Bei Anlagen mit verschiedenen Brennstoffen sind die vorstehenden Kontrollfristen sinngemäss anwendbar;
 massgebend ist die Aufteilung der Betriebszeiten für die einzelnen Brennstoffe.
@@ -604,7 +598,7 @@ verfügt das Amt für Feuerschutz, welcher Reinigungsintervall einzuhalten ist. 
 
 § 76
 
-... 17
+… 17
 
 § 77
 
@@ -672,6 +666,7 @@ verlangen.
 Aufsicht
 
 1 Die Kaminfeger unterstehen der Aufsicht der zuständigen Direktion.
+
 2 Die Kontrolle der Kaminfegertätigkeit obliegt dem Amt für Feuerschutz; es kann der zuständigen Direktion
 Disziplinarmassnahmen beantragen.
 
@@ -709,7 +704,7 @@ Gebäude, die an besonders exponierten Lagen stehen;
 
 5. 22
 
-...
+…
 
 6.
 
@@ -764,7 +759,6 @@ Abnahmekontrolle zu melden.
 3. Mängelbehebung
 
 1 Bei der Abnahmekontrolle festgestellte Mängel sind vom Ersteller binnen einer angesetzten Frist zu beheben.
-
 2 Nach Ablauf dieser Frist führt das Amt für Feuerschutz eine Nachprüfung durch; sind die Mängel nicht behoben, lässt
 sie das Amt für Feuerschutz auf Kosten des Gebäudeeigentümers beheben.
 
@@ -776,14 +770,14 @@ Bei Anständen zwischen der Erstellerin oder dem Ersteller von Blitzschutzanlage
 entscheidet die zuständige Direktion.
 § 91
 
-... 22
+… 22
 
 § 92
 
 Periodische Prüfungen
 1. Fristen
 
-... 17
+… 17
 § 93
 
 2. Mängelbehebung
@@ -799,7 +793,7 @@ Gebäudeeigentümers beheben.
 3. Kosten
 
 Die periodischen Prüfungen von Blitzschutzanlagen gehen zulasten der kantonalen Sachversicherung.
-... 22
+… 22
 
 § 95
 III.
@@ -826,8 +820,8 @@ gewährleistet ist; solche Einsatzpläne bedürfen der Genehmigung durch das Feu
 
 Feuerwehrrechnung
 
-1 Für die Feuerwehrrechnung, die durch ein Mitglied der Feuerschutzkommission zu führen ist, gelten sinngemäss die
-Vorschriften der Gemeindegesetzgebung über den Gemeindehaushalt und das Rechnungswesen.
+1 Die Feuerwehrrechnung ist als Spezialfinanzierung gemäss Art. 49 des Gesetzes über den Finanzhaushalt der
+Gemeinden (Gemeindefinanzhaushaltgesetz, GemFHG) 26 zu führen. 25
 2 Vermag der Ertrag der Ersatzabgabe die Bedürfnisse der Feuerwehr nicht abzudecken, hat die Gemeinde das sich
 ergebende Defizit zulasten der Gemeinderechnung zu übernehmen; eine vorübergehende Verschuldung bei der
 Feuerwehrrechnung ist statthaft, wenn die Aussicht besteht, die Schulden binnen fünfzehn Jahren abzutragen.
@@ -854,9 +848,9 @@ gemäss Art. 50 des Feuerschutzgesetzes 2 deckt.
 Feuerschutzreglement der Gemeinde
 
 Die von den politischen Gemeinden zu erlassenden Reglemente über die Organisation und das Verfahren des
-
 öffentlichen Feuerschutzes (Feuerschutzreglemente) haben bezüglich der Feuerwehr insbesondere Bestimmungen zu
 enthalten über:
+
 1.
 
 die Organisation der Gemeindefeuerwehr;
@@ -929,10 +923,10 @@ Feuerwehrinspektorat. 21
 
 Stützpunktfeuerwehr
 
-§ 103a -103d
+§ 103a –103d
 4.
 
-... 20
+… 20
 
 Feuerwehrinspektorat, Feuerwehrinstruktoren
 
@@ -945,17 +939,15 @@ Das Feuerwehrinspektorat kann in Katastrophenfällen im Einvernehmen mit den zus
 die Oberleitung der Rettungs- und Löschmassnahmen übernehmen.
 § 105
 
-2. Grad
+2. Grad 25
 
-1 Dem Feuerwehrinspektor steht der Grad eines Feuerwehrmajors zu.
-2 Der Stellvertreter des Feuerwehrinspektors bekleidet den Grad eines Feuerwehrhauptmanns.
-
+Die Feuerwehrinspektorin oder der Feuerwehrinspektor steht im Grad eines Feuerwehroberstleutnants, die
+Stellvertretung im Grad eines Feuerwehrmajors.
 § 106
 
 3. Aufgaben
 
 1 Der Feuerwehrinspektor übt die Aufsicht über die Gemeinde- und Betriebsfeuerwehren aus.
-
 2 Es obliegen ihm insbesondere folgende Aufgaben:
 
 1.
@@ -1013,13 +1005,14 @@ anzuordnen.
 § 107
 
 Feuerwehrinstruktoren
-1. Ernennung
+1. Ernennung 25
 
-1 Der Regierungsrat ernennt auf Antrag des Feuerwehrinspektors die erforderliche Anzahl von Feuerwehrinstruktoren;
-er kann auch Beförderungen von Instruktoren vornehmen.
-2 Wahlfähig ist, wer einen Instruktorenkurs des Schweizerischen Feuerwehrverbandes mit Erfolg bestanden hat oder
-im Besitz eines gleichwertigen Fähigkeitsausweises ist.
+1 Der Regierungsrat ernennt auf Antrag der Feuerwehrinspektorin oder des Feuerwehrinspektors die erforderliche
+Anzahl von Feuerwehrinstruktorinnen und Feuerwehrinstruktoren; er kann auch Beförderungen von Instruktorinnen und
+Instruktoren vornehmen.
+2 Wahlfähig ist, wer einen Instruktorenkurs der Feuerwehr Koordination Schweiz 27 mit Erfolg bestanden hat oder im
 
+Besitz eines gleichwertigen Fähigkeitsausweises ist.
 § 108
 
 2. Aufgabe und Unterstellung
@@ -1051,138 +1044,36 @@ Feuerwehrpflicht
 § 111 und 112
 § 113
 
-... 21
+… 21
 
 Befreiung 21
 
 1 Gesuche um Befreiung vom Feuerwehrdienst sind schriftlich und begründet bei der Feuerwehrkommandantin oder
-
 dem Feuerwehrkommandanten einzureichen; sie beziehungsweise er begutachtet die Gesuche zuhanden der
 Feuerschutzkommission.
+
 2 Werden für die Befreiung gesundheitliche Gründe angeführt, bleibt die vertrauensärztliche Untersuchung vorbehalten.
 
 § 114
 
-Aushebung und Einteilung
+Aushebung 25
 
-1 Die Feuerschutzkommission führt innerhalb der ersten zwei Monate eines jeden Kalenderjahres eine Aushebung der
+1 Die Feuerschutzkommission führt innerhalb der letzten sechs Monate eines jeden Kalenderjahres eine Aushebung
+für diejenigen Personen durch, die im folgenden Jahr feuerwehrpflichtig werden.
+2 Sie werden durch die Feuerwehrkommandantin oder den Feuerwehrkommandanten schriftlich aufgeboten. Die
+Aushebung ist mindestens 20 Tage vor dem Aushebungstermin im Amtsblatt zu veröffentlichen.
+3 Wer an der Aushebung wegen Krankheit oder Unfall nicht teilnehmen kann, hat der Feuerwehrkommandantin oder
+dem Feuerwehrkommandanten ein ärztliches Zeugnis einzureichen.
 
-Feuerwehrpflichtigen durch. 21
-2 Die Aushebung ist mindestens acht Tage vorher im Amtsblatt bekanntzugeben, und den Stellungspflichtigen ist durch
-den Feuerwehrkommandanten ein schriftliches Aufgebot zuzustellen.
-3 Wer an der Aushebung wegen Krankheit oder Unfall nicht teilnehmen kann, hat ein ärztliches Zeugnis beizubringen.
+§ 115 –116
 
-§ 115
+… 25
 
-Dienstbüchlein
+§ 117 –118
 
-1 Für jeden Feuerwehrpflichtigen, der zur Feuerwehr eingeteilt wird, ist ein Dienstbüchlein zu führen.
-2 Im Dienstbüchlein sind sämtliche Dienstleistungen des betreffenden Feuerwehrpflichtigen einzutragen.
-
-§ 116
-
-Besoldung 14
-
-1 Dienstpflichtige des Kaders und der Mannschaft beziehen:
-
-1.
-
-je Pflichtprobe
-
-Fr.
-
-12.–
-
-2.
-
-je Zusatzprobe
-
-Fr.
-
-20.–
-
-3.
-
-für die ersten zwei Stunden eines Ernstfalleinsatzes
-
-Fr.
-
-30.–
-
-4.
-
-je Rekruteneinführungskurs
-
-Fr.
-
-100.–
-
-5.
-
-je übrige Kurse:
-a)
-
-ganzer Tag
-
-Fr.
-
-200.–
-
-b)
-
-halber Tag
-
-Fr.
-
-100.–
+… 21
 
 6.
-
-je Kaderrepetitionskurs
-
-Fr.
-
-100.–
-
-7.
-
-je Ruhetagspikett
-
-Fr.
-
-50.–
-
-8.
-
-je Pikettfahrt
-
-Fr.
-
-15.–
-
-2 Die Gemeinden sind befugt, in ihren Feuerwehrreglementen festzusetzen:
-
-1.
-
-allfällige Jahreshonorare für Kaderposten;
-
-2.
-
-die Entschädigung bei Ernstfalleinsätzen für die Zeit nach den ersten zwei Stunden;
-
-3.
-
-die Entschädigungen für Wartungs- und Instandstellungsarbeiten;
-
-4.
-
-die Entschädigungen an Feuerwehrleute, die bei privaten Anlässen (Theater, Grossanlässen usw.) zum Einsatz
-gelangen.
-
-§ 117 -118
-6.
-
-... 21
 
 Organisation
 
@@ -1266,11 +1157,12 @@ Abgelegene Gemeindegebiete und besondere Risiken
 1 Besonders abgelegene Gemeindegebiete und besondere Risiken sollen gegen angemessene Entschädigung einer
 andern Gemeindefeuerwehr zugeteilt werden, wenn damit ein rascherer und wirkungsvollerer Feuerwehreinsatz
 gewährleistet ist.
+
 2 Die Zuteilung wird auf Antrag der Feuerschutzkommission durch die Gemeinderäte der beteiligten Gemeinden
 vereinbart; die Vereinbarung bedarf der Genehmigung durch die zuständige Direktion.
 3 Können sich die Gemeinden über die Zuteilung oder die damit verbundene Vereinbarung nicht einigen, entscheidet
-der Regierungsrat. 21
 
+der Regierungsrat. 21
 § 123
 
 Gliederung
@@ -1310,14 +1202,11 @@ Feuerwehroberleutnant
 
 Feuerwehrleutnant
 
-Zugführer,
-je nach Dienstalter:
+Zugführer, je nach Dienstalter:
 
-Feuerwehroberleutnant
-oder -leutnant
+Feuerwehroberleutnant oder leutnant
 
-Feuerwehroberleutnant oder –
-leutnant
+Feuerwehroberleutnant oder leutnant
 
 2 Die Dienstgrade werden nicht auf eine bestimmte Amtsdauer verliehen.
 
@@ -1419,11 +1308,12 @@ Kurskosten.
 
 § 136
 
-Repetitionskurse
+Weiterbildungskurse
 1. für das Feuerwehrkader
 
-1 Für die Kader der Gemeinde- und Betriebsfeuerwehren sind jährlich regionale Repetitionskurse von mindestens
-einem halben Tag Dauer durchzuführen; die Kurse finden in der Regel vor den Frühjahrsübungen statt.
+1 Für das Feuerwehrkader sind jährlich regionale Weiterbildungskurse von mindestens einem halben Tag Dauer
+
+durchzuführen; die Kurse finden in der Regel vor den Frühjahrsübungen statt. 25
 2 Der Besuch dieser Kurse ist für die aufgebotenen Kader obligatorisch.
 
 § 137
@@ -1434,11 +1324,12 @@ Das Feuerwehrinspektorat kann im Einvernehmen mit dem Feuerwehrkommandanten für
 Atemschutz, Elektriker, Verkehr, Sanität usw. Repetitionskurse durchführen.
 § 138
 
-3. Kosten
+3. Entschädigung
 
-1 Bei Repetitionskursen gehen die Kosten für Besoldung und Reiseentschädigung zulasten der Gemeinden
-beziehungsweise Betriebe.
-2 Die Kosten für die Verpflegung sowie die Besoldung des Instruktionsspersonals gehen zulasten der kantonalen
+1 Bei Weiterbildungskursen geht die Entschädigung für Sold und Reisespesen zulasten der Gemeinden
+
+beziehungsweise Betriebe. 25
+2 Die Kosten für die Verpflegung sowie die Besoldung des Instruktionspersonals gehen zulasten der kantonalen
 Sachversicherung.
 
 § 139
@@ -1463,23 +1354,23 @@ Ausrüstung
 
 § 141
 
-Persönliche Ausrüstung
+Persönliche Ausrüstung 25
 
-1 Die Feuerwehrleute sind mit einer persönlichen Ausrüstung zu versehen, die sie vor Schädigungen möglichst schützt.
-2 Die persönliche Ausrüstung ist zu Hause aufzubewahren und jederzeit griffbereit zu halten.
-3 Nach dem Austritt aus der Feuerwehr ist die persönliche Ausrüstung zurückzugeben.
-4 Das Tragen der persönlichen Ausrüstung oder von Teilen derselben ist nur bei Übungen, Kursen und
-Ernstfalleinsätzen gestattet; der Feuerwehrkommandant kann Ausnahmebewilligungen erteilen.
+1 Die Feuerwehrleute sind mit einer persönlichen Schutzausrüstung zu versehen.
+2 Nach dem Austritt aus der Feuerwehr ist die persönliche Ausrüstung zurückzugeben.
+3 Das Tragen der persönlichen Ausrüstung oder von Teilen derselben ist nur bei Übungen, Kursen und
+Ernstfalleinsätzen gestattet; die Feuerwehrkommandantin oder der Feuerwehrkommandant kann Ausnahmen bewilligen.
 
 § 142
 
 Korpsmaterial
 
-1 Die Feuerwehren sind den örtlichen Verhältnissen und Gegebenheiten entsprechend nach den Richtlinien und
-Normen des Schweizerischen Feuerwehrverbandes mit Material auszurüsten.
+1 Die Feuerwehren sind den örtlichen Verhältnissen und Gegebenheiten entsprechend den Richtlinien und Normen der
+Feuerwehr Koordination Schweiz 27 mit Material auszurüsten. 25
 2 Das Material ist nach Übungen und Ernstfalleinsätzen unverzüglich wieder instandzustellen.
-3 Die Benützung von Feuerwehrmaterial zu andern als Feuerwehrzwecken und dessen Entnahme aus den Magazinen
-und Depots ist ohne Bewilligung des Feuerwehrkommandanten untersagt.
+3 Die Benützung von Feuerwehrmaterial zu anderer Verwendung als zu Feuerwehrzwecken sowie dessen Entnahme
+aus Magazinen und Depots ist nur mit Bewilligung der Feuerwehrkommandantin oder des Feuerwehrkommandanten
+gestattet. 25
 4 Für die Verwendung von Zivilschutzmaterial gilt die Gesetzgebung über den Zivilschutz.
 
 § 143
@@ -1493,10 +1384,10 @@ die Löschbereitschaft in der Region wesentlich verbessern, können sich mehrere
 einigen können. 21
 § 144
 
-Gemeinsamer Einkauf
+Gemeinsame Beschaffung 25
 
-Die zuständige Direktion kann den gemeinsamen Einkauf von Feuerwehrmaterial vorschreiben und veranlassen wenn
-sich daraus wesentliche betriebliche, technische oder finanzielle Vorteile ergeben.
+Das Feuerwehrinspektorat ordnet die gemeinsame Beschaffung von Feuerwehrmaterial an, sofern sich daraus
+wesentliche betriebliche, technische oder finanzielle Vorteile ergeben.
 § 145
 
 Transport von Feuerwehrmaterial und Mannschaft
@@ -1522,7 +1413,7 @@ zugänglich sein.
 Materialdepots
 
 Das Feuerwehrmaterial von Löschgruppen ist, wenn keine Magazinräume zur Verfügung stehen, in zweckmässigen
-Kästen unterzubringen, die an gut sichtbarer und geschützter Stelle zu plazieren sind.
+Kästen unterzubringen, die an gut sichtbarer und geschützter Stelle zu platzieren sind.
 9.
 
 Alarm
@@ -1596,6 +1487,7 @@ Nachbarhilfe
 1 Vermag in Ernstfällen die örtliche Feuerwehr voraussichtlich allein nicht zu genügen, hat der
 Schadenplatzkommandant rechtzeitig weitere Feuerwehren beizuziehen.
 2 Jede Gemeinde- und Betriebsfeuerwehr hat bei Wehrdiensten auf Verlangen unverzüglich und unentgeltlich Hilfe zu
+
 leisten.
 3 Die zu Hilfe eilenden Feuerwehren unterstellen sich dem Schadenplatzkommandanten.
 4 Feuerwehren, die im Grenzgebiet einer Nachbargemeinde Schadenfeuer oder schädigende Naturereignisse
@@ -1614,10 +1506,10 @@ Schadenplatz liegt; ein Anspruch auf Rückerstattung der Besoldung sowie der Sel
 die auswärtige Feuerwehr für besondere Leistungen beansprucht wird.
 § 156
 
-Einsatzregeln
+Einsatzregeln 25
 
-Der Einsatz der Feuerwehr auf dem Schadenplatz hat sich nach den Ausbildungsvorschriften des Schweizerischen
-Feuerwehrverbandes zu richten.
+Der Einsatz der Feuerwehr auf dem Schadenplatz hat sich nach den Ausbildungsvorschriften der Feuerwehr
+Koordination Schweiz 27 zu richten.
 § 157
 
 Sorgfaltspflicht
@@ -1625,8 +1517,8 @@ Sorgfaltspflicht
 1 Die Feuerwehr hat darauf zu achten, dass keine unnötigen Schäden an Gebäuden und anderen Sachen durch
 Löschmittel, Niederreissen von Gebäudeteilen und unsachgemässer Behandlung beim Ausräumen entstehen.
 2 Zur Vermeidung, Verminderung und Behebung von Wasserschäden hat die Feuerwehr geeignete Massnahmen zu
-
 treffen.
+
 § 158
 
 Aufräumungsarbeiten
@@ -1673,6 +1565,7 @@ Wiederherstellung der Einsatzbereitschaft
 
 Der Kommandant hat nach jedem Ernstfalleinsatz für die möglichst rasche Wiederherstellung der Einsatzbereitschaft
 und erforderlichenfalls für die Wiederbeschaffung der verbrauchten Löschmittel zu sorgen.
+
 11.
 
 Verschiedene Vorschriften
@@ -1790,9 +1683,9 @@ andere der Löschwasserversorgung dienende Einrichtungen.
 3 Die Hydranten und andere Wasserbezugsorte müssen jederzeit leicht zugänglich sein und sind auch im Winter stets
 betriebsbereit zu halten.
 4 Gemeinden, die nicht Träger der Löschwasserversorgung sind, haben mit den Eigentümern von Löschanlagen
-
 Vereinbarungen über deren Wartung und den Unterhalt sowie über die Kostentragung abzuschliessen, sofern diese
 Punkte nicht im Feuerschutzreglement der Gemeinde geordnet sind.
+
 § 173
 
 Beiträge an Löscheinrichtungen
@@ -1833,7 +1726,7 @@ RECHTSMITTEL
 § 177 und 178
 V.
 
-... 21
+… 21
 
 STRAFBESTIMMUNGEN
 
@@ -1844,6 +1737,7 @@ STRAFBESTIMMUNGEN
 1 Widerhandlungen gegen Vorschriften dieser Verordnung und der sich darauf stützenden Feuerschutzreglemente der
 
 Gemeinden beziehungsweise Betriebe werden mit Busse 24 bestraft.
+
 2 In leichten Fällen kann eine Verwarnung ausgesprochen werden.
 
 § 180
@@ -1899,6 +1793,7 @@ Rechtskraft
 
 1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
 2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 11 auf den 1. Januar 1979 in Kraft und ist in die
+
 Gesetzessammlung aufzunehmen.
 3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
 
@@ -1962,7 +1857,7 @@ NG 151.1 (heute aufgehoben)
 
 12
 
-Der Begriff «Brandversicherunsanstalt» ist durch den Begriff «Sachversicherung» ersetzt; Fassung gemäss
+Der Begriff «Brandversicherungsanstalt» ist durch den Begriff «Sachversicherung» ersetzt; Fassung gemäss
 Landsgemeindebeschluss vom 27. April 1986, A 1986, 701; in Kraft seit 1. Januar 1987
 
 13
@@ -2013,3 +1908,15 @@ NG 861.1
 24
 
 Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+
+25
+
+Fassung gemäss Landratsbeschluss vom 28. März 2012, A 2012, 529, 996; in Kraft seit 1. Januar 2013
+
+26
+
+NG 171.2
+
+27
+
+www.feukos.ch
