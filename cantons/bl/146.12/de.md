@@ -1,245 +1,450 @@
 ---
 jurisdiction: "BL"
 number: "146.12"
-title: "Dienstordnung des Generalsekretariates der Bildungs-, Kultur- und Sportdirektion"
+title: "Dienstordnung des Generalsekretariates der Bildungs-, Kultur und Sportdirektion BL"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/12399/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/12405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3102"
 format: "pdf"
 ---
 
-146.12
-
 1
+
+146.12
 
 Dienstordnung
-des Generalsekretariates der Bildungs-, Kultur- und
-Sportdirektion
+des Generalsekretariates der Bildungs-, Kultur und
+Sportdirektion BL
+Vom 15. Januar 2013 (Stand 1. Januar 2013)
 
-2
-
-146.12
-
-b.
-c.
-
-die Leitung der Ressourcen der Direktion;
-die Übernahme von Verhandlungsführungen im Auftrag der Vorsteherin oder
-des Vorstehers und die Mitarbeit in Projektgruppen;
-die Entscheidung über Kostengutsprachen in Fragen Interkantonaler Schulabkommen.
-
-d.
-
-Vom 9. September 2003
-
-GS 34.1184
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Gesetzes
-vom 6. Juni 1983 1 über die Organisation des Regierungsrates und der kantonalen
-Verwaltung (Verwaltungsorganisationsgesetz) und § 6 des Dekrets vom 6. Juni
-1983 2 zum Verwaltungsorganisationsgesetz, beschliesst:
-§1
-Generalsekretariat
-1
-Das Generalsekretariat untersteht der Vorsteherin oder dem Vorsteher der
-Bildungs-, Kultur- und Sportdirektion (kurz: Direktion).
-2
-Es wird von der Leitung des Generalsekretariates geführt. Ihr steht eine Stellvertretung zur Seite.
-§2
-Leitung des Generalsekretariates
-Zu den Aufgaben der Leitung des Generalsekretariates gehören insbesondere:
-a. die Unterstützung der Vorsteherin oder des Vorstehers in der Direktionsleitung;
-b. die Leitung der Fachbereiche der Direktion;
-c. die Verantwortung für die Berichte und Stellungnahmen der Direktion;
-d. die Übernahme von Verhandlungsführungen im Auftrag der Vorsteherin oder
-des Vorstehers und die Mitarbeit in Projektgruppen;
-e. die Koordination des Kommunikations- und Informationsauftrages in Zusammenarbeit mit den Dienststellen.
-§3
-Stellvertretung der Leitung des Generalsekretariates
-Zu den Aufgaben der Stellvertretung der Leitung des Generalsekretariates
-gehören insbesondere:
-a. die Unterstützung der Vorsteherin oder des Vorstehers in der Direktionsleitung;
-1
-2
-
-GS 28.436, SGS 140
-GS 28.448, SGS 140.1
-
-79 - 1.9.2007
-
-§4
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 8 des Gesetzes vom 6. Juni 19831) über die Organisation des Regierungsrates und der
+kantonalen Verwaltung (Verwaltungsorganisationsgesetz) und § 6 des Dekrets
+vom 6. Juni 19832) zum Verwaltungsorganisationsgesetz, beschliesst:
+§ 1
 Aufgaben
-Das Generalsekretariat hat insbesondere folgende Aufgaben:
-a. es ist Stabsstelle der Vorsteherin oder des Vorstehers und berät sie oder ihn;
-b. es ist Koordinations- und Kontrollstelle der Direktion;
-c. es hat die Federführung bei allen der Direktion zugewiesenen oder in ihren
-Vollzugsbereich fallenden Geschäfte, soweit sie nicht bei den Dienststellen
-der Direktion ist.
-§5
-Organisation
-Das Generalsekretariat gliedert sich in folgende Stabsstellen:
-a. Fachbereiche
-1. Rechtsabteilung,
-2. Bildung,
-3. Hochschulen,
-4. ...1
-5. Kommunikation und Information,
-6. Dem Generalsekretariat angegeliedert ist das Projekt Bildungsgesetzgebung.
-b. Ressourcen
-1. Controlling,
-2. Direktionsinformatik,
-3. Lehrlingsausbildung,
-4. Personaldienst,
-5. Rechnungswesen,
-6. Verwaltung des Schlosses Ebenrain und des Landsitzes Castelen.
-§6
-Rechtsabteilung
-Diese Stabsstelle ist insbesondere betraut mit den Gesetzgebungsarbeiten der
-Direktion, der Entscheid- und Beschwerdeinstruktion der Direktion und des
-Regierungsrates und der Beratung der Direktionsangehörigen sowie der Schulund Gemeindebehörden.
 1
+Das Generalsekretariat der Bildungs-, Kultur- und Sportdirektion (BKSD) hat
+folgende Aufgaben:
+a.
+Stabstelle und Beratungsorgan der Direktionsvorsteherin oder des Direktionsvorstehers;
+b.
+Planungs-, Koordinations-, Qualitätssicherungs- und Prozesscontrollingstelle der Direktion;
+c.
+Fachbegleitung der Dienststellen;
+d.
+federführende Instanz bei allen der Direktion zugewiesenen oder in deren
+Vollzugsbereich fallenden Geschäften, soweit die Federführung nicht einer anderen Dienststelle übertragen wird.
+2
+Das Generalsekretariat ist in Zusammenarbeit mit den Dienststellen für eine
+Gesamtsicht in den Geschäftsbereichen der BKSD und in direktionsübergreifenden Geschäfte besorgt.
+§ 2
+Gliederung
+1
+Das Generalsekretariat untersteht der Generalsekretärin oder dem Generalsekretär und umfasst folgende Stäbe:
+a.
+Controlling und Ressourcenplanung
+b.
+Zentrales Rechnungswesen
+c.
+Informatik
+d.
+Personal
+e.
+Recht
+f.
+Bildung
+g.
+Hochschulen
+1) GS 28.436, SGS 140
+2) GS 28.448, SGS 140.1
 
-Aufgehoben am 29. Mai 2007 (GS 36.126), mit Wirkung ab 1. August 2007.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0006
+
+146.12
+
+2
+2
+
+Es verfügt über Assistenzen und Dienste.
+
+§ 3
+Führung Generalsekretariat
+1
+Die Generalsekretärin oder der Generalsekretär führt das Generalsekretariat
+und ist für die operative Umsetzung der Planungsziele des Generalsekretariats
+sowie die Koordinations- und Qualitätssicherungsaufgaben der Direktion gesamtverantwortlich.
+2
+Zur Koordination der Aufgaben des Generalsekretariats und zum Informationsaustausch finden unter der Leitung der Generalsekretärin oder des Generalsekretärs in der Regel wöchentlich Konferenzen und bei Bedarf Klausuren
+der Stäbe statt.
+3
+Die Konferenzen dienen insbesondere der Aufgabenkoordination im Generalsekretariat, dem Austausch geschäftsrelevanter Informationen, der Meinungsbildung in für die Führung der Dienststelle relevanten Fragestellungen, dem Erkennen von Handlungsbedarf und Entwickeln von Lösungsansätzen im Bereich
+der ganzen Direktion.
+4
+Bei Abwesenheiten von Leiterinnen oder Leitern Stäbe nehmen in der Regel
+deren Stellvertreterinnen oder Stellvertreter an den Konferenzen teil.
+§ 4
+Zuständigkeiten Generalsekretärin oder Generalsekretär
+1
+Die Generalsekretärin oder der Generalsekretär hat insbesondere folgende
+Aufgaben:
+a.
+die Führung der Dienststelle, der Stabsleitenden sowie der Assistenzen
+und der Dienste;
+b.
+die Beratung und Unterstützung der Direktionsvorsteherin oder des Direktionsvorstehers;
+c.
+die Sicherstellung der direktionsübergreifenden Zusammenarbeit;
+d.
+die Koordination der Querschnittsaufgaben innerhalb der Direktion und
+die Umsetzung dienststellenübergreifender Geschäftsabläufe;
+e.
+die Sicherstellung des Geschäftsverkehrs der Direktion;
+f.
+die Entwicklung von Qualitätsstandards und des Sicherheitskonzepts der
+Direktion;
+g.
+die interne und externe Kommunikation,
+h.
+operative Einzelfallentscheide, die nicht andernorts geregelt sind.
+2
+Die Generalsekretärin oder der Generalsekretär regelt die Aufgabendelegation auf der Grundlage der Fachlichkeiten der Stelleninhabenden mit ihrer bzw.
+seiner Stellvertretung und unterbreitet diese der Direktionsvorsteherin oder
+dem Direktionsvorsteher zur Genehmigung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0006
 
 3
 
 146.12
 
-§7
-Stabsstelle Bildung
+§ 5
+Fachführung
 1
-Diese Stabsstelle ist zuständig für die Planung, Begleitung und Auswertung von
-Schulversuchen und Schulprojekten.
+Die Stäbe vertreten ihren Fachbereich in Projekten und Arbeitsgruppen. In
+Aufgaben, die in hohem Masse in ihren fachlichen Zuständigkeitsbereich fallen,
+kann ihnen durch die Generalsekretärin oder den Generalsekretär die Leitung
+von Projekten und Arbeitsgruppen übertragen werden.
 2
-Sie ist befasst mit der interkantonalen Schulkoordination.
-§8
-Stabsstelle Hochschulen
-Diese Stabsstelle bearbeitet bildungspolitische Fragen auf der Tertiärstufe.
-2
-Sie stellt den Informationsaustausch zwischen den kantonalen Behörden und
-den autonomen Hochschulen sicher.
+Die Leiterinnen und Leiter Stäbe sind unterschriftberechtigt, sofern ihnen diese Kompetenz durch einen Rechtserlass zugewiesen ist oder der operativen
+Umsetzung eines Beschlusses des Regierungsrates oder eines Entscheids der
+Direktionsvorsteherin oder des Direktionsvorstehers in ihrem Fachbereich
+dient.
 3
-Sie ist befasst mit der interkantonalen Hochschulkoordination.
+In den Bereichen Controlling und Ressourcenplanung, Zentrales Rechnungswesen, Informatik, Personal, Recht, Kommunikation sowie in Bildungsprojekten
+liegt die Fachführungskompetenz für die ganze Direktion beim Generalsekretariat.
+4
+Die für die in Absatz 3 aufgeführten Bereiche zuständigen Stäbe sind berechtigt, den Dienststellen Fachweisungen zu erteilen und die Fachaufsicht auszuüben.
+§ 6
+Controlling und Ressourcenplanung
+1
+Der Stab Controlling und Ressourcenplanung hat insbesondere folgende Aufgaben:
+a.
+die Leitung des Finanzplanungs- und Budgetprozesses der Direktion,
+b.
+die Beratung der Direktionsvorsteherin oder des Direktionsvorstehers sowie die Beratung und Begleitung der Dienststellen und Stäbe in ökonomischen Belangen,
+c.
+die Raum- und Infrastrukturplanung und bestellung für die Schulen in der
+Trägerschaft des Kantons und die Verwaltungseinheiten der BKSD sowie
+die Unterstützung in Raumplanungsfragen im tertiären Bereich,
+d.
+die Unterstützung der Dienststellen bei der Erarbeitung von Verträgen
+und Leistungsvereinbarungen,
+e.
+die Verwaltung des Landsitzes Castelen und des Schlosses Ebenrain,
+f.
+die Bewirtschaftung der interkantonalen Schulabkommen in Zusammenarbeit mit den für die in den Abkommen geregelten Bildungsbereichen zuständigen Dienststellen und Stäben.
+§ 7
+Zentrales Rechnungswesen
+1
+Der Stab Zentrales Rechnungswesen hat insbesondere folgende Aufgaben:
+a.
+die Verantwortung für das finanzielle und betriebliche Rechnungswesen
+sowie die zentrale Buchführung der Direktion;
+b.
+die Erbringung aller Dienstleistungen des operativen Rechnungswesens
+als Buchungszentrum;
+* Änderungstabellen am Schluss des Erlasses
 
-1
-
-§9
-Stabsstelle für Integrationsfragen
-1
-Diese Stabsstelle ist insbesondere zuständig für alle Fragen der Integration der
-ausländischen Wohnbevölkerung im Kanton Basel-Landschaft.
-2
-Sie ist befasst mit dem Controlling des Ausländerdienstes Basel-Landschaft und
-der Kooperation mit dem Kanton Basel-Stadt.
-§ 10
-Stabsstelle Kommunikation und Information
-Dieser Stabsstelle obliegt es, die Kommunikation der Direktion gegen innen und
-die Information gegen aussen zu planen, zu strukturieren und sicher zu stellen.
-§ 11
-Controlling
-1
-Diese Stabsstelle leitet und koordiniert den Budgetprozess und bereitet zahlenund leistungsgestützte Entscheidungsgrundlagen zu Handen der Vorsteherin
-oder des Vorstehers vor.
-2
-Sie sorgt für die Weiterentwicklung der Instrumente der Wirkungsorientierten
-Verwaltungsführung und berät die Direktionsleitung sowie die Dienststellen in
-ökonomischen Belangen.
-§ 12
-Direktionsinformatik
-Dieser Stabsstelle obliegen die Koordination und Führung der Informatik der
-Direktion, die fachliche und wirtschaftliche Beurteilung und die Abwicklung der
-Begehren und Projekte, der Betrieb und die Unterstützung der dezentralen
-Informationssysteme.
-§ 13
-Lehrlingsausbildung
-Die Leitung für die Lehrlingsausbildung ist für die Betreuung der Auszubildenden innerhalb der Direktion zuständig.
-2
-Zusammen mit den Lehrmeisterinnen und Lehrmeistern, sorgt sie oder er für
-eine reglementskonforme Ausbildung.
+GS 38.0006
 
 4
 
 146.12
 
-§ 14
-Personaldienst
-Diese Stabsstelle ist verantwortlich für die Durchsetzung aller arbeitsrechtlichen
-Bestimmungen innerhalb der Direktion und der Schulen. Sie berät alle Direktionsangehörigen.
-2
-Sie ist an Projekten für die Ausarbeitung von arbeitsrechtlichen Grundlagen und
-an solchen, die sich auf Personalfragen beziehen, beteiligt.
-3
-Sie stellt die Einhaltung des Personal- und Weiterbildungsbudgets beim Personal im Verwaltungsbereich der Direktion sicher.
+c.
 
+der Ausbau und die Weiterentwicklung des Internen Kontrollsystems
+(IKS) im Finanzbereich,
+die Administration und Bewirtschaftung der Finanzkontrollberichte,
+die Führung des Unterschriftenverzeichnisses und der Berechtigungsverwaltung ERP der Direktion.
+
+d.
+e.
+
+§ 8
+Informatik
 1
-
-§ 15
-Rechnungswesen
+Der Stab Informatik hat insbesondere folgende Aufgaben:
+a.
+die bedarfsgestützte Koordination und Betreuung der Informatik in der Zuständigkeit der Direktion und der kantonalen Schulen,
+b.
+die Entwicklung von IT-strategischen Vorgaben und deren Umsetzung in
+Zusammenarbeit mit den zuständigen Dienststellen,
+c.
+die fachliche und wirtschaftliche Beurteilung sowie die Abwicklung von
+Beschaffungsbegehren und Projekten,
+d.
+die Verantwortung für das IT-Budget der Direktion,
+e.
+die Sensibilisierung der Mitarbeitenden für und die Weiterentwicklung von
+Sicherheitsstandards.
+§ 9
+Personal
 1
-Diese Stabsstelle ist verantwortlich für die Buchführung und Rechnungslegung
-der Direktion.
-2
-In diesem Zusammenhang kann sie direktionsinterne Weisungen erlassen.
-3
-Die Leitung der Stabsstelle führt in fachlicher Hinsicht die in der Direktion
-tätigen Rechnungsführerinnen und Rechnungsführer.
-§ 16
-Verwaltung Schloss Ebenrain / Landsitz Castelen
+Der Stab Personal hat insbesondere folgende Aufgaben:
+a.
+die Beratung der Direktionsvorsteherin oder des Direktionsvorstehers in
+Fragen der direktionsinternen Personalpolitik;
+b.
+die Beratung und Unterstützung der Dienststellen, Schulleitungen und
+Schulräte in Fragen der Personalrekrutierung, -führung, -entwicklung,
+-erhaltung und der Beendigung von Arbeitsverhältnissen sowie bei organisatorischen Entwicklungen und strategischen Fragestellungen;
+c.
+Gewährleistung einer einheitlichen Praxis in der Direktion im Umgang mit
+Lohneinreihungen, Funktionsänderungen, Leistungsprämien, Zulagen
+und Beschleunigung resp. Nichtgewährung des ES-Stufenanstieges;
+d.
+die Beratung der Mitarbeitenden in Fragen zum Anstellungsverhältnis;
+e.
+die Unterstützung der Personalplanung der Direktion sowie die Personalkostenplanung und Führung des Sollstellenplans;
+f.
+die Umsetzung des IKS im Personalbereich;
+g.
+die Rekrutierung und Betreuung der Auszubildenden der Direktion in enger Zusammenarbeit mit den Praxisbildnerinnen und Praxisbildnern der
+Dienststellen.
+§ 10
+Recht
 1
-Der Landsitz Castelen und das Schloss Ebenrain stehen dem Parlament, dem
-Regierungsrat und den Direktionen im Rahmen der betrieblichen Möglichkeiten
-für Tagungen und Anlässe zur Verfügung.
-2
-Die Verwaltung ist insbesondere zuständig für das gesamte Reservationswesen
-und die Einhaltung der Vorgaben durch die einzelnen Veranstalterinnen und
-Veranstalter.
-3
-Das Schloss Ebenrain steht der Bevölkerung im Rahmen von Führungen zur
-Verfügung.
-§ 17
-Pflichtenhefte
-Die Vorsteherin oder der Vorsteher erlässt die Pflichtenhefte für die Leitung des
-Generalsekretariates und deren Stellvertretung.
-2
-Die Leitung des Generalsekretariates erlässt die Pflichtenhefte der Mitarbeiterinnen und Mitarbeiter des Generalsekretariates.
+Der Stab Recht hat insbesondere folgende Aufgaben:
+a.
+die Leitung oder Begleitung der Rechtsetzungsarbeiten der Direktion;
+* Änderungstabellen am Schluss des Erlasses
 
-1
-
-§ 18
-Stabskonferenz
-Zur Koordination der Aufgaben des Generalsekretariates sowie zur gegenseitigen
-Orientierung findet nach Anordnung der Leitung des Generalsekretariates oder
-deren Stellvertretung die Stabskonferenz statt.
-
-1
-
-79 - 1.9.2007
-
-§ 19
-Organigramm
-Das Organigramm gemäss Anhang ist Bestandteil dieser Dienstordnung.
-
-146.12
+GS 38.0006
 
 5
 
-§ 20
-Aufhebung bisherigen Rechts
-Die Dienstordnung vom 22. Dezember 1998 1 des Direktionssekretariates der
-Erziehung- und Kulturdirektion wird aufgehoben.
-§ 21
-In-Kraft-Treten
-Diese Dienstordnung tritt rückwirkend auf den 1. August 2003 in Kraft.
+146.12
 
+b.
+
+die Entscheid- und Beschwerdeinstruktion der Direktion und des Regierungsrates im Zuständigkeitsbereich der Direktionsvorsteherin oder des
+Direktionsvorstehers;
+die Vertretung des Regierungsrates vor gerichtlichen Instanzen im Zuständigkeitsbereich der Direktion;
+die rechtliche Beratung der Direktionsvorsteherin oder des Direktionsvorstehers, der Dienststellen sowie der Schulbehörden;
+die rechtliche Prüfung von Leistungsvereinbarungen und Verträgen;
+die Umsetzung des Öffentlichkeitsprinzips und rechtliche Beurteilung von
+Datenschutzfragen;
+die aktive Pflege der Gesetzesbestimmungen in den Bereichen Kultur und
+Schulen.
+
+c.
+d.
+e.
+f.
+g.
+
+§ 11
+Bildung
 1
+Der Stab Bildung hat insbesondere folgende Aufgaben:
+a.
+die Beratung der Direktionsvorsteherin oder des Direktionsvorstehers in
+strategischen Fragen der Bildungsentwicklung der Volksschule und der
+Sekundarstufe II sowie der Lehrerinnen- und Lehrerbildung,
+b.
+die Koordination und Durchführung von Projekten der Bildungsentwicklung und planung in Zusammenarbeit mit den Dienststellen,
+c.
+die Koordination im Bereich Bildungsplanung in Zusammenarbeit mit den
+zuständigen Dienststellen,
+d.
+die Koordination der kantonalen Umsetzung des schweizerischen Bildungsmonitorings und mit den kantonalen und schweizerischen Stellen
+die Bereitstellung von Daten der Bildungsstatistik und -prognostik,
+e.
+die Erarbeitung des Bildungsberichts über die Qualität des kantonalen Bildungswesens im Rahmen des vierkantonalen Bildungsberichts in Zusammenarbeit mit den Dienststellen,
+f.
+die Mitwirkung in der interkantonalen und eidgenössischen Schulkoordination sowie die Koordination und Begleitung von trinationalen Projekten
+im Bildungsbereich,
+g.
+die Führung des Sekretariats Bildungsrat.
+2
+Im Bereich Projekte der Bildungsentwicklung entscheidet der Stab Bildung im
+Rahmen der bewilligten Kredite über Vereinbarungen und Aufträge bis zu einem Auftragswert von 50'000 Franken sofern deren Tragweite nicht von übergeordnetem Interesse ist oder die Kompetenz zum Vertragsschluss nicht durch
+einen Rechtserlass oder den Entscheid einer übergeordneten Behörde an eine
+andere Instanz delegiert ist.
 
-GS 33.0544, SGS 146.12
+* Änderungstabellen am Schluss des Erlasses
 
-79 - 1.9.2007
+GS 38.0006
 
 6
-Organigramm
-des Generalsekretariats der Bildungs-, Kultur- und Sportdirektion
 
 146.12
+
+§ 12
+Hochschulen
+1
+Der Stab Hochschulen hat insbesondere folgende Aufgaben:
+a.
+die Beratung der Direktionsvorsteherin oder des Direktionsvorstehers in
+strategischen Fragen der Hochschulentwicklung sowie der Forschungsund Innovationspolitik,
+b.
+die Koordination und Durchführung von Projekten der Hochschulentwicklung im Verantwortungsbereich der Trägerschaft,
+c.
+die Aufsicht und Fachführung im Rahmen der Trägerschaftsverantwortung für die Hochschulen,
+d.
+die Mitwirkung in der interkantonalen und eidgenössischen Hochschulkoordination sowie die Koordination und Begleitung von trinationalen
+Projekten im Hochschul- und Forschungsbereich.
+§ 13
+Assistenz und Dienste
+1
+Die Assistenzen haben insbesondere folgende Aufgaben:
+a.
+die Unterstützung der Direktionsvorsteherin oder des Direktionsvorstehers sowie der Generalsekretärin oder des Generalsekretärs in der internen und externen Information und Kommunikation,
+b.
+die sachliche und zeitliche Verwaltung der Regierungs- und Landratsgeschäfte der Direktion sowie die Organisation der regierungsrätlichen und
+landrätlichen Kommissionswahlen im Zuständigkeitsbereich der Direktion,
+c.
+die Terminverwaltung und Sitzungsvorbereitung der Direktionsvorsteherin
+oder des Direktionsvorstehers sowie der Generalsekretärin oder des Generalsekretärs.
+2
+Die Dienste haben insbesondere folgende Aufgaben:
+a.
+die Geschäftskontrolle,
+b.
+die Archivierung und Registratur,
+c.
+den Empfang, die Auskunft und das Postwesen der Dienststelle,
+d.
+die administrativen und kommunikativen Unterstützungsdienstleistungen
+für die Dienststelle und die regierungsrätlichen und landrätlichen Kommissionen im Zuständigkeitsbereich der Direktion.
+§ 14
+Organigramm
+1
+Das Organigramm gemäss Anhang I bildet integrierender Bestandteil dieser
+Dienstordnung.
+§ 15
+Schlussbestimmungen
+1
+Die Dienstordnung vom 9. September 2003 1) des Generalsekretariates der
+Bildungs-, Kultur- und Sportdirektion wird aufgehoben.
+1) GS 34.1184, SGS 146.12
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0006
+
+146.12
+
+7
+2
+
+Diese Dienstordnung tritt rückwirkend am 1. Januar 2013 in Kraft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0006
+
+146.12
+
+8
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+15.01.2013
+
+01.01.2013
+
+Erlass
+
+Erstfassung
+
+GS 38.0006
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0006
+
+146.12
+
+9
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+15.01.2013
+
+01.01.2013
+
+Erstfassung
+
+GS 38.0006
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0006
+
+Volksschulen
+
+Berufsbildung
+und
+Berufsberatung
+
+Gymnasien
+
+Schulpsychologie
+
+Generalsekretariat
+
+Erwachsenenbildung
+
+Schul- und
+Kind, Jugend Büromaterial und
+und BehindertenVerlag des
+Kantons Baselangebote
+Landschaft
+
+Direktionsvorsteher
+
+Kultur
+
+Sport
+
+146.12
+
+Bildungs-, Kultur- und Sportdirektion
+des Kantons Basel-Landschaft
