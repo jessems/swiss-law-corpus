@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.312"
 title: "Verordnung über die Finanzierung von Leistungen der Berufsbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/129773/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/129776/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23086"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Sie werden in der Regel durch Jahresvereinbarungen konkretisiert.
 4 Gesuche um Verlängerung sind spätestens ein Jahr vor Ablauf der
 Frist dem Amt einzureichen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -69,13 +69,75 @@ Missachtung der Auflagen kann es die Leistungen kürzen.
 
 Pauschalen
 
-§ 5. 1 Die Höhe von Pauschalen gemäss § 36 Abs. 3 EG BBG
-richtet sich nach den durchschnittlichen anrechenbaren Kosten der im
-Kanton bestehenden vergleichbaren Angebote. Fehlen solche, wird
-auf die Angebote in andern Kantonen abgestellt.
+§ 5. 1 Soweit diese Verordnung nichts anderes bestimmt, richtet
+sich die Höhe der Pauschalen gemäss § 36 Abs. 3 EG BBG nach den
+durchschnittlichen anrechenbaren Kosten der im Kanton bestehenden
+vergleichbaren Angebote. Fehlen solche, wird auf die Angebote in anderen Kantonen abgestellt.6
 2 Kann ein Bildungsangebot mittel- oder langfristig nicht anders
 sichergestellt werden, können befristet höhere Pauschalen festgesetzt
 werden.
+
+Kostenanteile
+für überbetriebliche Kurse
+
+§ 5 a.5 1 An überbetriebliche Kurse und Kurse an vergleichbaren
+Lernorten gemäss § 36 Abs. 2 lit. d EG BBG richtet das Amt Pauschalen pro lernende Person und Kurstag aus.
+2 Die Höhe der Pauschale bestimmt sich nach dem Beschluss der
+Schweizerischen Berufsbildungsämter-Konferenz über die Festlegung
+der Pauschale betreffend die Finanzierung der überbetrieblichen Kurse
+(ÜK-Pauschale)*.
+3 Die Zahl der Kurstage bestimmt sich nach den berufsspezifischen
+Verordnungen des Staatssekretariats für Bildung, Forschung und Innovation über die berufliche Grundbildung.
+
+* Fundstelle: www.mba.zh.ch/internet/bildungsdirektion/mba/de/
+personal_finanzen/finanzen/beitragswesen.html.
+
+2
+
+Finanzierung von Leistungen der Berufsbildung (VFin BBG)
+
+413.312
+
+§ 5 b.5 1 An vorbereitende Kurse für eidgenössische Berufsprü- Subventionen
+fungen und eidgenössische höhere Fachprüfungen gemäss § 37 Abs. 1 a. Vorbereilit. a EG BBG richtet das Amt eine Lektionenpauschale von Fr. 7 pro tende Kurse
+Studentin oder Student mit stipendienrechtlichem Wohnsitz im Kanton Zürich aus.
+2 Die Subvention beträgt höchstens Fr. 3500 pro Studentin oder
+Student.
+§ 5 c.5 1 An Bildungsgänge der höheren Fachschulen gemäss § 37 b. Höhere
+Abs. 1 lit. b EG BBG richtet das Amt Semesterpauschalen pro Stu- Fachschulen
+dentin oder Student mit stipendienrechtlichem Wohnsitz im Kanton
+Zürich aus.
+2 Die Höhe der Semesterpauschalen bestimmt sich nach Anhang 2.
+§ 5 d.5 1 Kantonale Schulen und Bildungseinrichtungen, die im c. BerufsAuftrag des Kantons Berufsfachschul- oder Berufsmaturitätsunter- orientierte
+richt oder überbetriebliche Kurse durchführen, können berufsorien- Weiterbildung
+tierte Weiterbildung gemäss § 37 Abs. 1 lit. c EG BBG anbieten.
+2 Werden solche Angebote vom Amt bewilligt, richtet es eine Lektionenpauschale von Fr. 7 pro Teilnehmerin oder Teilnehmer aus.
+3 Das Amt kann bewilligen:
+a. Angebote, welche die berufliche Qualifikation erweitern oder erhalten (Förderung der berufsorientierten Fachkompetenz),
+b. Angebote, die der Herstellung, Erhaltung oder Verbesserung der
+Arbeitsmarktfähigkeit dienen, wie Angebote in den Bereichen
+Arbeitstechnik, Präsentation, Rhetorik, Projektmanagement oder
+Informations- und Kommunikationstechnologien (Förderung der
+überfachlichen Kompetenzen),
+c. Fremdsprachenkurse der Landessprachen sowie Englisch.
+4 Bei Bildungseinrichtungen, die keinen Auftrag im Sinne von Abs. 1
+erfüllen, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten.
+§ 5 e.5 1 Der Kanton kann Angebote der allgemeinen Weiterbil- d. Allgemeine
+dung gemäss § 37 Abs. 1 lit. c EG BBG unterstützen, sofern diese Weiterbildung
+Grundkompetenzen in den Bereichen Lesen und Schreiben, Alltagsmathematik und Anwendung von Informations- und Kommunikationstechnologien fördern.
+2 Über Beitragsgesuche entscheidet das Amt.
+3 Die Subvention beträgt Fr. 16 pro Teilnehmerin oder Teilnehmer
+und Lektion.
+
+1. 1. 13 - 79
+
+3
+
+413.312
+
+Finanzierung von Leistungen der Berufsbildung (VFin BBG)
+
+4 Für Angebote der allgemeinen Weiterbildung, die keine Grundkompetenzen im Sinne von Abs. 1 vermitteln, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten.
 
 Investitionsbeiträge
 
@@ -95,26 +157,40 @@ Berufsmaturitätsschulen
 Kanton Neubauten, die von ihm beauftragte Berufsfach- und Berufsmaturitätsschulen benötigen, selbst errichten und diesen Schulen zur
 Verfügung stellen.
 
-2
+Ausserkantonale Bildungsangebote
+
+§ 8. 1 Beiträge an ausserkantonale Bildungsangebote gemäss § 39
+EG BBG werden in der Regel nur geleistet, wenn im Kanton Zürich
+kein vergleichbares Angebot besteht.
+2 Die Höhe der Beiträge richtet sich
+a. nach den interkantonal vereinbarten Pauschalen,
+b. in der Regel nach den Ansätzen, die der Standortkanton der betreffenden Bildungseinrichtung entrichtet, wenn Pauschalen fehlen.
+
+Lehrstellenförderung
+
+§ 9. Für die Lehrstellenförderung gemäss § 8 Abs. 3 und 4 EG
+BBG kann der Kanton Subventionen bis zur vollen Höhe der nach
+Abzug der Einnahmen verbleibenden Kosten leisten.
+
+Beitragsgesuche
+
+§ 10. 1 Beitragsgesuche sind dem Amt bis zu dem von diesem
+gesetzten Termin einzureichen. Verspätet eingereichte Gesuche werden nicht behandelt.
+2 Das Amt kann Richtlinien über die Gesuchstellung, Budgetierung
+und Kostenrechnung gemäss § 40 EG BBG erlassen.
+
+Vorschüsse
+
+§ 11. Auf begründetes Gesuch kann das Amt Vorschüsse bis zu
+80% der voraussichtlichen Beiträge gewähren. Vorbehalten bleiben
+höhere Vorschüsse nach Massgabe der Leistungsvereinbarung.
+
+4
 
 Finanzierung von Leistungen der Berufsbildung (VFin BBG)
 
 413.312
 
-§ 8. 1 Beiträge an ausserkantonale Bildungsangebote gemäss § 39 AusserkantoEG BBG werden in der Regel nur geleistet, wenn im Kanton Zürich nale Bildungsangebote
-kein vergleichbares Angebot besteht.
-2 Die Höhe der Beiträge richtet sich
-a. nach den interkantonal vereinbarten Pauschalen,
-b. in der Regel nach den Ansätzen, die der Standortkanton der betreffenden Bildungseinrichtung entrichtet, wenn Pauschalen fehlen.
-§ 9. Für die Lehrstellenförderung gemäss § 8 Abs. 3 und 4 EG LehrstellenBBG kann der Kanton Subventionen bis zur vollen Höhe der nach förderung
-Abzug der Einnahmen verbleibenden Kosten leisten.
-§ 10. 1 Beitragsgesuche sind dem Amt bis zu dem von diesem Beitragsgesuche
-gesetzten Termin einzureichen. Verspätet eingereichte Gesuche werden nicht behandelt.
-2 Das Amt kann Richtlinien über die Gesuchstellung, Budgetierung
-und Kostenrechnung gemäss § 40 EG BBG erlassen.
-§ 11. Auf begründetes Gesuch kann das Amt Vorschüsse bis zu Vorschüsse
-80% der voraussichtlichen Beiträge gewähren. Vorbehalten bleiben
-höhere Vorschüsse nach Massgabe der Leistungsvereinbarung.
 § 12. Beiträge unter Fr. 1000 pro Ausbildungsjahr werden nicht Mindestbeitrag
 ausgerichtet. Ausgenommen sind Beiträge an überbetriebliche Kurse.
 § 13. Beiträge können durch das Amt gekürzt, verweigert oder Kürzungen, Verweigerung oder
@@ -127,30 +203,17 @@ c. Beiträge durch falsche Angaben oder Verschweigen wesentlicher
 Tatsachen erwirkt worden sind.
 
 D. Gebühren
-§ 14. Das Amt und die Leistungsanbietenden erheben die in § 41 Gebühren
-EG BBG vorgesehenen Gebühren gemäss dem Anhang zu dieser Verordnung.
-
-1. 1. 11 - 71
-
-3
-
-413.312
-
-Finanzierung von Leistungen der Berufsbildung (VFin BBG)
+§ 14.6 Das Amt und die Leistungsanbietenden erheben die in § 41 Gebühren
+EG BBG vorgesehenen Gebühren nach Anhang 1.
 
 E. Schul- und Kursgelder
-Höhe
-a. Grundsatz
-
-§ 15. 1 Die Bildungseinrichtungen erheben kostendeckende Schulund Kursgelder. Sie beachten dabei die Gebührenrahmen von § 43
+§ 15. 1 Die Bildungseinrichtungen erheben kostendeckende Schul- Höhe
+und Kursgelder. Sie beachten dabei die Gebührenrahmen von § 43 a. Grundsatz
 Abs. 2 EG BBG.
 2 Sie geben die von ihnen verlangten Schul- und Kursgelder bei der
 Ausschreibung der Bildungsangebote bekannt.
-
-b. Ermässigung
-oder Erlass
-
-§ 16. 1 Besteht für ein Bildungsangebot ein besonderes öffentliches Interesse, kann das Amt ein ermässigtes Schul- oder Kursgeld
+§ 16. 1 Besteht für ein Bildungsangebot ein besonderes öffent- b. Ermässigung
+liches Interesse, kann das Amt ein ermässigtes Schul- oder Kursgeld oder Erlass
 vorschreiben.
 2 Lernende der Sekundarstufe I mit Wohnsitz im Kanton bezahlen
 die Hälfte des ordentlichen Kursgeldes für an ihrer Schule nicht vermittelte Bildungsangebote, mit denen sie die für eine Berufslehre vorausgesetzten Fähigkeiten erlangen.
@@ -163,6 +226,14 @@ kann die Schulleitung das Kursgeld ermässigen, wenn der Besuch eines
 schuleigenen Angebots im Interesse der Schule ist.
 5 Das Amt legt die Kriterien für Härtefalle gemäss § 43 Abs. 3 EG
 BBG fest.
+
+1. 1. 13 - 79
+
+5
+
+413.312
+
+Finanzierung von Leistungen der Berufsbildung (VFin BBG)
 
 c. Kleingruppenzuschlag
 
@@ -178,63 +249,33 @@ entrichten
 a. ein Schul- oder Kursgeld,
 b. die im Zusammenhang mit dem Qualifikationsverfahren stehenden Materialkosten,
 c. ausserordentliche Verfahrenskosten (Umtriebsentschädigungen).
-
-4
-
-Finanzierung von Leistungen der Berufsbildung (VFin BBG)
-
-413.312
-
-2
-
-Kostenlos sind
+2 Kostenlos sind
 a. der erstmalige Besuch einer vom Amt zugelassenen Informationsveranstaltung,
 b. der Unterricht in einer Regelklasse einer Berufsfachschule gemäss
 § 10 oder § 21 EG BBG,
 c. die Anmeldung zum Qualifikationsverfahren,
 d. der Entscheid betreffend Zulassung oder Nichtzulassung zum Qualifikationsverfahren,
 e. das Qualifikationsverfahren (Prüfung).
-§ 19. 1 Das Schul- oder Kursgeld ist in der Regel vor Kursbeginn Zahlungstermin
+
+Zahlungstermin
+
+§ 19. 1 Das Schul- oder Kursgeld ist in der Regel vor Kursbeginn
 zu entrichten.
 2 Die Schulleitung kann die Zulassung zum Unterricht von einem
 entsprechenden Nachweis abhängig machen oder Teilnehmende, die
 das Schul- oder Kursgeld trotz zweimaliger Mahnung nicht bezahlt
 haben, vom Unterricht ausschliessen.
-§ 20. 1 Meldet sich eine Person vor Kursbeginn ab, wird eine Bear- Rückerstattung
-beitungsgebühr von Fr. 50 erhoben. Hat sie das Kursgeld bereits bezahlt, des Kursgeldes
+
+Rückerstattung
+des Kursgeldes
+
+§ 20. 1 Meldet sich eine Person vor Kursbeginn ab, wird eine Bearbeitungsgebühr von Fr. 50 erhoben. Hat sie das Kursgeld bereits bezahlt,
 wird es ihr unter Verrechnung der Bearbeitungsgebühr zurückerstattet.
 2 Nach Kursbeginn wird das Kursgeld nicht mehr zurückerstattet.
 Über Ausnahmen entscheidet die Schulleitung.
 3 Muss ein Kurs an einem anderen Schulort fortgesetzt oder wegen
 zu kleiner Teilnehmerzahl unterbrochen oder abgebrochen werden,
 kann eine Teilnehmerin oder ein Teilnehmer den Kurs unter Rückforderung des restlichen Kursgeldes abbrechen.
-§ 21. Für Unterrichtsmaterial und von der Bildungseinrichtung Verbrauchsabgegebene persönliche Lehrmittel wird eine kostendeckende Pauschale material und
-Lehrmittel
-verrechnet.
-
-F. Schlussbestimmungen
-§ 22. 1 Bis zum Abschluss einer Leistungsvereinbarung gemäss Übergangs§ 35 EG BBG bemisst sich der Staatsbeitrag nach den Beitragsleistun- bestimmung
-gen, die der Kanton und der Bund der Bildungseinrichtung bisher ausgerichtet haben. Er setzt sich aus einem Grundbetrag und einer ergänzenden Pauschale zusammen.
-
-1. 1. 11 - 71
-
-5
-
-413.312
-
-Finanzierung von Leistungen der Berufsbildung (VFin BBG)
-
-2 Der Grundbeitrag entspricht dem Staatsbeitrag gemäss der Verordnung über Staatsbeiträge an die Berufsbildung vom 2. Dezember
-1987. Die ergänzende Pauschale bemisst sich nach dem durchschnittlichen Bundesbeitragsanteil der Beitragsjahre 2008 und 2009.
-3 Die Übergangsbestimmungen gemäss Abs.1 und 2 gelten bis 31. Dezember 2012.
-
-1
-
-OS 65, 914; Begründung siehe ABl 2010, 2650.
-Inkrafttreten: 1. Januar 2011.
-3 LS 413.31.
-4 LS 413.311.
-2
 
 6
 
@@ -242,7 +283,60 @@ Finanzierung von Leistungen der Berufsbildung (VFin BBG)
 
 413.312
 
-Anhang
+§ 21. Für Unterrichtsmaterial und von der Bildungseinrichtung Verbrauchsabgegebene persönliche Lehrmittel wird eine kostendeckende Pauschale material und
+Lehrmittel
+verrechnet.
+
+F. Schlussbestimmungen
+§ 22. 1 Bis zum Abschluss einer Leistungsvereinbarung gemäss Übergangs§ 35 EG BBG bemisst sich der Staatsbeitrag nach den Beitragsleistun- bestimmung
+gen, die der Kanton und der Bund der Bildungseinrichtung bisher ausgerichtet haben. Er setzt sich aus einem Grundbetrag und einer ergänzenden Pauschale zusammen.
+2 Der Grundbeitrag entspricht dem Staatsbeitrag gemäss der Verordnung über Staatsbeiträge an die Berufsbildung vom 2. Dezember
+1987. Die ergänzende Pauschale bemisst sich nach dem durchschnittlichen Bundesbeitragsanteil der Beitragsjahre 2008 und 2009.
+3 Die Übergangsbestimmungen gemäss Abs.1 und 2 gelten bis 31. Dezember 2012.
+
+Übergangsbestimmungen zur Änderung vom 19. Dezember 2012
+(OS 68, 54)
+§ 1. 1 Sind die nach §§ 5 b und 5 c berechneten Subventionen für Höhere
+Bildungsgänge der höheren Berufsbildung tiefer als die bisher geleis- Berufsbildung
+teten, werden bis 31. Dezember 2016 Subventionen im bisherigen Umfang ausgerichtet.
+2 Hat ein Bildungsgang der höheren Berufsbildung bisher keine
+Subventionen erhalten, können solche ab 2014 ausgerichtet werden.
+§ 2. Erfüllt ein Angebot der berufsorientierten oder der allgemei- Allgemeine
+nen Weiterbildung die Voraussetzungen nach §§ 5 d und 5 e nicht oder und berufsergäbe sich eine geringere Subvention als bisher, werden dafür bis orientierte
+Weiterbildung
+31. Dezember 2014 Subventionen im bisherigen Umfang ausgerichtet.
+
+1
+
+OS 65, 914; Begründung siehe ABl 2010, 2650.
+Inkrafttreten: 1. Januar 2011.
+3 LS 413.31.
+2
+
+1. 1. 13 - 79
+
+7
+
+413.312
+
+4
+
+Finanzierung von Leistungen der Berufsbildung (VFin BBG)
+
+LS 413.311.
+Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28).
+In Kraft seit 1. Januar 2013.
+6 Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28). In
+Kraft seit 1. Januar 2013.
+5
+
+8
+
+Finanzierung von Leistungen der Berufsbildung (VFin BBG)
+
+413.312
+
+Anhang 16
 Gebühren (§ 14)
 
 Grundlagen
@@ -280,9 +374,174 @@ Rechtspflege
 4. Gebühr für Einspracheentscheide
 (§ 46 EG BBG; § 54 VEG BBG)
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 nach Aufwand,
 mindestens Fr. 100
 
-7
+9
+
+413.312
+
+Finanzierung von Leistungen der Berufsbildung (VFin BBG)
+
+Anhang 25
+Semesterpauschalen (§ 5 c)
+Angebot
+
+1. HF Technik
+a. Bauführung
+b. Bauplanung
+c. Elektrotechnik
+d. Gebäudetechnik
+e. Holztechnik
+f. Informatik
+g. Lebensmitteltechnologie
+h. Maschinenbau
+i. Medien
+j. Metallbau
+k. Mikrotechnik
+l. Systemtechnik
+m. Telekommunikation
+n. Textil
+o. Unternehmensprozesse
+
+Pauschale
+(in Franken)
+Teilzeit
+Vollzeit
+
+1 500
+2 000
+2 000
+1 500
+5 000
+3 000
+2 000
+2 000
+1 500
+1 000
+2 000
+1 500
+3 000
+2 000
+
+2. HF Gastronomie, Tourismus und Hauswirtschaft
+a. Hauswirtschaftliche Betriebsleitung
+2 000
+b. Hotellerie und Gastronomie
+c. Tourismus
+3. HF Wirtschaft
+a. Agro-Wirtschaft
+b. Bankwirtschaft
+c. Betriebswirtschaft
+d. Drogerieführung
+e. Marketingmanagement
+f. Rechtsassistenz
+g. Textilwirtschaft
+h. Wirtschaftsinformatik
+10
+
+1 500
+2 500
+2 500
+2 000
+2 500
+3 500
+1 500
+
+3 500
+3 500
+5 500
+3 000
+6 000
+6 500
+4 500
+5 000
+3 000
+5 000
+3 000
+2 500
+
+2 000
+6 000
+3 000
+
+4 500
+4 000
+
+7 500
+2 500
+
+Finanzierung von Leistungen der Berufsbildung (VFin BBG)
+
+Angebot
+
+4. HF Künste und Gestaltung
+a. bildende Kunst
+b. Kommunikationsdesign
+c. Produktdesign
+
+Pauschale
+(in Franken)
+Teilzeit
+Vollzeit
+
+3 000
+3 500
+
+5. HF Transport und Verkehr
+a. Verkehrspilot
+6. HF Land- und Waldwirtschaft
+a. Agro-Technik
+b. Waldwirtschaft
+7. HF Gesundheit
+a. Aktivierung
+b. Dentalhygiene
+c. medizinisches Labor
+d. medizinisch-technische Radiologin
+e. Operationstechnik
+f. Orthoptik
+g. Pflege
+h. Podologie
+i. Rettungssanität
+8. HF Soziales und Erwachsenenbildung
+a. Erwachsenenbildung
+b. Kindererziehung
+c. Sozialpädagogik
+
+1. 1. 13 - 79
+
+413.312
+
+3 000
+3 000
+3 500
+
+8 000
+
+2 500
+
+1 000
+
+1 000
+6 500
+3 000
+
+10 500
+6 000
+
+7 000
+8 000
+4 500
+4 500
+4 500
+6 000
+4 500
+6 000
+3 500
+
+3 000
+3 500
+
+11
