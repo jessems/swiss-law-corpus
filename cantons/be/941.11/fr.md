@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/99482/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/99486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -170,7 +170,7 @@ Niedermuhlern
 
 5.
 
-Belpberg
+... [Abrogé le 7. 11. 2012]
 
 36.
 
@@ -315,7 +315,7 @@ Kirchdorf (BE)
 
 53.
 
-Trimstein
+... [Abrogé le 7. 11. 2012]
 
 23.
 
@@ -720,3 +720,5 @@ ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'admini
 tribunaux; en vigueur dès le 1. 1. 2011
 1.12.2010 O
 ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
+7.11.2012 O
+ROB 12–104 (II.) O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2013
