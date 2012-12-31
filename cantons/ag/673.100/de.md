@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.100"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/2628/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/2632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/860"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Gebäudeversicherung
 (Gebäudeversicherungsgesetz, GebVG)
-Vom 19. September 2006 (Stand 1. Juli 2012)
+Vom 19. September 2006 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 55 Abs. 1 lit. f, 56, 93 Abs. 3 und 94 Abs. 3 der Kantonsverfassung,
@@ -32,18 +32,16 @@ Sie versichert die Gebäude auf dem Kantonsgebiet gegen Feuer- und Elementarsch�
 Ihre Tätigkeit folgt dem Grundsatz der Solidarität aller Eigentümerinnen und Eigentümer von Gebäuden.
 § 2
 Rechtsform
+1
 Die Aargauische Gebäudeversicherung ist eine selbständige öffentliche Anstalt mit
 eigener Rechtspersönlichkeit.
-
-1
-
 § 3
 Schadenverhütung
+1
 Die Gebäudeversicherung unterstützt Massnahmen zur Verhütung oder Verminderung von Gefahren für Personen, Tiere und Sachen durch Feuer, Explosion und
 Elementarereignisse.
 2
 Sie erfüllt Aufgaben zum Schutz vor Feuer- und Explosionsschäden nach der Gesetzgebung über den vorbeugenden Brandschutz.
-1
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 2007 S. 156
@@ -56,9 +54,9 @@ AGS 2007 S. 156
 Sie wirkt mit bei der Vorbereitung raumplanerischer Massnahmen zum Schutz
 gegen Elementarschäden nach der Gesetzgebung über Raumplanung, Umweltschutz
 und Bauwesen.
-
 § 4
 Bevölkerungsschutz und allgemeine Schadenabwehr
+1
 Die Gebäudeversicherung ist Partnerin des Bevölkerungsschutzes in den Bereichen
 Rettung, Brandbekämpfung und Bewältigung von Elementarereignissen.
 2
@@ -68,13 +66,10 @@ Gemeinden und den Einsatz der Feuerwehr nach der Feuerwehrgesetzgebung.
 In besonderen oder ausserordentlichen Lagen erbringt sie Leistungen im Rahmen
 der nationalen und der kantonalen Sicherheitskooperation nach der Gesetzgebung
 über den Bevölkerungsschutz und über die Feuerwehr.
-1
-
 § 5
 Zusatzaufgaben im Versicherungsbereich
-Durch Dekret können der Gebäudeversicherung zusätzliche dem Kanton obliegende und gesetzlich geregelte Aufgaben im Personen- und Schadensversicherungsbereich zum Vollzug übertragen werden.
-
 1
+Durch Dekret können der Gebäudeversicherung zusätzliche dem Kanton obliegende und gesetzlich geregelte Aufgaben im Personen- und Schadensversicherungsbereich zum Vollzug übertragen werden.
 
 2. Versicherung
 2.1. Versicherungsverhältnis
@@ -103,14 +98,13 @@ Elementarschäden ab Baubeginn obligatorisch.
 Die Versicherung der vom Obligatorium abgedeckten Schäden muss bei der Aargauischen Gebäudeversicherung erfolgen. Dieser Vorschrift widersprechende Versicherungsverträge sind nichtig.
 § 8
 Ausnahmen
+1
 Gebäude sind vom Obligatorium und vom Monopol ausgenommen, wenn sie von
 geringem Wert sind oder nur vorübergehend aufgestellt werden. Der Regierungsrat
 regelt die Einzelheiten durch Verordnung.
-
-1
-
 § 9
 Entstehung des Versicherungsverhältnisses
+1
 Rechte und Pflichten aus dem obligatorischen Versicherungsverhältnis beginnen
 a)
 mit einer schriftlichen oder mündlichen Anmeldung zur Bauzeitversicherung
@@ -121,11 +115,10 @@ mit der Schätzung in allen übrigen Fällen.
 2
 Vorbehalten bleibt die Festlegung eines abweichenden Zeitpunkts, namentlich
 wenn die Anmeldung vor dem Baubeginn erfolgt.
-1
-
 § 10
 Ausschluss aus der Versicherung
-der Versicherung können Gebäude ausgeschlossen werden, wenn
+1
+Von der Versicherung können Gebäude ausgeschlossen werden, wenn
 a)
 ihre Feuerungsanlagen oder elektrischen Einrichtungen mangelhaft sind,
 b)
@@ -140,7 +133,6 @@ alle oder auf einzelne versicherte Gefahren beziehen.
 3
 Vor Erlass der Ausschlussverfügung ist die Eigentümerin oder der Eigentümer
 unter Ansetzung einer angemessenen Frist zur Beseitigung der Mängel aufzufordern.
-1
 
 2.2.2. Gedeckte Schäden
 § 11
@@ -151,22 +143,21 @@ a)
 Feuer, Rauch und Hitze,
 b)
 Blitzschlag,
+c)
+Explosion und Implosion,
 
 3
 
 673.100
-c)
 d)
 e)
 
-Explosion und Implosion,
 Sprengung, soweit von Dritten kein Ersatz erhältlich ist,
 abstürzende oder notlandende Flugkörper oder Teile davon, Luftfracht eingeschlossen, soweit von Dritten kein Ersatz erhältlich ist.
 2
 Nicht gedeckt sind Abnützungs- und Betriebsschäden sowie diejenigen Hitzeschäden, die nicht auf technischer Ursache beruhen.
 § 12
 Elementarschäden
-1
 Die Elementarschadenversicherung deckt Schäden an Gebäuden, die entstehen
 durch
 a)
@@ -204,27 +195,28 @@ Gebäudeversicherung kann entsprechende Präventionsmassnahmen verlangen. *
 Der Regierungsrat umschreibt die versicherten Elementargefahren und regelt die
 gebäudespezifischen Minimalanforderungen und Schutzziele für Neubauten und
 bestehende Bauten durch Verordnung. Er kann Richtlinien anerkannter Fachverbände zur Elementarschadenprävention verbindlich erklären. *
+1
+
 § 13
 Besondere Ausschlüsse aus der Deckung
+1
 Nicht gedeckt sind Schäden, die unmittelbar oder mittelbar entstehen durch
 a)
 Veränderung der Atomkernstruktur,
 b)
 Meteoriten oder Erdbeben,
-
-1
-
-4
-
-673.100
 c)
-
 Kriegsereignisse, innere Unruhen, Anwendung von militärischer oder polizeilicher Gewalt,
 d)
 Überschallknall,
 e)
 Einsätze und Übungen von Militär, Polizei oder Zivilschutz.
+
+4
+
+673.100
 2
+
 Durch Dekret können einzelne dieser Gefahren in die Versicherungsdeckung einbezogen werden, wenn dies zu wirtschaftlich tragbaren Bedingungen möglich ist.
 
 2.2.3. Gegenstand und Höhe der Versicherung
@@ -238,6 +230,7 @@ durch Verordnung einzelne Abweichungen festlegen.
 Nicht versichert werden der Boden sowie der Wert der Lage und der mit dem Gebäude verbundenen Rechte und Lasten.
 § 15
 Versicherungswert
+1
 Als Versicherungswert gelten grundsätzlich die mittleren Kosten für die Erstellung
 eines in Art, Grösse, Ausbau und Standort gleichen Gebäudes (Neuwert).
 2
@@ -261,8 +254,6 @@ des folgenden Jahres die Versicherungswerte ohne neue Schätzung an.
 In ausserordentlichen Fällen, namentlich bei unersetzbaren historischen Bauten,
 wird der Versicherungswert unter Berücksichtigung von Erfahrungswerten nach
 Ermessen festgelegt.
-1
-
 § 16
 Schätzung
 Schätzungen des Versicherungswertes finden statt
@@ -272,25 +263,25 @@ b)
 auf begründetes Begehren der Eigentümerin oder des Eigentümers,
 c)
 auf Anordnung der Gebäudeversicherung.
-
+2
+Bei geringfügigen Änderungen am Gebäude oder an der Umgebung kann der Versicherungswert ohne neue Schätzung angepasst werden.
+3
+Der Verwaltungsrat regelt das Schätzungsverfahren in einem Reglement.
 1
 
 5
 
 673.100
-2
-
-Bei geringfügigen Änderungen am Gebäude oder an der Umgebung kann der Versicherungswert ohne neue Schätzung angepasst werden.
-3
-Der Verwaltungsrat regelt das Schätzungsverfahren in einem Reglement.
 § 17
 Erhöhungen des Risikos
 Erhöhungen des Risikos durch Nutzungsänderung oder andere Umstände sind von
 der Eigentümerin oder dem Eigentümer unverzüglich der Gebäudeversicherung zu
 melden.
+
 1
 
-2.2.4. Prämien und Abgaben zur Schadenverhütung und bekämpfung (Präventionsabgaben) *
+2.2.4. Prämien und Abgaben zur Schadenverhütung und
+-bekämpfung (Präventionsabgaben) *
 § 18
 Höhe der Prämien und Präventionsabgaben *
 1
@@ -318,14 +309,14 @@ Zahlungspflicht und Pfandrecht
 1
 Die Prämien und die Präventionsabgaben werden mit Versicherungsbeginn fällig,
 wiederkehrende Jahresprämien und Präventionsabgaben mit Beginn des Kalenderjahres. *
+2
+Zahlungspflichtig ist die Eigentümerin oder der Eigentümer im Zeitpunkt der Fälligkeit der Prämien und der Präventionsabgaben. Wechseln die Eigentumsverhältnisse vor Bezahlung, kann die Zahlung der ganzen Prämien und der gesamten Präventionsabgaben auch von den Rechtsnachfolgerinnen oder Rechtsnachfolgern eingefordert werden. *
 
 6
 
 673.100
-2
-
-Zahlungspflichtig ist die Eigentümerin oder der Eigentümer im Zeitpunkt der Fälligkeit der Prämien und der Präventionsabgaben. Wechseln die Eigentumsverhältnisse vor Bezahlung, kann die Zahlung der ganzen Prämien und der gesamten Präventionsabgaben auch von den Rechtsnachfolgerinnen oder Rechtsnachfolgern eingefordert werden. *
 3
+
 Auf den versicherten Gebäuden besteht ohne Eintrag im Grundbuch ein gesetzliches Pfandrecht mit Vorrang vor allen eingetragenen Belastungen *
 a) * für fällige Prämien und Präventionsabgaben,
 b) * bei wiederkehrenden Jahresprämien und Präventionsabgaben für zwei verfallene Prämien und Präventionsabgaben sowie für die laufende Prämie und Präventionsabgabe.
@@ -343,10 +334,9 @@ auf Entschädigung.
 Ohne Zustimmung der Gebäudeversicherung dürfen am Schadenort keine Veränderungen vorgenommen werden, die nicht der Rettung oder der Abwendung unmittelbar drohenden Schadens dienen.
 § 22
 Pflicht zur Abwendung und Minderung des Schadens
+1
 Eigentümerinnen und Eigentümer haben alles Zumutbare zur Abwendung und
 Minderung des Schadens zu tun.
-
-1
 
 2.2.6. Berechnung und Auszahlung der Entschädigung
 § 23
@@ -360,15 +350,16 @@ Der Verwaltungsrat kann für Gebäude mit erhöhter Schadengefahr risikobezogene
 Selbstbehalte festlegen. Der Selbstbehalt kann bis zu 10 % der Entschädigung betragen, höchstens aber Fr. 10'000.– bei Gebäuden, die ausschliesslich Wohn- und
 Landwirtschaftszwecken dienen, beziehungsweise höchstens Fr. 50'000.– bei allen
 übrigen Gebäuden. *
+§ 24
+Ermittlung der Schadensumme
+Ist ein Gebäude völlig zerstört, entspricht die Schadensumme dem Versicherungswert.
+1
 
 7
 
 673.100
-§ 24
-Ermittlung der Schadensumme
-1
-Ist ein Gebäude völlig zerstört, entspricht die Schadensumme dem Versicherungswert.
 2
+
 Ist ein Gebäude teilweise zerstört, wird die Schadensumme ausgehend vom Versicherungswert nach dem Verhältnis des beschädigten zum unbeschädigten Teil bestimmt.
 3
 Beträgt der Schaden weniger als ein Drittel des Versicherungswertes, entspricht die
@@ -417,7 +408,6 @@ oder mit anderer Nutzung genehmigt werden.
 673.100
 § 27
 Verlust oder Kürzung der Entschädigung
-1
 Keine Entschädigung wird ausgerichtet, wenn die Eigentümerin oder der Eigentümer das Schadenereignis vorsätzlich und schuldhaft selber herbeigeführt oder dabei
 mitgewirkt hat.
 2
@@ -434,8 +424,11 @@ Abwendung von weiterem Schaden dienen.
 5
 Die Entschädigung wird gekürzt oder fällt ganz weg, wenn infolge verspäteter
 Schadenmeldung die Ursachen oder das Ausmass des Schadens nicht mehr festgestellt werden können.
+1
+
 § 28
 Auszahlung und Befriedigung des Pfandgläubigers
+1
 Anspruch auf Auszahlung der Entschädigung hat die Eigentümerin oder der Eigentümer im Zeitpunkt des Schadenereignisses. Bei ganzem oder teilweisem Verlust
 des Anspruchs der Eigentümerin oder des Eigentümers bleibt die Gebäudeversicherung den Grundpfandgläubigerinnen und Grundpfandgläubigern gegenüber zur Ausrichtung der Entschädigung in dem Masse verpflichtet, als ihre Forderung sonst
 nicht abgedeckt ist.
@@ -451,8 +444,6 @@ Ist im Zusammenhang mit der Schadenursache ein Strafverfahren hängig, darf vor
 dessen Abschluss die Auszahlung nur erfolgen, wenn keine Zweifel über den Anspruch der berechtigten Person bestehen.
 5
 Der Regierungsrat regelt den Ablauf der Auszahlungen und die Höhe des Zinsfusses durch Verordnung.
-1
-
 § 29
 Regress
 1
@@ -482,11 +473,11 @@ Im Rahmen ihrer Reserve- und Rückversicherungspolitik kann die Gebäudeversiche
 Handelt es sich um gemischtwirtschaftliche oder interkantonale Versicherungsgemeinschaften, bedürfen die Verträge der Genehmigung durch den Regierungsrat.
 § 32
 Reserven
+1
 Die Gebäudeversicherung hat entsprechend ihren Verpflichtungen über ausreichende Reserven zu verfügen. *
 2
 Die Höhe der Reserven bemisst sich nach versicherungstechnisch anerkannten
 Methoden und muss durch eine externe Stelle überprüft werden. *
-1
 
 2.3. Freiwillige Versicherungen
 § 33
@@ -527,8 +518,8 @@ Massgebendes Recht
 Inhalt, Verfahren und Rechtsschutz der freiwilligen Versicherung richten sich nach
 kantonalem öffentlichem Recht.
 2
-Für die freiwillige Feuer- und Elementarschadenversicherung kommen die Bestimmungen dieses Gesetzes für die obligatorische Versicherung zur Anwendung.
-Der Regierungsrat kann ergänzende Bestimmungen durch Verordnung erlassen.
+Für die freiwillige Feuer- und Elementarschadenversicherung kommen die Bestimmungen dieses Gesetzes für die obligatorische Versicherung zur Anwendung. Der
+Regierungsrat kann ergänzende Bestimmungen durch Verordnung erlassen.
 3
 Für die Wasserversicherung legt der Verwaltungsrat die Versicherungsbedingungen fest. Dabei gelten die zwingenden Bestimmungen der Bundesgesetzgebung über
 den Versicherungsvertrag als Mindestinhalt. *
@@ -569,6 +560,7 @@ Die Beiträge können pauschal festgelegt werden, wenn dadurch der Beitragszweck
 nicht gefährdet wird.
 § 40
 Unterstützung der Elementarschadenverhütung
+1
 Beiträge aus dem Fonds zur Verhütung von Elementarschäden können ausgerichtet
 werden an die Kosten
 a)
@@ -585,13 +577,11 @@ Präventionsmassnahmen am Einzelobjekt gemäss Absatz 1 lit. b Beiträge an die
 Kosten einer koordinierten Objektschutzmassnahme leisten (namentlich Arealschutz). Die koordinierte Präventionsmassnahme muss einen gleichwertigen Schutz
 wie die zu ersetzenden Einzelmassnahmen gewährleisten. Die Höhe eines Beitrags
 darf die Summe der damit ersetzten Einzelmassnahmen nicht übersteigen. *
-1
-
 § 41
 Ausführungsbestimmungen
+1
 Der Regierungsrat erlässt durch Verordnung Vorschriften über die Verwendung
 der Fondsmittel.
-1
 
 4. Rechtsstellung, Vermögen und Organisation
 4.1. Stellung und Vermögen
@@ -612,10 +602,9 @@ Besondere Regelungen bei zum Vollzug übertragenen Zusatzaufgaben bleiben
 vorbehalten.
 § 44
 Zweckbindung der Mittel
+1
 Die verschiedenen Versicherungssparten, namentlich obligatorische und freiwillige
 Sparten sowie durch Dekret übertragene Zusatzaufgaben, sind selbsttragend zu führen.
-
-1
 
 4.2. Organisation
 § 45
@@ -642,10 +631,10 @@ e)
 Vorlage von Geschäftsbericht und Jahresrechnung an den Regierungsrat zuhanden des Grossen Rats.
 § 46
 Geschäftsleitung
+1
 Der Verwaltungsrat wählt die aus einer oder mehreren Personen bestehende Geschäftsleitung.
 2
 Die Geschäftsleitung führt die laufenden Geschäfte. Sie vertritt die Gebäudeversicherung gegenüber Dritten. Im Übrigen werden die Verantwortlichkeiten und Befugnisse im Allgemeinen Geschäftsreglement festgelegt.
-1
 
 13
 
@@ -673,9 +662,9 @@ Die Gemeinden wirken bei Bedarf bei der Organisation der Schätzung mit. Die
 Kosten trägt die Gebäudeversicherung.
 § 49
 Zusammenarbeit beim Kanton
+1
 Für die Zusammenarbeit innerhalb der kantonalen Verwaltung gelten die Bestimmungen des Organisationsgesetzes. Der Regierungsrat regelt durch Verordnung die
 gegenseitige Abgeltung von Leistungen.
-1
 
 5. Verfahren und Rechtsschutz
 § 50
@@ -698,23 +687,23 @@ Stellungnahme innert angemessener Frist zu geben.
 Beschwerde
 1
 Gegen den Einspracheentscheid kann innert 30 Tagen nach Zustellung Beschwerde
-bei der Schätzungskommission nach Baugesetz geführt werden. *
+beim Spezialverwaltungsgericht geführt werden. *
 2
 Für das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften
 anwendbar.
 3
 Ist die Höhe der Versicherungsprämie streitig, hat die Beschwerde keine aufschiebende Wirkung.
 4
-Die Schätzungskommission entscheidet als letzte kantonale Instanz.
+…*
 § 52
 Strafbestimmung
+1
 Wer Verfügungen und Entscheiden zuwiderhandelt, die gestützt auf dieses Gesetz
 ergangen sind, wird nach den Bestimmungen für Übertretungen des Eidgenössischen
 Strafgesetzbuches bestraft.
 2
 Die Beurteilung erfolgt durch die für Übertretungen zuständigen ordentlichen
 Strafbehörden in dem hierfür geltenden Verfahren.
-1
 
 6. Schluss- und Übergangsbestimmungen
 § 53
@@ -724,22 +713,11 @@ Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 § 54
 Aufhebung bisherigen Rechts
+1
 Das Gesetz über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG)
 vom 15. Januar 1934 1) wird aufgehoben.
-
-1
-
-1)
-
-AGS Bd. 2 S. 509; Bd. 13 S. 251, 437; 1996 S. 327; 1998 S. 202; 2000 S. 246; 2006 S. 330
-
-15
-
-673.100
-
 § 55
 Übergangsbestimmungen
-1
 Für die bestehenden Versicherungsverhältnisse gilt ab dem Inkrafttreten dieses
 Gesetzes das neue Recht.
 2
@@ -750,10 +728,20 @@ innert Jahresfrist nach Inkrafttreten des Gesetzes.
 4
 Im Zeitpunkt des Inkrafttretens dieses Gesetzes hängige erstinstanzliche Verfahren
 werden nach neuem Recht beurteilt.
+1
+
+1)
+
+AGS Bd. 2 S. 509; Bd. 13 S. 251, 437; 1996 S. 327; 1998 S. 202; 2000 S. 246; 2006 S. 330
+
+15
+
+673.100
 5
+
 Rechtsmittel und zivilrechtliche Streitigkeiten, die im Zeitpunkt des Inkrafttretens
 dieses Gesetzes hängig sind, werden nach bisherigem Recht beurteilt. Anstelle der
-Oberschätzungsbehörde entscheidet die Schätzungskommission nach Baugesetz.
+Oberschätzungsbehörde entscheidet das Spezialverwaltungsgericht. *
 
 Aarau, 19. September 2006
 
@@ -802,6 +790,9 @@ Beschluss
 15.11.2011
 15.11.2011
 15.11.2011
+06.12.2011
+06.12.2011
+06.12.2011
 
 Inkrafttreten
 01.01.2009
@@ -830,6 +821,9 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.07.2012
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 50 Abs. 1
@@ -858,6 +852,9 @@ Titel 2.2.4.
 § 37 Abs. 2
 § 40 Abs. 2
 § 45 Abs. 1
+§ 51 Abs. 1
+§ 51 Abs. 4
+§ 55 Abs. 5
 
 Änderung
 geändert
@@ -885,6 +882,9 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+aufgehoben
 geändert
 
 AGS Fundstelle
@@ -914,6 +914,9 @@ AGS 2012/3-6
 AGS 2012/3-6
 AGS 2012/3-6
 AGS 2012/3-6
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
 
 17
 
@@ -947,6 +950,9 @@ Titel 2.2.4.
 § 45 Abs. 1
 § 50 Abs. 1
 § 51 Abs. 1
+§ 51 Abs. 1
+§ 51 Abs. 4
+§ 55 Abs. 5
 
 18
 
@@ -977,6 +983,9 @@ Beschluss
 15.11.2011
 04.12.2007
 04.12.2007
+06.12.2011
+06.12.2011
+06.12.2011
 
 Inkrafttreten
 01.07.2012
@@ -1005,6 +1014,9 @@ Inkrafttreten
 01.07.2012
 01.01.2009
 01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
 
 Änderung
 aufgehoben
@@ -1032,6 +1044,9 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 
 AGS Fundstelle
@@ -1061,3 +1076,6 @@ AGS 2012/3-6
 AGS 2012/3-6
 AGS 2008 S. 368
 AGS 2008 S. 368
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
