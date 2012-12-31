@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.100"
 title: "Gesetz über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/4186/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/4187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1208"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über das Kantons- und Gemeindebürgerrecht (KBüG)
-Vom 22. Dezember 1992 (Stand 1. November 2007)
+Vom 22. Dezember 1992 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 6 der Kantonsverfassung,
@@ -118,8 +118,8 @@ oder das Bürgerrecht einer anderen aargauischen Gemeinde besitzen.
 § 10
 Kinder
 Einbürgerung und Bürgerrechtsentlassung erstrecken sich in der Regel auf die
-unmündigen Kinder des Gesuchstellers, nach dem zurückgelegten 16. Altersjahr
-jedoch nur, wenn sie schriftlich zustimmen.
+minderjährigen Kinder des Gesuchstellers, nach dem zurückgelegten 16. Altersjahr
+jedoch nur, wenn sie schriftlich zustimmen. *
 2
 Nach dem zurückgelegten 16. Altersjahr können Kinder nur mit ihrer schriftlichen
 Zustimmung selbstständig eingebürgert oder aus dem Bürgerrecht entlassen werden.
@@ -177,8 +177,8 @@ c)
 zur Entgegennahme von Erhebungsaufträgen der Bundesbehörde (Art. 37
 BüG);
 d)
-zur Nichtigerklärung von ordentlichen Einbürgerungen von Ausländern (Art.
-41 Abs. 2 BüG);
+zur Nichtigerklärung von ordentlichen Einbürgerungen von Ausländern
+(Art. 41 Abs. 2 BüG);
 e)
 zur Zustimmung zum Entzug des Schweizer Bürgerrechts (Art. 48 BüG);
 f)
@@ -244,11 +244,13 @@ Entschädigungsansätze der Gemeinden vom 28. Oktober 1975 5).
 Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember
 1978 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
+1
+
 2
+
 Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 7) wird wie folgt
 geändert bzw. ergänzt:
 Text im betreffenden Erlass eingefügt.
-1
 
 1)
 2)
@@ -304,22 +306,27 @@ Inkrafttreten: 1. Januar 1994 1)
 Beschluss
 12.12.2006
 12.12.2006
+06.12.2011
 
 Inkrafttreten
 01.11.2007
 01.11.2007
+01.01.2013
 
 Element
 § 15
 § 20 Abs. 2
+§ 10 Abs. 1
 
 Änderung
 totalrevidiert
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2007 S. 143
 AGS 2007 S. 143
+AGS 2012/6-3
 
 7
 
@@ -327,23 +334,28 @@ AGS 2007 S. 143
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 10 Abs. 1
 § 15
 § 20 Abs. 2
 
 8
 
 Beschluss
+06.12.2011
 12.12.2006
 12.12.2006
 
 Inkrafttreten
+01.01.2013
 01.11.2007
 01.11.2007
 
 Änderung
+geändert
 totalrevidiert
 aufgehoben
 
 AGS Fundstelle
+AGS 2012/6-3
 AGS 2007 S. 143
 AGS 2007 S. 143
