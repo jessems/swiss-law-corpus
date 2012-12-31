@@ -3,94 +3,152 @@ jurisdiction: "SG"
 number: "732.15"
 title: "Kantonsratsbeschluss über den Kantonsstrassenplan"
 lang: "de"
-version: "2011-02-16"
-source: "https://www.lexfind.ch/tolv/77933/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/77940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15655"
 format: "pdf"
 ---
 
+Gesetzessammlung des Kantons St.Gallen
+
 732.15
 
 Kantonsratsbeschluss
-über den Kantonsstrassenplan1
-vom 28. September 19872
+über den Kantonsstrassenplan
+vom 28. September 1987 (Stand 1. Januar 2013)
+
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 28. Mai 1986 3 Kenntnis
-genommen und
+hat von der Botschaft des Regierungsrates vom 28. Mai 19861 Kenntnis genommen
+und
 erlässt
-in Anwendung von Art. 4, 12 Abs. 1 und Art. 13 Abs. 1 des
-Strassengesetzes vom 12. Juni 19884
-als Beschluss:
-Art. 1.
-1 Es wird nachfolgender Kantonsstrassenplan erlassen.
-Art. 2.
-1 Sind Kantonsstrassen nach bisheriger Regelung von den politischen
-Gemeinden zu übernehmen, so leistet der Kanton den politischen
-Gemeinden ausserordentliche Beiträge, wenn die bauliche Anpassung
-der Strasse an die Anforderungen des Strassengesetzes5 eine
-übermässige Belastung der politischen Gemeinde zur Folge hat.
-2 Die ausserordentlichen Kantonsbeiträge werden aus Mitteln des
-Motorfahrzeugverkehrs finanziert. Sie betragen insgesamt höchstens
-Fr. 10 000 000.– und werden während höchstens fünf Jahren
-ausgerichtet.
-3 Die Regierung beschliesst endgültig über die ausserordentlichen
-Kantonsbeiträge.
-Art. 3.6
-1 Der Kantonsstrassenplan tritt gleichzeitig mit dem Strassengesetz7 in
-Vollzug.
+in Anwendung von Art. 4, 12 Abs. 1 und Art. 13 Abs. 1 des Strassengesetzes vom
+12. Juni 19882
+als Beschluss: 3
+Art. 1
+1
 
-Plan_1.jpg LoRes
+Es wird nachfolgender Kantonsstrassenplan erlassen.
 
-Plan_2.jpg LoRes
+Art. 2
+Sind Kantonsstrassen nach bisheriger Regelung von den politischen Gemeinden
+zu übernehmen, so leistet der Kanton den politischen Gemeinden ausserordentliche Beiträge, wenn die bauliche Anpassung der Strasse an die Anforderungen des
+Strassengesetzes4 eine übermässige Belastung der politischen Gemeinde zur Folge
+hat.
+1
 
-Plan_3.jpg LoRes
+1
+2
+3
 
-Plan_4.jpg LoRes
+4
 
-Plan_5.jpg LoRes
+ABl 1986, 1585 und 1706.
+sGS 732.1.
+nGS 23–41. Vom Grossen Rat erlassen am 28. September 1987; in Vollzug ab 1. Januar 1989.
+Geändert durch Ziff. 5 des GRB über den Bau einer Thurbrücke bei Lütisburg samt Geh- und
+Radweg entlang der Toggenburger Strasse vom 7. April 1994, nGS 29–26 (sGS 732.43); Nachtrag vom 28. September 1995, nGS 30–128; II. Nachtrag vom 24. September 1997, nGS 37–
+48; III. Nachtrag vom 29. November 2001, nGS 37–49; IV. Nachtrag vom 25. September 2006,
+nGS 41–84; Art. 11 des G über die Umsetzung der Neugestaltung des Finanzausgleichs und
+der Aufgabenteilung zwischen Bund und Kantonen vom 23. September 2007, nGS 43–40
+(sGS 813.6); V. Nachtrag vom 24. September 2008, nGS 43–157; VI. Nachtrag vom 1. Dezem ber 2009, nGS 45–37; VII. Nachtrag vom 1. Dezember 2009, nGS 45–38; VIII. Nachtrag vom
+16. Februar 2011, nGS 46–82; IX. Nachtrag vom 18. September 2013, nGS 2013-018.
+sGS 732.1.
 
-Plan_6.jpg LoRes
+nGS 23–41
 
-Plan_7.jpg LoRes
+732.15
+Die ausserordentlichen Kantonsbeiträge werden aus Mitteln des Motorfahrzeugverkehrs finanziert. Sie betragen insgesamt höchstens Fr. 10 000 000.– und werden
+während höchstens fünf Jahren ausgerichtet.
+2
 
-Plan_8.jpg LoRes
+3
 
-Änderungsbestimmungen des VI. Nachtrags vom
-1. Dezember 20098
-1. Die Umfahrungsstrasse Wattwil (2. Etappe) wird als Kantonsstrasse
-erster Klasse Nr. 122 Bestandteil des Kantonsstrassennetzes.
-2. Das Teilstück Stegrüti bis zur Einmündung der Kantonsstrasse
-Nr. 120 (Kreuzung Hotel Löwen), Ebnat-Kappel / Wattwil, der
-Kantonsstrasse Nr. 13 wird aus dem Kantonsstrassenplan
-gestrichen.
+Die Regierung beschliesst endgültig über die ausserordentlichen Kantonsbeiträge.
 
-Änderungsbestimmungen des VII. Nachtrags vom
-1. Dezember 20099
-1. Die Umfahrungsstrasse Bütschwil wird als Kantonsstrasse erster
-Klasse Nr. 121 Bestandteil des Kantonsstrassennetzes.
-2. Das Teilstück von der Einmündung der Kantonsstrasse Nr. 12 (von
-Mosnang) bis zur Einmündung der Kantonsstrasse Nr. 88 (von
-Oberhelfenschwil), Bütschwil, der Kantonsstrasse Nr. 13 wird aus
-dem Kantonsstrassenplan gestrichen.
+Art. 3
+1
 
-1 Fassung gemäss IV. Nachtrag.
-2 nGS 23–41. Vom Grossen Rat erlassen am 28. September 1987; in
-Vollzug ab 1. Januar 1989. Geändert durch Ziff. 5 des GRB über den
-Bau einer Thurbrücke bei Lütisburg samt Geh- und Radweg entlang der
-Toggenburger Strasse vom 7. April 1994, nGS 29–26 (sGS 732.43);
-Nachtrag vom 28. September 1995, nGS 30–128; II. Nachtrag vom
-24. September 1997, nGS 37–48; III. Nachtrag vom 29. November
-2001, nGS 37–49; IV. Nachtrag vom 25. September 2006, nGS 41–84;
-Art. 11 des G über die Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und
-Kantonen vom 23. September 2007, nGS 43–40 (sGS 813.6);V.
-Nachtrag vom 24. September 2008, nGS 43–157; VI. Nachtrag vom
-1. Dezember 2009, nGS 45–37; VII. Nachtrag vom 1. Dezember 2009,
-nGS 45–38; VIII. Nachtrag vom 16. Februar 2011, nGS 46–82.
-3 ABl 1986, 1585 und 1706.
-4 sGS 732.1.
-5 sGS 732.1.
-6 Fassung gemäss IV. Nachtrag
-7 sGS 732.1.
-8 nGS 45–37.
-9 nGS 45–38.
+Der Kantonsstrassenplan tritt gleichzeitig mit dem Strassengesetz 5 in Vollzug.
+
+Übergangsbestimmung des VI. Nachtrags vom 1. Dezember 20096
+II.
+1. Dieser Beschluss wird mit dem Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Wattwil, 2. Etappe, rechtsgültig.
+2. Er wird ab Inbetriebnahme der Umfahrung Wattwil (2. Etappe) angewendet.
+Die Regierung stellt den Zeitpunkt fest.
+Übergangsbestimmung des VII. Nachtrags vom 1. Dezember 20097
+II.
+1. Dieser Beschluss wird mit dem Kantonsratsbeschluss über den Bau der Umfahrungsstrasse Bütschwil rechtsgültig.
+2. Er wird ab der Inbetriebnahme der Umfahrung Bütschwil angewendet. Die Regierung stellt den Zeitpunkt fest.
+Übergangsbestimmung des VIII. Nachtrags vom 16. Februar 20118
+II.
+1. Dieser Beschluss wird mit dem Kantonsratsbeschluss über den Bau der Brücke
+Pfäfers–Valens rechtsgültig.
+2. Er wird ab der Inbetriebnahme der Brücke Pfäfers–Valens samt Verbindungsstrasse angewendet. Die Regierung stellt den Zeitpunkt fest.
+Übergangsbestimmung des IX. Nachtrags vom 18. September 20139
+II.
+Dieser Erlass wird wie folgt angewendet:
+a) Ziff. 1 und 2 rückwirkend ab 1. Januar 2013;
+b) Ziff. 3 Bst. a ab Inbetriebnahme der neuen Bahnunterführung;
+c) Ziff. 3 Bst. b ab Eintritt der Rechtskraft des Gemeindestrassenprojekts
+«Tempo 30 Zone»;
+5
+6
+7
+8
+9
+
+2
+
+sGS 732.1.
+nGS 45–37.
+nGS 45–38.
+nGS 46–82.
+nGS 2013-018.
+
+732.15
+d) Ziff. 3 Bst. c ab Inbetriebnahme der Umfahrung Bütschwil.
+
+3
+
+732.15
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Anhang 1
+
+Änderungstyp nGS-Fundstelle
+Grunderlass
+23–41
+Inhalt geändert 2013-018
+
+Erlassdatum Vollzugsbeginn
+28.09.1987
+01.01.1989
+18.09.2013
+01.01.2013
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum Vollzugsbeginn
+28.09.1987
+01.01.1989
+18.09.2013
+01.01.2013
+
+4
+
+Bestimmung
+Erlass
+Anhang 1
+
+Änderungstyp nGS-Fundstelle
+Grunderlass
+23–41
+Inhalt geändert 2013-018
+
+Kantonsstrassenplan
+
+Kantonsstrasse 1. Klasse (kant. Autostrassen)
+Kantonsstrasse 2. Klasse
+1. Januar 2009
+© 2009 swisstopo (JD092838)
