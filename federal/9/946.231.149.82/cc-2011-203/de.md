@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2012-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20120921/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20120921-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 21. September 2012)
+vom 30. März 2011 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -572,7 +572,7 @@ Mutassim
 
 11
 
-Fassung gemäss Ziff. I Abs. 1 der V des EVD vom 19. Sept. 2012, in Kraft seit
+Fassung gemäss Ziff. I Abs. 1 der V des WBF vom 19. Sept. 2012, in Kraft seit
 21. Sept. 2012 (AS 2012 5323).
 
 9
@@ -862,8 +862,8 @@ Gewalt gegen Dissidenten.
 
 12
 
-Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011 (AS 2011 4473). Bereinigt
-gemäss Ziff. I Abs. 2 der V des EVD vom 19. Sept. 2012, in Kraft seit 21. Sept. 2012
+Fassung gemäss Ziff. I der V des WBF vom 21. Sept. 2011 (AS 2011 4473). Bereinigt
+gemäss Ziff. I Abs. 2 der V des WBF vom 19. Sept. 2012, in Kraft seit 21. Sept. 2012
 (AS 2012 5323).
 
 12
@@ -1401,7 +1401,7 @@ Moammar
 
 13
 
-Fassung gemäss Ziff. I Abs. 1 der V des EVD vom 19. Sept. 2012, in Kraft seit
+Fassung gemäss Ziff. I Abs. 1 der V des WBF vom 19. Sept. 2012, in Kraft seit
 21. Sept. 2012 (AS 2012 5323).
 
 18
@@ -1702,8 +1702,8 @@ SALEH, Bachir
 
 14
 
-Fassung gemäss Ziff. I der V des EVD vom 22. Juni 2011 (AS 2011 3163). Bereinigt
-gemäss Ziff. I Abs. 2 der V des EVD vom 19. Sept. 2012, in Kraft seit 21. Sept. 2012
+Fassung gemäss Ziff. I der V des WBF vom 22. Juni 2011 (AS 2011 3163). Bereinigt
+gemäss Ziff. I Abs. 2 der V des WBF vom 19. Sept. 2012, in Kraft seit 21. Sept. 2012
 (AS 2012 5323).
 
 Geburtsjahr: 1952

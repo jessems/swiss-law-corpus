@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2012-09-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20120921/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20120921-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 21 settembre 2012)
+del 30 marzo 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -374,7 +374,7 @@ f. 2,4,6 trinitrotoluene (TNT).
 10
 
 RS 514.511
-RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
+RS 946.202.1. L’All. 3 OBDI può essere consultato sul seguente sito Internet:
 www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
 Prodotti industriali > Leggi ed elenchi dei beni).
 
@@ -571,7 +571,7 @@ in detenzione in Libia
 
 11
 
-Nuovo testo giusta il n. I cpv. 1 dell’O del DFE del 19 set. 2012, in vigore dal
+Nuovo testo giusta il n. I cpv. 1 dell’O del DEFR del 19 set. 2012, in vigore dal
 21 set. 2012 (RU 2012 5323).
 
 Figlio di Muammar GHEDDAFI.
@@ -913,9 +913,9 @@ Luogo di nascita: Egitto
 
 12
 
-Nuovo testo giusta il n. I dell’O del DFE del 21 set. 2011 (RU 2011 4473). Aggiornato
-dal n. I cpv. 2 dell’O del DFE del 19 set. 2012, in vigore dal 21 set. 2012
-(RU 2012 5323).
+Nuovo testo giusta il n. I dell’O del DEFR del 21 set. 2011 (RU 2011 4473).
+Aggiornato dal n. I cpv. 2 dell’O del DEFR del 19 set. 2012, in vigore dal
+21 set. 2012 (RU 2012 5323).
 
 12
 
@@ -1494,7 +1494,7 @@ Algeria
 
 13
 
-Nuovo testo giusta il n. I cpv. 1 dell’O del DFE del 19 set. 2012, in vigore dal
+Nuovo testo giusta il n. I cpv. 1 dell’O del DEFR del 19 set. 2012, in vigore dal
 21 set. 2012 (RU 2012 5323).
 
 18
@@ -1840,9 +1840,9 @@ TOHAMI, Khaled
 
 14
 
-Nuovo testo giusta il n. I dell’O del DFE del 22 giu. 2011 (RU 2011 3163). Aggiornato
-dal n. I cpv. 2 dell’O del DFE del 19 set. 2012, in vigore dal 21 set. 2012
-(RU 2012 5323).
+Nuovo testo giusta il n. I dell’O del DEFR del 22 giu. 2011 (RU 2011 3163).
+Aggiornato dal n. I cpv. 2 dell’O del DEFR del 19 set. 2012, in vigore dal
+21 set. 2012 (RU 2012 5323).
 
 Anno di nascita: 1946
 Luogo di nascita: Traghen
