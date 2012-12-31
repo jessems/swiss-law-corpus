@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20120701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro la concorrenza sleale
 241
 
 (LCSl)
-del 19 dicembre 1986 (Stato 1° luglio 2012)
+del 19 dicembre 1986 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 96, 97 capoversi 1 e 2 e 122 capoverso 1
@@ -413,7 +413,7 @@ organizzazioni d’importanza nazionale o regionale che per statuto si dedicano 
 
 c.
 
-... 26
+… 26
 
 3 Le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche
 
@@ -441,13 +441,23 @@ Azioni contro il datore di lavoro
 
 Se la concorrenza sleale è stata fatta da un lavoratore o da un altro ausiliario
 nell’esercizio delle sue incombenze di servizio o d’affari, le azioni previste nell’articolo 9 capoversi 1 e 2 possono essere proposte anche contro il datore di lavoro.
+Art. 12 e 1331
+Art. 13a32
 
+Inversione dell’onere della prova
+
+1 Il giudice può esigere dall’inserzionista la prova dell’esattezza materiale delle alle-
+
+gazioni di fatto contenute nella pubblicità se, tenuto conto degli interessi legittimi
+dell’inserzionista e di ogni altra parte nel procedimento, tale esigenza sembra appropriata nel singolo caso.
 26
 
 27
 28
 29
 30
+31
+32
 
 Introdotta dal n. I della LF del 20 mar. 1992 (RU 1992 1514; FF 1992 I 312). Abrogata
 dal n. I della LF del 17 giu. 2011, con effetto dal 1° apr. 2012 (RU 2011 4909; FF 2009
@@ -459,6 +469,10 @@ FF 2009 5337).
 RS 291
 Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909;
 FF 2009 5337).
+Abrogati dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1994 375;
+FF 1993 I 609).
 
 7
 
@@ -466,81 +480,78 @@ FF 2009 5337).
 
 Concorrenza sleale
 
-… 31
-Art. 12 e 1332
-Art. 13a33
+2 … 33
 
-Inversione dell’onere della prova
+Art. 14 e 1534
 
-1 Il giudice può esigere dall’inserzionista la prova dell’esattezza materiale delle alle-
-
-gazioni di fatto contenute nella pubblicità se, tenuto conto degli interessi legittimi
-dell’inserzionista e di ogni altra parte nel procedimento, tale esigenza sembra appropriata nel singolo caso.
-2 … 34
-
-Art. 14 e 1535
-
-Capitolo 3: Disposizioni di diritto amministrativo36
+Capitolo 3: Disposizioni di diritto amministrativo35
 Art. 16
 
 Obbligo d’indicare i prezzi
 
-1 Per le merci offerte ai consumatori devono essere indicati i prezzi da pagare effet-
+1 Per le merci offerte in vendita ai consumatori devono essere indicati i prezzi da
 
-tivamente, salve le eccezioni previste dal Consiglio federale. Eccezioni sono in
-particolare ammissibili per motivi tecnici o di sicurezza. Lo stesso obbligo sussiste
-per le prestazioni di servizi designate dal Consiglio federale.
+pagare effettivamente, salvo le eccezioni previste dal Consiglio federale.36 Eccezioni
+sono in particolare ammissibili per motivi tecnici o di sicurezza. Lo stesso obbligo
+sussiste per le prestazioni di servizi designate dal Consiglio federale.
 2 Il Consiglio federale disciplina l’indicazione dei prezzi e delle mance.
-3 Ai beni e servizi misurabili sono inoltre applicabili le disposizioni dell’articolo 11
+3 ...37
 
-della legge federale del 9 giugno 197737 sulla metrologia.
+Art. 16a38
+
+Indicazione del prezzo unitario per merci e servizi misurabili
+
+1 Per merci e servizi misurabili offerti in vendita ai consumatori devono essere
+
+indicati la quantità e il prezzo, nonché il prezzo unitario per permettere di fare confronti.
+2 Il Consiglio federale può emanare disposizioni, la cui osservanza esonera dall’ob-
+
+bligo d’indicare il prezzo unitario.
 Art. 17
 
 Indicazione dei prezzi nella pubblicità
 
 Se nella pubblicità sono menzionati prezzi o riduzioni di prezzo, la loro indicazione
 è soggetta alle disposizioni emanate dal Consiglio federale.
-
-31
-32
-33
-34
-35
-36
-37
-
-8
-
-Abrogato dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Abrogati dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1994 375;
-FF 1993 I 609).
-Abrogato dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Abrogati dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012
-(RU 2011 4909; FF 2009 5337).
-RS 941.20
-
-241
-
-LCSl
-
 Art. 18
 
 Indicazioni fallaci di prezzi
 
 È vietato, usando procedimenti che possono indurre in errore:
+
+33
+34
+35
+36
+37
+38
+
+8
+
 a.
 
 indicare prezzi;
 
 b.
 
-annunciare riduzioni di prezzo o
+annunciare riduzioni di prezzo; o
+
+Abrogato dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Abrogati dal n. II 15 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012
+(RU 2011 4909; FF 2009 5337).
+Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
+1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+Abrogato dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, con effetto dal 1° gen.
+2013 (RU 2012 6235; FF 2010 7073).
+Introdotto dall’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal 1° gen.
+2013 (RU 2012 6235; FF 2010 7073).
+
+241
+
+LCSl
 
 c.
 
@@ -555,11 +566,7 @@ Obbligo d’informare
 menti in quanto necessario per l’accertamento dei fatti.
 2 Sottostanno all’obbligo d’informare:
 
-a.
-
-le persone e le ditte che offrono merci al consumatore o le producono, ne
-fanno commercio o le acquistano;
-
+a.39 le persone e le ditte che offrono in vendita merci al consumatore o le producono, ne fanno commercio o le acquistano;
 b.
 
 le persone e le ditte che offrono servizi, li forniscono, li procurano o ne fanno uso;
@@ -575,11 +582,11 @@ le organizzazioni d’importanza nazionale o regionale che per statuto si dedica
 3 L’obbligo
 
 d’informare decade se la deposizione può essere rifiutata giusta
-l’articolo 42 della legge del 4 dicembre 194738 di procedura civile federale.
+l’articolo 42 della legge del 4 dicembre 194740 di procedura civile federale.
 
 4 Rimangono salve le disposizioni del Codice di procedura penale del 5 ottobre
 
-200739 e le disposizioni cantonali di procedura amministrativa.40
+200741 e le disposizioni cantonali di procedura amministrativa.42
 Art. 20
 
 Esecuzione
@@ -587,7 +594,7 @@ Esecuzione
 1 L’esecuzione compete ai Cantoni, l’alta vigilanza alla Confederazione.
 2 Il Consiglio federale emana le disposizioni esecutive.
 
-Capitolo 3a: Collaborazione con le autorità estere di vigilanza41
+Capitolo 3a: Collaborazione con le autorità estere di vigilanza43
 Art. 21
 
 Collaborazione
@@ -596,12 +603,19 @@ Collaborazione
 
 rare con le autorità estere competenti e con organizzazioni o enti internazionali e, in
 particolare, coordinare le indagini, sempre che:
+a.
 
-38
 39
 40
 41
+42
+43
 
+tale collaborazione sia necessaria per lottare contro le pratiche d’affari sleali;
+e
+
+Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
+1° gen. 2013 (RU 2012 6235; FF 2010 7073).
 RS 273
 RS 312.0
 Nuovo testo giusta il n. II 7 dell’all. 1 al Codice di procedura penale del 5 ott. 2007,
@@ -614,11 +628,6 @@ Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 201
 241
 
 Concorrenza sleale
-
-a.
-
-tale collaborazione sia necessaria per lottare contro le pratiche d’affari sleali;
-e
 
 b.
 
@@ -656,30 +665,30 @@ il blocco di caselle postali.
 2 Esse possono comunicare i dati se i destinatari garantiscono la reciprocità e assicu-
 
 rano di trattare i dati unicamente per combattere le pratiche d’affari sleali. È fatto
-salvo l’articolo 6 della legge federale del 19 giugno 199242 sulla protezione dei dati.
+salvo l’articolo 6 della legge federale del 19 giugno 199244 sulla protezione dei dati.
 3 Se il destinatario dei dati è un’organizzazione internazionale o un ente internazio-
 
 nale, i dati possono essere comunicati anche in assenza di reciprocità.
 
 Capitolo 4: Disposizioni penali
-Art. 2343
+Art. 2345
 
 Concorrenza sleale
 
 1 Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli
 
 articoli 3, 4, 4a, 5 o 6 è punito, a querela di parte, con una pena detentiva sino a tre
-anni o con una pena pecuniaria.44
+anni o con una pena pecuniaria.46
 2 Può sporgere querela chiunque è legittimato all’azione civile secondo gli articoli 9
 
 e 10.
-3 La Confederazione ha i diritti procedurali di un accusatore privato.45
-
-42
-43
+3 La Confederazione ha i diritti procedurali di un accusatore privato.47
 
 44
 45
+
+46
+47
 
 10
 
@@ -688,7 +697,7 @@ Nuovo testo giusta il n. 1 dall’art. 2 del DF del 7 ott. 2005 che approva e tr
 diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot.
 aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371; FF 2004 6189).
 Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
-in vigore dal 1° gen. 2007 (RU 2006 3459).
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 Introdotto dal n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012 (RU 2011 4909;
 FF 2009 5337).
 
@@ -700,12 +709,9 @@ Art. 24
 
 Violazione dell’obbligo d’indicare i prezzi al consumatore
 
-1 Chiunque, intenzionalmente,
+1 Chiunque, intenzionalmente:48
 
-a.
-
-disattende l’obbligo di indicare i prezzi (art. 16);
-
+a.49 viola l’obbligo di indicare i prezzi (art. 16) o il prezzo unitario (art. 16a);
 b.
 
 contravviene alle prescrizioni sull’indicazione dei prezzi nella pubblicità
@@ -720,39 +726,51 @@ d.
 disattende l’obbligo di informare in materia d’indicazione dei prezzi
 (art. 19);
 
-e.
-
-contravviene alle prescrizioni esecutive del Consiglio federale in merito
-all’indicazione dei prezzi (art. 16 e 20),
-
-è punito con una multa sino a 20 000 franchi.46
+e.50 contravviene alle disposizioni esecutive del Consiglio federale in merito
+all’indicazione dei prezzi e all’indicazione del prezzo unitario (art. 16, 16a
+e 20),
+è punito con una multa sino a 20 000 franchi.51
 2 Se l’autore ha agito per negligenza, la pena è della multa.
 
-Art. 2547
+Art. 2552
 Art. 26
 
 Infrazioni commesse nell’azienda
 
 Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli articoli
-6 e 7 della legge federale del 22 marzo 197448 sul diritto penale amministrativo.
+6 e 7 della legge federale del 22 marzo 197453 sul diritto penale amministrativo.
 Art. 27
 
 Perseguimento penale
 
 1 Il perseguimento penale spetta ai Cantoni.
 2 Le autorità cantonali comunicano al Ministero pubblico della Confederazione e al
-Dipartimento federale dell’economia, in copia integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e tutte le decisioni di non doversi
-procedere.49
+Dipartimento federale dell’economia, della formazione e della ricerca54, in copia
+integrale, immediatamente e gratuitamente, tutte le sentenze, tutti i decreti penali e
+tutte le decisioni di non doversi procedere.55
 
-46
-47
 48
 49
+50
+51
+52
+53
+54
+55
 
+Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
+1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
+1° gen. 2013 (RU 2012 6235; FF 2010 7073).
+Nuovo testo giusta l’art. 26 della LF del 17 giu. 2011 sulla metrologia, in vigore dal
+1° gen. 2013 (RU 2012 6235; FF 2010 7073).
 Nuovo testo giusta l’art. 333 del Codice penale, nella versione della LF del 13 dic. 2002,
-in vigore dal 1° gen. 2007 (RU 2006 3459).
-Abrogato dal n. I della LF del 24 mar. 1995 (RU 1995 4086; FF 1994 III 403).
+in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° nov. 1995 (RU 1995 4086;
+FF 1994 III 403).
 RS 313.0
+Nuova espr. giusta il n. I 5 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
+vigore dal 1° gen. 2013 (RU 2012 3655).
 Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 1° apr. 2012
 (RU 2011 4909; FF 2009 5337).
 
@@ -767,7 +785,7 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-La legge federale del 30 settembre 194350 sulla concorrenza sleale è abrogata.
+La legge federale del 30 settembre 194356 sulla concorrenza sleale è abrogata.
 Art. 29
 
 Referendum ed entrata in vigore
@@ -775,10 +793,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 198851
+Data dell’entrata in vigore: 1° marzo 198857
 
-50
-51
+56
+57
 
 12
 

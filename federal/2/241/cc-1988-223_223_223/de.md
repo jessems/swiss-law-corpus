@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Bundesgesetz vom 19. Dezember 1986 gegen den unlauteren Wettbewerb (UWG)"
 short: "UWG"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20120701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ gegen den unlauteren Wettbewerb
 241
 
 (UWG)
-vom 19. Dezember 1986 (Stand am 1. Juli 2012)
+vom 19. Dezember 1986 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 96, 97 Absätze 1 und 2 und 122 Absatz 1
@@ -454,20 +454,19 @@ Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 
 Unlauterer Wettbewerb
 
-…30
-Art. 12 und 1331
-Art. 13a32
+Art. 12 und 1330
+Art. 13a31
 
 Beweislastumkehr
 
 1 Der Richter kann vom Werbenden den Beweis für die Richtigkeit von in der Wer-
 
 bung enthaltenen Tatsachenbehauptungen verlangen, wenn dies unter Berücksichtigung der berechtigten Interessen des Werbenden und anderer am Verfahren beteiligter Personen im Einzelfall angemessen erscheint.
-2 …33
+2 …32
 
-Art. 14 und 1534
+Art. 14 und 1533
 
-3. Kapitel: Verwaltungsrechtliche Bestimmungen35
+3. Kapitel: Verwaltungsrechtliche Bestimmungen34
 Art. 16
 
 Pflicht zur Preisbekanntgabe
@@ -478,15 +477,21 @@ lich zu bezahlende Preis bekannt zu geben, soweit der Bundesrat keine Ausnahmen
 vorsieht. Ausnahmen sind insbesondere aus technischen oder Sicherheitsgründen
 zulässig. Dieselbe Pflicht besteht für die vom Bundesrat bezeichneten Dienstleistungen.
 2 Der Bundesrat regelt die Bekanntgabe von Preisen und Trinkgeldern.
-3 Für messbare Güter und Leistungen gelten zudem die Bestimmungen von Arti-
+3 …35
 
-kel 11 des Bundesgesetzes vom 9. Juni 197736 über das Messwesen.
-Art. 17
+Art. 16a36
 
-Preisbekanntgabe in der Werbung
+Grundpreisbekanntgabe für messbare Waren und Dienstleistungen
 
-Werden Preise oder Preisreduktionen in der Werbung angezeigt, so richtet sich deren
-Bekanntgabe nach den vom Bundesrat zu erlassenden Bestimmungen.
+1 Für
+
+messbare Waren und Dienstleistungen, die dem Konsumenten zum Kauf
+angeboten werden, sind Menge und Preis anzugeben und deren Vergleichbarkeit
+durch Grundpreisbekanntgabe zu gewährleisten.
+
+2 Der Bundesrat kann Vorschriften erlassen, deren Einhaltung von der Pflicht zur
+
+Grundpreisbekanntgabe befreit.
 
 30
 31
@@ -498,8 +503,6 @@ Bekanntgabe nach den vom Bundesrat zu erlassenden Bestimmungen.
 
 8
 
-Gliederungstitel aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom
-19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008, mit
 Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. April 1994
@@ -510,12 +513,21 @@ Aufgehoben durch Anhang 1 Ziff. II 15 der Zivilprozessordnung vom 19. Dez. 2008,
 Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
 (AS 2011 4909; BBl 2009 6151).
-SR 941.20
+Aufgehoben durch Art. 26 des Messgesetzes vom 17. Juni 2011, mit Wirkung seit
+1. Jan. 2013 (AS 2012 6235; BBl 2010 8013).
+Eingefügt durch Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013
+(AS 2012 6235; BBl 2010 8013).
 
 241
 
 UWG
 
+Art. 17
+
+Preisbekanntgabe in der Werbung
+
+Werden Preise oder Preisreduktionen in der Werbung angezeigt, so richtet sich deren
+Bekanntgabe nach den vom Bundesrat zu erlassenden Bestimmungen.
 Art. 18
 
 Irreführende Preisbekanntgabe
@@ -573,6 +585,21 @@ Vollzug
 1 Der Vollzug obliegt den Kantonen, die Oberaufsicht dem Bund.
 2 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
+37
+38
+39
+
+SR 273
+SR 312.0
+Fassung gemäss Anhang 1 Ziff. II 7 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
+seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+
+9
+
+241
+
+Unlauterer Wettbewerb
+
 3a. Kapitel:40 Zusammenarbeit mit ausländischen Aufsichtsbehörden
 Art. 21
 
@@ -582,25 +609,6 @@ Zusammenarbeit
 
 zuständigen ausländischen Behörden sowie mit internationalen Organisationen oder
 Gremien zusammenarbeiten und insbesondere Erhebungen koordinieren, sofern:
-
-37
-38
-39
-40
-
-SR 273
-SR 312.0
-Fassung gemäss Anhang 1 Ziff. II 7 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
-(AS 2011 4909; BBl 2009 6151).
-
-9
-
-241
-
-Unlauterer Wettbewerb
-
 a.
 
 dies zur Bekämpfung unlauteren Geschäftsgebarens erforderlich ist; und
@@ -648,6 +656,19 @@ bleibt vorbehalten.
 internationales Gremium, so können sie die Daten auch ohne Gegenrecht bekannt
 geben.
 
+40
+41
+
+10
+
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
+(AS 2011 4909; BBl 2009 6151).
+SR 235.1
+
+241
+
+UWG
+
 4. Kapitel: Strafbestimmungen
 Art. 2342
 
@@ -660,26 +681,6 @@ wird auf Antrag mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
 ist.
 3 Der Bund hat im Verfahren die Rechte eines Privatklägers.44
-41
-42
-
-43
-44
-
-10
-
-SR 235.1
-Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
-Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption,
-in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
-(AS 2011 4909; BBl 2009 6151).
-
-241
-
-UWG
 
 Art. 24
 
@@ -687,10 +688,8 @@ Verletzung der Pflicht zur Preisbekanntgabe an Konsumenten
 
 1 Wer vorsätzlich:
 
-a.
-
-die Pflicht zur Preisbekanntgabe (Art. 16) verletzt;
-
+a.45 die Pflicht zur Preisbekanntgabe (Art. 16) oder zur Grundpreisbekanntgabe
+(Art. 16a) verletzt;
 b.
 
 den Vorschriften über die Preisbekanntgabe in der Werbung (Art. 17) zuwiderhandelt;
@@ -704,21 +703,50 @@ d.
 die Auskunftspflicht im Zusammenhang mit der Preisbekanntgabe (Art. 19)
 verletzt;
 
-e.
-
-den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe
-(Art. 16 und 20) zuwiderhandelt,
-
-wird mit Busse bis zu 20 000 Franken bestraft.45
+e.46 den Ausführungsvorschriften des Bundesrates über die Preisbekanntgabe
+oder die Grundpreisbekanntgabe (Art. 16, 16a und 20) zuwiderhandelt,
+wird mit Busse bis zu 20 000 Franken bestraft.47
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
-Art. 2546
+Art. 2548
+
+42
+
+43
+44
+45
+46
+47
+48
+
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 7. Okt. 2005 über die Genehmigung und die
+Umsetzung des Strafrechtsübereink. und des Zusatzprot. des Europarates über Korruption,
+in Kraft seit 1. Juli 2006 (AS 2006 2371; BBl 2004 6983).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
+(AS 2011 4909; BBl 2009 6151).
+Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013
+(AS 2012 6235; BBl 2010 8013).
+Fassung gemäss Art. 26 des Messgesetzes vom 17. Juni 2011, in Kraft seit 1. Jan. 2013
+(AS 2012 6235; BBl 2010 8013).
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Aufgehoben durch Ziff. I des BG vom 24. März 1995, mit Wirkung seit 1. Nov. 1995
+(AS 1995 4086; BBl 1994 III 442).
+
+11
+
+241
+
+Unlauterer Wettbewerb
+
 Art. 26
 
 Widerhandlungen in Geschäftsbetrieben
 
 Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind
-die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197447 anwendbar.
+die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197449 anwendbar.
 Art. 27
 
 Strafverfolgung
@@ -727,36 +755,16 @@ Strafverfolgung
 2 Die
 
 kantonalen Behörden teilen sämtliche Urteile, Strafbescheide und Einstellungsbeschlüsse unverzüglich und unentgeltlich in vollständiger Ausführung der
-Bundesanwaltschaft und dem Eidgenössischen Volkswirtschaftsdepartement mit.48
+Bundesanwaltschaft und dem Eidgenössischen Departement für Wirtschaft, Bildung
+und Forschung50 mit.51
 
 5. Kapitel: Schlussbestimmungen
 Art. 28
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 30. September 194349 über den unlauteren Wettbewerb wird
+Das Bundesgesetz vom 30. September 194352 über den unlauteren Wettbewerb wird
 aufgehoben.
-
-45
-46
-47
-48
-49
-
-Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-Aufgehoben durch Ziff. I des BG vom 24. März 1995 (AS 1995 4086; BBl 1994 III 442).
-SR 313.0
-Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
-(AS 2011 4909; BBl 2009 6151).
-[BS 2 951; AS 1962 1047 Art. 2, 1978 2057]
-
-11
-
-241
-
-Unlauterer Wettbewerb
-
 Art. 29
 
 Referendum und Inkrafttreten
@@ -764,10 +772,20 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 198850
+Datum des Inkrafttretens: 1. März 198853
 
+49
 50
+51
+52
+53
 
 12
 
+SR 313.0
+Ausdruck gemäss Ziff. I 5 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 1. April 2012
+(AS 2011 4909; BBl 2009 6151).
+[BS 2 951; AS 1962 1047 Art. 2, 1978 2057]
 BRB vom 14. Dez. 1987
