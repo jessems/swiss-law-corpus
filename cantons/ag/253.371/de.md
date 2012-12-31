@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.371"
 title: "Verordnung über die Organisation des Jugendheims Aarburg"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.371/versions/1005/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.371/versions/1626/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/345"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation des Jugendheims Aarburg
 
-Vom 21.01.2004 (Stand 01.01.2011)
+Vom 21.01.2004 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 1. Strafrechtlicher und administrativer Freiheitsentzug
 
-<sup>1</sup> Der Kanton Aargau unterhält auf der Aarburg ein Jugendheim für männliche Jugendliche, die gerichtlich zum Vollzug strafrechtlicher Sanktionen oder administrativ zum Vollzug vormundschaftlicher Massnahmen eingewiesen werden.
+<sup>1</sup> Der Kanton Aargau unterhält auf der Aarburg ein Jugendheim für männliche Jugendliche, die gerichtlich zum Vollzug strafrechtlicher Sanktionen oder administrativ zum Vollzug von Massnahmen des Kindes- und Erwachsenenschutzes eingewiesen werden. \*
 
 <sup>2</sup> In das Jugendheim werden aufgenommen:
 
@@ -62,7 +62,7 @@ beschliesst:
 - b) führt den Vorsitz in der Leitungskonferenz und vertritt das Heim nach aussen;
 - c) entscheidet über den Erlass, die Änderung und die Aufhebung der Hausordnungen, Konzepte und Reglemente und legt sie der Aufsichtsbehörde zur Genehmigung vor;
 - d) \* bestimmt seine Stellvertretung mit Genehmigung des Departements Volkswirtschaft und Inneres;
-- e) \* ist für den richtigen Vollzug der angeordneten strafrechtlichen Sanktionen und vormundschaftlichen Massnahmen, für die Aufrechterhaltung von Ordnung und Sicherheit sowie für das Disziplinarwesen im Heim verantwortlich;
+- e) \* ist für den richtigen Vollzug der angeordneten strafrechtlichen Sanktionen und Massnahmen des Kindes- und Erwachsenenschutzes, für die Aufrechterhaltung von Ordnung und Sicherheit sowie für das Disziplinarwesen im Heim verantwortlich;
 - f) sorgt für effiziente und kostengünstige Betriebsabläufe;
 - g) leitet das Bau- und Unterhaltswesen;
 - h) beantragt die Aufhebung bestehender und die Einführung neuer pädagogischer Betreuungsformen, Gewerbe und Ausbildungseinrichtungen;
@@ -92,7 +92,7 @@ beschliesst:
 
 <sup>1</sup> Die Leitungskonferenz setzt sich zusammen aus der Direktorin oder dem Direktor, der Erziehungsleiterin oder dem Erziehungsleiter und der Ausbildungsleiterin oder dem Ausbildungsleiter. Die Direktorin oder der Direktor führt den Vorsitz. \*
 
-<sup>2</sup> Die Mitglieder der Leitungskonferenz beraten und unterstützen die Direktorin oder den Direktor in Fragen des richtigen Vollzugs der angeordneten strafrechtlichen Sanktionen und vormundschaftlichen Massnahmen, insbesondere in Bezug auf die Ausbildung und den Arbeitseinsatz der Eingewiesenen, sowie in Fragen der Aufrechterhaltung von Ordnung und Sicherheit im Heim. \*
+<sup>2</sup> Die Mitglieder der Leitungskonferenz beraten und unterstützen die Direktorin oder den Direktor in Fragen des richtigen Vollzugs der angeordneten strafrechtlichen Sanktionen und Massnahmen des Kindes- und Erwachsenenschutzes, insbesondere in Bezug auf die Ausbildung und den Arbeitseinsatz der Eingewiesenen, sowie in Fragen der Aufrechterhaltung von Ordnung und Sicherheit im Heim. \*
 
 <sup>3</sup> Bei Bedarf können weitere von der Direktorin oder dem Direktor bestimmte Mitarbeitende mit beratender Stimme an den Sitzungen der Leitungskonferenz teilnehmen. \*
 
@@ -140,7 +140,7 @@ beschliesst:
 
 <sup>2</sup> Die Beiträge der Eingewiesenen, der Eltern oder der unterstützungspflichtigen Gemeinwesen richten sich nach den einschlägigen Bestimmungen und interkantonalen Vereinbarungen.
 
-<sup>2<sup>bis</sup></sup> Die Kostenverlegung bei Aufenthalten von administrativ zum Vollzug vormundschaftlicher Massnahmen Eingewiesenen erfolgt nach den einschlägigen Bestimmungen der Betreuungsgesetzgebung über die Kostenverteilung bei Aufenthalten in stationären Kinder- und Jugendeinrichtungen. \*
+<sup>2<sup>bis</sup></sup> Die Kostenverlegung bei Aufenthalten von administrativ zum Vollzug von Massnahmen des Kindes- und Erwachsenenschutzes Eingewiesenen erfolgt nach den einschlägigen Bestimmungen der Betreuungsgesetzgebung über die Kostenverteilung bei Aufenthalten in stationären Kinder- und Jugendeinrichtungen. \*
 
 <sup>3</sup> Nicht vom Kostgeld gedeckte Auslagen sind von den Eingewiesenen, deren Eltern oder den unterstützungspflichtigen Gemeinwesen zu tragen. Die Deckung dieser Kosten ist nach Möglichkeit vorgängig sicherzustellen.
 
@@ -270,6 +270,10 @@ Pfirter
 | 23.06.2010 | 01.01.2011 | § 14 Abs. 3 | geändert | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 15 Abs. 1 | geändert | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 15 Abs. 2 | geändert | 2010/5-12 |
+| 30.05.2012 | 01.01.2013 | § 1 Abs. 1 | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 4 Abs. 1, lit. e) | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 7 Abs. 2 | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 12 Abs. 2<sup>bis</sup> | geändert | 2012/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -278,6 +282,7 @@ Pfirter
 | Erlass | 21.01.2004 | 01.03.2004 | Erstfassung | 2004 S. 8 |
 | Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 455 |
 | Ingress | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 1 Abs. 2, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 2 Abs. 1, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 2 Abs. 1, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
@@ -285,6 +290,7 @@ Pfirter
 | § 4 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 4 Abs. 1, lit. d) | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 368 |
 | § 4 Abs. 1, lit. e) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 4 Abs. 1, lit. e) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 4 Abs. 1, lit. k) | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 368 |
 | § 4 Abs. 1, lit. l) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 334 |
 | § 4 Abs. 1, lit. m) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 334 |
@@ -298,6 +304,7 @@ Pfirter
 | § 6 Abs. 1, lit. c) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 7 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 7 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 7 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 7 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 10 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 369 |
 | § 10 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 369 |
@@ -306,6 +313,7 @@ Pfirter
 | § 10 Abs. 2, lit. d) | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 334 |
 | § 11 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 353 |
 | § 12 Abs. 2<sup>bis</sup> | 08.11.2006 | 01.01.2007 | eingefügt | 2006 S. 214 |
+| § 12 Abs. 2<sup>bis</sup> | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 13 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 13 Abs. 2 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 13 Abs. 2, lit. b) | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
