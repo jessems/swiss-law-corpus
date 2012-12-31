@@ -3,216 +3,147 @@ jurisdiction: "OW"
 number: "211.4"
 title: "Einführungsgesetz zum Partnerschaftsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/69692/de"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/211.4/versions/1669/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13658"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.4
-Einführungsgesetz
-zum Partnerschaftsgesetz
-vom 25. Oktober 20071
+
+Einführungsgesetz<br>zum Partnerschaftsgesetz
+
+(EG PartG)
+
+vom 25.10.2007 (Stand 01.01.2013)
 
 Der Kantonsrat des Kantons Obwalden,
-in Ausführung des Bundesgesetzes über die eingetragene Partnerschaft
-gleichgeschlechtlicher Paare (Partnerschaftsgesetz) vom 18. Juni 20042,
-gestützt auf Artikel 60 der Kantonsverfassung vom 19. Mai 19683,
+
+in Ausführung des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz) vom 18. Juni 2004[^1],
+
+gestützt auf Artikel 60 der Kantonsverfassung vom 19. Mai 1968[^2],
+
 beschliesst:
 
-I. Einleitung
-Art. 1
+# 1. Einleitung
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Dieses Gesetz vollzieht das Partnerschaftsgesetz4, das die Begründung,
-Wirkung und Auflösung der eingetragenen Partnerschaft gleichgeschlechtlicher Paare regelt.
-Art. 2
+<sup>1</sup> Dieses Gesetz vollzieht das Partnerschaftsgesetz[^3], das die Begründung, Wirkung und Auflösung der eingetragenen Partnerschaft gleichgeschlechtlicher Paare regelt.
 
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
-Die Vorschriften dieses Gesetzes gelten auch für alle öffentlich-rechtlichen
-Körperschaften und Anstalten des Kantons.
+<sup>1</sup> Die Vorschriften dieses Gesetzes gelten auch für alle öffentlich-rechtlichen Körperschaften und Anstalten des Kantons.
 
-II. Die eingetragene Partnerschaft
-A. Allgemeine Bestimmungen
-Art. 3
+# 2. Die eingetragene Partnerschaft
 
-Grundsatz
+## 2.1. Allgemeine Bestimmungen
 
-1
+###### Art. 3 Grundsatz
 
-Die eingetragene Partnerschaft ist in ihren Wirkungen
-gleichgestellt, wo es das Bundesrecht vorsieht.
+<sup>1</sup> Die eingetragene Partnerschaft ist in ihren Wirkungen der Ehe gleichgestellt, wo es das Bundesrecht vorsieht.
 
-der
+<sup>2</sup> Überdies ist die eingetragene Partnerschaft in ihren Wirkungen der Ehe in den folgenden kantonalen Bereichen gleichgestellt:
 
-Ehe
+- a. Personalrecht;
+- b. Abgaberecht und Steuerrecht;
+- c. Sozialhilferecht;
+- d. Gesundheitsrecht (Patientenrechte);
+- e. Bestattungswesen.
 
-2
+###### Art. 4 \* Zuständigkeiten a. Verweis auf das Recht für Ehegatten
 
-Überdies ist die eingetragene Partnerschaft in ihren Wirkungen der Ehe in
-den folgenden kantonalen Bereichen gleichgestellt:
-a. Personalrecht,
-b. Abgaberecht und Steuerrecht,
-c. Sozialhilferecht,
-d. Gesundheitsrecht (Patientenrechte),
-e. Bestattungswesen.
-Art. 45
+<sup>1</sup> Die Zuständigkeiten bestimmen sich sinngemäss nach dem Recht für Ehegatten, soweit sie dieses oder ein anderes Gesetz nicht anders zuweist.
 
-Zuständigkeiten
-a. Verweis auf das Recht für Ehegatten
+###### Art. 5 b. Zivilstandsamt
 
-Die Zuständigkeiten bestimmen sich sinngemäss nach dem Recht für
-Ehegatten, soweit sie dieses oder ein anderes Gesetz nicht anders zuweist.
+<sup>1</sup> Das Zivilstandsamt vollzieht die Eintragung und erfasst die Auflösung der Partnerschaft.
 
-1
-2
-3
-4
-5
+<sup>2</sup> Im Übrigen erfüllt das Zivilstandsamt die weiteren ihm vom Bundesrecht zugewiesenen Aufgaben.
 
-ABl 2007, 1755; geändert durch das Gesetz über die Justizreform vom 21. Mai 2010,
-in Kraft seit 1. Januar 2011 (ABl 2010, 1030/1048 Ziff. I. 9. und 1327)
-SR 211.231
-GDB 101
-SR 211.231
-Fassung gemäss Gesetz über die Justizreform (Ziff. I. 9.)
+###### Art. 6 \* c. Einwohnergemeinderat
 
-Einführungsgesetz zum Partnerschaftsgesetz
+<sup>1</sup> Der Einwohnergemeinderat am Wohnsitz einer Partnerin oder eines Partners erhebt von Amtes wegen die Ungültigkeitsklage.
 
-Art. 5
+###### Art. 7–8 \* …
 
-211.4
+###### Art. 9 Verfahren a. Eintragungsverfahren
 
-b. Zivilstandsamt
+<sup>1</sup> Das Verfahren der Eintragung richtet sich nach den Ausführungsbestimmungen des Bundesrates, insbesondere der Zivilstandsverordnung[^4].
 
-1
+<sup>2</sup> Das Zivilstandsamt vereinbart mit den gesuchstellenden Personen einen Zeitpunkt für die Beurkundung.
 
-Das Zivilstandsamt vollzieht die Eintragung und erfasst die Auflösung der
-Partnerschaft.
+<sup>3</sup> Die Beurkundung findet in der Regel im Trauungslokal und während den Öffnungszeiten des Zivilstandsamtes statt.
 
-2
+###### Art. 10 \* …
 
-Im Übrigen erfüllt das Zivilstandsamt die weiteren ihm vom Bundesrecht
-zugewiesenen Aufgaben.
-Art. 6
+## 2.2. Besondere Bestimmungen
 
-c. Vormundschaftsbehörde
+###### Art. 11 Kinder der Partnerin oder des Partners
 
-Die Vormundschaftsbehörde am Wohnsitz einer Partnerin oder eines
-Partners erhebt von Amtes wegen die Ungültigkeitsklage.
-Art. 7 und 86
+<sup>1</sup> Bei der Berechnung des Lebensbedarfs nach Art. 4 Abs. 2 Satz 2 der Verordnung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen[^5] sind das anrechenbare Einkommen und die anrechenbaren Ausgaben eines eingetragenen Partners oder einer eingetragenen Partnerin zu berücksichtigen.
 
-Art. 9
-1
+###### Art. 12 Ausstandsgrund und Zeugnisverweigerungsrecht
 
-Verfahren
-a. Eintragungsverfahren
+<sup>1</sup> Die eingetragene Partnerschaft ist in den von der kantonalen Gesetzgebung vorgesehenen Fällen Grund für den Ausstand (Ausschluss und Ablehnung) sowie das Zeugnisverweigerungsrecht.
 
-Das
-Verfahren
-der
-Ausführungsbestimmungen
-Zivilstandsverordnung7.
+# 3. Übergangs- und Schlussbestimmungen
 
-Eintragung
-richtet
-des
-Bundesrates,
+###### Art. 13 Ausführungsbestimmungen
 
-sich
-nach
-insbesondere
+<sup>1</sup> Der Regierungsrat kann durch Ausführungsbestimmungen die in Art. 3 Abs. 2 dieses Gesetzes genannten Rechtsbereiche ausweiten oder einschränken, soweit eine stossende Ungleichbehandlung der eingetragenen Partnerschaft zur Ehe vorliegt.
 
-den
-der
+###### Art. 14 Übergangsbestimmungen
 
-2
+<sup>1</sup> Dieses Gesetz findet auch Anwendung auf alle Verfahren, die im Zeitpunkt seines Inkrafttretens hängig sind.
 
-Das Zivilstandsamt vereinbart mit den gesuchstellenden Personen einen
-Zeitpunkt für die Beurkundung.
+<sup>2</sup> Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre Wirkung.
 
-3
+###### Art. 15 Aufhebung und Änderung bisherigen Rechts
 
-Die Beurkundung findet in der Regel im Trauungslokal und während den
-Öffnungszeiten des Zivilstandsamtes statt.
-Art. 108
+<sup>1</sup> Die Aufhebung und Änderung bisherigen Rechts wird im Anhang geregelt.[^6]
 
-B. Besondere Bestimmungen
-Art. 11
+###### Art. 16 Inkrafttreten
 
-Kinder der Partnerin oder des Partners
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^7] Es unterliegt dem fakultativen Referendum.
 
-Bei der Berechnung des Lebensbedarfs nach Art. 4 Abs. 2 Satz 2 der
-Verordnung über das Inkasso und die Bevorschussung von
-Unterhaltsbeiträgen9 sind das anrechenbare Einkommen und die
-anrechenbaren Ausgaben eines eingetragenen Partners oder einer
-eingetragenen Partnerin zu berücksichtigen.
-Art. 12
+**Informationen zum Erlass**
 
-Ausstandsgrund und Zeugnisverweigerungsrecht
+Ursprüngliche Fundstelle: OGS 2007, 65
 
-Die eingetragene Partnerschaft ist in den von der kantonalen Gesetzgebung
-vorgesehenen Fällen Grund für den Ausstand (Ausschluss und Ablehnung)
-sowie das Zeugnisverweigerungsrecht.
+geändert durch
 
-III. Übergangs- und Schlussbestimmungen
-Art. 13
+- das Gesetz über die Justizreform vom 21. Mai 2010, in Kraft seit 1. Januar 2011 (OGS 2010, 33 und 41),
+- den Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
 
-Ausführungsbestimmungen
+OGS 2007, 65
 
-Der Regierungsrat kann durch Ausführungsbestimmungen die in Art. 3
-Abs. 2 dieses Gesetzes genannten Rechtsbereiche ausweiten oder
-einschränken,
-soweit
-eine
-stossende
-Ungleichbehandlung
-der
-eingetragenen Partnerschaft zur Ehe vorliegt.
+# Änderungstabelle - Nach Beschluss
 
-6
-7
-8
-9
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.10.2007 | 01.01.2008 | Erlass | Erstfassung | OGS 2007, 65 |
+| 21.05.2010 | 01.01.2011 | Art. 4 | totalrevidiert | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 7 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 8 | aufgehoben | OGS 2010, 33 |
+| 21.05.2010 | 01.01.2011 | Art. 10 | aufgehoben | OGS 2010, 33 |
+| 03.05.2012 | 01.01.2013 | Art. 6 | totalrevidiert | OGS 2012, 29 |
 
-Aufgehoben durch das Gesetz über die Justizreform (Ziff. I. 9.)
-SR 211.112.2
-Aufgehoben durch das Gesetz über die Justizreform (Ziff. I. 9.)
-GDB 870.12
+# Änderungstabelle - Nach Artikel
 
-Einführungsgesetz zum Partnerschaftsgesetz
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.10.2007 | 01.01.2008 | Erstfassung | OGS 2007, 65 |
+| Art. 4 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
+| Art. 6 | 03.05.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 29 |
+| Art. 7 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 8 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
+| Art. 10 | 21.05.2010 | 01.01.2011 | aufgehoben | OGS 2010, 33 |
 
-Art. 14
-
-211.4
-
-Übergangsbestimmungen
-
-1
-
-Dieses Gesetz findet auch Anwendung auf alle Verfahren, die im Zeitpunkt
-seines Inkrafttretens hängig sind.
-
-2
-
-Prozesshandlungen, die nach bisherigem Recht erfolgt sind, behalten ihre
-Wirkung.
-Art. 15
-
-Aufhebung und Änderung bisherigen Rechts
-
-Die Aufhebung und Änderung bisherigen Rechts wird im Anhang10 geregelt.
-Art. 16
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.11 Es unterliegt
-dem fakultativen Referendum.
-
-10
-11
-
-ABl 2007, 1758
-Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt (ABl 2007, 1975)
+[^1]: SR 211.231
+[^2]: GDB 101.0
+[^3]: SR 211.231
+[^4]: SR 211.112.2
+[^5]: GDB 870.12
+[^6]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 2007, 65 konsultiert werden. Die Ausführungsbestimmungen zur Verordnung über den Heimatschein vom 9. Juni 1981 (OGS 1983, 16, OGS 1995, 50) und der Gebührentarif im Zivilstandswesen vom 1. Dezember 1987 (OGS 1989, 50, OGS 1993, 125) werden aufgehoben
+[^7]: Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt (OGS 2007, 78)
