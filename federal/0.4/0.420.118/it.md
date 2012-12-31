@@ -4,285 +4,153 @@ sr: "0.420.118"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/7"
 title: "Accordo del 7 dicembre 2007 tra il Consiglio federale svizzero e il Governo della Repubblica del Sudafrica sulla cooperazione scientifica e tecnologica"
 lang: "it"
-version: "2007-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/7/20071207/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-7-20071207-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/7/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2008-7-20130101-it-xml-2.xml"
+format: "akn"
 ---
 
 0.420.118
 
-Traduzione1
+RU **2008** 15
 
-Accordo
-tra il Consiglio federale svizzero
-e il Governo della Repubblica del Sudafrica
-sulla cooperazione scientifica e tecnologica
+Traduzione
+
+Accordo<br>tra il Consiglio federale svizzero<br>e il Governo della Repubblica del Sudafrica<br>sulla cooperazione scientifica e tecnologica
+
 Concluso il 7 dicembre 2007
+
 Entrato in vigore il 7 dicembre 2007
 
-(Stato 7 dicembre 2007)
+(Stato 1° gennaio 2013)
 
-Ingresso
-Il Consiglio federale svizzero
-e
-il Governo della Repubblica del Sudafrica
+# Ingresso
+
+Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica del Sudafrica
+
 (di seguito denominati «Parti contraenti» e al singolare «Parte contraente»),
+
 desiderosi di sviluppare la cooperazione scientifica e tecnologica fra i due Paesi,
-considerando che le relazioni scientifiche e tecnologiche devono essere sviluppate
-nel mutuo interesse dei due Paesi,
-considerando che il potenziamento della cooperazione scientifica e tecnologica
-favorirà l’ulteriore sviluppo delle relazioni amichevoli esistenti fra i due Paesi,
+
+considerando che le relazioni scientifiche e tecnologiche devono essere sviluppate nel mutuo interesse dei due Paesi,
+
+considerando che il potenziamento della cooperazione scientifica e tecnologica favorirà l’ulteriore sviluppo delle relazioni amichevoli esistenti fra i due Paesi,
+
 hanno convenuto quanto segue:
-Art. 1
 
-Scopo
+###### Art. 1 Scopo
 
-Le Parti contraenti sviluppano la cooperazione scientifica e tecnologica fra i due
-Paesi sulla base del principio di uguaglianza e nel mutuo interesse.
-Art. 2
+Le Parti contraenti sviluppano la cooperazione scientifica e tecnologica fra i due Paesi sulla base del principio di uguaglianza e nel mutuo interesse.
 
-Forme di cooperazione
+###### Art. 2 Forme di cooperazione
 
-La cooperazione scientifica e tecnologica fra le Parti contraenti può assumere le
-forme seguenti:
-a)
+La cooperazione scientifica e tecnologica fra le Parti contraenti può assumere le forme seguenti:
 
-visite e scambi di scienziati, ricercatori, specialisti e universitari;
+- a) visite e scambi di scienziati, ricercatori, specialisti e universitari;
+- b) scambio d’informazioni e documentazioni scientifiche e tecniche;
+- c) organizzazione di seminari e corsi bilaterali su questioni scientifiche e tecniche in settori d’interesse comune;
+- d) individuazione congiunta di problematiche scientifiche e tecnologiche, elaborazione di programmi di ricerca comuni e applicazione dei risultati nei settori convenuti dalle Parti contraenti, compreso lo scambio di esperienze e competenze acquisite;
+- e) altre forme di cooperazione definite di comune intesa.
 
-b)
+###### Art. 3 Autorità competenti
 
-scambio d’informazioni e documentazioni scientifiche e tecniche;
+Il Consiglio federale svizzero e il Governo della Repubblica del Sudafrica designano rispettivamente la Segreteria di Stato per l’educazione e la ricerca[^1], presso il Dipartimento federale dell’interno, e il Departement of Science and Tecnology quali autorità competenti per agevolare l’attuazione del presente Accordo.
 
-c)
+###### Art. 4 Comitato misto
 
-organizzazione di seminari e corsi bilaterali su questioni scientifiche e tecniche in settori d’interesse comune;
+<sup>1.</sup> Le Parti contraenti istituiscono un Comitato misto, composto di rappresentanti di ciascuna Parte contraente, incaricato di controllare e valutare l’attuazione del presente Accordo.
 
-RU 2008 15
-1
-I testi originale francese e tedesco sono pubblicati sotto lo stesso numero nell’ediz. franc.,
-rispettivamente ted., della presente Raccolta.
+<sup>2.</sup> Il Comitato misto si riunisce alternativamente in Svizzera e in Sudafrica almeno una volta ogni due anni, salvo se le Parti contraenti convengono diversamente e stabiliscano un’altra data di comune intesa.
 
-1
+<sup>3.</sup> Durante la sua prima riunione, il Comitato misto elabora le proprie direttive per l’attuazione del presente Accordo.
 
-0.420.118
+<sup>4.</sup>
 
-Scienza e ricerca
+Il Comitato misto è incaricato di:
 
-d)
+- a) convenire i settori di cooperazione;
+- b) creare condizioni favorevoli all’attuazione del presente Accordo;
+- c) agevolare e sostenere la realizzazione di programmi e progetti comuni affinché siano raggiunti gli obiettivi del presente Accordo;
+- d) provvedere allo scambio di esperienze in materia di cooperazione bilaterale scientifica e tecnologica e valutare proposte per lo sviluppo futuro della cooperazione fra le Parti contraenti;
+- e) negoziare e convenire programmi, nonché valutare lo stato di avanzamento dell’attuazione del presente Accordo;
+- f) elaborare resoconti sulla cooperazione in ambito scientifico, tecnologico ed educativo ai sensi del presente Accordo.
 
-individuazione congiunta di problematiche scientifiche e tecnologiche, elaborazione di programmi di ricerca comuni e applicazione dei risultati nei settori convenuti dalle Parti contraenti, compreso lo scambio di esperienze e
-competenze acquisite;
+###### Art. 5 Accordi di attuazione
 
-e)
+<sup>1.</sup> Le Parti contraenti promuovono la cooperazione fra le organizzazioni e istituzioni dei due Paesi attive nel settore scientifico e tecnologico, se necessario mediante appositi accordi conclusi nell’ambito del presente Accordo.
 
-altre forme di cooperazione definite di comune intesa.
+<sup>2.</sup> Gli accordi che costituiscono la base necessaria per sviluppare la cooperazione fra le organizzazioni e istituzioni di cui al primo paragrafo sono conclusi conformemente alle leggi in vigore nei due Paesi.
 
-Art. 3
+<sup>3.</sup>
 
-Autorità competenti
+Le Parti incoraggiano le organizzazioni e istituzioni interessate a includere in detti accordi, se del caso, disposizioni su:
 
-Il Consiglio federale svizzero e il Governo della Repubblica del Sudafrica designano
-rispettivamente la Segreteria di Stato per l’educazione e la ricerca, presso il Dipartimento federale dell’interno, e il Departement of Science and Tecnology quali autorità competenti per agevolare l’attuazione del presente Accordo.
-Art. 4
+- a) le compensazioni previste per l’utilizzazione di brevetti;
+- b) lo scambio di brevetti, l’utilizzazione congiunta di brevetti basati su progetti comuni di ricerca e sviluppo, le condizioni poste alla loro commercializzazione da una o da entrambe le Parti contraenti nel proprio Paese o in un Paese terzo;
+- c) le condizioni per la messa in produzione e la commercializzazione dei prodotti;
+- d) le modalità e condizioni finanziarie;
+- e) le condizioni relative alle informazioni acquisite dalle organizzazioni e istituzioni interessate.
 
-Comitato misto
+###### Art. 6 Proprietà intellettuale
 
-1. Le Parti contraenti istituiscono un Comitato misto, composto di rappresentanti
-di ciascuna Parte contraente, incaricato di controllare e valutare l’attuazione del
-presente Accordo.
-2. Il Comitato misto si riunisce alternativamente in Svizzera e in Sudafrica almeno
-una volta ogni due anni, salvo se le Parti contraenti convengono diversamente e
-stabiliscano un’altra data di comune intesa.
-3. Durante la sua prima riunione, il Comitato misto elabora le proprie direttive per
-l’attuazione del presente Accordo.
-4. Il Comitato misto è incaricato di:
-a)
+<sup>1.</sup> Gli accordi di cui al primo paragrafo dell’articolo 5 garantiscono la protezione e ripartizione dei diritti di proprietà intellettuale o di altri diritti di proprietà connessi ad attività di cooperazione giusta il presente Accordo. Le Parti contraenti s’impegnano a consultarsi reciprocamente se necessario.
 
-convenire i settori di cooperazione;
+<sup>2.</sup> Le modalità e condizioni di ripartizione dei diritti intellettuali sono definite in accordi separati, accettabili per entrambe le Parti contraenti.
 
-b)
+###### Art. 7 Equipaggiamenti e apparecchiature
 
-creare condizioni favorevoli all’attuazione del presente Accordo;
+<sup>1.</sup> Le modalità di messa a disposizione e fornitura degli equipaggiamenti e delle apparecchiature necessari per le attività di ricerca comune giusta il presente Accordo sono fissate per scritto caso per caso, d’intesa fra le Parti contraenti o le organizzazioni e istituzioni incaricate di attuare la cooperazione.
 
-c)
+<sup>2.</sup> Se del caso, la fornitura di equipaggiamenti e apparecchiature da un Paese all’altro nell’ambito dell’attuazione del presente Accordo è soggetta ad accordi commerciali o ad altre convenzioni concluse fra le Parti.
 
-agevolare e sostenere la realizzazione di programmi e progetti comuni affinché siano raggiunti gli obiettivi del presente Accordo;
+###### Art. 8 Scambio d’informazioni
 
-d)
+Le Parti contraenti promuovono la cooperazione fra biblioteche scientifiche, centri d’informazione tecnica e scientifica e istituzioni scientifiche per lo scambio di libri, periodici e bibliografie, compreso lo scambio d’informazioni e documentazioni in testo integrale per mezzo di reti d’informazione e comunicazione elettroniche.
 
-provvedere allo scambio di esperienze in materia di cooperazione bilaterale
-scientifica e tecnologica e valutare proposte per lo sviluppo futuro della cooperazione fra le Parti contraenti;
+###### Art. 9 Parti terze
 
-e)
+<sup>1.</sup> Le informazioni ottenute da una delle Parti contraenti o dal suo personale nell’ambito delle attività di cooperazione previste dal presente Accordo non possono essere divulgate a terzi senza il previo consenso dell’altra Parte.
 
-negoziare e convenire programmi, nonché valutare lo stato di avanzamento
-dell’attuazione del presente Accordo;
+<sup>2.</sup> Ciascuna Parte contraente informa chiaramente l’altra Parte per scritto se non desidera che parte o la totalità delle informazioni ottenute da essa o dal suo personale siano divulgate.
 
-f)
+<sup>3.</sup> Fatto salvo il consenso dell’altra Parte, ciascuna Parte contraente ha il diritto di invitare scienziati, ricercatori, specialisti tecnici, universitari e istituzioni di diversi Paesi o di organizzazioni internazionali a partecipare in qualità di parti terze ai progetti e programmi realizzati nell’ambito del presente Accordo. In assenza di un accordo scritto fra le Parti contraenti, le parti terze si assumono i costi della loro partecipazione.
 
-elaborare resoconti sulla cooperazione in ambito scientifico, tecnologico ed
-educativo ai sensi del presente Accordo.
+###### Art. 10 Finanziamento
 
-Art. 5
+<sup>1.</sup> Le spese di viaggio connesse agli spostamenti di scienziati e specialisti fra i due Paesi sono assunte dalla Parte contraente che li ha delegati, mentre le altre spese sono sostenute dalla Parte che li accoglie, secondo modalità convenute per scritto fra le Parti.
 
-Accordi di attuazione
+<sup>2.</sup> I costi connessi alle attività di cooperazione fra le organizzazioni e istituzioni di ciascuna Parte contraente conformemente all’articolo 5 sono assunti secondo modalità convenute fra dette organizzazioni e istituzioni.
 
-1. Le Parti contraenti promuovono la cooperazione fra le organizzazioni e istituzioni
-dei due Paesi attive nel settore scientifico e tecnologico, se necessario mediante
-appositi accordi conclusi nell’ambito del presente Accordo.
-2. Gli accordi che costituiscono la base necessaria per sviluppare la cooperazione
-fra le organizzazioni e istituzioni di cui al primo paragrafo sono conclusi conformemente alle leggi in vigore nei due Paesi.
-2
+###### Art. 11 Sostegno e assistenza
 
-Cooperazione scientifica e tecnologica – Acc. con il Sudafrica
+Nel rispetto della legislazione nazionale in vigore, ciascuna Parte contraente accorda ai rappresentanti ufficiali dell’altra Parte che soggiornano sul proprio territorio l’assistenza e le facilitazioni necessarie per adempiere alla loro missione conformemente alle disposizioni del presente Accordo.
 
-0.420.118
-
-3. Le Parti incoraggiano le organizzazioni e istituzioni interessate a includere in
-detti accordi, se del caso, disposizioni su:
-a)
-
-le compensazioni previste per l’utilizzazione di brevetti;
-
-b)
-
-lo scambio di brevetti, l’utilizzazione congiunta di brevetti basati su progetti
-comuni di ricerca e sviluppo, le condizioni poste alla loro commercializzazione da una o da entrambe le Parti contraenti nel proprio Paese o in un
-Paese terzo;
-
-c)
-
-le condizioni per la messa in produzione e la commercializzazione dei prodotti;
-
-d)
-
-le modalità e condizioni finanziarie;
-
-e)
-
-le condizioni relative alle informazioni acquisite dalle organizzazioni e istituzioni interessate.
-
-Art. 6
-
-Proprietà intellettuale
-
-1. Gli accordi di cui al primo paragrafo dell’articolo 5 garantiscono la protezione e
-ripartizione dei diritti di proprietà intellettuale o di altri diritti di proprietà connessi
-ad attività di cooperazione giusta il presente Accordo. Le Parti contraenti s’impegnano a consultarsi reciprocamente se necessario.
-2. Le modalità e condizioni di ripartizione dei diritti intellettuali sono definite in
-accordi separati, accettabili per entrambe le Parti contraenti.
-Art. 7
-
-Equipaggiamenti e apparecchiature
-
-1. Le modalità di messa a disposizione e fornitura degli equipaggiamenti e delle
-apparecchiature necessari per le attività di ricerca comune giusta il presente Accordo
-sono fissate per scritto caso per caso, d’intesa fra le Parti contraenti o le organizzazioni e istituzioni incaricate di attuare la cooperazione.
-2. Se del caso, la fornitura di equipaggiamenti e apparecchiature da un Paese
-all’altro nell’ambito dell’attuazione del presente Accordo è soggetta ad accordi
-commerciali o ad altre convenzioni concluse fra le Parti.
-Art. 8
-
-Scambio d’informazioni
-
-Le Parti contraenti promuovono la cooperazione fra biblioteche scientifiche, centri
-d’informazione tecnica e scientifica e istituzioni scientifiche per lo scambio di libri,
-periodici e bibliografie, compreso lo scambio d’informazioni e documentazioni in
-testo integrale per mezzo di reti d’informazione e comunicazione elettroniche.
-Art. 9
-
-Parti terze
-
-1. Le informazioni ottenute da una delle Parti contraenti o dal suo personale
-nell’ambito delle attività di cooperazione previste dal presente Accordo non possono
-essere divulgate a terzi senza il previo consenso dell’altra Parte.
-
-3
-
-0.420.118
-
-Scienza e ricerca
-
-2. Ciascuna Parte contraente informa chiaramente l’altra Parte per scritto se non
-desidera che parte o la totalità delle informazioni ottenute da essa o dal suo personale siano divulgate.
-3. Fatto salvo il consenso dell’altra Parte, ciascuna Parte contraente ha il diritto di
-invitare scienziati, ricercatori, specialisti tecnici, universitari e istituzioni di diversi
-Paesi o di organizzazioni internazionali a partecipare in qualità di parti terze ai
-progetti e programmi realizzati nell’ambito del presente Accordo. In assenza di un
-accordo scritto fra le Parti contraenti, le parti terze si assumono i costi della loro
-partecipazione.
-Art. 10
-
-Finanziamento
-
-1. Le spese di viaggio connesse agli spostamenti di scienziati e specialisti fra i due
-Paesi sono assunte dalla Parte contraente che li ha delegati, mentre le altre spese
-sono sostenute dalla Parte che li accoglie, secondo modalità convenute per scritto fra
-le Parti.
-2. I costi connessi alle attività di cooperazione fra le organizzazioni e istituzioni di
-ciascuna Parte contraente conformemente all’articolo 5 sono assunti secondo modalità convenute fra dette organizzazioni e istituzioni.
-Art. 11
-
-Sostegno e assistenza
-
-Nel rispetto della legislazione nazionale in vigore, ciascuna Parte contraente accorda
-ai rappresentanti ufficiali dell’altra Parte che soggiornano sul proprio territorio
-l’assistenza e le facilitazioni necessarie per adempiere alla loro missione conformemente alle disposizioni del presente Accordo.
-Art. 12
-
-Assicurazione medica
+###### Art. 12 Assicurazione medica
 
 I rappresentanti ufficiali di una delle Parti contraenti in visita nell’altro Paese stipulano un’assicurazione medica per la durata del loro soggiorno.
-Art. 13
 
-Entrata in vigore e denuncia
+###### Art. 13 Entrata in vigore e denuncia
 
-1. Il presente Accordo entra in vigore alla data della firma.
-2. Resta in vigore per un periodo iniziale di cinque anni ed è tacitamente prolungato
-per un altro quinquennio, a meno che una delle Parti contraenti non notifichi la
-denuncia dell’Accordo per scritto all’altra Parte, con preavviso di almeno 12 mesi.
-3. Le Parti contraenti si riservano il diritto di riesaminare il presente Accordo tre
-anni dopo la sua entrata in vigore.
-4. La denuncia del presente Accordo non influisce sulle attività condotte
-nell’ambito delle cooperazioni previste dal medesimo Accordo e non ancora terminate al momento della denuncia.
+<sup>1.</sup> Il presente Accordo entra in vigore alla data della firma.
 
-4
+<sup>2.</sup> Resta in vigore per un periodo iniziale di cinque anni ed è tacitamente prolungato per un altro quinquennio, a meno che una delle Parti contraenti non notifichi la denuncia dell’Accordo per scritto all’altra Parte, con preavviso di almeno 12 mesi.
 
-Cooperazione scientifica e tecnologica – Acc. con il Sudafrica
+<sup>3.</sup> Le Parti contraenti si riservano il diritto di riesaminare il presente Accordo tre anni dopo la sua entrata in vigore.
 
-Art. 14
+<sup>4.</sup> La denuncia del presente Accordo non influisce sulle attività condotte nell’ambito delle cooperazioni previste dal medesimo Accordo e non ancora terminate al momento della denuncia.
 
-0.420.118
+###### Art. 14 Emendamenti
 
-Emendamenti
+Il presente Accordo può essere emendato di comune intesa attraverso lo scambio di note diplomatiche fra le Parti contraenti.
 
-Il presente Accordo può essere emendato di comune intesa attraverso lo scambio di
-note diplomatiche fra le Parti contraenti.
-Art. 15
+###### Art. 15 Composizione delle controversie
 
-Composizione delle controversie
+Le controversie risultanti dall’applicazione o dall’interpretazione del presente Accordo sono composte in via amichevole mediante consultazioni o negoziati bilaterali fra le Parti contraenti.
 
-Le controversie risultanti dall’applicazione o dall’interpretazione del presente
-Accordo sono composte in via amichevole mediante consultazioni o negoziati bilaterali fra le Parti contraenti.
-In fede di che, i sottoscritti, debitamente autorizzati dai rispettivi Governi, hanno
-firmato il presente Accordo in due esemplari, nelle lingue originali francese, tedesco
-e inglese, le tre versioni facenti parimenti fede. In caso di divergenze d’interpretazione fa fede il testo inglese.
+*In fede di che*, i sottoscritti, debitamente autorizzati dai rispettivi Governi, hanno firmato il presente Accordo in due esemplari, nelle lingue originali francese, tedesco e inglese, le tre versioni facenti parimenti fede. In caso di divergenze d’interpretazione fa fede il testo inglese.
+
 Fatto a Basilea, il 7 dicembre 2007.
 
-Per il
-Consiglio federale svizzero:
+| Per il <br>Consiglio federale svizzero: Charles Kleiber | Per il <br>Governo della Repubblica del Sudafrica: Mosibudi Mangena |
+|---|---|
 
-Per il
-Governo della Repubblica del Sudafrica:
-
-Charles Kleiber
-
-Mosibudi Mangena
-
-5
-
-0.420.118
-
-6
-
-Scienza e ricerca
+[^1]: Ora: Segreteria di Stato per la formazione, la ricerca e l’innovazione (vedi RU 2012 3631).
