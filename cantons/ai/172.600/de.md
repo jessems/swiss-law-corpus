@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.600"
 title: "Verwaltungsverfahrensgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/5168/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5170/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1394"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 1
 
 172.600
@@ -64,7 +64,7 @@ und die Erläuterung.
 Verfügungen
 a. Begriff
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.600
 
@@ -127,7 +127,7 @@ Rechtsmittel gegen die Verfügung zusteht.
 
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 3
 
 172.600
@@ -188,7 +188,7 @@ b) bei Bezirksräten aus dem gemäss der Aufzählung von Art. 15 Abs. 1 KV nachf
 
 Ausstand
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.600
 
@@ -236,11 +236,13 @@ Begehren sind mit einer kurzen Begründung schriftlich einzureichen.
 2
 
 Allfällige Beweismittel sind zu bezeichnen und soweit möglich beizulegen.
-Art. 13
+Art. 131
 
 Feststellung des
 Sachverhalts
 a. Grundsatz
+
+1
 
 Die Verwaltungsbehörde stellt den Sachverhalt von Amtes wegen fest und bedient
 sich nötigenfalls folgender Beweismittel:
@@ -250,22 +252,29 @@ c) Auskünfte oder Zeugnisse von Drittpersonen;
 d) Augenschein;
 e) Gutachten von Sachverständigen;
 f) Amtsberichte.
+2
 
-b. Mitwirkung der
-Parteien
+Die Behörde kann die Durchführung von Beweisverfahren durch einen Ausschuss,
+ein einzelnes Mitglied oder einen Angestellten vornehmen lassen.
 
-1
+1 Angefügt (Abs. 2) durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 29. April
+2012 (Inkrafttreten: 1. Januar 2013).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+5
+
+172.600
 
 Art. 14
+1
+
 Die Parteien sind verpflichtet, an der Feststellung des Sachverhalts mitzuwirken:
 a) in einem Verfahren, das sie durch ihr Begehren eingeleitet haben;
 b) in einem anderen Verfahren, soweit sie darin selbständige Begehren stellen;
 c) soweit ihnen nach einem anderen kantonalen Gesetz eine weitergehende Auskunfts- oder Offenbarungspflicht obliegt.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
-5
-
-172.600
+b. Mitwirkung der
+Parteien
 
 2
 
@@ -312,7 +321,16 @@ sich auf neue Tatsachen, Beweismittel und Vorschriften berufen.
 
 Neue Vorbringen
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+
+172.600
+
+6
+
 Art. 19
+Beschlussfassung
+a. im Allgemeinen
+
 1
 
 Die Verwaltungsbehörde entscheidet aufgrund des Sachverhaltes in freier Würdigung der Beweise.
@@ -323,17 +341,8 @@ Sie ist an die Begehren der Parteien nicht gebunden.
 3
 
 Sie wendet das Recht von Amtes wegen an.
+Art. 201
 
-Beschlussfassung
-a. im Allgemeinen
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
-
-172.600
-
-6
-
-Art. 20
 b. von Kollegialbehörden
 
 1
@@ -345,8 +354,9 @@ Zur gültigen Beschlussfassung ist die Zustimmung der Mehrheit der Anwesenden
 erforderlich. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
 3
 
-Zirkulationsbeschlüsse sind zulässig, sofern sie in der Geschäftsordnung vorgesehen sind.
+Zirkulationsbeschlüsse sind zulässig.
 Art. 21
+
 c. Präsidialverfügung
 
 1
@@ -378,22 +388,25 @@ belastet oder wenn er aus wichtigen öffentlichen Interessen geboten ist.
 2
 
 Erleidet jemand, der im Vertrauen auf die widerrufene Verfügung gutgläubig Aufwendungen oder Vorkehren getroffen hat, durch den Widerruf Schaden, so hat er
+1 Abgeändert (Abs. 3) durch Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 29. April
+2012 (Inkrafttreten: 1. Januar 2013).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+7
+
+172.600
+
 Anspruch auf Entschädigung, wenn ihn am Widerruf kein Verschulden trifft. Der
 Anspruch richtet sich gegen das Gemeinwesen, dessen Organ die widerrufene Verfügung getroffen hat.
 Art. 25
-Rückgabe von
-Akten
-
 1
 
 Ist eine Verfügung widerrufen oder ist ihre Rechtswirkung aus einem anderen
 Grunde nicht oder nicht mehr gegeben, so kann die Verwaltungsbehörde die Urkunden und andere Sachen, die zum Nachweis von Rechten aus der Verfügung
 oder zu deren Ausübung bestimmt waren, ohne Entschädigung zurückfordern.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
-7
-
-172.600
+Rückgabe von
+Akten
 
 2
 
@@ -447,14 +460,22 @@ Vertreter unverschuldet abgehalten worden ist, innert der Frist zu handeln, binn
 
 c. Wiederherstellung
 
-Art. 30
-Für Verfügungen im nichtstreitigen Verwaltungsverfahren wird eine Gebühr verlangt, sofern dies ein Gesetz vorsieht.
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
+172.600
+
+8
+
+Art. 30
 Gebühren
 
-Art. 31
+Für Verfügungen im nichtstreitigen Verwaltungsverfahren wird eine Gebühr verlangt, sofern dies ein Gesetz vorsieht.
+
+Ordnungsbussen
+
 1
 
+Art. 31
 Wer ein Verfahren mutwillig eingeleitet hat oder im Verfahren gute Sitte und Anstand verletzt, kann mit einer Ordnungsbusse bis Fr. 1’000.— bestraft werden.
 2
 
@@ -463,16 +484,8 @@ Zuständig ist die Verwaltungsbehörde, bei der das Verfahren anhängig ist.
 3
 
 Die Bussen fallen dem Gemeinwesen zu, dessen Behörde sie auferlegt hat.
-
-Ordnungsbussen
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
-
-172.600
-
-8
-
 Art. 32
+
 Unentgeltliche
 Rechtspflege
 a. Voraussetzungen
@@ -518,32 +531,27 @@ Art. 36
 
 e. Rückzahlung
 
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+9
+
+172.600
+
 Wenn es ihre wirtschaftlichen Verhältnisse gestatten, kann die Partei von der Standeskommission nachträglich zur Rückzahlung der gesamten vom Staat übernommenen Kosten verpflichtet werden.
 III. Rechtsschutz
 
 A. Allgemeine Bestimmungen
 Art. 37
-Berechtigung
-
 Zur Ergreifung eines Rechtsmittels ist berechtigt:
 a) wer in der Sache besonders betroffen ist;
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
-9
-
-b)
-c)
-d)
-
-172.600
-
-wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung hat;
-jede andere Person, Organisation oder Behörde, die das Bundesrecht oder das
+b) wer durch die angefochtene Verfügung berührt ist und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung hat;
+c) jede andere Person, Organisation oder Behörde, die das Bundesrecht oder das
 kantonale Recht zur Beschwerde ermächtigt;
-jede in der entsprechenden Bezirks- oder Spezialgemeinde stimmberechtigte
+d) jede in der entsprechenden Bezirks- oder Spezialgemeinde stimmberechtigte
 Person zur Stimmrechtsbeschwerde gemäss Art. 52.
-Art. 38
 
+Berechtigung
+
+Art. 38
 1
 
 Der Einsprecher oder Rekurrent kann mit dem Rechtsmittel rügen:
@@ -562,9 +570,6 @@ Art. 391
 
 Das Rechtsmittel ist der Rechtsmittelbehörde innert 30 Tagen nach Eröffnung der
 Verfügung schriftlich einzureichen, sofern dieses Gesetz keine abweichenden Fristen vorsieht. Die Rechtsschrift muss einen Antrag sowie eine Darstellung des Sachverhaltes und eine Begründung enthalten. Sie ist zu unterzeichnen.
-
-Form und Frist
-
 2
 
 Fehlt die Rechtsmittelbelehrung, wird zu Unrecht die Weiterziehbarkeit ausgeschlossen oder ist die Belehrung über das Rechtsmittel fehlerhaft, so beträgt die
@@ -572,15 +577,28 @@ Beschwerdefrist 30 Tage. Wird von der Behörde eine längere als die gesetzlich
 vorgeschriebene Beschwerdefrist angegeben, so ist die Beschwerde zulässig bis
 zum Ablauf der angegebenen längeren Frist. Wird eine kürzere Beschwerdefrist
 angegeben, so gilt dennoch die ordentliche gesetzliche Frist.
+
+1 Eingefügt (Abs. 3) durch LdsgB vom 29. April 2007. Abgeändert durch LdsgB vom 27. April 2008.
+
+Form und Frist
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+
+172.600
+
+10
+
 Art. 40
+Beilagen
+
 Der Rechtsschrift ist die angefochtene Verfügung samt allfälligen Beweismitteln
 beizulegen. Soweit dies nicht möglich ist, sind sie zu bezeichnen.
 
-Beilagen
+Mängel
 
-Art. 41
 1
 
+Art. 41
 Fehlen in einer Rechtsschrift Antrag, Darstellung des Sachverhaltes, Begründung,
 Unterschrift oder die gesetzlichen Beilagen, so fordert die Rechtsmittelbehörde den
 Einsprecher bzw. den Rekurrenten unter Ansetzung einer Frist zur Ergänzung auf.
@@ -588,17 +606,6 @@ Einsprecher bzw. den Rekurrenten unter Ansetzung einer Frist zur Ergänzung auf.
 
 Mit der Aufforderung zur Ergänzung ist anzudrohen, dass nach unbenutzter Frist
 auf das Rechtsmittel nicht eingetreten werde.
-
-1 Eingefügt (Abs. 3) durch LdsgB vom 29. April 2007. Abgeändert durch LdsgB vom 27. April 2008.
-
-Mängel
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
-
-172.600
-
-10
-
 Art. 421
 Aufschiebende
 Wirkung
@@ -632,25 +639,34 @@ Verständigungsversuch
 
 Die Rechtsmittelinstanz kann versuchen, im Rahmen der gesetzlichen Vorschriften
 eine gütliche Verständigung zu erreichen.
-Art. 45
 
 Rechtsmittelentscheid
 
 1
 
+Art. 45
 Die Rechtsmittelinstanz entscheidet, ohne an die Anträge der Parteien gebunden
 zu sein.
+
+1 Abgeändert (Abs. 3 und 4) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+11
+
+172.600
+
 2
 
 Sie kann die Sache zu neuer Entscheidung an die Vorinstanz zurückweisen.
 Art. 46
 
+1
+
+Die Verwaltungsbehörden im Sinne dieses Gesetzes erheben für Rechtsmittelentscheide grundsätzlich Kosten bis Fr. 5'000.—.
+
 Kosten
 a. Grundsatz
 
-1
-
-Die Verwaltungsbehörden im Sinne dieses Gesetzes erheben für Rechtsmittelentscheide grundsätzlich Kosten bis Fr. 5’000.—.
 2
 
 Die nähere Ausgestaltung des Gebührentarifs wird auf dem Verordnungsweg geregelt.
@@ -658,14 +674,6 @@ Die nähere Ausgestaltung des Gebührentarifs wird auf dem Verordnungsweg gerege
 
 Die Auslagen für Augenscheine, Zeugenbefragungen, Expertisen usw. werden
 entsprechend dem tatsächlichen Aufwand zu den Kosten im Sinne von Abs. 1 hinzugerechnet.
-
-1 Abgeändert (Abs. 3 und 4) durch LdsgB vom 29. April 2012 (Inkrafttreten: 1. August 2012).
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
-11
-
-172.600
-
 Art. 47
 1
 
@@ -706,25 +714,18 @@ Art. 501
 
 Mit Einsprache können innert der Auflagefrist bei der auflegenden Behörde Einwendungen gemacht werden, insbesondere:
 a) Auf dem Gebiete der amtlichen Vermessung:
-bei der Standeskommission gegen eine Ersterhebung oder eine Erneuerung im
-Sinne der Verordnung über die amtliche Vermessung (VAV) vom 18. November
-1992.
-b) Auf dem Gebiete des Baurechts:
-1. bei der Baubewilligungsbehörde gegen aufgelegte Zonen- und Quartierpläne sowie Baugesuche;
-2. bei der Standeskommission gegen aufgelegte Sondernutzungspläne und
-Planungszonen;
-3. beim Erschliessungsträger gegen aufgelegte Erschliessungs- und Perimeterpläne.
-c) Auf dem Gebiet des Umweltschutzrechts:
-beim Bezirksrat gegen die Zuordnung von Empfindlichkeitsstufen.
 1 Abgeändert (Abs. 1 lit. d) durch Wasserbaugesetz vom 29. April 2001 (Inkrafttreten: 1. Januar
-2002).
+2002). Abgeändert (Abs. 1 lit. b) durch Baugesetz vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
 
 Einsprache
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.600
 
+b)
+
+c)
 d)
 
 e)
@@ -737,6 +738,16 @@ i)
 
 12
 
+bei der Standeskommission gegen eine Ersterhebung oder eine Erneuerung im
+Sinne der Verordnung über die amtliche Vermessung (VAV) vom 18. November
+1992.
+Auf dem Gebiete des Baurechts:
+1. bei der Baubewilligungsbehörde gegen aufgelegte Zonen- und Quartierpläne sowie Baugesuche;
+2. bei der Standeskommission gegen aufgelegte kantonale Nutzungspläne
+und Planungszonen;
+3. beim Erschliessungsträger gegen aufgelegte Erschliessungs- und Perimeterpläne.
+Auf dem Gebiet des Umweltschutzrechts:
+beim Bezirksrat gegen die Zuordnung von Empfindlichkeitsstufen.
 Auf dem Gebiete der Wasserbaugesetzgebung:
 beim zuständigen Departement gegen Pläne betreffend die Verbauung öffentlicher Gewässer und die entsprechenden Perimeterpläne.
 Auf dem Gebiete des Gewässerschutzrechts:
@@ -768,6 +779,14 @@ Verfügungen auf dem Gebiete des öffentlichen Beschaffungswesens können verwal
 3
 
 Verfügungen von Lehrkräften der Volksschule können innert zehn Tagen mit Rekurs beim Schulrat, solche von Lehrkräften des Gymnasiums innert der gleichen
+1 Eingefügt (Abs. 1bis) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Neue Fassung
+durch LdsgB vom 27. April 2008.
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+13
+
+172.600
+
 Frist bei der Landesschulkommission angefochten werden. Verfügungen des Schulrates, der Aufnahme- sowie der Maturitätskommission betreffend Schulzeugnisse,
 Schulprüfungen, Übertrittsverfahren und Disziplinarmassnahmen können innert
 zehn Tagen mit Rekurs bei der Landesschulkommission angefochten werden, welche in diesem Bereich als letzte Verwaltungsbehörde entscheidet.
@@ -775,15 +794,6 @@ zehn Tagen mit Rekurs bei der Landesschulkommission angefochten werden, welche i
 
 Entscheide betreffend Baugesuche können innert zehn Tagen mit Rekurs bei der
 Standeskommission angefochten werden.
-
-1 Eingefügt (Abs. 1bis) durch GöB vom 29. April 2001 (Inkrafttreten: 1. Januar 2002). Neue Fassung
-durch LdsgB vom 27. April 2008.
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
-13
-
-172.600
-
 Art. 52
 1
 
@@ -836,6 +846,15 @@ b) wenn die erkennende Behörde aktenkundige erhebliche Tatsachen oder entscheid
 ausser acht gelassen oder in anderer Weise wesentliche Verfahrensgrundsätze
 verletzt hat;
 c) wenn eine Partei neue erhebliche Tatsachen oder Beweismittel vorbringt.
+
+Wiedererwägung
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
+
+172.600
+
+14
+
 2
 
 Auf ein Wiedererwägungsbegehren wird nur eingetreten, wenn die Gründe mit einem ordentlichen Rechtsmittel nicht geltend gemacht werden können und das auch
@@ -845,15 +864,6 @@ bei zumutbarer Sorgfalt unmöglich war.
 Das Wiedererwägungsbegehren ist der Verwaltungsbehörde innert 30 Tagen seit
 Entdeckung des Wiedererwägungsgrundes schriftlich einzureichen. Ein Wiedererwägungsbegehren gemäss Abs. 1 lit. b ist aber spätestens innert zehn Jahren seit
 Eröffnung der Verfügung zu erheben.
-
-Wiedererwägung
-
-Gesetzessammlung Appenzell I. Rh. – August 2012
-
-172.600
-
-14
-
 Art. 551
 Rechtsverweigerungsbeschwerde
 
@@ -898,18 +908,18 @@ die Vollstreckbarkeit auf einen späteren Zeitpunkt festgesetzt.
 2
 
 Wenn Gefahr im Verzug ist, kann die erlassende Verwaltungsbehörde die Vollstreckbarkeit schon vor Eintritt der Rechtskraft anordnen.
-Art. 58
-Zuständigkeit
-
-Die verfügende Verwaltungsbehörde sorgt für die Vollstreckung, soweit nicht durch
-Gesetz oder Verordnung eine andere Behörde für zuständig erklärt wird.
-
 1 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – August 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 15
 
 172.600
+
+Art. 58
+Die verfügende Verwaltungsbehörde sorgt für die Vollstreckung, soweit nicht durch
+Gesetz oder Verordnung eine andere Behörde für zuständig erklärt wird.
+
+Zuständigkeit
 
 Art. 59
 Ist die Verfügung auf eine Geld- oder Sicherheitsleistung gerichtet, so erfolgt die
