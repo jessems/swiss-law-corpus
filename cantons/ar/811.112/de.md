@@ -3,219 +3,129 @@ jurisdiction: "AR"
 number: "811.112"
 title: "Verordnung über die Gesundheitsvorsorge in Schulen und Heimen für Kinder und Jugendliche"
 lang: "de"
-version: "1994-03-08"
-source: "https://www.lexfind.ch/tolv/7009/de"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.112/versions/816/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1943"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.112
 
-Verordnung
-über die Gesundheitsvorsorge in Schulen
-und Heimen für Kinder und Jugendliche
-vom 8. März 1994 (Stand 8. März 1994)
+Verordnung<br>über die Gesundheitsvorsorge in Schulen und Heimen für Kinder und Jugendliche
+
+vom 08.03.1994 (Stand 08.03.1994)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 32 des Schulgesetzes vom 26. April 1981 1) sowie auf Art. 12
-der Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz2),
+
+gestützt auf Art. 32 des Schulgesetzes vom 26. April 1981[^1] sowie auf Art. 12 der Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz[^2],
+
 verordnet:
 
-I. Ärztlicher Dienst an öffentlichen Schulen und Kindergärten (1.)
-Art. 1
+# (1.) I. Ärztlicher Dienst an öffentlichen Schulen und Kindergärten
 
-Aufgabe; Organisation
+###### Art. 1 Aufgabe; Organisation
 
-1
+<sup>1</sup> Der ärztliche Dienst berät Eltern, Behörden und Lehrerschaft in Fragen der Gesundheitserziehung und -vorsorge.
 
-Der ärztliche Dienst berät Eltern, Behörden und Lehrerschaft in Fragen der
-Gesundheitserziehung und -vorsorge.
-2
+<sup>2</sup> Für jede Gemeinde wählt die Sanitätskommission auf Antrag des Gemeinderates einen oder mehrere Schulärztinnen oder Schulärzte.
 
-Für jede Gemeinde wählt die Sanitätskommission auf Antrag des Gemeinderates einen oder mehrere Schulärztinnen oder Schulärzte.
-3
+<sup>3</sup> Die Schulkommission ist für die Organisation und Durchführung des schulärztlichen Dienstes verantwortlich.
 
-Die Schulkommission ist für die Organisation und Durchführung des schulärztlichen Dienstes verantwortlich.
-Art. 2
+###### Art. 2 Untersuchungen
 
-Untersuchungen
+<sup>1</sup> Alle Schülerinnen und Schüler sind spätestens bei Beginn des obligatorischen Schulunterrichtes und in der letzten obligatorischen Klasse auf ihren allgemeinen Gesundheitszustand zu überprüfen.
 
-1
+<sup>2</sup> Spätestens in der ersten Primarklasse findet eine Augenkontrolle durch Spezialisten statt.
 
-Alle Schülerinnen und Schüler sind spätestens bei Beginn des obligatorischen Schulunterrichtes und in der letzten obligatorischen Klasse auf ihren
-allgemeinen Gesundheitszustand zu überprüfen.
-2
+<sup>3</sup> Tuberkulintestierungen erfolgen nach den Richtlinien des Bundesamtes für Gesundheit (BAG). Umgebungsuntersuchungen werden in Zusammenarbeit mit den behandelnden Ärzten, dem Kantonsarzt und der kantonalen Liga gegen Tuberkulose und Lungenkrankheiten durchgeführt.
 
-Spätestens in der ersten Primarklasse findet eine Augenkontrolle durch
-Spezialisten statt.
+<sup>4</sup> Gegebenenfalls empfiehlt der Schularzt oder die Schulärztin weitere Abklärungen oder therapeutische Massnahmen.
 
-1)
-2)
+###### Art. 3 Schulärztlicher Ausweis
 
-bGS 411.0
-bGS 811.11
+<sup>1</sup> Die schulärztlichen Untersuchungen werden in einem Ausweis eingetragen.
 
-477
+<sup>2</sup> Der Ausweis ist vertraulich zu behandeln. Er wird fünf Jahre nach Schulaustritt durch den schulärztlichen Dienst aufbewahrt; bei Wegzug der Schülerin oder des Schülers wird er dem Schularzt des neuen Wohnortes zugestellt.
 
-1
+###### Art. 4 Impfungen
 
-811.112
+<sup>1</sup> Impfungen werden bei Schuleintritt und vor Schulaustritt nach den Richtlinien des BAG und den Weisungen des Departements Gesundheit vorgenommen.
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Impfungen sind freiwillig; die Eltern sind darüber rechtzeitig schriftlich zu orientieren.
 
-3
+###### Art. 5 Ansteckende Krankheiten
 
-Tuberkulintestierungen erfolgen nach den Richtlinien des Bundesamtes für
-Gesundheit (BAG). Umgebungsuntersuchungen werden in Zusammenarbeit
-mit den behandelnden Ärzten, dem Kantonsarzt und der kantonalen Liga gegen Tuberkulose und Lungenkrankheiten durchgeführt.
-4
+<sup>1</sup> Bei ansteckenden Krankheiten und Parasiten treffen die Schulärztinnen und Schulärzte die erforderlichen Massnahmen in Absprache mit dem Kantonsarzt.
 
-Gegebenenfalls empfiehlt der Schularzt oder die Schulärztin weitere Abklärungen oder therapeutische Massnahmen.
-Art. 3
+###### Art. 6 Freie Arztwahl
 
-Schulärztlicher Ausweis
+<sup>1</sup> Mit Ausnahme der schulärztlichen Untersuchung nach Art. 2 Abs. 1 haben die Eltern das Recht auf freie Arztwahl.
 
-1
+# (2.) II. Zahnärztlicher Dienst an öffentlichen Schulen und Kindergärten
 
-Die schulärztlichen Untersuchungen werden in einem Ausweis eingetragen.
-2
+###### Art. 7 Organisation
 
-Der Ausweis ist vertraulich zu behandeln. Er wird fünf Jahre nach
-Schulaustritt durch den schulärztlichen Dienst aufbewahrt; bei Wegzug der
-Schülerin oder des Schülers wird er dem Schularzt des neuen Wohnortes
-zugestellt.
-Art. 4
+<sup>1</sup> Die Gemeinden wählen einen oder mehrere Schulzahnärztinnen oder Schulzahnärzte.
 
-Impfungen
+<sup>2</sup> Diese organisieren im Einverständnis mit der Schulkommission die Zahnuntersuchungen sowie die vorbeugenden Massnahmen.
 
-1
+<sup>3</sup> Die Gemeinden orientieren das Departement Gesundheit über die Organisation des zahnärztlichen Dienstes.
 
-Impfungen werden bei Schuleintritt und vor Schulaustritt nach den Richtlinien des BAG und den Weisungen des Departements Gesundheit vorgenommen.
-2
+# (3.) III. Ärztlicher und zahnärztlicher Dienst an Privatschulen und Heimen für Kinder und Jugendliche
 
-Impfungen sind freiwillig; die Eltern sind darüber rechtzeitig schriftlich zu
-orientieren.
-Art. 5
+###### Art. 8 Organisation
 
-Ansteckende Krankheiten
+<sup>1</sup> Privatschulen und Heime organisieren den ärztlichen und zahnärztlichen Dienst selbst.
 
-1
+<sup>2</sup> Sie orientieren darüber das Departement Gesundheit, das im Bedarfsfall ergänzende Regelungen treffen kann.
 
-Bei ansteckenden Krankheiten und Parasiten treffen die Schulärztinnen
-und Schulärzte die erforderlichen Massnahmen in Absprache mit dem Kantonsarzt.
-Art. 6
-1
+<sup>3</sup> Die Bestimmungen über den ärztlichen und zahnärztlichen Dienst an den öffentlichen Schulen und Kindergärten gelten sinngemäss.
 
-Freie Arztwahl
+# (4.) IV. Finanzielles
 
-Mit Ausnahme der schulärztlichen Untersuchung nach Art. 2 Abs. 1 haben
-die Eltern das Recht auf freie Arztwahl.
+###### Art. 9 Tarif
 
-2
+<sup>1</sup> Der Regierungsrat erlässt einen Tarif für den schulärztlichen und -zahnärztlichen Dienst.[^3] \*
 
-Ausserrhodische Gesetzessammlung
+###### Art. 10 Kostenträger
 
-II. Zahnärztlicher Dienst an öffentlichen Schulen und
-Kindergärten
-Art. 7
+<sup>1</sup> Der Kanton trägt die Kosten der Impfungen und der allgemeinen schulärztlichen Untersuchungen (Art. 2 Abs. 1) sowie 50 Prozent der Kosten der Zahnprophylaxe (Art. 7 Abs. 2).
 
-811.112
+<sup>2</sup> Die restlichen Kosten sowie die Kosten des Zahnuntersuches und der Augenkontrolle gehen zulasten der Schulträger.
 
-(2.)
+# (5.) V. Aufsicht
 
-Organisation
+###### Art. 11 Zuständigkeit; Rechenschaftsberichte
 
-1
+<sup>1</sup> Die Sanitätskommission beaufsichtigt die ärztlichen und zahnärztlichen Dienste in den Schulen und Heimen; sie orientiert gegebenenfalls das Departement Bildung.
 
-Die Gemeinden wählen einen oder mehrere Schulzahnärztinnen oder
-Schulzahnärzte.
-2
+<sup>2</sup> Die ärztlichen und zahnärztlichen Dienste erstatten dem Departement Gesundheit und der Schulkommission jährlich einen Bericht über ihre Tätigkeit.
 
-Diese organisieren im Einverständnis mit der Schulkommission die Zahnuntersuchungen sowie die vorbeugenden Massnahmen.
-3
+# (6.) VI. Schlussbestimmungen
 
-Die Gemeinden orientieren das Departement Gesundheit über die Organisation des zahnärztlichen Dienstes.
+###### Art. 12 Inkrafttreten; aufgehobenes Recht
 
-III. Ärztlicher und zahnärztlicher Dienst an Privatschulen und
-Heimen für Kinder und Jugendliche
-(3.)
-Art. 8
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
-Organisation
+<sup>2</sup> Sie ersetzt die Verordnung vom 24. September 1973 über den ärztlichen Dienst in den Schulen und Heimen[^4].
 
-1
+Lf. Nr. / Abl. 477
 
-Privatschulen und Heime organisieren den ärztlichen und zahnärztlichen
-Dienst selbst.
-2
+# Änderungstabelle - Nach Beschluss
 
-Sie orientieren darüber das Departement Gesundheit, das im Bedarfsfall
-ergänzende Regelungen treffen kann.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 08.03.1994 | 08.03.1994 | Erlass | Erstfassung | 477 |
+| 08.03.1994 | 08.03.1994 | Art. 9 Abs. 1 | geändert | 477 |
 
-Die Bestimmungen über den ärztlichen und zahnärztlichen Dienst an den
-öffentlichen Schulen und Kindergärten gelten sinngemäss.
+# Änderungstabelle - Nach Artikel
 
-IV. Finanzielles
-Art. 9
-
-(4.)
-
-Tarif
-
-1
-
-Der Regierungsrat erlässt einen Tarif für den schulärztlichen und -zahnärztlichen Dienst.
-Art. 10
-
-Kostenträger
-
-1
-
-Der Kanton trägt die Kosten der Impfungen und der allgemeinen schulärztlichen Untersuchungen (Art. 2 Abs. 1) sowie 50 Prozent der Kosten der
-Zahnprophylaxe (Art. 7 Abs. 2).
-3
-
-811.112
-
-Ausserrhodische Gesetzessammlung
-
-2
-
-Die restlichen Kosten sowie die Kosten des Zahnuntersuches und der Augenkontrolle gehen zulasten der Schulträger.
-
-V. Aufsicht
-Art. 11
-
-(5.)
-
-Zuständigkeit; Rechenschaftsberichte
-
-1
-
-Die Sanitätskommission beaufsichtigt die ärztlichen und zahnärztlichen
-Dienste in den Schulen und Heimen; sie orientiert gegebenenfalls das Departement Bildung.
-2
-
-Die ärztlichen und zahnärztlichen Dienste erstatten dem Departement Gesundheit und der Schulkommission jährlich einen Bericht über ihre Tätigkeit.
-
-VI. Schlussbestimmungen
-Art. 12
-1
-
-(6.)
-
-Inkrafttreten; aufgehobenes Recht
-
-Diese Verordnung tritt sofort in Kraft.
-
-2
-
-Sie ersetzt die Verordnung vom 24. September 1973 über den ärztlichen
-Dienst in den Schulen und Heimen1).
-
-1)
-
-4
-
-bGS 411.4 (aGS IV/639)
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 08.03.1994 | 08.03.1994 | Erstfassung | 477 |
+| Art. 9 Abs. 1 | 08.03.1994 | 08.03.1994 | geändert | 477 |
+
+[^1]: bGS 411.0
+[^2]: bGS 811.11
+[^3]: Gemäss Beschluss vom 14. Mai 2013 (Abl. 2013; S. 572) legt der Regierungsrat die Tarife, gültig ab 1. Januar 2013, für die Eintrittsuntersuchungen auf pauschal Fr. 50.- pro Kind und bei Austrittsuntersuchungen auf pauschal Fr. 30.- pro Kind fest.
+[^4]: bGS 411.4 (aGS IV/639)
