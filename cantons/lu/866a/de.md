@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/58242/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/58244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Verbilligung von Prämien
 der Krankenversicherung
 (Prämienverbilligungsverordnung)
-vom 12. Dezember 1995* (Stand 1. Januar 2012)
+vom 12. Dezember 1995* (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2 Absatz 2, 6 Absatz 2, 7 Absatz 2 und 20 Absatz 2 des Gesetzes
@@ -115,15 +115,15 @@ Erwachsene
 junge Erwachsene
 Kinder
 
-3948.–
-3516.–
-924.–
-3684.–
-3276.–
-876.–
-3516.–
-3120.–
-828.– 11
+3972.–
+3552.–
+900.–
+3696.–
+3324.–
+828.–
+3540.–
+3156.–
+792.– 11
 
 2
 Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund
@@ -160,7 +160,7 @@ Die zuständige Steuerbehörde meldet der Ausgleichskasse Sachverhalte im Sinn v
 Absatz 1 und macht die notwendigen Berechnungen. 16
 11
 
-Fassung gemäss Änderung vom 16. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 420).
+Fassung gemäss Änderung vom 18. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 423).
 Fassung gemäss Steuerverordnung vom 12. Dezember 2000, in Kraft seit dem 1. Januar 2001
 (G 2000 430).
 13
