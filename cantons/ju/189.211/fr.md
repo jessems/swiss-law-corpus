@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "189.211"
 title: "Ordonnance sur le stage et les examens de notaire"
 lang: "fr"
-version: "2011-02-22"
-source: "https://www.lexfind.ch/tolv/49591/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9366"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ sur le stage et les examens de notaire
 du 22 décembre 1981
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 6, alinéa 2, de la loi du 9 novembre 1978 sur le notariat1),
+vu l'article 6, alinéa 2, de la loi du 9 novembre 1978 sur le notariat 1),
 arrête :
 
 SECTION 1 : Stage
@@ -29,23 +29,19 @@ maîtrise en droit décernée par une université suisse, doit, avant de
 commencer son stage, présenter une requête au Tribunal cantonal avec
 toutes les pièces à l'appui. Ce dernier délivre l'autorisation de
 commencer le stage.6)
-2
+2 Le Tribunal cantonal dresse le Tableau des stagiaires et le tient à jour.
 
 Durée
-
-Le Tribunal cantonal dresse le Tableau des stagiaires et le tient à jour.
 
 Art. 2 1 La durée minimale du stage est de deux ans et demi. Le stage
 devra être accompli au plus tard à fin mars pour la session d'examens de
 printemps et à fin octobre pour la session d'examens d'automne.
-2
+2 Le stage est effectué durant dix-huit mois au moins dans l'étude d'un
 
-Le stage est effectué durant dix-huit mois au moins dans l'étude d'un
 notaire pratiquant dans le Canton et six mois auprès d'un tribunal
 jurassien, le reste pouvant être accompli dans un registre foncier.
-3
+3 Les titulaires d'un brevet d'avocat jurassien doivent effectuer un stage
 
-Les titulaires d'un brevet d'avocat jurassien doivent effectuer un stage
 minimum de deux ans, dont un an et demi au moins dans une étude de
 notaire, le reste pouvant être accompli dans un registre foncier.
 Conditions et
@@ -55,24 +51,19 @@ Art. 3 1 Le notaire stagiaire effectue le stage prévu sous la surveillance
 et la responsabilité de son maître de stage; il travaille régulièrement et
 exclusivement à l'étude du notaire responsable du stagiaire et rédige
 notamment des actes notariés.
-2
-
-Le notaire stagiaire, titulaire d'un brevet d'avocat, ne peut pas plaider.
+2 Le notaire stagiaire, titulaire d'un brevet d'avocat, ne peut pas plaider.
 
 1
 
 189.211
 
-3
+3 Les us et coutumes des notaires s'appliquent également aux notaires
 
-Les us et coutumes des notaires s'appliquent également aux notaires
 stagiaires.
-4
+4 Le maître de stage veille à la formation complète du notaire stagiaire.
 
 Certificat de
 stage
-
-Le maître de stage veille à la formation complète du notaire stagiaire.
 
 Art. 4 L'accomplissement du stage est constaté par des certificats
 délivrés par le maître de stage, le service judiciaire ou administratif
@@ -84,9 +75,9 @@ examens
 
 Art. 5 1 Une commission des examens est nommée par le Tribunal
 cantonal pour la durée de la législature.7)
-2
+2 Elle
 
-Elle se compose d'un membre au moins du Tribunal cantonal, du
+se compose d'un membre au moins du Tribunal cantonal, du
 président du Conseil du notariat, d'un représentant de la Division de
 justice proposé par le Gouvernement, de trois notaires pratiquants, d'un
 autre membre et de deux suppléants choisis parmi les magistrats de
@@ -95,34 +86,27 @@ l'ordre judiciaire, les avocats et notaires pratiquant dans le Canton.
 
 Le Tribunal cantonal peut en outre faire appel à des suppléants
 extraordinaires, notamment à des professeurs d'université.
-4
+4 Le président de la commission attribue les branches aux examinateurs
 
-Le président de la commission attribue les branches aux examinateurs
 après les avoir consultés.
-5
+5 La commission s'organise elle-même.
 
 Désistement
 
-La commission s'organise elle-même.
-
 Art. 6 1 L'examinateur est tenu de se désister dans les cas de récusation
 prévus par le Code de procédure administrative8).7)
-2
+2 Il en va de même lorsque le candidat a accompli une partie de son
 
-Il en va de même lorsque le candidat a accompli une partie de son
 stage à l'étude de l'examinateur.
-3
+3 La commission statue en cas de litige.
 
 Sessions des
 examens
 
-La commission statue en cas de litige.
-
 Art. 7 1 La commission tient en principe chaque année deux sessions
 des examens, l'une au printemps et l'autre en automne.
-2
+2 Chaque session est annoncée officiellement à deux reprises dans le
 
-Chaque session est annoncée officiellement à deux reprises dans le
 Journal officiel, six semaines au moins à l'avance.
 
 2
@@ -151,10 +135,7 @@ examens
 
 Art. 10 1 Les examens de notaire comprennent des épreuves écrites et
 orales.
-2
-
-Ils portent sur les connaissances théoriques et pratiques des candidats.
-
+2 Ils portent sur les connaissances théoriques et pratiques des candidats.
 3
 
 La première partie des examens peut être subie après six mois de
@@ -216,10 +197,11 @@ Epreuves orales :
 Les épreuves orales portent sur les branches suivantes :
 Durée de
 l'interrogation
-1.
+1.9)
 
 droit de la famille (effets généraux du mariage,
-régime matrimoniaux, tutelle, curatelle)
+régime matrimoniaux, protection de l'enfant et de
+l'adulte)
 
 20 min.
 
@@ -268,31 +250,23 @@ des épreuves
 
 Art. 13 1 Les examens oraux sont publics. Les travaux écrits se font
 sous surveillance.
-2
-
-Notes
-
-Chaque épreuve écrite dure six heures.
-
-Art. 14 1 Les notes des candidats sont fixées par la commission, sur la
-proposition de l'examinateur, selon les points d'appréciation de 6 à 1, les
-fractions inférieures ou supérieures à 1/2 n'étant pas admises.
+2 Chaque épreuve écrite dure six heures.
 
 4
 
 189.211
 
-2
+Notes
 
-Les notes des examens écrits comptent double.
+Art. 14 1 Les notes des candidats sont fixées par la commission, sur la
+proposition de l'examinateur, selon les points d'appréciation de 6 à 1, les
+fractions inférieures ou supérieures à 1/2 n'étant pas admises.
+2 Les notes des examens écrits comptent double.
+3 La session des examens est réussie si la moyenne des notes atteint 4
 
-3
-
-La session des examens est réussie si la moyenne des notes atteint 4
 et si aucune note inférieure à 2 n'a été attribuée.
-4
+4 Le candidat qui n'a pas obtenu à l'épreuve écrite du premier examen la
 
-Le candidat qui n'a pas obtenu à l'épreuve écrite du premier examen la
 note 3 au moins ne peut se présenter aux épreuves orales. Il est réputé
 avoir échoué.3)
 5
@@ -305,12 +279,10 @@ Echec
 
 Art. 15 1 Le candidat qui n'est pas reçu peut se présenter à nouveau à la
 session suivante.
-2
+2 Au troisième échec, le candidat est définitivement éliminé.
 
 Certificat des
 examens
-
-Au troisième échec, le candidat est définitivement éliminé.
 
 Art. 16 1 La commission des examens délivre au candidat un certificat
 mentionnant la note obtenue pour chaque épreuve.
@@ -331,10 +303,14 @@ brevet
 Art. 18 1 La commission des examens communique les résultats des
 candidats au Département de la Justice et de l'Intérieur, à l'intention du
 Gouvernement.
-2
+2 Le Gouvernement délivre le brevet au candidat qui a subi les examens
 
-Le Gouvernement délivre le brevet au candidat qui a subi les examens
 avec succès, contre paiement d'un émolument de 300 francs.
+
+5
+
+189.211
+
 SECTION 3 : Dispositions transitoires et finales
 Clause
 abrogatoire
@@ -342,21 +318,16 @@ abrogatoire
 Art. 19 L'ordonnance du 6 mars 1979 sur le stage et les examens de
 notaire est abrogée.
 
-5
-
-189.211
-
 Dispositions
 transitoires
 
 Art. 20 1 Les candidats réunissant les conditions de l'article 2 ci-dessus
-et qui étaient en période de stage au 1er janvier 1979 seront admis à se
+et qui étaient en période de stage au 1 er janvier 1979 seront admis à se
 présenter aux examens de notaire dans le Canton s'ils remplissent les
 conditions du règlement bernois sur les examens de notaire du 16
 septembre 1958.
-2
+2 L'examen devra être subi dans les cinq ans dès le 1 er janvier 1979 et
 
-L'examen devra être subi dans les cinq ans dès le 1er janvier 1979 et
 portera sur les matières prévues à l'article 14 du règlement bernois sur
 les examens de notaire du 16 septembre 1958. Tout ce qui est droit
 cantonal concerne le droit jurassien.
@@ -383,17 +354,21 @@ Le chancelier : Joseph Boinay
 
 7)
 8)
+9)
 
 RSJU 189.11
 RSJU 173.11
 Nouvelle teneur selon le ch. l de l'ordonnance du 3 avril 1984, en vigueur depuis le
 1er juillet 1984
-Introduit par le ch. l de l'ordonnance du 3 avril 1984, en vigueur depuis le 1er juillet
+Introduit par le ch. l de l'ordonnance du 3 avril 1984, en vigueur depuis le 1 er juillet
 1984
 20 janvier 1982
 Nouvelle teneur selon le ch. l de l'ordonnance du 24 octobre 2006, en vigueur depuis
 le 1er décembre 2006
 Nouvelle teneur selon le ch. l de l'ordonnance du 22 février 2011
 RSJU 175.1
+Nouvelle teneur selon l'article 25 de l'ordonnance du 11 décembre 2012 concernant
+la protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU
+213.11)
 
 6
