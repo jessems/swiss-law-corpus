@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/37_37_37"
 title: "Ordinanza del 15 gennaio 1971 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (OPC-AVS/AI)"
 short: "OPC-AVS/AI"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/37_37_37/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-37_37_37-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.301
 
 (OPC-AVS/AI)1 2
-del 15 gennaio 1971 (Stato 1° gennaio 2012)
+del 15 gennaio 1971 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20003 sulla parte generale del
@@ -73,7 +73,7 @@ RS 831.10
 
 831.301
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 la vecchiaia e per i superstiti (LAVS), ciascuno dei coniugi ha un diritto proprio a
 prestazioni complementari in caso di separazione legale.10
@@ -139,7 +139,7 @@ Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 
 (RU 2007 5155).
 Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5155).
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3726).
+Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
 Nuovo testo giusta il n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990
 (RU 1989 1238). Vedi anche le disp. fin. lett. b di detta mod. alla fine del presente testo.
 Introdotto dal n. I dell’O del 21 ott. 1981 (RU 1981 1696). Nuovo testo giusta il n. I
@@ -153,9 +153,9 @@ Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5823).
 
-831.301
+Prestazioni complementari. O
 
-OPC-AVS/AI
+831.301
 
 a.
 
@@ -222,7 +222,7 @@ dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 200
 Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
 1° gen. 2008 (RU 2007 5823).
-Abrogato dal n. I dell’O del 13 set. 1995 (RU 1995 4385).
+Abrogato dal n. I dell’O del 13 set. 1995, con effetto dal 1° gen. 1996 (RU 1995 4385).
 Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 695).
 Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2961).
@@ -231,7 +231,7 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 199
 
 831.301
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Art. 5 e 624
 Art. 7
@@ -285,7 +285,7 @@ figli non bisogna tener conto, si confrontano i redditi determinanti e le spese 
 
 4
 
-Abrogati dal n. I dell’O del 29 nov. 1995 (RU 1996 695).
+Abrogati dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 695).
 Nuovo testo giusta il n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987
 (RU 1986 1204).
 Nuovo testo giusta il n. II 3 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
@@ -300,11 +300,11 @@ Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5823).
 
-831.301
-
-OPC-AVS/AI
+Prestazioni complementari. O
 
 Art. 932
+
+831.301
 
 Membri della famiglia domiciliati in un altro Cantone
 
@@ -328,7 +328,8 @@ Valutazione del reddito in natura
 1 Il reddito in natura è valutato secondo le prescrizioni valide per l’assicurazione per
 
 la vecchiaia e i superstiti. Per i figli che non sottostanno all’obbligo di pagare i contributi previsti dalla LAVS, il valore del vitto e dell’alloggio è pari alla metà delle
-aliquote previste nell’articolo 11 OAVS34.35
+aliquote previste nell’articolo 11 dell’ordinanza del 31 ottobre 194734
+sull’assicurazione per la vecchiaia e per i superstiti (OAVS).35
 2 ...36
 
 Art. 11a37
@@ -362,11 +363,10 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 199
 (RU 1997 2961).
 Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2961).
-RS 831.101. Abbreviazione introdotta dal n. II 2 dell’O del 5 apr. 1978, in vigore dal
-1° gen. 1979 (RU 1978 420).
+RS 831.101
 Nuovo testo del per. 2 giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995
 (RU 1994 2174).
-Abrogato dal n. I dell’O del 21 ago. 1991 (RU 1991 2119).
+Abrogato dal n. I dell’O del 21 ago. 1991, con effetto dal 1° gen. 1992 (RU 1991 2119).
 Introdotto dal n. I dell’O del 16 giu. 1986, in vigore dal 1° gen. 1987 (RU 1986 1204).
 Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992
 (RU 1991 2119).
@@ -376,7 +376,7 @@ Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 199
 831.301
 Art. 13
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Reddito risultante da un contratto di vitalizio
 
@@ -430,17 +430,17 @@ vitali secondo la lettera a, per un grado di invalidità fra il 60 e meno del
 Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
 1° gen. 2008 (RU 2007 5823).
-Introdotto dal n. I dell’O del 7 dic. 1987 (RU 1987 1797). Vedi anche la disp. fin. di detta
-mod. alla fine del presente testo.
+Introdotto dal n. I dell’O del 7 dic. 1987, in vigore dal 1° gen. 1988 (RU 1987 1797).
+Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5823).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004
 (RU 2003 3877).
 
-831.301
+Prestazioni complementari. O
 
-OPC-AVS/AI
+831.301
 
 3 Il capoverso 2 non è applicabile:
 
@@ -515,7 +515,7 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 831.301
 Art. 15a49
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Rendita anticipata
 
@@ -591,9 +591,9 @@ Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 199
 Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2961).
 
-831.301
+Prestazioni complementari. O
 
-OPC-AVS/AI
+831.301
 
 2 Se la legislazione fiscale cantonale non prevede alcuna deduzione forfettaria, è
 
@@ -658,13 +658,13 @@ RS 220
 Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
 Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992
 (RU 1991 2119).
-Abrogati dal n. I dell’O del 16 set. 1998 (RU 1998 2582).
+Abrogati dal n. I dell’O del 16 set. 1998, con effetto dal 1° gen. 1999 (RU 1998 2582).
 
 9
 
 831.301
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 4 La sostanza immobiliare che non serve di abitazione al richiedente o a una persona
 compresa nel calcolo delle PC deve essere computata al valore corrente.
@@ -722,13 +722,13 @@ perequazione finanziaria e della ripartizione dei compiti tra Confederazione e C
 in vigore dal 1° gen. 2008 (RU 2007 5823).
 Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2961).
-Abrogato dal n. I dell’O del 26 set. 1994 (RU 1994 2174).
+Abrogato dal n. I dell’O del 26 set. 1994, con effetto dal 1° gen. 1995 (RU 1994 2174).
 Nuovo testo giusta il n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990
 (RU 1989 1238).
 
 831.301
 
-OPC-AVS/AI
+Prestazioni complementari. O
 
 III. Rimborso di spese di malattia e di invalidità72
 Art. 1973
@@ -809,16 +809,16 @@ Introdotto dal n. I dell’O del 21 mag. 2003 (RU 2003 3877). Nuovo testo giusta
 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della
 ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008
 (RU 2007 5823).
-Nuovo testo giusta il n. 1 dell'all. all’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+Nuovo testo giusta il n. 1 dell’all. all’O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
-Nuovo testo giusta il n. 1 dell'all. all’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+Nuovo testo giusta il n. 1 dell’all. all’O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
 
 11
 
 831.301
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 IV. Disposizioni diverse78
 Art. 2079
@@ -887,9 +887,9 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 199
 Nuovo testo giusta il n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994
 (RU 1993 2928).
 
-831.301
+Prestazioni complementari. O
 
-OPC-AVS/AI
+831.301
 
 3 Il diritto a delle prestazioni complementari già assegnate ma che non hanno potuto
 
@@ -935,13 +935,15 @@ momento in cui sorge il diritto alla prestazione.
 86
 87
 88
+
 89
 90
 
 Introdotto dal n. I dell’O del 12 giu. 1989, in vigore dal 1° gen. 1990 (RU 1989 1238).
-Introdotto dal n. II 1 dell'O del 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3527).
-Introdotto dal n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2582).
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3726).
+Introdotto dal n. II 1 dell’O del 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3527).
+Introdotto dal n. I dell’O del 16 set. 1998 (RU 1998 2582). Abrogato dal n. I dell’O
+dell’11 set. 2002, con effetto dal 1° gen. 2003, con effetto dal 1° gen. 2003 (RU 2002
+3726).
 Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2961).
 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
@@ -953,7 +955,7 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 831.301
 Art. 24
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Obbligo di informare
 
@@ -1018,9 +1020,9 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 199
 Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2961).
 
-831.301
+Prestazioni complementari. O
 
-OPC-AVS/AI
+831.301
 
 b.98 nel caso previsto dal capoverso 1 lettera c, con l’aumento dell’eccedenza
 delle spese, dall’inizio del mese in cui è stato annunciato il cambiamento, ma
@@ -1068,12 +1070,12 @@ Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 
 (RU 2002 3726).
 Introdotto dal n. I dell’O del 16 giu. 1986 (RU 1986 1204). Nuovo testo giusta il n. I
 dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
-Introdotto dal n. I dell’O del 7 dic. 1987 (RU 1987 1797).
+Introdotto dal n. I dell’O del 7 dic. 1987, in vigore dal 1° gen. 1988 (RU 1987 1797).
 Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
 1° gen. 2008 (RU 2007 5823).
 RS 831.20
-Nuovo testo giusta il n. 1 dell'all. all’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+Nuovo testo giusta il n. 1 dell’all. all’O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
 
 15
@@ -1081,7 +1083,7 @@ Nuovo testo giusta il n. 1 dell'all. all’O del 16 nov. 2011, in vigore dal 1°
 831.301
 Art. 26106
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Ammontare minimo della prestazione complementare annua
 
@@ -1151,11 +1153,11 @@ RS 831.101
 Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2908).
 RS 831.101
 
-831.301
-
-OPC-AVS/AI
+Prestazioni complementari. O
 
 Art. 27c116
+
+831.301
 
 Prestazione transitoria
 
@@ -1205,7 +1207,7 @@ Atti
 personali ed economiche dell’avente diritto e sul calcolo delle prestazioni complementari.
 116
 
-Introdotto dal n. 1 dell'all. all’O del 16 nov. 2011, in vigore dal 1° gen. 2012
+Introdotto dal n. 1 dell’all. all’O del 16 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5679).
 117 RS 831.20
 118 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
@@ -1219,7 +1221,7 @@ finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in v
 
 831.301
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 2 Sono applicabili per analogia le norme dell’assicurazione per la vecchiaia e i
 
@@ -1273,7 +1275,7 @@ Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 
 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5823).
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3726).
+Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
 Abrogato dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal
 1° gen. 2008 (RU 2007 5823).
@@ -1281,9 +1283,9 @@ Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 
 (RU 2002 3726).
 Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 695).
 
-831.301
+Prestazioni complementari. O
 
-OPC-AVS/AI
+831.301
 
 II. Revisioni
 Art. 33126
@@ -1358,7 +1360,7 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 831.301
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 2 Se risulta che prescrizioni di diritto federale non sono state applicate, o lo furono
 
@@ -1413,11 +1415,11 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 20
 
-831.301
-
-OPC-AVS/AI
+Prestazioni complementari. O
 
 Art. 39a136
+
+831.301
 
 Redditi direttamente legati al soggiorno in un istituto o
 in un ospedale
@@ -1496,7 +1498,7 @@ Nuovo testo giusta il n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 199
 831.301
 Art. 40a142
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Fissazione dei sussidi
 
@@ -1574,9 +1576,9 @@ Introdotto dal n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della perequ
 finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal
 1° gen. 2008 (RU 2007 5823).
 
-831.301
+Prestazioni complementari. O
 
-OPC-AVS/AI
+831.301
 
 3 Ogni singolo calcolo è contato come un caso.
 
@@ -1636,7 +1638,7 @@ Nuovo testo giusta il n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1
 831.301
 Art. 44
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Ripartizione
 
@@ -1699,11 +1701,11 @@ Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5823).
 
-831.301
-
-OPC-AVS/AI
+Prestazioni complementari. O
 
 Art. 46157
+
+831.301
 
 Prestazioni ad invalidi bisognosi
 
@@ -1787,7 +1789,7 @@ Introdotta dal n. II 2 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU
 
 831.301
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 III. Controlli e rapporti
 Art. 49
@@ -1847,9 +1849,9 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 26
 
-831.301
+Prestazioni complementari. O
 
-OPC-AVS/AI
+831.301
 
 2 ...166
 
@@ -1901,9 +1903,9 @@ dal nuovo Cantone di domicilio, dall’inizio del diritto alla prestazione compl
 169
 170
 
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3726).
-Abrogati dal n. I dell’O dell’11 set. 2002 (RU 2002 3726).
-Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3726).
+Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
+Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
+Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3726).
 Introdotto dal n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 2961).
 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
@@ -1919,35 +1921,35 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 831.301
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-5 L’organo cantonale competente per le prestazioni complementari notifica al servi-
+L’organo cantonale competente per le prestazioni complementari notifica al servizio di cui all’articolo 106b capoverso 1 dell’ordinanza del 27 giugno 1995173
+sull’assicurazione malattie (OAMal) i dati di cui quest’ultimo necessita per la procedura di notifica agli assicuratori. Dati che non sono necessari per la procedura di
+notifica, come i dettagli del calcolo della prestazione complementare annua, non
+possono essere notificati.174
+5
 
-zio di cui all’articolo 106b capoverso 1 dell’ordinanza del 27 giugno 1995173
-sull’assicurazione malattie i dati che quest’ultimo necessita per la procedura di
-notifica agli assicuratori. Dati che non sono necessari per la procedura di notifica,
-come i dettagli del calcolo della prestazione complementare annua, non possono
-essere notificati.174
+6 Gli articoli 106b–106e sono applicabili per analogia.175
 
 II. Vigilanza della Confederazione
-Art. 55175
+Art. 55176
 
 Ufficio federale delle assicurazioni sociali
 
 La vigilanza di cui all’articolo 28 LPC è esercitata dall’Ufficio federale. Esso sorveglia l’applicazione uniforme delle prescrizioni legali e può, a tale scopo e con riserva
 della giurisprudenza, dare agli organi di esecuzione le istruzioni necessarie per
 l’applicazione delle disposizioni in generale e in casi particolari.
-Art. 56176
+Art. 56177
 Art. 57
 
 Approvazione delle prescrizioni
 
 1 Le disposizioni d’esecuzione cantonali secondo l’articolo 29 capoverso 1 LPC
 
-devono essere sottoposte all’approvazione della Cancelleria federale.177
+devono essere sottoposte all’approvazione della Cancelleria federale.178
 2 Le istituzioni di utilità pubblica sottopongono i propri principi all’approvazione
 
-dell’Ufficio federale.178
+dell’Ufficio federale.179
 3 L’Ufficio federale va informato di tutte le altre prescrizioni riguardanti le presta-
 
 zioni complementari, in specie delle istruzioni e direttive, come pure degli accordi ai
@@ -1956,28 +1958,36 @@ termini dell’articolo 53 capoverso 3.
 173
 174
 175
+176
 
-RS 832.102
-Introdotto dal n. II 1 dell'O del 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3527).
-Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-176 Abrogato dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4369).
-177 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-178 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5823).
+177
+178
+
+179
 
 28
 
+RS 832.102
+Introdotto dal n. II 1 dell’O del 22 giu. 2011 (RU 2011 3527). Nuovo testo giusta il n. I
+dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6341).
+Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6341).
+Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+Abrogato dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4369).
+Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
+perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
+in vigore dal 1° gen. 2008 (RU 2007 5823).
+
+Prestazioni complementari. O
+
 831.301
 
-OPC-AVS/AI
-
 Capo quarto: Disposizioni finali e transitorie
-Art. 58179
+Art. 58180
 
 Disposizioni transitorie
 
@@ -1993,31 +2003,31 @@ Entrata in vigore ed esecuzione
 
 1 La presente ordinanza entra in vigore il 1° gennaio 1971. Alla medesima data, è
 
-abrogata l’ordinanza del 6 dicembre 1965180 concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
+abrogata l’ordinanza del 6 dicembre 1965181 concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
 2 Il Dipartimento è incaricato della esecuzione.
 
-Disposizioni finali della modifica del 12 giugno 1989181
+Disposizioni finali della modifica del 12 giugno 1989182
 a. Applicazione del nuovo articolo 17a (rinuncia alla sostanza)
 1 Le parti della sostanza alle quali si ha rinunciato prima dell’entrata in vigore
 
 dell’articolo 17a, sono sottoposte alla riduzione annua solo dal 1° gennaio 1990.
-2 ...182
+2 ...183
 
-b. ...183
+b. ...184
 
-Disposizione finale della modifica del 29 novembre 1995184
+Disposizione finale della modifica del 29 novembre 1995185
 In caso di rendita di vecchiaia per coniugi in corso conformemente alle disposizioni
-transitorie della decima revisione dell’AVS185, ogni coniuge ha un diritto proprio a
+transitorie della decima revisione dell’AVS186, ogni coniuge ha un diritto proprio a
 prestazioni complementari in caso di separazione.
 
-179
-
 180
+
 181
 182
 183
 184
 185
+186
 
 Nuovo testo giusta il n. I 18 dell’O del 7 nov. 2007 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
@@ -2035,9 +2045,9 @@ RU 1996 2466
 
 831.301
 
-Prestazioni complementari all’AVS e AI
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-Disposizioni finali della modifica del 26 novembre 1997186
+Disposizioni finali della modifica del 26 novembre 1997187
 a. Modifica dell’articolo 1a OPC-AVS/AI
 1 La prestazione complementare annua spettante a coppie che, nel mese che precede
 l’entrata in vigore della 3a revisione PC, hanno diritto a una prestazione comple-
@@ -2048,9 +2058,9 @@ calcolata secondo il nuovo diritto dall’entrata in vigore della 3a revisione P
 capoverso 3 LPC non è applicabile al coniuge che vive in un ospizio o in un ospedale. In compenso, la prestazione complementare annua di detto coniuge è sottoposta
 ai limiti previsti nell’articolo 3a capoverso 2 LPC.
 
-b. ...187
+b. ...188
 
-Disposizione finale della modifica del 28 settembre 2007188
+Disposizione finale della modifica del 28 settembre 2007189
 1 La prestazione complementare annua di un figlio che dà diritto ad una rendita per
 
 figli dell’AI e che al 31 dicembre 2007 convive con un genitore separato o divorziato che al 1° gennaio 2008, a causa della soppressione della rendita completiva in
@@ -2075,12 +2085,12 @@ che ha perso il diritto alla medesima in seguito alla 5a revisione dell’AI. In
 cambiamento del Cantone di domicilio sono applicabili le norme generali in materia
 di competenza.
 
-186
 187
+188
 
 RU 1997 296. L’art. 2 ha attualmente un nuovo testo.
 Abrogata dal n. IV 46 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-188 RU 2007 6037
+189 RU 2007 6037
 
 30
