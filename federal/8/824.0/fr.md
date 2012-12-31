@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445"
 title: "Loi fédérale du 6 octobre 1995 sur le service civil (LSC)"
 short: "LSC"
 lang: "fr"
-version: "2009-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20090401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20090401-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1445_1445_1445/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1445_1445_1445-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service civil
 824.0
 
 (LSC)
-du 6 octobre 1995 (Etat le 1er avril 2009)
+du 6 octobre 1995 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 18, al. 1, de la constitution1,2
@@ -52,20 +52,20 @@ activité d’utilité publique.
 
 RO 1996 1445
 1
-[RS 1 3, RO 1992 1578]. A la disposition mentionnée correspond actuellement
-l’art. 59 al. 1 de la Constitution du 18 avril 1999 (RS 101).
+[RS 1 3, RO 1992 1578]. A la disp. mentionnée correspond actuellement l’art. 59 al. 1 de
+la Cst. du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation
 de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 3
 FF 1994 III 1597
 4
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 5
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 
 1
 
@@ -146,19 +146,19 @@ sein d’exploitations agricoles dans le cadre de projets visant à améliorer l
 2
 
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843 4854; FF 2001 5819).
+(RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
-
-Service civil – LF
+(RO 2009 1093; FF 2008 2379).
 
 824.0
+
+Service civil. LF
 
 2bis Les personnes astreintes au service civil qui n’ont pas suffisamment collaboré à
 la planification des affectations et à la recherche de possibilités d’affectation peuvent
@@ -215,15 +215,15 @@ pour un soldat.
 15
 
 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843 4854; FF 2001 5819).
+(RO 2003 4843; FF 2001 5819).
 
 3
 
@@ -294,17 +294,17 @@ Conseil fédéral règle les conditions.
 4
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843 4854; FF 2001 5819).
-
-Service civil – LF
-
-Art. 819
+(RO 2003 4843; FF 2001 5819).
 
 824.0
+
+Service civil. LF
+
+Art. 819
 
 Durée du service civil ordinaire
 
@@ -371,12 +371,12 @@ taire21, qui règle la durée de l’obligation d’accomplir du service militai
 22
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 RS 510.10
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 
 5
 
@@ -438,19 +438,19 @@ militaire27 s’appliquent par analogie au service civil.
 6
 
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843 4854; FF 2001 5819).
+(RO 2003 4843; FF 2001 5819).
 Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
-(RO 2003 4843 4854; FF 2001 5819).
+(RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 RS 311.0
 RS 510.10
 
-Service civil – LF
+824.0
+
+Service civil. LF
 
 Art. 1428
-
-824.0
 
 Service civil extraordinaire
 
@@ -530,7 +530,7 @@ d’exemption du service militaire29.
 29
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 RS 661. Actuellement «LF sur la taxe d’exemption de l’obligation de servir».
 
 7
@@ -600,20 +600,20 @@ indications suivantes concernant le requérant:
 8
 
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843 4854; FF 2001 5819).
+(RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4843; FF 2001 5819). Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008,
-en vigueur depuis le 1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
+en vigueur depuis le 1er avril 2009 (RO 2009 1093; FF 2008 2379).
 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
-
-Service civil – LF
+(RO 2009 1093; FF 2008 2379).
 
 824.0
+
+Service civil. LF
 
 a.
 
@@ -633,7 +633,7 @@ Effet de la demande d’admission
 service militaire n’est pas tenu d’entrer en service tant que sa demande n’a pas fait
 l’objet d’une décision entrée en force. Si la demande est déposée ultérieurement, son
 auteur n’est pas libéré de l’obligation d’accomplir son service militaire tant que la
-décision ne lui a pas été notifiée. 35
+décision ne lui a pas été notifiée.35
 1bis Le dépôt d’une demande d’admission au service civil ne libère pas le conscrit de
 l’obligation de prendre part au recrutement.36
 2 Le Conseil fédéral règle les cas dans lesquels il peut être dérogé aux principes
@@ -671,17 +671,17 @@ le jour suivant la réception de cette décision.
 39
 
 Nouvelle teneur de la phrase selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le
-1er avril 2009 (RO 2009 1093 1100; FF 2008 2379).
+1er avril 2009 (RO 2009 1093; FF 2008 2379).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843 4854; FF 2001 5819).
+(RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 
 9
 
@@ -748,19 +748,19 @@ d’avaliser la convention d’affectation.
 
 Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4843; FF 2001 5819). Abrogé
-par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avril 2009 (RO 2009 1093 1100;
+par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avril 2009 (RO 2009 1093;
 FF 2008 2379).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 RS 311.0
 
-Service civil – LF
+824.0
+
+Service civil. LF
 
 Art. 2044
-
-824.0
 
 Fractionnement du service civil
 
@@ -816,13 +816,13 @@ service civil.
 47
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843 4854; FF 2001 5819).
+(RO 2003 4843; FF 2001 5819).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4843 4854; FF 2001 5819).
+(RO 2003 4843; FF 2001 5819).
 
 11
 
@@ -855,7 +855,7 @@ spirituel, psychologique ou social.
 3 La loi fédérale du 24 juin 1977 sur la compétence en matière d’assistance des
 
 personnes dans le besoin48 s’applique par analogie au conseil et à l’assistance sociale des personnes effectuant leur service civil.
-4 et 5 … 49
+4 et 5 …49
 
 Art. 27
 
@@ -891,9 +891,11 @@ mentaires qui découlent des affectations en groupe.
 
 RS 851.1
 Abrogés par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 
-Service civil – LF
+824.0
+
+Service civil. LF
 
 Section 2
 
@@ -902,8 +904,6 @@ Droits envers l’établissement d’affectation
 Art. 28
 
 Temps de travail et de repos
-
-824.0
 
 1 L’horaire de travail de la personne en service doit être le même que celui du per-
 
@@ -966,9 +966,9 @@ des cours d’introduction ou de formation visés à l’art. 36, al. 1 et 3 à 
 51
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 
 13
 
@@ -1033,15 +1033,15 @@ usage dans l’établissement d’affectation.
 14
 
 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
-
-Service civil – LF
-
-Art. 35
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 
 824.0
+
+Service civil. LF
+
+Art. 35
 
 Activité lucrative dans l’établissement d’affectation
 
@@ -1064,8 +1064,8 @@ d’exécution.
 tâche.
 3 Les personnes astreintes appelées à dispenser des soins dans le cadre de leur affec-
 
-tation sont tenues de suivre un cours de formation. Le département fédéral de l'économie fixe les exigences minimales auxquelles le cours doit satisfaire. Le Conseil
-fédéral règle les dérogations à la participation au cours de formation.
+tation sont tenues de suivre un cours de formation. Le Département fédéral de
+l’économie, de la formation et de la recherche56 fixe les exigences minimales auxquelles le cours doit satisfaire. Le Conseil fédéral règle les dérogations à la participation au cours de formation.
 4 L’organe d’exécution peut organiser des cours de formation supplémentaires et
 
 spécifiques à l’affectation.
@@ -1078,12 +1078,13 @@ Frais
 
 1 La Confédération supporte les frais relatifs aux cours mentionnés à l’art. 36, al. 1 et
 
-3 à 5.56
+3 à 5.57
 2 Elle peut participer
 
 54
 55
 56
+57
 
 a.
 
@@ -1096,11 +1097,13 @@ lorsqu’ils doivent confier cette tâche à des tiers et supporter de ce fait d
 frais particuliers.
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+Nouvelle expression selon le ch. I 22 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 
 15
 
@@ -1119,7 +1122,7 @@ Allocation pour perte de gain
 Quiconque accomplit un service civil a droit à une allocation pour perte de gain,
 conformément à la loi fédérale du 25 septembre 1952 sur le régime des allocations
 pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil
-ou dans la protection civile57.
+ou dans la protection civile58.
 Art. 39
 
 Bons de transport pour personnes et bagages
@@ -1131,13 +1134,13 @@ Section 6
 
 Assurance
 
-Art. 4058
+Art. 4059
 La personne accomplissant le service civil est assurée conformément à la loi fédérale
-du 19 juin 1992 sur l’assurance militaire (LAM)59; en cas de dommages corporels, la
+du 19 juin 1992 sur l’assurance militaire (LAM)60; en cas de dommages corporels, la
 responsabilité de la Confédération se limite exclusivement aux dispositions de cette
 loi.
 
-Section 760
+Section 761
 Signes distinctifs des personnes accomplissant le service civil,
 des établissements d’affectation et des affectations en groupe
 Art. 40a
@@ -1145,10 +1148,10 @@ Art. 40a
 
 a.
 
-57
 58
 59
 60
+61
 
 16
 
@@ -1157,14 +1160,14 @@ remettre aux personnes accomplissant leur service civil des effets d’équipeme
 RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de
 maternité».
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 RS 833.1
 Introduite par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
-
-Service civil – LF
+(RO 2009 1093; FF 2008 2379).
 
 824.0
+
+Service civil. LF
 
 b.
 
@@ -1189,12 +1192,12 @@ Demande
 1 Les institutions qui souhaitent employer des personnes astreintes doivent déposer
 
 auprès de l’organe d’exécution une demande en reconnaissance sous forme écrite.
-Le Conseil fédéral règle les modalités concernant la demande, les pièces qui l’accompagnent, ainsi que la procédure de dépôt par voie électronique.61
+Le Conseil fédéral règle les modalités concernant la demande, les pièces qui l’accompagnent, ainsi que la procédure de dépôt par voie électronique.62
 2 L’organe
 
 d’exécution n’a pas besoin d’être reconnu comme établissement
 d’affectation pour pouvoir employer des personnes astreintes.
-Art. 4262
+Art. 4263
 
 Décision de reconnaissance
 
@@ -1226,13 +1229,13 @@ d’activité faisant partie d’un programme prioritaire.
 
 limitée dans le temps.
 
-61
 62
+63
 
 Nouvelle teneur de la phrase selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 
 17
 
@@ -1240,7 +1243,7 @@ Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
 
 Travail d’intérêt général
 
-Art. 4363
+Art. 4364
 
 Procédure de reconnaissance
 
@@ -1249,8 +1252,8 @@ Procédure de reconnaissance
 ses qualifiés ou, au besoin, à d’autres institutions spécialisées.
 2 La procédure est gratuite. Au surplus, la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative64 est applicable.
-3 …65
+procédure administrative65 est applicable.
+3 …66
 
 Chapitre 6
 Section 1
@@ -1288,31 +1291,31 @@ Contributions de l’établissement d’affectation
 1 L’organe d’exécution prélève auprès de l’établissement d’affectation, pour chaque
 
 jour mis au compte du service civil des personnes qui lui sont attribuées, une contribution pour la main-d’œuvre fournie. Le Conseil fédéral fixe le montant de la contribution et définit les bases de calcul.
-1bis Aucune contribution n’est prélevée auprès des institutions de la Confédération.66
+1bis Aucune contribution n’est prélevée auprès des institutions de la Confédération.67
 2 Le Conseil fédéral peut suspendre l’exécution de l’al. 1 lorsque la situation écono-
 
 mique ou la demande de personnes astreintes au service civil ne permettent pas le
 prélèvement d’une contribution.
-63
 64
 65
-
 66
+
+67
 
 18
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 RS 172.021
-Abrogé par le ch. II 4 de l'annexe à la LF du 20 mars 2008 (Réorganisation des
-commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941 5944;
+Abrogé par le ch. II 4 de l’annexe à la LF du 20 mars 2008 (Réorganisation des
+commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941;
 FF 2007 6273).
 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
-
-Service civil – LF
+(RO 2009 1093; FF 2008 2379).
 
 824.0
+
+Service civil. LF
 
 3 L’organe d’exécution peut renoncer à percevoir la contribution lorsque son paiement mettrait un établissement d’affectation dans l’impossibilité d’employer des
 personnes astreintes et que la collaboration dudit établissement revêt un intérêt particulier pour l’exécution du service civil.
@@ -1359,7 +1362,7 @@ service.
 aux personnes:
 a.
 
-qui informent les personnes astreintes de leur future activité67;
+qui informent les personnes astreintes de leur future activité68;
 
 b.
 
@@ -1373,9 +1376,9 @@ Transfert des droits et des obligations
 1 Sous réserve de l’approbation de l’organe d’exécution, l’établissement d’affec-
 
 tation peut transférer ses droits et ses obligations à des institutions tierces qui remplissent les conditions des art. 2 à 6, et qui:
-67
+68
 
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 
 19
 
@@ -1412,7 +1415,7 @@ Art. 52
 Dommage causé à l’établissement d’affectation
 
 La Confédération répond du dommage que la personne en service cause à l’établissement d’affectation dans l’accomplissement de ses obligations, pour autant que
-l’établissement puisse prétendre à des dommages-intérêts, en application par analogie de l’art. 321e du code des obligations68.
+l’établissement puisse prétendre à des dommages-intérêts, en application par analogie de l’art. 321e du code des obligations69.
 Art. 53
 
 Dommage causé à des tiers et droit de recours de l’établissement
@@ -1436,28 +1439,30 @@ contre elle;
 
 b.
 
-…69
+…70
 
 3 Si l’établissement d’affectation a versé des dommages-intérêts, il peut exercer une
 
-action récursoire contre la Confédération lorsque l’art. 321e du code des obligations70, appliqué par analogie, lui conférerait la même faculté à l’égard de la personne en service.
+action récursoire contre la Confédération lorsque l’art. 321e du code des obligations71, appliqué par analogie, lui conférerait la même faculté à l’égard de la personne en service.
 
-68
 69
 70
+
+71
 
 20
 
 RS 220
 Abrogée par le ch. 6 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
-assurances sociales (RS 830.1).
+assurances sociales, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888,
+1994 V 897, 1999 4168).
 RS 220
 
-Service civil – LF
+824.0
+
+Service civil. LF
 
 Art. 54
-
-824.0
 
 Dommage causé à la personne en service
 
@@ -1469,7 +1474,7 @@ même manière qu’il répond du dommage qu’il cause à son personnel.
 part de l’assurance militaire, elle ne peut faire valoir aucun droit envers l’établissement d’affectation ou son personnel.
 3 L’assurance militaire ne peut recourir contre l’établissement d’affectation ou son
 
-personnel en vertu de la LAM71 que lorsque la personne responsable a agi intentionnellement ou par négligence grave.
+personnel en vertu de la LAM72 que lorsque la personne responsable a agi intentionnellement ou par négligence grave.
 Art. 55
 
 Responsabilité civile de la personne en service
@@ -1518,10 +1523,10 @@ Principes régissant la responsabilité civile
 
 1 Les art. 42, 43, al. 1, 44, al. 1, 45 à 47, 49, 50, al. 1, et 51 à 53 du code des obliga-
 
-tions72 sont applicables par analogie.
+tions73 sont applicables par analogie.
 
-71
 72
+73
 
 RS 833.1
 RS 220
@@ -1544,9 +1549,9 @@ Procédure
 intérêts, sur les demandes en réparation du tort moral et sur les recours.
 2 Ont la compétence de rendre des décisions au sens de l’al. 1 les directions géné-
 
-rales et les directions d’arrondissement de l’entreprise des PTT73 et des CFF ainsi
+rales et les directions d’arrondissement de l’entreprise des PTT74 et des CFF ainsi
 que le Conseil des EPF, lorsque ces instances ont qualité d’établissement d’affectation; le Département fédéral des finances est compétent dans les autres cas.
-3 …74
+3 …75
 
 Art. 59
 
@@ -1554,7 +1559,7 @@ Prescription, généralités
 
 1 Le droit de demander à la Confédération la réparation du dommage ou du tort
 
-moral et le droit de la Confédération de demander la75 réparation du dommage se
+moral et le droit de la Confédération de demander la76 réparation du dommage se
 prescrivent par un an à compter du jour où la personne lésée a eu connaissance du
 dommage et de l’identité de la personne responsable, et en tout cas par cinq ans à
 compter de l’acte dommageable.
@@ -1574,31 +1579,31 @@ Art. 61
 
 Interruption et invocation de la prescription
 
-1 Les art. 135 à 138 et 142 du code des obligations76 s’appliquent par analogie à
+1 Les art. 135 à 138 et 142 du code des obligations77 s’appliquent par analogie à
 
 l’interruption et à l’invocation de la prescription.
 
-73
 74
 75
 76
+77
 
 22
 
 Actuellement «La Poste suisse».
-Abrogé par le ch. 105 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+Abrogé par le ch. 105 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 RS 220
 
-Service civil – LF
-
 824.0
+
+Service civil. LF
 
 2 Est assimilée à une action la demande écrite en réparation d’un dommage adressée
 
 aux directions générales et aux directions d’arrondissement de l’entreprise des
-PTT77 et des CFF ainsi qu’au Conseil des EPF, lorsque ces instances ont qualité
+PTT78 et des CFF ainsi qu’au Conseil des EPF, lorsque ces instances ont qualité
 d’établissement d’affectation, et au Département fédéral des finances.
 
 Chapitre 8
@@ -1616,8 +1621,8 @@ tort, elle peut exiger de celui-ci une entrevue en présence d’un représentan
 2 Si les parties ne peuvent se mettre d’accord, la personne en service peut dénoncer
 
 l’établissement d’affectation à l’organe d’exécution. Celui-ci entend les parties sans
-délai et prend les mesures nécessaires.78
-Art. 6379
+délai et prend les mesures nécessaires.79
+Art. 6380
 
 Recours au Tribunal administratif fédéral
 
@@ -1631,8 +1636,8 @@ vertu de l’art. 42, dans la mesure où elles invoquent une violation de l’ar
 3 L’organe d’exécution peut faire recours contre les décisions rendues par des tiers
 
 mandatés en vertu de l’art. 79, al. 2.
-Art. 6480
-Art. 6581
+Art. 6481
+Art. 6582
 
 Procédure devant le Tribunal administratif fédéral
 
@@ -1640,22 +1645,22 @@ Procédure devant le Tribunal administratif fédéral
 
 ne s’agisse pas d’un recours téméraire. Les parties ne reçoivent pas de dépens.
 
-77
 78
 79
 80
 81
+82
 
 Actuellement «La Poste suisse».
 Nouvelle teneur de la phrase selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 Nouvelle teneur selon le ch. I 13 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
-l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
-sur le Tribunal administratif fédéral (RO 2006 5599; FF 2006 7351).
+l’adaptation d’actes législatifs aux disp. de la loi sur le TF et sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 5599; FF 2006 7351).
 
 23
 
@@ -1678,8 +1683,8 @@ Art. 66
 
 Délais de recours
 
-Le délai de recours devant le Tribunal administratif fédéral est de:82
-a.83 dix jours pour les recours contre les mesures disciplinaires, les convocations,
+Le délai de recours devant le Tribunal administratif fédéral est de:83
+a.84 dix jours pour les recours contre les mesures disciplinaires, les convocations,
 et les décisions d’interruption ou de prolongation des affectations;
 b.
 
@@ -1708,8 +1713,8 @@ Mesures disciplinaires
 
 L’organe d’exécution peut prononcer les mesures disciplinaires suivantes:
 
-82
 83
+84
 
 24
 
@@ -1721,16 +1726,16 @@ b.
 
 l’amende jusqu’à 2000 francs.
 
-Nouvelle teneur selon le ch. 105 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+Nouvelle teneur selon le ch. 105 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
-
-Service civil – LF
-
-Art. 69
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 
 824.0
+
+Service civil. LF
+
+Art. 69
 
 Fixation de la sanction disciplinaire
 
@@ -1750,18 +1755,18 @@ Art. 71
 
 Procédure
 
-1 L’organe d’exécution ouvre une procédure disciplinaire d’office ou84 lorsque l’éta-
+1 L’organe d’exécution ouvre une procédure disciplinaire d’office ou85 lorsque l’éta-
 
 blissement d’affectation dénonce une violation des obligations de la personne
 astreinte. Il lui notifie par écrit l’ouverture de la procédure. Il peut ordonner
 l’interruption immédiate de l’affectation si les intérêts de l’établissement d’affectation ou les besoins de l’enquête l’exigent.
 2 L’organe d’exécution instruit la procédure dans les 30 jours et la clôt par une déci-
 
-sion.85
+sion.86
 
 Section 2
 
-Dispositions pénales86
+Dispositions pénales87
 
 Art. 72
 
@@ -1772,22 +1777,22 @@ Refus de servir
 accomplir une période de service à laquelle il a été convoqué, quitte son établissement d’affectation sans autorisation ou n’y retourne pas après une absence justifiée,
 sera puni d’une peine privative de liberté de 18 mois au plus ou d’une peine pécuniaire. Lorsque la condamnation est assortie d’une exclusion du service civil en
 vertu de l’al. 3, une peine pécuniaire ou un travail d’intérêt général n’entrent pas en
-considération.87
+considération.88
 
-84
 85
 86
-
 87
 
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+88
+
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459).
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 
 25
 
@@ -1797,7 +1802,7 @@ Travail d’intérêt général
 
 2 Celui qui refuse d’accomplir une période de service civil extraordinaire sera puni
 
-d’une peine privative de liberté ou d’une peine pécuniaire.88
+d’une peine privative de liberté ou d’une peine pécuniaire.89
 3 Le juge peut exclure la personne fautive du service civil.
 4 Sous réserve de l’art. 75, la personne fautive n’est pas punissable si, pour cause
 
@@ -1809,14 +1814,14 @@ Insoumission
 1 Celui qui, sans avoir le dessein de refuser le service civil, omet de se présenter
 
 pour accomplir une période de service à laquelle il a été convoqué, quitte son établissement d’affectation sans autorisation ou n’y retourne pas après une absence
-justifiée, sera puni d’une peine pécuniaire de 180 jours-amende au plus.89
+justifiée, sera puni d’une peine pécuniaire de 180 jours-amende au plus.90
 2 Celui qui omet de se présenter à une période de service civil extraordinaire sera
 
-puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.90
+puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.91
 3 Dans les cas mineurs, la personne fautive sera punie disciplinairement.
 4 Si, par la suite, la personne fautive se présente spontanément pour accomplir son
 
-service civil, le juge pourra atténuer la peine.91
+service civil, le juge pourra atténuer la peine.92
 5 Sous réserve de l’art. 75, la personne fautive n’est pas punissable si, pour cause
 
 d’incapacité de travail, elle est libérée du service civil avant terme, et si cette incapacité de travail existait déjà au moment de l’insoumission.
@@ -1828,38 +1833,38 @@ Insoumission par négligence
 
 service à laquelle il a été convoqué, quitte son établissement d’affectation sans
 autorisation ou n’y retourne pas, ou pas à temps, après une absence justifiée, sera
-puni d’une amende.92
+puni d’une amende.93
 2 Si la personne omet par négligence de se présenter à une période de service civil
 
 extraordinaire, le juge pourra prononcer une peine pécuniaire de 90 jours-amende au
-plus.93
+plus.94
 3 Dans les cas mineurs, la personne fautive sera punie disciplinairement.
 
-88
 89
 90
 91
 92
 93
+94
 
 26
 
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
-
-Service civil – LF
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 
 824.0
+
+Service civil. LF
 
 4 Sous réserve de l’art. 75, la personne fautive n’est pas punissable si, pour cause
 
@@ -1871,10 +1876,10 @@ Inobservation d’une convocation au service civil
 1 Celui qui, sans s’être rendu coupable d’un refus de servir, d’une insoumission
 
 simple ou d’une insoumission par négligence, ne donne pas suite à une convocation
-au service civil, bien qu’il puisse se déplacer, sera puni d’une amende.94
+au service civil, bien qu’il puisse se déplacer, sera puni d’une amende.95
 2 Dans les cas mineurs, la personne fautive sera punie disciplinairement.
 
-Art. 7695
+Art. 7696
 
 Manquement grave aux devoirs
 
@@ -1889,7 +1894,7 @@ Art. 77
 
 Applicabilité du code pénal
 
-1 Le code pénal96 est applicable à moins que la présente loi n’en dispose autrement.
+1 Le code pénal97 est applicable à moins que la présente loi n’en dispose autrement.
 2 Est également punissable celui qui commet à l’étranger les délits énoncés aux
 
 art. 72 à 76.
@@ -1899,23 +1904,23 @@ Dispositions pénales complémentaires
 
 1 Le Conseil fédéral peut déclarer punissables de l’amende les infractions à des
 
-dispositions exécutoires de la présente loi. 97
+dispositions exécutoires de la présente loi.98
 2 La poursuite pénale a lieu sur dénonciation de l’organe d’exécution; elle incombe
 
 aux cantons.
 
-94
 95
 96
 97
+98
 
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 RS 311.0
 Nouvelle teneur selon le ch. 2 de l’annexe à LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2007 (RO 2006 3389 3423; FF 1999 1787).
+1er janv. 2007 (RO 2006 3389; FF 1999 1787).
 
 27
 
@@ -1952,7 +1957,7 @@ pour l’accomplissement des tâches prescrites par la présente loi.
 
 a.
 
-…98
+…99
 
 b.
 
@@ -1970,48 +1975,52 @@ l’état de santé de la personne astreinte;
 e.
 
 les procédures disciplinaires ou pénales ouvertes en vertu de la présente
-loi.99
+loi.100
 
 1ter Il est habilité à utiliser systématiquement le numéro AVS visé à l’art. 50c de la
 
-loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants100 pour
-accomplir les tâches qui lui incombent en vertu de la présente loi.101
+loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants101 pour
+accomplir les tâches qui lui incombent en vertu de la présente loi.102
 1quater Il peut enregistrer des données concernant des condamnations, des enquêtes
 pénales en cours et des mesures entraînant une privation de liberté, pour autant
-qu’elles soient nécessaires pour motiver une décision relative à l’exclusion du service civil ou pour évaluer l’aptitude à une affectation.102
+qu’elles soient nécessaires pour motiver une décision relative à l’exclusion du service civil ou pour évaluer l’aptitude à une affectation.103
 
-98
-
-Abrogée par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
 99
-Introduit par le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-100 RS 831.10
-101 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
-102 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+100
+
+101
+102
+103
 
 28
 
-Service civil – LF
+Abrogée par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avril 2009
+(RO 2009 1093; FF 2008 2379).
+Introduit par le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891; FF 1999 8381).
+RS 831.10
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
+(RO 2009 1093; FF 2008 2379).
+Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
+(RO 2009 1093; FF 2008 2379).
+
+Service civil. LF
 
 824.0
 
-2 Peuvent être raccordés en ligne au système d’information:103
+2 Peuvent être raccordés en ligne au système d’information:104
 
-a.104 les services compétents du DDPS, pour la transmission de données dans le
+a.105 les services compétents du DDPS, pour la transmission de données dans le
 cadre du traitement des demandes d’admission et de l’extinction de
 l’obligation de servir dans l’armée;
 b.
 
-…105
+…106
 
 c.
 
-l’assurance militaire106, pour le traitement des événements assurés;
+l’assurance militaire107, pour le traitement des événements assurés;
 
 d.
 
@@ -2027,16 +2036,16 @@ f.
 les tiers auxquels ont été confiées des tâches d’exécution incombant à
 l’organe d’exécution, pour l’accomplissement de ces tâches.
 
-3 …107
+3 …108
 4 Le Conseil fédéral règle notamment:
 
-103
 104
 105
 106
-
 107
+
 108
+109
 
 a.
 
@@ -2064,22 +2073,22 @@ la sécurité des données;
 
 g.
 
-la durée de conservation des données.108
+la durée de conservation des données.109
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
 Abrogée par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
-(RO 2003 4843 4854; FF 2001 5819).
+(RO 2003 4843; FF 2001 5819).
 Nouvelle expression selon le ch. II al. 1 let. e de la LF du 18 mars 2005 sur le transfert
 à la CNA de la gestion de l’assurance militaire, en vigueur depuis le 1er juillet 2005
-(RO 2005 2881 2883; FF 2004 2659).
+(RO 2005 2881; FF 2004 2659).
 Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
+(RO 2009 1093; FF 2008 2379).
 Nouvelle teneur selon le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation
 de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 
 29
 
@@ -2087,7 +2096,7 @@ de bases légales concernant le traitement de données personnelles, en vigueur 
 
 Travail d’intérêt général
 
-Art. 80a109
+Art. 80a110
 
 Gestion des dossiers
 
@@ -2114,7 +2123,7 @@ des établissements d’affectation reconnus.
 2 L’organe d’exécution peut traiter les données sensibles visées à l’art. 80, al. 1bis,
 
 qui sont contenues dans les dossiers.
-Art. 80b110
+Art. 80b111
 
 Communication de données personnelles
 
@@ -2122,7 +2131,7 @@ Communication de données personnelles
 
 nécessaires à l’exécution des tâches suivantes:
 
-109
+110
 
 a.
 
@@ -2141,9 +2150,9 @@ les médecins-conseil et le Service médico-militaire, pour déterminer la capac
 d.
 
 les autorités militaires concernées, pour contrôler l’accomplissement du service militaire conformément aux art. 7 à 27 de la loi fédérale du 3 février
-1995 sur l’armée et l’administration militaire111 et l’accomplissement de
+1995 sur l’armée et l’administration militaire112 et l’accomplissement de
 l’astreinte au travail pour refus de servir dans l’armée conformément à
-l’art. 81 du code pénal militaire du 13 juin 1927112;
+l’art. 81 du code pénal militaire du 13 juin 1927113;
 
 e.
 
@@ -2163,17 +2172,17 @@ séjour ou d’en annuler le signalement lorsque la recherche a abouti;
 Introduit par le ch. VII 1 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
 légales concernant le traitement de données personnelles (RO 2000 1891; FF 1999 8381).
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
-110 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
-111 RS 510.10
-112 RS 321.0
+(RO 2009 1093; FF 2008 2379).
+111 Introduit par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
+(RO 2009 1093; FF 2008 2379).
+112 RS 510.10
+113 RS 321.0
 
 30
 
-Service civil – LF
-
 824.0
+
+Service civil. LF
 
 h.
 
@@ -2211,31 +2220,31 @@ nécessaires.
 
 organes visés à l’al. 1 les données personnelles dont ces derniers ont besoin.
 
-Section 2113
+Section 2114
 Dispositions transitoires relatives à la modification du 21 mars 2003
-Art. 81 et 82114
+Art. 81 et 82115
 Art. 83
 
 Personnes ayant été astreintes au travail
 
-1 …115
+1 …116
 2 Les astreintes au travail d’intérêt public prononcées avant l’entrée en vigueur de la
 
-modification du 21 mars 2003116 pour cause d’objection de conscience seront
+modification du 21 mars 2003117 pour cause d’objection de conscience seront
 accomplies au titre du service civil selon la présente loi.
 3 Le Conseil fédéral règle la manière de procéder si la personne concernée a dépassé
 
 la limite d’âge prescrite à l’art. 11, al. 2, ou n’a pas été exclue de l’armée.
 
-113
+114
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4843 4854; FF 2001 5819).
-114 Abrogés par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-115 Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-116 RO 2003 4843
+1er janv. 2004 (RO 2003 4843; FF 2001 5819).
+115 Abrogés par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+116 Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+117 RO 2003 4843
 
 31
 
@@ -2243,9 +2252,9 @@ droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 
 Travail d’intérêt général
 
-Art. 83a117
+Art. 83a118
 
-Section 2a118
+Section 2a119
 Disposition transitoire de la modification du 3 octobre 2008
 Art. 83b
 Les demandes d’admission déposées avant l’entrée en vigueur de la modification du
@@ -2260,247 +2269,42 @@ Art. 84
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 1996119
-Art. 18, 42, 43, 79 et 80: 1er juin 1996120
-Annexe, ch. 9: 1er janvier 1997121
+Date de l’entrée en vigueur: 1er octobre 1996120
+Art. 18, 42, 43, 79 et 80: 1er juin 1996121
+Annexe, ch. 9: 1er janvier 1997122
 
-117
 118
 119
 120
 121
+122
 
 32
 
 Abrogé par le ch. II 37 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 Introduite par le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1er avril 2009
-(RO 2009 1093 1100; FF 2008 2379).
-ACF du 8 mai 1996 (RO 1996 1465)
-ACF du 8 mai 1996 (RO 1996 1465)
-ACF du 8 mai 1996 (RO 1996 1465)
+(RO 2009 1093; FF 2008 2379).
+ACF du 8 mai 1996
+ACF du 8 mai 1996
+ACF du 8 mai 1996
 
-Service civil – LF
+Service civil. LF
 
 824.0
 Annexe
 
 Modification du droit en vigueur
-1. Statut des fonctionnaires du 30 juin 1927122
-Art. 50, al. 2, let. b
-…
+…123
 
-2. Loi fédérale d’organisation judiciaire du 16 décembre 1943123
-Art. 100, al. 1, let. d, phrase introductive et ch. 4
-…
+123
 
-3. Code des obligations124
-Art. 336, al. 1, let. e
-…
-Art. 336c, al. 1, let. a
-…
-
-122
-
-[RS 1 459; RO 1958 1483 art. 27 let. c, 1997 2465 appendice ch. 4, 2000 411 ch. II 1853,
-2001 894 art. 39 al. 1 2197 art. 2 3292 art. 2. RO 2008 3437 ch. I 1]
-123 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch.
-II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945
-annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847
-annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe
-ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3
-1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1,
-2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
-annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III.
-RO 2006 1205 art. 131 al. 1].
-124 RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
+Les mod. peuvent être consultées au RO 1996 1445.
 
 33
 
 824.0
 
-Travail d’intérêt général
-
-4. Loi fédérale du 11 avril 1881 sur la poursuite pour dettes et
-la faillite125
-Aux art. 57, titre marginal et al. 1, 57a, al. 1, 57b, al. 1, 57c, al. 1, 57e, titre marginal
-et al. 1, l’expression «service militaire ou de protection civile» est remplacée par
-«service militaire, service civil ou protection civile».
-Art. 92, al. 1, ch. 6
-…
-
-5. Code pénal militaire126 du 13 juin 1927
-Art. 81
-…
-Art. 81a
-Abrogé
-Art. 82
-…
-Art. 83
-…
-Art. 84
-…
-Art. 226
-…
-
-6. Loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire127
-Art. 16, al. 1
-…
-125
-126
-127
-
 34
 
-RS 281.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 321.0. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-RS 510.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-Service civil – LF
-
-824.0
-
-7. Loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct128
-Art. 24, let. f
-…
-Art. 124, al. 4
-…
-Art. 133, al. 3
-…
-
-8. Loi fédérale du 14 décembre 1990 sur l’harmonisation des impôts
-directs des cantons et des communes129
-Art. 7, al. 4, let. h
-…
-
-9. Loi fédérale du 12 juin 1959 sur la taxe d’exemption du service
-militaire130
-Titre:
-…
-Art. 1
-…
-Art. 2, al. 1, let. a et c
-…
-Art. 4, al. 1, let. b et c, et al. 2bis
-…
-
-128
-129
-130
-
-RS 642.11. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 642.14. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 661. Actuellement «LF sur la taxe d’exemption de l’obligation de servir».
-Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-35
-
-824.0
-Art. 4a, al. 1, let. b et c, et al. 3
-…
-Art. 7, titre médian, al. 1bis, al. 2 et 3, phrase introductive
-…
-Art. 8, titre médian et al. 1bis
-…
-Art. 15
-…
-Art. 19, al. 2
-…
-Art. 21, al. 2
-…
-Art. 22, al. 2
-…
-Art. 23, al. 1
-…
-Art. 24, al. 2
-…
-Art. 25, al. 1, let. b
-…
-Art. 35, al. 1
-…
-Art. 36, al. 1, let. b
-…
-
-36
-
 Travail d’intérêt général
-
-Service civil – LF
-
-824.0
-
-Art. 38, al. 3, let. a
-…
-Art. 39, al. 1
-…
-Art. 44, al. 2, première phrase
-…
-Art. 45, al. 1
-…
-Art. 47, al. 2
-…
-
-10. Loi fédérale du 8 octobre 1971 sur le travail dans les entreprises
-de transports publics131
-Art. 14, al. 4
-…
-
-11. Loi fédérale du 19 juin 1992 sur l’assurance militaire132
-Art. 1, al. 1, phrase introductive, ainsi que let. n, o et p
-…
-Art. 4, al. 2
-…
-Art. 8, let. v
-…
-Art. 9, al. 3
-…
-131
-132
-
-RS 822.21. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 833.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-37
-
-824.0
-
-Travail d’intérêt général
-
-Art. 63
-…
-Art. 67, al. 2
-…
-
-12. Loi fédérale du 25 septembre 1952 sur le régime des allocations
-pour perte de gain en faveur des personnes servant dans l’armée ou
-dans la protection civile133
-Titre:
-…
-Art. 1, al. 1bis et 4
-…
-Art. 9, al. 2bis
-…
-
-13. Loi du 25 juin 1982 sur l’assurance-chômage134
-Art. 13, al. 2, let. b
-…
-Art. 26
-…
-
-14. Loi fédérale du 17 juin 1994 sur la protection civile135
-Art. 20, al. 2
-…
-
-133
-
-RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de
-maternité». Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-134 RS 837.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-135 [RO 1994 2626, 1995 1227 annexe ch. 9. RO 2003 4187 art. 76 ch. 1]
-
-38
