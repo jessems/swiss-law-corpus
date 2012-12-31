@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "411.1"
 title: "Verordnung zum Gesetz über Schule und Bildung"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/7955/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/7956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2183"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über Schule und Bildung
 (Schulverordnung)
-vom 26. März 2001 (Stand 1. August 2009)
+vom 26. März 2001 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 53 des Gesetzes vom 24. September 2000 über Schule und
@@ -53,8 +53,8 @@ oder möglich ist.
 1)
 
 Schulgesetz (bGS 411.0)
-
-1119
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1119
 
 1
 
@@ -304,10 +304,9 @@ Ausserrhodische Gesetzessammlung
 
 3
 
-Anerkannt sind Schulen, die in der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte1) aufgeführt
-sind und für die der Kanton Appenzell Ausserrhoden Zahlungsbereitschaft
-deklariert hat. Wenn für eine Begabung kein Schulangebot aufgeführt ist,
-kann das Departement Bildung weitere Schulen anerkennen.
+Anerkannt sind Schulen, die in der Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte1) aufgeführt sind
+und für die der Kanton Appenzell Ausserrhoden Zahlungsbereitschaft deklariert hat. Wenn für eine Begabung kein Schulangebot aufgeführt ist, kann
+das Departement Bildung weitere Schulen anerkennen.
 4
 
 Die betreffende Gemeinde trägt einen Viertel, der Kanton drei Viertel des
@@ -438,7 +437,8 @@ Schuleintritt
 Der Eintritt in die Primarstufe erfolgt in der Regel aus dem zweiten Kindergartenjahr.
 2
 
-Ein Übertritt vom ersten Kindergartenjahr in die Primarstufe ist in Ausnahmefällen möglich. Die Schulleitung entscheidet auf Antrag der Erziehungsberechtigten darüber. Sie stützt sich auf die Beurteilung der Kindergartenlehrkraft und kann wenn nötig eine Abklärung bei Fachpersonen der sonderpädagogischen Zentren anordnen.
+Ein Übertritt vom ersten Kindergartenjahr in die Primarstufe ist in Ausnahmefällen möglich. Die Schulleitung entscheidet auf Antrag der Erziehungsberechtigten darüber. Sie stützt sich auf die Beurteilung der Kindergartenlehrkraft und kann wenn nötig eine Abklärung bei Fachpersonen der
+sonderpädagogischen Zentren anordnen.
 3
 
 Kindergarten- und Schuleintritt erfolgen grundsätzlich auf Beginn eines
@@ -616,21 +616,17 @@ Bei wiederholten Verstössen können in Anwendung von Art. 22 Abs. 3
 Schulgesetz Disziplinarmassnahmen und weitergehende Massnahmen getroffen werden, und zwar:
 a)
 b)
-c)
-
-d)
-
-e)
 
 Disziplinarmassnahmen durch die Lehrenden;
 Disziplinarmassnahmen und schriftliche Verwarnung durch die Schulleitung;
+c)
 Ablehnung des Übertritts in ein freiwilliges Schuljahr oder Verfügung
 des Schulaustritts nach dem Besuch des achten Schuljahres gemäss
 Art. 21 Abs. 2;
-Anordnung erzieherischer oder therapeutischer schulbegleitender
-Massnahmen durch die Schulkommission nach vorgängiger schriftlicher Verwarnung. Sind die Erziehungsberechtigten mit den Massnahmen nicht einverstanden, werden die Vormundschaftsbehörden informiert;
-Antragstellung durch die Schulkommission an die Vormundschaftsbehörde oder Jugendanwaltschaft für entsprechende Massnahmen.
-
+d) * Anordnung erzieherischer oder therapeutischer schulbegleitender
+Massnahmen durch die Schulkommission nach vorgängiger schriftlicher Verwarnung. Sind die Erziehungsberechtigten mit den Massnahmen nicht einverstanden, wird die Kindes- und Erwachsenenschutzbehörde informiert;
+e) * Antragstellung durch die Schulkommission an die Kindes- und Erwachsenenschutzbehörde oder Jugendanwaltschaft für entsprechende
+Massnahmen.
 3
 
 Bei Massnahmen nach Abs. 2 lit. d können die Erziehungsberechtigten an
@@ -743,7 +739,7 @@ Schulversäumnisse, Urlaub
 
 1
 
-Bei Schulversäumnissen von Lernenden haben deren Erziehungsberechtigte der Klassenlehrperson eine schriftliche Begründung einzureichen. Mündige Lernende unterzeichnen die Entschuldigung selber.
+Bei Schulversäumnissen von Lernenden haben deren Erziehungsberechtigte der Klassenlehrperson eine schriftliche Begründung einzureichen. Volljährige Lernende unterzeichnen die Entschuldigung selber. *
 2
 
 Gesuche um Beurlaubung von Lernenden sind rechtzeitig an die Schulleitung zu richten. Diese entscheidet über die Bewilligung.
@@ -870,7 +866,8 @@ Schulversuchen.
 Art. 35a * Unterrichtszeit, Stundenpläne
 1
 
-Der Unterricht findet von Montag bis Freitag statt und wird auf pädagogisch, didaktisch und organisatorisch sinnvolle Einheiten verteilt.
+Der Unterricht findet von Montag bis Freitag statt und wird auf
+pädagogisch, didaktisch und organisatorisch sinnvolle Einheiten verteilt.
 
 15
 
@@ -1033,7 +1030,9 @@ c)
 
 d)
 
-Planung, Realisierung und Auswertung von Vereinbarungen mit Sonderschulen und Leistungsaufträgen für die sonderpädagogischen Zentren;
+Planung, Realisierung und Auswertung von Vereinbarungen mit
+Sonderschulen und Leistungsaufträgen für die sonderpädagogischen
+Zentren;
 Unterstützung der Gemeinden in der Umsetzung der sonderpädagogischen Konzepte, insbesondere bei den integrativen heilpädagogischen
 Massnahmen, der Förderung fremdsprachiger Kinder und der Begabtenförderung;
 Koordination alternativer Bildungsangebote auf Stufe Kanton, insbesondere bei besonders begabten Lernenden oder bei Brückenangeboten für Lernende mit ausserordentlichen Schulschwierigkeiten;
@@ -1152,12 +1151,15 @@ Der Regierungsrat erlässt für die Volksschulkommission und die Mittelschulkomm
 geregelt sind. *
 2
 
-Für die Vertretung der Lehrenden in den kantonalen Kommissionen gemäss Art. 48 und 49 Schulgesetz steht dem kantonalen Lehrerinnen- und Lehrerverein (Volksschulkommission) und dem Konvent der Kantonsschule (Mittelschulkommission) ein Vorschlagsrecht zu. *
+Für die Vertretung der Lehrenden in den kantonalen Kommissionen gemäss Art. 48 und 49 Schulgesetz steht dem kantonalen Lehrerinnen- und
+Lehrerverein (Volksschulkommission) und dem Konvent der Kantonsschule
+(Mittelschulkommission) ein Vorschlagsrecht zu. *
 3
 
-Führt der Kanton an kantonalen Schulen Volksschulangebote gemäss Art.
-5 Abs. 1 Satz 2 Schulgesetz, sind die Gemeinden, für welche der Kanton
-das Angebot führt, in den entsprechenden Aufsichtskommissionen vertreten.
+Führt der Kanton an kantonalen Schulen Volksschulangebote gemäss
+Art. 5 Abs. 1 Satz 2 Schulgesetz, sind die Gemeinden, für welche der
+Kanton das Angebot führt, in den entsprechenden Aufsichtskommissionen
+vertreten.
 
 X. Schluss- und Übergangsbestimmungen
 Art. 48
@@ -1226,8 +1228,10 @@ Erstmalige Anpassung des Betriebskostenbeitrags
 
 1
 
-Tritt diese Verordnung auf Beginn eines Schuljahres in Kraft, bleibt der Betriebskosten-Grundbeitrag gemäss Art. 44 Abs. 1 unverändert bis zum Ende
-des folgenden Kalenderjahres. Eine Erhöhung infolge eines allfälligen Teuerungsausgleichs gemäss Art. 22 Abs. 4 Anstellungsverordnung Volksschule1) bleibt vorbehalten.
+Tritt diese Verordnung auf Beginn eines Schuljahres in Kraft, bleibt der
+Betriebskosten-Grundbeitrag gemäss Art. 44 Abs. 1 unverändert bis zum
+Ende des folgenden Kalenderjahres. Eine Erhöhung infolge eines allfälligen
+Teuerungsausgleichs gemäss Art. 22 Abs. 4 Anstellungsverordnung Volksschule1) bleibt vorbehalten.
 1)
 
 bGS 412.21
@@ -1246,7 +1250,7 @@ Der Regierungsrat bestimmt das Inkrafttreten dieser Verordnung.1)
 
 2
 
-Tritt diese Verordnung auf Beginn eines Schuljahres in Kraft, kann der Regierungsrat für die Abrechnung der Kosten für die Sonderschulung 2) und die
+Tritt diese Verordnung auf Beginn eines Schuljahres in Kraft, kann der Regierungsrat für die Abrechnung der Kosten für die Sonderschulung2) und die
 Beiträge an die Musikschulen3) die Anwendung des bisherigen Verfahrens
 bis Ende des laufenden Kalenderjahres bewilligen.
 
@@ -1267,1419 +1271,769 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 14.06.2004
+14.06.2004
+13.09.2004
+13.09.2004
+13.09.2004
+13.09.2004
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+02.06.2008
+02.06.2008
 
 Inkrafttreten
 01.10.2004
+01.10.2004
+01.10.2004
+01.10.2004
+01.10.2004
+01.10.2004
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2009
+01.08.2009
 
 Element
 Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 13 Abs. 1, b)
+Art. 13 Abs. 1, c)
+Art. 13 Abs. 1, d)
+Art. 13 Abs. 4
+Art. 6 Abs. 1
+Art. 6 Abs. 4
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 8 Abs. 5
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 9 Abs. 4
+Art. 9 Abs. 5
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
+Art. 11 Abs. 5
+Art. 11 Abs. 6
+Art. 11 Abs. 7
+Art. 12
+Art. 13 Abs. 2, a)
+Art. 13 Abs. 2, d)
+Art. 15
+Art. 17
+Art. 23 Abs. 2
+Art. 41
+Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 44 Abs. 4
+Art. 44 Abs. 5
+Art. 45 Abs. 1
+Art. 45 Abs. 2
+Art. 45 Abs. 3
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 4
+Art. 5 Abs. 4
 
 Änderung
 geändert
-
-14.06.2004
-
-01.10.2004
-
-Art. 46 Abs. 2
-
 geändert
-
-13.09.2004
-
-01.10.2004
-
 geändert
-
-13.09.2004
-
-01.10.2004
-
-13.09.2004
-
-01.10.2004
-
-13.09.2004
-
-01.10.2004
-
-Art. 13 Abs. 1,
-b)
-Art. 13 Abs. 1,
-c)
-Art. 13 Abs. 1,
-d)
-Art. 13 Abs. 4
-
-24.09.2007
-
-01.01.2008
-
-Art. 6 Abs. 1
-
 geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 6 Abs. 4
-
 geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 8
-
+geändert
+geändert
+geändert
 Titel geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 8 Abs. 1
-
 aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 8 Abs. 2
-
 aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 8 Abs. 3
-
 geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 8 Abs. 4
-
 geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 8 Abs. 5
-
 aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 9 Abs. 1
-
 geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 9 Abs. 2
-
 aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 9 Abs. 3
-
 geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 9 Abs. 4
-
 geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 9 Abs. 5
-
 geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 10
-
 Titel geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 10 Abs. 1
-
 aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 10 Abs. 2
-
 geändert
-
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
 
-Fundstelle
-872 / Abl.
-2004, S. 549
-872 / Abl.
-2004, S. 549
-899 / Abl.
-2004, S. 807
-899 / Abl.
-2004, S. 807
-899 / Abl.
-2004, S. 807
-899 / Abl.
-2004, S. 807
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
+Lf. Nr. / Abl.
+872 / 2004, S. 549
+872 / 2004, S. 549
+899 / 2004, S. 807
+899 / 2004, S. 807
+899 / 2004, S. 807
+899 / 2004, S. 807
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1084 / 2008, S. 495
+1084 / 2008, S. 495
 
 23
 
 411.1
-
-Ausserrhodische Gesetzessammlung
-
 Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-24.09.2007
-
-01.01.2008
-
-Art. 10 Abs. 3
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 10 Abs. 4
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 11 Abs. 1
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 11 Abs. 2
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 11 Abs. 3
-
-geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 11 Abs. 4
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 11 Abs. 5
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 11 Abs. 6
-
-geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 11 Abs. 7
-
-geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 12
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
-24.09.2007
-
-01.01.2008
-
-24.09.2007
-
-01.01.2008
-
-Art. 13 Abs. 2,
-a)
-Art. 13 Abs. 2,
-d)
-Art. 15
-
-24.09.2007
-
-01.01.2008
-
-Art. 17
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 23 Abs. 2
-
-geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 41
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 44 Abs. 2
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 44 Abs. 3
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 44 Abs. 4
-
-aufgehoben
-
-24.09.2007
-
-01.01.2008
-
-Art. 44 Abs. 5
-
-geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 45 Abs. 1
-
-geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 45 Abs. 2
-
-geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 45 Abs. 3
-
-eingefügt
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+20.02.2012
+20.02.2012
+20.02.2012
 
 24
 
-geändert
-aufgehoben
-
-Fundstelle
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-
 Ausserrhodische Gesetzessammlung
-
-Beschluss
-24.09.2007
 
 Inkrafttreten
-01.01.2008
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
-Art. 47 Abs. 1
+Art. 7
+Art. 12a
+Art. 22 Abs. 1
+Art. 22 Abs. 1bis
+Art. 22 Abs. 1ter
+Art. 22 Abs. 1quater
+Art. 22 Abs. 1quinquies
+Art. 29
+Art. 30 Abs. 3
+Art. 30 Abs. 4
+Art. 33 Abs. 6
+Art. 34 Abs. 3bis
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 35a
+Art. 35b
+Art. 53
+Art. 26 Abs. 2, d)
+Art. 26 Abs. 2, e)
+Art. 30 Abs. 1
 
 Änderung
-geändert
-
-24.09.2007
-
-01.01.2008
-
-Art. 47 Abs. 2
-
-geändert
-
-02.06.2008
-
-01.08.2009
-
-Art. 4
-
 totalrevidiert
-
-02.06.2008
-
-01.08.2009
-
-Art. 5 Abs. 4
-
-geändert
-
-02.06.2008
-
-01.08.2009
-
-Art. 7
-
-totalrevidiert
-
-02.06.2008
-
-01.08.2009
-
-Art. 12a
-
 eingefügt
-
-02.06.2008
-
-01.08.2009
-
-Art. 22 Abs. 1
-
 geändert
-
-02.06.2008
-
-01.08.2009
-
-Art. 22 Abs. 1bis eingefügt
-
-02.06.2008
-
-01.08.2009
-
-Art. 22 Abs. 1ter eingefügt
-
-02.06.2008
-
-01.08.2009
-
 eingefügt
-
-02.06.2008
-
-01.08.2009
-
-02.06.2008
-
-01.08.2009
-
-Art. 22 Abs.
-1quater
-Art. 22 Abs.
-1quinquies
-Art. 29
-
-02.06.2008
-
-01.08.2009
-
-Art. 30 Abs. 3
-
-geändert
-
-02.06.2008
-
-01.08.2009
-
-Art. 30 Abs. 4
-
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
-
-02.06.2008
-
-01.08.2009
-
-Art. 33 Abs. 6
-
 geändert
-
-02.06.2008
-
-01.08.2009
-
-Art. 34 Abs. 3bis eingefügt
-
-02.06.2008
-
-01.08.2009
-
-Art. 35
-
+aufgehoben
+geändert
+eingefügt
 Titel geändert
-
-02.06.2008
-
-01.08.2009
-
-Art. 35 Abs. 1
-
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
 geändert
 
-02.06.2008
-
-01.08.2009
-
-Art. 35 Abs. 3
-
-aufgehoben
-
-02.06.2008
-
-01.08.2009
-
-Art. 35 Abs. 4
-
-aufgehoben
-
-02.06.2008
-
-01.08.2009
-
-Art. 35a
-
-eingefügt
-
-02.06.2008
-
-01.08.2009
-
-Art. 35b
-
-eingefügt
-
-02.06.2008
-
-01.08.2009
-
-Art. 53
-
-totalrevidiert
-
-eingefügt
-aufgehoben
-
-411.1
-Fundstelle
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1090 / Abl.
-2008, S. 500
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1090 / Abl.
-2008, S. 500
-
-25
-
-411.1
+Lf. Nr. / Abl.
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1090 / 2008, S. 500
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1090 / 2008, S. 500
+1207 / 2012, S. 262
+1207 / 2012, S. 262
+1207 / 2012, S. 262
 
 Ausserrhodische Gesetzessammlung
+
+411.1
 
 Änderungstabelle - Nach Artikel
 Element
 Art. 4
-
-Beschluss
-02.06.2008
-
-Inkrafttreten
-01.08.2009
-
-Änderung
-totalrevidiert
-
 Art. 5 Abs. 4
-
-02.06.2008
-
-01.08.2009
-
-geändert
-
 Art. 6 Abs. 1
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 6 Abs. 4
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 7
-
-02.06.2008
-
-01.08.2009
-
-totalrevidiert
-
 Art. 8
-
-24.09.2007
-
-01.01.2008
-
-Titel geändert
-
 Art. 8 Abs. 1
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 8 Abs. 2
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 8 Abs. 3
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 8 Abs. 4
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 8 Abs. 5
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 9 Abs. 1
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 9 Abs. 2
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 9 Abs. 3
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 9 Abs. 4
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 9 Abs. 5
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 10
-
-24.09.2007
-
-01.01.2008
-
-Titel geändert
-
 Art. 10 Abs. 1
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 10 Abs. 2
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 10 Abs. 3
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 10 Abs. 4
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 11 Abs. 1
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
-26
-
-Fundstelle
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-1084 / Abl.
-2008, S. 495
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-
-Ausserrhodische Gesetzessammlung
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
 Art. 11 Abs. 2
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 11 Abs. 3
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 11 Abs. 4
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 11 Abs. 5
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 11 Abs. 6
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 11 Abs. 7
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 12
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 12a
-
-02.06.2008
-
-01.08.2009
-
-eingefügt
-
-Art. 13 Abs. 1,
-b)
-Art. 13 Abs. 1,
-c)
-Art. 13 Abs. 1,
-d)
-Art. 13 Abs. 2,
-a)
-Art. 13 Abs. 2,
-d)
+Art. 13 Abs. 1, b)
+Art. 13 Abs. 1, c)
+Art. 13 Abs. 1, d)
+Art. 13 Abs. 2, a)
+Art. 13 Abs. 2, d)
 Art. 13 Abs. 4
-
-13.09.2004
-
-01.10.2004
-
-geändert
-
-13.09.2004
-
-01.10.2004
-
-geändert
-
-13.09.2004
-
-01.10.2004
-
-geändert
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
-13.09.2004
-
-01.10.2004
-
-geändert
-
 Art. 15
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 17
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 22 Abs. 1
-
-02.06.2008
-
-01.08.2009
-
-geändert
-
-Art. 22 Abs. 1bis 02.06.2008
-
-01.08.2009
-
-eingefügt
-
-Art. 22 Abs. 1ter 02.06.2008
-
-01.08.2009
-
-eingefügt
-
-Art. 22 Abs.
-1quater
-Art. 22 Abs.
-1quinquies
+Art. 22 Abs. 1bis
+Art. 22 Abs. 1ter
+Art. 22 Abs. 1quater
+Art. 22 Abs. 1quinquies
 Art. 23 Abs. 2
-
-02.06.2008
-
-01.08.2009
-
-eingefügt
-
-02.06.2008
-
-01.08.2009
-
-eingefügt
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
+Art. 26 Abs. 2, d)
+Art. 26 Abs. 2, e)
 Art. 29
-
-02.06.2008
-
-01.08.2009
-
-aufgehoben
-
-411.1
-Fundstelle
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1084 / Abl.
-2008, S. 495
-899 / Abl.
-2004, S. 807
-899 / Abl.
-2004, S. 807
-899 / Abl.
-2004, S. 807
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-899 / Abl.
-2004, S. 807
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1055 / Abl.
-2007, S. 993
-1090 / Abl.
-2008, S. 500
-
-27
-
-411.1
-
-Ausserrhodische Gesetzessammlung
-
-Element
+Art. 30 Abs. 1
 Art. 30 Abs. 3
 
 Beschluss
 02.06.2008
+02.06.2008
+24.09.2007
+24.09.2007
+02.06.2008
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+02.06.2008
+13.09.2004
+13.09.2004
+13.09.2004
+24.09.2007
+24.09.2007
+13.09.2004
+24.09.2007
+24.09.2007
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+24.09.2007
+20.02.2012
+20.02.2012
+02.06.2008
+20.02.2012
+02.06.2008
 
 Inkrafttreten
 01.08.2009
+01.08.2009
+01.01.2008
+01.01.2008
+01.08.2009
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2009
+01.10.2004
+01.10.2004
+01.10.2004
+01.01.2008
+01.01.2008
+01.10.2004
+01.01.2008
+01.01.2008
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.01.2008
+01.01.2013
+01.01.2013
+01.08.2009
+01.01.2013
+01.08.2009
 
 Änderung
+totalrevidiert
 geändert
-
-Art. 30 Abs. 4
-
-02.06.2008
-
-01.08.2009
-
-aufgehoben
-
-Art. 33 Abs. 6
-
-02.06.2008
-
-01.08.2009
-
 geändert
-
-Art. 34 Abs. 3bis 02.06.2008
-
-01.08.2009
-
-eingefügt
-
-Art. 35
-
-02.06.2008
-
-01.08.2009
-
+geändert
+totalrevidiert
 Titel geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 
+Lf. Nr. / Abl.
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1084 / 2008, S. 495
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1084 / 2008, S. 495
+899 / 2004, S. 807
+899 / 2004, S. 807
+899 / 2004, S. 807
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+899 / 2004, S. 807
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1055 / 2007, S. 993
+1207 / 2012, S. 262
+1207 / 2012, S. 262
+1090 / 2008, S. 500
+1207 / 2012, S. 262
+1084 / 2008, S. 495
+
+25
+
+411.1
+Element
+Art. 30 Abs. 4
+Art. 33 Abs. 6
+Art. 34 Abs. 3bis
+Art. 35
 Art. 35 Abs. 1
-
-02.06.2008
-
-01.08.2009
-
-geändert
-
 Art. 35 Abs. 3
-
-02.06.2008
-
-01.08.2009
-
-aufgehoben
-
 Art. 35 Abs. 4
-
-02.06.2008
-
-01.08.2009
-
-aufgehoben
-
 Art. 35a
-
-02.06.2008
-
-01.08.2009
-
-eingefügt
-
 Art. 35b
-
-02.06.2008
-
-01.08.2009
-
-eingefügt
-
 Art. 41
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 44 Abs. 2
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 44 Abs. 3
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 44 Abs. 4
-
-24.09.2007
-
-01.01.2008
-
-aufgehoben
-
 Art. 44 Abs. 5
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 45 Abs. 1
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 45 Abs. 2
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 45 Abs. 3
-
-24.09.2007
-
-01.01.2008
-
-eingefügt
-
 Art. 46 Abs. 1
-
-14.06.2004
-
-01.10.2004
-
-geändert
-
 Art. 46 Abs. 2
-
-14.06.2004
-
-01.10.2004
-
-geändert
-
 Art. 47 Abs. 1
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 47 Abs. 2
-
-24.09.2007
-
-01.01.2008
-
-geändert
-
 Art. 53
 
+26
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+02.06.2008
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+24.09.2007
+14.06.2004
+14.06.2004
+24.09.2007
+24.09.2007
 02.06.2008
 
+Inkrafttreten
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.08.2009
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.10.2004
+01.10.2004
+01.01.2008
+01.01.2008
 01.08.2009
 
+Änderung
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 
-28
-
-Fundstelle
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1084 / Abl.
-2008, S. 495
-1055 / Abl.
-2007, S. 993
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-1025 / Abl.
-2007, S. 1012
-872 / Abl.
-2004, S. 549
-872 / Abl.
-2004, S. 549
-1055 / Abl.
-2007, S. 993
-1055 / Abl.
-2007, S. 993
-1090 / Abl.
-2008, S. 500
+Lf. Nr. / Abl.
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1084 / 2008, S. 495
+1055 / 2007, S. 993
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+1025 / 2007, S. 1012
+872 / 2004, S. 549
+872 / 2004, S. 549
+1055 / 2007, S. 993
+1055 / 2007, S. 993
+1090 / 2008, S. 500
