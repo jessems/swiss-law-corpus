@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.115"
 title: "Verordnung über die Verwendung der dem Lotteriefonds zufliessenden Erträge"
 lang: "de"
-version: "2009-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/651/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/1555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Verwendung der dem Lotteriefonds zufliessenden Erträge 
 
 (Lotteriefondsverordnung)
 
-Vom 13.09.1999 (Stand 01.01.2009)
+Vom 13.09.1999 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -119,9 +119,9 @@ erlässt nachfolgende Verordnung:
 - c) bestimmt das für die Federführung eines Bereichs zuständige Departement;
 - d) \* genehmigt die Jahresrechnung und orientiert den Grossen Rat zusammen mit der Vorlage des Jahresberichts in den Grundzügen über die Verwendung der Mittel aus dem Lotteriefonds.
 
-###### Ziff. 11 Zuständigkeiten der Departemente, der Staatskanzlei oder des Obergerichts
+###### Ziff. 11 Zuständigkeiten der Departemente, der Staatskanzlei oder der Justizleitung \*
 
-<sup>1</sup> Die Departemente, die Staatskanzlei oder das Obergericht
+<sup>1</sup> Die Departemente, die Staatskanzlei oder die Justizleitung \*
 
 - a) stellen dem Regierungsrat mittels Einzelvortrag Antrag zu Gesuchen um Ausrichtung von Beiträgen über Fr. 300'000.– im Einzelfall;
 - b) können dem Regierungsrat mittels Sammelvortrag, in der Regel höchstens viermal pro Jahr, Antrag zu Gesuchen um Ausrichtung von Beiträgen bis zu Fr. 300'000.– im Einzelfall stellen;
@@ -185,6 +185,8 @@ Pfirter
 | 27.08.2008 | 01.01.2009 | Ziff. 10 Abs. 1, lit. b) | geändert | 2008 S. 489 |
 | 27.08.2008 | 01.01.2009 | Ziff. 10 Abs. 1, lit. d) | geändert | 2008 S. 489 |
 | 27.08.2008 | 01.01.2009 | Ziff. 12 Abs. 1, lit. b) | geändert | 2008 S. 489 |
+| 27.06.2012 | 01.01.2013 | Ziff. 11 | Titel geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | Ziff. 11 Abs. 1 | geändert | 2012/5-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -199,6 +201,8 @@ Pfirter
 | Ziff. 2 Abs. 2 | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | Ziff. 10 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
 | Ziff. 10 Abs. 1, lit. d) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
+| Ziff. 11 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
+| Ziff. 11 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | Ziff. 12 | 23.11.2005 | 01.01.2006 | Titel geändert | 2005 S. 761 |
 | Ziff. 12 Abs. 1 | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 345 |
 | Ziff. 12 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
