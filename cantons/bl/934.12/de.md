@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "934.12"
 title: "Vereinbarung über Dienstleistungen der Sanität Basel auf dem Gebiet des Kantons Basel-Landschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/13602/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/13603/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3298"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Januar 2011 (rückwirkend)
+1. Januar 2013
 
 > Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
@@ -82,7 +82,7 @@ GS 33.1122
 Fassung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
 GS 33.1122, SGS 934.11
 
-87 - 1.9.2011
+90 - 1.1.2013
 
 2
 
@@ -160,8 +160,8 @@ Leistungseinkauf zwischen Basel-Landschaft und Basel-Stadt festgelegt.2
 4
 Die Vertragspartner sind übereingekommen, dass der Kanton Basel-Landschaft
 folgende pauschale Abgeltungsbeiträge an den Kanton Basel-Stadt leistet: für
-das Jahr 2011 200'000 Fr., für das Jahr 2012 200'000 Fr. Der jährliche Beitrag ist
-per 30. Juni des betreffenden Jahres fällig.3
+das Jahr 2013 200'000 Fr. Der jährliche Beitrag ist per 30. Juni des betreffenden
+Jahres fällig.3
 5
 Einigen sich die Vertragsparteien für die folgenden Jahre nicht vorgängig auf
 die Beiträge im Rahmen der BL/BS-Standards gemäss Abs. 3, leistet der Kanton
@@ -190,11 +190,11 @@ beiden Kantonsregierungen über die weiteren Schritte.
 
 Aufgehoben am 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), mit Wirkung ab 1. Januar 2009.
 Fassung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
-Fassung vom 21. Juni 2011 (GS 37.579), rückwirkend in Kraft seit 1. Januar 2011.
+Fassung vom 20. November 2012 (GS 37.1130), in Kraft seit 1. Januar 2013.
 Ergänzung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
 Fassung vom 18. Dezember 2008 / 6. Januar 2009 (GS 36.881), in Kraft seit 1. Januar 2009.
 
-87 - 1.9.2011
+90 - 1.1.2013
 
 4
 
