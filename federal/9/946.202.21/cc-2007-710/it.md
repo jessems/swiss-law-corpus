@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/710"
 title: "Ordinanza del 17 ottobre 2007 sul controllo dei composti chimici utilizzabili a scopi civili e militari (Ordinanza sul controllo dei composti chimici, OCCC)"
 short: "OCCC"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ utilizzabili a scopi civili e militari
 946.202.21
 
 (Ordinanza sul controllo dei composti chimici, OCCC)
-del 17 ottobre 2007 (Stato 1° gennaio 2010)
+del 17 ottobre 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4, 11 e 22 della legge del 13 dicembre 19961 sul controllo dei beni a
@@ -110,8 +110,9 @@ Art. 3
 
 Modifica dell’allegato
 
-Il Dipartimento federale dell’economia (DFE) tiene le tabelle dei composti chimici
-se lo esigono gli obblighi internazionali della Svizzera.
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)4
+tiene le tabelle dei composti chimici se lo esigono gli obblighi internazionali della
+Svizzera.
 
 Sezione 2: Produzione, lavorazione, consumo e stoccaggio
 Art. 4
@@ -144,23 +145,26 @@ la quantità globale prodotta, lavorata o consumata in Svizzera di questi compos
 3 La domanda d’autorizzazione deve essere inoltrata entro i 200 giorni che prece-
 
 dono il primo avvio dell’attività sottoposta ad autorizzazione.
+3
+4
+
+2
+
+RS 0.515.08
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+
+O sul controllo dei composti chimici
+
+946.202.21
+
 4 Essa
 
 deve contenere i dati seguenti: nome, ubicazione, dettagliata descrizione
 tecnica dell’unità e delle installazioni interessate, nonché descrizione delle attività
 previste.
-
-3
-
-2
-
-RS 0.515.08
-
-Ordinanza sul controllo dei composti chimici
-
 Art. 5
-
-946.202.21
 
 Obblighi di dichiarazione per i composti chimici figuranti nella
 tabella 1
@@ -233,6 +237,11 @@ b.
 
 90 giorni al più tardi prima dell’inizio di un anno civile, una dichiarazione
 sulle attività previste nel corso dell’anno civile successivo.
+3
+
+946.202.21
+
+Commercio con l'estero
 
 3 Esse devono contenere almeno le seguenti informazioni:
 
@@ -240,11 +249,6 @@ a.
 
 le indicazioni concernenti la fabbrica e la sua ubicazione precisa, compreso
 l’indirizzo, nonché la designazione della ditta che lo gestisce;
-3
-
-946.202.21
-
-Commercio con l'estero
 
 b.
 
@@ -305,20 +309,21 @@ tabella 3
 
 rata ogni anno, se nel corso dell’anno civile trascorso una fabbrica ne ha prodotti più
 di 30 tonnellate oppure se prevede di farlo nel corso del successivo anno civile.
+
+4
+
+O sul controllo dei composti chimici
+
+946.202.21
+
 2 Le dichiarazioni annuali comprendono:
 
 a.
 
-4
-
 60 giorni al più tardi dopo la fine di un anno civile, una dichiarazione sulle
 attività svolte durante l’anno civile trascorso;
 
-Ordinanza sul controllo dei composti chimici
-
 b.
-
-946.202.21
 
 90 giorni al più tardi prima dell’inizio di un anno civile, una dichiarazione
 sulle attività previste nel corso dell’anno civile successivo.
@@ -383,6 +388,13 @@ piú di 30 tonnellate di un composto chimico PSF in una delle loro officine.
 2 Le fabbriche che producono esclusivamente esplosivi o composti di idrocarburi
 
 sono esonerate dall’obbligo di dichiarazione.
+
+5
+
+946.202.21
+
+Commercio con l'estero
+
 3 Le
 
 dichiarazioni devono essere effettuate 60 giorni al piú tardi dopo la fine
@@ -391,11 +403,6 @@ a.
 
 le indicazioni concernenti la fabbrica, la sua precisa ubicazione, compreso
 l’indirizzo, la designazione della ditta che lo gestisce e le sue principali attività;
-5
-
-946.202.21
-
-Commercio con l'estero
 
 b.
 
@@ -425,7 +432,7 @@ CS, o-clorobenzilidenemalodinitrile, n. CAS 2698-41-1;
 
 b.
 
-CN, ω-cloroacetofenone, n. CAS 532-27-4;
+CN, -cloroacetofenone, n. CAS 532-27-4;
 
 c.
 
@@ -461,7 +468,7 @@ stessi.
 
 6
 
-Ordinanza sul controllo dei composti chimici
+O sul controllo dei composti chimici
 
 Art. 15
 
@@ -593,7 +600,7 @@ descrizione dettagliata dell’utilizzazione prevista per il composto chimico;
 d.
 
 conferma che il composto chimico è utilizzato solo per scopi non vietati
-dalla CAC4;
+dalla CAC5;
 
 e.
 
@@ -616,13 +623,13 @@ tabelle 2 e 3 effettivamente importate per Paese di provenienza al più tardi 60
 dopo la fine dell’anno civile. Tale obbligo vale anche per le miscele di cui agli
 articoli 18 capoverso 2 e 19 capoverso 2. Per quanto attiene alle miscele, va dichiarata la quota del composto chimico sottoposto ad autorizzazione.
 
-4
+5
 
 8
 
 RS 0.515.08
 
-Ordinanza sul controllo dei composti chimici
+O sul controllo dei composti chimici
 
 Art. 21
 
@@ -641,7 +648,7 @@ Prova dell’esenzione dall’autorizzazione di esportazione
 
 1 Chiunque esporta composti chimici menzionati nei capitoli 28, 29, 30 (unicamente
 
-le voci di tariffa 3002.1000/9000), 34, 36–40 e 81 della tariffa doganale5, la cui
+le voci di tariffa 3002.1000/9000), 34, 36–40 e 81 della tariffa doganale6, la cui
 esportazione non è soggetta all’obbligo d’autorizzazione, deve apporre la menzione
 «esente da autorizzazione» sulla dichiarazione doganale d’esportazione.
 2 Su richiesta della Segreteria di Stato dell’economia (SECO), l’esportatore deve
@@ -664,7 +671,7 @@ Paese di origine.
 3 La prova della conformità legale della spedizione verso il nuovo Paese di destina-
 
 zione va fornita al momento dell’entrata del composto chimico nel territorio doganale. Un termine supplementare può essere concesso in casi motivati.
-4 Se vi è motivo di supporre che il transito contravviene alla CAC6, la SECO lo
+4 Se vi è motivo di supporre che il transito contravviene alla CAC7, la SECO lo
 vieta.
 5 L’uscita da un deposito doganale aperto, da un deposito di merci di gran consumo
 
@@ -679,10 +686,10 @@ Autorità competente per il rilascio delle autorizzazioni
 2 Sulle domande di importanza fondamentale, in particolare politica, decide la SECO
 d’intesa con le autorità competenti del Dipartimento federale degli affari esteri e
 
-5
 6
+7
 
-RS 632.10 allegato
+RS 632.10, All.
 RS 0.515.08
 
 9
@@ -692,10 +699,10 @@ RS 0.515.08
 Commercio con l'estero
 
 Dipartimento federale della difesa, della protezione della popolazione e dello sport
-(DDPS) e previa consultazione del Servizio delle attività informative della Confederazione.7
+(DDPS) e previa consultazione del Servizio delle attività informative della Confederazione.8
 3 Se non è possibile raggiungere un’intesa, decide il Consiglio federale su proposta
 
-del DFE.
+del DEFR.
 Art. 25
 
 Consulenza di periti
@@ -706,14 +713,14 @@ mente del Laboratorio AC di Spiez (LACS), della Società svizzera delle industri
 chimiche (SSIC) o di altre organizzazioni del ramo e di periti.
 2 Il personale di tali organizzazioni e i periti sono tenuti a tutelare il segreto d’ufficio
 
-secondo l’articolo 320 del Codice penale8.
+secondo l’articolo 320 del Codice penale9.
 Art. 26
 
 Autorità competente per ricevere le dichiarazioni
 
 L’autorità competente per ricevere le dichiarazioni è il LACS che, in qualità di
 servizio tecnico incaricato dalla SECO, raccoglie le dichiarazioni, le verifica e le
-compila secondo i criteri della CAC9.
+compila secondo i criteri della CAC10.
 Art. 27
 
 Modalità per la domanda di autorizzazione e la dichiarazione
@@ -738,25 +745,25 @@ Art. 29
 
 Rifiuto dell’autorizzazione
 
-1 L’autorizzazione è rifiutata se l’attività prevista è contraria alla CAC10.
+1 L’autorizzazione è rifiutata se l’attività prevista è contraria alla CAC11.
 2 L’autorizzazione a produrre, lavorare, consumare o stoccare i composti chimici
 
 figuranti nella tabella 1 è rifiutata specialmente se:
 
-7
 8
 9
 10
+11
 
 10
 
-Nuovo testo giusta il n. II 23 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 23 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 RS 311.0
 RS 0.515.08
 RS 0.515.08
 
-Ordinanza sul controllo dei composti chimici
+O sul controllo dei composti chimici
 
 946.202.21
 
@@ -827,8 +834,8 @@ Permesso generale d’esportazione
 La SECO può rilasciare un permesso generale d’esportazione (PGO) per
 l’esportazione dei composti chimici menzionati nelle tabelle 2 e 3, se questi sono
 destinati a utilizzatori finali con sede o domicilio in uno Stato contraente della
-CAC11.
-11
+CAC12.
+12
 
 RS 0.515.08
 
@@ -846,7 +853,7 @@ Condizioni per il rilascio del permesso generale d’esportazione
 commercio svizzero o del Liechtenstein, se può provare che:
 a.
 
-le attività dell’utilizzatore finale sono compatibili con la CAC12;
+le attività dell’utilizzatore finale sono compatibili con la CAC13;
 
 b.
 
@@ -868,8 +875,8 @@ la legge del 13 dicembre 1996 sul controllo dei beni a duplice impiego;
 b.
 
 le disposizioni in materia d’importazione, d’esportazione o di transito della
-legge del 13 dicembre 199613 sul materiale bellico, della legge federale del
-25 giugno 198214 sulle misure economiche esterne o della legge del 21 marzo 200315 sull’energia nucleare;
+legge del 13 dicembre 199614 sul materiale bellico, della legge federale del
+25 giugno 198215 sulle misure economiche esterne o della legge del 21 marzo 200316 sull’energia nucleare;
 
 Art. 34
 
@@ -900,10 +907,10 @@ Divieto di trasmissione e durata di validità
 1 Il PGO non è trasmissibile.
 2 Esso è valido per due anni.
 
-12
 13
 14
 15
+16
 
 12
 
@@ -912,7 +919,7 @@ RS 514.51
 RS 946.201
 RS 732.1
 
-Ordinanza sul controllo dei composti chimici
+O sul controllo dei composti chimici
 
 Art. 36
 
@@ -997,7 +1004,7 @@ nonché i nomi dei membri del gruppo d’accompagnamento.
 
 particolare:
 
-16
+17
 
 14
 
@@ -1038,7 +1045,7 @@ dell’ispezione e non vi si oppongano considerazioni di sicurezza;
 g.
 
 su richiesta della direzione del gruppo d’accompagnamento, nell’ambito di
-ispezioni secondo l’articolo IX della CAC16, raccogliere dati relativi a tutte
+ispezioni secondo l’articolo IX della CAC17, raccogliere dati relativi a tutte
 le uscite di veicoli per via terrestre, per via d’acqua o per via aerea oppure
 assistere a tal fine il gruppo d’accompagnamento;
 
@@ -1060,7 +1067,7 @@ alla conclusione di accordi d’ispezione.
 
 RS 0.515.08
 
-Ordinanza sul controllo dei composti chimici
+O sul controllo dei composti chimici
 
 946.202.21
 
@@ -1079,7 +1086,7 @@ Art. 41
 
 Competenze in materia d’ispezione
 
-1 Se l’esecuzione di ispezioni secondo gli articoli VI e IX della CAC17 lo esige, la
+1 Se l’esecuzione di ispezioni secondo gli articoli VI e IX della CAC18 lo esige, la
 
 squadra ispettiva è in particolare autorizzata a:
 a.
@@ -1143,7 +1150,7 @@ all’esecuzione di un’ispezione efficace e tempestiva, tutelando gli interess
 protezione dell’avente diritto. La responsabilità del gruppo d’accompagnamento
 comprende in particolare:
 
-17
+18
 
 RS 0.515.08
 
@@ -1192,7 +1199,7 @@ squadra ispettiva e la rimessa di una copia di tale rapporto all’avente diritt
 2 La responsabilità per i danni provocati dall’illecito comportamento dei rappresen-
 
 tanti della Confederazione nel gruppo d’accompagnamento è disciplinata dalla legge
-del 14 marzo 195818 sulla responsabilità.
+del 14 marzo 195819 sulla responsabilità.
 
 Sezione 6: Disposizioni penali
 Art. 43
@@ -1213,25 +1220,25 @@ Abrogazione del diritto vigente
 
 Sono abrogate le seguenti ordinanze:
 
-18
 19
 20
+21
 
 16
 
 1.
 
-ordinanza del 3 settembre 199719 sul controllo dei composti chimici;
+ordinanza del 3 settembre 199720 sul controllo dei composti chimici;
 
 2.
 
-ordinanza DFE del 12 settembre 199720 sul controllo dei composti chimici.
+ordinanza DFE del 12 settembre 199721 sul controllo dei composti chimici.
 
 RS 170.32
 [RU 1997 2090, 2000 187 art. 21 n. 12, 2001 316, 2007 1469 all. 4 n. 64]
 [RU 1997 2103, 1999 3058]
 
-Ordinanza sul controllo dei composti chimici
+O sul controllo dei composti chimici
 
 Art. 45
 
@@ -1256,9 +1263,9 @@ Commercio con l'estero
 Allegato
 (art. 3)
 
-Tabelle dei composti chimici21
+Tabelle dei composti chimici22
 (cfr. anche il numero di controllo d’esportazione 1C350 dell’all. 2 parte 2 dell’O del
-25 giu. 199722 sul controllo dei beni a duplice impiego)
+25 giu. 199723 sul controllo dei beni a duplice impiego)
 Tabella 1A
 
 Composti chimici tossici
@@ -1313,9 +1320,9 @@ Lewisite 3: tris (2-clorovinil)-arsina
 40334-69-8
 40334-70-1
 
-21
-
 22
+
+23
 
 18
 
@@ -1330,7 +1337,7 @@ tabelle si riferiscono a «famiglie» che si compongono di centinaia di sostanze
 strutturalmente simili.
 RS 946.202.1
 
-Ordinanza sul controllo dei composti chimici
+O sul controllo dei composti chimici
 
 Tabella 1A
 
@@ -1361,6 +1368,8 @@ Tabella 1B
 
 Precursori
 
+N. CAS
+
 9. Difluoruri d’alchile (Me, Et, n-Pr o i-Pr) fosfonile
 es.
 DF: difluoruro di metilfosfonile
@@ -1369,8 +1378,6 @@ compreso il cicloalchile) e di O-2-dialchile (Me, Et, n-Pr o i-Pr)
 aminoetile e sali alchilati o protonati corrispondenti
 es.
 QL: metilfosfonite di O-etile e di O-2-
-
-N. CAS
 
 676-99-3
 
@@ -1387,13 +1394,7 @@ metilfosfonocloridato di O-pinacolile
 
 7040-57-5
 
-19
-
-946.202.21
-
 Tabella 2A
-
-Commercio con l'estero
 
 Composti chimici tossici
 
@@ -1408,11 +1409,22 @@ e sali alchilati o protonati corrispondenti
 
 382-21-8
 
-3. BZ: Benzylato di 3-quinuclidinile (*)23
+3. BZ: Benzylato di 3-quinuclidinile (*)24
 
 6581-06-2
 
+24
+
+Il contrassegno (*) si riferisce alle particolari disposizioni di cui all’art. 7 della
+presente O.
+
+19
+
+946.202.21
+
 Tabella 2B
+
+Commercio con l'estero
 
 Precursori
 
@@ -1462,18 +1474,7 @@ protonati corrispondenti
 
 464-07-3
 
-23
-
-20
-
-Il contrassegno (*) si riferisce alle particolari disposizioni di cui all’art. 7 della
-presente O.
-
-Ordinanza sul controllo dei composti chimici
-
 Tabella 3A
-
-946.202.21
 
 Composti chimici tossici
 
@@ -1515,9 +1516,21 @@ N. CAS
 
 8. Fosfito di trimetile
 
+20
+
 121-45-9
 
+O sul controllo dei composti chimici
+
+Tabella 3B
+
+Precursori
+
 9. Fosfito di trietile
+
+946.202.21
+
+N. CAS
 
 122-52-1
 
