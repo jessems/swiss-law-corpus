@@ -1,29 +1,29 @@
 ---
 jurisdiction: "GE"
 number: "D 3 05.30"
-title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2019 par les communes du canton de Genève à l'exception de la commune de Carouge"
+title: "Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2013 par les communes du canton de Genève à l'exception de la commune de Carouge"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/171301/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/171304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31022"
 format: "pdf"
 ---
 
 Arrêté approuvant le nombre de centimes
-additionnels à percevoir pour l’année 2012 par les
+additionnels à percevoir pour l’année 2013 par les
 communes du canton de Genève
-(ArCA-2012)
+(ArCA-2013)
 
 D 3 05.30
 
 Tableau historique
-du 22 février 2012
-(Entrée en vigueur : 1 er janvier 2012)
+du 20 février 2013
+(Entrée en vigueur : 1 er janvier 2013)
 
 Le CONSEIL D’ÉTAT,
 vu l’article 74 de la loi sur l’administration des communes, du 13 avril 1984,
 arrête :
-Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2012, sont
+Les délibérations des conseils municipaux des communes du canton de Genève indiquées ci-dessous, fixant comme suit le taux des centimes additionnels pour l’année 2013, sont
 approuvées :
 Communes
 
@@ -63,11 +63,11 @@ Bernex
 
 Carouge
 
-39
+39(1)
 
 Cartigny
 
-41
+43
 
 Céligny
 
@@ -203,7 +203,7 @@ Vernier
 
 Versoix
 
-48
+47
 
 Veyrier
 
@@ -217,11 +217,16 @@ Date d'adoption Entrée en vigueur
 
 D 3 05.30
 
-ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2012 par les communes
+ACE approuvant le nombre de centimes additionnels à percevoir pour l’année 2013 par les communes
 du canton de Genève
 
-22.02.2012
+20.02.2013
 
-Modification : néant
+01.01.2013
 
-01.01.2012
+25.09.2013
+
+01.01.2013
+
+Modification et arrêté ultérieur :
+1. Carouge
