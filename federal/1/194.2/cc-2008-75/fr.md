@@ -4,8 +4,8 @@ sr: "194.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/75"
 title: "Loi fédérale du 5 octobre 2007 concernant la promotion des conditions d'implantation des entreprises en Suisse"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/75/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-75-20080101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/75/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-75-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ d’implantation des entreprises en Suisse
 
 194.2
 
-du 5 octobre 2007 (Etat le 1er janvier 2008)
+du 5 octobre 2007 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 54 de la Constitution1,
 vu le message du Conseil fédéral du 28 février 20072,
 arrête:
+
 Art. 1
 
 But
@@ -60,25 +61,30 @@ Art. 3
 
 Mandat
 
-1 Le Département fédéral de l’économie (DFE) peut charger un ou plusieurs tiers
+1 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)3
 
-(mandataire) de promouvoir les conditions d’implantation des entreprises en Suisse.
-Il le fait par le biais d’une convention de prestations de droit public.
-2 La durée de la convention de prestations ne peut excéder quatre ans. Le DFE la
-fixe notamment en fonction des besoins du mandataire en matière de planification.
+peut charger un ou plusieurs tiers (mandataire) de promouvoir les conditions
+d’implantation des entreprises en Suisse. Il le fait par le biais d’une convention de
+prestations de droit public.
 
 RO 2008 303
 1
 RS 101
 2
 FF 2007 2091
+3
+Nouvelle expression selon le ch. I 3 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette
+mod. dans tout le texte.
 
 1
 
 194.2
 
-Promotion des conditions d'implantation des entreprises en Suisse
+Promotion de l’image de la Suisse à l’étranger
 
+2 La durée de la convention de prestations ne peut excéder quatre ans. Le DEFR la
+
+fixe notamment en fonction des besoins du mandataire en matière de planification.
 Art. 4
 
 Indemnités et aides financières
@@ -87,7 +93,7 @@ Indemnités et aides financières
 
 tions, des indemnités et aides financières lui sont octroyées dans les limites des
 crédits approuvés.
-2 La loi du 5 octobre 1990 sur les subventions3 est applicable pour autant que la
+2 La loi du 5 octobre 1990 sur les subventions4 est applicable pour autant que la
 
 présente loi n’en dispose pas autrement.
 Art. 5
@@ -116,7 +122,7 @@ d.
 
 de prévoir un système d’évaluation.
 
-2 Le DFE arrête dans la convention de prestations les autres obligations pertinentes
+2 Le DEFR arrête dans la convention de prestations les autres obligations pertinentes
 
 du mandataire.
 Art. 6
@@ -140,18 +146,21 @@ Art. 8
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 16 décembre 2005 concernant la promotion des conditions d’implantation des entreprises en Suisse4 est abrogée.
-
-3
+La loi fédérale du 16 décembre 2005 concernant la promotion des conditions
+d’implantation des entreprises en Suisse5 est abrogée.
 4
+5
 
 2
 
 RS 616.1
 [RO 2006 1273]
 
-194.2
+Promotion des conditions d’implantation des entreprises en Suisse
+
 Art. 9
+
+194.2
 
 Référendum et entrée en vigueur
 
@@ -159,7 +168,7 @@ Référendum et entrée en vigueur
 2 Elle entre en vigueur, en l’absence de référendum, le 1er janvier 2008. En cas de
 
 référendum, le Conseil fédéral fixe la date de l’entrée en vigueur.
-Date de l'entrée en vigueur: 1er janvier 2008
+Date de l’entrée en vigueur: 1er janvier 2008
 
 3
 
@@ -167,4 +176,4 @@ Date de l'entrée en vigueur: 1er janvier 2008
 
 4
 
-Promotion des conditions d'implantation des entreprises en Suisse
+Promotion de l’image de la Suisse à l’étranger
