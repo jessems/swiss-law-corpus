@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119342/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/119350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -37,8 +37,8 @@ Polizeihaft,
 
 b
 
-die fürsorgerische Freiheitsentziehung, sofern sie in den Einrichtungen des Straf- und
-Massnahmenvollzugs erfolgt.
+die fürsorgerische Unterbringung [Fassung vom 1. 2. 2012] , sofern sie in den Einrichtungen des
+Straf- und Massnahmenvollzugs erfolgt.
 
 3 Der Vollzug von Untersuchungs-, Sicherheits- und Polizeihaft richtet sich nach diesem Gesetz, soweit
 
@@ -642,7 +642,7 @@ Arbeit
 1 Eingewiesene sind verpflichtet, zugewiesene Arbeit zu leisten; Haftgefangene können sich
 
 angemessene Arbeit selber beschaffen. Während der Untersuchungshaft und der fürsorgerischen
-Freiheitsentziehung besteht keine Arbeitspflicht.
+Unterbringung [Fassung vom 1. 2. 2012] besteht keine Arbeitspflicht.
 2 Bei der Arbeitszuweisung wird auf den gesundheitlichen Zustand sowie nach Möglichkeit auf die
 
 Fähigkeiten und Neigungen der Eingewiesenen Rücksicht genommen.
@@ -1359,3 +1359,5 @@ BAG 10–74, in Kraft am 1. 1. 2011
 Übergangsbestimmung
 Diese Änderung ist auch auf den Vollzug von Freiheitsstrafen und Massnahmen anwendbar, die vor deren
 Inkrafttreten ausgesprochen worden und noch nicht oder noch nicht ganz vollzogen sind.
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
