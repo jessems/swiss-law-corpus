@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/928"
 title: "Ordonnance du 7 décembre 2007 sur les redevances et émoluments dans le domaine des télécommunications (OREDT)"
 short: "OREDT"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20080101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine des télécommunications
 784.106
 
 (OREDT)
-du 7 décembre 2007 (Etat le 1er janvier 2008)
+du 7 décembre 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 39, al. 5, 41, al. 1, 56, al. 4, et 62, al. 1, de la loi du 30 avril 1997
@@ -83,24 +83,41 @@ redevances et des émoluments a pris fin.
 
 ces et des émoluments, les nouvelles redevances et les nouveaux émoluments sont
 dus à partir du premier jour du mois qui suit la modification.
-Art. 4
+Art. 43
 
 Concessions de courte durée
 
-Lorsqu’une concession est limitée à 30 jours au plus, les redevances et émoluments
-mensuels sont dus:
+1 Lorsqu’une concession est limitée à 30 jours au plus, les redevances et émoluments
+
+périodiques sont dus:
 a.
 
-à raison d’un tiers pour une validité de 10 jours au plus: un tiers des redevances et émoluments calculés pour un mois;
+pour une validité de 10 jours au plus: à raison d’un tiers des redevances et
+émoluments calculés pour un mois;
 
 b.
 
-à raison de deux tiers pour une validité de 20 jours au plus: deux tiers des
-redevances et émoluments calculés pour un mois;
+pour une validité de 20 jours au plus: à raison de deux tiers des redevances et
+émoluments calculés pour un mois;
 
 c.
 
-en totalité pour une validité de plus de 20 jours: les redevances et émoluments calculés pour un mois.
+pour une validité de plus de 20 jours: à raison de la totalité des redevances et
+émoluments calculés pour un mois.
+
+2 Si la demande de concession de courte durée est retirée avant l’octroi de cette
+dernière, un émolument unique est prélevé auprès de la personne qui avait déposé la
+demande pour les travaux effectués jusqu’à son retrait.
+3 En cas de renonciation à une concession de courte durée déjà octroyée, sont dus:
+
+a.
+
+l’émolument unique perçu pour son octroi; et
+
+b.
+
+les redevances et émoluments périodiques, sauf si la renonciation intervient
+avant le début de la validité de la concession.
 
 Art. 5
 
@@ -117,32 +134,37 @@ l’exploitation des installations de télécommunication est réputée cause de
 3 Les redevances sont dues dès la mise en service des installations de télécommuni-
 
 cation.
-Art. 6
-
-Exceptions au remboursement
-
-Les émoluments annuels perçus à l’avance ne sont pas remboursés en cas de:
 
 3
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6583).
+
+Redevances et émoluments
+
+Art. 6
+
+784.106
+
+Exceptions au remboursement
+
+Les émoluments annuels ou pluriannuels perçus à l’avance ne sont pas remboursés
+en cas de:4
 a.
 
 révocation de ressources d’adressage au sens des art. 11, al. 1, let. b à d, et
 24g de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans
-le domaine des télécommunications3;
+le domaine des télécommunications5;
 
 b.
 
-renonciation à un numéro attribué individuellement.
+renonciation à un numéro attribué individuellement;
 
-RS 784.104
-
-784.106
-
-Redevances et émoluments
-
+c.6 renonciation à un indicatif d’appel attribué pour la transmission de données
+par paquets (packet radio) sur les fréquences des radiocommunications à
+usage général.
 Art. 7
 
 Emoluments de la Commission de la communication
@@ -184,6 +206,23 @@ fréquences.
 
 transfrontalières où seul l’émetteur ou le récepteur est situé en Suisse, le prix de base
 pour les fréquences est inférieur de moitié.
+
+4
+5
+6
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6583).
+RS 784.104
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6583).
+
+3
+
+784.106
+
+Télécommunications
+
 4 Le coefficient de gamme de fréquences se détermine comme suit:
 Gamme de fréquences
 
@@ -211,13 +250,6 @@ de 50 à moins de 70 GHz
 
 buée par 25 kHz. Pour les installations à plusieurs canaux, la largeur de bande
 déterminante se calcule en additionnant les canaux.
-
-3
-
-784.106
-
-Télécommunications
-
 6 Le coefficient de catégorie de bande de fréquences se détermine comme suit:
 Mécanisme d’assignation des fréquences
 
@@ -259,15 +291,20 @@ buée par 25 kHz et en arrondissant le résultat au nombre entier supérieur.
 
 concessions régionales, il se calcule en multipliant le coefficient de superficie et le
 coefficient d’attraction:
+a.
 
 4
-
-a.
 
 le coefficient de superficie correspond à la superficie du territoire couvert
 qui doit rester libre pour l’utilisation des fréquences exclusives du concessionnaire, exprimée en km2 et arrondie aux 100 km2 supérieurs;
 
+784.106
+
+Redevances et émoluments
+
 b.
+
+Art. 10
 
 le coefficient d’attraction se détermine comme suit:
 Nombre d’habitants dans la zone de concession au km2
@@ -280,36 +317,12 @@ Coefficient d’attraction
 400– 599
 600– 799
 800– 999
-1000– 1199
-1200– 1399
-1400– 1599
-1600– 1799
-1800– 1999
-2000– 2199
-
-1,0
-1,1
-1,3
-2,1
-3,1
-4,4
-6,0
-7,8
-9,9
-12,1
-14,6
-17,3
-
-784.106
-
-Redevances et émoluments
-
-Art. 10
-
-Nombre d’habitants dans la zone de concession au km2
-
-Coefficient d’attraction
-
+1000–1199
+1200–1399
+1400–1599
+1600–1799
+1800–1999
+2000–2199
 2200–2399
 2400–2599
 2600–2799
@@ -326,6 +339,18 @@ Coefficient d’attraction
 4800–4999
 5000 et plus
 
+1,0
+1,1
+1,3
+2,1
+3,1
+4,4
+6,0
+7,8
+9,9
+12,1
+14,6
+17,3
 20,1
 23,2
 26,4
@@ -359,6 +384,13 @@ la liaison menant, sur la même fréquence, d’une ou plusieurs stations terrie
 
 satellite se calcule en multipliant le prix de base pour les fréquences par les coefficients de gamme de fréquences, de largeur de bande et de territoire.
 3 Le prix de base annuel pour les fréquences s’élève à 2 francs.
+
+5
+
+784.106
+
+Télécommunications
+
 4 Le coefficient de gamme de fréquences se détermine comme suit:
 Gamme de fréquences
 
@@ -378,13 +410,6 @@ de 20 à moins de 30 GHz
 
 buée par 25 kHz. Pour les installations à plusieurs canaux, la largeur de bande
 déterminante se calcule en additionnant des canaux.
-
-5
-
-784.106
-
-Télécommunications
-
 6 Le coefficient de territoire se détermine comme suit:
 Orbite
 
@@ -430,6 +455,8 @@ de 15 à moins de 40 GHz
 buée par 25 kHz.
 5 Le coefficient de classe de fréquences se détermine comme suit:
 
+6
+
 a.
 
 lorsque la largeur de bande est attribuée à un seul réseau de satellites, le
@@ -440,6 +467,10 @@ b.
 lorsque la largeur de bande est attribuée à plusieurs réseaux de satellites ou
 qu’elle est utilisée conjointement avec des fonctions de radiocommunication
 terrestres, le coefficient est de 0,2.
+
+784.106
+
+Redevances et émoluments
 
 Art. 12
 
@@ -455,12 +486,6 @@ bande et de territoire.
 
 12,5 kHz et en arrondissant le résultat au nombre entier supérieur. Pour les installations à plusieurs canaux, la largeur de bande déterminante se calcule en additionnant
 les canaux.
-6
-
-784.106
-
-Redevances et émoluments
-
 4 Le coefficient de territoire se détermine comme suit:
 Etendue du territoire couvert
 
@@ -493,7 +518,7 @@ Art. 13
 Transmission numérique de données à sens unique dans le domaine
 VHF/UHF
 
-1 La redevance de concession de radiocommunication pour la transmission numérique de données à sens unique dans le domaine VHF/UHF4 se calcule en multipliant
+1 La redevance de concession de radiocommunication pour la transmission numérique de données à sens unique dans le domaine VHF/UHF7 se calcule en multipliant
 le prix de base pour les fréquences par les coefficients de largeur de bande et de
 territoire.
 2 Le prix de base annuel pour les fréquences s’élève à 5200 francs.
@@ -503,8 +528,20 @@ attribuée dans la concession de radiocommunication qui n’est pas affectée à
 diffusion de programmes de radio ou de télévision, divisée par 1 MHz.
 4 Le coefficient de territoire correspond au nombre de canaux attribués pour desser-
 
-vir une région prédéfinie5.
+vir une région prédéfinie8.
+
+7
+8
+
+Cf. Lignes directrices VHF/UHF du Conseil fédéral du 2 mai 2007 (FF 2007 3241).
+Cf. art. 2, let. c, des Lignes directrices VHF/UHF du Conseil fédéral.
+
+7
+
+784.106
 Art. 14
+
+Télécommunications
 
 Radiocommunications sur ondes courtes et sur ondes longues
 
@@ -520,29 +557,6 @@ plus de 1 et jusqu’à 2 kHz
 plus de 2 et jusqu’à 4 kHz
 plus de 4 et jusqu’à 8 kHz
 plus de 8 et jusqu’à 16 kHz
-
-150 francs
-180 francs
-210 francs
-255 francs
-300 francs
-
-4
-5
-
-Cf. Lignes directrices VHF/UHF du Conseil fédéral du 2 mai 2007 (FF 2007 3241).
-Cf. art. 2, let. c, des Lignes directrices VHF/UHF du Conseil fédéral.
-
-7
-
-784.106
-
-Télécommunications
-
-Largeur de bande totale
-
-Redevance
-
 plus de 16 et jusqu’à 32 kHz
 plus de 32 et jusqu’à 64 kHz
 plus de 64 et jusqu’à 125 kHz
@@ -554,6 +568,11 @@ plus de 2 et jusqu’à 4 MHz
 plus de 4 et jusqu’à 8 MHz
 plus de 8 MHz
 
+150 francs
+180 francs
+210 francs
+255 francs
+300 francs
 360 francs
 420 francs
 495 francs
@@ -571,17 +590,17 @@ Autres concessions de radiocommunication
 
 La redevance de concession de radiocommunication s’élève pour chaque concession
 annuellement à:
-a.6 48 francs pour les radars terrestres, les radiocommunications aériennes,
-maritimes ou rhénanes, les radars sur les bateaux de navigation intérieure,
-les essais de radiocommunication, les présentations ainsi que les contrôles de
-fonctionnement;
+a.9 48 francs pour les radars terrestres, les radiocommunications aériennes,
+maritimes ou rhénanes, les installations de radiocommunication maritimes
+portables avec appel sélectif numérique (digital selective calling, DSC), les
+essais de radiocommunication et les présentations d’installations de radiocommunication;
 b.
 
 24 francs pour les radiocommunications d’amateurs;
 
-c.
+c.10
 
-12 francs pour les radiocommunications à usage général.
+…
 
 Art. 16
 
@@ -592,29 +611,33 @@ Exonération
 diffusion de programmes de radio ou de télévision, conformément à l’art. 39, al. 1,
 LTC; sont par ailleurs exemptées les organisations et les personnes mentionnées à
 l’art. 39, al. 5, LTC.
+
+9
+10
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6583).
+Abrogé par le ch. I de l’O du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6583).
+
+Redevances et émoluments
+
+784.106
+
 2 Sont réputées entreprises de transport public au sens de l’art. 39, al. 5, let. b, LTC:
-
-6
-7
-8
-
-8
 
 a.
 
 les entreprises de transport régies par la loi fédérale du 18 juin 1993 sur le
-transport des voyageurs7 et qui disposent d’une concession fédérale ou d’une
-autorisation cantonale pour transporter des voyageurs;
+transport des voyageurs11 et qui disposent d’une concession fédérale ou
+d’une autorisation cantonale pour transporter des voyageurs;
 
 b.
 
-les entreprises de transport aérien qui disposent de l’autorisation d’exploitation requise à l’art. 27 de la loi fédérale du 21 décembre 1948 sur l’aviation8.
-
-RO 2009 803
-RS 744.10
-RS 748.0
-
-Redevances et émoluments
+les entreprises de transport aérien qui disposent de l’autorisation
+d’exploitation requise à l’art. 27 de la loi fédérale du 21 décembre 1948 sur
+l’aviation12.
 
 Section 4
 
@@ -624,17 +647,22 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-784.106
-
-L’ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications9 est abrogée.
+L’ordonnance du 6 octobre 1997 sur les redevances dans le domaine des télécommunications13 est abrogée.
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-9
+11
 
+12
+13
+
+[RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
+annexe ch. 2. RO 2009 5631 art. 64]. Voir actuellement la loi du 20 mars 2009 sur le
+transport de voyageurs (RS 745.1).
+RS 748.0
 [RO 1997 2895, 1999 381 1695, 2000 1097 3030, 2002 152, 2003 4777,
 2005 3387, 2007 1047]
 

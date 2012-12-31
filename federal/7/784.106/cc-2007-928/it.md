@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/928"
 title: "Ordinanza del 7 dicembre 2007 sulle tasse nel settore delle telecomunicazioni (OTST)"
 short: "OTST"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/928/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-928-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle tasse nel settore delle telecomunicazioni
 784.106
 
 (OTST)
-del 7 dicembre 2007 (Stato 1° gennaio 2008)
+del 7 dicembre 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 39 capoverso 5, 41 capoverso 1, 56 capoverso 4 e 62 capoverso 1
@@ -71,11 +71,12 @@ le tasse.
 3 Se una modifica delle circostanze ha effetti sull’importo delle tasse, il nuovo
 
 importo è dovuto dal primo giorno del mese successivo alla modifica.
-Art. 4
+Art. 43
 
 Concessioni di breve durata
 
-Per le concessioni di una durata massima di 30 giorni sono dovute le seguenti tasse
+1 Per le concessioni di una durata massima di 30 giorni sono dovute le seguenti tasse
+
 ricorrenti:
 a.
 
@@ -84,12 +85,28 @@ mese;
 
 b.
 
-per un periodo di 20 giorni al massimo: due terzi delle tassa calcolata per un
+per un periodo di 20 giorni al massimo: due terzi della tassa calcolata per un
 mese;
 
 c.
 
 per un periodo superiore a 20 giorni: la tassa calcolata per un mese.
+
+2 Se la domanda di concessione di breve durata è ritirata prima dell’attribuzione
+
+della concessione, al richiedente viene fatturata una tassa amministrativa unica a
+copertura delle spese per i lavori effettuati fino al momento del ritiro della domanda.
+3 Se la domanda di concessione di breve durata è ritirata dopo l’attribuzione della
+
+concessione, sono dovute:
+a.
+
+la tassa amministrativa unica riscossa per la sua attribuzione; e
+
+b.
+
+le tasse amministrative ricorrenti e le tasse ricorrenti per le concessioni,
+salvo che la rinuncia venga dichiarata prima dell’entrata in vigore della concessione.
 
 Art. 5
 
@@ -107,33 +124,36 @@ cazione è considerato motivo della riscossione delle tasse ai sensi dell’arti
 3 Le tasse sono dovute dal momento dell’entrata in funzione degli impianti di tele-
 
 comunicazione.
-Art. 6
-
-Eccezioni all’esazione retroattiva
-
-Le tasse amministrative riscosse anticipatamente ogni anno non sono rimborsate nei
-casi seguenti:
 
 3
 
 2
 
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6583).
+
+Tasse nel settore delle telecomunicazioni
+
+Art. 6
+
+784.106
+
+Eccezioni all’esazione retroattiva
+
+Le tasse annuali o pluriennali riscosse in anticipo non sono rimborsate nei casi
+seguenti:4
 a.
 
 revoca di elementi d’indirizzo ai sensi dell’articolo 11 capoverso 1 lettere b,
-c–d oppure dell’articolo 24g dell’ordinanza del 6 ottobre 19973 concernente
+c–d oppure dell’articolo 24g dell’ordinanza del 6 ottobre 19975 concernente
 gli elementi d’indirizzo nel settore delle telecomunicazioni;
 
 b.
 
-rinuncia ad un numero attribuito individualmente.
+rinuncia ad un numero attribuito individualmente;
 
-RS 784.104
-
-784.106
-
-Tasse nel settore delle telecomunicazioni
-
+c.6 rinuncia ad un indicativo di chiamata attribuito per la trasmissione dati a
+pacchetto (packet radio) sulle frequenze di radiocomunicazione ad uso generale.
 Art. 7
 
 Tasse amministrative della Commissione delle comunicazioni
@@ -171,6 +191,22 @@ larghezza di banda e di categoria di banda delle frequenze.
 transfrontalieri in cui solo il trasmettitore o il ricevitore è situato in Svizzera, il
 prezzo di base della frequenza ammonta alla metà.
 4 Il coefficiente di gamma delle frequenze è determinato come segue:
+
+4
+5
+6
+
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6583).
+RS 784.104
+Introdotta dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6583).
+
+3
+
+784.106
+
+Telecomunicazioni
+
 Gamma delle frequenze
 
 Coefficiente
@@ -197,13 +233,6 @@ da 50 fino a meno di 70 GHz
 
 attribuita per 25 kHz. Per gli impianti multicanale la larghezza di banda si ottiene
 sommando i singoli canali.
-
-3
-
-784.106
-
-Telecomunicazioni
-
 6 Il coefficiente di categoria di banda delle frequenze è determinato come segue:
 Meccanismo d’attribuzione delle frequenze
 
@@ -254,36 +283,6 @@ restare libero per l’utilizzazione delle frequenze esclusive del concessionari
 b.
 
 il coefficiente di attrattiva è calcolato come segue:
-Numero di abitanti nella zona di concessione per km2
-
-Coefficiente di
-attrattiva
-
-1– 99
-100– 199
-200– 399
-400– 599
-600– 799
-800– 999
-1000– 1199
-1200– 1399
-1400– 1599
-1600– 1799
-1800– 1999
-2000– 2199
-
-1,0
-1,1
-1,3
-2,1
-3,1
-4,4
-6,0
-7,8
-9,9
-12,1
-14,6
-17,3
 
 784.106
 
@@ -296,6 +295,18 @@ Numero di abitanti nella zona di concessione per km2
 Coefficiente di
 attrattiva
 
+1– 99
+100– 199
+200– 399
+400– 599
+600– 799
+800– 999
+1000–1199
+1200–1399
+1400–1599
+1600–1799
+1800–1999
+2000–2199
 2200–2399
 2400–2599
 2600–2799
@@ -312,6 +323,18 @@ attrattiva
 4800–4999
 superiore a 5000
 
+1,0
+1,1
+1,3
+2,1
+3,1
+4,4
+6,0
+7,8
+9,9
+12,1
+14,6
+17,3
 20,1
 23,2
 26,4
@@ -346,6 +369,13 @@ cando il prezzo di base della frequenza per i coefficienti di gamma delle freque
 di larghezza di banda e di territorio.
 3 Il prezzo di base della frequenza ammonta a 2 franchi all’anno.
 4 Il coefficiente di gamma delle frequenze è determinato come segue:
+
+5
+
+784.106
+
+Telecomunicazioni
+
 Gamma delle frequenze
 
 Coefficiente
@@ -363,13 +393,6 @@ da 20 fino a meno di 30 GHz
 5 Il coefficiente di larghezza di banda è calcolato dividendo la larghezza di banda
 
 attribuita per 25 kHz. Per gli impianti multicanale, la larghezza di banda determinante si ottiene sommando i singoli canali.
-
-5
-
-784.106
-
-Telecomunicazioni
-
 6 Il coefficiente di territorio è determinato come segue:
 Orbita
 
@@ -414,6 +437,8 @@ da 40 GHz e oltre
 attribuita per 25 kHz.
 5 Il coefficiente di classe delle frequenze è determinato come segue:
 
+6
+
 a.
 
 se la larghezza di banda è attribuita a un’unica rete satellitare, si applica il
@@ -423,6 +448,10 @@ b.
 
 se la larghezza di banda è attribuita a più reti satellitari o se è utilizzata con
 funzioni di radiocomunicazione terrestre, si applica il coefficiente 0,2.
+
+784.106
+
+Tasse nel settore delle telecomunicazioni
 
 Art. 12
 
@@ -436,13 +465,6 @@ frequenze A è calcolata moltiplicando il prezzo di base della frequenza per i c
 
 12,5 kHz, arrotondato al numero intero superiore. Per gli impianti multicanale la
 larghezza di banda determinante si ottiene sommando i singoli canali.
-
-6
-
-784.106
-
-Tasse nel settore delle telecomunicazioni
-
 4 Il coefficiente di territorio è determinato come segue:
 Copertura spaziale
 
@@ -476,7 +498,7 @@ UHF
 
 1 La tassa di concessione per la trasmissione digitale unidirezionale di dati nelle
 
-bande VHF e UHF4 è calcolata moltiplicando il prezzo di base della frequenza per i
+bande VHF e UHF7 è calcolata moltiplicando il prezzo di base della frequenza per i
 coefficienti di larghezza di banda e di territorio.
 2 Il prezzo di base della frequenza ammonta a 5200 franchi all’anno.
 3 Il coefficiente di larghezza di banda corrisponde alla parte della larghezza di banda
@@ -485,35 +507,15 @@ attribuita nella concessione espressa in MHz, non utilizzata per la diffusione d
 programmi radiotelevisivi.
 4 Il coefficiente di territorio corrisponde al numero dei canali di frequenza attribuiti
 
-per la copertura di una regione geografica ben definita5.
+per la copertura di una regione geografica ben definita8.
 Art. 14
 
 Radiocomunicazioni su onde corte e onde lunghe
 
 La tassa di concessione per le radiocomunicazioni su onde corte o onde lunghe è
 determinata in base alla larghezza di banda complessiva attribuita come segue:
-larghezza di banda complessiva
-
-tassa
-
-fino a 1 kHz
-da più di 1 kHz fino a 2 kHz
-da più di 2 kHz fino a 4 kHz
-da più di 4 kHz fino a 8 kHz
-da più di 8 kHz fino a 16 kHz
-da più di 16 kHz fino a 32 kHz
-da più di 32 kHz fino a 64 kHz
-
-150 franchi
-180 franchi
-210 franchi
-255 franchi
-300 franchi
-360 franchi
-420 franchi
-
-4
-5
+7
+8
 
 Cfr. direttive del 2 mag. 2007 del CF concernenti l’utilizzazione di frequenze per la radio
 e la televisione nelle bande VHF e UHF (Direttive VHF/UHF; FF 2007 3133).
@@ -529,6 +531,13 @@ larghezza di banda complessiva
 
 tassa
 
+fino a 1 kHz
+da più di 1 kHz fino a 2 kHz
+da più di 2 kHz fino a 4 kHz
+da più di 4 kHz fino a 8 kHz
+da più di 8 kHz fino a 16 kHz
+da più di 16 kHz fino a 32 kHz
+da più di 32 kHz fino a 64 kHz
 da più di 64 kHz fino a 125 kHz
 da più di 125 kHz fino a 250 kHz
 da più di 250 kHz fino a 500 kHz
@@ -538,6 +547,13 @@ da più di 2 MHz fino a 4 MHz
 da più di 4 MHz fino a 8 MHz
 da più di 8 MHz
 
+150 franchi
+180 franchi
+210 franchi
+255 franchi
+300 franchi
+360 franchi
+420 franchi
 495 franchi
 600 franchi
 705 franchi
@@ -550,20 +566,15 @@ da più di 8 MHz
 Art. 15
 Altre concessioni di radiocomunicazione
 Per ogni concessione di radiocomunicazione, la tassa ammonta ogni anno a:
-a.
-
-48 franchi per radar terrestri, radiocomunicazioni aeronautiche, marittime o
-renane, radar a bordo di imbarcazioni della navigazione interna, prove di
-radiocomunicazione, dimostrazioni di radiocomunicazione e controlli delle
-funzioni;
-
+a.9 48 franchi per i radar terrestri, le radiocomunicazioni aeronautiche, marittime o renane, gli impianti di radiocomunicazione marittima portatili con
+chiamata selettiva digitale (digital selective calling, DSC), le prove di radiocomunicazione e le dimostrazioni di radiocomunicazione;
 b.
 
 24 franchi per le radiocomunicazioni amatoriali;
 
 c.
 
-12 franchi per le radiocomunicazioni a uso generale.
+...10
 
 Art. 16
 
@@ -576,36 +587,39 @@ sono esentate dalle tasse di concessione.
 2 Sono considerate imprese di trasporti pubblici ai sensi dell’articolo 39 capoverso 5
 
 lettera b LTC:
+a.
 
-6
-7
+9
+10
+11
 
 8
 
-a.
-
-le imprese di trasporto soggette alla legge federale del 18 giugno 19936 sul
+le imprese di trasporto soggette alla legge federale del 18 giugno 199311 sul
 trasporto di viaggiatori, che trasportano persone beneficiando di una concessione federale o un’autorizzazione cantonale;
 
-b.
-
-le imprese di trasporto aereo che dispongono di un’autorizzazione
-d’esercizio giusta l’articolo 27 della legge federale del 21 dicembre 19487
-sulla navigazione aerea.
-
-RS 744.10
-RS 748.0
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6583).
+Abrogata dal n. I dell’O del 31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6583).
+[RU 1993 3128, 1997 2452, 1998 2859, 2000 2877. RU 2009 5631 Art. 64]. Vedi ora la
+LF del 20 mar. 2009 (RS 745.1).]
 
 Tasse nel settore delle telecomunicazioni
 
+b.
+
 784.106
+
+le imprese di trasporto aereo che dispongono di un’autorizzazione
+d’esercizio giusta l’articolo 27 della legge federale del 21 dicembre 194812
+sulla navigazione aerea.
 
 Capitolo 4: Disposizioni finali
 Art. 17
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 ottobre 19978 sulle tasse nel settore delle telecomunicazioni è
+L’ordinanza del 6 ottobre 199713 sulle tasse nel settore delle telecomunicazioni è
 abrogata.
 Art. 18
 
@@ -613,8 +627,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-8
+12
+13
 
+RS 748.0
 [RU 1997 2895, 1999 381 1695, 2000 1097 3030, 2002 152, 2003 4777, 2005 3387, 2007
 1047]
 
