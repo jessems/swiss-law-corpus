@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177716/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/177717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31630"
 format: "pdf"
 ---
@@ -160,8 +160,8 @@ Art. 22A(10) Contribution différée
 d’équipement, à céder tout ou partie des droits expropriés, les indemnités allouées de ce chef sont sujettes à restitution.
 2 La créance en restitution s’éteint à l’échéance d’un délai de 20 années dès le paiement des indemnités. Elle est dégressive, à raison de 10% par an, de la onzième à la vingtième
 année.
-3 Cette créance est mentionnée au registre foncier. Son paiement est garanti par une hypothèque légale, conformément aux articles 836 du code civil et 160 de la loi d’application du
-code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. (23)
+3 Cette créance est mentionnée au registre foncier. Son paiement est garanti par une hypothèque légale, conformément aux articles 836 du code civil et 147 de la loi d'application du
+code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(27)
 4 Le droit à la restitution s’exerce par requête au Tribunal administratif de première instance (25), selon la procédure prévue au titre V. La demande doit être présentée dans un délai
 d’un an à compter de l’exigibilité de la contribution aux frais d’équipement.
 5 A l’extinction de la créance ou en cas de péremption du droit, la mention est radiée à la requête de l’expropriant.
@@ -537,6 +537,8 @@ Remplacement de « commission » par « tribunal » : 43/1, 43/2, 44/1, 44/2, 45
 a. : 35, 36/2, 36/3, 36/4, 37, 38, 39, 40, 41, 42, 48, 49, 56, 61
 26. n.t. : rectification selon 7C/1, B 2 05 (25/1a)
 03.09.2012
+27. n.t. : 22A/3
+11.10.2012
 
 15.08.1958
 01.04.1959
@@ -570,3 +572,4 @@ Modifications :
 27.09.2011
 
 03.09.2012
+01.01.2013
