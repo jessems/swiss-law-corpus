@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "123.21"
 title: "Verordnung über die Geschäftsführung der Amtschreibereien"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/77864/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/77865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15643"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 Verordnung über die Geschäftsführung
 der Amtschreibereien
 (Amtschreibereiverordnung)
-Vom 17. Februar 1958 (Stand 1. Mai 2012)
+Vom 17. Februar 1958 (Stand 1. Januar 2013)
 
 Das Obergericht des Kantons Solothurn
-gestützt auf §§ 10 und 17 bis des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 19541)
+gestützt auf §§ 10 und 17bis des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954 1)
 verordnet:
 
 1. Organisatorische Bestimmungen
@@ -75,7 +75,7 @@ Amtschreibers oder seines Stellvertreters. Die Zuweisung der Arbeiten erfolgt du
 I. Aufklärungspflicht
 1
 Die Beamten und Angestellten haben die Beteiligten nach bestem Wissen
-zu beraten und ihre Interessen unparteiisch zu wahren. In schwierigen Fäl len hat der Angestellte den Amtschreiber oder dessen Stellvertreter beizuziehen.
+zu beraten und ihre Interessen unparteiisch zu wahren. In schwierigen Fällen hat der Angestellte den Amtschreiber oder dessen Stellvertreter beizuziehen.
 § 6
 II. Schweigepflicht
 1
@@ -122,8 +122,11 @@ Die Aufzählungen wurden im ganzen Erlass gemäss RRB 2010/980 vom 1. Juni
 
 123.21
 f)
+g)*
 
 Kontrolle der freiwilligen Steigerungen.
+Kontrolle der Vorsorgeaufträge: In ihr sind alle Vorsorgeaufträge zu
+verzeichnen.
 
 § 9
 2. Register
@@ -143,7 +146,7 @@ Register der Wechselproteste.
 e)
 Register der Landverkäufe nach Bodenrecht.
 f)*
-Register der Bevormundeten, Verbeirateten und Verbeiständeten.
+Register der bevormundeten und verbeiständeten Personen.
 § 10*
 
 V. Akteneinsicht
@@ -177,7 +180,6 @@ Kopien und Auszüge sind als solche zu bezeichnen und auf Verlangen zu
 beglaubigen.
 3
 Sie sind ausschliesslich von der Amtschreiberei zu erstellen.
-
 1)
 
 Bezeichnung im ganzen Erlass gemäss § 126 des Gemeindegesetzes vom 16. Februar 1992.
@@ -395,7 +397,7 @@ durchzulesen und auf derselben sowohl diesen Umstand als auch die Zustimmung zum
 2
 Ist sie nicht imstande, die Urkunde selbst zu lesen, ist sie ihr durch einen
 Sachverständigen deutlich zur Kenntnis zu bringen, worauf sie sowohl diesen Umstand als auch die Zustimmung zum Inhalt der Urkunde durch ihre
-Unterschrift zu bezeugen hat. Der Sachverständige hat durch seine Unterschrift zu bezeugen, dass er den Inhalt der Urkunde der betreffenden Par tei gewissenhaft zur Kenntnis gebracht habe und er von ihr verstanden
+Unterschrift zu bezeugen hat. Der Sachverständige hat durch seine Unterschrift zu bezeugen, dass er den Inhalt der Urkunde der betreffenden Partei gewissenhaft zur Kenntnis gebracht habe und er von ihr verstanden
 worden sei.
 § 33* 9. Abschluss der Beurkundung
 1
@@ -449,8 +451,7 @@ aufbewahrt werden, ist der Ort der Aufbewahrung mit der Belegnummer
 auf der Originalurkunde anzugeben.
 § 38bis* 5. Einbinden
 1
-Das Einbinden von Urkunden (§§ 54, 60, 66, 98, 116, 137) hat in einfacher
-und zweckmässiger Weise zu erfolgen.
+Das Einbinden von Urkunden (§§ 54, 60, 66, 98, 116, 129 bis, 137) hat in einfacher und zweckmässiger Weise zu erfolgen.*
 § 38ter* …
 
 4. Einzelne Amtschreibereigeschäfte
@@ -536,7 +537,7 @@ Preis hiefür auszuscheiden.
 § 50
 8. Behandlung von Vorkaufsrechten
 1
-Ist im Grundbuch ein Vorkaufsrecht vorgemerkt, so soll der Grundbuchverwalter darauf hinwirken, dass er im Kaufsakte vom Verkäufer ermächtigt wird, die Anzeige nach Artikel 681 Absatz 2 des Schweizerischen Zivil gesetzbuches zu erlassen und eine allfällige Ausübungs- oder Verzichtserklärung rechtsgültig entgegenzunehmen.
+Ist im Grundbuch ein Vorkaufsrecht vorgemerkt, so soll der Grundbuchverwalter darauf hinwirken, dass er im Kaufsakte vom Verkäufer ermächtigt wird, die Anzeige nach Artikel 681 Absatz 2 des Schweizerischen Zivilgesetzbuches zu erlassen und eine allfällige Ausübungs- oder Verzichtserklärung rechtsgültig entgegenzunehmen.
 2
 Wenn der Verkäufer nichts anderes verlangt, was im Kaufsakt festzuhalten ist, hat die Anmeldung zur Eintragung im Grundbuch erst nach unbenutztem Ablauf der einmonatigen Frist oder nach Eintreffen der Verzichtserklärung zu erfolgen.*
 3
@@ -564,22 +565,19 @@ auf die Gefahr der Doppelzahlung aufmerksam zu machen. Die Tatsache
 dieser Aufklärung ist unter den allgemeinen Kaufsbedingungen aufzunehmen. Den Gewinnbeteiligungsberechtigten ist eine Anzeige nach Artikel
 969 des Schweizerischen Zivilgesetzbuches zu erstatten.
 § 52
-
 10. Verschiedene Bestimmungen
-
-Veräussert der Inhaber der elterlichen Gewalt Liegenschaften der Kinder,
-kann der Amtschreiber die zuständige Vormundschaftsbehörde benachrichtigen.
-2
-Bei der freihändigen Veräusserung von Grundstücken durch Personen, die
-unter Verwaltungsbeiratschaft stehen, ist die Ermächtigung der Vormundschaftsbehörde und der vormundschaftlichen Aufsichtsbehörde einzuholen. Das gleiche gilt bei Verwaltungsbeistandschaft, wenn der Verbeiständete dem Beistand die Ermächtigung nicht selber erteilen kann.*
-3
-Bei der Veräusserung von Grundstücken von unter Mitwirkungsbeiratschaft stehenden Personen genügt die Mitwirkung des Beirates.*
 1
-
+Beim Erwerb und der Veräusserung von Grundstücken von verbeiständeten oder minderjährigen Personen ist die Stellungnahme der Kindes- und
+Erwachsenenschutzbehörde einzuholen, ob das Geschäft ihre Zustimmung
+oder die Mitwirkung eines Beistands benötigt.*
+2
+…*
+3
+…*
 § 53
 11. Veröffentlichung
 1
-Jeder Kauf-, Tausch- oder Schenkungsvertrag über ein Grundstück ist unter Angabe des Namens des Veräusserers und des Erwerbers sowie der Be zeichnung des Grundstückes in der nächsten Nummer des Amtsblattes zu
+Jeder Kauf-, Tausch- oder Schenkungsvertrag über ein Grundstück ist unter Angabe des Namens des Veräusserers und des Erwerbers sowie der Bezeichnung des Grundstückes in der nächsten Nummer des Amtsblattes zu
 veröffentlichen, sofern nicht wichtige öffentliche Interessen eine Veröffentlichung als unerwünscht erscheinen lassen und soweit es sich nicht um
 Kaufverträge handelt, die lediglich zufolge Anlage oder Veränderung von
 Strassen, Wegen, Kanälen und dergleichen notwendig werden (§ 313 EG
@@ -603,15 +601,15 @@ Die Begründung von Dienstbarkeiten und deren Bezeichnung hat nach
 dem Stichwörterverzeichnis mit Anleitung zu erfolgen.
 2
 Die Lage und der Umfang der Dienstbarkeit sind nach Möglichkeit in einem von den Parteien unterzeichneten Plane zu erzeigen.
-
-11
-
-123.21
 § 57
 2. Näherbau- und andere Rechte
 1
 Bei der Begründung von Näherbau- und anderen Rechten, die eine Aufhebung oder Abänderung von gesetzlichen Eigentumsbeschränkungen
 darstellen, ist abzuklären, ob nicht baugesetzliche oder baureglementarische Bestimmungen entgegen stehen.
+
+11
+
+123.21
 § 58
 3. Anzeigepflicht nach Art. 743 und 744 ZGB
 1
@@ -657,13 +655,14 @@ Im übrigen genügt einfache Schriftlichkeit.
 1
 Bei Errichtung von Nachrückungsrechten hat die Formulierung nach den
 Mustervorlagen zu erfolgen, sofern die Parteien nichts anderes verlangen.
-12
-
-123.21
 § 66* 6. Einbinden
 1
 Die Pfandverträge sind fortlaufend zu numerieren, jahrgangsweise mit
 den Akten einzubinden und in geeigneter Weise aufzubewahren.
+
+12
+
+123.21
 § 67
 
 IX. Ordentliche Erbschaftsinventare
@@ -708,13 +707,13 @@ Ausweise zu überprüfen und nötigenfalls zu ergänzen.
 f) Erbenruf
 1
 Ist eine öffentliche Aufforderung an die Berechtigten, sich binnen Jahresfrist zum Erbgang zu melden, notwendig, so ist sie vom Amtschreiber vorzunehmen (§ 195 EG ZGB).
+2
+Bei geringfügigem Nachlass kann mit Ermächtigung des Obergerichtes
+auf die öffentliche Aufforderung verzichtet werden.*
+
 13
 
 123.21
-Bei geringfügigem Nachlass kann mit Ermächtigung des Obergerichtes
-auf die öffentliche Aufforderung verzichtet werden.*
-2
-
 § 73
 
 g) Feststellung von Verfügungen von Todes wegen und Eheverträgen
@@ -759,16 +758,16 @@ die Erben vorher an.
 Der Amtschreiber hat die Aufgaben des Vertreters festzulegen, ihn nach
 der Erledigung der Vertretung zu entlassen und seine Entschädigung zu
 bestimmen (§ 216 EG ZGB).
-
-14
-
-123.21
 § 77
 l) Vorsorgliche Massnahme
 1
 Auf Begehren der Miterben eines zahlungsunfähigen Erben trifft der
 Amtschreiber des letzten Wohnsitzes des Erblassers die zur Sicherung ihrer
 Ansprüche erforderlichen vorsorglichen Massnahmen (§ 217 EG ZGB).
+
+14
+
+123.21
 § 78
 m) Erbenbescheinigung
 1
@@ -817,18 +816,17 @@ d)
 wenn der Erbe Schweizer und unbekannt abwesend ist.
 3
 Die Vormundschaftsbehörde der Bürgergemeinde am Wohnort des Erblassers ist zuständig, wenn der zu vertretende Erbe am Wohnort des Erblassers wohnt und zugleich Ortsbürger ist (§ 191 EG ZGB).
-
-15
-
-123.21
 § 82* d) Gang der Verhandlung
 1
 An der Inventarsverhandlung wird den Erben vom Inhalt des Inventars
 Kenntnis gegeben. Allfällige Einwendungen und Vorbehalte sind nach
-Möglichkeit zu beseitigen. Wenn dies nicht möglich ist, so sind sie im Inventar anzumerken.
+Möglichkeit zu beseitigen. Wenn dies nicht möglich ist, so sind sie im In ventar anzumerken.
 2
 Das Inventar ist von den Erben zu unterzeichnen, selbst wenn über Einzelheiten keine Einigung erzielt werden konnte. Der Amtschreiber bestätigt
 die amtliche Mitwirkung (§ 189 EG ZGB).
+15
+
+123.21
 § 83*
 
 3. Aufbau des Inventars
@@ -871,22 +869,21 @@ Wenn die Teilung der Erbschaft es notwendig macht, ist eine Güterausscheidung v
 2
 Besteht bei altrechtlichen Güterständen Einbringen oder Sondergut nur
 in unbedeutendem Umfang, kann auf ihre Ausscheidung verzichtet werden.*
-
-16
-
-123.21
+3
 Wird die Erbschaft vorderhand ungeteilt übernommen, so ist darauf hinzuwirken, dass die Güterausscheidung dennoch vorgenommen wird. Bei
 der Güterausscheidung sind die Todesfallkosten und Vorempfänge nicht in
 Anschlag zu bringen, sofern die Parteien nichts anderes vereinbaren. Die
 Todesfallkosten sind vom Rücklass des Erblassers in Abzug zu bringen.
-3
 
+16
+
+123.21
 § 87
 
 4. Teilung der Erbschaft
 a) amtliche Mitwirkung
 1
-In allen Fällen hat vor dem Amtschreiber eine Teilungsverhandlung stattzufinden, an der die Teilung der Erbschaft anzustreben ist. Findet eine Teilung der Erbschaft statt, so sind allfällige Vorempfänge und Ausgleichsansprüche zu ermitteln.*
+In allen Fällen hat vor dem Amtschreiber eine Teilungsverhandlung stattzufinden, an der die Teilung der Erbschaft anzustreben ist. Findet eine Tei lung der Erbschaft statt, so sind allfällige Vorempfänge und Ausgleichsansprüche zu ermitteln.*
 2
 Die Erben sind auf die Bestimmungen von Artikel 607 und 610 des
 Schweizerischen Zivilgesetzbuches aufmerksam zu machen.
@@ -925,13 +922,13 @@ Können sich die Erben über den Anrechnungswert der Grundstücke nicht
 verständigen, so lässt ihn der Amtschreiber durch einen oder mehrere
 Sachverständige festlegen. Vorbehalten bleibt die landwirtschaftliche
 Sondergesetzgebung (§ 222 EG ZGB).
+§ 91* e) Verträge über angefallene Erbanteile
+1
+Der Amtschreiber hat Verträge über angefallene Erbanteile, die ihm gemeldet werden, in den betreffenden Inventaren anzumerken. Dem Erwerber, soweit er nicht selbst Erbe ist, hat der Amtschreiber den Tag einer allfälligen Teilung anzuzeigen (§ 220 EG ZGB).
 
 17
 
 123.21
-§ 91* e) Verträge über angefallene Erbanteile
-1
-Der Amtschreiber hat Verträge über angefallene Erbanteile, die ihm gemeldet werden, in den betreffenden Inventaren anzumerken. Dem Erwerber, soweit er nicht selbst Erbe ist, hat der Amtschreiber den Tag einer allfälligen Teilung anzuzeigen (§ 220 EG ZGB).
 § 92
 
 5. Ausschlagung der Erbschaft
@@ -950,7 +947,7 @@ ist dies im Inventar festzuhalten (§ 200 EG ZGB).*
 § 94
 c) Konkursamtliche Liquidation
 1
-Schlagen alle nächsten gesetzlichen Erben die Erbschaft aus, sind die Ak ten dem Konkursrichter mit dem Antrag auf Eröffnung der konkursamtlichen Liquidation zu übermitteln (§ 201 EG ZGB).
+Schlagen alle nächsten gesetzlichen Erben die Erbschaft aus, sind die Akten dem Konkursrichter mit dem Antrag auf Eröffnung der konkursamtlichen Liquidation zu übermitteln (§ 201 EG ZGB).
 § 95
 d) Annahme der Erbschaft durch nachfolgende Erben
 1
@@ -976,10 +973,6 @@ kann auf die Veröffentlichung der Erben verzichtet werden.
 1
 Die Inventare und Güterausscheidungen sind fortlaufend zu numerieren,
 jahrgangsweise einzubinden und in geeigneter Weise aufzubewahren.
-
-18
-
-123.21
 § 99
 
 X. Öffentliche Inventare
@@ -988,7 +981,13 @@ X. Öffentliche Inventare
 Das Begehren um Bewilligung eines öffentlichen Inventars ist innert der
 bundesrechtlichen Monatsfrist beim zuständigen Amtschreiber einzureichen.*
 2
-Der Amtschreiber teilt seinen Entscheid den Erben und der Vormundschaftsbehörde des Wohnsitzes des Erblassers mit (§ 205 EG ZGB).
+Der Amtschreiber teilt seinen Entscheid den Erben sowie der Kindes- und
+Erwachsenenschutzbehörde des Wohnsitzes des Erblassers mit (§ 205 EG
+ZGB).*
+
+18
+
+123.21
 § 100 2. Rechnungsruf
 1
 Nach Bewilligung des öffentlichen Inventars kündet der Amtschreiber
@@ -998,7 +997,7 @@ Folgen angeben, welche die Unterlassung der Anmeldung nach sich zieht
 (Art. 590 und 591 ZGB).
 2
 Die Auskündung des Rechnungsrufes erfolgt zweimal im Amtsblatt, und
-zwar die erste sofort nach der Bewilligung, die zweite nach Ablauf der ersten Hälfte der Eingabefrist. Nach Ermessen des Amtschreibers und mit Zustimmung des Gesuchstellers oder andern Erben, kann sie auch in weitern
+zwar die erste sofort nach der Bewilligung, die zweite nach Ablauf der ers ten Hälfte der Eingabefrist. Nach Ermessen des Amtschreibers und mit Zustimmung des Gesuchstellers oder andern Erben, kann sie auch in weitern
 Blättern erfolgen.
 3
 Wenn es wahrscheinlich ist, dass der Erblasser auch Schulden und Bürgschaften ausserhalb des Kantons eingegangen ist, oder Vermögen ausserhalb des Kantons besitzt, so hat die Auskündung nach Ermessen des Amtschreibers auch in ausserkantonalen Blättern zu erfolgen (§ 206 EG ZGB).
@@ -1024,10 +1023,6 @@ für das öffentliche Inventar.
 Die Vorschriften über das öffentliche Inventar sind anzuwenden auf den
 Rechnungsruf bei Anfall einer Erbschaft an das Gemeinwesen (§ 210 EG
 ZGB).
-
-19
-
-123.21
 § 105
 
 XI. Amtliche Liquidation
@@ -1040,9 +1035,14 @@ Vermächtnisnehmer auf ihr Verlangen zu treffenden vorsorglichen Massregeln (§ 
 1
 Die Durchführung der amtlichen Liquidation obliegt dem Amtschreiber.
 Er kann die Liquidation selbst vornehmen oder sie einem Notar übertragen.
-2
+
+19
+
+123.21
 Der Rechnungsruf ist nach § 206 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch zu veröffentlichen, jedoch ohne Hinweis auf die
 Folgen bei Unterlassung der Anmeldung (§ 212 EG ZGB).
+2
+
 § 107 3. Liquidationsart
 1
 Die Veräusserung von Grundstücken des Erblassers hat durch Versteigerung zu erfolgen, sofern nicht alle Erben einem Verkauf aus freier Hand
@@ -1076,10 +1076,6 @@ der Erblasser imstande ist, die Urkunde zu unterzeichnen, soll er dazu angehalte
 2
 Bei Erbverträgen gelten für den Erblasser die gleichen Vorschriften; für
 die andere Vertragspartei gilt die Regelung nach § 12 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch.
-
-20
-
-123.21
 § 112 3. Vernichtung von Testamenten
 1
 Wenn der Erblasser das Testament zum Zwecke der Vernichtung herausverlangt, ist es ihm auszuhändigen. Der Erhalt ist vom Erblasser zu bescheinigen und die Bescheinigung anstelle des entfernten Aktenprotokolls einzuheften.
@@ -1088,12 +1084,17 @@ Wenn der Erblasser das Testament zum Zwecke der Vernichtung herausverlangt, ist 
 XIII Andere Urkunden
 1. Beurkundung von Beschlüssen
 1
-Bei Beurkundung von Beschlüssen hat der Amtschreiber der Versammlung persönlich beizuwohnen und ein genaues Protokoll über die gefassten Beschlüsse zu führen.*
-2
+Bei Beurkundung von Beschlüssen hat der Amtschreiber der Versammlung
+persönlich beizuwohnen und ein genaues Protokoll über die gefassten Beschlüsse zu führen.*
+20
+
+123.21
 Dieses hat sich zu beziehen auf Ort und Zeit der Versammlung sowie auf
 das Zustandekommen jedes einzelnen Beschlusses.
 3
 Auf Verlangen der Antragsteller müssen auch gefallene Anträge ausdrücklich im Protokoll erwähnt werden. Das Protokoll ist durch den Vorsitzenden und den Protokollführer der Versammlung sowie durch den Amtschreiber zu unterzeichnen.
+2
+
 § 114
 
 2. Güterausscheidung
@@ -1129,19 +1130,19 @@ Ist eine Güterausscheidung nicht nötig, sind die Urteilsmitteilungen und
 Belege zweckmässig aufzubewahren und in angemessenen Zeitabständen
 einzubinden. Wo eine Güterausscheidung stattfindet, sind die Akten mit
 den Erbschaftsinventaren einzubinden.
-21
-
-123.21
 § 117 3. Eigentumsinventar
 1
 Ist bei einem Inventar über die Vermögenswerte eines Ehegatten eine
 Schätzung nötig, kann diese durch die Parteien selber oder in ihrem Einverständnis durch den Gemeindepräsident des Wohnsitzes vorgenommen
 werden.*
 § 118* …
-§ 119 4. Vormundschaftsinventar
+
+21
+
+123.21
+§ 119 4. Inventar im Kindes- und Erwachsenenschutz*
 1
-Die Aufnahme eines öffentlichen Inventars über das Vermögen eines Bevormundeten erfolgt auf Anordnung des Vorstehers des Oberamtes 1) durch
-den Amtschreiber.
+Die Aufnahme eines öffentlichen Inventars über das Vermögen einer bevormundeten oder verbeiständeten Person erfolgt auf Anordnung der Kindes- und Erwachsenenschutzbehörde durch den Amtschreiber.*
 § 120 5. Schenkung auf den Todesfall
 1
 Der Schenkungsvertrag auf den Todesfall ist nach den Vorschriften über
@@ -1178,19 +1179,9 @@ d)
 sämtliche Bürgen, wobei anzugeben ist, wessen Bürgschaftserklärung beurkundet wurde;
 e)
 Schuld- und Kreditsumme und Höchsthaftung;
-
-1)
-
-22
-
-Bezeichnung gemäss § 126 des Gemeindegesetzes vom 16. Februar 1992.
-
-123.21
 f)*
-
 Zustimmung des Ehegatten oder des eingetragenen Partners (§ 349
 EG ZGB).
-
 § 125 e) Registerführung
 1
 Jede Eintragung im Register der Bürgschaftserklärungen ist für sich abzuschliessen und vom Amtschreiber zu unterzeichnen.
@@ -1198,6 +1189,10 @@ Jede Eintragung im Register der Bürgschaftserklärungen ist für sich abzuschli
 Es ist nicht öffentlich und darf auch nicht zur amtlichen Feststellung der
 Verpflichtungen oder Forderungen einer Person verwendet werden (§ 350
 EG ZGB).
+
+22
+
+123.21
 § 126 f) Erhöhung und Umwandlung
 1
 Die öffentliche Beurkundung der Erhöhung des Haftungsbetrages und
@@ -1220,6 +1215,10 @@ Abschriften von Wechselprotesten im Sinne von Artikel 1040 des Schweizerischen O
 zu versehen.
 2
 Die Abschrift kann in einem Schreibmaschinen-Durchschlag bestehen.*
+§ 129bis* 9. Vorsorgeaufträge
+1
+Die Vorsorgeaufträge sind fortlaufend zu nummerieren, in periodischen
+Abständen einzubinden und in geeigneter Form aufzubewahren.
 § 130* XIV. Öffentliche Versteigerung
 1. Bewilligung
 1
@@ -1234,10 +1233,6 @@ Die freiwillige Versteigerung von Grundstücken wird durch den nach § 15
 zuständigen Amtschreiber geleitet.
 2
 Die freiwillige Versteigerung von Handelswaren oder Vieh ist vom Amtschreiber oder einem Notar vorzunehmen. Zuständig ist derjenige Amtschreiber, in dessen Bezirk sich die Gegenstände oder ihre wertvollsten Teile befinden (§ 315 EG ZGB).
-
-23
-
-123.21
 § 131* 3. Hilfspersonen
 1
 Der Steigerungsbeamte kann, soweit notwendig und im Einvernehmen
@@ -1246,7 +1241,9 @@ mit dem Steigerungshalter, Hilfspersonen beiziehen (§ 318 EG ZGB).
 1
 Der Steigerungsbeamte hat in Verbindung mit dem Steigerungshalter die
 Versteigerungsbedingungen aufzustellen.
-2
+23
+
+123.21
 Wird Mit- oder Gesamteigentum durch Verfügung des Richters zur Versteigerung gebracht und sind die Versteigerungsbedingungen nicht durch
 den Richter festgelegt, sind, wenn keine Einigung möglich ist, die Steigerungshalter an den Richter zurückzuweisen.
 3
@@ -1257,6 +1254,8 @@ Die Versteigerungsbedingungen sind vor Beginn der Versteigerung zu
 verlesen.
 5
 Bei Grundstücken sind ihre Beschreibung sowie die im Grundbuch eingetragenen Rechte und Lasten anzugeben (§ 317 EG ZGB).
+2
+
 § 133 5. Ausruf
 1
 Die Gegenstände können einzeln oder gesamthaft, nach Massgabe der
@@ -1289,13 +1288,14 @@ Beurkundung zu erstellen und vom Verkäufer und Erwerber zu unterzeichnen.
 4
 In allen Fällen hat der Steigerungsbeamte seine Unterschrift beizufügen
 (§ 322 EG ZGB).
-24
-
-123.21
 § 137 9. Einbinden der Akten
 1
 Die Steigerungsprotokolle sind in angemessenen Abständen zu einem
 Band zusammenzufassen.
+
+24
+
+123.21
 § 138* XV. Beglaubigungen und andere Feststellungen
 1. Beglaubigung von Unterschriften
 1
@@ -1338,16 +1338,14 @@ Auf diese Beschwerden finden §§ 146 ff. entsprechend Anwendung.
 Das Obergericht lässt die Geschäftsführung der Amtschreibereien jährlich
 durch den Amtschreiberei-Inspektor im Rahmen seines Pflichtenheftes prüfen. Es kann auch eigene Prüfungshandlungen vornehmen. Das Obergericht hält das Ergebnis der Prüfung im Geschäftsbericht des Obergerichtes
 fest.
-
-25
-
-123.21
 § 144 3. Beschwerde an das Obergericht
 1
 Gegen Anordnungen oder andere Amtshandlungen des Amtschreibers
 kann beim Obergericht innert 10 Tagen nach Kenntnisnahme Beschwerde
 geführt werden, sofern dem Beschwerdeführer dadurch ein Nachteil erwächst oder sofern er sich ungebührlich behandelt glaubt.
-2
+25
+
+123.21
 Wegen Rechtsverweigerung und Rechtsverzögerung kann jederzeit Beschwerde geführt werden.
 3
 Die Beschwerde ist ausgeschlossen, wenn eine Beschwerdemöglichkeit
@@ -1355,6 +1353,8 @@ aufgrund eidgenössischen Rechts vorgesehen ist oder wenn der Weg der
 gerichtlichen Klage beschritten werden muss.
 4
 Die Bestimmungen über die Gerichtsferien sind nicht anwendbar.*
+2
+
 § 145* 4. Form der Beschwerde
 1
 Die Beschwerde ist beim Obergericht schriftlich einzureichen.
@@ -1388,18 +1388,19 @@ hebt es die Anordnung des Amtschreibers ganz oder im Umfang der Gutheissung auf.
 Es kann selbst die notwendigen neuen Anordnungen erlassen oder die
 Sache an den Amtschreiber zum Erlass einer neuen Anordnung oder zur
 Vornahme einer neuen Amtshandlung zurückweisen.
-
-26
-
-123.21
 § 150 9. Folgen der Abweisung
 1
 Wird auf die Beschwerde nicht eingetreten oder erweist sich diese als
 ganz oder teilweise unbegründet, sind die Kosten des Beschwerdeverfahrens dem Beschwerdeführer ganz oder teilweise aufzuerlegen.
 2
 In besonderen Fällen, wie bei der erstmaligen Beurteilung grundsätzlicher Rechtsfragen, kann von der Auferlegung der Kosten abgesehen werden.
+26
+
+123.21
 3
+
 Der kantonale Gebührentarif findet ergänzend Anwendung.
+
 § 151* 10. Unentgeltliche Rechtspflege und Parteientschädigung
 1
 Für die unentgeltliche Rechtspflege findet § 76 des Gesetzes über den
@@ -1432,6 +1433,14 @@ Entwürfen Stellung.
 Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden alle mit
 ihr in Widerspruch stehenden Verordnungsbestimmungen aufgehoben,
 insbesondere die Verordnung vom 29. Dezember 1911 über die Geschäftsführung der Amtschreibereien.
+§ 156 2. Zeitpunkt des Inkrafttretens
+1
+Diese Verordnung tritt auf den 1. Juli 1958 in Kraft. Sie findet auch auf
+alle hängigen Verfahren Anwendung.
+Vom Bund genehmigt:
+Änderung vom 27. August 1986 am 21. November 1986;
+Änderung vom 22. Dezember 1987 am 5. Februar 1988;
+Änderung vom 26. September 1995 am 3. Januar 1996.
 
 1)
 2)
@@ -1442,18 +1451,6 @@ Bezeichnung vom 14.11.06.
 BGS 122.112.
 
 27
-
-123.21
-§ 156 2. Zeitpunkt des Inkrafttretens
-1
-Diese Verordnung tritt auf den 1. Juli 1958 in Kraft. Sie findet auch auf
-alle hängigen Verfahren Anwendung.
-Vom Bund genehmigt:
-Änderung vom 27. August 1986 am 21. November 1986;
-Änderung vom 22. Dezember 1987 am 5. Februar 1988;
-Änderung vom 26. September 1995 am 3. Januar 1996.
-
-28
 
 123.21
 * Änderungstabelle - Nach Beschluss
@@ -1511,7 +1508,6 @@ Inkrafttreten
 27.08.1986
 27.08.1986
 27.08.1986
-27.08.1986
 
 01.01.1987
 01.01.1987
@@ -1559,7 +1555,8 @@ Inkrafttreten
 01.01.1987
 01.01.1987
 01.01.1987
-01.01.1987
+
+28
 
 Element
 §7
@@ -1611,7 +1608,6 @@ Element
 § 80
 § 81
 § 82
-§ 83
 
 Änderung
 aufgehoben
@@ -1666,14 +1662,12 @@ geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-totalrevidiert
 
 -
 
-29
-
 123.21
 Beschluss
+27.08.1986
 27.08.1986
 27.08.1986
 27.08.1986
@@ -1728,9 +1722,8 @@ Beschluss
 24.02.2009
 23.01.2012
 
-30
-
 Inkrafttreten
+01.01.1987
 01.01.1987
 01.01.1987
 01.01.1987
@@ -1786,6 +1779,7 @@ Inkrafttreten
 01.05.2012
 
 Element
+§ 83
 § 84
 § 85
 § 87 Abs. 1
@@ -1843,6 +1837,7 @@ Element
 Änderung
 totalrevidiert
 totalrevidiert
+totalrevidiert
 geändert
 geändert
 eingefügt
@@ -1897,24 +1892,80 @@ geändert
 
 GS Fundstelle
 GS 2012, 3
+
+29
 
 123.21
 Beschluss
 23.01.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
+03.09.2012
 
 Inkrafttreten
 01.05.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 25 Abs. 2, b)
+§ 8 Abs. 1, g)
+§ 9 Abs. 1, f)
+§ 38bis Abs. 1
+§ 52 Abs. 1
+§ 52 Abs. 2
+§ 52 Abs. 3
+§ 99 Abs. 2
+§ 119
+
+03.09.2012
+03.09.2012
+
+01.01.2013
+01.01.2013
+
+§ 119 Abs. 1
+§ 129bis
+
+30
 
 Änderung
 geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2012, 3
-
-31
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
 
 123.21
 * Änderungstabelle - Nach Artikel
@@ -1924,7 +1975,9 @@ Element
 §7
 § 8 Abs. 1, e),
 2.
+§ 8 Abs. 1, g)
 § 9 Abs. 1, c)
+§ 9 Abs. 1, f)
 § 9 Abs. 1, f)
 § 10
 § 11
@@ -1954,6 +2007,7 @@ Element
 § 34 Abs. 3
 § 36 Abs. 1
 § 38bis
+§ 38bis Abs. 1
 § 38ter
 § 41
 § 42
@@ -1961,15 +2015,11 @@ Element
 § 48
 § 50 Abs. 2
 § 50 Abs. 6
+§ 52 Abs. 1
+§ 52 Abs. 2
 § 52 Abs. 2
 § 52 Abs. 3
-§ 54
-§ 55 Abs. 2
-§ 60
-§ 61
-§ 63
-
-32
+§ 52 Abs. 3
 
 Beschluss
 11.04.2000
@@ -1992,8 +2042,10 @@ geändert
 GS Fundstelle
 -
 
+03.09.2012
 27.08.1986
 27.08.1986
+03.09.2012
 27.08.1986
 27.08.1986
 27.08.1986
@@ -2022,6 +2074,7 @@ GS Fundstelle
 22.12.1987
 22.12.1987
 27.08.1986
+03.09.2012
 24.02.2009
 22.12.1987
 22.12.1987
@@ -2029,16 +2082,16 @@ GS Fundstelle
 27.08.1986
 27.08.1986
 27.08.1986
+03.09.2012
 27.08.1986
+03.09.2012
 27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
+03.09.2012
 
+01.01.2013
 01.01.1987
 01.01.1987
+01.01.2013
 01.01.1987
 01.01.1987
 01.01.1987
@@ -2067,6 +2120,7 @@ GS Fundstelle
 01.01.1988
 01.01.1988
 01.01.1987
+01.01.2013
 01.05.2009
 01.01.1988
 01.01.1988
@@ -2074,14 +2128,14 @@ GS Fundstelle
 01.01.1987
 01.01.1987
 01.01.1987
+01.01.2013
 01.01.1987
+01.01.2013
 01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
+01.01.2013
 
+eingefügt
+geändert
 geändert
 geändert
 totalrevidiert
@@ -2112,6 +2166,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 aufgehoben
 totalrevidiert
 totalrevidiert
@@ -2121,18 +2176,28 @@ geändert
 geändert
 geändert
 geändert
-totalrevidiert
 aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
+geändert
+aufgehoben
 
+GS 2012, 55
+GS 2012, 55
 GS 2012, 3
 GS 2012, 3
--
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+
+31
 
 123.21
 Element
+§ 54
+§ 55 Abs. 2
+§ 60
+§ 61
+§ 63
 § 64
 § 65
 § 66
@@ -2163,19 +2228,201 @@ Element
 § 97
 § 98
 § 99 Abs. 1
+§ 99 Abs. 2
 § 113 Abs. 1
 § 114 Abs. 1
 § 114 Abs. 3
 § 115 Abs. 3
 § 117 Abs. 1
 § 118
+§ 119
+
+Beschluss
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+22.12.1987
+22.12.1987
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+27.08.1986
+03.09.2012
+27.08.1986
+22.12.1987
+27.08.1986
+27.08.1986
+22.12.1987
+27.08.1986
+03.09.2012
+
+Inkrafttreten
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1988
+01.01.1988
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
+01.01.2013
+01.01.1987
+01.01.1988
+01.01.1987
+01.01.1987
+01.01.1988
+01.01.1987
+01.01.2013
+
+§ 119 Abs. 1
 § 121 Abs. 2
 § 122
 § 123 Abs. 1
 § 124 Abs. 1, f)
 § 129 Abs. 2
+§ 129bis
 § 130
 § 130bis
+
+03.09.2012
+23.10.2006
+27.08.1986
+27.08.1986
+23.10.2006
+27.08.1986
+03.09.2012
+27.08.1986
+27.08.1986
+
+01.01.2013
+01.01.2007
+01.01.1987
+01.01.1987
+01.01.2007
+01.01.1987
+01.01.2013
+01.01.1987
+01.01.1987
+
+32
+
+Änderung
+totalrevidiert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+eingefügt
+
+GS Fundstelle
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
+-
+
+123.21
+Element
 § 131
 § 132
 § 138
@@ -2187,51 +2434,9 @@ Element
 § 146
 § 151
 § 153
+§ 154
 
 Beschluss
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-22.12.1987
-22.12.1987
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
-22.12.1987
-27.08.1986
-27.08.1986
-22.12.1987
-27.08.1986
-23.10.2006
-27.08.1986
-27.08.1986
-23.10.2006
-27.08.1986
-27.08.1986
-27.08.1986
 27.08.1986
 27.08.1986
 27.08.1986
@@ -2243,51 +2448,9 @@ Beschluss
 27.08.1986
 27.08.1986
 14.11.2006
+09.11.1999
 
 Inkrafttreten
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1988
-01.01.1988
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-01.01.1988
-01.01.1987
-01.01.1987
-01.01.1988
-01.01.1987
-01.01.2007
-01.01.1987
-01.01.1987
-01.01.2007
-01.01.1987
-01.01.1987
-01.01.1987
 01.01.1987
 01.01.1987
 01.01.1987
@@ -2299,58 +2462,17 @@ Inkrafttreten
 01.01.1987
 01.01.1987
 01.01.2007
+01.02.2000
 
 Änderung
 totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-totalrevidiert
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-geändert
 geändert
 totalrevidiert
 eingefügt
 totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-eingefügt
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -2360,21 +2482,3 @@ GS Fundstelle
 -
 
 33
-
-123.21
-Element
-§ 154
-
-34
-
-Beschluss
-09.11.1999
-
-Inkrafttreten
-01.02.2000
-
-Änderung
-totalrevidiert
-
-GS Fundstelle
--
