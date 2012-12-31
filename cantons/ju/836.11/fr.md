@@ -3,207 +3,127 @@ jurisdiction: "JU"
 number: "836.11"
 title: "Ordonnance fixant les modalités de la surcompensation entre les caisses de compensation pour allocations familiales"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/47794/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8997"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-836.11
+Ordonnance fixant les modalités de la surcompensation entre les caisses de compensation pour allocations familiales
 
-Ordonnance
-fixant les modalités de la surcompensation entre les caisses
-de compensation pour allocations familiales
 du 25 novembre 2008
+
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 17, alinéa 4, de la loi du 25 juin 2008 portant introduction à la loi
-fédérale sur les allocations familiales (LiLAFam)1) (ci-après : "la loi"),
+
+vu l'article 17, alinéa 4, de la loi du 25 juin 2008 portant introduction à la loi fédérale sur les allocations familiales (LiLAFam)[^1] (ci-après : "la loi"),
+
 arrête :
 
-But
+###### Article premier But
 
-Article premier Il est institué un fonds de surcompensation (ci-après : "le
-fonds") destiné à octroyer des subsides aux caisses de compensation pour
-allocations familiales (ci-après : "les caisses") dont la structure de financement
-est défavorable. Ces subsides sont financés par des contributions prélevées
-auprès des caisses dont la structure de financement est favorable.
+Il est institué un fonds de surcompensation (ci-après : "le fonds") destiné à octroyer des subsides aux caisses de compensation pour allocations familiales (ci-après : "les caisses") dont la structure de financement est défavorable. Ces subsides sont financés par des contributions prélevées auprès des caisses dont la structure de financement est favorable.
 
-Champ
-d'application
+###### Art. 2 Champ d'application
 
-Art. 2 La surcompensation s’applique obligatoirement à toutes les caisses
-habilitées à exercer une activité dans le Canton.
+La surcompensation s’applique obligatoirement à toutes les caisses habilitées à exercer une activité dans le Canton.
 
-Terminologie
+###### Art. 3 Terminologie
 
-Art. 3 Les termes utilisés dans la présente ordonnance pour désigner des
-personnes s’appliquent indifféremment aux femmes et aux hommes.
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Objet
+###### Art. 4[^2] Objet
 
-Art. 4 La surcompensation concerne l’ensemble des allocations familiales
-mentionnées à l'article 3 de la loi et versées par les caisses en faveur des
-salariés.
+La surcompensation concerne l’ensemble des allocations familiales mentionnées à l'article 3 de la loi et versées par les caisses en faveur des salariés et des personnes exerçant une activité lucrative indépendante.
 
-Principes de la
-surcompensation
+###### Art. 5 Principes de la surcompensation
 
-Art. 5 1 Le taux de cotisation moyen de l’année considérée correspond à la
-proportion en pour cent entre les totaux annuels des allocations familiales
-versées par toutes les caisses et des revenus soumis à cotisations dans
-l’AVS par tous les assujettis du Canton affiliés à ces caisses.
-2
+<sup>1</sup> Le taux de cotisation moyen de l’année considérée correspond à la proportion en pour cent entre les totaux annuels des allocations familiales versées par toutes les caisses et des revenus soumis à cotisations dans l’AVS par tous les assujettis du Canton affiliés à ces caisses.
 
-Pour chaque caisse, un montant théorique des prestations à verser est défini
-en appliquant le taux de cotisation moyen au total annuel des revenus soumis
-à cotisations dans l’AVS par tous les assujettis du Canton affiliés à cette
-caisse.
+<sup>2</sup> Pour chaque caisse, un montant théorique des prestations à verser est défini en appliquant le taux de cotisation moyen au total annuel des revenus soumis à cotisations dans l’AVS par tous les assujettis du Canton affiliés à cette caisse.
 
-1
+<sup>3</sup> Si le montant théorique des prestations applicable à une caisse est inférieur au montant des prestations effectivement versées, celle-ci perçoit la différence du fonds (subside). Dans le cas contraire, elle doit verser la différence au fonds (contribution).
 
-836.11
+###### Art. 6 Participation aux frais d'administration
 
-3
+<sup>1</sup> Chaque caisse doit s’acquitter d'une participation aux frais d’administration correspondant à 0,01 pour cent du montant théorique des prestations à verser qui lui est applicable.
 
-Si le montant théorique des prestations applicable à une caisse est inférieur
-au montant des prestations effectivement versées, celle-ci perçoit la
-différence du fonds (subside). Dans le cas contraire, elle doit verser la
-différence au fonds (contribution).
+<sup>2</sup> Cette participation, arrondie au franc près, est destinée à couvrir les frais d'administration engendrés par la gestion du fonds.
 
-Participation aux
-frais d'administration
+###### Art. 7 Données nécessaires
 
-Art. 6 1 Chaque caisse doit s’acquitter d'une participation aux frais
-d’administration correspondant à 0,01 pour cent du montant théorique des
-prestations à verser qui lui est applicable.
-2
+<sup>1</sup> Les caisses doivent fournir annuellement à l'organe chargé de la gestion du fonds (ci-après : "l'organe de gestion"), jusqu’au 31 juillet de l’année suivante, les données de l’année considérée, attestées par leur bureau de révision, nécessaires au calcul de la surcompensation, soit :
 
-Cette participation, arrondie au franc près, est destinée à couvrir les frais
-d'administration engendrés par la gestion du fonds.
+a)[^2] le total annuel des allocations familiales versées en faveur des salariés et des personnes exerçant une activité lucrative indépendante selon l'article 3 de la loi;
 
-Données
-nécessaires
+- b) le total annuel des revenus soumis à cotisations dans l’AVS de leurs affiliés du Canton.
 
-Art. 7 1 Les caisses doivent fournir annuellement à l'organe chargé de la
-gestion du fonds (ci-après : "l'organe de gestion"), jusqu’au 31 juillet de
-l’année suivante, les données de l’année considérée, attestées par leur
-bureau de révision, nécessaires au calcul de la surcompensation, soit :
-a) le total annuel des allocations familiales versées en faveur des salariés
-selon l'article 3 de la loi;
-b) le total annuel des revenus soumis à cotisations dans l’AVS de leurs
-affiliés du Canton.
-2
+<sup>2</sup> L'organe de gestion peut réclamer au besoin des attestations supplémentaires prouvant l’exactitude des données ou exiger des contrôles supplémentaires aux frais des caisses.
 
-L'organe de gestion peut réclamer au besoin des attestations
-supplémentaires prouvant l’exactitude des données ou exiger des contrôles
-supplémentaires aux frais des caisses.
+###### Art. 8 Encaissement des contributions
 
-Encaissement
-des contributions
+<sup>1</sup> Les caisses sont tenues de verser au fonds leur contribution, augmentée de leur participation aux frais d’administration, dans le délai d’un mois suivant la remise du tableau récapitulatif par l'organe de gestion.
 
-Art. 8 1 Les caisses sont tenues de verser au fonds leur contribution,
-augmentée de leur participation aux frais d’administration, dans le délai d’un
-mois suivant la remise du tableau récapitulatif par l'organe de gestion.
-2
+<sup>2</sup> En cas de retard, les caisses devront s’acquitter, en sus, de frais de sommation et d’intérêts moratoires calculés selon les barèmes définis dans l’AVS.
 
-En cas de retard, les caisses devront s’acquitter, en sus, de frais de
-sommation et d’intérêts moratoires calculés selon les barèmes définis dans
-l’AVS.
+###### Art. 9 Versement des subsides
 
-Versement des
-subsides
+L'organe de gestion est tenu de verser, par l'entremise du fonds, les subsides, diminués des participations aux frais d’administration, dans le mois qui suit l'échéance du délai fixé pour le versement des contributions.
 
-Art. 9 L'organe de gestion est tenu de verser, par l'entremise du fonds, les
-subsides, diminués des participations aux frais d’administration, dans le mois
-qui suit l'échéance du délai fixé pour le versement des contributions.
+###### Art. 10 Organe de gestion
 
-Organe de
-gestion
+<sup>1</sup> La Caisse de compensation du canton du Jura est l'organe chargé de la gestion du fonds.
 
-Art. 10 1 La Caisse de compensation du canton du Jura est l'organe chargé
-de la gestion du fonds.
+<sup>2</sup> Elle doit notamment :
 
-2
+- a) récolter et contrôler les données;
+- b) calculer les montants faisant l’objet de la surcompensation et établir un tableau récapitulatif;
+- c) statuer en cas de contestation;
+- d) encaisser les contributions et verser les subsides;
+- e) avancer les montants nécessaires pour verser les subsides lorsque les caisses ne s’acquittent pas de leurs contributions et de leurs participations aux frais d’administration dans le délai fixé;
+- f) tenir la comptabilité;
+- g) établir le rapport de gestion annuel.
 
-836.11
+###### Art. 11 Frais de gestion
 
-2
+<sup>1</sup> L'organe de gestion prélève sur le fonds, à titre forfaitaire, les participations aux frais d’administration facturées aux caisses.
 
-Elle doit notamment :
+<sup>2</sup> Il prélève également sur le fonds les frais de sommation et les intérêts moratoires facturés, ainsi que les intérêts créditeurs du compte ouvert en faveur du fonds, diminués des frais y relatifs.
 
-a) récolter et contrôler les données;
-b) calculer les montants faisant l’objet de la surcompensation et établir un
-tableau récapitulatif;
-c) statuer en cas de contestation;
-d) encaisser les contributions et verser les subsides;
-e) avancer les montants nécessaires pour verser les subsides lorsque les
-caisses ne s’acquittent pas de leurs contributions et de leurs participations
-aux frais d’administration dans le délai fixé;
-f) tenir la comptabilité;
-g) établir le rapport de gestion annuel.
-Frais de gestion
+###### Art. 12 Organe de surveillance
 
-Art. 11 1 L'organe de gestion prélève sur le fonds, à titre forfaitaire, les
-participations aux frais d’administration facturées aux caisses.
-2
+<sup>1</sup> La commission consultative en matière d’allocations familiales exerce la surveillance du bon fonctionnement de la surcompensation.
 
-Il prélève également sur le fonds les frais de sommation et les intérêts
-moratoires facturés, ainsi que les intérêts créditeurs du compte ouvert en
-faveur du fonds, diminués des frais y relatifs.
-Organe de
-surveillance
+<sup>2</sup> Elle doit notamment :
 
-Art. 12 1 La commission consultative en matière d’allocations familiales
-exerce la surveillance du bon fonctionnement de la surcompensation.
-2
+- a) veiller à l’application correcte de la présente ordonnance;
+- b) proposer au Gouvernement d’éventuelles adaptations des modalités de la surcompensation, afin d’en améliorer le fonctionnement;
+- c) approuver le rapport annuel et les comptes;
+- d) donner décharge à l'organe de gestion pour son activité.
 
-Elle doit notamment :
+###### Art. 13 Bureau de révision
 
-a) veiller à l’application correcte de la présente ordonnance;
-b) proposer au Gouvernement d’éventuelles adaptations des modalités de la
-surcompensation, afin d’en améliorer le fonctionnement;
-c) approuver le rapport annuel et les comptes;
-d) donner décharge à l'organe de gestion pour son activité.
-Bureau de
-révision
+Le bureau de révision de l'organe de gestion procède au contrôle de la gestion du fonds et adresse son rapport à la Commission consultative en matière d’allocations familiales.
 
-Art. 13 Le bureau de révision de l'organe de gestion procède au contrôle de
-la gestion du fonds et adresse son rapport à la Commission consultative en
-matière d’allocations familiales.
+###### Art. 14 Voies de droit
 
-Voies de droit
+Les décisions de l'organe de gestion, en particulier celles relatives au tableau récapitulatif, sont sujettes à opposition et à recours conformément au Code de procédure administrative[^3].
 
-Art. 14 Les décisions de l'organe de gestion, en particulier celles relatives au
-tableau récapitulatif, sont sujettes à opposition et à recours conformément au
-Code de procédure administrative2).
+###### Art. 15 Abrogations
 
-Abrogations
+Sont abrogés :
 
-Art. 15 Sont abrogés :
-l’ordonnance du 6 juin 1989 portant exécution de la loi du 20 avril 1989 sur
-les allocations familiales;
+-  l’ordonnance du 6 juin 1989 portant exécution de la loi du 20 avril 1989 sur les allocations familiales;
+-  l’arrêté du 19 septembre 2006 fixant le taux de perception des cotisations de la Caisse cantonale d’allocations familiales;
+-  l’arrêté du 26 septembre 2006 adaptant le montant des allocations familiales.
 
-3
+###### Art. 16 Entrée en vigueur
 
-836.11
-l’arrêté du 19 septembre 2006 fixant le taux de perception des cotisations de
-la Caisse cantonale d’allocations familiales;
-l’arrêté du 26 septembre 2006 adaptant le montant des allocations familiales.
-Entrée en
-vigueur
+La présente ordonnance entre en vigueur le 1er janvier 2009.
 
-Art. 16 La présente ordonnance entre en vigueur le 1er janvier 2009.
 Delémont, le 25 novembre 2008
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-La présidente : Elisabeth Baume-Schneider
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA La présidente : Elisabeth Baume-Schneider Le chancelier : Sigismond Jacquod
 
-1)
-2)
-
-RSJU 836.1
-RSJU 175.1
-
-4
+[^1]: RSJU 836.1
+[^2]: Nouvelle teneur selon le ch. I de l'ordonnance du 13 novembre 2012, en vigueur depuis le 1er janvier 2013
+[^3]: RSJU 175.1
