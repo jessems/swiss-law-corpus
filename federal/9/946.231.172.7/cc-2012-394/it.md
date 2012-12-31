@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2012-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20121221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20121221-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 1° gennaio 2013)
+dell’8 giugno 2012 (Stato 27 ottobre 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -90,23 +90,13 @@ relativi accessori e pezzi di ricambio.
 
 Siria o per un uso in Siria, dei beni di cui all’allegato 1, che possono essere utilizzati
 per la repressione interna.
-2bis Sono vietati l’acquisto, l’acquisizione, l’importazione e il transito di materiale
-d’armamento d’ogni genere proveniente dalla o originario della Siria, compresi armi
-e munizioni, veicoli ed equipaggiamento militari, attrezzature paramilitari, nonché i
-relativi accessori e pezzi di ricambio.2
 3 Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i
 
-servizi di mediazione, la consulenza tecnica, la concessione di mezzi finanziari, nonché la messa a disposizione e l’intermediazione assicurativa e riassicurativa in relazione con l’acquisto, la vendita, l’acquisizione, la fornitura, l’importazione, l’esportazione, il transito, la fabbricazione o l’impiego di beni di cui ai capoversi 1–2bis.3
+servizi di mediazione e la consulenza tecnica, nonché la concessione di mezzi finanziari in relazione con la vendita, la fornitura, l’esportazione, il transito, la fabbricazione o l’impiego di beni di cui ai capoversi 1 e 2.
 4 La Segreteria di Stato dell’economia (SECO) può, d’intesa con i competenti uffici
 
 del Dipartimento federale degli affari esteri (DFAE) autorizzare deroghe ai divieti di
 cui ai capoversi da 1–3 per:
-
-2
-3
-
-2
-
 a.
 
 beni e servizi destinati esclusivamente al sostegno della Forza di disimpegno
@@ -121,20 +111,20 @@ c.
 
 armi da caccia e per il tiro sportivo, nonché i relativi accessori, munizioni e
 pezzi di ricambio.
-Introdotto dal n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
-Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
-(RU 2013 55).
-
-Provvedimenti nei confronti della Siria
-
-946.231.172.7
 
 5 L’esportazione temporanea di indumenti di protezione, inclusi i giubbotti antipro-
 
 iettile e i caschi, destinati a un uso individuale da parte del personale delle Nazioni
 Unite, dell’Unione europea o della Confederazione, dei rappresentanti dei media e
-del personale umanitario è esclusa dai divieti di cui ai capoversi 1, 2 e 3.4
+del personale umanitario è esclusa dai divieti di cui ai capoversi 1–3.
+
+2
+
+Provvedimenti nei confronti della Siria
+
 Art. 3
+
+946.231.172.7
 
 Divieti concernenti il petrolio e i prodotti petroliferi
 
@@ -187,10 +177,12 @@ Divieti concernenti la produzione di energia elettrica
 
 finanziaria a qualsiasi persona, entità o organismo siriani che partecipa alla
 costruzione di nuove centrali per la produzione di energia elettrica.
-4
+2 È vietato acquisire o aumentare partecipazioni a imprese siriane attive nella costru-
 
-Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
-(RU 2013 55).
+zione di nuove centrali per la produzione di energia elettrica in Siria e costituire joint
+venture con esse.
+3 Sono vietati l’acquisto, la fornitura, l’esportazione e il transito di attrezzature e
+tecnologia utilizzate, di cui all’allegato 4, per la costruzione o l’installazione di nuove centrali di produzione di energia elettrica in Siria.
 
 3
 
@@ -198,16 +190,11 @@ Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic.
 
 Commercio con l'estero
 
-2 È vietato acquisire o aumentare partecipazioni a imprese siriane attive nella costru-
+4È
 
-zione di nuove centrali per la produzione di energia elettrica in Siria e costituire joint
-venture con esse.
-3 Sono vietati l’acquisto, la fornitura, l’esportazione e il transito di attrezzature e
-tecnologia utilizzate, di cui all’allegato 4, per la costruzione o l’installazione di nuove centrali di produzione di energia elettrica in Siria.
-4 È vietato fornire aiuti tecnici e finanziari, nonché mettere a disposizione assicura-
+vietato fornire aiuti tecnici e finanziari concernenti la vendita, la fornitura,
+l’esportazione e il transito di attrezzature e tecnologia di cui all’allegato 4.
 
-zioni e riassicurazioni in relazione con la vendita, la fornitura, l’esportazione e il
-transito di attrezzature e tecnologia di cui all’allegato 4.5
 5 Per rispettare i contratti esistenti la SECO, d’intesa con gli uffici competenti del
 
 DFAE, può autorizzare deroghe ai divieti di cui ai capoversi 3 e 4.
@@ -243,25 +230,16 @@ Art. 8
 Divieti concernenti metalli preziosi e diamanti
 
 È vietato:
-a.
-
-5
 
 4
 
+a.
+
 vendere, fornire, trasferire o esportare, direttamente o indirettamente, metalli
 preziosi e diamanti di cui all’allegato 6 al governo della Siria, ai suoi enti,
-imprese e agenzie pubbliche, alla Banca centrale della Siria e a qualsiasi per-
-
-Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
-(RU 2013 55).
-
-Provvedimenti nei confronti della Siria
-
-946.231.172.7
-
-sona, entità o organismo che agisca per loro conto o sotto la loro direzione,
+imprese e agenzie pubbliche, alla Banca centrale della Siria e a qualsiasi persona, entità o organismo che agisca per loro conto o sotto la loro direzione,
 ovvero a qualsiasi entità o organismo da essi posseduti o controllati;
+
 b.
 
 acquistare, importare o trasportare, direttamente o indirettamente, metalli
@@ -273,7 +251,11 @@ c.
 
 mettere a disposizione servizi di intermediazione o mezzi finanziari alle attività di cui alle lettere a e b.
 
+Provvedimenti nei confronti della Siria
+
 Art. 9
+
+946.231.172.7
 
 Divieti concernenti la fornitura di beni di lusso
 
@@ -309,28 +291,11 @@ rispettare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitra
 
 d.
 
-tutelare interessi svizzeri;
-
-e.6
-
-sostenere finanziariamente i cittadini siriani non menzionati nell’allegato 7
-che, in Svizzera:
-1. seguono una formazione generale o professionale, oppure
-2. effettuano attività di ricerca universitaria.
+tutelare interessi svizzeri.
 
 4 La SECO, eccezionalmente, può autorizzare la liberazione di risorse economiche e
 
 averi bloccati della Banca centrale della Siria o risorse economiche e averi bloccati
-6
-
-Introdotta dal n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
-
-5
-
-946.231.172.7
-
-Commercio con l'estero
-
 da essa detenuti nonché la messa a disposizione di averi e risorse economiche alla
 Banca centrale della Siria per:
 a.
@@ -355,7 +320,13 @@ Divieti concernenti la Banca Europea d’Investimento
 
 Sono vietati i pagamenti della Banca Europea d’Investimento relativi a contratti di
 mutuo esistenti con lo Stato siriano o un’autorità dello Stato siriano.
+
+5
+
+946.231.172.7
 Art. 12
+
+Commercio con l'estero
 
 Divieti concernenti le obbligazioni pubbliche o garantite
 dalle autorità pubbliche
@@ -396,8 +367,6 @@ Relazioni bancarie vietate con la Siria
 
 1 Alle banche è fatto divieto di:
 
-6
-
 a.
 
 aprire un conto presso una banca siriana;
@@ -410,11 +379,7 @@ c.
 
 aprire una rappresentanza, una succursale o una filiale in Siria;
 
-Provvedimenti nei confronti della Siria
-
 d.
-
-946.231.172.7
 
 costituire una joint venture con una banca siriana.
 
@@ -447,6 +412,12 @@ la direzione di una persona giuridica o di un’organizzazione di cui alla lette
 2 Il capoverso 1 non si applica alle assicurazioni obbligatorie e alle assicurazioni di
 
 responsabilità civile per le persone o le organizzazioni siriane in Svizzera e alla
+6
+
+946.231.172.7
+
+Provvedimenti nei confronti della Siria
+
 messa a disposizione di assicurazioni per le rappresentanze diplomatiche o consolari
 siriane in Svizzera.
 3 Il capoverso 1 lettera b non si applica alle assicurazioni di privati e alle rispettive
@@ -458,15 +429,14 @@ proprietari di navi, aeromobili o veicoli noleggiati da una persona o da un’or
 della presente ordinanza possono essere rispettati.
 
 Sezione 4: Ulteriori restrizioni
-Art. 157
+Art. 15
 
-Divieti concernenti il traffico aereo
+Divieti concernenti i voli merci
 
-1 Gli aeroporti svizzeri sono chiusi a tutti i voli effettuati dalla Syrian Arab Airlines.
-2 Gli aeroporti sono inoltre chiusi a tutti i voli merci effettuati da imprese di trasporti
+1 Gli aeroporti svizzeri sono chiusi a tutti i voli merci effettuati da imprese di tra-
 
-siriane, ad eccezione dei voli misti passeggeri-merci.
-3 Sono permessi i voli a scopi umanitari.
+sporti siriane, ad eccezione dei voli misti passeggeri-merci.
+2 Sono permessi i voli merci a scopi umanitari.
 
 Art. 16
 
@@ -474,17 +444,7 @@ Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti di persone od organizzazioni siriane se vi è correlazione
 tra queste e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita o pregiudicata da misure previste dalla presente ordinanza.
-7
-
-Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
-(RU 2013 55).
-
-7
-
-946.231.172.7
 Art. 17
-
-Commercio con l'estero
 
 Divieto d’entrata e di transito
 
@@ -513,10 +473,16 @@ Controllo ed esecuzione
 1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 2–14
 
 e 16.
-L’Ufficio federale dell’aviazione civile sorveglia l’esecuzione delle misure di cui
-all’articolo 15.8
+2 L’Ufficio federale dell’aviazione civile
 
-2
+sorveglia il rispetto delle misure concer-
+
+nenti i voli merci di cui all’articolo 15.
+7
+
+946.231.172.7
+
+Commercio con l'estero
 
 3 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 17.
 4 Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
@@ -543,23 +509,13 @@ Disposizioni penali
 3 Le infrazioni di cui ai capoversi 1 e 2 sono perseguite e giudicate dalla SECO; essa
 
 può ordinare sequestri o confische.
-8
-
-8
-
-Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
-(RU 2013 55).
-
-Provvedimenti nei confronti della Siria
-
-946.231.172.7
 
 Sezione 6: Disposizioni finali
 Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 18 maggio 20119 che istituisce provvedimenti nei confronti della
+L’ordinanza del 18 maggio 20112 che istituisce provvedimenti nei confronti della
 Siria è abrogata.
 Art. 22
 
@@ -567,16 +523,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 9 giugno 2012.
 
-9
+2
+
+8
 
 [RU 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
 
-9
+Provvedimenti nei confronti della Siria
 
 946.231.172.7
-
-Commercio con l'estero
-
 Allegato 1
 (art. 2 cpv. 2)
 
@@ -584,8 +539,8 @@ Beni che possono essere utilizzati per la repressione interna
 1
 
 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del
-25 febbraio 199810 sul materiale bellico (OMB) e nell’allegato 3
-dell’ordinanza del 25 giugno 199711 sul controllo dei beni a duplice impiego
+25 febbraio 19983 sul materiale bellico (OMB) e nell’allegato 3
+dell’ordinanza del 25 giugno 19974 sul controllo dei beni a duplice impiego
 (OBDI).
 
 2
@@ -628,19 +583,19 @@ d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
 
-10
-11
+3
+4
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
 www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
 Prodotti industriali > Leggi ed elenchi dei beni).
 
-10
-
-Provvedimenti nei confronti della Siria
+9
 
 946.231.172.7
+
+Commercio con l'estero
 
 4
 
@@ -711,11 +666,11 @@ presentano modifiche atte a causare dolore o sofferenze fisiche;
 Dispositivi portatili per la somministrazione di scariche elettriche tra cui
 manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e storditori elettrici (taser) con tensione a vuoto superiore a 10 000 V, non menzionati al numero 1 dell’allegato 5 OBDI.
 
-11
+10
+
+Provvedimenti nei confronti della Siria
 
 946.231.172.7
-
-Commercio con l'estero
 
 Sono esclusi i dispositivi individuali per la somministrazione di scariche
 elettriche che l’utente porta con sé per autodifesa.
@@ -740,11 +695,12 @@ presente elenco.
 Tecnologia specifica destinata allo sviluppo, alla fabbricazione e all’utilizzo
 degli articoli di cui al presente elenco.
 
-12
-
-Provvedimenti nei confronti della Siria
+11
 
 946.231.172.7
+
+Commercio con l'estero
+
 Allegato 2
 (art. 3 cpv. 1)
 
@@ -786,12 +742,11 @@ rocce asfaltiche;
 Miscele bituminose a base di asfalto o di bitume naturali, di bitume di petrolio, di catrame minerale o di pece di catrame minerale
 (ad esempio: mastici bituminosi, «cut-backs»).
 
-13
+12
+
+Provvedimenti nei confronti della Siria
 
 946.231.172.7
-
-Commercio con l'estero
-
 Allegato 3
 (art. 4 cpv. 1)
 
@@ -827,11 +782,11 @@ adattati per acquisire dati ai fini della prospezione del petrolio e del gas, e 
 2. Sensori appositamente progettati per le operazioni downhole nei pozzi di petrolio
 e di gas, compresi sensori usati per le misurazioni durante la perforazione e attrezzature associate, appositamente progettate per acquisire e conservare i dati rilevati da
 tali sensori.
-14
-
-Provvedimenti nei confronti della Siria
+13
 
 946.231.172.7
+
+Commercio con l'estero
 
 3. Attrezzature per la perforazione progettate per formazioni rocciose, specificamente ai fini della prospezione o della produzione di petrolio, gas naturale ed altri
 idrocarburi di origine naturale.
@@ -874,11 +829,11 @@ dell’American Petroleum Institute e/o alla specifica 13268 dell’Organizzazio
 internazionale per la standardizzazione (ISO) relative ai sistemi di controllo della
 produzione sottomarina.
 
-15
+14
+
+Provvedimenti nei confronti della Siria
 
 946.231.172.7
-
-Commercio con l'estero
 
 11. Pompe, solitamente ad alta capacità e/o ad alta pressione (superiore a 0,3 m3
 /min e/o 40 bar), appositamente progettate per pompare fanghi di perforazione e/o
@@ -915,11 +870,11 @@ determinare il potenziale prospettico per il petrolio o il gas naturale.
 valutare le caratteristiche fisiche e il comportamento dei reservoir di petrolio o di
 gas.
 3. «Software» appositamente progettato per l’«utilizzazione» di impianti di produzione e trattamento del petrolio o loro specifiche sotto-unità.
-16
-
-Provvedimenti nei confronti della Siria
+15
 
 946.231.172.7
+
+Commercio con l'estero
 
 1. E. Tecnologia
 1. «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» e l’«utilizzazione»
@@ -963,11 +918,11 @@ tal fine.
 9. Impianti di idrotrattamento appositamente progettati per la desolforazione di
 benzina, tagli di gasolio e kerosene e componenti appositamente progettati a tal fine.
 
-17
+16
+
+Provvedimenti nei confronti della Siria
 
 946.231.172.7
-
-Commercio con l'estero
 
 10. Impianti di reforming catalitico appositamente progettati per la conversione di
 benzina desolforata in benzina ad elevato numero di ottano, e componenti appositamente progettati a tal fine.
@@ -1013,11 +968,11 @@ serbatoi a tetto galleggiante.
 benzina ad elevato numero di ottano a partire da idrocarburi leggeri, e componenti
 appositamente progettati a tal fine.
 
-18
-
-Provvedimenti nei confronti della Siria
+17
 
 946.231.172.7
+
+Commercio con l'estero
 
 2. B. Attrezzature per test ed ispezioni
 1. Attrezzature appositamente progettate per testare ed analizzare le qualità (proprietà) del petrolio greggio e dei combustibili.
@@ -1063,11 +1018,11 @@ l’«utilizzazione» di impianti di raffinazione del petrolio (e loro sotto-uni
 2. «Tecnologia» di liquefazione del gas naturale, compresa la «tecnologia» necessaria per lo «sviluppo», la «produzione» o l’«utilizzazione» di impianti di GNL.
 3. «Tecnologia» di trasporto del gas naturale liquefatto.
 
-19
+18
+
+Provvedimenti nei confronti della Siria
 
 946.231.172.7
-
-Commercio con l'estero
 
 4. «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o l’«utilizzazione» di navi appositamente progettate per il trasporto marittimo di gas naturale
 liquefatto.
@@ -1077,11 +1032,12 @@ liquefatto.
 6.2. Tecnologia di reforming catalitico e di isomerizzazione;
 6.3. Tecnologia di cracking catalitico e termico.
 
-20
-
-Provvedimenti nei confronti della Siria
+19
 
 946.231.172.7
+
+Commercio con l'estero
+
 Allegato 4
 (art. 5 cpv. 3–4)
 
@@ -1104,12 +1060,11 @@ ex 8501
 Tutti i motori e i generatori elettrici di potenza superiore a 3 MW
 o 5 000 kVA
 
-21
+20
+
+Provvedimenti nei confronti della Siria
 
 946.231.172.7
-
-Commercio con l'estero
-
 Allegato 5
 (art. 6 cpv. 1)
 
@@ -1134,9 +1089,6 @@ software che sono di pubblico dominio.
 Per «apparecchiature, tecnologie e software» impiegati a scopo di sorveglianza si
 intende quanto segue:
 A. Elenco delle apparecchiature
-
-22
-
 –
 
 apparecchiature per l’ispezione approfondita di pacchetti;
@@ -1162,42 +1114,46 @@ apparecchiature per la propagazione a distanza di virus informatici;
 
 apparecchiature per riconoscimento/trattamento vocale;
 
-Provvedimenti nei confronti della Siria
+21
 
+946.231.172.7
+
+5
+
+6
+
+7
+
+8
+9
+10
+11
 12
-
 13
-
 14
-
 15
 16
 17
 18
-19
-20
-21
+
 22
-23
-24
-25
 
-946.231.172.7
+Commercio con l'estero
 
 –
 
-apparecchiature per intercettazione e controllo IMSI12, MSISDN13, IMEI14
-und TMSI15;
+apparecchiature per intercettazione e controllo IMSI5, MSISDN6, IMEI7 und
+TMSI8;
 
 –
 
-apparecchiature per intercettazione e controllo tattici SMS16/GSM17/
-GPS18/GPRS19/UMTS20/ CDMA21/PSTN22;
+apparecchiature per intercettazione e controllo tattici SMS9/GSM10/
+GPS11/GPRS12/UMTS13/ CDMA14/PSTN15;
 
 –
 
-apparecchiature per intercettazione e controllo di informazioni DHCP23/
-SMTP24 und GTP25;
+apparecchiature per intercettazione e controllo di informazioni DHCP16/
+SMTP17 und GTP18;
 
 –
 
@@ -1252,11 +1208,9 @@ DHCP è la sigla di «Dinamyc Host Configuration Protocol» (protocollo di confi
 SMTP è la sigla di «Simple Mail Transfer Protocol» (protocollo semplice per il trasferimento di posta).
 GTP è la sigla di «GPRS Tunneling Protocol» (protocollo di tunneling per il GPRS).
 
-23
+Provvedimenti nei confronti della Siria
 
 946.231.172.7
-
-Commercio con l'estero
 
 B. «Software» per lo «sviluppo», la «produzione» o l’«utilizzazione» delle
 apparecchiature specificate sopra in A.
@@ -1270,11 +1224,12 @@ Ai fini del presente allegato, per «controllo» si intende l’acquisizione, l�
 la decodificazione, la registrazione, il trattamento, l’analisi e l’archiviazione del
 contenuto di una chiamata o dei dati della rete.
 
-24
-
-Provvedimenti nei confronti della Siria
+23
 
 946.231.172.7
+
+Commercio con l'estero
+
 Allegato 6
 (art. 8)
 
@@ -1318,13 +1273,13 @@ ricoperti di metalli preziosi; altri cascami ed avanzi contenenti
 metalli preziosi o composti di metalli preziosi dei tipi utilizzati
 principalmente per il recupero dei metalli preziosi.
 
-25
+24
 
 946.231.172.7
 
-Commercio con l'estero
+Provvedimenti nei confronti della Siria
 
-Allegato 726
+Allegato 719
 (art. 10 cpv. 1, 17 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano i
@@ -1371,9 +1326,7 @@ Hafiz Makhluf
 (alias Hafez
 Makhlouf)
 
-26
-
-26
+19
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -1426,9 +1379,11 @@ Aggiornato dai n. I delle O del DFE del 16 lug. 2012 (RU 2012 4061), del 13 ago.
 (RU 2012 4375), del 30 ago. 2012 (RU 2012 4615) e del 25 ott. 2012, in vigore dal
 27 ott. 2012 (RU 2012 5841).
 
+25
+
 946.231.172.7
 
-Provvedimenti nei confronti della Siria
+Commercio con l'estero
 
 Nome (ed eventuali
 pseudonimi)
@@ -1521,6 +1476,8 @@ Faruq Al Shar
 
 Nato il 10.12.1938
 
+26
+
 Capo della sicurezza politica a
 Banyas, coinvolto nella
 repressione dei manifestanti a
@@ -1564,11 +1521,9 @@ Vicepresidente della Siria;
 coinvolto nella repressione della
 popolazione civile.
 
-27
-
 946.231.172.7
 
-Commercio con l'estero
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
@@ -1640,8 +1595,6 @@ Mohammad Ali;
 alias JafariNajafabadi,
 Mohammad Ali)
 
-28
-
 Uomo d’affari siriano e agente
 locale di varie società straniere; fa
 parte della cerchia di persone
@@ -1693,12 +1646,14 @@ di attrezzature e sostegno per
 aiutare la repressione delle proteste
 in Siria da parte del regime siriano.
 
-946.231.172.7
+27
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome (ed eventuali
 pseudonimi)
+
+Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -1762,6 +1717,8 @@ Nato nel 1939 a Tartus
 
 Hayel Al-Assad
 
+28
+
 Funzione o motivi
 
 Maggiore generale; comandante
@@ -1815,9 +1772,9 @@ dell’unità di polizia militare della
 quarta divisione dell’esercito,
 coinvolta nella repressione.
 
-29
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
@@ -1852,10 +1809,6 @@ Bukhaytan
 43.
 
 Ali Douba
-
-30
-
-Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -1912,9 +1865,9 @@ Hama nel 1980, è stato richiamato
 a Damasco come consigliere
 speciale del presidente Bashar AlAssad.
 
-946.231.172.7
+29
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome (ed eventuali
 pseudonimi)
@@ -1953,6 +1906,10 @@ Samir Hassan
 
 Fares Chehabi
 (Fares Shihabi)
+
+30
+
+Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -2013,11 +1970,9 @@ commercio e dell’industria di
 Aleppo; sostiene economicamente
 il regime siriano.
 
-31
-
 946.231.172.7
 
-Commercio con l'estero
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
@@ -2118,11 +2073,9 @@ manodopera); responsabile
 dell’uso della violenza contro i
 manifestanti in tutta la Siria.
 
-32
+31
 
 946.231.172.7
-
-Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
@@ -2158,6 +2111,10 @@ Amar Ismael
 66.
 
 Mujahed Ismail
+
+32
+
+Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -2214,14 +2171,12 @@ coinvolto nella repressione violenta e nell’istigazione alla violenza
 contro la popolazione civile in
 tutto il territorio della Siria.
 
-33
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
-
-Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -2268,8 +2223,6 @@ Nato nel 1956 ad Aleppo
 75.
 
 Fahid Al-Jassim
-
-34
 
 Nato il 24 agosto 1959 a
 Damasco.
@@ -2327,9 +2280,9 @@ Tenente generale e capo di Stato
 maggiore; esponente militare
 coinvolto nelle violenze a Homs.
 
-946.231.172.7
+33
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome (ed eventuali
 pseudonimi)
@@ -2384,6 +2337,10 @@ Durgham
 
 Ramadan Mahmoud Ramadan
 
+34
+
+Commercio con l'estero
+
 Informazioni sull’identità (data e
 luogo di nascita, numero di
 passaporto/carta d’identità)
@@ -2433,9 +2390,9 @@ speciali; ha ordinato alle truppe di
 sparare contro i manifestanti a
 Baniyas e Deraa.
 
-35
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
@@ -2485,10 +2442,6 @@ Mohsin Makhlouf
 98.
 
 Ali Dawwa
-
-36
-
-Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -2545,14 +2498,16 @@ Brigadiere; ha ordinato alle truppe
 di sparare contro i manifestanti a
 Al-Herak.
 
-946.231.172.7
+35
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome (ed eventuali
 pseudonimi)
 
 99.
+
+Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -2588,6 +2543,8 @@ Al-Halqi
 
 Nato nel 1964 nella
 provincia di Daraa
+
+36
 
 Funzione o motivi
 
@@ -2638,9 +2595,9 @@ ministro, è corresponsabile per la
 repressione violenta del regime
 contro la popolazione civile.
 
-37
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
@@ -2649,8 +2606,6 @@ pseudonimi)
 Azzam (alias
 Mansur Fadl Allah
 Azzam)
-
-Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -2751,11 +2706,11 @@ scadenza: 22.9.2020;
 cognome da nubile: Al
 Akhras
 
-38
+37
 
 946.231.172.7
 
-Provvedimenti nei confronti della Siria
+Commercio con l'estero
 
 Nome (ed eventuali
 pseudonimi)
@@ -2824,6 +2779,11 @@ scadenza: 6.5.2015.
 
 Nato nel 1955 a Daraa.
 
+127. ...
+128. ...
+
+38
+
 Ministro dell’energia elettrica. In
 quanto ministro del governo, è
 corresponsabile per la repressione
@@ -2867,12 +2827,9 @@ nell’ambito della sua funzione di
 governatore della Banca centrale
 della Siria.
 
-127. ...
-128. ...
-
-39
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
@@ -2897,10 +2854,6 @@ Abou Ezzat)
 Mahmoud
 
 136. Jawdat al-Ahmed
-
-40
-
-Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -2957,9 +2910,9 @@ d’informazione dell’aviazione.
 Responsabile della tortura di
 oppositori in stato di detenzione.
 
-946.231.172.7
+39
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome (ed eventuali
 pseudonimi)
@@ -2979,6 +2932,10 @@ pseudonimi)
 143. Taha Taha
 
 144. Bassel Bilal
+
+40
+
+Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -3028,14 +2985,12 @@ tortura nei confronti di oppositori
 detenuti nella prigione centrale di
 Idlib.
 
-41
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
-
-Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -3055,8 +3010,6 @@ Data di nascita:
 1° febbraio 1948
 Salem; alias Ahmed
 Salem Hassan)
-
-42
 
 Funzione o motivi
 
@@ -3097,9 +3050,9 @@ repressione condotta dal regime
 contro gli oppositori ed è incaricato in particolare della repressione dell’opposizione siriana
 all’estero.
 
-946.231.172.7
+41
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome (ed eventuali
 pseudonimi)
@@ -3107,6 +3060,8 @@ pseudonimi)
 149. Ghassan Jaoudat
 
 Ismail
+
+Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -3181,15 +3136,17 @@ Anno di nascita:
 
 153. Ezzedine Ismael
 
+42
+
 Anno di nascita:
 metà degli anni 1940
 (probabilmente 1947).
 Luogo di nascita:
 Bastir. Regione di Jableh.
 
-43
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
@@ -3223,10 +3180,6 @@ Al Abdallah
 
 162. Dott. Mohammad
 Yahiya Mo’alla
-
-44
-
-Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -3282,9 +3235,9 @@ Corresponsabile, a tale titolo, della
 violenta repressione del regime nei
 confronti della popolazione civile.
 
-946.231.172.7
+43
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome (ed eventuali
 pseudonimi)
@@ -3318,6 +3271,10 @@ Zu’bi
 Al Sikhny
 173. Najm Hamad Al
 Ahmad
+
+44
+
+Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -3362,14 +3319,12 @@ Ministro della giustizia. Corresponsabile, a tale titolo, della
 violenta repressione del regime nei
 confronti della popolazione civile.
 
-45
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
-
-Commercio con l'estero
 
 Informazioni sull’identità (data e
 luogo di nascita, numero di
@@ -3396,8 +3351,6 @@ Sleiman Maarouf,
 Mahmoud
 Soleiman Maarouf)
 182. Raza Othman
-
-46
 
 Passaporto: in possesso di
 un passaporto del Regno
@@ -3436,9 +3389,11 @@ oggetto di designazione. In quanto
 tale, è associata al regime siriano e
 ne trae vantaggio.
 
+45
+
 946.231.172.7
 
-Provvedimenti nei confronti della Siria
+Commercio con l'estero
 
 B. Imprese e organizzazioni
 Nome
@@ -3495,6 +3450,8 @@ Quds)
 
 10. Mada Transport
 
+46
+
 Indirizzo
 
 Casella postale 108,
@@ -3546,9 +3503,9 @@ Siria.
 Entità economica che finanzia il
 regime.
 
-47
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome
 
@@ -3572,10 +3529,6 @@ Soroh Al Cham
 Company)
 
 18. Syriatel
-
-48
-
-Commercio con l'estero
 
 Indirizzo
 
@@ -3663,14 +3616,16 @@ regime: mediante il contratto di
 licenza versa il 50 % dei suoi utili
 al governo.
 
-946.231.172.7
+47
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome
 
 19. Commercial Bank
 of Syria
+
+Commercio con l'estero
 
 Indirizzo
 
@@ -3715,6 +3670,8 @@ manifestanti.
 24.
 25.
 26.
+
+48
 
 Al Qudsi building, 2o
 piano, Baramkeh, Damasco; Tel: +963 11
@@ -3769,13 +3726,11 @@ CERS per l’acquisizione di materiale sensibile.
 Società di copertura utilizzata dal
 CERS per l’acquisizione di materiale sensibile.
 
-49
-
 946.231.172.7
 
-Nome
+Provvedimenti nei confronti della Siria
 
-Commercio con l'estero
+Nome
 
 Indirizzo
 
@@ -3846,8 +3801,6 @@ Bank
 
 33. Saving Bank
 
-50
-
 Impresa statale responsabile della
 totalità delle esportazioni siriane di
 petrolio. Fornisce sostegno finanziario al regime.
@@ -3870,9 +3823,9 @@ Banca di proprietà dello Stato.
 Partecipa al finanziamento del
 regime.
 
-946.231.172.7
+49
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome
 
@@ -3895,6 +3848,10 @@ company
 lo stoccaggio e la
 distribuzione dei
 prodotti petroliferi)
+
+50
+
+Commercio con l'estero
 
 Indirizzo
 
@@ -3970,17 +3927,15 @@ Società petrolifera statale. Fornisce
 sostegno finanziario al regime
 siriano.
 
-51
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome
 
 41. General Organisa-
 
 tion of Tobacco
-
-Commercio con l'estero
 
 Indirizzo
 
@@ -4013,12 +3968,6 @@ difesa
 45. Ministero
 dell’interno
 
-46. Syrian National
-Security Bureau
-(Ufficio per la
-sicurezza nazionale
-siriana)
-
 Umayyad Square,
 Damasco;
 Tel.: +963 11 7770700
@@ -4034,6 +3983,12 @@ regime.
 
 Ramo del governo siriano direttamente coinvolto nella repressione.
 Ramo del governo siriano direttamente coinvolto nella repressione.
+
+46. Syrian National
+Security Bureau
+(Ufficio per la
+sicurezza nazionale
+siriana)
 
 Ramo del governo siriano e componente del partito siriano Baath.
 Direttamente coinvolto nella
@@ -4064,11 +4019,9 @@ Così facendo la SIIB ha contribuito
 a fornire sostegno finanziario al
 regime siriano.
 
-52
+51
 
 946.231.172.7
-
-Provvedimenti nei confronti della Siria
 
 Nome
 
@@ -4081,14 +4034,9 @@ Radio and Television Corporation;
 alias Radio and
 Television Corporation; alias GORT)
 
+Commercio con l'estero
+
 Indirizzo
-
-Motivi
-
-Al Oumaween Square,
-P.O. Box 250, Damasco,
-Siria;
-Tel.: +963 11 2234930
 
 Agenzia statale che dipende dal
 ministero dell’informazione siriano
@@ -4167,13 +4115,20 @@ sanzioni perché fornisce un soste17, rue Beaumont,
 gno finanziario al regime siriano.
 L-1219 Luxembourg.
 
-53
+52
+
+Al Oumaween Square,
+P.O. Box 250, Damasco,
+Siria;
+Tel.: +963 11 2234930
+
+Motivi
 
 946.231.172.7
 
-Nome
+Provvedimenti nei confronti della Siria
 
-Commercio con l'estero
+Nome
 
 Indirizzo
 
@@ -4208,12 +4163,13 @@ nell’elenco. Coinvolta nel commercio di prodotti a duplice uso vietati
 dalle sanzioni dell’UE per il
 governo siriano.
 
-54
-
-Provvedimenti nei confronti della Siria
+53
 
 946.231.172.7
-Allegato 827
+
+Commercio con l'estero
+
+Allegato 820
 (art. 9)
 
 Beni di lusso
@@ -4268,7 +4224,9 @@ Tartufi
 Vini, acquaviti ed altre bevande contenenti alcole di distillazione il cui
 prezzo di vendita è superiore a 65 CHF per litro
 
-27
+20
+
+54
 
 Sigari e sigaretti il cui prezzo unitario di vendita è superiore a 15 CHF
 Profumi e acque da toletta, il cui prezzo unitario di vendita è superiore a
@@ -4289,11 +4247,9 @@ preziosi
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 16 lug. 2012, in vigore dal
 18 lug. 2012 (RU 2012 4061).
 
-55
+Provvedimenti nei confronti della Siria
 
 946.231.172.7
-
-Commercio con l'estero
 
 Voce di tariffa
 doganale:
@@ -4350,6 +4306,9 @@ Articoli di cristallo al piombo il cui prezzo unitario di vendita è superiore a
 
 97
 
+Oggetti d’arte, da collezione o di antichità
+Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
+
 ex 4015 19 00,
 ex 4015 90 00,
 ex 6112 20 00,
@@ -4363,8 +4322,6 @@ ex 6210 20 00,
 ex 6210 30 00,
 ex 6210 40 00,
 
-56
-
 Veicoli di lusso per il trasporto terrestre, aereo o marittimo di persone, e
 loro accessori; nel caso dei veicoli nuovi, se i prezzi di vendita sono
 superiori a 30 000 CHF; nel caso dei veicoli usati, se i prezzi di vendita
@@ -4373,10 +4330,9 @@ sono superiori a 20 000 CHF
 Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore a
 1000 CHF
 
-Oggetti d’arte, da collezione o di antichità
-Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
+55
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Voce di tariffa
 doganale:
@@ -4411,18 +4367,12 @@ ex 9504 30,
 ex 9504 40 00,
 ex 9504 90 80
 
-946.231.172.7
+56
+
+Commercio con l'estero
 
 Designazione delle merci
 
 Articoli ed attrezzature per il biliardo, il bowling automatico, i giochi
 per casinò ed i giochi azionati da monete o banconote, se il prezzo
 unitario di vendita è superiore a 600 CHF
-
-57
-
-946.231.172.7
-
-58
-
-Commercio con l'estero
