@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.121"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/122027/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/122034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22030"
 format: "pdf"
 ---
@@ -147,8 +147,8 @@ Testamentseröffnung beurkundet.
 3 Den Personenstand betreffende Anordnungen in Verfügungen, Beschwerdeentscheiden oder Urteilen
 
 von Behörden des Kantons werden vom Zivilstandsamt des Kreises Bern beurkundet. Ausgenommen sind
-Verfügungen der Regierungsstatthalterinnen und Regierungsstatthalter in Vormundschaftssachen, welche
-vom Zivilstandsamt des Heimatortes der betroffenen Person beurkundet werden.
+Verfügungen der Kindes- und Erwachsenenschutzbehörden, welche an das Zivilstandsamt am Sitz der
+Kindes- und Erwachsenenschutzbehörde zur Beurkundung mitzuteilen sind. [Fassung vom 24. 10. 2012]
 4 Verwaltungsverfügungen des Bundes, ausländische Entscheidungen und Urkunden über den
 
 Personenstand aufgrund von Verfügungen der eigenen Aufsichtsbehörde sowie Einbürgerungen
@@ -171,10 +171,10 @@ Art. 13
 1 Wer ein Kind unbekannter Abstammung findet, hat die Gemeinde, in der es ausgesetzt wurde,
 
 unverzüglich zu benachrichtigen.
-2 Die Präsidentin oder der Präsident des Gemeinderats bzw. die von der Gemeinde dafür bezeichnete
+2 Die zuständige Kindes- und Erwachsenenschutzbehörde [Fassung vom 24. 10. 2012] gibt dem Kind den
 
-Behörde gibt dem Kind den Familiennamen und einen oder mehrere Vornamen und erstattet innert drei
-Tagen die vorgeschriebene Anmeldung beim zuständigen Zivilstandsamt.
+Familiennamen und einen oder mehrere Vornamen und erstattet innert drei Tagen die vorgeschriebene
+Anmeldung beim zuständigen Zivilstandsamt.
 5. Amtliche Mitteilungspflichten
 Art. 14
 Die Gerichte und die Verwaltungsbehörden teilen ihre Entscheidungen direkt an das gemäss Artikel 10 für
@@ -424,11 +424,13 @@ alle politischen Gemeinden
 des Verwaltungskreises
 Interlaken-Oberhasli
 
+Interlaken
+
 Anhang II
 3.6.2009 V
 BAG 09–68, in Kraft am 1. 1. 2010
 Änderungen
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
-
-Interlaken
+24.10.2012 V
+über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
