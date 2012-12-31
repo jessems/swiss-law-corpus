@@ -1,21 +1,20 @@
 ---
 jurisdiction: "FR"
 number: "631.131"
-title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2012"
+title: "Verordnung über den Bezug der Steuerforderungen für das Jahr 2013"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/27272/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5892"
 format: "pdf"
 ---
 
 631.131
 Ordonnance
-du 17 novembre 2011
+du 6 novembre 2012
 
 relative à la perception des créances fiscales pour l’année
-2012
-
+2013
 La Direction des finances
 Vu les articles 201 et suivants de la loi du 6 juin 2000 sur les impôts
 cantonaux directs (LICD) ;
@@ -33,25 +32,23 @@ moratoires et compensatoires afférents aux paiements d’impôts périodiques
 et non périodiques, à l’impôt à la source et aux amendes. Elle détermine en
 outre les conditions auxquelles il n’est pas compté d’intérêt pour des
 raisons d’économie ou par simplification administrative.
-Il y a lieu que ces taux et conditions soient fixés pour l’année civile 2012.
+Il y a lieu que ces taux et conditions soient fixés pour l’année civile 2013.
 
 Ordonne :
 Art. 1
+
 Intérêt moratoire
+
 Le taux de l’intérêt moratoire est fixé à 3,0 %.
 Art. 2
-
 Intérêt rémunératoire sur les acomptes
-
-1
-
-Le taux de l’intérêt rémunératoire bonifié sur les acomptes payés de
-manière anticipée est fixé à 0,5 %.
+1 Le taux de l’intérêt rémunératoire bonifié sur les acomptes payés de
+manière anticipée est fixé à 0,2 %.
 2 Pour les acomptes, les taux sont appliqués à partir des dates des échéances
 moyennes.
 1
 
-Perception des créances fiscales pour l'année 2012 – O
+Perception des créances ficales pour l'année 2013 – O
 
 631.131
 
@@ -62,9 +59,7 @@ proposé au contribuable en cas de paiement du total des acomptes en un
 seul versement, est calculé avec un taux provisoire. La rectification se fait
 lors du décompte final.
 Art. 3
-
 Intérêt rémunératoire sur les montants payés en trop
-
 Le taux de l’intérêt rémunératoire bonifié sur les montants payés en trop est
 fixé à 3,0 %.
 Art. 4
@@ -103,7 +98,7 @@ francs, ces intérêts sont comptabilisés à la date de notification du décomp
 rémunératoire ou compensatoire, le solde en faveur de l’Etat ou du
 2
 
-Perception des créances fiscales pour l'année 2012 – O
+Perception des créances ficales pour l'année 2013 – O
 
 631.131
 
@@ -113,6 +108,6 @@ Art. 7
 
 Disposition finale
 
-Cette ordonnance est applicable pour l’année civile 2012.
+Cette ordonnance est applicable pour l’année civile 2013.
 
 3
