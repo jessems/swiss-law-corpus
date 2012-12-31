@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "550.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132734/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/132737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23646"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Umwelt und Gegenstände sowie zur Beseitigung entsprechender
 Störungen.
 § 4. Die Polizei stellt Straftaten fest und wirkt bei ihrer Auf- Strafverfolgung
 klärung mit.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -141,7 +141,7 @@ einer Sicherstellung entziehen,
 b. fliehen, andere befreien oder selbst befreit werden,
 c. sich töten oder verletzen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 3
 
@@ -225,7 +225,7 @@ oder nur mit erheblichen Schwierigkeiten erfolgen kann.
 der Person festgestellt wurde oder der Grund für die Erhebung der
 Daten weggefallen ist.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 5
 
@@ -270,9 +270,9 @@ sie ihr unverzüglich den Grund dafür bekannt.
 bestellen, und, soweit dadurch der Zweck des polizeilichen Gewahrsams nicht gefährdet wird, eine Person ihres Vertrauens zu benachrichtigen. Ist die in Gewahrsam genommene Person dazu nicht in der Lage,
 hat die Polizei so schnell wie möglich Angehörige oder Familiengenossen zu benachrichtigen, soweit dies nicht dem mutmasslichen Willen
 der Person widerspricht.
-3 Ist die Person unmündig oder entmündigt, ist ohne Verzug eine
-für die elterliche Sorge oder Obhut oder für die vormundschaftliche
-Aufsicht verantwortliche Person oder Stelle zu benachrichtigen.
+3 Ist die Person minderjährig oder steht sie unter umfassender Beistandschaft, ist ohne Verzug eine für die elterliche Sorge, Obhut oder
+Vormundschaft oder für die Beistandschaft verantwortliche Person
+oder Stelle zu benachrichtigen.15
 4 Die Person muss mit den sie bewachenden Personen Kontakt
 aufnehmen können, wenn sie Hilfe benötigt.
 
@@ -296,18 +296,23 @@ E. Vor-, Zu- und Rückführung
 § 28. Auf Ersuchen der zuständigen Stelle führt die Polizei eine Vorführung
 und Zuführung
 Person dieser Stelle vor oder einer anderen Stelle zu.
-§ 29. 1 Die Polizei darf eine unmündige oder entmündigte Person Zuführung von
-Unmündigen
-in ihre Obhut nehmen, wenn sich die Person
-und Entmündiga. der elterlichen oder vormundschaftlichen Aufsicht entzieht,
-ten
+§ 29.15 1 Die Polizei darf eine minderjährige oder unter umfassen- Zuführung von
+der Beistandschaft stehende Person in ihre Obhut nehmen, wenn sich minderjährigen
+und unter
+die Person
+umfassender
+a. der elterlichen oder der von der Kindes- und Erwachsenenschutz- Beistandschaft
+stehenden
+behörde (KESB) angeordneten Aufsicht entzieht,
+Personen
 b. an Orten aufhält, wo ihr eine Gefahr für ihre körperliche, sexuelle
 oder psychische Integrität droht.
 2 Die Polizei führt die Person ohne Verzug der Inhaberin oder dem
-Inhaber der elterlichen Sorge oder Obhut, der zuständigen Vormundschaftsbehörde oder einer von diesen Stellen bezeichneten Stelle zu.
-3 Zuführungen im Sinne von Abs. 2 dürfen auch bei unmündigen
-und entmündigten Personen erfolgen, die in Gewahrsam genommen
-worden sind.
+Inhaber der elterlichen Sorge oder Obhut, der zuständigen KESB oder
+einer von diesen Stellen bezeichneten Stelle zu.
+3 Zuführungen im Sinne von Abs. 2 dürfen auch bei minderjährigen
+und unter umfassender Beistandschaft stehenden Personen erfolgen,
+die in Gewahrsam genommen worden sind.
 § 30. Der Transport von in Gewahrsam genommenen, festgenom- Transporte
 menen oder gefangenen Personen erfolgt durch die Polizei. Vorbehalten bleibt § 5 Abs. 2 des Polizeiorganisationsgesetzes (POG) vom
 29. November 200410.
@@ -318,7 +323,7 @@ Personen
 2 Soweit es das Bundesrecht zulässt, können Rückführungen durch
 spezialisierte private Organisationen erfolgen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 7
 
@@ -369,7 +374,8 @@ keine aufschiebende Wirkung zu. Im Übrigen gelten für das Verfahren
 sinngemäss die Bestimmungen des Gewaltschutzgesetzes vom 19. Juni
 20069.
 
-* Aufgehoben durch Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009.
+* Aufgehoben durch BGE 136 I 87 (Urteil des Bundesgerichts 1C_179/2008
+vom 30. September 2009).
 
 8
 
@@ -410,7 +416,7 @@ Person, welche die Herrschaft ausübt.
 3 Erfolgt sie in Abwesenheit dieser Person, wird die Durchsuchung
 eingehend dokumentiert.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 9
 
@@ -501,7 +507,7 @@ Grundlage und die benötigten Informationen.
 4 Die Berichte müssen sachlich sein. Sie enthalten Wahrnehmungen, Feststellungen und Tatsachen, hingegen keine Wertungen und
 Meinungsäusserungen.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 11
 
@@ -592,7 +598,7 @@ verbieten, im privaten Sicherheitsgewerbe tätig zu sein, wenn
 a. sie wegen eines Verbrechens oder Vergehens verurteilt worden
 sind,
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 13
 
@@ -640,7 +646,8 @@ Datenweitergabe
 und Dritte weiterleiten, wenn dies
 a. gesetzlich vorgesehen ist,
 
-* Aufgehoben durch Urteil des Bundesgerichts 1C_179/2008 vom 30. September 2009.
+* Aufgehoben durch BGE 136 I 87 (Urteil des Bundesgerichts 1C_179/2008
+vom 30. September 2009).
 
 14
 
@@ -681,7 +688,7 @@ Interesse liegen oder einem ideellen Zweck dienen, kann der Kostenersatz herabge
 3 Bei bewilligten Veranstaltungen, die der Ausübung des verfassungsmässig garantierten Demonstrationsrechts dienen, werden den
 Veranstaltern keine Kosten auferlegt, sofern sie nicht grobfahrlässig
 gegen Auflagen der Bewilligung verstossen haben.
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 15
 
@@ -731,6 +738,8 @@ Inkrafttreten: 1. Juli 2009.
 14 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 585; ABl 2009, 1489).
 In Kraft seit 1. Januar 2011.
+15 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
+vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 2
 
 16
