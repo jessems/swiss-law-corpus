@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.01"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/128434/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/128448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22883"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ arrête:
 I. Gouvernement
 1. Conseil-exécutif
 1.1 Généralités
-Article premier
+Art. 1
 Mandat
 1 Le Conseil-exécutif accomplit les tâches qui lui incombent en vertu de la Constitution et de la législation.
 
@@ -396,13 +396,14 @@ La Direction de la santé publique et de la prévoyance sociale accomplit les t�
 dans les domaines de la santé et de l'aide sociale, de l'aide aux victimes d'infractions, ainsi que celles
 relevant de la législation sur les médicaments, les stupéfiants, les denrées alimentaires et les toxiques, de
 même que celles relevant du domaine de la protection de l'environnement.
-Art. 29 [Teneur du 31. 3. 2008]
+Art. 29 [Teneur du 1. 2. 2012]
 Direction de la justice, des affaires communales et des affaires ecclésiastiques
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques accomplit les tâches
-qui lui sont attribuées dans les domaines de la Constitution, de la coordination législative, des affaires
-ecclésiastiques, des affaires communales, de l’aménagement du territoire, de la police des constructions,
-de l’aide à la jeunesse et à la famille, de la justice administrative, de la prévoyance professionnelle, de la
-surveillance des fondations et des assurances sociales.
+qui lui sont attribuées dans les domaines de la Constitution, de l'organisation judiciaire, de la coordination
+législative, des affaires ecclésiastiques, des affaires communales, de l'aménagement du territoire, de la
+police des constructions, de la protection de l'enfant et de l'adulte, de l'aide à la jeunesse et à la famille, de
+la justice administrative, de la prévoyance professionnelle, du notariat et du barreau, de la surveillance des
+fondations et des assurances sociales.
 Art. 30 [Teneur du 14. 4. 2003]
 Direction de la police et des affaires militaires
 La Direction de la police et des affaires militaires accomplit les tâches qui lui sont attribuées dans les
@@ -478,12 +479,14 @@ Art. 38
 Berthoud, Bienne, Büren, Cerlier, Courtelary, Fraubrunnen, Frutigen, Gessenay, Haut-Simmental,
 Interlaken, Konolfingen, Laupen, Moutier, La Neuveville, Nidau, Oberhasli, Schwarzenburg, Seftigen,
 Signau, Thoune, Trachselwald, Wangen.
-3 L’appartenance des communes à un district est définie à l’annexe 1. [Teneur du 28. 3. 2006]
+3 L'appartenance des communes à un district est définie à l'annexe 1. [Teneur du 28. 3. 2006]
 
-4 Le Grand Conseil modifie l'annexe lorsqu'il crée une commune ou en supprime une par voie d'arrêté.
-5 Le Conseil-exécutif modifie l'annexe lorsqu'il donne son approbation au changement de nom d'une
+4 Le Conseil-exécutif procède aux adaptations de l'annexe requises suite à la création, à la suppression
 
-commune.
+ou à la fusion de communes. Il adapte l'annexe lorsqu'il approuve le changement de nom d'une commune.
+[Teneur du 23. 9. 2012]
+5 ... [Abrogé le 23. 9. 2012]
+
 Art. 39
 ... [Abrogé le 28. 3. 2006]
 4. Administration cantonale décentralisée [Introduit le 28. 3. 2006]
@@ -521,8 +524,11 @@ e
 région administrative de l'Oberland: arrondissements administratifs de Thoune, du HautSimmental et de Gessenay, de Frutigen et du Bas-Simmental, et d'Interlaken-Oberhasli.
 
 4 La répartition des communes entre les arrondissements administratifs est précisée à l'annexe 2.
-5 Le Grand Conseil modifie l'annexe lorsqu'il crée une commune ou en supprime une par voie d'arrêté.
-6 Le Conseil-exécutif adapte l'annexe lorsqu'il approuve le changement de nom d'une commune.
+5 Le Conseil-exécutif procède aux adaptations de l'annexe requises suite à la création, à la suppression
+
+ou à la fusion de communes. Il adapte l'annexe lorsqu'il approuve le changement de nom d'une commune.
+[Teneur du 23. 9. 2012]
+6 ... [Abrogé le 23. 9. 2012]
 
 Art. 39b [Introduit le 28. 3. 2006]
 Tâches des autorités des régions et des arrondissements administratifs
@@ -555,9 +561,9 @@ d
 en procédure pénale, la langue de la personne inculpée.
 
 IIa Contrôle des finances [Introduit le 1. 12. 1999]
+
 Art. 40a [Introduit le 1. 12. 1999]
 Le Contrôle des finances est un office indépendant conformément à la législation spéciale sur le Contrôle
-
 des finances.
 III. Dispositions diverses
 1. Procédure de consultation et élaboration d'actes législatifs
@@ -646,7 +652,6 @@ la durée de validité.
 
 constitutionnel cantonal, des conventions intercantonales et du droit fédéral, dérogent aux lois cantonales.
 Les dispositions légales abrogées pour la durée des essais sont indiquées de manière détaillée dans
-
 l’ordonnance.
 4 Aussitôt qu’il édicte une ordonnance exploratoire, le Conseil-exécutif en informe le Grand Conseil et lui
 
@@ -716,8 +721,8 @@ légales.
 Chancellerie d'Etat.
 4. Assurance-qualité [Introduit le 26. 3. 2002]
 Art. 48a [Introduit le 26. 3. 2002]
-Principe
 
+Principe
 1 Les Directions garantissent la qualité des activités administratives des unités qui leur sont
 
 subordonnées.
@@ -792,8 +797,8 @@ dispositions d'autres actes législatifs en vigueur au moment de l'entrée en vi
 de la présente loi, la concordance entre les dispositions de lois, de décrets, d'ordonnances et d'autres
 actes législatifs dans lesquelles sont attribuées des tâches ou énoncées les dénominations d'unités
 administratives, et les dispositions de la présente loi et ses dispositions d'exécution.
-Art. 52
 
+Art. 52
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1. loi du 5 novembre 1992 sur le statut général de la fonction publique (loi sur le personnel) [RSB
@@ -854,7 +859,7 @@ Les districts énumérés à l'article 38 de la loi d'organisation se composent 
 5. Commune municipale de Kappelen,
 6. Commune municipale de Lyss,
 7. Commune municipale de Meikirch,
-8. Commune municipale de Niederried bei Kallnach,
+8. ... [Abrogé le 7. 11. 2012]
 9. Commune municipale de Radelfingen,
 10. Commune municipale de Rapperswil (BE),
 11. Commune municipale de Schüpfen,
@@ -996,7 +1001,7 @@ Les districts énumérés à l'article 38 de la loi d'organisation se composent 
 15. Commune municipale de Mülchi,
 16. Commune municipale de Münchenbuchsee,
 17. Commune municipale de Münchringen,
-18. Commune municipale de Ruppoldsried,
+18. ... [Abrogé le 7. 11. 2012]
 19. Commune municipale de Schalunen,
 20. Commune municipale de Scheunen,
 21. Commune municipale d'Urtenen-Schönbühl, [Teneur du 12. 12. 2001]
@@ -1096,7 +1101,7 @@ Commune municipale de Grosshöchstetten,
 25. Commune municipale de Rubigen,
 26. Commune municipale de Schlosswil,
 27. Commune municipale de Tägertschi,
-28. Commune municipale de Trimstein,
+28. ... [Abrogé le 7. 11. 2012]
 29. Commune municipale de Walkringen,
 29a Commune municipale de Wichtrach, [Introduit le 26. 11. 2003]
 30. Commune municipale de Worb,
@@ -1347,7 +1352,7 @@ Il comprend en outre les eaux du lac de Thoune touchant aux communes riveraines.
 26. Commune mixte de Wolfisberg.
 
 Annexe 2 [Introduite le 28. 3. 2006]
-à l'article 39a de la loi d'organisation
+à l'article 39a [Teneur du 7. 11. 2012]
 Les régions administratives et les arrondissements administratifs énumérés à l'article 39a se composent
 des communes suivantes:
 1. Région administrative francophone du Jura bernois et arrondissement administratif francophone
@@ -1459,11 +1464,11 @@ b) Arrondissement administratif du Seeland [Teneur du 11. 6. 2009]
 27. Commune municipale de Meienried,
 28. Commune municipale de Merzligen,
 29. Commune municipale de Müntschemier,
-30. Commune municipale de Niederried bei Kallnach,
+30. ... [Abrogé le 7. 11. 2012]
 31. Commune municipale d'Oberwil bei Büren,
 32. Commune municipale de Radelfingen,
 33. Commune municipale de Rapperswil (BE),
-34. Commune municipale de Ruppoldsried,
+34. ... [Abrogé le 7. 11. 2012]
 35. Commune municipale de Rüti bei Büren,
 36. Commune municipale de Schüpfen,
 37. Commune municipale de Seedorf (BE),
@@ -1489,8 +1494,8 @@ a) Arrondissement administratif de la Haute-Argovie
 8. ... [Abrogé le 10. 8. 2010]
 9. Commune municipale de Busswil bei Melchnau,
 10. Commune municipale d'Eriswil,
-
 11. Commune municipale de Farnern,
+
 12. Commune municipale de Gondiswil,
 13. Commune municipale de Graben,
 14. ... [Abrogé le 5. 8. 2008]
@@ -1700,7 +1705,7 @@ Commune municipale de Bern,
 84. Commune municipale de Stettlen,
 85. Commune municipale de Tägertschi,
 86. Commune municipale de Toffen,
-87. Commune municipale de Trimstein,
+87. ... [Abrogé le 7. 11. 2012]
 88. Commune municipale d'Urtenen-Schönbühl,
 89. Commune municipale de Vechigen,
 90. Commune municipale de Schwarzenburg, [Teneur du 19. 10. 2010]
@@ -1933,3 +1938,9 @@ commune municipale du nom de Lyss; en vigueur dès le 1. 1. 2011
 
 14.12.2011 L
 ROB 12–7; en vigueur dès le 1. 1. 2012
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
+23.9.2012 L
+ROB 12–83 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2013
+7.11.2012 L
+ROB 12–103; en vigueur dès le 1. 1. 2013
