@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/340"
 title: "Ordinanza del 12 maggio 2010 concernente l'immissione sul mercato di prodotti fitosanitari (Ordinanza sui prodotti fitosanitari, OPF)"
 short: "OPF"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-340-20121201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/340/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-340-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -655,7 +655,7 @@ a.
 
 è prevedibile che i prodotti fitosanitari che contengono questi principi attivi
 presenteranno un basso rischio per la salute umana o degli animali o per
-l’ambiente conformemente all’articolo 32; e
+l’ambiente conformemente all'articolo 32; e
 
 b.
 
@@ -1779,7 +1779,7 @@ Agricoltura
 ne siano autorizzati nell’UE. Esso emana una decisione generale che viene pubblicata nel Foglio federale. Quest’ultima è di regola limitata a un anno.
 3 Oltre alle indicazioni concernenti la caratterizzazione in adempimento delle pre-
 
-scrizioni definite nell’articolo 17 dell’ordinanza del 7 dicembre 199844 sul materiale
+scrizioni definite nell’articolo 17 dell'ordinanza del 7 dicembre 199844 sul materiale
 di moltiplicazione, l’etichetta e i documenti di accompagnamento delle sementi
 conciate devono recare:
 a.
@@ -3529,11 +3529,7 @@ Diritto vigente: abrogazione
 
 L’ordinanza del 18 maggio 200599 concernente l’immissione sul mercato di prodotti
 fitosanitari è abrogata.
-Art. 85
 
-Modifica del diritto vigente
-
-Le ordinanze qui appresso sono modificate come segue:
 98
 99
 
@@ -3545,9 +3541,14 @@ RS 813.11
 
 Ordinanza sui prodotti fitosanitari
 
+Art. 85
+
 916.161
 
-…100
+Modifica del diritto vigente
+
+Le ordinanze qui appresso sono modificate come segue:
+...100
 
 Sezione 2: Disposizioni transitorie
 Art. 86
@@ -3587,9 +3588,6 @@ termini è stata decisa nell’UE.
 
 vigore della presente ordinanza devono essere notificati al servizio d’omologazione
 entro 12 mesi dall’entrata in vigore della presente ordinanza.
-6 In deroga all’articolo 17 capoverso 1 lettera a, un prodotto fitosanitario contenente
-
-un sinergizzante o un fitoprotettore immesso sul mercato prima dell’entrata in vigore
 
 100
 101
@@ -3612,6 +3610,9 @@ versione GU L 15 del 18 gen. 2008, pag. 5.
 
 Agricoltura
 
+6 In deroga all’articolo 17 capoverso 1 lettera a, un prodotto fitosanitario contenente
+
+un sinergizzante o un fitoprotettore immesso sul mercato prima dell’entrata in vigore
 della presente ordinanza può essere autorizzato fintanto che sono noti i risultati del
 riesame di cui all’articolo 12.
 7 Le disposizioni di cui all’articolo 48 capoversi 1 e 2 non si applicano alle sostanze
@@ -3642,7 +3643,7 @@ entro il 31 dicembre 2014. Se non decide la nuova classificazione ed etichettatu
 entro metà 2017, il servizio d’omologazione può prorogare adeguatamente i termini
 di cui al capoverso 1 per il prodotto fitosanitario in questione.
 
-3 … 107
+3 ... 107
 
 Sezione 3: Entrata in vigore
 Art. 87
@@ -3967,7 +3968,7 @@ methyl 5-(2,4-dichlorophenoxy)-2-nitrobenzoate
 2-methylbiphenyl-3-ylmethyl (Z)-(1RS;3RS)-3(2-chloro-3,3,3-trifluoroprop-1-enyl)-2,2dimethylcyclopropanecarboxylate
 1-(biphenyl-4-yloxy)-3,3-dimethyl-1-(1H-1,2,4-triazol1-yl)butan-2-ol (20:80 ratio of (1RS,2RS) and
 (1RS,2SR) isomers)
-N-(3’,4’-dichloro-5-fluoro[1,1’-biphenyl]-2-yl)-3(difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide
+N-(3',4'-dichloro-5-fluoro[1,1'-biphenyl]-2-yl)-3(difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide
 2-Chloro-N-(4’-chlorobiphenyl-2-yl)nicotinamide
 3-[3-(4’-bromobiphenyl-4-yl)-3-hydroxy-1phenylpropyl]-4-hydroxycoumarin
 
@@ -10169,8 +10170,9 @@ O sui prodotti fitosanitari
 
 916.161
 
-9 I requisiti indicati negli allegati 5 numero 3 e 6 numero 3 contengono orientamenti
+9
 
+I requisiti indicati negli allegati 5 numero 3 e 6 numero 3 contengono orientamenti
 sulle modalità e i tempi di presentazione di alcune informazioni e sulle procedure da
 seguire nella preparazione e nella valutazione di un fascicolo. Tali orientamenti
 devono essere rispettati.
@@ -10483,12 +10485,10 @@ b.
 
 se del caso, l’impatto sulla resa o la riduzione di perdita nel magazzinaggio
 in termini di quantità e/o qualità, paragonati a uno o più prodotti di riferimento adeguati, se esistono, e a un testimone non trattato.
-
-2 Qualora non esista nessun prodotto di riferimento adeguato, i servizi di valutazione
-
+2
+Qualora non esista nessun prodotto di riferimento adeguato, i servizi di valutazione
 valutano le prestazioni del prodotto fitosanitario per determinare se esso dia qualche
 vantaggio durevole e ben definito nelle condizioni agricole, fitosanitarie e ambientali, comprese quelle climatiche, nella zona d’applicazione proposta.
-
 9BII-2.4.5
 
 Impatto sulle colture trattate
@@ -10532,15 +10532,16 @@ quantità e/o qualità,
 
 Miscela estemporanea
 
-1 Quando l’etichetta include prescrizioni per l’uso del prodotto fitosanitario in asso-
+1
 
-ciazione con altri prodotti fitosanitari e/o con coadiuvanti in una miscela estemporanea, i servizi di valutazione eseguono le valutazioni di cui ai numeri da 2.4.3
+Quando l’etichetta include prescrizioni per l’uso del prodotto fitosanitario in associazione con altri prodotti fitosanitari e/o con coadiuvanti in una miscela estemporanea, i servizi di valutazione eseguono le valutazioni di cui ai numeri da 2.4.3
 a 2.4.5 in base alle informazioni fornite per detta miscela estemporanea.
-2 Quando l’etichetta include raccomandazioni per l’uso del prodotto fitosanitario in
 
+2
+
+Quando l’etichetta include raccomandazioni per l’uso del prodotto fitosanitario in
 associazione con altri prodotti fitosanitari e/o con coadiuvanti in una miscela estemporanea, i servizi di valutazione valutano l’opportunità di tale associazione e delle
 sue condizioni d’uso.
-
 9BII-2.4.7
 
 Impatto sulle colture successive
@@ -10549,19 +10550,18 @@ Quando i dati disponibili indicano che il microrganismo, i suoi metaboliti/tossi
 rilevanti o i prodotti di degradazione e di reazione dei formulanti persistono in
 quantità non trascurabili nei terreni e/o nelle o sulle sostanze vegetali dopo
 l’impiego del prodotto fitosanitario secondo le modalità proposte, i servizi di valutazione valutano l’entità degli effetti dannosi sulle colture successive.
-
 9BII-2.4.8
 
 Impatto sui vertebrati da combattere
 
 Quando l’impiego di un prodotto fitosanitario è destinato ad avere un effetto sui
-vertebrati, i servizi di valutazione valutano il meccanismo mediante cui viene otte145
+vertebrati, i servizi di valutazione valutano il meccanismo mediante cui viene ottenuto questo effetto, nonché le ripercussioni osservate sul comportamento e sulla
+145
 
 916.161
 
 Agricoltura
 
-nuto questo effetto, nonché le ripercussioni osservate sul comportamento e sulla
 salute degli animali bersaglio; quando l’effetto previsto è l’uccisione dell’animale
 bersaglio, essi valutano il tempo necessario per ottenere la morte dell’animale e le
 condizioni nelle quali sopraggiunge la morte. La valutazione tiene conto di quanto
@@ -10616,15 +10616,15 @@ ceppo specifico di cui trattasi e, in particolare, i metodi che distinguono tale
 da quelli strettamente apparentati. Si terrà conto, in particolare, dei seguenti aspetti:
 a.
 
-146
-
 la specificità dei metodi proposti;
-
-O sui prodotti fitosanitari
 
 b.
 
 la precisione (ripetibilità) dei metodi proposti;
+
+146
+
+O sui prodotti fitosanitari
 
 c.
 
@@ -10699,13 +10699,14 @@ la quantificabilità dei metodi proposti.
 
 Impatto sulla salute dell’uomo o degli animali
 
+Occorre valutare l’impatto sulla salute dell’uomo o degli animali. I servizi di valutazione devono tener conto, in particolare, dei seguenti principi:
+
 147
 
 916.161
 
 Agricoltura
 
-Occorre valutare l’impatto sulla salute dell’uomo o degli animali. I servizi di valutazione devono tener conto, in particolare, dei seguenti principi:
 a.
 
 a causa della capacità di riprodursi dei microrganismi, esiste una chiara differenza tra sostanze chimiche e microrganismi utilizzati come prodotti fitosanitari. I rischi che ne derivano non sono necessariamente della stessa natura di quelli presentati dalle sostanze chimiche, specialmente in relazione alla
@@ -10754,13 +10755,14 @@ prodotto fitosanitario (p. es. metaboliti/tossine, terreno di coltura residuo, c
 sono disponibili, un idoneo modello di calcolo convalidato. Quando sarà disponibile,
 dovrà essere usata una banca dati europea armonizzata sull’esposizione ai prodotti
 fitosanitari:
+
 148
 
 O sui prodotti fitosanitari
 
-a.
-
 916.161
+
+a.
 
 La valutazione tiene conto di quanto segue:
 1. i dati medici e gli studi sulla tossicità, l’infettività e la patogenicità previsti nell’allegato 5 numero 3, e le risultanze della relativa valutazione.
@@ -10796,24 +10798,29 @@ e la miscelazione del prodotto fitosanitario,
 – il volume minimo di applicazione dello spray indicato sull’etichetta,
 – il numero e i tempi delle applicazioni;
 
-149
-
-916.161
 b.
-
-Agricoltura
 
 alla luce delle informazioni di cui alla lettera a, i seguenti parametri generali
 dovrebbero essere stabiliti per l’esposizione singola o ripetuta dell’operatore
 secondo l’uso proposto:
-1. persistenza o sviluppo del microrganismo nell’ospite,
-2. effetti nocivi osservati,
-3. effetti osservati o previsti dei contaminanti, compresi i microrganismi
+149
+
+916.161
+1.
+2.
+3.
+4.
+
+Agricoltura
+
+persistenza o sviluppo del microrganismo nell’ospite,
+effetti nocivi osservati,
+effetti osservati o previsti dei contaminanti, compresi i microrganismi
 contaminanti),
-4. effetti osservati o attesi dei metaboliti/tossine rilevanti.
+effetti osservati o attesi dei metaboliti/tossine rilevanti.
+
 Se sono presenti segni di colonizzazione nell’ospite e/o si osservano effetti
 nocivi, indicativi di tossicità/infettività, tenuto conto delle condizioni di esposizione (p. es. esposizione acuta o ripetuta), si consiglia di procedere a ulteriori test.
-
 c.
 
 Tale valutazione si effettua per ciascun tipo di metodo e attrezzatura di applicazione proposti per l’uso del prodotto fitosanitario, nonché per i vari tipi
@@ -10907,13 +10914,15 @@ metaboliti/tossine;
 b.
 
 altre informazioni pertinenti concernenti il microrganismo, i metaboliti/tossine, il terreno di coltura residuo, i contaminanti e i coformulanti presenti nel prodotto fitosanitario, quali le loro proprietà biologiche, fisiche e
+chimiche (p. es. la sopravvivenza del microrganismo alla temperatura corpo-
+
 151
 
 916.161
 
 Agricoltura
 
-chimiche (p. es. la sopravvivenza del microrganismo alla temperatura corporea dell’uomo e degli animali, la nicchia ecologica, il comportamento del
+rea dell’uomo e degli animali, la nicchia ecologica, il comportamento del
 microrganismo e/o dei metaboliti/tossine durante l’applicazione);
 c.
 
@@ -10972,19 +10981,20 @@ d.
 eventuali studi sperimentali intesi a dimostrare se i residui non vitali passano
 nelle piante;
 
+e.
+
+dati riguardanti le buone pratiche agricole proposte (compresi il numero e i
+tempi delle applicazioni, il tasso massimo di applicazione e il volume mini-
+
 152
 
 O sui prodotti fitosanitari
 
 916.161
 
-e.
-
-dati riguardanti le buone pratiche agricole proposte (compresi il numero e i
-tempi delle applicazioni, il tasso massimo di applicazione e il volume minimo di applicazione dello spray). Gli intervalli preraccolta proposti per gli
+mo di applicazione dello spray). Gli intervalli preraccolta proposti per gli
 impieghi previsti o i periodi di attesa o di immagazzinamento, nel caso di usi
 post-raccolta, e i dati aggiuntivi sull’applicazione previsti all’allegato 6 numero 3;
-
 f.
 
 se del caso, altri impieghi autorizzati di prodotti fitosanitari nel settore di uso
@@ -11045,6 +11055,7 @@ e.
 dati riguardanti le buone pratiche agricole proposte (compresi il numero e i
 tempi delle applicazioni, il tasso massimo di applicazione e il volume minimo di applicazione dello spray, gli intervalli preraccolta proposti per gli impieghi previsti o i periodi di attesa o di immagazzinamento, nel caso di usi
 post-raccolta) e i dati aggiuntivi sull’applicazione previsti all’allegato 6 numero 3;
+
 153
 
 916.161
@@ -11318,8 +11329,9 @@ d.
 studi sulla tossicità, la patogenicità e l’infettività per gli uccelli.
 
 9BII-2.8.1.2 Effetti tossici dovuti all’azione di tossine o coformulanti
-1 Un prodotto fitosanitario può causare effetti tossici dovuti all’azione di tossine o
+1
 
+Un prodotto fitosanitario può causare effetti tossici dovuti all’azione di tossine o
 coformulanti. Ai fini della valutazione di tali effetti occorre considerare quanto
 segue:
 a.
