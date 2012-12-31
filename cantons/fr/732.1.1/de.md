@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.1"
 title: "Gesetz über die Versicherung der Gebäude gegen Brand und andere Schäden"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/22697/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22702/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5170"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 6. Mai 1965
 
 über die Versicherung der Gebäude gegen Brand und
 andere Schäden
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Botschaft des Staatsrates vom 14. April 1964;
 auf Antrag dieser Behörde,
@@ -24,11 +23,16 @@ beschliesst:
 I. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Versicherungspflicht
+
 1 Alle auf dem Gebiete des Kantons errichteten oder im Bau befindlichen
+
 Gebäude sind gegen die Brandgefahr und gegen die Gefährdung durch
 Elementarereignisse zu versichern.
+
 2 Von dieser Versicherungspflicht sind ausgenommen:
+
 a) die Gebäude, deren Wert den durch die Ausführungsverordnung
 festgesetzten Mindestbetrag nicht erreicht;
 b) die Stadtmauern und die dazu gehörenden Türme;
@@ -42,21 +46,20 @@ Art. 2
 Versicherungswert
 
 1 In der Regel ist jedes Gebäude zum Ersatzwert zu versichern.
-2 Dem Eigentümer ist es allerdings freigestellt, die Versicherung zum
+
+Dem Eigentümer ist es allerdings freigestellt, die Versicherung zum
 Neuwert zu verlangen, entsprechend den Normen dieses Gesetzes.
+2
 
 1
 
 Gebäudeversicherung – G
 
-Art. 3
-
 732.1.1
 
+Art. 3
 Anstaltsmonopol
-
 1 Alle der in Artikel 1 vorgesehenen Verpflichtung unterworfenen Gebäude
-
 sind bei der Kantonalen Gebäudeversicherung (die Gebäudeversicherung)
 zu versichern.
 2 In Anbetracht der Pflichten, welche die Gebäudeversicherung auf dem
@@ -68,13 +71,18 @@ Art. 4
 
 Versicherte Schäden
 
-1
-
 Durch die Versicherung werden die Schäden an Gebäuden gedeckt,
 welche verursacht wurden durch:
+1
+
 a) die Feuersbrunst;
-b) Blitzschlag, das heisst durch direkten Blitzschlag und durch
+b) Blitzschlag, das heisst durch direkten Blitzschlag
 Überspannung atmosphärischen Ursprungs;
+
+und
+
+durch
+
 c) Explosion;
 d) Absturz von Luftfahrzeugen und durch Herabfallen von Gegenständen
 aus denselben;
@@ -155,12 +163,10 @@ Grundpfandgläubiger vorauszugehen haben.
 
 Gebäudeversicherung – G
 
-Art. 7
-
 732.1.1
 
+Art. 7
 Ausschluss von der Neuwertversicherung
-
 Abgesehen von den in Artikel 6 Bst. a und b angeführten Gebäuden, kann
 die Gebäudeversicherung überdies von der Neuwertversicherung
 ausschliessen:
@@ -216,25 +222,28 @@ II. KAPITEL
 Behörden und Ausführungsorgane
 A. Die Kantonale Gebäudeversicherung
 Art. 10
+
 Bezeichnung und Sitz
+
 1 Die Kantonale Gebäudeversicherung (die Gebäudeversicherung) ist eine
+
 öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit, die einer der
 Direktionen des Staatsrats 1) administrativ zugewiesen ist.
+
 2 Ihr Sitz ist in Freiburg.
 1) Heute: Sicherheits- und Justizdirektion.
 
 Art. 11
-
 Zweck
-
 1 Die Gebäudeversicherung hat die Gebäude nach den Vorschriften dieses
-
 Gesetzes zu versichern und die Massnahmen zur Verhütung und
 Bekämpfung von Bränden und Elementarereignissen zu fördern.
 2 Die Versicherung beruht auf dem Grundsatz der Gegenseitigkeit unter den
 Versicherten.
 Art. 12
+
 Organe
+
 Die Gebäudeversicherung kennt folgende Organe:
 a) den Verwaltungsrat;
 b) den Direktor;
@@ -251,9 +260,12 @@ Sekretär.
 3 Der Direktor nimmt mit beratender Stimme an den Sitzungen des
 Verwaltungsrates teil.
 Art. 14
+
 b) Befugnisse
+
 1 Der Verwaltungsrat ist das oberste Organ der Gebäudeversicherung.
 2 Er hat namentlich folgende Befugnisse:
+
 a) Er beschliesst den Voranschlag.
 5
 
@@ -277,18 +289,18 @@ durch den Direktor.
 3 Er kann dem Direktor je nach Wichtigkeit der Fälle gewisse Kompetenzen
 im Bereich der Versicherungen und der Beiträge übertragen.
 Art. 15
-
 Der Direktor
-
-1
-
-Der Direktor wird auf Antrag des Verwaltungsrats vom Staatsrat
+1 Der Direktor wird auf Antrag des Verwaltungsrats vom Staatsrat
 angestellt.
 2 ...
 3 Der Direktor ist mit der operativen Führung der Gebäudeversicherung
+
 beauftragt und nimmt alle Handlungen der laufenden Geschäftsführung vor.
+
 4 Er gewährleistet den Vollzug der Gesetzgebung, die den Tätigkeitsbereich
+
 der Gebäudeversicherung regelt.
+
 Art. 16
 Die Kontrollstelle
 Der Staatsrat bezeichnet die Kontrollstelle, die ihm zuhanden des Grossen
@@ -303,23 +315,24 @@ Art. 18
 
 Das Personal
 
-1
-
 Das Dienstverhältnis des Direktors und des Personals der
 Gebäudeversicherung richtet sich nach der Gesetzgebung über das
 Staatspersonal.
+
+1
+
 6
 
 Gebäudeversicherung – G
 
 732.1.1
 
-2
-
 Die Gebäudeversicherung kann jedoch aus betrieblichen Gründen
 spezifische Bestimmungen erlassen, die von den reglementarischen
 Bestimmungen für das Staatspersonal abweichen. Das Personal der
 Gebäudeversicherung wird vorgängig angehört.
+2
+
 B. Übrige Behörden und Organe
 Art. 19
 Die übrigen mit der Ausführung des Gesetzes betrauten Behörden und
@@ -330,7 +343,9 @@ c) die Bezirksschätzungskommissionen;
 d) der Präsident der Bezirksschätzungskommission;
 e) …
 Art. 20
+
 Staatsrat
+
 Der Staatsrat:
 a) erlässt die Ausführungsverordnungen;
 b) bezeichnet die Direktion, der die Gebäudeversicherung zugewiesen
@@ -348,7 +363,9 @@ g) …
 1) Heute: Sicherheits- und Justizdirektion.
 
 Art. 21
+
 Oberamtmann
+
 Der Oberamtmann:
 a) benachrichtigt die Gebäudeversicherung von allen von ihm erteilten
 Baubewilligungen und von den allfälligen Vorbehalten;
@@ -398,9 +415,10 @@ Artikel 47 und 48;
 e) erstatten ein Gutachten zu den Gesuchen um Neuwertversicherung;
 f) berechnen den Schaden im Anschluss an einen Schadenfall.
 Art. 24
-c) Ausstand
-Ein Mitglied einer Schätzungskommission hat in Ausstand zu treten:
 
+c) Ausstand
+
+Ein Mitglied einer Schätzungskommission hat in Ausstand zu treten:
 8
 
 Gebäudeversicherung – G
@@ -415,7 +433,9 @@ c) wenn es Verwandter oder Verschwägerter des Eigentümers ist bis und
 mit dem zweiten Grad nach ZGB;
 d) wenn es am Ergebnis der Schätzung beteiligt ist.
 Art. 25
+
 Präsident der Bezirksschätzungskommission
+
 Der Präsident der Bezirksschätzungskommission:
 a) bezeichnet von Fall zu Fall die Mitglieder, die zu amten haben (Art. 22
 Abs. 3);
@@ -423,9 +443,7 @@ b) schätzt die Schäden von geringfügiger Bedeutung (Art. 59 Bst. a);
 c) erstellt die Bescheinigung betreffend die Ausführung der Arbeit und
 den Wert des wiedererstellten Gebäudes (Art. 79).
 Art. 26
-
 Entschädigung
-
 Die Entschädigung der Mitglieder der Schätzungsorgane wird vom
 Verwaltungsrat der Gebäudeversicherung festgesetzt.
 III. KAPITEL
@@ -435,32 +453,31 @@ Art. 27
 
 Grundsatz
 
-1
-
 Jedes Gebäude, das gemäss diesem Gesetz versicherungspflichtig ist,
 bildet Gegenstand einer Einschätzung und wird mit einer
 Versicherungsnummer versehen.
-2 Mit dem Gebäude werden ebenfalls die Bestandteile mitversichert
-(Art. 199 EGZGB), unter Vorbehalt der Sondervorschriften, welche die
-Gebäudeversicherung
-nach
-Anhörung
-der
-Freiburgischen
-Generalagentenkammer erlassen kann zwecks einheitlicher Unterstellung
-unter die Gebäude- bzw. die Mobiliarversicherung.
+2 Mit dem Gebäude werden ebenfalls die Bestandteile mitversichert unter
+Vorbehalt der Sondervorschriften, welche die Gebäudeversicherung nach
+Anhörung der Freiburgischen Generalagentenkammer erlassen kann zwecks
+einheitlicher
+Unterstellung
+unter
+die
+Gebäudebzw.
+die
+Mobiliarversicherung.
 3 Die im Bau befindlichen Gebäude werden mit Erteilung der
 Baubewilligung provisorisch versichert, ohne vorausgehende Einschätzung.
 Dasselbe gilt für Umbau und Erweiterungsbauten sowie für
 Wiederaufbauarbeiten und Installationen. Artikel 45 Abs. 3 bleibt
 vorbehalten.
+1
+
 9
 
 Gebäudeversicherung – G
 
 732.1.1
-
-4
 
 Diese provisorische Versicherung wird sofort nach Fertigstellung des
 Gebäudes hinfällig, da alsdann die Einschätzung vorzunehmen ist gemäss
@@ -468,13 +485,11 @@ Artikel 31 Abs. 1 Bst. a und b des vorliegenden Gesetzes.
 5 Von der provisorischen Versicherung gemäss vorstehendem Absatz 3 sind
 ausgeschlossen die Gebäude und Arbeiten, für welche vom Oberamt keine
 Baubewilligung erteilt wurde.
+4
+
 Art. 28
-
 Grundschätzung
-
-1
-
-Die Grundschätzung entspricht dem Ersatzwert des Gebäudes im
+1 Die Grundschätzung entspricht dem Ersatzwert des Gebäudes im
 Zeitpunkt der Einschätzung.
 2 Als Ersatzwert gilt der Kostenaufwand, der für die Erstellung eines
 gleichartigen Gebäudes zur Zeit der Einschätzung bei einer mittleren
@@ -493,6 +508,7 @@ Neuwert
 Wertverminderung zufolge des Alters, des Unterhaltungszustandes oder
 anderer Umstände, die den objektiven Wert vermindern können.
 2 Der Neuwert darf 50 % der Grundschätzung nicht überschreiten.
+
 Art. 30
 
 Versicherungswert
@@ -516,15 +532,21 @@ Gebäudeversicherung – G
 
 B. Die verschiedenen Arten der Einschätzung
 Art. 31
+
 Pflicht des Eigentümers
-1 Jeder Eigentümer ist verpflichtet, der Gebäudeversicherung zwecks
+
+Jeder Eigentümer ist verpflichtet, der Gebäudeversicherung zwecks
 Vornahme der Einschätzung anzumelden:
+
+1
+
 a) jeden Neubau unmittelbar nach dessen Fertigstellung;
 b) jeden Um- oder Erweiterungsbau nach Abschluss der entsprechenden
 Arbeiten;
 c) jedes Gebäude, dessen Versicherungswert nicht mehr dem tatsächlichen
 Wert entspricht.
 2 Jeder Eigentümer hat überdies der Gebäudeversicherung zu melden:
+
 a) die Änderungen, welche die Zweckbestimmung oder die Struktur eines
 Gebäudes oder dessen Umgebung betreffen, sofern diese geeignet sind,
 eine Erhöhung der Gefahren herbeizuführen, und einen
@@ -568,7 +590,9 @@ Wiederaufbaues eines bestehenden Gebäudes.
 Gebäudeversicherung ein Gesuch, die ihrerseits die Bezirkskommission mit
 der Einschätzung betraut.
 Art. 34
+
 Bereits eingeschätzte Gebäude
+
 Eine Neueinschätzung kann erfolgen:
 a) auf Gesuch des Eigentümers;
 b) auf Gesuch der Gebäudeversicherung, sobald ihr die bestehende
@@ -583,8 +607,6 @@ Art. 36
 
 Einschätzung
 
-1
-
 Die Bezirkskommission setzt unter Vorbehalt von Artikel 37 die
 Schätzung des Gebäudes, die zugeteilte Klasse und die Kategorie des
 Gefahrenrisikos fest (Artikel 46); sie lädt den Eigentümer zur Schätzung
@@ -597,6 +619,8 @@ eingeschriebenen Briefes die Schätzungssumme und die Gebäudeklasse
 mit.
 4 Die Kommission eröffnet das Schätzungsprotokoll unverzüglich der
 Gebäudeversicherung.
+1
+
 Art. 37
 Schätzung auf Neuwert
 1 Der Verwaltungsrat der Gebäudeversicherung entscheidet über die
@@ -610,23 +634,23 @@ Gebäudeversicherung – G
 
 732.1.1
 
-2
-
 Er gibt dem Eigentümer durch eingeschriebenen Brief von seinem
 Entscheid Kenntnis.
+
+2
+
 3…
+
 Art. 37bis Reklamation
 …
 Art. 38
-...
 
 Rekurs
 
+...
 Art. 39
 
 Kosten der Einschätzung
-
-1
 
 Die Kosten einer vom Eigentümer begehrten Einschätzung gehen zu
 dessen Lasten. Vor der Einschätzung ist ein in der Verordnung festgesetzter
@@ -635,6 +659,8 @@ Vorschuss zu leisten.
 gehen zu deren Lasten.
 3 Im Staatsratsbeschluss über eine allgemeine Revision ist die allfällige
 Aufteilung der Kosten derselben festzulegen.
+1
+
 Art. 40
 
 Rekurskosten
@@ -648,6 +674,7 @@ Gebührenvorschusses wirksam, ansonst nach dem Schätzungsdatum; der
 Zuschlag der Neuwertversicherung tritt erst mit dem Entscheid des
 Verwaltungsrates in Kraft (Art. 37).
 2 Die Bestimmungen des Artikels 27 Abs. 3 bleiben vorbehalten.
+
 Art. 42
 
 Versicherungspolice
@@ -668,12 +695,12 @@ Gebäudeversicherung – G
 
 732.1.1
 
-2
-
 Die Gemeinden können auf Vorschlag des Verwaltungsrates der
 Gebäudeversicherung durch Staatsratsbeschluss eine Abschrift des
 Verzeichnisses sämtlicher versicherter Gebäude erhalten, sofern sie deren
 Verwendungsnotwendigkeit nachweisen.
+2
+
 Art. 44
 Meldung der Eigentumsübertragung
 Innert kürzester Frist, jedoch spätestens sechs Wochen nach Hinterlegung
@@ -685,15 +712,15 @@ Art. 45
 
 Grundsätze
 
-1
-
 Der Eigentümer muss eine jährliche Prämie und einen Beitrag zur
 Schadensverhütung und -bekämpfung (nachstehend: der Beitrag)
 entrichten, die in Promillen des Versicherungswertes berechnet werden; der
 Ansatz ist abhängig von:
+
+1
+
 a) der Versicherungsklasse des Gebäudes;
 b) den Sondergefahren.
-1bis
 Prämie und Beitrag werden so festgesetzt, dass mit den
 Gesamteinnahmen die Entschädigungen, die Versicherungskosten, die
 Äufnung der Reservefonds und der Entschädigungsfonds sowie ein
@@ -706,6 +733,8 @@ Neuwert.
 2bis Die Zuschlagsprämie zur Deckung gewisser Spezialrisiken kann
 reduziert werden, wenn der Eigentümer oder Mieter im Gebäude
 automatische und anerkannte Alarm- und Löschvorrichtungen anbringt.
+1bis
+
 3 Die Prämie sowie der Beitrag, die für die Gefahrendeckung während den
 
 Aufbau-, Umbau- oder Erweiterungsarbeiten entrichtet werden müssen,
@@ -723,12 +752,14 @@ Art. 46
 
 Gebäudeklassen
 
-1
-
 Die Gebäude werden gemäss den unterschiedlichen Brandgefahren,
 welchen sie je nach Eigenart der verwendeten Materialien ausgesetzt sind,
 in drei Klassen eingeteilt.
+
+1
+
 2 Die Einteilung wird in der Verordnung festgelegt.
+
 Art. 47
 
 Zuschlagsprämie für Sondergefahr
@@ -762,9 +793,7 @@ vorschreibt, oder anderweitig von den Sicherheitsvorschriften abweicht,
 entrichtet eine Zuschlagsprämie nach Massgabe der durch die Verhältnisse
 bedingten erhöhten Gefahren.
 Art. 49
-
 Dauer der Prämien- und Beitragspflicht
-
 Die Prämie und der Beitrag werden geschuldet ab dem 1. Januar eines
 jeden Jahres oder vom ersten Tag des Trimesters an, in welchem die neue
 Schätzung in Kraft tritt, und bis zum 31. Dezember desselben Jahres,
@@ -784,9 +813,12 @@ Vollstreckungstitel
 
 …
 Art. 51
+
 Gesetzliches Pfandrecht
+
 1 Die Zahlung der Prämie und der Zuschlagsprämie sowie des Beitrags wird
-durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 324 EGZGB).
+
+durch ein gesetzliches Grundpfandrecht sichergestellt (Art. 73 EGZGB).
 2
 Die Gebühren und Kosten der Schätzungsrevisionen sind
 miteingeschlossen.
@@ -866,12 +898,8 @@ vermuten oder lässt sie keine genaue Ursache festhalten, so überweist der
 Oberamtmann die Akten unverzüglich der Staatsanwaltschaft, sofern dieser
 sich nicht schon damit befasst hat.
 Art. 58
-
 Zu Untersuchungszwecken notwendige Massnahmen
-
-1
-
-Wenn die Umstände es erfordern und nach Begutachtung durch die
+1 Wenn die Umstände es erfordern und nach Begutachtung durch die
 Staatsanwaltschaft, die Gebäudeversicherung und den Eigentümer ordnet
 der Oberamtmann die Wegräumung der Trümmer an, zwecks Freilegung
 der Gebäudereste und Erleichterung der Untersuchung oder der Schätzung
@@ -891,11 +919,13 @@ Art. 59
 
 Einschätzungsbehörde
 
-1
-
 Nach jedem Schadenereignis wird eine amtliche Schadenermittlung
 vorgenommen.
+
+1
+
 2 Diese Ermittlung erfolgt:
+
 a) durch den Präsidenten der Bezirksschätzungskommission, wenn der
 Schaden einen durch die Ausführungsverordnung zu bestimmenden
 Betrag nicht zu überschreiten scheint;
@@ -907,6 +937,7 @@ b) durch die Bezirksschätzungskommission bei grösseren Schäden.
 3 Dem Gebäudeeigentümer steht das Recht zu, angehört zu werden.
 4 Die Gebäudeversicherung kann sich beim Einschätzungsverfahren
 vertreten lassen.
+
 Art. 60
 
 Ermittlungsfaktoren
@@ -932,11 +963,12 @@ Gebäudeversicherung – G
 
 732.1.1
 
-4
-
 Für Gebäude, die im Umbau begriffen sind, erhöht sich der
 Schadensbetrag, der nach Massgabe der Versicherungssumme errechnet
 wird, entsprechend dem Schaden, der an den Umbauarbeiten entstanden ist.
+
+4
+
 5 Liegt der Versicherungswert eines Gebäudes unter dem Ersatzwert, wird
 die Entschädigung im Verhältnis dazu gekürzt.
 
@@ -951,12 +983,13 @@ Art. 62
 
 Zuschlag für Räumungskosten
 
-1
-
 Für die Kosten der Räumung und Ablagerung der Materialien an der
 nächstgünstigen Stelle richtet die Gebäudeversicherung eine zusätzliche
 Entschädigung aus.
+1
+
 2 Dieser Zuschlag darf 5 % des Schadensbetrages nicht übersteigen.
+
 Art. 63
 Abschätzungsprotokoll
 1 Das Schätzungsorgan erstellt für jede durchgeführte Schadenermittlung
@@ -977,8 +1010,6 @@ Art. 65
 
 Grundsatz
 
-1
-
 Die Entschädigung wird durch den Verwaltungsrat der
 Gebäudeversicherung festgesetzt, nachdem der Schadensbetrag und die
 Ergebnisse der amtlichen Untersuchung über die Brandursachen bekannt
@@ -986,18 +1017,17 @@ sind.
 2 Sie entspricht demgemäss den Vorschriften des im VI. Kapitel
 errechneten Schadens unter Vorbehalt des Artikels 66 und der
 Bestimmungen des VIII. Kapitels.
+1
+
 19
 
 Gebäudeversicherung – G
 
-Art. 66
-
 732.1.1
 
+Art. 66
 Nichtwiederaufbau
-
 1 Wird ein beschädigtes Gebäude nicht wieder aufgebaut, so entspricht die
-
 Entschädigung dem Verkehrswert, höchstenfalls dem Ersatzwert, selbst für
 ein Gebäude, das zum Neuwert versichert gewesen ist. Es wird ein
 Sonderbeitrag gewährt entsprechend den in den letzten zehn Jahren
@@ -1011,9 +1041,7 @@ der ausbezahlten Entschädigung und der Versicherungssumme.
 die Begriffe Verkehrswert, Ersatzwert und Versicherungssumme
 ausschliesslich auf den zerstörten Teil des Gebäudes anwendbar.
 Art. 67
-
 Wiederaufbau an anderer Stelle
-
 Ergibt sich der Wiederaufbau an anderer Stelle im öffentlichen Interesse
 (Sicherheit, Gesundheit, Landschaftsbild usw.) oder aus unausweichlichen
 Rationalisierungsgründen,
@@ -1025,11 +1053,8 @@ die
 Gebäudeversicherung ermächtigen, die Entschädigung in der Weise
 auszurichten, als würde der Bau an der bisherigen Stelle errichtet.
 Art. 68
-
 Mitteilung an Dritte
-
 1 Von jeder bedeutenderen oder vollständigen Zerstörung eines Gebäudes
-
 gibt die Gebäudeversicherung den interessierten Dritten Kenntnis. Sie
 meldet ihnen ebenfalls, wie die Versicherungsleistung ausbezahlt wird.
 2 Als beteiligte Dritte gelten jene, die bei Eintritt des Schadenereignisses im
@@ -1073,6 +1098,7 @@ Unvorsichtigkeit verschuldet haben.
 3 Die Kürzung ist jeweils dem Grad des Verschuldens anzupassen.
 4 Im Rückfall seitens des Eigentümers oder der beteiligten Dritten kann die
 Entschädigung gestrichen werden.
+
 Art. 70
 
 Betrügerische Machenschaften
@@ -1094,11 +1120,12 @@ c) wenn der Versicherte für sein Gebäude auf eine Doppelversicherung
 Anspruch zu erheben versucht.
 Art. 71
 Vorsätzliche Schadenstiftung
-1 Der Versicherte geht seines Anspruches verlustig, wenn der Schaden
+Der Versicherte geht seines Anspruches verlustig, wenn der Schaden
 durch eine vorsätzliche strafbare Handlung, deren Täter, Anstifter oder
 Gehilfe er ist, herbeigeführt oder erhöht worden ist.
 2 Für die Rückerstattung der Versicherungsleistungen und die Kosten der
 Gebäudeversicherung, welche Dritten ausbezahlt worden sind oder zu
+1
 
 21
 
@@ -1109,12 +1136,8 @@ Gebäudeversicherung – G
 zahlen sind, kann er gerichtlich belangt werden. Die Gebäudeversicherung
 tritt in die Rechte Dritter ein bis zur Höhe des geschuldeten Betrages.
 Art. 72
-
 Verhältnis zum Strafverfahren
-
-1
-
-Die Herabsetzung oder Verweigerung der Entschädigung erfolgt
+1 Die Herabsetzung oder Verweigerung der Entschädigung erfolgt
 unabhängig von einem allfälligen Strafverfahren.
 2 Selbst bei Vorliegen eines strafrechtlichen Freispruches wegen
 Unzurechnungsfähigkeit, mangelnden Urteilsvermögens oder aus
@@ -1148,11 +1171,7 @@ ausbezahlt, als sie nicht selber den Schaden als Täter, Mittäter, Anstifter
 oder Gehilfe vorsätzlich oder durch grobe Nachlässigkeit oder
 Unvorsichtigkeit verursacht oder erhöht haben.
 Art. 75
-
 Verfahren
-
-1
-
 Der Verwaltungsrat der Gebäudeversicherung entscheidet über
 Herabsetzung oder Verweigerung der Versicherungsleistung.
 2
@@ -1165,6 +1184,8 @@ Anzeige
 mit
 Empfangsbestätigung des Empfängers dem Eigentümer und den beteiligten
 Dritten in den in Artikel 77 erwähnten Fällen zu eröffnen.
+1
+
 22
 
 Gebäudeversicherung – G
@@ -1177,8 +1198,11 @@ IX. KAPITEL
 Auszahlung der Versicherungsleistung
 A. Anspruchsberechtigte
 Art. 76
+
 Eigentümer
+
 1 Die Versicherungsleistung wird in folgenden Fällen ausschliesslich dem
+
 Eigentümer ausbezahlt:
 a) wenn das Gebäude frei ist von Grundpfandrechten, Grundlasten und
 Grunddienstbarkeiten;
@@ -1201,15 +1225,21 @@ vorgesehenen
 Entschädigungssumme durch den Eigentümer, ist diese bei einem
 Bankinstitut zuhanden eines Baukontos zu hinterlegen.
 Art. 77
+
 Beteiligte Dritte
+
 1 In den Fällen dient die Entschädigungssumme vorab dazu, die beteiligten
+
 Dritten je nach ihrem Rang schadlos zu halten nach Massgabe des
 Schadens, der ihnen dadurch erwächst, dass das Gebäude nicht wieder
 aufgebaut wird oder nur für einen niedrigeren Wertbetrag.
 2 Bei Streitigkeiten wird der Betrag der Entschädigung hinterlegt.
+
 B. Voraussetzungen und Zeitpunkt der Auszahlung
 Art. 78
+
 Unbedeutende Schäden
+
 Sind die Schäden unbedeutend, so wird die Versicherungsleistung nach
 Durchführung der Wiederherstellung auf Vorweisung der durch den
 Präsidenten der Schätzungskommission visierten Rechnungen ausbezahlt.
@@ -1218,24 +1248,18 @@ Präsidenten der Schätzungskommission visierten Rechnungen ausbezahlt.
 
 Gebäudeversicherung – G
 
-Art. 79
-
 732.1.1
 
+Art. 79
 Grössere Schäden
-
 Ist das Gebäude vollständig zerstört oder ist der Schaden von grossem
 Ausmass, schreitet die Gebäudeversicherung erst zur Auszahlung, nachdem
 der Präsident der Schätzungskommission eine Erklärung abgegeben hat
 über die ausgeführten Arbeiten oder den Wert des wiedererstellten
 Gebäudes.
 Art. 80
-
 Wiederaufbau
-
-1
-
-Erreicht das von Grund auf wiedererstellte Gebäude mindestens den
+1 Erreicht das von Grund auf wiedererstellte Gebäude mindestens den
 Versicherungswert des zerstörten, so wird die Versicherungsleistung in drei
 Raten ausbezahlt, wobei die Verordnung die verschiedenen Zeitpunkte
 bestimmt.
@@ -1284,14 +1308,18 @@ Gebäudeversicherung – G
 X. KAPITEL
 Subventionen - Belohnungen - Beiträge
 Art. 84
+
 Subventionen
-1 Die Gebäudeversicherung gewährt Subventionen zur Finanzierung der
+
+Die Gebäudeversicherung gewährt Subventionen zur Finanzierung der
 Massnahmen zur Verhütung und Bekämpfung der Brände.
 2 Den Ansatz dieser Subventionen setzt der Staatsrat in einer
 Sonderverordnung fest.
 3 Der Verwaltungsrat der Gebäudeversicherung legt den Ansatz der
 Subventionen für die Ausbildung der Feuerwehrmänner fest und passt sie
 der Teuerung an.
+1
+
 Art. 85
 
 Verweigerung der Subventionen an Privatpersonen
@@ -1340,7 +1368,10 @@ Art. 87a
 Einsprache
 a) Grundsatz
 1
-Gegen Entscheide der Schätzungskommissionen und der
+Gegen Entscheide
+der
+Schätzungskommissionen und
+der
 Gebäudeversicherung kann innert dreissig Tagen seit Unterzeichnung des
 Protokolls oder Eröffnung des Entscheides bei der Gebäudeversicherung
 Einsprache erhoben werden.
@@ -1355,10 +1386,7 @@ bei.
 Begründung gewähren.
 3 Auf Einsprachen, die weder Begehren noch eine Begründung enthalten,
 wird nicht eingetreten.
-Art. 87c
-
-c) Beschwerde der Einzelperson
-
+Art. 87c c) Beschwerde der Einzelperson
 Gegen Einspracheentscheide der Gebäudeversicherung kann innert dreissig
 Tagen seit Eröffnung des Entscheides beim Kantonsgericht Beschwerde
 geführt werden.
@@ -1372,14 +1400,14 @@ die Einzelperson nicht Einsprache erhoben hat.
 2 Die Beschwerdefrist beträgt dreissig Tage und beginnt mit Ablauf der
 Einsprachefrist zu laufen.
 3 Mit der Beschwerde kann auch die Unangemessenheit gerügt werden.
+
 Art. 87e
 
 b) Anschlussbeschwerde
 
-1
-
 Innert dreissig Tagen seit Zustellung der Beschwerdeschrift der
 Gebäudeversicherung kann die Einzelperson sich der Beschwerde
+1
 
 26
 
@@ -1399,10 +1427,7 @@ dem
 Hauptbeschwerdeführer zur Einreichung seiner Bemerkungen zugestellt.
 3 Die Anschlussbeschwerde wird hinfällig, wenn die Hauptbeschwerde
 zurückgezogen oder nicht darauf eingetreten wird.
-Art. 87f
-
-Eintritt eines Schadenfalles im Verlauf des Verfahrens
-
+Art. 87f Eintritt eines Schadenfalles im Verlauf des Verfahrens
 Solange die Einsprache oder die Beschwerde hängig ist, gilt im Schadenfall
 in bezug auf die Schätzung, den Zuschlag, die Klasse, die
 Spezialrisikokategorie,
@@ -1459,14 +1484,19 @@ Verwaltung
 1 Die Gelder der Gebäudeversicherung sind nach den Bestimmungen des
 
 Gesetzes über den Finanzhaushalt des Staates zu verwalten.
-2 Sie werden nach den Grundsätzen der Sicherheit und des Ertrages
+Sie werden nach den Grundsätzen der Sicherheit und des Ertrages
 angelegt.
+
+2
+
 Art. 91
 Rückversicherung
-1 Die Gebäudeversicherung ist ermächtigt, sich bei Institutionen
+Die Gebäudeversicherung ist ermächtigt, sich bei Institutionen
 rückzuversichern, die genügende Sicherheiten bieten.
 2 Die Rückversicherungsverträge unterstehen der Genehmigung durch den
 Staatsrat.
+1
+
 XII. KAPITEL
 Strafbestimmungen
 Art. 92
@@ -1490,9 +1520,12 @@ der
 Ausführungsverordnung zuwiderhandelt.
 2 Bei Rückfall kann das Bussenmaximum auf 2000 Franken erhöht werden.
 3 Die Widerhandlungen sind strafbar, selbst wenn sie aus Fahrlässigkeit
+
 begangen wurden.
+
 4…
 5…
+
 Art. 93
 
 Vollzugsbehörde
@@ -1513,7 +1546,9 @@ Aufteilung
 XIII. KAPITEL
 Schlussbestimmungen
 Art. 95
+
 Ausführung
+
 Der Staatsrat ist mit der Ausführung des vorliegenden Gesetzes beauftragt,
 welches mit seiner Promulgierung in Kraft treten wird. 1)
 1) Datum
