@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.2"
 title: "Gesetz über die Ruhe an Sonn- und Feiertagen"
 lang: "fr"
-version: "1996-05-01"
-source: "https://www.lexfind.ch/tolv/95303/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/95305/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18859"
 format: "pdf"
 ---
@@ -42,10 +42,10 @@ Sont en outre interdits pendant la durée des offices divins du matin, tous acte
 ou omissions de nature à troubler le culte.
 Art. 4 1
 La police des dimanches et fêtes religieuses s'exerce par les municipalités.
-Art. 5 1
-L'infraction à cette loi est punie par une amende. Celle-ci est prononcée par le
-tribunal de police conformément aux dispositions du code de procédure pénale
-et de la loi sur la procédure et la juridiction administratives.
+Art. 5 1,2
+Les contraventions à la présente loi sont passibles d'une amende prononcée
+par le tribunal de police conformément à la loi sur la procédure et la
+juridiction administratives.
 Art. 6
 Les présidents de commune qui négligeraient sciemment de faire observer la
 présente loi, qui accorderaient des autorisations abusives, ou qui
@@ -70,22 +70,28 @@ Ainsi adopté en Grand Conseil, à Sion, le 9 juillet 1936.
 Le président du Grand Conseil: Ch. Haegler
 Les secrétaires: Jul. Weissen, Edm. Troillet
 Intitulé et modifications
-L sur le repos du dimanche et des jours de
-fête du 9juillet 1936
 1
-L modifiant la L sur la police cantonale du
-23novembre 1995: n.t.: art. 4, 5;
-a.: abrogé; n.: nouveau; n.t: nouvelle teneur
+
+Nouvelle teneur selon la loi sur la police
+cantonale du 23.11.1995
+2
+Nouvelle teneur selon ch. VI de la loi
+modifiant le droit applicable à la poursuite et
+au jugement des contraventions de droit
+cantonal et communal, et au prononcé des
+amendes d'ordre du 13.09.2012
 
 Powered by TCPDF (www.tcpdf.org)
 
 Publication
 RO/VS 1938, 15
+RO/VS 1996, 77
 
 Entrée en
 vigueur
-12.3.1938
+12.03.1938
+1.05.1996
 
-RO/VS 1996, 77
+BO No 39/2023
 
-1.5.1996
+1.01.2013
