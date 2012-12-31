@@ -5,24 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/208"
 title: "Ordinanza del DEFR dell' 11 marzo 2005 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori (OERic-SSS)"
 short: "OERic-SSS"
 lang: "it"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20101101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/208/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-208-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.101.61
-Ordinanza del DFE
+Ordinanza del DEFR
 concernente le esigenze minime per il riconoscimento
 dei cicli di formazione e degli studi postdiploma delle scuole
 specializzate superiori
 (OERic-SSS)1
-dell’11 marzo 2005 (Stato 1° novembre 2010)
+dell’11 marzo 2005 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia (DFE),
-visto l’articolo 29 capoverso 3 della legge federale del 13 dicembre 20022 sulla
+Il Dipartimento federale dell'economia, della formazione e della ricerca (DEFR)2,
+visto l’articolo 29 capoverso 3 della legge federale del 13 dicembre 20023 sulla
 formazione professionale (LFPr);
 visto l’articolo 46 capoverso 2 LFPr in relazione con l’articolo 41 dell’ordinanza del
-19 novembre 20033 sulla formazione professionale (OFPr),
+19 novembre 20034 sulla formazione professionale (OFPr),
 ordina:
 
 Capitolo 1: Oggetto e campo di applicazione
@@ -56,25 +56,22 @@ f.
 
 lavoro sociale e formazione degli adulti;
 
-g.4
-
-arti, arti applicate e design;
-
-h.5 trasporti e traffico.
+g.5 arti, arti applicate e design;
 
 RU 2005 1389
 1
-Introdotta dal n. I dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010 (RU 2010
-4555).
-2
-RS 412.10
-3
-RS 412.101
-4
-Nuovo testo giusta il n. I dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
+Introdotta dal n. I dell’O della DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
+2
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+3
+RS 412.10
+4
+RS 412.101
 5
-Introdotta dal n. I dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
+Nuovo testo giusta il n. I dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
 
 1
@@ -83,6 +80,7 @@ Introdotta dal n. I dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 20
 
 Istruzione speciale
 
+h.6 trasporti e traffico.
 3 Le condizioni particolari, valide per singoli campi secondo il capoverso 2, sono
 
 disciplinate negli allegati della presente ordinanza.
@@ -98,7 +96,6 @@ Obiettivi di formazione
 1 I cicli di formazione e gli studi postdiploma delle scuole specializzate superiori
 
 trasmettono agli studenti le competenze che li abilitano ad assumere in modo autonomo responsabilità tecniche e gestionali nel proprio campo.
-
 2 Sono orientati alla pratica e sviluppano soprattutto la capacità di ragionare in modo
 
 metodico e interdisciplinare, di analizzare i compiti relativi alla professione e di
@@ -132,17 +129,24 @@ Forme d’insegnamento
 1 I cicli di formazione e gli studi postdiploma possono essere offerti a tempo pieno
 
 oppure paralleli all’esercizio di una professione.
-
 2 Lo svolgimento di un ciclo di formazione a tempo parziale presuppone l’esercizio di
 
 un’attività professionale nel relativo settore almeno al 50 percento. Sono fatte salve
 disposizioni particolari contenute negli allegati.
-
 3 L’attività professionale svolta parallelamente ad un ciclo di formazione a tempo
 
 parziale è computata come segue:
+6
 
 2
+
+Introdotta dal n. I dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4555).
+
+Esigenze minime per il riconoscimento dei cicli di formazione
+e degli studi postdiploma delle scuole specializzate superiori
+
+412.101.61
 
 a.
 
@@ -153,11 +157,6 @@ b.
 
 per i cicli di formazione che presuppongono il possesso di un altro titolo del
 livello secondario II: al massimo 1080 ore di studio.
-
-Esigenze minime per il riconoscimento dei cicli di formazione
-e degli studi postdiploma delle scuole specializzate superiori
-
-412.101.61
 
 4 Possono essere riconosciute forme particolari d’insegnamento quali la formazione a
 
@@ -177,16 +176,22 @@ Emanazione di programmi quadro d’insegnamento
 
 1 I cicli di formazione si basano su programmi quadro d’insegnamento.
 2 I programmi quadro d’insegnamento vengono sviluppati ed emanati dagli operatori
-della formazione in collaborazione con le organizzazioni del mondo del lavoro;
-l’Ufficio federale della formazione professionale e della tecnologia (UFFT) li approva
-su richiesta della Commissione federale per le scuole specializzate superiori.
-3 Per gli studi postdiploma possono essere emanati dei programmi quadro d’insegnamento qualora sia previsto negli allegati della presente ordinanza.
 
+della formazione in collaborazione con le organizzazioni del mondo del lavoro; la
+Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)7 li approva
+su richiesta della Commissione federale per le scuole specializzate superiori.
+3 Per gli studi postdiploma possono essere emanati dei programmi quadro d’inse-
+
+gnamento qualora sia previsto negli allegati della presente ordinanza.
 Art. 7
 
 Contenuto dei programmi quadro d’insegnamento
 
 1 I programmi quadro d’insegnamento stabiliscono:
+
+7
+
+8
 
 a.
 
@@ -194,7 +199,7 @@ il profilo professionale e le competenze da raggiungere;
 
 b.
 
-...6
+...8
 
 c.
 
@@ -213,25 +218,26 @@ f.
 i campi tematici di contenuto generale: problemi di parità fra uomo e donna,
 utilizzo duraturo di risorse, competenza interculturale e protezione dell’ambiente, della salute e sicurezza sul lavoro.
 
-2 Possono inoltre stabilire quali certificati di capacità o titoli di studio equivalenti del
-
-livello secondario II rappresentano condizioni per l’ammissione ai cicli di formazione.
-
-3 Considerano gli standard validi internazionalmente per l’esercizio della professione.
-4 Sono verificati periodicamente e adeguati agli sviluppi economici, tecnologici e
-didattici.
-
-6
-
-Abrogata dal n. I dell’O del DFE del 20 set. 2010, con effetto dal 1° nov. 2010
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+Abrogata dal n. I dell’O del DEFR del 20 set. 2010, con effetto dal 1° nov. 2010
 (RU 2010 4555).
 
 3
 
 412.101.61
-Art. 8
 
 Istruzione speciale
+
+2 Possono inoltre stabilire quali certificati di capacità o titoli di studio equivalenti del
+
+livello secondario II rappresentano condizioni per l’ammissione ai cicli di formazione.
+3 Considerano gli standard validi internazionalmente per l’esercizio della professione.
+4 Sono verificati periodicamente e adeguati agli sviluppi economici, tecnologici e
+
+didattici.
+Art. 8
 
 Regolamento di promozione
 
@@ -254,12 +260,10 @@ esami orali o scritti.
 2 Ulteriori esigenze concernenti le procedure di qualificazione finale sono disciplinate
 
 nei programmi quadro d’insegnamento.
-
 3 Gli operatori della formazione disciplinano in dettaglio le procedure di qualifica-
 
 zione. Nella determinazione dei compiti tengono conto dei contenuti e delle prestazioni di formazione richieste del relativo programma d’insegnamento.
 4 Le organizzazioni del mondo del lavoro partecipano alle procedure di qualificazione
-
 finale mettendo a disposizione i periti.
 
 Sezione 3: Periodi di pratica
@@ -267,15 +271,20 @@ Art. 10
 1 Nei cicli di formazione con periodo di pratica gli operatori della formazione sono
 
 responsabili della scelta delle aziende per lo svolgimento della pratica.
-
 2 I requisiti delle aziende per lo svolgimento della pratica sono stabiliti dagli operatori
 
 della formazione.
-
 3 I periodi di pratica sono orientati alle competenze, si svolgono sotto l’assistenza di
 
 specialisti e sotto la supervisione degli operatori della formazione. I campi d’impiego
 e il tipo d’attività sono conformi al livello di formazione degli studenti.
+
+4
+
+Esigenze minime per il riconoscimento dei cicli di formazione
+e degli studi postdiploma delle scuole specializzate superiori
+
+412.101.61
 
 Sezione 4: Operatori della formazione e corpo insegnante
 Art. 11
@@ -285,24 +294,16 @@ Operatori della formazione
 1 La direzione dei cicli di formazione e degli studi postdiploma dispone delle neces-
 
 sarie qualifiche professionali e di conduzione.
-
 2 Le
 
 strutture, i mezzi didattici e i mezzi ausiliari per l’insegnamento devono
 rispondere ai requisiti qualitativi per un insegnamento professionalmente e pedagogicamente di alto livello.
+
 3 La Commissione federale per le scuole specializzate superiori ha la facoltà di
 
 verificare periodicamente in forma appropriata, anche al di fuori di una procedura di
 riconoscimento, se gli operatori della formazione soddisfano i requisiti.
-
-4
-
-Esigenze minime per il riconoscimento dei cicli di formazione
-e degli studi postdiploma delle scuole specializzate superiori
-
 Art. 12
-
-412.101.61
 
 Corpo insegnante
 
@@ -320,16 +321,14 @@ di una formazione pedagogico-professionale e didattica:
 2. di 300 ore di studio se operano a titolo accessorio.
 
 2 Qualora in un settore non esista un titolo di studio come previsto al capoverso 1
-lettera a, l’operatore della formazione può incaricare di questo specifico insegnamento persone in possesso delle conoscenze e dell’esperienza pratica necessarie.
-3 È considerata attività a titolo accessorio un’attività di formazione ai sensi dell’arti-
 
-colo 47 capoversi 1 e 2 OFPr.
+lettera a, l’operatore della formazione può incaricare di questo specifico insegnamento persone in possesso delle conoscenze e dell’esperienza pratica necessarie.
+3 È considerata attività a titolo accessorio un’attività di formazione ai sensi dell’articolo 47 capoversi 1 e 2 OFPr.
 4 Chi svolge in media meno di quattro ore settimanali d’insegnamento, non soggiace
 
 alle disposizioni di cui al capoverso 1 lettera b.
-5 L’UFFT
+5 La SEFRI emana programmi quadro d’insegnamento per la qualificazione degli
 
-emana programmi quadro d’insegnamento per la qualificazione degli
 insegnanti. A tale scopo si basa sugli articoli 48 e 49 capoverso 1 OFPr.
 
 Sezione 5: Ammissione
@@ -351,6 +350,12 @@ un esame attitudinale
 2 Il volume e il contenuto degli esami attitudinali sono disciplinati dagli operatori
 
 della formazione.
+5
+
+412.101.61
+
+Istruzione speciale
+
 3 È fatta salva un’ammissione sulla base di qualifiche equivalenti.
 
 Art. 14
@@ -360,14 +365,7 @@ Studi postdiploma
 1 L’ammissione a uno studio postdiploma presuppone il possesso di un titolo di studio
 
 di livello terziario.
-
 2 È fatta salva l’ammissione sulla base di qualifiche equivalenti.
-
-5
-
-412.101.61
-
-Istruzione speciale
 
 Sezione 6: Diploma e titoli
 Art. 15
@@ -375,11 +373,10 @@ Art. 15
 
 spondente titolo con la menzione «dipl. SSS» oppure «SPD SSS». I titoli possono
 essere completati dalla designazione della specializzazione.
+2 I titoli dei cicli di formazione sono disciplinati negli allegati.9
+3 La SEFRI tiene un registro dei cicli di studio postdiploma riconosciuti e dei relativi
 
-2 I titoli dei cicli di formazione sono disciplinati negli allegati.7
-3 L’UFFT tiene un registro dei cicli di studio postdiploma riconosciuti e dei relativi
-
-titoli legalmente protetti.8
+titoli legalmente protetti.10
 
 Capitolo 3: Procedura di riconoscimento
 Art. 16
@@ -391,11 +388,16 @@ Domanda di riconoscimento
 farne domanda.
 2 La domanda dev’essere presentata all’autorità cantonale competente. Quest’ultima
 
-esprime un parere e lo trasmette insieme alla domanda all’UFFT.
+esprime un parere e lo trasmette insieme alla domanda alla SEFRI.
 3 Le domande di organizzazioni private del mondo del lavoro attive a livello nazionale
 
-sono presentate direttamente all’UFFT.
+sono presentate direttamente alla SEFRI.
 4 Nella domanda sono indicati:
+
+9
+10
+
+6
 
 a.
 
@@ -420,6 +422,15 @@ le qualifiche del corpo insegnante;
 f.
 
 il programma d’insegnamento;
+Nuovo testo giusta il n. I dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4555).
+Introdotta dal n. I dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
+(RU 2010 4555).
+
+Esigenze minime per il riconoscimento dei cicli di formazione
+e degli studi postdiploma delle scuole specializzate superiori
+
+412.101.61
 
 g.
 
@@ -433,41 +444,25 @@ Art. 17
 
 Decisione
 
-L’Ufficio federale decide in merito al riconoscimento su richiesta della Commissione
-federale per le scuole specializzate superiori.
-
-7
-8
-
-6
-
-Nuovo testo giusta il n. I dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
-(RU 2010 4555).
-Introdotta dal n. I dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
-(RU 2010 4555).
-
-Esigenze minime per il riconoscimento dei cicli di formazione
-e degli studi postdiploma delle scuole specializzate superiori
-
+La SEFRI decide in merito al riconoscimento su richiesta della Commissione federale
+per le scuole specializzate superiori.
 Art. 18
-
-412.101.61
 
 Revoca del riconoscimento
 
-1 Qualora le esigenze minime non siano rispettate, l’UFFT fissa un termine per
+1 Qualora le esigenze minime non siano rispettate, la SEFRI fissa un termine per
 
 l’eliminazione delle lacune.
 2 Se
 
 questo termine non è rispettato oppure le lacune non vengono eliminate
-conformemente alle esigenze minime, l’UFFT revoca il riconoscimento. L’autorità
+conformemente alle esigenze minime, la SEFRI revoca il riconoscimento. L’autorità
 cantonale competente viene sentita preventivamente.
 Art. 19
 
 Indicazioni statistiche
 
-1 Gli operatori della formazione mettono a disposizione dell’UFFT, per scopi non
+1 Gli operatori della formazione mettono a disposizione della SEFRI, per scopi non
 
 riferiti a persone, i dati e gli indici necessari:
 a.
@@ -484,9 +479,9 @@ c.
 relativi al finanziamento, compresi i mezzi di terzi, come pure la struttura
 delle uscite e dei costi.
 
-2 Il Dipartimento stabilisce, d’intesa con l’Ufficio federale di statistica, modalità
+2 Il DEFR, d’intesa con l’Ufficio federale di statistica, modalità uniformi di rileva-
 
-uniformi di rilevamento in relazione a elenchi e definizioni di caratteristiche, frequenza e scadenze.
+mento in relazione a elenchi e definizioni di caratteristiche, frequenza e scadenze.
 
 Capitolo 4: Commissione federale per le scuole specializzate superiori
 Art. 20
@@ -499,23 +494,23 @@ Composizione
 
 le regioni linguistiche e i sessi devono essere rappresentati in maniera adeguata.
 4 La Commissione si autocostituisce.
-5 L’UFFT assume la segreteria della Commissione.
-
-Art. 21
-
-Compiti
-
-1 La Commissione esprime il proprio parere, all’attenzione dell’UFFT, sui programmi
-
-quadro d’insegnamento e sulle istanze di riconoscimento federale dei cicli di formazione e studi postdiploma.
-2 In collaborazione con i Cantoni, controlla l’ottemperanza alle condizioni per il
-riconoscimento secondo la presente ordinanza, informandone l’Ufficio federale.
+5 La SEFRI assume la segreteria della Commissione.
 
 7
 
 412.101.61
+Art. 21
 
 Istruzione speciale
+
+Compiti
+
+1 La Commissione esprime il proprio parere, all’attenzione della SEFRI, sui pro-
+
+grammi quadro d’insegnamento e sulle istanze di riconoscimento federale dei cicli di
+formazione e studi postdiploma.
+2 In collaborazione con i Cantoni, controlla l’ottemperanza alle condizioni per il
+riconoscimento secondo la presente ordinanza, informandone la SEFRI.
 
 Capitolo 5: Disposizioni finali
 Art. 22
@@ -524,8 +519,6 @@ Abrogazione del diritto vigente
 
 Sono abrogate le seguenti ordinanze:
 
-9
-10
 11
 12
 13
@@ -535,57 +528,52 @@ Sono abrogate le seguenti ordinanze:
 17
 18
 19
+20
 
 8
 
 a.
 
-ordinanza del 15 marzo 20019 concernente le esigenze minime per il riconoscimento delle scuole specializzate superiori di tecnica;
+ordinanza del 15 marzo 200111 concernente le esigenze minime per il riconoscimento delle scuole specializzate superiori di tecnica;
 
 b.
 
-ordinanza del 14 dicembre 1983 10 concernente le esigenze minime per il
+ordinanza del 14 dicembre 1983 12 concernente le esigenze minime per il
 riconoscimento delle scuole superiori di arti applicate;
 
 c.
 
-ordinanza del 10 luglio 199811 concernente le esigenze minime per il riconoscimento delle scuole specializzate superiori d’economia domestica;
+ordinanza del 10 luglio 199813 concernente le esigenze minime per il riconoscimento delle scuole specializzate superiori d’economia domestica;
 
 d.
 
-ordinanza del 18 dicembre 1986 12 concernente le esigenze minime per il
+ordinanza del 18 dicembre 1986 14 concernente le esigenze minime per il
 riconoscimento delle scuole specializzate superiori del turismo;
 
 e.
 
-ordinanza del 15 marzo 200113 concernente le esigenze minime per il riconoscimento delle scuole specializzate superiori di ristorazione e albergheria;
+ordinanza del 15 marzo 200115 concernente le esigenze minime per il riconoscimento delle scuole specializzate superiori di ristorazione e albergheria;
 
 f.
 
-ordinanza del 15 marzo 200114 concernente le esigenze minime per il riconoscimento delle scuole specializzate superiori di economia;
+ordinanza del 15 marzo 200116 concernente le esigenze minime per il riconoscimento delle scuole specializzate superiori di economia;
 
 g.
 
-ordinanza del 17 agosto 199215 concernente le esigenze minime per il riconoscimento delle scuole superiori d’informatica di gestione;
+ordinanza del 17 agosto 199217 concernente le esigenze minime per il riconoscimento delle scuole superiori d’informatica di gestione;
 
 h.
 
-ordinanza del 15 luglio 199316 concernente le esigenze minime per il riconoscimento delle scuole superiori forestali;
+ordinanza del 15 luglio 199318 concernente le esigenze minime per il riconoscimento delle scuole superiori forestali;
 
 i.
 
-ordinanza del 15 agosto 199617 concernente le esigenze minime per il riconoscimento delle scuole superiori per droghieri;
+ordinanza del 15 agosto 199619 concernente le esigenze minime per il riconoscimento delle scuole superiori per droghieri;
 
 j.
 
-ordinanza del 15 giugno 1994 18 concernente le esigenze minime per la
+ordinanza del 15 giugno 1994 20 concernente le esigenze minime per la
 formazione in orientamento professionale;
-
-k.
-
-ordinanza del 3 marzo 199419 concernente l’attribuzione del titolo di «enologa/enologo» a coloro che hanno assolto la specializzazione in enologia
-presso le scuole d’ingegneria STS.
-
 [RU 2001 1167]
 [RU 1984 95, 1998 1833 art. 2 lett. g]
 [RU 1998 2283]
@@ -596,23 +584,24 @@ presso le scuole d’ingegneria STS.
 [RU 1993 2412]
 [RU 1996 2978, 1998 1833 art. 2 lett. n]
 [RU 1994 1746]
-[RU 1994 1156]
 
 Esigenze minime per il riconoscimento dei cicli di formazione
 e degli studi postdiploma delle scuole specializzate superiori
+
+k.
 
 Art. 23
 
 412.101.61
 
+ordinanza del 3 marzo 199421 concernente l’attribuzione del titolo di «enologa/enologo» a coloro che hanno assolto la specializzazione in enologia
+presso le scuole d’ingegneria STS.
 Disposizioni transitorie
 
 1 Il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole
 
-specializzate superiori da parte del Dipartimento in virtù del diritto anteriore rimane
-ulteriormente valido. Lo stesso vale per i cicli di formazione e gli studi postdiploma
-delle scuole specializzate superiori riconosciuti in virtù del diritto intercantonale.
-
+specializzate superiori da parte del DEFR in virtù del diritto anteriore rimane ulteriormente valido. Lo stesso vale per i cicli di formazione e gli studi postdiploma delle
+scuole specializzate superiori riconosciuti in virtù del diritto intercantonale.
 2 I cicli di formazione e gli studi postdiploma intrapresi prima dell’entrata in vigore
 
 della presente ordinanza e dell’approvazione dei rispettivi programmi quadro
@@ -624,14 +613,18 @@ almeno cinque anni d’insegnamento nell’ambito di un ciclo di formazione dell
 scuole specializzate superiori oppure nel periodo di formazione pratica soddisfano le
 esigenze di cui all’articolo 12.
 4 I titolari di titoli conseguiti presso una scuola specializzata superiore riconosciuta in
-
 virtù del diritto federale o intercantonale anteriore sono legittimati a portare il nuovo
 titolo corrispondente, salvo indicazione contraria menzionata negli allegati.
+
 Art. 24
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2005.
+
+21
+
+[RU 1994 1156]
 
 9
 
@@ -639,7 +632,7 @@ La presente ordinanza entra in vigore il 1° aprile 2005.
 
 Istruzione speciale
 
-Allegato 120
+Allegato 122
 (art. 1 cpv. 3)
 
 Scuole specializzate superiori di tecnica
@@ -721,11 +714,11 @@ ammesso se ha superato un esame attitudinale sulle conoscenze di base richieste 
 ha svolto un’attività pratica di almeno un anno nel rispettivo campo professionale
 prima di iniziare il ciclo di formazione.
 
-20
+22
 
 10
 
-Aggiornato dal n. II cpv. 1 dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
+Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
 
 Esigenze minime per il riconoscimento dei cicli di formazione
@@ -761,7 +754,7 @@ SSS» con l’indicazione complementare della specializzazione.
 
 Istruzione speciale
 
-Allegato 221
+Allegato 223
 (art. 1 cpv. 3)
 
 Scuole specializzate superiori di ristorazione e industria
@@ -792,13 +785,11 @@ Ammissione
 1 Chi possiede un attestato di capacità nel settore, viene ammesso al ciclo di forma-
 
 zione senza esame di ammissione.
-
 2 Chi possiede altri attestati di capacità e altri titoli di studio di livello secondario II è
 
 ammesso se ha superato un esame attitudinale sulle conoscenze di base richieste e se
 ha svolto un’attività pratica di almeno un anno nel rispettivo campo professionale
 prima di iniziare il ciclo di formazione.
-
 3 Per i cicli di formazione paralleli all’esercizio della professione la procedura di
 
 ammissione può essere sostituita con un periodo di prova di sei mesi.
@@ -814,11 +805,11 @@ Procedura di qualificazione
 È ammesso alla procedura di qualificazione chi ha frequentato integralmente il ciclo
 di formazione.
 
-21
+23
 
 12
 
-Aggiornato dal n. II cpv. 1 dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
+Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
 
 Esigenze minime per il riconoscimento dei cicli di formazione
@@ -860,7 +851,7 @@ dipl. SSS»
 
 Istruzione speciale
 
-Allegato 322
+Allegato 324
 (art. 1 cpv. 3)
 
 Scuole specializzate superiori di economia
@@ -918,7 +909,6 @@ Ammissione
 1 È ammesso al ciclo di formazione «economia aziendale» chi, oltre al titolo di studio
 
 di livello secondario II, ha almeno due anni di esperienza professionale nel settore.
-
 2 È ammesso al ciclo di formazione «conduzione di drogheria» chi, oltre al titolo di
 
 studio di livello secondario II, ha almeno un anno di esperienza professionale nel
@@ -931,7 +921,7 @@ Procedura di qualificazione
 Le procedure di qualificazione per i cicli di formazione e gli studi postdiploma
 consistono in:
 
-22
+24
 
 14
 
@@ -944,7 +934,7 @@ b.
 un esame orale inteso come colloquio specifico sul lavoro di diploma oppure
 esami scritti.
 
-Aggiornato dal n. II cpv. 1 dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
+Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
 
 Esigenze minime per il riconoscimento dei cicli di formazione
@@ -1017,7 +1007,7 @@ j. amministrazione doganale:
 
 Istruzione speciale
 
-Allegato 423
+Allegato 425
 (art. 1 cpv. 3)
 
 Scuole specializzate superiori di agricoltura ed
@@ -1075,11 +1065,11 @@ b. economia forestale:
 «forestale dipl. SSS»/
 «forestale dipl. SSS»
 
-23
+25
 
 16
 
-Aggiornato dal n. II cpv. 1 dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
+Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
 
 412.101.61
@@ -1087,7 +1077,7 @@ Aggiornato dal n. II cpv. 1 dell’O del DFE del 20 set. 2010, in vigore dal 1°
 Esigenze minime per il riconoscimento dei cicli di formazione
 e degli studi postdiploma delle scuole specializzate superiori
 
-Allegato 524
+Allegato 526
 (art. 1 cpv. 3)
 
 Scuole specializzate superiori per le professioni sanitarie
@@ -1162,9 +1152,9 @@ un colloquio d’esame.
 
 d’esame e almeno in un lavoro di diploma o di progetto orientato alla pratica.
 
-24
+26
 
-Aggiornato dal n. II cpv. 1 dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
+Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
 
 17
@@ -1177,7 +1167,9 @@ Istruzione speciale
 
 Titoli
 
-1 I cicli di formazione portano al conseguimento dei seguenti titoli legalmente protetti:
+1 I cicli di formazione portano al conseguimento dei seguenti titoli legalmente pro-
+
+tetti:
 Ciclo di formazione
 
 Titolo
@@ -1229,7 +1221,7 @@ i. soccorso sanitario:
 miere con diploma di livello 1» non sono legittimati a portare il nuovo titolo di
 «infermiera dipl. SSS»/«infermiere dipl. SSS». È fatta salva una procedura volta a
 stabilire l’equipollenza delle qualifiche già acquisite, procedura che deve essere
-approvata dall’UFFT e svolta dagli operatori della formazione. Il periodo per lo
+approvata dalla SEFRI e svolta dagli operatori della formazione. Il periodo per lo
 svolgimento della procedura scade il 31 dicembre 2011.
 
 18
@@ -1239,7 +1231,7 @@ e degli studi postdiploma delle scuole specializzate superiori
 
 412.101.61
 
-Allegato 625
+Allegato 627
 (art. 1 cpv. 3)
 
 Scuole specializzate superiori di lavoro sociale e
@@ -1307,9 +1299,9 @@ un colloquio d’esame.
 d’esame e almeno in un lavoro di diploma o un lavoro finale orientato alla pratica o ad
 un progetto.
 
-25
+27
 
-Aggiornato dal n. II cpv. 1 dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
+Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
 
 19
@@ -1357,7 +1349,7 @@ e degli studi postdiploma delle scuole specializzate superiori
 
 412.101.61
 
-Allegato 726
+Allegato 728
 (art. 1 cpv. 3)
 
 Scuole specializzate superiori di arti, arti applicate e design
@@ -1397,6 +1389,7 @@ recitazione.
 Ammissione
 
 1 Gli studenti che dimostrano di possedere un talento artistico straordinario, possono
+
 essere ammessi in via eccezionale anche senza titolo di studio di livello secondario II.
 Gli operatori della formazione fissano le condizioni.
 2 L’ammissione ad un ciclo di formazione è subordinata a un esame attitudinale. In
@@ -1425,9 +1418,9 @@ un colloquio d’esame o una presentazione.
 
 d’esame e almeno in un lavoro di diploma o di progetto orientato alla pratica.
 
-26
+28
 
-Aggiornato dal n. II cpv. 1 dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
+Aggiornato dal n. II cpv. 1 dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
 
 21
@@ -1482,7 +1475,7 @@ e degli studi postdiploma delle scuole specializzate superiori
 
 412.101.61
 
-Allegato 827
+Allegato 829
 (art. 1 cpv. 3)
 
 Scuole specializzate superiori di traffico e trasporti
@@ -1539,9 +1532,9 @@ Procedura di qualificazione
 È ammesso alla procedura di qualificazione chi ha frequentato integralmente il ciclo
 di formazione.
 
-27
+29
 
-Introdotto dal n. II n. II cpv. 2 dell’O del DFE del 20 set. 2010, in vigore dal 1° nov. 2010
+Introdotto dal n. II n. II cpv. 2 dell’O del DEFR del 20 set. 2010, in vigore dal 1° nov. 2010
 (RU 2010 4555).
 
 23
