@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "151.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrates und der Direktionen"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/151.1/versions/733/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/151.1/versions/1131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20901"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss über die Geschäftsordnung des Regierungsrates und der Direktionen
 
-Vom 25. April 1949 (Stand 1. Januar 2008)
+Vom 25. April 1949 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -291,7 +291,7 @@ beschliesst:
 - 1. die Aufsicht über den Bestand der kantonalen Behörden, Beamten und Angestellten;
 - 2. die Aufsicht über die Wahlen und Abstimmungen;
 - 3. die Aufsicht über sämtliche Gemeindeangelegenheiten, insbesondere über das Rechnungswesen der Einwohner- und Bürgergemeinden;
-- 4. die Aufsicht über das Armen-, Fürsorge- und Vormundschaftswesen;
+- 4. \* die Aufsicht über das Sozialwesen und den Kindes- und Erwachsenenschutz;
 - 5. die Aufsicht über das Zivilstands- und Bürgerrechtswesen;
 - 6. die Aufsicht über die Stiftungen, soweit sie Sache des Kantons ist;
 - 7. die Aufsicht über das Staatsarchiv[^4].
@@ -482,6 +482,7 @@ GS 16, 281
 | 31.08.2006 | 01.01.2008 | § 51 Abs. 1, 5. | geändert | GS 29, 435 |
 | 30.11.2006 | 01.01.2008 | § 47 | totalrevidiert | GS 29, 33 |
 | 29.03.2007 | 01.01.2007 | § 11 Abs. 1, 2. | geändert | GS 29, 203 |
+| 26.01.2012 | 01.01.2013 | § 42 Abs. 1, 4. | geändert | GS 31, 441 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -490,6 +491,7 @@ GS 16, 281
 | Erlass | 25.04.1949 | 01.07.1949 | Erstfassung | GS 16, 281 |
 | § 11 Abs. 1, 2. | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
 | § 36 | 05.11.1959 | 01.01.1960 | totalrevidiert | GS 17, 554 |
+| § 42 Abs. 1, 4. | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 | § 44 | 05.11.1959 | 01.01.1960 | totalrevidiert | GS 17, 554 |
 | § 45 | 05.11.1959 | 01.01.1960 | aufgehoben | GS 17, 554 |
 | § 46 Abs. 1, 6. | 30.05.1985 | 01.07.1985 | eingefügt | GS 22, 695 |
