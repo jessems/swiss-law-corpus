@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/80568/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/80569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16302"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 113.112
 Verordnung über die politischen Rechte
 (VpR)
-Vom 28. Oktober 1996 (Stand 1. Juli 2010)
+Vom 28. Oktober 1996 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Artikel 79 Absatz 2 der Kantonsverfassung vom 8. Juni 19861).
+gestützt auf Artikel 79 Absatz 2 der Kantonsverfassung vom 8. Juni 1986 1).
 beschliesst:
 
 1. Stimmfähigkeit und Stimmberechtigung
@@ -56,8 +56,8 @@ den Aufenthalt in einem Alters- oder Pflegeheim.
 2
 Einen politischen Wohnsitz, der nicht dem zivilrechtlichen entspricht,
 können insbesondere haben:
-a)
-Bevormundete;
+a)*
+Personen, die unter umfassender Beistandschaft stehen;
 b)
 Wochenaufenthalter, namentlich Studenten und Studentinnen;
 c)
@@ -116,9 +116,10 @@ Schweizerbürgerrecht erwerben.
 Diese Meldungen haben auch an die Stimmregisterführer oder -führerinnen der Bürger- oder Kirchgemeinden zu erfolgen, wenn es sich um Ortsbürger oder -bürgerinnen beziehungsweise um Konfessionsangehörige
 handelt.
 5
-Die Gerichte haben Entmündigungen wegen Geisteskrankheit oder Geistesschwäche (Art. 369 ZGB) oder deren Aufhebungen nach Eintritt der
-Rechtskraft den Stimmregisterführern oder -führerinnen der zuständigen
-Gemeinden (Einwohner-, Bürger- und Kirchgemeinde) zu melden.
+Die Erwachsenenschutzbehörden melden den Stimmregisterführern oder
+-führerinnen der zuständigen Gemeinden (Einwohner-, Bürger- und Kirchgemeinde), wenn sie für Personen, die dauernd urteilsunfähig sind,
+rechtskräftig eine umfassende Beistandschaft errichtet oder aufgehoben
+haben. *
 6
 Der Stimmregisterführer oder die -führerin hat eine Person, die vom
 Stimmrecht ausgeschlossen ist und aus der Gemeinde wegzieht, der zuständigen ausserkantonalen Behörde oder Amtsstelle zu melden.
@@ -139,7 +140,7 @@ G § 10
 1
 Niemand darf in zwei gleichartigen Gemeinden zugleich im Stimmregister eingetragen sein.
 2
-Der Stimmregisterführer oder die Stimmregisterführerin hat die Stimmberechtigung nötigenfalls bei den Behörden der Heimatgemeinden, bei weiteren Wohngemeinden oder Behörden (Gerichte, Vormundschaftsbehörden usw.) abzuklären.
+Der Stimmregisterführer oder die Stimmregisterführerin hat die Stimmberechtigung nötigenfalls bei den Behörden der Heimatgemeinden, bei weiteren Wohngemeinden oder Behörden (Gerichte, Erwachsenenschutzbehörden usw.) abzuklären.*
 § 10
 
 Rechtliches Gehör
@@ -429,7 +430,7 @@ Die Wahllokale sind pünktlich zur festgesetzten Zeit zu schliessen; die anwesen
 2. Vorzeitige Wahl- und Stimmabgabe
 G § 87
 1
-Bei vorzeitiger Stimmabgabe ist der Zugang zur Urne oder zur Abgabestelle mindestens während einer Stunde pro Tag zu ermöglichen.
+Bei vorzeitiger Stimmabgabe ist der Zugang zur Urne oder zur Abgabe stelle mindestens während einer Stunde pro Tag zu ermöglichen.
 § 36
 
 Vorbereitungen des Wahlbüros zur Wahl- und Stimmabgabe
@@ -657,7 +658,7 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1997 in Kraft. Vorbehalten bleibt das
 Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 19. Dezember 1996 unbenutzt abgelaufen.
-Von der Bundeskanzlei genehmigt am 12. November 1996.1)
+Von der Bundeskanzlei genehmigt am 12. November 1996. 1)
 
 1)
 
@@ -667,7 +668,7 @@ Bundesgenehmigung der Änderungen vom 6. April 2004 am 5. Juli 2004; vom 2.
 März 2010 am 12. März 2010.
 
 113.112
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 06.04.2004
 06.04.2004
@@ -675,6 +676,9 @@ Beschluss
 02.03.2010
 02.03.2010
 02.03.2010
+03.09.2012
+03.09.2012
+03.09.2012
 
 Inkrafttreten
 01.08.2004
@@ -683,6 +687,9 @@ Inkrafttreten
 01.07.2010
 01.07.2010
 01.07.2010
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 23
@@ -691,6 +698,9 @@ Element
 §6
 Titel 14bis
 § 39bis
+§ 4 Abs. 2, a)
+§ 7 Abs. 5
+§ 9 Abs. 2
 
 Änderung
 totalrevidiert
@@ -699,16 +709,24 @@ geändert
 totalrevidiert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
 
 13
 
 113.112
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
+§ 4 Abs. 2, a)
 §6
+§ 7 Abs. 5
+§ 9 Abs. 2
 § 23
 § 26
 Titel 14bis
@@ -718,7 +736,10 @@ Titel 14bis
 14
 
 Beschluss
+03.09.2012
 02.03.2010
+03.09.2012
+03.09.2012
 06.04.2004
 06.04.2004
 02.03.2010
@@ -726,7 +747,10 @@ Beschluss
 06.04.2004
 
 Inkrafttreten
+01.01.2013
 01.07.2010
+01.01.2013
+01.01.2013
 01.08.2004
 01.08.2004
 01.07.2010
@@ -734,7 +758,10 @@ Inkrafttreten
 01.08.2004
 
 Änderung
+geändert
 totalrevidiert
+geändert
+geändert
 totalrevidiert
 totalrevidiert
 eingefügt
@@ -742,4 +769,7 @@ eingefügt
 geändert
 
 GS Fundstelle
+GS 2012, 55
+GS 2012, 55
+GS 2012, 55
 -
