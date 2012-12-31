@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 25"
 title: "Loi sur les droits de succession"
 lang: "fr"
-version: "2012-02-21"
-source: "https://www.lexfind.ch/tolv/173769/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/173772/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31275"
 format: "pdf"
 ---
@@ -101,10 +101,11 @@ Art. 6A (27) Exonération de certains bénéficiaires
 
 a) du conjoint survivant;
 b) des parents en ligne directe; l'enfant adopté au sens du code civil suisse a le statut d'un enfant de l'adoptant, même si l'adoption n'est prononcée qu'après le décès de celui-ci;
-l'enfant mineur placé en vue d'une future adoption peut bénéficier, sur demande, du même statut que l'enfant adopté s'il est établi par une attestation de l'autorité tutélaire que le
-placement était effectivement fait en vue d'adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions d'application.
-2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des trois dernières décisions de taxation définitives au jour du décès, le défunt était au bénéfice d'une imposition d'après
-la dépense au sens de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(33).
+l'enfant mineur placé en vue d'une future adoption peut bénéficier, sur demande, du même statut que l'enfant adopté s'il est établi par une attestation du Tribunal de protection de
+l’adulte et de l’enfant que le placement était effectivement fait en vue d'adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions
+d'application.(39)
+2 L'alinéa 1 n'est pas applicable lorsque, selon l'une ou l'autre des 3 dernières décisions de taxation définitives au jour du décès, le défunt était au bénéfice d'une imposition d'après la
+dépense au sens de l'article 14 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009(33).
 Art. 7 Exonérations de base
 1 Lorsque les conditions à l'exonération selon l'article 6A, alinéa 1, ne sont pas réunies, sont exempts de tous droits pour les successions ouvertes dans le canton de Genève : (27)
 a) les parts héréditaires, legs, assurances, rentes et autres libéralités d'une valeur n'excédant pas 5 000 F pour tout successible de la première catégorie visée à l'article 17; le
@@ -115,7 +116,7 @@ c) les legs et parts héréditaires d’une valeur n’excédant pas 500 F par a
 d) la première tranche des parts héréditaires, legs, assurances, rentes et autres libéralités, à concurrence de 10 000 F au total, revenant à un descendant mineur, s’il est héritier
 légal;
 e) la première tranche de 1 000 F de toute libéralité faite par le disposant à tout employé de maison qui est ou a été au service personnel du défunt ou de son conjoint. Toutefois,
-cette tranche est portée à 5 000 F si le contrat de travail, aux conditions ci-dessus, a duré au moins dix ans; les absences pour cause de force majeure ne sont pas déduites de
+cette tranche est portée à 5 000 F si le contrat de travail, aux conditions ci-dessus, a duré au moins 10 ans; les absences pour cause de force majeure ne sont pas déduites de
 cette période, même s’il y a eu rupture momentanée du contrat.
 2 Les exonérations prévues ci-dessus ne sont pas applicables aux transmissions de biens dépendant de successions ouvertes hors du canton de Genève. Dans ce cas, le montant qui,
 de ce chef, n’est pas exonéré est assujetti aux droits sans exonération de base, aux taux prévus pour la première tranche de la catégorie correspondante.
@@ -142,7 +143,6 @@ Principe
 
 Les immeubles et droits immobiliers sont estimés à leur valeur vénale au jour du décès.
 Art. 10A(13) Exception
-
 1 Les immeubles et droits immobiliers ruraux sont estimés à leur valeur de rendement au jour du décès pour autant que l’héritier ou les héritiers continuent à les exploiter ou à les faire
 exploiter à des fins exclusivement agricoles durant dix ans, au moins, dès la date du décès.
 2 Si, dans cette période, l’héritier ou les héritiers cessent partiellement ou totalement l’exploitation, sauf pour cause de décès, l’administration perçoit les droits de succession tels qu’ils
@@ -198,6 +198,7 @@ Réversibilité de l’exercice de l’usufruit – Cas analogues
 Assurances et rentes différées
 
 11 Les assurances et rentes différées sont estimées à leur valeur de rachat.
+
 Capitalisation des rentes viagères et des pensions
 
 12 Dans les constitutions de rentes viagères, pensions et autres prestations périodiques, le capital est évalué à raison de :
@@ -417,8 +418,9 @@ d’héritiers légaux, sont, dans tous les cas, taxées au taux de 2% sur la tr
 ainsi que pour le père et la mère du conjoint, le droit est doublé.(27)
 7 L’enfant adopté au sens du code civil suisse a le statut d’un enfant de l’adoptant, même si l’adoption n’est prononcée qu’après le décès de celui-ci. (27)
 8 L’enfant d’un des époux que l’autre a adopté, ou l’enfant qu’ils ont adopté tous les deux est réputé issu de leur mariage. (27)
-9 L’enfant mineur placé en vue d’une future adoption peut bénéficier, sur demande, du même statut que l’enfant adopté; il doit établir par une attestation de l’autorité tutélaire que le
-placement était effectivement fait en vue d’adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions d’application.(27)
+9 L’enfant mineur placé en vue d’une future adoption peut bénéficier, sur demande, du même statut que l’enfant adopté; il doit établir par une attestation du Tribunal de protection de
+l’adulte et de l’enfant que le placement était effectivement fait en vue d’adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions
+d’application.(39)
 Art. 18(27)
 Art. 19 3e catégorie : frères et soeurs
 1 Le tarif des droits de succession entre frères et soeurs est fixé à :
@@ -522,8 +524,8 @@ l'exonération de base.(27)
 à 2 F.
 4 Pour les successions ouvertes hors du canton de Genève, les dispositions de l’article 7, alinéa 2, demeurent applicables.
 Art. 24 Donations antérieures au décès
-Lorsqu’un donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs. Toutefois,
 
+Lorsqu’un donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs. Toutefois,
 pour le calcul des droits sur la part héréditaire ou le legs, il n’est pas tenu compte des donations dont l’enregistrement remonte à plus de dix ans avant le décès.
 Art. 25 Rentes conclues dans les 90 jours avant le décès
 1 Les aliénations à fonds perdus de biens quelconques, dont le prix consiste, en tout ou partie, dans le paiement d’une rente viagère ou temporaire ou de toute autre prestation
@@ -589,8 +591,8 @@ Art. 31 Déclarant
 a) tout héritier légal ou institué, tout attributaire de biens, tout héritier grevé ou appelé, tout usufruitier;
 b) tout héritier présomptif d’une personne déclarée absente;
 c) tout bénéficiaire ou attributaire d’assurance ou de rente imposable en vertu de la présente loi, tout bénéficiaire de libéralité;
-d) l’exécuteur testamentaire, le tuteur, le curateur, l’administrateur, le liquidateur de la succession et tout autre mandataire régulièrement constitué ou représentant désigné par
-l’autorité compétente.
+d) l’exécuteur testamentaire, le tuteur d’enfants, le curateur, l’administrateur, le liquidateur de la succession et tout autre mandataire régulièrement constitué ou représentant
+désigné par l’autorité compétente.(39)
 2 Le dépôt de la déclaration par l’une des personnes visées à l’alinéa 1 dispense les autres de cette formalité.
 3 La demande de bénéfice d’inventaire ou de liquidation officielle ne dispense pas le déclarant de déposer la formule de déclaration.
 4 L’obligation de déposer la déclaration subsiste dans le cas où :
@@ -598,9 +600,9 @@ a) la succession paraît déficitaire;
 b) la succession ne présente pas d’actif imposable;
 c) la succession peut être exonérée des droits.
 Art. 32 Délais
-1 Le délai pour la remise des déclarations de succession est de trois mois, à dater du décès, pour les successions ouvertes dans le canton de Genève et de six mois pour les
-successions ouvertes hors du canton.
-2 Pour les déclarations d’absence, le délai est de trois mois à partir du jour où le jugement déclaratif d’absence est devenu définitif.
+1 Le délai pour la remise des déclarations de succession est de 3 mois, à dater du décès, pour les successions ouvertes dans le canton de Genève et de 6 mois pour les successions
+ouvertes hors du canton.
+2 Pour les déclarations d’absence, le délai est de 3 mois à partir du jour où le jugement déclaratif d’absence est devenu définitif.
 3 L’accomplissement de la formalité de remise de la déclaration n’emporte pas renonciation au droit d’accepter la succession sous bénéfice d’inventaire, de demander la liquidation
 officielle, de répudier la succession, de discuter ou d’attaquer la validité d’un testament ou d’un legs.
 4 Dans des cas exceptionnels, le directeur de l’administration de l’enregistrement et du timbre est autorisé à prolonger les délais fixés pour le dépôt de la déclaration de succession.
@@ -614,15 +616,15 @@ préjudice des peines prévues par le code pénal.
 Exceptions
 
 3 Par exception, les fonctionnaires de l’administration de l’enregistrement et du timbre communiquent :
-a) aux administrations fiscales fédérales,
+a) aux administrations fiscales fédérales;
 b) aux divers départements de l’administration cantonale genevoise,
-tout renseignement utile à leurs services, à condition qu’une disposition légale oblige les fonctionnaires de l’administration de l’enregistrement et du timbre à cette communication.
 
+tout renseignement utile à leurs services, à condition qu’une disposition légale oblige les fonctionnaires de l’administration de l’enregistrement et du timbre à cette communication.
 4 Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs.
 5 Le directeur de l’administration de l’enregistrement et du timbre communique tout renseignement ou extrait concernant les successions :
 a) sur leur demande, aux ayants droit qui justifient de leurs qualités;
-b) en vertu d’une ordonnance motivée, aux juges de paix, aux présidents du Tribunal tutélaire, (22) du Tribunal de première instance et de la Cour de justice du canton de
-Genève, pour les causes portées devant eux.
+b) en vertu d’une ordonnance motivée, aux juges du Tribunal de protection de l’adulte et de l’enfant, du Tribunal de première instance et de la Cour de justice du canton de
+Genève, pour les causes portées devant eux.(39)
 Art. 34 Obligations de l’état civil
 1 L’officier de l’état civil est tenu, dès qu’il a connaissance du décès d’une personne habitant le canton de Genève, d’en aviser immédiatement l’administration de l’enregistrement et du
 timbre ainsi que le juge de paix, même si l’acte de décès n’a pas encore été dressé.
@@ -671,16 +673,16 @@ Art. 43 Bordereau
 3 Il indique les modalités et les délais de réclamation et de recours.
 Art. 44 Mesures de sûreté
 1 Les mesures de sûreté sont, outre les mesures conservatoires prévues par la loi fédérale sur la poursuite pour dettes et la faillite :
-a) la mise sous scellés,
-b) l’inventaire au décès, au sens des articles 62 à 67 de la loi de procédure fiscale, du 4 octobre 2001, (26)
-c) la mainmise,
+a) la mise sous scellés;
+b) l’inventaire au décès, au sens des articles 62 à 67 de la loi de procédure fiscale, du 4 octobre 2001; (26)
+c) la mainmise;
 d) l’hypothèque légale.
 2 Ces mesures sont requises par le directeur de l’administration de l’enregistrement et du timbre et levées par lui dès qu’il ne les juge plus nécessaires.
 Art. 45 Mise sous scellés
 1 Le directeur de l’administration de l’enregistrement et du timbre peut, s’il y a lieu de craindre la disparition d’éléments de la succession, faire procéder à la mise sous scellés
 immédiate des biens à inventorier.
-2 Les scellés sont apposés conformément aux dispositions des articles 58 à 68 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre
-2010.(35)
+2 Les scellés sont apposés conformément aux dispositions des articles 94 à 104 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre
+2012.(39)
 Art. 46(26)
 Art. 47 Mainmise
 1 Indépendamment des mesures conservatoires prévues aux articles 45 et 46, le directeur de l’administration de l’enregistrement et du timbre peut, dans toute succession dont les
@@ -694,11 +696,10 @@ c) en cas de refus de l’ayant droit ou de son mandataire de fournir les justif
 intérêts, amendes, frais et émoluments dont le recouvrement s’opère comme à l’égard de tout débiteur de droits de succession.(4)
 Art. 48(37) Hypothèque légale
 1 La part des droits de succession, qui se rapporte à des immeubles, est au bénéfice d'une hypothèque légale sans inscription au sens de l'article 836 du code civil suisse et dans les
-termes prévus par l’article 160 de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
+termes prévus par l'article 147 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(39)
 2 L’hypothèque légale ne peut viser que des immeubles dont le défunt était propriétaire.
 
 Titre VIII Pénalités
-
 Art. 49(19) Inobservation des délais de déclaration
 Celui qui, tenu par la présente loi de déposer une déclaration de succession, n’accomplit pas cette formalité dans les délais prescrits, alors même qu’il résulte de l’état de cette
 succession qu’elle n’est passible d’aucun droit, est passible d’une amende égale à un vingtième du montant total des droits, mais de 100 F au minimum.
@@ -746,8 +747,8 @@ succession.
 Art. 54 Solidarité
 1 Dans tous les cas, les héritiers légaux et institués sont tenus, solidairement et sur tous leurs biens, au paiement des droits, intérêts, frais et émoluments dus sur les parts héréditaires,
 legs, rentes et autres libéralités.
-2 Les héritiers, usufruitiers, légataires, bénéficiaires et attributaires d’assurances, de rentes et de libéralités, les tuteurs et curateurs, administrateurs d’office et liquidateurs officiels, par
-le fait desquels des contraventions ont eu lieu, en sont personnellement responsables.
+2 Les héritiers, usufruitiers, légataires, bénéficiaires et attributaires d’assurances, de rentes et de libéralités, les tuteurs d’enfants et les curateurs, administrateurs d’office et liquidateurs
+officiels, par le fait desquels des contraventions ont eu lieu, en sont personnellement responsables. (39)
 Art. 55 Usufruit
 Dans le cas où tout ou partie d’une succession est grevée d’usufruit, l’avance des droits est faite par la masse héréditaire.
 Art. 56 Recours contre les légataires autres bénéficiaires
@@ -785,7 +786,6 @@ Maintien du droit de recours de l’Etat
 
 3 Le fait, par l’administration de l’enregistrement et du timbre, de recevoir en paiement tout ou partie des droits contestés n’emporte pas renonciation par l’Etat au droit de recourir aux
 instances compétentes.
-
 Art. 61A(19) Intérêts
 1 Le montant des droits (y compris les centimes additionnels) porte intérêt au taux fixé selon les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts
 des personnes physiques et des personnes morales, du 26 juin 2008, dès l’expiration des délais prescrits à l’article 60, alinéa 1. (31)
@@ -871,9 +871,9 @@ s’appliquent.(35)
 Art. 72 Prolongation de délais
 1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur ou l’ayant droit établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été
 empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement.
+
 2 (32)
 3 Le conseiller d’Etat chargé du département des finances (21) statue sur la prolongation du délai en matière de réclamation tardive.
-
 4 Le Tribunal administratif de première instance (38) statue sur la prolongation du délai en matière de recours tardif. (32)
 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 67 et 68.
 Art. 73 Prescription en matière fiscale
@@ -971,6 +971,7 @@ des personnes physiques, du 27 septembre 2009 » : 5/3, 6A/2
 36. n.t. : rectification selon 7C/1, B 2 05 (67 (note), 67/1, 68 (note), 68/1)
 37. n.t. : 48
 38. n.t. : rectification selon 7C/1, B 2 05 (72/4)
+39. n.t. : 6A/1b, 17/9, 31/1d, 33/5b, 45/2, 48/1, 54/2
 
 24.09.1965
 16.03.1967
@@ -1049,9 +1050,11 @@ des personnes physiques, du 27 septembre 2009 » : 5/3, 6A/2
 01.01.2011
 18.11.2011
 21.02.2012
+11.10.2012
 
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2012
 21.02.2012
+01.01.2013
