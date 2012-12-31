@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "101.1"
 title: "Verfassung des Kantons Bern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/130254/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/130258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23149"
 format: "pdf"
 ---
@@ -1415,10 +1415,18 @@ falls dies das kantonale Recht zulässt.
 Art. 108
 Bestand, Gebiet und Vermögen
 1 Bestand, Gebiet und Vermögen der Gemeinden sind gewährleistet.
-2 Der Grosse Rat kann durch Beschluss eine Gemeinde bilden, aufheben oder ihr Gebiet verändern. Die
+2 Der Regierungsrat genehmigt die Bildung, Aufhebung oder Veränderung des Gebiets sowie den
 
-betroffenen Gemeinden sind anzuhören.
-3 Die Aufhebung einer Gemeinde bedarf ihrer Zustimmung.
+Zusammenschluss von Gemeinden, wenn die betroffenen Gemeinden zugestimmt haben. Lehnt er die
+Genehmigung ab, entscheidet der Grosse Rat. [Fassung vom 23. 9. 2012]
+3 Der Grosse Rat kann den Zusammenschluss von Gemeinden gegen ihren Willen anordnen, wenn es
+
+überwiegende kommunale, regionale oder kantonale Interessen erfordern. Die betroffenen Gemeinden
+sind vorher anzuhören. [Fassung vom 23. 9. 2012]
+4 Das Gesetz regelt das Nähere, insbesondere die Voraussetzungen und das Verfahren für die
+
+Anordnung eines Zusammenschlusses von Gemeinden gegen ihren Willen. [Eingefügt am 23. 9. 2012]
+5 Der Kanton fördert den Zusammenschluss von Gemeinden. [Eingefügt am 23. 9. 2012]
 
 Art. 109
 Gemeindeautonomie
@@ -1429,6 +1437,7 @@ eidgenössische Recht bestimmt.
 
 Art. 110
 Zusammenarbeit der Gemeinden
+
 1 Der Kanton fördert die Zusammenarbeit der Gemeinden.
 2 Die Gemeinden können sich für die Erfüllung gemeinsamer Aufgaben zu Gemeindeverbänden oder zu
 
@@ -1476,7 +1485,8 @@ Steueranlage fest.
 2 Sie können weitere Steuern erheben, soweit das Gesetz dies vorsieht.
 3 Durch einen Finanzausgleich ist die Steuerkraft der Einwohnergemeinden auszugleichen, und es sind
 
-ausgewogene Verhältnisse in der Steuerbelastung anzustreben.
+ausgewogene Verhältnisse in der Steuerbelastung anzustreben. In den gesetzlich vorgesehenen Fällen
+können Leistungen aus dem Finanzausgleich gekürzt oder verweigert werden. [Fassung vom 23. 9. 2012]
 Art. 114
 Stimmrecht
 Das Stimmrecht steht jeder Person zu, die in kantonalen Angelegenheiten stimmberechtigt ist und seit
@@ -1486,6 +1496,7 @@ Wahlen
 1 Die Stimmberechtigten wählen den Gemeinderat und das Gemeindeparlament, falls das
 
 Organisationsreglement ein solches vorsieht.
+
 2 Bei der Bestellung von Behörden ist auf die Vertretung der Minderheiten Rücksicht zu nehmen.
 
 Art. 116
@@ -1493,7 +1504,6 @@ Volksabstimmungen
 1 Das Organisationsreglement unterliegt obligatorisch der Volksabstimmung. Das Gesetz bestimmt,
 
 welche Gegenstände zwingend im Organisationsreglement zu regeln sind.
-
 2 Das Gesetz kann weitere grundlegende und wichtige Gegenstände bezeichnen, die den
 
 Stimmberechtigten obligatorisch zu unterbreiten sind. Gemeinden mit einem Gemeindeparlament können
@@ -1544,6 +1554,7 @@ Kanton anerkannten Landeskirchen.
 2 Sie sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
 
 Art. 122
+
 Autonomie, Antragsrecht
 1 Die Landeskirchen ordnen ihre inneren Angelegenheiten im Rahmen des kantonalen Rechts
 
@@ -1597,6 +1608,7 @@ Totalrevision
 1 Die Einleitung der Totalrevision wird durch das Volk beschlossen. Es entscheidet zudem, ob ein
 
 Verfassungsrat oder der Grosse Rat die Revision vorbereiten soll.
+
 2 Soll die Totalrevision durch einen Verfassungsrat vorbereitet werden, so ist dieser nach den Vorschriften
 
 über die Wahl des Grossen Rates ohne Verzug zu wählen. Die Bestimmungen über die Unvereinbarkeiten
@@ -1607,7 +1619,6 @@ enthalten, über die vorgängig oder gleichzeitig gesondert abzustimmen ist.
 4 Lehnt das Volk die Vorlage ab, so erarbeitet der mit der Revision beauftragte Rat einen zweiten Entwurf.
 
 Wird auch dieser vom Volk abgelehnt, so fällt der Revisionsbeschluss dahin.
-
 10. Übergangs- und Schlussbestimmungen
 Art. 130
 Inkrafttreten
@@ -1713,3 +1724,6 @@ Die Gewährleistung des Bundes erfolgte am 12. Juni 2008.
 BAG 09–84, in Kraft am 1. 1. 2010
 Die eidgenössischen Räte haben der Verfassungsänderung am 23. November 2009 (Ständerat) und am
 10. Dezember 2009 (Nationalrat) die Gewährleistung erteilt. [BAG 10–14]
+23.9.2012 V
+
+BAG 12–82, in Kraft am 1. 1. 2013
