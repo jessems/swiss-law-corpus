@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.700"
 title: "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.700/versions/1410/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.700/versions/1503/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Information der Öffentlichkeit, den Datenschutz und das Arc
 
 (IDAG)
 
-Vom 24.10.2006 (Stand 01.01.2011)
+Vom 24.10.2006 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -37,7 +37,9 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz gilt für alle öffentlichen Organe.
 
-<sup>2</sup> Für die richterlichen Behörden gilt dieses Gesetz nur, soweit sie Verwaltungsaufgaben erfüllen.
+<sup>2</sup> Für die richterlichen Behörden gilt dieses Gesetz nur, soweit sie Verwaltungsaufgaben erfüllen. Die Justizleitung regelt in einem Reglement die Einsicht in Gerichtsakten abgeschlossener Verfahren bis zur Archivierung. \*
+
+<sup>2<sup>bis</sup></sup> Dieses Gesetz findet keine Anwendung auf hängige Verfahren der Zivil-, Straf- und Verwaltungsrechtspflege mit Ausnahme von erstinstanzlichen Verfahren vor Verwaltungsbehörden. Die Information der Öffentlichkeit zu Verwaltungsbeschwerdeverfahren erfolgt nach den Vorschriften dieses Gesetzes. \*
 
 <sup>3</sup> Dieses Gesetz gilt nicht für öffentliche Organe, soweit sie am wirtschaftlichen Wettbewerb teilnehmen und dabei nicht in Erfüllung öffentlicher Aufgaben handeln. Die Bestimmungen des Bundesgesetzes über den Datenschutz (DSG) vom 19. Juni 1992[^1] gelten sinngemäss.
 
@@ -399,7 +401,7 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 <sup>2</sup> Gegen letztinstanzliche Verfügungen und Entscheide der Verwaltungsbehörden kann Beschwerde beim Verwaltungsgericht erhoben werden.
 
-<sup>3</sup> Gesuche an das Obergericht und Beschwerden gegen Entscheide der unteren richterlichen Behörden werden durch das Leitungsorgan der Gerichte beurteilt.
+<sup>3</sup> Gesuche an das Obergericht und Beschwerden gegen Entscheide der unteren richterlichen Behörden werden durch die Justizleitung beurteilt. \*
 
 <sup>4</sup> Werden in der Beschwerde weitere Rechtsverletzungen geltend gemacht, entscheidet das in der Hauptsache zuständige Gericht.
 
@@ -523,12 +525,18 @@ Schmid
 | 16.03.2010 | 01.01.2011 | § 42 Abs. 1 | geändert | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 45 Abs. 1 | geändert | 2010/5-03 |
 | 16.03.2010 | 01.01.2011 | § 45 Abs. 1, lit. c) | geändert | 2010/5-03 |
+| 06.12.2011 | 01.01.2013 | § 2 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 2 Abs. 2<sup>bis</sup> | eingefügt | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 39 Abs. 3 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.10.2006 | 01.07.2008 | Erstfassung | 2008 S. 47 |
+| § 2 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 2 Abs. 2<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 39 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 40 Abs. 5 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 42 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 45 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
