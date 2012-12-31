@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordonnance du 25 octobre 2006 sur l'Assurance suisse contre les risques à l'exportation (OASRE)"
 short: "OASRE"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’Assurance suisse contre les risques à l’exportation
 (OASRE)
-du 25 octobre 2006 (Etat le 1er janvier 2012)
+du 25 octobre 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 11, al. 2, 17, al. 2, 29, al. 5, et 31, al. 5, de la loi fédérale du
@@ -66,7 +66,8 @@ RS 946.10
 RS 946.31
 3
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 avril 2008 sur l’attestation de
-l’origine non préférentielle des marchandises (RO 2008 1833).
+l’origine non préférentielle des marchandises, en vigueur depuis le 1er mai 2008
+(RO 2008 1833).
 
 1
 
@@ -84,7 +85,7 @@ Taux de couverture maximal
 
 1 Le taux de couverture maximal s’élève à 95 % du montant assuré.
 2 ...4
-2bis ...
+2bis ...5
 3 Le preneur d’assurance ne peut pas racheter de pourcentage de couverture.
 
 Art. 5
@@ -130,13 +131,16 @@ demandée si la situation de fait et de droit ne change pas de manière notable.
 longer.
 
 4
+5
 
 2
 
 Cet al. n’est pas applicable du 1er mai 2009 au 31 déc. 2015 (ch. II des mod. du
-22 avril 2009 – RO 2009 1625 et du 19 oct. 2011 – RO 2011 4601).
+22 avril 2009; RO 2009 1625 et du 19 oct. 2011; RO 2011 4601).
+Introduit par l’O du 22 avril 2009 (RO 2009 1625). Abrogé par le ch. I de l’O du
+12 oct. 2011, avec effet au 1er nov. 2011 (RO 2011 4601).
 
-Assurance suisse contre les risques à l'exportation
+Assurance suisse contre les risques à l’exportation
 
 Art. 8
 
@@ -291,7 +295,7 @@ du contrat d’assurance. Les modalités sont réglées dans les conditions gén
 
 4
 
-Assurance suisse contre les risques à l'exportation
+Assurance suisse contre les risques à l’exportation
 
 Section 4
 
@@ -326,9 +330,10 @@ l’OCDE et du principe de l’autofinancement.
 2 Il fixe en particulier les principes, les types, les montants, les suppléments, les
 
 rabais, la perception et le remboursement des primes.
-3 Il est soumis à l’approbation du Département fédéral de l’économie (DFE), qui
+3 Il est soumis à l’approbation du Département fédéral de l’économie, de la forma-
 
-consulte préalablement le Département fédéral des finances (DFF).
+tion et de la recherche (DEFR)6, qui consulte préalablement le Département fédéral
+des finances (DFF).
 
 Section 5
 
@@ -349,6 +354,9 @@ peut assurer après coup de nouveaux risques, en particulier des intérêts supp
 
 dans la mesure du possible dans les conditions générales et, à titre complémentaire,
 dans le contrat d’assurance. Sont notamment visés:
+
+6
+
 a.
 
 les conditions de réalisation du sinistre;
@@ -361,7 +369,16 @@ c.
 
 les obligations de preuve;
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+5
+
+946.101
 d.
+
+Commerce extérieur
 
 les principes régissant la participation aux coûts avant et après l’indemnisation;
 
@@ -369,12 +386,7 @@ e.
 
 les compétences et les obligations en matière de poursuite;
 
-5
-
-946.101
 f.
-
-Commerce extérieur
 
 les droits de l’ASRE concernant l’inclusion de créances assurées dans des
 rééchelonnements de dettes et dans des restructurations.
@@ -387,7 +399,7 @@ Art. 18
 
 Nomination des membres du conseil d’administration et composition
 
-1 Le DFE établit un profil qui fixe les compétences techniques des membres du
+1 Le DEFR établit un profil qui fixe les compétences techniques des membres du
 
 conseil d’administration.
 2 Lorsqu’il nomme les membres du conseil d’administration, le Conseil fédéral tient
@@ -395,7 +407,7 @@ conseil d’administration.
 compte de ce profil et veille à la représentation appropriée des intérêts de la Confédération.
 3 La durée de la fonction des membres et leur âge limite sont régis par les art. 15 et
 
-16 de l’ordonnance du 3 juin 1996 sur les commissions5..
+16 de l’ordonnance du 3 juin 1996 sur les commissions7..
 Art. 19
 
 Organe de révision
@@ -429,19 +441,19 @@ Etablissement des comptes
 
 d’établissement du bilan et d’évaluation. Les dispositions concernant les finances de
 la Confédération fixent des exigences minimales.
-2 Les principes d’établissement des comptes, leurs modifications et leurs conséquences ainsi que les renvois à des standards reconnus en la matière et les valeurs de
-référence pour les évaluations sont publiés dans l’annexe des comptes annuels.
 
-5
+7
 
 6
 
 [RO 1996 1651, 2000 1157, 2008 5949. RO 2009 6137 ch. II 1]
 
-Assurance suisse contre les risques à l'exportation
+Assurance suisse contre les risques à l’exportation
 
 946.101
 
+2 Les principes d’établissement des comptes, leurs modifications et leurs conséquences ainsi que les renvois à des standards reconnus en la matière et les valeurs de
+référence pour les évaluations sont publiés dans l’annexe des comptes annuels.
 3 Des provisions ne sont constituées que pour des engagements en cours qui reposent
 
 sur un événement passé.
@@ -495,17 +507,18 @@ lement à leur part de créance incluse dans le traitement de la dette.
 
 sement anticipé des créances dans le cadre d’un rééchelonnement ne sont pas
 défrayés.
-Art. 25
 
-Modifications d’accords
-
-Le DFE peut convenir de manière autonome de modifications de portée limitée
-d’accords de rééchelonnement au sens de l’art. 7, al. 1, LASRE.
 7
 
 946.101
+Art. 25
 
 Commerce extérieur
+
+Modifications d’accords
+
+Le DEFR peut convenir de manière autonome de modifications de portée limitée
+d’accords de rééchelonnement au sens de l’art. 7, al. 1, LASRE.
 
 Section 9
 
@@ -525,15 +538,15 @@ Art. 27
 
 Rapport
 
-Le conseil d’administration remet au DFE, à l’intention du Conseil fédéral, un
+Le conseil d’administration remet au DEFR, à l’intention du Conseil fédéral, un
 rapport annuel sur la réalisation des buts stratégiques de l’ASRE.
 Art. 28
 
 Assurances d’opérations d’exportation particulièrement importantes
 
-1 En informant en temps utile le DFE, le conseil d’administration de l’ASRE permet
+1 En informant en temps utile le DEFR, le conseil d’administration de l’ASRE
 
-au Conseil fédéral de donner des directives quant à l’assurance d’opérations
+permet au Conseil fédéral de donner des directives quant à l’assurance d’opérations
 d’exportation particulièrement importantes.
 2 Les
 
@@ -551,58 +564,56 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-6
-7
 8
 9
+10
 
 8
 
 1.
 
 l’ordonnance du 15 juin 1998 sur la garantie contre les risques à
-l’exportation6;
+l’exportation8;
 
 2.
 
 l’ordonnance du DFE du 18 novembre 2002 sur la part minimale de valeur
-ajoutée suisse dans le cadre des garanties contre les risques à l’exportation7;
+ajoutée suisse dans le cadre des garanties contre les risques à l’exportation9;
 
 3.
 
 l’ordonnance du DFE du 1er décembre 1998 sur les monnaies susceptibles de
-donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère8;
+donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère10;
+
+[RO 1998 1624, 2000 187 art. 21 ch.10]
+[RO 2002 4347]
+[RO 1999 617]
+
+Assurance suisse contre les risques à l’exportation
+
+946.101
 
 4.
 
 l’ordonnance du DFE du 19 août 2002 concernant le classement de pays
 importateurs dans les catégories de pays établies en relation avec la garantie
-contre les risques à l’exportation9;
-
-[RO 1998 1624, 2000 187 art. 21 ch.10]
-[RO 2002 4347]
-[RO 1999 617]
-[RO 2002 2782, 2004 1269]
-
-Assurance suisse contre les risques à l'exportation
-
-946.101
+contre les risques à l’exportation11;
 
 5.
 
 l’ordonnance du DFE du 8 mars 1999 sur la perception, par des organisations économiques, d’émoluments pour la garantie contre les risques à
-l’exportation10;
+l’exportation12;
 
 6.
 
 l’ordonnance du DFE du 8 mars 1999 concernant la perception d’une prime
-minimale pour les garanties contre les risques à l’exportation11.
+minimale pour les garanties contre les risques à l’exportation13.
 
 Art. 30
 
 Modification du droit en vigueur
 
-...12
+...14
 Art. 31
 
 Dispositions transitoires
@@ -618,7 +629,7 @@ et dont le terme n’est pas échu à l’entrée en vigueur de la LASRE, l’AS
 sur demande, un contrat d’assurance d’une portée égale à celle de la promesse de
 garantie donnée, dans la mesure où la situation n’a pas changé de manière notable.
 Elle traite ces contrats conformément à la loi fédérale du 26 septembre 1958 sur la
-garantie contre les risques à l’exportation13 si le preneur d’assurance ne demande
+garantie contre les risques à l’exportation15 si le preneur d’assurance ne demande
 pas que le contrat soit conclu selon le nouveau droit.
 Art. 32
 
@@ -637,11 +648,13 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-10
 11
 12
 13
+14
+15
 
+[RO 2002 2782, 2004 1269]
 [RO 1999 1542]
 [RO 1999 1543]
 Les mod. peuvent être consultées au RO 2006 4403 et 4703.
