@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "213.711"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2007-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/213.711/versions/896/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/213.711/versions/1130/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20696"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen
 
 (Inkassohilfe- und Bevorschussungsgesetz)
 
-Vom 29. April 1993 (Stand 1. Januar 2007)
+Vom 29. April 1993 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Grundsätze
 
-<sup>1</sup> Die vormundschaftlich zuständige Gemeinde leistet Hilfe beim Inkasso von familienrechtlichen Unterhaltsbeiträgen.
+<sup>1</sup> Die zuständige Gemeinde leistet Hilfe beim Inkasso von familienrechtlichen Unterhaltsbeiträgen. \*
 
 <sup>2</sup> Die Hilfe erfolgt in geeigneter und angemessener Weise, insbesondere durch Beratung, Vermittlung und Einleitung notwendiger betreibungsrechtlicher Schritte.
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2 Organisation
 
-<sup>1</sup> Der Regierungsrat bezeichnet eine Inkassostelle, an die Hilfesuchende sich unmittelbar wenden können. Die vormundschaftlich zuständige Gemeinde kann diese Stelle mit der Hilfeleistung beauftragen.
+<sup>1</sup> Der Regierungsrat bezeichnet eine Inkassostelle, an die Hilfesuchende sich unmittelbar wenden können. Die zuständige Gemeinde kann diese Stelle mit der Hilfeleistung beauftragen. \*
 
 <sup>2</sup> Der Regierungsrat kann der Inkassostelle die dem Kanton aus internationalen Übereinkommen über die Geltendmachung von Unterhaltsansprüchen erwachsenden Aufgaben und Befugnisse übertragen.
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### § 4 Gegenstand und Umfang
 
-<sup>1</sup> Kommt die unterhaltspflichtige Person ihrer Verpflichtung nicht oder nur ungenügend nach, bevorschusst die vormundschaftlich zuständige Gemeinde die im richterlichen Entscheid oder im vormundschaftlich genehmigten Unterhaltsvertrag festgelegten Unterhaltsbeiträge:
+<sup>1</sup> Kommt die unterhaltspflichtige Person ihrer Verpflichtung nicht oder nur ungenügend nach, bevorschusst die zuständige Gemeinde die im richterlichen Entscheid oder im vormundschaftlich genehmigten Unterhaltsvertrag festgelegten Unterhaltsbeiträge: \*
 
 - a) \* für das erste und das zweite Kind je bis zum Betrag von Fr. 1 070.– pro Monat;
 - b) \* für das dritte und das vierte Kind je bis zu zwei Dritteln des Betrages gemäss Bst. a;
@@ -90,7 +90,7 @@ beschliesst:
 
 <sup>1</sup> Soweit eine Bevorschussung stattfindet, geht der Anspruch der unterhaltsberechtigten Person mit allen Rechten auf das bevorschussende Gemeinwesen über. Der Forderungsübergang ist der unterhaltspflichtigen Person anzuzeigen.
 
-<sup>2</sup> Die vormundschaftlich zuständige Gemeinde fordert die Vorschüsse bei der unterhaltspflichtigen Person ein. Sie kann die Inkassostelle (§ 2 Abs. 1) mit dieser Aufgabe betrauen.
+<sup>2</sup> Die zuständige Gemeinde fordert die Vorschüsse bei der unterhaltspflichtigen Person ein. Sie kann die Inkassostelle (§ 2 Abs. 1) mit dieser Aufgabe betrauen. \*
 
 ###### § 9 Rückerstattung
 
@@ -113,7 +113,7 @@ beschliesst:
 <sup>1</sup> Soweit die Kosten aus der Bevorschussung nicht bei der unterhaltspflichtigen Person eingebracht werden können, sind sie wie folgt zu tragen:
 
 - a) die in Anwendung von internationalen Übereinkommen über die Geltendmachung von Unterhaltsansprüchen bei der Inkassostelle (§ 2 Abs. 1) anfallenden Kosten durch den Kanton;
-- b) die Bevorschussungskosten sowie die in Anwendung dieses Gesetzes bei der Inkassostelle (§ 2 Abs. 1) entstehenden Kosten durch die vormundschaftlich zuständigen Gemeinden.
+- b) \* die Bevorschussungskosten sowie die in Anwendung dieses Gesetzes bei der Inkassostelle (§ 2 Abs. 1) entstehenden Kosten durch die zuständigen Gemeinden.
 
 <sup>2</sup> Die Beteiligung der einzelnen Gemeinden an den Kosten der Inkassostelle (§ 2 Abs. 1) erfolgt nach Massgabe der Inkassofälle aus ihrem Zuständigkeitsbereich.
 
@@ -147,12 +147,20 @@ GS 24, 251
 | 29.10.1998 | 01.01.1999 | § 6 Abs. 1 | geändert | GS 26, 231 |
 | 29.10.1998 | 01.01.1999 | § 7<sup>bis</sup> | eingefügt | GS 26, 231 |
 | 29.03.2007 | 01.01.2007 | § 6 Abs. 1, b) | geändert | GS 29, 203 |
+| 26.01.2012 | 01.01.2013 | § 1 Abs. 1 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 2 Abs. 1 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 4 Abs. 1 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 8 Abs. 2 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 11 Abs. 1, b) | geändert | GS 31, 441 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.04.1993 | 01.07.1993 | Erstfassung | GS 24, 251 |
+| § 1 Abs. 1 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 2 Abs. 1 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 4 Abs. 1 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 | § 4 Abs. 1, a) | 29.10.1998 | 01.01.1999 | geändert | GS 26, 231 |
 | § 4 Abs. 1, b) | 29.10.1998 | 01.01.1999 | geändert | GS 26, 231 |
 | § 4 Abs. 1, c) | 29.10.1998 | 01.01.1999 | eingefügt | GS 26, 231 |
@@ -160,6 +168,8 @@ GS 24, 251
 | § 6 Abs. 1 | 29.10.1998 | 01.01.1999 | geändert | GS 26, 231 |
 | § 6 Abs. 1, b) | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
 | § 7<sup>bis</sup> | 29.10.1998 | 01.01.1999 | eingefügt | GS 26, 231 |
+| § 8 Abs. 2 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 11 Abs. 1, b) | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 
 [^1]: SR 210
 [^2]: BGS 111.1
