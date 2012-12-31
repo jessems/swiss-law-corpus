@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Lotterieverordnung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/99563/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/99571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -20,9 +20,9 @@ vu les articles 10, alinéa 4, 13, 16, 19, alinéa 2, 24, 26, alinéa 3, 27, ali
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 1. Exploitation des loteries, tombolas et lotos
-1.1 Loteries pour des buts d’utilité publique ou de bienfaisance (loteries au sens de la législation
+1.1 Loteries pour des buts d'utilité publique ou de bienfaisance (loteries au sens de la législation
 fédérale)
-1.1.1 Procédure et conditions pour l’octroi de l’autorisation
+1.1.1 Procédure et conditions pour l'octroi de l'autorisation
 Art. 1
 Principe
 Les loteries ne sont autorisées que pour des buts d’utilité publique ou de bienfaisance d’importance au
@@ -355,27 +355,35 @@ l’affectation conforme ou, si cette solution semble inopportune, la restitutio
 
 2. Affectation des bénéfices des loteries attribués au canton (recettes de loterie)
 2.1 Dispositions générales
-Art. 30
-Placement et administration des fonds
-1 La fortune du Fonds de loterie et celle du Fonds pour les actions culturelles sont rémunérées au taux
+Art. 29a [Introduit le 7. 11. 2012]
+Principe
+1 Les bénéfices des loteries et des paris revenant au canton sont utilisés conformément à la législation
 
-d'intérêt d’un compte courant appliqué au canton de Berne par la Banque cantonale bernoise. Si un fonds
-affiche un solde négatif, les intérêts passifs sont débités au taux d’un compte courant de crédit appliqué au
-canton de Berne par la Banque cantonale bernoise.
+régissant les loteries et les paris ainsi que l'encouragement des activités culturelles.
+2 Le Fonds d'encouragement des activités culturelles visé à l'article 34 de la loi du 12 juin 2012 sur
+
+l'encouragement des activités culturelles (LEAC) [RSB 423.11] est régi par les dispositions de la législation
+sur l'encouragement des activités culturelles.
+Art. 30
+
+Placement et administration du Fonds de loterie [Teneur du 7. 11. 2012]
+1 La fortune du Fonds de loterie est rémunérée au taux d'intérêt d'un compte courant appliqué au canton
+
+de Berne par la Banque cantonale bernoise. Si le Fonds affiche un solde négatif, les intérêts passifs sont
+débités au taux d'un compte courant de crédit appliqué au canton de Berne par la Banque cantonale
+bernoise. [Teneur du 7. 11. 2012]
 2 La double signature est nécessaire pour disposer de la fortune. Les dispositions pertinentes de
 
-l’ordonnance du 3 décembre 2003 sur le pilotage des finances et des prestations (OFP) [RSB 621.1]
+l'ordonnance du 3 décembre 2003 sur le pilotage des finances et des prestations (OFP) [RSB 621.1]
 s'appliquent par analogie.
-
 3 Les opérations commerciales sont notées de façon appropriée. Un poste compte courant est ouvert
 
-dans le Compte d’Etat pour le Fonds de loterie et pour le Fonds pour les actions culturelles.
+dans le Compte d'Etat pour le Fonds de loterie [Teneur du 7. 11. 2012] .
 Art. 31
-Compétences en matière d’autorisation de dépenses
-1 La Direction de la police et des affaires militaires et la Direction de l’instruction publique décident des
+Compétences en matière d'autorisation de dépenses
+1 La Direction de la police et des affaires militaires décide des dépenses à prélever sur le Fonds de loterie
 
-dépenses à prélever sur le Fonds de loterie et sur le Fonds pour les actions culturelles jusqu’à
-concurrence de 20 000 francs seulement.
+jusqu'à 20 000 francs seulement. [Teneur du 7. 11. 2012]
 2 Les dépenses de plus de 20 000 francs sont autorisées par le Conseil-exécutif, celles qui dépassent ses
 
 compétences constitutionnelles par le Grand Conseil.
@@ -387,17 +395,15 @@ Direction, une seule et même affaire est soumise au Conseil-exécutif.
 
 2004 sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de Bienne
 (loi sur le statut particulier, LStP) [RSB 102.1] sont réservées. [Introduit le 2. 11. 2005]
-Art. 32
-Frais d’administration
-Les frais d’administration du Fonds de loterie et du Fonds pour les actions culturelles vont à la charge du
-fonds concerné.
-2.2 Principes régissant l’octroi de subventions
+Art. 32 [Teneur du 7. 11. 2012]
+Frais d'administration
+Les frais d'administration du Fonds de loterie vont à la charge du Fonds.
+2.2 Principes régissant l'octroi de subventions
 Art. 33
 Demande de subvention
-1 La demande de subvention à prélever sur le Fonds de loterie est adressée à l’administration du Fonds
+1 La demande de subvention à prélever sur le Fonds de loterie est adressée à l'administration du Fonds
 
-de loterie de la Direction de la police et des affaires militaires, la demande pour une subvention à prélever
-sur le Fonds pour les actions culturelles à l’Office de la culture de la Direction de l’instruction publique.
+de loterie de la Direction de la police et des affaires militaires. [Teneur du 7. 11. 2012]
 2 Toutes les pièces utiles sont jointes à la demande, mais au minimum un devis et un plan de
 
 financement. Les autres services auxquels des demandes de subvention ont été adressées sont
@@ -421,13 +427,13 @@ importance suprarégionale ou cantonale et si elles sont ouvertes à un large pu
 4 Le taux de subventionnement est en règle générale limité à 40 pour cent des frais déterminants. Il est
 
 possible de dépasser cette limite pour des projets d'importance cantonale.
+
 5 La promesse de subvention expire cinq ans après la date à laquelle elle a été émise. Sur demande,
 
 l'administration du Fonds de loterie peut prolonger ce délai.
 6 Les subventions peuvent être assorties de conditions et de charges.
 
 Art. 36
-
 Subventions pour des bâtiments et des installations
 1 Les subventions pour des bâtiments et des installations sont en règle générale promises sur
 
@@ -467,9 +473,7 @@ subventions est constaté, la subvention doit être restituée conformément à 
 2 L’obligation de restituer se prescrit par cinq ans.
 
 Art. 40
-Corapport de la Direction de la police et des affaires militaires
-Les projets d’arrêtés prévoyant le prélèvement de subventions sur le Fonds pour les actions culturelles
-sont soumis au corapport de la Direction de la police et des affaires militaires.
+... [Abrogé le 7. 11. 2012]
 2.3 Subventions périodiques [Introduit le 2. 11. 2005]
 Art. 40a [Introduit le 2. 11. 2005]
 1 Des subventions périodiques prélevées sur le Fonds de loterie peuvent être accordées conformément à
@@ -493,7 +497,6 @@ l'accès du public est garanti.
 
 mesure où la nécessité de les financer est attestée.
 3. Dispositions transitoires et dispositions finales
-
 Art. 41
 Demandes pendantes
 Les demandes pendantes à la date d’entrée en vigueur de la présente ordonnance sont traitées selon les
@@ -522,5 +525,8 @@ ROB 06–54; en vigueur dès le 1. 1. 2007
 17.10.2007 O
 ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
 14.10.2009 O
-ROB 09–119; O sur l’adaptation d’ordonnances à la réforme de l’administration cantonale décentralisée;
+ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
 en vigueur dès le 1. 1. 2010
+7.11.2012 O
+ROB 12–105 (art. 35); O sur l'organisation de l'encouragement cantonal des activités culturelles et sur les
+commissions culturelles (OOCC); en vigueur dès le 1. 1. 2013
