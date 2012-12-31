@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.22"
 title: "Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121854/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22009"
 format: "pdf"
 ---
@@ -22,39 +22,39 @@ auf Antrag des Regierungsrates, [Ingress Fassung vom 19. 2. 2004]
 beschliesst:
 I. Inkassohilfe
 Art. 1
-Inkassohilfe für Unterhaltsansprüche des Kindes [Fassung vom 19. 2. 2004]
-1 Wenn Vater oder Mutter ihre Unterhaltspflichten gegenüber einem unmündigen Kind nicht erfüllen, hat
+Inkassohilfe für Unterhaltsansprüche des Kindes und des obhutsberechtigten Elternteils [Fassung vom 1. 2.
+2012]
+1 Wenn Vater oder Mutter ihre Unterhaltspflichten gegenüber einem minderjährigen Kind nicht erfüllen, hat
 
 das Kind auf Gesuch hin Anspruch auf unentgeltliche Hilfe bei der Vollstreckung der Unterhaltsansprüche.
-Befindet sich das Kind nach Erreichen der Mündigkeit noch in Ausbildung, so besteht der Anspruch auf
-diese Hilfe, bis die Ausbildung ordentlicherweise abgeschlossen werden kann. [Fassung vom 19. 2. 2004]
-2 Zuständig ist die Vormundschaftsbehörde am zivilrechtlichen Wohnsitz der berechtigten Person. Der
+Befindet sich das Kind nach Erreichen der Volljährigkeit noch in Ausbildung, so besteht der Anspruch auf
+diese Hilfe, bis die Ausbildung ordentlicherweise abgeschlossen werden kann. Gleichzeitig kann auch dem
+obhutsberechtigten Elternteil für seinen eigenen Unterhaltsanspruch Inkassohilfe gewährt werden.
+[Fassung vom 1. 2. 2012]
+2 Zuständig ist die Gemeinde am zivilrechtlichen Wohnsitz der betroffenen Person. Der Gemeinderat kann
 
-Gemeinderat kann die Inkassohilfe mit Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und
-Kirchendirektion einer andern Behörde, einem regionalen Sozialdienst oder einer gemeinnützigen Stelle
-übertragen.
+die Inkassohilfe mit Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion
+einem regionalen Sozialdienst oder einer gemeinnützigen Stelle übertragen. [Fassung vom 1. 2. 2012]
 3 Überträgt der Gemeinderat die Inkassohilfe einem regionalen Sozialdienst oder einer gemeinnützigen
 
 Stelle, so hat er mit diesen die Kosten zu regeln.
-4 Die Burgergemeinden und burgerlichen Korporationen, denen die Vormundschaftspflege obliegt (Art. 28
+4 Die Burgergemeinden und burgerlichen Korporationen, denen die burgerliche Sozialhilfe obliegt, sind
 
-des Gesetzes vom 28.5.1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches [EG ZGB
-[BSG 211.1]]), sind zuständig für die Inkassohilfe für berechtigte Burgerinnen und Burger, die im Kanton
-Bern Wohnsitz haben. [Eingefügt am 19. 2. 2004]
+zuständig für die Inkassohilfe für berechtigte Burgerinnen und Burger, die im Kanton Bern Wohnsitz
+haben. [Fassung vom 1. 2. 2012]
 Art. 1a [Fassung vom 19. 2. 2004]
 Inkassohilfe für nachehelichen Unterhalt
 1 Erfüllt die verpflichtete Person die Unterhaltspflicht nicht, so hat die berechtigte Person auf Gesuch hin
 
 Anspruch auf Hilfe bei der Vollstreckung der Unterhaltsansprüche (Art. 131 Abs. 1 ZGB [SR 210]).
-2 Zuständig ist die Vormundschaftsbehörde am zivilrechtlichen Wohnsitz der berechtigten Person. Der
+2 Zuständig ist die Gemeinde am zivilrechtlichen Wohnsitz der betroffenen Person. Der Gemeinderat kann
 
-Gemeinderat kann die Inkassohilfe mit Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und
-Kirchendirektion einer anderen Behörde, einem regionalen Sozialdienst oder einer gemeinnützigen Stelle
-übertragen.
-3 Die Burgergemeinden und burgerlichen Korporationen, denen die Vormundschaftspflege obliegt (Art. 28
+die Inkassohilfe mit Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion
+einem regionalen Sozialdienst oder einer gemeinnützigen Stelle übertragen. [Fassung vom 1. 2. 2012]
+3 Die Burgergemeinden und burgerlichen Korporationen, denen die burgerliche Sozialhilfe obliegt, sind
 
-EG ZGB [BSG 211.1]), sind zuständig für die Inkassohilfe für berechtigte Burgerinnen und Burger, die im
-Kanton Bern Wohnsitz haben.
+zuständig für die Inkassohilfe für berechtigte Burgerinnen und Burger, die im Kanton Bern Wohnsitz
+haben. [Fassung vom 1. 2. 2012]
 4 Die Auszahlung erfolgt abzüglich der Betreibungs- und Gerichtskosten. Lebt die berechtigte Person in
 
 günstigen Verhältnissen, kann die zuständige Stelle eine Gebühr von vier Prozent des eingetriebenen
@@ -74,21 +74,15 @@ Die gemäss Artikel 1 und 1a zuständigen Stellen sind zur Prozessvertretung bef
 II. Bevorschussung von Unterhaltsbeiträgen
 Art. 3
 Anspruch
-1 Unmündige Kinder haben Anspruch auf einen Vorschuss für laufende elterliche Unterhaltsbeiträge.
+1 Minderjährige [Fassung vom 1. 2. 2012] Kinder haben Anspruch auf einen Vorschuss für laufende
 
-Befindet sich das Kind nach Erreichen der Mündigkeit noch in Ausbildung, besteht der Anspruch auf
-Bevorschussung solange, bis diese Ausbildung ordentlicherweise abgeschlossen werden kann.
-2 Vorschüsse werden auch gewährt, wenn die Höhe der Unterhaltsbeiträge noch nicht gerichtlich oder
+elterliche Unterhaltsbeiträge. Befindet sich das Kind nach Erreichen der Mündigkeit noch in Ausbildung,
+besteht der Anspruch auf Bevorschussung solange, bis diese Ausbildung ordentlicherweise
+abgeschlossen werden kann.
+2 Voraussetzung ist ein gültiger und vollstreckbarer Unterhaltstitel. [Fassung vom 1. 2. 2012]
+3 Hält sich das Kind länger als drei Monate im Ausland auf, besteht kein Anspruch auf Vorschuss.
 
-vertraglich festgesetzt ist und der unterhaltspflichtige Elternteil seit wenigstens drei Monaten unbekannt
-abwesend ist oder nach durchgeführtem Vaterschaftsprozess nicht festgestellt werden konnte.
-3 Für Kinder, deren Eltern nicht miteinander verheiratet sind, werden nach Einreichung der
-
-Vaterschaftsklage Überbrückungshilfen für Unterhaltsbeiträge ausgerichtet, falls vorläufige Zahlungen
-gemäss Artikel 281 oder 283 ZGB [SR 210] gerichtlich abgewiesen worden sind. Der Anspruch auf
-Überbrückungshilfen besteht auch dann, wenn Hinterlagen gemäss Artikel 281 oder 282 ZGB [SR 210]
-angeordnet oder abgewiesen worden sind. Die nachfolgenden Bestimmungen über die Vorschüsse gelten
-sinngemäss auch für die Überbrückungshilfen.
+[Fassung vom 1. 2. 2012]
 4 Die Bevorschussung setzt ein nach Erteilung der Inkassovollmacht sowie der Unterzeichnung der
 
 Abtretungserklärung und der Zustimmung zur Verrechnung.
@@ -100,7 +94,7 @@ Art. 4 [Fassung vom 11. 6. 2001]
 Ausschluss
 1 Kein Anspruch auf Vorschuss besteht, wenn das Kind dauernder Unterstützung durch die öffentliche
 
-Sozialhilfe bedarf.
+Hand [Fassung vom 1. 2. 2012] bedarf.
 2 Der Anspruch auf Bevorschussung entfällt insbesondere auch dann und es kommt Sozialhilferecht zur
 
 Anwendung, wenn der Unterhaltsanspruch in der Höhe der zulässigen Bevorschussung zusammen mit
@@ -113,36 +107,27 @@ Artikel 10 bleibt vorbehalten.
 Art. 5
 Zuständigkeit
 1 Die Vorschüsse sind durch die Wohnsitzgemeinde des anspruchsberechtigten Kindes zu leisten.
-2 Die Burgergemeinden und die burgerlichen Korporationen, denen die Vormundschaftspflege obliegt,
+2 Die Burgergemeinden und die burgerlichen Korporationen, denen die burgerliche Sozialhilfe [Fassung
 
-leisten die Vorschüsse für ihre Angehörigen. [Fassung vom 19. 2. 2004]
-3 Zuständig für die Festsetzung und Ausrichtung der Vorschüsse ist die Vormundschaftsbehörde. Andere
+vom 1. 2. 2012] obliegt, leisten die Vorschüsse für ihre Angehörigen. [Fassung vom 19. 2. 2004]
+3 Zuständig für die Festsetzung und Ausrichtung der Vorschüsse ist die von der Gemeinde bezeichnete
 
-Aufgaben wie Beratung, Abklärung und Antragstellung an die Vormundschaftsbehörde kann der
-Gemeinderat mit Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion
-[Fassung vom 29. 10. 1997] auch an eine der in Artikel 1 Absatz 2 genannten Stellen übertragen. [Entspricht
-dem bisherigen Absatz 2]
-
-Art. 6
+Behörde. Andere Aufgaben wie Beratung, Abklärung und Antragstellung kann der Gemeinderat mit
+Genehmigung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion auch an eine der in
+Artikel 1 Absatz 2 genannten Stellen übertragen. [Fassung vom 1. 2. 2012]
+Art. 6 [Fassung vom 1. 2. 2012]
 Höhe der Vorschüsse
-1 Die Höhe der Vorschüsse richtet sich nach der gerichtlich oder vertraglich festgesetzten Summe, darf
-
-jedoch den Betrag der maximalen einfachen Waisenrente gemäss Bundesgesetz über die Alters- und
-Hinterlassenenversicherung [SR 831.10] nicht überschreiten.
-2 In den Fällen von Artikel 3 Absätze 2 und 3 entsprechen die Vorschüsse höchstens der maximalen
-
-einfachen Waisenrente gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung [SR
-
-831.10]. Eigenes Vermögen und Einkünfte des Kindes und des obhutsberechtigten Elternteiles sowie
-
-allfällige Sozialleistungen und weitere Zuwendungen sind zu berücksichtigen.
+Die Höhe der Vorschüsse richtet sich nach der gerichtlich oder vertraglich festgesetzten Summe, darf
+jedoch den Betrag der maximalen einfachen Waisenrente gemäss der Bundesgesetzgebung über die
+Alters- und Hinterlassenenversicherung nicht überschreiten.
 Art. 7
 Geltendmachung des Anspruches
 1 Der Anspruch auf Vorschuss ist bei der zuständigen Gemeindebehörde am zivilrechtlichen Wohnsitz des
 
 Anspruchsberechtigten geltend zu machen. Angehörige von Burgergemeinden und burgerlichen
-Korporationen, welchen die Vormundschaftspflege obliegt, machen ihren Anspruch bei ihrer
-Heimatgemeinde geltend. [Fassung vom 19. 2. 2004]
+Korporationen, welchen die burgerliche Sozialhilfe [Fassung vom 1. 2. 2012] obliegt, machen ihren
+Anspruch bei ihrer Heimatgemeinde geltend. [Fassung vom 19. 2. 2004]
+
 2 Die Behörde klärt den Sachverhalt von Amtes wegen ab, lässt den Unterhaltspflichtigen, soweit dies
 
 möglich ist, zum Begehren Stellung nehmen und erlässt beförderlich ihre Verfügung. Diese wird dem
@@ -152,9 +137,9 @@ Rechtsmittel
 1 Der Anspruchsberechtigte kann gegen die Verfügung der Gemeinde- oder Korporationsbehörde innert
 
 30 Tagen beim Regierungsstatthalter Beschwerde führen.
-2 Verfügungen der Vormundschaftsbehörden der Burgergemeinde Bern unterliegen der Beschwerde an
+2 Verfügungen der Sozialhilfebehörde [Fassung vom 1. 2. 2012] der Burgergemeinde Bern unterliegen der
 
-die Oberwaisenkammer.
+Beschwerde an die Oberwaisenkammer.
 3 Der Regierungsstatthalter oder die Oberwaisenkammer überprüft auch die Angemessenheit der
 
 angefochtenen Verfügung. Im Übrigen richtet sich das Beschwerdeverfahren nach den Vorschriften des
@@ -172,8 +157,8 @@ Auszahlung; veränderte Verhältnisse
 1 Die Vorschüsse sind monatlich zum voraus auszurichten.
 2 Verändern sich die Verhältnisse, so ist die Gewährung von Vorschüssen zu überprüfen. Die zuständige
 
-Gemeinde- oder Korporationsbehörde [Fassung vom 19. 2. 2004] hat zudem von Amtes wegen alle zwei
-Jahre eine Überprüfung der sämtlichen Bevorschussungsfälle vorzunehmen.
+Gemeinde- oder Korporationsbehörde hat von Amtes wegen jährlich eine Überprüfung sämtlicher
+Bevorschussungsfälle vorzunehmen. [Fassung vom 1. 2. 2012]
 Art. 10
 Rückerstattung
 1 Die zuständige Gemeindebehörde fordert die ausgerichteten Vorschüsse vom Unterhaltspflichtigen
@@ -195,13 +180,10 @@ Verrechnung
 
 Prozesskosten), soweit sie nicht vom Betreibungsschuldner eingebracht werden können. [Fassung vom 19.
 2. 2004]
+2 Die Gemeinde- oder Korporationsbehörde verrechnet die eingehenden Zahlungen von Unterhalts- und
 
-2 Die Gemeinde- oder Korporationsbehörde [Fassung vom 19. 2. 2004] verrechnet die eingehenden
-
-Zahlungen von Unterhalts- und Rückerstattungspflichtigen mit den von ihr geleisteten Vorschüssen.
-Zugunsten des unterhaltsberechtigten Kindes freiwerdende Hinterlagen gemäss Artikel 281 oder 282 ZGB
-[SR 210] sind mit geleisteten Überbrückungshilfen zu verrechnen. Allfällige Überschüsse sind dem
-Unterhaltsberechtigten auszuzahlen.
+Rückerstattungspflichtigen in erster Linie mit den von ihr geleisteten Vorschüssen. Allfällige Überschüsse
+sind der unterhaltsberechtigten Person auszuzahlen. [Fassung vom 1. 2. 2012]
 Art. 12 [Fassung vom 11. 6. 2001]
 Staatsbeiträge, Lastenverteilung; staatliche Aufsicht
 1 Die nicht einbringbaren Vorschüsse der Gemeinde- oder Korporationsbehörden [Fassung vom 19. 2.
@@ -209,10 +191,15 @@ Staatsbeiträge, Lastenverteilung; staatliche Aufsicht
 2004] auf Unterhaltsbeiträgen sowie Inkassokosten werden in den Lastenausgleich nach
 
 Sozialhilfegesetzgebung einbezogen.
-2 Die Aufsicht über Inkassohilfe und Alimentenbevorschussung obliegt der zuständigen Stelle der Justiz-,
+
+2 Der Regierungsrat kann durch Verordnung vorsehen, dass die Verwaltungskosten im Rahmen der
+
+Vorgaben der Gesundheits- und Fürsorgedirektion in den Lastenausgleich nach Sozialhilfegesetzgebung
+einbezogen werden. [Fassung vom 1. 2. 2012]
+3 Die Aufsicht über Inkassohilfe und Alimentenbevorschussung obliegt der zuständigen Stelle der Justiz-,
 
 Gemeinde- und Kirchendirektion, soweit nicht Organe des Lastenausgleichs nach Sozialhilfegesetzgebung
-zuständig sind.
+zuständig sind. [Eingefügt am 1. 2. 2012]
 IV. Schlussbestimmungen
 Art. 13
 Änderung von Erlassen
@@ -247,3 +234,5 @@ BAG 97–96, in Kraft am 1. 1. 1998
 27.11.2008 EG
 zum Bundesgesetz über Ergänzungsleistungen der Alters-, Hinterlassenen- und Invalidenversicherung,
 BAG 09–62 (Art. 16), in Kraft am 1. 1. 2010
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
