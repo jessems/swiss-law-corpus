@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "141.11"
 title: "Bürgerrechtsverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/124048/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/124052/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22298"
 format: "pdf"
 ---
@@ -18,31 +18,33 @@ Bürgerrechtsverordnung (BüV)18
 Der Regierungsrat beschliesst:
 
 1. Einbürgerung von Schweizern
-§ 1. 1 Personen mit schweizerischem Bürgerrecht, welche die Ein- Gesuch
+§ 1.19 1 Personen mit schweizerischem Bürgerrecht, welche die Ein- Gesuch
 bürgerung in einer zürcherischen Gemeinde verlangen, haben an die a. Form
 Gemeinderatskanzlei zuhanden des Gemeinderates ein schriftliches
 Einbürgerungsgesuch zu richten. Ein Ehepaar oder ein Paar in eingetragener Partnerschaft kann gemeinsam ein Gesuch stellen.18
-2 Kinder, die unter der elterlichen Gewalt der gesuchstellenden
-Person stehen, sind in das Gesuch einzubeziehen; Ausnahmen sind zu
-begründen. Übt die gesuchstellende Person die elterliche Gewalt nicht
+2 Kinder, die unter der elterlichen Sorge der gesuchstellenden Person stehen, sind in das Gesuch einzubeziehen; Ausnahmen sind zu
+begründen. Übt die gesuchstellende Person die elterliche Sorge nicht
 allein aus, hat sie, soweit möglich, das schriftliche Einverständnis der
-anderen berechtigten Person beizubringen.8
-3 Für Bevormundete stellt der Vormund das Einbürgerungsgesuch.
-Er bringt die Zustimmung der vormundschaftlichen Aufsichtsbehörde
-bei. Urteilsfähige Mündel über 16 Jahren haben das Gesuch mitzuunterzeichnen.
+anderen berechtigten Person beizubringen.
+3 Für Personen, die unter umfassender Beistandschaft stehen oder
+durch eine vorsorgebeauftragte Person vertreten werden, und für Bevormundete reicht die gesetzliche Vertreterin oder der gesetzliche Vertreter bzw. die vorsorgebeauftragte Person das Einbürgerungsgesuch ein.
+Urteilsfähige Personen haben das Gesuch mitzuunterzeichnen.
 § 2. Dem Gesuch sind beizulegen:
 b. Beilagen
 1. von ledigen Personen ohne Nachkommen: Personenstandsausweis
-(nicht älter als sechs Monate); von andern Personen: Familienschein (nicht älter als sechs Monate),
-ausserdem von geschiedenen oder gerichtlich getrennten Personen, die mit ihren unmündigen Kindern eingebürgert werden wollen: das Scheidungs- oder Trennungsurteil (Dispositiv) mit Rechtskraftbescheinigung,
+(nicht älter als sechs Monate); von andern Personen: Familienschein
+(nicht älter als sechs Monate),
+ausserdem von geschiedenen oder gerichtlich getrennten Personen,
+die mit ihren unmündigen Kindern eingebürgert werden wollen:
+das Scheidungs- oder Trennungsurteil (Dispositiv) mit Rechtskraftbescheinigung,
 2. Strafregisterauszug,
 3. Auszug aus dem Betreibungsregister der Wohngemeinde,
 4.8 Erklärung, ob auf das bisherige Bürgerrecht verzichtet wird.
 § 3. 1 Ein Schweizer Bürger wird ins Gemeindebürgerrecht auf- Vorausgenommen, wenn er seit mindestens zwei Jahren in der Gemeinde setzungen
 wohnt, sich und seine Familie zu erhalten vermag und einen unbeschol- a. Allgemein
 tenen Ruf besitzt.
-2 Ist der Gesuchsteller bei der Einreichung des Einbürgerungsgesuchs zwischen 16 und 25 Jahre alt, genügen nebst den übrigen Voraussetzungen zwei Jahre Wohnsitz im Kanton.11
-1. 1. 07 - 55
+
+1. 1. 13 - 79
 
 1
 
@@ -50,12 +52,14 @@ tenen Ruf besitzt.
 
 Bürgerrechtsverordnung (BüV)
 
+2 Ist der Gesuchsteller bei der Einreichung des Einbürgerungsgesuchs zwischen 16 und 25 Jahre alt, genügen nebst den übrigen Voraussetzungen zwei Jahre Wohnsitz im Kanton.11
+
 b. Wohnsitz
 
 § 4. 1 Wohnen im Sinne dieser Verordnung bedeutet ständiger,
 auf die Dauer hin angelegter Aufenthalt in Übereinstimmung mit den
-polizeilichen Vorschriften. Vorübergehende Abwesenheit bewirkt
-keine Unterbrechung.10
+polizeilichen Vorschriften. Vorübergehende Abwesenheit bewirkt keine
+Unterbrechung.10
 2 Die Wohndauer muss bei der Gesuchstellung erfüllt sein. Sie
 muss bis zum Entscheid fortbestehen, wenn dies für den Bewerber
 nicht unzumutbar ist. Er darf zur Zeit des Entscheides jedoch nicht im
@@ -69,11 +73,9 @@ voraussichtlich in angemessenem Umfang durch Einkommen, Vermögen und Rechtsansp
 
 d. Unbescholtener Ruf
 
-§ 6. Der Ruf des Bewerbers ist auf Grund des Strafregisters und
-des Betreibungsregisters zu beurteilen. Er gilt in der Regel als unbescholten, wenn die Registerauszüge für die letzten fünf Jahre keine
-Einträge von Bedeutung enthalten. Übertretungsstrafen sind nach
-ihrer Zahl und Schwere zu würdigen. Laufende Strafuntersuchungen
-werden wenn möglich auf Grund eines Zwischenberichtes beurteilt.
+§ 6. Der Ruf des Bewerbers ist aufgrund des Strafregisters und
+des Betreibungsregisters zu beurteilen. Er gilt in der Regel als unbescholten, wenn die Registerauszüge für die letzten fünf Jahre keine Einträge von Bedeutung enthalten. Übertretungsstrafen sind nach ihrer
+Zahl und Schwere zu würdigen. Laufende Strafuntersuchungen werden wenn möglich aufgrund eines Zwischenberichtes beurteilt.
 
 e. Ausnahmen
 
@@ -83,29 +85,27 @@ ganz oder teilweise verzichtet werden. Die Gemeinde kann diese Möglichkeit durc
 Familien
 
 § 8. 1 Bei der gemeinsamen Einbürgerung eines Ehepaares oder
-eines Paares in eingetragener Partnerschaft hat mindestens eine
-Person die Voraussetzungen zur Einbürgerung zu erfüllen. Für die
-andere genügt es, wenn sie einen unbescholtenen Ruf besitzt und zur
-Zeit des Entscheides den Schwerpunkt ihrer Lebensbeziehungen in
-der Gemeinde hat.18
+eines Paares in eingetragener Partnerschaft hat mindestens eine Person die Voraussetzungen zur Einbürgerung zu erfüllen. Für die andere
+genügt es, wenn sie einen unbescholtenen Ruf besitzt und zur Zeit
+des Entscheides den Schwerpunkt ihrer Lebensbeziehungen in der
+Gemeinde hat.18
 2 Die Einbürgerung bezieht sich auf die gesuchstellende Person
 und die unter ihrer elterlichen Sorge14 stehenden Kinder. Übt sie die
 elterliche Sorge14 nicht allein aus und stimmt der andere Teil der Einbürgerung nicht zu, entscheidet die Behörde über die Einbürgerung
 nach pflichtgemässem Ermessen.
 3 Wird ein Kind nicht eingebürgert, hindert dies die Einbürgerung
 der Person, welche die elterliche Sorge14 innehat, nicht.
-4 Kinder können selbständig eingebürgert werden, wenn dies zu
+4 Kinder können selbstständig eingebürgert werden, wenn dies zu
 ihrer Förderung oder ihrem Schutz beiträgt und der Einbezug in die
 Einbürgerung des Inhabers der elterlichen Sorge14 nicht möglich ist.9
-
 2
 
 Bürgerrechtsverordnung (BüV)
 
 141.11
 
-§ 9.14 Die gesuchstellende Person hat den Nachweis für die Er- Abklärungen
-füllung der Voraussetzungen zu erbringen, soweit es ihr zuzumuten ist.
+§ 9.14 Die gesuchstellende Person hat den Nachweis für die Erfül- Abklärungen
+lung der Voraussetzungen zu erbringen, soweit es ihr zuzumuten ist.
 Die Behörden ergänzen die Akten von Amtes wegen. Die Abklärungen dürfen nicht weiter gehen, als es sachlich erforderlich ist.
 § 10. Der Bewerber hat im Verfahren Anspruch auf Aktenein- Akteneinsicht
 sicht nach den Bestimmungen des Verwaltungsrechtspflegegesetzes3.
@@ -119,8 +119,7 @@ res bestimmt, ist die Gemeindeversammlung oder der Grosse Gemeinderat für die E
 2 Beim Entscheid über die Einbürgerung haben nur Gemeindebürger mit politischem Wohnsitz in der Gemeinde das Stimmrecht.
 § 13. 1 Ist der Gemeinderat für die Einbürgerung zuständig, so Beschlussfassung
 entscheidet er innert drei Monaten seit Eingang des Begehrens.
-2 Andernfalls stellt er der Gemeindeversammlung oder dem Grossen Gemeinderat innert drei Monaten Antrag unter Beilage der
-Akten.
+2 Andernfalls stellt er der Gemeindeversammlung oder dem Grossen Gemeinderat innert drei Monaten Antrag unter Beilage der Akten.
 3 Ein ablehnender Antrag wird samt Begründung zunächst dem
 Bewerber mitgeteilt. Das Gesuch wird nur weitergeleitet, wenn er es
 ausdrücklich verlangt. Zur Abgabe dieser Erklärung ist ihm allenfalls
@@ -134,7 +133,7 @@ die Aktenauflage nicht gefährdet werden.
 zelfall kann die zuständige Behörde aus besonderen Gründen die Sistierung
 Behandlungsfrist verlängern.
 
-1. 1. 07 - 55
+1. 1. 13 - 79
 
 3
 
@@ -151,7 +150,8 @@ Auflagen.
 Form der
 Entscheide
 
-§ 15. Für die Form der Entscheide und die Rechtsmittelbelehrung gilt das Verwaltungsrechtspflegegesetz3.
+§ 15. Für die Form der Entscheide und die Rechtsmittelbelehrung
+gilt das Verwaltungsrechtspflegegesetz3.
 
 Kantonsbürgerrecht
 
@@ -165,9 +165,8 @@ der Gemeinde veröffentlicht.
 
 Vollzug
 
-§ 18. 1 Sobald die Einbürgerung rechtskräftig ist, erhält der Bewerber darüber eine Bescheinigung. Der Gemeinderat teilt die Einbürgerung dem Zivilstandsamt und andern interessierten Dienststellen der eigenen Gemeinde sowie dem Zivilstandsamt und dem
-Gemeinderat der früheren Heimat- und einer allfälligen auswärtigen
-Wohnsitzgemeinde mit.
+§ 18. 1 Sobald die Einbürgerung rechtskräftig ist, erhält der Bewerber darüber eine Bescheinigung. Der Gemeinderat teilt die Einbürgerung dem Zivilstandsamt und andern interessierten Dienststellen
+der eigenen Gemeinde sowie dem Zivilstandsamt und dem Gemeinderat der früheren Heimat- und einer allfälligen auswärtigen Wohnsitzgemeinde mit.
 2 Die Verzichterklärung gemäss § 2 Ziff. 4 wird an die frühere Heimatgemeinde weitergeleitet.10
 
 2. Ordentliche Einbürgerung von Ausländern
@@ -225,10 +224,9 @@ in der Gemeinde noch nicht erfüllt ist.10
 § 23.10 Ob ein Ausländer minderjährig ist, beurteilt sich nach Minderjährige
 schweizerischem Recht.
 § 24. 1 Die unmündigen Kinder eines Ausländers, die das zürche- Inländisches
-rische Gemeinde- und Kantonsbürgerrecht besitzen, verlieren es, Doppelbürgerwenn der Bewerber mit ihnen das Bürgerrecht eines andern Kantons recht
-erwirbt.6
+rische Gemeinde- und Kantonsbürgerrecht besitzen, verlieren es, wenn Doppelbürgerder Bewerber mit ihnen das Bürgerrecht eines andern Kantons erwirbt.6 recht
 
-1. 1. 07 - 55
+1. 1. 13 - 79
 
 5
 
@@ -301,11 +299,10 @@ Eintritt der Rechtskraft und einer allfälligen Sistierung Mitteilung. Er
 legt einen Steuerausweis über die gesuchstellende Person oder deren
 Familie bei.
 2 In seiner Mitteilung hält der Gemeinderat fest, warum er die Eingliederung der gesuchstellenden Person in die schweizerischen Verhältnisse und ihre Vertrautheit mit den schweizerischen Lebensgewohnheiten, Sitten und Gebräuchen als gegeben erachtet.13
-§ 31.14 1 Liegen Hinweise vor, die gegen die Erteilung des Kan- c. Kantonstonsbürgerrechts sprechen, führt die Direktion der Justiz und des bürgerrecht
+§ 31.14 1 Liegen Hinweise vor, die gegen die Erteilung des Kantons- c. Kantonsbürgerrechts sprechen, führt die Direktion der Justiz und des Innern bürgerrecht
 Vorbereitung
-Innern weitere Abklärungen durch. § 26 Abs. 2 gilt sinngemäss.
-2 Wenn sich die Erteilung des Kantonsbürgerrechts verzögert,
-informiert die Direktion die Gemeinde.
+weitere Abklärungen durch. § 26 Abs. 2 gilt sinngemäss.
+2 Wenn sich die Erteilung des Kantonsbürgerrechts verzögert, informiert die Direktion die Gemeinde.
 3 Die Direktion teilt der gesuchstellenden Person die Grundlagen
 für die Gebührenrechnung so bald als möglich mit.
 § 32.14 Die Direktion der Justiz und des Innern entscheidet, ob Zuständigkeit
@@ -318,12 +315,12 @@ Innern keine Ablehnungsgründe ergeben haben und
 c. der Aufnahmebeschluss der Gemeinde sachlich vertretbar ist.
 2 Die Erteilung des Kantonsbürgerrechts steht unter dem Vorbehalt der Erteilung der eidgenössischen Einbürgerungsbewilligung.
 3 Zugleich wird das Kantons- und Gemeindebürgerrecht des Ehepartners und der Kinder, welche bereits Schweizer Bürger sind, angepasst.
-§ 33 a.13 1 Nach Erteilung des Kantonsbürgerrechts stellt die d. EidDirektion der Justiz und des Innern dem Eidgenössischen Justiz- und genössische
-Polizeidepartement Antrag auf Erteilung der eidgenössischen Ein- Einbürgerungsbewilligung
-bürgerungsbewilligung.
+§ 33 a.13 1 Nach Erteilung des Kantonsbürgerrechts stellt die Direk- d. Eidtion der Justiz und des Innern dem Eidgenössischen Justiz- und Polizei- genössische
+departement Antrag auf Erteilung der eidgenössischen Einbürgerungs- Einbürgerungsbewilligung
+bewilligung.
 2 Verlangen die Bundesbehörden ergänzende Abklärungen, führt
 die Direktion Erhebungen nach § 26 Abs. 2 durch.
-1. 1. 07 - 55
+1. 1. 13 - 79
 
 7
 
@@ -397,8 +394,8 @@ berichtigen zu lassen.
 
 5. Gebühren
 § 43.16 1 Entscheide in Bürgerrechtsangelegenheiten sind gebüh- Allgemeines
-renpflichtig. Die Gebühren dürfen höchstens die Verfahrenskosten a. Festsetzung
-decken.
+renpflichtig. Die Gebühren dürfen höchstens die Verfahrenskosten de- a. Festsetzung
+cken.
 2 Für mit eingebürgerte Kinder werden keine Gebühren erhoben.
 3 Aus besonderen Gründen können die Gebühren ganz oder teilweise erlassen werden.
 4 Für die Berechnung sind die Verhältnisse im Zeitpunkt der
@@ -413,7 +410,7 @@ der Androhung, dass der Entscheid bei Säumnis dahinfalle.
 a. Grundsatz
 nicht übersteigen.
 
-1. 1. 07 - 55
+1. 1. 13 - 79
 
 9
 
@@ -488,8 +485,10 @@ seit 1. Januar 2006.
 Kraft seit 1. Januar 2006.
 18 Fassung gemäss RRB vom 29. November 2006 (OS 61, 482; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
+19 Fassung gemäss RRB vom 7. November 2012 (OS 67, 597; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
 10
 
-1. 1. 07 - 55
+1. 1. 13 - 79
 
 11
