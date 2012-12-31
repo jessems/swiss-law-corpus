@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.121"
 title: "Verordnung über die Adoption"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.121/versions/544/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.121/versions/1645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1098"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Adoption
 
 (Adoptionsverordnung, AdV)
 
-Vom 03.09.2003 (Stand 01.09.2005)
+Vom 03.09.2003 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -43,9 +43,7 @@ beschliesst:
 
 *Text im betreffenden Erlass eingefügt.*
 
-###### § 4
-
-<sup>1</sup> Für die im Zeitpunkt des Inkrafttretens hängigen Adoptionsgesuche bleiben die Bezirksämter zuständig.
+###### § 4 \* …
 
 ###### § 5
 
@@ -73,6 +71,7 @@ Pfirter
 |---|---|---|---|---|
 | 03.09.2003 | 01.11.2003 | Erlass | Erstfassung | 2003 S. 239 |
 | 10.08.2005 | 01.09.2005 | § 1 | totalrevidiert | 2005 S. 357 |
+| 29.08.2012 | 01.01.2013 | § 4 | aufgehoben | 2012/6-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -80,6 +79,7 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 03.09.2003 | 01.11.2003 | Erstfassung | 2003 S. 239 |
 | § 1 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 357 |
+| § 4 | 29.08.2012 | 01.01.2013 | aufgehoben | 2012/6-12 |
 
 [^1]: SAR 210.100
 [^2]: SAR 153.100
