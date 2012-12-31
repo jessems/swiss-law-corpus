@@ -4,12 +4,12 @@ sr: "414.711.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/294"
 title: "Ordonnance du DEFR du 4 mai 2007 sur la reconnaissance des agences chargées de l'examen et de l'accréditation des hautes écoles spécialisées et de leurs filières d'études (Ordonnance sur les agences d'accréditation des HES)"
 lang: "fr"
-version: "2007-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/294/20070515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-294-20070515-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/294/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-294-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
+Ordonnance du DEFR
 
 414.711.43
 
@@ -17,14 +17,14 @@ sur la reconnaissance des agences chargées de l’examen
 et de l’accréditation des hautes écoles spécialisées
 et de leurs filières d’études
 (Ordonnance sur les agences d’accréditation des HES)
-du 4 mai 2007 (Etat le 15 mai 2007)
+du 4 mai 2007 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie (DFE),
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu l’art. 17a, al. 3, de la loi du 6 octobre 1995 sur les hautes écoles spécialisées
-(LHES)1,
+(LHES)2,
 vu l’art. 25a de l’ordonnance du 11 septembre 1996 sur les hautes écoles
-spécialisées (OHES)2,
-vu la convention du 2 mai 2007 sur l’accréditation des HES3,
+spécialisées (OHES)3,
+vu la convention du 23 mai 2007 sur l’accréditation des HES4,
 arrête:
 
 Section 1
@@ -54,13 +54,16 @@ Conditions
 1 Peuvent être reconnues en tant qu’agences les personnes physiques et morales
 
 domiciliées en Suisse ou à l’étranger.
-
 RO 2007 2067
 1
-RS 414.71
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 2
-RS 414.711
+RS 414.71
 3
+RS 414.711
+4
 RS 414.713.2
 
 1
@@ -107,18 +110,16 @@ Procédure
 
 dernière la preuve qu’elle remplit les conditions fixées à l’art. 2 en fournissant les
 documents ad hoc.
-2 La demande est déposée par écrit en double exemplaire auprès de l’Office fédéral
+2 La demande est déposée par écrit en double exemplaire auprès du Secrétariat
 
-de la formation professionnelle (OFFT).
-3 L’OFFT transmet le dossier de demande pour évaluation à la Commission fédérale
-
-des hautes écoles spécialisées.
+d’Etat à la formation, à la recherche et à l’innovation (SEFRI)5.
+3 Le SEFRI transmet le dossier de demande pour évaluation à la Commission fédérale des hautes écoles spécialisées.
 4 Sur la base de l’évaluation de la Commission fédérale des hautes écoles spéciali-
 
 sées et après audition du Conseil des hautes écoles spécialisées de la Conférence
-suisse des directeurs cantonaux de l'instruction publique, le DFE se prononce sur la
-demande par voie de décision. Il peut assortir la reconnaissance de conditions.
-5 L’OFFT établit une liste des agences reconnues et la publie sous forme électroni-
+suisse des directeurs cantonaux de l’instruction publique, le DEFR se prononce sur
+la demande par voie de décision. Il peut assortir la reconnaissance de conditions.
+5 Le SEFRI établit une liste des agences reconnues et la publie sous forme électroni-
 
 que.
 Art. 4
@@ -130,7 +131,13 @@ Durée de validité
 
 une durée maximale de cinq ans; elle peut être renouvelée plusieurs fois.
 
+5
+
 2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 Ordonnance sur les agences d’accréditation des HES
 
@@ -153,34 +160,34 @@ Procédure lors de l’examen des demandes d’accréditation
 1 Si une haute école spécialisée souhaite faire examiner une demande d’accréditation
 
 par une agence reconnue, elle conclut un contrat avec cette dernière.
-2 Elle dépose la demande directement auprès de l’agence et en adresse une copie à
+2 Elle dépose la demande directement auprès de l’agence et en adresse une copie au
 
-l’OFFT.
+SEFRI.
 3 Après examen de la demande d’accréditation, l’agence transmet le rapport d’exper-
 
-tise et la recommandation d’accréditation à la haute école spécialisée et à l’OFFT
-qui prépare la décision d’accréditation du DFE.
+tise et la recommandation d’accréditation à la haute école spécialisée et au SEFRI
+qui prépare la décision d’accréditation du DEFR.
 Art. 7
 
 Procédure pour l’accréditation de filières d’études
 
 1 Si une haute école spécialisée souhaite faire accréditer une filière d’études par une
 
-agence, elle dépose une demande motivée auprès de l’OFFT.
+agence, elle dépose une demande motivée auprès du SEFRI.
 2 Sur la base de l’évaluation de la Commission fédérale des hautes écoles spéciali-
 
-sées, le DFE se prononce sur la demande par voie de décision.
+sées, le DEFR se prononce sur la demande par voie de décision.
 3 Si l’agence a été habilitée à rendre une décision d’accréditation, la haute école
 
-spécialisée conclut un contrat avec l’agence. Ce contrat requiert l’approbation de
-l’OFFT.
+spécialisée conclut un contrat avec l’agence. Ce contrat requiert l’approbation du
+SEFRI.
 4 L’agence habilitée à rendre une décision d’accréditation le fait par voie de déci-
 
 sion. Cette décision peut faire l’objet d’un recours auprès du Tribunal administratif
 fédéral.
 5 L’agence communique sa décision d’accréditation à la haute école spécialisée et au
 
-DFE.
+DEFR.
 6 Elle établit un document d’accréditation à l’intention de la haute école spécialisée.
 
 Art. 8
@@ -210,7 +217,7 @@ Haute école
 
 2 La composition du groupe d’experts est régie par les dispositions du chap. 3.7 des
 
-références Enqa4. Elle doit prendre en compte les particularités propres des hautes
+références Enqa6. Elle doit prendre en compte les particularités propres des hautes
 écoles spécialisées.
 3 L’agence doit garantir que le groupe d’experts connaît les particularités du système
 
@@ -227,7 +234,7 @@ Responsabilité des agences et obligation de celles-ci d’annoncer
 1 Les agences sont responsables des résultats des examens auxquels elles procèdent
 
 et des décisions d’accréditation qu’elles rendent.
-2 Elles doivent annoncer spontanément et sans délai à l’OFFT tout changement
+2 Elles doivent annoncer spontanément et sans délai au SEFRI tout changement
 
 important concernant leurs activités, à savoir une menace de mise en faillite à leur
 encontre, la cessation de leur activité, un changement du domaine d’activité, de
@@ -245,23 +252,25 @@ Protection du secret et protection des données
 1 Les services et les personnes qui traitent des données relatives aux accréditations
 
 doivent respecter le secret de fonction, le secret professionnel et le secret des affaires.
-2 Les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données5
+2 Les dispositions de la loi fédérale du 19 juin 1992 sur la protection des données7
 
 s’appliquent à la procédure d’accréditation.
 Art. 11
 
 Surveillance et obligation de renseigner
 
-1 L’OFFT assure la surveillance des agences.
-2 Les agences doivent fournir à l’OFFT tous les renseignements utiles à ce dernier
+1 Le SEFRI assure la surveillance des agences.
+2 Les agences doivent fournir au SEFRI tous les renseignements utiles à ce dernier
 
 pour assumer sa fonction en tant qu’autorité de surveillance.
-3 Si l’OFFT constate des lacunes auprès d’une agence, il fixe à l’agence concernée
+3 Si le SEFRI constate des lacunes auprès d’une agence, il fixe à l’agence concernée
 
 un délai pour y remédier ainsi que des conditions.
+4 En cas d’irrégularités graves, le SEFRI peut suspendre la reconnaissance avec effet
 
-4
-5
+immédiat; dans ce cas, il propose simultanément au DEFR de révoquer la reconnaissance.
+6
+7
 
 4
 
@@ -271,13 +280,9 @@ RS 235.1
 
 Ordonnance sur les agences d’accréditation des HES
 
-414.711.43
-
-4 En cas d’irrégularités graves, l’OFFT peut suspendre la reconnaissance avec effet
-
-immédiat; dans ce cas, il propose simultanément au DFE de révoquer la reconnaissance.
-
 Section 5
+
+414.711.43
 
 Entrée en vigueur
 
@@ -295,20 +300,20 @@ Annexe
 
 Références pour les agences d’accréditation
 Pour obtenir la reconnaissance, les agences d’accréditation doivent satisfaire
-aux exigences fixées à la partie 3 des références Enqa de 20056
+aux exigences fixées à la partie 3 des références Enqa de 20058
 (Partie 3: Références européennes et lignes directrices pour le management
 externe de la qualité des agences d’évaluation, pp. 23 à 26)
 3.1
 
-6
+8
 
-7
+9
 
 6
 
 Utilisation des démarches de management externe de la qualité pour l’enseignement supérieur: Le management externe de la qualité des agences doit
 prendre en compte l’existence et l’efficacité des procédures de management
-externe de la qualité décrites dans la partie 27 de ce rapport.
+externe de la qualité décrites dans la partie 29 de ce rapport.
 
 Standards and Guidelines for Quality Assurance in the European Higher Education Area:
 European Association for Quality Assurance in Higher Education (Références Enqa),
@@ -351,7 +356,7 @@ Ordonnance sur les agences d’accréditation des HES
 3.2
 
 Statut officiel: Les agences doivent être officiellement reconnues, par des
-autorités publiques compétentes dans l’EEES8, comme des agences responsables pour le management externe de la qualité et être dotées d’un statut légal. Elles doivent respecter les exigences du cadre légal dans lequel elles
+autorités publiques compétentes dans l’EEES10, comme des agences responsables pour le management externe de la qualité et être dotées d’un statut légal. Elles doivent respecter les exigences du cadre légal dans lequel elles
 opèrent.
 
 3.3
@@ -397,9 +402,9 @@ Procédures pour satisfaire à l’obligation de rendre compte: Les agences
 doivent avoir des procédures leur permettant de satisfaire à l’obligation de
 rendre compte de l’exercice de leur mission.
 
-8
+10
 
-Le DFE demande une reconnaissance formelle des autorités compétentes de l’enseignement supérieur dont l’agence est issue.
+Le DEFR demande une reconnaissance formelle des autorités compétentes de l’enseignement supérieur dont l’agence est issue.
 
 7
 

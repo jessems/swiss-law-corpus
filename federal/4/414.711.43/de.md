@@ -4,24 +4,24 @@ sr: "414.711.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/294"
 title: "Verordnung des WBF vom 4. Mai 2007 über die Anerkennung von Agenturen zur Prüfung und Akkreditierung von Fachhochschulen und ihren Studiengängen (FH-Akkreditierungsagenturenverordnung)"
 lang: "de"
-version: "2007-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/294/20070515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-294-20070515-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/294/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-294-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.711.43
-Verordnung des EVD
+Verordnung des WBF
 über die Anerkennung von Agenturen zur Prüfung
 und Akkreditierung von Fachhochschulen und ihren
 Studiengängen
 (FH-Akkreditierungsagenturenverordnung)
-vom 4. Mai 2007 (Stand am 15. Mai 2007)
+vom 4. Mai 2007 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD),
-gestützt auf Artikel 17a Absatz 3 des Fachhochschulgesetzes vom 6. Oktober 19951
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
+gestützt auf Artikel 17a Absatz 3 des Fachhochschulgesetzes vom 6. Oktober 19952
 (FHSG),
-auf Artikel 25a der Fachhochschulverordnung vom 11. September 19962 (FHSV)
-und auf die FH-Akkreditierungsvereinbarung vom 2. Mai 20073,
+auf Artikel 25a der Fachhochschulverordnung vom 11. September 19963 (FHSV)
+und auf die FH-Akkreditierungsvereinbarung vom 23. Mai 20074,
 verordnet:
 
 1. Abschnitt: Gegenstand
@@ -47,16 +47,15 @@ Voraussetzungen
 oder im Ausland anerkannt werden.
 2 Die Agenturen müssen folgende Voraussetzungen erfüllen:
 
-a.
-
-Sie müssen von der zuständigen Behörde des Sitzstaates zugelassen sein.
-
 AS 2007 2067
 1
-SR 414.71
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
-SR 414.711
+SR 414.71
 3
+SR 414.711
+4
 SR 414.713.2
 
 1
@@ -64,6 +63,10 @@ SR 414.713.2
 414.711.43
 
 Hochschule
+
+a.
+
+Sie müssen von der zuständigen Behörde des Sitzstaates zugelassen sein.
 
 b.
 
@@ -96,18 +99,17 @@ Verfahren
 1 Die Agentur muss ein Anerkennungsgesuch stellen. Darin hat sie den Nachweis zu
 
 erbringen und mit entsprechenden Unterlagen zu belegen, dass sie die Voraussetzungen nach Artikel 2 erfüllt.
-2 Das Gesuch ist schriftlich in doppelter Ausfertigung beim Bundesamt für Berufs-
+2 Das Gesuch ist schriftlich in doppelter Ausfertigung beim Staatssekretariat für
 
-bildung und Technologie (BBT) einzureichen.
-3 Das
+Bildung, Forschung und Innovation (SBFI)5 einzureichen.
+3 Das SBFI übermittelt das Gesuchsdossier der Eidgenössischen Fachhochschul-
 
-BBT übermittelt das Gesuchsdossier der Eidgenössischen Fachhochschulkommission zur Beurteilung.
-
-4 Das EVD entscheidet gestützt auf die Beurteilung der Eidgenössischen Fachhoch-
+kommission zur Beurteilung.
+4 Das WBF entscheidet gestützt auf die Beurteilung der Eidgenössischen Fachhoch-
 
 schulkommission und nach Anhörung des Fachhochschulrates der EDK über das
 Gesuch und erlässt eine Verfügung. Es kann die Anerkennung mit Auflagen verknüpfen.
-5 Das BBT führt eine Liste der anerkannten Agenturen und veröffentlicht sie in
+5 Das SBFI führt eine Liste der anerkannten Agenturen und veröffentlicht sie in
 
 elektronischer Form.
 Art. 4
@@ -119,6 +121,17 @@ Befristung
 
 werden; mehrmalige Verlängerung ist möglich.
 
+5
+
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+FH-Akkreditierungsagenturenverordnung
+
+414.711.43
+
 3. Abschnitt: Prüfung und Akkreditierung durch die Agenturen
 Art. 5
 
@@ -126,48 +139,43 @@ Geltung der Akkreditierungsrichtlinie
 
 Soweit in dieser Verordnung nichts anderes bestimmt ist, halten sich die Agenturen
 bei der Gesuchsprüfung und der Akkreditierung an die FH-Akkreditierungsrichtlinien vom 4. Mai 2007.
-
-2
-
-FH-Akkreditierungsagenturenverordnung
-
 Art. 6
-
-414.711.43
 
 Verfahren bei der Prüfung von Akkreditierungsgesuchen
 
 1 Will eine Fachhochschule ein Akkreditierungsgesuch durch eine anerkannte Agen-
 
 tur prüfen lassen, so schliesst sie mit dieser einen Vertrag ab.
-2 Sie reicht das Gesuch direkt bei der Agentur ein und stellt eine Kopie dem BBT zu.
+2 Sie reicht das Gesuch direkt bei der Agentur ein und stellt eine Kopie dem SBFI
+
+zu.
 3 Nach Abschluss der Prüfung des Akkreditierungsgesuches übermittelt die Agentur
 
 das Gutachten und die Akkreditierungsempfehlung der Fachhochschule und dem
-BBT zur Vorbereitung des Akkreditierungsentscheides des EVD.
+SBFI zur Vorbereitung des Akkreditierungsentscheides des WBF.
 Art. 7
 
 Verfahren bei der Akkreditierung von Studiengängen
 
 1 Will eine Fachhochschule einen Studiengang durch eine Agentur akkreditieren
 
-lassen, so reicht sie beim BBT ein begründetes Gesuch ein.
+lassen, so reicht sie beim SBFI ein begründetes Gesuch ein.
 2 Gestützt
 
 auf die Beurteilung der Eidgenössischen Fachhochschulkommission
-entscheidet das EVD über das Gesuch in Form einer Verfügung.
+entscheidet das WBF über das Gesuch in Form einer Verfügung.
 
 3 Ist die Agentur zum Akkreditierungsentscheid ermächtigt worden, so schliesst die
 
 Fachhochschule mit der Agentur einen Vertrag ab. Dieser bedarf der Genehmigung
-durch das BBT.
+durch das SBFI.
 4 Die zur Akkreditierung ermächtigte Agentur entscheidet über die Akkreditierung
 
 in Form einer Verfügung. Diese kann beim Bundesverwaltungsgericht angefochten
 werden.
 5 Die Agentur eröffnet ihre Akkreditierungsverfügung der Fachhochschule und dem
 
-EVD.
+WBF.
 6 Sie stellt der Fachhochschule eine Akkreditierungsurkunde aus.
 
 Art. 8
@@ -190,24 +198,19 @@ c.
 
 die Akkreditierungsempfehlung durch die Agentur.
 
-2 Die Zusammensetzung der Gutachtergruppe erfolgt nach Kapitel 3.7. der Enqa-
-
-Standards4. Dabei ist den spezifischen Eigenheiten der Fachhochschulen Rechnung
-zu tragen.
-3 Die Agentur hat zu gewährleisten, dass die Gutachtergruppe mit den Besonderhei-
-
-ten des schweizerischen Fachhochschulsystems vertraut und unabhängig ist.
-
-4
-
-Standards and Guidelines for Quality Assurance in the European Higher Education Area.
-European Association for Quality Assurance in Higher Education (Enqa), Helsinki 2005.
-
 3
 
 414.711.43
 
 Hochschule
+
+2 Die Zusammensetzung der Gutachtergruppe erfolgt nach Kapitel 3.7. der Enqa-
+
+Standards6. Dabei ist den spezifischen Eigenheiten der Fachhochschulen Rechnung
+zu tragen.
+3 Die Agentur hat zu gewährleisten, dass die Gutachtergruppe mit den Besonderhei-
+
+ten des schweizerischen Fachhochschulsystems vertraut und unabhängig ist.
 
 4. Abschnitt: Verantwortlichkeit und Aufsicht
 Art. 9
@@ -217,9 +220,9 @@ Verantwortlichkeit und Meldepflicht der Agenturen
 1 Die Agenturen sind für das Ergebnis ihrer Prüfungen und für ihre Akkreditierungs-
 
 entscheide verantwortlich.
-2 Sie haben dem BBT unaufgefordert und unverzüglich alle bezüglich ihrer Tätigkei-
+2 Sie haben dem SBFI unaufgefordert und unverzüglich alle bezüglich ihrer Tätig-
 
-ten wesentlichen Änderungen zu melden, namentlich eine gegen sie gerichtete
+keiten wesentlichen Änderungen zu melden, namentlich eine gegen sie gerichtete
 Konkursandrohung, die Aufgabe der Geschäftstätigkeit, die Veränderung des Tätigkeitsbereichs, der Organisation, des verantwortlichen Personals, der Eigentumsverhältnisse oder der Finanzverhältnisse.
 3 Gibt eine Agentur die Geschäftstätigkeit auf oder wird ihr die Anerkennung entzo-
 
@@ -235,19 +238,35 @@ Geheimnis- und Datenschutz
 Amts-, Berufs- und Geschäftsgeheimnis zu wahren.
 2 Für das Akkreditierungsverfahren gelten die Vorschriften des Bundesgesetzes vom
 
-19. Juni 19925 über den Datenschutz.
+19. Juni 19927 über den Datenschutz.
 Art. 11
 
 Aufsicht und Auskunftspflicht
 
-1 Das BBT beaufsichtigt die Agenturen.
-2 Die Agenturen haben dem BBT alle Auskünfte zu erteilen, die dieses für die Wahrung seiner Aufsichtsfunktion benötigt.
-3 Stellt das BBT bei einer Agentur Mängel fest, so setzt es der Agentur eine Frist zu
-deren Behebung an und legt Bedingungen fest.
-4 Bei schwerwiegenden Missständen kann das BBT die Anerkennung mit sofortiger
+1 Das SBFI beaufsichtigt die Agenturen.
+2 Die Agenturen haben dem SBFI alle Auskünfte zu erteilen, die dieses für die
 
-Wirkung suspendieren; in diesem Fall stellt es dem EVD gleichzeitig Antrag auf
+Wahrung seiner Aufsichtsfunktion benötigt.
+3 Stellt das SBFI bei einer Agentur Mängel fest, so setzt es der Agentur eine Frist zu
+
+deren Behebung an und legt Bedingungen fest.
+4 Bei schwerwiegenden Missständen kann das SBFI die Anerkennung mit sofortiger
+
+Wirkung suspendieren; in diesem Fall stellt es dem WBF gleichzeitig Antrag auf
 Widerruf der Anerkennung.
+
+6
+7
+
+4
+
+Standards and Guidelines for Quality Assurance in the European Higher Education Area.
+European Association for Quality Assurance in Higher Education (Enqa), Helsinki 2005.
+SR 235.1
+
+FH-Akkreditierungsagenturenverordnung
+
+414.711.43
 
 5. Abschnitt: Inkrafttreten
 Art. 12
@@ -255,42 +274,41 @@ Diese Verordnung tritt am 15. Mai 2007 in Kraft.
 
 5
 
-4
-
-SR 235.1
-
-FH-Akkreditierungsagenturenverordnung
-
 414.711.43
+
+Hochschule
+
 Anhang
 (Art. 2 Bst. e)
 
 Standards für Akkreditierungsagenturen
 Akkreditierungsagenturen müssen, wenn sie anerkannt werden wollen,
-Teil 3 der Enqa-Standards von 20056 erfüllen (Teil 3: Europäische Standards
-für externe Qualitätssicherungsagenturen7, S. 23–27). Dieser lautet wie folgt:
+Teil 3 der Enqa-Standards von 20058 erfüllen (Teil 3: Europäische Standards
+für externe Qualitätssicherungsagenturen9, S. 23–27). Dieser lautet wie folgt:
 3.1
 
 Verwendung von Verfahren für die externe Qualitätssicherung an Hochschulen: Bei der externen Qualitätssicherung von Agenturen sollten das
-Vorhandensein und die Effizienz der in Teil 28 der europäischen Standards
+Vorhandensein und die Effizienz der in Teil 210 der europäischen Standards
 und Richtlinien beschriebenen Verfahren für die externe Qualitätssicherung
 berücksichtigt werden.
 
 3.2
 
 Offizieller Status: Die Agenturen sollten von den zuständigen Behörden im
-europäischen Hochschulraum9 formal als die für die externe Qualitätssicherung zuständigen Agenturen anerkannt sein und über einen rechtlichen Status verfügen. Sie sollten die Vorgaben des rechtlichen Rahmens, innerhalb
+europäischen Hochschulraum11 formal als die für die externe Qualitätssicherung zuständigen Agenturen anerkannt sein und über einen rechtlichen Status verfügen. Sie sollten die Vorgaben des rechtlichen Rahmens, innerhalb
 dessen sie agieren, einhalten.
 
-6
-7
 8
-
 9
+10
+
+11
+
+6
 
 Standards and Guidelines for Quality Assurance in the European Higher Education Area:
 European Association for Quality Assurance in Higher Education (Enqa), Helsinki 2005.
-Übersetzung des Eidgenössischen Volkswirtschaftsdepartement (EVD)
+Übersetzung WBF
 Enqa-Standards, Teil 2:
 2.1 Verwendung interner Qualitätssicherungsverfahren: Bei externen Qualitätssicherungsverfahren sollte die Wirksamkeit der (…) internen Qualitätssicherungsverfahren
 berücksichtigt werden;
@@ -318,14 +336,12 @@ und veröffentlicht werden;
 2.8 Analysen des Gesamtsystems: Qualitätssicherungsagenturen sollten von Zeit zu Zeit
 einen zusammenfassenden Bericht verfassen, der die allgemeinen Ergebnisse ihrer
 Reviews, Evaluationen, Assessments etc. beschreibt und analysiert.
-Das EVD verlangt eine formale Anerkennung der zuständigen Behörden aus demjenigen
+Das WBF verlangt eine formale Anerkennung der zuständigen Behörden aus demjenigen
 Hochschulraum, aus welchem eine Agentur stammt.
 
-5
+FH-Akkreditierungsagenturenverordnung
 
 414.711.43
-
-Hochschule
 
 3.3
 
@@ -372,4 +388,10 @@ angesichts der im Bericht enthaltenen Empfehlungen ergriffen wurden.
 Rechenschaftspflicht: Agenturen sollten über Verfahren für ihre eigene
 Rechenschaftspflicht verfügen.
 
-6
+7
+
+414.711.43
+
+8
+
+Hochschule
