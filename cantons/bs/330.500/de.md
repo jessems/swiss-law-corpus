@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "330.500"
-title: "Regierungsratsbeschluss betreffend die Spitalliste für den Kanton Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012"
+title: "Regierungsratsbeschluss betreffend die Spitalliste des Kantons Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie)"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/11063/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/11068/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2920"
 format: "pdf"
 ---
@@ -15,9 +15,14 @@ Spitalliste Basel-Stadt: RRB
 
 Regierungsratsbeschluss betreffend die Spitalliste für den
 Kanton Basel-Stadt (somatische Akutmedizin, Rehabilitation,
-Psychiatrie) per 1. Januar 2012
-Vom 27. September 2011 (Stand 1. Januar 2012)
+Psychiatrie) 1)
+Vom 27. September 2011 (Stand 1. Januar 2013)
 Für den Text des RRB und die Spitalliste siehe Anhang.
+
+1)
+
+Titel geändert durch RRB vom 26. 2. 2013 (wirksam seit 1. 1. 2013, publiziert
+am 2. 3. 2013).
 
 1
 
@@ -25,9 +30,9 @@ Für den Text des RRB und die Spitalliste siehe Anhang.
 
 Spitalliste Basel-Stadt: RRB
 
-Regierungsratsbeschluss betreffend Spitalliste des Kantons
-Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012
-Vom 27. September 2011 (Stand 1. August 2012)
+Regierungsratsbeschluss betreffend die Spitalliste des Kantons
+Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie)
+Vom 27. September 2011 (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 39 des Bundesgesetzes über die Krankenversicherung
 (KVG) vom 18. März 1994 1), § 2 des Spitalgesetzes vom 26. März 1981 2),
@@ -154,14 +159,14 @@ Kinderchirurgie
 - Querschnittsbereich
 BasisKinderchirurgie
 
-Institution
-Felix Platter-Spital, 4012 Basel
 3
 
 330.500
 
 Spitäler / Sanitätsdienst
 
+Institution
+Felix Platter-Spital, 4012 Basel
 Rechtsträger
 
 Bemerkungen
@@ -297,16 +302,29 @@ Rechtsträger
 Bemerkungen
 Leistungsauftrag
 gemäss Art. 39 Abs. 1
-Bst. e. KVG
+Bst. e. KVG 6)
 
 privat
 
 -
 
+6)
+
 Basispaket elektiv
 Neurochirurgie
-Neurologie
 Rheumatologie
+Bewegungsapparat
+chirurgisch
+- Frührehabilitation
+(akutnah)
+
+Spalte Leistungsauftrag geändert durch RRB vom 26. 2. 2013 (wirksam seit 1. 1.
+2013, publiziert am 2. 3. 2013).
+7
+
+330.500
+
+Spitäler / Sanitätsdienst
 
 Institution
 Hildegard Hospiz Spital-Stiftung, 4020 Basel
@@ -320,12 +338,6 @@ Bst. e. KVG
 privat
 
 - Palliative Care
-
-7
-
-330.500
-
-Spitäler / Sanitätsdienst
 
 Institution
 Adullam Geriatriespital, 4003 Basel
@@ -378,7 +390,7 @@ Rechtsträger
 
 Leistungsauftrag
 gemäss Art. 39
-Abs. 1 Bst.e KVG 6)
+Abs. 1 Bst.e KVG 7)
 
 öffentlich
 
@@ -398,7 +410,7 @@ Rehabilitation
 Rehabilitation
 (Schwerpunkt betagte Patienten)
 
-6)
+7)
 
 Bemerkungen
 
@@ -438,8 +450,7 @@ Rechtsträger
 
 Leistungsauftrag
 gemäss Art. 39
-)
-Abs. 1 Bst.e KVG 7
+Abs. 1 Bst.e KVG 8)
 
 öffentlich
 
@@ -451,7 +462,7 @@ Rehabilitation (Personen im AHVAlter)
 - Pulmonale Rehabilitation (Personen im
 AHV-Alter)
 
-7)
+8)
 
 10
 
@@ -601,7 +612,7 @@ Bemerkungen
 
 Institution
 
-Hôpital du Jura, 2800 Delémont 8)
+Hôpital du Jura, 2800 Delémont 9)
 Rechtsträger
 
 Leistungsauftrag
@@ -615,7 +626,7 @@ Rehabilitation
 - Neurologische Rehabilitation
 - Frührehabilitation
 
-8)
+9)
 
 Bemerkungen
 
@@ -634,7 +645,7 @@ Rechtsträger
 
 Leistungsauftrag
 gemäss Art. 39
-Abs. 1 Bst.e KVG 9)
+Abs. 1 Bst.e KVG 10)
 
 öffentlich
 
@@ -668,11 +679,11 @@ Verhaltensstörungen
 infolge Abhängigkeiten
 - Alterspsychiatrie
 
-9)
-
-Für die detaillierten Leistungsaufträge siehe Anhang 2.
+10)
 
 14
+
+Für die detaillierten Leistungsaufträge siehe Anhang 2.
 
 Bemerkungen
 
@@ -825,7 +836,7 @@ Diagnose 3
 Behandlung C
 Leistungskatalog
 
-Alle behandelten Fälle einer Institution werden auf Grund von Behandlungen und Diagnosen 10) einer Leistungsgruppe zugeteilt. Die Leistungsaufträge werden auf Basis dieser Leistungsgruppen vergeben. Eine
+Alle behandelten Fälle einer Institution werden auf Grund von Behandlungen und Diagnosen 11) einer Leistungsgruppe zugeteilt. Die Leistungsaufträge werden auf Basis dieser Leistungsgruppen vergeben. Eine
 zusammengefasste Liste mit den auf Leistungsgruppenbasis erteilten Leistungsaufträgen pro Institution befindet sich im Anhang 1 zur Spitalliste. In
 der Spitalliste selbst sind der Übersichtlichkeit wegen nur die Leistungsbereiche aufgeführt, in welchen die Spitäler bestimmte Leistungen (Leistungsgruppen) erbringen dürfen.
 An alle Leistungsgruppen sind bestimmte Auflagen bezüglich Facharzttitel,
@@ -845,13 +856,13 @@ deckt Grundversorgungsleistungen ab, die planbare Eingriffe umfassen
 und keinen Notfalldienst erfordern.
 Zusätzlich können die Institutionen Leistungsaufträge für 5 Querschnittsbereiche erhalten:
 - Kindermedizin
-
-10)
+11)
 
 18
 
-Der detaillierte Leistungskatalog mit allen Diagnosen- und Behandlungscodes kann beim Gesundheitsdepartement, Bereich Gesundheitsversorgung, oder
-unter www.bs.ch/gesundheitsversorgung eingesehen werden. Er ist nicht integrierter Bestandteil der Spitalliste.
+Der detaillierte Leistungskatalog mit allen Diagnosen- und Behandlungscodes
+kann beim Gesundheitsdepartement, Bereich Gesundheitsversorgung, oder unter
+www.bs.ch/gesundheitsversorgung eingesehen werden. Er ist nicht integrierter Bestandteil der Spitalliste.
 
 Spitalliste Basel-Stadt: RRB
 
@@ -906,7 +917,7 @@ Leistungsbereiche:
 - Allgemeine pädiatrische Rehabilitation
 Zu jedem der obengenannten Leistungsbereiche kann der Zusatz „Frührehabilitation“ vergeben werden. Er wird an spezialisierte Einrichtungen
 vergeben und umfasst die zweite, weniger intensive Phase einer Akutbehandlung.
-Alle behandelten Fälle einer Institution werden auf Grund von den Behandlungen (CHOP-Codes) 11) einem Leistungsbereiche zugeteilt. Die Leistungsaufträge werden auf Basis dieser Leistungsbereiche vergeben.
+Alle behandelten Fälle einer Institution werden auf Grund von den Behandlungen (CHOP-Codes) 12) einem Leistungsbereiche zugeteilt. Die Leistungsaufträge werden auf Basis dieser Leistungsbereiche vergeben.
 Für jeden Leistungsbereich wurden umfangreiche qualitative Vorgaben
 definiert. Sie umfassen generelle Anforderungen bezüglich Behandlungen,
 Infrastruktur, Struktur- und Prozessqualität und Personal. Pro Leistungsbereich gelten zusätzlich spezifische Auflagen in Bezug auf die Personaldotation, Therapieangebot, Diagnostik und Infrastruktur. Die Auflagen pro
@@ -931,16 +942,16 @@ An alle Leistungsgruppen sind bestimmte Auflagen bezüglich Facharzttitel,
 Infrastruktur, Notfallbereitschaft und zeitliche Verfügbarkeit der Fachärzte
 geknüpft. Sie können öffentlich eingesehen werden, sind aber in den Leistungsvereinbarungen mit den Institutionen geregelt. Die detaillierten Leis-
 
-11
+12)
 
-) Der detaillierte Leistungskatalog mit allen Behandlungscodes kann beim Gesundheitsdepartement,
+20
+
+Der detaillierte Leistungskatalog mit allen Behandlungscodes kann beim Gesundheitsdepartement,
 Bereich
 Gesundheitsversorgung,
 oder
 unter
 www.bs.ch/gesundheitsversorgung eingesehen werden. Er ist nicht integrierter Bestandteil der Spitalliste.
-
-20
 
 Spitalliste Basel-Stadt: RRB
 
@@ -960,8 +971,7 @@ Anhang 1
 
 330.500
 
-Anhang 1 zum Regierungsratsbeschluss betreffend Spitalliste
-des Kantons Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012
+Anhang 1 zum Regierungsratsbeschluss betreffend die Spitalliste des Kantons Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie)
 Anhang I zur Spitalliste des Kantons Basel-Stadt per 1. Januar 2012 wird
 hier nicht publiziert.
 Der detaillierte Leistungskatalog mit allen Behandlungscodes kann beim
@@ -970,20 +980,13 @@ www.bs.ch/gesundheitsversorgung eingesehen werden. Er ist nicht integrierter Bes
 
 1
 
-330.500 Anhang 1
-
-2
-
-Spitäler / Sanitätsdienst
-
 Spitalliste Basel-Stadt: RRB
 
 Anhang 2
 
 330.500
 
-Anhang 2 zum Regierungsratsbeschluss betreffend Spitalliste
-des Kantons Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie) per 1. Januar 2012
+Anhang 2 zum Regierungsratsbeschluss betreffend die Spitalliste des Kantons Basel-Stadt (somatische Akutmedizin, Rehabilitation, Psychiatrie)
 
 Leistungsaufträge an die einzelnen Spitäler
 Der folgende Text ist Teil der Verfügung des Regierungsrates und ergänzt
@@ -2540,7 +2543,7 @@ Alterspsychiatrie
 
 Spezialisierte Langzeitbehandlung
 
-4. St. Claraspital, 4016 Basel
+4. St. Claraspital, 4016 Basel 10)
 BP
 
 Basispaket Chirurgie
@@ -2588,19 +2591,25 @@ Nur onkologische Fälle
 
 NEU3
 
-Zerebrovaskuläre Störungen (ohne Stroke
-Unit)
+Zerebrovaskuläre Stö-
 
-Endokrinologie
+10)
+
 22
 
-Spitalliste Basel-Stadt: RRB
+Ziff. 4 geändert durch RRB vom 26. 2 2013 (wirksam seit 1. 1. 2013, publiziert am
+2. 3. 2013).
 
-END1
+Spitalliste Basel-Stadt: RRB
 
 Anhang 2
 
 330.500
+
+rungen (ohne Stroke
+Unit)
+Endokrinologie
+END1
 
 Endokrinologie
 
@@ -2870,9 +2879,6 @@ GYN2
 Maligne Neoplasien
 der Mamma
 
-Befristet bis
-31.12.2012
-
 (Radio-) Onkologie
 ONK1
 
@@ -2904,7 +2910,7 @@ PAL
 Palliative Care
 
 Nur Radio-FrequenzAblation (RFA) bei
-Lebermetastasen, befristet bis 31.12.2012
+Lebermetastasen
 
 Spitalliste Basel-Stadt: RRB
 
@@ -2913,7 +2919,7 @@ Anhang 2
 330.500
 
 5. Merian Iselin Klinik für Orthopädie und Chirurgie,
-4009 Basel
+4009 Basel 11)
 BPE
 
 Basispaket für elektive
@@ -2954,9 +2960,8 @@ Hals- und Gesichtschirurgie
 HNO1.1.1
 
 Komplexe HalseinIn Zusammenarbeit mit
-griffe (Interdisziplinäre dem Claraspital; befrisTumorchirurgie)
-tet bis 31.12.2012;
-Verlegungen sind meldepflichtig
+griffe (Interdisziplinäre dem Claraspital; VerleTumorchirurgie)
+gungen sind meldepflichtig
 
 HNO2
 
@@ -2978,6 +2983,10 @@ Ab 1.1.2015 Notfallanforderung
 Neurologie
 NEU1
 
+11)
+
+Ziff. 5 geändert durch RRB vom 26. 2 2013 (wirksam seit 1. 1. 2013, publiziert am
+2. 3. 2013).
 27
 
 330.500 Anhang 2
@@ -3000,21 +3009,9 @@ Gastroenterologie
 
 Ab 1.1.2015 Notfallanforderung
 
-VIS1
-
 Viszeralchirurgie
 
 Ab 1.1.2015 Notfallanforderung
-
-VIS1.5
-
-Tiefe Rektumeingriffe
-
-Leistungsauftrag ad
-personam an Dr. med.
-U. Grötzinger. In Zusammenarbeit mit dem
-Claraspital; befristet
-bis 31.12.2012; Verlegungen sind meldepflichtig
 
 Gefässchirurgie periphere Gefässe
 - peripher arteriell
@@ -3030,7 +3027,7 @@ peripheren Gefässe
 Ab 1.1.2015 Notfallanforderung
 
 Viszeralchirurgie
-
+VIS1
 Herz- und Gefässchirurgie
 GEF1
 
@@ -3052,22 +3049,6 @@ URO1.1.1
 
 Radikale Prostatektomie
 
-URO1.1.2
-
-Radikale Zystektomie
-
-28
-
-In Zusammenarbeit mit
-
-Spitalliste Basel-Stadt: RRB
-
-Anhang 2
-
-330.500
-
-dem Claraspital; befristet bis 31.12.2012;
-Verlegungen sind meldepflichtig
 URO1.1.3
 
 Komplexe Chirurgie
@@ -3075,15 +3056,7 @@ der Niere (Tumornephrektomie und
 Nierenteilsektion)
 
 In Zusammenarbeit mit
-dem Claraspital; befristet bis 31.12.2012;
-Verlegungen sind meldepflichtig
-
-URO1.1.4
-
-Isolierte Adrenalektomie
-
-In Zusammenarbeit mit
-dem Claraspital; befristet bis 31.12.2012;
+dem Claraspital; befristet bis 31.12.2014;
 Verlegungen sind meldepflichtig
 
 URO1.1.5
@@ -3091,14 +3064,22 @@ URO1.1.5
 Plastische Rekonstruktion am pyeloureteralen Übergang
 
 Befristet bis
-31.12.2012
+31.12.2014
+
+28
+
+Spitalliste Basel-Stadt: RRB
 
 URO1.1.6
 
+Anhang 2
+
 Plastisch Rekonstruktion der Urethra
 
+330.500
+
 Befristet bis
-31.12.2012
+31.12.2014
 
 Bewegungsapparat
 chirurgisch
@@ -3143,20 +3124,6 @@ GYN1
 
 Gynäkologie
 
-GYN1.2
-
-Maligne Neoplasien
-der Zervix
-
-In Zusammenarbeit mit
-dem Claraspital; befristet bis 31.12.2012;
-Verlegungen sind mel29
-
-330.500 Anhang 2
-
-Spitäler / Sanitätsdienst
-
-depflichtig
 GYN1.3
 
 Maligne Neoplasien
@@ -3191,8 +3158,13 @@ Hals-Nasen-Ohren
 HNO1
 
 Hals-Nasen-Ohren
-(HNO-Chirurgie)
+29
 
+330.500 Anhang 2
+
+Spitäler / Sanitätsdienst
+
+(HNO-Chirurgie)
 HNO1.1
 
 Hals- und Gesichtschirurgie
@@ -3210,20 +3182,6 @@ Neurologie
 
 Ab 1.1.2015 Notfallanforderung
 
-Neurologie
-NEU1
-
-30
-
-Spitalliste Basel-Stadt: RRB
-
-Anhang 2
-
-330.500
-
-Gastroenterologie
-FAE1
-
 Gastroenterologie
 
 Ab 1.1.2015 Notfallanforderung
@@ -3232,6 +3190,11 @@ Viszeralchirurgie
 
 Ab. 1.1.2015 Notfallanforderung
 
+Neurologie
+NEU1
+
+Gastroenterologie
+FAE1
 Viszeralchirurgie
 VIS1
 Urologie
@@ -3270,7 +3233,15 @@ Spezialisierte Wirbelsäulenchirurgie
 Rheumatologie
 RHE1
 
+30
+
 Rheumatologie
+
+Spitalliste Basel-Stadt: RRB
+
+Anhang 2
+
+330.500
 
 Gynäkologie
 GYN1
@@ -3297,12 +3268,7 @@ Grundversorgung Ge- Notfall im Rahmen der
 burtshilfe (ab 35. SSW) Geburtshilfe gewährleistet
 
 Neugeborene
-31
-
-330.500 Anhang 2
 NEO1
-
-Spitäler / Sanitätsdienst
 
 Grundversorgung Neu- Notfall im Rahmen der
 geborene
@@ -3318,7 +3284,7 @@ Ab 1.1.2015 mit Notfallanforderung
 Rehabilitation
 Muskuloskelettale Rehabilitation
 
-7. Schmerzklinik Kirschgarten, 4010 Basel
+7. Schmerzklinik Kirschgarten, 4010 Basel 12)
 BPE
 
 Basispaket für elektive
@@ -3333,39 +3299,38 @@ Ohne Schädel und
 Gesichtsnerven
 Ab 1.1.2015 Notfallanforderung
 
-Neurologie
-
-Befristet bis
-31.12.2012
-
-Neurologie
-NEU1
 Rheumatologie
 RHE1
 
 Rheumatologie
 
-RHE2
+Bewegungsapparat
+chirurgisch
+BEW8
 
-Interdisziplinäre
-Rheumatologie
+12)
 
-Befristet bis
-31.12.2012
+Wirbelsäulenchirurgie
+
+Beschränkt auf: Neurostimulation peripher
+
+Ziff. 7 geändert durch RRB vom 26. 2 2013 (wirksam seit 1. 1. 2013, publiziert am
+2. 3. 2013).
+31
+
+330.500 Anhang 2
+
+Spitäler / Sanitätsdienst
+
+und zentral, intrathekale Medikamentenabgabe mittels Medikamentenpumpe
+Rehabilitation
+Frührehabilitation bei Krankheiten und Störungen an Muskel-SkelettSystem und Bindegewebe (DRG I40Z). Befristet bis 31. 12. 2014.
 
 8. Hildegard Hospiz, Spital Stiftung, 4020 Basel
 Querschnittsbereicht
 PAL
 
-32
-
 Palliative Care
-
-Spitalliste Basel-Stadt: RRB
-
-Anhang 2
-
-330.500
 
 9. Adullam Geriatriespital, 4003 Basel
 BPE
@@ -3406,12 +3371,18 @@ KAR1
 Urologie
 URO1
 
+Pneumologie
+32
+
 Urologie ohne Schwer- Schwerpunkt betagte
 punktstitel „Operative Patienten
 Urologie“
 
-Pneumologie
+Spitalliste Basel-Stadt: RRB
+
 PNE1
+
+Anhang 2
 
 Pneumologie
 
@@ -3423,6 +3394,8 @@ Rheumatologie
 Schwerpunkt betagte
 Patienten
 
+330.500
+
 Rheumatologie
 RHE1
 Querschnittsbereiche
@@ -3433,13 +3406,6 @@ Akutgeriatrie
 Rehabilitation
 Muskuloskelettale Rehabilitation (Schwerpunkt betagte Patienten)
 Neurologische Rehabilitation (Schwerpunkt betagte Patienten)
-
-33
-
-330.500 Anhang 2
-
-Spitäler / Sanitätsdienst
-
 Internistisch-onkologische Rehabilitation (Schwerpunkt betagte Patienten)
 Pulmonale Rehabilitation (Schwerpunkt betagte Patienten)
 Kardiovaskuläre Rehabilitation (Schwerpunkt betagte Patienten)
@@ -3463,10 +3429,21 @@ Grundversorgung Neugeborene
 
 Bemerkungen
 
-11. Bürgerspital Basel, Reha Chrischona, 4126 Bettingen 10)
+11. Bürgerspital Basel, Reha Chrischona, 4126 Bettingen 13)
 Rehabilitation
 Muskuloskelettale Rehabilitation
 Internistisch-onkologische Rehabilitation
+
+13)
+
+Ziff. 11 ergänzt durch RRB vom 20. 8. 2012 (wirksam seit 1. 8. 2012, publiziert
+am 25. 8. 2012).
+33
+
+330.500 Anhang 2
+
+Spitäler / Sanitätsdienst
+
 Kardiovaskuläre Rehabilitation (Personen im AHV-Alter)
 Pulmonale Rehabilitation (Personen im AHV-Alter)
 
@@ -3476,19 +3453,6 @@ Rehabilitation
 Neurologische Rehabilitation
 Rehabilitation und Behandlung Querschnittgelähmter
 Frührehabilitation
-
-10)
-
-34
-
-Ziff. 11 ergänzt durch RRB vom 20. 8. 2012 (wirksam seit 1. 8. 2012, publiziert
-am 25. 8. 2012).
-
-Spitalliste Basel-Stadt: RRB
-
-Anhang 2
-
-330.500
 
 13. Klinik Barmelweid, 5017 Barmelweid
 Rehabilitation
@@ -3508,21 +3472,19 @@ Neurologische Rehabilitation
 Rehabilitation
 Muskuloskelettale Rehabilitation
 
-16a. Hôpital du Jura, 2800 Delémont 11)
+34
+
+Spitalliste Basel-Stadt: RRB
+
+Anhang 2
+
+330.500
+
+16a. Hôpital du Jura, 2800 Delémont 14)
 Rehabilitation
 Muskuloskelettale Rehabilitation
 Neurologische Rehabilitation
 Frührehabilitation
-
-11)
-
-Ziff. 16a eingefügt durch RRB vom 20. 8. 2012 (wirksam seit 1. 8. 2012, publiziert
-am 25. 8. 2012).
-35
-
-330.500 Anhang 2
-
-Spitäler / Sanitätsdienst
 
 17. Universitäre Psychiatrische Klinken Basel, 4012 Basel
 Psychiatrie
@@ -3533,7 +3495,21 @@ Spezialangebote
 Spezialangebote
 Spezialangebote
 
-36
+Spezialangebote
+Spezialangebote
+
+Psychische und
+Verhaltensstörungen infolge
+Abhängigkeiten
+Psychische und
+Verhaltensstörungen infolge
+Abhängigkeiten
+Psychische und
+Verhaltensstörungen infolge
+Abhängigkeiten
+Alterspsychiatrie
+Alterspsychiatrie
+Allgemeine Kin14)
 
 Leistungsgruppe
 Grundversorgung mit
@@ -3543,31 +3519,6 @@ Schwere Essstörungen
 Elektro-Krampf-Therapie (EKT)
 
 Bemerkungen
-
-Spitalliste Basel-Stadt: RRB
-
-Spezialangebote
-Spezialangebote
-
-Psychische und
-Verhaltensstörungen infolge
-Abhängigkeiten
-Psychische und
-Verhaltensstörungen infolge
-Abhängigkeiten
-Psychische und
-Verhaltensstörungen infolge
-Abhängigkeiten
-Alterspsychiatrie
-Alterspsychiatrie
-Allgemeine Kinderpsychiatrie
-
-Allgemeine Jugendpsychiatrie
-Forensik
-
-Anhang 2
-
-330.500
 
 Psychiatrische Rehabilitation
 Krisenintervention
@@ -3582,9 +3533,24 @@ Grundversorgung
 Spezialisierte Langzeitbehandlung
 Grundversorgung
 
+inkl. Autismusspektrum-
+
+Ziff. 16a eingefügt durch RRB vom 20. 8. 2012 (wirksam seit 1. 8. 2012, publiziert
+am 25. 8. 2012).
+35
+
+330.500 Anhang 2
+
+Spitäler / Sanitätsdienst
+
+derpsychiatrie
+
+Allgemeine Jugendpsychiatrie
+Forensik
+
 Grundversorgung
 
-inkl. Autismusspektrumstörungen (inkl. Intensive
+störungen (inkl. Intensive
 stationäre Frühintervention
 autistischer Störungen,
 FIAS)
@@ -3603,29 +3569,22 @@ Spezialangebote
 
 Spezialangebote
 Spezialangebote
-
-Leistungsgruppe
-Stationäre Psychotherapie inkl. somatopsychischer Behandlungen
-Schwere Essstörungen
-Mutter-Kind-Hospitalisation
-
-Bemerkungen
-
-37
-
-330.500 Anhang 2
 Spezialangebote
 Psychische und Verhaltensstörungen infolge Abhängigkeiten
 Psychische und Verhaltensstörungen infolge Abhängigkeiten
 Alterspsychiatrie
 
-38
+36
 
-Spitäler / Sanitätsdienst
-
+Leistungsgruppe
+Stationäre Psychotherapie inkl. somatopsychischer Behandlungen
+Schwere Essstörungen
+Mutter-Kind-Hospitalisation
 Psychiatrische Rehabilitation
 Entwöhnungstherapie
 
 Verhaltenssüchte
 
 Spezialisierte Langzeitbehandlung
+
+Bemerkungen
