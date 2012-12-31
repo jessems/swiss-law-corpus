@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Ordonnance du 12 décembre 1977 concernant la coopération au développement et l'aide humanitaire internationales"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20120401-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et l’aide humanitaire internationales
 
 974.01
 
-du 12 décembre 1977 (Etat le 1er janvier 2012)
+du 12 décembre 1977 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 15 de la loi fédérale du 19 mars 19761 sur la coopération au développement
@@ -33,11 +33,11 @@ Offices fédéraux
 1 Les offices fédéraux suivants sont chargés de l’exécution de la loi:2
 
 a.3 La Direction du développement et de la coopération (DDC) du Département
-fédéral des affaires étrangères
+fédéral des affaires étrangères (DFAE);
 b.
 
 Le Secrétariat d’Etat à l’économie (SECO)4 du Département fédéral de
-l’économie5.
+l’économie, de la formation et de la recherche (DEFR)5.
 
 2 Le Conseil fédéral ou le département compétent peut charger d’autres offices et
 
@@ -57,33 +57,34 @@ b.
 
 La gestion des crédits de programme;
 
-c.
-
-La préparation et la négociation de mesures particulières, réalisées de
-manière autonome ou avec des partenaires et des intermédiaires;
-
 RO 1978 25
 1
 RS 974.0
 2
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988
 (RO 1988 959).
 3
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
 (RO 1998 873).
 4
 Nouvelle dénomination selon l’art. 21 ch. 23 de l’O du 17 nov. 1999, en vigueur depuis le
-1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le présent
+1er juil. 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le présent
 texte.
 5
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 1
 
 974.01
 
 Coopération économique et technique internationale
+
+c.
+
+La préparation et la négociation de mesures particulières, réalisées de
+manière autonome ou avec des partenaires et des intermédiaires;
 
 d.
 
@@ -147,10 +148,10 @@ commun la conception globale de la contribution suisse à la coopération intern
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988
 (RO 1988 959).
 Nouvelle abréviation selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le
-1er mars 1998 (RO 1998 873). Il a été tenu compte de cette modification dans tout le présent texte.
+1er mars 1998 (RO 1998 873). Il a été tenu compte de cette mod. dans tout le présent texte.
 
 Coopération au développement et aide humanitaire internationale. O
 
@@ -161,9 +162,12 @@ Art. 5
 Participation à l’élaboration de la politique internationale
 de développement
 
-1 Le Département fédéral des affaires étrangères8 et le Département fédéral de l’économie préparent en commun la position de la Suisse lors de conférences internationales ainsi qu’au sein d’organisations et d’organismes internationaux où sont traités
-des problèmes généraux ou, simultanément, diverses formes de coopération au
-développement. D’autres départements participent, s’il le faut, à ce travail préparatoire. La coordination incombe à l’office fédéral compétent à raison de la conférence, de l’organisation ou de l’organisme.
+1 Le DFAE et le DEFR préparent en commun la position de la Suisse lors de confé-
+
+rences internationales ainsi qu’au sein d’organisations et d’organismes internationaux où sont traités des problèmes généraux ou, simultanément, diverses formes de
+coopération au développement. D’autres départements participent, s’il le faut, à ce
+travail préparatoire. La coordination incombe à l’office fédéral compétent à raison
+de la conférence, de l’organisation ou de l’organisme.
 2 Cet office fédéral représente la Suisse à la conférence ou au sein de l’organisation
 
 ou de l’organisme; d’autres offices et services fédéraux participent, s’il le faut, aux
@@ -201,19 +205,7 @@ qu’elles présentent pour la Suisse l’exige.
 5 Le Conseil fédéral peut, dans des cas particuliers, modifier cette répartition des
 
 compétences.
-
-8
-
-Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation
-des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
-
-3
-
-974.01
 Art. 8
-
-Coopération économique et technique internationale
 
 Aide financière multilatérale
 
@@ -222,6 +214,13 @@ Aide financière multilatérale
 
 cière multilatérale, les institutions bénéficiaires, les montants qui leur sont attribués
 et les conditions d’exécution de ces mesures. Ils fixent en commun la position de la
+
+3
+
+974.01
+
+Coopération économique et technique internationale
+
 Suisse au sein des organes directeurs des institutions internationales et régionales de
 financement du développement.
 3 La DDC coordonne l’ensemble de l’aide financière multilatérale, notamment la
@@ -255,33 +254,31 @@ Section 3
 
 Aide humanitaire
 
-Art. 129
+Art. 128
 
 Conception globale
 
 La DDC et l’Administration fédérale des finances élaborent en commun la conception globale de la contribution suisse à l’aide humanitaire internationale. La coordination incombe à la DDC.
+Art. 13
 
-9
+Participation à l’élaboration de l’aide humanitaire internationale
+
+1 Le DFAE prépare la position de la Suisse lors de conférences internationales ainsi
+
+qu’au sein d’organisations et d’organismes internationaux qui s’occupent d’aide
+humanitaire. D’autres départements participent, s’il le faut, à ces travaux préparatoires. La coordination incombe à l’office fédéral compétent à raison de la conférence,
+de l’organisation ou de l’organisme.
+8
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988
 (RO 1988 959).
 
 Coopération au développement et aide humanitaire internationale. O
 
-Art. 13
-
 974.01
 
-Participation à l’élaboration de l’aide humanitaire internationale
-
-1 Le Département fédéral des affaires étrangères prépare la position de la Suisse lors
-
-de conférences internationales ainsi qu’au sein d’organisations et d’organismes
-internationaux qui s’occupent d’aide humanitaire. D’autres départements participent,
-s’il le faut, à ces travaux préparatoires. La coordination incombe à l’office fédéral
-compétent à raison de la conférence, de l’organisation ou de l’organisme.
 2 Cet office fédéral représente la Suisse à la conférence ou au sein de l’organisation
 
 ou de l’organisme; d’autres offices et services fédéraux participent, s’il le faut, aux
@@ -290,17 +287,17 @@ Art. 14
 
 Mesures
 
-1 La DDC est compétente pour les mesures d’aide humanitaire.10
+1 La DDC est compétente pour les mesures d’aide humanitaire.9
 2 La DDC dispose, pour l’aide humanitaire opérationnelle, du corps suisse pour
 
 l’aide en cas de catastrophe à l’étranger (ASC). Le délégué pour les missions de
-secours à l’étranger dirige le corps.11
-3 Les attributions conférées par l’arrêté du Conseil fédéral du 26 janvier 197212 con-
+secours à l’étranger dirige le corps.10
+3 Les attributions conférées par l’arrêté du Conseil fédéral du 26 janvier 197211 con-
 
 cernant l’exécution de l’arrangement international sur les céréales de 1971 (convention relative à l’aide alimentaire) sont réservées.
-4 La DDC et l’Office fédéral de l’agriculture13 du Département fédéral de
-l’économie exécutent les mesures selon l’arrêté fédéral s’appliquant à la livraison de
-produits laitiers au titre de l’aide alimentaire.
+4 La DDC et l’Office fédéral de l’agriculture12 du DEFR exécutent les mesures selon
+
+l’arrêté fédéral s’appliquant à la livraison de produits laitiers au titre de l’aide alimentaire.
 
 Section 4
 Compétence financière, contrôle de l’emploi des moyens financiers
@@ -311,26 +308,35 @@ au développement
 
 1 Le Conseil fédéral décide des mesures dont le coût prévisible dépasse 20 millions
 
-de francs.14
+de francs.13
+2 La compétence financière des départements et des offices fédéraux est établie à
 
+l’annexe 1.
+Art. 16
+
+Compétence financière dans le domaine de l’aide humanitaire
+
+1 Le Conseil fédéral décide des mesures dont le coût prévisible dépasse 20 millions
+
+de francs.14
+9
 10
 11
+
 12
 
 13
 
-14
-
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988
 (RO 1988 959).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988
 (RO 1988 959).
 [RO 1972 243, 1983 1055 art. 14. RO 1989 72 art. 6 al. 1]. Actuellement «par l’O du 21
 déc. 1988 concernant l’application de la convention de 1986 relative à l’aide alimentaire
 de l’accord international sur le blé» (RS 916.111.311.2).
 Nouvelle dénomination selon l’art. 1er de l’ACF du 23 avril 1980 concernant l’adaptation
 des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
+offices (non publié). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I 13 de l’O du 26 juin 1996 sur l’attribution de nouvelles
 compétences de décision dans l’administration fédérale, en vigueur depuis le
 1er août 1996 (RO 1996 2243).
@@ -341,19 +347,9 @@ compétences de décision dans l’administration fédérale, en vigueur depuis 
 
 Coopération économique et technique internationale
 
-2 La compétence financière des départements et des offices fédéraux est établie à
+2 La compétence financière des départements et de la DDC est établie à l’annexe 2.15
 
-l’annexe 1.
-Art. 16
-
-Compétence financière dans le domaine de l’aide humanitaire
-
-1 Le Conseil fédéral décide des mesures dont le coût prévisible dépasse 20 millions
-
-de francs.15
-2 La compétence financière des départements et de la DDC est établie à l’annexe 2.16
-
-Art. 1717
+Art. 1716
 
 Dépassement de crédit
 
@@ -361,7 +357,7 @@ Lorsque le coût de l’exécution de mesures décidées ne dépasse pas de plus
 quart le crédit ouvert, les dépenses supplémentaires peuvent être décidées par les
 départements ou les offices fédéraux compétents dans les limites de leur compétence
 financière.
-Art. 1818
+Art. 1817
 
 Modifications
 
@@ -386,26 +382,6 @@ qu’ils mettent à la disposition de partenaires ou d’intermédiaires.
 des finances, des prescriptions spéciales touchant la justification de l’emploi des
 moyens financiers.
 
-15
-
-16
-17
-18
-
-6
-
-Nouvelle teneur selon le ch. I 13 de l’O du 26 juin 1996 sur l’attribution de nouvelles
-compétences de décision dans l’administration fédérale, en vigueur depuis le
-1er août 1996 (RO 1996 2243).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
-(RO 1988 959).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
-(RO 1988 959).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
-(RO 1988 959).
-
-Coopération au développement et aide humanitaire internationale. O
-
 Section 5
 
 Mise en œuvre
@@ -414,14 +390,35 @@ Art. 21
 
 Conclusion d’accords
 
-974.01
-
 1 Lorsque la nature des mesures le permet, leur exécution requiert la conclusion
 
 d’accords avec les partenaires ou les intermédiaires.
 2 Les offices fédéraux compétents peuvent conclure des accords de droit privé et
 
-public, ainsi que des accords de droit international public, sous réserve de l’ouverture des crédits nécessaires.19
+public, ainsi que des accords de droit international public, sous réserve de l’ouverture des crédits nécessaires.18
+
+14
+
+15
+16
+17
+
+6
+
+Nouvelle teneur selon le ch. I 13 de l’O du 26 juin 1996 sur l’attribution de nouvelles
+compétences de décision dans l’administration fédérale, en vigueur depuis le
+1er août 1996 (RO 1996 2243).
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988
+(RO 1988 959).
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988
+(RO 1988 959).
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988
+(RO 1988 959).
+
+Coopération au développement et aide humanitaire internationale. O
+
+974.01
+
 3 Les accords de droit international public qui fixent des principes généraux de col-
 
 laboration avec un ou plusieurs Etats ou avec une organisation internationale sont
@@ -437,7 +434,7 @@ Art. 23
 
 Acquisition de matériel
 
-L’ordonnance du 8 décembre 197520 sur les achats s’applique à l’acquisition de
+L’ordonnance du 8 décembre 197519 sur les achats s’applique à l’acquisition de
 matériel. Il y a lieu de prendre en considération les conditions existant dans le pays
 partenaire et les effets généraux des achats sur le développement.
 
@@ -448,20 +445,28 @@ Organes particuliers
 Art. 24
 
 Comité interdépartemental pour le développement et la coopération
-internationaux (CIDCI)21
+internationaux (CIDCI)20
 
 1 Le Comité interdépartemental pour le développement et la coopération internatio-
 
 naux (CIDCI) se compose de représentants de la DDC, du SECO et de l’Administration fédérale des finances. Des représentants d’autres services fédéraux,
-notamment de la Direction politique du Département fédéral des affaires étrangères,
-de l’Office fédéral de la culture, de l’Office fédéral de la santé publique, du Secrétariat d’Etat à l’éducation et à la recherche22 du Département fédéral de l’intérieur, de
+notamment de la Direction politique du DFAE, de l’Office fédéral de la culture et de
+l’Office fédéral de la santé publique du Département fédéral de l’intérieur, du Secrétariat d’Etat à la formation, à la recherche et à l’innovation21 et de l’Office fédéral de
+l’agriculture du DEFR, de l’Office fédéral de l’environnement des forêts et du
+paysage du Département fédéral de l’environnement, des transports, de l’énergie et
+de la communication et du Secrétariat général du Département fédéral de justice et
+police peuvent participer aux réunions du CIDCI quand des sujets touchant leur
+compétence sont abordés.22
+2 Il incombe en particulier au CIDCI:
+
+18
 19
 20
-21
 
+21
 22
 
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988
 (RO 1988 959).
 [RO 1975 2373, 1976 504, 1988 1206, 1993 2525. RO 1996 518 art.71 let. b].
 Voir actuellement l’O du 11 déc. 1995 sur les marchés publics (RS 172.056.11).
@@ -470,6 +475,8 @@ le 1er mars 1998 (RO 1998 873). Il a été tenu compte de cette mod. dans tout l
 texte.
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1988
+(RO 1998 873).
 
 7
 
@@ -477,30 +484,24 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Coopération économique et technique internationale
 
-l’Office fédéral de l’agriculture du Département fédéral de l’économie, de l’Office
-fédéral de l’environnement des forêts et du paysage du Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication et du Secrétariat général du Département fédéral de justice et police peuvent participer aux
-réunions du CIDCI quand des sujets touchant leur compétence sont abordés.23
-2 Il incombe en particulier au CIDCI:
-
 a.
 
-De préparer des décisions du Conseil fédéral concernant la conception de la
+de préparer des décisions du Conseil fédéral concernant la conception de la
 contribution suisse à la coopération internationale au développement;
 
 b.
 
-De préparer des décisions du Conseil fédéral concernant des mesures et des
+de préparer des décisions du Conseil fédéral concernant des mesures et des
 aspects particuliers de la coopération internationale au développement, qui
 revêtent une grande importance;
 
 c.
 
-De prendre, en cas de doute, des décisions relatives à l’exécution de la présente ordonnance; les questions importantes sont soumises au Conseil fédéral;
+de prendre, en cas de doute, des décisions relatives à l’exécution de la présente ordonnance; les questions importantes sont soumises au Conseil fédéral;
 
 d.
 
-De délibérer du plan financier concernant «l’aide publique au développement» de la Suisse.
+de délibérer du plan financier concernant «l’aide publique au développement» de la Suisse.
 
 3 La DDC assume la présidence, coordonne les travaux et assure le secrétariat. Cha-
 
@@ -509,20 +510,13 @@ séance.
 Art. 25
 
 Commission consultative pour le développement et la coopération
-internationaux24
+internationaux23
 
 1 La Commission consultative pour le développement et la coopération internatio-
 
 naux (Commission consultative) se compose de 25 membres au maximum. Ses
-membres ne peuvent faire partie de l’administration fédérale.25
+membres ne peuvent faire partie de l’administration fédérale.24
 2 La Commission consultative:
-
-23
-24
-25
-26
-
-8
 
 a.
 
@@ -536,10 +530,23 @@ Examine notamment les buts, les priorités et la conception globale des mesures 
 
 c.
 
-Peut soumettre ses propres propositions.26
+Peut soumettre ses propres propositions.25
 
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1988
-(RO 1998 873).
+3 Les séances communes avec la Commission consultative de politique commercial
+
+sont dirigées par les présidents des deux commissions. Les séances sont convoquées,
+selon les besoins, sur l’initiative des deux présidents ou à la demande de l’une des
+deux commissions.
+4 La DDC assure le secrétariat de la Commission consultative et des séances com-
+
+munes.
+
+23
+24
+25
+
+8
+
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1988
 (RO 1998 873).
 Nouvelle teneur selon le ch. I 1.1 de l’O du 9 nov. 2011 (Réexamen des commissions
@@ -551,15 +558,7 @@ Coopération au développement et aide humanitaire internationale. O
 
 974.01
 
-3 Les séances communes avec la Commission consultative de politique commercial
-
-sont dirigées par les présidents des deux commissions. Les séances sont convoquées,
-selon les besoins, sur l’initiative des deux présidents ou à la demande de l’une des
-deux commissions.
-4 La DDC assure le secrétariat de la Commission consultative et des séances com-
-
-munes.
-Art. 2627
+Art. 2626
 
 Section 7
 
@@ -572,7 +571,7 @@ Information et relations en Suisse
 1 Les offices fédéraux compétents informent l’opinion publique sur la coopération au
 
 développement et l’aide humanitaire internationales en général et sur la contribution
-suisse.28
+suisse.27
 2 Ils entretiennent des relations avec les cantons, les communes, les universités ainsi
 
 qu’avec les organisations suisses et les milieux privés, dans la mesure où ces rapports servent à promouvoir la coopération au développement et l’aide humanitaire.
@@ -601,29 +600,29 @@ Recherche et enseignement
 
 et, plus généralement, l’enseignement dans les domaines de la coopération au développement et de l’aide humanitaire. Le SECO a le droit de se prononcer lorsqu’il
 s’agit de coopération au développement.
+2 Le SECO peut confier des mandats de recherche dans le cadre de sa compétence.
+
+26
 27
-28
 
 Abrogé par le ch. II 14 de l’O du 12 sept. 2007 (Réorganisation des commissions
 extraparlementaires), avec effet au 1er janv. 2008 (RO 2007 4525).
-Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
+Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juil. 1988
 (RO 1988 959).
 
 9
 
 974.01
 
+Section 8
+
 Coopération économique et technique internationale
-
-2 Le SECO peut confier des mandats de recherche dans le cadre de sa compétence.
-
-Section 829
 
 ...
 
-Art. 30
+Art. 3028
 
-Section 8a30
+Section 8a29
 Société appuyant la Confédération dans la coopération économique
 avec les pays en développement et les pays en transition
 Art. 30a
@@ -641,9 +640,8 @@ Art. 30b
 Exercice des droits des actionnaires
 
 1 Le Conseil fédéral exerce ses droits d’actionnaire.
-2 Le DFE prépare les affaires relevant de la politique de propriétaire et les coordonne
+2 Le DEFR prépare les affaires relevant de la politique de propriétaire et les coordonne avec les services spécialisés de la Confédération.
 
-avec les services spécialisés de la Confédération.
 Art. 30c
 
 Objectifs stratégiques
@@ -653,17 +651,17 @@ Objectifs stratégiques
 pour ce faire, sur les principes reconnus en matière de coopération au développement et sur les principes de subsidiarité et de durabilité.
 2 Le conseil d’administration de la société remet chaque année au Conseil fédéral un
 
-rapport sur la réalisation des objectifs et met à sa disposition les informations nécessaires pour vérifier la réalisation des objectifs.31
+rapport sur la réalisation des objectifs et met à sa disposition les informations nécessaires pour vérifier la réalisation des objectifs.30
 Art. 30d
 
 Financement
 
 La société se finance par ses propres activités.
 
-29
+28
 
+29
 30
-31
 
 10
 
@@ -672,7 +670,7 @@ Conseil fédéral à la révision totale de la procédure fédérale, avec effet
 (RO 2006 4705).
 Introduite par le ch. I de l’O du 5 mars 2010, en vigueur depuis le 1er avril 2010
 (RO 2010 933).
-Voir aussi les disp. trans. mod. du 5 mars 2010 à la fin du présent texte.
+Voir aussi les disp. trans. mod. du 5 mars 2010 à la fin du texte.
 
 Coopération au développement et aide humanitaire internationale. O
 
@@ -686,7 +684,7 @@ Abrogation du droit en vigueur
 
 974.01
 
-La présente ordonnance abroge en particulier l’ordonnance du 13 septembre 197232
+La présente ordonnance abroge en particulier l’ordonnance du 13 septembre 197231
 concernant la coopération technique avec les pays en voie de développement.
 Art. 32
 
@@ -694,8 +692,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1978.
 
-Dispositions transitoires de la modification du 5 mars 201033
-1 Le DFE:
+Dispositions transitoires de la modification du 5 mars 201032
+1 Le DEFR:
 
 a.
 
@@ -720,8 +718,8 @@ et b.
 
 des finances.
 
+31
 32
-33
 
 [RO 1972 2480]
 RO 2010 933
@@ -732,7 +730,7 @@ Ordonnance concernant la coopération au développement et l’aide humanitaire 
 
 RO 2012
 
-Annexe 134
+Annexe 133
 (art. 15)
 
 Compétence financière dans le domaine de la coopération au développement
@@ -815,48 +813,48 @@ fédéral des
 finances
 
 Département
-fédéral des affaires
-étrangères, avec
-l’accord du
-Département fédéral
-de l’économie et du
-Département fédéral
-des finances
-
 Département
-fédéral de l’économie,
-avec l’accord du
-Département fédéral
-des affaires étrangères
-et du Département
-fédéral des finances
-
+Département
+Département
 Département
 fédéral des affaires
+fédéral de l’économie, fédéral des affaires
+fédéral de l’économie, fédéral de l’économie, de
 étrangères, avec
+de la formation et de la étrangères, avec
+de la formation et de la la formation et de la
 l’accord du
+recherche, avec l’accord l’accord du Département recherche, avec l’accord recherche, avec l’accord
+Département fédéral de du
+fédéral de l’économie, du
+du
+l’économie, de la forma- Département fédéral
+de la formation et de la Département fédéral
 Département fédéral
-de l’économie et du
-Département fédéral
-des finances
-
-Département
-fédéral de l’économie,
-avec l’accord du
-Département fédéral
-des affaires étrangères
+tion et de la recherche et des affaires étrangères recherche et du Dépar- des affaires étrangères des finances
+du Département fédéral et du Département
+tement fédéral
 et du Département
+des finances
+fédéral des finances
+des finances
 fédéral des finances
 
-Département
-fédéral de l’économie,
-avec l’accord du
-Département fédéral
-des finances
+33
+
+12
+
+Nouvelle teneur selon le ch. II de l’O du 15 fév. 2012, en vigueur depuis le 1er avril 2012 (RO 2012 931)
+
+Verordnung
 
 jusqu’à
 10 millions
 de francs
+
+13
+
+AS 2012
 
 DDC
 
@@ -872,17 +870,11 @@ de la DDC
 
 SECO
 
-34
-
-12
-
-Nouvelle teneur selon le ch. II de l’O du 15 fév. 2012, en vigueur depuis le 1er avril 2012 (RO 2012 931)
-
 974.01
 
-Coopération au développement et aide humanitaire internationale. O
+Coopération économique et technique internationale
 
-Annexe 235
+Annexe 234
 (art. 16)
 
 Compétence financière dans le domaine de l’aide humanitaire
@@ -908,15 +900,9 @@ de francs
 
 DDC
 
-35
-
-Nouvelle teneur selon le ch. II de l’O du 15 fév. 2012, en vigueur depuis le 1er avril 2012
-(RO 2012 931)
-
-13
-
-974.01
+34
 
 14
 
-Coopération économique et technique internationale
+Nouvelle teneur selon le ch. II de l’O du 15 fév. 2012, en vigueur depuis le 1er avril 2012
+(RO 2012 931)

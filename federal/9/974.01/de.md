@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20120401-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die internationale Entwicklungszusammenarbeit
 und humanitäre Hilfe
-vom 12. Dezember 1977 (Stand am 1. April 2012)
+vom 12. Dezember 1977 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15 des Bundesgesetzes vom 19. März 19761 über die
@@ -27,10 +27,10 @@ Bundesämter
 
 1 Folgende Bundesämter sind mit dem Vollzug des Gesetzes beauftragt:
 
-a.2 die Direktion für Entwicklung und Zusammenarbeit (DEZA) des Eidgenössischen Departementes für auswärtige Angelegenheiten;
+a.2 die Direktion für Entwicklung und Zusammenarbeit (DEZA) des Eidgenössischen Departementes für auswärtige Angelegenheiten (EDA);
 b.
 
-das Staatssekretariat für Wirtschaft (SECO)3 des Eidgenössischen Volkswirtschaftsdepartementes.
+das Staatssekretariat für Wirtschaft (SECO)3 des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung (WBF)4.
 
 2 Der Bundesrat oder das zuständige Departement können andere Bundesämter und
 
@@ -72,6 +72,9 @@ Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 3
 Ausdruck gemäss Art. 21 Ziff. 23 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
 (AS 2000 187). Diese Änd. ist im ganzen Erlass berücksichtigt.
+4
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 1
 
@@ -81,7 +84,7 @@ Internationale wirtschaftliche und technische Zusammenarbeit
 
 2 Im Falle der Mitsprache ist das zuständige Bundesamt durch die Meinung des Mit-
 
-spracheberechtigten nicht gebunden.4
+spracheberechtigten nicht gebunden.5
 3 Im Falle der Mitwirkung kann das zuständige Bundesamt Entscheidungen nur mit
 
 Zustimmung des mitwirkenden Bundesamtes treffen.
@@ -121,17 +124,19 @@ Art. 4
 
 Gesamtkonzeption
 
-Die DEZA5 und das SECO sowie die Eidgenössische Finanzverwaltung erarbeiten
+Die DEZA6 und das SECO sowie die Eidgenössische Finanzverwaltung erarbeiten
 gemeinsam die Gesamtkonzeption des schweizerischen Beitrages an die internationale Entwicklungszusammenarbeit. Die Koordination obliegt der DEZA.
 Art. 5
 
 Mitgestaltung der internationalen Entwicklungspolitik
 
-1 Das Eidgenössische Departement für auswärtige Angelegenheiten6 und das Eid-
+1 Das EDA und das WBF bereiten gemeinsam die schweizerische Haltung vor, wenn
 
-genössische Volkswirtschaftsdepartement bereiten gemeinsam die schweizerische
-Haltung vor, wenn an internationalen Konferenzen oder in internationalen Organisationen oder Gremien allgemeine Probleme oder mehrere Formen der Entwicklungszusammenarbeit zugleich behandelt werden. Wenn nötig beteiligen sich andere
-4
+an internationalen Konferenzen oder in internationalen Organisationen oder Gremien allgemeine Probleme oder mehrere Formen der Entwicklungszusammenarbeit
+zugleich behandelt werden. Wenn nötig beteiligen sich andere Departemente an der
+Vorbereitung. Die Koordination obliegt dem für die Konferenz, die Organisation
+oder das Gremium zuständigen Bundesamt.
+
 5
 6
 
@@ -141,15 +146,11 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 (AS 1988 959).
 Ausdruck gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 873). Diese Änd. ist im ganzen Erlass berücksichtigt.
-Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über
-die Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
-Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
 974.01
 
-Departemente an der Vorbereitung. Die Koordination obliegt dem für die Konferenz, die Organisation oder das Gremium zuständigen Bundesamt.
 2 Dieses Bundesamt vertritt die Schweiz an der Konferenz, in der Organisation oder
 
 dem Gremium; andere Bundesämter oder -stellen nehmen wenn nötig an den Verhandlungen teil.
@@ -250,17 +251,16 @@ Art. 13
 
 Mitgestaltung der internationalen humanitären Hilfe
 
-1 Das
+1 Das EDA bereitet die schweizerische Haltung an internationalen Konferenzen und
 
-Eidgenössische Departement für auswärtige Angelegenheiten bereitet die
-schweizerische Haltung an internationalen Konferenzen und in internationalen
-Organisationen und Gremien, die sich mit humanitärer Hilfe befassen, vor. Wenn
-nötig beteiligen sich andere Departemente an der Vorbereitung. Die Koordination
-obliegt dem für die Konferenz, Organisation oder das Gremium zuständigen Bundesamt.
-
+in internationalen Organisationen und Gremien, die sich mit humanitärer Hilfe
+befassen, vor. Wenn nötig beteiligen sich andere Departemente an der Vorbereitung.
+Die Koordination obliegt dem für die Konferenz, Organisation oder das Gremium
+zuständigen Bundesamt.
 2 Dieses Bundesamt vertritt die Schweiz an der Konferenz, in der Organisation oder
 
 dem Gremium; andere Bundesämter und -stellen nehmen wenn nötig an den Verhandlungen teil.
+
 8
 
 4
@@ -283,10 +283,7 @@ Korps für Katastrophenhilfe im Ausland (SKH). Dieses wird von Delegierten für
 Katastrophenhilfe im Ausland geführt.10
 3 Die Zuständigkeiten nach dem Bundesratsbeschluss vom 26. Januar 197211 über
 die Durchführung des internationalen Weizenabkommens von 1971 (Übereinkommen betreffend Nahrungsmittelhilfe) bleiben vorbehalten.
-4 Die DEZA und das Bundesamt für Landwirtschaft12 des Eidgenössischen Volks-
-
-wirtschaftsdepartementes führen die Massnahmen nach dem jeweiligen Bundesbeschluss über die Lieferung von Milchprodukten im Rahmen der Lebensmittelhilfe
-durch.
+4 Die DEZA und das Bundesamt für Landwirtschaft12 des WBF führen die Massnahmen nach dem jeweiligen Bundesbeschluss über die Lieferung von Milchprodukten im Rahmen der Lebensmittelhilfe durch.
 
 4. Abschnitt:
 Finanzkompetenzen, Kontrolle der Verwendung der Mittel
@@ -432,9 +429,7 @@ für internationale Entwicklung und Zusammenarbeit20
 1 Das Interdepartementale Komitee für internationale Entwicklung und Zusammen-
 
 arbeit (IKEZ) setzt sich aus Vertretern der DEZA, des SECO und der Eidgenössischen Finanzverwaltung zusammen. Vertreter weiterer Bundesstellen, namentlich
-der Politischen Direktion des Eidgenössischen Departementes für auswärtige Angelegenheiten, des Bundesamtes für Kultur, des Bundesamtes für Gesundheit und des
-Staatssekretariats für Bildung und Forschung21 des Eidgenössischen Departementes
-des Innern, des Bundesamtes für Landwirtschaft des Eidgenössischen Volkswirtschaftsdepartementes, des Bundesamtes für Umwelt, Wald und Landschaft des
+der Politischen Direktion des EDA, des Bundesamtes für Kultur und des Bundesamtes für Gesundheit des Eidgenössischen Departementes des Innern, des Staatssekretariats für Bildung, Forschung und Innovation21 und des Bundesamtes für Landwirtschaft des WBF, des Bundesamtes für Umwelt, Wald und Landschaft des
 Eidgenössischen Departementes für Umwelt, Verkehr, Energie und Kommunikation
 und des Generalsekretariates des Eidgenössischen Justiz- und Polizeidepartementes
 können an den Sitzungen des IKEZ teilnehmen, wenn Fragen behandelt werden, die
@@ -444,6 +439,7 @@ ihre Zuständigkeiten berühren.22
 19
 20
 21
+
 22
 
 a.
@@ -461,7 +457,7 @@ vom 11. Dez. 1995 über das öffentliche Beschaffungswesen (SR 172.056.11).
 Ausdruck gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 873).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 873).
 
@@ -576,8 +572,8 @@ sche Ausbildung und allgemein den Unterricht im Bereich der Entwicklungszusammen
 
 erteilen.
 
-8. Abschnitt:28 ...
-Art. 30
+8. Abschnitt: ...
+Art. 3028
 
 27
 28
@@ -601,12 +597,10 @@ Art. 30a
 
 Zweck und Aufgaben
 
-1 Der
+1 Der Bund schafft zur Förderung des Einsatzes privatwirtschaftlicher Mittel, na-
 
-Bund schafft zur Förderung des Einsatzes privatwirtschaftlicher Mittel,
-namentlich von Investitionen in Entwicklungsländern, eine Gesellschaft in der Form
+mentlich von Investitionen in Entwicklungsländern, eine Gesellschaft in der Form
 einer privatrechtlichen Aktiengesellschaft.
-
 2 Der Bund hält mindestens zwei Drittel der Stimmrechte und des Kapitals der
 
 Gesellschaft.
@@ -615,7 +609,7 @@ Art. 30b
 Wahrnehmung der Aktionärsrechte
 
 1 Der Bundesrat übt die Rechte des Aktionärs aus.
-2 Das EVD bereitet die eignerpolitischen Geschäfte vor und koordiniert diese mit
+2 Das WBF bereitet die eignerpolitischen Geschäfte vor und koordiniert diese mit
 
 den Fachstellen des Bundes.
 Art. 30c
@@ -662,7 +656,7 @@ Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 974.01
 
 Übergangsbestimmungen zur Änderung vom 5. März 201031
-1 Das EVD:
+1 Das WBF:
 
 a.
 
@@ -775,39 +769,35 @@ Eidgenössisches
 Departement für
 auswärtige Angelegenheiten mit Zustimmung
 des Eidgenössischen
-Volkswirtschaftsdepartementes und
+Departements für Wirtschaft, Bildung und
+Forschung und
 des Eidgenössischen
 Finanzdepartementes
 
-Eidgenössisches
-Volkswirtschaftsdepartement mit
-Zustimmung des
+Eidgenössisches Depar- Eidgenössisches
+tement für Wirtschaft, Departement für
+Bildung und Forschung auswärtige Angelegenmit Zustimmung des
+heiten mit Zustimmung
+Eidgenössischen
+des Eidgenössischen
+Departementes für
+Departements für Wirtauswärtige Angelegen- schaft, Bildung und
+heiten und des
+Forschung und
+Eidgenössischen
+des Eidgenössischen
+Finanzdepartementes
+Finanzdepartementes
+
+Eidgenössisches Depar- Eidgenössisches Departement für Wirtschaft, tement für Wirtschaft,
+Bildung und Forschung Bildung und Forschung
+mit Zustimmung des
+mit Zustimmung des
+Eidgenössischen
 Eidgenössischen
 Departementes für
+Finanzdepartementes
 auswärtige Angelegenheiten und des
-Eidgenössischen
-Finanzdepartementes
-
-Eidgenössisches
-Departement für
-auswärtige Angelegenheiten mit Zustimmung
-des Eidgenössischen
-Volkswirtschaftsdepartementes und
-des Eidgenössischen
-Finanzdepartementes
-
-Eidgenössisches
-Volkswirtschaftsdepartement mit
-Zustimmung des
-Eidgenössischen
-Departementes für
-auswärtige Angelegenheiten und des
-Eidgenössischen
-Finanzdepartementes
-
-Eidgenössisches
-Volkswirtschaftsdepartement mit
-Zustimmung des
 Eidgenössischen
 Finanzdepartementes
 
@@ -820,21 +810,21 @@ DEZA
 
 SECO
 
-DEZA mit
-Zustimmung des
-SECO
-
 SECO mit
 Zustimmung der
 DEZA
-
-SECO
 
 32
 
 12
 
+DEZA mit
+Zustimmung des
+SECO
+
 Fassung gemäss Ziff. II der V vom 15. Febr. 2012, in Kraft seit 1. April 2012 (AS 2012 931).
+
+SECO
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
