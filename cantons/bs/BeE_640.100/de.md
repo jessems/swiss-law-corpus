@@ -3,15 +3,18 @@ jurisdiction: "BS"
 number: "BeE 640.100"
 title: "Steuerordnung der Gemeinde Bettingen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/22190/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5063"
 format: "pdf"
 ---
 
 BeE 640.100
+
+Steuerordnung
+
 Steuerordnung der Gemeinde Bettingen 1)
-Vom 7. Dezember 1999 (Stand 1. Januar 2012)
+Vom 7. Dezember 1999 (Stand 1. Januar 2013)
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 2) und
 auf § 6 der Gemeindeordnung der Einwohnergemeinde Bettingen
@@ -60,6 +63,9 @@ BeE 111.100.
 1
 
 BeE 640.100
+
+Bettingen: Einwohnergemeinde
+
 II. Abschnitt: Die Einkommenssteuer, die Vermögenssteuer und
 die Grundstückgewinnsteuer der natürlichen Personen 5)
 § 4.
@@ -133,6 +139,9 @@ publiziert am 3. 12. 2008).
 2
 
 BeE 640.100
+
+Steuerordnung
+
 Der provisorische Bezug wird nach Vorliegen der Veranlagung der
 kantonalen Steuer mit definitiver Steuerrechnung berichtigt.
 3
@@ -203,6 +212,9 @@ publiziert am 3. 12. 2008).
 3
 
 BeE 640.100
+
+Bettingen: Einwohnergemeinde
+
 Ausserordentliche Einkünfte, die im Kalenderjahr 2000 oder in einem Geschäftsjahr erzielt werden, das im Jahr 2000 endet, unterliegen
 einer vollen Jahressteuer nach altem Recht zu dem Steuersatz, der
 sich für diese Einkünfte allein ergibt.
@@ -249,11 +261,11 @@ BeE 640.100
 Anhang
 zu § 10 Abs. 2
 
-Vergütungs- und Verzugszins für Steuerzahlungen 2012:
+Vergütungs- und Verzugszins für Steuerzahlungen 2013:
 Der Vergütungs- und Verzugszinssatz ist wie folgt festgelegt worden:
-- Vergütungszins vom 1. 1. – 31. 8. 2012 auf Vorauszahlungen: 1,5 % (GB
-vom 17. 10. 2011, KtBl 2011 II 1651);
-- Verzugszins für das Steuerjahr 2012 auf Steuerausständen: 4 % (GB vom
-17. 10. 2011, KtBl 2011 II 1651).
+- Vergütungszins vom 1. 1. – 31. 8. 2013 auf Vorauszahlungen: 1,5 % (GB
+vom 20. 10. 2012, KtBl 2012 II 1852);
+- Verzugszins für das Steuerjahr 2013 auf Steuerausständen: 4 % (GB vom
+20. 10. 2012, KtBl 2012 II 1852).
 
 1
