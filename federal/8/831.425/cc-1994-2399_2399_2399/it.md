@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Ordinanza del 3 ottobre 1994 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Ordinanza sul libero passaggio, OLP)"
 short: "OLP"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.425
 
 (Ordinanza sul libero passaggio, OLP)
-del 3 ottobre 1994 (Stato 1° gennaio 2012)
+del 3 ottobre 1994 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 26 della legge del 17 dicembre 19931 sul libero passaggio (LFLP);
@@ -69,7 +69,7 @@ la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 20
 
 831.425
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 2 Esso deve determinare inoltre per tutti gli assicurati:
 
@@ -131,7 +131,7 @@ risparmio;
 
 RS 831.40
 
-Libero passaggio. O
+Ordinanza sul libero passaggio
 
 b.
 
@@ -167,21 +167,19 @@ Tasso d’interesse di mora
 
 Il tasso d’interesse di mora equivale al tasso d’interesse minimo stabilito nella LPP,
 aumentato dell’uno per cento. L’articolo 65d capoverso 4 LPP10 non è applicabile.
-Art. 8
+Art. 811
 
 Tasso d’interesse tecnico
 
-Il margine d’interesse per il tasso d’interesse tecnico si situa tra il 3,5 ed il 4,5 per
-cento.
-Art. 8a11
+Il tasso d’interesse tecnico è fissato in un intervallo tra il 2,5 e il 4,5 per cento.
+Art. 8a12
 
 Tasso d’interesse in caso di spartizione della prestazione di uscita in
-seguito a divorzio o a scioglimento dell’unione domestica registrata12
+seguito a divorzio o a scioglimento dell’unione domestica registrata13
 
 1 In caso di spartizione della prestazione di uscita in seguito a divorzio, secondo
 
 l’articolo 22 LFLP, il tasso d’interesse applicabile alle prestazioni di uscita e di libero
-passaggio acquisite al momento della conclusione del matrimonio e ai versamenti
 6
 7
 8
@@ -189,6 +187,7 @@ passaggio acquisite al momento della conclusione del matrimonio e ai versamenti
 10
 11
 12
+13
 
 Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
@@ -197,6 +196,8 @@ RS 831.441.1
 Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4643).
 RS 831.40
+Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6345).
 Introdotto dal n. I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 1999 3604).
 Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del
 18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
@@ -206,18 +207,19 @@ la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 20
 
 831.425
 
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
+passaggio acquisite al momento della conclusione del matrimonio e ai versamenti
 unici dovuti all’atto del divorzio corrisponde al tasso minimo LPP valido nel periodo
-corrispondente secondo l’articolo 12 OPP 213. L’articolo 65d capoverso 4 LPP14 non
-è applicabile.15
+corrispondente secondo l’articolo 12 OPP 214. L’articolo 65d capoverso 4 LPP15 non
+è applicabile.16
 1bis Il capoverso 1 si applica per analogia in caso di spartizione della prestazione di
 
 uscita in caso di scioglimento di un’unione domestica registrata conformemente
-all’articolo 22d LFLP.16
+all’articolo 22d LFLP.17
 2 Per il periodo anteriore al 1° gennaio 1985, si applica il tasso del 4 per cento.
 
-Art. 917
+Art. 918
 
 Sezione 2: Mantenimento della previdenza
 Art. 10
@@ -236,29 +238,29 @@ presso un gruppo formato da istituti di questo genere; o
 
 b.
 
-presso un istituto assicurativo di diritto pubblico giusta l’articolo 67 capoverso 1 LPP18.
+presso un istituto assicurativo di diritto pubblico giusta l’articolo 67 capoverso 1 LPP19.
 
 3 Per conti di libero passaggio si intendono i contratti speciali destinati esclusivamente
 
 e irrevocabilmente alla previdenza e stipulati con una fondazione che adempie le
-condizioni stabilite dall’articolo 19. Questi contratti possono essere completati con
+condizioni stabilite dall’articolo 1920. Questi contratti possono essere completati con
 un’assicurazione invalidità o morte.
 Art. 11
 
 Riserve per ragioni di salute
 
-Gli articoli 14 LFLP e 331c del Codice delle obbligazioni (CO)19 sono applicabili per
+Gli articoli 14 LFLP e 331c del Codice delle obbligazioni (CO)21 sono applicabili per
 analogia alle polizze di libero passaggio e alle assicurazioni complementari giusta
 l’articolo 10 capoverso 3 secondo periodo.
-
-13
 14
 15
 16
-
 17
+
 18
 19
+20
+21
 
 4
 
@@ -272,11 +274,12 @@ la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 20
 Abrogato dal n. 3 dell’all. all’O del 27 ott. 2004, con effetto dal 1° gen. 2005
 (RU 2004 4643).
 RS 831.40
+Ora: art. 19 e 19a
 RS 220
 
-Libero passaggio. O
+Ordinanza sul libero passaggio
 
-Art. 1220
+Art. 1222
 
 831.425
 
@@ -298,44 +301,25 @@ regolamento.
 2 Le prestazioni sono versate conformemente al contratto o al regolamento in forma di
 
 rendita o di liquidazione in capitale. Per prestazioni si intendono pure il pagamento in
-contanti (art. 5 LFLP) e il prelievo anticipato (art. 30c LPP21 e art. 331e CO22).
+contanti (art. 5 LFLP) e il prelievo anticipato (art. 30c LPP23 e art. 331e CO24).
 3 Le rendite per superstiti e d’invalidità devono essere adeguate all’evoluzione dei
 
 prezzi in conformità con l’articolo 36 capoverso 1 LPP nei limiti della previdenza
 minima legale. Quest’ultima è calcolata in base all’avere di vecchiaia acquisito giusta
 la LPP in caso di libero passaggio.
 4 Per la polizza di libero passaggio, l’ammontare del capitale di previdenza equivale
-alla riserva matematica.23
+alla riserva matematica.25
 5 Per il conto di libero passaggio sotto forma di risparmio puro, l’ammontare del
 
 capitale di previdenza equivale alla prestazione d’uscita apportata, unitamente agli
 interessi; per il conto di libero passaggio sotto forma di risparmio vincolato a investimenti (risparmio in titoli) equivale al valore corrente dell’investimento. Se convenuto per scritto, possono essere dedotte le spese amministrative e le spese per le
-assicurazioni complementari di cui all’articolo 10 capoverso 3 secondo periodo.24
+assicurazioni complementari di cui all’articolo 10 capoverso 3 secondo periodo.26
 Art. 14
 
 Pagamento in contanti
 
 Per il pagamento in contanti si applica per analogia l’articolo 5 LFLP.
-
-20
-21
-22
-23
-24
-
-Nuovo testo gisuta il n. II dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 3086).
-RS 831.40
-RS 220
-Nuovo testo giusta il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
-Introdotto dal n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
-
-5
-
-831.425
 Art. 15
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Beneficiari
 
@@ -345,8 +329,32 @@ a.
 
 in caso di sopravvivenza, gli assicurati;
 
-b.25 in caso di decesso, nel seguente ordine:
-1.26 i superstiti ai sensi degli articoli 19, 19a e 20 LPP27;
+b.27 in caso di decesso, nel seguente ordine:
+
+22
+23
+24
+25
+26
+27
+
+Nuovo testo gisuta il n. II dell’O del 27 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 3086).
+RS 831.40
+RS 220
+Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011
+(RU 2010 4431).
+Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
+Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4643).
+
+5
+
+831.425
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+1.28 i superstiti ai sensi degli articoli 19, 19a e 20 LPP29;
 2. le persone fisiche al cui sostentamento la persona assicurata ha provveduto in modo considerevole oppure la persona che ha convissuto ininterrottamente con quest’ultima durante i cinque anni precedenti il
 decesso o deve provvedere al sostentamento di uno o più figli comuni;
 3. i figli del defunto che non adempiono le condizioni di cui all’articolo 20
@@ -355,62 +363,27 @@ LPP, i genitori o i fratelli e le sorelle;
 2 Gli assicurati possono specificare nel contratto i diritti dei singoli beneficiari e
 
 includere nella cerchia delle persone previste dal capoverso 1 lettera b numero 1 anche
-quelle del numero 2.28
-Art. 1629
+quelle del numero 2.30
+Art. 1631
 
 Pagamento delle prestazioni di vecchiaia
 
 1 Le prestazioni di vecchiaia per polizze e conti di libero passaggio possono essere
 
-versate il più presto cinque anni prima e il più tardi cinque anni dopo il raggiungimento dell’età dell’AVS secondo l’articolo 13 capoverso 1 LPP30.
+versate il più presto cinque anni prima e il più tardi cinque anni dopo il raggiungimento dell’età dell’AVS secondo l’articolo 13 capoverso 1 LPP32.
 2 Se gli assicurati percepiscono una rendita completa d’invalidità dell’assicurazione
 
 federale invalidità e il rischio d’invalidità non è coperto a titolo complementare
 secondo l’articolo 10 capoversi 2 e 3 secondo periodo, la prestazione di vecchiaia è
 versata anticipatamente su domanda dell’assicurato.
-Art. 1731
+Art. 1733
 
 Cessione, costituzione in pegno
 
 Il capitale di previdenza o il diritto alle prestazioni non ancora esigibili non può essere
 ceduto né costituito in pegno. Sono fatti salvi gli articoli 22 e 22d LFLP, l’articoli 30b
-LPP32 e l’articolo 331d CO33.
-
-25
-26
-
-27
-28
-29
-30
-31
-
-32
-33
-
-6
-
-Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4643).
-Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del
-18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-RS 831.40
-Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4643).
-Nuovo testo giusta il n. I dell’O del 9 dic. 1996 (RU 1996 3450).
-RS 831.40
-Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del
-18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
-la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
-RS 831.40
-RS 220
-
-Libero passaggio. O
-
+LPP34 e l’articolo 331d CO35.
 Art. 18
-
-831.425
 
 Finanziamento
 
@@ -418,7 +391,40 @@ Finanziamento
 2 Le spese di copertura supplementare dei rischi morte e invalidità possono essere
 
 prelevate dal capitale di previdenza o finanziate con premi supplementari.
-Art. 1934
+
+28
+
+29
+30
+31
+32
+33
+
+34
+35
+
+6
+
+Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+RS 831.40
+Nuovo testo giusta il n. 3 dell’all. all’O del 27 ott. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4643).
+Nuovo testo giusta il n. I dell’O del 9 dic. 1996, in vigore dal 1° gen. 1997
+(RU 1996 3450).
+RS 831.40
+Nuovo testo giusta il n. I 2 dell’O del 29 set. 2006 concernente l’attuazione della L del
+18 giu. 2004 sull’unione domestica registrata nella previdenza professionale per
+la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 2007 (RU 2006 4155).
+RS 831.40
+RS 220
+
+Ordinanza sul libero passaggio
+
+Art. 1936
+
+831.425
 
 Norme in materia di investimenti
 
@@ -429,19 +435,19 @@ Autorità federale di vigilanza sui mercati finanziari (FINMA). L’ammontare de
 capitale di previdenza deve sempre rispettare le norme di cui all’articolo 13 capoverso 5.
 2 I fondi investiti da una fondazione di libero passaggio a nome proprio presso una
 
-banca sono considerati, ai sensi della legge dell’8 novembre 193435 sulle banche,
+banca sono considerati, ai sensi della legge dell’8 novembre 193437 sulle banche,
 come depositi a risparmio di ogni singolo assicurato.
 3 Per l’investimento dei fondi nel settore del libero passaggio, l’istituto collettore è
 
-soggetto alle norme in materia di investimenti di cui all’articolo 71 LPP36 e agli
-articoli 49–58 OPP 237. L’istituto deve in particolare assicurarsi che il patrimonio sia
+soggetto alle norme in materia di investimenti di cui all’articolo 71 LPP38 e agli
+articoli 49–58 OPP 239. L’istituto deve in particolare assicurarsi che il patrimonio sia
 impiegato conformemente agli scopi previsti e che la sicurezza delle prestazioni sia
 sufficientemente garantita.
 4 L’autorità preposta alla vigilanza sull’istituto collettore può in particolare ordinare
 l’esecuzione di perizie e simulazioni di crisi (stress test). Se la sicurezza delle prestazioni risulta essere non sufficientemente garantita, prende misure appropriate; può
 anche esigere modifiche all’investimento del patrimonio.
 
-Art. 19a38
+Art. 19a40
 
 Norme in materia di investimenti per il risparmio in titoli
 
@@ -450,45 +456,48 @@ Norme in materia di investimenti per il risparmio in titoli
 all’assicurato.
 2 Per l’investimento del patrimonio sono applicabili per analogia gli articoli 49–58
 
-OPP 239. Per la valutazione della capacità di rischio e della diversificazione in diverse
+OPP 241. Per la valutazione della capacità di rischio e della diversificazione in diverse
 categorie di investimenti si può tenere conto dell’ammontare del capitale di previdenza su conti di libero passaggio sotto forma di risparmio puro.
 3 I titoli devono essere depositati presso banche o commercianti di valori mobiliari
 
 soggetti alla vigilanza della FINMA. I commercianti di valori mobiliari devono
 disporre di un’autorizzazione della FINMA alla custodia in deposito. Sono ammesse
 le seguenti possibilità di investimento:
-a.
-34
-35
+
 36
 37
 38
 39
+40
+41
+
+a.
 
 obbligazioni con garanzia diretta o indiretta della Confederazione o dei
 Cantoni, lettere di pegno svizzere, obbligazioni di cassa e depositi a termine di
-Nuovo testo giusta il n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
-RS 952.0
-RS 831.40
-RS 831.441.1
-Introdotto dal n. I dell'O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
-RS 831.441.1
-
-7
-
-831.425
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 banche soggette alla vigilanza della FINMA; i crediti devono essere in franchi
 svizzeri; si può rinunciare ad applicare le limitazioni per i singoli debitori;
+
 b.
 
 investimenti collettivi di capitale soggetti alla vigilanza della FINMA,
 distribuiti con la sua autorizzazione o emessi da fondazioni d’investimento
 svizzere;
 
+Nuovo testo giusta il n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010
+4431).
+RS 952.0
+RS 831.40
+RS 831.441.1
+Introdotto dal n. I dell’O del 17 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4431).
+RS 831.441.1
+
+7
+
+831.425
 c.
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 investimenti nel quadro di un contratto di gestione patrimoniale concluso
 dalla fondazione di libero passaggio con banche, commercianti di valori
@@ -500,8 +509,8 @@ devono essere costantemente chiaramente garantiti; il contratto di gestione
 patrimoniale deve prevedere esplicitamente il rispetto per analogia degli
 articoli 49–58 OPP 2.
 
-Sezione 2a:40 Ufficio centrale del 2° pilastro
-Art. 19abis41
+Sezione 2a:42 Ufficio centrale del 2° pilastro
+Art. 19abis43
 
 Registro degli averi dimenticati
 
@@ -541,12 +550,6 @@ Art. 19b
 Consultazione del registro
 
 Il registro può essere consultato:
-
-40
-41
-
-8
-
 a.
 
 dall’Ufficio federale delle assicurazioni sociali (UFAS);
@@ -555,15 +558,24 @@ b.
 
 dalle autorità cantonali di sorveglianza;
 
-Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773).
-Originario art. 19a.
+c.44 dalla Commissione di alta vigilanza.
 
-Libero passaggio. O
+42
+43
+44
+
+8
+
+Introdotto dal n. I dell’O del 19 apr. 1999, in vigore dal 1° mag. 1999 (RU 1999 1773).
+Originario art. 19a.
+Introdotta dal n. 2 dell’all. all’O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 3435).
+
+Ordinanza sul libero passaggio
+
+Art. 19c
 
 831.425
-
-c.42 dalla Commissione di alta vigilanza.
-Art. 19c
 
 Obbligo di annuncio
 
@@ -600,74 +612,70 @@ Finanziamento
 1 Il Fondo di garanzia copre i costi dell’Ufficio centrale del 2° pilastro, da contabi-
 
 lizzare separatamente nel rendiconto annuale, per mezzo dei contributi di cui
-all’articolo 16 dell’ordinanza del 22 giugno 199843 sul Fondo di garanzia LPP.
+all’articolo 16 dell’ordinanza del 22 giugno 199845 sul Fondo di garanzia LPP.
 2 Il Fondo di garanzia può riscuotere dagli istituti che gestiscono conti o polizze di
 
 libero passaggio, alla fine di ogni anno civile, un contributo destinato a coprire le
 spese risultanti dai casi trasmessi.
 
-42
-43
-
-Introdotta dal n. 2 dell'all. all'O del 10 e 22 giu. 2011, in vigore dal 1° gen. 2012
-(RU 2011 3435).
-RS 831.432.1
-
-9
-
-831.425
-
-Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-
 Sezione 3: Disposizioni finali
-Art. 2044
+Art. 2046
 Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 12 novembre 198645 sul mantenimento della previdenza e del libero
+L’ordinanza del 12 novembre 198647 sul mantenimento della previdenza e del libero
 passaggio è abrogata.
+45
+46
+47
+
+RS 831.432.1
+Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[RU 1986 2008]
+
+9
+
+831.425
 Art. 22
+
+Assicurazione per la vecchiaia, i superstiti e l’invalidità
 
 Modifica del diritto vigente
 
-...46
-Art. 2347
-Art. 23a48
+...48
+Art. 2349
+Art. 23a50
 Art. 24
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-Disposizione finale della modifica del 19 settembre 200849
-Disposizione finale della modifica del 17 settembre 201050
+Disposizione finale della modifica del 19 settembre 200851
+Disposizione finale della modifica del 17 settembre 201052
 L’investimento dei fondi delle fondazioni di libero passaggio dev’essere adeguato
-entro il 1° gennaio 2012 alle disposizioni delle modifiche del 19 settembre 200851 e
+entro il 1° gennaio 2012 alle disposizioni delle modifiche del 19 settembre 200853 e
 del 17 settembre 2010.
 
-44
-45
-46
-47
 48
-
 49
 50
+
 51
+52
+53
 
 10
 
-Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[RU 1986 2008]
-Le modifiche possono essere consultate alla RU 1994 2399.
+Le mod. possono essere consultate alla RU 1994 2399.
 Abrogato dal n. IV 48 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Introdotto dal n. I dell’O del 19 apr. 1999 (RU 1999 1773). Abrogato dal n. IV 48 dell’O del
 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal
 1° gen. 2008 (RU 2007 4477).
-RU 2008 4651. Abrogata dal n. I dell'O del 17 set. 2010, con effetto dal 1° gen. 2011
+RU 2008 4651. Abrogata dal n. I dell’O del 17 set. 2010, con effetto dal 1° gen. 2011
 (RU 2010 4431).
 RU 2010 4431
 RU 2008 4651
