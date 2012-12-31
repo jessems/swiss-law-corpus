@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.510"
 title: "Verordnung über die Gebühren der kantonalen Verwaltung"
 lang: "de"
-version: "2012-01-03"
-source: "https://www.lexfind.ch/tolv/5515/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1466"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
@@ -55,36 +55,34 @@ bis 3000.–
 bis 240.–
 
 60.–
-60.–
-60.–
 
 bis 120.–
-bis 360.–
-bis 1200.–
 
 Standeskommission
 - Entlassung aus dem Schweizerbürger- und Landrecht
 - Entlassung aus dem Landrecht (durch Erwerb eines Kantonsbürgerrechtes)
-- Namensänderung (Art. 30 ZGB)
-- Bewilligung einer Adoption (Art. 264 ff. ZGB)
 
-1 Mit Revisionen vom 23. März 2009, 30. November 2009 und 3. Januar 2012.
+1 Mit Revisionen vom 23. März 2009, 30. November 2009, 3. Januar 2012, 22. Oktober 2012 und
+3. Dezember 2012.
 2 Eingefügt durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
-3 Eingefügt durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+3 Eingefügt durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010). Abgeändert durch
+Verordnung zum Baugesetz vom 22. Oktober 2012 und GrRB vom 3. Dezember 2012 (Inkrafttreten:
+1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
 2
 
+- Namensänderung (Art. 30 ZGB)
+- Bewilligung einer Adoption (Art. 264 ff. ZGB)
 - Bewilligung eines öffentlichen Inventars (Art. 398
 und 580 ff. ZGB)
-- Zustimmung als vormundschaftliche Aufsichtsbehörde (Art. 422 ZGB)
 - Bewilligung für Fortleitung von Quellen ausserhalb des Bezirkes
 - Bewilligung für Fortleitung von Quellen oder
 Grundwasser über die Kantonsgrenze
-- Ausnahmebewilligung nach Art. 64 Baugesetz
+- Ausnahmebewilligung nach Art. 77 des Baugesetzes
 - Bewilligung oder Verfügung im Interesse eines
 Privaten, für welche nicht eine anderweitige Gebühr festgesetzt ist
 - Rekursentscheid
@@ -94,12 +92,14 @@ auf das Doppelte erhöht werden
 2010
 
 60.–
+300.–
 
-bis 120.–
+bis 360.–
+bis 3000.–
 
 60.–
 
-bis 240.–
+bis 120.–
 
 60.–
 
@@ -158,7 +158,7 @@ Vorschriften
 
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
@@ -199,6 +199,15 @@ bis 500.–
 
 bis 100.–
 
+20.–
+
+30.–
+bis 200.–
+
+60.–
+
+bis 500.–
+
 Finanzdepartement
 - Mahnung, wobei vorerst eine gebührenfreie Zahlungserinnerung zugestellt wird
 - Anhebung der Betreibung (Art. 163 StG)
@@ -219,10 +228,6 @@ Eltern
 
 30.–
 
-30.–
-20.– bis 200.–
-60.–
-
 Steuerverwaltung
 - Ausstellung eines Steuerausweises (Art. 122 Abs.
 2 StG)
@@ -234,13 +239,11 @@ Weiterbelastung durch diese nicht möglich ist
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 2 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-bis 500.–
-
 30.-
 
 gebührenfrei
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
@@ -313,7 +316,7 @@ nach Aufwand
 
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
@@ -325,12 +328,11 @@ Gesundheits- und Sozialdepartement
 
 24001
 
-Departement / Vormundschaftswesen
+Allgemeines / Vollzug Zivilgesetzbuch
 Inventar / Rechnungsablage
-- Inventaraufnahme gemäss Art. 398 ZGB je Mitglied pro Stunde exkl. Expertenkosten (die Kosten für einen Experten sind separat zu bezahlen)
-- Prüfung der Verwaltungsrechnung von Bevormundeten, Verbeiständeten (sofern der Mündel
-volljährig ist oder über Fr. 20'000.– Vermögen
-verfügt) pro Stunde
+- Inventaraufnahme gemäss Art. 405 ZGB je Mitglied und Stunde (Expertenkosten sind separat zu
+bezahlen)
+- Prüfung der Verwaltungsrechnung von Verbeiständeten pro Stunde
 
 60.–
 
@@ -341,13 +343,23 @@ bis 120.–
 bis 120.–
 
 Handlungsfähigkeitszeugnis
-Vormundschaftliche Geschäfte
-- Zustimmung zu Rechtsgeschäften aller Art und
-gemäss Art. 421 und 422 ZGB
+Kindes- und Erwachsenenschutz
+- Zustimmung zu Rechtsgeschäften, die in die Zuständigkeit der Kindes- und Erwachsenenschutzbehörde fallen
 - Entscheid über die Aufhebung der elterlichen Obhut, Entziehung oder Wiederherstellung der elterlichen Sorge, Anordnung von Kindesschutzmassnahmen (Art. 310 - 315 ZGB)
 - Verwaltung von Vermögen für Personen unbekannten Aufenthaltes pro Jahr
-- Beschlussfassung über Anordnung oder Aufhebung einer Vormundschaft, Beiratschaft, Beistandschaft, vormundschaftliche Aufsicht, vorläufige Fürsorge gemäss Art. 386 ZGB exkl. Kosten
-für Gutachten und Kosten der Erbenermittlung
+- Beschlussfassung über Anordnung oder Aufhebung einer Beistandschaft, einer fürsorgerischen
+Unterbringung, Anordnung und Aufhebung einer
+Nachbetreuung gemäss Art. 437 ZGB sowie von
+vorsorglichen Massnahmen gemäss Art. 445
+ZGB, exkl. Kosten für Gutachten
+Entschädigung für Beistände
+- Persönliche Betreuung und Rechnungslegung im
+Rahmen von Beistandstaften sowie von Kindesschutzmassnahmen, jährlich in der Regel
+Die Standeskommission kann Näheres zur Gebührenerhebung und zur Entschädigung regeln, insbesondere für pauschal nicht abgegoltene besondere
+Verrichtungen oder Auslagen die Gebührenhöhe
+festlegen, die Fälle von Gebührenbefreiung regeln
+oder bestimmen, in welchen Fällen der Staat oder
+der Nachlass die Entschädigung trägt oder vorschiesst.
 
 30.–
 
@@ -367,46 +379,29 @@ bis 500.–
 
 bis 2000.–
 
-Persönliche Betreuung und Rechnungslegung im
-Rahmen von Vormund-, Beistand- oder Beiratschaften sowie von Kinderschutzmassnahmen, jährlich
-- bei geringem Aufwand
 200.–
-- bei durchschnittlichem Aufwand
-300.–
-- bei überdurchschnittlichem Aufwand
-600.–
 
-bis 300.–
-bis 600.–
-bis 1200.–
+bis 5000.–
 
-1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
+1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010). Abgeändert durch
+GrRB vom 3. Dezember 2012 (Inkrafttreten: 1. Januar 2013).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
+24101
+
 6
-
-Die Standeskommission kann Näheres zur Gebührenerhebung und zur Entschädigung regeln, insbesondere für pauschal nicht abgegoltene besondere
-Verrichtungen oder Auslagen die Gebührenhöhe
-festlegen, die Fälle von Gebührenbefreiung regeln
-oder bestimen, in welchen Fällen der Staat oder der
-Nachlass die Entschädigung trägt oder vorschiesst.
-
-2410
 
 Pflegekinder
 - Amtshandlungen für Pflegekinder, Genehmigung
 Pflegeverträge; sofern das Pflegekind über
 Fr. 10'000.– Vermögen besitzt
-- Umfassende Untersuchung vor der Adoption
 
 60.–
-200.–
 
 bis 500.–
-bis 2000.–
 
 Bevorschussung
 - Hilfe zur Vollstreckung des Unterhaltsanspruches
@@ -454,6 +449,14 @@ bis 1000.–
 
 bis 2000.–
 
+150.–
+
+bis 1000.–
+
+250.–
+
+bis 2500.–
+
 Gesundheitsvorsorge und Aufsicht
 Bewilligungen
 - Bewilligung für die Ausübung eines medizinischen
@@ -469,16 +472,18 @@ Rechnung gestellt)
 - Bewilligung zur Lagerung von Blut oder Blutprodukten
 - Bewilligung zum Inverkehrbringen von durch den
 Bundesrat als bewilligungspflichtig erklärten Medizinprodukten
+- Bewilligung gestützt auf das Bundesgesetz über
+die Betäubungsmittel
+- Bewilligung zur Führung einer (tier-)ärztlichen Privatapotheke, Apotheke oder Drogerie
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+1 Abgeändert (Alinea 15) durch GrRB vom 3. Dezember 2012 (Inkrafttreten: 1. Januar 2013).
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
 7
 
-- Bewilligung gestützt auf das Bundesgesetz über
-die Betäubungsmittel
-- Bewilligung zur Führung einer (tier-)ärztlichen Privatapotheke, Apotheke oder Drogerie
 - Inspektionen in (tier-)ärztlichen Privatapotheken,
 Apotheken, Drogerien und anderen Detailhandelsbetrieben, die (Tier-)Arzneimittel abgeben
 - ohne wesentliche Beanstandungen
@@ -486,7 +491,8 @@ Apotheken, Drogerien und anderen Detailhandelsbetrieben, die (Tier-)Arzneimittel
 Beanstandungen oder Nachinspektion
 - Prüfung und Bewilligung der Schmerzausschaltung durch das Veterinäramt
 - Bewilligung für den Betrieb einer Einrichtung der
-Gesundheitsversorgung
+Gesundheitsversorgung sowie von Wohn- und
+Pflegeeinrichtung
 - Verlängerung von befristeten Bewilligungen im
 Gesundheitswesen
 - Abweisungen von Bewilligungen
@@ -502,17 +508,7 @@ Departementssekretariat
 - Kantonale Zusatzprüfung für Wirte
 - Bewilligung einer Lotterie oder Tombola
 
-150.–
-
-bis 1000.–
-
-250.–
-
-bis 2500.–
-
 200.–
-
-bis 1000.–
 
 nach Aufwand
 150.–
@@ -546,6 +542,11 @@ Standort
 Verwaltungspolizei
 - Reisendenbewilligung
 
+- Umfangreiche Abklärungen etc., welche durch die
+der Verwaltungspolizei angegliederten Abteilungen durchgeführt werden müssen
+
+bis 1000.–
+
 keine Gebühr
 
 100.–
@@ -557,17 +558,17 @@ Gewerbe der
 Reisenden
 (SR 943.11)
 
+nach Aufwand
+
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 2 Abgeändert durch Ausländerverordnung vom 23. März 2009. Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
 8
 
-- Umfangreiche Abklärungen etc., welche durch die
-der Verwaltungspolizei angegliederten Abteilungen durchgeführt werden müssen
 Einwohnerkontrolle
 - Heimatausweis für ein Jahr (Neuausstellung)
 Verlängerung für ein weiteres Jahr
@@ -586,8 +587,6 @@ Passbüro
 - provisorischer Reisepass
 - Identitätskarte
 - Zuschläge
-
-nach Aufwand
 
 15.–
 10.–
@@ -629,18 +628,21 @@ Personen (RDV; SR
 20.– bis 100.–
 - Erstreckung einer Ausreisefrist
 20.– bis 70.–
+- Eintrag einer Anmeldung, Zivilstands- oder
+10.– bis 20.–
+Adressänderung
+- Bestätigungen, Prüfung Verpflichtungserklärung
+20.– bis 70.–
+- Erteilung von Auskünften (schriftlich)
+10.– bis 70.–
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
 9
 
-- Eintrag einer Anmeldung, Zivilstands- oder
-Adressänderung
-- Bestätigungen, Prüfung Verpflichtungserklärung
-- Erteilung von Auskünften (schriftlich)
 - Verfügung
 - Verwarnung
 Arbeitsbewilligung
@@ -657,24 +659,16 @@ Zur Bezahlung der Gebühren ist ausschliesslich der
 Arbeitgeber verpflichtet.
 2534
 
-10.–
-
-bis
-
-20.–
-10.–
 60.–
 
-bis 70.–
-bis 70.–
+60.–
+35.–
+35.–
+35.–
+35.–
+
 bis 1000.–
 bis 250.–
-
-60.–
-35.–
-35.–
-35.–
-35.–
 
 150.–
 bis 150.–
@@ -721,8 +715,8 @@ gültigen Ansatzes verrechnet.
 - Tanksäule
 Für jede weitere Tanksäule wird ein Zuschlag von
 10 % des für sie gültigen Ansatzes verrechnet.
-
-20.–
+- Abgasmessgeräte
+- Durchlaufzähler mit grossen Durchflussleistungen
 
 15.–
 19.–
@@ -735,21 +729,19 @@ Für jede weitere Tanksäule wird ein Zuschlag von
 
 25.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+25.–
+nach Aufwand
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
 10
 
-- Abgasmessgeräte
-- Durchlaufzähler mit grossen Durchflussleistungen
 - Weitere Auslagen im Sinne von Art. 6 Abs. 4 der
 Verordnung über die Eich- und Kontrollgebühren
 im Messwesen vom 23. November 2005 (Eichgebührenverordnung)
 25401
-
-25.–
-nach Aufwand
 
 nach Aufwand
 
@@ -808,17 +800,15 @@ gen
 250.–
 - Erkennungsdienstliche Auswertungen
 nach Aufwand
+- WSA (Wangenschleimhaut-Abstrich)
+nach Rechnung
+
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
-
-172.510
-
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 11
 
-- WSA (Wangenschleimhaut-Abstrich)
-
-nach Rechnung
+172.510
 
 Untersuchung von technischen Geräten im Auftrag
 der Staatsanwaltschaft
@@ -859,54 +849,48 @@ Dienstleistungen im überwiegenden Interesse
 Privater (Ordnungsdienst, Transport- und/oder
 Rennbegleitungen, besonderer Schutz Privater)
 je Stunde
+80.–
 pro Tag aber maximal
+400.–
 Beizug auswärtige Kräfte
+nach Aufwand
 - Bergrettung
 SAC-Retter
+Ansätze SAC
 Angehörige Kantonspolizei pro Stunde
+80.–
 bis maximal pro Tag
+400.–
 - Verwaltungsaufträge
 Einweisung KPK Herisau
+150.–
 andere Einweisungsorte
+200.–
 Zustellung von Betreibungsurkunden, Gerichtsoder Verwaltungsschreiben
+20.–
 Polizeiliche Zuführung von Personen an Amtsstellen
+20.– bis 80.–
 - Vermietung Signalisationsmaterial
 Mietgebühr nach Materialumfang
-- Fundgegenstände
-Vermittlung und Betreuung von Findelhunden
-
-80.–
-400.–
-nach Aufwand
-Ansätze SAC
-80.–
-400.–
-150.–
-200.–
-20.–
-20.–
-
-bis
-
-80.–
-
 20.– bis 200.–
+- Fundgegenstände
 gebührenfrei
+Vermittlung und Betreuung von Findelhunden
 20.–
+- Sprengmittel- und Waffenerwerbsscheine
+gemäss Bundesrecht
+- Gefahrenmeldeanlagen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
 12
 
-- Sprengmittel- und Waffenerwerbsscheine
-- Gefahrenmeldeanlagen
 Aufschaltung, Betrieb Gefahrenmeldeanlagen
 
 25441
 
-gemäss Bundesrecht
 Vereinbarungen
 zwischen
 JPMD/IGTUS und
@@ -946,6 +930,7 @@ Vernehmlassungen
 im
 Rechtsmittelverfahren, Antragstellung gemäss
 StPO Art. 127 f.
+- Nachträgliche richterliche Anordnung
 
 je 20.–
 10.–
@@ -974,35 +959,19 @@ bis 3500.–
 bis 3500.–
 
 50.–
+20.–
 
 bis 1000.–
+bis 500.–
 
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 2 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
 13
-
-- Nachträgliche richterliche Anordnung
-
-20.–
-
-bis 500.–
-
-60.–
-100.–
-
-bis 1000.–
-bis 2000.–
-
-60.–
-30.–
-
-bis 300.–
-bis 500.–
 
 In besonders aufwändigen Fällen können die Gebühren verdoppelt, in Bagatellsachen bis auf die
 Hälfte des Mindestansatzes ermässigt werden.
@@ -1034,6 +1003,18 @@ Direktzahlungen
 - Administration und Kontrolle
 - Nachkontrollen
 
+60.–
+100.–
+
+bis 1000.–
+bis 2000.–
+
+60.–
+30.–
+
+bis 300.–
+bis 500.–
+
 nach Aufwand
 
 60.– bis 500.–
@@ -1055,6 +1036,8 @@ sowie an Sonn- und Feiertagen
 - Verrichtung durch nicht tierärztliche Inspektoren,
 Kontrolleure und Beauftragte
 - Verrichtung durch Administration
+- Grundgebühr pro Besuch auf einem Betrieb im
+Kanton
 
 gebührenfrei
 
@@ -1068,14 +1051,14 @@ gebührenfrei
 1 Eingefügt durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 2 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+40.–
+
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
 14
 
-- Grundgebühr pro Besuch auf einem Betrieb im
-Kanton
 - Wegentschädigung, mit Auto, je Kilometer (ausserhalb des Kantons)
 - Schreibgrundgebühr für Bewilligungen, Verfügungen, Verwarnungen, Ermahnungen und andere schriftliche Bescheinigungen (inkl. geringe Abklärungen)
 - Unterzeichnung von Zeugnissen und Beglaubigungen
@@ -1111,7 +1094,6 @@ Verfügungen der Aufsichtsbehörde
 
 27122
 
-40.–
 2.–
 
 60.–
@@ -1144,6 +1126,8 @@ nach Aufwand)
 Handelsregisteramt
 - Handelsregisterauszug
 beglaubigt
+unbeglaubigt ab Internet durch Kunden
+unbeglaubigt auf Papier
 
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 2 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
@@ -1151,15 +1135,15 @@ beglaubigt
 bis 2000.–
 
 30.–
+keine Gebühr
+20.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
 15
 
-unbeglaubigt ab Internet durch Kunden
-unbeglaubigt auf Papier
 vorzeitige Ausstellung
 - Prüfen von Belegen und Entwürfen
 - Abklärungen
@@ -1183,8 +1167,7 @@ bis 2000
 600.–
 7501 - 10000
 700.–
-3
-je weitere 1000 m zusätzlich
+je weitere 1000 m3 zusätzlich
 - Betriebsbewilligung eines industriellen Betriebes
 
 - Temporäre Arbeitsbewilligung für Nacht- oder
@@ -1193,8 +1176,6 @@ ununterbrochener Betrieb nach ArG
 - Bewilligung für die Beschäftigung von Jugendlichen
 2728
 
-keine Gebühr
-20.–
 150.–
 nach Aufwand
 nach Aufwand
@@ -1220,18 +1201,19 @@ Kommt die Unterzeichnung oder die Grundbucheintragung eines Rechtsgeschäftes ni
 kann die Gebühr angemessen ermässigt werden.
 Grundbuch
 
+Eintragung von Handänderungen
+
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
 bis 300.–
 100.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
 16
 
-Eintragung von Handänderungen
 - Eintragung einer Handänderung infolge Kauf,
 Tausch, Schenkung, freiwilliger Versteigerung,
 Urteil oder einer anderen Erwerbsart (exkl. Ersitzung und erbrechtliche Übernahme)
@@ -1255,11 +1237,13 @@ sofern die Handänderung der
 öffentlichen Beurkundung bedarf;
 sofern für die Handänderung keine
 öffentliche Beurkundung erforderlich ist,
-2 0/00 des Handänderungswertes, mind.
+0
+2 /00 des Handänderungswertes, mind.
 100. –
 100.–
-2 0/00 des Handänderungswertes, mind.
+2 /00 des Handänderungswertes, mind.
 100.–
+0
 
 50.–
 
@@ -1269,7 +1253,7 @@ bis 500.–
 2 0/00 des Handänderungswertes, mind.
 100.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
@@ -1342,7 +1326,7 @@ gebührenfrei
 
 bis 1000.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
@@ -1434,7 +1418,7 @@ bis 600.–
 bis 200.–
 20.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 19
 
 172.510
@@ -1499,7 +1483,7 @@ Willensvollstreckerbescheinigung
 750.–
 75.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
@@ -1585,7 +1569,7 @@ mind. 60.–, max.
 2000.–
 20.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
@@ -1662,7 +1646,7 @@ die anbegehrte Amtshandlung unterbleiben. Ein Kostenvorschuss ist insbesondere z
 Gewähr für die Bezahlung der Gebühr und der Amtskosten besteht. Die Erhebung eines Kostenvorschusses im Einsprache- und Rekursverfahren ist ausgeschlossen.
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2012
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 172.510
 
