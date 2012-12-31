@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.12"
 title: "Reglement über die Gefangenen der Anstalten von Bellechasse"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/19402/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4500"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 9 décembre 1998
 
 des détenus des Etablissements de Bellechasse
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 2 octobre 1996 sur les Etablissements de Bellechasse (LEB) ;
 Vu le préavis de la commission administrative des Etablissements de
@@ -69,11 +68,11 @@ Art. 3
 
 b) Au foyer La Sapinière
 
-1 Le foyer La Sapinière est destiné à accueillir les personnes privées de
+1 Le foyer La Sapinière est destiné à accueillir les personnes placées à des
 
-liberté à des fins d’assistance en application des articles 397a à f du code
-civil suisse, à la condition que ces personnes ne mettent pas en péril la
-sécurité publique et celle des collaborateurs et des codétenus.
+fins d’assistance en application des articles 426 à 439 du code civil suisse, à
+la condition que ces personnes ne mettent pas en péril la sécurité publique
+ni celle des collaborateurs et des codétenus.
 2 Le foyer est un établissement de basse sécurité destiné à fournir une
 assistance adéquate aux personnes ne nécessitant pas de soins médicaux
 particuliers, hormis un éventuel traitement à la méthadone.
@@ -82,12 +81,10 @@ particuliers, hormis un éventuel traitement à la méthadone.
 concernées, la direction peut décider d’autres placements, à la condition
 que la sécurité des collaborateurs, des codétenus et de la collectivité
 publique ne soit pas mise en péril.
+
 Art. 4
-
 c) Dérogations
-
 1 La direction des Etablissements peut déroger aux dispositions concernant
-
 l’affectation des détenus et le régime progressif interne pour des motifs de
 sécurité, de travail, de santé ou de formation.
 2 Ces dérogations peuvent consister en des allégements ou en des
@@ -102,7 +99,6 @@ Plan d’exécution de la sanction
 pour les condamnés à une peine supérieure à six mois. Il en va de même
 pour les condamnés pour lesquels un séjour de six mois au moins dans
 l’établissement est prévisible ; ce plan contient notamment des éléments sur
-
 2
 
 Etablissements de Bellechasse, détenus – R
@@ -128,7 +124,6 @@ Respect des prescriptions et information
 
 qu’à toutes les instructions générales ou particulières de la direction.
 2 Ils sont soumis à la discipline de l’établissement et se conforment aux
-
 ordres généraux ou particuliers émanant du directeur ou du personnel au
 service des Etablissements.
 3 La direction veille à ce que les détenus soient informés, à leur arrivée et
@@ -136,18 +131,18 @@ en cours de détention, de leurs droits et de leurs devoirs. Les informations
 nécessaires sont affichées, et les détenus reçoivent un exemplaire du
 présent règlement accompagné d’une notice explicative.
 Art. 6
-
 Responsabilité civile
-
 1 Les détenus qui, intentionnellement ou par négligence grave, causent des
-
 dégâts ou des dommages ou provoquent des mesures entraînant des frais
 sont tenus de réparer le dommage causé.
 2 La direction peut à cet effet effectuer des prélèvements sur la
 rémunération.
 Art. 7
+
 Réparation du dommage
+
 1 L’exécution des peines privatives de liberté ou l’exécution à titre anticipé
+
 doit notamment favoriser la réparation du dommage.
 2 A cet effet, la direction favorise la conciliation entre le détenu et le lésé.
 Elle procède, dans les limites des dispositions concordataires applicables,
@@ -159,7 +154,6 @@ Traitement des données personnelles des détenus
 1 La direction tient un dossier administratif pour chaque détenu, dans lequel
 
 sont réunies les données personnelles nécessaires à l’exécution des peines.
-
 3
 
 Etablissements de Bellechasse, détenus – R
@@ -198,11 +192,8 @@ choisie par le plaignant.
 4 Le détenu qui, à l’occasion d’une plainte, enfreint les convenances ou use
 de procédés abusifs est punissable disciplinairement.
 Art. 11
-
 2. Plaintes à l’encontre du directeur
-
 1 Les plaintes formulées à l’encontre du directeur doivent être adressées
-
 directement à la Direction de la sécurité et de la justice qui en informe la
 commission administrative.
 2 La Direction de la sécurité et de la justice soumet la plainte au directeur
@@ -214,14 +205,11 @@ administrative le soin d’instruire l’enquête.
 
 Etablissements de Bellechasse, détenus – R
 
-Art. 12
-
 341.1.12
 
+Art. 12
 3. Plaintes à l’encontre d’autres collaborateurs ou de détenus
-
 1 Les plaintes dirigées contre les personnes au service des Etablissements
-
 ou contre les détenus sont adressées au directeur.
 2 Le directeur ou son remplaçant les examine à bref délai. Il procède, ou fait
 procéder, à une enquête, entend le plaignant, la personne dénoncée et
@@ -232,11 +220,8 @@ procès-verbal signé, et les opérations d’enquête sont répertoriées.
 elle est confirmée par écrit si l’intéressé en fait la demande dans les cinq
 jours.
 Art. 13
-
 4. Droit de recours
-
 1 Les personnes atteintes par une décision du directeur rendue sur plainte
-
 peuvent recourir auprès de la Direction de la sécurité et de la justice. Les
 décisions de la Direction de la sécurité et de la justice rendues en première
 instance ou sur recours sont sujettes à recours auprès du Tribunal cantonal.
@@ -250,16 +235,15 @@ et le motif d’inopportunité ne peut être soulevé.
 CHAPITRE 2
 Formalités d’entrée
 Art. 14
+
 Admission
+
 Les détenus ne sont admis dans les Etablissements qu’en vertu d’un ordre
 écrit d’exécution de peine ou de mesure ou d’exécution à titre anticipé
 émanant de l’autorité compétente.
 Art. 15
-
 Formalités administratives
-
 1 Tout nouvel arrivant est reçu par le gardien-chef ou un remplaçant désigné
-
 par celui-ci.
 2 Le détenu est identifié et fouillé conformément aux dispositions
 concernant les mesures de contrainte.
@@ -323,14 +307,11 @@ réaffectés.
 
 Etablissements de Bellechasse, détenus – R
 
-Art. 19
-
 341.1.12
 
+Art. 19
 Dépôt et remise de vêtements
-
 1 A son arrivée, au retour d’une sortie ou à son retour dans l’établissement
-
 en cas de travail externe, le détenu remet ses vêtements civils et son linge
 personnel. Ces objets sont inventoriés ; ils sont au besoin réparés, aux frais
 du détenu, par les soins des Etablissements puis conservés jusqu’au terme
@@ -338,6 +319,7 @@ de la détention.
 2 Le détenu reçoit en échange et contre quittance les vêtements et le linge
 des Etablissements. Il doit en user avec soin.
 3 La direction peut autoriser le port de certains vêtements personnels.
+
 Art. 20
 
 Affectation et logement
@@ -372,13 +354,11 @@ CHAPITRE 3
 Service intérieur
 Art. 23
 Cellule
-détenu dispose d’une cellule individuelle ou collective. En cas de
+1 Le détenu dispose d’une cellule individuelle ou collective. En cas de
 nécessité, il peut être logé en dortoir.
 2 Le détenu est responsable de l’ordre et de la propreté dans la cellule, Il
 répond des objets mis à sa disposition, comme aussi du bon entretien du
 mobilier et des installations.
-1 Le
-
 7
 
 Etablissements de Bellechasse, détenus – R
@@ -418,12 +398,8 @@ Chacun doit se conformer aux exigences de l’hygiène et faire chaque jour
 sa toilette selon les instructions et les ordres donnés, notamment le matin au
 lever et au retour du travail.
 Art. 28
-
 Subsistance
-
-1
-
-Tous les détenus reçoivent la même nourriture, fournie par les
+1 Tous les détenus reçoivent la même nourriture, fournie par les
 Etablissements ; trois repas sont servis par jour. Ceux qui accomplissent un
 travail particulièrement pénible peuvent recevoir les suppléments fixés par
 la direction.
@@ -440,17 +416,15 @@ en confectionner.
 
 Etablissements de Bellechasse, détenus – R
 
-Art. 29
-
 341.1.12
 
+Art. 29
 Alcool et stupéfiants
-
 1 La production, la consommation, l’apport, la détention, le commerce de
-
 toute boisson alcoolique, de médicaments non prescrits, de stupéfiants ou
 de toute autre substance ayant des effets analogues sont interdits.
 2 Les prescriptions pénales du droit fédéral en la matière sont réservées.
+
 Art. 30
 
 Tabac
@@ -491,10 +465,9 @@ Art. 33
 
 Formation et perfectionnement
 
-1
-
 Le détenu qui veut acquérir une formation ou un perfectionnement
 professionnels ou entreprendre des études peut en faire la demande à la
+1
 
 9
 
@@ -515,14 +488,12 @@ bien la formation qu’il souhaite entreprendre.
 3 La personne détenue est appelée à participer financièrement aux frais de
 sa formation.
 Art. 34
-
 Travail et formation à l’extérieur
-
 1 Moyennant les précautions nécessaires, la direction peut faire exécuter un
-
 travail, accomplir un apprentissage ou des études en dehors des
 Etablissements.
 2 S’il y consent, le détenu peut être occupé auprès d’un employeur privé.
+
 Art. 35
 
 Rémunération
@@ -537,6 +508,7 @@ programme reconnu de formation de base ou continue.
 notamment en fonction des prestations fournies et de l’attitude et de la
 motivation au travail.
 4 La rémunération est divisée en trois parts :
+
 a) disponible (65 %) ;
 b) réservée (20 %) ;
 c) bloquée (15 %).
@@ -545,15 +517,11 @@ c) bloquée (15 %).
 
 Etablissements de Bellechasse, détenus – R
 
-Art. 36
-
 341.1.12
 
+Art. 36
 b) Prélèvements
-
-1
-
-La part disponible peut être utilisée librement par le détenu pour ses
+1 La part disponible peut être utilisée librement par le détenu pour ses
 besoins personnels durant l’incarcération ainsi que notamment aux fins
 suivantes :
 a) l’aide à la famille ;
@@ -561,6 +529,7 @@ b) le remboursement de dettes ;
 c) certains frais de formation ;
 d) les dommages causés intentionnellement ou par négligence grave.
 2 La part réservée doit être utilisée pour :
+
 a) les paiements pour les indemnités allouées à titre de réparation (LAVI),
 pour au plus la moitié du montant arrêté dans le plan d’exécution de la
 sanction pénale, les contributions d’entretien, les cotisations aux
@@ -582,9 +551,9 @@ c) Emploi après l’élargissement
 
 1 Au moment de l’élargissement, le solde de la rémunération est remis à la
 
-personne libérée, à l’autorité de tutelle ou aux services sociaux concernés.
+personne libérée, à l’autorité de protection de l’adulte ou aux services
+sociaux concernés.
 2 La part bloquée est remise à l’autorité de probation lorsque la personne
-
 est sous mandat d’une autorité de probation et, dans les autres cas, aux
 services sociaux ou à l’autorité de placement. Dans ce dernier cas, l’autorité
 de placement décide de l’attribution et du montant, en tenant compte au
@@ -593,7 +562,6 @@ Art. 38
 d) Droit réservé
 Les dispositions du code pénal suisse et les dispositions concordataires
 relatives à la rémunération s’appliquent pour le surplus.
-
 11
 
 Etablissements de Bellechasse, détenus – R
@@ -603,9 +571,12 @@ Etablissements de Bellechasse, détenus – R
 CHAPITRE 5
 Loisirs
 Art. 39
+
 En général
+
 1 Le temps des loisirs est réservé au repos, à la détente et à la formation.
 2 Les loisirs se déroulent en cellule, dans les différentes unités et dans les
+
 lieux prévus et équipés à cet effet.
 3 Ils sont organisés dans la mesure des possibilités des Etablissements et en
 tenant compte des impératifs liés à l’exécution des peines.
@@ -616,8 +587,6 @@ Art. 40
 
 Instruments, appareils et supports de données
 
-1
-
 Les détenus peuvent jouer d’un instrument dans leur cellule, à la
 condition que le respect des codétenus soit garanti.
 2 La possession et l’usage d’appareils tels que télévisions, radios,
@@ -625,6 +594,8 @@ ordinateurs personnels et lecteurs analogiques ou numériques ainsi que de
 supports de données analogiques ou numériques sont réglés par la direction.
 3 La possession et l’usage de tout appareil permettant la communication, de
 même que de tout appareil enregistreur de données, sont interdits.
+1
+
 Art. 41
 
 Travaux d’agrément
@@ -638,18 +609,14 @@ après déduction des frais, de tous produits fabriqués par les détenus.
 2 Les détenus dont le comportement donne satisfaction peuvent faire, durant
 leurs loisirs, des travaux rémunérés, fournis par la direction, dont le produit
 est inscrit au crédit du compte disponible de la rémunération.
+
 Art. 42
-
 Activités culturelles organisées
-
 La direction organise des activités culturelles ayant pour but de divertir ou
 d’offrir une culture générale aux détenus.
 Art. 43
-
 Lecture
-
 1 La direction met à la disposition des détenus une bibliothèque dont elle
-
 fixe les conditions d’accès ; les détenus peuvent emprunter des ouvrages.
 Ils peuvent aussi recevoir des livres dans la mesure fixée par la direction.
 12
@@ -672,7 +639,9 @@ Cours de perfectionnement
 
 conditions fixées par la direction. Les cours par correspondance sont
 soumis à autorisation de la direction.
+
 2 L’enseignement peut comprendre :
+
 a) une instruction générale complémentaire pour les détenus dont les
 connaissances scolaires sont insuffisantes ou qui désirent étendre leur
 formation générale ;
@@ -685,9 +654,7 @@ Etablissements, pour autant que des motifs de sécurité ne s’y opposent pas.
 formation et le perfectionnement ainsi que les dispositions prises par les
 autorités concordataires.
 Art. 45
-
 Sport
-
 La direction encourage et organise la pratique de sports individuels ou
 collectifs.
 CHAPITRE 6
@@ -711,15 +678,11 @@ immédiat.
 
 Etablissements de Bellechasse, détenus – R
 
-Art. 47
-
 341.1.12
 
+Art. 47
 Examen médical d’entrée
-
-1 Tout
-
-arrivant doit subir un examen médical approfondi, dans le délai
+1 Tout arrivant doit subir un examen médical approfondi, dans le délai
 d’une semaine, par le médecin des Etablissements.
 2 Dans les cas graves ou douteux, le médecin peut prescrire qu’un examen
 soit effectué dans un établissement hospitalier ou par un spécialiste
@@ -750,20 +713,21 @@ Le choix de l’hôpital se fait compte tenu des exigences en matière de
 sécurité et en accord avec la direction. En cas d’urgence, la direction peut
 ordonner cette hospitalisation.
 Art. 51
-
 Soins dentaires
-
 1 Le détenu a droit à des soins dentaires appropriés, en général donnés par
-
 le dentiste des Etablissements.
 2 Ces soins comprennent d’abord des soins indispensables et urgents,
 destinés à combattre la douleur et assurer la capacité masticatoire. Par la
 suite, des soins nécessaires mais non urgents peuvent être prodigués.
 3 Les dispositions prises par les autorités concordataires sont réservées.
+
 Art. 52
 Soins psychiatriques et psychothérapeutiques
-1 Le détenu peut consulter le psychiatre ou le psychothérapeute des
+Le détenu peut consulter le psychiatre ou le psychothérapeute des
 Etablissements selon les conditions déterminées par la direction.
+
+1
+
 14
 
 Etablissements de Bellechasse, détenus – R
@@ -775,6 +739,7 @@ Etablissements de Bellechasse, détenus – R
 améliorer les chances de rééducation et de réinsertion sociale ou pour
 diminuer les risques de mise en danger de l’ordre et de la sécurité publics.
 3 Les articles 47 à 50 sont applicables par analogie.
+
 Art. 53
 
 Frais
@@ -783,10 +748,15 @@ Frais
 
 dispositions du concordat et par celles qui sont prises par les autorités
 concordataires.
+
 2 Le détenu est assuré contre les accidents par les Etablissements.
+
 Art. 54
+
 Dossier de santé
+
 1 Les données concernant la santé de chaque détenu doivent être contenues
+
 dans un dossier géré par le médecin des Etablissements, en collaboration
 avec tous les professionnels de la santé concernés.
 2 En cas de transfert d’un détenu dans un autre établissement de détention,
@@ -798,29 +768,32 @@ copie, au nouveau médecin traitant.
 CHAPITRE 7
 Assistance sociale et spirituelle
 Art. 55
+
 Assistance sociale
+
 1 Le détenu peut s’adresser au service social des Etablissements pour ses
+
 affaires personnelles et ses problèmes familiaux. Cette assistance comprend
 notamment les domaines suivants :
 a) l’aide relationnelle et sociale ;
 b) la mise en ordre de sa situation matérielle ;
 c) les relations du détenu avec les autorités, les institutions à caractère
-social et tout tiers intéressé, notamment le tuteur ou l’employeur ;
+social et tout tiers intéressé, notamment le curateur, le mandataire pour
+cause d’inaptitude ou l’employeur ;
 d) les demandes d’autorisations de sortie ;
 e) l’organisation des loisirs et du sport ;
 f) la préparation de la sortie de détention, de la semi-liberté et de la
 libération conditionnelle.
-
 15
 
 Etablissements de Bellechasse, détenus – R
 
 341.1.12
 
-2
-
 Le service social des Etablissements collabore avec le Service de
 probation.
+2
+
 Art. 56
 
 Assistance spirituelle
@@ -835,9 +808,7 @@ religion.
 échéant, des représentants d’autres religions fait l’objet d’un contrat de
 prestation, conformément à la législation spéciale.
 Art. 57
-
 b) Services religieux
-
 Le détenu peut assister, sous réserve des mesures de sécurité, aux services
 religieux qui sont célébrés dans les Etablissements.
 CHAPITRE 8
@@ -864,27 +835,23 @@ où l’ordre et le bon fonctionnement des Etablissements l’exigent.
 
 Etablissements de Bellechasse, détenus – R
 
-Art. 59
-
 341.1.12
 
+Art. 59
 b) Contrôles
-
 1 En principe, les lettres écrites par le détenu et celles qui lui sont adressées
-
 sont soumises au contrôle de la direction, à l’exception du courrier échangé
 avec l’autorité judiciaire, la Direction de la sécurité et de la justice, le
 Ministère public ou son défenseur pénal. En cas d’abus, la Direction de la
 sécurité et de la justice peut toutefois, dans ces cas, ordonner le contrôle de
 la correspondance.
 2 La direction peut autoriser la personne détenue à correspondre sans
-contrôle avec un ecclésiastique, un médecin, un notaire, un tuteur ainsi
-qu’avec toute autre personne de confiance ayant des tâches semblables.
+contrôle avec un ecclésiastique, un médecin, un notaire, un curateur ou un
+mandataire pour cause d’inaptitude ainsi qu’avec toute autre personne de
+confiance ayant des tâches semblables.
 Art. 60
 
 c) Mesures prises par la direction
-
-1
 
 Les lettres manifestement attentatoires à l’honneur, contenant des
 menaces graves ou dont le contenu peut compromettre l’ordre et la sécurité
@@ -897,10 +864,10 @@ contact épistolaire avec le détenu.
 qui n’est écrite ni en français ni en allemand si elle a des raisons suffisantes
 de penser que son contenu contrevient aux dispositions de l’alinéa 1. Elle
 peut exiger l’avance des frais de traduction.
+1
+
 Art. 61
-
 Echange d'informations
-
 Les dispositions des articles 58 à 60 s’appliquent par analogie à l’échange
 d’informations sur des supports de données analogiques ou numériques.
 Art. 62
@@ -920,19 +887,19 @@ Colis postaux
 1 Le détenu peut recevoir par la poste six colis par an, mais au maximum un
 
 colis par mois et d’un poids n’excédant pas cinq kilos. Les colis
-supplémentaires ne sont pas distribués et sont renvoyés à l’expéditeur, à ses
-
 17
 
 Etablissements de Bellechasse, détenus – R
 
 341.1.12
 
+supplémentaires ne sont pas distribués et sont renvoyés à l’expéditeur, à ses
 frais ; si l’expéditeur n’est pas indiqué ou s’il en résulte des frais excessifs,
 ils sont distribués à d’autres détenus, avec l’accord du destinataire, ou
 détruits ; dans ce cas, le détenu en est informé.
 2 Les colis sont contrôlés et remis ouverts au détenu.
 3 Il est interdit de faire parvenir aux détenus des médicaments, de l’alcool,
+
 des stupéfiants ainsi que des denrées alimentaires périssables ou qui
 nécessitent une cuisson. Les colis qui ne satisfont pas à ces prescriptions
 sont refusés ou renvoyés conformément à l’alinéa 1, à moins que leur
@@ -970,7 +937,6 @@ demande.
 3 Les personnes suivantes sont autorisées à rendre visite aux détenus sans
 former de requête préalable, toutefois après en avoir informé la direction :
 a) les avocats ;
-b) les aumôniers de prison et les représentants religieux ;
 
 18
 
@@ -978,7 +944,8 @@ Etablissements de Bellechasse, détenus – R
 
 341.1.12
 
-c) les tuteurs
+b) les aumôniers de prison et les représentants religieux ;
+c) les curateurs ou mandataires pour cause d’inaptitude ;
 d) les collaborateurs des autorités de placement et des services de
 probation ;
 e) les collaborateurs des services sociaux ;
@@ -1005,8 +972,6 @@ Art. 67
 
 c) Déroulement
 
-1
-
 En principe, les visites ont lieu sous surveillance, sauf celles des
 personnes visées à l’article 65 al. 3. Une surveillance par appareil vidéo,
 sans prise de son, est prévue dans tous les cas pour des raisons de sécurité.
@@ -1015,25 +980,24 @@ adultes. Toutefois, quatre personnes proches du détenu peuvent lui rendre
 visite ensemble.
 3 Le visiteur remet au responsable toute somme d’argent (montant
 maximal : 100 francs par visite) qu’il désire remettre au détenu. Les
-avocats, les tuteurs, les collaborateurs du Service de probation et les
-collaborateurs des services sociaux peuvent remettre directement aux
-détenus les documents nécessaires à la gestion des intérêts de ceux-ci. Les
-contrôles pour motifs de sécurité demeurent réservés.
+avocats, les curateurs ou mandataires pour cause d’inaptitude, les
+collaborateurs du Service de probation et les collaborateurs des services
+sociaux peuvent remettre directement aux détenus les documents
+nécessaires à la gestion des intérêts de ceux-ci. Les contrôles pour motifs
+de sécurité demeurent réservés.
 4 Les visiteurs doivent se conformer aux instructions et aux ordres du
 personnel.
+1
 
 19
 
 Etablissements de Bellechasse, détenus – R
 
-Art. 68
-
 341.1.12
 
+Art. 68
 d) Fouilles et autres mesures
-
 1 La direction peut ordonner la fouille personnelle du visiteur ou d’autres
-
 mesures, conformément aux dispositions concernant les mesures de
 contrainte.
 2 En cas d’abus ou de trouble de l’ordre ou de la sécurité, la direction peut
@@ -1044,11 +1008,8 @@ peut être ordonnée que par la Direction de la sécurité et de la justice.
 Etablissements peut être refoulée. Il en est de même si le visiteur ne
 respecte pas les modalités liées au déroulement de la visite.
 Art. 69
-
 Autorisations de sortie
-
 1 Les autorisations de sortie des détenus sont accordées conformément aux
-
 dispositions concordataires et à celles qui sont prises par les autorités
 concordataires.
 2 L’autorité compétente peut fixer des conditions supplémentaires ou plus
@@ -1056,18 +1017,16 @@ restrictives si les circonstances le justifient.
 3 Au retour d’un congé, le détenu doit déposer les objets, les valeurs et les
 vêtements civils qu’il a en sa possession, conformément aux articles 17 à
 19.
-4 Les autorisations de sortie des personnes privées de liberté à des fins
-d’assistance sont accordées conformément à la législation spéciale.
+4 Les autorisations de sortie des personnes placées à des fins d’assistance
+sont accordées conformément à la législation spéciale.
 CHAPITRE 9
 Mesures de contrainte
 Art. 70
-
 En général
-
 1 Le présent chapitre détermine les mesures de contrainte qui peuvent être
-
 prises, conformément à la loi, à l’encontre des détenus et des visiteurs.
 2 Par mesure de contrainte, au sens du présent chapitre, l’on entend :
+
 a) le passage par la boucle de détection ou autres appareils de contrôle ;
 b) les contrôles d’identité et les mesures d’identification ;
 c) la fouille des personnes, des véhicules et des objets ;
@@ -1111,40 +1070,39 @@ ou qui pourraient servir à commettre une infraction ou à réaliser une
 évasion ;
 b) pour assurer sa propre sécurité ou celle d’autres personnes.
 2 Les détenus sont fouillés à leur entrée dans les Etablissements. Ils peuvent
+
 être, de même que leur cellule, fouillés en tout temps.
+
 3 Le directeur ou, en son absence, son remplaçant est seul compétent pour
+
 ordonner à des détenus de se soumettre à des examens d’urine et à des
 contrôles de l’haleine ainsi que pour ordonner la fouille personnelle des
 visiteurs.
 4 Les dispositions de l’article 71 al. 2 s’appliquent au visiteur qui refuse de
 se soumettre à la fouille.
 Art. 73
-
 b) Modalités
-
-1 La
-
 fouille doit être aussi prévenante que possible. Sauf si la sécurité
 immédiate l’exige, la personne ne peut être fouillée que par quelqu’un du
 même sexe.
 2 La fouille intime des détenus est effectuée par un médecin ou, en cas
 d’urgence, par du personnel formé à cet effet rattaché au service médical.
 Elle a lieu à l’infirmerie ou dans un autre local approprié.
+1 La
+
 21
 
 Etablissements de Bellechasse, détenus – R
 
-Art. 74
-
 341.1.12
 
+Art. 74
 c) Fouille fructueuse
-
 1 Les objets et les substances découverts sont confisqués conformément aux
-
 dispositions de l’article 76 si leur possession est interdite conformément au
 présent règlement.
 2 Les dispositions du droit disciplinaire demeurent réservées.
+
 Art. 75
 
 Fouille de véhicules
@@ -1229,7 +1187,9 @@ ou qui entrave le bon fonctionnement des Etablissements est passible d’une
 sanction disciplinaire ; la complicité et l’instigation sont également
 punissables (art. 29 LEB).
 Art. 81
+
 Infractions disciplinaires
+
 Donnent lieu à des peines disciplinaires, notamment :
 23
 
@@ -1285,7 +1245,9 @@ Etablissements de Bellechasse, détenus – R
 
 stupéfiants ainsi que la tentative de tels actes sont toujours punis d’arrêts en
 cellule forte.
+
 3 Les peines disciplinaires peuvent être cumulées.
+
 Art. 83
 
 b) de la compétence de la Direction de la sécurité et de la
@@ -1371,10 +1333,10 @@ commission de l’infraction disciplinaire.
 CHAPITRE II
 Dispositions finales
 Art. 88
-…
 
 Disposition transitoire
 
+…
 Art. 89
 
 Abrogation

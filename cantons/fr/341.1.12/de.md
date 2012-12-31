@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "341.1.12"
 title: "Reglement über die Gefangenen der Anstalten von Bellechasse"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/19402/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4500"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Reglement
 vom 9. Dezember 1998
 
 über die Gefangenen der Anstalten von Bellechasse
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. Oktober 1996 über die Anstalten von
 Bellechasse (ABelG);
@@ -68,15 +67,12 @@ im Zellentrakt der Strafanstalt untergebracht. Anschliessend kann er, falls
 er genügend Selbstdisziplin gezeigt hat, in den Pavillon oder in das Heim
 Tannenhof aufgenommen werden.
 Art. 3
-
 b) Des Heims Tannenhof
-
-1 Das Heim Tannenhof dient der Aufnahme von Personen, gegen die in
-
-Anwendung der Artikel 397 a–f des Schweizerischen Zivilgesetzbuches
-eine fürsorgerische Freiheitsentziehung angeordnet wurde, sofern diese
-Personen nicht die öffentliche Sicherheit und die Sicherheit des
-Vollzugspersonals und der Mitinsassen gefährden.
+1 Das Heim Tannenhof dient der Aufnahme von Personen, für die in
+Anwendung der Artikel 426–439 des Schweizerischen Zivilgesetzbuchs
+eine fürsorgerische Unterbringung angeordnet wurde, sofern diese Personen
+nicht die öffentliche Sicherheit und die Sicherheit des Vollzugspersonals
+und der Mitinsassen gefährden.
 2 Das Heim ist eine Anstalt mit niedrigen Sicherheitsvorkehrungen, die
 Personen, die ausser einer allfälligen Methadon-Behandlung keiner
 besonderen medizinischen Versorgung bedürfen, eine geeignete Betreuung
@@ -88,11 +84,8 @@ betroffenen Einweisungsbehörden weitere Aufnahmen ins Heim
 beschliessen, sofern die Sicherheit der Vollzugspersonals, der Mitinsassen
 und der Allgemeinheit nicht gefährdet ist.
 Art. 4
-
 c) Abweichungen
-
 1 Die Direktion der Anstalten kann aus Gründen der Sicherheit, der Arbeit,
-
 der Gesundheit oder der Ausbildung von den Bestimmungen über die
 Einweisung der Insassen und das anstaltsinterne stufenweise
 Vollzugsregime abweichen.
@@ -104,14 +97,11 @@ auf eine vorangegangene Etappe) bestehen.
 
 Anstalten von Bellechasse, Gefangene – R
 
-Art. 4a
-
 341.1.12
 
+Art. 4a
 Strafvollzugsplan
-
 1 Für Insassen, die zu einer Strafe von mehr als sechs Monaten verurteilt
-
 wurden, wird ein Strafvollzugsplan oder ein Vollzugsplan für den
 vorzeitigen Strafvollzug erstellt. Dasselbe gilt für Verurteilte, deren
 Aufenthalt in der Anstalt voraussichtlich mindestens sechs Monate dauern
@@ -128,12 +118,8 @@ Abhängigkeit oder der Störung der Entwicklung der Persönlichkeit sowie
 3 Die Modalitäten dieser Pläne richten sich nach den konkordatsrechtlichen
 Bestimmungen.
 Art. 5
-
 Einhaltung der Vorschriften und Information
-
-1
-
-Die Insassen befolgen die gesetzlichen und reglementarischen
+1 Die Insassen befolgen die gesetzlichen und reglementarischen
 Bestimmungen sowie alle allgemeinen oder besonderen Weisungen der
 Direktion.
 2 Sie unterstehen der Anstaltsdisziplin und befolgen alle allgemeinen oder
@@ -159,26 +145,19 @@ vornehmen.
 
 Anstalten von Bellechasse, Gefangene – R
 
-Art. 7
-
 341.1.12
 
+Art. 7
 Schadenersatz
-
 1 Der Vollzug der freiheitsentziehenden Strafen oder der vorzeitige Vollzug
-
 muss insbesondere den Ersatz des Schadens fördern.
 2 Zu diesem Zweck unterstützt die Direktion die Versöhnung zwischen dem
-
 Insassen und der geschädigten Person. Sie nimmt im Rahmen der
 anwendbaren konkordatsrechtlichen Bestimmungen die notwendigen
 Abzüge für den Ersatz des Schadens vor.
 Art. 8
-
 Bearbeiten der persönlichen Daten der Insassen
-
 1 Die Direktion führt für jeden Insassen eine Verwaltungsakte, die die zum
-
 Vollzug der Strafe notwendigen persönlichen Daten enthält. Diese Daten
 werden vor oder im Laufe der Inhaftierung insbesondere bei den
 Gerichtsbehörden und den Einweisungsbehörden gesammelt.
@@ -217,21 +196,17 @@ Anstalten von Bellechasse, Gefangene – R
 
 341.1.12
 
-3
-
 Das Verfahren wird in deutscher oder in französischer Sprache
 durchgeführt, je nachdem, welche der beiden Sprachen der
 Beschwerdeführer gewählt hat.
 4 Jeder Insasse, der im Zusammenhang mit einer Aufsichtsbeschwerde die
 Anstandsregeln verletzt oder missbräuchlich vorgeht, macht sich
 disziplinarisch strafbar.
+3
+
 Art. 11
-
 2. Aufsichtsbeschwerde gegen den Direktor
-
-1
-
-Aufsichtsbeschwerden gegen den Direktor werden direkt an die
+1 Aufsichtsbeschwerden gegen den Direktor werden direkt an die
 Sicherheits- und Justizdirektion gerichtet, die die Verwaltungskommission
 darüber informiert.
 2 Die Sicherheits- und Justizdirektion unterbreitet dem Direktor die
@@ -258,12 +233,14 @@ mündlich eröffnet; er wird schriftlich bestätigt, wenn der Betroffene dies
 innert fünf Tagen verlangt.
 Art. 13
 4. Beschwerderecht
-1 Jede Person, die durch einen Entscheid des Direktors über eine
+Jede Person, die durch einen Entscheid des Direktors über eine
 Aufsichtsbeschwerde betroffen ist, kann bei der Sicherheits- und
 Justizdirektion eine Beschwerde erheben. Die durch die Sicherheits- und
 Justizdirektion in erster Instanz oder auf Beschwerde hin getroffenen
 Entscheide können mit Beschwerde beim Kantonsgericht angefochten
 werden.
+
+1
 
 5
 
@@ -302,14 +279,10 @@ vorgenommen.
 Vermerk des Einweisungsbefehls der zuständigen Behörde und der Angabe
 der zu vollziehenden Strafe oder Massnahme.
 Art. 16
-
 Hygiene
-
 1 Jeder Neueintretende kann gezwungen werden, ein Bad zu nehmen oder
-
 zu duschen.
 2 Er kann aus Gründen der Hygiene oder der Arbeit verpflichtet werden,
-
 sich die Haare schneiden zu lassen.
 Art. 17
 
@@ -344,8 +317,6 @@ Art. 18
 
 b) Aufbewahrung und Rückgabe der hinterlegten Gegenstände
 
-1
-
 Die Anstalten nehmen die hinterlegten Gegenstände in sicheren
 Gewahrsam. Das Geld des Insassen wird auf ein durch die Direktion
 verwaltetes, internes Depotkonto gelegt.
@@ -357,12 +328,11 @@ so werden ihm die Effekten und die Wertsachen nicht vor Ablauf der
 Verjährungsfrist für die Strafe oder die Massnahme zurückgegeben; sie
 können in diesem Fall der zuständigen Behörde ausgehändigt, zerstört oder
 wieder gebraucht werden.
+1
+
 Art. 19
-
 Hinterlegung und Rückgabe von Kleidungsstücken
-
 1 Beim Eintritt oder bei der Rückkehr von einem Ausgang oder von einem
-
 Arbeitsexternat muss der Insasse seine Zivilkleider und seine Leibwäsche
 abgeben. Diese Gegenstände werden inventarisiert; sie werden wenn nötig
 von den Anstalten auf Kosten des Insassen instand gesetzt und bis zur
@@ -370,6 +340,7 @@ Entlassung aufbewahrt.
 2 Dafür erhält der Insasse gegen Quittung Kleider und Wäsche der
 Anstalten. Er muss damit sorgfältig umgehen.
 3 Die Direktion kann das Tragen bestimmter persönlicher Kleider gestatten.
+
 Art. 20
 
 Zuteilung und Unterkunft
@@ -387,6 +358,7 @@ Anstalten von Bellechasse, Gefangene – R
 2 Er wird in eine Zelle geführt. Das Inventar der Zelle wird gemäss Artikel
 
 23 Abs. 3 erstellt.
+
 Art. 21
 
 Eintrittsgespräche
@@ -409,10 +381,15 @@ insbesondere über Postverkehr, Besuche und Telefonbenutzung machen.
 3. KAPITEL
 Innerer Dienst
 Art. 23
+
 Zelle
+
 1 Der Insasse verfügt über eine Einzel- oder eine Gemeinschaftszelle. Im
+
 Bedarfsfall kann er in einem Schlafsaal untergebracht werden.
+
 2 Der Insasse ist für Ordnung und Sauberkeit in seiner Zelle verantwortlich.
+
 Er haftet für die ihm zur Verfügung gestellten Gegenstände wie auch für
 den guten Zustand des Mobiliars und der Einrichtungen.
 3 Es wird ein Inventar der Zelle in zwei Exemplaren erstellt. Dieses wird
@@ -427,22 +404,20 @@ Art. 24
 
 Schliessung der Türen
 
-1
-
 Im Zellentrakt der Strafanstalt und im Gebäude der Gefangenen im
 vorzeitigen Strafvollzug sind die Türen verschlossen.
 2 Über das Schliessen der Türen im Pavillon und im Tannenhof erlässt die
 Direktion besondere Weisungen.
+1
+
 8
 
 Anstalten von Bellechasse, Gefangene – R
 
-Art. 25
-
 341.1.12
 
+Art. 25
 Leben in der Gemeinschaft
-
 Der Insasse ist verpflichtet, die Regeln für ein Leben in der Gemeinschaft
 zu beachten und Störungen insbesondere durch Geräusche und Gerüche zu
 vermeiden. Die Spezialbestimmungen über die Freizeit bleiben
@@ -472,6 +447,8 @@ Verpflegungsvorschriften befolgen, werden von Fall zu Fall Anpassungen
 angeordnet.
 3 Es ist untersagt, von aussen Mahlzeiten oder Produkte, die zu Mahlzeiten
 zubereitet werden müssen, in die Anstalten zu bringen.
+4 Verschwendung ist disziplinarisch strafbar.
+
 Art. 29
 
 Alkohol und Betäubungsmittel
@@ -492,20 +469,19 @@ Art. 30
 Tabak
 
 Über den Tabakgenuss erlässt die Direktion besondere Weisungen.
-Art. 31
 
-Kiosk
-
-Der Insasse kann nach Weisungen der Direktion im Kiosk einkaufen.
 9
 
 Anstalten von Bellechasse, Gefangene – R
 
+Art. 31
+
 341.1.12
 
-2
+Kiosk
 
-Ausnahmsweise können über die Anstalten Einkäufe ausserhalb der
+Der Insasse kann nach Weisungen der Direktion im Kiosk einkaufen.
+2 Ausnahmsweise können über die Anstalten Einkäufe ausserhalb der
 Anstalten getätigt werden.
 4. KAPITEL
 Arbeit und Ausbildung
@@ -541,31 +517,31 @@ absolvieren möchte, kann bei der Direktion ein entsprechendes Gesuch
 stellen. Die Direktion prüft, ob namentlich folgende Voraussetzungen
 erfüllt sind:
 a) Die Dauer der Freiheitsentziehung erlaubt es.
+
 b) Es sprechen keine Sicherheitsgründe dagegen.
 c) Die gewünschte Ausbildung entspricht den Fähigkeiten, der Eignung
 und den finanziellen Mitteln des Insassen.
 2 Die Direktion zieht die notwendigen Erkundigungen ein. Sie kann
 namentlich vom Insassen verlangen, dass er sich einem Berufseignungstest
-unterzieht um abzuklären, ob er die für den Abschluss der gewünschten
-Ausbildung erforderlichen Fähigkeiten aufweist.
-3 Der Insasse muss sich finanziell an den Ausbildungskosten beteiligen.
 10
 
 Anstalten von Bellechasse, Gefangene – R
 
-Art. 34
-
 341.1.12
 
+unterzieht um abzuklären, ob er die für den Abschluss der gewünschten
+Ausbildung erforderlichen Fähigkeiten aufweist.
+3 Der Insasse muss sich finanziell an den Ausbildungskosten beteiligen.
+
+Art. 34
 Arbeit und Ausbildung ausserhalb der Anstalten
-
-1
-
 Unter Einhaltung der erforderlichen Vorsichtsmassnahmen kann die
 Direktion bewilligen, dass Insassen ausserhalb der Anstalten Arbeiten
 verrichten sowie Lehren oder Studien absolvieren.
 2 Mit seiner Zustimmung kann der Insasse bei einem privaten Arbeitgeber
 beschäftigt werden.
+1
+
 Art. 35
 
 Arbeitsentgelt
@@ -580,32 +556,32 @@ Weiterbildungsprogramm wird eine angemessene Vergütung entrichtet.
 namentlich je nach den erbrachten Leistungen sowie der Haltung und der
 Motivation bei der Arbeit festgelegt.
 4 Das Arbeitsentgelt besteht aus drei Teilen:
+
 a) dem verfügbaren Betrag (65 %);
 b) dem gebundenen Betrag (20 %);
 c) dem gesperrten Betrag (15 %).
 Art. 36
 b) Abhebungen
-Der Insasse kann den verfügbaren Betrag für seine persönlichen
+1 Der Insasse kann den verfügbaren Betrag für seine persönlichen
 Bedürfnisse während der Haft frei verwenden und namentlich einsetzen für:
 a) die Unterstützung der Familie;
 b) die Rückzahlung von Schulden;
 c) bestimmte Ausbildungskosten;
 d) absichtlich oder grobfahrlässig verursachte Schäden.
 2 Der gebundene Teil muss verwendet werden für:
+
 a) die Zahlung von Entschädigungen, die dem Opfer als
 Wiedergutmachung zugesprochen wurden (OHG), im Umfang von
 höchstens der Hälfte des im Vollzugsplan für die Strafen und
-Massnahmen festgesetzten Betrags, sowie für die Unterhaltsbeiträge,
-die Beiträge an die Sozialversicherungen (z.B. AHV/IV) und die
-übrigen Versicherungsbeiträge;
-1
-
 11
 
 Anstalten von Bellechasse, Gefangene – R
 
 341.1.12
 
+Massnahmen festgesetzten Betrags, sowie für die Unterhaltsbeiträge,
+die Beiträge an die Sozialversicherungen (z.B. AHV/IV) und die
+übrigen Versicherungsbeiträge;
 b) die finanzielle Beteiligung an den Kosten der im Vollzugsplan für die
 Strafen und Massnahmen im ordentlichen und im vorzeitigen Vollzug
 genehmigten Ausbildung;
@@ -633,8 +609,13 @@ c) Verwendung nach der Entlassung
 
 1 Bei der Entlassung wird der Saldo des Arbeitsentgelts der entlassenen
 
-Person, der Vormundschaftsbehörde oder den betroffenen Sozialdiensten
-ausbezahlt.
+Person,
+der
+Erwachsenenschutzbehörde
+oder
+den
+betroffenen
+Sozialdiensten ausbezahlt.
 2 Wird der Entlassene der Obhut der Behörde für Bewährungshilfe
 unterstellt, so wird der gesperrte Teil dieser Behörde überwiesen; in den
 übrigen Fällen wird dieser Teil den Sozialdiensten oder der
@@ -642,22 +623,19 @@ Einweisungsbehörde übergeben. In letzterem Fall entscheidet die
 Einweisungsbehörde über die Zuteilung und den Betrag. Sie berücksichtigt
 dabei bestmöglich die Interessen der entlassenen Person.
 Art. 38
+
 d) Rechtlicher Vorbehalt
+
 Im Übrigen sind die Bestimmungen des Schweizerischen Strafgesetzbuches
 und die konkordatsrechtlichen Bestimmungen über das Arbeitsentgelt
 anwendbar.
 5. KAPITEL
 Freizeitgestaltung
 Art. 39
-
 Im Allgemeinen
-
-1 Als
-
 Freizeit gelten die Ruhepausen sowie die Entspannungs- und die
 Ausbildungszeit.
-2 Sie wird in der Zelle, in den verschiedenen Einheiten und in den eigens
-dafür vorgesehenen und ausgestatteten Räumen verbracht.
+1 Als
 
 12
 
@@ -665,9 +643,10 @@ Anstalten von Bellechasse, Gefangene – R
 
 341.1.12
 
-3
+2 Sie wird in der Zelle, in den verschiedenen Einheiten und in den eigens
 
-Sie wird im Rahmen der Möglichkeiten der Anstalten und unter
+dafür vorgesehenen und ausgestatteten Räumen verbracht.
+3 Sie wird im Rahmen der Möglichkeiten der Anstalten und unter
 Berücksichtigung der Erfordernisse des Strafvollzugs organisiert.
 4 Lärmende Beschäftigungen sind in der Zelle untersagt, wenn und soweit
 sie die Nachbarn oder die Mitinsassen stören. Nach 20 Uhr sowie an Sonnund Feiertagen sind sie verboten.
@@ -681,9 +660,8 @@ oder digitalen Datenträgern werden von der Direktion geregelt.
 3 Der Besitz und die Benutzung von Apparaten für Kommunikation und
 von Aufnahmegeräten sind verboten.
 Art. 41
-
 Freizeitarbeiten
-ihrer Zelle oder in eigens dafür eingerichteten
+Insassen dürfen in ihrer Zelle oder in eigens dafür eingerichteten
 Räumen Arbeiten künstlerischer Art oder Bastelarbeiten ausführen. Der
 Chefwärter oder sein Stellvertreter entscheidet über das Belassen oder
 Zurverfügungstellen von Gegenständen, die eine Gefahr darstellen könnten,
@@ -692,43 +670,44 @@ Abzug der Kosten.
 2 Die Insassen dürfen, sofern ihr Verhalten befriedigend ist, in ihrer Freizeit
 auch bezahlte, von der Direktion zugewiesene Arbeiten ausführen. Der
 Erlös wird dem verfügbaren Arbeitsentgeltanteil gutgeschrieben.
-1 Die Insassen dürfen in
+1 Die
 
 Art. 42
 Organisierte kulturelle Aktivitäten
 Die Direktion organisiert kulturelle Aktivitäten, die der Unterhaltung oder
 der Vermittlung von Allgemeinbildung dienen.
 Art. 43
+
 Lektüre
+
 1 Die Direktion stellt den Insassen eine Bibliothek zur Verfügung; sie setzt
+
 die Zutrittsbedingungen fest. Die Insassen dürfen Bücher ausleihen. Sie
 dürfen in dem von der Direktion festgesetzten Rahmen auch andere Bücher
 erhalten.
 2 Die Insassen dürfen mit vorheriger Zustimmung der Direktion Zeitungen,
 Zeitschriften und andere Informationsträger erwerben. Diese Käufe dürfen
 nur mit dem verfügbaren Teil des Arbeitsentgelts bezahlt werden.
-
 13
 
 Anstalten von Bellechasse, Gefangene – R
 
-Art. 44
-
 341.1.12
 
+Art. 44
 Fortbildungskurse
-
 1 Die Insassen dürfen zu den von der Direktion festgesetzten Bedingungen
-
 theoretische Ausbildungskurse besuchen. Für Fernkurse ist eine
 Bewilligung der Direktion erforderlich.
 2 Die Ausbildung kann umfassen:
+
 a) eine allgemeine Fortbildung für Insassen, deren Schulkenntnisse
 ungenügend sind oder die ihre Allgemeinbildung erweitern möchten;
 b) eine theoretische berufliche Ausbildung für jene, die eine Lehre
 absolvieren oder ihre Ausbildung vervollständigen möchten;
 c) Sprachkurse für alle Interessierten.
 3 Soweit keine Sicherheitsgründe dagegen sprechen, können die Insassen
+
 zum Besuch von Kursen ausserhalb der Anstalten ermächtigt werden.
 4 Die Bestimmungen dieses Reglements über die Aus- und Weiterbildung
 sowie jene der Konkordatsbehörden bleiben vorbehalten.
@@ -803,15 +782,16 @@ Art. 51
 
 Zahnärztliche Versorgung
 
-1
-
 Der Insasse hat Anspruch auf eine angemessene zahnärztliche
 Versorgung, die in der Regel durch den Anstaltszahnarzt geleistet wird.
 2 Diese Versorgung umfasst zuerst die unerlässliche und dringliche
 Behandlung zur Bekämpfung des Schmerzes und zur Sicherstellung des
 Kauvermögens. Später kann auch eine notwendige, aber nicht dringende
 zahnärztliche Versorgung erfolgen.
+1
+
 3 Die Bestimmungen der Konkordatsbehörden bleiben vorbehalten.
+
 Art. 52
 
 Psychiatrische und psychotherapeutische Versorgung
@@ -822,23 +802,39 @@ den Psychiater oder den Psychotherapeuten der Anstalten konsultieren.
 
 15
 
-Anstalten von Bellechasse, Gefangene – R
-
 341.1.12
 
-2
+Anstalten von Bellechasse, Gefangene – R
 
 In gewissen Fällen wird der Insasse verpflichtet, diese Spezialisten
 aufzusuchen, wenn dadurch die Chancen der sozialen Wiedereingliederung
 verbessert oder die Risiken einer Gefährdung der öffentlichen Ordnung und
 Sicherheit verringert werden.
+2
+
 3 Die Artikel 47–50 gelten sinngemäss.
+
 Art. 53
+
 Kosten
+
 1 Die Übernahme der Arztkosten und der Kosten für Medikamente wird
-durch die Bestimmungen des Konkordats und durch jene der
+
+durch die Bestimmungen des
 Konkordatsbehörden geregelt.
+
+Konkordats
+
+und
+
+durch
+
+jene
+
+der
+
 2 Der Insasse ist von den Anstalten gegen Unfall versichert.
+
 Art. 54
 
 Gesundheitsakte
@@ -866,8 +862,8 @@ umfasst namentlich folgende Bereiche:
 a) die Hilfeleistung im Beziehungs- oder sozialen Bereich;
 b) die Bereinigung seiner materiellen Situation;
 c) die Beziehungen des Insassen zu den Behörden, den Sozialinstituten
-und allen anderen betroffenen Dritten, insbesondere zum Vormund und
-zum Arbeitgeber;
+und allen anderen betroffenen Dritten, insbesondere zum Beistand, zur
+vorsorgebeauftragten Person und zum Arbeitgeber;
 d) die Ausgangsgesuche;
 e) die Freizeitgestaltung und die sportliche Betätigung;
 f) die Vorbereitung auf die Entlassung, die Halbfreiheit und die bedingte
@@ -924,28 +920,22 @@ Ordnung und der normale Betriebsablauf der Anstalten dies erfordern.
 
 Anstalten von Bellechasse, Gefangene – R
 
-Art. 59
-
 341.1.12
 
+Art. 59
 b) Kontrollen
-
-1
-
-Grundsätzlich werden die vom Insassen geschriebenen und die an ihn
+1 Grundsätzlich werden die vom Insassen geschriebenen und die an ihn
 adressierten Briefe von der Direktion kontrolliert, mit Ausnahme des
 Briefwechsels, den der Insasse mit der Gerichtsbehörde, der Sicherheitsund Justizdirektion, der Staatsanwaltschaft oder seinem Strafverteidiger
 führt. Bei Missbrauch kann die Sicherheits- und Justizdirektion jedoch in
 diesen Fällen die Kontrolle der Korrespondenz anordnen.
 2 Die Direktion kann erlauben, dass der Briefverkehr zwischen dem
 Gefangenen und einem Kirchenvertreter, einem Arzt, einem Notar, einem
-Vormund sowie jeder anderen Vertrauensperson mit ähnlichen Aufgaben
-nicht kontrolliert wird.
+Beistand oder einer vorsorgebeauftragten Person sowie jeder anderen
+Vertrauensperson mit ähnlichen Aufgaben nicht kontrolliert wird.
 Art. 60
 
 c) Von der Direktion getroffene Massnahme
-
-1
 
 Offensichtlich ehrverletzende Briefe, solche, die schwere Drohungen
 enthalten oder deren Inhalt die Ordnung und die Sicherheit gefährden
@@ -960,6 +950,8 @@ geschrieben sind, auf Kosten des Insassen übersetzen lassen, wenn sie
 genügend Gründe hat anzunehmen, dass der Inhalt gegen die
 Bestimmungen von Absatz 1 verstösst. Sie kann dafür einen
 Kostenvorschuss verlangen.
+1
+
 Art. 61
 
 Informationsaustausch
@@ -970,26 +962,23 @@ Art. 62
 
 Telefon und andere Sendeapparate mit oder ohne Kabel
 
-1
-
 Die Benutzung der Telefone wird durch die Direktion geregelt. Der
 Gebrauch von tragbaren oder mobilen Apparaten ist untersagt.
 2 Während der Arbeit werden dem Insassen nur dringende Mitteilungen von
 aussen übermittelt oder mitgeteilt.
+1
+
 3 Die Telefongespräche können überwacht werden.
 
 18
 
 Anstalten von Bellechasse, Gefangene – R
 
-Art. 63
-
 341.1.12
 
+Art. 63
 Postpakete
-
 1 Der Insasse darf pro Jahr sechs Postpakete erhalten, jedoch höchstens
-
 eines pro Monat. Das Gewicht darf fünf Kilo nicht überschreiten. Die
 zusätzlichen Pakete werden nicht verteilt und an den Absender, auf dessen
 Kosten, zurückgeschickt; wenn der Absender nicht vermerkt ist oder daraus
@@ -1005,9 +994,13 @@ zurückgeschickt, es sei denn, dass ihr Inhalt in Anwendung dieses
 Reglementes beschlagnahmt wird.
 4 Die Insassen können von der Direktion die Erlaubnis erhalten, auf eigene
 Kosten und Gefahr Pakete mit der Post zu verschicken.
+
 Art. 64
+
 Geldempfang und Geldsendungen
+
 1 Alle geringen Geldbeträge, die der Insasse während seines Aufenthaltes
+
 erhält oder bringt, werden gegen Quittung auf das verfügbare
 Arbeitsentgelt-Konto überwiesen. Die übrigen Beträge werden auf das
 Depotkonto einbezahlt.
@@ -1031,9 +1024,9 @@ mit der Verteidigung ihrer Interessen beauftragt sind.
 ein schriftliches Gesuch mit Angabe des Grundes für den Besuch und
 19
 
-Anstalten von Bellechasse, Gefangene – R
-
 341.1.12
+
+Anstalten von Bellechasse, Gefangene – R
 
 seiner Stellung gegenüber dem Insassen (z.B. den Verwandtschaftsgrad)
 einreichen; dem Gesuch ist ein Identitätsausweis beizulegen. Bei
@@ -1043,12 +1036,17 @@ nach vorgängiger Benachrichtigung der Direktion, besuchen:
 a) die Anwälte;
 b) die
 Anstaltsseelsorger
-und
-die
-Vertreter
-anderer
 Religionsgemeinschaften;
-c) die Vormünder;
+
+und
+
+die
+
+Vertreter
+
+anderer
+
+c) die Beistände oder vorsorgebeauftragten Personen;
 d) die Mitarbeiter der Einweisungsbehörden und der Ämter für
 Bewährungshilfe;
 e) die Mitarbeiter der Sozialfürsorgedienste;
@@ -1073,11 +1071,8 @@ Insassen Rechnung zu tragen, die Besuchsdauer verlängern.
 Insassen ohne Beschränkung der Besuchsdauer und der Besuchszeiten
 aufzusuchen, unter Vorbehalt der Erfordernisse der Tagesordnung.
 Art. 67
-
 c) Ablauf
-
 1 Die Besuche finden grundsätzlich unter Aufsicht statt, mit Ausnahme der
-
 Besuche von Personen nach Artikel 65 Abs. 3. In allen Fällen erfolgt aus
 Gründen der Sicherheit eine tonlose Videoüberwachung.
 2 Es werden pro Insasse höchstens zwei erwachsene Besucher zugelassen.
@@ -1093,12 +1088,14 @@ Anstalten von Bellechasse, Gefangene – R
 3 Der Besucher muss alle Geldbeträge, die er dem Insassen überreichen
 
 will, dem Verantwortlichen abgeben (Höchstbetrag: 100 Franken pro
-Besuch). Die Anwälte, die Vormünder, die Mitarbeiter des Amtes für
-Bewährungshilfe und der Sozialfürsorgedienste können den Insassen die
-zur Wahrung ihrer Interessen notwendigen Dokumente direkt aushändigen.
-Die Kontrollen aus Sicherheitsgründen bleiben vorbehalten.
+Besuch). Die Anwälte, die Beistände oder vorsorgebeauftragten Personen,
+die Mitarbeiter des Amtes für Bewährungshilfe und der
+Sozialfürsorgedienste können den Insassen die zur Wahrung ihrer
+Interessen notwendigen Dokumente direkt aushändigen. Die Kontrollen aus
+Sicherheitsgründen bleiben vorbehalten.
 4 Die Besucher müssen den Weisungen und Anordnungen des Personals
 Folge leisten.
+
 Art. 68
 d) Durchsuchung und andere Massnahmen
 1
@@ -1120,15 +1117,13 @@ Ausgangsbewilligungen
 1 Ausgangsbewilligungen werden den Insassen gemäss den Bestimmungen
 
 des Konkordats und der Konkordatsbehörden erteilt.
-Wenn die Umstände es rechtfertigen, kann die zuständige Behörde
+2 Wenn die Umstände es rechtfertigen, kann die zuständige Behörde
 zusätzliche oder einschränkendere Bedingungen festsetzen.
 3 Bei seiner Rückkehr von einem Urlaub muss der Insasse gemäss den
 Artikeln 17 und 19 die in seinem Besitz befindlichen Gegenstände,
 Wertsachen und Zivilkleider hinterlegen.
-4 Personen, gegen die eine fürsorgerische Freiheitsentziehung angeordnet
-wurde, erhalten Ausgang gemäss der Spezialgesetzgebung.
-2
-
+4 Personen, für die eine fürsorgerische Unterbringung angeordnet wurde,
+erhalten Ausgang gemäss der Spezialgesetzgebung.
 9. KAPITEL
 Zwangsmassnahmen
 Art. 70
@@ -1141,24 +1136,36 @@ gegen Insassen und Besucher getroffen werden können.
 
 21
 
-Anstalten von Bellechasse, Gefangene – R
-
 341.1.12
 
+Anstalten von Bellechasse, Gefangene – R
 2 Als Zwangsmassnahmen im Sinne dieses Kapitels gelten:
 
-a) der Durchgang durch die Detektionsschleife oder andere
+a) der Durchgang
 Kontrollapparate;
+
+durch
+
+die
+
+Detektionsschleife
+
+oder
+
+andere
+
 b) die Identitätskontrollen und die erkennungsdienstlichen Massnahmen;
 c) die Durchsuchung von Personen, Fahrzeugen und Gegenständen;
 d) die Beschlagnahme von Gegenständen;
 e) der körperliche Zwang und der Gebrauch von Waffen.
 3 Die gegenüber anderen Personen getroffenen Zwangsmassnahmen werden
+
 durch die Bestimmungen des Gesetzes über die Kantonspolizei geregelt, die
 sinngemäss gelten.
+
 Art. 71
 Identitätskontrolle und erkennungsdienstliche Massnahmen
-1 Das Personal der Anstalten ist befugt, bei Insassen und Besuchern
+Das Personal der Anstalten ist befugt, bei Insassen und Besuchern
 Identitätskontrollen vorzunehmen.
 2 Weigert sich ein Besucher, sich auszuweisen, so kann er bis zum
 Eintreffen der Polizei zur Identifizierung und Rechtfertigung seiner
@@ -1166,6 +1173,8 @@ Anwesenheit auf dem Areal der Anstalten zurückgehalten werden.
 3 Zu Beginn ihrer Inhaftierung oder Verwahrung müssen sich die Insassen
 erkennungsdienstlichen Massnahmen wie fotografischen Aufnahmen und
 dem Anfertigen von Fingerabdrücken unterziehen.
+1
+
 Art. 72
 
 Durchsuchung und Kontrolle der Kleider und des Gepäcks
@@ -1177,6 +1186,7 @@ Gegenstände verheimlicht, die nicht in die Anstalten hineingebracht
 werden dürfen, die den Insassen nicht ausgehändigt werden dürfen oder
 die dazu dienen könnten, eine strafbare Handlung zu begehen oder eine
 Flucht zu verwirklichen;
+
 b) um seine eigene Sicherheit oder die anderer Personen zu gewährleisten.
 2 Die Insassen werden bei ihrem Eintritt in die Anstalten durchsucht. Sie
 und ihre Zellen dürfen zudem jederzeit durchsucht werden.
@@ -1189,14 +1199,11 @@ der eine Durchsuchung verweigert.
 
 Anstalten von Bellechasse, Gefangene – R
 
-Art. 73
-
 341.1.12
 
+Art. 73
 b) Modalitäten
-
 1 Die Durchsuchung muss so schonend wie möglich durchgeführt werden.
-
 Ausser wenn es die unmittelbare Sicherheit erfordert, kann die Person nur
 durch eine Person gleichen Geschlechts durchsucht werden.
 2 Die Leibesvisitation der Insassen ist von einem Arzt oder, in
@@ -1207,15 +1214,17 @@ Art. 74
 
 c) Erfolgreiche Durchsuchung
 
-1
-
 Die gefundenen Gegenstände und Stoffe werden gemäss den
 Bestimmungen des Artikels 76 beschlagnahmt, wenn ihr Besitz nach
 diesem Reglement verboten ist.
+
+1
+
 2 Die Bestimmungen des Disziplinarrechts bleiben vorbehalten.
+
 Art. 75
 Durchsuchung von Fahrzeugen
-1 Das Personal der Anstalten ist befugt, auf dem Areal der Anstalten
+Das Personal der Anstalten ist befugt, auf dem Areal der Anstalten
 befindliche Fahrzeuge von Besuchern zu durchsuchen, wenn Anzeichen
 vermuten lassen, dass sie Gegenstände oder Stoffe, die nicht in die
 Anstalten hineingebracht werden dürfen, oder Gegenstände enthalten, die
@@ -1223,11 +1232,11 @@ dazu dienen können, eine strafbare Handlung zu begehen oder eine Flucht
 zu verwirklichen.
 2 Ist das Fahrzeug verschlossen, so fordert das Personal, ausser in
 Dringlichkeitsfällen, die Hilfe der Polizei an.
+1
+
 Art. 76
 
 Beschlagnahme
-
-1
 
 Die Gegenstände und die Stoffe, deren Besitz verboten ist, können
 beschlagnahmt werden. Es wird ein Protokoll darüber erstellt.
@@ -1236,9 +1245,12 @@ anordnen, dass die beschlagnahmten Gegenstände und Stoffe
 gebrauchsuntauglich, zerstört oder wieder eingesetzt werden. Die
 Lebensmittel, deren Besitz verboten ist, werden ohne Weiteres vernichtet.
 3 Die Gegenstände und die Stoffe, die möglicherweise einer strafrechtlichen
-Beschlagnahme unterliegen könnten, werden der zuständigen
+Beschlagnahme
+unterliegen könnten,
+werden der zuständigen
 Strafverfolgungsbehörde ausgehändigt, nachdem ein Bericht darüber
 erstellt worden ist.
+1
 
 23
 
@@ -1285,9 +1297,7 @@ schiesse» vorauszugehen; wenn die Umstände dies zulassen, so wird ein
 Warnschuss abgegeben. Eine Gefährdung des Lebens muss so lange wie
 irgendwie möglich vermieden werden.
 Art. 79
-
 c) Pflichten des Personals
-
 Werden bei einer Intervention Sprays, Hunde, nichtletale Waffen oder
 Schusswaffen eingesetzt oder Besucher oder Fahrzeuge durchsucht, so
 muss der Direktion spätestens innert 24 Stunden ein ausführlicher Bericht
@@ -1296,18 +1306,19 @@ vorgelegt werden.
 
 Anstalten von Bellechasse, Gefangene – R
 
-Art. 80
-
 341.1.12
 
+Art. 80
 d) Aufsichtsbeschwerde
-
 Wer Gegenstand einer Zwangsmassnahme oder einer sich darauf
 beziehenden Handlung ist, kann gemäss den Artikeln 10 ff. (vgl. Art. 33
 ABelG) eine Aufsichtsbeschwerde erheben.
 10. KAPITEL
 Disziplinarstrafen und –verfahren
-Art. 80a Grundsatz
+Art. 80a
+
+Grundsatz
+
 Jeder Insasse, der schuldhaft gegen dieses Reglement oder gegen die
 diesbezüglichen Richtlinien und Weisungen verstösst, die Anordnungen des
 Personals nicht befolgt oder den Anstaltsbetrieb stört, macht sich
@@ -1375,6 +1386,7 @@ e) scharfen Zellenarrest bis zu zehn Tagen.
 und Betäubungsmitteln sowie der Versuch zu solchen Vergehen werden
 immer mit scharfem Zellenarrest bestraft.
 3 Die Disziplinarstrafen können kumuliert werden.
+
 Art. 83
 
 b) In der Zuständigkeit der Sicherheits- und Justizdirektion
@@ -1382,7 +1394,9 @@ b) In der Zuständigkeit der Sicherheits- und Justizdirektion
 1 Nur die Sicherheits- und Justizdirektion kann scharfen Zellenarrest für die
 
 Dauer von elf bis dreissig Tagen verhängen.
+
 2 Sie entscheidet, ob und wieweit der Vollzug des scharfen Zellenarrests
+
 etappenweise erfolgen kann.
 Art. 84
 
@@ -1459,12 +1473,8 @@ Verwaltungsrechtspflege anwendbar. Die Beschwerde hat jedoch keine
 aufschiebende Wirkung, und die Rüge der Unangemessenheit kann nicht
 erhoben werden.
 Art. 87
-
 Verjährung
-
-1 Die
-
-Disziplinarstrafen können nur nach einer Untersuchung verhängt
+Die Disziplinarstrafen können nur nach einer Untersuchung verhängt
 werden, die spätestens innert sechs Monaten nach Entdecken der
 Verfehlung oder, bei einer Flucht, innert dreissig Tagen nach Rückkehr des
 Insassen eröffnet werden muss.
@@ -1473,6 +1483,8 @@ achtzehn Monaten seit Eröffnung der Untersuchung. Diese Frist ruht
 während der Dauer des Strafverfahrens; das Recht, eine Disziplinarstrafe zu
 verhängen, verjährt fünf Jahre, nachdem das Disziplinarvergehen begangen
 wurde.
+1
+
 11. KAPITEL
 Schlussbestimmungen
 Art. 88
@@ -1494,9 +1506,3 @@ Inkrafttreten und Veröffentlichung
 aufgenommen und im Sonderdruck herausgegeben.
 
 28
-
-Anstalten von Bellechasse, Gefangene – R
-
-341.1.12
-
-29
