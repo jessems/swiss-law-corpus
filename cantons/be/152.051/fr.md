@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.051"
 title: "Verordnung über die Harmonisierung amtlicher Register"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131299/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/131311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23339"
 format: "pdf"
 ---
@@ -28,22 +28,22 @@ Définitions
 
 a
 
-BEWAN désigne le réseau de communications longues distances de l’administration cantonale,
+BEWAN désigne le réseau de communications longues distances de l'administration cantonale,
 
 b
 
-EGID est l’identificateur de bâtiment conformément à l’article 6, lettre c de la loi fédérale du 23
-juin 2006 sur l’harmonisation des registres des habitants et d’autres registres officiels de
-personnes (loi sur l’harmonisation des registres, LHR) [RS 431.02],
+EGID est l'identificateur de bâtiment conformément à l'article 6, lettre c de la loi fédérale du 23
+juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de
+personnes (loi sur l'harmonisation des registres, LHR) [RS 431.02],
 
 c
 
-le terme événement signifie la modification d’un identificateur ou d’un caractère et la raison de
+le terme événement signifie la modification d'un identificateur ou d'un caractère et la raison de
 cette modification,
 
 d
 
-EWID est l’identificateur de logement conformément à l’article 6, lettre d LHR,
+EWID est l'identificateur de logement conformément à l'article 6, lettre d LHR,
 
 e
 
@@ -55,18 +55,22 @@ le terme de communes regroupe les communes municipales et les communes mixtes,
 
 g
 
-OIO est le titre abrégé de l’Office d’informatique et d’organisation du canton de Berne,
+OIO est le titre abrégé de l'Office d'informatique et d'organisation du canton de Berne,
 
 h
 
-NA désigne le numéro d’assuré conformément à l’article 50c de la loi fédérale du 20 décembre
-1946 sur l’assurance-vieillesse et survivants (LAVS) [RS 831.10].
+IDE signifie numéro d'identification des entreprises selon l'article 3, alinéa 1, lettre a de la loi
+fédérale du 18 juin 2010 sur le numéro d'identification des entreprises (LIDE) [RS 431.03];
+[Teneur du 24. 10. 2012]
 
-2 Au surplus, les termes utilisés dans la LHR et la LReg s’appliquent par analogie à la présente
+i
+
+NA désigne le numéro d'assuré conformément à l'article 50c de la loi fédérale du 20 décembre
+1946 sur l'assurance-vieillesse et survivants (LAVS) [RS 831.10]. [Ancienne lettre h]
+
+2 Au surplus, les termes utilisés dans la LHR et la LReg s'appliquent par analogie à la présente
 
 ordonnance.
-3
-
 Art. 2
 Droits d’accès
 1 Les données traitées dans la plate-forme GERES et dans la GCP, les limites de l’accès et les droits
@@ -86,8 +90,8 @@ de la commune ou de la communauté concernée.
 5 Les droits d’accès n’autorisent à traiter les données personnelles que pour accomplir les tâches
 
 prescrites par la loi.
-Art. 3
 
+Art. 3
 Comptes utilisateur
 1 Les autorités habilitées exercent leurs droits d’accès par l’intermédiaire de leurs organes et de leurs
 
@@ -297,8 +301,9 @@ d'activités,
 
 c
 
-les communes bourgeoises d'Aarberg, de Berne (corporations comprises), Bienne, Bözingen,
-Berthoud et Thoune pour accomplir leurs tâches dans les domaines tutélaire et social,
+les communes bourgeoises d'Aarberg, de Berne (corporations comprises), de Bienne, de
+Bözingen, de Berthoud et de Thoune pour accomplir leurs tâches dans le domaine social,
+[Teneur du 24. 10. 2012]
 
 d
 
@@ -308,7 +313,8 @@ l'accomplissement des tâches qui lui incombent en matière d'état civil,
 e
 
 l'Office de la sécurité civile, du sport et des affaires militaires pour le recrutement des personnes
-astreintes au service militaire et au service civil,
+astreintes au service militaire et au service civil, ainsi que pour l'exécution des prescriptions en
+matière de taxe d'exemption de l'obligation de servir, [Teneur du 24. 10. 2012]
 
 f
 
@@ -344,8 +350,26 @@ magistrature pour la saisie de données dans le casier judiciaire informatisé V
 le 26. 10 .2011]
 
 m la Centrale d'appels sanitaires urgents au sens de l'article 53 de la loi du 5 juin 2005 sur les soins
-hospitaliers (LSH) [RSB 812.11] pour l'identification des patients et patientes ainsi que des
-membres de leur famille. [Introduite le 26. 10 .2011]
+hospitaliers (LSH) [Abrogée par L du 13. 6. 2013 sur les soins hospitaliers (LSH); RSB 812.11] pour
+l'identification des patients et patientes ainsi que des membres de leur famille, [Introduite le 26. 10
+.2011]
+
+n
+
+le médecin cantonal pour l'examen des demandes de garantie de prise en charge des frais pour
+les traitements fournis à l'extérieur du canton à des personnes au bénéfice d'une assurancemaladie domiciliées dans le canton, conformément à l'article 41, alinéa 3 de la loi fédérale du 18
+mars 1994 sur l'assurance-maladie (LAMal) [RS 832.10], [Introduite le 24. 10. 2012]
+
+o
+
+les autorités de protection de l'enfant et de l'adulte pour l'accomplissement de leurs tâches
+légales, [Introduite le 24. 10. 2012]
+
+p
+
+l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle pour ses
+tâches dans le domaine de la formation à la pratique professionnelle. [Introduite le 24. 10. 2012]
+
 2 Les communes bourgeoises et les paroisses définies à l'alinéa 1, lettres c et h n'ont accès aux données
 
 que si la restriction des droits d'accès visée à l'article 4, alinéa 4 peut être mise en œuvre de l'une des
@@ -389,6 +413,7 @@ prénom des personnes qui y habitent.
 numérotées.
 2.5 Surveillance
 Art. 16
+
 La surveillance des communes dans le domaine de la législation sur l’harmonisation des registres officiels
 obéit à la législation sur les communes.
 3. Gestion centrale des personnes (GCP)
@@ -518,7 +543,6 @@ les écoles financées par des organismes privés auxquelles sont confiées des 
 conformément à la législation sur la formation professionnelle.
 
 Art. 19
-
 Formes et coût de l’utilisation de la GCP
 1 L’utilisation de la GCP est
 
@@ -585,6 +609,7 @@ utilisateur concerné jusqu’à ce que le droit d’accès du service appelant 
 4. Tâches de l'OIO
 4.1 Généralités
 Art. 22
+
 Compétences générales
 L’OIO accomplit, si nécessaire en collaboration avec d’autres services de l’administration cantonale, les
 tâches du canton qui découlent de la LReg et de ses dispositions d’exécution lorsque ces textes législatifs
@@ -626,6 +651,25 @@ h
 gérer un centre d’information et d’assistance chargé d’obtenir les accords nécessaires pour
 modifier les données dans la GCP (art. 20).
 
+Art. 22a [Introduit le 24. 10. 2012]
+Communication de données
+1 L'OIO peut, au cas par cas, communiquer à des autorités des données de la plate-forme GERES ou de
+
+la GCP dans le cadre des articles 10 ou 15 de la loi du 19 février 1986 sur la protection des données
+(LCPD) [RSB 152.04].
+2 Il peut communiquer régulièrement
+
+a
+
+aux organisations chargées par la Direction de la santé publique et de la prévoyance sociale de
+mener des programmes de dépistage du cancer du sein réalisé par mammographie: les données
+nécessaires pour contacter les femmes du groupe d'âge concerné,
+
+b
+
+à l'Office de la sécurité civile, du sport et des affaires militaires: des adresses d'enfants afin de
+les informer sur les programmes de promotion du sport et de la santé.
+
 Art. 23
 Sûreté de l’information et protection des données
 1 L’OIO est responsable de la sûreté de l’information et de la protection des données dans le domaine de
@@ -663,6 +707,7 @@ données est régulièrement vérifiée par des tiers.
 3 Il définit les mesures à adopter en se fondant sur une analyse de risques réalisée conformément au
 
 niveau de la technique et aux normes éprouvées.
+
 4 Pour mettre en œuvre ces mesures, il édicte des instructions, arrête des décisions ou conclut des
 
 contrats.
@@ -687,7 +732,6 @@ Principe
 1 L’OIO examine et certifie, sur requête écrite, des interfaces logicielles pour le transfert de données sur la
 
 plate-forme GERES.
-
 2 Les requérants et requérantes sont tenus de coopérer à l’examen.
 3 La certification atteste que la version de l’interface qui a fait l’objet de l’examen est appropriée et
 
@@ -764,7 +808,6 @@ Coût
 
 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur les émoluments; OEmo)
 [RSB 154.21] si l’octroi ou le retrait de la certification lui cause des frais particuliers que les requérants
-
 doivent assumer, notamment pour cause d’insuffisance de coopération.
 4.3 Décisions
 Art. 31
@@ -852,7 +895,6 @@ cantonale sont abrogés par la décision fixant les conditions d'accès (art. 10
 5 L'identification prévue à l'article 21, alinéa 1, lettre a peut être également réalisée, jusqu‘au 31 janvier
 
 2014, en combinant prénom, nom et date de naissance. [Introduit le 1. 7. 2009]
-
 Art. 35
 Compte rendu des communes sur la mise en œuvre
 1 Les communes indiquent à l’OIO à l’intention de l’Office fédéral de la statistique tous les trois mois, et
@@ -891,6 +933,7 @@ par O du 14. 10. 2009 portant introduction de la loi fédérale sur l’asile et
 5. Ordonnance du 19 octobre 1994 concernant les indemnités versées aux communes pour la
 tenue des registres ecclésiastiques: [RSB 415.11]
 Art. 37
+
 Abrogation d’un acte législatif
 L’ordonnance du 14 décembre 2005 sur l’harmonisation des données avec les systèmes d’informations
 financières (ordonnance sur l’harmonisation des données financières, OHDF; RSB 152.041.2) est
@@ -903,23 +946,20 @@ Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 Le Département fédéral de l'intérieur a pris acte de la présente ordonnance le 8 mai 2008.
-Annexe 1 [Teneur du 26. 10. 2011]
+Annexe 1 [Teneur du 24. 10. 2012]
 aux articles 2, 3, 6, 14 et 34
 Droits d'accès à GERES
 No
 
 Caractères
 
-Autorités habilitées
-1
+Autorités
+habilitées
+1 2 3 4 5 6 7 8 8a 9 10 11 12 13 14 15 16 17 18
 
 1.
 
 Données du droit de la famille
-
-2
-
-3 4 5 6 7 8 9 10 11 12 13 14 15
 
 1.1
 
@@ -930,6 +970,8 @@ domicile principal
 
 Numéro d'assuré au sens de la M M L L L L L L L
 LAVS
+
+L
 
 L
 
@@ -950,6 +992,8 @@ Numéro GCP
 
 M M L L L L L
 
+L
+
 L L
 
 L
@@ -959,7 +1003,9 @@ L
 Date de naissance
 (JJ.MM.AAAA)
 
-M M L L L L L L L L
+M M L L L L L L L
+
+L L
 
 L
 
@@ -973,11 +1019,15 @@ L
 
 L
 
+L
+
 1.1.6
 
 Sexe
 
-M M L L L L L L L L
+M M L L L L L L L
+
+L L
 
 L
 
@@ -985,7 +1035,9 @@ L
 
 Nom officiel
 
-M M L L L L L L L L
+M M L L L L L L L
+
+L L
 
 L
 
@@ -993,6 +1045,10 @@ L
 
 Date de changement du nom de M M
 famille
+
+L
+
+L
 
 L
 
@@ -1017,6 +1073,10 @@ L
 
 L
 
+L
+
+L
+
 1.1.10
 
 Prénom usuel
@@ -1029,11 +1089,15 @@ L
 
 L
 
+L
+
 1.1.11
 
 Prénoms
 
-M M L L L L L L L L
+M M L L L L L L L
+
+L L
 
 L
 
@@ -1054,6 +1118,8 @@ Nom de naissance
 M M L
 
 L L
+
+L
 
 1.1.14
 
@@ -1077,7 +1143,9 @@ L
 
 Langue de correspondance
 
-M M L L L L L L L L
+M M L L L L L L L
+
+L L
 
 L
 
@@ -1093,17 +1161,163 @@ L
 
 L
 
+L
+
+L
+
 1.1.18
 
 Nom de célibataire
 
 M M L
 
+L
+
+L L
+
+L L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
 1.1.19
 
 Nationalité
 
 M M L L L L
+
+L L
+
+L
+
+L
+
+L
+
+L
 
 1.1.20
 
@@ -1112,105 +1326,21 @@ nationalité
 
 M M L L L L
 
+L L
+
+L
+
+L
+
+L
+
+L
+
 1.1.21
-
-L L
-
-L
-
-L
-
-L L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
 
 Date de décès
 
-M M L L L L L L
+M M L L L L L L L
 
 L
 
@@ -1238,6 +1368,10 @@ L
 
 L
 
+L
+
+L
+
 1.1.24
 
 Date de séparation
@@ -1245,6 +1379,10 @@ Date de séparation
 M M L L
 
 L L
+
+L
+
+L
 
 L
 
@@ -1305,11 +1443,21 @@ L
 
 L
 
+L
+
+L
+
 1.1.29
 
 Date de la majorité
 
 M M
+
+L
+
+L
+
+L
 
 L
 
@@ -1322,31 +1470,7 @@ personne établie
 
 Adresse
 
-L
-
-L
-
-L L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-M M L L L L L L L L
-
-L
-
-L
-
-L
-
-L
+M M L L L L L L L
 
 1.2.2
 
@@ -1354,8 +1478,6 @@ Numéro administratif de
 logement
 
 M M L L
-
-L
 
 1.2.3
 
@@ -1367,11 +1489,15 @@ L
 
 L
 
+L
+
 1.2.4
 
 Identificateur de logement
 
 M M L L
+
+L
 
 L
 
@@ -1477,6 +1603,66 @@ annexe
 
 M M L L L
 
+L L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L L
+
+L
+
+L L
+
+L
+
+L
+
+L
+L
+
+L
+
 1.4.6
 
 Lieu de travail
@@ -1498,12 +1684,16 @@ M M L
 
 L
 
+L
+
 1.5.2
 
 Désignation du numéro de
 télécopie (privé/professionnel)
 
 M M L
+
+L
 
 L
 
@@ -1517,6 +1707,8 @@ M M L
 
 L L
 
+L
+
 1.5.4
 
 Adresse de messagerie
@@ -1525,11 +1717,15 @@ M M L
 
 L
 
+L
+
 1.5.5
 
 Numéro de télécopie
 
 M M L
+
+L
 
 L
 
@@ -1551,41 +1747,8 @@ Droit de cité
 
 Numéro de l'Office fédéral des M M L
 réfugiés (uniquement personnes
-étrangères avec autorisations N,
-S et F)
-
-L
-
-L
-
-L L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
+étrangères avec autorisations
+N, S et F)
 
 L
 
@@ -1607,11 +1770,15 @@ L
 
 L
 
+L
+
 1.6.3
 
 Numéro de référence communal M M L
 (uniquement des villes de Berne
 et de Thoune)
+
+L
 
 L
 
@@ -1634,8 +1801,10 @@ L
 
 1.6.5
 
-Date de délivrance du document M M L
-d'identité
+Date de délivrance du
+document d'identité
+
+M M L
 
 L
 
@@ -1645,6 +1814,8 @@ L
 
 Date d'échéance du document
 d'identité
+
+M M L
 
 L
 
@@ -1717,25 +1888,85 @@ Lieux d'origine
 
 1.6.14
 
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
 M M L
 
-L
+L L L L L
 
-L
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-M M L
-
-L L L L L L
+L L
 
 L
 
@@ -1761,7 +1992,18 @@ L L
 Blocage d'adresse (art. 13, al. 3 M M L L L L
 LCPD)
 
+L
+L
+
+L
+
+L
+
+L
+
 L L
+
+L
 
 L
 
@@ -1778,8 +2020,6 @@ L L
 
 L
 
-L
-
 1.6.18
 
 Pays de naissance
@@ -1788,27 +2028,11 @@ M M L
 
 L
 
-L
-
-L
-
-L
-
-L
-
 1.6.19
 
 Lieu de naissance
 
 M M L
-
-L
-
-L
-
-L
-
-L
 
 L
 
@@ -1824,11 +2048,33 @@ L
 
 L
 
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
 1.6.21
 
 Nom officiel de la mère
 
 M M L
+
+L
 
 L
 
@@ -1864,6 +2110,8 @@ L
 
 L
 
+L
+
 1.6.23
 
 Nom officiel du père
@@ -1884,11 +2132,15 @@ L
 
 L
 
+L
+
 1.6.24
 
 Prénoms du père
 
 M M L
+
+L
 
 L
 
@@ -1938,15 +2190,6 @@ Date de validité du
 rattachement à la famille
 
 M M L L L
-
-L
-
-L
-L
-
-L
-
-L
 
 L
 
@@ -2021,14 +2264,40 @@ Déménagement/départ/arrivée
 
 Déménagement
 
-1.7.1.1
+M M
 
-Type d'adresse de
+M M L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+1.7.1.1 Type d'adresse de
 déménagement (adresse
 d'établissement/ adresse de
 séjour)
 
-M M L L L L L L
+M M L L L L L L L
 
 L
 
@@ -2036,11 +2305,82 @@ L
 
 L
 
-1.7.1.2
+L
 
-Date de déménagement
+L
 
-M M L L L L L L
+1.7.1.2 Date de déménagement
+
+M M L L L L L L L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+1.7.2.1 Date de l'annonce de départ
+
+M M L
+
+L L L L L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+1.7.2.2 Date de départ
+
+M M L L L L L L L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+1.7.2.3 Commune de destination
+
+M M L L L L L L L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+1.7.2.4 Section administrative de la
+commune
+
+M M L L L
 
 L
 
@@ -2052,66 +2392,13 @@ L
 
 Départ
 
-1.7.2.1
-
-Date de l'annonce de départ
-
-M M L
-
-L L L L
-
 L
 
-L
-
-L
-
-L
-
-1.7.2.2
-
-Date de départ
-
-M M L L L L L L
-
-L
-
-L
-
-L
-
-L
-
-1.7.2.3
-
-Commune de destination
-
-M M L L L L L L
-
-L
-
-L
-
-L
-
-L
-
-1.7.2.4
-
-Section administrative de la
-commune
+1.7.2.5 Canton de départ
 
 M M L L L
 
-L
-
-1.7.2.5
-
-Canton de départ
-
-M M L L L
-
-L L
+L L L
 
 L
 
@@ -2119,11 +2406,9 @@ L
 
 L
 
-1.7.2.6
+1.7.2.6 Etat de destination
 
-Etat de destination
-
-M M L L L L L L
+M M L L L L L L L
 
 L
 
@@ -2131,9 +2416,7 @@ L
 
 L
 
-1.7.2.7
-
-Lieu de destination à l'étranger
+1.7.2.7 Lieu de destination à l'étranger
 
 M M L L L L L
 
@@ -2141,39 +2424,34 @@ L
 
 L
 
+L
+
 1.7.3
+
+L
+
+L
+
+L
+
+L
+L
 
 Arrivée
 
-1.7.3.1
-
-Date de l'annonce d'arrivée
+1.7.3.1 Date de l'annonce d'arrivée
 
 M M L
 
-L L L L
+L L L L L
 
 L
 
 L
 
-1.7.3.2
+1.7.3.2 Date d'arrivée
 
-Date d'arrivée
-
-M M L L L L L L
-
-L
-
-L
-
-L
-
-1.7.3.3
-
-Commune de provenance
-
-M M L L L L L L
+M M L L L L L L L
 
 L
 
@@ -2181,11 +2459,9 @@ L
 
 L
 
-1.7.3.4
+1.7.3.3 Commune de provenance
 
-Canton d'arrivée
-
-M M L L L L L L
+M M L L L L L L L
 
 L
 
@@ -2193,19 +2469,75 @@ L
 
 L
 
-1.7.3.5
+1.7.3.4 Canton d'arrivée
 
-Etat de provenance
-
-M M L L L L L L
+M M L L L L L L L
 
 L
 
 L
 
-1.7.3.6
+L
 
-Lieu de provenance à l'étranger M M L L L L L
+1.7.3.5 Etat de provenance
+
+M M L L L L L L L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+1.7.3.6 Lieu de provenance à l'étranger M M L L L L L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
 
 L
 
@@ -2221,33 +2553,6 @@ domicile secondaire
 Communes de domicile
 secondaire
 
-M M
-
-M M L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
-L
-
-L
-
-L
-L
-
 2.1.1
 
 Période de validité du domicile
@@ -2256,6 +2561,10 @@ secondaire
 M M L
 
 L L
+
+L
+
+L
 
 L
 
@@ -2273,6 +2582,10 @@ L
 
 L
 
+L
+
+L
+
 2.1.3
 
 Lieu à l'étranger
@@ -2280,6 +2593,8 @@ Lieu à l'étranger
 M M L
 
 L L
+
+L
 
 L
 
@@ -2297,6 +2612,8 @@ L L
 
 L
 
+L
+
 2.1.5
 
 Identificateur de bâtiment
@@ -2305,11 +2622,15 @@ M M L
 
 L
 
+L
+
 2.1.6
 
 Identificateur de logement
 
 M M L
+
+L
 
 L
 
@@ -2354,12 +2675,16 @@ L
 
 L
 
+L
+
 3.1.5
 
 Date de naissance
 (JJ.MM.AAAA)
 
 M M L
+
+L
 
 L
 
@@ -2375,11 +2700,15 @@ L
 
 L
 
+L
+
 3.1.7
 
 Nom officiel
 
 M M L
+
+L
 
 L
 
@@ -2395,6 +2724,8 @@ L
 
 L
 
+L
+
 3.1.9
 
 Prénoms
@@ -2405,11 +2736,15 @@ L
 
 L
 
+L
+
 3.1.10
 
 Adresse
 
 M M L
+
+L
 
 L
 
@@ -2429,6 +2764,14 @@ L
 Lieu à l'étranger
 
 M M L
+
+L
+
+L
+
+L
+L
+L
 
 L
 
@@ -2501,19 +2844,6 @@ M M L
 
 L L
 
-L
-
-L
-
-L L
-
-L
-L
-L
-L
-
-L
-
 3.2.5
 
 Date de naissance
@@ -2521,15 +2851,44 @@ Date de naissance
 
 M M L
 
+3.2.6
+
+Année de naissance (AAAA)
+
+3.2.7
+
+L
+
+L
+
+L
+
+L
+
+L L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
 L L
 
 L
 
 L
 
-3.2.6
-
-Année de naissance (AAAA)
+L
 
 M M L
 
@@ -2539,13 +2898,15 @@ L
 
 L
 
-3.2.7
+L
 
 Nom officiel
 
 M M L
 
 L L
+
+L
 
 L
 
@@ -2567,6 +2928,8 @@ L
 
 L
 
+L
+
 3.2.9
 
 Prénoms
@@ -2581,6 +2944,8 @@ L
 
 L
 
+L
+
 3.2.10
 
 Adresse
@@ -2588,6 +2953,8 @@ Adresse
 M M L
 
 L L
+
+L
 
 L
 
@@ -2616,6 +2983,8 @@ L L
 
 L
 
+L
+
 3.2.13
 
 Pays
@@ -2623,6 +2992,8 @@ Pays
 M M L
 
 L L
+
+L
 
 L
 
@@ -2650,10 +3021,14 @@ partenariat enregistré
 
 L
 
+L
+
 3.3.2
 
 Numéro d'assuré au sens de la M M L L
 LAVS
+
+L
 
 L
 
@@ -2672,6 +3047,8 @@ M M L L
 
 L
 
+L
+
 3.3.5
 
 Date de naissance
@@ -2681,11 +3058,15 @@ M M L L
 
 L
 
+L
+
 3.3.6
 
 Année de naissance (AAAA)
 
 M M L
+
+L
 
 L
 
@@ -2699,6 +3080,60 @@ fédéral de la statistique
 Sexe
 
 M M L L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
 
 L
 
@@ -2722,11 +3157,15 @@ L
 
 L
 
+L
+
 3.3.10
 
 Prénom usuel
 
 M M L L
+
+L
 
 L
 
@@ -2750,11 +3189,15 @@ L
 
 L
 
+L
+
 3.3.12
 
 Adresse
 
 M M L L
+
+L
 
 L
 
@@ -2773,6 +3216,8 @@ M M L L
 
 L
 
+L
+
 3.3.14
 
 Lieu à l'étranger
@@ -2781,15 +3226,11 @@ M M L
 
 L
 
-L
-
 3.3.15
 
 Pays
 
 M M L L
-
-L
 
 L
 
@@ -2813,6 +3254,8 @@ M M L
 
 L
 
+L
+
 3.3.19
 
 Nationalité
@@ -2825,13 +3268,13 @@ L
 
 L
 
+L
+
 3.3.20
 
 Séparation du/de la partenaire
 
 M M L L
-
-L
 
 L
 
@@ -2856,8 +3299,6 @@ L
 
 L
 
-L
-
 3.3.22
 
 Motif de dissolution
@@ -2866,76 +3307,13 @@ M M L
 
 L
 
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-L
-
-L
-L
-
-L
-
-L
-L
-L
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-L
-
-L
-
 3.3.23
 
 Changement d'état civil
 
 M M L L
+
+L
 
 3.3.24
 
@@ -2946,78 +3324,153 @@ M M L L
 
 3.4
 
-Indications sur les organes de
-tutelle
+Indications sur les mesures et
+les organes de protection de
+l'enfant et de l'adulte
 
 3.4.1
 
-Indications tutélaires en
-général
-
-3.4.1.1
-
-Numéro d'assuré au sens de la M M L
-LAVS
-
-3.4.1.2
-
-Numéro d'identification du
-contrôle de l'habitant
-
-M M L
+Indications sur la mesure
 
 L
 
-3.4.1.3
+L
 
-Numéro GCP
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+3.4.1.1 Numéro d'assuré au sens de la M M L
+LAVS de la personne chargée
+de la mesure
+
+L L
+
+3.4.1.2 Numéro d'identification du
+M M L
+contrôle de l'habitant de la
+personne chargée de la mesure
+
+L
+
+3.4.1.3 Numéro GCP de la personne
+chargée de la mesure
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+L
+
+L
+L
+
+L
+
+L
+
+L
+
+L
 
 M M L
 
 L L
 
-3.4.1.4
+L
 
-Type de représentation
-(tuteur/curateur/conseil légal)
+3.4.1.4 Type de mandat
+M M L
+(tuteur/tutrice/curateur/curatrice)
+
+L L
+
+L
+
+3.4.1.5 Période de validité de la mesure M M L
+
+L L
+
+3.4.1.6 Mention de la mesure
 
 M M L
 
 L L
 
-3.4.1.5
+L
 
-Période de validité de la mesure M M L
-tutélaire
-
-L L
-
-3.4.1.6
-
-Mention de la mesure tutélaire
+3.4.1.7 Article du CCS qui régit la
+mesure
 
 M M L
 
 L L
 
-3.4.1.7
+L
 
-Article du CCS de la mesure
-tutélaire
-
-M M L
-
-L L
-
-3.4.2
-
-Indications concernant la
-personne physique sous
-tutelle
-
-3.4.2.1
-
-Date de naissance
+3.4.2.1 Date de naissance
 (JJ.MM.AAAA)
 
 M M L
@@ -3028,21 +3481,11 @@ L
 
 L
 
-3.4.2.2
-
-Année de naissance (AAAA)
-
-M M L
-
-L L
-
 L
 
 L
 
-3.4.2.3
-
-Nom officiel
+3.4.2.2 Année de naissance (AAAA)
 
 M M L
 
@@ -3054,9 +3497,9 @@ L
 
 L
 
-3.4.2.4
+L
 
-Prénom usuel
+3.4.2.3 Nom officiel
 
 M M L
 
@@ -3068,9 +3511,13 @@ L
 
 L
 
-3.4.2.5
+L
 
-Prénoms
+L
+
+L
+
+3.4.2.4 Prénom usuel
 
 M M L
 
@@ -3082,9 +3529,41 @@ L
 
 L
 
-3.4.2.6
+L
 
-Adresse
+L
+
+L
+
+3.4.2
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+Indications sur la personne
+concernée par la mesure
+L
+
+3.4.2.5 Prénoms
 
 M M L
 
@@ -3096,9 +3575,31 @@ L
 
 L
 
-3.4.2.7
+L
 
-Numéro administratif de
+L
+
+L
+
+3.4.2.6 Adresse
+
+M M L
+
+L L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+3.4.2.7 Numéro administratif de
 logement
 
 M M L
@@ -3107,19 +3608,13 @@ L L
 
 L
 
-3.4.2.8
-
-Lieu à l'étranger
+3.4.2.8 Lieu à l'étranger
 
 M M L
 
 L L
 
-L
-
-3.4.2.9
-
-Pays
+3.4.2.9 Pays
 
 M M L
 
@@ -3129,120 +3624,35 @@ L L
 
 M M L
 
+L
+
 3.4.2.11 Identificateur de logement
 
 M M L
 
 L
 
-L
-
-L
-
-L
-
-L
-
-L L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
-L
-
 3.4.3
 
-Indications sur l'autorité
-tutélaire
+L
 
-3.4.3.1
-
-Dénomination de l'autorité
-
-M M L
-
-L L
+L
 
 L
 
 L
 
-3.4.3.2
-
-Langue de correspondance
-
-M M L
-
-L L
+L
 
 L
 
 L
 
-3.4.3.3
+Indications sur l'autorité de
+protection de l'enfant et de
+l'adulte
 
-Date de liquidation
-
-M M L
-
-L L
-
-L
-
-3.4.3.4
-
-Forme juridique
-
-M M L
-
-L L
-
-L
-
-3.4.3.5
-
-Complément d'adresse
-
-M M L
-
-L L
-
-L
-
-L
-
-3.4.3.6
-
-Numéro de maison
-
-M M L
-
-L L
-
-L
-
-L
-
-3.4.3.7
-
-Lieu
+3.4.3.1 Dénomination de l'autorité
 
 M M L
 
@@ -3254,23 +3664,109 @@ L
 
 L
 
-3.4.3.8
-
-Numéro postal d'acheminement M M L
-
-L L
-
 L
 
-L
-
-3.4.3.9
-
-Nom de la rue
+3.4.3.2 Langue de correspondance
 
 M M L
 
 L L
+
+L
+
+L
+
+L
+
+L
+
+3.4.3.3 Date de liquidation
+
+M M L
+
+L L
+
+L
+
+L
+
+L
+
+3.4.3.4 Forme juridique
+
+M M L
+
+L L
+
+L
+
+L
+
+L
+
+3.4.3.5 Complément d'adresse
+
+M M L
+
+L L
+
+L
+
+L
+
+L
+
+L
+
+3.4.3.6 Numéro de maison
+
+M M L
+
+L L
+
+L
+
+L
+
+L
+
+L
+
+3.4.3.7 Lieu
+
+M M L
+
+L L
+
+L
+
+L
+
+L
+
+L
+
+3.4.3.8 Numéro postal d'acheminement M M L
+
+L L
+
+L
+
+L
+
+L
+
+L
+
+3.4.3.9 Nom de la rue
+
+M M L
+
+L L
+
+L
+
+L
 
 L
 
@@ -3283,11 +3779,17 @@ M M L
 
 L L
 
+L
+
 3.4.3.11 Lieu à l'étranger
 
 M M L
 
 L L
+
+L
+
+L
 
 L
 
@@ -3299,6 +3801,10 @@ L L
 
 L
 
+L
+
+L
+
 3.4.3.13 Identificateur de bâtiment
 
 M M L
@@ -3306,6 +3812,96 @@ M M L
 3.4.3.14 Identificateur de logement
 
 M M L
+
+3.5.1.1 Numéro d'assuré au sens de la M M L L
+LAVS de la personne de contact
+
+L
+
+L
+
+3.5.1.2 Numéro d'identification du
+contrôle de l'habitant de la
+personne de contact
+
+L
+
+L
+
+3.5.1.3 Numéro GCP de la personne de M M L L
+contact
+
+L
+
+L
+
+3.5.1.4 Nom officiel
+
+M M L L
+
+L
+
+L
+
+L
+
+L
+
+3.5.1.5 Prénom usuel
+
+M M L L
+
+L
+
+L
+
+L
+
+L
+
+3.5.1.6 Prénoms
+
+M M L L
+
+L
+
+L
+
+L
+
+L
+
+3.5.1.7 Adresse
+
+M M L L
+
+L
+
+L
+
+L
+
+L
+
+3.5.1.8 Lieu à l'étranger
+
+M M L
+
+L
+
+L
+
+L
+
+3.5.1.9 Pays
+
+M M L L
+
+L
+
+L
+
+L
 
 3.5
 
@@ -3318,83 +3914,7 @@ Personne de contact,
 personne physique
 (représentation)
 
-3.5.1.1
-
-Numéro d'assuré au sens de la M M L L
-LAVS de la personne de contact
-
-L
-
-3.5.1.2
-
-Numéro d'identification du
-contrôle de l'habitant de la
-personne de contact
-
-L
-
-3.5.1.3
-
-Numéro GCP de la personne de M M L L
-contact
-
-L
-
-3.5.1.4
-
-Nom officiel
-
-M M L L
-
-L
-
-L
-
-3.5.1.5
-
-Prénom usuel
-
-M M L L
-
-L
-
-L
-
-3.5.1.6
-
-Prénoms
-
-M M L L
-
-L
-
-L
-
-3.5.1.7
-
-Adresse
-
-M M L L
-
-L
-
-L
-
-3.5.1.8
-
-Lieu à l'étranger
-
 M M L
-
-L
-
-3.5.1.9
-
-Pays
-
-M M L L
-
-L
 
 3.5.2
 
@@ -3404,76 +3924,56 @@ collectivités, communautés
 de personnes et raisons
 individuelles (représentation)
 
-3.5.2.1
-
-Numéro GCP
+3.5.2.1 Numéro GCP
 
 M M L L
 
 L
 
-3.5.2.2
-
-Numéro matricule des registres M M L L
+3.5.2.2 Numéro matricule des registres M M L L
 communaux et cantonaux
 
 L
 
-3.5.2.3
-
-Dénomination de l'autorité
+3.5.2.3 Dénomination de l'autorité
 
 M M L L
 
 L
 
-3.5.2.4
-
-Langue de correspondance
+3.5.2.4 Langue de correspondance
 
 M M L
 
 L
 
-3.5.2.5
-
-Forme juridique
+3.5.2.5 Forme juridique
 
 M M L
 
 L
 
-3.5.2.6
-
-Complément d'adresse
+3.5.2.6 Complément d'adresse
 
 M M L L
 
 L
 
-3.5.2.7
-
-Numéro de maison
+3.5.2.7 Numéro de maison
 
 M M L L
 
 L
 
-3.5.2.8
-
-Lieu
+3.5.2.8 Lieu
 
 M M L L
 
 L
 
-3.5.2.9
-
-Numéro postal d'acheminement M M L L
+3.5.2.9 Numéro postal d'acheminement M M L L
 
 L
-
-M M L
 
 3.5.2.10 Nom de la rue
 
@@ -3511,7 +4011,13 @@ adresse postale)
 
 M M L L
 
+L
+
 L L
+
+L
+
+L
 
 L
 
@@ -3537,13 +4043,25 @@ L
 
 L
 
+L
+
+L
+
+L
+
 4.2.2
 
 Case postale
 
 M M L L
 
+L
+
 L L
+
+L
+
+L
 
 L
 
@@ -3557,7 +4075,13 @@ Lieu
 
 M M L L
 
+L
+
 L L
+
+L
+
+L
 
 L
 
@@ -3569,7 +4093,13 @@ L
 
 Numéro postal d'acheminement M M L L
 
+L
+
 L L
+
+L
+
+L
 
 L
 
@@ -3585,6 +4115,12 @@ Adresse postale
 
 Période de validité de l'adresse M M L L L
 postale
+
+L
+
+L
+
+L
 
 L
 
@@ -3612,6 +4148,12 @@ L
 
 L
 
+L
+
+L
+
+L
+
 4.3.3
 
 Numéro de maison
@@ -3620,7 +4162,13 @@ M M L L L
 
 L
 
+L
+
 L L
+
+L
+
+L
 
 L
 
@@ -3638,7 +4186,13 @@ M M L L L
 
 L
 
+L
+
 L L
+
+L
+
+L
 
 L
 
@@ -3654,7 +4208,13 @@ Numéro postal d'acheminement M M L L L
 
 L
 
+L
+
 L L
+
+L
+
+L
 
 L
 
@@ -3667,6 +4227,12 @@ L
 Nom de la rue
 
 M M L L L
+
+L
+
+L
+
+L
 
 L
 
@@ -3691,11 +4257,19 @@ L
 
 L
 
+L
+
 4.3.8
 
 Lieu à l'étranger
 
 M M L
+
+L
+
+L
+
+L
 
 L
 
@@ -3719,11 +4293,25 @@ L
 
 L
 
+L
+
+L
+
+L
+
+L
+
 4.3.10
 
 Identificateur de bâtiment
 
 M M L
+
+L
+
+L
+
+L
 
 L
 
@@ -3816,12 +4404,6 @@ M M
 
 L
 
-L
-
-L
-
-L
-
 5.2.4
 
 Cercle électoral pour droit de
@@ -3864,6 +4446,8 @@ pas renouvelé
 
 L
 
+L
+
 Légende:
 M: habilitation à lire et à écrire
 L: habilitation limitée à la lecture
@@ -3876,6 +4460,9 @@ Autorités:
 6. communes bourgeoises et corporations bourgeoises au sens de l'article 14, lettre c
 7. Office de la population et des migrations [Teneur du 30. 6. 2010]
 8. Office de la sécurité civile, du sport et des affaires militaires (OSSM) [Introduit le 1. 7. 2009]
+8a. Unité administrative de l'Office de la sécurité civile, du sport et des affaires militaires compétente
+pour la taxe d'exemption de l'obligation de servir [Introduit le 24. 10. 2012]
+
 9. Section des élections et votations de la Chancellerie d'Etat et ses mandataires [Introduit le 30. 6.
 2010]
 
@@ -3885,6 +4472,11 @@ Autorités:
 13. Office des assurances sociales [Introduit et teneur du 26. 10. 2011]
 14. Service de coordination chargé du casier judiciaire et des profils d'ADN [Introduit le 26. 10. 2011]
 15. Centrale d'appels sanitaires urgents [Introduit le 26. 10. 2011]
+16. Office du médecin cantonal [Introduit le 24. 10. 2012]
+17. Autorité de protection de l'enfant et de l'adulte [Introduit le 24. 10. 2012]
+18. Office de l'enseignement secondaire du 2e degré et de la formation professionnelle [Introduit le
+24. 10. 2012]
+
 Annexe 2
 aux articles 2, 3 et 34
 Profils GCP
@@ -3947,8 +4539,6 @@ L
 L
 
 M
-
-9
 
 1.1.3
 
@@ -4127,6 +4717,8 @@ L
 
 M
 
+9
+
 1.2.8
 
 Initiale du prénom
@@ -4287,13 +4879,9 @@ L
 
 L
 
+L
+
 M
-
-L
-
-L
-
-L
 
 1.2.19
 
@@ -4318,6 +4906,10 @@ L
 L
 
 M
+
+L
+
+L
 
 [Teneur du Registre central des
 1. 7. 2009] étrangers de la
@@ -4499,9 +5091,44 @@ L
 
 L
 
+M
+
+1.3.11
+
+Numéro
+
+L
+
+L
+
+L
+
 L
 
 M
+
+Statut de l'inscription L
+
+L
+
+L
+
+L
+
+M
+
+L
+
+[Introduit le d'identification
+24. 10.
+d'entreprise (IDE)
+2012]
+
+1.3.12
+
+[Introduit le au registre IDE
+24. 10.
+2012]
 
 1.4
 
@@ -4626,8 +5253,6 @@ M
 
 Date de liquidation
 
-1.4.9
-
 L
 
 L
@@ -4639,6 +5264,8 @@ L
 L
 
 M
+
+1.4.9
 
 Numéro
 L
@@ -4687,9 +5314,62 @@ L
 
 L
 
+M
+
+1.4.12
+
+Numéro
+
+L
+
+L
+
 L
 
 M
+
+[Introduit le d'identification
+24. 10.
+d'entreprise (IDE)
+2012]
+
+L
+
+L
+
+L
+
+1.4.13
+
+Statut de l'inscription L
+
+L
+
+L
+
+L
+
+M
+
+L
+
+L
+
+L
+
+M
+
+L
+
+L
+
+L
+
+M
+
+[Introduit le au registre IDE
+24. 10.
+2012]
 
 2.
 
@@ -4713,29 +5393,12 @@ d'adresse, nom de la
 rue, numéro de
 maison, numéro
 postal
-d'acheminement, lieu)
-
-L
-
-L
-
-L
-
-L
-
-M
+d'acheminement,
+lieu)
 
 2.1.2
 
 Numéro administratif
-
-L
-
-L
-
-L
-
-M
 
 L
 
@@ -4926,6 +5589,8 @@ L
 
 L
 
+M
+
 L
 
 M
@@ -5017,8 +5682,6 @@ L
 M
 
 L
-
-M
 
 [Teneur du de logement
 1. 7. 2009]
@@ -5181,8 +5844,6 @@ L
 
 L
 
-M
-
 2.4.6
 
 Lieu
@@ -5227,6 +5888,8 @@ L
 L
 
 L
+
+M
 
 L
 
@@ -5419,8 +6082,6 @@ de collectivités et
 de communautés de
 personnes
 
-M
-
 2.6.1
 
 Adresse électronique L
@@ -5462,6 +6123,8 @@ L
 
 M
 
+M
+
 3.
 
 Données
@@ -5487,14 +6150,6 @@ L
 
 L
 
-L
-
-L
-
-M
-
-L
-
 3.1.2
 
 Numéro de compte
@@ -5504,25 +6159,33 @@ L
 
 L
 
-L
-
-L
-
-M
-
-L
-
 3.1.3
 
 International Bank
 
 L
 
+M
+
+L
+
 L
 
 L
 
 M
+
+L
+
+L
+
+L
+
+M
+
+L
+
+L
 
 L
 
@@ -5659,115 +6322,142 @@ L
 
 M
 
-4.2
-
-Relation de tutelle
-de personnes
-physiques
-
+4.2 [Teneur Tutelle ou curatelle
+du 24. 10.
+exercée par une
+2012]
+personne physique
 4.2.1
 
 Numéro GCP du
-tuteur/de la tutrice (y
-compris les
-caractères 1.1.2,
+
+L
+
+L
+
+M
+
+L
+
+L
+
+M
+
+L
+
+L
+
+M
+
+L
+
+L
+
+M
+
+L
+
+L
+
+M
+
+L
+
+L
+
+M
+
+[Teneur du tuteur/de la tutrice/du
+24. 10.
+curateur/de la
+2012]
+curatrice (y compris
+
+les caractères 1.1.2,
 1.2.3, 1.2.7, 1.2.15,
 1.2.17, 1.3.1, 1.4.1,
 2.1.1–2.1.3, 2.2.2–
 2.2.6)
-
-L
-
-L
-
-M
-
 4.2.2
 
 Numéro GCP de la
-personne sous tutelle
-(y compris les
+
+[Teneur du personne sous tutelle
+24. 10.
+ou sous curatelle de
+2012]
+portée générale (y
+
+compris les
 caractères 1.1.2,
 1.2.3, 1.2.4, 1.2.7,
 1.2.15, 1.2.17, 2.1.1–
 2.1.4)
-
-L
-
-L
-
-M
-
 4.2.3
 
 Période de validité de
-la relation de tutelle
-(point de vue
-personne physique)
 
-L
+[Teneur du la relation de tutelle
+24. 10.
+ou de curatelle (point
+2012]
+de vue de la
 
-L
-
-M
-
-4.3
-
-Relation de tutelle
-d'autorités
-
+personne mandatée)
+4.3 [Teneur Tutelle ou curatelle
+du 24. 10.
+exercée par une
+2012]
+personne agissant
+pour une autorité ou
+à titre professionnel
 4.3.1
 
 Numéro GCP du
-tuteur/ de la tutrice (y
-compris les
-caractères 1.1.2,
+
+[Teneur du tuteur/de la tutrice/du
+24. 10.
+curateur/de la
+2012]
+curatrice (y compris
+
+les caractères 1.1.2,
 1.2.3, 1.2.7, 1.2.15,
 1.2.17, 1.3.1, 1.4.1,
-2.2.1, 2.2.2–2.2.8)
-
-L
-
-L
-
-M
-
+2.1.1, 2.2.2– 2.2.8)
 4.3.2
 
 Numéro GCP de la
-personne sous tutelle
-(y compris les
+
+[Teneur du personne sous tutelle
+24. 10.
+ou sous curatelle de
+2012]
+portée générale (y
+
+compris les
 caractères 1.1.2,
 1.2.3, 1.2.7, 1.2.15,
-1.2.17, 2.1.1–2.1.3)
-
-L
-
-L
-
-M
-
+1.2.17, 2.1.1– 2.1.3)
 4.3.3
 
 Période de validité de
-la relation de tutelle
-(point de vue autorité)
 
-L
+[Teneur du la relation de tutelle
+24. 10.
+ou de curatelle (point
+2012]
+de vue de la
 
-L
-
-M
-
+personne mandatée)
 Légende:
 M: habilitation à lire et à écrire
 L: habilitation limitée à la lecture
-
 Profils:
+No
 
 Nom du profil
 
-No
 0
 
 Profil de base
@@ -5792,7 +6482,9 @@ Consultation étendue
 
 5
 
-Consultation étendue avec les relations tutélaires
+Consultation étendue avec les indications
+concernant la tutelle et la curatelle de portée
+générale [Teneur du 24. 10. 2012]
 
 6
 
@@ -5808,7 +6500,8 @@ Modification des données standard
 
 9
 
-Modification des données tutélaires
+Modification des données de tutelle et de curatelle
+de portée générale [Teneur du 24. 10. 2012]
 
 Annexe 3
 aux articles 2 et 34
@@ -6106,28 +6799,48 @@ Section Soutien à
 [Introduit le
 1. 7. 2009]
 
-6.2
+6.2 [Teneur
+du 24. 10.
+2012]
 
 Office
 d'informatique et
 d'organisation
 (OIO)
 
-L
-
 6.2.1
 
-Section
-Applications et
-gestion des
-données
+...
 
 L
+
+L
+
+M
+
+L
+
+L
+
+L
+
+L
+
+M
+
+M
+
+M
+
+[Abrogé le
+24. 10. 2012]
 
 6.2.2
 
-Section Pilotage IT L
-FIN
+...
+
+[Abrogé le
+24. 10. 2012]
 
 6.2.3
 
@@ -6201,25 +6914,6 @@ L
 
 Administration des L
 domaines (AD) *
-
-L
-
-L
-
-M
-
-L
-
-L
-
-M
-
-M
-
-M
-
-L
-L
 
 L
 
@@ -6485,3 +7179,5 @@ ROB 11–120; en vigueur dès le 1. 1. 2012
 26.10.2011 O
 ROB 11–129; O sur l'adaptation d'ordonnances à la réforme structurelle de la prévoyance professionnelle;
 en vigueur dès le 1. 1. 2012
+24.10.2012 O
+ROB 12–96; en vigueur dès le 1. 1. 2013
