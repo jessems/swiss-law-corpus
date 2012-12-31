@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.11"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/3797/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.11/versions/4089/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15377"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Rechtsschutz in Verwaltungssachen
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 15.11.1970 (Stand 01.01.2011)
+Vom 15.11.1970 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -574,7 +574,7 @@ beschliesst:
 
 <sup>1</sup> Hebt die Verwaltungsgerichtsbehörde den Entscheid oder die Verfügung auf, so entscheidet sie selber in der Sache. Ausnahmsweise kann sie die Angelegenheit zur neuen Entscheidung an die Vorinstanz zurückweisen.
 
-<sup>2</sup> Der angefochtene Entscheid oder die Verfügung darf nicht zum Nachteil des Beschwerdeführers abgeändert werden. Vorbehalten bleibt die Steuergesetzgebung.
+<sup>2</sup> Der angefochtene Entscheid oder die Verfügung darf nicht zum Nachteil des Beschwerdeführers abgeändert werden. Vorbehalten bleibt die Steuergesetzgebung sowie die Bestimmungen zum Kindes- und Erwachsenenschutz im Einführungsgesetz zum Schweizerischen Zivilgesetzbuch[^5].\*
 
 ## 4.6. Revision
 
@@ -630,7 +630,7 @@ beschliesst:
 
 ###### § 77 3. Verteilungsgrundsätze\*
 
-<sup>1</sup> Die Prozesskosten werden in sinngemässer Anwendung der Artikel 106-109 der Schweizerischen Zivilprozessordnung auferlegt. Den am verwaltungsgerichtlichen Beschwerdeverfahren beteiligten Behörden werden in der Regel keine Verfahrenskosten auferlegt und keine Parteientschädigungen zugesprochen oder auferlegt.\*
+<sup>1</sup> Die Prozesskosten werden in sinngemässer Anwendung der Artikel 106-109 der Schweizerischen Zivilprozessordnung auferlegt. Den am verwaltungsgerichtlichen Beschwerdeverfahren beteiligten Behörden werden in der Regel keine Verfahrenskosten auferlegt und keine Parteientschädigungen zugesprochen.\*
 
 ###### § 78\* 4. Gebührentarif
 
@@ -650,7 +650,7 @@ beschliesst:
 
 ###### § 80\* Verordnung des Kantonsrates
 
-<sup>1</sup> Der Kantonsrat regelt das Verfahren vor dem Versicherungsgericht in einer Verordnung[^5].
+<sup>1</sup> Der Kantonsrat regelt das Verfahren vor dem Versicherungsgericht in einer Verordnung[^6].
 
 ###### § 81\* …
 
@@ -856,6 +856,8 @@ GS 85, 244
 | 10.03.2010 | 01.01.2011 | § 78 | totalrevidiert | - |
 | 10.03.2010 | 01.01.2011 | § 78<sup>bis</sup> | eingefügt | - |
 | 10.03.2010 | 01.01.2011 | § 79 | totalrevidiert | - |
+| 25.01.2012 | 01.01.2013 | § 72 Abs. 2 | geändert | GS 2012, 8 |
+| 29.08.2012 | 01.01.2013 | § 77 Abs. 1 | geändert | GS 2012, 52 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -936,6 +938,7 @@ GS 85, 244
 | § 68 Abs. 3 | 05.12.2007 | 01.04.2008 | geändert | - |
 | § 69 Abs. 1<sup>bis</sup> | 05.12.2007 | 01.04.2008 | eingefügt | - |
 | § 71 Abs. 1 | 12.06.1994 | 01.08.1994 | geändert | - |
+| § 72 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 73 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 75 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | Titel 4.7. | 12.06.1994 | 01.08.1994 | geändert | - |
@@ -945,6 +948,7 @@ GS 85, 244
 | § 77 | 10.03.2010 | 01.01.2011 | Sachüberschrift geändert | - |
 | § 77 Abs. 1 | 05.12.2007 | 01.04.2008 | geändert | - |
 | § 77 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 77 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | GS 2012, 52 |
 | § 78 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
 | § 78<sup>bis</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | § 79 | 10.03.2010 | 01.01.2011 | totalrevidiert | - |
@@ -962,4 +966,5 @@ GS 85, 244
 [^2]: Fassung vom 2.12.1984; GS 89, 584.
 [^3]: Nach den Art. 17 Absatz 2 und 125 OG dürfen im Verfahren über Versicherungsleistungen und Versicherungsbeiträge nur die Parteien den Verhandlungen beiwohnen. Diese Regelung hat auch für das entsprechende kantonale Verfahren Geltung; Genehmigung des BR unter diesem Vorbehalt am 12. März 1971.
 [^4]: Nach Art. 97 Absatz 1 AHVG erwachsen die Verfügungen der Ausgleichskasse und die Entscheide der kantonalen Rekursinstanzen in Rechtskraft, sofern gegen diese keine Beschwerde erhoben oder eine solche abgewiesen worden ist. § 70 VRG ist daher in diesen Beschwerdesachen nicht anwendbar. Das gleiche gilt nach Art. 30 Absatz 4 KUVG für Streitigkeiten auf dem Gebiet der Krankenversicherung. Genehmigung des BR unter diesem Vorbehalt am 12. März 1971.
-[^5]: BGS 125.922.
+[^5]: BGS 211.1.
+[^6]: BGS 125.922.
