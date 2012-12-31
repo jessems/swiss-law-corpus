@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/173258/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/173259/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31223"
 format: "pdf"
 ---
@@ -61,9 +61,9 @@ Chapitre II Organisation administrative
 Art. 5 (5) Missions
 Missions générales
 
-1 Le Conseil d’Etat confie au département chargé de l’économie la mise en œuvre de l'ensemble des actions destinées à faire connaître et promouvoir l'économie genevoise à l'intérieur
-et à l'extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l'image de Genève sur le plan économique et touristique, pour ce
-dernier point, en concertation avec la Fondation pour le tourisme. Il tient compte des impératifs liés au développement durable.
+1 Le Conseil d’Etat confie au département chargé de l’économie la mise en œuvre de l’ensemble des actions destinées à faire connaître et promouvoir l’économie genevoise à l’intérieur
+et à l’extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l’image de Genève sur le plan économique et touristique, pour ce
+dernier point, en concertation avec la fondation Genève Tourisme & Congrès. Il tient compte des impératifs liés au développement durable.(9)
 2 Ces missions générales sont notamment :
 de favoriser la création de nouvelles entreprises dans le canton;
 de faciliter le développement des entreprises qui y sont installées;
@@ -104,8 +104,8 @@ santé(7) ou du suppléant qu’il désigne. 5 membres peuvent en tout temps ré
 Art. 7 Information
 1 Chaque année, le Conseil d’Etat fournit un rapport au Grand Conseil portant notamment sur les objets suivants :
 a) l’évolution globale de l’économie du canton;
-b) les résultats de la promotion économique en général et en particulier sur l’emploi;
 
+b) les résultats de la promotion économique en général et en particulier sur l’emploi;
 c) la mise en œuvre de la loi et des mesures qu'elle prévoit. (5)
 2 Ce rapport contient en annexe les rapports d’activité de chaque organisme d’aide aux entreprises subventionné par l’Etat.
 3 Une fois par législature, le Conseil d’Etat confie à l’Université une évaluation générale de la politique de promotion économique. Le mandat de cette évaluation est élaboré en
@@ -178,10 +178,12 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 02.07.2010
+29.06.2012
 
 11.11.2008
 18.05.2010
 31.08.2010
+01.01.2013
 
 Modifications :
 1. n.t. : 9
@@ -194,3 +196,4 @@ a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 6. n.t. : rectification selon 7C/1, B 2 05 (6/4)
 7. n.t. : rectification selon 7C/1, B 2 05 (6/5)
 8. n.t. : 6/2 phr.1; a. : 6/3 (d. : 6/4-5 >> 6/3-4)
+9. n.t. : 5/1
