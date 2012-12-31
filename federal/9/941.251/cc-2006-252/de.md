@@ -4,25 +4,20 @@ sr: "941.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/252"
 title: "Verordnung des EJPD vom 19. März 2006 über Messmittel für elektrische Energie und Leistung"
 lang: "de"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/252/20061030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-252-20061030-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/252/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-252-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.251
 Verordnung des EJPD
-über Messgeräte für elektrische Energie und Leistung
-vom 19. März 2006 (Stand am 2. Mai 2006)
+über Messmittel für elektrische Energie und Leistung1
+vom 19. März 2006 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Justiz- und Polizeidepartement,
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771
-über das Messwesen
-und die Artikel 5 Absatz 2, 7 Absatz 1, 11 Absatz 2, 16 Absatz 2, 17 Absatz 2,
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
+gestützt auf die Artikel 5 Absatz 2, 11 Absatz 2, 16 Absatz 2, 17 Absatz 2,
 24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20062
-(Messmittelverordnung)
-sowie in Ausführung des Abkommens vom 21. Juni 19993 zwischen
-der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft
-über die gegenseitige Anerkennung von Konformitätsbewertungen,
+(Messmittelverordnung),3
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -37,11 +32,11 @@ die Anforderungen an Elektrizitätszähler und elektrische Messwandler;
 
 b.
 
-die Verfahren für das Inverkehrbringen dieser Messgeräte;
+die Verfahren für das Inverkehrbringen dieser Messmittel4;
 
 c.
 
-die Verfahren zur Erhaltung der Messbeständigkeit dieser Messgeräte.
+die Verfahren zur Erhaltung der Messbeständigkeit dieser Messmittel.
 
 Art. 2
 
@@ -67,25 +62,30 @@ Elektrizitätszählern im Wechselspannungsnetz vorgeschaltet werden.
 
 AS 2006 1613
 1
-SR 941.20
+Fassung gemäss Ziff. I 15 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 2
 SR 941.210
 3
-SR 0.946.526.81
+Fassung gemäss Ziff. I 15 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+4
+Ausdruck gemäss Ziff. I 15 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183). Die Änd. wurde im
+ganzen Text berücksichtigt.
 
 1
 
 941.251
 Art. 3
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Begriffe
 
 In dieser Verordnung bedeuten:
 a.
 
-Elektrizitätszähler: Messgerät zur kontinuierlichen Messung der bezogenen
+Elektrizitätszähler: Messmittel zur kontinuierlichen Messung der bezogenen
 oder der gelieferten elektrischen Energie durch Integration der elektrischen
 Leistung über die Zeit, das zumindest einen Messumformer mit Multiplikationsteil (elektromechanisch oder elektronisch) und eine Anzeigeeinheit
 umfasst;
@@ -106,7 +106,7 @@ im elektrischen Wechselstromnetz bestimmt wird;
 
 e.
 
-Messwandler: Messgerät im Wechselstromnetz zur Reduzierung von hohen
+Messwandler: Messmittel im Wechselstromnetz zur Reduzierung von hohen
 Spannungs- und Stromgrössen in Messgrössen, die vom Elektrizitätszähler
 direkt gemessen werden können;
 
@@ -152,7 +152,7 @@ c.
 
 Konformitätserklärung auf der Grundlage einer umfassenden Qualitätssicherung ergänzt durch eine Entwurfsprüfung (Modul H1).
 
-Messgeräte für elektrische Energie und Leistung
+Messmittel für elektrische Energie und Leistung
 
 Art. 6
 
@@ -214,7 +214,7 @@ Messwandler müssen die grundlegenden Anforderungen nach Anhang 1 der Messmittel
 941.251
 Art. 12
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Verfahren für das Inverkehrbringen
 
@@ -226,7 +226,8 @@ Verfahren zur Erhaltung der Messbeständigkeit
 
 1 Für induktive und kapazitive Messwandler ist die Gültigkeitsdauer der Eichung
 
-zeitlich unbegrenzt. Für andere Messwandlertypen kann das Bundesamt für Metrologie (Bundesamt) im Einzelfall bei der Zulassung eine Nacheichfrist festlegen.
+zeitlich unbegrenzt. Für andere Messwandlertypen kann das Eidgenössische Institut
+für Metrologie (METAS)5 im Einzelfall bei der Zulassung eine Nacheichfrist festlegen.
 2 Eine Nacheichung durch eine ermächtigte Eichstelle ist nach jedem Eingriff am
 
 Aktivteil erforderlich.
@@ -234,19 +235,19 @@ Aktivteil erforderlich.
 5. Abschnitt: Pflichten der Verwenderin
 Art. 14
 
-Einbau, Inbetriebnahme und Unterhalt der Messgeräte
+Einbau, Inbetriebnahme und Unterhalt der Messmittele
 
 Zusätzlich zur Verantwortung nach Artikel 21 Absatz 1 der Messmittelverordnung
 trägt die Verwenderin auch die Verantwortung dafür, dass:
 a.
 
 die Anweisungen der Herstellerin zum Einbau und zur Inbetriebnahme des
-Messgeräts befolgt werden und die mit dem Einbau betrauten Personen die
+Messmittels befolgt werden und die mit dem Einbau betrauten Personen die
 erforderliche Fachkompetenz besitzen;
 
 b.
 
-die Messgeräte in Stand gehalten werden und die der Abnützung und Alterung
+die Messmittel in Stand gehalten werden und die der Abnützung und Alterung
 unterworfenen Teile periodisch revidiert werden.
 
 Art. 15
@@ -256,7 +257,7 @@ Messketten
 1 Messketten aus Zählern und Wandlern sind so zu schalten, dass die zum Betrieb der
 
 Messeinrichtung notwendige Energie nicht gemessen wird.
-2 Müssen Messgeräte in Abweichung von Absatz 1 geschaltet werden, so darf der
+2 Müssen Messmittel in Abweichung von Absatz 1 geschaltet werden, so darf der
 
 Eigenverbrauch der Messeinrichtung allein zu keiner Verbrauchsanzeige führen.
 3 In Messketten dürfen Verbindungsleitungen und Wandlerbelastungen insgesamt
@@ -264,23 +265,30 @@ Eigenverbrauch der Messeinrichtung allein zu keiner Verbrauchsanzeige führen.
 einen zusätzlichen Fehler von höchstens 20 Prozent der Fehlergrenze des Zählers
 bewirken.
 Art. 16
-1 Beim
 
 Messwertübertragung, Fernablesung
+
+1 Beim
 
 Einsatz von Fernablesungseinrichtungen mit Messwertübertragung über
 Modem und Übermittlungsnetze in eine zugehörige Datenbank muss die Verwenderin
 die Zählwerkstände von Sendezähler und Empfänger in periodischen Intervallen
 überprüfen. Als Richtwert gelten Intervalle von einem bis fünf Jahren, abhängig vom
-übertragenen Energiewert. Bei der Fernablesung von Haushaltszählern kann die
-Überprüfung an einer Stichprobe von Zählern desselben Typs durchgeführt werden.
+
+5
 
 4
 
-Messgeräte für elektrische Energie und Leistung
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Die Anpassung wurde im ganzen Text vorgenommen.
+
+Messmittel für elektrische Energie und Leistung
 
 941.251
 
+übertragenen Energiewert. Bei der Fernablesung von Haushaltszählern kann die
+Überprüfung an einer Stichprobe von Zählern desselben Typs durchgeführt werden.
 2 Im Fall von Übertragungsdifferenzen ist die Angabe des Sendezählers als richtig
 
 anzusehen.
@@ -290,8 +298,8 @@ Kontrollregister
 
 1 Die Verwenderin führt ein Kontrollregister über die in ihrem Versorgungsbereich
 
-verwendeten Messgeräte.
-2 Aus dem Register muss für jedes Messgerät ersichtlich sein:
+verwendeten Messmittel.
+2 Aus dem Register muss für jedes Messmittel ersichtlich sein:
 
 a.
 
@@ -308,7 +316,7 @@ angewendet wurde;
 
 d.
 
-wo sich das Messgerät im Einsatz befindet.
+wo sich das Messmittel im Einsatz befindet.
 
 3 Die betroffenen Energiebezügerinnen und Energiebezüger und die mit der Durch-
 
@@ -318,10 +326,7 @@ führung dieser Verordnung betrauten Organe können in das Register jederzeit Ei
 Register ist nach Ablauf der Gültigkeit der Eichung noch während fünf
 Kalenderjahren aufzubewahren.
 
-5 Das
-
-Bundesamt entscheidet im Streitfall, ob ein Register den Anforderungen
-genügt.
+5 Das METAS entscheidet im Streitfall, ob ein Register den Anforderungen genügt.
 
 6. Abschnitt: Fehlergrenzen bei Kontrollen
 Art. 18
@@ -346,14 +351,14 @@ festgelegten Fehlergrenzen.
 
 941.251
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 7. Abschnitt: Schlussbestimmungen
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 4. August 19864 über Messapparate für elektrische Energie und
+Die Verordnung vom 4. August 19866 über Messapparate für elektrische Energie und
 Leistung wird aufgehoben.
 Art. 20
 
@@ -378,13 +383,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
 
-4
+6
 
 6
 
 [AS 1986 1496, 1997 2761 Ziff. II Bst. f]
 
-Messgeräte für elektrische Energie und Leistung
+Messmittel für elektrische Energie und Leistung
 
 941.251
 Anhang 1
@@ -445,17 +450,11 @@ Genauigkeitsklassen
 Die Herstellerin muss die Genauigkeitsklasse der Zähler angeben. Die Klassen sind wie folgt festgelegt:
 A
 
+2
+
 B
 
 C
-
-7
-
-941.251
-
-2
-
-Handel
 
 Nennbetriebsbedingungen
 Die Herstellerin muss insbesondere die folgenden Nennbetriebsbedingungen
@@ -463,6 +462,12 @@ für den Zähler angeben:
 Anzugeben sind die für den Zähler geltenden Werte von fn, Un, In, Ist, Imin, Itr
 und Imax. In Bezug auf die für den Strom angegebenen Werte muss der Zähler
 die in Tabelle 1 genannten Bedingungen erfüllen.
+7
+
+941.251
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Tabelle 1
 Klasse A
 
@@ -472,49 +477,49 @@ Klasse C
 
 Direkt angeschlossene Zähler
 Ist
-≤ 0,05 · Itr
+ 0,05 · Itr
 Imin
-≤ 0,5 · Itr
+ 0,5 · Itr
 Imax
-≥ 50 · Itr
+ 50 · Itr
 
-≤ 0,04 · Itr
-≤ 0,5 · Itr
-≥ 50 · Itr
+ 0,04 · Itr
+ 0,5 · Itr
+ 50 · Itr
 
-≤ 0,04 · Itr
-≤ 0,3 · Itr
-≥ 50 · Itr
+ 0,04 · Itr
+ 0,3 · Itr
+ 50 · Itr
 
 Als Wandler arbeitende Zähler
 Ist
-≤ 0,06 · Itr
+ 0,06 · Itr
 Imin
-≤ 0,4 · Itr
+ 0,4 · Itr
 In
 = 20 · Itr
 Imax
-≥ 1,2 · In
+ 1,2 · In
 
-≤ 0,04 · Itr
-≤ 0,2 · Itr*
+ 0,04 · Itr
+ 0,2 · Itr*
 = 20 · Itr
-≥ 1,2 · In
+ 1,2 · In
 
-≤ 0,02 · Itr
-≤ 0,2 · Itr
+ 0,02 · Itr
+ 0,2 · Itr
 = 20 · Itr
-≥ 1,2 · In
+ 1,2 · In
 
-* Für elektromechanische Zähler der Klasse B: Imin ≤ 0,4 · Itr.
+* Für elektromechanische Zähler der Klasse B: Imin  0,4 · Itr.
 
 Ferner ist für Spannung, Frequenz und Leistungsfaktor jeweils der Bereich
 anzugeben, in dem der Zähler Anforderungen an die Fehlergrenzen nach
 Tabelle 2 erfüllt. Diese Bereiche müssen die typischen Merkmale des von den
 öffentlichen Stromversorgern gelieferten Stroms berücksichtigen.
 Die Spannungs- und Frequenzbereiche müssen mindestens folgende Bedingungen erfüllen:
-0,9 · Un ≤ U ≤ 1,1 · Un;
-0,98 · fn ≤ f ≤ 1,02 · fn.
+0,9 · Un  U  1,1 · Un;
+0,98 · fn  f  1,02 · fn.
 Der Leistungsfaktor liegt innerhalb eines Bereiches von cosφ = 0,5 induktiv
 bis cosφ = 0,8 kapazitiv.
 3
@@ -529,19 +534,20 @@ Einflussgrössen relativ konstant auf ihren Referenzwerten gehalten werden.
 Die Messabweichung, die die Fehlergrenze nach Tabelle 2 nicht überschreiten darf, wird wie folgt berechnet:
 Messabweichung =
 
-8
-
-a 2 + b 2 + c 2 + .....
-
-941.251
-
-Messgeräte für elektrische Energie und Leistung
-
 3.2
+
+a 2  b 2  c 2  .....
 
 Wird der Zähler unter wechselndem Laststrom betrieben, dürfen die prozentualen Abweichungen die Grenzwerte nach Tabelle 2 nicht überschreiten.
 Fehlergrenzen in Prozent unter Nennbetriebsbedingungen und bei definiertem
 Laststrom und definierter Betriebstemperatur
+
+8
+
+941.251
+
+Messmittel für elektrische Energie und Leistung
+
 Tabelle 2
 Betriebstemperaturen
 
@@ -599,7 +605,7 @@ Itr ≤ I < Imax*
 5
 3 1,3 7
 4 1,7 9 4,5 2
-* Ausnahme: Für elektromechanische Mehrphasenzähler ist der Bereich der Stromstärke bei einphasiger Last auf 5 · Itr ≤ I ≤ Imax begrenzt.
+* Ausnahme: Für elektromechanische Mehrphasenzähler ist der Bereich der Stromstärke bei einphasiger Last auf 5 · Itr  I  Imax begrenzt.
 
 Wird ein Zähler in unterschiedlichen Temperaturbereichen eingesetzt, gelten
 die jeweiligen Werte für die Fehlergrenze.
@@ -615,20 +621,22 @@ Der Zähler muss den elektromagnetischen Umgebungsbedingungen E2 und
 den zusätzlichen Anforderungen nach den Ziffern 4.2 und 4.3 entsprechen.
 Lang einwirkende Störgrössen sowie transiente Störgrössen, die eine zeitweilige Beeinträchtigung oder einen zeitweiligen Ausfall der Funktion oder
 der Leistungsfähigkeit bewirken können, dürfen die Genauigkeit des Zählers
-nicht über die Grenzwerte nach Tabelle 3 hinaus beeinflussen. Nach der Störung müssen Funktion und Leistungsfähigkeit des Zählers wiederhergestellt
-werden und die Genauigkeit darf nicht über die Grenzwerte hinaus beeinträchtigt werden.
+nicht über die Grenzwerte nach Tabelle 3 hinaus beeinflussen. Nach der
+Störung müssen Funktion und Leistungsfähigkeit des Zählers wiederhergestellt werden und die Genauigkeit darf nicht über die Grenzwerte hinaus beeinträchtigt werden.
 Besteht ein vorhersehbares hohes Blitzschlagrisiko oder erfolgt die Versorgung vornehmlich über Freileitungsnetze, so ist der Zähler in Bezug auf
 seine messtechnischen Merkmale zu schützen.
+
+4.2
+
+Auswirkung lang einwirkender Störgrössen
+Grenzwerte für lang einwirkende Störgrössen
 
 9
 
 941.251
-4.2
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Auswirkung lang einwirkender Störgrössen
-Grenzwerte für lang einwirkende Störgrössen
 Tabelle 3
 Störgrösse
 
@@ -710,7 +718,7 @@ sein;
 – muss eine Wiederherstellung aller vor dem Einwirken der Störgrösse
 vorhandenen Messdaten möglich sein;
 – darf die Änderung der gemessenen Energie den Grenzwert nicht überschreiten.
-Der in kWh ausgedrückte Grenzwert beträgt: m × Un × Imax × 10-6
+Der in kWh ausgedrückte Grenzwert beträgt: m  Un  Imax  10-6
 m ist die Zahl der Messwerke des Zählers, Volt die Einheit für Un und Ampere
 für Imax.
 
@@ -720,7 +728,7 @@ für Imax.
 
 Der Grenzwert für Überstrom beträgt 1,5 %.
 
-Messgeräte für elektrische Energie und Leistung
+Messmittel für elektrische Energie und Leistung
 
 941.251
 
@@ -769,7 +777,7 @@ erfolgen.
 
 941.251
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 2
 (Art. 8)
@@ -862,7 +870,7 @@ Blindenergieteil von Kombizählern festgelegt:
 
 941.251
 
-Messgeräte für elektrische Energie und Leistung
+Messmittel für elektrische Energie und Leistung
 
 1.3
 
@@ -893,21 +901,21 @@ Zählerklassen
 
 Direkt angeschlossene Zähler
 Ist
-≤ 0,01 · Ib ≤ 0,005 · Ib
+ 0,01 · Ib  0,005 · Ib
 Imin
-≤ 0,1 · Ib
-≤ 0,1 · Ib
+ 0,1 · Ib
+ 0,1 · Ib
 Itr
 0,2 · Ib
 0,2 · Ib
 Imax
-≥ 4 · Ib
-≥ 4 · Ib
+ 4 · Ib
+ 4 · Ib
 
-≤ 0,004 · Ib
-≤ 0,1 · Ib
+ 0,004 · Ib
+ 0,1 · Ib
 0,2 · Ib
-≥ 4 · Ib
+ 4 · Ib
 
 –
 –
@@ -921,35 +929,34 @@ Imax
 
 Als Wandler arbeitende Zähler
 Ist
-≤ 0,005 · In ≤ 0,003 · In
+ 0,005 · In  0,003 · In
 Imin
-≤ 0,05 · In
-≤ 0,05 · In
+ 0,05 · In  0,05 · In
 Itr
 0,1 · In
 0,1 · In
 Imax
-≥ 1,2 · In
-≥ 1,2 · In
+ 1,2 · In
+ 1,2 · In
 
-≤ 0,002 · In
-≤ 0,05 · In
+ 0,002 · In
+ 0,05 · In
 0,1 · In
-≥ 1,2 · In
+ 1,2 · In
 
-≤ 0,001 · In ≤ 0,001 · In
-≤ 0,02· In ≤ 0,02 · In
+ 0,001 · In  0,001 · In
+ 0,02· In  0,02 · In
 0,1· In
 0,1 · In
-≥ 1,2 · In
-≥ 1,2 · In
+ 1,2 · In
+ 1,2 · In
 
 Ferner ist für Spannung, Frequenz und Leistungsfaktor jeweils der Bereich
 anzugeben, in dem der Zähler Anforderungen an die Fehlergrenzen nach
 Tabelle 2 erfüllt.
 Die Spannungs- und Frequenzbereiche müssen mindestens folgende Bedingungen erfüllen:
-0,9 · Un ≤ U ≤ 1,1 · Un;
-0,98 · fn ≤ f ≤ 1,02 · fn.
+0,9 · Un  U  1,1 · Un;
+0,98 · fn  f  1,02 · fn.
 Der Leistungsfaktor liegt innerhalb eines Bereiches von cosφ = 0,5 induktiv
 bis cosφ = 0,8 kapazitiv (Wirkenergieteil), und sinφ = 1 bis sinφ = 0,5
 induktiv (Blindenergie).
@@ -958,7 +965,7 @@ induktiv (Blindenergie).
 
 941.251
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 3
 
@@ -974,7 +981,7 @@ Messabweichung =
 
 3.2
 
-a 2 + b 2 + c 2 + .....
+a 2  b 2  c 2  .....
 
 Wird der Zähler unter wechselndem Laststrom betrieben, dürfen die prozentualen Abweichungen die Grenzwerte nach Tabelle 2 nicht überschreiten.
 Fehlergrenzen in Prozent unter Nennbetriebsbedingungen und bei definiertem
@@ -1001,7 +1008,7 @@ Zählerklassen
 2
 
 Einphasenzähler; Mehrphasenzähler bei symmetrischer Last
-Imin ≤ I < Itr
+Imin  I  Itr
 6
 3,5
 2
@@ -1009,7 +1016,7 @@ Imin ≤ I < Itr
 0,6
 10
 6
-Itr ≤ I < Imax
+Itr  I  Imax
 5
 3,5
 2
@@ -1018,7 +1025,7 @@ Itr ≤ I < Imax
 9,5
 5,5
 Mehrphasenzähler bei einphasiger Last
-Itr ≤ I < Imax
+Itr  I  Imax
 6
 4
 2,5
@@ -1074,7 +1081,7 @@ erfolgen. Für Blindenergiezähler und für den Blindenergieteil von Kombizähle
 
 14
 
-Messgeräte für elektrische Energie und Leistung
+Messmittel für elektrische Energie und Leistung
 
 941.251
 
@@ -1116,7 +1123,7 @@ Part 23: Static meters for reactive energy (classes 2 and 3).
 
 941.251
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 3
 (Art. 11)
@@ -1177,7 +1184,8 @@ Standardisierte Ausgangsgrössen
 2.1
 
 Als Ausgangsgrössen sind nach Möglichkeit nur die in den normativen
-Dokumenten nach Ziffer 6 standardisierten Nenngrössen zu verwenden. Insbesondere sind dies:
+Dokumenten nach Ziffer 6 standardisierten Nenngrössen zu verwenden.
+Insbesondere sind dies:
 
 2.2
 
@@ -1202,7 +1210,7 @@ Bemessungsfrequenz fn:
 
 50 Hz
 
-Messgeräte für elektrische Energie und Leistung
+Messmittel für elektrische Energie und Leistung
 
 3
 
@@ -1260,7 +1268,7 @@ Instrument transformers. Part 5: Capacitive voltage transformers
 
 941.251
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 4
 (Art. 6 Abs. 2)
@@ -1320,7 +1328,7 @@ Kontrolle erfolgt fünf Jahre nach dem Fabrikationsjahr.
 
 18
 
-Messgeräte für elektrische Energie und Leistung
+Messmittel für elektrische Energie und Leistung
 
 941.251
 
@@ -1331,13 +1339,13 @@ Stichprobenverfahren
 5.1
 
 Die Ziehung der Stichproben erfolgt in der zweiten Hälfte des Anmeldejahres
-aufgrund der dem Bundesamt eingereichten Loslisten durch die Eichstelle.
-Dazu ist ein vom Bundesamt genehmigtes Verfahren anzuwenden.
+aufgrund der dem METAS eingereichten Loslisten durch die Eichstelle. Dazu
+ist ein vom METAS genehmigtes Verfahren anzuwenden.
 
 5.2
 
 Bevor die ausgelosten Stichprobenzähler aus dem Netz geholt werden, sind
-dem Bundesamt die gezogenen Stichprobenlisten schriftlich mitzuteilen.
+dem METAS die gezogenen Stichprobenlisten schriftlich mitzuteilen.
 
 5.3
 
@@ -1345,7 +1353,7 @@ Das Stichprobenverfahren erfolgt nach einem «erfüllt-nicht erfüllt» – Stic
 
 5.4
 
-Das Bundesamt kann andere, statistisch mindestens gleichwertige Verfahren
+Das METAS kann andere, statistisch mindestens gleichwertige Verfahren
 anordnen oder bewilligen.
 
 6
@@ -1378,7 +1386,7 @@ ausser Betrieb genommen werden.
 
 6.5
 
-Das Bundesamt kann weitergehende Prüfungen und Abklärungen anordnen,
+Das METAS kann weitergehende Prüfungen und Abklärungen anordnen,
 falls bei der Auswertung der Resultate Abweichungen vom normalen Verhalten der Zähler festgestellt werden wie im Fall des Verdachts auf Fabrikationsmängel.
 
 7
@@ -1388,7 +1396,7 @@ Durchführung der Stichprobenprüfung
 7.1
 
 Die Messung der Stichprobenzähler hat in plombiertem Zustand in einer vom
-Bundesamt ermächtigten Eichstelle stattzufinden.
+METAS ermächtigten Eichstelle stattzufinden.
 
 7.2
 
@@ -1399,23 +1407,22 @@ sind Reservezähler zu messen.
 7.3
 
 Sofort nach der Messung der Stichprobe, spätestens bis Ende Oktober des
-Prüfjahres übermitteln die Eichstellen dem Bundesamt die Messergebnisse.
+Prüfjahres übermitteln die Eichstellen dem METAS die Messergebnisse.
 Diese sind auf eine Stelle nach dem Komma anzugeben.
 
 7.4
 
-Das Bundesamt entscheidet innerhalb von zwei Monaten nach Erhalt der
+Das METAS entscheidet innerhalb von zwei Monaten nach Erhalt der
 Messprotokolle über das weitere Vorgehen. Bis zur schriftlichen Freigabe des
 Loses für weitere fünf Jahre oder bis zur Anordnung anderer Massnahmen
 19
 
 941.251
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-durch das Bundesamt dürfen an keinem Zähler der Stichprobe Arbeiten vorgenommen werden. Die Zähler stehen in dieser Zeit zur Verfügung des
-Bundesamtes, welches weitere Abklärungen in der Eichstelle oder in seinem
-Labor anordnen kann.
+durch das METAS dürfen an keinem Zähler der Stichprobe Arbeiten vorgenommen werden. Die Zähler stehen in dieser Zeit zur Verfügung des METAS,
+welches weitere Abklärungen in der Eichstelle oder in seinem Labor anordnen kann.
 7.5
 
 Nach der Freigabe des Loses dürfen defekte und die Anforderungen nicht
@@ -1425,7 +1432,7 @@ Zähler verbleiben im Los.
 7.6
 
 Übrige Revisionen und Neueichungen an Zählern aus bestehenden Losen sind
-nur mit Bewilligung des Bundesamtes nach genehmigtem Zeitplan erlaubt.
+nur mit Bewilligung des METAS nach genehmigtem Zeitplan erlaubt.
 
 8
 
@@ -1513,11 +1520,11 @@ und eine Nacheichung gemäss Anhang 7 Ziffer 1 der Messmittelverordnung.
 
 10
 
-Eichgebühren und Gebührenanteile an das Bundesamt
-Die für das statistische Prüfverfahren an die beteiligten Eichstellen zu entrichtenden Gebühren sowie die Gebührenanteile an das Bundesamt werden
-gemäss der Eichgebührenverordnung vom 23. November 20055 erhoben.
+Eichgebühren und Gebührenanteile an das METAS
+Die für das statistische Prüfverfahren an die beteiligten Eichstellen zu entrichtenden Gebühren sowie die Gebührenanteile an das METAS werden
+gemäss der Eichgebührenverordnung vom 23. November 20057 erhoben.
 
-5
+7
 
 20
 

@@ -4,8 +4,8 @@ sr: "941.251"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/252"
 title: "Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione dell'energia e della potenza elettriche"
 lang: "it"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/252/20061030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-252-20061030-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/252/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-252-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,12 @@ e della potenza elettriche
 
 941.251
 
-del 19 marzo 2006 (Stato 2 maggio 2006)
+del 19 marzo 2006 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale di giustizia e polizia,
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
-visti gli articoli 5 capoverso 2, 7 capoverso 1, 11 capoverso 2, 16 capoverso 2,
-17 capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20062 sugli
-strumenti di misurazione (ordinanza sugli strumenti di misurazione);
-in esecuzione dell’Accordo del 21 giugno 19993 tra la Confederazione Svizzera e la
-Comunità europea sul reciproco riconoscimento in materia di valutazione della
-conformità,
+Il Dipartimento federale di giustizia e polizia (DFGP),
+visti gli articoli 5 capoverso 2, 11 capoverso 2, 16 capoverso 2, 17 capoverso 2,
+24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20061 sugli strumenti
+di misurazione (ordinanza sugli strumenti di misurazione),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -57,20 +52,6 @@ ai contatori di energia attiva che servono alla determinazione del consumo o
 dell’erogazione di energia attiva nella rete di corrente alternata e sono
 impiegati nelle economie domestiche, nelle aziende commerciali e nell’industria leggera;
 
-RU 2006 1613
-1
-RS 941.20
-2
-RS 941.210
-3
-RS 0.946.526.81
-
-1
-
-941.251
-
-Commercio
-
 b.
 
 ai contatori di energia reattiva e ai contatori combinati che servono alla
@@ -84,7 +65,19 @@ servizio massima di 52 kV nonché ai trasformatori di corrente con
 un’intensità di corrente massima di 5 kA, che nella rete di corrente alternata
 sono inseriti prima dei contatori d’elettricità.
 
+RU 2006 1613
+1
+RS 941.210
+2
+Nuovo testo giusta il n. I 15 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+
+1
+
+941.251
 Art. 3
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Definizioni
 
@@ -136,11 +129,8 @@ Procedure per l’immissione sul mercato
 
 La conformità dei contatori di energia attiva ai requisiti essenziali secondo l’articolo 4 è valutata e attestata, a scelta del fabbricante, secondo una delle seguenti
 procedure che figurano nell’allegato 2 dell’ordinanza sugli strumenti di misurazione:
+
 2
-
-Strumenti di misurazione dell’energia e della potenza elettriche
-
-941.251
 
 a.
 
@@ -157,7 +147,11 @@ c.
 la dichiarazione di conformità basata sulla garanzia di qualità totale e
 sull’esame del progetto (modulo H1).
 
+Strumenti di misurazione dell’energia e della potenza elettriche
+
 Art. 6
+
+941.251
 
 Procedure per il mantenimento della stabilità di misurazione
 
@@ -200,13 +194,7 @@ Art. 9
 Procedure per l’immissione sul mercato
 
 Per i contatori di energia reattiva e i contatori combinati sono prescritte l’ammissione ordinaria e la verificazione iniziale conformemente all’allegato 5 dell’ordinanza sugli strumenti di misurazione.
-
-3
-
-941.251
 Art. 10
-
-Commercio
 
 Procedure per il mantenimento della stabilità di misurazione
 
@@ -215,6 +203,12 @@ successiva conformemente all’allegato 7 numero 1 dell’ordinanza sugli strume
 misurazione, eseguita ogni dieci anni da un laboratorio di verificazione legittimato.
 Per i contatori con elemento di misurazione elettromeccanico, il termine per la
 verificazione successiva è di 15 anni.
+
+3
+
+941.251
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Sezione 4: Trasformatori di misurazione
 Art. 11
@@ -237,8 +231,8 @@ Procedure per il mantenimento della stabilità di misurazione
 1 Per i trasformatori di misurazione induttivi e capacitivi, la durata di validità della
 
 verificazione è illimitata. Per altri tipi di trasformatori di misurazione, al momento
-dell’ammissione, l’Ufficio federale di metrologia e accreditamento (Ufficio federale)
-può, in casi particolari, stabilire un termine per la verificazione successiva.
+dell’ammissione, l’Istituto federale di metrologia (METAS)3 può, in casi particolari,
+stabilire un termine per la verificazione successiva.
 2 Dopo ogni intervento su componenti attivi, è necessaria una verificazione succes-
 
 siva da parte di un laboratorio di verificazione legittimato.
@@ -250,9 +244,6 @@ Installazione, messa in servizio e manutenzione degli apparecchi
 di misurazione
 
 Oltre alla responsabilità di cui all’articolo 21 capoverso 1 dell’ordinanza sugli strumenti di misurazione, l’utilizzatore è responsabile:
-
-4
-
 a.
 
 dell’osservanza delle istruzioni del fabbricante relative all’installazione e
@@ -263,11 +254,7 @@ b.
 
 della manutenzione degli apparecchi di misurazione e della revisione periodica delle loro parti sottoposte a usura, a invecchiamento e a insudiciamento.
 
-Strumenti di misurazione dell’energia e della potenza elettriche
-
 Art. 15
-
-941.251
 
 Gruppi di misurazione
 
@@ -275,6 +262,18 @@ Gruppi di misurazione
 
 gruppi di misurazione comprendenti contatori e trasformatori devono essere
 connessi in modo che l’energia necessaria al funzionamento dell’impianto di misurazione non sia misurata.
+
+3
+
+4
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo.
+
+Strumenti di misurazione dell’energia e della potenza elettriche
+
+941.251
 
 2 Se non è possibile connettere apparecchi di misurazione conformemente al capo-
 
@@ -331,18 +330,19 @@ presente ordinanza possono consultare in ogni momento tali registri.
 4 Dopo la scadenza della validità della verificazione, i registri devono essere conser-
 
 vati per altri cinque anni civili.
-5 In caso di contestazione, l’Ufficio federale decide se il registro soddisfa i requisiti.
-
-5
-
-941.251
-
-Commercio
+5 In caso di contestazione, il METAS decide se il registro soddisfa i requisiti.
 
 Sezione 6: Errori massimi tollerati in caso di controlli
 Art. 18
 In caso di contestazione ai sensi dell’articolo 29 capoverso 1 dell’ordinanza sugli
 strumenti di misurazione o in occasione dei controlli ufficiali fuori della verificazione, gli errori massimi tollerati corrispondono:
+
+5
+
+941.251
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 a.
 
 per i contatori di energia attiva, a quelli riportati nell’allegato 1 tabella 2
@@ -384,6 +384,11 @@ dopo che sono trascorsi i dieci anni, ma secondo le disposizioni della presente 
 dieci anni prima dell’entrata in vigore della presente ordinanza devono, entro altri
 cinque anni, essere sottoposti alla verificazione successiva secondo la nuova durata
 di validità di dieci anni.
+Art. 21
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 30 ottobre 2006.
 
 4
 
@@ -393,20 +398,7 @@ di validità di dieci anni.
 
 Strumenti di misurazione dell’energia e della potenza elettriche
 
-Art. 21
-
 941.251
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 30 ottobre 2006.
-
-7
-
-941.251
-
-Commercio
-
 Allegato 1
 (art. 4)
 
@@ -468,17 +460,17 @@ Il fabbricante deve specificare la classe di accuratezza del contatore. Le
 classi sono definite come segue:
 A
 
-8
-
 B
 
 C
 
+7
+
 941.251
 
-Strumenti di misurazione dell’energia e della potenza elettriche
-
 2
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Condizioni di funzionamento nominali
 Il fabbricante deve specificare le seguenti condizioni di funzionamento
@@ -493,42 +485,42 @@ Classe B
 
 Classe C
 
-≤ 0,04 · Itr
-≤ 0,5 · Itr
-≥ 50 · Itr
+ 0,04 · Itr
+ 0,5 · Itr
+ 50 · Itr
 
-≤ 0,04 · Itr
-≤ 0,3 · Itr
-≥ 50 · Itr
+ 0,04 · Itr
+ 0,3 · Itr
+ 50 · Itr
 
 Contatori funzionanti come trasformatore
 Ist
-≤ 0,06 · Itr
-≤ 0,04 · Itr
+ 0,06 · Itr
+ 0,04 · Itr
 Imin
-≤ 0,4 · Itr
-≤ 0,2 · Itr*
+ 0,4 · Itr
+ 0,2 · Itr*
 In
 = 20 · Itr
 = 20 · Itr
 Imax
-≥ 1,2 · In
-≥ 1,2 · In
+ 1,2 · In
+ 1,2 · In
 
-≤ 0,02 · Itr
-≤ 0,2 · Itr
+ 0,02 · Itr
+ 0,2 · Itr
 = 20 · Itr
-≥ 1,2 · In
+ 1,2 · In
 
 Contatori collegati direttamente
 Ist
-≤ 0,05 · Itr
+ 0,05 · Itr
 Imin
-≤ 0,5 · Itr
+ 0,5 · Itr
 Imax
-≥ 50 · Itr
+ 50 · Itr
 
-* Per i contatori elettromeccanici della classe B: Imin ≤ 0,4 · Itr.
+* Per i contatori elettromeccanici della classe B: Imin  0,4 · Itr.
 
 Deve inoltre specificare i rispettivi campi di tensione, di frequenza e di
 fattore di potenza nei quali il contatore soddisfa i requisiti relativi agli errori
@@ -537,8 +529,8 @@ caratteristiche tipiche della corrente elettrica erogata dai servizi pubblici di
 distribuzione.
 I campi di tensione e di frequenza devono soddisfare almeno le seguenti
 condizioni:
-0,9 · Un ≤ U ≤ 1,1 · Un;
-0,98 · fn ≤ f ≤ 1,02 · fn.
+0,9 · Un  U  1,1 · Un;
+0,98 · fn  f  1,02 · fn.
 Il fattore di potenza si situa in un campo compreso fra cosφ = 0,5 induttivo e
 cosφ = 0,8 capacitivo.
 3
@@ -552,13 +544,15 @@ valutati separatamente, mentre tutti gli altri misurandi e grandezze
 d’influenza sono mantenuti relativamente costanti ai loro valori di riferimento. Lo scarto di misurazione, che non deve superare gli errori massimi tollerati indicati nella tabella 2, è calcolato come segue:
 scarto di misurazione =
 
-a 2 + b 2 + c 2 + .....
-9
+8
+
+a 2  b 2  c 2  .....
 
 941.251
-3.2
 
-Commercio
+Strumenti di misurazione dell’energia e della potenza elettriche
+
+3.2
 
 Allorché il contatore funziona a corrente di carico variabile gli errori in
 percentuale non devono superare i limiti indicati nella tabella 2.
@@ -626,7 +620,7 @@ Itr ≤ I < Imax*
 3 1,3 7
 4 1,7 9 4,5 2
 * Eccezione: per i contatori polifase con carico monofase, il campo d’intensità di
-corrente è limitato a 5 · Itr ≤ I ≤ Imax.
+corrente è limitato a 5 · Itr  I  Imax.
 
 Se un contatore è impiegato in diversi campi di temperatura, si applicano i
 rispettivi valori degli errori massimi tollerati.
@@ -649,13 +643,12 @@ disturbo, il contatore deve ricuperare la capacità di funzionamento e di rendim
 Se è prevedibile un alto rischio di fulmini oppure se l’erogazione ha prevalentemente luogo mediante linee aeree, le caratteristiche metrologiche del
 contatore devono essere protette.
 
-10
+9
 
 941.251
-
-Strumenti di misurazione dell’energia e della potenza elettriche
-
 4.2
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Effetto dei disturbi di lunga durata
 Valori di variazione critici per disturbi di lunga durata
@@ -738,18 +731,18 @@ Entro un lasso di tempo ragionevole dall’apparizione del disturbo, il contator
 – non deve indicare un cambiamento dell’energia misurata superiore al
 valore di variazione critico.
 Il valore di variazione critico, espresso in kWh, corrisponde a
-m × Un × Imax × 10-6
+m  Un  Imax  10-6
 dove m è il numero degli elementi di misurazione del contatore, Un è espresso in Volt e Imax in ampere.
 
 4.3.2
 
+10
+
 Il valore di variazione critico per la sovracorrente è di 1,5 %.
 
-11
+Strumenti di misurazione dell’energia e della potenza elettriche
 
 941.251
-
-Commercio
 
 5
 
@@ -789,11 +782,12 @@ Il contatore deve iniziare e continuare la registrazione a Un, FP = 1 (contatore
 Unità di misura
 L’energia elettrica misurata deve essere indicata in kWh o in MWh.
 
-12
-
-Strumenti di misurazione dell’energia e della potenza elettriche
+11
 
 941.251
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 Allegato 2
 (art. 8)
 
@@ -870,6 +864,8 @@ Per la parte dei contatori combinati che misura l’energia attiva sono definite
 le seguenti classi di accuratezza:
 2
 
+12
+
 1
 
 0,5
@@ -878,11 +874,9 @@ le seguenti classi di accuratezza:
 
 0,2S
 
-13
-
 941.251
 
-Commercio
+Strumenti di misurazione dell’energia e della potenza elettriche
 
 1.2
 
@@ -924,21 +918,21 @@ Classi
 
 Contatori collegati direttamente
 Ist
-≤ 0,01 · Ib ≤ 0,005 · Ib
+ 0,01 · Ib  0,005 · Ib
 Imin
-≤ 0,1 · Ib
-≤ 0,1 · Ib
+ 0,1 · Ib
+ 0,1 · Ib
 Itr
 0,2 · Ib
 0,2 · Ib
 Imax
-≥ 4 · Ib
-≥ 4 · Ib
+ 4 · Ib
+ 4 · Ib
 
-≤ 0,004 · Ib
-≤ 0,1 · Ib
+ 0,004 · Ib
+ 0,1 · Ib
 0,2 · Ib
-≥ 4 · Ib
+ 4 · Ib
 
 –
 –
@@ -952,45 +946,44 @@ Imax
 
 Contatori funzionanti come trasformatore
 Ist
-≤ 0,005 · In ≤ 0,003 · In
+ 0,005 · In  0,003 · In
 Imin
-≤ 0,05 · In
-≤ 0,05 · In
+ 0,05 · In  0,05 · In
 Itr
 0,1 · In
 0,1 · In
 Imax
-≥ 1,2 · In
-≥ 1,2 · In
+ 1,2 · In
+ 1,2 · In
 
-≤ 0,002 · In
-≤ 0,05 · In
+ 0,002 · In
+ 0,05 · In
 0,1 · In
-≥ 1,2 · In
+ 1,2 · In
 
-≤ 0,001 · In ≤ 0,001 · In
-≤ 0,02· In ≤ 0,02 · In
+ 0,001 · In  0,001 · In
+ 0,02· In  0,02 · In
 0,1· In
 0,1 · In
-≥ 1,2 · In
-≥ 1,2 · In
+ 1,2 · In
+ 1,2 · In
 
 Deve inoltre specificare i rispettivi campi di tensione, di frequenza e di
 fattore di potenza nei quali il contatore soddisfa i requisiti relativi agli errori
 massimi tollerati indicati nella tabella 2.
 I campi di tensione e di frequenza devono soddisfare almeno le seguenti
 condizioni:
-0,9 · Un ≤ U ≤ 1,1 · Un;
-0,98 · fn ≤ f ≤ 1,02 · fn.
+0,9 · Un  U  1,1 · Un;
+0,98 · fn  f  1,02 · fn.
 Il fattore di potenza si situa in un campo compreso fra cosφ = 0,5 induttivo e
 cosφ = 0,8 capacitivo (energia attiva), rispettivamente fra sinφ = 1 e
 sinφ = 0,5 induttivo (energia reattiva).
 
-14
+13
 
 941.251
 
-Strumenti di misurazione dell’energia e della potenza elettriche
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3
 
@@ -1005,7 +998,7 @@ scarto di misurazione =
 
 3.2
 
-a 2 + b 2 + c 2 + .....
+a 2  b 2  c 2  .....
 
 Allorché il contatore funziona a corrente di carico variabile gli errori in
 percentuale non devono superare i limiti indicati nella tabella 2.
@@ -1033,7 +1026,7 @@ Classi
 2
 
 Contatore monofase; contatore polifase con carichi equilibrati
-Imin ≤ I < Itr
+Imin  I  Itr
 6
 3,5
 2
@@ -1041,7 +1034,7 @@ Imin ≤ I < Itr
 0,6
 10
 6
-Itr ≤ I < Imax
+Itr  I  Imax
 5
 3,5
 2
@@ -1050,7 +1043,7 @@ Itr ≤ I < Imax
 9,5
 5,5
 Contatore polifase con carico monofase
-Itr ≤ I < Imax
+Itr  I  Imax
 6
 4
 2,5
@@ -1105,11 +1098,11 @@ L’energia elettrica misurata deve essere indicata in kWh o in MWh. Nei
 contatori di energia reattiva e nella parte dei contatori combinati che misura
 l’energia reattiva tale energia va indicata in kVarh o in MVarh.
 
-15
+14
+
+Strumenti di misurazione dell’energia e della potenza elettriche
 
 941.251
-
-Commercio
 
 6
 
@@ -1144,11 +1137,12 @@ l’energia reattiva
 Electricity metering equipment (AC) – Particular requirements.
 Part 23: Static meters for reactive energy (classes 2 and 3).
 
-16
-
-Strumenti di misurazione dell’energia e della potenza elettriche
+15
 
 941.251
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 Allegato 3
 (art. 11)
 
@@ -1216,6 +1210,8 @@ Per i trasformatori di corrente, le grandezze nominali standardizzate sono:
 
 2.3
 
+16
+
 corrente nominale In:
 
 1A
@@ -1235,13 +1231,11 @@ frequenza nominale fn:
 
 50 Hz
 
-17
-
-941.251
+Strumenti di misurazione dell’energia e della potenza elettriche
 
 3
 
-Commercio
+941.251
 
 Condizioni di funzionamento nominali
 Il fabbricante deve specificare le condizioni di funzionamento nominali alle
@@ -1286,11 +1280,11 @@ Trasformatori capacitivi di tensione
 – IEC 60044-5:2004 (E/F)
 Instrument transformers. Part 5: Capacitive voltage transformers
 
-18
+17
 
 941.251
 
-Strumenti di misurazione dell’energia e della potenza elettriche
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 4
 (art. 6 cpv. 2)
@@ -1355,11 +1349,12 @@ sono vincolati dal risultato del controllo e dagli eventuali provvedimenti.
 Frequenza dei controlli statistici
 I controlli statistici sono eseguiti ogni cinque anni. Il primo controllo ha
 luogo nel quinto anno successivo a quello di fabbricazione.
-19
+
+18
+
+Strumenti di misurazione dell’energia e della potenza elettriche
 
 941.251
-
-Commercio
 
 5
 
@@ -1368,13 +1363,13 @@ Procedura di campionatura
 5.1
 
 Nel secondo semestre dell’anno d’iscrizione, il laboratorio di verificazione
-procede al sorteggio dei campioni, sulla base delle liste di lotto sottoposte
-all’Ufficio federale. Va applicata la procedura approvata dall’Ufficio federale.
+procede al sorteggio dei campioni, sulla base delle liste di lotto sottoposte al
+METAS. Va applicata la procedura approvata dal METAS.
 
 5.2
 
 Prima di togliere dalla rete i contatori sorteggiati, le liste di tali contatori
-vanno comunicate per scritto all’Ufficio federale.
+vanno comunicate per scritto al METAS.
 
 5.3
 
@@ -1383,8 +1378,8 @@ d’elettricità.
 
 5.4
 
-L’Ufficio federale può ordinare o autorizzare altre procedure purché, sotto il
-profilo statistico, siano almeno equivalenti.
+Il METAS può ordinare o autorizzare altre procedure purché, sotto il profilo
+statistico, siano almeno equivalenti.
 
 6
 
@@ -1417,9 +1412,9 @@ dalla circolazione conformemente al numero 9.2.
 
 6.5
 
-L’Ufficio federale può ordinare controlli supplementari e chiarimenti, se
-nella valutazione dei risultati si constatano scarti nel funzionamento normale
-dei contatori (p. es. in caso di sospetto di un difetto di fabbricazione).
+Il METAS può ordinare controlli supplementari e chiarimenti, se nella
+valutazione dei risultati si constatano scarti nel funzionamento normale dei
+contatori (p. es. in caso di sospetto di un difetto di fabbricazione).
 
 7
 
@@ -1429,7 +1424,7 @@ Esecuzione del controllo statistico
 
 Il controllo dei contatori del campione – i contatori devono essere muniti dei
 piombi prescritti – avviene presso un laboratorio di verificazione legittimato
-dall’Ufficio federale.
+dal METAS.
 
 7.2
 
@@ -1439,24 +1434,22 @@ e inseriti nella statistica contatori di riserva.
 
 7.3
 
-I laboratori di verificazione trasmettono all’Ufficio federale i risultati subito
-dopo il controllo dei campioni, ma al più tardi entro la fine del mese di ottobre dell’anno del controllo. I risultati vanno arrotondati a una cifra dopo la
-virgola.
+I laboratori di verificazione trasmettono al METAS i risultati subito dopo il
+controllo dei campioni, ma al più tardi entro la fine del mese di ottobre
+dell’anno del controllo. I risultati vanno arrotondati a una cifra dopo la virgola.
 
-20
+19
 
 941.251
 
-Strumenti di misurazione dell’energia e della potenza elettriche
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 7.4
 
-L’Ufficio federale decide, entro due mesi dal ricevimento dei protocolli di
-controllo, dell’ulteriore procedura. Prima della liberazione scritta del lotto
-per altri cinque anni o fino alla disposizione di altri provvedimenti da parte
-dell’Ufficio federale, è vietato eseguire interventi sui contatori del lotto.
-Durante tale periodo, i contatori restano a disposizione dell’Ufficio federale
-che può ordinare ulteriori chiarimenti nel laboratorio di verificazione o eseguirli nei propri laboratori.
+Il METAS decide, entro due mesi dal ricevimento dei protocolli di controllo,
+dell’ulteriore procedura. Prima della liberazione scritta del lotto per altri cinque anni o fino alla disposizione di altri provvedimenti da parte del METAS,
+è vietato eseguire interventi sui contatori del lotto. Durante tale periodo, i
+contatori restano a disposizione del METAS che può ordinare ulteriori chiarimenti nel laboratorio di verificazione o eseguirli nei propri laboratori.
 
 7.5
 
@@ -1468,7 +1461,7 @@ verificazione. Tali contatori rimangono nel lotto.
 
 Altre revisioni e nuove verificazioni di contatori appartenenti a lotti che
 continuano a sussistere sono consentite soltanto secondo un programma
-approvato dall’Ufficio federale.
+approvato dal METAS.
 
 8
 
@@ -1554,21 +1547,27 @@ Per la nuova immissione di tali contatori sul mercato sono necessarie una
 revisione nonché una verificazione successiva giusta l’allegato 7 numero 1
 dell’ordinanza sugli strumenti di misurazione.
 
+20
+
+Strumenti di misurazione dell’energia e della potenza elettriche
+
+10
+
+941.251
+
+Emolumenti
+Gli emolumenti per la procedura statistica di controllo dovuti ai laboratori di
+verificazione coinvolti e la parte degli emolumenti dovuta al METAS sono
+riscossi conformemente all’ordinanza del 23 novembre 20055 sugli emolumenti di verificazione.
+
+5
+
+RS 941.298.1
+
 21
 
 941.251
 
-10
-
-Commercio
-
-Emolumenti
-Gli emolumenti per la procedura statistica di controllo dovuti ai laboratori di
-verificazione coinvolti e la parte degli emolumenti dovuta all’Ufficio federale sono riscossi conformemente all’ordinanza del 23 novembre 20055 sugli
-emolumenti di verificazione.
-
-5
-
 22
 
-RS 941.298.1
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
