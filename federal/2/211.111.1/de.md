@@ -4,221 +4,126 @@ sr: "211.111.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/425"
 title: "Bundesgesetz vom 17. Dezember 2004 über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/425/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-425-20070101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/425/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2005-425-20130101-de-xml-5.xml"
+format: "akn"
 ---
 
 211.111.1
-Bundesgesetz
-über Voraussetzungen und Verfahren bei Sterilisationen
+
+Bundesgesetz <br>über Voraussetzungen und Verfahren bei Sterilisationen
+
 (Sterilisationsgesetz)
-vom 17. Dezember 2004 (Stand am 13. Juni 2006)
+
+vom 17. Dezember 2004 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 122 der Bundesverfassung1,
-nach Einsicht in den Bericht der Kommission für Rechtsfragen des Nationalrates
-vom 23. Juni 20032
-und in die Stellungnahme des Bundesrates vom 3. September 20033,
+
+gestützt auf Artikel 122 der Bundesverfassung[^1], <br>nach Einsicht in den Bericht der Kommission für Rechtsfragen des Nationalrates vom 23. Juni 2003[^2] <br>und in die Stellungnahme des Bundesrates vom 3. September 2003[^3],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
 Dieses Gesetz regelt die Voraussetzungen, unter denen eine Sterilisation zu Verhütungszwecken zulässig ist, sowie das anwendbare Verfahren.
-Art. 2
 
-Sterilisation
+###### Art. 2 Sterilisation
 
-1 Die Sterilisation ist ein medizinischer Eingriff, mit dem die Fortpflanzungsfähig-
+<sup>1</sup> Die Sterilisation ist ein medizinischer Eingriff, mit dem die Fortpflanzungsfähigkeit einer Person auf Dauer aufgehoben wird.
 
-keit einer Person auf Dauer aufgehoben wird.
-2 Nicht als Sterilisation gelten Heileingriffe, deren unvermeidliche Begleiterschei-
+<sup>2</sup> Nicht als Sterilisation gelten Heileingriffe, deren unvermeidliche Begleiterscheinung die Aufhebung der Fortpflanzungsfähigkeit ist.
 
-nung die Aufhebung der Fortpflanzungsfähigkeit ist.
-3 Sterilisationen dürfen nur von einer Ärztin oder einem Arzt vorgenommen werden.
+<sup>3</sup> Sterilisationen dürfen nur von einer Ärztin oder einem Arzt vorgenommen werden.
 
-2. Abschnitt: Voraussetzungen und Verfahren
-Art. 3
+# 2. Abschnitt: Voraussetzungen und Verfahren
 
-Sterilisation von Personen unter 18 Jahren
+###### Art. 3 Sterilisation von Personen unter 18 Jahren
 
 Die Sterilisation einer Person unter 18 Jahren ist verboten. Artikel 7 bleibt vorbehalten.
 
-AS 2005 2499
-1
-SR 101
-2
-BBl 2003 6311
-3
-BBl 2003 6355
+###### Art. 4 Sterilisation vorübergehend Urteilsunfähiger
 
-1
+Die Sterilisation einer über 18-jährigen, vorübergehend urteilsunfähigen Person ist verboten.
 
-211.111.1
-Art. 4
+###### Art. 5 Sterilisation Urteilsfähiger
 
-Ergänzungs- und Ausführungserlasse zum ZGB
+<sup>1</sup> Die Sterilisation einer über 18-jährigen urteilsfähigen Person darf nur vorgenommen werden, wenn diese über den Eingriff umfassend informiert worden ist und diesem frei und schriftlich zugestimmt hat.
 
-Sterilisation vorübergehend Urteilsunfähiger
+<sup>2</sup> Wer den Eingriff durchführt, muss in der Krankengeschichte festhalten, auf Grund welcher Feststellungen er auf die Urteilsfähigkeit der betroffenen Person geschlossen hat.
 
-Die Sterilisation einer über 18-jährigen, vorübergehend urteilsunfähigen Person ist
-verboten.
-Art. 5
+###### Art. 6 Sterilisation von Personen unter umfassender Beistandschaft[^4]
 
-Sterilisation Urteilsfähiger
+<sup>1</sup> Die Sterilisation einer über 18-jährigen, urteilsfähigen Person unter umfassender Beistandschaft darf nur vorgenommen werden, wenn diese über den Eingriff umfassend informiert worden ist und diesem frei und schriftlich zugestimmt hat.[^5] Zudem muss die Zustimmung des gesetzlichen Vertreters vorliegen.
 
-1 Die Sterilisation einer über 18-jährigen urteilsfähigen Person darf nur vorgenom-
+<sup>2</sup>
 
-men werden, wenn diese über den Eingriff umfassend informiert worden ist und
-diesem frei und schriftlich zugestimmt hat.
-2 Wer den Eingriff durchführt, muss in der Krankengeschichte festhalten, auf Grund
+Wer den Eingriff durchführt, muss:
 
-welcher Feststellungen er auf die Urteilsfähigkeit der betroffenen Person geschlossen hat.
-Art. 6
+- a. in der Krankengeschichte festhalten, auf Grund welcher Feststellungen er auf die Urteilsfähigkeit der betroffenen Person geschlossen hat; und
+- b. vor der Sterilisation die Zustimmung der Erwachsenenschutzbehörde[^6] einholen.
 
-Sterilisation Entmündigter
+<sup>3</sup> Die Erwachsenenschutzbehörde holt eine ärztliche Zweitmeinung ein. Nötigenfalls ordnet sie ein psychiatrisches Gutachten über die Urteilsfähigkeit der betroffenen Person an und erteilt gegebenenfalls ihre Zustimmung zum Eingriff.
 
-1 Die Sterilisation einer über 18-jährigen, urteilsfähigen und entmündigten Person
+###### Art. 7 Sterilisation dauernd Urteilsunfähiger
 
-darf nur vorgenommen werden, wenn diese über den Eingriff umfassend informiert
-worden ist und diesem frei und schriftlich zugestimmt hat. Zudem muss die
-Zustimmung des gesetzlichen Vertreters vorliegen.
-2 Wer den Eingriff durchführt, muss:
+<sup>1</sup> Die Sterilisation einer über 16-jährigen, dauernd urteilsunfähigen Person ist unter Vorbehalt von Absatz 2 ausgeschlossen.
 
-a.
+<sup>2</sup>
 
-in der Krankengeschichte festhalten, auf Grund welcher Feststellungen er
-auf die Urteilsfähigkeit der betroffenen Person geschlossen hat; und
+Sie ist ausnahmsweise zulässig, wenn:
 
-b.
+- a. sie nach den gesamten Umständen im Interesse der betroffenen Person vorgenommen wird;
+- b. die Zeugung und die Geburt eines Kindes nicht durch geeignete andere Verhütungsmethoden oder durch die freiwillige Sterilisation des urteilsfähigen Partners oder der urteilsfähigen Partnerin verhindert werden können;
+- c. mit der Zeugung und der Geburt eines Kindes zu rechnen ist;
+- d. nach der Geburt die Trennung vom Kind unvermeidlich wäre, weil die Elternverantwortung nicht wahrgenommen werden kann, oder wenn die Schwangerschaft die Gesundheit der betroffenen Frau erheblich gefährden würde;
+- e. keine Aussicht besteht, dass die betroffene Person jemals die Urteilsfähigkeit erlangt;
+- f. die Operationsmethode mit der grössten Refertilisierungsaussicht gewählt wird; und
+- g. die Erwachsenenschutzbehörde nach Artikel 8 zugestimmt hat.
 
-vor der Sterilisation die Zustimmung der vormundschaftlichen Aufsichtsbehörde einholen.
+###### Art. 8 Zustimmung der Erwachsenenschutzbehörde[^7]
 
-3 Die vormundschaftliche Aufsichtsbehörde holt eine ärztliche Zweitmeinung ein.
-Nötigenfalls ordnet sie ein psychiatrisches Gutachten über die Urteilsfähigkeit der
-betroffenen Person an und erteilt gegebenenfalls ihre Zustimmung zum Eingriff.
+<sup>1</sup> Die Erwachsenenschutzbehörde prüft auf Antrag der betroffenen oder einer ihr nahestehenden Person, ob die Voraussetzungen der Sterilisation erfüllt sind.[^8]
 
-Art. 7
+<sup>2</sup>
 
-Sterilisation dauernd Urteilsunfähiger
+Vor ihrem Entscheid ergreift sie folgende Massnahmen:
 
-1 Die Sterilisation einer über 16-jährigen, dauernd urteilsunfähigen Person ist unter
+- a. Sie hört sowohl die betroffene Person als auch die dieser nahe stehenden Personen getrennt als Gesamtbehörde an.
+- b. Sie lässt über die sozialen und die persönlichen Verhältnisse der betroffenen Person durch eine Fachperson einen Bericht erstellen.
+- c. Sie holt über die Urteilsunfähigkeit der betroffenen Person und die Dauer dieses Zustands ein Gutachten einer Fachärztin oder eines Facharztes für Psychiatrie ein.
 
-Vorbehalt von Absatz 2 ausgeschlossen.
-2 Sie ist ausnahmsweise zulässig, wenn:
+###### Art. 9[^9] Gerichtliche Beurteilung des Entscheids <br>der Erwachsenenschutzbehörde
 
-2
+Die betroffene oder eine ihr nahestehende Person kann den Entscheid der Erwachsenenschutzbehörde innerhalb von 30 Tagen nach seiner Eröffnung bei der gerichtlichen Beschwerdeinstanz anfechten.
 
-a.
+###### Art. 10 Berichterstattung
 
-sie nach den gesamten Umständen im Interesse der betroffenen Person vorgenommen wird;
+<sup>1</sup> Wer einen Eingriff nach Artikel 2 Absatz 2 an einer urteilsunfähigen Person vorgenommen hat, meldet diesen innerhalb von zehn Tagen der Erwachsenenschutzbehörde.
 
-b.
+<sup>2</sup> Wer eine Person, die unter umfassender Beistandschaft steht oder dauernd urteilsunfähig ist, sterilisiert hat, meldet den Eingriff innerhalb von 30 Tagen dem für das Gesundheitswesen zuständigen Departement des Kantons oder der von diesem bezeichneten Stelle.[^10]
 
-die Zeugung und die Geburt eines Kindes nicht durch geeignete andere Verhütungsmethoden oder durch die freiwillige Sterilisation des urteilsfähigen
-Partners oder der urteilsfähigen Partnerin verhindert werden können;
+<sup>3</sup> Die Meldung darf keine Angaben enthalten, die auf bestimmte Personen schliessen lassen.
 
-c.
+# 3. Abschnitt: Referendum und Inkrafttreten
 
-mit der Zeugung und der Geburt eines Kindes zu rechnen ist;
+###### Art. 11
 
-d.
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-nach der Geburt die Trennung vom Kind unvermeidlich wäre, weil die
-Elternverantwortung nicht wahrgenommen werden kann, oder wenn die
-Schwangerschaft die Gesundheit der betroffenen Frau erheblich gefährden
-würde;
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Sterilisationsgesetz
+Datum des Inkrafttretens: 1. Juli 2005[^11]
 
-211.111.1
-
-e.
-
-keine Aussicht besteht, dass die betroffene Person jemals die Urteilsfähigkeit erlangt;
-
-f.
-
-die Operationsmethode mit der grössten Refertilisierungsaussicht gewählt
-wird; und
-
-g.
-
-die vormundschaftliche Aufsichtsbehörde nach Artikel 8 zugestimmt hat.
-
-Art. 8
-
-Zustimmung der vormundschaftlichen Aufsichtsbehörde
-zur Sterilisation dauernd Urteilsunfähiger
-
-1 Die vormundschaftliche Aufsichtsbehörde prüft auf Antrag der betroffenen Person,
-
-einer ihr nahe stehenden Person, ihres Vormunds oder der Vormundschaftsbehörde,
-ob die Voraussetzungen der Sterilisation erfüllt sind.
-2 Vor ihrem Entscheid ergreift sie folgende Massnahmen:
-
-a.
-
-Sie hört sowohl die betroffene Person als auch die dieser nahe stehenden
-Personen getrennt als Gesamtbehörde an.
-
-b.
-
-Sie lässt über die sozialen und die persönlichen Verhältnisse der betroffenen
-Person durch eine Fachperson einen Bericht erstellen.
-
-c.
-
-Sie holt über die Urteilsunfähigkeit der betroffenen Person und die Dauer
-dieses Zustands ein Gutachten einer Fachärztin oder eines Facharztes für
-Psychiatrie ein.
-
-Art. 9
-
-Gerichtliche Beurteilung des Entscheids der vormundschaftlichen
-Aufsichtsbehörde
-
-Die betroffene Person, eine ihr nahe stehende Person oder ihr Vormund kann den
-Entscheid der vormundschaftlichen Aufsichtsbehörde innerhalb von 30 Tagen nach
-seiner Eröffnung beim zuständigen kantonalen Gericht anfechten. ...4
-Art. 10
-
-Berichterstattung
-
-1 Wer einen Eingriff nach Artikel 2 Absatz 2 an einer urteilsunfähigen Person vor-
-
-genommen hat, meldet diesen innerhalb von zehn Tagen der vormundschaftlichen
-Aufsichtsbehörde.
-2 Wer eine entmündigte oder eine dauernd urteilsunfähige Person sterilisiert hat,
-
-meldet den Eingriff innerhalb von 30 Tagen dem für das Gesundheitswesen zuständigen Departement des Kantons oder der von diesem bezeichneten Stelle.
-3 Die Meldung darf keine Angaben enthalten, die auf bestimmte Personen schliessen
-
-lassen.
-
-4
-
-Satz aufgehoben durch Anhang Ziff. 16 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-
-3
-
-211.111.1
-
-Ergänzungs- und Ausführungserlasse zum ZGB
-
-3. Abschnitt: Referendum und Inkrafttreten
-Art. 11
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Juli 20055
-
-5
-
-4
-
-Präsidialentscheid vom 9. Juni 2005 (AS 2005 2502).
+[^1]: SR 101
+[^2]: BBl 2003 6311
+[^3]: BBl 2003 6355
+[^4]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^5]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^6]: Ausdruck gemäss Anhang Ziff. 6 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^7]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^8]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^9]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^10]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^11]: Präsidialentscheid vom 9. Juni 2005
