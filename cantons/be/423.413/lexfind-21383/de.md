@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.413"
 title: "Verordnung über die Regionalkonferenz Kulturförderung Emmental"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/117564/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/117571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21383"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung über die Regionalkonferenz Kulturförderung Emmental
 (RKKV Emmental)
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 13c, Artikel 13g und Artikel 17 des Kulturförderungsgesetzes vom 11. Februar 1975
-(KFG) [BSG 423.11],
+(KFG) [Aufgehoben durch Kantonales Kulturförderungsgesetz vom 12. 6. 2012, BSG 423.11] ,
 auf Antrag der Erziehungsdirektion,
 beschliesst:
 

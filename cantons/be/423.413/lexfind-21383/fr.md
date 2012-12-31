@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.413"
 title: "Verordnung über die Regionalkonferenz Kulturförderung Emmental"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/117564/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/117571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21383"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ sur la Conférence régionale de l'Emmental pour l'encouragement des
 activités culturelles (OCRC Emmental)
 Le Conseil-exécutif du canton de Berne,
 vu les articles 13c, 13g et 17 de la loi du 11 février 1975 sur l'encouragement des activités culturelles
-(LEAC) [RSB 423.11],
+(LEAC) [Abrogée par L du 12. 6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB 423.11] ,
 sur proposition de la Direction de l'instruction publique,
 arrête:
 
@@ -79,7 +79,7 @@ Bibliothèque de la Ville de Berthoud,
 
 c
 
-Verein Interessengemeinschaft Kulturschloss Burgdorf pour le Schlossmuseum et le Museum fur
+Verein Interessengemeinschaft Kulturschloss Burgdorf pour le Schlossmuseum et le Museum für
 Völkerkunde,
 
 d
