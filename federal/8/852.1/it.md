@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976"
 title: "Legge federale del 21 marzo 1973 sull'aiuto sociale e i prestiti ai cittadini svizzeri all'estero (LAPE)"
 short: "LAPE"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1976_1976_1976/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1976_1976_1976-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
