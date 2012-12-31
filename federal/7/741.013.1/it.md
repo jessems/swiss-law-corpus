@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Ordinanza dell'USTRA del 22 maggio 2008 concernente l'ordinanza sul controllo della circolazione stradale (OOCCS-USTRA)"
 short: "OOCCS-USTR"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,14 @@ della circolazione stradale
 741.013.1
 
 (OOCCS-USTRA)
-del 22 maggio 2008 (Stato 1° gennaio 2012)
+del 22 maggio 2008 (Stato 1° gennaio 2013)
 
 L’Ufficio federale delle strade (USTRA),
-d’intesa con la Direzione generale delle dogane, l’Ufficio federale di metrologia e
+d’intesa con la Direzione generale delle dogane, l’Istituto federale di metrologia1 e
 l’Ufficio federale dei trasporti,
 visti gli articoli 4 capoverso 5, 9 capoversi 2 e 3, 11 capoverso 3, 13 capoverso 3, 15
 capoverso 1, 18, 24 capoverso 4, 26 capoverso 5, 44 capoverso 2 e 45 capoverso 3
-dell’ordinanza del 28 marzo 20071 sul controllo della circolazione stradale (OCCS),
+dell’ordinanza del 28 marzo 20072 sul controllo della circolazione stradale (OCCS),
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -58,6 +58,9 @@ e di valutazione.
 
 RU 2008 2447
 1
+Nuova designazione giusta il n. I dell’O dell’USTRA del 26 nov. 2012, in vigore dal
+1° gen. 2013 (RU 2012 6801). Di detta mod. é tenuto conto in tutto il presente testo.
+2
 RS 741.013
 
 1
@@ -72,7 +75,7 @@ Procedure e sistemi di misurazione
 1 Le esigenze in materia di procedure e sistemi di misurazione e di apparecchi acces-
 
 sori cui viene fatto ricorso nel quadro di controlli della circolazione stradale per
-l’accertamento ufficiale di fatti, l’immissione sul mercato di detti sistemi e apparecchi, nonché i controlli seguenti sono retti dall’ordinanza del 15 febbraio 20062 sugli
+l’accertamento ufficiale di fatti, l’immissione sul mercato di detti sistemi e apparecchi, nonché i controlli seguenti sono retti dall’ordinanza del 15 febbraio 20063 sugli
 strumenti di misurazione e in eventuali ordinanze concernenti lo strumento di misurazione specifico.
 2 Chi utilizza un sistema di misurazione deve garantire che lo stesso sia conforme ai
 
@@ -82,7 +85,7 @@ all’approvazione, alla verificazione e alla marcatura di sistemi di misurazion
 3 Vanno osservati gli impieghi previsti, le condizioni di funzionamento e gli oneri
 
 stabiliti nel quadro dell’approvazione, nonché le istruzioni del produttore.
-4 …3
+4 …4
 
 Art. 4
 
@@ -94,7 +97,7 @@ in modo tale che i valori misurati possano essere attribuiti inequivocabilmente 
 solo veicolo o conducente.
 2 È considerato un accertamento di contravvenzioni mediante impianti di sorveglian-
 
-za automatici ai sensi dell’articolo 2 lettera b della legge del 24 giugno 19704 sulle
+za automatici ai sensi dell’articolo 2 lettera b della legge del 24 giugno 19705 sulle
 multe disciplinari l’accertamento fatto sulla scorta di materiale fotografico o filmico
 prodotto da un sistema di misurazione automatica.
 Art. 5
@@ -114,9 +117,9 @@ Tipi di misurazione
 Per i controlli della velocità vanno adottati anzitutto i seguenti tipi di misurazione:
 a.
 
-2
 3
 4
+5
 
 2
 
@@ -230,8 +233,7 @@ per misurazioni effettuate da un veicolo inseguitore, i margini di sicurezza
 definiti nella tabella dell’allegato 1; per misurazioni tramite veicolo inseguitore senza dispositivo di misurazione calibrato:
 1. 15 km/h per velocità fino a 100 km/h,
 2. 15 per cento per velocità superiori o uguali a 101 km/h,
-3. o un margine definito per il caso specifico dall’Ufficio federale di
-metrologia.
+3. o un margine definito per il caso specifico dall’Istituto federale di metrologia.
 
 2 In caso di registrazioni prodotte da odocronografi o registratori di fine percorso e
 
@@ -240,7 +242,7 @@ margini di sicurezza:
 a.
 
 10 km/h per odocronografi analogici (art. 100 cpv. 1 lett. b dell’O del 19 giu.
-19955 concernente le esigenze tecniche per i veicoli stradali, OETV) e per
+19956 concernente le esigenze tecniche per i veicoli stradali, OETV) e per
 registratori di fine percorso analogici;
 
 b.
@@ -270,7 +272,7 @@ Documentazione
 I valori misurati rilevati nell’ambito del superamento dei limiti di velocità devono
 essere documentati con supporti fotometrici assieme alla situazione del traffico. In
 casi motivati, l’USTRA può concedere deroghe.
-5
+6
 
 4
 
@@ -433,12 +435,12 @@ lunghezza: 10 cm.
 
 Capitolo 6: Controllo dell’abilità alla guida
 Sezione 1: Misurazioni del tasso alcolico nell’aria espirata
-Art. 17 e 186
+Art. 17 e 187
 Art. 19
 
 Istruzioni per l’uso
 
-Gli apparecchi di rilevazione dell’alcolemia7 devono essere impiegati in conformità
+Gli apparecchi di rilevazione dell’alcolemia8 devono essere impiegati in conformità
 alle istruzioni per l’uso fornite dal produttore.
 Art. 20
 
@@ -446,14 +448,16 @@ Margine di sicurezza
 
 Ai valori ottenuti con le misurazioni tramite apparecchi di rilevazione dell’alcolemia
 non si applica alcuna deduzione.
-Art. 218
+Art. 219
 
 Difetti di funzionamento
 
 In caso di difetti di funzionamento o dubbi circa l’esattezza delle misurazioni,
 l’apparecchio può essere impiegato nuovamente solo dopo essere stato sottoposto a
 una manutenzione secondo l’articolo 7 capoverso 1 lettera b dell’ordinanza del
-DFGP del 28 maggio 20119 sugli strumenti di misurazione dell’alcol nell’aria espirata (OMAA) e a una regolazione secondo l’articolo 7 capoverso 1 lettera c OMAA.
+DFGP del 28 maggio 201110 sugli strumenti di misurazione dell’alcol nell’aria
+espirata (OMAA) e a una regolazione secondo l’articolo 7 capoverso 1 lettera c
+OMAA.
 
 Sezione 2: Analisi del sangue e delle urine
 Art. 22
@@ -466,11 +470,11 @@ vendosi del rapporto di cui all’allegato 2.
 2 L’ordine di analisi per rilevare tracce di stupefacenti o medicamenti comporta
 
 anche un ordine per le analisi della concentrazione del tasso di alcolemia nel sangue,
-quando esiste il sospetto che la persona interessata, oltre a stupefacenti e medicamenti, abbia consumato anche alcol.
-6
+
 7
 8
 9
+10
 
 Abrogati dal n. I dell’O dell’USTRA del 7 nov. 2011, con effetto dal 1° gen. 2012
 (RU 2011 5645).
@@ -486,6 +490,7 @@ RS 941.210.4
 
 Circolazione stradale
 
+quando esiste il sospetto che la persona interessata, oltre a stupefacenti e medicamenti, abbia consumato anche alcol.
 3 L’autorità deve trasmettere al laboratorio tutti i dati e le informazioni necessarie,
 
 segnatamente il rapporto di un’eventuale visita medica di cui all’allegato 3.
@@ -637,7 +642,7 @@ Riconoscimento quale capo di laboratorio
 
 un diploma di una scuola universitaria o di una scuola universitaria professionale
 segnatamente in chimica, biochimica o farmacia, e vanta una particolare esperienza
-nel corrispondente campo specifico (analisi dell’alcolemia, tossicologia forense).10
+nel corrispondente campo specifico (analisi dell’alcolemia, tossicologia forense).11
 2 La domanda di riconoscimento deve essere corredata di un curriculum vitae e da
 
 una documentazione sulle attività professionali svolte.
@@ -666,7 +671,7 @@ lari.
 
 irregolarità, un audit può essere svolto in qualsiasi momento.
 
-10
+11
 
 10
 
@@ -683,14 +688,14 @@ interne volte a incrementare la qualità.
 4 Se
 
 un laboratorio è accreditato dal servizio d’accreditamento svizzero di cui
-all’articolo 5 dell’ordinanza del 17 giugno 199611 sull’accreditamento e sulla designazione, non vengono effettuati audit ai sensi del capoverso 1. Il laboratorio deve
+all’articolo 5 dell’ordinanza del 17 giugno 199612 sull’accreditamento e sulla designazione, non vengono effettuati audit ai sensi del capoverso 1. Il laboratorio deve
 tuttavia presentare una lista di controllo dopo ogni audit conformemente alle istruzioni dell’USTRA. Sono fatti salvi gli audit supplementari organizzati dall’USTRA
 in caso di indizi di irregolarità.
 
 Sezione 6: Prova della presenza di sostanze stupefacenti
 Art. 34
 La presenza delle sostanze stupefacenti di cui all’articolo 2 capoverso 2
-dell’ordinanza del 13 novembre 196212 sulle norme della circolazione stradale è
+dell’ordinanza del 13 novembre 196213 sulle norme della circolazione stradale è
 provata se i valori nel sangue raggiungono o superano i seguenti limiti:
 a.
 
@@ -749,8 +754,8 @@ sull’esecuzione del controllo (certificato di controllo). Essa dovrà contener
 le indicazioni di cui ai punti 1–5, 9 e 13 del rapporto di controllo nell’allegato 4 e
 riportare eventuali contestazioni attestate.
 
-11
 12
+13
 
 RS 946.512
 RS 741.11
@@ -800,19 +805,19 @@ impresa di trasporto stradale, le notifiche sono fatte mediante i moduli rilasci
 dall’Ufficio federale dei trasporti. Nei casi restanti, all’Ufficio federale dei trasporti
 è trasmessa una copia del rapporto di denuncia presentato all’autorità istruttoria.
 
-Capitolo 9: Disposizioni finali13
-Art. 38a14
+Capitolo 9: Disposizioni finali14
+Art. 38a15
 
 Disposizione transitoria della modifica del 7 novembre 2011
 
-Gli apparecchi di rilevazione dell’alcolemia che, secondo l’OMAA15, possono
+Gli apparecchi di rilevazione dell’alcolemia che, secondo l’OMAA16, possono
 essere immessi sul mercato secondo il diritto previgente fino al 31 dicembre 2012
-devono soddisfare i requisiti di cui all’articolo 17 capoversi 2 e 3 del diritto previgente16.
+devono soddisfare i requisiti di cui all’articolo 17 capoversi 2 e 3 del diritto previgente17.
 
-13
 14
 15
 16
+17
 
 12
 
@@ -829,11 +834,11 @@ Art. 39
 
 741.013.1
 
-Entrata in vigore17
+Entrata in vigore18
 
 La presente ordinanza entra in vigore il 1° ottobre 2008.
 
-17
+18
 
 Introdotto dal n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5645).
@@ -844,7 +849,7 @@ Introdotto dal n. I dell’O dell’USTRA del 7 nov. 2011, in vigore dal 1° gen
 
 Circolazione stradale
 
-Allegato 118
+Allegato 119
 (art. 8 cpv. 1 lett. g)
 
 Margine di sicurezza per misurazioni tramite veicolo inseguitore
@@ -965,7 +970,7 @@ In caso di velocità rilevata inferiore o uguale a 100 km/h, la deduzione del ma
 sicurezza è effettuata in km/h; in caso di velocità rilevata superiore a 100 km/h la
 deduzione del margine di sicurezza è effettuata in percentuale.
 
-18
+19
 
 RU 2008 2733
 
@@ -975,7 +980,7 @@ RU 2008 2733
 
 Controllo della circolazione stradale. O dell’USTRA
 
-Allegato 219
+Allegato 220
 (art. 22 cpv. 1 e 26 cpv. 1)
 
 Rapporto in caso di sospetta inabilità alla guida
@@ -1062,7 +1067,7 @@ Che cosa/quanto?
 
 43
 
-19
+20
 
 Fine dell’assunzione di alcol
 
@@ -1160,13 +1165,14 @@ b. se tali valori sono pari o superiori allo 0,50 ‰ ma inferiori all’1,10 �
 era alla guida di un veicolo senza motore o un ciclomotore;
 c. se tali valori sono pari o superiori allo 0,10 ‰ ma inferiori allo 0,80 ‰, se
 stava svolgendo l’attività di maestro conducente;
-d. se tali valori sono pari o superiori allo 0,10 ‰ ma inferiori allo 0,80 ‰, se
+
 16
 
 741.013.1
 
 Controllo della circolazione stradale. O dell’USTRA
 
+d. se tali valori sono pari o superiori allo 0,10 ‰ ma inferiori allo 0,80 ‰, se
 era alla guida di un veicolo a motore nel trasporto internazionale di viaggiatori concessionario o autorizzato.
 La misurazione del tasso sì
 alcolico nell’aria espirata è
