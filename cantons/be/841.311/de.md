@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.311"
 title: "Einführungsverordnung zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/103560/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/103566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19943"
 format: "pdf"
 ---
@@ -62,38 +62,42 @@ Vereinbarung für deren Rückerstattung abgeschlossen haben sowie
 
 c
 
-Heime ausserhalb des Kantons Bern, die der Interkantonalen Vereinbarung vom 20. September
-2002 für soziale Einrichtungen (IVSE) [BSG 862.71] unterstellt sind.
+Heime ausserhalb des Kantons Bern, die im Standortkanton als Heim im Sinne von Artikel 25a
+der Verordnung des Bundesrates vom 15. Januar 1971 über die Ergänzungsleistungen zur
+Alters-, Hinterlassenen- und Invalidenversicherung (ELV) [SR 831.301] gelten und nicht unter
+Buchstabe a fallen. [Fassung vom 17. 10. 2012]
 
 Art. 3 [Fassung vom 26. 10. 2011]
 2. Heime und Spitäler der Spital- und Pflegeheimliste des Kantons Bern
 1 Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital der Spital- und Pflegeheimliste
 
 des Kantons Bern leben (Art. 2 Bst. a), werden als Ausgaben folgende täglichen Höchstbeträge anerkannt:
+[Fassung vom 17. 10. 2012]
+
 CHF
 a
 
 Pflegestufe 0
 
-160.95
+161.50
 
 b
 
 Pflegestufe 1
 
-162.05
+162.80
 
 c
 
 Pflegestufe 2
 
-173.70
+174.65
 
 d
 
 Pflegestufe 3 bis 12
 
-182.55
+183.10
 
 2 Der Pflegeaufwand ist mit dem Bewohnerbeurteilungssystem BESA (Bewohnerinnen-Einstufungs- und
 
@@ -139,9 +143,9 @@ zu übertragen, der von der Ausgleichskasse des Kantons Bern (AKB) anerkannt ist
 durch die Heim- beziehungsweise Spitalleitung zu bestätigen.
 Art. 5 [Fassung vom 11. 8. 2010]
 5. Heime nach Artikel 2 Buchstabe c [Fassung vom 26. 10. 2011]
+
 Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital nach Artikel 2 Buchstabe c leben,
 wird als täglicher Höchstbetrag 135 Franken anerkannt.
-
 Art. 6
 Persönliche Auslagen
 Für Personen, die dauernd oder längere Zeit in einem Heim oder Spital gemäss Artikel 3, 4 oder 5 leben,
@@ -197,9 +201,9 @@ Zeitlich massgebende Kosten
 Die Krankheits- und Behinderungskosten werden für das Kalenderjahr vergütet, in dem die
 Rechnungsstellung erfolgt ist.
 Art. 13
+
 Abklärung der Wirtschaftlichkeit und Zweckmässigkeit
 Die AKB kann im Einzelfall die Wirtschaftlichkeit und Zweckmässigkeit von Leistungen durch Fachstellen
-
 abklären lassen.
 2.2 Die einzelnen Kostenarten
 Art. 14
@@ -229,18 +233,63 @@ erbrachte notwendige Grundpflege im Sinne von Artikel 7 Absatz 2 Buchstabe c Zif
 
 werden mit 25 Franken pro Stunde und höchstens 9600 Franken pro Jahr vergütet, wenn die oder der
 Familienangehörige nicht in die EL-Berechnung eingeschlossen ist.
-Art. 16
+Art. 16 [Fassung vom 17. 10. 2012]
 2. Hilfe und Betreuung zu Hause
-1 Ausgewiesene Kosten für die Hilfe und Betreuung zu Hause, die infolge Alter, Invalidität, Unfall oder
+1 Als Hilfe und Betreuung zu Hause gelten
 
-Krankheit notwendig ist, werden vergütet.
-2 Hat ein öffentlicher oder gemeinnütziger Träger einen nach Einkommens- und Vermögensverhältnissen
+a
+
+die Kontrollgänge zur Verzögerung oder Vermeidung eines Heim- oder Spitaleintritts bei
+Personen mit kognitiven Einschränkungen oder psychischen Erkrankungen, die alleine leben und
+ab und zu eine geringfügige Überwachung oder Kontrolle benötigen,
+
+b
+
+die Begleitung auf Spaziergängen ausser Haus zur Erhaltung der Mobilität, zum Kontakt mit der
+Aussenwelt und zur Prävention von Immobilität, sozialer Isolation und psychischen Krisen,
+
+c
+
+die Hilfestellung bei Bewegungsabläufen ausserhalb von therapeutischen Sequenzen zur
+Erhaltung oder Wiedererlangung von Fähigkeiten oder der Selbstständigkeit,
+
+d
+
+die Präsenz einer Person zur punktuellen Entlastung von betreuenden Familienangehörigen bei
+Sterbenden als Ergänzung zu Palliative-Care-Leistungen und bei erwachsenen Personen mit
+kognitiven Einschränkungen, die eine ständige Überwachung benötigen, und
+
+e
+
+die Installation, die Miete und die Wartung eines Notrufsystems bei sturzgefährdeten Personen
+zur Vermeidung eines Heim- oder Spitaleintritts.
+
+2 Anspruch auf Leistungen nach Absatz 1 haben Personen, die
+
+a
+
+eine Hilflosenentschädigung beziehen und
+
+b
+
+mit einem detaillierten Arztzeugnis nachweisen, inwieweit sie die Voraussetzungen nach Absatz
+1 erfüllen.
+
+3 Anspruch auf die Leistung nach Absatz 1 Buchstabe d haben auch Personen, die keine
+
+Hilflosenentschädigung beziehen, wenn sie an einer progredienten, weit fortgeschrittenen Krankheit leiden
+und zu der Zeit, in der die Erkrankung nicht mehr auf eine kurative Behandlung anspricht, nur noch eine
+begrenzte Lebenserwartung haben. Der Bedarf an dieser Leistung ist mit einem detaillierten Arztzeugnis
+nachzuweisen, aus dem hervorgeht, inwieweit die Voraussetzungen nach Absatz 1 Buchstabe d erfüllt
+sind.
+
+4 Hat ein öffentlicher oder gemeinnütziger Träger einen nach Einkommens- und Vermögensverhältnissen
 
 abgestuften Tarif, wird der tiefste Tarif angewendet.
-3 Die Kosten für Leistungen von privaten Trägern werden vergütet, wenn die Kosten jenen von
+5 Die Kosten für Leistungen von privaten Trägern werden vergütet, wenn die Kosten jenen von
 
 öffentlichen oder gemeinnützigen Trägern entsprechen.
-4 Die Kosten für Leistungen von Familienangehörigen werden mit 25 Franken pro Stunde und höchstens
+6 Die Kosten für Leistungen von Familienangehörigen werden mit 25 Franken pro Stunde und höchstens
 
 im Umfang der Erwerbseinbusse vergütet, wenn die oder der Familienangehörige
 a
@@ -269,7 +318,6 @@ Franken pro Stunde und höchstens 4800 Franken pro Jahr.
 Art. 18
 4. Hilfe, Pflege und Betreuung von Personen mit schwerer oder mittelschwerer Hilflosigkeit durch direkt
 angestelltes Personal
-
 1 Kosten für arbeitsvertraglich direkt angestelltes Personal für Pflege und Betreuung werden zu Hause
 
 wohnenden Bezügerinnen und Bezügern einer Hilflosenentschädigung für schwere oder mittelschwere
@@ -394,6 +442,7 @@ Art. 25
 3. Vergütung bei Hilfsmitteln der AHV
 Bezügerinnen und Bezüger von Altersrenten der AHV haben Anspruch auf die Vergütung eines Drittels
 des von der AHV geleisteten Kostenbeitrags für Hilfsmittel, die im Anhang zur Verordnung des EDI vom
+
 28. August 1978 über die Abgabe von Hilfsmitteln durch die Altersversicherung (HVA) [SR 831.135.1]
 aufgeführt sind.
 Art. 26
@@ -417,7 +466,6 @@ Für die Vergütung der Reparatur-, Anpassungs-, Erneuerungs- und Gebrauchstrain
 Bestimmungen der HVI sinngemäss anwendbar.
 Art. 29
 Kostenbeteiligung nach Artikel 64 KVG
-
 1 Vergütet wird die Kostenbeteiligung nach Artikel 64 KVG für Leistungen, die die obligatorische
 
 Krankenversicherung nach Artikel 24 KVG übernimmt.
@@ -452,6 +500,7 @@ Entscheid mit Verfügung.
 2 Die AKB überweist die Ergänzungsleistungen grundsätzlich auf ein Bank- oder Postkonto. In einzelnen
 
 Fällen kann sie
+
 a
 
 die Ergänzungsleistungen bar über die Post oder die AHV-Zweigstelle auszahlen und die
@@ -483,7 +532,6 @@ Erdbebenertüchtigung ausgerichtet worden sind.
 
 Fürsorgedirektion eine Rückerstattungsvereinbarung abzuschliessen. Diese tritt am 1. Januar 2011 in
 Kraft.
-
 3 Mit Abschluss der Rückerstattungsvereinbarung gelten insbesondere folgende Bedingungen:
 
 a
@@ -551,7 +599,14 @@ e
 
 alle Mahlzeiten und die Wohnungsreinigung in der Taxe inbegriffen sind.
 
-2 Als anrechenbare Ausgabe werden höchstens 115 Franken anerkannt. [Fassung vom 8. 12. 2010]
+2 Bei Personen, die vor dem 1. Januar 2013 in einer an ein Heim angegliederten Wohnung nach Absatz 1
+
+gelebt und jährliche Ergänzungsleistungen bezogen haben und weiterhin in einer solchen Wohnung leben,
+gilt die Wohnung auch nach dem 1. Januar 2013 als Teil eines anerkannten Heims. [Fassung vom 17. 10.
+2012]
+3 Als anrechenbare Ausgabe werden höchstens 115 Franken anerkannt. [Entspricht dem bisherigen Absatz
+
+2]
 
 Art. 35
 Änderung von Erlassen
@@ -562,7 +617,6 @@ Art. 36
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 Bern, 16. September 2009
-
 Im Namen des Regierungsrates
 Der Präsident: Käser
 Der Staatsschreiber: Nuspliger
@@ -699,18 +753,6 @@ d
 
 Abspielgeräte für Tonträger
 
-Sofern die Eignung der
-versicherten Person als
-Führhundehalterin oder -halter
-erwiesen ist und sie sich dank
-dieser Hilfe ausserhalb des
-Hauses selbstständig
-fortbewegen kann.
-
-Zum Abspielen von auf
-Tonträgern gesprochener
-Literatur.
-
 1.4
 
 Hilfsmittel für den Kontakt mit der
@@ -764,6 +806,18 @@ kann.
 
 Pflegehilfsgeräte
 
+Sofern die Eignung der
+versicherten Person als
+Führhundehalterin oder -halter
+erwiesen ist und sie sich dank
+dieser Hilfe ausserhalb des
+Hauses selbstständig
+fortbewegen kann.
+
+Zum Abspielen von auf
+Tonträgern gesprochener
+Literatur.
+
 a
 
 Automatische Zusätze zu
@@ -810,7 +864,17 @@ BAG 09–141, in Kraft am 1. 1. 2010
 11.8.2010 EV
 BAG 10–63, in Kraft am 1. 1. 2011
 8.12.2010 EV
-
 BAG 11–3, in Kraft am 1. 1. 2011
 26.10.2011 EV
 BAG 11–127, in Kraft am 1. 1. 2012
+17.10.2012 EV
+BAG 12–87, in Kraft am 1. 1. 2013 [Vom Eidgenössischen Departement des Innern EDI genehmigt am 12.
+November 2012 (BAG 12–107)]
+
+Übergangsbestimmungen
+1. Die Vergütung der Hilfe und Betreuung zu Hause, für die die Rechnungsstellung bis am 31.
+Dezember 2012 erfolgt ist, richtet sich nach dem bisherigen Artikel 16 EV ELG.
+2. Personen, bei denen für die Hilfe und Betreuung zu Hause eine Rechnungsstellung im Jahr 2012
+erfolgt ist, müssen für die Vergütung der Hilfe und Betreuung zu Hause, für die die
+Rechnungsstellung zwischen dem 1. Januar 2013 und dem 31. Dezember 2014 erfolgt, die
+Voraussetzung nach Artikel 16 Absatz 2 Buchstabe a EV ELG nicht erfüllen.
