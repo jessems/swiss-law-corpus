@@ -3,312 +3,771 @@ jurisdiction: "BE"
 number: "761.611"
 title: "Gesetz über die Besteuerung der Strassenfahrzeuge"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/106478/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/106496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20248"
 format: "pdf"
 ---
 
+1
+
 761.611
-12 mars 1998
 
 Loi
 sur l'imposition des véhicules routiers (LIV)
+du 12.03.1998 (état au 01.01.2013)
+
 Le Grand Conseil du canton de Berne,
-vu l'article 103, 2e alinéa de la Constitution du canton de Berne [RSB 101.1] et l'article 105 de la loi
-fédérale du 19 décembre 1958 sur la circulation routière (LCR) [RS 741.01],
+vu l'article 103, 2e alinéa de la Constitution du canton de Berne 1) et l'article 105
+de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) 2),
 sur proposition du Conseil-exécutif,
 arrête:
-I. Généralités
-Article premier
-La présente loi règle le prélèvement et la perception des taxes cantonales sur la circulation routière et la
-compétence de percevoir les redevances fédérales sur la circulation routière.
-II. Taxes cantonales sur la circulation routière
+
+1 Généralités
+Art. 1
+1
+La présente loi règle le prélèvement et la perception des taxes cantonales sur
+la circulation routière et la compétence de percevoir les redevances fédérales
+sur la circulation routière.
+
+2 Taxes cantonales sur la circulation routière
 Art. 2
 Objectif
+1
 Le produit net des taxes sur la circulation routière sert
 a
-
-à construire, à aménager et à transformer des installations routières;
-
 b
-
-à entretenir et à exploiter des installations routières;
-
 c
-
-à assurer la sécurité de la circulation;
-
 d
-
-à prendre, en rapport avec les installations routières, les mesures nécessaires à la protection de
-l'environnement, du paysage et des sites;
-
 e
 
+à construire, à aménager et à transformer des installations routières;
+à entretenir et à exploiter des installations routières;
+à assurer la sécurité de la circulation;
+à prendre, en rapport avec les installations routières, les mesures
+nécessaires à la protection de l'environnement, du paysage et des sites;
 à promouvoir un trafic respectueux de l'environnement.
 
 Art. 3
 Personnes assujetties aux taxes sur la circulation routière
-1 Le détenteur ou la détentrice d'un véhicule et le détenteur ou la détentrice d'un permis de circulation
+1
+Le détenteur ou la détentrice d'un véhicule et le détenteur ou la détentrice
+d'un permis de circulation collectif ou d'un permis de circulation à court terme
+sont assujettis aux taxes sur la circulation routière.
 
-collectif ou d'un permis de circulation à court terme sont assujettis aux taxes sur la circulation routière.
-2 Sont exonérés des taxes sur la circulation routière
+1)
+
+RSB 101.1
+RS 741.01
+* Tableaux des modifications à la fin du document
+98-60
+2)
+
+761.611
+2
 
 a
-
-la Confédération, l'imposition des véhicules routiers utilisés hors service étant réservée;
-
 b
-
-les personnes jouissant de l'exterritorialité selon les conventions internationales;
-
 c
-
-les entreprises de transport automobile concessionnaires dans la mesure où les véhicules sont
-affectés au trafic de ligne;
-
 d
 
-les détenteurs et détentrices de véhicules à moteur, pour un seul véhicule à moteur par ménage
-si eux-mêmes ou une tierce personne faisant ménage commun ont besoin d'un véhicule à
-moteur pour cause d'invalidité.
+2
+
+Sont exonérés des taxes sur la circulation routière
+la Confédération, l'imposition des véhicules routiers utilisés hors service
+étant réservée;
+les personnes jouissant de l'exterritorialité selon les conventions
+internationales;
+les entreprises de transport automobile concessionnaires dans la mesure
+où les véhicules sont affectés au trafic de ligne;
+les détenteurs et détentrices de véhicules à moteur, pour un seul véhicule
+à moteur par ménage si eux-mêmes ou une tierce personne faisant
+ménage commun ont besoin d'un véhicule à moteur pour cause
+d'invalidité.
 
 Art. 4
 Objet des taxes sur la circulation routière
-1 Sont soumis aux taxes sur la circulation routière les véhicules routiers stationnés dans le canton de
+1
+Sont soumis aux taxes sur la circulation routière les véhicules routiers
+stationnés dans le canton de Berne qui, en vertu de la législation fédérale,
+doivent être munis d'un permis de circulation et qui circulent sur les voies
+publiques.
+2
 
-Berne qui, en vertu de la législation fédérale, doivent être munis d'un permis de circulation et qui circulent
-sur les voies publiques.
-2 Les cycles et les véhicules qui leur sont assimilés sont exonérés de ces taxes.
-
+Les cycles et les véhicules qui leur sont assimilés sont exonérés de ces
+taxes.
 Art. 5
-
 Calcul des taxes sur la circulation routière
-1 La taxe normale est calculée selon le poids total
-
+1
+La taxe normale est calculée selon le poids total
 a
-
-pour les voitures automobiles légères,
-
 b
 
-pour les voitures automobiles lourdes, les véhicules articulés, les tracteurs, les chariots à moteur,
-les monoaxes, les machines de travail et les véhicules automobiles agricoles,
-
+pour les voitures automobiles légères,
+pour les voitures automobiles lourdes, les véhicules articulés, les
+tracteurs, les chariots à moteur, les monoaxes, les machines de travail et
+les véhicules automobiles agricoles,
 c
-
 pour les motocycles légers et les motocycles,
-
 d
-
 pour les remorques,
-
 e
+pour les véhicules automobiles à propulsion électrique munis d'une
+batterie.
+2
+La taxe normale est calculée selon une taxe forfaitaire pour l'utilisation d'un
+permis de circulation collectif.
+3
 
-pour les véhicules automobiles à propulsion électrique munis d'une batterie.
+La taxe normale est calculée sur le nombre de jours durant lequel un véhicule
+a été autorisé à circuler.
+4
 
-2 La taxe normale est calculée selon une taxe forfaitaire pour l'utilisation d'un permis de circulation
+Outre la taxe normale, des bonifications peuvent être accordées afin
+d’encourager l’utilisation de véhicules plus efficaces sur le plan de la
+consommation, de l’énergie et des émissions. *
 
-collectif.
-3 La taxe normale est calculée sur le nombre de jours durant lequel un véhicule a été autorisé à circuler.
+3
 
-Art. 6
+761.611
+
+Art. 6 *
 Période de taxation
+1
 La période de taxation est l'année civile.
 Art. 7
 Taxe normale sur les voitures automobiles légères
-1 La taxe de base sur les voitures automobiles légères s'élève à 36 centimes par kilogramme pour les
+1
+La taxe de base sur les voitures automobiles légères s'élève à 24 centimes
+par kilogramme pour les 1000 premiers kilogrammes. *
+2
 
-1000 premiers kilogrammes.
-2 Un supplément est perçu pour chaque tranche suivante de 1000 kilogrammes. Celui-ci est égal à 86
-
-pour cent du taux appliqué à la tranche précédente.
+Un supplément est perçu pour chaque tranche suivante de 1000
+kilogrammes. Celui-ci est égal à 86 pour cent du taux appliqué à la tranche
+précédente.
 Art. 8
-Taxe normale sur les voitures automobiles lourdes et les autres véhicules selon l'article 5, 1er alinéa, lettre
-b
-1 La taxe de base sur les voitures automobiles lourdes et sur les autres véhicules énoncés à l'article 5, 1e
 
-alinéa, lettre b s'élève à 36 centimes par kilogramme sur les 1000 premiers kilogrammes.
-2 Un supplément est perçu pour chaque tranche suivante de 1000 kilogrammes. Celui-ci est égal à 86
+Taxe normale sur les voitures automobiles lourdes et les autres
+véhicules selon l'article 5, 1er alinéa, lettre b
+1
+La taxe de base sur les voitures automobiles lourdes et sur les autres
+véhicules énoncés à l'article 5, 1er alinéa, lettre b s'élève à 24 centimes par
+kilogramme sur les 1000 premiers kilogrammes. *
+2
 
-pour cent du taux appliqué à la tranche précédente.
-3 Un quart de la taxe normale est perçu sur
+Un supplément est perçu pour chaque tranche suivante de 1000
+kilogrammes. Celui-ci est égal à 86 pour cent du taux appliqué à la tranche
+précédente.
+3
+
+Un quart de la taxe normale est perçu sur
 
 a
+b
 
 les chariots à moteur industriels,
-
-b
-
 les monoaxes industriels.
-
-4 Un huitième de la taxe normale est perçu sur
-
+4
+Un huitième de la taxe normale est perçu sur
 a
+b
+c
 
 les véhicules automobiles agricoles,
-
-b
-
 les chariots de travail,
-
-c
-
 les machines de travail.
-
-5 Les monoaxes agricoles sont exonérés de la taxe.
-
-Art. 9
+5
+Les monoaxes agricoles sont exonérés de la taxe.
+Art. 9 *
 Taxe normale sur les motocycles légers et les motocycles
-1 La taxe de base sur les motocycles légers et les motocycles s'élève à 36 centimes par kilogramme pour
-
-les 1000 premiers kilogrammes.
-2 La moitié de la taxe de base est perçue sur les motocycles et les motocycles légers à propulsion
-
-électrique munis d'une batterie.
+1
+La taxe de base sur les motocycles légers et les motocycles s’élève à 24
+centimes par kilogramme pour les 1000 premiers kilogrammes.
 Art. 10
 Taxe normale sur les remorques
+1
+La taxe de base sur les remorques s'élève à 12 centimes par kilogramme
+pour les 1000 premiers kilogrammes. *
 
-1 La taxe de base sur les remorques s'élève à 18 centimes par kilogramme pour les 1000 premiers
+761.611
 
-kilogrammes.
-2 Un supplément est perçu pour chaque tranche suivante de 1000 kilogrammes, et jusqu’à un poids total
+4
 
-de 3500 kilogrammes. Ce supplément est égal à 86 pour cent du taux appliqué à la tranche précédente.
-Pour les remorques d’un poids total supérieur à 3500 kilogrammes, il est perçu l’impôt dû pour une
-remorque d’un poids total de 3500 kilogrammes. [Teneur du 27. 3. 2006]
-3 Un quart de la taxe normale est perçu sur
+2
+
+Un supplément est perçu pour chaque tranche suivante de 1000
+kilogrammes, et jusqu’à un poids total de 3500 kilogrammes. Ce supplément
+est égal à 86 pour cent du taux appliqué à la tranche précédente. Pour les
+remorques d’un poids total supérieur à 3500 kilogrammes, il est perçu l’impôt
+dû pour une remorque d’un poids total de 3500 kilogrammes. *
+3
+
+Un quart de la taxe normale est perçu sur
 
 a
+b
+c
 
 les remorques attelées à des machines de travail,
-
-b
-
 les remorques de travail,
-
-c
-
 les roulottes de forains.
-
-4 Les remorques agricoles sont exonérées de la taxe.
-
+4
+Les remorques agricoles sont exonérées de la taxe.
 Art. 11
-Taxe normale sur les véhicules à propulsion électrique munis de batteries
-1 La taxe de base sur les véhicules à propulsion électrique munis de batteries s'élève à 18 centimes par
 
-kilogramme pour les 1000 premiers kilogrammes.
-2 Un supplément est perçu pour chaque tranche suivante de 1000 kilogrammes. Celui-ci est égal à 86
+Taxe normale sur les véhicules à propulsion électrique munis de
+batteries
+1
+La taxe de base sur les véhicules à propulsion électrique munis de batteries
+s'élève à 12 centimes par kilogramme pour les 1000 premiers kilogrammes. *
+2
 
-pour cent du taux appliqué à la tranche précédente.
+Un supplément est perçu pour chaque tranche suivante de 1000
+kilogrammes. Celui-ci est égal à 86 pour cent du taux appliqué à la tranche
+précédente.
 Art. 12
-Taxe normale pour l'utilisation d'un permis de circulation collectif
-La taxe normale pour l'utilisation d'un permis de circulation collectif et de plaques professionnelles s'élève
-à
-a
-
-1000 francs pour les voitures automobiles,
-
+Taxe normale pour l’utilisation d’un permis de circulation collectif
+1
+La taxe normale pour l’utilisation d’un permis de circulation collectif et de
+plaques professionnelles s’élève à
+a*
 b
 
+500 francs pour les voitures automobiles,
 250 francs pour toutes les autres catégories de véhicules.
 
-Art. 13
-Taxe sur les permis à court terme
-Une taxe forfaitaire de 30 francs est perçue pour la délivrance d'un permis à court terme.
-Art. 14
-Taxe sur les véhicules munis de plaques interchangeables
-Lorsque deux ou plusieurs véhicules sont immatriculés avec un jeu de plaques interchangeables, la taxe
-est due pour le véhicule dont la taxe normale est la plus élevée.
-Art. 15
-Taxe sur les véhicules de remplacement
-Lorsque le détenteur ou la détentrice remplace son véhicule par un autre au sens des prescriptions
-fédérales, seule la taxe sur le véhicule remplacé est due.
-Art. 16
-Taxe sur les véhicules à carrosserie interchangeable
-Les véhicules à carrosserie interchangeable sont imposés selon le taux applicable à la catégorie de
-véhicule dont la taxe annuelle est la plus élevée.
-Art. 17
-Rabais accordé pour les grands parcs de véhicules
-Le Conseil-exécutif peut arrêter par voie d'ordonnance qu'un rabais de 5 à 10 pour cent soit restitué au
-début de la période fiscale aux détenteurs et détentrices de véhicules qui se sont acquittés durant la
-période fiscale précédente de taxes sur la circulation routière atteignant entre 50 000 et 100 000 francs. Si
-ces taxes payées pour une année excèdent 100 000 francs, le Conseil-exécutif peut arrêter un rabais de
-10 à 20 pour cent sur le montant excédentaire.
+Art. 12a *
+1
+L’imposition prévoit des bonifications pour l’utilisation de véhicules plus
+efficaces sur le plan de la consommation, de l’énergie et des émissions.
+2
 
-Art. 17a [Introduit le 27. 3. 2006]
-Forfait
-Le Conseil-exécutif ou l’autorité désignée par lui peut convenir avec les détenteurs ou détentrices
-concernés d’un impôt forfaitaire pour les flottes de véhicules dont le lieu de stationnement ne peut être
-déterminé qu’au prix d’un travail administratif très important en raison de l’engagement intercantonal ou
-international de ces véhicules.
-III. Déclaration obligatoire
-Art. 18
-1 Le détenteur ou la détentrice d'un véhicule est tenue de déclarer à l'Office de la circulation routière et de
+L’appréciation de l’efficacité se fonde sur le système d’évaluation (catégories
+d’efficacité) de la Confédération.
+3
 
-la navigation, avant la mise en circulation du véhicule, les faits déterminants pour son assujettissement à
-la taxation cantonale ou fédérale ou pour une modification de la taxation.
-2 Si la personne assujettie omet intentionnellement ou par négligence cette déclaration, il est perçu un
-
-émolument s'élevant à 200 francs par cas d'omission.
-3 Il n'est pas procédé à une taxation supplémentaire si le véhicule a été mis en circulation durant moins de
-
-14 jours.
-IV. Exécution et voies de droit
-Art. 19
-Compétence
-1 La Direction de la police et des affaires militaires veille à l'exécution des prescriptions relatives à la
-
-perception des taxes cantonales et des redevances fédérales sur la circulation routière.
-2 Dans l'intérêt d'une perception simplifiée sur le plan suisse de la redevance sur les routes nationales, la
-
-Direction de la police et des affaires militaires peut conclure des contrats avec des tiers afin que ceux-ci se
-chargent notamment de la vente des vignettes autoroutières et de la comptabilité y relative.
-Art. 20
-Voies de droit
-1 Les décisions prononcées en application de la présente loi peuvent être attaquées par voie d'opposition.
-2 La procédure de recours est régie par les prescriptions cantonales et fédérales sur la procédure et la
-
-juridiction administratives.
-Art. 21
-Dispositions d'exécution et droit complémentaire
-1 Le Conseil-exécutif arrête les dispositions d'exécution nécessaires.
-2 Il peut arrêter par voie d'ordonnance des prescriptions complémentaires relatives aux
-
+Les véhicules mis en circulation à partir du 1 er janvier 2013 font l’objet des
+bonifications suivantes (pourcentage de la taxe normale): *
 a
-
-facilités de paiement,
-
 b
 
-amortissements de créances,
+Catégorie d'efficacité A:
+bonification 40 pour cent
+Catégorie d'efficacité B:
+bonification 20 pour cent
+4
+La bonification pour les véhicules à propulsion électrique munis de batteries
+est de 60 pour cent de la taxe normale.
 
+5
+
+761.611
+
+5
+
+Les bonifications sont accordées pour l’année en cours ainsi que les trois
+années suivant la mise en circulation.
+Art. 12b *
+1
+Pour les véhicules qui ne sont pas clairement classés dans les catégories A
+ou B selon le système d’évaluation de la Confédération (p.ex. importation
+directe, variantes sur le certificat de conformité), le détenteur ou la détentrice
+doit fournir des bases d’appréciation permettant de déterminer cette catégorie
+sans autre mesure ou expertise.
+2
+
+Si, après la mise en circulation, la preuve est apportée que le véhicule doit
+appartenir à une catégorie plus efficace, l’imposition est corrigée depuis la
+mise en circulation, mais au plus depuis le début de la période d’imposition en
+cours. Les montants versés en trop sont crédités.
+Art. 12c *
+1
+Pour les véhicules qui ne sont pas classés dans le système d’évaluation de la
+Confédération, le Conseil-exécutif peut fixer par voie d’ordonnance des
+bonifications au sens de l’article 12a si
+a
+
+ces véhicules peuvent être considérés, au vu de la réception par type,
+comme particulièrement efficaces sur le plan de la consommation, de
+l’énergie et des émissions, et
+b
+qu’il n’y ait pas lieu de s’attendre, au vu de leurs caractéristiques
+techniques, à ce qu’ils soient intégrés au système d’évaluation.
+2
+La bonification pour les véhicules mentionnés à l’alinéa 1 est de 20 à 40 pour
+cent de la taxe normale.
+Art. 12d * Révocation et restitution de bonifications
+1
+Le Conseil-exécutif peut prévoir la révocation et la restitution de bonifications
+accordées à tort. Ceci s’applique notamment aux cas où des modifications
+techniques apportées au véhicule ont une influence négative considérable sur
+les caractéristiques de consommation et d’émissions du type de véhicule.
+Art. 13
+Taxe sur les permis à court terme
+1
+Une taxe forfaitaire de 30 francs est perçue pour la délivrance d'un permis à
+court terme.
+
+761.611
+
+6
+
+Art. 14
+Taxe sur les véhicules munis de plaques interchangeables
+1
+Lorsque deux ou plusieurs véhicules sont immatriculés avec un jeu de
+plaques interchangeables, la taxe est due pour le véhicule dont la taxe
+annuelle est la plus élevée. *
+Art. 15
+Taxe sur les véhicules de remplacement
+1
+Lorsque le détenteur ou la détentrice remplace son véhicule par un autre au
+sens des prescriptions fédérales, seule la taxe sur le véhicule remplacé est
+due.
+Art. 16
+Taxe sur les véhicules à carrosserie interchangeable
+1
+Les véhicules à carrosserie interchangeable sont imposés selon le taux
+applicable à la catégorie de véhicule dont la taxe annuelle est la plus élevée.
+Art. 17
+Rabais accordé pour les grands parcs de véhicules
+1
+Le Conseil-exécutif peut arrêter par voie d'ordonnance qu'un rabais de 5 à 10
+pour cent soit restitué au début de la période fiscale aux détenteurs et
+détentrices de véhicules qui se sont acquittés durant la période fiscale
+précédente de taxes sur la circulation routière atteignant entre 50 000 et 100
+000 francs. Si ces taxes payées pour une année excèdent 100 000 francs, le
+Conseil-exécutif peut arrêter un rabais de 10 à 20 pour cent sur le montant
+excédentaire.
+Art. 17a * Forfait
+1
+Le Conseil-exécutif ou l’autorité désignée par lui peut convenir avec les
+détenteurs ou détentrices concernés d’un impôt forfaitaire pour les flottes de
+véhicules dont le lieu de stationnement ne peut être déterminé qu’au prix d’un
+travail administratif très important en raison de l’engagement intercantonal ou
+international de ces véhicules.
+
+3 Déclaration obligatoire
+Art. 18
+1
+Le détenteur ou la détentrice d'un véhicule est tenue de déclarer à l'Office de
+la circulation routière et de la navigation, avant la mise en circulation du
+véhicule, les faits déterminants pour son assujettissement à la taxation
+cantonale ou fédérale ou pour une modification de la taxation.
+
+7
+
+761.611
+
+2
+
+Si la personne assujettie omet intentionnellement ou par négligence cette
+déclaration, il est perçu un émolument s'élevant à 200 francs par cas
+d'omission.
+3
+
+Il n'est pas procédé à une taxation supplémentaire si le véhicule a été mis en
+circulation durant moins de 14 jours.
+
+4 Exécution et voies de droit
+Art. 19
+Compétence
+1
+La Direction de la police et des affaires militaires veille à l'exécution des
+prescriptions relatives à la perception des taxes cantonales et des redevances
+fédérales sur la circulation routière.
+2
+
+Dans l'intérêt d'une perception simplifiée sur le plan suisse de la redevance
+sur les routes nationales, la Direction de la police et des affaires militaires peut
+conclure des contrats avec des tiers afin que ceux-ci se chargent notamment
+de la vente des vignettes autoroutières et de la comptabilité y relative.
+Art. 19a * Prescription
+1
+La taxe est prescrite cinq ans après l’échéance de la période de taxation.
+2
+
+Les dispositions du Code des obligations1) s’appliquent par analogie à
+l’interruption de la prescription de la taxe. La prescription est en outre
+interrompue par tout acte de recouvrement.
+3
+
+La prescription est suspendue durant la période où la personne qui doit
+verser la taxe n’a pas de domicile en Suisse ou ne peut, pour d’autres raisons,
+être l’objet de poursuites.
+Art. 19b * Remboursement
+1
+Si l’obligation de verser la taxe devient caduque pendant la période
+d’imposition, il existe un droit au remboursement.
+2
+
+Ce droit se périme cinq ans après l’apparition du motif de remboursement.
+
+Art. 20
+Voies de droit
+1
+Les décisions prononcées en application de la présente loi peuvent être
+attaquées par voie d'opposition.
+2
+
+La procédure de recours est régie par les prescriptions cantonales et
+fédérales sur la procédure et la juridiction administratives.
+1)
+
+RS 220
+
+761.611
+
+8
+
+Art. 21
+Dispositions d'exécution et droit complémentaire
+1
+Le Conseil-exécutif arrête les dispositions d'exécution nécessaires.
+2
+
+Il peut arrêter par voie d'ordonnance des prescriptions complémentaires
+relatives aux
+a
+b
 c
+d*
+e*
+f*
 
-remises de taxes.
+facilités de paiement,
+amortissements de créances,
+remises de taxes,
+montants minimaux pour la perception et le remboursement des taxes,
+avances et versement en espèces des taxes,
+révisions de la taxation et révocations des décisions.
 
-V. Dispositions finales
+5 Dispositions finales
 Art. 22
 Modification d'un acte législatif
-La loi du 4 mars 1973 sur la circulation routière et l'imposition des véhicules routiers [Abrogée par L
-cantonale du 27. 3. 2006 sur la circulation routière (LCCR); RSB 761.11] est modifiée comme suit:
+1
+La loi du 4 mars 1973 sur la circulation routière et l'imposition des véhicules
+routiers1) est modifiée comme suit:
 Art. 23
 Abrogation d'un acte législatif
+1
 Le décret du 10 mai 1972 sur l'imposition des véhicules routiers est abrogé.
 Art. 24
-
 Entrée en vigueur
+1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
-Berne, 12 mars 1998
+
+T1 Disposition transitoire de la modification du 23.09.2012 (voir
+ROB 12–73) *
+Art. T1-1 *
+1
+A partir du 1er janvier 2013, une bonification selon l'article 12a est également
+accordée pour les véhicules mis en circulation entre le 1 er juin 2011 et le 31
+décembre 2012 et classés à ce moment-là dans les catégories d'efficacité A ou
+B pour autant que ces véhicules répondent au moins aux exigences en vigueur
+en 2012.
+
+Berne, le 12 mars 1998
+
+1)
+
 Au nom du Grand Conseil,
 le président: Seiler
 le chancelier: Nuspliger
-ACE No 2049 du 9 septembre 1998:
+
+Abrogée par L cantonale du 27.3.2006 sur la circulation routière (LCCR); RSB 761.11
+
+9
+ACE n° 2049 du 9 septembre 1998:
 entrée en vigueur le 1er janvier 1999
-Appendice
-12.3.1998 L
-ROB 98–60; en vigueur dès le 1. 1. 1999
+
+761.611
+
+761.611
+
+10
+
+Tableau des modifications par date de décision
+Décision
+12.03.1998
+27.03.2006
+27.03.2006
+09.09.2010
+21.11.2011
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+
+Entrée en
+vigueur
+01.01.1999
+01.01.2007
+01.01.2007
+14.02.2011
+12.03.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Elément
+
 Modification
-27.3.2006 L
-ROB 06–96 (art. 20) L cantonale sur la circulation routière (LCCR); en vigueur dès le 1. 1. 2007
+
+Référence ROB
+
+Texte législatif
+Art. 10 al. 2
+Art. 17a
+Art. 12a al. 3
+Art. 12a al. 3
+Art. 5 al. 4
+Art. 6
+Art. 7 al. 1
+Art. 8 al. 1
+Art. 9
+Art. 10 al. 1
+Art. 11 al. 1
+Art. 12 al. 1, a
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 14 al. 1
+Art. 19a
+Art. 19b
+Art. 21 al. 2, d
+Art. 21 al. 2, e
+Art. 21 al. 2, f
+Titre T1
+Art. T1-1
+
+première version
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+98-60
+06-96
+06-96
+11-23
+12-73
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+
+11
+
+761.611
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Art. 5 al. 4
+Art. 6
+Art. 7 al. 1
+Art. 8 al. 1
+Art. 9
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 11 al. 1
+Art. 12 al. 1, a
+Art. 12a
+Art. 12a al. 3
+Art. 12a al. 3
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 14 al. 1
+Art. 17a
+Art. 19a
+Art. 19b
+Art. 21 al. 2, d
+Art. 21 al. 2, e
+Art. 21 al. 2, f
+Titre T1
+Art. T1-1
+
+12.03.1998
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+27.03.2006
+23.09.2012
+23.09.2012
+23.09.2012
+09.09.2010
+21.11.2011
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+27.03.2006
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+23.09.2012
+
+Entrée en
+vigueur
+01.01.1999
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2007
+01.01.2013
+01.01.2013
+01.01.2013
+14.02.2011
+12.03.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2007
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Modification
+
+Référence ROB
+
+première version
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+98-60
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+06-96
+12-85
+12-85
+12-85
+11-23
+12-73
+12-85
+12-85
+12-85
+12-85
+06-96
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
+12-85
