@@ -4,8 +4,8 @@ sr: "741.437"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/596"
 title: "Ordinanza del DATEC del 21 agosto 2002 sulla manutenzione e il controllo successivo degli autoveicoli per quanto concerne le emissioni dei gas di scarico e di fumo"
 lang: "it"
-version: "2005-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/596/20051001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-596-20051001-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/596/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-596-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,12 @@ dei gas di scarico e di fumo
 
 741.437
 
-del 21 agosto 2002 (Stato 27 settembre 2005)
+del 21 agosto 2002 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni (DATEC),
-visti l’articolo 59a capoverso 5 dell’ordinanza del 13 novembre 19621
-sulle norme della circolazione stradale (ONC),
-e l’articolo 220 capoverso 1 lettera b dell’ordinanza del 19 giugno 19952
-concernente le esigenze tecniche per i veicoli stradali (OETV),
+visto l’articolo 220 capoverso 1 lettera b dell’ordinanza del 19 giugno 19951
+concernente le esigenze tecniche per i veicoli stradali (OETV),2
 ordina:
 
 1
@@ -45,30 +43,36 @@ L’azienda che esegue la manutenzione del sistema antinquinamento non è
 obbligata a possedere uno strumento di misurazione proprio. Tuttavia
 deve poter renderne attendibile la disponibilità.
 
-1.1.3
+1.1.33
 
-Per le manutenzioni del sistema antinquinamento di veicoli con sistemi
-OBD (cfr. n. 1.2.9) è sufficiente che l’azienda, oltre a conoscenze, documentazione professionale, attrezzi e installazioni richiesti nell’articolo 35
-capoverso 3 OETV, disponga di un apparecchio in grado di verificare se il
-memorizzatore di errori OBD contiene dati e di localizzare difetti o disturbi per mezzo dei codici d’errore memorizzati.
+...
 
 1.2
 
 Documento di manutenzione del sistema antinquinamento
 
-1.2.1
+1.2.14
 
 Contenuto e aspetto
 Il documento di manutenzione del sistema antinquinamento deve contenere, nelle tre lingue ufficiali, almeno le rubriche e le indicazioni previste
 nell’allegato. Per quanto concerne la forma e l’aspetto, gli editori sono
 liberi; il documento di manutenzione del sistema antinquinamento può
 essere integrato nel libretto di manutenzione.
+Le particolari disposizioni per veicoli equipaggiati con catalizzatore si
+applicano soltanto se il documento di manutenzione del sistema antinquinamento contiene la relativa conferma.
 
 RU 2002 3871
 1
-RS 741.11
-2
 RS 741.41
+2
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
+3
+Abrogato dal n. I dell’O del DATEC del 30 nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 7141).
+4
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
 
 1
 
@@ -76,9 +80,6 @@ RS 741.41
 
 Circolazione stradale
 
-Le particolari disposizioni per i veicoli equipaggiati con catalizzatore e
-con sistemi OBD si applicano soltanto se il documento di manutenzione
-del sistema antinquinamento contiene la relativa conferma.
 1.2.2
 
 Ottenimento
@@ -100,7 +101,7 @@ Rilascio nel caso non vi sia un titolare dell’approvazione svizzera
 del tipo o un rappresentante della marca; veicoli dispensati
 dall’approvazione del tipo
 
-1.2.3.13
+1.2.3.15
 
 In caso di veicoli per cui non esiste un titolare di un’approvazione del tipo
 o un rappresentante della marca in Svizzera, il documento di manutenzione del sistema antinquinamento per la categoria corrispondente può essere
@@ -129,14 +130,14 @@ commerçants de machines agricoles
 (ASMA),
 Casella postale 106, 3000 Berna 6
 
-3
+5
 
 2
 
 Nuovo testo giusta il n. I dell’O del DATEC del 22 ago. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4621).
 
-Manutenzione e il controllo successivo degli autoveicoli per quanto concerne
+Manutenzione e controllo successivo degli autoveicoli per quanto concerne
 le emissioni dei gas di scarico e di fumo
 
 741.437
@@ -241,45 +242,9 @@ manutenzione del sistema antinquinamento dell’azienda in cui è effettuata
 di consuetudine la manutenzione può procedere alla conferma secondo il
 numero 1.2.8.2.
 
-1.2.9
+1.2.9 6
 
-Determinazione di un veicolo OBD
-
-1.2.9.1
-
-Un veicolo OBD ai sensi della presente ordinanza dispone di un sistema
-di diagnosi «On Board» con un indicatore di funzionamenti errati come
-anche di un’interfaccia diagnostica conformemente alla direttiva
-n. 70/220/CEE4 nel tenore n. 98/69/CE o secondo prescrizioni equivalenti
-(ad es. US-OBD II).
-
-1.2.9.2
-
-Per i veicoli già in circolazione che dispongono di un sistema OBD, il
-titolare dell’approvazione svizzera del tipo o il rappresentante della marca
-può rilasciare un nuovo documento di manutenzione del sistema antinquinamento OBD.
-
-4
-
-4
-
-RS 741.41, Allegato 2
-
-Manutenzione e il controllo successivo degli autoveicoli per quanto concerne
-le emissioni dei gas di scarico e di fumo
-
-741.437
-
-1.2.9.3
-
-Per i veicoli già in circolazione che dispongono di un sistema OBD e per i
-quali in Svizzera non esiste un titolare di un’approvazione del tipo o un
-rappresentante della marca, le organizzazioni menzionate al numero 1.2.3
-possono rilasciare un nuovo documento di manutenzione del sistema
-antinquinamento OBD, nella misura in cui la persona responsabile della
-manutenzione del sistema antinquinamento nell’azienda in cui di regola è
-effettuata la manutenzione conferma che il veicolo adempie i requisiti di
-cui al numero 1.2.9.1.
+...
 
 1.3
 
@@ -299,6 +264,18 @@ L’autoadesivo va apposto sul lunotto posteriore o su un vetro laterale, lato
 sinistro, del veicolo su cui è stato effettuato il servizio di manutenzione
 del sistema antinquinamento; sui veicoli sprovvisti di lunotto posteriore e
 vetri laterali l’autoadesivo va apposto nella zona del cruscotto.
+
+6
+
+4
+
+Abrogato dal n. I dell’O del DATEC del 30 nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 7141).
+
+Manutenzione e controllo successivo degli autoveicoli per quanto concerne
+le emissioni dei gas di scarico e di fumo
+
+741.437
 
 1.4
 
@@ -327,16 +304,10 @@ Sono determinanti, in occasione dei controlli successivi dei gas di scarico
 eseguiti su veicoli senza sistemi OBD i valori di riferimento e le condizioni di misurazione che figurano nel documento di manutenzione del
 sistema antinquinamento e, per la misurazione a un regime del minimo
 elevato, le condizioni corrispondenti di cui al numero 2.1.2.
-
-5
-
-741.437
-
-Circolazione stradale
-
 In occasione dei controlli successivi dei gas di scarico eseguiti su veicoli
 con sistemi OBD, è necessario controllare l’indicatore di disfunzione e il
 memorizzatore per localizzare eventuali codici d’errore memorizzati.
+
 1.5.1
 
 Controllo successivo dei gas di scarico avanti la prima messa in
@@ -347,7 +318,13 @@ possono essere rispettati i valori di riferimento, questo controllo successivo d
 più tardi un anno dopo la prima messa in circolazione. I valori misurati
 devono essere iscritti nel documento di manutenzione del sistema antinquinamento alla rubrica «0–3000 km» oppure «0–100 h».
 
-1.5.25
+5
+
+741.437
+
+1.5.27
+
+Circolazione stradale
 
 Controllo successivo dei gas di scarico eseguito dalle autorità
 d’immatricolazione e dalla polizia
@@ -371,18 +348,6 @@ e del memorizzatore di errori, va effettuata una misurazione delle emissioni di 
 superare il valore riportato sulla targhetta d’approvazione del motore,
 sull’approvazione del tipo o nella licenza di circolazione.
 
-5
-
-6
-
-Nuovo testo giusta il n. I dell’O del DATEC del 22 ago. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4621).
-
-Manutenzione e il controllo successivo degli autoveicoli per quanto concerne
-le emissioni dei gas di scarico e di fumo
-
-741.437
-
 2
 
 Disposizioni per veicoli equipaggiati di un motore
@@ -393,27 +358,40 @@ ad accensione comandata
 Parti del veicolo che devono essere sottoposte al servizio
 di manutenzione del sistema antinquinamento
 
-2.1.1
+2.1.18
 
 In occasione del servizio di manutenzione del sistema antinquinamento
-dei veicoli senza sistemi OBD devono essere controllate, regolate e se
-necessario ripristinate o sostituite secondo le indicazioni del costruttore
-almeno le seguenti parti:
+devono essere controllate, regolate e se necessario ripristinate o sostituite
+secondo le indicazioni del costruttore almeno le seguenti parti:
 – il filtro dell’aria;
 – il sistema di formazione della miscela;
+
+7
+8
+
+6
+
+Nuovo testo giusta il n. I dell’O del DATEC del 22 ago. 2005, in vigore dal 1° ott. 2005
+(RU 2005 4621).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
+
+Manutenzione e controllo successivo degli autoveicoli per quanto concerne
+le emissioni dei gas di scarico e di fumo
+
+741.437
+
 – il dispositivo di scappamento;
-– il sistema di controllo delle emissioni (p. es. il dispositivo di
-avviamento a freddo, il sistema di reaspirazione dei gas di scarico,
-il dispositivo d’iniezione dell’aria, il catalizzatore e la sonda lambda);
+– il sistema di controllo delle emissioni (p. es. il dispositivo di avviamento a freddo, il sistema di reaspirazione dei gas di scarico, il dispositivo
+d’iniezione dell’aria, il catalizzatore e la sonda lambda);
 – l’accensione (se del caso, il ruttore, il punto d’accensione dinamico e
 statico);
 – la ventilazione del carter;
 – il dispositivo di controllo dell’evaporazione.
 Occorre inoltre controllare, regolare e misurare il regime del minimo.
-Infine devono essere misurati i valori d’emissione (CO, CO2 e HC) in
-regime al minimo conformemente alle condizioni di misurazione fissate
+Infine, devono essere misurati i valori d’emissione (CO, CO2 e HC) in
+regime al minimo, conformemente alle condizioni di misurazione fissate
 dal costruttore. I valori di riferimento riportati nel documento di manutenzione del sistema antinquinamento devono essere rispettati.
-
 2.1.2
 
 Per i veicoli con catalizzatore a tre vie regolato va effettuata inoltre una
@@ -422,38 +400,39 @@ elevato secondo le indicazioni del costruttore (min. 2000 min–1). Se nel
 documento di manutenzione del sistema antinquinamento non figurano
 altre indicazioni per questa misurazione, prima della misurazione il motore deve girare a un regime del minimo elevato per 20–30 secondi. Se il
 costruttore non indica altri valori, la misurazione deve avvenire a un
-regime di 2500 min–1 ± 100 min–1; per CO e HC vigono i medesimi valori
+regime di 2500 min–1  100 min–1; per CO e HC vigono i medesimi valori
 di riferimento come al regime del minimo. Non è necessario iscrivere i
 risultati di questa misurazione nel documento di manutenzione del sistema antinquinamento se non vi è la rubrica corrispondente. Se la misurazione è effettuata a un regime del minimo elevato immediatamente dopo
 la misurazione con marcia al minimo, non è necessario un aggiustamento
 elettrico dello strumento di misurazione dei gas di scarico.
 
-2.1.3
+2.1.39
 
-In occasione del servizio di manutenzione del sistema antinquinamento di
-veicoli con sistemi OBD devono essere controllate, e se necessario ripristinate o sostituite, almeno le seguenti parti/sistemi secondo le indicazioni
-del costruttore:
-– il filtro dell’aria;
-– il dispositivo di scappamento;
+...
+
+2.210
+
+Valori di riferimento
+Nel documento di manutenzione del sistema antinquinamento vanno
+iscritti i valori di riferimento indicati dal costruttore del veicolo, misurati
+all’estremità del tubo di scappamento del veicolo in funzione; condizioni
+di misurazione particolari (p. es. interruzione della riconduzione dei gas
+provenienti dal carter, ecc.) devono essere indicate nel documento di
+manutenzione.
+
+9
+10
+
+Abrogato dal n. I dell’O del DATEC del 30 nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 7141).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
+
 7
 
 741.437
 
 Circolazione stradale
-
-– la ventilazione del carter;
-– il dispositivo di controllo dell’evaporazione;
-– l’indicatore di funzionamento errato.
-Inoltre, occorre verificare se il memorizzatore di errori OBD contiene dati
-ed eliminare eventuali difetti o disturbi che incidono sulle emissioni.
-2.2
-
-Valori di riferimento
-Nel documento di manutenzione del sistema antinquinamento, tranne per i
-veicoli con sistemi OBD, vanno iscritti i valori di riferimento, indicati dal
-costruttore del veicolo, misurati all’estremità del tubo di scappamento del
-veicolo in funzione; condizioni di misurazione particolari (p. es. interruzione della riconduzione dei gas provenienti dal carter, ecc.) devono
-essere indicate nel documento di manutenzione.
 
 2.3
 
@@ -472,75 +451,59 @@ Immatricolazione del veicolo
 CO
 (% vol)
 
+1.1.1976–30.9.1980
+3,5
+1.10.1980–30.9.1982
+3,0
+1.10.1982–30.9.1986
+2,51
+1.10.1986–30.9.1987/88
+1,0
+Veicoli del gruppo I dal 1° ottobre 1987
+(veicoli secondo l’O del 22 ott. 1986
+sull’emissione di gas di scarico degli autoveicoli leggeri (OEA 1)11 gruppo I come anche
+veicoli della classe M1 fino a 2500 kg di peso 0,5
+totale, veicoli della classe N1 fino a 1225 kg
+di peso a vuoto e veicoli della classe M2)
+Veicoli del gruppo II dal 1° ottobre 1988
+(veicoli secondo OEA 1 gruppo II come anche
+gli altri veicoli)
+1,0
+1
+2
+3
+
+2.3.2
+
 HC
 (ppm)
 
 CO2
 (% vol)
 
-1.1.1976–30.9.1980
-1.10.1980–30.9.1982
-1.10.1982–30.9.1986
-1.10.1986–30.9.1987/88
-Veicoli del gruppo I dal 1° ottobre 1987
-(veicoli secondo l’O del 22 ott. 1986
-sull’emissione di gas di scarico degli autoveicoli leggeri (OEA 1)6 gruppo I come anche
-veicoli della classe M1 fino a 2500 kg di peso
-totale, veicoli della classe N1 fino a 1225 kg
-di peso a vuoto e veicoli della classe M2)
-Veicoli del gruppo II dal 1° ottobre 1988
-(veicoli secondo OEA 1 gruppo II come anche
-gli altri veicoli)
+500
+400
+3002
+200
 
-≤3,5
-≤3,0
-≤2,51
-≤1,0
+11,5
+12,0
+12,01
+12,03
 
-≤500
-≤400
-≤3002
-≤200
+100
 
-≥11,5
-≥12,0
-≥12,01
-≥12,03
+12,03
 
-≤0,5
+200
 
-≤100
-
-≥12,03
-
-≤1,0
-
-≤200
-
-≥12,03
-
-1
-2
-3
-
-6
-
-8
+12,03
 
 Veicoli muniti di un dispositivo secondario d’iniezione d’aria (p. es. di una
-pompa ad aria, di un «pulsair»): CO ≤ 1,5 % vol, CO2 = 4–12 % vol.
-Veicoli di cilindrata superiore a 2500 cm3: HC ≤ 400 ppm.
+pompa ad aria, di un «pulsair»): CO  1,5 % vol, CO2 = 4–12 % vol.
+Veicoli di cilindrata superiore a 2500 cm3: HC  400 ppm.
 Veicoli muniti di un dispositivo secondario d’iniezione d’aria:
 CO2 = 4–12 % vol.
-
-RS 741.435.1
-
-Manutenzione e il controllo successivo degli autoveicoli per quanto concerne
-le emissioni dei gas di scarico e di fumo
-
-741.437
-
-2.3.2
 
 In singoli casi particolari, possono essere iscritti dall’auto-suisse
 (cfr. n. 1.2.3.1) valori indicativi più elevati (p. es. in caso di veicoli che
@@ -552,25 +515,39 @@ sui gas di scarico sono comunque rispettate).
 
 Strumenti di misurazione dei gas di scarico
 
-2.4.1
+2.4.112
 
-Possono essere usati soltanto apparecchi di misurazione omologati e tarati
-conformemente all’ordinanza del 20 ottobre 19937 sugli strumenti di
-misura dei gas di scarico dei motori ad accensione (OSGM).
+Possono essere usati soltanto apparecchi di misurazione ammessi e
+sottoposti a verificazione conformemente all’ordinanza del DFGP del
+19 marzo 200613 sugli strumenti di misurazione dei gas di scarico dei
+motori a combustione.
 
-2.4.2
+11
+12
+13
 
-Per sostituire temporaneamente uno strumento di misurazione, l’officina
-di riparazione può mettere a disposizione uno strumento sostitutivo.
-L’impiego di questi strumenti è disciplinato dalle prescrizioni dell’Ufficio
-federale di metrologia e accreditamento (metas).
+8
 
-2.4.3
+RS 741.435.1
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
+RS 941.242
 
-Lo strumento riparato va annunciato giusta l’ordinanza del 17 dicembre
-19848 sulla qualificazione degli strumenti di misura (ordinanza sulle
-verificazioni) all’autorità di verificazione competente affinché proceda a
-una verificazione successiva sul luogo d’impiego.
+Manutenzione e controllo successivo degli autoveicoli per quanto concerne
+le emissioni dei gas di scarico e di fumo
+
+741.437
+
+2.4.214
+
+Gli strumenti di misurazione riparati vanno annunciati conformemente
+all’ordinanza del 15 febbraio 200615 sugli strumenti di misurazione al
+servizio competente affinché proceda a una verificazione successiva sul
+luogo di impiego.
+
+2.4.316
+
+...
 
 2.5
 
@@ -579,11 +556,12 @@ Veicoli equipaggiati di un motore a due tempi
 2.5.1
 
 Per i veicoli equipaggiati di un motore a due tempi che non sottostanno
-alle disposizioni dell’OEA 19 o a prescrizioni successive riguardanti il gas
-di scarico si può rinunciare alla misurazione dei valori di emissione (CO,
-CO2 e HC) con marcia al minimo. Sono autorizzate a effettuare la manutenzione del sistema antinquinamento dei veicoli di tale tipo anche le
-persone e le aziende che non dispongono di strumenti di misura dei gas di
-scarico, purché siano osservate le altre esigenze.
+alle disposizioni dell’OEA 117 o a prescrizioni successive riguardanti il
+gas di scarico si può rinunciare alla misurazione dei valori di emissione
+(CO, CO2 e HC) con marcia al minimo. Sono autorizzate a effettuare la
+manutenzione del sistema antinquinamento dei veicoli di tale tipo anche
+le persone e le aziende che non dispongono di strumenti di misura dei gas
+di scarico, purché siano osservate le altre esigenze.
 
 2.5.2
 
@@ -601,20 +579,6 @@ Nel caso di veicoli che possono essere utilizzati alternativamente con
 diversi carburanti (per es. con benzina o gas), la manutenzione del sistema
 antinquinamento va effettuata per ogni singolo modo di propulsione.
 
-7
-8
-9
-
-RS 941.242
-RS 941.210
-RS 741.435.1
-
-9
-
-741.437
-
-Circolazione stradale
-
 2.6.2
 
 Sul documento di manutenzione del sistema antinquinamento di questi
@@ -627,57 +591,53 @@ modo di propulsione.
 Disposizioni applicabili ai veicoli equipaggiati di un motore
 ad accensione per compressione
 
-3.1
+3.118
 
 Portata della manutenzione del sistema antinquinamento
+La manutenzione del sistema antinquinamento deve comprendere almeno
+i seguenti lavori secondo le indicazioni del costruttore del veicolo:
 
-3.1.1
+14
+15
+16
+17
+18
 
-La manutenzione del sistema antinquinamento di veicoli senza sistemi
-OBD deve comprendere almeno i seguenti lavori secondo le indicazioni
-del costruttore del veicolo:
-– verifica visiva dello stato e dell’ermeticità del sistema d’aspirazione/di
-sovralimentazione (incl. filtro dell’aria), dell’impianto ad iniezione e
-del dispositivo di scappamento;
-– controllo circa la presenza rispettivamente l’integrità dei piombi e dei
-sigilli indicati nel documento di manutenzione del sistema
-antinquinamento;
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
+RS 941.210
+Abrogato dal n. I dell’O del DATEC del 30 nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 7141).
+RS 741.435.1
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
+
+9
+
+741.437
+
+Circolazione stradale
+
+– verifica visiva dello stato e dell’ermeticità del sistema d’aspirazione/
+di sovralimentazione (incl. filtro dell’aria), dell’impianto ad iniezione
+e del dispositivo di scappamento;
+– controllo circa la presenza e l’integrità dei piombi e dei sigilli indicati
+nel documento di manutenzione del sistema antinquinamento;
 – controllo circa l’inizio mandata, il dispositivo d’arresto con motore
-sotto sforzo e, se del caso, altri elementi di regolazione della pompa ad
-iniezione;
+sotto sforzo e, se del caso, altri elementi di regolazione della pompa
+ad iniezione;
 – controllo degli iniettori (se necessario);
 – controllo del regime del minimo e del regime massimo, a vuoto,
 (limitatore del regime massimo);
 – verifica dello stato e del funzionamento dei dispositivi complementari,
-per esempio reaspirazione dei gas di scarico o filtro per particelle e
-rispettive installazioni di regolazione;
+quali la reaspirazione dei gas di scarico o il filtro per particelle e rispettive installazioni di regolazione;
 – regolazione, messa a punto e all’occorrenza sostituzione dei pezzi
 difettosi;
 – misurazione finale delle emissioni di fumo ad accelerazione libera
-secondo il procedimento sottodescritto; il valore di riferimento iscritto
-nel documento di manutenzione del sistema antinquinamento non deve
-essere superato.
-
-3.1.2
-
-In occasione del servizio di manutenzione del sistema antinquinamento di
-veicoli con sistemi OBD devono essere controllate, e se necessario ripristinate o sostituite, almeno le seguenti parti/sistemi secondo le indicazioni
-del costruttore:
-– il filtro dell’aria;
-– il dispositivo di scappamento;
-– la ventilazione del carter;
-– l’indicatore di funzionamento errato.
-Inoltre, occorre verificare se il memorizzatore di errori OBD contiene dati
-ed eliminare eventuali difetti o disturbi che incidono sulle emissioni.
-
-10
-
-Manutenzione e il controllo successivo degli autoveicoli per quanto concerne
-le emissioni dei gas di scarico e di fumo
-
+secondo il procedimento descritto al n. 3.2; il valore di riferimento
+iscritto nel documento di manutenzione del sistema antinquinamento
+non deve essere superato.
 3.2
-
-741.437
 
 Misurazione delle emissioni di fumo
 
@@ -709,12 +669,19 @@ essere inserito a volontà, il prelievo di fumo è effettuato con e senza
 sovralimentazione. Il risultato da considerare è quello con il valore più
 alto.
 
+10
+
+Manutenzione e controllo successivo degli autoveicoli per quanto concerne
+le emissioni dei gas di scarico e di fumo
+
 3.2.2
+
+741.437
 
 Misurazione secondo il metodo d’opacità
 Se le emissioni di fumo in accelerazione libera sono misurate secondo un
 coefficiente d’opacità k (m–1), si deve procedere conformemente alle
-esigenze equivalenti dell’allegato 5 del regolamento ECE n. 2410,
+esigenze equivalenti dell’allegato 5 del regolamento ECE n. 2419,
 dell’allegato 4 della direttiva n. 72/306 del Consiglio, del 2 agosto 1972,
 per il ravvicinamento delle legislazioni degli Stati membri relative alle
 misure da adottare contro l’inquinamento prodotto dai motori diesel
@@ -729,26 +696,16 @@ trattori agricoli o forestali su ruote.
 
 Strumenti di misurazione
 
-3.2.2.1.1 Possono essere usati soltanto apparecchi di misurazione con approvazione
-del tipo conformemente all’OSGM11.
-3.2.2.1.2 Per sostituire temporaneamente uno strumento di misurazione dei gas di
-scarico, l’officina di riparazione può mettere a disposizione uno strumento
-sostitutivo. L’impiego di questi strumenti è disciplinato dalle prescrizioni
-del metas.
-3.2.2.1.3 Lo strumento riparato va annunciato all’autorità di verificazione competente affinché proceda a una verificazione successiva sul luogo d’impiego.
-10
-11
-
-RS 741.41, Allegato 2
-RS 941.242
-
-11
-
-741.437
-
+3.2.2.1.120Possono essere usati soltanto apparecchi di misurazione ammessi e
+sottoposti a verificazione conformemente all’ordinanza del DFGP del
+19 marzo 200621 sugli strumenti di misurazione dei gas di scarico dei
+motori a combustione.
+3.2.2.1.222Gli strumenti di misurazione riparati vanno annunciati conformemente
+all’ordinanza del 15 febbraio 200623 sugli strumenti di misurazione al
+servizio competente affinché proceda a una verificazione successiva sul
+luogo di impiego.
+3.2.2.1.324...
 3.2.2.2
-
-Circolazione stradale
 
 Esecuzione della misurazione
 
@@ -758,6 +715,30 @@ istruzioni del suo costruttore.
 vuoto (limitatore del regime massimo), l’acceleratore va lasciato finché il
 motore gira al minimo e lo strumento di misurazione è nuovamente pronto per la misurazione. Non si tiene conto dei valori riscontrati con motore
 al regime del minimo.
+
+19
+20
+21
+22
+23
+24
+
+RS 741.41, All.
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
+RS 941.242
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
+RS 941.210
+Abrogato dal n. I dell’O del DATEC del 30 nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 7141).
+
+11
+
+741.437
+
+Circolazione stradale
+
 3.2.3
 
 Misurazione secondo il metodo di filtraggio (Bacharach)
@@ -772,8 +753,9 @@ durata del sondaggio 6–8 secondi, connessa con una sonda Bosch con un
 tubo del diametro interno di 4 mm e lungo 6 m. La lettura va fatta mediante la tavola di confronto Bacharach o con l’apparecchio di lettura
 Bosch ETD 020.51.
 3.2.3.1.2 La manutenzione e il controllo dell’apparecchio sono effettuati secondo il
-modo d’uso del costruttore e conformemente alle prescrizioni del metas.
-3.2.3.1.3 L’Ufficio federale delle strade (USTRA), d’intesa con il metas, può
+modo d’uso del costruttore e conformemente alle prescrizioni dell’Istituto
+di metrologia (METAS)25.
+3.2.3.1.3 L’Ufficio federale delle strade (USTRA), d’intesa con il METAS, può
 ammettere altri strumenti se danno risultati equivalenti.
 3.2.3.2
 
@@ -794,27 +776,38 @@ finché tre campioni successivi non presentino una differenza superiore a
 una mezza unità Bacharach; il risultato determinante è fornito dal
 campione più scuro.
 
-12
-
-Manutenzione e il controllo successivo degli autoveicoli per quanto concerne
-le emissioni dei gas di scarico e di fumo
-
-741.437
-
 3.3
 
 Valori di riferimento
 
-3.3.1
+3.3.126
 
-Nel documento di manutenzione del sistema antinquinamento, tranne per i
-veicoli con sistemi OBD, vanno iscritti il valore di riferimento indicato
-nell’approvazione del tipo (nella licenza di circolazione se si tratta di
-veicoli senza approvazione del tipo) più una tolleranza, come valore di
-riferimento per l’emissione di fumo in accelerazione libera.
-Coefficiente d’opacità k ≤ 1 m–1;
-Coefficiente d’opacità k > 1 m–1;
+Nel documento di manutenzione del sistema antinquinamento vanno
+iscritti il valore di riferimento indicato nell’approvazione del tipo (nella
+licenza di circolazione se si tratta di veicoli senza approvazione del tipo)
+più una tolleranza, come valore di riferimento per l’emissione di fumo in
+accelerazione libera.
+
+25
+
+26
+
+12
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
+
+Manutenzione e controllo successivo degli autoveicoli per quanto concerne
+le emissioni dei gas di scarico e di fumo
+
+Coefficiente d’opacità k ≤1 m–1;
+Coefficiente d’opacità k >1 m–1;
 Grado di annerimento;
+
+741.437
 
 tolleranza = 0,3 m–1
 tolleranza = k × 0,3
@@ -862,12 +855,6 @@ Influenza dell’altitudine
 Se le misurazioni sono effettuate a un’altitudine sino a 600 metri, il valore
 ottenuto secondo il numero 3.2 rimane immutato.
 
-13
-
-741.437
-
-Circolazione stradale
-
 3.4.2
 
 Se le misurazioni sono effettuate ad altitudini superiori, per tener conto
@@ -880,10 +867,16 @@ deducono dal risultato ottenuto secondo il numero 3.2 rispettivamente
 Nel documento di manutenzione del sistema antinquinamento va iscritto il
 valore corretto.
 
+13
+
+741.437
+
 4
 
+Circolazione stradale
+
 Abrogazione del diritto precedente
-L’ordinanza del 22 dicembre 199312 sulla manutenzione e il controllo
+L’ordinanza del 22 dicembre 199327 sulla manutenzione e il controllo
 successivo degli autoveicoli per quanto concerne le emissioni dei gas di
 scarico e di fumo è abrogata.
 
@@ -892,18 +885,18 @@ scarico e di fumo è abrogata.
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2003.
 
-12
+27
 
 14
 
 [RU 1994 176, 1998 1788, 1999 3138]
 
-Manutenzione e il controllo successivo degli autoveicoli per quanto concerne
+Manutenzione e controllo successivo degli autoveicoli per quanto concerne
 le emissioni dei gas di scarico e di fumo
 
 741.437
 
-Allegato13
+Allegato28
 (n. 1.2.1)
 
 Contenuto del documento di manutenzione del sistema
@@ -912,7 +905,7 @@ antinquinamento
 Il documento di manutenzione del sistema antinquinamento deve presentare le
 rubriche e le indicazioni redatte nelle tre lingue ufficiali.
 
-I. Pagina di titolo
+I. Prima pagina col titolo
 Nelle tre lingue ufficiali, il titolo sarà il seguente:
 –
 
@@ -924,13 +917,13 @@ Fiche d’entretien du système antipollution
 
 –
 
-Documento sulla manutenzione relativa ai gas di scarico.
+Documento di manutenzione del sistema antinquinamento.
 
 È possibile iscrivere indicazioni supplementari.
 
 II. Prescrizioni legali
-Deve essere riprodotto sul documento il testo determinante per il veicolo in questione (cpv. 1-4) dell’articolo 59a (Obblighi del detentore) dell’ordinanza sulle norme
-della circolazione stradale (ONC).
+Deve essere riprodotto sul documento il testo determinante per il veicolo in questione degli articoli 59a–59c dell’ordinanza sulle norme della circolazione stradale
+(ONC).
 
 III. Indicazioni del costruttore
 1. Caratteristiche del veicolo
@@ -938,11 +931,12 @@ Marca
 Tipo di veicolo
 N. del telaio
 Identificazione del motore
+2. Condizioni di misurazione
 
-13
+28
 
-Aggiornato dal n. II dell’O del DATEC del 22 ago. 2005, in vigore dal 1° ott. 2005
-(RU 2005 4621).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7141).
 
 15
 
@@ -950,9 +944,11 @@ Aggiornato dal n. II dell’O del DATEC del 22 ago. 2005, in vigore dal 1° ott.
 
 Circolazione stradale
 
-2. Condizioni di misurazione
-
 per autoveicoli equipaggiati con un motore ad accensione comandata*
+*
+
+Secondo il tipo di motore
+
 3. Indicazioni di regolazione
 – Angolo di chiusura (se necessario) (<)
 
@@ -963,192 +959,88 @@ fissati dal costruttore
 morto superiore (P.M.H.)
 – con depressione (KW/min)
 – senza depressione (KW/min)
-– Numero di giri al minimo (min–1)
+– Regime del minimo (min–1)
 4. Valori dei gas di scarico con marcia al minimo
-– CO in % del vol. (da ... a):
+– CO in % del vol. (da … a):
 – HC in ppm (inferiore a):
 – CO2 in % del vol. (superiore a):
 per gli autoveicoli equipaggiati con un motore ad accensione per compressione*
 3. Indicazioni di regolazione
 – Inizio mandata
-– statica (corsa pompa a iniezione/KW)
+– statico (corsa pompa a iniezione/KW)
 – dinamico (KW/min)
-– Regime del minimo (min–1)
+– regime del minimo (min–1)
 – Regime massimo, a vuoto (min–1)
 (limitatore del regime massimo)
 4. Valori delle emissioni di fumo
 – coefficiente d’opacità (m–1) (massimo)
 – grado di annerimento (Bacharach) (massimo)
+5. Piombi e sigilli
 
-* Secondo il tipo di motore
+*
 
 16
 
-Manutenzione e il controllo successivo degli autoveicoli per quanto concerne
-le emissioni dei gas di scarico e di fumo
+Secondo il tipo di motore
+
+Manutenzione e controllo successivo degli autoveicoli per quanto concerne le emissioni dei gas di scarico e di fumo
 
 741.437
 
-5. Piombi e sigilli
-
-Per gli autoveicoli con sistemi OBD non sono necessarie le indicazioni del costruttore secondo i numeri 2–4.
-
-17
+Documento di manutenzione del sistema antinquinamento (esempio)
+Per autoveicoli equipaggiati con un motore ad accensione comandata
+Valori misurati
+0–3000 km
 
 dopo il servizio di manutenzione del sistema antinquinamento
 
-741.437
-
-18
-
-Attestazione
-Il firmatario attesta di aver effettuato il servizio di manutenzione del sistema antinquinamento conformemente alle indicazioni del costruttore e utilizzando gli
-apparecchi di controllo prescritti.
-
-Indirizzo/Timbro
-
+Indicazioni di regolazione
+– Angolo di chiusura (se necess.) (<)
+– Punto d’accensione prima/dopo P.M.H.
+– con depressione (KW/min)
+– senza depressione (KW/min)
+– Regime del minimo (min–1)
+Valori dei gas di scarico marcia al minimo
 – CO in % del vol.
 – HC in ppm
 – CO2 in % del vol.
 Chilometraggio
 Data
 Firma
-
-Valori dei gas di scarico marcia al minimo
-
-– Regime del minimo (min–1)
-
-– Punto d’accensione prima/dopo P.M.H.
-– con depressione (KW/min)
-– senza depressione (KW/min)
-
-– Angolo di chiusura (se necess.) (<)
-
-Indicazioni di regolazione
-
-0–3000 km
-
-Valori misurati
-
-Per autoveicoli equipaggiati con un motore ad accensione comandata senza sistemi OBD
-
-Documento sulla manutenzione relativa ai gas di scarico (esempio)
-
-Circolazione stradale
-
-dopo il servizio di manutenzione del sistema antinquinamento
-
-741.437
-
-19
-
+Indirizzo/Timbro
 Attestazione
 Il firmatario attesta di aver effettuato il servizio di manutenzione del sistema antinquinamento conformemente alle indicazioni del costruttore e utilizzando gli
 apparecchi di controllo prescritti.
 
-Indirizzo/Timbro
+17
 
+741.437
+
+Circolazione stradale
+
+Documento di manutenzione del sistema antinquinamento (esempio)
+Per autoveicoli equipaggiati con un motore ad accensione per compressione
+Valori misurati
+0–3000 km (0–100 h)
+
+dopo il servizio di manutenzione del sistema antinquinamento
+
+Indicazioni di regolazione
+– Inizio mandata
+– statico (corsa pompa a iniezione/KW)
+– dinamico (KW/min)
+– Regime massimo, a vuoto (min–1)
+(limitatore del regime massimo)
+– Regime del minimo (min–1)
+Valori delle emissioni di fumo
+– coefficiente d’opacità (min–1)
 – grado di annerimento (Bacharach)
 Chilometraggio (risp. ore di esercizio)
 Data
 Firma
-
-– coefficiente d’opacità (min–1)
-
-Valori delle emissioni di fumo
-
-– Regime del minimo (min–1)
-
-– Regime massimo, a vuoto (min–1)
-(limitatore del regime massimo)
-
-– Inizio mandata
-– statica (corsa pompa a iniezione/KW)
-– dinamico (KW/min)
-
-Indicazioni di regolazione
-
-0–3000 km (0–100 h)
-
-Valori misurati
-
-Per autoveicoli equipaggiati con un motore ad accensione per compressione senza sistemi OBD
-
-Documento sulla manutenzione relativa ai gas di scarico (esempio)
-
-Manutenzione e il controllo successivo degli autoveicoli per quanto concerne le emissioni dei gas di scarico e di fumo
-
-□
-□
-□
-□
-□
-□
-
-; Punti di controllo in ordine
-
-□
-□
-
-0–3000 km
-
-□
-□
-□
-□
-□
-□
-
-□
-□
-□
-□
-□
-□
-
-20
-
-*
-
-unicamente per veicoli equipaggiati con un motore ad accensione comandata
-
-□
-□
-□
-□
-□
-□
-
-741.437
-
-Conferma
-Il firmatario attesta di aver effettuato il servizio di manutenzione del sistema antinquinamento conformemente alle prescrizioni del costruttore e utilizzando gli
+Indirizzo/Timbro
+Attestazione
+Il firmatario attesta di aver effettuato il servizio di manutenzione del sistema antinquinamento conformemente alle indicazioni del costruttore e utilizzando gli
 apparecchi di controllo prescritti.
 
-Indirizzo/Timbro
-
-Firma
-
-Data
-
-Chilometraggio
-
-– memorizzatore di errori
-
-– indicatore di funzionamento errato
-
-– dispositivo di controllo dell’evaporazione*
-
-– ventilazione del carter
-
-– dispositivo di scappamento
-
-– filtro dell’aria
-
-Punti di controllo:
-
-Per autoveicoli con sistemi OBD
-
-Documento sulla manutenzione relativa ai gas di scarico (esempio)
-
-Circolazione stradale
+18
