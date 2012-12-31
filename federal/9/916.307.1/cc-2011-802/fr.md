@@ -5,23 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/802"
 title: "Ordonnance du DEFR du 26 octobre 2011 sur la production et la mise en circulation des aliments pour animaux, des additifs destinés à l'alimentation animale et des aliments diététiques pour animaux (Ordonnance sur le Livre des aliments pour animaux, OLALA)"
 short: "OLALA"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/802/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-802-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 916.307.1
-Ordonnance du DFE
+Ordonnance du DEFR
 sur la production et la mise en circulation des aliments
 pour animaux, des additifs destinés à l’alimentation
 animale et des aliments diététiques pour animaux
-(Ordonnance sur le Livre des aliments pour animaux, OLALA)
-du 26 octobre 2011 (Etat le 1er janvier 2012)
+(Ordonnance sur le Livre des aliments pour animaux, OLALA)1
+du 26 octobre 2011 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie,
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)2,
 vu les art. 7, al. 2, 8, 11, 15, al. 2, 16, 19, al. 3, 20, 21 al. 2, 25, al. 2 et 3, 27, al. 2,
 30, al. 6, 31, al. 1, 32, al. 6, 36, al. 1 et 2, 42, al. 5 et 6, 43, al. 2, 58, al. 1 et 2, et 69
-de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux (OSALA)1,
+de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux (OSALA)3,
 arrête:
 
 Section 1
@@ -54,20 +54,27 @@ risque à considérer et la fréquence exigée.
 
 importés en Suisse à partir de pays non membres de l’Union européenne (UE) que
 sur annonce préalable par les aéroports internationaux de Genève et de Zürich.
-3 Lors de la libération des produits contrôlés, un formulaire d’accompagnement
-
-selon l’annexe 4.2, partie 2, doit être rempli par les autorités de contrôle. Ce formulaire doit accompagner le produit jusque chez l’utilisateur final.
-
 RO 2011 5699
 1
+Nouvelle teneur selon le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6401).
+2
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+3
 RS 916.307
 
 1
 
 916.307.1
-Art. 4
 
 Agriculture
+
+3 Lors de la libération des produits contrôlés, un formulaire d’accompagnement
+
+selon l’annexe 4.2, partie 2, doit être rempli par les autorités de contrôle. Ce formulaire doit accompagner le produit jusque chez l’utilisateur final.
+Art. 4
 
 Teneur en additifs pour l’alimentation animale
 
@@ -99,6 +106,9 @@ Allégations
 tiques pour animaux ainsi que leur présentation peuvent attirer particulièrement
 l’attention sur la présence ou l’absence d’une substance dans l’aliment pour animaux, sur une caractéristique ou un processus nutritionnel particulier ou sur une
 fonction spécifique liée à l’un de ces éléments, pour autant que les conditions suivantes soient remplies:
+
+2
+
 a.
 
 l’allégation est objective, vérifiable par l’Office fédéral de l’agriculture
@@ -112,16 +122,13 @@ données scientifiques accessibles au public, soit à des recherches documentée
 lors de la mise en circulation de l’aliment pour animaux. Les acheteurs peuvent faire part à l’OFAG de leurs doutes quant à la véracité de l’allégation.
 Si l’OFAG conclut que les preuves scientifiques de l’allégation sont trompeuses, il exige le retrait de ladite allégation.
 
-2 Les allégations relatives à l’optimisation de l’alimentation et au maintien ou à la
-
-protection de l’état physiologique sont autorisées sauf si elles contiennent une allégation visée à l’al. 3, let. a.
-
-2
-
 Ordonnance sur le Livre des aliments pour animaux
 
 916.307.1
 
+2 Les allégations relatives à l’optimisation de l’alimentation et au maintien ou à la
+
+protection de l’état physiologique sont autorisées sauf si elles contiennent une allégation visée à l’al. 3, let. a.
 3 L’étiquetage des matières premières pour aliments des animaux et des aliments
 
 composés ou leur présentation ne peuvent pas comporter d’allégations selon lesquelles l’aliment:
@@ -183,7 +190,6 @@ maximale est fixée pour les additifs;
 c.
 
 la date de durabilité minimale pour les additifs autres que les additifs technologiques.
-
 3
 
 916.307.1
@@ -201,11 +207,10 @@ a.
 
 les espèces animales ou les catégories d’animaux auxquelles l’aliment composé pour animaux est destiné;
 
-b.
-
-le mode d’emploi indiquant la destination de l’aliment pour animaux; ce
-mode d’emploi est, le cas échéant, conforme à l’annexe 8.1, ch.4;
-
+b.4 le mode d’emploi indiquant la destination de l’aliment pour animaux et les
+indications conformément à l’annexe 8.1, ch. 4, lorsque l’aliment contient
+des additifs dans des proportions supérieures aux teneurs maximales fixées
+pour les aliments complets pour animaux;
 c.
 
 dans les cas où le producteur n’est pas responsable de l’étiquetage:
@@ -235,6 +240,8 @@ les déclarations obligatoires prévues à l’annexe 8.2, chapitre II ou 8.3, c
 
 4
 
+4
+
 a.
 
 la dénomination et le pourcentage pondéral d’une matière première pour
@@ -246,14 +253,18 @@ b.
 
 l’exploitation responsable de l’étiquetage met, sous réserve des dispositions
 relatives à la propriété intellectuelle, sur demande, des informations quantitatives concernant la composition, avec une marge de +/– 15 % par rapport à
-la valeur découlant de la formulation de l’aliment pour animaux, si le pourcentage pondéral des matières premières pour aliments des animaux incorporées à un aliment composé pour animaux destiné à des animaux de rente
-n’est pas indiqué sur l’étiquetage, et
+la valeur découlant de la formulation de l’aliment pour animaux, si le pourcentage pondéral des matières premières pour aliments des animaux incorpo-
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depuis le 1er
+janv. 2013 (RO 2012 6401).
 
 Ordonnance sur le Livre des aliments pour animaux
 
-c.
-
 916.307.1
+
+rées à un aliment composé pour animaux destiné à des animaux de rente
+n’est pas indiqué sur l’étiquetage, et
+c.
 
 la dénomination spécifique de la matière première pour aliments des animaux peut être remplacée par le nom de la catégorie à laquelle la matière
 première appartient, conformément à l’annexe 1.3, dans le cas d’aliments
@@ -312,15 +323,16 @@ aux aliments pour animaux non conformes
 
 Outre les exigences fixées à l’art. 15 OSALA et aux art. 8 et 9, l’étiquetage des
 aliments pour animaux qui ne satisfont pas aux prescriptions légales, tels que les
-aliments pour animaux contaminés, doit comporter les indications prévues à
-l’annexe 8.4.
 
 5
 
 916.307.1
-Art. 13
 
 Agriculture
+
+aliments pour animaux contaminés, doit comporter les indications prévues à
+l’annexe 8.4.
+Art. 13
 
 Dérogations
 
@@ -372,8 +384,11 @@ Etiquetage facultatif
 premières pour aliments des animaux et des aliments composés pour animaux peut
 également inclure les indications facultatives suivantes, pour autant que les principes
 généraux énoncés dans la présente section soient respectés:
-
 6
+
+Ordonnance sur le Livre des aliments pour animaux
+
+916.307.1
 
 a.
 
@@ -382,10 +397,6 @@ la valeur nutritive des aliments composés pour animaux de rente;
 b.
 
 la valeur nutritive des aliments composés pour animaux de compagnie.
-
-Ordonnance sur le Livre des aliments pour animaux
-
-916.307.1
 
 2 La valeur nutritive des aliments composés est calculée selon les méthodes figurant
 
@@ -507,7 +518,7 @@ Ordonnance sur le Livre des aliments pour animaux
 
 rente dans des véhicules ou des récipients utilisés pour le transport de sous-produits
 animaux au sens de l’art. 3, let. b, de l’ordonnance du 25 mai 2011 concernant
-l’élimination des sous-produits animaux2.
+l’élimination des sous-produits animaux5.
 
 Section 7
 Art. 22
@@ -515,7 +526,7 @@ Art. 22
 Dispositions finales
 Abrogation du droit en vigueur
 
-L’ordonnance du 10 juin 1999 sur le Livre des aliments pour animaux3 est abrogée.
+L’ordonnance du 10 juin 1999 sur le Livre des aliments pour animaux6 est abrogée.
 Art. 23
 
 Dispositions transitoires
@@ -523,18 +534,28 @@ Dispositions transitoires
 Les aliments pour animaux peuvent être étiquetés et emballés selon l’ancien droit
 jusqu’au 31 décembre 2012. Ils peuvent être mis en circulation jusqu’à épuisement
 des stocks.
+Art. 23a7
+
+Disposition transitoire de la modification du 31 octobre 2012
+
+Les ensilages conservés avec Lactobacillus pentosus (DSM 14025) avant l’entrée en
+vigueur de la modification du 31 octobre 2012 peuvent être affouragés jusqu’à
+l’épuisement des stocks.
 Art. 24
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-2
-3
+5
+6
+7
 
 RS 916.441.22
 [RO 1999 2084, 2002 4313, 2003 5467, 2005 981 6655, 2006 5213 5217 annexe ch. 7,
 2007 4477 ch. V 21, 2008 3663, 2009 2853, 2010 381 2511]
+Introduit par le ch. I de l’O du DEFR du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6401).
 
 9
 
@@ -919,11 +940,10 @@ un traitement approprié.
 
 Agriculture
 
-Annexe 2
+Annexe 28
 (art. 17)
 
 Liste des additifs pour l’alimentation animale homologués (liste des additifs)
-Partie 1: liste des additifs homologués
 Catégorie 1: Additifs technologiques
 Groupe fonctionnel a: conservateurs
 N° CEE
@@ -979,12 +999,6 @@ E 217
 
 a
 
-E 218
-
-1
-
-a
-
 Acide sorbique
 Sorbate de sodium
 Sorbate de potassium
@@ -997,8 +1011,8 @@ d’éthyl-sodium
 de propyle
 4-Hydroxybenzoate
 de propyl-sodium
-4-Hydroxybenzoate
-de méthyle
+
+8
 
 16
 
@@ -1083,19 +1097,12 @@ Animaux familiers
 
 –
 
-C8H8O3
-
-Animaux familiers
-
-–
-
-–
-
-–
-
 Autres dispositions
 
 mg/kg d’aliment complet
+
+Mise à jour selon le ch. II de l’O du DEFR du 31 oct. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6401).
+
 9
 
 Tous les aliments
@@ -1145,6 +1152,22 @@ Teneur max.
 
 8
 
+E 218
+
+1
+
+a
+
+C8H8O3
+
+Animaux familiers
+
+–
+
+–
+
+–
+
 E 219
 
 1
@@ -1167,6 +1190,8 @@ E 222
 
 a
 
+4-Hydroxybenzoate
+de méthyle
 4-Hydroxybenzoate de
 méthyl-sodium
 Bisulfite de sodium
@@ -1179,7 +1204,7 @@ Chiens et chats
 
 –
 
-5004
+5009
 exprimés
 en SO2
 
@@ -1197,7 +1222,7 @@ Chiens et chats
 
 –
 
-5005
+50010
 exprimés
 en SO2
 
@@ -1249,33 +1274,15 @@ Toutes
 
 –
 
-Chiens et chats
-
-–
-
-–
-
-100
-
-E 250
-
-4
-5
+9
+10
 
 17
-
-1
-
-a
-
-Nitrite de sodium
 
 CH2O2
 CHO2Na
 C2H2O4Ca
 CH2O
-
-NaNO2
 
 Isolément ou ensemble avec le métabisulfite de sodium.
 Isolément ou ensemble avec le bisulfite de sodium.
@@ -1303,9 +1310,6 @@ maximale:
 600 mg/kg
 Pour l’ensilage
 seulement
-Seulement aliments
-avec une teneur en
-eau de plus de 20 %
 
 916.307.1
 
@@ -1352,6 +1356,24 @@ mg/kg d’aliment complet
 7
 
 8
+
+E 250
+
+1
+
+a
+
+Nitrite de sodium
+
+NaNO2
+
+Chiens et chats
+
+–
+
+–
+
+100
 
 E 260
 E 261
@@ -1441,17 +1463,6 @@ v
 –
 –
 
-Tous les aliments
-Tous les aliments
-Tous les aliments
-Tous les aliments
-Tous les aliments
-Tous les aliments
-Tous les aliments
-Tous les aliments
-Tous les aliments
-Tous les aliments
-
 E 285
 
 1
@@ -1473,11 +1484,7 @@ Tous les aliments
 1
 1
 1
-1
-1
 
-a
-a
 a
 a
 a
@@ -1495,8 +1502,6 @@ Toutes
 Toutes
 Toutes
 Toutes
-Toutes
-Toutes
 
 –
 
@@ -1507,8 +1512,6 @@ E 325
 E 326
 E 327
 E 330
-E 331
-E 332
 
 Acide acétique
 Acétate de potassium
@@ -1529,8 +1532,20 @@ Lactate de sodium
 Lactate de potassium
 Lactate de calcium
 Acide citrique
-Citrates de sodium
-Citrates de potassium
+
+Seulement aliments
+avec une teneur en
+eau de plus de 20 %
+Tous les aliments
+Tous les aliments
+Tous les aliments
+Tous les aliments
+Tous les aliments
+Tous les aliments
+Tous les aliments
+Tous les aliments
+Tous les aliments
+Tous les aliments
 
 –
 –
@@ -1539,11 +1554,7 @@ Citrates de potassium
 –
 –
 –
-–
-–
 
-–
-–
 –
 –
 –
@@ -1559,11 +1570,7 @@ v
 –
 –
 –
-–
-–
 
-Tous les aliments
-Tous les aliments
 Tous les aliments
 Tous les aliments
 Tous les aliments
@@ -1581,8 +1588,6 @@ C3H5O3Na
 C3H5O3K
 C6H10O6Ca
 C6H8O7
-–
-–
 
 9
 
@@ -1632,6 +1637,8 @@ mg/kg d’aliment complet
 
 8
 
+E 331
+E 332
 E 333
 E 334
 E 335
@@ -1641,12 +1648,18 @@ E 336
 1
 1
 1
+1
+1
 
 a
 a
 a
 a
+a
+a
 
+–
+–
 –
 C4H6O6
 –
@@ -1656,14 +1669,13 @@ Toutes
 Toutes
 Toutes
 Toutes
+Toutes
+Toutes
 
 –
 –
 –
 –
-
-–
-–
 –
 –
 
@@ -1671,7 +1683,18 @@ Toutes
 –
 –
 –
+–
+–
 
+–
+–
+–
+–
+–
+–
+
+Tous les aliments
+Tous les aliments
 Tous les aliments
 Tous les aliments
 Tous les aliments
@@ -1713,15 +1736,14 @@ Toutes
 
 Tous les aliments
 
-E 490
 E 507
 
 1
-1
 
 a
-a
 
+Citrates de sodium
+Citrates de potassium
 Citrates de calcium
 Acide L-tartrique
 L-Tartrates de sodium
@@ -1729,22 +1751,16 @@ L-Tartrates de potassium
 Tartrate double de
 sodium et de potassium
 Acide orthophosphorique
-1,2-Propanediol
 Acide chlorhydrique
 
-C3H8O2
 HCl
 
-Chiens
 Toutes
 
 –
-–
 
 –
-–
 
-53000
 –
 
 E 513
@@ -1765,7 +1781,6 @@ Toutes
 
 –
 
-Tous les aliments
 Pour l’ensilage
 seulement
 Tous les aliments
@@ -1870,8 +1885,8 @@ Gallate de propyle
 Gallate d’octyle
 Gallate de dodécyle
 
-6
-7
+11
+12
 
 20
 
@@ -2002,9 +2017,9 @@ Toutes
 –
 –
 
-1006
-1007
-1008
+10011
+10012
+10013
 
 Tous les aliments
 Tous les aliments
@@ -2063,7 +2078,7 @@ Toutes
 
 –
 
-1509
+15014
 
 Tous les aliments
 
@@ -2081,7 +2096,7 @@ Toutes
 
 –
 
-15010
+15015
 
 Tous les aliments
 
@@ -2105,14 +2120,14 @@ Toutes
 
 –
 
-15011
+15016
 
 Tous les aliments
 
-8
-9
-10
-11
+13
+14
+15
+16
 
 21
 
@@ -2431,10 +2446,10 @@ E 435
 
 1
 
-12
-13
-14
-15
+17
+18
+19
+20
 
 23
 
@@ -2506,7 +2521,7 @@ Toutes
 –
 –
 –
-500012
+500017
 
 Tous les aliments
 Tous les aliments
@@ -2521,7 +2536,7 @@ Toutes
 
 –
 
-500013
+500018
 
 –
 
@@ -2531,7 +2546,7 @@ Toutes
 
 –
 
-500014
+500019
 
 Aliments d’allaitement seulement
 Aliments d’allaitement seulement
@@ -2544,7 +2559,7 @@ Toutes
 
 –
 
-500015
+500020
 
 Seul ou en mélange avec les autres polysorbates (E 432, E 433, E 434, E 435, E 436).
 Seul ou en mélange avec les autres polysorbates (E 432, E 433, E 434, E 435, E 436).
@@ -2632,7 +2647,7 @@ E 466
 1
 1
 
-16
+21
 
 24
 
@@ -2669,7 +2684,7 @@ Toutes
 
 -
 
-500016
+500021
 
 –
 –
@@ -3204,12 +3219,6 @@ Additif
 
 3
 
-E 490
-
-1
-
-c; d; e; f 1,2-Propanediol
-
 E 491
 
 1
@@ -3240,8 +3249,6 @@ E 499
 
 1
 
-27
-
 c; d; e; f Monostéarate de
 sorbitane
 c; d; e; f Tristéarate de sorbitane
@@ -3254,6 +3261,8 @@ c; d; e; f Polymères du polyoxypropylène-polyoxyéthylène (PM 6800-9000)
 c; d; e; f Esters partiels de polyglycérol d’acides gras de
 ricin polycondensés
 c; d; e; f Gomme Cassia
+
+27
 
 Désignation chimique,
 description
@@ -3268,66 +3277,48 @@ Teneur min.
 
 5
 
-6
-
-7
-
-8
-
-–
-
-–
-
-Vaches laitières –
-Bovins à
-–
-l’engrais, veaux,
-ovins, caprins,
-porcs, volailles
-Toutes
-–
-
-–
-–
-
-Toutes
-Toutes
-
-–
 –
 
 Teneur max.
 
 Autres dispositions
 
-mg/kg d’aliment complet
-9
+6
+
+7
+
+8
+
+Toutes
 
 –
 
-12000
-36000
+–
+
+–
+
+Tous les aliments
+
+–
+–
+
+Toutes
+Toutes
+
+–
+–
+
+–
+–
+
+–
+–
 
 Tous les aliments
 Tous les aliments
 
 –
-
 –
-
-Tous les aliments
-
-–
-–
-
-–
-–
-
-–
-–
-
-Tous les aliments
-Tous les aliments
 
 Toutes
 Toutes
@@ -3387,6 +3378,9 @@ Chiens et chats
 Seulement aliments
 avec une teneur en
 eau de plus de 20 %
+
+mg/kg d’aliment complet
+9
 
 916.307.1
 
@@ -5174,7 +5168,7 @@ Lactobacillus paracasei 30151
 Lactobacillus paracasei DSM 16245
 Lactobacillus paracasei DSM 16773
 Lactobacillus paracasei NCIMB 30151
-Lactobacillus pentosus DSM 14025
+Lactobacillus plantarum 16627
 
 Autres dispositions
 
@@ -5206,9 +5200,7 @@ Utilisation
 1
 1
 1
-1
 
-k
 k
 k
 k
@@ -5226,9 +5218,7 @@ Microorganismes
 Microorganismes
 Microorganismes
 Microorganismes
-Microorganismes
 
-Conservat. ensilage
 Conservat. ensilage
 Conservat. ensilage
 Conservat. ensilage
@@ -5253,6 +5243,7 @@ Conservat. ensilage
 1
 1
 1
+1
 
 k
 k
@@ -5269,8 +5260,8 @@ k
 k
 k
 k
+k
 
-Lactobacillus plantarum 16627
 Lactobacillus plantarum 24011
 Lactobacillus plantarum Aber F1 NCIMB 41028
 Lactobacillus plantarum AK 5106 DSM 20174
@@ -5295,6 +5286,7 @@ Lactobacillus plantarum LP287 DSM 5257 ATCC 55058
 Lactobacillus plantarum LP318 DSM 4785
 Lactobacillus plantarum LP319 DSM 4786
 Lactobacillus plantarum LP329 DSM 5258 ATCC 55942
+Lactobacillus plantarum LP346 DSM 4787 ATCC 55943
 
 Microorganismes
 Microorganismes
@@ -5311,7 +5303,9 @@ Microorganismes
 Microorganismes
 Microorganismes
 Microorganismes
+Microorganismes
 
+Conservat. ensilage
 Conservat. ensilage
 Conservat. ensilage
 Conservat. ensilage
@@ -5400,7 +5394,6 @@ k
 k
 k
 
-Lactobacillus plantarum LP346 DSM 4787 ATCC 55943
 Lactobacillus plantarum LP347 DSM 5284 ATCC 55944
 Lactobacillus plantarum LSI NCIMB 30083
 Lactobacillus plantarum MBS-LP-01
@@ -5425,6 +5418,7 @@ Pediococcus acidilactici DSM 11673
 Pediococcus acidilactici DSM 16243
 Pediococcus pentosaceus DSM 12834
 Pediococcus pentosaceus DSM 14021
+Pediococcus pentosaceus DSM 16244
 
 Microorganismes
 Microorganismes
@@ -5507,7 +5501,6 @@ Utilisation
 1
 1
 1
-1
 
 k
 k
@@ -5518,9 +5511,7 @@ k
 k
 k
 k
-k
 
-Pediococcus pentosaceus DSM 16244
 Pediococcus pentosaceus MBS-PP-01
 Pediococcus pentosaceus NCIMB 12455
 Pediococcus pentosaceus NCIMB 30068
@@ -5538,9 +5529,7 @@ Microorganismes
 Microorganismes
 Microorganismes
 Microorganismes
-Microorganismes
 
-Conservat. ensilage
 Conservat. ensilage
 Conservat. ensilage
 Conservat. ensilage
@@ -5602,7 +5591,7 @@ E 102
 
 2
 
-a (iii)17
+a (iii)22
 
 Tartrazine
 
@@ -5704,7 +5693,7 @@ E 124
 E 127
 E 131
 
-17
+22
 
 42
 
@@ -5992,8 +5981,8 @@ Bixine
 Capsanthéine
 Bêta-apo-8’-caroténal
 
-18
-19
+23
+24
 
 44
 
@@ -6035,8 +6024,8 @@ Volailles
 –
 –
 –
-8018
-8019
+8023
+8024
 
 Seul ou en mélange avec les autres caroténoïdes et xanthophylles (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
 Seul ou en mélange avec les autres caroténoïdes et xanthophylles (E 160c, E 160e, E 160f, E 161b, E 161c, E 161g, E 161h, E 161i).
@@ -6099,7 +6088,7 @@ Volailles
 
 –
 
-8020
+8025
 
 –
 
@@ -6139,8 +6128,8 @@ Poules pondeuses
 –
 –
 
-8021
-8022
+8026
+8027
 25
 
 –
@@ -6177,9 +6166,9 @@ Le mélange de la
 canthaxanthine avec
 l’astaxanthine est
 
-20
-21
-22
+25
+26
+27
 
 45
 
@@ -6238,8 +6227,8 @@ E 161h
 E 161i
 E 161j
 
-23
-24
+28
+29
 
 46
 
@@ -6309,8 +6298,8 @@ Saumons, truites
 –
 –
 
-8023
-8024
+8028
+8029
 100
 
 Poissons d’ornement
@@ -7254,30 +7243,26 @@ aminés, hydraté
 
 Cu(CH1COO)2 · H2O
 
-Porcs*
+Porcs
 – porcelets jusqu’à 12
 semaines: 170 (total)
 – autres porcs 25 (total)
-Bovins**
+Bovins*
 – aliments d’allaitement
 et autres aliments
 complets avant le début de la rumination
 15 (total)
 – autres bovins
 35 (total)
-Ovins*** 15 (total)
+Ovins** 15 (total)
 Poissons 25 (total)
 Crustacés 50 (total)
 Autres espèces 25 (total)
 
 Les déclarations suivantes
-sont à insérer dans
-l’étiquetage et les documents
+sont à insérer dans l’étiquetage et les documents
 d’accompagnement:
-* Aliments composés pour
-porcs: déclaration du Cu
-obligatoire
-** Pour les bovins après le
+* Pour les bovins après le
 début de la rumination:
 Lorsque la teneur en cuivre des aliments est inférieure à 20 mg/kg: «La
 teneur en cuivre de cet
@@ -7287,7 +7272,7 @@ les bovins pacagés dans
 des prés dont la teneur en
 molybdène ou en soufre
 est élevée.»
-*** Pour les ovins:
+** Pour les ovins:
 Lorsque la teneur en cuivre des aliments
 dépasse 10 mg/kg: «La
 teneur en cuivre de cet
@@ -7595,7 +7580,7 @@ Sélénométhionine produite
 par Saccharomyces cerevisiae NCYC R397 (levure
 séléniée inactivée)
 
-25
+30
 
 57
 
@@ -7626,7 +7611,7 @@ lement composé de sélénométhionine (63 %) et de composés à faible masse mo
 de 2000 à 2400 mg Se/kg
 (97 à 99 % de sélénium
 organique)
-Méthode d’analyse25:
+Méthode d’analyse30:
 Spectrométrie d’absorption
 atomique (SAA) en four de
 graphite avec effet Zeeman ou
@@ -8001,7 +7986,7 @@ c
 
 c
 
-26
+31
 
 61
 
@@ -8046,7 +8031,7 @@ L-lysine
 
 8
 
-Esters monomères26
+Esters monomères31
 Eau
 
 min. 90 %
@@ -8523,18 +8508,19 @@ protéine brute totale).
 
 Agriculture
 
-Catégorie 4: Additifs zootechniques27
-Catégorie 5: Coccidiostatiques et histomonostatiques28
+916.307.1
 
-27
-28
+Catégorie 4: Additifs zootechniques32
+Catégorie 5: Coccidiostatiques et histomonostatiques33
+
+32
+33
 
 66
 
-Les listes de la catégorie 4 sont disponibles auprès d’ALP, www.alp.admin.ch, fichiers 2.4a, 2.4b.
-La liste de la catégorie 5 est disponible auprès d’ALP, www.alp.admin.ch, fichier 2.4d.
-
-916.307.1
+Les listes des additifs pour aliments des animaux autorisés de la catégorie 4 peuvent être consultées sur internet, www.agroscope.admin.ch > Pratique > Nutrition animale > Contrôle des aliments pour animaux > Bases légales dès 2012 > Annexes 1-11 > Annexe 2 > Annexe 2.4a, Annexe 2.4b et Annexe 2.4d.
+La liste des additifs pour aliments des animaux autorisés de la catégorie 5 peut être consultée sur internet, www.agroscope.admin.ch > Pratique > Nutrition
+animale > Contrôle des aliments pour animaux > Bases légales dès 2012 > Annexes 1-11 > Annexe 2 > Annexe 2.5.
 
 916.307.1
 
@@ -8548,9 +8534,9 @@ Liste des objectifs nutritionnels particuliers homologués
 La liste des objectifs nutritionnels particuliers (destinations) homologués pour les
 aliments diététiques pour animaux, ainsi que les exigences relatives aux teneurs et
 aux restrictions d’utilisation, sont conformes à l’annexe I de la directive
-2008/38/CE29.
+2008/38/CE34.
 
-29
+34
 
 Directive 2008/38 de la Commission du 5 mars 2008 établissant une liste des destinations
 des aliments pour animaux visant des objectifs nutritionnels particuliers, JO no L 62 du
@@ -8562,7 +8548,7 @@ des aliments pour animaux visant des objectifs nutritionnels particuliers, JO no
 
 Agriculture
 
-Annexe 4.1
+Annexe 4.135
 (art. 2)
 
 Substances dont la mise en circulation et l’utilisation sont limitées ou interdites aux fins de l’alimentation animale
@@ -8570,7 +8556,8 @@ Partie 1
 Les substances suivantes ne peuvent pas être affouragées ni mises en circulation
 comme aliments pour animaux:
 
-30
+35
+36
 
 68
 
@@ -8600,7 +8587,7 @@ e.
 tous les déchets obtenus au cours des différentes étapes de traitement des
 eaux usées urbaines, domestiques et industrielles, quel que soit le procédé de
 traitement auquel ils ont pu être soumis ultérieurement et quelle que soit
-l’origine des eaux usées;
+l’origine des eaux usées36;
 
 f.
 
@@ -8608,9 +8595,7 @@ les déchets communaux solides, tels que les ordures ménagères;
 
 g.
 
-les déchets non traités d’entreprises de restauration à l’exception des denrées
-alimentaires d’origine végétale qui sont jugées impropres à la consommation
-humaine pour des raisons de fraîcheur;
+…
 
 h.
 
@@ -8621,17 +8606,9 @@ i.
 
 levures du genre «Candida» cultivées sur n-alkanes.
 
-j.
-
-tous les déchets obtenus au cours des différentes étapes du traitement des eaux
-usées urbaines, domestiques et industrielles, quel que soit le procédé de traitement auquel ils ont pu être soumis ultérieurement et quelle que soit l’origine des
-eaux usées30;
-
-Les termes «eaux usées» ne renvoient pas aux «eaux de traitement», c’est-à-dire aux eaux
-provenant de circuits indépendants, intégrés dans les industries des produits destinés à
-l’alimentation humaine et animale; lorsque ces circuits sont alimentés en eau, aucune eau
-ne peut être utilisée aux fins de l’alimentation animale si elle n’est pas salubre et propre.
-Les termes «eaux usées» ne renvoient pas aux «eaux de traitement», c’est-à-dire aux eaux
+Mise à jour par le ch. II de l’O du DEFR du 31 oct. 2012, en vigueur depuis le
+1er janv. 2012 (RO 2012 6401).
+Le terme «eaux usées» ne renvoie pas aux «eaux de traitement», c’est-à-dire aux eaux
 provenant de circuits indépendants, intégrés dans les industries des produits destinés à
 l’alimentation humaine et animale; lorsque ces circuits sont alimentés en eau, aucune eau
 ne peut être utilisée aux fins de l’alimentation animale si elle n’est pas salubre et propre.
@@ -8644,63 +8621,19 @@ Partie 2
 Les produits suivants ne doivent pas être utilisés pour la production d’aliments pour
 animaux de rente, ni mis dans le commerce comme aliments pour animaux de rente,
 ni utilisés pour alimenter des animaux de rente:
-a.
-
-farine de sang, plasma sanguin et cellules sanguines de ruminants (produits
-obtenus par séchage – év. après séparation mécanique – du sang d’animaux
-de boucherie);
-
-b.
-
-farine de plumes (produit obtenu par hydrolyse, séchage et mouture de plumes de volailles);
-
-c.
-
-graisses animales extraites de parties de la carcasse nocives pour la santé
-(sous-produit obtenu lors de la production de farines de viande);
-
-d.
-
-gélatine issue de déchets de ruminants (produit obtenu par hydrolyse partielle du collagène de la peau, des tissus conjonctifs et des os);
-
-e.
-
-farine de viande osseuse (produit obtenu par séchage et mouture de parties,
-le cas échéant partiellement dégraissées, d’animaux terrestres à sang chaud
-provenant d’abattoirs ou d’entreprises de transformation de la viande);
-
-f.
-
-farine de viande (produit obtenu par séchage et mouture de déchets, le cas
-échéant partiellement dégraissés, d’abattoirs ou d’entreprises de transformation de la viande);
-
-g.
-
-farine d’os dégraissés (produit obtenu par séchage et mouture très fine d’os
-largement dégraissés provenant d’animaux terrestres à sang chaud);
-
-h.
-
-sous-produits de volailles abattues (produit obtenu par séchage et mouture
-de sous-produits de volailles abattues);
-
-i.
-
-tourteau de cretons (produit résiduaire de la fabrication de suif ou d’autres
-graisses d’origine animale);
-
-j.
-
-farine de cretons (produit résiduaire de la fabrication de graisses d’origine
-animale);
-
-k.
-
-farine d’os dégélatinisés (produit obtenu par mouture d’os dégraissés, dégélatinisés, stérilisés et moulus);
-
+a. à k …
 l.
 
 chanvre ou produits dérivés, quels qu’en soient la forme ou le type.
+
+Partie 3
+Les sous-produits animaux ne peuvent être utilisés ou mis en circulation pour
+l’alimentation animale que s’ils sont conformes aux art. 27 à 34 de l’ordonnance du
+25 mai 2011 concernant l’élimination des sous-produits animaux (OESPA)37.
+
+37
+
+RS 916.441.22
 
 69
 
@@ -8718,7 +8651,7 @@ Aliments pour
 animaux (utilisation
 envisagée)
 
-KN-Code31
+KN-Code38
 
 Pays d’origine
 
@@ -8733,12 +8666,12 @@ Partie 2
 Document d’accompagnement
 1 Le document d’accompagnement pour la libération d’une marchandise soumise à
 
-contrôle renforcé doit être établi selon le modèle donné dans l’annexe II du règlement (CE) no 669/200932.
+contrôle renforcé doit être établi selon le modèle donné dans l’annexe II du règlement (CE) no 669/200939.
 2 Dans cette ordonnance, les expressions sont à comprendre comme suit:
 
-31
+38
 
-32
+39
 
 70
 
@@ -8753,12 +8686,12 @@ DCE comme «document suisse pour l’importation»
 Lorsque seuls certains produits relevant d’un code NC donné doivent être examinés et
 qu’aucune subdivision spécifique n’existe sous ce code dans la nomenclature des marchandises, ce dernier est précédé d’un «ex» (par exemple ex 1006 30: seul le riz basmati
 destiné à la consommation humaine directe est inclus).
-Règlement (CE) n° 669/2009 de la Commission du 24 juillet 2009 portant modalités
-d’exécution du règlement (CE) n° 882/2004 du Parlement européen et du Conseil en ce
-qui concerne les contrôles officiels renforcés à l’importation de certains aliments pour
-animaux et certaines denrées alimentaires d’origine non animale et modifiant la décision
-2006/504/CE, JO L 194 du 25.7.2009, p. 11, modifiée en dernier lieu par le règlement
-d’exécution (UE) no 799/2011 du 9.8.2011, JO no L 205 du 10.08.2011, p. 15-21 .
+R (CE) n° 669/2009 de la Commission du 24 juil. 2009 portant modalités d’exécution du
+R (CE) n° 882/2004 du Parlement européen et du Conseil en ce qui concerne les contrôles
+officiels renforcés à l’importation de certains aliments pour animaux et certaines denrées
+alimentaires d’origine non animale et modifiant la D 2006/504/CE, JO L 194 du
+25.7.2009, p. 11, modifiée en dernier lieu par le R d’ex. (UE) no 799/2011 du 9.8.2011,
+JO no L 205 du 10.08.2011, p. 15-21 .
 
 Ordonnance sur le Livre des aliments pour animaux
 
@@ -8845,16 +8778,16 @@ dossier complet selon al. 2.
 
 dossier accompagnant la demande d’autorisation pour un additif destiné à
 l’alimentation animale doit être conforme aux exigences des annexes II, III et IV du
-règlement (CE) no 429/200833.
+règlement (CE) no 429/200840.
 
-33
+40
 
 72
 
-Règlement (CE) no 429/2008 du Parlement européen et du Conseil du 25 avril 2008
-relatif aux modalités d’application du règlement (CE) no 1831/2003 du Parlement européen et du Conseil en ce qui concerne l’établissement et la présentation des demandes
-ainsi que l’évaluation et l’autorisation des additifs pour l’alimentation animal, JO L 133
-du 22.5.2008, p. 1
+R (CE) no 429/2008 du Parlement européen et du Conseil du 25 avril 2008 relatif aux
+modalités d’application du R (CE) no 1831/2003 du Parlement européen et du Conseil en
+ce qui concerne l’établissement et la présentation des demandes ainsi que l’évaluation et
+l’autorisation des additifs pour l’alimentation animal, JO L 133 du 22.5.2008, p. 1
 
 Ordonnance sur le Livre des aliments pour animaux
 
@@ -9418,7 +9351,7 @@ durabilité minimale de l’aliment pour animaux.
 1c Si on constate que la teneur d’une matière première pour aliments des animaux ou
 
 d’un aliment composé pour animaux en un additif pour l’alimentation animale est
-inférieure à la teneur déclarée, les tolérances applicables sont les suivantes34:
+inférieure à la teneur déclarée, les tolérances applicables sont les suivantes41:
 a.
 
 10 % de la teneur déclarée si celle-ci est égale ou supérieure à 1000 unités ;
@@ -9451,7 +9384,7 @@ fois la tolérance afférente selon l’al. 1. Toutefois, dans le cas des additi
 l’alimentation animale appartenant au groupe des micro-organismes, si une teneur
 maximale est établie dans l’acte autorisant l’additif concerné, celle-ci constitue la
 limite supérieure acceptable.
-34
+41
 
 Sous cet al., 1 unité correspond, selon le cas, à 1 mg, 1000 UI, 1 × 109 UFC ou 100 unités
 d’activité enzymatique de l’additif pour l’alimentation animale concerné par kg d’aliment
@@ -10027,13 +9960,13 @@ Prélèvement d’échantillons et méthodes d’analyse pour le
 contrôle des aliments pour animaux
 Les dispositions générales pour le prélèvement d’échantillons et les méthodes
 d’analyse pour le contrôle des aliments pour animaux sont conformes aux annexes I
-à VIII du règlement (CE) No 152/200935.
+à VIII du règlement (CE) No 152/200942.
 
-35
+42
 
-Règlement (CE) No 152/2009 de la Commission du 27 janvier 2009 portant fixation des
-méthodes d’échantillonnage et d’analyse destinées au contrôle officiel des aliments pour
-animaux. JO no L 54 du 26.2.2009, p. 1.
+R (CE) No 152/2009 de la Commission du 27 janvier 2009 portant fixation des méthodes
+d’échantillonnage et d’analyse destinées au contrôle officiel des aliments pour animaux.
+JO no L 54 du 26.2.2009, p. 1.
 
 91
 
@@ -10049,20 +9982,20 @@ Partie 1
 Teneurs maximales pour les substances indésirables dans les aliments
 pour animaux
 Les concentrations maximales de substances indésirables dans les aliments pour
-animaux sont conformes à l’annexe I du règlement (UE) no 574/201136.
+animaux sont conformes à l’annexe I du règlement (UE) no 574/201143.
 
 Partie 2
 Seuils d’intervention pour les substances indésirables dans les aliments
 pour animaux
 Les seuils d’intervention applicables à un aliment pour animaux sont conformes à
-l’annexe II du règlement (UE) no 574/201137. Les mesures à mettre en œuvre en cas
+l’annexe II du règlement (UE) no 574/201144. Les mesures à mettre en œuvre en cas
 de dépassement de ces seuils sont définies dans la colonne 4 de la présente annexe.
 
 Partie 3
 Teneurs maximales en résidus de pesticides
 Les teneurs maximales en résidus de pesticides fixées dans l’annexe, ch. 1, de
 l’ordonnance du DFI du 26 juin 1995 sur les substances étrangères et les composants
-dans les denrées alimentaires (Ordonnance sur les substances étrangères et les composants, OSEC)38 s’appliquent aussi pour ces produits lorsqu’ils sont utilisés dans
+dans les denrées alimentaires (Ordonnance sur les substances étrangères et les composants, OSEC)45 s’appliquent aussi pour ces produits lorsqu’ils sont utilisés dans
 l’alimentation animale, sauf exceptions fixées dans les dispositions de l’UE auxquelles l’annexe, ch. 1, de l’OSEC fait référence. Des valeurs maximales spécifiques
 applicables à des produits utilisés exclusivement comme aliments pour animaux sont
 indiquées dans le tableau suivant:
@@ -10074,17 +10007,16 @@ indiquées dans le tableau suivant:
 
 …
 
-36
+43
 
-37
-38
+44
+45
 
 92
 
-Règlement (UE) no 574/2011 de la Commission du 16 juin 2011 modifiant l’annexe I de
-la directive 2002/32/CE du Parlement européen et du Conseil en ce qui concerne les teneurs maximales applicables au nitrite, à la mélamine, à Ambrosia spp. et au transfert de
-certains coccidiostatiques et histomonostatiques, et établissant une version consolidée de
-ses annexes I et II, JO L 159 du 17.6.2011, p. 7.
+R (UE) no 574/2011 de la Commission du 16 juin 2011 modifiant l’annexe I de la directive 2002/32/CE du Parlement européen et du Conseil en ce qui concerne les teneurs
+maximales applicables au nitrite, à la mélamine, à Ambrosia spp. et au transfert de certains coccidiostatiques et histomonostatiques, et établissant une version consolidée de ses
+annexes I et II, JO L 159 du 17.6.2011, p. 7.
 JO L 159 du 17.6.2011, p. 7
 RS 817.021.23
 
