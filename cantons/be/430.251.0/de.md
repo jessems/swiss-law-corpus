@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/116693/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/116709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -668,29 +668,34 @@ Guthaben dürfen zusammen 50 Beschäftigungsgradprozente [Fassung vom 3. 3. 2010
 5.4.1 Bezahlter Urlaub
 Art. 49
 Kurzurlaube und andere bezahlte Urlaube
-1 Die Schulleitung kann bezahlte Kurzurlaube im Einzelfall wie folgt bewilligen:
+1 Die Schulleitung bewilligt bezahlte Kurzurlaube im Einzelfall wie folgt: [Fassung vom 17. 10. 2012]
 
 a
 
-bis zu vier Arbeitstagen wegen Krankheit oder Todes einer oder eines nahen
-Familienangehörigen,
+bis zu vier Arbeitstagen wegen plötzlicher und schwerer Erkrankung oder Todes einer oder eines
+nahen Familienangehörigen,
 
 b
 
-bis zu zwei Arbeitstagen wegen Heirat, Eintragung der Partnerschaft gleichgeschlechtlicher
-Paare, Geburt eigener Kinder, Adoption oder Wohnungswechsels,
+bis zu zwei Arbeitstagen wegen eigener Heirat, Eintragung der Partnerschaft
+gleichgeschlechtlicher Paare, Geburt eigener Kinder, Adoption oder Wohnungswechsels,
 
 c
 
 im Rahmen der benötigten Zeit wegen dringender privater oder familiärer Verpflichtungen, die
 sich nicht ausserhalb der Unterrichtszeit erledigen lassen.
 
+d
+
+bis zu einem Arbeitstag wegen obligatorischem Orientierungstag für Wehrpflichtige oder Abgabe
+des persönlichen Materials bei Entlassung aus der Wehrpflicht.
+
 2 Bezahlte Kurzurlaube dürfen pro Schuljahr für gesamthaft nicht mehr als sechs Arbeitstage nach
 
 Massgabe des Beschäftigungsgrads bewilligt werden.
-3 Ohne Anrechnung an die Höchstzahl gemäss Absatz 2 können die Schulleitungen pro Schuljahr
+3 Ohne Anrechnung an die Höchstzahl gemäss Absatz 2 gewähren die Schulleitungen pro Schuljahr
 
-bezahlten Urlaub wie folgt gewähren:
+bezahlten Urlaub wie folgt [Fassung vom 17. 10. 2012] :
 a
 
 einen Arbeitstag zur Teilnahme an einem gesamtkantonalen Lehrerinnen- und Lehrertag,
@@ -752,6 +757,7 @@ Auswerten des Unterrichts.
 2 Die Lehrkräfte gestalten den Unterricht so, dass die Lernziele erreicht und Lernprozesse ermöglicht
 
 werden.
+
 3 Sie beurteilen die Schülerinnen und Schüler sowie die Lernenden. Die Beurteilung dient der Analyse,
 
 der Diagnose, der Förderung des Lernens und der Selektion.
@@ -808,10 +814,10 @@ Anteil an der Jahresarbeitszeit
 1 Für das Unterrichten, das Erziehen, das Beraten und das Begleiten sind rund 85 Prozent und für die
 
 Mitarbeit und die Zusammenarbeit rund 12 Prozent der Jahresarbeitszeit einzusetzen.
+
 2 Für die Weiterbildung sind rund drei Prozent der Jahresarbeitszeit einzusetzen. Die Schulleitung kann
 
 die Lehrkräfte zur Weiterbildung in diesem Rahmen verpflichten.
-
 3 Die Schulleitungen der Schulen der Sekundarstufe II und der höheren Fachschulen können im Interesse
 
 der gesamten Schule oder der einzelnen Lehrkraft Differenzierungen in der Gewichtung der verschiedenen
@@ -880,7 +886,6 @@ Vorgehen bei Differenzen
 
 unzutreffend oder unkorrekt betrachten, können innert zehn Tagen nach dem Gespräch eine Überprüfung
 verlangen. Diese Überprüfung erfolgt im Rahmen einer Aussprache, deren Ergebnis schriftlich festzuhalten
-
 ist.
 2 Die Überprüfung gemäss Absatz 1 erfolgt
 
@@ -940,6 +945,7 @@ Weiterbildungsveranstaltung tätig sind, übernimmt der Kanton grundsätzlich di
 Stellvertretungskosten. Erhalten sie für die Veranstaltungsleitung ein Honorar, so haben sie die
 Stellvertretungskosten bis höchstens zur Hälfte des erhaltenen Honorars zurückzuerstatten.
 Art. 72
+
 Übrige Weiterbildungsveranstaltungen
 1 Für die übrigen Weiterbildungsveranstaltungen kann der Kanton je nach Massgabe des dienstlichen
 
@@ -1009,12 +1015,11 @@ der Kindergärten. [Fassung vom 3. 3. 2010]
 
 Ablehnung der Gesuche um Bildungsurlaube von Lehrkräften der Sekundarstufe II und der höheren
 Fachschulen, die im deutschsprachigen Kantonsteil unterrichten.
+
 3 Die Kommission für Bildungsurlaube für den französischsprachigen Kantonsteil beantragt der
 
 französischsprachigen Abteilung des Amtes für Kindergarten, Volksschule und Beratung [Fassung vom 3.
-
 3. 2010] oder der zuständigen Abteilung des Mittelschul- und Berufsbildungsamtes die Bewilligung oder
-
 Ablehnung der Gesuche um Bildungsurlaube von im französischsprachigen Kantonsteil unterrichtenden
 Lehrkräften.
 Art. 76
@@ -1153,8 +1158,8 @@ Tätigkeit als Lehrkraft nicht vereinbar sind.
 melden sowie über Tatsachen zu informieren, welche eine Bewilligungspflicht begründen können. Einer
 gesetzlichen Schweigepflicht unterliegende oder besonders schützenswerte Daten sind nicht
 offenzulegen.
-Art. 86
 
+Art. 86
 Bewilligungspflicht
 1 Meldepflichtige Nebenbeschäftigungen müssen durch die Anstellungsbehörde bewilligt werden.
 
@@ -1178,11 +1183,11 @@ b
 Tätigkeit in Vereinen verschiedenster Zweckbestimmungen, einschliesslich Vorstandstätigkeit,
 sofern die Funktion ehrenamtlich oder gegen ein bescheidenes Entgelt ausgeübt wird.
 
-9. Schulleitung und Schuladministration
-9.1 Aufgaben und Kompetenzen
 Art. 88
 Ergänzendes Recht
 Im Übrigen gelten für Nebenbeschäftigungen Artikel 53 Absatz 2 Satz 2 PG sowie Artikel 206 PV.
+9. Schulleitung und Schuladministration
+9.1 Aufgaben und Kompetenzen
 Art. 89
 Schulleitung
 1 Die Schulleitung ist verantwortlich für die Leitung der Schule oder des Kindergartens. Diese umfasst
@@ -1232,8 +1237,8 @@ Schulleitungspool
 1 Für die Erfüllung der Schulleitungsaufgaben besteht ein Schulleitungspool in
 
 Beschäftigungsgradprozenten. Für die Leitung des Spezialunterrichts der Volksschule und des
-Kindergartens besteht ein separater Pool.
 
+Kindergartens besteht ein separater Pool.
 2 Die Berechnungsgrundlagen für den Schulleitungspool und für den Pool für die Leitung des
 
 Spezialunterrichts sowie die Grundsätze zur Nutzung und Verteilung der den Pools zugewiesenen
@@ -1319,6 +1324,7 @@ das Mittelschul- und Berufsbildungsamt die Schulleitungsfunktionen eine Gehaltsk
 
 Gehaltsklasse und die gleichen Vor- und Gehaltsstufen, die für sie als Lehrkraft gelten. Sind Lehrkräfte für
 ihre Lehrtätigkeit in verschiedene Gehaltsklassen eingestuft, gilt die höhere Gehaltsklasse.
+
 4 Für Personen, die nicht über eine Lehrbefähigung der betreffenden Stufe verfügen und eine Funktion in
 
 der Schulleitung oder in der Schuladministration einer Schule der Sekundarstufe II oder einer höheren
@@ -1379,8 +1385,8 @@ b
 ihr Abzug vom Grundgehalt gemäss Anhang 1 mit Inkrafttreten dieser Verordnung ändert.
 
 Art. 102
-Vorstufenabzug bei Schulleitungsfunktionen
 
+Vorstufenabzug bei Schulleitungsfunktionen
 Der Abzug von zehn Prozent vom Grundgehalt bei Stelleninhaberinnen und Stelleninhabern von
 Schulleitungsfunktionen gemäss Anhang 2 Buchstabe a, die keine anerkannte Ausbildung für
 Schulleitungen abgeschlossen haben, erfolgt ab dem 1. August 2010.
@@ -1421,6 +1427,7 @@ Anhang 2
 Zu Artikel 95 Absatz 1
 Einstufung der Schulleitungsfunktion in Gehaltsklassen
 a) Schulleitung (Gesamtverantwortung) [Fassung vom 3. 3. 2010]
+
 Schultyp
 
 Gehaltsklasse
@@ -2105,3 +2112,5 @@ Betreuung, Erziehung und Bildung im Sinne von Artikel 30 angerechnet werden kann
 über die Berner Fachhochschule, BAG 11–49 (II.), in Kraft am 1. 8. 2011
 18.1.2012 V
 BAG 12–18, in Kraft am 1. 8. 2012
+17.10.2012 V
+Personalverordnung , BAG 12–93 (II.), in Kraft am 1. 1. 2013
