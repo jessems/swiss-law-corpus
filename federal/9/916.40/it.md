@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE)"
 short: "LFE"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulle epizoozie
 916.40
 
 (LFE)
-del 1° luglio 1966 (Stato 1° gennaio 2012)
+del 1° luglio 1966 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis, 64bis e 69 della Costituzione federale1 (Cost.);2
@@ -165,11 +165,9 @@ Art. 3a6
 Commissione
 d’esame
 
-1 Il Consiglio federale nomina una commissione
-Quest’ultima è incaricata di far sostenere gli esami:
+1 Il Consiglio federale nomina una commissione d’esame.7 Quest’ulti-
 
-d’esame.7
-
+ma è incaricata di far sostenere gli esami:
 a.
 
 alle persone che svolgono una funzione nell’ambito dell’esecuzione della presente legge;
@@ -233,7 +231,7 @@ Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° lug. 199
 (RU 1999 1347; FF 1996 IV 1).
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
+(non pubblicato). Di detta mod. é tenuto conto in tutto il presente testo.
 
 3
 
@@ -703,14 +701,14 @@ proprio bestiame da allevamento o da ingrasso.
 3 Il Consiglio federale disciplina le condizioni per l’esercizio della
 
 professione di commerciante di bestiame e la sorveglianza del commercio del bestiame.
-
 34
 35
 36
 
 10
 
-Abrogato dal n. I della LF del 26 giu. 1998 (RU 1999 1347; FF 1996 IV 1).
+Abrogato dal n. I della LF del 26 giu. 1998, con effetto dal 1° lug. 1999
+(RU 1999 1347; FF 1996 IV 1).
 Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° lug. 1999
 (RU 1999 1347; FF 1996 IV 1).
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
@@ -761,8 +759,7 @@ epizootici.
 sia necessario esaminare la situazione epizootica nella
 regione di provenienza, lo stato di salute e la resistenza immunitaria
 degli animali o la quarantena, il Consiglio federale può subordinare
-l’importazione, l’esportazione e il transito a un’autorizzazione
-dell’Ufficio federale di veterinaria.
+l’importazione, l’esportazione e il transito a un’autorizzazione dell’Ufficio federale di veterinaria.
 
 3 Allo
 
@@ -858,8 +855,8 @@ Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008
 (RU 2008 2269; FF 2006 5015).
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008
 (RU 2008 2269; FF 2006 5015).
-Abrogato dal n. II 9 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici
-(RU 2001 2790; FF 1999 2959).
+Abrogato dal n. II 9 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, con effetto
+dal 1° gen. 2002 (RU 2001 2790; FF 1999 2959).
 Nuovo testo giusta il n. II 9 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
 in vigore dal 1° gen. 2002 (RU 2001 2790; FF 1999 2959).
 
@@ -922,7 +919,8 @@ a.
 vi sono animali che soccombono o che devono essere abbattuti
 a causa di un’epizoozia;
 
-Abrogato dal n. I della LF del 26 giu. 1998 (RU 1999 1347; FF 1996 IV 1).
+Abrogato dal n. I della LF del 26 giu. 1998, con effetto dal 1° lug. 1999
+(RU 1999 1347; FF 1996 IV 1).
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008
 (RU 2008 2269; FF 2006 5015).
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° set. 1995
@@ -1114,7 +1112,6 @@ diagnosi
 
 54
 55
-
 56
 57
 58
@@ -1136,22 +1133,23 @@ per fini di ricerca e di diagnosi in materia di epizoozie fortemente contagiose;
 c.
 
 designa il laboratorio nazionale di riferimento per la sorveglianza della diagnosi di un’epizoozia; può affidare questo
-compito a laboratori che non fanno parte dell’amministrazione
-federale;
 
-Abrogato dal n. I della LF del 20 giu. 1980 (RU 1980 1776; FF 1980 I 469).
-Abrogato dal n. I della LF del 20 giu. 1980 (RU 1980 1776; FF 1980 I 469). Nuovo testo
-giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4237;
-FF 2003 3930).
-Abrogati dal n. I della LF del 20 giu. 1980 (RU 1980 1776; FF 1980 I 469).
+Abrogato dal n. I della LF del 20 giu. 1980, con effetto dal 1° gen. 1981 (RU 1980 1776;
+FF 1980 I 469).
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4237; FF 2003 3930).
+Abrogati dal n. I della LF del 20 giu. 1980, con effetto dal 1° gen. 1981
+(RU 1980 1776; FF 1980 I 469).
 Abrogato dal n. I della LF del 19 dic. 1975 (RU 1977 1187; FF 1975 II 105).
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° set. 1995
 (RU 1995 3711; FF 1993 I 609).
 
-Legge sulle epizoozie
-
 916.40
 
+Legge sulle epizoozie
+
+compito a laboratori che non fanno parte dell’amministrazione
+federale;
 d.
 
 accorda ai laboratori l’autorizzazione per la diagnosi nel quadro della lotta contro le epizoozie;
@@ -1336,18 +1334,15 @@ penale
 
 federale di veterinaria persegue e giudica le infrazioni
 commesse all’atto dell’importazione, del transito e dell’esportazione.
-Se vi è simultaneamente un’infrazione alla legge federale del
-1° ottobre 192568 sulle dogane, l’inchiesta è condotta dall’Amministrazione delle dogane che emana parimenti il decreto penale.
-L’Amministrazione delle dogane è esclusivamente competente se
-l’oggetto dell’infrazione è costituito dalla carne o da un prodotto
-carneo.69
+Se vi è simultaneamente un’infrazione alla legge federale del 1° ottobre 192568 sulle dogane, l’inchiesta è condotta dall’Ammini-strazione
+delle dogane che emana parimenti il decreto penale. L’Amministrazione delle dogane è esclusivamente competente se l’oggetto dell’infrazione è costituito dalla carne o da un prodotto carneo.69
 
 RS 311.0
 [CS 6 475; RU 1956 639, 1959 1397 art. 11 n. III, 1973 644, 1974 1857 all. n. 7, 1980
 1793 n. I 1, 1992 1670 n. III, 1994 1634 n. I 3, 1995 1816, 1996 3371 all. 2 n. 2, 1997
-2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763 all. n. II
-1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L del 18 mar. 2005
-sulle dogane (RS 631.0).
+2465 all. n. 13, 2000 1300 art. 92 1891 n. VI 6, 2002 248 n. I 1 art. 41, 2004 4763
+all. n. II 1, 2006 2197 all. n. 50. RU 2007 1411 art. 131 cpv. 1]. Vedi ora la L
+del 18 mar. 2005 sulle dogane (RS 631.0).
 Introdotto dal n. I della LF del 19 dic. 1975 (RU 1977 1187). Nuovo testo giusta
 l’art. 59 n. 2 della LF del 9 ott. 1992 sulle derrate alimentari e gli oggetti d’uso, in vigore
 dal 1° lug. 1995 (RU 1995 1469; FF 1989 I 741).
@@ -1431,7 +1426,7 @@ cui questa o le prescrizioni del Consiglio federale non prevedano
 deroghe; al confine doganale, l’esecuzione compete alla Confederazione.76
 2 Nessun Cantone può prendere provvedimenti riguardanti il traffico
 
-con altri Cantoni senza il consenso del Dipartimento federale dell’economia77.
+con altri Cantoni senza il consenso del Dipartimento federale dell’interno (DFI)77.
 Art. 54a78
 Sistema
 informatico
@@ -1466,6 +1461,7 @@ postazioni d’accesso di cui dispongono.
 
 76
 77
+
 78
 
 a.
@@ -1479,14 +1475,11 @@ b.
 il catalogo dei dati, compresi quelli che figurano nella parte
 del sistema informatico centrale utilizzata dai Cantoni;
 
-c.
-
-le responsabilità relative al trattamento dei dati;
-
 Nuovo testo giusta il n. I della LF del 19 dic. 1975, in vigore dal 1° lug. 1977
 (RU 1977 1187; FF 1975 II 105).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è
-tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I 29 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. é tenuto conto in tutto il
+presente testo.
 Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° giu. 2008 (RU 2008 2269;
 FF 2006 5015).
 
@@ -1495,6 +1488,10 @@ FF 2006 5015).
 Agricoltura
 
 916.40
+c.
+
+le responsabilità relative al trattamento dei dati;
+
 d.
 
 i diritti di accesso, segnatamente anche la portata degli accessi
@@ -1544,14 +1541,12 @@ federale di
 veterinaria
 
 1 L’Ufficio federale di veterinaria è autorizzato a emanare disposizioni
-
 di esecuzione di carattere tecnico.
 2 Esso può in caso di urgenza:
 
 a.
 
 79
-
 80
 
 22
@@ -1560,9 +1555,8 @@ emanare prescrizioni di durata limitata nel caso in cui dovesse
 bruscamente manifestarsi o minacciasse di estendersi alla
 Svizzera un’epizoozia che, fino a quel momento, non era oggetto di un disciplinamento;
 
-Abrogato dal n. I della LF del 26 giu. 1998 (RU 1999 1347; FF 1996 IV 1). Nuovo testo
-giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004 (RU 2003 4237;
-FF 2003 3930).
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4237; FF 2003 3930).
 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° set. 1995
 (RU 1995 3711; FF 1993 I 609).
 
@@ -1572,7 +1566,8 @@ Legge sulle epizoozie
 
 b.
 
-ordinare provvedimenti temporanei secondo l’articolo 10 capoverso 1 numero 6, a livello nazionale o per determinate regioni, se una epizoozia fortemente contagiosa minaccia di estendersi a tutta la Svizzera.81
+ordinare provvedimenti temporanei secondo l’articolo 10 capoverso 1 numero 6, a livello nazionale o per determinate regioni, se una epizoozia fortemente contagiosa minaccia di
+estendersi a tutta la Svizzera.81
 
 3 L’Ufficio federale di veterinaria:
 
@@ -1608,11 +1603,10 @@ saranno provvisoriamente emanate, in sua vece, dal Consiglio federale.
 Art. 59a83
 Sostituzione
 
-1 Il Dipartimento federale dell’economia emana, in luogo dei Cantoni
+1 Il DFI emana, in luogo dei Cantoni che non vi hanno provvisto, le
 
-che non vi hanno provvisto, le disposizioni d’obbligatorietà generale
-che sono necessarie secondo il diritto federale per la lotta contro le
-epizoozie.
+disposizioni d’obbligatorietà generale che sono necessarie secondo il
+diritto federale per la lotta contro le epizoozie.
 2 L’Ufficio federale di veterinaria dispone, in luogo degli organi ese-
 
 cutivi cantonali che non vi hanno provvisto, le misure necessarie nel
@@ -1636,8 +1630,7 @@ Agricoltura
 Art. 6084
 Comunicazione
 
-I Cantoni comunicano le disposizioni d’esecuzione al Dipartimento
-federale dell’economia.
+I Cantoni comunicano le disposizioni d’esecuzione al DFI.
 Art. 61
 
 Entrata
