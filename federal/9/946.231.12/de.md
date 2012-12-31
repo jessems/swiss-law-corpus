@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Verordnung vom 22. Juni 2005 über Massnahmen gegenüber der Demokratischen Republik Kongo"
 lang: "de"
-version: "2012-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20121219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20121219-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Demokratischen Republik Kongo
 
 946.231.12
 
-vom 22. Juni 2005 (Stand am 19. Dezember 2012)
+vom 22. Juni 2005 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -265,7 +265,7 @@ to in paragraph 20 of Res.
 1493 (2003), responsible for
 trafficking of arms, in violation of the arms embargo.
 
-Fassung gemäss Ziff. I der V des EVD vom 4. Mai 2012 (AS 2012 2587). Bereinigt gemäss Ziff. I der V des EVD vom 22. Nov. 2012 (AS 2012 6633) und
+Fassung gemäss Ziff. I der V des WBF vom 4. Mai 2012 (AS 2012 2587). Bereinigt gemäss Ziff. I der V des WBF vom 22. Nov. 2012 (AS 2012 6633) und
 vom 17. Dez. 2012, in Kraft seit 19. Dez. 2012 (AS 2012 7447).
 
 946.231.12
@@ -989,6 +989,7 @@ of 10 years. The youngest are
 then used as escorts, and
 older children are deployed
 as soldiers on the frontline,
+per Security Council resoluti-
 
 946.231.12
 
@@ -1029,7 +1030,7 @@ court.
 
 FUNKTION / BEGRÜNDUNG
 
-per Security Council resolution 1857 (2008) OP4 (d) and
+on 1857 (2008) OP4 (d) and
 (e).
 President of FDLR, and
 supreme commander of the
@@ -1054,6 +1055,8 @@ resources in areas of FDLR
 control.
 According to the Office of
 the SRSG on Children and
+Armed Conflict, he held
+command responsibility as
 
 Massnahmen gegenüber dem Kongo
 
@@ -1119,8 +1122,6 @@ country).
 
 FUNKTION / BEGRÜNDUNG
 
-Armed Conflict, he held
-command responsibility as
 President and military commander of FDLR for recruitment and use of children by
 the FDLR in Eastern Congo.
 Through his leadership of the
@@ -1192,7 +1193,8 @@ for designation in 2008 and
 and has committed severe
 violations of human rights
 and international law. He
-recruited and trained hundreds of children between
+recruited and trained
+hundreds of children between
 2008 and 2009 and then
 towards the end of 2010 for
 the M23. He has committed
@@ -1205,7 +1207,7 @@ Shalio village of Walikale.
 He also provided weapons,
 munitions and salaries in
 Masisi and Walikale under
-the direct orders from Ntaganda. In 2010 he orches-
+the direct orders from Ntaganda. In 2010 he orchestra-
 
 18
 
@@ -1254,16 +1256,14 @@ abuses.
 
 FUNKTION / BEGRÜNDUNG
 
-trated the forced displacement and expropriation of
-populations in the area of
-Lukopfu. He has also been
-extensively involved in
-criminal networks within the
-FARDC deriving profits from
-the mineral trade which led to
-tensions and violence with
-Colonel Innocent Zimurinda
-in 2011.
+ted the forced displacement
+and expropriation of populations in the area of Lukopfu.
+He has also been extensively
+involved in criminal networks
+within the FARDC deriving
+profits from the mineral trade
+which led to tensions and
+violence with Colonel Innocent Zimurinda in 2011.
 FNI Chief of Staff and former
 Chief of Staff of the FRPI,
 exercising influence over
@@ -1285,6 +1285,7 @@ President of FNI, one of the
 armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003), involved in
+the trafficking of arms, in
 
 946.231.12
 
@@ -1354,8 +1355,8 @@ Nkunda’s lawyers initiated a
 procedure with the Rwandan
 Military court.
 
-the trafficking of arms, in
 violation of the arms embargo.
+
 Joined forces with other
 renegade elements of former
 RCD-G to take Bukavu in
@@ -1649,11 +1650,9 @@ group that operates from
 bases in Walikale territory in
 eastern DRC.
 The Mayi Mayi Sheka group
-has carried out attacks on
-mines in eastern DRC,
-including taking over the
-Bisiye mines and extorting
-from locals.
+has carried out attacks on mines in eastern DRC, including
+taking over the Bisiye mines
+and extorting from locals.
 Ntabo Ntaberi Sheka has also
 committed serious violations
 of international law involving
@@ -1664,6 +1663,7 @@ attacks in Walikale territory
 from 30 July to 2 August,
 2010, to punish local populations accused of collaborating
 with Congolese Government
+forces. In the course of the
 
 Massnahmen gegenüber dem Kongo
 
@@ -1711,13 +1711,12 @@ CNDP military commander
 since the arrest of Laurent
 Nkunda in January 2009.
 Since January 2009, de facto
-Deputy Commander of conse-
+Deputy Commander of consecutive anti-FDLR operations
 
 25
 
 FUNKTION / BEGRÜNDUNG
 
-forces. In the course of the
 attacks, children were raped
 and were abducted, subjected
 to forced labor and subjected
@@ -1748,6 +1747,7 @@ Armed Conflict, he was
 responsible for recruitment
 and use of children in Ituri in
 2002 and 2003, and 155 cases
+of direct and/or command
 
 946.231.12
 
@@ -1779,12 +1779,10 @@ REISEPASS / IDENTIFIZIERUNGSINFORMATIONEN
 
 FUNKTION / BEGRÜNDUNG
 
-cutive anti-FDLR operations
 «Umoja Wetu», «Kimia II» and
 «Amani Leo» in North and
 South Kivu.
 
-of direct and/or command
 responsibility for recruitment
 and use of children in North
 Kivu from 2002 to 2009.
@@ -1810,6 +1808,7 @@ August 29, 2009.
 According to multiple sources, Lt Col Innocent Zimurinda, prior to the CNDP’s
 integration into FARDC,
 participated in a November
+2008 CNDP operation that
 
 Congolese
 Colonel in the FARDC
@@ -1831,6 +1830,7 @@ maintained his command
 position of FARDC 22nd sector
 in Kitchanga and wears the
 newly issued FARDC rank and
+uniform.
 
 26
 
@@ -1852,7 +1852,6 @@ REISEPASS / IDENTIFIZIERUNGSINFORMATIONEN
 
 FUNKTION / BEGRÜNDUNG
 
-uniform.
 He remains loyal to Bosco
 Ntaganda.
 In December 2010, recruitment
@@ -1860,7 +1859,6 @@ activities carried out by elements under the command of
 Zimurinda were denounced in
 open source reports.
 
-2008 CNDP operation that
 resulted in the massacre of 89
 civilians, including women
 and children, in the region of
@@ -1891,6 +1889,7 @@ statement, he denied access
 by the UN Mission in the
 DRC (MONUC) to screen
 troops for minors. According
+to the UNSC DRC Sanctions
 
 946.231.12
 
@@ -1908,7 +1907,6 @@ REISEPASS / IDENTIFIZIERUNGSINFORMATIONEN
 
 FUNKTION / BEGRÜNDUNG
 
-to the UNSC DRC Sanctions
 Committee’s Group of
 Experts, Lt Col Zimurinda
 holds direct and command
@@ -1960,6 +1958,7 @@ July 2007 and subsequently de-listed
 on 24 April 2008 by the Security
 Council Committee established
 pursuant to resolution 1533 (2004)).
+Kambale acquired almost all the gold
 
 28
 
@@ -2003,21 +2002,22 @@ In 2010, assets belonging to Machanga, held in the account of Emirates
 Gold, were frozen by bank of Nova
 Scotia Mocatta (UK).
 The previous owner of Machanga,
-Rajendra Kumar, and his brother Vipul Kumar, have remained involved
-in purchasing gold from eastern
+Rajendra Kumar, and his brother
+Vipul Kumar, have remained involved in purchasing gold from eastern
 DRC.
 
 29
 
 BEGRÜNDUNG
 
-Kambale acquired almost all the gold
 production in the Mongbwalu district,
 which was controlled by the FNI. The
 FNI derived substantial income from
 taxes imposed on this production.
 This constitutes «provision of assistance» to illegal armed groups in
-breach of the arms embargo of resolutions 1493 (2003) and 1596 (2005).
+breach of the arms embargo of
+resolutions 1493 (2003) and 1596
+(2005).
 CAGL is a company owned by
 Douglas Mpamo (CAGL was used to
 transport arms and ammunition in
