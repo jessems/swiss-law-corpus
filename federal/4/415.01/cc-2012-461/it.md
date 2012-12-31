@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordinanza del 23 maggio 2012 sulla promozione dello sport e dell'attività fisica (Ordinanza sulla promozione dello sport, OPSpo)"
 short: "OPSpo"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20121001-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione dello sport e dell’attività fisica
 415.01
 
 (Ordinanza sulla promozione dello sport, OPSpo)
-del 23 maggio 2012 (Stato 1° ottobre 2012)
+del 23 maggio 2012 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 17 giugno 20111 sulla promozione dello sport e
@@ -1105,10 +1105,9 @@ Ordinanza sulla promozione dello sport
 
 415.01
 
-3 L’Ufficio federale della formazione professionale e della tecnologia (UFFT) stabi-
+3 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)6
 
-lisce il numero delle lezioni nelle ordinanze relative alla formazione professionale di
-base.
+stabilisce il numero delle lezioni nelle ordinanze relative alla formazione professionale di base.
 4 I programmi d’istituto disciplinano la ripartizione delle lezioni. Ai fini del volume
 
 minimo di cui ai capoversi 1 e 2 vengono computate al massimo quattro lezioni di
@@ -1118,7 +1117,7 @@ Art. 53
 Programma quadro d’insegnamento e programmi d’insegnamento
 per l’educazione fisica
 
-1 Dopo aver consultato l’UFSPO, l’UFFT emana un programma quadro d’insegna-
+1 Dopo aver consultato l’UFSPO, la SEFRI emana un programma quadro d’insegna-
 
 mento dell’educazione fisica durante la formazione professionale di base.
 2 Sulla base del programma quadro d’insegnamento le scuole professionali di base
@@ -1151,6 +1150,8 @@ Membri della scuola universitaria
 
 1 Sono membri della SUFSM:
 
+6
+
 a.
 
 il rettore;
@@ -1163,6 +1164,16 @@ c.
 
 i membri del corpo insegnante;
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+
+17
+
+415.01
+
+Sport e attività fisica
+
 d.
 
 i collaboratori scientifici;
@@ -1171,12 +1182,6 @@ e.
 
 il personale amministrativo e tecnico dell’UFSPO nella misura in cui svolge
 compiti per la SUFSM;
-
-17
-
-415.01
-
-Sport e attività fisica
 
 f.
 
@@ -1284,7 +1289,7 @@ Cicli di studi di bachelor e di master nel campo dello sport
 1 I cicli di studi di bachelor preparano gli studenti all’esercizio di un’attività profes-
 
 sionale nel campo dello sport. Essi comprendono prestazioni di studio corrispondenti
-a 180 crediti ECTS conformemente alle Direttive di Bologna del 4 dicembre 20036.
+a 180 crediti ECTS conformemente alle Direttive di Bologna del 4 dicembre 20037.
 2 I cicli di studi di master si basano sui cicli di studi di bachelor. Comprendono
 
 prestazioni di studio corrispondenti a 90–120 crediti ECTS conformemente alle
@@ -1310,12 +1315,8 @@ sono al contempo autorizzati a utilizzare il titolo di «Bachelor of Science in 
 della Scuola universitaria federale dello sport Macolin» oppure «Bachelor of Science in sports della Scuola universitaria federale dello sport Macolin».
 6 Il DDPS disciplina gli indirizzi dei cicli di studi, i requisiti per l’ottenimento del
 diploma e la durata degli studi.
-7 L’UFSPO
 
-può emanare prescrizioni sull’organizzazione dei cicli di studi, sui
-contenuti della formazione dei singoli cicli di studi e sullo svolgimento delle verifiche delle competenze.
-
-6
+7
 
 RS 414.205.1
 
@@ -1325,6 +1326,10 @@ RS 414.205.1
 
 Sport e attività fisica
 
+7 L’UFSPO
+
+può emanare prescrizioni sull’organizzazione dei cicli di studi, sui
+contenuti della formazione dei singoli cicli di studi e sullo svolgimento delle verifiche delle competenze.
 Art. 63
 
 Perfezionamento
@@ -1349,7 +1354,7 @@ Decisione relativa alle qualifiche
 1 Se uno studente contesta lo svolgimento o la valutazione delle verifiche delle
 
 competenze, qualora siano soddisfatte le condizioni di cui all’articolo 5 della legge
-federale del 20 dicembre 19687 sulla procedura amministrativa, su sua richiesta
+federale del 20 dicembre 19688 sulla procedura amministrativa, su sua richiesta
 l’UFSPO emana una decisione in merito.
 2 In precedenza la direzione degli studi illustra allo studente i risultati.
 3 Le valutazioni finali dei cicli di studi di bachelor e di master o delle altre forma-
@@ -1384,7 +1389,7 @@ infrangono il regolamento interno dell’UFSPO.
 
 2 Le misure disciplinari sono:
 
-7
+8
 
 20
 
@@ -1397,6 +1402,12 @@ b.
 l’ammonimento con la comminatoria dell’esclusione dalle lezioni, dai corsi
 o dagli esami;
 
+RS 172.021
+
+Ordinanza sulla promozione dello sport
+
+415.01
+
 c.
 
 l’esclusione dalle lezioni, dai corsi o dagli esami nel semestre interessato;
@@ -1404,12 +1415,6 @@ l’esclusione dalle lezioni, dai corsi o dagli esami nel semestre interessato;
 d.
 
 l’esclusione dagli studi.
-
-RS 172.021
-
-Ordinanza sulla promozione dello sport
-
-415.01
 
 3 Sono competenti per pronunciare misure disciplinari:
 
@@ -1449,7 +1454,7 @@ In generale
 
 1 L’UFSPO partecipa alla pianificazione e al coordinamento in materia di politica
 
-della ricerca conformemente alla legge del 7 ottobre 19838 sulla promozione della
+della ricerca conformemente alla legge del 7 ottobre 19839 sulla promozione della
 ricerca e dell’innovazione.
 2 Elabora un piano direttore della ricerca per un periodo di quattro anni. Tale piano
 
@@ -1472,9 +1477,8 @@ Contributi per la ricerca
 1 Su richiesta e nel quadro dei crediti stanziati il DDPS può accordare contributi a
 
 istituti di ricerca pubblici e privati per la realizzazione di progetti di ricerca che
-siano in stretta relazione con questioni attuali di politica dello sport e della promozione dello sport in generale.
 
-8
+9
 
 RS 420.1
 
@@ -1484,6 +1488,7 @@ RS 420.1
 
 Sport e attività fisica
 
+siano in stretta relazione con questioni attuali di politica dello sport e della promozione dello sport in generale.
 2 I contributi sono di regola accordati per un massimo di tre anni e ammontano al
 
 massimo al 70 per cento dei costi dichiarati e riconosciuti caso per caso dal DDPS.
@@ -1802,7 +1807,7 @@ Art. 79
 Procedura per il versamento degli aiuti finanziari
 
 Fatte salve le disposizioni contrarie di cui all’articolo 32 LPSpo e le disposizioni
-derogatorie degli articoli 22–26 della presente ordinanza, sono applicabili le disposizioni del capitolo 3 della legge federale del 5 ottobre 19909 sugli aiuti finanziari e
+derogatorie degli articoli 22–26 della presente ordinanza, sono applicabili le disposizioni del capitolo 3 della legge federale del 5 ottobre 199010 sugli aiuti finanziari e
 le indennità.
 Art. 80
 
@@ -1830,32 +1835,32 @@ Diritto previgente: abrogazione
 
 Sono abrogate le seguenti ordinanze:
 
-9
 10
-
 11
+
 12
 13
+14
 
 26
 
 1.
 
-ordinanza del 21 ottobre 198710 sul promovimento della ginnastica e dello
+ordinanza del 21 ottobre 198711 sul promovimento della ginnastica e dello
 sport;
 
 2.
 
-ordinanza del 14 giugno 197611 sull’educazione fisica nelle scuole professionali;
+ordinanza del 14 giugno 197612 sull’educazione fisica nelle scuole professionali;
 
 3.
 
-ordinanza del 21 ottobre 198712 sulla preparazione dei maestri di ginnastica
+ordinanza del 21 ottobre 198713 sulla preparazione dei maestri di ginnastica
 e sport nelle università;
 
 4.
 
-ordinanza del 17 ottobre 200113 sui requisiti minimi per l’esecuzione di controlli antidoping.
+ordinanza del 17 ottobre 200114 sui requisiti minimi per l’esecuzione di controlli antidoping.
 
 RS 616.1
 [RU 1987 1703, 1990 981, 1994 1392, 1996 3018, 1998 1472, 2000 2427 2966,
@@ -1873,7 +1878,7 @@ Art. 82
 
 Modifica del diritto vigente
 
-…14
+…15
 Art. 83
 
 Disposizioni transitorie
@@ -1898,7 +1903,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2012.
 
-14
+15
 
 Le mod. possono essere consultate alla RU 2012 3967.
 
