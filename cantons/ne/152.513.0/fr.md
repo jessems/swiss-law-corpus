@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.0"
 title: "Règlement d'application pour le personnel des établissements d'enseignement public, de la loi concernant le statut général du personnel relevant du budget de l'Etat"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/56868/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/56872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10764"
 format: "pdf"
 ---
@@ -19,8 +19,9 @@ pour le personnel des établissements d'enseignement
 public, de la loi concernant le statut général du personnel
 relevant du budget de l'Etat
 
-Etat en
-août 2011
+Etat au
+er
+1 janvier 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
@@ -38,9 +39,15 @@ arrête:
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1 à 183)
-Classification
+Classification des
+membres de
+direction
+1. De
+l’enseignement
+postobligatoire
 
-Art. 194) La classification des fonctions est la suivante:
+Art. 194) La classification des fonctions de l’enseignement postobligatoire est
+la suivante:
 Classes D2 - D1
 directeur de l'Ecole normale cantonale
 directeurs des gymnases cantonaux
@@ -51,8 +58,6 @@ neuchâtelois, Neuchâtel
 directeur général du Centre de formation professionnelle du Jura neuchâtelois,
 La Chaux-de-Fonds
 Classes D3 - D2
-directeur de la formation pédagogique de l'enseignement secondaire
-directeur du Gymnase Numa-Droz, Neuchâtel
 RLN VIII 373
 1)
 RSN 152.510
@@ -62,61 +67,79 @@ RLN IV 692
 o
 Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
 4)
-Teneur selon A du 20 février 1985 (RLN X 528) et A du 19 janvier 1998 (FO 1998 N° 6)
+Teneur selon A du 20 février 1985 (RLN X 528) et A du 19 janvier 1998 (FO 1998 N° 6) et A
+er
+du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
 
 1
 
 152.513.0
+directeur de la formation pédagogique de l'enseignement secondaire
+directeur du Gymnase Numa-Droz, Neuchâtel
 directeur du Gymnase du Val-de-Travers et du Collège régional de Fleurier
 directeur de l'Ecole supérieure de commerce et de l'Ecole secondaire du Locle
 directeur de l'Ecole supérieure de commerce de La Chaux-de-Fonds
-directeur de l'Ecole secondaire régional, Neuchâtel-Mail
-directeur du Centre scolaire secondaire de Colombier et environs
-directeur de l'Ecole secondaire, Bellevue-Bois-Noir, La Chaux-de-Fonds
-directeur de l'Ecole secondaire, Numa-Droz, La Chaux-de-Fonds
-directeur de l'Ecole secondaire, Les Forges, La Chaux-de-Fonds
 directeur du Centre cantonal de formation professionnelle des métiers du
 bâtiment, Colombier
 Classes D4 - D3
-directeur de l'Ecole secondaire régionale, Terreaux, Neuchâtel
-directeur de l'Ecole secondaire régionale, Peseux, Neuchâtel
-directeur du Centre scolaire secondaire Béroche-Bevaix, Gorgier
-directeur du Centre scolaire du Val-de-Ruz, Cernier
-directeur de l'Ecole professionnelle commerciale, La Chaux-de-Fonds
+directeur de l'École professionnelle commerciale, La Chaux-de-Fonds
 directeur adjoint du Gymnase cantonal de La Chaux-de-Fonds
-directeur adjoint de l'Ecole supérieure de commerce, Neuchâtel
-directeur adjoint de l'Ecole d'ingénieurs du canton de Neuchâtel, ETS
+directeur adjoint de l'École supérieure de commerce, Neuchâtel
+directeur adjoint de l'École d'ingénieurs du canton de Neuchâtel, ETS
 directeur des écoles du Centre de formation professionnelle du Littoral
 neuchâtelois, Neuchâtel
 directeur du Centre cantonal de formation professionnelle du Val-de-Travers,
 Couvet-Fleurier
-directeur de l'Ecole technique (électrotechnique), Le Locle
-directeurs des écoles du Centre de formation professionnelle du Jura
-neuchâtelois, La Chaux-de-Fonds
 Classes D5 - D4
-directeur des écoles primaires de Neuchâtel, du Locle et de la Chaux-deFonds
 sous-directeur de l'Ecole normale cantonale
-directeur de l'Ecole secondaire, section préprofessionnelle, Neuchâtel
 sous-directeurs du Gymnase cantonal de Neuchâtel
 Classes D6 - D5
-directeur adjoint de l'Ecole primaire, La Chaux-de-Fonds
 sous-directeurs de l'Ecole supérieure de commerce de Neuchâtel
 sous-directeurs des écoles techniques et professionnelles
-Classes D7 - D6
-directeur de l'Ecole secondaire intercommunale, Les Ponts-de-Martel
-sous-directeurs des écoles secondaires.
+2. De la scolarité
+obligatoire
+
+Art. 19a5) 1Les membres de direction de la scolarité obligatoire sont répartis
+dans deux fonctions:
+a) directeur-trice de centre;
+b) directeur-trice – adjoint-e de centre.
+2
+
+La collocation des membres de direction de la scolarité obligatoire est définie
+comme suit:
+- Directeur-trice de centre
+
+Classe S
+
+- Directeur-trice adjoint-e de centre
+
+Classe P
+
+Art. 206)
+Collocation et
+indice horaire du
+personnel
+enseignant
+
+Art. 217) 1Le personnel enseignant est colloqué, selon les degrés, les titres
+obtenus et les fonctions, en différentes classes de traitement.
+
+5)
+6)
+7)
 
 2
 
+er
+
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+o
+Abrogé par A du 18 décembre 1996 (FO 1996 N 97)
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18), A du 11 août 2010 (FO 2010 N° 32) et A du
+er
+19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+
 152.513.0
-5)
-
-Art. 20
-Collocation et
-indice horaire
-
-Art. 216) 1Le personnel enseignant est colloqué, selon les degrés, les titres
-obtenus et les fonctions, en différentes classes de traitement.
 2
 
 A chaque fonction correspond un indice horaire, soit le nombre de leçons
@@ -131,11 +154,11 @@ obligations
 Art. 22 Pour apprécier l'ensemble des obligations des maîtres chargés
 d'enseignement dont l'indice horaire est différent, on tient compte du rapport
 de ces indices.
-Art. 237)
+Art. 238)
 
 Cas spéciaux
 
-Art. 248) 1Le Conseil d'Etat détermine le traitement et les obligations horaires
+Art. 249) 1Le Conseil d'Etat détermine le traitement et les obligations horaires
 des membres du personnel enseignant qui, en raison de la nature spéciale de
 leur fonction, ne figurent pas dans le présent règlement.
 2
@@ -159,10 +182,10 @@ traitement fixé par le Conseil d'Etat.
 
 Indice horaire
 
-Art. 269) L'indice horaire appliqué à chaque catégorie de membres du
+Art. 2610) L'indice horaire appliqué à chaque catégorie de membres du
 personnel enseignant est déterminant pour la fixation du traitement assuré,
 des allégements d'horaire à consentir ou des leçons supplémentaires à payer.
-Art. 27 à 2910)
+Art. 27 à 2911)
 
 Cas particulier de
 collocation
@@ -176,44 +199,36 @@ discipline.
 
 Le département dresse la liste des branches principales et des branches
 spéciales.
+Art. 31 à 9812)
 
-5)
-
-o
-
-Abrogé par A du 18 décembre 1996 (FO 1996 N 97)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 6 mai 2009 (FO 2009 N° 18) et A du
-11 août 2010 (FO 2010 N° 32)
-7)
-o
-Abrogé par A du 18 décembre 1996 (FO 1996 N 97)
 8)
+
+o
+
+Abrogé par A du 18 décembre 1996 (FO 1996 N 97)
 Teneur selon A du 4 juillet 1990 (RLN XV 124)
-9)
-Teneur selon A du 11 août 2010 (FO 2010 N° 32)
 10)
+Teneur selon A du 11 août 2010 (FO 2010 N° 32)
+11)
 o
 Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
-6)
+12)
+o
+Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
+9)
 
 3
 
 152.513.0
-Art. 31 à 9811)
-
-Disposition transitoire à la modification du 11 décembre 198912)
+Disposition transitoire à la modification du 11 décembre 198913)
 En 1990, le traitement sera divisé en vingt-six parts égales, et versé à raison
 de deux vingt-sixièmes par mois, du mois de janvier au mois de novembre, et
 de trois vingt-sixièmes au mois de décembre.
 
-11)
-12)
+13)
 
 4
 
-o
-
-Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
 RLN XIV 384
 
 152.513.0
@@ -495,18 +510,18 @@ cycle 1)
 12a-11a-10a
 (29)
 
+Cycles 2 et 3 de la scolarité obligatoire  Secondaire 1 (tableaux 2 et 3)
+ACM: Activités Créatrices et Manuelles / BESI: Brevet pour l'Enseignement littéraire ou Scientifique / CEP: Certificat d'Education Physique / compl.: complémentaire / ECTS: European Credit
+Transfer and accumulation System / EFA: Economie Familiale / EMU: Education Musicale / ens.: enseignement / EPS: Education Physique et Sportive / EVA: Education Visuelle et Artistique / FCES:
+
 6
 
 152.513.0
-
-Cycles 2 et 3 de la scolarité obligatoire  Secondaire 1 (tableaux 2 et 3)
 
 Années
 de scolarité
 selon HarmoS
 
-ACM: Activités Créatrices et Manuelles / BESI: Brevet pour l'Enseignement littéraire ou Scientifique / CEP: Certificat d'Education Physique / compl.: complémentaire / ECTS: European Credit
-Transfer and accumulation System / EFA: Economie Familiale / EMU: Education Musicale / ens.: enseignement / EPS: Education Physique et Sportive / EVA: Education Visuelle et Artistique / FCES:
 Formation Complémentaire en Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / péd.: pédagogique / HES: Haute Ecole Spécialisée / Instit.: instituteur-institutrice / PF: Plateforme /
 sec.: secondaire / TE: classe Terminale / uni. : universitaire
 
@@ -967,7 +982,7 @@ ou péd.)
 
 152.513.0
 
-Lycées et fonctions couvrant l'ensemble du post-obligatoire (tableau 5)13)
+Lycées et fonctions couvrant l'ensemble du post-obligatoire (tableau 5)14)
 Bureaut.: bureautique / CEP: Certificat d'Education Physique / corres.: correspondance / ECTS: European Credit Transfer and Accumulation System / EFSM: Ecole Fédéral de Sport de Macolin / ens.:
 enseignement / HEP: Haute Ecole Pédagogique / HES: Haute Ecole Spécialisée / mat.: maturité / péd.: pédagogique / prof.: professionnel / uni.: universitaire
 Master*
@@ -1049,6 +1064,9 @@ cantonale
 C: dès 240
 ECTS
 A: 5a-4a-3a
+
+2a-1a-hca
+
 4a-3a-2a
 
 (24)
@@ -1067,8 +1085,6 @@ Lycées
 
 Enseignant-e
 de théorie
-
-2a-1a-hca
 
 B: 4a-3a-2a
 C: 2a-1a-hca
@@ -1092,13 +1108,12 @@ C: 7a-6a-5a
 
 11a-10a-9a
 
-13)
+A: 9a-8a-7a
 
 du post-obligatoire
 
 Fonctions couvrant l'ensemble
 
-A: 9a-8a-7a
 Enseignant-e
 d'EPS
 (pratique)
@@ -1180,11 +1195,6 @@ C: 2a-1a-hca
 
 (24)
 
-Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire 2011-2012
-
-10
-
-152.513.0
 7a-6a-5a
 Enseignant-e
 de bureautique
@@ -1204,10 +1214,14 @@ de bureautique
 (28)
 
 * en lien avec la-les branche-s enseignée-s
+14)
 
-11
+Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire 2011-2012
+
+10
 
 152.513.0
+
 Formation professionnelle (tableau 6)
 Cant.: cantonal / Constr: construction / Dipl. : diplôme / ECTS: European Credit Transfer and accumulation System / EFSM: Ecole Fédérale de Sport de Macolin / ens.: enseignement / équi.: équivalent / ES: Ecole Supérieure
 / ESCEA: Ecole Supérieure de Cadres pour l'Economie et l'Administration / ESES: Educateur-trice Social-e ES / ET: Ecole Technique / ETS: Ecole Technique Supérieure / HEP: Haute Ecole Pédagogique / HES: Haute Ecole
@@ -1466,6 +1480,10 @@ C: 2a-1a-hca
 
 9a-7a-8a
 (35)
+
+8a-7a-6a
+(35)
+
 Junior:
 17a-16a-15a
 Standard:
@@ -1473,9 +1491,6 @@ Standard:
 Senior:
 12a-11a-10a
 (50)
-
-8a-7a-6a
-(35)
 
 11a-10a-9a
 (35)
@@ -1514,11 +1529,8 @@ Senior:
 7a-6a-5a
 (35)
 
-12
-
-152.513.0
 * en lien avec la-les branche-s enseignée-s
 ** les anciens diplômes ET sont maintenant devenus des diplômes ES
 *** attention: la pratique telle que définie ici ne correspond pas aux branches de pratique de l'enseignement obligatoire et des lycées
 
-13
+11
