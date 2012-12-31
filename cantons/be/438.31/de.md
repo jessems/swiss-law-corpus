@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.31"
 title: "Gesetz über die Ausbildungsbeiträge"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/113145/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/113149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20928"
 format: "pdf"
 ---
@@ -209,25 +209,27 @@ Art. 13
 Stipendienrechtlicher Wohnsitz
 1 Der stipendienrechtliche Wohnsitz einer Person befindet sich im Kanton Bern, wenn hier ihre Eltern den
 
-zivilrechtlichen Wohnsitz haben oder die zuletzt zuständige Vormundschaftsbehörde ihren Sitz hat.
-Vorbehalten bleibt Absatz 5.
+zivilrechtlichen Wohnsitz haben oder die zuletzt zuständige Kindes- und Erwachsenenschutzbehörde
+[Fassung vom 1. 2. 2012] ihren Sitz hat. Vorbehalten bleibt Absatz 5.
 2 Personen mit schweizerischem Bürgerrecht, deren Eltern im Ausland wohnen oder die elternlos sind,
 
 haben für Ausbildungen in der Schweiz stipendienrechtlichen Wohnsitz im Kanton Bern, wenn sich hier ihr
 Heimatort befindet. Bei mehreren Heimatorten gilt das zuletzt erworbene Bürgerrecht.
-3 Mündige Personen mit Bürgerrecht eines Staates, der nicht Mitglied der EU oder der EFTA ist, deren
+3 Volljährige [Fassung vom 1. 2. 2012] Personen mit Bürgerrecht eines Staates, der nicht Mitglied der EU
 
-Eltern im Ausland wohnen oder die elternlos sind, haben stipendienrechtlichen Wohnsitz im Kanton Bern,
-wenn sie hier ihren zivilrechtlichen Wohnsitz haben. Vorbehalten bleibt Absatz 5.
-4 Mündige Flüchtlinge und Staatenlose, deren Eltern im Ausland wohnen oder die elternlos sind, haben
-
-stipendienrechtlichen Wohnsitz im Kanton Bern, wenn sie ihm zugewiesen sind. Vorbehalten bleibt Absatz
+oder der EFTA ist, deren Eltern im Ausland wohnen oder die elternlos sind, haben stipendienrechtlichen
+Wohnsitz im Kanton Bern, wenn sie hier ihren zivilrechtlichen Wohnsitz haben. Vorbehalten bleibt Absatz
 5.
-5 Mündige Personen, die nach Abschluss einer Erstausbildung ununterbrochen während zwei Jahren im
+4 Volljährige [Fassung vom 1. 2. 2012] Flüchtlinge und Staatenlose, deren Eltern im Ausland wohnen oder
 
-Kanton Bern wohnhaft und auf Grund eigener Erwerbstätigkeit finanziell unabhängig gewesen sind, ohne
-gleichzeitig in Ausbildung zu sein, begründen einen eigenen stipendienrechtlichen Wohnsitz im Kanton.
-Als Erwerbstätigkeit gilt auch die Betreuung von Familienangehörigen im gleichen Haushalt.
+die elternlos sind, haben stipendienrechtlichen Wohnsitz im Kanton Bern, wenn sie ihm zugewiesen sind.
+Vorbehalten bleibt Absatz 5.
+5 Volljährige [Fassung vom 1. 2. 2012] Personen, die nach Abschluss einer Erstausbildung ununterbrochen
+
+während zwei Jahren im Kanton Bern wohnhaft und auf Grund eigener Erwerbstätigkeit finanziell
+unabhängig gewesen sind, ohne gleichzeitig in Ausbildung zu sein, begründen einen eigenen
+stipendienrechtlichen Wohnsitz im Kanton. Als Erwerbstätigkeit gilt auch die Betreuung von
+Familienangehörigen im gleichen Haushalt.
 6 Wer stipendienrechtlichen Wohnsitz im Kanton Bern nach diesem Gesetz begründet hat, behält ihn bis
 
 zum Erwerb eines neuen bei.
@@ -238,7 +240,6 @@ Beschränkung der Beitragsberechtigung
 
 wird die Dauer der Beitragsberechtigung während der bereits absolvierten Ausbildung auf die Höchstdauer
 der Beitragsberechtigung gemäss Absatz 1 nicht angerechnet.
-
 3 Bei einem wiederholten Wechsel der Ausbildung besteht kein Beitragsanspruch mehr.
 4 Nach dem vollendeten 35. Altersjahr entsteht keine Beitragsberechtigung mehr, ausser wenn
 
@@ -308,8 +309,8 @@ für die Bemessung massgeblichen Daten unverzüglich zu melden.
 
 ausgeschlossen werden.
 4. Rückerstattung
-Art. 19
 
+Art. 19
 1 Ändern sich die Verhältnisse, werden Berechtigung und Höhe des bewilligten Beitrages überprüft und
 
 die Beitragsverfügung angepasst. Zu viel bezogene Beiträge sind zurückzuerstatten.
@@ -441,3 +442,7 @@ BAG 06–41, in Kraft am 1. 8. 2006
 Änderungen
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+Änderungen
+
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013

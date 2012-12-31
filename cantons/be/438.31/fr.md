@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "438.31"
 title: "Gesetz über die Ausbildungsbeiträge"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/113145/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/113149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20928"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 18 novembre 2004
 
 Loi
-sur l’octroi de subsides de formation (LSF)
+sur l'octroi de subsides de formation (LSF)
 Le Grand Conseil du canton de Berne,
-en exécution de l’article 45, alinéa 2 de la Constitution du canton de Berne [RSB 101.1] ,
+en exécution de l'article 45, alinéa 2 de la Constitution du canton de Berne [RSB 101.1] ,
 sur proposition du Conseil-exécutif,
 arrête:
 1. Dispositions générales
@@ -78,7 +78,7 @@ Art. 5
 Collaboration
 Le canton soutient l’harmonisation des systèmes de subsides de formation en Suisse et collabore avec
 d’autres cantons et avec la Confédération.
-2. Conditions d’octroi
+2. Conditions d'octroi
 Art. 6
 Principe
 1 Des bourses et des prêts peuvent être octroyés aux personnes qui suivent une formation reconnue
@@ -212,31 +212,31 @@ Art. 13
 Domicile légal en matière de subsides de formation
 1 Le domicile légal en matière de subsides de formation se trouve dans le canton de Berne si les parents
 
-de la personne en formation y ont leur domicile civil, ou si la dernière autorité tutélaire compétente y a son
-siège. L’alinéa 5 est réservé.
-2 Les citoyens et les citoyennes suisses dont les parents vivent à l’étranger, ou les orphelins et les
+de la personne en formation y ont leur domicile civil, ou si la dernière autorité de protection de l'enfant et
+de l'adulte [Teneur du 1. 2. 2012] compétente y a son siège. L'alinéa 5 est réservé.
+2 Les citoyens et les citoyennes suisses dont les parents vivent à l'étranger, ou les orphelins et les
 
 orphelines de nationalité suisse ont, pour des formations en Suisse, leur domicile légal enmatière de
-subsides de formation dans le canton de Berne si leur lieu d’origine se trouve dans ce canton. En cas de
-lieux d’origine multiples, le dernier acquis est déterminant.
-3 Les ressortissants et les ressortissantes majeurs d’un Etat qui n’est membre ni de l’UE ni de l’AELE,
+subsides de formation dans le canton de Berne si leur lieu d'origine se trouve dans ce canton. En cas de
+lieux d'origine multiples, le dernier acquis est déterminant.
+3 Les ressortissants et les ressortissantes majeurs d'un Etat qui n'est membre ni de l'UE ni de l'AELE,
 
-dont les parents vivent à l’étranger ou qui sont orphelins ou orphelines, ont leur domicile en matière de
-subsides de formation dans le canton de Berne s’ils ont également leur domicile légal dans ce canton.
-L’alinéa 5 est réservé.
-4 Les personnes majeures ayant le statut de réfugié, de réfugiée ou d’apatride dont les parents vivent à
+dont les parents vivent à l'étranger ou qui sont orphelins ou orphelines, ont leur domicile en matière de
+subsides de formation dans le canton de Berne s'ils ont également leur domicile légal dans ce canton.
+L'alinéa 5 est réservé.
+4 Les personnes majeures ayant le statut de réfugié, de réfugiée ou d'apatride dont les parents vivent à
 
-l’étranger ou qui sont orphelines ont leur domicile en matière de subsides de formation dans le canton de
-Berne si elles ont été assignées à ce canton. L’alinéa 5 est réservé.
+l'étranger ou qui sont orphelines ont leur domicile en matière de subsides de formation dans le canton de
+Berne si elles ont été assignées à ce canton. L'alinéa 5 est réservé.
 5 Les personnes majeures qui, après avoir terminé une première formation ont habité le canton de Berne
 
-pendant deux ans sans interruption en y exerçant une activité lucrative leur permettant d’être
+pendant deux ans sans interruption en y exerçant une activité lucrative leur permettant d'être
 financièrement indépendantes, sans avoir suivi simultanément une formation, se constituent également un
-domicile légal en matière de subsides de formation dans ce canton. Le fait d’assister des proches vivant
+domicile légal en matière de subsides de formation dans ce canton. Le fait d'assister des proches vivant
 dans le même ménage est également considéré comme une activité lucrative.
 6 Les personnes qui se sont constitué un domicile légal enmatière de subsides de formation dans le
 
-canton de Berne au sens de la présente le conservent jusqu’à ce qu’elles s’en soient constitué un
+canton de Berne au sens de la présente le conservent jusqu'à ce qu'elles s'en soient constitué un
 nouveau.
 
 Art. 14
@@ -451,6 +451,8 @@ Appendice
 
 18.11.2004 L
 ROB 06–41; en vigueur dès le 1. 8. 2006
-Modification
+Modifications
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
