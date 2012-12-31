@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178751/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/178752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -76,22 +76,15 @@ droit à contester les résultats de l’analyse et à demander la contre-expert
 4 Lorsque les produits prélevés se révèlent non conformes aux prescriptions, les frais liés aux analyses et le cas échéant à la contre-expertise sont à la charge du contrevenant.
 
 Chapitre III Relations entre patients et professionnels de la santé
-Art. 11 Proches
-1 Sont réputés proches, au sens de la loi :
-a) le conjoint, le partenaire ayant conclu un partenariat de droit fédéral ou de droit cantonal ainsi que la personne menant une vie de couple avec le patient;
-b) les enfants, les parents, les frères et soeurs;
-c) les grands-parents et les petits-enfants;(1)
-d) les autres personnes qui ont un lien étroit avec le patient.
-2 S'agissant des mesures de contrainte au sens des articles 50 et 51 de la loi, sont à considérer également comme des proches, les personnes qui connaissent bien, de par leur
-fonction ou de par leur activité professionnelle, le patient de sorte qu'ils ont établi avec celui-ci une relation de confiance.
+Art. 11(11)
 Art. 12 Accompagnement des patients en institutions de santé
 1 En application de l'article 38 de la loi, chaque institution de santé où séjournent des patients propose au médecin cantonal une liste d'accompagnants de patients comprenant leur
 prénom, leur nom, leur adresse et leur date de naissance, que le département admet par arrêté.
 2 La cessation d'activité d'un accompagnant de patient, ou tout autre fait pouvant entraîner une modification de son inscription, doit être annoncée par écrit et sans délai au médecin
 cantonal.
 3 Chaque établissement d'accueil conclut une ou des conventions déterminant les modalités de l'accompagnement. Ces conventions sont soumises à l'approbation du département.
-4 La fonction d'accompagnant ne se confond ni avec celle du tuteur, du curateur ou du représentant légal, ni avec celle de l'avocat éventuellement mandaté.
-
+4 La fonction d'accompagnement ne se confond ni avec celle du curateur ou du représentant légal, ni avec celle de la personne habilitée à représenter le patient dans le domaine
+médical au sens des dispositions du code civil.(11)
 5 Le choix de recourir ou non à un accompagnant, sa présence ou son absence lors d'un acte de procédure déterminé ne créent aucun droit et aucun devoir pour les parties
 concernées et n'ont aucune portée sur la validité des actes de procédure.
 6 Les médecins de l'établissement d'accueil, ainsi que toutes les autorités judiciaires ou administratives ne peuvent refuser la présence d'un accompagnant s'il s'agit de la volonté du
@@ -174,11 +167,11 @@ d) dispose des locaux et équipements nécessaires à l'exercice de son activit�
 e) est installé conformément aux règles en vigueur et aux exigences de la bonne pratique professionnelle.
 2 L'autorisation d'exploiter est délivrée à tout laboratoire effectuant d'autres analyses en plus des analyses des soins de base ou effectuant des analyses à la demande d'un tiers.
 3 L'autorisation doit mentionner le champ d'activités du laboratoire, à savoir, notamment, chimie clinique, immunologie clinique, microbiologie médicale, sérologie infectieuse,
-
 hématologie, pathologie, cytologie, ainsi que les éventuels centres de prélèvements rattachés au laboratoire.(5)
 4 Les laboratoires effectuant des analyses microbiologiques ou sérologiques, en vue de diagnostiquer les maladies transmissibles, au sens de l'article 5, alinéa 1, de la loi fédérale sur
 les épidémies, du 18 décembre 1970, doivent posséder en plus une attestation de reconnaissance délivrée par l'office fédéral de la santé publique.
 5 Les autorisations relatives aux analyses de sérologie transfusionnelle et de génétique médicale sont délivrées par l'autorité fédérale compétente.
+
 Art. 26 Demande d'autorisation
 En plus des documents requis à l'article 2, la demande d'exploiter doit être accompagnée :
 a) du nom et des diplômes du futur chef de laboratoire;
@@ -257,11 +250,11 @@ Art. 37 Inspections périodiques
 Le pharmacien cantonal procède à des inspections périodiques des laboratoires, au sens de l'article 9. Il peut requérir les modifications qu'il juge indispensables pour la poursuite de
 l'exploitation en fonction de l'évolution des normes scientifiques admises et des besoins de l'assurance de qualité.
 Art. 38 Contrôles et essais collectifs
-
 Si des faits venus à sa connaissance le justifient, le pharmacien cantonal peut proposer l'organisation d'essais collectifs pour contrôler la qualification technique des laboratoires et la
 qualité des analyses pratiquées.
 
 Chapitre V Services d’ambulances
+
 Section 1(8) Dispositions générales
 Art. 39 Champ d’application (8)
 1 Sont soumis au présent règlement, tous les services d'ambulances établis dans le canton de Genève, effectuant des transports sanitaires cantonaux, intercantonaux ou
@@ -338,11 +331,11 @@ Art. 48(8) Dossier du patient
 2 Une copie anonymisée de la fiche d’intervention pré-hospitalière IAS doit être systématiquement transmise au médecin cantonal pour l’enregistrement, l'analyse et le contrôle, dans
 un délai maximum d’un mois à partir de la date d’intervention, en vue notamment de l'application de l'article 6 du règlement d'application de la loi relative à la qualité, la rapidité et
 l'efficacité des transports sanitaires urgents, du 13 juin 2001.
-
 Art. 48A(8) Médicaments
 1 Le médecin cantonal établit, tous les 2 ans, la liste des médicaments pouvant être utilisés par les services d'ambulances.
 2 Les services d'ambulances peuvent acquérir ces médicaments auprès d'un commerce de gros.
 3 Pour l'acquisition des stupéfiants, les dispositions de l'article 41 de l'ordonnance fédérale sur les stupéfiants et les substances psychotropes, du 29 mai 1996, sont applicables.
+
 4 Les services d'ambulances doivent produire en tout temps un document attestant l'acquisition de stupéfiants et l'usage qui en est fait, conformément à l'article 62 de l'ordonnance
 fédérale sur les stupéfiants et les substances psychotropes, du 29 mai 1996. Une comptabilité doit être tenue.
 
@@ -419,12 +412,12 @@ f) des vestiaires, des sanitaires, un deuxième lavabo. (5)
 4 Les pharmacies qui entendent procéder à des analyses médicales doivent en outre disposer d'un local pour le prélèvement et d'un local pour les analyses, qui sont munis des
 installations appropriées.
 5 Le pharmacien cantonal fixe par directive le matériel minimum à acquérir pour l'exploitation du laboratoire.
-
 Art. 61 Conditions de stockage
 Les pharmacies doivent être équipées de façon à garantir un stockage adéquat des médicaments permettant de respecter les conditions de conservation prescrites, notamment de
 température.
 Art. 62 Documentation
 Chaque pharmacie publique doit détenir ou pouvoir se référer instantanément et facilement :
+
 a) aux législations fédérales et cantonales en vigueur dans leur sphère d'activités;
 b) à une documentation scientifique récente, y compris la pharmacopée, afin notamment de valider les ordonnances médicales et de dispenser les conseils appropriés lors de la
 remise des médicaments.
@@ -502,7 +495,6 @@ a) dispose des locaux et des installations prévus à l’article 60, alinéa 4;
 b) compte dans son personnel un professionnel de la santé habilité à effectuer des prélèvements de sang;
 c) peut justifier d’un contrôle de qualité régulier.
 2 La requête doit être adressée au pharmacien cantonal.
-
 Art. 78 Activités relevant d'autres professions et pratiques complémentaires
 1 Il n'est pas autorisé d'exercer, dans la pharmacie, des activités relevant d'une autre profession de la santé, sauf dispositions contraires du présent règlement et l'exploitation de
 rayons d'optique et de droguerie.
@@ -590,12 +582,12 @@ a) aux législations fédérales et cantonales en vigueur dans sa sphère d'acti
 b) à des documentations scientifiques récentes relatives à son activité, y compris la pharmacopée.
 
 Section 4 Exploitation
-
 Art. 90 Remise de médicaments
 1 Les droguistes peuvent remettre les médicaments dont la vente en droguerie est admise par l'institut suisse des produits thérapeutiques, soit la liste D. Ils ne peuvent pas honorer une
 ordonnance.
 2 Lorsqu'il remet un médicament, le droguiste doit s'assurer que le patient est clairement informé, notamment sur le mode d'emploi et les conditions de conservation. Ils doivent pouvoir
 garantir, si nécessaire, un espace de confidentialité.
+
 Art. 91 Dossier du patient
 Une droguerie n'est pas obligée de tenir un dossier du patient relatif aux médicaments qu'elle délivre.
 Art. 92(5) Contenants et étiquetage
@@ -653,8 +645,8 @@ Art. 104 (9) Dossier patient
 Les responsables doivent tenir pour chaque patient un dossier contenant au minimum les informations relatives à l'exécution de la prescription d'un médecin ophtalmologue et le cas
 échéant aux examens de la vue et à l'adaptation des lentilles de contact.
 Art. 105 Enseignes et autres supports
-1 Conformément à l’article 16, le nom du responsable, suivi de la mention « opticien responsable » , respectivement « optométriste responsable », écrite en toutes lettres, doit être
-inscrit lisiblement sur la porte d’entrée et la devanture du commerce d'optique, ainsi que sur les autres supports cités dans ce même article.(9)
+1 Conformément à l’article 16, le nom du responsable, suivi de la mention « opticien responsable », respectivement « optométriste responsable », écrite en toutes lettres, doit être inscrit
+lisiblement sur la porte d’entrée et la devanture du commerce d'optique, ainsi que sur les autres supports cités dans ce même article.(9)
 2 Outre les règles fixées dans les dispositions générales, la réclame pour les commerces d'optique ne doit pas créer ou entretenir dans l'esprit du public une confusion entre l'activité
 d'opticien ou d'optométristeet celle de médecin ophtalmologue. (9)
 Art. 106 (9) Stockage des dispositifs médicaux
@@ -666,11 +658,11 @@ Toute infraction au présent règlement peut faire l'objet de sanctions prévues
 
 Chapitre XIII(8) Dispositions finales et transitoires
 Art.108(8) Entrée en vigueur
-
 Le présent règlement entre en vigueur le 1 er septembre 2006.
 Art. 109 (8) Dispositions transitoires
 1 Les institutions de santé au sens de l'article 100 de la loi, dont les activités n'étaient pas réglementées jusqu'alors, mais qui entendent les poursuivre, sont assujetties aux dispositions
 du présent règlement dès son entrée en vigueur.
+
 Modifications du 8 juin 2011
 
 2 Les nouveaux services d'ambulances sont assujettis aux dispositions du présent règlement dès l'entrée en vigueur des modifications du 8 juin 2011. (8)
@@ -722,6 +714,8 @@ a. : 39/3
 a. : 105/2 (d. : 105/3 >> 105/2)
 10. n.t. : rectification selon 7C/1, B 2 05 (4/2)
 03.09.2012
+11. n.t. : 12/4; a. : 11
+12.12.2012
 
 01.07.2007
 05.07.2007
@@ -737,3 +731,4 @@ Modifications :
 
 02.05.2012
 03.09.2012
+01.01.2013
