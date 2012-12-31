@@ -4,19 +4,17 @@ sr: "901.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825"
 title: "Legge federale del 25 giugno 1976 sulla concessione di fideiussioni e di contributi sui costi di interesse nelle regioni montane e nelle altre aree rurali"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2825_2825_2825/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2825_2825_2825-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+901.2
 Legge federale
 sulla concessione di fideiussioni e di contributi
 sui costi di interesse nelle regioni montane e
 nelle altre aree rurali 1
-
-901.2
-
-del 25 giugno 1976 (Stato 1° gennaio 2008)
+del 25 giugno 1976 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 22quater e 31bis della Costituzione federale2;
@@ -44,7 +42,7 @@ della legge federale del 6 ottobre 20067 sulla politica regionale.
 RU 1976 2825
 1
 Nuovo testo giusta il n. II dell’all. alla LF del 6 ott. 2006 sulla politica regionale, in vigore
-dal 1° gen. 2008 (RS 901.0).
+dal 1° gen. 2008 (RU 2007 681; FF 2006 221).
 2
 [CS 1 3; RU 1969 1267, 1980 380, 1996 2502]. Vedi ora gli art. 41, 75, 94 a 96, 98, 101 a
 103 della Cost. federale del 18 apr. 1999 (RS 101)
@@ -52,13 +50,13 @@ dal 1° gen. 2008 (RS 901.0).
 FF 1975 II 1299
 4
 Nuovo testo giusta il n. II dell’all. alla LF del 6 ott. 2006 sulla politica regionale, in vigore
-dal 1° gen. 2008 (RS 901.0).
+dal 1° gen. 2008 (RU 2007 681; FF 2006 221).
 5
 Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 15 apr. 1985
-(RU 1985 390 392; FF 1983 III 385).
+(RU 1985 390; FF 1983 III 385).
 6
 Nuovo testo giusta il n. II dell’all. alla LF del 6 ott. 2006 sulla politica regionale, in vigore
-dal 1° gen. 2008 (RS 901.0).
+dal 1° gen. 2008 (RU 2007 681; FF 2006 221).
 7
 RS 901.0
 
@@ -119,17 +117,17 @@ massime di cui ai capoversi 1 e 2.
 2
 
 Nuovo testo giusta il n. II dell’all. alla LF del 6 ott. 2006 sulla politica regionale, in vigore
-dal 1° gen. 2008 (RS 901.0).
+dal 1° gen. 2008 (RU 2007 681; FF 2006 221).
 Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 15 apr. 1985
-(RU 1985 390 392; FF 1983 III 385).
+(RU 1985 390; FF 1983 III 385).
 Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 15 apr. 1985
-(RU 1985 390 392; FF 1983 III 385).
+(RU 1985 390; FF 1983 III 385).
 Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 15 apr. 1985
-(RU 1985 390 392; FF 1983 III 385).
+(RU 1985 390; FF 1983 III 385).
 Originario cpv. 2 dell’art. 6.
 Originario art. 7.
 
-Concessione di fideiussioni e di contributi nelle regioni montane – LF
+Concessione di fideiussioni e di contributi nelle regioni montane. LF
 
 Art. 714
 
@@ -180,16 +178,16 @@ soddisfatte.
 18
 
 Introdotto dal n. I della LF del 5 ott. 1984, in vigore dal 15 apr. 1985
-(RU 1985 390 392; FF 1983 III 385).
+(RU 1985 390; FF 1983 III 385).
 Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 15 apr. 1985
-(RU 1985 390 392; FF 1983 III 385).
+(RU 1985 390; FF 1983 III 385).
 Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 15 apr. 1985
-(RU 1985 390 392; FF 1983 III 385).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
+(RU 1985 390; FF 1983 III 385).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è
+tenuto conto in tutto il presente testo.
 Abrogato dal n. II dell’all. alla LF del 6 ott. 2006 sulla politica regionale, con effetto dal
-1° gen. 2008 (RS 901.0).
+1° gen. 2008 (RU 2007 681; FF 2006 221).
 
 3
 
@@ -207,8 +205,8 @@ iussione. Essa stipula con i richiedenti i contratti fideiussori.20
 3 La Cooperativa paga, per conto della Confederazione, i contributi sui costi di interesse, il cui versamento sia stato deciso dalla SECO, e sorveglia che vengano utilizzati in modo conforme.
 4 ...21
 
-Capo IV:22 ...
-Art. 11
+Capo IV:...
+Art. 1122
 
 Capo V: Disposizioni finali
 Art. 12
@@ -220,7 +218,7 @@ Esecuzione
 ulteriori condizioni per la concessione dei sussidi.
 2 L’esecuzione incombe alla SECO, sotto la vigilanza del Dipartimento federale
 
-dell’economia23.
+dell’economia, della formazione e della ricerca 23.
 Art. 13
 
 Referendum e entrata in vigore
@@ -240,12 +238,13 @@ Data dell’entrata in vigore: 1° gennaio 197724
 4
 
 Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 15 apr. 1985
-(RU 1985 390 392; FF 1983 III 385).
+(RU 1985 390; FF 1983 III 385).
 Nuovo testo giusta il n. II dell’all. alla LF del 6 ott. 2006 sulla politica regionale, in vigore
-dal 1° gen. 2008 (RS 901.0).
+dal 1° gen. 2008 (RU 2007 681; FF 2006 221).
 Abrogato dal n. II dell’all. alla LF del 6 ott. 2006 sulla politica regionale, con effetto dal
-1° gen. 2008 (RS 901.0).
+1° gen. 2008 (RU 2007 681; FF 2006 221).
 Abrogato dal n. 123 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-DCF del 22 dic. 1976 (RU 1976 2828).
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Nuova espr. giusta il n. I 27 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655).
+DCF del 22 dic. 1976.
