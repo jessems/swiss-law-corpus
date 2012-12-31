@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "632.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/335/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/632.11/versions/1055/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20254"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Steuergesetz
 
-Vom 30. Januar 2001 (Stand 1. Januar 2011)
+Vom 30. Januar 2001 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -169,15 +169,7 @@ beschliesst:
 
 <sup>3</sup> Der andere Elternteil unterliegt dem Ledigentarif; er kann den Unterstützungsabzug geltend machen und hat Anspruch auf den kleinen persönlichen Abzug. \*
 
-###### § 18<sup>bis</sup> \* Liquidationsgewinne \*
-
-<sup>1</sup> Wird die selbständige Erwerbstätigkeit nach dem vollendeten 55. Altersjahr oder wegen Unfähigkeit zur Weiterführung infolge Invalidität definitiv aufgegeben, so ist die Summe der in den letzten zwei Geschäftsjahren realisierten stillen Reserven getrennt vom übrigen Einkommen zu besteuern. Einkaufsbeiträge gemäss § 30 Bst. d StG sind abziehbar. Werden keine solchen Einkäufe vorgenommen, so wird die Steuer auf dem Betrag der realisierten stillen Reserven, für den die steuerpflichtige Person die Zulässigkeit eines Einkaufs gemäss § 30 Bst. d StG nachweist, zum Tarif für Kapitalleistungen aus Vorsorge nach § 37 StG berechnet; allfällige Kapitalleistungen aus Vorsorge, die in der gleichen Steuerperiode anfallen, werden mit diesem fiktiven Einkauf zusammengerechnet und gesamthaft besteuert. Für die Bestimmung des auf den Restbetrag der realisierten stillen Reserven anwendbaren Satzes ist ein Fünftel dieses Restbetrages massgebend. \*
-
-<sup>2</sup> Abs. 1 gilt auch für den überlebenden Eheteil, die anderen Erbenden und die Vermächtnisnehmenden, sofern sie das übernommene Unternehmen nicht fortführen; die steuerliche Abrechnung erfolgt spätestens fünf Kalenderjahre nach Ablauf des Todesjahres der Erblasserin oder des Erblassers. \*
-
-<sup>3</sup> … \*
-
-<sup>4</sup> … \*
+###### § 18<sup>bis</sup> \* … \*
 
 ## 1.3. Vermögenssteuer
 
@@ -186,6 +178,12 @@ beschliesst:
 <sup>1</sup> Hausrat und persönliche Gebrauchsgegenstände dienen dem allgemeinen persönlichen Bedarf des täglichen Gebrauchs.
 
 <sup>2</sup> Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen insbesondere motorisierte Verkehrsmittel, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das gemeinhin Übliche deutlich übersteigt, oder die ein erhebliches Wertzuwachspotenzial enthalten.
+
+###### § 19<sup>bis</sup> \* Mitarbeiterbeteiligungen
+
+<sup>1</sup> Echte Mitarbeiterbeteiligungen, ohne gesperrte oder nicht börsenkotierte Mitarbeiteroptionen, unterliegen zum Verkehrswert der Vermögenssteuer. Allfällige Sperrfristen sind in Anwendung von Art. 7d Abs. 2 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden (StHG; SR 642.14) zu berücksichtigen.
+
+<sup>2</sup> Gesperrte oder nicht börsenkotierte Mitarbeiteroptionen sowie unechte Mitarbeiterbeteiligungen sind bei Zuteilung ohne Steuerwert zu deklarieren.
 
 ###### § 20 Grundstücke
 
@@ -277,6 +275,12 @@ beschliesst:
 ###### § 31 Wechsel der Veranlagungsart
 
 <sup>1</sup> Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der Quellensteuer und dann der ordentlichen Besteuerung oder umgekehrt unterliegt, erfolgt der Übergang von der einen zur anderen Besteuerungsart entsprechend den bundesrechtlichen Vorschriften. Bereits bezahlte Quellen- oder ordentliche Steuern werden zinslos angerechnet.
+
+###### § 31<sup>bis</sup> \* Empfänger von Mitarbeiterbeteiligungen
+
+<sup>1</sup> Personen, die während eines Teils der Zeitspanne zwischen Erwerb und Entstehen des Ausübungsrechts der gesperrten Mitarbeiteroptionen steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz hatten und die im Zeitpunkt des Zuflusses der geldwerten Vorteile aus diesen Mitarbeiteroptionen im Ausland wohnhaft sind, werden für diese geldwerten Vorteile anteilsmässig im Verhältnis zwischen der gesamten zu der in der Schweiz verbrachten Zeitspanne quellensteuerpflichtig. Die steuerbare Leistung entspricht dem Verkehrswert der Aktie bei Ausübung vermindert um den Ausübungspreis.
+
+<sup>2</sup> Die Steuer beträgt 15 Prozent des geldwerten Vorteils.
 
 ###### § 32 Steuerbezug
 
@@ -453,9 +457,7 @@ nach Eintritt der allgemeinen Fälligkeit der Steuer für das betreffende Steuer
 
 # 10. Schlussbestimmungen
 
-###### § 56 \* Milderung wirtschaftliche Doppelbelastung
-
-<sup>1</sup> § 35 Abs. 4 und § 44 Abs. 2<sup>bis</sup> StG finden bis zum Inkrafttreten der sie ändernden Bestimmungen im Steuergesetz weiterhin Anwendung.
+###### § 56 \* …
 
 ###### § 57 Wechsel der zeitlichen Bemessung bei der direkten Bundessteuer
 
@@ -509,6 +511,10 @@ GS 27, 1
 | 07.12.2010 | 01.01.2011 | § 18<sup>bis</sup> Abs. 3 | aufgehoben | GS 30, 791 |
 | 07.12.2010 | 01.01.2011 | § 18<sup>bis</sup> Abs. 4 | aufgehoben | GS 30, 791 |
 | 07.12.2010 | 01.01.2011 | § 56 | wieder in Kraft | GS 30, 791 |
+| 02.10.2012 | 01.01.2013 | § 18<sup>bis</sup> | aufgehoben | GS 31, 631 |
+| 02.10.2012 | 01.01.2013 | § 19<sup>bis</sup> | eingefügt | GS 31, 631 |
+| 02.10.2012 | 01.01.2013 | § 31<sup>bis</sup> | eingefügt | GS 31, 631 |
+| 02.10.2012 | 01.01.2013 | § 56 | aufgehoben | GS 31, 631 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -530,14 +536,18 @@ GS 27, 1
 | § 18 Abs. 3 | 28.11.2006 | 01.01.2007 | eingefügt | GS 28, 869 |
 | § 18<sup>bis</sup> | 06.11.2007 | 01.01.2008 | eingefügt | GS 29, 399 |
 | § 18<sup>bis</sup> | 07.12.2010 | 01.01.2011 | Titel geändert | GS 30, 791 |
+| § 18<sup>bis</sup> | 02.10.2012 | 01.01.2013 | aufgehoben | GS 31, 631 |
 | § 18<sup>bis</sup> Abs. 1 | 07.12.2010 | 01.01.2011 | geändert | GS 30, 791 |
 | § 18<sup>bis</sup> Abs. 2 | 07.12.2010 | 01.01.2011 | geändert | GS 30, 791 |
 | § 18<sup>bis</sup> Abs. 3 | 07.12.2010 | 01.01.2011 | aufgehoben | GS 30, 791 |
 | § 18<sup>bis</sup> Abs. 4 | 07.12.2010 | 01.01.2011 | aufgehoben | GS 30, 791 |
+| § 19<sup>bis</sup> | 02.10.2012 | 01.01.2013 | eingefügt | GS 31, 631 |
 | § 26 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
+| § 31<sup>bis</sup> | 02.10.2012 | 01.01.2013 | eingefügt | GS 31, 631 |
 | § 47<sup>bis</sup> | 09.12.2008 | 01.01.2009 | eingefügt | GS 29, 1029 |
 | § 56 | 28.11.2006 | 01.01.2007 | aufgehoben | GS 28, 869 |
 | § 56 | 07.12.2010 | 01.01.2011 | wieder in Kraft | GS 30, 791 |
+| § 56 | 02.10.2012 | 01.01.2013 | aufgehoben | GS 31, 631 |
 
 [^1]: BGS 632.1
 [^2]: SR 642.11
