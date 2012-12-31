@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/102798/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/102805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -198,15 +198,15 @@ Absatz 5 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkur
 
 d
 
-die Vormundschaftsbehörden im Rahmen von Artikel 364 des Schweizerischen Strafgesetzbuchs
-vom 21. Dezember 1937 (StGB) SR 311.0, und von Artikel 25 des Gesetzes vom 28. Mai 1911
-betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) [BSG 211.1],
+die Kindes- und Erwachsenenschutzbehörden im Rahmen von Artikel 364 des Schweizerischen
+Strafgesetzbuches vom 21. Dezember 1937 (StGB) [BSG SR 311.0] , Artikel 443 des
+Schweizerischen Zivilgesetzbuches (ZGB) [SR 210] und Artikel 25 Absatz 2 des Gesetzes vom 1.
+Februar 2012 über den Kindes- und Erwachsenenschutz (KESG) [BSG 213.316], [Fassung vom 1.
+2. 2012]
 
 e
 
-die für die Anordnung von Massnahmen nach dem Gesetz vom 22. November 1989 über die
-fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG)
-[BSG 213.316] zuständigen Behörden,
+... [Aufgehoben am 1. 2. 2012]
 
 f
 
@@ -573,10 +573,11 @@ f
 
 die Festsetzung und Gewährung von Leistungen.
 
-2 Die Sozialdienste erfüllen auch Aufgaben nach besonderer Gesetzgebung, namentlich in den Bereichen
+2 Sie erfüllen auch Aufgaben nach besonderer Gesetzgebung, namentlich in den Bereichen
 
-der Vormundschaft und des Kindesschutzes. Sie können weitere Aufgaben auf Grund eines
-Leistungsvertrages zwischen der Trägerschaft und der Gesundheits- und Fürsorgedirektion erfüllen.
+Bevorschussung und Inkasso von Unterhaltsbeiträgen sowie Kindes- und Erwachsenenschutz. Sie können
+weitere Aufgaben aufgrund eines Leistungsvertrages zwischen der Trägerschaft und der Gesundheits- und
+Fürsorgedirektion erfüllen. [Fassung vom 1. 2. 2012]
 3 Die Trägerschaften der Sozialdienste erstatten der Gesundheits- und Fürsorgedirektion regelmässig
 
 Bericht und liefern ihr die erforderlichen Daten.
@@ -626,8 +627,8 @@ Er kann der Kommission eine oder mehrere Vertretungen der Leistungserbringer und
 Fachorganisationen beigeben.
 Art. 21
 Ombudsstellen
-Die Gesundheits- und Fürsorgedirektion kann Ombudsstellen im Bereich der institutionellen Sozialhilfe
 
+Die Gesundheits- und Fürsorgedirektion kann Ombudsstellen im Bereich der institutionellen Sozialhilfe
 fördern und unterstützen.
 III. Leistungsangebote der individuellen Sozialhilfe
 1. Allgemeines
@@ -768,9 +769,9 @@ ausgerichtet werden. [Fassung vom 8. 9. 2005]
 4 Die Bevorschussung von Unterhaltsbeiträgen für Kinder und die Inkassohilfe richten sich nach der
 
 besonderen Gesetzgebung.
+
 Art. 33
 Besondere Hilfe
-
 1 Für bedürftige Personen mit Anspruch auf Leistungen der Alters-, Hinterlassenen- und
 
 Invalidenversicherung richten die Gemeinden an Stelle der in diesem Gesetz vorgesehenen
@@ -834,7 +835,6 @@ eine Vereinbarung über Art und Umfang der von ihr zu erbringenden Leistung.
 
 ein.
 Art. 39
-
 Sicherung des Verwendungszwecks
 1 Zur Sicherung des Verwendungszwecks kann der Sozialdienst die wirtschaftliche Hilfe für die bedürftige
 
@@ -975,10 +975,10 @@ längere Verjährung vorschreibt, so gilt diese auch für den Rückerstattungsan
 5 Der Rückerstattungsanspruch, der durch ein Grundpfand sichergestellt ist, unterliegt keiner Verjährung.
 
 5. Zuständigkeit
+
 Art. 46
 Wohnsitz- und Aufenthaltsgemeinde
 1. Allgemeines [Fassung vom 20. 1.2009]
-
 1 Die Gewährung der Sozialhilfe an Personen mit Aufenthalt im Kanton obliegt der Gemeinde, in der die
 
 bedürftige Person ihren zivilrechtlichen Wohnsitz hat.
@@ -1047,11 +1047,11 @@ Kosten der ihren Angehörigen gewährten Hilfe.
 
 zurücktreten. Der Regierungsrat regelt das Verfahren.
 Art. 48
+
 2. Burgergutsbeitrag
 1 Burgergemeinden und Burgerkorporationen, die nicht die burgerliche Sozialhilfe ausüben, haben der
 
 Gesundheits- und Fürsorgedirektion jährlich einen Burgergutsbeitrag zu leisten.
-
 2 Die Burgergutsbeiträge der Burgergemeinden und Burgerkorporationen sind nach deren wirtschaftlicher
 
 Leistungskraft zu bemessen. Sie werden dem Lastenausgleich als Einnahme gutgeschrieben.
@@ -1072,9 +1072,10 @@ Massnahmen
 1 Der Sozialdienst trifft die nötigen vorsorglichen Massnahmen und veranlasst die zur Beurteilung des
 
 Gesuchs erforderlichen Vorkehren.
-2 Er erstattet der Vormundschaftsbehörde Bericht und stellt ihr Antrag, sofern die Anordnung
+2 Er erstattet der Kindes- und Erwachsenenschutzbehörde Bericht und stellt ihr Antrag, sofern die
 
-vormundschaftlicher Massnahmen angezeigt ist.
+Anordnung einer Massnahme des Kindes- oder Erwachsenenschutzes angezeigt ist. [Fassung vom 1. 2.
+2012]
 3 Wenn hinsichtlich der Arbeitsintegration einer bedürftigen Person zusätzliche medizinische Abklärungen
 
 erforderlich sind, so kann der Sozialdienst eine ärztliche Untersuchung anordnen. [Eingefügt am 1. 2. 2011]
@@ -1191,17 +1192,19 @@ Verfügung.
 
 ist jedoch auch für diese Entscheide eine Verfügung zu erlassen.
 Art. 52
+
 Rechtsschutz [Fassung vom 24. 1. 2011]
 1 Gegen Verfügungen der Sozialdienste und von öffentlichen und privaten Trägerinnen oder Trägern im
 
 Zuständigkeitsbereich der Gemeinden kann bei der Regierungsstatthalterin oder beim
-
 Regierungsstatthalter Beschwerde erhoben werden. Gegen Verfügungen von öffentlichen oder privaten
 Trägerinnen oder Trägern im Zuständigkeitsbereich der Gesundheits- und Fürsorgedirektion kann
 Beschwerde an diese erhoben werden. [Fassung vom 24. 1. 2011]
-2 Gegen Verfügungen [Fassung vom 24. 1. 2011] der Sozialhilfebehörden der Burgergemeinde Bern sowie
+2 Anstelle der Regierungsstatthalterin oder des Regierungsstatthalters entscheidet die
 
-ihrer Zünfte und Gesellschaften kann Beschwerde bei der Oberwaisenkammer erhoben werden.
+Oberwaisenkammer über Beschwerden gegen Verfügungen der Sozialhilfebehörden der Burgergemeinde
+Bern sowie ihrer Zünfte und Gesellschaften. Der Regierungsrat regelt die Organisation der
+Oberwaisenkammer durch Verordnung. [Fassung vom 1. 2. 2012]
 3 Beschwerdeentscheide unterliegen der Beschwerde an das Verwaltungsgericht. [Fassung vom 24. 1.
 
 2011]
@@ -1248,6 +1251,7 @@ Bereitstellung
 1 Die Gesundheits- und Fürsorgedirektion stellt im Rahmen der verfügbaren Mittel und der strategischen
 
 Vorgaben des Regierungsrates die erforderlichen Leistungsangebote bereit.
+
 2 Zu diesem Zweck
 
 a
@@ -1319,11 +1323,11 @@ Wirkungskontrolle
 1 Die Leistungsangebote [Fassung vom 1. 2. 2011] und die erbrachten Leistungen werden regelmässig auf
 
 ihre Wirkung hin überprüft.
+
 2 Werden die festgelegten Ziele nicht erfüllt, ist der Leistungsvertrag im Hinblick auf die Bedarfslage
 
 anzupassen oder aufzuheben. [Fassung vom 1. 2. 2011]
 2. Aufsicht und Bewilligung [Titel Fassung vom 24. 1. 2011]
-
 Art. 65 [Fassung vom 24. 1. 2011]
 Aufsicht
 1 Wer Leistungen anbietet, die der Kanton bereitstellt, oder wer für sein Leistungsangebot einer
@@ -1391,12 +1395,12 @@ derer sie hätte verweigert werden müssen.
 
 Art. 66d [Eingefügt am 24. 1. 2011]
 Massnahmen gegen Inhaberinnen und Inhaber einer Bewilligung
+
 1 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann bei Verletzung betrieblicher
 
 Pflichten, Missachtung von Auflagen oder Bedingungen oder Verstoss gegen die Vorschriften dieses
 Gesetzes oder der Ausführungserlasse gegen die Inhaberin oder den Inhaber einer Betriebsbewilligung
 folgende Massnahmen anordnen:
-
 a
 
 eine Verwarnung,
@@ -1478,11 +1482,11 @@ g
 Transportdiensten.
 
 Art. 68 [Fassung vom 1. 2. 2011]
+
 Pflege-, Betreuungs- oder Bildungsbedarf bei Kindern und Jugendlichen
 1 Die Gesundheits- und Fürsorgedirektion stellt die erforderlichen Angebote für Kinder und Jugendliche
 
 mit einem behinderungsbedingten oder sonstigem besonderen Pflege-, Betreuungs- oder Bildungsbedarf
-
 bereit.
 2 Zu den Angeboten gehören insbesondere die Leistungen von
 
@@ -1643,10 +1647,10 @@ Regierungsrat kann Vorschriften über die für die Beitragsgewährung anrechenba
 
 Leistungserbringern Beiträge an die Kosten der Liquidation von institutionellen Leistungsangeboten sowie
 zur sozialverträglichen Ausgestaltung eines Stellenabbaus ausrichten.
+
 Art. 74b [Eingefügt am 1. 2. 2011]
 Beiträge an Leistungsempfänger
 1. Voraussetzungen
-
 1 Die Gesundheits- und Fürsorgedirektion gewährt Beiträge an Personen für die Inanspruchnahme von
 
 institutionellen Leistungsangeboten, soweit diese nicht mit Betriebsbeiträgen der Gesundheits- und
@@ -1708,9 +1712,9 @@ Die Gemeinden gewähren Beiträge an die Leistungserbringer, die in ihrem Auftra
 und erbringen.
 4a. Rechtsverhältnis [Eingefügt am 24. 1. 2011]
 Art. 77a [Eingefügt am 24. 1. 2011]
+
 Das Rechtsverhältnis zwischen den Leistungserbringern und den Leistungsempfängern wird mit einem
 öffentlich-rechtlichen Vertrag begründet.
-
 V. Lastenausgleich
 Art. 78
 Grundsatz
@@ -1804,8 +1808,8 @@ Beweiserhebungen.
 2 Er kann für den Einbezug der Besoldungs- und Weiterbildungsaufwendungen in den Lastenausgleich
 
 Pauschalen festlegen oder leistungsorientierte Abgeltungsformen vorsehen.
-Art. 80b [Eingefügt am 1. 2. 2011]
 
+Art. 80b [Eingefügt am 1. 2. 2011]
 Ersatzabgabe
 1 Die zuständige Stelle der Gesundheits- und Fürsorgedirektion kann eine Ersatzabgabe von Gemeinden
 
@@ -1876,7 +1880,6 @@ pro Einwohner.
 
 gesamte Einwohnerzahl hochgerechneten Vergleichswert überschritten haben, jedoch maximal 20
 Franken pro Einwohner.
-
 3 Der Bonus oder Malus wird allen dem Sozialdienst angeschlossenen Gemeinden gutgeschrieben oder
 
 belastet.
@@ -2011,9 +2014,9 @@ bereitzustellen haben.
 Art. 88
 Änderung von Erlassen
 Folgende Erlasse werden geändert:
+
 1. Gesetz vom 28. Mai 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches (EG
 ZGB) [BSG 211.1]
-
 2. Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen für
 Kinder [BSG 213.22]
 3. Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere
@@ -2057,10 +2060,10 @@ BAG 06–39, in Kraft am 1. 1. 2007
 über die Regierungsstatthalterinnen und Regierungsstatthalter, BAG 08–134 (Art. 17), in Kraft am 1. 1.
 2010
 20.1.2009 EG
+
 zum Ausländer- und zum Asylgesetz, BAG 09–78 (Art. 15), in Kraft am 1. 1. 2010
 11.6.2009 EG
 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung, BAG 09–148 (Art.
-
 97), [BAG 10–5], in Kraft am 1. 1. 2011
 24.1.2011 G
 BAG 11–104, in Kraft am 1. 1. 2012
@@ -2078,3 +2081,5 @@ Lastenausgleichsabrechnung des Jahres 2015 einbezogen.
 16.6.2011 G
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (II.), in Kraft am 1. 1.
 2012
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
