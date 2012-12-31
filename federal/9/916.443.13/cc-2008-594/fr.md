@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/594"
 title: "Ordonnance du 27 août 2008 concernant l'importation et le transit de produits animaux par voie aérienne en provenance de pays tiers (OITPA)"
 short: "OITPA"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20120601-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 concernant l’importation et le transit de produits animaux
 par voie aérienne en provenance de pays tiers
 (OITPA)
-du 27 août 2008 (Etat le 1er juin 2012)
+du 27 août 2008 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -90,16 +90,11 @@ f.
 
 d’autres substances susceptibles d’être les vecteurs d’épizooties.
 
-2 Le
-
-Département fédéral de l’économie (DFE) définit les denrées alimentaires
-contenant une part de denrée alimentaire d’origine animale et les autres substances
-susceptibles d’être les vecteurs d’épizooties.
-
+2 Le Département fédéral de l’intérieur (DFI)5 définit les denrées alimentaires contenant une part de denrée alimentaire d’origine animale et les autres substances susceptibles d’être les vecteurs d’épizooties.
 3 A moins que la présente ordonnance n’en dispose autrement, l’ordonnance du
 
 18 avril 2007 concernant l’importation, le transit et l’exportation d’animaux et de
-produits animaux5 s’applique.
+produits animaux6 s’applique.
 4 La présente ordonnance, excepté l’art. 13, ne s’applique pas à l’importation ni au
 
 transit des denrées alimentaires d’origine animale servies à bord des avions.
@@ -152,11 +147,15 @@ festes de cargaison des avions, les lettres de transport aérien et les document
 
 le nom et les coordonnées des agents de manutention mandatés et informent ces
 derniers des obligations qui leur incombent en vertu des al. 1 et 2.
-
 5
+
+6
 
 2
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 RS 916.443.10
 
 Importation et transit de produits animaux par voie aérienne en provenance
@@ -201,7 +200,7 @@ Importations et transits assortis de charges spéciales
 et au transit des lots suivants:
 a.
 
-des produits animaux qui doivent être importés munis d’un certificat sanitaire spécifique; le DFE désigne ces produits animaux;
+des produits animaux qui doivent être importés munis d’un certificat sanitaire spécifique; le DFI désigne ces produits animaux;
 
 b.
 
@@ -226,8 +225,8 @@ libération par le Service vétérinaire de frontière conformément à l’art.
 3 Les lots destinés à un Etat membre de l’Union européenne doivent être transportés
 
 selon la procédure T1, définie à l’art. 2, ch. 2, de la Convention du 20 mai 1987
-relative à un régime de transit commun6.
-6
+relative à un régime de transit commun7.
+7
 
 RS 0.631.242.04
 
@@ -302,7 +301,7 @@ Section 2
 
 Importation
 
-Art. 107
+Art. 108
 
 Conditions d’importation
 
@@ -311,7 +310,7 @@ Conditions d’importation
 1 Les produits animaux doivent provenir de pays ou de régions spécialement dési-
 
 gnées et d’entreprises agréés par la Communauté européenne, dans la mesure où
-celle-ci exige un agrément délivré sur la base des dispositions du droit sur les épizooties et sur les denrées alimentaires. L’OVF publie la liste des pays et des entreprises agréés sur Internet8.
+celle-ci exige un agrément délivré sur la base des dispositions du droit sur les épizooties et sur les denrées alimentaires. L’OVF publie la liste des pays et des entreprises agréés sur Internet9.
 2 Les produits animaux destinés à la consommation humaine doivent provenir de
 
 pays qui disposent d’un programme national de recherche des résidus approuvé par
@@ -322,7 +321,7 @@ sur les épizooties et sur les denrées alimentaires.
 4 L’origine des produits animaux et le respect des conditions doivent être confirmés
 
 dans le certificat prescrit par le droit de la Communauté européenne.
-5 Le DFE publie les références des textes législatifs adoptés par la Communauté
+5 Le DFI publie les références des textes législatifs adoptés par la Communauté
 
 européenne concernant:
 a.
@@ -344,7 +343,7 @@ concernent des détails techniques mineurs, les références peuvent être publi
 l’OVF.
 7 L’annonce préalable des lots doit être effectuée conformément à l’art. 25, al. 1 à 3.
 
-Art. 119
+Art. 1110
 
 Viande, préparations de viande et produits à base de viande
 provenant d’Etats qui n’interdisent pas l’utilisation d’hormones
@@ -352,14 +351,14 @@ comme stimulateurs de performance
 
 1 La viande au sens de l’art. 1, al. 1, let. a, de l’ordonnance agricole du 26 novembre
 
-2003 sur la déclaration (OAgrD)10 provenant d’Etats dont la législation ne connaît
+2003 sur la déclaration (OAgrD)11 provenant d’Etats dont la législation ne connaît
 pas une interdiction d’utiliser des hormones dans la production carnée qui soit
 équivalente à celle fixée à l’art. 2, al. 3, let. a, OAgrD, peut être importée:
 
-7
 8
 9
 10
+11
 
 RO 2008 4869
 www.bvet.admin.ch/ein_ausfuhr/index.html?lang=fr
@@ -388,7 +387,7 @@ c.
 si les importateurs et leurs clients garantissent à l’administration des douanes
 le respect de la let. b et des al. 4 à 6 en signant un engagement d’emploi; les
 art. 2, let. c, 6 à 8 et 23 à 25 de l’ordonnance du DFF du 4 avril 2007 sur les
-allègements douaniers11 s’appliquent par analogie à la procédure d’importation et aux contrôles.
+allègements douaniers12 s’appliquent par analogie à la procédure d’importation et aux contrôles.
 
 2 La viande ne peut être importée que via les postes d’inspection frontaliers des
 
@@ -412,7 +411,7 @@ viande que si ces préparations ou produits sont cédés directement au consomma
 par des entreprises de vente au détail.
 7 Les parties et les tranches qui ne sont pas utilisées conformément aux al. 5 et 6
 doivent être éliminées comme sous-produits animaux de catégorie 3 conformément
-aux dispositions de l’ordonnance du 25 mai 2011 concernant l’élimination des sousproduits animaux (OESPA)12. 13
+aux dispositions de l’ordonnance du 25 mai 2011 concernant l’élimination des sousproduits animaux (OESPA)13. 14
 8 Il est interdit de transporter dans les Etats membres de l’Union européenne la
 
 viande importée en Suisse en vertu de l’al. 1.
@@ -425,9 +424,9 @@ la législation ne connaît pas une interdiction d’utiliser des hormones dans 
 peuvent être importés que si le lot est accompagné d’un certificat sanitaire reconnu
 par la Communauté européenne.
 
-11
 12
 13
+14
 
 6
 
@@ -473,7 +472,7 @@ Denrées alimentaires servies à bord des avions
 
 nel et des passagers à bord des avions opérant au niveau international, de même que
 les déchets alimentaires, doivent poursuivre leur route dans le même avion ou être
-éliminés conformément à l’art. 13 OESPA14.
+éliminés conformément à l’art. 13 OESPA15.
 2 Le contrôle du respect des dispositions de l’OESPA incombe à l’autorité cantonale
 
 compétente.
@@ -503,7 +502,7 @@ pour des études spéciales ou des analyses.
 celle mentionnée dans l’autorisation. Il est interdit de les utiliser pour l’alimentation
 humaine.
 
-14
+15
 
 RS 916.441.22. Voir actuellement l’art. 21.
 
@@ -515,7 +514,7 @@ Agriculture
 
 3 Après consultation de l’autorité cantonale compétente, l’OVF fixe les conditions
 
-de réexportation de ces produits vers un pays tiers ou de leur élimination conformément aux dispositions de l’OESPA15.
+de réexportation de ces produits vers un pays tiers ou de leur élimination conformément aux dispositions de l’OESPA16.
 4 L’OVF
 
 informe les autorités cantonales compétentes des autorisations qu’il a
@@ -524,9 +523,9 @@ Art. 15
 
 Importation en trafic voyageurs
 
-1 Le DFE fixe les conditions d’importation des produits animaux provenant de pays
+1 Le DFI fixe les conditions d’importation des produits animaux provenant de pays
 
-tiers dans le trafic voyageurs.16
+tiers dans le trafic voyageurs.17
 2 L’OVF veille à informer les voyageurs.
 
 Art. 16
@@ -567,8 +566,8 @@ vétérinaire.
 
 des douanes.
 
-15
 16
+17
 
 8
 
@@ -668,7 +667,7 @@ tiers est régi par l’art. 18, al. 1 et 3 à 6.
 
 nique.
 
-Section 417
+Section 418
 Entrepôts douaniers, dépôts francs sous douane et opérateurs qui
 approvisionnent directement des moyens de transport maritimes en
 produits animaux à des fins de ravitaillement
@@ -684,7 +683,7 @@ frontière.
 un entrepôt douanier situés dans un Etat membre de l’Union européenne, l’art. 12 de
 la directive 97/78/CE du Conseil du 18 décembre 1997 fixant les principes relatifs à
 l’organisation des contrôles vétérinaires pour les produits en provenance des pays
-tiers introduits dans l’Union européenne18 s’applique.
+tiers introduits dans l’Union européenne19 s’applique.
 3 Si les lots sont destinés à un opérateur autorisé domicilié dans l’Union européenne
 
 au sens de l’art. 13, al. 1, let. a, de la directive 97/78/CE du Conseil du 18 décembre
@@ -703,13 +702,13 @@ Contrôle vétérinaire de frontière
 l’emplacement désigné par le Service vétérinaire de frontière.
 2 L’OVF peut réduire la fréquence des contrôles physiques des produits animaux
 
-lors de l’importation en se conformant aux dispositions de la décision 94/360/CE19.
+lors de l’importation en se conformant aux dispositions de la décision 94/360/CE20.
 3 S’ils remplissent les conditions d’importation ou de transit, les lots sont libérés par
 
 le Service vétérinaire de frontière.
-17
 18
 19
+20
 
 10
 
@@ -801,11 +800,11 @@ pour chaque lot qui doit être contrôlé par le Service vétérinaire de fronti
 partie 1 du document doit être remplie électroniquement dans le système Traces par
 la personne assujettie à l’obligation de déclarer, les autres parties, par le Service
 vétérinaire de frontière. Il ne faut pas remplir de DVCE pour les lots visés à l’art. 19,
-al. 1.20
+al. 1.21
 2 S’il s’agit de poissons ou de produits de la pêche destinés uniquement à l’usage
 
 personnel des particuliers, la partie 1 du DVCE peut être remplie sur papier si le
-poids net du lot ne dépasse pas les 30 kg.21
+poids net du lot ne dépasse pas les 30 kg.22
 3 La personne assujettie à l’obligation de déclarer transmet la partie 1 du DVCE au
 
 Service vétérinaire de frontière par fax avant l’arrivée du lot. Cette transmission tient
@@ -847,10 +846,10 @@ Contrôle du gibier
 Le gibier à poil non dépouillé et les oiseaux sauvages non plumés doivent faire
 l’objet d’un autocontrôle de la part de l’entreprise de destination conformément aux
 dispositions de l’ordonnance du 23 novembre 2005 concernant l’abattage d’animaux
-et le contrôle des viandes22 ainsi que d’un contrôle vétérinaire officiel.
-20
+et le contrôle des viandes23 ainsi que d’un contrôle vétérinaire officiel.
 21
 22
+23
 
 12
 
@@ -872,10 +871,10 @@ Contrôle par le bureau de douane
 1 Si les bureaux de douane constatent que les lots visés aux art. 15 et 16 ne remplis-
 
 sent pas les conditions fixées à l’annexe 4 de l’ordonnance du 16 mai 2007 sur les
-contrôles OITE23, ils les confisquent. 24
+contrôles OITE24, ils les confisquent. 25
 2 L’OVF organise l’élimination des lots confisqués en respectant les dispositions de
 
-l’OESPA25.26
+l’OESPA26.27
 Art. 28
 
 Produits animaux sous la garde du bureau de douane
@@ -922,10 +921,10 @@ dû transiter.
 poste d’inspection frontalier de l’Union européenne concernant un lot destiné au
 territoire d’importation, elles confirment l’arrivée du lot audit poste d’inspection et
 l’informent des résultats des contrôles qu’elles ont effectués.
-23
 24
 25
 26
+27
 
 RS 916.443.106
 Nouvelle teneur selon le ch. I de l’O du 8 avril 2009, en vigueur depuis le 1er mai 2009
@@ -1093,7 +1092,7 @@ Agriculture
 Abrogation du droit en vigueur
 
 L’ordonnance du 18 avril 2007 concernant l’importation et le transit de produits
-animaux par voie aérienne en provenance de pays tiers27 est abrogée.
+animaux par voie aérienne en provenance de pays tiers28 est abrogée.
 Art. 38
 
 Modification du droit en vigueur
@@ -1105,7 +1104,7 @@ Entré en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2008.
 
-27
+28
 
 16
 
@@ -1116,9 +1115,9 @@ de pays tiers
 
 916.443.13
 
-Annexe 128
+Annexe 129
 
-28
+29
 
 Abrogée par le ch. II de l’O du 8 avril 2009, avec effet au 1er mai 2009 (RO 2009 1569).
 
@@ -1132,9 +1131,9 @@ Annexe 2
 (art. 38)
 
 Modification du droit en vigueur
-…29
+…30
 
-29
+30
 
 18
 

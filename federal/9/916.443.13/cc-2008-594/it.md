@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/594"
 title: "Ordinanza del 27 agosto 2008 concernente l'importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi (OITPA)"
 short: "OITPA"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20120601-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 concernente l’importazione e il transito per via aerea
 di prodotti animali provenienti da Paesi terzi
 (OITPA)
-del 27 agosto 2008 (Stato 1° giugno 2012)
+del 27 agosto 2008 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 9 ottobre 19921 sulle derrate alimentari;
@@ -86,13 +86,12 @@ f.
 
 altre sostanze che possono essere vettori di agenti epizootici.
 
-2 Il Dipartimento federale dell’economia (DFE) definisce le derrate alimentari con-
+2 Il Dipartimento federale dell’interno (DFI)5 definisce le derrate alimentari conte-
 
-tenenti una parte di derrate alimentari di origine animale e le altre sostanze che
-possono essere vettori di agenti epizootici.
+nenti una parte di derrate alimentari di origine animale e le altre sostanze che possono essere vettori di agenti epizootici.
 3 Salvo diversa disposizione della presente ordinanza, è applicabile l’ordinanza del
 
-18 aprile 20075 concernente l’importazione, il transito e l’esportazione di animali e
+18 aprile 20076 concernente l’importazione, il transito e l’esportazione di animali e
 prodotti animali.
 4 A eccezione dell’articolo 13, la presente ordinanza non si applica all’importazione
 
@@ -146,11 +145,15 @@ carico, le lettere di vettura aerea e altri documenti in formato cartaceo ed ele
 
 imprese che prestano servizi di sdoganamento e segnalano alle stesse gli obblighi di
 cui ai capoversi 1 e 2.
-
 5
+
+6
 
 2
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 RS 916.443.10
 
 Importazione e transito per via aerea di prodotti animali
@@ -197,7 +200,7 @@ Importazione e transito soggetti a oneri particolari
 secondo i capoversi 2–4:
 a.
 
-i prodotti animali che devono essere importati accompagnati da un certificato specifico; il DFE designa tali prodotti;
+i prodotti animali che devono essere importati accompagnati da un certificato specifico; il DFI designa tali prodotti;
 
 b.
 
@@ -229,7 +232,7 @@ Agricoltura
 3 Le partite a destinazione di uno Stato membro dell’Unione europea devono essere
 
 trasportate secondo la procedura T1 di cui all’articolo 2 numero 2 della Convenzione
-del 20 maggio 19876 relativa ad un regime di comune transito.
+del 20 maggio 19877 relativa ad un regime di comune transito.
 4 Il servizio veterinario di confine informa mediante Traces l’autorità di controllo
 
 competente:
@@ -273,7 +276,7 @@ veterinario di confine.
 permesso e infliggerle sanzioni.
 6 L’ufficio cantonale informa:
 
-6
+7
 
 4
 
@@ -295,7 +298,7 @@ provenienti da Paesi terzi
 916.443.13
 
 Sezione 2: Importazione
-Art. 107
+Art. 108
 
 Condizioni d’importazione
 
@@ -303,7 +306,7 @@ Condizioni d’importazione
 
 da aziende riconosciute dalla Comunità europea se quest’ultima richiede una procedura di riconoscimento secondo le disposizioni del diritto in materia di derrate
 alimentari o di epizoozie. L’UFV pubblica in Internet l’elenco degli Stati e delle
-aziende riconosciute8.
+aziende riconosciute9.
 2 I prodotti animali destinati al consumo umano devono provenire da Stati che
 
 dispongano, per la categoria di derrate alimentari corrispondente, di un piano nazionale approvato dalla Comunità europea per la ricerca di residui nelle derrate alimentari.
@@ -313,7 +316,7 @@ materia di epizoozie e di derrate alimentari.
 4 La provenienza dei prodotti animali e il rispetto dei requisiti devono essere attestati
 
 in un certificato conformemente alle disposizioni della Comunità europea.
-5 Il DFE pubblica i riferimenti degli atti normativi della Comunità europea concer-
+5 Il DFI pubblica i riferimenti degli atti normativi della Comunità europea concer-
 
 nenti:
 a.
@@ -336,7 +339,7 @@ dall’UFV.
 7 La notificazione preventiva delle partite deve essere effettuata secondo l’artico-
 
 lo 25 capoversi 1–3.
-Art. 119
+Art. 1110
 
 Carne, preparati e prodotti a base di carne provenienti da Stati
 che non vietano l’uso di ormoni per accrescere le prestazioni degli
@@ -344,14 +347,14 @@ animali
 
 1 La carne secondo l’articolo 1 capoverso 1 lettera a dell’ordinanza del 26 novembre
 
-200310 sulle dichiarazioni agricole (ODAgr) proveniente da Stati privi di un divieto
+200311 sulle dichiarazioni agricole (ODAgr) proveniente da Stati privi di un divieto
 legislativo per l’utilizzo di ormoni nella produzione di carne analogo al divieto di cui
 all’articolo 2 capoverso 3 lettera a ODAgr può essere importata soltanto se:
 
-7
 8
 9
 10
+11
 
 RU 2008 4869
 www.bvet.admin.ch/ein_ausfuhr/?lang=it
@@ -379,7 +382,7 @@ c.
 gli importatori e i loro acquirenti garantiscono all’Amministrazione delle
 dogane il rispetto di quanto disposto nella lettera b e nei capoversi 4–6 con
 un vincolo d’impiego; la procedura e i controlli sono retti per analogia dagli
-articoli 2 lettera c, 6–8 e 23–25 dell’ordinanza del DFE del 4 aprile 200711
+articoli 2 lettera c, 6–8 e 23–25 dell’ordinanza del DFE del 4 aprile 200712
 sulle agevolazioni doganali.
 
 2 La carne può essere importata esclusivamente attraverso i posti d’ispezione fron-
@@ -401,8 +404,8 @@ tali prodotti sono forniti direttamente ai consumatori da parte di aziende di ve
 dettaglio.
 7 Le parti e le sezioni che non sono utilizzate secondo i capoversi 5 e 6 devono
 essere eliminate come materiale della categoria 3 conformemente all’ordinanza del
-25 maggio 201112 concernente l’eliminazione dei sottoprodotti di origine animale
-(OESA).13
+25 maggio 201113 concernente l’eliminazione dei sottoprodotti di origine animale
+(OESA).14
 8 La carne importata secondo il capoverso 1 non può transitare in Stati membri
 
 dell’Unione europea.
@@ -421,15 +424,15 @@ Reimportazione di partite respinte
 1 Il servizio veterinario di confine autorizza la reimportazione delle partite che sono
 
 state respinte da un Paese terzo se:
-11
 12
 13
+14
 
 6
 
 RS 631.012
 RS 916.441.22
-Nuovo testo giusta il n. II 7 dell'all. 8 all'O del 25 mag. 2011 concernente l’eliminazione
+Nuovo testo giusta il n. II 7 dell’all. 8 all’O del 25 mag. 2011 concernente l’eliminazione
 dei sottoprodotti di origine animale, in vigore dal 1° lug. 2011 (RU 2011 2699).
 
 Importazione e transito per via aerea di prodotti animali
@@ -460,7 +463,7 @@ Derrate alimentari destinate alla ristorazione di bordo
 
 dei viaggiatori a bordo degli aeromobili operanti nel traffico internazionale, nonché
 gli scarti alimentari, devono restare a bordo se l’aeromobile prosegue al sua rotta
-oppure devono essere eliminati secondo l’articolo 1314 OESA15.
+oppure devono essere eliminati secondo l’articolo 1315 OESA16.
 2 Il
 
 rispetto delle disposizioni dell’OESA deve essere controllato dalle autorità
@@ -489,16 +492,16 @@ sono destinati a studi particolari o ad analisi.
 
 zo diverso da quello stabilito nel permesso. È vietato il loro utilizzo per l’alimentazione umana.
 3 Dopo aver consultato l’autorità cantonale competente, l’UFV stabilisce le condizioni per la riesportazione verso un Paese terzo o per l’eliminazione secondo le
-disposizioni dell’OESA16.
+disposizioni dell’OESA17.
 4 L’UFV informa le autorità cantonali competenti sui permessi rilasciati. Le autorità
 
 cantonali controllano l’adempimento degli oneri.
 
-14
 15
 16
+17
 
-Ora: l’art. 21 dell'O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di
+Ora: l’art. 21 dell’O del 25 mag. 2011 concernente l’eliminazione dei sottoprodotti di
 origine animale (OESA).
 RS 916.441.22
 RS 916.441.22
@@ -512,9 +515,9 @@ Agricoltura
 
 Importazione nel traffico turistico
 
-1 Il DFE stabilisce le condizioni per l’importazione nel traffico turistico di prodotti
+1 Il DFI stabilisce le condizioni per l’importazione nel traffico turistico di prodotti
 
-animali provenienti da Paesi terzi.17
+animali provenienti da Paesi terzi.18
 2 L’UFV provvede a informare i viaggiatori.
 
 Art. 16
@@ -564,7 +567,7 @@ uno Stato membro dell’Unione europea
 applicano l’articolo 10 capoversi 1, 4 e 5 e gli articoli 14–16, qualora ragioni di
 polizia sanitaria lo richiedano.
 
-17
+18
 
 8
 
@@ -650,7 +653,7 @@ per tali partite.
 
 Agricoltura
 
-Sezione 4:18
+Sezione 4:19
 Depositi doganali, depositi franchi doganali ed operatori che forniscono
 direttamente i prodotti di approvvigionamento ai mezzi di trasporto
 marittimo
@@ -666,7 +669,7 @@ del servizio veterinario di confine.
 2 Alle partite destinate a essere immagazzinate in una zona franca, in un deposito
 
 franco doganale o in un deposito doganale in uno Stato membro dell’Unione europea, si applica l’articolo 12 della direttiva 97/78/CE del Consiglio del 18 dicembre
-199719 che fissa i principi relativi all’organizzazione dei controlli veterinari per i
+199720 che fissa i principi relativi all’organizzazione dei controlli veterinari per i
 prodotti che provengono dai paesi terzi e che sono introdotti nella Comunità.
 3 Alle partite destinate a un operatore autorizzato secondo l’articolo 13 capoverso 1
 lettera a della direttiva 97/78/CE del Consiglio del 18 dicembre 1997 e domiciliato
@@ -682,7 +685,7 @@ Controllo veterinario di confine
 no presentare le partite di prodotti animali al servizio veterinario di confine nel
 luogo stabilito dal servizio stesso.
 2 L’UFV può ridurre la frequenza dei controlli fisici per l’importazione di prodotti
-animali in conformità con la decisione 94/360/CE20.
+animali in conformità con la decisione 94/360/CE21.
 3 Le partite che soddisfano le condizioni d’importazione o di transito vengono rilasciate dal servizio veterinario di confine.
 
 Art. 22
@@ -691,9 +694,9 @@ Partite destinate al territorio d’importazione
 
 Se sono destinate al territorio d’importazione, le partite vengono sottoposte al controllo documentale, al controllo d’identità e al controllo fisico.
 
-18
 19
 20
+21
 
 10
 
@@ -773,8 +776,8 @@ DVCE
 
 le sue parti per ogni partita controllata dal servizio veterinario di confine. La parte 1
 deve essere compilata elettronicamente dalla persona soggetta all’obbligo di dichiarazione mediante Traces, le parti restanti dal servizio veterinario di confine. Per le
-partite di cui all’articolo 19 capoverso 1 il DVCE non deve essere compilato.21
-21
+partite di cui all’articolo 19 capoverso 1 il DVCE non deve essere compilato.22
+22
 
 Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2863).
@@ -788,7 +791,7 @@ Agricoltura
 2 Per i pesci e i prodotti della pesca destinati a privati esclusivamente per uso perso-
 
 nale, la parte 1 del DVCE può essere compilata in forma cartacea, purché il peso
-netto della partita non superi i 30 chilogrammi.22
+netto della partita non superi i 30 chilogrammi.23
 3 La persona soggetta all’obbligo di dichiarazione trasmette per fax la parte 1 del
 
 DVCE al servizio veterinario di confine prima dell’arrivo degli animali. Tale trasmissione funge da notificazione preventiva.
@@ -830,7 +833,7 @@ Controllo della selvaggina
 
 La selvaggina di pelo importata con la pelle e la selvaggina di piuma non spennata
 devono essere oggetto di autocontrollo nell’azienda di destinazione secondo le
-disposizioni dell’ordinanza del 23 novembre 200523 concernente la macellazione e il
+disposizioni dell’ordinanza del 23 novembre 200524 concernente la macellazione e il
 controllo delle carni, nonché di una sorveglianza veterinaria ufficiale.
 Art. 27
 
@@ -838,13 +841,13 @@ Controlli da parte dell’ufficio doganale
 
 1 Gli uffici doganali confiscano le partite di cui agli articoli 15 e 16 non conformi
 
-alle disposizioni dell’allegato 4 dell’ordinanza del DFE del 16 maggio 200724 sul
-controllo dell’importazione e del transito di animali e prodotti animali.25
+alle disposizioni dell’allegato 4 dell’ordinanza del DFE del 16 maggio 200725 sul
+controllo dell’importazione e del transito di animali e prodotti animali.26
 
-22
 23
 24
 25
+26
 
 12
 
@@ -862,7 +865,7 @@ provenienti da Paesi terzi
 
 2 L’UFV provvede all’eliminazione delle partite confiscate secondo le disposizioni
 
-dell’OESA26.27
+dell’OESA27.28
 Art. 28
 
 Prodotti animali sotto custodia dell’ufficio doganale
@@ -914,8 +917,8 @@ Partite non conformi
 
 1 L’importazione e il transito sono vietati se dai controlli risulta che:
 
-26
 27
+28
 
 a.
 
@@ -1058,7 +1061,7 @@ Art. 37
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 18 aprile 200728 concernente l’importazione e il transito per via
+L’ordinanza del 18 aprile 200729 concernente l’importazione e il transito per via
 aerea di prodotti animali provenienti da Paesi terzi è abrogata.
 Art. 38
 
@@ -1070,7 +1073,7 @@ Art. 39
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2008.
-28
+29
 
 [RU 2007 2755, 2008 2275 n. II 5]
 
@@ -1080,9 +1083,9 @@ La presente ordinanza entra in vigore il 1° ottobre 2008.
 
 Agricoltura
 
-Allegato 129
+Allegato 130
 
-29
+30
 
 16
 
@@ -1097,9 +1100,9 @@ Allegato 2
 (art. 38)
 
 Modifica del diritto vigente
-…30
+…31
 
-30
+31
 
 Le mod. possono essere consultate alla RU 2008 4173.
 
