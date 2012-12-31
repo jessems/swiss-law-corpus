@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.200"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/1045/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/1594/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1510"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 23.03.2010 (Stand 01.01.2011)
+Vom 23.03.2010 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -41,10 +41,10 @@ beschliesst:
 
 - a) die Schlichtungsbehörden nach Art. 197 ZPO,
 - b) die Bezirksgerichte,
-- c) die Arbeitsgerichte,
+- c) \* …
 - d) das Obergericht,
-- e) das Handelsgericht,
-- f) das Versicherungsgericht.
+- e) \* …
+- f) \* …
 
 # 2. Zuständigkeiten
 
@@ -62,9 +62,11 @@ beschliesst:
 
 ## 2.2. Bezirksgerichte
 
-###### § 5 Kollegialgericht
+###### § 5 Zivilgericht und Familiengericht; Kollegialgericht \*
 
-<sup>1</sup> Das Bezirksgericht entscheidet erstinstanzlich alle Streitigkeiten, die nicht einem anderen Gericht zugewiesen sind.
+<sup>1</sup> Das Familiengericht ist unter Vorbehalt von § 6 erstinstanzlich für alle familienrechtlichen Streitigkeiten gemäss Art. 90–456 des Schweizerischen Zivilgesetzbuches (ZGB) vom 10. Dezember 1907[^2] zuständig. \*
+
+<sup>2</sup> Das Zivilgericht entscheidet erstinstanzlich alle Streitigkeiten, die nicht einem anderen Gericht zugewiesen sind. \*
 
 ###### § 6 Präsidentin oder Präsident
 
@@ -72,46 +74,46 @@ beschliesst:
 
 - a) Angelegenheiten und Streitigkeiten im vereinfachten Verfahren gemäss Art. 243 ff. ZPO, wenn sie nicht einem anderen Gericht zugewiesen sind,
 - b) Angelegenheiten und Streitigkeiten im summarischen Verfahren gemäss Art. 248 ff. ZPO, wenn sie nicht einem anderen Gericht zugewiesen sind,
-- c) in Ehescheidungssachen, wenn das Urteil in Gutheissung eines gemeinsamen Scheidungsbegehrens und durch antragsgemässe Genehmigung einer vollständigen Vereinbarung über die Scheidungsfolgen gefällt werden kann (Art. 111 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907[^2]) oder wenn sich die Ehegatten im Lauf des Verfahrens umfassend einigen,
+- c) in Ehescheidungssachen, wenn das Urteil in Gutheissung eines gemeinsamen Scheidungsbegehrens und durch antragsgemässe Genehmigung einer vollständigen Vereinbarung über die Scheidungsfolgen gefällt werden kann (Art. 111 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907[^3]) oder wenn sich die Ehegatten im Lauf des Verfahrens umfassend einigen,
 - d) in Ehescheidungssachen, wenn das Urteil in Gutheissung eines gemeinsamen Scheidungsbegehrens gefällt werden kann und beide Gesuchstellenden den Entscheid über strittige Scheidungsfolgen der Gerichtspräsidentin oder dem Gerichtspräsidenten überlassen,
-- e) in Verfahren betreffend Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren, wenn das Urteil in Gutheissung eines gemeinsamen Begehrens und durch antragsgemässe Genehmigung einer vollständigen Vereinbarung über die Auflösung gefällt werden kann (Art. 29 Abs. 1 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare [Partnerschaftsgesetz, PartG] vom 18. Juni 2004[^3]) oder wenn sich die eingetragenen Partnerinnen oder Partner im Lauf des Verfahrens umfassend einigen,
+- e) in Verfahren betreffend Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren, wenn das Urteil in Gutheissung eines gemeinsamen Begehrens und durch antragsgemässe Genehmigung einer vollständigen Vereinbarung über die Auflösung gefällt werden kann (Art. 29 Abs. 1 des Bundesgesetzes über die eingetragene Partnerschaft gleichgeschlechtlicher Paare [Partnerschaftsgesetz, PartG] vom 18. Juni 2004[^4]) oder wenn sich die eingetragenen Partnerinnen oder Partner im Lauf des Verfahrens umfassend einigen,
 - f) in Verfahren betreffend Auflösung der eingetragenen Partnerschaft auf gemeinsames Begehren, wenn das Urteil in Gutheissung eines gemeinsamen Begehrens gefällt werden kann und beide eingetragenen Partnerinnen oder Partner den Entscheid über strittige Auflösungsfolgen der Gerichtspräsidentin oder dem Gerichtspräsidenten überlassen (Art. 29 Abs. 3 PartG).
 
 ###### § 7 Rechtshilfe
 
 <sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident behandelt Rechtshilfebegehren in Zivilsachen.
 
-## 2.3. Arbeitsgerichte
+## 2.3. … \*
 
-###### § 8 Kollegialgericht
+###### § 8 Arbeitsgericht; Kollegialgericht \*
 
 <sup>1</sup> Das Arbeitsgericht ist erstinstanzlich zuständig für Streitigkeiten aus dem
 
-- a) Arbeitsverhältnis (Art. 319–355 des Obligationenrechts vom 30. März 1911[^4]),
-- b) kollektiven Arbeitsrecht (Art. 356–358 des Obligationenrechts, Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956[^5], Bundesgesetz über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben [Mitwirkungsgesetz] vom 17. Dezember 1993[^6], Sozialpläne), wenn hierfür nicht eine andere Behörde zuständig ist,
-- c) Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG) vom 6. Oktober 1989[^7],
-- d) Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995[^8].
+- a) Arbeitsverhältnis (Art. 319–355 des Obligationenrechts vom 30. März 1911[^5]),
+- b) kollektiven Arbeitsrecht (Art. 356–358 des Obligationenrechts, Bundesgesetz über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956[^6], Bundesgesetz über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben [Mitwirkungsgesetz] vom 17. Dezember 1993[^7], Sozialpläne), wenn hierfür nicht eine andere Behörde zuständig ist,
+- c) Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG) vom 6. Oktober 1989[^8],
+- d) Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995[^9].
 
 ###### § 9 Präsidentin oder Präsident
 
 <sup>1</sup> Die Präsidentin oder der Präsident des Arbeitsgerichts entscheidet über die im summarischen Verfahren durchzuführenden Angelegenheiten und Streitigkeiten gemäss § 8.
 
-## 2.4. Obergericht, Handelsgericht, Versicherungsgericht
+## 2.4. Obergericht \*
 
-###### § 10 Obergericht; Kollegialgericht
+###### § 10 Zivilgericht; Kollegialgericht \*
 
-<sup>1</sup> Das Obergericht entscheidet
+<sup>1</sup> Das Zivilgericht entscheidet \*
 
 - a) Streitigkeiten, in denen ein Bundesgesetz eine einzige kantonale Instanz vorschreibt und das kantonale Recht keine andere Zuständigkeit bestimmt,
-- b) Streitigkeiten nach dem Haager Übereinkommen über die zivilrechtlichen Aspekte internationaler Kindesentführungen vom 25. Oktober 1980[^9] und nach dem Europäischen Übereinkommen über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts vom 20. Mai 1980[^10] sowie Streitigkeiten nach dem Bundesgesetz über die internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^11],
-- c) als Rechtsmittelinstanz über Berufungen (Art. 308 ff. ZPO) und Beschwerden (Art. 319 ff. ZPO), wenn der Entscheid nicht der Einzelrichterin oder dem Einzelrichter am Obergericht zugewiesen ist,
+- b) Streitigkeiten nach dem Haager Übereinkommen über die zivilrechtlichen Aspekte internationaler Kindesentführungen vom 25. Oktober 1980[^10] und nach dem Europäischen Übereinkommen über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts vom 20. Mai 1980[^11] sowie Streitigkeiten nach dem Bundesgesetz über die internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^12],
+- c) \* als Rechtsmittelinstanz über Berufungen (Art. 308 ff. ZPO) und Beschwerden (Art. 319 ff. ZPO), wenn der Entscheid nicht der Einzelrichterin oder dem Einzelrichter am Zivilgericht zugewiesen ist,
 - d) in Schiedssachen gemäss Art. 356 Abs. 1 lit. a und Abs. 2 lit. a ZPO.
 
 ###### § 11 Einzelrichterin oder Einzelrichter
 
-<sup>1</sup> Ein hauptamtliches Mitglied des Obergerichts entscheidet als Einzelrichterin oder Einzelrichter über
+<sup>1</sup> Ein hauptamtliches Mitglied des Zivilgerichts entscheidet als Einzelrichterin oder Einzelrichter über \*
 
-- a) die im summarischen Verfahren zu entscheidenden Angelegenheiten und Streitigkeiten, für die in der Hauptsache das Obergericht gemäss § 10 lit. a[^12] zuständig ist,
+- a) \* die im summarischen Verfahren zu entscheidenden Angelegenheiten und Streitigkeiten, für die in der Hauptsache das Zivilgericht gemäss § 10 lit. a zuständig ist,
 - b) Massnahmen gemäss Art. 315 Abs. 2 und 5 sowie 325 Abs. 2 ZPO,
 - c) Beschwerden gegen Entscheide gemäss Art. 212 ZPO,
 - d) Schiedssachen gemäss Art. 356 Abs. 1 lit. b sowie Abs. 2 lit. b und c ZPO,
@@ -141,6 +143,14 @@ beschliesst:
 
 <sup>1</sup> Ein hauptamtliches Mitglied des Versicherungsgerichts entscheidet als Einzelrichterin oder Einzelrichter über die im summarischen Verfahren zu entscheidenden Angelegenheiten und Streitigkeiten.
 
+###### § 15a \* Verwaltungsgericht; Kollegialgericht
+
+<sup>1</sup> Das Verwaltungsgericht entscheidet als einzige kantonale Instanz über Beschwerden gemäss § 67q Abs. 1 EG ZGB.
+
+###### § 15b \* Einzelrichterin oder Einzelrichter
+
+<sup>1</sup> Ein hauptamtliches Mitglied des Verwaltungsgerichts entscheidet als Einzelrichterin oder Einzelrichter über vorsorgliche Massnahmen im Beschwerdeverfahren.
+
 # 3. Verfahrensbestimmungen
 
 ###### § 16 Prozessleitung
@@ -148,9 +158,9 @@ beschliesst:
 <sup>1</sup> Instruktionsrichterin oder Instruktionsrichter ist im
 
 - a) Schlichtungsverfahren nach Art. 200 ZPO die vorsitzende Person der Schlichtungsbehörde,
-- b) Verfahren vor Bezirksgericht eines seiner Mitglieder,
-- c) Verfahren vor Arbeitsgericht die Präsidentin oder der Präsident des Arbeitsgerichts oder deren beziehungsweise dessen Stellvertreterin oder Stellvertreter,
-- d) Verfahren vor Obergericht oder Versicherungsgericht eines seiner Mitglieder,
+- b) \* Verfahren vor dem Zivilgericht und dem Familiengericht des Bezirksgerichts eines seiner Mitglieder mit Ausnahme der nebenamtlichen Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzrechts,
+- c) \* Verfahren vor dem Arbeitsgericht die zuständige Präsidentin oder der zuständige Präsident,
+- d) \* Verfahren vor dem Zivilgericht des Obergerichts, dem Versicherungsgericht und dem Verwaltungsgericht eines seiner Mitglieder,
 - e) Verfahren vor Handelsgericht eines seiner hauptamtlichen Mitglieder oder eine Ersatzrichterin beziehungsweise ein Ersatzrichter des Handelsgerichts.
 
 <sup>2</sup> Sie oder er leitet das Verfahren, führt den Schriftenwechsel, erlässt die prozessleitenden Verfügungen und entscheidet unter anderem über
@@ -172,9 +182,9 @@ beschliesst:
 
 ###### § 17 Unterschriftsregelung
 
-<sup>1</sup> Verfügungen der Instruktionsrichterin oder des Instruktionsrichters werden durch sie oder ihn unterzeichnet. Vorladungen können auch durch eine Kanzleimitarbeiterin oder einen Kanzleimitarbeiter unterzeichnet werden.
+<sup>1</sup> Verfügungen der Instruktionsrichterin oder des Instruktionsrichters werden durch sie oder ihn unterzeichnet. Die Instruktionsrichterin oder der Instruktionsrichter kann eine Gerichtsmitarbeiterin oder einen Gerichtsmitarbeiter ermächtigen, eine Instruktionsverfügung im Namen der Richterin beziehungsweise des Richters zu unterzeichnen. \*
 
-<sup>2</sup> Verfügungen, Beschlüsse und Entscheide der Schlichtungsbehörde werden durch die vorsitzende Person beziehungsweise bei Einzelbehörden durch die Schlichterin oder den Schlichter unterzeichnet.
+<sup>2</sup> Verfügungen und Entscheide der Schlichtungsbehörde werden durch die vorsitzende Person beziehungsweise bei Einzelbehörden durch die Schlichterin oder den Schlichter unterzeichnet. \*
 
 <sup>3</sup> Verfügungen und Entscheide der Einzelrichterin oder des Einzelrichters werden durch sie oder ihn unterzeichnet.
 
@@ -192,10 +202,10 @@ beschliesst:
 
 - a) der Friedensrichterin oder des Friedensrichters: die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident,
 - b) der Mitglieder einer Schlichtungsbehörde gemäss § 4 lit. c und d: die Schlichtungsbehörde unter Ausschluss des betreffenden Mitglieds; der Mehrheit oder Gesamtheit ihrer Mitglieder die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident, und im Fall der Schlichtungsstelle für Gleichstellungsfragen: die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident des Bezirksgerichts Aarau,
-- c) der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten als Einzelrichterin oder Einzelrichter, der Präsidentin oder des Präsidenten des Arbeitsgerichts als Einzelrichterin oder Einzelrichter, der Einzelrichterin oder des Einzelrichters am Obergericht, am Handelsgericht oder am Versicherungsgericht: das Obergericht,
+- c) \* der Bezirksgerichtspräsidentin oder des Bezirksgerichtspräsidenten als Einzelrichterin oder Einzelrichter, der Einzelrichterin oder des Einzelrichters am Obergericht: das Obergericht,
 - d) der Präsidentin oder des Präsidenten und einzelner Mitglieder eines Kollegialgerichts: das Gericht unter Ausschluss des betreffenden Mitglieds,
-- e) des Bezirksgerichts und des Arbeitsgerichts in der Mehrheit oder Gesamtheit seiner Mitglieder: das Obergericht,
-- f) des Obergerichts, des Handelsgerichts oder des Versicherungsgerichts in seiner Mehrheit oder Gesamtheit: die grossrätliche Kommission für Justiz unter Mitteilung an den Grossen Rat,
+- e) \* einer Abteilung des Bezirksgerichts in der Mehrheit oder Gesamtheit seiner Mitglieder: das Obergericht,
+- f) \* …
 - g) der Gerichtsschreiberin oder des Gerichtsschreibers in Einzelrichterverfahren: die Einzelrichterin oder der Einzelrichter und in den übrigen Verfahren: das Gericht selbst.
 
 ###### § 20 Amtliche Feststellungen durch die Betreibungsbeamtin oder den Betreibungsbeamten
@@ -209,6 +219,14 @@ beschliesst:
 ###### § 21 Fristenlauf
 
 <sup>1</sup> Als Feiertage gemäss Art. 142 Abs. 3 ZPO gelten Neujahr, Berchtoldstag, Karfreitag, Ostermontag, 1. Mai, Auffahrt, Pfingstmontag, Fronleichnam, 1. August, Mariä Himmelfahrt, Allerheiligen, Mariä Empfängnis, Weihnachtstag und Stephanstag.
+
+###### § 21a \* Vorgehen bei Kindesanhörung gemäss Art. 298 ZPO
+
+<sup>1</sup> Das Gericht lädt das Kind zur Anhörung ein, orientiert es in altersgerechter Weise über seine Rechte und hört es an.
+
+<sup>2</sup> Das Kind wird in der Regel durch ein einzelnes Mitglied des Gerichts angehört.
+
+<sup>3</sup> Verzichtet das Gericht entgegen dem Wunsch des Kindes auf die Anhörung, eröffnet es dies dem urteilsfähigen Kind in einem Entscheid.
 
 # 4. Kosten und Inkasso
 
@@ -274,25 +292,75 @@ Inkrafttreten: 1. Januar 2011[^16]
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 23.03.2010 | 01.01.2011 | Erlass | Erstfassung | 2010/5-07 |
+| 06.12.2011 | 01.01.2013 | § 3 Abs. 1, lit. c) | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 3 Abs. 1, lit. e) | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 3 Abs. 1, lit. f) | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 5 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 5 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 5 Abs. 2 | eingefügt | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | Titel 2.3. | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 8 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | Titel 2.4. | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 10 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 10 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 10 Abs. 1, lit. c) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 11 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 11 Abs. 1, lit. a) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 15a | eingefügt | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 15b | eingefügt | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 16 Abs. 1, lit. b) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 16 Abs. 1, lit. c) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 16 Abs. 1, lit. d) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 17 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 17 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 19 Abs. 1, lit. c) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 19 Abs. 1, lit. e) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 19 Abs. 1, lit. f) | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 21a | eingefügt | 2012/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.03.2010 | 01.01.2011 | Erstfassung | 2010/5-07 |
+| § 3 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 3 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 3 Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 5 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
+| § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 5 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| Titel 2.3. | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 8 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
+| Titel 2.4. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 10 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
+| § 10 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 10 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 11 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 11 Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 15a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 15b | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 16 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 16 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 16 Abs. 1, lit. d) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 17 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 17 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 19 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 19 Abs. 1, lit. e) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 19 Abs. 1, lit. f) | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 21a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 
 [^1]: SR 272
 [^2]: SR 210
-[^3]: SR 211.231
-[^4]: SR 220
-[^5]: SR 221.215.311
-[^6]: SR 822.14
-[^7]: SR 823.11
-[^8]: SR 151.1
-[^9]: SR 0.211.230.02
-[^10]: SR 0.211.230.01
-[^11]: SR 211.222.32
-[^12]: Berichtigung: AGS 2011/2-1
+[^3]: SR 210
+[^4]: SR 211.231
+[^5]: SR 220
+[^6]: SR 221.215.311
+[^7]: SR 822.14
+[^8]: SR 823.11
+[^9]: SR 151.1
+[^10]: SR 0.211.230.02
+[^11]: SR 0.211.230.01
+[^12]: SR 211.222.32
 [^13]: SR 221.411
 [^14]: SR 281.35
 [^15]: SR 935.61
