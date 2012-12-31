@@ -4,8 +4,8 @@ sr: "420.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/847"
 title: "Ordinanza del 22 novembre 2006 sulle misure collaterali per la partecipazione della Svizzera ai programmi quadro di ricerca delle Comunità europee"
 lang: "it"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/847/20081001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-847-20081001-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/847/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-847-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ delle Comunità europee
 
 420.132
 
-del 22 novembre 2006 (Stato 1° ottobre 2008)
+del 22 novembre 2006 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 capoverso 1 della legge del 7 ottobre 19831 sulla ricerca,
@@ -66,10 +66,10 @@ RU 2006 5699
 1
 RS 420.1
 2
-Nuovo testo giusta il n. I dell'O del 3 set. 2008, in vigore dal 1° ott. 2008
+Nuovo testo giusta il n. I dell’O del 3 set. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4143).
 3
-Introdotta dal n. I dell'O del 3 set. 2008, in vigore dal 1° ott. 2008 (RU 2008 4143).
+Introdotta dal n. I dell’O del 3 set. 2008, in vigore dal 1° ott. 2008 (RU 2008 4143).
 
 1
 
@@ -80,32 +80,36 @@ Scienza e ricerca
 
 Informazione e consulenza
 
-1 La Segreteria di Stato per l’educazione e la ricerca (Segreteria di Stato4) informa e
+1 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)4
 
-presta consulenza a organi di ricerca, organizzazioni e imprese sui programmi quadro di ricerca.
-2 Il Dipartimento federale dell’interno (Dipartimento5) può incaricare istituzioni di
+informa e presta consulenza a organi di ricerca, organizzazioni e imprese sui programmi quadro di ricerca.
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)5
 
-svolgere compiti di informazione e consulenza sui programmi quadro di ricerca. Il
-Dipartimento concorda con tali istituzioni le prestazioni da fornire con mezzi federali.
+può incaricare istituzioni di svolgere compiti di informazione e consulenza sui
+programmi quadro di ricerca. Il DEFR concorda con tali istituzioni le prestazioni da
+fornire con mezzi federali.
 Art. 4
 
 Valutazione dell’efficacia e rapporto
 
-1 La Segreteria di Stato assicura che l’efficacia della partecipazione svizzera ai
+1 La
 
-programmi quadro di ricerca sia verificata regolarmente.
-2 La Segreteria di Stato presenta periodicamente rapporto al Consiglio federale.
+SEFRI assicura che l’efficacia della partecipazione svizzera ai programmi
+quadro di ricerca sia verificata regolarmente.
+
+2 La SEFRI presenta periodicamente rapporto al Consiglio federale.
 
 Art. 5
 
 Rappresentanza degli interessi svizzeri
 
-1 La Segreteria di Stato può avvalersi, d’intesa con i servizi federali interessati, della
+1 La SEFRI può avvalersi, d’intesa con i servizi federali interessati, della collabora-
 
-collaborazione di esperti:
+zione di esperti:
 a.
 
-per rappresentare gli interessi svizzeri in comitati e istituzioni delle Comunità europee nel campo della ricerca, dello sviluppo tecnologico e della dimostrazione;
+per rappresentare gli interessi svizzeri in comitati e istituzioni delle Comunità europee nel campo della ricerca, dello sviluppo tecnologico e della
+dimostrazione;
 
 b.
 
@@ -117,13 +121,15 @@ un’impresa con sede in Svizzera;
 c.7 per rappresentare gli interessi svizzeri in comitati e istituzioni del progetto
 internazionale ITER/approccio allargato o per preparare sul piano tecnico e
 amministrativo progetti di ricerca e sviluppo nell’ambito del progetto internazionale ITER/approccio allargato.
-2 I costi supplementari cagionati possono essere rimborsati dalla Segreteria di Stato.
+2 I costi supplementari cagionati possono essere rimborsati dalla SEFRI. Il rimborso
 
-Il rimborso è retto:
+è retto:
 a.
 
 4
+
 5
+
 6
 7
 8
@@ -132,14 +138,15 @@ a.
 
 dalle disposizioni della sezione 6 del capitolo 4 (art. 41–54) dell’ordinanza
 del DFF del 6 dicembre 20018 concernente l’ordinanza sul personale federale; e
-
-Nuova espr. giusta il n. I dell'O del 3 set. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4143). Di detta modifica è stato tenuto conto in tutto il presente testo.
-Nuova espr. giusta il n. I dell'O del 3 set. 2008, in vigore dal 1° ott. 2008
-(RU 2008 4143). Di detta modifica è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo
 GU n. C 325 del 24 dicembre 2002, pag. 33
 (Internet: http://eur-lex.europa.eu/it/treaties/index.htm).
-Introdotta dal n. I dell'O del 3 set. 2008, in vigore dal 1° ott. 2008 (RU 2008 4143).
+Introdotta dal n. I dell’O del 3 set. 2008, in vigore dal 1° ott. 2008 (RU 2008 4143).
 RS 172.220.111.31
 
 Misure collaterali per la partecipazione della Svizzera
@@ -156,10 +163,10 @@ Art. 6
 
 Concessione di sussidi per la preparazione di proposte di progetto
 
-1 Su richiesta, la Segreteria di Stato può accordare a posteriori mediante decisione un
+1 Su richiesta, la SEFRI può accordare a posteriori mediante decisione un sussidio
 
-sussidio forfetario di 7000 franchi per la preparazione di una proposta di progetto
-presentata nell’ambito dei programmi quadro di ricerca:
+forfetario di 7000 franchi per la preparazione di una proposta di progetto presentata
+nell’ambito dei programmi quadro di ricerca:
 a.
 
 a organi di ricerca, organizzazioni e imprese con sede in Svizzera che assumono il coordinamento amministrativo di un progetto, a condizione che la
@@ -177,18 +184,20 @@ dalla Commissione europea.
 
 cento al massimo del capitale e dei diritti di voto, direttamente o indirettamente, da
 altre imprese, altri enti pubblici o altre corporazioni di diritto pubblico singolarmente o congiuntamente.
-3 Sono considerate microimprese, piccole e medie imprese le imprese con al massimo 249 posti a tempo pieno e con un fatturato annuo non superiore a 77,5 milioni di
-franchi o un bilancio annuo non superiore a 66,7 milioni di franchi.
-4 La Segreteria di Stato redige una guida per la presentazione delle domande e mette
+3 Sono considerate microimprese, piccole e medie imprese le imprese con al mas-
 
-a disposizione i moduli corrispondenti.
+simo 249 posti a tempo pieno e con un fatturato annuo non superiore a 77,5 milioni
+di franchi o un bilancio annuo non superiore a 66,7 milioni di franchi.
+4 La SEFRI redige una guida per la presentazione delle domande e mette a disposi-
+
+zione i moduli corrispondenti.
 Art. 6a10
 
 Concessione di sussidi nell’ambito della partecipazione
 della Svizzera al progetto internazionale ITER/approccio allargato
-1 Il Dipartimento o la Segreteria di Stato può accordare sussidi per lavori di ricerca e
-sviluppo svolti nell’ambito della partecipazione svizzera al progetto internazionale
-ITER/approccio allargato.
+1 Il DEFR o la SEFRI può accordare sussidi per lavori di ricerca e sviluppo svolti
+nell’ambito della partecipazione svizzera al progetto internazionale ITER/approccio
+allargato.
 2 I sussidi sono accordati su richiesta a istituzioni di ricerca, organizzazioni e imprese con sede in Svizzera che soddisfano almeno una delle condizioni seguenti:
 
 9
@@ -206,7 +215,7 @@ tecnologici al fine di valorizzare le conoscenze e rafforzare le capacità di
 ricerca e produzione della Svizzera;
 
 FF 2006 2309
-Introdotto dal n. I dell'O del 3 set. 2008, in vigore dal 1° ott. 2008 (RU 2008 4143).
+Introdotto dal n. I dell’O del 3 set. 2008, in vigore dal 1° ott. 2008 (RU 2008 4143).
 
 3
 
@@ -249,18 +258,18 @@ f.
 costi imputabili ai subcontraenti per la preparazione o la realizzazione di
 lavori di ricerca e sviluppo nell’ambito della partecipazione della Svizzera al
 progetto internazionale ITER/approccio allargato.
-4 Le domande di sussidio devono essere presentate alla Segreteria di Stato mediante
-i moduli previsti a tale scopo.
+4 Le domande di sussidio devono essere presentate alla SEFRI mediante i moduli
+previsti a tale scopo.
 5 I costi menzionati nel modulo per la richiesta del sussidio sono indicati in franchi
 svizzeri e senza IVA, mentre i costi del progetto per i subcontraenti includono
 l’IVA.
-6 La Segreteria di Stato decide in merito alla concessione dei sussidi fino a un
-importo di 1 milione di franchi. Per i sussidi superiori a 1 milione di franchi la
-decisione spetta al Dipartimento. Per la concessione di sussidi superiori a 2 milioni
-di franchi è necessaria l’approvazione dell’Amministrazione federale delle finanze.
-7 La Segreteria di Stato redige una guida per la presentazione delle domande e mette
+6 La SEFRI decide in merito alla concessione dei sussidi fino a un importo di
+1 milione di franchi. Per i sussidi superiori a 1 milione di franchi la decisione spetta
+al DEFR. Per la concessione di sussidi superiori a 2 milioni di franchi è necessaria
+l’approvazione dell’Amministrazione federale delle finanze.
+7 La SEFRI redige una guida per la presentazione delle domande e mette a disposi-
 
-a disposizione i relativi moduli.
+zione i relativi moduli.
 Art. 7
 
 Diritto previgente: abrogazione
