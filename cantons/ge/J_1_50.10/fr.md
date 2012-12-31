@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.10"
 title: "Contrat-type de travail de la floriculture"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/173698/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/173701/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31266"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 13 décembre 2011 (a)
 (Entrée en vigueur : 1 er janvier 2012)
 
-Etat au 1 er janvier 2012
+Etat au 1 er janvier 2014
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360 du Code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -47,7 +47,7 @@ de l’employeur restent valables, même si le travailleur ne peut fournir sa pr
 
 Chapitre III Obligations du travailleur
 Art. 5 Durée du travail
-1 La durée hebdomadaire du travail est, en moyenne annuelle, de 45 heures, mais au maximum de 49 heures par semaine.
+1 La durée hebdomadaire du travail est, en moyenne annuelle, de 45 heures, mais au maximum de 48 heures par semaine. (1)
 2 Dans la mesure du possible, le travail prend fin à 18 h et le samedi à 12 h.
 3 Le service de garde et de récolte de fleurs du matin, qui n’empiète pas sur l’après-midi, est autorisé le dimanche et les jours fériés; il est accompli sans supplément de salaire; ces
 heures sont compensées par un congé payé de même durée la semaine précédente ou la semaine suivante.
@@ -101,8 +101,8 @@ jusqu’à concurrence d’un salaire mensuel entier. Celle-ci est payable au 30
 7 Le salaire en espèces est versé pendant les heures de travail, au plus tard le dernier jour du mois ou, si ce jour tombe un jour férié, le jour ouvrable précédent.
 8 Un décompte détaillé mentionnant les composantes du salaire (notamment salaire brut, prime d’ancienneté, heures supplémentaires), ainsi que les retenues (notamment AVS,
 assurances, impôt à la source) est remis chaque mois au travailleur.
-Art. 10 Logement
 
+Art. 10 Logement
 1 Le travailleur logé par l’employeur a droit à une chambre particulière pouvant être fermée à clé, bien éclairée par la lumière naturelle (et par l’artificielle), bien chauffée et disposant
 des meubles nécessaires (lit, table, chaise, armoire à vêtements fermant à clé).
 2 Il dispose d’installations de toilettes et de bains convenables.
@@ -118,8 +118,7 @@ mois. Cette assurance couvre 80% de la perte de gain pendant 720 jours dans une 
 Art. 13 Accidents (art. 324b CO)
 1 L’employeur assure son personnel contre les accidents professionnels et, si le travailleur est occupé au moins 8 heures par semaine, contre les accidents non professionnels.
 2 Les primes pour les accidents professionnels sont à la charge de l’employeur, les primes pour les accidents non professionnels à la charge de l’employé.
-Art. 14 Service militaire, service civil et protection civile
-(art. 324b CO)
+Art. 14 Service militaire, service civil et protection civile (art. 324b CO)
 En cas de service militaire, civil ou dans la protection civile en Suisse, l’employeur ne doit, à titre de salaire, que la différence entre les prestations d’assurance et les 4/5 du salaire,
 pendant 3 semaines au cours de la première année de service, 1 mois après 1 an de service, 2 mois après 2 ans de service, 3 mois après 5 ans de service et 4 mois après 10 ans de
 service.
@@ -193,10 +192,10 @@ Le contrat-type de travail réglant les conditions de travail des travailleurs d
 Art. 25 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
-NOTE
+Annexe
 Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p10.html
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
-Au 1 er janvier 2012, les montants sont les suivants :
+Au 1 er janvier 2013, les montants sont les suivants :
 Par jour
 – petit déjeuner
 
@@ -225,17 +224,23 @@ Intitulé
 Date
 d'adoption
 
+Entrée en
+vigueur
+
 J 1 50.10
 
 CTT de la floriculture
 
 13.12.2011
 
+01.01.2012
+
+18.12.2012
+
+01.01.2013
+
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 17/2g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification : néant
-
-Entrée en
-vigueur
-01.01.2012
+Modification :
+1. n.t. : 5/1
