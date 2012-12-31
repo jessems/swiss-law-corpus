@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.1.11"
 title: "Reglement über das freiburgische Bürgerrecht"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/20497/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20500/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4698"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 19 mai 2009
 
 sur le droit de cité fribourgeois (RDCF)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 45 de la loi du 15 novembre 1996 sur le droit de cité
 fribourgeois (LDCF) ;
@@ -23,11 +22,8 @@ forêts,
 
 Arrête :
 Art. 1
-
 Dépôt de la demande
-
 1 La personne requérant la naturalisation introduit sa demande auprès du
-
 Service de l’état civil et des naturalisations (ci-après : le Service) au moyen
 de la formule de demande d’autorisation fédérale de naturalisation,
 complétée des documents suivants :
@@ -48,7 +44,6 @@ extraits pour son conjoint ou sa conjointe ou pour son ou sa partenaire
 enregistré-e, même si cette personne-ci ne demande pas la
 naturalisation ; les personnes mineures sont dispensées de produire
 pareil document ;
-
 1
 
 Droit de cité fribourgeois – R
@@ -85,11 +80,8 @@ Confédération doivent être traduits par un bureau d’interprète.
 4 La demande de naturalisation mentionne la commune dont le droit de cité
 est demandé.
 Art. 2
-
 Rapport d’enquête
-
 1 Le rapport d’enquête établi par le Service ou par la Police cantonale porte
-
 sur les conditions générales et les conditions d’intégration telles qu’elles
 sont définies par les articles 6 et 6a de la loi du 15 novembre 1996 sur le
 droit de cité fribourgeois (LDCF).
@@ -147,24 +139,18 @@ résidence dans les cantons suivants :
 
 Droit de cité fribourgeois – R
 
-Art. 5
-
 114.1.11
 
+Art. 5
 Acquisition du droit de cité communal
-
-1
-
-Le droit de cité communal que la commune accorde à une personne
+1 Le droit de cité communal que la commune accorde à une personne
 étrangère ou confédérée est octroyé en principe à la requête du Service.
 2 La décision d’octroi du droit de cité communal à une personne déjà
 originaire d’une commune fribourgeoise est communiquée en copie au
 Service, qui procède aux mises à jour nécessaires dans le registre
 informatisé de l’état civil.
 Art. 6
-
 Contrôle des données personnelles
-
 Avant de soumettre un dossier à l’examen du Conseil d’Etat, le Service
 vérifie que les données personnelles de la personne candidate n’ont pas
 changé depuis le début de la procédure, notamment son état civil, son
@@ -189,7 +175,6 @@ Art. 8
 Réception officielle
 
 1 Les réceptions officielles sont organisées au moins deux fois par année.
-2
 
 Avant chaque réception officielle, le Conseil d’Etat désigne son
 représentant ou sa représentante, sur requête de la Direction des
@@ -199,23 +184,21 @@ déroulement. Elle veille aussi à ce qu’elles soient régulièrement organis�
 dans différents lieux du canton.
 4 Les nouveaux citoyens et citoyennes sont tenus de participer à la
 réception officielle.
+2
 
 4
 
 Droit de cité fribourgeois – R
 
-Art. 9
-
 114.1.11
 
+Art. 9
 Fiche de naturalisation et projet de décret
-
-1
-
-En communiquant le dossier de naturalisation au Conseil d’Etat, le
+1 En communiquant le dossier de naturalisation au Conseil d’Etat, le
 Service établit une fiche de naturalisation et un projet de décret à l’attention
 du Grand Conseil.
 2 La fiche de naturalisation comprend les indications suivantes :
+
 a) l’identité de la personne et ses filiations paternelle et maternelle ;
 b) la date et le lieu de naissance ;
 c) la nationalité ;
@@ -238,18 +221,13 @@ f) la profession ;
 g) le droit de cité communal ;
 h) les personnes comprises dans le dossier de naturalisation.
 Art. 10
-
 Acte de naturalisation et diplôme
-
 1 L’acte de naturalisation est établi par le Service et remis à la Chancellerie
-
 d’Etat pour signature, impression et distribution.
-Il comprend les indications personnelles contenues dans la fiche de
+2 Il comprend les indications personnelles contenues dans la fiche de
 naturalisation.
 3 Il est remis en main propre par la personne représentant le Conseil d’Etat
 à chaque personne ayant acquis la nationalité suisse et le droit de cité
-2
-
 5
 
 Droit de cité fribourgeois – R
@@ -263,7 +241,7 @@ exprimé le souhait d’en recevoir un exemplaire. Sur réquisition du Service,
 il est imprimé par la Chancellerie d’Etat qui se charge de son expédition.
 Art. 11
 Communications
-Les décisions de naturalisation, de réintégration ou de libération
+1 Les décisions de naturalisation, de réintégration ou de libération
 prononcées par l’autorité cantonale sont communiquées notamment :
 a) au Service de la protection de la population et des affaires militaires ;
 b) au Service de la population et des migrants ;
@@ -277,8 +255,6 @@ l’état civil.
 3 A réception d’une décision de naturalisation facilitée, de réintégration,
 d’annulation ou de retrait prononcée par l’autorité fédérale, le Service en
 prend acte et en communique la teneur aux autorités désignées à l’alinéa 1.
-1
-
 Art. 12
 
 Réintégration de personnes confédérées dans le droit de cité
@@ -292,11 +268,8 @@ individuel d’état civil ou certificat de famille) ;
 b) une photocopie de son passeport ou de sa carte d’identité ;
 c) une lettre exposant les motifs de la demande de réintégration.
 Art. 13
-
 Libération du droit de cité fribourgeois
-
 1 La personne requérant sa libération du droit de cité fribourgeois introduit
-
 en principe sa déclaration de renonciation au moyen de la formule
 officielle.
 
@@ -306,11 +279,11 @@ Droit de cité fribourgeois – R
 
 114.1.11
 
-2
-
 Un acte d’état civil attestant de la double origine fribourgeoise et
 confédérée est joint à la déclaration de renonciation, pour toutes les
 personnes comprises dans la requête.
+2
+
 Art. 14
 
 Libération du droit de cité communal
@@ -322,9 +295,7 @@ renonciation au moyen de la formule officielle.
 2 Est joint à la déclaration de renonciation un certificat de famille ou un
 certificat individuel d’état civil.
 Art. 15
-
 Abrogation
-
 Le règlement du 8 juillet 1997 d’exécution de la loi sur le droit de cité
 fribourgeois (RDCF) (RSF 114.1.11) est abrogé.
 Art. 16
