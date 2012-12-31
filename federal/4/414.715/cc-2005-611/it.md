@@ -4,21 +4,21 @@ sr: "414.715"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/611"
 title: "Ordinanza del DEFR del 2 settembre 2005 concernente l'ammissione agli studi delle scuole universitarie professionali"
 lang: "it"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20051005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20051005-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DFE
+Ordinanza del DEFR
 concernente l’ammissione agli studi
 delle scuole universitarie professionali
 
 414.715
 
-del 2 settembre 2005 (Stato 4 ottobre 2005)
+del 2 settembre 2005 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
-visto l’articolo 5 capoverso 3 della legge del 6 ottobre 19951 sulle scuole
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
+visto l’articolo 5 capoverso 3 della legge del 6 ottobre 19952 sulle scuole
 universitarie professionali (LSUP),
 ordina:
 Art. 1
@@ -58,6 +58,10 @@ scuola universitaria professionale.
 
 RU 2005 4665
 1
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
+2013.
+2
 RS 414.71
 
 1
@@ -77,11 +81,9 @@ sione affine all’indirizzo degli studi.
 zioni professionali, a determinare requisiti uniformi dell’esperienza lavorativa e li
 inseriscono nei programmi d’insegnamento. Detti requisiti si basano sugli obiettivi
 d’insegnamento delle formazioni professionali di base dei singoli campi specifici. Gli
-obiettivi d’insegnamento sono stabiliti nei regolamenti e nei programmi d’insegnamento come pure nelle ordinanze in materia di formazione dell’Ufficio federale della
-formazione professionale e della tecnologia (Ufficio federale)2.
-3 I programmi d’insegnamento devono essere trasmessi, per conoscenza, all’Ufficio
-
-federale.
+obiettivi d’insegnamento sono stabiliti nei regolamenti e nei programmi d’insegnamento come pure nelle ordinanze in materia di formazione della Segreteria di Stato
+per la formazione, la ricerca e l’innovazione (SEFRI)3.
+3 I programmi d’insegnamento devono essere trasmessi, per conoscenza, alla SEFRI.
 4 L’esperienza lavorativa può essere acquisita in un’azienda o in un altro centro di
 
 formazione adeguato.
@@ -97,7 +99,7 @@ Art. 7
 
 Abrogazione del diritto previgente
 
-L’ordinanza dell’11 settembre 19963 concernente l’ammissione agli studi delle scuole
+L’ordinanza dell’11 settembre 19964 concernente l’ammissione agli studi delle scuole
 universitarie professionali e il riconoscimento dei diplomi esteri è abrogata.
 Art. 8
 
@@ -105,13 +107,13 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 5 ottobre 2005.
 
-2
-
 3
 
+4
+
 2
 
-Non pubblicati nella RU. Possono essere richiesti all’Ufficio federale della formazione
-professionale e della tecnologia (UFFT), Effingerstrasse 27, 3003 Berna, oppure
-consultati all’indirizzo www.bbt.admin.ch.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
+2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [RU 1996 2609, 1998 1833 art. 2 lett. o]
