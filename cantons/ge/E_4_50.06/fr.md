@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 50.06"
 title: "Règlement sur l’exécution du travail d’intérêt général"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/172739/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/172741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31171"
 format: "pdf"
 ---
@@ -33,17 +33,17 @@ Art. 1 Champ d'application
 Le présent règlement est applicable aux personnes condamnées par l'autorité judiciaire à exécuter un travail d'intérêt général allant jusqu’à 720 heures. Cette durée peut être dépassée
 en cas de concours de travaux d'intérêt général.
 Art. 2 Compétences
-1 La section des peines alternatives du service des établissements de détention et des peines alternatives (ci-après : section du service) détermine la nature et la forme du travail
-d'intérêt général, en fixe les conditions et en arrête les charges.
-2 Le service d'application des peines et mesures (ci-après : service placeur) fixe à la personne condamnée le délai pour l'exécution du travail d'intérêt général et prononce
-l'avertissement en cas d'inexécution.
-3 Lorsqu'il y a concours entre des travaux d'intérêt général et des peines privatives de liberté, le service placeur détermine les priorités.
-Art. 3 Nature du travail
+1 La section des peines alternatives de l'office cantonal de la détention (ci‑après : la section des peines alternatives) est rattachée au service de probation et d'insertion. (2)
+2 La section des peines alternatives détermine la nature et la forme du travail d'intérêt général, en fixe les conditions et en arrête les charges. (2)
+3 Le service de l'application des peines et mesures (ci-après : service placeur) fixe à la personne condamnée le délai pour l'exécution du travail d'intérêt général et prononce
+l'avertissement en cas d'inexécution.(2)
+4 Lorsqu'il y a concours entre des travaux d'intérêt général et des peines privatives de liberté, le service placeur détermine les priorités. (2)
+Art. 3 (2) Nature du travail
 La personne condamnée exécute le travail d'intérêt général, pendant son temps libre, au profit de collectivités publiques, d'institutions sociales, d'œuvres d'utilité publique ou de
-personnes dans le besoin (ci‑après : organisme bénéficiaire), désignées par la section du service.
+personnes dans le besoin (ci-après : l’organisme bénéficiaire), désignées par la section des peines alternatives.
 Art. 4 Calcul et délais
-1 Le travail d'intérêt général est effectué sur une période qui est fixée de cas en cas par la section du service, dans le respect de l'échéance décidée par le service placeur, mais qui ne
-doit pas dépasser deux ans lorsqu'il est relatif à un délit et un an lorsqu'il est relatif à une contravention, sous réserve des situations de concours de travaux d'intérêt général.
+1 Le travail d'intérêt général est effectué sur une période qui est fixée de cas en cas par la section des peines alternatives, dans le respect de l'échéance décidée par le service placeur,
+mais qui ne doit pas dépasser 2 ans lorsqu'il est relatif à un délit et 1 an lorsqu'il est relatif à une contravention, sous réserve des situations de concours de travaux d'intérêt général.(2)
 2 En règle générale, au moins 8 heures de travail doivent être fournies par semaine.
 3 La durée des déplacements entre le domicile et le lieu de travail et le temps des repas ne sont, en principe, pas pris en considération.
 4 Une suspension provisoire du travail est admissible pour un motif grave.
@@ -53,19 +53,19 @@ Art. 5 Absence de rémunération
 
 Chapitre II Procédure
 Art. 6 Décision
-1 Le service placeur transmet les jugements de condamnation à un travail d'intérêt général à la section du service.
-2 La section du service convoque la personne condamnée. Elle fixe les dates d'exécution, le travail à accomplir, ainsi que d'autres éventuelles conditions et charges. Elle s'assure du
-respect du dispositif du jugement.
+1 Le service placeur transmet les jugements de condamnation à un travail d'intérêt général à la section des peines alternatives. (2)
+2 La section des peines alternatives convoque la personne condamnée. Elle fixe les dates d'exécution, le travail à accomplir, ainsi que d'autres éventuelles conditions et charges. Elle
+s'assure du respect du dispositif du jugement.(2)
 3 Elle donne connaissance à la personne condamnée du présent règlement.
-Art. 7 Contrat
-La section du service conclut avec la personne condamnée et l'organisme bénéficiaire un contrat qui précise les conditions et charges auxquelles la personne condamnée est soumise
-et qui indique le responsable de l'organisation et de la surveillance du travail au sein de l'organisme bénéficiaire.
+Art. 7 (2) Contrat
+La section des peines alternatives conclut avec la personne condamnée et l'organisme bénéficiaire un contrat qui précise les conditions et charges auxquelles la personne condamnée
+est soumise et qui indique le responsable de l'organisation et de la surveillance du travail au sein de l'organisme bénéficiaire.
 Art. 8 Déclaration
 Avant de commencer le travail d'intérêt général, la personne condamnée signe une attestation par laquelle elle déclare :
 a) ne pas être atteinte, à sa connaissance, d'une affection dangereuse pour autrui;
 b) être apte à la tâche à laquelle elle a été affectée.
-Art. 9 Modification de la décision
-En cours d'exécution, la décision de la section du service peut être modifiée pour un motif grave.
+Art. 9 (2) Modification de la décision
+En cours d'exécution, la décision de la section des peines alternatives peut être modifiée pour un motif grave.
 
 Chapitre III Travail, responsabilité civile et assurance-accidents
 Art. 10 Durée du travail
@@ -79,31 +79,31 @@ Art. 12 Assurance-accidents
 La personne condamnée qui exécute une peine sous forme de travail d'intérêt général est assurée contre les risques d'accidents, à titre supplétif, par l'Etat.
 
 Chapitre IV Contrôle, suspension, interruption et fin du travail
-Art. 13 Information
-Le responsable de l'organisme bénéficiaire informe sans délai la section du service de toute violation du contrat et de tout incident causé ou subi par la personne condamnée à
-l'occasion de l'exécution de sa tâche.
-Art. 14 Contrôle
-La section du service contrôle l'exécution du travail d'intérêt général, le cas échéant, en se rendant sur le lieu de travail de la personne condamnée.
+Art. 13(2) Information
+Le responsable de l'organisme bénéficiaire informe sans délai la section des peines alternatives de toute violation du contrat et de tout incident causé ou subi par la personne
+condamnée à l'occasion de l'exécution de sa tâche.
+Art. 14(2) Contrôle
+La section des peines alternatives contrôle l'exécution du travail d'intérêt général, le cas échéant, en se rendant sur le lieu de travail de la personne condamnée.
 Art. 15 Avertissement, suspension, interruption
-1 Si les informations transmises par le responsable de l'organisme bénéficiaire en application de l'article 13 du présent règlement le justifient, la section du service avise le service
-placeur qui, après avoir entendu la personne condamnée, peut prononcer un avertissement formel.
+1 Si les informations transmises par le responsable de l'organisme bénéficiaire en application de l'article 13 le justifient, la section des peines alternatives avise le service placeur qui,
+après avoir entendu la personne condamnée, peut prononcer un avertissement formel. (2)
 2 Si la personne condamnée ne respecte pas les conditions et charges fixées, ou fait preuve de mauvaise volonté dans l'accomplissement de sa tâche, et que le maintien de l'activité
-n'est plus justifié, le responsable de l'organisme bénéficiaire suspend l'exécution du travail et informe la section du service qui avise le service placeur.
-3 Dans ce cas, le service placeur, après avoir entendu la personne condamnée, peut :
-a) ordonner la reprise du travail; la date est fixée par la section du service;
-b) prononcer un avertissement formel et ordonner la reprise du travail; la date est fixée par la section du service;
+n'est plus justifié, le responsable de l'organisme bénéficiaire suspend l'exécution du travail et informe la section des peines alternatives qui avise le service placeur.(2)
 
+3 Dans ce cas, le service placeur, après avoir entendu la personne condamnée, peut :
+a) ordonner la reprise du travail; la date est fixée par la section des peines alternatives; (2)
+b) prononcer un avertissement formel et ordonner la reprise du travail; la date est fixée par la section des peines alternatives; (2)
 c) interrompre l'exécution du travail d'intérêt général, si la procédure décrite à la lettre b ne peut raisonnablement être exigée.
 4 En cas d'interruption, le service placeur transmet au Ministère public les informations nécessaires pour requérir une décision du Tribunal d'application des peines et des mesures. (1)
 5 La suspension et l'interruption du travail peuvent également être ordonnées pour des raisons non directement imputables à la personne condamnée.
-Art. 16 Fin du travail
-Si la personne condamnée a accompli correctement sa tâche, l'organisme bénéficiaire délivre à la section du service une attestation indiquant que le travail a été effectué à sa
-satisfaction. La section du service informe le service placeur.
+Art. 16(2) Fin du travail
+Si la personne condamnée a accompli correctement sa tâche, l'organisme bénéficiaire délivre à la section des peines alternatives une attestation indiquant que le travail a été effectué à
+sa satisfaction. La section des peines alternatives informe le service placeur.
 
 Chapitre V Voies de droit
 Art. 17(1) Recours
-1 Les décisions de la section du service et du service placeur sont susceptibles de recours, dans le délai de 30 jours à partir de leur notification, auprès de la chambre pénale d’appel et
-de révision de la Cour de justice.
+1 Les décisions de la section des peines alternatives et du service placeur sont susceptibles de recours, dans le délai de 30 jours à partir de leur notification, auprès de la chambre
+pénale d’appel et de révision de la Cour de justice.(2)
 2 Les articles 379 à 397 du code de procédure pénale suisse, du 5 octobre 2007, sont applicables.
 
 Chapitre VI Dispositions finales et transitoires
@@ -131,8 +131,12 @@ Entrée en vigueur
 31.07.2007
 
 06.04.2011
+19.12.2012
 
 14.04.2011
+01.01.2013
 
 Modifications :
 1. n.t. : 5°cons., 15/4, 17; a. : 6°cons.
+2. n. : (d. : 2/2-3 >> 2/3-4) 2/2;
+n.t. : 2/1, 3, 4/1, 6/1, 6/2, 7, 9, 13, 14, 15/1, 15/2, 15/3a, 15/3b, 16, 17/1
