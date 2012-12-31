@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/99482/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/99486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -171,11 +171,13 @@ Niedermuhlern
 
 5.
 
-Belpberg
+... [Aufgehoben am 7. 11.
 
 36.
 
 Noflen
+
+2012]
 
 6.
 
@@ -320,7 +322,8 @@ Kirchenthurnen
 
 53.
 
-Trimstein
+... [Aufgehoben am 7. 11.
+2012]
 
 24.
 
@@ -388,7 +391,6 @@ Mühledorf (BE)
 Zäziwil
 
 Anhang 2 [Eingefügt am 16. 9. 2009]
-
 zu Artikel 3 Buchstabe cEichamt BE+3
 1.
 
@@ -721,3 +723,5 @@ BAG 09–106, in Kraft am 1. 1. 2010
 BAG 10–108, in Kraft am 1. 1. 2011
 1.12.2010 V
 über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
+7.11.2012 V
+über die Regionalkonferenzen, BAG 12–104 (II.), in Kraft am 1. 1. 2013
