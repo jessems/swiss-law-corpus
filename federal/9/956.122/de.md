@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/749"
 title: "Verordnung vom 15. Oktober 2008 über die Erhebung von Gebühren und Abgaben durch die Eidgenössische Finanzmarktaufsicht (FINMA-Gebühren- und Abgabenverordnung, FINMA-GebV)"
 short: "FINMA-GebV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/749/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-749-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Erhebung von Gebühren und Abgaben durch
 die Eidgenössische Finanzmarktaufsicht
 (FINMA-Gebühren- und Abgabenverordnung, FINMA-GebV)
-vom 15. Oktober 2008 (Stand am 1. Januar 2011)
+vom 15. Oktober 2008 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 und 55 des Finanzmarktaufsichtsgesetzes
@@ -164,13 +164,17 @@ Art. 6
 Allgemeine Gebührenverordnung
 
 Soweit die vorliegende Verordnung keine besondere Regelung enthält, gelten die
-Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20046.
+Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 20046
+(AllgGebV).
 Art. 7
 
 Auslagen
 
-Als Auslagen gelten auch die Kosten für gesetzlich vorgeschriebene oder von der
+1 Als Auslagen gelten auch die Kosten für gesetzlich vorgeschriebene oder von der
+
 FINMA angeordnete Veröffentlichungen.
+2 Für Reproduktionen gelten die Ansätze im Anhang.7
+
 Art. 8
 
 Gebührenansätze
@@ -204,12 +208,15 @@ Rechnungsstellung und Gebührenverfügung bei Aufsichtsverfahren
 
 Endet ein Aufsichtsverfahren ohne Verfügung, so richten sich Rechnungsstellung
 und Gebührenverfügung nach den Regeln für Dienstleistungen gemäss Artikel 11
-der Allgemeinen Gebührenverordnung vom 8. September 20047.
+AllgGebV 8.
 
 6
 7
+8
 
 SR 172.041.1
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
 SR 172.041.1
 
 3
@@ -228,7 +235,7 @@ Grundsatz, Umfang und Bemessungsgrundlage
 2 Die Aufsichtsabgabe wird pro Aufsichtsbereich erhoben.
 3 Sie bemisst sich gestützt auf die Gesamtkosten der FINMA für das dem Abgabe-
 
-jahr vorangegangene Jahr und auf die zu äufnenden Reserven.8
+jahr vorangegangene Jahr und auf die zu äufnenden Reserven.9
 Art. 12
 
 Grund- und Zusatzabgabe
@@ -236,11 +243,11 @@ Grund- und Zusatzabgabe
 1 Die Aufsichtsabgabe setzt sich in allen Aufsichtsbereichen aus einer fixen Grund-
 
 abgabe und einer variablen Zusatzabgabe zusammen, mit Ausnahme desjenigen der
-ungebundenen Versicherungsvermittlerinnen und -vermittler.9
+ungebundenen Versicherungsvermittlerinnen und -vermittler.10
 2 Die Zusatzabgabe deckt die Kosten, soweit diese nicht aus dem Ertrag der Grund-
 
 abgabe gedeckt sind.
-3 …10
+3 …11
 
 Art. 13
 
@@ -252,7 +259,7 @@ der Anerkennung und endet mit deren Entzug oder mit der Entlassung aus der Aufsi
 2 Beginnt oder endet die Abgabepflicht nicht mit dem Rechnungsjahr, so ist die
 
 Abgabe pro rata temporis geschuldet.
-Art. 1411
+Art. 1412
 
 Erhebung der Abgabe
 
@@ -267,10 +274,10 @@ Rechnung.
 der entsprechende Betrag pro Aufsichtsbereich auf das nächste Rechnungsjahr über
 tragen.
 
-8
 9
 10
 11
+12
 
 4
 
@@ -297,15 +304,19 @@ Rechnungsstellung, Fälligkeit, Stundung und Verjährung
 nen sie eine beschwerdefähige Verfügung verlangen.
 3 Fälligkeit, Stundung und Verjährung richten sich nach den Bestimmungen der
 
-Allgemeinen Gebührenverordnung vom 8. September 200412.
+AllgGebV13.
 
-2. Abschnitt:13
+2. Abschnitt:14
 Grossbanken, übrige Banken und Effektenhändler sowie Börsen
 Art. 16
 
 Grundabgabe
 
 1 Die Grundabgabe beträgt pro Jahr:
+
+13
+14
+15
 
 a.
 
@@ -331,32 +342,31 @@ im Bereich der Börsen:
 3. 25 000 Franken je Börse mit einer Bilanzsumme von weniger als
 25 Millionen Franken,
 4. 10 000 Franken je börsenähnliche Einrichtung,
-5. 100 000 Franken je Betreiber von Zahlungs- und Effektenabwicklungssystemen.
-
-2 Die Pfandbriefzentralen und die Betreiber von Zahlungs- und Effektenabwick-
-
-lungssystemen entrichten einzig die Grundabgabe.
-
-12
-13
+5.15 300 000 Franken je Betreiber von Zahlungs- und Effektenabwicklungssystemen mit einer Bilanzsumme von mindestens 50 Millionen Franken,
 
 SR 172.041.1
 Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5597).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
 
 5
 
 956.122
-Art. 17
 
 Finanzmarktaufsicht
 
+6.16 100 000 Franken je Betreiber von Zahlungs- und Effektenabwicklungssystemen mit einer Bilanzsumme von weniger als 50 Millionen Franken.
+2 Die Pfandbriefzentralen und die Betreiber von Zahlungs- und Effektenabwick-
+
+lungssystemen entrichten einzig die Grundabgabe.
+Art. 17
+
 Zusatzabgabe
 
-1 Der
+1 Der Betrag, der über die Zusatzabgabe gedeckt werden muss, wird wie folgt ge-
 
-Betrag, der über die Zusatzabgabe gedeckt werden muss, wird wie folgt
-gedeckt:
+deckt:
 a.
 
 in den beiden Bereichen der Grossbanken und der mit ihnen als Finanzgruppe verbundenen Gesellschaften sowie der übrigen Banken und Effektenhändler: je zur Hälfte über die Zusatzabgabe nach Bilanzsumme und über
@@ -371,7 +381,7 @@ im Börsenbereich: zu neun Zehnteln über die Zusatzabgabe nach Bilanzsumme und 
 nach Bilanzsumme und diejenige nach Effektenumsatz, Banken ohne Effektenhändlerstatus nur die Zusatzabgabe nach Bilanzsumme entrichten.
 Art. 18
 
-Zusatzabgabe nach Bilanzsumme
+Berechnung der Zusatzabgabe
 
 1 Für die Berechnung der Zusatzabgabe nach Bilanzsumme ist die Bilanzsumme des
 
@@ -380,10 +390,10 @@ Abgabejahr vorangehenden Jahres ausweist.
 2 Für die Berechnung der Zusatzabgabe nach Effektenumsatz sind die Abschlüsse
 
 des dem Abgabejahr vorangehenden Jahres massgebend, die den Börsen nach der
-Börsenverordnung-FINMA vom 25. Oktober 200814 gemeldet werden müssen.
+Börsenverordnung-FINMA vom 25. Oktober 200817 gemeldet werden müssen.
 Art. 19
 
-Zusatzabgabe nach Effektenumsatz
+Ausländische Abgabepflichtige
 
 Ausländische Banken, Effektenhändler, Börsen, börsenähnliche Einrichtungen und
 Betreiber von Zahlungs- und Effektenabwicklungssystemen müssen Grundabgabe
@@ -397,45 +407,78 @@ Grundabgabe
 
 1 Die Grundabgabe beträgt pro Jahr:
 
-14
+16
+17
 
 6
 
-a.
-
-5000 Franken für Fondsleitungen;
-
-b.
-
-3000 Franken für selbstverwaltete Investmentgesellschaften mit variablem
-Kapital (SICAV), für Kommanditgesellschaften für kollektive Kapitalanlagen und für Investmentgesellschaften mit festem Kapital (SICAF);
-
-c.
-
-3000 Franken für Vertreterinnen und Vertreter ausländischer kollektiver
-Kapitalanlagen, sofern diese weder eine Bank, ein Effektenhändler, eine
-Versicherung, eine Fondsleitung noch ein Vermögensverwalter sind;
-
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
 SR 954.193
 
 FINMA-Gebühren- und Abgabenverordnung
 
 956.122
 
-d.15 1500 Franken für schweizerische und für ausländische kollektive Kapitalanlagen ohne Teilvermögen;
-e.16 1500 Franken für das erste Teilvermögen einer schweizerischen oder einer
-ausländischen kollektiven Kapitalanlage mit verschiedenen Teilvermögen
-(Umbrella-Fonds); 700 Franken für jedes weitere Teilvermögen, insgesamt
-jedoch höchstens 20 000 Franken;
+a.
+
+für Fondsleitungen:
+1. 20 000 Franken je Fondsleitung mit einem Bruttoertrag von mindestens
+50 Millionen Franken,
+2. 10 000 Franken je Fondsleitung mit einem Bruttoertrag zwischen
+5 Millionen und 50 Millionen Franken,
+3. 5000 Franken je Fondsleitung mit einem Bruttoertrag von weniger als
+5 Millionen Franken;
+
+b.
+
+für selbstverwaltete Investmentgesellschaften mit variablem Kapital
+(SICAV):
+1. 20 000 Franken je selbstverwaltete SICAV mit einem Bruttoertrag von
+mindestens 50 Millionen Franken,
+2. 10 000 Franken je selbstverwaltete SICAV mit einem Bruttoertrag zwischen 5 Millionen und 50 Millionen Franken,
+3. 5000 Franken je selbstverwaltete SICAV mit einem Bruttoertrag von
+weniger als 5 Millionen Franken;
+
+c.
+
+5000 Franken für fremdverwaltete SICAV, für Kommanditgesellschaften für
+kollektive Kapitalanlagen und für Investmentgesellschaften mit festem Kapital (SICAF);
+
+d.
+
+5000 Franken für Vertreter ausländischer kollektiver Kapitalanlagen;
+
+e.
+
+1500 Franken für schweizerische und für ausländische kollektive Kapitalanlagen ohne Teilvermögen;
+
 f.
 
-3000 Franken für Vermögensverwalterinnen und Vermögensverwalter
-schweizerischer kollektiver Kapitalanlagen und ausländischer kollektiver
-Kapitalanlagen, die der Aufsicht der FINMA unterstehen.
+1500 Franken für das erste Teilvermögen einer schweizerischen oder einer
+ausländischen kollektiven Kapitalanlage mit verschiedenen Teilvermögen
+(Umbrella-Fonds); 700 Franken für jedes weitere Teilvermögen;
+
+g.
+
+für Vermögensverwalter schweizerischer kollektiver Kapitalanlagen und
+ausländischer kollektiver Kapitalanlagen, die der Aufsicht der FINMA unterstehen:
+1. 20 000 Franken je Vermögensverwalter mit Bruttoertrag von mindestens 50 Millionen Franken,
+2. 10 000 Franken je Vermögensverwalter mit Bruttoertrag zwischen
+5 Millionen und 50 Millionen Franken,
+3. 5000 Franken je Vermögensverwalter mit Bruttoertrag von weniger als
+5 Millionen Franken;
+
+h.
+
+5000 Franken für Depotbanken schweizerischer kollektiver Kapitalanlagen.18
 
 2 Die Grundabgabe betreffend schweizerische kollektive Kapitalanlagen wird ent-
 
 richtet von:
+
+18
+
 a.
 
 der Fondsleitung für die von ihr verwalteten Anlagefonds;
@@ -443,6 +486,15 @@ der Fondsleitung für die von ihr verwalteten Anlagefonds;
 b.
 
 der SICAV;
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
+
+7
+
+956.122
+
+Finanzmarktaufsicht
 
 c.
 
@@ -455,15 +507,27 @@ der SICAF.
 3 Die
 
 Grundabgabe betreffend ausländische kollektive Kapitalanlagen wird von
-deren Vertreterinnen und Vertreter entrichtet (Art. 123 Abs. 1 des Kollektivanlagengesetzes vom 23. Juni 200617, KAG). Werden für eine ausländische kollektive
+deren Vertreterinnen und Vertreter entrichtet (Art. 123 Abs. 1 des Kollektivanlagengesetzes vom 23. Juni 200619, KAG). Werden für eine ausländische kollektive
 Kapitalanlage mehrere Vertreterinnen und Vertreter bestimmt, so haften sie solidarisch.
+
+4 Der Bruttoertrag setzt sich aus sämtlichen Vergütungen wie Honorar- und Kom-
+
+missionseinnahmen zusammen.20
 Art. 21
 
 Zusatzabgabe
 
-1 Die Zusatzabgabe ist je zur Hälfte durch die schweizerischen kollektiven Kapital-
+1 Die Zusatzabgabe wird je zur Hälfte geleistet von:
 
-anlagen sowie durch die Fondsleitungen und Vermögensverwalterinnen und Vermögensverwalter kollektiver Kapitalanlagen zu tragen.
+a.
+
+den schweizerischen kollektiven Kapitalanlagen;
+
+b.
+
+den Fondsleitungen, den Vermögensverwaltern kollektiver Kapitalanlagen,
+den selbstverwalteten SICAV und den Depotbanken schweizerischer kollektiver Kapitalanlagen.21
+
 2 Die
 
 Zusatzabgabe für schweizerische kollektive Kapitalanlagen wird entrichtet
@@ -485,50 +549,52 @@ d.
 
 der SICAF.
 
-Art. 22
+Art. 2222
 
 Zusatzabgabe für schweizerische kollektive Kapitalanlagen
 
-2 Für die Berechnung der Zusatzabgabe für schweizerische kollektive Kapitalanla-
+1 Für die Berechnung der Zusatzabgabe für schweizerische kollektive Kapitalanla-
 
 gen ist das verwaltete Vermögen (Nettovermögen) mit Stand am 31. Dezember des
-15
-16
-17
+dem Abgabejahr vorangehenden Jahres massgebend, wie es der SNB gemeldet
+werden musste.
+2 Die Zusatzabgabe beträgt höchstens 50 000 Franken. Diese Obergrenze gilt bei
 
-Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
-(AS 2009 1559).
-Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
-(AS 2009 1559).
+Umbrella-Fonds pro Teilvermögen.
+
+19
+20
+21
+22
+
+8
+
 SR 951.31
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
 
-7
+FINMA-Gebühren- und Abgabenverordnung
+
+Art. 2323
 
 956.122
 
-Finanzmarktaufsicht
+Zusatzabgabe für Fondsleitungen, Vermögensverwalter kollektiver
+Kapitalanlagen, selbstverwaltete SICAV und Depotbanken
 
-dem Abgabejahr vorangehenden Jahres massgebend, wie es der SNB gemeldet
-werden musste.
-2 Für Effektenfonds und übrige Fonds für traditionelle Anlagen beträgt die Zusatz-
+1 Fondsleitungen, Vermögensverwalter kollektiver Kapitalanlagen und selbstverwal-
 
-abgabe höchstens 20 000 Franken, für übrige Fonds für alternative Anlagen, Immobilienfonds, Kommanditgesellschaften für kollektive Kapitalanlagen und SICAF
-höchstens 30 000 Franken. Diese Limite gilt bei Umbrella-Fonds pro Teilvermögen.
-3 Der Satz für übrige Fonds für alternative Anlagen, Immobilienfonds, Kommandit-
-
-aktiengesellschaften für kollektive Kapitalanlagen und SICAF beträgt das Eineinhalbfache des Satzes für Effektenfonds und übrige Fonds für traditionelle Anlagen.
-Art. 23
-
-Zusatzabgabe für Fondsleitungen und Vermögensverwalterinnen und
-Vermögensverwalter kollektiver Kapitalanlagen
-
-1 Fondsleitungen und Vermögensverwalterinnen und Vermögensverwalter kollek-
-
-tiver Kapitalanlagen entrichten die Zusatzabgabe nach dem Bruttoertrag und der
-Betriebsgrösse.
+tete SICAV entrichten die Zusatzabgabe nach dem Bruttoertrag und der Betriebsgrösse.
 2 Für die Berechnung der Zusatzabgabe sind je zur Hälfte der Bruttoertrag (sämt-
 
 liche Vergütungen wie Honorar- und Kommissionseinnahmen) und die Betriebsgrösse (Fixkosten) gemäss dem genehmigten Rechnungsabschluss des dem Abgabejahr vorangehenden Jahres massgebend.
+3 Depotbanken
+
+schweizerischer kollektiver Kapitalanlagen entrichten die Zusatzabgabe nach dem Bruttoertrag. Dieser entspricht der Depotbankkommission.
 
 4. Abschnitt: Versicherungsunternehmen
 Art. 24
@@ -544,7 +610,7 @@ a.
 b.
 
 1500 Franken je Krankenkasse, die nach dem Versicherungsaufsichtsgesetz
-vom 17. Dezember 200418 (VAG) der FINMA unterstellt ist;
+vom 17. Dezember 200424 (VAG) der FINMA unterstellt ist;
 
 c.
 
@@ -562,44 +628,53 @@ zum Prämienvolumen der einzelnen Beaufsichtigten fest, bis zu welcher Prämiens
 
 Grundabgabe von Versicherungsgruppen und Versicherungskonglomeraten
 wird vom Unternehmen, welches als Ansprechpartner nach Artikel 191 Absatz 3 der
-Aufsichtsverordnung vom 9. November 200519 (AVO) bezeichnet ist, entrichtet.
-
-18
-19
-
-8
-
-SR 961.01
-SR 961.011
-
-FINMA-Gebühren- und Abgabenverordnung
+Aufsichtsverordnung vom 9. November 200525 (AVO) bezeichnet ist, entrichtet.
 
 Art. 25
-
-956.122
 
 Zusatzabgabe
 
 1 Der Betrag, der über die Zusatzabgabe gedeckt werden muss, wird zu vier Fünfteln
 
-von den Versicherungsunternehmen und Krankenkassen, die nach dem VAG20 der
-Aufsicht der FINMA unterstellt sind, und zu einem Fünftel von den Versicherungsgruppen und Versicherungskonglomeraten gedeckt.21
+von den Versicherungsunternehmen und Krankenkassen, die nach dem VAG26 der
+
+23
+24
+25
+26
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
+SR 961.01
+SR 961.011
+SR 961.01
+
+9
+
+956.122
+
+Finanzmarktaufsicht
+
+Aufsicht der FINMA unterstellt sind, und zu einem Fünftel von den Versicherungsgruppen und Versicherungskonglomeraten gedeckt.27
 1bis Versicherungsunternehmen und Krankenkassen bezahlen eine Zusatzabgabe,
-wenn ihre Prämieneinnahmen die von der FINMA nach Artikel 24 Absatz 2 festgelegte Summe übersteigt.22
+wenn ihre Prämieneinnahmen die von der FINMA nach Artikel 24 Absatz 2 festgelegte Summe übersteigt.28
 2 Die von einem Versicherungsunternehmen oder einer Krankenkasse zu tragende
 
 Zusatzabgabe berechnet sich nach seinem oder ihrem Anteil an den gesamten Prämieneinnahmen. Berechnungsgrundlage ist die genehmigte Jahresrechnung des dem
 Abgabejahr vorangehenden Jahres.
 3 Der massgebliche Betrag der Prämieneinnahmen entspricht:
 
-a.
-
-für Versicherungsunternehmen, welche das direkte Versicherungsgeschäft
-betreiben: den Prämieneinnahmen aus dem direkten Versicherungsgeschäft
-in der Schweiz, abzüglich des zedierten Geschäfts;
-
-b.23 für Versicherungsunternehmen, welche ausschliesslich das Rückversicherungsgeschäft betreiben: einem Fünftel der Prämieneinnahmen aus dem
-Rückversicherungsgeschäft, abzüglich des retrozedierten Geschäfts;
+a.29 für Versicherungsunternehmen, die das direkte Versicherungsgeschäft
+betreiben:
+1. den Prämieneinnahmen aus dem direkten Versicherungsgeschäft in der
+Schweiz, abzüglich des zedierten Geschäfts,
+2. den Prämieneinnahmen aus dem direkten Versicherungsgeschäft, das
+das Unternehmen von der Schweiz aus selbst im Ausland tätigt (freier
+Dienstleistungsverkehr), abzüglich des zedierten Geschäfts, und
+3. den Prämieneinnahmen aus dem direkten Versicherungsgeschäft im
+Ausland durch Vermittlung einer Niederlassung im Ausland, abzüglich
+des zedierten Geschäfts;
+b.30 für schweizerische Versicherungsunternehmen, die das Rückversicherungsgeschäft betreiben: einem Fünftel der Prämieneinnahmen aus dem Rückversicherungsgeschäft, abzüglich des retrozedierten Geschäfts;
 c.
 
 für Krankenkassen: der Hälfte der Prämieneinnahmen aus den der Versicherungsaufsicht unterstellten Versicherungszweigen.
@@ -613,37 +688,38 @@ Jahres.
 
 5 Abgabepflichtig ist das Unternehmen, welches nach Artikel 191 Absatz 3 der
 
-AVO24 als Ansprechpartner bezeichnet ist.
+AVO31 als Ansprechpartner bezeichnet ist.
+
+27
+28
+29
+30
+31
+
+10
+
+Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
+(AS 2009 1559).
+Eingefügt durch Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
+(AS 2009 1559).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
+SR 961.011
+
+FINMA-Gebühren- und Abgabenverordnung
+
 Art. 26
+
+956.122
 
 Kosten der gebundenen Versicherungsvermittlerinnen und
 -vermittler
 
 Die Kosten für die gebundenen Versicherungsvermittlerinnen und -vermittler nach
-Artikel 43 Absatz 2 VAG25 werden von den Versicherungsunternehmen und den
+Artikel 43 Absatz 2 VAG32 werden von den Versicherungsunternehmen und den
 Krankenkassen getragen.
-20
-21
-22
-23
-24
-25
-
-SR 961.01
-Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
-(AS 2009 1559).
-Eingefügt durch Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
-(AS 2009 1559).
-Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
-(AS 2009 1559).
-SR 961.011
-SR 961.01
-
-9
-
-956.122
-
-Finanzmarktaufsicht
 
 5. Abschnitt:
 Ungebundene Versicherungsvermittlerinnen und
@@ -652,15 +728,15 @@ Art. 27
 1 Die
 
 ungebundenen Versicherungsvermittlerinnen und Versicherungsvermittler
-bezahlen pro Registereintrag eine Aufsichtsabgabe.26
+bezahlen pro Registereintrag eine Aufsichtsabgabe.33
 
 1bis Die Aufsichtsabgabe wird so bemessen, dass deren Summe die gesamten Kosten
 des Aufsichtsbereichs der ungebundenen Versicherungsvermittlerinnen und Versicherungsvermittler deckt. Sie wird gleichmässig auf die Anzahl Registereinträge
-verteilt.27
+verteilt.34
 2 Massgebend sind die Registereinträge am 31. Dezember des dem Abgabejahr vorangehenden Jahres.
 
 6. Abschnitt: Selbstregulierungsorganisationen
-Art. 2828
+Art. 2835
 
 Grundabgabe
 
@@ -675,21 +751,12 @@ Zusatzabgabe
 2 Die von einer Selbstregulierungsorganisation zu tragende Zusatzabgabe berechnet
 
 sich nach ihrem Anteil an der Summe der Bruttoerträge aller Selbstregulierungsorganisationen und nach ihrem Anteil an der Gesamtanzahl aller Finanzintermediäre, die einer Selbstregulierungsorganisation angeschlossen sind.
-Art. 30
+32
+33
+34
+35
 
-Anzahl angeschlossene Finanzintermediäre
-
-Für die Anzahl der einer Selbstregulierungsorganisation angeschlossenen Finanzintermediäre ist der Stand am 31. Dezember des dem Abgabejahr vorangehenden
-Jahres massgebend.
-Art. 31
-26
-27
-28
-
-10
-
-Bruttoertrag
-
+SR 961.01
 Fassung gemäss Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5597).
 Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
@@ -697,20 +764,31 @@ Eingefügt durch Ziff. I der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
 Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
 (AS 2009 1559).
 
-FINMA-Gebühren- und Abgabenverordnung
+11
 
 956.122
+Art. 30
+
+Finanzmarktaufsicht
+
+Anzahl angeschlossene Finanzintermediäre
+
+Für die Anzahl der einer Selbstregulierungsorganisation angeschlossenen Finanzintermediäre ist der Stand am 31. Dezember des dem Abgabejahr vorangehenden
+Jahres massgebend.
+Art. 31
+
+Bruttoertrag
 
 1 Der Bruttoertrag umfasst sämtlichen Erlös aus Lieferungen und Leistungen nach
 
-Artikel 663 Obligationenrecht29 abzüglich der Erträge aus:
+Artikel 663 Obligationenrecht36 abzüglich der Erträge aus:
 a.
 
 Schulungen, welche die Selbstregulierungsorganisationen anbieten;
 
 b.
 
-Revisionen nach dem Geldwäschereigesetz vom 10. Oktober 199730 (GwG);
+Revisionen nach dem Geldwäschereigesetz vom 10. Oktober 199737 (GwG);
 
 c.
 
@@ -744,36 +822,33 @@ Zusatzabgabe
 berechnet sich nach seinem Anteil an der Summe der Bruttoerträge aller direkt
 unterstellten Finanzintermediäre sowie an der Gesamtzahl der dauernden Geschäftsbeziehungen aller direkt unterstellten Finanzintermediäre.
 2bis Für die Anzahl der dauernden Geschäftsbeziehungen ist der Stand am
-31. Dezember des dem Abgabejahr vorangehenden Jahres massgebend.31
+31. Dezember des dem Abgabejahr vorangehenden Jahres massgebend.38
+
+36
+37
+38
+
+12
+
+SR 220
+SR 955.0
+Eingefügt durch Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
+(AS 2009 1559).
+
+FINMA-Gebühren- und Abgabenverordnung
+
+956.122
+
 3 Die Zusatzabgabe eines direkt unterstellten Finanzintermediärs beträgt höchstens
 
-15 000 Franken.
+20 000 Franken.39
 Art. 34
 
 Bruttoertrag
 
 1 Der Bruttoertrag umfasst sämtlichen Erlös aus Lieferungen und Leistungen nach
 
-Artikel 663 Obligationenrecht32, der mit nach dem GwG33 beaufsichtigten Tätigkeiten erzielt wird. Massgebend ist der Bruttoertrag ohne Abzug von Ertragsminderungen.
-29
-30
-31
-32
-33
-
-SR 220
-SR 955.0
-Eingefügt durch Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
-(AS 2009 1559).
-SR 220
-SR 955.0
-
-11
-
-956.122
-
-Finanzmarktaufsicht
-
+Artikel 663 Obligationenrecht40, der mit nach dem GwG41 beaufsichtigten Tätigkeiten erzielt wird. Massgebend ist der Bruttoertrag ohne Abzug von Ertragsminderungen.
 2 Für Handelsunternehmen ist der Bruttogewinn massgebend. Er umfasst den Ver-
 
 kaufserlös nach Abzug der Einstandspreise ohne Abzug anderer Ertragsminderungen.
@@ -783,7 +858,7 @@ ist das Ergebnis des Rechnungsabschlusses des dem Abgabejahr
 vorangehenden Jahres.
 
 8. Abschnitt: Prüfgesellschaften
-Art. 3534
+Art. 3542
 
 Grundabgabe
 
@@ -814,33 +889,38 @@ Zusatzabgabe
 
 Verhältnis zur Summe aller Prüfhonorare aller Prüfgesellschaften. Prüfhonorare von
 Prüfgesellschaften, deren Honorarumsatz 5 Millionen Franken nicht übersteigt,
-werden für die Berechnung der Summe aller Prüfhonorare nicht einbezogen.35
+werden für die Berechnung der Summe aller Prüfhonorare nicht einbezogen.43
+
+39
+40
+41
+42
+43
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
+SR 220
+SR 955.0
+Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
+(AS 2009 1559).
+Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
+(AS 2009 1559).
+
+13
+
+956.122
+
+Finanzmarktaufsicht
+
 2 Für die Berechnung der Zusatzabgabe sind die Prüfhonorare in den Aufsichts-
 
-bereichen nach Artikel 3 Absatz 1 Buchstaben a–c gemäss dem genehmigten Rechnungsabschluss des dem Abgabejahr vorangehenden Jahres massgebend.36
+bereichen nach Artikel 3 Absatz 1 Buchstaben a–c gemäss dem genehmigten Rechnungsabschluss des dem Abgabejahr vorangehenden Jahres massgebend.44
 3 Die Prüfgesellschaften melden der FINMA innerhalb von neun Monaten nach
 
 ihrem letzten genehmigten Rechnungsabschluss die erzielten Prüfhonorare.
 4 Prüfgesellschaften, deren Honorarumsatz 5 Millionen Franken nicht übersteigt,
 
 bezahlen keine Zusatzabgabe.
-
-34
-35
-36
-
-12
-
-Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
-(AS 2009 1559).
-Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
-(AS 2009 1559).
-Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
-(AS 2009 1559).
-
-FINMA-Gebühren- und Abgabenverordnung
-
-956.122
 
 4. Kapitel: Reserven
 Art. 37
@@ -856,15 +936,15 @@ Aufhebung und Änderung bisherigen Rechts
 
 a.
 
-die Verordnung vom 2. Dezember 199637 über die Erhebung von Abgaben
+die Verordnung vom 2. Dezember 199645 über die Erhebung von Abgaben
 und Gebühren durch die Eidgenössische Bankenkommission;
 
 b.
 
-die Verordnung vom 26. Oktober 200538 über die Aufsichtsabgabe und die
+die Verordnung vom 26. Oktober 200546 über die Aufsichtsabgabe und die
 Gebühren der Kontrollstelle für die Bekämpfung der Geldwäscherei.
 
-2 …39
+2 …47
 
 Art. 39
 
@@ -877,24 +957,27 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-37
-38
-39
+44
+45
+46
+47
 
+14
+
+Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. Jan. 2009
+(AS 2009 1559).
 [AS 1997 38, 2003 3701, 2006 4307 Anhang 7 Ziff. 3 5343 Art. 38 Abs. 1 Bst. a]
 [AS 2005 5047]
 Die Änderung kann unter AS 2008 5343 konsultiert werden.
 
-13
-
 956.122
 
-Finanzmarktaufsicht
+FINMA-Gebühren- und Abgabenverordnung
 
-Anhang40
-(Art. 8 Abs. 1)
+Anhang48
+(Art. 7 Abs. 2 und 8 Abs. 1)
 
-Rahmentarife
+Rahmentarife und Auslagen
 in Franken
 
 1
@@ -905,9 +988,9 @@ Banken und Börsenbereich
 
 Verfügung über die Erteilung einer Bewilligung als Bank,
 Effektenhändler, Börse oder börsenähnliche Einrichtung
-(Art. 2 und 3 des Bankengesetzes vom 8. Nov. 193441,
+(Art. 2 und 3 des Bankengesetzes vom 8. Nov. 193449,
 BankG; Art. 3 und 10 des Börsengesetzes vom 24. März
-199542, BEHG)
+199550, BEHG)
 
 5 000–50 000
 
@@ -921,84 +1004,69 @@ qualifizierte Beteiligung (Art. 3 Abs. 5 und 3ter BankG;
 1.3
 
 Verfügung über die Anerkennung einer Ratingagentur
-(Art. 52 Abs. 1 der Eigenmittelverordnung vom 26. Sept.
-200643, ERV)
+(Art. 6 Abs. 1 der Eigenmittelverordnung vom 1. Juni
+201251, ERV)
 
 5 000–30 000
 
 1.4
 
-Verfügung über den Entzug der Bewilligung als Bank,
-Effektenhändler, Börse oder börsenähnliche Einrichtung
-(Art. 37 FINMAG)
-
-10 000–30 000
-
 Verfügung über den Entzug der Anerkennung als
-Ratingagentur (Art. 52 Abs. 3 ERV)
+Ratingagentur (Art. 6 Abs. 3 ERV)
 
 2 000–20 000
 
-Verfügung über die Wahl und den Wechsel der Prüfgesellschaft bei einer Bank, einem Effektenhändler, einer
-Börse oder einer börsenähnlichen Einrichtung
+1.5
+
+Verfügung über die Wahl und den Wechsel der Prüfgesellschaft bei einer Bank, einem Effektenhändler,
+einer Börse oder einer börsenähnlichen Einrichtung
 (Art. 25 Abs. 2 FINMAG)
 
 3 000–30 000
 
-1.2
-
-1.5
 1.6
 
-1.7
-
-Verfügung über die Änderung von Statuten, Gesellschaftsverträgen oder Reglementen einer Bank, eines
+Verfügung über die Änderung von Statuten, Gesellschaftsverträgen oder Reglemente einer Bank, eines
 Effektenhändlers, einer Börse oder einer börsenähnlichen
-Einrichtung (Art. 3 Abs. 3 BankG; Art. 3 Abs. 5 und 4
-Abs. 2 BEHG)
-
-1.8
-
-Verfügung im Zusammenhang mit der Offenlegung von
-Beteiligungen nach den Artikeln 20 und 21 BEHG
-
-40
-41
-42
-43
-
-14
+Einrichtung (Art. 3 Abs. 3 BankG; Art. 3 Abs. 5 und
+4 Abs. 2 BEHG)
 
 500–10 000
 
+1.7
+
+Verfügung im Zusammenhang mit Gesuchen um Vorabentscheid, Ausnahme oder Erleichterung zur Offenlegung
+von Beteiligungen nach den Artikeln 20 und 21 BEHG
+
 3 000–30 000
 
-Bereinigt gemäss Ziff. II der V vom 17. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5597).
-SR 952.0
-SR 954.1
-SR 952.03
-
-FINMA-Gebühren- und Abgabenverordnung
-
-956.122
-
-in Franken
-
-1.9
-
-1.10
-
-Verfahren über die Zwangsunterstellung von natürlichen
-oder juristischen Personen (Art. 1 BankG und Art. 2, 3
-und 10 BEHG i. V. mit Art. 37 Abs. 3 FINMAG)
-
-10 000–30 000
+1.8
 
 Verfahren im Zusammenhang mit der freiwilligen
 Beendigung des Geschäftsbetriebs (Art. 37 FINMAG)
 
 2 000– 5 000
+
+1.2
+
+48
+49
+50
+51
+
+Fassung gemäss Ziff. II der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6915).
+SR 952.0
+SR 954.1
+SR 952.03
+
+15
+
+956.122
+
+Finanzmarktaufsicht
+
+in Franken
 
 2
 
@@ -1007,19 +1075,16 @@ Bereich der kollektiven Kapitalanlagen
 2.1
 
 Verfügung über die Erteilung einer Bewilligung als
-Fondsleitung, SICAV, Kommanditgesellschaft für kollektive Kapitalanlagen, SICAF, Vermögensverwalterin,
-Vermögensverwalter oder Depotbank (Art. 13 KAG44)
+Fondsleitung, SICAV, Kommanditgesellschaft für kollektive Kapitalanlagen, SICAF, Vermögensverwalter oder
+Depotbank (Art. 13 KAG52)
 
-3 000–30 000
+4 000–40 000
 
 2.2
 
 Verfügung über die Erteilung einer Bewilligung als
-Vertreterin oder Vertreter ausländischen kollektiver
-Kapitalanlagen, sofern diese oder dieser weder eine Bank,
-ein Effektenhändler, ein Versicherungsunternehmen, eine
-Fondsleitung, eine Vermögensverwalterin noch ein
-Vermögensverwalter ist (Art. 13 KAG)
+Vertreter ausländischer kollektiver Kapitalanlagen, sofern
+dieser weder eine Bank, ein Effektenhändler, ein Versicherungsunternehmen, eine Fondsleitung noch ein Vermögensverwalter ist (Art. 13 KAG)
 
 2 000–20 000
 
@@ -1027,10 +1092,9 @@ Vermögensverwalter ist (Art. 13 KAG)
 
 Verfügung über die Genehmigung der Änderung der
 Organisationsdokumente (Statuten, Organisationsreglement, Anlagereglement, Gesellschaftsvertrag) einer
-Fondsleitung, SICAV, Kommanditgesellschaft für kollektive Kapitalanlagen, SICAF, einer Vermögensverwalterin,
-eines Vermögensverwalters, einer Vertreterin oder eines
-Vertreters einer ausländischen kollektiven Kapitalanlage
-(Art. 15 Abs. 1 und 16 KAG)
+Fondsleitung, SICAV, Kommanditgesellschaft für kollektive Kapitalanlagen, SICAF, eines Vermögensverwalters
+oder eines Vertreters einer ausländischen kollektiven
+Kapitalanlage (Art. 15 Abs. 1 und 16 KAG)
 
 500–10 000
 
@@ -1042,45 +1106,32 @@ Kapitalanlagen (Anlagefonds, SICAV, SICAF, Kommanditgesellschaft für kollektive
 
 2 000–20 000
 
+2.5
+
 Verfügung über die Genehmigung der Änderung des
 Fondsvertrags oder der Statuten und des Anlagereglements oder Gesellschaftsvertrags offener oder geschlossener kollektiver Kapitalanlagen (Art. 16 und 27 KAG)
 
 1 000–10 000
 
-Verfügung über die Genehmigung zum öffentlichen Vertrieb einer ausländischen kollektiven Kapitalanlage pro
-kollektive Kapitalanlage ohne Teilvermögen oder pro
-Teilvermögen (Art. 15 Abs. 1 Bst. e i. V. mit 120 KAG)
-
-2 000–20 000
-
-2.5
-
 2.6
 
-44
+Verfügung über die Genehmigung zum Vertrieb einer
+ausländischen kollektiven Kapitalanlage an nicht qualifizierte Anlegerinnen und Anleger pro kollektive Kapitalanlage ohne Teilvermögen oder pro Teilvermögen
+(Art. 15 Abs. 1 Bst. e i.V. mit 120 KAG)
 
-SR 951.31
-
-15
-
-956.122
-
-Finanzmarktaufsicht
-
-in Franken
+2 000–20 000
 
 2.7
 
 Verfügung über die Feststellung der Gesetzeskonformität
 der Änderung der Dokumente einer ausländischen kollektiven Kapitalanlage (Art. 15 Abs. 1 Bst. e KAG)
 
-1 000–10 000
+500–10 000
 
 2.8
 
 Verfügung über die Bewilligung zur Aufnahme der
-Geschäftstätigkeit als Vertriebsträger (Art. 13 und 19
-KAG)
+Geschäftstätigkeit als Vertriebsträger (Art. 13 KAG)
 
 1 000–10 000
 
@@ -1091,29 +1142,25 @@ Schätzungsexperten für Immobilienfonds (Art. 64 KAG)
 
 1 000– 5 000
 
+52
+
+16
+
+SR 951.31
+
+FINMA-Gebühren- und Abgabenverordnung
+
+956.122
+
+in Franken
+
 2.10
-
-Verfügung über den Entzug einer Bewilligung als
-Bewilligungsträger oder einer Genehmigung nach dem
-KAG (Art. 37 FINMAG)
-
-2 000–20 000
-
-2.11
-
-Verfahren über die Zwangsunterstellung von natürlichen
-oder juristischen Personen (Art. 2 und 6 KAG i. V. mit
-Art. 37 Abs. 3 FINMAG)
-
-10 000–30 000
-
-2.12
 
 Verfügung über die Wahl und den Wechsel der Prüfgesellschaft (Art. 25 Abs. 2 FINMAG)
 
 3 000–30 000
 
-2.13
+2.11
 
 Verfahren im Zusammenhang mit der freiwilligen
 Beendigung des Geschäftsbetriebs (Art. 37 FINMAG)
@@ -1126,8 +1173,8 @@ Bereich der Versicherungsunternehmen
 
 3.1
 
-Verfügung über die Erteilung der Bewilligung zur Aufnahme der Versicherungstätigkeit (Art. 3 Abs. 1 und Art.
-4 VAG)
+Verfügung über die Erteilung der Bewilligung zur Aufnahme der Versicherungstätigkeit (Art. 3 Abs. 1 und
+Art. 4 VAG53)
 
 5 000–50 000
 
@@ -1141,39 +1188,28 @@ Betrieb eines zusätzlichen Versicherungszweiges
 
 3.3
 
-Verfügung über die Genehmigung von Tarifen und Allgemeinen Versicherungsbedingungen (Art. 4 Abs. 2 Bst. r
-VAG)
+Verfügung über die Genehmigung von Tarifen und
+Allgemeinen Versicherungsbedingungen (Art. 4 Abs. 2
+Bst. r VAG)
 
 1 000–12 000
 
-3.3a
-
-Verfügung über die Genehmigung von Abfindungswerten500– 5 000
-in der Lebensversicherung ausserhalb der beruflichen
-Vorsorge, pro Abfindungswert (Art. 91 Abs. 2 Versicherungsvertragsgesetz vom 2. April 190845,VVG und Art.
-127 AVO)
-
-3.3b
-
-Verfügung über die Genehmigung von Abfindungswerten1 000–12 000
-in der beruflichen Vorsorge (Art. 91 Abs. 2 VVG und
-Art. 127 AVO
-
-45
-
-16
-
-SR 221.229.1
-
-FINMA-Gebühren- und Abgabenverordnung
-
-956.122
-
-in Franken
-
 3.4
 
+Verfügung über die Genehmigung von Abfindungswerten
+in der Lebensversicherung ausserhalb der beruflichen
+Vorsorge, pro Abfindungswert (Art. 91 Abs. 2 Versicherungsvertragsgesetz vom 2. April 190854, VVG und
+Art. 127 AVO55)
+
+500– 5 000
+
 3.5
+
+Verfügung über die Genehmigung von Abfindungswerten
+in der beruflichen Vorsorge (Art. 91 Abs. 2 VVG und
+Art. 127 AVO)
+
+1 000–12 000
 
 3.6
 
@@ -1183,9 +1219,9 @@ Verfügung über Beteiligungen und Übertragungen sowie
 5 000–50 000
 
 Verfügungen über andere Geschäftsplanänderungen,
-Änderungen im Geschäftsbetrieb und Organisation (Art. 4
-Abs. 2, 11 Abs. 2 und 27 Abs. 2 VAG; Art. 11 Abs. 1, 13
-Abs. 2, 19 Abs. 2 und 99 Abs. 2 AVO46)
+Änderungen im Geschäftsbetrieb und Organisation
+(Art. 4 Abs. 2, 11 Abs. 2 und 27 Abs. 2 VAG; Art. 11
+Abs. 1, 13 Abs. 2, 19 Abs. 2 und 99 Abs. 2 AVO)
 
 500–12 500
 
@@ -1194,47 +1230,59 @@ Vermögen und Anlagevorschriften (Art. 70–95 AVO)
 
 500–12 500
 
-3.7
-
 Vorortkontrollen und Inspektionen auf Veranlassung
-durch Versicherungsunternehmen (Art. 47 Abs. 1 VAG)
+von Versicherungsunternehmen (Art. 47 Abs. 1 VAG)
 
 5 000–50 000
 
-3.8
+3.10
 
 Sichernde Massnahmen (Art. 51 ff. VAG)
 
 1 000–10 000
 
-3.9
+3.11
 
 Verfügungen in Zusammenhang mit freiwilliger
 Beendigung des Geschäftsbetriebs (Art. 60 VAG)
 
-3.10
+3.7
 
-Verfahren über die Zwangsunterstellung von natürlichen
-oder juristischen Personen (Versicherungsunternehmen,
-Gruppen, Konglomerate; Art. 2 VAG i. V. mit Art. 37
-Abs. 3 FINMAG)
+3.8
+3.9
 
-2 000–20 000
+53
+54
+55
 
-3.11
+500–10 000
+
+SR 961.01
+SR 221.229.1
+SR 961.011
+
+17
+
+956.122
+
+Finanzmarktaufsicht
+
+in Franken
+
+3.12
 
 Solvabilitäts- und andere Bescheinigungen (Art. 1 VAG)
 
 300– 1 000
 
-3.12
+3.13
 
 Prüfaufträge an Revisionsstellen und Dritte
 (Art. 29 Abs. 3 und 46 Abs. 2 VAG)
 
 500– 5 000
 
-3.13
+3.14
 
 Sonderprüfungen der Jahresberichte (Art. 25 VAG)
 
@@ -1247,18 +1295,24 @@ Bereich der Versicherungsvermittler
 Eintragung ins Vermittlerregister, je natürliche Person
 (Art. 43 Abs. 1 VAG)
 
-4.2
-4.3
+300– 3 000
 
 Eintragung ins Vermittlerregister, je juristische Person
 (Art. 43 Abs. 1 VAG)
+
+300– 3 000
+
 Einschreiten bei unzulässiger Vermittlertätigkeit (Art. 41
 und Art. 51 Abs. 2 Bst. g VAG; Abk. vom 19. Dez.
-199647 mit Liechtenstein betreffend die Direktversicherung sowie die Versicherungsvermittlung)
+199656 mit Liechtenstein betreffend die Direktversicherung sowie die Versicherungsvermittlung)
+
+500–10 000
 
 4.4
 
 Vorortkontrollen und Inspektionen (Art. 47 Abs. 1 VAG)
+
+2 000–30 000
 
 5
 
@@ -1267,38 +1321,10 @@ Bereich der Selbstregulierungsorganisationen
 5.1
 
 Anerkennungsverfahren (Art. 18 Abs. 1 Bst. a und
-Art. 24 ff. GwG48)
+Art. 24 ff. GwG57)
 
-46
-47
-48
-
-500–10 000
-
-1 000–10 000
-
-300
-200–
-
-300
-
-500–10 000
-
-2 000–30 000
-
-9 000–20 000
-
-SR 961.011
-SR 0.961.514
-SR 955.0
-
-17
-
-956.122
-
-Finanzmarktaufsicht
-
-in Franken
+4.2
+4.3
 
 5.2
 
@@ -1310,21 +1336,15 @@ Revisionen (Art. 18 Abs. 1 Bst. b und 2 GwG)
 
 5.4
 
-Massnahmen, inkl. Entzug der Anerkennung (Art. 18
-Abs. 1 Bst. a und 20 GwG sowie Art. 31 und 37
-FINMAG)
-
-150–20 000
-
 Verfahren im Zusammenhang mit der freiwilligen
 Beendigung des Geschäftsbetriebs (Art. 37 FINMAG)
 
-500– 5 000
+1 000–10 000
 
-5.5
-
+9 000–20 000
 200–10 000
-3 000–20 000
+3 000–30 000
+500– 5 000
 
 6
 
@@ -1334,35 +1354,20 @@ Bereich der direkt unterstellten Finanzintermediäre
 
 Bewilligungsverfahren (Art. 14 GwG)
 
-500–10 000
+2 000–20 000
 
 6.2
 
 Mutationen (Art. 14 und 18 Bst. b GwG)
 
-200– 2 000
+400– 4 000
 
 6.3
-
-Massnahmen, inkl. Entzug der Bewilligung und
-Liquidation (Art. 20 GwG sowie Art. 31 und 37
-FINMAG)
-
-200–20 000
 
 Verfahren im Zusammenhang mit der freiwilligen
 Beendigung des Geschäftsbetriebs (Art. 37 FINMAG)
 
-100– 1 000
-
-Verfahren über die Zwangsunterstellung von natürlichen
-oder juristischen Personen und die Liquidation (Art. 2
-Abs. 3 GwG)
-
-100–30 000
-
-6.4
-6.5
+200– 2 000
 
 7
 
@@ -1375,43 +1380,21 @@ FINMAG)
 
 10 000–50 000
 
-7.2
-
-Zulassung einer Prüfgesellschaft zur Prüfung von Vermögensverwalterinnen und Vermögensverwaltern kollektiver Kapitalanlagen sowie Vertreterinnen und Vertretern
-ausländischer kollektiver Kapitalanlagen (Art. 26 Abs. 1
-FINMAG)
+Zulassung einer Prüfgesellschaft zur Prüfung von Vermögensverwaltern kollektiver Kapitalanlagen sowie
+Vertretern ausländischer kollektiver Kapitalanlagen
+(Art. 26 Abs. 1 FINMAG)
 
 2 000–20 000
 
-7.3
+7.2
 
-Zulassung einer Prüfgesellschaft zur Prüfung nach
-Artikel 19b GwG
-
-7.4
-
-Verfügung über den Entzug der Zulassung als Prüfgesellschaft (Art. 37 FINMAG)
-
-3 000–30 000
-
-7.5
-
-Verfügung über den Entzug der Zulassung als Prüfgesellschaft nach Artikel 19b GwG (Art. 37 FINMAG)
-
-800–10 000
-
-7.6
-
-Zulassung von leitenden Prüferinnen und leitenden
-Prüfern (Art. 26 Abs. 2 FINMAG)
+56
+57
 
 18
 
-200–
-
-800
-
-1 000–10 000
+SR 0.961.514
+SR 955.0
 
 FINMA-Gebühren- und Abgabenverordnung
 
@@ -1419,19 +1402,25 @@ FINMA-Gebühren- und Abgabenverordnung
 
 in Franken
 
-7.7
+7.3
 
-7.8
+Zulassung einer Prüfgesellschaft zur Prüfung nach
+Artikel 19b GwG
 
-Zulassung von leitenden Prüferinnen und leitenden Prüfern zur Prüfung von Vermögensverwalterinnen und Vermögensverwaltern kollektiven Kapitalanlagen und Vertretern ausländischer kollektiver Kapitalanlagen (Art. 26
-Abs. 2 FINMAG)
+1 000– 5 000
 
-500– 5 000
+7.4
 
-Verfügung über den Entzug der Zulassung als leitende
-Prüferin oder leitender Prüfer (Art. 26 Abs. 2 FINMAG)
+Zulassung von leitenden Prüferinnen und leitenden
+Prüfern (Art. 26 Abs. 2 FINMAG)
 
-1 000–20 000
+1 000–10 000
+
+7.5
+
+Zulassung von leitenden Prüferinnen und leitenden Prüfern zur Prüfung von Vermögensverwaltern kollektiven
+Kapitalanlagen und Vertretern ausländischer kollektiver
+Kapitalanlagen (Art. 26 Abs. 2 FINMAG)
 
 8
 
@@ -1439,15 +1428,19 @@ Allgemeine Gebühren
 
 8.1
 
-Verfügung nach Artikel 29, 31–36 FINMAG und
-Artikel 35 Absatz 3 BEHG
-
-5 000–50 000
-
-8.2
-
 Verfügung über ein Ersuchen nach Artikel 42 oder 43
 FINMAG oder nach Artikel 38 BEHG
+
+9
+
+Auslagen
+
+9.1
+
+Die Kosten für die Reproduktion von Schriftstücken
+(Fotokopie) betragen 20 Rappen pro Seite
+
+500– 5 000
 
 3 000–15 000
 
