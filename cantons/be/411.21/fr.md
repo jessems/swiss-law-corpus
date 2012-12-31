@@ -3,65 +3,332 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118590/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/118595/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
 
 411.21
-2 décembre 1999
+6 juin 2012
 
 Arrêté du Grand Conseil
 concernant la circonscription des paroisses réformées évangéliques
 du canton de Berne
 Le Grand Conseil du canton de Berne,
-vu l'article 108, 2e alinéa de la Constitution cantonale (ConstC) [RSB 101.1] et l'article 8, 2e alinéa de la loi
-du 6 mai 1945 sur les Eglises nationales bernoises [RSB 410.11], et considérant la convention des 23
+vu l'article 108 de la Constitution cantonale [RSB 101.1] et l'article 8 de la loi du 6 mai 1945 sur les Eglises
+nationales bernoises (loi sur les Eglises, LEgl) [RSB 410.11], et considérant la convention des 23
 décembre 1958/24 septembre 1979 entre les Etats de Berne et de Soleure concernant la situation
 confessionnelle des paroisses réformées évangéliques du Bucheggberg et des districts de Soleure,
-Lebern et Kriegstetten [RSB 411.232.12], ainsi que la convention des 22 janvier/16 février 1889 avec le
-haut Etat de Fribourg pour le règlement des affaires du culte dans les communes mixtes de Ferenbalm,
+Lebern et Kriegstetten [RSB 411.232.12], ainsi que la convention des 22 janvier/6 février 1889 avec le haut
+Etat de Fribourg pour le règlement des affaires du culte dans les communes mixtes de Ferenbalm,
 Chiètres et Morat [RSB 411.231.91],
 sur proposition du Conseil-exécutif,
 arrête:
+
 Art. 1
 Paroisses
-Le territoire de l'Eglise nationale réformée évangélique du canton de Berne comprend actuellement les
-paroisses dont la liste et la délimitation sont indiquées ci-dessous:
-Paroisses:
+Les limites des paroisses de l'Eglise nationale réformée évangélique du canton de Berne sont définies en
+annexe.
+Art. 2
+Nom des paroisses
+1 Chaque paroisse porte le nom par lequel elle est désignée dans le présent arrêté.
+2 Les imprimés officiels qui n'indiquent pas le nom correct doivent être adaptés.
+3 Une paroisse peut, avec l'autorisation du service compétent de la Direction de la justice, des affaires
 
-Communes:
+communales et des affaires ecclésiastiques, introduire un nom différent dans son règlement d'organisation
+et d'administration.
+Art. 3
+Coïncidence des limites paroissiales avec les limites communales
+1 Les limites des paroisses correspondent à celles des communes municipales et des communes mixtes,
 
-1. District d'Aarberg
+pour autant que le présent arrêté et des actes législatifs complémentaires n'en disposent pas autrement.
+La rectification des limites d'une commune vaut également pour celles de la paroisse.
+2 Si les limites d'une paroisse ne correspondent pas à celles d'une commune, les dispositions suivantes
+
+s'appliquent:
+a
+
+Toute limite de paroisse qui traverse un immeuble doit être rectifiée. La limite rectifiée
+correspondra soit à celle d'un immeuble, soit à une limite naturelle (lit d'un cours d'eau, chemin,
+route, voie ferrée);
+
+b
+
+Les limites tombant sous le coup de la lettre a peuvent être rectifiées par une décision du service
+compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques
+si
+1. les paroisses concernées et leurs membres jouissant du droit de vote et directement
+touchés par la rectification y consentent expressément;
+2. les paroisses concernées renoncent à tout partage des impôts paroissiaux et
+3. le déplacement des limites ne modifie pas réellement la circonscription de paroisses au
+sens de l'article 1.
+
+Art. 4
+Abrogation d'un acte législatif
+L'arrêté du Grand Conseil du 2 décembre 1999 concernant la circonscription des paroisses réformées
+évangéliques du canton de Berne (RSB 411.21) est abrogé.
+Art. 5
+Entrée en vigueur
+Le Conseil-exécutif fixe la date d'entrée en vigueur du présent arrêté.
+Berne, le 6 juin 2012
+Au nom du Grand Conseil,
+la présidente: Rufer-Wüthrich
+la vice-chancelière: Aeschmann
+ACE no 1644 du 21 novembre 2012:
+entrée en vigueur le 1er janvier 2013
+Annexe
+à l'article 1
+Circonscription des paroisses réformées évangéliques du canton de Berne
+1. Région administrative du Jura bernois
+1.1 Arrondissement administratif du Jura bernois
+Paroisses
+
+Communes municipales/communes mixtes
+
+Bévilard
+
+Bévilard
+Champoz
+Malleray
+Pontenet
+
+Corgémont-Cortébert
+
+Corgémont
+Cortébert
+
+Courtelary-Cormoret
+
+Cormoret
+Courtelary
+
+Court
+
+Court
+Sorvilier
+
+Diesse
+
+Diesse
+Lamboing
+Prêles
+
+Grandval
+
+Corcelles (BE)
+Crémines
+Eschert
+Grandval
+
+La Ferrière
+
+La Ferrière
+
+La Neuveville
+
+La Neuveville
+
+Moutier
+
+Belprahon
+Moutier
+Perrefitte
+Roches (BE)
+Schelten
+Seehof
+
+Nods
+
+Nods
+
+Reconvilier
+
+Loveresse
+Reconvilier
+Saicourt (sans Le Fuet et Bellelay)
+Saules (BE)
+
+Renan
+
+Renan (BE)
+
+Rondchâtel
+
+La Heutte
+Orvin
+Péry
+Plagne
+Romont (BE)
+Vauffelin
+
+Saint-Imier
+
+Saint-Imier
+
+Sonceboz-Sombeval
+
+Sonceboz-Sombeval
+
+Sonvilier
+
+Sonvilier
+
+Sornetan
+
+Châtelat
+Monible
+Rebévelier
+Sornetan
+Souboz
+
+Tavannes
+
+Bellelay (commune de Saicourt)
+Le Fuet (commune de Saicourt)
+Tavannes
+
+Tramelan
+
+Mont-Tramelan
+Tramelan
+
+Villeret
+
+Villeret
+
+2. Région administrative du Seeland
+2.1 Arrondissement administratif de Biel/Bienne
+Ville de Bienne et commune municipale d'Evilard; paroisse générale de Bienne, englobant les paroisses
+suivantes:
+Paroisses
+
+Communes municipales/communes mixtes
+
+Deutschsprachige
+
+Biel/Bienne
+
+Kirchgemeinde Biel
+
+Evilard
+
+Paroisse française de Bienne
+
+comprend le territoire des arrondissements
+administratifs de Biel/Bienne et du Seeland
+
+Bürglen
+
+Aegerten
+Brügg
+Jens (arrondissement administratif du Seeland)
+Merzligen (arrondissement administratif du
+Seeland)
+Schwadernau
+Studen (arrondissement administratif du Seeland)
+Worben (arrondissement administratif du Seeland
+
+Gottstatt
+
+Orpund
+Safnern
+Scheuren
+
+Lengnau
+
+Lengnau (BE)
+
+Nidau
+
+Bellmund
+Ipsach
+Nidau
+Port
+
+Pieterlen
+
+Meinisberg
+Pieterlen
+
+Pilgerweg Bielersee
+
+Ligerz
+Twann-Tüscherz
+
+Sutz
+
+Sutz-Lattrigen
+
+2.2 Arrondissement administratif du Seeland
 Aarberg
 
 Aarberg
+
+Arch
+
+Arch
 
 Bargen
 
 Bargen (BE)
 
-Grossaffoltern
+Büren a. A. und Meienried
+
+Büren an der Aare
+Meienried
+
+Diessbach
+
+Büetigen
+Localité de Busswil bei Büren de la commune de
+Lyss
+Diessbach bei Büren
+Dotzigen
+
+Erlach-Tschugg
+
+Erlach
+Tschugg
+
+Gampelen-Gals
+
+Gals
+Gampelen
 
 Grossaffoltern
 
-Kallnach-Niederried [Teneur du 16. 4. 2003]
+Grossaffoltern
+
+Ins
+
+Brüttelen
+Ins
+Müntschemier
+Treiten
+
+Kallnach-Niederried
 
 Kallnach
 Niederried bei Kallnach
 
-Kappelen
+Kappelen-Werdt
 
 Kappelen
 
-Lyss [Teneur du 25. 11. 2010]
+Leuzigen
+
+Leuzigen
+
+Lyss
 
 Lyss (sans la localité de Busswil)
 
-Meikirch
+Oberwil bei Büren
 
-Meikirch
+Oberwil bei Büren (en outre les communes
+soleuroises de Schnottwil, de Biezwil, de
+Lüterswil, de Gossliwil et de Bibern)
 
 Radelfingen
 
@@ -69,8 +336,12 @@ Radelfingen
 
 Rapperswil-Bangerten
 
+Bangerten
 Rapperswil (BE)
-Bangerten (district de Fraubrunnen)
+
+Rüti bei Büren
+
+Rüti bei Büren
 
 Schüpfen
 
@@ -80,7 +351,39 @@ Seedorf
 
 Seedorf (BE)
 
-2. District d'Aarwangen
+Siselen-Finsterhennen
+
+Finsterhennen
+Siselen
+
+Täuffelen
+
+Epsach
+Hagneck
+Hermrigen
+Mörigen (arrondissement de Biel/Bienne)
+Täuffelen
+
+Vinelz-Lüscherz
+
+Lüscherz
+Vinelz
+
+Walperswil-Bühl
+
+Bühl
+Walperswil
+
+Wengi b. Büren
+
+Wengi
+
+3. Région administrative de l'Emmental et de la Haute- Argovie
+3.1 Arrondissement administratif de la Haute-Argovie
+Paroisses
+
+Communes municipales/communes mixtes
+
 Aarwangen
 
 Aarwangen
@@ -91,17 +394,39 @@ Bleienbach
 
 Bleienbach
 
-Langenthal [Teneur du 13. 10. 2009]
+Eriswil
+
+Eriswil
+
+Huttwil
+
+Court
+Sorvilier
+
+Herzogenbuchsee
+
+Berken
+Bettenhausen
+Graben
+Heimenhausen
+Hermiswil
+Herzogenbuchsee
+Inkwil
+Niederönz
+Ochlenberg
+Thörigen
 
 Langenthal
 
-Lotzwil [Teneur du 8. 8. 2006]
+Langenthal
+
+Lotzwil
 
 Lotzwil
 Obersteckholz
 Rütschelen
 
-Madiswil [Teneur du 27. 4. 2010]
+Madiswil
 
 Madiswil (sans les secteurs de Leimiswil et de
 Kleindietwil)
@@ -113,346 +438,91 @@ Gondiswil
 Melchnau
 Reisiswil
 
+Niederbipp
+
+Niederbipp
+Walliswil bei Niederbipp
+
+Oberbipp
+
+Attiswil
+Farnern
+Oberbipp
+Rumisberg
+Wiedlisbach
+Wolfisberg
+
 Roggwil
 
 Roggwil (BE)
 
-Rohrbach [Teneur du 27. 4. 2010]
+Rohrbach
 
 Auswil
-Les secteurs de Kleindietwil et de Leimiswil de la
+Secteurs de Kleindietwil et de Leimiswil de la
 commune municipale de Madiswil
 Rohrbach
 Rohrbachgraben
 
+Seeberg
+
+Seeberg
+
 Thunstetten
 
 Thunstetten
 
 Ursenbach
 
-Öschenbach
+Oeschenbach
 Ursenbach
 
-Wynau
+Walterswil
+
+Walterswil (BE)
+
+Wangen an der Aare
+
+Walliswil bei Wangen
+Wangen an der Aare
+Wangenried
 
 Wynau
 
-3. District de Berne
-Ville de Berne et commune municipale de Bremgarten bei Bern; paroisse générale de Berne, englobant les
-paroisses suivantes:
-a
+Wynau
 
-Kirchgemeinde Bethlehem (paroisse de Béthléhem)
-Cette paroisse est constituée, sur le territoire communal de Berne, par la région comprise dans
-les limites suivantes: partant du lac de Wohlen au sud de l'embouchure du Burggrabenbach, la
-limite suit la lisière ouest de la forêt de Bremgarten, la Eymattstrasse et la Neue Murtenstrasse
-jusqu'à l'angle nord-est des bains du Weyermannshaus, longe ces derniers vers le sud jusqu'à la
-ligne du chemin de fer Berne-Neuchâtel, la longe jusqu'à la lisière est de la forêt d'Unterholz, suit
-cette dernière en direction nord jusqu'à la cote 519 (carte nationale 1 : 25 000), puis le
-Gäbelbach en direction ouest jusqu'à la Grabenmatt au sud de la borne no 10 de la limite
-communale de Frauenkappelen; enfin, elle longe les limites des communes politiques de
-Frauenkappelen et de Wohlen jusqu'à l'embouchure du Burggrabenbach.
+Wyssachen
 
-b
+Wyssachen
 
-Kirchgemeinde Bümpliz (paroisse de Bümpliz)
-Cette paroisse est constituée, sur le territoire communal de Berne, par le territoire de Bümpliz
-situé au sud de la ligne du chemin de fer Berne-Neuchâtel. La limite suit cette ligne de chemin de
-fer, de la lisière est de la forêt d'Unterholz jusqu'au Stöckacker; puis elle passe à la limite ouest
-du dépôt BN, au nord de la ligne du chemin de fer Berne-Fribourg, entre les immeubles sis aux
-nos 176 et 180 de la Freiburg- strasse, longe le côté sud de la Weissensteinstrasse, puis la lisière
-de la forêt du Könizberg jusqu'au sud-ouest du terrain de sports de la Bodenweid. A travers la
-forêt du Könizberg, elle suit la limite de l'ancienne commune municipale de Bümpliz (réunie à la
-commune municipale de Berne) jusqu'au bois de Schalenboden, à la cote 602 (carte nationale 1 :
-25 000). Suivant la limite communale de la ville de Berne et englobant Hohliebe, Hinterer
-Rehhag, Bottigenmoos, Stägenwald, Matzenriedwald, Brucheren, Osthang, Hollerengraben,
-Chline Forst et Riedbach, elle atteint la Grabenmatt, au sud de la borne no 10 de la limite
-communale de Frauenkappelen. Elle se dirige ensuite vers le sud jusqu'au Gäbelbach, qu'elle
-suit en direction est jusqu'à la cote 519, pour longer enfin la lisière est de la forêt d'Unterholz en
-direction sud jusqu'à la ligne du chemin de fer Berne-Neuchâtel.
+3.2 Arrondissement administratif de l'Emmental
+Affoltern i.E.
 
-c
+Affoltern im Emmental
 
-Paroisse de l'Eglise française réformée de Berne
-Cette paroisse englobe les territoires des paroisses de Belp, Berne (paroisse générale), Bolligen,
-Frauenkappelen, Ittigen, Jegenstorf, Kehrsatz, Kirchlindach, Köniz, Meikirch, Münchenbuchsee,
-Münsingen, Muri-Gümligen, Neuenegg, Oberbalm, Ostermundigen, Stettlen, Vechigen, Wohlen
-bei Bern, Worb, Zimmerwald et Zollikofen.
+Bätterkinden
 
-d
+Bätterkinden
 
-Kirchgemeinde Frieden (paroisse de la Paix)
-Cette paroisse est constituée, sur le territoire de la commune municipale de Berne, par la partie
-ouest du quartier du Mattenhof, et par les trois quartiers suivants: Weissenstein, Fischermätteli et
-Holligen. Sa limite est la suivante: de l'Eymatt par la Wohlenstrasse et, vers le sud, jusqu'au
-Forsthaus Murtenstrasse no 96 (non compris). Puis la limite se prolonge vers le sud-ouest, par la
-gare des marchandises (qui n'est pas comprise), va jusqu'à la Bahnstrasse (le crématoire est
-inclus). Elle suit la Bahnstrasse jusqu'au débouché de la Murtenstrasse. Puis elle va en direction
-de la ville en suivant la Murtenstrasse à l'ouest jusqu'à la Murtenstrasse no 1 (immeubles de la
-Murtenstrasse nos 1 à 85, de la Freiburgstrasse nos 2 et 2a et de la Friedbühlstrasse nos 7, 11 et
-36 non compris). De l'Inselplatz, elle suit le milieu de la Zieglerstrasse et de la
-Schwarzenburgstrasse jusqu'à la limite communale entre Berne et Köniz; elle suit cette dernière
-jusqu'à l'angle que forment la forêt du Könizberg et le bois du Schalenboden, à la cote 602 (carte
-nationale 1 : 25 000); à travers la forêt du Könizberg, elle suit la limite de l'ancienne commune
-municipale de Bümpliz jusqu'à la Weissensteinstrasse. Après quoi, elle longe le côté sud de la
-Weissensteinstrasse, passe entre les immeubles sis aux nos 176 et 180 de la Freiburgstrasse,
-passe ensuite au sud de la voie ferrée Berne-Fribourg, longe la limite ouest du dépôt BN, passe
-à l'est des bains du Weyermannshaus et longe la forêt de Bremgarten à l'est du débouché de la
-Stöckacker strasse dans la Murtenstrasse. Enfin, elle suit la lisière ouest de la forêt de
-Bremgarten jusqu'à la Wohlenstrasse.
-
-e
-
-Kirchgemeinde Heiliggeist (paroisse du St-Esprit)
-Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers à
-l'ouest de la Waisenhausplatz et du Kirchenfeld (Sandrain, Friedheim, Weissenbühl, Mattenhof et
-Villette) et est délimitée comme suit: partant du Kirchenfeldbrücke, la limite suit le cours de l'Aar
-en amont jusqu'à la limite communale Berne/Köniz (Wabern) qu'elle longe en direction du sudouest jusqu'à la Schwarzenburgstrasse. De là, en direction du nord-est, elle atteint l'Eigerplatz et
-suit la Zieglerstrasse en son milieu jusqu'au débouché de la Murtenstrasse (no 1 non compris).
-Elle longe ensuite les voies ferrées des CFF jusqu'à la Schützenmatte. De là, en direction du
-nord, elle atteint l'Aar (Eisenbahnbrücke) dont elle suit le cours en amont jusqu'au groupe de
-maisons du Langmauerweg nos 110/112 (non compris), traverse la Waisenhausplatz en direction
-du sud pour atteindre le Palais fédéral (non compris), et longe enfin, à l'est, le Münzgraben
-jusqu'à la Casinoplatz.
-
-f
-
-Kirchgemeinde Johannes (paroisse St-Jean)
-Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers de la
-Lorraine et du Spitalacker, ainsi qu'une partie des quartiers du Breitenrain et du Wyler. Partant
-d'un point situé à 200 m environ au-dessus du barrage, la limite passe au nord-est de la dernière
-maison de la Jurastrasse, traverse la Halenstrasse en direction du sud-est, rejoint la
-Polygonstrasse entre le no 31 et les nos 33/35 pour aboutir au Polygonbrücke, d'où elle longe les
-lignes CFF, puis les limites arrière (ouest) des immeubles de la Scheibenstrasse et de la
-Stauffacherstrasse, traverse la Breitenrainplatz et longe la limite arrière (sud) des immeubles de
-la Militärstrasse et de la Rodtmattstrasse jusqu'à la Guisanplatz. De là, elle suit, par leur milieu,
-la Papiermühlestrasse, la Schänzlistrasse et la Sonnenbergstrasse, englobe l'Oberweg et la
-Rabbentalstrasse (entre les nos 69 et 71) et, par le milieu de la Rabbentaltreppe, elle atteint
-l'Altenbergsteg. Enfin, elle suit le cours de l'Aar en aval jusqu'au point situé à 200 m environ audessus du barrage.
-
-g
-
-Kirchgemeinde Markus (paroisse St-Marc)
-Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers du
-Breitfeld, du Wankdorffeld, du Wylergut et du Löchligut et est délimitée comme suit: partant de
-l'Aar, elle longe la limite communale Berne/Ittigen jusqu'à la Papiermühlestrasse; elle suit cette
-dernière jusqu'à la General-Guisan-Platz, puis suit la Rodtmattstrasse (les deux côtés), la
-Militärstrasse (les deux côtés) jusqu'à la Breitenrainplatz, la Stauffacherstrasse (les deux côtés),
-la Scheibenstrasse (les deux côtés); elle longe ensuite les lignes CFF jusqu'au Polygonbrücke,
-passe entre les nos 31 et 33/35 de la Polygonstrasse, traverse la Haldenstrasse en direction
-nord-ouest et passe au nord-est de la dernière maison de la Jurastrasse jusqu'au point situé à
-quelque 200 m en amont du barrage; de là, elle suit la rive de l'Aar en aval jusqu'à la limite
-communale Berne/Ittigen.
-
-h
-
-Kirchgemeinde Matthäus Bern und Bremgarten (paroisse St-Matthieu)
-Cette paroisse comprend, sur le territoire de la commune municipale de Berne, le territoire sis au
-nord de la Studerstrasse avec prolongement en ligne droite des deux côtés jusqu'à l'Aar, toute la
-presqu'île de l'Enge et l'agglomération du Neubrücke sise au bord de l'Aar côté ville. Elle
-comprend, en outre, le territoire de la commune politique de Bremgarten.
-
-i
-
-Kirchgemeinde Münster (paroisse de la Collégiale)
-Cette paroisse comprend, sur le territoire de la commune municipale de Berne, la vieille ville et le
-quartier du Kirchenfeld. Elle est délimitée comme suit: partant de la Nydeggasse dont les
-numéros impairs sont inclus, elle atteint le Nydeggtreppe et longe la Junkerngasshalde en ligne
-droite jusqu'au Kirchenfeldbrücke. Ensuite, elle traverse l'Aar pour atteindre le Schwellenmätteli
-(inclus). Partant de la rive droite de l'Aar, elle passe, en ligne droite, par le milieu de la
-Jungfraustrasse et traverse la Thunplatz jusqu'à l'extrémité nord-est du Dählhölzli dont elle suit la
-lisière est jusqu'à l'Aar. En direction du nord, elle longe alors l'Aar jusqu'au Kirchenfeldbrücke où
-elle traverse l'Aar pour atteindre la Casinoplatz. De là, elle suit le Münzrain jusqu'au pied du
-Palais fédéral (inclus), va en direction du nord et en ligne droite à travers la Waisenhausplatz
-jusqu'à l'Aar, atteint le groupe de maisons du Langmauerweg nos 110/112 (inclus), puis emprunte
-la Brunngasshalde et la Postgasshalde jusqu'à la Nydeggasse.
-
-k
-
-Kirchgemeinde Nydegg (paroisse de Nydegg)
-Cette paroisse comprend, sur le territoire de la commune municipale de Berne, la région
-délimitée de la façon suivante: partant de la Papiermühlestrasse, la limite suit la limite
-communale Berne/Ittigen jusqu'à l'extrémité orientale de la forêt de Schermen, puis suit la limite
-communale Berne/Ostermundigen jusqu'à l'extrémité méridionale du Schosshaldenholz, puis le
-chemin à la lisière de la forêt, la limite sud de la propriété du Jugendwohnheim et le
-Melchenbühlweg jusqu'à la hauteur de l'entrée du Jugendwohnheim; puis elle longe, au sud, le
-groupe de maisons composé des nos 92, 92a et 92b de la Schosshaldenstrasse, avant de
-traverser la cuvette du Wyssloch et l'Egelsee; au sud-est de l'immeuble sis au no 21, elle traverse
-la Muristrasse, suit la limite arrière (nord-ouest) du no 36 de la Muristrasse et des nos 3 à 11 de
-l'Ensingerstrasse et la limite arrière (nord-est) des nos 4 et 2 de la Brunnadernstrasse; après
-avoir suivi la Seminarstrasse et la Habsburgstrasse , elle passe entre les immeubles
-Alpenstrasse nos 23 et 25 pour atteindre la Jungfraustrasse, qu'elle longe jusqu'à la maison sise
-au no 5 de l'Englische Anlage (limite ouest); de là, elle va en ligne droite jusqu'à l'Aar, dont elle
-longe la rive jusqu'au Schwellenmätteli; elle emprunte ensuite l'itinéraire suivant:
-Kirchenfeldbrücke, Fricktreppe, Badgasse, Bubenbergrain, Junkerngasshalde, Nydeggtreppe,
-Nydeggasse, Schutzmühle (y compris le no 10 de la Postgasse); elle traverse ensuite l'Aar en
-ligne droite, emprunte l'Altenbergstrasse (nos 3 à 120 inclus) jusqu'à l'Altenbergsteg, passe par le
-milieu de la Rabbentaltreppe, entre les nos 69 et 71 jusqu'au milieu de la Rabbentalstrasse; elle
-suit cette rue en direction de l'est jusque devant la maison no 54 dont elle suit la limite ouest en
-amont (en excluant l'Oberweg et les nos 17 à 21 de la Sonnenbergstrasse) jusqu'au milieu de la
-Sonnenbergstrasse; enfin, elle longe la Sonnenbergstrasse, la Schänzlistrasse et la
-Papiermühlestrasse jusqu'à la Worblaufenstrasse.
-
-l
-
-Kirchgemeinde Paulus (paroisse St-Paul)
-Cette paroisse comprend, sur le territoire de la commune municipale de Berne, le quartier de la
-Länggasse, l'Innere Enge et la moitié orientale de la forêt de Bremgarten. Ses limites sont les
-suivantes: au nord: le Wohlensee à l'est de l'embouchure du Burggrabenbach, l'Aar et la
-Studerstrasse avec prolongement en ligne droite, des deux côtés, jusqu'à l'Aar; à l'est: l'Aar; au
-sud: la ligne CFF; à l'ouest: les voies ferrées des CFF jusqu'à la hauteur de la Murtenstrasse no 2
-(inclus). La limite se prolonge ensuite au-delà de l'Inselplatz jusqu'à la Murtenstrasse no 1,
-immeuble lié, par la construction, aux immeubles de la Freiburgstrasse nos 2 et 2a et de la
-Friedbühlstrasse nos 7, 11 et 36 (tous compris). En direction de l'ouest, elle suit la Murtenstrasse
-jusqu'à la Bahnstrasse. Vers le sud-ouest, elle va jusqu'au crématoire (non compris). Du
-crématoire, elle passe par la gare des marchandises (incluse), le Forsthaus (inclus) et, de là, va
-en ligne droite dans la Wohlenstrasse pour retourner au Wohlensee.
-
-m Kirchgemeinde Petrus (paroisse St-Pierre)
-Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers de
-Brunnadern et du Murifeld, avec les limites suivantes: partant de la limite sud de l'immeuble
-Waisenhaus, la limite de la paroisse suit le chemin en bordure du Schosshaldenholz jusqu'à la
-Zollgasse; de là, elle suit la limite communale Berne/Ostermundigen jusqu'à la voie ferrée BerneThoune à l'Innerer Melchenbühl; de là, elle suit la limite communale Berne/Muri par la
-Worbstrasse, l'Egghölzli, l'Elfenau jusqu'à l'Aar, le cours de l'Aar, la lisière est de la forêt du
-Dählhölzli, le Dählenweg, la Thunplatz et la Jungfraustrasse jusqu'à la hauteur du no 36; par la
-limite entre les nos 23 et 25 de l'Alpenstrasse, elle atteint la Habsburgstrasse qu'elle suit avant
-d'emprunter la Seminarstrasse jusqu'à la Brunnadernstrasse; dans celle-ci, elle suit la limite
-arrière des numéros pairs (nord-est) jusqu'au no 11 de l'Ensingerstrasse, la limite arrière (nordouest) des nos 11 à 3 de l'Ensingerstrasse et du no 36 de la Muristrasse, traverse la Muristrasse
-au sud-est du no 21, l'Egelsee par son axe longitudinal, la cuvette du Wyssloch, passe au sud du
-groupe de maisons composé des nos 92, 92a et 92b de la Schosshaldenstrasse jusqu'au
-Melchenbühlweg au niveau de l'entrée des «Waisenhäuser», suit le tronçon du Melchenbühlweg
-et la limite sud de l'immeuble Waisenhaus jusqu'à la lisière du Schosshaldenholz.
-Paroisses:
-
-Communes:
-
-Bolligen
-
-Bolligen
-
-Ittigen
-
-Ittigen
-
-Kirchlindach
-
-Kirchlindach
-
-Köniz
-
-Köniz
-
-Muri-Gümligen
-
-Muri bei Bern
-
-Oberbalm
-
-Oberbalm
-
-Ostermundigen
-
-Ostermundigen
-
-Stettlen
-
-Stettlen
-
-Vechigen
-
-Vechigen
-
-Wohlen bei Bern
-
-Wohlen bei Bern
-
-Zollikofen
-
-Zollikofen
-
-4. District de Bienne
-Ville de Bienne et commune municipale d'Evilard; paroisse générale de Bienne, englobant les paroisses
-suivantes:
-a
-
-Deutschsprachige Kirchgemeinde Biel [Teneur du 11. 8. 2009]
-Cette paroisse comprend les fidèles de langue allemande domiciliés dans les communes
-municipales de Biel/Bienne et Evilard. [Teneur du 11. 8. 2009]
-
-b à ... [Abrogées le 11. 8. 2009]
-d
-e Paroisse française de Bienne [Teneur du 14. 10. 2008]
-Cette paroisse comprend les fidèles de langue française domiciliés dans les communes
-municipales de Biel/Bienne et Evilard.
-f
-
-... [Abrogée le 14. 10. 2008]
-
-g
-
-... [Abrogée le 14. 10. 2008]
-
-Paroisses:
-
-Communes:
-
-5. District de Büren
-Arch
-
-Arch
-
-Büren a. d. A. und Meienried
-
-Büren an der Aare
-Meienried
-
-Diessbach
-
-Büetigen
-Localité de Busswil bei Büren de la commune de
-Lyss [Teneur du 25. 11. 2010]
-Diessbach bei Büren
-Dotzigen
-
-Lengnau
-
-Lengnau bei Biel
-
-Leuzigen
-
-Leuzigen
-
-Oberwil bei Büren
-
-Oberwil bei Büren
-(en outre les communes soleuroises de
-Schnottwil, Biezwil, Lüterswil, Gossliwil et Bibern)
-
-Pieterlen
-
-Meinisberg
-Pieterlen
-
-Rüti b. Büren
-
-Rüti bei Büren
-
-Wengi bei Büren
-
-Wengi bei Büren
-
-6. District de Berthoud
 Burgdorf
 
 Burgdorf
 
-Hasle bei Burgdorf
+Dürrenroth
+
+Dürrenroth
+
+Eggiwil
+
+Eggiwil (sans les territoires de Pfaffenmoos et de
+Siehen mentionnés sous Schangnau)
+
+Hasle b. Burgdorf
 
 Hasle bei Burgdorf et le territoire
 d'Hinterbiembach dans l'enclave de Lauterbach
 de la commune municipale de Lützelflüh, sans
-Brüschhüsli [Teneur du 16. 4. 2003]
+Brüschhüsli
 
 Heimiswil
 
@@ -460,7 +530,7 @@ Heimiswil
 
 Hindelbank
 
-Bäriswil
+Bäriswil (arrondissement administratif de BerneMittelland)
 Hindelbank
 Mötschwil
 
@@ -488,595 +558,6 @@ Krauchthal
 
 Krauchthal
 
-Oberburg
-
-Oberburg et l'enclave de Lauterbach de la
-commune municipale de Lützelflüh, sans
-Hinterbiembach, mais avec Brüschhüsli [Teneur
-du 16. 4. 2003]
-
-Wynigen
-
-Rumendingen
-Wynigen
-
-7. District de Courtelary [Teneur du 14. 10. 2008]
-Corgémont-Cortébert
-
-Corgémont
-Cortébert
-
-Courtelary-Cormoret
-
-Cormoret
-Courtelary
-
-La Ferrière
-
-La Ferrière
-
-Renan
-
-Renan (BE)
-
-Rondchâtel
-
-La Heutte
-Orvin
-Péry
-Plagne
-Romont (BE)
-Vauffelin
-
-Saint-Imier
-
-Saint-Imier
-
-Sonceboz-Sombeval
-
-Sonceboz-Sombeval
-
-Sonvilier
-
-Sonvilier
-
-Tramelan
-
-Mont-Tramelan
-Tramelan
-
-Villeret
-
-Villeret
-
-8. District de Cerlier
-Erlach-Tschugg
-
-Erlach
-Tschugg
-
-Gampelen-Gals
-
-Gals
-Gampelen
-
-Ins
-
-Brüttelen
-Ins
-Müntschemier
-Treiten
-
-Siselen-Finsterhennen
-
-Finsterhennen
-Siselen
-
-Vinelz-Lüscherz [Teneur du 16. 4. 2003]
-
-Lüscherz
-Vinelz
-
-9. District de Fraubrunnen
-Bätterkinden
-
-Bätterkinden
-
-Grafenried-Fraubrunnen [Teneur du 22. 2. 2011]
-
-Fraubrunnen
-Grafenried
-Zauggenried
-
-Jegenstorf-Urtenen [Teneur du 22. 2. 2011]
-
-Jegenstorf
-Iffwil
-Mattstetten
-Münchringen
-de Scheunen seulement le hameau
-d'Oberscheunen
-Urtenen-Schönbühl
-Zuzwil (BE)
-
-Limpach
-
-Büren zum Hof
-Limpach
-Schalunen
-
-Bernisch-Messen
-
-Etzelkofen
-Mülchi
-Ruppoldsried
-Scheunen (sans Oberscheunen)
-(font aussi partie de la paroisse de BernischMessen les communes soleuroises de Messen,
-Brunnental, Balm bei Messen, Oberramsern et
-Gächliwil)
-
-Münchenbuchsee-Moosseedorf
-
-Deisswil bei Münchenbuchsee
-Diemerswil
-Moosseedorf
-Münchenbuchsee
-Wiggiswil
-
-Utzenstorf
-
-Utzenstorf
-Wiler bei Utzenstorf
-Zielebach
-
-10. District de Frutigen
-Adelboden
-
-Adelboden
-
-Aeschi-Krattigen
-
-Aeschi bei Spiez
-Krattigen
-
-Frutigen
-
-Frutigen
-Schwandi et Wengi (de la commune de
-Reichenbach im Kandertal)
-
-Kandergrund-Kandersteg
-
-Kandergrund
-Kandersteg
-
-Reichenbach im Kandertal
-
-Reichenbach im Kandertal (sans Schwandi et
-Wengi, qui sont rattachés à la paroisse de
-Frutigen)
-
-11. District d'Interlaken
-Beatenberg
-
-Beatenberg
-
-Brienz
-
-Brienz (BE)
-Brienzwiler
-Hofstetten bei Brienz
-Oberried am Brienzersee
-Schwanden bei Brienz
-
-Grindelwald
-
-Grindelwald
-
-Gsteig-Interlaken
-
-Bönigen
-Gsteigwiler
-Gündlischwand
-Interlaken
-Iseltwald Lütschental
-Matten bei Interlaken
-Saxeten
-Wilderswil
-
-Habkern
-
-Habkern
-
-Lauterbrunnen
-
-Lauterbrunnen
-
-Leissigen-Därligen [Teneur du 16. 4. 2003]
-
-Därligen
-Leissigen
-
-Ringgenberg
-
-Niederried bei Interlaken
-Ringgenberg (BE)
-
-Unterseen
-
-Unterseen
-
-12. District de Konolfingen
-Biglen
-
-Arni (BE)
-Biglen
-Landiswil
-
-Grosshöchstetten
-
-Bowil
-Grosshöchstetten
-Mirchel
-Oberthal
-Zäziwil
-
-Konolfingen
-
-Häutligen
-Niederhünigen
-Konolfingen
-
-Linden
-
-Linden
-
-Münsingen
-
-Allmendingen
-Münsingen
-Rubigen
-Tägertschi
-Trimstein
-
-Oberdiessbach [Teneur du 5. 8. 2008]
-
-Bleiken bei Oberdiessbach
-Brenzikofen
-Freimettigen
-Herbligen
-Oberdiessbach
-
-Schlosswil
-
-Oberhünigen
-Schlosswil
-
-Walkringen
-
-Walkringen
-
-Wichtrach [Teneur du 26. 11. 2003]
-
-Kiesen
-Oppligen
-Wichtrach
-
-Worb
-
-Worb
-
-13. District de Laupen
-Bernisch und freiburgisch Ferenbalm
-
-Ferenbalm (en outre les communes
-fribourgeoises d'Agriswil, de Ried (en partie), de
-Büchseln, de Gempenach et d'Ulmiz, ainsi que
-Wallenbuch, de la commune de Gurmels) [Teneur
-du 16. 4. 2003]
-
-Frauenkappelen
-
-Frauenkappelen
-
-Bernisch und freiburgisch Kerzers
-
-Golaten
-Gurbrü
-Wileroltigen
-(en outre les communes fribourgeoises de
-Chiètres et de Frasses)
-
-Laupen
-
-Kriechenwil
-Laupen
-
-Mühleberg
-
-Mühleberg
-
-Münchenwiler-Clavaleyres,
-Bernisch Murten
-
-Clavaleyres
-Münchenwiler
-
-Neuenegg
-
-Neuenegg
-
-14. District de Moutier [Teneur du 16. 10. 2007]
-Bévilard
-
-Bévilard
-Champoz
-Malleray
-Pontenet
-
-Court
-
-Court
-Sorvilier
-
-Grandval
-
-Corcelles (BE)
-Crémines
-Eschert
-Grandval
-
-Moutier
-
-Belprahon
-Moutier
-Perrefitte
-Roches (BE)
-Schelten [Introduit le 16. 10. 2007]
-Seehof [Introduit le 16. 10. 2007]
-
-Reconvilier
-
-Loveresse
-Reconvilier
-Saicourt (sans Le Fuet et Bellelay)
-Saules (BE)
-
-Sornetan
-
-Châtelat
-Monible
-Rebévelier
-Sornetan
-Souboz
-
-Tavannes
-
-Bellelay (commune de Saicourt)
-Le Fuet (commune de Saicourt)
-Tavannes
-
-15. District de La Neuveville
-Diesse
-
-Diesse
-Lamboing
-Prêles
-
-La Neuveville
-
-La Neuveville
-
-Nods
-
-Nods
-
-16. District de Nidau
-Bürglen
-
-Aegerten
-Brügg
-Jens
-Merzligen
-Schwadernau
-Studen
-Worben
-
-Gottstatt
-
-Orpund
-Safnern
-Scheuren
-
-Nidau
-
-Bellmund
-Ipsach
-Nidau
-Port
-
-Pilgerweg Bielersee [Teneur du 11. 8. 2009]
-
-Ligerz
-Twann-Tüscherz
-
-Sutz
-
-Sutz-Lattrigen
-
-Täuffelen
-
-Epsach
-Hagneck
-Hermrigen
-Mörigen
-Täuffelen
-
-Walperswil- Bühl [Teneur du 16. 4. 2003]
-
-Bühl
-Walperswil
-
-17. District du Bas-Simmental
-Därstetten
-
-Därstetten
-
-Diemtigen
-
-Diemtigen
-
-Erlenbach i. S.
-
-Erlenbach im Simmental
-
-Oberwil i. S.
-
-Oberwil im Simmental
-
-Reutigen
-
-Niederstocken
-Oberstocken
-Reutigen
-
-Spiez
-
-Spiez
-
-Wimmis
-
-Wimmis
-
-18. District de l'Oberhasli
-Gadmen
-
-Gadmen
-
-Guttannen
-
-Guttannen
-
-Innertkirchen
-
-Innertkirchen
-
-Meiringen
-
-Hasliberg
-Meiringen
-Schattenhalb
-
-19. District du Haut-Simmental
-Boltigen
-
-Boltigen
-
-Lenk
-
-Lenk
-
-St. Stephan
-
-St. Stephan
-
-Zweisimmen
-
-Zweisimmen
-
-20. District de Gessenay
-Gsteig bei Gstaad
-
-Gsteig bei Gstaad
-
-Lauenen
-
-Lauenen
-
-Saanen
-
-Saanen
-
-21. District de Schwarzenbourg
-Albligen
-
-... [Abrogé le 14. 12. 2011]
-
-Guggisberg
-
-Guggisberg
-
-Rüschegg [Teneur du 16. 4. 2003]
-
-Rüschegg
-
-Schwarzenburg [Teneur du 14. 12. 2011]
-
-Schwarzenburg [Teneur du 14. 12. 2011]
-
-22. District de Seftigen [Teneur du 5. 8. 2008]
-Belp, Belpberg, Toffen [Teneur du 14. 12. 2011]
-
-Belp [Teneur du 14. 12. 2011]
-Toffen [Teneur du 14. 12. 2011]
-
-Gerzensee
-
-Gerzensee
-
-Gurzelen-Seftigen
-
-Gurzelen
-Seftigen
-
-Kehrsatz
-
-Kehrsatz
-
-Kirchdorf
-
-Gelterfingen
-Jaberg
-Kienersrüti
-Kirchdorf (BE)
-Mühledorf (BE)
-Noflen
-Uttigen
-
-Riggisberg-Rüti
-
-Riggisberg
-
-Rüeggisberg
-
-Rüeggisberg
-
-Thurnen
-
-Burgistein
-Kaufdorf
-Kirchenthurnen
-Lohnstorf
-Mühlethurnen
-Rümligen
-
-Wattenwil-Forst
-
-Forst (district de Thoune)
-Wattenwil
-
-Zimmerwald [Teneur du 26. 11. 2003]
-
-Niedermuhlern
-Wald (BE)
-
-23. District de Signau
-Eggiwil
-
-Eggiwil, sans les territoires de Pfaffenmoos et de
-Siehen mentionnés sous Schangnau [Teneur du
-16. 4. 2003]
-
 Langnau i. E.
 
 Langnau im Emmental
@@ -1085,6 +566,16 @@ Lauperswil
 
 Lauperswil
 
+Lützelflüh
+
+Lützelflüh (sans le territoire de Lauterbach)
+
+Oberburg
+
+Oberburg et l'enclave de Lauterbach de la
+commune municipale de Lützelflüh, sans
+Hinterbiembach, mais avec Brüschhüsli
+
 Röthenbach im Emmental
 
 Röthenbach im Emmental
@@ -1092,19 +583,37 @@ Röthenbach im Emmental
 Rüderswil
 
 Rüderswil
+
+Rüegsau
+
+Rüegsau
 
 Schangnau
 
 Schangnau, ainsi que les territoires de
 Pfaffenmoos et de Siehen proches de
 Schangnau, appartenant à la commune d'Eggiwil,
-numéros des biens-fonds 1103, 1106, 1195,
-1108, 1080, 1079, 1081, 1094, 1093, 1097, 1089,
-536, 580 [Teneur du 16. 4. 2003]
+numéros des biens-fonds: 1103, 1106, 1195,
+1108, 1083, 1080, 1079, 1081, 1094, 1093, 1097,
+1089, 536, 580
 
 Signau
 
 Signau
+
+Paroisse de Sumiswald
+Cette paroisse comprend la commune municipale de Sumiswald, à l'exception des territoires rattachés à la
+paroisse de Wasen. La limite par rapport à la paroisse de Wasen part de la limite communale SumiswaldDürrenroth, à l'angle nord de l'immeuble feuillet Sumiswald 766; elle suit exclusivement les limites des
+immeubles jusqu'à la limite communale Sumiswald-Trachselwald. Les immeubles feuillets Sumiswald 766,
+63, 522, 466, 485, 531, 137, 727, 232, 62, 218, 135, 772, 610, 676, 316, 669, 670, 597, 330, 394, 230,
+537, 284, 1041, 664, 286, 890 et 231 sont rattachés à la paroisse de Wasen.
+Paroisses
+
+Communes municipales/communes mixtes
+
+Trachselwald
+
+Trachselwald
 
 Trub
 
@@ -1116,17 +625,431 @@ Trubschachen
 Trubschachen
 La paroisse de Trubschachen comprend
 également, de la commune municipale de Trub:
-–
+– le territoire situé à gauche de l'Ilfis;
+– à droite de l'Ilfis, le territoire HämelbachRisisegg,
+conformément à la limite fixée en 1929 par les
+paroisses de Trub et de Trubschachen.
 
-le territoire situé à gauche de l'Ilfis;
+Utzenstorf
 
-–
+Utzenstorf
+Wiler bei Utzenstorf
+Zielebach
 
-à droite de l'Ilfis, le territoire HämelbachRisisegg, conformément à la limite fixée en
-1929 par les paroisses de Trub et de
-Trubschachen.
+Wasen i. E.
 
-24. District de Thoune
+Sumiswald (sans le territoire de la paroisse de
+Sumiswald défini ci-dessus)
+
+Wynigen
+
+Rumendingen
+Wynigen
+
+4. Région administrative de Berne-Mittelland
+4.1 Arrondissement administratif de Berne-Mittelland
+Ville de Berne et commune municipale de Bremgarten bei Bern; paroisse générale de Berne,
+englobant les paroisses suivantes:
+a Kirchgemeinde Bethlehem (paroisse de Béthléhem)
+Cette paroisse est constituée, sur le territoire communal de Berne, par la région comprise dans les limites
+suivantes: partant du lac de Wohlen au sud de l'embouchure du Burggrabenbach, la limite suit la lisière
+ouest de la forêt de Bremgarten, la Eymattstrasse et la Neue Murtenstrasse jusqu'à l'angle nord-est des
+bains du Weyermannshaus, longe ces derniers vers le sud jusqu'à la ligne du chemin de fer Berne–
+Neuchâtel, la longe jusqu'à la lisière est de la forêt d'Unterholz, suit cette dernière en direction nord jusqu'à
+la cote 519 (carte nationale 1:25 000), puis le Gäbelbach en direction ouest jusqu'à la Grabenmatt au sud
+de la borne no 10 de la limite communale de Frauenkappelen; enfin, elle longe les limites des communes
+politiques de Frauenkappelen et de Wohlen jusqu'à l'embouchure du Burggrabenbach.
+b Kirchgemeinde Bümpliz (paroisse de Bümpliz)
+Cette paroisse est constituée, sur le territoire communal de Berne, par le territoire de Bümpliz situé au sud
+de la ligne du chemin de fer Berne–Neuchâtel. La limite suit cette ligne de chemin de fer, de la lisière est
+
+de la forêt d'Unterholz jusqu'au Stöckacker; puis elle passe àl a limite ouest du dépôt BN, au nord de la
+ligne du chemin de fer Berne–Fribourg, entre les immeubles sis aux nos 176 et 180 de la Freiburgstrasse,
+longe le côté sud de la Weissensteinstrasse, puis la lisière de la forêt du Könizberg jusqu'au sud-ouest du
+terrain de sports de la Bodenweid. A travers la forêt du Könizberg, elle suit la limite de l'ancienne
+commune municipale de Bümpliz (réunie à la commune municipale de Berne) jusqu'au bois de
+Schalenboden, à la cote 602 (carte nationale 1:25 000). Suivant la limite communale de la ville de Berne et
+englobant Hohliebe, Hinterer Rehhag, Bottigenmoos, Stägenwald, Matzenriedwald, Brucheren, Osthang,
+Hollerengraben, Chline Forst et Riedbach, elle atteint la Grabenmatt, au sud de la borne no 10 de la limite
+communale de Frauenkappelen. Elle se dirige ensuite vers le sud jusqu'au Gäbelbach, qu'elle suit en
+direction est jusqu'à la cote 519, pour longer enfin la lisière est de la forêt d'Unterholz en direction sud
+jusqu'à la ligne du chemin de fer Berne–Neuchâtel.
+c Paroisse de l'Eglise française réformée de Berne
+Cette paroisse englobe les arrondissements administratifs de Berne- Mittelland et de la Haute-Argovie
+ainsi que, de l'arrondissement administratif de l'Emmental, les paroisses de Bätterkinden, de Burgdorf, de
+Dürrenroth, de Hasle bei Burgdorf, de Heimiswil, de Hindelbank, de Kirchberg, de Koppigen, de
+Krauchthal, d'Oberburg, d'Utzenstorf et de Wynigen.
+d Kirchgemeinde Frieden (paroisse de la Paix)
+Cette paroisse est constituée, sur le territoire de la commune municipale de Berne, par la partie ouest du
+quartier du Mattenhof et par les trois quartiers suivants: Weissenstein, Fischermätteli et Holligen. Sa limite
+est la suivante: de l'Eymatt par la Wohlenstrasse et, vers le sud, jusqu'au Forsthaus Murtenstrasse no 96
+(non compris). Puis la limite se prolonge vers le sud-ouest, par la gare des marchandises (qui n'est pas
+comprise), va jusqu'à la Bahnstrasse (le crématoire est inclus). Elle suit la Bahnstrasse jusqu'au débouché
+de la Murtenstrasse. Puis elle va en direction de la ville en suivant la Murtenstrasse à l'ouest jusqu'à la
+Murtenstrasse no 1 (immeubles de la Murtenstrasse nos 1 à 85, de la Freiburgstrasse nos 2 et 2a et de la
+Friedbühlstrasse nos 7, 11 et 36 non compris). De l'Inselplatz, elle suit le milieu de la Zieglerstrasse et de
+la Schwarzenburgstrasse jusqu'à la limite communale entre Berne et Köniz; elle suit cette dernière jusqu'à
+l'angle que forment la forêt du Könizberg et le bois du Schalenboden, à la cote 602 (carte nationale 1:25
+000); à travers la forêt du Könizberg, elle suit la limite de l'ancienne commune municipale de Bümpliz
+jusqu'à la Weissensteinstrasse. Après quoi, elle longe le côté sud de la Weissensteinstrasse, passe entre
+les immeubles sis aux nos 176 et 180 de la Freiburgstrasse, passe ensuite au sud de la voie ferrée Berne–
+Fribourg, longe la limite ouest du dépôt BN, passe à l'est des bains du Weyermannshaus et longe la forêt
+de Bremgarten à l'est du débouché de la Stöckackerstrasse dans la Murtenstrasse. Enfin, elle suit la lisière
+ouest de la forêt de Bremgarten jusqu'à la Wohlenstrasse.
+e Kirchgemeinde Heiliggeist (paroisse du St-Esprit)
+Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers à l'ouest de la
+Waisenhausplatz et du Kirchenfeld (Sandrain, Friedheim, Weissenbühl, Mattenhof et Villette) et est
+délimitée comme suit: partant du Kirchenfeldbrücke, la limite suit le cours de l'Aar en amont jusqu'à la
+limite communale Berne/Köniz (Wabern) qu'elle longe en direction du sud-ouest jusqu'à la
+Schwarzenburgstrasse. De là, en direction du nord-est, elle atteint l'Eigerplatz et suit la Zieglerstrasse en
+son milieu jusqu'au débouché de la Murtenstrasse (no 1 non compris). Elle longe ensuite les voies ferrées
+des CFF jusqu'à la Schützenmatte. De là, en direction du nord, elle atteint l'Aar (Eisenbahnbrücke) dont
+elle suit le cours en amont jusqu'au groupe de maisons du Langmauerweg nos 110/112 (non compris),
+traverse la Waisenhausplatz en direction du sud pour atteindre le Palais fédéral (non compris), et longe
+enfin, à l'est, le Münzgraben jusqu'à la Casinoplatz.
+f Kirchgemeinde Johannes (paroisse St-Jean)
+Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers de la Lorraine
+et du Spitalacker, ainsi qu'une partie des quartiers du Breitenrain et du Wyler. Partant d'un point situé à
+200 m environ au-dessus du barrage, la limite passe au nord-est de la dernière maison de la Jurastrasse,
+traverse la Halenstrasse en direction du sud-est, rejoint la Polygonstrasse entre le no 31 et les nos 33/35
+pour aboutir au Polygonbrücke, d'où elle longe les lignes CFF, puis les limites arrière (ouest) des
+immeubles de la Scheibenstrasse et de la Stauffacherstrasse, traverse la Breitenrainplatz et longe la limite
+arrière (sud) des immeubles de la Militärstrasse et de la Rodtmattstrasse jusqu'à la General-Guisan-Platz.
+De là, elle suit, par leur milieu, la Papiermühlestrasse, la Schänzlistrasse et la Sonnenbergstrasse,
+englobe l'Oberweg et la Rabbentalstrasse (entre les nos 69 et 71) et, par le milieu de la Rabbentaltreppe,
+elle atteint l'Altenbergsteg. Enfin, elle suit le cours de l'Aar en aval jusqu'au point situé à 200 m environ audessus du barrage.
+g Kirchgemeinde Markus (paroisse St-Marc)
+Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers du Breitfeld,
+du Wankdorffeld, du Wylergut et du Löchligut, et est délimitée comme suit: partant de l'Aar, elle longe la
+
+limite communale Berne/Ittigen jusqu'à la Papiermühlestrasse; elle suit cette dernière jusqu'à la GeneralGuisan-Platz, puis suit la Rodtmattstrasse (les deux côtés), la Militärstrasse (les deux côtés) jusqu'à la
+Breitenrainplatz, la Stauffacherstrasse (les deux côtés), la Scheibenstrasse (les deux côtés); elle longe
+ensuite les lignes CFF jusqu'au Polygonbrücke, passe entre les nos 31 et 33/35 de la Polygonstrasse,
+traverse la Haldenstrasse en direction nord-ouest et passe au nord-est de la dernière maison de la
+Jurastrasse jusqu'au point situé à quelque 200 m en amont du barrage; de là, elle suit la rive de l'Aar en
+aval jusqu'à la limite communale Berne/Ittigen.
+h Kirchgemeinde Matthäus Bern und Bremgarten (paroisse St-Matthieu)
+Cette paroisse comprend, sur le territoire de la commune municipale de Berne, le territoire sis au nord de
+la Studerstrasse avec prolongement en ligne droite des deux côtés jusqu'à l'Aar, toute la presqu'île de
+l'Enge et l'agglomération du Neubrücke sise au bord de l'Aar côté ville. Elle comprend, en outre, le
+territoire de la commune municipale de Bremgarten.
+i Kirchgemeinde Münster (paroisse de la Collégiale)
+Cette paroisse comprend, sur le territoire de la commune municipale de Berne, la vieille ville et le quartier
+du Kirchenfeld. Elle est délimitée comme suit: partant de la Nydeggasse dont les numéros impairs sont
+inclus, elle atteint le Nydeggtreppe et longe la Junkerngasshalde en ligne droite jusqu'au
+Kirchenfeldbrücke. Ensuite, elle traverse l'Aar pour atteindre le Schwellenmätteli (inclus). Partant de la rive
+droite de l'Aar, elle passe, en ligne droite, par le milieu de la Jungfraustrasse et traverse la Thunplatz
+jusqu'à l'extrémité nord-est du Dählhölzli, dont elle suit la lisière est jusqu'à l'Aar. En direction du nord, elle
+longe alors l'Aar jusqu'au Kirchenfeldbrücke, où elle traverse l'Aar pour atteindre la Casinoplatz. De là, elle
+suit le Münzrain jusqu'au pied du Palais fédéral (inclus), va en direction du nord et en ligne droite à travers
+la Waisenhausplatz jusqu'à l'Aar, atteint le groupe de maisons du Langmauerweg nos 110/112 (inclus),
+puis emprunte la Brunngasshalde et la Postgasshalde jusqu'à la Nydeggasse.
+k Kirchgemeinde Nydegg (paroisse de Nydegg)
+Cette paroisse comprend, sur le territoire de la commune municipale de Berne, la région délimitée de la
+façon suivante: partant de la Papiermühlestrasse, la limite suit la limite communale Berne/Ittigen jusqu'à
+l'extrémité orientale de la forêt de Schermen, puis suit la limite communale Berne/Ostermundigen jusqu'à
+l'extrémité méridionale du Schosshaldenholz, puis le chemin à la lisière de la forêt, la limite sud de la
+propriété du Jugendwohnheim et le Melchenbühlweg jusqu'à la hauteur de l'entrée du Jugendwohnheim;
+puis elle longe, au sud, le groupe de maisons composé des nos 92, 92a et 92b de la Schosshaldenstrasse,
+avant de traverser la cuvette du Wyssloch et l'Egelsee; au sud-est de l'immeuble sis au no 21, elle traverse
+la Muristrasse, suit la limite arrière (nord-ouest) du no 36 de la Muristrasse et des nos 3 à 11 de
+l'Ensingerstrasse et la limite arrière (nord-est) des nos 4 et 2 de la Brunnadernstrasse; après avoir suivi la
+Seminarstrasse et la Habsburgstrasse, elle passe entre les immeubles Alpenstrasse nos 23 et 25 pour
+atteindre la Jungfraustrasse, qu'elle longe jusqu'à la maison sise au no 5 de l'Englische Anlage (limite
+ouest); de là, elle va en ligne droite jusqu'à l'Aar, dont elle longe la rive jusqu'au Schwellenmätteli; elle
+emprunte ensuite l'itinéraire suivant: Kirchenfeldbrücke, Fricktreppe, Badgasse, Bubenbergrain,
+Junkerngasshalde, Nydeggtreppe, Nydegggasse, Schutzmühle (y compris le no 10 de la Postgasse); elle
+traverse ensuite l'Aar en ligne droite, emprunte l'Altenbergstrasse (nos 3 à 120 inclus) jusqu'à
+l'Altenbergsteg, passe par le milieu de la Rabbentaltreppe, entre les nos 69 et 71 jusqu'au milieu de la
+Rabbentalstrasse; elle suit cette rue en direction de l'est jusque devant la maison no 54 dont elle suit la
+limite ouest en amont (en excluant l'Oberweg et les nos 17 à 21 de la Sonnenbergstrasse) jusqu'au milieu
+de la Sonnenbergstrasse; enfin, elle longe la Sonnenbergstrasse, la Schänzlistrasse et la
+Papiermühlestrasse jusqu'à la Worblaufenstrasse.
+l Kirchgemeinde Paulus (paroisse St-Paul)
+Cette paroisse comprend, sur le territoire de la commune municipale de Berne, le quartier de la
+Länggasse, l'Innere Enge et la moitié orientale de la forêt de Bremgarten. Ses limites sont les suivantes:
+au nord: le Wohlensee à l'est de l'embouchure du Burggrabenbach, l'Aar et la Studerstrasse avec
+prolongement en ligne droite, des deux côtés, jusqu'à l'Aar; à l'est: l'Aar; au sud: la ligne CFF; à l'ouest: les
+voies ferrées des CFF jusqu'à la hauteur de la Murtenstrasse no 2 (inclus). La limite se prolonge ensuite
+au-delà de l'Inselplatz jusqu'à la Murtenstrasse no 1, immeuble lié, par la construction, aux immeubles de
+la Freiburgstrasse nos 2 et 2a et de la Friedbühlstrasse nos 7, 11 et 36 (tous compris). En direction de
+l'ouest, elle suit la Murtenstrasse jusqu'à la Bahnstrasse. Du crématoire, elle passe par la gare des
+marchandises (incluse), le Forsthaus (inclus) et, de là, va en ligne droite dans la Wohlenstrasse pour
+retourner au Wohlensee.
+m Kirchgemeinde Petrus (paroisse St-Pierre)
+Cette paroisse comprend, sur le territoire de la commune municipale de Berne, les quartiers de
+
+Brunnadern et du Murifeld, avec les limites suivantes: partant de la limite sud de l'immeuble Waisenhaus,
+la limite de la paroisse suit le chemin en bordure du Schosshaldenholz jusqu'à la Zollgasse; de là, elle suit
+la limite communale Berne/Ostermundigen jusqu'à la voie ferrée Berne–Thoune à l'Innerer Melchenbühl;
+de là, elle suit la limite communale Berne/Muri par la Worbstrasse, l'Egghölzli, l'Elfenau jusqu'à l'Aar, le
+cours de l'Aar, la lisière est de la forêt du Dählhölzli, le Dählenweg, la Thunplatz et la Jungfraustrasse
+jusqu'à la hauteur du no 36; par la limite entre les nos 23 et 25 de l'Alpenstrasse, elle atteint la
+Habsburgstrasse qu'elle suit avant d'emprunter la Seminarstrasse jusqu'à la Brunnadernstrasse; dans
+celle-ci, elle suit la limite arrière des numéros pairs (nord-est) jusqu'au no 11 de l'Ensingerstrasse, la limite
+arrière (nord-ouest) des nos 11 à 3 de l'Ensingerstrasse et du no 36 de la Muristrasse, traverse la
+Muristrasse au sud-est du no 21, l'Egelsee par son axe longitudinal, la cuvette du Wyssloch, passe au sud
+du groupe de maisons composé des nos 92, 92a et 92b de la Schosshaldenstrasse jusqu'au
+Melchenbühlweg au niveau de l'entrée des «Waisenhäuser», suit le tronçon du Melchenbühlweg et la
+limite sud de l'immeuble Waisenhaus jusqu'à la lisière du Schosshaldenholz.
+Paroisses
+
+Communes municipales/communes mixtes
+
+Bernisch und freiburgisch Ferenbalm
+
+Ferenbalm (en outre les communes
+fribourgeoises d'Agriswil, de Ried [en partie], de
+Büchseln, de Gempenach et d'Ulmiz, ainsi que
+Wallenbuch de la commune de Gurmels)
+
+Bernisch und freiburgisch Kerzers
+
+Golaten
+Gurbrü
+Wileroltigen (en outre les communes
+fribourgeoises de Chiètres et de Frasses)
+
+Belp, Belpberg, Toffen
+
+Belp
+Toffen
+
+Bernisch Messen
+
+Etzelkofen
+Mülchi
+Ruppoldsried (arrondissement administratif du
+Seeland)
+Scheunen, arrondissement administratif de BerneMittelland (sans Oberscheunen) (font aussi partie
+de la paroisse de Bernisch- Messen les
+communes soleuroises de Messen, de
+Brunnental, de Balm bei Messen, d'Oberramsern
+et de Gächliwil)
+
+Biglen
+
+Arni
+Biglen
+Landiswil
+
+Bolligen
+
+Bolligen
+
+Frauenkappelen
+
+Frauenkappelen
+
+Gerzensee
+
+Gerzensee
+
+Grafenried-Fraubrunnen
+
+Fraubrunnen
+Grafenried
+Zauggenried
+
+Grosshöchstetten
+
+Bowil
+Grosshöchstetten
+Mirchel
+Oberthal
+Zäziwil
+
+Guggisberg
+
+Guggisberg
+
+Jegenstorf-Urtenen
+
+Iffwil
+Jegenstorf
+Mattstetten
+Münchringen
+De Scheunen, seulement le hameau
+d'Oberscheunen
+Urtenen-Schönbühl
+Zuzwil (BE)
+
+Ittigen
+
+Ittigen
+
+Kehrsatz
+
+Kehrsatz
+
+Kirchdorf
+
+Gelterfingen
+Jaberg
+Kienersrüti (arrondissement administratif de
+Thoune)
+Kirchdorf (BE)
+Mühledorf (BE)
+Noflen
+Uttigen (arrondissement administratif de Thoune)
+
+Kirchlindach
+
+Kirchlindach
+
+Köniz
+
+Köniz
+
+Konolfingen
+
+Häutligen
+Konolfingen
+Niederhünigen
+
+Laupen
+
+Kriechenwil
+Laupen
+
+Limpach
+
+Büren zum Hof
+Limpach
+Schalunen
+
+Linden
+
+Linden
+
+Meikirch
+
+Meikirch
+
+Mühleberg
+
+Mühleberg
+
+Münchenbuchsee-Moosseedorf
+
+Deisswil bei Münchenbuchsee
+Diemerswil
+Moosseedorf
+Münchenbuchsee
+Wiggiswil
+
+Münchenwiler-Clavaleyres,
+
+Clavaleyres
+
+Bernisch Murten
+
+Münchenwiler
+
+Münsingen
+
+Allmendingen
+Münsingen
+Rubigen
+Tägertschi
+Trimstein
+
+Muri-Gümligen
+
+Muri bei Bern
+
+Neuenegg
+
+Neuenegg
+
+Oberbalm
+
+Oberbalm
+
+Oberdiessbach
+
+Bleiken bei Oberdiessbach
+Brenzikofen
+Freimettigen
+Herbligen
+Oberdiessbach
+
+Ostermundigen
+
+Ostermundigen
+
+Riggisberg
+
+Riggisberg
+
+Rüeggisberg
+
+Rüeggisberg
+
+Rüschegg
+
+Rüschegg
+
+Schlosswil
+
+Oberhüngigen
+Schlosswil
+
+Schwarzenburg
+
+Schwarzenburg
+
+Stettlen
+
+Stettlen
+
+Thurnen
+
+Burgistein (arrondissement administratif de
+Thoune)
+Kaufdorf
+Kirchenthurnen
+Lohnstorf
+Mühlethurnen
+Rümligen
+
+Vechigen
+
+Vechigen
+
+Walkringen
+
+Walkringen
+
+Wichtrach
+
+Kiesen
+Oppligen
+Wichtrach
+
+Wohlen bei Bern
+
+Wohlen bei Bern
+
+Worb
+
+Worb
+
+Zimmerwald
+
+Niedermuhlern
+Wald (BE)
+
+Zollikofen
+
+Zollikofen
+
+5. Région administrative de l'Oberland
+5.1 Arrondissement administratif de Thoune
+Paroisses
+
+Communes municipales/communes mixtes
+
 Amsoldingen
 
 Amsoldingen
@@ -1142,17 +1065,22 @@ Pohlern
 Buchen
 
 Homberg
+Horrenbach-Buchen (sans Inner-Horrenbach, à
+l'est du Hutgraben, qui fait partie de la paroisse de
+Schwarzenegg); la paroisse de Buchen comprend
+en outre le hameau de Reust de la commune de
+Sigriswil.
 Teuffenthal (BE)
-Horrenbach-Buchen
-(sans Inner-Horrenbach, à l'est du Hutgraben, qui
-fait partie de la paroisse de Schwarzenegg); la
-paroisse de Buchen comprend en outre le
-hameau de Reust, de la commune de Sigriswil.
 
 Buchholterberg
 
 Buchholterberg
 Wachseldorn
+
+Gurzelen-Seftigen
+
+Gurzelen
+Seftigen
 
 Heimberg
 
@@ -1164,19 +1092,24 @@ Heiligenschwendi
 Hilterfingen
 Oberhofen am Thunersee
 
+Reutigen
+
+Niederstocken
+Oberstocken
+Reutigen
+
 Schwarzenegg
 
 Eriz
 Oberlangenegg
 Unterlangenegg
-Inner-Horrenbach, à l'est du Hutgraben
-(qui fait partie de la commune de HorrenbachBuchen)
+Inner-Horrenbach, à l'est du Hutgraben (qui fait
+partie de la commune de Horrenbach- Buchen)
 
 Sigriswil
 
-Sigriswil
-(sans le hameau de Reust, qui est rattaché à la
-paroisse de Buchen)
+Sigriswil (sans le hameau de Reust qui est
+rattaché à la paroisse de Buchen)
 
 Steffisburg
 
@@ -1189,262 +1122,191 @@ Thierachern
 Uebeschi
 Uetendorf
 
-Ville de Thoune et commune de Schwendibach: paroisse générale de Thoune, englobant les paroisses
-suivantes:
-a
-
-Kirchgemeinde Thun-Stadt
-Cette paroisse comprend le centre de la ville avec les quartiers extérieurs de Seefeld, Hohmad,
-Schönau, quartier ouest, Hübeli, Lauenen, Blümlimatt, Hofstetten et Ried, attenants aux
-paroisses de Strättligen, Lerchenfeld et Goldiwil-Schwendibach, ainsi qu'aux communes de
-Steffisburg et Hilterfingen.
-
-b
-
-Kirchgemeinde Thun-Strättligen [Teneur du 16. 4. 2003]
+Ville de Thoune et commune de Schwendibach: paroisse générale de Thoune, englobant les
+paroisses suivantes:
+a Kirchgemeinde Thun-Stadt
+Cette paroisse comprend le centre de la ville avec les quartiers extérieurs de Seefeld, de Hohmad, de
+Schönau, du quartier ouest, de Hübeli, de Lauenen, de Blümlimatt, de Hofstetten et de Ried attenants aux
+paroisses de Strättligen, de Lerchenfeld et de Goldiwil-Schwendibach, ainsi qu'aux communes de
+Steffisburg et de Hilterfingen.
+b Kirchgemeinde Thun-Strättligen
 Cette paroisse comprend le territoire de l'ancienne commune de Strättligen au sud de la ligne
-Kanderkiesareal-Schadaustrasse-Thalackerstrasse-Burgerweg-Tiefgraben-LeubankBurgerallmend et Thuner Allmend, en outre les quartiers de Scherzligen, Dürrenast, Thalacker,
-Neufeld, Allmendingen, Buchholz, Schoren et Gwatt, attenants au lac de Thoune, aux paroisses
-de Thun-Stadt et de Lerchenfeld, ainsi qu'aux communes de Spiez, Zwieselberg, Amsoldingen et
+Kanderkiesareal–Schadaustrasse–Thalackerstrasse– Burgerweg–Tiefgraben–Leubank–Burgerallmend et
+Thuner Allmend, en outre les quartiers de Scherzligen, de Dürrenast, de Thalacker, de Neufeld,
+d'Allmendingen, de Buchholz, de Schoren et de Gwatt, attenants au lac de Thoune, aux paroisses de
+Thun-Stadt et de Lerchenfeld, ainsi qu'aux communes de Spiez, de Zwieselberg, d'Amsoldingen et de
 Thierachern.
+c Kirchgemeinde Lerchenfeld
+Cette paroisse comprend le quartier de Lerchenfeld, séparé par la Kleine Allmend et la Thuner Allmend,
+attenants à l'Aar, aux paroisses de Thun-Stadt et de Strättligen, ainsi qu'aux communes de Thierachern et
+d'Uetendorf.
+d Kirchgemeinde Goldiwil-Schwendibach
+Cette paroisse comprend Goldiwil ob dem Wald (Grüsisbergwald) et le territoire de la commune de
+Schwendibach, attenant à la paroisse de Thun-Stadt, ainsi qu'aux communes de Steffisburg, de Homberg
+et de Heiligenschwendi.
+e Paroisse française de Thoune
+Cette paroisse englobe les arrondissements administratifs de Frutigen et du Bas-Simmental, d'InterlakenOberhasli, du Haut-Simmental et de Gessenay, de Thoune ainsi que les paroisses de l'arrondissement
+administratif de l'Emmental d'Affoltern i. E., d'Eggiwil, de Langnau i. E., de Lauperswil, de Lützelflüh, de
+Röthenbach im Emmental, de Rüderswil, de Rüegsau, de Schangnau, de Signau, de Sumiswald, de
+Trachselwald, de Trub, de Trubschachen et de Wasen i. E.
+Paroisses
 
-c
+Communes municipales/communes mixtes
 
-Kirchgemeinde Lerchenfeld
-Cette paroisse comprend le quartier de Lerchenfeld, séparé par la Kleine Allmend et la Thuner
-Allmend, attenants à l'Aar, aux paroisses de Thun-Stadt et de Strättligen, ainsi qu'aux communes
-de Thierachern et d'Uetendorf.
+Wattenwil-Forst
 
-d
+Forst
+Wattenwil
 
-Kirchgemeinde Goldiwil-Schwendibach
-Cette paroisse comprend Goldiwil ob dem Wald (Grüsisbergwald) et le territoire de la commune
-de Schwendibach, attenant à la paroisse de Thun-Stadt, ainsi qu'aux communes de Steffisburg,
-Homberg et Heiligenschwendi.
+5.2 Arrondissement administratif du Haut-Simmental et de Gessenay
+Boltigen
 
-e
+Boltigen
 
-Paroisse française de Thoune [Teneur du 16. 4. 2003]
-Cette paroisse comprend tous les fidèles de langue française des districts de Thoune, de
-Berthoud, de Frutigen, d'Interlaken, de l'Oberhasli, du Bas-Simmental, du Haut-Simmental, de
-Gessenay, de Signau et de Trachselwald. [Teneur du 16. 4. 2003]
+Gsteig b. Gstaad
 
-Paroisses:
+Gsteig
 
-Communes:
+Lauenen
 
-25. District de Trachselwald
-Affoltern i. E.
+Lauenen
 
-Affoltern im Emmental
+Lenk
 
-Dürrenroth
+Lenk
 
-Dürrenroth
+Saanen
 
-Eriswil
+Saanen
 
-Eriswil
+St. Stephan
 
-Huttwil
+St. Stephan
 
-Huttwil
+Zweisimmen
 
-Lützelflüh
+Zweisimmen
 
-Lützelflüh, sans le territoire de Lauterbach
-[Teneur du 16. 4. 2003]
+5.3 Arrondissement de Frutigen et du Bas-Simmental
+Adelboden
 
-Rüegsau
+Adelboden
 
-Rüegsau
+Aeschi-Krattigen
 
-Sumiswald
-Cette paroisse comprend la commune municipale de Sumiswald, à l'exception des territoires rattachés à la
-paroisse de Wasen. La limite par rapport à la paroisse de Wasen part de la limite communale SumiswaldDürrenroth, à l'angle nord de l'immeuble feuillet Sumiswald 766; elle suit exclusivement les limites des
-immeubles jusqu'à la limite communale Sumiswald-Trachselwald. Les immeubles feuillets Sumiswald 766,
-63, 522, 466, 485, 531, 137, 727, 232, 62, 218, 135, 772, 610, 676, 316, 669, 670, 597, 330, 394, 230,
-537, 284, 1041, 664, 286, 890 et 231 sont rattachés à la paroisse de Wasen.
-Paroisses:
+Aeschi bei Spiez
+Krattigen
 
-Communes:
+Därstetten
 
-Trachselwald
+Därstetten
 
-Trachselwald
+Diemtigen
 
-Walterswil
+Diemtigen
 
-Walterswil (BE)
+Erlenbach i.S.
 
-Wasen i. E.
+Erlenbach im Simmental
 
-Sumiswald, sans le territoire de la paroisse de
-Sumiswald défini ci-dessus
+Frutigen
 
-Wyssachen
+Frutigen
+Schwandi et Wengi (de la commune de
+Reichenbach im Kandertal)
 
-Wyssachen
+Kandergrund-Kandersteg
 
-26. District de Wangen [Teneur du 29. 4. 2008]
-Herzogenbuchsee [Teneur du 10. 8. 2010]
+Kandergrund
+Kandersteg
 
-Berken
-Bettenhausen
-Graben
-Heimenhausen
-Hermiswil
-Herzogenbuchsee
-Inkwil
-Niederönz
-Ochlenberg
-Thörigen
+Oberwil im Simmental
 
-Niederbipp
+Oberwil im Simmental
 
-Niederbipp
-Walliswil bei Niederbipp
+Reichenbach im Kandertal
 
-Oberbipp
+Reichenbach im Kandertal (sans Schwandi et
+Wengi, qui sont rattachés ecclésiastiquement à la
+paroisse de Frutigen)
 
-Attiswil
-Farnern
-Oberbipp
-Rumisberg
-Wiedlisbach
-Wolfisberg
+Spiez
 
-Seeberg
+Spiez
 
-Seeberg
+Wimmis
 
-Wangen an der Aare
+Wimmis
 
-Walliswil bei Wangen
-Wangen an der Aare
-Wangenried
+5.4 Arrondissement administratif d'Interlaken-Oberhasli
+Beatenberg
 
-Art. 2
-Paroisses générales
-Il existe des paroisses générales réformées évangéliques au sens de l'article 12 de la loi du 6 mai 1945
-sur les Eglises nationales bernoises [RSB 410.11] dans les villes de Berne, de Bienne et de Thoune. Leurs
-limites sont indiquées à l'article premier.
-Art. 3
-Nom des paroisses
-1 Chaque paroisse porte le nom par lequel elle est désignée dans le présent arrêté.
-2 Les imprimés officiels qui n'indiquent pas le nom correct doivent être adaptés.
-3 Une paroisse peut, avec l'autorisation du service compétent de la Direction de la justice, des affaires
+Beatenberg
 
-communales et des affaires ecclésiastiques, introduire un nom différent dans son règlement d'organisation
-et d'administration.
-4 Les paroisses de langue française dans la partie germanophone du canton et les paroisses de langue
+Brienz
 
-allemande dans la partie francophone du canton portent un nom dans leur propre langue. Les cures d'une
-minorité linguistique qui font partie d'une paroisse de la majorité peuvent utiliser dans leur correspondance
-officielle une traduction du nom de la paroisse.
+Brienz (BE)
+Brienzwiler
+Hofstetten bei Brienz
+Oberried am Brienzersee
+Schwanden bei Brienz
 
-Art. 4
-Coïncidence des limites paroissiales avec les limites communales
-1 Les limites des paroisses correspondent à celles des communes, pour autant que le présent arrêté et
+Gadmen
 
-des actes législatifs complémentaires n'en disposent pas autrement. La rectification des limites d'une
-commune valent également pour celles de la paroisse.
-2 Si les limites d'une paroisse ne correspondent pas à celles d'une commune, les dispositions suivantes
+Gadmen
 
-s'appliquent:
-a
+Grindelwald
 
-Toute limite de paroisse qui traverse un immeuble doit être rectifiée. La limite rectifiée
-correspondra soit à celle d'un immeuble, soit à une limite naturelle (lit d'un cours d'eau, chemin,
-route, voie ferrée).
+Grindelwald
 
-b
+Gsteig-Interlaken
 
-Les limites tombant sous le coup de la lettre a peuvent être rectifiées par une décision du service
-compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques
-1. si les paroisses concernées et leurs membres jouissant du droit de vote et directement
-touchés par la rectification y consentent expressément,
-2. si les paroisses concernées renoncent à tout partage des impôts paroissiaux et
-3. si le déplacement des limites ne modifie pas réellement la circonscription de paroisses
-au sens de l'article premier.
+Bönigen
+Gsteigwiler
+Gündlischwand
+Interlaken
+Iseltwald
+Lütschental
+Matten bei Interlaken
+Saxeten
+Wilderswil
 
-Art. 5
-Entrée en vigueur
-Le présent arrêté entre en vigueur le 1er janvier 2000.
-Berne, 2 décembre 1999
-Au nom du Grand Conseil,
-la vice-présidente: Keller-Beutler
-le chancelier: Nuspliger
+Guttannen
+
+Guttannen
+
+Habkern
+
+Habkern
+
+Innertkirchen
+
+Innertkirchen
+
+Lauterbrunnen
+
+Lauterbrunnen
+
+Leissigen-Därligen
+
+Därligen
+Leissigen
+
+Meiringen
+
+Hasliberg
+Meiringen
+Schattenhalb
+
+Ringgenberg
+
+Niederried bei Interlaken
+Ringgenberg (BE)
+
+Unterseen
+
+Unterseen
+
 Appendice
-2.12.1999 AGC
-ROB 00–3; en vigueur dès le 1. 1. 2000
-Modifications
-16.4.2003 AGC
-ROB 03–91; en vigueur dès le 1. 1. 2004
-26.11.2003 AGC
-ROB 03–116 (ch. 8); AGC concernant la fusion des communes municipales d'Englisberg et de
-Zimmerwald, de Niederwichtrach et d'Oberwichtrach, la transformation de la commune mixte de Wahlern
-en une commune municipale et en une commune bourgeoise ainsi que la suppression des corporations
-d'alpage d'Erlenbach et de Hintereggen (Oberwil i.S.); en vigueur dès le 1. 1. 2004
-8.8.2006 AGC
-ROB 06–98 (ch. 3); AGC concernant la fusion des communes municipales de Gutenberg et de Madiswil
-en une commune municipale du nom de Madiswil; en vigueur dès le 1. 1. 2007
-16.10.2007 AGC
-ROB 07–138 (ch. 2); AGC concernant la suppression des paroisses réformées évangéliques de langue
-allemande de Corgémont Unteres St. Immertal, Saint-Imier, Moutier et Tavannes; en vigueur dès le 1. 1.
-2008
-16.10.2007 AGC
-ROB 07–139 (ch. 3); AGC concernant la fusion des communes municipales d'Oberönz et de
-Herzogenbuchsee en une commune municipale du nom de Herzogenbuchsee; en vigueur dès le 1. 1.
-2008
-29.4.2008 AGC
-ROB 08–59 (ch. 3); AGC concernant la fusion des communes municipales de Heimenhausen et de
-Wanzwil ainsi que de la commune mixte de Röthenbach bei Herzogenbuchsee en une commune
-
-municipale du nom de Heimenhausen; en vigueur dès le 1. 1. 2009
-5.8.2008 AGC
-ROB 08–105 (ch. 3); AGC concernant la fusion des communes municipales de Riggisberg et de Rüti bei
-Riggisberg en une commune municipale du nom de Riggisberg; en vigueur dès le 1. 1. 2009
-5.8.2008 AGC
-ROB 08–104 (ch. 3); AGC concernant la fusion des communes municipales de Aeschlen et de
-Oberdiessbach en une commune municipale du nom de Oberdiessbach; en vigueur dès le 1. 1. 2010
-14.10.2008 AGC
-ROB 08–112 (ch. 2); AGC concernant la fusion des paroisses réformées évangéliques françaises de
-Bienne-Mâche-Boujean, Bienne-Madretsch et Bienne-Pasquart en une paroisse du nom de Paroisse
-réformée évangélique française de Bienne; en vigueur dès le 1. 1. 2009
-14.10.2008 AGC
-ROB 08–111 (ch. 2); AGC concernant la fusion des paroisses réformées évangéliques d'Orvin, Péry-La
-Heutte et Vauffelin en une paroisse du nom de Paroisse réformée évangélique de Rondchâtel; en vigueur
-dès le 1. 1. 2010
-24.2.2009 AGC
-ROB 09–27 (ch. 4); AGC concernant la fusion des communes municipales de Ballmoos et de Jegenstorf
-en une commune municipale du nom de Jegenstorf; en vigueur dès le 1. 1. 2010
-11.8.2009 AGC
-ROB 09–80 (ch. 2); AGC concernant la fusion des paroisses réformées évangéliques de Ligerz et de
-Twann et Tüscherz-Alfermée en une paroisse réformée évangélique du nom de Kirchgemeinde Pilgerweg
-Bielersee; en vigueur dès le 1. 1. 2010
-11.8.2009 AGC
-ROB 09–82 (ch. 2); AGC concernant la fusion des paroisses réformées évangéliques Kirchgemeinde BielBözingen, Kirchgemeinde Biel-Madretsch, Kirchgemeinde Biel-Mett et Kirchgemeinde Biel-Stadt en une
-paroisse du nom de Deutschsprachige evangelisch-reformierte Kirchgemeinde Biel; en vigueur dès le 1. 1.
-2010
-13.10.2009 AGC
-ROB 09–107 (ch. 3); AGC concernant la fusion des communes municipales d'Untersteckholz et de
-Langenthal en une commune municipale du nom de Langenthal; en vigueur dès le 1. 1. 2010
-27.4.2010 AGC
-ROB 10–42 (ch. 3); AGC concernant la fusion des communes municipales de Kleindietwil, de Leimiswil et
-de Madiswil en une commune municipale du nom de Madiswil; en vigueur dès le 1. 1. 2011
-10.8.2010 AGC
-ROB 10–110 (ch. 3); AGC concernant la fusion des communes municipales de Bettenhausen et de
-Bollodingen en une commune municipale du nom de Bettenhausen; en vigueur dès le 1. 1. 2011
-19.10.2010 AGC
-ROB 10–111 (ch. 4); AGC concernant la fusion des communes municipales de Wahlern et d'Albligen en
-une commune municipale du nom de Schwarzenburg; en vigueur dès le 1. 1. 2011
-25.11.2010 AGC
-ROB 10–112 (ch. 3); AGC concernant la fusion des communes municipales de Busswil et de Lyss en une
-commune municipale du nom de Lyss; en vigueur dès le 1. 1. 2011
-22.2.2011 AGC
-ROB 11–32; AGC concernant le passage des membres de la commune municipale de Zauggenried de la
-paroisse de Jegenstorf-Urtenen à celle de Grafenried-Fraubrunnen; en vigueur dès le 1. 1. 2012
-14.12.2011 L
-ROB 12–7 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
-vigueur dès le 1. 1. 2012
+6.6.2012 AGC
+ROB 12–88; en vigueur dès le 1. 1. 2013
