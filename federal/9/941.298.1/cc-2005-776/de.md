@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/776"
 title: "Verordnung vom 23. November 2005 über die Eich- und Kontrollgebühren im Messwesen (Eichgebührenverordnung, EichGebV)"
 short: "EichGebV"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20110701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/776/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-776-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,20 +14,20 @@ format: "pdf"
 Verordnung
 über die Eich- und Kontrollgebühren im Messwesen
 (Eichgebührenverordnung, EichGebV1)
-vom 23. November 2005 (Stand am 1. Juli 2011)
+vom 23. November 2005 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 20 des Bundesgesetzes vom 9. Juni 19772 über das Messwesen,
+gestützt auf Artikel 19 des Messgesetzes vom 17. Juni 20112 (MessG),3
 verordnet:
-Art. 1
+Art. 14
 
 Gegenstand
 
 1 Diese
 
 Verordnung regelt die Gebühren, welche die kantonalen Fachstellen im
-Messwesen (Eichämter) und die nach der Eichstellenverordnung vom 25. Juni 19803
-ermächtigten Eichstellen erheben:
+Messwesen (Eichämter) und die nach der Verordnung vom 7. Dezember 20125 über
+die Zuständigkeiten im Messwesen ermächtigten Eichstellen erheben:
 a.
 
 für die Eichung und die Kontrolle von Messmitteln;
@@ -37,11 +37,10 @@ b.
 für Kontrollen, die ergeben, dass bei Fertigpackungen und im Offenverkauf
 gegen Vorschriften verstossen wird.
 
-2 Wird
+2 Wird die Eichung vom Eidgenössischen Institut für Metrologie (METAS) durch-
 
-die Eichung vom Bundesamt für Metrologie (METAS) durchgeführt, so
-berechnen sich die Gebühren nach der Verordnung vom 5. Juli 2006 4 über die
-Gebühren des Bundesamtes für Metrologie.5
+geführt, so berechnen sich die Gebühren nach der Verordnung vom 5. Juli 20066 über
+die Gebühren des Eidgenössischen Instituts für Metrologie.
 Art. 2
 
 Gebührenpflicht
@@ -56,16 +55,9 @@ b.
 
 für Kontrollen im Rahmen der Prüfung der Messbeständigkeit von Messmitteln;
 
-c.
-
-für die Nachschau oder die nachträgliche Kontrolle (Marktüberwachung) von
-Messmitteln bei Verstössen gegen die Vorschriften;
-
-d.
-
-bei Verstössen nach Artikel 30 der Deklarationsverordnung vom 8. Juni
-1998 6 für präventive Kontrollen oder die nachträgliche Kontrolle Marktüberwachung) von Fertigpackungen sowie für die Überwachung des Offenverkaufs.
-
+c.7 für die nachträgliche Kontrolle nach Artikel 12 MessG bei Verstössen gegen
+die Vorschriften;
+d.8 für die Kontrollen nach den Artikeln 35 und 36 der Mengenangabeverordnung vom 5. September 20129 (MeAV) bei Verstössen gegen die Vorschriften.
 AS 2005 5655
 1
 Abkürzung eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011
@@ -73,20 +65,25 @@ Abkürzung eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. J
 2
 SR 941.20
 3
-[AS 1980 932, 1983 1055 Art. 4 Bst. f, 1997 2761. AS 2006 1643 Art. 13]. Siehe heute: die
-V vom 15. Febr. 2006 (SR 941.293).
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
 4
-SR 941.298.2
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
 5
-Fassung gemäss Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4787).
+SR 941.206
 6
-SR 941.281
+SR 941.298.2
+7
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
+8
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
+9
+SR 941.204
 
 1
 
 941.298.1
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 2 Gebühren haben zu entrichten:
 
@@ -95,10 +92,8 @@ a.
 die Verwenderin eines Messmittels in den Fällen nach Absatz 1 Buchstaben a,
 b und c; solidarisch mit ihr haftet die Eigentümerin;
 
-b.
-
-die Herstellerin oder Importeurin von Fertigpackungen oder die für die Verkaufsstelle verantwortliche Person in den Fällen nach Absatz 1 Buchstabe d.
-
+b.10 die nach Artikel 32 MeAV verantwortlichen Personen in den Fällen nach
+Absatz 1 Buchstabe d.
 Art. 3
 
 Festlegung der Gebühren
@@ -108,7 +103,7 @@ Festlegung der Gebühren
 3 Ist das Messmittel nicht im Anhang aufgeführt, so wird eine Gebühr nach Zeitauf-
 
 wand erhoben.
-Art. 3a7
+Art. 3a11
 
 Anpassung an die Teuerung
 
@@ -146,10 +141,12 @@ b.
 
 3 Er wird gesondert ausgewiesen.
 
-7
+10
+11
 
 2
 
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
 Eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4787).
 
 Eichgebührenverordnung
@@ -226,33 +223,36 @@ Gründe vorliegen, so können eine Gebühr nach Zeitaufwand, gegebenenfalls ein
 Überzeitzuschlag und Auslagen verrechnet werden.
 Art. 8
 
-Abgeltungen für Kantone und METAS
+Abgeltungen für die Kantone und das METAS12
 
 1 Die Eichämter liefern von den erhobenen Gebühren folgende Anteile ab:
 
 a.
 
+12
+
 5 Prozent an den Kanton für die Amortisation der vom METAS vorgeschriebenen Ausrüstung und weiterer für die Arbeit benötigter Mittel, insbesondere der EDV-Ausrüstung;
 
-b.
-
-5 Prozent an METAS als Abgeltung für die Leistungen, die dieses zu Gunsten
-der von den Eichämtern weiterverrechenbaren Tätigkeiten erbringt.
+Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7243).
 
 3
 
 941.298.1
+b.
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-2 Die Eichstellen liefern METAS die im Anhang festgelegten Anteile der von ihnen
+5 Prozent an das METAS13 als Abgeltung für die Leistungen, die dieses zu
+Gunsten der von den Eichämtern weiterverrechenbaren Tätigkeiten erbringt.
 
-erhobenen Eichgebühren ab zur Abgeltung der Leistungen, die METAS für ihre
-ordentliche Betreuung erbringt.
-3 Die Eichämter und Eichstellen legen METAS Rechenschaft ab über die nach dieser
+2 Die Eichstellen liefern dem METAS die im Anhang festgelegten Anteile der von
 
-Verordnung erhobenen Gebühren. METAS kann die Recht- und Ordnungsmässigkeit
-der Gebührenerhebung überprüfen oder von Dritten überprüfen lassen sowie Weisungen über die Gebührenablieferung erlassen.8
+ihnen erhobenen Eichgebühren ab zur Abgeltung der Leistungen, die das METAS für
+ihre ordentliche Betreuung erbringt.
+3 Die Eichämter und Eichstellen legen dem METAS Rechenschaft ab über die nach
+
+dieser Verordnung erhobenen Gebühren. Das METAS kann die Recht- und Ordnungsmässigkeit der Gebührenerhebung überprüfen oder von Dritten überprüfen
+lassen sowie Weisungen über die Gebührenablieferung erlassen.14
 Art. 9
 
 Vorschuss
@@ -291,27 +291,30 @@ Art. 13
 
 Aufhebung bisherigen Rechts
 
-Die Eichgebühren-Verordnung vom 30. Oktober 19859 wird aufgehoben.
-Art. 14
+Die Eichgebühren-Verordnung vom 30. Oktober 198515 wird aufgehoben.
 
-Übergangsbestimmung
-
-Für Eichungen und Kontrollen, die beim Inkrafttreten dieser Verordnung noch nicht
-abgeschlossen sind, gelten die Gebühren nach bisherigem Recht.
-
-8
-9
+13
+14
+15
 
 4
 
+Ausdruck gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 7243). Die Änd. wurde im ganzen Text vorgenommen.
 Eingefügt durch Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Jan. 2011 (AS 2009 4787).
 [AS 1985 1740, 1993 134, 1999 133, 2003 3531]
 
 Eichgebührenverordnung
 
-Art. 15
+Art. 14
 
 941.298.1
+
+Übergangsbestimmung
+
+Für Eichungen und Kontrollen, die beim Inkrafttreten dieser Verordnung noch nicht
+abgeschlossen sind, gelten die Gebühren nach bisherigem Recht.
+Art. 15
 
 Inkrafttreten
 
@@ -321,9 +324,9 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 941.298.1
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Anhang10
+Anhang16
 (Art. 3, 4 und 8)
 
 Eich- und Kontrollgebühren
@@ -409,7 +412,7 @@ Inhaltskategorie in dm3
 über
 über
 über
-10
+16
 
 6
 
@@ -555,7 +558,7 @@ je Zähler Fr. 246.40
 
 941.298.1
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 3.2.4.2 Stationäre Messanlagen für die Befüllung oder
 Entleerung von Transportzisternen
@@ -686,22 +689,23 @@ Entnahme oder das Hinzufügen von Justiermaterial darf auf den
 Gebühren nach den Ziffern 4.1–4.3 ein Zuschlag bis 80 Prozent erhoben
 werden.
 
-4.6
-
-Grössere Arbeiten wie Reinigen von Gewichtstücken oder Eingiessen von
-
 8
 
 941.298.1
 
 Eichgebührenverordnung
 
+4.6
+
+Grössere Arbeiten wie Reinigen von Gewichtstücken oder Eingiessen von
 Blei sind in den Gebühren nach den Ziffern 4.1–4.4 nicht inbegriffen und
 werden nach Zeit- und Materialaufwand als Auslagen getrennt verrechnet.
+
 4.7
 
 Bei der Eichung von Gewichtstücken Klasse F1 und E2 durch Eichstellen
-beträgt der Gebührenanteil für METAS 10 Prozent der verrechneten Eichgebühren, jedoch höchstens 2.80 Franken pro Gewichtstück.
+beträgt der Gebührenanteil für das METAS 10 Prozent der verrechneten
+Eichgebühren, jedoch höchstens 2.80 Franken pro Gewichtstück.
 
 5
 
@@ -843,6 +847,12 @@ nach Zeitaufwand
 
 Die Eichgebühren betragen ohne Kosten für Kalibrier- und Referenzgase
 und zugemietete Spezialmessgeräte für:
+9
+
+941.298.1
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 6.1
 
 Messgeräte für Gasgemischanteile
@@ -850,11 +860,6 @@ Messgeräte für Gasgemischanteile
 je Gerät
 
 Fr. 154.—
-9
-
-941.298.1
-
-Handel
 
 6.2
 
@@ -878,11 +883,9 @@ Gasmengenmessgeräte
 Die Eichgebühren betragen für:
 
 7.1
-
-Zähler
-
 7.1.1
 
+Zähler
 Gaszähler mit verformbaren Trennwänden
 Nenndurchfluss in m3/h
 
@@ -951,26 +954,19 @@ Die Gebühren für die Eichung unter Hochdruck werden nach Zeitaufwand
 erhoben.
 7.2
 
+7.3
+
 Mengenumwerter, einschliesslich Messteil
 für den Zustand des Gases
 Ersteichung mit vorangehender Messung
 Nacheichung am Einsatzort
 Nachprüfung von p-, t- und k-Faktor an
 elektronischen Mengenumwertern
-
-je Stück Fr.
-
-732.60
-292.60
-220.—
-
-7.3
-
 Hochdruck-Erdgaszapfsäulen
 
 7.4
 
-Gebührenanteile für METAS
+Gebührenanteile für das METAS
 
 7.4.1
 7.4.2
@@ -978,23 +974,28 @@ Gebührenanteile für METAS
 Messgeräte nach Ziffer 7.1
 Messgeräte nach Ziffer 7.2
 
-8
+10
 
-Messgeräte für elektrische Energie und Leistung
+je Stück Fr.
 
+732.60
+292.60
+220.—
 nach Zeitaufwand
 30 % der Eichgebühr
 20 % der Eichgebühr
-
-Die Höhe der durch die Eichstellen erhobenen Gebühr für die Erst- oder
-10
 
 941.298.1
 
 Eichgebührenverordnung
 
+8
+
+Messgeräte für elektrische Energie und Leistung
+Die Höhe der durch die Eichstellen erhobenen Gebühr für die Erst- oder
 Nacheichung hängt von der Anzahl der zu prüfenden Funktionen ab und setzt
 sich aus Grundgebühr, Zuschlägen und Abzügen zusammen.
+
 8.1
 
 Zähler
@@ -1103,6 +1104,12 @@ Produkt aus Stückzahl mal Stückgebühr.
 Bei der Prüfung
 von total
 
+1 bis 2 Stück
+3 bis 10 Stück
+11 bis 20 Stück
+21 bis 40 Stück
+über 40 Stück
+
 Sockelgebühr in % der kumulierten
 Gebühr nach den Ziffern 8.1.1–8.1.3
 
@@ -1121,11 +1128,11 @@ Gebühr nach den Ziffern 8.1.1–8.1.3
 60 %
 55 %
 
-1 bis 2 Stück
-3 bis 10 Stück
-11 bis 20 Stück
-21 bis 40 Stück
-über 40 Stück
+11
+
+941.298.1
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 8.2
 
@@ -1135,14 +1142,7 @@ Wandler
 
 Grundgebühr für alle Wandlerarten
 
-je Stück Fr. 89.10
-11
-
-941.298.1
-
 8.2.2
-
-Handel
 
 Zuschläge für Wandler
 Für Wandler mit einer Nennfrequenz von 50 Hz und genormten Sekundärspannungen und Sekundärströmen gelten die nachstehenden Zuschläge in
@@ -1166,6 +1166,8 @@ bis
 170 kV bis
 300 kV bis
 420 kV
+
+je Stück Fr. 89.10
 
 mit Prüfeinrichtungen
 der Eichstelle
@@ -1263,21 +1265,10 @@ Produkt aus Stückzahl mal Stückgebühr.
 Bei der Prüfung von
 total
 
-Sockelgebühr in % der kumulierten
-Stückgebühr in % der kumulierten
-Gebühr nach den Ziffern 8.2.1–8.2.2.2. Gebühr nach den Ziffern 8.2.1–8.2.2.2
-
 1 bis 3 Stück
 4 bis 9 Stück
 10 bis 18 Stück
 über 18 Stück
-8.3
-
-Statistisches Prüfverfahren für Zähler
-
-8.3.1
-
-Grundsatz
 
 12
 
@@ -1287,6 +1278,10 @@ Grundsatz
 
 nur Spannungswandler,
 für jede weitere Messwicklung zusätzlich
+
+Sockelgebühr in % der kumulierten
+Stückgebühr in % der kumulierten
+Gebühr nach den Ziffern 8.2.1–8.2.2.2. Gebühr nach den Ziffern 8.2.1–8.2.2.2
 
 0%
 50 %
@@ -1302,6 +1297,13 @@ für jede weitere Messwicklung zusätzlich
 
 Eichgebührenverordnung
 
+8.3
+
+Statistisches Prüfverfahren für Zähler
+
+8.3.1
+
+Grundsatz
 Für die administrative Betreuung und für die Messung der Stichproben hat
 der Auftraggeber der Eichstelle eine Gebühr zu entrichten. Diese Gebühr
 wird jedes Mal fällig, wenn das entsprechende Los einer Stichprobenprüfung
@@ -1309,6 +1311,7 @@ unterzogen wird und ist unabhängig vom Resultat der Prüfung.
 Die Höhe der Gebühr richtet sich nach der Anzahl Zähler eines Auftraggebers in einem Los. Sie setzt sich zusammen aus der entsprechenden
 Sockelgebühr plus dem Produkt aus Stückzahl mal Stückgebühr nach
 untenstehender Tabelle.
+
 8.3.2
 
 Gebühr pro Auftraggeber und Los
@@ -1338,7 +1341,7 @@ Grundgebühr nach Ziffer 8.1.1
 
 8.4
 
-Gebührenanteile für METAS
+Gebührenanteile für das METAS
 
 8.4.1
 
@@ -1363,7 +1366,7 @@ Bei jeder Stichprobenprüfung eines Loses ist für jeden im Los enthaltenen
 Zähler, unabhängig vom Resultat der Prüfung, ein Anteil von 4 Prozent der
 Grundgebühr nach Ziffer 8.1.1 zu entrichten.
 Solange Zähler dem statistischen Prüfverfahren unterstellt bleiben, sind für
-die Nacheichung dieser Zähler keine weiteren Anteile an METAS
+die Nacheichung dieser Zähler keine weiteren Anteile an das METAS
 abzuliefern.
 
 9
@@ -1396,6 +1399,12 @@ ab 20 Stück
 26 %
 je Stück Fr.
 
+13
+
+941.298.1
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 9.2
 
 Wärme- und Kälterechner
@@ -1407,11 +1416,6 @@ Wärme- und Kälterechner
 Temperaturfühler, je Paar
 
 110.—
-13
-
-941.298.1
-
-Handel
 
 9.4
 
@@ -1443,7 +1447,7 @@ Wärmezähler für überhitzten Dampf
 9.7
 
 Gebührenanteile der Messgeräte nach Ziffer 9 für
-METAS
+das METAS
 
 10
 
@@ -1474,8 +1478,6 @@ Die Eichgebühren betragen für:
 
 10.3
 
-10.4
-
 14
 
 Strahlenschutzmessgeräte für externe Strahlung
@@ -1489,8 +1491,6 @@ Fussmonitore für bis zu 4 Nuklide
 Geräte mit höheren Anforderungen
 (Hand- und Fussmonitore für mehr als 4 Nuklide,
 Wäschemonitore, Ganzkörpermonitore)
-Elektronische Radongasmessgeräte
-nur ein Messpunkt während der jährlichen
 
 je Stück Fr.
 
@@ -1516,12 +1516,16 @@ je Stück Fr.
 
 Eichgebührenverordnung
 
-Vergleichsmessung der Eichstelle
-Eichung in allen anderen Fällen
-10.5
+10.4
 
+Elektronische Radongasmessgeräte
+nur ein Messpunkt während der jährlichen
+Vergleichsmessung der Eichstelle
 330.—
+Eichung in allen anderen Fällen
 nach Zeitaufwand
+
+10.5
 
 Aktivitätsmessgeräte
 (Prinzip Schachtionisationskammer)
@@ -1553,7 +1557,7 @@ in bis zu fünf Nuklideinstellungen
 
 10.6
 
-Gebührenanteile für METAS
+Gebührenanteile für das METAS
 
 10.6.1 Messgeräte nach den Ziffern 10.1 – 10.5.2
 
@@ -1575,17 +1579,16 @@ zusätzlich verrechnet.
 
 11.2
 
-Gebührenanteil für METAS
+Gebührenanteil für das METAS
 
 12
 
 Akustische Messgeräte
+Die Eichgebühren je Gerät betragen für:
 
 je geeichtes Gerät
 
 Fr. 110.—
-
-Die Eichgebühren je Gerät betragen für:
 
 Ersteichung Fr.
 
@@ -1662,21 +1665,21 @@ Audiometrische Anlagen
 
 539.—
 
+15
+
+941.298.1
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 12.9
 
-Gebührenanteile für METAS
+Gebührenanteile für das METAS
 Anteil für die jährliche Kontrolle pro Eichstelle und Jahr
 Fr. 1500.—
 Anteil für jedes geeichte Gerät
 7,5 % der Eichgebühr
 
-15
-
-941.298.1
-
 13
-
-Handel
 
 Strassenverkehrsmessgeräte
 Die Eichgebühren betragen für:
@@ -1726,7 +1729,7 @@ erweiterte Prüfsysteme
 
 13.7
 
-Gebührenanteile für METAS
+Gebührenanteile für das METAS
 
 13.7.1 Messgeräte nach den Ziffern 13.1 – 13.5
 Anteil für die jährliche Kontrolle pro Eichstelle und Jahr
@@ -1738,7 +1741,6 @@ Anteil für jedes geeichte Gerät
 14
 
 Abgasmessmittel für Feuerungsanlagen
-Die Eichgebühren betragen für:
 
 14.1
 
@@ -1756,6 +1758,8 @@ NO2
 14.2
 
 Gebührenanteile für das METAS
+
+Die Eichgebühren betragen für:
 
 16
 
