@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordonnance du 23 novembre 2005 sur la production primaire (OPPr)"
 short: "OPPr"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la production primaire
 916.020
 
 (OPPr)
-du 23 novembre 2005 (Etat le 1er janvier 2012)
+du 23 novembre 2005 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -96,7 +96,7 @@ a.
 
 qui vendent exclusivement leurs produits primaires à des consommateurs
 directement ou par l’intermédiaire de commerces locaux pratiquant la vente
-au détail, ou
+au détail; ou
 
 b.5 qui n’ont pas droit au versement des payements directs selon l’art. 18 de
 l’ordonnance du 7 décembre 1998 sur les payements directs6 et qui ne doivent pas être enregistrées selon l’art. 7 ou 18a de l’ordonnance du 27 juin
@@ -162,8 +162,9 @@ f.
 
 lors de l’arrivée de nouveaux animaux dans un cheptel, des mesures de sécurité soient prises contre la contamination par des maladies.
 
-4 Le Département fédéral de l’économie établit les exigences concernant:
+4 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)8
 
+établit les exigences concernant:
 a.
 
 la production de produits primaires;
@@ -182,8 +183,7 @@ Traçabilité
 1 Les exploitations actives dans la production primaire doivent être en tout temps en
 
 mesure de renseigner, à l’aide de documents écrits, les organes de contrôle sur les
-destinataires de leurs produits primaires et sur les fournisseurs des moyens de production utilisés. Le Département fédéral de l’économie désigne ces moyens de
-production.
+destinataires de leurs produits primaires et sur les fournisseurs des moyens de production utilisés. Le DEFR désigne ces moyens de production.
 2 La traçabilité n’est pas exigée pour les livraisons directes aux consommateurs ou
 
 aux commerces locaux pratiquant la vente au détail.
@@ -223,6 +223,12 @@ tées.
 présente ordonnance soient intégrés aux contrôles effectués en vertu des législations
 sur l’agriculture, les épizooties et les produits thérapeutiques.
 
+8
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
 3
 
 916.020
@@ -231,7 +237,7 @@ Agriculture
 
 3 Ils peuvent associer à l’exécution des contrôles tout organe accrédité conformé-
 
-ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»8 ou à toute autre
+ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»9 ou à toute autre
 norme plus pertinente aux fins des tâches déléguées en question et présentant les
 garanties de compétence et d’indépendance; les activités de contrôle de l’organe
 associé sont supervisées par sondage.
@@ -241,17 +247,17 @@ d’un audit ou d’une inspection que ces organes ne s’acquittent pas correct
 tâches qui leur ont été déléguées, la délégation peut être retirée. Le cas échéant, la
 délégation est retirée sans délai si l’organe de contrôle ne prend pas en temps utile
 des mesures correctives adéquates.
-Art. 89
+Art. 810
 
 Exigences auxquelles les contrôles doivent satisfaire
 
 1 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
 
 ves aux contrôles sont régis par l’ordonnance du 26 octobre 2011 sur la coordination
-des contrôles10.
+des contrôles11.
 2 Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans
 
-les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative11, ils doivent se récuser.
+les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative12, ils doivent se récuser.
 3 Les services cantonaux compétents ordonnent des mesures appropriées lorsque les
 
 dispositions de la présente ordonnance ne sont pas respectées.
@@ -264,19 +270,19 @@ Compétence des offices fédéraux
 et l’Office fédéral de la santé publique, surveille l’exécution des prescriptions sur la
 production primaire dans les cantons. Il peut édicter des instructions sur les contrôles
 après avoir consulté les autorités cantonales compétentes. Les dispositions figurant à
-l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait12 sont réservées.13
+l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait13 sont réservées.14
 2 Après
 
 avoir consulté les autorités cantonales compétentes, l’Office fédéral de
 l’agriculture établit avec l’Office vétérinaire fédéral et l’Office fédéral de la santé
 publique un programme de contrôle national pluriannuel.
 
-8
 9
 10
 11
 12
 13
+14
 
 4
 
@@ -320,14 +326,14 @@ organisations intervenant dans la gestion des crises.
 
 des autorités compétentes ou sur la base des résultats d’exercices de préparation aux
 situations de crise.
-Art. 1114
+Art. 1115
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-14
+15
 
 Abrogé par le ch. IV 63 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
