@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.115"
 title: "Verordnung über die Verwaltung des Vermögens"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/3555/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/3556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1065"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Verwaltung des Vermögens (VVV)
-Vom 29. Juni 2005 (Stand 1. Februar 2012)
+Vom 29. Juni 2005 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1), § 21 Abs. 5 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom
@@ -45,6 +45,7 @@ SAR 612.100
 SAR 612.110
 SAR 153.100
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2005 S. 339
 
 1
@@ -53,8 +54,9 @@ AGS 2005 S. 339
 § 2
 Wertschriften, Depositen, Darlehen und Beteiligungen
 1
-Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle,
-die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz sorgen dafür, dass die ihnen treuhänderisch anvertrauten Wertschriften, Depositen, Darlehen und Beteiligungen entsprechend den damit verbundenen Auflagen verwaltet werden. Der Regierungsrat erlässt ergänzende Weisungen. *
+Das Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle, die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und
+Datenschutz sorgen dafür, dass die ihnen treuhänderisch anvertrauten Wertschriften,
+Depositen, Darlehen und Beteiligungen entsprechend den damit verbundenen Auflagen verwaltet werden. Der Regierungsrat erlässt ergänzende Weisungen. *
 2
 Die Wertpapiere und Darlehensverträge werden dem Departement Finanzen und
 Ressourcen zur Aufbewahrung übergeben.
@@ -63,8 +65,8 @@ Das Departement Finanzen und Ressourcen besorgt die Bilanzierung. Ihm sind alle
 dafür erforderlichen Unterlagen zuzustellen.
 § 3
 Guthaben
-Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle,
-die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz stellen die Überwachung der in Rechnung gestellten Forderungen sicher. *
+Das Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle, die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und
+Datenschutz stellen die Überwachung der in Rechnung gestellten Forderungen sicher. *
 2
 Zur gemeinsamen Erfüllung dieser Aufgaben können Kompetenzzentren gebildet
 werden.
@@ -83,15 +85,16 @@ Entscheid oder auf einem entsprechenden Gebührenerlass beruht. *
 
 § 4
 Prozesse und Vergleiche bei strittigen Vermögensinteressen
-Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle,
-die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz dürfen bis zu einem Streitwert von Fr. 100'000.– Prozesse
-führen und im Rahmen der bewilligten finanziellen Mittel Vergleiche abschliessen;
-sie können diese Kompetenz delegieren. *
+Das Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle, die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und
+Datenschutz dürfen bis zu einem Streitwert von Fr. 100'000.– Prozesse führen und
+im Rahmen der bewilligten finanziellen Mittel Vergleiche abschliessen; sie können
+diese Kompetenz delegieren. *
 2
 In allen übrigen Fällen entscheidet der Regierungsrat.
 1
 
 § 5*
+
 1)
 
 2
@@ -119,9 +122,8 @@ SAR 271.200
 
 § 10 * Vergabe- und Ausgabenkompetenzen
 1
-Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle,
-die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz regeln die Vergabe- und Ausgabenkompetenz innerhalb ihrer
-Steuerungsbereiche; sie informieren darüber den Regierungsrat.
+Das Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle, die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und
+Datenschutz regeln die Vergabe- und Ausgabenkompetenz innerhalb ihrer Steuerungsbereiche; sie informieren darüber den Regierungsrat. *
 § 11
 Sachmittel
 1
@@ -292,6 +294,10 @@ Beschluss
 11.01.2012
 11.01.2012
 11.01.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
 
 Inkrafttreten
 01.03.2008
@@ -310,6 +316,10 @@ Inkrafttreten
 01.02.2012
 01.02.2012
 01.02.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 2 Abs. 1
@@ -328,6 +338,10 @@ Ingress
 §7
 §8
 §9
+§ 2 Abs. 1
+§ 3 Abs. 1
+§ 4 Abs. 1
+§ 10 Abs. 1
 
 Änderung
 geändert
@@ -346,6 +360,10 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2008 S. 1
@@ -364,6 +382,10 @@ AGS 2012/1-9
 AGS 2012/1-9
 AGS 2012/1-9
 AGS 2012/1-9
+AGS 2012/5-9
+AGS 2012/5-9
+AGS 2012/5-9
+AGS 2012/5-9
 
 7
 
@@ -373,10 +395,13 @@ AGS 2012/1-9
 Element
 Ingress
 § 2 Abs. 1
+§ 2 Abs. 1
+§ 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 3
 § 3 Abs. 4
 § 3 Abs. 5
+§ 4 Abs. 1
 § 4 Abs. 1
 §5
 §6
@@ -385,6 +410,7 @@ Ingress
 §8
 §9
 § 10
+§ 10 Abs. 1
 § 15
 § 22
 
@@ -393,11 +419,14 @@ Ingress
 Beschluss
 26.03.2008
 21.11.2007
+27.06.2012
 21.11.2007
+27.06.2012
 21.05.2008
 21.11.2007
 21.11.2007
 21.11.2007
+27.06.2012
 11.01.2012
 11.01.2012
 21.11.2007
@@ -405,17 +434,21 @@ Beschluss
 11.01.2012
 11.01.2012
 21.11.2007
+27.06.2012
 26.03.2008
 26.03.2008
 
 Inkrafttreten
 01.01.2009
 01.03.2008
+01.01.2013
 01.03.2008
+01.01.2013
 01.01.2009
 01.03.2008
 01.03.2008
 01.03.2008
+01.01.2013
 01.02.2012
 01.02.2012
 01.03.2008
@@ -423,6 +456,7 @@ Inkrafttreten
 01.02.2012
 01.02.2012
 01.03.2008
+01.01.2013
 01.01.2009
 01.01.2009
 
@@ -431,8 +465,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -441,17 +478,21 @@ aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
+geändert
 totalrevidiert
 aufgehoben
 
 AGS Fundstelle
 AGS 2008 S. 425
 AGS 2008 S. 1
+AGS 2012/5-9
 AGS 2008 S. 1
+AGS 2012/5-9
 AGS 2008 S. 466
 AGS 2008 S. 1
 AGS 2008 S. 1
 AGS 2008 S. 1
+AGS 2012/5-9
 AGS 2012/1-9
 AGS 2012/1-9
 AGS 2008 S. 1
@@ -459,6 +500,7 @@ AGS 2012/1-9
 AGS 2012/1-9
 AGS 2012/1-9
 AGS 2008 S. 1
+AGS 2012/5-9
 AGS 2008 S. 425
 AGS 2008 S. 425
 
