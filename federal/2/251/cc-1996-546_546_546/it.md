@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Legge federale del 6 ottobre 1995 sui cartelli e altre limitazioni della concorrenza (Legge sui cartelli, LCart)"
 short: "LCart"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui cartelli e altre limitazioni della concorrenza
 251
 
 (Legge sui cartelli, LCart)
-del 6 ottobre 1995 (Stato 1° gennaio 2011)
+del 6 ottobre 1995 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 27 capoverso 1, 961, 97 capoverso 2 e 1222 della Costituzione
@@ -52,9 +52,9 @@ sono verificate all’estero.
 
 RU 1996 546
 1
-A questa disp. corrisponde l’art. 31bis della Cost. federale del 29 mag. 1874 (CS 1 3)
+A questa disp. corrisponde l’art. 31bis della Cost. federale del 29 mag. 18 [CS 1 3].
 2
-A questa disp. corrisponde l’art. 64 della Cost. federale del 29 mag. 1874 (CS 1 3)
+A questa disp. corrisponde l’art. 64 della Cost. federale del 29 mag. 1874 [CS 1 3].
 3
 RS 101
 4
@@ -203,6 +203,11 @@ b.
 gli accordi di specializzazione e di razionalizzazione, ivi compresi gli
 accordi concernenti l’utilizzazione di schemi di calcolo;
 
+c.
+
+gli accordi concernenti l’esclusiva di acquisto o di vendita di determinati
+beni o servizi;
+
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
 FF 2002 1835 4927).
 
@@ -211,11 +216,6 @@ FF 2002 1835 4927).
 251
 
 Cartelli
-
-c.
-
-gli accordi concernenti l’esclusiva di acquisto o di vendita di determinati
-beni o servizi;
 
 d.
 
@@ -276,6 +276,7 @@ Gli accordi in materia di concorrenza e le pratiche delle imprese che dominano i
 mercato, dichiarati illeciti dall’autorità competente, possono essere autorizzati dal
 Consiglio federale su richiesta degli interessati, se sono eccezionalmente necessari
 alla realizzazione di interessi pubblici preponderanti.
+
 11
 
 4
@@ -504,9 +505,11 @@ Organizzazione
 
 in Camere dotate di competenze decisionali autonome. In singoli casi può autorizzare un membro della presidenza a sbrigare direttamente casi urgenti o di secondaria
 importanza.
-2 La Commissione è aggregata amministrativamente al Dipartimento federale del-
+2 La
 
-l’economia22 (Dipartimento).
+Commissione è aggregata amministrativamente al Dipartimento federale
+dell’economia, della formazione e della ricerca (DEFR)22.
+
 Art. 20
 
 Regolamento interno
@@ -553,13 +556,15 @@ gli interessati, i terzi e le autorità.
 2 La segreteria allestisce preavvisi (art. 46 cpv. 1) e consiglia i servizi e le imprese su
 
 questioni concernenti la presente legge.
-
 22
+
 23
 
 8
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Nuova espr. giusta il n. I 6 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
+vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente
+testo.
 RS 172.021
 
 LF sui cartelli e altre limitazioni della concorrenza
@@ -609,7 +614,7 @@ Apertura di un’inchiesta
 1 Se esistono indizi di una limitazione illecita della concorrenza, la segreteria apre
 
 un’inchiesta d’intesa con un membro della presidenza. L’inchiesta viene aperta in
-ogni caso se la segreteria vi è invitata dalla Commissione o dal Dipartimento.
+ogni caso se la segreteria vi è invitata dalla Commissione o dal DEFR.
 2 La Commissione decide quali delle inchieste aperte devono essere trattate priori-
 
 tariamente.
@@ -660,7 +665,7 @@ Autorizzazione eccezionale
 1 Qualora la Commissione della concorrenza abbia deciso che una limitazione della
 
 concorrenza è illecita, le parti possono chiedere entro 30 giorni per il tramite del
-Dipartimento un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il
+DEFR un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di interesse pubblico. In caso di presentazione di una simile richiesta, il
 termine per interporre ricorso al Tribunale amministrativo federale decorre soltanto
 dalla notificazione della decisione del Consiglio federale.24
 2 La richiesta di un’autorizzazione eccezionale da parte del Consiglio federale può
@@ -674,14 +679,6 @@ oneri.
 
 se i requisiti del suo rilascio permangono adempiti.
 
-Sezione 3: Esame delle concentrazioni di imprese
-Art. 32
-
-Avvio della procedura di esame
-
-1 Ricevuta la comunicazione di una concentrazione di imprese (art. 9), la Commis-
-
-sione della concorrenza decide in merito all’opportunità di un esame del progetto di
 24
 25
 
@@ -696,6 +693,14 @@ LF sui cartelli e altre limitazioni della concorrenza
 
 251
 
+Sezione 3: Esame delle concentrazioni di imprese
+Art. 32
+
+Avvio della procedura di esame
+
+1 Ricevuta la comunicazione di una concentrazione di imprese (art. 9), la Commis-
+
+sione della concorrenza decide in merito all’opportunità di un esame del progetto di
 concentrazione. Entro un mese dalla comunicazione del progetto di concentrazione
 la Commissione deve notificare alle imprese interessate l’avvio della procedura di
 esame. Se l’avvio della procedura di esame non viene notificato alle imprese interessate entro detto termine, la concentrazione può essere realizzata senza riserve.
@@ -741,21 +746,16 @@ Procedura di autorizzazione eccezionale
 
 1 Qualora la Commissione della concorrenza abbia vietato la concentrazione, le
 
-imprese partecipanti possono chiedere entro 30 giorni per il tramite del Dipartimento
+imprese partecipanti possono chiedere entro 30 giorni per il tramite del DEFR
 un’autorizzazione eccezionale del Consiglio federale per motivi preponderanti di
-interesse pubblico. In caso di presentazione di una simile richiesta, il termine per
-interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.26
-26
-
-Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-
 11
 
 251
 
 Cartelli
 
+interesse pubblico. In caso di presentazione di una simile richiesta, il termine per
+interporre ricorso al Tribunale amministrativo federale decorre soltanto dalla notificazione della decisione del Consiglio federale.26
 2 La richiesta di un’autorizzazione eccezionale da parte del Consiglio federale può
 
 anche essere presentata entro 30 giorni dal momento in cui è passata in giudicato una
@@ -819,10 +819,13 @@ all’autorizzazione.
 
 zionale.
 
+26
 27
 
 12
 
+Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
 federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 
@@ -1017,7 +1020,7 @@ Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 (RU 2
 FF 2002 1835 4927).
 Originario avanti art. 50.
 Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
-FF 2002 1835 4927). Vedi anche la disp. fin. di detta modifica alla fine del presente testo.
+FF 2002 1835 4927). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
 
 15
 
@@ -1074,25 +1077,27 @@ Art. 52
 Altre infrazioni
 
 All’impresa che non adempie o adempie solo in parte il suo obbligo di fornire informazioni o di presentare i documenti è addossato un importo sino a 100 000 franchi.
-
-40
-
-16
-
-Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
-(RU 2004 1385; FF 2002 1835 4927).
-
-LF sui cartelli e altre limitazioni della concorrenza
-
 Art. 53
-
-251
 
 Procedura41
 
 1 Le infrazioni sono istruite dalla segreteria d’intesa con un membro della presidenza
 
 e giudicate dalla Commissione.
+40
+41
+
+16
+
+Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004
+(RU 2004 1385; FF 2002 1835 4927).
+Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+
+LF sui cartelli e altre limitazioni della concorrenza
+
+251
+
 2 …42
 
 Sezione 7:43 Emolumenti
@@ -1131,13 +1136,19 @@ Chiunque, intenzionalmente, non esegue o esegue solo in parte una decisione dell
 (art. 40), esegue senza comunicazione una concentrazione soggetta a comunicazione
 oppure viola decisioni in relazione con le concentrazioni di imprese, è punito con la
 multa sino a 20 000 franchi.
+Art. 56
 
-41
+Prescrizione
+
+1 Il perseguimento penale si prescrive in cinque anni nel caso di reati contro le con-
+
+ciliazioni e le decisioni amministrative (art. 54). In caso di interruzione, il termine di
+prescrizione non può essere prorogato di oltre la metà.
+2 Il perseguimento penale nel caso degli altri reati (art. 55) si prescrive in due anni.
+
 42
 43
 
-Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
 con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385;
@@ -1148,16 +1159,6 @@ FF 2002 1835 4927).
 251
 
 Cartelli
-
-Art. 56
-
-Prescrizione
-
-1 Il perseguimento penale si prescrive in cinque anni nel caso di reati contro le con-
-
-ciliazioni e le decisioni amministrative (art. 54). In caso di interruzione, il termine di
-prescrizione non può essere prorogato di oltre la metà.
-2 Il perseguimento penale nel caso degli altri reati (art. 55) si prescrive in due anni.
 
 Art. 57
 
@@ -1177,30 +1178,34 @@ Accertamento dei fatti
 
 1 Se una parte contraente di un accordo internazionale fa valere che determinate
 
-limitazioni della concorrenza sono incompatibili con l’accordo, il Dipartimento può
-incaricare la segreteria di avviare una corrispondente inchiesta preliminare.
-2 Il Dipartimento decide su proposta della segreteria circa il seguito della procedura.
+limitazioni della concorrenza sono incompatibili con l’accordo, il DEFR può incaricare la segreteria di avviare una corrispondente inchiesta preliminare.
+2 Il DEFR decide su proposta della segreteria circa il seguito della procedura. Esso
+sente dapprima gli interessati.
 
-Esso sente dapprima gli interessati.
 Art. 59
 
 Soppressione delle incompatibilità
 
 1 Se nell’esecuzione di un accordo internazionale si constata che una limitazione
 
-della concorrenza è incompatibile con l’accordo, il Dipartimento può, d’intesa con il
-Dipartimento federale degli affari esteri, proporre alle parti interessate una conciliazione in vista della soppressione delle incompatibilità.
+della concorrenza è incompatibile con l’accordo, il DEFR può, d’intesa con il Dipartimento federale degli affari esteri, proporre alle parti interessate una conciliazione
+in vista della soppressione delle incompatibilità.
 2 Se una conciliazione non può essere attuata tempestivamente e se la parte con-
 
 traente dell’accordo minaccia di prendere misure nei confronti della Svizzera, il
-Dipartimento può prendere, d’intesa con il Dipartimento federale degli affari esteri,
-le misure necessarie per sopprimere la limitazione della concorrenza.
+DEFR può prendere, d’intesa con il Dipartimento federale degli affari esteri, le
+misure necessarie per sopprimere la limitazione della concorrenza.
 
 Capitolo 6a:45 Valutazione
 Art. 59a
 1 Il Consiglio federale fa valutare l’efficacia delle misure e l’esecuzione della pre-
 
 sente legge.
+2 Il Consiglio federale riferisce all’Assemblea federale al termine della valutazione,
+
+ma al più tardi cinque anni dopo l’entrata in vigore della presente disposizione, e
+formula proposte per il seguito.
+
 44
 45
 
@@ -1213,11 +1218,6 @@ FF 2002 1835 4927).
 LF sui cartelli e altre limitazioni della concorrenza
 
 251
-
-2 Il Consiglio federale riferisce all’Assemblea federale al termine della valutazione,
-
-ma al più tardi cinque anni dopo l’entrata in vigore della presente disposizione, e
-formula proposte per il seguito.
 
 Capitolo 7: Disposizioni finali
 Art. 60
@@ -1257,15 +1257,21 @@ Data dell’entrata in vigore:
 art. 18 a 25: 1° febbraio 199648
 le disposizioni rimanenti: 1° luglio 199649
 
+Disposizione finale della modifica del 20 giugno 200350
+Se una limitazione attuale della concorrenza è annunciata o eliminata entro un anno
+dall’entrata in vigore dell’articolo 49a, non saranno prese sanzioni in virtù di tale
+disposizione.
 46
 47
 48
 49
+50
 
 [RU 1986 874, 1992 288 all. n. 12]
 [RU 1986 874, 1992 288 all. n. 12]
 DCF del 26 gen. 1996
 O del 17 giu. 1996 (RU 1996 1805)
+RU 2004 1385; FF 2002 1835 4927
 
 19
 
@@ -1273,20 +1279,6 @@ O del 17 giu. 1996 (RU 1996 1805)
 
 Cartelli
 
-Disposizione finale della modifica del 20 giugno 200350
-Se una limitazione attuale della concorrenza è annunciata o eliminata entro un anno
-dall’entrata in vigore dell’articolo 49a, non saranno prese sanzioni in virtù di tale
-disposizione.
-
-50
-
-20
-
-RU 2004 1385; FF 2002 1835 4927
-
-LF sui cartelli e altre limitazioni della concorrenza
-
-251
 Allegato
 
 Modifica del diritto federale vigente
@@ -1294,12 +1286,6 @@ Modifica del diritto federale vigente
 
 51
 
-Le modifiche possono essere consultate alla RU 1996 546.
+20
 
-21
-
-251
-
-22
-
-Cartelli
+Le mod. possono essere consultate alla RU 1996 546.
