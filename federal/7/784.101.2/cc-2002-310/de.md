@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/310"
 title: "Verordnung vom 14. Juni 2002 über Fernmeldeanlagen (FAV)"
 short: "FAV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 784.101.2
 
 (FAV)
-vom 14. Juni 2002 (Stand am 1. Januar 2010)
+vom 14. Juni 2002 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 21a Absatz 2, 31 Absatz 1, 32, 32a, 33 Absatz 2,
@@ -63,13 +63,19 @@ leitungsgebundene Anlage: alle Fernmeldeanlagen oder wesentliche Bauteile
 (Module), mit deren Hilfe die Informationen über Leitungen übertragen oder
 zu diesem Zwecke benutzt werden;
 
+c.
+
+Fernmeldeendeinrichtung: alle Anlagen oder wesentliche Bauteile (Module),
+die für den mit irgendeinem Mittel herzustellenden direkten oder indirekten
+
 AS 2002 2086
 1
 SR 784.10
 2
 SR 946.51
 3
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 995).
+Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
+(AS 2007 995).
 
 1
 
@@ -77,14 +83,9 @@ Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 995).
 
 Fernmeldeverkehr
 
-c.
-
-Fernmeldeendeinrichtung: alle Anlagen oder wesentliche Bauteile (Module),
-die für den mit irgendeinem Mittel herzustellenden direkten oder indirekten
 Anschluss an Schnittstellen von Fernmeldenetzen, die ganz oder teilweise
 für die Bereitstellung von Fernmeldediensten genutzt werden (Art. 3 Bst. b
 FMG), bestimmt sind;
-
 d.
 
 Schnittstelle:
@@ -132,14 +133,21 @@ könnten, sind den Fernmeldeanlagen gleichzusetzen.4
 4 Bausätze für Fernmeldeanlagen, welche die für ihren Zusammenbau notwendigen
 
 Bestandteile und Anleitungen enthalten, sind den Fernmeldeanlagen gleichzusetzen.
+5 Die Besetzung einer oder mehrerer Frequenzen zur Verhinderung oder Störung des
+
+Fernmeldeverkehrs oder Rundfunks ist dem Senden von Informationen gleichzusetzen.5
 
 4
+5
 
 2
 
-Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 677).
+Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005
+(AS 2005 677).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
 
-Fernmeldeanlagen – V
+Fernmeldeanlagen. V
 
 Art. 3
 
@@ -147,7 +155,7 @@ Art. 3
 
 Schnittstellen
 
-1 Das Bundesamt für Kommunikation (BAKOM5) bestimmt die für Schnittstellen
+1 Das Bundesamt für Kommunikation (BAKOM6) bestimmt die für Schnittstellen
 
 geltenden technischen Vorschriften und publiziert diese Liste in der Form einer
 Verordnung.
@@ -164,7 +172,7 @@ Technische Normen
 technische Normen auszuarbeiten.
 2 Die nach Artikel 31 Absatz 2 Buchstabe a FMG bezeichneten technischen Normen
 
-werden im Bundesblatt mit Titel und Referenzen publiziert6.
+werden im Bundesblatt mit Titel und Referenzen publiziert7.
 Art. 5
 
 Anlagenklassen
@@ -172,32 +180,32 @@ Anlagenklassen
 1 Das
 
 BAKOM bestimmt unter Berücksichtigung der internationalen Praxis die
-Anlagenklassen und die diesen zugeordneten Anlagen; es führt deren Liste7.
+Anlagenklassen und die diesen zugeordneten Anlagen; es führt deren Liste8.
 
 2 Eine Klasse umfasst Anlagentypen, die als ähnlich gelten, und die Schnittstellen,
 
 für welche diese Anlagen ausgelegt sind. Eine Anlage kann mehr als einer Anlagenklasse angehören.
-Art. 5a8
+Art. 5a9
 
-Leitungsgebundene Fernmeldeeinrichtungen mit PLC-Technologie
+Leitungsgebundene Fernmeldeanlagen mit PLC-Technologie
 
 Um Störungen zu vermeiden, kann das BAKOM technische und administrative
-Vorschriften über das Erstellen und Betreiben von leitungsgebundenen Fernmeldeeinrichtungen erlassen, die zur Datenübertragung das Stromnetz, inkl. Hausinstallation, verwenden (Powerline Communication, PLC).
+Vorschriften über das Erstellen und Betreiben von leitungsgebundenen Fernmeldeanlagen erlassen, die zur Datenübertragung das Stromnetz, einschliesslich Hausinstallation, verwenden (Powerline Communication, PLC).
 
-5
 6
-
 7
+
 8
+9
 
 Ausdruck gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5837). Diese Anpassung wurde im ganzen Erlass berücksichtigt.
-Die Liste der Titel der Normen und ihr Text können beim Schweizerischen Informationszentrum für technische Regeln (Switec), Mühlebachstrasse 54, 8008 Zürich, oder bei
-ASUT, Klösterlistutz 8, 3013 Bern, bezogen werden (AS 2009 5837).
+Die Liste der Titel der Normen und deren Texte können bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur (www.snv.ch) oder bei ASUT,
+Klösterlistutz 8, 3013 Bern (www.asut.ch) bezogen werden.
 Diese Liste kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
-2501 Biel, bezogen werden.
-Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5837).
+2501 Biel (www.bakom.admin.ch) bezogen werden.
+Eingefügt durch Ziff. I der V vom 4. Nov. 2009 (AS 2009 5837). Fassung gemäss Ziff. I
+der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6561).
 
 3
 
@@ -222,64 +230,56 @@ Vorbehalt von Artikel 16 anhand der in den Artikeln 13 und 14 aufgeführten Konf
 3 Fernmeldeanlagen, die gemäss dieser Verordnung kein Konformitätsbewertungs-
 
 verfahren durchlaufen müssen, unterliegen bezüglich der Voraussetzungen für das
-Anbieten und Inverkehrbringen der Verordnung vom 9. April 19979 über elektrische
-Niederspannungserzeugnisse und der Verordnung vom 18. November 200910 über
-die elektromagnetische Verträglichkeit. Vorbehalten bleiben die Artikel 4 und 22–25
-dieser Verordnung.11
-4 Nur die grundlegenden Anforderungen nach Artikel 7 Absatz 1 Buchstabe a erfül-
+Anbieten und Inverkehrbringen der Verordnung vom 9. April 199710 über elektrische Niederspannungserzeugnisse und der Verordnung vom 18. November 200911
+über die elektromagnetische Verträglichkeit. Vorbehalten bleiben die Artikel 4 und
+22–25 dieser Verordnung.12
+4 Für störende Fernmeldeanlagen sowie Ortungs- und Überwachungssysteme, die
 
-len müssen:
-a.
-
-störende Fernmeldeanlagen, die im Interesse der öffentlichen Sicherheit von
-Polizei- und Strafvollzugsbehörden eingesetzt werden;
-
-b.
-
-Ortungs- und Überwachungssysteme, die im Interesse der öffentlichen
-Sicherheit von Behörden eingesetzt werden.12
-
+von Behörden zur Gewährung der öffentlichen Sicherheit eingesetzt werden, gilt
+Artikel 16a.13
 Art. 7
 
 Grundlegende Anforderungen
 
 1 Fernmeldeanlagen müssen folgende grundlegende Anforderungen erfüllen:
 
-a.
-
-9
 10
 11
 12
 13
+14
 
 4
 
+a.
+
 den Schutz der Gesundheit und der Sicherheit der Benutzerinnen und Benutzer und anderer Personen, einschliesslich der Sicherheitsanforderungen
 gemäss Artikel 2 und Anhang 1 der Richtlinie 2006/95/EG des Europäischen
-Parlaments und des Rates vom 12. Dezember 200613 zur Angleichung der
+Parlaments und des Rates vom 12. Dezember 200614 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten betreffend elektrische Betriebsmittel
 zur Verwendung innerhalb bestimmter Spannungsgrenzen, aber ohne Einschränkung auf diese Spannungsgrenzen;
+
+b.
+
+die Anforderungen im Bereich des Schutzes betreffend die elektromagnetische Verträglichkeit nach Artikel 5 und Anhang 1 der Richtlinie
+2004/108/EG des Europäischen Parlaments und des Rates vom 15. Dezem-
 
 SR 734.26
 SR 734.5
 Fassung gemäss Anhang 3 Ziff. II 7 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, in Kraft seit 1. Jan. 2010 (SR 734.5).
 Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4771). Fassung gemäss Ziff. I
-der V vom 9. März 2007 (AS 2007 995).
+der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6561).
 ABl. L 374 vom 27.12.2006, S. 10. Der Text der Richtlinie kann beim Bundesamt für
-Energie, 3003 Bern, bezogen werden.
+Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel (www.bakom.admin.ch) bezogen
+werden.
 
-Fernmeldeanlagen – V
-
-b.
+Fernmeldeanlagen. V
 
 784.101.2
 
-die Anforderungen im Bereich des Schutzes betreffend die elektromagnetische Verträglichkeit nach Artikel 5 und Anhang 1 der Richtlinie
-2004/108/EG des Europäischen Parlaments und des Rates vom 15. Dezember 200414 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
+ber 200415 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über
 die elektromagnetische Verträglichkeit und zur Aufhebung der Richtlinie
-89/336/EWG.15
-
+89/336/EWG.16
 2 Von den in Absatz 1 Buchstabe b genannten Anforderungen ausgenommen sind
 
 Sendeanlagen für die Teilnahme am Amateurfunk, es sei denn, die betreffenden
@@ -329,27 +329,28 @@ Erfüllung der grundlegenden Anforderungen
 
 Absatz 2 Buchstabe a FMG hergestellten Fernmeldeanlagen die grundlegenden
 Anforderungen für die Aspekte erfüllen, die unter die besagte Bestimmung fallen.
-
-14
-15
-
-ABl. L 390 vom 31.12.2004, S. 24. Der Text der Richtlinie kann beim Bundesamt für
-Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
-Fassung gemäss Ziff. I der V vom 16. April 2008 (AS 2008 1903).
-
-5
-
-784.101.2
-
-Fernmeldeverkehr
-
 2 Personen, die Fernmeldeanlagen anbieten oder in Verkehr bringen, welche die
 
 technischen Normen in Artikel 31 Absatz 2 Buchstabe a FMG nur teilweise oder
 überhaupt nicht erfüllen, müssen nachweisen können, dass sie die grundlegenden
 Anforderungen für ihre unter die vorgenannte Bestimmung fallenden Aspekte auf
 andere Weise erfüllen.
+
+15
+
+16
+
+ABl. L 390 vom 31.12.2004, S. 24. Der Text der Richtlinie kann beim Bundesamt für
+Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel (www.bakom.admin.ch) bezogen
+werden.
+Fassung gemäss Ziff. I der V vom 16. April 2008 (AS 2008 1903).
+
+5
+
+784.101.2
 Art. 9
+
+Fernmeldeverkehr
 
 Notifikation der Funkanlagen
 
@@ -357,7 +358,7 @@ Notifikation der Funkanlagen
 
 dern betrieben wird, deren Nutzung auf internationaler Ebene nicht harmonisiert ist,
 muss das BAKOM von dieser Absicht unterrichten. Das BAKOM führt die Liste der
-Funkanlagen, für die keine Notifikation erforderlich ist16.
+Funkanlagen, für die keine Notifikation erforderlich ist17.
 2 Die Notifikation muss Angaben namentlich über die funktechnischen Merkmale
 
 der Funkanlage und gegebenenfalls die Identifikationsnummer der Konformitätsbewertungsstelle nach Artikel 21 enthalten. Sie hat spätestens vier Wochen vor
@@ -368,22 +369,52 @@ feststellt, dass die Funkanlage den Vorschriften nicht entspricht, kann es die i
 Artikel 33 Absatz 3 FMG vorgesehenen Massnahmen treffen.
 4 Das BAKOM erlässt die notwendigen administrativen Vorschriften.
 
-Art. 10
+Art. 1018
 
 Konformitätserklärung
 
-1 Wer eine Fernmeldeanlage anbietet oder in Verkehr bringt, muss ihr eine Erklä-
+1 Wer eine Fernmeldeanlagen anbietet oder in Verkehr bringt, muss ihr eine Erklä-
 
-rung über die Konformität mit den grundlegenden Anforderungen beilegen.
-2 Die Konformitätserklärung wird vom Hersteller oder seinem in der Schweiz nie-
-
-dergelassenen Bevollmächtigten ausgestellt.
+rung über die Konformität mit den grundlegenden Anforderungen beilegen. Er oder
+sie hat die Wahl, eine Konformitätserklärung in ihrer vollständigen Form nach
+Artikel 10a oder in ihrer vereinfachten Form nach Artikel 10b beizulegen.
+2 Die Konformitätserklärung in ihrer vollständigen Form ist vom Hersteller oder von
+seinem in der Schweiz niedergelassenen Bevollmächtigten auszustellen.
 3 Fällt die Fernmeldeanlage unter mehrere Regelungen, die eine Konformitätserklä-
 
-rung verlangen, so genügt eine einzige Erklärung.
-4 Die Konformitätserklärung, die mit Datum und Unterschrift versehen sein muss,
+rung verlangen, so genügt eine einzige Erklärung in ihrer vollständigen Form.
+4 Die Konformitätserklärung muss in einer der Amtssprachen der Schweiz oder in
 
-enthält namentlich folgende Angaben:
+Englisch abgefasst sein.
+5 Der Hersteller, sein Bevollmächtigter, oder, wenn keine dieser beiden Personen in
+
+der Schweiz niedergelassen ist, die für das Anbieten oder Inverkehrbringen verantwortlichen Personen müssen während zehn Jahren seit dem Herstellungsdatum der
+Fernmeldeanlage eine Kopie der Konformitätserklärung in ihrer vollständigen Form
+vorlegen können. Bei einer Serienfertigung beginnt die Frist mit dem Herstellungsdatum des letzten Exemplars.
+Art. 10a19
+
+Inhalt der Konformitätserklärung in ihrer vollständigen Form
+
+Die Konformitätserklärung in ihrer vollständigen Form enthält namentlich folgende
+Angaben:
+
+17
+18
+19
+
+6
+
+Diese Liste kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
+2501 Biel (www.bakom.admin.ch) bezogen werden.
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
+
+Fernmeldeanlagen. V
+
+784.101.2
+
 a.
 
 Name und Adresse des Herstellers oder seines in der Schweiz niedergelassenen Bevollmächtigten;
@@ -394,31 +425,41 @@ eine Beschreibung der Fernmeldeanlage, die ihre Identifizierung ermöglicht;
 
 c.
 
-die angewandten Vorschriften, technischen Normen oder anderen Spezifikationen;
+einen Verweis auf die vorliegende Verordnung oder auf eine Gesetzgebung,
+welche im Rahmen eines internationalen Abkommens anerkannt ist;
 
 d.
 
-die Identität der Person, welche sie für den Hersteller oder seinen in der
-Schweiz niedergelassenen Bevollmächtigten unterzeichnet.
+die angewandten Vorschriften, technischen Normen oder anderen Spezifikationen unter Angabe der jeweiligen Version;
 
-5 Sie muss in einer der Amtssprachen der Schweiz oder in Englisch abgefasst sein.
+e.
 
-16
+das Datum der Erklärung;
 
-6
+f.
 
-Diese Liste kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach,
-2501 Biel, bezogen werden.
+die Identität und die Unterschrift der Person, die berechtigt ist, die Erklärung
+zu unterzeichnen.
 
-Fernmeldeanlagen – V
+Art. 10b20
 
-784.101.2
+Inhalt der Konformitätserklärung in ihrer vereinfachten Form
 
-6 Der Hersteller, sein Bevollmächtigter, oder, wenn keine dieser beiden Personen in
+1 Die
 
-der Schweiz niedergelassen ist, die für das Anbieten oder Inverkehrbringen verantwortlichen Personen müssen während zehn Jahren seit dem Herstellungsdatum der
-Fernmeldeanlage eine Kopie der Konformitätserklärung vorlegen können. Bei einer
-Serienfertigung beginnt die Frist mit dem Herstellungsdatum des letzten Exemplars.
+Konformitätserklärung in ihrer vereinfachten Form enthält namentlich die
+Angabe, dass die Fernmeldeanlage konform ist zu den Bestimmungen der vorliegenden Verordnung oder einer Gesetzgebung, welche im Rahmen eines internationalen Abkommens anerkannt ist.
+
+2 Diese Angabe ist zu ergänzen mit:
+
+a.
+
+der Nennung des genauen Ortes, an welchem eine Kopie der Konformitätserklärung nach Artikel 10a erhältlich ist; oder
+
+b.
+
+einer Kopie der Konformitätserklärung nach Artikel 10a in der Originalsprache.
+
 Art. 11
 
 Benutzerinformationen
@@ -439,11 +480,23 @@ Technische Unterlagen
 
 zu den Bestimmungen für die Konformitätsbewertungsverfahren
 (Anhänge II–V) muss die für das Anbieten und das Inverkehrbringen von Fernmeldeanlagen verantwortliche Person die technischen Unterlagen vorlegen können,
-welche die Konformität mit den grundlegenden Anforderungen nachweisen.17
+welche die Konformität mit den grundlegenden Anforderungen nachweisen.21
+
+20
+21
+
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5837).
+
+7
+
+784.101.2
+
+Fernmeldeverkehr
 
 2 Die technischen Unterlagen müssen mindestens folgende Angaben enthalten:
-
-17
 
 a.
 
@@ -476,15 +529,6 @@ die Ergebnisse der Konstruktionsberechnungen, der durchgeführten Prüfungen usw
 f.
 
 die Prüfberichte.
-
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5837).
-
-7
-
-784.101.2
-
-Fernmeldeverkehr
 
 3 Sie müssen in einer der Amtssprachen der Schweiz oder in Englisch abgefasst sein;
 
@@ -532,6 +576,10 @@ dem Verfahren umfassende Qualitätssicherung (Anhang V).
 
 schen Normen (Art. 31 Abs. 2 Bst. a FMG) nicht oder nur teilweise entsprechen,
 unterliegen einem der folgenden Verfahren:
+8
+
+Fernmeldeanlagen. V
+
 a.
 
 dem Verfahren Konstruktionsunterlagen (Anhang IV);
@@ -540,10 +588,12 @@ b.
 
 dem Verfahren umfassende Qualitätssicherung (Anhang V).
 
+784.101.2
+
 4 In Bezug auf den Nachweis ihrer Konformität mit den grundlegenden Anforderun-
 
 gen nach Artikel 7 Absatz 1 Buchstabe a unterliegen Funkanlagen auch dem Verfahren interne Fertigungskontrolle (Anhang II).
-5 …18
+5 …22
 
 Art. 14
 
@@ -552,11 +602,6 @@ Leitungsgebundene Fernmeldeendeinrichtungen
 1 Leitungsgebundene Fernmeldeendeinrichtungen unterliegen einem der folgenden
 
 Verfahren:
-
-18
-
-8
-
 a.
 
 dem Verfahren interne Fertigungskontrolle (Anhang II);
@@ -568,16 +613,11 @@ dem Verfahren Konstruktionsunterlagen (Anhang IV);
 c.
 
 dem Verfahren umfassende Qualitätssicherung (Anhang V).
-Aufgehoben durch Anhang 3 Ziff. II 7 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, mit Wirkung seit 1. Jan. 2010 (SR 734.5).
-
-Fernmeldeanlagen – V
-
-784.101.2
 
 2 In Bezug auf den Nachweis ihrer Konformität mit den grundlegenden Anforderun-
 
 gen nach Artikel 7 Absatz 1 Buchstabe a unterliegen leitungsgebundene Fernmeldeendeinrichtungen auch dem Verfahren interne Fertigungskontrolle (Anhang II).
-3 …19
+3 …23
 
 3. Abschnitt: Prüf- und Konformitätsbewertungsstellen
 Art. 15
@@ -588,7 +628,7 @@ Bescheinigungen ausstellen, müssen:
 a.
 
 entsprechend der Akkreditierungs- und Bezeichnungsverordnung vom
-17. Juni 199620 akkreditiert sein;
+17. Juni 199624 akkreditiert sein;
 
 b.
 
@@ -604,16 +644,24 @@ muss glaubhaft nachweisen, dass die Prüfverfahren oder Bewertungen und die
 Qualifikationen der besagten Stelle den schweizerischen Anforderungen genügen
 (Art. 18 Abs. 2 THG).
 
-4. Abschnitt:
-Von der Konformitätsbewertung ausgenommene Fernmeldeanlagen21
-Art. 16
-Von der Konformitätsbewertung ausgenommen sind:22
-
-19
-20
-21
 22
+23
+24
 
+Aufgehoben durch Anhang 3 Ziff. II 7 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, mit Wirkung seit 1. Jan. 2010 (AS 2009 6243).
+Aufgehoben durch Anhang 3 Ziff. II 7 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, mit Wirkung seit 1. Jan. 2010 (AS 2009 6243).
+SR 946.512
+
+9
+
+784.101.2
+
+Fernmeldeverkehr
+
+4. Abschnitt:
+Von der Konformitätsbewertung ausgenommene Fernmeldeanlagen25
+Art. 16
+Von der Konformitätsbewertung ausgenommen sind:26
 a.
 
 Fernmeldeanlagen, die ausschliesslich für militärische Zwecke, für Zwecke
@@ -631,28 +679,28 @@ c.
 Funkanlagen, die im Rahmen einer ausschliesslich zu Vorführzwecken
 erteilten, befristeten Funkkonzession vorgeführt werden;
 
-Aufgehoben durch Anhang 3 Ziff. II 7 der V vom 18. Nov. 2009 über die elektromagnetische Verträglichkeit, mit Wirkung seit 1. Jan. 2010 (SR 734.5).
-SR 946.512
-Fassung gemäss Ziff. I der V vom 16. April 2008 (AS 2008 1903).
-Fassung gemäss Ziff. I der V vom 16. April 2008 (AS 2008 1903).
-
-9
-
-784.101.2
 d.
-
-Fernmeldeverkehr
 
 Funkanlagen, die auf Frequenzen unter 9 kHz und über 3000 GHz erstellt
 und betrieben werden;
 
-e.23 Funkanlagen für die Teilnahme am Amateurfunk, die nicht im Handel
+e.27 Funkanlagen für die Teilnahme am Amateurfunk, die nicht im Handel
 erhältlich sind;
-ebis.24 Bausätze (Art. 2 Abs. 4) für die Teilnahme am Amateurfunk, und zwar
+ebis.28 Bausätze (Art. 2 Abs. 4) für die Teilnahme am Amateurfunk, und zwar
 unabhängig davon, ob sie im Handel erhältlich sind oder nicht;
-eter.25 im Handel erhältliche Funkanlagen für die Teilnahme am Amateurfunk,
+eter.29 im Handel erhältliche Funkanlagen für die Teilnahme am Amateurfunk,
 die von einem gemäss Artikel 33 Absatz 4 oder 5 der Verordnung vom 9.
-März 200726 über Frequenzmanagement und Funkkonzessionen ermächtigten Funkamateur für seinen Eigengebrauch geändert wurden;
+März 200730 über Frequenzmanagement und Funkkonzessionen (FKV) ermächtigten Funkamateur für seinen Eigengebrauch geändert wurden;
+
+25
+26
+27
+28
+29
+30
+
+10
+
 f.
 
 Funkanlagen, die von Personen mit Wohnsitz oder Sitz im Ausland provisorisch erstellt und nicht länger als drei Monate betrieben werden, wenn:
@@ -667,25 +715,8 @@ fest installiert, erstellt und betrieben werden und der Koordinierung des
 Luftverkehrs sowie dem sicheren Führen von Luftfahrzeugen dienen, soweit
 sie vom Bundesamt für Zivilluftfahrt zu diesem Zweck anerkannt sind. Letzteres informiert das BAKOM über die anerkannten Anlagen;
 
-gbis.27 Funkempfangsanlagen, die ausschliesslich für den Empfang von Navigationsfunkfeuern und Signalen von Navigationsfunksatelliten benützt werden;
-h.
-
-Anlagen, die ausschliesslich zum Empfang von Radio- und Fernsehprogrammen dienen;
-
-hbis.28 Funkempfangsanlagen, die ausschliesslich für den Empfang von Normalfrequenz- und Zeitzeichen benützt werden;
-i.29 leitungsgebundene Fernmeldeeinrichtungen, die während maximal 18 Monaten ausschliesslich zu technischen Versuchszwecken erstellt und betrieben
-werden;
-
-23
-24
-25
-26
-27
-28
-29
-
-10
-
+Fassung gemäss Ziff. I der V vom 16. April 2008 (AS 2008 1903).
+Fassung gemäss Ziff. I der V vom 16. April 2008 (AS 2008 1903).
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5837).
 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
@@ -693,26 +724,89 @@ Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5837).
 SR 784.102.1
-Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4771).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4771).
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 995).
 
-Fernmeldeanlagen – V
+Fernmeldeanlagen. V
 
 784.101.2
 
-j.30 leitungsgebundene Fernmeldeeinrichtungen, die ausschliesslich von institutionellen Begünstigten nach Artikel 2 Absatz 1 Buchstaben a, b, d–f, i und
-k–l des Gaststaatgesetzes vom 22. Juni 200731, die Vorrechte, Immunitäten
-und Erleichterungen geniessen, innerhalb ihrer Gebäude oder Gebäudeteile
-oder auf unmittelbar daran angrenzendem Gelände erstellt und betrieben
-werden;
-k.32 Fernmeldeanlagen zum Messen oder Testen, die von im Fernmeldebereich
+gbis.31 Funkempfangsanlagen, die ausschliesslich für den Empfang von Navigationsfunkfeuern und Signalen von Navigationsfunksatelliten benützt werden;
+h.
+
+Anlagen, die ausschliesslich zum Empfang von Radio- und Fernsehprogrammen dienen;
+
+hbis.32 Funkempfangsanlagen, die ausschliesslich für den Empfang von Normalfrequenz- und Zeitzeichen benützt werden;
+i.33 leitungsgebundene Fernmeldeendeinrichtungen, die während maximal
+18 Monaten ausschliesslich zu technischen Versuchszwecken erstellt und
+betrieben werden;
+j.34 leitungsgebundene Fernmeldeendeinrichtungen, die ausschliesslich von institutionellen Begünstigten nach Artikel 2 Absatz 1 Buchstaben a, b, d–f, i
+und k–l des Gaststaatgesetzes vom 22. Juni 200735, die Vorrechte, Immunitäten und Erleichterungen geniessen, innerhalb ihrer Gebäude oder Gebäudeteile oder auf unmittelbar daran angrenzendem Gelände erstellt und betrieben werden;
+k.36 Fernmeldeanlagen zum Messen oder Testen, die von im Fernmeldebereich
 spezialisierten Personen erstellt und betrieben werden, sei es zum Entdecken
 und Diagnostizieren von Problemen anlässlich der Inbetriebnahme, des
 Erstellens oder des Betreibens von Fernmeldeanlagen oder sei es zum Erstellen ihrer Charakteristika und Überprüfen ihrer Funktionstüchtigkeit;
-l.33 Fernmeldeanlagen nach Artikel 6 Absatz 4.
+l.37 Fernmeldeanlagen nach Artikel 6 Absatz 4.
 
 5. Abschnitt: Besondere Bestimmungen
+Art. 16a38
+
+Anbieten und Inverkehrbringen von störendenden Funkanlagen
+sowie Ortungs- und Überwachungssysteme zur Gewährung
+der öffentlichen Sicherheit
+
+1 In Abweichung von Artikel 6 Absatz 1 müssen folgende Anlagen nur die grund-
+
+legenden Anforderungen nach Artikel 7 Absatz 1 Buchstabe a erfüllen:
+a.
+
+31
+32
+33
+34
+35
+36
+37
+38
+
+störende Fernmeldeanlagen, die im Interesse der öffentlichen Sicherheit von
+Polizei- und Strafverfolgungsbehörden eingesetzt werden;
+
+Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4771).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4771). Fassung gemäss Ziff. I
+der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6561).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
+SR 192.12
+Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 677).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4771).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
+
+11
+
+784.101.2
+b.
+
+Fernmeldeverkehr
+
+Ortungs- und Überwachungssysteme, die im Interesse der öffentlichen
+Sicherheit von Behörden eingesetzt werden.
+
+2 Solche Anlagen dürfen nur den genannten Behörden angeboten und abgegeben
+
+werden. Sie dürfen nur von diesen und nach den Auflagen von Artikel 49–55 FKV39
+betrieben werden.
+3 Wer solche Anlagen anbieten und in Verkehr bringen will, muss vorgängig eine
+
+Bewilligung des BAKOM einholen. Dieses regelt die Bedingungen und Auflagen
+der Bewilligung.
+4 Werden die Bedingungen und Auflagen der Bewilligung nicht eingehalten, so kann
+
+das BAKOM die Bewilligung entschädigungslos entziehen.
+5 Das BAKOM stellt den Behörden nach Absatz 1 eine Liste mit den Personen zur
+
+Verfügung, die eine Bewilligung innehaben.
 Art. 17
 
 Einschränkungen
@@ -720,17 +814,12 @@ Einschränkungen
 1 Fernmeldeanlagen nach Artikel 16 Absatz 1 Buchstaben b, c, f, i und j dürfen
 
 weder angeboten noch in Verkehr gebracht werden.
-1bis Fernmeldeanlagen nach Artikel 6 Absatz 4 Buchstabe a dürfen ausschliesslich
-
-Polizei- und Strafvollzugsbehörden angeboten und abgegeben werden.34
-1ter Fernmeldeanlagen nach Artikel 6 Absatz 4 Buchstabe b dürfen ausschliesslich
-
-Behörden angeboten und abgegeben werden.35
+1bis und 1ter …40
 2 Funkempfangsanlagen für das Abhören der öffentlichen Funksendungen im Sinne
 
-von Artikel 179bis des Strafgesetzbuches36 dürfen nur zu diesem Zweck angeboten
-werden.37
-3 …38
+von Artikel 179bis des Strafgesetzbuches41 dürfen nur zu diesem Zweck angeboten
+werden.42
+3 …43
 
 Art. 18
 
@@ -741,34 +830,6 @@ Messe und Vorführung
 eine Fernmeldeanlage ausstellt, die den Voraussetzungen für ihr Inverkehrbringen nicht entspricht, muss deutlich darauf hinweisen, dass die betreffende
 Anlage die Vorschriften nicht erfüllt und nicht in Verkehr gebracht werden darf.
 
-30
-31
-32
-33
-34
-35
-36
-37
-38
-
-Fassung gemäss Anhang Ziff. 12 der Gaststaatverordnung vom 7. Dez. 2007
-(SR 192.121).
-SR 192.12
-Fassung gemäss Ziff. I der V vom 19. Jan. 2005 (AS 2005 677).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 4771).
-Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 995).
-Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 995).
-SR 311.0
-Fassung gemäss Ziff. II der V vom 7. Dez. 2007 über Frequenzmanagement und
-Funkkonzessionen (AS 2007 7085).
-Aufgehoben durch Ziff. I der V vom 16. April 2008 (AS 2008 1903).
-
-11
-
-784.101.2
-
-Fernmeldeverkehr
-
 2 Wer eine leitungsgebundene Fernmeldeendeinrichtung, die den Voraussetzungen
 
 für ihr Inverkehrbringen nicht entspricht, zu Vorführungszwecken durch Anschluss
@@ -776,11 +837,36 @@ an ein Netz einer Fernmeldedienstanbieterin erstellen und betreiben will, muss d
 Einwilligung dieser Anbieterin erlangen.
 3 Wer eine Funkanlage, die den Voraussetzungen für ihr Inverkehrbringen nicht
 
-entspricht, zu Vorführungszwecken erstellen und betreiben will, muss die erforderliche Konzession erlangen (Art. 37 der Verordnung vom 9. März 200739 über Frequenzmanagement und Funkkonzessionen).40
-4 Vorbehalten bleibt Artikel 18 der Verordnung vom 9. April 199741 über elektrische
+entspricht, zu Vorführungszwecken erstellen und betreiben will, muss die erforderliche Konzession erlangen (Art. 37 FKV44).45
+39
+40
+41
+42
+43
+44
+45
+
+12
+
+SR 784.102.1
+Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 995). Aufgehoben durch Ziff. I
+der V vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6561).
+SR 311.0
+Fassung gemäss Ziff. II der V vom 7. Dez. 2007 über Frequenzmanagement und
+Funkkonzessionen (AS 2007 7085).
+Aufgehoben durch Ziff. I der V vom 16. April 2008 (AS 2008 1903).
+SR 784.102.1
+Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5837).
+
+Fernmeldeanlagen. V
+
+784.101.2
+
+4 Vorbehalten bleibt Artikel 18 der Verordnung vom 9. April 199746 über elektrische
 Niederspannungserzeugnisse.
 
-Art. 1942
+Art. 1947
 
 Anbieten von Funkanlagen, deren Betrieb verboten ist
 
@@ -789,53 +875,65 @@ gewährleisten, dass der Erwerber über das Betriebsverbot informiert wird.
 
 3. Kapitel:
 Anbieten, Inverkehrbringen, Inbetriebnahme und Betreiben
-von gebrauchten Fernmeldeanlagen43
+von gebrauchten Fernmeldeanlagen48
 Art. 20
 
 Anbieten und Inverkehrbringen von gebrauchten
-Fernmeldeanlagen44
+Fernmeldeanlagen49
 
 1 Gebrauchte
 
 Fernmeldeanlagen dürfen nur angeboten und in Verkehr gebracht
 werden, wenn sie den Bestimmungen entsprechen, die im Zeitpunkt galten, in dem
-sie erstmals angeboten oder in Verkehr gebracht wurden.45
+sie erstmals angeboten oder in Verkehr gebracht wurden.50
 
 2 Gebrauchte Fernmeldeanlagen, in denen für ihre Funktion wichtige Bauteile geän-
 
 dert wurden, unterliegen den gleichen Bestimmungen wie neue Anlagen.
-Art. 20a46
+3 Wer
+
+eine gebrauchte Fernmeldeanlage in Verkehr bringt, muss dem Erwerber
+Informationen betreffend eventuellen Verwendungseinschränkungen, die der Anlage
+zum Zeitpunkt des Kaufes beilagen, übermitteln.51
+
+4 Artikel 19 gilt sinngemäss.52
+
+Art. 20a53
 
 Erstellen und Betreiben von gebrauchten Fernmeldeanlagen
 
 Werden die anwendbaren technischen Normen oder Vorschriften wesentlich geändert, so erlässt das BAKOM bei Bedarf technische und administrative Vorschriften
 über das Erstellen und das Betreiben von gebrauchten Fernmeldeanlagen.
 
-39
-40
-41
-42
-43
-44
-45
 46
+47
+48
+49
+50
+51
+52
+53
 
-12
-
-SR 784.102.1
-Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5837).
 SR 734.26
 Fassung gemäss Ziff. I der V vom 16. April 2008 (AS 2008 1903).
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 995).
-Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 995).
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 995).
+Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
+(AS 2007 995).
+Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
+(AS 2007 995).
+Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
+(AS 2007 995).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
 Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 995). Fassung gemäss
 Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5837).
 
-Fernmeldeanlagen – V
+13
 
 784.101.2
+
+Fernmeldeverkehr
 
 4. Kapitel: Kennzeichnung (Beschriftung)
 Art. 21
@@ -860,7 +958,7 @@ d.
 
 gegebenenfalls die Identifikation der Anlagenklasse (Art. 5);
 
-e. 47 Konformitätskennzeichen.
+e. 54 Konformitätskennzeichen.
 2 Die Identifikationsnummer der für die Konformitätsbewertung verantwortlichen
 
 Stelle tragen müssen zudem Fernmeldeanlagen, die keines der folgenden Verfahren
@@ -885,7 +983,7 @@ lassen.
 
 betreffend die für die Konformitätsbewertung verantwortliche Stelle anerkennen.
 Diese Nummern und Angaben ersetzen die in Absatz 2 aufgeführten Identifikationsnummern.
-4bis Das BAKOM bestimmt die Konformitätskennzeichen.48
+4bis Das BAKOM bestimmt die Konformitätskennzeichen.55
 5 Die in den Absätzen 1 und 2 genannten Angaben müssen durch den Hersteller,
 
 seinen Bevollmächtigten oder die für das Anbieten oder Inverkehrbringen verantwortliche Person angebracht werden.
@@ -894,17 +992,17 @@ seinen Bevollmächtigten oder die für das Anbieten oder Inverkehrbringen verant
 auf andere Weise sicherstellen.
 7 Es kann die notwendigen administrativen Vorschriften erlassen.
 
-47
-48
+54
+55
+
+14
 
 Eingefügt durch Ziff. I der V vom 16. April 2008 (AS 2008 1903).
 Eingefügt durch Ziff. I der V vom 16. April 2008 (AS 2008 1903).
 
-13
+Fernmeldeanlagen. V
 
 784.101.2
-
-Fernmeldeverkehr
 
 5. Kapitel: Kontrolle
 Art. 22
@@ -930,7 +1028,7 @@ der Anlage um dieselbe Person handelt.
 
 künfte über die Einfuhr von Fernmeldeanlagen für einen bestimmten Zeitraum
 erteilt.
-4 Die Anlageschutzverordnung vom 2. Mai 199049 bleibt für die militärischen Fernmeldeanlagen vorbehalten.
+4 Die Anlageschutzverordnung vom 2. Mai 199056 bleibt für die militärischen Fernmeldeanlagen vorbehalten.
 
 Art. 23
 
@@ -940,7 +1038,7 @@ Kontrollmittel
 
 oder Inverkehrbringen verantwortlichen Person die zum Nachweis der Konformität
 der Fernmeldeanlagen mit den Bestimmungen dieser Verordnung und seinen eigenen Vorschriften notwendigen Dokumente und Informationen sowie die unentgeltliche Übergabe der betreffenden Fernmeldeanlagen zu verlangen, um sie zu prüfen
-oder von einer in Artikel 15 bezeichneten Prüfstelle prüfen zu lassen.50
+oder von einer in Artikel 15 bezeichneten Prüfstelle prüfen zu lassen.57
 2 Bei den Kontrollen müssen die Benutzerinnen oder Benutzer die in ihrem Besitz
 
 befindlichen Dokumente betreffend die Fernmeldeanlage sowie die Informationen
@@ -950,10 +1048,8 @@ herausgeben.
 
 lassen, wenn:
 
-49
-50
-
-14
+56
+57
 
 a.
 
@@ -965,11 +1061,14 @@ b.
 Grund zur Annahme besteht, dass die Fernmeldeanlagen den geltenden Vorschriften nicht entsprechen;
 
 SR 510.518.1
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 995).
+Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
+(AS 2007 995).
 
-Fernmeldeanlagen – V
+15
 
 784.101.2
+
+Fernmeldeverkehr
 
 c.
 
@@ -982,9 +1081,9 @@ aus der Konformitätserklärung nicht klar ersichtlich ist, dass die Fernmeldean
 
 e.
 
-die für das Anbieten oder Inverkehrbringen verantwortliche Person dies verlangt.51
+die für das Anbieten oder Inverkehrbringen verantwortliche Person dies verlangt.58
 
-4 …52
+4 …59
 5 Die Kosten für die Prüfungen trägt die für das Anbieten oder das Inverkehrbringen
 
 verantwortliche Person, wenn:
@@ -1000,19 +1099,63 @@ die Prüfungen ergeben, dass die Fernmeldeanlagen die verlangten Anforderungen n
 6 Bevor das BAKOM die Anlagen von einer in Artikel 15 bezeichneten Stelle prüfen
 
 lässt, hört es die für das Anbieten oder Inverkehrbringen verantwortliche Person
-an.53
-Art. 24
+an.60
+Art. 2461
 
 Massnahmen
 
 1 Ergibt die Kontrolle oder die Überprüfung, dass die Bestimmungen dieser Verord-
 
-nung oder die Vorschriften des BAKOM verletzt wurden, so kann dieses nach
-Anhörung der für das Anbieten, das Inverkehrbringen oder das Betreiben verantwortlichen Person die entsprechenden Massnahmen nach Artikel 33 Absatz 3 FMG
-anordnen.
-2 Es kann die getroffenen Massnahmen veröffentlichen.
+nung oder die Vorschriften des BAKOM verletzt werden, so kann dieses nach Anhörung der für das Anbieten, das Inverkehrbringen oder das Betreiben verantwortlichen Person die entsprechenden Massnahmen nach Artikel 33 Absatz 3 FMG
+anordnen. Es kann die getroffenen Massnahmen veröffentlichen oder im Abrufverfahren zugänglich machen.
+2 Artikel 19 Absatz 7 THG ist anwendbar.
+3 Das BAKOM kann die Bevölkerung über die technische Nichtkonformität einer
+
+Fernmeldeanlage informieren, insbesondere wenn es nicht möglich ist, alle für das
+Inverkehrbringen verantwortlichen Personen zu identifizieren oder wenn diese zu
+zahlreich sind. Zu diesem Zweck veröffentlicht es folgende Informationen im Internet oder in anderer Form:
+
+58
+59
+60
+61
+
+16
+
+a.
+
+die getroffenen Massnahmen;
+
+b.
+
+den bestimmungsgemässe Gebrauch der Fernmeldeanlage;
+
+c.
+
+die Kennzeichnung und andere Informationen, die eine Identifizierung
+erlauben, wie Hersteller, Marke und Typ;
+Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
+(AS 2007 995).
+Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 9. März 2007
+(AS 2007 995).
+Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
+(AS 2007 995).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
+
+Fernmeldeanlagen. V
+
+d.
+
+Fotografien der Fernmeldeanlagen und deren Verpackung;
+
+e.
+
+das Datum der Verfügung betreffend Nichtkonformität.
 
 Art. 25
+
+784.101.2
 
 Störungen
 
@@ -1021,52 +1164,61 @@ Störungen
 oder den Rundfunk stören, und kann die in Artikel 34 FMG vorgesehenen Massnahmen ergreifen.
 2 Im Übrigen gelten die Artikel 22 und 23 sinngemäss.
 
-51
-52
-53
-
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 995).
-Aufgehoben durch Ziff. I der V vom 9. März 2007 (AS 2007 995).
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 995).
-
-15
-
-784.101.2
-
-Fernmeldeverkehr
-
 6. Kapitel: Übergangsbestimmungen
 1. Abschnitt: Fernmeldeanlagen
-Art. 2654
+Art. 2662
 1 Folgende gebrauchte Fernmeldeanlagen dürfen vorbehaltlich wesentlicher Ände-
 
 rungen der anwendbaren technischen Normen weiterhin angeboten und in Verkehr
 gebracht werden:
 a.
 
-die nach der Verordnung vom 25. März 199255 über Teilnehmeranlagen
+die nach der Verordnung vom 25. März 199263 über Teilnehmeranlagen
 zugelassenen Fernmeldeanlagen;
 
 b.
 
-die nach der Radio- und Fernsehverordnung vom 16. März 199256 von den
-PTT-Betrieben57 bewilligten Verbreitungs- und Weiterverbreitungseinrichtungen;
+die nach der Radio- und Fernsehverordnung vom 16. März 199264 von den
+PTT-Betrieben65 bewilligten Verbreitungs- und Weiterverbreitungseinrichtungen;
 
 c.
 
-die nach der Verordnung vom 6. Oktober 199758 über Fernmeldeanlagen
+die nach der Verordnung vom 6. Oktober 199766 über Fernmeldeanlagen
 zugelassenen Fernmeldeanlagen;
 
 d.
 
 Fernmeldeanlagen, die den grundlegenden Anforderungen nach Artikel 5 der
 Richtlinie 98/13/EG des Europäischen Parlaments und des Rates vom
-12. Februar 199859 über Telekommunikationsendeinrichtungen und Satellitenfunkanlagen einschliesslich der gegenseitigen Anerkennung ihrer Konformität entsprechen und vor dem 1. Mai 2000 ein Konformitätsbewertungsverfahren durchlaufen haben.
+12. Februar 199867 über Telekommunikationsendeinrichtungen und Satellitenfunkanlagen einschliesslich der gegenseitigen Anerkennung ihrer Konformität entsprechen und vor dem 1. Mai 2000 ein Konformitätsbewertungsverfahren durchlaufen haben.
 
 2 Fernmeldeanlagen dürfen weiterhin erstellt und betrieben werden, ohne dass sie
 
 einer Konformitätsbewertung unterliegen, wenn sie alle folgenden Bedingungen
 erfüllen:
+62
+63
+64
+65
+66
+67
+
+Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
+(AS 2007 995).
+[AS 1992 901, 1993 2551, 1995 5241. AS 1997 2853 Art. 34 Abs. 1]
+[AS 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 Ziff. I 67, 1997 152.
+AS 1997 2903 Art. 57]
+Heute «Swisscom AG».
+[AS 1997 2853, 1999 370, 2000 1058 3012. AS 2002 2086 Art. 32]
+ABl. L 74 vom 12.3.1998, S. 1. Der Text der Richtlinie kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel (www.bakom.admin.ch) bezogen
+werden.
+
+17
+
+784.101.2
+
+Fernmeldeverkehr
+
 a.
 
 sie waren nicht der Verordnung vom 25. März 1992 über Teilnehmeranlagen
@@ -1088,28 +1240,6 @@ angeboten und in Verkehr gebracht werden.
 
 ligung erteilen, die Anlagen nach Absatz 2 durch identische Anlagen zu ersetzen, die
 kein erneutes Konformitätsbewertungsverfahren durchlaufen haben.
-54
-55
-56
-57
-58
-59
-
-16
-
-Fassung gemäss Ziff. I der V vom 9. März 2007 (AS 2007 995).
-[AS 1992 901, 1993 2551, 1995 5241. AS 1997 2853 Art. 34 Abs. 1]
-[AS 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 Ziff. I 67, 1997 152.
-AS 1997 2903 Art. 57]
-Heute «Swisscom AG».
-[AS 1997 2853, 1999 370, 2000 1058 3012. AS 2002 2086 Art. 32]
-ABl. L 74 vom 12.3.1998, S. 1. Der Text der Richtlinie kann beim Bundesamt für
-Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden.
-
-Fernmeldeanlagen – V
-
-784.101.2
-
 5 Werden die anwendbaren technischen Normen wesentlich geändert, so erlässt das
 
 BAKOM bei Bedarf technische und administrative Vorschriften bezüglich der in
@@ -1119,26 +1249,41 @@ Betrieb genommenen oder betriebenen gebrauchten Fernmeldeanlagen.
 dem 1. Mai 2001 keiner Konformitätsbewertung unterlagen, dürfen weiterhin erstellt
 und betrieben werden, ohne dass sie ein Konformitätsbewertungsverfahren durchlaufen müssen. Diese Anlagen dürfen ohne Konformitätsbewertung weder angeboten
 noch in Verkehr gebracht werden.
-7 Fernmeldeanlagen ohne Konformitätskennzeichen nach Artikel 21 Absatz 1 Buch-
+7 …68
+8 Die Konformitätserklärungen dürfen bis zum 30. Juni 2013 ohne Verweis auf die
 
-stabe e können noch bis 30. April 2009 angeboten und in Verkehr gebracht werden.60
+vorliegende Verordnung oder eine Gesetzgebung, welche im Rahmen eines internationalen Abkommens anerkannt ist (Art. 10a Bst. c), ausgestellt werden.69
 
-2. Abschnitt:61 …
-Art. 27–29
+2. Abschnitt: …
+Art. 27–2970
 
 3. Abschnitt: Konformitätsbewertung durch das BAKOM
 Art. 30
 1 Fehlt die Konformitätsbewertungsstelle nach Artikel 15 Absatz 1 Buchstaben a
 
 und c, so ist das BAKOM ermächtigt, die Aufgaben der Konformitätsbewertungsstelle in den Verfahren interne Fertigungskontrolle und spezifische Geräteprüfungen
+68
+69
+70
+
+18
+
+Eingefügt durch Ziff. I der V vom 16. April 2008 (AS 2008 1903). Aufgehoben durch
+Ziff. I der V vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6561).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6561).
+Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007
+(AS 2007 995).
+
+Fernmeldeanlagen. V
+
+784.101.2
+
 (Anhang III), Konstruktionsunterlagen (Anhang IV) und umfassende Qualitätssicherung (Anhang V) zu übernehmen. Das BAKOM regelt die Übergangsmodalitäten in
 Zusammenarbeit mit dem Staatssekretariat für Wirtschaft.
 2 Das BAKOM stellt eine Bescheinigung für eine umfassende Qualitätssicherung
 aus (Anhang V), sofern die Gesuchstellerinnen und Gesuchsteller nachweisen, dass
 sie:
-
-60
-61
 
 a.
 
@@ -1148,15 +1293,6 @@ b.
 
 die Bedingungen des Verfahrens umfassende Qualitätssicherung (Anhang V)
 erfüllen.
-
-Eingefügt durch Ziff. I der V vom 16. April 2008 (AS 2008 1903).
-Aufgehoben durch Ziff. I der V vom 9. März 2007 (AS 2007 995).
-
-17
-
-784.101.2
-
-Fernmeldeverkehr
 
 7. Kapitel: Schlussbestimmungen
 Art. 31
@@ -1171,22 +1307,23 @@ Art. 32
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 199762 über Fernmeldeanlagen wird aufgehoben.
+Die Verordnung vom 6. Oktober 199771 über Fernmeldeanlagen wird aufgehoben.
 Art. 33
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-62
-
-18
+71
 
 [AS 1997 2853, 1999 370, 2000 1058 3012]
 
-Fernmeldeanlagen – V
+19
 
 784.101.2
+
+Fernmeldeverkehr
+
 Anhang I
 
 Liste der Verfahren
@@ -1207,12 +1344,11 @@ Anhang V
 
 Verfahren umfassende Qualitätssicherung
 
-19
+20
+
+Fernmeldeanlagen. V
 
 784.101.2
-
-Fernmeldeverkehr
-
 Anhang II
 (Art. 13, 14 und 21)
 
@@ -1241,12 +1377,13 @@ Der Hersteller trifft alle erforderlichen Massnahmen, damit das Fertigungsverfah
 Absatz 2 genannten technischen Unterlagen und mit den für sie geltenden
 Anforderungen dieser Verordnung gewährleistet.
 
-20
-
-Fernmeldeanlagen – V
+21
 
 784.101.2
-Anhang III63
+
+Fernmeldeverkehr
+
+Anhang III72
 (Art. 13, 21 und 30)
 
 Verfahren interne Fertigungskontrolle
@@ -1273,16 +1410,15 @@ durchgeführt wurden und die Fernmeldeanlage die grundlegenden
 Anforderungen erfüllt, und bringt die Identifikationsnummer der
 Konformitätsbewertungsstelle während des Fertigungsprozesses an.
 
-63
+72
+
+22
 
 Bereinigt durch Ziff. II der V vom 5. Dez. 2003 (AS 2003 4771).
 
-21
+Fernmeldeanlagen. V
 
 784.101.2
-
-Fernmeldeverkehr
-
 Anhang IV
 (Art. 13, 14 und 30)
 
@@ -1329,23 +1465,20 @@ für einen Zeitraum, der frühestens zehn Jahre nach Herstellung der letzten
 Fernmeldeanlage endet, für die zuständigen nationalen Behörden zu
 Kontrollzwecken auf.
 
-22
-
-Fernmeldeanlagen – V
+23
 
 784.101.2
-Anhang V64
+
+Fernmeldeverkehr
+
+Anhang V73
 (Art. 13, 14 und 30)
 
 Verfahren umfassende Qualitätssicherung
 1
 
-Die umfassende Qualitätssicherung ist das Verfahren, bei dem der
-Hersteller, der die Verpflichtungen nach Ziffer 2 erfüllt, sicherstellt und
-erklärt, dass die betreffenden Fernmeldeanlagen die für sie geltenden
-Anforderungen dieser Verordnung erfüllen. Der Hersteller oder sein in der
-Schweiz niedergelassener Bevollmächtigter stellt eine schriftliche
-Konformitätserklärung aus.
+Die umfassende Qualitätssicherung ist das Verfahren, bei dem der Hersteller, der die Verpflichtungen nach Ziffer 2 erfüllt, sicherstellt und erklärt,
+dass die betreffenden Fernmeldeanlagen die für sie geltenden Anforderungen dieser Verordnung erfüllen. Der Hersteller oder sein in der Schweiz niedergelassener Bevollmächtigter stellt eine schriftliche Konformitätserklärung aus.
 
 2
 
@@ -1370,9 +1503,8 @@ Der Antrag enthält:
 Das Qualitätssicherungssystem muss die Konformität der Fernmeldeanlagen
 mit den für sie geltenden Anforderungen dieser Verordnung gewährleisten.
 Alle vom Hersteller berücksichtigten Elemente, Anforderungen und Vorschriften müssen systematisch und ordnungsgemäss in Form schriftlicher
-Grundsätze, Verfahren und Anweisungen dokumentiert sein. Die
-Dokumentation des Qualitätssicherungssystems soll sicherstellen, dass die
-Qualitätssicherungsgrundsätze und -verfahren wie z.B. Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte einheitlich ausgelegt werden.
+Grundsätze, Verfahren und Anweisungen dokumentiert sein. Die Dokumentation des Qualitätssicherungssystems soll sicherstellen, dass die Qualitätssicherungsgrundsätze und -verfahren wie z.B. Qualitätssicherungsprogramme,
+-pläne, -handbücher und -berichte einheitlich ausgelegt werden.
 Sie muss insbesondere eine angemessene Beschreibung folgender Punkte
 enthalten:
 – Qualitätsziele sowie organisatorischer Aufbau, Zuständigkeiten und
@@ -1380,21 +1512,19 @@ Befugnisse des Managements in Bezug auf Qualität der Entwicklung und
 der Fernmeldeanlagen,
 – Vorschriften, technische Normen oder andere zur Anwendung gelangende
 Spezifikationen, und – wenn die in Artikel 31 Absatz 2 Buchstabe a FMG
-genannten Normen nicht vollständig angewendet werden – eine
-Beschreibung der zur Erfüllung der grundlegenden Anforderungen
-gewählten Lösungen,
+genannten Normen nicht vollständig angewendet werden – eine Beschreibung der zur Erfüllung der grundlegenden Anforderungen gewählten Lösungen,
+– Techniken zur Steuerung der Entwicklung und Prüfung des Entwicklungsergebnisses, Verfahren und systematische Massnahmen, die bei der
 
-64
+73
+
+24
 
 Bereinigt durch Ziff. II der V vom 5. Dez. 2003 (AS 2003 4771).
 
-23
+Fernmeldeanlagen. V
 
 784.101.2
 
-Fernmeldeverkehr
-
-– Techniken zur Steuerung der Entwicklung und Prüfung des Entwicklungsergebnisses, Verfahren und systematische Massnahmen, die bei der
 Entwicklung der zum betreffenden Anlagentyp gehörenden Fernmeldeanlagen angewandt werden,
 – entsprechende Fertigungs-, Qualitätssteuerungs- und Qualitätssicherungstechniken, angewandte Verfahren und vorgesehene
 systematische Massnahmen,
@@ -1412,7 +1542,7 @@ Produktqualität sowie die wirksame Arbeitsweise des Qualitätssicherungssystems
 
 Die Konformitätsbewertungsstelle bewertet das Qualitätssicherungssystem,
 um festzustellen, ob es die unter Ziffer 3.2 genannten Anforderungen erfüllt.
-Bei Qualitätssicherungssystemen, die die entsprechende Norm65 erfüllen,
+Bei Qualitätssicherungssystemen, die die entsprechende Norm74 erfüllen,
 wird von der Erfüllung dieser Anforderungen ausgegangen.
 Die Konformitätsbewertungsstelle bewertet insbesondere, ob das Qualitätssteuerungssystem im Lichte der gemäss Ziffer 3.1 und Ziffer 3.2 vorgelegten
 relevanten Dokumentation, die gegebenenfalls vom Hersteller vorgelegte
@@ -1420,8 +1550,8 @@ Testergebnisse enthält, die Konformität der Fernmeldeanlagen mit den
 Anforderungen der Verordnung gewährleistet.
 Mindestens ein Mitglied des Bewertungsteams muss über Erfahrungen in der
 Bewertung der betreffenden Fernmeldeanlagentechnologie verfügen. Das
-Bewertungsverfahren umfasst einen Besuch beim Hersteller zur
-dortigen Bewertung.
+Bewertungsverfahren umfasst einen Besuch beim Hersteller zur dortigen
+Bewertung.
 Die Entscheidung wird dem Hersteller mitgeteilt. Die Mitteilung enthält die
 Ergebnisse der Prüfung und die mit einer Begründung versehene
 Entscheidung.
@@ -1430,22 +1560,22 @@ Entscheidung.
 
 Der Hersteller übernimmt es, die Verpflichtungen aus dem Qualitätssicherungssystem in seiner zugelassenen Form zu erfüllen und dafür zu
 sorgen, dass es stets sachgemäss und effizient funktioniert.
-
-65
-
-Diese Norm (EN ISO 9001) wird vervollständigt werden, um die spezifischen Merkmale
-der Fernmeldeanlagen zu berücksichtigen.
-
-24
-
-Fernmeldeanlagen – V
-
-784.101.2
-
 Der Hersteller oder sein in der Schweiz niedergelassener Bevollmächtigter
 hält die Konformitätsbewertungsstelle, die das Qualitätssicherungssystem
 zugelassen hat, über alle geplanten Aktualisierungen dieses Systems auf dem
 Laufenden.
+
+74
+
+Diese Norm (EN ISO 9001) wird vervollständigt werden, um die spezifischen Merkmale
+der Fernmeldeanlagen zu berücksichtigen.
+
+25
+
+784.101.2
+
+Fernmeldeverkehr
+
 Die Konformitätsbewertungsstelle beurteilt die geplanten Änderungen und
 entscheidet, ob das geänderte Qualitätssicherungssystem noch die unter
 Ziffer 3.2 genannten Anforderungen erfüllt oder ob eine erneute Bewertung
@@ -1459,18 +1589,18 @@ Entscheidung.
 
 4.1
 
-Die Überwachung soll gewährleisten, dass der Hersteller die
-Verpflichtungen aus dem zugelassenen Qualitätssicherungssystem vorschriftsmässig erfüllt.
+Die Überwachung soll gewährleisten, dass der Hersteller die Verpflichtungen aus dem zugelassenen Qualitätssicherungssystem vorschriftsmässig
+erfüllt.
 
 4.2
 
-Der Hersteller gewährt der Konformitätsbewertungsstelle zu Kontrollzwecken Zugang zu den Entwicklungs-, Herstellungs-, Abnahme-, Test- und
-Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur
-Verfügung, insbesondere:
+Der Hersteller gewährt der Konformitätsbewertungsstelle zu Kontrollzwekken Zugang zu den Entwicklungs-, Herstellungs-, Abnahme-, Test- und
+Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung, insbesondere:
 – die Dokumentation über das Qualitätssicherungssystem,
 – die im Qualitätssicherungssystem für den Entwicklungsbereich vorgesehenen Qualitätsberichte wie Ergebnisse von Analysen,
 Berechnungen, Tests usw.,
-– die vom Qualitätssicherungssystem für den Fertigungsbereich vorgesehenen Qualitätsberichte wie Inspektionsberichte, Testdaten, Eichdaten, Berichte über die Qualifikation der in diesem Bereich beschäftigten
+– die vom Qualitätssicherungssystem für den Fertigungsbereich vorgesehenen Qualitätsberichte wie Inspektionsberichte, Testdaten, Eichdaten,
+Berichte über die Qualifikation der in diesem Bereich beschäftigten
 Mitarbeiter usw.
 
 4.3
@@ -1481,29 +1611,28 @@ Nachprüfungen.
 
 4.4
 
-Darüber hinaus kann die Konformitätsbewertungsstelle dem Hersteller
-unangemeldete Besuche abstatten. Hierbei kann sie bei Bedarf Prüfungen
-zur Kontrolle des einwandfreien Funktionierens des Qualitätssicherungssystems durchführen bzw. durchführen lassen. Sie stellt dem Hersteller
-einen Bericht über die Besichtigung und gegebenenfalls einen Testbericht
-aus.
+Darüber hinaus kann die Konformitätsbewertungsstelle dem Hersteller unangemeldete Besuche abstatten. Hierbei kann sie bei Bedarf Prüfungen zur
+Kontrolle des einwandfreien Funktionierens des Qualitätssicherungssystems
+durchführen bzw. durchführen lassen. Sie stellt dem Hersteller einen Bericht
+über die Besichtigung und gegebenenfalls einen Testbericht aus.
 
 5
 
 Der Hersteller oder sein in der Schweiz niedergelassener Bevollmächtigter
 hält während mindestens zehn Jahren nach Herstellung der letzten Fernmeldeanlage für die nationalen Behörden folgende Unterlagen bereit:
-
-25
-
-784.101.2
-
-Fernmeldeverkehr
-
 – die Dokumentation nach Ziffer 3.2,
 – die Dokumentation bezüglich der Aktualisierungen nach Ziffer 3.4
 zweite Alinea,
 – die Entscheidungen und Berichte der Konformitätsbewertungsstelle nach
 Ziffer 3.3 letzte Alinea, Ziffer 3.4 letzte Alinea sowie Ziffer 4.3 und
 Ziffer 4.4.
+
+26
+
+Fernmeldeanlagen. V
+
+784.101.2
+
 Sind weder der Hersteller noch sein Bevollmächtigter in der Schweiz
 niedergelassen, so fällt diese Verpflichtung der für das Inverkehrbringen der
 Fernmeldeanlage in der Schweiz verantwortlichen Person zu.
@@ -1518,4 +1647,10 @@ Die Dokumentation und die Korrespondenz im Zusammenhang mit dem
 Verfahren umfassende Qualitätssicherung müssen in einer der Amtssprachen
 der Schweiz oder in Englisch abgefasst sein.
 
-26
+27
+
+784.101.2
+
+28
+
+Fernmeldeverkehr
