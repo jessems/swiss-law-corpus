@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "152.100"
 title: "Gesetz über die Organisation der Gemeinden und Bezirke"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/84289/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/84291/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17063"
 format: "pdf-layout"
 ---
@@ -35,7 +35,14 @@ beschliesst:
 
 ###### § 3[^6] 3. Bezirke
 
-<sup>1</sup> Die Bezirke stellen selbständige Gebietskörperschaften dar. Sie umfassen das herkömmliche Territorium mit allen darin wohnenden Bürgern und Niedergelassenen.
+<sup>1</sup> Der Kanton Schwyz ist in Bezirke eingeteilt, welche das herkömmliche Territorium umfassen, nämlich:
+
+- a) Bezirk Schwyz mit den Gemeinden Schwyz, Arth, Ingenbohl, Muotathal, Steinen, Sattel, Rothenthurm, Oberiberg, Unteriberg, Lauerz, Steinerberg, Morschach, Alpthal, Illgau, Riemenstalden;
+- b) Bezirk Gersau;
+- c) Bezirk March mit den Gemeinden Lachen, Altendorf, Galgenen, Vorderthal, Innerthal, Schübelbach, Tuggen, Wangen, Reichenburg;
+- d) Bezirk Einsiedeln mit der Gemeinde Einsiedeln;
+- e) Bezirk Küssnacht mit der Gemeinde Küssnacht;
+- f) Bezirk Höfe mit den Gemeinden Wollerau, Freienbach, Feusisberg.
 
 <sup>2</sup> Die Bestimmungen über die Gemeinden gelten für die Bezirke sinngemäss, soweit nicht Verfassung, Gesetz oder Verordnung etwas anderes vorschreiben.
 
@@ -599,12 +606,12 @@ Der Regierungsrat ist mit dem Vollzug beauftragt.
 
 <sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des lnkrafttretens.[^36]
 
-[^1]: GS 15-683 mit Änderungen vom 6. Juni 1974 (GS 16-455), vom 27. November 1986 (GS 17-658), vom 13. Mai 1987 (GS 17-683), vom 27. Januar 1993 (GS 18-338), vom 27. Januar 1994 (GS 18-507), vom 26. Juni 1997 (GS 19-194), vom 10. Februar 1999 (mit WAG, GS 19-365), vom 7. Februar 2001 (GS 20-48), vom 27. Juni 2002 (mit PBV für die Lehrpersonen, GS 20-317), vom 24. Juni 2004 (GS 21-27), vom 23. November 2005 (mit WAG, GS 21-39) und vom 13. Dezember 2006 (GS 21-120).
+[^1]: GS 15-683 mit Änderungen vom 6. Juni 1974 (GS 16-455), vom 27. November 1986 (GS 17-658), vom 13. Mai 1987 (GS 17-683), vom 27. Januar 1993 (GS 18-338), vom 27. Januar 1994 (GS 18-507), vom 26. Juni 1997 (GS 19-194), vom 10. Februar 1999 (mit WAG, GS 19-365), vom 7. Februar 2001 (GS 20-48), vom 27. Juni 2002 (mit PBV für die Lehrpersonen, GS 20-317), vom 24. Juni 2004 (GS 21-27), vom 23. November 2005 (mit WAG, GS 21-39), vom 13. Dezember 2006 (GS 21-120) und vom 24. November 2010 (GS 22-137).
 [^2]: Angenommen in der Volksabstimmung vom 24. Mai 1970 mit 6390 Ja gegen 4106 Nein (AbI 1970 484).
-[^3]: Änderungen vom 24. Juni 2004 angenommen in der Volksabstimmung vom 26. September 2004 mit 25 376 Ja gegen 18 621 Nein (Abl 2004 1662) und vom 13. Dezember 2006 am 17. Juni 2007 mit 19 206 Ja gegen 11 525 Nein (Abl 2007 1084).
+[^3]: Änderungen vom 24. Juni 2004 angenommen in der Volksabstimmung vom 26. September 2004 mit 25 376 Ja gegen 18 621 Nein (Abl 2004 1662), vom 13. Dezember 2006 am 17. Juni 2007 mit 19 206 Ja gegen 11 525 Nein (Abl 2007 1084) vom 24. November 2010 am 15. Mai 2011 mit 19 253 Ja gegen 11 642 Nein (Abl 2011 995).
 [^4]: Fassung vom 26. Juni 1997.
 [^5]: Fassung vom 26. Juni 1997.
-[^6]: Fassung vom 26. Juni 1997.
+[^6]: Abs. 2 in der Fassung vom 26. Juni 1997; Abs. 1 in der Fassung vom 24. November 2010.
 [^7]: Fassung vom 7. Februar 2001.
 [^8]: Buchstaben e, f, g, h und k in der Fassung vom 27. Januar 1994.
 [^9]: Abs. 3 in der Fassung vom 27. Januar 1993.
@@ -634,4 +641,4 @@ Der Regierungsrat ist mit dem Vollzug beauftragt.
 [^33]: Abs. 2 neu eingefügt am 13. Dezember 2006.
 [^34]: SRSZ 120.100; GS 15-797.
 [^35]: GS 15-683.
-[^36]: 31. Dezember 1970 (GS 15-793); Änderungen vom 26. Juni 1997 sind am 1. Januar 1999 (AbI 1998 1774), vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 1552) vom 27. Juni 2002 am 1. Januar 2003 (Abl 2002 2118), vom 24. Juni 2004 am 1. Juli 2005 (Abl 2005 979), vom 23. November 2005 am 1. April 2006 (Abl 2006 466) und vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802) in Kraft getreten.
+[^36]: 31. Dezember 1970 (GS 15-793); Änderungen vom 26. Juni 1997 sind am 1. Januar 1999 (AbI 1998 1774), vom 10. Februar 1999 am 1. Januar 2000 (Abl 1999 1580), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 1552) vom 27. Juni 2002 am 1. Januar 2003 (Abl 2002 2118), vom 24. Juni 2004 am 1. Juli 2005 (Abl 2005 979), vom 23. November 2005 am 1. April 2006 (Abl 2006 466), vom 13. Dezember 2006 am 1. Juli 2008 (Abl 2008 802) und vom 24. November 2010 am 1. Januar 2013 (mit KV, Abl 2012 2962) in Kraft getreten.
