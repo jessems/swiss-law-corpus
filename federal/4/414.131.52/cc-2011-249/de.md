@@ -4,8 +4,8 @@ sr: "414.131.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/249"
 title: "Verordnung der ETH Zürich vom 30. November 2010 über die Zulassung zu den Studien an der ETH Zürich (Zulassungsverordnung ETH Zürich)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/249/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-249-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/249/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-249-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ an der ETH Zürich
 414.131.52
 
 (Zulassungsverordnung ETH Zürich)
-vom 30. November 2010 (Stand am 1. Januar 2011)
+vom 30. November 2010 (Stand am 1. Januar 2013)
 
 Die Schulleitung der ETH Zürich (Schulleitung),
 gestützt auf Artikel 16 des ETH-Gesetzes vom 4. Oktober 19911,
@@ -84,7 +84,7 @@ Der Begriff «Studienfristen» umfasst sämtliche das Studium betreffende Friste
 insbesondere:
 a.
 
-die maximal zulässige Studiendauer für das Bachelor- und das MasterStudium sowie für die Studiengänge der didaktischen Ausbildung;
+die maximal zulässige Studiendauer für das Bachelor- und das Master-Studium sowie für die Studiengänge der didaktischen Ausbildung;
 
 b.
 
@@ -445,7 +445,8 @@ Bachelor- oder Diplomabschluss einer vom Bund anerkannten Fachhochschule (FH);
 
 e.
 
-Diplom einer höheren technischen Lehranstalt (HTL) mit einem vom Bundesamt für Berufsbildung und Technologie (BBT) verfügten schweizerischen Fachhochschultitel (FH-Titel);
+Diplom einer höheren technischen Lehranstalt (HTL) mit einem vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI)7 verfügten
+schweizerischen Fachhochschultitel (FH-Titel);
 
 f.
 
@@ -473,8 +474,11 @@ Ausländische Vorbildungsausweise
 Personen, die einen der folgenden ausländischen Vorbildungsausweise besitzen:
 a.
 
+7
+
 allgemeinbildender und hinsichtlich Ausbildungsziel, Ausbildungstiefe und
-Ausbildungsbreite einer schweizerischen gymnasialen Maturität entsprechender Abschluss einer ausländischen Mittelschule, sofern die Voraussetzungen nach Artikel 25 vollständig erfüllt sind;
+Ausbildungsbreite einer schweizerischen gymnasialen Maturität entspreDie Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 
 7
 
@@ -482,13 +486,15 @@ Ausbildungsbreite einer schweizerischen gymnasialen Maturität entsprechender Ab
 
 Hochschule
 
+chender Abschluss einer ausländischen Mittelschule, sofern die Voraussetzungen nach Artikel 25 vollständig erfüllt sind;
 b.
 
-bei Staaten, die das Übereinkommen vom 11. April 19977 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region ratifiziert haben, zusätzlich auch:
+bei Staaten, die das Übereinkommen vom 11. April 19978 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region
+ratifiziert haben, zusätzlich auch:
 1. Bachelor-Abschluss, Diplom, Lizenziat oder Staatsexamen einer universitären Hochschule des betreffenden Staates (universitärer Erstabschluss),
 2. allgemeinbildender Mittelschulabschluss, der die Voraussetzungen nach
-Buchstabe a nur teilweise erfüllt, ergänzt mit einem Ausweis über mindestens zwei nach Massgabe des Regelstudienplans erfolgreich absolvierte Studienjahre mit allen dazugehörenden Prüfungen einer universitären Hochschule des betreffenden Staates; die prüfungsfreie Zulassung
-beschränkt sich in diesem Fall auf die bisherige Studienrichtung;
+Buchstabe a nur teilweise erfüllt, ergänzt mit einem Ausweis über mindestens zwei nach Massgabe des Regelstudienplans erfolgreich absolvierte Studienjahre mit allen dazugehörenden Prüfungen einer universitären Hochschule des betreffenden Staates; die prüfungsfreie Zulassung beschränkt sich in diesem Fall auf die bisherige
+Studienrichtung;
 
 c.
 
@@ -513,7 +519,7 @@ aufgrund ausländischer Maturitätsausweise
 
 Bachelor-Studium an der ETH Zürich, wenn:
 
-7
+8
 
 8
 
@@ -535,15 +541,15 @@ c.
 vier weitere Fächer aus den folgenden Disziplinen in den letzten drei Schuljahren Unterrichtsfächer waren: Physik, Naturwissenschaften, Anwendungen
 der Mathematik, eine Sprache, Geografie, Geschichte, Wirtschaft; und
 
-d.
-
-eine offizielle Bescheinigung bestätigt, dass der Maturitätsausweis im Ausstellerstaat den allgemeinen Zugang zu universitären Hochschulen gewährt.
-
 SR 0.414.8
 
 Zulassungsverordnung ETH Zürich
 
+d.
+
 414.131.52
+
+eine offizielle Bescheinigung bestätigt, dass der Maturitätsausweis im Ausstellerstaat den allgemeinen Zugang zu universitären Hochschulen gewährt.
 
 2 Der Rektor oder die Rektorin kann zudem verlangen:
 
@@ -583,7 +589,7 @@ einem separaten Reglement. Er oder sie legt die Prüfungsfächer in Absprache mi
 der ETH Lausanne fest.
 2 Der Prüfungsstoff entspricht den Bildungszielen der Maturitäts-Anerkennungsver-
 
-ordnung vom 15. Februar 19958 unter Berücksichtigung der besonderen Bedürfnisse
+ordnung vom 15. Februar 19959 unter Berücksichtigung der besonderen Bedürfnisse
 der ETH Zürich.
 3 Die
 
@@ -600,11 +606,8 @@ Zulassung mit reduzierter Aufnahmeprüfung
 Zum Bachelor-Studium an der ETH Zürich zugelassen werden mit bestandener
 reduzierter Aufnahmeprüfung die Personen, die einen der folgenden Ausweise
 besitzen:
-a.
 
-8
-
-kantonaler oder liechtensteinischer Maturitätsausweis, der Artikel 23 Absatz 1 Buchstabe a nicht entspricht;
+9
 
 SR 413.11
 
@@ -613,6 +616,10 @@ SR 413.11
 414.131.52
 
 Hochschule
+
+a.
+
+kantonaler oder liechtensteinischer Maturitätsausweis, der Artikel 23 Absatz 1 Buchstabe a nicht entspricht;
 
 b.
 
@@ -637,11 +644,12 @@ Für die Zulassung zum Bachelor-Studiengang Berufsoffizier gelten zusätzlich zu
 den Voraussetzungen nach den Artikeln 23–29 die Voraussetzungen:
 a.
 
-nach den Bestimmungen der Leistungsvereinbarung vom 8. Februar/11. März 2011 zwischen der ETH Zürich und dem Eidgenössischen Departement für Verteidigung, Bevölkerungsschutz und Sport für den Bachelor-Studiengang Staatswissenschaften (Berufsoffizier)9; und
+nach den Bestimmungen der Leistungsvereinbarung vom 8. Februar/11. März 2011 zwischen der ETH Zürich und dem Eidgenössischen
+Departement für Verteidigung, Bevölkerungsschutz und Sport für den Bachelor-Studiengang Staatswissenschaften (Berufsoffizier)10; und
 
 b.
 
-nach Artikel 4 Absätze 2 und 3 der Verordnung vom 24. September 200410
+nach Artikel 4 Absätze 2 und 3 der Verordnung vom 24. September 200411
 über die Militärakademie an der ETH Zürich.
 
 4. Kapitel: Zulassung zum Master-Studium
@@ -651,8 +659,8 @@ Allgemeine Zulassungsvoraussetzungen
 
 1 Die Zulassung zum Master-Studium an der ETH Zürich setzt voraus:
 
-9
 10
+11
 
 10
 
@@ -925,9 +933,6 @@ neuen Bachelor-Studiengang stets die gesamte Basisprüfung abgelegt werden.
 3 Nach Eintritt ins Master-Studium an der ETH Zürich kann vor Erwerb des Master-
 
 Diploms einmal der Studiengang gewechselt werden, sofern:
-
-14
-
 a.
 
 kein endgültiger Ausschluss aus dem Herkunftsstudiengang vorliegt; und
@@ -937,13 +942,16 @@ b.
 die Zulassungsvoraussetzungen für den neuen Master-Studiengang erfüllt
 sind.
 
+4 Vorbehalten
+
+bleibt bei jedem Studiengangwechsel die Einschränkung der Studienwahl nach Artikel 40.
+
+14
+
 Zulassungsverordnung ETH Zürich
 
 414.131.52
 
-4 Vorbehalten bleibt bei jedem Studiengangwechsel die Einschränkung der Studien-
-
-wahl nach Artikel 40.
 5 Im neuen Studiengang gelten die regulären Studienfristen. Vorbehalten bleiben:
 
 a.
@@ -971,9 +979,6 @@ nach Artikel 40.
 3 Für den Wiedereintritt in denselben Studiengang gelten die folgenden besonderen
 
 Bestimmungen:
-
-11
-
 a.
 
 Die maximal zulässige Studiendauer reduziert sich um die Anzahl derjenigen Semester, für die in früheren Immatrikulationen eine Einschreibung in
@@ -989,10 +994,9 @@ c.
 
 Muss in einem Bachelor-Studiengang die Basisprüfung abgelegt werden, so
 ist der Wiedereintritt nur möglich, wenn die Fristen für die Basisprüfung
-nach Artikel 20 der Allgemeinen Verordnung vom 10. September 200211
+nach Artikel 20 der Allgemeinen Verordnung vom 10. September 200212
 über Leistungskontrollen an der ETH Zürich eingehalten werden können.
-Die Fristen beginnen mit dem erstmaligen Eintritt in den BachelorStudiengang zu laufen. Sie werden durch den Austritt aus der ETH Zürich
-nicht unterbrochen.
+Die Fristen beginnen mit dem erstmaligen Eintritt in den Bachelor-Studiengang zu laufen. Sie werden durch den Austritt aus der ETH Zürich nicht unterbrochen.
 
 d.
 
@@ -1002,23 +1006,23 @@ Semesters erfolgt und ohne dass die Basisprüfung abgelegt wurde. In diesem
 Fall gelten bei einem Wiedereintritt in denselben Bachelor-Studiengang die
 regulären Studienfristen.
 
-SR 414.135.1
-
-15
-
-414.131.52
-
-Hochschule
-
 4 Erfolgt der Wiedereintritt in einen anderen Studiengang, so gelten in diesem die
 
 regulären Studienfristen. Vorbehalten bleiben:
 a.
 
+12
+
 eine allfällige Reduktion der maximal zulässigen Studiendauer, wenn im
 neuen Studiengang ECTS-Kreditpunkte für bisherige Studienleistungen angerechnet werden;
+SR 414.135.1
 
+15
+
+414.131.52
 b.
+
+Hochschule
 
 besondere Bestimmungen für die Fristen der Basisprüfung, wenn den Studierenden im neuen Bachelor-Studiengang nur noch ein Versuch für die Basisprüfung zusteht.
 
@@ -1060,13 +1064,7 @@ einer entsprechenden Reduktion der maximal zulässigen Studiendauer. Davon
 ausgenommen sind Wiedereintritte in denselben Studiengang nach Artikel 42 Absatz 3.
 8 Die Schulleitung regelt die Einzelheiten auf Antrag des Rektors oder der Rektorin.
 
-16
-
-Zulassungsverordnung ETH Zürich
-
 Art. 44
-
-414.131.52
 
 Besondere Bestimmungen für die Bachelor-Stufe
 
@@ -1074,6 +1072,9 @@ Besondere Bestimmungen für die Bachelor-Stufe
 
 rige Studienleistungen angerechnet werden. Dies gilt unabhängig davon, ob die
 Kreditpunkte bereits für einen Studienabschluss angerechnet worden sind. Es können maximal angerechnet werden:
+
+16
+
 a.
 
 120 ECTS-Kreditpunkte, sofern diese an der ETH Zürich oder an der ETH
@@ -1083,6 +1084,10 @@ b.
 
 60 ECTS-Kreditpunkte, sofern diese an einer anderen Hochschule erworben
 worden sind.
+
+Zulassungsverordnung ETH Zürich
+
+414.131.52
 
 2 Die Einschränkung nach Absatz 1 Buchstabe a gilt nicht für Wiedereintritte in
 
@@ -1115,18 +1120,12 @@ Verfügungen, die gestützt auf diese Verordnung ergehen, können innert 30 Tage
 nach Empfang mit Beschwerde bei der ETH-Beschwerdekommission angefochten
 werden.
 
-17
-
-414.131.52
-
-Hochschule
-
 8. Kapitel: Schlussbestimmungen
 Art. 47
 
 Aufhebung bisherigen Rechts
 
-Die Zulassungsverordnung ETHZ vom 10. September 200212 wird aufgehoben.
+Die Zulassungsverordnung ETHZ vom 10. September 200213 wird aufgehoben.
 Art. 48
 
 Übergangsbestimmung
@@ -1134,14 +1133,20 @@ Art. 48
 Wer vor dem 1. Januar 2011 einen Entscheid über die Zulassung zum Studium
 erhalten hat mit der Auflage, eine Aufnahmeprüfung abzulegen, zur Aufnahmeprüfung aber noch nicht angetreten ist oder vor dem 1. Januar 2011 die Aufnahmeprüfung bereits einmal nicht bestanden hat, erhält einen neuen Entscheid nach dieser
 Verordnung.
+
+13
+
+[AS 2003 3053]
+
+17
+
+414.131.52
 Art. 49
+
+Hochschule
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-12
-
 18
-
-[AS 2003 3053]
