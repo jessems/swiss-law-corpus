@@ -3,387 +3,410 @@ jurisdiction: "FR"
 number: "952.171"
 title: "Richtlinien für den Bau und die Einrichtung von öffentlichen Gaststätten"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22375/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5103"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-952.171
-Directives
-du 28 novembre 1997
+Directives pour la construction et l’aménagement des établissements publics
 
-pour la construction et l’aménagement des établissements
-publics
+du 11.12.2012 (version entrée en vigueur le 01.01.2013)
 
-La Direction de la justice, de la police et des affaires
-militaires, la Direction de la santé publique et des affaires
-sociales, la Direction des travaux publics 1)
-1) Actuellement : Direction de la sécurité et de la justice, Direction de la santé et
+Le Conseil d’Etat du canton de Fribourg
 
-des affaires sociales, Direction de l’aménagement, de l’environnement et des
-constructions.
+Vu la loi du 24 septembre 1991 sur les établissements publics (LEPu) ainsi que son règlement d’exécution du 16 novembre 1992 (REPu) ;
 
-Vu la loi du 24 septembre 1991 sur les établissements publics et la danse
-(LED) ainsi que son règlement d’exécution du 16 novembre 1992
-(RELED) ;
-Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les
-objets usuels (LDAl) ;
-Vu l’ordonnance fédérale du 1er mars 1995 sur les denrées alimentaires
-(ODAI) ;
-Vu l’ordonnance fédérale du 26 juin 1995 sur les exigences en matière
-d’hygiène et microbiologie relatives aux denrées alimentaires et aux objets
-usuels, aux locaux, aux installations et au personnel (OHyg) ;
-Vu la loi du 9 mai 1983 sur l’aménagement du territoire et les constructions
-(LATeC) et son règlement d’exécution du 18 décembre 1984 (RELATeC) ;
-Vu la loi fédérale du 7 octobre 1983 sur la protection de l’environnement
-(LPE) ;
+Vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (LDAl) ;
+
+Vu l’ordonnance fédérale du 23 novembre 2005 sur les denrées alimentaires et les objets usuels (ODAlOUs) ;
+
+Vu l’ordonnance fédérale du 23 novembre 2005 sur l’hygiène (OHyg) ;
+
+Vu la loi du 13 juin 2007 sur la sécurité alimentaire ;
+
+Vu la loi fédérale du 13 mars 1964 sur le travail dans l’industrie, l’artisanat et le commerce (Loi sur le travail, Ltr) ;
+
+Vu l’ordonnance fédérale 3 du 18 août 1993 relative à la loi sur le travail (Hygiène, OLT 3) ;
+
+Vu la loi du 2 décembre 2008 sur l’aménagement du territoire et les constructions (LATeC) et son règlement d’exécution du 1er décembre 2009 (ReLATeC) ;
+
+Vu la loi fédérale du 7 octobre 1983 sur la protection de l’environnement (LPE) ;
+
 Vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) ;
-Vu l’ordonnance fédérale du 8 décembre 1975 sur le déversement des eaux
-usées ;
-Vu l’ordonnance fédérale du 9 juin 1986 sur les substances dangereuses
-pour l’environnement (Osubst) ;
-Vu l’ordonnance fédérale du 15 décembre 1986 sur la protection contre le
-bruit (OPB) ;
 
-1
+Vu l’ordonnance fédérale du 28 octobre 1998 sur la protection des eaux (OEaux) ;
 
-Etablissements publics, construction et aménagement – Directives
+Vu la loi du 18 décembre 2009 sur les eaux (LCEaux) ;
 
-952.171
+Vu le règlement du 21 juin 2011 sur les eaux (RCEaux) ;
 
-Vu l’ordonnance fédérale du 24 janvier 1996 sur la protection contre les
-nuisances et les lasers lors de manifestations (O son et laser) ;
+Vu l’ordonnance fédérale du 18 mai 2005 sur la réduction des risques liés aux produits chimiques (ORRCHIM) ;
+
+Vu l’ordonnance fédérale du 15 décembre 1986 sur la protection contre le bruit (OPB) ;
+
+Vu l’ordonnance fédérale du 28 février 2007 sur la protection contre les nuisances sonores et les rayons laser lors de manifestations (Ordonnance son et laser, OSLa) ;
+
+Vu l’ordonnance du 17 mars 2009 d’exécution de l’ordonnance fédérale sur la protection contre le bruit (OEOPB) ;
+
+Vu la directive Etablissements publics (DEP) éditée par le Cercle Bruit suisse ;
+
 Vu la norme SIA 181 ;
-Vu l’ordonnance fédérale du 16 décembre 1985 sur la protection de l’air
-(OPair) ;
+
+Vu l’ordonnance fédérale du 16 décembre 1985 sur la protection de l’air (OPair) ;
+
+Vu la loi du 9 juin 2000 sur l’énergie (Len) et son règlement d’exécution du 5 mars 2001 (REn) ;
+
 Considérant :
-Les présentes directives concrétisent les exigences découlant des
-législations fédérale et cantonale appliquées par le Service des
-constructions et de l’aménagement (ci-après : le SeCA), le Service de
-l’environnement (ci-après : le SEn) et le Laboratoire cantonal. Elles ont été
-élaborées pour faciliter l’appréciation des plans de construction
-d’établissements publics par les services concernés. Elles sont également à
-la disposition des maîtres d’œuvre chargés de la conception des nouveaux
-établissements ou de la transformation d’établissements existants.
 
-Arrêtent :
-I. MESURES RELEVANT DU DOMAINE DE LA LÉGISLATION
-SUR LES DENRÉES ALIMENTAIRES
-Depuis le 1er juillet 1995, les exigences matérielles relatives aux denrées
-alimentaires relèvent exclusivement de la législation fédérale.
-Cette législation a pour but de protéger le consommateur contre les denrées
-alimentaires et les objets usuels qui pourraient mettre sa santé en danger,
-d’assurer la manutention des denrées alimentaires dans de bonnes
-conditions d’hygiène et de protéger le consommateur contre les tromperies
-relatives à ces denrées.
-Chaque responsable d’entreprise de denrées alimentaires doit,
-conformément à l’article 23 LDAl, élaborer un concept écrit d’autocontrôle
-qui contienne principalement une analyse des dangers ainsi qu’une
-détermination des mesures à prendre pour maîtriser ces derniers.
-Les locaux, appareils et installations doivent, quant à eux, être conçus de
-telle manière qu’ils garantissent une production de denrées conformes. Cela
-présuppose qu’un spécialiste en hygiène de denrées alimentaires élabore un
-plan de construction ou de transformation de l’établissement dans le respect
-de cette exigence. Les articles 5 à 18 OHyg contiennent à cet égard les
-principales prescriptions applicables.
+Les présentes directives concrétisent les exigences découlant des législations fédérale et cantonale appliquées par le Service de la sécurité alimentaire et des affaires vétérinaires (ci-après : le SAAV), le Service public de l’emploi (ci-après : le SPE), le Service des constructions et de l’aménagement (ci-après : le SeCA), le Service de l’environnement (ci-après : le SEn) et le Service de l’énergie (ci-après : le SdE).
 
-2
+Elles ont été élaborées pour faciliter l’appréciation des plans de construction d’établissements publics par les services concernés.
 
-Etablissements publics, construction et aménagement – Directives
+Elles sont également à la disposition des maîtres d’œuvre chargés de la conception des nouveaux établissements ou de la transformation d’établissements existants.
 
-952.171
+Sur la proposition de la Direction de la sécurité et de la justice, de la Direction des institutions, de l’agriculture et des forêts, de la Direction de l’économie et de l’emploi et de la Direction de l’aménagement, de l’environnement et des constructions,
 
-II. MESURES RELEVANT DU DOMAINE DE LA LÉGISLATION
-SUR L’AMÉNAGEMENT DU TERRITOIRE ET LES
-CONSTRUCTIONS
-1. Salles d’hôtes (salles à boire / salle à manger)
-1.1. Volume, hauteur et indice d’occupation
-1 Les locaux destinés au séjour et à la restauration des hôtes doivent avoir
-une hauteur minimale de 2,70 m sous plafond et un volume d’air utile d’au
-moins 3 m3 par place assise.
-2 Pour les transformations d’établissements existants où la place est limitée
-et où l’impossibilité de satisfaire à ces exigences est prouvée, des
-dérogations peuvent être accordées, sur le préavis du SeCA.
-3 L’indice moyen d’occupation et d’utilisation de salles d’hôtes bénéficiant
-de conditions normales d’aménagement et d’ameublement est de 0.85.
-L’indice se rapporte à la surface totale du plancher (ou sol) de la salle et
-indique le nombre d’hôtes trouvant place par mètre carré.
-1.2. Revêtement des sols, parois et plafonds
-1 Pour le revêtement des sols, il faut utiliser des matériaux d’entretien
-facile. En outre, les parterres de locaux sans sous-sol doivent être isolés
-thermiquement.
-2 Les murs et plafonds doivent être isolés (chaleur et humidité) et d’un
-entretien facile.
-1.3. Tables, sièges et largeur de passage
-1 Les tables et surfaces de service doivent être munies d’un revêtement dur,
-lisse et facilement lavable.
-2 Les couloirs principaux doivent présenter une largeur minimale de 1 mètre
-et les passages latéraux, une largeur minimale de 0.80 m.
-3 La distance entre les tables bordées, dans le sens de la longueur, de
-chaises pour quatre personnes ou plus doit être de 1,30 m au minimum.
-Pour les banquettes de deux personnes ou plus, l’espace entre la table et le
-dossier doit être de 0,45 m au moins.
-4 La distance entre deux tables alignées dans le sens de la longueur doit être
-de 0,45 m au minimum, pour autant qu’il n’y ait entre elles ni chaise ni
-table de service.
-3
+Arrête :
 
-Etablissements publics, construction et aménagement – Directives
+# CHAPITRE PREMIER Mesures relevant du domaine de la législation sur les denrées alimentaires
 
-952.171
+## 1. Dispositions générales
 
-5 La distance entre un mur et une table garnie de chaises, par ailleurs placée
+Les exigences matérielles relatives aux denrées alimentaires relèvent exclusivement de la législation fédérale. Celle-ci a notamment pour buts de protéger le consommateur contre les denrées alimentaires et les objets usuels qui pourraient mettre sa santé en danger et d’assurer la manutention des denrées alimentaires dans de bonnes conditions d’hygiène.
 
-dans le sens de la longueur, doit être d’au moins 0,85 m.
-1.4. Ventilation et fenêtres
-La part de la surface des fenêtres permettant une aération directe de
-l’extérieur (fenêtres ouvrables ) doit représenter au moins 5 % de la surface
-du sol. S’il existe une installation de climatisation conforme aux normes
-SIA, une surface réduite de fenêtres peut être admise.
-1.5. Vestiaires
-Tous les établissements publics doivent disposer de vestiaires. Il doit y
-avoir suffisamment de place à leurs abords pour que les passages et les
-accès aux salles d’hôtes ne soient pas entravés.
-2. Buffet-comptoir
-2.1. Dimensions, largeur de passage
-1 Les dimensions du buffet-comptoir doivent être fixées en fonction de
-l’importance et du genre de l’établissement. En principe, le comptoir doit
-être placé dans le local de débit principal et installé de façon fonctionnelle.
-2 En règle générale, la place de travail autour du comptoir doit présenter
-une largeurs de 1,10 m. Cette largeur ne peut en aucun cas être inférieure à
-0,90 m.
-3. Cuisine
-3.1. Dimensions
-La hauteur des locaux doit être d’au moins 2,50 m. La largeur de passage
-doit être, en règle générale, de 1,10 m mais pas inférieure à 0,90 m.
-3.2. Ventilation et fenêtres
-La surface des fenêtres ouvrables, destinées à l’aération directe vers
-l’extérieur, doit représenter 10 % au moins de la superficie du local. S’il
-existe une installation d’amenée et d’évacuation de l’air conforme aux
-normes SIA, cette surface peut être réduite.
+## 2. Prescriptions générales d’hygiène s’appliquant aux établissements du secteur alimentaire
 
-4
+1 Les établissements du secteur alimentaire doivent notamment satisfaire aux exigences de la loi sur les denrées alimentaires (LDAl) et à celles de l’ordonnance sur l’hygiène (OHyg). Ces exigences concernent aussi bien les locaux que les équipements, les dispositifs de lavage, les installations sanitaires, la ventilation, les installations mobiles ou provisoires, les vestiaires, la gestion des déchets, le stockage des produits de nettoyage/désinfection, l’alimentation en eau, l’hygiène personnelle, les procédés thermiques et l’hygiène de transformation.
 
-Etablissements publics, construction et aménagement – Directives
+2 Les locaux de production, stockage, réfrigération et congélation doivent être suffisamment spacieux pour permettre la prévention des contaminations et le maintien de l’ordre et de la propreté. Ils doivent être conçus et agencés de manière à garantir les bonnes pratiques d’hygiène. Les locaux doivent être conçus de manière que l’accès des personnes aux zones utilisées pour les denrées alimentaires puisse être réglé, voire contrôlé.
 
-952.171
+## 3. Plans de construction et informations complémentaires
 
-4. Toilettes pour les hôtes
-4.1. Nombre
-1 Pour les établissements publics, les installations de toilettes doivent être
-calculées en fonction de la capacité d’accueil, selon les exigences
-minimales suivantes :
-Capacité totale
+1 Les plans de construction doivent être détaillés et indiquer notamment l’emplacement des locaux, équipements, dispositifs de lavage (éviers) et lavabos (lave-mains), écoulements, systèmes de ventilation, installations sanitaires, chambres froides/congélateurs, vestiaires, dispositifs pour les déchets et leur gestion, l’emplacement et les dispositifs destinés au nettoyage de la vaisselle et des ustensiles, les locaux/compartiments destinés à l’entreposage des produits de nettoyage et de désinfection.
 
-Dames
+2 Avec les plans de construction d’établissements du secteur alimentaire doivent être communiquées les activités prévues dans les locaux (type de denrées [assortiment], services proposés), la dotation en personnel prévue ainsi qu’une estimation du volume de production et de stockage (dimensionnement des installations et équipements).
 
-Messieurs
+3 L’organisation des locaux doit répondre au principe de la « marche en avant ».
 
-Jusqu’à 10 places
+4 Le flux des personnes et des marchandises (arrivage, stockage) doit également être précisé de manière que les risques de contaminations croisées puissent être jugés.
 
-1 W.-C. commun dames–hommes et accessible aux
-personnes en fauteuil roulant +1 lavabo
-de 11 à 30 places
-1 W.-C. + l lavabo
-1 W.-C. + l lavabo
-de 31 à 60 places
-2 W.-C.
-1 W.-C. + 1 urinoir
-+ 1 lavabo
-+ 1 lavabo
-de 11 à 60 places
-1 W.-C. doit être accessible aux personnes en
-fauteuil roulant
-de 61 à 90 places
-3 W.-C.
-1 W.-C. + 2 urinoirs
-+ 1 lavabo
-+ 1 lavabo
-dont 1 W.-C. accessible
-dont 1 W.-C. accessible
-aux personnes en
-aux personnes en
-fauteuil roulant
-fauteuil roulant
-plus de 91 places
-à déterminer
-à déterminer
-2 Pour les transformations d’établissements existants où la place est limitée
-et où l’impossibilité de satisfaire à ces exigences est prouvée, des
-dérogations peuvent être accordées, sur le préavis du SeCA.
-4.2. Dimensions et équipement
-La hauteur minimale des locaux visés ci-dessus doit être de 2,30 m. Chaque
-W.-C. doit avoir une surface de base de 1,5m2 au moins ou, si la porte
-s’ouvre vers l’extérieur, une grandeur minimale de 125 x 85 centimètres.
-La largeur de passage entre deux urinoirs opposés doit être de 1,40 m au
-minimum et la distance de cuvette à cuvette entre plusieurs urinoirs, de
-0,70 m au moins.
-4.3. Ventilation et fenêtres
-1 La proportion des fenêtres servant à l’aération directe des toilettes vers
+## 4. Précisions concernant divers éléments
 
-l’extérieur doit représenter au moins 10 % de la surface du local. Ces
-fenêtres doivent être basculantes et en verre dépoli.
+La conception et l’agencement des locaux doivent permettre de garantir les bonnes pratiques d’hygiène et d’éviter toute contamination et tout échauffement excessif (rayonnements solaires, équipements). Les exigences sont fixées dans l’OHyg. Certaines de ces dispositions sont reprises, voire développées ci-après.
 
-5
+### 4.1. Sols
 
-Etablissements publics, construction et aménagement – Directives
+Les revêtements de sols doivent être en parfait état, faciles à nettoyer et à désinfecter si nécessaire. Ils doivent être exécutés en matériaux étanches, hydrofuges, lavables et non toxiques. Les systèmes d’évacuation des eaux résiduaires doivent être dotés de siphons et conçus de manière à éviter toute contamination des denrées alimentaires.
 
-952.171
+### 4.2. Surfaces murales
 
-2 Pour des locaux aveugles ou dont la surface de fenêtre est trop faible, une
+Les surfaces murales doivent être en parfait état, faciles à nettoyer et à désinfecter si nécessaire. Elles doivent être exécutées en matériaux étanches, hydrofuges, lavables et non toxiques. Elles doivent présenter une surface lisse jusqu’à une hauteur appropriée en fonction des opérations auxquelles les locaux sont affectés. Elles doivent être conçues de manière à éviter toute accumulation de saleté (angles arrondis).
 
-ventilation conforme aux normes SIA est exigée.
-5. Facilités d’accès et installations pour les handicapés
-A l’occasion de la construction et de l’aménagement des établissements
-publics, il y a lieu de prévoir des accès et des installations adaptés aux
-besoins des handicapés, conformément aux dispositions légales en vigueur
-(art. 156 LATeC et 34 RELATeC).
-III. MESURES RELEVANT DU DOMAINE DE LA LÉGISLATION
-SUR LA PROTECTION DE L’ENVIRONNEMENT
-1. Protection des eaux
-1.1. Prétraitement
-1.1.1. Principe
-1 Le prétraitement des eaux de lavage ou de nettoyage est obligatoire pour
-tous les établissements publics disposant d’une cuisine collective préparant
-des mets chauds. Les eaux usées provenant de la cuisine et de la laverie
-doivent être collectées sur une installation de séparation de graisses,
-constituée d’un décanteur suivi d’un séparateur et d’une chambre de
-contrôle, avant déversement au réseau d’égouts publics.
-2 Exceptionnellement, et sur demande, des dérogations peuvent être
-accordées par le SEn.
-1.1.2. Disposition et dimensionnement
-éléments de l’installation (décanteur–séparateur) sont en principe
-placés à l’extérieur du bâtiment (accès, odeurs, etc.). En cas
-d’impossibilité, ils sont installés à l’intérieur. Ils doivent en outre être
-facilement accessibles au véhicule de vidange.
-2 Les dimensions de l’installation de prétraitement se calculent en fonction
-du nombre de dispositifs d’évacuation des eaux installés dans la cuisine
-(plonge, évier, plonge double, machine à laver la vaisselle, vidoir, marmite
-basculante, grilles de sol). Ces unités de raccordement déterminent ainsi le
-débit d’eaux usées en litre/seconde.
-3 Pour les petites installations, l’exploitant contactera le SEn pour le
-dimensionnement des éléments. Pour les grandes installations (Q>10 l/s),
-1 Les
+### 4.3. Plafonds
 
-6
+Les plafonds et faux plafonds doivent être construits et conçus de manière à empêcher l’encrassement et à réduire autant que possible la condensation, l’apparition de moisissures indésirables et le déversement de particules.
 
-Etablissements publics, construction et aménagement – Directives
+### 4.4. Fenêtres
 
-952.171
+Les fenêtres et autres ouvertures doivent être conçues de manière à prévenir l’encrassement. Celles qui donnent sur l’environnement extérieur doivent être équipées d’écrans de protection anti-insectes facilement amovibles pour le nettoyage.
 
-un mémoire technique sera établi par un bureau spécialisé mandaté par le
-propriétaire ou l’exploitant.
-1.1.3. Entretien
-1 Un contrat de vidange doit être établi entre le propriétaire ou l’exploitant
-et le vidangeur. Ce dernier doit être une entreprise spécialisée et agréée par
-le SEn. La fréquence de vidange sera déterminée suivant les besoins (au
-minimum une vidange par année).
-2 Après vidange, l’installation doit être immédiatement remplie d’eau.
-1.1.4. Biotechnologie
-Toute installation utilisant des micro-organismes ou produits
-biologiquement actifs pour le traitement des graisses doit être soumise pour
-approbation au SEn.
-1.2. Canalisations
-1 Les eaux sanitaires et ménagères des autres locaux ne doivent pas être
-raccordées sur l’installation de séparation de graisses.
-2 Les eaux résiduaires provenant des « lave-verres » sont déversées
-directement dans la canalisation des eaux usées, sans passer par
-l’installation de prétraitement.
-3 La pente des canalisations à l’amont du décanteur est de 3 % au minimum.
-4 Les eaux de refroidissement utilisées dans les installations frigorifiques
-doivent être évacuées dans la canalisation des eaux claires ou utilisées en
-circuit fermé. Sinon, des compresseurs refroidis à air seront installés.
-1.3. Déchets
-1 Les huiles végétales et les graisses usées provenant de l’activité de la
+### 4.5. Portes
 
-restauration ne doivent pas être éliminées par déversement dans la
-canalisation publique mais seront évacuées comme déchets spéciaux.
-2 Tout récipient contenant des liquides pouvant altérer les eaux (huiles de
-friture neuves et usées, produits de nettoyage concentrés, etc.) sera stocké à
-l’intérieur, dans un local sans écoulement de fond.
-3 Les déchets de cuisine ne peuvent pas être éliminés par une installation de
-dilacération et un raccordement à la canalisation.
-4 Des machines à café avec une évacuation automatique du marc de café
-dans la canalisation ne sont pas admises.
+Les portes doivent être faciles à nettoyer et à désinfecter si nécessaire. Elles doivent présenter une surface lisse et hydrofuge.
 
-7
+### 4.6. Surfaces
 
-Etablissements publics, construction et aménagement – Directives
+Les surfaces dans les zones où sont utilisées des denrées alimentaires, en particulier les surfaces en contact avec celles-ci, doivent être parfaitement entretenues, faciles à nettoyer et à désinfecter si nécessaire. Elles doivent être exécutées en matériaux lisses, lavables, résistant à la corrosion et non toxiques.
 
-952.171
+### 4.7. Eclairage
 
-2. Lutte contre le bruit
-2.1. Installation de sonorisation
-1 En application de l’article 3 O son et laser, le niveau sonore moyen ne
-dépassera pas 93 dB (A) par période de mesure d’une heure.
-2 L’installation de sonorisation sera dimensionnée de manière que des
-dépassements notables (supérieures à 5 dB) soient impossibles.
-3 Au cas où, moyennant une autorisation ad hoc et conformément à l’article
-4 O son et laser, une diffusion de musique à des niveaux sonores supérieurs
-serait prévue, l’installation peut être dimensionnée en conséquence. Un
-limiteur de niveau sonore programmable doit alors être installé, afin de
-garantir le respect des conditions accompagnant l’autorisation.
-2.2. Limitation des nuisances sonores
-1 Conformément au principe de prévention, toute mesure de nature à réduire
-les immissions sonores et acceptable (du point de vue de la faisabilité
-technique et financière) devra être adoptée.
-2 L’exploitation de l’établissement ne doit pas engendrer des nuisances
-sonores susceptibles d’affecter la population habitant à proximité.
-3 Pour les établissements existants, les valeurs limites d’immissions ne
-seront pas dépassées, alors que, pour les nouveaux, les valeurs de
-planification – plus sévères – doivent être respectées.
-4 Un soin particulier sera pris pour les équipements fonctionnant en période
-nocturne (19–7 heures, selon annexe 6 OPB).
-5 L’isolation des éléments de séparation – dalles, façades, fenêtres – sera
-adaptée aux niveaux sonores et à la sensibilité des locaux potentiellement
-touchés.
-6 En cas d’insuffisance, des mesures d’isolation complémentaire – la
-plupart du temps très coûteuses – ou une limitation des niveaux sonores
-devront être imposées.
-3. Protection de l’air
-3.1. Installations de ventilation
-1 Tout air vicié (cuisine, salle d’hôtes) doit être évacué verticalement au-
+Dans tout l’établissement, il doit y avoir un éclairage naturel ou artificiel suffisant (cf. art. 15 OLT 3).
 
-dessus du toit. La hauteur du canal d’évacuation doit être établie
-conformément aux « Recommandations sur la hauteur minimale des
+### 4.8. Dispositifs pour le lavage des mains, des outils et des denrées alimentaires
 
-8
+1 Lavage des mains : les zones de préparation (p. ex. cuisine) et de service (p. ex. buffet) des denrées alimentaires ainsi que les toilettes doivent disposer de lavabos – en nombre suffisant et judicieusement situés – réservés au lavage des mains. Ces postes d’hygiène des mains doivent être équipés de robinets mélangeurs (pouvant si possible être actionnés sans contact avec les mains) alimentés en eau potable chaude et froide et doivent être munis de l’équipement nécessaire au nettoyage et au séchage hygiéniques des mains (distributeur fixes de papier essuie-mains à usage unique et de savon liquide pour les mains).
 
-Etablissements publics, construction et aménagement – Directives
+2 Lavage des outils et équipements de travail : des dispositifs adéquats pour le nettoyage, la désinfection et l’entreposage des outils et équipements de travail doivent être prévus. Ces dispositifs doivent être exécutés avec des matériaux résistant à la corrosion, être faciles à nettoyer et disposer d’une alimentation adéquate en eau potable chaude et froide. Le nettoyage de la vaisselle, des couverts, des ustensiles, etc. nécessite un dispositif composé soit d’un double évier, soit d’un évier simple combiné avec un lavevaisselle.
 
-952.171
+3 Lavage des denrées alimentaires : au cas où des denrées alimentaires seraient lavées, un dispositif adapté alimenté en eau potable chaude ou froide (selon les besoins) doit être réservé à cet usage. Afin que soit évitée toute contamination, ce dispositif ne peut être combiné ni avec un lave-mains (al. 1), ni avec une plonge (al. 2). La séparation propre/non propre doit en outre pouvoir être garantie en tout temps.
 
-cheminées sur toit » de l’Office fédéral de l’environnement, des forêts et du
-paysage (OFEFP).
-2 Conformément à l’article 6 OPair, les émissions seront captées aussi
-complètement et aussi près que possible de leur source et évacuées de telle
-sorte qu’il n’en résulte pas d’immissions excessives.
-3.2. Installations frigorifiques
-1 Le montage d’appareils et installations renfermant des fluides réfrigérants
+### 4.9. Toilettes
 
-qui contiennent des substances appauvrissant la couche d’ozone est interdit.
-2 Pour les appareils et installations renfermant des fluides réfrigérants qui
-contiennent des chlorofluorocarbones que partiellement halogénés, cette
-interdiction n’entre en vigueur que le 1er janvier 2002.
-IV. APPLICATION ET CONTRÔLE
-1 L’application générale et le contrôle du respect des prescriptions ci-dessus
-énoncées relèvent des différents services concernés, pour autant que des
-compétences n’aient pas été attribuées à une autre autorité.
-2 Le Laboratoire cantonal, par l’intermédiaire de ses inspecteurs des denrées
-alimentaires, veille tout spécialement à l’efficacité de l’autocontrôle mis sur
-pied par l’exploitant de l’établissement public.
-3 Le SeCA est notamment responsable des questions de volume, de hauteur
-et d’indice d’utilisation des salles d’hôtes (II, 1, 1.1), de surface des
-fenêtres ouvrables (II, 1, 1.4) ainsi que de toilettes pour les hôtes (II,4).
-4 Le SEn vérifie la compatibilité du projet d’établissement public avec la
-législation relative à la protection des eaux, à la protection de l’air et à la
-lutte contre le bruit.
-V. DISPOSITIONS FINALES
-1 Les directives du 3 février 1994 pour la construction et l’aménagement
-des établissements publics (RSF 952.171) sont abrogées.
-2 Les présentes directives entrent en vigueur le 1er janvier 1998.
-3 Elles sont publiées dans la Feuille officielle, insérées dans le Bulletin des
-lois et imprimées en livrets.
+1 Les établissements du secteur alimentaire doivent être pourvus de toilettes en nombre suffisant, équipées d’une chasse d’eau et raccordées au réseau d’égouts. Les toilettes ne doivent pas donner directement sur les locaux dans lesquels des denrées alimentaires sont utilisées (présence d’un sas [deux portes] obligatoire).
 
-9
+2 Toutes les installations sanitaires doivent disposer d’une ventilation naturelle ou mécanique. Il ne doit pas y avoir de flux d’air des W.-C. vers les autres locaux (cuisine, buffet).
+
+### 4.10. Ventilation
+
+1 Les locaux utilisés pour les denrées alimentaires doivent disposer d’une ventilation suffisante, naturelle ou mécanique. Si des appareils de cuisson dégageant de la chaleur et/ou produisant de la vapeur (friteuse, gril, steamer) sont présents, ils doivent être équipés d’une hotte d’aspiration assurant l’évacuation de l’air vicié ou de la chaleur.
+
+2 Il importe d’éviter tout flux d’air pulsé d’une zone contaminée vers une zone propre.
+
+3 Les systèmes de ventilation doivent être conçus de manière à faciliter l’accès aux filtres et aux autres éléments à nettoyer ou à remplacer.
+
+### 4.11. Equipements
+
+Les récipients, les appareils, les instruments, les équipements et autres objets entrant en contact avec des denrées alimentaires doivent satisfaire aux exigences suivantes :
+
+a) ils doivent être conçus et construits de manière à réduire autant que possible le risque de contamination ;
+
+b) ils doivent être installés de manière à permettre un nettoyage convenable des équipements et des environs immédiats ;
+
+c) ils doivent être munis, si nécessaire, d’un dispositif de contrôle approprié.
+
+### 4.12. Déchets
+
+1 Les déchets alimentaires, sous-produits non comestibles et autres déchets doivent être retirés le plus rapidement possible des locaux dans lesquels des denrées alimentaires sont utilisées.
+
+2 Ils doivent être conservés dans des récipients munis d’un dispositif de fermeture. Ces récipients doivent être adéquats, en parfait état, faciles à nettoyer et à désinfecter si nécessaire.
+
+3 Les déchets alimentaires, sous-produits non comestibles et autres déchets doivent être entreposés et éliminés de manière appropriée.
+
+4 Les locaux à déchets doivent être conçus et tenus de manière à rester propres et exempts d’animaux et autres parasites. Ils seront refroidis si nécessaire.
+
+5 Les déchets doivent être éliminés de manière hygiénique. Ils ne doivent pas constituer une source de contamination directe ou indirecte pour les denrées alimentaires.
+
+### 4.13. Alimentation en eau
+
+Les établissements du secteur alimentaire doivent disposer, en quantité suffisante, d’eau potable. L’eau non potable utilisée pour la lutte contre l’incendie, la production de vapeur ou la réfrigération, ou à d’autres fins analogues, doit circuler dans un système séparé et être dûment identifiée en tant que telle. Le système d’eau non potable ne doit en aucun cas être raccordé au réseau d’eau potable, ni pouvoir refluer dans ce réseau.
+
+### 4.14. Matières premières, ingrédients et denrées alimentaires
+
+1 Les aliments crus, non prêts à la consommation, doivent être conservés à l’écart des aliments prêts à la consommation. Lors de la transformation et de la préparation (lavage, épluchage), il y a lieu de prendre les dispositions nécessaires pour séparer les aliments crus des aliments prêts à la consommation.
+
+2 Les matières premières et les ingrédients entreposés dans un établissement du secteur alimentaire doivent être conservés dans des conditions propres à éviter toute détérioration dangereuse pour la santé et à protéger contre toute contamination.
+
+3 Les denrées alimentaires doivent, lors de la fabrication, de la transformation, du traitement, de l’entreposage, de l’emballage, de la remise et du transport, être protégées contre toute contamination les rendant impropres à la consommation.
+
+### 4.15. Hygiène personnelle
+
+Pour le personnel, les établissements du secteur alimentaire doivent disposer de vestiaires et d’installations permettant d’assurer une hygiène personnelle adéquate.
+
+### 4.16. Libre-service
+
+1 Les vitrines, buffets et installations destinés au libre-service doivent être conçus, utilisés et entretenus de manière que soient évitées les contaminations et les influences préjudiciables (contamination aérienne) pour les denrées alimentaires.
+
+2 Dans le cas des denrées offertes en vrac (non emballées), les installations doivent être équipées, en plus, de protections contre les projections (parehaleine).
+
+# CHAPITRE 2 Mesures relevant de l’ordonnance sur la prévention des accidents et maladies professionnelles et de la loi fédérale sur le travail
+
+## 1. Généralités
+
+Les prescriptions de la loi fédérale sur le travail (LTr) et de ses ordonnances, particulièrement l’ordonnance 3 relative à l’hygiène et à la protection de la santé (OLT 3), sont réservées.
+
+## 2. Particularités
+
+### 2.1. Eclairage naturel et vue sur l’extérieur
+
+Les locaux de travail doivent être éclairés naturellement et permettre la vue sur l’extérieur depuis tous les postes de travail.
+
+### 2.2. Locaux sanitaires
+
+Des locaux sanitaires (toilettes, vestiaires) doivent être aménagés en nombre suffisant à proximité des postes de travail et séparément pour les hommes et les femmes. Les toilettes seront aménagées séparément de celles qui sont accessibles au public et réservées au personnel. Toutes les installations sanitaires doivent être maintenues dans des conditions d’hygiène irréprochables.
+
+# CHAPITRE 3 Mesures relevant du domaine de la législation sur les constructions
+
+## 1. Facilités d’accès et installations pour les handicapés
+
+Lors de la construction ou de la transformation des établissements publics ainsi qu’en cas de changement d’affectation, il y a lieu de prévoir des accès et des installations adaptés aux besoins des handicapés, conformément aux dispositions légales en vigueur (art. 129 LATeC et 74 ReLATeC).
+
+## 2. Salles d’hôtes (salles à boire/salle à manger)
+
+### 2.1. Volume, hauteur et indice d’occupation
+
+1 Les locaux destinés au séjour et à la restauration des hôtes doivent avoir une hauteur minimale de 2,70 m sous plafond et un volume d’air utile d’au moins 3 m3 par place assise.
+
+2 Pour les transformations d’établissements existants où la place est limitée et où l’impossibilité de satisfaire à ces exigences est prouvée, des exceptions peuvent être consenties, sur le préavis du SeCA.
+
+### 2.2. Revêtement des sols, parois et plafonds
+
+1 Pour le revêtement des sols, des matériaux d’entretien facile seront utilisés. En outre, les parterres de locaux sans sous-sol doivent être isolés thermiquement.
+
+2 Les murs et plafonds doivent être isolés (chaleur et humidité) et d’un entretien facile.
+
+### 2.3. Tables, sièges et largeur de passage
+
+1 Les couloirs principaux doivent présenter une largeur minimale de 1 mètre et les passages latéraux, une largeur minimale de 0,80 m.
+
+2 La distance entre les tables bordées, dans le sens de la longueur, de chaises pour quatre personnes ou plus doit être de 1,30 m au minimum. Pour les banquettes de deux personnes ou plus, l’espace entre la table et le dossier doit être de 0,45 m au moins.
+
+3 La distance entre deux tables alignées dans le sens de la longueur doit être de 0,45 m au minimum, à la condition qu’il n’y ait entre elles ni chaise ni table de service.
+
+4 La distance entre un mur et une table garnie de chaises, par ailleurs placée dans le sens de la longueur, doit être d’au moins 0,85 m.
+
+### 2.4. Aération, ventilation et fenêtres
+
+La part de la surface des fenêtres permettant une aération directe de l’extérieur (fenêtres ouvrables) doit représenter au moins 5 % de la surface du sol. S’il existe une installation de climatisation conforme aux règles en vigueur, une surface réduite de fenêtres peut être admise.
+
+## 3. Buffet-comptoir : dimensions et largeur de passage
+
+1 Les dimensions du buffet-comptoir doivent être fixées en fonction de l’importance et du genre de l’établissement. En principe, le comptoir doit être placé dans le local de débit principal et installé de façon fonctionnelle.
+
+2 En règle générale, la place de travail autour du comptoir doit présenter une largeur de 1,10 m. Cette largeur ne peut en aucun cas être inférieure à 0,90 m.
+
+## 4. Cuisine
+
+### 4.1. Dimensions
+
+La hauteur des locaux doit être d’au moins 2,50 m. La largeur de passage doit être, en règle générale, de 1,10 m mais pas inférieure à 0,90 m.
+
+### 4.2. Aération, ventilation et fenêtres
+
+La surface des fenêtres ouvrables, destinées à l’aération directe vers l’extérieur, doit représenter 10 % au moins de la superficie du local. S’il existe une installation d’amenée et d’évacuation de l’air conforme aux normes SIA, cette surface peut être réduite.
+
+## 5. Toilettes pour les hôtes
+
+### 5.1. Nombre
+
+1 Pour les établissements publics, les installations de toilettes doivent être calculées en fonction du nombre de places assises, selon les exigences minimales suivantes :
+
+| Capacité totale | Dames | Messieurs |
+|---|---|---|
+| Jusqu’à 12 places | 1 W.-C. commun dames–hommes et accessible aux personnes en fauteuil roulant +1 lavabo |  |
+| de 13 à 30 places | 1 W.-C. + l lavabo | 1 W.-C. + l lavabo |
+| de 31 à 60 places | 2 W.-C. + 1 lavabo | 1 W.-C. + 1 urinoir + 1 lavabo |
+| de 13 à 60 places | 1 W.-C. doit être accessible aux personnes en fauteuil roulant |  |
+| Capacité totale | Dames | Messieurs |
+| de 61 à 90 places | 3 W.-C. + 1 lavabo, dont 1 W.-C. accessible aux personnes en fauteuil roulant | 1 W.-C. + 2 urinoirs + 1 lavabo, dont 1 W.-C. accessible aux personnes en fauteuil roulant |
+| plus de 91 places | à déterminer | à déterminer |
+
+2 Pour les transformations d’établissements existants où la place est limitée et où l’impossibilité de satisfaire à ces exigences est prouvée, des exceptions peuvent être accordées, sur le préavis des organes consultés.
+
+### 5.2. Dimensions et équipement
+
+La hauteur minimale des locaux visés ci-dessus doit être de 2,30 m. Chaque W.-C. doit avoir une surface de base de 1,5 m2 au moins ou, si la porte s’ouvre vers l’extérieur, une grandeur minimale de 125 × 85 centimètres. La largeur de passage entre deux urinoirs opposés doit être de 1,40 m au minimum et la distance de cuvette à cuvette entre plusieurs urinoirs, de 0,70 m au moins.
+
+### 5.3. Aération, ventilation et fenêtres
+
+1 La proportion des fenêtres servant à l’aération directe des toilettes vers l’extérieur doit représenter au moins 10 % de la surface du local. Ces fenêtres doivent être basculantes et en verre dépoli.
+
+2 Pour des locaux aveugles ou dont la surface de fenêtre est trop faible, une ventilation conforme aux normes SIA est exigée.
+
+# CHAPITRE 4 Mesures relevant du domaine de la législation sur la protection de l’environnement
+
+## 1. Protection des eaux et déchets
+
+1 Le prétraitement des eaux de lavage ou de nettoyage est obligatoire pour tous les établissements publics disposant d’une cuisine collective préparant des mets chauds. Les eaux usées provenant de la cuisine et de la laverie doivent être collectées sur une installation de séparation des graisses, constituée d’un décanteur suivi d’un séparateur et d’une chambre de contrôle, avant déversement au réseau d’égouts publics.
+
+2 L’aide à l’exécution « Evacuation et traitement des eaux des cuisines professionnelles » (SEn, mai 2009) est applicable en particulier aux établissements publics disposant d’une cuisine professionnelle. La gestion des déchets y est aussi traitée (document téléchargeable sur http://admin.fr.ch/fr/data/pdf/sen/cuisine.pdf).
+
+## 2. Lutte contre le bruit
+
+### 2.1. Installation de sonorisation
+
+1 Sous réserve de l’alinéa 4 ci-après et en application de l’article 5 OSLa, le niveau sonore moyen ne dépassera pas 93 dB (A). Les conditions de mesure, notamment lieu et durée, seront conformes aux conditions précisées dans l’OSLa.
+
+2 Si la musique diffusée est susceptible d’engendrer des nuisances sonores qui affectent des locaux sensibles situés dans l’immeuble ou à l’extérieur, le niveau de la musique sera limité plus sévèrement. L’autorité de décision peut exiger la pose d’un limiteur de niveau sonore programmable.
+
+3 L’installation de sonorisation sera dimensionnée de telle manière que des dépassements notables (supérieurs à 5 dB) du niveau sonore représentatif soient impossibles.
+
+4 Au cas où, moyennant une autorisation ad hoc et conformément aux articles 6 et 7 OSLa, une diffusion de musique à des niveaux sonores supérieurs à 93 dB (A) serait prévue, l’installation sera dimensionnée en conséquence. Un limiteur de niveau sonore programmable doit alors être installé, afin de garantir le respect des conditions accompagnant l’autorisation.
+
+### 2.2. Limitation des nuisances sonores
+
+1 Conformément au principe de prévention, toute mesure de nature à réduire les immissions sonores et acceptable (faisabilité technique et financière) devra être adoptée.
+
+2 L’exploitation de l’établissement ne doit pas engendrer des nuisances sonores susceptibles d’affecter la population habitant à proximité.
+
+3 Les installations techniques seront évaluées selon l’annexe 6 OPB. Les installations existantes (c’est-à-dire dont l’exploitation a été autorisée avant le 1er janvier 1985) respecteront les valeurs limites d’immissions. Pour les nouveaux éléments, les valeurs de planification – plus sévères – ne doivent pas être dépassées. La norme SIA sera respectée pour ce qui concerne le bruit transmis par voie solidienne.
+
+4 Un soin particulier sera pris pour les installations techniques fonctionnant en période nocturne (de 19 à 7 heures, selon annexe 6 OPB).
+
+5 Pour ce qui concerne l’exploitation de l’établissement, les dispositions présentes dans la DEP seront respectées.
+
+6 L’isolation des éléments de séparation – dalles, façades – sera adaptée aux niveaux sonores et à la sensibilité des locaux potentiellement touchés, conformément à la norme SIA 181.
+
+7 En cas d’insuffisance, des mesures d’isolation complémentaires – la plupart du temps très coûteuses – ou une limitation plus sévère des niveaux sonores devront être imposées. Dans des cas extrêmes – isolation acoustique très déficiente –, une interdiction de diffusion de musique peut être imposée.
+
+8 Dans des cas critiques, une étude acoustique démontrant le respect des normes en vigueur sera exigée.
+
+9 En relation avec la clientèle qui stationne à l’extérieur du bâtiment, l’exploitant prendra les dispositions nécessaires – notamment information adéquate – afin de garantir la tranquillité du voisinage.
+
+## 3. Protection de l’air
+
+### 3.1. Installations de ventilation
+
+1 Tout air vicié (cuisine, salle d’hôtes) doit être évacué verticalement audessus du toit. La hauteur du canal d’évacuation doit être établie conformément aux « Recommandations sur la hauteur minimale des cheminées sur toit » de l’Office fédéral de l’environnement (OFEV). A la condition que la protection contre les nuisances olfactives soit garantie, d’autres solutions techniques demeurent envisageables.
+
+2 Conformément à l’article 6 OPair, les émissions seront captées aussi complètement et aussi près que possible de leur source et évacuées de telle sorte qu’il n’en résulte pas d’immissions excessives.
+
+### 3.2. Installations frigorifiques
+
+1 Le montage d’appareils et d’installations renfermant des fluides frigorigènes qui contiennent des substances appauvrissant la couche d’ozone, dont les chlorofluorocarbones entièrement halogénés (CFC) ainsi que les chlorofluorocarbones partiellement halogénés (HCFC), est interdit.
+
+2 La mise en place d’une installation stationnaire contenant plus de 3 kilogrammes de fluides frigorigènes stables dans l’air (HFC) est soumise à autorisation. Cette autorisation peut être délivrée par le biais du site de la plate-forme d’autorisation électronique des fluides réfrigérants : plate-forme d’autorisation électronique des fluides réfrigérants : plate-forme d’autorisation électronique des fluides réfrigérants :
+
+3 Le détenteur des installations doit faire examiner régulièrement l’étanchéité des installations et s’assurer de la tenue d’un livret d’entretien.
+
+# CHAPITRE 5 Mesures relevant du domaine de la législation sur l’énergie
+
+## 1. Dispositions générales
+
+Les exigences matérielles relatives aux installations techniques du bâtiment relèvent notamment de la législation cantonale en matière d’énergie et des normes SIA y relatives. Celles-ci ont comme priorité de favoriser une utilisation efficace de l’énergie.
+
+## 2. Installations de ventilation
+
+1 Les installations de ventilation à double flux doivent être munies de récupérateurs de chaleur.
+
+2 Les installations simples d’air repris des locaux chauffés doivent en principe être équipées d’un dispositif d’amenée d’air neuf contrôlé et d’un récupérateur de chaleur ou d’un dispositif de valorisation de la chaleur de l’air repris, au sens des dispositions légales en vigueur.
+
+3 Les installations de ventilation desservant des locaux ou des groupes de locaux aux affectations sensiblement différentes doivent comprendre des dispositifs permettant une exploitation séparée.
+
+4 Les bases de dimensionnement définies par les dispositions légales et les normes en vigueur restent réservées.
+
+## 3. Installations de production de froid et locaux frigorifiques
+
+1 Les installations de production de froid doivent en principe être équipées d’un dispositif de récupération de la chaleur.
+
+2 Les chambres froides ou de congélation maintenues à une température inférieure à 8 degrés Celsius sont dispensées du respect d’exigences en matière d’isolation thermique.
+
+3 Les bases de dimensionnement définies par les dispositions légales et les normes en vigueur restent réservées.
+
+## 4. Production d’eau chaude sanitaire
+
+1 Les chauffe-eau doivent être réglés sur une température d’exploitation n’excédant pas 60 degrés Celsius. Des raisons d’exploitation ou d’hygiène peuvent toutefois justifier des exceptions.
+
+2 Le montage d’un nouveau chauffage électrique direct pour l’eau chaude sanitaire n’est en principe pas autorisé.
+
+3 Les chauffe-eau, les accumulateurs d’eau chaude sanitaire et la distribution doivent être isolés au sens des dispositions légales en vigueur.
+
+4 Les bases de dimensionnement définies par les dispositions légales et les normes en vigueur restent réservées.
+
+## 5. Chauffage en plein air
+
+1 Les installations destinées au chauffage des terrasses sont interdites au sens des dispositions légales en matière d’énergie.
+
+2 Toute demande d’exploiter, de manière exceptionnelle et ponctuelle, une installation de chauffage, par exemple lors d’une manifestation particulière de durée limitée, est soumise à la préfecture pour décision.
+
+# CHAPITRE 6 Application et contrôle
+
+1 L’application générale et le contrôle du respect des prescriptions ci-dessus énoncées relèvent des différents services concernés, dans la mesure où des compétences n’ont pas été attribuées à une autre autorité.
+
+2 Le SAAV, par l’intermédiaire de ses inspecteurs et contrôleurs des denrées alimentaires, contrôle notamment la conformité (état, conception, entretien) des locaux, installations et équipements aux dispositions du droit alimentaire.
+
+3 Le SPE a notamment pour objectif d’attirer l’attention des auteurs de projets d’établissements publics sur les prescriptions de sécurité et de protection de la santé au poste de travail.
+
+4 Le SeCA est notamment responsable des questions de volume, de hauteur et d’indice d’utilisation des salles d’hôtes (Chap. 3, section 2, pt 2.1), de surface des fenêtres ouvrables (Chap. 3, section 2, pt 2.4) ainsi que de toilettes pour les hôtes (Chap. 3, section 5).
+
+5 Le SEn vérifie la compatibilité du projet d’établissement public avec la législation relative à la protection des eaux, à la protection de l’air et à la lutte contre le bruit.
+
+6 Le SdE vérifie la compatibilité du projet d’établissement public avec la législation en matière d’énergie.
+
+# CHAPITRE 7 Dispositions finales
+
+1 Les directives du 28 novembre 1997 pour la construction et l’aménagement des établissements publics (RSF 952.171) sont abrogées.
+
+2 Les présentes directives entrent en vigueur le 1er janvier 2013.
+
+Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 11.12.2012 | Acte | acte de base | 01.01.2013 | 2012_127 |
+
+Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 11.12.2012 | 01.01.2013 | 2012_127 |
