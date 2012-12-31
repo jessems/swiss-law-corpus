@@ -3,146 +3,106 @@ jurisdiction: "LU"
 number: "9"
 title: "Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/57569/de"
+version: "2013-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/9/versions/2239/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10896"
-format: "pdf"
+format: "lexwork"
 ---
 
-SRL Nr. 9
-Verordnung
-über den Vollzug der Bundesgesetzgebung über
-die Ausweise für Schweizer Staatsangehörige
-vom 18. Dezember 2009* (Stand 1. März 2010)
+9
+
+Verordnung<br>über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige
+
+vom 18.12.2009 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die Artikel 4 Absatz 1 und 12 Absatz 2d des Ausweisgesetzes vom
-22. Juni 2001 1 und die Artikel 9 und 50 Absatz 1 der Ausweisverordnung vom 20. September 2002 2,
+
+gestützt auf die Artikel 4 Absatz 1 und 12 Absatz 2d des Ausweisgesetzes vom 22. Juni 2001[^1] und die Artikel 9 und 50 Absatz 1 der Ausweisverordnung vom 20. September 2002[^2],
+
 auf Antrag des Justiz- und Sicherheitsdepartementes,
+
 beschliesst:
 
-I. Allgemeine Bestimmung
-§1
+# 1 Allgemeine Bestimmung
 
-Zweck
+###### § 1 Zweck
 
-Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Ausweise für
-Schweizer Staatsangehörige (AwG) vom 22. Juni 2001 3 und der eidgenössischen Verordnung über die Ausweise für Schweizer Staatsangehörige (VAwG) vom 20. September 2002 4.
+<sup>1</sup> Diese Verordnung regelt den Vollzug des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (AwG) vom 22. Juni 2001[^3] und der eidgenössischen Verordnung über die Ausweise für Schweizer Staatsangehörige (VAwG) vom 20. September 2002[^4].
 
-* G 2010 4
-1
-SR 143.1
-2
-SR 143.11
-3
-SR 143.1 Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-4
-SR 143.11 Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+# 2 Zuständigkeit und Verfahren
 
-2
+###### § 2 Zuständige Behörde
 
-Nr. 9
+<sup>1</sup> Das kantonale Passbüro der Luzerner Polizei ist die zuständige Behörde für die Entgegennahme von Anträgen für alle Ausweisarten und die Ausstellung der Ausweise für Personen mit Wohnsitz im Kanton Luzern.
 
-II. Zuständigkeit und Verfahren
-§2
+<sup>2</sup> Das kantonale Passbüro kann, sofern vertraglich vereinbart, auch für Personen mit Wohnsitz in einem anderen Kanton Ausweise ausstellen.
 
-Zuständige Behörde
+###### § 3 Antrags- und Ausstellungsverfahren
 
-1
+<sup>1</sup> Ausweisanträge sind per Telefon oder per Internet beim kantonalen Passbüro einzureichen. In begründeten Fällen können sie persönlich im Passbüro eingereicht werden.
 
-Das kantonale Passbüro der Luzerner Polizei ist die zuständige Behörde für die Entgegennahme von Anträgen für alle Ausweisarten und die Ausstellung der Ausweise für
-Personen mit Wohnsitz im Kanton Luzern.
+<sup>2</sup> Nach Überprüfung des Ausweisantrags durch das Passbüro muss die antragstellende Person zur Erstellung der Fotografie und der Fingerabdrücke persönlich beim Passbüro vorsprechen. Von der antragstellenden Person mitgebrachte digitale Fotografien können für den Ausweis verwendet werden, sofern die Fotografien die Anforderungen des Eidgenössischen Justiz- und Polizeidepartementes erfüllen. Über Ausnahmen von der persönlichen Vorsprache entscheidet das Passbüro.
 
-2
+<sup>3</sup> Im Übrigen richtet sich das Antrags- und Ausstellungsverfahren nach den Artikeln 4–9 AwG und 9–14a VAwG.
 
-Das kantonale Passbüro kann, sofern vertraglich vereinbart, auch für Personen mit
-Wohnsitz in einem anderen Kanton Ausweise ausstellen.
+###### § 4 Zusammenarbeit mit den Gemeinden
 
-§3
+<sup>1</sup> Kann das kantonale Passbüro die Personendaten von antragstellenden Personen nicht mit Hilfe der zugänglichen Register überprüfen, lässt es sie von der Wohnsitzgemeinde oder vom zuständigen Zivilstandsamt überprüfen.
 
-Antrags- und Ausstellungsverfahren
+###### § 5 \* Meldepflicht
 
-1
+<sup>1</sup> Die Strafverfolgungs- und Strafvollzugsbehörden, die Gerichte, die Kindes- und Erwachsenenschutzbehörden und die für Erwerb und Verlust des Kantons- und Gemeindebürgerrechts zuständigen Behörden erstatten dem kantonalen Passbüro die in Artikel 13 Absatz 1 AwG vorgesehenen Meldungen.
 
-Ausweisanträge sind per Telefon oder per Internet beim kantonalen Passbüro einzureichen. In begründeten Fällen können sie persönlich im Passbüro eingereicht werden.
-2
+###### § 6 Entzug von Ausweisen
 
-Nach Überprüfung des Ausweisantrags durch das Passbüro muss die antragstellende
-Person zur Erstellung der Fotografie und der Fingerabdrücke persönlich beim Passbüro
-vorsprechen. Von der antragstellenden Person mitgebrachte digitale Fotografien können
-für den Ausweis verwendet werden, sofern die Fotografien die Anforderungen des Eidgenössischen Justiz- und Polizeidepartementes erfüllen. Über Ausnahmen von der persönlichen Vorsprache entscheidet das Passbüro.
-3
+<sup>1</sup> Der Entzug eines Ausweises wird durch das kantonale Passbüro angeordnet.
 
-Im Übrigen richtet sich das Antrags- und Ausstellungsverfahren nach den Artikeln 4–9
-AwG und 9–14a VAwG.
+###### § 7 Datenbearbeitung
 
-§4
+<sup>1</sup> Polizeistelle gemäss Artikel 12 Absatz 2d AwG ist die Luzerner Polizei.
 
-Zusammenarbeit mit den Gemeinden
+# 3 Gebühren und Auslagen
 
-Kann das kantonale Passbüro die Personendaten von antragstellenden Personen nicht
-mit Hilfe der zugänglichen Register überprüfen, lässt es sie von der Wohnsitzgemeinde
-oder vom zuständigen Zivilstandsamt überprüfen.
+###### § 8 Gebühren
 
-§5
+<sup>1</sup> Die Gebühren für die Ausstellung von Ausweisen richten sich nach den Vorgaben des Bundes.
 
-Meldepflicht
+###### § 9 Auslagen
 
-Die Strafverfolgungs- und Strafvollzugsbehörden, die Gerichte, die Vormundschaftsbehörden und die für Erwerb und Verlust des Kantons- und Gemeindebürgerrechts zuständigen Behörden erstatten dem kantonalen Passbüro die in Artikel 13 Absatz 1 AwG vorgesehenen Meldungen.
+<sup>1</sup> Auslagen im Sinn von Artikel 49 Absatz 2 VAwG werden separat nach den effektiven Kosten berechnet, aber zusammen mit den Gebühren in Rechnung gestellt.
 
-§6
+###### § 10 Inkasso
 
-Entzug von Ausweisen
+<sup>1</sup> Die Gebühren und allfällige Auslagen für Ausweise sind bei der persönlichen Vorsprache im kantonalen Passbüro in bar, mit der EC-Karte oder der Postcard zu bezahlen.
 
-Der Entzug eines Ausweises wird durch das kantonale Passbüro angeordnet.
+# 4 Schlussbestimmungen
 
-§7
+###### § 11 Aufhebung bisherigen Rechts
 
-Datenbearbeitung
+<sup>1</sup> Die Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für Schweizer Staatsangehörige vom 22. November 2002[^5] wird aufgehoben.
 
-Polizeistelle gemäss Artikel 12 Absatz 2d AwG ist die Luzerner Polizei.
+###### § 12 Inkrafttreten
 
-Nr. 9
+<sup>1</sup> Die Verordnung tritt am 1. März 2010 in Kraft. Sie ist zu veröffentlichen.
 
-3
+G 2010 4
 
-III. Gebühren und Auslagen
-§8
+# Änderungstabelle - nach Paragraf
 
-Gebühren
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 18.12.2009 | 01.03.2010 | Erstfassung | G 2010 4 |
+| § 5 | 04.12.2012 | 01.01.2013 | geändert | G 2012 353 |
 
-Die Gebühren für die Ausstellung von Ausweisen richten sich nach den Vorgaben des
-Bundes.
+# Änderungstabelle - nach Beschlussdatum
 
-§9
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 18.12.2009 | 01.03.2010 | Erlass | Erstfassung | G 2010 4 |
+| 04.12.2012 | 01.01.2013 | § 5 | geändert | G 2012 353 |
 
-Auslagen
-
-Auslagen im Sinn von Artikel 49 Absatz 2 VAwG werden separat nach den effektiven
-Kosten berechnet, aber zusammen mit den Gebühren in Rechnung gestellt.
-
-§ 10
-Inkasso
-Die Gebühren und allfällige Auslagen für Ausweise sind bei der persönlichen Vorsprache im kantonalen Passbüro in bar, mit der EC-Karte oder der Postcard zu bezahlen.
-
-IV. Schlussbestimmungen
-§ 11
-
-Aufhebung bisherigen Rechts
-Die Verordnung über den Vollzug der Bundesgesetzgebung über die Ausweise für
-Schweizer Staatsangehörige vom 22. November 2002 5 wird aufgehoben.
-
-§ 12
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. März 2010 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 18. Dezember 2009
-Im Namen des Regierungsrates
-Der Präsident: Max Pfister
-Der Staatsschreiber: Markus Hodel
-
-5
-
-G 2002 537 (SRL Nr. 9a)
+[^1]: SR 143.1
+[^2]: SR 143.11
+[^3]: SR 143.1. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^4]: SR 143.11. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^5]: G 2002 537 (SRL Nr. 9a)
