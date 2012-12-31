@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2012-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20120901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20120901-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 16. März 2007 (Stand am 1. September 2012)
+vom 16. März 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 1 Absatz 1 des Zollpräferenzengesetzes vom 9. Oktober 19811,
@@ -74,12 +74,11 @@ Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. April 2009
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann das Zollkontingent
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)6
 
-für Waren der Zolltarifnummern 1701.1300/14006 bei ungenügender Versorgung
-des inländischen Marktes nach Anhörung der interessierten Kreise vorübergehend
-erhöhen.
-3 Das EVD kann das Zollkontingent für Waren der Zolltarifnummer 1701.9999 nach
+kann das Zollkontingent für Waren der Zolltarifnummern 1701.1300/14007 bei
+ungenügender Versorgung des inländischen Marktes nach Anhörung der interessierten Kreise vorübergehend erhöhen.
+3 Das WBF kann das Zollkontingent für Waren der Zolltarifnummer 1701.9999 nach
 
 Anhörung der interessierten Kreise erhöhen oder herabsetzen, wenn die Inlandpreise
 nicht den Marktpreisen in der Europäischen Union entsprechen.
@@ -106,7 +105,7 @@ Ländern zu einer Verdrängung von Waren aus anderen Entwicklungsländern führt
 oder zu führen droht.
 2 Voraussetzung für die Aussetzung von Zollpräferenzen ist, dass das betreffende
 
-Land in einem Abschnitt der Nomenklatur im Anhang zum Internationalen Übereinkommen vom 14. Juni 19837 über das Harmonisierte System zur Bezeichnung und
+Land in einem Abschnitt der Nomenklatur im Anhang zum Internationalen Übereinkommen vom 14. Juni 19838 über das Harmonisierte System zur Bezeichnung und
 Codierung der Waren (HS) (Nomenklatur) im internationalen Handel wettbewerbsfähig ist. Als wettbewerbsfähig im internationalen Handel gilt ein Land, wenn sein
 Anteil an den weltweiten Ausfuhren im entsprechenden Abschnitt 3,25 Prozent
 übersteigt; massgebend ist der mittlere Ausfuhrwert der letzten drei Jahre.
@@ -117,7 +116,25 @@ HS-Abschnitte ausgesetzt werden.
 
 Aussetzungen der Zollpräferenzen gemäss Absatz 1 werden in Anhang 1
 aufgeführt.
+
+6
+
+7
+8
+
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Nummern gemäss Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des
+Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
+SR 0.632.11
+
+Zollpräferenzenverordnung
+
 Art. 6
+
+632.911
 
 Sonderregelung für die in der Entwicklung am wenigsten
 fortgeschrittenen Länder
@@ -126,20 +143,6 @@ fortgeschrittenen Länder
 
 fortgeschrittenen Ländern (LDC, Least Developed Countries) (Anhang 1 Spalte C)
 ist zollfrei.
-
-6
-7
-
-2
-
-Nummern gemäss Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des
-Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
-SR 0.632.11
-
-Zollpräferenzenverordnung
-
-632.911
-
 2 Den in der Entwicklung am wenigsten fortgeschrittenen Ländern gleichgestellt
 
 sind Länder, die sich einer internationalen, von der Schweiz mitgetragenen Entschuldungsinitiative angeschlossen haben und bisher noch nicht entschuldet (Anhang 1 Spalte D) sind. Diese temporäre Gleichstellung endet nach der Entschuldung.
@@ -149,18 +152,18 @@ Verwaltungszusammenarbeit
 
 1 Die Amtshilfe und die Verwaltungszusammenarbeit richten sich nach
 
-keln 38–45 der Ursprungsregelnverordnung vom 30. März 20118.
+keln 38–45 der Ursprungsregelnverordnung vom 30. März 20119.
 
 den Arti-
 
-2 Das EVD kann für ein begünstigtes Land, welches die Verwaltungszusammen-
+2 Das WBF kann für ein begünstigtes Land, welches die Verwaltungszusammen-
 
 arbeit bei der Kontrolle der Ursprungsnachweise oder bei der Bekämpfung betrügerischer Praktiken nicht gewährt, sämtliche Zollpräferenzen aussetzen.
 Art. 8
 
 Anrufung der Schutzklausel
 
-1 Das EVD kann für die Agrarprodukte der Zolltarifkapitel 1, 2, 4–8, 10–12 und 15–17
+1 Das WBF kann für die Agrarprodukte der Zolltarifkapitel 1, 2, 4–8, 10–12 und 15–17
 
 während höchstens drei Monaten die in Artikel 2 Absatz 2 des Zollpräferenzengesetzes
 vom 9. Oktober 1981 vorgesehenen Massnahmen treffen. Es wägt dabei die Bedürfnisse der schweizerischen Landwirtschaft und die aussenwirtschaftspolitischen Interessen ab.
@@ -179,31 +182,26 @@ besondere Präferenzen gewährt werden, die Zollansätze nach Anhang 2.
 4 Der Bundesrat erstattet der Bundesversammlung über die nach Absatz 1 getroffe-
 
 nen Massnahmen Bericht gemäss Artikel 10 Absatz 4 des Bundesgesetzes vom
-25. Juni 19829 über aussenwirtschaftliche Massnahmen.
-Art. 9
+25. Juni 198210 über aussenwirtschaftliche Massnahmen.
 
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 29. Januar 199710 über die Präferenz-Zollansätze zugunsten
-der Entwicklungsländer wird aufgehoben.
-
-8
 9
 10
 
 SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
 SR 946.201
-[AS 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 Ziff. III 2,
-2004 1427 4707, 2005 581 2291, 2006 797 867 Anhang Ziff. 4 2995 Anhang 4 Ziff. II 9
-5751]
 
 3
 
 632.911
+Art. 9
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Art. 1011
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 29. Januar 199711 über die Präferenz-Zollansätze zugunsten
+der Entwicklungsländer wird aufgehoben.
+Art. 1012
 Art. 11
 
 Inkrafttreten
@@ -212,8 +210,13 @@ Diese Verordnung tritt am 1. April 2007 in Kraft.
 
 11
 
+12
+
 4
 
+[AS 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 Ziff. III 2,
+2004 1427 4707, 2005 581 2291, 2006 797 867 Anhang Ziff. 4 2995 Anhang 4 Ziff. II 9
+5751]
 Aufgehoben durch Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des
 Zolltarifs, mit Wirkung seit 1. Jan. 2012 (AS 2011 3331).
 
@@ -221,7 +224,7 @@ Zolltarifs, mit Wirkung seit 1. Jan. 2012 (AS 2011 3331).
 
 Zollpräferenzenverordnung
 
-Anhang 112
+Anhang 113
 (Art. 2, 5 Abs. 4, 6 Abs. 1 und 2)
 
 Liste der Entwicklungsländer und -gebiete
@@ -293,7 +296,7 @@ Belize
 Demokratische Republik
 Kongo
 
-12
+13
 
 D E
 
@@ -726,11 +729,11 @@ X
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Anhang 213
+Anhang 214
 (Art. 3 und 4)
 
 Liste der Zollpräferenzen
-Tarif-Nr.14
+Tarif-Nr.15
 
 0101. 21 10
 29 11
@@ -797,9 +800,9 @@ Fr./100 kg brutto Fr./100 kg brutto
 29 10
 29 81
 
-13
-
 14
+
+15
 
 10
 
@@ -1007,7 +1010,7 @@ anwendbar
 14 10
 15 10
 
-15
+16
 
 12
 
@@ -1032,7 +1035,7 @@ frei
 frei
 25.—
 5.—
-bT15
+bT16
 bT
 bT
 bT
@@ -2289,9 +2292,9 @@ frei
 Zollpräferenzenverordnung
 
 632.911
-Anhang 2a16
+Anhang 2a17
 
-16
+17
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 7. Dez. 2007 (AS 2007 7053). Aufgehoben
 durch Ziff. II Abs. 2 der V vom 25. März 2009, in Kraft seit 1. April 2009
