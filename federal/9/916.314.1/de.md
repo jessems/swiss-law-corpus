@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/787_787_787"
 title: "Verordnung vom 27. Juni 1984 über die Unterstützung des Beratungs- und Gesundheitsdienstes in der Schweinehaltung (SGDV)"
 short: "SGDV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/787_787_787/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-787_787_787-20080101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/787_787_787/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-787_787_787-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.314.1
 
 (SGDV)
-vom 27. Juni 1984 (Stand am 1. Januar 2008)
+vom 27. Juni 1984 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 142 Absatz 1 Buchstabe b des Landwirtschaftsgesetzes vom
@@ -51,16 +51,13 @@ a.
 
 der SGD-Betriebe;
 
-b.
-
-der Muttersauen der SGD-Betriebe;
-
 AS 1984 787
 1
 SR 910.1
 2
 Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung des
-Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
+Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer, in Kraft seit 1. Febr. 1999
+(AS 1999 611).
 3
 SR 916.40
 
@@ -68,7 +65,11 @@ SR 916.40
 
 916.314.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
+
+b.
+
+der Muttersauen der SGD-Betriebe;
 
 c.
 
@@ -136,15 +137,15 @@ lichkeit sein.
 
 2
 
-Fassung gemäss Anhang Ziff. 1 der V vom 9. April 2003 (AS 2003 956).
-Aufgehoben durch Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung des
-Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
+Fassung gemäss Anhang Ziff. 1 der V vom 9. April 2003, in Kraft am 1. Mai 2003
+(AS 2003 956).
+Aufgehoben durch Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
+des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer, mit Wirkung seit
+1. Febr. 1999 (AS 1999 611).
 
-Beratungs- und Gesundheitsdienst in der Schweinehaltung
+Unterstützung des Beratungs- und Gesundheitsdienstes in der Schweinehaltung. V 916.314.1
 
 Art. 8
-
-916.314.1
 
 Mitgliedschaft
 
@@ -219,13 +220,13 @@ die Kosten aufkommen.
 916.314.1
 Art. 12
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Beratungstierärzte und Fachberater
 
-1 Die Träger des SGD betrauen Beratungstierärzte und landwirtschaftliche Fachbera-
+1 Die Träger des SGD betrauen Beratungstierärzte und landwirtschaftliche Fachbe-
 
-ter mit der Beratung und der Durchführung der Massnahmen. Sie stellen in der
+rater mit der Beratung und der Durchführung der Massnahmen. Sie stellen in der
 Regel für je 10000 Muttersauen in den angeschlossenen Beständen einen vollamtlichen landwirtschaftlichen Fachberater an.
 2 Beratungstierärzte und landwirtschaftliche Fachberater arbeiten mit den Kantonstierärzten, den Bestandestierärzten, den Züchterorganisationen und den kantonalen
 Beratungsdiensten zusammen.
@@ -271,23 +272,28 @@ f.
 
 wie reinfizierte Bestände betreut werden.
 
-3 Das Reglement muss dem Eidgenössischen Volkswirtschaftsdepartement (Departe-
+3 Das Reglement muss dem Eidgenössischen Departement für Wirtschaft, Bildung
 
-ment) zur Genehmigung vorgelegt werden. Das Departement kann von den Trägem
-verlangen, dass sie das Reglement neuen Bedürfnissen und Erkenntnissen anpassen.
+und Forschung (WBF)6 zur Genehmigung vorgelegt werden. Das WBF kann von
+den Trägem verlangen, dass sie das Reglement neuen Bedürfnissen und Erkenntnissen anpassen.
+
+6
 
 4
 
-Beratungs- und Gesundheitsdienst in der Schweinehaltung
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
-916.314.1
+Unterstützung des Beratungs- und Gesundheitsdienstes in der Schweinehaltung. V 916.314.1
 
-5. Abschnitt: Aufsicht6
+5. Abschnitt: Aufsicht7
 Art. 15
 
-...7
+…8
 
-1 Der SGD untersteht der Aufsicht des Bundesamtes für Veterinärwesen.8
+1 Der SGD untersteht der Aufsicht des Bundesamtes für Lebensmittelsicherheit und
+
+Veterinärwesen (BLV)9.10
 2 Die Organe des SGD müssen die erforderlichen Auskünfte erteilen:
 
 a.
@@ -297,8 +303,7 @@ Fachberatung;
 
 b.
 
-dem Bundesamt für Veterinärwesen in fachtechnischen Belangen der Veterinärmedizin und des Tierschutzes sowie in Belangen der Ausrichtung des
-Bundesbeitrags.9
+dem BLV in fachtechnischen Belangen der Veterinärmedizin und des Tierschutzes sowie in Belangen der Ausrichtung des Bundesbeitrags.11
 
 3 Die Bundesämter werden zu den Sitzungen und Versammlungen der Organe des
 
@@ -306,52 +311,59 @@ SGD eingeladen. Sie erhalten die Sitzungsunterlagen und -protokolle.
 4 Den Bundesämtern und den Kantonen sind der Geschäftsbericht, die Jahresrech-
 
 nung, der Voranschlag, das Reglement und die Tarife zuzustellen.
-Art. 1610
-Art. 1711
-
-6
+Art. 1612
+Art. 1713
 
 7
 
 8
+
 9
+
 10
 
 11
+
+12
+
+13
 
 Fassung gemäss Ziff. II 11 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
 Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
 Aufgehoben durch Ziff. II 11 der V vom 12. Sept. 2007 über die Aufhebung und
 Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
 Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
-Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
-des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
-Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
-des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
-Aufgehoben durch Ziff. II 11 der V vom 12. Sept. 2007 über die Aufhebung und
-Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung des
+Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer, in Kraft seit 1. Febr. 1999
+(AS 1999 611).
+Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung des
+Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer, in Kraft seit 1. Febr. 1999
+(AS 1999 611).
+Aufgehoben durch Ziff. II 11 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
 Aufgehoben durch Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
-des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
+des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer, mit Wirkung seit
+1. Febr. 1999 (AS 1999 611).
 
 5
 
 916.314.1
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 6. Abschnitt: Schlussbestimmungen
-Art. 1812
+Art. 1814
 
 Vollzug
 
-Das Bundesamt für Veterinärwesen ist mit dem Vollzug beauftragt, soweit diese
-Verordnung nichts anderes bestimmt.
+Das BLV ist mit dem Vollzug beauftragt, soweit diese Verordnung nichts anderes
+bestimmt.
 Art. 19
 
 Aufhebung bisherigen Rechts
 
-Der Bundesratsbeschluss vom 2. Juli 196513 über die Unterstützung des Beratungsund Gesundheitsdienstes in der Schweinezucht sowie die Bekämpfung gemeingefährlicher Krankheiten der Schweine wird aufgehoben.
+Der Bundesratsbeschluss vom 2. Juli 196515 über die Unterstützung des Beratungsund Gesundheitsdienstes in der Schweinezucht sowie die Bekämpfung gemeingefährlicher Krankheiten der Schweine wird aufgehoben.
 Art. 20
 
 Übergangsbestimmung
@@ -365,11 +377,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
-12
-13
+14
+
+15
 
 6
 
-Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung
-des Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer (SR 916.405.4).
+Fassung gemäss Art. 15 Abs. 2 der V vom 13. Jan. 1999 über die Unterstützung des
+Beratungs- und Gesundheitsdienstes für Kleinwiederkäuer, in Kraft seit 1. Febr. 1999
+(AS 1999 611).
 [AS 1965 472]

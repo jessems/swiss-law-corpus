@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/787_787_787"
 title: "Ordinanza del 27 giugno 1984 sul sussidio al servizio consultivo e sanitario per l'allevamento porcino (OSSP)"
 short: "OSSP"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/787_787_787/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-787_787_787-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/787_787_787/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-787_787_787-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per l’allevamento porcino
 916.314.1
 
 (OSSP )
-del 27 giugno 1984 (Stato 1° gennaio 2008)
+del 27 giugno 1984 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 142 capoverso 1 lettera b della legge del 29 aprile 19981
@@ -55,16 +55,13 @@ a.
 
 di aziende affiliate all’SSP;
 
-b.
-
-di scrofe madri delle aziende affiliate all’SSP;
-
 RU 1984 787
 1
 RS 910.1
 2
 Nuovo testo giusta l’art. 15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio
-consultivo e sanitario in materia di allevamento di piccoli ruminanti (RS 916.405.4).
+consultivo e sanitario in materia di allevamento di piccoli ruminanti, in vigore dal
+1° feb. 1999 (RU 1999 611).
 3
 RS 916.40
 
@@ -72,7 +69,11 @@ RS 916.40
 
 916.314.1
 
-Agricoltura
+Produzione agricola
+
+b.
+
+di scrofe madri delle aziende affiliate all’SSP;
 
 c.
 
@@ -133,24 +134,26 @@ Organizzazione
 1 Il SSP deve essere assunto da una o più organizzazioni di mutua assistenza con
 
 personalità giuridica.
-2 I detentori di suini devono avere la maggioranza negli organismi delle organizza-
-
-zioni.
 
 4
 5
 
 2
 
-Nuovo testo giusta il n. 1 dell’all. all’O del 9 apr. 2003 (RU 2003 956).
-Abrogato dall’art. 15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio consultivo e
-sanitario in materia di allevamento di piccoli ruminanti (RS 916.405.4).
+Nuovo testo giusta il n. 1 dell’all. all’O del 9 apr. 2003, in vigore dal 1° mag. 2003
+(RU 2003 956).
+Abrogato dall’art. 15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio consultivo
+e sanitario in materia di allevamento di piccoli ruminanti, con effetto dal 1° feb. 1999
+(RU 1999 611).
 
-Servizio consultivo e sanitario per l'allevamento porcino
-
-Art. 8
+Sussidio al servizio consultivo e sanitario per l’allevamento porcino. O
 
 916.314.1
+
+2 I detentori di suini devono avere la maggioranza negli organismi delle organizza-
+
+zioni.
+Art. 8
 
 Qualità di membro
 
@@ -217,7 +220,13 @@ allevamento per migliorarne la salute.
 2 Nei limiti del possibile, il SSP fornisce le proprie prestazioni anche ai detentori di
 
 suini non affiliati che ne facessero domanda e ne assumessero le spese.
+
+3
+
+916.314.1
 Art. 12
+
+Produzione agricola
 
 Veterinari-consulenti e tecnici
 
@@ -225,12 +234,6 @@ Veterinari-consulenti e tecnici
 
 agricoli l’attività consultiva e l’esecuzione dei provvedimenti. Di norma, esse designano un tecnico agricolo occupato a tempo pieno per ogni 10000 scrofe presenti
 nelle aziende affiliate.
-3
-
-916.314.1
-
-Agricoltura
-
 2 I veterinari-consulenti e i tecnici agricoli collaborano con i veterinari cantonali, con
 
 i veterinari curanti, con le organizzazioni d’allevamento e con i servizi cantonali di
@@ -278,39 +281,29 @@ i provvedimenti previsti per le aziende ricontaminate.
 
 3 Il regolamento deve essere sottoposto, per approvazione, al Dipartimento federale
 
-dell’economia6 (Dipartimento). Il Dipartimento può esigere che le organizzazioni
-adeguino il regolamento alle nuove necessità e allo stato delle conoscenze.
+dell’economia, della formazione e della ricerca6 (DEFR). Il DEFR può esigere che le
+organizzazioni adeguino il regolamento alle nuove necessità e allo stato delle conoscenze.
+
+6
+
+4
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+
+Sussidio al servizio consultivo e sanitario per l’allevamento porcino. O
+
+916.314.1
 
 Sezione 5: Vigilanza7
 Art. 15
 
 ...8
 
-1 Il SSP sottostà alla vigilanza dell’Ufficio federale di veterinaria.9
+1 Il SSP sottostà alla vigilanza dell’Ufficio federale della sicurezza alimentare e di
 
-6
-7
-
-8
-
-9
-
-4
-
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Nuovo testo giusta il n. II 11 dell’O del 12 set. 2007 concernente l’abrogazione e
-l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
-extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
-Abrogata dal n. II 11 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
-di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari,
-con effetto dal 1° gen. 2008 (RU 2007 4525).
-Nuovo testo giusta l’art. 15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio
-consultivo e sanitario in materia di allevamento di piccoli ruminanti (RS 916.405.4).
-
-Servizio consultivo e sanitario per l'allevamento porcino
-
-916.314.1
-
+veterinaria (USAV)9.10
 2 Gli organi del SSP devono fornire le informazioni necessarie:
 
 a.
@@ -320,30 +313,73 @@ piano agricolo;
 
 b.
 
-all’Ufficio federale di veterinaria nei campi tecnici relativi alla medicina
-veterinaria e alla protezione degli animali nonché per quanto concerne il
-versamento del sussidio federale.10
+all’USAV nei campi tecnici relativi alla medicina veterinaria e alla protezione degli animali nonché per quanto concerne il versamento del sussidio federale.11
 
 3 Gli uffici federali sono invitati alle sedute e alle assemblee degli organi del SSP.
 Essi ricevono la documentazione e i processi verbali delle sedute.
 4 Il rapporto annuo, i conti annui, il preventivo, il regolamento e le tariffe devono
 
 essere trasmessi agli uffici federali e ai Cantoni.
-Art. 1611
-Art. 1712
+Art. 1612
+Art. 1713
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+Nuovo testo giusta il n. II 11 dell’O del 12 set. 2007 concernente l’abrogazione e
+l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
+extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
+Abrogata dal n. II 11 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
+di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
+effetto dal 1° gen. 2008 (RU 2007 4525).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1°
+gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo
+Nuo La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo. vo testo giusta l’art.
+15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio
+consultivo e sanitario in materia di allevamento di piccoli ruminanti, in vigore dal
+1° feb. 1999 (RU 1999 611).
+Nuovo testo giusta l’art. 15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio
+consultivo e sanitario in materia di allevamento di piccoli ruminanti, in vigore dal
+1° feb. 1999 (RU 1999 611).
+Abrogato dal n. II 11 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
+di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
+effetto dal 1° gen. 2008 (RU 2007 4525).
+Abrogato dall’art. 15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio consultivo
+e sanitario in materia di allevamento di piccoli ruminanti, con effetto dal 1° feb. 1999
+(RU 1999 611).
+
+5
+
+916.314.1
+
+Produzione agricola
 
 Sezione 6: Disposizioni finali
-Art. 1813
+Art. 1814
 
 Esecuzione
 
-L’Ufficio federale di veterinaria è incaricato dell’esecuzione, salvo che la presente
-ordinanza disponga altrimenti.
+L’USAV è incaricato dell’esecuzione, salvo che la presente ordinanza disponga
+altrimenti.
 Art. 19
 
 Diritto previgente: abrogazione
 
-Il decreto del Consiglio federale del 2 luglio 196514 sul Servizio consultivo e sanitario per l’allevamento porcino e la lotta contro le malattie pericolose dei suini è
+Il decreto del Consiglio federale del 2 luglio 196515 sul Servizio consultivo e sanitario per l’allevamento porcino e la lotta contro le malattie pericolose dei suini è
 abrogato.
 Art. 20
 
@@ -353,33 +389,19 @@ Durante i primi dodici mesi successivi all’entrata in vigore della presente or
 i sussidi federali e cantonali sono fissati sulla base dei dati dell’anno in questione.
 Sono versati nel corso dell’anno sulla base dei preventivi delle organizzazioni e
 calcolati definitivamente dopo la chiusura dei conti annui.
-
-10
-11
-
-12
-13
-14
-
-Nuovo testo giusta l’art. 15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio
-consultivo e sanitario in materia di allevamento di piccoli ruminanti (RS 916.405.4).
-Abrogato dal n. II 11 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
-di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con effetto dal 1° gen. 2008 (RU 2007 4525).
-Abrogato dall’art. 15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio consultivo e
-sanitario in materia di allevamento di piccoli ruminanti (RS 916.405.4).
-Nuovo testo giusta l’art. 15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio
-consultivo e sanitario in materia di allevamento di piccoli ruminanti (RS 916.405.4).
-[RU 1965 470]
-
-5
-
-916.314.1
 Art. 21
-
-Agricoltura
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1985.
 
+14
+
+15
+
 6
+
+Nuovo testo giusta l’art. 15 cpv. 2 dell’O del 13 gen. 1999 sull’aiuto al Servizio
+consultivo e sanitario in materia di allevamento di piccoli ruminanti, in vigore dal
+1° feb. 1999 (RU 1999 611).
+[RU 1965 470]

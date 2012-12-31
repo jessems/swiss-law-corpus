@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/787_787_787"
 title: "Ordonnance du 27 juin 1984 sur l'aide au service consultatif et sanitaire en matière d'élevage porcin (OSSP)"
 short: "OSSP"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/787_787_787/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-787_787_787-20080101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/787_787_787/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-787_787_787-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en matière d’élevage porcin
 916.314.1
 
 (OSSP)
-du 27 juin 1984 (Etat le 1er janvier 2008)
+du 27 juin 1984 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 142, al. 1 let. b, de la loi du 29 avril 1998 sur l’agriculture1;2
@@ -47,12 +47,11 @@ Conditions
 
 1 La Confédération ne verse sa subvention que si les dispositions concernant l’orga-
 
-nisation et le financement (section 3) ainsi que celles concernant les mesures et
-l’activité consultative (section 4) sont observées.
-2 En outre, la subvention fédérale est subordonnée au versement, par le canton, d’une
+nisation et le financement (section 3) ainsi que celles concernant les mesures et l’activité consultative (section 4) sont observées.
+2 En outre, la subvention fédérale est subordonnée au versement, par le canton,
+d’une subvention annuelle d’au moins 90 % de la subvention fédérale à l’organisation desservant le canton. La subvention du canton est calculée à parts égales d’après
+le nombre:
 
-subvention annuelle d’au moins 90 % de la subvention fédérale à l’organisation desservant le canton. La subvention du canton est calculée à parts égales d’après le
-nombre:
 a.
 
 d’exploitations affiliées au SSP;
@@ -61,25 +60,25 @@ b.
 
 de truies des exploitations affiliées au SSP;
 
+c.
+
+de toutes les porcheries;
+
 RO 1959 1141
 1
 RS 910.1
 2
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
+Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants, en vigueur depuis le
+1er fév. 1999 (RO 1999 611).
 3
 RS 916.40
 
 1
 
 916.314.1
-
-Agriculture
-
-c.
-
-de toutes les porcheries;
-
 d.
+
+Production agricole
 
 d’animaux de toutes les porcheries.4
 
@@ -101,15 +100,15 @@ Frais subventionnables
 Sont considérés comme frais donnant droit à la subvention:
 a.
 
-Les salaires et les prestations sociales pour les vétérinaires-conseils, les techniciens agricoles et le personnel de bureau;
+les salaires et les prestations sociales pour les vétérinaires-conseils, les techniciens agricoles et le personnel de bureau;
 
 b.
 
-Les loyers des locaux nécessaires;
+les loyers des locaux nécessaires;
 
 c.
 
-Les dépenses pour les examens prévus dans le règlement du SSP.
+les dépenses pour les examens prévus dans le règlement du SSP.
 
 Art. 5
 
@@ -144,10 +143,13 @@ tions.
 
 2
 
-Nouvelle teneur selon le ch.1 de l'annexe à l'O du 9 avril 2003 (RO 2003 956).
-Abrogé par l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
+Nouvelle teneur selon le ch.1 de l’annexe à l’O du 9 avril 2003, en vigueur depuis le
+1er mai 2003 (RO 2003 956).
+Abrogé par l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et
+sanitaire en matière d’élevage de petits ruminants, avec effet au 1er fév. 1999
+(RO 1999 611).
 
-Service consultatif et sanitaire en matière d'élevage porcin
+Service consultatif et sanitaire en matière d’élevage porcin. O
 
 Art. 8
 
@@ -180,20 +182,20 @@ Financement
 
 a.
 
-Les contributions aux frais versées par les exploitations qui font appel au
+les contributions aux frais versées par les exploitations qui font appel au
 SSP;
 
 b.
 
-Les cotisations des membres;
+les cotisations des membres;
 
 c.
 
-Les subventions de la Confédération et des cantons;
+les subventions de la Confédération et des cantons;
 
 d.
 
-D’éventuelles autres contributions publiques ou privées.
+d’éventuelles autres contributions publiques ou privées.
 
 2 Les organisations édictent un tarif pour les prestations mentionnées dans le règle-
 
@@ -212,29 +214,31 @@ Tâches du SSP
 appropriées, notamment pour:
 a.
 
-Assurer la prophylaxie et la lutte contre les maladies porcines dangereuses;
+assurer la prophylaxie et la lutte contre les maladies porcines dangereuses;
 
 b.
 
-Promouvoir la détention convenable des porcs et des mesures sur le plan de
+promouvoir la détention convenable des porcs et des mesures sur le plan de
 l’élevage pour améliorer la santé de ceux-ci.
 
 2 Dans la mesure du possible, le SSP fournit ses prestations également aux déten-
 
 teurs de porcs non affiliés qui en font la demande et prennent les frais à leur charge.
-
-3
-
-916.314.1
 Art. 12
-
-Agriculture
 
 Vétérinaires-conseils et techniciens
 
 1 Les organisations assumant le SSP chargent des vétérinaires-conseils et des techni-
 
-ciens agricoles de l’activité consultative et de l’exécution des mesures. En règle générale, elles engagent un technicien agricole occupé à plein temps par 10 000 truies
+ciens agricoles de l’activité consultative et de l’exécution des mesures. En règle gé-
+
+3
+
+916.314.1
+
+Production agricole
+
+nérale, elles engagent un technicien agricole occupé à plein temps par 10 000 truies
 détenues dans les exploitations affiliées.
 2 Les vétérinaires-conseils et les techniciens agricoles collaborent avec les vétérinai-
 
@@ -256,42 +260,32 @@ lable pour toute la Suisse, les prestations minimales du SSP.
 
 a.
 
-Les exigences d’hygiène et d’exploitation auxquelles les élevages affiliés
-doivent satisfaire;
+les exigences d’hygiène et d’exploitation auxquelles les élevages affiliés doivent satisfaire;
 
 b.
 
-Le mode de constitution des élevages pour satisfaire aux exigences de l’hygiène qui les concernent;
+le mode de constitution des élevages pour satisfaire aux exigences de l’hygiène qui les concernent;
 
 c.
 
-Les mesures à prendre pour le maintien de la santé des animaux;
+les mesures à prendre pour le maintien de la santé des animaux;
 
 d.
 
-Le mode de contrôle de l’état de santé des animaux;
+le mode de contrôle de l’état de santé des animaux;
 
 e.
 
-La procédure pour la reconnaissance des exploitations du SSP et le retrait de
+la procédure pour la reconnaissance des exploitations du SSP et le retrait de
 la reconnaissance;
 
 f.
 
-Les mesures prévues pour les exploitations réinfectées.
+les mesures prévues pour les exploitations réinfectées.
 
-3 Le règlement doit être soumis au Département fédéral de l’économie6 (Départe-
+3 Le règlement doit être soumis au Département fédéral de l’économie, de la forma-
 
-ment) pour approbation. Le Département peut exiger des organisations qu’elles
-adaptent le règlement aux nouveaux besoins et à l’état des connaissances.
-
-6
-
-4
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-
-Service consultatif et sanitaire en matière d'élevage porcin
+tion et de la recherche (DEFR)6 pour approbation. Le DEFR peut exiger des organisations qu’elles adaptent le règlement aux nouveaux besoins et à l’état des connaissances.
 
 Section 5
 
@@ -299,22 +293,38 @@ Surveillance7
 
 Art. 15
 
-...8
+…8
+
+1 Le SSP est soumis à la surveillance de l’Office fédéral de la sécurité alimentaire et
+
+des affaires vétérinaires (OSAV)9.10
+6
+
+7
+8
+
+4
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dant tout le texte.
+Nouvelle teneur selon le ch. II 11 de l’O du 12 sept. 2007 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
+Abrogé par le ch. II 11 de l’O du 12 sept. 2007 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2008 (RO 2007 4525).
+
+Service consultatif et sanitaire en matière d’élevage porcin. O
 
 916.314.1
 
-1 Le SSP est soumis à la surveillance de l’Office vétérinaire fédéral.9
-2 Les organes du SSP doivent fournir les renseignements nécessaires
+2 Les organes du SSP doivent fournir les renseignements nécessaires:
 
 a.
 
-A l’Office fédéral de l’agriculture, concernant l’activité consultative sur le
+à l’Office fédéral de l’agriculture, concernant l’activité consultative sur le
 plan agricole;
 
-c.
+b.
 
-A l’Office vétérinaire fédéral, concernant les questions techniques relevant
-de la médecine vétérinaire et de la protection des animaux ainsi que du versement de la subvention fédérale.10
+à l’OSAV, concernant les questions techniques relevant de la médecine vétérinaire et de la protection des animaux ainsi que du versement de la subvention fédérale.11
 
 3 Les offices fédéraux sont invités aux séances et assemblées des organes du SSP. Ils
 
@@ -322,54 +332,60 @@ reçoivent la documentation et les procès-verbaux des séances.
 4 Le rapport annuel, les comptes annuels, le budget, le règlement et les tarifs doivent
 
 être transmis aux offices fédéraux et aux cantons.
-Art. 1611
-Art. 1712
+Art. 1612
+Art. 1713
 
 Section 6
 
 Dispositions finales
 
-Art. 1813
+Art. 1814
 
 Exécution
 
-L’Office vétérinaire fédéral est chargé de l’exécution, à moins que la présente ordonnance n’en dispose autrement.
+L’OSAV est chargé de l’exécution, à moins que la présente ordonnance n’en dispose
+autrement.
+Art. 19
 
-7
+Abrogation du droit en vigueur
 
-8
+L’arrêté du Conseil fédéral du 2 juillet 1965 sur l’aide au service consultatif et sanitaire en matière d’élevage porcin et sur la lutte contre les maladies dangereuses du
+porc15 est abrogé.
 
 9
+
 10
+
 11
 
 12
 13
 
-Nouvelle teneur selon le ch. II 11 de l’O du 12 sept. 2007 concernant l'abrogation et l'adaptation d'ordonnances dans le cadre de la réorganisation des commissions extraparlementaires, en vigueur depuis le 1er janv. 2008 (RO 2007 4525).
-Abrogé par le ch. II 11 de l’O du 12 sept. 2007 concernant l'abrogation et l'adaptation
-d'ordonnances dans le cadre de la réorganisation des commissions extraparlementaires,
-avec effet au 1er janv. 2008 (RO 2007 4525).
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
-Abrogé par le ch. II 11 de l’O du 12 sept. 2007 concernant l'abrogation et l'adaptation
-d'ordonnances dans le cadre de la réorganisation des commissions extraparlementaires,
-avec effet au 1er janv. 2008 (RO 2007 4525).
-Abrogé par l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
-Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants (RS 916.405.4).
+14
+
+15
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants, en vigueur depuis le
+1er fév. 1999 (RO 1999 611).
+Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants, en vigueur depuis le
+1er fév. 1999 (RO 1999 611).
+Abrogé par le ch. II 11 de l’O du 12 sept. 2007 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2008 (RO 2007 4525).
+Abrogé par l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et
+sanitaire en matière d’élevage de petits ruminants, avec effet au 1er fév. 1999
+(RO 1999 611).
+Nouvelle teneur selon l’art. 15 al. 2 de l’O du 13 janv. 1999 sur l’aide au Service consultatif et sanitaire en matière d’élevage de petits ruminants, en vigueur depuis le
+1er fév. 1999 (RO 1999 611).
+[RO 1965 476]
 
 5
 
 916.314.1
-Art. 19
-
-Agriculture
-
-Abrogation du droit en vigueur
-
-L’arrêté du Conseil fédéral du 2 juillet 1965 sur l’aide au service consultatif et sanitaire en matière d’élevage porcin et sur la lutte contre les maladies dangereuses du
-porc14 est abrogé.
 Art. 20
+
+Production agricole
 
 Disposition transitoire
 
@@ -382,8 +398,4 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1985.
 
-14
-
 6
-
-[RO 1965 476]
