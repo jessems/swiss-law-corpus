@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.5"
 title: "Verordnung über die kantonalen Polizeigefängnisse"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/551.5-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/551.5-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21749"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -286,11 +286,11 @@ Die Gefangenen erhalten täglich Gelegenheit zu einem mindestens einstündigen A
 
 <sup>2</sup> In der Regel werden als Besucher gleichzeitig nicht mehr als zwei Personen zugelassen. Die Besucher haben sich auf Verlangen über ihre Person und ihre Beziehungen zum Gefangenen auszuweisen. Tiere sind nicht zugelassen.
 
-<sup>3</sup> Aus betrieblichen Gründen können die Besuche eingeschränkt werden, soweit es sich nicht um Besprechungen mit dem Verteidiger, Seelsorger, Vormund oder Vertretern von Behörden und bei Ausländern dem konsularischen Vertreter seines Heimatstaates handelt.
+<sup>3</sup> Aus betrieblichen Gründen können die Besuche eingeschränkt werden, soweit es sich nicht um Besprechungen mit dem Verteidiger, Seelsorger, Vormund bzw. Beistand[^8] oder Vertretern von Behörden und bei Ausländern dem konsularischen Vertreter seines Heimatstaates handelt.
 
-###### § 39[^8] Abwicklung des Besuchs
+###### § 39[^9] Abwicklung des Besuchs
 
-Besuche sind in der Regel nur von Montag bis Samstag von 08.00–10.45 Uhr und 11.45–16.30 Uhr zulässig. Besucher dürfen dem Gefangenen nichts direkt übergeben oder von ihm direkt entgegennehmen. Die Besuche werden nach Massgabe von Art. 84 StGB[^9] und Art. 235 StPO[^10] beaufsichtigt. Die Kleider der Besucher und die mitgebrachten Effekten können vorgängig kontrolliert und durchsucht werden. In begründeten Fällen kann der Gefängnisdienst Besuche ausserhalb der festgesetzten Besuchszeiten bewilligen.
+Besuche sind in der Regel nur von Montag bis Samstag von 08.00–10.45 Uhr und 11.45–16.30 Uhr zulässig. Besucher dürfen dem Gefangenen nichts direkt übergeben oder von ihm direkt entgegennehmen. Die Besuche werden nach Massgabe von Art. 84 StGB[^10] und Art. 235 StPO[^11] beaufsichtigt. Die Kleider der Besucher und die mitgebrachten Effekten können vorgängig kontrolliert und durchsucht werden. In begründeten Fällen kann der Gefängnisdienst Besuche ausserhalb der festgesetzten Besuchszeiten bewilligen.
 
 ###### § 40 Briefe
 
@@ -308,7 +308,7 @@ Besuche sind in der Regel nur von Montag bis Samstag von 08.00–10.45 Uhr und 1
 
 <sup>4</sup> Zeitungen, Zeitschriften, Bücher und andere Drucksachen dürfen, unter Vorbehalt von § 36, den Gefangenen nicht zugestellt werden.
 
-<sup>5</sup> Auf Personen in Vorbereitungs- und Ausschaffungshaft finden Abs. 3 Satz 1 und Abs. 4 keine Anwendung.[^11]
+<sup>5</sup> Auf Personen in Vorbereitungs- und Ausschaffungshaft finden Abs. 3 Satz 1 und Abs. 4 keine Anwendung.[^12]
 
 ## 9. Disziplin und Disziplinarmassnahmen
 
@@ -350,7 +350,7 @@ Die Disziplinarmassnahmen gemäss § 43 Ziff. 1 und 2 werden vom kantonalen Chef
 
 ###### § 47[^7] Vorbehalte der Justizvollzugsverordnung
 
-Bei Untersuchungs-, Straf- und Sicherheitsgefangenen richten sich die Disziplinarmassnahmen (§ 43), das Disziplinarverfahren (§ 45) und die Zuständigkeit (§ 46) nach der Justizvollzugsverordnung[^12]. Diese kann beim Gefängnisdienst zur Einsichtnahme bezogen werden.
+Bei Untersuchungs-, Straf- und Sicherheitsgefangenen richten sich die Disziplinarmassnahmen (§ 43), das Disziplinarverfahren (§ 45) und die Zuständigkeit (§ 46) nach der Justizvollzugsverordnung[^13]. Diese kann beim Gefängnisdienst zur Einsichtnahme bezogen werden.
 
 ###### § 48 Vollzug des Arrestes
 
@@ -362,15 +362,15 @@ Bei Untersuchungs-, Straf- und Sicherheitsgefangenen richten sich die Disziplina
 
 <sup>4</sup> Der Arrest wird für alle Gefangenenkategorien gemäss dem Disziplinarentscheid der zuständigen Stelle ausschliesslich in einem der Polizeigefängnisse vollzogen.
 
-## 10.[^13]
+## 10.[^14]
 
-###### § 49[^13]
+###### § 49[^14]
 
 # III. Besondere Bestimmungen
 
 ###### § 50[^7] Polizeiverhaft in den Betrieben der Gefängnisse Kanton Zürich
 
-<sup>1</sup> Für Gefangene, welche von den Polizeiorganen in den von der Direktion der Justiz und des Innern für den Vollzug des Verhaftes bezeichneten Zellen ausserhalb des Gefängnistraktes eingeschlossen und entlassen werden, finden die vorstehenden Bestimmungen ebenfalls Anwendung. Die Gefängnisse besorgen lediglich die Reinigung der Zellen, die Gefängniswäsche und den Unterhalt der Gefangenen nach den Vorschriften der Justizvollzugsverordnung[^12].
+<sup>1</sup> Für Gefangene, welche von den Polizeiorganen in den von der Direktion der Justiz und des Innern für den Vollzug des Verhaftes bezeichneten Zellen ausserhalb des Gefängnistraktes eingeschlossen und entlassen werden, finden die vorstehenden Bestimmungen ebenfalls Anwendung. Die Gefängnisse besorgen lediglich die Reinigung der Zellen, die Gefängniswäsche und den Unterhalt der Gefangenen nach den Vorschriften der Justizvollzugsverordnung[^13].
 
 <sup>2</sup> Die Polizeiorgane haben der Leitung des Gefängnisses von der Einweisung und Entlassung von Gefangenen unverzüglich Mitteilung zu machen.
 
@@ -387,9 +387,10 @@ Diese Verordnung tritt am 1. Juli 1975 in Kraft. Die Hausordnung für das Gefän
 [^5]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
 [^6]: Aufgehoben durch RRB vom 5. April 1995 (OS 53, 148). In Kraft seit 1. Mai 1995.
 [^7]: Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 472). In Kraft seit 1. Januar 2005.
-[^8]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 801; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^9]: SR 311.0.
-[^10]: SR 312.0.
-[^11]: Eingefügt durch RRB vom 16. April 1997 (OS 54, 106). In Kraft seit 1. Juni 1997.
-[^12]: LS 331.1.
-[^13]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 374; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^8]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 612; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^9]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 801; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^10]: SR 311.0.
+[^11]: SR 312.0.
+[^12]: Eingefügt durch RRB vom 16. April 1997 (OS 54, 106). In Kraft seit 1. Juni 1997.
+[^13]: LS 331.1.
+[^14]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 374; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
