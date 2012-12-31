@@ -5,366 +5,185 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/386"
 title: "Ordinanza del 15 giugno 2007 sull'imposizione della birra (OIBir)"
 short: "OIBir"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/386/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-386-20070701-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/386/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2007-386-20130101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sull’imposizione della birra
-
 641.411.1
+
+Ordinanza<br>sull’imposizione della birra
 
 (OIBir)
-del 15 giugno 2007 (Stato 1° luglio 2007)
+
+del 15 giugno 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
-visto l’articolo 43 capoverso 1 della legge del 6 ottobre 20061 sull’imposizione
-della birra (LIB),
+
+visto l’articolo 43 capoverso 1 della legge del 6 ottobre 2006[^1] sull’imposizione<br>della birra (LIB),
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Stabilimento di fabbricazione
-(art. 4 lett. a LIB)
+###### Art. 1 Stabilimento di fabbricazione (art. 4 lett. a LIB)
 
-1 È considerato stabilimento di fabbricazione l’insieme dei locali strutturalmente
+<sup>1</sup> È considerato stabilimento di fabbricazione l’insieme dei locali strutturalmente uniti, nei quali si trovano gli impianti necessari per fabbricare, trattare, travasare e immagazzinare la birra.
 
-uniti, nei quali si trovano gli impianti necessari per fabbricare, trattare, travasare e
-immagazzinare la birra.
-2 Gli stabilimenti nei quali la birra è lavorata o trasformata in modo da modificare il
+<sup>2</sup> Gli stabilimenti nei quali la birra è lavorata o trasformata in modo da modificare il tenore di mosto iniziale o la quantità di birra sono equiparati agli stabilimenti di fabbricazione.
 
-tenore di mosto iniziale o la quantità di birra sono equiparati agli stabilimenti di
-fabbricazione.
-Art. 2
+###### Art. 2 Locali di mescita uniti agli stabilimenti di fabbricazione (art. 4 lett. a LIB)
 
-Locali di mescita uniti agli stabilimenti di fabbricazione
-(art. 4 lett. a LIB)
+<sup>1</sup> Nei locali di mescita uniti agli stabilimenti di fabbricazione la birra può essere fornita solo in recipienti. La fornitura diretta, segnatamente tramite tubazioni o da serbatoio di stoccaggio, è di principio vietata.
 
-1 Nei locali di mescita uniti agli stabilimenti di fabbricazione la birra può essere
+<sup>2</sup> Su richiesta del fabbricante, l’Amministrazione federale delle dogane (Amministrazione delle dogane) può accordare deroghe se la quantità di birra soggetta a imposta può essere inequivocabilmente determinata.
 
-fornita solo in recipienti. La fornitura diretta, segnatamente tramite tubazioni o da
-serbatoio di stoccaggio, è di principio vietata.
-2 Su richiesta del fabbricante, l’Amministrazione federale delle dogane (Ammini-
+# Sezione 2: Tariffa d’imposta
 
-strazione delle dogane) può accordare deroghe se la quantità di birra soggetta a
-imposta può essere inequivocabilmente determinata.
+###### Art. 3 Tenore di mosto iniziale nelle miscele di bevande basate sulla birra (art. 10 cpv. 1 LIB)
 
-Sezione 2: Tariffa d’imposta
-Art. 3
+Per il calcolo del tenore di mosto iniziale delle miscele di birra ai sensi dell’articolo 3 lettera b LIB non si tiene conto della percentuale di zucchero aggiunto alla birra o del tenore di zucchero della bevanda miscelata.
 
-Tenore di mosto iniziale nelle miscele di bevande basate sulla birra
-(art. 10 cpv. 1 LIB)
+###### Art. 4 Calcolo della quantità di birra soggetta a imposta (art. 10 cpv. 1 LIB)
 
-Per il calcolo del tenore di mosto iniziale delle miscele di birra ai sensi dell’articolo 3 lettera b LIB non si tiene conto della percentuale di zucchero aggiunto alla birra
-o del tenore di zucchero della bevanda miscelata.
-RU 2007 2909
-1
-RS 641.411
+<sup>1</sup> La quantità di birra soggetta a imposta è calcolata sulla base delle bottiglie impiegate come recipienti di misura giusta l’ordinanza del 5 settembre 2012[^2] sulle indicazioni di quantità o della quantità nominale dichiarata sull’imballaggio preconfezionato; qualora ciò non fosse possibile, il calcolo si basa sulla capacità dell’imballaggio.[^3]
 
-1
+<sup>2</sup> Su richiesta, l’Amministrazione delle dogane può autorizzare che il calcolo della quantità di birra soggetta a imposta venga effettuato in altro modo, a condizione che la riscossione dell’imposta sia garantita.
 
-641.411.1
-Art. 4
+###### Art. 5 Perdita ed eliminazione della birra (art. 10 cpv. 1 LIB)
 
-Imposte
+<sup>1</sup> Il fabbricante deve comunicare immediatamente all’Amministrazione delle dogane se nello stabilimento di fabbricazione si è verificata una perdita della birra pronta da bere o non ancora pronta.
 
-Calcolo della quantità di birra soggetta a imposta
-(art. 10 cpv. 1 LIB)
+<sup>2</sup> Il fabbricante deve comunicare previamente all’Amministrazione delle dogane se all’interno dello stabilimento di fabbricazione la birra pronta da bere o non ancora pronta deve essere eliminata.
 
-1 La quantità di birra soggetta a imposta è calcolata sulla base del volume nominale
-
-misurato o dichiarato sull’imballaggio preconfezionato; qualora ciò non fosse possibile, il calcolo avviene sulla base della capacità dell’imballaggio.
-2 Su richiesta, l’Amministrazione delle dogane può autorizzare che il calcolo della
-
-quantità di birra soggetta a imposta venga effettuato in altro modo, a condizione che
-la riscossione dell’imposta sia garantita.
-Art. 5
-
-Perdita ed eliminazione della birra
-(art. 10 cpv. 1 LIB)
-
-1 Il fabbricante deve comunicare immediatamente all’Amministrazione delle dogane
-se nello stabilimento di fabbricazione si è verificata una perdita della birra pronta da
-bere o non ancora pronta.
-2 Il fabbricante deve comunicare previamente all’Amministrazione delle dogane se
-
-all’interno dello stabilimento di fabbricazione la birra pronta da bere o non ancora
-pronta deve essere eliminata.
-Art. 6
-
-Esenzione fiscale
-(art. 13 cpv. 1 LIB)
+###### Art. 6 Esenzione fiscale (art. 13 cpv. 1 LIB)
 
 La birra non è destinata a scopo voluttuario se è utilizzata:
-a.
 
-come campione nell’ambito di controlli tecnici;
+- a. come campione nell’ambito di controlli tecnici;
+- b. ai fini della vigilanza fiscale o del controllo delle derrate alimentari.
 
-b.
+###### Art. 7 Richiesta di utilizzazione esente dall’imposta (art. 13 cpv. 1 e 2 lett. b LIB)
 
-ai fini della vigilanza fiscale o del controllo delle derrate alimentari.
+Per la birra esente dall’imposta ai sensi dell’articolo 13 capoversi 1 e 2 lettera b LIB, il contribuente deve chiedere l’esenzione all’Amministrazione delle dogane prima del sorgere del credito fiscale.
 
-Art. 7
+###### Art. 8 Fabbricazione per il consumo personale esente dall’imposta (art. 13 cpv. 2 lett. a LIB)
 
-Richiesta di utilizzazione esente dall’imposta
-(art. 13 cpv. 1 e 2 lett. b LIB)
+<sup>1</sup> È considerata destinata al consumo personale la birra fabbricata da un privato e consumata gratuitamente da quest’ultimo, dalla sua famiglia o dai suoi ospiti.
 
-Per la birra esente dall’imposta ai sensi dell’articolo 13 capoversi 1 e 2 lettera b LIB,
-il contribuente deve chiedere l’esenzione all’Amministrazione delle dogane prima
-del sorgere del credito fiscale.
-Art. 8
+<sup>2</sup> La fabbricazione di birra da parte di membri di un’associazione in impianti appartenenti a quest’ultima, e destinata esclusivamente al consumo personale gratuito, è equiparata alla fabbricazione da parte di privati.
 
-Fabbricazione per il consumo personale esente dall’imposta
-(art. 13 cpv. 2 lett. a LIB)
+<sup>3</sup> La quantità di birra esente dall’imposta destinata al consumo personale ammonta al massimo a 400 litri per stabilimento di fabbricazione e per anno civile; essa ascende ad 800 litri per anno civile per gli stabilimenti di fabbricazione su base associativa.
 
-1 È considerata destinata al consumo personale la birra fabbricata da un privato e
+###### Art. 9 Riduzione dell’imposta per la birra fabbricata sul territorio doganale (art. 14 cpv. 1, 4 e 5 LIB)
 
-consumata gratuitamente da quest’ultimo, dalla sua famiglia o dai suoi ospiti.
-2 La fabbricazione di birra da parte di membri di un’associazione in impianti appar-
+<sup>1</sup> Se il fabbricante produce birra per la prima volta, l’Amministrazione delle dogane fonda la determinazione provvisoria dell’imposta sulla presunta produzione annua.
 
-tenenti a quest’ultima, e destinata esclusivamente al consumo personale gratuito, è
-equiparata alla fabbricazione da parte di privati.
-3 La quantità di birra esente dall’imposta destinata al consumo personale ammonta al
+<sup>2</sup> Qualora, sulla base dell’effettiva produzione annua, la determinazione provvisoria dell’imposta risulti errata, l’Amministrazione delle dogane fissa definitivamente l’imposta l’anno successivo.
 
-massimo a 400 litri per stabilimento di fabbricazione e per anno civile; essa ascende
-ad 800 litri per anno civile per gli stabilimenti di fabbricazione su base associativa.
+<sup>3</sup> In caso di miscele di birra ai sensi dell’articolo 3 lettera b LIB, la quantità determinante di birra è calcolata sulla base delle percentuali indicate nella ricetta al momento dell’immissione della birra in libero consumo.
 
-2
+###### Art. 10 Riduzione dell’imposta per la birra importata (art. 14 cpv. 8 LIB)
 
-Imposizione della birra – O
+<sup>1</sup> All’importazione l’imposta è riscossa secondo l’articolo 11 capoverso 1 LIB. L’aliquota ridotta ai sensi dell’articolo 14 capoverso 8 LIB è applicata nella procedura di restituzione.
 
-Art. 9
+<sup>2</sup> Il debitore doganale deve richiedere per scritto alla Direzione generale delle dogane, l’applicazione dell’aliquota d’imposta ridotta. La richiesta si riferisce alla quantità di birra importata nell’anno civile precedente. Essa va presentata entro 90 giorni dalla fine dell’anno civile in questione.
 
-641.411.1
+<sup>3</sup> Unitamente alla richiesta di riduzione dell’imposta occorre inviare una conferma ufficiale dell’autorità di imposizione estera che prova la quantità di birra prodotta nello stabilimento di fabbricazione estero autonomo nel corso dell’anno civile precedente. La conferma deve essere redatta in una delle lingue ufficiali o in inglese.
 
-Riduzione dell’imposta per la birra fabbricata sul territorio doganale
-(art. 14 cpv. 1, 4 e 5 LIB)
+<sup>4</sup> L’importo della restituzione è calcolato sulla base della differenza tra l’aliquota d’imposta normale e quella ridotta.
 
-1 Se il fabbricante produce birra per la prima volta, l’Amministrazione delle dogane
+###### Art. 11 Autonomia giuridica ed economica dello stabilimento<br>di fabbricazione (art. 14 cpv. 1 e 5 LIB)
 
-fonda la determinazione provvisoria dell’imposta sulla presunta produzione annua.
-2 Qualora, sulla base dell’effettiva produzione annua, la determinazione provvisoria
+<sup>1</sup>
 
-dell’imposta risulti errata, l’Amministrazione delle dogane fissa definitivamente
-l’imposta l’anno successivo.
-3 In caso di miscele di birra ai sensi dell’articolo 3 lettera b LIB, la quantità determi-
+Uno stabilimento di fabbricazione è considerato giuridicamente autonomo se:
 
-nante di birra è calcolata sulla base delle percentuali indicate nella ricetta al momento dell’immissione della birra in libero consumo.
-Art. 10
+- a. nessun altro stabilimento di fabbricazione detiene oltre il 49,9 per cento delle sue quote; oppure
+- b. esso è una filiale autonoma, dal punto di vista giuridico ed economico, di una società holding.
 
-Riduzione dell’imposta per la birra importata
-(art. 14 cpv. 8 LIB)
+<sup>2</sup> Uno stabilimento di fabbricazione è considerato economicamente autonomo se può agire autonomamente ed esercitare tutte le funzioni determinanti per l’impresa in modo autonomo.
 
-1 All’importazione
+<sup>3</sup> Gli stabilimenti di fabbricazione interdipendenti, la cui produzione annua cumulata è inferiore a 55 000 ettolitri, sono considerati, in vista dell’applicazione dell’aliquota d’imposta ridotta, come un unico stabilimento di fabbricazione.
 
-l’imposta è riscossa secondo l’articolo 11 capoverso 1 LIB.
-L’aliquota ridotta ai sensi dell’articolo 14 capoverso 8 LIB è applicata nella procedura di restituzione.
+<sup>4</sup> Se lo stato di indipendenza o la dipendenza giuridica o economica di uno stabilimento di fabbricazione cambia nel corso dell’anno civile, dal punto di vista fiscale il cambiamento è effettivo solo all’inizio del successivo anno civile.
 
-2 Il debitore doganale deve richiedere per scritto alla Direzione generale delle doga-
+###### Art. 12 Birra fabbricata sotto licenza (art. 14 cpv. 4 e 5 LIB)
 
-ne, l’applicazione dell’aliquota d’imposta ridotta. La richiesta si riferisce alla quantità di birra importata nell’anno civile precedente. Essa va presentata entro 90 giorni
-dalla fine dell’anno civile in questione.
-3 Unitamente alla richiesta di riduzione dell’imposta occorre inviare una conferma
+È considerata birra fabbricata sotto licenza la birra prodotta da uno stabilimento di fabbricazione secondo la ricetta di un altro stabilimento di fabbricazione (concessore di licenza) e venduta con il marchio del concessore di licenza. La birra fabbricata sotto licenza può essere venduta anche dal concessore di licenza.
 
-ufficiale dell’autorità di imposizione estera che prova la quantità di birra prodotta
-nello stabilimento di fabbricazione estero autonomo nel corso dell’anno civile precedente. La conferma deve essere redatta in una delle lingue ufficiali o in inglese.
-4 L’importo della restituzione è calcolato sulla base della differenza tra l’aliquota
+# Sezione 3: Riscossione e restituzione dell’imposta
 
-d’imposta normale e quella ridotta.
-Art. 11
+###### Art. 13 Dichiarazione fiscale (art. 17 LIB)
 
-Autonomia giuridica ed economica dello stabilimento
-di fabbricazione
-(art. 14 cpv. 1 e 5 LIB)
+<sup>1</sup> La dichiarazione fiscale deve essere presentata all’Amministrazione delle dogane su modulo ufficiale.
 
-1 Uno stabilimento di fabbricazione è considerato giuridicamente autonomo se:
+<sup>2</sup> Previa autorizzazione dell’Amministrazione delle dogane, è possibile rinunciare all’utilizzazione del modulo ufficiale, a condizione che il contenuto delle indicazioni fornite corrisponda a quello del modello ufficiale.
 
-a.
+<sup>3</sup> L’Amministrazione delle dogane può, alle stesse condizioni, autorizzare la dichiarazione fiscale elettronica.
 
-nessun altro stabilimento di fabbricazione detiene oltre il 49,9 per cento delle sue quote; oppure
+###### Art. 14 Rinuncia alla riscossione dell’imposta (art. 18 LIB)
 
-b.
+L’Amministrazione delle dogane può rinunciare alla riscossione dell’imposta se le spese di riscossione superano chiaramente l’importo dell’imposta.
 
-esso è una filiale autonoma, dal punto di vista giuridico ed economico, di
-una società holding.
+###### Art. 15 Restituzione dell’imposta (art. 20 LIB)
 
-2 Uno stabilimento di fabbricazione è considerato economicamente autonomo se può
+La restituzione dell’imposta per la birra esportata o ritirata deve essere chiesta nella dichiarazione fiscale. Se l’importo da restituire supera il debito fiscale, la differenza è accreditata sul conteggio seguente oppure, su richiesta, versata.
 
-agire autonomamente ed esercitare tutte le funzioni determinanti per l’impresa in
-modo autonomo.
-3 Gli stabilimenti di fabbricazione interdipendenti, la cui produzione annua cumulata
+###### Art. 16 Birra di ritorno (art. 20 LIB)
 
-è inferiore a 55 000 ettolitri, sono considerati, in vista dell’applicazione dell’aliquota
-d’imposta ridotta, come un unico stabilimento di fabbricazione.
+Se il fabbricante ritira la birra tassata (birra di ritorno), l’imposta è restituita solo se la birra non è stata lavorata o trasformata al di fuori dello stabilimento di fabbricazione.
 
-3
+###### Art. 17 Importo della garanzia (art. 27 LIB)
 
-641.411.1
+L’Amministrazione delle dogane fissa l’importo della garanzia; essa tiene conto della presunta quantità di birra immessa in libero consumo dallo stabilimento di fabbricazione.
 
-Imposte
+###### Art. 18 Obblighi del fabbricante per semplificare la vigilanza fiscale (art. 28 LIB)
 
-4 Se lo stato di indipendenza o la dipendenza giuridica o economica di uno stabili-
+<sup>1</sup> Il fabbricante deve immagazzinare la birra travasata in modo da consentire all’Amministrazione delle dogane di effettuare controlli senza restrizioni.
 
-mento di fabbricazione cambia nel corso dell’anno civile, dal punto di vista fiscale il
-cambiamento è effettivo solo all’inizio del successivo anno civile.
-Art. 12
+<sup>2</sup> Il fabbricante deve registrare i movimenti e il consumo delle materie prime per la birrificazione, la fabbricazione della birra, l’immagazzinamento, la birra travasata e la consegna di birra pronta da bere e non ancora pronta. L’Amministrazione delle dogane può prescrivere la forma delle registrazioni.
 
-Birra fabbricata sotto licenza
-(art. 14 cpv. 4 e 5 LIB)
+<sup>3</sup> Alla fine dell’anno civile o di fabbricazione il fabbricante deve stabilire le scorte, presenti nello stabilimento di fabbricazione, di materie prime per la birrificazione nonché di birra pronta da bere e non ancora pronta e comunicarle all’Amministrazione delle dogane il mese successivo mediante modulo ufficiale.
 
-È considerata birra fabbricata sotto licenza la birra prodotta da uno stabilimento di
-fabbricazione secondo la ricetta di un altro stabilimento di fabbricazione (concessore
-di licenza) e venduta con il marchio del concessore di licenza. La birra fabbricata
-sotto licenza può essere venduta anche dal concessore di licenza.
+###### Art. 19 Prelievo di campioni da parte dell’Amministrazione delle dogane (art. 28 cpv. 4 LIB)
 
-Sezione 3: Riscossione e restituzione dell’imposta
-Art. 13
+Nell’ambito della vigilanza fiscale delle bevande che soggiacciono o possono soggiacere all’imposta sulla birra nonché delle sostanze destinate alla fabbricazione di queste merci, l’Amministrazione delle dogane può prelevare gratuitamente campioni per analisi.
 
-Dichiarazione fiscale
-(art. 17 LIB)
+# Sezione 4: Statistiche, tasse e interesse moratorio
 
-1 La dichiarazione fiscale deve essere presentata all’Amministrazione delle dogane
+###### Art. 20 Statistiche
 
-su modulo ufficiale.
-2 Previa autorizzazione dell’Amministrazione delle dogane, è possibile rinunciare
+<sup>1</sup> L’Amministrazione delle dogane può utilizzare a scopi statistici le indicazioni relative alla quantità di birra tassata. Essa tiene conto delle esigenze in materia di protezione dei dati.
 
-all’utilizzazione del modulo ufficiale, a condizione che il contenuto delle indicazioni
-fornite corrisponda a quello del modello ufficiale.
-3 L’Amministrazione delle dogane può, alle stesse condizioni, autorizzare la dichia-
+<sup>2</sup> L’Amministrazione delle dogane può pubblicare le statistiche.
 
-razione fiscale elettronica.
-Art. 14
+###### Art. 21 Tasse
 
-Rinuncia alla riscossione dell’imposta
-(art. 18 LIB)
+La riscossione delle tasse si fonda sull’ordinanza del 4 aprile 2007[^4] sugli emolumenti dell’Amministrazione federale delle dogane.
 
-L’Amministrazione delle dogane può rinunciare alla riscossione dell’imposta se le
-spese di riscossione superano chiaramente l’importo dell’imposta.
-Art. 15
+###### Art. 22 Eccezioni all’interesse moratorio (art. 25 cpv. 4 e art. 31 LIB)
 
-Restituzione dell’imposta
-(art. 20 LIB)
+<sup>1</sup> Il Dipartimento federale delle finanze determina l’importo entro il quale non è riscosso alcun interesse moratorio.
 
-La restituzione dell’imposta per la birra esportata o ritirata deve essere chiesta nella
-dichiarazione fiscale. Se l’importo da restituire supera il debito fiscale, la differenza
-è accreditata sul conteggio seguente oppure, su richiesta, versata.
-Art. 16
+<sup>2</sup> Su richiesta, l’Amministrazione delle dogane può rinunciare alla riscossione dell’interesse moratorio se il pagamento comporta notevoli difficoltà economiche o sociali per il fabbricante.
 
-Birra di ritorno
-(art. 20 LIB)
+# Sezione 5: Disposizioni finali
 
-Se il fabbricante ritira la birra tassata (birra di ritorno), l’imposta è restituita solo se
-la birra non è stata lavorata o trasformata al di fuori dello stabilimento di fabbricazione.
-
-4
-
-Imposizione della birra – O
-
-Art. 17
-
-641.411.1
-
-Importo della garanzia
-(art. 27 LIB)
-
-L’Amministrazione delle dogane fissa l’importo della garanzia; essa tiene conto
-della presunta quantità di birra immessa in libero consumo dallo stabilimento di
-fabbricazione.
-Art. 18
-
-Obblighi del fabbricante per semplificare la vigilanza fiscale
-(art. 28 LIB)
-
-1 Il fabbricante deve immagazzinare la birra travasata in modo da consentire all’Am-
-
-ministrazione delle dogane di effettuare controlli senza restrizioni.
-2 Il fabbricante deve registrare i movimenti e il consumo delle materie prime per la
-
-birrificazione, la fabbricazione della birra, l’immagazzinamento, la birra travasata e
-la consegna di birra pronta da bere e non ancora pronta. L’Amministrazione delle
-dogane può prescrivere la forma delle registrazioni.
-3 Alla fine dell’anno civile o di fabbricazione il fabbricante deve stabilire le scorte,
-
-presenti nello stabilimento di fabbricazione, di materie prime per la birrificazione
-nonché di birra pronta da bere e non ancora pronta e comunicarle all’Amministrazione delle dogane il mese successivo mediante modulo ufficiale.
-Art. 19
-
-Prelievo di campioni da parte dell’Amministrazione delle dogane
-(art. 28 cpv. 4 LIB)
-
-Nell’ambito della vigilanza fiscale delle bevande che soggiacciono o possono soggiacere all’imposta sulla birra nonché delle sostanze destinate alla fabbricazione di
-queste merci, l’Amministrazione delle dogane può prelevare gratuitamente campioni
-per analisi.
-
-Sezione 4: Statistiche, tasse e interesse moratorio
-Art. 20
-
-Statistiche
-
-1 L’Amministrazione delle dogane può utilizzare a scopi statistici le indicazioni
-
-relative alla quantità di birra tassata. Essa tiene conto delle esigenze in materia di
-protezione dei dati.
-2 L’Amministrazione delle dogane può pubblicare le statistiche.
-
-Art. 21
-
-Tasse
-
-La riscossione delle tasse si fonda sull’ordinanza del 4 aprile 20072 sugli emolumenti dell’Amministrazione federale delle dogane.
-
-2
-
-RS 631.035
-
-5
-
-641.411.1
-Art. 22
-
-Imposte
-
-Eccezioni all’interesse moratorio
-(art. 25 cpv. 4 e art. 31 LIB)
-
-1 Il Dipartimento federale delle finanze determina l’importo entro il quale non è
-
-riscosso alcun interesse moratorio.
-2 Su
-
-richiesta, l’Amministrazione delle dogane può rinunciare alla riscossione
-dell’interesse moratorio se il pagamento comporta notevoli difficoltà economiche o
-sociali per il fabbricante.
-
-Sezione 5: Disposizioni finali
-Art. 23
-
-Diritto previgente: abrogazione
+###### Art. 23 Diritto previgente: abrogazione
 
 I testi legislativi qui appresso sono abrogati:
-1.
 
-decreto del Consiglio federale del 27 novembre 19343 esecutivo del decreto
-del Consiglio federale del 4 agosto 1934 concernente un’imposta federale
-sulle bevande;
+- 1. decreto del Consiglio federale del 27 novembre 1934[^5] esecutivo del decreto del Consiglio federale del 4 agosto 1934 concernente un’imposta federale sulle bevande;
+- 2. ordinanza del 25 novembre 1998[^6] concernente l’aliquota dell’imposta sulla birra.
 
-2.
-
-ordinanza del 25 novembre 19984 concernente l’aliquota dell’imposta sulla
-birra.
-
-Art. 24
-
-Entrata in vigore
+###### Art. 24 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-3
-4
-
-6
-
-[CS 6 289; RU 1974 1955, 2007 1469 all. 4 n. 27]
-[RU 1999 196, 2001 3381]
+[^1]: RS 641.411
+[^2]: RS 941.204
+[^3]: Nuovo testo giusta l’art. 39 n. 1 dell'O del 5 set. 2012 sulle indicazioni di quantità, in vigore dal 1° gen. 2013 (RU 2012 5275).
+[^4]: RS 631.035
+[^5]: [CS 6 289; RU 1974 1955, 2007 1469 all. 4 n. 27]
+[^6]: [RU 1999 196, 2001 3381]

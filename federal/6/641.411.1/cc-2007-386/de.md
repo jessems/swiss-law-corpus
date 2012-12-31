@@ -5,358 +5,185 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/386"
 title: "Verordnung vom 15. Juni 2007 über die Biersteuer (Biersteuerverordnung, BStV)"
 short: "BStV"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/386/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-386-20070701-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/386/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2007-386-20130101-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Biersteuer
-
 641.411.1
+
+Verordnung <br>über die Biersteuer
 
 (Biersteuerverordnung, BStV)
-vom 15. Juni 2007 (Stand am 1. Juli 2007)
+
+vom 15. Juni 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 43 Absatz 1 des Biersteuergesetzes vom 6. Oktober 20061
-(BStG),
+
+gestützt auf Artikel 43 Absatz 1 des Biersteuergesetzes vom 6. Oktober 2006[^1] (BStG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Herstellungsbetrieb
-(Art. 4 Bst. a BStG)
+###### Art. 1 Herstellungsbetrieb (Art. 4 Bst. a BStG)
 
-1 Als
+<sup>1</sup> Als Herstellungsbetrieb gilt die Gesamtheit der baulich zusammengehörigen Räume, in denen sich die Einrichtungen zum Herstellen, Behandeln, Abfüllen und Lagern des Biers befinden.
 
-Herstellungsbetrieb gilt die Gesamtheit der baulich zusammengehörigen
-Räume, in denen sich die Einrichtungen zum Herstellen, Behandeln, Abfüllen und
-Lagern des Biers befinden.
+<sup>2</sup> Den Herstellungsbetrieben gleichgestellt sind Betriebe, die Bier in einer Art und Weise be- oder verarbeiten, dass dadurch der Stammwürzegehalt oder die Menge des Biers verändert wird.
 
-2 Den Herstellungsbetrieben gleichgestellt sind Betriebe, die Bier in einer Art und
-Weise be- oder verarbeiten, dass dadurch der Stammwürzegehalt oder die Menge
-des Biers verändert wird.
+###### Art. 2 Örtliche Verbindung von Herstellungsbetrieben <br>und Ausschankräumen (Art. 4 Bst. a BStG)
 
-Art. 2
+<sup>1</sup> In Ausschankräumen, die mit einem Herstellungsbetrieb örtlich verbunden sind, darf Bier nur in Gebinden angeliefert werden. Die direkte Anlieferung, namentlich über Rohrleitung oder ab Lagertank, ist grundsätzlich verboten.
 
-Örtliche Verbindung von Herstellungsbetrieben
-und Ausschankräumen
-(Art. 4 Bst. a BStG)
+<sup>2</sup> Die Eidgenössische Zollverwaltung (Zollverwaltung) kann auf Antrag der Herstellerin oder des Herstellers Ausnahmen bewilligen, wenn die steuerpflichtige Biermenge zweifelsfrei ermittelt werden kann.
 
-1 In Ausschankräumen, die mit einem Herstellungsbetrieb örtlich verbunden sind,
+# 2. Abschnitt: Steuertarif
 
-darf Bier nur in Gebinden angeliefert werden. Die direkte Anlieferung, namentlich
-über Rohrleitung oder ab Lagertank, ist grundsätzlich verboten.
-2 Die Eidgenössische Zollverwaltung (Zollverwaltung) kann auf Antrag der Herstel-
+###### Art. 3 Stammwürzegehalt bei Biermischgetränken (Art. 10 Abs. 1 BStG)
 
-lerin oder des Herstellers Ausnahmen bewilligen, wenn die steuerpflichtige Biermenge zweifelsfrei ermittelt werden kann.
+Bei Mischungen von Bier nach Artikel 3 Buchstabe b BStG wird für die Berechnung des Stammwürzegehalts der Anteil des dem Bier zugefügten Zuckers oder der Zuckergehalt des beigemischten Getränks nicht berücksichtigt.
 
-AS 2007 2909
-1
-SR 641.411
+###### Art. 4 Bemessung der steuerpflichtigen Biermenge (Art. 10 Abs. 1 BStG)
 
-1
+<sup>1</sup> Die steuerpflichtige Biermenge bemisst sich nach dem Volumen der Massbehältnis-Flaschen gemäss der Mengenangabeverordnung vom 5. September 2012[^2] oder der auf der Fertigpackung deklarierten Nennfüllmenge; wo dies nicht möglich ist, wird sie nach dem Raumgehalt der Umschliessung bemessen.[^3]
 
-641.411.1
+<sup>2</sup> Die Zollverwaltung kann auf Antrag zulassen, dass die steuerpflichtige Biermenge auf andere Weise ermittelt wird, wenn die Erhebung der Steuer sichergestellt ist.
 
-Steuern
+###### Art. 5 Verlust und Vernichtung von Bier (Art. 10 Abs. 1 BStG)
 
-2. Abschnitt: Steuertarif
-Art. 3
+<sup>1</sup> Ist unfertiges oder fertiges Bier im Herstellungsbetrieb untergegangen, so muss die Herstellerin oder der Hersteller dies unverzüglich der Zollverwaltung melden.
 
-Stammwürzegehalt bei Biermischgetränken
-(Art. 10 Abs. 1 BStG)
+<sup>2</sup> Soll unfertiges oder fertiges Bier im Herstellungsbetrieb vernichtet werden, so muss die Herstellerin oder der Hersteller dies vorgängig der Zollverwaltung melden.
 
-Bei Mischungen von Bier nach Artikel 3 Buchstabe b BStG wird für die Berechnung
-des Stammwürzegehalts der Anteil des dem Bier zugefügten Zuckers oder der
-Zuckergehalt des beigemischten Getränks nicht berücksichtigt.
-Art. 4
-
-Bemessung der steuerpflichtigen Biermenge
-(Art. 10 Abs. 1 BStG)
-
-1 Die steuerpflichtige Biermenge bemisst sich nach dem geeichten beziehungsweise
-
-dem auf der Fertigpackung deklarierten Nennvolumen; wo dies nicht möglich ist,
-wird sie nach dem Raumgehalt der Umschliessung bemessen.
-2 Die Zollverwaltung kann auf Antrag zulassen, dass die steuerpflichtige Biermenge
-
-auf andere Weise ermittelt wird, wenn die Erhebung der Steuer sichergestellt ist.
-Art. 5
-
-Verlust und Vernichtung von Bier
-(Art. 10 Abs. 1 BStG)
-
-1 Ist unfertiges oder fertiges Bier im Herstellungsbetrieb untergegangen, so muss die
-
-Herstellerin oder der Hersteller dies unverzüglich der Zollverwaltung melden.
-2 Soll unfertiges oder fertiges Bier im Herstellungsbetrieb vernichtet werden, so
-
-muss die Herstellerin oder der Hersteller dies vorgängig der Zollverwaltung melden.
-Art. 6
-
-Steuerbefreiung
-(Art. 13 Abs. 1 BStG)
+###### Art. 6 Steuerbefreiung (Art. 13 Abs. 1 BStG)
 
 Bier ist nicht zu Genusszwecken bestimmt, wenn es verwendet wird:
-a.
 
-als Probe im Rahmen von technischen Untersuchungen;
+- a. als Probe im Rahmen von technischen Untersuchungen;
+- b. für Zwecke der Steueraufsicht oder der Lebensmittelkontrolle.
 
-b.
+###### Art. 7 Antrag auf steuerbefreite Verwendung (Art. 13 Abs. 1 und 2 Bst. b BStG)
 
-für Zwecke der Steueraufsicht oder der Lebensmittelkontrolle.
+Für Bier, das nach Artikel 13 Absätze 1 und 2 Buchstabe b BStG von der Steuer befreit ist, muss die steuerpflichtige Person der Zollverwaltung die Steuerbefreiung vor Entstehung der Steuerforderung beantragen.
 
-Art. 7
+###### Art. 8 Herstellung zum steuerbefreiten Eigenkonsum (Art. 13 Abs. 2 Bst. a BStG)
 
-Antrag auf steuerbefreite Verwendung
-(Art. 13 Abs. 1 und 2 Bst. b BStG)
+<sup>1</sup> Als für den Eigenkonsum verwendetes Bier gilt Bier, das von einer Privatperson hergestellt und von ihr, ihren Familienangehörigen oder ihren Gästen unentgeltlich konsumiert wird.
 
-Für Bier, das nach Artikel 13 Absätze 1 und 2 Buchstabe b BStG von der Steuer
-befreit ist, muss die steuerpflichtige Person der Zollverwaltung die Steuerbefreiung
-vor Entstehung der Steuerforderung beantragen.
-Art. 8
+<sup>2</sup> Der Herstellung durch Privatpersonen gleichgestellt ist die Herstellung von Bier durch Mitglieder eines Vereins mit vereinseigenen Einrichtungen, das ausschliesslich und unentgeltlich für den Eigenkonsum verwendet wird.
 
-Herstellung zum steuerbefreiten Eigenkonsum
-(Art. 13 Abs. 2 Bst. a BStG)
+<sup>3</sup> Die steuerbefreite Menge des für den Eigenkonsum verwendeten Biers beträgt höchstens 400 Liter je Herstellungsbetrieb und Kalenderjahr, bei Herstellungsbetrieben auf Vereinsbasis 800 Liter.
 
-1 Als für den Eigenkonsum verwendetes Bier gilt Bier, das von einer Privatperson
+###### Art. 9 Steuerermässigung für im Zollgebiet hergestelltes Bier (Art. 14 Abs. 1, 4 und 5 BStG)
 
-hergestellt und von ihr, ihren Familienangehörigen oder ihren Gästen unentgeltlich
-konsumiert wird.
+<sup>1</sup> Nimmt eine Herstellerin oder ein Hersteller erstmals die Bierherstellung auf, so legt die Zollverwaltung die mutmassliche Jahresproduktion der vorläufigen Steuerfestsetzung zugrunde.
 
-2
+<sup>2</sup> Erweist sich die vorläufige Steuerfestsetzung aufgrund der tatsächlichen Jahresproduktion als unrichtig, so setzt die Zollverwaltung die Steuer im Folgejahr endgültig fest.
 
-Biersteuerverordnung
+<sup>3</sup> Bei Mischungen von Bier nach Artikel 3 Buchstabe b BStG wird die massgebende Biermenge nach den in der Rezeptur enthaltenen Anteilen im Zeitpunkt der Überführung des Biers in den steuerrechtlich freien Verkehr ermittelt.
 
-641.411.1
+###### Art. 10 Steuerermässigung für eingeführtes Bier (Art. 14 Abs. 8 BStG)
 
-2 Der Herstellung durch Privatpersonen gleichgestellt ist die Herstellung von Bier
+<sup>1</sup> Bei der Einfuhr wird die Steuer nach Artikel 11 Absatz 1 BStG erhoben. Der ermässigte Steuersatz nach Artikel 14 Absatz 8 BStG wird im Rückerstattungsverfahren angewendet.
 
-durch Mitglieder eines Vereins mit vereinseigenen Einrichtungen, das ausschliesslich und unentgeltlich für den Eigenkonsum verwendet wird.
-3 Die steuerbefreite Menge des für den Eigenkonsum verwendeten Biers beträgt
+<sup>2</sup> Die Zollschuldnerin oder der Zollschuldner muss die Anwendung des ermässigten Steuersatzes bei der Oberzolldirektion schriftlich beantragen. Der Antrag bezieht sich auf die im vergangenen Kalenderjahr eingeführte Biermenge. Er ist innerhalb von 90 Tagen nach dem Ende des Kalenderjahrs einzureichen.
 
-höchstens 400 Liter je Herstellungsbetrieb und Kalenderjahr, bei Herstellungsbetrieben auf Vereinsbasis 800 Liter.
-Art. 9
+<sup>3</sup> Mit dem Antrag auf Steuerermässigung ist eine amtliche Bestätigung der ausländischen Veranlagungsbehörde einzureichen, mit der die vom ausländischen unabhängigen Herstellungsbetrieb im vergangenen Kalenderjahr hergestellte Biermenge belegt wird. Die Bestätigung ist in einer Amtssprache oder auf Englisch einzureichen.
 
-Steuerermässigung für im Zollgebiet hergestelltes Bier
-(Art. 14 Abs. 1, 4 und 5 BStG)
+<sup>4</sup> Der Rückerstattungsbetrag wird aufgrund der Differenz zwischen dem ordentlichen und dem ermässigten Steuersatz berechnet.
 
-1 Nimmt eine Herstellerin oder ein Hersteller erstmals die Bierherstellung auf, so
+###### Art. 11 Rechtliche und wirtschaftliche Unabhängigkeit<br>des Herstellungsbetriebs (Art. 14 Abs. 1 und 5 BStG)
 
-legt die Zollverwaltung die mutmassliche Jahresproduktion der vorläufigen Steuerfestsetzung zugrunde.
-2 Erweist sich die vorläufige Steuerfestsetzung aufgrund der tatsächlichen Jahres-
+<sup>1</sup>
 
-produktion als unrichtig, so setzt die Zollverwaltung die Steuer im Folgejahr endgültig fest.
-3 Bei Mischungen von Bier nach Artikel 3 Buchstabe b BStG wird die massgebende
+Ein Herstellungsbetrieb gilt als rechtlich unabhängig, wenn:
 
-Biermenge nach den in der Rezeptur enthaltenen Anteilen im Zeitpunkt der Überführung des Biers in den steuerrechtlich freien Verkehr ermittelt.
-Art. 10
+- a. kein anderer Herstellungsbetrieb mehr als 49,9 Prozent der Anteile an ihm besitzt; oder
+- b. er ein rechtlich und organisatorisch selbstständiges Tochterunternehmen einer Holdinggesellschaft ist.
 
-Steuerermässigung für eingeführtes Bier
-(Art. 14 Abs. 8 BStG)
+<sup>2</sup> Ein Herstellungsbetrieb gilt als wirtschaftlich unabhängig, wenn er selbstständig handeln und alle für den Betrieb massgebenden Funktionen selbstständig ausüben kann.
 
-1 Bei der Einfuhr wird die Steuer nach Artikel 11 Absatz 1 BStG erhoben. Der
+<sup>3</sup> Voneinander abhängige Herstellungsbetriebe, deren Jahresproduktion zusammengenommen weniger als 55 000 Hektoliter beträgt, gelten für die Anwendung des ermässigten Steuersatzes als ein einziger Herstellungsbetrieb.
 
-ermässigte Steuersatz nach Artikel 14 Absatz 8 BStG wird im Rückerstattungsverfahren angewendet.
-2 Die Zollschuldnerin oder der Zollschuldner muss die Anwendung des ermässigten
+<sup>4</sup> Ändert bei Herstellungsbetrieben die rechtliche oder wirtschaftliche Unabhängigkeit oder Abhängigkeit im Laufe eines Kalenderjahrs, so wird die Änderung erst zu Beginn des folgenden Kalenderjahrs steuerlich wirksam.
 
-Steuersatzes bei der Oberzolldirektion schriftlich beantragen. Der Antrag bezieht
-sich auf die im vergangenen Kalenderjahr eingeführte Biermenge. Er ist innerhalb
-von 90 Tagen nach dem Ende des Kalenderjahrs einzureichen.
-3 Mit dem Antrag auf Steuerermässigung ist eine amtliche Bestätigung der ausländi-
+###### Art. 12 Lizenzbier (Art. 14 Abs. 4 und 5 BStG)
 
-schen Veranlagungsbehörde einzureichen, mit der die vom ausländischen unabhängigen Herstellungsbetrieb im vergangenen Kalenderjahr hergestellte Biermenge
-belegt wird. Die Bestätigung ist in einer Amtssprache oder auf Englisch einzureichen.
-4 Der Rückerstattungsbetrag wird aufgrund der Differenz zwischen dem ordentli-
+In Lizenz hergestelltes Bier liegt vor, wenn ein Herstellungsbetrieb Bier nach der Rezeptur eines anderen Herstellungsbetriebs (Lizenzgeber) herstellt und dieses unter der Marke des Lizenzgebers vertreibt. Das Lizenzbier kann auch vom Lizenzgeber selber vertrieben werden.
 
-chen und dem ermässigten Steuersatz berechnet.
-Art. 11
+# 3. Abschnitt: Erhebung und Rückerstattung der Steuer
 
-Rechtliche und wirtschaftliche Unabhängigkeit
-des Herstellungsbetriebs
-(Art. 14 Abs. 1 und 5 BStG)
+###### Art. 13 Steueranmeldung (Art. 17 BStG)
 
-1 Ein Herstellungsbetrieb gilt als rechtlich unabhängig, wenn:
+<sup>1</sup> Die Steueranmeldung muss der Zollverwaltung auf amtlichem Formular eingereicht werden.
 
-a.
+<sup>2</sup> Auf die Verwendung des amtlichen Formulars kann mit Bewilligung der Zollverwaltung verzichtet werden, wenn die Angaben inhaltlich dem amtlichen Vordruck entsprechen.
 
-kein anderer Herstellungsbetrieb mehr als 49,9 Prozent der Anteile an ihm
-besitzt; oder
+<sup>3</sup> Unter der gleichen Voraussetzung kann die Zollverwaltung die elektronische Steueranmeldung bewilligen.
 
-3
-
-641.411.1
-b.
-
-Steuern
-
-er ein rechtlich und organisatorisch selbstständiges Tochterunternehmen
-einer Holdinggesellschaft ist.
-
-2 Ein Herstellungsbetrieb gilt als wirtschaftlich unabhängig, wenn er selbstständig
-
-handeln und alle für den Betrieb massgebenden Funktionen selbstständig ausüben
-kann.
-3 Voneinander abhängige Herstellungsbetriebe, deren Jahresproduktion zusammen-
-
-genommen weniger als 55 000 Hektoliter beträgt, gelten für die Anwendung des
-ermässigten Steuersatzes als ein einziger Herstellungsbetrieb.
-4 Ändert bei Herstellungsbetrieben die rechtliche oder wirtschaftliche Unabhängig-
-
-keit oder Abhängigkeit im Laufe eines Kalenderjahrs, so wird die Änderung erst zu
-Beginn des folgenden Kalenderjahrs steuerlich wirksam.
-Art. 12
-
-Lizenzbier
-(Art. 14 Abs. 4 und 5 BStG)
-
-In Lizenz hergestelltes Bier liegt vor, wenn ein Herstellungsbetrieb Bier nach der
-Rezeptur eines anderen Herstellungsbetriebs (Lizenzgeber) herstellt und dieses unter
-der Marke des Lizenzgebers vertreibt. Das Lizenzbier kann auch vom Lizenzgeber
-selber vertrieben werden.
-
-3. Abschnitt: Erhebung und Rückerstattung der Steuer
-Art. 13
-
-Steueranmeldung
-(Art. 17 BStG)
-
-1 Die Steueranmeldung muss der Zollverwaltung auf amtlichem Formular einge-
-
-reicht werden.
-2 Auf die Verwendung des amtlichen Formulars kann mit Bewilligung der Zollver-
-
-waltung verzichtet werden, wenn die Angaben inhaltlich dem amtlichen Vordruck
-entsprechen.
-3 Unter
-
-der gleichen Voraussetzung kann die Zollverwaltung die elektronische
-Steueranmeldung bewilligen.
-Art. 14
-
-Verzicht auf die Erhebung der Steuer
-(Art. 18 BStG)
+###### Art. 14 Verzicht auf die Erhebung der Steuer (Art. 18 BStG)
 
 Die Zollverwaltung kann auf die Erhebung der Steuer verzichten, wenn der Erhebungsaufwand den Steuerbetrag offensichtlich übersteigt.
-Art. 15
 
-Rückerstattung der Steuer
-(Art. 20 BStG)
+###### Art. 15 Rückerstattung der Steuer (Art. 20 BStG)
 
-Für ausgeführtes oder zurückgenommenes Bier muss die Steuerrückerstattung in der
-Steueranmeldung geltend gemacht werden. Übersteigt der Erstattungsbetrag die
-Steuerschuld, so wird die Differenz zur späteren Verrechnung gutgeschrieben oder
-auf Antrag ausbezahlt.
-4
+Für ausgeführtes oder zurückgenommenes Bier muss die Steuerrückerstattung in der Steueranmeldung geltend gemacht werden. Übersteigt der Erstattungsbetrag die Steuerschuld, so wird die Differenz zur späteren Verrechnung gutgeschrieben oder auf Antrag ausbezahlt.
 
-Biersteuerverordnung
+###### Art. 16 Retourbier (Art. 20 BStG)
 
-Art. 16
+Nimmt eine Herstellerin oder ein Hersteller versteuertes Bier in den Herstellungsbetrieb zurück (Retourbier), so wird die Steuer nur zurückerstattet, wenn das Bier ausserhalb des Herstellungsbetriebs nicht be- oder verarbeitet worden ist.
 
-641.411.1
+###### Art. 17 Höhe der Sicherheitsleistung (Art. 27 BStG)
 
-Retourbier
-(Art. 20 BStG)
+Die Zollverwaltung legt die Höhe der Sicherheitsleistung fest; sie berücksichtigt dabei die Biermenge, die vom Herstellungsbetrieb voraussichtlich in den steuerrechtlich freien Verkehr übergeführt wird.
 
-Nimmt eine Herstellerin oder ein Hersteller versteuertes Bier in den Herstellungsbetrieb zurück (Retourbier), so wird die Steuer nur zurückerstattet, wenn das Bier
-ausserhalb des Herstellungsbetriebs nicht be- oder verarbeitet worden ist.
-Art. 17
+###### Art. 18 Pflichten der Herstellerin oder des Herstellers zur Erleichterung<br>der Steueraufsicht (Art. 28 BStG)
 
-Höhe der Sicherheitsleistung
-(Art. 27 BStG)
+<sup>1</sup> Die Herstellerin oder der Hersteller muss abgefülltes Bier so lagern, dass Kontrollen der Zollverwaltung uneingeschränkt möglich sind.
 
-Die Zollverwaltung legt die Höhe der Sicherheitsleistung fest; sie berücksichtigt
-dabei die Biermenge, die vom Herstellungsbetrieb voraussichtlich in den steuerrechtlich freien Verkehr übergeführt wird.
-Art. 18
+<sup>2</sup> Sie oder er muss Aufzeichnungen führen über die Bewegungen von Braurohstoffen und deren Verbrauch, die Bierherstellung, die Lagerung, das abgefüllte Bier und die Abgabe von unfertigem und fertigem Bier. Die Zollverwaltung kann die Form der Aufzeichnungen vorschreiben.
 
-Pflichten der Herstellerin oder des Herstellers zur Erleichterung
-der Steueraufsicht
-(Art. 28 BStG)
+<sup>3</sup> Die Herstellerin oder der Hersteller muss auf Ende des Brau- oder Kalenderjahrs die im Herstellungsbetrieb vorhandenen Bestände an Braurohstoffen sowie von unfertigem und fertigem Bier feststellen und der Zollverwaltung auf amtlichem Formular im Folgemonat melden.
 
-1 Die Herstellerin oder der Hersteller muss abgefülltes Bier so lagern, dass Kontrol-
+###### Art. 19 Probeentnahme durch die Zollverwaltung (Art. 28 Abs. 4 BStG)
 
-len der Zollverwaltung uneingeschränkt möglich sind.
-2 Sie oder er muss Aufzeichnungen führen über die Bewegungen von Braurohstoffen
+Die Zollverwaltung kann im Rahmen der Steueraufsicht von Getränken, die der Biersteuer unterliegen oder unterliegen können, sowie von Stoffen, die zur Herstellung solcher Waren bestimmt sind, unentgeltlich Proben zur Untersuchung entnehmen.
 
-und deren Verbrauch, die Bierherstellung, die Lagerung, das abgefüllte Bier und die
-Abgabe von unfertigem und fertigem Bier. Die Zollverwaltung kann die Form der
-Aufzeichnungen vorschreiben.
-3 Die Herstellerin oder der Hersteller muss auf Ende des Brau- oder Kalenderjahrs
-die im Herstellungsbetrieb vorhandenen Bestände an Braurohstoffen sowie von
-unfertigem und fertigem Bier feststellen und der Zollverwaltung auf amtlichem
-Formular im Folgemonat melden.
+# 4. Abschnitt: Statistiken, Gebühren und Verzugszins
 
-Art. 19
+###### Art. 20 Statistiken
 
-Probeentnahme durch die Zollverwaltung
-(Art. 28 Abs. 4 BStG)
+<sup>1</sup> Die Zollverwaltung kann die Angaben über die versteuerte Biermenge zu statistischen Zwecken verwenden. Sie berücksichtigt dabei die Anforderungen des Datenschutzes.
 
-Die Zollverwaltung kann im Rahmen der Steueraufsicht von Getränken, die der
-Biersteuer unterliegen oder unterliegen können, sowie von Stoffen, die zur Herstellung solcher Waren bestimmt sind, unentgeltlich Proben zur Untersuchung entnehmen.
+<sup>2</sup> Sie kann die Statistiken veröffentlichen.
 
-4. Abschnitt: Statistiken, Gebühren und Verzugszins
-Art. 20
+###### Art. 21 Gebühren
 
-Statistiken
+Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 2007[^4] über die Gebühren der Zollverwaltung.
 
-1 Die Zollverwaltung kann die Angaben über die versteuerte Biermenge zu statisti-
+###### Art. 22 Ausnahmen von der Verzugszinspflicht (Art. 25 Abs. 4 und Art. 31 BStG)
 
-schen Zwecken verwenden. Sie berücksichtigt dabei die Anforderungen des Datenschutzes.
-2 Sie kann die Statistiken veröffentlichen.
+<sup>1</sup> Das Eidgenössische Finanzdepartement regelt, bis zu welchem Betrag kein Verzugszins erhoben wird.
 
-5
+<sup>2</sup> Die Zollverwaltung kann auf Antrag auf die Erhebung des Verzugszinses verzichten, wenn die Zahlung die Herstellerin oder den Hersteller wirtschaftlich oder sozial erheblich belasten würde.
 
-641.411.1
-Art. 21
+# 5. Abschnitt: Schlussbestimmungen
 
-Steuern
-
-Gebühren
-
-Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 20072 über
-die Gebühren der Zollverwaltung.
-Art. 22
-
-Ausnahmen von der Verzugszinspflicht
-(Art. 25 Abs. 4 und Art. 31 BStG)
-
-1 Das Eidgenössische Finanzdepartement regelt, bis zu welchem Betrag kein Ver-
-
-zugszins erhoben wird.
-2 Die Zollverwaltung kann auf Antrag auf die Erhebung des Verzugszinses verzich-
-
-ten, wenn die Zahlung die Herstellerin oder den Hersteller wirtschaftlich oder sozial
-erheblich belasten würde.
-
-5. Abschnitt: Schlussbestimmungen
-Art. 23
-
-Aufhebung bisherigen Rechts
+###### Art. 23 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-1.
 
-Vollziehungsverordnung vom 27. November 19343 zum Bundesratsbeschluss vom 4. August 1934 über die eidgenössische Getränkesteuer;
+- 1. Vollziehungsverordnung vom 27. November 1934[^5] zum Bundesratsbeschluss vom 4. August 1934 über die eidgenössische Getränkesteuer;
+- 2. Verordnung vom 25. November 1998[^6] über den Ansatz der Biersteuer.
 
-2.
-
-Verordnung vom 25. November 19984 über den Ansatz der Biersteuer.
-
-Art. 24
-
-Inkrafttreten
+###### Art. 24 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-2
-3
-4
-
-6
-
-SR 631.035
-[BS 6 283; AS 1974 1955, 2007 1469 Anhang 4 Ziff. 27]
-[AS 1999 196, 2001 3381]
+[^1]: SR 641.411
+[^2]: SR 941.204
+[^3]: Fassung gemäss Art. 39 Ziff. 1 der Mengenangabeverordnung vom 5. Sept. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5275).
+[^4]: SR 631.035
+[^5]: [BS 6 283; AS 1974 1955, 2007 1469 Anhang 4 Ziff. 27]
+[^6]: [AS 1999 196, 2001 3381]
