@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.11"
 title: "Beschluss betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/22717/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5173"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 12. März 1973
 
 betreffend den Schutz der freiburgischen Tier- und
 Pflanzenwelt
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 10. Juni 1925 über Jagd und
 Vogelschutz, abgeändert am 23. März 1962;
@@ -47,15 +46,21 @@ Geschützte Tiere
 
 Die nachstehenden Tierarten sind geschützt:
 a) kraft der eidgenössischen Jagdgesetzgebung:
-– das Steinwild;
-– die Hirschkälber, die Reh- und die Gemskitzen, die WildschweinFrischlinge (solange sie saugen) und die sie begleitenden
+–
+–
+
+das Steinwild;
+die Hirschkälber, die Reh- und die Gemskitzen, die WildschweinFrischlinge (solange sie saugen) und die sie begleitenden
 Muttertiere (solange sie säugen);
-– die Murmeltierkätzchen;
+
+–
+
+die Murmeltierkätzchen;
 1
 
-Schutz der Tier- und Pflanzenwelt – B
-
 721.1.11
+
+Schutz der Tier- und Pflanzenwelt – B
 
 –
 –
@@ -63,46 +68,82 @@ Schutz der Tier- und Pflanzenwelt – B
 das Auerwild;
 der Bär, der Luchs, die Wildkatze, der Fischotter, der Biber und der
 Igel;
+
 – alle in der Schweiz wild lebenden Vögel, die nicht jagdbar sind,
 b) kraft der eidgenössischen Gesetzgebung über den Natur- und
 Heimatschutz:
-– alle Fledermäuse;
-– alle Kriechtiere (Schlangen, Eidechsen, Blindschleichen, die
+–
+–
+
+alle Fledermäuse;
+alle Kriechtiere (Schlangen, Eidechsen, Blindschleichen, die
 europäische Sumpfschildkröte);
-– alle Lurche (Frösche, Kröten, Salamander, Molche);
-– die Gruppe der roten Waldameisen,
+
+–
+
+alle Lurche (Frösche, Kröten, Salamander, Molche);
+
+–
+
+die Gruppe der roten Waldameisen,
+
 c) kraft der kantonalen Jagdgesetzgebung:
-– der Hirsch;
-– das Schneehuhn, das Steinhuhn, das Haselhuhn, die Henne des
+–
+–
+–
+–
+
+der Hirsch;
+das Schneehuhn, das Steinhuhn, das Haselhuhn, die Henne des
 Birkhahns, das Rackelhuhn, der Wachtelkönig;
-– die Weinbergschnecke (gemäss Staatsratsbeschluss vom 21. März
+die Weinbergschnecke (gemäss Staatsratsbeschluss vom 21. März
 1972);
-– gewisse Tierarten, die durch die alle zwei Jahre erlassene
+gewisse Tierarten, die durch die alle zwei Jahre erlassene
 Jagdverordnung entweder im ganzen Kanton oder in bestimmten
 Gegenden geschützt sind.
+
 Art. 2
-
 Vollständig geschützte Pflanzen
-
 Die Pflanzen folgender Arten dürfen weder ausgerissen noch gepflückt
 werden (einschliesslich Knospen, Blüten, Früchte oder Samen):
 * Alpenmannstreu
+
 Eryngium alpinum
+
 * Alpenmohn
+
 Papaver alpinum
+
 * Alpenseidelbast
+
 Daphne alpin
+
 Alpenveilchen, gewöhnliches
+
 Cyclamen purpurascens
+
 Alpenwaldrebe
+
 Clematis alpina
+
 Aurikel, Flühblümchen
+
 Primula auricula
-* Drachenkopf, BergDracocephalum ruyschiana
-* Edelraute, SilberArtemisia Murtellina
+
+* Drachenkopf, Berg-
+
+Dracocephalum ruyschiana
+
+* Edelraute, Silber-
+
+Artemisia Murtellina
+
 Edelweiss (1 Exemplar erlaubt)
+
 Leontopodium alpinum
+
 Herzblatthahnenfuss
+
 Ranunculus parnassifolius
 
 2
@@ -113,7 +154,14 @@ Schutz der Tier- und Pflanzenwelt – B
 
 * Hirschzunge
 Kreuzkraut, orangerotes
+
+Phyllitis scolopendium
+Senecio capitatus
+
 * Mannsschild (alle Arten)
+
+Androsace
+
 Narzisse, gelbe
 * Orchideen
 einschliesslich:
@@ -124,19 +172,7 @@ breitblättriges Knabenkraut
 geflecktes Knabenkraut
 männliches Knabenkraut
 Mücken-Nacktdrüse
-Pelzanemone
-* Rittersporn, hoher
-Rohrkolben (alle Arten)
-* Seerose
-Stiefmütterchen, langsporniges
-Stiefmütterchen, Mont-Cenis
-* Teichrose, grosse
-* Teichrose, kleine
-* Türkenbund
 
-Phyllitis scolopendium
-Senecio capitatus
-Androsace
 Narcissus pseudonarcissus
 Orchidaceae
 Cypripedium
@@ -145,14 +181,39 @@ Orchis latifolia
 Orchis maculata
 Orchis mascula
 Gymnadenia conopea
+
+Pelzanemone
+
 Pulsatilla vernalis
+
+* Rittersporn, hoher
+
 Delphinium elatum
+
+Rohrkolben (alle Arten)
+* Seerose
+
 Typha
 Nymphaea alba
+
+Stiefmütterchen, langsporniges
+
 Viola calcarata
+
+Stiefmütterchen, Mont-Cenis
+
 Viola cenisia
+
+* Teichrose, grosse
+
 Nuphar luteum
+
+* Teichrose, kleine
+
 Nuphar pumilum
+
+* Türkenbund
+
 Lilium martagon
 
 * Die mit einem Stern bezeichneten Pflanzen sind gemäss Bundesgesetz auf
@@ -176,57 +237,102 @@ ist auf 10 Exemplare beschränkt.
 Schutz der Tier- und Pflanzenwelt – B
 
 Alpenanemone
+
+Pulsatilla alpina
+
 Alpenaster
+
+Aster alpinus
+
 Alpensoldanelle
+
+Soldanella alpina
+
 Arnika
+
+Arnica montana
+
 Eisenhut (alle Arten)
+
+Aconitum
+
 Enzian (alle Arten)
+
+Gentiana
+
 Fettblatt (alle Arten)
+
+Pinguicula
+
 Fieberklee
+
+Menyanthes trifoliata
+
 Gemswurz, grossblumiger
+
+Doronicum grandiflorum
+
 Gemswurzkreuzkraut
+
+Senecio doronicum
+
 Graslilie, astlose
+
+Anthericum liliago
+
 Haselstrauch
+
+Corylus avellana
+
 Hauswurz (alle Arten)
+
+Sempervivum
+
 Märzenglöckchen
+
+Leucojum vernum
+
 Mehlprimel
+
+Primula farinosa
+
 Moorenzian
+
+Swertia perennis
+
 Narzissenwindröschen
+Anemone narcissiflora
 Orchideen (soweit nicht
+Orchidaceae
 vollständig geschützt. Vgl. Art. 2)
-Paradieslilie, TrichterSeidelbast
+Paradieslilie, Trichter-
+
+Paradisia liliastrum
+
+Seidelbast
+
+Daphne Mezereum
+
 Sonnentau (alle Arten)
+
+Drosera
+
 Steinbrech (alle Arten)
+
+Saxifraga
+
 Steinnelke
+
+Dianthus silvester
+
 Weiden (alle Arten)
 Alle polsterbildenden
 Alpenpflanzen
+
+Salix
+
 Art. 6
 
-Pulsatilla alpina
-Aster alpinus
-Soldanella alpina
-Arnica montana
-Aconitum
-Gentiana
-Pinguicula
-Menyanthes trifoliata
-Doronicum grandiflorum
-Senecio doronicum
-Anthericum liliago
-Corylus avellana
-Sempervivum
-Leucojum vernum
-Primula farinosa
-Swertia perennis
-Anemone narcissiflora
-Orchidaceae
-Paradisia liliastrum
-Daphne Mezereum
-Drosera
-Saxifraga
-Dianthus silvester
-Salix
 Silene, Draba und Petrocallis
 
 Weitere wild wachsende Pflanzen
@@ -246,11 +352,8 @@ Schutz der Tier- und Pflanzenwelt – B
 2 Diese Verfügung gilt nicht für das Pflücken von Pilzen und Beeren.
 
 Art. 7
-
 Schutz der natürlichen Lebensräume (Biotope)
-
 1 Um dem Aussterben einheimischer Tier- und Pflanzenarten vorzubeugen,
-
 müssen die natürlichen Lebensräume (Biotope) wie See- und Flussufer,
 Wasserlachen, Sümpfe, Moore, Teiche, Baumgruppen, Hecken sowie
 Einzelbäume, insbesondere Eichen, Linden, Ahorne und Buchen, welche
@@ -286,12 +389,8 @@ Ausnahmebewilligungen
 
 ...
 Art. 9
-
 Aufsicht
-
-1
-
-Das Forstpersonal und die Wildhüter-Fischereiaufseher sind dienstlich
+1 Das Forstpersonal und die Wildhüter-Fischereiaufseher sind dienstlich
 verpflichtet, dem Oberamtmann jede Zuwiderhandlung gegen die
 Vorschriften dieses Beschlusses anzuzeigen.
 2 Die Raumplanungs-, Umwelt- und Baudirektion kann dieses Recht an
@@ -300,29 +399,22 @@ Alpenklubs usw.) übertragen und ihnen einen entsprechenden Ausweis
 ausstellen.
 3 Die besonderen Vorschriften der Gesetzgebung über Jagd und Fischerei
 bleiben vorbehalten.
-
 5
+
+721.1.11
 
 Schutz der Tier- und Pflanzenwelt – B
 
 Art. 10
-
-721.1.11
-
 Strafbestimmungen
-
 1 Wer gegen ein Verbot nach den Artikeln 2–7 verstösst, wird mit Busse
-
-bestraft. Die Strafe wird vom Oberamtmann nach dem Justizgesetz
-ausgesprochen.
+bestraft. Zuwiderhandlungen werden nach dem Justizgesetz bestraft und
+beurteilt.
 2 Die Strafbestimmungen des Bundesgesetzes über den Natur- und
 Heimatschutz bleiben vorbehalten.
 Art. 11
-
 Inkrafttreten
-
 1 Der vorliegende Beschluss tritt sofort in Kraft und ersetzt die Beschlüsse
-
 vom 1. Juli 1938 und 9. April 1946 betreffend den Schutz der
 freiburgischen Pflanzenwelt.
 2
@@ -332,37 +424,62 @@ sowie als Anschlagsplakate samt dem Verzeichnis der durch das
 Bundesgesetz geschützten Pflanzen herauszugeben. Die Gemeinden haben
 diesen Beschluss an den wichtigsten öffentlichen Stellen (Schulhäuser,
 Wartsäle der Bahnhöfe, Postbüros, Hotels, Gasthöfe usw.) anzuschlagen.
-⎯⎯⎯⎯⎯⎯⎯
+
 
 Anhang
 Liste der auf dem ganzen Gebiete der Schweiz geschützten Pflanzen:
 Adonis
+
 Adonis vernalis
+
 Affodill
+
 Asphodelus albus
+
 Alpenakelei
+
 Aquilegia alpina
+
 Alpenmannstreu
+
 Eryngium alpinum
+
 Alpenmohn
+
 Papaver alpinum
+
 Alpenmohn, rhätischer
+
 Papaver aurantiacum
+
 Alpenseidelbast
+
 Daphne alpina
+
 Diptam
+
 Dictamnus albus
+
 Drachenkopf (beide Arten)
+
 Dracocephalum
+
 Drachenwurz
-Calla palustris
 Edelrauten (alle kleinen alpinen
-Artemisia
 Arten)
+
+Calla palustris
+
 Feuerlilie (beide Unterarten)
+
 Lilium bulbiferum
+
 Flühröschen
+
 Daphne Cneorum
+
+Artemisia
+
 6
 
 721.1.11
@@ -370,19 +487,61 @@ Daphne Cneorum
 Schutz der Tier- und Pflanzenwelt – B
 
 Gladiole (alle Arten)
+
+Gladiolus
+
 Gletscher-Nelke
+
+Dianthus glacialis
+
 Grenoblernelke
+
+Dianthus gratianopolitanus
+
 Grasnelke (alle Arten)
+
+Armeria
+
 Hauswurz, gelber
+
+Sempervivum Wulfeni
+
 Hauswurz, grossblütiger
+
+Sempervivum grandiflorum
+
 Himmelsherold
+
+Eritrichium nanum
+
 Hirschzunge
+
+Phyllitis Scolopendrium
+
 Hügelanemone
+
+Anemone silvestris
+
 Hundszahn
+
+Erythronium Dens canis
+
 Kranzrade
+
+Lychnis coronaria
+
 Küchenschelle
+
+Pulsatilla vulgaris
+
 Mannsschild (alle Arten)
+
+Androsace
+
 Meerträubchen
+
+Ephedra helvetica
+
 Monte Baldo Segge
 Orchideen
 einschliesslich:
@@ -393,47 +552,52 @@ geflecktes Knabenkraut
 männliches Knabenkraut
 Männertreu
 Mückennacktdrüse
-Pfingstrose
-Rittersporn, hoher
-Schachblume
-Schwertlilie, sibirische
-Seerose
-Sommerknotenblume
-Straussfarn
-Streifenfarn, borstiger
-Streifenfarn, Braunscher
 
-Gladiolus
-Dianthus glacialis
-Dianthus gratianopolitanus
-Armeria
-Sempervivum Wulfeni
-Sempervivum grandiflorum
-Eritrichium nanum
-Phyllitis Scolopendrium
-Anemone silvestris
-Erythronium Dens canis
-Lychnis coronaria
-Pulsatilla vulgaris
-Androsace
-Ephedra helvetica
 Carex baldensis
 Orchidaceae
+
+Pfingstrose
+
+Paeonia officinalis
+
+Rittersporn, hoher
+
+Delphinium elatum
+
+Schachblume
+
+Fritillaria Meleagris
+
+Schwertlilie, sibirische
+
+Iris sibirica
+
+Seerose
+
+Nymphea alba
+
+Sommerknotenblume
+
+Leucojum aestivum
+
+Straussfarn
+
+Matteucia Struthiopteris
+
+Streifenfarn, borstiger
+
+Polystichium setiferum
+
+Streifenfarn, Braunscher
+
+Polystichium Braunii
+
 Cypripedium
 Orchis latifolia
 Orchis maculata
 Orchis mascula
 Nigritella nigra
 Gymnadenia conopea
-Paeonia officinalis
-Delphinium elatum
-Fritillaria Meleagris
-Iris sibirica
-Nymphea alba
-Leucojum aestivum
-Matteucia Struthiopteris
-Polystichium setiferum
-Polystichium Braunii
 
 7
 
@@ -442,11 +606,15 @@ Polystichium Braunii
 Schutz der Tier- und Pflanzenwelt – B
 
 Teichrose (alle Arten)
-Türkenbund
-Tulpe (alle Arten)
 
 Nuphar
+
+Türkenbund
+
 Lilium Martagon
+
+Tulpe (alle Arten)
+
 Tulipa
 
 8
