@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "642.1"
 title: "Loi sur l'impôt de succession et de donation"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/49314/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49316/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9305"
 format: "pdf"
 ---
@@ -120,7 +120,7 @@ d'impôt3).
 
 Dans le cas de succession d'une personne déclarée absente par l’autorité
 jurassienne, est réputé dernier domicile de cette personne le siège de
-l’autorité tutélaire qui administre ses biens.
+l’autorité de protection de l'enfant et de l'adulte qui administre ses biens.9)
 
 2
 
@@ -138,11 +138,12 @@ Si elle décède, ses héritiers lui succèdent dans ses droits et ses obligatio
 
 II. Epoux,
 partenaires
-enregistrés et
-personnes sous
-autorité
-parentale ou
-sous tutelle
+enregistrés,
+mineurs et
+personnes au
+bénéfice d'une
+mesure de
+protection9)
 
 Art. 8 1 Chacun des époux ou des partenaires enregistrés est assujetti
 personnellement à l'impôt.
@@ -156,8 +157,10 @@ succession qu’il a acquitté.
 
 2
 
-La personne sous autorité parentale ou sous tutelle qui participe à une
-succession ou à une donation est assujettie personnellement à l'impôt.
+Les mineurs, sous autorité parentale ou sous tutelle, ainsi que les personnes
+au bénéfice d'une curatelle de portée générale ou d'un mandat pour cause
+d'inaptitude qui participent à une succession ou à une donation sont assujettis
+personnellement à l'impôt.9)
 
 2
 
@@ -190,8 +193,8 @@ a) En général
 
 Art. 11 1 Sont exonérées de l'impôt de succession et de donation les
 collectivités publiques et les personnes morales qui, lors de l'acquisition de
-biens, remplissent les conditions d'exonération prévues à l'article 69, alinéas 1
-et 2, de la loi d'impôt3).
+biens, remplissent les conditions d'exonération prévues à l'article 69, alinéa 1,
+de la loi d'impôt3).10)
 
 3
 
@@ -207,11 +210,9 @@ réciprocité par convention.
 3
 
 Les décisions au sens du présent article sont de la compétence du Service
-des contributions. La compétence du Gouvernement au sens de l'article 69,
-alinéa 2, de la loi d'impôt3) est réservée.
+des contributions.10)
 b) Sur décision
-du
-Gouvernement
+du Gouvernement
 
 Art. 12 1 Le Gouvernement peut, sur demande, accorder un privilège fiscal à
 tout repreneur d’une entreprise ou d’une partie de celle-ci, lorsque :
@@ -546,9 +547,9 @@ défunt ou le donateur au moment de la naissance de la créance fiscale (art. 4)
 reçoit le 20 % du produit de l’impôt de succession et de donation.
 2
 
-Si le défunt ou le donateur était sous tutelle, ou absent et pourvu d’un
-curateur, ladite part revient à la commune du siège de l’autorité tutélaire
-compétente.
+Si le défunt ou le donateur était au bénéfice d'une curatelle de portée
+générale ou d'une curatelle pour cause d'absence, ladite part revient à la
+commune du siège de l’autorité de protection de l'enfant et de l'adulte.9)
 3
 
 Dans le cas de l'article premier, lettre c, lorsque le domicile du défunt ou du
@@ -759,25 +760,31 @@ Le président : Charles Juillard
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-8)
 
 RSJU 101
 RS 210
+3)
 RSJU 641.11
+4)
 1er janvier 2007
+5)
 Introduit par le ch. I de la loi du 25 mars 2009, en vigueur depuis le 1er septembre 2009
+6)
 RSJU 175.1
+7)
 Nouvelle teneur selon le ch. VIII de la loi du 29 février 2012 portant adaptation du droit
 cantonal à la modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le
 1er juin 2012
+8)
 RSJU 211.1
+9)
+Nouvelle teneur selon le ch. XVIII de la loi du 23 mai 2012 portant modification des actes
+législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
+l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+10)
+Nouvelle teneur selon le ch. I de la loi du 12 décembre 2012, en vigueur depuis le
+1er janvier 2013
+2)
 
 13
 
