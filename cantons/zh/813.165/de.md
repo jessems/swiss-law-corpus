@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.165"
 title: "Taxordnung über Leistungen und Gebühren des Kantonsspitals Winterthur"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132330/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/132334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23576"
 format: "pdf"
 ---
@@ -35,13 +35,13 @@ ergänzend zur Anwendung.
 3 Für alle weiteren, nicht in dieser Taxordnung aufgeführten Gebühren für weitere Leistungen ist der Spitalrat auf Antrag der Spitaldirektion zuständig.
 § 2. 1 Patientinnen und Patienten im Sinne dieser Taxordnung sind Patientinnen
 Personen, die im KSW behandelt werden. Ihnen gleichgestellt sind Per- und Patienten
-sonen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung im
-KSW aufhalten oder im Rahmen eines Massnahmenvollzugs gemäss
-StGB8 behandelt werden.
+sonen, die sich aufgrund einer fürsorgerischen Unterbringung im KSW
+aufhalten oder im Rahmen eines Massnahmenvollzugs gemäss StGB8
+behandelt werden.14
 2 Als Behandlung gelten alle medizinischen, pflegerischen und
 betreuerischen Massnahmen zur Untersuchung und Therapie.
 
-1. 7. 12 - 77
+1. 4. 13 - 80
 
 1
 
@@ -129,7 +129,7 @@ a. Ambulant
 a. TARMED, für die darin definierten Leistungen,
 Basis
 
-1. 7. 12 - 77
+1. 4. 13 - 80
 
 3
 
@@ -210,7 +210,7 @@ c. sich während der Ferien der sie sonst betreuenden Personen im
 KSW aufhalten,
 d. Patientinnen oder Patienten begleiten.
 
-1. 7. 12 - 77
+1. 4. 13 - 80
 
 5
 
@@ -264,22 +264,26 @@ Aufnahmeformalitäten
 § 24. 1 Vorgängig oder bei der Aufnahme legt die Patientin oder
 der Patient folgende Unterlagen vor:
 a. einen Personalausweis oder einen gleichwertigen Ausweis,
-b. die unterzeichnete Eintrittserklärung mit der Angabe, in welcher
-Leistungskategorie die Behandlung erfolgen soll,
+b.13 eine Kranken- und/oder Unfallversichertenkarte,
+
 6
 
 Taxordnung KSW
 
 813.165
 
-c. das Zeugnis der einweisenden Ärztin oder des einweisenden Arztes, ausser in Notfällen,
-d. bei stationärer Behandlung eine vorbehaltlose Kostengutsprache
+c.
+
+die unterzeichnete Eintrittserklärung mit der Angabe, in welcher
+Leistungskategorie die Behandlung erfolgen soll,
+d. das Zeugnis der einweisenden Ärztin oder des einweisenden Arztes, ausser in Notfällen,
+e. bei stationärer Behandlung eine vorbehaltlose Kostengutsprache
 eines Versicherers, einer Amtsstelle oder eines anderen vom KSW
 anerkannten Garanten,
-e. soweit nach den Umständen möglich, eine schriftliche Bestätigung
+f.
+soweit nach den Umständen möglich, eine schriftliche Bestätigung
 der Patientin oder des Patienten, dass sie oder er über die von ihr
-oder ihm persönlich zu übernehmenden, voraussichtlichen Kosten
-der Behandlung in Kenntnis gesetzt wurde.
+oder ihm persönlich zu übernehmenden, voraussichtlichen Kosten der Behandlung in Kenntnis gesetzt wurde.
 2 Werden diese Unterlagen bei der Aufnahme nicht vorgelegt oder
 bei Notfällen nicht innert drei Arbeitstagen nachgereicht, kann das
 KSW eine unverzinsliche Sicherstellung im Umfang des mutmasslichen Rechnungsbetrages verlangen.
@@ -304,10 +308,10 @@ d. Taxgaranten und Auftraggeber für Leistungen, die in ihrem Auftrag erbracht w
 § 27. 1 Die Fälligkeit der Taxforderung und die Verzugszinse rich- Fälligkeit,
 Verrechnung
 ten sich nach § 29 a des Verwaltungsrechtspflegegesetzes2.
+
 und Verjährung
-2 Die Taxschuldnerin oder der Taxschuldner darf eine Forderung
-nicht mit der Taxforderung des KSW verrechnen.
-1. 7. 12 - 77
+
+1. 4. 13 - 80
 
 7
 
@@ -315,6 +319,8 @@ nicht mit der Taxforderung des KSW verrechnen.
 
 Taxordnung KSW
 
+2 Die Taxschuldnerin oder der Taxschuldner darf eine Forderung
+nicht mit der Taxforderung des KSW verrechnen.
 3 Die Taxforderung verjährt mit Ablauf von zehn Jahren ab dem
 Datum der Rechnungsstellung, jedenfalls aber mit dem Ablauf von
 zehn Jahren nach Abschluss der Behandlung.
@@ -358,6 +364,10 @@ LS 175.2.
 seit 1. Januar 2012.
 12 Aufgehoben durch B vom 1. Dezember 2011 (OS 67, 115; ABl 2012, 170). In
 Kraft seit 1. Januar 2012.
+13 Eingefügt durch B vom 1. Dezember 2012 (OS 68, 93; ABl 2013-01-11). In
+Kraft seit 1. Januar 2013.
+14 Fassung gemäss B vom 1. Dezember 2012 (OS 68, 93; ABl 2013-01-11). In Kraft
+seit 1. Januar 2013.
 2
 
 8
