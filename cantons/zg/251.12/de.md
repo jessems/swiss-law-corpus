@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "251.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/116003/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/116006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21205"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ zum Einführungsgesetz zum Bundesgesetz über die
 Harmonisierung der Einwohnerregister und anderer
 amtlicher Personenregister
 (Verordnung zum EG RHG)
-Vom 3. März 2009 (Stand 1. Januar 2009)
+Vom 3. März 2009 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf die §§ 9 Abs. 2 und 12 des Einführungsgesetzes zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher
@@ -134,42 +134,46 @@ zuständigen Zivilstandsämtern die Heimatscheine zu bestellen:
 a) bei Änderungen des Zivilstands;
 b) bei Änderungen des Bürgerrechts;
 c) bei Namensänderungen;
-d) beim Eintreten der Mündigkeit;
-e) bei unmündigen Kindern von geschiedenen Eltern;
-f)
-bei unmündigen Kindern im Falle der Wiederverheiratung des verwitweten oder geschiedenen Elternteils;
-g) bei unmündigen Kindern ab dem Zeitpunkt, ab welchem sie nicht
+d) * beim Eintreten der Volljährigkeit;
+e) * bei minderjährigen Kindern von geschiedenen Eltern;
+f) * bei minderjährigen Kindern im Falle der Wiederverheiratung des verwitweten oder geschiedenen Elternteils;
+g) * bei minderjährigen Kindern ab dem Zeitpunkt, ab welchem sie nicht
 mehr in der Familiengemeinschaft leben;
 h) bei der verweigerten Hinterlegung des Heimatscheins im Falle einer
 Anmeldung.
 2
 Die Einwohnerkontrollen sind berechtigt, die von den zuständigen Zivilstandsämtern für das Ausstellen der Heimatscheine erhobenen Gebühren bei
 den betroffenen Personen oder deren gesetzlichen Vertreterinnen oder Vertretern in Rechnung zu stellen. Diese Gebühren richten sich nach dem
-Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen 1).
+Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen1).
 § 10
-Unmündige und bevormundete Personen
+
+Minderjährige und unter umfassender Beistandschaft stehende
+Personen *
 1
-Die Meldepflicht für unmündige und bevormundete Personen ist vom gesetzlichen Vertreter oder der gesetzlichen Vertreterin wahrzunehmen. Unmündige sind bei der Einwohnerkontrolle am Wohnsitz ihrer gesetzlichen
-Vertretung, Bevormundete am Sitz der zuständigen Vormundschaftsbehörde anzumelden.
+Die Meldepflicht für minderjährige und unter umfassender Beistandschaft
+stehende Personen ist von der gesetzlichen Vertreterin oder vom gesetzlichen Vertreter wahrzunehmen. Minderjährige sind bei der Einwohnerkontrolle am Wohnsitz ihrer gesetzlichen Vertretung, unter umfassender Beistandschaft stehende Personen am Sitz der Kindes- und Erwachsenenschutzbehörde (KESB) gemäss § 30a des Gesetzes betreffend die Einführung des
+Schweizerischen Zivilgesetzbuches für den Kanton Zug (EG ZGB)2) anzumelden. *
 § 11
 Auslandaufenthalt zu Sonderzwecken
 1
 Bei einem Auslandaufenthalt bleibt die Meldung bestehen, wenn der Aufenthalt zu Sonderzwecken erfolgt und zur Niederlassung eine tatsächliche
 Beziehung besteht, die eine jederzeitige Rückkehr gewährleistet.
+
+1)
+2)
+
+4
+
+Verwaltungsgebührentarif; BGS 641.1
+BGS 211.1
+
+251.12
 § 12
 Unbekannter Aufenthalt
 1
 Personen, deren Aufenthalt seit mehr als drei Monaten unbekannt ist, sind
 von Amtes wegen abzumelden. Ihr Heimatschein ist während mindestens
 einem Jahr nach der Abmeldung aufzubewahren.
-
-1)
-
-4
-
-Verwaltungsgebührentarif; BGS 641.1
-
-251.12
 § 13
 Fahrende
 1
@@ -190,3 +194,93 @@ Inkrafttreten
 Die Verordnung tritt rückwirkend am 1. Januar 2009 in Kraft.
 
 5
+
+251.12
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+
+6
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 9 Abs. 1, d)
+§ 9 Abs. 1, e)
+§ 9 Abs. 1, f)
+§ 9 Abs. 1, g)
+§ 10
+§ 10 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+
+GS Fundstelle
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+
+251.12
+
+Änderungstabelle - Nach Artikel
+Element
+§ 9 Abs. 1, d)
+§ 9 Abs. 1, e)
+§ 9 Abs. 1, f)
+§ 9 Abs. 1, g)
+§ 10
+§ 10 Abs. 1
+
+Beschluss
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+27.11.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+
+GS Fundstelle
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+GS 31, 687
+
+7
