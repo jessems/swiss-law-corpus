@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "270.11.6"
 title: "TARIF des dépens en matière civile"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/138e7861-f991-4c0c-9894-97ae2d6e7f77/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a14bb429-b30a-4355-be9d-b535990ff95a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24250"
 format: "portal-html"
 ---
@@ -270,11 +270,11 @@ arrête
 
 ###### Art. 21 Exécution du mandat par un avocat stagiaire ou un employé agréé[^8]
 
-<sup>1</sup> Le présent tarif est également applicable lorsque tout ou partie de l'exécution du mandat a été confiée à un avocat stagiaire ou un employé agréé d'agent d'affaires breveté. Dans ce cas, les dépens sont réduits d'un quart.
+<sup>1</sup> Le présent tarif est également applicable lorsque tout ou partie de l'exécution du mandat a été confiée à un avocat stagiaire ou un stagiaire d'un agent d'affaires breveté. Dans ce cas, les dépens sont réduits d'un quart.
 
 ###### Art. 22 Défense de sa propre cause[^9]
 
-<sup>1</sup> L'avocat ou l'agent d'affaires breveté qui défend sa propre cause, ou qui la fait défendre par son avocat stagiaire ou son employé agréé, ne peut prétendre à un défraiement. Sont réservés le remboursement des débours nécessaires et l'indemnité équitable prévus à l'article 95 alinéa 3 lettres a et c CPC.
+<sup>1</sup> L'avocat ou l'agent d'affaires breveté qui défend sa propre cause ou qui la fait défendre par son stagiaire ne peut prétendre à un défraiement. Sont réservés le remboursement des débours nécessaires et l'indemnité équitable prévus à l'article 95 alinéa 3 lettres a et c CPC[^6] .
 
 ###### Art. 23 Représentation autre que par un avocat ou un agent d'affaires breveté
 
