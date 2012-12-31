@@ -1,726 +1,521 @@
 ---
 jurisdiction: "BL"
 number: "162"
-title: "Gesetz über den Schutz von Personendaten"
+title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/11672/de"
+version: "2013-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/162/versions/932/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3003"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 162
 
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+Gesetz<br>über die Information und den Datenschutz
 
-Gesetz
-über den Schutz von Personendaten
-(Datenschutzgesetz)
+(Informations- und Datenschutzgesetz, IDG)
 
-Erlasstitel
+Vom 10.02.2011 (Stand 01.01.2013)
 
-Gesetz über den Schutz von Personendaten (Datenschutzgesetz)
+Der Landrat des Kantons Basel-Landschaft,
 
-Vom 7. März 1991 1
+gestützt auf § 63 Absatz 1 sowie § 6 Absatz 2 Buchstabe g und § 56 Absätze 2 und 3 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
-SGS-Nr.
+beschliesst:[^2]
 
-162
+# 1 Allgemeine Bestimmungen
 
-GS 30.625
+###### § 1 Gegenstand und Zweck
 
-GS-Nr.
+<sup>1</sup> Dieses Gesetz regelt den Umgang der öffentlichen Organe mit Informationen.
 
-30.625
+<sup>2</sup> Es bezweckt,
 
-Erlassdatum 7. März 1991 (Landratsprotokoll nicht elektronisch)
-In Kraft seit
+- a. das Handeln der öffentlichen Organe transparent zu gestalten und damit die freie Meinungsbildung und die Wahrnehmung der demokratischen Rechte zu fördern, soweit nicht überwiegende öffentliche oder private Interessen entgegen stehen, und
+- b. die Grundrechte von Personen zu schützen, über welche die öffentlichen Organe Personendaten bearbeiten.
 
-1. Januar 1992
+<sup>3</sup> Regierungsrat und Landrat sorgen dafür, dass interkantonale Institutionen mit basellandschaftlicher Beteiligung einen gleichwertigen Datenschutz gewährleisten.
 
-Der Landrat des Kantons Basel-Landschaft, gestützt auf die §§ 6 Absatz 2
-Buchstabe g und 63 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 1984 2 , beschliesst:
-A.
+###### § 2 Geltungsbereich
 
-Allgem eine Bestimmungen
+<sup>1</sup> Dieses Gesetz gilt für alle öffentlichen Organe gemäss § 3 Absatz 1.
 
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
+<sup>2</sup> Es findet keine Anwendung:
 
-GS-Nr.
+- a. soweit ein öffentliches Organ am wirtschaftlichen Wettbewerb teilnimmt und dabei privatrechtlich handelt;
+- b. in hängigen Verfahren der Zivilrechts- und Strafrechtspflege;
+- c. in hängigen Verfahren der Verfassungs- und Verwaltungsgerichtsbarkeit.
 
-In Kraft seit
+<sup>3</sup> Abweichende und ergänzende Bestimmungen in anderen Gesetzen bleiben vorbehalten, sofern sie den Schutz der Grundrechte von Personen, über welche die öffentlichen Organe Personendaten bearbeiten, im Sinne dieses Gesetzes sicherstellen.
 
-Bemerkungen
+###### § 3 Begriffe
 
-19.06.2008
+<sup>1</sup> Öffentliche Organe im Sinne dieses Gesetzes sind:
 
-36.752
+- a. die Organisationseinheiten des Kantons und der Gemeinden, die eine öffentliche Aufgabe erfüllen;
+- b. die Organisationseinheiten der juristischen Personen des kantonalen und kommunalen öffentlichen Rechts, die eine öffentliche Aufgabe erfüllen;
+- c. Private, soweit ihnen von Kanton oder Gemeinden die Erfüllung öffentlicher Aufgaben übertragen ist.
 
-01.01.2009
+<sup>2</sup> Informationen im Sinne dieses Gesetzes sind alle Aufzeichnungen, welche die Erfüllung einer öffentlichen Aufgabe betreffen, unabhängig von ihrer Darstellungsform und ihrem Informationsträger.
 
-LRV 2008-059
+<sup>3</sup> Personendaten sind Informationen, die sich auf eine bestimmte oder bestimmbare natürliche oder juristische Person beziehen.
 
-§1
-Zweck
-Dieses Gesetz dient dem Schutz der Grundrechte von Personen, über welche
-Behörden Daten bearbeiten.
+<sup>4</sup> Besondere Personendaten sind:
 
-12.12.2007
+- a. Personendaten, bei deren Bearbeitung eine besondere Gefahr der Grundrechtsverletzung besteht, insbesondere Angaben über:
+  -  die religiösen, weltanschaulichen, politischen oder gewerkschaftlichen Ansichten oder Tätigkeiten,
+  -  die Gesundheit, das Erbgut, die Intimsphäre oder die Rassenzugehörigkeit,
+  -  Massnahmen der sozialen Hilfe,
+  -  administrative oder strafrechtliche Verfolgungen und Sanktionen.
+- b. Zusammenstellungen von Informationen, die eine Beurteilung wesentlicher Aspekte der Persönlichkeit einer natürlichen Person erlauben (Persönlichkeitsprofil).
 
-36.709
+<sup>5</sup> Bearbeiten ist jeder Umgang mit Informationen wie das Beschaffen, Aufbewahren, Verwenden, Verändern, Bekanntgeben oder Vernichten, unabhängig von den angewandten Mitteln und Verfahren.
 
-01.07.2008
+<sup>6</sup> Bekanntgeben ist jedes Zugänglichmachen von Informationen wie das Einsichtgewähren, Weitergeben oder Veröffentlichen.
 
-11.05.2006
+# 2 Allgemeine Grundsätze für den Umgang mit Informationen
 
-35.948
+###### § 4 Transparenzprinzip
 
-01.10.2006
+<sup>1</sup> Das öffentliche Organ gestaltet den Umgang mit Informationen so, dass es rasch, umfassend und sachlich informieren kann.
 
-LRV 2005-193
+###### § 5 Informationsverwaltung
 
-1
+<sup>1</sup> Das öffentliche Organ verwaltet seine Informationen nach den Vorschriften über die Aktenführung gemäss dem Archivierungsgesetz.
 
-§2
-Geltungsbereich
-Dieses Gesetz gilt für jedes Bearbeiten von Personendaten durch Behörden.
-2
-Dieses Gesetz findet keine Anwendung:
-a. wenn eine Behörde am wirtschaftlichen W ettbewerb teilnimmt und dabei
-nicht hoheitlich handelt;
-b. wenn eine Person Personendaten bearbeitet, um ausschliesslich für sich
-selbst über ein persönliches Arbeitsmittel zu verfügen;
-c. wenn Personendaten im Sinne von § 15 archiviert sind und ihre Bearbeitung
-aufgrund ihres Alters keine schutzwürdigen Interessen von Personen mehr
-verletzen kann;
-d. in hängigen Verfahren der Zivil- und Strafrechtspflege;
-e. in hängigen Verfahren der Verfassungs- und Verwaltungsgerichtsbarkeit.
+###### § 6 Verantwortung
 
-3
+<sup>1</sup> Die Verantwortung für den Umgang mit Informationen trägt dasjenige öffentliche Organ, das die Informationen zur Erfüllung seiner gesetzlichen Aufgaben bearbeitet.
 
-Abweichende und ergänzende Bestimmungen in anderen Gesetzen bleiben
-vorbehalten, sofern sie den Schutz vor widerrechtlicher Bearbeitung von Personendaten im Sinne dieses Gesetzes sicherstellen.
-§3
-Behörden
-Behörden im Sinne dieses Gesetzes sind:
-1
-2
+<sup>2</sup> Bearbeiten mehrere öffentliche Organe einen gemeinsamen Informationsbestand, regeln sie die Verantwortung untereinander.
 
-In der Volksabstimmung vom 2. Juni 1991 angenommen.
-GS 29.276, SGS 100
-
-82 - 1.1.2009
-
-2
-
-162
-
-3
-
-a.
-
-die kantonalen Behörden gemäss Kantonsverfassung und Verwaltungsverfahrensgesetz vom 13. Juni 19881 sowie die Organe der Körperschaften und
-Anstalten des kantonalen öffentlichen Rechts;
-die Behörden und die Organe der Einwohner- und Bürgergemeinden gemäss
-Gemeindegesetz vom 28. Mai 1970 2 sowie die Organe der Körperschaften
-und Anstalten des kommunalen öffentlichen Rechts;
-Private, soweit sie mit der Erfüllung öffentlicher Aufgaben betraut sind.
-
-5
-
-b.
-
-c.
-
-3
-
-§4
-Verantwortung
-1
-Für den Datenschutz ist diejenige Behörde verantwortlich, die in Erfüllung ihrer
-gesetzlichen Aufgaben Personendaten bearbeitet oder bearbeiten lässt.
-2
-Bearbeiten mehrere Behörden Personendaten aus einer Datensammlung, so
-bezeichnet die kantonale Aufsichtsstelle diejenige Behörde, die für den Datenschutz insgesamt sorgt. Jede Behörde bleibt für ihren Bereich verantwortlich.
-§5
-Begriffe
-1
-Personendaten sind Angaben, die sich auf eine bestimmte oder bestimmbare
-Person beziehen.
-1bis 4
-Besondere Personendaten sind Personendaten, bei deren Bearbeitung eine
-besondere Gefahr der Grundrechtsverletzung besteht, insbesondere Angaben
-über
-a. die religiösen, weltanschaulichen, politischen oder gewerkschaftlichen Ansichten oder Tätigkeiten,
-b. die Gesundheit, das Erbgut, die Intimsphäre oder die Rassenzugehörigkeit,
-c. Massnahmen der sozialen Hilfe,
-d. administrative oder strafrechtliche Verfolgungen und Sanktionen.
-1ter
-
-Ein Persönlichkeitsprofil ist eine Zusammenstellung von Daten, die eine
-Beurteilung wesentlicher Aspekte der Persönlichkeit einer natürlichen Person
-erlaubt.5
-2
-Betroffene Person ist eine natürliche oder juristische Person, über die Daten
-bearbeitet werden.
-3
-Bearbeiten von Personendaten ist jeder Umgang mit Personendaten wie das
-Erheben, Aufbewahren, Verwenden, Verändern, Bekanntgeben oder Vernichten,
-unabhängig von den angewandten Mitteln und Verfahren.
-4
-Bekanntgeben von Personendaten ist das Zugänglichmachen von Daten wie
-das Einsichtgewähren, W eitergeben oder Veröffentlichen.
-
-1
-2
-3
-4
-5
-
-GS 29.677, SGS 175
-GS 24.293, SGS 180
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-Ergänzung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-Ergänzung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-
-162
-
-Datensammlung ist jeder Bestand von Daten, der so aufgebaut ist, dass die
-Daten nach den betroffenen Personen erschliessbar sind.
-
-B.
-
-Bearbeiten von Personendaten
-
-§ 61
-Grundsätze für das Bearbeiten
-1
-Eine Behörde darf Personendaten bearbeiten, wenn:
-a. dafür eine gesetzliche Grundlage besteht oder
-b. dies zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist.
-2
-
-Besondere Personendaten und Persönlichkeitsprofile dürfen bearbeitet werden,
-wenn sich die Zulässigkeit aus einer gesetzlichen Grundlage ausdrücklich ergibt
-oder wenn es zur Erfüllung einer gesetzlich ausdrücklich umschriebenen Aufgabe
-erforderlich ist.
-3
-Die Bearbeitung von Personendaten hat nach Treu und Glauben zu erfolgen
-und muss verhältnismässig sein.
-4
-Personendaten dürfen nur zu dem Zweck bearbeitet werden, zu dem sie erhoben worden sind, soweit nicht eine gesetzliche Grundlage ausdrücklich eine
-weitere Verwendung vorsieht oder die betroffene Person im Einzelfall einwilligt.
-5
-Personendaten müssen richtig und, soweit es der Verwendungszweck erfordert,
-vollständig sein.
-§ 72
-Erhebung
-Die betroffene Person muss erkennen können, welche Personendaten über sie
-beschafft und zu welchem Zweck sie bearbeitet werden, soweit dadurch nicht die
-Erfüllung der gesetzlichen Aufgabe gefährdet wird.
-2
-W erden Personendaten systematisch, namentlich mit Fragebogen oder Onlineerfassungen, erhoben, so müssen Rechtsgrundlage und Zweck der Bearbeitung
-angegeben sein.
-
-1
-
-§8
-Bekanntgabe an Behörden und ausserkantonale Amtsstellen
-1
-Personendaten werden unter Vorbehalt besonderer Geheimhaltungsbestimmungen und von Absatz 2 anderen Behörden und ausserkantonalen Amtsstellen
-bekanntgegeben, wenn:
-a. hiezu eine gesetzliche Verpflichtung oder Ermächtigung besteht oder
-b. die Personendaten zur Erfüllung einer gesetzlichen Aufgabe benötigt werden
-und es sich nicht um Personendaten aus der Intimsphäre handelt oder
-
-1
-2
-
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-
-82 - 1.1.2009
-
-4
-
-162
-
-c.
-
-es im Interesse der betroffenen Person liegt und diese ausdrücklich zugestimmt hat oder, falls sie dazu nicht in der Lage ist, ihre Zustimmung vorausgesetzt werden darf.
-
-2
-
-Die verantwortliche Behörde hat Personendaten ihren vorgesetzten Behörden
-bekanntzugeben, wenn diese die Personendaten im Rahmen ihrer Aufsichtstätigkeit benötigen.
-§9
-Bekanntgabe an Private
-Personendaten werden unter Vorbehalt besonderer Geheimhaltungsbestimmungen und der §§ 10–12 Privaten bekanntgegeben, wenn:
-a. hiezu eine gesetzliche Verpflichtung oder Ermächtigung besteht oder
-b. es zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist und es sich nicht
-um Personendaten aus der Intimsphäre handelt oder
-c. es im Interesse der betroffenen Person liegt und diese ausdrücklich zugestimmt hat oder, falls sie dazu nicht in der Lage ist, ihre Zustimmung vorausgesetzt werden darf.
-
-5
-
-162
-
-a. die Behörde zur Bekanntgabe gesetzlich verpflichtet ist oder
-b. die Bekanntgabe zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist
-oder
-c. die um Auskunft ersuchende Person glaubhaft macht, dass die Personendaten zur Durchsetzung ihrer Rechtsansprüche erforderlich sind.
-§ 12
-Bearbeiten für nichtpersonenbezogene Zwecke
-W erden Personendaten ausschliesslich für nichtpersonenbezogene Zwecke
-bearbeitet, insbesondere für Statistik, Planung, W issenschaft und Forschung,
-müssen die Voraussetzungen der Bekanntgabe (§§ 8 und 9) nicht erfüllt sein.
-2
-Eine Behörde darf Personendaten für nichtpersonenbezogene Zwecke bearbeiten, wenn sie:
-a. die Personendaten, sobald es der Bearbeitungszweck erlaubt, ohne direkte
-Personenkennzeichnung verwendet und
-b. die Ergebnisse so bekannt gibt, dass die betroffenen Personen nicht mehr
-bestimmbar sind.
-
-1
-
-3
-
-§ 10
-
-1
-
-§ 112
-Gemeinsame Bestimmungen für die Bekanntgabe, Sperrrecht
-1
-Die Bekanntgabe von Personendaten (§§ 8-10) kann aus wichtigen öffentlichen
-oder aus schutzwürdigen Interessen der betroffenen Personen verweigert,
-eingeschränkt oder mit Auflagen verbunden werden.
-2
-Behörden dürfen Personendaten anderen Behörden oder Privaten, die nicht der
-Rechtshoheit eines Staates unterstehen, welcher dem Europaratsübereinkommen zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten beigetreten ist, nur bekannt geben, wenn:
-a. die Gesetzgebung des Empfängerstaates einen angemessenen Schutz
-gewährleistet;
-b. durch vertragliche Vereinbarungen ein angemessener Schutz garantiert wird;
-c. dies im Einzelfall entweder für die W ahrung eines überwiegenden öffentlichen
-Interesses oder für die Feststellung, Ausübung oder Durchsetzung von
-Rechtsansprüchen vor Gericht unerlässlich ist, oder
-d. es im Einzelfall im Interesse der betroffenen Person liegt und diese ausdrücklich zugestimmt hat oder, falls sie dazu nicht in der Lage ist, ihre Zustimmung vorausgesetzt werden darf.
-
-Anderen Behörden werden Personendaten, die sie für nichtpersonenbezogene
-Zwecke zu bearbeiten haben, bekanntgegeben, wenn keine besonderen Geheimhaltungsbestimmungen entgegenstehen und sichergestellt ist, dass diese
-Behörden die Anforderungen von Absatz 2 erfüllen.
-4
-Personendaten dürfen Privaten für Zwecke der W issenschaft und Forschung
-sowie ausserkantonalen Amtsstellen bekanntgegeben werden, wenn zusätzlich
-zu den Voraussetzungen der Absätze 2 und 3
-a. die Zustimmung der Aufsichtsstelle vorliegt;
-b. gewährleistet ist, dass die Personendaten nicht an Dritte weitergegeben
-werden;
-c. für die Datensicherung gesorgt ist.
-§ 13
-Bearbeiten im Auftrag
-Beauftragt eine Behörde jemanden, der diesem Gesetz nicht untersteht, Personendaten zu bearbeiten, so ist der Datenschutz entsprechend diesem Gesetz
-durch Auflagen, Vereinbarung, Festsetzung einer Konventionalstrafe oder auf
-andere W eise sicherzustellen.
-
-3
-Die betroffene Person kann bei der verantwortlichen Behörde die Bekanntgabe
-ihrer Daten schriftlich sperren lassen.
-4
-Die Bekanntgabe ist trotz Sperrung zulässig, wenn:
-
-§ 14
-Informationssicherheit1
-1
-W er Personendaten bearbeitet, sorgt durch angemessene organisatorische und
-technische Massnahmen für ihre Sicherung vor Verlust, Entwendung, unbefugter
-Bearbeitung und Kenntnisnahme.2
-2
-Der Regierungsrat erlässt die näheren Bestimmungen.
-
-1
-2
-
-1
-2
-
-Aufgehoben am 19. Juni 2008 (GS 36.752), mit Wirkung ab 1. Januar 2009.
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-
-82 - 1.1.2009
-
-6
-
-162
-
-7
-
-§ 151
-Archivierung oder Vernichtung
-1
-W erden Personendaten zur Erfüllung der gesetzlichen Aufgaben voraussichtlich
-nicht mehr regelmässig benötigt, hat die verantwortliche Behörde sie dem zuständigen öffentlichen Archiv zur Archivierung anzubieten.
-2
-Nicht archivwürdige Personendaten sind von der verantwortlichen Behörde zu
-vernichten.
-
-D.
-
-§ 15a 2
-Vorabkontrolle
-1
-W enn eine Bearbeitung von Personendaten aufgrund der Art der Bearbeitung
-oder der zu bearbeitenden Daten geeignet ist, besondere Risiken für die Rechte
-und die Freiheit der betroffenen Personen mit sich zu bringen, muss diese
-Bearbeitung vorab der Aufsichtsstelle zur Kontrolle vorgelegt werden.
-2
-Die Aufsichtsstelle gibt ihre Beurteilung in Form einer Empfehlung gemäss § 25
-Absatz 3 ab.
-
-C.
-
-Verzeichnisse der Datensammlungen 3
-
-§ 16 4
-Führung der Verzeichnisse, Inhalt
-1
-Die Behörden veröffentlichen ein vollständiges Verzeichnis über ihre Datensammlungen, das der Öffentlichkeit leicht zugänglich ist, insbesondere durch
-öffentliche Datennetze.
-2
-Das Verzeichnis enthält für die Datensammlungen Angaben über:
-a. die Rechtsgrundlage;
-b. die verantwortlichen Behörden;
-c. die zugriffsberechtigten Behörden;
-d. die Art der Daten;
-e. den Zweck und die Art der Bearbeitung;
-f. die Herkunft der Daten;
-g. die Behörden, welche regelmässig die Personendaten empfangen.
-3
-
-Nicht in die Verzeichnisse aufgenommen werden Datensammlungen, die
-a. nicht regelmässig und nicht auf Dauer geführt werden,
-b. rechtmässig veröffentlicht sind,
-c. nur Kopien oder Bearbeitungsmittel sind,
-d. ausschliesslich verwaltungsinternen Zwecken dienen und die keine Wirkungen nach aussen entfalten.
-
-1
-2
-3
-4
-
-Fassung vom 11. Mai 2006 (GS 35.948), in Kraft seit 1. Oktober 2006.
-Ergänzung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-
-162
-Rechte der betroffenen Personen
-
-§ 171
-Einsicht in die Verzeichnisse der Datensammlungen
-Jede Person kann in die Verzeichnisse der Datensammlungen Einsicht nehmen
-und Angaben daraus erhalten.
-§ 18
-Recht auf Auskunft und Einsicht
-Jede Person erhält auf Verlangen Auskunft, welche Daten über sie in einer bestimmten Datensammlung bearbeitet werden. Die Auskunft wird von der Behörde
-erteilt, die die Personendaten bearbeitet. Die um Auskunft ersuchende Person
-hat sich über ihre Identität auszuweisen.
-2
-Die Auskunft wird in allgemeinverständlicher Form und auf Verlangen schriftlich
-erteilt.
-3
-Jede Person erhält auf Verlangen Einsicht in ihre Daten.
-1
-
-§ 19
-Einschränkungen des Rechts auf Auskunft und Einsicht
-Auskunft und Einsicht dürfen nur eingeschränkt oder verweigert werden, wenn es
-a. wegen überwiegender öffentlicher Interessen oder überwiegender Interessen
-einer Drittperson erforderlich ist oder
-b. wegen der Interessen der um Auskunft ersuchenden Person erforderlich ist,
-und sofern es sich um Personendaten in Krankengeschichten und Handakten des medizinischen und sozialen Bereichs sowie des Straf- und Massnahmevollzugs handelt.
-§ 20
-Berichtigung
-1
-Jede Person kann bezüglich ihrer eigenen Daten von der bearbeitenden Behörde verlangen, dass unrichtige Personendaten berichtigt oder ergänzt werden.
-2
-Bestreitet die Behörde die Unrichtigkeit, so hat sie die Richtigkeit der Personendaten zu beweisen.
-3
-Kann der Natur der Daten nach weder die Richtigkeit noch die Unrichtigkeit von
-Personendaten bewiesen werden, insbesondere von solchen, die eine Wertung
-menschlichen Verhaltens enthalten, kann die betroffene Person die Aufnahme
-einer Gegendarstellung verlangen.2
-§ 21
-Unterlassungs-, Beseitigungs- und Feststellungsanspruch
-Jede Person kann bezüglich ihrer eigenen Daten von der bearbeitenden Behörde
-verlangen, dass
-a. ein widerrechtliches Bearbeiten von Personendaten unterlassen wird,
-b. die Folgen eines widerrechtlichen Bearbeitens beseitigt werden,
-1
-2
-
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-
-82 - 1.1.2009
-
-8
-c.
-
-E.
-
-162
-die W iderrechtlichkeit einer Bearbeitung schriftlich festgestellt wird.
-
-Aufsicht
-
-§ 22 1
-Kantonale Datenschutz-Aufsichtsstelle
-1
-Der Kanton führt eine unabhängige Datenschutz-Aufsichtsstelle (Aufsichtsstelle).
-2
-Die Aufsichtsstelle erfüllt ihre Aufgaben weisungsunabhängig.
-3
-Sie ist der Justiz, Polizei- und Militärdirektion administrativ zugeordnet.
-4
-Die Aufsichtsstelle erstellt ihren eigenen Voranschlag. Der Regierungsrat leitet
-ihn unverändert an den Landrat weiter.
-5
-Die Mitglieder des Landrats sowie der Landrat und der Regierungsrat als
-Behörden unterstehen der Aufsichtsstelle nicht.
-§ 22a 2
-Datenschutzbeauftragte oder Datenschutzbeauftragter
-1
-Der oder die Datenschutzbeauftragte wird vom Landrat auf Vorschlag des
-Regierungsrates auf Amtsperiode gewählt. Der Landrat ist an den W ahlvorschlag
-gebunden.
-2
-Die oder der Datenschutzbeauftragte leitet die kantonale Aufsichtsstelle.
-3
-Sie oder er ist im Rahmen des vom Landrat genehmigten Voranschlags für die
-Anstellung der weiteren Mitarbeitenden der Aufsichtsstelle Datenschutz zuständig.
-§ 233
-Kommunale Aufsichtsstellen
-1
-Die Gemeinde kann für den kommunalen Bereich eine eigene Aufsichtsstelle
-schaffen.
-2
-Sieht sie davon ab oder erfüllt die kommunale Aufsichtsstelle die Anforderungen
-an die Unabhängigkeit nicht, so ist die kantonale Aufsichtsstelle zuständig.
-3
-Die kommunale Aufsichtsstelle und ihre Mitglieder dürfen zusätzlich keine
-anderen behördlichen Funktionen in der Gemeinde wahrnehmen.
-4
-Die §§ 24 und 25 gelten für die kommunale Aufsichtsstelle in ihrem Zuständigkeitsbereich.
-§ 244
-Aufgaben der kantonalen Datenschutz-Aufsichtsstelle
-Die Aufsichtsstelle
-
-1
-2
-3
-4
-
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-Ergänzung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-
-9
-
-162
-
-a. kontrolliert nach einem durch sie autonom aufzustellenden Prüfprogramm die
-Anwendung der Bestimmungen über den Datenschutz;
-b. kontrolliert vorab Datenbearbeitungen gemäss § 15a;
-c. berät die Behörden in Fragen des Datenschutzes;
-d. berät die betroffenen Personen über ihre Rechte;
-e. vermittelt zwischen betroffenen Personen und Behörden;
-f. nimmt Stellung zu Erlassen, die für den Datenschutz erheblich sind;
-g. erstattet der W ahlbehörde periodisch Bericht über ihre Tätigkeit, ihre Feststellungen und Erfahrungen; der Bericht wird veröffentlicht;
-h. bezeichnet die verantwortliche Behörde gemäss § 4 Absatz 2 und entscheidet
-gemäss § 12 Absatz 4 Buchstabe a;
-i. arbeitet zur Erfüllung ihrer Aufgaben mit den Datenschutz-Kontrollorganen der
-Gemeinden, der anderen Kantone, des Bundes und des Auslandes zusammen.
-
-§ 25 1
-Arbeitsweise der kantonalen Datenschutz-Aufsichtsstelle
-Die Aufsichtsstelle kann bei Behörden und bei Drittpersonen, die von einer
-Behörde mit dem Bearbeiten von Personendaten beauftragt sind oder von ihr
-Personendaten erhalten haben, ungeachtet allfälliger Geheimhaltungspflichten,
-schriftlich oder mündlich Auskunft über Datenbearbeitungen einholen, Einsicht in
-alle Unterlagen nehmen, Besichtigungen durchführen und sich Bearbeitungen
-vorführen lassen.
-2
-Die Behörden sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen.
-3
-Die Aufsichtsstelle kann zu Datenbearbeitungen Empfehlungen abgeben. Die
-Behörde, an welche die Empfehlung gerichtet ist, hat gegenüber der Aufsichtsstelle zu erklären, ob sie der Empfehlung folgen will.
-4
-W enn eine Behörde erklärt, der Empfehlung der Aufsichtsstelle nicht folgen zu
-wollen, oder tatsächlich der Empfehlung nicht folgt, kann die Aufsichtsstelle,
-soweit das Interesse an der Durchsetzung schwer wiegt, ihre Empfehlung oder
-Teile davon als W eisung in Form einer Verfügung erlassen. Keine Weisung kann
-gegenüber dem Kantonsgericht erlassen werden.
-5
-Die Behörde, an welche die W eisung gerichtet ist, kann sie mit einer Beschwerde gemäss §§ 27 ff. Verwaltungsverfahrensgesetz beim Regierungsrat anfechten. Anstalten des kantonalen öffentlichen Rechts richten ihre Beschwerde direkt
-an das Kantonsgericht.
-6
-Die Aufsichtsstelle ist beschwerdeberechtigt gegen die Beschwerdeentscheide
-des Regierungsrates.
-7
-W erden schutzwürdige Interessen einer betroffenen Person offensichtlich
-gefährdet oder verletzt, fordert die Aufsichtsstelle die verantwortliche Behörde
-
-1
-
-1
-
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-
-82 - 1.1.2009
-
-10
-
-162
-
-11
-
-162
-
-oder deren vorgesetzte Behörde auf, unverzüglich die erforderlichen vorläufigen
-Massnahmen zu ergreifen.
-
-d.
-
-die Behandlung von Gesuchen nach den §§ 20 und 21, wenn der Anspruch
-anerkannt oder durch Entscheid gutgeheissen wurde.
-
-3
-
-§ 26
-Geheimhaltungspflicht
-1
-Die Aufsichtsstelle und die bei ihr beschäftigten Personen unterstehen denselben Geheimhaltungsbestimmungen wie diejenigen Behörden, die Personendaten
-bearbeiten.
-2
-Die Aufsichtsstelle und die bei ihr beschäftigten Personen sind, auch nach
-Beendigung ihrer Funktion, zur Verschwiegenheit verpflichtet.
-
-Der Regierungsrat erlässt einen Gebührentarif. Dieser gilt auch für den kommunalen Bereich, wenn der Gemeinderat nicht einen eigenen Gebührentarif erlassen hat.
-
-G.
-
-Schlussbestimmungen
-
-§ 30
-Änderung des Verwaltungsverfahrensgesetzes
-Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 1 wird wie folgt geändert: ...2
-F.
-
-Verfahren und Rechtsschutz
-
-§ 27
-Anwendbare Bestimmungen
-1
-Für Verfahren und Rechtsschutz gelten unter Vorbehalt von Absatz 2 die Bestimmungen des Verwaltungsverfahrensgesetzes vom 13. Juni 1988 1 und des
-Gemeindegesetzes vom 28. Mai 1970 2 .
-2
-Entscheide der kommunalen Aufsichtsstellen können mit Beschwerde bei der
-kantonalen Aufsichtsstelle angefochten werden.
-§ 28
-
-Rechtsschutz im medizinischen und sozialen Bereich sowie im
-Straf- und Massnahmevollzug
-W ird bei Personendaten in Krankengeschichten und Handakten des medizinischen und sozialen Bereichs sowie des Straf- und Massnahmevollzugs die
-Auskunft oder Einsicht eingeschränkt oder verweigert, entscheidet der zuständige
-Direktionsvorsteher oder die zuständige Direktionsvorsteherin auf Verlangen der
-betroffenen Person, ob und wie weit Auskunft zu geben oder Einsicht zu gewähren ist.
-§ 29
-Gebühren
-Die Behörden erheben für die auf dieses Gesetz gestützten Verrichtungen Gebühren. Diese bemessen sich nach dem Verwaltungsaufwand und betragen
-5–5000 Fr.
-2
-Keine Gebühren werden erhoben für:
-a. Einsichtnahme und Auskunft an die betroffene Person;
-b. mündliche Auskünfte sowie persönlich ausgehändigte einfache Computerausdrucke im Sinne von § 10 Absätze 1–3;
-3
-c. Einsichtnahme in die Verzeichnisse der Datensammlungen;
-
-1
-
-1
-2
-3
-
-GS 29.677, SGS 175
-GS 24.293, SGS 180
-Fassung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-
-§ 31
-Änderung des Kantonalbankgesetzes
-Das Kantonalbankgesetz vom 17. Juni 1957 3 wird wie folgt geändert: ...4
-§ 32
-Übergangsbestimmung
-Innerhalb zweier Jahre nach Inkrafttreten dieses Gesetzes sind die notwendigen
-Vorkehren zu treffen, damit die im Gesetz genannten Pflichten erfüllt und Rechte
-gewährleistet werden können.
-2
-Der Regierungsrat kann auf begründetes Gesuch hin diese Frist um höchstens
-ein Jahr verlängern.
-
-1
-
-§ 32a 5
-Übergangsbestimmung zur Änderung vom 12. Dezember 2007
-1
-Innerhalb zweier Jahre nach Inkrafttreten des revidierten § 6 dieses Gesetzes
-sind die notwendigen Rechtsgrundlagen für das Bearbeiten von besonderen
-Personendaten und Persönlichkeitsprofilen zu schaffen.
-2
-Innerhalb zweier Jahre nach Inkrafttreten des revidierten § 16 dieses Gesetzes
-sind die Verzeichnisse der Datensammlungen zu veröffentlichen.
-3
-Der Regierungsrat kann die Fristen nach den Absätzen 1 und 2 auf begründetes
-Gesuch hin um ein Jahr verlängern.
-§ 33
-Aufhebung bisherigen Rechts
-Mit der W irksamkeit dieses Gesetzes wird die Regierungsratsverordnung vom 8.
-Mai 1979 6 über den Datenschutz aufgehoben.
-
-1
-2
-3
-4
-5
-6
-
-GS 29.677, SGS 175
-GS 30.633
-GS 21.222, SGS 371
-GS 30.633
-Ergänzung vom 12. Dezember 2007 (GS 36.709), in Kraft seit 1. Juli 2008.
-GS 27.63
-
-82 - 1.1.2009
-
-12
-§ 34
-Inkrafttreten
-Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes.1
-
-1
-
-Vom Regierungsrat am 13. August 1991 auf den 1. Januar 1992 in Kraft gesetzt.
-
-162
+###### § 7 Bearbeiten im Auftrag
+
+<sup>1</sup> Das öffentliche Organ kann das Bearbeiten von Informationen Dritten übertragen, wenn:
+
+- a. keine rechtliche Bestimmung oder vertragliche Vereinbarung entgegensteht und
+- b. sichergestellt wird, dass die Informationen nur so bearbeitet werden, wie es das öffentliche Organ tun dürfte.
+
+<sup>2</sup> Das öffentliche Organ bleibt für den Umgang mit Informationen nach diesem Gesetz verantwortlich.
+
+###### § 8 Informationssicherheit
+
+<sup>1</sup> Das öffentliche Organ schützt Informationen durch angemessene organisatorische und technische Massnahmen vor Verlust, Entwendung sowie unrechtmässiger Bearbeitung und Kenntnisnahme.
+
+<sup>2</sup> Die zu treffenden Massnahmen richten sich nach der Art der Information, nach Art und Zweck der Verwendung und nach dem jeweiligen Stand der Technik.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere.
+
+# 3 Besondere Grundsätze für den Umgang mit Personendaten
+
+###### § 9 Voraussetzungen für das Bearbeiten
+
+<sup>1</sup> Ein öffentliches Organ darf Personendaten bearbeiten, wenn:
+
+- a. dafür eine gesetzliche Grundlage besteht oder
+- b. dies zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist.
+
+<sup>2</sup> Besondere Personendaten dürfen bearbeitet werden, wenn
+
+- a. sich die Zulässigkeit ausdrücklich aus einem Gesetz ergibt oder
+- b. dies zur Erfüllung einer im Gesetz ausdrücklich umschriebenen Aufgabe erforderlich ist.
+
+<sup>3</sup> Das Bearbeiten von Personendaten hat nach Treu und Glauben zu erfolgen und muss verhältnismässig sein.
+
+###### § 10 Richtigkeit
+
+<sup>1</sup> Personendaten müssen richtig und, soweit es der Verwendungszweck erfordert, vollständig sein.
+
+###### § 11 Zweckbindung
+
+<sup>1</sup> Personendaten dürfen nur zu dem Zweck bearbeitet werden, zu dem sie erhoben worden sind, soweit nicht eine gesetzliche Grundlage ausdrücklich eine weitere Verwendung vorsieht oder die betroffene Person im Einzelfall einwilligt.
+
+<sup>2</sup> Zu einem nicht personenbezogenen Zweck darf das öffentliche Organ Personendaten bearbeiten, wenn sie anonymisiert werden, sobald es der Bearbeitungszweck zulässt; aus den Auswertungen dürfen keine Rückschlüsse auf betroffene Personen möglich sein.
+
+###### § 12 Vorabkontrolle
+
+<sup>1</sup> Wenn eine Bearbeitung von Personendaten aufgrund der Art der Bearbeitung oder der zu bearbeitenden Daten geeignet ist, besondere Risiken für die Rechte und die Freiheit der betroffenen Personen mit sich zu bringen, muss diese Bearbeitung vorab der oder dem Datenschutzbeauftragten zur Kontrolle vorgelegt werden.
+
+<sup>2</sup> Die oder der Datenschutzbeauftragte gibt die Beurteilung in Form einer Empfehlung gemäss § 43 ab.
+
+###### § 13 Datenvermeidung und Datensparsamkeit bei IT-Systemen
+
+<sup>1</sup> Das öffentliche Organ gestaltet informationstechnologische Systeme so, dass keine oder möglichst wenig personenbezogene und personenbeziehbare Daten anfallen.
+
+<sup>2</sup> Insbesondere ist von den Möglichkeiten der Anonymisierung und Pseudonymisierung Gebrauch zu machen, soweit dies möglich ist und der Aufwand in einem angemessenen Verhältnis zum angestrebten Schutzzweck steht.
+
+###### § 14 Erkennbarkeit der Datenbeschaffung
+
+<sup>1</sup> Die betroffene Person muss erkennen können, welche Personendaten über sie beschafft und zu welchem Zweck sie bearbeitet werden, soweit und solange dadurch nicht die Erfüllung der gesetzlichen Aufgabe ernsthaft gefährdet wird.
+
+<sup>2</sup> Werden Personendaten systematisch, namentlich mit Fragebogen oder Onlineerfassungen, erhoben, müssen Rechtsgrundlage und Zweck der Bearbeitung angegeben sein.
+
+<sup>3</sup> Bei der Beschaffung von besonderen Personendaten ist das öffentliche Organ verpflichtet, die betroffene Person über den Zweck der Bearbeitung zu informieren, soweit und solange dadurch nicht die Erfüllung der gesetzlichen Aufgabe ernsthaft gefährdet wird.
+
+###### § 15 Vernichtung
+
+<sup>1</sup> Nicht mehr benötigte Personendaten, die von der gemäss Archivierungsgesetz zuständigen Stelle als nicht archivwürdig beurteilt werden, sind vom öffentlichen Organ zu vernichten.
+
+###### § 16 Qualitätssicherung
+
+<sup>1</sup> Das öffentliche Organ kann zur Sicherstellung der Qualität der Informationsbearbeitung seine Verfahren, seine Organisation und seine technischen Einrichtungen durch eine unabhängige und anerkannte Stelle prüfen und bewerten lassen.
+
+# 4 Bekanntgabe von Informationen
+
+###### § 17 Informationstätigkeit von Amtes wegen
+
+<sup>1</sup> Das öffentliche Organ informiert die Öffentlichkeit über seine Tätigkeiten und Angelegenheiten von allgemeinem Interesse.
+
+<sup>2</sup> Von allgemeinem Interesse sind Informationen, die Belange von öffentlichem Interesse betreffen und für die Meinungsbildung und zur Wahrung der demokratischen Rechte der Bevölkerung von Bedeutung sind.
+
+<sup>3</sup> Das öffentliche Organ stellt Informationen über seinen Aufbau, seine Zuständigkeiten und über Ansprechpersonen zur Verfügung.
+
+<sup>4</sup> Über hängige Verfahren darf das öffentliche Organ informieren, wenn dies zur Berichtigung oder Vermeidung falscher Meldungen erforderlich ist oder wenn in einem besonders schweren oder Aufsehen erregenden Fall angezeigt ist, unverzüglich zu informieren.
+
+<sup>5</sup> Der Regierungsrat regelt die Informationstätigkeit für die kantonale Verwaltung. Die Informationen erfolgen in sachlicher, einfacher und kostengünstiger Weise und vorzugsweise über das Internet.
+
+###### § 18 Bekanntgabe von Personendaten
+
+<sup>1</sup> Das öffentliche Organ gibt Personendaten bekannt, wenn
+
+- a. eine gesetzliche Grundlage dazu verpflichtet oder ermächtigt oder
+- b. dies zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist oder
+- c. im Einzelfall die betroffene Person ausdrücklich zugestimmt hat oder, falls sie dazu nicht in der Lage ist, die Bekanntgabe in ihrem Interesse liegt und ihre Zustimmung in guten Treuen vorausgesetzt werden darf.
+
+<sup>2</sup> Durch ein Abrufverfahren dürfen Personendaten nur zugänglich gemacht werden, wenn die gesetzliche Grundlage dies ausdrücklich vorsieht.
+
+###### § 19 Bekanntgabe von besonderen Personendaten
+
+<sup>1</sup> Das öffentliche Organ gibt besondere Personendaten bekannt, wenn
+
+- a. ein Gesetz dazu ausdrücklich verpflichtet oder ermächtigt oder
+- b. dies zur Erfüllung einer im Gesetz ausdrücklich umschriebenen Aufgabe erforderlich ist oder
+- c. im Einzelfall die betroffene Person ausdrücklich zugestimmt hat oder, falls sie dazu nicht in der Lage ist, die Bekanntgabe in ihrem Interesse liegt und ihre Zustimmung in guten Treuen vorausgesetzt werden darf.
+
+<sup>2</sup> Durch ein Abrufverfahren dürfen besondere Personendaten nur zugänglich gemacht werden, wenn ein Gesetz dies ausdrücklich vorsieht.
+
+###### § 20 Bekanntgabe von Personendaten für einen nicht personenbezogenen Zweck
+
+<sup>1</sup> Das öffentliche Organ kann Personendaten zur Bearbeitung für einen nicht personenbezogenen Zweck bekannt geben, sofern dies nicht durch eine besondere Geheimhaltungsbestimmung ausgeschlossen ist.
+
+<sup>2</sup> Die Empfängerin oder der Empfänger hat sich zu verpflichten:
+
+- a. die Personendaten zu anonymisieren oder zu pseudonymisieren, sobald es der Bearbeitungszweck zulässt;
+- b. die Auswertungen nur so bekannt zu geben, dass keine Rückschlüsse auf betroffene Personen möglich sind.
+
+<sup>3</sup> Privaten werden Personendaten nur bekannt gegeben, wenn sie sich zusätzlich verpflichten, die Daten nicht für andere Zwecke zu bearbeiten und sie nicht an Dritte weiter zu geben sowie für die Datensicherung gesorgt ist.
+
+###### § 21 Grenzüberschreitende Bekanntgabe von Personendaten
+
+<sup>1</sup> Öffentliche Organe dürfen Personendaten anderen Organen oder Privaten, die nicht der Rechtshoheit eines Staates unterstehen, der dem Europaratsübereinkommen zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten beigetreten ist, nur bekannt geben, wenn:
+
+- a. die Gesetzgebung des Empfängerstaates einen angemessenen Schutz gewährleistet;
+- b. durch vertragliche Vereinbarungen ein angemessener Schutz garantiert wird;
+- c. dies im Einzelfall entweder für die Wahrung eines überwiegenden öffentlichen Interesses oder für die Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor Gericht unerlässlich ist, oder
+- d. im Einzelfall die betroffene Person ausdrücklich zugestimmt hat oder, falls sie dazu nicht in der Lage ist, die Bekanntgabe in ihrem Interesse liegt und ihre Zustimmung in guten Treuen vorausgesetzt werden darf.
+
+<sup>2</sup> Vorbehalten bleiben die gesetzlichen Bestimmungen über den Austausch und die Weiterverarbeitung von Personendaten im Rahmen des Schengener Informationssystems (SIS).
+
+###### § 22 Verzeichnis der Informationsbestände mit Personendaten
+
+<sup>1</sup> Das öffentliche Organ führt ein vollständiges Verzeichnis seiner Informationsbestände, die Personendaten enthalten.
+
+<sup>2</sup> Das Verzeichnis ist der Öffentlichkeit leicht zugänglich zu machen, insbesondere durch öffentliche Datennetze.
+
+<sup>3</sup> Der Regierungsrat regelt in der Verordnung den Inhalt des Verzeichnisses und die Ausnahmen von der Veröffentlichungspflicht.
+
+# 5 Informationszugangsrecht und andere Rechtsansprüche
+
+###### § 23 Zugang zu Informationen
+
+<sup>1</sup> Jede Person hat Anspruch auf Zugang zu den bei einem öffentlichen Organ im Sinne von § 3 Absatz 1 Buchstaben a und b vorhandenen Informationen, ausgenommen zu Aufzeichnungen, die nicht fertig gestellt sind.
+
+<sup>2</sup> In hängigen Verwaltungs- und Verwaltungsbeschwerdeverfahren richtet sich der Anspruch auf Zugang zu Informationen nach dem massgeblichen Verfahrensrecht.
+
+###### § 24 Zugang zu den eigenen Personendaten
+
+<sup>1</sup> Jede Person hat Anspruch darauf zu wissen, ob bei einem öffentlichen Organ Personendaten über sie vorhanden sind, und gegebenenfalls auf Zugang zu diesen eigenen Personendaten.
+
+###### § 25 Schutz der eigenen Personendaten
+
+<sup>1</sup> Jede betroffene Person kann vom öffentlichen Organ verlangen, dass es kostenlos
+
+- a. unrichtige Personendaten berichtigt oder, falls die Berichtigung nicht möglich ist, vernichtet;
+- b. das widerrechtliche Bearbeiten von Personendaten unterlässt;
+- c. die Folgen des widerrechtlichen Bearbeitens von Personendaten beseitigt;
+- d. die Widerrechtlichkeit des Bearbeitens von Personendaten schriftlich feststellt.
+
+<sup>2</sup> Bestreitet das öffentliche Organ die Unrichtigkeit, so hat es die Richtigkeit der Personendaten zu beweisen.
+
+<sup>3</sup> Kann der Natur der Daten nach weder die Richtigkeit noch die Unrichtigkeit von Personendaten bewiesen werden, insbesondere von solchen, die eine Wertung menschlichen Verhaltens enthalten, kann die betroffene Person die Aufnahme einer Gegendarstellung verlangen.
+
+###### § 26 Sperrung der Bekanntgabe von Personendaten
+
+<sup>1</sup> Die betroffene Person kann beim verantwortlichen öffentlichen Organ die Bekanntgabe ihrer Personendaten schriftlich sperren lassen.
+
+<sup>2</sup> Die Bekanntgabe ist trotz Sperrung zulässig, wenn:
+
+- a. das öffentliche Organ zur Bekanntgabe gesetzlich verpflichtet ist oder
+- b. die Bekanntgabe zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist oder
+- c. die um Bekanntgabe ersuchende Person glaubhaft macht, dass die Personendaten zur Durchsetzung ihrer Rechtsansprüche erforderlich sind.
+
+# 6 Einschränkungen bei der Bekanntgabe von und beim Zugang zu Informationen
+
+###### § 27 Verweigerung oder Aufschub
+
+<sup>1</sup> Das öffentliche Organ hat die Bekanntgabe von oder den Zugang zu Informationen im Einzelfall ganz oder teilweise zu verweigern oder aufzuschieben, wenn eine besondere gesetzliche Geheimhaltungspflicht oder ein überwiegendes öffentliches oder privates Interesse entgegen stehen.
+
+<sup>2</sup> Ein überwiegendes öffentliches Interesse liegt insbesondere vor, wenn die Bekanntgabe der Information oder der Zugang zur Information
+
+- a. die Sicherheit des Staates oder die öffentliche Sicherheit gefährdet oder
+- b. die Beziehungen zu einem anderen Kanton, zum Bund oder zum Ausland beeinträchtigt oder
+- c. den freien Meinungs- und Willensbildungsprozess der öffentlichen Organe beeinträchtigt oder
+- d. die Position in Verhandlungen beeinträchtigt oder
+- e. die zielkonforme Durchführung konkreter behördlicher, insbesondere polizeilicher Massnahmen beeinträchtigt.
+
+<sup>3</sup> Ein überwiegendes privates Interesse liegt insbesondere vor, wenn
+
+- a. die Bekanntgabe der Information oder der Zugang zur Information den Schutz der Privatsphäre beeinträchtigt oder
+- b. die Bekanntgabe der Information oder der Zugang zur Information Berufs-, Fabrikations- oder Geschäftsgeheimnisse offenbart oder Urheberrechte verletzt oder
+- c. die Bekanntgabe von oder der Zugang zu Informationen verlangt wird, die dem öffentlichen Organ von Dritten freiwillig mitgeteilt worden sind und deren Geheimhaltung es zugesichert hat.
+
+<sup>4</sup> Der Zugang zu den eigenen Personendaten kann namentlich bei Personendaten in Krankheitsgeschichten und Akten des medizinischen und sozialen Bereichs sowie des Straf- und Massnahmenvollzugs ausserdem eingeschränkt werden, wenn es wegen der Interessen der um Zugang ersuchenden Person erforderlich ist.
+
+###### § 28 Anonymisierung von Personendaten
+
+<sup>1</sup> Ist der Zugang zu den bei einem öffentlichen Organ vorhandenen Personendaten über Drittpersonen nicht schon nach § 27 ganz oder teilweise zu verweigern, so sind diese Personendaten vor der Zugangsgewährung zu anonymisieren.
+
+<sup>2</sup> Der Zugang zu nicht anonymisierten Personendaten über Drittpersonen richtet sich nach den Bestimmungen für die Bekanntgabe von Personendaten.
+
+# 7 Verfahren auf Zugang zu Informationen
+
+###### § 29 Gesuch
+
+<sup>1</sup> Wer Zugang zu Informationen gemäss den §§ 23 und 24 erlangen will, stellt schriftlich oder mündlich ein Gesuch, das die gewünschte Information hinreichend genau zu bezeichnen hat.
+
+<sup>2</sup> Die Person, die ein Gesuch auf Zugang zu den eigenen Personendaten stellt, muss sich über ihre Identität ausweisen, ausser wenn ihre Identität für das ersuchte öffentliche Organ zweifelsfrei feststeht.
+
+###### § 30 Prüfung
+
+<sup>1</sup> Bezieht sich ein Gesuch ausschliesslich auf Informationen, die bereits öffentlich sind und auf angemessene Weise zur Verfügung stehen, tritt das öffentliche Organ unter Verweis auf die Quelle nicht auf das Gesuch ein.
+
+<sup>2</sup> Sind Interessen von Drittpersonen oder von anderen öffentlichen Organen im Sinne von § 27 betroffen, gibt das öffentliche Organ diesen Personen oder Organen Gelegenheit zur Stellungnahme innert angemessener Frist, ausser wenn auch ohne Stellungnahme klar ist, dass der Zugang ganz oder teilweise verweigert werden muss.
+
+###### § 31 Entscheid
+
+<sup>1</sup> Steht dem Zugang zu Informationen nichts entgegen, gewährt das öffentliche Organ der gesuchstellenden Person den Zugang.
+
+<sup>2</sup> Zieht das öffentliche Organ aufgrund seiner Prüfung oder aufgrund der eingeholten Stellungnahmen die vollständige oder teilweise Abweisung des Zugangsgesuchs in Betracht, teilt es dies der gesuchstellenden Person mit.
+
+<sup>3</sup> Zieht es in Betracht, dem Zugangsgesuch entgegen den eingeholten Stellungnahmen zu entsprechen, teilt es dies den betroffenen Drittpersonen oder anderen öffentlichen Organen mit.
+
+<sup>4</sup> Innert 30 Tagen nach Eingang der Mitteilung gemäss den Absätzen 2 und 3 können die gesuchstellende Person und die Drittperson beim öffentlichen Organ den Erlass einer anfechtbaren Verfügung verlangen.
+
+###### § 32 Gewährung des Zugangs
+
+<sup>1</sup> Das öffentliche Organ gewährt Zugang zu den Informationen, indem es
+
+- a. die Informationen schriftlich, in Form von Kopien oder auf Datenträgern aushändigt oder
+- b. mit dem Einverständnis der gesuchstellenden Person die Informationen mündlich mitteilt oder ihr vor Ort Einsicht in die Informationen gewährt.
+
+<sup>2</sup> Auf ein mündlich gestelltes Zugangsgesuch kann das öffentliche Organ der gesuchstellenden Person die Informationen mündlich mitteilen.
+
+###### § 33 Fristen
+
+<sup>1</sup> Das öffentliche Organ hat der gesuchstellenden Person innert 30 Tagen nach Eingang des Gesuchs
+
+- a. den Zugang zu den Informationen zu gewähren,
+- b. eine Mitteilung gemäss § 31 Absatz 2 zukommen zu lassen oder,
+- c. wenn die Frist nicht eingehalten werden kann, unter Angabe der Gründe mitzuteilen, bis wann der Entscheid vorliegen wird.
+
+###### § 34 Gebühren
+
+<sup>1</sup> Für das Verfahren auf Zugang zu Informationen werden in der Regel keine Gebühren erhoben.
+
+<sup>2</sup> Eine angemessene Gebühr nach Aufwand kann erhoben werden, in keinem Fall jedoch für den Zugang zu den eigenen Personendaten:
+
+- a. bei aufwändigen Verfahren, wie bei komplizierten Verhältnissen oder bei umfangreichen Anonymisierungen von Informationen;
+- b. bei Anfertigung von Kopien oder sonstigen Datenträgern für die gesuchstellende Person.
+
+<sup>3</sup> Das öffentliche Organ weist die gesuchstellende Person darauf hin, wenn das Gesuch mit erheblichen Kostenfolgen verbunden ist; in diesem Fall kann es vor der weiteren Gesuchsbearbeitung einen Kostenvorschuss einfordern.
+
+<sup>4</sup> Eignen sich Informationen für eine gewerbliche Nutzung, kann ein Entgelt erhoben werden, das sich nach dem Markt richtet.
+
+<sup>5</sup> Der Regierungsrat erlässt einen Gebührentarif.
+
+# 8 Die oder der Datenschutzbeauftragte
+
+###### § 35 Kantonale Aufsichtsstelle
+
+<sup>1</sup> Der Kanton führt unter dem Namen «Die Datenschutzbeauftragte» oder «Der Datenschutzbeauftragte» eine unabhängige Aufsichtsstelle.
+
+<sup>2</sup> Er kann die Aufsichtsstelle aufgrund eines Staatsvertrags gemeinsam mit anderen Kantonen führen.
+
+###### § 36 Stellung
+
+<sup>1</sup> Die Aufsichtsstelle erfüllt ihre Aufgaben weisungsunabhängig.
+
+<sup>2</sup> Die Mitglieder des Landrats sowie der Landrat und der Regierungsrat als Behörden unterstehen der Aufsichtsstelle nicht.
+
+<sup>3</sup> Der Landrat übt die Oberaufsicht über die Aufsichtsstelle aus.
+
+<sup>4</sup> Die Aufsichtsstelle ist administrativ der Sicherheitsdirektion zugeordnet.
+
+###### § 37 Leitung, Wahl
+
+<sup>1</sup> Die oder der Datenschutzbeauftragte leitet die kantonale Aufsichtsstelle.
+
+<sup>2</sup> Sie oder er wird vom Landrat auf Vorschlag des Regierungsrats auf Amtsperiode gewählt. Der Landrat ist an den Wahlvorschlag gebunden.
+
+###### § 38 Personal
+
+<sup>1</sup> Die oder der Datenschutzbeauftragte ist im Rahmen des vom Landrat genehmigten Voranschlags für Anstellungen und Beförderungen der weiteren Mitarbeitenden der Aufsichtsstelle zuständig.
+
+###### § 39 Voranschlag
+
+<sup>1</sup> Die Aufsichtsstelle erstellt ihren eigenen Voranschlag. Der Regierungsrat leitet ihn unverändert an den Landrat weiter.
+
+###### § 40 Aufgaben
+
+<sup>1</sup> Die Aufsichtsstelle
+
+- a. kontrolliert nach einem durch sie autonom aufzustellenden Prüfprogramm die Anwendung der Bestimmungen über den Umgang mit Informationen;
+- b. kontrolliert gemäss § 12 vorab Bearbeitungen von Personendaten;
+- c. berät die öffentlichen Organe in Fragen des Umgangs mit Informationen;
+- d. berät die betroffenen Personen über ihre Rechte;
+- e. vermittelt zwischen betroffenen Personen und öffentlichen Organen;
+- f. nimmt Stellung zu Erlassen, die für den Umgang mit Informationen oder den Datenschutz erheblich sind.
+
+###### § 41 Kontrollbefugnisse
+
+<sup>1</sup> Die Aufsichtsstelle kann bei öffentlichen Organen und bei Drittpersonen, die von einem öffentlichen Organ mit dem Bearbeiten von Personendaten beauftragt sind oder von ihm Personendaten erhalten haben, ungeachtet allfälliger Geheimhaltungspflichten, schriftlich oder mündlich Auskunft über Datenbearbeitungen einholen, Einsicht in alle Unterlagen nehmen, Besichtigungen durchführen und sich Bearbeitungen vorführen lassen.
+
+<sup>2</sup> Die öffentlichen Organe und die beauftragten Dritten sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen. Sie wirken insbesondere an der Feststellung des Sachverhalts mit.
+
+###### § 42 Aufforderung
+
+<sup>1</sup> Werden schutzwürdige Interessen einer betroffenen Person offensichtlich gefährdet oder verletzt, fordert die Aufsichtsstelle das öffentliche Organ oder dessen vorgesetzte Stelle auf, unverzüglich die erforderlichen vorläufigen Massnahmen zu ergreifen.
+
+###### § 43 Empfehlungen
+
+<sup>1</sup> Die Aufsichtsstelle kann zum Umgang mit Informationen Empfehlungen abgeben.
+
+<sup>2</sup> Das öffentliche Organ, an welches die Empfehlung gerichtet ist, hat in der Regel innert 4 Wochen gegenüber der Aufsichtsstelle zu erklären, ob es der Empfehlung folgen will.
+
+###### § 44 Weisungen zum Bearbeiten von Personendaten
+
+<sup>1</sup> Wenn ein öffentliches Organ erklärt, der Empfehlung der Aufsichtsstelle nicht folgen zu wollen, oder tatsächlich der Empfehlung nicht folgt, kann die Aufsichtsstelle, soweit das Interesse an der Durchsetzung schwer wiegt, ihre Empfehlung oder Teile davon als Weisung in Form einer Verfügung erlassen.
+
+<sup>2</sup> Keine Weisung kann gegenüber dem Kantonsgericht erlassen werden.
+
+<sup>3</sup> Die Aufsichtsstelle kann direkt eine Weisung erlassen, wenn absehbar ist, dass das öffentliche Organ eine Empfehlung ablehnen oder ihr keine Folge leisten wird.
+
+<sup>4</sup> Das öffentliche Organ, an welches die Weisung gerichtet ist, kann sie mit einer Beschwerde gemäss den §§ 27ff. Verwaltungsverfahrensgesetz beim Regierungsrat anfechten.
+
+<sup>5</sup> Anstalten des kantonalen öffentlichen Rechts richten ihre Beschwerde direkt an das Kantonsgericht.
+
+<sup>6</sup> Die Aufsichtsstelle ist beschwerdeberechtigt gegen die Beschwerdeentscheide des Regierungsrats.
+
+###### § 45 Zusammenarbeit
+
+<sup>1</sup> Die Aufsichtsstelle arbeitet zur Erfüllung ihrer Aufgaben mit den Organen der Gemeinden, der anderen Kantone, des Bundes und des Auslands, welche die gleichen Aufgaben erfüllen, zusammen.
+
+###### § 46 Verschwiegenheit
+
+<sup>1</sup> Die Leiterin oder der Leiter und die Mitarbeitenden der Aufsichtsstelle unterstehen bezüglich der Informationen, die sie bei ihrer Tätigkeit zur Kenntnis nehmen, der gleichen Pflicht zur Verschwiegenheit wie das bearbeitende öffentliche Organ.
+
+<sup>2</sup> Die Pflicht zur Verschwiegenheit gilt über die Beendigung der Funktion hinaus.
+
+###### § 47 Berichterstattung
+
+<sup>1</sup> Die Aufsichtsstelle erstattet der Wahlbehörde periodisch Bericht über Umfang und Schwerpunkte der Tätigkeiten sowie über wichtige Feststellungen und Beurteilungen.
+
+<sup>2</sup> Der Bericht wird veröffentlicht.
+
+###### § 48 Kommunale Aufsichtsstelle
+
+<sup>1</sup> Die Gemeinde kann für den kommunalen Bereich eine eigene Aufsichtsstelle führen.
+
+<sup>2</sup> Sieht sie davon ab oder erfüllt die kommunale Aufsichtsstelle die Anforderungen an die Unabhängigkeit nicht, so ist die kantonale Aufsichtsstelle zuständig.
+
+<sup>3</sup> Die oder der kommunale Beauftragte und allfällige weitere Mitarbeitende dürfen zusätzlich keine anderen behördlichen Funktionen in der Gemeinde wahrnehmen.
+
+<sup>4</sup> Die §§ 40 bis 47 gelten analog für die kommunale Aufsichtsstelle in ihrem Zuständigkeitsbereich.
+
+# 9 Strafbestimmungen
+
+###### § 49 Vertragswidriges Bearbeiten von Personendaten
+
+<sup>1</sup> Wer als beauftragte Drittperson gemäss § 7 ohne ausdrückliche Ermächtigung des auftraggebenden öffentlichen Organs Personendaten vorsätzlich oder fahrlässig für sich oder andere verwendet oder anderen bekannt gibt, wird mit Busse bestraft.
+
+<sup>2</sup> Wer Personendaten, die sie oder er von einem öffentlichen Organ zum Bearbeiten für einen nicht personenbezogenen Zweck erhalten hat, entgegen der Verpflichtung gemäss § 20 Absatz 3 vorsätzlich oder fahrlässig an Dritte weiter gibt, wird mit Busse bestraft.
+
+# 10 Änderung und Aufhebung bisherigen Rechts
+
+###### § 50 Änderung bisherigen Rechts
+
+<sup>1</sup> Es werden geändert:
+
+- 1. Kantonales Statistikgesetz: Das Kantonale Statistikgesetz vom 21. Februar 2008[^3] wird wie folgt geändert: ...[^4]
+- 2. Anmeldungs- und Registergesetz; Das Anmeldungs- und Registergesetz (ARG) vom 19. Juni 2008[^5] wird wie folgt geändert: ...[^6]
+- 3. Landratsgesetz: Das Gesetz vom 21. November 1994[^7] über die Organisation und die Geschäftsführung des Landrats (Landratsgesetz, LRG) wird wie folgt geändert: ...[^8]
+- 4. Verwaltungsorganisationsgesetz: Das Gesetz vom 6. Juni 1983[^9] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...[^10]
+- 5. Personalgesetz: Das Gesetz vom 25. September 1997[^11] über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) wird wie folgt geändert: ...[^12]
+- 6. Archivierungsgesetz: Das Gesetz vom 11. Mai 2006[^13] über die Archivierung (Archivierungsgesetz) wird wie folgt geändert: ...[^14]
+- 7. Gemeindegesetz: Das Gesetz vom 28. Mai 1970[^15] über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...[^16]
+- 8. Polizeigesetz: Das Polizeigesetz vom 28. November 1996[^17] wird wie folgt geändert: ...[^18]
+
+###### § 51 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz vom 7. März 1991[^19] über den Schutz von Personendaten (Datenschutzgesetz) wird aufgehoben.
+
+# 11 Schlussbestimmungen
+
+###### § 52 Fristen
+
+<sup>1</sup> Innerhalb 2 Jahre nach Inkrafttreten dieses Gesetzes sind die Verzeichnisse der Informationsbestände mit Personendaten gemäss § 22 zu veröffentlichen.
+
+<sup>2</sup> Der Regierungsrat kann die Frist auf begründetes Gesuch hin um ein Jahr verlängern.
+
+###### § 53 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^20].
+
+GS 37.1165
+
+# Anhänge
+
+- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/477)
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 10.02.2011 | 01.01.2013 | Erlass | Erstfassung | GS 37.1165 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 10.02.2011 | 01.01.2013 | Erstfassung | GS 37.1165 |
+
+[^1]: GS 29.276, SGS 100
+[^2]: Vom Landrat mit Vierfünftelmehr beschlossen. Referendumsfrist unbenützt abgelaufen am 14. April 2011.
+[^3]: GS 36.685, SGS 107
+[^4]: Vgl. GS 37.1165.
+[^5]: GS 36.752, SGS 111
+[^6]: Vgl. GS 37.1165.
+[^7]: GS 32.58, SGS 131
+[^8]: Vgl. GS 37.1165.
+[^9]: GS 28.436, SGS 140
+[^10]: Vgl. GS 37.1165.
+[^11]: GS 32.1008, SGS 150
+[^12]: Vgl. GS 37.1165.
+[^13]: GS 35.948, SGS 163
+[^14]: Vgl. GS 37.1165.
+[^15]: GS 24.293, SGS 180
+[^16]: Vgl. GS 37.1165.
+[^17]: GS 32.778, SGS 700
+[^18]: Vgl. GS 37.1165.
+[^19]: GS 30.625, SGS 162
+[^20]: Vom Regierungsrat am 4. Dezember 2012 auf den 1. Januar 2013 in Kraft gesetzt.
