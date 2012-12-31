@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordonnance du 15 octobre 2008 sur l'index national de police"
 lang: "fr"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20110401-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’index national de police
 
 361.4
 
-du 15 octobre 2008 (Etat le 1er avril 2011)
+du 15 octobre 2008 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 17, al. 8, let. a, et 19 de la loi fédérale du 13 juin 2008 sur les systèmes
@@ -561,6 +561,18 @@ X
 
 X
 
+Service de protection des témoins
+
+X
+
+X
+
+X
+
+X
+
+X
+
 Divisions Enquêtes, Observation
 et Commandement
 
@@ -589,20 +601,6 @@ compétente
 Source des
 informations
 
-Berne, protection de l’Etat
-
-X
-
-X
-
-X
-
-X
-
-X
-
-Berne, terrorisme
-
 X
 
 X
@@ -623,11 +621,14 @@ Police judiciaire fédérale
 
 Ministère public de la Confédération
 
+Berne, protection de l’Etat
+
 22
 
 Nouvelle teneur selon le ch. II 17 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
 renseignement de la Confédération (RO 2009 6937). Mise à jour selon le ch. 5 de
-l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avril 2011 (RO 2011 1031).
+l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes
+(RO 2011 1031) et le ch. 9 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
 
 7
 
@@ -649,6 +650,18 @@ compétente
 
 Source des
 informations
+
+Berne, terrorisme
+
+X
+
+X
+
+X
+
+X
+
+X
 
 Berne, criminalité économique
 
