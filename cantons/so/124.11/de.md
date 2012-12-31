@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.11"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/76757/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/76759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15377"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz über den Rechtsschutz in
 Verwaltungssachen
 (Verwaltungsrechtspflegegesetz)
-Vom 15. November 1970 (Stand 1. Januar 2011)
+Vom 15. November 1970 (Stand 1. Januar 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 37 Absatz 6, 40 und 41 der Kantonsverfassung vom
@@ -114,17 +114,14 @@ Frist einer unzuständigen solothurnischen Verwaltungs- oder Gerichtsbehörde ei
 
 124.11
 § 10
-
 2. Erstreckung
-
+1
 Behördlich gesetzte Fristen können aus zureichenden Gründen erstreckt
 werden, sofern vor Ablauf darum nachgesucht wird.
 1bis
 Die gleiche Frist darf nur ausnahmsweise mehr als einmal erstreckt werden.*
 2
 Wird die Erstreckung abgelehnt, so ist eine kurze Nachfrist zu setzen.
-1
-
 § 10bis* 3. Wiederherstellung
 1
 Eine nicht eingehaltene Frist kann auf Gesuch hin wiederhergestellt werden, wenn der Gesuchsteller oder sein Vertreter unverschuldet abgehalten
@@ -212,7 +209,7 @@ wenn die rechtlich erheblichen Tatsachen in die Entscheidbegründung einfliessen
 § 14
 I. Offizialprinzip
 1
-Die Verwaltungsbehörden werden im Rahmen ihrer Amtspflicht von Amtes wegen tätig. Sie nehmen die zur Abklärung des Sachverhaltes notwen digen Erhebungen selbständig vor und wenden das Recht von Amtes wegen an.
+Die Verwaltungsbehörden werden im Rahmen ihrer Amtspflicht von Amtes wegen tätig. Sie nehmen die zur Abklärung des Sachverhaltes notwendigen Erhebungen selbständig vor und wenden das Recht von Amtes we gen an.
 
 4
 
@@ -278,7 +275,7 @@ Rechtsmittelbelehrung zu versehen.
 124.11
 Bei Dringlichkeit kann die Eröffnung mündlich erfolgen; sie ist ohne Verzug schriftlich zu bestätigen.
 3
-Ist die Zustellung der Verfügung nicht möglich, so kann sie amtlich publiziert werden; Artikel 141 der Schweizerischen Zivilprozessordnung ist sinngemäss anwendbar.*
+Ist die Zustellung der Verfügung nicht möglich, so kann sie amtlich publi ziert werden; Artikel 141 der Schweizerischen Zivilprozessordnung ist sinngemäss anwendbar.*
 2
 
 § 21bis* 3bis. Verzicht auf eine Begründung
@@ -348,7 +345,8 @@ Im Vergabeverfahren nach dem Submissionsgesetz kann keine Akteneinsicht verlangt
 1
 Wird das rechtliche Gehör verweigert, so kann hiegegen selbständig Beschwerde geführt werden.
 2
-Wird die Beschwerde gutgeheissen und ist einer Partei zufolge der Verweigerung Schaden entstanden, so hat sie Anspruch auf angemessenen Ersatz.
+Wird die Beschwerde gutgeheissen und ist einer Partei zufolge der Verweigerung Schaden entstanden, so hat sie Anspruch auf angemessenen
+Ersatz.
 § 26
 II. Mitwirkungspflicht
 1
@@ -430,7 +428,7 @@ Beschwerden in Verwaltungssachen jeder Art sind innert 10 Tagen seit
 Zustellung der angefochtenen Verfügung oder des Entscheides bei der
 oberen Instanz einzureichen. Die besonderen Beschwerdefristen der Steuergesetzgebung bleiben vorbehalten.
 2
-Sind Verfügungen oder Entscheide nicht eröffnet worden, so läuft die Beschwerdefrist vom Zeitpunkt an, in welcher die Partei davon Kenntnis erhielt.
+Sind Verfügungen oder Entscheide nicht eröffnet worden, so läuft die Be schwerdefrist vom Zeitpunkt an, in welcher die Partei davon Kenntnis erhielt.
 3
 Wird der Erlass einer Verfügung oder eines Entscheides verweigert oder
 ungebührlich verzögert, so kann jederzeit wegen Rechtsverweigerung
@@ -492,11 +490,11 @@ Aus wichtigen Gründen, insbesondere bei Dringlichkeit, kann die verfügende ode
 Wird Beschwerde eingereicht, so hat die Beschwerdeinstanz, bei Kollegialbehörden ihr Vorsitzender, unter den gleichen Voraussetzungen über die
 aufschiebende Wirkung zu entscheiden.
 4
-Nach Einreichung der Beschwerde kann die Beschwerdeinstanz von Amtes wegen oder auf Begehren andere vorsorgliche Massnahmen anordnen,
-um einen tatsächlichen oder rechtlichen Zustand einstweilen unverändert
-zu erhalten. Können vorsorgliche Massnahmen einen erheblichen Schaden
-bewirken, so kann die Partei, die das Begehren gestellt hat, unter Androhung des Nichteintretens verpflichtet werden, innert angemessener Frist
-Sicherheiten zu leisten.*
+Nach Einreichung der Beschwerde kann die Beschwerdeinstanz von Amtes
+wegen oder auf Begehren andere vorsorgliche Massnahmen anordnen, um
+einen tatsächlichen oder rechtlichen Zustand einstweilen unverändert zu
+erhalten. Können vorsorgliche Massnahmen einen erheblichen Schaden bewirken, so kann die Partei, die das Begehren gestellt hat, unter Androhung
+des Nichteintretens verpflichtet werden, innert angemessener Frist Sicherheiten zu leisten.*
 
 9
 
@@ -836,15 +834,15 @@ ihr von Gesetzes wegen aufschiebende Wirkung zu. 1)
 VI. Hauptverhandlung
 1
 Bei Disziplinarbeschwerden findet eine mündliche Verhandlung statt. In
-allen übrigen Fällen entscheiden die Verwaltungsgerichtsbehörden aufgrund der Akten; sie können, auf Antrag oder von Amtes wegen, eine Ver handlung anordnen.*
+allen übrigen Fällen entscheiden die Verwaltungsgerichtsbehörden aufgrund der Akten; sie können, auf Antrag oder von Amtes wegen, eine Verhandlung anordnen.*
 § 72
 VII. Urteil
 1
 Hebt die Verwaltungsgerichtsbehörde den Entscheid oder die Verfügung
-auf, so entscheidet sie selber in der Sache. Ausnahmsweise kann sie die An gelegenheit zur neuen Entscheidung an die Vorinstanz zurückweisen.
+auf, so entscheidet sie selber in der Sache. Ausnahmsweise kann sie die Angelegenheit zur neuen Entscheidung an die Vorinstanz zurückweisen.
 2
 Der angefochtene Entscheid oder die Verfügung darf nicht zum Nachteil
-des Beschwerdeführers abgeändert werden. Vorbehalten bleibt die Steuergesetzgebung.
+des Beschwerdeführers abgeändert werden. Vorbehalten bleibt die Steuergesetzgebung sowie die Bestimmungen zum Kindes- und Erwachsenenschutz im Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 2).*
 
 4.6. Revision
 § 73
@@ -857,6 +855,8 @@ In bezug auf die Urteile des Kantonalen Steuergerichtes bleiben die besonderen V
 
 1)
 
+2)
+
 16
 
 Nach Art. 97 Absatz 1 AHVG erwachsen die Verfügungen der Ausgleichskasse
@@ -864,6 +864,7 @@ und die Entscheide der kantonalen Rekursinstanzen in Rechtskraft, sofern gegen
 diese keine Beschwerde erhoben oder eine solche abgewiesen worden ist. § 70
 VRG ist daher in diesen Beschwerdesachen nicht anwendbar. Das gleiche gilt
 nach Art. 30 Absatz 4 KUVG für Streitigkeiten auf dem Gebiet der Krankenversicherung. Genehmigung des BR unter diesem Vorbehalt am 12. März 1971.
+BGS 211.1.
 
 124.11
 § 74
@@ -933,7 +934,7 @@ oder Klage nicht ein.
 3. Verteilungsgrundsätze*
 1
 Die Prozesskosten werden in sinngemässer Anwendung der Artikel 106109 der Schweizerischen Zivilprozessordnung auferlegt. Den am verwaltungsgerichtlichen Beschwerdeverfahren beteiligten Behörden werden in
-der Regel keine Verfahrenskosten auferlegt und keine Parteientschädigungen zugesprochen oder auferlegt.*
+der Regel keine Verfahrenskosten auferlegt und keine Parteientschädigungen zugesprochen.*
 § 78* 4. Gebührentarif
 1
 Die Gerichtskosten, die Parteientschädigung sowie die Entschädigung des
@@ -997,7 +998,7 @@ Die Vollstreckungsbehörde kann von den um Vollstreckung ersuchenden
 Parteien, mit Ausnahme der hoheitlich handelnden Verwaltungen von
 Kanton und Gemeinden, die Bevorschussung oder Sicherstellung der Kosten des Vollstreckungsverfahrens verlangen. Wird die verlangte Bevorschussung oder Sicherstellung nicht geleistet, wird das Vollstreckungsverfahren eingestellt.
 3
-Die unterlegene Partei trägt in der Regel die Kosten des Vollstreckungsverfahrens.
+Die unterlegene Partei trägt in der Regel die Kosten des Vollstreckungs verfahrens.
 § 87
 V. Fristansetzung
 1
@@ -1018,7 +1019,7 @@ Fehlbaren oder Verantwortlichen an. Andernfalls erstattet sie der zuständigen B
 VII. Rechtsmittel
 1
 Gegen Vollstreckungsbefehle und gegen Anordnungen nach §§ 86 und
-88 kann innert zehn Tagen seit Eröffnung Beschwerde beim Verwaltungsgericht eingereicht werden. Die Beschwerde muss schriftlich erhoben werden; sie muss einen Antrag und eine Begründung enthalten; die Beweis mittel sind anzugeben. Fehlen diese Erfordernisse, wird auf die Beschwerde nicht eingetreten.*
+88 kann innert zehn Tagen seit Eröffnung Beschwerde beim Verwaltungsgericht eingereicht werden. Die Beschwerde muss schriftlich erhoben werden; sie muss einen Antrag und eine Begründung enthalten; die Beweismittel sind anzugeben. Fehlen diese Erfordernisse, wird auf die Beschwerde nicht eingetreten.*
 2
 Zur Begründung kann Unzuständigkeit der verfügenden Behörde, fehlende Vollstreckbarkeit oder Nichtübereinstimmung des Vollstreckungsbefehls
 mit der Verfügung geltend gemacht werden.
@@ -1117,7 +1118,7 @@ Inkrafttreten am 1. April 1971.
 21
 
 124.11
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 13.03.1977
 13.03.1977
@@ -1473,16 +1474,22 @@ Titel 6.5.
 10.03.2010
 10.03.2010
 10.03.2010
+25.01.2012
+29.08.2012
 
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2013
+01.01.2013
 
 § 77 Abs. 1
 § 78
 § 78bis
 § 79
+§ 72 Abs. 2
+§ 77 Abs. 1
 
 Änderung
 geändert
@@ -1535,14 +1542,17 @@ geändert
 totalrevidiert
 eingefügt
 totalrevidiert
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2012, 8
+GS 2012, 52
 
 23
 
 124.11
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 3 Abs. 1, b)
 § 3 Abs. 2
@@ -1832,6 +1842,7 @@ Inkrafttreten
 § 68 Abs. 3
 § 69 Abs. 1bis
 § 71 Abs. 1
+§ 72 Abs. 2
 § 73 Abs. 1
 § 75 Abs. 1
 Titel 4.7.
@@ -1844,6 +1855,7 @@ Titel 4.7.
 05.12.2007
 05.12.2007
 12.06.1994
+25.01.2012
 10.03.2010
 10.03.2010
 12.06.1994
@@ -1856,6 +1868,7 @@ Titel 4.7.
 01.04.2008
 01.04.2008
 01.08.1994
+01.01.2013
 01.01.2011
 01.01.2011
 01.08.1994
@@ -1864,6 +1877,7 @@ Titel 4.7.
 01.01.2011
 01.01.2011
 
+§ 77 Abs. 1
 § 77 Abs. 1
 § 77 Abs. 1
 § 78
@@ -1881,6 +1895,7 @@ Titel 6.5.
 
 05.12.2007
 10.03.2010
+29.08.2012
 10.03.2010
 10.03.2010
 10.03.2010
@@ -1896,6 +1911,7 @@ Titel 6.5.
 
 01.04.2008
 01.01.2011
+01.01.2013
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1941,10 +1957,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 totalrevidiert
 eingefügt
 eingefügt
 Sachüberschrift
+geändert
 geändert
 geändert
 geändert
@@ -1962,6 +1980,8 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2012, 8
+GS 2012, 52
 -
 
 25
