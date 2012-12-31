@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.1"
 title: "Loi sur l'énergie"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60281/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/60282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11405"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'énergie (LCEn)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEne), du 26 juin 19981);
@@ -32,11 +32,12 @@ CHAPITRE PREMIER
 Dispositions générales
 Buts
 
-Article premier 1Conformément au droit fédéral et dans la perspective du
+Article premier3) 1Conformément au droit fédéral et dans la perspective du
 développement durable, la présente loi vise à contribuer à un
 approvisionnement énergétique du canton suffisant, diversifié, sûr,
 économique et compatible avec les impératifs de la protection de
-l'environnement.
+l'environnement ainsi qu'à diminuer la consommation d'énergie en tendant vers
+une société à 2000 watts à l'horizon 2050.
 2
 
 Sur le plan cantonal, elle a pour buts:
@@ -54,9 +55,10 @@ dans le canton.
 
 Principes
 
-Art. 3 1Des mesures ne peuvent être ordonnées que si elles sont réalisables
+Art. 34) 1Des mesures ne peuvent être ordonnées que si elles sont réalisables
 sur le plan technique et de l'exploitation et économiquement supportables; les
-intérêts publics prépondérants doivent être préservés.
+intérêts publics prépondérants, en particulier le patrimoine des sites et des
+bâtiments, doivent être préservés.
 2
 
 Les aspects économiques seront notamment traités sur la base de calculs de
@@ -66,7 +68,6 @@ fixe périodiquement les modalités de calculs.
 
 Si des dérogations doivent être accordées, elles sont liées à des charges ou
 conditions particulières ou, à défaut, à des mesures compensatoires.
-
 o
 
 FO 2001 N 47
@@ -74,10 +75,19 @@ FO 2001 N 47
 RS 730.0
 2)
 RS 730.01
+3)
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+4)
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
 
 1
 
 740.1
+
 Obligations des
 autorités:
 1. Principe
@@ -92,9 +102,9 @@ adaptés et utilisés afin de servir de références auprès de la population et
 de l'inciter, par l'exemple, à poursuivre les buts de la présente loi.
 2. En particulier
 
-Art. 5 1En particulier, les bâtiments publics neufs, construits ou
-subventionnés par le canton, doivent satisfaire aux exigences énergétiques
-définies par le département.
+Art. 55) 1En particulier, les bâtiments publics construits, rénovés ou
+subventionnés par le canton doivent satisfaire aux exigences énergétiques
+définies par le Conseil d'Etat.
 2
 
 Si ce n'est pas le cas, ils perdent les subventions qui y sont liées.
@@ -107,11 +117,10 @@ CHAPITRE 2
 Organisation et exécution
 Grand Conseil
 
-Art. 6 Le Grand Conseil:
+Art. 66) Le Grand Conseil:
 a) approuve la conception directrice;
 b) adopte les crédits nécessaires à l'exécution de la présente loi;
-c) peut instaurer des fonds de compensation, au sens de l'article 7, alinéa 7,
-LEne.
+c) Abrogée.
 
 Conseil d'Etat
 
@@ -145,13 +154,25 @@ Département
 Art. 8 1Le département désigné par le Conseil d'Etat (ci-après: le
 département) exerce les attributions qui lui sont conférées par la présente loi et
 ses dispositions d'exécution.
+5)
+6)
+
+2
+
+er
+
+er
+
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+
+740.1
 2
 
 Il exerce toutes les attributions en matière d'énergie qui ne sont pas conférées
 par la loi à une autre autorité.
-2
-
-740.1
 3
 
 Il est habilité à exécuter les contrôles qui lui sont confiés par la législation et, à
@@ -169,14 +190,15 @@ qui sera l'organe d'exécution du département.
 Commission de
 l'énergie
 
-Art. 10 1Au début de chaque période législative, le Conseil d'Etat nomme une
-commission consultative cantonale de l'énergie (ci-après: la commission),
+Art. 107) 1Au début de chaque période législative, le Conseil d'Etat nomme
+une commission consultative cantonale de l'énergie (ci-après: la commission),
 présidée par le chef du département.
 2
 
 Le Conseil d'Etat fixe la composition et l'organisation de la commission, en
-veillant à ce qu'y soient notamment représentés les milieux politiques,
-économiques et associatifs concernés par l'énergie.
+veillant à ce qu'y soient notamment représentés les milieux de la politique, de
+l'environnement, de l'économie, des consommateurs et ceux de la technique
+concernés par l'énergie.
 3
 
 La commission est notamment chargée de:
@@ -200,7 +222,7 @@ Art. 11 Les communes participent à l'application de la présente loi.
 Commissions
 consultatives
 
-Art. 12 1Les communes peuvent se doter d'une commission consultative de
+Art. 128) 1 Les communes se dotent d'une commission consultative de
 l'énergie; les compétences de cet organe peuvent être confiées à une
 commission existante.
 2
@@ -218,6 +240,22 @@ Collaboration
 
 Art. 14 1Lorsqu'ils ordonnent l'exécution des mesures prévues dans la
 présente loi, le département et le service s'assurent de la collaboration des
+
+7
+8
+
+er
+
+er
+
+Teneur selon L du 1 novembre 2011 (FO 2011 N°45) avec effet au 1 janvier 2013
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N°45) avec effet au 1 janvier 2013
+
+3
+
+740.1
 communes, d'autres services concernés de l'administration cantonale, ainsi
 que d'organisations privées.
 2
@@ -228,9 +266,7 @@ surveillance.
 
 Ils collaborent avec les autres cantons dans le but d'harmoniser autant que
 possible les mesures.
-3
 
-740.1
 CHAPITRE 3
 Planification énergétique
 Renseignements
@@ -246,17 +282,18 @@ A cet effet, le service est habilité à demander les renseignements nécessaire
 Conception
 directrice
 
-Art. 16 1La conception directrice établit les principes fondamentaux de la
+Art. 169) 1La conception directrice établit les principes fondamentaux de la
 politique énergétique cantonale et définit l'évolution souhaitée. Elle tient
 compte de la politique énergétique de la Confédération.
 2
 
-Elle est définie par le Conseil d'Etat et, en particulier, décrit la situation du
-canton en matière énergétique, fixe les objectifs de la politique énergétique
-cantonale et en définit les mesures d'application nécessaires.
+Définie par le Conseil d'Etat, elle décrit la situation du canton en matière
+énergétique, fixe les objectifs et les étapes de la politique énergétique
+cantonale pour atteindre une société à 2000 watts et définit les mesures
+d'application nécessaires.
 3
 
-Elle est approuvée par le Grand Conseil et lie ensuite les autorités cantonale
+Elle est approuvée par le Grand Conseil et lie ensuite les autorités cantonales
 et communales.
 Plan cantonal de
 l'énergie et plans
@@ -264,9 +301,10 @@ communaux des
 énergies:
 1. Etablissement
 
-Art. 17 1Le plan cantonal de l'énergie et les plans communaux des énergies
-sont présentés sous forme de rapports et de cartes définissant, dans les
-grandes lignes pour le plan cantonal, les zones énergétiques.
+Art. 1710) 1Le plan cantonal de l'énergie et les plans communaux des énergies
+sont des plans directeurs présentés sous forme de rapports et de cartes
+définissant, dans les grandes lignes pour le plan cantonal, les zones
+énergétiques.
 Ces plans sont établis en tenant compte des critères relatifs à:
 a) l'économie énergétique, en particulier les infrastructures existantes et les
 aspects économiques;
@@ -277,14 +315,38 @@ e) le maintien d'activités dans les régions périphériques.
 
 2. Approbation
 
-Art. 18 1Le plan cantonal de l'énergie, établi par le service en collaboration
+Art. 1811) 1Le plan cantonal de l'énergie, établi par le service en collaboration
 avec la commission, est soumis par le département au Conseil d'Etat, pour
 approbation.
+
+9)
+
+er
+
+er
+
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+11)
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+10)
+
+4
+
+740.1
 2
 
 Sur cette base, les communes ou groupements de communes concernés ont
-la possibilité d'établir leur plan des énergies, soumis à l'approbation du Conseil
-d'Etat.
+la possibilité d'établir leur plan des énergies, soumis à l'approbation du
+département.
+3
+
+Si les conditions l'exigent, le Conseil d'Etat peut obliger une commune à
+établir son plan.
 Zones
 énergétiques
 
@@ -299,8 +361,6 @@ a) zones d'énergie de réseau;
 b) zones d'incitation pour
 consommation d'énergie;
 
-4
-
 d'autres
 
 systèmes
@@ -313,7 +373,6 @@ ou
 
 de
 
-740.1
 c) zones sans spécification.
 3
 
@@ -323,25 +382,19 @@ Obligation de
 raccordement:
 1. Principe
 
-Art. 20 1Sur le territoire des zones d'énergie de réseau, le plan communal
-des énergies peut prescrire l'obligation aux propriétaires de raccorder leurs
-bâtiments au réseau de chauffage à distance correspondant, à condition que
-ce réseau soit sous contrôle d'une collectivité publique ou des consommateurs
-eux-mêmes et qu'il soit alimenté par des énergies renouvelables ou des rejets
-de chaleur. Le cas échéant, cette obligation s'applique exclusivement aux
-bâtiments qui ont été construits ou qui ont subi une transformation importante
-alors qu'ils se situaient dans une zone d'énergie de réseau avec chauffage à
-distance.
+Art. 2012) 1Sur le territoire des zones d'énergie de réseau, la commune peut
+prescrire aux propriétaires qui ne satisfont pas à leurs propres besoins par des
+énergies renouvelables l'obligation de raccorder leurs bâtiments au réseau de
+chauffage à distance correspondant, aux conditions cumulatives suivantes:
+a) le réseau de chauffage à distance est alimenté par des énergies
+renouvelables ou par des rejets de chaleur;
+b) le raccordement est, dans la durée, justifié économiquement pour le
+propriétaire, notamment lors d'un changement de chaudière.
 2
-
-Les zones de raccordement obligatoire sont soumises, par analogie, à la
-procédure d'adoption des plans d'affectation, prévue par la loi cantonale sur
-l'aménagement du territoire.
-3
 
 Les prix de l'énergie sont soumis à l'approbation du département.
 
-4
+3
 
 Les propriétaires des immeubles raccordés sont
 gratuitement la pose des conduites dans leur terrain.
@@ -350,14 +403,17 @@ tenus
 
 d'autoriser
 
+4
+
+Abrogé.
+
 2. Intérêt régional
 ou
 intercommunal
 
-Art. 21 En cas d'intérêt régional ou intercommunal, le plan cantonal de
-l'énergie peut prescrire l'obligation de raccordement à un réseau de chauffage
-à distance, pour autant qu'il soit alimenté par des énergies renouvelables ou
-des rejets de chaleur.
+Art. 2113) En cas d'intérêt régional ou intercommunal, le Conseil d'Etat peut
+prescrire, dans l'esprit de l'article 20 appliqué par analogie, l'obligation de
+raccordement à un réseau de chauffage à distance.
 
 3. Dispense
 
@@ -368,17 +424,33 @@ dispensés de l'obligation de raccordement.
 Obligation de
 consommation
 
-Art. 23 1Dans une zone d'énergie de réseau avec raccordement obligatoire à
-un réseau de chauffage à distance alimenté par des énergies renouvelables ou
-des rejets de chaleur, les bâtiments couvrent leurs besoins de chaleur de
-manière prépondérante par l'agent énergétique fourni par le réseau
-correspondant:
+Art. 2314) 1En cas de raccordement obligatoire à un réseau de chauffage à
+distance alimenté par des énergies renouvelables ou des rejets de chaleur, les
+bâtiments couvrent leurs besoins de chaleur de manière prépondérante par
+l'agent énergétique fourni par le réseau correspondant:
 a) dès leur occupation pour les bâtiments neufs;
+12)
+
+er
+
+er
+
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+14)
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+13)
+
+5
+
+740.1
 b) dans un délai fixé d'un commun accord entre le fournisseur et le preneur
-d'énergie, mais au plus tard lors du renouvellement des installations de
-production de chaleur, pour les bâtiments qui ont été construits ou qui ont
-subi une transformation importante, alors qu'ils se situaient dans une zone
-d'énergie de réseau avec chauffage à distance.
+d'énergie, mais au plus tard, pour les bâtiments existants, lors du
+renouvellement des installations de production de chaleur.
 2
 
 Les professionnels de la branche sont tenus de rappeler à leurs clients les
@@ -390,9 +462,6 @@ Art. 24 La conception directrice, le plan cantonal de l'énergie et, le cas
 échéant, les plans communaux des énergies feront l'objet d'un examen
 périodique; ils seront adaptés si besoin est.
 
-5
-
-740.1
 CHAPITRE 4
 Promotion
 Informations et
@@ -458,28 +527,34 @@ b) d'augmenter l'efficacité énergétique;
 c) de récupérer les rejets de chaleur;
 d) d'utiliser des énergies renouvelables;
 e) de réduire la pollution due à l'énergie.
-Bonus sur
-l'utilisation du sol
-
-Art. 29 1Les bâtiments neufs ou rénovés au bénéfice d'un label de qualité
-énergétique officiel, notamment le label MINERGIE, peuvent bénéficier d'un
-bonus jusqu'à 10% sur l'indice d'utilisation du sol maximal fixé par le règlement
-communal, pour autant que le requérant en fasse la demande.
-2
-
-Le bonus peut être octroyé par les autorités compétentes:
-
-a) sur la base d'une disposition du règlement d'aménagement communal, du
-plan spécial ou du plan de quartier, le prévoyant;
-b) par le biais de dérogations au sens de la loi sur les constructions.
 6
 
 740.1
+
+Bonus sur
+l'utilisation du sol
+
+Art. 2915) 1Les bâtiments neufs ou rénovés au bénéfice d'un label de qualité
+énergétique officiel peuvent bénéficier d'un bonus allant jusqu'à 10% de l'indice
+d'utilisation du sol maximal ou de la densité maximale fixés par le règlement
+d'aménagement communal.
+2
+
+Si, en raison de l'isolation thermique, l'épaisseur du mur extérieur et celle du
+toit dépassent 35 centimètres, l'adéquation des projets aux autres critères
+d'implantation et de dimensionnement des bâtiments fixés par le règlement
+d'aménagement communal pourra être calculée sur la base d'une épaisseur
+maximale de 35 centimètres.
 3
 
-Dans les zones régies par un autre moyen que l'indice d'utilisation, une
-mesure d'incitation équivalente pourra être accordée selon la procédure définie
-à l'alinéa 2.
+Le département se prononce sur la demande de bonus et sur le calcul des
+critères d'implantation et de dimensionnement selon la procédure prévue en
+matière de dérogations par la loi sur les constructions.
+4
+
+Les mesures d'incitation mentionnées aux alinéas 1 et 2 peuvent être fixées
+dans le règlement d'aménagement communal, ainsi que dans un plan spécial
+ou un plan de quartier.
 
 CHAPITRE 5
 Approvisionnement énergétique
@@ -538,29 +613,48 @@ l'environnement, la biomasse, dont le bois, l'énergie éolienne et les ordures.
 Installations
 productrices
 d'électricité
-alimentées aux
-combustibles
-fossiles
 
-Art. 32 1La construction ou la transformation d'une installation productrice
-d'électricité, alimentée aux combustibles fossiles, est soumise à autorisation
-(art. 6 LEne).
+Art. 3216) 1La construction ou la transformation d'une installation productrice
+d'électricité alimentée aux combustibles fossiles (art. 6 LEne) ou utilisant des
+énergies renouvelables est soumise à autorisation.
+
+15)
+16)
+
+er
+
+er
+
+Teneur selon L du 1 novembre 2011 (FO 2011 N°45) avec effet au 1 janvier 2013
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+
+7
+
+740.1
 2
 
-L'autorisation ne sera accordée que si la preuve a été apportée par le
-requérant que la majorité des rejets de chaleur est utilisée selon l'état de la
-technique.
+Pour les installations générant des rejets thermiques, l'autorisation ne sera
+accordée que si la preuve a été apportée par le requérant que les rejets de
+chaleur sont utilisés selon l'état de la technique.
 3
 
-Ne sont pas soumises à autorisation les installations de secours et les
-installations non raccordées au réseau électrique.
+Les installations de secours et les installations non raccordées au réseau
+électrique sont autorisées sans obligation d’utiliser les rejets thermiques; les
+installations de faible importance ne sont pas soumises à autorisation.
+Art. 32a17) Toute construction de centrales thermoélectriques à énergie
+fossile doit faire l'objet d'une autorisation prise sous la forme d'un décret du
+Grand Conseil soumis au référendum populaire facultatif si 35 de ses
+membres en décident ainsi (art. 42, al. 3, let. g, de la Constitution de la
+République et Canton de Neuchâtel (Cst. NE)).
 Conditions de
 raccordement des
 producteurs
 indépendants
 
-Art. 33 1Les entreprises, chargées de l'approvisionnement énergétique de la
-collectivité, sont tenues de reprendre les surplus d'énergie produits par les
+Art. 3318) 1Les entreprises, chargées de l'approvisionnement énergétique de
+la collectivité, sont tenues de reprendre les surplus d'énergie produits par les
 producteurs indépendants.
 2
 
@@ -568,17 +662,15 @@ Les conditions de reprise et les modèles de rétribution sont fixés par le dro
 fédéral.
 3
 
-Le département est compétent pour:
+Abrogé.
 
-a) dans des cas isolés, réduire le tarif de reprise, de façon appropriée, s'il y a
-disproportion manifeste entre son taux et les coûts de production (art. 7, al.
-4, LEne);
+Lignes électriques
+et conduites de
+gaz
 
-7
+Art. 33a19) Le Conseil d'Etat pourvoit à l'application de la législation fédérale
+en matière de lignes électriques et de conduites de gaz.
 
-740.1
-b) en cas de litige, fixer les conditions de raccordement des producteurs
-indépendants (art. 7, al. 6, LEne).
 Couplage chaleurforce
 
 Art. 34 1Le couplage chaleur-force (ou cogénération) désigne des
@@ -611,6 +703,26 @@ valorisés par méthanisation.
 
 CHAPITRE 6
 Utilisation économe et rationnelle de l'énergie
+
+17)
+
+er
+
+er
+
+Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+19)
+er
+er
+Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+18)
+
+8
+
+740.1
 Mesures
 
 Art. 37 1Dans le but d'utiliser l'énergie de manière économe et rationnelle et
@@ -631,48 +743,123 @@ transformation, une rénovation ou un changement d'affectation importants et
 soumis à autorisation; elles s'appliquent également dans les cas de
 remplacement d'installations et d'éléments de construction.
 Conception des
-constructions
+constructions:
+1. Principe
 
-Art. 38 1Dans les limites des contraintes architecturales et urbanistiques, les
-bâtiments sont conçus de manière à favoriser l'utilisation de l'énergie solaire
-passive et active, notamment par l'orientation de la construction, la répartition
-et la proportion des ouvertures vitrées, ainsi que par le choix des matériaux.
+Art. 3820) 1Dans les limites des contraintes architecturales et urbanistiques,
+les bâtiments sont conçus de manière à favoriser l'utilisation de l'énergie
+solaire passive et active, notamment par l'orientation de la construction, la
+répartition et la proportion des ouvertures vitrées, ainsi que par le choix des
+matériaux.
 2
-
-Les nouveaux bâtiments seront conçus afin qu'au maximum 80% de la
-demande d'énergie thermique admissible soit couvert par des énergies nonrenouvelables; le solde pourra provenir notamment de mesures constructives
-visant à réduire la demande d'énergie de chauffage, de rejets ou récupération
-de chaleur, d'énergies renouvelables.
-
-8
-
-740.1
-3
 
 Afin d'encourager l'utilisation des énergies renouvelables, des dérogations à
 la loi sur les constructions et ses règlements peuvent être accordées, de cas
 en cas et exceptionnellement, par le département qui procédera à la pesée de
 tous les intérêts en présence.
-Qualité des
-bâtiments
-existants
-
-Art. 39 1Les bâtiments d'habitation et de services sont caractérisés par leur
-indice de dépense d'énergie thermique. Pour les bâtiments d'habitation où il
-existe au moins cinq utilisateurs d'une installation de chauffage central, ainsi
-que pour les bâtiments de services, cet indice doit être communiqué, sur
-demande, à l'autorité compétente.
-2
-
-Le Conseil d'Etat fixe les valeurs admissibles de dépense d'énergie thermique
-en fonction du type de construction et de chauffage, de l'affectation et de l'âge
-des bâtiments.
 3
 
-Pour les bâtiments dont l'indice réel est manifestement trop élevé, le
-propriétaire est informé par l'autorité compétente qui lui recommande de
-prendre des mesures adaptées et supportables, dans un délai raisonnable,
-permettant de réduire leur consommation.
+Abrogé.
+
+2. Nouveaux
+bâtiments
+
+Art. 38a21) 1Les nouveaux bâtiments seront conçus afin qu'au maximum 80%
+de la demande d'énergie thermique admissible soit couvert par des énergies
+non-renouvelables; le solde pourra provenir notamment de mesures
+constructives visant à réduire la demande d'énergie de chauffage, de rejets ou
+récupération de chaleur, d'énergies renouvelables.
+2
+
+Les nouveaux bâtiments seront équipés de capteurs solaires thermiques
+couvrant la majorité des besoins annuels d'eau chaude sanitaire ou de
+panneaux photovoltaïques permettant de fournir une prestation équivalente.
+Sauf exception, d'éventuelles dérogations ne seront accordées que si des
+mesures compensatoires sur l'enveloppe sont adoptées ou si d'autres énergies
+renouvelables sont utilisées.
+3
+
+Ces installations et mesures ne sont pas prises en compte dans le calcul de
+l'alinéa premier.
+Détermination des
+performances
+énergétiques des
+bâtiments
+1. Méthodes
+reconnues et
+conditions
+
+Art. 3922) 1Le certificat énergétique cantonal des bâtiments (CECB®) reconnu
+au plan national est déclaré certificat officiel cantonal permettant l'octroi de
+subvention. Celui-ci, ainsi que le certificat Display® sont établis par un expert
+agréé et répartissent les bâtiments en classes d'efficacité.
+2
+
+Les propriétaires doivent déterminer les performances énergétiques des
+bâtiments suivants pour lesquels un permis de construire a été délivré avant le
+1er janvier 1990:
+
+20)
+
+er
+
+er
+
+Teneur selon L du 1 novembre 2011 (FO 2011 N°45) avec effet au 1 janvier 2013
+er
+er
+Introduit par L du 1 novembre 2011 (FO 2011 N°45) avec effet au 1 janvier 2013
+22)
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N°45) avec effet au 1 janvier 2013
+21)
+
+9
+
+740.1
+a) les bâtiments dont la surface de référence énergétique totale dépasse les
+1000m2;
+b) les bâtiments d'habitation où il existe au moins cinq utilisateurs d'une
+installation de chauffage central.
+3
+
+Les propriétaires qui sollicitent une subvention cantonale pour des mesures
+visant à améliorer l'efficacité énergétique de leur bâtiment doivent faire établir
+un CECB®.
+4
+
+Le Conseil d'Etat peut définir les conditions dans lesquelles l'établissement
+d'un CECB® ou d'un Display® au sens des alinéas 2 et 3 n'est pas obligatoire.
+2. Frais
+
+Art. 39a23) Les frais de détermination des performances énergétiques des
+bâtiments sont à la charge des propriétaires.
+
+3. Assainissement
+
+Art. 39b24) Lorsque la classe d'efficacité d'un bâtiment est mauvaise, le
+service adresse à son propriétaire des recommandations visant à ce que le
+bâtiment soit assaini de manière significative.
+
+4. Affichage
+
+Art. 39c25) Pour les grands bâtiments du secteur public, les documents
+déterminant les performances énergétiques doivent être affichés de manière
+visible pour le public.
+
+Communication
+des performances
+énergétiques
+
+Art. 39d26) 1Lors de l'aliénation et de la mise en location des bâtiments ayant
+fait l'objet d'une détermination des performances énergétiques au sens de
+l'article 39, les documents correspondants doivent être communiqués aux
+intéressés.
+2
+
+Ils doivent être mentionnés dans les actes authentiques portant sur l'aliénation
+des bâtiments, ainsi que dans les contrats de bail.
 Enveloppe des
 constructions
 
@@ -687,18 +874,46 @@ demande d'énergie thermique.
 Chauffage et eau
 chaude
 
-Art. 41 1Les installations de chauffage et de préparation d'eau chaude seront
-conçues, montées et exploitées conformément à l'état de la technique, de
-manière à assurer une consommation d'énergie aussi limitée que possible et à
-éviter les nuisances.
+Art. 4127) 1Les installations de chauffage et de préparation d'eau chaude
+seront conçues, montées et exploitées conformément à l'état de la technique,
+de manière à assurer une consommation d'énergie aussi limitée que possible
+et à éviter les nuisances.
 2
 
 Le Conseil d’Etat édicte des dispositions sur le décompte individuel des frais
-de chauffage et d'eau chaude sanitaire dans les bâtiments neufs.
+de chauffage et d'eau chaude sanitaire dans les bâtiments neufs et lors de
+rénovations d'envergure.
 3
 
 Il peut en édicter sur le chauffage de plein air.
 
+23)
+
+er
+
+er
+
+Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+er
+er
+Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+25)
+er
+er
+Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+26)
+er
+er
+Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+27)
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+24)
+
+10
+
+740.1
 Aération des
 locaux
 
@@ -723,33 +938,12 @@ assurer une consommation d'énergie aussi limitée que possible.
 
 Les installations existantes peuvent être maintenues, mais doivent être
 entretenues et exploitées conformément à l'état de la technique.
-
-9
-
-740.1
 Réfrigération,
 humidification des
 locaux
 
-Art. 44 1Le montage d'installations de réfrigération et/ou d'humidification, de
-locaux est soumis à autorisation; elle n'est accordée que si:
-a) toutes les mesures constructives adéquates (protections solaires actives,
-capacité d'accumulation thermique) sont appliquées,
-b) l'installation répond à un besoin.
-2
+Art. 4428)
 
-Le besoin est établi, notamment lorsque l'affectation d'un bâtiment ou de
-certaines de ses parties, leur emplacement ou leur protection contre les
-nuisances rendent de telles installations nécessaires; la preuve du besoin sera
-apportée, conformément à l'état de la technique.
-3
-
-L'autorisation fixe, dans chaque cas, les conditions particulières d'exploitation,
-telles que l'installation d'un dispositif de récupération de chaleur.
-4
-
-Les installations de faible puissance peuvent être exemptées de la procédure
-d'autorisation.
 Récupération de
 chaleur
 
@@ -765,12 +959,68 @@ Art. 46 Lors de la conception, de la réalisation et de l'exploitation de toutes
 installations électriques, on tiendra compte des mesures relatives à l'utilisation
 rationnelle de l'énergie, conformément à l'état de la technique.
 
+Éclairage public
+
+Art. 46a29) 1Les nouveaux réseaux d'éclairage public ainsi que les
+installations renouvelées doivent correspondre à l'état de la technique en
+matière d'efficacité énergétique.
+2
+
+Le Conseil d'Etat peut prescrire des principes et des valeurs cibles à
+respecter.
+Éclairage
+publicitaire ou
+privé
+
+Art. 46b30) Les communes peuvent introduire, dans leur règlement des
+constructions (art. 25, al. 1, let. g LConstr.), les exigences à respecter en
+matière d'illumination de façades, de vitrines et de terrains de sport,
+d'enseignes et de réclames lumineuses, ainsi que pour tout autre éclairage
+extérieur privé visible au loin et, en particulier, fixer les conditions en matière
+d'efficacité énergétique.
+
 Chauffage
 électrique
 
-Art. 47 L'installation d'un chauffage électrique fixe à résistance est soumise à
-autorisation.
+Art. 4731) 1Les chauffages électriques fixes à résistance pour le chauffage des
+bâtiments sont interdits dès le 1er janvier 2030.
+2
 
+Le montage de nouveaux chauffages électriques fixes à résistance pour le
+chauffage principal ou d'appoint des bâtiments est interdit.
+
+28)
+
+er
+
+er
+
+Abrogé par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+er
+er
+Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+30)
+er
+er
+Introduit par L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+31)
+er
+er
+Teneur selon L du 1 novembre 2011 (FO 2011 N° 45) avec effet au 1 janvier 2013
+29)
+
+11
+
+740.1
+3
+
+Il est interdit de remplacer un chauffage électrique fixe à résistance alimentant
+un système de distribution de chaleur par eau par un chauffage électrique fixe
+à résistance.
+4
+
+Les chauffages à résistance de secours sont admis dans la mesure définie
+par le Conseil d'Etat.
 Piscines chauffées Art. 48
 
 Lors de la construction, du renouvellement ou de la transformation
@@ -800,13 +1050,9 @@ où ils ne font plus partie d'un groupe, leurs bâtiments et installations doive
 satisfaire aux exigences particulières de la présente loi.
 Transports
 
-10
-
 Art. 50 1Les infrastructures, installations, véhicules et appareils servant aux
 transports publics et individuels de personnes et de marchandises doivent être
 conçus, montés et exploités conformément à l'état de la technique, de manière
-
-740.1
 à assurer une utilisation rationnelle de l'énergie et à diminuer les atteintes à
 l'environnement.
 2
@@ -838,6 +1084,10 @@ Utilisation du fonds Art. 53
 
 Le Conseil d'Etat décide de l'utilisation du fonds, conformément à sa
 destination.
+
+12
+
+740.1
 2
 
 Le résumé des comptes est publié chaque année avec le compte général de
@@ -849,15 +1099,15 @@ couverts par un crédit porté au budget de l'Etat.
 
 CHAPITRE 8
 Emoluments et recours
-Emoluments
+Émoluments
 
 Art. 55 Les décisions des autorités cantonales sont soumises à émolument.
 
 Recours
 
-Art. 563) 1Les décisions des communes et du service sont susceptibles d'un
+Art. 5632) 1Les décisions des communes et du service sont susceptibles d'un
 recours auprès du département, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19794).
+juridiction administratives (LPJA), du 27 juin 197933).
 2
 
 Les décisions du département et du Conseil d'Etat sont susceptibles d'un
@@ -867,7 +1117,7 @@ CHAPITRE 9
 Dispositions pénales, transitoires et finales
 Contraventions
 
-Art. 575) 1Les infractions à la présente loi et à ses dispositions d'exécution
+Art. 5734) 1Les infractions à la présente loi et à ses dispositions d'exécution
 sont punies de l'amende jusqu'à 40.000 francs.
 2
 
@@ -875,23 +1125,8 @@ La tentative et la complicité sont punissables.
 
 3
 
-Abrogé
+Abrogé.
 
-3)
-4)
-5)
-
-er
-
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-RSN 152.130
-Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-er
-45) avec effet au 1 janvier 2011
-
-11
-
-740.1
 Infraction commise Art. 58
 dans la gestion
 morale,
@@ -930,10 +1165,25 @@ Art. 60 Les dispositions de la présente loi sont applicables aux projets de
 construction dont la procédure d'autorisation n'est pas engagée au moment de
 l'entrée en vigueur de la loi.
 
+32)
+
+er
+
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+RSN 152.130
+34)
+Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+er
+45) avec effet au 1 janvier 2011
+33)
+
+13
+
+740.1
 Abrogation du
 droit antérieur
 
-Art. 61 La loi sur l'énergie, du 22 octobre 19806), est abrogée dès l'entrée en
+Art. 61 La loi sur l'énergie, du 22 octobre 198035), est abrogée dès l'entrée en
 vigueur de la présente loi.
 
 Promulgation
@@ -955,9 +1205,9 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 22 août 2001.
 L'entrée en vigueur est fixée avec effet au 1er janvier 2002.
 
-6)
+35)
 
-12
+14
 
 RLN VII 904
 
@@ -989,7 +1239,7 @@ Planification énergétique
 Renseignements ............................................................................
 Conception directrice .....................................................................
 Plan cantonal de l'énergie et plans communaux des énergies
-1. Etablissement ............................................................................
+1. Établissement ............................................................................
 2. Approbation ...............................................................................
 Zones énergétiques .......................................................................
 Obligation de raccordement
@@ -1008,9 +1258,10 @@ Bonus sur l'utilisation du sol .................................................
 CHAPITRE 5
 Approvisionnement énergétique
 Principes d'approvisionnement .......................................................
-Energies indigènes .........................................................................
+Energies indigènes ........................................................................
 Installations productrices d'électricité alimentées aux combustibles
 fossiles ...........................................................................................
+Conditions de raccordement des producteurs indépendants ..........
 
 Article
 1
@@ -1049,43 +1300,55 @@ Article
 30
 31
 32
-
-13
+33
+15
 
 740.1
-
-14
-
-Conditions de raccordement des producteurs indépendants ..........
+Lignes électriques et conduites de gaz
 Couplage chaleur-force ..................................................................
 Stations d'épuration .......................................................................
-Compostage ...................................................................................
-
-33
-34
-35
-36
-
+Compostage ..................................................................................
 CHAPITRE 6
 Utilisation économe et rationnelle de l'énergie
 Mesures .........................................................................................
-Conception des constructions ........................................................
-Qualité des bâtiments existants ......................................................
+Conception des constructions
+1. Principe .....................................................................................
+2. Nouveaux bâtiments ..................................................................
+Détermination des performances énergétiques des bâtiments
+1. Méthodes reconnues et conditions .............................................
+2. Frais ..........................................................................................
+3. Assainissement .........................................................................
+4. Affichage ...................................................................................
+Communication des performances énergétiques ...........................
 Enveloppe des constructions .........................................................
 Chauffage et eau chaude ...............................................................
-Aération des locaux ........................................................................
+Aération des locaux .......................................................................
 Ventilation et climatisation ..............................................................
 Réfrigération, humidification des locaux .........................................
 Récupération de chaleur ................................................................
 Installations électriques ..................................................................
+Éclairage public ..............................................................................
+Éclairage publicitaire ou privé ........................................................
 Chauffage électrique ......................................................................
 Piscines chauffées .........................................................................
 Gros consommateurs .....................................................................
 Transports ......................................................................................
 
+16
+
+33a
+34
+35
+36
+
 37
 38
+38a
 39
+39a
+39b
+39c
+39d
 40
 41
 42
@@ -1093,6 +1356,8 @@ Transports .....................................................................
 44
 45
 46
+46a
+46b
 47
 48
 49
