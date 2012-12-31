@@ -5,26 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/244"
 title: "Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de longueur (OIMLo)"
 short: "OIMLo"
 lang: "fr"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/244/20061030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-244-20061030-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/244/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-244-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance du DFJP
-sur les instruments de mesure de longueurs
+sur les instruments de mesure de longueur
 
 941.201
 
-du 19 mars 2006 (Etat le 2 mai 2006)
+du 19 mars 2006 (Etat le 1er janvier 2013)
 
-Le Département fédéral de justice et police,
-vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
-vu les art. 5, al. 2, 7, al. 1, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de
-l’ordonnance du 15 février 2006 sur les instruments de mesure2 (ordonnance sur
-les instruments de mesure),
-vu l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté
-européenne relatif à la reconnaissance mutuelle en matière d’évaluations
-de la conformité3,
+Le Département fédéral de justice et police (DFJP),
+vu les art. 5, al. 2, 8, al. 2, 11, al. 2, 16, al. 2, 17, al. 2, 24, al. 3, et 33 de
+l’ordonnance du 15 février 2006 sur les instruments de mesure (ordonnance sur les
+instruments de mesure)1,2
 arrête:
 
 Section 1
@@ -38,7 +34,7 @@ Objet
 La présente ordonnance fixe:
 a.
 
-les exigences afférentes aux instruments de mesure de longueurs;
+les exigences afférentes aux instruments de mesure de longueur;
 
 b.
 
@@ -60,7 +56,7 @@ les mesures matérialisées de longueur;
 
 b.
 
-les instruments de mesure de longueurs;
+les instruments de mesure de longueur;
 
 c.
 
@@ -82,24 +78,25 @@ g.
 
 les installations de mesure de profils pour véhicules et ensembles de véhicules.
 
-RO 2006 1433
-1
-RS 941.20
-2
-RS 941.210
-3
-RS 0.946.526.81
-
-1
-
-941.201
 Art. 3
-
-Commerce
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
+
+RO 2006 1433
+1
+RS 941.210
+2
+Nouvelle teneur selon le ch. I 1 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
+
+1
+
+941.201
+
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
 a.
 
 mesure matérialisée de longueur: un instrument de mesure comportant des
@@ -107,8 +104,8 @@ repères d’échelle dont les distances sont données en unités de longueur l�
 
 b.
 
-instrument de mesure de longueurs: un instrument pour la détermination de
-la longueur de matériaux de type cordage tels que textiles, bandes et câbles
+instrument de mesure de longueur: un instrument pour la détermination de la
+longueur de matériaux de type cordage tels que textiles, bandes et câbles
 pendant un mouvement de déplacement du produit à mesurer;
 
 c.
@@ -160,13 +157,14 @@ Art. 6
 
 Procédures de mise sur le marché
 
-1 La conformité des mesures matérialisées de longueur avec les exigences essentiel-
+1 La conformité des mesures matérialisées de longueur avec les exigences essen-
 
-les mentionnées à l’art. 5 peut être évaluée et certifiée au choix du fabricant selon
+tielles mentionnées à l’art. 5 peut être évaluée et certifiée au choix du fabricant selon
 l’une des procédures suivantes prévues à l’annexe 2 de l’ordonnance sur les instruments de mesure:
+
 2
 
-Instruments de mesure de longueur
+Instruments de mesure de longueur. O du DFJP
 
 941.201
 
@@ -200,15 +198,15 @@ suffisante pour des lots et des ensembles, la présente disposition s’applique
 mesures matérialisées de longueur.
 
 Section 3
-Instruments de mesure de longueurs et instruments
-de mesure multidimensionnelle
+Instruments de mesure de longueur et instruments de mesure
+multidimensionnelle
 Art. 7
 
 Exigences essentielles
 
-1 Les instruments de mesure de longueurs doivent répondre aux exigences essentiel-
+1 Les instruments de mesure de longueur doivent répondre aux exigences essen-
 
-les fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure et à
+tielles fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure et à
 l’annexe 2, let. A et B, de la présente ordonnance.
 2 Les instruments de mesure multidimensionnelle doivent répondre aux exigences
 
@@ -240,15 +238,14 @@ c.
 examen de type (module B) complété par la déclaration de conformité au
 type sur la base d’une vérification du produit (module F);
 
+d.
+
+déclaration de conformité sur la base d’une assurance de la qualité du procédé de fabrication (module D1);
 3
 
 941.201
 
-Commerce
-
-d.
-
-déclaration de conformité sur la base d’une assurance de la qualité du procédé de fabrication (module D1);
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 e.
 
@@ -322,7 +319,7 @@ vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les i
 vérification et complétée par une procédure de contrôle par l’utilisateur
 selon l’annexe 7, ch. 5, de l’ordonnance sur les instruments de mesure.
 
-Instruments de mesure de longueur
+Instruments de mesure de longueur. O du DFJP
 
 Section 4
 
@@ -389,7 +386,7 @@ en outre appliquer une procédure de contrôle selon l’annexe 7, ch. 5, de l�
 
 941.201
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Section 6
 
@@ -452,7 +449,7 @@ les instruments de mesure, effectuée tous les deux ans par un office cantonal d
 
 6
 
-Instruments de mesure de longueur
+Instruments de mesure de longueur. O du DFJP
 
 941.201
 
@@ -487,7 +484,7 @@ lors du contrôle officiel d’un instrument de mesure effectué en dehors de la
 a.
 
 celles fixées aux annexes 1, 2, 5 et 6 de la présente ordonnance dans le cas
-des instruments de mesure de longueurs selon les sections 2, 3, 6 et 7;
+des instruments de mesure de longueur selon les sections 2, 3, 6 et 7;
 
 b.
 
@@ -506,25 +503,25 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 8 avril 1991 sur les instruments de mesure de longueur4 est abrogée.
+L’ordonnance du 8 avril 1991 sur les instruments de mesure de longueur3 est abrogée.
+Art. 25
 
-4
+Dispositions transitoires
+
+1 Les instruments de mesure de longueur vérifiés avant l’entrée en vigueur de la
+
+présente ordonnance peuvent continuer d’être vérifiés. Lors de la vérification ulté3
 
 [RO 1991 1306, 1997 2761 ch. II let. a]
 
 7
 
 941.201
-Art. 25
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Dispositions transitoires
-
-1 Les instruments de mesure de longueurs vérifiés avant l’entrée en vigueur de la
-
-présente ordonnance peuvent continuer d’être vérifiés. Lors de la vérification ultérieure, ils doivent respecter les erreurs maximales tolérées conformément aux dispositions antérieures.
-2 Les instruments de mesure de longueurs approuvés selon le droit antérieur peuvent
+rieure, ils doivent respecter les erreurs maximales tolérées conformément aux dispositions antérieures.
+2 Les instruments de mesure de longueur approuvés selon le droit antérieur peuvent
 
 être mis en service et vérifiés initialement selon l’annexe 5, ch. 2, de l’ordonnance
 sur les instruments de mesure pendant dix ans à partir de l’entrée en vigueur de la
@@ -544,7 +541,7 @@ La présente ordonnance entre en vigueur le 30 octobre 2006.
 
 941.201
 
-Instruments de mesure de longueur
+Instruments de mesure de longueur. O du DFJP
 
 Annexe 1
 (art. 5)
@@ -622,22 +619,18 @@ zéro
 
 zéro
 
-S: classe spéciale pour rubans à mesurer
-les réservoirs
-Pour chaque tranche de 30 m de longueur
-lorsque le ruban est appuyé sur une surface plate
-
-1,5
+S: classe spéciale pour rubans à mesurer les réser- 1,5
+voirs
+Pour chaque tranche de 30 m de longueur lorsque le
+ruban est appuyé sur une surface plate
 
 zéro
 
 zéro
 
-(1)
-(2)
+(1) S’applique aux combinaisons ruban/sonde.
+(2) Si la longueur nominale du ruban est supérieure à 30 m, les EMT peuvent être
 
-S’applique aux combinaisons ruban/sonde.
-Si la longueur nominale du ruban est supérieure à 30 m, les EMT peuvent être
 augmentées de 0,75 mm pour chaque tranche de 30 m de longueur de ruban.
 
 9
@@ -645,7 +638,7 @@ augmentées de 0,75 mm pour chaque tranche de 30 m de longueur de ruban.
 941.201
 2.2
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Les rubans d’immersion peuvent aussi être des classes I ou II, auquel cas,
 pour toute longueur entre deux repères d’échelle, l’une sur la sonde et l’autre
@@ -656,8 +649,7 @@ entre deux repères d’échelle consécutifs et la différence maximale tolér�
 entre les longueurs de deux intervalles consécutifs sont indiquées dans le
 tableau 2 ci-dessous.
 Tableau 2
-Longueur i
-de l’intervalle
+Longueur i de l’intervalle
 
 Erreur maximale tolérée ou différence maximale tolérée en mm,
 en fonction de la classe d’exactitude
@@ -686,6 +678,7 @@ i ≤ 1 mm
 Dans le cas d’un mètre pliant, le joint entre deux éléments ne doit pas causer
 d’erreurs, supplémentaires à celles visées ci-dessus, dépassant 0,3 mm pour
 la classe II et 0,5 mm pour la classe III.
+
 3
 
 Matériaux
@@ -712,27 +705,25 @@ intervalle d’échelle supérieur à 2 cm doivent avoir tous leurs repères num
 
 10
 
-Instruments de mesure de longueur
+Instruments de mesure de longueur. O du DFJP
 
 941.201
 Annexe 2
 (art. 7)
 
-Exigences spécifiques afférentes aux instruments de mesure
-de longueurs et aux instruments de mesure multidimensionnelle
+Exigences spécifiques afférentes aux instruments de mesure de
+longueur et aux instruments de mesure multidimensionnelle
 A
-
-Exigences communes à tous les instruments de mesure
-de longueurs et les instruments de mesure dimensionnelle
-
 1
 
+Exigences communes à tous les instruments de mesure de
+longueur et les instruments de mesure dimensionnelle
 Immunité électromagnétique
 
 1.1
 
 L’effet d’une perturbation électromagnétique sur un instrument de mesure de
-longueurs ou un instrument de mesure dimensionnelle doit être tel:
+longueur ou un instrument de mesure dimensionnelle doit être tel:
 – que la variation du résultat du mesurage ne dépasse pas la valeur de
 variation critique définie sous ch. 1.2;
 – qu’il est impossible d’effectuer un mesurage;
@@ -750,7 +741,7 @@ La valeur de variation critique est égale à un échelon.
 B
 1
 
-Instruments de mesure de longueurs
+Instruments de mesure de longueur
 Caractéristiques du produit à mesurer
 Les textiles sont caractérisés par le facteur K caractéristique. Ce facteur, qui
 tient compte de l’extensibilité et du poids par unité de surface du produit
@@ -773,7 +764,7 @@ K sont indiquées au tableau 1:
 
 941.201
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Tableau 1
 Groupe
@@ -843,24 +834,17 @@ utilisé.
 Lorsqu’il s’agit de procéder à des essais ou à des contrôles, la longueur des
 différents types de matériaux doit être mesurée à l’aide d’instruments adéquats (par exemple un mètre ruban). Pour cela, le produit à mesurer doit être
 posé sur un support adéquat (par exemple une table) à plat et sans étirement.
+
 4
 
 Autres exigences
 L’instrument doit permettre de mesurer le produit dans son état non étiré, en
 fonction de l’extensibilité pour laquelle l’instrument est conçu.
 
-12
-
-941.201
-
-Instruments de mesure de longueur
-
 C
-
-Instruments de mesure multidimensionnelle
-
 1
 
+Instruments de mesure multidimensionnelle
 Conditions de fonctionnement
 
 1.1
@@ -868,7 +852,13 @@ Conditions de fonctionnement
 Etendue: les dimensions du produit doivent se situer dans l’étendue spécifiée
 par le fabricant pour l’instrument.
 
+12
+
+Instruments de mesure de longueur. O du DFJP
+
 1.2
+
+941.201
 
 Dimension minimale: la limite inférieure de la dimension minimale pour
 toutes les valeurs de l’échelon est indiquée dans le tableau 3.
@@ -903,7 +893,7 @@ Les EMT sont de ± 1,0 d.
 
 941.201
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Annexe 3
 (art. 10)
@@ -959,14 +949,14 @@ celui de leur base sont de ± 2 mm.
 
 14
 
-Instruments de mesure de longueur
+Instruments de mesure de longueur. O du DFJP
 
 941.201
 Annexe 4
 (art. 13)
 
-Exigences spécifiques afférentes aux installations de mesure
-de troncs d’arbres
+Exigences spécifiques afférentes aux installations de mesure de
+troncs d’arbres
 1
 
 Caractéristiques métrologiques
@@ -1037,14 +1027,15 @@ La justesse et la fiabilité des résultats de mesure doivent être garanties po
 une variation de la tension d’alimentation électrique comprise entre –15 % et
 +10 % de la tension nominale.
 
-2.3
-
-Les systèmes de mesure doivent être protégés contre les perturbations lumineuses parasites qui pourraient falsifier le résultat de mesure.
 15
 
 941.201
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
+
+2.3
+
+Les systèmes de mesure doivent être protégés contre les perturbations lumineuses parasites qui pourraient falsifier le résultat de mesure.
 
 3
 
@@ -1063,7 +1054,7 @@ Les EMT pour la longueur mesurée s’élèvent à ± 1 % de la longueur mesuré
 
 16
 
-Instruments de mesure de longueur
+Instruments de mesure de longueur. O du DFJP
 
 941.201
 Annexe 5
@@ -1130,39 +1121,43 @@ Les EMT pour l’indication de la hauteur de plein sont les suivantes:
 – pour le jaugeur avant son installation sur le réservoir, pour l’examen de
 type et pour la vérification initiale, effectuée en général sur le site de
 fabrication: ± 1 mm.
-– pour le jaugeur après son installation sur le réservoir, pour les vérifications initiale et ultérieure: ± 4 mm.
 
 17
 
 941.201
 
-4
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
-Commerce
+–
+
+pour le jaugeur après son installation sur le réservoir, pour les vérifications initiale et ultérieure: ± 4 mm.
+
+4
 
 Document normatif
 Les prescriptions sur la construction et les caractéristiques métrologiques des
-jaugeurs de niveau sont réputées observées si le jaugeur satisfait aux exigences figurant dans la Recommandation Internationale suivante de l’OIML5:
+jaugeurs de niveau sont réputées observées si le jaugeur satisfait aux exigences figurant dans la Recommandation Internationale suivante de
+l’OIML4:
 – Recommandation Internationale OIML R 85:1998
 «Jaugeurs automatiques pour le mesurage des niveaux de liquide dans
 les réservoirs de stockage»
 
-5
+4
 
 18
 
 OIML: Organisation Internationale de Métrologie Légale.
 Des renseignements sur les recommandations internationales de l’OIML peuvent être
-obtenues auprès de l’Office fédérale de métrologie, 3003 Berne-Wabern.
+obtenues auprès de l’Institut fédéral de métrologie, 3003 Berne-Wabern.
 
-Instruments de mesure de longueur
+Instruments de mesure de longueur. O du DFJP
 
 941.201
 Annexe 6
 (art. 19)
 
-Exigences spécifiques afférentes aux installations de mesure
-de profils pour véhicules et ensembles de véhicules
+Exigences spécifiques afférentes aux installations de mesure de
+profils pour véhicules et ensembles de véhicules
 1
 
 Caractéristiques métrologiques
@@ -1182,7 +1177,7 @@ L’intervalle longitudinal des sections de profils ne doit pas dépasser 2,5 cm
 L’installation de mesure détermine les dimensions maximales des véhicules
 en hauteur, largeur et longueur. Les parties extérieures fixes du véhicule
 selon l’art. 38, al. 1 et 1bis, de l’ordonnance du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers (OETV)6 doivent
+exigences techniques requises pour les véhicules routiers (OETV)5 doivent
 être identifiées et exclues des résultats de mesure.
 
 1.4
@@ -1234,7 +1229,7 @@ spécifiée par le fabricant.
 La vitesse du véhicule durant son passage au travers de l’installation de
 mesure doit être inférieure à la vitesse maximale spécifiée par le fabricant.
 
-6
+5
 
 RS 741.41
 
@@ -1244,7 +1239,7 @@ RS 741.41
 
 3
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Erreurs maximales tolérées (EMT)
 Les EMT pour les valeurs indiquées par l’installation de mesure de profils

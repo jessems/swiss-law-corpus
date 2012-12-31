@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/244"
 title: "Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione della lunghezza (OSML)"
 short: "OSML"
 lang: "it"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/244/20061030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-244-20061030-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/244/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-244-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,17 +15,12 @@ sugli strumenti di misurazione della lunghezza
 
 941.201
 
-del 19 marzo 2006 (Stato 2 maggio 2006)
+del 19 marzo 2006 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale di giustizia e polizia,
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
-visti gli articoli 5 capoverso 2, 7 capoverso 1, 11 capoverso 2, 16 capoverso 2,
-17 capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20062
-sugli strumenti di misurazione (ordinanza sugli strumenti di misurazione);
-in esecuzione dell’Accordo del 21 giugno 19993 tra la Confederazione Svizzera
-e la Comunità europea sul reciproco riconoscimento in materia di valutazione
-della conformità,
+Il Dipartimento federale di giustizia e polizia (DFGP),
+visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 16 capoverso 2,
+17 capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20061 sugli
+strumenti di misurazione (ordinanza sugli strumenti di misurazione),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -75,27 +70,29 @@ f.
 
 agli apparecchi di misurazione del livello di riempimento;
 
+g.
+
+agli impianti di misurazione della sagoma di veicoli e combinazioni di veicoli.
+
+Art. 3
+
+Definizioni
+
+Ai sensi della presente ordinanza s’intende per:
+
 RU 2006 1433
 1
-RS 941.20
-2
 RS 941.210
-3
-RS 0.946.526.81
+2
+Nuovo testo giusta il n. I 1 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 
 1
 
 941.201
-g.
 
-Art. 3
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Commercio
-
-agli impianti di misurazione della sagoma di veicoli e combinazioni di veicoli.
-Definizioni
-
-Ai sensi della presente ordinanza s’intende per:
 a.
 
 misura materializzata di lunghezza: strumento di misurazione che comporta
@@ -149,14 +146,7 @@ Requisiti essenziali
 Le misure materializzate di lunghezza devono soddisfare i requisiti essenziali di cui
 all’allegato 1 dell’ordinanza sugli strumenti di misurazione e all’allegato 1 della
 presente ordinanza.
-
-2
-
-Strumenti di misurazione della lunghezza
-
 Art. 6
-
-941.201
 
 Procedure per l’immissione sul mercato
 
@@ -168,8 +158,14 @@ seguenti procedure che figurano nell’allegato 2 dell’ordinanza sugli strumen
 misurazione:
 a.
 
+2
+
 l’esame del tipo (modulo B) seguito dalla dichiarazione di conformità al tipo
 basata sulla garanzia di qualità del processo di produzione (modulo D);
+
+Strumenti di misurazione della lunghezza. O del DFGP
+
+941.201
 
 b.
 
@@ -228,11 +224,6 @@ b.
 l’esame del tipo (modulo B) seguito dalla dichiarazione di conformità al tipo
 basata sulla garanzia di qualità dell’ispezione e delle prove effettuate sul
 prodotto finale (modulo E);
-3
-
-941.201
-
-Commercio
 
 c.
 
@@ -248,6 +239,12 @@ e.
 
 la dichiarazione di conformità basata sulla garanzia di qualità delle ispezioni
 e delle prove effettuate sul prodotto finale (modulo E1);
+
+3
+
+941.201
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 f.
 
@@ -313,13 +310,12 @@ verificazione cantonale;
 b.
 
 la verificazione successiva conformemente all’allegato 7 numero 1 dell’ordinanza sugli strumenti di misurazione, eseguita ogni quattro anni da un ufficio di verificazione cantonale, completata da una procedura di controllo da
-
-Strumenti di misurazione della lunghezza
-
-941.201
-
 parte dell’utilizzatore conformemente all’allegato 7 numero 5 dell’ordinanza
 sugli strumenti di misurazione.
+
+Strumenti di misurazione della lunghezza. O del DFGP
+
+941.201
 
 Sezione 4: Cavalletti dendrometrici
 Art. 10
@@ -368,14 +364,14 @@ Art. 15
 
 Procedure per il mantenimento della stabilità di misurazione
 
-Per gli impianti di misurazione del legno tondo è prescritta la verificazione successiva conformemente all’allegato 7 numero 1 dell’ordinanza sugli strumenti di misura5
+Per gli impianti di misurazione del legno tondo è prescritta la verificazione successiva conformemente all’allegato 7 numero 1 dell’ordinanza sugli strumenti di misurazione, eseguita ogni due anni da un ufficio di verificazione cantonale. L’utilizzatore
+deve inoltre eseguire una procedura di controllo conformemente all’allegato 7 numero 5 dell’ordinanza sugli strumenti di misurazione.
+
+5
 
 941.201
 
-Commercio
-
-zione, eseguita ogni due anni da un ufficio di verificazione cantonale. L’utilizzatore
-deve inoltre eseguire una procedura di controllo conformemente all’allegato 7 numero 5 dell’ordinanza sugli strumenti di misurazione.
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Sezione 6: Apparecchi di misurazione del livello di riempimento
 Art. 16
@@ -416,14 +412,7 @@ Requisiti essenziali
 
 Gli impianti di misurazione della sagoma di veicoli e combinazioni di veicoli devono soddisfare i requisiti essenziali di cui all’allegato 1 dell’ordinanza sugli strumenti
 di misurazione e all’allegato 6 della presente ordinanza.
-
-6
-
-Strumenti di misurazione della lunghezza
-
 Art. 20
-
-941.201
 
 Procedure per l’immissione sul mercato
 
@@ -436,6 +425,12 @@ Procedure per il mantenimento della stabilità di misurazione
 
 Per gli impianti di misurazione della sagoma di veicoli e combinazioni di veicoli è
 prescritta la verificazione successiva conformemente all’allegato 7 numero 1
+6
+
+Strumenti di misurazione della lunghezza. O del DFGP
+
+941.201
+
 dell’ordinanza sugli strumenti di misurazione, eseguita ogni due anni da un ufficio di
 verificazione cantonale, completata da una procedura di controllo da parte
 dell’utilizzatore, conformemente all’allegato 7 numero 5 dell’ordinanza sugli strumenti di misurazione.
@@ -471,19 +466,23 @@ c.
 per gli impianti di misurazione del legno tondo di cui alla sezione 5, gli errori massimi tollerati corrispondono a una volta e mezzo quelli definiti
 nell’allegato 4 della presente ordinanza.
 
-7
-
-941.201
-
-Commercio
-
 Sezione 10: Disposizioni finali
 Art. 24
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’8 aprile 19914 sugli strumenti di misura di lunghezza è abrogata.
+L’ordinanza dell’8 aprile 19913 sugli strumenti di misura di lunghezza è abrogata.
+
+3
+
+[RU 1991 1306, 1997 2761 n. II lett. a]
+
+7
+
+941.201
 Art. 25
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Disposizioni transitorie
 
@@ -506,15 +505,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 30 ottobre 2006.
 
-4
-
 8
-
-[RU 1991 1306, 1997 2761 n. II lett. a]
 
 941.201
 
-Strumenti di misurazione della lunghezza
+Strumenti di misurazione della lunghezza. O del DFGP
 
 Allegato 1
 (art. 5)
@@ -602,19 +597,17 @@ zero
 
 zero
 
-(1)
-(2)
+(1) Vale per le combinazioni metro a nastro e peso immerso.
+(2) Se la lunghezza nominale è superiore a 30 m, è permesso, per ciascun segmento di
 
-Vale per le combinazioni metro a nastro e peso immerso.
-Se la lunghezza nominale è superiore a 30 m, è permesso, per ciascun segmento
-di 30 m, un ulteriore errore massimo tollerato di 0,75 mm.
+30 m, un ulteriore errore massimo tollerato di 0,75 mm.
 
 9
 
 941.201
 2.2
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 I metri a nastro ad immersione possono anche essere della classe I o II; in tal
 caso, per ogni lunghezza compresa tra due graduazioni della scala, una delle
@@ -626,8 +619,8 @@ intervalli consecutivi sono riportati nella tabella 2.
 Tabella 2
 Lunghezza i dell’intervallo
 
-Errore massimo tollerato o differenza massima tollerata in mm,
-a seconda della classe di accuratezza
+Errore massimo tollerato o differenza massima tollerata in mm, a
+seconda della classe di accuratezza
 I
 
 II
@@ -653,6 +646,7 @@ i ≤ 1 mm
 Le giunzioni dei metri pieghevoli devono essere concepite in modo che non
 causino errori, oltre a quelli indicati sopra, superiori a 0,3 mm per la classe II
 e a 0,5 mm per la classe III.
+
 3
 
 Materiali
@@ -684,7 +678,7 @@ ogni centimetro; le misure materializzate di lunghezza con un intervallo scalare
 
 941.201
 
-Strumenti di misurazione della lunghezza
+Strumenti di misurazione della lunghezza. O del DFGP
 
 Allegato 2
 (art. 7)
@@ -692,11 +686,9 @@ Allegato 2
 Requisiti specifici degli apparecchi di misurazione della
 lunghezza e degli apparecchi di misurazione multidimensionali
 A
-
-Requisiti applicabili a tutti gli apparecchi di misurazione
-
 1
 
+Requisiti applicabili a tutti gli apparecchi di misurazione
 Immunità elettromagnetica
 
 1.1
@@ -715,11 +707,9 @@ marcate da essere riscontrate da tutti coloro che sono interessati al risultato 
 Il valore di variazione critico è uguale a una divisione della scala.
 
 B
-
-Apparecchi di misurazione della lunghezza
-
 1
 
+Apparecchi di misurazione della lunghezza
 Caratteristiche del prodotto da misurare
 I materiali tessili sono caratterizzati da uno specifico fattore K. Tale fattore
 tiene conto della capacità d’allungamento e della forza peso per unità di
@@ -742,7 +732,7 @@ campi del fattore K sono riportati nella tabella 1:
 
 941.201
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Tabella 1
 Gruppo
@@ -813,6 +803,7 @@ specificata dal fabbricante per l’apparecchio in questione.
 Ai fini di esami e controlli, la lunghezza dei vari tipi di materiale è misurata
 con apparecchi adeguati, per esempio un metro a nastro. Il prodotto da misurare è steso su un supporto idoneo, per esempio un tavolo adeguato, in modo
 da non presentare né pieghe né allungamenti.
+
 4
 
 Altri requisiti
@@ -822,16 +813,14 @@ d’allungamento del prodotto per il quale l’apparecchio in questione è proge
 
 12
 
+Strumenti di misurazione della lunghezza. O del DFGP
+
 941.201
 
-Strumenti di misurazione della lunghezza
-
 C
-
-Apparecchi di misurazione multidimensionali
-
 1
 
+Apparecchi di misurazione multidimensionali
 Condizioni di funzionamento
 
 1.1
@@ -875,7 +864,7 @@ Gli errori massimi tollerati sono di ± 1,0 d.
 
 941.201
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 3
 (art. 10)
@@ -932,7 +921,7 @@ becchi e la distanza dei becchi sull’asta sono di ± 2 mm.
 
 14
 
-Strumenti di misurazione della lunghezza
+Strumenti di misurazione della lunghezza. O del DFGP
 
 941.201
 Allegato 4
@@ -1013,12 +1002,11 @@ e +10 % della tensione di funzionamento nominale.
 
 I dispositivi di misurazione devono essere protetti da luci esterne suscettibili
 d’influenzare il risultato della misurazione.
-
 15
 
 941.201
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3
 
@@ -1038,14 +1026,14 @@ lunghezza del prodotto da misurare, ma non inferiori a 5 cm.
 
 16
 
-Strumenti di misurazione della lunghezza
+Strumenti di misurazione della lunghezza. O del DFGP
 
 941.201
 Allegato 5
 (art. 16)
 
-Requisiti specifici degli apparecchi di misurazione del livello
-di riempimento
+Requisiti specifici degli apparecchi di misurazione del livello di
+riempimento
 1
 
 Requisiti metrologici
@@ -1109,7 +1097,7 @@ garantite per variazioni della tensione d’alimentazione comprese fra –15 % e
 
 3
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Errori massimi tollerati
 Gli errori massimi tollerati per il livello indicato sono di:
@@ -1125,27 +1113,27 @@ deposito.
 Documenti normativi
 Le prescrizioni sulla costruzione e sulle caratteristiche metrologiche degli
 apparecchi di misurazione del livello di riempimento sono considerate
-adempite, se gli apparecchi di misurazione soddisfano le seguenti raccomandazioni internazionali dell’OIML5:
+adempite, se gli apparecchi di misurazione soddisfano le seguenti raccomandazioni internazionali dell’OIML4:
 – Recommandation Internationale OIML R 85:1998
 «Jaugeurs automatiques pour le mesurage des niveaux de liquide dans
 les réservoirs de stockage»
 
-5
+4
 
 18
 
 OIML: Organisation Internationale de Métrologie Légale.
-Informazioni sulle raccomandazioni dell’OIML possono essere richieste all’Ufficio
+Informazioni sulle raccomandazioni dell’OIML possono essere richieste all’Istituto
 federale di metrologia, 3003 Berna-Wabern.
 
-Strumenti di misurazione della lunghezza
+Strumenti di misurazione della lunghezza. O del DFGP
 
 941.201
 Allegato 6
 (art. 19)
 
-Requisiti specifici degli impianti di misurazione della sagoma
-di veicoli e combinazioni di veicoli
+Requisiti specifici degli impianti di misurazione della sagoma di
+veicoli e combinazioni di veicoli
 1
 
 Requisiti metrologici
@@ -1166,7 +1154,7 @@ L’intervallo longitudinale delle sezioni della sagoma non deve essere superior
 L’impianto di misurazione determina le dimensioni massime del veicolo per
 quanto concerne l’altezza, la larghezza e la lunghezza. Le parti sporgenti del
 veicolo secondo l’articolo 38 capoversi 1 e 1bis dell’ordinanza del 19 giugno
-19956 concernente le esigenze tecniche per i veicoli stradali (OETV) devono
+19955 concernente le esigenze tecniche per i veicoli stradali (OETV) devono
 essere identificate e poter essere escluse dai risultati della misurazione.
 
 1.4
@@ -1212,12 +1200,7 @@ garantite per variazioni della tensione d’alimentazione comprese fra –15 % e
 I dispositivi di misurazione devono essere protetti da luci esterne suscettibili
 d’influenzare il risultato della misurazione.
 
-2.6
-
-Le dimensioni dell’autoveicolo devono essere comprese entro il campo
-specificato dal fabbricante.
-
-6
+5
 
 RS 741.41
 
@@ -1225,7 +1208,12 @@ RS 741.41
 
 941.201
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+2.6
+
+Le dimensioni dell’autoveicolo devono essere comprese entro il campo
+specificato dal fabbricante.
 
 2.7
 
