@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2012-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/1276/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/1644/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Delegation von Kompetenzen des Regierungsrates
 
-Vom 08.11.1982 (Stand 01.05.2012)
+Vom 08.11.1982 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau
 
@@ -34,15 +34,15 @@ beschliesst:
   -  Festlegung des Wahltages für Ersatzwahlen für Behörden der Bezirke, in Absprache mit der Staatskanzlei,
   -  Genehmigung von Reglementen und Vorschriften der Gemeinden betreffend Energieversorgung,
   -  Aufsicht über die Grundbuchämter,
-  -  Inpflichtnahme und Entlassung von Bezirksamtmännern und deren Stellvertreterinnen oder Stellvertretern,
+  -  …
   -  Anstellung und Entlassung von Staatsanwältinnen und Staatsanwälten sowie von Jugendanwältinnen und Jugendanwälten,
   -  Erlass administrativer Weisungen betreffend die Amtsführung der Staatsanwaltschaften und der Jugendanwaltschaft,
   -  Kontrolle des Geschäftsgangs der Staatsanwaltschaften und der Jugendanwaltschaft,
   -  Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung der Staatsanwaltschaften und der Jugendanwaltschaft,
   -  Disziplinierung der vom Regierungsrat angestellten Staatsanwältinnen und Staatsanwälte beziehungsweise der Jugendanwältinnen und Jugendanwälte,
-  -  Wahl von Vertreterinnen und Vertretern der Arbeitgeber- und Arbeitnehmerverbände in den Arbeitsgerichten,
+  -  Wahl der Mitglieder der Schlichtungsstelle für Gleichstellungsfragen sowie der Mitglieder der Schlichtungsbehörden für Miete und Pacht,
   -  …
-  -  Patentierung und Inpflichtnahme von Notarinnen und Notaren,
+  -  …
   -  …
   -  Vertretung des Kantons in der Konkordatsbehörde der interkantonalen Polizeischule Hitzkirch (IPH), bezüglich der Abnahme der Jahresrechnung der IPH im Einvernehmen mit dem Departement Finanzen und Ressourcen;
 - b) \* an das Amt für Wirtschaft und Arbeit (AWA):
@@ -119,10 +119,11 @@ beschliesst:
 - b) Departement Bildung, Kultur und Sport:
   -  Beschwerden gegen Aufnahme-, Disziplinar- und Promotionsentscheide der Schulleitungen der Mittelschulen;
 - c) \* Departement Gesundheit und Soziales:
-  -  Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und Amtsärzte und Amtstierärztinnen und Amtstierärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung;
-  -  Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden und des kantonalen Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung.
+  -  Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und Amtsärzte und Amtstierärztinnen und Amtstierärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung,
+  -  Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden und des kantonalen Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung,
+  -  Beschwerden gegen Entscheide des Gemeinderats im Bereich Bewilligung und Aufsicht im Pflegekinderwesen gemäss § 55e Abs. 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz (EG ZGB) vom 27. März 1911[^15];
 - d) \* Departement Bau, Verkehr und Umwelt:
-  -  Beschwerden gegen Entscheide der Gemeinderäte: in Anwendung der Bau- und Umweltschutzgesetzgebung einschliesslich der Gemeindebauvorschriften und der Vorschriften aus dem Bereich der Wasserversorgung; in Anwendung der Gewässerschutzgesetzgebung; über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^15]; über Verkehrsbeschränkungen und -anordnungen,
+  -  Beschwerden gegen Entscheide der Gemeinderäte: in Anwendung der Bau- und Umweltschutzgesetzgebung einschliesslich der Gemeindebauvorschriften und der Vorschriften aus dem Bereich der Wasserversorgung; in Anwendung der Gewässerschutzgesetzgebung; über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^16]; über Verkehrsbeschränkungen und -anordnungen,
   -  Entscheid über Einwendungen und bereinigte Strassenbauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 100'000.– sowie Entscheid über Einwendungen und bereinigte Wasserbauprojekte mit Baukosten bis zu Fr. 1'000'000.–,
   -  Beschwerden gegen forstpolizeiliche Verfügungen der Kreisforstämter über: Bestand und Umfang eines Verbots oder die Pflicht zur Einholung einer Bewilligung; Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
 
@@ -138,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 1983 in Kraft.
 
-<sup>2</sup> Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 13. August 1971[^16] und die Änderungsverordnungen vom 6. Mai 1974[^17] und vom 5. Juli 1976[^18] sind aufgehoben.
+<sup>2</sup> Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 13. August 1971[^17] und die Änderungsverordnungen vom 6. Mai 1974[^18] und vom 5. Juli 1976[^19] sind aufgehoben.
 
 Aarau, den 8. November 1982
 
@@ -210,6 +211,12 @@ Bd. 10 S. 734
 | 16.11.2011 | 01.01.2012 | § 2 Abs. 1, lit. a), 3. | aufgehoben | 2011/6-27 |
 | 07.03.2012 | 01.05.2012 | § 2 Abs. 1, lit. c), 1. | geändert | 2012/2-06 |
 | 07.03.2012 | 01.05.2012 | § 2 Abs. 1, lit. c), 2. | eingefügt | 2012/2-06 |
+| 30.05.2012 | 01.01.2013 | § 2 Abs. 1, lit. c), 1. | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 2 Abs. 1, lit. c), 2. | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 2 Abs. 1, lit. c), 3. | eingefügt | 2012/6-07 |
+| 27.06.2012 | 01.01.2013 | § 1 Abs. 1, lit. a), 17. | geändert | 2012/5-09 |
+| 04.07.2012 | 01.01.2013 | § 1 Abs. 1, lit. a), 19. | aufgehoben | 2012/4-12 |
+| 29.08.2012 | 01.01.2013 | § 1 Abs. 1, lit. a), 11. | aufgehoben | 2012/6-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -222,15 +229,18 @@ Bd. 10 S. 734
 | § 1 Abs. 1, lit. a), 4. | 16.11.2011 | 01.01.2012 | aufgehoben | 2011/6-27 |
 | § 1 Abs. 1, lit. a), 8. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 8. | 28.09.2011 | 01.01.2012 | geändert | 2011/6-14 |
+| § 1 Abs. 1, lit. a), 11. | 29.08.2012 | 01.01.2013 | aufgehoben | 2012/6-12 |
 | § 1 Abs. 1, lit. a), 12. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 13. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 14. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 15. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 16. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 17. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 17. | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 1 Abs. 1, lit. a), 18. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 18. | 16.11.2011 | 01.01.2012 | aufgehoben | 2011/6-27 |
 | § 1 Abs. 1, lit. a), 19. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
+| § 1 Abs. 1, lit. a), 19. | 04.07.2012 | 01.01.2013 | aufgehoben | 2012/4-12 |
 | § 1 Abs. 1, lit. a), 20. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 20. | 16.11.2011 | 01.01.2012 | aufgehoben | 2011/6-27 |
 | § 1 Abs. 1, lit. a), 21. | 23.06.2010 | 01.01.2011 | eingefügt | 2010/5-12 |
@@ -259,7 +269,10 @@ Bd. 10 S. 734
 | § 2 Abs. 1, lit. b), 1. | 11.05.2011 | 01.07.2011 | geändert | 2011/3-29 |
 | § 2 Abs. 1, lit. c) | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 412 |
 | § 2 Abs. 1, lit. c), 1. | 07.03.2012 | 01.05.2012 | geändert | 2012/2-06 |
+| § 2 Abs. 1, lit. c), 1. | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 2 Abs. 1, lit. c), 2. | 07.03.2012 | 01.05.2012 | eingefügt | 2012/2-06 |
+| § 2 Abs. 1, lit. c), 2. | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 2 Abs. 1, lit. c), 3. | 30.05.2012 | 01.01.2013 | eingefügt | 2012/6-07 |
 | § 2 Abs. 1, lit. d) | 23.09.2009 | 01.01.2010 | geändert | 2009 S. 334 |
 | § 2 Abs. 1, lit. d), 1. | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 2 Abs. 1, lit. d), 2. | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
@@ -282,7 +295,8 @@ Bd. 10 S. 734
 [^12]: SAR 171.100
 [^13]: SAR 661.710
 [^14]: SAR 131.100
-[^15]: SAR 991.100
-[^16]: Sammlung der Amtsblattbeilagen 1968/71 Nr. 69
-[^17]: Sammlung der Amtsblattbeilagen 1972/75 Nr. 53
-[^18]: Sammlung der Amtsblattbeilagen 1976/79 Nr. 6
+[^15]: SAR 210.100
+[^16]: SAR 991.100
+[^17]: Sammlung der Amtsblattbeilagen 1968/71 Nr. 69
+[^18]: Sammlung der Amtsblattbeilagen 1972/75 Nr. 53
+[^19]: Sammlung der Amtsblattbeilagen 1976/79 Nr. 6
