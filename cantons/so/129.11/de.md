@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/77822/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/77823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "pdf"
 ---
 
 129.11
 Notariatsverordnung
-Vom 21. August 1959 (Stand 1. Mai 2012)
+Vom 21. August 1959 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 11, 33 und 371 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 4. April 1954 1)
@@ -54,8 +54,7 @@ e)
 voll handlungsfähig ist;
 f)
 gut beleumdet ist;
-g)
-im Kanton Solothurn Wohnsitz oder Geschäftsdomizil hat.
+g)* im Kanton Solothurn ein Geschäftsdomizil hat.
 3
 …*
 
@@ -68,6 +67,9 @@ GS 81, 168
 1
 
 129.11
+§ 4bis* IVbis. Geschäftsdomizil
+1
+Das Geschäftsdomizil des Notars muss über geeignete Büroräume verfügen und von aussen als solches erkennbar sein.
 § 5
 V. Beeidigung
 1
@@ -118,15 +120,6 @@ erstatten, wenn Verlustscheine gegen Notare ausgestellt werden.
 3
 Fällt der Grund des Entzuges nachträglich weg, so kann der Notar beim
 Regierungsrat um Aufhebung der getroffenen Massnahme nachsuchen.
-§ 10
-X. Ende der Berufsausübung, Aufbewahrung der Akten
-1
-Die Urkunden, Protokolle und Register sind der Staatskanzlei auszuhändigen (§ 19 EG ZGB):
-a)
-wenn der Notar die Bedingungen zur Ausübung des Notariates nicht
-mehr erfüllt;
-b)
-wenn er auf die Ausübung des Berufes verzichtet hat;
 
 1)
 2)
@@ -137,8 +130,16 @@ Im ganzen Erlass neue Zuständigkeit vom 28. September 2010.
 SR 131.0.
 
 129.11
+§ 10
+X. Ende der Berufsausübung, Aufbewahrung der Akten
+1
+Die Urkunden, Protokolle und Register sind der Staatskanzlei auszuhändigen (§ 19 EG ZGB):
+a)
+wenn der Notar die Bedingungen zur Ausübung des Notariates nicht
+mehr erfüllt;
+b)
+wenn er auf die Ausübung des Berufes verzichtet hat;
 c)
-
 während der Dauer des Entzuges der Bewilligung zur Berufsausübung;
 d)
 wenn er verstorben ist; in diesem Falle sind die Erben zur Einsendung verpflichtet.
@@ -176,15 +177,16 @@ d)
 in Sachen einer natürlichen oder juristischen Person, deren gesetzlicher Vertreter oder Bevollmächtigter er allein oder mit Dritten zusammen ist.
 2
 Für Zeugen gelten entsprechend die gleichen Ausstandsbestimmungen.
-3
-Bei freiwilligen Versteigerungen beziehen sich die Ausstandsbestimmungen nur auf das Verhältnis zwischen dem Notar und dem Versteigerer (§ 8
-EG ZGB).
-4
-Für die Beglaubigung von Unterschriften und Handzeichen sowie von Abschriften gilt § 39 dieser Verordnung.
 
 3
 
 129.11
+Bei freiwilligen Versteigerungen beziehen sich die Ausstandsbestimmungen nur auf das Verhältnis zwischen dem Notar und dem Versteigerer (§ 8
+EG ZGB).
+4
+Für die Beglaubigung von Unterschriften und Handzeichen sowie von Abschriften gilt § 39 dieser Verordnung.
+3
+
 § 14
 IV. Schweigepflicht
 1
@@ -231,15 +233,16 @@ von Belang sind, zu beachten.
 5. Genehmigungspflichtige Rechtsgeschäfte
 1
 Bei jedem Geschäft ist zu prüfen, ob es zur Gültigkeit der Zustimmung einer Behörde bedarf.
-2
-Die erforderliche Zustimmung ist durch den Notar einzuholen; ausnahmsweise kann diese Aufgabe den Parteien übertragen werden.
-3
-Muss eine öffentliche Urkunde oder eine Ausfertigung davon vor der Beibringung der Zustimmungserklärung herausgegeben werden, so ist ihr
-Fehlen in der Urkunde oder Ausfertigung zu erwähnen.
 
 4
 
 129.11
+Die erforderliche Zustimmung ist durch den Notar einzuholen; ausnahmsweise kann diese Aufgabe den Parteien übertragen werden.
+3
+Muss eine öffentliche Urkunde oder eine Ausfertigung davon vor der Beibringung der Zustimmungserklärung herausgegeben werden, so ist ihr
+Fehlen in der Urkunde oder Ausfertigung zu erwähnen.
+2
+
 § 21
 
 VII. Buchführung
@@ -282,7 +285,6 @@ und die Adresse sowie bei verheirateten Frauen den angestammten
 Namen oder den Namen, den sie vor der Heirat trugen;
 b)* bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die
 Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die UID.
-
 5
 
 129.11
@@ -473,6 +475,15 @@ Der Testator hat jederzeit das Recht, die Originalurkunde über die letztwillige
 beim Tode des Testators dem zuständigen Amtschreiber auszuhändigen.
 3
 Erbverträge dürfen den Parteien nicht herausgegeben werden.
+§ 45bis* 2bis. Vorsorgeaufträge
+1
+Die Originale der Vorsorgeaufträge sind gesondert aufzubewahren. Hierüber ist eine besondere Kontrolle zu führen. Dem zuständigen Zivilstandsamt ist auf Verlangen des Auftraggebers eine Mitteilung des Inhalts zukommen zu lassen, dass ein Vorsorgeauftrag errichtet wurde. Der Notar
+hat bei Eintritt des Vorsorgefalls der Erwachsenenschutzbehörde auf deren
+Verlangen eine beglaubigte Kopie zu übergeben.
+2
+Der Auftraggeber hat jederzeit das Recht, die Originalurkunde über den
+Vorsorgeauftrag vom Notar gegen Quittung heraus zu verlangen. In diesem Falle ist die Empfangsbestätigung anstelle der Originalurkunde zu versorgen. Dadurch wird der Notar von der Pflicht entbunden, bei Eintritt des
+Vorsorgefalls eine Kopie der Urkunde der Erwachsenenschutzbehörde auszuhändigen.
 § 46
 3. Wechselproteste
 1
@@ -487,12 +498,21 @@ II. Einsichtnahme
 1
 Wer ein berechtigtes Interesse glaubhaft macht, kann beim Notar die Originalurkunde einsehen, soweit sie nicht ihrer Natur und Zweckbestimmung
 nach geheimzuhalten ist.
+1)
+
+SR 220.
+
+9
+
+129.11
 2
+
 …*
+
 § 48
 III. Herausgabe
 1
-Originalurkunden dürfen nur gestützt auf ein Urteil oder auf eine richterliche oder administrative Verfügung herausgegeben werden.
+Originalurkunden dürfen nur gestützt auf ein Urteil oder auf eine richter liche oder administrative Verfügung herausgegeben werden.
 2
 Vorbehalten bleibt § 45 Absatz 2 dieser Verordnung.
 § 49
@@ -503,13 +523,6 @@ Jede Vertragspartei und alle berechtigten Interessenten können vom Notar beglau
 Auf der Originalurkunde ist nebst dem Zeitpunkt der Ablieferung zu vermerken, für wen die Ausfertigung errichtet wurde.
 3
 …*
-1)
-
-SR 220.
-
-9
-
-129.11
 § 50
 
 V. Registrierung
@@ -533,7 +546,7 @@ Datum der Herausgabe der Ausfertigung.
 § 51*
 
 2. Spezielle Register
-1. Kontrolle der Verfügungen von Todes wegen
+a) Kontrolle der Verfügungen von Todes wegen*
 1
 Die öffentlich beurkundeten Verfügungen von Todes wegen sind besonders zu nummerieren und in die Kontrolle der Verfügungen von Todes wegen einzutragen.
 2
@@ -552,6 +565,28 @@ f)
 Datum der Zustellung der Abschrift an den zuständigen Amtschreiber oder der Aushändigung des Originals der letztwilligen Verfügung an den Testator;
 g)
 Vermerk über Einband des Originals.
+§ 51bis* abis) Kontrolle der Vorsorgeaufträge
+1
+Die öffentlich beurkundeten Vorsorgeaufträge sind besonders zu nummerieren und in die Kontrolle der Vorsorgeaufträge einzutragen.
+10
+
+129.11
+Die Kontrolle der Vorsorgeaufträge muss enthalten:
+a)
+Ordnungsnummer;
+b)
+Name, Wohnort und Heimat des Auftraggebers;
+c)
+Datum der Beurkundung;
+d)
+Datum der Mitteilung an das zuständige Zivilstandsamt;
+e)
+Datum der Aushändigung der Kopie an den Auftraggeber;
+f)
+Datum der Zustellung der Kopie an die Erwachsenenschutzbehörde
+oder der Aushändigung des Originals an den Auftraggeber.
+2
+
 § 52
 b) Bürgschaftsregister
 1
@@ -577,9 +612,7 @@ c) Register der Wechselproteste
 1
 Die beurkundeten Wechselproteste sind in einem besonderen Register zu
 verzeichnen.
-10
-
-129.11
+2
 Das Register muss enthalten:
 a)
 Ordnungsnummer der Abschrift der Protesturkunde;
@@ -589,8 +622,6 @@ c)
 Name, bei dem der Protest erhoben werden musste;
 d)
 Datum der Beurkundung des Protestes.
-2
-
 § 54
 3. Aufbewahrung der Register
 1
@@ -605,10 +636,19 @@ den vollen Ersatz der gehabten Auslagen zu verlangen. Er kann vor Ausübung des 
 2
 Die Höhe der vom Notar zu beziehenden Gebühren wird durch einen vom
 Regierungsrat zu genehmigenden Gebührentarif bestimmt. 1)
-3
+1)
+
+Der Notariatsgebührentarif ist heute vom Kantonsrat zu erlassen, vgl. § 371 EG
+ZGB.
+
+11
+
+129.11
 Für Bemühungen, die im Gebührentarif nicht vorgesehen sind, berechnet
 der Notar eine Entschädigung, wobei der Arbeitsaufwand, die Bedeutung
 der Urkunde und die ökonomische Lage des Klienten berücksichtigt werden können.
+3
+
 § 56*
 
 …
@@ -636,15 +676,7 @@ Verletzt ein Notar die ihm obliegenden Pflichten oder verstösst er gegen
 die Würde, die Ehre und das Vertrauen, die für die Ausübung des Notariats
 unerlässlich sind, so ergreift der Regierungsrat auf Antrag eines Beteiligten
 oder von Amtes wegen disziplinarische Massnahmen.
-
-1)
-
-Der Notariatsgebührentarif ist heute vom Kantonsrat zu erlassen, vgl. § 371 EG
-ZGB.
-
-11
-
-129.11
+2
 Je nach Art und Schwere des Falles können folgende Disziplinarmittel zur
 Anwendung gebracht werden:
 a)
@@ -655,8 +687,6 @@ c)
 Einstellung im Beruf bis zu einem Jahr;
 d)
 Entzug der Berufsbewilligung.
-2
-
 § 61* III. Sicherheit
 1
 Als Sicherheitsleistung muss der Notar eine Haftpflichtversicherung zur
@@ -677,6 +707,9 @@ deren Beendigung bekannt und angemeldet werden;
 e)
 der Versicherer verpflichtet sich, das Aussetzen oder Aufhören des
 Versicherungsschutzes der Staatskanzlei mitzuteilen.
+12
+
+129.11
 § 62*
 
 …
@@ -705,10 +738,6 @@ III. Beschwerde
 Jeder Beteiligte oder Dritte, der sich über die Art und Weise der Berufsausübung durch einen Notar zu beklagen hat, kann gegen ihn beim Regierungsrat Beschwerde führen.
 2
 Die Beschwerde ist schriftlich und unter Beifügung der in Händen des Beschwerdeführers befindlichen Belege bei der Staatskanzlei einzureichen.
-
-12
-
-129.11
 § 66
 
 IV. Kompetenzen der Staatskanzlei
@@ -735,6 +764,10 @@ Die Inspektionskosten gehen zulasten des Staates.
 1
 Über die Inspektion ist der Staatskanzlei zuhanden des Regierungsrates
 ein vollständiger Bericht im Doppel auszuhändigen.
+
+13
+
+129.11
 § 70
 5. Geheimhaltungspflicht
 1
@@ -761,9 +794,6 @@ Die Kompetenz-Delegationen in den §§ 63 und 66-69 sind dem Kantonsrat zur Gene
 III. Inkrafttreten
 1
 Diese Verordnung tritt nach der Genehmigung der Kompetenz-Delegation durch den Kantonsrat mit der Publikation im Amtsblatt in Kraft.
-13
-
-129.11
 Kompetenzdelegationen vom Kantonsrat am 27. Oktober 1959 genehmigt.
 Inkrafttreten am 6. November 1959.
 
@@ -805,6 +835,10 @@ Beschluss
 09.11.2010
 23.01.2012
 23.01.2012
+25.09.2012
+25.09.2012
+25.09.2012
+25.09.2012
 
 Inkrafttreten
 keine Angabe
@@ -840,6 +874,10 @@ keine Angabe
 01.02.2011
 01.05.2012
 01.05.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 37bis
@@ -875,6 +913,16 @@ Element
 § 51
 § 25 Abs. 2, a)
 § 25 Abs. 2, b)
+§ 4 Abs. 2, g)
+§ 4bis
+§ 45bis
+§ 51
+
+25.09.2012
+
+01.01.2013
+
+§ 51bis
 
 Änderung
 eingefügt
@@ -910,10 +958,21 @@ aufgehoben
 totalrevidiert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
 
 GS Fundstelle
 GS 2012, 3
 GS 2012, 3
+GS 2012, 69
+GS 2012, 69
+GS 2012, 69
+GS 2012, 69
+GS 2012, 69
 
 15
 
@@ -921,7 +980,9 @@ GS 2012, 3
 * Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 1
+§ 4 Abs. 2, g)
 § 4 Abs. 3
+§ 4bis
 §8
 § 9 Abs. 1, a)
 § 13
@@ -942,23 +1003,17 @@ Element
 § 35 Abs. 2
 § 37bis
 § 39 Abs. 1, b)
+§ 45bis
 § 47 Abs. 2
 § 49 Abs. 3
 § 51
-§ 52 Abs. 2, f)
-§ 56
-§ 57
-§ 58
-§ 61
-§ 62
-§ 67
-§ 71
-
-16
+§ 51
 
 Beschluss
 27.11.1979
+25.09.2012
 09.11.2010
+25.09.2012
 09.11.2010
 09.11.2010
 27.11.1979
@@ -979,21 +1034,17 @@ Beschluss
 09.11.2010
 31.01.1964
 23.10.2006
+25.09.2012
 09.11.2010
 09.11.2010
 09.11.2010
-23.10.2006
-11.09.1966
-11.09.1966
-11.09.1966
-12.02.1991
-12.02.1991
-28.09.2010
-12.02.1991
+25.09.2012
 
 Inkrafttreten
 01.01.1980
+01.01.2013
 01.02.2011
+01.01.2013
 01.02.2011
 01.02.2011
 01.01.1980
@@ -1014,9 +1065,33 @@ Inkrafttreten
 01.02.2011
 keine Angabe
 01.01.2007
+01.01.2013
 01.02.2011
 01.02.2011
 01.02.2011
+01.01.2013
+
+§ 51bis
+§ 52 Abs. 2, f)
+§ 56
+§ 57
+§ 58
+§ 61
+§ 62
+§ 67
+§ 71
+
+25.09.2012
+23.10.2006
+11.09.1966
+11.09.1966
+11.09.1966
+12.02.1991
+12.02.1991
+28.09.2010
+12.02.1991
+
+01.01.2013
 01.01.2007
 01.01.1967
 01.01.1967
@@ -1026,9 +1101,13 @@ keine Angabe
 01.01.2011
 01.05.1991
 
+16
+
 Änderung
 geändert
+geändert
 aufgehoben
+eingefügt
 aufgehoben
 geändert
 totalrevidiert
@@ -1049,9 +1128,13 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 aufgehoben
 aufgehoben
 totalrevidiert
+Sachüberschrift
+geändert
+eingefügt
 geändert
 aufgehoben
 aufgehoben
@@ -1062,6 +1145,11 @@ totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 2012, 69
+GS 2012, 69
 GS 2012, 3
 GS 2012, 3
+GS 2012, 69
+GS 2012, 69
+GS 2012, 69
 -
