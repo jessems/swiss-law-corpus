@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027"
 title: "Ordinanza del 19 ottobre 1977 relativa ai brevetti d'invenzione (Ordinanza sui brevetti, OBI)"
 short: "OBI"
 lang: "it"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20110701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20110701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa ai brevetti d’invenzione
 232.141
 
 (Ordinanza sui brevetti, OBI1)
-del 19 ottobre 1977 (Stato 1° luglio 2011)
+del 19 ottobre 1977 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 35b, 40d capoverso 5, 40e capoverso 5, 50a capoverso 4,
@@ -59,11 +59,10 @@ RS 232.14
 3
 RS 172.010.31
 4
-Nuovo testo giusta l'art. 19 dell'O del 25 giu. 2008 sulla protezione delle varietà, in vigore
+Nuovo testo giusta l’art. 19 dell’O del 25 giu. 2008 sulla protezione delle varietà, in vigore
 dal 1° set. 2008 (RU 2008 3595).
 5
-Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5164).
+Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996(RU 1995 5164).
 6
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5164).
@@ -119,6 +118,9 @@ l’Istituto può esigere una traduzione in questa lingua.
 
 considerazione unicamente se accompagnati da una traduzione in una lingua ufficiale.
 Sono riservati gli articoli 40 capoverso 2, 45 capoverso 3 e 75 capoverso 4.11
+6 Qualora la traduzione di un documento debba essere presentata e vi siano dubbi sulla
+
+sua esattezza, l’Istituto può richiederne l’attestazione entro il termine assegnato a
 
 8
 9
@@ -127,21 +129,18 @@ Sono riservati gli articoli 40 capoverso 2, 45 capoverso 3 e 75 capoverso 4.11
 
 2
 
-Espressione sostituita dal n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5164). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Espr. sostituita dal n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
+Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuova espr. giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585). Di detta mod. é tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
-6 Qualora la traduzione di un documento debba essere presentata e vi siano dubbi sulla
-
-sua esattezza, l’Istituto può richiederne l’attestazione entro il termine assegnato a
 questo scopo. L’Istituto comunica i motivi dei suoi dubbi. Se l’attestazione non viene
 fornita, il documento è ritenuto non presentato.12
 7 Se gli atti di una domanda divisa (art. 57 della legge), di una richiesta di costituzione
@@ -270,7 +269,7 @@ RS 172.021
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 Art. 11
 
@@ -352,7 +351,7 @@ f.
 
 per il pagamento della tassa di rivendicazione (art. 53a cpv. 1 e 61a cpv. 2);
 Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
@@ -435,15 +434,15 @@ possibilità di fare entro un termine adeguato delle osservazioni sul rifiuto pr
 6
 
 RS 232.148
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuova espr. giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -506,19 +505,19 @@ attribuita alla domanda di brevetto.46
 45
 46
 
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 RS 232.148
 Introdotto dal n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Abrogata dal n. I dell’O dell’11 ago. 1999 (RU 1999 2629).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Abrogata dal n. I dell’O dell’11 ago. 1999, con effetto dal 1° gen. 2000 (RU 1999 2629).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
@@ -587,15 +586,15 @@ di una tassa annuale e gli indica la scadenza del termine di pagamento e le cons
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O
-del 3 dic. 2004 (RU 2004 5025).
+del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O
-del 3 dic. 2004 (RU 2004 5025).
+del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O
-del 3 dic. 2004 (RU 2004 5025).
+del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Introdotto dal n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996 (RU 1995 5164).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -656,17 +655,17 @@ e.
 
 l’estratto;
 
-Abrogato dal n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Abrogato dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Abrogato dal n. I dell’O del
-3 dic. 2004 (RU 2004 5025).
+3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Abrogata dal n. I dell’O dell’11 ago. 1999 (RU 1999 2629).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Abrogata dal n. I dell’O dell’11 ago. 1999, con effetto dal 1° gen. 2000 (RU 1999 2629).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O
-del 3 dic. 2004 (RU 2004 5025).
+del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
@@ -750,12 +749,12 @@ Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 199
 (RU 1999 1443).
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 1996
 (RU 1995 5164).
-Abrogata dal n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Abrogata dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011
 (RU 2011 2247).
 Introdotta dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2247).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -795,11 +794,11 @@ formule chimiche o matematiche possono essere manoscritti o disegnati. È prescr
 almeno l’interlinea 1½. I caratteri devono essere scelti in modo tale che le maiuscole
 siano alte almeno 0,21 cm. La scrittura deve essere indelebile.
 8 La descrizione, le rivendicazioni e l’estratto non devono contenere disegni.
-9 Le unità di misura devono essere espresse secondo le prescrizioni della legge
+9 Le unità di misura devono essere espresse secondo le prescrizioni dell’ordinanza del
 
-federale del 9 giugno 197769 sulla metrologia; altre unità di misura possono essere
-utilizzate per indicazioni supplementari. Per le formule matematiche e chimiche
-devono essere utilizzati i simboli usuali nel campo considerato.70
+23 novembre 199469 sulle unità; altre unità di misura possono essere utilizzate per
+indicazioni supplementari. Per le formule matematiche e chimiche devono essere
+utilizzati i simboli usuali nel campo considerato.70
 10 Di regola, si devono utilizzare soltanto i termini, segni e simboli tecnici comunemente accettati nel ramo. La terminologia e i segni utilizzati nella domanda di brevetto devono essere uniformi.
 
 67
@@ -811,9 +810,9 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 200
 (RU 2008 2585).
 Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999
 (RU 1999 1443).
-RS 941.20
-Nuovo testo giusta il n. I dell’O del 12 ago. 1986, in vigore dal 1° gen. 1987
-(RU 1986 1448).
+RS 941.202
+Nuovo testo giusta il n. II dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7193).
 
 11
 
@@ -874,19 +873,19 @@ Disegni78
 
 12
 
-Introdotto dal n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Introdotto dal n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
-Abrogato dal n. I dell’O del 12 ago. 1986 (RU 1986 1448).
+Abrogato dal n. I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
-Abrogati dal n. I dell’O del 12 ago. 1986 (RU 1986 1448).
+Abrogati dal n. I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 RS 0.232.141.1
 RU 1978 74
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -1021,7 +1020,7 @@ Nuovo testo giusta il n. I dell’O del 12 ago. 1986, in vigore dal 1° gen. 198
 (RU 1986 1448).
 Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 Art. 32
 
@@ -1086,8 +1085,8 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 200
 (RU 2008 2585).
 Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999
 (RU 1999 1443).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Abrogato dal n. I dell’O del 12 ago. 1986 (RU 1986 1448).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Abrogato dal n. I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
@@ -1143,7 +1142,7 @@ deve essere allegata una traduzione in una di queste lingue.102
 97
 98
 
-Abrogato dal n. I dell’O del 12 ago. 1986 (RU 1986 1448).
+Abrogato dal n. I dell’O del 12 ago. 1986, con effetto dal 1° gen. 1987 (RU 1986 1448).
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4483).
 99
@@ -1158,7 +1157,7 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 200
 
 16
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -1303,7 +1302,7 @@ Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1
 RS 0.232.01/.04
 Introdotto dal n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995 (RU 1995 3660).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -1453,7 +1452,7 @@ RS 0.451.43
 RS 0.910.6
 Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -1596,7 +1595,7 @@ materiale biologico depositato o di materiale derivante a disposizione di terzi,
 utilizzarli se non a scopi di sperimentazione.
 22
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -1738,7 +1737,7 @@ momento in cui è stata depositata la prima parte.
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -1882,7 +1881,7 @@ Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 
 
 26
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -2018,7 +2017,7 @@ soltanto dopo il pagamento della tassa di ricerca.
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 Art. 53a
 
@@ -2151,7 +2150,7 @@ rapporto di tipo internazionale in virtù degli articoli 126 e 127, chiunque sia
 
 RS 0.232.143.1
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -2278,7 +2277,7 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 200
 
 32
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -2347,7 +2346,7 @@ giudicato.
 Originariamente prima dell’art. 62.
 Originariamente prima dell’art. 62.
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O
-del 3 dic. 2004 (RU 2004 5025).
+del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 134 Nuova espr. giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585). Di detta mod. é tenuto conto in tutto il presente testo.
 135 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
@@ -2433,7 +2432,7 @@ del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
 
 34
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -2495,7 +2494,7 @@ torto, l’articolo 64 capoversi 4–7 si applica per analogia.
 140
 141
 
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 142 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
@@ -2560,7 +2559,7 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 200
 
 36
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -2625,7 +2624,7 @@ legge), l’Istituto non entra in materia.
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-Abrogato dal n. I dell’O dell’11 ago. 1999 (RU 1999 2629).
+Abrogato dal n. I dell’O dell’11 ago. 1999, con effetto dal 1° gen. 2000 (RU 1999 2629).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
@@ -2695,7 +2694,7 @@ Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 
 
 38
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 Art. 78
 
@@ -2834,7 +2833,7 @@ consegna un nuovo documento di brevetto al titolare del brevetto.
 
 40
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 Art. 88
 
@@ -2901,12 +2900,12 @@ RS 172.021
 Originario Tit. quinto. Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal
 1° lug. 2008 (RU 2008 2585).
 Introdotto dal n. I dell’O del 31 mar. 1999 (RU 1999 1443). Abrogato dal n. I dell’O del
-3 dic. 2004 (RU 2004 5025).
+3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4483).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 
 41
 
@@ -2976,13 +2975,13 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4483).
 Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 Introdotto dal n. I dell’O del 31 mar. 1999 (RU 1999 1443). Abrogato dal n. I dell’O del
-3 dic. 2004 (RU 2004 5025).
+3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -3133,12 +3132,12 @@ passata in giudicato.
 
 44
 
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Abrogato dal n. I dell’O del 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
 Introdotto dal n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 Art. 99
 
@@ -3287,7 +3286,7 @@ Nuovo testo giusta il n. I dell’O del 25 ott. 1995, in vigore dal 1° gen. 199
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Abrogato dal n. I dell’O del
 21 mag. 2008, con effetto dal 1° lug. 2008 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -3350,7 +3349,7 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 200
 (RU 2008 2585).
 Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4483).
 Originario tit. sesto.
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
@@ -3416,15 +3415,15 @@ le prove attestanti che gli sforzi per ottenere una licenza contrattuale sono
 rimasti infruttuosi (art. 40e della legge);
 Originario tit. avanti art. 111. Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore
 dal 1° lug. 2008 (RU 2008 2585).
-Introdotto dall'art. 19 dell'O del 25 giu. 2008 sulla protezione delle varietà, in vigore dal
+Introdotto dall’art. 19 dell’O del 25 giu. 2008 sulla protezione delle varietà, in vigore dal
 1° set. 2008 (RU 2008 3595).
-Nuovo testo giusta l'art. 19 dell'O del 25 giu. 2008 sulla protezione delle varietà, in vigore
+Nuovo testo giusta l’art. 19 dell’O del 25 giu. 2008 sulla protezione delle varietà, in vigore
 dal 1° set. 2008 (RU 2008 3595).
 RS 232.161
 Originario tit. quinto. Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal
 1° lug. 2008 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -3581,7 +3580,7 @@ della merce della possibilità di presentare una richiesta motivata per rifiutar
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -3639,7 +3638,7 @@ delle domande divisionarie.
 206
 
 RS 631.035
-Abrogato dal n. I dell’O del 25 ott. 1995 (RU 1995 5164).
+Abrogato dal n. I dell’O del 25 ott. 1995, con effetto dal 1° gen. 1996 (RU 1995 5164).
 
 51
 
@@ -3722,7 +3721,7 @@ Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 200
 Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011
 (RU 2011 2247).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -3773,13 +3772,13 @@ base all’accordo concluso con l’amministrazione incaricata della ricerca int
 218
 
 Introdotto dal n. I dell’O del 25 ott. 1995 (RU 1995 5164). Nuovo testo giusta il n. I dell’O
-del 3 dic. 2004 (RU 2004 5025).
+del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 1995
 (RU 1995 3660).
 Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999
 (RU 1999 1443).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 
 53
 
@@ -3858,7 +3857,7 @@ RS 0.232.141.11
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -4000,7 +3999,7 @@ RS 0.232.141.1
 Nuovo testo giusta il n. I dell’O del 31 mar. 1999, in vigore dal 1° mag. 1999
 (RU 1999 1443).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -4130,19 +4129,19 @@ g.
 
 …251
 
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011
 (RU 2011 2247).
 Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° lug. 2011
 (RU 2011 2247).
-Abrogata dal n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Abrogata dal n. I dell’O del 3 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5025).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 Art. 127d
 
@@ -4314,7 +4313,7 @@ Inserto
 
 60
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -4469,17 +4468,17 @@ b.
 
 la rinuncia al certificato;
 
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 Nuovo testo giusta il n. I dell’O del 21 mag. 2008, in vigore dal 1° lug. 2008
 (RU 2008 2585).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 
@@ -4540,9 +4539,9 @@ Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° set. 199
 (RU 1995 3660).
 [RU 1959 2065 2190, 1972 2279]
 [RU 1959 739 2190, 1960 526, 1972 2282]
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5025).
 
 63
 
@@ -4605,7 +4604,7 @@ essere oggetto di notificazioni da parte dell’Istituto se soddisfano alle pres
 Il tit. VI è entrato in vigore il 1° giu. 1978 (RU 1978 550).
 RU 1986 1448
 
-Brevetti d’invenzione. O
+Ordinanza sui brevetti
 
 232.141
 

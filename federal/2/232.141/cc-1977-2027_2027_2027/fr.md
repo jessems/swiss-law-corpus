@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027"
 title: "Ordonnance du 19 octobre 1977 relative aux brevets d'invention (Ordonnance sur les brevets, OBI)"
 short: "OBI"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20110701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2027_2027_2027/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-2027_2027_2027-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative aux brevets d’invention
 232.141
 
 (Ordonnance sur les brevets, OBI1)
-du 19 octobre 1977 (Etat le 1er juillet 2011)
+du 19 octobre 1977 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 35b, 40d, al. 5, 40e, al. 5, 50a, al. 4, 56, al. 3, 59c, al. 4, 65, 140l et 141
@@ -48,6 +48,7 @@ Date de présentation des envois postaux
 est considéré comme date de présentation. La preuve en est apportée par le timbre à
 date de l’office postal expéditeur, ou par le timbre de l’office postal récepteur, si
 celui de l’office postal expéditeur fait défaut ou est illisible; si le timbre de l’office
+postal récepteur manque également ou s’il est illisible, le jour de la réception de
 
 RO 1977 2027
 1
@@ -67,7 +68,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
 7
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 1
@@ -76,7 +77,6 @@ Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet
 
 Propriété industrielle
 
-postal récepteur manque également ou s’il est illisible, le jour de la réception de
 l’envoi à l’Institut8 est considéré comme date de présentation. L’expéditeur est
 admis à prouver une date de consignation antérieure.
 2 Pour les envois postaux en provenance de l’étranger, la date prise en considération
@@ -117,33 +117,28 @@ cédure, une traduction dans cette langue peut être exigée.
 5 Les documents remis à titre de preuve, qui ne sont pas rédigés dans une langue
 
 officielle, ne seront pris en considération que s’ils sont accompagnés d’une traduction dans une langue officielle. Les art. 40, al. 2, 45, al. 3, et 75, al. 4, sont réservés.11
+6 Lorsque la traduction d’un document doit être produite et qu’il existe des doutes
 
+quant à son exactitude, l’Institut peut exiger que son exactitude soit attestée dans le
 8
-
 9
 10
-
 11
 
 2
 
 Nouvelle expression selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le
-1er janv. 1996 (RO 1995 5164). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 1996 (RO 1995 5164). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
 Nouvelle expression selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le
-1er juillet 2008 (RO 2008 2585). Il a été tenu compte de cette modification dans tout
-le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+1er juil. 2008 (RO 2008 2585). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 Brevets d’invention. O
 
 232.141
 
-6 Lorsque la traduction d’un document doit être produite et qu’il existe des doutes
-
-quant à son exactitude, l’Institut peut exiger que son exactitude soit attestée dans le
 délai imparti à cet effet. Il communique le motif de ses doutes. Si l’attestation n’est
 pas présentée, le document est réputé n’avoir pas été produit.12
 7 Lorsque les pièces d’une demande scindée (art. 57 de la loi), d’une requête en
@@ -153,7 +148,7 @@ brevet revendiquant un droit de priorité fondé sur un premier dépôt suisse (
 interne, art. 17, al. 1ter, de la loi) ne sont pas rédigées dans la même langue officielle
 que la demande antérieure ou le brevet initial, l’Institut impartit au demandeur ou au
 titulaire du brevet un délai jusqu’à l’expiration duquel il peut produire une traduction
-dans cette langue. 13
+dans cette langue.13
 Art. 4a14
 
 Communication électronique
@@ -189,13 +184,13 @@ intéressés à agir conformément à l’al. 1.
 14
 15
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Introduit par le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 3
@@ -262,12 +257,12 @@ administrative21.
 4
 
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 8 mars 2002 sur les designs,
-en vigueur depuis le 1er juillet 2002 (RO 2002 1122).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+en vigueur depuis le 1er juil. 2002 (RO 2002 1122).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4483).
-Abrogé par le ch. I de l’O du 11 mai 2011, avec effet au 1er juillet 2011 (RO 2011 2247).
+Abrogé par le ch. I de l’O du 11 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2247).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
 RS 172.021
@@ -336,12 +331,12 @@ vants n’ont pas été observés:
 25
 26
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
+Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
-Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 5
@@ -509,7 +504,7 @@ demande.37
 36
 37
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
@@ -517,7 +512,7 @@ RS 232.148
 Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
 Abrogée par le ch. I de l’O du 11 août 1999 (RO 1999 2629).
-Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
+Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
 Nouvelle teneur selon le ch. I de l’O du 17 sept. 1997, en vigueur depuis le 1er janv. 1998
@@ -531,11 +526,11 @@ Propriété industrielle
 
 2 Les annuités échoient le dernier jour du mois au cours duquel la date de dépôt a été
 
-attribuée à la demande de brevet. 38
+attribuée à la demande de brevet.38
 3 Elles sont payables au plus tard le dernier jour des six mois qui suivent l’échéance;
 
 une surtaxe est perçue si le paiement intervient après le dernier jour du troisième
-mois suivant l’échéance. 39
+mois suivant l’échéance.39
 Art. 18a40
 
 b. Echéance pour les demandes scindées et la constitution
@@ -578,9 +573,9 @@ d. Paiement anticipé
 
 8
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Introduit par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
@@ -613,9 +608,9 @@ a.
 
 toute annuité payée d’avance, non encore échue;
 
-b.
+b.47
 
-…47
+…
 
 c.48 la taxe de recherche aux conditions énoncées à l’art. 54, al. 4;
 d.49 la taxe d’examen, pour autant que l’Institut n’ait pas encore commencé
@@ -653,13 +648,13 @@ Abrogé par le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Abrogé par le ch. I de l’O du
 3 déc. 2004 (RO 2004 5025).
 Abrogée par le ch. I de l’O du 11 août 1999 (RO 1999 2629).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Introduite par le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 9
@@ -733,13 +728,10 @@ les nom et prénom ou la raison sociale ou de commerce, le domicile ou le
 siège et l’adresse du demandeur;
 
 d.54 un bordereau des pièces présentées;
-e.
-
-…55
-
+e.55 …
 2 La requête doit en outre contenir:
 
-a. 56 lorsque le demandeur n’a ni domicile ni siège en Suisse, son domicile de
+a.56 lorsque le demandeur n’a ni domicile ni siège en Suisse, son domicile de
 notification en Suisse;
 52
 53
@@ -749,14 +741,14 @@ notification en Suisse;
 
 10
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
 Abrogée par le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 Brevets d’invention. O
@@ -814,9 +806,9 @@ indélébile.
 58
 59
 
-Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Introduite par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
@@ -827,9 +819,11 @@ Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1e
 
 Propriété industrielle
 
-9 Les unités de mesure doivent être exprimées selon les prescriptions de la loi fédé-
+9 Les unités de mesure doivent être exprimées selon les prescriptions de l’ordon-
 
-rale du 9 juin 1977 sur la métrologie60; d’autres unités de mesure peuvent être utilisées pour des indications supplémentaires. Pour les formules mathématiques et chimiques, il y a lieu d’utiliser les symboles en usage dans le domaine considéré.61
+nance du 23 novembre 1994 sur les unités60; d’autres unités de mesure peuvent être
+utilisées pour des indications supplémentaires. Pour les formules mathématiques et
+chimiques, il y a lieu d’utiliser les symboles en usage dans le domaine considéré.61
 10 En règle générale, seuls doivent être utilisés les termes, signes et symboles techniques communément admis dans le domaine considéré. La terminologie et les
 signes utilisés dans la demande de brevet doivent être uniformes.
 11 Dans la mesure où l’Institut accepte que les pièces techniques lui soient remises
@@ -879,17 +873,17 @@ la norme prescrite à l’annexe C des instructions administratives du Traité d
 
 12
 
-RS 941.20
-Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987
-(RO 1986 1448).
+RS 941.202
+Nouvelle teneur selon le ch. II de l’O du 7 déc. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7193).
 Introduit par le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Abrogé par le ch. I de l’O du 12 août 1986 (RO 1986 1448).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Abrogés par le ch. I de l’O du 12 août 1986 (RO 1986 1448).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 RS 0.232.141.1
 
@@ -948,7 +942,7 @@ Revendications
 72
 73
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
@@ -998,10 +992,7 @@ soit une utilisation de ce produit;
 b.75 outre une première revendication pour un produit ou un dispositif: une
 revendication pour un procédé de fabrication de ce produit ou de ce dispositif, une revendication pour un moyen de mise en œuvre de ce procédé et une
 revendication pour une utilisation de ce produit ou de ce dispositif.
-c.
-
-…76.
-
+c.76 …
 Art. 3177
 
 Revendications dépendantes
@@ -1024,9 +1015,9 @@ tes, pour autant qu’elle les énumère de façon claire et exhaustive.
 
 Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1448).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
+Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1448).
 
@@ -1079,15 +1070,15 @@ Abrégé définitif
 83
 84
 
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1448).
 Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1448).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
@@ -1149,12 +1140,12 @@ inscrite au registre et publiée.88
 
 16
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Abrogé par le ch. I de l’O du 12 août 1986 (RO 1986 1448).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4483).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 Brevets d’invention. O
@@ -1221,15 +1212,15 @@ de dépôt.
 92
 93
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Introduit par le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1448).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 17
@@ -1296,10 +1287,10 @@ document de priorité.97
 18
 
 Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le
-ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2585).
+ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 3660).
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 3660).
@@ -1365,14 +1356,14 @@ de l’art. 46c, al. 2 et 5.
 RS 0.232.01/.04
 Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 3660).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 3660).
 Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 3660).
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le
-ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2585).
+ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 
 19
 
@@ -1449,7 +1440,7 @@ savoirs traditionnels au sens de l’art. 49a de la loi.
 
 20
 
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 Brevets d’invention. O
@@ -1527,7 +1518,7 @@ la procédure en matière de brevets (Traité de Budapest)108.
 
 RS 0.451.43
 RS 0.910.6
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 108 RS 0.232.145.1
 
@@ -1737,7 +1728,7 @@ ainsi que l’office auprès duquel elle a été déposée;
 RS 0.232.145.1
 RS 0.232.145.1
 RS 0.232.145.11
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 Brevets d’invention. O
@@ -1859,7 +1850,7 @@ Examen quant à la forme
 
 Parallèlement à l’examen des conditions pour l’attribution de la date de dépôt,
 l’Institut vérifie:
-a. 113si un domicile de notification en Suisse doit être indiqué (art. 48);
+a.113 si un domicile de notification en Suisse doit être indiqué (art. 48);
 b.
 
 113
@@ -1881,7 +1872,7 @@ e.
 
 si les pièces techniques satisfont aux prescriptions qui ne concernent pas leur
 contenu (art. 50).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 Brevets d’invention. O
@@ -1945,7 +1936,7 @@ l’objet d’un rejet pour un autre motif, l’Institut rédige un abrégé con
 
 114
 
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 27
@@ -2076,7 +2067,7 @@ réservé.
 
 115
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 29
@@ -2256,7 +2247,7 @@ Objet et forme
 
 1 La demande de brevet est publiée sous la forme d’un fascicule. Celui-ci contient:
 
-a. 119les indications de la requête (art. 24) qui seront inscrites dans le registre des
+a.119 les indications de la requête (art. 24) qui seront inscrites dans le registre des
 brevets (art. 60, al. 1bis, de la loi), la description, les revendications et les
 dessins, modifiés le cas échéant en vertu des art. 46 à 50 et 52;
 b.
@@ -2276,9 +2267,9 @@ le cas échéant, le rapport sur l’état de la technique (art. 53 à 58) ou la
 celles-ci sont publiées en plus des revendications mentionnées à l’al. 1, let. a.
 118
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-119 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+119 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 32
@@ -2336,8 +2327,11 @@ lorsque la demande de brevet est issue de la transformation d’une demande
 de brevet européen ou d’un brevet européen et que la demande de brevet
 européen ou le brevet européen sont déjà publiés.
 
-Art. 61
-Abrogé
+Art. 61120
+
+120
+
+Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 
 33
 
@@ -2348,10 +2342,10 @@ Propriété industrielle
 Chapitre 4
 Section 1
 
-Examen quant au fond120
-Dispositions générales121
+Examen quant au fond121
+Dispositions générales122
 
-Art. 61a122
+Art. 61a123
 
 Taxe d’examen et taxes de revendication
 
@@ -2365,7 +2359,7 @@ n’a pas versé les taxes de revendication pour les revendications surnumérair
 3 En cas de non-paiement ou de paiement partiel, les revendications surnuméraires
 
 sont biffées à partir de la dernière.
-Art. 62123
+Art. 62124
 
 Suspension de l’examen quant au fond
 
@@ -2402,9 +2396,9 @@ exécutoire.
 
 fond n’est pas terminé s’il établit:
 
-120
 121
 122
+123
 
 a.
 
@@ -2418,8 +2412,8 @@ que les demandes ont la même date de dépôt ou de priorité.
 Anciennement avant l’art. 62.
 Anciennement avant l’art. 62.
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le
-ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2585).
-123 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+124 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 34
@@ -2447,11 +2441,11 @@ internationale est devenue exécutoire; ou
 d.
 
 dans le cas d’une demande de brevet européen issue d’une demande internationale, le délai prévu à la règle 159 du règlement d’exécution du
-7 décembre 2006 de la Convention sur le brevet européen124 a expiré.
+7 décembre 2006 de la Convention sur le brevet européen125 a expiré.
 
 5 Les requêtes visées aux al. 1 à 4 n’ont pas d’effet suspensif sur les délais déjà fixés.
 
-Art. 62a125
+Art. 62a126
 
 Suspension de l’examen quant au fond en cas de revendication de
 la priorité interne
@@ -2465,40 +2459,40 @@ issu de la demande ultérieure.
 quant au fond reprend.
 3 Les requêtes visées à l’al 1 n’ont pas d’effet suspensif sur les délais déjà fixés.
 
-Art. 63126
+Art. 63127
 
 Procédure accélérée
 
 1 Le demandeur peut requérir que l’examen quant au fond soit entrepris selon une
 
 procédure accélérée. Jusqu’à l’expiration de 18 mois à compter de la date de dépôt
-ou de priorité, cette requête ne peut être présentée que si les pièces techniques satisfont aux exigences énoncées aux art. 46 à 52. 127
+ou de priorité, cette requête ne peut être présentée que si les pièces techniques satisfont aux exigences énoncées aux art. 46 à 52.128
 2 La demande n’est réputée présentée que lorsque la taxe facturée à cet effet par
 
-l’Institut a été payée.128
-Art. 64129
+l’Institut a été payée.129
+Art. 64130
 
 Modification des pièces techniques
 
 1 Au début de l’examen quant au fond, le demandeur peut modifier les pièces tech-
 
 niques de sa propre initiative.
-124
 125
 126
 127
 128
 129
+130
 
 RS 0.232.142.21
 Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le
-ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2585).
+ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 12 août 1986, en vigueur depuis le 1er janv. 1987
 (RO 1986 1448).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 35
@@ -2540,7 +2534,7 @@ les objections de l’Institut, celui-ci rejette la demande de brevet.
 
 la décision de rejet ne devienne exécutoire, l’examen quant au fond reprend sur la
 base de cette renonciation.
-Art. 65130
+Art. 65131
 
 Date de dépôt d’une demande scindée
 
@@ -2558,16 +2552,16 @@ Classement
 
 1 Chaque demande de brevet est classée selon la classification internationale des
 
-brevets instituée par l’arrangement de Strasbourg du 24 mars 1971131. Le demandeur
+brevets instituée par l’arrangement de Strasbourg du 24 mars 1971132. Le demandeur
 doit fournir les indications nécessaires à cet effet.
-2 L’Institut peut modifier le classement jusqu’à la délivrance du brevet. 132
+2 L’Institut peut modifier le classement jusqu’à la délivrance du brevet.133
 
-130
+131
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-131 RS 0.232.143.1
-132 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+132 RS 0.232.143.1
+133 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 36
@@ -2578,7 +2572,7 @@ Section 2
 
 Objet et fin de l’examen
 
-Art. 67133
+Art. 67134
 
 Procédure
 
@@ -2593,8 +2587,8 @@ en modifiant les pièces techniques, soit d’une autre manière.
 52, 55 et 57 de la loi, ni à celles de la présente ordonnance, l’Institut impartit un
 délai au demandeur pour remédier aux défauts. Si les défauts ne sont que partiellement corrigés, il peut, s’il le juge opportun, faire d’autres notifications.
 
-Art. 68134
-Art. 69135
+Art. 68135
+Art. 69136
 
 Fin de l’examen
 
@@ -2611,12 +2605,12 @@ conformément à l’al. 1 satisfont aux dispositions de la loi ainsi qu’à ce
 présente ordonnance, le demandeur est réputé approuver la version dans laquelle le
 brevet sera délivré.
 
-133
+134
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-134 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
-135 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+135 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+136 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 37
@@ -2627,11 +2621,11 @@ Chapitre 5
 
 Propriété industrielle
 
-Préparation de la délivrance du brevet136
+Préparation de la délivrance du brevet137
 
-Art. 70137
-Art. 71138
-Art. 72139
+Art. 70138
+Art. 71139
+Art. 72140
 
 Délai suspensif
 
@@ -2640,7 +2634,7 @@ registre des brevets, ainsi que le retrait de la demande de brevet, qui parvienn
 l’Institut après la date prévue pour la fin de la procédure d’examen sont réputés
 n’avoir été présentés qu’après la délivrance du brevet.
 
-Chapitre 6140 Procédure d’opposition
+Chapitre 6141 Procédure d’opposition
 Art. 73
 
 Forme et contenu
@@ -2649,7 +2643,7 @@ Forme et contenu
 
 neuf mois qui suivent la publication de l’inscription au registre des brevets; elle
 contient:
-a. 141les nom et prénom, ou la raison de commerce, ainsi que l’adresse de
+a.142 les nom et prénom, ou la raison de commerce, ainsi que l’adresse de
 l’opposant et, le cas échéant, son domicile de notification en Suisse;
 b.
 
@@ -2675,24 +2669,24 @@ la loi.
 
 dossier.
 
-136
 137
 138
 139
 140
 141
+142
 
 38
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
+Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 Abrogé par le ch. I de l’O du 11 août 1999 (RO 1999 2629).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 Brevets d’invention. O
@@ -2743,24 +2737,24 @@ Parties
 
 Art. 77
 
-Domicile de notification des parties142
+Domicile de notification des parties143
 
 1 L’opposant qui doit indiquer un domicile de notification en Suisse (art. 13 de la
 
 loi) est tenu de communiquer celui-ci dans le délai d’opposition ou dans le délai
-supplémentaire imparti par l’Institut. 143 L’Institut avise en même temps l’opposant
+supplémentaire imparti par l’Institut.144 L’Institut avise en même temps l’opposant
 qu’il déclarera l’opposition irrecevable si le délai supplémentaire reste inutilisé.
 2 Le titulaire du brevet qui doit indiquer un domicile de notification en Suisse est
 
-tenu de communiquer celui-ci dans le délai imparti par l’Institut. 144 S’il ne satisfait
+tenu de communiquer celui-ci dans le délai imparti par l’Institut.145 S’il ne satisfait
 pas à cette obligation, il est exclu de la procédure.
-142
+143
 
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
-143 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+144 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
-144 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+145 Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 39
@@ -2769,7 +2763,7 @@ Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er
 
 Propriété industrielle
 
-3 ... 145
+3 …146
 
 Art. 78
 
@@ -2834,11 +2828,11 @@ Avis de la commission d’éthique
 
 avis à la Commission fédérale d’éthique pour la biotechnologie dans le domaine non
 humain.
-145
+146
 
 40
 
-Abrogé par le ch. I de l’O du 11 mai 2011, avec effet au 1er juillet 2011 (RO 2011 2247).
+Abrogé par le ch. I de l’O du 11 mai 2011, avec effet au 1er juil. 2011 (RO 2011 2247).
 
 Brevets d’invention. O
 
@@ -2922,14 +2916,14 @@ Propriété industrielle
 
 Droit applicable
 
-La loi fédérale du 20 décembre 1968 sur la procédure administrative146 s’applique à
+La loi fédérale du 20 décembre 1968 sur la procédure administrative147 s’applique à
 la procédure d’opposition dans la mesure où la présente ordonnance n’en dispose pas
 autrement.
 
 Titre 4
 Chapitre 1
 
-Dossier, registre des brevets et publications de l’Institut147
+Dossier, registre des brevets et publications de l’Institut148
 Dossier
 
 Art. 89
@@ -2943,7 +2937,7 @@ gnant sur le cours suivi par la procédure d’examen et sur les modifications c
 
 secrets de fabrication ou d’affaires peut demander qu’il soit classé à part.
 L’existence de tels titres est mentionnée dans le dossier.
-3 …148
+3 …149
 
 Art. 90
 
@@ -2951,7 +2945,7 @@ Consultation des pièces
 
 1 Avant la publication du fascicule de la demande ou avant la délivrance du brevet,
 
-si celle-ci intervient avant, sont autorisés à consulter le dossier:149
+si celle-ci intervient avant, sont autorisés à consulter le dossier:150
 a.
 
 le demandeur et son mandataire;
@@ -2969,27 +2963,27 @@ les tiers en mesure de prouver que le demandeur ou son mandataire y consent.
 2 Ces personnes sont aussi autorisées à consulter des demandes de brevet rejetées ou
 
 retirées.
-3 Après la phase visée à l’al. 1, toute personne peut consulter le dossier.150
+3 Après la phase visée à l’al. 1, toute personne peut consulter le dossier.151
 4 Celui
 
 qui, en vertu de l’al. 1 ou 2, entend consulter le dossier doit indiquer
-d’avance à l’Institut la date à laquelle il envisage de le faire.151
+d’avance à l’Institut la date à laquelle il envisage de le faire.152
 
-146
 147
 148
 149
 150
 151
+152
 
 42
 
 RS 172.021
 Anciennement tit. 5. Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur
-depuis le 1er juillet 2008 (RO 2008 2585).
+depuis le 1er juil. 2008 (RO 2008 2585).
 Introduit par le le ch. I de l’O du 31 mars 1999 (RO 1999 1443). Abrogé par le ch. I de
 l’O du 3 déc. 2004 (RO 2004 5025).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4483).
@@ -3001,16 +2995,16 @@ Brevets d’invention. O
 
 5 Si la consultation de titres probants classés à part (art. 89, al. 2) est requise,
 
-l’Institut se prononce après avoir entendu le demandeur ou le titulaire du brevet.152
+l’Institut se prononce après avoir entendu le demandeur ou le titulaire du brevet.153
 6 Lorsque l’intérêt public l’exige, le Département fédéral de justice et police peut
 
 autoriser l’Institut à laisser les services de l’administration fédérale consulter le
-dossier.153
-7 Sur demande, les pièces à consulter seront délivrées sous forme de copies.154
+dossier.154
+7 Sur demande, les pièces à consulter seront délivrées sous forme de copies.155
 8 Les prescriptions générales en matière d’entraide judiciaire sont réservées.
 
-Art. 91155
-Art. 92156
+Art. 91156
+Art. 92157
 
 Conservation des documents
 
@@ -3020,7 +3014,7 @@ totalement pendant cinq ans à compter de la radiation.
 2 Il conserve l’original ou la copie des documents relatifs à des demandes de brevet
 
 retirées ou rejetées pendant cinq ans à compter du retrait ou du rejet, mais pendant
-dix ans au moins à compter de la date du dépôt.157
+dix ans au moins à compter de la date du dépôt.158
 
 Chapitre 2
 
@@ -3034,7 +3028,7 @@ Tenue du registre
 2 Les demandes de brevet publiées y sont inscrites provisoirement. Une fois le brevet
 
 délivré, les inscriptions provisoires sont tenues pour définitives.
-3 …158
+3 …159
 
 Art. 94
 
@@ -3044,25 +3038,25 @@ Contenu du registre
 
 a.
 
-152
 153
 154
 155
 156
 157
 158
+159
 
 numéro du brevet;
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4483).
-Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
+Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Introduit par le ch. I de l’O du 31 mars 1999 (RO 1999 1443). Abrogé par le ch. I de l’O
 du 3 déc. 2004 (RO 2004 5025).
@@ -3073,7 +3067,7 @@ du 3 déc. 2004 (RO 2004 5025).
 
 Propriété industrielle
 
-b.159 le classement;
+b.160 le classement;
 c.
 
 titre de l’invention;
@@ -3082,11 +3076,8 @@ d.
 
 date de dépôt;
 
-e.160 le numéro de référence de la demande de brevet;
-f.
-
-…161
-
+e.161 le numéro de référence de la demande de brevet;
+f.162 …
 g.
 
 date de délivrance du brevet;
@@ -3100,7 +3091,7 @@ i.
 nom et prénom ou raison sociale ou de commerce, domicile ou siège et
 adresse du titulaire du brevet;
 
-k. 162 le nom et l’adresse du mandataire, s’il a été constitué;
+k.163 le nom et l’adresse du mandataire, s’il a été constitué;
 l.
 
 nom et domicile de l’inventeur, si celui-ci n’a pas renoncé à être mentionné;
@@ -3115,22 +3106,21 @@ o.
 
 changements de domicile ou de siège social du titulaire du brevet;
 
-p. 163 changements de mandataire ou de son adresse;
-q.164 les procédures d’opposition en cours et le dispositif de la décision finale.
+p.164 changements de mandataire ou de son adresse;
+q.165 les procédures d’opposition en cours et le dispositif de la décision finale.
 2 Les demandes de brevet publiées sont inscrites provisoirement avec les indications
 
-correspondantes.165
+correspondantes.166
 3 L’Institut peut encore inscrire provisoirement ou définitivement d’autres indica-
 
 tions jugées utiles.
-Art. 95166
+Art. 95167
 
 Consultation et extraits du registre
 
 1 Le registre des brevets peut être consulté librement.
 2 Sur requête, l’Institut établit des extraits du registre des brevets.
 
-159
 160
 161
 162
@@ -3138,21 +3128,22 @@ Consultation et extraits du registre
 164
 165
 166
+167
 
 44
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
-Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduite par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4483).
@@ -3174,9 +3165,9 @@ a. Forme
 
 1 La déclaration de renonciation partielle à un brevet (art. 24 de la loi) doit être pré-
 
-sentée en deux exemplaires.167
+sentée en deux exemplaires.168
 2 Elle sera inconditionnelle.
-3 Elle est soumise à une taxe.168
+3 Elle est soumise à une taxe.169
 
 Art. 97
 
@@ -3195,7 +3186,7 @@ agencement des revendications doivent être considérées comme éliminées.
 
 l’Institut impartit au titulaire du brevet un délai pour remédier au défaut. Lorsque le
 défaut n’a été que partiellement corrigé, l’Institut peut, s’il le juge utile, faire d’autres notifications.
-4 …169
+4 …170
 
 Art. 98
 
@@ -3211,18 +3202,18 @@ vet est remis au titulaire du brevet.
 
 requérir la constitution de nouveaux brevets (art. 25 de la loi).
 
-167
 168
 169
+170
 
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
-Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
+Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 
 45
 
 232.141
-Art. 98a170
+Art. 98a171
 
 Propriété industrielle
 
@@ -3252,7 +3243,7 @@ b. Revendications
 
 tion au moins sera formulée dans les limites des revendications éliminées du brevet
 initial et compte tenu de l’art. 24 de la loi.
-2 …171
+2 …172
 
 Art. 102
 
@@ -3268,11 +3259,11 @@ considérées comme éliminées.
 
 les parties du fascicule du brevet initial nécessaires à l’intelligence des revendications du nouveau brevet seront reproduites sous une forme appropriée.
 
-170
+171
 
-Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Introduit par le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-171 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
+172 Abrogé par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 
 46
 
@@ -3300,12 +3291,12 @@ traitées comme des demandes scindées (art. 57 de la loi).
 3 Une fois en possession du jugement définitif de cession, l’Institut impartit au
 
 demandeur ou au titulaire du brevet qui a succombé un délai pour présenter de
-nouvelles demandes de brevet ou une requête en constitution de nouveaux brevets.172
+nouvelles demandes de brevet ou une requête en constitution de nouveaux brevets.173
 Art. 104
 
 Mention dans le dossier
 
-1 Avant la délivrance d’un brevet, sont mentionnés dans le dossier:173
+1 Avant la délivrance d’un brevet, sont mentionnés dans le dossier:174
 
 a.
 
@@ -3315,33 +3306,33 @@ b.
 
 les changements de raison sociale ou de commerce;
 
-c. 174les autres modifications, telles que les changements de domicile de notification en Suisse ou de mandataire, la concession de droits et les restrictions au
+c.175 les autres modifications, telles que les changements de domicile de notification en Suisse ou de mandataire, la concession de droits et les restrictions au
 droit de disposer ordonnées par des tribunaux ou des autorités chargées de
 l’exécution forcée.
-2 L’art. 105, al. 2 à 4, s’applique par analogie.175
+2 L’art. 105, al. 2 à 4, s’applique par analogie.176
 3 L’acquéreur d’une demande de brevet reprend celle-ci en l’état où elle se trouve au
 
-moment où le titre probant parvient à l’Institut.176
+moment où le titre probant parvient à l’Institut.177
 Art. 105
 
 Inscription provisoire ou définitive au registre des brevets
 
 1 Sont inscrits provisoirement ou définitivement dans le registre des brevets:
-172
 173
 174
 175
 176
+177
 
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 47
@@ -3350,10 +3341,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er
 
 Propriété industrielle
 
-a.
-
-…177
-
+a.178 …
 b.
 
 les modifications concernant le droit au brevet;
@@ -3369,8 +3357,8 @@ les autres modifications, telles que le changement de mandataire, la concession 
 2 Toutes les modifications doivent être attestées au moyen d’une déclaration écrite
 
 du titulaire ou du demandeur précédent ou au moyen d’un autre titre probant; les
-art. 106 et 107 sont réservés. Les titres probants font partie du dossier.178
-2bis …179
+art. 106 et 107 sont réservés. Les titres probants font partie du dossier.179
+2bis …180
 3 Tant qu’une licence exclusive est provisoirement ou définitivement inscrite au
 
 registre, aucune autre licence incompatible avec elle ne sera provisoirement ou
@@ -3379,10 +3367,10 @@ définitivement inscrite pour le même brevet.
 
 tée par une déclaration écrite du licencié provisoirement ou définitivement inscrit, ou
 par un autre titre probant suffisant. Au surplus, le droit de licencié de concéder des
-sous-licences doit être établi.180
-5 et 6 …181
+sous-licences doit être établi.181
+5 et 6 …182
 
-Art. 106182
+Art. 106183
 
 Radiation de droits de tiers
 
@@ -3400,26 +3388,26 @@ soirement ou définitivement au registre des brevets dès présentation de la pr
 2 Pour l’Institut, la désignation d’un nouveau mandataire tient lieu de révocation de
 
 la procuration en faveur du précédent.
-3 …183
-177
+3 …184
 178
 179
 180
 181
 182
 183
+184
 
 48
 
-Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
+Abrogée par le ch. I de l’O du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Abrogée par le ch. I de l’O
-du 21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
+du 21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
 Abrogés par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Abrogé par le ch. I de l’O du 18 oct. 2006, avec effet au 1er janv. 2007 (RO 2006 4483).
 
@@ -3427,9 +3415,9 @@ Brevets d’invention. O
 
 Chapitre 4
 
-Publications de l’Institut184
+Publications de l’Institut185
 
-Art. 108185
+Art. 108186
 
 Organe de publication
 
@@ -3439,7 +3427,7 @@ Organe de publication
 2 Sur demande et contre indemnisation des frais, l’Institut établit des copies sur
 papier de données publiées exclusivement sous forme électronique.
 
-Art. 109186
+Art. 109187
 
 Fascicule du brevet
 
@@ -3448,19 +3436,19 @@ Le fascicule du brevet est publié le jour de la délivrance du brevet.
 Titre 5
 Chapitre 1
 
-Restrictions aux droits découlant du brevet187
-Privilège de l’agriculteur188
+Restrictions aux droits découlant du brevet188
+Privilège de l’agriculteur189
 
-Art. 110189
+Art. 110190
 
 Liste des espèces végétales
 
 Les espèces végétales auxquelles s’applique le privilège de l’agriculteur correspondent à celles de l’annexe 1 de l’ordonnance du 25 juin 2008 sur la protection des
-variétés190.
+variétés191.
 
 Chapitre 2
 Licences obligatoires pour l’exportation de produits
-pharmaceutiques191
+pharmaceutiques192
 Art. 111
 
 Teneur de l’action en justice
@@ -3472,7 +3460,6 @@ obligatoire pour l’exportation de produits pharmaceutiques la notification au 
 sur les aspects des droits de propriété intellectuelle qui touchent au commerce
 (Conseil des ADPIC) dans laquelle le pays bénéficiaire:
 
-184
 185
 186
 187
@@ -3480,10 +3467,11 @@ sur les aspects des droits de propriété intellectuelle qui touchent au commerc
 189
 190
 191
+192
 
 Anciennement Tit. 6.
 Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon l’art. 19 de l’O du 25 juin 2008 sur la protection des variétés,
 en vigueur depuis le 1er sept. 2008 (RO 2008 3595).
@@ -3493,7 +3481,7 @@ Nouvelle teneur selon l’art. 19 de l’O du 25 juin 2008 sur la protection des
 en vigueur depuis le 1er sept. 2008 (RO 2008 3595).
 RS 232.161
 Anciennement tit. 5. Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur
-depuis le 1er juillet 2008 (RO 2008 2585).
+depuis le 1er juil. 2008 (RO 2008 2585).
 
 49
 
@@ -3628,7 +3616,7 @@ mentionnées à l’al. 1 sur son site Internet.
 
 puisse s’acquitter de son obligation d’informer et de notifier.
 
-Titre 6192
+Titre 6193
 
 Intervention de l’Administration des douanes
 
@@ -3657,9 +3645,9 @@ Rétention des marchandises
 
 perception d’un émolument ou il les entrepose chez un tiers aux frais du requérant.
 
-192
+193
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 51
@@ -3730,8 +3718,8 @@ Emoluments
 
 Les émoluments perçus pour l’intervention de l’Administration des douanes sont
 fixés dans l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration
-fédérale des douanes193.
-Art. 113194
+fédérale des douanes194.
+Art. 113195
 
 Titre 7
 
@@ -3760,30 +3748,30 @@ européen, à l’exclusion de demandes divisionnaires.
 nues.
 3 Les taxes perçues en vertu de la convention du 5 octobre 1973 sur le brevet euro-
 
-péen195 doivent être payées directement à l’Office européen des brevets.
-Art. 116196
+péen196 doivent être payées directement à l’Office européen des brevets.
+Art. 116197
 Art. 117
 
 Registre et dossier
 
-1 Dans le registre suisse des brevets européens (art. 117 de la loi) sont inscrites:197
+1 Dans le registre suisse des brevets européens (art. 117 de la loi) sont inscrites:198
 
 a.
 
 les indications mentionnées dans le registre européen des brevets lors de la
 délivrance;
 
-193
 194
 195
+196
 
 RS 631.035
 Abrogé par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164).
 [RO 1977 1711, 1979 621 art. 1, 1995 4187, 1996 793, 1997 1647 art. 1, 2007 3673
 art. 1 3674 art. 1]. Voir actuellement la conv. sur le brevet européen revisée à Munich le
 29 nov. 2000 (RS 0.232.142.2)
-196 Abrogé par le ch. I de l’O du 14 mars 2008, avec effet au 1er mai 2008 (RO 2008 1659).
-197 Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le
+197 Abrogé par le ch. I de l’O du 14 mars 2008, avec effet au 1er mai 2008 (RO 2008 1659).
+198 Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le
 1er mai 2008 (RO 2008 1659).
 
 53
@@ -3792,7 +3780,7 @@ art. 1 3674 art. 1]. Voir actuellement la conv. sur le brevet européen revisée
 
 Propriété industrielle
 
-b.198 les indications mentionnées dans le registre européen des brevets au sujet de
+b.199 les indications mentionnées dans le registre européen des brevets au sujet de
 la procédure d’opposition, de limitation ou de révocation;
 c.
 
@@ -3802,19 +3790,19 @@ en sus, les indications prévues pour les brevets suisses.
 
 européen des brevets; si cette langue est l’anglais, l’inscription se fait en allemand,
 le titulaire du brevet pouvant toutefois demander à tout moment que l’inscription soit
-faite en français.199
+faite en français.200
 3 La langue adoptée selon l’al. 2 devient la langue dans laquelle se déroulera la pro-
 
 cédure (art. 4).
 4 L’Institut tient un dossier de chaque brevet européen.
 
-Art. 117a200
+Art. 117a201
 
 Signe du brevet
 
 Pour les brevets européens produisant effet en Suisse, le signe du brevet (art. 11 de
 la loi) se compose de l’indication «EP/CH» suivie du numéro du brevet.
-Art. 118201
+Art. 118202
 
 Transformation
 
@@ -3830,16 +3818,16 @@ b.
 
 produire la traduction (art. 123 de la loi);
 
-c. 202indiquer un domicile de notification en Suisse (art. 13 de la loi).
+c.203 indiquer un domicile de notification en Suisse (art. 13 de la loi).
 2 Les annuités déjà échues sont payables dans les six mois qui suivent l’invitation de
 
 l’Institut; une surtaxe est perçue lorsque le paiement intervient durant les trois derniers mois.
 
-198
 199
 200
 201
 202
+203
 
 54
 
@@ -3849,14 +3837,14 @@ Nouvelle teneur selon le le ch. I de l’O du 14 mars 2008, en vigueur depuis le
 1er mai 2008 (RO 2008 1659).
 Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1995
 (RO 1995 3660).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 Brevets d’invention. O
 
-Art. 118a203
+Art. 118a204
 
 232.141
 
@@ -3876,7 +3864,7 @@ Champ d’application de l’ordonnance
 Art. 119
 1 Le présent titre s’applique aux demandes internationales de brevet pour lesquelles
 
-l’Institut agit en tant qu’Institut récepteur, Institut désigné ou Institut élu.204
+l’Institut agit en tant qu’Institut récepteur, Institut désigné ou Institut élu.205
 2 Les autres dispositions de la présente ordonnance sont également applicables, à
 
 moins que l’art. 131 de la loi ou le présent titre n’en disposent autrement.
@@ -3885,7 +3873,7 @@ Chapitre 2
 
 L’Institut en tant qu’Institut récepteur
 
-Art. 120205
+Art. 120206
 
 Dépôt de la demande internationale
 
@@ -3900,18 +3888,18 @@ Taxe de transmission et taxe de recherche
 
 1 La taxe de transmission (art. 133, al. 2, de la loi) doit être payée à l’Institut dans le
 
-mois qui suit la réception de la demande internationale.206
+mois qui suit la réception de la demande internationale.207
 2 L’al. 1 s’applique par analogie à la taxe de recherche, dont le montant est fixé
 
 d’après l’accord conclu avec l’administration chargée de la recherche internationale,
 compétente pour la Suisse. L’Institut publie dans l’organe de publication le montant
-de la taxe de recherche fixé par l’autorité internationale.207
+de la taxe de recherche fixé par l’autorité internationale.208
 
-203
 204
 205
 206
 207
+208
 
 Introduit par le ch. I de l’O du 25 oct. 1995 (RO 1995 5164). Nouvelle teneur selon le
 ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999 (RO 1999 1443).
@@ -3919,15 +3907,15 @@ Nouvelle teneur selon le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er
 (RO 1995 3660).
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
-Nouvelle teneur selon le ch. I de l’O du 2 déc. 1991, en vigueur depuis le 1er juillet 1992
+Nouvelle teneur selon le ch. I de l’O du 2 déc. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1991 2565).
 Nouvelle teneur de la phrase selon le ch. 2 de l’annexe à l’O du 8 mars 2002 sur les
-designs, en vigueur depuis le 1er juillet 2002 (RO 2002 1122).
+designs, en vigueur depuis le 1er juil. 2002 (RO 2002 1122).
 
 55
 
 232.141
-Art. 122208
+Art. 122209
 
 Propriété industrielle
 
@@ -3936,18 +3924,18 @@ Autres taxes
 1 Le paiement des autres taxes se fonde sur le règlement d’exécution du 19 juin 1970
 
 du Traité de coopération en matière de brevets (règlement d’exécution du Traité de
-coopération)209.
+coopération)210.
 2 Les montants des taxes figurent au barème des taxes du règlement d’exécution du
 
 Traité de coopération.
-Art. 122a210
-Art. 122b211
+Art. 122a211
+Art. 122b212
 
 Restauration du droit de priorité
 
 1 Contre paiement d’une taxe, l’Institut restaure le délai de priorité conformément à
 
-la règle 26bis.3 du règlement d’exécution du traité de coopération212, si le demandeur
+la règle 26bis.3 du règlement d’exécution du traité de coopération213, si le demandeur
 n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
 2 La décision de l’Institut est définitive.
 
@@ -3955,7 +3943,7 @@ Chapitre 3
 
 L’Institut en tant qu’Institut désigné
 
-Art. 123213
+Art. 123214
 
 Protection provisoire
 
@@ -3980,24 +3968,24 @@ demande internationale publiée doit indiquer le numéro de cette demande.
 
 l’exhaustivité.
 
-208
 209
 210
 211
 212
 213
+214
 
 56
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 RS 0.232.141.11
 Introduit par le ch. I de l’O du 2 déc. 1991 (RO 1991 2565). Abrogé par le ch. I de l’O du
-21 mai 2008, avec effet au 1er juillet 2008 (RO 2008 2585).
+21 mai 2008, avec effet au 1er juil. 2008 (RO 2008 2585).
 Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4483).
 RS 0.232.141.11
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 Brevets d’invention. O
@@ -4009,7 +3997,7 @@ Brevets d’invention. O
 tation possible.
 5 Si la traduction est rectifiée, les al. 1 à 4 s’appliquent par analogie.
 
-Art. 124214
+Art. 124215
 
 Conditions pour l’ouverture de la phase nationale
 
@@ -4040,7 +4028,7 @@ nationale est réputée retirée pour la Suisse.
 
 un domicile de notification en Suisse (art. 13 de la loi) dans le délai prévu à l’al. 1.
 S’il n’a pas indiqué de domicile de notification dans ce délai, l’Institut lui impartit
-un délai de deux mois pour le faire. 215 Il rejette la demande en cas d’inobservation
+un délai de deux mois pour le faire.216 Il rejette la demande en cas d’inobservation
 de ce délai.
 4 Si le document de priorité n’est pas présenté à l’Institut récepteur ou au Bureau
 international dans les seize mois suivant la date de priorité, le droit de priorité
@@ -4048,34 +4036,34 @@ s’éteint.
 5 L’art. 52, al. 1, s’applique par analogie lorsque le document de priorité n’est pas
 
 rédigé dans une langue officielle suisse ou en anglais.
-Art. 125216
+Art. 125217
 
 Restauration du droit de priorité
 
 Contre paiement d’une taxe, l’Institut restaure le délai de priorité conformément à la
-règle 49ter.2 du règlement d’exécution du traité de coopération217, si le demandeur
+règle 49ter.2 du règlement d’exécution du traité de coopération218, si le demandeur
 n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
 
-214
+215
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-215 Nouvelle teneur des 1re et 2e phrases selon le ch. I de l’O du 11 mai 2011, en vigueur
-depuis le 1er juillet 2011 (RO 2011 2247).
-216 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
+216 Nouvelle teneur des 1re et 2e phrases selon le ch. I de l’O du 11 mai 2011, en vigueur
+depuis le 1er juil. 2011 (RO 2011 2247).
+217 Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4483).
-217 RS 0.232.141.11
+218 RS 0.232.141.11
 
 57
 
 232.141
 
-Chapitre 4218
+Chapitre 4219
 Art. 125a
 
 Propriété industrielle
 
-L’Institut en tant qu’office élu219
+L’Institut en tant qu’office élu220
 Traduction des annexes du rapport d’examen préliminaire
 international
 
@@ -4083,7 +4071,7 @@ international
 
 de la loi, les annexes du rapport d’examen préliminaire international doivent être
 traduites dans la même langue officielle suisse que celle de la demande de brevet
-internationale dans les 30 mois suivant la date de dépôt ou de priorité.220
+internationale dans les 30 mois suivant la date de dépôt ou de priorité.221
 2 Si le délai fixé à l’al. 1 n’est pas observé, l’Institut impartit au demandeur un délai
 
 supplémentaire de deux mois. Si ce délai supplémentaire n’est pas observé, l’Institut
@@ -4100,12 +4088,12 @@ l’art. 89, le rapport d’examen préliminaire international.
 2 Dès que la demande internationale est entrée en phase nationale, le dossier peut
 
 être consulté librement.
-Art. 125c221
+Art. 125c222
 
 Restauration du droit de priorité
 
 Contre paiement d’une taxe, l’Institut restaure le délai de priorité conformément à la
-règle 49ter.2 du règlement d’exécution du traité de coopération222, si le demandeur
+règle 49ter.2 du règlement d’exécution du traité de coopération223, si le demandeur
 n’a pas été en mesure d’observer le délai bien qu’il ait fait preuve de toute la vigilance nécessitée par les circonstances.
 
 Titre 9
@@ -4116,17 +4104,17 @@ Art. 126
 
 Conditions
 
-1 Une recherche de type international au sens de l’art. 15, al. 5, PCT223 peut être
+1 Une recherche de type international au sens de l’art. 15, al. 5, PCT224 peut être
 
-requise pour une première demande de brevet suisse.224
+requise pour une première demande de brevet suisse.225
 
-218
 219
 220
 221
 222
 223
 224
+225
 
 58
 
@@ -4134,7 +4122,7 @@ Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er sept. 1
 (RO 1995 3660).
 Nouvelle teneur du titre selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le
 1er mai 1999 (RO 1999 1443).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4483).
@@ -4151,8 +4139,8 @@ Brevets d’invention. O
 
 dépôt. La taxe pour une recherche de type international doit être payée en même
 temps. Le montant de la taxe est fixé par l’administration chargée de la recherche
-internationale compétente pour la Suisse, à moins que l’IPI-RT225 n’en dispose
-autrement.226
+internationale compétente pour la Suisse, à moins que l’IPI-RT226 n’en dispose
+autrement.227
 3 Si la langue dans laquelle est rédigée la demande de brevet n’est pas une langue de
 
 travail de l’administration chargée de la recherche internationale, compétente pour la
@@ -4164,11 +4152,11 @@ de forme valables pour les demandes internationales.
 5 La recherche de type international est effectuée sur la base des pièces techniques,
 
 modifiées le cas échéant au terme de l’examen lors du dépôt et de l’examen quant à
-la forme (art. 46 à 50).227
+la forme (art. 46 à 50).228
 6 La recherche de type international est effectuée sur requête sur la base des pièces
 
-techniques produites en anglais, si les pièces techniques remplissent les autres exigences énoncées aux art. 46 à 50.228
-Art. 127229
+techniques produites en anglais, si les pièces techniques remplissent les autres exigences énoncées aux art. 46 à 50.229
+Art. 127230
 
 Procédure
 
@@ -4180,17 +4168,17 @@ ments requis à l’administration chargée de la recherche internationale.
 ments qui y sont mentionnés; une copie est versée au dossier de la demande de
 brevet.
 
-225
 226
+227
 
 RS 232.148
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
-227 Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le
-ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2585).
 228 Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le
-ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2585).
-229 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+229 Introduit par le ch. I de l’O du 17 mai 1995 (RO 1995 3660). Nouvelle teneur selon le
+ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008 (RO 2008 2585).
+230 Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 59
@@ -4199,13 +4187,13 @@ ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 25
 
 Propriété industrielle
 
-Titre 10230
+Titre 10231
 Certificats complémentaires de protection pour les médicaments
-et les produits phytosanitaires231
+et les produits phytosanitaires232
 Chapitre 1 Champ d’application
 Art. 127a
 1 Le présent titre s’applique aux certificats complémentaires de protection pour les
-médicaments et les produits phytosanitaires.232
+médicaments et les produits phytosanitaires.233
 2 Les autres dispositions de la présente ordonnance sont applicables à moins que le
 
 titre septième de la loi ou le présent titre n’en disposent autrement.
@@ -4224,27 +4212,27 @@ a.
 
 une requête en délivrance du certificat;
 
-b.233 une copie de la première autorisation officielle de mise sur le marché en
+b.234 une copie de la première autorisation officielle de mise sur le marché en
 Suisse;
-c.234 une copie de l’information concernant le médicament ou du mode d’emploi
+c.235 une copie de l’information concernant le médicament ou du mode d’emploi
 du produit phytosanitaire tels qu’ils ont été autorisés par l’autorité compétente.
-2 La taxe de dépôt doit être payée dans le délai fixé par l’Institut.235
+2 La taxe de dépôt doit être payée dans le délai fixé par l’Institut.236
 
 Art. 127c
 
 Contenu de la requête
 
 La requête en délivrance du certificat doit contenir les indications suivantes:
-a. 236le nom ou la raison sociale du demandeur ainsi que son adresse et, le cas
+a.237 le nom ou la raison sociale du demandeur ainsi que son adresse et, le cas
 échéant, son domicile de notification en Suisse;
 
-230
 231
 232
 233
 234
 235
 236
+237
 
 60
 
@@ -4254,20 +4242,21 @@ Nouvelle teneur du titre selon le ch. I de l’O du 31 mars 1999, en vigueur dep
 1er mai 1999 (RO 1999 1443).
 Nouvelle teneur selon le ch. I de l’O du 31 mars 1999, en vigueur depuis le 1er mai 1999
 (RO 1999 1443).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995, en vigueur depuis le 1er janv. 1996
 (RO 1995 5164).
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
 
 Brevets d’invention. O
 
 232.141
 
-b. 237 lorsque le demandeur a constitué un mandataire, son nom, son adresse, ainsi que, le cas échéant, son domicile de notification en Suisse;
+b.238 lorsque le demandeur a constitué un mandataire, son nom, son adresse, ainsi
+que, le cas échéant, son domicile de notification en Suisse;
 c.
 
 le numéro du brevet sur lequel se fonde la demande (brevet de base);
@@ -4286,10 +4275,7 @@ f.
 une identification du produit désigné par l’autorisation de mise sur le marché
 ainsi que son numéro d’enregistrement;
 
-g.
-
-…238
-
+g.239 …
 Art. 127d
 
 Publication d’une mention de la demande
@@ -4345,11 +4331,11 @@ requis et si elle remplit les conditions fixées aux art. 127b et 127c.
 demandeur un délai de deux mois pour la compléter.
 3 Si ce délai n’est pas observé, l’Institut déclare la demande irrecevable.
 
-237
+238
 
-Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er juil. 2011
 (RO 2011 2247).
-238 Abrogée par le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
+239 Abrogée par le ch. I de l’O du 3 déc. 2004 (RO 2004 5025).
 
 61
 
@@ -4363,7 +4349,7 @@ Examen des conditions de délivrance du certificat
 1 L’Institut
 
 examine si les conditions requises pour la délivrance du certificat
-(art. 140b et 140c, al. 2 et 3, de la loi) sont remplies.239
+(art. 140b et 140c, al. 2 et 3, de la loi) sont remplies.240
 
 2 Si ces conditions ne sont pas remplies, l’Institut rejette la demande.
 
@@ -4423,7 +4409,7 @@ Art. 127h
 et sa suspension sont publiés.
 2 Les indications suivantes sont publiées:
 
-239
+240
 
 62
 
@@ -4563,7 +4549,7 @@ Chapitre 7
 
 Taxes
 
-Art. 127l240
+Art. 127l241
 
 Annuités
 
@@ -4608,11 +4594,11 @@ est suspendue.
 6 Le remboursement n’est effectué que sur demande; celle-ci doit être présentée dans
 
 les deux mois à compter de:
-240
+241
 
 64
 
-Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juillet 2008
+Nouvelle teneur selon le ch. I de l’O du 21 mai 2008, en vigueur depuis le 1er juil. 2008
 (RO 2008 2585).
 
 Brevets d’invention. O
@@ -4638,12 +4624,12 @@ Chapitre 1
 
 232.141
 
-Dispositions finales241
+Dispositions finales242
 Abrogation du droit en vigueur
 
 Art. 128
-L’ordonnance (1) du 14 décembre 1959242 et l’ordonnance (2) du 8 septembre
-1959243 relatives à la loi fédérale sur les brevets d’invention sont abrogées.
+L’ordonnance (1) du 14 décembre 1959243 et l’ordonnance (2) du 8 septembre
+1959244 relatives à la loi fédérale sur les brevets d’invention sont abrogées.
 
 Chapitre 2
 
@@ -4672,12 +4658,12 @@ Demandes de brevet additionnel
 Les demandes de brevet additionnel pendantes le 1er janvier 1978, subordonnées à
 des demandes de brevet également pendantes sont, à compter de cette date, considérées comme des demandes indépendantes.
 
-241
+242
 
 Anciennement Titre final. Nouvelle teneur selon le ch. I de l’O du 17 mai 1995,
 en vigueur depuis le 1er sept. 1995 (RO 1995 3660).
-242 [RO 1959 2041 2161, 1972 2503]
-243 [RO 1959 758 1032 2161, 1972 2505]
+243 [RO 1959 2041 2161, 1972 2503]
+244 [RO 1959 758 1032 2161, 1972 2505]
 
 65
 
@@ -4725,17 +4711,17 @@ septième, huitième et neuvième.
 2 Le titre septième entre en vigueur le 1er juin 1978.
 3 Les titres huitième et neuvième entrent en vigueur en même temps que le titre
 
-sixième de la loi244 (demandes internationales de brevet).
+sixième de la loi245 (demandes internationales de brevet).
 
-Dispositions finales de la modification du 12 août 1986245
+Dispositions finales de la modification du 12 août 1986246
 1 Les demandes de brevet pendantes le jour de l’entrée en vigueur du nouveau droit
 sont régies par ce dernier.
 2 Toutefois, les requêtes déposées avant le jour de l’entrée en vigueur, ne pourront
 
 faire l’objet de notifications de la part de l’Institut lorsqu’elles satisfont aux prescriptions de l’ancien droit; l’Institut peut cependant demander les renseignements au
 sens des art. 64, al. 1, et 65, al. 1.
-244
 245
+246
 
 66
 
@@ -4757,7 +4743,7 @@ trée en vigueur ne sont pas modifiés.
 la procédure se poursuit selon l’ancien droit jusqu’à la publication de la demande de
 brevet ou la délivrance du brevet.
 
-Dispositions transitoires de la modification du 21 mai 2008246
+Dispositions transitoires de la modification du 21 mai 2008247
 1 Les demandes de brevet déposées le jour de l’entrée en vigueur de la modification
 
 du 21 mai 2008 de la présente ordonnance sont régies par le nouveau droit.
@@ -4783,7 +4769,7 @@ d’une opposition (art. 73 à 88).
 
 est réputé jour de dépôt celui où la première partie a été déposée.
 
-246
+247
 
 RO 2008 2585
 
