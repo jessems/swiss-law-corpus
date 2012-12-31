@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordonnance du Conseil des EPF du 18 septembre 2003 concernant les professeurs des écoles polytechniques fédérales (Ordonnance concernant les professeurs des EPF)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des écoles polytechniques fédérales
 172.220.113.40
 
 (Ordonnance sur le corps professoral des EPF)
-du 18 septembre 2003 (Etat le 1er janvier 2012)
+du 18 septembre 2003 (Etat le 1er janvier 2013)
 Approuvée par le Conseil fédéral le 26 novembre 2003
 
 Le Conseil des EPF,
@@ -69,7 +69,7 @@ RS 414.110
 RS 220
 5
 Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée
-par le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 
 1
 
@@ -133,8 +133,8 @@ de l’art. 5.
 
 2
 
-Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par le Conseil
-fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
+Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par le CF le
+23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 
 Corps professoral des EPF
 
@@ -253,7 +253,7 @@ seurs assistants, au moment de leur nomination, un engagement à durée indéter
 4
 
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le
-CF le 14 mai 2008 et en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
+CF le 14 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
 
 Corps professoral des EPF
 
@@ -307,7 +307,7 @@ concernée, et une fois épuisées toutes les possibilités raisonnables de main
 un emploi, la personne concernée a droit à une indemnité. Le montant de celle-ci ne
 peut dépasser une année de salaire brut. L’indemnité doit être restituée au prorata si
 la personne est engagée dans un délai de deux ans à compter de son licenciement par
-un employeur selon l’art. 3 LPers. 8
+un employeur selon l’art. 3 LPers.8
 4 Pour les professeurs âgés de 58 ans au moins et employés depuis 10 ans dans le
 
 domaine des EPF au moment où un licenciement selon l’al. 3 prend effet,
@@ -319,7 +319,7 @@ domaine des EPF du 9 novembre 2007 pour les professeurs du domaine des EPF
 9
 
 Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée
-par le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 Ce règlement n’est pas publié au RO (voir FF 2008 5458).
 
 5
@@ -330,7 +330,7 @@ Personnel fédéral
 
 titre qu’une rente d’invalidité. Les EPF versent à la Caisse fédérale de pensions la
 partie de la rente non financée au moment de la résiliation des rapports de travail. La
-rente transitoire n’est pas financée par l’employeur. 10
+rente transitoire n’est pas financée par l’employeur.10
 Art. 14
 
 Retraite
@@ -381,11 +381,11 @@ déroger à cette règle si cela est dans l’intérêt de l’EPF.
 6
 
 Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée
-par le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 RS 831.10
 Ce règlement n’est pas publié au RO (voir FF 2008 5458).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le
-CF le 14 mai 2008 et en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
+CF le 14 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
 
 Corps professoral des EPF
 
@@ -402,19 +402,19 @@ Salaire
 1 Le salaire initial convenu à l’entrée en fonctions est compris entre le salaire mini-
 
 mum et le salaire maximum de la catégorie dont relève le professeur concerné.
-2 Les salaires minimums et maximums sont (état 2012):
+2 Les salaires minimums et maximums sont (état 2013):
 
 a.
 
-de 206 991 francs et 272 355 francs pour les professeurs ordinaires;
+de 208 233 francs et 273 989 francs pour les professeurs ordinaires;
 
 b.
 
-de 177 043 francs et 242 407 francs pour les professeurs associés;
+de 178 105 francs et 243 861 francs pour les professeurs associés;
 
 c.
 
-de 147 060 francs et 212 424 francs pour les professeurs assistants. 15
+de 147 942 francs et 213 699 francs pour les professeurs assistants.15
 
 3 Le salaire initial convenu tient dûment compte de l’expérience professionnelle de
 
@@ -461,13 +461,13 @@ L’art. 28 de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EP
 18
 
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
-le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
-Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 1er déc. 2011, approuvée
-par le CF le 15 fév. 2012 et en vigueur depuis le 1er janv. 2012 (RO 2012 917).
+le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
+Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 6 déc. 2012, approuvée par
+le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 931).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
-le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
+le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
-le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
+le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 RS 172.220.113
 
 7
@@ -535,7 +535,7 @@ sion soit entrée en force.
 8
 
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
-le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
+le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 RS 172.220.113.43
 
 Corps professoral des EPF
@@ -672,7 +672,7 @@ du mois au cours duquel l’enfant atteint l’âge de 25 ans.
 
 RS 832.20
 Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée
-par le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée
 par le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 
@@ -695,16 +695,16 @@ Allocations complétant l’allocation familiale
 est inférieure aux montants annuels suivants:
 a.
 
-4383 francs pour le premier enfant donnant droit aux allocations;
+4409 francs pour le premier enfant donnant droit aux allocations;
 
 b.
 
-2830 francs pour tout enfant supplémentaire donnant droit aux allocations;
+2847 francs pour tout enfant supplémentaire donnant droit aux allocations;
 
 c.
 
-3199 francs pour tout enfant supplémentaire donnant droit aux allocations
-qui a atteint l’âge de 16 ans et qui suit une formation ou présente une incapacité de gain. 26
+3218 francs pour tout enfant supplémentaire donnant droit aux allocations
+qui a atteint l’âge de 16 ans et qui suit une formation ou présente une incapacité de gain.26
 
 2 Le montant des allocations complétant l’allocation familiale correspond à la diffé-
 
@@ -745,12 +745,12 @@ d’exercer une activité lucrative pour cause de maladie grave.
 
 RS 830.1
 Introduit par le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
-18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 1er déc. 2011, approuvée
-par le CF le 15 fév. 2012 et en vigueur depuis le 1er janv. 2012 (RO 2012 917).
+18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 6 déc. 2012, approuvée par
+le CF le 15 mars 2013, en vigueur depuis le 1er janv. 2013 (RO 2013 931).
 RS 836.2
 Introduit par le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
-18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 
 11
 
@@ -801,7 +801,7 @@ tion de l’employeur au financement de la rente transitoire selon l’annexe 5 
 6 Les EPF peuvent contracter une assurance vie et invalidité pour les professeurs
 
 concernés par l’art. 60b de l’ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité38. Elles règlent les modalités d’une
-éventuelle participation des professeurs au coût de l’assurance. 39
+éventuelle participation des professeurs au coût de l’assurance.39
 
 29
 30
@@ -819,20 +819,20 @@ concernés par l’art. 60b de l’ordonnance du 18 avril 1984 sur la prévoyanc
 
 RS 172.222.1
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le
-CF le 14 mai 2008 et en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
+CF le 14 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
 RS 831.411
 RS 831.42
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le
-CF le 14 mai 2008 et en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
+CF le 14 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
 Ce règlement n’est pas publié au RO (voir FF 2008 5458).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le
-CF le 14 mai 2008 et en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
+CF le 14 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
 RS 172.220.113
 Introduit par le ch. I de l’O du Conseil des EPF du 2 oct. 2007, approuvée par le CF le
-14 mai 2008 et en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
+14 mai 2008, en vigueur depuis le 1er juillet 2008 (RO 2008 2291).
 RS 831.441.1
 Introduit par le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
-18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 
 Corps professoral des EPF
 
@@ -863,7 +863,7 @@ Recours internes
 décisions des organes des EPF.
 2 Les décisions du Conseil des EPF et de la Commission de recours interne des EPF
 
-peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. 42
+peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral.42
 3 La procédure de recours se fonde sur la loi fédérale du 20 décembre 1968 sur la
 
 procédure administrative43.
@@ -896,10 +896,10 @@ L’art. 38 est réservé.
 RS 172.220.113
 RS 220
 Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée
-par le CF le 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
+par le CF le 18 fév. 2009, en vigueur depuis le 1er janv. 2009 (RO 2009 809).
 RS 172.021
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
-le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
+le CF le 23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 RS 172.220.113
 
 13
@@ -966,8 +966,8 @@ du salaire maximum déterminant de la catégorie du professeur concerné.
 14
 
 RO 2004 725
-Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par le Conseil
-fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
+Introduit par le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par le CF le
+23 sept. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 
 Corps professoral des EPF
 
