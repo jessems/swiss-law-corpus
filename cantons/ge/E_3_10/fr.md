@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/174911/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/174912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31369"
 format: "pdf"
 ---
@@ -117,8 +117,8 @@ l’article 5.(2)
 Titre II Procédure
 Art. 13 Dispositions applicables
 1 La procédure est soumise au code de procédure civile suisse.
-2 Les dispositions de la loi sur l’organisation judiciaire et les articles 8 à 26 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010,
-sont applicables dans la mesure où il n'y est pas dérogé par la présente loi.
+2 Les dispositions de la loi sur l'organisation judiciaire et les articles 13 à 30 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012,
+sont applicables dans la mesure où il n'y est pas dérogé par la présente loi.(3)
 Art. 14 Demandes de récusation
 1 Au début de toute audience, les parties sont informées de l'identité du conciliateur, respectivement de la composition du tribunal et de l’identité du greffier.
 2 Les demandes de récusation visant un conciliateur sont tranchées par le président du groupe. Le président du tribunal est compétent pour connaître des recours.
@@ -169,8 +169,8 @@ Art. 23 Procédures
 Chapitre III Frais
 Art. 24 Frais
 1 La procédure de conciliation est gratuite.
-2 L’article 15 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, règle les frais dans la procédure au fond.
 
+2 L'article 19 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, règle les frais dans la procédure au fond. (3)
 3 Les parties sont dispensées de faire enregistrer les pièces produites devant le tribunal des prud’hommes.
 Art. 25 Délivrance de copies et d'attestations
 Nonobstant la gratuité de la procédure, la délivrance de toute attestation et copie demandée par les parties peut être soumise à la perception d’un émolument dont le montant est fixé
@@ -213,8 +213,13 @@ Entrée en vigueur
 01.01.2011
 27.09.2011
 
+11.10.2012
+
+01.01.2013
+
 Modifications :
 1. n.t. : 7, 11/1, 11/3, 21/2
 2. n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4, 12/5, 27/4;
 n.t. : 5, 16;
 a. : 21/2 (d. : 21/3 >> 21/2)
+3. n.t. : 13/2, 24/2
