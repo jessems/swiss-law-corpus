@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 06.01"
 title: "Règlement d'application de la loi sur le réseau de soins et le maintien à domicile"
 lang: "fr"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/179677/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/179678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31846"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 1 Partenaires
 1 Le réseau de soins repose sur l'engagement des partenaires publics et privés du dispositif sanitaire cantonal.
 2 Désignés par le département chargé de la santé (ci-après : département), il s'agit notamment :
 a) des médecins traitants;
-b) de la Fondation des services d'aide et de soins à domicile (FSASD);
+b) de l’Institution de maintien, d'aide et de soins à domicile (IMAD) (2);
 c) de la Coopérative de soins infirmiers (CSI) et des autres organisations d'aide et de soins à domicile;
 d) des Hôpitaux universitaires de Genève (HUG);
 e) des cliniques de Joli-Mont et de Montana;
@@ -109,15 +109,15 @@ Section 1 Organisation
 Art. 9 Programme d'accès aux soins
 1 L'évaluation des besoins et du degré de dépendance des personnes en âge AVS, leur orientation ainsi que leur suivi au sein du réseau de soins se fait par le biais du programme
 d'accès aux soins.
-2 Le programme d'accès aux soins est géré par la Fondation des services d’aide et de soins à domicile; il est clairement distinct des autres activités de l'institution et au service de tous
+2 Le programme d'accès aux soins est géré par l’Institution de maintien, d’aide et de soins à domicile (2); il est clairement distinct des autres activités de l'institution et au service de tous
 les partenaires du réseau.
 3 Le programme d'accès aux soins est mis en œuvre par le biais d'équipes composées d'infirmiers et d'assistants sociaux de liaison formés à l'évaluation des besoins et à l'orientation
 des bénéficiaires.
-4 L'équipe d'infirmiers et d'assistants sociaux de liaison chargée de l'évaluation est répartie dans les centres de maintien à domicile (CMD) de la Fondation des services d’aide et de
-soins à domicile, les Hôpitaux universitaires de Genève et les cliniques de Joli-Mont et de Montana. Elle se déplace à la demande des professionnels des autres institutions d'aide et de
+4 L'équipe d'infirmiers et d'assistants sociaux de liaison chargée de l'évaluation est répartie dans les centres de maintien à domicile (CMD) de l’Institution de maintien, d’aide et de soins
+à domicile(2), les Hôpitaux universitaires de Genève et les cliniques de Joli-Mont et de Montana. Elle se déplace à la demande des professionnels des autres institutions d'aide et de
 soins à domicile, des structures intermédiaires, des cliniques privées et des EMS.
-5 Les rôles et responsabilités des partenaires du réseau relativement au programme d'accès aux soins sont précisés dans le cadre de conventions de collaboration conclues avec la
-Fondation des services d’aide et de soins à domicile.
+5 Les rôles et responsabilités des partenaires du réseau relativement au programme d'accès aux soins sont précisés dans le cadre de conventions de collaboration conclues avec
+l’Institution de maintien, d’aide et de soins à domicile(2).
 Art. 10 Communication
 1 Les partenaires du réseau de soins sont tenus de fournir aux professionnels du programme d'accès aux soins toutes les informations nécessaires au fonctionnement du programme,
 en particulier celles relatives aux places disponibles auprès des différentes institutions.
@@ -135,9 +135,9 @@ Art. 12 Mesure de l'autonomie fonctionnelle
 programme d'accès aux soins, en concertation avec le médecin traitant ou le médecin hospitalier répondant, et les équipes soignantes concernées, à l'aide d'un outil informatique
 commun.
 2 Les professionnels du programme d'accès aux soins transmettent systématiquement le rapport d'évaluation de la mesure de l'autonomie fonctionnelle au médecin traitant du patient.
-Art. 13 Démarches administratives
-Si des démarches administratives s'avèrent nécessaires, concernant notamment une demande de prestations complémentaires ou une demande de mise sous curatelle ou tutelle, elles
-sont entreprises, lorsqu'elles n'ont pas encore été initiées, par les assistants sociaux du programme d'accès aux soins en même temps que l'évaluation.
+Art. 13(1) Démarches administratives
+Si des démarches administratives s'avèrent nécessaires, concernant notamment une demande de prestations complémentaires ou une demande de mesure de protection de l'adulte,
+elles sont entreprises, lorsqu'elles n'ont pas encore été initiées, par les assistants sociaux du programme d'accès aux soins en même temps que l'évaluation.
 Art. 14 Profils d'autonomie fonctionnelle
 1 Les besoins en prestations des bénéficiaires sont catégorisés en profils d'autonomie fonctionnelle.
 2 Ces profils servent de référence lors de l'orientation des bénéficiaires auprès des institutions du réseau de soins, eu égard aux missions de celles-ci, à leurs prestations et à leurs
@@ -178,11 +178,11 @@ Art. 18 Reconnaissance d'utilité publique des partenaires
 Art. 19 Planification des locaux et subventions aux communes
 1 Conformément à l'article 4 de la loi, il est procédé chaque année à une planification des locaux mis à disposition de l'aide à domicile par les communes.
 2 Celles-ci peuvent obtenir une subvention pour :
-a) la construction, l'acquisition, la location, la rénovation et la transformation des locaux destinés à l'aide et aux soins à domicile fournis par la Fondation des services d’aide et de
-soins à domicile;
+a) la construction, l'acquisition, la location, la rénovation et la transformation des locaux destinés à l'aide et aux soins à domicile fournis par l’Institution de maintien, d’aide et de
+soins à domicile(2);
 b) la location de locaux pour les foyers de jour existants et la location de surfaces pour de nouveaux foyers de jour et/ou une antenne d'un centre de maintien à domicile dans les
-immeubles avec encadrement pour personnes âgées (IEPA).
 
+immeubles avec encadrement pour personnes âgées (IEPA).
 3 Les institutions qui occupent les locaux financent le mobilier et l'intendance courante des locaux.
 4 Les communes assument quant à elles les frais de consommation d'électricité et d'eau, de chauffage et les frais de nettoyage de ces locaux.
 Art. 20 Actions des communes
@@ -269,8 +269,8 @@ d) l'hospitalisation d'un proche aidant;
 e) une mesure de répit pour les proches aidants ou pour la personne elle-même;
 f) les travaux d'aménagement d'un appartement ou d'un immeuble avec encadrement pour les personnes nécessitant des prestations d'aide et de soins à domicile.
 2 Les admissions peuvent se faire soit depuis le domicile du bénéficiaire, soit depuis le service des urgences des Hôpitaux universitaires de Genève ou, exceptionnellement, depuis un
-autre service des Hôpitaux universitaires de Genève. Elles sont planifiées en coordination avec le programme d'accès aux soins.
 
+autre service des Hôpitaux universitaires de Genève. Elles sont planifiées en coordination avec le programme d'accès aux soins.
 3 La durée de séjour est au minimum de 5 jours et au maximum de 45 jours par année. Des dérogations peuvent être accordées d'entente entre l'unité d’accueil temporaire de répit, le
 bénéficiaire, le programme d'accès aux soins et le médecin traitant.
 4 Les bénéficiaires sont admis sur la base d'un contrat d'accueil signé entre le bénéficiaire ou son représentant légal et la direction de l'établissement, lequel définit notamment les
@@ -289,7 +289,7 @@ a) prestations communes à tous les immeubles :
 b) prestations à la demande des locataires :
 1° aide pour la gestion administrative courante et accompagnement dans le cadre de démarches administratives,
 2° accompagnement en cas de problèmes de santé auprès des professionnels de la santé,
-3° demande de mise sous curatelle de gestion ou de tutelle,
+3° demande de mesure de protection de l'adulte, (1)
 4° surveillance lors d'une absence non annoncée du locataire supérieure à 24 heures;
 c) prestations sur prescription médicale du médecin traitant ou sur indications des professionnels d'un centre de maintien à domicile.
 Art. 32 Critères d'admission
@@ -362,10 +362,20 @@ K 1 06.01
 
 R d'application de la loi sur le réseau de soins et le maintien à domicile
 
-Modification : néant
-
 Date d'adoption
-16.12.2009
 
 Entrée en vigueur
+
+16.12.2009
+
 01.02.2010
+
+12.12.2012
+01.01.2013
+
+01.01.2013
+01.01.2013
+
+Modifications :
+1. n.t. : 13, 31/2b 3°
+2. n.t. : rectification selon 7C/1, B 2 05 (1/2b, 9/2, 9/4, 9/5, 19/2a)
