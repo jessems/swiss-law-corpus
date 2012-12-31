@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.36"
 title: "Verordnung über die provisorischen Tarife der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/31546/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/31547/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6496"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 14. Februar 2012
 
 über die provisorischen Tarife der Spitäler und
 Geburtshäuser
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz
 Krankenversicherung (KVG);
@@ -66,9 +65,9 @@ Staatsrat nicht möglich sein, alle Tarife vor Ende des ersten Semesters 2012
 zu genehmigen oder festzulegen. Darüber hinaus ist es aufgrund der neuen
 1
 
-822.0.36
-
 Spitäler und Geburtshäuser, provisorische Tarife – V
+
+822.0.36
 
 Spitalfinanzierung nicht möglich, die Tarife 2011 zu verlängern, bis die
 neuen Tarife genehmigt oder festgelegt worden sind, wenn die
@@ -114,160 +113,10 @@ Auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
-Die provisorischen Tarife für akutsomatische Spitalaufenthalte (Base Rate)
-werden wie folgt festgesetzt:
-tarifsuisse
-
-Helsana,
-Sanitas, KPT
-
-Andere
-Versicherer
-
-2
-
-822.0.36
-
-Spitäler und Geburtshäuser, provisorische Tarife – V
-
-Fr.
-
-Fr.
-
-Fr.
-
-freiburger spital (HFR)
-
-10 150.–
-
-10 150.–
-
-10 150.–
-
-Interkantonales Spital
-der Broye (HIB Payerne)
-
-9 756.–
-
-9 756.–
-
-9 756.–
-
-Dalerspital
-
-8 850.–
-
-8 850.–
-
-8 850.–
-
-Clinique Générale –
-Sainte-Anne SA
-
-9 200.–
-
-9 200.–
-
-9 200.–
-
-Geburtshaus
-Le Petit Prince
-
-9 830.–
-
-9 830.–
-
-9 830.–
-
+…
 Art. 2
-Die provisorischen Tarife für nicht akute somatische Spitalaufenthalte
-(Rehabilitation, Palliativpflege) sind Tagespauschalen und werden wie
-folgt festgesetzt:
-tarifsuisse
-
-Helsana,
-Sanitas, KPT
-
-Andere
-Versicherer
-
-Fr.
-
-Fr.
-
-Fr.
-
-freiburger spital HFR
-–
-
-Allgemeine
-Rehabilitation
-
-705.–
-
-705.–
-
-705.–
-
-–
-
-Kardiovaskuläre
-Rehabilitation
-
-636.–
-
-636.–
-
-636.–
-
-–
-
-Geriatrische
-Rehabilitation
-
-699.–
-
-699.–
-
-699.–
-
-–
-
-Intensive
-Neurorehabilitation
-
-763.–
-
-763.–
-
-763.–
-
-–
-
-Palliativpflege
-
-778.–
-
-778.–
-
-778.–
-
-638.–
-
-657.–
-
-638.–
-
-HIB Estavayer-le-Lac
-–
-
-Nicht akute Leistungen
-
-Aufenthaltsdauer (in Tagen) = Austrittsdatum – Eintrittsdatum –
-Urlaubstage (Anwendung der Regeln und Definitionen zur Fallabrechnung
-unter SwissDRG).
-
-3
+…
+2
 
 822.0.36
 
@@ -318,4 +167,4 @@ Art. 5
 Diese Verordnung wird rückwirkend auf den 1. Januar 2012 in Kraft
 gesetzt.
 
-4
+3
