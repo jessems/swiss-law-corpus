@@ -4,131 +4,75 @@ sr: "946.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/477"
 title: "Ordonnance du 11 septembre 2002 sur la surveillance de l'importation de certains biens industriels"
 lang: "fr"
-version: "2002-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/477/20020912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-477-20020912-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/477/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-477-20130101-fr-xml-2.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur la surveillance de l’importation
-de certains biens industriels
-
 946.201.1
 
-du 11 septembre 2002 (Etat le 15 octobre 2002)
+Ordonnance<br>sur la surveillance de l’importation de certains biens industriels
+
+du 11 septembre 2002 (Etat le 1<sup>er</sup> janvier 2013)
 
 Le Conseil fédéral suisse,
-vu l’art. 1 de la loi du 25 juin 1982 sur les mesures économiques extérieures1,
+
+vu l’art. 1 de la loi du 25 juin 1982 sur les mesures économiques extérieures[^1],
+
 arrête:
 
-Art. 1
+###### Art. 1 But et champ d’application
 
-But et champ d’application
+L’importation de certains biens industriels figurant aux chap. 72 et 73 du tarif des douanes suisses[^2] est soumise au régime du permis en vue de la surveillance de l’évolution des flux commerciaux.
 
-L’importation de certains biens industriels figurant aux chap. 72 et 73 du tarif des
-douanes suisses2 est soumise au régime du permis en vue de la surveillance de
-l’évolution des flux commerciaux.
-Art. 2
+###### Art. 2 Régime du permis
 
-Régime du permis
+<sup>1</sup> Le bureau de douane ne peut dédouaner des marchandises soumises au régime du permis que si elles sont accompagnées d’un permis d’importation et si les tolérances fixées à l’art. 5 sont respectées.
 
-1 Le bureau de douane ne peut dédouaner des marchandises soumises au régime du
+<sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^3] désigne les marchandises dont l’importation est soumise au régime du permis.
 
-permis que si elles sont accompagnées d’un permis d’importation et si les tolérances
-fixées à l’art. 5 sont respectées.
-2 Le Département fédéral de l’économie (département) désigne les marchandises
+<sup>3</sup> Il peut soustraire au régime du permis les petits envois.
 
-dont l’importation est soumise au régime du permis.
-3 Il peut soustraire au régime du permis les petits envois.
+###### Art. 3 Procédure à suivre
 
-Art. 3
+<sup>1</sup> Les permis d’importation sont délivrés sur demande aux personnes et aux entreprises qui ont respectivement leur domicile ou leur siège sur le territoire douanier suisse.
 
-Procédure à suivre
+<sup>2</sup> Les permis sont délivrés par le Secrétariat d’Etat à l’économie (SECO).
 
-1 Les permis d’importation sont délivrés sur demande aux personnes et aux entre-
+<sup>3</sup> Le SECO délivre les permis pour les quantités demandées au plus tard dans les sept jours ouvrables suivant le dépôt de la demande d’importation dûment remplie. Il le fait gratuitement.
 
-prises qui ont respectivement leur domicile ou leur siège sur le territoire douanier
-suisse.
-2 Les permis sont délivrés par le Secrétariat d’Etat à l’économie (seco).
-3 Le seco délivre les permis pour les quantités demandées au plus tard dans les sept
+<sup>4</sup> Le permis est valable quatre mois.
 
-jours ouvrables suivant le dépôt de la demande d’importation dûment remplie. Il le
-fait gratuitement.
-4 Le permis est valable quatre mois.
+###### Art. 4 Demandes d’importation
 
-RO 2002 3191
-1
-RS 946.201
-2
-RS 632.10 annexe
+<sup>1</sup>
 
-1
+Les demandes d’importation doivent contenir les indications suivantes:
 
-946.201.1
+- a. nom et adresse complète du destinataire ou de son représentant légal;
+- b. nom et adresse complète de l’exportateur;
+- c. pays d’origine;
+- d. pays de provenance;
+- e. nombre ou quantité;
+- f. désignation exacte de la marchandise et numéro du tarif des douanes suisses;
+- g. poids net;
+- h. valeur franco frontière non dédouanée;
+- i. date et signature du destinataire ou de son représentant légal.
 
-Art. 4
+<sup>2</sup> Le DEFR peut exiger que des justificatifs tels que des factures ou des confirmations de commande soient joints à la demande d’importation.
 
-Commerce extérieur
+###### Art. 5 Tolérances
 
-Demandes d’importation
+Si le prix unitaire auquel la transaction est effectuée diffère de moins de 5 % par rapport au prix indiqué sur la demande ou si la quantité totale de marchandise importée dépasse de moins de 5 % la quantité indiquée, rien ne s’oppose à ce que l’on procède au dédouanement.
 
-1 Les demandes d’importation doivent contenir les indications suivantes:
-
-a.
-
-nom et adresse complète du destinataire ou de son représentant légal;
-
-b.
-
-nom et adresse complète de l’exportateur;
-
-c.
-
-pays d’origine;
-
-d.
-
-pays de provenance;
-
-e.
-
-nombre ou quantité;
-
-f.
-
-désignation exacte de la marchandise et numéro du tarif des douanes suisses;
-
-g.
-
-poids net;
-
-h.
-
-valeur franco frontière non dédouanée;
-
-i.
-
-date et signature du destinataire ou de son représentant légal.
-
-2 Le département peut exiger que des justificatifs tels que des factures ou des con-
-
-firmations de commande soient joints à la demande d’importation.
-Art. 5
-
-Tolérances
-
-Si le prix unitaire auquel la transaction est effectuée diffère de moins de 5 % par
-rapport au prix indiqué sur la demande ou si la quantité totale de marchandise importée dépasse de moins de 5 % la quantité indiquée, rien ne s’oppose à ce que l’on
-procède au dédouanement.
-Art. 6
-
-Exécution
+###### Art. 6 Exécution
 
 L’Administration fédérale des douanes est chargée de l’exécution à la frontière.
-Art. 7
 
-Entrée en vigueur
+###### Art. 7 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 12 septembre 2002.
 
-2
+[^1]: RS 946.201
+[^2]: RS 632.10 annexe
+[^3]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
