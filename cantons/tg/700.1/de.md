@@ -1,479 +1,704 @@
 ---
 jurisdiction: "TG"
 number: "700.1"
-title: "Verordnung des Regierungsrates zum Planungs- und Baugesetz"
+title: "Verordnung des Regierungsrates zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2008-06-01"
-source: "https://www.lexfind.ch/tolv/92057/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/92059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "pdf"
 ---
 
 700.1
 
-Verordnung des Regierungsrates zum Planungsund Baugesetz
-vom 26. März 1996 1)
+Verordnung des Regierungsrates zum Planungs- und
+Baugesetz und zur Interkantonalen Vereinbarung über die
+Harmonisierung der Baubegriffe
+vom 18. September 2012 (Stand 1. Januar 2013)
 
-I. Planung
+1. Allgemeine Bestimmungen
 § 1
-1
-Das Departement für Bau und Umwelt ist zuständiges Departement im
-Sinne des Gesetzes 2).
-2
-Das Amt für Raumplanung ist Fachstelle im Sinne von Artikel 31 des
-Bundesgesetzes über die Raumplanung 3).
+Zuständiges Departement, Fachstelle
+1 Das Departement für Bau- und Umwelt ist zuständiges Departement im Sinne des
+Gesetzes.
+2 Das Amt für Raumplanung ist Fachstelle im Sinne von Artikel 31 des Bundesge setzes über die Raumplanung1).
 § 2
-4)1 Vor der Beschlussfassung sind Richtpläne während mindestens
-20 Tagen zur öffentlichen Einsichtnahme bereitzuhalten. Die Einsichtmöglichkeit ist im kantonalen Amtsblatt, bei Richtplänen der Gemeinden
-zudem in ortsüblicher Weise bekannt zu machen.
-2
-Die Bekanntmachung enthält:
-1. die Art des Plans und das vom Plan betroffene Gebiet;
-2. den Ort, den Beginn und das Ende der Einsichtsmöglichkeit;
-3. den Hinweis auf das Recht für jedermann, sich zu den Entwürfen zu
-äussern.
+Mitwirkung
+1 Schriftliche Anträge im Rahmen der Mitwirkung sind schriftlich zu beantworten.
+
+2. Planung
+2.1. Richtpläne
 § 3
-1
-Die Auszahlung von Entschädigungen für Eigentumsbeschränkungen ist
-im Grundbuch anzumerken.
-2
-Die Anmeldung erfolgt durch das entschädigungspflichtige Gemeinwesen.
+Bekanntmachung der Richtpläne
+1 Vor der Beschlussfassung sind Richtpläne während mindestens 20 Tagen zur öffentlichen Einsichtnahme bereitzustellen. Die Möglichkeit zur Einsichtnahme ist
+beim kantonalen Richtplan und den regionalen Richtplänen im kantonalen Amtsblatt
+zu publizieren. Die regionalen und kommunalen Richtpläne sind in ortsüblicher
+Weise bekannt zu machen.
+2 Die Bekanntmachung enthält:
+1.
+die Art des Plans und das vom Plan betroffene Gebiet;
+2.
+den Ort, den Beginn und das Ende der Einsichtsmöglichkeit;
+3.
+den Hinweis auf das Recht für jedermann, sich innert der Bekanntmachungs frist schriftlich zu den Entwürfen äussern zu können.
+1)
 
-Zuständiges
-Departement,
-Fachstelle
+SR 700
 
-Bekanntmachung
-der Richtpläne
-
-Grundbuchanmerkung
-
-1) § 15 vom Bund genehmigt am 6. Juni 1996.
-2) 700
-3) SR 700
-4) Fassung gemäss RRV vom 19. März 2002.
-
-2/2008
+* Änderungstabelle am Schluss des Erlasses
 
 1
 
 700.1
 
-Datenformate
+RRV Planungs- und Baugesetz und IVHB (PBV)
 
-RRV zum Planungs- und Baugesetz
-
-§ 3bis 1)
-1
-Das Vermessungsamt verfügt die Datenstrukturen, die Dateninhalte und
-die Datendefinitionen für den elektronischen Austausch von Plänen und
-Unterlagen zwischen den Gemeinden und dem Kanton.
-2
-Die Verfügung ist im kantonalen Amtsblatt zu publizieren.
-
-II. Begriffe und Messweisen
-Grenzabstand
-
-Vorbauten
-
-Abstände,
-Ausnahmen
-
-Gebäudelänge
+Schriftliche Eingaben im Rahmen der Bekanntmachung sind schriftlich zu beantworten.
+3
 
 § 4
-Der Grenzabstand legt die zulässige kürzeste Entfernung zwischen Fassade und Nachbargrenzen fest. Er wird rechtwinklig zu den Fassaden und
-radial über die Gebäudeecken gemessen. Der Abstand ist auf der ganzen
-Fassadenlänge einzuhalten und gilt für alle Bauteile mit Ausnahme von
-Vorbauten. Bei Anlagen gilt diese Regel sinngemäss.
+Verhältnis Richt- zu Nutzungsplänen
+1 Eine geringfügige Abweichung der Nutzungspläne von den kommunalen Richtplänen gemäss § 16 Absatz 2 des Gesetzes liegt vor, wenn nur einzelne kleinere Grundstücksflächen betroffen sind und die Festsetzungen gemäss der Richtplanung nicht
+beeinträchtigt werden.
+
+2.2. Zonenpläne
+2.2.1. Bauzonen
 § 5
-Vorbauten sind vorspringende Gebäudeteile von gesamthaft untergeordnetem Ausmass.
+Wohnzonen
+1 Wohnzonen umfassen Gebiete, die für das Wohnen bestimmt sind. Sie bezwecken
+die Erhaltung und Schaffung ruhiger Wohnverhältnisse.
+2 Nicht störende Gewerbe- oder Dienstleistungsbetriebe sind zulässig, soweit sie mit
+dem Wohncharakter vereinbar sind.
 § 6
-1
-Bestehende Bauten und Anlagen dürfen aussen nachisoliert werden, auch
-wenn dadurch der vorgeschriebene Abstand unterschritten wird.
-2
-Den vorgeschriebenen Abstand dürfen Vorbauten auf höchstens 1/3 der
-Fassadenlänge um 1,5 m und Dachgesimse auf der ganzen Länge um
-1,0 m unterschreiten.
+Dorfzonen, Weilerzonen
+1 Dorfzonen und Weilerzonen umfassen Gebiete, die der gemischten baulichen Nutzung dienen und bezwecken die Erhaltung, Erneuerung und Pflege der vorhandenen
+Bausubstanz und der Freiräume.
+2 Neu-, An- und Umbauten sind sorgfältig in das Ortsbild einzuordnen.
+3 Zulässig sind Wohnbauten, mässig störende Gewerbe- und Dienstleistungsbetriebe,
+Mischbauten und landwirtschaftliche Betriebe.
+4 In Weilerzonen können die gemäss Absatz 3 zulässigen Nutzungen eingeschränkt
+werden.
 § 7
-Die Gebäudelänge wird an der längeren Seite des flächenkleinsten Rechtecks gemessen, welches das als Einheit auftretende Gebäude umfasst.
+Wohn- und Arbeitszonen
+1 Wohn- und Arbeitszonen umfassen Gebiete, die der gemischten baulichen Nutzung
+dienen.
+2 Die Gemeinden können Höchst- oder Mindestanteile der zulässigen Nutzungen
+festlegen.
+3 Zulässig sind Wohnungen, mässig störende Gewerbe- und Dienstleistungsbetriebe
+sowie Mischbauten.
+
 2
-Untergeordnete Gebäudeteile sind bei der Ermittlung der Gebäudelänge
-nicht zu berücksichtigen.
 
-1) Fassung gemäss RRV vom 19. März 2002.
+RRV Planungs- und Baugesetz und IVHB (PBV)
 
-2
-
-2/2008
-
-RRV zum Planungs- und Baugesetz
+700.1
 
 § 8
-1
-Wird die Gebäudehöhe in Metern festgelegt, ist die maximale Höhendifferenz zwischen der Schnittlinie der Dachfläche mit der Fassadenfläche
-und in der Regel dem gewachsenen Terrain massgebend. Nicht berücksichtigt werden dabei Giebelflächen und gesamthaft untergeordnete
-Gebäudeteile.
-2
-Wird die Höhe von Gebäuden nach der Zahl der Geschosse festgelegt,
-gelten neben den Vollgeschossen als Geschosse:
-1. Dachgeschosse mit Kniestöcken über 0,5 m Höhe, wobei zwischen
-der Schnittlinie aufgehende Aussenwand/Untersicht der Tragkonstruktion und oberkant fertig Boden des Dachgeschosses gemessen
-wird;
-2. Kellergeschosse, die auf der Talseite im Mittel mehr als 1,10 m über
-das gewachsene oder im Sinne von § 69 des Gesetzes 1) gestaltete
-Terrain herausragen;
-3. Attikageschosse, die mit Ausnahme von gesamthaft untergeordneten
-Gebäudeteilen längsseitig um weniger als das Mass ihrer Höhe von
-den Fassaden des darunterliegenden Geschosses zurückversetzt sind.
-3
-Die Höhe der einzelnen Vollgeschosse darf im Durchschnitt höchstens
-3 m betragen. Als Geschosshöhe gilt die Höhe von oberkant fertig Boden
-bis oberkant fertig Boden.
-4
-Bei vertikal oder horizontal gestaffelten Bauten wird die Höhe jeder
-Einheit für sich gemessen.
+Arbeitszonen
+1 Arbeitszonen umfassen Gebiete, in denen Industrie-, Gewerbe-, Dienstleistungsund Verwaltungsbetriebe sowie Bauten und Anlagen zulässig sind, die in den übrigen Zonen untersagt sind.
+2 Innerhalb der Arbeitszonen können Bereiche nach Betriebsarten ausgeschieden
+werden.
+3 Wohnnutzungen sind nur für betrieblich standortgebundenes Personal gestattet.
 § 9
-Die Ausnützungsziffer ist die Verhältniszahl zwischen der anrechenbaren
-Bruttogeschossfläche und der anrechenbaren Landfläche.
+Zonen für öffentliche Bauten und Anlagen
+1 Zonen für öffentliche Bauten und Anlagen erfassen Gebiete, die für die Erstellung
+von öffentlichen oder öffentlichen Interessen dienenden Bauten und Anlagen bestimmt sind.
+2 Untergeordnete private Nutzungen sind zulässig.
 § 10
-Als anrechenbare Bruttogeschossfläche gilt die Summe aller ober- und
-unterirdischen Geschossflächen einschliesslich der Mauer- und Wandquerschnitte.
-2
-Erlaubt die geplante Gebäudehöhe den nachträglichen Einbau weiterer
-Geschosse, sind die entsprechenden Geschossflächen anzurechnen, wobei
-von einer durchschnittlichen Geschosshöhe von 3,0 m auszugehen ist.
-1
+Freihaltezonen
+1 Freihaltezonen umfassen Gebiete, die aus Gründen der Kommunalplanung oder des
+Natur- und Heimatschutzes sowie zum Schutz von Aussichtspunkten nicht überbaut
+werden dürfen.
+2 Sie bezwecken insbesondere:
+1.
+die Gliederung der Bauzonen;
+2.
+die Schaffung von Grünflächen samt Anlagen zur Erholung.
+3 Bauten und Anlagen sind zulässig, wenn sie dem Zonenzweck dienen oder standortgebunden sind.
 
-700.1
-
-Gebäudehöhe
-
-Ausnützungsziffer
-
-Anrechenbare
-Bruttogeschossfläche
-
-1) 700
-
-2/2008
-
-3
-
-700.1
-
-RRV zum Planungs- und Baugesetz
-
-3
-Nicht zur anrechenbaren Bruttogeschossfläche werden gerechnet:
-1. alle nicht dem Wohnen oder dem Gewerbe dienenden und hierfür
-nicht verwendbaren Flächen wie Flächen in Dachgeschossen mit
-lichter Höhe unter 1,5 m sowie zu Wohnungen gehörende Keller-,
-Estrich-, Trocken- und Waschräume;
-2. Heiz-, Kohlen-, Tank- und Energiespeicherräume;
-3. Maschinenräume für Lift-, Ventilations- und Klimaanlagen;
-4. nicht gewerblichen Zwecken dienende Einstellräume für Motorfahrzeuge, Velos, Kinderwagen usw.;
-5. Korridore, Treppen und Lifte, die überwiegend nicht anrechenbare
-Räume erschliessen;
-6. offene Erdgeschosshallen und überdeckte offene Dachterrassen;
-7. offene ein- und vorspringende Balkone;
-8. unterirdische Lagerflächen in Kellergeschossen für den eigenen
-Bedarf, welche zu Betrieben im selben Gebäude gehören;
-9. Flächen in Dachgeschossen von vor dem Inkrafttreten einer
-Nutzungsordnung mit Ausnützungsbeschränkung errichteten oder
-bewilligten Gebäuden, sofern dies das Baureglement zulässt.
-
-Anrechenbare
-Landfläche
-
-Baumassenziffer
-
-4
-
+2.2.2. Landwirtschaftszonen
 § 11
-1
-Als anrechenbare Landfläche gilt die Fläche der vom Baugesuch erfassten, baulich noch nicht ausgenützten Grundstücke oder Grundstücksteile
-der Bauzonen.
-2
-Zur anrechenbaren Landfläche können hinzugenommen werden:
-1. noch nicht ausgenützte Flächen von in enger örtlicher Beziehung
-liegenden Grundstücken, sofern der Transfer im Grundbuch angemerkt wird und keine öffentlichen Interessen entgegenstehen;
-2. für die Änderung öffentlicher Verkehrsflächen abzutretende Flächen,
-sofern sich dadurch die Ausnützung auf dem Baugrundstück um
-weniger als 10 % erhöht;
-3. die Hälfte der Grundfläche von Tiefgaragen für den eigenen Bedarf.
-3
-Nicht zur anrechenbaren Landfläche werden Wald, öffentliche Gewässer
-und bestehende oder im Gestaltungsplan vorgesehene oder im Strassenprojekt enthaltene öffentliche Verkehrsflächen gerechnet.
+Landwirtschaftszonen
+1 Landwirtschaftszonen umfassen Land, das der landwirtschaftlichen Nutzung vorbehalten ist und sich für die landwirtschaftliche Bewirtschaftung oder den produzierenden Gartenbau eignet.
 § 12
-1
-Die Baumassenziffer ist die Verhältniszahl zwischen dem oberirdischen
-Bauvolumen und der anrechenbaren Landfläche.
+Landwirtschaftszonen für besondere Nutzungen
+1 Landwirtschaftszonen für besondere Nutzungen umfassen Land, das der überwiegend oder ausschliesslich bodenunabhängigen Produktion landwirtschaftlicher Erzeugnisse in den Bereichen des Pflanzenbaus oder der Tierhaltung dient.
 
-2/2008
-
-RRV zum Planungs- und Baugesetz
+3
 
 700.1
 
-Das oberirdische Bauvolumen umfasst das über dem gewachsenen oder
-im Sinne von § 69 des Gesetzes 1) gestalteten Terrain liegende, von der
-Gebäudehülle umschlossene Volumen, mit Ausnahme von einzelnen
-untergeordneten Gebäudeteilen.
+RRV Planungs- und Baugesetz und IVHB (PBV)
+
+Bauten und Anlagen sind zulässig, wenn sie Artikel 16a Absatz 3 des Bundesgesetzes über die Raumplanung1) entsprechen.
 2
 
-§ 12a 2)
-1
-Die nach den §§ 9 bis 11 ermittelte Ausnützungsziffer und die nach § 12
-ermittelte Baumassenziffer reduzieren sich um 5 % für Gebäude, die
-1. den Minergie-Baustandard erfüllen oder
-2. deren opake Teile der Aussenhülle einen U-Wert von 0.15 W/m2K
-oder weniger und deren Fenster einen U-Wert von 1.0 W/m2K oder
-weniger einhalten.
-2
-Die Reduktion beträgt 10 % für Gebäude, die
-1. den Minergie-P-Baustandard erfüllen oder
-2. deren opake Teile der Aussenhülle einen U-Wert von 0.12 W/m2K
-oder weniger und deren Fenster einen U-Wert von 0.8 W/m2K oder
-weniger einhalten.
+2.2.3. Schutzzonen
 § 13
-1
-Bei geschlossener Bauweise besteht die Pflicht, seitlich zusammenzubauen.
-2
-Bei halboffener Bauweise können benachbarte Bauten seitlich zu einer
-Reihe zusammengebaut werden.
-3
-Bei offener Bauweise stehen die Bauten allseits frei.
-4
-Bei verdichteter Bauweise sind Bauten in offener oder halboffener Bauweise zu konzentrierten Baugruppen mit angemessener baulicher Dichte,
-sparsamer Erschliessung und einer hohen funktionellen und räumlichen
-Qualität der Aussenräume zusammengefügt.
+Landschaftsschutzzonen
+1 Landschaftsschutzzonen umfassen Gebiete, die der dauernden Erhaltung der wertvollen Landschaftsräume in ihrer natürlichen Schönheit, Vielfalt und Eigenart dienen.
+2 Landwirtschaftliche Bauten und Anlagen sind erlaubt, sofern der Zonenzweck
+nicht beeinträchtigt wird.
+3 Die landwirtschaftliche Bewirtschaftung ist nicht eingeschränkt
 § 14
-Wo das Anbaurecht gestattet ist oder die Pflicht zu geschlossener Bauweise besteht, ist jeder Eigentümer berechtigt, sofern das Nachbargrundstück gleichzeitig überbaut wird, eine Scheidemauer so zu erstellen, dass
-Mauermitte und Grenze zusammenfallen. Die Mauer ist als Brandmauer
-auszugestalten.
-1
+Naturschutzzonen
+1 Naturschutzzonen umfassen Gebiete, die dem integralen Schutz, der Pflege und
+dem Unterhalt seltener und gefährdeter Pflanzenarten und Tieren dienen.
+2 Bauten und Anlagen sind nur zulässig, wenn sie für Unterhalt und Pflege der Na turschutzzone nötig sind.
+3 Eingriffe wie Düngungen, Ablagerungen sowie Deponierungen oder Entwässerungen mit dem Zweck der Trockenlegung eines Gebietes sind nicht gestattet.
 
-Abzug für energie-effizientes
-Bauen
+2.2.4. Weitere Zonen
+§ 15
+Erhaltungszonen
+1 Erhaltungszonen im Sinne von Artikel 33 der Raumplanungsverordnung 2) dienen
+der Erhaltung und Pflege der Kleinsiedlungen unter Wahrung der bestehenden Bausubstanz und des Ortsbildes sowohl hinsichtlich des Charakters der ganzen Kleinsiedlung als auch der Erscheinung der einzelnen Gebäude.
+2 Zulässig sind Wohnbauten sowie mässig störende Betriebe
+§ 16
+Abbauzonen
+1 Abbauzonen umfassen Gebiete, die der Gewinnung von Bodenmaterialien aller Art
+dienen.
 
-Bauweise
+1)
+2)
 
-Zusammenbau
+4
 
-1) 700
-2) Fassung gemäss RRV vom 20. Mai 2008.
+SR 700
+SR 700.1
 
-2/2008
-
-5
+RRV Planungs- und Baugesetz und IVHB (PBV)
 
 700.1
 
-RRV zum Planungs- und Baugesetz
-
+Bauten und Anlagen sind zulässig, wenn sie zur Gewinnung oder Verarbeitung des
+vor Ort gewonnenen Materials notwendig sind. Sie werden nur befristet bewilligt
+und sind nach beendetem Abbau durch den Gesuchsteller oder den Eigentümer zu
+entfernen.
+3 Abbaugebiete sind in der Regel nach Vorgaben eines Gestaltungsplans etappiert
+abzubauen und fachgerecht zu rekultivieren.
+4 Hat die Abbauzone ihren Zweck erfüllt, ist das Abbaugebiet einer sachgerechten
+Zone zuzuweisen.
 2
-Der Miteigentümer einer gemeinsamen Mauer ist befugt, diese in ihrer
-ganzen Stärke zu unterfangen oder zu erhöhen, sofern dies für die Baute
-des Nachbarn ohne Gefahr oder Schaden möglich ist.
-3
-Über die Art der Benutzung der Scheidemauer und den Einkauf entscheidet im Streitfall die zuständige Gemeindebehörde.
-
-Waldabstand
-
-Gewässerabstand
-
-§ 15
-1
-Der Waldabstand und der Abstand gegenüber Ufergehölzen werden ab
-der nach § 2 Absatz 4 des Waldgesetzes 1) festgelegten Waldgrenze gemessen.
-2
-Über Zustimmungen zur Unterschreitung der Abstände nach § 63 des
-Gesetzes 2) entscheidet das Kantonsforstamt. Ist gleichzeitig eine Zustimmung nach § 64 erforderlich, entscheidet das Amt für Umweltschutz und
-Wasserwirtschaft im Einvernehmen mit dem Kantonsforstamt.
-§ 16
-1
-Der Abstand gegenüber Seen wird ab massgeblichem Hochwasserprofil
-gemessen.
-2
-Der Abstand gegenüber Flüssen, Bächen, Kanälen und Weihern wird ab
-Oberkante der Böschung gemessen beziehungsweise ab Hochwasserlinie,
-wenn diese über der Oberkante der Böschung liegt. Bei Flüssen mit
-Hinterdämmen wird ab wasserseitiger Oberkante des Hochwasserdammes
-gemessen.
-3
-Flüsse im Sinne des Planungs- und Baugesetzes 2) sind jene gemäss § 2
-des Gesetzes über den Wasserbau 3).
-4
-Bäche im Sinne des Planungs- und Baugesetzes 2) sind ober- oder unterirdische Fliessgewässer, die eine mittlere Sohlenbreite oder einen Durchmesser von mindestens 0,5 m aufweisen. Das Departement bezeichnet
-diese.
-5
-Der Abstand gegenüber nicht unter Absatz 4 fallenden ober- oder unterirdischen Fliessgewässern beträgt mindestens 5,0 m ab Oberkante der
-Böschung oder Eindolung.
-6
-Über Zustimmungen zur Unterschreitung der Abstände nach § 64 des
-Gesetzes 2) entscheidet das Amt für Umweltschutz und Wasserwirtschaft.
-
-1) 921.1
-2) 700
-3) 721.1
-
-6
-
-2/2008
-
-RRV zum Planungs- und Baugesetz
 
 § 17
-Nicht als bewilligungspflichtige Reklameanlagen im Sinne von § 86 Ziffer 9 des Gesetzes 1) gelten Reklameanlagen, die sich auf das Gewerbe
-beziehen, das auf dem Grundstück ausgeübt wird, sofern sie unbeleuchtet
-und nicht grösser als 1 m2 sind. Vorbehalten bleibt § 52 des Gesetzes über
-Strassen und Wege 2).
+Deponiezonen
+1 Deponiezonen umfassen Gebiete, die für die Ablagerung von Abfällen gemäss
+Technischer Verordnung über Abfälle1) bestimmt sind.
+2 Bauten und Anlagen sind zulässig, wenn sie für den Deponiebetrieb notwendig
+sind. Sie werden nur befristet bewilligt und sind nach beendeter Ablagerung durch
+den Gesuchsteller oder den Eigentümer zu entfernen.
+3 Deponien sind in der Regel nach Vorgaben eines Gestaltungsplans etappiert aufzufüllen und fachgerecht zu rekultivieren.
+4 Deponiezonen sind nach Abschluss der Endgestaltung einer sachgerechten Zone
+zuzuweisen.
+
+2.2.5. Überlagernde Zonen
+§ 18
+Zonen für archäologische Funde
+1 Die Zonen für archäologische Funde bezwecken, bekannte sowie vermutete Fundstellen vor ihrer Zerstörung oder Veränderung zu bewahren und der wissenschaftlichen Untersuchung zugänglich zu machen. Den Interessen der betroffenen Grundeigentümer ist dabei Rechnung zu tragen.
+2 Aushubarbeiten für Neu-, An- und Umbauten sowie Terrainveränderungen aller
+Art sind dem Amt für Archäologie frühzeitig anzuzeigen.
+§ 19
+Ortsbild- und Umgebungsschutzzonen
+1 Ortsbild- und Umgebungsschutzzonen bezwecken den Schutz und die Erhaltung
+der schutzwürdigen Ortsbilder sowie deren charakteristische Umgebung.
+
+1)
+
+SR 814.600
+
+5
 
 700.1
 
-Reklameanlagen
+RRV Planungs- und Baugesetz und IVHB (PBV)
 
-III. Baubewilligungs- und Kontrollverfahren
-§ 18
-1
-Das Baugesuch ist mit dem ausgefüllten kantonalen Formular unter Beilage der weiteren notwendigen Unterlagen in der Regel dreifach bei der
-Gemeinde einzureichen. Die Gemeinden können daneben ein kommunales Formular mit weiteren Angaben vorsehen.
-2
-Dem Baugesuch sind folgende Unterlagen beizulegen:
-01. Situationsplan (Katasterplan) mit den eingetragenen Massen der
-Bauten und Anlagen oder den beabsichtigten Änderungen sowie allen
-Grenzabständen, Zufahrten und Abstellplätzen;
-02. alle Geschossgrundrisse, vermasst, mit Angabe der Zweckbestimmung der Räume;
-03. Umgebungsgestaltung einschliesslich Parkplätze, Wege, Spielplätze
-usw. mit Höhenkoten des bestehenden und des gestalteten Terrains
-sowie Bepflanzung;
-04. Schnitt- und Fassadenpläne mit Angabe des gestalteten und gewachsenen Terrainverlaufs bis über die Grundstücksgrenzen, der Höhenlage des Erdgeschosses und der öffentlichen Strassen, der Geschosskoten und des Längenprofils von Garagezufahrten;
-05. Baubeschrieb, soweit die beabsichtigte Ausführung aus den Plänen
-nicht ersichtlich ist;
-06. detaillierter Nachweis der Ausnützungs- oder Baumassenziffer;
-07. Formular «Deklaration für Erdarbeiten»;
-08. Kanalisationseingabe;
-09. Schutzraumeingabe;
-10. Emissionserklärung nach Artikel 12 der Luftreinhalteverordnung 3);
-11. die Angaben nach Artikel 34 der Lärmschutzverordnung 4);
+§ 20
+Zonen mit Gestaltungsplanpflicht
+1 Zonen mit Gestaltungsplanpflicht erfassen Gebiete, die insbesondere der Einpassung von Bauten und Anlagen ins Orts- und Landschaftsbild sowie der differenzierten baulichen Verdichtung oder der Regelung von Schutzmassnahmen für Gebiete in
+den Gefahrenzonen dienen.
+2 Bauten und Anlagen dürfen unter Vorbehalt von Absatz 3 nur erstellt, umgebaut
+oder erneuert werden, wenn ein Gestaltungsplan vorliegt.
+3 Einzelne Baubewilligungen für Umbauten oder Erneuerungen dürfen erteilt werden, wenn sie den Gestaltungsplan nicht präjudizieren.
+§ 21
+Gefahrenzonen
+1 In der Gefahrenzone dürfen Baubewilligungen nur erteilt werden, wenn mit Massnahmen zum Objektschutz gemäss dem Leitfaden des Kantons Thurgau „Objektschutznachweis gravitative Naturgefahren Kanton Thurgau“ sichergestellt ist, dass
+Menschen, Tiere und erhebliche Sachwerte nicht gefährdet sind. Die Massnahmen
+richten sich nach der Gefahrenart und deren Intensität.
+2 Die Baubewilligungsbehörde stellt eine Ausfertigung der Baubewilligung der Gebäudeversicherung Thurgau zu und teilt dieser die Fertigstellung des Bauvorhabens
+mit.
 
-Baugesuch
-und Unterlagen
+3. Begriffe und Messweisen
+3.1. Ergänzende Vorschriften zur Interkantonalen Vereinbarung
+über die Harmonisierung der Baubegriffe (IVHB)
+§ 22
+Kleinbauten, Anbauten
+1 Klein- und Anbauten dürfen das Mass von 40 m² Gebäudefläche und die traufseitige Fassadenhöhe von 3.50 m nicht überschreiten.
+§ 23
+Unterniveaubauten
+1 Unterniveaubauten dürfen mit Ausnahme der Erschliessung das massgebende Terrain und bei Abgrabungen das tiefer gelegte Terrain, gemessen in der Fassadenflucht
+zwischen massgebendem Terrain und der darüber hinausragenden Decke der Unterniveaubaute (Mass f gemäss Figur 2.5 Anhang 2 IVHB), um nicht mehr als 1.00 m
+überschreiten.
 
-1) 700
-2) 725.1
-3) SR 814.318.142.1
-4) SR 814.41
+6
 
-2/2008
+RRV Planungs- und Baugesetz und IVHB (PBV)
+
+700.1
+
+§ 24
+Vorspringende und unbedeutend rückspringende Gebäudeteile
+1 Vorspringende Gebäudeteile dürfen auf der ganzen Breite des zugehörigen Fassadenabschnitts höchstens um 1.50 m über die Fassadenflucht hinausragen.
+2 Unbedeutend rückspringende Gebäudeteile dürfen höchstens eine Tiefe von 1.00 m
+und eine maximale Breite von 1.00 m aufweisen.
+§ 25
+Gebäudelänge, Gebäudebreite
+1 Bei der Ermittlung der Gebäudelänge und der Gebäudebreite sind Anbauten nicht
+zu berücksichtigen.
+§ 26
+Höhenmasse, Geschosshöhe, lichte Höhe
+1 Die Gemeinde legt die Höhe der Bauten in Metern oder nach der Zahl der Vollge schosse fest.
+2 Legt die Gemeinde die Höhe der Bauten nach der Geschosszahl fest, darf die Höhe
+der Vollgeschosse und des Attikageschosses im Durchschnitt 3.20 m nicht überschreiten.
+3 Die Geschosshöhe ist die Höhe von oberkant fertig Boden bis oberkant fertig Boden.
+4 Die lichte Höhe darf 2.40 m nicht unterschreiten.
+5 Bei Decken, die der Dachneigung folgen sowie bei Umbauten können Ausnahmen
+von Absatz 4 zugelassen werden, sofern die Vorschriften nach § 42 eingehalten sind.
+6 Bei Bauten, die den Minergie- oder den Minergie-P-Baustandard erfüllen, wird bei
+der Berechnung der Gesamt- oder Fassadenhöhe die Isolation bei der Dachkonstruktion bis zu einer Stärke von maximal 20 cm nicht mitgezählt.
+§ 27
+Untergeschosse
+1 Untergeschosse dürfen im Mittel aller Fassaden (Mass b gemäss Figur 6.2 Anhang
+2 IVHB) höchstens 0.80 m über die Fassadenlinie hinausragen.
+§ 28
+Dachgeschosse
+1 Dachgeschosse gemäss Anhang 1 und 2 IVHB dürfen die kleine Kniestockhöhe
+von 1.00 m und die grosse Kniestockhöhe von 4.00 m nicht überschreiten.
+2 Pultdächer dürfen die grosse Kniestockhöhe von 4.50 m nicht überschreiten.
+§ 29
+Attikageschosse
+1 Attikageschosse müssen bei einer der Längsfassaden um mindestens das Mass ihrer
+Höhe oder auf einer der Stirnseiten um mindestens 1/3 der Längsfassade von der
+Fassadenlinie zurückversetzt sein.
 
 7
 
 700.1
 
-RRV zum Planungs- und Baugesetz
+RRV Planungs- und Baugesetz und IVHB (PBV)
 
-12. energietechnischer Nachweis gemäss Verordnung zum Energiegesetz 1).
-3
-Bei einfachen Bauvorhaben kann die Gemeindebehörde die Anforderungen an die Unterlagen reduzieren.
-4
-In besonderen Fällen können zusätzliche Unterlagen verlangt werden,
-insbesondere ein Modell, Angaben über Farbgebung und Materialien oder
-zu gegebener Zeit Farb- und Materialmuster.
-5
-Bei Umbauten und bei Änderung bereits genehmigter Pläne sind die
-Änderungen farbig darzustellen (rot = neu, gelb = Abbruch, blau = zu
-ersetzende Bauteile).
+§ 30
+Gebäudeabstand
+1 Die Gemeinden legen im Baureglement das Mass des Gebäudeabstandes fest.
+2 Enthält das Baureglement keine besondere Vorschriften, ist der Gebäudeabstand
+gewahrt, sofern die Brandschutzrichtlinien der Vereinigung kantonaler Feuerversicherer (VKF) eingehalten sind.
+§ 31
+Abstände, Ausnahmen
+1 Bestehende Bauten und Anlagen dürfen nach aussen nachisoliert werden, auch
+wenn dadurch der vorgeschriebene Grenz- oder Gebäudeabstand unterschritten wird.
+2 Vorspringende Gebäudeteile dürfen den vorgeschriebenen Grenzabstand auf einer
+Länge von maximal 1/3 des zugehörigen Fassadenabschnitts um höchstens 1.50 m
+unterschreiten.
+3 Dachvorsprünge dürfen den vorgeschriebenen Grenzabstand auf der ganzen Fassadenlänge maximal 1.00 m unterschreiten.
+§ 32
+Geschossflächenziffer, lichte Höhe
+1 Bei der Berechnung der Geschossflächenziffer müssen Flächen, deren lichte Höhe
+unter 1.50 m liegt, nicht angerechnet werden.
+§ 33
+Baumassenziffer
+1 Bei der Berechnung der Baumassenziffer werden die Volumen offener Gebäudeteile, die weniger als zur Hälfte durch Abschlüsse im Sinne von Ziffer 8.3 Anhang 1
+IVHB umgrenzt sind, nicht angerechnet.
 
-Koordination
-
-Bauvorhaben
-ausserhalb
-der Bauzone
-
-§ 19
-1
-Bedarf die Realisierung einer Baute oder einer Anlage neben der
-Baubewilligung weiterer Bewilligungen oder Zustimmungen kantonaler
-Behörden, hat die Gemeindebehörde das Baugesuch vor dem Beginn der
-öffentlichen Auflage dem Amt für Raumplanung einzureichen.
-2
-Das Amt für Raumplanung koordiniert die kantonalen Stellungnahmen
-oder Entscheide und übermittelt diese der Gemeinde.
-3
-Die Gemeindebehörde entscheidet über das Baugesuch nach Vorliegen
-weiterer erforderlicher Stellungnahmen oder Entscheide.
-4
-Sie eröffnet dem Gesuchsteller den Entscheid über die Baubewilligung
-zusammen mit den weiteren erforderlichen Stellungnahmen oder Entscheiden.
-§ 20
-1
-Die Auflage von Gesuchen für Bauvorhaben ausserhalb der Bauzone,
-mit Ausnahme geringfügiger Um- oder Anbauten ohne Auswirkungen auf
-die Umgebung und die Nutzungsordnung, ist rechtzeitig im kantonalen
-Amtsblatt zu publizieren.
-2
-Allfällige Einsprachen gegen solche Vorhaben sind dem Amt für Raumplanung zur Kenntnis zu bringen.
-2)3 Das Amt für Raumplanung entscheidet bei allen Bauvorhaben ausserhalb der Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach Artikel 24 ff. des Bundesgesetzes über die Raumplanung 3) erteilt werden kann.
-
-1) 731.1
-2) Fassung gemäss RRV vom 19. März 2002.
-3) SR 700
+3.2. Übrige Begriffe und Messweisen
+§ 34
+Tiefgaragenzuschlag
+1 Für die Erstellung von Tiefgaragen wird auf die im Baureglement festgelegte Geschossflächenziffer ein Zuschlag von 30 % gewährt.
+2 Der Zuschlag für die Baumassenziffer beträgt 10 %.
+§ 35
+Zuschlag für energieeffizientes Bauen
+1 Für energieeffizientes Bauen werden auf die im Baureglement oder in Sondernutzungsplänen festgelegten Nutzungsziffern folgende Zuschläge gewährt:
+1.
+10 % bei der Geschossflächen- und 5 % bei der Baumassenziffer für Gebäude,
+die den Minergie-Baustandard erfüllen oder deren opake Teile der Aussenhülle einen U-Wert von 0.15 W/m²K oder weniger und deren Fenster einen UWert von 1.0 W/m²K oder weniger einhalten.
 
 8
 
-2/2008
+RRV Planungs- und Baugesetz und IVHB (PBV)
 
-RRV zum Planungs- und Baugesetz
-
-§ 21
-1
-Ohne abweichende Regelung in der Baubewilligung sind der Gemeindebehörde folgende Bauvorgänge rechtzeitig zur Kontrolle zu melden:
-1. die Erstellung des Schnurgerüstes;
-2. die Fertigstellung der Fundamente;
-3. die Vollendung des Rohbaues;
-4. die Fertigstellung der Anschlüsse an Werkleitungen und Kanalisationen vor dem Eindecken;
-5. die Ausführung von Arbeiten, für die besondere Kontrollpflichten
-bestehen;
-6. die Fertigstellung des Bauvorhabens.
-2
-Die Gemeindebehörde führt die Kontrollen beförderlich durch, teilt der
-Bauherrschaft Beanstandungen unverzüglich mit und bestätigt diese
-schriftlich. Die Behebung der gerügten Mängel ist zur Nachkontrolle zu
-melden.
+2.
 
 700.1
 
-Baukontrolle
+20 % bei der Geschossflächenziffer und 10 % bei der Baumassenziffer für Gebäude, die den Minergie-P-Baustandard erfüllen oder deren opake Teile der
+Aussenhülle einen U-Wert von 0.12 W/m²K oder weniger und deren Fenster
+einen U-Wert von 0.8 W/m²K oder weniger einhalten.
 
-IV. Übergangs- und Schlussbestimmungen
-§ 22
-1
-Soweit es für den Vollzug der bisherigen kommunalen Bau- und Nutzungsordnungen erforderlich ist und das Gesetz 1) oder diese Verordnung
-keine abweichenden Bestimmungen enthalten, bleiben die Anforderungen
-an Bauten gemäss den §§ 78, 80, 81 und 82 des Baugesetzes vom
-28. April 1977 und den §§ 4 bis 6 der Verordnung des Regierungsrates
-zum Baugesetz vom 26. Mai 1987 bis zur Anpassung des kommunalen
-Rechtes, längstens aber bis zum Ablauf der Frist nach § 113 des Gesetzes,
-anwendbar.
-2)2 ...
+§ 36
+Bauweisen
+1 Bei geschlossener Bauweise besteht die Pflicht, seitlich zusammenzubauen. Gegenüber hinterliegenden Bauten gelten mit Ausnahme abweichender Regelung in
+Sonderbauvorschriften die Grenz- und Gebäudeabstände nach Regelbauweise. Die
+Gemeinde kann die zulässige Bautiefe im Baureglement festlegen.
+2 Bei halboffener Bauweise können benachbarte Bauten seitlich zu einer Reihe
+zusammengebaut werden. Innerhalb der Reihe gelten sinngemäss die Vorschriften
+der geschlossenen Bauweise. In Bezug auf Abstandsvorschriften gilt eine Reihe als
+Einzelbaute.
+3 Bei offener Bauweise stehen die Bauten allseits frei.
+4 Bei verdichteter Bauweise sind Bauten in offener oder halboffener Bauweise zu
+konzentrierten Gebäudegruppen mit angemessener baulicher Dichte, sparsamer
+Erschliessung und einer hohen Siedlungsqualität zusammengefügt.
+§ 37
+Zusammenbau
+1 Bei halboffener und geschlossener Bauweise ist jeder Eigentümer berechtigt, eine
+Scheidmauer so zu erstellen, dass Mauermitte und Grenze zusammenfallen.
+2 Die Mauer ist als Brandmauer auszugestalten und hat den Anforderungen über den
+Schallschutz nach Artikel 32 der Lärmschutz-Verordnung1) zu genügen.
+3 Der Miteigentümer einer gemeinsamen Mauer ist berechtigt, diese in ihrer ganzen
+Stärke zu unterfangen oder zu erhöhen, sofern dies für die Baute des Nachbarn ohne
+Gefahr oder Schaden möglich ist
+4 Über die Art der Benutzung der Scheidmauer und den Einkauf entscheidet im
+Streitfall die zuständige Gemeindebehörde.
+§ 38
+Höhere Häuser, Hochhäuser
+1 Höhere Häuser sind Gebäude, welche die maximale Gesamt- oder Fassadenhöhe
+der nächsthöheren Zone überschreiten, nicht mehr als acht Vollgeschosse aufweisen
+und eine Gesamt- oder Fassadenhöhe höchstens 25 Meter aufweisen.
+2 Hochhäuser sind Gebäude mit mehr als acht Vollgeschossen oder deren Gesamtoder Fassadenhöhe 25 Meter überschreitet.
+3 Der Schattenwurf darf die Nachbarschaft nicht wesentlich beeinträchtigen.
+1)
 
-Anwendung
-bisherigen
-Rechtes
-
-§ 23 3)
-§ 24
-Das Planungs- und Baugesetz vom 16. August 1995 sowie diese Verordnung treten am 1. April 1996 in Kraft.
-
-Inkrafttreten
-
-1) 700
-2) Fassung gemäss RRV vom 19. März 2002.
-3) Aufhebung bisherigen Rechtes, ABl. 1996, Seite 682.
-
-2/2008
+SR 814.41
 
 9
+
+700.1
+
+RRV Planungs- und Baugesetz und IVHB (PBV)
+
+Keine wesentliche Beeinträchtigung liegt vor, wenn der auf die umliegenden
+Wohnbauten und zu Wohnzwecken bebaubaren Bereiche der benachbarten Parzellen
+fallende Dauerschatten an einem mittleren Wintertag nicht mehr als zwei Stunden
+und an einem mittleren Sommertag nicht mehr als drei Stunden beträgt oder wenn
+nachgewiesen wird, dass ein kubisches Vergleichsprojekt gemäss Regelbauweise
+keinen geringeren Dauerschatten nach sich zieht.
+4
+
+§ 39
+Terrassenhäuser
+1 Terrassenhäuser sind in der Höhe gestaffelte Gebäude mit mehr als zwei talwärts
+orientierten Gebäudestufen, bei welchen das Verhältnis der Grundfläche von Terrasse und zurückversetzter Gebäudeeinheit pro Gebäudestufe mindestens 1:3 beträgt.
+Dabei muss das Gefälle des massgebenden Terrains grösser sein als 10 %.
+§ 40
+Anschluss an öffentliche Verkehrsmittel
+1 Verkehrsintensive Einrichtungen gemäss § 73 des Gesetzes sind gut erreichbar,
+wenn während deren Öffnungszeiten eine mindestens halbstündlich bediente Haltestelle eines öffentlichen Verkehrsmittels nicht mehr als 500 m Wegstrecke entfernt
+liegt.
+§ 41
+Hindernisfreies Bauen
+1 Die Norm SN 521 500, Ausgabe 2009, des Schweizerischen Ingenieur- und Architektenvereins (SIA) betreffend hindernisfreie Bauten ist für öffentlich zugängliche
+Bauten und Anlagen sowie für Gebäude mit sechs oder mehr Wohnungen oder mehr
+als 50 Arbeitsplätzen verbindlich.
+§ 42
+Gesundheit
+1 Wohnbauten sind mit den erforderlichen Nebenräumen, sanitären Einrichtungen
+und der notwendigen natürlichen Belichtung zu versehen.
+§ 43
+Waldabstand1)
+1 Der Waldabstand und der Abstand gegenüber Ufergehölzen werden ab der nach § 2
+Absatz 4 des Waldgesetzes2) festgelegten Waldgrenze gemessen.
+2 Über Zustimmungen nach § 93 des Gesetzes zur Unterschreitung der Abstände
+nach § 75 des Gesetzes entscheidet das Kantonsforstamt.
+
+1)
+2)
+
+10
+
+Vom Bund genehmigt am 26. November 2012.
+921.1
+
+RRV Planungs- und Baugesetz und IVHB (PBV)
+
+700.1
+
+§ 44
+Gewässerabstand
+1 Der Abstand gegenüber Seen wird ab massgeblichem Hochwasserprofil gemessen.
+2 Der Abstand gegenüber Flüssen, Bächen, Kanälen und Weihern wird ab Oberkante
+der Böschung gemessen beziehungsweise ab Hochwasserlinie, wenn diese über der
+Oberkante der Böschung liegt. Bei Flüssen mit Hinterdämmen wird ab wasserseitiger Oberkante des Hochwasserdammes gemessen.
+3 Als Flüsse im Sinne des Planungs- und Baugesetzes gelten diejenigen gemäss § 2
+des Gesetzes über den Wasserbau1).
+4 Bäche im Sinne des Planungs- und Baugesetzes sind ober- oder unterirdische
+Fliessgewässer, die eine mittlere Sohlenbreite oder einen Durchmesser von mindestens 0.50 m aufweisen. Das Departement bezeichnet diese.
+5 Der Abstand gegenüber nicht unter Absatz 4 fallenden ober- oder unterirdischen
+Fliessgewässern beträgt mindestens 5 m ab Oberkante der Böschung oder Eindolung.
+6 Über Zustimmungen zur Unterschreitung der Abstände nach § 76 des Gesetzes entscheidet das Amt für Umwelt.
+
+4. Mehrwertabgabe
+§ 45
+Verwendung
+1 Raumplanerische Massnahmen, an welche Beiträge aus den Mitteln der Spezialfinanzierungsfonds gemäss § 66 des Gesetzes geleistet werden können, sind insbesondere:
+1.
+Zuweisung von Boden im Baugebiet zu Nichtbaugebiet;
+2.
+Sanierungen von Industriebrachen;
+3.
+der Rückbau von Altbauten in der Landwirtschaftszone;
+4.
+Gewässerrenaturierungen und ökologische Aufwertungsmassnahmen;
+5.
+Sanierung von Altbauten oder deren Abbruch mit Ersatzbauten in Bauzonen;
+6.
+der Erwerb von dinglichen Rechten an Grundstücken, welcher die Umsetzung
+raumplanerischer Ziele erleichtert;
+7.
+regionale, kantonale und internationale Planungen wie Agglomerationsprogramme;
+8.
+Spezialplanungen wie Entwicklungsschwerpunkte;
+2 Beiträge an die Kosten für Infrastrukturbauten, den öffentlichen Verkehr oder
+Erschliessungsanlagen sind nicht zulässig.
+
+1)
+
+721.1
+
+11
+
+700.1
+
+RRV Planungs- und Baugesetz und IVHB (PBV)
+
+§ 46
+Kantonaler Spezialfinanzierungsfonds
+1 Über die Entnahmen aus dem kantonalen Spezialfinanzierungsfonds entscheidet im
+Rahmen der verfügbaren Mittel:
+1.
+das Departement bis zu einem Betrag von Fr. 100 000.–;
+2.
+der Regierungsrat über höhere Entnahmen.
+§ 47
+Mitteilung
+1 Die Gemeindebehörde teilt der Steuerverwaltung den Zeitpunkt der Rechtskraft der
+Zuweisung gemäss § 63 des Gesetzes und den Zeitpunkt der Fälligkeit nach § 65
+Absatz 2 des Gesetzes möglichst frühzeitig, spätestens innert 14 Tagen seit Kenntnis
+schriftlich mit.
+§ 48
+Stundung
+1 Für die Beurteilung der wirtschaftlichen Lage im Zusammenhang mit Stundungsgesuchen gemäss § 67 Absatz 1 des Gesetzes können die bei der Steuerverwaltung
+vorhandenen Daten beigezogen werden.
+§ 49
+Verzug
+1 Auf den fakturierten Mehrwertabgaben sind 30 Tage nach deren Fälligkeit ohne
+Mahnung Verzugszinsen geschuldet.
+2 Die Frist gemäss Absatz 1 wird durch die Einreichung von Rechtsmitteln oder
+Stundung nicht unterbrochen.
+3 Der Zinsfuss und das Bezugsminimum richten sich sinngemäss nach § 191 des Gesetzes über die Staats- und Gemeindesteuern 1).
+§ 50
+Kosten, Zuweisung
+1 Zur Deckung der Kosten für die Veranlagung steht der Steuerverwaltung eine Pauschale von Fr. 700.– pro Fall zu, welche von den vereinnahmten Mehrwertabgaben
+in Abzug gebracht wird.
+2 Die Steuerverwaltung veranlasst nach Abzug der Pauschalen gemäss Absatz 1
+durch quartalsweise Abrechnung die Zuweisung der Mehrwertabgaben je hälftig an
+die Spezialfinanzierungskonten von Gemeinde und Kanton.
+
+1)
+
+12
+
+640.1
+
+RRV Planungs- und Baugesetz und IVHB (PBV)
+
+700.1
+
+5. Baubewilligungs- und Kontrollverfahren
+§ 51
+Baugesuch, Gesuchsunterlagen
+1 Das Baugesuch ist mit dem ausgefüllten kantonalen Formular unter Beilage der
+weiteren notwendigen Unterlagen mindestens dreifach, bei Gesuchen ausserhalb der
+Bauzonen vierfach bei der Gemeinde einzureichen.
+2 Dem Baugesuch sind folgende Unterlagen beizulegen:
+1.
+Situationsplan (Katasterplan) mit den eingetragenen Massen der Bauten und
+Anlagen beziehungsweise der projizierten Fassadenlinie oder den beabsichtigten Änderungen sowie allen Grenzabständen, Baulinien, Zufahrten und Parkfeldern;
+2.
+Grundrisse aller Geschosse in der Regel im Massstab 1:100 mit Angaben aller
+relevanten Aussenmasse, der projizierten Fassadenlinie im Grundriss des
+1. Vollgeschosses sowie der Zweckbestimmung der Räume;
+3.
+Fassadenflucht- und Schnittpläne mit dem Verlauf des massgebenden oder
+tiefer gelegten Terrains bis über die Grundstücksgrenzen, mit vollständigen
+Angaben zur Gesamt-, Fassaden- oder Geschosshöhe, zur Kniestockhöhe und
+lichten Höhe sowie mit der Höhe der öffentlichen Strassen und des Längen profils von Garagenzufahrten;
+4.
+Projektplan der Umgebungsgestaltung einschliesslich Parkfelder, Wege,
+Spielplätze und Freizeitflächen sowie Stützmauern usw. mit Höhenkoten des
+massgebenden Terrains sowie Bepflanzung;
+5.
+Baubeschrieb mit Angaben über die Zweckbestimmung, Materialisierung und
+Farbgebung, soweit die beabsichtigte Ausführung aus den Plänen nicht ersichtlich ist;
+6.
+detaillierter Nachweis der Geschossflächen- oder Baumassenziffer;
+7.
+Formular „Deklaration für Erdarbeiten“;
+8.
+Kanalisationseingabe;
+9.
+Schutzraumeingabe;
+10. Emissionserklärung nach Artikel 12 der Luftreinhalteverordnung 1);
+11. die Angaben nach Artikel 34 der Lärmschutzverordnung 2);
+12. energietechnischer Nachweis gemäss der Verordnung des Regierungsrates
+zum Gesetz über die Energienutzung 3);
+13. provisorisches Minergiezertifikat oder U-Wert-Nachweis, sofern ein Zuschlag
+für energieeffizientes Bauen beantragt wird;
+14. Objektschutznachweis nach § 21.
+3 Bei einfachen Bauvorhaben kann die Gemeindebehörde die Anforderungen an die
+Unterlagen reduzieren.
+1)
+2)
+3)
+
+SR 814.318.142.1
+SR 814.41
+731.11
+
+13
+
+700.1
+
+RRV Planungs- und Baugesetz und IVHB (PBV)
+
+In besonderen Fällen können zusätzliche Unterlagen verlangt werden, insbesondere
+ein Modell oder zu gegebener Zeit Farb- und Materialmuster.
+5 Bei Umbauten und bei Änderung bereits genehmigter Pläne sind die Änderungen
+farbig darzustellen (rot = neu, gelb = Abbruch, blau = zu ersetzende Bauteile).
+4
+
+§ 52
+Koordination
+1 Bedarf die Realisierung einer Baute oder einer Anlage neben der Baubewilligung
+weiterer Bewilligungen oder Stellungnahmen kantonaler Behörden, hat die Gemeindebehörde das Baugesuch spätestens mit Beginn der öffentlichen Auflage dem Amt
+für Raumplanung (Baugesuchszentrale) einzureichen. Einsprachen sind den massgeblichen kantonalen Fachstellen zur Stellungnahme zu unterbreiten.
+2 Das Amt für Raumplanung koordiniert die kantonalen Stellungnahmen oder Entscheide und übermittelt diese der Gemeinde.
+3 Die Gemeindebehörde entscheidet über das Baugesuch nach Vorliegen aller erforderlichen Stellungnahmen oder Entscheide.
+4 Sie eröffnet dem Gesuchsteller den Entscheid über die Baubewilligung zusammen
+mit den weiteren erforderlichen Entscheiden und Stellungnahmen.
+§ 53
+Bauvorhaben ausserhalb der Bauzone
+1 Die Auflage von Gesuchen für Bauvorhaben ausserhalb der Bauzone, mit Ausnahme geringfügiger Um- oder Anbauten ohne Auswirkungen auf die Umgebung und
+die Nutzungsordnung, ist rechtzeitig im kantonalen Amtsblatt zu publizieren.
+2 Allfällige Einsprachen gegen solche Vorhaben sind dem Amt für Raumplanung sowie den weiteren betroffenen kantonalen Stellen zur Kenntnis zu bringen.
+3 Das Amt für Raumplanung entscheidet bei allen Bauvorhaben ausserhalb der Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach Artikel 24
+ff. des Bundesgesetzes über die Raumplanung 1) erteilt werden kann.
+§ 54
+Baukontrolle
+1 Der Gemeindebehörde sind folgende Vorgänge rechtzeitig zur Baukontrolle zu
+melden, sofern in der Baubewilligung nicht weniger Kontrollen verlangt werden:
+1.
+der Baubeginn;
+2.
+die Erstellung des Schnurgerüstes;
+3.
+die Fertigstellung der Fundamente;
+4.
+die Vollendung des Rohbaues;
+5.
+die Fertigstellung der Anschlüsse an Werkleitungen und Kanalisationen vor
+dem Eindecken;
+1)
+
+14
+
+SR 700
+
+RRV Planungs- und Baugesetz und IVHB (PBV)
+
+700.1
+
+6.
+
+die Ausführung von Arbeiten, für die besondere gesetzliche Kontrollpflichten
+bestehen;
+7.
+die Fertigstellung des Bauvorhabens.
+2 Die Gemeindebehörde führt die Kontrollen beförderlich durch, teilt der Bauherrschaft Beanstandungen unverzüglich mit und bestätigt diese schriftlich. Sie fordert
+die Bauherrschaft auf, die beanstandeten Mängel innert angesetzter Frist nachzubessern. Die Behebung der gerügten Mängel ist zur Nachkontrolle zu melden.
+§ 55
+Vorprüfung
+1 Als ausserordentlicher Aufwand im Sinne von § 120 des Gesetzes gelten Geschäfte, die zusätzlicher Besprechungen, Abklärungen oder Korrespondenz bedürfen oder
+besondere Schwierigkeiten aufweisen.
+2 Bemessung und Ansätze richten sich nach den §§ 5 und 9 Absatz 1 Ziffer 2 der
+Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden1).
+
+6. Übergangs- und Schlussbestimmungen
+§ 56
+Anwendung bisherigen Rechtes
+1 Die Begriffe und Messweisen gemäss den §§ 4 bis 12 der Verordnung des Regie rungsrates zum Planungs- und Baugesetz vom 26. März 1996 bleiben bis zur Anpassung des kommunalen Rechts, längstens aber bis zum Ablauf der Frist gemäss § 122
+des Planungs- und Baugesetzes vom 1. Januar 2013, anwendbar.
+§ 57
+Umrechnungswerte
+1 Die Umrechnungswerte gemäss § 122 Absatz 4 des Gesetzes sind für die Nutzungsziffern im Anhang festgelegt.
+2 Als Umrechnungswert gemäss § 122 Absatz 4 des Gesetzes gilt für das Höhenmass
+der Gebäudehöhe die auf der Talseite gemessene traufseitige Fassadenhöhe.
+3 Für den Erlass von Sondernutzungsplänen gemäss § 122 Absatz 3 des Gesetzes
+gelten als Basis die Umrechnungswerte gemäss § 122 Absatz 4 des Gesetzes.
+§ 58
+Aufhebung bisherigen Rechtes
+1 Die Verordnung des Regierungsrates zum Planungs- und Baugesetz vom 26. März
+1996 wird aufgehoben.
+
+1)
+
+631.1
+
+15
+
+700.1
+
+RRV Planungs- und Baugesetz und IVHB (PBV)
+
+§ 59
+Inkrafttreten
+1 Die Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe vom
+21. April 2010, das Planungs- und Baugesetz vom 21. Dezember 2011 sowie diese
+Verordnung treten am 1. Januar 2013 in Kraft.
+
+16
+
+700.1
+
+Anhang:
+(Fassung gemäss RRV vom 18. September 2012, in Kraft gesetzt auf den 1. Januar
+2013.)
+
+Umrechnungstabelle Ausnützungsziffer / Geschossflächenziffer (§ 52 des Gesetzes)
+Ausnützungsziffer (AZ)
+0.25
+0.30
+0.35
+0.40
+0.45
+0.50
+0.55
+0.60
+0.65
+0.70
+0.75
+0.80
+0.85
+
+Geschossflächenziffer (GFZ)
+0.40
+0.45
+0.50
+0.55
+0.60
+0.70
+0.75
+0.80
+0.85
+0.90
+1.00
+1.10
+1.15
+
+1
