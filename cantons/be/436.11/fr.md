@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.11"
 title: "Gesetz über die Universität"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/114428/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/114454/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21050"
 format: "pdf"
 ---
@@ -426,7 +426,13 @@ complémentaire, délivré par la Commission suisse de maturité,
 
 e
 
-qui possèdent un titre de fin d'études partiellement reconnu et ont réussi l'examen d'admission.
+qui possèdent un titre de fin d'études partiellement reconnu et ont réussi l'examen d'admission ou
+
+f
+
+qui ont 30 ans révolus et prouvent, lors d'une procédure d'admission, qu'elles remplissent les
+conditions minimales requises pour entreprendre les études universitaires souhaitées. [Lettre f
+entre en vigueur le 1. 1. 2013]
 
 2 L'Université règle les conditions et la procédure d'admission visée à l'alinéa 1, lettre f dans un
 
@@ -449,9 +455,9 @@ Conseil-exécutif peut prévoir des exceptions par voie d'ordonnance.
 Art. 29a [Introduit le 3. 6. 2010]
 Admission aux offres de formation continue
 L'Université règle l'accès à ses offres de formation continue dans les règlements de formation continue.
+
 Art. 29b [Introduit le 3. 6. 2010]
 Procédure
-
 Les statuts de l'Université régissent la procédure d'inscription et d'immatriculation ainsi que la procédure
 d'exmatriculation.
 Art. 29c [Introduit le 3. 6. 2010]
@@ -520,6 +526,7 @@ formation. Ils contiennent des dispositions autorisant la prolongation des déla
 
 motif.
 Art. 31
+
 Association des étudiants et des étudiantes
 1. Principe
 1 Les étudiants et les étudiantes immatriculés à l'Université forment l'Association des étudiants et des
@@ -606,11 +613,11 @@ la commission de recours.
 2. Organes centraux
 2.1 Sénat
 Art. 35
+
 Statut, composition
 1 Le sénat est l'organe législatif suprême de l'Université et soutient la direction de l'Université dans
 
 l'accomplissement du mandat de prestations du Conseil-exécutif. [Teneur du 3. 6. 2010]
-
 2 Le sénat comprend
 
 a
@@ -723,6 +730,7 @@ retire un grade ou un titre.
 
 2.2 Direction de l'Université
 Art. 37
+
 Statut, composition
 1 La direction de l'Université est l'organe de direction et de coordination de l'Université.
 2 Elle répond de l'accomplissement du mandat de prestations envers le Conseil-exécutif. [Teneur du 3. 6.
@@ -826,11 +834,11 @@ statue sur l'admission aux études.
 
 Art. 40
 2. Recteur ou rectrice
+
 1 Le recteur ou la rectrice préside la direction de l'Université et représente l'Université à l'extérieur.
 2 Il ou elle traite toutes les questions concernant l'Université dans son ensemble qui ne sont du ressort
 
 d'aucun autre organe.
-
 2.3 Commissions permanentes
 Art. 41
 1 Des commissions permanentes sont instituées pour des domaines d'activité concernant l'Université
@@ -901,12 +909,12 @@ Doyen ou doyenne
 2 Le doyen ou la doyenne traite toutes les questions concernant la faculté qui ne sont du ressort d'aucun
 
 autre organe.
+
 3 Son mandat dure deux ans au moins et peut être renouvelé.
 4 Le règlement d'organisation de la faculté fixe les décharges horaires accordées au doyen ou à la
 
 doyenne.
 4. Instituts
-
 Art. 46
 1 L'institut exerce des activités de recherche, d'enseignement et de services dans son domaine. Il remplit
 
@@ -960,14 +968,12 @@ de services, des allocations de recherche et d'autres subsides.
 2 Ces mandats et ces subsides ne doivent pas compromettre l'exécution de la mission de l'Université ni
 
 entraver sa liberté d'enseignement et de recherche.
-3 Le Conseil-exécutif détermine à partir de quelle somme l'acceptation de mandats est soumise à
+3 Le règlement sur les finances peut soumettre à l'approbation de la direction de l'Université la conclusion
 
-approbation.
-4 Le Conseil-exécutif désigne les unités administratives tenues de fournir des services permanents au
+de mandats pour un montant supérieur à une somme qu'il fixera. [Teneur du 3. 6. 2010]
+4 ... [Abrogé le 3. 6. 2010]
 
-public et définit la nature desdits services.
 Art. 53 [Teneur du 5. 6. 2005]
-
 Hôpitaux universitaires
 1. Attribution de tâches
 1 L’Université conclut avec les hôpitaux universitaires bernois ou d’autres prestataires des conventions
@@ -1017,74 +1023,118 @@ l'octroi de congés destinés à une activité de recherche ou de formation.
 
 Art. 56
 ... [Abrogé le 3. 6. 2010]
-V. Financement et plan de développement des hautes écoles
+V. Plan de développement, pilotage et financement [Teneur du 3. 6. 2010]
 Art. 57
-Législation financière
-Les finances de l'Université sont régies par la législation sur les finances si la présente loi ne fixe pas de
-disposition particulière en la matière.
-Art. 58
-Plan de développement
-1. Principe
-1 Le plan de développement des hautes écoles relève à la fois de la compétence du canton et de celle de
+... [Abrogé le 3. 6. 2010]
+Art. 58 [Teneur du 3. 6. 2010]
+Principe [Teneur du 3. 6. 2010]
+1 Le plan de développement, le pilotage et le financement relèvent à la fois de la compétence du canton
 
-l'Université.
-2 Il fixe les objectifs prioritaires à moyen et à long terme et les domaines dont il faut développer ou réduire
+et de celle de l'Université.
+2 Les consignes de la Confédération et des organes intercantonaux doivent être prises en compte.
 
-l'importance.
-3 Il comprend
+3 Le pilotage est effectué au moyen du mandat de prestations du Conseil-exécutif.
+4 ... [Abrogé le 3. 6. 2010]
+
+Art. 59 [Teneur du 3. 6. 2010]
+Mandat de prestations du Conseil-exécutif [Teneur du 3. 6. 2010]
+1 Le Conseil-exécutif arrête périodiquement, en règle générale pour une durée de quatre ans, le mandat
+
+de prestations pour l'Université.
+2 Le mandat de prestations définit
 
 a
 
-les objectifs et les directives du Conseil-exécutif,
+les objectifs stratégiques de l'Université,
 
 b
 
-la convention de prestations,
+l'étendue de l'enseignement,
 
 c
 
-le plan pluriannuel et le plan financier.
+les valeurs financières de référence relatives à la fourniture des prestations, sous réserve
+d'approbation du budget par le Grand Conseil.
 
-4 Il suit le principe de la planification continue.
+3 Il tient compte des objectifs stratégiques fixés par le canton pour les autres champs d'activités publics,
 
-Art. 59
-2. Déroulement
-1 Sur la base des objectifs et des directives du Conseil-exécutif, la Direction de l’instruction publique
-
-élabore une convention de prestations avec l’Université. [Teneur du 8. 9. 2004]
-2 L'Université élabore son plan pluriannuel et son plan financier en se fondant sur la convention de
-
-prestations.
-3 ... [Abrogé le 19. 6. 2003]
-
-Art. 60
+notamment dans le domaine médical et la promotion de l'économie.
+Art. 60 [Teneur du 3. 6. 2010]
 Rapports
-L'Université établit
+1 L'Université présente à la Direction de l'instruction publique
+
 a
 
-un rapport annuel de gestion et
+le rapport de gestion annuel (priorités de l'exercice, comptes annuels, rapport de l'organe de
+révision),
 
 b
 
-un rapport périodique sur l'exécution de prestations.
+périodiquement le rapport intermédiaire sur l'état d'exécution du mandat de prestations du
+Conseil-exécutif,
 
+c
+
+le rapport sur l'exécution du mandat de prestations au cours de l'année précédant la fin du
+mandat de prestations du Conseilexécutif.
+
+2 Le rapport intermédiaire périodique sur l'état d'exécution du mandat de prestations du Conseil-exécutif
+
+n'est pas public.
+Art. 60a [Introduit le 3. 6. 2010]
+Controlling
+1 La Direction de l'instruction publique effectue le controlling.
+2 Elle évalue les rapports annuels et périodiques de l'Université et porte les résultats de cette évaluation à
+
+la connaissance du Conseil-exécutif.
+3 Elle présente un rapport à l'Université sur les résultats de l'évaluation et propose si nécessaire des
+
+mesures afin d'améliorer l'exécution du mandat. Les mesures relevant du droit de la surveillance sont
+réservées.
 Art. 61
 Gestion des postes
 Dans le cadre des moyens à sa disposition, l'Université gère les postes occupés par le personnel
 universitaire selon un système qui lui est propre.
-Art. 62 [Teneur du 19. 6. 2003]
-Compte spécial
-1 L'Université tient un compte spécial.
-2 Le Grand Conseil déclare le plan intégré «mission-financement» obligatoire pour une ou plusieurs
+Art. 62 [Teneur du 3. 6. 2010]
+Financement [Teneur du 3. 6. 2010]
+1 Le canton accorde une subvention à l'Université sur la base du mandat de prestations arrêté par le
 
-années.
-3 Un bénéfice ou une perte sont reportés sur l'exercice suivant.
+Conseil-exécutif. Cette subvention est une indemnité au sens de la législation sur les subventions
+cantonales.
+2 Avec la subvention cantonale, les prestations fournies par l'Université en matière d'enseignement, de
 
-Art. 63
-Compétence en matière d'autorisation de dépenses
-1 Le Conseil-exécutif libère les moyens nécessaires à l'exploitation de l'Université.
-2 Il peut totalement ou partiellement déléguer cette compétence à l'Université.
-3 Les compétences ordinaires en matière d'autorisation de dépenses s'appliquent aux investissements.
+recherche et de développement et de services sont indemnisées forfaitairement.
+3 La fixation du montant de la subvention cantonale pour l'exécution du mandat de prestations du Conseil-
+
+exécutif tient compte en particulier des grandeurs de comparaison intercantonales et de la situation
+financière générale de l'Université et du canton.
+
+4 L'Université cherche d'autres sources de financement.
+
+Art. 62a [Introduit le 3. 6. 2010]
+Reddition des comptes
+1 La reddition des comptes de l'Université répond à des standards établis.
+2 L'Université tient sa propre comptabilité.
+3 Le Conseil-exécutif règle les modalités d'application par voie d'ordonnance.
+
+Art. 62b [Introduit le 3. 6. 2010]
+Trésorerie
+Le canton peut gérer les ressources financières de l'Université.
+Art. 62c [Introduit le 3. 6. 2010]
+Examen et approbation des comptes
+1 Le Contrôle des finances du canton de Berne est l'organe de révision.
+2 Il examine les comptes de l'Université et évalue le risque financier pour le canton.
+3 Le Conseil-exécutif approuve les comptes de l'Université.
+
+Art. 63 [Teneur du 3. 6. 2010]
+Immeubles [Teneur du 3. 6. 2010]
+1 Le canton est propriétaire ou locataire des immeubles utilisés par l'Université.
+2 Il met en temps utile à la disposition de l'Université les immeubles dont elle a besoin.
+3 L'Université peut être propriétaire des immeubles qui lui ont été légués ou donnés.
+4 Dans le cadre de l'exécution de mandats de tiers, elle peut louer des immeubles pour une durée limitée
+
+à la charge des moyens correspondants.
+5 Le Conseil-exécutif règle les modalités d'application par voie d'ordonnance.
 
 Art. 64
 Accords sur la participation au financement des universités
@@ -1114,6 +1164,7 @@ règlement d'études, les taxes peuvent être augmentées, sans toutefois dépas
 
 marché pour les cours complémentaires nécessaires à l'admission dans la filière choisie. [Teneur du 29.
 11. 2000]
+
 5 Des taxes couvrant les coûts peuvent, dans le respect des traités et accords internationaux, être
 
 prélevées pour les étudiants et étudiantes étrangers non titulaires d'un permis d'établissement. [Teneur du
@@ -1165,7 +1216,6 @@ maximum à quatre pour cent du montant des taxes d'études. [Introduit le 3. 6. 
 
 taxes. Il peut déléguer partiellement ou totalement cette compétence à la Direction de l'instruction
 publique. [Introduit le 3. 6. 2010]
-
 Art. 68
 Services permanents
 1. Emoluments [Teneur du 3. 6. 2010]
@@ -1180,6 +1230,7 @@ recherche et l'enseignement et s'il s'avère que le nombre de mandats de prestat
 
 conventions tarifaires conclues avec les services de santé ou avec les services de médecine vétérinaire. Il
 peut déléguer partiellement ou totalement ces compétences à la Direction de l'instruction publique ou à la
+
 direction de l'Université. [Teneur du 3. 6. 2010]
 4 ... [Abrogé le 3. 6. 2010]
 
@@ -1215,35 +1266,13 @@ rémunération des prestations.
 
 propre traitement annuel.
 Art. 69
-Contributions de tiers
-1 Sont considérés comme des contributions de tiers notamment
-
-a
-
-les fonds alloués par des tiers,
-
-b
-
-les recettes dégagées par des mandats donnés par des tiers et
-
-c
-
-les participations financières aux frais des cours de formation continue et complémentaire.
-
-2 Les contributions de tiers font partie de la fortune de l'Université. La direction de l'Université les gère
-
-dans le cadre d'une comptabilité propre distincte. [Teneur du 30 .4. 1997]
-3 Les frais liés à l'administration de ces contributions sont couverts par les intérêts qu'elles rapportent.
-
-L'Université peut financer des projets de recherche spéciaux au moyen du solde des recettes provenant
-des intérêts. [Teneur du 30. 4. 1997]
+... [Abrogé le 3. 6. 2010]
 Art. 70
 Propriété intellectuelle [Teneur du 3. 6. 2010]
 1 Les résultats immatériels du travail que les collaborateurs et les collaboratrices créent dans l'exécution
 
 de leurs obligations de service et dans l'exercice de leur fonction sont considérés comme ayant été cédés
 à l'Université sans autre formalité. [Teneur du 3. 6. 2010]
-
 2 Si les droits d'auteur ou le brevet ont été acquis dans le cadre d'une activité annexe, les recettes
 
 dégagées par leur exploitation sont gérées comme des recettes d'activités annexes.
@@ -1268,6 +1297,7 @@ l'alinéa 3.
 VI. Autorités cantonales
 Art. 72 [Teneur du 3. 6. 2010]
 Grand Conseil
+
 1 Le Grand Conseil exerce la haute surveillance.
 2 Il prend connaissance du rapport de gestion de l'Université et accomplit les autres tâches qui lui sont
 
@@ -1275,40 +1305,9 @@ assignées par la présente loi.
 Art. 73
 Conseil-exécutif
 1 L'Université est placée sous la surveillance du Conseil-exécutif.
-2 Le Conseil-exécutif
+2 Le Conseil-exécutif arrête la subvention cantonale annuelle accordée à l'Université. Il peut déléguer
 
-a
-
-approuve les statuts de l'Université;
-
-b
-
-adopte le programme général;
-
-c
-
-... [Abrogée le 8. 9. 2004]
-
-d
-
-traite le rapport sur l'exécution de prestations;
-
-e
-
-désigne le recteur ou la rectrice ainsi que les vice-recteurs ou vice-rectrices;
-
-f
-
-engage le directeur administratif ou la directrice administrative; [Teneur du 2. 4. 2008]
-
-g
-
-statue sur la création, la modification et la suppression des charges de professorat ordinaire;
-
-h
-
-engage [Teneur du 2. 4. 2008] les professeurs et les professeures ordinaires.
-
+cette compétence à la Direction de l'instruction publique par voie d'ordonnance. [Teneur du 3. 6. 2010]
 3 Il accomplit les autres tâches qui lui sont assignées par la législation sur l'Université. [Teneur du 3. 6.
 
 2010]
@@ -1325,7 +1324,6 @@ l'exercice de la surveillance. [Teneur du 3. 6. 2010]
 4 Elle traite toutes les affaires qui ne sont du ressort ni de l'Université, ni d'une autre autorité cantonale ou
 
 fédérale.
-
 VII. Procédure, voies de droit, disposition pénale et droit disciplinaire [Teneur du 8. 9. 2004]
 Art. 75
 Procédure
@@ -1357,6 +1355,7 @@ Droit disciplinaire
 1 Afin d'assurer le bon fonctionnement de l'Université, le Conseil-exécutif règle le droit disciplinaire de
 
 l'Université par voie d'ordonnance.
+
 2 La direction de l'Université peut prendre à l'encontre des étudiants et des étudiantes qui commettent des
 
 infractions graves ou répétées au règlement disciplinaire ou qui violent le principe d'intégrité de la science
@@ -1428,6 +1427,7 @@ Les textes législatifs ci-après sont abrogés:
 tiers,
 3. décret du 10 décembre 1991 sur les traitements et l'assurance des enseignants et enseignantes
 de l'Université.
+
 Art. 84
 Entrée en vigueur
 1 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi. Au besoin, l'entrée en vigueur
@@ -1487,6 +1487,7 @@ enseignant, la représentation des institutions de formation du personnel enseig
 inscrite à l'article 35, 2e alinéa, lettre e LUni est assumée par la Conférence des institutions de
 formation d'enseignants en vertu de l'article 4, 2e alinéa de la loi du 7 février 1954 sur
 l'Université.
+
 3. Le transfert des professeurs extraordinaires à titre principal et des professeurs extraordinaires à
 titre accessoire cités à l'article 16, lettres b et c de la loi du 7 février 1954 sur l'Université dans les
 catégories de professeurs énoncées à l'article 21 LUni fera l'objet d'arrêtés séparés. A partir d'un
@@ -1510,7 +1511,6 @@ ROB 03–114 (art. 69); L sur la Haute école spécialisée bernoise (LHESB); en
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
 14.12.2004 L
-
 ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
 5.6.2005 L
 ROB 05–106 (art. 109); L sur les soins hospitaliers (LSH); en vigueur dès le 1. 1. 2006
@@ -1521,7 +1521,7 @@ ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 3.6.2010 L
-ROB 11–11; en vigueur dès le 1. 2. 2011 et le 1. 8. 2011
+ROB 11–11; en vigueur dès le 1. 2. 2011, le 1. 8. 2011 et le 1. 1. 2013
 Dispositions transitoires
 1. Les compétences relatives aux procédures d'engagement en cours de professeurs et
 professeures ordinaires et extraordinaires de l'Université sont, à compter de l'entrée en vigueur
@@ -1537,6 +1537,7 @@ déclaration donnant force obligatoire au plan financier est annulée à cette m
 5. Il arrête au moment du passage au nouveau mode de financement selon la présente modification
 les bilans d'ouverture de chacune des hautes écoles. Les bilans d'ouverture contiennent les
 réserves figurant au compte spécial.
+
 6. Les rapports de gestion présentés durant l'année où le passage au nouveau mode de
 financement mentionné au chiffre 5 a lieu sont régis par l'ancien droit et examinés et traités
 conformément à l'ancien droit.
@@ -1564,8 +1565,7 @@ alinéa 1, lettre d, article 61, alinéas 2 à 4, article 61a, article 62, artic
 
 ACE no. 901/2011 (ROB 11–52)
 La modification de la loi du 8 septembre 2004 sur la Haute école pédagogique germanophone (LHEP)
-arrêtée au chiffre II.2. de la modification du 3 juin 2010 de la loi sur l'Université entre en vigueur comme
-
+arrêtée au chiffre II. 2. de la modification du 3 juin 2010 de la loi sur l'Université entre en vigueur comme
 suit:
 1. Les dispositions suivantes entrent en vigueur le 1er août 2011:
 Articles 3, 5, 18, 19, 22, 27a, 29, 30, 31a, 36, 37, alinéa 1, lettre c, 39, alinéa 1, lettre k, 53, 54,
@@ -1575,9 +1575,30 @@ arrêté séparé.
 
 ACE no 903/2011 (ROB 11–51)
 La modification de la loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB) arrêtée au
-chiffre II.1 de la modification du 3 juin 2010 de la loi sur l'Université entre en vigueur comme suit:
+chiffre II. 1 de la modification du 3 juin 2010 de la loi sur l'Université entre en vigueur comme suit:
 1. Les dispositions suivantes entrent en vigueur le 1er août 2011:
 Articles 2, 3, 4, 5, 15, 18, 22, 25, 25a, 25b, 26, 26a, 32, 33, 35, 36, 52, 52a, 55, 56, 57 alinéa 1,
 lettre a et alinéa 3, 58, 61, 61a.
 2. Les autres dispositions modifiées entreront en vigueur à une date ultérieure sur la base d'un
 arrêté séparé.
+
+ACE no 1349/2012 (ROB 12–74)
+1. Toutes les dispositions de la loi sur l'Université résultant de la modification du 3 juin 2010 qui ne
+sont pas encore en vigueur, à l'exception des modifications indirectes de la loi sur la Haute école
+pédagogique germanophone et de la loi sur la Haute école spécialisée bernoise visées au chiffre
+II, entrent en vigueur le 1er janvier 2013.
+2. La date du passage de l'Université au nouveau mode de financement tel qu'il est prévu au chiffre
+4 des dispositions transitoires est fixée au 1er janvier 2013.
+3. Le bilan d'ouverture de l'Université visé au chiffre 5 des dispositions transitoires sera arrêté par le
+Conseil-exécutif au printemps ou à l'été 2013.
+
+ACE no 1455 du 30.10.2013 (ROB 13–93)
+1. Toutes les dispositions de la loi du 19 juin 2003 sur la Haute école spécialisée bernoise et de la
+loi du 8 septembre 2004 sur la Haute école pédagogique germanophone modifiées au chiffre II
+de la modification du 3 juin 2010 de la loi sur l'Université qui ne sont pas encore en vigueur
+entrent en vigueur le 1er janvier 2014.
+2. La date du passage de la Haute école spécialisée bernoise et de la Haute école pédagogique
+germanophone au nouveau mode de financement tel qu'il est prévu au chiffre 4 des dispositions
+transitoires est fixée au 1er janvier 2014.
+3. Les bilans d'ouverture de la Haute école spécialisée bernoise et de la Haute école pédagogique
+germanophone visés au chiffre 5 des dispositions transitoires seront arrêtés par le Conseilexécutif au printemps ou à l'été 2014.
