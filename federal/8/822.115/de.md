@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/692"
 title: "Verordnung 5 vom 28. September 2007 zum Arbeitsgesetz (Jugendarbeitsschutzverordnung, ArGV 5)"
 short: "ArGV 5"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-692-20080101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/692/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-692-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Arbeitsgesetz
 822.115
 
 (Jugendarbeitsschutzverordnung, ArGV 5)
-vom 28. September 2007 (Stand am 1. Januar 2008)
+vom 28. September 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 40 des Arbeitsgesetzes vom 13. März 19641 (ArG),
@@ -76,14 +76,15 @@ Umstände, unter denen sie verrichtet werden, die Gesundheit, die Ausbildung und
 die Sicherheit der Jugendlichen sowie deren physische und psychische Entwicklung
 beeinträchtigen können.
 
-3 Das Eidgenössische Volkswirtschaftsdepartement (EVD) legt fest, welche Arbei-
+3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)3
 
-ten nach der Erfahrung und dem Stand der Technik als gefährlich gelten. Es berücksichtigt dabei, dass bei Jugendlichen mangels Erfahrung oder Ausbildung das
-Bewusstsein für Gefahren und die Fähigkeit, sich vor ihnen zu schützen, im Vergleich zu Erwachsenen weniger ausgeprägt sind.
-4 Das Bundesamt für Berufsbildung und Technologie (BBT) kann mit Zustimmung
-
-des Staatssekretariats für Wirtschaft (SECO) für Jugendliche ab 16 Jahren insbesondere in den Bildungsverordnungen Ausnahmen vorsehen, sofern dies für das Erreichen der Ziele der beruflichen Grundbildung oder von behördlich anerkannten
-Kursen unentbehrlich ist. Es legt die notwendigen Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes fest.
+legt fest, welche Arbeiten nach der Erfahrung und dem Stand der Technik als gefährlich gelten. Es berücksichtigt dabei, dass bei Jugendlichen mangels Erfahrung
+oder Ausbildung das Bewusstsein für Gefahren und die Fähigkeit, sich vor ihnen zu
+schützen, im Vergleich zu Erwachsenen weniger ausgeprägt sind.
+4 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI)4 kann mit
+Zustimmung des Staatssekretariats für Wirtschaft (SECO) für Jugendliche ab 16
+Jahren insbesondere in den Bildungsverordnungen Ausnahmen vorsehen, sofern dies
+für das Erreichen der Ziele der beruflichen Grundbildung oder von behördlich anerkannten Kursen unentbehrlich ist. Es legt die notwendigen Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes fest.
 5 Darüber hinaus kann das SECO im Einzelfall Ausnahmebewilligungen erteilen,
 
 sofern dies für das Erreichen der Ziele der beruflichen Grundbildung oder von
@@ -100,9 +101,28 @@ Betrieben der Unterhaltung wie Nachtlokalen, Dancings, Diskotheken und Barbetrie
 2 Jugendliche unter 16 Jahren dürfen nicht beschäftigt werden für die Bedienung von
 
 Gästen in Hotels, Restaurants und Cafés. Diese Beschäftigung ist zulässig im Rahmen der beruflichen Grundbildung oder von Programmen, die zur Berufswahlvorbereitung vom Betrieb, von den ausbildungs- und prüfungsverantwortlichen Organisationen der Arbeitswelt, von Berufsberatungsstellen oder von Organisationen, die
-ausserschulische Jugendarbeit nach dem Bundesgesetz vom 6. Oktober 19893 über
+ausserschulische Jugendarbeit nach dem Bundesgesetz vom 6. Oktober 19895 über
 die Förderung der ausserschulischen Jugendarbeit betreiben, angeboten werden.
+
+3
+
+4
+
+5
+
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+SR 446.1
+
+Jugendarbeitsschutzverordnung
+
 Art. 6
+
+822.115
 
 Arbeit in Betrieben der Filmvorführung sowie in Zirkus- und
 Schaustellerbetrieben
@@ -110,18 +130,7 @@ Schaustellerbetrieben
 
 Jugendliche unter 16 Jahren dürfen nicht beschäftigt werden für die Arbeit in
 Betrieben der Filmvorführung sowie in Zirkus- und Schaustellerbetrieben. Vorbehalten bleibt Artikel 7.
-
-3
-
-2
-
-SR 446.1
-
-Jugendarbeitsschutzverordnung
-
 Art. 7
-
-822.115
 
 Kulturelle, künstlerische und sportliche Darbietungen
 sowie Werbung
@@ -149,8 +158,18 @@ Jugendlichen hat und die Tätigkeit weder den Schulbesuch noch die Schulleistung
 beeinträchtigt. Sie dürfen namentlich beschäftigt werden in Programmen, die im
 Rahmen der Berufswahlvorbereitung vom Betrieb, von den ausbildungs- und prüfungsverantwortlichen Organisationen der Arbeitswelt, von Berufsberatungsstellen
 oder von Organisationen, die ausserschulische Jugendarbeit nach dem Bundesgesetz
-vom 6. Oktober 19894 über die Förderung der ausserschulischen Jugendarbeit
+vom 6. Oktober 19896 über die Förderung der ausserschulischen Jugendarbeit
 betreiben, angeboten werden.
+
+6
+
+SR 446.1
+
+3
+
+822.115
+
+Arbeitnehmerschutz
 
 3. Abschnitt:
 Beschäftigung schulentlassener Jugendlicher unter 15 Jahren
@@ -163,17 +182,6 @@ entlassen oder vorübergehend vom Unterricht ausgeschlossen werden, so kann die
 kantonale Behörde im Einzelfall eine regelmässige Beschäftigung im Rahmen der
 beruflichen Grundbildung oder im Rahmen eines Förderprogramms ab 14 Jahren
 bewilligen.
-
-4
-
-SR 446.1
-
-3
-
-822.115
-
-Arbeitnehmerschutz
-
 2 Die
 
 kantonale Behörde darf die Bewilligung nur erteilen, wenn ein ärztliches
@@ -216,9 +224,18 @@ Ausnahmebewilligung für Nachtarbeit
 höchstens neun Stunden innerhalb von zehn Stunden kann bewilligt werden, sofern:
 a.
 
+4
+
 die Beschäftigung in der Nacht unentbehrlich ist, um:
 1. die Ziele einer beruflichen Grundbildung zu erreichen, oder
-2. eine Betriebsstörung infolge höherer Gewalt zu beheben;
+
+Jugendarbeitsschutzverordnung
+
+2.
+
+822.115
+
+eine Betriebsstörung infolge höherer Gewalt zu beheben;
 
 b.
 
@@ -237,12 +254,6 @@ Jugendliche ebenfalls als Tagesarbeit.
 
 dauernd oder regelmässig in der Nacht beschäftigt werden. Die Kosten trägt der
 Arbeitgeber.
-4
-
-Jugendarbeitsschutzverordnung
-
-822.115
-
 4 Dauernde oder regelmässig wiederkehrende Nachtarbeit wird vom SECO, vor-
 
 übergehende Nachtarbeit bis zu zehn Nächten pro Kalenderjahr von der kantonalen
@@ -272,11 +283,11 @@ die Beschäftigung am Sonntag den Besuch der Berufsfachschule nicht beeinträcht
 
 2 Die Beschäftigung Jugendlicher ab 16 Jahren an Sonntagen kann in einer der vom
 
-EVD nach Artikel 14 festgelegten Branchen und im dort zugelassenen Umfang auch
+WBF nach Artikel 14 festgelegten Branchen und im dort zugelassenen Umfang auch
 ausserhalb der beruflichen Grundbildung bewilligt werden.
 3 Nach Abschluss der obligatorischen Schulzeit kann die Beschäftigung von Schüle-
 
-rinnen und Schülern in einer der vom EVD nach Artikel 14 Buchstabe a festgelegten
+rinnen und Schülern in einer der vom WBF nach Artikel 14 Buchstabe a festgelegten
 Branchen jeden zweiten Sonntag bewilligt werden.
 4 Dauernde oder regelmässig wiederkehrende Sonntagsarbeit wird vom SECO,
 vorübergehende Sonntagsarbeit bis zu sechs Sonntagen pro Kalenderjahr von der
@@ -288,8 +299,15 @@ Befreiung von der Bewilligungspflicht für Nacht- und
 Sonntagsarbeit in der beruflichen Grundbildung
 (Art. 31 Abs. 4 ArG)
 
-Das EVD legt unter Berücksichtigung der Voraussetzungen nach den Artikeln 12
+Das WBF legt unter Berücksichtigung der Voraussetzungen nach den Artikeln 12
 Absatz 1 und 13 Absatz 1 nach Konsultation der Sozialpartner fest:
+
+5
+
+822.115
+
+Arbeitnehmerschutz
+
 a.
 
 für welche beruflichen Grundbildungen keine Bewilligung für Nacht- und
@@ -308,16 +326,9 @@ Ausnahme vom Verbot der Abend- und Sonntagsarbeit
 1 Jugendliche dürfen bei kulturellen, künstlerischen und sportlichen Anlässen, die
 nur abends oder am Sonntag stattfinden, ausnahmsweise bis 23 Uhr und am Sonntag
 beschäftigt werden.
-
-5
-
-822.115
-
-Arbeitnehmerschutz
-
 2 In Betrieben in Fremdenverkehrsgebieten nach Artikel 25 der Verordnung 2 vom
 
-10. Mai 20005 zum Arbeitsgesetz dürfen Jugendliche ausserhalb der Berufsbildung
+10. Mai 20007 zum Arbeitsgesetz dürfen Jugendliche ausserhalb der Berufsbildung
 an 26 Sonntagen pro Kalenderjahr beschäftigt werden. Die Sonntage können
 unregelmässig auf das Jahr verteilt werden.
 Art. 16
@@ -351,17 +362,12 @@ höherer Gewalt unentbehrlich ist.
 (Art. 29 Abs. 4 ArG)
 
 Art. 18
-1 Das EVD kann nach Einholung des Gutachtens der Eidgenössischen Arbeitskom-
+1 Das WBF kann nach Einholung des Gutachtens der Eidgenössischen Arbeitskom-
 
 mission die Arbeiten bezeichnen, zu denen Jugendliche nur aufgrund eines ärztlichen Zeugnisses zugelassen werden dürfen. Aus dem Zeugnis muss hervorgehen,
 dass der oder die Jugendliche für die vorgesehene Arbeit mit oder ohne Vorbehalt
 geeignet ist.
-2 Weitergehende
-
-kantonale Vorschriften über die Beibringung eines ärztlichen
-Zeugnisses oder einer ärztlichen Untersuchung bleiben vorbehalten.
-
-5
+7
 
 6
 
@@ -370,6 +376,11 @@ SR 822.112
 Jugendarbeitsschutzverordnung
 
 822.115
+
+2 Weitergehende
+
+kantonale Vorschriften über die Beibringung eines ärztlichen
+Zeugnisses oder einer ärztlichen Untersuchung bleiben vorbehalten.
 
 6. Abschnitt: Pflicht des Arbeitgebers zur Information und Anleitung
 (Art. 29 Abs. 2 ArG)
@@ -394,41 +405,36 @@ Eidgenössische Arbeitskommission
 Die Eidgenössische Arbeitskommission überprüft alle fünf Jahre die Departementsverordnung nach Artikel 4 Absatz 3 und gibt diesbezügliche Empfehlungen ab.
 Art. 21
 
-Zusammenarbeit zwischen dem SECO, dem BBT und der SUVA
+Zusammenarbeit zwischen dem SECO, dem SBFI und der SUVA
 
-1 Das SECO, das BBT und die Schweizerische Unfallversicherungsanstalt (SUVA)
+1 Das SECO, das SBFI und die Schweizerische Unfallversicherungsanstalt (SUVA)
 
 arbeiten für alle Fragen der Gesundheit und der Sicherheit von Jugendlichen in
 Ausbildung zusammen.
-2 Das BBT konsultiert das SECO bei der Ausarbeitung der Bildungsverordnungen
+2 Das SBFI konsultiert das SECO bei der Ausarbeitung der Bildungsverordnungen
 
 und Bildungspläne.
-3 Das SECO konsultiert das BBT bei der Ausarbeitung der Departementsverordnun-
+3 Das SECO konsultiert das SBFI bei der Ausarbeitung der Departementsverord-
 
-gen nach den Artikeln 4 Absatz 3 und 14.
+nungen nach den Artikeln 4 Absatz 3 und 14.
 
 8. Abschnitt: Schlussbestimmungen
 Art. 22
 
 Änderung bisherigen Rechts
 
-Die Verordnung 1 vom 10. Mai 20006 zum Arbeitsgesetz wird wie folgt geändert:
-Art. 3 und 6 Abs. 2
-Aufgehoben
+…8
 
-6
+8
 
-SR 822.111
+Die Änderung kann unter AS 2007 4959 konsultiert werden.
 
 7
 
 822.115
+Art. 23
 
 Arbeitnehmerschutz
-
-4. Kapitel (Art. 47–59)
-Aufgehoben
-Art. 23
 
 Inkrafttreten
 
