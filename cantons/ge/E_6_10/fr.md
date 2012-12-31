@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/174822/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/174824/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -49,7 +49,8 @@ mentionne pour chacun d’eux le nom de son employeur.
 Art. 7 Incompatibilités
 L’exercice de la profession d’avocat est incompatible avec :
 a) la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’homme, de juge à la Cour d’appel du pouvoir judiciaire, de juge assesseur et de juge
-suppléant;(6)
+(6)
+suppléant;
 b) les fonctions de notaire et d’huissier judiciaire;
 c) toute activité professionnelle contraire à la dignité du barreau.
 Art. 8 (6) Nomination d’office
@@ -90,8 +91,8 @@ peut demander que sa requête soit soumise à la commission plénière qui statu
 4 L’autorisation n’est délivrée que si la révélation est indispensable à la protection d’intérêts supérieurs publics ou privés.
 Art. 13 Confidentialité des échanges transactionnels entre avocats
 Conformément aux us et coutumes de la profession d’avocat :
-a) nul ne peut se prévaloir d’échanges confidentiels;
 
+a) nul ne peut se prévaloir d’échanges confidentiels;
 b) sont confidentiels les échanges désignés comme tels par la mention « sous les réserves d’usage » ou ceux qui se rapportent à des propositions transactionnelles;
 c) la confidentialité est levée soit d’entente entre les parties, soit lorsqu’un accord complet a été trouvé entre elles.
 
@@ -174,8 +175,8 @@ Art. 26(2) Conditions d'admission au stage
 2 Avant de commencer son stage, l'avocat stagiaire doit prêter serment devant le Conseil d'Etat et demander son inscription au registre des avocats stagiaires.
 Art. 27(2) Serment professionnel
 Avant de requérir son inscription au registre des avocats stagiaires, la personne qui remplit les conditions de l'article 26, alinéa 1, prête devant le Conseil d'Etat le serment suivant :
-« Je jure ou je promets solennellement :
 
+« Je jure ou je promets solennellement :
 d'exercer ma profession dans le respect des lois et des usages professionnels avec honneur, dignité, conscience, indépendance et humanité;
 de ne jamais m'écarter du respect dû aux tribunaux et aux autorités;
 de n'employer sciemment, pour soutenir les causes qui me seront confiées, aucun moyen contraire à la vérité, de ne pas chercher à tromper les juges par aucun artifice, ni par
@@ -333,7 +334,6 @@ a) celui qui aura contrevenu aux prescriptions protégeant le port du titre d'av
 b) celui qui aura exercé la profession d'avocat en contrevenant à l'obligation d'être inscrit au tableau.
 
 Chapitre IX Dispositions d’exécution, droit transitoire et entrée en vigueur
-
 Art. 52 Règlement d’exécution
 Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution de la présente loi.
 Art. 53 Clause abrogatoire
@@ -395,7 +395,6 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 25. Art. 156 ch. 1 (extorsion et chantage avec plancher de 100 000 F)
 26. Art. 156 ch. 2 (extorsion et chantage par métier)
 27. Art. 156 ch. 3 (extorsion et chantage aggravés)
-
 28. Art. 156 ch. 4 (extorsion et chantage aggravés)
 29. Art. 158 ch. 1 al. 3 (gestion déloyale aggravée)
 30. Art. 158 ch. 2 (gestion déloyale avec abus du pouvoir de représentation et plancher de 100 000 F)
@@ -416,6 +415,7 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 45. Art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues)
 46. Art. 193 (abus de la détresse)
 47. Art. 195 (encouragement à la prostitution)
+
 48. Art. 221 al. 1 (incendie intentionnel)
 49. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
 50. Art. 223 ch. 1 al. 1 (explosion)
@@ -442,7 +442,6 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 71. Art. 266 (atteinte à l’indépendance de la Confédération)
 72. Art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse)
 73. Art. 267 ch. 1 (trahison diplomatique)
-
 74. Art. 271 ch. 1 in fine et ch. 2 (actes exécutés sans droit pour un Etat étranger)
 75. Art. 272 ch. 2 (service de renseignements politiques)
 76. Art. 273 (service de renseignements économiques – cas graves)
@@ -463,6 +462,7 @@ Liste des infractions devant être considérées comme graves au sens de l’art
 91. Art. 322 septies (corruption active d’agent public étranger)
 92. 19 ch. 2 LStup (avec plancher de la quantité de 70 g pour la cocaïne, de 120 g pour l’héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l’ecstasy)
 93. LCD (violation de la loi sur la concurrence déloyale avec plancher de 100 000 F)
+94. 90 al. 3 LCR (violation intentionnelle des règles fondamentales de la circulation) (10)
 
 RSG
 
@@ -502,8 +502,10 @@ Entrée en vigueur
 27.09.2011
 
 03.09.2012
+13.12.2012
 
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n.t. : 42/3, 51
@@ -515,7 +517,8 @@ n.t. : chap. IV, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33
 5. n. : 32/1 phr. 3
 6. n.t. : 7/a, 8
 7. n.t. : 18, 37/4, 38/2, 39/2, 40/3; a. : 50
-8. n. : 8A/4;
+8. n. : 8A/4, liste des infractions;
 n.t. : 8A/1, 8A/2, 33/1, 34, 36, 37, 39, 40;
 a. : 33/2, 38, 41
 9. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2)
+10. n. : ch. 94 (liste des infractions)
