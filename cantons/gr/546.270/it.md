@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/44444/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/44448/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -50,19 +50,19 @@ Forfait
 
 Forfait per mese
 fr.
-977.–
+986.–
 fr.
-1 495.–
+1 509.–
 fr.
-1 818.–
+1 834.–
 fr.
-2 092.–
+2 110.–
 
 1) CSC 110.100
 2) CSC 546.250
-3) Testo giusta DG del 14 dicembre 2010; entrato in vigore il 1° gennaio 2011
+3) Testo giusta DG del 6 novembre 2012; entrato in vigore il 1° gennaio 2013
 
-1.11.2012
+1.1.2013
 
 1
 
@@ -77,7 +77,7 @@ reddito
 
 fr.
 
-274.–
+276.–
 
 Art. 4
 1 1)
@@ -147,7 +147,7 @@ riconosciuto dal comune competente
 
 2
 
-1.11.2012
+1.1.2013
 
 Disposizioni esecutive della legge cantonale sull'assistenza
 
@@ -196,7 +196,7 @@ genitori non devono essere considerate, ad eccezione dei casi indicati
 1) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 2) Introduzione giusta DG del 24 gennaio 2012; entrata in vigore il 1° febbraio 2012
 
-1.11.2012
+1.1.2013
 
 3
 
@@ -262,7 +262,7 @@ dell'Amministrazione, CSC 170.310; entrato in vigore il 1° novembre 2012
 
 4
 
-1.11.2012
+1.1.2013
 
 Disposizioni esecutive della legge cantonale sull'assistenza
 
@@ -295,6 +295,6 @@ base alle presenti disposizioni esecutive.
 
 1) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
-1.11.2012
+1.1.2013
 
 5

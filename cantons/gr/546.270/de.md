@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/44444/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/44448/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -41,19 +41,19 @@ Haushaltsgrösse
 Pauschale pro Monat
 1 Person
 Fr.
-977.–
+986.–
 2 Personen
 Fr.
-1 495.–
+1 509.–
 3 Personen
 Fr.
-1 818.–
+1 834.–
 
 1) BR 110.100
 2) BR 546.250
-3) Fassung gemäss RB vom 14. Dezember 2010; am 1. Januar 2011 in Kraft getreten
+3) Fassung gemäss RB vom 6. November 2012; am 1. Januar 2013 in Kraft getreten
 
-01.11.2012
+01.01.2013
 
 1
 
@@ -72,9 +72,9 @@ Integrationszulage
 
 Pauschale pro Monat
 Fr.
-2 092.–
+2 110.–
 Fr.
-274.–
+276.–
 
 Art. 4
 1)Wird während der Unterstützung eine bezahlte Erwerbstätigkeit ausgeübt, aufgenommen oder der Umfang der Erwerbstätigkeit ausgeweitet, ist
@@ -137,7 +137,7 @@ Woche.
 
 2
 
-01.11.2012
+01.01.2013
 
 Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
 
@@ -188,7 +188,7 @@ Vermögenswert im Budget angerechnet.
 2) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 3) Einfügung gemäss RB vom 24. Januar 2012; am 1. Februar 2012 in Kraft getreten
 
-01.11.2012
+01.01.2013
 
 3
 
@@ -255,7 +255,7 @@ verordnung, BR 170.310; am 1. November 2012 in Kraft getreten.
 
 4
 
-01.11.2012
+01.01.2013
 
 Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
 
@@ -288,6 +288,6 @@ Laufende Unterstützungsfälle sind ab 1. März 2006 nach diesen Ausführungsbes
 
 1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 
-01.11.2012
+01.01.2013
 
 5
