@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.51"
 title: "Reglement betreffend das Naturschutzgebiet des Vanil-Noir"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28558/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6062"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 11 janvier 1983
 
 concernant la protection de la réserve du Vanil-Noir
-
 Préambule
 La région du Vanil-Noir présente, aussi bien par ses paysages d’une beauté
 remarquable que par sa faune et sa flore particulièrement riches, un grand
@@ -40,7 +39,6 @@ s’y rapporte.
 Règlement
 Art. 1
 1 La réserve du Vanil-Noir, déclarée « site naturel protégé », comprend les
-
 terrains situés à l’intérieur des deux périmètres figurant sur le plan 1)
 annexé.
 2 Elle comprend les propriétés de Pro Natura et celles pour lesquelles des
@@ -50,17 +48,18 @@ articles suivants du registre foncier :
 
 Réserve naturelle du Vanil-Noir – R
 
-–
-
-–
-
 721.2.51
+
+–
 
 Commune de Charmey :
 propriétés : 32b, 33, 51, 52, 676, 677, 683, 764, 765, 766, 767, 1488,
 1489, 1490, 1491 ;
 servitudes : 29, 30, 31, 32a, 34, 505, 506, 507a, 507b, 559, 560, 674,
 675, 678, 679, 680, 681, 682, 684, 685, 768, 769, 770, 771aa, 771ab.
+
+–
+
 Commune de Grandvillard :
 propriétés : 529, 618, 653, 697, 698, 699a, 699b, 700, 709, 710a, 710b.
 1) Non reproduit dans le RSF et la BDLF.
@@ -119,8 +118,8 @@ La surveillance de la réserve est réglée par l’article 9 de l’arrêté du
 Art. 9
 1 La personne qui contrevient à l’une des interdictions énoncées dans les
 
-articles 2, 4, 5 et 6 est passible d’une amende. La peine est prononcée par le
-préfet, conformément à la loi sur la justice.
+articles 2, 4, 5 et 6 est passible d’une amende. La poursuite et le jugement
+de ces infractions ont lieu conformément à la loi sur la justice.
 2 L’application des dispositions pénales prévues par la loi fédérale sur la
 protection de la nature et du paysage est réservée.
 Art. 10
@@ -129,7 +128,6 @@ du Vanil-Noir est abrogé.
 Art. 11
 1 Ce règlement entre en vigueur dès sa publication.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-
 imprimé en livrets.
 
 3
