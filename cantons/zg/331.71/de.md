@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "331.71"
 title: "Verordnung über den Vollzug der Schutzmassnahmen und Strafen gegenüber Jugendlichen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/331.71/versions/924/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/331.71/versions/1102/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21145"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug der Schutzmassnahmen und Strafen gegenüber Juge
 
 (VVJ)
 
-Vom 20. November 2007 (Stand 1. Januar 2011)
+Vom 20. November 2007 (Stand 1. Januar 2013)
 
 Das Obergericht des Kantons Zug,
 
@@ -81,7 +81,7 @@ beschliesst:
 
 <sup>1</sup> Die Jugendanwältin bzw. der Jugendanwalt vollzieht und überwacht ambulant und stationär angeordnete Schutzmassnahmen gemäss Art. 12 ff. JStG. Sie bzw. er prüft jährlich, ob und wann die Massnahme aufgehoben werden kann (Art. 19 JStG).
 
-<sup>2</sup> Die Jugendanwältin bzw. der Jugendanwalt macht der Vormundschaftsbehörde gemäss Art. 19 Abs. 3 JStG rechtzeitig Mitteilung, wenn bei der Aufhebung der Massnahme eine vormundschaftliche Massnahme angezeigt ist.
+<sup>2</sup> Die Jugendanwältin bzw. der Jugendanwalt macht der Kindes- und Erwachsenenschutzbehörde (KESB) gemäss Art. 19 Abs. 3 JStG[^4] rechtzeitig Mitteilung, wenn bei der Aufhebung der Massnahme eine Massnahme des Kindes- oder Erwachsenenschutzrechts angezeigt ist. \*
 
 ###### § 10 \* Vollzugskosten und Beiträge
 
@@ -125,6 +125,7 @@ GS 29, 413
 | 21.12.2010 | 01.01.2011 | § 7 Abs. 2 | geändert | GS 30, 841 |
 | 21.12.2010 | 01.01.2011 | § 10 | totalrevidiert | GS 30, 841 |
 | 21.12.2010 | 01.01.2011 | § 11 | aufgehoben | GS 30, 841 |
+| 27.11.2012 | 01.01.2013 | § 9 Abs. 2 | geändert | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -139,9 +140,11 @@ GS 29, 413
 | § 4 Abs. 2 | 21.12.2010 | 01.01.2011 | geändert | GS 30, 841 |
 | § 5 Abs. 3 | 21.12.2010 | 01.01.2011 | geändert | GS 30, 841 |
 | § 7 Abs. 2 | 21.12.2010 | 01.01.2011 | geändert | GS 30, 841 |
+| § 9 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 10 | 21.12.2010 | 01.01.2011 | totalrevidiert | GS 30, 841 |
 | § 11 | 21.12.2010 | 01.01.2011 | aufgehoben | GS 30, 841 |
 
 [^1]: BGS 161.1
 [^2]: SR 311.1
 [^3]: SR 312.1
+[^4]: SR 311.1
