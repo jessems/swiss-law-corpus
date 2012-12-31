@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2011-02-02"
-source: "https://zh.odat.ch/cc/211.1-074.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/211.1-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -27,8 +27,8 @@ beschliesst:
 Dieses Gesetz
 
 - a. regelt die Organisation der Behörden und deren Zuständigkeit in Zivil- und Strafverfahren,
-- b. enthält die zur Ausführung der Schweizerischen Zivilprozessordnung (ZPO) vom 19. Dezember 2008 <sup>25</sup> , der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007 <sup>30</sup> und der Schweizerischen Jugendstrafprozessordnung (JStPO) vom 20. März 2009<sup>31</sup> notwendigen Verfahrensvorschriften,
-- c. bestimmt die zuständigen Gerichte in besonderen Verfahren gestützt auf das ZGB <sup>22</sup> und regelt das von diesen anzuwendende Verfahren,
+- b. enthält die zur Ausführung der Schweizerischen Zivilprozessordnung (ZPO) vom 19. Dezember 2008[^5], der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^6] und der Schweizerischen Jugendstrafprozessordnung (JStPO) vom 20. März 2009[^7] notwendigen Verfahrensvorschriften,
+- c. bestimmt die zuständigen Gerichte in besonderen Verfahren gestützt auf das ZGB[^8] und regelt das von diesen anzuwendende Verfahren,
 - d. regelt die Zuständigkeit der Gerichte für Anordnungen der freiwilligen Gerichtsbarkeit (Art. 1 lit. b ZPO),
 - e. bestimmt die zuständigen Gerichte bei Zwangsmassnahmen in bestimmten Bereichen des Verwaltungsrechts,
 - f. regelt die Justizverwaltung der obersten kantonalen Gerichte.
@@ -58,7 +58,7 @@ Der Sitz der Bezirksgerichte befindet sich am Bezirkshauptort. Das Obergericht h
 
 ###### § 5 Wahl
 
-Das Gesetz über die politischen Rechte vom 1. September 2003 (GPR)[^5] regelt das Wahlverfahren, die Wählbarkeit, den Amtszwang und die Amtsdauer der Richterinnen und Richter, soweit dieses Gesetz nichts anderes bestimmt.
+Das Gesetz über die politischen Rechte vom 1. September 2003 (GPR)[^9] regelt das Wahlverfahren, die Wählbarkeit, den Amtszwang und die Amtsdauer der Richterinnen und Richter, soweit dieses Gesetz nichts anderes bestimmt.
 
 ###### § 6 Nebenbeschäftigungen der Richter
 
@@ -113,7 +113,7 @@ Das Bezirksgericht wählt nach seiner Gesamterneuerung auf seine Amtsdauer aus s
 
 <sup>1</sup> Das Obergericht kann auf Antrag eines Bezirksgerichts Ersatzmitglieder ernennen. Es bestimmt deren Befugnisse.
 
-<sup>2</sup> Als Ersatzmitglied kann ernannt werden, wer in der Schweiz politischen Wohnsitz gemäss Art. 3 des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976<sup>21</sup> hat.
+<sup>2</sup> Als Ersatzmitglied kann ernannt werden, wer in der Schweiz politischen Wohnsitz gemäss Art. 3 des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976[^10] hat.
 
 ###### § 12 Wahl der Beisitzenden der Arbeitsgerichte
 
@@ -186,8 +186,8 @@ Das Bezirksgericht entscheidet erstinstanzlich Streitigkeiten, für die das orde
 - a. Streitigkeiten aus dem Arbeitsverhältnis zwischen Arbeitgebenden und Arbeitnehmenden,
 - b. Streitigkeiten zwischen Verleihenden und Arbeitnehmenden,
 - c. Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittlerinnen oder Vermittlern und Stellensuchenden,
-- d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. März 1995 <sup>20</sup>,
-- e. Streitigkeiten nach dem Mitwirkungsgesetz vom 17. Dezember 1993 <sup>36</sup> (Art. 243 Abs. 2 lit. e ZPO).
+- d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. März 1995[^11],
+- e. Streitigkeiten nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^12] (Art. 243 Abs. 2 lit. e ZPO).
 
 <sup>2</sup> Ist für eine Streitigkeit auch ein anderes Gericht zuständig, können die Parteien schriftlich dessen Zuständigkeit vereinbaren. Der Ausschluss des Arbeitsgerichts darf nicht im Voraus vereinbart werden.
 
@@ -195,10 +195,10 @@ Das Bezirksgericht entscheidet erstinstanzlich Streitigkeiten, für die das orde
 
 <sup>1</sup> Das Mietgericht entscheidet erstinstanzlich Streitigkeiten
 
-- a. aus Miet- (Art. 253 a OR <sup>23</sup> ) und aus Pachtverhältnissen (Art. 276 OR <sup>23</sup> ) für Wohn- und Geschäftsräume,
+- a. aus Miet- (Art. 253 a OR[^13]) und aus Pachtverhältnissen (Art. 276 OR[^13]) für Wohn- und Geschäftsräume,
 - b. aus landwirtschaftlicher Pacht gemäss Art. 17 Abs. 2, 26 und 28 des Bundesgesetzes vom 4. Oktober 1985 über die landwirtschaftliche Pacht
 
-<sup>24</sup>.
+<sup>25</sup>.
 
 <sup>2</sup> Ist für eine Streitigkeit auch ein anderes Gericht zuständig, können die Parteien schriftlich dessen Zuständigkeit vereinbaren. Der Ausschluss des Mietgerichts darf nicht im Voraus vereinbart werden.
 
@@ -217,7 +217,7 @@ Das Bezirksgericht entscheidet als Jugendgericht gemäss JStPO.
 Das Einzelgericht entscheidet erstinstanzlich über:
 
 - a. Streitigkeiten im vereinfachten Verfahren gemäss Art. 243 ZPO, die nicht einer anderen Instanz zugewiesen sind,
-- b. Klagen aus dem SchKG <sup>26</sup> gemäss Art. 198 lit. e Ziff. 2–8 ZPO,
+- b. Klagen aus dem SchKG[^14] gemäss Art. 198 lit. e Ziff. 2–8 ZPO,
 - c. Angelegenheiten und Streitigkeiten im summarischen Verfahren (2. Teil, 5. Titel ZPO, Art. 248 ff. ZPO), die keiner anderen Instanz zugewiesen sind,
 - d. besondere eherechtliche Verfahren, Kinderbelange in familienrechtlichen Angelegenheiten, Verfahren bei eingetragener Partnerschaft (2. Teil 6.–8. Titel ZPO, Art. 271 ff. ZPO) und Klagen aus Verwandtenunterstützung,
 - e. die Vollstreckung (2. Teil 10. Titel ZPO), insbesondere die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Entscheide.
@@ -237,9 +237,9 @@ Die Präsidentin oder der Präsident des Mietgerichts entscheidet als Einzelgeri
 - a. Übertretungen,
 - b. Verbrechen und Vergehen, ausser die Staatsanwaltschaft beantragt:
   - 1. eine Freiheitsstrafe von mehr als einem Jahr,
-  - 2. eine Verwahrung nach Art. 64 StGB <sup>28</sup>,
-- 3. eine Behandlung von psychischen Störungen nach Art. 59 StGB <sup>28</sup>,
-- 4. eine Massnahme für junge Erwachsene nach Art. 61 StGB <sup>28</sup> oder
+  - 2. eine Verwahrung nach Art. 64 StGB[^15],
+  - 3. eine Behandlung von psychischen Störungen nach Art. 59 StGB[^15],
+  - 4. eine Massnahme für junge Erwachsene nach Art. 61 StGB[^15] oder
 - 5. einen Freiheitsentzug von mehr als einem Jahr bei gleichzeitig zu widerrufenden bedingten Sanktionen,
   - c. Einsprachen gegen Straf- und Einziehungsbefehle.
 
@@ -260,11 +260,9 @@ Die Präsidentin oder der Präsident des Jugendgerichts beurteilt als Einzelgeri
 
 <sup>3</sup> Das Obergericht regelt den Einsatz in einer Verordnung.
 
-###### § 30 Weitere Zuständigkeiten – a. Fürsorgerische Freiheitsentziehung
+###### § 30[^16] Weitere Zuständigkeiten – a. Fürsorgerische Unterbringung
 
-Das Einzelgericht entscheidet im Rahmen der fürsorgerischen Freiheitsentziehung über Begehren um gerichtliche Beurteilung der Einweisung, der Ablehnung des Entlassungsgesuches, der Zurückbehaltung oder der Rückversetzung in die Anstalt (Art. 314 a, 397 a– 397 f, 405 a, 406 ZGB<sup>22</sup>
-
-und § 117 i EG zum ZGB[^6]).
+Das Einzelgericht entscheidet gemäss § 62 des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (EG KESR)[^17] über Beschwerden betreffend fürsorgerische Unterbringung (Art. 426 ff. ZGB[^8]).
 
 ###### § 31 b. Rechtshilfe
 
@@ -276,20 +274,18 @@ und § 117 i EG zum ZGB[^6]).
 
 ###### § 32 c. Amtshilfe an Schiedsgerichte
 
-Dem Einzelgericht obliegen die Amtshilfe gemäss Art. 183 Abs. 2, Art. 184 Abs. 2 und Art. 185 des Bundesgesetzes vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)<sup>27</sup>
-
-sowie die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen (Art. 356 Abs. 2 lit. c ZPO).
+Dem Einzelgericht obliegen die Amtshilfe gemäss Art. 183 Abs. 2, Art. 184 Abs. 2 und Art. 185 des Bundesgesetzes vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)[^18] sowie die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen (Art. 356 Abs. 2 lit. c ZPO).
 
 ###### § 33 d. Zwangsmassnahmen des Verwaltungsrechts
 
-<sup>1</sup> Das Einzelgericht ist Haftrichterin oder -richter gemäss Gewaltschutzgesetz vom 19. Juni 2006[^7] und gemäss Polizeigesetz vom 23. April 2007[^8].
+<sup>1</sup> Das Einzelgericht ist Haftrichterin oder -richter gemäss Gewaltschutzgesetz vom 19. Juni 2006[^19] und gemäss Polizeigesetz vom 23. April 2007[^20].
 
 <sup>2</sup> Die Mitglieder der Bezirksgerichte sind für die Funktion als Haftrichterin und -richter im ganzen Kantonsgebiet einsetzbar. Das Obergericht kann für dieselbe Funktion Ersatzmitglieder für das ganze Kantonsgebiet einsetzen.
 
 <sup>3</sup> Das Einzelgericht am Bezirksgericht Zürich
 
 - a. entscheidet, wenn das Bundesrecht die richterliche Anordnung oder Überprüfung ausländerrechtlicher Zwangsmassnahmen vorsieht,
-- b. ist Haftrichterin oder -richter gemäss Gesetz über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 18. Mai 2009[^9].
+- b. ist Haftrichterin oder -richter gemäss Gesetz über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 18. Mai 2009[^21].
 
 ## 3. Abschnitt: Das Obergericht
 
@@ -311,7 +307,7 @@ Der Kantonsrat legt die Zahl der Ersatzmitglieder fest. Für die Wahl der Hälft
 
 <sup>1</sup> Der Kantonsrat legt die Zahl der Handelsrichterinnen und -richter fest.
 
-<sup>2</sup> Die Kantonsratskommission gemäss Art. 75 Abs. 1 Satz 2 KV[^10] schreibt die Stellen öffentlich aus und prüft die Kandidaturen.
+<sup>2</sup> Die Kantonsratskommission gemäss Art. 75 Abs. 1 Satz 2 KV[^22] schreibt die Stellen öffentlich aus und prüft die Kandidaturen.
 
 <sup>3</sup> Wählbar ist, wer in einem Unternehmen als Inhaberin oder Inhaber oder in leitender Stellung tätig ist oder während mindestens zehn Jahren eine solche Stellung bekleidet hat.\*
 
@@ -342,13 +338,13 @@ Der Kantonsrat regelt die Entlöhnung der Mitglieder und die Entschädigung der 
 
 Das Obergericht stellt die Generalsekretärin oder den Generalsekretär, die stellvertretenden Generalsekretärinnen oder -sekretäre, die Leitenden und die übrigen Gerichtsschreiberinnen oder -schreiber sowie das administrative Personal an.
 
-\* Aufgehoben durch Urteil des Bundesgerichts
+\* Aufgehoben durch BGE 137 I 77 (Urteil des Bundesgerichts
 
 1C_415/2010
 
 vom
 
-2. Februar 2011.
+2. Februar 2011).
 
 ###### § 42 Verordnung über die Organisation
 
@@ -391,10 +387,8 @@ Das Obergericht ist das zuständige Gericht gemäss Art. 356 Abs. 1 und Abs. 2 l
 Ein Mitglied des Obergerichts
 
 - a. ist unter Vorbehalt der Zuständigkeit gemäss § 29 Zwangsmassnahmengericht gemäss StPO und JStPO,
-- b. entscheidet ausserhalb von Strafverfahren über die invasive Probenahme und die Analyse der Probe zur Erstellung eines DNA-Profils gemäss Art. 7 Abs. 3 lit. b des DNA-Profil-Gesetzes vom 20. Juni 2003 <sup>32</sup>,
-- c. ist Genehmigungsbehörde gemäss Art. 3 Abs. 4 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF)
-
-<sup>35</sup>.
+- b. entscheidet ausserhalb von Strafverfahren über die invasive Probenahme und die Analyse der Probe zur Erstellung eines DNA-Profils gemäss Art. 7 Abs. 3 lit. b des DNA-Profil-Gesetzes vom 20. Juni 2003[^23],
+- c. ist Genehmigungsbehörde gemäss Art. 3 Abs. 4 des Bundesgesetzes betreffend die Überwachung des Post- und Fernmeldeverkehrs vom 6. Oktober 2000 (BÜPF)[^24].
 
 ###### § 48 Als Rechtsmittelinstanz – a. In Zivilsachen
 
@@ -406,19 +400,19 @@ Das Obergericht ist Berufungsgericht und Beschwerdeinstanz gemäss StPO und JStP
 
 ###### § 50 c. In besonderen Verfahren gestützt auf das ZGB
 
-Das Obergericht entscheidet Rechtsmittel gegen
+Das Obergericht entscheidet Rechtsmittel gegen[^16]
 
-- a. familienrechtliche Entscheide der Bezirksräte (§ 56 b EG zum ZGB[^6]),
-- b. Entscheide des Einzelgerichts gemäss § 30 (fürsorgerische Freiheitsentziehung),
-- c. Entscheide der zuständigen Direktion des Regierungsrates über Namensänderungen (§ 45 EG zum ZGB[^6]).
+- a. Entscheide des Einzelgerichts gemäss § 30 (fürsorgerische Unterbringung),
+- b. Entscheide des Bezirksrates als Beschwerdeinstanz gegen Entscheide der Kindes- und Erwachsenenschutzbehörde (KESB; § 63 EG KESR[^17]),
+- c. Entscheide der zuständigen Direktion des Regierungsrates über Namensänderungen (§ 45 EG zum ZGB <sup>15</sup>).
 
 ###### § 51 d. In verwaltungsrechtlichen Verfahren
 
 <sup>1</sup> Das Obergericht entscheidet Rechtsmittel gegen Entscheide der Bezirksgerichte gestützt auf materielles Verwaltungsrecht, sofern dieses oder ein anderes Gesetz nichts anderes bestimmen.
 
-<sup>2</sup> Entscheide gemäss § 47 lit. b können beim Obergericht mit Beschwerde nach den Bestimmungen des VRG[^11] angefochten werden.
+<sup>2</sup> Entscheide gemäss § 47 lit. b können beim Obergericht mit Beschwerde nach den Bestimmungen des VRG8 angefochten werden.
 
-<sup>3</sup> Das Obergericht ist Beschwerdeinstanz gemäss Art. 3 Abs. 4 BÜPF<sup>35</sup> . Auf das Verfahren finden die Bestimmungen des VRG[^11] ergänzend Anwendung.
+<sup>3</sup> Das Obergericht ist Beschwerdeinstanz gemäss Art. 3 Abs. 4 BÜPF[^24]. Auf das Verfahren finden die Bestimmungen des VRG[^25] ergänzend Anwendung.
 
 # 3. Teil: Schlichtungsbehörden
 
@@ -462,7 +456,7 @@ Die Friedensrichterin oder der Friedensrichter ist Schlichtungsbehörde gemäss 
 
 ###### § 58 Amtskreis
 
-Im Kanton besteht eine Paritätische Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995<sup>20</sup>.
+Im Kanton besteht eine Paritätische Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^11].
 
 ###### § 59 Organisation, Wahl
 
@@ -482,7 +476,7 @@ Die Schlichtungsbehörde wird für jede Verhandlung mit der oder dem Vorsitzende
 
 ###### § 62 Zuständigkeit
 
-Die Schlichtungsbehörde ist zuständig für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995<sup>20</sup>.
+Die Schlichtungsbehörde ist zuständig für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^11].
 
 ## 4. Abschnitt: Paritätische Schlichtungsbehörden in Miet- und Pachtsachen
 
@@ -511,7 +505,7 @@ Jeder Bezirk hat eine Paritätische Schlichtungsbehörde in Miet- und Pachtsache
 
 <sup>1</sup> Die Schlichtungsbehörde ist zuständig für Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen.
 
-<sup>2</sup> Sie behandelt Gesuche um Hinterlegung von Miet- und Pachtzinsen gestützt auf Art. 259 g und 288 OR<sup>23</sup> . Hinterlegungsstelle ist die Kasse des Bezirksgerichts.
+<sup>2</sup> Sie behandelt Gesuche um Hinterlegung von Miet- und Pachtzinsen gestützt auf Art. 259 g und 288 OR[^13]. Hinterlegungsstelle ist die Kasse des Bezirksgerichts.
 
 # 4. Teil: Justizverwaltung sowie Aufsicht über Gerichte, Schlichtungsbehörden und weitere Behörden
 
@@ -575,12 +569,12 @@ Die gerichtsübergreifenden Justizverwaltungsorgane sind für die Justizverwaltu
 
 <sup>1</sup> Der Plenarausschuss erlässt Verordnungen
 
-- a. gemäss § 56 Abs. 3 des Personalgesetzes vom 27. September 1998[^12],
-- b. über die Entschädigung der Zeuginnen, Zeugen, Auskunftspersonen und Sachverständigen[^13],
-- c. über die Gerichtsauditorinnen und -auditoren[^14],
-- d. betreffend die Information über Gerichtsverfahren und die Akteneinsicht Dritter[^15].
+- a. gemäss § 56 Abs. 3 des Personalgesetzes vom 27. September 1998[^26],
+- b. über die Entschädigung der Zeuginnen, Zeugen, Auskunftspersonen und Sachverständigen[^27],
+- c. über die Gerichtsauditorinnen und -auditoren[^28],
+- d. betreffend die Information über Gerichtsverfahren und die Akteneinsicht Dritter[^29].
 
-<sup>2</sup> Der Plenarausschuss und der Regierungsrat können über das Dolmetscherwesen eine Verordnung[^16] erlassen.
+<sup>2</sup> Der Plenarausschuss und der Regierungsrat können über das Dolmetscherwesen eine Verordnung[^30] erlassen.
 
 ###### § 74 c. Verwaltungskommission
 
@@ -592,11 +586,11 @@ Die gerichtsübergreifenden Justizverwaltungsorgane sind für die Justizverwaltu
 
 ###### § 75 Controlling und Rechnungslegung, Ausgabenbewilligung
 
-<sup>1</sup> Die Gerichte sind dem Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^17] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Gerichte sind dem Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006<sup>20</sup> und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
 <sup>2</sup> Das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht führen je eine eigene Rechnung. Sie unterbreiten dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss der Rechnung.
 
-<sup>3</sup> Sie sind bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 CRG[^17] gelten sinngemäss.
+<sup>3</sup> Sie sind bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 CRG<sup>20</sup> gelten sinngemäss.
 
 ### C. Obergericht und Bezirksgerichte
 
@@ -751,7 +745,7 @@ Bussen, die von einer Gemeindebehörde ausgefällt und eingetrieben werden, fall
 - a. die Verteilung der erfassten Straftaten auf die Bezirke,
 - b. den Einwohnerbestand und die Bevölkerungsentwicklung in den Bezirken.
 
-<sup>3</sup> Das Gesetz über die politischen Rechte[^5] regelt das Wahlverfahren, die Wählbarkeit, den Amtszwang und die Amtsdauer der ordentlichen Staatsanwältinnen und -anwälte.
+<sup>3</sup> Das Gesetz über die politischen Rechte[^9] regelt das Wahlverfahren, die Wählbarkeit, den Amtszwang und die Amtsdauer der ordentlichen Staatsanwältinnen und -anwälte.
 
 ###### § 95 Ausserordentliche Staatsanwälte und stellvertretende Staatsanwälte
 
@@ -771,7 +765,7 @@ Der Regierungsrat ernennt aus dem Kreis der ordentlichen und ausserordentlichen 
 
 <sup>1</sup> Die Oberstaatsanwaltschaft erteilt das Wahlfähigkeitszeugnis an Bewerberinnen oder Bewerber, die
 
-- a. ein juristisches Studium gemäss Art. 7 Abs. 1 lit. a des Anwaltsgesetzes vom 23. Juni 2000 (BGFA) <sup>37</sup> abgeschlossen haben,
+- a. ein juristisches Studium gemäss Art. 7 Abs. 1 lit. a des Anwaltsgesetzes vom 23. Juni 2000 (BGFA)[^31] abgeschlossen haben,
 - b. über mehrjährige Berufstätigkeit in Rechtspflege oder Advokatur in der Schweiz verfügen und
 - c. sich während einer einjährigen Kandidatur bei einer Staatsanwaltschaft bewährt oder eine Fähigkeitsprüfung bestanden haben.
 
@@ -779,7 +773,7 @@ Der Regierungsrat ernennt aus dem Kreis der ordentlichen und ausserordentlichen 
 
 <sup>3</sup> In besonderen Fällen kann die Oberstaatsanwaltschaft der Bewerberin oder dem Bewerber die Kandidatur oder die Fähigkeitsprüfung ganz oder teilweise erlassen, wenn diese oder dieser auf gleichwertige andere Weise den Nachweis für die Fähigkeit und Eignung zur pflichtgemässen Amtsführung erbringt.
 
-<sup>4</sup> Die für das Justizwesen zuständige Direktion entzieht einer Staatsanwältin oder einem Staatsanwalt das Wahlfähigkeitszeugnis vorübergehend oder dauernd, wenn diese oder dieser gestützt auf §§ 19 oder 22 des Personalgesetzes[^12] entlassen wird. Eine Wiedererteilung ist möglich.
+<sup>4</sup> Die für das Justizwesen zuständige Direktion entzieht einer Staatsanwältin oder einem Staatsanwalt das Wahlfähigkeitszeugnis vorübergehend oder dauernd, wenn diese oder dieser gestützt auf §§ 19 oder 22 des Personalgesetzes[^26] entlassen wird. Eine Wiedererteilung ist möglich.
 
 ###### § 99 c. Gebühren
 
@@ -791,7 +785,7 @@ Der Regierungsrat ernennt aus dem Kreis der ordentlichen und ausserordentlichen 
 
 Der Regierungsrat regelt durch Verordnung folgende Bereiche näher:
 
-- a. Erteilung und Entzug des Wahlfähigkeitszeugnisses[^18], insbesondere hinsichtlich Kandidatur und Fähigkeitsprüfung sowie der Verfahren,
+- a. Erteilung und Entzug des Wahlfähigkeitszeugnisses[^32], insbesondere hinsichtlich Kandidatur und Fähigkeitsprüfung sowie der Verfahren,
 - b. Zusammensetzung, Organisation und Besetzung der Prüfungskommission.
 
 ###### § 101 Assistenzstaatsanwälte
@@ -868,9 +862,9 @@ Der Regierungsrat legt den Amtskreis der Jugendanwaltschaften fest und bestimmt 
 
 ###### § 110 Zuständigkeit – a. Jugendanwälte
 
-<sup>1</sup> Die Jugendanwältinnen und -anwälte üben die durch die JStPO und Art. 3 Abs. 2 des Jugendstrafgesetzes (JStG)<sup>29</sup> der Untersuchungsbehörde übertragenen Aufgaben aus.
+<sup>1</sup> Die Jugendanwältinnen und -anwälte üben die durch die JStPO und Art. 3 Abs. 2 des Jugendstrafgesetzes (JStG)<sup>30</sup> der Untersuchungsbehörde übertragenen Aufgaben aus.
 
-<sup>2</sup> Führt die Jugendanwältin oder der Jugendanwalt ein Verfahren gemäss Art. 3 Abs. 2 JStG<sup>29</sup> , richten sich die Kompetenzen nach Art. 352 StPO.
+<sup>2</sup> Führt die Jugendanwältin oder der Jugendanwalt ein Verfahren gemäss Art. 3 Abs. 2 JStG<sup>30</sup> , richten sich die Kompetenzen nach Art. 352 StPO.
 
 <sup>3</sup> Die stellvertretenden Jugendanwältinnen und -anwälte können keine
 
@@ -1075,8 +1069,8 @@ Endentscheide in der Sache unterzeichnen im ordentlichen und vereinfachten Verfa
 
 Das Einzelgericht gemäss § 24 ist die zuständige Behörde für
 
-- a. die Anordnung des Inventars und die Sicherstellung bei Nacherbeneinsetzung (Art. 490 ZGB <sup>22</sup>),
-- b. Massregeln zur Sicherung des Erbganges (Art. 551 ZGB), insbesondere Siegelung und Inventarisation, soweit dies nicht Sache der Vormundschaftsbehörde ist (Art. 552 und 553 ZGB, § 125 EG zum ZGB[^6]), sowie Anordnung von Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555 ZGB),
+- a. die Anordnung des Inventars und die Sicherstellung bei Nacherbeneinsetzung (Art. 490 ZGB[^8]),
+- b. [^16] Massregeln zur Sicherung des Erbganges (Art. 551 ZGB), soweit dies nicht Sache der KESB ist (§ 125 Abs. 2 EG ZGB <sup>15</sup> ), sowie die Anordnung von Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555 ZGB),
 - c. die Eröffnung von letztwilligen Verfügungen und Erbverträgen sowie die Benachrichtigung der Willensvollstreckerin oder des Willensvollstreckers (Art. 556–558 und 517 ZGB),
 - d. die Ausstellung des Erbscheines an gesetzliche und eingesetzte Erbinnen und Erben (Art. 559 ZGB),
 - e. die Entgegennahme von Ausschlagungserklärungen und die erforderlichen Anordnungen (Art. 570 und 574–576 ZGB),
@@ -1086,7 +1080,7 @@ Das Einzelgericht gemäss § 24 ist die zuständige Behörde für
 - i. die Mitwirkung bei der Teilung der Erbschaft und die Losbildung (Art. 609 und 611 ZGB),
 - j. die Versteigerungs- oder Teilungsart vor Anhebung des Erbteilungsprozesses (Art. 612 und 613 ZGB),
 - k. die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB,
-- l. Streitigkeiten gemäss § 271 EG zum ZGB[^6].
+- l. [^16] Streitigkeiten gemäss § 271 EG ZGB.
 
 ###### § 138 b. Beauftragung Dritter
 
@@ -1104,7 +1098,7 @@ Das Einzelgericht gemäss § 24 ist die zuständige Behörde für
 
 Das Einzelgericht gemäss § 24 ist die zuständige Behörde für
 
-- a. das Vorverfahren bei Gewährleistung im Viehhandel (Art. 202 OR <sup>23</sup>),
+- a. das Vorverfahren bei Gewährleistung im Viehhandel (Art. 202 OR[^13]),
 - b. den Verkauf bei Beanstandung übersandter Kaufgegenstände (Art. 204 OR),
 - c. den Verkauf und die Versteigerung von Kommissionsgut (Art. 427 und 435 OR),
 - d. den Verkauf und die Hinterlegung von Frachtgut (Art. 444, 445 und 453 OR),
@@ -1189,7 +1183,7 @@ Die Annahme einer amtlich zugestellten Erklärung darf nicht verweigert werden. 
 
 ###### § 151 Mitteilungsrechte und -pflichten
 
-<sup>1</sup> Strafbehörden dürfen andere Behörden über von ihnen geführte Verfahren informieren, wenn die Voraussetzungen von § 17 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^19] erfüllt sind.
+<sup>1</sup> Strafbehörden dürfen andere Behörden über von ihnen geführte Verfahren informieren, wenn die Voraussetzungen von § 17 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^33] erfüllt sind.
 
 <sup>2</sup> Mitteilungsrechte und -pflichten nach besonderen Bestimmungen bleiben vorbehalten.
 
@@ -1300,12 +1294,12 @@ Der Regierungsrat regelt die personalrechtliche Stellung der verdeckten Ermittle
 
 ###### § 168 Antragsrecht bei Vernachlässigung von Unterhaltspflichten
 
-Bei Vernachlässigung von Unterhaltspflichten können gemäss Art. 217 Abs. 2 StGB Strafantrag stellen:
+Bei Vernachlässigung von Unterhaltspflichten können gemäss Art. 217 Abs. 2 StGB Strafantrag stellen:[^16]
 
-- a. die zuständige Vormundschaftsbehörde,
+- a. die zuständige KESB,
 - b. die kostentragende Fürsorgebehörde,
 - c. die für das Sozialwesen zuständige Direktion,
-- d. die Bezirksjugendsekretariate.
+- d. die Jugendhilfestellen.
 
 ### H. Berufungsanmeldung
 
@@ -1319,7 +1313,7 @@ Staatsanwältinnen und -anwälte sowie Jugendanwältinnen und -anwälte, die gem
 
 ###### § 170
 
-<sup>1</sup> Der Regierungsrat übt die Befugnisse aus, welche die Bundesgesetzgebung über Ordnungsbussen im Strassenverkehr<sup>33, 34</sup> den Kantonen zuweist.
+<sup>1</sup> Der Regierungsrat übt die Befugnisse aus, welche die Bundesgesetzgebung über Ordnungsbussen im Strassenverkehr[^34]<sup>, 35</sup> den Kantonen zuweist.
 
 <sup>2</sup> Er legt die Anforderungen fest, denen die Gemeinden und ihre Polizeien zu genügen haben, um neben der Kantonspolizei zur Erhebung von Ordnungsbussen im Strassenverkehr durch die Mitarbeitenden ihrer Polizei berechtigt zu sein. Er bezeichnet die Gemeinden, die diese Voraussetzungen erfüllen.
 
@@ -1366,148 +1360,19 @@ Von einer Ordnungsbusse wird abgesehen und eine Verzeigung erstattet, wenn
 
 ## 5. Abschnitt: Besondere Verfahren gestützt auf das ZGB
 
-### A. Ergänzendes Recht
+###### § 176[^16] Entscheide betreffend Namensänderungen
 
-###### § 176
+<sup>1</sup> Gegen Entscheide der zuständigen Direktion des Regierungsrates betreffend Namensänderungen sind die Rechtsmittel der ZPO zulässig.
 
-Die allgemeinen Bestimmungen der ZPO und die für den Zivilprozess geltenden Verfahrensbestimmungen dieses Gesetzes sind ergänzend anwendbar.
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der ZPO und den für den Zivilprozess geltenden Verfahrensbestimmungen dieses Gesetzes.
 
-### B. Fürsorgerische Freiheitsentziehung
+§§ 177–186.<sup>40</sup>
 
-###### § 177 Örtliche Zuständigkeit
-
-Das Gesuch um gerichtliche Beurteilung der fürsorgerischen Freiheitsentziehung ist beim Gericht am Ort der Anstalt einzureichen. Liegt die Anstalt ausserhalb des Kantons, ist das Gesuch am Sitz der einweisenden Behörde oder am Wohnsitz der betroffenen Person zu stellen.
-
-###### § 178 Wirkung des Gesuchs auf die Behandlung
-
-Wer bei der Einweisung ein Gesuch um gerichtliche Beurteilung ankündigt oder nach der Einweisung ein solches einreicht, darf grundsätzlich nicht gegen seinen Willen behandelt werden. Ist in Notfällen, insbesondere bei Selbst- oder Fremdgefährdung, eine Behandlung unumgänglich, muss sie verhältnismässig sein und umgehend dokumentiert werden.
-
-###### § 179 Erstinstanzliches Verfahren – a. Allgemeines
-
-<sup>1</sup> Das Gericht zieht sofort nach Eingang des Begehrens die Akten bei. Es stellt das Begehren unverzüglich den Verfahrensbeteiligten zu und gibt ihnen den Termin der Hauptverhandlung bekannt. Es kann den Verfahrensbeteiligten eine kurze Frist zur Stellungnahme ansetzen. Das Verfahren darf dadurch nicht verzögert werden.
-
-<sup>2</sup> Das Gericht entscheidet nach Eingang der Akten unverzüglich über Begehren betreffend vorsorgliche Massnahmen und aufschiebende Wirkung sowie von Amtes wegen über die Bestellung einer Rechtsbeiständin oder eines Rechtsbeistands.
-
-<sup>3</sup> Es verlangt keinen Kostenvorschuss.
-
-###### § 180 b. Untersuchungsmaxime
-
-<sup>1</sup> Das Gericht stellt den Sachverhalt von Amtes wegen fest.
-
-<sup>2</sup> Es holt das Gutachten gemäss Art. 397 e Ziff. 5 ZGB vor der Hauptverhandlung ein.
-
-###### § 181 c. Persönliche Befragung und Hauptverhandlung
-
-<sup>1</sup> Spätestens vier Arbeitstage nach Eingang des Gesuchs befragt das Gericht die betroffene Person persönlich und führt in der Regel die Hauptverhandlung durch.
-
-<sup>2</sup> Kann die betroffene Person aus gesundheitlichen Gründen nicht persönlich befragt werden oder verweigert sie die Aussage, entscheidet das Gericht aufgrund der Akten.
-
-###### § 182 d. Entscheid, Verfahrensbeteiligte
-
-<sup>1</sup> Das Gericht fällt unmittelbar nach der Hauptverhandlung den Entscheid, sofern keine dringenden Beweise abzunehmen sind. Es berücksichtigt dabei die Vorbringen der Verfahrensbeteiligten.
-
-<sup>2</sup> Als Verfahrensbeteiligte gelten:
-
-- a. die betroffene Person,
-- b. die Anstaltsleitung, sofern die Einweisung durch eine Ärztin oder einen Arzt erfolgt ist,
-- c. die Vormundschaftsbehörde, wenn sie die Einweisung verfügt hat oder wenn sie vormundschaftliche Massnahmen, die über die Vermögensverwaltung hinausgehen, angeordnet oder das Verfahren für solche Massnahmen eingeleitet hat,
-- d. die der betroffenen Person nahestehenden Personen.
-
-###### § 183 e. Prozessentschädigung
-
-Wird das Gesuch gutgeheissen, kann das Gericht der gesuchstellenden Person eine Prozessentschädigung aus der Gerichtskasse zusprechen.
-
-###### § 184 Rechtsmittel – a. Allgemeines
-
-<sup>1</sup> Gegen Entscheide in Verfahren der fürsorgerischen Freiheitsentziehung sind die Rechtsmittel der ZPO zulässig. Das Verfahren richtet sich unter Vorbehalt der folgenden Bestimmungen nach Art. 308 ff. ZPO.
-
-<sup>2</sup> Den Rechtsmitteln kommt keine aufschiebende Wirkung zu. Die entscheidende Instanz oder die Rechtsmittelinstanz können anders entscheiden.
-
-###### § 185 b. Einreichung
-
-<sup>1</sup> Das Rechtsmittel ist bei der Rechtsmittelinstanz innert fünf Tagen seit der mündlichen Eröffnung oder, wenn eine solche nicht erfolgt, seit der schriftlichen Mitteilung des begründeten Entscheids einzureichen.
-
-<sup>2</sup> Wird der Entscheid mündlich eröffnet, kann das Rechtsmittel sogleich bei der ersten Instanz erklärt werden. Diese entscheidet umgehend über Begehren betreffend aufschiebende Wirkung und reicht die Prozessakten bis Ende des folgenden Arbeitstages der Rechtsmittelinstanz ein.
-
-###### § 186 c. Verfahren
-
-<sup>1</sup> Den Verfahrensbeteiligten wird, sofern für den Entscheid notwendig, die Rechtsmittelschrift zur schriftlichen Beantwortung zugestellt. Die Frist zur schriftlichen Antwort beträgt zehn Tage.
-
-<sup>2</sup> Die Rechtsmittelinstanz entscheidet ohne mündliche Verhandlung.
-
-### C. Rechtsmittel gegen familienrechtliche Entscheide des Bezirksrates
-
-###### § 187 Zulässigkeit, anwendbares Recht
-
-Gegen Entscheide der Bezirksräte in familienrechtlichen Angelegenheiten (Art. 90–456 ZGB) sind die Rechtsmittel der ZPO zulässig. Das Verfahren richtet sich unter Vorbehalt der folgenden Bestimmungen nach Art. 308 ff. ZPO.
-
-###### § 188 Frist und Form
-
-<sup>1</sup> Das Rechtsmittel ist innert zehn Tagen seit der schriftlichen Mitteilung des Entscheides der Rechtsmittelinstanz schriftlich einzureichen.
-
-<sup>2</sup> Die Rechtsmittelschrift muss einen Antrag und eine Begründung enthalten. Genügt sie diesen Anforderungen nicht, so wird eine kurze Frist zur Behebung des Mangels angesetzt. Andernfalls kann eine mündliche Befragung (Art. 56 ZPO) erfolgen.
-
-<sup>3</sup> Die Beweismittel sollen genau bezeichnet und soweit möglich beigelegt werden.
-
-###### § 189 Aufschiebende Wirkung
-
-<sup>1</sup> Dem Lauf der Rechtsmittelfrist und der Einreichung des Rechtsmittels kommt aufschiebende Wirkung zu, sofern der Bezirksrat nicht aus besonderen Gründen etwas anderes angeordnet hat.
-
-<sup>2</sup> Die Rechtsmittelinstanz kann anders entscheiden.
-
-###### § 190 Mündliche Verhandlung
-
-<sup>1</sup> Die Rechtsmittelinstanz kann von Amtes wegen oder auf Antrag einer Partei eine mündliche Verhandlung anordnen. Diese kann zusätzlich zur schriftlichen Beantwortung des eingereichten Rechtsmittels durchgeführt werden oder an deren Stelle treten.
-
-<sup>2</sup> Die Vorladung ist mit der Androhung zu verbinden, dass bei Nichterscheinen Verzicht auf die mündliche Darlegung des eigenen Standpunktes angenommen wird.
-
-###### § 191 Mitwirkung der Vorinstanzen
-
-<sup>1</sup> Erweist sich das Rechtsmittel nicht sofort als unzulässig oder unbegründet, werden die Vorinstanzen zur freigestellten Vernehmlassung eingeladen.
-
-<sup>2</sup> Der Bezirksrat und die Vormundschaftsbehörde können aus zureichenden Gründen dazu angehalten werden, eine Vernehmlassung abzugeben oder an der Verhandlung teilzunehmen.
-
-###### § 192 Novenrecht
-
-<sup>1</sup> Neue Beweismittel und Tatsachenbehauptungen sowie Einreden und Bestreitungen sind im ersten Schriftenwechsel uneingeschränkt zulässig.
-
-<sup>2</sup> Neue Anträge sind im ersten Schriftenwechsel im Rahmen des angefochtenen Entscheides zulässig.
-
-###### § 193 Ergänzung des Sachverhalts
-
-Die Rechtsmittelinstanz kann den Sachverhalt nach den Vorschriften des VRG[^11] ergänzend untersuchen. Sie kann nach den Vorschriften der ZPO Zeuginnen und Zeugen einvernehmen.
-
-###### § 194 Begutachtung
-
-<sup>1</sup> Die Parteien haben die für eine Begutachtung erforderlichen Untersuchungen zu dulden und dabei mitzuwirken, soweit ihnen dies nach den Umständen zugemutet werden darf.
-
-<sup>2</sup> Das Gericht kann eine Partei zur Begutachtung für eine bestimmte Zeit in ein geschlossenes Krankenhaus für psychisch Kranke einweisen, wenn
-
-- a. eine psychiatrische Begutachtung unerlässlich ist,
-- b. feststeht, dass diese ambulant nicht durchgeführt werden kann und
-- c. die Partei einen freiwilligen Klinikaufenthalt ablehnt.
-
-<sup>3</sup> Das Gericht kann die Aufenthaltszeit verlängern, wenn dies unumgänglich ist. Die Leitung des Krankenhauses entlässt die eingewiesene Person unter Mitteilung an das Gericht bereits vor Ablauf der festgelegten Zeit, wenn ihre Anwesenheit für die Begutachtung nicht mehr nötig ist.
-
-###### § 195 Schutzmassnahmen
-
-<sup>1</sup> Werden durch Vorkehrungen des Gerichts schutzwürdige Interessen einer Partei oder Dritter gefährdet, ordnet das Gericht das zu ihrem Schutz Geeignete an.
-
-<sup>2</sup> Aus den gleichen Gründen kann die Akteneinsicht beschränkt werden.
-
-###### § 196 Rückweisung
-
-Die Rechtsmittelinstanz kann den angefochtenen Entscheid aufheben und das Verfahren zur Ergänzung und zur Neubeurteilung an die Vormundschaftsbehörde oder an den Bezirksrat zurückweisen.
-
-###### § 197 Mitteilung
-
-Das Gericht teilt Endentscheide in der Sache der für das Vormundschaftswesen zuständigen Direktion des Regierungsrates mit.
-
-### D. Rechtsmittel gegen Entscheide des Regierungsrates in Namensänderungen
+§§ 187–197.<sup>40</sup>
 
 ###### § 198
 
-Auf Rechtsmittel gegen Entscheide der zuständigen Direktion des Regierungsrates betreffend Namensänderungen sind §§ 187 ff. sinngemäss anwendbar.
+<sup>40</sup>
 
 # 7. Teil: Verfahrenskosten, Rechnungswesen
 
@@ -1623,18 +1488,33 @@ Die Bestimmungen über das Geschworenengericht, seine Mitglieder und sein Person
 [^2]: Inkrafttreten: 1. Januar 2011.
 [^3]: ABl 2009, 1489.
 [^4]: ABl 2010, 513.
-[^5]: LS 161.
-[^6]: LS 230.
-[^7]: LS 351.
-[^8]: LS 550.1.
-[^9]: LS 551.19.
-[^10]: LS 101.
-[^11]: LS 175.2.
-[^12]: LS 177.10.
-[^13]: LS 211.12.
-[^14]: LS 211.23.
-[^15]: LS 211.15.
-[^16]: LS 211.17.
-[^17]: LS 611. SR 151.1. SR 161.1. SR 210. SR 220. SR 221.213.2. SR 272. SR 281.1. SR 291. SR 311.0. SR 311.1. SR 312.0. SR 312.1. SR 363. SR 741.03. SR 741.031. SR 780.1. SR 822.14. SR 935.61.
-[^18]: LS 213.23.
-[^19]: LS 170.4.
+[^5]: SR 272.
+[^6]: SR 312.0.
+[^7]: SR 312.1.
+[^8]: SR 210.
+[^9]: LS 161.
+[^10]: SR 161.1.
+[^11]: SR 151.1.
+[^12]: SR 822.14.
+[^13]: SR 220. SR 221.213.2.
+[^14]: SR 281.1.
+[^15]: SR 311.0. SR 311.1.
+[^16]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013. Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^17]: LS 232.3.
+[^18]: SR 291.
+[^19]: LS 351.
+[^20]: LS 550.1.
+[^21]: LS 551.19. LS 611.
+[^22]: LS 101.
+[^23]: SR 363.
+[^24]: SR 780.1.
+[^25]: LS 175.2.
+[^26]: LS 177.10.
+[^27]: LS 211.12.
+[^28]: LS 211.23.
+[^29]: LS 211.15.
+[^30]: LS 211.17.
+[^31]: SR 935.61.
+[^32]: LS 213.23. LS 230.
+[^33]: LS 170.4.
+[^34]: SR 741.03. SR 741.031.
