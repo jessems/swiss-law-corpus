@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/120310/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/120326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -1046,7 +1046,7 @@ Art. 62a Abs. 6: Entscheid gemäss Artikel 95 Absatz 4, sofern die Vollzugsbehö
 angeordnet oder die Weisung erteilt hat,
 Art. 62c Abs. 1: Aufhebung der stationären Massnahme,
 Art. 62c Abs. 4: Antrag auf Verwahrung,
-Art. 62c Abs. 5: Mitteilung an die Vormundschaftsbehörde,
+Art. 62c Abs. 5: Mitteilung an die Kindes- und Erwachsenenschutzbehörde, [Fassung vom 1. 2. 2012]
 Art. 62d: Bedingte Entlassung und Aufhebung der Massnahme,
 Art. 63 Abs. 3: Anordnung vorübergehender stationärer Behandlung,
 Art. 63 Abs. 4: Antrag auf Verlängerung der Behandlung,
@@ -1505,3 +1505,5 @@ betreffend die Einführung des Schweizerischen Zivilgesetzbuches, BAG 11–116 (
 16.6.2011 G
 über freiheitsbeschränkende Massnahmen im Vollzug von Jugendstrafen und -massnahmen und in der
 stationären Jugendhilfe, BAG 11–117 (Art. 25), in Kraft am 1. 1. 2012
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
