@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Gerichte und die Justizbehörden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/67086/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/67087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "pdf"
 ---
@@ -1330,14 +1330,15 @@ Schutz oder zum Schutz nahestehender Personen (Art. 169 StPO) haben;
 Personen, die bei der Beratung von Opfern oder Behandlung von deren Gesuchen um Entschädigung und
 Genugtuung Kenntnis von den Verdachtsgründen erhalten;
 
-3.
+3. 57
 
-Inhaberinnen und Inhaber vormundschaftlicher Mandate über die angeschuldigte Person, Mitglieder der
-vormundschaftlichen Behörden und Mitarbeitende der Sozialdienste, mit Ausnahme bei klarem Verdacht auf
-kinderschutzrelevante Straftaten.
+Inhaberinnen und Inhaber von Kindes- und Erwachsenenschutzmandaten für die angeschuldigte Person,
+Mitglieder der Kindes- und Erwachsenenschutzbehörde und Mitarbeitende der Sozialdienste, mit Ausnahme bei
+klarem Verdacht auf kinderschutzrelevante Straftaten.
+
 4 Vorbehalten bleiben Anzeigepflichten und -rechte sowie Befreiungen von der Anzeigepflicht für Behörden, Angestellte
-
 und Private gemäss anderen Erlassen des Bundes und des Kantons 19 .
+
 Art. 86
 
 Mitteilungsrechte und –pflichten
@@ -1386,7 +1387,7 @@ Mithilfe der Öffentlichkeit
 
 1 Die Verfahrensleitung kann für Angaben, die zur Ermittlung oder Festnahme der Täterin oder des Täters führen, eine
 Belohnung aussetzen.
-2 Soll die Belohnung höher als Fr. 10‘000.– ausfallen, bedarf ihre Aussetzung der Genehmigung des Präsidiums des
+2 Soll die Belohnung höher als Fr. 10'000.– ausfallen, bedarf ihre Aussetzung der Genehmigung des Präsidiums des
 Obergerichts.
 3 Gegen den Entscheid, der Helferin oder dem Helfer eine Belohnung zu gewähren, kann nicht Beschwerde geführt
 werden.
@@ -1521,8 +1522,8 @@ Kantonalrechtliche Ordnungsbussen
 1. Anwendbarkeit
 
 1 Übertretungen des kantonalen Rechts können in einem vereinfachten Verfahren mit Ordnungsbussen bis zu Fr.
-500.– geahndet werden.
 
+500.– geahndet werden.
 2 Der Regierungsrat bezeichnet die Übertretungen, bei denen das Ordnungsbussenverfahren angewendet wird, und
 bestimmt den Bussenbetrag.
 3 Das Verfahren ist ausgeschlossen bei Übertretungen durch Jugendliche, die das 15. Altersjahr noch nicht vollendet
@@ -1800,7 +1801,6 @@ Art. 122
 14. Einführungsverordnung zur Bundesgesetzgebung über die Luftfahrt
 
 Die Einführungsverordnung vom 24. September 1997 zur Bundesgesetzgebung über die Luftfahrt 39 wird wie folgt
-
 geändert: …
 Art. 123
 
@@ -1836,6 +1836,7 @@ Art. 128
 Anpassung von Verweisen
 
 1 In folgenden Bestimmungen wird neu auf die Schweizerische Zivilprozessordnung (ZPO) 2 verwiesen: Art. 34 Abs. 5
+
 Enteignungsgesetz und § 8 Abs. 1 Enteignungsverordnung.
 2 In folgenden Bestimmungen wird neu auf die Schweizerische Strafprozessordnung (StPO) 3 verwiesen: § 38 Abs. 2
 
@@ -2138,3 +2139,7 @@ A 1992 1584
 56
 
 NG 132.2
+
+57
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
