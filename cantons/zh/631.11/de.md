@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2011-06-01"
-source: "https://zh.odat.ch/cc/631.11-073.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/631.11-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22362"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -235,7 +235,7 @@ Die Gemeindesteuerämter haben dem kantonalen Steueramt die von diesem zu bestim
 
 <sup>2</sup> Ein weiteres Steuererklärungsformular wird zugestellt, wenn im laufenden Kalenderjahr die kantonale Steuerpflicht endet. Das Steuererklärungsformular bezieht sich diesfalls auf die laufende Steuerperiode bis zur Beendigung der kantonalen Steuerpflicht.
 
-###### § 34 b. Mündigkeit
+###### § 34 b. Volljährigkeit
 
 Steuerpflichtigen natürlichen Personen wird erstmals bis Ende Januar des Kalenderjahres, in dem sie das 19. Altersjahr zurücklegen, ein Steuererklärungsformular für die vergangene Steuerperiode zugestellt. Vorbehalten bleibt § 52 Abs. 1 Satz 2 StG[^3].
 
@@ -413,9 +413,9 @@ Das kantonale Steueramt setzt die für die Todesfallmeldung und für die Inventa
 
 <sup>3</sup> Mit dem Inventar sind dem kantonalen Steueramt alle zur Prüfung nötigen Belege einzureichen.
 
-###### § 63 6. Vormundschaftliches oder gerichtliches Inventar
+###### § 63[^11] 6. Inventare der Kindes- und Erwachsenenschutzbehörden oder der Gerichte
 
-Stellt das kommunale oder kantonale Steueramt fest, dass ein vormundschaftliches oder gerichtliches Inventar unvollständig ist, macht es der Vormundschaftsbehörde oder dem Gericht Mitteilung.
+Stellt das kommunale oder kantonale Steueramt fest, dass ein durch die Kindes- und Erwachsenenschutzbehörde oder das Gericht angeordnetes Inventar unvollständig ist, macht es der Behörde oder dem Gericht Mitteilung.
 
 # Zweiter Teil: Gemeindesteuern
 
@@ -472,13 +472,13 @@ Die Notariate und Grundbuchämter übergeben bei einer Handänderung oder einem 
 
 <sup>2</sup> Im Übrigen gilt § 54 sinngemäss. Rückerstattungen aus Verlustverrechnungen gemäss § 224 Abs. 3 StG[^3] sind jedoch nicht zu verzinsen.
 
-###### § 72[^11]
+###### § 72[^12]
 
 ###### § 73 6. Mitteilungspflicht der Grundsteuerbehörden
 
 Die für die Einschätzung zuständige Behörde stellt dem kantonalen Steueramt von allen Entscheiden, einschliesslich der Einspracheentscheide und Strafbescheide, für jeden Steuerpflichtigen je eine Ausfertigung zu.
 
-###### § 74[^11]
+###### § 74[^12]
 
 # Dritter Teil: Steuerstrafrecht
 
@@ -488,7 +488,7 @@ Die für die Einschätzung zuständige Behörde stellt dem kantonalen Steueramt 
 
 <sup>2</sup> Alle übrigen Bussen wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung werden durch das kantonale Steueramt bezogen und fallen in die Staatskasse.
 
-<sup>3</sup> Die Bussen sind innert 30 Tagen nach Zustellung des Strafbescheids zu entrichten. Das Ergreifen eines ordentlichen Rechtsmittels hemmt die Zahlungsfrist.[^12]
+<sup>3</sup> Die Bussen sind innert 30 Tagen nach Zustellung des Strafbescheids zu entrichten. Das Ergreifen eines ordentlichen Rechtsmittels hemmt die Zahlungsfrist.[^13]
 
 <sup>4</sup> Für verspätete Zahlungen werden Verzugszinsen erhoben. Auf vorzeitige Zahlungen sowie auf Rückerstattungen werden Vergütungszinsen berechnet.
 
@@ -532,5 +532,6 @@ Die Verordnung tritt am 1. Januar 1999 in Kraft. Auf den gleichen Zeitpunkt wird
 [^8]: Eingefügt durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
 [^9]: SR 822.41.
 [^10]: LS 631.41.
-[^11]: Aufgehoben durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
-[^12]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^11]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 613; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^12]: Aufgehoben durch RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
+[^13]: Fassung gemäss RRB vom 30. Juni 2010 (OS 65, 465; ABl 2010, 1481). In Kraft seit 1. August 2010.
