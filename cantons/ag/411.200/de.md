@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.200"
 title: "Gesetz über die Anstellung von Lehrpersonen"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/4686/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/4688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1298"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Anstellung von Lehrpersonen (GAL)
-Vom 17. Dezember 2002 (Stand 1. März 2010)
+Vom 17. Dezember 2002 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 28 Abs. 3 und 75 Abs. 3 der Kantonsverfassung,
@@ -30,19 +30,6 @@ Berufsbildung (EG BBG) vom 8. November 1983 2) und Aargauischem Fachhochschulges
 2
 Der Grosse Rat kann den Geltungsbereich dieses Gesetzes auf Lehrpersonen an
 Bildungseinrichtungen ausdehnen, die anderen kantonalen Erlassen unterstehen.
-§ 2
-Personalpolitik
-Der Regierungsrat erlässt ein Leitbild für die Personalpolitik. Dieses enthält unter
-anderem Grundsätze über
-a)
-die Ziele der Personalpolitik im Zusammenhang mit den übrigen Zielen des
-Kantons;
-b)
-die Personalführung und Personalentwicklung;
-c)
-die Umsetzung der Grundsätze der Gleichberechtigung und der Chancengleichheit der Lehrpersonen;
-
-1
 
 1)
 2)
@@ -58,19 +45,22 @@ AGS 2004 S. 139
 1
 
 411.200
-d)
 
-die Realisierung der Partnerschaft zwischen dem Kanton beziehungsweise den
-Gemeinden respektive den Gemeindeverbänden und den Lehrpersonen;
-e)
-die betriebliche Aus-, Fort- und Weiterbildung;
-f)
-die Beschäftigung und Eingliederung von Lehrpersonen mit Behinderungen.
+§ 2
+Personalpolitik
+1
+Der Regierungsrat erlässt zu Beginn einer Legislaturperiode ein Leitbild für die
+Personalpolitik. Dieses enthält die aktuellen personalpolitischen Ziele und Entwicklungsstrategien. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
+f) * …
 2
 Die Gemeinden und Gemeindeverbände werden vor Erlass des Leitbilds angehört.
 3
-Der Regierungsrat legt dem Grossen Rat das Leitbild mindestens ein Mal pro
-Amtsperiode als Gesamtbericht vor.
+…*
 § 3
 Anstellungsverhältnisse
 Das Anstellungsverhältnis der Lehrpersonen wird durch öffentlich-rechtlichen
@@ -96,17 +86,6 @@ Die Minimalansprüche zum Schutz der Lehrpersonen entsprechen denjenigen des
 Schweizerischen Obligationenrechts 1) und sind in jedem Fall einzuhalten. Vorbehalten bleiben Bestimmungen in diesem Gesetz.
 1
 
-§ 5
-Gesamtarbeitsverträge
-Der Regierungsrat kann in Bereichen, deren Regelung in seine abschliessende
-Zuständigkeit fällt, mit Personalverbänden Gesamtarbeitsverträge für alle Lehrpersonen oder einzelne Gruppen abschliessen.
-2
-Er kann die vereinbarten Bestimmungen für die den entsprechenden Verbänden
-nicht angeschlossenen Lehrpersonen im sachlichen Geltungsbereich der Gesamtarbeitsverträge verbindlich erklären.
-3
-Die Bestimmungen der Gesamtarbeitsverträge werden zu Bestandteilen der einzelnen Anstellungsverhältnisse.
-1
-
 1)
 
 2
@@ -114,8 +93,17 @@ Die Bestimmungen der Gesamtarbeitsverträge werden zu Bestandteilen der einzelne
 SR 220
 
 411.200
+§ 5
+Gesamtarbeitsverträge
+1
+Der Regierungsrat kann in Bereichen, deren Regelung in seine abschliessende
+Zuständigkeit fällt, mit Personalverbänden Gesamtarbeitsverträge für alle Lehrpersonen oder einzelne Gruppen abschliessen.
+2
+Er kann die vereinbarten Bestimmungen für die den entsprechenden Verbänden
+nicht angeschlossenen Lehrpersonen im sachlichen Geltungsbereich der Gesamtarbeitsverträge verbindlich erklären.
+3
+Die Bestimmungen der Gesamtarbeitsverträge werden zu Bestandteilen der einzelnen Anstellungsverhältnisse.
 4
-
 Soweit der Inhalt der Gesamtarbeitsverträge und einer allfälligen allgemeinen Verbindlicherklärung den Kompetenzbereich des Regierungsrats überschreitet, bedarf es
 der vorgängigen Zustimmung des Grossen Rats.
 5
@@ -138,16 +126,12 @@ das Verfahren bei Entlassung ganzer Gruppen die Vorschriften von Art. 334–337d
 des Schweizerischen Obligationenrechts (Stand 1. Januar 1998; vgl. Anhang) als
 kantonales öffentliches Recht.
 § 8*
+Anstellungsvoraussetzungen
 Voraussetzung für die Anstellung als Lehrperson ist neben der persönlichen Eignung die für die entsprechende Lehrtätigkeit erforderliche fachliche, pädagogische
 und methodisch-didaktische Qualifikation. Das zuständige Departement kann entsprechende Vorgaben machen.
 2
 Lehrpersonen, die auf der Liste über Lehrpersonen ohne Unterrichtsberechtigung
 gemäss Art. 12bis der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 1) eingetragen sind, dürfen nicht angestellt werden.
-1
-
-§ 9
-Inpflichtnahme
-Mit der Unterzeichnung des Anstellungsvertrags verpflichten sich die Lehrpersonen auf Verfassung und Gesetz.
 1
 
 1)
@@ -157,6 +141,10 @@ SAR 400.700
 3
 
 411.200
+§ 9
+Inpflichtnahme
+1
+Mit der Unterzeichnung des Anstellungsvertrags verpflichten sich die Lehrpersonen auf Verfassung und Gesetz.
 § 10
 
 Auflösung des Anstellungsverhältnisses
@@ -185,6 +173,7 @@ ab dem zweiten Anstellungsjahr auf Ende eines Schulhalbjahrs beendet werden.
 Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart werden.
 6
 Werden aus organisatorischen oder wirtschaftlichen Gründen ganze Organisationseinheiten aufgehoben oder andere Umstrukturierungen vorgenommen, wird ein Sozialplan ausgearbeitet.
+
 § 11
 b) Ordentliche Kündigung
 Die Kündigung durch die Arbeitgeberin beziehungsweise den Arbeitgeber kann
@@ -203,19 +192,22 @@ mangelnde Bereitschaft während oder nach der Bewährungszeit, die im Anstellung
 Vorbehalten bleiben die verfassungsrechtlichen Grundsätze, namentlich das Verbot
 der Willkür, das Gebot von Treu und Glauben und der Grundsatz der rechtsgleichen
 Behandlung.
-3
-Die Kündigung durch die Arbeitgeberin beziehungsweise den Arbeitgeber erfolgt
-mit schriftlicher Begründung.
 1
 
 4
 
 411.200
+3
+
+Die Kündigung durch die Arbeitgeberin beziehungsweise den Arbeitgeber erfolgt
+mit schriftlicher Begründung.
 § 12
 c) Fristlose Auflösung
-1
 Als Grund für die fristlose Auflösung gilt für beide Parteien jeder Umstand, der
 nach Schweizerischem Obligationenrecht als wichtig gilt.
+
+1
+
 § 13
 Folgen bei Verletzung der Bestimmungen über die Auflösung
 Erweist sich eine Kündigung nachträglich als widerrechtlich, hat die Lehrperson
@@ -251,20 +243,19 @@ Die Arbeitgeberin beziehungsweise der Arbeitgeber achtet und schützt die Persö
 Die Arbeitgeberin beziehungsweise der Arbeitgeber und alle für sie handelnden
 Stellen treffen die erforderlichen Massnahmen zum Schutz von Leben, Gesundheit
 und persönlicher Integrität der Lehrpersonen.
-3
-Lehrpersonen haben hinsichtlich ihrer Personendaten Anspruch auf Auskunft, Einsicht und Berichtigung im Rahmen der Datenschutzgesetzgebung. Die Daten dürfen
-nicht an Dritte oder an andere Behörden herausgegeben werden, ausgenommen für
-Besoldungs- und statistische Zwecke an die zuständigen Behörden.
 1
 
 5
 
 411.200
-4
+3
 
+Lehrpersonen haben hinsichtlich ihrer Personendaten Anspruch auf Auskunft, Einsicht und Berichtigung im Rahmen der Datenschutzgesetzgebung. Die Daten dürfen
+nicht an Dritte oder an andere Behörden herausgegeben werden, ausgenommen für
+Besoldungs- und statistische Zwecke an die zuständigen Behörden.
+4
 Im Umgang mit Personendaten gelten die Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
 24. Oktober 2006 1). *
-
 § 17
 Schutz vor ungerechtfertigten Angriffen
 1
@@ -280,6 +271,16 @@ Lohn
 1
 Der Anspruch auf Lohn, Lohnfortzahlungen, Entschädigungen und Vorsorgeleistungen für die vom Kanton besoldeten Lehrpersonen richtet sich nach den
 Dekreten des Grossen Rats.
+§ 18a * Taggeldversicherung
+Die Mitarbeiterinnen und Mitarbeiter werden gegen die wirtschaftlichen Folgen
+von Krankheit und Unfall versichert. Der Grosse Rat regelt den Umfang der auszurichtenden Leistungen durch Dekret.
+2
+Der Beitritt zur Taggeldversicherung ist obligatorisch.
+3
+Beiträge der Arbeitnehmenden an die Taggeldversicherung werden vom Lohn in
+Abzug gebracht.
+1
+
 § 19
 Arbeitszeugnis
 Lehrpersonen können jederzeit von ihrer Arbeitgeberin beziehungsweise ihrem
@@ -289,23 +290,6 @@ Auf Verlangen der Lehrperson hat sich das Zeugnis auf Angaben über Art und
 Dauer des Anstellungsverhältnisses zu beschränken.
 1
 
-§ 20
-Mitarbeiterinnen- und Mitarbeitergespräch
-Lehrpersonen haben Anspruch auf periodische Gespräche. Gegenstand bilden die
-Leistungen und die Erfüllung des Berufsauftrags. Es können Fachpersonen beigezogen werden.
-2
-Die periodischen Gespräche bilden die Grundlage für Standortbestimmung, Beurteilung der Entwicklungsmöglichkeiten sowie Festlegung der Aus- und Weiterbildungsbedürfnisse.
-3
-Der wesentliche Inhalt der Gespräche ist in einem gemeinsam unterzeichneten,
-vertraulichen Kurzprotokoll festzuhalten.
-1
-
-§ 21
-Personalentwicklung
-Der Kanton schafft die Voraussetzungen für eine nachhaltige Personalentwicklung.
-Der Regierungsrat regelt die entsprechende Aus-, Fort- und Weiterbildung der Lehrpersonen sowie deren Finanzierung.
-1
-
 1)
 
 6
@@ -313,11 +297,26 @@ Der Regierungsrat regelt die entsprechende Aus-, Fort- und Weiterbildung der Leh
 SAR 150.700
 
 411.200
+§ 20
+Mitarbeiterinnen- und Mitarbeitergespräch
+1
+Lehrpersonen haben Anspruch auf periodische Gespräche. Gegenstand bilden die
+Leistungen und die Erfüllung des Berufsauftrags. Es können Fachpersonen beigezogen werden.
 2
-
+Die periodischen Gespräche bilden die Grundlage für Standortbestimmung, Beurteilung der Entwicklungsmöglichkeiten sowie Festlegung der Aus- und Weiterbildungsbedürfnisse.
+3
+Der wesentliche Inhalt der Gespräche ist in einem gemeinsam unterzeichneten,
+vertraulichen Kurzprotokoll festzuhalten.
+§ 21
+Personalentwicklung
+Der Kanton schafft die Voraussetzungen für eine nachhaltige Personalentwicklung.
+Der Regierungsrat regelt die entsprechende Aus-, Fort- und Weiterbildung der Lehrpersonen sowie deren Finanzierung.
+2
 Die Personalentwicklung fördert nebst den funktionsbezogenen Fähigkeiten und
 der langfristig flexiblen Einsatzbereitschaft auch die allgemeine Fach-, Selbst- und
 Sozialkompetenz.
+1
+
 § 22
 Einschränkung von verfassungsmässigen Rechten
 Soweit es zur Aufrechterhaltung der öffentlichen Ordnung geboten ist, kann der
@@ -332,6 +331,10 @@ Schaden, der ihnen im Zusammenhang mit ihrer Aufgabenerfüllung erwachsen ist.
 2
 Für die Verjährungsfristen gilt § 34 Abs. 4.
 1
+
+7
+
+411.200
 
 4. Pflichten der Lehrpersonen
 § 24
@@ -367,14 +370,9 @@ den Regierungsrat geregelt.
 Sorgfalts-, Interessenwahrungs- und Weiterbildungspflicht
 Lehrpersonen haben die Rechte der Schülerinnen und Schüler, ihrer Eltern sowie
 der Studierenden zu achten, die ihnen übertragenen Aufgaben sorgfältig, gewissenhaft und wirtschaftlich auszuführen und die Interessen ihrer Arbeitgeberin beziehungsweise ihres Arbeitgebers in guten Treuen zu wahren.
-1
-
-7
-
-411.200
 2
-
 Sie haben sich persönlich um berufliche Weiterbildung zu bemühen.
+1
 
 § 26
 Amtsgeheimnis
@@ -385,12 +383,18 @@ höheren öffentlichen oder privaten Interessen nicht für Dritte bestimmt sind.
 Gleiche gilt zum Schutz von Persönlichkeitsrechten oder bei Vorliegen einer besonderen Vorschrift. Der Regierungsrat kann in einzelnen Fällen entsprechende Anordnungen treffen.
 2
 Diese Verpflichtung bleibt nach Beendigung des Anstellungsverhältnisses bestehen.
+1
+
+8
+
+411.200
 3
+
 Der Regierungsrat regelt die Entbindung vom Amtsgeheimnis.
-4
 Eine Verletzung des Amtsgeheimnisses liegt nicht vor, wenn schwerwiegende
 Missstände, nach Ausschöpfung des Dienstweges, der Präsidentin oder dem Präsidenten des Grossen Rats gemeldet werden.
-1
+
+4
 
 § 27
 Annahme von Geschenken
@@ -423,10 +427,6 @@ Jahresarbeitszeit hinaus in Anspruch genommen werden, wenn es die Aufgabe erford
 5
 Vorbehalten bleiben die bundesrechtlichen Minimalbestimmungen zum Schutz der
 Arbeitnehmerinnen und Arbeitnehmer.
-
-8
-
-411.200
 § 29
 Zuweisung zusätzlicher beziehungsweise anderer Arbeit
 1
@@ -436,13 +436,19 @@ Umfang und ab welcher Dauer diese abzugelten ist.
 Die Arbeitgeberin beziehungsweise der Arbeitgeber kann Lehrpersonen an der
 Volksschule und den Kindergärten innerhalb der Trägergemeinden, Lehrpersonen an
 kantonalen Schulen innerhalb des Kantons eine andere ihren Fähigkeiten entsprechende Stelle als Lehrperson zuweisen.
+
+9
+
+411.200
 3
+
 Dasselbe gilt in Bezug auf eine Arbeit innerhalb der kantonalen oder kommunalen
 Verwaltung, soweit es sich um eine zeitlich begrenzte Tätigkeit handelt, die für die
 betreffende Lehrperson zumutbar ist und ihren Fähigkeiten entspricht, aber nicht zu
 deren ursprünglichen Aufgaben gemäss Anstellungsvertrag gehört. Sind davon
 Lehrpersonen an Volksschulen betroffen, bedarf dies einer vorgängigen Absprache
 zwischen der Arbeitgeberin beziehungsweise dem Arbeitgeber und dem Kanton.
+
 § 30
 Nebenbeschäftigungen
 Nebenbeschäftigungen dürfen die Erfüllung der Pflichten aus dem Anstellungsverhältnis nicht beeinträchtigen.
@@ -477,9 +483,6 @@ Interessenkollision entstehen könnte.
 Der Grosse Rat erlässt die Ausführungsbestimmungen.
 1
 
-9
-
-411.200
 § 32
 Vertrauensärztliche Untersuchung
 1
@@ -491,7 +494,13 @@ Es müssen mehrere Ärztinnen und Ärzte wahlweise zur Verfügung stehen.
 Geistiges Eigentum
 Für die Rechte an Erfindungen, gewerblichen Mustern und Modellen sowie an
 weiterem geistigen Eigentum gelten die Bestimmungen des Schweizerischen Obligationenrechts und der übrigen Bundesgesetzgebung.
+1
+
+10
+
+411.200
 2
+
 Werke, die von Lehrpersonen in Erfüllung der dienstlichen Pflichten geschaffen
 werden, können von der Arbeitgeberin beziehungsweise vom Arbeitgeber im Rahmen der Urheberrechtsgesetzgebung des Bundes 1) entschädigungslos und ohne
 zeitliche und räumliche Beschränkung verwendet, verändert oder veräussert werden.
@@ -499,8 +508,6 @@ zeitliche und räumliche Beschränkung verwendet, verändert oder veräussert we
 Bei Lehrpersonen an den Fachhochschulen kann der Regierungsrat vorsehen, dass
 diese an der Verwertung ihrer Rechte gemäss Absatz 1 beteiligt werden, die sie in
 Ausübung ihrer Pflichten aus dem Anstellungsverhältnis gemacht haben.
-1
-
 § 34
 Haftung
 1
@@ -516,61 +523,56 @@ Schadenersatzansprüche verjähren 5 Jahre nach der schädigenden Handlung. Wird
 der Anspruch aus einer strafbaren Handlung hergeleitet, gelten die strafrechtlichen
 Verjährungsfristen, sofern sie länger sind.
 
-1)
-
-10
-
-SR 231.1
-
-411.200
 5. Rechtsschutz
 § 35 * Schlichtungsverfahren
 1
-Vor Einreichung einer gerichtlichen Klage nach § 36 oder einer gerichtlichen Beschwerde nach § 37 dieses Gesetzes sind alle Streitigkeiten, einschliesslich derjenigen nach Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 1), der Schlichtungskommission gemäss § 37
+Vor Einreichung einer gerichtlichen Klage nach § 36 oder einer gerichtlichen Beschwerde nach § 37 dieses Gesetzes sind alle Streitigkeiten, einschliesslich derjenigen nach Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 2), der Schlichtungskommission gemäss § 37
 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
-16. Mai 2000 2) vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist
+16. Mai 2000 3) vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist
 von 30 Tagen nach Zustellung einzuhalten.
 2
-Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen nach Zustellung der Empfehlung stellt die zuständige Stelle einen neuen Entscheid zu. Die
-betroffene Person kann innert 30 Tagen Verwaltungsgerichtsbeschwerde nach § 37
-führen beziehungsweise eine gerichtliche Klage nach § 36 einreichen. Der Klageanspruch verwirkt nach 6 Monaten.
-§ 36
-Gerichtliche Klage
-Das Personalrekursgericht gemäss § 42 des Personalgesetzes beurteilt im Klageverfahren 3)
-a)
-vertragliche Streitigkeiten aus dem Anstellungsverhältnis;
-b)
-Schadenersatzforderungen der Arbeitgeberin beziehungsweise des Arbeitgebers gegen die Lehrperson und umgekehrt;
-c) * …
-1
-
-§ 37 * Gerichtliche Beschwerde
-1
-Gegen Verfügungen in Personal- und Lohnfragen kann nach durchgeführtem
-Schlichtungsverfahren beim Personalrekursgericht Beschwerde erhoben werden. Die
-Frist beträgt 30 Tage ab Zustellung des neuen Entscheids.
-§ 38 * Verfahrenskosten
-Das Schlichtungsverfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des
-Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 4. Dezember 2007 4).
-
-1
+Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen nach Zustellung der Empfehlung stellt die zuständige Stelle einen neuen Entscheid oder eine
+neue Verfügung zu. Die betroffene Person kann innert sechs Monaten nach Zustellung des neuen Entscheids gerichtliche Klage gemäss § 36 einreichen beziehungsweise innert 30 Tagen nach Zustellung der neuen Verfügung gerichtliche Beschwerde gemäss § 37 erheben. *
 
 1)
 2)
 3)
 
-4)
-
+SR 231.1
 SR 151.1
 SAR 165.100
-Rückwirkende Inkraftsetzung auf den 1. Oktober 2004 durch Regierungsratsbeschluss vom
-13. Oktober 2004 (AGS 2004 S. 161).
-SAR 271.200
 
 11
 
 411.200
+§ 36
+Gerichtliche Klage
+1
+Das Verwaltungsgericht beurteilt im Klageverfahren 1) *
+a)
+vertragliche Streitigkeiten aus dem Anstellungsverhältnis;
+b)
+Schadenersatzforderungen der Arbeitgeberin beziehungsweise des Arbeitgebers gegen die Lehrperson und umgekehrt;
+c) * …
+§ 37 * Gerichtliche Beschwerde
+1
+Gegen Verfügungen in Personal- und Lohnfragen kann nach durchgeführtem
+Schlichtungsverfahren beim Verwaltungsgericht Beschwerde erhoben werden. Die
+Frist beträgt 30 Tage ab Zustellung des neuen Entscheids. *
+§ 38 *
+
+Verfahrens- und Parteikosten
+a) Schlichtungsverfahren *
+1
+Im Verfahren vor der Schlichtungskommission werden keine Verfahrenskosten
+erhoben und keine Parteikosten zugesprochen. *
+§ 38a * b) Verfahren vor Verwaltungsgericht
+Im Verfahren vor Verwaltungsgericht werden bis zu einem Streitwert von
+Fr. 30'000.– keine Verfahrenskosten erhoben.
+2
+Die Verlegung der Parteikosten richtet sich nach den Bestimmungen über das Beschwerdeverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 2).
+1
+
 6. Mitwirkungsrechte
 § 39
 Information und Mitsprache
@@ -583,6 +585,18 @@ nach Möglichkeit im Voraus über Entwicklungen und Vorhaben, die für ihre Tät
 3
 Der Regierungsrat regelt das Recht auf Information und die Mitwirkungsrechte der
 Lehrerschaft in Fragen der Arbeitssicherheit und des Gesundheitsschutzes.
+
+1)
+
+2)
+
+12
+
+Rückwirkende Inkraftsetzung auf den 1. Oktober 2004 durch Regierungsratsbeschluss vom
+13. Oktober 2004 (AGS 2004 S. 161).
+SAR 271.200
+
+411.200
 § 40
 Personalverbände
 1
@@ -614,27 +628,27 @@ c)
 die Schaffung der Voraussetzungen für eine nachhaltige Personalentwicklung;
 d)
 die Information über Tatsachen und Vorhaben, die für die Tätigkeit und Stellung von Lehrpersonen von Bedeutung sind;
-1
-
-12
-
-411.200
 e)
-
 die Erteilung von Bewilligungen im Zusammenhang mit Nebenbeschäftigungen und öffentlichen Ämtern.
 3
 Die Schulpflege beziehungsweise die Kreisschulpflege kann, sofern es sich um
 befristete Anstellungsverhältnisse handelt, die Anstellung der Lehrpersonen an die
 Schulleitung delegieren. Vorbehalten bleibt § 71 Abs. 1 Satz 2 des Schulgesetzes.
 Die Schulleitung ist in jedem Fall bei allen Personalentscheiden anzuhören.
+1
+
 § 43
 Versicherung
 Die Gemeinde beziehungsweise der Gemeindeverband versichert das Berufshaftpflichtrisiko ihrer Lehrpersonen und übernimmt die Prämien.
 
 1
 
+13
+
+411.200
 § 44
 Stellenbewirtschaftung
+1
 Die Gemeinde beziehungsweise der Gemeindeverband ist verpflichtet, sich bei der
 Anstellung von Lehrpersonen an ihren Schulen an die Vorgaben des Kantons zur
 Stellenbewirtschaftung zu halten.
@@ -645,8 +659,6 @@ Volksschulen vom Kanton finanziert werden.
 3
 Er kann der Gemeinde beziehungsweise dem Gemeindeverband ausnahmsweise
 gestatten, darüber hinaus auf eigene Rechnung zusätzliche Lehrpersonen anzustellen, soweit die kantonalen Qualitäts- und Lohnvorgaben angewendet werden.
-1
-
 § 45
 Besondere Kostentragung
 1
@@ -667,9 +679,6 @@ regelt den Umfang.
 
 1
 
-13
-
-411.200
 8. Schluss- und Übergangsbestimmungen
 § 47
 Verhältnis zur Personalgesetzgebung
@@ -683,8 +692,12 @@ Dieses Gesetz wird nach Annahme durch das Volk in der Gesetzessammlung publizier
 
 1
 
+14
+
+411.200
 § 49
 Aufhebung und Anpassung geltenden Rechts
+1
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Festsetzung des
 Schuljahresbeginns auf den Spätsommer vom 23. Juni 1987 1) aufgehoben.
 2
@@ -710,7 +723,6 @@ Text im betreffenden Erlass eingefügt.
 Das Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
 16. Mai 2000 7) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-1
 
 1)
 2)
@@ -720,8 +732,6 @@ Text im betreffenden Erlass eingefügt.
 5)
 6)
 7)
-
-14
 
 AGS Bd. 12 S. 523
 AGS Bd. 14 S. 397; 1997 S. 348; 2002 S. 340; 2003 S. 249 (SAR 611.100)
@@ -733,7 +743,10 @@ AGS Bd. 1997 S. 273 (SAR 426.100)
 AGS Bd. 6 S. 177; Bd. 11 S. 547; 1995 S. 143 (SAR 428.300)
 AGS 2000 S. 228 (SAR 165.100)
 
+15
+
 411.200
+
 § 50
 Übergangsrecht
 1
@@ -742,6 +755,9 @@ Zeitpunkt des Inkrafttretens dieses Gesetzes in Anstellungsverhältnisse nach di
 Gesetz überführt, soweit die zuständige Anstellungsbehörde der betreffenden Lehrperson nicht mindestens 3 Monate vorher schriftlich mitgeteilt hat, dass sie das Anstellungsverhältnis nicht mehr weiterzuführen gedenkt. 1)
 2
 Ohne fristgerechte Mitteilung besteht ein Anspruch auf Ausstellung eines unbefristeten Vertrags nach diesem Gesetz, und es gelten die entsprechenden Kündigungsbestimmungen. 1)
+3
+Für die im Zeitpunkt des Inkrafttretens der neuen Verfahrenskostenregelung
+(§ 38a) gerichtlich hängigen Verfahren gelten die bisherigen Bestimmungen. *
 
 Aarau, 17. Dezember 2002
 
@@ -757,11 +773,11 @@ Inkrafttreten: 1. Januar 2005 2)
 
 2)
 
+16
+
 Rückwirkende Inkraftsetzung auf den 1. August 2004 durch Regierungsratsbeschluss vom
 13. Oktober 2004 (AGS 2004 S. 161).
 RRB vom 13. Oktober 2004 (AGS 2004 S. 161).
-
-15
 
 411.200
 
@@ -775,8 +791,22 @@ Beschluss
 04.12.2008
 04.12.2008
 24.03.2009
-
-16
+06.12.2011
+06.12.2011
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
 
 Inkrafttreten
 01.07.2008
@@ -787,6 +817,22 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.03.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 16 Abs. 4
@@ -797,6 +843,22 @@ Element
 §8
 § 10 Abs. 2, lit. c)
 § 36 Abs. 1, lit. c)
+§ 36 Abs. 1
+§ 37 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. a)
+§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. d)
+§ 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. f)
+§ 2 Abs. 3
+§ 18a
+§ 35 Abs. 2
+§ 38
+§ 38 Abs. 1
+§ 38a
+§ 50 Abs. 3
 
 Änderung
 geändert
@@ -807,6 +869,22 @@ totalrevidiert
 totalrevidiert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 AGS 2008 S. 67
@@ -817,61 +895,159 @@ AGS 2008 S. 364
 AGS 2008 S. 93
 AGS 2008 S. 93
 AGS 2010 S. 17
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+
+17
 
 411.200
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. a)
+§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. d)
+§ 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. f)
+§ 2 Abs. 3
 §8
 § 10 Abs. 2, lit. c)
 § 13 Abs. 2
 § 16 Abs. 4
+§ 18a
 § 35
+§ 35 Abs. 2
+§ 36 Abs. 1
 § 36 Abs. 1, lit. c)
 § 37
+§ 37 Abs. 1
 § 38
+§ 38
+§ 38 Abs. 1
+§ 38a
+§ 50 Abs. 3
+
+18
 
 Beschluss
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
 04.12.2008
 04.12.2008
 04.12.2007
 24.10.2006
+05.06.2012
 04.12.2007
+05.06.2012
+06.12.2011
 24.03.2009
 04.12.2007
+06.12.2011
 04.12.2007
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.08.2008
 01.08.2008
 01.01.2009
 01.07.2008
+01.01.2013
 01.01.2009
+01.01.2013
+01.01.2013
 01.03.2010
 01.01.2009
+01.01.2013
 01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 totalrevidiert
 aufgehoben
 eingefügt
 geändert
+eingefügt
 totalrevidiert
+geändert
+geändert
 aufgehoben
 totalrevidiert
+geändert
 totalrevidiert
+Titel geändert
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
 AGS 2008 S. 93
 AGS 2008 S. 93
 AGS 2008 S. 364
 AGS 2008 S. 67
+AGS 2012/7-6
 AGS 2008 S. 364
+AGS 2012/7-6
+AGS 2012/5-2
 AGS 2010 S. 17
 AGS 2008 S. 364
+AGS 2012/5-2
 AGS 2008 S. 364
-
-17
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
+AGS 2012/7-6
 
 Anhang
 
