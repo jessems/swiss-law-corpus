@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.3"
 title: "Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/125799/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/125804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22527"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ beschliesst:
 
 Erster Abschnitt: Allgemeines
 § 1.25 1 Nach Massgabe der Vorschriften des Bundes über die Leistungsarten
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung7 und auf Grund dieses Gesetzes werden Zusatzleistungen
+Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung7 und aufgrund dieses Gesetzes werden Zusatzleistungen
 ausgerichtet. Diese bestehen aus:
 a. Ergänzungsleistungen gemäss ELG8, bestehend aus jährlicher
 Ergänzungsleistung sowie Vergütung von Krankheits- und Behinderungskosten,
@@ -44,7 +44,7 @@ sowie ihren Mitgliedstaaten anderseits über die Freizügigkeit9, sein
 Anhang II und die Verordnung (EWG) Nr. 1408/71 und Nr. 574/72
 in ihrer angepassten Fassung;
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -72,8 +72,7 @@ Durchführungsund Aufsichtsorgane
 § 3. 1 Die Gemeinde bezeichnet die Verwaltungsstelle oder eine
 Kommission, die mit der Durchführung betraut wird, sowie die für die
 Ausübung der allgemeinen Aufsicht zuständige Instanz. Der Vollzug
-der Zusatzleistungen an Hinterlassene kann besonderen Organen
-übertragen werden.
+der Zusatzleistungen an Hinterlassene kann besonderen Organen übertragen werden.
 2 Die zuständige Direktion des Regierungsrates übt die Staatsaufsicht aus. Der Regierungsrat hat die Oberaufsicht.
 § 4.22
 § 5.13
@@ -99,9 +98,9 @@ Zusatzleistungsgesetz (ZLG)
 B. Aufgabenübertragung an die Sozialversicherungsanstalt17
 § 7 a.17 1 Die politischen Gemeinden können die Aufgaben gemäss Anschluss§ 7 b Abs. 2 mittels Anschlussvereinbarung der Sozialversicherungs- vereinbarung
 anstalt übertragen.
-2 In der Anschlussvereinbarung kann die Aufgabenübertragung
-auf einzelne Leistungsarten gemäss diesem Gesetz beschränkt oder
-auf alle Aufgaben gemäss § 7 b Abs. 1 erweitert werden.
+2 In der Anschlussvereinbarung kann die Aufgabenübertragung auf
+einzelne Leistungsarten gemäss diesem Gesetz beschränkt oder auf alle
+Aufgaben gemäss § 7 b Abs. 1 erweitert werden.
 § 7 b.17 1 Die Durchführungsstelle gemäss § 3 Abs. 1 ist insbeson- Aufgabenverteilung
 dere zuständig für:
 a. Beratung von Anspruchsberechtigten,
@@ -119,17 +118,17 @@ kostenanteil nach § 33 Abs. 2 werden der angeschlossenen Gemeinde
 ausgerichtet.25
 2 Die angeschlossene Gemeinde leistet der Sozialversicherungsanstalt eine kostendeckende Vorfinanzierung für die voraussichtlich zu
 erbringenden Zusatzleistungen und die Verwaltungskosten.17
-3 Erbringt eine Gemeinde die Vorfinanzierung der Zusatzleistungen oder der Verwaltungskosten nicht rechtzeitig, bevorschusst der
-Kanton die entsprechenden Leistungen. Die Ansprüche der Sozialversicherungsanstalt gegenüber der Gemeinde gehen auf den Kanton
-über.17
+3 Erbringt eine Gemeinde die Vorfinanzierung der Zusatzleistungen
+oder der Verwaltungskosten nicht rechtzeitig, bevorschusst der Kanton
+die entsprechenden Leistungen. Die Ansprüche der Sozialversicherungsanstalt gegenüber der Gemeinde gehen auf den Kanton über.17
 4 Bleibt die Vorfinanzierung der Gemeinde länger als drei aufeinander folgende Monate aus, fallen die mit der Anschlussvereinbarung auf
 die Sozialversicherungsanstalt übertragenen Zuständigkeiten auf die
 Gemeinde zurück.17
 § 7 d.17 Die Revisionsstelle der Sozialversicherungsanstalt prüft Revision
-auch die Erfüllung jener Aufgaben, welche die Anstalt auf Grund von
+auch die Erfüllung jener Aufgaben, welche die Anstalt aufgrund von
 Anschlussvereinbarungen übernommen hat.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 3
 
@@ -199,11 +198,11 @@ des ELG
 für die Beihilfe nichts Abweichendes bestimmt ist.
 § 16. 1 Der jährliche Höchstanspruch auf Beihilfe beträgt für Umfang
 Alleinstehende 2420 Franken und für Ehepaare sowie für Paare in ein- der Beihilfe
-getragener Partnerschaft 3630 Franken. Er beträgt für unmündige
-Waisen und unmündige Kinder 1210 Franken. Für mündige Waisen
-und mündige Kinder beträgt er 2420 Franken.23
-2 Der Regierungsrat kann jeweils auf den Zeitpunkt einer Anpassung der Ergänzungsleistungen durch den Bund den Höchstbetrag
-der Beihilfen der Preisentwicklung anpassen. Massgebend ist der Landesindex der Konsumentenpreise.
+getragener Partnerschaft 3630 Franken. Er beträgt für minderjährige
+Waisen und Kinder 1210 Franken. Für volljährige Waisen und Kinder
+beträgt er 2420 Franken.30
+2 Der Regierungsrat kann jeweils auf den Zeitpunkt einer Anpassung der Ergänzungsleistungen durch den Bund den Höchstbetrag der
+Beihilfen der Preisentwicklung anpassen. Massgebend ist der Landesindex der Konsumentenpreise.
 § 17.15 1 Für die Berechnung der Beihilfe wird auf die Bedarfs- Berechnung
 der Beihilfe
 rechnung für die jährliche Ergänzungsleistung abgestellt, wobei
@@ -221,7 +220,7 @@ Höchstbetrag gemäss § 16 nicht überschritten werden darf.
 2 Bei Ehepaaren sowie bei Paaren in eingetragener Partnerschaft,
 die im Sinn des Ergänzungsleistungsrechts des Bundes nicht getrennt
 leben, gilt als Höchstbetrag das Doppelte des Höchstbetrags für Alleinstehende.23
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 5
 
@@ -287,15 +286,15 @@ Vierter Abschnitt: Die Ausrichtung der Zusatzleistungen
 § 21. 1 Die Zusatzleistungen sind von der Gemeinde zu gewäh- Zuständigkeit
 ren, in welcher der Gesuchsteller seinen zivilrechtlichen Wohnsitz hat.
 2 Der Aufenthalt in einem Heim, einem Spital oder einer anderen
-Anstalt und die behördliche oder vormundschaftliche Versorgung
-einer mündigen oder entmündigten Person in Familienpflege begründen keine neue Zuständigkeit.25
+Anstalt und die behördliche Platzierung einer volljährigen Person in
+Familienpflege begründen keine neue Zuständigkeit.30
 3 . . .22, 26
 § 22. 1 Ergänzungsleistungen und Beihilfen sind gleichzeitig aus- Auszahlung
 zuzahlen.
 2 Die zuständige Gemeinde oder bei Vorliegen einer Anschlussvereinbarung gemäss § 7 a die Sozialversicherungsanstalt richtet die
 Zusatzleistungen in monatlichen Raten des Jahresbetreffnisses aus.18
-3 Im Übrigen richtet sich die Auszahlung der Zusatzleistungen
-nach dem Ergänzungsleistungsrecht des Bundes.14
+3 Im Übrigen richtet sich die Auszahlung der Zusatzleistungen nach
+dem Ergänzungsleistungsrecht des Bundes.14
 § 23.15 1 Die Sicherung und Gewährleistung der Zusatzleistungen Sicherung und
 und ihre Auszahlung an Dritte richtet sich nach dem Ergänzungs- Gewährleistung
 zweckgemässer
@@ -305,7 +304,7 @@ Verwendung
 3 Die Durchführungsorgane der Gemeinden können die Zusatzleistungen in besonderen Fällen selber für die Befriedigung dringender
 Lebensbedürfnisse des Berechtigten verwenden.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 7
 
@@ -390,7 +389,7 @@ verjährung bei
 2 Die Verfolgung von Übertretungen im Sinne von § 38 Absätze 1 Übertretungen
 und 2 verjährt in einem Jahr.
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 9
 
@@ -411,8 +410,8 @@ an die Bundesvorschriften
 § 42. 1 Sofern die Vorschriften des Bundes über die Ergänzungsleistungen geändert oder ergänzt werden, ist der Regierungsrat ermächtigt, auf den vom Bund festgesetzten Zeitpunkt und in Anpassung an
 das geänderte Bundesrecht von diesem Gesetz abweichende Regelungen für die Ergänzungsleistungen zu treffen.
 2 Erlässt der Bund besondere Vorschriften über die Gewährung
-von zusätzlichen Ergänzungsleistungen, deren Ausrichtung den Kantonen anheimgestellt ist, kann der Regierungsrat gemäss den Bestimmungen des Bundes eine solche zusätzliche Leistung beschliessen
-sowie eine entsprechende Regelung für die Beihilfen treffen.
+von zusätzlichen Ergänzungsleistungen, deren Ausrichtung den Kantonen anheimgestellt ist, kann der Regierungsrat gemäss den Bestimmungen des Bundes eine solche zusätzliche Leistung beschliessen sowie
+eine entsprechende Regelung für die Beihilfen treffen.
 3 Vorbehalten bleiben in jedem Fall die gemäss den §§ 9 bis 11 von
 Gesetzes wegen eintretenden Anpassungen an das Bundesrecht.
 
@@ -438,8 +437,7 @@ früherer Erlasse
 Inkrafttreten
 
 § 45. Dieses Gesetz tritt, sofern die Stimmberechtigten es annehmen, nach dem Kantonsratsbeschluss über die Erwahrung am Tage
-nach der amtlichen Veröffentlichung der Genehmigung der die Ergänzungsleistungen betreffenden Vorschriften durch den Bund11 mit
-Wirkung ab 1. Januar 1971 in Kraft.
+nach der amtlichen Veröffentlichung der Genehmigung der die Ergänzungsleistungen betreffenden Vorschriften durch den Bund11 mit Wirkung ab 1. Januar 1971 in Kraft.
 
 10
 
@@ -483,7 +481,7 @@ Kraft seit 1. Januar 1991 (OS 51, 350).
 2005.
 2
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 11
 
@@ -517,5 +515,7 @@ und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessg
 Kraft seit 1. Januar 2011.
 29 Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010,
 918). In Kraft seit 1. Januar 2011.
+30 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
+vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 
 12
