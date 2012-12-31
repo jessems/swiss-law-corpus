@@ -3,236 +3,169 @@ jurisdiction: "TG"
 number: "173.31"
 title: "Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang der Rekurskommission"
 lang: "de"
-version: "1997-09-03"
-source: "https://www.lexfind.ch/tolv/85932/de"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/173.31/versions/2025/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17481"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.31
 
-Verordnung des Verwaltungsgerichtes über die
-Organisation und den Geschäftsgang der
-Rekurskommissionen
-vom 24. November 1993
+Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang der Rekurskommission
 
-I. Allgemeine Bestimmungen
-§ 1 1)
-Diese Verordnung regelt Organisation und Geschäftsgang der
-1. Steuerrekurskommission;
-2. Rekurskommission der Gebäudeversicherung;
-3. Rekurskommission für Strassenverkehrssachen;
-4. Rekurskommission für Landwirtschaftssachen;
-5. Rekurskommission für die Alters-, Hinterlassenen- und Invalidenversicherung;
-6. Rekurskommission für die Arbeitslosenversicherung;
-7. Enteignungskommission.
-§ 2
-Das Verwaltungsgericht beaufsichtigt die Geschäftsführung der in § 1
-genannten Kommissionen.
-§ 3
-Diese Verordnung ist insoweit anwendbar, als nicht das kantonale oder
-das Bundesrecht besondere Bestimmungen enthalten.
+vom 14.11.2012 (Stand 01.01.2013)
 
-Geltungsbereich
+# 1. Allgemeine Bestimmungen
 
-Aufsicht
+###### § 1 Geltungsbereich
 
-Anwendungsbereich
+<sup>1</sup> Diese Verordnung regelt Organisation und Geschäftsgang der
 
-II. Organisation
-§ 4
-1 Die Kommissionen sind zuständig für
-1. Wahl des Vizepräsidenten und des Sekretärs;
-2. Entscheidungen in den vom Gesetz festgelegten Angelegenheiten.
-1)
+- 1. Steuerrekurskommission;
+- 2. Rekurskommission für die Gebäudeversicherung;
+- 3. Rekurskommission für Strassenverkehrssachen;
+- 4. Rekurskommission für Landwirtschaftssachen;
+- 5. Personalrekurskommission;
+- 6. Enteignungskommission.
 
-Kollegialbehörde
+###### § 2 Aufsicht
 
-Fassung gemäss V des Verwaltungsgerichts vom 26. Oktober 1994, in Kraft
-gesetzt auf den 1. Januar 1995.
+<sup>1</sup> Das Verwaltungsgericht beaufsichtigt die Geschäftsführung der in § 1 genannten Kommissionen.
 
-1/1998
+###### § 3 Anwendungsbereich
 
-1
+<sup>1</sup> Diese Verordnung ist insoweit anwendbar, als nicht das kantonale oder das Bundesrecht besondere Bestimmungen enthalten.
 
-173.31
+# 2. Organisation
 
-Rekurskommissionen - V des Verwaltungsgerichtes
+###### § 4 Kollegialbehörde
 
-2
+<sup>1</sup> Die Kommissionen sind zuständig für
 
-Präsident
+- 1. die Wahl des Vizepräsidiums und der Gerichtsschreiberinnen und Gerichtsschreiber;
+- 2. Entscheide in den vom Gesetz festgelegten Angelegenheiten.
 
-Sekretär
+<sup>2</sup> Das Präsidium kann der Kommission weitere Geschäfte vorlegen.
 
-Der Präsident kann der Kommission weitere Geschäfte vorlegen.
+###### § 5 Präsidium
 
-§ 5
-1 Der Präsident vertritt die Kommission nach aussen.
-2 Er wählt und beaufsichtigt das Kanzleipersonal.
-§ 6
-1 In der Regel leitet der Sekretär die Kanzlei, führt die Protokolle und redigiert die Entscheide.
-2 Er kann vom Präsidenten zur weiteren Mitarbeit beigezogen werden.
+<sup>1</sup> Das Präsidium vertritt die Kommission nach aussen.
 
-III. Geschäftsgang
+<sup>2</sup> Es wählt und beaufsichtigt das Kanzleipersonal.
 
-Besetzung
+###### § 6 Gerichtsschreiberin oder Gerichtsschreiber
 
-Zusammensetzung
+<sup>1</sup> In der Regel leitet die Gerichtsschreiberin oder der Gerichtsschreiber die Kanzlei, führt die Protokolle und redigiert die Entscheide.
 
-Verfahrensleitung
+<sup>2</sup> Sie oder er kann vom Präsidium zur weiteren Mitarbeit beigezogen werden.
 
-Referent
+# 3. Geschäftsgang
 
-§ 6a 1)
-1 Die Kommissionen entscheiden in der Regel in Dreierbesetzung.
-2 In Fällen von grundsätzlicher Bedeutung entscheiden die Kommissionen auf Anordnung des Präsidenten in Fünferbesetzung.
-§ 6b 1)
-Der Präsident der Rekurskommission für die Arbeitslosenversicherung
-achtet auf Parität der Zusammensetzung.
-§ 7
-1 Der Präsident leitet das Verfahren und trifft die notwendigen verfahrensleitenden und vorsorglichen Massnahmen.
-2 Er kann den Vizepräsidenten oder ein anderes Mitglied als Instruktionsverantwortlichen bestimmen.
-§ 8
-1 Der Präsident kann ein Mitglied als Referenten bestimmen.
-2 Der Referent stellt Antrag für allfällige weitere Beweiserhebungen und
-die Erledigung des Geschäftes.
+###### § 7 Besetzung
 
-1)
+<sup>1</sup> Die Kommissionen entscheiden in der Regel in Dreierbesetzung.
 
-2
+<sup>2</sup> In Fällen von grundsätzlicher Bedeutung entscheiden die Kommissionen auf Anordnung des Präsidiums in Fünferbesetzung.
 
-Eingefügt durch V des Verwaltungsgerichts vom 3. September 1997.
+###### § 8 Verfahrensleitung
 
-1/1998
+<sup>1</sup> Das Präsidium leitet das Verfahren und trifft die notwendigen verfahrensleitenden und vorsorglichen Massnahmen.
 
-Rekurskommissionen - V des Verwaltungsgerichtes
+<sup>2</sup> Es kann die Vizepräsidentin oder den Vizepräsidenten oder ein anderes Mitglied als Instruktionsrichterin oder Instruktionsrichter bestimmen.
 
-§ 9
-Der Präsident oder Instruktionsverantwortliche kann den Parteien Vorschläge für eine gütliche Verständigung oder einen Vergleich unterbreiten.
-§ 10
-1 Über die Befragung von Beteiligten und Auskunftspersonen oder über
-Augenscheine wird ein Protokoll erstellt.
-1)2
-Die in § 1 genannten Kommissionen sind befugt, Zeugeneinvernahmen durchzuführen, soweit sie kantonal letztinstanzlich entscheiden und
-es sich um zivilrechtliche Ansprüche und Verpflichtungen oder um die
-Stichhaltigkeit einer strafrechtlichen Anklage im Sinne von Artikel 6
-Ziffer 1 der Konvention zum Schutze der Menschenrechte und der
-Grundfreiheiten vom 4. November 1950 2) handelt.
-§ 11
-1 Eine öffentliche Parteiverhandlung findet nur auf Begehren einer Partei
-statt und nur insoweit, als es sich um zivile Ansprüche und Verpflichtungen oder um die Stichhaltigkeit der gegen sie erhobenen strafrechtlichen
-Anklage im Sinne von Artikel 6 Ziffer 1 der Konvention zum Schutze der
-Menschenrechte und der Grundfreiheiten vom 4. November 1950 2) handelt.
-2 Der Präsident oder Instruktionsverantwortliche kann von sich aus einen
-Augenschein oder eine mündliche Verhandlung anordnen.
-3 Es wird ein Protokoll erstellt.
-4 Die Beratung ist nicht öffentlich.
-§ 12
-1 Die Kommission fällt ihre Entscheide in der Regel aufgrund einer
-mündlichen Beratung in einer Sitzung.
-2 Der Sekretär hat beratende Stimme mit dem Recht, Anträge zu stellen.
-3 Bei offensichtlich klarer Rechtslage oder bei Dringlichkeit kann die Beschlussfassung auf dem Zirkulationsweg erfolgen, sofern kein Mitglied
-Einspruch erhebt.
+###### § 9 Referentin oder Referent
 
-1)
-2)
+<sup>1</sup> Das Präsidium kann ein Mitglied als Referentin oder Referenten bestimmen.
 
-173.31
+<sup>2</sup> Die Referentin oder der Referent stellt einen schriftlich begründeten Antrag für allfällige weitere Beweiserhebungen und die Erledigung des Geschäftes.
 
-Verständigung,
-Vergleich
+###### § 10 Verständigung, Vergleich
 
-Ermittlung des
-Sachverhaltes
+<sup>1</sup> Das Präsidium, die Instruktionsrichterin oder der Instruktionsrichter kann den Parteien Vorschläge für eine gütliche Verständigung oder einen Vergleich unterbreiten.
 
-Parteiverhandlung
+###### § 11 Ermittlung des Sachverhalts
 
-Beschlussfassung
+<sup>1</sup> Über die Befragung von Beteiligten, Auskunftspersonen, Zeuginnen und Zeugen oder über Augenscheine wird ein Protokoll erstellt.
 
-Eingefügt durch V des Verwaltungsgerichts vom 26. Oktober 1994, in Kraft
-gesetzt auf den 1. Januar 1995.
-SR 0.101
+###### § 12 Parteiverhandlung
 
-1/1998
+<sup>1</sup> Eine öffentliche Parteiverhandlung findet nur auf Begehren einer Partei statt und nur insoweit, als es sich um zivile Ansprüche und Verpflichtungen oder um die Stichhaltigkeit der gegen sie erhobenen strafrechtlichen Anklage im Sinne von Art. 6 Ziff. 1 der Konvention zum Schutze der Menschenrechte und der Grundfreiheiten vom 4. November 1950[^1] handelt.
 
-3
+<sup>2</sup> Das Präsidium, die Instruktionsrichterin oder der Instruktionsrichter kann einen Augenschein oder eine mündliche Verhandlung anordnen.
 
-173.31
+<sup>3</sup> Es wird ein Protokoll erstellt.
 
-Sitzung
+<sup>4</sup> Die Beratung ist nicht öffentlich.
 
-Redaktion
+###### § 13 Beschlussfassung
 
-Rekurskommissionen - V des Verwaltungsgerichtes
+<sup>1</sup> Die Kommission fällt ihre Entscheide aufgrund einer mündlichen Beratung in einer Sitzung oder im Zirkulationsverfahren.
 
-§ 13
-1 Der Präsident bestimmt den Sitzungstermin und lässt die Akten bei den
-Mitgliedern zirkulieren.
-2 Kann ein Mitglied an einer Sitzung nicht teilnehmen, hat es dies dem
-Präsidenten begründet und rechtzeitig mitzuteilen.
-3 Der Präsident bietet Ersatzmitglieder auf.
-§ 14
-1 Die Redaktion der Entscheide obliegt in der Regel dem Sekretär und erfolgt aufgrund der Beratung.
-2 Der Präsident prüft den Entscheidentwurf.
-3 Die Kommission kann sich die Genehmigung vorbehalten.
+<sup>2</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber hat beratende Stimme mit dem Recht, Anträge zu stellen.
 
-Unterzeichnung
+###### § 14 Sitzung
 
-§ 15
-Die Entscheide der Kollegialbehörde sind vom Vorsitzenden und dem
-Sekretär zu unterzeichnen.
+<sup>1</sup> Das Präsidium bestimmt den Sitzungstermin und lässt die Akten bei den Mitgliedern zirkulieren.
 
-Abschreibung
+<sup>2</sup> Kann ein Mitglied an einer Sitzung nicht teilnehmen oder muss es in den Ausstand treten, hat es dies dem Präsidium begründet und rechtzeitig mitzuteilen.
 
-§ 16
-Die Abschreibung am Protokoll infolge Vergleichs, Rückzuges oder Anerkennung erfolgt durch selbständigen Präsidialentscheid.
+<sup>3</sup> Das Präsidium bietet Ersatzmitglieder auf.
 
-Geschäftskontrolle
+###### § 15 Redaktion
 
-§ 17
-Die Kommissionen führen eine Eingangskontrolle in chronologischer
-Reihenfolge mit Angabe der am Verfahren Beteiligten, der Erledigung,
-der Kosten und des Erledigungsdatums.
+<sup>1</sup> Die Redaktion der Entscheide obliegt in der Regel der Gerichtsschreiberin oder dem Gerichtsschreiber und erfolgt aufgrund der Beratung.
 
-Aktenverzeichnis
-und Protokoll
+<sup>2</sup> Die vorsitzende Richterin oder der vorsitzende Richter prüft den Entscheidentwurf.
 
-Aktenrückgabe
-und Archivierung
+<sup>3</sup> Die Kommission kann sich die Genehmigung vorbehalten.
 
-4
+###### § 16 Unterzeichnung
 
-§ 18
-1 Der Sekretär führt ein Aktenverzeichnis, in das alle Eingaben und anderen Akten in der Reihenfolge ihres Ein- und Ausganges eingetragen werden.
-2 Der gesamte Verfahrensverlauf muss sich aus den Akten ergeben.
-§ 19
-1 Die von den Parteien eingelegten Akten werden in der Regel erst nach
-Ablauf der Rechtsmittelfrist zurückgesandt.
-2 Ist ein Entscheid durch Beschwerde angefochten, übermittelt der Sekretär die Akten mit einem Aktenverzeichnis und der Stellungnahme an die
-Beschwerdeinstanz.
+<sup>1</sup> Die Entscheide der Kollegialbehörde sind von der Vorsitzenden oder dem Vorsitzenden und der Gerichtsschreiberin oder dem Gerichtsschreiber zu unterzeichnen.
 
-1/1998
+###### § 17 Abschreibung
 
-Rekurskommissionen - V des Verwaltungsgerichtes
+<sup>1</sup> Die Abschreibung am Protokoll nach § 52 des Verwaltungsrechtspflegegesetzes[^2] erfolgt durch selbständigen Präsidialentscheid.
 
-173.31
+###### § 18 Geschäftskontrolle
 
-Die Kanzlei hat die Akten während zehn Jahren nach Eintritt der
-Rechtskraft des Entscheides aufzubewahren und danach dem Staatsarchiv abzuliefern.
-3
+<sup>1</sup> Die Kommissionen führen eine Eingangskontrolle in chronologischer Reihenfolge mit Angabe der am Verfahren Beteiligten, der Erledigung, der Kosten und des Erledigungsdatums.
 
-§ 20
-Die Kommissionen besorgen das Inkasso ihrer Gebühren selbst.
+###### § 19 Aktenverzeichnis und Protokoll
 
-Kostenbezug
+<sup>1</sup> Die Gerichtsschreiberin oder der Gerichtsschreiber führt ein Aktenverzeichnis, in das alle Eingaben und anderen Akten in der Reihenfolge ihres Ein- und Ausganges eingetragen werden.
 
-IV. Schlussbestimmung
-§ 21
-Diese Verordnung tritt auf den 1. Januar 1994 in Kraft.
+<sup>2</sup> Der gesamte Verfahrensverlauf muss sich aus den Akten ergeben.
 
-1/1998
+###### § 20 Aktenrückgabe und Archivierung
 
-Inkrafttreten
+<sup>1</sup> Die von den Parteien eingelegten Akten werden in der Regel erst nach Ablauf der Rechtsmittelfrist zurückgesandt.
 
-5
+<sup>2</sup> Ist ein Entscheid durch Beschwerde angefochten, übermittelt die Gerichtsschreiberin oder der Gerichtsschreiber die Akten mit einem Aktenverzeichnis und der Stellungnahme an die Beschwerdeinstanz.
+
+<sup>3</sup> Die Kanzlei hat die Akten während mindestens zehn Jahren nach Eintritt der Rechtskraft des Entscheides aufzubewahren und danach dem Staatsarchiv nach dessen Weisungen abzuliefern.
+
+###### § 21 Kostenbezug
+
+<sup>1</sup> Die Kommissionen besorgen das Inkasso ihrer Gebühren.
+
+# 4. Schlussbestimmungen
+
+###### § 22 Aufhebung bisherigen Rechtes
+
+<sup>1</sup> Die Verordnung des Verwaltungsgerichts über die Organisation und den Geschäftsgang der Rekurskommissionen vom 24. November 1993 wird aufgehoben.
+
+###### § 23 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2013 in Kraft.
+
+48/2012
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 14.11.2012 | 01.01.2013 | Erstfassung | 48/2012 |
+
+[^1]: SR 0.101
+[^2]: RB 170.1
