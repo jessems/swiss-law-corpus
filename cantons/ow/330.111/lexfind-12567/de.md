@@ -3,320 +3,206 @@ jurisdiction: "OW"
 number: "330.111"
 title: "Ausführungsbestimmungen über die Bewährungshilfe im Strafvollzug"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/64984/de"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/330.111/versions/1612/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12567"
-format: "pdf"
+format: "lexwork"
 ---
 
 330.111
-Ausführungsbestimmungen
-über die Bewährungshilfe im Strafvollzug
-vom 19. Dezember 20061
+
+Ausführungsbestimmungen<br>über die Bewährungshilfe im Strafvollzug
+
+vom 19.12.2006 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 376 des Schweizerischen Strafgesetzbuchs vom
-21. Dezember 19372,
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19683
-sowie Artikel 27 Absatz 4 der Strafvollzugsverordnung vom 19. Oktober
-19894,
+
+in Ausführung von Artikel 376 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937[^1],
+
+gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968[^2] sowie Artikel 27 Absatz 4 der Strafvollzugsverordnung vom 19. Oktober 1989[^3],
+
 beschliesst:
 
-I. Organisation und Aufgaben
-Art. 1
+# 1. Organisation und Aufgaben
 
-Begriffe
+###### Art. 1 \* Begriffe
 
-Als Organe der Bewährungshilfe gelten nach diesen Ausführungsbestimmungen die Abteilung5 Straf- und Massnahmenvollzug, die
-Jugendanwaltschaft, die Fürsorgebehörde sowie die einzelnen Betreuer
-oder Betreuerinnen.
-Art. 2
+<sup>1</sup> Als Organe der Bewährungshilfe gelten nach diesen Ausführungsbestimmungen die Dienststelle[^4] Straf- und Massnahmenvollzug, die Jugendanwaltschaft sowie die einzelnen Betreuer oder Betreuerinnen.
 
-Organisation
-a. Bewährungshilfe für Erwachsene
+###### Art. 2 \* Organisation a. Bewährungshilfe für Erwachsene
 
-Die Abteilung Straf- und Massnahmenvollzug organisiert und überwacht die
-Bewährungshilfe für Erwachsene.
-Art. 3
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug ist zuständig betreffend die Bewährungshilfe für Erwachsene. Sie führt einen Bewährungsdienst.
 
-b. Bewährungshilfe für Jugendliche
+###### Art. 3 \* b. Bewährungshilfe für Jugendliche
 
-1
+<sup>1</sup> Die Jugendanwaltschaft ist zuständig betreffend die Bewährungshilfe für Jugendliche.
 
-Die Jugendanwaltschaft organisiert und überwacht die Bewährungshilfe für
-Jugendliche.
-2
+<sup>2</sup> Die nachfolgenden Bestimmungen gelten für die Bewährungshilfe der Jugendlichen sinngemäss.
 
-Die nachfolgenden Bestimmungen gelten für die Bewährungshilfe der
-Jugendlichen sinngemäss.
-Art. 4
+###### Art. 4 \* c. allgemein
 
-c. allgemein
+<sup>1</sup> Die Bewährungshilfe wird durch die den Bewährungsdienst ausgeübt.
 
-1
+<sup>2</sup> Die Bewährungshilfe von Personen ohne Wohnsitz im Kanton ist in der Regel dem allfälligen Wohnsitzkanton der betreuten Person abzutreten.
 
-Die Bewährungshilfe wird durch die Fürsorgebehörde am Wohnsitz der
-betreuten Person ausgeübt.
-2
+###### Art. 5 \* Aufgaben
 
-Für die Bewährungshilfe von Personen ohne Wohnsitz im Kanton ist die
-Abteilung Straf- und Massnahmenvollzug verantwortlich. Sie tritt diese Fälle
-in der Regel dem allfälligen Wohnsitzkanton der betreuten Person ab.
-3
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug hat folgende Aufgaben:
 
-Die Fürsorgebehörde hat der Abteilung Straf- und Massnahmenvollzug
-über die laufenden Bewährungshilfefälle regelmässig Bericht zu erstatten.
-Art. 5
-1
+- a. Bewährungshilfe gemäss den Bestimmungen des Schweizerischen Strafgesetzbuchs;
+- b. Bewährungshilfe auf Anordnung der Begnadigungsinstanz im Falle bedingter Begnadigung.
 
-Aufgaben
+<sup>2</sup> In allen Fällen arbeitet die Amtsstelle mit andern Amtsstellen, wie Gefängnisverwaltungen, Kindes- und Erwachsenenschutzbehörden und Arbeitsamt, sowie mit einschlägigen privaten Institutionen zusammen.
 
-Die Fürsorgebehörde am Wohnsitz der betreuten Person bzw. die
-Abteilung Straf- und Massnahmenvollzug hat folgende Aufgaben:
-a. Bewährungshilfe gemäss den Bestimmungen des Schweizerischen
-Strafgesetzbuchs6,
-b. Bewährungshilfe auf Anordnung der Begnadigungsinstanz im Falle
-bedingter Begnadigung.
+# 2. Durchführung der Bewährungshilfe
 
-AB über die Bewährungshilfe im Strafvollzug
+###### Art. 6 Meldung von Bewährungshilfefällen
 
-330.111
+<sup>1</sup> Die Instanz, welche die Bewährungshilfe verfügt hat, meldet der Dienststelle Straf- und Massnahmenvollzug die Bewährungshilfefälle.
 
-2
+<sup>2</sup> Die Dienststelle Straf- und Massnahmenvollzug nimmt daraufhin die Bewährungshilfe an die Hand. \*
 
-In allen Fällen arbeitet die zuständige Amtsstelle oder Behörde mit andern
-Amtsstellen, wie Gefängnisverwaltungen, Vormundschaftsbehörden und
-Arbeitsamt, sowie mit einschlägigen privaten Institutionen zusammen.
+###### Art. 7 \* Betreuer/Betreuerin
 
-II. Durchführung der Bewährungshilfe
-Art. 6
+<sup>1</sup> In Bewährungshilfefällen hat die Dienststelle Straf- und Massnahmenvollzug für jede betreute Person einen Betreuer oder eine Betreuerin zu bezeichnen. Als solcher bzw. solche kann auch der Beistand oder die Beiständin bezeichnet werden.
 
-Meldung von Bewährungshilfefällen
+<sup>2</sup> Der Betreuer oder die Betreuerin ist durch die Dienststelle Straf- und Massnahmenvollzug über die Rechte und Pflichten zu orientieren.
 
-1
+<sup>3</sup> Der Betreuer bzw. die Betreuerin hat der Dienststelle Straf- und Massnahmenvollzug oder dem zuständigen Gericht periodisch, bei besonderen Vorkommnissen, wie insbesondere bei Widerhandlungen gegen Weisungen, beharrlichem Entzug aus der Bewährungshilfe, Vertrauensmissbrauch, sowie falls sich Weisungen als nicht durchführbar oder nicht mehr erforderlich erweisen, Bericht zu erstatten. Berichte über die betreute Person können durch die Dienststelle Straf- und Massnahmenvollzug jederzeit eingeholt werden.
 
-Die Instanz, welche die Bewährungshilfe verfügt hat, meldet der Abteilung
-Straf- und Massnahmenvollzug die Bewährungshilfefälle.
+<sup>4</sup> Die Kindes- und Erwachsenenschutzbehörde gibt in Fällen der Bewährungshilfe der Dienststelle Straf- und Massnahmenvollzug den einzusetzenden Beistand bzw. die einzusetzende Beiständin bekannt.
 
-2
+###### Art. 8 Vollzugsgefangene
 
-Die Abteilung Straf- und Massnahmenvollzug leitet die Meldung der
-Fürsorgebehörde am Wohnsitz der betreuten Person weiter bzw. nimmt die
-Bewährungshilfe selber an die Hand.
-Art. 7
+<sup>1</sup> Die Organe der Bewährungshilfe nehmen während des Straf- oder Massnahmenvollzugs persönlich Kontakt mit der künftig zu betreuenden Person auf, wenn dieser nicht schon vorher hergestellt worden ist.
 
-Betreuer/Betreuerin
+<sup>2</sup> Die Organe der Bewährungshilfe haben jederzeit das Recht, einen Gefangenen bzw. eine Gefangene in der Vollzugsanstalt zu besuchen.
 
-1
+###### Art. 9 Untersuchungsgefangene
 
-In Bewährungshilfefällen haben die Fürsorgebehörde bzw. die Abteilung
-Straf- und Massnahmenvollzug für jede betreute Person einen Betreuer oder
-eine Betreuerin zu bezeichnen. Als solcher bzw. solche kann auch der
-Vormund oder die Vormundin sowie der Beistand oder die Beiständin
-bezeichnet werden.
+<sup>1</sup> Die Betreuung der Untersuchungs- oder Sicherheitsgefangenen richtet sich nach dem Sozialhilfegesetz[^5].
 
-2
+<sup>2</sup> Diese Betreuung bedarf der Zustimmung der zuständigen Untersuchungs- oder Gerichtsbehörde, soweit nicht Art. 96 des Schweizerischen Strafgesetzbuchs[^6] anwendbar ist. \*
 
-Der Betreuer oder die Betreuerin ist durch die Fürsorgebehörde bzw. durch
-die Abteilung Straf- und Massnahmenvollzug über die Rechte und Pflichten
-zu orientieren.
-3
-Der Betreuer bzw. die Betreuerin hat der Fürsorgebehörde und der
-Abteilung Straf- und Massnahmenvollzug oder dem zuständigen Gericht
-periodisch, bei besonderen Vorkommnissen, wie insbesondere bei
-Widerhandlungen gegen Weisungen, beharrlichem Entzug aus der
-Bewährungshilfe, Vertrauensmissbrauch, sowie falls sich Weisungen als
-nicht durchführbar oder nicht mehr erforderlich erweisen, Bericht zu
-erstatten. Berichte über die betreute Person können durch die Abteilung
-Straf- und Massnahmenvollzug jederzeit eingeholt werden.
-4
+<sup>3</sup> Die Betreuer bzw. Betreuerinnen dürfen sich in keiner Weise in die Strafuntersuchung einmischen.
 
-Die Fürsorgebehörde gibt der Abteilung Straf- und Massnahmenvollzug
-den eingesetzten Betreuer bzw. die eingesetzte Betreuerin bekannt.
-Art. 8
+# 3. Rechte und Pflichten der Organe der Bewährungshilfe
 
-Vollzugsgefangene
+###### Art. 10 Grundsatz
 
-1
+<sup>1</sup> Die Organe der Bewährungshilfe haben die betreuten Personen unauffällig zu betreuen, damit ihr Fortkommen nicht erschwert wird.
 
-Die Organe der Bewährungshilfe nehmen während des Straf- oder
-Massnahmenvollzugs persönlich Kontakt mit der künftig zu betreuenden
-Person auf, wenn dieser nicht schon vorher hergestellt worden ist.
-2
+<sup>2</sup> Sie stehen ihnen mit Rat und Tat bei, namentlich bei der Beschaffung von Unterkunft und Arbeit.
 
-Die Organe der Bewährungshilfe haben jederzeit das Recht, einen
-Gefangenen bzw. eine Gefangene in der Vollzugsanstalt zu besuchen.
-Art. 9
+###### Art. 11 Schweigepflicht
 
-Untersuchungsgefangene
+<sup>1</sup> Die Organe der Bewährungshilfe unterstehen bezüglich der ihnen von den betreuten Personen anvertrauten Tatsachen und bezüglich der Wahrnehmungen bei Ausübung ihrer dienstlichen Tätigkeit der Schweigepflicht gemäss Art. 93 des Schweizerischen Strafgesetzbuchs[^7] und den Bestimmungen des Staatsverwaltungsgesetzes[^8].
 
-1
+<sup>2</sup> In besonderen Fällen liegt der Entscheid über die Entbindung von der Schweigepflicht beim Sicherheits- und Sozialdepartement[^9].
 
-Die Betreuung der Untersuchungs- oder Sicherheitsgefangenen richtet sich
-nach dem Sozialhilfegesetz7.
-2
+###### Art. 12 Lohnverwaltung
 
-Diese Betreuung bedarf der Zustimmung der zuständigen Untersuchungsoder Gerichtsbehörde.
-3
-Die Betreuer bzw. Betreuerinnen dürfen sich in keiner Weise in die Strafuntersuchung einmischen.
+<sup>1</sup> Der Betreuer bzw. die Betreuerin führt die Lohnverwaltung in folgenden Fällen durch:
 
-AB über die Bewährungshilfe im Strafvollzug
+- a. aufgrund von Weisungen, die von der zuständigen Behörde an die betreute Person erlassen wurden;
+- b. auf Ersuchen der betreuten Person.
 
-330.111
+<sup>2</sup> Der Betreuer bzw. die Betreuerin rechnet mit der betreuten Person jährlich über den verwalteten Lohn ab und erstattet der Dienststelle Straf- und Massnahmenvollzug Bericht. \*
 
-III. Rechte und Pflichten der Organe der Bewährungshilfe
-Art. 10
+<sup>3</sup> Allfällige Überschüsse sind mündelsicher anzulegen.
 
-Grundsatz
+###### Art. 13 Akteneinsicht
 
-1
+<sup>1</sup> Die Organe der Bewährungshilfe haben im Rahmen ihrer Aufgaben das Recht, die einschlägigen Strafentscheide einzusehen.
 
-Die Organe der Bewährungshilfe haben die betreuten Personen unauffällig
-zu betreuen, damit ihr Fortkommen nicht erschwert wird.
-2
+###### Art. 14 Meldepflicht und Antragstellung
 
-Sie stehen ihnen mit Rat und Tat bei, namentlich bei der Beschaffung von
-Unterkunft und Arbeit.
-Art. 11
+<sup>1</sup> Wenn sich eine betreute Person beharrlich der Bewährungshilfe bzw. der Betreuung entzieht oder Weisungen missachtet, oder wenn die Bewährungshilfe oder die Weisungen nicht durchführbar oder nicht mehr erforderlich sind, hat der Betreuer bzw. die Betreuerin der Dienststelle Straf- und Massnahmenvollzug oder dem zuständigen Gericht Meldung zu erstatten. Die Meldung kann mit einem Antrag verbunden werden.
 
-Schweigepflicht
+<sup>2</sup> Die Dienststelle Straf- und Massnahmenvollzug entscheidet, ob sie der Behörde, welche die Bewährungshilfe angeordnet hat, Bericht und Antrag stellt.
 
-1
+###### Art. 15 Entschädigung der Betreuer bzw. Betreuerinnen
 
-Die Organe der Bewährungshilfe unterstehen bezüglich der ihnen von den
-betreuten Personen anvertrauten Tatsachen und bezüglich der
-Wahrnehmungen bei Ausübung ihrer dienstlichen Tätigkeit der
-Schweigepflicht gemäss Art. 93 des Schweizerischen Strafgesetzbuchs8 und
-den Bestimmungen des Staatsverwaltungsgesetzes9.
-2
+<sup>1</sup> Die Betreuer bzw. Betreuerinnen, die nicht im Rahmen ihrer Arbeit in der öffentlichen Verwaltung eingesetzt werden, haben Anspruch auf Spesenentschädigung von der Behörde, die sie beauftragt.
 
-In besonderen Fällen liegt der Entscheid über die Entbindung von der
-Schweigepflicht beim Sicherheits- und Justizdepartement10.
-Art. 12
+# 4. Zuführung und finanzielle Unterstützung
 
-Lohnverwaltung
+###### Art. 16 \* Zuführung
 
-1
+<sup>1</sup> Die Dienststelle Straf- und Massnahmenvollzug kann eine betreute Person der Bewährungshilfe polizeilich zuführen lassen, wenn sie sich ihr beharrlich entzieht.
 
-Der Betreuer bzw. die Betreuerin führt die Lohnverwaltung in folgenden
-Fällen durch:
-a. aufgrund von Weisungen, die von der zuständigen Behörde an die
-betreute Person erlassen wurden;
-b. auf Ersuchen der betreuten Person.
-2
-Der Betreuer bzw. die Betreuerin rechnet mit der betreuten Person jährlich
-über den verwalteten Lohn ab und erstattet der Fürsorgebehörde Bericht.
-3
+###### Art. 17 Finanzielle Unterstützung
 
-Allfällige Überschüsse sind mündelsicher anzulegen.
+<sup>1</sup> Für die finanzielle Unterstützung der betreuten Person kann der Fonds für Strafentlassene in Anspruch genommen werden.
 
-Art. 13
+<sup>2</sup> Die Unterstützung soll im Rahmen der zur Verfügung stehenden Mittel bemessen werden.
 
-Akteneinsicht
+<sup>3</sup> Die Höhe der Unterstützung wird durch die Dienststelle Straf- und Massnahmenvollzug bestimmt. \*
 
-Die Organe der Bewährungshilfe haben im Rahmen ihrer Aufgaben das
-Recht, die einschlägigen Strafentscheide einzusehen.
-Art. 14
+# 5. Schlussbestimmungen
 
-Meldepflicht und Antragstellung
+###### Art. 18 \* Rechtsmittel
 
-1
+<sup>1</sup> Beschwerden gegen die Amtsführung des Betreuers bzw. der Betreuerin oder des Beistandes bzw. der Beiständin, soweit diese zum Aufgabenbereich der Bewährungshilfe gehört, sind an die Dienststelle Straf- und Massnahmenvollzug zu richten.
 
-Wenn sich eine betreute Person beharrlich der Bewährungshilfe bzw. der
-Betreuung entzieht oder Weisungen missachtet, oder wenn die
-Bewährungshilfe oder die Weisungen nicht durchführbar oder nicht mehr
-erforderlich sind, hat der Betreuer bzw. die Betreuerin der Abteilung Strafund Massnahmenvollzug oder dem zuständigen Gericht Meldung zu
-erstatten. Die Meldung kann mit einem Antrag verbunden werden.
-2
+<sup>2</sup> Gegen Verfügungen der Dienststelle Straf- und Massnahmenvollzug kann innert 20 Tagen schriftlich und mit Begründung beim Sicherheits- und Sozialdepartement Beschwerde erhoben werden.
 
-Die Abteilung Straf- und Massnahmenvollzug entscheidet, ob sie der
-Behörde, welche die Bewährungshilfe angeordnet hat, Bericht und Antrag
-stellt.
+###### Art. 19 Inkrafttreten
 
-Art. 15
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2007 in Kraft.
 
-Entschädigung der Betreuer bzw. Betreuerinnen
+**Informationen zum Erlass**
 
-Die Betreuer bzw. Betreuerinnen, die nicht im Rahmen ihrer Arbeit in der
-öffentlichen Verwaltung eingesetzt werden, haben Anspruch auf
-Spesenentschädigung von der Behörde, die sie beauftragt.
+Ursprüngliche Fundstelle: OGS 2006, 92
 
-AB über die Bewährungshilfe im Strafvollzug
+geändert durch
 
-330.111
+- die AB zur V betreffend die Einführung des Kindes- und Erwachsenenschutzrechts vom 26. Juni 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 48)
 
-IV. Zuführung und finanzielle Unterstützung
-Art. 16
+OGS 2006, 92
 
-Zuführung
+# Änderungstabelle - Nach Beschluss
 
-Die Fürsorgebehörde oder die Abteilung Straf- und Massnahmenvollzug
-kann eine betreute Person der Bewährungshilfe polizeilich zuführen lassen,
-wenn sie sich ihr beharrlich entzieht.
-Art. 17
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.12.2006 | 01.01.2007 | Erlass | Erstfassung | OGS 2006, 92 |
+| 26.06.2012 | 01.01.2013 | Art. 1 | totalrevidiert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 2 | totalrevidiert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 3 | totalrevidiert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 4 | totalrevidiert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 5 | totalrevidiert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 6 Abs. 2 | geändert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 7 | totalrevidiert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 9 Abs. 2 | geändert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 12 Abs. 2 | geändert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 16 | totalrevidiert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 17 Abs. 3 | geändert | OGS 2012, 48 |
+| 26.06.2012 | 01.01.2013 | Art. 18 | totalrevidiert | OGS 2012, 48 |
 
-Finanzielle Unterstützung
+# Änderungstabelle - Nach Artikel
 
-1
-Für die finanzielle Unterstützung der betreuten Person kann der Fonds für
-Strafentlassene in Anspruch genommen werden.
-2
-Die Unterstützung soll im Rahmen der zur Verfügung stehenden Mittel
-bemessen werden.
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.12.2006 | 01.01.2007 | Erstfassung | OGS 2006, 92 |
+| Art. 1 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
+| Art. 2 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
+| Art. 3 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
+| Art. 4 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
+| Art. 5 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
+| Art. 6 Abs. 2 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
+| Art. 7 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
+| Art. 9 Abs. 2 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
+| Art. 12 Abs. 2 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
+| Art. 16 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
+| Art. 17 Abs. 3 | 26.06.2012 | 01.01.2013 | geändert | OGS 2012, 48 |
+| Art. 18 | 26.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 48 |
 
-Die Höhe der Unterstützung wird durch die Abteilung Straf- und
-Massnahmenvollzug
-bestimmt.
-Die
-Fürsorgebehörde
-hat
-ein
-entsprechendes Gesuch zu stellen.
-
-V. Schlussbestimmungen
-Art. 18
-
-Rechtsmittel
-
-1
-Beschwerden gegen die Amtsführung des Betreuers bzw. der Betreuerin
-sind an die Abteilung Straf- und Massnahmenvollzug zu richten.
-2
-
-Gegen Verfügungen der Abteilung Straf- und Massnahmenvollzug, der
-Jugendanwaltschaft sowie der Fürsorgebehörde kann innert 20 Tagen
-schriftlich und mit Begründung beim Sicherheits- und Justizdepartement
-Beschwerde erhoben werden.
-Art. 19
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. Januar 2007 in Kraft.
-
-1
-2
-3
-4
-5
-
-6
-7
-8
-9
-10
-
-ABl 2006, 1896
-SR 311.0
-GDB 101
-GDB 330.11
-Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. April 2010 angepasst. Die Anpassung wurde
-im ganzen Erlass vorgenommen
-SR 311.0
-GDB 870.1
-SR 311.0
-GDB 130.1
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
-im ganzen Erlass vorgenommen
+[^1]: SR 311.0
+[^2]: GDB 101.0
+[^3]: GDB 330.11
+[^4]: Die Amtsstellenbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) am 1. November 2016 angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen
+[^5]: GDB 870.1
+[^6]: SR 311.0
+[^7]: SR 311.0
+[^8]: GDB 130.1
+[^9]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 (OGS 2008, 49) und auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
