@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1)"
 short: "OLL 1"
 lang: "it"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20110801-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-243-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul lavoro
 822.111
 
 (OLL 1)
-del 10 maggio 2000 (Stato 1° agosto 2011)
+del 10 maggio 2000 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 40 della legge del 13 marzo 19641 sul lavoro (legge, LL);
@@ -125,8 +125,7 @@ frutticoltura, la viticoltura, l’orticoltura, la bacchicoltura, la tenuta di b
 
 Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori,
 con effetto dal 1° gen. 2008 (RU 2007 4959).
-Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005
-(RU 2004 2411).
+Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2411).
 
 Ordinanza 1 concernente la legge sul lavoro
 
@@ -189,14 +188,16 @@ pubbliche di Stati esteri
 1 Il personale di organizzazioni internazionali o di amministrazioni pubbliche di
 
 Stati esteri comprende:
+a.
 
 6
 7
 
+il personale delle missioni diplomatiche e delle sedi consolari di Stati esteri
+in Svizzera, a condizione che eserciti funzioni legate alla sovranità oppure
 Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori,
 con effetto dal 1° gen. 2008 (RU 2007 4959).
-Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005
-(RU 2004 2411).
+Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2411).
 
 3
 
@@ -204,12 +205,7 @@ Introdotto dal n. I dell’O del 7 apr. 2004, in vigore dal 1° gen. 2005
 
 Tutela dei lavoratori
 
-a.
-
-il personale delle missioni diplomatiche e delle sedi consolari di Stati esteri
-in Svizzera, a condizione che eserciti funzioni legate alla sovranità oppure
 che abbia un rapporto di lavoro retto dal diritto pubblico con lo Stato accreditante;
-
 b.
 
 il personale delle missioni permanenti presso le organizzazioni internazionali, con le quali la Svizzera ha concluso un accordo di sede, a condizione
@@ -228,8 +224,9 @@ concessionarie di trasporti ferroviari, marittimi e aerei, fatte salve le dispos
 
 2 D’intesa con la Direzione del diritto internazionale pubblico del Dipartimento
 
-federale degli affari esteri, la Segreteria di Stato dell’economia (Ufficio federale)8
-stabilisce un elenco delle organizzazioni che adempiono i presupposti conformemente al capoverso 1 lettere b e c.
+federale degli affari esteri, la Segreteria di Stato dell’economia (SECO)8 stabilisce
+un elenco delle organizzazioni che adempiono i presupposti conformemente al
+capoverso 1 lettere b e c.
 Art. 9
 
 Ufficio direttivo elevato
@@ -261,7 +258,8 @@ ordinanze.
 4
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo.
 
 Ordinanza 1 concernente la legge sul lavoro
 
@@ -320,8 +318,7 @@ professionale, sulla base di una disposizione legale, è considerato tempo di la
 
 9
 
-Abrogato dal n. I dell’O del 7 apr. 2004, con effetto dal 1° gen. 2005
-(RU 2004 2411).
+Abrogato dal n. I dell’O del 7 apr. 2004, con effetto dal 1° gen. 2005 (RU 2004 2411).
 
 5
 
@@ -1308,9 +1305,10 @@ la propria la sede.
 
 un’ordinanza. Esso non deve contenere alcun onere che non sia previsto nella legge
 o in un’ordinanza.
-5 L'Ufficio federale notifica i suoi permessi ai Cantoni dove sono ubicate le aziende;
+5 La SECO notifica i suoi permessi ai Cantoni dove sono ubicate le aziende; i Can-
 
-i Cantoni procedono allo stesso modo in caso di permessi che disciplinano fattispecie che coinvolgono più Cantoni.
+toni procedono allo stesso modo in caso di permessi che disciplinano fattispecie che
+coinvolgono più Cantoni.
 
 Capitolo 3: Provvedimenti in caso di lavoro notturno
 Sezione 1: Visita medica e consulenza
@@ -1322,8 +1320,8 @@ Definizione di visita medica e consulenza
 1 La visita medica comprende un controllo di base dello stato di salute del lavoratore
 
 in questione. L’estensione della visita dipende dal tipo di attività che il lavoratore
-deve esercitare e dai rischi sul posto di lavoro. L'Ufficio federale emana una guida
-per la visita medica e la consulenza.
+deve esercitare e dai rischi sul posto di lavoro. La SECO emana una guida per la
+visita medica e la consulenza.
 2 La visita medica giusta gli articoli 29, 30 e 45 dev’essere effettuata da un medico
 
 che si è familiarizzato con il processo di lavoro, le condizioni di lavoro e i principi di
@@ -1438,8 +1436,8 @@ d.
 sostenere i lavoratori che hanno obblighi di educazione o di assistenza conformemente all’articolo 36 della legge, affinché essi possano provvedervi
 direttamente o attraverso terzi.
 
-Capitolo 4:15 …
-Art. 47 a 59
+Capitolo 4: …
+Art. 47 a 5915
 
 Capitolo 5: Protezione speciale delle donne
 Sezione 1: Occupazione durante la maternità
@@ -1463,7 +1461,7 @@ a.
 il periodo che una madre dedica all’allattamento all’interno dell’azienda è
 considerato tempo di lavoro;
 
-Abrogato dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori,
+Abrogati dall’art. 22 dell’O del 28 set. 2007 sulla protezione dei giovani lavoratori,
 con effetto dal 1° gen. 2008 (RU 2007 4959).
 
 21
@@ -1559,11 +1557,12 @@ h.
 i lavori nell’ambito di sistemi di organizzazione del tempo di lavoro che, per
 esperienza, portano a un forte aggravio.
 
-4 Il Dipartimento federale dell’economia stabilisce in un’ordinanza i criteri di valu-
+4 Il Dipartimento federale dell’economia, della formazione e della ricerca16 stabili-
 
-tazione dei lavori pericolosi o gravosi elencati nel capoverso 3. Esso definisce inoltre le sostanze, i microrganismi e i lavori che, per esperienza e per lo stato della
-scienza, presentano un potenziale di pericolo particolarmente elevato per la madre e
-il bambino e per i quali è vietata ogni occupazione di donne incinte e di madri allattanti.
+sce in un’ordinanza i criteri di valutazione dei lavori pericolosi o gravosi elencati nel
+capoverso 3. Esso definisce inoltre le sostanze, i microrganismi e i lavori che, per
+esperienza e per lo stato della scienza, presentano un potenziale di pericolo particolarmente elevato per la madre e il bambino e per i quali è vietata ogni occupazione
+di donne incinte e di madri allattanti.
 Art. 63
 
 Valutazione dei rischi e informazione
@@ -1574,7 +1573,7 @@ Valutazione dei rischi e informazione
 con lavori pericolosi o gravosi per la madre e il bambino giusta
 l’articolo 62 deve, mediante un esperto competente, procedere alla valutazione dei
 rischi secondo i principi dell’articolo 11a segg. dell’ordinanza del 19 dicembre
-198316 sulla prevenzione degli infortuni e delle malattie professionali e alle prescrizioni specifiche sul ricorso a specialisti in caso di maternità.
+198317 sulla prevenzione degli infortuni e delle malattie professionali e alle prescrizioni specifiche sul ricorso a specialisti in caso di maternità.
 2 La valutazione dei rischi è effettuata prima dell’assunzione di donne in un’azienda
 
 o in una parte dell’azienda giusta l’articolo 62 e in occasione di ogni modifica
@@ -1589,7 +1588,7 @@ le prescrizioni giusta l’articolo 62 capoverso 4;
 
 b.
 
-le prescrizioni dell’ordinanza 3 del 18 agosto 199317 concernente la legge; e
+le prescrizioni dell’ordinanza 3 del 18 agosto 199318 concernente la legge; e
 
 c.
 
@@ -1601,19 +1600,14 @@ malattie professionali.
 esauriente e adeguato, le donne che svolgono lavori gravosi e pericolosi sui pericoli
 e i provvedimenti connessi con la gravidanza e la maternità.
 
-Sezione 3: Restrizioni e divieti di occupazione
-Art. 64
-
-Esenzione dal lavoro e trasferimento
-(art. 35 e 35a LL)
-
-1 Le donne incinte e le madri allattanti sono esentate, su loro domanda, da lavori che
-
-sono gravosi per loro.
-
 16
-17
 
+17
+18
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 RS 832.30
 RS 822.113
 
@@ -1623,6 +1617,15 @@ RS 822.113
 
 Tutela dei lavoratori
 
+Sezione 3: Restrizioni e divieti di occupazione
+Art. 64
+
+Esenzione dal lavoro e trasferimento
+(art. 35 e 35a LL)
+
+1 Le donne incinte e le madri allattanti sono esentate, su loro domanda, da lavori che
+
+sono gravosi per loro.
 2 Le donne che, conformemente al certificato medico, nei primi mesi dopo il parto
 
 non hanno ripreso appieno la propria capacità lavorativa, non possono essere impiegate in lavori che superano detta capacità.
@@ -1654,6 +1657,9 @@ Lavori vietati
 
 È vietato impiegare le donne in cantieri di costruzione sotterranei, salvo che si tratti
 di:
+
+24
+
 a.
 
 attività scientifiche;
@@ -1670,6 +1676,10 @@ d.
 
 attività di breve durata a carattere non manuale.
 
+Ordinanza 1 concernente la legge sul lavoro
+
+822.111
+
 Capitolo 6: Obblighi particolari del datore di lavoro e del lavoratore
 Sezione 1: Regolamento aziendale
 Art. 67
@@ -1680,29 +1690,18 @@ o emanato dal datore di lavoro
 
 1 La delegazione dei lavoratori è eletta liberamente se l’elezione è avvenuta secondo
 
-i principi degli articoli 5–7 della legge del 17 dicembre 199318 sulla partecipazione.
+i principi degli articoli 5–7 della legge del 17 dicembre 199319 sulla partecipazione.
 2 Se il regolamento aziendale è emanato dal datore di lavoro, un esemplare è affisso
 
-nell’azienda in luogo ben visibile o è distribuito ai lavoratori. Entro quattro setti18
-
-24
-
-RS 822.14
-
-Ordinanza 1 concernente la legge sul lavoro
-
-822.111
-
-mane, i lavoratori possono esprimere per scritto il loro parere o devono essere ascoltati personalmente dal datore di lavoro.
+nell’azienda in luogo ben visibile o è distribuito ai lavoratori. Entro quattro settimane, i lavoratori possono esprimere per scritto il loro parere o devono essere ascoltati personalmente dal datore di lavoro.
 Art. 68
 
 Pubblicazione del regolamento aziendale
 (art. 39 LL)
 
 1 Il regolamento aziendale va affisso nell’azienda in luogo ben visibile o distribuito
-
 ai lavoratori.
-2 Esso va inviato all’autorità cantonale.19
+2 Esso va inviato all’autorità cantonale.20
 
 Sezione 2: Ulteriori obblighi nei confronti dei lavoratori
 Art. 69
@@ -1721,7 +1720,20 @@ un impiego previsto con i nuovi orari di lavoro, sul momento dell’introduzione
 verso 1 lettera b della legge le prescrizioni della legge e della presente ordinanza in
 materia di protezione dei giovani, di maternità e di attribuzione di periodi di riposo
 compensativi per il lavoro notturno.
+
+19
+20
+
+RS 822.14
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+25
+
+822.111
 Art. 70
+
+Tutela dei lavoratori
 
 Informazione e istruzione dei lavoratori
 (art. 48 LL)
@@ -1736,18 +1748,7 @@ caso di modifica delle condizioni di lavoro; se necessario, va ripetuta.
 2 Le informazioni e le istruzioni devono essere impartite durante l’orario di lavoro e
 
 non possono essere messe a carico dei lavoratori.
-
-19
-
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-25
-
-822.111
 Art. 71
-
-Tutela dei lavoratori
 
 Partecipazione dei lavoratori
 (art. 48 e 6 cpv. 3 LL)
@@ -1799,7 +1800,11 @@ la durata (giornaliera e settimanale) del lavoro effettivamente svolto, inclusi
 il lavoro compensativo e il lavoro straordinario nonché la loro posizione
 sull’arco della giornata;
 
+Ordinanza 1 concernente la legge sul lavoro
+
 d.
+
+822.111
 
 i giorni di riposo o di riposo compensativo concessi settimanalmente se non
 cadono regolarmente di domenica;
@@ -1826,11 +1831,7 @@ i.
 i risultati delle inchieste mediche quanto all’idoneità o all’inidoneità in caso
 di lavoro notturno o di maternità;
 
-Ordinanza 1 concernente la legge sul lavoro
-
 j.
-
-822.111
 
 la presenza di motivi di esclusione oppure i risultati della valutazione dei
 rischi in caso di maternità e le misure aziendali adottate di conseguenza.
@@ -1860,19 +1861,27 @@ Capitolo 7: Attribuzioni e organizzazione delle autorità
 Sezione 1: Confederazione
 Art. 75
 
-Ufficio federale
+Segreteria di Stato dell'economia
 (art. 42 cpv. 3 LL)
 
-1 L’Ufficio federale è il servizio della Confederazione preposto alla protezione dei
+1 La SECO è il servizio della Confederazione preposto alla protezione dei lavoratori.
 
-lavoratori. Esso esplica in particolare i seguenti compiti:20
-
-20
-
+Esso esplica in particolare i seguenti compiti:21
 a.
+
+21
 
 controlla e coordina l’applicazione della legge da parte dei Cantoni e vigila
 sull’uniformità dell’applicazione del diritto;
+
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1347).
+
+27
+
+822.111
+
+Tutela dei lavoratori
 
 b.
 
@@ -1896,15 +1905,6 @@ f.
 
 studia questioni di fondo e casi particolari relativi alla protezione dei lavoratori e chiarisce casi di importanza generale;
 
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1347).
-
-27
-
-822.111
-
-Tutela dei lavoratori
-
 g.
 
 sostiene gli sforzi intesi a promuovere la protezione della salute sul posto di
@@ -1923,69 +1923,60 @@ nelle amministrazioni pubbliche;
 j.
 
 applica la procedura di approvazione dei piani giusta gli articoli 7 e 8 della
-legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62a – 62c della legge federale del 21 marzo 199721 sull’organiz-zazione
+legge nell’ambito del coordinamento della procedura federale giusta l’articolo 62a – 62c della legge federale del 21 marzo 199722 sull’organiz-zazione
 del Governo e dell’Amministrazione.
 
-2 Sempreché lo esigano i compiti di cui al capoverso 1, l’Ufficio federale ha accesso
+2 Sempreché lo esigano i compiti di cui al capoverso 1, la SECO ha accesso a tutte le
 
-a tutte le aziende.
-3 L’Ufficio federale, su richiesta e dietro rimborso delle spese, può assumere inte-
+aziende.
+3 La SECO, su richiesta e dietro rimborso delle spese, può assumere integralmente o
 
-gralmente o parzialmente taluni compiti di un Cantone quando per mancanza di
-personale, di mezzi o della necessaria formazione, il Cantone non è in grado di
-assolverli.
-4 L’Ufficio
+parzialmente taluni compiti di un Cantone quando per mancanza di personale, di
+mezzi o della necessaria formazione, il Cantone non è in grado di assolverli.
+4 La SECO può prescrivere moduli uniformi per domande, permessi e approvazioni.
 
-federale può prescrivere moduli uniformi per domande, permessi e
-approvazioni.
-Art. 7622
-
+Art. 7623
 Art. 77
 
-Decisioni dell’Ufficio federale e misure sostitutive
+Decisioni della SECO e misure sostitutive
 (art. 42, 50, 51 e 53 LL)
 
-1 L’Ufficio federale, nel suo ambito di compiti, può emanare decisioni nei confronti
+1 La SECO, nel suo ambito di compiti, può emanare decisioni nei confronti del
 
-del datore di lavoro, esortandolo ad adottare le misure necessarie a ristabilire
-l’ordine legale. In caso di pericolo imminente, egli può emanare decisioni a titolo
-preventivo.
+datore di lavoro, esortandolo ad adottare le misure necessarie a ristabilire l’ordine
+legale. In caso di pericolo imminente, egli può emanare decisioni a titolo preventivo.
 2 Le decisioni menzionate nel capoverso 1 devono essere comunicate per scritto; le
 
 misure preventive vanno confermate e motivate successivamente. Al datore di
 lavoro va impartito un termine entro il quale deve ristabilire l’ordine legale e darne
 conferma.
-3 Se entro il termine legale, il datore di lavoro non ottempera alle decisioni o alle
-
-misure imposte, l’Ufficio federale adotta le misure che si impongono a spese del
-datore di lavoro e pronuncia le sanzioni penali appropriate.
-4 …23
-
-21
 22
 23
 
 28
 
 RS 172.010
-Abrogato dal n. I dell'O del 6 lug. 2011, con effetto dal 1° ago. 2011 (RU 2011 3381).
-Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Abrogato dal n. I dell’O del 6 lug. 2011, con effetto dal 1° ago. 2011 (RU 2011 3381).
 
 Ordinanza 1 concernente la legge sul lavoro
 
-Art. 78
-
 822.111
+
+3 Se entro il termine legale, il datore di lavoro non ottempera alle decisioni o alle
+
+misure imposte, la SECO adotta le misure che si impongono a spese del datore di
+lavoro e pronuncia le sanzioni penali appropriate.
+4 …24
+
+Art. 78
 
 Misure concernenti l’alta vigilanza
 (art. 42 LL)
 
 Se l’autorità cantonale d’esecuzione omette di eseguire un atto ufficiale necessario o
-se le decisioni contraddicono del tutto o in parte la legge, l’Ufficio federale emana le
-necessarie direttive. In presenza di un pericolo imminente o di violazioni gravi di
-beni giuridici, l’Ufficio federale adotta di sua iniziativa le misure necessarie per
-ristabilire l’ordine legale.
+se le decisioni contraddicono del tutto o in parte la legge, la SECO emana le necessarie direttive. In presenza di un pericolo imminente o di violazioni gravi di beni
+giuridici, la SECO adotta di sua iniziativa le misure necessarie per ristabilire l’ordine
+legale.
 
 Sezione 2: Cantoni
 Art. 79
@@ -2034,22 +2025,27 @@ d.
 le condizioni di assunzione di tali persone conferiscano loro la sicurezza
 indispensabile all’esercizio dell’attività e garantiscano la loro indipendenza.
 
-3 L’Ufficio federale emana direttive circa il livello qualitativo della formazione e del
-perfezionamento professionale e il numero delle persone preposte alla vigilanza da
-impiegare per ogni Cantone in funzione del numero delle aziende, dei compiti legali
-da adempiere e della loro complessità.
+3 La SECO emana direttive circa il livello qualitativo della formazione e del perfezionamento professionale e il numero delle persone preposte alla vigilanza da im-
+
+24
+
+Abrogato dal n. IV 37 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 
 29
 
 822.111
-Art. 80
 
 Tutela dei lavoratori
+
+piegare per ogni Cantone in funzione del numero delle aziende, dei compiti legali da
+adempiere e della loro complessità.
+Art. 80
 
 Comunicazioni e rapporti
 (art. 41 LL)
 
-1 I Cantoni comunicano all’Ufficio federale:
+1 I Cantoni comunicano alla SECO:
 
 a.
 
@@ -2071,16 +2067,19 @@ d.
 le decisioni in merito alle misure amministrative, alle sentenze penali e alle
 ordinanze di non luogo a procedere in versione integrale e motivata.
 
-2 I Cantoni trasmettono annualmente all’Ufficio federale i dati necessari per il rap-
+2 I Cantoni trasmettono annualmente alla SECO i dati necessari per il rapporto
 
-porto all’attenzione dell’Organizzazione internazionale del lavoro e per provvedere
-all’alta vigilanza.
-3 I dati richiesti dall’Ufficio federale devono essergli trasmessi entro tre mesi dalla
+all’attenzione dell’Organizzazione internazionale del lavoro e per provvedere all’alta
+vigilanza.
+3I
 
-fine dell’anno di riferimento.
-4 L’autorità cantonale trasmette all’Ufficio federale una copia dei permessi concer-
+dati richiesti dalla SECOdevono essergli trasmessi entro tre mesi dalla fine
+dell’anno di riferimento.
 
-nenti la durata del lavoro da essa rilasciati e lo informa delle decisioni e dei provvedimenti presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.24
+4 L’autorità cantonale trasmette alla SECO una copia dei permessi concernenti la
+
+durata del lavoro da essa rilasciati e lo informa delle decisioni e dei provvedimenti
+presi conformemente agli articoli 51 capoversi 2 e 3, 52 e 53 della legge.25
 
 Sezione 3: Commissione federale del lavoro
 Art. 81
@@ -2102,35 +2101,35 @@ le associazioni padronali e dei lavoratori, entrambe con sette membri;
 
 d.
 
-le organizzazioni femminili con un membro.25
+le organizzazioni femminili con un membro.26
 
-2 La presidenza è assunta dal direttore della Direzione del lavoro dell'Ufficio fede-
+2 La presidenza è assunta dal direttore della Direzione del lavoro della SECO o dal
 
-rale o dal suo supplente.
-3 I membri sono eletti per la corrispondente durata del periodo amministrativo appli-
+suo supplente.
 
-cabile alle autorità federali.
-
-24
 25
+26
 
 30
 
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1347).
-Nuovo testo giusta il n. I dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011
+Nuovo testo giusta il n. I dell’O del 6 lug. 2011, in vigore dal 1° ago. 2011
 (RU 2011 3381).
 
 Ordinanza 1 concernente la legge sul lavoro
 
 822.111
 
+3 I membri sono eletti per la corrispondente durata del periodo amministrativo appli-
+
+cabile alle autorità federali.
 4 Per l’esame di determinati problemi, la Commissione può costituire sottocommis-
 
 sioni e ricorrere a periti.
-5 Il regolamento interno è emanato dal Dipartimento federale dell’economia, d’inte-
+5 Il regolamento interno è emanato dal Dipartimento federale dell’economia, della
 
-sa con la Commissione.
+formazione e della ricerca, d’intesa con la Commissione.
 
 Capitolo 8: Protezione dei dati e gestione dei dati
 Sezione 1:
@@ -2190,15 +2189,14 @@ personali non degni di particolare protezione, qualora si possa far valere un in
 pubblico o un interesse privato superiore.
 
 Sezione 2: Sistemi di informazione e di documentazione
-Art. 8526
+Art. 8527
 
 Sistema di informazione e di documentazione della Confederazione
 (art. 44b LL e. 96 LAINF)
 
-1 L’Ufficio
+1 La SECO, nell’ambito della sua attività di vigilanza e di esecuzione, gestisce un
 
-federale, nell’ambito della sua attività di vigilanza e di esecuzione,
-gestisce un sistema automatizzato di informazione e di documentazione per:
+sistema automatizzato di informazione e di documentazione per:
 a.
 
 i permessi concernenti la durata del lavoro;
@@ -2248,7 +2246,7 @@ la data di registrazione nel sistema e la data di cancellazione.
 
 a.
 
-26
+27
 
 32
 
@@ -2256,7 +2254,7 @@ i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi
 d’esercizio nell’ambito della procedura di cui all’articolo 7 capoverso 4 della
 legge;
 
-Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
 (RU 2009 2399).
 
 Ordinanza 1 concernente la legge sul lavoro
@@ -2276,7 +2274,7 @@ d.
 le decisioni, le valutazioni dei rischi, le perizie, le denunce e le sentenze
 penali.
 
-Art. 8627
+Art. 8628
 
 Sistemi di informazione e di documentazione dei Cantoni
 (art. 44b LL)
@@ -2300,7 +2298,7 @@ c.
 i piani, le descrizioni dei piani, le approvazioni dei piani e i permessi
 d’esercizio.
 
-Art. 8728
+Art. 8729
 
 Scambio di dati e sicurezza dei dati
 (art. 44 cpv. 2, 44a e 44b LL)
@@ -2308,46 +2306,43 @@ Scambio di dati e sicurezza dei dati
 1 Le autorità della Confederazione e dei Cantoni responsabili dell’esecuzione della
 
 legge o della LAINF si scambiano reciprocamente i dati se ciò è necessario per
-l’adempimento dei loro compiti legali. L’autorità cantonale comunica immediatamente all’Ufficio federale in particolare i dati di cui all’articolo 86 capoverso 2
-lettere a e b.
+l’adempimento dei loro compiti legali. L’autorità cantonale comunica immediatamente alla SECO in particolare i dati di cui all’articolo 86 capoverso 2 lettere a e b.
 2 Le autorità della Confederazione e dei Cantoni possono connettere i loro sistemi
 
 automatizzati di informazione e di documentazione.
 3 Esse si accordano reciprocamente, laddove esista una simile connessione, l’accesso
 
 nella procedura di richiamo a tutti i dati non degni di una particolare protezione.
-4 L’Ufficio federale e i Cantoni prendono le misure necessarie affinché i terzi non
+4 La SECO e i Cantoni prendono le misure necessarie affinché i terzi non autorizzati
 
-autorizzati non possano accedere ai dati.
+non possano accedere ai dati.
 Art. 88
 
 Registrazione, modifica e archiviazione dei dati
 (art. 44b LL)
 
-1 I dati sono gestiti centralmente dall’Ufficio federale per la Confederazione; per il
+1 I dati sono gestiti centralmente dalla SECO per la Confederazione; per il Cantone
 
-Cantone la gestione spetta all’autorità cantonale competente.
+la gestione spetta all’autorità cantonale competente.
 2 I dati concernenti persone devono essere distrutti cinque anni dopo la scadenza
 
 della loro validità, sempreché non debbano essere consegnati all’Archivio federale.
-
-27
+Tale scadenza non vale per i dati resi anonimi, elaborati per scopi di pianificazione,
+ricerca o statistica.
 28
+29
 
-Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
 (RU 2009 2399).
-Nuovo testo giusta il n. I dell'O del 6 mag. 2009, in vigore dal 1° giu. 2009
+Nuovo testo giusta il n. I dell’O del 6 mag. 2009, in vigore dal 1° giu. 2009
 (RU 2009 2399).
 
 33
 
 822.111
+Art. 89
 
 Tutela dei lavoratori
-
-Tale scadenza non vale per i dati resi anonimi, elaborati per scopi di pianificazione,
-ricerca o statistica.
-Art. 89
 
 Protezione dei dati
 (art. 16 cpv. 2 LPD, art. 44-46 LL)
@@ -2365,7 +2360,7 @@ informazione è disciplinata dalla legge del 19 giugno 1992 sulla protezione dei
 Capitolo 9: Disposizioni finali
 Sezione 1: Diritto previgente: abrogazione
 Art. 91
-L’ordinanza 1 del 14 gennaio 196629 concernente la legge sul lavoro è abrogata.
+L’ordinanza 1 del 14 gennaio 196630 concernente la legge sul lavoro è abrogata.
 
 Sezione 2: Disposizioni transitorie
 Art. 92
@@ -2376,14 +2371,10 @@ del diritto anteriore
 I permessi concernenti la durata del lavoro rilasciati in virtù del diritto anteriore
 rimangono in vigore fino alla loro scadenza, tuttavia la più tardi fino al 31 marzo
 2003.
-Art. 9330
+Art. 9331
 
-Sezione 3: Entrata in vigore
-Art. 94
-1 La presente ordinanza, fatto salvo il capoverso 2, entra in vigore il 1° agosto 2000.
-
-29
 30
+31
 
 34
 
@@ -2396,13 +2387,16 @@ Ordinanza 1 concernente la legge sul lavoro
 
 822.111
 
+Sezione 3: Entrata in vigore
+Art. 94
+1 La presente ordinanza, fatto salvo il capoverso 2, entra in vigore il 1° agosto 2000.
 2 Le disposizioni del capitolo ottavo sulla protezione dei dati e la gestione dei dati
 
 (art. 83–91) entrano in vigore contemporaneamente alla legge federale del 24 marzo
 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di
-dati personali31.
+dati personali32.
 
-31
+32
 
 RU 2000 1891 1914. Questa L è entrata in vigore il 1° set. 2000.
 
