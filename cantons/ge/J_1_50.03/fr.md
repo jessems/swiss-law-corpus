@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.03"
 title: "Contrat-type de travail de l’économie domestique"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/177798/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/177801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31641"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 13 décembre 2011 (a)
 (Entrée en vigueur : 1 er janvier 2012)
 
-Etat au 1 er janvier 2012
+Etat au 1 er janvier 2013
 
 LA CHAMBRE DES RELATIONS COLLECTIVES DE TRAVAIL,
 vu les articles 359 à 360f du code des obligations (CO), 1, alinéa 1, lettre c, de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999,
@@ -30,8 +30,10 @@ Art. 1 Champ d'application
 a) un ménage privé;
 b) une pension ou autre institution non soumise à la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964 (LTr), et qui n’est pas régie par une
 convention collective de travail.
-2 Le présent contrat-type s’applique notamment aux maîtres d'hôtel, gouvernantes, cuisiniers, cuisinières, valets de chambre, femmes de chambre, chauffeurs, jardiniers,
-jardinières, et autres employés de maison (affectés notamment à la garde d’enfants ou à la compagnie de personnes âgées ou handicapées).
+2 Le présent contrat-type s’applique au personnel affecté aux activités domestiques traditionnelles, notamment aux maîtres d'hôtel, gouvernantes, cuisiniers, cuisinières, valets de
+chambre, femmes de chambre, chauffeurs, jardiniers, jardinières, ainsi qu’aux autres employés de maison affectés notamment au nettoyage, à l’entretien du linge, aux commissions, à
+la prise en charge d’enfants, de personnes âgées, de personnes handicapées et de malades, à l’assistance aux personnes âgées, aux personnes handicapées et aux malades dans la
+vie quotidienne.(1)
 3 Il ne s’applique pas aux époux et aux partenaires enregistrés, aux ascendants et descendants en ligne directe, à leurs conjoints et à leurs partenaires enregistrés, aux concubins.
 4 Le présent contrat-type ne s’applique pas non plus :
 a) aux travailleurs régis par le contrat-type de travail des travailleurs au pair;
@@ -42,7 +44,7 @@ e) aux personnes effectuant un apprentissage ménager officiellement reconnu;
 f) aux travailleurs de l’économie domestique assujettis au droit public de la Confédération ou des cantons ou au droit international public;
 g) aux travailleurs régis par l’ordonnance fédérale sur les conditions d’entrée, de séjour et de travail des domestiques privés des personnes bénéficiaires de privilèges,
 d’immunités et de facilités, du 6 juin 2011;
-h) au personnel soignant (infirmiers-ières, aides soignant(e)s et gardes-malades);
+h) au personnel soignant (infirmiers-ières, aides soignant(e)s); (1)
 i) aux personnes qui prennent en charge des enfants en dehors de la famille (mamans de jour, accueil à midi);
 j) aux jeunes gens en formation, exerçant une activité occasionnelle (par exemple baby-sitting).
 Art. 2 Dérogations
@@ -82,10 +84,8 @@ renoncé à toute prétention.
 Chapitre IV Obligations de l’employeur
 Art. 10 Salaires (art. 322, 322c et 360a CO)
 1 Les salaires minimaux sont les suivants :
-a)
-
-Personnel qualifié porteur d'un CFC, d'un titre ou d'une expérience de 5 ans équivalents, utile au poste dans les métiers ci-après :
-
+F/mois
+a) Personnel qualifié porteur d'un CFC, d'un titre ou d'une expérience de 5 ans équivalents, utile au poste dans les métiers ci-après :
 –
 
 jardiniers et jardinières
@@ -100,25 +100,24 @@ cuisiniers/cuisinières et chauffeurs
 
 –
 
-maîtres d'hôtel et gourvenantes;
+maîtres d'hôtel et gouvernantes
 
-4 220 F
+4 300 F
 
-b)
+b) Valets et femmes de chambre; personnel qualifié porteur d'une attestation fédérale de formation professionnelle (AFP) de la branche ou du CFC d’une autre branche
+suffisamment utile au poste; personnel qualifié porteur d'un autre titre
 
-Valets et femmes de chambre; personnel qualifié porteur d'une attestation fédérale de formation professionnelle (AFP) de la branche ou du CFC d’une autre
-branche suffisamment utile au poste ; personnel qualifié porteur d'un autre titre ou démontrant une expérience suffisamment utile au poste;
+3 900 F
 
-3 820 F
+c) Travailleurs sans qualifications particulières avec au moins quatre ans d’expérience professionnelle dans l’économie domestique
 
-c)
+3 900 F
 
-Travailleurs sans qualifications particulières
+d) Travailleurs sans qualifications particulières
 
-3 625 F
+3 625 F(1)
 
 2 Le travailleur ne peut prétendre à sa collocation dans l’une des deux premières catégories (a et b) qu’à partir du jour où il a remis à l’employeur toutes les attestations nécessaires.
-
 3 Les montants ci-dessus comprennent le salaire en nature pour le logement et pour la nourriture. S’il est logé ou nourri par l’employeur, le travailleur reçoit en espèces la différence
 entre ces montants et la valeur du logement ou de la nourriture selon les normes AVS en vigueur, rappelées en annexe au présent contrat-type.
 4 Le salaire en espèces est versé pendant les heures de travail au plus tard le dernier jour du mois ou, si ce dernier jour tombe un dimanche ou un jour férié, le jour ouvrable précédent.
@@ -138,8 +137,8 @@ Art. 12 Absence de l’employeur
 En cas d’absence de l’employeur, le travailleur a droit à son salaire en espèces et en nature; à sa demande, l’employeur lui verse une indemnité de nourriture calculée au minimum
 selon les normes AVS en vigueur.
 Art. 13 Maladie (art. 324a CO)
-1 Le travailleur est assuré pour la perte de gain en cas de maladie, en vue d’une couverture de 80% du salaire pendant 720 jours dans une période de 900 jours, si les primes ont été
-effectivement payées paritairement chaque mois, sauf accord écrit mettant la totalité des primes à la charge de l’employeur.
+1 Le travailleur est assuré pour la perte de gain en cas de maladie. La couverture est de 80% du salaire pendant 720 jours dans une période de 900 jours. Les primes sont payées
+paritairement chaque mois, sauf accord écrit mettant la totalité des primes à la charge de l’employeur.(1)
 2 En l’absence d’assurance, lorsque les rapports de travail ont duré plus de 3 mois ou ont été conclus pour plus de 3 mois, l’employeur verse au travailleur le salaire pour un temps
 limité s’il est empêché de travailler pour un motif visé à l’article 324a, alinéas 1 et 3, CO, selon le barème ci-après :
 a) 3 semaines au cours de la première année de service chez le même employeur;
@@ -196,6 +195,7 @@ accorde un jour de congé payé supplémentaire.
 3 L’employeur peut remplacer la nourriture par une indemnité calculée au minimum selon les normes AVS en vigueur.
 4 Sont compensés les jours d’absence justifiée qui tombent sur un jour non travaillé ou pendant les vacances.
 Art. 21 Vacances (art. 329a et 329d CO)
+
 1 La durée des vacances annuelles payées obligatoires est de :
 a) 5 semaines jusqu’à l’âge de 20 ans révolus;
 b) 4 semaines dès 20 ans;
@@ -204,7 +204,6 @@ d) 5 semaines après l’âge de 50 ans révolus et 5 ans de service chez le mê
 2 Pendant les vacances, le travailleur a droit à son salaire en espèces et, s'il est logé ou nourri, à une indemnité pour le salaire en nature, calculée, au minimum, selon les normes AVS
 en vigueur.
 3 Pendant les vacances, le travailleur occupé à temps partiel a droit à une indemnité qui est calculée à raison de :
-
 a) 8,33% du salaire en espèces brut réalisé au cours des 12 derniers mois s'il a droit à 4 semaines de vacances;
 b) 10,64% du salaire en espèces brut réalisé au cours des 12 derniers mois, s'il a droit à 5 semaines de vacances;
 c) lorsque le travailleur est logé ou nourri, il a droit à une indemnité pour le salaire en nature, calculée, au minimum, selon les normes AVS en vigueur.
@@ -222,7 +221,8 @@ ouvrable précédent.
 Chapitre VI Autorités
 Art. 24 Surveillance
 1 L'office cantonal de l'inspection et des relations du travail est l'organe de surveillance.
-2 Il est chargé notamment de contrôler les conditions de logement du personnel, ainsi que les conditions de travail des jeunes gens.
+2 Il est chargé notamment de contrôler le respect des salaires minimaux, les conditions de travail des jeunes gens et des personnes en formation ainsi que la sécurité des
+installations.(1)
 Art. 25 Juridiction
 Le Tribunal des prud'hommes est compétent pour statuer sur les différends individuels se rapportant au présent contrat-type.
 
@@ -232,11 +232,11 @@ Le contrat-type de travail pour les travailleurs de l'économie domestique à te
 Art. 27 Entrée en vigueur
 Le présent contrat-type de travail entre en vigueur le 1 er janvier 2012.
 Le président de la Chambre : Gabriel AUBERT
-NOTE
-Le présent CTT peut être téléchargé sur le site Internet du Service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p03.html
+Annexe(1)
+Le présent CTT peut être téléchargé sur le site Internet du service de la législation du canton de Genève, à l'adresse suivante : http://www.ge.ch/legislation/rsg/f/rsg_j1_50p03.html
 L'ordonnance fédérale du 6 juin 2011 sur les domestiques privés peut être téléchargée à l'adresse Internet suivante : http://www.admin.ch/ch/f/rs/1/192.126.fr.pdf
 Les normes AVS sont tirées de l'article 11 RAVS (http://www.admin.ch/ch/f/rs/831_101/a11.html)
-Au 1 er janvier 2012, les montants sont les suivants :
+Au 1 er janvier 2013, les montants sont les suivants :
 Par jour
 – petit déjeuner
 
@@ -255,6 +255,8 @@ Total journalier
 
 33,00 F
 
+Le salaire horaire minimum brut, sans les suppléments pour vacances et jours fériés payés, s’obtient en divisant le salaire mensuel minimum brut par les 195 heures travaillées par
+mois correspondant à un horaire hebdomadaire de 45 heures (ex. personnel sans qualifications particulières : 3 900 F/mois = 20 F/heure).
 Des informations complémentaires sont disponibles sur le site Internet de l'office cantonal de l'inspection et des relations du travail (OCIRT) à l'adresse suivante : http://www.ge.ch/ocirt/
 (suivre le lien « Contrats-types de travail »).
 
@@ -265,17 +267,23 @@ Intitulé
 Date
 d'adoption
 
+Entrée en
+vigueur
+
 J 1 50.03
 
 CTT de l’économie domestique
 
 13.12.2011
 
+01.01.2012
+
+18.12.2012
+
+01.01.2013
+
 a. contrat-type édicté par la Chambre des relations collectives de travail
 b. ad 19/2g : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
-Modification : néant
-
-Entrée en
-vigueur
-01.01.2012
+Modifications :
+1. n.t. : 1/2, 1/4h, 10/1, 13/1, 24/2, annexe
