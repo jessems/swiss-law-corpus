@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "651.111"
-title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2012"
+title: "Arrêté fixant les paramètres applicables en matière de péréquation financière pour l'année 2013"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/50665/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/50666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9577"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 fixant les paramètres applicables en matière de péréquation
-financière pour l'année 2012
-du 6 décembre 2011
+financière pour l'année 2013
+du 27 novembre 2012
 Le Gouvernement de la République et Canton du Jura,
 vu la loi du 20 octobre 2004 concernant la péréquation financière1),
 vu l'ordonnance du 23 mai 2006 concernant la péréquation financière2),
@@ -48,7 +48,7 @@ d) Indice des ressources
 
 :
 
-2'454,17 CHF/habitant
+2'556.51 CHF/habitant
 (arrondi)
 Selon liste par commune en
 annexe3)
@@ -90,8 +90,8 @@ Q générale moyenne
 :
 
 0.085
-0.50
-400
+0.55
+350
 100
 
 :
@@ -100,11 +100,11 @@ Q générale moyenne
 :
 :
 
-1.31 (arrondi)
-2.31 (arrondi)
+1.30 (arrondi)
+2.30 (arrondi)
 1
 0.75
-2.31 (arrondi)
+2.30 (arrondi)
 1
 
 651.111
@@ -257,8 +257,8 @@ e) Répartition
 pour le district
 de Porrentruy
 
-CHF 839'132
-CHF 212'024
+CHF 958'217
+CHF 232'275
 Communes
 de la couronne
 
@@ -278,15 +278,11 @@ du district
 15 %
 
 :
+:
 
 25 %
 
 15 %
-
-:
-:
-:
-:
 
 25 %
 25 %
@@ -299,10 +295,9 @@ du district
 15 %
 
 :
-
-10 minutes
-15 minutes
-20 minutes
+:
+:
+:
 
 Communes de la couronne
 
@@ -320,16 +315,19 @@ Isochrone 20 minutes
 
 :
 
+10 minutes
+15 minutes
+20 minutes
+
 Courrendlin, Courroux, Courtételle,
 Develier, Rossemaison et Soyhières.
-Bassecourt, Châtillon, Courfaivre,
-Mettembert et Vicques.
+Haute-Sorne, Val-Terbi, Châtillon,
+Mettembert.
 Boécourt, Bourrignon, Corban,
-Courchapoix, Ederswiler, Glovelier,
-Mervelier, Montsevelier, Movelier,
-Pleigne, Rebeuvelier, Vellerat et
-Vermes.
-Saulcy, Soulce et Undervelier.
+Courchapoix, Ederswiler, Mervelier,
+Movelier, Pleigne, Rebeuvelier,
+Vellerat.
+Saulcy.
 
 District de Porrentruy
 Communes de la couronne
@@ -340,9 +338,9 @@ Isochrone 10 minutes
 
 :
 
-Alle, Bressaucourt, Bure, Coeuve,
-Courchavon, Courgenay,
-Courtedoux et Fontenais.
+Alle, Bure, Coeuve, Courchavon,
+Courgenay, Courtedoux et
+Fontenais.
 La Baroche, Cornol, Damphreux,
 Haute-Ajoie, Lugnez et
 Vendlincourt.
@@ -379,19 +377,19 @@ financier conditionnel sont fixés dans le tableau annexé3).
 
 Abrogation
 
-Art. 7 L'arrêté du Gouvernement du 30 novembre 2010 fixant les paramètres
-applicables en matière de péréquation financière pour l'année 2011 est
+Art. 7 L'arrêté du Gouvernement du 6 décembre 2011 fixant les paramètres
+applicables en matière de péréquation financière pour l'année 2012 est
 abrogé.
 
 Entrée en
 vigueur
 
-Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2012.
-Delémont, le 6 décembre 2011
+Art. 8 Le présent arrêté entre en vigueur le 1er janvier 2013.
+Delémont, le 27 novembre 2012
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Philippe Receveur
+La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
 
 1)
@@ -401,6 +399,6 @@ Le chancelier : Sigismond Jacquod
 RSJU 651
 RSJU 651.11
 Cette annexe n'est pas publiée dans le Recueil systématique du droit jurassien, mais elle
-se trouve dans le Journal officiel 2011, n° 45, p. 873-874
+se trouve dans le Journal officiel 2012, n° 44, p. 907-908
 
 4
