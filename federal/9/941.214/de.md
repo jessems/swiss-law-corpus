@@ -4,8 +4,8 @@ sr: "941.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/248"
 title: "Verordnung des EJPD vom 19. März 2006 über selbsttätige Waagen (SWV)"
 lang: "de"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/248/20061030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-248-20061030-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/248/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-248-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,17 +14,12 @@ Verordnung des EJPD
 
 941.214
 
-vom 19. März 2006 (Stand am 2. Mai 2006)
+vom 19. März 2006 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Justiz- und Polizeidepartement,
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771
-über das Messwesen
-und die Artikel 5 Absatz 2, 7 Absatz 1, 11 Absatz 2, 16 Absatz 2, 17 Absatz 2,
-24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20062
-(Messmittelverordnung)
-sowie in Ausführung des Abkommens vom 21. Juni 19993 zwischen
-der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft
-über die gegenseitige Anerkennung von Konformitätsbewertungen,
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 16 Absatz 2,
+17 Absatz 2, 24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20061
+(Messmittelverordnung),2
 verordnet:
 Art. 1
 
@@ -37,11 +32,11 @@ die Anforderungen an selbsttätige Waagen;
 
 b.
 
-die Verfahren für das Inverkehrbringen dieser Messgeräte;
+die Verfahren für das Inverkehrbringen dieser Messmittel3;
 
 c.
 
-die Verfahren zur Erhaltung der Messbeständigkeit dieser Messgeräte.
+die Verfahren zur Erhaltung der Messbeständigkeit dieser Messmittel.
 
 Art. 2
 
@@ -71,20 +66,7 @@ selbsttätige Strassenfahrzeugwaagen zum Wägen der Totallast in Fahrt,
 sofern die Waagen auf einem überwachten Areal installiert sind, in dem die
 Geschwindigkeit des Fahrzeuges überprüft wird.
 
-AS 2006 1545
-1
-SR 941.20
-2
-SR 941.210
-3
-SR 0.946.526.81
-
-1
-
-941.214
 Art. 3
-
-Handel
 
 Einheiten
 
@@ -93,6 +75,23 @@ Masse zu verwenden:
 a.
 
 Milligramm (mg);
+
+AS 2006 1545
+1
+SR 941.210
+2
+Fassung gemäss Ziff. I 9 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+3
+Ausdruck gemäss Ziff. I 9 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183). Die Anpassung wurde im
+ganzen Text vorgenommen.
+
+1
+
+941.214
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 b.
 
@@ -176,15 +175,15 @@ f.
 Preisauszeichnungswaage: selbsttätige Waage für Einzelwägungen, die einzelne Güter mit Etiketten versieht, auf denen Gewicht und Preis angegeben
 sind;
 
-Selbsttätige Waagen
-
-941.214
-
 g.
 
 selbsttätige Waage zum Totalisieren (totalisierende Behälterwaage): selbsttätige Waage, die ein Massengut durch Teilung in einzelne Lasten nacheinander wägt; dabei werden die Massen der einzelnen Lasten nacheinander
 bestimmt, die Wägeergebnisse summiert und die einzelnen Lasten zur bereits
 abgewogenen Menge hinzugeben;
+
+Selbsttätige Waagen
+
+941.214
 
 h.
 
@@ -236,28 +235,23 @@ a.
 für mechanische selbsttätige Waagen:
 1. Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität
 mit der Bauart auf der Grundlage der Qualitätssicherung für die Produktion (Modul D),
+2. Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität
+mit der Bauart auf der Grundlage der Qualitätssicherung für das Produkt
+(Modul E),
+3. Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität
+mit der Bauart auf der Grundlage einer Prüfung der Produkte (Modul F),
+4. Konformitätserklärung auf der Grundlage der Qualitätssicherung für die
+Produktion (Modul D1),
 
 3
 
 941.214
-2.
-3.
-4.
 5.
 6.
 7.
 
-4
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-Handel
-
-Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität
-mit der Bauart auf der Grundlage der Qualitätssicherung für das Produkt
-(Modul E),
-Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität
-mit der Bauart auf der Grundlage einer Prüfung der Produkte (Modul F),
-Konformitätserklärung auf der Grundlage der Qualitätssicherung für die
-Produktion (Modul D1),
 Konformitätserklärung auf der Grundlage einer Prüfung der Produkte
 (Modul F1),
 Konformitätserklärung auf der Grundlage einer Einzelprüfung (Modul G),
@@ -292,11 +286,7 @@ d.
 für selbsttätige Strassenfahrzeugwaagen zum Wägen der Totallast in Fahrt:
 ordentliche Zulassung und Ersteichung nach Anhang 5 der Messmittelverordnung.
 
-Selbsttätige Waagen
-
 Art. 8
-
-941.214
 
 Verfahren zur Erhaltung der Messbeständigkeit
 
@@ -304,6 +294,8 @@ Verfahren zur Erhaltung der Messbeständigkeit
 
 durch die kantonalen Eichämter nachgeeicht werden.
 2 Die Nacheichung der selbsttätigen Waagen hat zu erfolgen:
+
+4
 
 a.
 
@@ -313,6 +305,10 @@ b.
 
 jedes Jahr für selbsttätige Waagen für Einzelwägungen mit Ausnahme der
 Waagen nach Buchstabe a;
+
+Selbsttätige Waagen
+
+941.214
 
 c.
 
@@ -361,17 +357,7 @@ Art. 11
 Aufhebung bisherigen Rechts
 
 Die Wiegegeräteverordnung des EJPD vom 15. August 19864 wird aufgehoben.
-
-4
-
-[AS 1986 2013, 2002 2136, 2004 2119]
-
-5
-
-941.214
 Art. 12
-
-Handel
 
 Übergangsbestimmungen
 
@@ -383,6 +369,17 @@ dürfen weiterhin der Nacheichung unterzogen werden.
 während zehn Jahren nach dem Inkrafttreten dieser Verordnung in Verkehr gebracht
 und der Ersteichung nach Anhang 5 Ziffer 2 der Messmittelverordnung unterzogen
 werden. Sie dürfen auch nach Ablauf der zehn Jahre nachgeeicht werden.
+
+4
+
+[AS 1986 2013, 2002 2136, 2004 2119]
+
+5
+
+941.214
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 3 Selbsttätige Waagen, die vor dem Inkrafttreten dieser Verordnung ungeeicht in
 
 Verkehr gebracht wurden, dürfen noch fünf Jahre nach Inbetriebnahme oder Revision, längstens aber bis zum 31. Dezember 2011, ungeeicht verwendet werden. Sie
@@ -453,13 +450,13 @@ bei normalem Betrieb die Fehlergrenzen eingehalten werden.
 
 3.2
 
-Es sind geeignete Güterfördereinrichtungen vorzusehen, um zu gewährleisten, dass das Messgerät während des normalen Betriebs innerhalb der Fehlergrenzen arbeitet.
+Es sind geeignete Güterfördereinrichtungen vorzusehen, um zu gewährleisten, dass das Messmittel während des normalen Betriebs innerhalb der Fehlergrenzen arbeitet.
 
 7
 
 941.214
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 3.3
 
@@ -536,7 +533,7 @@ Abfüllung bestimmter Erzeugnisse nach Gewicht und Volumen in Fertigpackungen he
 
 Die Genauigkeitsklassen werden durch einen Faktor (x) ergänzt, der die
 höchstzulässige Standardabweichung gemäss Ziffer 4.2 beziffert.
-Die Herstellerin gibt den Faktor (x) an, der ≤ 2 sein und der Form 1 × 10k,
+Die Herstellerin gibt den Faktor (x) an, der  2 sein und der Form 1 × 10k,
 2 × 10k oder 5 × 10k entsprechen muss, wobei k eine negative ganze Zahl oder
 Null ist.
 
@@ -554,92 +551,91 @@ ABl. L 46 vom 21.02.1976, S. 1. Zuletzt geändert durch das EWR-Abkommen.
 
 9
 
+941.214
+
+Handel
+
+4
+
+Fehlergrenzen
+
+4.1
+
+Mittlerer Fehler bei Waagen der Kategorie X bzw. Fehlergrenze bei Waagen der Kategorie Y
+Tabelle 1
+Nettolast (m)
+in Eichwerten (e)
+XI
+
+Y(I)
+
+0 < m  50 000
+
 10
 
-2 000 < m ≤ 10 000
+XII
 
-20 000 < m ≤ 100 000
+Y(II)
 
-500
+0<m
 
-200 000 < m
-
-0<m≤
-500 < m ≤ 2 000
+XIII
 
 5 000
 
 Y(a)
 
-5 000 < m ≤ 20 000
-
-0<m≤
-
-XIII
-
-50 000 < m ≤ 200 000
-
-0 < m ≤ 50 000
-
-Y(II)
-
-Y(b)
-
-0 < m≤
-
-50
-200
-
-200 < m ≤ 1 000
-
-50 < m ≤
+0<m
 
 XIV
 
-± 1,5 e
-
-± 1,0 e
-
-± 0,5 e
-
-X
-
-XII
-
-XI
-
-Y(I)
+Y(b)
 
 Maximal
 zulässiger
 mittlerer Fehler
 
-4.1
-
-Nettolast (m)
-in Eichwerten (e)
-
 Fehlergrenzen
 
-Mittlerer Fehler bei Waagen der Kategorie X bzw. Fehlergrenze bei Waagen der Kategorie Y
-
-4
-
-Handel
-
-± 2,0 e
-
-± 1,5 e
-
-± 1,0 e
+X
 
 Y
 
-Fehlergrenzen
+500
 
-Tabelle 1
+0 < m
 
-941.214
+50
+
+± 0,5 e
+
+± 1,0 e
+
+50 < m 
+
+200
+
+± 1,0 e
+
+± 1,5 e
+
+200 < m  1 000
+
+± 1,5 e
+
+± 2,0 e
+
+50 000 < m  200 000
+
+5 000 < m  20 000
+
+500 < m  2 000
+
+200 000 < m
+
+20 000 < m  100 000
+
+2 000 < m  10 000
 
 941.214
 
@@ -656,45 +652,45 @@ Nettolast (m)
 
 Höchstzulässige Standardabweichung bei Klasse X (1)
 
-m≤
+m
 
 50 g
 
 0,48 %
 
-50 g < m ≤
+50 g < m 
 
 100 g
 
 0,24 g
 
-100 g < m ≤
+100 g < m 
 
 200 g
 
 0,24 %
 
-200 g < m ≤
+200 g < m 
 
 300 g
 
 0,48 g
 
-300 g < m ≤
+300 g < m 
 
 500 g
 
 0,16 %
 
-500 g < m ≤ 1 000 g
+500 g < m  1 000 g
 
 0,8 g
 
-1 000 g < m ≤ 10 000 g
+1 000 g < m  10 000 g
 
 0,08 %
 
-10 000 g < m ≤ 15 000 g
+10 000 g < m  15 000 g
 
 8g
 
@@ -723,7 +719,7 @@ XI
 
 Y(I)
 
-0,001 g ≤ e
+0,001 g  e
 
 50 000
 
@@ -733,8 +729,8 @@ XII
 
 Y(II)
 
-0,001 g ≤ e ≤ 0,05 g
-0,1 g ≤ e
+0,001 g  e  0,05 g
+0,1 g  e
 
 100
 5 000
@@ -746,8 +742,8 @@ XIII
 
 Y(a)
 
-0,1 g ≤ e ≤ 2 g
-5g≤e
+0,1 g  e  2 g
+5ge
 
 100
 500
@@ -763,7 +759,7 @@ Y(b)
 
 1 000
 
-5g≤e
+5ge
 
 11
 
@@ -788,7 +784,7 @@ XI
 
 Y(I)
 
-0,001 g ≤ ei
+0,001 g  ei
 
 50 000
 
@@ -798,8 +794,8 @@ XII
 
 Y(II)
 
-0,001 g ≤ ei ≤ 0,05 g
-0,1 g ≤ ei
+0,001 g  ei  0,05 g
+0,1 g  ei
 
 100
 5 000
@@ -811,7 +807,7 @@ XIII
 
 Y(a)
 
-0,1 g ≤ ei
+0,1 g  ei
 
 100
 500
@@ -823,7 +819,7 @@ XIV
 
 Y(b)
 
-5 g ≤ ei
+5 g  ei
 
 100
 
@@ -850,8 +846,8 @@ Klasse Y(I):
 Klasse Y(II):
 und
 
-20 e für 0,001 g ≤ e ≤ 0,05 g,
-50 e für 0,1 g ≤ e
+20 e für 0,001 g  e  0,05 g,
+50 e für 0,1 g  e
 
 Klasse Y(a):
 
@@ -970,7 +966,7 @@ Fehlergrenzen der totalisierten Last
 
 Summenteilwert
 Der Summenteilwert (dt) muss in folgenden Grenzen liegen:
-0,01 % Max ≤ dt ≤ 0,2 % Max.
+0,01 % Max  dt  0,2 % Max.
 
 4
 
@@ -1033,10 +1029,10 @@ in Summenteilungswerten (dt)
 
 Fehlergrenzen
 
-0<m≤
+0<m
 500
-500 < m ≤ 2 000
-2 000 < m ≤ 10 000
+500 < m  2 000
+2 000 < m  10 000
 
 ± 0,5 dt
 ± 1,0 dt
@@ -1226,10 +1222,10 @@ Teilungswert (d)
 1
 2
 
-d ≤ 50 kg
-d ≤ 100 kg
-d ≤ 200 kg
-d ≤ 500 kg
+d  50 kg
+d  100 kg
+d  200 kg
+d  500 kg
 
 4
 
@@ -1262,10 +1258,10 @@ von Summierzählern (d)
 
 Fehlergrenzen
 
-0<m≤
+0<m
 500
-500 < m ≤ 2 000
-2 000 < m ≤ 10 000
+500 < m  2 000
+2 000 < m  10 000
 
 ± 0,5 d
 ± 1,0 d
@@ -1311,8 +1307,8 @@ Dynamische Wägung
 Die Fehlergrenzen für die Wägung in Fahrt sind folgendermassen festgelegt:
 a. Fehlergrenze berechnet nach Tabelle 1, gerundet auf den nächsten
 Eichwert;
-b. 1 d × die Anzahl der Wägungen bei der Ersteichung,
-2 d × die Anzahl der Wägungen bei einer Kontrolle in Betrieb.
+b. 1 d  die Anzahl der Wägungen bei der Ersteichung,
+2 d  die Anzahl der Wägungen bei einer Kontrolle in Betrieb.
 Tabelle 1
 
 2.2
@@ -1355,9 +1351,9 @@ Fehlergrenzen
 
 1
 
-0 < m ≤ 500
-500 < m ≤ 2000
-2 000 < m ≤ 5000
+0 < m  500
+500 < m  2000
+2 000 < m  5000
 
 ± 0,5 d
 ± 1,0 d
@@ -1369,9 +1365,9 @@ Fehlergrenzen
 
 10
 
-0 < m ≤ 50
-50 < m ≤ 200
-200 < m ≤ 1000
+0 < m  50
+50 < m  200
+200 < m  1000
 
 ± 0,5 d
 ± 1,0 d
@@ -1404,9 +1400,9 @@ Maximum
 0,5
 1
 
-≤ 5
-≤ 10
-≤ 20
+ 5
+ 10
+ 20
 
 500
 
@@ -1416,16 +1412,16 @@ Maximum
 5
 10
 
-≤ 50
-≤ 100
-≤ 200
+ 50
+ 100
+ 200
 
 50
 
 1000
 
 Die Teilungswerte der Anzeige- und Druckeinrichtungen müssen der Form
-1 × 10k, 2 × 10k oder 5 × 10k entsprechen, wobei k eine positive oder negative
+1  10k, 2  10k oder 5  10k entsprechen, wobei k eine positive oder negative
 ganze Zahl oder Null ist.
 4
 
@@ -1488,8 +1484,7 @@ Verlängerung der Nacheichfrist
 1
 
 Wenn die Nacheichungen einer selbsttätigen Gleiswaage zeigen, dass sie
-während zwei aufeinander folgenden Nacheichungen innerhalb der Fehlergrenzen liegt, kann das Bundesamt für Metrologie die Nacheichfrist bis auf
-maximal drei Jahren verlängern.
+während zwei aufeinander folgenden Nacheichungen innerhalb der Fehlergrenzen liegt, kann das Eidgenössische Institut für Metrologie8 die Nacheichfrist bis auf maximal drei Jahren verlängern.
 
 2
 
@@ -1511,6 +1506,11 @@ werden.
 
 Wenn sich zeigt, dass die Nacheichfrist zu lange ist, kann sie wieder bis auf
 die Minimalfrist von einem Jahr verkürzt werden.
+
+8
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 
 23
 
