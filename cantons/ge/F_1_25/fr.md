@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170807/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/170808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -90,12 +90,13 @@ g) le service des affaires militaires cantonal en exécution des prescriptions l
 h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des
 institutions publiques;
 i) les communes genevoises pour les naturalisations;
-j) l'autorité tutélaire, l'office de la jeunesse et le service des tutelles d'adultes, en vue de l'application du code civil, de la loi sur l'office de la jeunesse, du 28 juin 1958, de la loi sur
-l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989, et de la loi sur les violences domestiques, du 16 septembre 2005;(21)
+j) le Tribunal de protection de l’adulte et de l’enfant, l'office de la jeunesse et le service des tutelles d'adultes, en vue de l'application du code civil, de la loi sur l'office de la
+jeunesse, du 28 juin 1958, de la loi sur l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989, et de la loi sur les violences domestiques, du 16 septembre
+2005;(23)
 k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005; (17)
 l) le service de la consommation et des affaires vétérinaires. (20)
-2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi. (2)
 
+2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi. (2)
 3 La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication de renseignements. (2)
 Art. 5 Demande de renseignements
 1 Seul un fonctionnaire désigné nommément ou son remplaçant peut obtenir des renseignements comme il est dit à l’article 4. Ce fonctionnaire et son remplaçant doivent avoir été
@@ -218,6 +219,7 @@ Entrée en vigueur
 18.03.2011
 27.05.2011
 03.09.2012
+11.10.2012
 
 11.11.2008
 18.05.2010
@@ -227,6 +229,7 @@ Entrée en vigueur
 30.08.2011
 04.08.2011
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -254,3 +257,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 20. n. : 4/1l
 21. n.t. : 4/1j
 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2)
+23. n.t. : 4/1j
