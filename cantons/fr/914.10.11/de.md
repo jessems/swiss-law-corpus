@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Tierseuchen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/27132/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5873"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Ausführungsbeschluss
 vom 9. Februar 1971
 
 zur Bundesgesetzgebung über die Tierseuchen (ABTSG)
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 1. Juli 1966 über die Bekämpfung von
 Tierseuchen (Tierseuchengesetz);
@@ -47,25 +46,27 @@ Tierseuchen – B
 
 Art. 2
 Die Vollzugsorgane sind:
-a) das Veterinäramt und der Kantonstierarzt, was die Bekämpfung der
-Tierseuchen betrifft, und, soweit eine bestimmte Aufgabe nicht einer
-anderen Behörde übertragen ist, was den Verkehr mit Tieren, tierischen
-Stoffen und anderen Gegenständen betrifft;
+a) das Amt für Lebensmittelsicherheit und Veterinärwesen /
+Kantonstierarzt, was die Bekämpfung der Tierseuchen betrifft, und,
+soweit eine bestimmte Aufgabe nicht einer anderen Behörde übertragen
+ist, was den Verkehr mit Tieren, tierischen Stoffen und anderen
+Gegenständen betrifft;
 b) die Nutztierversicherungsanstalt, was die von der Bundesgesetzgebung
 vorgeschriebenen Entschädigungen betrifft;
 c) das Amt für Landwirtschaft, für die Registrierungen nach den Artikeln
 7 und 18a der eidgenössischen Tierseuchenverordnung vom 27. Juni
 1995.
-II. Veterinäramt und Kantonstierarzt
+II. Amt für Lebensmittelsicherheit und Veterinärwesen und
+Kantonstierarzt
 Art. 3
-Das Veterinäramt fällt Entscheide oder trifft Massnahmen, für die die
+Das Amt für Lebensmittelsicherheit und Veterinärwesen / Kantonstierarzt
+(das Amt) fällt Entscheide oder trifft Massnahmen, für die die
 Bundesgesetzgebung die Kantone als zuständig erklärt, es sei denn, eine
 besondere Aufgabe werde durch eine Spezialbestimmung an eine andere
 Behörde übertragen.
 Art. 4
 Die Befugnisse des Kantonstierarztes sind in der Bundesgesetzgebung
-sowie in seinem Pflichtenheft festgelegt. Er ist Vorsteher des
-Veterinäramts.
+sowie in seinem Pflichtenheft festgelegt.
 Art. 5
 ...
 III. Amtstierärzte
@@ -74,21 +75,20 @@ Die Amtstierärzte und ihre Stellvertreter werden vom Staatsrat ernannt und
 stehen unter der Aufsicht des Kantonstierarztes.
 Art. 7
 1 Jedem Amtstierarzt wird ein Tätigkeitsgebiet anvertraut. Die Anzahl und
-
 Grösse der Tätigkeitsgebiete werden in einer besonderen Verordnung
 festgelegt.
-2 Die Aufgaben der Amtstierärzte gehen aus der Tierseuchengesetzgebung
-des Bundes hervor.
 2
 
 Tierseuchen – B
 
 914.10.11
 
-3
+2 Die Aufgaben der Amtstierärzte gehen aus der Tierseuchengesetzgebung
 
-Die Amtstierärzte führen ausserdem die Aufträge aus, die ihnen vom
-Veterinäramt in folgenden Bereichen anvertraut werden:
+des Bundes hervor.
+3 Die Amtstierärzte führen ausserdem die Aufträge aus, die ihnen vom Amt
+in folgenden Bereichen anvertraut werden:
+
 a) Tierschutz;
 b) Überwachung des Verzeichnisses verabreichter Antibiotika gemäss
 Artikel 160 Abs. 8 des Bundesgesetzes vom 29. April 1998 über die
@@ -96,20 +96,14 @@ Landwirtschaft.
 IV. Viehinspektoren
 Art. 8–10
 ...
+
 V. Bieneninspektoren
-
 Art. 11
-Das Kantonsgebiet ist in mehrere Bienen-Inspektionskreise eingeteilt,
-deren Zahl und Abgrenzung vom Staatsrat bestimmt werden.
-2 Die Bieneninspektoren und ihre Stellvertreter werden durch den Staatsrat
-auf Antrag des kantonalen Verbandes freiburgischer Bienenzüchter ernannt.
-Ihre Aufgaben gehen aus der Bundesgesetzgebung sowie aus ihrem
-Pflichtenheft hervor.
-3 ...
-4 Die Bieneninspektoren werden von der Nutztierversicherungsanstalt
-entschädigt.
-1
-
+1 Das Kantonsgebiet ist in mehrere Bienen-Inspektionskreise eingeteilt,
+deren Zahl und Abgrenzung von der Direktion bestimmt werden.
+2 Die Bieneninspektoren und ihre Stellvertreter werden durch die Direktion
+auf Antrag des Amts ernannt. Ihr Dienstverhältnis, ihre Aufgaben und ihre
+Entschädigung werden von der Direktion festgelegt.
 VI. Tierkörperbeseitigung
 Art. 12 und 13
 ...
@@ -143,13 +137,14 @@ ordentlichen
 XI. Jahrmärkte, Märkte, Viehausstellungen und andere
 Veranstaltungen
 Art. 21
-...
+1 Das Amt ist zuständig für die Erteilung von Bewilligungen für regionale
+
+oder supraregionale Veranstaltungen, an denen lebende Tiere verwendet
+werden.
+2 Die Bewilligungen können an Bedingungen und Auflagen geknüpft
+werden, die sich namentlich aus der Tierschutzgesetzgebung ergeben.
 XII. Wanderschafherden
 Art. 22
-...
-XIII. Verwendung von Produkten tierischer Herkunft und Speiseresten
-als Tierfutter
-Art. 23
 ...
 
 4
@@ -158,6 +153,10 @@ Tierseuchen – B
 
 914.10.11
 
+XIII. Verwendung von Produkten tierischer Herkunft und Speiseresten
+als Tierfutter
+Art. 23
+...
 XIV. Entschädigungen für Tierverluste
 Art. 24
 …
@@ -180,7 +179,13 @@ rückwirkend auf den 1. Januar 1971 in Kraft.
 Art. 29
 ...
 
+5
+
+Tierseuchen – B
+
+914.10.11
+
 Genehmigung
 Dieser Beschluss ist vom Bundesrat am 17.5.1971 genehmigt worden.
 
-5
+6
