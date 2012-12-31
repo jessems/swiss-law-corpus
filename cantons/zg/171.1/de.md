@@ -3,18 +3,20 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/113731/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/113741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "pdf"
 ---
+
+Kanton Zug
 
 171.1
 
 Gesetz
 über die Organisation und die Verwaltung der Gemeinden
 (Gemeindegesetz)
-Vom 4. September 1980 (Stand 1. Januar 2010)
+Vom 4. September 1980 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b und § 76 der Kantonsverfassung1),
@@ -67,8 +69,7 @@ Anwendbares Recht
 Die Wahlen an der Urne werden nach den Bestimmungen des Gesetzes
 über die Wahlen und Abstimmungen durchgeführt, die übrigen Wahlen
 nach diesem Gesetz und den besonderen Geschäftsordnungen der Behörden.
-§ 5bis *
-Stimmregister
+§ 5bis * Stimmregister
 1
 Die Bürger-, Kirch- und Korporationsgemeinden führen eigene Stimmregister. Grundlage ist das Stimmregister der Einwohnergemeinde.
 § 5ter *
@@ -572,8 +573,9 @@ Anschluss weiterer Gemeinden
 1
 Der Zweckverband ist nach Möglichkeit als offener Verband einzurichten.
 2
-Der Regierungsrat kann dem Zweckverband weitere Gemeinden anschliessen, wenn der angestrebte Zweck ohne den Anschluss nicht oder nur schwer
-erreicht werden kann. Der Beschluss des Regierungsrates bedarf der Genehmigung des Kantonsrates.
+Der Regierungsrat kann dem Zweckverband weitere Gemeinden anschliessen, wenn der angestrebte Zweck ohne den Anschluss nicht oder nur
+schwer erreicht werden kann. Der Beschluss des Regierungsrates bedarf der
+Genehmigung des Kantonsrates.
 3
 Können sich der Zweckverband und die zwangsweise angeschlossene Gemeinde über die Teilung der finanziellen Lasten oder die Zusammensetzung
 und die Wahl der Organe nicht einigen, entscheidet das Verwaltungsgericht
@@ -703,7 +705,7 @@ BGS 111.1
 Auskunftspflicht
 1
 Die nachfolgenden Personen erteilen der Einwohnerkontrolle unentgeltlich
-Auskunft nach Art. 11 und 12 Registerharmonisierungsgesetz1) über die
+Auskunft nach Art. 11 und 12 Registerharmonisierungsgesetz 1) über die
 meldepflichtigen Personen:
 a) Arbeitgeberinnen und Arbeitgeber über die bei ihnen beschäftigten
 Personen;
@@ -771,8 +773,7 @@ die Sicherstellung der elementaren Lebensbedürfnisse;
 andern Erlassen, insbesondere im Polizeirecht;
 4.
 das Volksschulwesen;
-5.
-das Sozial- und Vormundschaftswesen;
+5. * das Sozialwesen
 6.
 die Förderung des kulturellen Lebens und der Volksgesundheit;
 7. * …
@@ -780,8 +781,7 @@ die Förderung des kulturellen Lebens und der Volksgesundheit;
 die Ortsplanung;
 9.
 der öffentliche Verkehr;
-10. die Bau-, Handels- und Gewerbe-, Gesundheits-, Sitten- und
-Feuerpolizei;
+10. die Bau-, Handels- und Gewerbe-, Gesundheits-, Sitten- und Feuerpolizei;
 11. das Zivilstandswesen;
 12. das Bestattungswesen.
 2
@@ -1501,8 +1501,8 @@ Aufgaben
 Die Bürgergemeinde hat folgende Aufgaben:
 1.
 Erteilung des Gemeindebürgerrechts;
-2.
-Sozial- und Vormundschaftswesen für die an ihrem Heimatort wohnenden Bürger;
+2. * Sozialwesen für die an ihrem Heimatort wohnenden Bürgerinnen und
+Bürger;
 3.
 Verwaltung des Bürgergutes;
 4.
@@ -1698,8 +1698,9 @@ Dieser Beschluss ist der Urnenabstimmung zu unterstellen.
 § 142
 Auflösung
 1
-Wenn die Selbstverwaltung der Korporationsgemeinde nicht mehr gewährleistet ist, entscheidet die Aufsichtsbehörde unter Wahrung der privatrechtlichen Ansprüche über die Auflösung der Korporationsgemeinde und
-die Zuteilung des Korporationsgutes.
+Wenn die Selbstverwaltung der Korporationsgemeinde nicht mehr
+gewährleistet ist, entscheidet die Aufsichtsbehörde unter Wahrung der privatrechtlichen Ansprüche über die Auflösung der Korporationsgemeinde
+und die Zuteilung des Korporationsgutes.
 
 38
 
@@ -1797,6 +1798,7 @@ In Kraft seit 1. Jan. 1982 (GS 22, 137).
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+04.09.1980
 27.04.1989
 26.11.1992
 26.11.1992
@@ -1832,9 +1834,9 @@ Beschluss
 28.09.2006
 28.09.2006
 28.09.2006
-30.11.2006
 
 Inkrafttreten
+01.01.1982
 27.04.1989
 26.11.1992
 26.11.1992
@@ -1870,9 +1872,9 @@ Inkrafttreten
 16.12.2006
 16.12.2006
 16.12.2006
-01.01.2008
 
 Element
+Erlass
 § 80 Abs. 5
 § 81 Abs. 2
 § 113 Abs. 1
@@ -1908,9 +1910,9 @@ Element
 § 114 Abs. 3
 § 133 Abs. 1
 § 133 Abs. 2
-§ 59 Abs. 1, 3.
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 geändert
@@ -1946,9 +1948,9 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 
 GS Fundstelle
+GS 22, 95
 GS 23, 309
 GS 24, 211
 GS 24, 211
@@ -1984,12 +1986,12 @@ GS 28, 904
 GS 28, 904
 GS 28, 905
 GS 28, 905
-GS 29, 33
 
 41
 
 171.1
 Beschluss
+30.11.2006
 30.10.2008
 30.10.2008
 30.10.2008
@@ -1999,10 +2001,13 @@ Beschluss
 30.10.2008
 30.10.2008
 30.09.2010
+26.01.2012
+26.01.2012
 
 42
 
 Inkrafttreten
+01.01.2008
 01.01.2009
 01.01.2009
 01.01.2009
@@ -2012,8 +2017,11 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2010
+01.01.2013
+01.01.2013
 
 Element
+§ 59 Abs. 1, 3.
 § 57 Abs. 2
 § 57 Abs. 3
 § 57a
@@ -2023,8 +2031,11 @@ Element
 § 57e
 § 57f
 § 59 Abs. 1, 7.
+§ 59 Abs. 1, 5.
+§ 120 Abs. 1, 2.
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 totalrevidiert
@@ -2034,8 +2045,11 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+geändert
 
 GS Fundstelle
+GS 29, 33
 GS 30, 31
 GS 30, 31
 GS 30, 31
@@ -2045,11 +2059,14 @@ GS 30, 31
 GS 30, 31
 GS 30, 31
 GS 30, 755
+GS 31, 441
+GS 31, 441
 
 171.1
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 §5
 § 5bis
 § 5ter
@@ -2081,13 +2098,13 @@ Element
 § 57e
 § 57f
 § 59 Abs. 1, 3.
+§ 59 Abs. 1, 5.
 § 59 Abs. 1, 7.
 § 64 Abs. 2
 § 64 Abs. 2, 6.
-§ 65 Abs. 1
-§ 66 Abs. 4
 
 Beschluss
+04.09.1980
 28.09.2006
 28.09.2006
 28.09.2006
@@ -2119,13 +2136,13 @@ Beschluss
 30.10.2008
 30.10.2008
 30.11.2006
+26.01.2012
 30.09.2010
-28.09.2006
-28.09.2006
 28.09.2006
 28.09.2006
 
 Inkrafttreten
+01.01.1982
 16.12.2006
 16.12.2006
 16.12.2006
@@ -2157,13 +2174,13 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2008
+01.01.2013
 01.01.2010
-16.12.2006
-16.12.2006
 16.12.2006
 16.12.2006
 
 Änderung
+Erstfassung
 totalrevidiert
 eingefügt
 eingefügt
@@ -2195,13 +2212,13 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 aufgehoben
-geändert
-geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 22, 95
 GS 28, 903
 GS 28, 903
 GS 28, 903
@@ -2233,9 +2250,8 @@ GS 30, 31
 GS 30, 31
 GS 30, 31
 GS 29, 33
+GS 31, 441
 GS 30, 755
-GS 28, 904
-GS 28, 904
 GS 28, 904
 GS 28, 904
 
@@ -2243,6 +2259,8 @@ GS 28, 904
 
 171.1
 Element
+§ 65 Abs. 1
+§ 66 Abs. 4
 § 67
 § 80 Abs. 5
 § 81 Abs. 2
@@ -2250,6 +2268,7 @@ Element
 § 92 Abs. 1, 5.
 § 113 Abs. 1
 § 114 Abs. 3
+§ 120 Abs. 1, 2.
 § 133 Abs. 1
 § 133 Abs. 2
 
@@ -2257,16 +2276,21 @@ Element
 
 Beschluss
 28.09.2006
+28.09.2006
+28.09.2006
 27.04.1989
 26.11.1992
 28.09.2006
 29.01.2004
 26.11.1992
 28.09.2006
+26.01.2012
 28.09.2006
 28.09.2006
 
 Inkrafttreten
+16.12.2006
+16.12.2006
 16.12.2006
 27.04.1989
 26.11.1992
@@ -2274,12 +2298,16 @@ Inkrafttreten
 09.04.2004
 26.11.1992
 16.12.2006
+01.01.2013
 16.12.2006
 16.12.2006
 
 Änderung
+geändert
+geändert
 totalrevidiert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2290,11 +2318,14 @@ aufgehoben
 
 GS Fundstelle
 GS 28, 904
+GS 28, 904
+GS 28, 904
 GS 23, 309
 GS 24, 211
 GS 28, 904
 GS 28, 55
 GS 24, 211
 GS 28, 904
+GS 31, 441
 GS 28, 905
 GS 28, 905
