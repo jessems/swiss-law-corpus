@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "268.11"
 title: "Vollziehungsverordnung zum Gesetz über die öffentliche Beurkundung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/66808/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/66810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12993"
 format: "pdf"
 ---
@@ -234,30 +234,29 @@ die Handlungsfähigkeit gemäss § 23 nicht vorliegt.
 in eigener Sache oder wenn sie sonst ein unmittelbares persönliches Interesse am abzuschliessenden
 Rechtsgeschäft hat;
 
-2. 16
+2. 18
 
-in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt
-oder verschwägert ist;
+in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie verwandt oder
+verschwägert ist;
 
-2a. 16
-in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
+2a. 16 in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
 Partnerschaft;
 2b. 16
 in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
 Partnerschaft von Geschwistern;
-3.
-
-in Sachen der Pflegeeltern, eines Pflegekindes sowie einer Person, deren Vormund, Beirat oder Beistand sie ist;
-
+3. 18
 4.
+
+in Sachen der Pflegeeltern, eines Pflegekindes sowie einer Person, deren Beistand oder Vormund sie ist;
 
 in Sachen einer juristischen Person des öffentlichen oder privaten Rechts, deren leitendem Organ (administrative
 Behörden, Vorstand, Verwaltung oder dergleichen) oder deren Kontrollstelle sie selbst oder eine der in Ziff. 2 und 3
 genannten Personen angehört, sowie in Sachen einer Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie ist.
 2 Weitergehende Bestimmungen des Bundesrechts bleiben vorbehalten.
-3 Der auf Ehe oder eingetragener Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung
 
+3 Der auf Ehe oder eingetragener Partnerschaft beruhende Ausschliessungsgrund bleibt auch nach deren Auflösung
 bestehen. 16
+
 § 18
 
 Geheimhaltung
@@ -935,4 +934,8 @@ Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraf
 
 17
 
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1773; A 2012, 558; in Kraft seit 1. Januar 2012
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; in Kraft seit 1. Januar 2012
+
+18
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
