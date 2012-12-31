@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.101"
 title: "Verordnung des Erziehungsrates betreffend die Schulordnung der Primar- und Orientierungsschulen des Kantons Schaffhausen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/72046/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/72047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14261"
 format: "pdf"
 ---
@@ -132,19 +132,17 @@ Schulbehörde beim Erziehungsrat nur beantragt werden, sofern
 das Verhalten des Schülers über längere Zeit untragbar gewesen
 ist, weniger weitgehende Massnahmen zu keinem Erfolg geführt
 haben und in der Regel auch ein schriftlicher Bericht der Schulischen Abklärung und Beratung oder des kantonalen Kinder- und
-Jugendpsychiatrischen Dienstes vorliegt. Soweit notwendig, benachrichtigt die Schulbehörde die zuständige Vormundschaftsbe13)
-hörde.
+Jugendpsychiatrischen Dienstes vorliegt. Soweit notwendig, benachrichtigt die Schulbehörde die zuständige Kindes- und Erwach14)
+senenschutzbehörde.
 1
 
 § 9
-Jeder Schüler hat das Recht, eine Aussprache mit dem Lehrer zu Rechte der
+1 Jeder Schüler hat das Recht, eine Aussprache mit dem Lehrer zu Rechte der
 verlangen und ihn um Rat zu fragen, vor der Verfügung von erzie- Schüler
 herischen Massnahmen angehört zu werden und eine Begründung
 der getroffenen Massnahmen zu erhalten.
 2 Die Schüler haben das Recht, Anliegen der ganzen Klasse beim
 Lehrer oder beim Schulvorsteher vorzubringen. Die Klasse hat Anspruch auf eine begründete Antwort.
-1
-
 § 10
 1 Erziehungsberechtigte und Lehrer sind gehalten, in Schul- und Zusammenarbeit der
 Erziehungsfragen zusammenzuarbeiten.
@@ -155,7 +153,7 @@ wichtig sind. Sie besprechen Schwierigkeiten der Kinder und versuchen, diese gem
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 3
 
@@ -334,8 +332,8 @@ Schulordnung der Primar- und Orientierungsschulen
 
 411.101
 
-8) Aufgehoben durch ERB vom 7. Mai 2003, in Kraft getreten am 1.
-August 2003 (Amtsblatt 2003, S. 757). § 13 Abs. 2 bleibt weiterhin
+8) Aufgehoben durch ERB vom 7. Mai 2003, in Kraft getreten am
+1. August 2003 (Amtsblatt 2003, S. 757). § 13 Abs. 2 bleibt weiterhin
 anwendbar für Schülerinnen und Schüler, welche im Sommer des
 Jahres 2003 eine 2. oder höhere Klasse der Orientierungsschule
 beginnen.
@@ -345,14 +343,16 @@ beginnen.
 am 1. Dezember 2005 (Amtsblatt 2005, S. 1563).
 11) Eingefügt durch ERB vom 9. November 2005, in Kraft getreten am
 1. Dezember 2005 (Amtsblatt 2005, S. 1563).
-12) Fassung gemäss V vom 19. Dezember 2006, in Kraft getreten am 1.
-Januar 2007 (Amtsblatt 2006, S. 1851).
+12) Fassung gemäss V vom 19. Dezember 2006, in Kraft getreten am
+1. Januar 2007 (Amtsblatt 2006, S. 1851).
 13) Fassung gemäss ERB vom 8. Dezember 2010, in Kraft getreten am
 1. Januar 2011 (Amtsblatt 2010, S. 1803).
+14) Fassung gemäss ERB vom 5. Dezember 2012, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2012, S. 1950).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 7
 
