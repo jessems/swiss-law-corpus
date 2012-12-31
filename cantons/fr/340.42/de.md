@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.42"
 title: "Verordnung über das Amt für Bewährungshilfe"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/28816/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6100"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Verordnung
 vom 6. Oktober 2008
 
 über das Amt für Bewährungshilfe
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 93–95 und 376 des Schweizerischen
 Strafgesetzbuches (StGB);
@@ -24,18 +23,12 @@ auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 Art. 1
-
 Gegenstand
-
 Diese Verordnung regelt die Aufgaben des Amtes für Bewährungshilfe (das
 Amt) in Anwendung des Bundesrechts und des kantonalen Rechts.
 Art. 2
-
 Allgemeine Aufgaben
-
-1
-
-Das Amt erfüllt alle im Bundesrecht und im kantonalen Recht
+1 Das Amt erfüllt alle im Bundesrecht und im kantonalen Recht
 vorgesehenen Aufgaben im Bereich der Bewährungshilfe. Es nimmt
 insbesondere folgende Aufgaben wahr:
 a) Es gewährleistet die Bewährungshilfe und die Befolgung der von den
@@ -70,11 +63,8 @@ Amt für Straf- und Massnahmenvollzug und Gefängnisse, den
 Vollzugseinrichtungen und den Ämtern für Bewährungshilfe anderer
 Kantone.
 Art. 3
-
 Durchgehende Betreuung
-
 1 Mit der durchgehenden Betreuung soll eine längerfristige Kohärenz und
-
 Kontinuität in der psychosozialen Begleitung der betroffenen Person in
 allen Phasen des Strafverfahrens sichergestellt werden. Sie besteht in einer
 individuellen Begleitung und in der Abklärung der möglichen
@@ -125,16 +115,15 @@ Naturalleistungen
 
 Informationen
 
-1 Das Amt informiert das zuständige Friedensgericht, wenn sich auf Grund
+1…
 
-der Situation der gefangenen oder entlassenen Person die Anordnung einer
-Aufsichtsmassnahme im Sinne von Artikel 371 des Schweizerischen
-Zivilgesetzbuches aufdrängt.
-2 Das Amt wirkt in seinem Tätigkeitsbereich bei der allgemeinen
+Das Amt wirkt in seinem Tätigkeitsbereich bei der allgemeinen
 Information der Öffentlichkeit, der Fachstellen, der Ausbildungsstätten und
 der anderen betroffenen Organisationen mit.
 3 Es beteiligt sich an den Überlegungen über die Strafvollzugspolitik und
 wirkt an deren Entwicklung mit.
+2
+
 Art. 6
 Datenmitteilung
 Wurde für eine gefangene Person Bewährungshilfe angeordnet oder
@@ -151,11 +140,8 @@ vorgesehen ist.
 1
 
 Art. 7
-
 Zutritt zu den Strafeinrichtungen
-
 1 Die Mitarbeiterinnen und Mitarbeiter des Amtes haben freien Zutritt zu
-
 den Anstalten von Bellechasse und den Gefängnissen, um sich unter
 Ausschluss von Dritten mit den verurteilten Personen zu unterhalten.
 2 Diese Unterredungen finden gemäss den für die Haft- oder
@@ -166,20 +152,17 @@ Die Verordnung vom 12. März 2002 über die Zuständigkeitsbereiche der
 Direktionen des Staatsrats und der Staatskanzlei (ZDirV) (SGF 122.0.12)
 wird wie folgt geändert:
 …
-
+Art. 9
+Aufhebung bisherigen Rechts
+Das Reglement vom 10. Dezember 1973 betreffend das Amt für
+Bewährungshilfe (SGF 340.42) wird aufgehoben.
 3
 
 Amt für Bewährungshilfe – V
 
-Art. 9
+Art. 10
 
 340.42
-
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 10. Dezember 1973 betreffend das Amt für
-Bewährungshilfe (SGF 340.42) wird aufgehoben.
-Art. 10
 
 Inkrafttreten
 
