@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "212.11"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/8277/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/8281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2280"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das Zivilstandswesen
-vom 20. Mai 2003 (Stand 1. Juni 2012)
+vom 20. Mai 2003 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 49 und 103 des Schweizerischen Zivilgesetzbuches1),
@@ -55,7 +55,7 @@ EG zum ZGB (bGS 211.1)
 5)
 Art. 45 Abs. 1 ZGB
 * vgl. Änderungstabelle am Schluss des Erlasses
-836
+Lf. Nr. / Abl. 836
 2)
 
 1
@@ -171,49 +171,66 @@ Einsicht in die Zivilstandsregister
 
 Die Einsichtnahme in die Zivilstandsregister
 Art. 92b Abs. 4 ZStV erfolgt im Staatsarchiv.
+Art. 7b *
 
 im
-
-Art. 8 *
-
-…
-
-Art. 8a *
-
-Beurkundungen betreffend den Personenstand
 
 Sinne
 
 von
 
+Veröffentlichung von Zivilstandsereignissen
+
 1
 
-Ausländische Entscheidungen und Urkunden werden vom zuständigen Zivilstandsamt des Heimatortes der betroffenen Person beurkundet2).
+Die Gemeinden veröffentlichen die ihre Einwohnerinnen und Einwohner
+betreffenden Todesfälle. Sie können ferner Geburten, Trauungen und Eintragungen von Partnerschaften veröffentlichen.
 2
 
-Urteile der kantonalen Gerichte werden vom zuständigen Zivilstandsamt
-am Sitz des Gerichtes beurkundet3).
-3
+Den Verzicht auf die Veröffentlichung verlangen können2):
 
-Namensänderungen, Adoptionen, die Entmündigung und ihre Aufhebung
-sowie die testamentarische Anerkennung eines Kindes4) werden vom zuständigen Zivilstandsamt des Wohnsitzes der betroffenen Person beurkundet.
+a)
+b)
+c)
+d)
+
+bei Geburten ein Elternteil;
+bei Todesfällen nächste Angehörige;
+bei Trauungen die Braut oder der Bräutigam;
+bei Eintragungen von Partnerschaften eine der Partnerinnen oder einer der Partner.
+
+Art. 8 *
 
 1)
+2)
+
+…
 
 Art. 15a Abs. 2 und Art. 16 Abs. 6 ZStV
-Art. 23 Abs. 3 ZStV
-3)
-Art. 22 Abs. 4 ZStV
-4)
-Art. 260 Abs. 3 ZGB
-2)
+Vgl. Art. 57 Abs. 2 ZStV
 
 3
 
 212.11
+Art. 8a *
 
 Ausserrhodische Gesetzessammlung
 
+Beurkundungen betreffend den Personenstand
+
+1
+
+Ausländische Entscheidungen und Urkunden werden vom zuständigen Zivilstandsamt des Heimatortes der betroffenen Person beurkundet1).
+2
+
+Urteile der kantonalen Gerichte werden vom zuständigen Zivilstandsamt
+am Sitz des Gerichtes beurkundet2).
+3
+
+Namensänderungen, Adoptionen, die Anordung einer Vormundschaft und
+ihre Aufhebung sowie die testamentarische Anerkennung eines Kindes 3)
+werden vom zuständigen Zivilstandsamt des Wohnsitzes der betroffenen
+Person beurkundet. *
 4
 
 Die Gerichte und Verwaltungsbehörden richten ihre Mitteilungen über die
@@ -234,7 +251,7 @@ Wer beim Tod einer unbekannten Person zugegen war oder die Leiche einer solchen 
 2
 
 Die Kantonspolizei erstattet dem am Todesort zuständigen Zivilstandsamt
-schriftlich die Anzeige1).
+schriftlich die Anzeige4).
 Art. 10
 
 Anzeige eines Todesfalls bei der Wohngemeinde
@@ -247,9 +264,26 @@ Dienststelle. *
 2
 
 Mit der Erstattung der Anzeige sind die ärztliche Todesbescheinigung sowie die für die Beurkundung des Todes erforderlichen Dokumente zu übergeben.
+
+1)
+
+Art. 23 Abs. 3 ZStV
+Art. 22 Abs. 4 ZStV
+3)
+Art. 260 Abs. 3 ZGB
+4)
+Art. 34 ZStV
+2)
+
+4
+
+Ausserrhodische Gesetzessammlung
+
+212.11
+
 3
 
-Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamtschriftlich mitzuteilen2). Die Dokumente gemäss Abs. 2 sind beizulegen.
+Die Dienststelle der Wohnsitzgemeinde, welche die Anzeige entgegennimmt, hat den Todesfall unverzüglich dem zuständigen Zivilstandsamtschriftlich mitzuteilen1). Die Dokumente gemäss Abs. 2 sind beizulegen.
 Art. 11
 
 Bestattungswesen
@@ -261,40 +295,41 @@ Die Zivilstandsämter haben jede Anzeige eines Todesfalls oder Leichenfundes zuh
 
 Das Departement Gesundheit erteilt die Bewilligung zur Bestattung oder
 zur Ausstellung eines Leichenpasses, wenn die Anzeige des Todes oder
-des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist3).
-1)
-2)
-3)
-
-4
-
-Art. 34 ZStV
-Art. 78 Abs. 1 und Art. 79 Abs. 2 ZStV
-Art. 86 Abs. 2 ZStV
-
-Ausserrhodische Gesetzessammlung
-
-212.11
-
+des Leichenfundes an das Zivilstandsamt noch nicht erfolgt ist2).
 3
 
 Die Zuständigkeit zur Ausstellung von Leichenpässen richtet sich nach der
 Verordnung zur Bundesgesetzgebung über die Ausstellung von Ausweisen
-für Schweizer Staatsangehörige1).
+für Schweizer Staatsangehörige3).
 Art. 12
 
 Findelkind
 
 1
 
-Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen2). Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres
+Wer ein Kind unbekannter Abstammung findet, hat sofort das Gemeindepräsidium des Auffindungsortes zu benachrichtigen4). Es veranlasst umgehend die polizeilichen Ermittlungen und orientiert das Departement Inneres
 und Kultur.
 2
 
 Fehlen Anhaltspunkte über die Abstammung des Kindes, so überweist das
-Departement Inneres und Kultur die Akten an die Vormundschaftsbehörde
-des Auffindungsortes, welche dem Kind einen Familien- und Vornamen gibt,
-die Bevormundung anordnet und dem Zivilstandsamt schriftliche Anzeige erstattet.
+Departement Inneres und Kultur die Akten an die Kindes- und Erwachsenenschutzbehörde, welche dem Kind einen Familien- und Vornamen gibt, eine
+Vormundschaft anordnet und dem Zivilstandsamt schriftliche Anzeige erstattet. *
+
+1)
+
+Art. 78 Abs. 1 und Art. 79 Abs. 2 ZStV
+Art. 86 Abs. 2 ZStV
+3)
+bGS 123.1 (vgl. heute Ausweisverordnung; bGS 123.1)
+4)
+Art. 2 Ziff. 1 EG zum ZGB
+2)
+
+5
+
+212.11
+
+Ausserrhodische Gesetzessammlung
 
 III. Schluss- und Übergangsbestimmungen
 Art. 13
@@ -320,19 +355,7 @@ Gegen Verfügungen der Zivilstandsämter sowie der Fachstelle kann innert
 Verfügungen und Rekursentscheide des Departements Inneres und Kultur
 können innert 30 Tagen beim Verwaltungsgericht angefochten werden.
 Art. 14a * …
-
-1)
-2)
-
-bGS 123.1 (vgl. heute Ausweisverordnung; bGS 123.1)
-Art. 2 Ziff. 1 EG zum ZGB
-
-5
-
-212.11
 Art. 15
-
-Ausserrhodische Gesetzessammlung
 
 Übergangsbestimmung
 
@@ -365,219 +388,183 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+30.11.2004
+21.11.2006
+21.11.2006
+21.11.2006
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+14.12.2010
+30.05.2012
+18.09.2012
+11.12.2012
+11.12.2012
 
 Inkrafttreten
 01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.06.2012
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 Ingress
+Art. 1 Abs. 2
+Art. 2a
+Art. 3 Abs. 1
+Art. 3 Abs. 3
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 5 Abs. 1
+Art. 7
+Art. 8a
+Art. 9
+Art. 9a
+Art. 10 Abs. 1
+Art. 14a
+Art. 6
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 1 Abs. 2
+Art. 2
+Art. 2a Abs. 1
+Art. 2a Abs. 2
+Art. 2a Abs. 3
+Art. 4 Abs. 1
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 7a
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 14a
+Art. 8
+Art. 7b
+Art. 8a Abs. 3
+Art. 12 Abs. 2
 
 Änderung
 geändert
-
-30.11.2004
-
-01.01.2005
-
-Art. 1 Abs. 2
-
 geändert
-
-30.11.2004
-
-01.01.2005
-
-Art. 2a
-
 eingefügt
-
-30.11.2004
-
-01.01.2005
-
-Art. 3 Abs. 1
-
 aufgehoben
-
-30.11.2004
-
-01.01.2005
-
-Art. 3 Abs. 3
-
 eingefügt
-
-30.11.2004
-
-01.01.2005
-
-Art. 4 Abs. 1
-
 geändert
-
-30.11.2004
-
-01.01.2005
-
-Art. 4 Abs. 2
-
 aufgehoben
-
-30.11.2004
-
-01.01.2005
-
-Art. 5 Abs. 1
-
 geändert
-
-30.11.2004
-
-01.01.2005
-
-Art. 7
-
 aufgehoben
-
-30.11.2004
-
-01.01.2005
-
-Art. 8a
-
 eingefügt
-
-30.11.2004
-
-01.01.2005
-
-Art. 9
-
 aufgehoben
-
-30.11.2004
-
-01.01.2005
-
-Art. 9a
-
 eingefügt
-
-30.11.2004
-
-01.01.2005
-
-Art. 10 Abs. 1
-
 geändert
-
-30.11.2004
-
-01.01.2005
-
-Art. 14a
-
 eingefügt
-
-21.11.2006
-
-01.01.2007
-
-Art. 6
-
 Titel geändert
-
-21.11.2006
-
-01.01.2007
-
-Art. 6 Abs. 1
-
 geändert
-
-21.11.2006
-
-01.01.2007
-
-Art. 8 Abs. 1
-
 geändert
-
-14.12.2010
-
-01.01.2011
-
-Art. 1 Abs. 2
-
 geändert
-
-14.12.2010
-
-01.01.2011
-
-Art. 2
-
 totalrevidiert
-
-14.12.2010
-
-01.01.2011
-
-Art. 2a Abs. 1
-
 geändert
-
-14.12.2010
-
-01.01.2011
-
-Art. 2a Abs. 2
-
 aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
 
 Lf. Nr. / Abl.
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-968 / 2006, S.
-1044
-968 / 2006, S.
-1044
-968 / 2006, S.
-1044
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+968 / 2006, S. 1044
+968 / 2006, S. 1044
+968 / 2006, S. 1044
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1221 / 2012, S. 652
+1229 / 2012, S. 1093
+1241 / 2012, S. 1504
+1241 / 2012, S. 1504
 
 7
 
@@ -585,445 +572,185 @@ Lf. Nr. / Abl.
 
 Ausserrhodische Gesetzessammlung
 
-Beschluss
-14.12.2010
-
-Inkrafttreten
-01.01.2011
-
-Element
-Art. 2a Abs. 3
-
-Änderung
-aufgehoben
-
-14.12.2010
-
-01.01.2011
-
-Art. 4 Abs. 1
-
-geändert
-
-14.12.2010
-
-01.01.2011
-
-Art. 6
-
-Titel geändert
-
-14.12.2010
-
-01.01.2011
-
-Art. 6 Abs. 1
-
-geändert
-
-14.12.2010
-
-01.01.2011
-
-Art. 6 Abs. 2
-
-geändert
-
-14.12.2010
-
-01.01.2011
-
-Art. 7a
-
-eingefügt
-
-14.12.2010
-
-01.01.2011
-
-Art. 13 Abs. 1
-
-geändert
-
-14.12.2010
-
-01.01.2011
-
-Art. 14 Abs. 1
-
-geändert
-
-14.12.2010
-
-01.01.2011
-
-Art. 14a
-
-aufgehoben
-
-30.05.2012
-
-01.06.2012
-
-Art. 8
-
-aufgehoben
-
-8
-
-Lf. Nr. / Abl.
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1221 / 2012, S.
-652
-
-Ausserrhodische Gesetzessammlung
-
-212.11
-
 Änderungstabelle - Nach Artikel
 Element
 Ingress
-
-Beschluss
-30.11.2004
-
-Inkrafttreten
-01.01.2005
-
-Änderung
-geändert
-
 Art. 1 Abs. 2
-
-30.11.2004
-
-01.01.2005
-
-geändert
-
 Art. 1 Abs. 2
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
 Art. 2
-
-14.12.2010
-
-01.01.2011
-
-totalrevidiert
-
 Art. 2a
-
-30.11.2004
-
-01.01.2005
-
-eingefügt
-
 Art. 2a Abs. 1
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
 Art. 2a Abs. 2
-
-14.12.2010
-
-01.01.2011
-
-aufgehoben
-
 Art. 2a Abs. 3
-
-14.12.2010
-
-01.01.2011
-
-aufgehoben
-
 Art. 3 Abs. 1
-
-30.11.2004
-
-01.01.2005
-
-aufgehoben
-
 Art. 3 Abs. 3
-
-30.11.2004
-
-01.01.2005
-
-eingefügt
-
 Art. 4 Abs. 1
-
-30.11.2004
-
-01.01.2005
-
-geändert
-
 Art. 4 Abs. 1
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
 Art. 4 Abs. 2
-
-30.11.2004
-
-01.01.2005
-
-aufgehoben
-
 Art. 5 Abs. 1
-
-30.11.2004
-
-01.01.2005
-
-geändert
-
 Art. 6
-
-21.11.2006
-
-01.01.2007
-
-Titel geändert
-
 Art. 6
-
-14.12.2010
-
-01.01.2011
-
-Titel geändert
-
 Art. 6 Abs. 1
-
-21.11.2006
-
-01.01.2007
-
-geändert
-
 Art. 6 Abs. 1
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
 Art. 6 Abs. 2
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
 Art. 7
-
-30.11.2004
-
-01.01.2005
-
-aufgehoben
-
 Art. 7a
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-Lf. Nr. / Abl.
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-892 / 2004, S.
-1064
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-1183 / 2010, S.
-1550
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-968 / 2006, S.
-1044
-1183 / 2010, S.
-1550
-968 / 2006, S.
-1044
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-892 / 2004, S.
-1064
-1183 / 2010, S.
-1550
-
-9
-
-212.11
-
-Ausserrhodische Gesetzessammlung
-
-Element
+Art. 7b
 Art. 8
+Art. 8 Abs. 1
+Art. 8a
+Art. 8a Abs. 3
+Art. 9
+Art. 9a
+Art. 10 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 14a
+Art. 14a
+
+8
 
 Beschluss
+30.11.2004
+30.11.2004
+14.12.2010
+14.12.2010
+30.11.2004
+14.12.2010
+14.12.2010
+14.12.2010
+30.11.2004
+30.11.2004
+30.11.2004
+14.12.2010
+30.11.2004
+30.11.2004
+21.11.2006
+14.12.2010
+21.11.2006
+14.12.2010
+14.12.2010
+30.11.2004
+14.12.2010
+18.09.2012
 30.05.2012
+21.11.2006
+30.11.2004
+11.12.2012
+30.11.2004
+30.11.2004
+30.11.2004
+11.12.2012
+14.12.2010
+14.12.2010
+30.11.2004
+14.12.2010
 
 Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2011
+01.01.2011
+01.01.2005
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2011
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2011
+01.01.2007
+01.01.2011
+01.01.2011
+01.01.2005
+01.01.2011
+01.01.2013
 01.06.2012
+01.01.2007
+01.01.2005
+01.01.2013
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2005
+01.01.2011
 
 Änderung
-aufgehoben
-
-Art. 8 Abs. 1
-
-21.11.2006
-
-01.01.2007
-
 geändert
-
-Art. 8a
-
-30.11.2004
-
-01.01.2005
-
+geändert
+geändert
+totalrevidiert
 eingefügt
-
-Art. 9
-
-30.11.2004
-
-01.01.2005
-
+geändert
 aufgehoben
-
-Art. 9a
-
-30.11.2004
-
-01.01.2005
-
-eingefügt
-
-Art. 10 Abs. 1
-
-30.11.2004
-
-01.01.2005
-
-geändert
-
-Art. 13 Abs. 1
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
-Art. 14 Abs. 1
-
-14.12.2010
-
-01.01.2011
-
-geändert
-
-Art. 14a
-
-30.11.2004
-
-01.01.2005
-
-eingefügt
-
-Art. 14a
-
-14.12.2010
-
-01.01.2011
-
 aufgehoben
-
-10
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
 
 Lf. Nr. / Abl.
-1221 / 2012, S.
-652
-968 / 2006, S.
-1044
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-892 / 2004, S.
-1064
-1183 / 2010, S.
-1550
-1183 / 2010, S.
-1550
-892 / 2004, S.
-1064
-1183 / 2010, S.
-1550
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+892 / 2004, S. 1064
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+1183 / 2010, S. 1550
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+968 / 2006, S. 1044
+1183 / 2010, S. 1550
+968 / 2006, S. 1044
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+892 / 2004, S. 1064
+1183 / 2010, S. 1550
+1229 / 2012, S. 1093
+1221 / 2012, S. 652
+968 / 2006, S. 1044
+892 / 2004, S. 1064
+1241 / 2012, S. 1504
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+892 / 2004, S. 1064
+1241 / 2012, S. 1504
+1183 / 2010, S. 1550
+1183 / 2010, S. 1550
+892 / 2004, S. 1064
+1183 / 2010, S. 1550
