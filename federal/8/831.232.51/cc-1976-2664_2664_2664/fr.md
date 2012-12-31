@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664"
 title: "Ordonnance du DFI du 29 novembre 1976 concernant la remise de moyens auxiliaires par l'assurance-invalidité (OMAI)"
 short: "OMAI"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20110701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2664_2664_2664/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2664_2664_2664-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ par l’assurance-invalidité
 831.232.51
 
 (OMAI1)
-du 29 novembre 1976 (Etat le 1er juillet 2011)
+du 29 novembre 1976 (Etat le 1er janvier 2013)
 
 Le Département fédéral de l’intérieur,
-vu l’art. 14 du règlement du 17 janvier 19612 sur l’assurance-invalidité (RAI),
+vu les art. 14 et 14bis du règlement du 17 janvier 1961 sur l’assurance-invalidité
+(RAI)2,3
 arrête:
 
 Section 1
@@ -30,8 +31,8 @@ Champ d’application
 Art. 1
 1 La présente ordonnance définit le droit des assurés à l’octroi de moyens auxiliaires
 
-ou de prestations de remplacement qui leur est reconnu par les art. 21 et 21bis de la
-loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)3.
+ou de prestations de remplacement qui leur est reconnu par les art. 21 à 21ter de la loi
+fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)4, ainsi qu’au remboursement des moyens auxiliaires au sens de l’art. 21quater, al. 1, let. a à c, LAI.5
 2 Les articles 3 à 9 s’appliquent par analogie à la remise de moyens de traitement qui
 font nécessairement partie d’une mesure médicale de réadaptation au sens des art. 12
 et 13 LAI et qui ne figurent pas sur la liste en annexe.
@@ -50,10 +51,7 @@ assurés qui en ont besoin pour se déplacer, établir des contacts avec leur en
 ou développer leur autonomie personnelle.
 2 L’assuré n’a droit aux moyens auxiliaires désignés dans cette liste par un astéris-
 
-que (*), que s’il en a besoin pour exercer une activité lucrative ou accomplir ses travaux habituels, pour étudier ou apprendre un métier ou à des fins d’accoutumance
-fonctionnelle ou encore pour exercer l’activité nommément désignée au chiffre correspondant de l’annexe.4
-
-RO 1976 2664
+que (*), que s’il en a besoin pour exercer une activité lucrative ou accomplir ses traRO 1976 2664
 1
 Nouvelle abréviation selon l’art. 8 de l’O du DFI du 28 août 1978 concernant la remise de
 moyens auxiliaires par l’assurance-vieillesse, en vigueur depuis le 1er janv. 1979
@@ -61,10 +59,13 @@ moyens auxiliaires par l’assurance-vieillesse, en vigueur depuis le 1er janv. 
 2
 RS 831.201
 3
-RS 831.20
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6849).
 4
-Nouvelle teneur selon le ch. I de I’O du DFI du 21 sept. 1982, en vigueur depuis le
-1er janv. 1983 (RO 1982 1931).
+RS 831.20
+5
+Nouvelle teneur selon le ch. I de l’O du du DFI 28 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6849).
 
 1
 
@@ -72,22 +73,23 @@ Nouvelle teneur selon le ch. I de I’O du DFI du 21 sept. 1982, en vigueur depu
 
 Assurance-invalidité
 
+vaux habituels, pour étudier ou apprendre un métier ou à des fins d’accoutumance
+fonctionnelle ou encore pour exercer l’activité nommément désignée au chiffre correspondant de l’annexe.6
 3 Le droit s’étend aux accessoires et aux adaptations rendus nécessaires par l’inva-
 
 lidité.
-4 L’assuré n’a droit qu’à des moyens auxiliaires d’un modèle simple et adéquat. Il
+4 L’assuré n’a droit qu’à des moyens auxiliaires d’un modèle simple, adéquat et
 
-supporte les frais supplémentaires d’un autre modèle. A défaut de conventions
-tarifaires au sens de l’art. 27, al. 1, LAI5, les montants maximaux fixés dans la liste
-en annexe sont applicables. A défaut de montants maximaux, les frais effectifs
-seront remboursés.6
+économique. Il supporte les frais supplémentaires d’un autre modèle. Lorsque la liste
+en annexe ne mentionne aucun des instruments prévus à l’art. 21quater LAI7 pour la
+remise d’un moyen auxiliaire, les frais effectifs sont remboursés.8
 5 Lorsqu’un assuré a droit à la remise d’un moyen auxiliaire figurant dans la liste en
 
 annexe mais qu’il se contente d’un autre moyen moins onéreux remplissant les
-mêmes fonctions, ce dernier doit lui être remis même s’il ne figure pas dans la liste.7
-Forme de la remise
+mêmes fonctions, ce dernier doit lui être remis même s’il ne figure pas dans la liste.9
+Art. 310
 
-Art. 38
+Forme de la remise
 
 1 Les moyens auxiliaires sont remis en propriété, à moins que la présente ordonnan-
 
@@ -95,7 +97,7 @@ ce n’en dispose autrement.
 2 Les moyens auxiliaires coûteux qui, par nature, pourraient servir à d’autres person-
 
 nes sont remis en prêt.
-Art. 3bis 9
+Art. 3bis 11
 
 Remboursement des moyens auxiliaires
 
@@ -123,23 +125,23 @@ Prolongation de la durée du prêt
 1 Si
 
 les conditions posées pour la remise en prêt de moyens auxiliaires selon
-l’art. 21, al. 1, LAI10, ne sont plus remplies, l’assuré peut continuer à utiliser ceux-ci
-aussi longtemps qu’ils lui sont nécessaires pour se déplacer, établir des contacts avec
-son entourage ou développer son autonomie personnelle.11
+l’art. 21, al. 1, LAI12, ne sont plus remplies, l’assuré peut continuer à utiliser ceux-ci
 
-5
 6
 7
 8
 9
 10
 11
+12
 
 2
 
+Nouvelle teneur selon le ch. I de I’O du DFI du 21 sept. 1982, en vigueur depuis le
+1er janv. 1983 (RO 1982 1931).
 RS 831.20
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6039).
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 nov. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6849).
 Introduit par le ch. I de l’O du DFI du 24 nov. 1988, en vigueur depuis le 1er janv. 1989
 (RO 1988 2236).
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le
@@ -147,13 +149,13 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depui
 Introduit par le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6039).
 RS 831.20
-Nouvelle teneur selon le ch. I de l’O du DFI du 13 nov. 1985, en vigueur depuis le
-1er janv. 1986 (RO 1985 2010).
 
 Remise de moyens auxiliaires
 
 831.232.51
 
+aussi longtemps qu’ils lui sont nécessaires pour se déplacer, établir des contacts avec
+son entourage ou développer son autonomie personnelle.13
 2 L’assuré a le droit d’acquérir en tout temps, moyennant un prix d’achat équitable,
 
 les moyens auxiliaires qui lui ont été remis en prêt.
@@ -163,7 +165,7 @@ Reprise des moyens auxiliaires pour réutilisation
 
 Les moyens auxiliaires remis en prêt auxquels l’assuré n’a plus droit et qui ne lui
 sont pas laissés pour usage ultérieur doivent être restitués et seront stockés par l’assurance dans un dépôt spécial jusqu’au moment de leur réutilisation.
-Art. 612
+Art. 614
 
 Usage soigneux
 
@@ -171,7 +173,7 @@ Usage soigneux
 2 Lorsqu’un moyen auxiliaire devient prématurément inutilisable parce qu’il n’a pas
 
 été utilisé avec soin, l’assuré verse à l’assurance une indemnité appropriée.
-Art. 6bis 13
+Art. 6bis 15
 
 Usage conforme
 
@@ -183,7 +185,7 @@ conformément au but visé.
 peut être assortie de conditions. Lorsqu’un moyen auxiliaire devient prématurément
 inutilisable parce que l’assuré n’a pas respecté ces conditions, celui-ci doit verser à
 l’assurance une indemnité appropriée.
-Art. 714
+Art. 716
 
 Entraînement des invalides à l’emploi de moyens auxiliaires,
 réparation et entretien de ceux-ci
@@ -203,14 +205,13 @@ participation est fixé en annexe.
 de 485 francs au plus aux frais d’entretien et d’utilisation des moyens auxiliaires, à
 moins que l’annexe ne fixe un autre montant. Elle ne prend pas en charge les frais
 d’entretien et d’utilisation des véhicules à moteur.
-4 Elle contribue aux frais d’entretien d’un chien-guide pour aveugle par une presta-
-
-tion mensuelle. Le montant de celle-ci est fixé dans l’annexe.
-
-12
 13
 14
+15
+16
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 nov. 1985, en vigueur depuis le
+1er janv. 1986 (RO 1985 2010).
 Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 6039).
 Introduit par le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depuis le 1er janv. 2008
@@ -224,11 +225,15 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 22 nov. 2007, en vigueur depui
 
 Assurance-invalidité
 
+4 Elle contribue aux frais d’entretien d’un chien-guide pour aveugle par une presta-
+
+tion mensuelle. Le montant de celle-ci est fixé dans l’annexe.
+
 Section 3
 
 Prestations de remplacement
 
-Art. 815
+Art. 817
 
 Droit au remboursement des frais occasionnés par l’acquisition
 de moyens auxiliaires
@@ -268,16 +273,16 @@ Exercer une activité lucrative ou
 c.
 
 Acquérir des aptitudes particulières qui permettent de maintenir des contacts
-avec l’entourage.16
+avec l’entourage.18
 
 2 Le remboursement mensuel ne doit dépasser ni le revenu mensuel de l’activité
 
 lucrative de l’assuré ni une fois et demie le montant minimal de la rente ordinaire de
-vieillesse.17
+vieillesse.19
 
-15
-16
 17
+18
+19
 
 4
 
@@ -297,25 +302,34 @@ Section 4
 Disposition finale
 
 Art. 10
-1 L’ordonnance du 4 août 197218 concernant la remise de moyens auxiliaires par
+1 L’ordonnance du 4 août 197220 concernant la remise de moyens auxiliaires par
 l’assurance-invalidité dans des cas spéciaux (OMA) est abrogée.
 2 La présente ordonnance entre en vigueur le 1er janvier 1977.
 
-Disposition transitoire de la modification du 22 novembre 200719
-Pour les lits électriques loués avant le 1er janvier 2008, l’assurance prend en charge
-les frais aux conditions actuelles jusqu’au 31 décembre 2008 au plus tard.
-
-Disposition transitoire de la modification du 25 mai 201120
+Disposition transitoire de la modification du 22 novembre 200721
+Disposition transitoire de la modification du 25 mai 201122
 La modification du 25 mai 2011 est applicable aux demandes en vue d’un appareillage auditif déposées avant la date de son entrée en vigueur à l’échéance d’une
 période de six ans à compter de la remise.
 
-18
-19
+Dispositions transitoires de la modification du 28 novembre 201223
+1 Les demandes de machines à écrire, de téléphonoscripteurs, de téléphones mobiles
+
+munis d’un logiciel spécial ou de fax présentées avant l’entrée en vigueur de la
+modification du 28 novembre 2012 sont traitées selon l’ancien droit.
+2 Si les appareils accordés doivent être réparés ou remplacés, l’assurance en assume
+
+les frais conformément à l’art. 7, al. 2, même après l’entrée en vigueur de la modification du 28 novembre 2012.
+
 20
+21
+22
+23
 
 [RO 1972 1776]
-RO 2007 6039
+RO 2007 6039. Abrogée par le ch. I de l’O du DFI du 28 nov. 2012, avec effet au
+1er janv. 2013 (RO 2012 6849).
 RO 2011 2665
+RO 2012 6849
 
 5
 
@@ -323,7 +337,7 @@ RO 2011 2665
 
 Assurance-invalidité
 
-Annexe21
+Annexe24
 
 Liste des moyens auxiliaires
 1
@@ -373,7 +387,7 @@ l’être qu’insuffisamment.
 
 3
 
-21
+24
 
 6
 
@@ -387,8 +401,8 @@ du 9 oct. 1992 (RO 1992 2406), du 8 janv. 1996 (RO 1996 768), le ch. II de l’O
 du 19 déc. 1996 (RO 1997 563), le ch. I des O du DFI du 16 déc. 1999 (RO 2000 616), du
 18 déc. 2000 (RO 2000 3085), du 17 nov. 2003 (RO 2003 4069), le ch. II de l’O du DFI
 du 22 nov. 2007 (RO 2007 6039), le ch. I des O du DFI du 24 nov. 2009 (RO 2009 6555),
-du 17 mars 2010 (RO 2010 1053) et du 25 mai 2011, en vigueur depuis le 1er juillet 2011
-(RO 2011 2665).
+du 17 mars 2010 (RO 2010 1053), du 25 mai 2011 (RO 2011 2665) et le ch. II de l’O du
+DFI du 28 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6849).
 
 Remise de moyens auxiliaires
 
@@ -411,11 +425,11 @@ s’élève à 70 francs par année civile.
 
 4.02
 
+Retouches orthopédiques et éléments orthopédiques incorporés aux
+chaussures de confection ou aux chaussures orthopédiques spéciales.
+
 4.03
 
-Retouches orthopédiques coûteuses/éléments orthopédiques coûteux
-incorporés aux chaussures de confection ou aux chaussures orthopédiques
-spéciales
 Chaussures orthopédiques spéciales:
 l’assuré doit participer aux frais à raison de 70 francs jusqu’à l’âge de
 douze ans et de 120 francs dès l’âge de douze ans. En cas de réparation, la
@@ -438,9 +452,8 @@ réadaptation
 Moyens auxiliaires pour le crâne et le visage
 Prothèses oculaires:
 remboursement selon l’accord conclu entre l’Office fédéral des assurances
-sociales et les fournisseurs de prothèses oculaires (contributions maximales: 645 francs, TVA comprise, pour les prothèses en verre et
-2000 francs, TVA comprise, pour les prothèses en matière synthétique).
-L’art. 24, al. 3, RAI est réservé.
+sociales et les fournisseurs de prothèses oculaires. L’art. 24, al. 3, RAI est
+réservé.
 
 5.02
 
@@ -533,7 +546,7 @@ l’acuité auditive exige le remplacement des appareils avant l’expiration de
 ce délai.
 La contribution est versée directement aux audioprothésistes pédiatriques
 habilités conformément à l’ordonnance du 25 mai 2011 concernant
-l’habilitation des audioprothésistes pédiatriques22.
+l’habilitation des audioprothésistes pédiatriques25.
 La contribution à l’achat de piles est, par année civile, de 60 francs pour un
 appareillage monaural et de 120 francs pour un appareillage binaural.
 Les frais de réparation sont remboursés comme prévu au ch. 5.07.
@@ -580,7 +593,7 @@ si une poussette est remise à la place d’un fauteuil roulant, la participatio
 aux frais s’élève à 300 francs pour les enfants de moins de 30 mois.
 La remise a lieu sous forme de prêt.
 
-22
+25
 
 RS 831.201.26
 
@@ -637,7 +650,7 @@ handicapés de la vue
 
 11.01
 
-Cannes longues d’aveugles
+Cannes blanches et systèmes de navigation pour piétons
 
 11.02
 
@@ -808,14 +821,10 @@ de signalisation s’élève à 1300 francs au plus.
 
 14.05
 
-Fauteuils roulants permettant de monter et descendre des escaliers et
-installation de rampes
-pour les assurés qui ne peuvent pas quitter leur logement sans un tel
-aménagement.
-Si un monte-rampes d’escalier est installé au lien d’un fauteuil roulant
-permettant de monter et descendre des escaliers, la contribution maximale
-s’élève à 8000 francs. Dans ce cas, les frais de réparation ne sont pas
-remboursés. La remise a lieu sous forme de prêt.
+Monte-escaliers et rampes
+pour les assurés qui ne peuvent pas quitter leur logement sans un tel aménagement. Si un monte-rampes d’escalier est installé au lieu d’un monteescaliers, la contribution maximale s’élève à 8000 francs. Dans ce cas, les
+frais de réparation ne sont pas remboursés. La remise a lieu sous forme de
+prêt.
 
 14.06
 
@@ -831,14 +840,13 @@ l’assurance peut être revendiquée au maximum tous les huit ans, mais une
 seule fois pour le même chien.
 
 15
-15.01
 
 Moyens auxiliaires permettant à l’invalide d’établir
 des contacts avec son entourage
-Machines à écrire,
-lorsqu’un assuré ne peut pas écrire à la main et qu’il dispose des facultés
-intellectuelles et motrices nécessaires à l’utilisation d’une machine à écrire.
-La remise a lieu sous forme de prêt.
+
+15.01
+
+…
 
 15.02
 
@@ -848,20 +856,20 @@ dépendent d’un tel appareil pour entretenir des contacts quotidiens avec
 leur entourage et qui disposent des facultés intellectuelles et motrices
 nécessaires à son utilisation. La remise a lieu sous forme de prêt.
 
-13
-
-831.232.51
-
 15.03
-
-Assurance-invalidité
 
 Appareils d’écoute pour supports sonores,
 lorsque la personne paralysée qui ne peut pas lire de livres de façon indépendante a réellement besoin d’un tel appareil pour écouter des textes
 enregistrés sur des supports sonores. La contribution maximale s’élève
 à 200 francs. La remise a lieu sous forme de prêt.
 
+13
+
+831.232.51
+
 15.04
+
+Assurance-invalidité
 
 Tourneurs de pages,
 lorsque l’assuré remplissant les conditions fixées sous ch. 15.03 a besoin
@@ -879,15 +887,14 @@ indépendante au lieu d’habitation. La remise a lieu sous forme de prêt.
 
 15.06
 
-Appareils téléphonoscripteurs et vidéophones,
-lorsqu’un assuré, totalement sourd ou gravement handicapé de l’ouïe ou de
-la parole, ne peut établir les contacts nécessaires avec son entourage d’une
-autre manière ou lorsqu’un tel effort ne peut raisonnablement être exigé de
-lui, et lorsqu’il dispose des facultés intellectuelles et motrices nécessaires à
-l’utilisation d’un tel appareil. La remise a lieu sous forme de prêt.
-La contribution maximale s’élève à 2200 francs pour le premier appareil,
-à 1700 francs pour le second, à 700 francs pour un télécopieur (fax) et
-à 1700 francs pour les téléphones mobiles munis d’un logiciel spécial.
+Vidéophones SIP,
+lorsqu’un assuré, totalement sourd ou gravement handicapé de l’ouïe et qui
+communique au moyen de la langue des signes, ne peut établir les contacts
+nécessaires avec son entourage d’une autre manière ou lorsqu’un tel effort
+ne peut raisonnablement être exigé de lui, et lorsqu’il dispose des facultés
+intellectuelles et motrices nécessaires à l’utilisation d’un vidéophone.
+La remise a lieu sous forme de prêt. La contribution maximale s’élève à
+1700 francs, TVA comprise.
 
 15.07
 
