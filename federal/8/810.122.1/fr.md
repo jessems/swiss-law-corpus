@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Ordonnance du 14 février 2007 sur l'analyse génétique humaine (OAGH)"
 short: "OAGH"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’analyse génétique humaine
 810.122.1
 
 (OAGH)
-du 14 février 2007 (Etat le 1er janvier 2012)
+du 14 février 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 8, al. 2 et 3, let. b, 12, al. 4, et 35, al. 1, de la loi fédérale du
@@ -791,20 +791,21 @@ Adaptation des annexes
 810.122.1
 
 Le DFI peut adapter les annexes au contexte international et aux progrès techniques.
-Il consulte le Département fédéral de l’économie lorsqu’une adaptation est susceptible de constituer un obstacle technique au commerce.
+Il consulte le Département fédéral de l’économie, de la formation et de la recherche33 lorsqu’une adaptation est susceptible de constituer un obstacle technique au
+commerce.
 Art. 37
 
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...33
+...34
 Art. 38
 
 Disposition transitoire
 
 L’OFSP peut octroyer une autorisation d’une durée de trois ans au plus aux laboratoires qui ont effectué des analyses génétiques avant l’entrée en vigueur de la présente ordonnance et qui ne remplissent pas les exigences visées aux art. 6, al. 1 à 3,
 et art. 7, pour autant qu’ils remplissent les autres conditions liées à l’autorisation.
-Art. 38a34
+Art. 38a35
 
 Dispositions transitoires de la modification du 18 août 2010
 
@@ -833,7 +834,10 @@ La présente ordonnance entre en vigueur le 1er avril 2007.
 
 33
 34
+35
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Les mod. peuvent être consultées au RO 2007 651.
 Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
@@ -844,16 +848,16 @@ Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 
 
 Médecine et dignité humaine
 
-Annexe 135
+Annexe 136
 (art. 15, al. 1)
 
 Système de gestion de la qualité
 Norme européenne ISO/CEI 17025 (2005) (Exigences générales concernant la
 compétence des laboratoires d’étalonnages et d’essais) ou ISO 15189 (2007) (Laboratoires d’analyses de biologie médicale – Exigences particulières concernant la
-qualité et la compétence)36.
+qualité et la compétence)37.
 
-35
 36
+37
 
 12
 
@@ -865,15 +869,15 @@ publique, 3003 Berne; le document peut être commandé à l’Association suisse
 Analyse génétique humaine. O
 
 810.122.1
-Annexe 237
+Annexe 238
 (art. 15, al. 2)
 
 Contrôle de qualité externe
 Concept d’assurance qualité dans le laboratoire médical (QUALAB, version 1.1.
-1999)38 ou un contrôle externe de qualité équivalent.
+1999)39 ou un contrôle externe de qualité équivalent.
 
-37
 38
+39
 
 Nouvelle teneur selon le ch. II de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
