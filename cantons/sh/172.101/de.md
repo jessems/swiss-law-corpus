@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.101"
 title: "Verordnung über die Organisation der kantonalen Verwaltung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/71477/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/71478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
 format: "pdf"
 ---
@@ -155,7 +155,6 @@ j) Wasserwirtschaft
 k) Denkmalpflege und Archäologie
 l) Energie
 m) Aussenbeziehungen, soweit nicht andere Departemente zuständig sind
-
 2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
 35)
 a) Sekretariat (mit Energiefachstelle)
@@ -174,7 +173,6 @@ i) Koordinationsstelle öffentlicher Verkehr
 3 Dem Baudepartement werden zugeordnet: 7)
 a) Elektrizitätswerk des Kantons Schaffhausen AG
 b) Regionale Verkehrsbetriebe Schaffhausen RVSH
-
 3)
 
 § 4
@@ -183,10 +181,12 @@ Der Aufgabenbereich des Volkswirtschaftsdepartementes um- Volkswirtschaftsdepart
 fasst:
 a) Industrie, Gewerbe und Arbeit
 b) Wirtschaftsförderung
+c) Landwirtschaft
+d) Tourismus
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 3
 
@@ -194,15 +194,14 @@ Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
 
-c) Landwirtschaft
-d) Tourismus
 e) Rechtssetzung und Rechtsfragen, soweit nicht andere Departemente zuständig sind
 f) Justizverwaltung (inkl. Staatsanwaltschaft)
 20)
 g) Justizvollzug
 5)
 h) Gefängnis
-i) Zivilstand, Bürgerrecht, Adoptionen, Namensänderungen, Vormundschaft, Erbschaft und Ehevermittlung
+i) Zivilstand, Bürgerrecht, Adoptionen, Namensänderungen, Erb43)
+schaft und Ehevermittlung
 j) Gemeindewesen, soweit nicht andere Departemente zuständig
 sind
 k) Finanzausgleich
@@ -218,8 +217,7 @@ s) Statistik
 t) Datenschutz
 39)
 u) Öffentliche Beurkundungen
-2
-Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
+2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und
 Anstalten gebildet:
 a) Sekretariat
 b) Wirtschaftsamt
@@ -250,14 +248,14 @@ Finanzdepartement
 § 5
 1 Der Aufgabenbereich des Finanzdepartementes umfasst:
 a) Finanzverwaltung
+b) Finanzkontrolle
+c) Steuern
 Schaffhauser Rechtsbuch 1997
 
 Organisationsverordnung
 
 172.101
 
-b) Finanzkontrolle
-c) Steuern
 d) Personal
 13)
 e) Polizeiwesen (inkl. Feuerpolizei)
@@ -313,7 +311,7 @@ nem Departement zu.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 5
 
@@ -428,14 +426,17 @@ am 1. Januar 2011 (Amtsblatt 2010, S. 1881).
 1. Januar 2012 (Amtsblatt 2011, S.1666).
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 7
 
 172.101
 
-8
-
 Organisationsverordnung
+
+43) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2012, S. 1817).
+
+8
 
 Schaffhauser Rechtsbuch 1997
