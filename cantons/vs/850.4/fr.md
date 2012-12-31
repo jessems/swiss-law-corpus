@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/95449/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/95454/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -593,6 +593,59 @@ ainsi que pour les installations et l’équipement.
 Les modalités de participation du canton aux frais d’exploitation et
 d’investissement d’une institution d’éducation spécialisée sont réglées par une
 ordonnance du Conseil d’Etat.
+Art. 47bis 4
+1
+
+Mesures restreignant la liberté des mineurs
+
+Tout mineur qui contrevient intentionnellement à une prescription réglant la
+vie commune au sein de l’établissement, à un ordre de l’autorité de placement,
+de la direction ou du personnel de l’établissement peut faire l’objet de
+sanctions disciplinaires.
+2
+Les éléments constitutifs d’une infraction disciplinaire, les types de sanctions
+disciplinaires ainsi que les règles de conduite et les mesures de sûreté sont
+réglés par une ordonnance du Conseil d’Etat.
+
+850.4
+- 11 Le prononcé et l’exécution des mesures restreignant la liberté durant la
+détention relevant du droit pénal des mineurs ou du droit relatif à la protection
+de l’enfant dans les institutions d’éducation spécialisée au sens de l’article 43
+sont réglés par une ordonnance du Conseil d’Etat.
+3
+
+Art. 47ter 4
+
+Chambres d’isolement
+
+1
+
+Le département est compétent pour autoriser les chambres d’isolement dans
+les établissements spécialisés pour mineurs.
+2
+Les modalités de création des chambres d’isolement ainsi que les modalités
+de placement dans de telles chambres sont réglées par une ordonnance du
+Conseil d’Etat.
+Art. 47quater 4
+
+Recours
+
+1
+
+La personne concernée, son représentant légal ou une personne majeure qui
+lui est proche peut formuler par écrit un recours auprès du département dans
+les trois jours à compter de la notification concernant une décision portant sur
+des mesures restreignant la liberté.
+2
+Le recours n’a pas d’effet suspensif, sauf si l’autorité d’instruction l’accorde
+d’office pour de justes motifs ou suite à la demande de la personne concernée
+ou de son représentant légal.
+3
+Les décisions sur recours du département sont susceptibles d’un recours
+auprès du Conseil d’Etat dans les 30 jours à compter de leur notification.
+4
+Demeurent réservées les dispositions de la loi d’application de la loi fédérale
+régissant la condition pénale des mineurs.
 
 Chapitre 6: Prestations spécialisées
 Art. 48 2
@@ -605,9 +658,7 @@ de l'être, le département offre des prestations spécialisées ambulatoires so
 forme de conseil éducatif, de psychologie scolaire, de logopédie, de
 psychomotricité, ou de psychiatrie pour enfants et adolescents. Il peut, dans
 les limites de ses compétences financières, conclure des contrats de
-
-850.4
-- 11 prestations pour certaines tâches avec des organisations ou des intervenants
+prestations pour certaines tâches avec des organisations ou des intervenants
 privés, semi-privés, ou publics.
 2
 Lorsque le développement précoce d'un enfant est entravé par un handicap
@@ -622,8 +673,9 @@ collaboration étroite avec les parents.
 Relèvent plus spécifiquement du service public les tâches à visée préventive,
 celles qui exigent les compétences d'une équipe pluridisciplinaire ou celles qui
 ne sont pas couvertes par une assurance sociale.
-5
-Les prestations spécialisées offertes par les professionnels de la santé sont
+
+850.4
+- 12 Les prestations spécialisées offertes par les professionnels de la santé sont
 soumises aux dispositions de la loi sur la santé, en particulier celles qui
 traitent des relations entre le patient et les professionnels de la santé ainsi que
 celles relatives aux droits et devoirs de ces derniers.
@@ -631,6 +683,7 @@ Les sanctions pénales prévues dans la loi sur la santé sont expressément
 réservées.
 6
 L'exécution de ces tâches est confiée à des offices compétents.
+5
 
 Section 1:
 
@@ -669,9 +722,6 @@ l'application de la présente loi.
 3
 L'organisation de l'office compétent est réglée par le Conseil d'Etat.
 
-850.4
-- 12 -
-
 Section 2:
 
 Education précoce spécialisée
@@ -687,7 +737,12 @@ développement est entravé par un handicap ou qui risque de l'être.
 Ces mesures s'appliquent dès la naissance et jusqu'à l'entrée dans une
 structure scolaire appropriée. Elles comprennent également le conseil et le
 soutien aux parents ainsi qu'aux personnes qui encadrent ces enfants.
-Art. 52 2 Organisation
+
+850.4
+- 13 2
+
+Art. 52
+Organisation
 Le Conseil d'Etat définit par voie d'ordonnance l'organisation de l'éducation
 précoce spécialisée dans le canton.
 
@@ -727,9 +782,7 @@ obtenu l'autorisation des ou du parent(s) détenteur(s) de l'autorité parentale
 2
 Si l'intérêt de l'enfant est gravement menacé, il est possible de passer outre
 cette autorisation.
-
-850.4
-- 13 Art. 56
+Art. 56
 Médiation
 1
 Toute personne qui estime que les droits qui lui sont reconnus par la présente
@@ -747,7 +800,9 @@ représentations cinématographiques et autres supports médiatiques
 Il est institué une Commission pour la protection des mineurs à l'égard des
 représentations cinématographiques et autres supports médiatiques lorsqu'ils
 sont proposés dans un lieu public. Cette commission aura pour mandat,
-notamment:
+
+850.4
+- 14 notamment:
 a) la réglementation de la diffusion des représentations cinématographiques
 et autres supports médiatiques lorsque ceux-ci sont de nature à perturber
 leur sensibilité ou leur jugement, soit en raison de leur caractère violent ou
@@ -784,9 +839,6 @@ Emoluments
 Le Département peut percevoir des émoluments pour ses prestations. Un
 arrêté du Conseil d'Etat en fixe les montants.
 
-850.4
-- 14 -
-
 Chapitre 8: Dispositions finales
 Art. 61 2,3 Dispositions transitoires
 1
@@ -806,7 +858,9 @@ Cette disposition transitoire s’applique aux dispositions concrètes de la loi
 fédérale sur l’assurance-invalidité du 19 juin 1959, dans sa teneur en vigueur
 au 31 décembre 2007 (art. 19, 73 al. 1 et 2 let. a LAI). Le droit à l’offre de
 base dans le domaine de la pédagogie spécialisée est garanti, pour ce qui
-relève des modalités, de la quantité et de la qualité des prestations, de manière
+
+850.4
+- 15 relève des modalités, de la quantité et de la qualité des prestations, de manière
 analogue au droit fédéral qui a prévalu jusqu’à l’introduction de la présente
 disposition transitoire.
 Art. 62
@@ -829,9 +883,7 @@ Le Conseil d'Etat fixe la date de son entrée en vigueur.
 Ainsi adopté en deuxième lecture au Grand Conseil, à Sion, le 11 mai 2000.
 Le président du Grand Conseil: Yves-Gérard Rebord
 Les secrétaires: Madeleine Mayor, Hans-Peter Constantin
-
-850.4
-- 15 Intitulé et modifications
+Intitulé et modifications
 
 Publication
 
@@ -857,6 +909,10 @@ oevre de la réforme de la pérequation
 financière et de la répartition des tâches entre
 la Confédération, le canton et les communes
 du 15.09.2011
+4
+Modification du 15.03.2012
+BO No 14/2012; BO
+No 7/2013
 1
 
 Powered by TCPDF (www.tcpdf.org)
@@ -868,3 +924,5 @@ vigueur
 1.01.2011
 
 1.01.2012
+
+1.01.2013
