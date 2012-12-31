@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Loi fédérale du 13 décembre 1996 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Loi sur le contrôle des biens, LCB)"
 short: "LCB"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et militaires et des biens militaires spécifiques
 946.202
 
 (Loi sur le contrôle des biens, LCB)
-du 13 décembre 1996 (Etat le 1er janvier 2010)
+du 13 décembre 1996 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu la compétence de la Confédération en matière de relations extérieures1,
@@ -48,14 +48,14 @@ point de vue du droit international, relèvent de la présente loi.
 
 RO 1997 1697
 1
-Cette compétence correspond à l’art. 54, al. 1 de la cst. du 18 avril 1999 (RS 101).
+Cette compétence correspond à l’art. 54, al. 1 de la Cst. du 18 avril 1999 (RS 101).
 2
-[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 123 de la
-Constitution du 18 avril 1999 (RS 101).
+[RS 1 3]. A la disp. mentionnée correspond l’art. 123 de la Cst. du 18 avril 1999
+(RS 101).
 3
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
-biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
+biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
 4
 FF 1995 II 1251
 
@@ -130,10 +130,11 @@ b.
 RS 514.51
 [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9,
 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4.
-RO 2004 4719 annexe ch. I 1]. Voir actuellement la loi du 21 mars 2003 sur l'énergie nucléaire (RS 732.1).
+RO 2004 4719 annexe ch. I 1]. Voir actuellement la loi du 21 mars 2003 sur l’énergie
+nucléaire (RS 732.1).
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
-biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
+biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
 
 Loi sur le contrôle des biens
 
@@ -201,11 +202,11 @@ pas observées.
 
 RS 946.231
 Nouvelle teneur selon l’art. 17 ch. 2 de la loi du 22 mai 2002 sur les embargos, en vigueur
-depuis le 1er janv. 2003 (RS 946.231).
+depuis le 1er janv. 2003 (RO 2002 3673; FF 2001 1341).
 Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
 sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
-vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 
 3
 
@@ -270,10 +271,12 @@ loi, à traiter des données personnelles. En ce qui concerne les données perso
 
 4
 
-Nouvelle teneur selon le ch. I 8 de l'O du 12 déc. 2008 sur l’adaptation des dispositions
-légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+Nouvelle teneur selon le ch. I 8 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales
+suite au transfert des unités de renseignements du Service d’analyse et de prévention au
+DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 Nouvelle teneur de la phrase selon le ch. I 9 de l’O du 4 déc. 2009 concernant l’adaptation
-de dispositions légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921).
+de disp. légales à la suite de la création du Service de renseignement de la Confédération,
+en vigueur depuis le 1er janv. 2010 (RO 2009 6921).
 
 Loi sur le contrôle des biens
 
@@ -333,10 +336,10 @@ pas les conditions et les charges prévues dans un permis;
 
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
-biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257; FF 2000 3151).
+biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 
 5
 
@@ -450,14 +453,12 @@ Juridiction, obligation de dénoncer
 juridiction pénale fédérale.20
 1bis La loi fédérale du 22 mars 1974 sur le droit pénal administratif21 est applicable à
 la poursuite et au jugement des infractions visées à l’art. 15a.22
-2 Les autorités habilitées à délivrer les permis et chargées du contrôle, les organes de
-
-police des cantons et des communes, ainsi que les organes des douanes sont tenus de
 
 16
 
 17
 18
+
 19
 20
 
@@ -466,18 +467,19 @@ police des cantons et des communes, ainsi que les organes des douanes sont tenus
 
 Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
 sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
-vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
+vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
 RS 313.0
 Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 19 mars 2004 sur le partage des
-valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RS 312.4).
+valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503;
+FF 2002 423).
 RS 312.4
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
-biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
+biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
 RS 313.0
 Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation
 sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en
-vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
+vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
 
 7
 
@@ -485,6 +487,9 @@ vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
 
 Commerce extérieur
 
+2 Les autorités habilitées à délivrer les permis et chargées du contrôle, les organes de
+
+police des cantons et des communes, ainsi que les organes des douanes sont tenus de
 dénoncer au Ministère public de la Confédération les infractions à la présente loi
 qu’ils ont découvertes ou dont ils ont eu connaissance dans l’exercice de leurs fonctions.
 
@@ -551,14 +556,14 @@ judiciaire internationale.
 4 Les autorités fédérales mentionnées au premier alinéa peuvent également commu-
 
 niquer les données en question à des organisations internationales ou à des enceintes
-internationales si les conditions prévues à l’al. 3 sont réunies, nonobstant l’exigence
-de réciprocité.
 8
 
 Loi sur le contrôle des biens
 
 946.202
 
+internationales si les conditions prévues à l’al. 3 sont réunies, nonobstant l’exigence
+de réciprocité.
 5 Les dispositions relatives à l’entraide judiciaire internationale en matière pénale
 
 sont réservées.
@@ -578,8 +583,9 @@ Art. 22
 Exécution
 
 1 Le Conseil fédéral arrête les dispositions d’exécution.
-2 Le Département fédéral de l’économie24 peut adapter les listes que le Conseil
-fédéral établit en application de l’art. 2, al. 1 et 2, et de l’art. 8, al. 2, let. b.
+2 Le Département fédéral de l’économie, de la formation et de la recherche24 peut
+adapter les listes que le Conseil fédéral établit en application de l’art. 2, al. 1 et 2, et
+de l’art. 8, al. 2, let. b.
 
 Art. 23
 
@@ -597,9 +603,9 @@ Date de l’entrée en vigueur: 1er octobre 199725
 
 Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la
 législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des
-biens, en vigueur depuis le 1er mars 2002 (RO 2002 248 257, FF 2000 3151).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-ACF du 25 juin 1997 (RO 1997 1703)
+biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+Nouvelle expression selon le ch. I 36 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janvier 2013 (RO 2012 3655).
+ACF du 25 juin 1997
 
 9
 

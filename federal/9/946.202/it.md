@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Legge federale del 13 dicembre 1996 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Legge sul controllo dei beni a duplice impiego, LBDI)"
 short: "LBDI"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e militari e sui beni militari speciali
 946.202
 
 (Legge sul controllo dei beni a duplice impiego, LBDI)
-del 13 dicembre 1996 (Stato 1° gennaio 2010)
+del 13 dicembre 1996 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 vista la competenza della Confederazione in materia di affari esteri1,
@@ -53,12 +53,11 @@ RU 1997 1697
 A questa attribuzione di competenza corrisponde l’art. 54 cpv. 1 della Cost. del
 18 apr. 1999 (RS 101).
 2
-[CS 1 3]. A questa disposizione corrisponde l’art. 123 della Cost. del 18 apr. 1999
-(RS 101).
+[CS 1 3]. A questa disp. corrisponde l’art. 123 della Cost. del 18 apr. 1999 (RS 101).
 3
 Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento
 della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248,
 FF 2000 2971).
 4
 FF 1995 II 1106
@@ -145,10 +144,10 @@ ordinare misure di sorveglianza.
 
 Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento
 della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248,
 FF 2000 2971).
 
-Legge sul controllo dei beni a duplice impiego
+L sul controllo dei beni a duplice impiego
 
 Art. 6
 
@@ -216,10 +215,10 @@ del diritto internazionale, sostenute dalla Svizzera.
 
 RS 946.231
 Nuovo testo giusta l’art. 17 n. 2 della legge sugli embarghi del 22 mar. 2002, in vigore dal
-1° gen. 2003 (RS 946.231).
+1° gen. 2003 (RU 2002 3673; FF 2001 1247).
 Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248,
 FF 2000 2971).
 
 3
@@ -278,9 +277,9 @@ Il Consiglio federale designa i servizi competenti e disciplina i dettagli della
 Nuovo testo giusta il n. I 8 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
 legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
 prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-Nuovo testo del per. giusta il n. I 9 dell'O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921).
+Nuovo testo del per. giusta il n. I 9 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali in seguito all’istituzione del Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6921).
 
-Legge sul controllo dei beni a duplice impiego
+L sul controllo dei beni a duplice impiego
 
 Art. 1213
 
@@ -344,13 +343,13 @@ essere pronunciata la multa fino a cinque milioni di franchi.
 
 Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
-FF 2000 2971).
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, FF 2000
+2971).
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
+la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
 Nuovo testo giusta il n. 21 dell’all. alla L del 18 mar. 2005 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.0).
+1° mag. 2007 (RU 2007 1411; FF 2004 485).
 
 5
 
@@ -424,13 +423,13 @@ del materiale in causa se e nella misura in cui non è data la garanzia di un ul
 
 Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248,
 FF 2000 2971).
 RS 313.0
 Nuovo testo giusta il n. 6 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
-patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
+patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
 
-Legge sul controllo dei beni a duplice impiego
+L sul controllo dei beni a duplice impiego
 
 946.202
 
@@ -491,12 +490,12 @@ loro ambito un’adeguata tutela dallo spionaggio industriale.
 RS 312.4
 Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento
 della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248,
 FF 2000 2971).
 RS 313.0
 Introdotto dal n. I 4 della LF del 22 giu. 2001 concernente il coordinamento della
 legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248,
 FF 2000 2971).
 
 7
@@ -555,10 +554,10 @@ Art. 22
 Esecuzione
 
 1 Il Consiglio federale emana le disposizioni d’esecuzione.
-2 Il Dipartimento federale dell’economia24 può tenere a giorno gli elenchi stabiliti
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca24 può
 
-dal Consiglio federale in applicazione degli articoli 2 capoversi 1 e 2 e 8 capoverso 2
-lettera b.
+tenere a giorno gli elenchi stabiliti dal Consiglio federale in applicazione degli
+articoli 2 capoversi 1 e 2 e 8 capoverso 2 lettera b.
 
 23
 
@@ -568,11 +567,12 @@ lettera b.
 
 Nuovo testo giusta il n. I 4 della LF del 22 giu. 2001 concernente il coordinamento
 della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni
-utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248 256,
+utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248,
 FF 2000 2971).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Nuova espr. giusta il n. I 36 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655).
 
-Legge sul controllo dei beni a duplice impiego
+L sul controllo dei beni a duplice impiego
 
 Art. 23
 
@@ -587,7 +587,7 @@ Data dell’entrata in vigore: 1° ottobre 199725
 
 25
 
-DCF del 25 giu. 1997 (RU 1997 1703).
+DCF del 25 giu. 1997.
 
 9
 

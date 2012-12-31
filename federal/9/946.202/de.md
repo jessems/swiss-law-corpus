@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Bundesgesetz vom 13. Dezember 1996 über die Kontrolle zivil und militärisch verwendbarer Güter, besonderer militärischer Güter sowie strategischer Güter (Güterkontrollgesetz, GKG)"
 short: "GKG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ militärischer Güter
 946.202
 
 (Güterkontrollgesetz, GKG)
-vom 13. Dezember 1996 (Stand am 1. Januar 2010)
+vom 13. Dezember 1996 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes in auswärtigen Angelegenheiten1
@@ -50,13 +50,13 @@ anwendbar ist.
 AS 1997 1697
 1
 Dieser Zuständigkeitsumschreibung entspricht Art. 54 Abs. 1 der BV vom 18. April 1999
-(SR 101)
+(SR 101).
 2
 [BS 1 3]. Dieser Bestimmung entspricht heute Art. 123 der BV vom 18. April 1999
 (SR 101).
 3
 Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
 4
 BBl 1995 II 1301
 5
@@ -135,7 +135,7 @@ b.
 Überwachungsmassnahmen anordnen.
 
 Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
 
 Güterkontrollgesetz
 
@@ -203,9 +203,9 @@ Länder, die sich an den völkerrechtlich nicht verbindlichen Kontrollmassnahmen
 
 SR 946.231
 Fassung gemäss Art. 17 Ziff. 2 des Embargogesetzes vom 22. März 2002, in Kraft seit
-1. Jan. 2003 (SR 946.231).
+1. Jan. 2003 (AS 2002 3673; BBl 2001 1433).
 Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
 
 3
 
@@ -327,10 +327,10 @@ oder Busse bis zu 100 000 Franken.
 14
 
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 Fassung gemäss Anhang Ziff. 21 des Zollgesetzes vom 18. März 2005, in Kraft seit
-1. Mai 2007 (SR 631.0).
+1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 
 5
 
@@ -400,10 +400,9 @@ ein allfälliger Verwertungserlös verfallen unter Vorbehalt des Bundesgesetzes 
 6
 
 Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
 SR 313.0
-Fassung gemäss Anhang Ziff. 6 des BG vom 19. März 2004 über die Teilung
-eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
+Fassung gemäss Anhang Ziff. 6 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
 SR 312.4
 
 Güterkontrollgesetz
@@ -468,10 +467,10 @@ Personen, die an der Herstellung, Lieferung oder Vermittlung von Gütern
 beteiligt sind;
 
 Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
 SR 313.0
 Eingefügt durch Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
 
 7
 
@@ -514,10 +513,10 @@ Art. 22
 Vollzug
 
 1 Der Bundesrat erlässt die Ausführungsvorschriften.
-2 Das Eidgenössische Volkswirtschaftsdepartement kann die Listen nachführen, die
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung23 kann
+die Listen nachführen, die der Bundesrat in Ausführung von Artikel 2 Absätze 1 und
+2 und von Artikel 8 Absatz 2 Buchstabe b festlegt.
 
-der Bundesrat in Ausführung von Artikel 2 Absätze 1 und 2 und von Artikel 8
-Absatz 2 Buchstabe b festlegt.
 Art. 23
 
 Referendum und Inkrafttreten
@@ -525,14 +524,17 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199723
+Datum des Inkrafttretens: 1. Oktober 199724
 
 22
 
 23
+24
 
 8
 
 Fassung gemäss Ziff. I 4 des BG vom 22. Juni 2001 über die Straffung der Bundesgesetzgebung über Waffen, Kriegsmaterial, Sprengstoff sowie zivil und militärisch verwendbare
-Güter, in Kraft seit 1. März 2002 (AS 2002 248 257, BBl 2000 3369).
-BRB vom 25. Juni 1997 (AS 1997 1703)
+Güter, in Kraft seit 1. März 2002 (AS 2002 248; BBl 2000 3369).
+Ausdruck gemäss Ziff. I 36 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+BRB vom 25. Juni 1997
