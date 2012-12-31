@@ -4,8 +4,8 @@ sr: "412.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/445"
 title: "Ordinanza del Consiglio della SUFFP del 22 giugno 2010 sulle offerte di formazione e i titoli della SUFFP e sull’ammissione alle offerte di formazione (Ordinanza sugli studi SUFFP)"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/445/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-445-20100801-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/445/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-445-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Regolamento del Consiglio dello IUFFP
 sulle offerte di formazione e i titoli dell’Istituto
 universitario federale per la formazione professionale
 (Regolamento degli studi IUFFP)
-del 22 giugno 2010 (Stato 1° agosto 2010)
+del 22 giugno 2010 (Stato 1° gennaio 2013)
 
 Il Consiglio dell’Istituto universitario federale per la formazione professionale
 (Consiglio dello IUFFP),
@@ -52,13 +52,9 @@ liceale (art. 46 cpv. 3 lett. b OFPr);
 e.
 
 cicli di studio con diploma e con certificato per docenti di scuola specializzata superiore a titolo principale e a titolo accessorio (art. 12 cpv. 1 lett. b
-dell’O del DFE dell’11 mar. 20053 concernente le esigenze minime per il
+dell’O del DEFR3 dell’11 mar. 20054 concernente le esigenze minime per il
 riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole
 specializzate superiori);
-
-f.
-
-ciclo di studio master M Sc in formazione professionale (art. 7 dell’O IUFFP).
 
 RU 2010 3301
 1
@@ -66,14 +62,22 @@ RS 412.106.1
 2
 RS 412.101
 3
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+4
 RS 412.101.61
 
 1
 
 412.106.12
-Art. 2
+f.
 
 Formazione professionale
+
+ciclo di studio master M Sc in formazione professionale (art. 7 dell’O IUFFP).
+
+Art. 2
 
 Formazioni continue
 
@@ -92,13 +96,13 @@ segnatamente i cicli che portano al conseguimento del certificato della Federazi
 c.
 
 moduli di formazione continua con assegnazione di punti di credito secondo
-le direttive di Bologna del 4 dicembre 20034 (punti di credito ECTS) impostati sotto forma di offerte di formazione continua autonome che possono
+le direttive di Bologna del 4 dicembre 20035 (punti di credito ECTS) impostati sotto forma di offerte di formazione continua autonome che possono
 essere computate sui cicli di formazione continua secondo le lettere a e b;
 
 d.
 
 corsi per periti d’esame nelle procedure di qualificazione con attestato di
-frequenza (art. 50 OFPr5);
+frequenza (art. 50 OFPr6);
 
 e.
 
@@ -126,8 +130,8 @@ Titolo
 
 portare i seguenti titoli:
 
-4
 5
+6
 
 2
 
@@ -176,8 +180,8 @@ Condizioni d’ammissione
 a.
 
 per i cicli di formazione secondo l’articolo 1 lettere a–e: i requisiti di qualificazione indicati nelle rispettive disposizioni:
-1. dell’OFPr6, e
-2. dell’ordinanza del DFE dell’11 marzo 20057 concernente le esigenze
+1. dell’OFPr7, e
+2. dell’ordinanza del DEFR dell’11 marzo 20058 concernente le esigenze
 minime per il riconoscimento dei cicli di formazione e degli studi
 postdiploma delle scuole specializzate superiori;
 
@@ -201,8 +205,8 @@ commissione d’ammissione. I compiti di tale commissione sono disciplinati medi
 
 piani di studio.
 
-6
 7
+8
 
 RS 412.101
 RS 412.101.61
@@ -221,12 +225,13 @@ Durata dei cicli di formazione
 sizioni seguenti:
 a.
 
-articolo 45 e seguenti OFPr8;
+articolo 45 e seguenti OFPr9;
 
 b.
 
-articolo 12 capoverso 1 lettera b dell’ordinanza del DFE dell’11 marzo
-20059 concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori.
+articolo 12 capoverso 1 lettera b dell’ordinanza del DEFR dell’11 marzo
+200510 concernente le esigenze minime per il riconoscimento dei cicli di
+formazione e degli studi postdiploma delle scuole specializzate superiori.
 
 2 La durata del ciclo di studio di master M Sc secondo l’articolo 1 lettera f è retta
 
@@ -275,8 +280,8 @@ hanno pagato le tasse d’iscrizione e le tasse di frequenza entro i termini sta
 
 un modulo di formazione continua sono iscritti allo IUFFP se:
 
-8
 9
+10
 
 4
 
@@ -694,7 +699,7 @@ Art. 29
 
 Diritto previgente: abrogazione
 
-Il regolamento degli studi IUFFP del 22 settembre 200610 è abrogato.
+Il regolamento degli studi IUFFP del 22 settembre 200611 è abrogato.
 Art. 30
 
 Disposizioni transitorie
@@ -709,7 +714,7 @@ professionale a titolo principale che insegnano conoscenze professionali nonché
 docenti di scuola specializzata superiore a titolo principale possono accedere ai
 relativi cicli di formazione anche senza attestato di maturità o la prova di una competenza equivalente.
 
-10
+11
 
 10
 

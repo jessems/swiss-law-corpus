@@ -4,8 +4,8 @@ sr: "412.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/445"
 title: "Ordonnance du conseil de la HEFP du 22 juin 2010 concernant les offres de formation et les diplômes à la HEFP ainsi que l’admission aux offres de formation (Ordonnance sur les études à la HEFP)"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/445/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-445-20100801-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/445/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-445-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernant les offres de formation et les diplômes
 à l’Institut fédéral des hautes études
 en formation professionnelle
 (Règlement des études à l’IFFP)
-du 22 juin 2010 (Etat le 1er août 2010)
+du 22 juin 2010 (Etat le 1er janvier 2013)
 
 Le conseil de l’Institut fédéral des hautes études en formation professionnelle
 (conseil de l’IFFP),
@@ -71,8 +71,8 @@ Formation professionnelle
 e.
 
 filières d’études sanctionnées par un diplôme et par un certificat pour les
-enseignants exerçant une activité à titre principal ou accessoire dans les écoles supérieures (art. 12, al. 1, let. b, de l’O du DFE du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et
-des études postdiplômes des écoles supérieures3);
+enseignants exerçant une activité à titre principal ou accessoire dans les écoles supérieures (art. 12, al. 1, let. b, de l’O du DEFR3 du 11 mars 2005
+concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures4);
 
 f.
 
@@ -97,13 +97,13 @@ la formation continue (certificat FSEA) ou au certificat fédéral de capacité
 c.
 
 modules de formation continue avec attribution de crédits ECTS selon les
-directives de Bologne du 4 décembre 20034 en tant qu’offres de formation
+directives de Bologne du 4 décembre 20035 en tant qu’offres de formation
 continue indépendantes pouvant être validées au sein des filières de formation continue selon les let. a et b;
 
 d.
 
 cours pour les experts chargés des procédures de qualification sanctionnés
-par une attestation (art. 50 OFPr5);
+par une attestation (art. 50 OFPr6);
 
 e.
 
@@ -131,16 +131,17 @@ Titres
 1 Les personnes ayant achevé avec succès la procédure de qualification d’une filière
 
 d’études sont autorisées à porter le titre suivant:
-a.
-
 3
+
 4
 5
+6
 
 2
 
-«Enseignant de la formation professionnelle diplômé» (art. 6, al. 2, let. a, de
-l’O sur l’IFFP) après réussite de la procédure de qualification de la filière
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 RS 412.101.61
 RS 414.205.1
 RS 412.101
@@ -149,7 +150,12 @@ Règlement des études à l’IFFP
 
 412.106.12
 
+a.
+
+«Enseignant de la formation professionnelle diplômé» (art. 6, al. 2, let. a, de
+l’O sur l’IFFP) après réussite de la procédure de qualification de la filière
 d’études sanctionnée par un diplôme pour les enseignants des branches professionnelles dans les écoles professionnelles, et de la filière d’études sanctionnée par un diplôme pour l’enseignement de la culture générale;
+
 b.
 
 «Enseignant des écoles supérieures diplômé» (art. 6, al. 2, let. b, de l’O sur
@@ -187,10 +193,10 @@ Conditions d’admission
 a.
 
 pour les filières d’études visées à l’art. 1, let. a à e: les exigences de qualification figurant dans les dispositions correspondantes:
-1. de l’OFPr 6, et
-2. de l’ordonnance du DFE du 11 mars 2005 concernant les conditions
+1. de l’OFPr 7, et
+2. de l’ordonnance du DEFR du 11 mars 2005 concernant les conditions
 minimales de reconnaissance des filières de formation et des études
-postdiplômes des écoles supérieures7;
+postdiplômes des écoles supérieures8;
 
 b.
 
@@ -202,10 +208,8 @@ diplôme pour les enseignants exerçant une activité à titre principal dans le
 professionnelles ainsi que pour les enseignants exerçant une activité à titre principal
 dans les écoles supérieures, une maturité (professionnelle, spécialisée ou gymnasiale) ou une attestation de formation équivalente, complétée par une qualification
 postérieure, est en outre requise.
-3 Le conseil de l’IFFP précise les conditions d’admission dans les filières d’études
-dans des directives.
-6
 7
+8
 
 RS 412.101
 RS 412.101.61
@@ -216,6 +220,8 @@ RS 412.101.61
 
 Formation professionnelle
 
+3 Le conseil de l’IFFP précise les conditions d’admission dans les filières d’études
+dans des directives.
 4 Il institue une commission d’admission pour les filières d’études. Le directeur de
 l’IFFP définit les tâches de la commission dans des instructions.
 5 Les conditions d’admission dans les filières de formation continue sont régies par
@@ -230,13 +236,13 @@ Durée des filières d’études
 tions suivantes:
 a.
 
-les art. 45 ss OFPr8;
+les art. 45 ss OFPr9;
 
 b.
 
-l’art. 12, al. 1, let. b, de l’ordonnance du DFE du 11 mars 2005 concernant
+l’art. 12, al. 1, let. b, de l’ordonnance du DEFR du 11 mars 2005 concernant
 les conditions minimales de reconnaissance des filières de formation et des
-études postdiplômes des écoles supérieures9.
+études postdiplômes des écoles supérieures10.
 
 2 La durée de la filière master M Sc visée à l’art. 1, let. f, est régie par l’art. 7, al. 2,
 
@@ -278,9 +284,8 @@ Immatriculation et inscription
 1 Les étudiants des filières d’études sanctionnées par un diplôme, de la filière master
 
 M Sc et de la filière de formation continue MAS sont immatriculés à l’IFFP à condition:
-
-8
 9
+10
 
 4
 
@@ -528,7 +533,7 @@ un diplôme. Dans le cas des filières de formation continue, un travail final p
 six ans après la fin du semestre au cours duquel ils ont été acquis. Le responsable
 national de secteur de l’IFFP peut accorder une prolongation des délais pour des
 raisons pertinentes.
-5 À l’issue d’une filière d’études, le titre visé est décerné sous réserve de vérification
+5 A l’issue d’une filière d’études, le titre visé est décerné sous réserve de vérification
 
 intégrale des conditions d’admission, du paiement des taxes d’inscription et d’études
 et de la réussite du travail final et des examens de modules de la filière concernée.
@@ -726,9 +731,9 @@ Art. 29
 
 Abrogation du droit en vigueur
 
-Le règlement des études à l’IFFP du 22 septembre 200610 est abrogé.
+Le règlement des études à l’IFFP du 22 septembre 200611 est abrogé.
 
-10
+11
 
 10
 

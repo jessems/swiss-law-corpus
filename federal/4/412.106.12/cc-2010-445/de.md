@@ -4,8 +4,8 @@ sr: "412.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/445"
 title: "Verordnung des EHB-Rates vom 22. Juni 2010 über die Bildungsangebote und Abschlüsse an der EHB und über die Zulassung zu den Bildungsangeboten (EHB-Studienverordnung)"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/445/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-445-20100801-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/445/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-445-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Reglement des EHB-Rates
 über die Bildungsangebote und Abschlüsse
 am Eidgenössischen Hochschulinstitut für Berufsbildung
 (EHB-Studienreglement)
-vom 22. Juni 2010 (Stand am 1. August 2010)
+vom 22. Juni 2010 (Stand am 1. Januar 2013)
 
 Der Rat des Eidgenössischen Hochschulinstituts für Berufsbildung (EHB-Rat),
 gestützt auf die Artikel 8 und 9 der EHB-Verordnung vom 14. September 20051,
@@ -49,7 +49,7 @@ Zertifikatsstudiengänge für Lehrerinnen und Lehrer mit gymnasialer Lehrbefähi
 
 e.
 
-Diplom- und Zertifikatsstudiengänge für Lehrerinnen und Lehrer der höheren Fachschulen (Art. 12 Abs. 1 Bst. b der V des EVD vom 11. März 20053
+Diplom- und Zertifikatsstudiengänge für Lehrerinnen und Lehrer der höheren Fachschulen (Art. 12 Abs. 1 Bst. b der V des WBF3 vom 11. März 20054
 über Mindestvorschriften für die Anerkennung von Bildungsgängen und
 Nachdiplomstudien der höheren Fachschulen);
 
@@ -63,6 +63,9 @@ SR 412.106.1
 2
 SR 412.101
 3
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+4
 SR 412.101.61
 
 1
@@ -86,13 +89,13 @@ Weiterbildungslehrgänge im Bereich Ausbildung der Ausbildenden, namentlich solc
 
 c.
 
-Weiterbildungsmodule mit Vergabe von Kreditpunkten nach den BolognaRichtlinien vom 4. Dezember 20034 (ECTS-Kreditpunkten) als eigenständige Weiterbildungsangebote, die an die Weiterbildungslehrgänge nach den
+Weiterbildungsmodule mit Vergabe von Kreditpunkten nach den BolognaRichtlinien vom 4. Dezember 20035 (ECTS-Kreditpunkten) als eigenständige Weiterbildungsangebote, die an die Weiterbildungslehrgänge nach den
 Buchstaben a und b angerechnet werden können;
 
 d.
 
 Kurse für Expertinnen und Experten in Qualifikationsverfahren mit Testat
-(Art. 50 BBV5);
+(Art. 50 BBV6);
 
 e.
 
@@ -118,8 +121,8 @@ Titel
 
 1 Wer sich erfolgreich qualifiziert, ist berechtigt, folgende Titel zu tragen:
 
-4
 5
+6
 
 2
 
@@ -168,8 +171,8 @@ Zulassungsbedingungen
 a.
 
 für die Ausbildungsstudiengänge nach Artikel 1 Buchstaben a–e: die Qualifikationsanforderungen, die aufgeführt sind in den entsprechenden Bestimmungen:
-1. der BBV6, und
-2. der Verordnung des EVD vom 11. März 20057 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien
+1. der BBV7, und
+2. der Verordnung des WBF vom 11. März 20058 über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien
 der höheren Fachschulen;
 
 b.
@@ -191,9 +194,15 @@ Weisungen.
 5 Die Zulassungsbedingungen für die Weiterbildungslehrgänge werden in den Stu-
 
 dienplänen geregelt.
+Art. 7
 
-6
+Dauer der Ausbildungsstudiengänge
+
+1 Die Dauer der Ausbildungsstudiengänge nach Artikel 1 Buchstaben a–e richtet
+
+sich nach den folgenden Bestimmungen:
 7
+8
 
 SR 412.101
 SR 412.101.61
@@ -201,23 +210,17 @@ SR 412.101.61
 3
 
 412.106.12
-Art. 7
 
 Berufsbildung
 
-Dauer der Ausbildungsstudiengänge
-
-1 Die Dauer der Ausbildungsstudiengänge nach Artikel 1 Buchstaben a–e richtet
-
-sich nach den folgenden Bestimmungen:
 a.
 
-Artikel 45 ff. BBV8;
+Artikel 45 ff. BBV9;
 
 b.
 
-Artikel 12 Absatz 1 Buchstabe b der Verordnung des EVD vom 11. März
-20059 über die Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen.
+Artikel 12 Absatz 1 Buchstabe b der Verordnung des WBF vom 11. März
+200510 über die Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschulen.
 
 2 Die Dauer des Masterstudiengangs M Sc nach Artikel 1 Buchstabe f richtet sich
 
@@ -267,12 +270,6 @@ die Einschreibe- und die Studiengebühren fristgerecht bezahlt haben.
 2 Studierende der Zertifikatsstudiengänge sowie die Teilnehmerinnen und Teilneh-
 
 mer an Weiterbildungslehrgängen oder Weiterbildungsmodulen sind am EHB eingeschrieben, wenn sie:
-
-8
-9
-
-4
-
 a.
 
 zur entsprechenden Aus- oder Weiterbildung zugelassen sind; und
@@ -281,22 +278,23 @@ b.
 
 die Einschreibe- und Studiengebühren fristgerecht bezahlt haben.
 
-SR 412.101
-SR 412.101.61
-
-EHB-Studienreglement
-
 Art. 11
-
-412.106.12
 
 Exmatrikulation und Aufhebung der Einschreibung
 
 1 Die Exmatrikulation oder die Aufhebung der Einschreibung erfolgt:
 
 a.
+9
+10
+
+4
 
 durch Abschluss der Aus- oder Weiterbildung;
+SR 412.101
+SR 412.101.61
+
+EHB-Studienreglement
 
 b.
 
@@ -309,6 +307,8 @@ durch Verfügung des EHB;
 d.
 
 bei nicht fristgerechter Bezahlung der Studiengebühren.
+
+412.106.12
 
 2 Das EHB verfügt die Exmatrikulation oder die Aufhebung der Einschreibung einer
 
@@ -374,12 +374,7 @@ Inkrafttreten.
 
 2 Der EHB-Rat erlässt die Studienpläne.
 
-5
-
-412.106.12
 Art. 13
-
-Berufsbildung
 
 Module
 
@@ -390,6 +385,12 @@ mehreren Modulen. Ein Modul entspricht mindestens 3 und höchstens 10 ECTSKredit
 von 30 Lernstunden.
 
 2 Die Module werden anhand folgender Punkte beschrieben:
+
+5
+
+412.106.12
+
+Berufsbildung
 
 a.
 
@@ -462,17 +463,17 @@ Anrechnung geregelter Studienleistungen
 dienleistungen, die am EHB oder an vergleichbaren Institutionen erbracht wurden,
 an die Ausbildungsstudiengänge und Weiterbildungslehrgänge anrechnen, sofern ein
 äquivalenter Umfang von Lernstunden sowie ein Nachweis der verlangten Kompetenzen vorliegen.
+2 Die Direktorin oder der Direktor des EHB erlässt Weisungen über die Anrechnung
+
+geregelter Studienleistungen an die Ausbildungsstudiengänge und Weiterbildungslehrgänge.
 
 6
 
 EHB-Studienreglement
 
-412.106.12
-
-2 Die Direktorin oder der Direktor des EHB erlässt Weisungen über die Anrechnung
-
-geregelter Studienleistungen an die Ausbildungsstudiengänge und Weiterbildungslehrgänge.
 Art. 17
+
+412.106.12
 
 Anrechnung von ausserhalb geregelter
 Bildungsgänge erworbenen Kompetenzen
@@ -526,13 +527,6 @@ Modulprüfungen
 1 Modulprüfungen können schriftliche Arbeiten, schriftliche oder mündliche Prü-
 
 fungen sowie Probelektionen beinhalten.
-
-7
-
-412.106.12
-
-Berufsbildung
-
 2 Die Leistungsbewertung richtet sich nach Kriterien und Indikatoren, welche den
 
 Studierenden vor der Prüfung bekannt gegeben werden.
@@ -540,6 +534,12 @@ Studierenden vor der Prüfung bekannt gegeben werden.
 
 Modulprüfung muss binnen eines Semesters nach Abschluss des Moduls
 abgelegt werden.
+
+7
+
+412.106.12
+
+Berufsbildung
 
 4 Schriftliche
 
@@ -598,18 +598,18 @@ nicht bestanden – es sind erhebliche Verbesserungen erforderlich
 2 Das Qualifikationsverfahren ist bestanden, wenn alle Modulprüfungen sowie die
 
 allfällige Abschlussarbeit mindestens mit der Note E bewertet sind.
+3 Die Resultate werden den Studierenden spätestens einen Monat nach der Prüfung
+
+schriftlich mitgeteilt. Die schriftliche Mitteilung enthält insbesondere bei einer
+Bewertung mit der Note FX oder F Vorschläge zur Verbesserung oder Neukonzeption.
 
 8
 
 EHB-Studienreglement
 
-412.106.12
-
-3 Die Resultate werden den Studierenden spätestens einen Monat nach der Prüfung
-
-schriftlich mitgeteilt. Die schriftliche Mitteilung enthält insbesondere bei einer
-Bewertung mit der Note FX oder F Vorschläge zur Verbesserung oder Neukonzeption.
 Art. 22
+
+412.106.12
 
 Abmeldung, Nichterscheinen und Nichteinhaltung von Terminen im
 Rahmen des Qualifikationsverfahrens
@@ -663,12 +663,6 @@ EHB kann Abschlussarbeiten veröffentlichen oder anderswie zugänglich
 machen. Es kann sie auf unbestimmte Zeit archivieren. Vorbehalten bleiben die
 Bestimmungen über das Urheberrecht und den Datenschutz.
 
-9
-
-412.106.12
-
-Berufsbildung
-
 6. Abschnitt: Einsprache und Beschwerde
 Art. 25
 
@@ -677,6 +671,13 @@ Einsprachemöglichkeit
 1 Gegen Entscheide der nationalen Spartenleiterinnen und nationalen Spartenleiter
 
 des EHB kann Einsprache erhoben werden.
+
+9
+
+412.106.12
+
+Berufsbildung
+
 2 Gegen die Benotung bestandener Prüfungsverfahren kann nicht Einsprache erho-
 
 ben werden.
@@ -710,19 +711,8 @@ Art. 29
 
 Aufhebung bisherigen Rechts
 
-Das EHB-Studienreglement vom 22. September 200610 wird aufgehoben.
-
-10
-
-10
-
-[AS 2006 4261]
-
-EHB-Studienreglement
-
+Das EHB-Studienreglement vom 22. September 200611 wird aufgehoben.
 Art. 30
-
-412.106.12
 
 Übergangsbestimmungen
 
@@ -736,7 +726,18 @@ Berufsbildungsverantwortliche berechtigt.
 hauptberufliche Berufsfachschullehrerinnen und Berufsfachschullehrer für
 berufskundlichen Unterricht sowie für hauptberufliche Lehrerinnen und Lehrer der
 höheren Fachschulen ist bis und mit Beginn des Studienjahres 2011/2012 der Zugang zu den entsprechenden Ausbildungsstudiengängen auch ohne Maturitätsabschluss oder den Nachweis einer gleichwertigen Kompetenz möglich.
+
+11
+
+10
+
+[AS 2006 4261]
+
+EHB-Studienreglement
+
 Art. 31
+
+412.106.12
 
 Inkrafttreten
 
