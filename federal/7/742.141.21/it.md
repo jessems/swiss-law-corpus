@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/800"
 title: "Ordinanza del DATEC del 27 novembre 2009 concernente l'abilitazione alla guida di veicoli motore delle ferrovie (OVF)"
 short: "OVF"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/800/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-800-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/800/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-800-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DATEC
 concernente l’abilitazione alla guida di veicoli motore
 delle ferrovie
 (OVF)
-del 27 novembre 2009 (Stato 1° gennaio 2010)
+del 27 novembre 2009 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni (DATEC),
@@ -312,8 +312,8 @@ categorie A40, A, B60, B80, Ai40, Ai o Bi; oppure
 
 d.
 
-svolge un tirocinio professionale riconosciuto dall’Ufficio federale della
-formazione professionale e della tecnologia.
+svolge un tirocinio professionale riconosciuto dalla Segreteria di Stato per la
+formazione, la ricerca e l’innovazione (SEFRI)4;
 
 3 Può seguire una formazione di macchinista della categoria B chi:
 
@@ -333,8 +333,7 @@ categorie A40, A, B60, B80, B100 o Bi; oppure
 
 d.
 
-svolge un tirocinio professionale riconosciuto dall’Ufficio federale della
-formazione professionale e della tecnologia.
+svolge un tirocinio professionale riconosciuto dalla SEFRI.
 
 Art. 13
 
@@ -344,9 +343,12 @@ Requisiti medici
 
 motore nell’ambito della circolazione ai sensi degli articoli 4, 5 o 10 deve sottoporsi
 a un esame medico.
-2 Nell’ambito dell’esame, un medico di fiducia valuta se la persona esaminata può
-essere dichiarata idonea dal punto di vista medico a guidare o accompagnare veicoli
-motore.
+
+4
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 5
 
@@ -354,6 +356,9 @@ motore.
 
 Ferrovie
 
+2 Nell’ambito dell’esame, un medico di fiducia valuta se la persona esaminata può
+essere dichiarata idonea dal punto di vista medico a guidare o accompagnare veicoli
+motore.
 3 È sottoposta a esame medico l’idoneità:
 
 a.
@@ -406,16 +411,16 @@ valutazione dell’idoneità psicologica e in particolare eventuali limitazioni.
 suo stato psicologico. Dà inoltre il suo consenso scritto alla raccolta di informazioni
 di tipo medico o psicologico sulla sua persona da parte dello psicologo di fiducia o
 degli specialisti incaricati degli esami specifici.
-7 Un esame psicologico non superato può essere ripetuto al più presto dopo un anno
-
-e al massimo due volte; può essere ripetuto una sola volta in caso di formazione per
-una categoria superiore.
 6
 
 Abilitazione alla guida di veicoli motore
 
 742.141.21
 
+7 Un esame psicologico non superato può essere ripetuto al più presto dopo un anno
+
+e al massimo due volte; può essere ripetuto una sola volta in caso di formazione per
+una categoria superiore.
 8 Per le persone di età fino a 49 anni l’ultimo esame psicologico di esito positivo non
 
 deve risalire a più di cinque anni prima; a partire dal cinquantesimo anno d’età esso
@@ -698,7 +703,7 @@ Art. 30
 Contenuti dell’esame teorico
 
 Le domande dell’esame teorico riguardano gli ambiti parziali delle prescrizioni
-relative al servizio ferroviario emanate dall’UFT in virtù dell’articolo 17 capoverso 3 Lferr4 (Prescrizioni svizzere sulla circolazione dei treni), delle prescrizioni
+relative al servizio ferroviario emanate dall’UFT in virtù dell’articolo 17 capoverso 3 Lferr5 (Prescrizioni svizzere sulla circolazione dei treni), delle prescrizioni
 d’esercizio per le reti ferroviarie delle imprese menzionate nell’allegato 1 e delle
 prescrizioni d’esercizio delle imprese ferroviarie. Il grado di difficoltà varia a
 seconda della categoria.
@@ -763,7 +768,7 @@ siano adempiuti gli altri requisiti per il rilascio di una licenza e di un certi
 2 Il permesso di guida è iscritto nella licenza di aspirante conducente. Esso è valido
 
 fino al rilascio della licenza e del certificato, ma al massimo per 60 giorni.
-4
+5
 
 RS 742.101
 
@@ -789,7 +794,7 @@ certificato in virtù dell’articolo 10.
 
 2 L’età minima è di 19 anni per i macchinisti della categoria B.
 3 Per i macchinisti della categoria B che operano in ambito transfrontaliero al di
-fuori delle tratte e delle stazioni menzionate nell’allegato 6 l’età minima è disciplinata dall’articolo 10 della Direttiva 2007/59/CE5.
+fuori delle tratte e delle stazioni menzionate nell’allegato 6 l’età minima è disciplinata dall’articolo 10 della Direttiva 2007/59/CE6.
 
 Capitolo 4: Pratica di guida
 Art. 34
@@ -832,7 +837,7 @@ successivi al superamento dell’esame di capacità.
 3 In singoli casi motivati, l’UFT può autorizzare una pratica di guida minima ridotta
 
 se non vi è pericolo per la sicurezza.
-5
+6
 
 12
 
@@ -923,7 +928,7 @@ b.
 per i macchinisti ai sensi dell’articolo 4 che operano in ambito transfrontaliero al di fuori delle tratte e delle stazioni menzionate nell’allegato 6, ogni
 tre anni fino al cinquantacinquesimo anno d’età e successivamente ogni
 anno, secondo le indicazioni dell’allegato II numero 3 della Direttiva
-2007/59/CE6;
+2007/59/CE7;
 
 c.
 
@@ -957,7 +962,7 @@ Le imprese ferroviarie rinnovano i certificati, previo superamento dell’esame
 periodico, su richiesta dei periti e sulla base della valutazione finale dei medici e, se
 del caso, psicologi, a condizione che sia fornita la prova della pratica di guida.
 
-6
+7
 
 14
 
@@ -982,7 +987,7 @@ Art. 44
 
 Licenze straniere
 
-I conducenti di veicoli motore che sono in possesso di una licenza straniera riconosciuta dall’UFT e di un certificato possono guidare veicoli sulle tratte di cui all’articolo 11a capoverso 2 dell’ordinanza del 23 novembre 19837 sulle ferrovie (Oferr).
+I conducenti di veicoli motore che sono in possesso di una licenza straniera riconosciuta dall’UFT e di un certificato possono guidare veicoli sulle tratte di cui all’articolo 11a capoverso 2 dell’ordinanza del 23 novembre 19838 sulle ferrovie (Oferr).
 Art. 45
 
 Esame
@@ -1009,7 +1014,7 @@ Pratica di guida minima
 Sono applicabili le disposizioni dell’articolo 35 sulla pratica di guida minima. Le ore
 di guida all’estero contano come pratica di guida.
 
-7
+8
 
 RS 742.141.1
 
@@ -1028,7 +1033,7 @@ Requisiti professionali
 1 I macchinisti che sono in possesso di una licenza straniera valida e riconosciuta
 
 dall’UFT possono svolgere l’attività soggetta all’obbligo di licenza al di fuori delle
-tratte di cui all’articolo 11a capoverso 2 Oferr8 se hanno seguito una formazione di
+tratte di cui all’articolo 11a capoverso 2 Oferr9 se hanno seguito una formazione di
 conducenti di veicoli motore sul veicolo che devono guidare. Devono essere pilotati.
 2 Per effettuare corse non pilotate, previo superamento di un esame di capacità:
 
@@ -1075,7 +1080,7 @@ Requisiti
 
 a.
 
-8
+9
 
 16
 
@@ -1201,7 +1206,7 @@ Ricusa
 attività, può effettuare l’esame solo se non sussiste legittimo sospetto di prevenzione.
 2 Del rimanente è applicabile l’articolo 10 della legge federale del 20 dicembre
 
-19689 sulla procedura amministrativa.
+196810 sulla procedura amministrativa.
 
 Sezione 2: Medico di fiducia
 Art. 56
@@ -1233,7 +1238,7 @@ Candidatura
 
 prova delle formazioni e delle attività svolte in ambito medico e della presenza di
 locali adeguati e delle apparecchiature mediche necessarie.
-9
+10
 
 18
 
@@ -1287,14 +1292,14 @@ vità, può effettuare l’esame in qualità di medico di fiducia solo se non su
 legittimo sospetto di prevenzione.
 3 Del rimanente è applicabile l’articolo 10 della legge federale del 20 dicembre
 
-196810 sulla procedura amministrativa.
+196811 sulla procedura amministrativa.
 Art. 61
 
 Conclusione dell’attività del medico di fiducia
 
 L’attività del medico di fiducia termina:
 
-10
+11
 
 a.
 
@@ -1406,7 +1411,7 @@ attività, può effettuare l’esame in qualità di psicologo di fiducia solo se
 legittimo sospetto di prevenzione.
 2 Del rimanente, è applicabile l’articolo 10 della legge federale del 20 dicembre
 
-196811 sulla procedura amministrativa.
+196812 sulla procedura amministrativa.
 Art. 68
 
 Conclusione dell’attività dello psicologo di fiducia
@@ -1446,7 +1451,7 @@ Esecuzione
 1 L’UFT è incaricato dell’esecuzione della presente ordinanza.
 2 L’UFT può definire più precisamente in direttive i requisiti e singoli dettagli concernenti l’esecuzione.
 
-11
+12
 
 RS 172.021
 
@@ -1459,7 +1464,7 @@ Ferrovie
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DATEC del 30 ottobre 200312 concernente l’abilitazione alla guida
+L’ordinanza del DATEC del 30 ottobre 200313 concernente l’abilitazione alla guida
 di veicoli motore delle ferrovie è abrogata.
 Art. 72
 
@@ -1486,7 +1491,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-12
+13
 
 22
 
