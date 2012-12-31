@@ -4,23 +4,23 @@ sr: "822.111.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/127"
 title: "Ordonnance du DEFR du 20 mars 2001 sur les activités dangereuses ou pénibles en cas de grossesse et de maternité (Ordonnance sur la protection de la maternité)"
 lang: "fr"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/127/20081001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-127-20081001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/127/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-127-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
+Ordonnance du DEFR
 sur les activités dangereuses ou pénibles
 en cas de grossesse et de maternité
 
 822.111.52
 
 (Ordonnance sur la protection de la maternité)
-du 20 mars 2001 (Etat le 1er octobre 2008)
+du 20 mars 2001 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie,
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu l’art. 62, al. 4, de l’ordonnance 1 du 10 mai 2000 relative à la loi sur le travail
-(OLT 1)1,
+(OLT 1)2,
 arrête:
 
 Chapitre 1
@@ -52,20 +52,22 @@ Section 2
 
 Contrôle des mesures de protection
 
-Art. 22
+Art. 23
 
 Principe
 
 1 Lors du contrôle de l’efficacité des mesures de protection prises conformément à
 
 l’art. 62, al. 2, OLT 1, l’évaluation de l’état de santé de la femme enceinte ou de la
-mère qui allaite incombe au médecin traitant qui suit la travailleuse pendant sa
-grossesse et sa maternité.
 RO 2001 935
 1
-RS 822.111
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 2
-Nouvelle teneur selon le ch. I de l'O du DFE du 17 sept. 2008, en vigueur depuis le
+RS 822.111
+3
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 sept. 2008, en vigueur depuis le
 1er oct. 2008 (RO 2008 4487).
 
 1
@@ -74,6 +76,8 @@ Nouvelle teneur selon le ch. I de l'O du DFE du 17 sept. 2008, en vigueur depuis
 
 Protection des travailleurs
 
+mère qui allaite incombe au médecin traitant qui suit la travailleuse pendant sa
+grossesse et sa maternité.
 2 Le médecin établit l’aptitude à travailler de la femme enceinte ou de la mère qui
 
 allaite. Il tient compte des éléments suivants:
@@ -140,9 +144,9 @@ Chapitre 2
 Section 1
 
 Analyse de risques et motifs d’interdiction
-Critères d’évaluation du danger3
+Critères d’évaluation du danger4
 
-Art. 54
+Art. 55
 
 Présomption de danger
 
@@ -150,7 +154,7 @@ Présomption de danger
 
 Lorsque les critères énoncés aux art. 7 à 13 sont remplis, il y a présomption de
 danger pour la mère et l’enfant.
-Art. 65
+Art. 66
 
 Pondération des critères
 
@@ -167,7 +171,7 @@ Déplacement de charge lourdes
 miers mois de grossesse, le déplacement régulier de charges de plus de 5 kg ou le
 déplacement occasionnel de charges de plus de 10 kg; est également réputé dangereux ou pénible l’exercice de la force nécessaire pour actionner, dans toute direction,
 des objets mécaniques comme des leviers ou des manivelles lorsqu’il correspond à
-l’élévation ou au port d’une charge supérieure à respectivement 5 ou 10 kg. 6
+l’élévation ou au port d’une charge supérieure à respectivement 5 ou 10 kg. 7
 2 A partir du 7e mois de grossesse, les femmes enceintes ne doivent plus déplacer les
 charges lourdes visées à l’al. 1.
 
@@ -184,18 +188,18 @@ situation thermique et à l’activité pratiquée. L’évaluation de la tempé
 doit également tenir compte de facteurs tels que l’humidité de l’air, la vitesse de l’air
 et la durée d’exposition.
 
-3
 4
 5
 6
+7
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 17 sept. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 sept. 2008, en vigueur depuis le
 1er oct. 2008 (RO 2008 4487).
-Nouvelle teneur selon le ch. I de l'O du DFE du 17 sept. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 sept. 2008, en vigueur depuis le
 1er oct. 2008 (RO 2008 4487).
-Nouvelle teneur selon le ch. I de l'O du DFE du 17 sept. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 sept. 2008, en vigueur depuis le
 1er oct. 2008 (RO 2008 4487).
-Nouvelle teneur selon le ch. I de l'O du DFE du 17 sept. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 sept. 2008, en vigueur depuis le
 1er oct. 2008 (RO 2008 4487).
 
 3
@@ -214,7 +218,7 @@ postures inconfortables de manière répétée comme le fait de s’étirer ou s
 manière importante, de rester accroupi ou penché en avant, ainsi que les activités
 imposant une position statique sans possibilité de mouvement ou impliquant
 l’impact de chocs, de secousses ou de vibrations.
-Art. 107
+Art. 108
 
 Micro-organismes
 
@@ -222,7 +226,7 @@ Micro-organismes
 
 En cas d’exposition aux micro-organismes des groupes 2 à 4 au sens de
 l’annexe 2.1 de l’ordonnance du 25 août 1999 sur la protection des travailleurs
-contre les risques liés aux micro-organismes (OPTM)8, il faut évaluer, dans le cadre
+contre les risques liés aux micro-organismes (OPTM)9, il faut évaluer, dans le cadre
 d’une analyse de risques, les dangers pour la santé de la mère et de l’enfant que
 présentent les activités que la mère est appelée à effectuer, compte tenu de son statut
 immunitaire et des mesures de protection prises. Il faut s’assurer qu’une exposition
@@ -240,8 +244,6 @@ danger pour la santé de la mère et de l’enfant.
 Il est interdit d’affecter une femme enceinte ou une mère qui allaite à des travaux
 avec des microorganismes des groupes 3 et 4; sont exceptés les cas dans lesquels il
 est prouvé que la travailleuse est suffisamment immunisée.
-
-... 9
 Art. 1110
 
 Activités exposant au bruit
@@ -249,27 +251,7 @@ Activités exposant au bruit
 Les femmes enceintes ne doivent pas être affectées à des postes de travail où le
 niveau de pression acoustique est supérieur ou égal à 85 dB(A) (LEX 8 h). Les
 expositions aux infrasons et aux ultrasons doivent être appréciées séparément.
-
-7
-8
-9
-10
-
-4
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 17 sept. 2008, en vigueur depuis le
-1er oct. 2008 (RO 2008 4487).
-RS 832.321
-Abrogé par le ch. I de l'O du DFE du 17 sept. 2008, avec effet au 1er oct. 2008
-(RO 2008 4487).
-Nouvelle teneur selon le ch. I de l'O du DFE du 17 sept. 2008, en vigueur depuis le
-1er oct. 2008 (RO 2008 4487).
-
-Protection de la maternité
-
 Art. 12
-
-822.111.52
 
 Activités exposant aux effets de radiations ionisantes
 
@@ -277,6 +259,23 @@ Activités exposant aux effets de radiations ionisantes
 
 leur profession, la dose équivalente à la surface de l’abdomen ne doit pas dépasser
 2 mSv et la dose effective résultant d’une incorporation 1 mSv, depuis le moment où
+
+8
+9
+10
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 sept. 2008, en vigueur depuis le
+1er oct. 2008 (RO 2008 4487).
+RS 832.321
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 sept. 2008, en vigueur depuis le
+1er oct. 2008 (RO 2008 4487).
+
+Protection de la maternité
+
+822.111.52
+
 la grossesse est connue jusqu’à son terme (art. 36, al. 2, de l’O du 22 juin 1994 sur la
 radioprotection11).
 2 Les femmes qui allaitent ne doivent pas accomplir de travaux avec des substances
@@ -327,7 +326,7 @@ nuits de travail consécutives.
 14
 
 RS 814.501
-Nouvelle teneur selon le ch. I de l'O du DFE du 17 sept. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 sept. 2008, en vigueur depuis le
 1er oct. 2008 (RO 2008 4487).
 RS 813.11
 Anciennement Section 3.
@@ -402,7 +401,7 @@ les informations qui lui sont nécessaires pour procéder à l’appréciation d
 6
 
 Anciennement Section 4.
-Nouvelle teneur selon le ch. I de l'O du DFE du 17 sept. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 17 sept. 2008, en vigueur depuis le
 1er oct. 2008 (RO 2008 4487).
 RS 822.116
 
