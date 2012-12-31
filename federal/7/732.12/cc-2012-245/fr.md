@@ -4,8 +4,8 @@ sr: "732.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/245"
 title: "Ordonnance du 21 mars 2012 sur l'application de garanties"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/245/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-245-20120501-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/245/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-245-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’application de garanties
 
 732.12
 
-du 21 mars 2012 (Etat le 1er mai 2012)
+du 21 mars 2012 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 101, al. 1, de la loi du 21 mars 2003 sur l’énergie nucléaire (LENu)1,
@@ -57,6 +57,11 @@ aux installations suivantes abritant des matières nucléaires:
 3. entrepôts pour matières nucléaires,
 4. autres installations dans lesquelles des matières nucléaires sont manipulées;
 
+d.
+
+aux installations suivantes n’abritant pas de matières nucléaires:
+1. installations en construction visées à la let. c,
+
 RO 2012 1703
 1
 RS 732.1
@@ -77,12 +82,11 @@ RS 732.11
 
 Energie nucléaire
 
-d.
+2.
+3.
 
-aux installations suivantes n’abritant pas de matières nucléaires:
-1. installations en construction visées à la let. c,
-2. installations visées à la let. c, mises à l’arrêt et déclassées,
-3. installations dans lesquelles des activités de recherche-développement
+installations visées à la let. c, mises à l’arrêt et déclassées,
+installations dans lesquelles des activités de recherche-développement
 liées au cycle des combustibles sont menées;
 
 e.
@@ -159,6 +163,10 @@ Application, exemption et levée des mesures de garanties
 
 et leur pureté à la production ou à l’importation les rendent propres à la fabrication
 de combustible ou à l’enrichissement en isotopes.
+2 L’OFEN
+
+est chargé de régler dans des directives les exigences qui régissent
+l’exemption des mesures de garanties conformément aux art. 36 et 37 de l’Accord de
 
 2
 
@@ -166,10 +174,6 @@ Application de garanties
 
 732.12
 
-2 L’OFEN
-
-est chargé de régler dans des directives les exigences qui régissent
-l’exemption des mesures de garanties conformément aux art. 36 et 37 de l’Accord de
 garanties7, la levée de ces mesures conformément aux art. 11 et 35 de cet Accord et
 la réapplication de mesures de garanties conformément à l’art. 38 de cet Accord.
 
@@ -224,6 +228,8 @@ Obligation de tenir une comptabilité
 
 zone de bilan matières, une comptabilité à jour sur le stock des matières nucléaires
 visées à l’annexe 4.
+2 La comptabilité englobe:
+
 7
 
 RS 0.515.031
@@ -233,8 +239,6 @@ RS 0.515.031
 732.12
 
 Energie nucléaire
-
-2 La comptabilité englobe:
 
 a.
 
@@ -300,23 +304,24 @@ Définition de zones
 
 L’ayant droit d’une installation n’abritant pas de matières nucléaires est tenu de
 définir, pour les installations au sens de l’art. 2, al. 1, let. d, les zones dans lesquelles:
-a.
 
 4
+
+a.
 
 des matières nucléaires ont été manipulées ou peuvent l’être (art. 2, al. 1,
 let. d, ch. 1 et 2);
 
-Application de garanties
-
 b.
-
-732.12
 
 des activités de recherche-développement liées au cycle des combustibles
 sont menées (art. 2, al.1, let. d, ch. 3).
 
+Application de garanties
+
 Art. 13
+
+732.12
 
 Rapports
 
@@ -357,12 +362,6 @@ la fin de l’année civile.
 l’ampleur des activités.
 3 Ces déclarations peuvent être vérifiées au moyen d’inspections.
 
-5
-
-732.12
-
-Energie nucléaire
-
 Section 5
 Mesures de garanties concernant l’importation, l’exportation,
 les transports et la comptabilité des matières nucléaires
@@ -376,6 +375,12 @@ et du transport de matières nucléaires
 
 importe, exporte ou transporte à l’intérieur du pays des matières
 nucléaires est tenu d’en communiquer à l’OFEN la quantité, la composition chimique et l’utilisation au plus tard 30 jours avant le transport. Sont réservées les obligations relatives à l’autorisation au sens de l’art. 6, al. 1, LENu.
+
+5
+
+732.12
+
+Energie nucléaire
 
 2 Quiconque importe, exporte ou transporte à l’intérieur du pays les matières visées à
 
@@ -418,20 +423,7 @@ tard le 31 mars de l’année suivante.
 3 L’OFEN est chargé de régler dans des directives le détail des exigences relatives à
 
 la comptabilité.
-
-8
-9
-
-6
-
-RS 732.11
-RS 946.202.1
-
-Application de garanties
-
 Art. 19
-
-732.12
 
 Contrôle de l’importation de biens
 
@@ -450,8 +442,18 @@ internationales, entrepôts douaniers et enclaves douanières
 Sont assimilées aux importations ou aux exportations les livraisons en provenance
 ou à destination:
 a.
+8
+9
+
+6
 
 de représentations diplomatiques ou consulaires;
+RS 732.11
+RS 946.202.1
+
+Application de garanties
+
+732.12
 
 b.
 
@@ -503,14 +505,9 @@ l’uranium fortement enrichi ou de l’uranium 233.
 2 Quiconque importe ou exporte les matières visées à l’al. 1 est tenu d’en communi-
 
 quer à l’OFEN la quantité, la composition chimique et l’utilisation.
+3 Les
 
-7
-
-732.12
-
-Energie nucléaire
-
-3 Les informations sur la quantité, la composition chimique, l’emplacement et
+informations sur la quantité, la composition chimique, l’emplacement et
 l’utilisation de matières visées à l’art. 1, al. 2, let. b et c, OENu10 doivent être
 communiquées à l’Office fédéral de la santé publique (OFSP). L’OFSP transmet
 chaque année à l’OFEN ces informations, contenues dans les autorisations fondées
@@ -519,6 +516,17 @@ sur la législation en matière de radioprotection.
 5 L’OFEN est chargé de régler dans des directives le détail des exigences relatives
 
 au contenu, à la forme et à la fréquence des rapports.
+
+10
+
+RS 732.11
+
+7
+
+732.12
+
+Energie nucléaire
+
 Art. 23
 
 Contrôle des activités liées au cycle des combustibles
@@ -562,12 +570,6 @@ Coopération
 
 Les ayants droit de biens-fonds ou de locaux soumis à inspection doivent tolérer ces
 inspections et y prêter leur concours. Ils sont notamment tenus:
-
-10
-11
-
-8
-
 a.
 
 de donner accès à l’OFEN, même sans préavis, aux installations visées à
@@ -579,27 +581,31 @@ de fournir des informations sur le site inspecté, les activités qui y sont
 menées, les mesures de sécurité requises pour l’inspection, l’administration
 et la logistique correspondantes;
 
-RS 732.11
-RS 311.0
-
-Application de garanties
-
 c.
-
-Art. 26
-
-732.12
 
 de mettre à disposition des installations de télécommunication, des locaux de
 travail équipés de raccordements électriques et des moyens de transport sur
 le site inspecté, dans la mesure où ces dispositions sont nécessaires au bon
 déroulement de l’inspection.
+
+Art. 26
+
 Compétences lors des inspections
 
 Lors des inspections, il doit notamment être possible:
 a.
 
+11
+
+8
+
 de visiter les biens-fonds et les locaux pendant les heures usuelles d’exploitation et de bureau;
+
+RS 311.0
+
+Application de garanties
+
+732.12
 
 b.
 
@@ -665,12 +671,6 @@ de veiller, sur demande du responsable des mesures de garanties ou du
 responsable au sens de l’art. 14, al. 1, à ce que les informations dignes de
 protection ne quittent pas le secteur inspecté.
 
-9
-
-732.12
-
-Energie nucléaire
-
 Art. 28
 
 Restrictions du droit d’accès
@@ -698,6 +698,12 @@ b.
 
 si les prescriptions de la sécurité au travail ou de la radioprotection ne sont
 pas respectées.
+
+9
+
+732.12
+
+Energie nucléaire
 
 Art. 29
 
@@ -731,9 +737,6 @@ Art. 31
 Punissabilité au sens de la loi sur l’énergie nucléaire
 
 Est puni en vertu de l’art. 93 LENu:
-
-10
-
 a.
 
 quiconque contrevient à l’obligation de déterminer une zone conformément
@@ -745,10 +748,6 @@ quiconque contrevient à l’obligation de tenir une comptabilité, d’établir
 rapports ou de faire des déclarations conformément aux art. 9, 10, 13, 16, 18
 et 22;
 
-732.12
-
-Application de garanties
-
 c.
 
 quiconque entrave les inspections au sens des art. 11, 14, 21, al. 1, et art. 22,
@@ -759,6 +758,9 @@ Art. 32
 Punissabilité au sens de la loi sur le contrôle des biens
 
 Est puni en vertu de l’art. 15 de la loi du 13 décembre 1996 sur le contrôle des biens:
+
+10
+
 a.
 
 quiconque contrevient à la déclaration obligatoire selon les art. 15 et 19,
@@ -769,7 +771,11 @@ b.
 quiconque entrave les inspections au sens de l’art. 21 ou refuse de tolérer les
 inspections et de prêter son concours conformément à l’art. 25.
 
+Application de garanties
+
 Art. 33
+
+732.12
 
 Punissabilité au sens de la loi sur la radioprotection
 
@@ -796,11 +802,14 @@ Si les engagements internationaux de la Suisse dans le domaine de l’applicatio
 garanties l’exigent, seront adaptées:
 a.
 
-l’annexe 1, par le Département fédéral de l’économie (DFE) et le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) agissant d’un commun accord;
+l’annexe 1, par le Département fédéral de l’économie, de la formation et de
+la recherche (DEFR)12 et le Département fédéral de l’environnement, des
+transports, de l’énergie et de la communication (DETEC) agissant d’un
+commun accord;
 
 b.
 
-les annexes 2 et 3, par le DFE;
+les annexes 2 et 3, par le DEFR;
 
 c.
 
@@ -817,23 +826,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2012.
 
-21 mars 2012
+12
 
-Au nom du Conseil fédéral suisse:
-La présidente de la Confédération, Eveline Widmer-Schlumpf
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
 11
 
 732.12
 
 Energie nucléaire
 
-La chancelière de la Confédération, Corina Casanova
-
-12
-
-Application de garanties
-
-732.12
 Annexe 1
 (art. 3)
 
@@ -891,11 +895,12 @@ comme:
 1. l’utilisation de radioisotopes, les applications médicales, hydrologiques
 et agricoles,
 2. le réemballage, le conditionnement ou la séparation d’éléments combustibles;
-13
+
+12
 
 732.12
 
-Energie nucléaire
+Application de garanties
 
 g.
 
@@ -941,8 +946,6 @@ Thorium
 a
 b
 
-14
-
 10 000
 20 000
 20 000
@@ -950,9 +953,11 @@ b
 Matière se prêtant sans autre transformation nucléaire ni enrichissement à la fabrication d’un explosif nucléaire.
 Si la concentration de Pu-238 est inférieure à 80 %.
 
+13
+
 732.12
 
-Application de garanties
+Energie nucléaire
 
 Annexe 2
 (art. 2, al. 1, let. e et f)
@@ -1015,13 +1020,14 @@ Fabrication d’eau lourde ou de deutérium ou amélioration de leur qualité
 Par eau lourde ou deutérium, on entend le deutérium, l’eau lourde (oxyde de
 deutérium) et tout composé de deutérium dans lequel le rapport atomique
 deutérium/hydrogène dépasse 1/5000.
-15
 
-732.12
+14
+
+Application de garanties
 
 10.
 
-Energie nucléaire
+732.12
 
 Fabrication de graphite de pureté nucléaire
 Par graphite de pureté nucléaire, on entend du graphite d’une pureté supérieure à cinq parties par million d’équivalent en bore et d’une densité de plus
@@ -1061,11 +1067,12 @@ ayant un volume total d’au moins 6 m3 et une protection égale ou supérieure
 à l’équivalent de 0,5 m de béton d’une densité égale ou supérieure à
 3,2 g/cm3, et disposant de matériel de télémanipulation.
 
-16
-
-Application de garanties
+15
 
 732.12
+
+Energie nucléaire
+
 Annexe 3
 (art. 2, al. 1, let. g)
 
@@ -1106,11 +1113,11 @@ sont inclus dans la fabrication de la cuve de pression. Ces articles sont d’un
 réacteur (et, partant, du point de vue des garanties données et de la responsabilité
 assumée par le fournisseur du réacteur) pour que leur fourniture en marge de
 l’accord fondamental de fourniture du réacteur lui-même ne soit pas de pratique
-17
+16
+
+Application de garanties
 
 732.12
-
-Energie nucléaire
 
 courante. C’est pourquoi ce mode de fourniture est jugé peu probable, bien que la
 fourniture séparée de ces articles uniques, spécialement conçus et préparés, d’une
@@ -1155,13 +1162,13 @@ d’assemblages de tubes, fournis en quantités supérieures à 500 kg pendant u
 période de 12 mois, spécialement conçus ou préparés pour être utilisés dans un
 réacteur nucléaire au sens donné à cette expression sous 1.1 ci-dessus, et dans lesquels le rapport hafnium/zirconium est inférieur à 1/500 parties en poids.
 
-18
+17
 
-Application de garanties
+732.12
 
 1.7
 
-732.12
+Energie nucléaire
 
 Pompes du circuit primaire
 
@@ -1209,11 +1216,11 @@ Le retraitement du combustible nucléaire irradié sépare le plutonium et l’u
 des produits de fission et d’autres éléments transuraniens de haute activité. Différents procédés techniques peuvent réaliser cette séparation. Mais, avec les années, le
 procédé Purex est devenu le plus couramment utilisé et accepté. Il comporte la
 dissolution du combustible nucléaire irradié dans l’acide nitrique, suivie d’une
-19
+18
+
+Application de garanties
 
 732.12
-
-Energie nucléaire
 
 séparation de l’uranium, du plutonium et des produits de fission, que l’on extrait par
 solvant en utilisant le phosphate tributylique mélangé à un diluant organique.
@@ -1256,11 +1263,11 @@ Note d’introduction
 Les dissolveurs reçoivent normalement les tronçons de combustible irradié. Dans ces
 récipients dont la sûreté-criticité est assurée, la matière nucléaire irradiée est dissoute dans l’acide nitrique; restent les coques, qui sont retirées du flux de traitement.
 
-20
-
-Application de garanties
+19
 
 732.12
+
+Energie nucléaire
 
 Récipients «géométriquement sûrs» (de petit diamètre, annulaires ou plats) spécialement conçus ou préparés en vue d’être utilisés dans une usine de retraitement, au
 sens donné à ce terme ci-dessus, pour dissoudre du combustible nucléaire irradié,
@@ -1292,6 +1299,9 @@ Note d’introduction
 Une fois franchie l’étape de l’extraction par solvant, on obtient trois flux principaux.
 Dans la suite du traitement, des récipients de collecte ou de stockage sont utilisés
 comme suit:
+
+20
+
 a.
 
 la solution de nitrate d’uranium est concentrée par évaporation et le nitrate
@@ -1312,11 +1322,9 @@ aux stades ultérieurs du traitement. En particulier, les récipients de collect
 ou de stockage des solutions de plutonium sont conçus pour éviter tout risque de criticité résultant des variations de concentration et de forme du flux
 en question.
 
-21
+Application de garanties
 
 732.12
-
-Energie nucléaire
 
 Récipients de collecte ou de stockage spécialement conçus ou préparés pour être
 utilisés dans une usine de retraitement de combustible irradié. Les récipients de
@@ -1367,13 +1375,13 @@ du produit, ventilation, gestion des déchets et contrôle du procédé.
 Systèmes complets spécialement conçus ou préparés pour la production de plutonium métal, qui sont en particulier adaptés de manière à éviter tout risque de criticité
 et d’irradiation et à réduire le plus possible les risques de toxicité.
 
-22
+21
 
-Application de garanties
+732.12
 
 4
 
-732.12
+Energie nucléaire
 
 Usines de fabrication d’éléments combustibles
 
@@ -1428,11 +1436,12 @@ Assemblages rotors complets:
 cylindres à paroi mince, ou ensembles de cylindres à paroi mince réunis,
 fabriqués dans un ou plusieurs des matériaux à rapport résistance-densité
 élevé décrits dans la note explicative; lorsqu’ils sont réunis, les cylindres
-23
+
+22
+
+Application de garanties
 
 732.12
-
-Energie nucléaire
 
 sont joints les uns aux autres par les soufflets ou anneaux flexibles décrits
 sous let. c ci-après. Le bol est équipé d’une ou de plusieurs chicanes internes
@@ -1476,9 +1485,6 @@ décrit dans la note explicative.
 
 Note explicative
 Les matériaux utilisés pour les composants tournants des centrifugeuses sont:
-
-24
-
 a.
 
 les aciers martensitiques vieillissables ayant une charge limite de rupture
@@ -1488,11 +1494,12 @@ b.
 
 les alliages d’aluminium ayant une charge limite de rupture égale ou supérieure à 0,46×109 N/m2 (67 000 psi) ou plus;
 
-Application de garanties
-
-c.
+23
 
 732.12
+c.
+
+Energie nucléaire
 
 des matériaux filamenteux pouvant être utilisés dans des structures composites et ayant un module spécifique égal ou supérieur à 12,3×106 m, et une
 charge limite de rupture spécifique égale ou supérieure à 0,3×106 m (le
@@ -1537,12 +1544,13 @@ orifices sont alésés. Leurs dimensions habituelles sont les suivantes: diamèt
 au diamètre. Habituellement, les rayures ont une section rectangulaire et une
 profondeur égale ou supérieure à 2 mm (0,08 pouce);
 
-25
+24
 
-732.12
+Application de garanties
+
 d.
 
-Energie nucléaire
+732.12
 
 Stators de moteur:
 stators annulaires spécialement conçus ou préparés pour des moteurs grande
@@ -1588,11 +1596,11 @@ les centrifugeuses en tant que «produit» et «résidus», ainsi que le matéri
 Habituellement, l’UF6 est sublimé au moyen d’autoclaves chauffés et réparti à l’état
 gazeux dans les diverses centrifugeuses grâce à un collecteur tubulaire de cascade.
 Les flux de «produit» et de «résidus» sortant des centrifugeuses sont aussi acheminés par un collecteur tubulaire de cascade vers des pièges à froid (fonctionnant à
-26
-
-Application de garanties
+25
 
 732.12
+
+Energie nucléaire
 
 environ 203 K (–70 °C) où l’UF6 est condensé avant d’être transféré dans des conteneurs de transport ou de stockage. Etant donné qu’une usine d’enrichissement
 contient plusieurs milliers de centrifugeuses montées en cascade, il y a plusieurs
@@ -1645,14 +1653,14 @@ préparés, capables de prélever en direct sur les flux d’UF6 gazeux des éch
 du gaz d’entrée, du produit ou des résidus, et ayant toutes les caractéristiques suivantes:
 1.
 
+26
+
 pouvoir de résolution d’une unité de masse atomique (uma) pour des masses
 supérieures à 320 uma,
 
-27
+Application de garanties
 
 732.12
-
-Energie nucléaire
 
 2.
 
@@ -1712,13 +1720,13 @@ d’uranium (UF6), toutes les surfaces des équipements, des tuyauteries et des 
 restent stables en présence d’UF6. Une installation de diffusion gazeuse nécessite un
 grand nombre d’assemblages de ce type, de sorte que la quantité peut être une indication importante de l’utilisation finale.
 
-28
+27
 
-Application de garanties
+732.12
 
 5.3.1
 
-732.12
+Energie nucléaire
 
 Barrières de diffusion gazeuse
 
@@ -1766,11 +1774,11 @@ le rotor du compresseur ou de la soufflante à gaz au moteur d’entraînement e
 empêchant l’air de pénétrer dans la chambre intérieure du compresseur ou de la
 soufflante à gaz qui est remplie d’UF6. Ces garnitures sont normalement conçues
 
-29
+28
+
+Application de garanties
 
 732.12
-
-Energie nucléaire
 
 pour un taux de pénétration de gaz tampon inférieur à 1000 cm3/min (60 pouces
 cubes/min)
@@ -1810,13 +1818,13 @@ milliers de soudures, ce qui suppose une répétitivité considérable du montag
 matériel, les composants et les tuyauteries sont fabriqués suivant des normes très
 rigoureuses de vide et de propreté.
 
-30
+29
 
-Application de garanties
+732.12
 
 5.4.1
 
-732.12
+Energie nucléaire
 
 Systèmes d’alimentation/systèmes de prélèvement
 du produit et des résidus
@@ -1876,13 +1884,13 @@ Soufflets d’arrêt et de réglage, manuels ou automatiques, spécialement con�
 préparés, constitués de matériaux résistant à l’UF6 et ayant un diamètre compris
 entre 40 et 1500 mm (1,5 à 59 pouces) pour installation dans des systèmes principaux et auxiliaires des usines d’enrichissement par diffusion gazeuse.
 
-31
+30
 
-732.12
+Application de garanties
 
 5.4.5
 
-Energie nucléaire
+732.12
 
 Spectromètres de masse pour UF6/sources d’ions
 
@@ -1930,11 +1938,11 @@ quantité peut être une indication importante de l’utilisation finale. Etant 
 les procédés aérodynamiques font appel à l’UF6, toutes les surfaces des équipements, des tuyauteries et des instruments (qui sont en contact avec le gaz) doivent
 être constituées de matériaux qui restent stables au contact de l’UF6.
 
-32
-
-Application de garanties
+31
 
 732.12
+
+Energie nucléaire
 
 Note explicative
 Les articles énumérés dans la présente section soit sont en contact direct avec l’UF6
@@ -1976,13 +1984,13 @@ par l’UF6 et ayant une capacité d’aspiration du mélange d’UF6 et de gaz 
 Note explicative
 Ces compresseurs et ces soufflantes à gaz ont généralement un rapport de compression compris entre 1,2/1 et 6/1.
 
-33
+32
 
-732.12
+Application de garanties
 
 5.5.4
 
-Energie nucléaire
+732.12
 
 Garnitures d’étanchéité d’arbres
 
@@ -2021,9 +2029,6 @@ du produit et des résidus
 Systèmes ou équipements spécialement conçus ou préparés pour les usines
 d’enrichissement, constitués ou revêtus de matériaux résistant à la corrosion par
 l’UF6 et comprenant:
-
-34
-
 a.
 
 des autoclaves, fours et systèmes d’alimentation utilisés pour introduire
@@ -2045,11 +2050,13 @@ d.
 des stations «Produit» ou «Résidus» pour le transfert de l’UF6 dans des
 conteneurs.
 
-Application de garanties
+33
+
+732.12
 
 5.5.8
 
-732.12
+Energie nucléaire
 
 Collecteurs/tuyauteries
 
@@ -2092,6 +2099,9 @@ Spectromètres de masse pour UF6/sources d’ions
 Spectromètres de masse magnétiques ou quadripolaires spécialement conçus ou
 préparés, capables de prélever en direct sur les flux d’UF6 gazeux des échantillons
 du gaz d’entrée, du produit ou des résidus, et ayant toutes les caractéristiques suivantes:
+
+34
+
 1.
 
 pouvoir de résolution de 1 uma pour des masses supérieures à 320 uma,
@@ -2108,13 +2118,11 @@ sources d’ionisation par bombardement électronique,
 
 collecteur adapté à l’analyse isotopique.
 
-35
-
-732.12
+Application de garanties
 
 5.5.12
 
-Energie nucléaire
+732.12
 
 Systèmes de séparation de l’UF6 et du gaz porteur
 
@@ -2164,11 +2172,11 @@ d’éviter la contamination des flux du procédé par certains ions métallique
 utilise par conséquent des colonnes et des tuyauteries en plastique, revêtues intérieurement de plastique (y compris des fluorocarbures polymères) et/ou revêtues intérieurement de verre.
 Dans le procédé d’échange d’ions solide-liquide, l’enrichissement est réalisé par
 adsorption/désorption de l’uranium sur une résine échangeuse d’ions ou un adsorbant spécial à action très rapide. La solution d’uranium dans l’acide chlorhydrique et
-36
-
-Application de garanties
+35
 
 732.12
+
+Energie nucléaire
 
 d’autres agents chimiques est acheminée à travers des colonnes d’enrichissement
 cylindriques contenant un garnissage constitué de l’adsorbant. Pour que le processus
@@ -2219,11 +2227,12 @@ pour ramener l’uranium d’un état de valence à un état inférieur en vue d
 son enrichissement par le procédé d’échange chimique. Les matériaux de la
 cellule en contact avec les solutions du procédé doivent être résistants à la
 corrosion par les solutions dans de l’acide chlorhydrique concentré.
-37
+
+36
+
+Application de garanties
 
 732.12
-
-Energie nucléaire
 
 Note explicative
 Le compartiment cathodique de la cellule doit être conçu de manière à empêcher que
@@ -2262,13 +2271,13 @@ telles que chrome, fer, vanadium, molybdène et autres cations de valence égale
 supérieure à 2. Les matériaux dont sont constituées ou revêtues les parties du système où est traité de l’uranium U3+ de grande pureté comprennent le verre, les fluorocarbures polymères, le sulfate de polyphényle ou le polyéther sulfone et le graphite
 imprégné de résine.
 
-38
+37
 
-Application de garanties
+732.12
 
 5.6.5
 
-732.12
+Energie nucléaire
 
 Systèmes d’oxydation de l’uranium (échange chimique)
 
@@ -2315,13 +2324,13 @@ constituées ou revêtues de matériaux (tels que le titane ou les plastiques à
 fluorocarbures) résistant à la corrosion par des solutions dans de l’acide chlorhydrique concentré, et peuvent fonctionner à des températures comprises entre 100 °C et
 200 °C et à des pressions supérieures à 0,7 MPa (102 psi).
 
-39
+38
 
-732.12
+Application de garanties
 
 5.6.8
 
-Energie nucléaire
+732.12
 
 Systèmes de reflux (échange d’ions)
 
@@ -2358,9 +2367,6 @@ catégorie – séparation des isotopes par laser sur vapeur atomique (SILVA ou
 AVLIS); seconde catégorie – séparation des isotopes par irradiation au laser de
 molécules (SILMO ou MLIS) et réaction chimique par activation laser isotopiquement sélective (CRISLA). Les systèmes, le matériel et les composants utilisés dans
 les usines d’enrichissement par laser comprennent:
-
-40
-
 a.
 
 des dispositifs d’alimentation en vapeur d’uranium métal (en vue d’une
@@ -2380,11 +2386,12 @@ c.
 des systèmes laser de procédé pour exciter sélectivement la forme uranium
 235;
 
-Application de garanties
-
-d.
+39
 
 732.12
+d.
+
+Energie nucléaire
 
 des équipements pour la préparation de l’alimentation et pour la conversion
 du produit. En raison de la complexité de la spectroscopie des atomes
@@ -2433,11 +2440,11 @@ d’uranium métal (SILVA)
 Assemblages collecteurs du produit et des résidus spécialement conçus ou préparés
 pour l’uranium métal à l’état liquide ou solide.
 
-41
+40
+
+Application de garanties
 
 732.12
-
-Energie nucléaire
 
 Note explicative
 Les composants de ces assemblages sont constitués ou revêtus de matériaux résistant
@@ -2483,13 +2490,13 @@ porteur, prévus pour un fonctionnement de longue durée en atmosphère d’UF6.
 composants de ces compresseurs qui sont en contact avec le gaz de procédé sont
 constitués ou revêtus de matériaux résistant à la corrosion par l’UF6.
 
-42
+41
 
-Application de garanties
+732.12
 
 5.7.8
 
-732.12
+Energie nucléaire
 
 Garnitures d’étanchéité d’arbres (SILMO)
 
@@ -2523,6 +2530,9 @@ Spectromètres de masse pour UF6/sources d’ions
 Spectromètres de masse magnétiques ou quadripolaires spécialement conçus ou
 préparés, capables de prélever en direct sur les flux d’UF6 gazeux des échantillons
 du gaz d’entrée, du produit ou des résidus, et ayant toutes les caractéristiques suivantes:
+
+42
+
 1.
 
 pouvoir de résolution de 1 uma pour des masses supérieures à 320 uma,
@@ -2539,13 +2549,11 @@ sources d’ionisation par bombardement électronique,
 
 collecteur adapté à l’analyse isotopique.
 
-43
-
-732.12
+Application de garanties
 
 5.7.11
 
-Energie nucléaire
+732.12
 
 Systèmes d’alimentation/systèmes de prélèvement
 du produit et des résidus (SILMO)
@@ -2610,13 +2618,13 @@ procédé SILMO comprend généralement un laser à CO2 ou un laser à excimère
 une cellule optique à multi passages munie de miroirs tournants aux deux extrémités.
 Dans les deux procédés, les lasers ou les systèmes laser doivent être munis d’un
 stabilisateur de fréquence pour pouvoir fonctionner pendant de longues périodes.
-44
+43
 
-Application de garanties
+732.12
 
 5.8
 
-732.12
+Energie nucléaire
 
 Systèmes, matériel et composants spécialement conçus ou
 préparés pour utilisation dans les usines d’enrichissement
@@ -2666,11 +2674,11 @@ Systèmes de manipulation de l’uranium métal liquide
 Systèmes de manipulation de métaux liquides spécialement conçus ou préparés pour
 l’uranium ou les alliages d’uranium fondus, comprenant des creusets et des équipements de refroidissement pour les creusets.
 
-45
+44
+
+Application de garanties
 
 732.12
-
-Energie nucléaire
 
 Note explicative
 Les creusets et autres parties de ces systèmes qui sont en contact avec l’uranium ou
@@ -2717,13 +2725,13 @@ recueillir les ions après séparation. Les systèmes auxiliaires utilisés dans
 comprennent l’alimentation de l’aimant, l’alimentation haute tension de la source
 d’ions, l’installation de vide et d’importants systèmes de manipulation chimique
 pour la récupération du produit et l’épuration ou le recyclage des composants.
-46
+45
 
-Application de garanties
+732.12
 
 5.9.1
 
-732.12
+Energie nucléaire
 
 Séparateurs électromagnétiques
 
@@ -2778,13 +2786,13 @@ conçues ou préparées et ayant toutes les caractéristiques suivantes: capable
 produire en permanence, pendant une période de 8 heures, un courant d’intensité
 supérieure ou égale à 500 A à une tension supérieure ou égale à 100 V, avec des
 variations d’intensité et de tension inférieures à 0,01 %.
-47
+46
 
-732.12
+Application de garanties
 
 6
 
-Energie nucléaire
+732.12
 
 Usines de production d’eau lourde, de deutérium
 et de composes de deutérium; équipements spécialement
@@ -2823,11 +2831,11 @@ utilisant ces procédés, il faut accorder une attention particulière au choix 
 spécifications des matériaux pour garantir une longue durée de service avec des
 facteurs de sûreté et de fiabilité élevés. Le choix de l’échelle est fonction principalement de considérations économiques et des besoins. Ainsi, la plupart des équipements seront préparés d’après les prescriptions du client.
 
-48
-
-Application de garanties
+47
 
 732.12
+
+Energie nucléaire
 
 Enfin, il convient de noter que, tant pour le procédé GS que pour le procédé
 d’échange ammoniac-hydrogène, des articles d’équipement qui, pris individuellement, ne sont pas spécialement conçus ou préparés pour la production d’eau lourde
@@ -2867,13 +2875,13 @@ ammoniac-hydrogène. Ces tours ont aussi au moins une ouverture axiale à rebord
 même diamètre que la partie cylindrique, par laquelle les internes de la tour peuvent
 être insérés ou retirés.
 
-49
+48
 
-732.12
+Application de garanties
 
 6.4
 
-Energie nucléaire
+732.12
 
 Internes de tour et pompes d’étage
 
@@ -2921,11 +2929,11 @@ appel à des équipements des types suivants: fours, fourneaux rotatifs, réacte
 fluidisé, tours à flamme, centrifugeuses en phase liquide, colonnes de distillation et
 colonnes d’extraction liquide-liquide. Toutefois, seuls quelques articles sont dispo-
 
-50
-
-Application de garanties
+49
 
 732.12
+
+Energie nucléaire
 
 nibles «dans le commerce»; la plupart seront préparés d’après les besoins du client et
 les spécifications définies par lui.
@@ -2975,13 +2983,13 @@ Note explicative
 La conversion d’UO2 en UF4, peut être réalisée en faisant réagir l’UO2 avec de
 l’acide fluorhydrique gazeux (HF) à une température de 300 à 500 °C.
 
-51
+50
 
-732.12
+Application de garanties
 
 7.5
 
-Energie nucléaire
+732.12
 
 Systèmes spécialement conçus ou préparés pour
 la conversion d’UF4 en UF6
@@ -3027,11 +3035,11 @@ la conversion d’UF6 en UF4
 Note explicative
 La conversion d’UF6 en UF4 est réalisée par réduction au moyen d’hydrogène.
 
-52
+51
 
 732.12
 
-Application de garanties
+Energie nucléaire
 
 Annexe 4
 (art. 8 à 10 et 13)
@@ -3083,11 +3091,11 @@ modifications, dans
 les 3 mois à compter de l’autorisation
 de construire
 
-53
+52
 
 732.12
 
-Energie nucléaire
+Application de garanties
 
 Rapport
 
@@ -3187,13 +3195,13 @@ Année civile,
 15 jours après
 inventaire
 
-54
+53
 
 732.12
 
-Application de garanties
-
 Rapports
+
+Energie nucléaire
 
 Informations
 
@@ -3274,11 +3282,11 @@ les protocoles
 doivent être à jour
 en tout temps
 
-55
+54
 
 732.12
 
-Energie nucléaire
+Application de garanties
 
 Protocole
 
@@ -3343,14 +3351,13 @@ selon l’ampleur des
 modifications, dans
 les 3 mois à compter de l’autorisation
 de construire
-
-56
+55
 
 732.12
 
-Application de garanties
-
 Rapports
+
+Energie nucléaire
 
 Informations
 
@@ -3377,6 +3384,8 @@ modalités de l’inventaire du stock.
 Informations
 supplémentaires
 
+56
+
 – Description générale de tous les
 bâtiments d’une installation, avec
 leurs dimensions extérieures, le
@@ -3391,15 +3400,11 @@ après des modifications, jusqu’au
 31 mars de l’année
 civile suivante
 
-57
-
 732.12
 
+Application de garanties
+
 3
-
-58
-
-Energie nucléaire
 
 Rapports sur les installations selon l’art. 2, al. 1, let. d,
 ch. 3, sans matières nucléaires
@@ -3422,9 +3427,11 @@ jusqu’au 31 mars
 de l’année civile
 suivante
 
+57
+
 732.12
 
-Application de garanties
+Energie nucléaire
 
 Annexe 5
 (art. 11, 14 à 19 et 21 à 23)
@@ -3484,6 +3491,8 @@ avec opérations de mesure
 Réacteurs de puissance (art. 2, al. 1, let. c, ch. 2)
 Inventaire
 
+58
+
 – Eléments comb. dans le
 cœur
 – Eléments comb. stockés à
@@ -3500,11 +3509,9 @@ combustibles
 matières nucléaires
 – Mesurer les radiations (γ, n)
 
-59
-
 732.12
 
-Energie nucléaire
+Application de garanties
 
 Objet
 
@@ -3568,11 +3575,11 @@ l’équipement technique
 visuelle, éventuellement
 avec opérations de mesure
 
-60
+59
 
 732.12
 
-Application de garanties
+Energie nucléaire
 
 b) Fréquence des inspections de l’AIEA
 La fréquence des inspections dépend du genre, du type et de la quantité des matières
@@ -3649,16 +3656,16 @@ irradiées a
 
 a
 
+60
+
 Types de matières nucléaires d’emploi direct: plutonium, uranium-233, uranium fortement
 enrichi
 
-61
-
-732.12
-
-Energie nucléaire
+Application de garanties
 
 2
+
+732.12
 
 Autres inspections
 
@@ -3668,9 +3675,7 @@ renseignements descriptifs et les informations supplémentaires, normalement en
 procédant à des visites avec contrôle visuel, à quoi s’ajouteront éventuellement des
 opérations de mesure des radiations et le prélèvement d’échantillons de l’environnement. Les contrôles pourront porter sur:
 
-12
-
-62
+13
 
 –
 
@@ -3689,7 +3694,7 @@ mesures de garanties
 
 –
 
-des installations abritant des matières selon l’art. 1, al. 2, let. b et c OENu12
+des installations abritant des matières selon l’art. 1, al. 2, let. b et c OENu13
 
 –
 
@@ -3711,23 +3716,26 @@ contenant des matières nucléaires
 
 RS 732.11
 
-Application de garanties
+61
 
 732.12
+
+Energie nucléaire
+
 Annexe 6
 (art. 37)
 
 Modification du droit en vigueur
 I
-L’ordonnance du 18 août 2004 sur l’application de garanties13 est abrogée.
+L’ordonnance du 18 août 2004 sur l’application de garanties14 est abrogée.
 II
 Les ordonnances ci-après sont modifiées comme suit:
-…14
+…15
 
-13
 14
+15
+
+62
 
 [RO 2005 267, 2007 1469 annexe 4 ch. 32 4477 ch. IV20]
 Les mod. peuvent être consultées au RO 2012 1703.
-
-63
