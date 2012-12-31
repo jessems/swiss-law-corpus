@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Ordinanza del 15 ottobre 2008 sul sistema nazionale di indagine (Ordinanza SNI)"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sul sistema d’informazione della Polizia giudiziaria federale
 (Ordinanza JANUS)
-del 15 ottobre 2008 (Stato 1° gennaio 2010)
+del 15 ottobre 2008 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 13 capoverso 1 e 15 della legge federale del 7 ottobre 19941
@@ -529,8 +529,8 @@ nella misura in cui sia necessario all’adempimento dei loro compiti legali:
 a.18 la Polizia giudiziaria federale, la divisione Centrale operativa e la divisione
 Cooperazione operativa di polizia in seno alla divisione principale Coopera18
 
-Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 14 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 
 7
 
@@ -592,15 +592,15 @@ procedimenti penali e separati dagli altri dati mediante mezzi tecnici.
 
 8
 
-Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
-Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
-Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 14 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+Nuovo testo giusta il n. II 14 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+Nuovo testo giusta il n. II 14 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 RS 142.20
-Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 14 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 RS 351.1
 Nuovo testo giusta il n. 15 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6305).
@@ -655,8 +655,8 @@ parte del Servizio di controllo.26
 
 26
 
-Nuovo testo giusta il n. II 14 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 14 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 
 9
 
@@ -873,13 +873,12 @@ Ufficio federale dell’aviazione civile;
 
 RS 360.1
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica
-è stato tenuto conto in tutto il presente testo. Precedentemente: Commissione federale
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo. Precedentemente: Commissione federale
 delle banche.
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica
-è stato tenuto conto in tutto il presente testo. Precedentemente: Servizio di controllo in
-materia di riciclaggio di denaro.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è tenuto conto in tutto il presente testo. Precedentemente: Servizio di controllo in materia di
+riciclaggio di denaro.
 
 Ordinanza JANUS
 
@@ -1186,12 +1185,4299 @@ La presente ordinanza entra in vigore il 5 dicembre 2008.
 
 Coordinamento e prestazioni di servizio della polizia
 
-Allegati 1 e 241
+Allegati 141
 
 41
 
 18
 
-Gli all. 1 e 2 alla presente O non sono pubblicati né nella RU, né nella RS. Gli stampati
-separati sono disponibili presso l’Ufficio federale delle costruzioni e della logistica
-(UFCL), Vendita di pubblicazioni federali, 3003 Berna.
+L’all. 1 alla presente O non é pubblicato né nella RU, né nella RS. Gli stampati separati
+sono disponibili presso l’Ufficio federale delle costruzioni e della logistica (UFCL),
+Vendita di pubblicazioni federali, 3003 Berna.
+
+360.2
+
+Ordinanza JANUS
+
+Allegato 242
+(art. 11 cpv. 6)
+
+Diritti d’accesso a JANUS
+Sistema di sostegno alle indagini di polizia giudiziaria della Confederazione (art. 10 e 18 LSIP)
+
+42
+
+19
+
+Gestione delle
+pratiche e degli atti
+
+Mail
+
+Informazioni di
+polizia
+
+Tipi di denaro
+falso e tecniche di
+falsificazione
+
+Denaro
+falso
+
+Verbali degli
+avvenimenti
+Verbali quotidiani
+
+Intranet
+
+Sistema di rapporti
+di polizia
+
+GA
+
+Analisi
+(con strumenti di
+analisi)
+
+ER
+
+Valutazione JO
+(interna)
+
+PR
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+fedpol – Polizia giudiziaria federale (PGF)
+Capo PGF + specialista
+Ufficiale inquirente
+Capodivisione
+Assist. Ufficiale inquirente + assist. capodivisione
+Capocommissariato + suppl.
+Inquirente
+Collab. divisione Coordinazione
+Collab. specialista, coordinatore, capo operativo,
+addetto all’osservazione
+Capo + collab. commissariato Moneta falsa
+Capo + collab. Polizia scientifica
+Analista PGF
+Superuser PGF
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+A*
+A*
+A*
+D*
+
+G
+G
+G
+G
+
+A*
+A*
+A*
+D*
+
+A*
+A*
+A*
+D*
+
+G
+G
+G
+G
+
+–
+–
+G
+G
+
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+
+G
+G
+G
+G
+
+D
+–
+–
+–
+
+Nuovo testo giusta il n. 7 dell’all. all’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 67319).
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
+Gestione delle
+pratiche e degli atti
+
+Mail
+
+Informazioni di
+polizia
+
+Tipi di denaro
+falso e tecniche di
+falsificazione
+
+Denaro
+falso
+
+Verbali degli
+avvenimenti
+Verbali quotidiani
+
+Intranet
+
+Sistema di rapporti
+di polizia
+
+GA
+
+Analisi
+(con strumenti di
+analisi)
+
+ER
+
+Valutazione JO
+(interna)
+
+PR
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+Capo + collab. commissariato Controllo JANUS
+D
+& IPAS
+Mandante del progetto
+D
+SCOCI
+–
+Capo + collab. Servizio di protezione
+A*
+dei testimoni
+fedpol – Cooperazione internazionale di polizia (CIP)
+Capo CIP
+–
+Cooperazione operativa di polizia (utenti)
+A*
+Cooperazione operativa di polizia (superuser)
+D*
+Centrale operativa (utenti)
+A*
+Centrale operativa (superuser)
+D*
+Divisione Strategia (capodivisione, capisettore,
+–
+collab.)
+Settore Sostegno alla conduzione
+–
+
+G
+
+D
+
+D
+
+G
+
+–
+
+A*
+
+A*
+
+A*
+
+A
+
+G
+
+–
+
+G
+–
+G
+
+D
+–
+A*
+
+D
+–
+A*
+
+G
+–
+G
+
+–
+–
+–
+
+A*
+–
+A*
+
+A*
+–
+A*
+
+A*
+A*
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+–
+G
+G
+G
+G
+–
+
+–
+A*
+D*
+A*
+D*
+–
+
+–
+A*
+D*
+A*
+D*
+–
+
+–
+G
+G
+G
+G
+–
+
+–
+–
+G
+–
+G
+–
+
+–
+A*
+A*
+A*
+A*
+–
+
+–
+A*
+A*
+A*
+A*
+–
+
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A*
+
+A
+
+G
+
+–
+
+Legenda:
+= consultare
+G (Get)
+A (Add)
+= consultare
+registrare
+modificare
+A* (Add)
+= consultare
+registrare
+modificare*
+= consultare
+registrare
+modificare
+cancellare
+D (Delete)
+D* (Delete)
+= consultare
+registrare
+modificare*
+cancellare*
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+20
+
+360.2
+
+Ordinanza JANUS
+
+Diritti d’accesso a JANUS
+Sistema di sostegno alle indagini di polizia giudiziaria della Confederazione (art. 10 e 18 LSIP)
+
+21
+
+Gestione delle
+pratiche e degli atti
+
+Mail
+
+Informazioni di
+polizia
+
+Tipi di denaro falso e
+tecniche di falsificazione
+
+Denaro
+falso
+
+Verbali degli
+avvenimenti
+Verbali quotidiani
+
+Intranet
+
+Sistema di rapporti di
+polizia
+
+GA
+
+Analisi
+(con strumenti di
+analisi)
+
+ER
+
+Valutazione JO
+(interna)
+
+PR
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+fedpol – Servizi
+Sistemi di polizia (analista informatico)
+Settore Tifoseria violenta
+Ufficio centrale Armi
+Ufficio centrale Esplosivi e pirotecnica
+KILA
+fedpol – Servizio federale di sicurezza (SFS)
+Capodivisione, redattore
+Capo + collab. settore Analisi dei rischi
+Capo + collab. commissariati Sicurezza
+dei magistrati e delle rappresentanze estere,
+Sicurezza dei visitatori stranieri,
+Guardie di sicurezza dell’aviazione
+fedpol – Stato maggiore
+Consulente per la protezione dei dati + suppl.
+Servizio giuridico
+Capo + collab. MROS
+SIC
+Valutazione / Analisi
+Servizio degli stranieri
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+D
+G
+–
+
+G
+G
+–
+
+D
+G
+–
+
+D
+G
+–
+
+G
+G
+–
+
+G
+–
+–
+
+D
+A*
+–
+
+D
+A*
+–
+
+D
+A*
+A*
+
+D
+A
+A
+
+D
+G
+G
+
+D
+–
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A*
+
+A
+
+G
+
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A*
+A*
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+P
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+
+G
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+G
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+G
+G
+
+–
+–
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
+Verbali degli
+avvenimenti
+Verbali quotidiani
+
+Gestione delle
+pratiche e degli atti
+
+Mail
+
+Informazioni di
+polizia
+
+Tipi di denaro falso e
+tecniche di falsificazione
+
+Denaro
+falso
+
+–
+–
+G
+P
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+A*
+–
+–
+–
+
+A
+A
+A
+A
+
+G
+G
+–
+G
+
+–
+–
+–
+–
+
+Legenda:
+G (Get)
+= consultare
+A (Add)
+= consultare
+registrare
+modificare
+= consultare
+registrare
+modificare*
+A* (Add)
+D (Delete)
+= consultare
+registrare
+modificare
+cancellare
+D* (Delete)
+= consultare
+registrare
+modificare*
+cancellare*
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+22
+
+Intranet
+
+Sistema di rapporti di
+polizia
+
+GA
+
+Analisi
+(con strumenti di
+analisi)
+
+ER
+
+Valutazione JO
+(interna)
+
+PR
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+Rilevamento dei dati / smistamento
+Capo + collab. SIC
+Consulente per la protezione dei dati SIC
+Settore Sicurezza
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+360.2
+
+Ordinanza JANUS
+
+Diritti d’accesso a JANUS
+Sistema di sostegno alle indagini di polizia giudiziaria della Confederazione (art. 10 e 18 LSIP)
+
+23
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche
+Informationen
+
+Falschgeldtypen
+und -techniken
+
+Denaro
+falso
+
+Ereignisprotokolle
+Tagesjournale
+
+Intranet
+
+Polizei- rapportierung
+
+GA
+
+Analyse
+(mit Analyse-Tool)
+
+ER
+
+Auswertung JO
+(intern)
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+CSI – DFGP
+Addetto allo sviluppo del sistema
+Corpi cantonali di polizia della Svizzera
+Superuser JANUS
+Collab. dei corpi di polizia
+Analista
+Assist. dei corpi di polizia
+Altri collab. dei corpi di polizia (IT, segreteria ecc.)
+Assistenza logistica e amministrativa
+Redattore web cantonale
+Altre autorità
+Giudice istruttore + procuratore federali
+Giudice istruttore + procuratore cantonali
+Sorveglianza della corrispondenza postale e del traffico
+delle telecomunicazioni SCPT (CSI-DFGP)
+Ufficio federale di giustizia UFG, Ambito direzionale Assistenza
+giudiziaria internazionale
+Corpo delle guardie di confine e autorità doganali
+Sezione Operazioni, Cdo Cgcf
+Centrali di impiego, Cdo reg Cgcf
+
+PV
+
+Personalien
+und Vorgänge
+
+Servizio
+
+D
+
+G
+
+D
+
+D
+
+G
+
+D
+
+D
+
+D
+
+D
+
+A
+
+–
+
+D
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+G
+–
+G
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+D*
+
+–
+–
+–
+–
+–
+–
+–
+
+P
+P
+–
+
+–
+–
+–
+
+G
+G
+–
+
+G
+G
+–
+
+–
+–
+–
+
+G 1)
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+–
+
+–
+–
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A*
+
+A
+
+–
+
+–
+
+P
+P
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+G
+G
+
+–
+–
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche
+Informationen
+
+Falschgeldtypen
+und -techniken
+
+Denaro
+falso
+
+Ereignisprotokolle
+Tagesjournale
+
+Intranet
+
+Polizei- rapportierung
+
+GA
+
+Analyse
+(mit Analyse-Tool)
+
+ER
+
+Auswertung JO
+(intern)
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+Pianificazione e impiego, Cdo reg Cgcf
+Uffici di collegamento/CCPD, Cgcf
+Responsabili dell’applicazione e dei processi, Cdo Cgcf
+Ufficio centrale antifrode doganale, DGD
+Sezione antifrode doganale, Direzione di circondario delle
+dogane
+Redattore web Cgcf
+Collab.
+
+PV
+
+Personalien
+und Vorgänge
+
+Servizio
+
+P
+P
+P
+P
+P
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+D*
+G
+
+–
+–
+
+Legenda:
+G (Get)
+= consultare
+1) Centrale di analisi e valutazione (ZAP)
+A (Add)
+= consultare
+registrare
+modificare
+A* (Add)
+= consultare
+registrare
+modificare*
+D (Delete)
+= consultare
+registrare
+modificare
+cancellare
+= consultare
+registrare
+modificare*
+cancellare*
+D* (Delete)
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+24
+
+360.2
+
+Ordinanza JANUS
+
+Diritti d’accesso a JANUS
+Sistema di sostegno alle indagini di polizia giudiziaria della Confederazione (art. 10 e 18 LSIP)
+BAR
+
+Consegna
+all’Archivio
+federale
+
+KONTR
+
+Controllo
+dei dati
+
+ADMIN
+
+Gestione
+degli utenti
+
+fedpol
+Capoprogetto + amministratore di progetto JANUS
+Capo + suppl. commissariato Controllo JANUS & IPAS
+Collab. commissariato Controllo JANUS & IPAS
+Consulente per la protezione dei dati + suppl.
+Archivista fedpol
+CSI-DFGP
+Addetto allo sviluppo del sistema
+
+PROT
+Verbalizzazione
+
+Servizio
+
+G
+D
+–
+G
+–
+
+D
+G
+–
+G
+–
+
+G
+D
+D
+G
+–
+
+–
+G
+–
+–
+D
+
+D
+
+D
+
+D
+
+D
+
+Legenda:
+G (Get)
+= consultare
+A (Add)
+= consultare
+registrare
+modificare
+= consultare
+registrare
+modificare*
+A* (Add)
+D (Delete)
+= consultare
+registrare
+modificare
+cancellare
+D* (Delete)
+= consultare
+registrare
+modificare*
+cancellare*
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+25
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
+Diritti d’accesso a JANUS
+Sistema di trattamento dei dati relativi ai reati federali (art. 11 e 18 LSIP)
+
+26
+
+Gestione delle
+pratiche e degli atti
+
+Mail
+
+Informazioni di
+polizia
+
+Tipi di denaro falso
+e tecniche di
+falsificazione
+
+Denaro
+falso
+
+Verbali degli
+avvenimenti
+Verbali quotidiani
+
+Intranet
+
+Sistema di rapporti
+di polizia
+
+GA
+
+Analisi
+(con strumenti di
+analisi)
+
+ER
+
+Valutazione JO
+(interna)
+
+PR
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+fedpol – Polizia giudiziaria federale (PGF)
+Capo PGF + specialista
+Ufficiale inquirente
+Capodivisione
+Assist. Ufficiale inquirente + assist. capodivisione
+Capocommissariato + suppl.
+Inquirente
+Collab. divisione Coordinazione
+Collab. specialista, coordinatore, capo operativo,
+addetto all’osservazione
+Capo + collab. commissariato Moneta falsa
+Capo + collab. Polizia scientifica
+Analista PGF
+Superuser PGF
+Capo + collab. commissariato Controllo JANUS &
+IPAS
+Mandante del progetto
+SCOCI
+Capo + collab. Servizio di protezione dei testimoni
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+A*
+A*
+A*
+D*
+D
+
+G
+G
+G
+G
+G
+
+A*
+A*
+A*
+D*
+D
+
+A*
+A*
+A*
+D*
+D
+
+G
+G
+G
+G
+G
+
+–
+–
+G
+G
+–
+
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+
+D
+–
+–
+–
+–
+
+D
+–
+A*
+
+–
+–
+G
+
+D
+–
+A*
+
+D
+–
+A*
+
+–
+–
+G
+
+G
+–
+–
+
+A*
+–
+A*
+
+A*
+–
+A*
+
+A*
+A*
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+360.2
+
+Ordinanza JANUS
+
+Gestione delle
+pratiche e degli atti
+
+Mail
+
+Informazioni di
+polizia
+
+Tipi di denaro falso
+e tecniche di
+falsificazione
+
+–
+A*
+D*
+A*
+D*
+–
+
+–
+G
+G
+G
+G
+–
+
+–
+A*
+D*
+A*
+D*
+–
+
+–
+A*
+D*
+A*
+D*
+–
+
+–
+G
+G
+G
+G
+–
+
+–
+–
+G
+–
+G
+–
+
+–
+A*
+A*
+A*
+A*
+–
+
+–
+A*
+A*
+A*
+A*
+–
+
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A*
+
+A
+
+G
+
+–
+
+Legenda:
+G (Get)
+= consultare
+= consultare
+registrare
+modificare
+A (Add)
+A* (Add)
+= consultare
+registrare
+modificare*
+D (Delete)
+= consultare
+registrare
+modificare
+cancellare
+= consultare
+registrare
+modificare*
+cancellare*
+D* (Delete)
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+27
+
+Denaro
+falso
+
+Verbali degli
+avvenimenti
+Verbali quotidiani
+
+Intranet
+
+Sistema di rapporti
+di polizia
+
+GA
+
+Analisi
+(con strumenti di
+analisi)
+
+ER
+
+Valutazione JO
+(interna)
+
+PR
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+fedpol – Cooperazione internazionale di polizia (CIP)
+Capo CIP
+Cooperazione operativa di polizia (utenti)
+Cooperazione operativa di polizia (superuser)
+Centrale operativa (utenti)
+Centrale operativa (superuser)
+Divisione Strategia (capodivisione, capisettore,
+collab.)
+Settore Sostegno alla conduzione
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
+Diritti d’accesso a JANUS
+Sistema di trattamento dei dati relativi ai reati federali (art. 11 e 18 LSIP)
+
+28
+
+Gestione delle
+pratiche e degli atti
+
+Mail
+
+Informazioni
+di polizia
+
+Tipi di denaro falso
+e tecniche di
+falsificazione
+
+Denaro
+falso
+
+Verbali degli
+avvenimenti
+Verbali quotidiani
+
+Intranet
+
+Sistema di rapporti
+di polizia
+
+GA
+
+Analisi
+(con strumenti
+di analisi)
+
+ER
+
+Valutazione JO
+(interna)
+
+PR
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+fedpol – Servizi
+Sistemi di polizia (analista informatico)
+Settore Tifoseria violenta
+Ufficio centrale Armi
+Ufficio centrale Esplosivi e pirotecnica
+KILA
+fedpol – Servizio federale di sicurezza (SFS)
+Capodivisione, redattore
+Capo + collab. settore Analisi dei rischi
+Capo + collab. commissariati Sicurezza dei magistrati
+e delle rappresentanze estere, Sicurezza dei visitatori
+stranieri, Guardie di sicurezza dell’aviazione
+fedpol – Stato maggiore
+Consulente per la protezione dei dati + suppl.
+Servizio giuridico
+Capo + collab. MROS
+SIC
+Valutazione / Analisi
+Servizio degli stranieri
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+D
+G
+–
+
+G
+G
+–
+
+D
+–
+–
+
+D
+G
+–
+
+G
+G
+–
+
+G
+–
+–
+
+D
+A*
+–
+
+D
+A*
+–
+
+D
+A*
+A*
+
+D
+A
+A
+
+D
+G
+G
+
+D
+–
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A*
+
+A
+
+G
+
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A*
+A*
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+P
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+
+G
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+G
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+G
+G
+
+–
+–
+
+360.2
+
+Ordinanza JANUS
+
+Verbali degli
+avvenimenti
+Verbali quotidiani
+
+Gestione delle
+pratiche e degli atti
+
+Mail
+
+Informazioni
+di polizia
+
+Tipi di denaro falso
+e tecniche di
+falsificazione
+
+Denaro
+falso
+
+–
+–
+G
+P
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+A*
+–
+–
+–
+
+A
+A
+A
+A
+
+G
+G
+–
+G
+
+–
+–
+–
+–
+
+Legenda:
+= consultare
+G (Get)
+A (Add)
+= consultare
+registrare
+modificare
+A* (Add)
+= consultare
+registrare
+modificare*
+= consultare
+registrare
+modificare
+cancellare
+D (Delete)
+D* (Delete)
+= consultare
+registrare
+modificare*
+cancellare*
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+29
+
+Intranet
+
+Sistema di rapporti
+di polizia
+
+GA
+
+Analisi
+(con strumenti
+di analisi)
+
+ER
+
+Valutazione JO
+(interna)
+
+PR
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+Rilevamento dei dati / smistamento
+Capo + collab. SIC
+Consulente per la protezione dei dati SIC
+Settore Sicurezza
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
+Diritti d’accesso a JANUS
+Sistema di trattamento dei dati relativi ai reati federali (art. 11 e 18 LSIP)
+
+30
+
+Gestione delle
+pratiche e degli atti
+
+Mail
+
+Informazioni di
+polizia
+
+Tipi di denaro falso
+e tecniche di
+falsificazione
+
+Denaro
+falso
+
+Verbali degli
+avvenimenti
+Verbali quotidiani
+
+Intranet
+
+Sistema di rapporti
+di polizia
+
+GA
+
+Analisi
+(con strumenti
+di analisi)
+
+ER
+
+Valutazione JO
+(interna)
+
+PR
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+CSI – DFGP
+Addetto allo sviluppo del sistema
+Corpi cantonali di polizia della Svizzera
+Superuser JANUS
+Collab. dei corpi di polizia
+Analista
+Assist. dei corpi di polizia
+Altri collab. dei corpi di polizia (IT, segreteria
+ecc.)
+Assistenza logistica e amministrativa
+Redattore web cantonale
+Altre autorità
+Giudice istruttore + procuratore federali
+Giudice istruttore + procuratore cantonali
+Sorveglianza della corrispondenza postale
+e del traffico delle telecomunicazioni SCPT
+(CSI-DFGP)
+Ufficio federale di giustizia UFG,
+Ambito direzionale Assistenza giudiziaria
+internazionale
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+D
+
+G
+
+D
+
+D
+
+G
+
+D
+
+D
+
+D
+
+D
+
+A
+
+–
+
+D
+
+D*
+A*
+A*
+A*
+–
+
+G
+G
+G
+G
+–
+
+D*
+A*
+A*
+A*
+–
+
+D*
+A*
+A*
+A*
+–
+
+G
+G
+G
+G
+–
+
+G
+–
+G
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+G
+D*
+
+–
+–
+
+P
+P
+–
+
+–
+–
+–
+
+G
+G
+–
+
+G
+G
+–
+
+–
+–
+–
+
+G 1)
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+–
+
+–
+–
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A*
+
+A
+
+–
+
+–
+
+360.2
+
+Ordinanza JANUS
+
+Gestione delle
+pratiche e degli atti
+
+Mail
+
+Informazioni di
+polizia
+
+Tipi di denaro falso
+e tecniche di
+falsificazione
+
+Denaro
+falso
+
+Verbali degli
+avvenimenti
+Verbali quotidiani
+
+Intranet
+
+Sistema di rapporti
+di polizia
+
+GA
+
+Analisi
+(con strumenti
+di analisi)
+
+ER
+
+Valutazione JO
+(interna)
+
+PR
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+Corpo delle guardie di confine e autorità doganali
+Sezione Operazioni, Cdo Cgcf
+Centrali di impiego, Cdo reg Cgcf
+Pianificazione e impiego, Cdo reg Cgcf
+Uffici di collegamento/CCPD, Cgcf
+Responsabili dell’applicazione e dei processi,
+Cdo Cgcf
+Ufficio centrale antifrode doganale, DGD
+Sezione antifrode doganale, Direzione di
+circondario delle dogane
+Redattore web Cgcf
+Collab.
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+P
+P
+P
+P
+P
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+
+P
+P
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+G
+G
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+D*
+G
+
+–
+–
+
+Legenda:
+G (Get)
+= consultare
+1) Centrale di analisi e valutazione (ZAP)
+A (Add)
+= consultare
+registrare
+modificare
+= consultare
+registrare
+modificare*
+A* (Add)
+D (Delete)
+= consultare
+registrare
+modificare
+cancellare
+D* (Delete)
+= consultare
+registrare
+modificare*
+cancellare*
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+31
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
+Diritti d’accesso a JANUS
+Sistema di trattamento dei dati relativi ai reati federali (art. 11 e 18 LSIP)
+BAR
+
+Consegna
+all’Archivio
+federale
+
+KONTR
+
+Controllo
+dei dati
+
+ADMIN
+
+Gestione
+degli utenti
+
+fedpol
+Capoprogetto + amministratore di progetto JANUS
+Capo + suppl. commissariato Controllo JANUS & IPAS
+Collab. commissariato Controllo JANUS & IPAS
+Consulente per la protezione dei dati + suppl.
+Archivista fedpol
+CSI-DFGP
+Addetto allo sviluppo del sistema
+
+PROT
+Verbalizzazione
+
+Servizio
+
+G
+D
+–
+G
+–
+
+D
+G
+–
+G
+–
+
+G
+D
+D
+G
+–
+
+–
+G
+–
+–
+D
+
+D
+
+D
+
+D
+
+D
+
+Legenda:
+= consultare
+G (Get)
+A (Add)
+= consultare
+registrare
+modificare
+A* (Add)
+= consultare
+registrare
+modificare*
+= consultare
+registrare
+modificare
+cancellare
+D (Delete)
+D* (Delete)
+= consultare
+registrare
+modificare*
+cancellare*
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+32
+
+360.2
+
+Ordinanza JANUS
+
+Diritti d’accesso a JANUS
+Sistema di sostegno alle indagini dei Cantoni nei settori di loro competenza in materia di perseguimento penale
+(art. 13 LSIP)
+
+33
+
+Valutazione JO
+(interna)
+
+Analisi
+(con strumenti di
+analisi)
+
+Mail
+
+Informazioni di
+polizia
+
+Intranet
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+fedpol – Polizia giudiziaria federale (PGF)
+Capo PGF + specialista
+Ufficiale inquirente
+Capodivisione
+Assist. Ufficiale inquirente + assist. capodivisione
+Capocommissariato + suppl.
+Inquirente
+Collab. divisione Coordinazione
+Collab. specialista, coordinatore, capo operativo, addetto
+all’osservazione
+Capo + collab. commissariato Moneta falsa
+Capo + collab. Polizia scientifica
+Analista PGF
+Superuser PGF
+Capo + collab. commissariato Controllo JANUS & IPAS
+Mandante del progetto
+SCOCI
+Capo + collab. Servizio di protezione dei testimoni
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+D
+D
+–
+G
+
+G
+G
+G
+G
+G
+–
+–
+G
+
+G
+G
+G
+G
+D
+D
+–
+G
+
+G
+G
+G
+G
+D
+D
+–
+G
+
+G
+G
+G
+G
+G
+–
+–
+G
+
+–
+–
+G
+G
+–
+G
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
+Valutazione JO
+(interna)
+
+Analisi
+(con strumenti di
+analisi)
+
+Mail
+
+Informazioni di
+polizia
+
+Intranet
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+fedpol – Cooperazione internazionale di polizia (CIP)
+Capo CIP
+Cooperazione operativa di polizia (utenti)
+Cooperazione operativa di polizia (superuser)
+Centrale operativa (utenti)
+Centrale operativa (superuser)
+Divisione Strategia (capodivisione, capisettore, collab.)
+Settore Sostegno alla conduzione
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+–
+G
+–
+G
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+
+Legenda:
+= consultare
+G (Get)
+A (Add)
+= consultare
+registrare
+modificare
+A* (Add)
+= consultare
+registrare
+modificare*
+= consultare
+registrare
+modificare
+cancellare
+D (Delete)
+D* (Delete)
+= consultare
+registrare
+modificare*
+cancellare*
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+34
+
+360.2
+
+Ordinanza JANUS
+
+Diritti d’accesso a JANUS
+Sistema di sostegno alle indagini dei Cantoni nei settori di loro competenza in materia di perseguimento penale
+(art. 13 LSIP)
+
+35
+
+Valutazione JO
+(interna)
+
+Analisi
+(con strumenti di
+analisi)
+
+Mail
+
+Informazioni di
+polizia
+
+Intranet
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+fedpol – Servizi
+Sistemi di polizia (analista informatico)
+Settore Tifoseria violenta
+Ufficio centrale Armi
+Ufficio centrale Esplosivi e pirotecnica
+KILA
+fedpol – Servizio federale di sicurezza (SFS)
+Capodivisione, redattore
+Capo + collab. settore Analisi dei rischi
+Capo + collab. commissariati Sicurezza dei magistrati
+e delle rappresentanze estere, Sicurezza dei visitatori
+stranieri, Guardie di sicurezza dell’aviazione
+fedpol – Stato maggiore
+Consulente per la protezione dei dati + suppl.
+Servizio giuridico
+Capo + collab. MROS
+SIC
+Valutazione / Analisi
+Servizio degli stranieri
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+D
+G
+–
+
+G
+G
+–
+
+D
+–
+–
+
+D
+G
+–
+
+G
+G
+–
+
+G
+–
+–
+
+D
+A
+A
+
+D
+G
+G
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+G
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+G
+P
+P
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+P
+P
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+A
+A
+
+G
+G
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
+Valutazione JO
+(interna)
+
+Analisi
+(con strumenti di
+analisi)
+
+Mail
+
+Informazioni di
+polizia
+
+Intranet
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+Rilevamento dei dati / smistamento
+Capo + collab. SIC
+Consulente per la protezione dei dati SIC
+Settore Sicurezza
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+–
+–
+P
+P
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+A
+A
+A
+A
+
+G
+G
+G
+G
+
+Legenda:
+G (Get)
+= consultare
+A (Add)
+= consultare
+registrare
+modificare
+= consultare
+registrare
+modificare*
+A* (Add)
+D (Delete)
+= consultare
+registrare
+modificare
+cancellare
+D* (Delete)
+= consultare
+registrare
+modificare*
+cancellare*
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+36
+
+360.2
+
+Ordinanza JANUS
+
+Diritti d’accesso a JANUS
+Sistema di sostegno alle indagini dei Cantoni nei settori di loro competenza in materia di perseguimento penale
+(art. 13 LSIP)
+
+37
+
+Valutazione JO
+(interna)
+
+Analisi
+(con strumenti di
+analisi)
+
+Mail
+
+Informazioni di
+polizia
+
+Intranet
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+CSI – DFGP
+Addetto allo sviluppo del sistema
+Corpi cantonali di polizia della Svizzera
+Superuser JANUS
+Collab. dei corpi di polizia
+Analista
+Assist. dei corpi di polizia
+Altri collab. dei corpi di polizia (IT, segreteria ecc.)
+Assistenza logistica e amministrativa
+Redattore web cantonale
+Altre autorità
+Giudice istruttore + procuratore federali
+Giudice istruttore + procuratore cantonali
+Sorveglianza della corrispondenza postale e del traffico delle
+telecomunicazioni SCPT (CSI-DFGP)
+Ufficio federale di giustizia UFG, Ambito direzionale Assistenza
+giudiziaria internazionale
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+D
+
+G
+
+D
+
+D
+
+G
+
+D
+
+A
+
+–
+
+D*
+A*
+A*
+A*
+–
+P
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+G
+–
+G
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+–
+D*
+
+P
+P
+–
+
+–
+–
+–
+
+G
+G
+–
+
+G
+G
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A
+
+–
+
+360.2
+
+Coordinamento e prestazioni di servizio della polizia
+
+Valutazione JO
+(interna)
+
+Analisi
+(con strumenti di
+analisi)
+
+Mail
+
+Informazioni di
+polizia
+
+Intranet
+
+Dettagli
+Giornale
+
+AN
+
+Dettagli
+Controllo telefonico
+
+JO
+
+Valutazione PV
+(interna)
+
+Corpo delle guardie di confine e autorità doganali
+Sezione Operazioni, Cdo Cgcf
+Centrali di impiego, Cdo reg Cgcf
+Pianificazione e impiego, Cdo reg Cgcf
+Uffici di collegamento/CCPD, Cgcf
+Responsabili dell’applicazione e dei processi, Cdo Cgcf
+Ufficio centrale antifrode doganale, DGD
+Sezione antifrode doganale, Direzione di circondario delle dogane
+Redattore web Cgcf
+Collab.
+
+PV
+
+Persone
+e procedimenti
+
+Servizio
+
+P
+P
+P
+P
+P
+P
+P
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+D*
+G
+
+Legenda:
+G (Get)
+= consultare
+A (Add)
+= consultare
+registrare
+modificare
+= consultare
+registrare
+modificare*
+A* (Add)
+D (Delete)
+= consultare
+registrare
+modificare
+cancellare
+D* (Delete)
+= consultare
+registrare
+modificare*
+cancellare*
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+38
+
+360.2
+
+Ordinanza JANUS
+
+Diritti d’accesso a JANUS
+Sistema di sostegno alle indagini dei Cantoni nei settori di loro competenza in materia di perseguimento penale
+(art. 13 LSIP)
+BAR
+
+Consegna
+all’Archivio
+federale
+
+KONTR
+
+Controllo
+dei dati
+
+ADMIN
+
+Gestione
+degli utenti
+
+Corpi cantonali di polizia della Svizzera
+Consulente cantonale per la protezione dei dati + suppl.
+Archivisti dei corpi cantonali di polizia
+fedpol
+Capoprogetto + amministratore di progetto JANUS
+Capo + suppl. commissariato Controllo JANUS & IPAS
+Collab. commissariato Controllo JANUS & IPAS
+Consulente per la protezione dei dati + suppl.
+Archivista fedpol
+CSI-DFGP
+Addetto allo sviluppo del sistema
+
+PROT
+Verbalizzazione
+
+Servizio
+
+G*
+–
+
+–
+–
+
+G*
+–
+
+–
+D*
+
+G
+D
+–
+G
+–
+
+D
+G
+–
+G
+–
+
+G
+D
+D
+G
+–
+
+–
+G
+–
+–
+D
+
+D
+
+D
+
+D
+
+D
+
+Legenda:
+= consultare
+G (Get)
+A (Add)
+= consultare
+registrare
+modificare
+A* (Add)
+= consultare
+registrare
+modificare*
+= consultare
+registrare
+modificare
+cancellare
+D (Delete)
+D* (Delete)
+= consultare
+registrare
+modificare*
+cancellare*
+P (Registro nazionale di polizia) = consultare tramite Registro nazionale di polizia, accesso limitato alla categoria Persone PV
+* = soltanto i dati registrati dalla stessa unità organizzativa
+
+39
+
+360.2
+
+40
+
+Coordinamento e prestazioni di servizio della polizia

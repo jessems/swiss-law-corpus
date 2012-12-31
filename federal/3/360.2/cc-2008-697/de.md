@@ -4,8 +4,8 @@ sr: "360.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/697"
 title: "Verordnung vom 15. Oktober 2008 über das Nationale Ermittlungssystem (NES-Verordnung)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/697/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-697-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das Informationssystem der Bundeskriminalpolizei
 (JANUS-Verordnung)
-vom 15. Oktober 2008 (Stand am 1. Januar 2010)
+vom 15. Oktober 2008 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 13 Absatz 1 und 15 des Bundesgesetzes vom
@@ -52,7 +52,7 @@ e.
 
 den Datenschutz und die Datensicherheit;
 
-2 Das JANUS, setzt sich aus folgenden Subsystemen zusammen:
+2 Das JANUS setzt sich aus folgenden Subsystemen zusammen:
 
 a.
 
@@ -586,16 +586,16 @@ i.
 die Projektleiterin oder der Projektleiter und die Systemadministratoren;
 
 Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 SR 142.20
 Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 
 JANUS-Verordnung
 
@@ -720,7 +720,7 @@ Unterlagen hin zu überprüfen.
 10
 
 Fassung gemäss Anhang 4 Ziff. II 14 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 
 JANUS-Verordnung
 
@@ -946,10 +946,10 @@ der Eidgenössischen Finanzmarktaufsicht30 zur Unterstützung derer Aufsichtstä
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen. Vormals: Eidgenössische Bankenkommission
+wurde im ganzen Text vorgenommen. Vormals: Eidgenössische Bankenkommission.
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen. Vormals: Kontrollstelle Kontrollstelle für die Bekämpfung der Geldwäscherei
+wurde im ganzen Text vorgenommen. Vormals: Kontrollstelle Kontrollstelle für die Bekämpfung der Geldwäscherei.
 Vormals: Eidgenössische Bankenkommission.
 
 13
@@ -1215,12 +1215,4052 @@ Diese Verordnung tritt am 5. Dezember 2008 in Kraft.
 
 Polizeikoordination und Dienstleistungen
 
-Anhänge 1 und 241
+Anhang 141
 
 41
 
 18
 
-Die Anhänge 1 und 2 zu dieser V und ihre Änd. werden weder in der AS noch in der SR
-veröffentlicht. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern,
-erhältlich.
+Anhang 1 zu dieser V und seine Änd. werden weder in der AS noch in der SR veröffentlicht. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern, erhältlich.
+
+360.2
+
+JANUS-Verordnung
+
+Anhang 242
+(Art. 11 Abs. 6)
+
+Zugriffsmatrix JANUS
+System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes (Art. 10 und 18 BPI)
+
+42
+
+19
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Ereignisprotokolle
+Tagesjournale
+
+Intranet
+
+Polizeirapportierung
+
+GA
+
+Analyse
+(mit Analyse-Tool)
+
+ER
+
+Auswertung JO
+(intern)
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+fedpol – Bundeskriminalpolizei (BKP)
+C BKP + FachreferentIn
+Ermittlungsoffiziere
+Abteilungschefs
+AssistentIn EOf + AssistentIn AC
+KommissariatsleiterIn + Stv.
+ErmittlerIn
+MA Koordination
+SB, KoordinatorIn., EL, ObservantIn
+C + MA Falschgeld
+C + MA Kriminaltechnik
+AnalystIn BKP
+Superuser BKP
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+G
+G
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+D
+–
+–
+–
+
+Fassung gemäss Anhang Ziff. 7 der V über den ausserprozessualen Zeugenschutz vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+Ereignisprotokolle
+Tagesjournale
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Polizeirapportierung
+
+Intranet
+
+Analyse
+(mit Analyse-Tool)
+
+GA
+
+Auswertung JO
+(intern)
+
+ER
+
+D
+D
+–
+A*
+
+G
+G
+–
+G
+
+D
+D
+–
+A*
+
+D
+D
+–
+A*
+
+G
+G
+–
+G
+
+–
+–
+–
+–
+
+A*
+A*
+–
+A*
+
+A*
+A*
+–
+A*
+
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+
+G
+G
+G
+G
+
+–
+–
+–
+–
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+–
+G
+–
+G
+–
+–
+
+–
+A*
+A*
+A*
+A*
+–
+–
+
+–
+A*
+A*
+A*
+A*
+–
+–
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+
+Legende:
+G (Get)
+= Abfrage
+= Abfragen
+Erfassen
+Mutieren
+A (Add)
+A* (Add)
+= Abfragen
+Erfassen
+Mutieren*
+D (Delete)
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+D* (Delete)
+P (Polizeiindex)
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+* = nur Daten gleiche Organisationseinheit
+
+20
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+C + MA Kontrolldienst KJI
+ProjektauftraggeberIn
+KOBIK
+C + MA Zeugenschutzstelle
+fedpol – Internationale Polizeikooperation (IPK)
+C IPK
+Operative Polizeikooperation (User)
+Operative Polizeikooperation (Superuser)
+Einsatzzentrale (User)
+Einsatzzentrale (Superuser)
+Strategie (AC, FBL, MA)
+Führungsunterstützung FU
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+360.2
+
+JANUS-Verordnung
+
+Zugriffsmatrix JANUS
+System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes (Art. 10 und 18 BPI)
+
+21
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Ereignisprotokolle
+Tagesjournale
+
+Intranet
+
+Polizeirapportierung
+
+GA
+
+Analyse
+(mit Analyse-Tool)
+
+ER
+
+Auswertung JO
+(intern)
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+fedpol – Dienste (DST)
+Polizeisysteme (EDV-AnalytikerIn)
+Fachbereich Hooliganismus
+Zentralstellen Sprengstoff, Pyrotechnik und Waffen
+KILA
+fedpol – Bundessicherheitsdient (BSD)
+AC, RedaktorIn
+C + MA GELA
+C + MA SMAV, SAB, SIBEL
+fedpol – Stab
+DatenschutzberaterIn + Stv
+Rechtsdienst
+C + MA MROS
+NDB
+Auswertung / Analyse
+Ausländerdienst
+Datenerfassung / Triage
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+D
+G
+–
+–
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+G
+–
+–
+–
+
+D
+A*
+–
+–
+
+D
+A*
+–
+–
+
+D
+A*
+A*
+A*
+
+D
+A
+A
+A
+
+D
+G
+G
+G
+
+D
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A*
+A*
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+P
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+–
+
+G
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+G
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+Ereignisprotokolle
+Tagesjournale
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Polizeirapportierung
+
+Intranet
+
+Analyse
+(mit Analyse-Tool)
+
+GA
+
+Auswertung JO
+(intern)
+
+ER
+
+–
+G
+P
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+–
+G
+
+–
+–
+–
+
+Legende:
+G (Get)
+= Abfrage
+= Abfragen
+Erfassen
+Mutieren
+A (Add)
+A* (Add)
+= Abfragen
+Erfassen
+Mutieren*
+D (Delete)
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+D* (Delete)
+P (Polizeiindex)
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+* = nur Daten gleiche Organisationseinheit
+
+22
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+C + MA NDB
+DatenschutzberaterIn NDB
+Bereich Sicherheit
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+360.2
+
+JANUS-Verordnung
+
+Zugriffsmatrix JANUS
+System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes (Art. 10 und 18 BPI)
+
+23
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche
+Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Ereignisprotokolle
+Tagesjournale
+
+Intranet
+
+Polizeirapportierung
+
+GA
+
+Analyse
+(mit Analyse-Tool)
+
+ER
+
+Auswertung JO
+(intern)
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+ISC – EJPD
+SystementwicklerIn
+Kantonale Polizeikorps der Schweiz
+JANUS-SuperuserIn
+MA Polizeikorps
+AnalystIn
+AssistentIn Polizeikorps
+Übrige MA Polizeikorps (IT, Sekr. etc.)
+Log. + Admin. Unterstützung
+Kantonaler Webredaktor/-iIn
+Andere Behörden
+UR + Stawa Bund
+UR + Stawa Kantone
+Überwachung Post- und Fernmeldeverkehr ÜPF (ISC-EJPD)
+Bundesamt für Justiz BJ, Direktionsbereich Intern. Rechtshilfe
+Grenzwachtkorps und Zollorgane
+Sektion Operationen, Kdo GWK
+Einsatzzentralen, Reg. Kdos GWK
+Planung und Einsatz, Reg Kdo GWK
+Verbindungsbüro/CCPD, GWK
+Appl.- u. Prozessverantw. Kdo GWK
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+D
+
+G
+
+D
+
+D
+
+G
+
+D
+
+D
+
+D
+
+D
+
+A
+
+–
+
+D
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+G
+–
+G
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+D*
+
+–
+–
+–
+–
+–
+–
+–
+
+P
+P
+–
+–
+
+–
+–
+–
+–
+
+G
+G
+–
+–
+
+G
+G
+–
+–
+
+–
+–
+–
+–
+
+G 1)
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+A*
+
+A
+A
+A
+A
+
+G
+G
+–
+–
+
+–
+–
+–
+–
+
+P
+P
+P
+P
+P
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+Ereignisprotokolle
+Tagesjournale
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche
+Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Polizeirapportierung
+
+Intranet
+
+Analyse
+(mit Analyse-Tool)
+
+GA
+
+Auswertung JO
+(intern)
+
+ER
+
+Detail
+Journal
+
+PR
+
+P
+P
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+A
+A
+A
+A
+
+G
+G
+D*
+G
+
+–
+–
+–
+–
+
+Legende:
+= Abfrage
+G (Get)
+A (Add)
+= Abfragen
+Erfassen
+Mutieren
+A* (Add)
+= Abfragen
+Erfassen
+Mutieren*
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+D (Delete)
+D* (Delete)
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+P (Polizeiindex)
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+* = nur Daten gleiche Organisationseinheit
+
+24
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+Zentralstelle Zollfahndung, OZD
+Sektion Zollfahndung, Zollkreisdirektion
+WebredaktorIn GWK
+MitarbeiterIn
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+1) Zentrale Analyse- und Auswertungsplattform (ZAP)
+
+360.2
+
+JANUS-Verordnung
+
+Zugriffsmatrix JANUS
+System zur Unterstützung gerichtspolizeilicher Ermittlungen des Bundes (Art. 10 und 18 BPI)
+
+G
+D
+–
+G
+–
+
+D
+G
+–
+G
+–
+
+G
+D
+D
+G
+–
+
+–
+G
+–
+–
+D
+
+D
+
+D
+
+D
+
+D
+
+Legende:
+G (Get)
+= Abfrage
+A (Add)
+= Abfragen
+Erfassen
+Mutieren
+= Abfragen
+Erfassen
+Mutieren*
+A* (Add)
+D (Delete)
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+D* (Delete)
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+P (Polizeiindex)
+* = nur Daten gleiche Organisationseinheit
+
+25
+
+BAR
+
+Abgabe an
+Bundesarchiv
+
+KONTR
+Datenkontrolle
+
+ADMIN
+
+BenutzerVerwaltung
+
+fedpol
+JANUS ProjektleiterIn + -administratorIn
+C + Stv Kontrolldienst KJI
+MA Kontrolldienst KJI
+DatenschutzberaterIn + Stv
+Archivar fedpol
+ISC-EJPD
+SystementwicklerIn
+
+PROT
+Protokollierung
+
+Stelle
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+Zugriffsmatrix JANUS
+System Bundesdelikte (Art. 11 und 18 BPI)
+
+26
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche
+Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Ereignisprotokolle
+Tagesjournale
+
+Intranet
+
+Polizeirapportierung
+
+GA
+
+Analyse
+(mit Analyse-Tool)
+
+ER
+
+Auswertung JO
+(intern)
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+fedpol – Bundeskriminalpolizei (BKP)
+C BKP + FachreferentIn
+Ermittlungsoffiziere
+Abteilungschefs
+AssistentIn EOf + AssistentIn AC
+KommissariatsleiterIn + Stv.
+ErmittlerIn
+MA Koordination
+SB, KoordinatorIn., EL, ObservantIn
+C + MA Falschgeld
+C + MA Kriminaltechnik
+AnalystIn BKP
+Superuser BKP
+C + MA Kontrolldienst KJI
+ProjektauftraggeberIn
+KOBIK
+C+MA Zeugenschutzstelle
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+D
+D
+–
+A*
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+–
+G
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+D
+D
+–
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+D*
+D
+D
+–
+A*
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+–
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+G
+G
+–
+G
+–
+–
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+–
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+–
+A*
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+D
+–
+–
+–
+–
+–
+–
+–
+
+360.2
+
+JANUS-Verordnung
+
+Ereignisprotokolle
+Tagesjournale
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche
+Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Polizeirapportierung
+
+Intranet
+
+Analyse
+(mit Analyse-Tool)
+
+GA
+
+Auswertung JO
+(intern)
+
+ER
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+A*
+D*
+A*
+D*
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+–
+G
+–
+G
+–
+–
+
+–
+A*
+A*
+A*
+A*
+–
+–
+
+–
+A*
+A*
+A*
+A*
+–
+–
+
+A*
+A*
+A*
+A*
+A*
+A*
+A*
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+
+Legende:
+G (Get)
+= Abfrage
+A (Add)
+= Abfragen
+Erfassen
+Mutieren
+= Abfragen
+Erfassen
+Mutieren*
+A* (Add)
+D (Delete)
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+D* (Delete)
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+P (Polizeiindex)
+* = nur Daten gleiche Organisationseinheit
+
+27
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+fedpol – Internationale Polizeikooperation (IPK)
+C IPK
+Operative Polizeikooperation (User)
+Operative Polizeikooperation (Superuser)
+Einsatzzentrale (User)
+Einsatzzentrale (Superuser)
+Strategie (AC, FBL, MA)
+Führungsunterstützung FU
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+Zugriffsmatrix JANUS
+System Bundesdelikte (Art. 11 und 18 BPI)
+
+28
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Ereignisprotokolle
+Tagesjournale
+
+Intranet
+
+Polizeirapportierung
+
+GA
+
+Analyse
+(mit Analyse-Tool)
+
+ER
+
+Auswertung JO
+(intern)
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+fedpol – Dienste (DST)
+Polizeisysteme (EDV-AnalytikerIn)
+Fachbereich Hooliganismus
+Zentralstellen Sprengstoff, Pyrotechnik und Waffen
+KILA
+fedpol – Bundessicherheitsdient (BSD)
+AC, RedaktorIn
+C + MA GELA
+C + MA SMAV, SAB, SIBEL
+fedpol – Stab
+DatenschutzberaterIn + Stv
+Rechtsdienst
+C + MA MROS
+NDB
+Auswertung / Analyse
+Ausländerdienst
+Datenerfassung / Triage
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+D
+–
+–
+–
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+G
+–
+–
+–
+
+D
+A*
+–
+–
+
+D
+A*
+–
+–
+
+D
+A*
+A*
+A*
+
+D
+A
+A
+A
+
+D
+G
+G
+G
+
+D
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A*
+A*
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+P
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+G
+G
+–
+
+G
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+G
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+A*
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+360.2
+
+JANUS-Verordnung
+
+Ereignisprotokolle
+Tagesjournale
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Polizeirapportierung
+
+Intranet
+
+Analyse
+(mit Analyse-Tool)
+
+GA
+
+Auswertung JO
+(intern)
+
+ER
+
+–
+G
+P
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+–
+G
+
+–
+–
+–
+
+Legende:
+G (Get)
+= Abfrage
+A (Add)
+= Abfragen
+Erfassen
+Mutieren
+= Abfragen
+Erfassen
+Mutieren*
+A* (Add)
+D (Delete)
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+D* (Delete)
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+P (Polizeiindex)
+* = nur Daten gleiche Organisationseinheit
+
+29
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+C + MA NDB
+DatenschutzberaterIn NDB
+Bereich Sicherheit
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+Zugriffsmatrix JANUS
+System Bundesdelikte (Art. 11 und 18 BPI)
+
+30
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche
+Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Ereignisprotokolle
+Tagesjournale
+
+Intranet
+
+Polizeirapportierung
+
+GA
+
+Analyse
+(mit Analyse-Tool)
+
+ER
+
+Auswertung JO
+(intern)
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+ISC – EJPD
+SystementwicklerIn
+Kantonale Polizeikorps der Schweiz
+JANUS-SuperuserIn
+MA Polizeikorps
+AnalystIn
+AssistentIn Polizeikorps
+Übrige MA Polizeikorps (IT, Sekr. etc.)
+Log. + Admin. Unterstützung
+Kantonaler Webredaktor/-iIn
+Andere Behörden
+UR + Stawa Bund
+UR + Stawa Kantone
+Überwachung Post- und Fernmeldeverkehr
+ÜPF (ISC-EJPD)
+Bundesamt für Justiz BJ, Direktionsbereich
+Intern. Rechtshilfe
+Grenzwachtkorps und Zollorgane
+Sektion Operationen, Kdo GWK
+Einsatzzentralen, Reg. Kdos GWK
+Planung und Einsatz, Reg Kdo GWK
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+D
+
+G
+
+D
+
+D
+
+G
+
+D
+
+D
+
+D
+
+D
+
+A
+
+–
+
+D
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+G
+–
+G
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+D*
+
+–
+–
+–
+–
+–
+–
+–
+
+P
+P
+–
+
+–
+–
+–
+
+G
+G
+–
+
+G
+G
+–
+
+–
+–
+–
+
+G 1)
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+–
+
+–
+–
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+A*
+
+A
+
+–
+
+–
+
+P
+P
+P
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+–
+–
+–
+
+360.2
+
+JANUS-Verordnung
+
+Ereignisprotokolle
+Tagesjournale
+
+Geschäftskontrolle
+Aktenverwaltung
+
+Mail
+
+Polizeiliche
+Informationen
+
+Falschgeldtypen
+und -techniken
+
+Blüte
+
+Polizeirapportierung
+
+Intranet
+
+Analyse
+(mit Analyse-Tool)
+
+GA
+
+Auswertung JO
+(intern)
+
+ER
+
+P
+P
+P
+P
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+D*
+G
+
+–
+–
+–
+–
+–
+–
+
+Legende:
+= Abfrage
+G (Get)
+A (Add)
+= Abfragen
+Erfassen
+Mutieren
+A* (Add)
+= Abfragen
+Erfassen
+Mutieren*
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+D (Delete)
+D* (Delete)
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+P (Polizeiindex)
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+* = nur Daten gleiche Organisationseinheit
+
+31
+
+PR
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+Verbindungsbüro/CCPD, GWK
+Appl.- u. Prozessverantw. Kdo GWK
+Zentralstelle Zollfahndung, OZD
+Sektion Zollfahndung, Zollkreisdirektion
+WebredaktorIn GWK
+MitarbeiterIn
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+1) Zentrale Analyse- und Auswertungsplattform (ZAP)
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+Zugriffsmatrix JANUS
+System Bundesdelikte (Art. 11 und 18 BPI)
+
+G
+D
+–
+G
+–
+
+D
+G
+–
+G
+–
+
+G
+D
+D
+G
+–
+
+–
+G
+–
+–
+D
+
+D
+
+D
+
+D
+
+D
+
+Legende:
+= Abfrage
+G (Get)
+A (Add)
+= Abfragen
+Erfassen
+Mutieren
+A* (Add)
+= Abfragen
+Erfassen
+Mutieren*
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+D (Delete)
+D* (Delete)
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+P (Polizeiindex)
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+* = nur Daten gleiche Organisationseinheit
+
+32
+
+BAR
+Abgabe an
+Bundesarchiv
+
+KONTR
+Datenkontrolle
+
+ADMIN
+
+BenutzerVerwaltung
+
+fedpol
+JANUS ProjektleiterIn + -administratorIn
+C + Stv Kontrolldienst KJI
+MA Kontrolldienst KJI
+DatenschutzberaterIn + Stv
+Archivar fedpol
+ISC-EJPD
+SystementwicklerIn
+
+PROT
+Protokollierung
+
+Stelle
+
+360.2
+
+JANUS-Verordnung
+
+Zugriffsmatrix JANUS
+System zur Unterstützung der Ermittlungen der Kantone im Bereich ihrer Strafverfolgungskompetenzen (Art. 13 BPI)
+
+33
+
+Auswertung JO
+(intern)
+
+Analyse
+(mit Analyse-Tool)
+
+Mail
+
+Polizeiliche
+Informationen
+
+Intranet
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+fedpol – Bundeskriminalpolizei (BKP)
+C BKP + FachreferentIn
+Ermittlungsoffiziere
+Abteilungschefs
+AssistentIn EOf + AC
+KommissariatsleiterIn + Stv.
+ErmittlerIn
+MA Koordination
+SB, KoordinatorIn., EL, ObservantIn
+C + MA Falschgeld
+C + MA Kriminaltechnik
+AnalystIn BKP
+Superuser BKP
+C + MA Kontrolldienst KJI
+ProjektauftraggeberIn
+KOBIK
+C+MA Zeugenschutzstelle
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+D
+D
+–
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+–
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+D
+D
+–
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+D
+D
+–
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+–
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+G
+G
+–
+G
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+Auswertung JO
+(intern)
+
+Analyse
+(mit Analyse-Tool)
+
+Mail
+
+Polizeiliche
+Informationen
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+G
+G
+G
+G
+–
+–
+
+–
+–
+G
+–
+G
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+
+Legende:
+= Abfrage
+G (Get)
+A (Add)
+= Abfragen
+Erfassen
+Mutieren
+A* (Add)
+= Abfragen
+Erfassen
+Mutieren*
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+D (Delete)
+D* (Delete)
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+P (Polizeiindex)
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+* = nur Daten gleiche Organisationseinheit
+
+34
+
+Intranet
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+fedpol – Internationale Polizeikooperation (IPK)
+C IPK
+Operative Polizeikooperation (User)
+Operative Polizeikooperation (Superuser)
+Einsatzzentrale (User)
+Einsatzzentrale (Superuser)
+Strategie (AC, FBL, MA)
+Führungsunterstützung FU
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+360.2
+
+JANUS-Verordnung
+
+Zugriffsmatrix JANUS
+System zur Unterstützung der Ermittlungen der Kantone im Bereich ihrer Strafverfolgungskompetenzen (Art. 13 BPI)
+
+35
+
+Auswertung JO
+(intern)
+
+Analyse
+(mit Analyse-Tool)
+
+Mail
+
+Polizeiliche
+Informationen
+
+Intranet
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+fedpol – Dienste (DST)
+Polizeisysteme (EDV-AnalytikerIn)
+Fachbereich Hooliganismus
+Zentralstellen Sprengstoff, Pyrotechnik und Waffen
+KILA
+fedpol – Bundessicherheitsdienst (BSD)
+AC, RedaktorIn
+C + MA GELA
+C + MA SMAV, SAB, SIBEL
+fedpol – Stab
+DatenschutzberaterIn + Stv
+Rechtsdienst
+C + MA MROS
+NDB
+Auswertung / Analyse
+Ausländerdienst
+Datenerfassung / Triage
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+D
+–
+–
+–
+
+D
+G
+–
+–
+
+G
+G
+–
+–
+
+G
+–
+–
+–
+
+D
+A
+A
+A
+
+D
+G
+G
+G
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+G
+P
+P
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+G
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+P
+P
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+Auswertung JO
+(intern)
+
+Analyse
+(mit Analyse-Tool)
+
+Mail
+
+Polizeiliche
+Informationen
+
+–
+P
+P
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+Legende:
+G (Get)
+= Abfrage
+= Abfragen
+Erfassen
+Mutieren
+A (Add)
+A* (Add)
+= Abfragen
+Erfassen
+Mutieren*
+D (Delete)
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+D* (Delete)
+P (Polizeiindex)
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+* = nur Daten gleiche Organisationseinheit
+
+36
+
+Intranet
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+C + MA NDB
+DatenschutzberaterIn NDB
+Bereich Sicherheit
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+360.2
+
+JANUS-Verordnung
+
+Zugriffsmatrix JANUS
+System zur Unterstützung der Ermittlungen der Kantone im Bereich ihrer Strafverfolgungskompetenzen (Art. 13 BPI)
+
+37
+
+Auswertung JO
+(intern)
+
+Analyse
+(mit Analyse-Tool)
+
+Mail
+
+Polizeiliche
+Informationen
+
+Intranet
+
+Detail
+Journal
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+ISC – EJPD
+SystementwicklerIn
+Kantonale Polizeikorps der Schweiz
+JANUS-SuperuserIn
+MA Polizeikorps
+AnalystIn
+AssistentIn Polizeikorps
+Übrige MA Polizeikorps (IT, Sekr. etc.)
+Log. + Admin. Unterstützung
+Kantonaler Webredaktor/-iIn
+Andere Behörden
+UR + Stawa Bund
+UR + Stawa Kantone
+Überwachung Post- und Fernmeldeverkehr ÜPF (ISC-EJPD)
+Bundesamt für Justiz BJ,
+Direktionsbereich Intern. Rechtshilfe
+Grenzwachtkorps und Zollorgane
+Sektion Operationen, Kdo GWK
+Einsatzzentralen, Reg. Kdos GWK
+Planung und Einsatz, Reg Kdo GWK
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+D
+
+G
+
+D
+
+D
+
+G
+
+D
+
+A
+
+–
+
+D*
+A*
+A*
+A*
+–
+P
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+D*
+A*
+A*
+A*
+–
+–
+–
+
+G
+G
+G
+G
+–
+–
+–
+
+G
+–
+G
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+–
+D*
+
+P
+P
+–
+–
+
+–
+–
+–
+–
+
+G
+G
+–
+–
+
+G
+G
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+A
+A
+A
+A
+
+G
+G
+–
+–
+
+P
+P
+P
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+A
+A
+A
+
+G
+G
+G
+
+360.2
+
+Polizeikoordination und Dienstleistungen
+
+Detail
+Journal
+
+Auswertung JO
+(intern)
+
+Analyse
+(mit Analyse-Tool)
+
+Mail
+
+Polizeiliche
+Informationen
+
+Intranet
+
+P
+P
+P
+P
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+D*
+G
+
+Legende:
+G (Get)
+= Abfrage
+= Abfragen
+Erfassen
+Mutieren
+A (Add)
+A* (Add)
+= Abfragen
+Erfassen
+Mutieren*
+D (Delete)
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+D* (Delete)
+P (Polizeiindex)
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+* = nur Daten gleiche Organisationseinheit
+
+38
+
+AN
+
+Detail
+Telefonkontrolle
+
+JO
+
+Auswertung PV
+(intern)
+
+Verbindungsbüro/CCPD, GWK
+Appl.- u. Prozessverantw. Kdo GWK
+Zentralstelle Zollfahndung, OZD
+Sektion Zollfahndung, Zollkreisdirektion
+WebredaktorIn GWK
+MitarbeiterIn
+
+PV
+
+Personalien
+und Vorgänge
+
+Stelle
+
+360.2
+
+JANUS-Verordnung
+
+Zugriffsmatrix JANUS
+System zur Unterstützung der Ermittlungen der Kantone im Bereich ihrer Strafverfolgungskompetenzen (Art. 13 BPI)
+
+Abgabe an
+Bundesarchiv
+
+BAR
+
+G*
+–
+
+–
+–
+
+G*
+–
+
+–
+D*
+
+G
+D
+–
+G
+–
+
+D
+G
+–
+G
+–
+
+G
+D
+D
+G
+–
+
+–
+G
+–
+–
+D
+
+D
+
+D
+
+D
+
+D
+
+Legende:
+G (Get)
+= Abfrage
+A (Add)
+= Abfragen
+Erfassen
+Mutieren
+= Abfragen
+Erfassen
+Mutieren*
+A* (Add)
+D (Delete)
+= Abfragen
+Erfassen
+Mutieren
+Löschen
+D* (Delete)
+= Abfragen
+Erfassen
+Mutieren*
+Löschen*
+= Abfrage via Polizeiindex, Zugriff eingeschränkt auf Personalien PV
+P (Polizeiindex)
+* = nur Daten gleiche Organisationseinheit
+
+39
+
+KONTR
+Datenkontrolle
+
+ADMIN
+
+BenutzerVerwaltung
+
+Kantonale Polizeikorps der Schweiz
+Kant. DatenschutzberaterIn + Stv
+Archivar Kant. Polizeikorps
+fedpol
+JANUS ProjektleiterIn + -administratorIn
+C + Stv Kontrolldienst KJI
+MA Kontrolldienst KJI
+DatenschutzberaterIn + Stv
+Archivar fedpol
+ISC-EJPD
+SystementwicklerIn
+
+PROT
+Protokollierung
+
+Stelle
+
+360.2
+
+40
+
+Polizeikoordination und Dienstleistungen
