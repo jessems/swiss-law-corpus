@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/173079/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/173080/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -81,8 +81,9 @@ ainsi que le calendrier.
 5 Le Conseil d'Etat arrête le plan de mesures OPair dans le cadre de l'adoption de la stratégie globale de protection de l'air.
 Art. 6 Comité de pilotage de la politique de protection de l'air
 1 Le comité de pilotage de la politique de protection de l'air (ci-après : comité de pilotage) est composé des directeurs généraux ou directrices générales de l'office de l'environnement,
-de la direction générale de la mobilité, de l'office de l'urbanisme, de la direction générale de la santé, de la direction générale des affaires économiques ainsi que du directeur du service
-de la sécurité civile. Il est présidé par le directeur général de l'office de l'environnement. Le service de l’air, du bruit et des rayonnements non ionisants (3) en assure le secrétariat.
+de l’office cantonal de l’énergie, de la direction générale de la mobilité, de l'office de l'urbanisme, de la direction générale de la santé, de la direction générale des affaires économiques
+ainsi que du directeur général de l'office cantonal de la protection de la population et des affaires militaires. Il est présidé par le directeur général de l'office de l'environnement. Le
+service de l’air, du bruit et des rayonnements non ionisants en assure le secrétariat.(4)
 2 Le comité de pilotage élabore la stratégie globale de protection de l'air ainsi que le plan de mesures OPair avec le soutien du service de l’air, du bruit et des rayonnements non
 ionisants(3). Dans ce cadre, le comité de pilotage sollicite les préavis nécessaires des départements et des services de l'administration cantonale, des établissements de droit public
 chargés par la suite d'exécuter les mesures ainsi que des communes ou des associations concernées.
@@ -98,8 +99,8 @@ l'ordonnance fédérale) fournissent annuellement au comité de pilotage les bil
 Chapitre IV Missions du service de l’air, du bruit et des rayonnements non ionisants(3)
 Art. 7 Missions du service de l’air, du bruit et des rayonnements non ionisants (3)
 1 Le service de l’air, du bruit et des rayonnements non ionisants (3) du département chargé de l'environnement est le service spécialisé en matière de protection de l'air, les
-compétences en la matière attribuées à d'autres services étant réservées.
 
+compétences en la matière attribuées à d'autres services étant réservées.
 2 Le service de l’air, du bruit et des rayonnements non ionisants (3) est notamment chargé :
 a) d'émettre les préavis requis dans le cadre de procédures de demandes d'autorisation de construire, d'aménager ou d'exploiter, d'autorisations énergétiques, d'études d'impact
 sur l'environnement ou d'études stratégiques pour assurer que les installations ou les constructions projetées soient conformes aux valeurs limites de l'ordonnance fédérale et
@@ -117,22 +118,23 @@ h) de participer à l'élaboration de la stratégie globale de protection de l'a
 
 Chapitre V Emissions
 Section 1 Véhicules et infrastructures destinées aux transports
-Art. 8 Limitation préventive des émissions dues aux véhicules
-L'office cantonal des automobiles et de la navigation ainsi que la gendarmerie veillent à ce que les mesures fixées par la législation sur la circulation routière et sur la navigation, en
-matière de limitation des émissions des véhicules, soient respectées et correctement appliquées.
+Art. 8 (4) Limitation préventive des émissions dues aux véhicules
+L'office cantonal des véhicules ainsi que la gendarmerie veillent à ce que les mesures fixées par la législation sur la circulation routière et sur la navigation, en matière de limitation des
+émissions des véhicules, soient respectées et correctement appliquées.
 Art. 9 Limitation préventive des émissions dues aux infrastructures destinées aux transports
 Pour les infrastructures destinées aux transports, l'autorité compétente, sur préavis du service de l’air, du bruit et des rayonnements non ionisants (3), ordonne que soient prises toutes
 les mesures de limitation préventives des émissions dues au trafic que la technique et l'exploitation permettent et qui sont économiquement supportables.
 
 Section 2 Installations stationnaires
 Art. 10 Limitation préventive des émissions (autorisation)
-1 Conformément à l'article 13F du règlement d'application de la loi sur l'énergie, du 31 août 1988, la mise en place, le renouvellement ou la transformation d'installations productrices
-d'électricité alimentées en combustibles sont soumis à autorisation délivrée par le service de l'énergie, sur préavis du service de l’air, du bruit et des rayonnements non ionisants(3) :
+1 Conformément à l’article 13F du règlement d’application de la loi sur l’énergie, du 31 août 1988, la mise en place, le renouvellement ou la transformation d’installations productrices
+d’électricité alimentées en combustibles sont soumis à autorisation délivrée par l’office cantonal de l’énergie, sur préavis du service de l’air, du bruit et des rayonnements non
+ionisants :(4)
 a) dès une puissance électrique de 300 kW;
 b) dès une puissance électrique de 30 kW pour les combustibles d'origine renouvelable visés par le plan de mesures OPair.
-2 Conformément à l'article 13J du règlement d'application de la loi sur l'énergie, du 31 août 1988, la mise en place, le renouvellement ou la transformation d'installations stationnaires
-productrices de chaleur alimentées en combustibles d'origine renouvelable sont soumis à autorisation délivrée par le service de l'énergie, sur préavis du service de l’air, du bruit et des
-rayonnements non ionisants(3) :
+2 Conformément à l’article 13J du règlement d’application de la loi sur l’énergie, du 31 août 1988, la mise en place, le renouvellement ou la transformation d’installations stationnaires
+productrices de chaleur alimentées en combustibles d’origine renouvelable sont soumis à autorisation délivrée par l’office cantonal de l’énergie, sur préavis du service de l’air, du bruit et
+des rayonnements non ionisants :(4)
 a) dès une puissance thermique de 1 MW;
 b) dès une puissance thermique de 70 kW pour les combustibles visés par le plan de mesures OPair.
 3 Pour formuler son préavis dans le cadre des alinéas 1, lettre b, et 2, lettre b, le service de l’air, du bruit et des rayonnements non ionisants (3) tient compte notamment de la qualité de
@@ -187,9 +189,9 @@ Art. 15 Installations stationnaires des entreprises
 et d, de l'ordonnance fédérale, relèvent de la compétence du service de l'environnement des entreprises qui autorise les nouvelles installations, à l'exception des installations dans les
 établissements publics qui sont du ressort du service de l’air, du bruit et des rayonnements non ionisants(3).(2)
 2 Le service de l'environnement des entreprises statue également sur les mesures et le contrôle de la limitation préventive des émissions, ainsi que sur l'octroi d'autorisations
+
 d'aménager ou sur l'assainissement d'installations stationnaires des entreprises, à l'exception des installations dans les établissements publics, qui sont du ressort du service de l’air, du
 bruit et des rayonnements non ionisants(3).(2)
-
 3 En cas d'émissions importantes, il requiert un préavis du service de l’air, du bruit et des rayonnements non ionisants (3).
 Art. 16 Emissions des chantiers
 La limitation préventive des émissions et/ou la mise en conformité des chantiers au sens des articles 19a et 19b de l'ordonnance fédérale, du chiffre 88 de l'annexe 2 et du chiffre 3 de
@@ -270,8 +272,8 @@ Art. 27 Sanctions
 Section 2 Recouvrement des frais
 Art. 28 Emoluments
 1 Les autorités compétentes peuvent percevoir un émolument pour les décisions, prestations et mesures découlant du présent règlement.
-2 Le Conseil d'Etat arrête le tarif des émoluments par voie de règlements séparés.
 
+2 Le Conseil d'Etat arrête le tarif des émoluments par voie de règlements séparés.
 Art. 29 Frais des travaux d'office
 1 Les frais résultant de l'exécution de travaux d'office sont mis à la charge des intéressés par la notification d'un bordereau par les départements respectifs des autorités compétentes.
 2 Ce bordereau peut être frappé d'un recours, conformément aux dispositions du présent règlement.
@@ -315,7 +317,10 @@ Modifications :
 3. n.t. : Remplacement de « service de protection de l’air » et de « service de protection contre le bruit et les rayonnements non ionisants » par « service de l’air, du bruit et
 des rayonnements non ionisants » : 1/b, 6/1, 6/2, chap. IV, art. 7 (note), 7/1, 7/2, 9, 10/1, 10/2, 10/3, 12/1, 14/1, 14/3, 14/4b, 14/5, 15/1, 15/2, 15/3, 16, 17/3, 18/1, 20/1, 20/2,
 22/2, 23/3
+4. n.t. : 6/1, 8, 10/1 phr. 1, 10/2 phr. 1
 
 06.06.2012 13.06.2012
 31.10.2012 07.11.2012
 07.11.2012 14.11.2012
+
+19.12.2012 01.01.2013
