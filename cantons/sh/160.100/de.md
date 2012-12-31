@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "160.100"
 title: "Gesetz über die vom Volke vorzunehmenden Abstimmungen und Wahlen sowie über die Ausübung der Volksrechte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/71055/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/71056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14073"
 format: "pdf"
 ---
@@ -142,12 +142,14 @@ Die von den Gemeinden in Ausführung des Gemeindegesetzes Reglemente der
 gefassten Beschlüsse über die Vornahme der Wahlen in Ver- Gemeinden
 sammlungen oder durch die Urne und die Übertragung von Wahlen und Beschlüssen an die Gemeinderäte und die Einwohnerräte
 sind dem Regierungsrat zur Kenntnis zu bringen.
-24)
+37)
 
 Art. 4
-Stimm- und wahlberechtigt in Kantons- und Gemeindeangelegen- Stimm- und
-heiten sind alle im Kanton wohnhaften mündigen Schweizerbürger. Wahlrecht
-Ausgeschlossen ist, wer wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.
+Stimm- und wahlberechtigt im Sinne von Art. 23 Abs. 1 der Kan- Stimm- und
+tonsverfassung sind alle im Kanton wohnhaften volljährigen Wahlrecht
+Schweizerinnen und Schweizer. Ausgeschlossen sind Personen,
+die wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person
+vertreten werden.
 Art. 5
 
 26)
@@ -171,7 +173,7 @@ Bundesrecht Stimmberechtigten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
+1/2013
 
 3
 
@@ -1108,9 +1110,10 @@ hat.
 Art. 78bis
 1 Jede Initiative kann vom Urheber oder von der Mehrheit des Initiativkomitees zurückgezogen werden.
 2
-Der Rückzug ist zulässig, bis der Regierungsrat die Volksabstimmung über das Initiativbegehren festgesetzt hat. Weist eine Initiative die Form der allgemeinen Anregung auf und stimmt ihr der
+Der Rückzug ist zulässig, bis der Regierungsrat die Volksabstimmung über das Initiativbegehren festgesetzt hat. Weist eine
+Initiative die Form der allgemeinen Anregung auf und stimmt ihr
 28)
-Kantonsrat
+der Kantonsrat
 zu, so ist der Rückzug bis zum Zustimmungsbeschluss zulässig.
 24)
 
@@ -1263,7 +1266,7 @@ April 2009 (Amtsblatt 2008, S. 1591, 2009, S. 290); von der Bundeskanzlei genehm
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 23
 
@@ -1276,6 +1279,8 @@ genehmigt am 13. Oktober 2010.
 2011 (Amtsblatt 2010, S. 993, S. 1808); von der Bundeskanzlei genehmigt am 13. Oktober 2010.
 36) Eingefügt durch G vom 5. Juli 2010, in Kraft getreten am 1. Januar
 2011 (Amtsblatt 2010, S. 993, S. 1808); von der Bundeskanzlei genehmigt am 13. Oktober 2010.
+37) Fassung gemäss G vom 21. November 2011, in Kraft getreten am
+1. Januar 2013 (Amtsblatt 2011, S. 1591, Amtsblatt 2012, S. 320).
 
 24
 
