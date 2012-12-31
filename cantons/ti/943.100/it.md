@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "943.100"
 title: "Legge sui campeggi"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/100407/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/100416/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19589"
 format: "pdf"
 ---
@@ -19,137 +19,178 @@ DELLA REPUBBLICA E CANTONE TICINO
 
 visto il messaggio 11 marzo 2003 n. 5369 del Consiglio di Stato;
 visto il rapporto 14 gennaio 2004 n. 5369 R della Commissione della legislazione,
-d e c r e t a :
+decreta:
 Capitolo I
 Norme generali e definizioni
 
 Scopo
 Art. 1
 
-La presente legge disciplina l'utilizzazione delle aree destinate a campeggio.
+La presente legge disciplina l’utilizzazione delle aree destinate a campeggio.
 
 Principio
-1È possibile campeggiare unicamente nelle aree autorizzate destinate a
+1È possibile campeggiare unicamente nelle aree autorizzate destinate a campeggio.
 Art. 2
-campeggio.
-2Fa eccezione al principio di cui al cpv. 1 l'attendamento a scopo di bivacco in montagna.
+2Fa eccezione al principio di cui al cpv. 1 l’attendamento a scopo di bivacco in montagna.
 Campeggiare; definizione
+1
 Art. 3
-È considerato «campeggiare» la sosta ed il pernottamento temporaneo, al di fuori
-del proprio domicilio utilizzando installazioni mobili quali tende, «roulottes», «motorhomes».
+Sono considerati «campeggiare» la sosta e il pernottamento temporaneo al di fuori del
+proprio domicilio, utilizzando in particolare installazioni mobili quali tende, «roulottes»,
+«motorhomes».
 Installazioni mobili
-1Nei campeggi è ammesso unicamente lo stazionamento di installazioni mobili, che
+2
+1Nei campeggi, è ammesso unicamente lo stazionamento di installazioni mobili, che
 Art. 4
-durante il periodo di permanenza non possono restare inoccupate per più di tre giorni
+durante il periodo di permanenza non possono restare inoccupate per più di cinque giorni
 consecutivi.
-2Il Consiglio di Stato in casi eccezionali e per un periodo transitorio può prolungare sino a
-cinque giorni il periodo stabilito dal cpv. 1.
+Rimane riservato quanto previsto dall’art. 4a.
+2Il Consiglio di Stato, in casi eccezionali e per un periodo transitorio, può prolungare sino a sette
+giorni il periodo stabilito dal cpv. 1.
+Installazioni fisse
+3
+1Nei campeggi di vacanza è possibile riservare una porzione dell’area attrezzata e
+Art. 4a
+destinata stabilmente al soggiorno di ospiti all’installazione di bungalow fissi (costruzioni leggere o
+prefabbricati) di proprietà dei campeggi.
+2Quest’area deve risultare complementare rispetto alla parte rimanente del campeggio e,
+unitamente a quella per le installazioni mobili inoccupate per più giorni, non deve superare la
+percentuale fissata dall’art. 8 della legge.
 Tipi di campeggio; definizioni
 1I campeggi si distinguono in campeggi di vacanza e occasionali.
 Art. 5
-2Sono campeggi di vacanza le aree attrezzate e destinate stabilmente al soggiorno di ospiti
-per periodi di riposo e di svago.
-3Sono campeggi occasionali le aree non attrezzate adibite eccezionalmente a tale scopo per
-una durata limitata.
+2Sono campeggi di vacanza le aree attrezzate e destinate stabilmente al soggiorno di ospiti per
+periodi di riposo e di svago.
+3Sono campeggi occasionali le aree non attrezzate adibite eccezionalmente a tale scopo per una
+durata limitata.
 Capitolo II
 Condizioni e norme di sistemazione
 Zone riservate a campeggio
-1I campeggi sono ammessi solo in zone riservate a tale scopo da un piano
+1I campeggi sono ammessi solo in zone riservate a tale scopo da un piano regolatore
 Art. 6
-regolatore comunale o piano di utilizzazione cantonale.
+comunale o piano di utilizzazione cantonale.
+1
+
+Art. modificato dala L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
+Art. modificato dala L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
+3
+Art. introdotto dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
+2
+
+1
+
 2Fanno eccezione a questo principio i campeggi occasionali.
+
 Domanda di costruzione
-1Alla domanda di costruzione dev'essere allegato un piano globale con illustrazioni
+1Alla domanda di costruzione dev’essere allegato un piano globale con illustrazioni
 Art. 7
-dettagliate della sistemazione, dell'organizzazione e dell'equipaggiamento del campeggio
-nonché un rapporto tecnico esplicativo.
+dettagliate della sistemazione, dell’organizzazione e dell’equipaggiamento del campeggio nonché
+un rapporto tecnico esplicativo.
 2Il regolamento stabilisce le modalità e precisa il contenuto del piano globale.
 Permanenza prolungata
+4
 Art. 8
-Quando il piano globale di cui all'art. 7 cpv. 1 lo prevede è possibile destinare
-un'area del campeggio, non superiore al 30% del numero dei posti totali, allo stazionamento di
-installazioni mobili che possono restare inoccupate per più giorni.
+Quando il piano regolatore e il piano globale di cui all’art. 7 cpv. 1 lo prevedono è
+possibile destinare un’area del campeggio, non superiore al 30% del numero dei posti totali, allo
+stazionamento di installazioni mobili che possono restare inoccupate per più giorni o di
+installazioni fisse ai sensi dell’art. 4a.
 Costruzioni o impianti permanenti
 Art. 9
-Costruzioni o impianti permanenti sono ammessi solo se necessari o compatibili
-
-per l'esercizio del campeggio e se conformi alla funzione prevista per la zona di utilizzazione.
+Costruzioni o impianti permanenti sono ammessi solo se necessari o compatibili per
+l’esercizio del campeggio e se conformi alla funzione prevista per la zona di utilizzazione.
 Capienza massima
 Art. 10
 La capienza massima in posti tenda, «roulottes», «motorhomes» è stabilita dal
-regolamento tenendo conto dell'ubicazione del campeggio.
+regolamento tenendo conto dell’ubicazione del campeggio.
 Aree di svago
-1Ogni campeggio deve disporre di aree libere comuni per l'attività di svago e di
+1Ogni campeggio deve disporre di aree libere comuni per l’attività di svago e di riposo
 Art. 11
-riposo degli ospiti.
-2Il regolamento ne fissa le superfici minime tenendo conto dell'ubicazione del campeggio.
+degli ospiti.
+2Il regolamento ne fissa le superfici minime tenendo conto dell’ubicazione del campeggio.
 Chiusura temporanea
 1Durante la chiusura temporanea del campeggio i posti tenda, «roulottes» e
 Art. 12
-«motorhomes» devono essere liberi; è riservata comunque la possibilità del deposito di
-«roulottes» e «motorhomes» sull'area adibita a questo scopo ed indicata sul piano globale.
-2Il Municipio competente può concedere, di volta in volta, deroghe a quanto prescritto al cpv.
-1 qualora siano date suﬃcienti garanzie riguardo al mantenimento delle «roulottes» e
+«motorhomes» devono essere liberi; restano riservate la possibilità del deposito di «roulottes» e
+«motorhomes» sull’area adibita a questo scopo e indicata sul piano globale, così come le
+5
+installazioni fisse di cui all’art. 4a.
+2Il Municipio competente può concedere, di volta in volta, deroghe a quanto prescritto al cpv. 1
+qualora siano date sufficienti garanzie riguardo al mantenimento delle «roulottes» e
 «motorhomes» in installazioni mobili.
 Capitolo III
 Apertura ed esercizio
 Autorizzazione
-1L'apertura e l'esercizio di un campeggio sono soggetti ad un'autorizzazione
+1L’apertura e l’esercizio di un campeggio sono soggetti ad un’autorizzazione rilasciata
 Art. 13
-rilasciata dal Municipio, che sente preliminarmente, limitatamente ai campeggi occasionali, il
-Dipartimento del territorio.
+dal Municipio, che sente preliminarmente, limitatamente ai campeggi occasionali, il Dipartimento
+del territorio.
 2Il regolamento stabilisce le modalità ed il contenuto della domanda.
 Requisiti del titolare
-1Il titolare dell'autorizzazione, rispettivamente il rappresentante delle persone
+1Il titolare dell’autorizzazione, rispettivamente il rappresentante delle persone giuridiche
 Art. 14
-giuridiche o unione di persone, dev'essere solvibile e non condannato alla pena detentiva o
-alla pena pecuniaria per reati intenzionali a meno che la condanna non sia eliminata dal
-casellario giudiziale.[1]
+o unione di persone, dev’essere solvibile e non condannato alla pena detentiva o alla pena
+pecuniaria per reati intenzionali a meno che la condanna non sia eliminata dal casellario
+6
+giudiziale.
 2Il Municipio può assumere presso uffici pubblici ulteriori informazioni.
 Assicurazione obbligatoria
 Art. 15
-Il titolare deve stipulare un'assicurazione per le conseguenze derivanti dalla
+Il titolare deve stipulare un’assicurazione per le conseguenze derivanti dalla
 responsabilità civile. Il regolamento stabilisce le prestazioni minime.
 Requisiti del gerente
-1Il gerente, in proprio o per conto del titolare, deve possedere i requisiti indicati
+4
+
+Art. modificato dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
+Cpv. modificato dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
+6
+Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21.
+5
+
+2
+
+1Il gerente, in proprio o per conto del titolare, deve possedere i requisiti indicati per il
 Art. 16
-per il titolare.
-2Il gerente per conto del titolare dev'essere legato a quest'ultimo da un contratto di lavoro.
+titolare.
+2Il gerente per conto del titolare dev’essere legato a quest’ultimo da un contratto di lavoro.
+
 Chiusura temporanea o definitiva
 e riapertura stagionale
 Art. 17
-La chiusura temporanea o deﬁnitiva e la riapertura stagionale di un campeggio
-devono essere tempestivamente notificate al Municipio.
+La chiusura temporanea o definitiva e la riapertura stagionale di un campeggio devono
+essere tempestivamente notificate al Municipio.
 Sospensione provvisoria
 Art. 18
-L'autorizzazione può essere sospesa, qualora non siano adempiuti i requisiti di
-legge o di regolamento per l'ottenimento della stessa o quando intervengano
-temporaneamente situazioni di pericolo.
-Estinzione dell'autorizzazione
+L’autorizzazione può essere sospesa, qualora non siano adempiuti i requisiti di legge o
+di regolamento per l’ottenimento della stessa o quando intervengano temporaneamente situazioni
+di pericolo.
+Estinzione dell’autorizzazione
+7
+1L’autorizzazione si estingue:
 Art. 19
-L'autorizzazione si estingue:
-a) con la morte del titolare o lo scioglimento della persona giuridica o la divisione dell'unione
-di persone;
+a) con la morte del titolare o lo scioglimento della persona giuridica o la divisione dell’unione di
+persone;
 b) con la rinuncia del titolare;
 c) con la revoca.
+2In caso di estinzione dell’autorizzazione ogni struttura fissa, con particolare riferimento
+all’installazione di bungalow, deve essere rimossa e la situazione iniziale dei fondi ripristinata
+conformemente allo stato degli stessi prima della realizzazione del campeggio.
+3L’obbligo di rimozione si estende anche a tutte le infrastrutture direttamente correlate, come, in
+particolare, i viali d’accesso e le canalizzazioni.
 Capitolo IV
 Prescrizioni di polizia, di igiene e di sicurezza
 Obblighi del gerente
-1
-
-1Il gerente è responsabile del mantenimento dell'ordine, della tutela, della
+1Il gerente è responsabile del mantenimento dell’ordine, della tutela, della moralità,
 Art. 20
-moralità, dell'igiene e della sicurezza del campeggio.
+dell’igiene e della sicurezza del campeggio.
 2Egli è tenuto in particolare:
 a) ad effettuare le notifiche prescritte dal regolamento;
-b) a tenere un piano aggiornato dell'area occupata dai campeggiatori.
-
-Limite d'età
+b) a tenere un piano aggiornato dell’area occupata dai campeggiatori.
+Limite d’età
 Art. 21
-I giovani d'età inferiore ai 16 anni possono essere ammessi nei campeggi se
+I giovani d’età inferiore ai 16 anni possono essere ammessi nei campeggi se
 accompagnati da persone maggiorenni che si rendano garanti del loro comportamento. Per i
-giovani dai 14 ai 16 anni l'accompagnamento può essere sostituito da un'autorizzazione
-scritta dai genitori.
+giovani dai 14 ai 16 anni l’accompagnamento può essere sostituito da un’autorizzazione scritta dai
+genitori.
 Servizi igienici
 1Il campeggio deve disporre di servizi igienici sufficienti.
 Art. 22
@@ -161,51 +202,53 @@ possono:
 a) ispezionare i campeggi;
 b) verificare i dati personali di chi si trova;
 c) allontanare i campeggiatori che provocano disordini.
-2Il titolare rispettivamente il gerente presta la sua collaborazione agli agenti di polizia e ai
-preposti ai controlli designati dalle autorità cantonali, comunali e dagli Enti turistici.
+2Il titolare rispettivamente il gerente presta la sua collaborazione agli agenti di polizia e ai preposti
+ai controlli designati dalle autorità cantonali, comunali e dagli Enti turistici.
 Capitolo V
 Tasse
 Tassa di rilascio
+7
+
+Art. modificato dalla L 25.9.2012; in vigore dal 1.1.2013 - BU 2012, 553.
+
+3
+
 Art. 24
-Per il rilascio dell'autorizzazione è prelevata una tassa da un minimo di fr. 200.-- ad
-un massimo di fr. 5000.-- secondo il genere e l'importanza del campeggio.
-Tassa d'esercizio
+Per il rilascio dell’autorizzazione è prelevata una tassa da un minimo di fr. 200.-- ad un
+massimo di fr. 5000.-- secondo il genere e l’importanza del campeggio.
+Tassa d’esercizio
 Art. 25
-Per l'esercizio del campeggio è prelevata inoltre una tassa annua da un minimo di
-fr. 400.-- ad un massimo di fr. 4000.-- secondo il genere, l'importanza e la durata di apertura
-annua del campeggio.
+Per l’esercizio del campeggio è prelevata inoltre una tassa annua da un minimo di fr.
+400.-- ad un massimo di fr. 4000.-- secondo il genere, l’importanza e la durata di apertura annua
+del campeggio.
 Tassa campeggio occasionale
 Art. 26
-Per l'esercizio di un campeggio occasionale è prelevata una tassa variante tra i fr.
-50.- ed i fr. 500.--. Le associazioni a carattere sociale possono beneficiare dell'esenzione.
+Per l’esercizio di un campeggio occasionale è prelevata una tassa variante tra i fr. 50.ed i fr. 500.--. Le associazioni a carattere sociale possono beneficiare dell’esenzione.
 Capitolo VI
 Sanzioni
 Multa
 Art. 27
-Le infrazioni alla presente legge ed al suo regolamento sono punite dal Municipio
-con una multa da un minimo di fr. 50.-- ad un massimo di fr. 10'000.-- giusta le norme della
-Legge organica comunale.
+Le infrazioni alla presente legge ed al suo regolamento sono punite dal Municipio con
+una multa da un minimo di fr. 50.-- ad un massimo di fr. 10'000.-- giusta le norme della Legge
+organica comunale.
 Sospensione
 Art. 28
-L'autorizzazione può essere sospesa in ogni tempo e per un periodo massimo di tre
+L’autorizzazione può essere sospesa in ogni tempo e per un periodo massimo di tre
 mesi:
-a)
-quando il titolare o il gerente contravvengono gravemente o ripetutamente alle norme
-della presente legge o del regolamento di applicazione;
+a) quando il titolare o il gerente contravvengono gravemente o ripetutamente alle norme della
+presente legge o del regolamento di applicazione;
 b) quando il titolare non ha effettuato il pagamento della tassa.
 Revoca
 Art. 29
-L'autorizzazione deve essere revocata:
+L’autorizzazione deve essere revocata:
 a) quando, per ottenerla, sono state date indicazioni inveritiere;
-b)
-quando, dopo un provvedimento di sospensione, si persiste o si ricade nella stessa
-infrazione per la quale era stata sospesa l'autorizzazione o non si provvede a rimuovere il
-motivo che ha causato la sospensione.
+b) quando, dopo un provvedimento di sospensione, si persiste o si ricade nella stessa infrazione
+per la quale era stata sospesa l’autorizzazione o non si provvede a rimuovere il motivo che ha
+causato la sospensione.
 Autorità di ricorso
-1Contro le decisioni del Municipio l'interessato può ricorrere nel termine di 15
+1Contro le decisioni del Municipio l’interessato può ricorrere nel termine di 15 giorni al
 Art. 30
-
-giorni al Consiglio di Stato.
+Consiglio di Stato.
 2Contro le decisioni del Consiglio di Stato è data facoltà di ricorso nel termine di 15 giorni al
 Tribunale cantonale amministrativo.
 Capitolo VII
@@ -214,11 +257,15 @@ Norma abrogativa
 Art. 31
 La presente legge abroga la legge sui campeggi del 16 aprile 1985.
 Entrata in vigore
-1Decorsi i termini per l'esercizio del diritto di referendum, la presente legge è
+1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 32
-pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa l'entrata in vigore.[2]
+nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa l’entrata in vigore. 8
+
 Pubblicata nel BU 2004, 199.
 
-[1] Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 21.
-[2] Entrata in vigore: 1° giugno 2004 - BU 2004, 202.
+8
+
+Entrata in vigore: 1° giugno 2004 - BU 2004, 202.
+
+4
