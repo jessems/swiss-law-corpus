@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "416.1"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2010-05-01"
-source: "https://zh.odat.ch/cc/416.1-069.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/416.1-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22000"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,7 +20,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Stipendienrechtlicher Wohnsitz – a. Abgeleiteter
 
-<sup>1</sup> Der stipendienrechtliche Wohnsitz einer Person in Ausbildung befindet sich im Kanton, wenn ihre Eltern hier zivilrechtlichen Wohnsitz haben. Ist die Person in Ausbildung bevormundet, ist der Sitz der zuletzt zuständigen Vormundschaftsbehörde massgebend.
+<sup>1</sup> Der stipendienrechtliche Wohnsitz einer Person in Ausbildung befindet sich im Kanton, wenn ihre Eltern hier zivilrechtlichen Wohnsitz haben. Ist die Person in Ausbildung bevormundet oder umfassend verbeiständet, ist der Sitz der zuletzt zuständigen Kindes- und Erwachsenenschutzbehörde massgebend.[^3]
 
 <sup>2</sup> Haben die Eltern der Person in Ausbildung keinen gemeinsamen Wohnsitz, so ist der Wohnsitz des bisherigen oder letzten Inhabers der elterlichen Sorge massgebend oder, bei gemeinsamer elterlicher Sorge, der Wohnsitz desjenigen Elternteils, unter dessen Obhut das Kind hauptsächlich steht oder zuletzt stand.
 
@@ -30,7 +30,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 2 b. Selbstständiger
 
-<sup>1</sup> Mündige Personen begründen einen stipendienrechtlichen Wohnsitz im Kanton, wenn sie nach abgeschlossener Erstausbildung während zweier Jahre
+<sup>1</sup> Volljährige Personen begründen einen stipendienrechtlichen Wohnsitz im Kanton, wenn sie nach abgeschlossener Erstausbildung während zweier Jahre[^3]
 
 - a. ununterbrochen im Kanton zivilrechtlichen Wohnsitz hatten,
 - b. dabei aufgrund eigener Erwerbstätigkeit finanziell unabhängig waren und
@@ -60,7 +60,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 5 Aufenthalt in der Schweiz
 
-Hält sich eine Ausländerin oder ein Ausländer ohne Aufenthaltsrecht oder zu Ausbildungszwecken in der Schweiz auf, wird diese Zeit nicht an den ununterbrochenen Aufenthalt im Sinne von § 17 Abs. 1 des Bildungsgesetzes[^3] angerechnet.
+Hält sich eine Ausländerin oder ein Ausländer ohne Aufenthaltsrecht oder zu Ausbildungszwecken in der Schweiz auf, wird diese Zeit nicht an den ununterbrochenen Aufenthalt im Sinne von § 17 Abs. 1 des Bildungsgesetzes[^4] angerechnet.
 
 ###### § 6 Darlehen
 
@@ -166,7 +166,7 @@ Beiträge werden ausgerichtet, wenn
 
 ###### § 18 Beitragsberechtigte Abschlüsse – a. Erster ordentlicher Abschluss auf Tertiärstufe
 
-<sup>1</sup> Als erster ordentlicher Abschluss im Sinne von § 16 Abs. 2 des Bildungsgesetzes[^3] gelten:
+<sup>1</sup> Als erster ordentlicher Abschluss im Sinne von § 16 Abs. 2 des Bildungsgesetzes[^4] gelten:
 
 - a. das Lizenziat oder das reguläre Abschlussdiplom einer höheren Fachschule, einer Fachhochschule oder einer universitären Hochschule,
 - b. der Master bei gestuften Ausbildungsgängen, die in einen Bachelor und einen Master aufgeteilt sind, wobei der Master auch in einem anderen Studienfach erworben werden kann als der Bachelor.
@@ -175,7 +175,7 @@ Beiträge werden ausgerichtet, wenn
 
 ###### § 19 b. Weiterbildung auf Tertiärstufe
 
-Als Weiterbildung im Sinne von § 16 Abs. 3 des Bildungsgesetzes[^3] gilt die Ausbildung, die eine Person auf der Tertiärstufe absolviert, nachdem sie einen ersten ordentlichen Abschluss auf dieser Stufe erworben hat.
+Als Weiterbildung im Sinne von § 16 Abs. 3 des Bildungsgesetzes[^4] gilt die Ausbildung, die eine Person auf der Tertiärstufe absolviert, nachdem sie einen ersten ordentlichen Abschluss auf dieser Stufe erworben hat.
 
 ###### § 20 c. Zugewanderte
 
@@ -241,7 +241,7 @@ Darlehen werden für höchstens drei Jahre ausgerichtet.
 
 <sup>5</sup> Führt die ordentliche Bemessung zu einem offensichtlich zu hohen Ausbildungsbeitrag, kann ausnahmsweise davon abgewichen werden.
 
-###### § 27a[^4] Eingetragene Partnerschaft
+###### § 27a[^5] Eingetragene Partnerschaft
 
 <sup>1</sup> Für die Bemessung des Ausbildungsbeitrags und für das Verfahren gilt bei eingetragenen Partnerschaften Folgendes:
 
@@ -276,11 +276,11 @@ Darlehen werden für höchstens drei Jahre ausgerichtet.
 
 ###### § 30 Höchstbeiträge
 
-<sup>1</sup> Personen in Ausbildung werden folgende jährliche Höchstbeiträge ausgerichtet:
+<sup>1</sup> Personen in Ausbildung werden folgende jährliche Höchstbeiträge ausgerichtet:[^3]
 
-- a. Fr. 18 000 an Unmündige,
-- b. Fr. 33 000 an Mündige ohne Unterhaltspflichten,
-- c. Fr. 43 000 an Mündige mit Unterhaltspflichten.
+- a. Fr. 18 000 an Minderjährige,
+- b. Fr. 33 000 an Volljährige ohne Unterhaltspflichten,
+- c. Fr. 43 000 an Volljährige mit Unterhaltspflichten.
 
 <sup>2</sup> Einer Person in Ausbildung werden nicht mehr als insgesamt Fr. 50 000 als Darlehen gewährt.
 
@@ -410,19 +410,19 @@ Einkommen und Vermögen der Eltern werden zusammengezählt bei
 
 ###### § 48 Stiefeltern
 
-Auf Antrag der gesuchstellenden Person werden die finanziellen Verhältnisse des Stiefelternteils nicht berücksichtigt, wenn er sich weigert, einen Elternbeitrag zu leisten und
+Auf Antrag der gesuchstellenden Person werden die finanziellen Verhältnisse des Stiefelternteils nicht berücksichtigt, wenn er sich weigert, einen Elternbeitrag zu leisten, und[^3]
 
 - a. er mit demjenigen Elternteil verheiratet ist, dem die elterliche Sorge nicht zugesprochen wurde, oder
-- b. die Heirat nach Erreichen der Mündigkeit der Person in Ausbildung erfolgte oder
+- b. die Heirat nach Erreichen der Volljährigkeit der Person in Ausbildung erfolgte oder
 - c. die Voraussetzungen von § 52 erfüllt sind.
 
 ###### § 49 Freibeträge – a. Grundsatz
 
-Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für
+Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für[^3]
 
 - a. den Unterhalt und die Wohnkosten der Eltern (Ziff. 2.1 Anhang),
-- b. den Unterhalt von unmündigen Geschwistern, die nicht in Ausbildung stehen oder die Volksschule besuchen (Ziff. 2.3 Anhang),
-- c. die Wohnkosten unmündiger und in Ausbildung stehender mündiger Geschwister sowie der Person in Ausbildung, sofern sie im elterlichen Haushalt leben (Ziff. 2.4 und 2.5 Anhang).
+- b. den Unterhalt von minderjährigen Geschwistern, die nicht in Ausbildung stehen oder die Volksschule besuchen (Ziff. 2.3 Anhang),
+- c. die Wohnkosten minderjähriger und in Ausbildung stehender volljähriger Geschwister sowie der Person in Ausbildung, sofern sie im elterlichen Haushalt leben (Ziff. 2.4 und 2.5 Anhang).
 
 ###### § 50 b. Bei separater Ermittlung des Elternbeitrags
 
@@ -464,7 +464,7 @@ Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für
 - a. die Eltern rechtlich nicht mehr zum Unterhalt verpflichtet sind und
 - b. die gesuchstellende Person nachweist, dass eine Finanzierung durch die Eltern aufgrund aussergewöhnlicher Umstände offensichtlich unzumutbar ist.
 
-<sup>2</sup> Weist die gesuchstellende Person nach, dass es ihr aufgrund aussergewöhnlicher Umstände offensichtlich unzumutbar ist, rechtlich geschuldete Unterhaltsbeiträge gegenüber den Eltern auf dem Rechtsweg geltend zu machen, kann ausnahmsweise ganz oder teilweise auf die Anrechnung von Elternbeiträgen verzichtet werden. Diesfalls gehen die Unterhaltsansprüche nach Art. 289 Abs. 2 ZGB[^5] mit allen Rechten auf den Kanton über.
+<sup>2</sup> Weist die gesuchstellende Person nach, dass es ihr aufgrund aussergewöhnlicher Umstände offensichtlich unzumutbar ist, rechtlich geschuldete Unterhaltsbeiträge gegenüber den Eltern auf dem Rechtsweg geltend zu machen, kann ausnahmsweise ganz oder teilweise auf die Anrechnung von Elternbeiträgen verzichtet werden. Diesfalls gehen die Unterhaltsansprüche nach Art. 289 Abs. 2 ZGB[^6] mit allen Rechten auf den Kanton über.
 
 ## D. Anrechenbare eigene Einnahmen
 
@@ -547,9 +547,7 @@ Vom anrechenbaren Elterneinkommen werden Freibeträge abgezogen für
 
 <sup>2</sup> Das Vermögen der Ehepartnerin oder des Ehepartners bleibt unberücksichtigt.
 
-###### § 64 Registrierte gleichgeschlechtliche Paare
-
-Registrierte gleichgeschlechtliche Paare werden wie Verheiratete behandelt.
+###### § 64[^7]
 
 # 5. Abschnitt: Rückerstattung
 
@@ -614,7 +612,7 @@ Auf Gesuch der Schuldnerin oder des Schuldners kann eine zinslose Stundung gewä
 
 <sup>2</sup> Die Frist steht still, solange die Schuldnerin oder der Schuldner im Ausland wohnt.
 
-<sup>3</sup> Für die Unterbrechung der Verjährung gelten Art. 135–138 OR[^6] sinngemäss.
+<sup>3</sup> Für die Unterbrechung der Verjährung gelten Art. 135–138 OR[^8] sinngemäss.
 
 ## B. Darlehen
 
@@ -654,7 +652,7 @@ Zahlt eine Darlehensnehmerin oder ein Darlehensnehmer die Schuld freiwillig vorz
 
 <sup>2</sup> Die Frist steht still, solange die Schuldnerin oder der Schuldner im Ausland wohnt.
 
-<sup>3</sup> Für die Unterbrechung der Verjährung gelten Art. 135–138 OR[^6] sinngemäss.
+<sup>3</sup> Für die Unterbrechung der Verjährung gelten Art. 135–138 OR[^8] sinngemäss.
 
 # 6. Abschnitt: Verfahren
 
@@ -664,13 +662,13 @@ Zahlt eine Darlehensnehmerin oder ein Darlehensnehmer die Schuld freiwillig vorz
 
 <sup>2</sup> Die gesuchstellende Person ist verpflichtet, sämtliche für die Gewährung von Ausbildungsbeiträgen erheblichen Umstände wahrheitsgetreu mitzuteilen und die nötigen Belege zur Verfügung zu stellen.
 
-<sup>3</sup> Ist die Person in Ausbildung unmündig, sind die Eltern verantwortlich.
+<sup>3</sup> Ist die Person in Ausbildung minderjährig, sind die Eltern verantwortlich.[^3]
 
 ###### § 80 Auskunftspflicht der Behörden
 
-<sup>1</sup> Als Verwaltungsbehörden des Kantons und der Gemeinde im Sinn von § 19 Abs. 2 des Bildungsgesetzes[^3] gelten insbesondere das kantonale Steueramt und die Steuerbehörden der Gemeinden. Sie haben dem Amt für Jugend und Berufsberatung die zur Prüfung der Beitragsgesuche erforderlichen Steuerdaten über die Eltern der gesuchstellenden Personen bekannt zu geben.
+<sup>1</sup> Als Verwaltungsbehörden des Kantons und der Gemeinde im Sinn von § 19 Abs. 2 des Bildungsgesetzes[^4] gelten insbesondere das kantonale Steueramt und die Steuerbehörden der Gemeinden. Sie haben dem Amt für Jugend und Berufsberatung die zur Prüfung der Beitragsgesuche erforderlichen Steuerdaten über die Eltern der gesuchstellenden Personen bekannt zu geben.
 
-<sup>2</sup> Kann die Person in Ausbildung die Steuererklärung und -belege ihrer Eltern nicht selber beschaffen, fordert das Amt die Eltern direkt auf, die entsprechenden Unterlagen einzureichen, mit der Androhung, dass die entsprechenden Auskünfte im Weigerungsfall gestützt auf § 19 Abs. 2 des Bildungsgesetzes[^3] direkt bei den Steuerbehörden eingeholt werden müssten.
+<sup>2</sup> Kann die Person in Ausbildung die Steuererklärung und -belege ihrer Eltern nicht selber beschaffen, fordert das Amt die Eltern direkt auf, die entsprechenden Unterlagen einzureichen, mit der Androhung, dass die entsprechenden Auskünfte im Weigerungsfall gestützt auf § 19 Abs. 2 des Bildungsgesetzes[^4] direkt bei den Steuerbehörden eingeholt werden müssten.
 
 ###### § 81 Eingabestelle
 
@@ -748,7 +746,7 @@ Das Amt für Jugend und Berufsberatung vollzieht diese Verordnung, soweit Gesetz
 
 (OS 61, 487)
 
-Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare[^7] gilt § 27 a sinngemäss für registrierte Partnerinnen und Partner.
+Bis zur Aufhebung des Gesetzes über die Registrierung gleichgeschlechtlicher Paare[^9] gilt § 27 a sinngemäss für registrierte Partnerinnen und Partner.
 
 # Anhang: Bemessungsansätze
 
@@ -773,8 +771,8 @@ Fr./Jahr
 
 (§§ 41–54)
 
-- 2.1 [^8] Freibetrag Eltern 50 000
-- 2.2 [^8] Freibetrag je Elternteil bei separater Ermittlung 36 000
+- 2.1 [^10] Freibetrag Eltern 50 000
+- 2.2 [^10] Freibetrag je Elternteil bei separater Ermittlung 36 000
 - 2.3 Freibetrag je Geschwister 6 000
 - 2.4 Freibetrag Wohnkosten je Kind im elterlichen Haushalt 3 000
 - 2.5 Maximaler Freibetrag Wohnkosten bei mehr als vier Kindern im elterlichen Haushalt 12 000
@@ -812,9 +810,11 @@ Fr./Jahr
 
 [^1]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 487; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
 [^2]: OS 59, 263.
-[^3]: LS 410.1.
-[^4]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 487; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^5]: SR 210.
-[^6]: SR 220.
-[^7]: In Kraft bis 1. Januar 2010.
-[^8]: Fassung gemäss B vom 14. Mai 2010 (OS 65, 285; ABl 2010, 1126). In Kraft seit 1. Mai 2010, anwendbar ab der Bemessungsperiode August 2010/2011.
+[^3]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 608; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^4]: LS 410.1.
+[^5]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 487; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^6]: SR 210.
+[^7]: Aufgehoben durch RRB vom 7. November 2012 (OS 67, 608; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^8]: SR 220.
+[^9]: In Kraft bis 1. Januar 2010.
+[^10]: Fassung gemäss B vom 14. Mai 2010 (OS 65, 285; ABl 2010, 1126). In Kraft seit 1. Mai 2010, anwendbar ab der Bemessungsperiode August 2010/2011.
