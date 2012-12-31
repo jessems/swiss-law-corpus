@@ -4,8 +4,8 @@ sr: "941.216"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/163"
 title: "Verordnung des EJPD vom 9. März 2010 über audiometrische Messmittel (Audiometrieverordnung)"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20100401-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ Verordnung des EJPD
 941.216
 
 (Audiometrieverordnung)
-vom 9. März 2010 (Stand am 1. April 2010)
+vom 9. März 2010 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771 über
-das Messwesen
-sowie auf die Artikel 5 Absatz 2, 16 Absatz 2, 17 Absatz 2, 24 Absatz 3 und 33 der
-Messmittelverordnung vom 15. Februar 20062 (Messmittelverordnung),
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 16 Absatz 2, 17 Absatz 2,
+24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20061
+(Messmittelverordnung),2
 verordnet:
 Art. 1
 
@@ -73,20 +72,21 @@ Lautsprecher für das freie Schallfeld;
 
 AS 2010 1077
 1
-SR 941.20
-2
 SR 941.210
+2
+Fassung gemäss Ziff. I 10 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 
 1
 
 941.216
 c.
 
-Art. 4
-
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Hörprüfkabine: schallabsorbierend ausgekleidete Messkabine, in der audiometrische Prüfungen vorgenommen werden.
+
+Art. 4
+
 Anforderungen
 
 Audiometer und Hörprüfkabinen müssen die grundlegenden Anforderungen nach
@@ -101,7 +101,7 @@ Verfahren für das Inverkehrbringen
 Ersteichung nach Anhang 5 der Messmittelverordnung.
 2 Bei der Installation einer neuen Hörprüfkabine hat eine Abnahmemessung durch
 
-das Bundesamt für Metrologie (METAS) oder eine Eichstelle zu erfolgen.
+das Eidgenössische Institut für Metrologie3 (METAS) oder eine Eichstelle zu erfolgen.
 Art. 6
 
 Nacheichung von Audiometern
@@ -132,7 +132,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2010 in Kraft.
 
+3
+
 2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 
 Audiometrieverordnung
 
@@ -187,7 +192,7 @@ die einzelnen Tonträger erstellt;
 941.216
 2.3
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Für die Eichung des Sprachsignals wird der Pegel in dB SPL angegeben. Die
 Messung erfolgt mit «Impuls» und linearer Frequenzbewertung. Es werden
@@ -357,12 +362,6 @@ freiwillig
 SprachRauschen
 Sprache
 
-5
-
-941.216
-
-Handel
-
 Tabelle 3
 Freifeld: Messungen mit Lautsprecher in der Kabine
 Signalart
@@ -413,6 +412,12 @@ Rauschen
 SprachRauschen
 Sprache
 
+5
+
+941.216
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Tabelle 4
 Elektrische Messungen
 Signalart
@@ -443,12 +448,6 @@ und
 rechts (R)
 
 B
-
-6
-
-941.216
-
-Audiometrieverordnung
 
 3
 
@@ -533,10 +532,4 @@ Grundgeräuschpegel
 14
 20
 
-7
-
-941.216
-
-8
-
-Handel
+6

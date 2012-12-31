@@ -4,8 +4,8 @@ sr: "941.216"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/163"
 title: "Ordinanza del DFGP del 9 marzo 2010 sugli strumenti di misurazione audiometrici (Ordinanza sull'audiometria)"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20100401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/163/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-163-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,14 +15,12 @@ sugli strumenti di misurazione audiometrici
 941.216
 
 (Ordinanza sull’audiometria)
-del 9 marzo 2010 (Stato 1° aprile 2010)
+del 9 marzo 2010 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
-visti gli articoli 5 capoverso 2, 16 capoverso 2, 17 capoverso 2, 24 capoverso 3 e 33
-dell’ordinanza del 15 febbraio 20062 sugli strumenti di misurazione
-(ordinanza sugli strumenti di misurazione),
+visti gli articoli 5 capoverso 2, 8 capoverso 2, 16 capoverso 2, 17 capoverso 2,
+24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20061 sugli strumenti
+di misurazione (ordinanza sugli strumenti di misurazione),2
 ordina:
 Art. 1
 
@@ -70,22 +68,21 @@ b.
 audiometro: strumento di misurazione che serve a determinare la soglia
 uditiva di suoni di frequenze diverse o la comprensibilità dei segnali vocali,
 compresi le sorgenti sonore quali i dispositivi per la riproduzione del suono
-con i relativi supporti di registrazione e file sonori, e i trasduttori elettroacu-
+con i relativi supporti di registrazione e file sonori, e i trasduttori elettroacustici, quali le cuffie e i ricevitori a conduzione ossea come pure gli altoparlanti per il campo sonoro libero;
 
 RU 2010 1077
 1
-RS 941.20
-2
 RS 941.210
+2
+Nuovo testo giusta il n. I 10 dell’O del DFGP del 7 dic. 2012 (nuove basi legali
+in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 
 1
 
 941.216
-
-Commercio
-
-stici, quali le cuffie e i ricevitori a conduzione ossea come pure gli altoparlanti per il campo sonoro libero;
 c.
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 cabina d’audiometria: cabina di misurazione rivestita di materiale speciale
 per l’assorbimento acustico, in cui vengono eseguiti esami audiometrici.
@@ -105,8 +102,8 @@ Procedura per l’immissione sul mercato
 della verificazione iniziale conformemente all’allegato 5 dell’ordinanza sugli strumenti di misurazione.
 2 In caso d’installazione di una nuova cabina d’audiometria la sua conformità deve
 
-essere esaminata dall’Ufficio federale di metrologia (METAS) o da un laboratorio di
-verificazione.
+essere esaminata dall’Istituto federale di metrologia3 (METAS) o da un laboratorio
+di verificazione.
 Art. 6
 
 Verificazione successiva di audiometri
@@ -136,7 +133,12 @@ Disposizione transitoria
 Gli strumenti di misurazione immessi sul mercato prima dell’entrata in vigore della
 presente ordinanza possono continuare a essere usati, per quanto soddisfino i requisiti di cui all'articolo 4.
 
+3
+
 2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 Ordinanza sull’audiometria
 
@@ -152,7 +154,7 @@ La presente ordinanza entra in vigore il 1° aprile 2010.
 
 941.216
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato
 (art. 4)
@@ -306,7 +308,7 @@ vocale
 
 941.216
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Tabella 2
 Conduzione ossea: misurazioni effettuate con auricolare per conduzione
@@ -486,7 +488,7 @@ B
 
 3
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Verificazione di cabine d’audiometria
 
