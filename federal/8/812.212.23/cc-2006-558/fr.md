@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 22 juin 2006 sur l'autorisation simplifiée de médicaments et l'autorisation de médicaments fondée sur une déclaration (OASMéd)"
 short: "OASMéd"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20090701-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,9 +18,9 @@ l’autorisation de médicaments sur annonce
 812.212.23
 
 (OASMéd)
-du 22 juin 2006 (Etat le 1er juillet 2009)
+du 22 juin 2006 (Etat le 1er janvier 2013)
 
-Le Conseil de l’Institut suisse des produits thérapeutiques (institut),
+Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 vu les art. 9, al. 4, 14, al. 1, let. a, c, d, e, f et g, et 2, de la loi du 15 décembre 2000
 sur les produits thérapeutiques (LPTh)1,
 vu l’art. 6 de l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
@@ -105,13 +105,11 @@ prouve:
 a.
 
 qu’il est destiné au diagnostic, à la prévention ou au traitement d’une maladie mettant en danger la vie du patient ou entraînant une invalidité chronique, qui ne touche pas plus de cinq personnes sur dix mille en Suisse au
-moment du dépôt de la demande, ou
+moment du dépôt de la demande; ou
 
-b.
-
-que ce statut de médicament orphelin lui a été accordé dans un pays ayant
-institué un contrôle des médicaments équivalent au sens de l’art. 13 LPTh.
-
+b.5 que ce statut de médicament orphelin a été accordé à ce médicament ou à
+son principe actif dans un pays ayant institué un contrôle des médicaments
+équivalent au sens de l’art. 13 LPTh.
 2 Afin de montrer que le critère de la prévalence tel que posé à l’al. 1, let. a, est
 
 rempli, il convient de remettre:
@@ -139,21 +137,25 @@ aux extrapolations qui s’imposent.
 la demande d’autorisation (art. 26).
 
 4
+5
 
 2
 
 RS 812.212.22
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, en vigueur
+depuis le 1er janv. 2013 (RO 2012 5677).
 
 Autorisation simplifiée de médicaments et autorisation
 de médicaments sur annonce
 
 812.212.23
 
-4 Quiconque dépose une demande pour un médicament orphelin reconnu à l’étranger
+3bis Lorsque le statut de médicament orphelin d’un principe actif ou d’un médicament a été apprécié différemment par deux pays ayant institué un contrôle des médicaments équivalent au sens de l’art. 13 LPTh, l’institut procède à une évaluation des
+données servant à établir la gravité et la rareté de la maladie.6
+4 En cas de demande selon l’al. 1, let. b, le requérant est tenu d’établir que le prin-
 
-doit attester que celui-ci et le médicament qu’il veut faire reconnaître en Suisse sont
-identiques. L’institut peut demander que le requérant lui remette l’évaluation de
-l’autorité étrangère compétente.
+cipe actif auquel le statut de médicament orphelin a été octroyé à l’étranger entre
+également dans la composition du médicament qui fait l’objet de la demande.7
 5 Si la demande porte sur une nouvelle indication d’un médicament déjà autorisé, le
 
 requérant dépose une demande d’autorisation isolée pour les seules indications des
@@ -187,6 +189,9 @@ Registre
 ments orphelins en Suisse.
 2 Le registre contient les informations suivantes:
 
+6
+7
+
 a.
 
 la dénomination du médicament;
@@ -211,6 +216,17 @@ f.
 
 la date de retrait du statut.
 
+Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5677).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, en vigueur
+depuis le 1er janv. 2013 (RO 2012 5677).
+
+3
+
+812.212.23
+
+Substances thérapeutiques
+
 3 Lors de l’établissement d’une autorisation de mise sur le marché pour un médica-
 
 ment orphelin, le registre sera complété avec les renseignements suivants:
@@ -222,13 +238,7 @@ b.
 
 la date d’octroi de l’autorisation de mise sur le marché.
 
-3
-
-812.212.23
-
 Section 2
-
-Substances thérapeutiques
 
 Médicaments à usage vétérinaire
 
@@ -277,7 +287,15 @@ Reconnaissance d’un formulaire pharmaceutique
 
 L’institut reconnaît un formulaire pharmaceutique lorsque ses monographies de
 préparations sont reconnues.
+
+4
+
+Autorisation simplifiée de médicaments et autorisation
+de médicaments sur annonce
+
 Art. 10
+
+812.212.23
 
 Reconnaissance d’une monographie de préparations
 
@@ -285,18 +303,11 @@ Reconnaissance d’une monographie de préparations
 
 a.
 
-4
-
 la documentation correspond à l’état actuel de la science et de la technique,
 satisfait aux exigences de l’annexe 1 et démontre que le médicament qui y
 est décrit est de qualité; et que
 
-Autorisation simplifiée de médicaments et autorisation
-de médicaments sur annonce
-
 b.
-
-812.212.23
 
 le médicament ne contient que des principes actifs connus (art. 12, al. 1) ou
 des principes actifs et des excipients mentionnés dans la Pharmacopée ou
@@ -344,6 +355,12 @@ doivent dans tous les cas être remis à l’institut.
 reconnaissance d’une nouvelle monographie de préparations ou d’une modification
 apportée à une monographie déjà reconnue.
 
+5
+
+812.212.23
+
+Substances thérapeutiques
+
 Chapitre 4 Procédure simplifiée d’autorisation de mise sur le marché
 Section 1
 Médicaments dont les principes actifs sont connus
@@ -360,13 +377,6 @@ l’institut (principe actif connu).
 
 autre médicament autorisé par l’institut (médicament de référence), celui-ci doit
 avoir été autorisé par l’institut sur la base d’une documentation complète.
-
-5
-
-812.212.23
-
-Substances thérapeutiques
-
 3 Si aucun médicament de référence n’est autorisé, la demande peut se référer:
 
 a.
@@ -417,12 +427,24 @@ les médicaments fabriqués par génie génétique pour des thérapies novatrice
 5 Lorsque
 
 cela se justifie, l’institut peut restreindre les exigences concernant la
-documentation requise au sens des art. 3 ss OEMéd5 pour l’autorisation de médicaments au sens de l’al. 4, let. d.
+documentation requise au sens des art. 3 ss OEMéd8 pour l’autorisation de médicaments au sens de l’al. 4, let. d.
+
+8
+
+6
+
+RS 812.212.22
+
+Autorisation simplifiée de médicaments et autorisation
+de médicaments sur annonce
+
 Art. 13
+
+812.212.23
 
 Documentation sur les essais pharmacologiques et toxicologiques
 
-1 En dérogation à l’art. 4 OEMéd6, la documentation sur les essais pharmacologi-
+1 En dérogation à l’art. 4 OEMéd9, la documentation sur les essais pharmacologi-
 
 ques et toxicologiques portera uniquement sur les aspects qui différencient le nouveau médicament du médicament de référence, en particulier en ce qui concerne
 l’indication, le mode d’administration, la forme galénique ou la posologie.
@@ -430,21 +452,7 @@ l’indication, le mode d’administration, la forme galénique ou la posologie.
 
 ments de preuve, ceux-ci peuvent être remis en lieu et place de la documentation sur
 les essais pharmacologiques et toxicologiques.
-
-5
-6
-
-6
-
-RS 812.212.22
-RS 812.212.22
-
-Autorisation simplifiée de médicaments et autorisation
-de médicaments sur annonce
-
 Art. 14
-
-812.212.23
 
 Preuve de la sécurité et de l’efficacité thérapeutique
 
@@ -481,68 +489,7 @@ des essais de dissolution du principe actif in vitro.
 
 Section 2
 Médicaments au sens de l’art. 14, al. 1, let. c, d et e, LPTh
-Art. 15
-
-Médicaments fabriqués selon une monographie de préparation
-reconnue
-
-1 Tout médicament fabriqué par un établissement au sens de l’art. 9, al. 2, let. b,
-
-LPTh ou sur son mandat par un autre établissement habilité à fabriquer, selon une
-monographie de préparation de la Pharmacopée ou encore d’une autre pharmacopée
-ou un formulaire pharmaceutique reconnus par l’institut, et destiné à être remis à la
-clientèle de l’établissement, peut bénéficier d’une procédure simplifiée d’autorisation.
-2 La clientèle de l’établissement désigne la clientèle d’un titulaire d’une autorisation
-
-cantonale de faire le commerce de détail au sens de l’art. 30 LPTh. En milieu hospitalier, dans les cliniques et les autres établissements médicaux dont la responsabilité
-pharmaceutique est confiée à un seul spécialiste, il s’agit des patients, pour autant
-que les médicaments soient:
-a.
-
-remis ou administrés aux patients dans le cadre d’un traitement qui leur est
-prodigué dans l’établissement concerné;
-
-b.
-
-remis aux patients à la suite d’un traitement tel que prévu à la let. a immédiatement à la sortie de l’établissement, pour un premier approvisionnement
-à court terme; ou
-
-c.
-
-destinés à un traitement nécessitant les connaissances spécifiques et les installations de l’établissement concerné.
-
-7
-
-812.212.23
-
-Substances thérapeutiques
-
-3 L’obligation d’obtenir une autorisation tombe dès que la production annuelle d’un
-
-médicament au sens de l’al. 1 ne dépasse pas 1000 emballages, dont le contenu
-correspond à la durée habituelle d’un traitement et qui doivent respecter les conditions de remise en vigueur (limitations), dans la limite d’un maximum de 30 000
-doses journalières, dans la mesure où l’autorité cantonale compétente ne restreint
-pas la quantité maximale pour l’officine publique, la pharmacie d’hôpital, la droguerie ou l’autre établissement habilité à fabriquer. Pour les pharmacies d’hôpital, ces
-quantités peuvent, au cas par cas, être remplacées par un maximum de 90 000 doses
-uniques.
-4 La documentation sur les essais pharmacologiques et toxicologiques ainsi que la
-
-preuve de la sécurité et de l’efficacité thérapeutique doivent satisfaire aux exigences
-posées aux art. 13, al. 2, et 14.
-Art. 16
-
-Médicaments fabriqués d’après une formule propre à l’établissement
-
-1 Tout médicament fabriqué par un établissement au sens de l’art. 9, al. 2, let. c,
-
-LPTh ou sur son mandat par un autre établissement habilité à fabriquer, d’après une
-formule propre à l’établissement et destiné à être remis à la clientèle de l’établissement, peut bénéficier d’une procédure simplifiée d’autorisation si son principe actif
-remplit les exigences de l’art. 12. Les médicaments vétérinaires destinés aux animaux de rente ne doivent contenir que des principes actifs énumérés dans la liste a
-de l’annexe 2 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires
-(OMédV)7.
-2 L’art. 15, al. 2 à 4, s’applique également aux médicaments fabriqués d’après une
-
-formule propre à l’établissement.
+Art. 15 et 1610
 Art. 17
 
 Médicaments destinés aux besoins hospitaliers et au Service sanitaire
@@ -552,6 +499,20 @@ coordonné
 
 liers ou par la Pharmacie de l’Armée pour le Service sanitaire coordonné peuvent
 bénéficier d’une autorisation simplifiée.
+
+9
+10
+
+RS 812.212.22
+Abrogés par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, avec effet au
+1er janv. 2013 (RO 2012 5677).
+
+7
+
+812.212.23
+
+Substances thérapeutiques
+
 2 Les besoins hospitaliers désignent l’ensemble des médicaments nécessaires aux
 
 hôpitaux suisses, aux cliniques et aux autres établissements médicaux pour soigner
@@ -565,18 +526,6 @@ art. 13, al. 2, et 14.
 dans l’indication revendiquée et dont la sécurité et l’efficacité est bien documentée
 et reconnue de manière générale dans la littérature scientifique, l’institut peut renoncer à la preuve de la sécurité et de l’efficacité pour autant que le requérant démontre
 par l’évaluation du rapport bénéfice/risque:
-
-7
-
-8
-
-RS 812.212.27
-
-Autorisation simplifiée de médicaments et autorisation
-de médicaments sur annonce
-
-812.212.23
-
 a.
 
 que la préparation ne diffère que de très peu d’un médicament déjà autorisé
@@ -614,7 +563,7 @@ son utilisation apporte un bénéfice thérapeutique important; et si
 d.
 
 la collecte de toutes les données ainsi que la préparation et l’évaluation des
-données requises aux art. 3 ss OEMéd8 dans le cadre de la procédure ordinaire d’autorisation de mise sur le marché prévue aux art. 2 ss de l’ordonnance du 17 octobre 2001 sur les médicaments (OMéd)9 dure si longtemps
+données requises aux art. 3 ss OEMéd11 dans le cadre de la procédure ordinaire d’autorisation de mise sur le marché prévue aux art. 2 ss de l’ordonnance du 17 octobre 2001 sur les médicaments (OMéd)12 dure si longtemps
 que des dommages irréversibles apparaissent ou s’aggravent.
 
 Art. 19
@@ -623,17 +572,24 @@ Demande
 
 1 La demande d’autorisation contient notamment:
 
-8
-9
-10
-
 a.
+11
+12
+
+8
 
 des données qui prouvent que les critères énoncés à l’art. 18 sont remplis;
+RS 812.212.22
+RS 812.212.21
+
+Autorisation simplifiée de médicaments et autorisation
+de médicaments sur annonce
+
+812.212.23
 
 b.
 
-les données et les documents, décrits aux art. 3 et 4 ou 7 à 10 OEMéd 10, qui
+les données et les documents, décrits aux art. 3 et 4 ou 7 à 10 OEMéd 13, qui
 permettent de conclure à la compatibilité de l’autorisation du médicament
 avec la protection de la santé;
 
@@ -645,16 +601,6 @@ médicament procurera un bénéfice thérapeutique notable;
 d.
 
 la mention du temps nécessaire à la préparation du dossier de demande ordinaire selon l’art. 9, al. 1, LPTh.
-
-RS 812.212.22
-RS 812.212.21
-RS 812.212.22
-
-9
-
-812.212.23
-
-Substances thérapeutiques
 
 2 Si l’autorisation a pour but d’éviter une pénurie limitée dans le temps d’un médi-
 
@@ -694,7 +640,7 @@ Registre des médicaments bénéficiant d’une autorisation
 autorisation à durée limitée.
 2 Le registre contient les données suivantes:
 
-10
+13
 
 a.
 
@@ -712,6 +658,14 @@ d.
 
 le nom du titulaire de l’autorisation;
 
+RS 812.212.22
+
+9
+
+812.212.23
+
+Substances thérapeutiques
+
 e.
 
 la date d’octroi de l’autorisation;
@@ -724,18 +678,13 @@ g.
 
 l’espèce cible pour les médicaments vétérinaires.
 
-Autorisation simplifiée de médicaments et autorisation
-de médicaments sur annonce
-
 Art. 23
-
-812.212.23
 
 Dispositions particulières applicables aux médicaments vétérinaires
 
 1 Les médicaments vétérinaires destinés aux animaux de rente doivent satisfaire à
 
-toutes les exigences de l’art. 10 OEMéd11.
+toutes les exigences de l’art. 10 OEMéd14.
 2 Les médicaments vétérinaires ne sont pas tenus de remplir les exigences énoncées
 
 à l’art. 19, let. c, si l’autorisation à durée limitée permet d’éviter à l’animal des
@@ -743,7 +692,8 @@ atteintes à la santé entraînant de graves souffrances ou son décès.
 3 Les médicaments vétérinaires autorisés dans le cadre d’une procédure simplifiée en
 
 application de la présente section ne peuvent pas faire l’objet d’une reconversion
-telle que prévue par l’art. 6 OMédV12.
+telle que prévue par l’art. 6 de l’ordonnance du 18 août 2004 sur les médicaments
+vétérinaires (OMédV)15.
 
 Section 4
 Médicaments importants contre des maladies rares
@@ -765,53 +715,98 @@ Evaluations préalables
 
 Avant de déposer sa demande d’autorisation, le requérant peut demander à l’institut
 une évaluation quant aux analyses et aux tests à réaliser au sens des art. 3 à 6
-OEMéd13 pour démontrer la qualité, la sécurité et l’efficacité d’un médicament.
+OEMéd16 pour démontrer la qualité, la sécurité et l’efficacité d’un médicament.
 Art. 26
 
 Documentation scientifique requise pour l’autorisation
 
 1 L’institut tiendra dûment compte de la rareté de la maladie à traiter et de la diffi-
 
-culté qui en découle de conduire des essais cliniques selon l’art. 5 ou 11 OEMéd14
+culté qui en découle de conduire des essais cliniques selon l’art. 5 ou 11 OEMéd17
 dans l’optique des exigences relatives à la documentation scientifique requise pour
 l’autorisation.
-2 Si le médicament a été autorisé dans un pays ayant institué un contrôle des médi-
-
-caments équivalent, le requérant peut déposer auprès de l’institut la documentation
-sur la qualité, la toxicologie et la clinique qui a permis l’autorisation dans le pays
-tiers, pour autant que les documents soient rédigés dans une des langues officielles
-suisses ou en anglais.
-11
-12
-13
 14
+15
+16
+17
+
+10
 
 RS 812.212.22
 RS 812.212.27
 RS 812.212.22
 RS 812.212.22
 
-11
+Autorisation simplifiée de médicaments et autorisation
+de médicaments sur annonce
 
 812.212.23
-Art. 27
 
-Substances thérapeutiques
+2 Si le médicament a été autorisé dans un pays ayant institué un contrôle des médi-
+
+caments équivalent, le requérant peut déposer auprès de l’institut la documentation
+sur la qualité, la toxicologie et la clinique qui a permis l’autorisation dans le pays
+tiers, pour autant que les documents soient rédigés dans une des langues officielles
+suisses ou en anglais.
+
+Section 4a18
+Produits radiopharmaceutiques et antidotes dont l’usage médical
+est bien établi (art. 14, al. 1, LPTh)
+Art. 27a
+1 Les produits radiopharmaceutiques et les antidotes contenant un principe actif qui
+
+n’entre pas dans la composition d’un médicament qui est ou qui a été autorisé par
+l’institut peuvent bénéficier d’une procédure simplifiée d’autorisation:
+a.
+
+si le principe actif du médicament est, pour l’indication et le mode d’administration revendiqués, utilisé depuis au moins dix ans et s’il présente une
+efficacité et un niveau de sécurité reconnus de manière générale sur la base
+de l’expérience d’utilisation recueillie;
+
+b.
+
+si la préparation est ou a été autorisée dans l’indication et le mode d’administration revendiqués dans un pays ayant institué un contrôle des médicaments équivalent, ou si elle a fait l’objet d’une autorisation de l’autorité
+étrangère compétente ou de l’institut pour le traitement de patients donnés.
+
+2 Les antidotes qui doivent être introduits dans l’assortiment de la Pharmacie de
+
+l’armée peuvent bénéficier d’une procédure simplifiée d’autorisation si la condition
+visée à l’al. 1, let. a, est satisfaite.
+3 Lorsque cela se justifie, l’institut peut renoncer à l’obligation de présenter une
+
+documentation au sens des art. 4 et 5 OEMéd. L’octroi de l’autorisation de mise sur
+le marché peut être lié à des charges et à des conditions qui garantissent une surveillance systématique de l’utilisation du médicament.
+Art. 27
 
 Dispositions particulières applicables aux médicaments vétérinaires
 
 1 Les médicaments vétérinaires destinés aux animaux de rente doivent satisfaire à
 
-toutes les exigences de l’art. 10 OEMéd15.
+toutes les exigences de l’art. 10 OEMéd19.
 2 Les médicaments vétérinaires autorisés dans le cadre de la présente section ne
 
-peuvent faire l’objet d’une reconversion telle que prévue à l’art. 6 OMédV16.
+peuvent faire l’objet d’une reconversion telle que prévue à l’art. 6 OMédV20.
+
+18
+19
+20
+
+Introduite par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 5677).
+RS 812.212.22
+RS 812.212.27
+
+11
+
+812.212.23
+
+Substances thérapeutiques
 
 Section 5
 
 Médicaments importés (art. 14, al. 2, LPTh)
 
-Art. 2817
+Art. 2821
 
 Principe
 
@@ -826,12 +821,6 @@ Art. 29
 Demande
 
 1 La demande adressée à l’institut doit contenir:
-
-15
-16
-17
-
-12
 
 a.
 
@@ -874,24 +863,28 @@ une description détaillée du procédé de reconditionnement, celui-ci devant
 
 h.
 
-les documents administratifs généraux visés à l’art. 2, let. a, OEMéd18.
-
-RS 812.212.22
-RS 812.212.27
-Nouvelle teneur selon le ch. I de l'O du Conseil de l’institut du 8 mai 2009, en vigueur
-depuis le 1er juillet 2009 (RO 2009 2437).
-
-Autorisation simplifiée de médicaments et autorisation
-de médicaments sur annonce
-
-812.212.23
+les documents administratifs généraux visés à l’art. 2, let. a, OEMéd22.
 
 2 En outre, il faut:
 
 a.
 
+21
+22
+
+12
+
 que l’information professionnelle et l’information destinée aux patients ainsi
 que les données figurant sur l’emballage du médicament importé correspondent à celles de la préparation originale; et
+
+Nouvelle teneur selon le ch. I de l'O du Conseil de l’institut du 8 mai 2009, en vigueur
+depuis le 1er juillet 2009 (RO 2009 2437).
+RS 812.212.22
+
+Autorisation simplifiée de médicaments et autorisation
+de médicaments sur annonce
+
+812.212.23
 
 b.
 
@@ -938,9 +931,6 @@ Principe
 les conditions liées à une procédure simplifiée d’autorisation énoncées à
 l’art. 14, al. 1, LPTh sont remplies, l’institut peut ordonner l’autorisation sur simple
 annonce, pour autant que:
-
-18
-
 a.
 
 au vu de données dont dispose l’institut, il ne semble pas nécessaire que
@@ -951,6 +941,16 @@ b.
 lorsqu’il s’agit de médicaments vétérinaires présentant un faible risque
 potentiel, un examen scientifique soit jugé inutile.
 
+2 Le requérant doit cependant pouvoir présenter à tout moment une documentation
+
+sur la qualité telle que définie à l’art. 3 ou 7 OEMéd23 si l’institut l’exige.
+Art. 33
+
+Procédure
+
+Le dépôt et l’examen de la demande (annonce) sont régis par l’art. 3 OMéd24.
+23
+
 RS 812.212.22
 
 13
@@ -958,15 +958,6 @@ RS 812.212.22
 812.212.23
 
 Substances thérapeutiques
-
-2 Le requérant doit cependant pouvoir présenter à tout moment une documentation
-
-sur la qualité telle que définie à l’art. 3 ou 7 OEMéd19 si l’institut l’exige.
-Art. 33
-
-Procédure
-
-Le dépôt et l’examen de la demande (annonce) sont régis par l’art. 3 OMéd20.
 
 Section 2
 
@@ -991,7 +982,7 @@ l’art. 10, al. 1, let. b, LPTh;
 
 b.
 
-les données administratives générales visées à l’art. 2, let. a, OEMéd21;
+les données administratives générales visées à l’art. 2, let. a, OEMéd25;
 
 c.
 
@@ -1020,28 +1011,31 @@ Conditionnements
 
 Seuls les conditionnements autorisés pour la préparation de base seront autorisés
 pour le médicament en co-marketing.
-19
-20
-21
+Art. 3826
+
+Modifications
+
+Lorsque la préparation de base subit des modifications qui affectent le médicament
+en co-marketing, celles-ci doivent être reprises pour le médicament en co-marketing.
+Les modifications relatives au médicament en co-marketing doivent être annoncées
+
+24
+25
+26
 
 14
 
-RS 812.212.22
 RS 812.212.21
 RS 812.212.22
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, en vigueur
+depuis le 1er janv. 2013 (RO 2012 5677).
 
 Autorisation simplifiée de médicaments et autorisation
 de médicaments sur annonce
 
-Art. 38
-
 812.212.23
 
-Modifications
-
-Les modifications de la préparation de base qui affectent le médicament en
-co-marketing doivent immédiatement faire l’objet d’une demande d’autorisation
-pour le médicament en co-marketing.
+à l’institut dans les 30 jours suivant l’approbation des modifications de la préparation de base.
 
 Section 3
 
@@ -1051,7 +1045,7 @@ Art. 39
 
 Principe
 
-Tout médicament à usage vétérinaire non soumis à ordonnance et destiné aux animaux de compagnie tels que définis à l’art. 3, al. 1, let. b, OMédV22 peut être autorisé sur simple annonce, pour autant qu’il soit réservé au traitement des poissons
+Tout médicament à usage vétérinaire non soumis à ordonnance et destiné aux animaux de compagnie tels que définis à l’art. 3, al. 1, let. b, OMédV27 peut être autorisé sur simple annonce, pour autant qu’il soit réservé au traitement des poissons
 d’ornement, des oiseaux chanteurs et des oiseaux d’ornement, des pigeonsvoyageurs, des reptiles, des amphibiens et des petits rongeurs.
 Art. 40
 
@@ -1071,7 +1065,7 @@ al. 1, let. b, LPTh;
 
 c.
 
-les données administratives générales visées à l’art. 2, let. a, OEMéd23;
+les données administratives générales visées à l’art. 2, let. a, OEMéd28;
 
 d.
 
@@ -1097,10 +1091,11 @@ Reconversion
 
 Les médicaments qui, en application de la présente section, ont été autorisés sur
 simple annonce ne peuvent pas faire l’objet de la reconversion prévue à l’art. 6
-OMédV24.
-22
-23
-24
+OMédV29.
+
+27
+28
+29
 
 RS 812.212.27
 RS 812.212.22
@@ -1121,14 +1116,14 @@ Art. 43
 Abrogation du droit en vigueur
 
 L’ordonnance de l’Institut suisse des produits thérapeutiques du 9 novembre 2001
-sur l’autorisation simplifiée et l’annonce obligatoire des médicaments25 est abrogée.
+sur l’autorisation simplifiée et l’annonce obligatoire des médicaments30 est abrogée.
 Art. 44
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2006.
 
-25
+30
 
 16
 

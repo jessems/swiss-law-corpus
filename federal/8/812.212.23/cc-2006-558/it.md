@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/558"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 22 giugno 2006 concernente l'omologazione semplificata di medicamenti e l'omologazione di medicamenti con procedura di notifica (OOSM)"
 short: "OOSM"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20090701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20090701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/558/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-558-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ dell’Istituto svizzero per gli agenti terapeutici
 concernente l’omologazione semplificata di medicamenti e
 l’omologazione di medicamenti con procedura di notifica
 (OOSM)
-del 22 giugno 2006 (Stato 1° luglio 2009)
+del 22 giugno 2006 (Stato 1° gennaio 2013)
 
-Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Istituto),
+Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 visti gli articoli 9 capoverso 4 e 14 capoverso 1 lettere a, c, d, e, f, g e capoverso 2
 della legge del 15 dicembre 20001 sugli agenti terapeutici (LATer);
 visto l’articolo 6 dell’ordinanza del 28 settembre 20012 concernente
@@ -27,7 +27,8 @@ in esecuzione della legge federale del 6 ottobre 19953 sugli ostacoli tecnici
 al commercio,
 ordina:
 
-Capitolo 1: Disposizioni generali
+Capitolo 1:
+Disposizioni generali
 Art. 1
 
 Oggetto
@@ -59,11 +60,6 @@ b.
 monografia dei preparati: una raccolta di tutte le indicazioni necessarie per
 la fabbricazione, l’iscrizione e la conservazione di un determinato medicamento;
 
-c.
-
-titolare del Formularium: persona che dispone di un riconoscimento
-dell’Istituto per un Formularium e le sue monografie dei preparati.
-
 RU 2006 3623
 1
 RS 812.21
@@ -75,9 +71,14 @@ RS 946.51
 1
 
 812.212.23
-Art. 3
+c.
 
 Sostanze terapeutiche
+
+titolare del Formularium: persona che dispone di un riconoscimento
+dell’Istituto per un Formularium e le sue monografie dei preparati.
+
+Art. 3
 
 Diritto applicabile
 
@@ -87,7 +88,8 @@ deroghe.
 Capitolo 2:
 Riconoscimento dello statuto di medicamento importante
 per malattie rare
-Sezione 1: Medicamenti per uso umano
+Sezione 1:
+Medicamenti per uso umano
 Art. 4
 
 Condizioni
@@ -102,15 +104,18 @@ il medicamento serve per la diagnosi, la prevenzione o il trattamento di una
 malattia suscettibile di avere esito letale o di rendere invalidi in modo cronico dalla quale sono affette in Svizzera, al momento della presentazione della
 domanda, al massimo cinque persone su diecimila; oppure
 
-b.
-
-lo statuto di medicamento importante per malattie rare è stato conferito al
-medicamento da un altro Paese con controllo del medicamento equivalente
-ai sensi dell’articolo 13 LATer.
-
+b.5 lo statuto di medicamento importante per malattie rare è stato conferito al
+medicamento o al suo principio attivo da un altro Paese con controllo del
+medicamento equivalente ai sensi dell’articolo 13 LATer.
 2 Il criterio della prevalenza di cui al capoverso 1 lettera a deve essere provato con i
 
 dati e i documenti seguenti:
+
+4
+5
+
+2
+
 a.
 
 i documenti di riferimento che determinano che la malattia prevista per un
@@ -128,24 +133,25 @@ un’analisi bibliografica della letteratura specialistica pertinente o un rinvi
 un’analisi o a informazioni corrispondenti ottenute da banche dati riguardanti la Svizzera oppure, se mancano i dati sulla Svizzera, un rinvio alle banche
 dati dei Paesi terzi con le quali sono effettuate le estrapolazioni necessarie.
 
-3 Questi documenti possono essere presentati in qualsiasi momento nel corso della
-
-procedura o assieme alla domanda di omologazione (art. 26).
-
-4
-
-2
-
 RS 812.212.22
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5677).
 
 Omologazione di medicamenti
 
 812.212.23
 
-4 Per i medicamenti riconosciuti all’estero come medicamenti orfani, il richiedente
+3 Questi documenti possono essere presentati in qualsiasi momento nel corso della
 
-deve provare che il medicamento oggetto della domanda e il medicamento riconosciuto all’estero come medicamento orfano sono identici. L’Istituto può esigere che
-il richiedente presenti in particolare la valutazione dell’autorità estera competente.
+procedura o assieme alla domanda di omologazione (art. 26).
+3bis Per i principi attivi o i medicamenti il cui statuto di medicamento orfano è stato
+
+diversamente valutato da due Paesi con controllo del medicamento equivalente ai
+sensi dell’articolo 13 LATer l’Istituto esegue una propria valutazione dei dati che
+serve a provare la gravità e la rarità della malattia.6
+4 Per le domande secondo il capoverso 1 lettera b, il richiedente deve provare che il
+principio attivo cui all’estero è stato conferito lo statuto di medicamento orfano, è
+contenuto anche nel medicamento oggetto della domanda.7
 5 Se la domanda riguarda una nuova indicazione di un medicamento già omologato,
 
 il titolare dell’omologazione presenta una domanda separata che copre esclusivamente le indicazioni per malattie rare.
@@ -201,25 +207,30 @@ f.
 
 la data della revoca dello statuto.
 
-3 Se
-
-un’autorizzazione di omologazione è rilasciata a un medicamento orfano,
+3 Se un’autorizzazione di omologazione è rilasciata a un medicamento orfano,
 l’elenco contiene inoltre i dati seguenti:
+
 a.
+6
+7
 
 la designazione e il numero di omologazione;
-
-b.
-
-la data dell’omologazione.
+Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal 1° gen.
+2013 (RU 2012 5677).
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5677).
 
 3
 
 812.212.23
+b.
 
 Sostanze terapeutiche
 
-Sezione 2: Medicamenti veterinari
+la data dell’omologazione.
+
+Sezione 2:
+Medicamenti veterinari
 Art. 8
 1 Lo
 
@@ -258,7 +269,8 @@ una nuova specie animale, il titolare dell’omologazione presenta una domanda d
 omologazione separata che copre esclusivamente le indicazioni per malattie rare o la
 nuova specie animale.
 
-Capitolo 3: Riconoscimento di Formulari
+Capitolo 3:
+Riconoscimento di Formulari
 Art. 9
 
 Riconoscimento di Formulari
@@ -332,7 +344,8 @@ in ogni caso.
 
 un’altra monografia dei preparati o una modifica di una monografia già riconosciuta.
 
-Capitolo 4: Procedura di omologazione semplificata
+Capitolo 4:
+Procedura di omologazione semplificata
 Sezione 1:
 Medicamenti a base di principi attivi noti (art. 14 cpv. 1 lett. a LATer)
 Art. 12
@@ -402,7 +415,7 @@ genico (medicamenti per terapia genica).
 5 Trattandosi dell’omologazione di medicamenti di cui al capoverso 4 lettera d,
 
 l’Istituto può in casi giustificati concedere al richiedente agevolazioni all’obbligo di
-documentazione di cui agli articoli 3 e seguenti OOMed5.
+documentazione di cui agli articoli 3 e seguenti OOMed8.
 Art. 13
 
 Documentazione relativa agli esami farmacologici e tossicologici
@@ -410,12 +423,12 @@ Documentazione relativa agli esami farmacologici e tossicologici
 1 Quale
 
 documentazione relativa agli esami farmacologici e tossicologici di cui
-all’articolo 4 OOMed6, devono essere presentati solo i documenti sugli aspetti che
+all’articolo 4 OOMed9, devono essere presentati solo i documenti sugli aspetti che
 distinguono il medicamento dal preparato di riferimento, in particolare per quanto
 riguarda l’indicazione, la via di somministrazione, la forma farmaceutica o la posologia.
 
-5
-6
+8
+9
 
 6
 
@@ -469,64 +482,9 @@ gli esami della liberazione del principio attivo in vitro.
 
 nenti.
 
-Sezione 2: Medicamenti di cui all’art. 14 cpv. 1 lett. c, d ed e LATer
-Art. 15
-
-Medicamenti secondo una monografia dei preparati riconosciuta
-
-1 Possono essere omologati con procedura semplificata i medicamenti fabbricati in
-
-un’azienda di cui all’articolo 9 capoverso 2 lettera b LATer o, su suo incarico, in
-un’altra azienda titolare di un’autorizzazione di fabbricazione secondo una monografia dei preparati della Farmacopea, di un’altra farmacopea o di un altro Formularium
-riconosciuto dall’Istituto e dispensati alla propria clientela.
-2 Per propria clientela si intende la clientela del titolare di un’autorizzazione per il
-
-commercio al dettaglio di cui all’articolo 30 LATer. Negli ospedali e in altri istituti
-di cura medica e clinica nei quali un unico specialista farmaceutico detiene la
-responsabilità farmaceutica, si tratta dei pazienti propri, sempreché i medicamenti:
-a.
-
-siano loro dispensati o siano utilizzati su di loro nell’ambito di un trattamento nell’istituto in questione;
-
-b.
-
-siano loro dispensati in seguito a un trattamento di cui alla lettera a direttamente al momento della dimissione dall’istituto per un primo approvvigionamento a breve termine; oppure
-
-c.
-
-servano a un trattamento per il quale sono necessarie conoscenze e attrezzature specifiche dell’istituto in questione.
-
-7
-
-812.212.23
-
-Sostanze terapeutiche
-
-3 L’obbligo di omologazione decade se la produzione annua di un medicamento di
-
-cui al capoverso 1 non supera 1000 confezioni, il cui contenuto deve corrispondere
-al massimo alla durata usuale di una terapia e alle condizioni di dispensazione in
-vigore (limitazioni), per un totale massimo di 30 000 dosi giornaliere, sempreché
-l’autorità cantonale responsabile non abbia fissato limiti di fabbricazione più bassi
-per l’azienda in questione. Nelle farmacie ospedaliere queste quantità possono essere
-sostituite in singoli casi da 90 000 dosi singole al massimo.
-4 I requisiti sulla documentazione relativa agli esami farmacologici e tossicologici
-
-nonché alla prova della sicurezza e dell’efficacia terapeutica sono retti dagli articoli 13 capoverso 2 e 14.
-Art. 16
-
-Medicamenti fabbricati secondo una formula propria
-
-1 I medicamenti fabbricati in un’azienda di cui all’articolo 9 capoverso 2 lettera c
-
-LATer o, su suo incarico, in un’altra azienda titolare di un’autorizzazione di fabbricazione secondo una formula propria e dispensati alla propria clientela possono
-essere omologati con procedura semplificata se i loro principi attivi sono conformi ai
-requisiti di cui all’articolo 12. I medicamenti veterinari per gli animali da reddito
-possono contenere solo principi attivi che figurano nella lista a dell’allegato 2
-dell’ordinanza del 18 agosto 20047 sui medicamenti veterinari (OMVet).
-2 L’articolo 15 capoversi 2–4 si applica anche ai medicamenti fabbricati secondo una
-
-propria formula.
+Sezione 2:
+Medicamenti di cui all’art. 14 cpv. 1 lett. c, d ed e LATer
+Art. 15 e 1610
 Art. 17
 
 Medicamenti per il fabbisogno ospedaliero e medicamenti
@@ -542,23 +500,24 @@ negli ospedali svizzeri e negli altri istituti di cura medico-clinica per l’ap
 3 I requisiti sulla documentazione relativa agli esami farmacologici e tossicologici
 
 nonché alla prova della sicurezza e dell’efficacia terapeutica sono retti dagli articoli 13 capoverso 2 e 14.
+
+10
+
+Abrogati dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, con effetto dal
+1° gen. 2013 (RU 2012 5677).
+
+7
+
+812.212.23
+
+Sostanze terapeutiche
+
 4 Per i medicamenti di cui al capoverso 1 impiegati per l’indicazione rivendicata da
 
 almeno 10 anni e la cui sicurezza ed efficacia sono ben documentate nella letteratura
 scientifica e generalmente riconosciute, l’Istituto può rinunciare a una prova diretta
 della sicurezza e dell’efficacia, a condizione che nell’ambito di una valutazione
 ponderata tra i benefici e i rischi il richiedente provi che:
-
-7
-
-8
-
-RS 812.212.27
-
-Omologazione di medicamenti
-
-812.212.23
-
 a.
 
 per quanto concerne l’indicazione, la via di somministrazione, la forma farmaceutica o la posologia il preparato differisce soltanto in modo irrilevante
@@ -594,9 +553,9 @@ dalla sua utilizzazione si può presumere un considerevole beneficio terapeutico
 d.
 
 la raccolta di tutti i dati necessari nonché l’elaborazione e la valutazione dei
-dati ai sensi degli articoli 3 e seguenti OOMed8 nell’ambito della procedura
+dati ai sensi degli articoli 3 e seguenti OOMed11 nell’ambito della procedura
 di omologazione ordinaria di cui agli articoli 2 e seguenti dell’ordinanza del
-17 ottobre 20019 sui medicamenti (OM) si protrarrebbe a tal punto che
+17 ottobre 200112 sui medicamenti (OM) si protrarrebbe a tal punto che
 potrebbero manifestarsi o intensificarsi danni irreversibili.
 
 Art. 19
@@ -605,9 +564,11 @@ Domanda
 
 1 La domanda di omologazione deve contenere in particolare:
 
+11
+12
+13
+
 8
-9
-10
 
 a.
 
@@ -615,8 +576,16 @@ i dati che provano che i criteri fissati nell’articolo 18 sono soddisfatti;
 
 b.
 
-i dati e i documenti secondo gli articoli 3 e 4 rispettivamente 7–10 OOMed10
+i dati e i documenti secondo gli articoli 3 e 4 rispettivamente 7–10 OOMed13
 che permettono di concludere che l’omologazione del medicamento è compatibile con la tutela della salute;
+
+RS 812.212.22
+RS 812.212.21
+RS 812.212.22
+
+Omologazione di medicamenti
+
+812.212.23
 
 c.
 
@@ -627,16 +596,6 @@ d.
 
 i dati riguardo al tempo necessario fino alla presentazione di una domanda di
 omologazione ordinaria ai sensi dell’articolo 9 capoverso 1 LATer.
-
-RS 812.212.22
-RS 812.212.21
-RS 812.212.22
-
-9
-
-812.212.23
-
-Sostanze terapeutiche
 
 2 Qualora l’omologazione serva a colmare una penuria temporanea di approvvigio-
 
@@ -703,31 +662,27 @@ g.
 
 per i medicamenti veterinari, la specie animale.
 
+9
+
+812.212.23
 Art. 23
+
+Sostanze terapeutiche
 
 Disposizioni speciali per i medicamenti veterinari
 
 1 Per i medicamenti veterinari per gli animali da reddito i requisiti di cui all’arti-
 
-colo 10 OOMed11 devono essere soddisfatti integralmente.
+colo 10 OOMed14 devono essere soddisfatti integralmente.
 2 Le condizioni di cui all’articolo 19 lettera c non devono essere soddisfatte per i
 
 medicamenti veterinari se l’autorizzazione temporanea permette di evitare danni alla
 salute che provocherebbero gravi sofferenze all’animale o la sua morte.
-11
-
-10
-
-RS 812.212.22
-
-Omologazione di medicamenti
-
-812.212.23
-
 3 I medicamenti veterinari omologati con procedura semplificata conformemente
 
 alla presente sezione sono esclusi dalla possibilità di cambiamento di destinazione di
-cui all’articolo 6 OMVet12.
+cui all’articolo 6 dell’O del 18 agosto 200415 sui medicamenti per uso veterinario
+(OMVet).
 
 Sezione 4:
 Medicamenti importanti per malattie rare (art. 14 cpv. 1 lett. f LATer)
@@ -749,7 +704,7 @@ Accertamenti preliminari
 
 Prima di presentare una domanda di omologazione il richiedente può domandare
 all’Istituto una valutazione degli esami e delle sperimentazioni di cui agli articoli 3–
-6 OOMed13 relativi alla prova della qualità, della sicurezza e dell’efficacia del
+6 OOMed16 relativi alla prova della qualità, della sicurezza e dell’efficacia del
 medicamento.
 Art. 26
 
@@ -757,43 +712,94 @@ Documentazione scientifica per l’omologazione
 
 1 La rarità della malattia e la difficoltà che ne risulta per l’esecuzione delle speri-
 
-mentazioni cliniche secondo gli articoli 5 o 11 OOMed14 sono prese debitamente in
+mentazioni cliniche secondo gli articoli 5 o 11 OOMed17 sono prese debitamente in
 considerazione dall’Istituto in relazione alle esigenze concernenti la documentazione
 scientifica per l’omologazione.
 2 Se il medicamento è omologato da un altro Paese con un controllo del medicamen-
 
 to equivalente, il richiedente può presentare all’Istituto una documentazione relativa
 alla qualità, alla tossicologia e agli esami clinici che costituisce la base per
-l’autorizzazione nel Paese terzo, se questi documenti sono redatti in una lingua
-nazionale o in inglese.
 
-12
-13
 14
+15
+16
+17
 
+10
+
+RS 812.212.22
 RS 812.212.27
 RS 812.212.22
 RS 812.212.22
 
-11
+Omologazione di medicamenti
 
 812.212.23
-Art. 27
 
-Sostanze terapeutiche
+l’autorizzazione nel Paese terzo, se questi documenti sono redatti in una lingua
+nazionale o in inglese.
+Art. 27
 
 Disposizioni speciali per i medicamenti veterinari
 
 1 Per i medicamenti veterinari per gli animali da reddito i requisiti di cui all’arti-
 
-colo 10 OOMed15 devono essere soddisfatti integralmente.
+colo 10 OOMed18 devono essere soddisfatti integralmente.
 2 I medicamenti veterinari omologati con procedura semplificata conformemente
 
 alla presente sezione sono esclusi dalla possibilità di cambiamento di destinazione di
-cui all’articolo 6 OMVet16.
+cui all’articolo 6 OMVet19.
 
-Sezione 5: Medicamenti importati (art. 14 cpv. 2 LATer)
-Art. 2817
+Sezione 4a:20
+Radiofarmaci e antidoti di impiego medico ben noto
+(art. 14 cpv. 1 LATer)
+Art. 27a
+1 I radiofarmaci e gli antidoti contenenti un principio attivo che non è o non era
+
+contenuto in nessun altro medicamento omologato dall’Istituto possono essere
+omologati con procedura semplificata se:
+a.
+
+il principio attivo del medicamento è impiegato da almeno dieci anni per
+l’indicazione e la modalità d’uso proposte e se la sua sicurezza ed efficacia
+sono generalmente riconosciute in base alle esperienze d’uso raccolte;
+
+b.
+
+il preparato è o è stato omologato in un Paese con controllo del medicamento
+equivalente per l’indicazione e la modalità d’uso proposte oppure è stato
+autorizzato dalle autorità estere competenti o dall’Istituto per il trattamento
+di determinati pazienti.
+
+2 Gli
+
+antidoti, che devono essere introdotti nell’assortimento della Farmacia
+dell’esercito, possono essere omologati con procedura semplificata se è soddisfatta
+la condizione secondo il capoverso 1 lettera a.
+
+3 L’Istituto può in casi giustificati prescindere dall’obbligo di documentazione
+secondo gli articoli 4 e 5 OOMed. La decisione concernente l’omologazione può
+essere vincolata a condizioni e oneri che garantiscono un controllo sistematico
+dell’utilizzo del medicamento.
+
+18
+19
+20
+
+RS 812.212.22
+RS 812.212.27
+Introdotta dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5677).
+
+11
+
+812.212.23
+
+Sostanze terapeutiche
+
+Sezione 5:
+Medicamenti importati (art. 14 cpv. 2 LATer)
+Art. 2821
 
 Principio
 
@@ -808,12 +814,6 @@ Art. 29
 Domanda
 
 1 La domanda all’Istituto deve contenere:
-
-15
-16
-17
-
-12
 
 a.
 
@@ -851,33 +851,36 @@ una descrizione dettagliata del procedimento di riconfezionamento conformemente 
 
 h.
 
-i dati amministrativi generali di cui all’articolo 2 lettera a dell’OOMed18.
-
-RS 812.212.22
-RS 812.212.27
-Nuovo testo giusta il n. I dell'O del Consiglio d’Istituto dell’8 mag. 2009, in vigore
-dal 1° luglio 2009 (RU 2009 2437).
-
-Omologazione di medicamenti
-
-812.212.23
+i dati amministrativi generali di cui all’articolo 2 lettera a dell’OOMed22.
 
 2 Inoltre:
 
 a.
 
+21
+22
+
+12
+
 l’informazione professionale, l’informazione destinata ai pazienti e i dati
 sulla confezione del medicamento importato devono corrispondere a quelli
 del preparato originale; e
 
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto dell’8 mag. 2009, in vigore
+dal 1° luglio 2009 (RU 2009 2437).
+RS 812.212.22
+
+Omologazione di medicamenti
+
 b.
+
+Art. 30
+
+812.212.23
 
 l’informazione professionale e l’informazione destinata ai pazienti devono
 contenere un’indicazione secondo cui il medicamento importato è stato omologato in base all’articolo 14 capoverso 2 LATer e devono indicare il preparato originale cui il medicamento si riferisce (designazione, numero
 dell’omologazione e titolare dell’omologazione).
-
-Art. 30
-
 Presentazione di documenti concernenti la fabbricazione e l’esame
 nell’ambito della sorveglianza del mercato
 
@@ -899,8 +902,10 @@ Modifiche
 Se il preparato originale subisce modifiche rilevanti dal punto di vista della polizia
 sanitaria, queste modifiche devono essere proposte senza indugio anche per il medicamento importato.
 
-Capitolo 5: Procedura di notifica
-Sezione 1: Disposizioni generali
+Capitolo 5:
+Procedura di notifica
+Sezione 1:
+Disposizioni generali
 Art. 32
 
 Principio
@@ -909,9 +914,6 @@ Principio
 
 condizioni per una procedura semplificata di cui all’articolo 14 capoverso 1 LATer
 siano soddisfatte e:
-
-18
-
 a.
 
 in base alle conoscenze presentate all’Istituto la presentazione e l’esame dei
@@ -922,8 +924,6 @@ b.
 si tratti di medicamenti veterinari per i quali in base al potenziale di pericolo
 esiguo una perizia scientifica non risulti necessaria.
 
-RS 812.212.22
-
 13
 
 812.212.23
@@ -932,15 +932,16 @@ Sostanze terapeutiche
 
 2 Il richiedente deve poter presentare all’Istituto, su semplice richiesta e in qualsiasi
 momento, una documentazione sulla qualità di cui agli articoli 3 rispettivamente 7
-OOMed19.
+OOMed23.
 
 Art. 33
 
 Procedura
 
-La presentazione e l’esame della domanda (notifica) sono retti dall’articolo 3 OM20.
+La presentazione e l’esame della domanda (notifica) sono retti dall’articolo 3 OM24.
 
-Sezione 2: Medicamenti in co-marketing
+Sezione 2:
+Medicamenti in co-marketing
 Art. 34
 
 Principio
@@ -960,7 +961,7 @@ una prova che il richiedente dispone di un’autorizzazione secondo l’articolo
 
 b.
 
-i dati amministrativi generali di cui all’articolo 2 lettera a OOMed21;
+i dati amministrativi generali di cui all’articolo 2 lettera a OOMed25;
 
 c.
 
@@ -982,9 +983,9 @@ eccezione della designazione. Altre eccezioni sono consentite soltanto se sono
 necessarie poiché per i medicamenti in co-marketing non sono omologate tutte le
 misure della confezione del preparato di base.
 
-19
-20
-21
+23
+24
+25
 
 14
 
@@ -1002,19 +1003,22 @@ Misure della confezione
 
 Per il medicamento in co-marketing possono essere omologate solo le misure della
 confezione omologate anche per il preparato di base.
-Art. 38
+Art. 3826
 
 Modifiche
 
 Se il preparato di base subisce modifiche che riguardano anche il medicamento in
-co-marketing, queste modifiche devono essere proposte per l’omologazione contemporaneamente anche per il medicamento in co-marketing.
+co-marketing, queste modifiche devono essere riprese per il medicamento in
+co-marketing. Le modifiche del medicamento in co-marketing devono essere notificate all’Istituto entro 30 giorni dall’approvazione delle modifiche del preparato di
+base.
 
-Sezione 3: Medicamenti veterinari
+Sezione 3:
+Medicamenti veterinari
 Art. 39
 
 Principio
 
-Un medicamento veterinario non soggetto a prescrizione medica per animali domestici ai sensi dell’articolo 3 capoverso 1 lettera b OMVet22 può essere omologato su
+Un medicamento veterinario non soggetto a prescrizione medica per animali domestici ai sensi dell’articolo 3 capoverso 1 lettera b OMVet27 può essere omologato su
 semplice notifica se è destinato soltanto a pesci ornamentali, uccelli ornamentali e
 canori, piccioni viaggiatori, rettili, anfibi o piccoli roditori.
 Art. 40
@@ -1035,7 +1039,7 @@ capoverso 1 lettera b LATer;
 
 c.
 
-i dati amministrativi generali di cui all’articolo 2 lettera a OOMed23;
+i dati amministrativi generali di cui all’articolo 2 lettera a OOMed28;
 
 d.
 
@@ -1051,35 +1055,40 @@ Medicamenti veterinari omologati all’estero
 
 medicamento equivalente per la stessa specie animale e la stessa indicazione, il
 rapporto di cui all’articolo 40 capoverso 1 lettera d può essere sostituito dall’omologazione estera corrispondente.
-2 L’Istituto può esigere ulteriori documenti e dati, segnatamente i risultati degli
 
-esami eseguiti dall’autorità estera.
+26
+27
+28
 
-22
-23
-
+Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal
+1° gen. 2013 (RU 2012 5677).
 RS 812.212.27
 RS 812.212.22
 
 15
 
 812.212.23
-Art. 42
 
 Sostanze terapeutiche
+
+2 L’Istituto può esigere ulteriori documenti e dati, segnatamente i risultati degli
+
+esami eseguiti dall’autorità estera.
+Art. 42
 
 Cambiamento di destinazione
 
 I medicamenti veterinari omologati su semplice notifica secondo la presente sezione
 sono esclusi dalla possibilità di cambiamento di destinazione di cui all’articolo 6
-OMVet24.
+OMVet29.
 
-Capitolo 6: Disposizioni finali
+Capitolo 6:
+Disposizioni finali
 Art. 43
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 9 novembre 200125
+L’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 9 novembre 200130
 concernente l’omologazione semplificata e l’obbligo di notificazione di medicamenti è abrogata.
 Art. 44
 
@@ -1087,8 +1096,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2006.
 
-24
-25
+29
+30
 
 16
 
