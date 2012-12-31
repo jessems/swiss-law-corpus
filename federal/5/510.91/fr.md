@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/823"
 title: "Loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS (LSIA)"
 short: "LSIA"
 lang: "fr"
-version: "2012-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20120716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-823-20120716-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-823-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les systèmes d’information de l’armée
 510.91
 
 (LSIA)
-du 3 octobre 2008 (Etat le 16 juillet 2012)
+du 3 octobre 2008 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 40, al. 2, et 60, al. 1, de la Constitution1,
@@ -502,7 +502,7 @@ une décision de non-recrutement, d’exclusion ou de dégradation au sens de
 la loi du 3 février 1995 sur l’armée (LAAM)7;
 
 Introduite par le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 RS 311.0
 RS 510.10
 
@@ -536,6 +536,9 @@ libérée de ses obligations militaires pour raison d’âge.
 4 Les données fournies volontairement sont détruites à la demande de la personne
 
 concernée.
+4bis Les données relatives à la remise et à la reprise de l’arme personnelle sont
+
+conservées pendant vingt ans à compter de la libération des obligations militaires.8
 5 Les autres données sont conservées cinq ans à compter de la libération des obliga-
 
 tions militaires.
@@ -573,17 +576,22 @@ les données fournies volontairement par la personne concernée.
 2 Il contient les données recueillies lors des examens, tests et questionnaires du
 
 recrutement et fondant les décisions visées à l’al. 1, let. a. Ces données concernent:
-a.
+8
 
-l’état de santé: anamnèse, électrocardiogramme, fonction pulmonaire, ouïe et
-vue, test d’intelligence, test de compréhension d’un texte écrit, questionnaire
-en vue du dépistage de troubles psychiques, analyses de laboratoire et radiographies volontaires;
+Introduit par le ch. II de la LF du 23 déc. 2011, en vigueur depuis le 1er janv. 2013
+(RO 2012 4551 6775; FF 2011 4217).
 
 7
 
 510.91
 
 Organisation et administration
+
+a.
+
+l’état de santé: anamnèse, électrocardiogramme, fonction pulmonaire, ouïe et
+vue, test d’intelligence, test de compréhension d’un texte écrit, questionnaire
+en vue du dépistage de troubles psychiques, analyses de laboratoire et radiographies volontaires;
 
 b.
 
@@ -659,13 +667,16 @@ services et aux médecins chargés du recrutement.
 2 Il communique les décisions relatives à l’aptitude au service militaire ou au service
 
 de protection civile aux services suivants:
+a.
 
 8
 
-a.
-
 les services fédéraux et cantonaux chargés de la perception de la taxe
 d’exemption de l’obligation de servir;
+
+Systèmes d’information de l’armée. LF
+
+510.91
 
 b.
 
@@ -679,11 +690,7 @@ les autorités de la protection civile des cantons de domicile chargées des
 contrôles et de l’instruction, pour les personnes qui ont été déclarées aptes au
 service de protection civile;
 
-Systèmes d’information de l’armée. LF
-
 d.
-
-510.91
 
 l’organe d’exécution du service civil, pour les personnes ayant déposé une
 demande d’admission au service civil.
@@ -743,7 +750,6 @@ mener des études scientifiques dans le domaine du service sanitaire;
 d.
 
 traiter les données fondant l’appréciation de l’aptitude au travail des personnes astreintes au service civil.
-
 9
 
 510.91
@@ -889,7 +895,7 @@ c.
 les autorités fédérales et cantonales chargées de la perception de la taxe
 d’exemption, lorsque ces données sont nécessaires à l’exonération de la taxe
 prévue à l’art. 4, al. 1, let. b, de la loi fédérale du 12 juin 1959 sur la taxe
-d’exemption de l’obligation de servir8;
+d’exemption de l’obligation de servir9;
 
 d.
 
@@ -900,14 +906,14 @@ e.
 
 les médecins mandatés par l’organe d’exécution du service civil, lorsque ces
 données sont nécessaires aux examens et mesures prévus à l’art. 33 de la loi
-fédérale du 6 octobre 1995 sur le service civil9.
+fédérale du 6 octobre 1995 sur le service civil10.
 
 3 Il communique aux autorités ou services ci-après les décisions concernant l’apti-
 
 tude au service militaire ou au service de protection civile:
 
-8
 9
+10
 
 a.
 
@@ -1670,7 +1676,7 @@ les données relatives à l’exécution et au résultat du contrôle de sécuri
 
 j.
 
-les données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération10;
+les données visées aux art. 27 et 28 de la loi du 24 mars 2000 sur le personnel de la Confédération11;
 
 k.
 
@@ -1682,7 +1688,7 @@ les données destinées au service des militaires décédés ou disparus;
 
 m. la confession.
 
-10
+11
 
 20
 
@@ -1863,7 +1869,7 @@ Systèmes d’information de l’armée. LF
 d.
 
 les données visées à l’art. 51 de la loi du 23 juin 2006 sur les professions
-médicales11 qui sont indispensables pour assurer l’exploitation médicale et
+médicales12 qui sont indispensables pour assurer l’exploitation médicale et
 technique des installations sanitaires et vétérinaires, des services de sauvetage et des centres de transfusion sanguine de la santé publique;
 
 e.
@@ -1939,7 +1945,7 @@ Communication des données
 Les données du SIC SSC sont accessibles en ligne aux services et personnes ci-après
 appartenant au SSC:
 
-11
+12
 
 a.
 
@@ -2931,7 +2937,7 @@ Systèmes d’information de l’armée. LF
 f.
 
 gérer les certificats de formation des conducteurs conformément à l’Accord
-européen du 30 septembre 1957 relatif au transport international de marchandises dangereuses par route12;
+européen du 30 septembre 1957 relatif au transport international de marchandises dangereuses par route13;
 
 g.
 
@@ -2998,7 +3004,7 @@ Conservation des données
 Les données du SIAC sont conservées jusqu’à la libération des obligations militaires
 de la personne concernée.
 
-12
+13
 
 RS 0.741.621
 
@@ -3011,7 +3017,7 @@ Organisation et administration
 Chapitre 5 Systèmes d’information sur la sécurité
 Section 1
 Système d’information sur le contrôle de sécurité relatif aux personnes
-Art. 14413
+Art. 14414
 
 Organe responsable
 
@@ -3047,10 +3053,10 @@ Collecte des données
 1 Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes
 
 collectent les données destinées à être versées au SICSP auprès des services et
-personnes suivants:14
+personnes suivants:15
 
-13
 14
+15
 
 36
 
@@ -3084,9 +3090,9 @@ g.
 les personnes de référence désignées par la personne concernée.
 
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 
 Systèmes d’information de l’armée. LF
 
@@ -3094,7 +3100,7 @@ Systèmes d’information de l’armée. LF
 
 2 Elles ont accès en ligne aux registres et banques de données ci-après, dans les
 
-limites prévues par les dispositions correspondantes:15
+limites prévues par les dispositions correspondantes:16
 a.
 
 l’index national de police;
@@ -3107,21 +3113,21 @@ c.
 
 le système de traitement des données relatives à la protection de l’Etat, sous
 réserve de l’art. 20, al. 2, de la loi fédérale du 21 mars 1997 instituant des
-mesures visant au maintien de la sûreté intérieure16.
+mesures visant au maintien de la sûreté intérieure17.
 
 3 Elles peuvent demander aux organes de sûreté fédéraux ou aux autorités cantonales
 
 concernées de leur communiquer des données auxquelles elles n’ont pas accès.
 Ceux-ci peuvent les autoriser à accéder en ligne à leurs registres et banques de
-données.17
+données.18
 Art. 148
 
 Communication des données
 
 1 Le CSP DDPS donne accès en ligne aux données du SICSP aux autorités et servi-
 
-ces suivants:18
-a.19 les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
+ces suivants:19
+a.20 les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes;
 b.
 
 le service responsable de la sécurité industrielle du DDPS;
@@ -3140,14 +3146,14 @@ les services fédéraux responsables des tâches relatives à la sécurité.
 
 2 Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes
 
-communiquent le résultat des contrôles de sécurité aux services et personnes suivants:20
+communiquent le résultat des contrôles de sécurité aux services et personnes suivants:21
 
-15
 16
 17
 18
 19
 20
+21
 
 a.
 
@@ -3166,16 +3172,16 @@ d.
 en cas de recours: les tiers qui ont qualité pour recourir.
 
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 RS 120
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 
 37
 
@@ -3186,7 +3192,7 @@ Organisation et administration
 3 Aux fins d’une utilisation ultérieure dans des systèmes de sécurité, le CSP DDPS
 peut communiquer par voie électronique les données ci-après aux services fédéraux
 devant recourir aux données du contrôle de sécurité pour leurs activités, pour autant
-que la communication de ces données ne soit pas contraire aux intérêts de la personne concernée:21
+que la communication de ces données ne soit pas contraire aux intérêts de la personne concernée:22
 
 a.
 
@@ -3206,7 +3212,7 @@ Conservation des données
 
 1 Les autorités chargées d’effectuer les contrôles de sécurité relatifs à des personnes
 
-détruisent immédiatement:22
+détruisent immédiatement:23
 a.
 
 les données qui reposent sur des suppositions ou de simples soupçons;
@@ -3225,11 +3231,11 @@ les données erronées.
 
 2 Elles conservent les données dix ans au plus ou aussi longtemps que la personne
 
-concernée occupe le poste, exerce la fonction ou exécute le mandat.23
+concernée occupe le poste, exerce la fonction ou exécute le mandat.24
 
 Section 2
 Système d’information sur le contrôle de sécurité industrielle
-Art. 15024
+Art. 15025
 
 Organe responsable
 
@@ -3243,19 +3249,19 @@ But
 Le SICSI contribue à l’exécution de la procédure visant la sauvegarde du secret ainsi
 que des contrôles de sécurité relatifs aux personnes qui en découlent.
 
-21
 22
 23
 24
+25
 
 38
 
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le
-16 juillet 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008 (Subordination de la Protection des
 informations et des objets au Secrétariat général du DDPS, en vigueur depuis le
 1er janv. 2010 (RO 2009 6615).
@@ -3300,7 +3306,7 @@ Section 3
 
 Système d’information sur les demandes de visite
 
-Art. 15625
+Art. 15626
 
 Organe responsable
 
@@ -3318,7 +3324,7 @@ Données
 
 Le SIDV contient les données suivantes:
 
-25
+26
 
 a.
 
@@ -3474,7 +3480,7 @@ Le SI SIN poursuit les buts suivants:
 a.
 
 régler les actions en dommages et intérêts conformément aux art. 134 à 139
-LAAM26;
+LAAM27;
 
 b.
 
@@ -3491,7 +3497,7 @@ Données
 
 Le SI SIN contient les données suivantes:
 
-26
+27
 
 a.
 
@@ -3852,9 +3858,9 @@ Entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er janvier 201027
+Date de l’entrée en vigueur: 1er janvier 201028
 
-27
+28
 
 46
 
@@ -3867,9 +3873,9 @@ Annexe
 (art. 187)
 
 Modification du droit en vigueur
-...28
+...29
 
-28
+29
 
 Les mod. peuvent être consultées au RO 2009 6617.
 
