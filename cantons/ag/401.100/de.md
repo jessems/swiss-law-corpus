@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/233/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 401.100
 
 Schulgesetz
-Vom 17. März 1981 (Stand 1. Januar 2011)
+Vom 17. März 1981 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 28–35 und 38bis der Kantonsverfassung,
@@ -74,8 +74,8 @@ ausserhalb des Kantons sowie von Studierenden an der aargauischen Maturitätssch
 § 4*
 Schulpflicht
 Alle Kinder und Jugendlichen mit Aufenthalt im Kanton unterstehen der Schulpflicht. Sie dauert 9 Jahre oder bis zum erfolgreichen früheren Abschluss einer
-Grundausbildung an der Volksschule, längstens jedoch bis zur Vollendung des
-16. Altersjahres.
+Grundausbildung an der Volksschule, längstens jedoch bis zur Vollendung des 16.
+Altersjahres.
 2
 Kinder, die bis zum 30. April das sechste Altersjahr vollendet haben, werden auf
 Beginn des nächsten Schuljahres schulpflichtig. Bei mangelnder Schulreife wird der
@@ -525,12 +525,13 @@ Schulpflege gemahnt und im Wiederholungsfall mit einer Busse bestraft.
 
 Wenn das Fernhalten gemäss Absatz 2 länger als drei Schultage dauert, erstattet
 die Schulpflege von Amtes wegen Strafanzeige bei der Staatsanwaltschaft für die
-Bezirke und nötigenfalls Meldung an die Vormundschaftsbehörde gemäss
-Art. 307 ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 1). Die
-Eltern beziehungsweise Pflegeeltern sind mit einer Busse von mindestens Fr. 600.–
-bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer Busse von mindestens
-Fr. 1'000.– bis höchstens Fr. 2'000.–, zu bestrafen. *
+Bezirke und nötigenfalls Meldung an die Kindes- und Erwachsenenschutzbehörde
+gemäss Art. 307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB) vom
+10. Dezember 1907 1). Die Eltern beziehungsweise Pflegeeltern sind mit einer Busse
+von mindestens Fr. 600.– bis höchstens Fr. 1'000.–, im Wiederholungsfall mit einer
+Busse von mindestens Fr. 1'000.– bis höchstens Fr. 2'000.–, zu bestrafen. *
 § 37a * Strafkompetenz der Schulpflege; Rechtsmittel
+1
 Die Schulpflege kann gemäss den §§ 36a Abs. 3 und 37 Abs. 2 Bussen durch
 Strafbefehl bis höchstens Fr. 500.– aussprechen.
 2
@@ -544,8 +545,6 @@ Gegen den Strafentscheid kann innert 20 Tagen nach Eröffnung bei der Bezirksger
 5
 Im Übrigen gelten die Vorschriften des Schweizerischen Strafgesetzbuchs vom
 21. Dezember 1937 2). *
-1
-
 § 38
 Unterrichtsbesuch; Dispensation; Urlaub *
 1
@@ -617,7 +616,10 @@ Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege einen 
 Schulwochen pro Schuljahr verfügen.
 2
 Das Departement Bildung, Kultur und Sport kann auf Antrag der Schulpflege in
-Abstimmung mit der Vormundschaftsbehörde beziehungsweise der Jugendanwaltschaft eine Schülerin oder einen Schüler für die Dauer eines Verfahrens um Einweisung in ein Erziehungsheim vom Unterrichtsbesuch ausschliessen, wenn der ordentliche Schulbetrieb auf andere Weise nicht gewährleistet werden kann.
+Abstimmung mit der Kindes- und Erwachsenenschutzbehörde beziehungsweise der
+Jugendanwaltschaft eine Schülerin oder einen Schüler für die Dauer eines Verfahrens um Einweisung in ein Erziehungsheim vom Unterrichtsbesuch ausschliessen,
+wenn der ordentliche Schulbetrieb auf andere Weise nicht gewährleistet werden
+kann. *
 1
 
 13
@@ -1044,28 +1046,7 @@ Kindergärten aus.
 
 …
 
-§ 67a * Leistungen des Kantons an die Schulausgaben für Oberstufenzentren
-Der Kanton gewährt Beiträge an Neu- und Umbauten von Oberstufenzentren. Diese betragen 5–20 % der subventionsberechtigten Ausgaben.
-2
-Der Kanton gewährt Beiträge an Massnahmen zur Bildung von Oberstufenzentren,
-wie Organisationskosten, Umnutzung von Schulraum und Einrichtungen für unterrichtsunabhängige Betreuungsangebote. Diese betragen bis zu 50 % der subventionsberechtigten Ausgaben.
-3
-Der Regierungsrat legt die als subventionsberechtigt anerkannten Ausgaben fest.
-Es dürfen nur Ausgaben anerkannt werden, welche die Umsetzung der regionalen
-Planung begünstigen, die Oberstufenzentren fördern, für eine einwandfreie Erfüllung der kommunalen Aufgaben sachlich erforderlich sind und sich auf Investitionen
-stützen, die einen lehrplangerechten und wirtschaftlichen Schulbetrieb gewährleisten. Die Beitragshöhe richtet sich nach dem Nutzen, der durch die Regionalisierung
-erreicht werden kann.
-4
-…*
-1
-
-1)
-
-22
-
-AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
-
-401.100
+§ 67a * …
 § 67b * Leistungen des Kantons an die Strukturen der ausserschulischen Jugendarbeit
 1
 Der Kanton kann Gemeinden und Kirchgemeinden Beiträge gewähren an den Aufund Ausbau von Strukturen für die im informellen Bildungsbereich angesiedelte
@@ -1081,6 +1062,14 @@ Finanzierung der Sonderschulung und der besonderen Förder- und Stützmassnahmen
 1
 Die Finanzierung und Kostenverteilung der Sonderschulung und der besonderen
 Förder- und Stützmassnahmen regelt das Betreuungsgesetz.
+
+1)
+
+22
+
+AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
+
+401.100
 § 68a * Tagesschulen
 1
 Für die zusätzlichen Kosten von Tagesschulen, wie Verpflegung und unterrichtsunabhängige Betreuung, können die Schulträger von den Inhabern der elterlichen
@@ -1107,12 +1096,7 @@ Für die Betreuung und Beaufsichtigung einzelner Bereiche kann die Schulpflege
 auf ihre Amtsdauer besondere Kommissionen von wenigstens 3 Mitgliedern wählen. *
 2
 Ein Vertreter der Lehrerschaft nimmt an den Sitzungen mit beratender Stimme teil.
-
-23
-
-401.100
 § 71 * Aufgaben
-1
 Die Schulpflege ist verantwortlich für die Führung des Kindergartens sowie der
 Volksschule und beaufsichtigt die private Schulung. Sie trifft alle Entscheidungen,
 die mit einem ordentlichen Rechtsmittel angefochten werden können. *
@@ -1123,6 +1107,11 @@ die interne Qualitätssicherung und -entwicklung wahr und ist der Schulpflege un
 Der Regierungsrat regelt die Einzelheiten zur Schulleitung. Er kann für kleine
 Schulen von der Einsetzung einer Schulleitung absehen und die entsprechenden
 Kompetenzen bei der Schulpflege belassen.
+1
+
+23
+
+401.100
 § 72
 Kirchlicher Religionsunterricht
 1
@@ -1157,14 +1146,13 @@ Der Kanton kann für Mitglieder von Schulpflegen Weiterbildungskurse anbieten.
 Er verrechnet die Kosten der Gemeinde oder dem Gemeindeverband weiter.
 1
 
-24
-
-401.100
 § 74
 Kompetenzgeld
-1
 Zur Bestreitung besonderer nicht voraussehbarer Bedürfnisse der Schule ist der
 Schulpflege alljährlich im Voranschlag ein angemessener Kredit einzuräumen.
+
+1
+
 § 75
 Beschwerderecht
 Gegen Entscheide der Schulpflege kann innert 30 Tagen von der Zustellung an
@@ -1172,6 +1160,9 @@ Beschwerde beim Schulrat des Bezirks geführt werden.Vorbehalten bleibt die Zust
 
 1
 
+24
+
+401.100
 7.2. Schulrat des Bezirks
 § 76
 Zusammensetzung und Wahl
@@ -1206,16 +1197,8 @@ Zusammensetzung und Wahl
 1
 Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher des
 Erziehungsdepartementes 1); die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
-1)
-
-Heute: Departement Bildung, Kultur und Sport
-
-25
-
-401.100
 § 80
 Aufgaben
-1
 Der Erziehungsrat ist als vorberatende Behörde des Regierungsrats und beratende
 Behörde des Departements Bildung, Kultur und Sport in allen Schulfragen von
 grundsätzlicher Bedeutung anzuhören. *
@@ -1226,6 +1209,15 @@ die Prüfungen in den öffentlichen Schulen;
 b)
 die Schulorganisation, soweit sie nicht dem Regierungsrat oder dem Departement Bildung, Kultur und Sport überlassen ist, insbesondere die Zusammenarbeit zwischen den einzelnen Stufen und Typen;
 c) * das Lehrmittelwesen.
+1
+
+1)
+
+Heute: Departement Bildung, Kultur und Sport
+
+25
+
+401.100
 § 81
 Genehmigung durch den Regierungsrat
 1
@@ -1259,22 +1251,24 @@ Aufgaben
 Das Schul- und Bildungswesen des Kantons untersteht der Leitung des Erziehungsdepartementes 1). Es ist in allen Fragen zuständig, deren Behandlung nicht
 dem Regierungsrat, dem Erziehungsrat oder einer anderen Instanz durch Gesetz
 übertragen ist.
+§ 86a * Berichterstattung
+Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom
+17. Dezember 2002 2) unterstellten Personals per Stichtag 1. November.
+1
+
+§ 87 *
 
 1)
+2)
 
 26
 
-Heute: Departement Bildung, Kultur und Sport
-
-401.100
-§ 86a * Berichterstattung
-1
-Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom
-17. Dezember 2002 1) unterstellten Personals per Stichtag 1. November.
-§ 87 *
-
 …
 
+Heute: Departement Bildung, Kultur und Sport
+SAR 411.200
+
+401.100
 7.5. Regierungsrat
 § 88
 Zuständigkeit
@@ -1304,13 +1298,6 @@ anderen Trägern geführt werden. Er kann festlegen, dass von Studierenden diese
 Schulen mit Wohnsitz im Kanton ein Kostenbeitrag erhoben wird, wenn der Kanton
 selbst für vergleichbare Ausbildungen persönliche Studiengelder vorsieht. Der Grosse Rat setzt den Rahmen fest. *
 
-1)
-
-SAR 411.200
-
-27
-
-401.100
 8. Schluss- und Übergangsbestimmungen
 § 90
 Aufhebung bisherigen Rechts
@@ -1319,6 +1306,16 @@ Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben,
 insbesondere das Schulgesetz vom 20. November 1940 1) und das Gesetz über den
 Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom
 18. Dezember 1845 2).
+
+1)
+2)
+
+AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
+AGS Bd. 1 S. 87
+
+27
+
+401.100
 § 90a * Hängige Verfahren der Änderung vom 1. März 2005
 1
 Die beim Inkrafttreten dieser Änderung bereits angehobenen Verfahren werden
@@ -1329,20 +1326,8 @@ und das Verfahren in der Rechtsmittelinstanz nach neuem Recht.
 1
 Nach Inkrafttreten dieser Änderung kann die Anzahl der Mitglieder des Schulrats
 des Bezirks während der laufenden Amtsperiode auf 9 respektive 7 Personen gesenkt werden.
-
-1)
-2)
-
-28
-
-AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
-AGS Bd. 1 S. 87
-
-401.100
-
 § 91
 Inkrafttreten
-1
 Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens; er ist mit dem Vollzug beauftragt.
 2
 Bis zum Erlass der Gesetzgebung gemäss § 69 Abs. 3 und Abs. 4 der Kantonsverfassung gelten für das Wahlverfahren der Lehrkräfte an öffentlichen Schulen die
@@ -1355,6 +1340,7 @@ Amtsdauer als gewählt.
 4
 Die Einführung des 9. Pflichtschuljahres hat innert 5 Jahren nach Inkrafttreten
 dieses Gesetzes zu erfolgen.
+1
 
 Aarau, den 17. März 1981
 
@@ -1364,15 +1350,17 @@ Staatsschreiber
 SIEBER
 
 Angenommen in der Volksabstimmung vom 27. September 1981.
-Inkrafttreten: 1. April 1982 1); §§ 42 und 43: 1. August 1984 2)
+Inkrafttreten: 1. April 1982 2); §§ 42 und 43: 1. August 1984 3)
 
 1)
 2)
+3)
 
+28
+
+AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
 RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
 RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
-
-29
 
 401.100
 
@@ -1633,8 +1621,6 @@ aufgehoben
 geändert
 eingefügt
 
-30
-
 AGS Fundstelle
 AGS 1998 S. 175
 AGS 1998 S. 175
@@ -1698,6 +1684,8 @@ AGS 2004 S. 157
 AGS 2004 S. 157
 AGS 2005 S. 193
 AGS 2005 S. 193
+
+29
 
 401.100
 Beschluss
@@ -1768,6 +1756,8 @@ Beschluss
 03.07.2007
 03.07.2007
 04.12.2007
+
+30
 
 Inkrafttreten
 01.03.2005
@@ -2045,8 +2035,6 @@ AGS 2007 S. 361
 AGS 2007 S. 361
 AGS 2010 S. 39
 
-31
-
 401.100
 Beschluss
 04.12.2007
@@ -2152,7 +2140,21 @@ geändert
 
 geändert
 
-32
+08.11.2011
+06.12.2011
+06.12.2011
+
+01.01.2013
+01.01.2013
+01.01.2013
+
+§ 67a
+§ 37 Abs. 3
+§ 38d Abs. 2
+
+aufgehoben
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2008 S. 363
@@ -2180,6 +2182,11 @@ AGS 2010/5-3, AGS
 2010/5-4
 AGS 2010/5-3, AGS
 2010/5-4
+AGS 2012/7-4
+AGS 2012/6-3
+AGS 2012/6-3
+
+31
 
 401.100
 
@@ -2400,15 +2407,19 @@ geändert
 totalrevidiert
 geändert
 
+§ 37 Abs. 3
 § 37a
 § 37a Abs. 5
 
+06.12.2011
 01.03.2005
 16.03.2010
 
+01.01.2013
 01.08.2005
 01.01.2011
 
+geändert
 eingefügt
 geändert
 
@@ -2417,28 +2428,26 @@ geändert
 § 38 Abs. 2, lit. b)
 § 38 Abs. 3
 § 38 Abs. 4
-§ 38a
 
 17.03.1998
 01.03.2005
 01.03.2005
 01.03.2005
 17.03.1998
-01.03.2005
 
 01.08.1998
 01.08.2005
 01.08.2005
 01.08.2005
 01.08.1998
-01.08.2005
 
 Titel geändert
 geändert
 geändert
 geändert
 aufgehoben
-totalrevidiert
+
+32
 
 AGS Fundstelle
 AGS 2009 S. 303
@@ -2494,6 +2503,7 @@ AGS 2010/5-3, AGS
 AGS 2005 S. 254
 AGS 2010/5-3, AGS
 2010/5-4
+AGS 2012/6-3
 AGS 2005 S. 254
 AGS 2010/5-3, AGS
 2010/5-4
@@ -2502,16 +2512,15 @@ AGS 2005 S. 254
 AGS 2005 S. 254
 AGS 2005 S. 254
 AGS 1998 S. 175
-AGS 2005 S. 254
-
-33
 
 401.100
 Element
+§ 38a
 § 38b
 § 38b Abs. 2
 § 38c
 § 38d
+§ 38d Abs. 2
 § 38e
 § 38e Abs. 3
 § 38f
@@ -2533,9 +2542,11 @@ Titel 3.3.
 
 Beschluss
 01.03.2005
+01.03.2005
 04.12.2007
 01.03.2005
 01.03.2005
+06.12.2011
 01.03.2005
 04.12.2007
 01.03.2005
@@ -2557,9 +2568,11 @@ Beschluss
 
 Inkrafttreten
 01.08.2005
+01.08.2005
 01.01.2009
 01.08.2005
 01.08.2005
+01.01.2013
 01.08.2005
 01.01.2009
 01.08.2005
@@ -2580,10 +2593,12 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+totalrevidiert
 eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
 eingefügt
@@ -2646,6 +2661,7 @@ Titel 4.2.
 § 66
 § 67
 § 67a
+§ 67a
 § 67a Abs. 4
 § 67b
 § 68
@@ -2656,9 +2672,6 @@ Titel 4.2.
 § 70 Abs. 1
 § 71
 § 71 Abs. 1
-§ 73
-§ 73 Abs. 1
-§ 73 Abs. 2
 
 17.03.1998
 17.03.1998
@@ -2687,6 +2700,7 @@ Titel 4.2.
 22.02.2005
 22.02.2005
 11.01.2000
+08.11.2011
 02.07.2002
 31.03.2009
 02.05.2006
@@ -2697,9 +2711,6 @@ Titel 4.2.
 11.01.2000
 17.12.2002
 01.03.2005
-01.03.2005
-02.05.2006
-01.03.2005
 
 01.08.1998
 01.08.1998
@@ -2728,6 +2739,7 @@ Titel 4.2.
 01.01.2006
 01.01.2006
 01.01.2003
+01.01.2013
 01.01.2003
 01.01.2010
 01.01.2007
@@ -2738,9 +2750,6 @@ Titel 4.2.
 01.01.2003
 01.01.2005
 01.08.2005
-01.08.2005
-01.01.2007
-01.08.2005
 
 geändert
 geändert
@@ -2770,6 +2779,7 @@ totalrevidiert
 aufgehoben
 eingefügt
 aufgehoben
+aufgehoben
 eingefügt
 totalrevidiert
 eingefügt
@@ -2779,17 +2789,14 @@ geändert
 geändert
 totalrevidiert
 geändert
-Titel geändert
-geändert
-geändert
-
-34
 
 AGS Fundstelle
+AGS 2005 S. 254
 AGS 2005 S. 254
 AGS 2008 S. 363
 AGS 2005 S. 254
 AGS 2005 S. 254
+AGS 2012/6-3
 AGS 2005 S. 254
 AGS 2008 S. 363
 AGS 2005 S. 254
@@ -2840,6 +2847,7 @@ AGS 2002 S. 329
 AGS 2005 S. 568
 AGS 2005 S. 568
 AGS 2002 S. 329
+AGS 2012/7-4
 AGS 2002 S. 390
 AGS 2009 S. 303
 AGS 2006 S. 133
@@ -2850,12 +2858,14 @@ AGS 2002 S. 329
 AGS 2002 S. 329
 AGS 2004 S. 157
 AGS 2005 S. 254
-AGS 2005 S. 254
-AGS 2006 S. 133
-AGS 2005 S. 254
+
+33
 
 401.100
 Element
+§ 73
+§ 73 Abs. 1
+§ 73 Abs. 2
 § 73 Abs. 2bis
 § 73 Abs. 3
 § 73 Abs. 4
@@ -2866,6 +2876,9 @@ Element
 Beschluss
 01.03.2005
 02.05.2006
+01.03.2005
+01.03.2005
+02.05.2006
 02.05.2006
 01.03.2005
 17.12.2002
@@ -2874,12 +2887,18 @@ Beschluss
 Inkrafttreten
 01.08.2005
 01.01.2007
+01.08.2005
+01.08.2005
+01.01.2007
 01.01.2007
 01.08.2005
 01.01.2005
 01.01.2011
 
 Änderung
+Titel geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2963,7 +2982,12 @@ geändert
 eingefügt
 eingefügt
 
+34
+
 AGS Fundstelle
+AGS 2005 S. 254
+AGS 2006 S. 133
+AGS 2005 S. 254
 AGS 2005 S. 254
 AGS 2006 S. 133
 AGS 2006 S. 133
@@ -2989,5 +3013,3 @@ AGS 2005 S. 254
 AGS 1999 S. 119
 AGS 2005 S. 254
 AGS 2005 S. 254
-
-35
