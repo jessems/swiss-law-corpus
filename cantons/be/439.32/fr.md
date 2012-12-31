@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "439.32"
-title: "Gesetz betreffend den Beitritt des Kantons Bern zur Vereinbarung über die Hochschule ARC Bern-Jura- Neuenburg, zum interkantonalen Konkordat über die Errichtung einer Fachhochschule Westschweiz und zur interkantonalen Vereinbarung über die Errichtung der Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit"
+title: "Gesetz über den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Fachhochschule der Westschweiz und zur interkantonalen Vereinbarung über die Hochschule Arc Bern-Jura-Neuenburg"
 lang: "fr"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/112255/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/112283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20821"
 format: "pdf"
 ---
@@ -13,10 +13,9 @@ format: "pdf"
 8 septembre 2004
 
 Loi
-relative à l'adhésion du canton de Berne à la convention concernant
-la Haute Ecole ARC Berne-Jura-Neuchâtel, au concordat intercantonal
-créant une Haute Ecole Spécialisée de Suisse occidentale et à la
-convention intercantonale créant la Haute Ecole Spécialisée SantéSocial de Suisse romande
+relative à l'adhésion du canton de Berne à la convention
+intercantonale sur la Haute Ecole Spécialisée de Suisse occidentale et
+à la convention intercantonale concernant la Haute Ecole Arc BerneJura-Neuchâtel [Teneur du 11. 9. 2012]
 Le Grand Conseil du canton de Berne,
 en application de l'article 45, alinéa 3 et vu l'article 74, alinéa 2, lettre b de la Constitution cantonale [RSB
 101.1],
@@ -47,43 +46,37 @@ de permettre aux Hautes Ecoles concernées de faire face aux nouvelles missions 
 confiées par la Confédération et de répondre aux critères notamment économiques qu’elle leur a
 fixés.
 
-Art. 2
+Art. 2 [Teneur du 11. 9. 2012]
 Création, adhésion
-1 Le canton de Berne est cosignataire de la convention intercantonale du 6 juillet 2001 créant la Haute
+1 Le canton de Berne adhère à la convention intercantonale du 26 mai 2011 créant la Haute Ecole
 
-Ecole Spécialisée Santé- Social de Suisse romande (HES-S2), laquelle figure à l’annexe 1.
-2 Il adhère aux traités intercantonaux suivants:
+Spécialisée de Suisse occidentale (HES-SO), qui figure à l'annexe 1.
+2 Il est cosignataire de la convention intercantonale du 14 octobre 2003 concernant la Haute Ecole Arc
 
-a
-
-à la convention du 14 octobre 2003 concernant la Haute Ecole ARC Berne-Jura-Neuchâtel (HEARC), laquelle figure à l’annexe 2, et
-
-b
-
-au concordat intercantonal du 9 janvier 1997 créant une Haute Ecole Spécialisée de Suisse
-occidentale (HES-SO), lequel figure à l’annexe 3.
-
+Berne-Jura-Neuchâtel (HE-Arc), qui figure à l'annexe 2.
 Art. 3
 Contributions
-1 Le Conseil-exécutif est seul compétent pour décider des contributions du canton à la HES-S2, à la HE-
+1 Le Conseil-exécutif est seul compétent pour décider des contributions du canton à la HES-SO et à la
 
-ARC et à la HES-SO.
+HE-Arc [Teneur du 11. 9. 2012] .
 2 Il peut déléguer cette compétence entièrement ou en partie à la Direction compétente.
 
 Art. 4
 Modifications
-1 Le Conseil-exécutif est habilité à approuver les modifications des traités intercantonaux HES-S2, HE-
+1 Le Conseil-exécutif est habilité à approuver les modifications des traités intercantonaux HES-SO et HE-
 
-ARC et HES-SO, pour autant qu’elles soient mineures et relèvent de la procédure ou de l’organisation.
+Arc [Teneur du 11. 9. 2012] , pour autant qu'elles soient mineures et relèvent de la procédure ou de
+l'organisation.
 2 Il peut déléguer cette compétence entièrement ou en partie à la Direction compétente.
 
-Art. 5
+Art. 5 [Teneur du 11. 9. 2012]
+
 Dénonciation
-Le Conseil-exécutif est habilité, après avoir entendu le Conseil régional, à dénoncer les traités
-intercantonaux selon les dispositions respectives des traités HES-S2, HE-ARC et HES-SO.
+Le Conseil-exécutif est habilité à dénoncer les traités intercantonaux selon les dispositions respectives
+des traités HES-SO et HE-Arc.
 Art. 6
-Dispositions d’exécution
-Le Conseil-exécutif édicte les dispositions d’exécution relatives aux traités intercantonaux HES-S2, HEARC et HES-SO et à la présente loi.
+Dispositions d'exécution
+Le Conseil-exécutif édicte les dispositions d'exécution relatives aux traités intercantonaux HES-SO et HEArc [Teneur du 11. 9. 2012] et à la présente loi.
 Art. 7
 Abrogation d’un acte législatif
 L’arrêté du Grand Conseil du 10 juin 2002 relatif à l’adhésion du canton de Berne à la convention
@@ -96,845 +89,1036 @@ Berne, le 8 septembre 2004
 Au nom du Grand Conseil,
 le président: Dätwyler
 le vice-chancelier: Krähenbühl
-Annexe 1
-Convention intercantonale créant la Haute Ecole Spécialisée Santé-Social de Suisse romande
-(HES-S2)
-Préambule
-Vu l'article 48 de la Constitution fédérale [RS 101],
-la loi fédérale sur les hautes écoles spécialisées (LHES), du 6 octobre 1995 [RS 414.71] et son
-ordonnance relative à la création et à la gestion des hautes écoles spécialisées, du 11 septembre 1996
-[RS 414.711];
-le règlement concernant la reconnaissance des diplômes des Hautes Ecoles Spécialisées, de la
-Conférence suisse des directeurs cantonaux de l'instruction publique, du 10 juin 1999;
-l'ordonnance de la Conférence suisse des directeurs cantonaux des affaires sanitaires, concernant la
-reconnaissance des titres HES cantonaux sanctionnant des formations de la santé publique en Suisse, du
-24 novembre 2000;
-les cantons de Berne, de Fribourg, de Vaud, du Valais, de Neuchâtel, de Genève et du Jura décident de
-créer la Haute Ecole Spécialisée Santé-Social de Suisse romande, ci-après HES-S2, en vue:
-a
-
-d'élargir les perspectives de parcours professionnel des jeunes;
-
-b
-
-de renforcer l'offre régionale en filières de formation professionnelle du domaine des hautes
-écoles, dispensant un enseignement de haut niveau scientifique axé sur la pratique des
-professions auxquelles elles préparent;
-
-c
-
-de répondre aux besoins en ressources humaines induits par les politiques sanitaires et sociales
-de la région;
-
-conviennent ce qui suit:
-I. Généralités
+Annexe 1 [Teneur du 11. 9. 2012]
+Convention intercantonale sur la Haute Ecole Spécialisée de Suisse romande (HES-SO)
+Les cantons de Berne, de Fribourg, de Vaud, du Valais, de Neuchâtel, de Genève et du Jura,
+vu les articles 48 et 63a, alinéa 2 de la Constitution fédérale [RS 101],
+vu l'article 1a de la loi fédérale du 6 octobre 1995 sur les hautes écoles spécialisées (LHES) [RS 414.71],
+vu la convention du 9 mars 2001 entre les cantons de Fribourg, de Vaud, du Valais, de Neuchâtel, de
+Genève et du Jura, relative à la négociation, à la ratification, à l'exécution et à la modification des
+conventions intercantonales et des traités des cantons avec l'étranger (la convention des conventions),
+vu le rapport (message),
+arrêtent:
+1. Dispositions générales
 Art. 1
-Buts
-1 Les cantons de Berne, de Fribourg, de Vaud, du Valais, de Neuchâtel, de Genève et du Jura (ci-après
+Cantons partenaires et but général
+1 Les cantons de Berne, Fribourg, Vaud, Valais, Neuchâtel, Genève et Jura (ci-après les cantons
 
-cantons contractants) décident de créer la Haute école spécialisée santé-social de Suisse romande, ci-
+partenaires) constituent pour une durée indéterminée la Haute Ecole Spécialisée de Suisse occidentale
+(HES-SO), conformément à la législation fédérale.
+2 La HES-SO développe et coordonne notamment ses activités de formation et de recherche au sein de
 
-après HES-S2.
-2 La HES-S2 est composée des filières d'études de niveau HES reconnues par les autorités compétentes
-
-dans la formation au travail social et aux professions non-médicales de la santé.
-3 La liste des filières et des sites de formation de la HES-S2 est établie périodiquement.
+ses hautes écoles ainsi que des écoles rattachées par des conventions particulières.
+3 Elle contribue au développement social, économique et culturel des régions qui la composent.
 
 Art. 2
-Accords particuliers
-Afin de promouvoir la collaboration avec d'autres institutions ou organismes, notamment avec les autres
-HES de Suisse, la HES-S2 peut conclure des accords particuliers.
-Art. 3
-Compétences résiduelles
-Les compétences qui ne sont pas expressément attribuées à la HES-S2 et à ses organes sont exercées
-par les autorités compétentes selon le droit cantonal.
-Art. 4
-Instances cantonales
-1 Des instances cantonales ou intercantonales regroupent les sites de formation situés dans le ou les
+Forme juridique et siège
+1 La HES-SO est un établissement intercantonal de droit public doté de la personnalité juridique.
+2 Elle est autonome dans les limites de la présente convention et de sa convention d'objectifs.
+3 C'est une institution à but non lucratif.
+4 Elle peut associer ou intégrer, par conventions particulières, des hautes écoles disposant de statuts
 
-cantons dispensant les formations précitées. Elles répondent devant la HES-S2 de l'activité de formation
-de ces sites.
-2 Les relations entre instances cantonales ou intercantonales et sites de formation sont réglées par le
-
-droit cantonal des sites de formation.
-Art. 5
-Personnalité juridique et responsabilité
-1 La HES-S2 est une institution de droit public, dotée de la personnalité morale.
-2 Elle ne poursuit aucun but lucratif.
-3 La HES-S2 répond du dommage causé sans droit à un tiers par un des agents de ses organes centraux
-
-dans l'exercice de ses fonctions. La HES-S2 conclut une assurance pour couvrir ce risque de
-responsabilité.
-4 La personne qui s'estime lésée ne peut intenter une action directe contre le membre du personnel
-
-auquel elle reproche une faute.
-5 Lorsque la HES est tenue de réparer le dommage causé, elle dispose d'une action récursoire contre
-
-l'agent qui a agi par dol ou négligence grave, même après résiliation des rapports de service. Celle-ci se
-prescrit par un an dès le jour où la responsabilité de la HES-S2 a été reconnue par jugement, transaction,
-acquiescement ou d'une autre manière.
-6 Pour le surplus, les dispositions sur la responsabilité des fonctionnaires de la République et Canton du
-
-Jura sont applicables par analogie.
-Art. 6
-Siège administratif
-La HES-S2 a son siège administratif à Delémont, dans la République et Canton du Jura.
-II. Organes
-Art. 7
-Organes
-Les organes de la HES-S2 sont les suivants:
-1.0
-
-Organes centraux
-
-1.1
-
-Organe stratégique
-
-1.1.1 Le Comité stratégique
-1.2
-
-Organes de direction et de coordination
-
-1.2.1 Le Comité directeur
-1.2.2 Le Secrétariat général
-1.2.3 Les secteurs de formation
-1.2.4 La commission spéciale des admissions
-1.3
-
-Organes consultatifs
-
-1.3.1 Le Conseil consultatif de la HES-S2
-1.3.2 La Conférence des responsables des filières
-1.3.3 Autres organes consultatifs
-1.4
-
-Organe de contrôle
-
-2.0
-
-Instances cantonales ou intercantonales
-
-3.0
-
-Sites de formation
-
-1.0 Organes centraux
-1.1 Organe stratégique
-1.1.1 Le Comité stratégique
-Art. 8
-Composition
-1 Le Comité stratégique est composé de sept conseillères et conseillers d'Etat, représentant les cantons
-
-contractants.
-2 Elles ou ils ne peuvent être représenté/es.
-
-Art. 9
-Compétences
-1 Le Comité stratégique a les compétences suivantes:
-
+spécifiques, notamment
 a
 
-fixer les objectifs stratégiques sur proposition du Comité directeur, en particulier choisir les
-domaines de formation et de spécialisation, déterminer les filières d'études principales et les
-cours et études post-grade, définir et répartir les centres de compétence et fixer les priorités en
-matière de recherche appliquée et développement;
+la Haute Ecole de Théâtre de Suisse romande (HETSR),
 
 b
 
-décider des mesures de régulation des admissions lorsque le nombre de places de formation
-disponibles l'exige;
+l'Ecole d'ingénieurs de Changins,
 
 c
 
-décider du budget annuel et du plan financier pluriannuel, sur proposition du Comité directeur;
+l'Ecole hôtelière de Lausanne.
+
+Ces hautes écoles sont financées selon des accords particuliers.
+5 La HES-SO a son siège administratif à Delémont, dans la République et canton du Jura.
+
+Art. 3
+Vision
+1 La HES-SO se positionne comme un acteur reconnu du paysage suisse et international des hautes
+
+écoles.
+2 Elle contribue de manière significative au rayonnement de la Suisse occidentale par la qualité de ses
+
+prestations, par le haut niveau de compétences de ses diplômés et par l'excellence de son personnel.
+Art. 4
+Missions
+1 La HES-SO dispense un enseignement de niveau tertiaire universitaire axé sur la pratique et qui s'inscrit
+
+prioritairement dans le prolongement d'une formation professionnelle de base.
+2 Les formations sont sanctionnées par un diplôme de bachelor et de master HES-SO. L'offre comprend
+
+également des études postgrades et du perfectionnement professionnel.
+3 La HES-SO réalise des projets de recherche appliquée et de développement dont elle intègre les
+
+résultats à ses enseignements. Elle fournit des prestations à des tiers et assure les échanges avec les
+milieux de la pratique.
+4 Elle encourage le transfert des connaissances et des technologies.
+5 Pluridisciplinaire, elle est orientée vers l'innovation et la créativité.
+6 Elle contribue à l'élargissement des connaissances et à leur mise en valeur au profit des étudiantes et
+
+étudiants et de la société.
+7 Dans l'accomplissement de ses missions, elle veille à assurer un développement économique, social,
+
+écologique, environnemental et culturel durable.
+8 Elle prend en compte le bilinguisme dans les cantons concernés.
+
+2. Relations entre les cantons et la HES-SO
+Art. 5
+Convention d'objectifs
+1 Les cantons concluent avec la HES-SO une convention d'objectifs quadriennale (ci-après la convention
+
+d'objectifs).
+2 La convention d'objectifs définit les missions HES et contient en particulier:
+
+a
+
+les missions de la HES-SO et de ses hautes écoles ainsi que des hautes écoles au bénéfice
+d'une convention particulière,
+
+b
+
+les axes de développement stratégiques majeurs (Enseignement et Recherche appliquée et
+Développement [Ra&D]),
+
+c
+
+le portefeuille de produits offerts (formation de base; Ra&D),
 
 d
 
-fixer la dotation au fonds stratégique de développement dans le cadre du budget;
+le plan financier et de développement (enveloppe globale assortie d'un engagement financier),
 
 e
 
-fixer les montants des contributions cantonales et ceux de la redistribution aux instances
-cantonales selon les critères fixés dans la présente convention;
+les objectifs et leurs indicateurs de mesure.
+
+3 La convention d'objectifs est signée par le Comité gouvernemental au nom des cantons, et par la
+
+Rectrice ou le Recteur au nom de la HES-SO.
+4 La convention d'objectifs est déclinée en mandats de prestations entre le Rectorat, les Responsables de
+
+domaine et les Directions générales des hautes écoles ainsi que les organes responsables des hautes
+écoles bénéficiant d'une convention particulière. Ces mandats définissent notamment les missions ainsi
+que les portefeuilles de produits et de compétences en matière d'enseignement et de recherche.
+Art. 6
+Plan financier et budget
+
+1 Le plan financier et de développement, défini dans la convention d'objectifs, constitue une enveloppe
+
+globale dans les limites du droit des cantons partenaires.
+2 Les contributions des cantons au budget de la HES-SO sont soumises à l'approbation des cantons
+
+partenaires conformément à la procédure budgétaire de chaque canton.
+Art. 7
+Rapport de gestion
+1 Le Comité gouvernemental établit chaque année un rapport de gestion, qui est transmis par les
+
+gouvernements aux parlements des cantons partenaires.
+2 Le rapport de gestion porte sur les objectifs stratégiques de la HES-SO et leur réalisation, l'évaluation
+
+des résultats de la convention d'objectifs, la planification financière pluriannuelle, le budget annuel et les
+comptes de la HES-SO.
+Art. 8
+Délégation de compétences normatives
+Les cantons partenaires délèguent à la HES-SO la faculté d'édicter les règles de droit portant sur les
+aspects académiques nécessaires à son activité et à son fonctionnement.
+Art. 9
+Principe de subsidiarité
+Les compétences qui ne sont pas expressément attribuées à la HES-SO sont exercées par les autorités
+compétentes selon le droit cantonal ou intercantonal.
+Art. 10
+Contrôle interparlementaire (Commission interparlementaire)
+1 Les règles de la Convention intercantonale, du 13 septembre 2002, relative au contrôle parlementaire
+
+de la Haute Ecole Spécialisée de Suisse occidentale, ainsi que le chapitre 4 de la Convention, du 5 mars
+2010, relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification,
+de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec
+l'étranger (Convention sur la participation des parlements, CoParl) sont applicables au contrôle
+parlementaire coordonné de la HES-SO.
+2 La Commission interparlementaire est chargée du contrôle parlementaire coordonné de la HES-SO, et
+
+porte au moins
+a
+
+sur les objectifs stratégiques de l'institution et leur réalisation,
+
+b
+
+sur la planification financière pluriannuelle,
+
+c
+
+sur le budget annuel de l'institution,
+
+d
+
+sur ses comptes annuels,
+
+e
+
+sur l'évaluation des résultats obtenus par l'institution.
+
+3 Elle est informée des éventuelles mesures de régulation des admissions.
+
+3. Principes de fonctionnement
+Art. 11
+Liberté académique
+La liberté de l'enseignement et de la recherche est garantie, dans les limites des devoirs inhérents aux
+différentes fonctions.
+Art. 12
+Equité
+La HES-SO applique le principe d'équité dans son fonctionnement.
+Art. 13
+Egalité
+
+La HES-SO promeut l'égalité des chances.
+Art. 14
+Participation
+1 La participation des étudiantes et étudiants et des personnels des hautes écoles est garantie dans la
+
+HES-SO et dans les hautes écoles.
+2 Elle se concrétise notamment par la participation de représentantes et représentants de ces derniers au
+
+Conseil de concertation.
+Art. 15
+Propriété intellectuelle
+1 Les hautes écoles sont titulaires des droits de propriété intellectuelle portant sur toutes les créations
+
+intellectuelles ainsi que les résultats de recherches obtenus dans l'exercice de leurs fonctions par les
+personnes ayant une relation contractuelle de travail avec ces dernières. Les droits d'auteur ne sont pas
+concernés par cette disposition.
+2 Les hautes écoles sont titulaires des droits d'utilisation exclusifs des logiciels que des personnes ayant
+
+des rapports de travail avec elles créent dans l'exercice de leur fonction. Les hautes écoles peuvent
+convenir avec les ayants droits de se faire céder les droits d'auteur sur les autres catégories d'œuvres.
+3 Les hautes écoles assurent la protection et la valorisation des résultats de la recherche, notamment par
+
+des demandes de brevets et par leur exploitation commerciale directe ou l'octroi de licences. A défaut,
+dans un délai de douze mois, les droits dont elles sont investies retournent aux personnes qui sont à
+l'origine des créations considérées.
+4 Une indemnité équitable est versée à l'auteur de l'invention si l'exploitation de celle-ci engendre des
+
+bénéfices.
+5 Les dispositions particulières prévues par les hautes écoles et les organes de financement de la
+
+recherche sont réservées.
+6 Les droits sur les biens immatériels résultant de collaborations font l'objet de contrats spécifiques.
+
+Art. 16
+Qualité
+1 La HES-SO garantit l'application des standards de qualité définis sur le plan national et international par
+
+les organes d'accréditation compétents.
+2 Sous la responsabilité du Rectorat, la HES-SO se dote d'un plan d'assurance qualité en vue des
+
+accréditations prévues par la législation fédérale.
+Art. 17
+Activités de contrôle et de gestion
+1 La HES-SO met en place un système de contrôle interne (SCI).
+2 La HES-SO dispose d'un contrôle de gestion transversal habilité à consolider et établir les reportings,
+
+conduire toutes les analyses jugées nécessaires et faire des propositions d'améliorations.
+4. Haute surveillance par l'autorité politique
+Art. 18
+Comité gouvernemental
+1. Rôle et composition
+1 Le Comité gouvernemental est l'organe de pilotage stratégique de la HES-SO.
+2 Il est composé du chef de département en charge du dossier HES de chaque canton partenaire.
+
+Plusieurs cantons partenaires peuvent se regrouper pour désigner un seul membre du Comité
+gouvernemental.
+3 Les membres sont désignés selon la procédure cantonale ou intercantonale en vigueur.
+
+Art. 19
+2. Compétences
+
+Le Comité gouvernemental a en particulier les compétences suivantes:
+a
+
+définir la convention d'objectifs de la HES-SO sur la base des propositions émanant des cantons
+et du Rectorat de la HES-SO;
+
+b
+
+adopter les plans financiers et de développement ainsi que les budgets et les comptes de la
+HES-SO;
+
+c
+
+proposer aux Conseils d'Etat des cantons partenaires les règles de droit importantes nécessaires
+à l'activité et au fonctionnement de la HES-SO, notamment le règlement sur le personnel et le
+règlement sur les finances;
+
+d
+
+créer et supprimer les domaines, les filières et les cycles d'études de la HES-SO;
+
+e
+
+nommer la Rectrice ou le Recteur pour quatre ans renouvelables;
 
 f
 
-fixer le montant de la taxe de cours;
+nommer les membres du Conseil stratégique pour quatre ans renouvelable une fois;
 
 g
 
-fixer les conditions d'engagement du personnel, au sens de l'article 30 ci-après;
+nommer les membres de la Commission de recours pour quatre ans renouvelables;
 
 h
 
-veiller à la réalisation des objectifs stratégiques;
+confirmer l'équipe rectorale proposée par la Rectrice ou le Recteur;
 
 i
 
-conclure des accords avec d'autres institutions ou organismes, en particulier avec les autres HES
-de Suisse;
+mandater pour quatre ans les organes de contrôle;
 
 j
 
-approuver les comptes annuels;
+représenter la HES-SO au sein des instances politiques des hautes écoles suisses;
 
 k
 
-nommer le Conseil consultatif de la HES-S2;
+réglementer la régulation des admissions;
 
 l
 
-nommer le Comité directeur, sa présidente ou son président et sa vice-présidente ou son viceprésident;
+arrêter les montants des taxes d'études;
 
-m nommer les membres de la commission spéciale des admissions prévue à l'article 20;
+m définir et conclure les conventions particulières associant ou intégrant des écoles disposant d'un
+statut spécifique.
+Art. 20
+3. Mode de décision
+1 Les décisions sont prises d'un commun accord.
+2 En principe, la Rectrice ou le Recteur assiste aux séances avec voix consultative.
+3 Les membres du Comité gouvernemental ne peuvent pas être représentés.
+
+Art. 21
+4. Fonctionnement
+1 Le Comité gouvernemental se réunit aussi souvent que nécessaire, mais au minimum deux fois par an.
+2 La présidence et la vice-présidence sont assumées à tour de rôle pour deux ans successivement par
+
+chaque membre du Comité gouvernemental.
+3 Pour le surplus, il s'organise lui-même et édicte ses règles de fonctionnement.
+
+5. Organes centraux
+Art. 22
+Organes
+1 La HES-SO dispose des organes centraux suivants:
+
+a
+
+le Rectorat,
+
+b
+
+le Comité directeur,
+
+c
+
+les Conseils de domaine,
+
+d
+
+le Conseil de concertation.
+
+2 Les organes de la HES-SO sont assistés par des instances indépendantes de la HES-SO que sont le
+
+Conseil stratégique, la Commission de recours et les organes de contrôles.
+Art. 23
+1. Rectorat
+a) Rôle, composition et ressources
+
+1 Le Rectorat assure la direction de la HES-SO et sa représentation.
+2 Il est composé de la Rectrice ou du Recteur qui le préside, ainsi que de deux à quatre Vice-rectrices ou
+
+Vice-recteurs.
+3 Les Vice-rectrices et Vice-recteurs sont désignés par la Rectrice ou le Recteur pour une durée de quatre
+
+ans renouvelables.
+4 Le Rectorat dispose de services centraux pour réaliser ses tâches.
+
+Art. 24
+b) Compétences
+Le Rectorat a les compétences suivantes:
+a
+
+définir la stratégie globale de développement et veiller à sa mise en œuvre;
+
+b
+
+prendre toutes les mesures utiles au développement commun des hautes écoles;
+
+c
+
+organiser et coordonner la procédure d'accréditation institutionnelle de la HES-SO;
+
+d
+
+élaborer le plan d'assurance qualité, assurer les contrôles de qualité ainsi que les évaluations
+internes;
+
+e
+
+proposer les plans financiers et de développement et les budgets;
+
+f
+
+mettre en œuvre la convention d'objectifs;
+
+g
+
+établir les mandats de prestations y relatifs avec les domaines, les hautes écoles ainsi que les
+hautes écoles au bénéfice de conventions particulières;
+
+h
+
+préaviser la nomination des Directrices et Directeurs généraux des hautes écoles des
+cantons/régions;
+
+i
+
+nommer les responsables de domaines;
+
+j
+
+approuver les politiques transversales qui concernent les domaines;
+
+k
+
+approuver les règlements et plans d'études ainsi que les conditions d'admissions des cycles
+bachelor et master;
+
+l
+
+superviser et coordonner les activités des Conseils de domaine en promouvant l'interdisciplinarité
+et les collaborations entre ceux-ci;
+
+m gérer les masters de la HES-SO;
 n
 
-nommer les membres de la commission de recours prévue par l'article 41, alinéa 2;
+fixer le montant du fonds de recherche et d'impulsions dans le cadre du budget;
 
 o
 
-engager, sur proposition du Comité directeur, les cadres du secrétariat général et les
-responsables des secteurs de formation;
+signer les accords institutionnels entre la HES-SO et d'autres institutions;
 
 p
 
-désigner l'Organe de contrôle;
+organiser et gérer le contrôle de gestion;
 
 q
 
-approuver les dispositions réglementaires prévues par la présente convention.
+mettre en place et faire appliquer le SCI.
 
-2 Il assume en outre les autres compétences stratégiques et de haute surveillance qui lui sont attribuées
-
-par la présente convention.
-3 Il établit le rapport d'information prévu à l'article 56, alinéa 1, de la présente convention et rédige les
-
-informations portant sur les éventuelles mesures prises dans l'application de la lettre b de l'alinéa premier
-du présent article.
-Art. 10
-Décisions
-Les décisions sont prises d'un commun accord.
-Art. 11
-Réunions
-1 Le Comité stratégique se réunit au moins trois fois par année.
-2 La présidence et la vice-présidence sont assurées, à tour de rôle, pour chacun de ses membres.
-
-1.2 Organes de direction et de coordination
-1.2.1 Le Comité directeur
-Art. 12
-Composition
-1 Le Comité directeur se compose de treize membres, à savoir:
-
+Art. 25
+2. Comité directeur a) Rôle et composition
+Le Comité directeur est composé des membres suivants:
 a
 
-une représentante ou un représentant par canton contractant;
+le Rectorat,
 
 b
 
-six membres, à raison de deux membres par secteur de formation, dont la responsable de
-secteur ou le responsable de secteur. Le Comité stratégique fixe par voie réglementaire le mode
-de désignation de ces membres. Il veille à une représentation équilibrée entre les fonctions
-directoriales et les fonctions d'enseignement ainsi qu'entre les régions.
-
-2 La secrétaire générale ou le secrétaire général assiste aux séances avec voix consultative. Elle ou il
-
-peut, selon les besoins, être accompagné/e par des collaboratrices ou collaborateurs.
-3 Les membres ne peuvent être représentés.
-
-Art. 13
-Compétences
-1 Le Comité directeur a les compétences suivantes:
-
-a
-
-préparer les documents nécessaires au Comité stratégique pour prendre ses décisions;
-
-b
-
-exécuter les décisions du Comité stratégique;
+les cinq Directrices générales ou Directeurs généraux des hautes écoles des cantons/régions
+partenaires,
 
 c
 
-contrôler la réalisation des objectifs stratégiques et le respect du budget;
+les Responsables de domaine.
+
+Art. 26
+b) Fonctionnement
+1 Le Comité directeur s'organise librement. Il est présidé par la Rectrice ou le Recteur.
+2 Le Comité directeur délibère valablement lorsque la majorité des votants sont présents.
+3 Le Rectorat dispose d'une voix et vote par sa Rectrice ou son Recteur.
+
+Art. 27
+
+c) Compétences
+1 Le Comité directeur contribue à assurer la relation entre les domaines, les hautes écoles des
+
+cantons/régions et le Rectorat.
+2 Le Rectorat saisit le Comité directeur de toute question touchant le fonctionnement des domaines et des
+
+hautes écoles des cantons/régions. Il sollicite en particulier son préavis sur:
+a
+
+toutes les décisions du Comité gouvernemental,
+
+b
+
+la stratégie globale de développement et la politique de formation, ainsi que la stratégie des
+domaines,
+
+c
+
+le plan d'assurance qualité et le SCI,
 
 d
 
-approuver les plans de développement des secteurs de formation et des filières;
+les politiques transversales qui concernent les domaines,
 
 e
 
-élaborer les projets de budget et de plans financiers et établir les comptes annuels;
+les règlements et plans d'études et autres règlements-cadres,
 
 f
 
-organiser l'évaluation des filières;
+le montant du fonds de recherche et d'impulsions,
 
 g
 
-préaviser, à l'intention du Comité stratégique, la nomination des responsables des secteurs de
-formation, après consultation de la Conférence des responsables des filières;
+les règles de droits d'exécution nécessaires à l'activité et au fonctionnement de la HES-SO,
 
 h
 
-nommer les responsables des filières;
+les mandats de prestations liant le Rectorat aux domaines et aux hautes écoles des
+cantons/régions.
 
-i
+3 Les domaines et les hautes écoles des cantons/régions peuvent demander la médiation du Comité
 
-coordonner les accords régionaux, locaux ou bilatéraux conclus par les écoles;
-
-j
-
-représenter la HES-S2, notamment auprès des instances cantonales ou intercantonales;
-
-k
-
-adopter le plan d'études cadre de chaque filière et édicter des règles concernant l'organisation
-des études;
-
-l
-
-fixer les conditions de passage d'une filière d'études à une autre et d'un site de formation à
-l'autre;
-
-m édicter les directives en matière d'admission et superviser l'activité de la commission spéciale
-des admissions;
-n
-
-édicter les directives en matière de promotion, d'attribution de crédits et de certification finale;
-
-o
-
-constituer la commission paritaire (employeurs-employés) pour les affaires de personnel prévue
-à l'article 30.
-
-2 Il assume en outre toutes autres compétences qui lui sont attribuées en matière d'exécution par la
-
-présente convention.
-Art. 14
-Fonctionnement
-Le fonctionnement du Comité directeur fait l'objet d'un règlement approuvé par le Comité stratégique.
-1.2.2 Le secrétariat général
-Art. 15
-Secrétariat
-1 Le secrétariat général, sous la direction de la secrétaire générale ou du secrétaire général, veille au bon
-
-fonctionnement de la HES-S2 et gère les affaires courantes selon les instructions du Comité directeur.
-2 Il assure la coordination des missions transversales de la HES-S2 dans les domaines:
-
-a
-
-de la recherche appliquée et développement;
-
-b
-
-des formations complémentaires et de la formation continue;
-
-c
-
-de la gestion de la qualité.
-
-3 Les personnes exerçant les fonctions de cadres au secrétariat général sont engagées par le Comité
-
-stratégique sur proposition du Comité directeur.
-4 Le personnel administratif est engagé par la secrétaire générale ou le secrétaire général.
-
-1.2.3 Les secteurs de formation
-Art. 16
-Organisation et mission
-1 La HES-S2 comprend trois secteurs de formation, à savoir:
-
-a
-
-le secteur «travail social»;
-
-b
-
-le secteur «soins et éducation à la santé»;
-
-c
-
-le secteur «mobilité et réhabilitation».
-
-2 Les secteurs de formation ont pour mission de promouvoir la coordination et les synergies de toute
-
-nature entre les filières qui les constituent.
-3 Ils n'ont pas de compétence hiérarchique.
-
-Art. 17
-Filières et plan d'études cadre
-1 Les secteurs de formation sont constitués de filières, lesquelles peuvent comprendre un ou plusieurs
-
-sites de formation.
-2 Chaque site dispense la formation conformément à un plan d'études cadre, établi à l'échelon romand
-
-pour l'ensemble de la filière et approuvé par le Comité directeur sur proposition de la Conférence des
-responsables des filières.
-3 Les formations peuvent être dispensées selon deux voies:
-
-a
-
-la formation à temps plein,
-
-b
-
-la formation en cours d'emploi ou à temps partiel.
-
-Art. 18
-Responsables des secteurs de formation
-1 Les responsables des secteurs de formation sont désigné/es par le Comité stratégique, sur proposition
-
-de la Conférence des responsables des filières et préavis du Comité directeur.
-2 Elles ou ils siègent au Comité directeur.
-3 Les responsables des secteurs de formation sont chargé/es de tâches de coordination et de
-
-développement selon un cahier des charges défini par voie réglementaire.
-Art. 19
-Responsables des filières
-1 Les responsables des filières sont désigné/es par le Comité directeur, sur proposition des responsables
-
-de site de la filière concernée.
-2 Elles ou ils sont membres de la Conférence des responsables des filières.
-3 Leurs tâches sont fixées par voie réglementaire.
-
-1.2.4 La commission spéciale des admissions
-Art. 20
-Commission spéciale des admissions
-1 Il est institué une commission spéciale des admissions, dont la mission consiste, en application des
-
-directives du Comité directeur, à:
-a
-
-superviser l'application par les sites des conditions ordinaires d'admission;
-
-b
-
-harmoniser les règles et pratiques en matière d'admission sur dossier et cas particuliers;
-
-c
-
-définir et appliquer les critères de sélection lorsqu'une régulation du nombre des étudiantes et
-des étudiants dans la filière a été décidée par le Comité stratégique.
-
-2 Le Comité stratégique décide de la composition de la commission et nomme ses membres.
-
-1.3 Organes consultatifs
-1.3.1 Le Conseil consultatif de la HES-S2
-Art. 21
-Composition et fonctionnement
-1 Le Conseil consultatif de la HES-S2 est un organe consultatif du Comité stratégique.
-2 Il est composé de quinze membres issus des milieux de l'action sanitaire et sociale (employeurs et
-
-employés), des hautes écoles et du corps enseignant de la HES-S2.
-3 La présidente ou le président du Comité directeur et la secrétaire générale ou le secrétaire général
-
-assistent aux séances avec voix consultative.
-4 Le fonctionnement du Conseil consultatif fait l'objet d'un règlement.
-
-Art. 22
-Compétences
-1 Le Conseil consultatif émet, à l'intention du Comité stratégique, des recommandations relatives à la
-
-politique générale de la HES-S2, en particulier sur les objectifs stratégiques, les filières de formation, les
-centres de compétence, les critères d'admission, les programmes de formation et de perfectionnement, les
-programmes de recherche et de développement et leur financement, les prestations de services.
-2 Il agit sur demande du Comité stratégique ou de sa propre initiative.
-3 Il peut créer des commissions spécialisées.
-
-1.3.2 La Conférence des responsables des filières
-Art. 23
-Composition et compétences
-1 La Conférence des responsables des filières regroupe les responsables de toutes les filières de la HES-
-
-S2.
-2 La Conférence propose au Comité directeur la désignation des responsables des secteurs de formation
-
-et des responsables des filières.
-3 Elle donne son avis au Comité directeur sur tout objet d'importance générale, notamment les plans
-
-d'études.
-4 Le cahier des charges et le fonctionnement de la Conférence des filières sont régis par un règlement
-
-approuvé par le Comité stratégique.
-5 La Conférence instaure la collaboration avec les milieux professionnels, en particulier dans le domaine
-
-de l'articulation entre la formation théorique et la formation pratique et la définition des compétences
-professionnelles visées.
-1.3.3 Autres organes consultatifs
-Art. 24
-Le Comité stratégique peut créer d'autres organes consultatifs.
-1.4 Organe de contrôle
-Art. 25
-1 L'organe de contrôle a pour tâches de vérifier les comptes et de contrôler la gestion de la HES-S2.
-2 Il présente son rapport annuel au Comité stratégique.
-
-2.0 Instances cantonales ou intercantonales
-Art. 26
-Organisation
-1 Chaque canton contractant institue une instance cantonale regroupant les sites de formation sis dans le
-
-canton; sa structure et son organisation sont laissées à la libre appréciation cantonale.
-2 Les cantons contractants peuvent instituer une instance intercantonale, sans préjudice de leur
-
-représentation au Comité directeur.
-Art. 27
-Compétences
-Les instances cantonales sont chargées:
-a
-
-de la liaison entre les sites de formation et les organes centraux de la HES-S2;
-
-b
-
-de la coordination entre les sites de formation à l'intérieur du canton contractant;
-
-c
-
-de la concertation avec les milieux socio-sanitaires cantonaux et régionaux.
-
-3.0 Sites de formation
+directeur sur toute question les opposant au Rectorat.
 Art. 28
-Définition
-1 Les sites de formation gèrent au plan local une ou plusieurs filières de formation de la HES-S2.
-2 Dans la limite des compétences fixées par la présente convention, la HES-S2 peut édicter des normes
-
-d'exécution relatives aux sites de formation.
-III. Concertation
+3. Domaines
+a) Notion
+Un domaine regroupe les filières de même type des différentes hautes écoles.
 Art. 29
+b) Conseils de domaine
+1 Un domaine est dirigé par un Conseil de domaine, notamment composé de membres des directions des
 
-Concertation
-1 Les différentes instances de la HES-S2 veillent à la concertation la plus large avec les étudiantes et
+hautes écoles concernées; il est présidé par un ou une Responsable de domaine employée par la HESSO.
+2 Compte tenu des spécificités de certains domaines, les charges de directions de domaine et d'une des
 
-étudiants, le personnel et les partenaires des milieux de pratique professionnelle.
-2 Les sites de formation assurent la participation des étudiantes et étudiants ainsi que du personnel aux
+hautes écoles peuvent être cumulées.
+3 Chaque Conseil de domaine se dote d'un règlement d'organisation approuvé par le Rectorat.
 
-décisions concernant la vie de l'école et l'évaluation de la formation.
-3 Des organismes regroupant des enseignants de filières ou des directeurs de site peuvent faire fonction
-
-de lieux de consultation pour le Comité stratégique ou le Comité directeur.
-IV. Personnel des sites de formation
 Art. 30
-Statut et dispositions transitoires
-1 Dans un délai de cinq ans, la HES-S2 se dote d'un statut-cadre de référence pour l'ensemble du
-
-personnel des sites de formation. Les conditions salariales qui en découlent peuvent tenir compte des
-conditions locales particulières.
-2 Dans l'intervalle, il est établi un cahier des charges unique par catégorie de personnel ainsi que des
-
-dispositions générales en matière de perfectionnement professionnel.
-3 Les questions relatives au personnel sont étudiées par une commission paritaire (employeurs-
-
-employés) constituée par le Comité directeur.
-Art. 31
-Personnel
-La direction, le corps enseignant, le corps intermédiaire et le personnel administratif et technique de
-chaque site sont engagés conformément aux procédures en usage dans chaque canton et aux conditions
-ci-dessus.
-Art. 32
-Mobilité
-Le personnel d'enseignement, de recherche et le personnel technique peuvent être appelés à exercer leur
-activité dans d'autres sites de la HES-S2.
-Art. 33
-Consultation et participation du personnel
-Le personnel est consulté sur les décisions qui le concernent.
-Art. 34
-Litiges
-1 Durant la période transitoire prévue à l'article 30, les litiges entre le site de formation et le personnel sont
-
-réglés conformément aux dispositions cantonales.
-2 Le statut-cadre précise l'instance compétente pour le règlement des litiges relatifs au personnel.
-
-V. Etudiantes et étudiants
-Art. 35
-Conditions d'admission
-1 Les conditions d'admission sont identiques pour une même filière d'études et pour tous les candidates et
-
-candidats. Elles portent sur les titres et les éventuels stages requis ainsi que sur les aptitudes
-personnelles des candidates et candidats. Des dispositions transitoires sont édictées.
-2 Les sites de formation sont compétents pour les admissions ordinaires. Les cas particuliers d'admission
-
-sont réglés par la commission spéciale des admissions prévue à l'article 20.
-3 L'accès aux études est, en principe, libre pour tous les candidates et candidats remplissant les
-
-conditions d'admission de la HES-S2, sous réserve de l'alinéa 4.
-4 Le Comité stratégique peut réguler les admissions en fonction des places de formation disponibles.
-
-Art. 36
-
-Immatriculation
-Les étudiantes et étudiants sont immatriculé/es dans un site de formation par délégation de compétence
-de la HES-S2.
-Art. 37
-Taxe de cours
-1 Les sites de formation prélèvent une taxe de cours uniforme pour chaque filière d'études, dont le
-
-montant est arrêté par le Comité stratégique.
-2 Le montant des taxes de cours est harmonisé avec celui des autres HES de Suisse, conformément à
-
-l'Accord intercantonal sur les HES.
-3 Chaque canton peut rembourser aux étudiantes et étudiants domicilié/es sur son territoire tout ou partie
-
-de la taxe de cours.
-Art. 38
-Frais d'études
-Les sites de formation, avec l'accord de la HES-S2, peuvent prélever des contributions aux frais d'études
-pour certaines prestations particulières.
-Art. 39
-Passage d'une école à l'autre
-Les conditions de passage d'une filière d'études ou d'un site de formation à un autre sont fixées par le
-Comité directeur.
-Art. 40
-Diplômes
-Les diplômes, signés par le président, ou la présidente, ou un membre du Comité stratégique et par la
-directrice ou le directeur du site de formation, sont délivrés par la HES-S2.
-Art. 41
-Statut des étudiant/es
-Le statut des étudiantes et étudiants ainsi que les autres conditions spécifiques sont fixés par règlement
-du Comité directeur.
-Art. 42
-Recours
-1 Les recours des candidates et candidats et des étudiantes et étudiants sont soumis en première
-
-instance à l'instance cantonale du canton-siège du site de formation concerné.
-2 Les décisions prises sur recours par l'instance cantonale peuvent être attaquées auprès d'une
-
-commission de recours, créée par le Comité stratégique.
-VI. Financement
-Art. 43
-Ressources de la HES-S2
-1 Les ressources de la HES-S2 proviennent essentiellement des contributions financières des cantons
-
-contractants, des participations financières des cantons non membres de la HES-S2 à teneur de l'Accord
-intercantonal sur les HES ainsi que, cas échéant, des contributions fédérales.
-2 Le montant des contributions financières des cantons, fixé par le Comité stratégique dans le cadre du
-
-plan financier quadriennal et sous réserve des compétences budgétaires des parlements cantonaux, est
-composé de quatre parts:
+c) Compétences du Conseil de domaine
+Un Conseil de domaine a les compétences suivantes:
 a
 
-une contribution forfaitaire versée par les cantons contractants;
+proposer les règlements et les plans d'études des filières;
 
 b
 
-une contribution versée par chaque canton contractant proportionnellement au nombre de ses
-étudiantes et étudiants dans la HES- S2;
+proposer les règles d'admission dans les filières;
 
 c
 
-une contribution versée par les cantons-sièges contractants proportionnellement au nombre
-d'étudiantes et d'étudiants qu'ils accueillent dans les sites de formation sis dans le canton;
+organiser les masters sous la conduite du Rectorat;
 
 d
 
-une contribution au fonds de formation pratique, au sens de l'article 48 ci-après.
-
-Art. 44
-Ressources des sites de formation
-Les ressources des sites de formation sont les suivantes:
-sommes perçues directement
-a
-
-taxes de cours et contributions aux frais d'études, payées par les étudiantes et les étudiants;
-
-b
-
-revenus des travaux de recherche, mandats et autres activités pour tiers;
-
-sommes provenant de la HES-S2
-a montant forfaitaire par étudiant, différencié selon les filières d'études;
-b
-
-montant d'impulsion provenant du fonds stratégique de développement;
-
-c
-
-montant prélevé sur le fonds de formation pratique;
-
-sommes provenant du canton-siège de chaque site de formation
-solde des dépenses non couvert par les sommes perçues directement et les montants provenant de la
-HES-S2.
-Art. 45
-Equité
-Un rapport équitable est assuré entre le montant des contributions financières des cantons et celui qui est
-redistribué aux sites de formation sis dans le canton.
-Art. 46
-Refacturation
-Le Comité stratégique peut autoriser une refacturation d'un site de formation ou d'un canton à l'autre.
-Art. 47
-Fonds stratégique de développement
-Le fonds stratégique de développement est essentiellement destiné à la création et à l'exploitation de
-domaines de spécialisation et de centres de compétence ainsi qu'au perfectionnement, conformément aux
-dispositions édictées par le Comité stratégique. Le montant de sa dotation est d'environ dix pour cent du
-budget annuel.
-Art. 48
-Fonds de formation pratique
-1 Le fonds de formation pratique est destiné à l'indemnisation appropriée des étudiantes-stagiaires et
-
-étudiants-stagiaires et des charges d'encadrement encourues par les lieux de stage.
-2 Les contributions forfaitaires destinées à son alimentation sont prélevées par les cantons contractants
-
-auprès des institutions et organisations du domaine social et sanitaire sises sur leur territoire.
-3 Le montant de la contribution forfaitaire est fixé par le Comité stratégique, après consultation du Conseil
-
-consultatif.
-4 L'utilisation du fonds de formation pratique est régie par voie réglementaire.
-
-Art. 49
-Biens immobiliers
-Les droits de propriété des bâtiments ne sont pas modifiés par la présente convention.
-Art. 50
-Gestion financière
-La gestion financière de la HES-S2 est assurée par un système financier et comptable unifié et selon des
-procédures communes.
-
-VII. Arbitrage
-Art. 51
-Litiges
-1 Les cantons contractants soumettent leurs litiges découlant de l'interprétation ou de l'application de la
-
-présente convention à l'arbitrage d'un tribunal formé de trois arbitres, pour autant que les parties n'aient
-pas réussi à aplanir leur différend par voie de conciliation.
-2 Chaque partie désigne un arbitre; les deux arbitres choisissent le troisième arbitre qui préside le tribunal;
-
-ce dernier doit être juriste. En cas de désaccord entre les parties, le président du tribunal arbitral est
-désigné par le président du tribunal supérieur du canton-siège de la HES-S2, compétent en matière de
-droit administratif.
-3 Le tribunal arbitral peut décider selon l'équité; il applique la procédure administrative du canton-siège de
-
-la HES-S2.
-4 Les cantons contractants conviennent de considérer comme définitive la sentence motivée du tribunal
-
-arbitral rendue dans un litige où ils étaient parties, dans la mesure où elle n'est pas déférée au Tribunal
-fédéral par la voie de la réclamation de droit public dans les 30 jours dès sa notification aux parties.
-5 La réclamation portant sur la validité ou sur l'interprétation de la clause compromissoire n'est pas
-
-soumise à ce délai.
-VIII. Recours
-Art. 52
-Commission de recours
-1 En application de l'article 42, alinéa 2, le Comité stratégique institue une commission de recours
-
-chargée de statuer sur les recours contre les décisions prises sur recours en première instance par les
-instances cantonales des sites de formation concernés.
-2 La composition et le fonctionnement de la commission de recours sont fixés par règlement.
-
-IX. Durée, évaluation, dénonciation
-Art. 53
-Durée
-La convention est de durée indéterminée.
-Art. 54
-Evaluation
-Le Comité stratégique procédera à une première évaluation de l'application de la convention dans un délai
-de quatre ans à compter de son entrée en vigueur et proposera, cas échéant, les mesures nécessaires.
-Art. 55
-Dénonciation
-1 Les cantons contractants peuvent dénoncer la convention sur préavis donné quatre ans à l'avance pour
-
-le début d'une année scolaire. Pendant ce délai, les obligations financières sont maintenues. La
-convention reste en vigueur pour les autres cantons signataires.
-2 Le non-paiement des contributions financières par un canton équivaut à une dénonciation.
-3 Les étudiantes et étudiants qui ont commencé leurs études avant la dénonciation peuvent les achever
-
-conformément à la convention.
-X. Contrôle parlementaire d'exécution
-Art. 56
-Rapports du Comité stratégique, application
-1 Les Grands Conseils sont saisis chaque année par les Conseils d'Etat d'un rapport d'information établi
-
-par le Comité stratégique de la HES-S2, portant sur:
-
-a
-
-les objectifs stratégiques de la HES-S2 et leur réalisation, que ceux- ci soient définis ou non dans
-un mandat de prestation;
-
-b
-
-la planification financière pluriannuelle;
-
-c
-
-le budget annuel de la HES-S2;
-
-d
-
-les comptes annuels de la HES-S2;
+proposer au Rectorat une stratégie en matière de Ra&D et coordonner sa mise en œuvre en
+valorisant les compétences existantes dans les hautes écoles du domaine concerné;
 
 e
 
-l'évaluation des résultats obtenus par la HES-S2.
+élaborer des programmes communs de collaborations internationales;
 
-2 En outre, les Grands Conseils sont saisis d'une information portant sur les éventuelles mesures prises
+f
 
-dans l'application de l'article 9, alinéa 1, lettre b de la présente convention.
-3 Quant aux contributions des cantons au budget de la HES-S2, elles sont soumises à l'approbation des
+proposer au Rectorat les mesures de communication communes au domaine;
 
-Grands Conseils, conformément à la procédure budgétaire propre à chaque canton.
+g
+
+statuer sur les admissions particulières sur préavis de la haute école;
+
+h
+
+préaviser les nouveaux projets de bachelor concernant leur domaine;
+
+i
+
+mettre en œuvre le mandat de prestations qui le lie au Rectorat.
+
+Art. 31
+d) Conseil participatif des domaines
+
+1 Chaque domaine se dote d'un conseil participatif composé de représentantes et représentants du
+
+personnel d'enseignement et de recherche, du personnel administratif et technique et des étudiantes et
+étudiants élus par leurs pairs.
+2 Il est présidé par la ou le responsable de domaine et se prononce à titre consultatif sur les objets dont il
+
+est saisi.
+3 Le conseil participatif est saisi notamment des projets de règlement et de plans d'études ainsi que des
+
+projets de développement du domaine en matière d'enseignement et de recherche.
+Art. 32
+e) Représentation
+La ou le responsable de domaine représente le domaine auprès des instances nationales et
+internationales concernées.
+Art. 33
+4. Conseil de concertation a) Définition et fonctionnement
+1 Le Conseil de concertation est composé de 15 à 21 membres représentant les étudiantes et étudiants
+
+de la HES-SO et les personnels des hautes écoles élus par leurs pairs.
+2 Il s'organise lui-même par un règlement approuvé par le Comité gouvernemental.
+3 Il peut former des commissions.
+
+Art. 34
+b) Attributions et compétences
+Le Conseil de concertation a les attributions suivantes:
+a
+
+préaviser la convention d'objectifs,
+
+b
+
+préaviser la stratégie de développement,
+
+c
+
+préaviser le projet de budget de la HES-SO,
+
+d
+
+préaviser les propositions touchant au statut du personnel et à celui des étudiantes et étudiants,
+
+e
+
+adopter des résolutions sur toute question relative à la HES-SO,
+
+f
+
+se prononcer sur les questions relatives aux intérêts généraux de la HES-SO et des hautes
+écoles,
+
+g
+
+soumettre des propositions générales au Rectorat qui lui fait rapport,
+
+h
+
+préaviser les objets qui lui sont soumis par les autres organes de la HES-SO.
+
+Art. 35
+Commission de recours
+1 Une commission de recours de trois membres désignés par le Comité gouvernemental connaît en
+
+deuxième instance des recours des candidates et candidats et étudiantes et étudiants.
+2 La loi fédérale du 20 décembre 1968 sur la procédure administrative (PA) [RS 172.021] est applicable.
+
+Art. 36
+Organes de contrôle
+1 Le ou les organes de contrôle nommés par le Comité gouvernemental sont chargés d'effectuer:
+
+a
+
+le contrôle des comptes du Rectorat et des hautes écoles,
+
+b
+
+le contrôle de l'établissement de la comptabilité analytique du Rectorat et des hautes écoles.
+
+2 Le ou les organes de contrôle présentent un rapport annuel au Comité gouvernemental. La Commission
+
+interparlementaire est informée.
+Art. 37
+Conseil stratégique
+1. Rôle et composition
+
+1 Le Conseil stratégique fait bénéficier la HES-SO d'une expérience et d'une expertise externe.
+2 Nommé par le Comité gouvernemental, il est composé de neuf à treize personnalités issues des milieux
+
+académiques, culturels, économiques, scientifiques et socio-sanitaires, représentant équitablement
+chaque canton/région partenaire et extérieures de la HES-SO.
+3 Il s'organise lui-même. Il peut créer des commissions spécialisées.
+4 La Rectrice ou le Recteur participe aux séances avec voix consultative.
+
+Art. 38
+2. Compétences
+1 Le Conseil stratégique émet des recommandations relatives à la politique générale de la HES-SO, en
+
+particulier sur les objectifs stratégiques, les réseaux de compétence, les programmes de formation et de
+formation continue, les programmes de recherche et de développement et leur financement et les
+prestations de services.
+2 Il agit à la demande du Rectorat ou de sa propre initiative.
+
+6. Hautes écoles
+Art. 39
+Missions et autonomie
+1 Les hautes écoles sont situées dans les cantons/régions partenaires.
+2 Elles ont en charge les missions conférées par l'article 4 de la présente convention.
+3 Les cantons/régions organisent librement les hautes écoles, dans les limites suivantes:
+
+a
+
+ils leur garantissent l'autonomie nécessaire à leur fonctionnement et leur indépendance par
+rapport à leur administration cantonale;
+
+b
+
+nommées par leurs autorités cantonales sur préavis du Rectorat, les directions générales des
+hautes écoles répondent directement devant le Rectorat de la réalisation du mandat de
+prestations HES-SO qui les lie à ce dernier.
+
+Art. 40
+Attributions et compétences
+Les hautes écoles ont les attributions et compétences suivantes:
+a
+
+fixer les objectifs locaux en matière de formation et de recherche conformément au mandat de
+prestations de la HES-SO;
+
+b
+
+organiser et assurer les prestations (formation, recherche, prestations de services) qui leur sont
+confiées par le mandat de prestations et répondre de leur qualité;
+
+c
+
+assurer le rayonnement des missions et leur communication, en valorisant leur appartenance à la
+HES-SO et leur identité régionale;
+
+d
+
+assurer la réalisation des objectifs et la mise en oeuvre des mandats de prestations qui les lient à
+la HES-SO et des missions qui leur sont conférées par les cantons/régions;
+
+e
+
+nommer et gérer leurs personnels en veillant à la stricte application des dispositions communes
+édictées par la HES-SO et associer, dans la mesure du possible, le conseil de domaine aux
+procédures de sélection du corps professoral (jurys ad hoc);
+
+f
+
+conduire les activités de Ra&D;
+
+g
+
+décider de l'ouverture et de la fermeture de filières de formation continue non financées par la
+HES-SO et répondre de leur qualité;
+
+h
+
+développer et gérer les activités de prestations de services, notamment au profit de leurs régions;
+
+i
+
+initier puis assurer le développement des collaborations avec d'autres institutions au niveau
+cantonal/régional, national et international;
+
+j
+
+prévoir, proposer et gérer sur le plan administratif et financier les budgets attribués ainsi que les
+ressources humaines, équipements et infrastructures placées sous leur responsabilité;
+
+k
+
+mettre en œuvre et appliquer les décisions des organes de la HES-SO, en particulier s'agissant
+de l'application du système de contrôle interne (SCI) et de gestion par la qualité;
+
+l
+
+se doter d'organes assurant la participation des étudiants et du personnel;
+
+m mettre en œuvre le mandat de prestations qui les lie au Rectorat.
+7. Etudiantes et étudiants
+Art. 41
+Définition
+1 Sont étudiantes ou étudiants les personnes immatriculées à la HES-SO.
+2 Dans la limite des capacités d'accueil, les hautes écoles peuvent accepter des auditrices ou auditeurs et
+
+qui, sans être immatriculés, sont autorisés à suivre certains enseignements.
+Art. 42
+Admission
+1 Les conditions d'admission sont identiques pour une même filière.
+2 Les hautes écoles en garantissent l'application. Elles soumettent les cas particuliers au Conseil du
+
+domaine concerné, qui statue.
+3 Les admissions peuvent être régulées en fonction des places de formation disponibles.
+
+Art. 43
+Taxes et contributions aux frais
+1 La taxe d'études est arrêtée de façon à ce qu'elle soit socialement supportable et uniforme pour chaque
+
+filière et cycle de formation (bachelor, master).
+2 Le montant des taxes d'études est harmonisé avec celui des autres hautes écoles spécialisées de
+
+Suisse.
+3 Des taxes d'études plus élevées peuvent être perçues de la part des étudiantes et étudiants dont le
+
+domicile est situé en dehors des cantons partenaires et pour lesquels aucun canton ou Etat ne verse de
+contribution compensatoire.
+4 Des contributions aux frais d'études peuvent être prélevées pour certaines prestations particulières.
+
+Art. 44
+Formation et certification
+1 Les droits et obligations des étudiantes et étudiants sont réglementés par la HES-SO.
+2 Les conditions de formation et de certification finales sont arrêtées par filière.
+
+Art. 45
+Mobilité
+La mobilité des étudiantes et étudiants est encouragée au sein de la HES-SO, en Suisse et à l'étranger.
+Art. 46
+Titres
+Les titres délivrés sont signés par la Rectrice ou le Recteur de la HES-SO et par un membre de la
+Direction générale de la haute école concernée.
+Art. 47
+Réclamation / recours
+1 La haute école prévoit une procédure de réclamation.
+2 Les recours des candidates et candidats et des étudiantes et étudiants sont soumis en première
+
+instance à l'autorité compétente selon les dispositions normatives applicables à la haute école.
+8. Personnels
+
+Art. 48
+1. Hautes écoles publiques
+a) Droit applicable
+1 Dans le but de renforcer la cohésion, d'assurer l'égalité de traitement et de favoriser le développement
+
+des compétences et la mobilité professionnelle des collaborateurs et collaboratrices des hautes écoles, la
+HES-SO édicte des règles communes concernant les qualifications à l'engagement, les fonctions ainsi que
+les missions des personnels d'enseignement et de recherche.
+2 Pour le surplus, les personnels restent soumis à leurs employeurs conformément au droit public des
+
+cantons/régions parties prenantes à la convention.
+Art. 49
+b) Participation des personnels
+1 Les personnels de l'enseignement et de la recherche participent à l'élaboration des dispositions
+
+communes par l'intermédiaire d'une commission statutaire équitablement composée des partenaires
+concernés.
+2 Les syndicats, cas échéant, sont associés aux travaux préparatoires.
+
+Art. 50
+2. Hautes écoles au bénéfice d'une convention particulière
+Les hautes écoles au bénéfice d'une convention particulière s'engagent, dans le cadre d'une convention
+passée avec la HES-SO, à appliquer à leur personnel les règles communes régissant les personnels des
+écoles publiques.
+9. Dispositions financières
+Art. 51
+Gestion financière et autonomie comptable
+1 La gestion financière de la HES-SO est assurée par un système financier et comptable unifié, et selon
+
+des procédures communes, transparentes, efficaces et efficientes.
+2 La HES-SO se dote d'une norme comptable uniforme, reconnue par les cantons, éventuellement
+
+adaptée à ses besoins spécifiques.
+3 Le système comptable des hautes écoles est indépendant de la comptabilité cantonale.
+4 Les hautes écoles enregistrent dans leurs comptes l'intégralité des charges et revenus, dépenses et
+
+recettes relatifs à leur exploitation, y compris ceux relatifs aux investissements.
+5 Les hautes écoles tiennent une comptabilité analytique unifiée dont les modalités sont précisées dans
+
+un manuel de comptabilité analytique d'exploitation.
+Art. 52
+Ressources de la HES-SO
+1 Les ressources de la HES-SO proviennent essentiellement des contributions financières des
+
+cantons/régions contractants, des contributions fédérales et des participations financières des cantons non
+membres de la HES-SO à teneur de l'Accord intercantonal sur les HES du 12 juin 2003 (AHES) [RSB
+439.21] ainsi que de tiers.
+2 Le montant des contributions financières des cantons, fixé par le Comité gouvernemental dans le cadre
+
+du plan financier quadriennal et sous réserve des compétences budgétaires des parlements cantonaux,
+est composé de trois parts:
+a
+
+une contribution forfaitaire versée par les cantons/régions contractants (droit de codécision)
+représentant 5 pour cent du total,
+
+b
+
+une contribution versée par chaque canton/région contractant proportionnellement au nombre de
+ses étudiantes et étudiants dans la HES-SO (bien public) représentant 50 pour cent du total,
+
+c
+
+une contribution versée par les cantons/régions sièges contractants proportionnellement au
+nombre d'étudiantes et d'étudiants qu'ils accueillent dans les hautes écoles sises dans le canton
+(avantage de site) représentant 45 pour cent du total.
+
+3 Les règles de répartition des contributions cantonales font l'objet d'un règlement détaillé, intégré à la
+
+convention d'objectifs quadriennale. Le Comité gouvernemental applique un plafond de financement du
+bien public des étudiants étrangers non résidents. Il est de 50 pour cent par filière-site reconnue au-delà
+duquel le bien public est à charge du canton/région concerné.
+Art. 53
+Ressources des hautes écoles, principes généraux
+Les ressources des hautes écoles sont les suivantes:
+1 sommes perçues directement
+
+a
+
+taxes d'études et contributions aux frais d'études, payées par les étudiantes et les étudiants,
+
+b
+
+revenus des travaux de recherche et autres prestations à des tiers privés ou publics,
+
+c
+
+dons et legs,
+
+d
+
+autres produits de mécénat et sponsoring régis par un règlement établi par la HES-SO;
+
+2 sommes provenant de la HES-SO
+
+a
+
+montants liés au nombre d'étudiantes et étudiants, différencié selon les filières d'études et les
+cycles de formation,
+
+b
+
+autres montants liés aux missions HES;
+
+3 sommes provenant du canton/région siège de chaque haute école:
+
+a
+
+Les cantons/régions financent directement les hautes écoles qui ne couvrent pas leurs charges
+avec les produits des alinéas 1 et 2 en raison des Conditions Locales Particulières,
+
+b
+
+Les cantons/régions peuvent financer directement les hautes écoles pour les activités de
+recherche et autres missions relevant de la stratégie cantonale,
+
+c
+
+Les financements prévus à l'alinéa 3, lettres a et b sont annoncés aux budgets. Les versements
+opérés par les cantons/régions à ce titre font l'objet d'un rapport au rectorat de la HES-SO et
+d'une mention dans les rapports aux comptes.
+
+4 Les règles de détermination des montants versés aux hautes écoles au titre de l'alinéa 2, lettre a font
+
+l'objet d'un règlement, intégré à la convention d'objectifs quadriennale.
+5 La liste exhaustive des Conditions Locales Particulières et de leur mesure est établie et intégrée à la
+
+Convention d'objectifs quadriennale.
+6 Les cantons/régions peuvent autoriser leurs hautes écoles à créer des réserves.
+
+Art. 54
+Ressources des hautes écoles, modalités particulières
+Le supplément éventuel de taxes généré en application de l'article 43, alinéa 3 est restitué à la HES-SO
+en diminution du financement à charge des cantons/régions partenaires.
+Art. 55
+Financement du fonds de recherche et d'impulsions
+1 Le fonds de recherche et d'impulsions est financé dans le cadre des procédures budgétaires
+
+conformément aux dispositions édictées par le Comité gouvernemental. Le fonds est plafonné
+annuellement à dix pour cent des charges totales de la HES-SO. Les montants non engagés peuvent être
+reportés sur les exercices suivants.
+2 Le Rectorat s'assure que la constitution et l'allocation des fonds de recherche et d'impulsion entre les
+
+domaines et les hautes écoles ne soit pas influencées par les financements cantonaux prévus à l'article
+53, alinéa 3.
+3 Les financements externes acquis à ce titre demeurent acquis à la HES-SO et à ses hautes écoles.
+
+Art. 56
+Formation pratique
+1 Le financement de la formation pratique est destiné à l'indemnisation appropriée des charges encourues
+
+pour le fonctionnement des stages et assurer la qualité de l'encadrement sur les lieux de stage.
+
+2 La formation pratique est financée dans le cadre de la procédure budgétaire. Les montants non engagés
+
+peuvent être reportés sur les exercices suivants.
+3 L'utilisation du fonds de formation pratique est régie par voie réglementaire.
+
 Art. 57
-Commission interparlementaire
-1 Les cantons contractants conviennent d'instituer une commission interparlementaire composée de sept
+Biens immobiliers et investissements
+1 Les droits de propriété des bâtiments ne sont pas modifiés par la présente convention.
+2 Les investissements, dont les équipements, sont à la charge des hautes écoles, des cantons ou le cas
 
-députés par canton, désignés par chaque Grand Conseil selon la procédure qu'il applique à la désignation
-de ses commissions.
-2 La commission interparlementaire est chargée d'étudier le rapport annuel du Comité stratégique, le plan
-
-financier pluriannuel et la première évaluation par le Comité stratégique de l'application du Concordat,
-avant que ceux-ci ne soient portés à l'ordre du jour des Grands Conseils. Elle prend connaissance des
-informations portant sur les éventuelles mesures prises dans l'application de l'article 9, alinéa 1, lettre b de
-la présente convention.
+échéant de tiers en fonction des modalités de financement utilisées.
+10. Litiges
 Art. 58
-Présidence
-1 Lors de sa première séance annuelle, la commission interparlementaire se donne un président et un
+Litiges
+1 Les cantons partenaires soumettent leurs litiges découlant de l'interprétation de l'application de la
 
-vice-président, qu'elle choisit pour une année et chacun à tour de rôle dans la délégation de chaque
-canton contractant; en l'absence du président et du vice-président, la commission désigne un président de
-séance.
-2 La séance inaugurale de la commission interparlementaire est convoquée à l'initiative du bureau du
+présente convention à l'arbitrage d'un tribunal formé de trois arbitres, pour autant qu'ils n'aient pas réussi à
+résoudre leurs différends par voie de conciliation.
+2 Chaque partie désigne un arbitre; les deux arbitres choisissent le troisième arbitre qui préside le tribunal.
 
-Parlement du canton contractant qui assume la présidence du Comité stratégique; celui-ci fixe le lieu et la
-date de la réunion après avoir pris l'avis des bureaux des autres Grands Conseils.
-3 Chaque délégation cantonale à la commission interparlementaire se donne un rapporteur.
+En cas de désaccord entre les parties, le président du tribunal arbitral est désigné par le président du
+tribunal supérieur du canton-siège de la HES-SO compétent en matière de droit administratif.
+3 Le tribunal arbitral peut statuer en équité à défaut d'une base légale ou d'une règle de jurisprudence
 
+applicable. Il applique la procédure administrative du canton-siège de la HES-SO, sous réserve des
+dispositions impératives du Concordat du 27 mars 1969 sur l'arbitrage.
+11. Durée et dénonciation
 Art. 59
-Votes
-1 La commission interparlementaire prend ses décisions à la majorité des députés présents.
-2 Lorsqu'elle émet une recommandation à l'intention des Grands Conseils, le procès-verbal fait mention
-
-des résultats du vote au sein de chaque délégation cantonale.
-3 Le résultat de ses travaux est consigné dans un rapport adressé aux Grands Conseils.
-
+Durée
+La présente convention est de durée indéterminée.
 Art. 60
-Représentation du Comité stratégique
-1 Le Comité stratégique de la HES-S2 est représenté aux séances de la commission interparlementaire. Il
+Evaluation
+1 Le Comité gouvernemental invitera le rectorat à procéder à une première évaluation de l'application de
 
-ne participe cependant pas aux votes.
-2 La commission peut demander au Comité stratégique toutes informations et procéder avec son
+la convention dans un délai de quatre ans dès son entrée en vigueur.
+2 A réception de l'évaluation, le Comité gouvernemental invitera, cas échéant, le rectorat à prendre, dans
 
-assentiment aux auditions utiles de fonctionnaires.
+un délai de douze mois, les mesures nécessaires à la bonne application de la convention.
 Art. 61
-Examen du rapport du Comité stratégique par les Grands Conseils
-1 Les bureaux des Grands Conseils portent chacun à l'ordre du jour de la prochaine assemblée utile le
+Dénonciation
+1 Chaque canton partenaire peut dénoncer la présente convention sur préavis donné quatre ans à
 
-rapport du Comité stratégique, accompagné du rapport de la commission interparlementaire.
-2 Ces rapports sont remis aux députés avant la session, selon la procédure propre à chaque assemblée.
+l'avance pour le début d'une année académique. Pendant ce délai, les obligations financières des parties
+sont maintenues. La convention reste en vigueur pour les autres cantons signataires.
+2 Un canton ou groupe de cantons ne peut être libéré de ses obligations financières sans dénonciation
 
-3 Chaque assemblée est invitée à prendre acte du rapport du Comité stratégique, selon la procédure qui
+préalable de la présente convention.
+3 Les étudiantes et étudiants qui ont commencé leurs études avant la dénonciation formelle de la
 
-lui est propre.
-XI. Dispositions transitoires et finales
+présente convention peuvent les achever conformément à la convention et à ses dispositions d'application.
+12. Dispositions transitoires et finales
 Art. 62
-Adaptation des législations cantonales
-Les cantons contractants ont un délai de trois ans à partir de l'entrée en vigueur de la convention pour
-adapter aux dispositions de celle-ci leur législation cantonale et les accords intercantonaux qu'ils ont
-conclus entre eux.
+Reprise de la législation d'exécution
+1 La législation d'exécution du Concordat intercantonal du 9 janvier 1997 créant une Haute Ecole
+
+Spécialisée de Suisse occidentale (HES-SO) et de la Convention intercantonale du 6 juillet 2001 créant la
+Haute Ecole Spécialisée santé-social de Suisse romande (HES-S2) est intégralement reprise.
+2 Il en va de même des droits et obligations contractés sous l'empire du Concordat SO et de la
+
+Convention S2.
+3 Cas échéant, les modifications nécessaires de la législation d'exécution seront édictées au plus tard
+
+deux ans après l'entrée en vigueur de la convention par les organes compétents, selon la présente
+convention.
 Art. 63
+Adaptation des législations cantonales
+Les cantons partenaires disposent d'un délai de deux ans dès l'entrée en vigueur de la présente
+convention pour adapter leur législation au nouveau droit et, cas échéant, les accords intercantonaux
+conclus entre eux.
+Art. 64
+Accords spécifiques et abrogation des accords intercantonaux antérieurs
+1 Sont abrogés dès l'entrée en vigueur de la présente convention:
+
+a
+
+le Concordat intercantonal du 9 janvier 1997 créant une Haute Ecole Spécialisée de Suisse
+occidentale (HES-SO),
+
+b
+
+la Convention intercantonale du 6 juillet 2001 créant la Haute école spécialisée santé-social de
+Suisse romande (HES-S2).
+
+2 Les cantons parties à la Convention des 31 mai et 27 septembre 2001 relative à la Haute école de
+
+théâtre de Suisse romande (HETSR) prennent l'engagement de la résilier selon les formes et dans les
+délais prévus par celle-ci.
+Art. 65
 Entrée en vigueur
 1 La présente convention est portée à la connaissance du Conseil fédéral.
-2 Elle entrera en vigueur après son approbation par l'ensemble des cantons contractants et sa publication
+2 Elle entre en vigueur après son adoption par l'ensemble des cantons partenaires à la date fixée par le
 
-au Recueil officiel des lois de la Confédération, à la date fixée par un arrêté commun des gouvernements
-des cantons contractants.
-La présente convention a été approuvée par le Comité stratégique de la HES romande santé-social (HESS2) lors de sa séance du 6 juillet 2001 à Lausanne.
+Comité gouvernemental.
+Lausanne, le 26 mai 2011
+Au nom du Comité stratégique
+de la Haute Ecole Spécialisée de
+Suisse occidentale (HES-SO),
+la présidente: Anne-Catherine Lyon
 Annexe 2
 Convention concernant la Haute Ecole ARC Berne-Jura-Neuchâtel (HE-ARC)
 Les Cantons de Berne, du Jura et de Neuchâtel,
@@ -956,12 +1140,11 @@ niveau des hautes écoles spécialisées en une entité unique.
 
 Berne, Fribourg, Vaud, Valais, Neuchâtel, Genève et Jura, la Haute Ecole ARC assume les missions d'une
 haute école.
+
 Art. 2
 Objectifs particuliers
 La convention vise en particulier à:
 a
-
-b
 
 créer les bases de fonctionnement de la Haute Ecole ARC en la dotant d'une organisation interne
 apte à assumer, dans chaque domaine, les missions suivantes:
@@ -980,6 +1163,8 @@ recherche appliquée, développement et prestations à des tiers
 –
 
 collaboration avec d'autres institutions de formation et de recherche;
+
+b
 
 définir les relations entre la Haute Ecole ARC et les hautes écoles spécialisées dont elle fait
 partie;
@@ -1031,6 +1216,7 @@ Ecoles
 2 Les organes de la Haute Ecole ARC définissent les activités et l'organisation interne des écoles dans le
 
 cadre du droit concordataire, des règlements et des décisions des HES-SO/S2.
+
 3 Une école forme un tout du point de vue organisationnel et administratif; elle ne peut pas se subdiviser
 
 en entités dotées d'une organisation autonome.
@@ -1046,7 +1232,6 @@ Principe
 La Haute Ecole ARC organise et réalise ses missions dans les domaines et filières définis dans le cadre
 des options et décisions prises par les organes des HES-SO/S2.
 Art. 9
-
 Domaines assignés aux écoles
 En principe, la Haute Ecole ARC gère une école par domaine, chaque domaine pouvant englober une ou
 plusieurs filières.
@@ -1086,6 +1271,7 @@ les étudiants et les étudiantes, le personnel et les partenaires des milieux d
 
 personnel et les autres partenaires.
 Art. 15
+
 Au niveau des écoles
 Les écoles assurent la participation des étudiants, des étudiantes et du personnel aux décisions qui
 touchent à la vie de l'école et à l'évaluation des activités.
@@ -1100,7 +1286,6 @@ d'instance intercantonale de la HES-S2.
 3 La Direction générale assume la fonction concordataire de direction d'établissement de la HES-SO.
 
 Art. 17
-
 Relations avec les cantons signataires
 La présente convention définit les compétences attribuées aux organes de la Haute Ecole ARC de
 manière exhaustive; les autres compétences liées à la formation de niveau HES sur le territoire des
@@ -1142,6 +1327,7 @@ directement contre la personne ayant causé le dommage.
 
 récursoire contre la personne qui a agi par dol ou par négligence grave. L'action récursoire se prescrit par
 une année à partir du jour où la responsabilité de la Haute Ecole ARC a été reconnue par jugement,
+
 transaction, acquiescement ou d'une autre manière.
 3 Pour le surplus, les dispositions sur la responsabilité des fonctionnaires du canton de Neuchâtel sont
 
@@ -1160,7 +1346,6 @@ la Direction générale.
 
 A. Le Comité stratégique
 Art. 24
-
 Composition
 1 Comité stratégique est composé de trois membres.
 2 Chaque canton désigne une ou un membre issu de l'exécutif.
@@ -1228,6 +1413,7 @@ Fonctionnement
 Le Comité stratégique adopte un règlement qui détermine son fonctionnement, notamment le mode de
 convocation, le déroulement des réunions, les formes des décisions à prendre et les tâches du Secrétariat.
 B. La Direction générale
+
 Art. 27
 Composition
 1 La Direction générale se compose d'une Directrice générale ou d'un Directeur général, nommé par le
@@ -1245,7 +1431,6 @@ ARC.
 2 Les tâches de la Direction générale sont fixées par un règlement qui définit également les attributions
 
 des directeurs ou directrices de domaine et des responsables des fonctions transversales.
-
 3 Le Comité stratégique adopte ce règlement.
 
 Art. 29
@@ -1274,14 +1459,15 @@ Composition
 membres sont issus des milieux intéressés par les activités de la Haute Ecole ARC.
 Art. 32
 Tâches
-Le Conseil consultatif émet des recommandations au sujet de la politique générale de la Haute Ecole ARC
-dans le respect de celles émises par les organes consultatifs des HES-SO/S2.
+Le Conseil consultatif émet des recommandations au sujet de la politique générale de la Haute Ecole
+ARC dans le respect de celles émises par les organes consultatifs des HES-SO/S2.
 Art. 33
 Fonctionnement
 Le Comité stratégique détermine le fonctionnement du Conseil consultatif par voie de règlement.
 B. Conseil du personnel
 Art. 34
 Composition
+
 1 Le Conseil du personnel est composé de onze à quinze membres agréés par le Comité stratégique.
 2 Les enseignantes et les enseignants de chaque domaine, les assistantes et les assistants, le personnel
 
@@ -1298,7 +1484,6 @@ rémunération de la Haute Ecole ARC, en particulier lorsqu'il s'agit de les mod
 
 Art. 36
 Fonctionnement
-
 Le Comité stratégique détermine le fonctionnement du Conseil du personnel par voie de règlement.
 C. Autres organes consultatifs
 Art. 37
@@ -1336,6 +1521,7 @@ Art. 42
 Fonctionnement
 La Direction générale détermine par voie de règlement le fonctionnement du Secrétariat général, en
 particulier les tâches du personnel.
+
 B. Service des finances et ressources
 Art. 43
 Statut
@@ -1350,7 +1536,6 @@ attributions de son ou sa responsable.
 2 La Direction générale adopte ce règlement.
 
 Art. 45
-
 Fonctionnement
 La Direction générale détermine par voie de règlement le fonctionnement du Service des finances et
 ressources, en particulier les tâches du personnel.
@@ -1400,6 +1585,7 @@ Art. 49
 Dans la mesure où les règles régissant les HES-SO/S2 restent muettes ou incomplètes par rapport à une
 question particulière qui exige une réglementation, il incombe à la Direction générale d'édicter cette
 réglementation.
+
 5. Financement
 5.1 Principes applicables aux contributions financières des cantons signataires
 Art. 50
@@ -1413,7 +1599,6 @@ d'étudiantes et d'étudiants reçus et à la prise en charge du solde non couve
 Haute Ecole ARC.
 Art. 51
 Paiement de la contribution
-
 Le canton de Neuchâtel, en sa qualité de canton-siège de la Haute Ecole ARC, paie la totalité de la
 contribution proportionnelle au nombre d'étudiantes et d'étudiants reçus qui compense l'avantage de site.
 Art. 52
@@ -1492,7 +1677,6 @@ affectés, en fonction de l'intensité de la prise en charge, aux activités des
 4 Les autres recettes sont réparties librement par la Direction générale, sous réserve des clauses,
 
 charges et conditions liées à des dons et legs.
-
 5.3 Biens immobiliers
 Art. 56
 1 Les immeubles et leur équipement utilisés pour les activités de la Haute Ecole ARC restent propriété
@@ -1534,6 +1718,7 @@ traités en premier lieu par une Commission de conciliation.
 règlement.
 Art. 60
 Autorité de première instance
+
 1 Si la conciliation échoue, la Commission de conciliation en informe dans les dix jours la Commission de
 
 recours de l'instance intercantonale, qui rend alors une décision.
@@ -1549,7 +1734,6 @@ intercantonale auprès du Tribunal administratif neuchâtelois.
 6.3 Commission de recours de l'instance intercantonale
 Art. 62
 Composition
-
 1 La Commission de recours de l'instance intercantonale est composée de trois membres titulaires issus
 
 des trois cantons signataires et de deux membres suppléants, disposant d'une formation juridique,
@@ -1592,6 +1776,7 @@ ce délai.
 8. Durée, dénonciation, évaluation
 8.1 Durée de la convention
 Art. 66
+
 Durée illimitée
 La durée de la présente convention est illimitée.
 8.2 Dénonciation, conséquences
@@ -1674,7 +1859,6 @@ Comité stratégique dans un délai de cinq ans.
 à l'approbation des parlements, conformément à la procédure budgétaire propre à chaque canton.
 9.2 Commission interparlementaire
 Art. 74
-
 Composition, tâches
 1 Les cantons signataires conviennent d'instituer une Commission interparlementaire composée de cinq
 
@@ -1784,6 +1968,7 @@ Délai d'adaptation du droit des cantons signataires
 Les cantons signataires adaptent leur droit en abrogeant les dispositions régissant l'organisation et le
 fonctionnement des écoles intégrées dans la Haute Ecole ARC dans un délai de trois ans dès l'entrée en
 vigueur de la présente convention.
+
 Art. 84
 Résiliation des conventions intercantonales antérieures
 Les cantons signataires s'engagent à résilier les conventions antérieures à la présente qui portent sur
@@ -1794,581 +1979,15 @@ Art. 85
 Publication
 Les cantons signataires publient la présente convention dans leurs recueils législatifs respectifs.
 Art. 86
-
 Entrée en vigueur
 La présente convention entre en vigueur le 1er août 2004 ou à une date ultérieure fixée par le Comité
 stratégique.
 La présente convention a été approuvée par le Comité stratégique de la Haute Ecole ARC lors de sa
 séance du 14 octobre 2003 à Delémont.
-Annexe 3
-Concordat intercantonal créant une Haute Ecole Spécialisée de Suisse occidentale (HES-SO)
-Les cantons de Fribourg, de Genève, du Jura, de Neuchâtel, du Valais et de Vaud, désireux d'offrir dans la
-région de Suisse occidentale des formations professionnelles de qualité, de niveau universitaire, à la fois
-scientifiques et axées sur la pratique, et d'élargir les perspectives de carrière des jeunes,
-conviennent ce qui suit:
-1. Généralités
-Art. 1
-Bases légales
-Les cantons de Fribourg, de Genève, du Jura, de Neuchâtel, du Valais et de Vaud décident de créer une
-Haute Ecole Spécialisée de Suisse occidentale (HES-SO), conformément à la loi fédérale sur les hautes
-écoles spécialisées (LHES) du 6 octobre 1995, à l'ordonnance sur les hautes écoles spécialisées (OHES)
-et à l'ordonnance concernant l'admission aux études des hautes écoles spécialisées et la reconnaissance
-des diplômes étrangers du 11 septembre 1996 entrées en vigueur le 1er octobre 1996.
-Art. 2
-Accords particuliers
-Afin de promouvoir la collaboration avec d'autres institutions ou organismes, notamment avec les autres
-HES de Suisse, la HES-SO peut conclure des accords particuliers. Afin de promouvoir la collaboration
-avec le canton de Berne, la HES-SO conclut un accord-cadre dans lequel s'inscrivent les accords
-particuliers que les cantons concordataires peuvent passer avec celui de Berne.
-Art. 3
-Principe de subsidiarité
-Les compétences qui ne sont pas expressément attribuées à la Haute Ecole Spécialisée de Suisse
-occidentale et à ses organes sont exercées par les autorités compétentes selon le droit cantonal.
-Art. 4
-Champ d'application
-1 La HES-SO est composée des écoles situées sur le territoire des cantons proposant des filières
-
-d'études reconnues par la Confédération dans les domaines de l'industrie, des arts et métiers, des
-services et de l'agriculture.
-2 Les écoles peuvent se grouper en établissements par domaine, par canton ou par région.
-3 Le Comité directeur établit périodiquement la liste de ces écoles et établissements.
-
-Art. 5
-Personnalité juridique
-1 La HES-SO est un établissement de droit public, doté de la personnalité morale.
-2 Elle ne poursuit aucun but lucratif.
-3 La responsabilité civile des organes centraux de la HES-SO est régie par le droit du canton-siège.
-
-Art. 6
-Siège administratif
-La HES-SO a son siège administratif à Delémont, dans le canton du Jura.
-Art. 7
-Egalité entre hommes et femmes
-
-Toute désignation de personne, de statut ou de fonction s'entend indifféremment au masculin et au
-féminin.
-2. Organes
-Art. 8
-Organes
-Les organes de la HES-SO sont les suivants:
-1.
-
-Organes centraux
-
-1.1
-
-Organe stratégique
-
-1.1.1 Le comité stratégique
-1.2
-
-Organes opérationels
-
-1.2.1 Le comité directeur
-1.2.2 Le secrétariat général
-1.3
-
-Organes consultatifs
-
-1.3.1 Le conseil de la HES-SO
-1.3.2 Les Commissions scientifiques
-1.3.3 Les Conférences des directeurs
-1.4
-
-Organe de contrôle
-
-2.
-
-Ecoles ou établissements
-
-2.1
-
-Conseils d'école ou d'établissement
-
-2.2
-
-Directions d'école ou d'établissement
-
-1. Organes centraux
-1.1 Organe stratégique
-1.1.1 Le Comité stratégique
-Art. 9
-Composition
-Le Comité stratégique est composé de six conseillers d'Etat, représentant les cantons. Ils ne peuvent être
-représentés.
-Art. 10
-Compétences
-Le Comité stratégique a les compétences suivantes:
-a
-
-fixer les objectifs stratégiques sur proposition du Comité directeur, en particulier choisir les
-domaines de spécialisation, déterminer les filières d'études et les programmes de
-perfectionnement, définir et répartir les centres de compétence;
-
-b
-
-décider du budget annuel et du plan financier pluriannuel sur proposition du Comité directeur;
-
-c
-
-fixer le montant de la réserve stratégique dans le cadre du budget;
-
-d
-
-fixer les montants des contributions cantonales et ceux de la redistribution aux écoles ou
-établissements selon les critères fixés dans le présent concordat;
-
-e
-
-fixer le montant de la taxe de cours;
-
-f
-
-fixer les conditions-cadre d'engagement du personnel d'enseignement et de recherche;
-
-g
-
-veiller à la réalisation des objectifs stratégiques;
-
-h
-
-conclure des accords avec d'autres institutions ou organismes, en particulier avec les autres HES
-de Suisse;
-
-i
-
-conclure un accord-cadre avec le canton de Berne;
-
-j
-
-approuver les comptes annuels;
-
-k
-
-nommer le Conseil de la HES-SO;
-
-l
-
-nommer le Comité directeur, son président et son vice-président;
-
-m engager le secrétaire général et établir son cahier des charges sur proposition du Comité
-directeur;
-n
-
-désigner l'Organe de contrôle;
-
-o
-
-signer les conventions avec les écoles de droit privé.
-
-Art. 11
-Décisions
-Les décisions sont prises d'un commun accord.
-Art. 12
-Réunions
-Le Comité stratégique se réunit au moins deux fois par année; la présidence est assurée, à tour de rôle,
-par l'un de ses membres.
-1.2 Organes opérationnels
-1.2.1 Le Comité directeur
-Art. 13
-Composition
-1 Le Comité directeur se compose de onze membres dont un représentant de chaque canton; les
-
-directeurs d'école ou d'établissement sont représentés par cinq membres proposés par les Conférences
-des directeurs respectives.
-2 Le secrétaire général participe aux séances avec voix consultative.
-3 Les membres sont nommés pour une période de quatre ans, renouvelable. La durée des mandats est
-
-limitée à douze ans.
-4 Le Comité directeur décide de son organisation.
-
-Art. 14
-Compétences
-Le Comité directeur a les compétences opérationnelles suivantes:
-a
-
-préparer tous les documents nécessaires au Comité stratégique pour prendre ses décisions;
-
-b
-
-exécuter les décisions du Comité stratégique;
-
-c
-
-contrôler la réalisation des objectifs stratégiques et le respect du budget;
-
-d
-
-approuver les plans de développement des écoles ou des établissements;
-
-e
-
-approuver les budgets, les plans financiers et les comptes des écoles ou des établissements;
-
-f
-
-organiser l'évaluation des écoles ou des établissements;
-
-g
-
-préaviser la nomination des directeurs d'école ou d'établissement;
-
-h
-
-coordonner les accords régionaux, locaux ou bilatéraux conclus par les écoles ou les
-établissements;
-
-i
-
-représenter la HES-SO;
-
-j
-
-édicter des règles concernant l'organisation des études;
-
-k
-
-fixer les conditions de passage d'une filière d'études à une autre et de passage d'une école à
-l'autre;
-
-l
-
-édicter des directives en matière d'admission, de promotion, de passage, d'examen final et de
-diplôme.
-
-Art. 15
-Décisions
-1 Les décisions du Comité directeur sont prises à la majorité des membres.
-2 Le quorum de présence est fixé à huit membres.
-
-1.2.2 Le secrétaire général
-Art. 16
-Engagement
-Le secrétaire général est engagé par le Comité stratégique sur proposition du Comité directeur, pour une
-période de quatre ans, renouvelable.
-Art. 17
-Secrétariat
-Le personnel de secrétariat et d'administration est engagé par le secrétaire général.
-1.3 Organes consultatifs
-1.3.1 Le Conseil de la HES-SO
-Art. 18
-Composition
-1 Le Conseil de la HES-SO est un organe consultatif du Comité stratégique.
-2 Il est composé de 11 à 15 membres représentant les milieux de l'économie et des hautes écoles
-
-universitaires.
-3 Le secrétaire général et le président du Comité directeur participent aux séances avec voix consultative.
-4 Le Conseil désigne son président et son vice-président.
-5 Les membres sont nommés pour une période de quatre ans, renouvelable. La durée des mandats est
-
-limitée à douze ans.
-Art. 19
-Compétences
-1 Le Conseil émet à l'intention du Comité stratégique des recommandations relatives à la politique
-
-générale de la HES-SO, en particulier sur les objectifs stratégiques, les centres de compétence, les
-programmes de formation et de perfectionnement, les programmes de recherche et de développement et
-leur financement. Il agit sur demande du Comité stratégique ou de sa propre initiative.
-2 Il désigne les Commissions scientifiques.
-
-1.3.2 Les Commissions scientifiques
-Art. 20
-Les Commissions scientifiques émettent, sur un sujet particulier, des recommandations à l'intention du
-Conseil de la HES-SO. Leurs recommandations tiennent compte de l'interdisciplinarité entre les domaines
-d'études et de recherche.
-1.3.3 Les Conférences des directeurs
-Art. 21
-1 Les Conférences des directeurs se composent de tous les directeurs d'un domaine.
-2 Elles proposent au Comité stratégique leur(s) représentant(s) au Comité directeur.
-3 Elles donnent leur avis au Comité directeur, par l'intermédiaire de leur(s) représentant(s), sur les
-
-objectifs stratégiques, les filières d'études, les domaines de spécialisation, les centres de compétence, les
-
-programmes de formation et de perfectionnement ainsi que sur les programmes de recherche et de
-développement. Leur avis tient compte de l'interdisciplinarité entre les domaines d'études et de recherche.
-1.4 Organe de contrôle
-Art. 22
-1 L'organe de contrôle a pour tâches de vérifier les comptes et de contrôler la gestion de la HES-SO.
-2 Il présente son rapport annuel au Comité stratégique.
-
-3. Ecoles ou établissements
-Art. 23
-Statut - Responsabilité civile
-1 Les écoles ou établissements peuvent avoir un statut juridique de droit public, avec ou sans personnalité
-
-morale, ou de droit privé.
-2 Les écoles de droit privé peuvent bénéficier d'un statut particulier régi par une convention signée par le
-
-Comité stratégique.
-3 Les écoles ou établissements dotés de la personnalité morale sont civilement responsables. A défaut,
-
-les cantons-sièges assument la responsabilité civile, en vertu de leurs propres dispositions légales.
-3.1 Conseils d'école ou d'établissement
-Art. 24
-Composition
-Les Conseils d'école ou d'établissement se composent essentiellement de représentants des autorités
-cantonales et de l'économie.
-Art. 25
-Compétences
-1 Les Conseils d'école ou d'établissement ont les compétences suivantes dans le cadre des objectifs
-
-stratégiques, du budget et des dispositions de la HES-SO:
-a
-
-préaviser les plans de développement;
-
-b
-
-préaviser les budgets, les plans financiers et les comptes;
-
-c
-
-proposer la nomination du directeur sous réserve du préavis du Comité directeur;
-
-d
-
-préaviser l'engagement des directeurs adjoints, des doyens, du personnel d'enseignement et de
-recherche;
-
-e
-
-préaviser la conclusion d'accords locaux, régionaux ou bilatéraux.
-
-2 Les cantons peuvent étendre ces compétences.
-
-3.2 Directions d'école ou d'établissement
-Art. 26
-Composition
-La direction de l'école ou de l'établissement se compose du directeur, des directeurs adjoints et des
-doyens.
-Art. 27
-Compétences
-Le directeur a les compétences suivantes:
-a
-
-proposer au Comité directeur le plan de développement;
-
-b
-
-proposer au Comité directeur les budgets, les plans financiers et les comptes;
-
-c
-
-assumer la responsabilité de la marche générale de l'école ou de l'établissement;
-
-d
-
-assumer la responsabilité des programmes de formation, de perfectionnement, de recherche et
-de développement;
-
-e
-
-assurer la responsabilité de l'évaluation et des examens;
-
-f
-
-proposer l'engagement ou la nomination des directeurs adjoints, des doyens, du personnel
-d'enseignement et de recherche conformément aux conditions-cadre de la HES-SO et aux
-dispositions cantonales;
-
-g
-
-gérer les ressources humaines et matérielles;
-
-h
-
-proposer l'engagement du personnel technique et administratif conformément aux dispositions
-cantonales;
-
-i
-
-assurer les contacts avec les milieux économiques locaux ou régionaux;
-
-j
-
-conclure des accords régionaux, locaux ou bilatéraux avec des institutions de formation et de
-recherche sous réserve de la coordination par le Comité directeur;
-
-k
-
-gérer les projets et mandats de recherche.
-
-4. Personnel des écoles ou établissements
-Art. 28
-Directeur
-Le directeur de chaque école ou établissement est nommé conformément aux dispositions cantonales, sur
-préavis du Comité directeur.
-Art. 29
-Personnel d'enseignement et de recherche
-Les directeurs adjoints, les doyens ainsi que le personnel d'enseignement et de recherche sont engagés
-ou nommés sur proposition du directeur, conformément aux conditions-cadre de la HES-SO et aux
-dispositions cantonales. Ils peuvent être appelés à exercer leur activité dans d'autres écoles ou
-établissements.
-Art. 30
-Personnel technique et administratif
-Le personnel technique et administratif est engagé conformément aux dispositions cantonales, sur
-proposition du directeur.
-Art. 31
-Consultation et participation du personnel
-Le personnel est consulté et participe aux décisions qui le concernent.
-Art. 32
-Litiges
-Les litiges entre l'école, l'établissement et le personnel sont réglés conformément aux dispositions
-cantonales.
-5. Etudiants
-Art. 33
-Conditions d'admission
-1 Les conditions d'admission sont identiques pour une même filière d'études et pour tous les candidats.
-2 L'accès aux études est, en principe, libre pour tous les candidats remplissant les conditions d'admission
-
-de la HES-SO.
-Art. 34
-Immatriculation
-Les étudiants sont immatriculés dans une école ou un établissement par délégation de compétences de la
-HES-SO.
-
-Art. 35
-Taxe de cours
-1 Les écoles ou établissements prélèvent une taxe de cours uniforme pour chaque filière d'études; le
-
-montant en est arrêté par le Comité stratégique.
-2 Le montant des taxes de cours est harmonisé avec celui des autres HES de Suisse, selon le principe de
-
-la réciprocité.
-3 Chaque canton peut rembourser aux étudiants domiciliés sur son territoire tout ou partie de la taxe de
-
-cours.
-Art. 36
-Frais d'études
-Les écoles ou établissements, avec l'accord de la HES-SO, peuvent prélever des contributions aux frais
-d'études pour certaines prestations particulières.
-Art. 37
-Passage d'une école à l'autre
-Les conditions de passage d'une filière d'études à une autre sont fixées par le Comité directeur.
-Art. 38
-Diplômes
-Les diplômes, signés par le président ou un membre du Comité stratégique et par le directeur de l'école ou
-de l'établissement, sont délivrés par la HES-SO.
-Art. 39
-Recours
-Les recours des étudiants sont soumis aux procédures cantonales du canton-siège de l'école ou de
-l'établissement.
-6. Financement
-Art. 40
-Ressources
-1 Les ressources de la HES-SO proviennent essentiellement des subventions fédérales et des
-
-contributions financières des cantons.
-2 Le montant des contributions financières des cantons, fixé par le Comité stratégique dans le cadre du
-
-plan financier quadriennal et sous réserve des compétences budgétaires des parlements cantonaux, est
-composé de trois parts:
-–
-
-une contribution forfaitaire versée par les cantons;
-
-–
-
-une contribution versée par chaque canton proportionnellement au nombre de ses étudiants dans
-la HES-SO;
-
-–
-
-une contribution versée par les cantons-sièges proportionnellement au nombre d'étudiants qu'ils
-accueillent dans leurs écoles ou établissements.
-
-Art. 41
-Ressources des écoles ou établissements
-Les ressources des écoles ou établissements sont les suivantes:
-sommes perçues directement
-–
-
-taxes de cours et contributions aux frais d'études, payées par les étudiants;
-
-–
-
-revenus des travaux de recherche, mandats et autres activités pour des tiers;
-
-–
-
-participations financières des cantons non-membres de la HES-SO
-
-sommes provenant de la HES-SO
-– montant forfaitaire par étudiant, différencié selon les filières d'études;
-
-–
-
-montant d'impulsion provenant de la réserve stratégique
-
-sommes provenant du canton-siège de chaque école ou établissement
-– solde des dépenses non couvert par les sommes perçues directement et des montants
-provenant de la HES-SO.
-Art. 42
-Equité
-Un rapport équitable est assuré entre le montant des contributions financières des cantons et celui qui est
-redistribué à leurs écoles ou établissements.
-Art. 43
-Refacturation
-Le Comité stratégique peut autoriser une refacturation d'une école, d'un établissement ou d'un canton à
-l'autre.
-Art. 44
-Réserve stratégique
-La réserve stratégique est essentiellement destinée à la création et à l'exploitation de domaines de
-spécialisation et de centres de compétence ainsi qu'au perfectionnement, conformément aux dispositions
-édictées par le Comité stratégique. Le montant minimum est de dix pour-cent du budget annuel.
-Art. 45
-Biens immobiliers
-Les bâtiments d'école avec leur équipement restent propriété des cantons.
-Art. 46
-Gestion financière
-La gestion financière de la HES-SO est assurée par un système financier et comptable unifié et selon des
-procédures communes.
-7. Arbitrage
-Art. 47
-Litiges
-1 Les cantons soumettent leurs litiges découlant de l'application du présent concordat à l'arbitrage d'un
-
-tribunal formé de trois arbitres pour autant que les parties n'aient pas réussi à aplanir leur différend par
-voie de conciliation.
-2 Chaque partie désigne un arbitre; les deux arbitres choisissent le troisième arbitre qui préside le tribunal.
-
-En cas de désaccord entre les parties, le président du tribunal arbitral est désigné par le président du
-tribunal du canton-siège de la HES-SO compétent en matière de droit administratif.
-3 Le tribunal arbitral décide selon l'équité; il applique la procédure administrative du canton-siège de la
-
-HES-SO.
-4 L'autorité de recours contre les sentences arbitrales est le Tribunal fédéral.
-
-8. Durée, évaluation, dénonciation
-Art. 48
-Durée
-Le concordat est de durée indéterminée.
-Art. 49
-Evaluation
-Le Comité stratégique procédera à une première évaluation de l'application du concordat dans un délai de
-quatre ans à compter de son entrée en vigueur et proposera, le cas échéant, les mesures nécessaires.
-
-Art. 50
-Dénonciation
-1 Les cantons peuvent dénoncer le concordat sur préavis donné trois ans à l'avance pour le début d'une
-
-année scolaire.
-2 Le non-paiement des contributions financières par un canton équivaut à une dénonciation.
-3 Les étudiants qui ont commencé leurs études conformément au concordat peuvent les achever malgré
-
-sa dénonciation, aux mêmes conditions.
-9. Dispositions transitoires et finales
-Art. 51
-Adaptation des législations cantonales
-Les cantons ont un délai de trois ans à partir de l'entrée en vigueur du concordat pour adapter aux
-dispositions de celui-ci leur législation cantonale et les accords intercantonaux qu'ils ont conclus.
-Art. 52
-Entrée en vigueur
-Après ratification par le Conseil fédéral, le concordat entrera en vigueur dès sa publication dans le Recueil
-officiel des lois et ordonnances de la Confédération.
-Le présent concordat a été approuvé par la Conférence des chefs des départements cantonaux chargés
-du dossier de la Haute Ecole Spécialisée de Suisse occidentale (HES-SO) lors de la séance du 9 janvier
-1997 à Chavannes-près-Renens.
+Annexe 3 [Abrogée le 11. 9. 2012]
 Appendice
 8.9.2004 L
 ROB 05–23; en vigueur dès le 1. 10. 2004
+Modification
+11.9.2012 L
+ROB 13–14; en vigueur dès le 1. 1. 2013

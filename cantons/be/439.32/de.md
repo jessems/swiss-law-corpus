@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "439.32"
-title: "Gesetz betreffend den Beitritt des Kantons Bern zur Vereinbarung über die Hochschule ARC Bern-Jura- Neuenburg, zum interkantonalen Konkordat über die Errichtung einer Fachhochschule Westschweiz und zur interkantonalen Vereinbarung über die Errichtung der Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit"
+title: "Gesetz über den Beitritt des Kantons Bern zur interkantonalen Vereinbarung über die Fachhochschule der Westschweiz und zur interkantonalen Vereinbarung über die Hochschule Arc Bern-Jura-Neuenburg"
 lang: "de"
-version: "2004-10-01"
-source: "https://www.lexfind.ch/tolv/112255/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/112283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20821"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 8. September 2004
 
 Gesetz
-betreffend den Beitritt des Kantons Bern zur Vereinbarung über die
-Hochschule ARC Bern-Jura- Neuenburg, zum interkantonalen
-Konkordat über die Errichtung einer Fachhochschule Westschweiz
-und zur interkantonalen Vereinbarung über die Errichtung der
-Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit
+über den Beitritt des Kantons Bern zur interkantonalen Vereinbarung
+über die Fachhochschule der Westschweiz und zur interkantonalen
+Vereinbarung über die Hochschule Arc Bern-Jura-Neuenburg [Titel
+Fassung vom 11. 9. 2012]
+
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 45 Absatz 3 und gestützt auf Artikel 74 Absatz 2 Buchstabe b der
 Kantonsverfassung [BSG 101.1],
@@ -48,47 +48,38 @@ die betroffenen Fachhochschulen in die Lage zu versetzen, die ihnen vom Bund üb
 neuen Aufgaben zu erfüllen und insbesondere den wirtschaftlichen Kriterien zu genügen, die der
 Bund festgelegt hat.
 
-Art. 2
-Gründung, Beitritt
-1 Der Kanton Bern ist Unterzeichnerkanton der im Anhang 1 wiedergegebenen interkantonalen
+Art. 2 [Fassung vom 11. 9. 2012]
+Beitritt
+1 Der Kanton Bern tritt der in Anhang 1 wiedergegebenen interkantonalen Vereinbarung vom 26. Mai
 
-Vereinbarung vom 6. Juli 2001 über die Errichtung der Fachhochschule Westschweiz für Gesundheit und
-Soziale Arbeit (FH-GS)
-2 Er tritt den folgenden interkantonalen Verträgen bei:
+2011 über die Fachhochschule der Westschweiz (HES-SO) bei.
+2 Er ist Unterzeichnerkanton der in Anhang 2 wiedergegebenen interkantonalen Vereinbarung vom 14.
 
-a
-
-der im Anhang 2 wiedergegebenen Vereinbarung vom 14. Oktober 2003 über die Hochschule
-ARC Bern-Jura-Neuenburg (HS-ARC) und
-
-b
-
-dem im Anhang 3 wiedergegebenen interkantonalen Konkordat vom 9. Januar 1997 über die
-Errichtung einer Fachhochschule Westschweiz (FH-WCH).
-
+Oktober 2003 über die Hochschule Arc Bern-Jura-Neuenburg (HE-Arc).
 Art. 3
 Beiträge
-1 Der Regierungsrat bewilligt die Beiträge des Kantons Bern an die FH-GS, an die HS-ARC und an die
+1 Der Regierungsrat bewilligt die Beiträge des Kantons Bern an die HES-SO und an die HE-Arc
 
-FH-WCH abschliessend.
+abschliessend. [Fassung vom 11. 9. 2012]
 2 Er kann diese Befugnis ganz oder teilweise der zuständigen Direktion des Regierungsrates übertragen.
 
 Art. 4
 Änderungen
+1 Der Regierungsrat wird ermächtigt, Änderungen der interkantonalen Verträge HES-SO und HE-Arc
 
-1 Der Regierungsrat wird ermächtigt, Änderungen der interkantonalen Verträge FH-GS, HS-ARC und FH-
-
-WCH zuzustimmen, soweit es sich um geringfügige Anpassungen in Fragen des Verfahrens oder der
-Organisation handelt.
+[Fassung vom 11. 9. 2012] zuzustimmen, soweit es sich um geringfügige Anpassungen in Fragen des
+Verfahrens oder der Organisation handelt.
 2 Er kann diese Befugnis ganz oder teilweise der zuständigen Direktion des Regierungsrates übertragen.
 
-Art. 5
+Art. 5 [Fassung vom 11. 9. 2012]
 Austritt
-Der Regierungsrat beschliesst nach Anhören des Regionalrats den Austritt gemäss den jeweiligen
-Bestimmungen der interkantonalen Verträge FH-GS, HS-ARC und FH-WCH.
+
+Der Regierungsrat beschliesst den Austritt gemäss den jeweiligen Bestimmungen der interkantonalen
+Verträge HES-SO und HE-Arc.
 Art. 6
 Ausführungsbestimmungen
-Der Regierungsrat erlässt die Ausführungsbestimmungen zu den interkantonalen Verträgen FH-GS, HSARC und FH-WCH und zu diesem Gesetz.
+Der Regierungsrat erlässt die Ausführungsbestimmungen zu den interkantonalen Verträgen HES-SO und
+HE-Arc [Fassung vom 11. 9. 2012] und zu diesem Gesetz.
 Art. 7
 Aufhebung eines Erlasses
 Der Grossratsbeschluss vom 10. Juni 2002 über den Beitritt des Kantons Bern zur Interkantonalen
@@ -101,879 +92,1068 @@ Bern, 8. September 2004
 Im Namen des Grossen Rates
 Der Präsident: Dätwyler
 Der Vizestaatsschreiber: Krähenbühl
-Anhang 1
-Interkantonale Vereinbarung über die Errichtung der Fachhochschule Westschweiz für Gesundheit
-und Soziale Arbeit (FH-GS)
-Präambel
-Gestützt auf den Artikel 48 der Bundesverfassung; gestützt auf das Bundesgesetz vom 6. Oktober 1995
-über die Fachhochschulen (FHSG [SR 414.71] ) und die Verordnung vom 11. September 1996 über
-Aufbau und Führung von Fachhochschulen (FHSV [SR 414.711] );
-gestützt auf das Reglement der Schweizerischen Erziehungsdirektorenkonferenz vom 10. Juni 1999 über
-die Anerkennung kantonaler Fachhochschuldiplome;
-gestützt auf die Verordnung der Schweizerischen Sanitätsdirektorenkonferenz vom 24. November 2000
-über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen,
-und mit dem Ziel:
-a
-
-die Berufsaussichten junger Menschen zu verbessern,
-
-b
-
-das regionale Angebot an Fachhochschulausbildungen, die sowohl wissenschaftlich fundiert als
-auch auf die Berufspraxis ausgerichtet sind, zu verstärken,
-
-c
-
-dem Bedarf an menschlichen Ressourcen, wie er sich aus der Gesundheits- und Sozialpolitik der
-Region ergibt, zu entsprechen,
-
-schliessen die Kantone Bern, Freiburg, Waadt, Wallis, Neuenburg, Genf und Jura die folgende
-Vereinbarung ab:
-I. Allgemeines
+Anhang 1 [Fassung vom 11. 9. 2012]
+Interkantonale Vereinbarung über die Fachhochschule der Westschweiz (HES-SO)
+Die Kantone Bern, Freiburg, Waadt, Wallis, Neuenburg, Genf und Jura,
+gestützt auf Artikel 48 und 63a Absatz 2 der Bundesverfassung [SR 101],
+gestützt auf Artikel 1a des Bundesgesetzes vom 6. Oktober 1995 über die Fachhochschulen (FHSG) [SR
+414.71],
+gestützt auf die Vereinbarung vom 9. März 2001 zwischen den Kantonen Freiburg, Waadt, Wallis,
+Neuenburg, Genf und Jura über die Aushandlung, Ratifikation, Ausführung und Änderung der
+interkantonalen Verträge und der Vereinbarungen der Kantone mit dem Ausland,
+gestützt auf den Bericht (Botschaft),
+schliessen folgende Vereinbarung ab:
+1. Allgemeine Bestimmungen
 Art. 1
-Zweck
-1 Die Kantone Bern, Freiburg, Waadt, Wallis, Neuenburg, Genf und Jura beschliessen die Errichtung der
+Partnerkantone und allgemeines Ziel
+1 Die Kantone Bern, Freiburg, Waadt, Wallis, Neuenburg, Genf und Jura (nachstehend die
 
-Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit (im Folgenden: FH-GS).
-2 Die FH-GS besteht aus Studiengängen auf Fachhochschulniveau, die von den Behörden, welche für die
+Partnerkantone) schliessen sich für eine unbestimmte Dauer und gemäss Bundesgesetzgebung zur
+Fachhochschule Westschweiz (HES-SO) zusammen.
+2 Die HES-SO entwickelt und koordiniert insbesondere ihre Unterrichts- und Forschungstätigkeiten in den
 
-Ausbildung in sozialer Arbeit und in den nicht unter die Medizinalberufe fallenden Berufen des
-Gesundheitswesens zuständig sind, anerkannt werden.
-3 Das Verzeichnis der Studiengänge und der Ausbildungsstätten der FH-GS wird in regelmässigen
+verschiedenen Hochschulen sowie in den durch besondere Vereinbarungen angebundenen Schulen.
+3 Sie fördert die soziale, wirtschaftliche und kulturelle Entwicklung der Regionen, aus denen sie sich
 
-Zeitabständen erstellt.
+zusammensetzt.
 Art. 2
-Besondere Abkommen
-Um die Zusammenarbeit mit anderen Institutionen oder Organismen, namentlich mit den übrigen
-Fachhochschulen der Schweiz, zu fördern, kann die FH-GS besondere Abkommen treffen.
-Art. 3
-Restkompetenzen
-Die Kompetenzen, die nicht ausdrücklich der FH-GS und ihren Organen zukommen, werden von den
-Behörden wahrgenommen, die nach kantonalem Recht zuständig sind.
-Art. 4
-Kantonale Instanzen
-1 Die Ausbildungsstätten im Kanton oder in den Kantonen, die die oben genannten Ausbildungen erteilen,
+Rechtsform und Sitz
+1 Die HES-SO ist eine interkantonale öffentlich-rechtliche Institution mit eigener Rechtspersönlichkeit.
+2 Sie ist im Rahmen der vorliegenden Vereinbarung und deren Zielvereinbarung autonom.
+3 Die Institution ist nicht gewinnorientiert.
+4 Sie kann andere Schulen, die über einen Sonderstatus verfügen, durch besondere Vereinbarungen
 
-werden unter kantonalen oder interkantonalen Instanzen zusammengefasst. Diese zeichnen gegenüber
-der FH-GS für die Tätigkeit dieser Ausbildungsstätten verantwortlich.
-2 Die Beziehungen zwischen kantonalen oder interkantonalen Instanzen und Ausbildungsstätten werden
-
-durch das kantonale Recht der Ausbildungsstätten geregelt.
-Art. 5
-Rechtspersönlichkeit und Haftung
-1 Die FH-GS ist eine öffentlich-rechtliche Institution mit eigener Rechtspersönlichkeit.
-2 Ihre Tätigkeit ist nicht gewinnorientiert.
-3 Sie haftet für den Schaden, den die Amtsträgerinnen und Amtsträger ihrer zentralen Organe in
-
-Ausübung ihrer Funktion Dritten widerrechtlich zufügen. Die FH-GS schliesst eine Versicherung für die
-Deckung dieses Haftpflichtrisikos ab.
-4 Personen, die sich als geschädigt erachten, können nicht direkt gegen die Amtsträgerin oder den
-
-Amtsträger, der oder dem sie einen Fehler vorwerfen, Klage erheben.
-5 Muss die FH-GS für den verursachten Schaden aufkommen, so kann sie auch nach Auflösung des
-
-Dienstverhältnisses eine Rückgriffsklage gegen die Amtsträgerin oder den Amtsträger erheben, die oder
-der vorsätzlich oder grob fahrlässig gehandelt hat. Das Recht auf eine Rückgriffsklage verjährt ein Jahr
-seit dem Tag, an dem die Haftung der FH-GS durch Urteil, Vergleich, Einwilligung oder auf andere Weise
-anerkannt wurde.
-6 Ausserdem gelten sinngemäss die Bestimmungen über die Haftung der Beamten des Kantons Jura.
-
-Art. 6
-Verwaltungssitz
-Die FH-GS hat ihren Verwaltungssitz in Delsberg, Kanton Jura.
-II. Organe
-Art. 7
-Organe
-Die FH-GS hat die folgenden Organe:
-1.0
-
-Zentrale Organe
-
-1.1
-
-Strategisches Organ
-
-1.1.1 Strategischer Ausschuss
-
-1.2
-
-Direktions- und Koordinationsorgane
-
-1.2.1 Führungsausschuss
-1.2.2 Generalsekretariat
-1.2.3 Ausbildungssektoren
-1.2.4 Aufnahmekommission (Sonderkommission)
-1.3
-
-Beratende Organe
-
-1.3.1 Rat FH-GS
-1.3.2 Konferenz der Verantwortlichen für die Studiengänge
-1.3.3 Weitere beratende Organe
-1.4
-
-Kontrollorgan
-
-2.0
-
-Kantonale oder interkantonale Instanzen
-
-3.0
-
-Ausbildungsstätten
-
-1.0 Zentrale Organe
-1.1 Strategisches Organ
-1.1.1 Strategischer Ausschuss
-Art. 8
-Zusammensetzung
-1 Der Strategische Ausschuss besteht aus sieben die Vertragskantone vertretenden Staatsrätinnen und
-
-Staatsräten.
-2 Diese können sich nicht vertreten lassen.
-
-Art. 9
-Kompetenzen
-1 Der Strategische Ausschuss hat die folgenden Kompetenzen:
-
+aufnehmen oder anbinden, insbesondere
 a
 
-Auf Antrag des Führungsausschusses setzt er die strategischen Ziele fest, wählt insbesondere
-die Ausbildungs- und Spezialisierungsgebiete aus, bestimmt die Hauptstudiengänge und die
-Nachdiplomkurse und -studien, bestimmt und verteilt die Kompetenzzentren und setzt die
-Prioritäten auf dem Gebiet der angewandten Forschung und der Entwicklung fest.
+die Westschweizer Theaterhochschule (HETSR),
 
 b
 
-Er beschliesst die Massnahmen für eine Zulassungsregulierung, wenn die Anzahl der
-verfügbaren Ausbildungsplätze es erfordert.
+die Ingenieurschule Changins,
 
 c
 
-Er beschliesst das Jahresbudget und den mehrjährigen Finanzplan auf Antrag des
-Führungsausschusses.
+die Hotelfachschule Lausanne.
+
+Die Finanzierung dieser Schulen wird durch Einzelverträge geregelt.
+5 Die HES-SO hat ihren Verwaltungssitz in Delsberg (Kanton Jura).
+
+Art. 3
+Vision
+1 Die HES-SO will sich in der nationalen und internationalen Hochschullandschaft als anerkannte
+
+Partnerin positionieren.
+2 Dank der Qualität ihrer Leistungen, der ausgezeichneten Kompetenzen ihrer Absolventen und
+
+Absolventinnen und des Know-hows ihrer Mitarbeitenden leistet sie einen wichtigen Beitrag zur
+Ausstrahlung der Westschweiz.
+Art. 4
+Aufgaben
+1 Die HES-SO vermittelt eine praxisorientierte Hochschulbildung auf Tertiärstufe, die in erster Linie die
+
+Weiterführung einer beruflichen Grundausbildung ist.
+2 Die Ausbildungen werden mit einem Bachelor- und Masterdiplom HES-SO abgeschlossen. Das Angebot
+
+der HES-SO umfasst auch Nachdiplomstudien und Weiterbildungskurse.
+3 Die HES-SO führt anwendungsorientierte Forschungs- und Entwicklungsprojekte durch, deren Resultate
+
+sie in den Unterricht einfliessen lässt. Sie erbringt Dienstleistungen zuhanden Dritter und stellt den
+Austausch mit der Praxis sicher.
+4 Sie fördert den Wissens- und Technologietransfer.
+5 Sie ist pluridisziplinär und auf Innovation sowie Kreativität ausgerichtet.
+6 Sie beteiligt sich an der Erweiterung und Valorisierung der Kenntnisse zugunsten der Studierenden und
+
+der Gesellschaft.
+7 Im Rahmen ihrer Aufgaben gewährleistet sie eine nachhaltige wirtschaftliche, soziale, ökologische,
+
+kulturelle und umweltorientierte Entwicklung.
+8 Sie berücksichtigt in den betroffenen Kantonen die Zweisprachigkeit.
+
+2. Beziehungen zwischen den Kantonen und der HES-SO
+Art. 5
+Zielvereinbarung
+1 Die Kantone schliessen mit der HES-SO eine vierjährige Zielvereinbarung (nachstehend
+
+Zielvereinbarung) ab.
+2 Diese Zielvereinbarung definiert die FH-Aufgaben und umfasst in erster Linie:
+
+a
+
+die Aufgaben der HES-SO und ihrer Hochschulen sowie der Hochschulen, mit denen sie eine
+besondere Vereinbarung abgeschlossen hat,
+
+b
+
+die wichtigsten strategischen Entwicklungsachsen (Unterricht sowie anwendungsorientierte
+Forschung & Entwicklung [aF&E]),
+
+c
+
+das Produktportfolio (Grundausbildung, aF&E),
 
 d
 
-Er setzt die Dotierung des strategischen Entwicklungsfonds im Rahmen des Budgets fest.
+den Finanz- und Entwicklungsplan (Globalbudget einschliesslich finanzieller Verpflichtungen),
 
 e
 
-Er setzt die Höhe der Kantonsbeiträge und deren Umverteilung an die kantonalen Instanzen
-gemäss den Kriterien in dieser Vereinbarung fest.
+die Ziele und deren Messindikatoren.
+
+3 Die Zielvereinbarung wird vom Regierungsausschuss im Namen der Kantone und vom Rektor oder von
+
+der Rektorin im Namen der HES-SO unterzeichnet.
+4 Die Zielvereinbarung wird in Leistungsaufträge zwischen dem Rektorat, den Bereichsleitungen, den
+
+Direktionen der Hochschulen sowie den leitenden Organen der Hochschulen, mit denen die HES-SO eine
+besondere Vereinbarung abgeschlossen hat, aufgeteilt. Diese Leistungsaufträge definieren unter anderem
+die Aufgaben, das Produktportfolio und die Kompetenzen in Zusammenhang mit dem Unterricht und der
+Forschung.
+
+Art. 6
+Finanzplan und Budget
+1 Der Finanz- und Entwicklungsplan, der in der Zielvereinbarung definiert wird, stellt ein Globalbudget im
+
+Rahmen der Rechte der Partnerkantone dar.
+2 Die Beiträge der Kantone zum Budget der HES-SO müssen von den Partnerkantonen gemäss den in
+
+den einzelnen Kantonen geltenden Verfahren genehmigt werden.
+Art. 7
+Jahresbericht
+1 Der Regierungsausschuss erstellt jedes Jahr einen Jahres¬bericht, der von den Regierungen an die
+
+Parlamente der Partnerkantone übermittelt wird.
+2 Der Jahresbericht umfasst die strategischen Zielsetzungen der HES-SO sowie deren Umsetzung, die
+
+Beurteilung der Resultate der Zielvereinbarung, die mehrjährige Finanzplanung, das Jahresbudget und die
+Rechnung der HES-SO.
+Art. 8
+Delegation normativer Kompetenzen
+Die Partnerkantone übertragen der HES-SO die Befugnis, Regeln bezüglich der akademischen Aspekte
+zu erlassen, die für ihre Tätigkeit und ihren Betrieb notwendig sind.
+Art. 9
+Subsidiaritätsprinzip
+Die Zuständigkeiten, die nicht ausdrücklich der HES-SO übertragen werden, werden von den zuständigen
+Behörden gemäss dem kantonalen oder interkantonalen Recht ausgeübt.
+Art. 10
+Interparlamentarische Kontrolle (interparlamentarische Kommission)
+1 Für die koordinierte parlamentarische Kontrolle der HES-SO gelten die Regeln des interkantonalen
+
+Abkommens über die parlamentarische Kontrolle der Fachhochschule Westschweiz vom 13. September
+2002 sowie Kapitel 4 des Vertrags über die Mitwirkung der Kantonsparlamente bei der Ausarbeitung, der
+Ratifizierung, dem Vollzug und der Änderung von interkantonalen Verträgen und von Verträgen der
+Kantone mit dem Ausland vom 5. März 2010 (Vertrag über die Mitwirkung der Parlamente, ParlVer).
+2 Die interparlamentarische Kommission ist für die koordinierte parlamentarische Kontrolle der HES-SO
+
+verantwortlich und befasst sich mindestens mit
+a
+
+den strategischen Zielen der Institution und deren Umsetzung,
+
+b
+
+der mehrjährigen Finanzplanung,
+
+c
+
+dem Jahresbudget der Institution,
+
+d
+
+deren Jahresrechnung,
+
+e
+
+der Beurteilung der Resultate der Institution.
+
+3 Sie wird über die allfällige Einführung von Zulassungsbeschränkungen informiert.
+
+3. Funktionsprinzipien
+Art. 11
+Akademische Freiheit
+Die Unterrichts- und Forschungsfreiheit ist im Rahmen der funktionsspezifischen Pflichten gewährleistet.
+Art. 12
+Gerechtigkeitsprinzip
+Die HES-SO wendet das Gerechtigkeitsprinzip an.
+Art. 13
+
+Chancengleichheit
+Die HES-SO setzt sich für die Chancengleichheit ein.
+Art. 14
+Mitwirkung
+1 Die Mitwirkung der Studierenden und Mitarbeitenden der Hochschulen ist an der HES-SO und den
+
+Hochschulen sichergestellt.
+2 Ihre Vertreterinnen und Vertreter sind Mitglieder im Kooperationsrat.
+
+Art. 15
+Geistiges Eigentum
+1 Die Hochschulen besitzen die Rechte am geistigen Eigentum aller geistigen Schöpfungen und
+
+Forschungsergebnisse, die durch Personen, die mit der Schule in einem vertraglichen Arbeitsverhältnis
+stehen, im Rahmen ihrer Tätigkeit hervorgebracht werden. Urheberrechte sind von dieser Bestimmung
+nicht betroffen.
+2 Bei Software, die Personen, die mit den Hochschulen in einem Arbeitsverhältnis stehen, im Rahmen der
+
+Ausübung ihrer Tätigkeit entwickeln, liegen die ausschliesslichen Verwendungsbefugnisse bei den
+Hochschulen. Für die Übertragung von Rechten im Bereich der übrigen urheberrechtlichen
+Werkkategorien können die Hochschulen Regelungen mit den Rechtsinhabern treffen.
+3 Die Hochschulen gewährleisten den Schutz und die Valorisierung der Forschungsergebnisse,
+
+insbesondere durch Patentanmeldungen sowie durch ihre direkte wirtschaftliche Verwertung oder die
+Vergabe von Lizenzen. Anderenfalls gehen die Rechte, über die sie verfügen, nach zwölf Monaten an die
+Personen zurück, die diese Ergebnisse hervorgebracht haben.
+4 Wenn die Nutzung einer Erfindung gewinnbringend ist, erhält deren Urheber eine angemessene
+
+Entschädigung.
+5 Die besonderen Bestimmungen der Hochschulen sowie der Finanzierungsträger der Forschung bleiben
+
+vorbehalten.
+6 Die Rechte an Immaterialgütern, die im Rahmen einer Zusammenarbeit realisiert werden, werden in
+
+spezifischen Verträgen festgehalten.
+Art. 16
+Qualität
+1 Die HES-SO garantiert die Anwendung von Qualitätsstandards, die auf nationaler und internationaler
+
+Ebene von den zuständigen Akkreditierungsorganen definiert werden.
+2 Unter der Leitung des Rektorats stellt die HES-SO im Hinblick auf die von der Bundesgesetzgebung
+
+vorgesehenen Akkreditierungen einen QM-Plan auf.
+Art. 17
+Aufsicht und Verwaltung
+1 Die HES-SO wendet ein internes Kontrollsystem (IKS) an.
+2 Die HES-SO verfügt über ein transversales Controlling zur Konsolidierung und Aufstellung der
+
+Reporting-Tätigkeiten, zur Durchführung aller notwendigen Analysen und zur Ausarbeitung von
+Verbesserungsvorschlägen.
+4. Oberaufsicht durch die politischen Behörden
+Art. 18
+Regierungsausschuss
+1. Aufgabe und Zusammensetzung
+1 Der Regierungsausschuss ist das strategische Steuerungsorgan der HES-SO.
+2 Er setzt sich aus den für das FH-Dossier verantwortlichen Departementsvorsteherinnen und
+
+Departementsvorstehern der einzelnen Partnerkantone zusammen. Mehrere Partnerkantone können sich
+zusammenschliessen und einen einzigen Vertreter für den Regierungsausschuss bestimmen.
+3 Die Mitglieder werden gemäss den geltenden kantonalen oder interkantonalen Verfahren ernannt.
+
+Art. 19
+2. Zuständigkeit
+In die Zuständigkeit des Regierungsausschusses fallen:
+a
+
+Bestimmung der Zielvereinbarung der HES-SO anhand der Vorschläge der einzelnen Kantone
+und des Rektorats der HES-SO,
+
+b
+
+Genehmigung der Finanz- und Entwicklungspläne sowie des Budgets und der Rechnung der
+HES-SO,
+
+c
+
+Vorschlag zuhanden der Staatsräte der Partnerkantone der wichtigsten für die Tätigkeit und den
+Betrieb der HES-SO notwendigen Rechtsnormen, in erster Linie des Personalreglements und
+des Reglements bezüglich des Finanzwesens,
+
+d
+
+Schaffung und Aufhebung der Bereiche, Studiengänge und Ausbildungszyklen der HES-SO,
+
+e
+
+Ernennung des Rektors oder der Rektorin für vier Jahre (Mandat erneuerbar),
 
 f
 
-Er bestimmt die Höhe der Kursgebühr.
+Ernennung der Mitglieder des strategischen Ausschusses für vier Jahre (Mandat einmal
+erneuerbar),
 
 g
 
-Er setzt die Anstellungsbedingungen für das Personal im Sinn von Artikel 30 fest.
+Ernennung der Mitglieder der Rekurskommission für vier Jahre (Mandat erneuerbar),
 
 h
 
-Er wacht über die Erreichung der strategischen Ziele.
+Bestätigung der Ernennung des Rektoratsteams, das vom Rektor oder von der Rektorin
+vorgeschlagen wird,
 
 i
 
-Er schliesst Vereinbarungen mit anderen Institutionen oder Organismen ab, insbesondere mit
-den übrigen Fachhochschulen der Schweiz.
+Ernennung der Kontrollorgane für vier Jahre,
 
 j
 
-Er genehmigt die jährliche Betriebsrechnung.
+Vertretung der HES-SO in den politischen Instanzen der Schweizer Hochschulen,
 
 k
 
-Er ernennt den Rat der FH-GS.
+Regelung der Zulassungen,
 
 l
 
-Er ernennt den Führungsausschuss, seine Präsidentin oder seinen Präsidenten und seine
-Vizepräsidentin oder seinen Vizepräsidenten.
+Festlegung der Studiengebühren,
 
-m Er ernennt die Mitglieder der Aufnahmekommission nach Artikel 20.
+m Ausarbeitung und Abschluss der besonderen Vereinbarungen, durch die Schulen mit einem
+Sonderstatus aufgenommen oder angebunden werden.
+Art. 20
+3. Art der Beschlussfassung
+1 Die Beschlüsse werden einvernehmlich getroffen.
+2 In der Regel nimmt der Rektor oder die Rektorin an der Sitzung mit beratender Stimme teil.
+3 Die Mitglieder des Regierungsausschusses können sich nicht vertreten lassen.
+
+Art. 21
+4. Arbeitsweise
+1 Der Regierungsausschuss tritt so oft wie nötig, mindestens jedoch zweimal pro Jahr zusammen.
+2 Jedes Mitglied des Regierungsausschusses übernimmt der Reihe nach für zwei Jahre den Vorsitz und
+
+den stellvertretenden Vorsitz des Regierungsausschusses.
+3 Im Übrigen organisiert sich der Regierungsausschuss selbst und erlässt Vorschriften über seine
+
+Arbeitsweise.
+5. Zentrale Organe
+Art. 22
+Organe
+1 Die HES-SO verfügt über folgende zentrale Organe:
+
+a
+
+Rektorat,
+
+b
+
+Leitungsausschuss,
+
+c
+
+Bereichsräte,
+
+d
+
+Kooperationsrat.
+
+2 Die Organe der HES-SO werden von unabhängigen Instanzen der HES-SO unterstützt: dem
+
+strategischen Rat, der Rekurskommission und den Kontrollorganen.
+Art. 23
+1. Rektorat
+a) Aufgabe, Zusammensetzung und Mittel
+1 Das Rektorat stellt die Leitung der HES-SO und deren Vertretung sicher.
+2 Es setzt sich zusammen aus der Rektorin oder dem Rektor, die oder der die Leitung innehat, sowie zwei
+
+bis vier stellvertretenden Rektoren oder Rektorinnen.
+3 Die stellvertretenden Rektoren oder Rektorinnen werden vom Rektor oder von der Rektorin für vier
+
+Jahre ernannt; die Amtszeit kann verlängert werden.
+4 Für die Ausführung seiner Aufgaben stehen dem Rektorat die zentralen Dienste zur Seite.
+
+Art. 24
+b) Zuständigkeit
+In die Zuständigkeit des Rektorats fallen:
+a
+
+Definition der globalen Entwicklungsstrategie und Gewährleistung von deren Umsetzung,
+
+b
+
+Treffen aller Massnahmen im Hinblick auf die gemeinsame Weiterentwicklung der verschiedenen
+Hochschulen,
+
+c
+
+Organisation und Koordination der institutionellen Akkreditierungsprozedur der HES-SO,
+
+d
+
+Ausarbeitung des QM-Plans, Sicherstellung der Qualitätskontrollen sowie der internen
+Evaluationen,
+
+e
+
+Vorschlag der Finanz- und Entwicklungspläne sowie des Budgets,
+
+f
+
+Umsetzung der Zielvereinbarung,
+
+g
+
+Ausarbeitung der entsprechenden Leistungsaufträge in Zusammenarbeit mit den Bereichen, den
+Hochschulen sowie den Hochschulen, mit denen die HES-SO eine besondere Vereinbarung
+abgeschlossen hat,
+
+h
+
+Vorbescheid für die Ernennung der Direktoren oder Direktorinnen der Hochschulen der
+Kantone/Regionen,
+
+i
+
+Ernennung der Bereichsleiterinnen und Bereichsleiter,
+
+j
+
+Genehmigung der bereichsspezifischen transversalen Politiken,
+
+k
+
+Genehmigung der Reglemente und Studienpläne sowie der Zulassungsbedingungen für die
+Bachelor- und Masterstudiengänge,
+
+l
+
+Überwachung und Koordination der Tätigkeiten der Bereichsräte und Förderung von deren
+Interdisziplinarität und Zusammenarbeit,
+
+m Verwaltung der Masterstudiengänge der HES-SO,
 n
 
-Er ernennt die Mitglieder der Beschwerdekommission nach Artikel 42 Absatz 2.
+Bestimmung des Betrags des Forschungs- und Impulsfonds im Rahmen des Budgets,
 
 o
 
-Er stellt auf Vorschlag des Führungsausschusses die Kader des Generalsekretariats und die
-Leiterinnen und Leiter der Ausbildungssektoren ein.
+Unterzeichnung der institutionellen Abkommen zwischen der HES-SO und anderen Institutionen,
 
 p
 
-Er bezeichnet das Kontrollorgan.
+Organisation und Verwaltung des Controllings,
 
 q
 
-Er genehmigt die in dieser Vereinbarung vorgesehenen reglementarischen Bestimmungen.
+Schaffung und Umsetzung des IKS.
 
-2 Er nimmt ausserdem die übrigen strategischen und unter die Oberaufsicht fallenden Kompetenzen wahr,
-
-die ihm auf Grund dieser Vereinbarung zuteil werden.
-3 Er erstellt den Informationsbericht nach Artikel 56 Absatz 1 dieser Vereinbarung und verfasst die
-
-Informationen über die Massnahmen, die gegebenenfalls in Anwendung von Absatz 1 Buchstabe b dieses
-Artikels ergriffen werden.
-Art. 10
-Entscheide
-Die Entscheide werden gemeinsam getroffen.
-Art. 11
-Sitzungen
-1 Der Strategische Ausschuss tritt mindestens dreimal jährlich zusammen.
-2 Der Vorsitz und der Vizevorsitz werden reihum von jedem seiner Mitglieder geführt.
-
-1.2 Direktions- und Koordinationsorgane
-1.2.1 Führungsausschuss
-Art. 12
-Zusammensetzung
-1 Der Führungsausschuss besteht aus dreizehn Mitgliedern:
-
+Art. 25
+2. Leitungsausschuss
+a) Aufgabe und Zusammensetzung
+Der Leitungsausschuss setzt sich zusammen aus:
 a
 
-einer Vertreterin oder einem Vertreter je Vertragskanton;
+dem Rektorat,
 
 b
 
-sechs Mitgliedern, von denen je zwei einen Ausbildungssektor vertreten; eine von diesen beiden
-Personen muss die Leiterin oder der Leiter des Ausbildungssektors sein. Der Strategische
-Ausschuss setzt reglementarisch fest, wie diese Mitglieder bezeichnet werden. Er achtet auf eine
-ausgewogene Vertretung der Leitungs- und Lehrfunktionen sowie der Regionen.
-
-2 Die Generalsekretärin oder der Generalsekretär wohnt den Sitzungen mit beratender Stimme bei. Sie
-
-oder er hat das Recht, sich nach Bedarf von Mitarbeiterinnen oder Mitarbeitern begleiten zu lassen.
-3 Die Mitglieder können sich nicht vertreten lassen.
-
-Art. 13
-Kompetenzen
-1 Der Führungsausschuss hat die folgenden Kompetenzen:
-
-a
-
-Er bereitet alle Unterlagen vor, die der Strategische Ausschuss für seine Entscheide benötigt.
-
-b
-
-Er führt die Entscheide des Strategischen Ausschusses aus.
+den fünf Direktoren oder Direktorinnen der Hochschulen der Partnerkantone/Partnerregionen,
 
 c
 
-Er kontrolliert das Erreichen der strategischen Ziele und die Einhaltung des Budgets.
+den Bereichsleitern und -leiterinnen.
+
+Art. 26
+b) Arbeitsweise
+1 Der Leitungsausschuss organisiert sich selbstständig. Der Vorsitz obliegt dem Rektor oder der Rektorin.
+2 Der Leitungsausschuss kann Beschlüsse fassen, wenn die Mehrheit der Mitglieder anwesend ist.
+3 Das Rektorat hat eine Stimme, die vom Rektor oder von der Rektorin abgegeben wird.
+
+Art. 27
+c) Zuständigkeit
+1 Der Leitungsausschuss stellt die Beziehungen zwischen den Bereichen, den Hochschulen der
+
+Kantone/Regionen und dem Rektorat sicher.
+2 Das Rektorat wendet sich für alle Fragen in Zusammenhang mit dem Betrieb der Bereiche und der
+
+Hochschulen der Kantone/Regionen an den Leitungsausschuss. Dessen Vorbescheid wird vor allem
+benötigt für:
+a
+
+alle Beschlüsse des Regierungsausschusses,
+
+b
+
+die globale Entwicklungsstrategie, die Bildungspolitik sowie die Strategie der Bereiche,
+
+c
+
+den QM-Plan und das IKS,
 
 d
 
-Er genehmigt die Entwicklungspläne der Ausbildungssektoren und der Studiengänge.
+die transversalen Politiken für die Bereiche,
 
 e
 
-Er erstellt die Entwürfe für den Voranschlag und für die Finanzpläne sowie die jährliche
-Betriebsrechnung.
+die Studienreglemente und -pläne sowie alle anderen Rahmenreglemente,
 
 f
 
-Er organisiert die Evaluation der Studiengänge.
+den Betrag des Forschungs- und Impulsfonds,
 
 g
 
-Zuhanden des Strategischen Ausschusses nimmt er Stellung zur Ernennung der Leiterinnen und
-Leiter der Ausbildungssektoren, nachdem er die Konferenz der Verantwortlichen für die
-Studiengänge angehört hat.
+die Ausführungsvorschriften für die Tätigkeit und den Betrieb der HES-SO,
 
 h
 
-Er ernennt die Verantwortlichen für die Studiengänge.
+die Leistungsaufträge zwischen dem Rektorat und den Bereichen und Hochschulen der
+Kantone/Regionen.
 
-i
+3 Der Leitungsausschuss kann als Mediator auftreten, wenn es zwischen den Bereichen und den
 
-Er koordiniert die von den Schulen abgeschlossenen regionalen, lokalen oder bilateralen
-Abkommen.
-
-j
-
-Er vertritt die FH-GS, namentlich bei den kantonalen oder interkantonalen Instanzen.
-
-k
-
-Er genehmigt den Rahmenstudienplan jedes Studiengangs und erlässt Regeln für die
-Organisation der Studien.
-
-l
-
-Er setzt die Bedingungen für den Übertritt von einem Studiengang in einen anderen und von
-einer Ausbildungsstätte an eine andere fest.
-
-m Er erlässt Richtlinien für die Zulassung und überwacht die Tätigkeit der Aufnahmekommission.
-n
-
-Er erlässt Richtlinien auf dem Gebiet der Promotion, der Ausbildungsgutschriften und der
-Abschlusszertifizierung.
-
-o
-
-Er bildet die paritätische Kommission (Arbeitgeber-Arbeitnehmer) für Personalangelegenheiten
-nach Artikel 30.
-
-2 Er nimmt ausserdem alle weiteren Ausführungskompetenzen wahr, die ihm auf Grund dieser
-
-Vereinbarung zuteil werden.
-Art. 14
-Arbeitsweise
-Die Arbeitsweise des Führungsausschusses wird in einem Reglement, das vom Strategischen Ausschuss
-genehmigt wird, bestimmt.
-1.2.2 Generalsekretariat
-Art. 15
-Sekretariat
-Das Generalsekretariat unter der Leitung der Generalsekretärin oder des Generalsekretärs wacht über
-den guten Betrieb der FH-GS und führt die laufenden Geschäfte nach den Weisungen des
-Führungsausschusses.
-2 Es stellt die Koordination der transversalen Aufträge der FH-GS auf den folgenden Gebieten sicher:
-
-a
-
-angewandte Forschung und Entwicklung;
-
-b
-
-Fort- und Weiterbildung;
-
-c
-
-Qualitätsmanagement.
-
-3 Personen, die eine Kaderfunktion im Generalsekretariat ausüben, werden vom Strategischen Ausschuss
-
-auf Antrag des Führungsausschusses angestellt.
-4 Das Verwaltungspersonal wird von der Generalsekretärin oder vom Generalsekretär angestellt.
-
-1.2.3 Ausbildungssektoren
-Art. 16
-Organisation und Auftrag
-1 Die FH-GS umfasst drei Ausbildungssektoren:
-
-a
-
-den Sektor «Soziale Arbeit»;
-
-b
-
-den Sektor «Pflege und Gesundheitserziehung»;
-
-c
-
-den Sektor «Mobilität und Rehabilitation».
-
-2 Die Ausbildungssektoren haben den Auftrag, die Koordination und die Synergien aller Art unter den
-
-Studiengängen, aus denen sie bestehen, zu fördern.
-3 Sie haben keine hierarchische Kompetenz.
-
-Art. 17
-Studiengänge und Rahmenstudienplan
-
-1 Die Ausbildungssektoren bestehen aus Studiengängen, die eine oder mehrere Ausbildungsstätten
-
-umfassen können.
-2 Jede Ausbildungsstätte erteilt die Ausbildung nach einem Rahmenstudienplan, der auf Westschweizer
-
-Ebene für den gesamten Studiengang erstellt und vom Führungsausschuss auf Vorschlag der Konferenz
-der Verantwortlichen für die Studiengänge genehmigt wird.
-3 Die Ausbildungen können auf zwei Wegen erfolgen:
-
-a
-
-als Vollzeitausbildung;
-
-b
-
-als berufsbegleitende oder Teilzeitausbildung.
-
-Art. 18
-Leiterinnen und Leiter der Ausbildungssektoren
-1 Die Leiterinnen und Leiter der Ausbildungssektoren werden auf Vorschlag der Konferenz der
-
-Verantwortlichen für die Studiengänge und auf Stellungnahme des Führungsausschusses vom
-Strategischen Ausschuss bezeichnet.
-2 Sie haben im Führungsausschuss Einsitz.
-3 Sie werden mit Koordinations- und Entwicklungsaufgaben gemäss einem reglementarisch bestimmten
-
-Pflichtenheft betraut.
-Art. 19
-Verantwortliche für die Studiengänge
-1 Die Verantwortlichen für die Studiengänge werden auf Antrag der Verantwortlichen der
-
-Ausbildungsstätten, die den betroffenen Studiengang anbieten, vom Führungsausschuss bezeichnet.
-2 Sie sind Mitglied der Konferenz der Verantwortlichen für die Studiengänge.
-3 Ihre Aufgaben werden in einem Reglement festgelegt.
-
-1.2.4 Aufnahmekommission
-Art. 20
-Aufnahmekommission
-1 Es wird eine Sonderkommission für die Zulassung der Studierenden eingesetzt. Ihr Auftrag besteht
-
-darin, gemäss den Richtlinien des Führungsausschusses:
-a
-
-die Anwendung der ordentlichen Zulassungsbedingungen durch die Ausbildungsstätten zu
-überwachen;
-
-b
-
-die Regeln und die Praxis der Zulassung auf Grund eines Dossiers und in besonderen Fällen zu
-harmonisieren;
-
-c
-
-die Auswahlkriterien zu bestimmen und anzuwenden, wenn der Strategische Ausschuss die
-Regulierung der Anzahl Studierender in einem Studiengang beschlossen hat.
-
-2 Der Strategische Ausschuss beschliesst die Zusammensetzung der Aufnahmekommission und ernennt
-
-ihre Mitglieder.
-1.3 Beratende Organe
-1.3.1 Rat der FH-GS
-Art. 21
-Zusammensetzung und Arbeitsweise
-1 Der Rat der FH-GS ist ein beratendes Organ des Strategischen Ausschusses.
-2 Er besteht aus fünfzehn Mitgliedern, die aus den Tätigkeitsgebieten Gesundheit und Soziale Arbeit
-
-(Arbeitgeber und Arbeitnehmer), den Hochschulen und dem Lehrkörper der FH-GS stammen.
-3 Die Präsidentin oder der Präsident des Führungsausschusses und die Generalsekretärin oder der
-
-Generalsekretär wohnen den Sitzungen mit beratender Stimme bei.
-4 Die Arbeitsweise des Rates wird in einem Reglement festgelegt.
-
-Art. 22
-Kompetenzen
-1 Der Rat erlässt zuhanden des Strategischen Ausschusses Empfehlungen zur allgemeinen Politik der
-
-FH-GS, insbesondere zu den strategischen Zielen, den Studiengängen, den Kompetenzzentren, den
-Zulassungskriterien, den Aus- und Weiterbildungsprogrammen, den Forschungs- und
-Entwicklungsprogrammen und ihrer Finanzierung sowie zu den Dienstleistungen.
-2 Er handelt auf Anfrage des Strategischen Ausschusses oder aus eigener Initiative.
-3 Er kann Sonderkommissionen bilden.
-
-1.3.2 Konferenz der Verantwortlichen für die Studiengänge
-Art. 23
-Zusammensetzung und Kompetenzen
-1 Die Konferenz der Verantwortlichen für die Studiengänge (die Konferenz) besteht aus den
-
-Verantwortlichen sämtlicher Studiengänge der FH-GS.
-2 Die Konferenz schlägt dem Führungsausschuss die Bezeichnung der Leiterinnen und Leiter der
-
-Ausbildungssektoren und der Verantwortlichen für die Studiengänge vor.
-3 Zuhanden des Führungsausschusses äussert sie sich zu jedem allgemein wichtigen Gegenstand,
-
-namentlich zu den Studienplänen.
-4 Das Pflichtenheft und die Arbeitsweise der Konferenz werden durch ein Reglement bestimmt, das vom
-
-Strategischen Ausschuss genehmigt wird.
-5 Die Konferenz errichtet die Zusammenarbeit mit den Berufskreisen, insbesondere dort, wo es um die
-
-Verbindung zwischen theoretischer und praktischer Ausbildung und die Definition der angestrebten
-Berufskompetenzen geht.
-1.3.3 Weitere beratende Organe
-Art. 24
-Der Strategische Ausschuss kann weitere beratende Organe einsetzen.
-1.4 Kontrollorgan
-Art. 25
-1 Das Kontrollorgan hat die Aufgabe, die Betriebsrechnungen zu prüfen und die Geschäftsführung der FH-
-
-GS zu kontrollieren.
-2 Es unterbreitet seinen jährlichen Bericht dem Strategischen Ausschuss.
-
-2.0 Kantonale oder interkantonale Instanzen
-Art. 26
-Organisation
-1 Jeder Vertragskanton setzt eine kantonale Instanz ein, unter der die im Kanton befindlichen
-
-Ausbildungsstätten der FH-GS zusammengefasst werden. Die Struktur und Organisation dieser Instanz
-wird dem Ermessen des jeweiligen Kantons anheim gestellt.
-2 Die Vertragskantone können eine interkantonale Instanz einsetzen, ohne dass sich dies nachteilig auf
-
-ihre Vertretung im Führungsausschuss auswirkt.
-Art. 27
-Kompetenzen
-Die kantonalen Instanzen sind betraut mit:
-a
-
-der Verbindung zwischen den Ausbildungsstätten und den zentralen Organen der FH-GS;
-
-b
-
-der Koordination zwischen den Ausbildungsstätten der FH-GS innerhalb des Vertragskantons;
-
-c
-
-der Verständigung mit den kantonalen und regionalen Kreisen des Gesundheits- und
-Sozialwesens.
-
-3.0 Ausbildungsstätten
+Hochschulen der Kantone/Regionen und dem Rektorat zu Problemen kommt.
 Art. 28
-Definition
-1 Die Ausbildungsstätten führen auf lokaler Ebene einen oder mehrere Studiengänge der FH-GS.
-2 Innerhalb der Kompetenzen nach dieser Vereinbarung kann die FH-GS Ausführungsnormen in Bezug
-
-auf die Ausbildungsstätten erlassen.
-III. Verständigung
+3. Bereiche
+a) Begriff
+Ein Bereich fasst dieselben Studiengänge der verschiedenen Hochschulen zusammen.
 Art. 29
-Verständigung
-1 Die verschiedenen Instanzen der FH-GS sorgen für eine breit angelegte Verständigung mit den
+b) Bereichsräte
+1 Jedem Bereich steht ein Bereichsrat vor, der sich aus Mitgliedern der Direktion der betroffenen
 
-Studierenden, dem Personal und den Partnern aus den Kreisen der Berufspraxis.
-2 Die Ausbildungsstätten stellen den Einbezug der Studierenden sowie des Personals in die Entscheide
+Hochschulen zusammensetzt. Den Vorsitz führt die Bereichsleiterin oder der Bereichsleiter, die oder der
+von der HES-SO angestellt ist.
+2 Angesichts der Besonderheiten gewisser Bereiche kann die Leitung eines Bereichs und einer der
 
-sicher, die das Schulleben und die Evaluation der Ausbildung betreffen.
-3 Vereinigungen der Lehrpersonen der Studiengänge oder der Direktorinnen und Direktoren von
+Hochschulen von derselben Person übernommen werden.
+3 Jeder Bereichsrat arbeitet ein Organisationsreglement aus, das vom Rektorat genehmigt werden muss.
 
-Ausbildungsstätten können dem Strategischen Ausschuss oder dem Führungsausschuss als
-Vernehmlassungspartner dienen.
-IV. Personal der Ausbildungsstätten
 Art. 30
-Statut und Übergangsbestimmungen
-1 Innert einer Frist von 5 Jahren erstellt die FH-GS ein Referenzrahmenstatut für das gesamte Personal
-
-der Ausbildungsstätten. Die sich ergebenden Besoldungsbedingungen können insbesondere örtlichen
-Gegebenheiten Rechnung tragen.
-2 In der Zwischenzeit werden ein nach Personalkategorie einheitliches Pflichtenheft sowie allgemeine
-
-Bestimmungen für die berufliche Fortbildung verfasst.
-3 Personalfragen werden von einer paritätischen Kommission (Arbeitgeber- Arbeitnehmer) geprüft, die
-
-vom Führungsausschuss gebildet wird.
-Art. 31
-Personal
-Die Direktion, der Lehrkörper, der Mittelbau, das Verwaltungspersonal und das technische Personal jeder
-Ausbildungsstätte werden nach den in jedem Kanton üblichen Verfahren und zu den oben genannten
-Bedingungen angestellt.
-Art. 32
-Mobilität
-Das Lehrpersonal, das Forschungspersonal und das technische Personal können aufgefordert werden,
-ihre Tätigkeit an anderen Ausbildungsstätten der FH-GS auszuüben.
-Art. 33
-Anhörung und Beteiligung des Personals
-Das Personal wird über Entscheide, von denen es betroffen ist, befragt.
-Art. 34
-Streitigkeiten
-1 In der Übergangszeit nach Artikel 30 werden Streitigkeiten zwischen der Ausbildungsstätte und dem
-
-Personal nach den kantonalen Bestimmungen geregelt.
-2 Das Rahmenstatut bezeichnet die Instanz, die für die Beilegung der Streitigkeiten im Zusammenhang
-
-mit dem Personal zuständig ist.
-V. Studierende
-
-Art. 35
-Zulassungsbedingungen
-1 Innerhalb eines Studiengangs sind die Zulassungsbedingungen für alle Bewerberinnen und Bewerber
-
-gleich. Sie beziehen sich auf die verlangten Ausbildungsabschlüsse und allfälligen Praktika sowie auf die
-persönlichen Fähigkeiten der Bewerberinnen und Bewerber. Es werden Übergangsbestimmungen
-erlassen.
-2 Die Ausbildungsstätten sind für die ordentlichen Aufnahmen zuständig. Besondere Aufnahmefälle
-
-werden von der Sonderkommission nach Artikel 20 geregelt.
-3 Unter Vorbehalt von Absatz 4 steht der Zugang zu den Studien grundsätzlich allen Bewerberinnen und
-
-Bewerbern offen, die die Zulassungsbedingungen der FH-GS erfüllen.
-4 Der Strategische Ausschuss kann die Zulassungen je nach den verfügbaren Ausbildungsplätzen
-
-regulieren.
-Art. 36
-Immatrikulation
-Die Studierenden werden durch Zuständigkeitsübertragung der FH-GS an einer Ausbildungsstätte
-immatrikuliert.
-Art. 37
-Kusrgebühr
-1 Die Ausbildungsstätten erheben für jeden Studiengang eine einheitliche Kursgebühr, deren Höhe vom
-
-Strategischen Ausschuss festgesetzt wird.
-2 Die Höhe der Kursgebühren wird gemäss der Interkantonalen Fachhochschulvereinbarung auf die
-
-Gebühren der übrigen Schweizer Fachhochschulen abgestimmt.
-3 Jeder Kanton kann Studierenden, die auf seinem Hoheitsgebiet wohnhaft sind, die Kursgebühr ganz
-
-oder teilweise rückvergüten.
-Art. 38
-Studienkosten
-Im Einvernehmen mit der FH-GS können die Ausbildungsstätten für bestimmte besondere Leistungen
-Beiträge an die Studienkosten erheben.
-Art. 39
-Wechsel von einer Schule an eine andere
-Die Bedingungen für den Übertritt von einem Studiengang in einen anderen oder von einer
-Ausbildungsstätte in eine andere werden vom Führungsausschuss festgesetzt.
-Art. 40
-Diplome
-Die von der Präsidentin bzw. dem Präsidenten oder einem Mitglied des Strategischen Ausschusses und
-von der Direktorin bzw. dem Direktor der Ausbildungsstätte unterzeichneten Diplome werden von der FHGS verliehen.
-Art. 41
-Stellung der Studierenden
-Die Stellung der Studierenden sowie die übrigen spezifischen Bedingungen werden in einem Reglement
-des Führungsausschusses festgesetzt.
-Art. 42
-Beschwerden
-1 Die Beschwerden von Bewerberinnen oder Bewerbern und von Studierenden unterliegen in erster
-
-Instanz der kantonalen Instanz des Sitzkantons der betroffenen Ausbildungsstätte.
-2 Die Beschwerdeentscheide der kantonalen Instanz können bei einer Beschwerdekommission
-
-angefochten werden, die vom Strategischen Ausschuss eingesetzt wird.
-
-VI. Finanzierung
-Art. 43
-Finanzielle Mittel der FH-GS
-1 Die finanziellen Mittel der FH-GS stammen hauptsächlich aus den finanziellen Beiträgen der
-
-Vertragskantone, den finanziellen Beteiligungen der Nichtvertragskantone nach den Bestimmungen der
-Interkantonalen Fachhochschulvereinbarung sowie gegebenenfalls den Bundesbeiträgen.
-2 Die finanziellen Beiträge der Vertragskantone werden vom Strategischen Ausschuss im Rahmen des
-
-vierjährigen Finanzplans unter Vorbehalt der budgetären Kompetenzen der Kantonsparlamente
-festgesetzt und bestehen aus vier Teilen:
+c) Zuständigkeit des Bereichsrats
+In die Zuständigkeiten des Bereichsrats fallen:
 a
 
-einem von den Vertragskantonen eingezahlten Pauschalbeitrag;
+Vorschlag der Reglemente und Studienpläne der Studiengänge,
 
 b
 
-einem Beitrag, der von jedem Vertragskanton proportional zur Anzahl seiner Einwohnerinnen und
-Einwohner, die an der FH-GS studieren, eingezahlt wird;
+Vorschlag der Zulassungsreglemente für die Studiengänge,
 
 c
 
-einem Beitrag, der von den Vertragskantonen als Sitzkanton einer oder mehrerer
-Ausbildungsstätten proportional zur Anzahl Studierender, die sie an den im Kanton befindlichen
-Ausbildungsstätten aufnehmen, eingezahlt wird;
+Organisation der Masterstudiengänge unter der Leitung des Rektorats,
 
 d
 
-einem Beitrag an den praktischen Ausbildungsfonds nach Artikel 48.
-
-Art. 44
-Finanzielle Mittel der Ausbildungsstätten
-1 Die Ausbildungsstätten verfügen über die folgenden Mittel:
-
-Direkte Einnahmen der Ausbildungsstätten
-a
-
-von den Studierenden bezahlte Kursgebühren und Beiträge an die Studienkosten;
-
-b
-
-Einnahmen aus Forschungsarbeiten, Mandaten und weiteren Tätigkeiten für Dritte.
-
-Beiträge von Seiten der FH-GS
-a Pauschalbetrag pro studierende Person, unterschieden nach Studiengängen;
-b
-
-Impulsbetrag aus dem strategischen Entwicklungsfonds;
-
-c
-
-Betrag aus dem praktischen Ausbildungsfonds.
-
-Beiträge vom Sitzkanton jeder Ausbildungsstätte
-Rest der Ausgaben, der durch die direkten Einnahmen der Ausbildungsstätten und die Beiträge der FHGS nicht gedeckt wird.
-Art. 45
-Angemessenheit
-Zwischen den finanziellen Beiträgen der Kantone und der Umverteilung an die im Kanton befindlichen
-Ausbildungsstätten wird ein angemessenes Verhältnis sichergestellt.
-Art. 46
-Verrechnung
-Der Strategische Ausschuss kann Verrechnungen zwischen Ausbildungsstätten oder Kantonen
-genehmigen.
-Art. 47
-Strategischer Entwicklungsfonds
-Der strategische Entwicklungsfonds ist hauptsächlich für die Schaffung und Führung von
-Spezialisierungsgebieten und Kompetenzzentren sowie für die Fortbildung gemäss den vom Strategischen
-Ausschuss erlassenen Bestimmungen bestimmt. Er wird mit ungefähr zehn Prozent des Jahresbudgets
-dotiert.
-Art. 48
-Praktischer Ausbildungsfonds
-1 Der praktische Ausbildungsfonds ist für die angemessene Entschädigung der ein Praktikum
-
-absolvierenden Studierenden und der von den Praktikumsorten geleisteten Betreuungsarbeit bestimmt.
-
-2 Die Pauschalbeiträge, aus denen er gespeist wird, werden von den Vertragskantonen bei den auf ihrem
-
-Hoheitsgebiet befindlichen Institutionen und Organisationen des Gesundheits- und Sozialwesens erhoben.
-3 Die Höhe des Pauschalbeitrags wird vom Strategischen Ausschuss nach Anhören des Rates
-
-festgesetzt.
-4 Die Verwendung des praktischen Ausbildungsfonds wird in einem Reglement festgelegt.
-
-Art. 49
-Liegenschaften
-Die Eigentumsrechte an den Gebäuden werden durch diese Vereinbarung nicht berührt.
-Art. 50
-Finanzielle Verwaltung
-Die Führung der Finanzgeschäfte der FH-GS wird durch ein vereinheitlichtes Finanz- und
-Buchhaltungssystem und nach allgemeinen Verfahren sichergestellt.
-VII. Schiedsgerichtsbarkeit
-Art. 51
-Streitigkeiten
-1 Die Vertragskantone unterbreiten ihre Streitigkeiten, die sich in der Interpretation oder Anwendung
-
-dieser Vereinbarung ergeben, dem Urteil eines dreiköpfigen Schiedsgerichts, sofern die Parteien keine
-einvernehmliche Lösung finden können.
-2 Jede Partei bezeichnet eine Schiedsrichterin oder einen Schiedsrichter, und die so bezeichneten
-
-Personen wählen eine dritte Schiedsrichterin oder einen dritten Schiedsrichter als Vorsitzende bzw.
-Vorsitzenden; diese Person muss Juristin oder Jurist sein. Können sich die Parteien bei der Wahl dieser
-Person nicht einigen, so wird die oder der Vorsitzende des Schiedsgerichts von der Präsidentin oder dem
-Präsidenten des obersten für das Verwaltungsrecht zuständigen Gerichts des Sitzkantons der FH-GS
-bezeichnet.
-3 Das Schiedsgericht kann nach Billigkeit entscheiden; es wendet das Verwaltungsverfahren des
-
-Sitzkantons der FH-GS an.
-4 Die Vertragskantone vereinbaren, das begründete Urteil des Schiedsgerichts in einem Streitfall, in dem
-
-sie Partei waren, als endgültig anzuerkennen, sofern es nicht innert 30 Tagen seit Mitteilung an die
-Parteien mit staatsrechtlicher Klage an das Bundesgericht verwiesen wird.
-5 Klagen, die sich auf die Gültigkeit oder die Interpretation der Schiedsgerichtsklausel beziehen,
-
-unterliegen dieser Frist nicht.
-VIII. Beschwerde
-Art. 52
-Beschwerdekommission
-1 In Anwendung von Artikel 42 Absatz 2 setzt der Strategische Ausschuss eine Beschwerdekommission
-
-ein mit dem Auftrag, über Beschwerden zu entscheiden, die gegen die in erster Instanz von den
-kantonalen Instanzen der betroffenen Ausbildungsstätten gefällten Beschwerdeentscheide erhoben
-werden.
-2 Die Zusammensetzung und die Arbeitsweise der Beschwerdekommission werden in einem Reglement
-
-festgelegt.
-IX. Dauer, Evaluation, Kündigung
-Art. 53
-Dauer
-Die Vereinbarung gilt für eine unbestimmte Dauer.
-Art. 54
-Evaluation
-Der Strategische Ausschuss evaluiert die Anwendung der Vereinbarung innerhalb von vier Jahren ab
-
-ihrem Inkrafttreten ein erstes Mal und schlägt gegebenenfalls die nötigen Massnahmen vor.
-Art. 55
-Kündigung
-1 Die Vertragskantone können die Vereinbarung mit Ankündigung, die vier Jahre im Voraus zu erfolgen
-
-hat, auf den Beginn eines Schuljahrs künden. Während dieser Frist bleiben die finanziellen Verpflichtungen
-bestehen. Die Vereinbarung bleibt für die übrigen Vertragskantone in Kraft.
-2 Die Nichtzahlung der finanziellen Beiträge durch einen Kanton kommt einer Kündigung gleich.
-3 Die Studierenden, die ihr Studium vor der Kündigung begonnen haben, können es gemäss der
-
-Vereinbarung abschliessen.
-X. Parlamentarische Ausführungskontrolle
-Art. 56
-Berichte des Strategischen Ausschusses
-1 Den Parlamenten der Vertragskantone wird alljährlich von den Kantonsregierungen ein Bericht
-
-unterbreitet, der vom Strategischen Ausschuss der FH-GS erstellt wurde und die folgenden Themen
-behandelt:
-a
-
-die strategischen Ziele der FH-GS und ihre Verwirklichung, unabhängig davon, ob sie in einem
-Leistungsvertrag definiert wurden oder nicht;
-
-b
-
-die mehrjährige Finanzplanung;
-
-c
-
-das Jahresbudget der FH-GS;
-
-d
-
-die Jahresrechnung der FH-GS;
+Vorschlag zuhanden des Rektorats einer aF&E-Strategie unter Berücksichtigung der an den
+Hochschulen des betroffenen Bereichs vorhandenen Kompetenzen sowie Koordination der
+Umsetzung dieser Strategie,
 
 e
 
-die Evaluation der von der FH-GS erzielten Ergebnisse.
+Ausarbeitung gemeinsamer Programme für die internationale Zusammenarbeit,
 
-2 Ausserdem wird den Parlamenten eine Information über die allfälligen Massnahmen unterbreitet, die in
+f
 
-Anwendung von Artikel 9 Absatz 1 Buchstabe b dieser Vereinbarung ergriffen werden.
-3 Die Beiträge der Vertragskantone an das Budget der FH-GS werden den Parlamenten gemäss dem
+Vorschlag zuhanden des Rektorats von bereichsspezifischen Kommunikationsmassnahmen,
 
-Voranschlagsverfahren der einzelnen Kantone zur Genehmigung unterbreitet.
+g
+
+Entscheid im Fall von besonderen Zulassungsanfragen auf der Basis des Vorbescheids der
+Hochschule,
+
+h
+
+Vorbescheid zu geplanten neuen Bachelorstudiengängen, die den Bereich betreffen,
+
+i
+
+Erfüllung des Leistungsauftrags, welcher ihn ans Rektorat bindet.
+
+Art. 31
+d) Mitwirkungsrat der Bereiche
+1 Jeder Bereich verfügt über einen Mitwirkungsrat, der sich aus Vertretern und Vertreterinnen des Lehr-
+
+und Forschungspersonals, des administrativen und technischen Personals und der Studierenden
+zusammensetzt und von diesen gewählt wird.
+2 Den Vorsitz führt der Bereichsleiter oder die Bereichsleiterin. Dieser Rat hat eine beratende Funktion
+
+und äussert sich zu Themen, die ihm unterbreitet werden.
+3 Unterbreitet werden dem Mitwirkungsrat insbesondere: Entwürfe von Reglementen und Studienplänen
+
+sowie Entwicklungsprojekte bezüglich des Unterrichts und der Forschung des Bereichs.
+Art. 32
+e) Vertretung
+Der/die Bereichsleiter/in vertritt den Bereich in den entsprechenden nationalen und internationalen
+Instanzen.
+Art. 33
+4. Kooperationsrat
+a) Definition und Funktionsweise
+1 Der Kooperationsrat setzt sich aus 15 bis 21 Mitgliedern zusammen, welche die Studierenden der HES-
+
+SO und die Mitarbeitenden der Hochschulen vertreten und von diesen gewählt werden.
+2 Er arbeitet sein eigenes Reglement aus und unterbreitet dieses dem Regierungsausschuss zur
+
+Genehmigung.
+3 Er kann Kommissionen bilden.
+
+Art. 34
+b) Aufgaben und Zuständigkeit
+Der Kooperationsrat hat folgende Aufgaben:
+a
+
+Vorbescheid zur Zielvereinbarung,
+
+b
+
+Vorbescheid zur Entwicklungsstrategie,
+
+c
+
+Vorbescheid zum Budgetentwurf der HES-SO,
+
+d
+
+Vorbescheid zu den Vorschlägen betreffend die Stellung des Personals sowie jener der
+Studierenden,
+
+e
+
+Treffen von Beschlüssen, die Fragen in Zusammenhang mit der HES-SO betreffen,
+
+f
+
+Stellungnahme zu Fragen, welche die HES-SO und die Hochschulen im Allgemeinen betreffen,
+
+g
+
+Unterbreitung von allgemeinen Vorschlägen zuhanden des Rektorats, das ihm einen Bericht
+unterbreitet,
+
+h
+
+Vorbescheid zu den Vorschlägen, die ihm von den anderen Organen der HES-SO unterbreitet
+werden.
+
+Art. 35
+Rekurskommission
+1 Eine Rekurskommission, die sich aus drei Mitgliedern zusammensetzt, die vom Regierungsausschuss
+
+ernannt werden, behandelt in zweiter Instanz die Rekurse der Kandidaten und Kandidatinnen sowie der
+Studierenden.
+
+2 Es gilt das Bundesgesetz vom 20. Dezember 1968 über das Verwaltungsverfahren
+
+(Verwaltungsverfahrensgesetz, VwVG [SR 172.021]).
+Art. 36
+Aufsichtsorgane
+1 Das oder die vom Regierungsausschuss ernannten Aufsichtsorgane sind verantwortlich für:
+
+a
+
+die Rechnungsprüfung des Rektorats und der Hochschulen,
+
+b
+
+die Buchprüfung des Rektorats und der Hochschulen.
+
+2 Das oder die Aufsichtsorgane verfassen einen Jahresbericht zuhanden des Regierungsausschusses.
+
+Die interparlamentarische Kommission wird informiert.
+Art. 37
+Strategischer Rat
+1. Aufgabe und Zusammensetzung
+1 Über den strategischen Rat kann die HES-SO auf externe Erfahrung und Expertise zurückgreifen.
+2 Der strategische Rat setzt sich aus neun bis dreizehn Mitgliedern zusammen, die vom
+
+Regierungsausschuss ernannt werden. Die HES-SO-externen Mitglieder sind Persönlichkeiten aus den
+akademischen, kulturellen, wirtschaftlichen, wissenschaftlichen und soziosanitären Kreisen. Die
+verschiedenen Partnerkantone/Partnerregionen der HES-SO sind darin gleichmässig vertreten.
+3 Er organisiert sich selbst und kann Fachkommissionen bilden.
+4 Der Rektor oder die Rektorin nimmt an den Sitzungen mit beraten- der Stimme teil.
+
+Art. 38
+2. Zuständigkeit
+1 Der strategische Rat erlässt Empfehlungen in Zusammenhang mit der allgemeinen Politik der HES-SO,
+
+in erster Linie zu den strategischen Zielsetzungen, den Kompetenznetzen, den Aus- und
+Weiterbildungsprogrammen, den Forschungs- und Entwicklungsprogrammen und deren Finanzierung
+sowie den Dienstleistungen.
+2 Er wird auf Ersuchen des Rektorats oder auf eigene Initiative tätig.
+
+6. Hochschulen
+Art. 39
+Aufgaben und Selbstständigkeit
+1 Die Hochschulen befinden sich in den Partnerkantonen/Partnerregionen.
+2 Sie müssen die unter Artikel 4 der vorliegenden Vereinbarung genannten Aufgaben erfüllen.
+3 Die Organisation der Hochschulen obliegt den Kantonen/Regionen, wobei folgende Auflagen erfüllt
+
+werden müssen:
+a
+
+sie stellen sicher, dass die Hochschulen über die für ihren Betrieb notwendige Selbstständigkeit
+verfügen und gegenüber der Kantonsverwaltung unabhängig sind,
+
+b
+
+die von den kantonalen Behörden auf Vorbescheid des Rektorats ernannten Direktionen der
+Hochschulen verpflichten sich gegenüber dem Rektorat zur Erfüllung des Leistungsauftrags der
+HES-SO, welcher sie an das Rektorat bindet.
+
+Art. 40
+Pflichten und Zuständigkeit
+Die Hochschulen haben folgende Pflichten und Zuständigkeiten:
+a
+
+Festlegung der örtlichen Zielsetzungen auf dem Gebiet der Forschung und Entwicklung gemäss
+dem Leistungsauftrag der HES-SO,
+
+b
+
+Organisation und Ausführung der Aufträge (Ausbildung, Forschung, Dienstleistungen) im
+Rahmen des Leistungsauftrags sowie Sicherstellung der Qualität,
+
+c
+
+Sicherstellung der Sichtbarkeit der Aufgaben und deren Kommunikation unter Berücksichtigung
+ihrer Zugehörigkeit zur HES-SO und ihrer regionalen Identität,
+
+d
+
+Gewährleistung der Erreichung der Zielsetzungen und der Erfüllung der Leistungsaufträge, die
+sie an die HES-SO binden, sowie Realisierung der von den Kantonen/Regionen übertragenen
+Aufgaben,
+
+e
+
+Ernennung und Verwaltung des Personals unter Berücksichtigung der von der HES-SO
+erlassenen Verfügungen und, im Rahmen des Möglichen, Einbezug des Bereichsrats in die
+Auswahlverfahren für den Lehrkörper (Ad-hoc-Jury),
+
+f
+
+Leitung der aF&E-Tätigkeiten,
+
+g
+
+Beschluss über die Eröffnung oder Schliessung von Weiterbildungsstudiengängen, die nicht von
+der HES-SO finanziert werden, sowie Sicherstellung von deren Qualität,
+
+h
+
+Aufbau und Verwaltung der Dienstleistungen in erster Linie zugunsten der Regionen,
+
+i
+
+Auf- und Ausbau der Zusammenarbeit mit anderen kantonalen/regionalen, nationalen und
+internationalen Institutionen,
+
+j
+
+Planung, Vorschlag und Verwaltung auf finanzieller und administrativer Ebene der Budgets sowie
+der personellen Ressourcen, der Ausrüstungen und der Infrastruktur, für die sie verantwortlich
+sind,
+
+k
+
+Umsetzung der Beschlüsse der Organe der HES-SO, insbesondere in Zusammenhang mit der
+Anwendung des internen Kontrollsystems (IKS) und des Qualitätsmanagements,
+
+l
+
+Bildung von Organen, die die Mitwirkung der Studierenden und des Personals sicherstellen,
+
+m Erfüllung des Leistungsauftrags, der sie an das Rektorat bindet.
+7. Studierende
+Art. 41
+Definition
+1 Als Studierende gelten alle Personen, die an der HES-SO immatrikuliert sind.
+2 Sofern Platz vorhanden ist, können Hörerinnen und Hörer gewisse Vorlesungen an den Hochschulen
+
+besuchen, ohne immatrikuliert zu sein.
+Art. 42
+Zulassung
+1 Die Zulassungsbedingungen für einen Studiengang sind identisch.
+2 Die Hochschulen gewährleisten die Einhaltung der Zulassungsbedingungen. Spezialfälle werden dem
+
+zuständigen Bereichsrat zur Entscheidung unterbreitet.
+3 Je nach verfügbarer Anzahl der Ausbildungsplätze können Zulassungsbeschränkungen eingeführt
+
+werden.
+Art. 43
+Studiengebühren und Kostenbeteiligung
+1 Die Studiengebühren sind sozial tragbar und für jeden Studiengang und jeden Ausbildungszyklus
+
+(Bachelor, Master) gleich.
+2 Die Studiengebühren werden an diejenigen der anderen Fachhochschulen der Schweiz angeglichen.
+3 Höhere Studiengebühren können von Studierenden verlangt werden, die nicht in einem Partnerkanton
+
+wohnhaft sind und für die sich kein Kanton oder Staat an den Ausbildungskosten beteiligt.
+4 Für gewisse besondere Dienstleistungen kann eine Beteiligung an den Ausbildungskosten in Rechnung
+
+gestellt werden.
+Art. 44
+Ausbildung und Bestehen der Ausbildung
+1 Die Rechte und Pflichten der Studierenden werden von der HES-SO festgelegt.
+
+2 Die Bedingungen für die Ausbildung und den Studienabschluss werden von den jeweiligen
+
+Studiengängen bestimmt.
+Art. 45
+Mobilität
+Die Mobilität der Studierenden innerhalb der HES-SO sowie auf nationaler und internationaler Ebene wird
+gefördert.
+Art. 46
+Titel
+Die verliehenen Diplome werden vom Rektor oder von der Rektorin sowie von einem Mitglied der
+Direktion der zuständigen Hochschule unterzeichnet.
+Art. 47
+Beschwerde/Rekurs
+1 Die Hochschulen verfügen über ein Beschwerdeverfahren.
+2 Die Rekurse der Kandidaten und Kandidatinnen sowie der Studierenden werden in erster Instanz
+
+gemäss den für die Schule geltenden Rechtsvorschriften der zuständigen Behörde unterbreitet.
+8. Personal
+Art. 48
+1. Öffentliche Hochschulen
+a) Anwendbares Recht
+1 Zur Stärkung des Zusammenhalts, zur Sicherstellung der Chancengleichheit und zur Förderung der
+
+Kompetenzen sowie der beruflichen Mobilität der Mitarbeitenden der Hochschulen erlässt die HES-SO
+bezüglich des Anstellungsprofils, der Funktionen und der Aufgaben des Unterrichts- und
+Forschungspersonals allgemeingültige Regeln.
+2 Für alle weiteren Aspekte unterstehen die Mitarbeitenden ihren Arbeitgebern gemäss dem öffentlichen
+
+Recht der Kantone/Regionen, die diese Vereinbarung anerkennen.
+Art. 49
+b) Mitwirkung der Mitarbeitenden
+1 Das Unterrichts- und Forschungspersonal beteiligt sich an der Ausarbeitung der gemeinsamen
+
+Verfügungen. Die hierfür eingesetzte statutarische Kommission setzt sich gleichermassen aus allen
+beteiligten Partnern zusammen.
+2 Die Gewerkschaften beteiligen sich gegebenenfalls an den vorbereitenden Arbeiten.
+
+Art. 50
+2. Hochschulen mit einer besonderen Vereinbarung
+Hochschulen mit einer besonderen Vereinbarung verpflichten sich im Rahmen einer Vereinbarung, die sie
+mit der HES-SO unterzeichnen, sich an die für das Personal geltenden Regeln der öffentlichen Schulen zu
+halten.
+9. Finanzfragen
+Art. 51
+Rechnungsführung und rechnungs- mässige Verselbstständigung
+1 Die HES-SO verfügt für die Rechnungsführung über ein einheitliches Finanz- und Buchhaltungssystem,
+
+das auf gemeinsamen, transparenten, wirksamen und effizienten Verfahren beruht.
+2 Die HES-SO benutzt einen einheitlichen Rechnungslegungsstandard, der von den Kantonen anerkannt
+
+ist und eventuell an ihre spezifischen Bedürfnisse angepasst werden kann.
+3 Das Buchhaltungssystem der Hochschulen ist unabhängig von der kantonalen Buchhaltung.
+4 Die Hochschulen verbuchen alle Aufwendungen und Erträge sowie alle Ausgaben und Einnahmen in
+
+Zusammenhang mit ihrem Betrieb, einschliesslich jener bezüglich der Investitionen.
+
+5 Die Hochschulen führen eine einheitliche analytische Buchhaltung, deren Modalitäten in einem
+
+Kostenrechnungshandbuch festgehalten sind.
+Art. 52
+Mittel der HES-SO
+1 Die finanziellen Mittel der HES-SO stammen hauptsächlich aus den finanziellen Beiträgen der
+
+Vertragskantone/Vertragsregionen, den Bundesbeiträgen und den finanziellen Beteiligungen der
+Nichtmitgliedskantone der HES-SO gemäss den Bestimmungen der Interkantonalen
+Fachhochschulvereinbarung vom 12. Juni 2003 (FHV) [BSG 439.21] sowie von Dritten.
+2 Die finanziellen Beiträge der Kantone werden vom Regierungsausschuss im Rahmen des vierjährigen
+
+Finanzplans unter Vorbehalt der Budgetkompetenzen der Kantonsparlamente festgesetzt und bestehen
+aus drei Teilen:
+a
+
+einem von den Vertragskantonen/Vertragsregionen bezahlten Pauschalbeitrag (Mitspracherecht),
+der 5% des Gesamtbetrags ausmacht,
+
+b
+
+einem Beitrag, der von allen Vertragskantonen/Vertragsregionen proportional zur Anzahl ihrer
+Studierenden an der HES-SO bezahlt wird (Gemeinwohl) und der 50% des Gesamtbetrags
+ausmacht,
+
+c
+
+einem Beitrag, der von den Vertragskantonen/Vertragsregionen als Sitzkantonen einer oder
+mehrerer Ausbildungsstätten proportional zur Anzahl Studierender, die sie an den im Kanton
+befindlichen Ausbildungsstätten aufnehmen, bezahlt wird (Standortvorteil) und der 45% des
+Gesamtbetrags ausmacht.
+
+3 Die Regeln für die Verteilung der kantonalen Beiträge sind in einem detaillierten Reglement
+
+festgehalten, das Bestandteil der vierjährigen Zielvereinbarung ist. Der Regierungsausschuss wendet eine
+Obergrenze für das Gemeinwohl der ausländischen, nicht in der Schweiz wohnhaften Studierenden an.
+Diese Obergrenze beläuft sich auf 50% pro anerkannten Studiengang/Standort. Wird diese Obergrenze
+überschritten, wird das Gemeinwohl durch den betroffenen Kanton oder die betroffene Region finanziert.
+Art. 53
+Mittel der Hochschulen, allgemeine Prinzipien
+Die Hochschulen verfügen über folgende Mittel:
+1 Direkt erhobene Beiträge:
+
+a
+
+Studiengebühren und Beiträge zu Ausbildungskosten, die von den Studierenden bezahlt werden,
+
+b
+
+Einnahmen aus Forschungsarbeiten oder anderen Dienstleistun- gen zuhanden privater oder
+öffentlicher Drittpersonen,
+
+c
+
+Schenkungen und Vermächtnisse,
+
+d
+
+andere Beiträge von Mäzenen und Sponsoren, die durch ein von der HES-SO erlassenes
+Reglement geregelt werden;
+
+2 Beiträge der HES-SO:
+
+a
+
+Beiträge in Abhängigkeit der Anzahl Studierenden sowie des Studiengangs und des
+Ausbildungszyklus,
+
+b
+
+andere Beiträge in Zusammenhang mit den FH-Aufträgen;
+
+3 Beiträge des Standortkantons/der Standortregion jeder Hochschule:
+
+a
+
+Die Kantone/Regionen finanzieren direkt jene Hochschulen, die ihren Aufwand aufgrund der
+örtlichen Besonderheiten nicht mit den in den Absätzen 1 und 2 genannten Beiträgen decken
+können.
+
+b
+
+Die Kantone/Regionen können die Forschungstätigkeiten und anderen Aufgaben der
+Hochschulen in Zusammenhang mit der kantonalen Strategie direkt finanzieren.
+
+c
+
+Die in Absatz 3 Buchstaben a und b vorgesehenen Finanzierungen werden ins Budget
+aufgenommen. Für die von den Kantonen/Regionen in diesem Zusammenhang gemachten
+Überweisungen wird ein Bericht zuhanden des Rektorats der HES-SO verfasst, und diese
+Überweisungen werden auch in den Prüfungsberichten erwähnt.
+
+4 Die Regeln zur Bestimmung der Beiträge, die gemäss Absatz 2 Buchstabe a an die Hochschulen
+
+überwiesen werden, sind in einem Reglement festgehalten, das Bestandteil der vierjährigen
+Zielvereinbarung ist.
+5 Die vollständige Liste der örtlichen Besonderheiten und deren zahlenmässige Bestimmung werden
+
+aufgestellt und der vierjährigen Zielvereinbarung beigelegt.
+6 Die Kantone/Regionen können den Hochschulen die Schaffung von Reserven erlauben.
+
+Art. 54
+Mittel der Hochschulen, besondere Modalitäten
+Ein allfälliger Überschuss, der aus Einnahmen gemäss Artikel 43 Absatz 3 resultiert, wird der HES-SO
+erstattet und den Beiträgen der Partnerkantone/Partnerregionen angerechnet.
+Art. 55
+Finanzierung des Forschungs- und Impulsfonds
+1 Der Forschungs- und Impulsfonds wird gemäss den vom Regierungsausschuss erlassenen
+
+Verfügungen über das Budget finanziert. Dieser Fonds darf jährlich höchstens 10% des Gesamtaufwands
+der HES-SO ausmachen. Nicht verbrauchte Beträge können auf die nächsten Jahre übertragen werden.
+2 Das Rektorat stellt sicher, dass die Errichtung des Forschungs- und Impulsfonds sowie die daraus
+
+stammenden Zuwendungen zwischen den Bereichen und den Hochschulen nicht durch die in Artikel 53
+Absatz 3 vorgesehenen kantonalen Finanzierungen beeinflusst werden.
+3 Externe Finanzierungen zugunsten dieses Fonds bleiben Eigentum der HES-SO und ihrer Hochschulen.
+
+Art. 56
+Praxisausbildung
+1 Die Finanzierung der Praxisausbildung dient der Deckung der Kosten für die Organisation der Praktika
+
+und zur Sicherstellung der Qualität der Betreuung am Praktikumsort.
+2 Die Praxisausbildung wird über das Budget finanziert. Nicht verbrauchte Beträge können auf die
+
+nächsten Jahre übertragen werden.
+3 Die Benutzung des Praxisausbildungsfonds wird auf dem Reglementsweg festgelegt.
+
 Art. 57
-Interparlamentarische Kommission
-1 Die Vertragskantone vereinbaren die Einsetzung einer interparlamentarischen Kommission aus sieben
+Immobilien und Investitionen
+1 Die Eigentumsrechte an den Gebäuden werden durch die vorliegende Vereinbarung nicht verändert.
+2 Die Investitionen, einschliesslich der Ausrüstungen, gehen zulasten der Hochschulen, der Kantone oder
 
-Grossrätinnen und Grossräten je Kanton, die von jedem Grossen Rat nach dem Verfahren bezeichnet
-werden, das er für die Bezeichnung seiner Kommissionen anwendet.
-2 Die interparlamentarische Kommission wird damit betraut, den Jahresbericht des Strategischen
-
-Ausschusses, den mehrjährigen Finanzplan und die erste, durch den Strategischen Ausschuss
-vorgenommene Evaluation der Anwendung der Vereinbarung zu prüfen, bevor diese Gegenstände auf die
-Traktandenliste der Parlamente gesetzt werden. Sie nimmt von den Informationen über die allfälligen
-Massnahmen, die in Anwendung von Artikel 9 Absatz 1 Buchstabe b dieser Vereinbarung ergriffen
-werden, Kenntnis.
+gegebenenfalls Dritter gemäss den geltenden Finanzierungsmodalitäten.
+10. Streitigkeiten
 Art. 58
-Vorsitz
-1 Bei ihrer ersten Jahressitzung wählt die interparlamentarische Kommission ihre Präsidentin oder ihren
+Streitigkeiten
+1 Die Partnerkantone unterbreiten ihre aus der Auslegung der Anwendung der vorliegenden Vereinbarung
 
-Präsidenten und ihre Vizepräsidentin oder ihren Vizepräsidenten. Diese Personen werden für ein Jahr und
-reihum aus den Abgeordneten jedes Vertragskantons gewählt. In Abwesenheit der Präsidentin oder des
-Präsidenten und der Vizepräsidentin oder des Vizepräsidenten bezeichnet die Kommission eine Person,
-die die Sitzung präsidiert.
-2 Die Einberufung der Eröffnungssitzung der interparlamentarischen Kommission erfolgt durch das
+hervorgehenden Streitigkeiten einem aus drei Schiedsrichtern bestehenden Schiedsgericht, falls es den
+Parteien nicht gelungen ist, ihren Streit aussergerichtlich zu schlichten.
+2 Jede Partei bestimmt einen Schiedsrichter, die beide gemeinsam den dritten Schiedsrichter wählen, der
 
-Parlamentsbüro desjenigen Vertragskantons, der den Vorsitz im Strategischen Ausschuss führt; das Büro
-setzt Ort und Datum der Sitzung fest, nachdem es die Büros der übrigen Kantonsparlamente befragt hat.
-3 Jede Kantonsabordnung in der interparlamentarischen Kommission bezeichnet eine Berichterstatterin
+den Vorsitz innehat. Bei Unstimmigkeiten zwischen den Parteien wird der Präsident des Schiedsgerichts
+vom Präsidenten des für das Verwaltungsrecht zuständigen Obergerichts des Standortkantons der HESSO bestimmt.
+3 Das Schiedsgericht kann nach Billigkeit entscheiden, wenn eine rechtliche Grundlage oder eine
 
-oder einen Berichterstatter.
-
+anwendbare Regel fehlt. Es wendet das Verwaltungsverfahren des Standortkantons der HES-SO an, unter
+Vorbehalt der zwingenden Bestimmungen des Konkordats vom 27. März 1969 über die
+Schiedsgerichtsbarkeit.
+11. Dauer und Kündigung
 Art. 59
-Abstimmungen
-1 Die interparlamentarische Kommission fällt ihre Entscheide nach der Mehrheit der anwesenden
+Dauer
 
-Grossrätinnen und Grossräte.
-2 Gibt sie eine Empfehlung zuhanden der Kantonsparlamente ab, so führt das Protokoll die Ergebnisse
-
-der Abstimmung in jeder Kantonsabordnung auf.
-3 Das Ergebnis der Arbeiten der interparlamentarischen Kommission wird in einem Bericht an die
-
-Kantonsparlamente festgehalten.
+Die vorliegende Vereinbarung gilt für eine unbestimmte Dauer.
 Art. 60
-Vertretung des Strategischen Ausschusses
-1 Der Strategische Ausschuss der FH-GS ist in den Sitzungen der interparlamentarischen Kommission
+Evaluation
+1 Der Regierungsausschuss wird das Rektorat vier Jahre nach dem Inkrafttreten der Vereinbarung um
 
-vertreten. Er beteiligt sich jedoch nicht an den Abstimmungen.
-2 Die Kommission kann vom Strategischen Ausschuss alle Informationen verlangen und mit seiner
+eine erste Evaluation deren Anwendung bitten.
+2 Nach Erhalt der Evaluation wird der Regierungsausschuss das Rektorat gegebenenfalls bitten, innerhalb
 
-Zustimmung zweckdienliche Anhörungen von Amtsträgerinnen und Amtsträgern vornehmen.
+von zwölf Monaten die für die korrekte Anwendung der Vereinbarung notwendigen Massnahmen zu
+treffen.
 Art. 61
-Prüfung des Berichts des Strategischen Ausschusses durch die Kantonsparlamente
-1 Das Parlamentsbüro jedes Vertragskantons setzt den Bericht des Strategischen Ausschusses
+Kündigung
+1 Jeder Partnerkanton kann die Vereinbarung unter Einhaltung einer Frist von vier Jahren auf Beginn
 
-zusammen mit dem Bericht der interparlamentarischen Kommission auf die Traktandenliste der nächsten
-hierfür geeigneten Versammlung.
-2 Die Berichte werden den Grossrätinnen und Grossräten vor der Session gemäss dem eigenen
+eines Studienjahres kündigen. Während dieser Frist werden die finanziellen Verpflichtungen
+aufrechterhalten. Die Vereinbarung bleibt für die anderen Unterzeichnerkantone gültig.
+2 Ein Kanton oder eine Gruppe von Kantonen kann ohne vorherige Kündigung der vorliegenden
 
-Verfahren jeder Versammlung zugestellt.
-3 Jede Versammlung wird eingeladen, gemäss ihrem eigenen Verfahren vom Bericht des Strategischen
+Vereinbarung nicht von seinen bzw. ihren finanziellen Verpflichtungen befreit werden.
+3 Die Studierenden, die ihr Studium vor der formellen Kündigung der vorliegenden Vereinbarung
 
-Ausschusses Kenntnis zu nehmen.
-XI. Übergangs- und Schlussbestimmungen
+begonnen haben, können dieses gemäss der Vereinbarung und ihren Anwendungsbestimmungen
+beenden.
+12. Übergangs- und Schlussbestimmungen
 Art. 62
-Anpassung der kantonalen Gesetzgebungen
-Die Vertragskantone haben ab dem Inkrafttreten der Vereinbarung eine Frist von drei Jahren, um ihre
-kantonale Gesetzgebung und die interkantonalen Abkommen, die sie untereinander getroffen haben, den
-Bestimmungen dieser Vereinbarung anzupassen.
-Art. 63
-Inkrafttreten
-1 Diese Vereinbarung wird dem Bundesrat zur Kenntnis gebracht.
-2 Sie tritt an dem Datum, das durch gemeinsamen Beschluss der Regierungen der Vertragskantone
+Übernahme der Ausführungsgesetzgebung
+1 Die Ausführungsgesetzgebung des interkantonalen Konkordats zur Schaffung einer Fachhochschule
 
-festgesetzt wird, in Kraft, nachdem sie von sämtlichen Vertragskantonen genehmigt und in der Amtlichen
-Sammlung des Bundesrechts veröffentlicht wurde.
-Diese Vereinbarung wurde vom Strategischen Ausschuss der Fachhochschule Westschweiz für
-Gesundheit und Soziale Arbeit (FH-GS) an der Sitzung vom 6. Juli 2001 in Lausanne genehmigt.
+Westschweiz (HES-SO) vom 9. Januar 1997 und der interkantonalen Vereinbarung zur Schaffung der
+Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit (HES-S2) vom 6. Juli 2001 wird
+vollständig übernommen.
+2 Dasselbe gilt für die unter dem Konkordat HES-SO und der Vereinbarung HES-S2 eingegangenen
+
+Rechte und Pflichten.
+3 Gegebenenfalls werden die notwendigen Änderungen der Ausführungsgesetzgebung spätestens zwei
+
+Jahre nach Inkrafttreten der Vereinbarung durch die zuständigen Stellen, gemäss der vorliegenden
+Vereinbarung, erlassen.
+Art. 63
+Anpassung der kantonalen Gesetzgebungen
+Die Partnerkantone verfügen ab dem Inkrafttreten der vorliegenden Vereinbarung über eine Frist von zwei
+Jahren, um ihre Gesetzgebung und, gegebenenfalls, die zwischen ihnen abgeschlossenen interkantonalen
+Vereinbarungen an das neue Recht anzupassen.
+Art. 64
+Spezifische Vereinbarungen und Aufhebung früherer interkantonaler Vereinbarungen
+1 Ab dem Inkrafttreten der vorliegenden Vereinbarung werden aufgehoben:
+
+a
+
+das interkantonale Konkordat zur Schaffung einer Fachhochschule Westschweiz (HES-SO) vom
+9. Januar 1997,
+
+b
+
+die interkantonale Vereinbarung zur Schaffung der Fachhochschule Westschweiz für Gesundheit
+und Soziale Arbeit (HES-S2) vom 6. Juli 2001.
+
+2 Die Mitgliedskantone der Vereinbarung vom 31. Mai und 27. September 2001 über die Westschweizer
+
+Hochschule für Theater (Convention relative à la Haute école de théâtre de Suisse romande [HETSR])
+verpflichten sich, diese form- und fristgerecht zu kündigen.
+Art. 65
+Inkrafttreten
+
+1 Der Bundesrat wird über die vorliegende Vereinbarung in Kenntnis gesetzt.
+2 Die vorliegende Vereinbarung tritt nach der Genehmigung durch alle Kantone an dem vom
+
+Regierungsausschuss bestimmten Datum in Kraft.
+Lausanne, 26. Mai 2011
+Im Namen des Strategischen Ausschusses
+der Fachhochschule Westschweiz (HES-SO)
+Die Präsidentin: Anne-Catherine Lyon
 Anhang 2
 Vereinbarung über die Hochschule ARC Bern–Jura–Neuenburg (HS-ARC)
 Die Kantone Bern, Jura und Neuenburg,
@@ -983,7 +1163,6 @@ einzigen Hochschule zusammenzufassen,
 gestützt auf das interkantonale Konkordat über die Errichtung einer Fachhochschule Westschweiz (FHWCH) und die interkantonale Vereinbarung über die Errichtung der Fachhochschule Westschweiz für
 Gesundheit und Soziale Arbeit (FH-GS),
 vereinbaren Folgendes:
-
 1. Allgemeines
 1.1 Zweck der Vereinbarung
 Art. 1
@@ -1040,6 +1219,7 @@ Regeln der anderen wichtigen Aspekte im Zusammenhang mit dem Betrieb der HS-ARC.
 
 Art. 3
 Interne Beziehungen zwischen den Unterzeichnerkantonen
+
 Diese Vereinbarung regelt die internen Beziehungen zwischen den Unterzeichnerkantonen und entfaltet
 keine externen Wirkungen gegenüber den Fachhochschulen, denen die HS-ARC angehört.
 1.2 Subsidiarität der Vereinbarung
@@ -1059,7 +1239,6 @@ Vereinbarung definiert.
 
 1.4 Rechtsstellung und Sitz der HS-ARC und ihrer Schulen
 Art. 6
-
 Rechtsstellung und Sitz der HS-ARC
 1 Die HS-ARC ist eine öffentlich-rechtliche Einrichtung mit eigener Rechtspersönlichkeit.
 2 Sie hat ihren Sitz im Kanton Neuenburg.
@@ -1094,6 +1273,7 @@ Die HS-ARC führt grundsätzlich eine Schule pro Fachbereich, wobei jeder Fachbe
 mehrere Studiengänge umfassen kann.
 1.6 Standort der Tätigkeiten
 Art. 10
+
 1 Um die Aufträge im Zusammenhang mit ihrem Fachbereich zu erfüllen, kann die Schule einen oder
 
 mehrere Arbeitsorte belegen.
@@ -1115,7 +1295,6 @@ die einem oder mehreren Arbeitsorten zugeordnet ist.
 2 In diesem Fall müssen die besonderen Benennungen den organisatorischen Zusammenhang zwischen
 
 der Schule und ihren speziellen Tätigkeiten ausdrücklich erwähnen.
-
 Art. 13
 Genehmigung der besonderen Benennungen
 Alle von den Schulen verwendeten Benennungen unterstehen der Genehmigung durch den strategischen
@@ -1150,6 +1329,7 @@ Art. 17
 Beziehungen mit den Unterzeichnerkantonen
 Diese Vereinbarung legt die Kompetenzen der Organe der HS-ARC abschliessend fest; die übrigen
 Befugnisse im Zusammenhang mit dem Fachhochschulstudium auf dem Gebiet der Unterzeichnerkantone
+
 bleiben bei den zuständigen kantonalen Behörden.
 Art. 18
 Kantonale Stellen
@@ -1170,8 +1350,7 @@ Abkommen abschliessen, um Projekte in einem bestimmten Bereich zu realisieren.
 
 einem oder mehreren französischen Départements abschliessen.
 Art. 20
-b) Beziehungen zu Bildungsund Forschungsinstitutionen
-
+b) Beziehungen zu Bildungs- und Forschungsinstitutionen
 Der strategische Ausschuss kann – unter Vorbehalt der einzelnen kantonalen Verfassungsbestimmungen
 – Zusammenarbeitsvereinbarungen mit Bildungs- und Forschungsinstitutionen abschliessen; er kann diese
 Befugnis im Einzelfall an die Generaldirektion delegieren.
@@ -1209,6 +1388,7 @@ A. Der strategische Ausschuss
 Art. 24
 Zusammensetzung
 1 Der strategische Ausschuss setzt sich aus drei Mitgliedern zusammen.
+
 2 Jeder Kanton ernennt ein Mitglied aus seiner Exekutive.
 3 Die Amtsdauer beträgt vier Jahre. Die ernannten Mitglieder können wieder gewählt werden.
 4 Gehört ein Mitglied nicht mehr zur Exekutive seines Kantons, tritt es aus dem strategischen Ausschuss
@@ -1312,7 +1492,6 @@ Art. 30
 Der Konsultativrat, der Personalrat sowie allfällige andere beratende Organe, die geschaffen werden, sind
 die beratenden Organe der HS-ARC.
 A. Konsultativrat
-
 Art. 31
 Zusammensetzung
 1 Der Konsultativrat setzt sich aus 11 bis 15 Mitgliedern zusammen, die vom strategischen Ausschuss
@@ -1350,6 +1529,7 @@ HS-ARC.
 Art. 36
 Organisation
 Der strategische Ausschuss legt die Organisation des Personalrats in einem Reglement fest.
+
 C. Weitere beratende Organe
 Art. 37
 1 Der strategische Ausschuss kann weitere beratende Organe bilden.
@@ -1401,6 +1581,7 @@ die Aufgaben der oder des Verantwortlichen umschreibt.
 
 Art. 45
 Organisation
+
 Die Generaldirektion legt die Organisation der Abteilung Finanzen und Ressourcen und insbesondere die
 Aufgaben des Personals in einem Reglement fest.
 3. Personal
@@ -1461,6 +1642,7 @@ Art. 51
 Zahlung des im Verhältnis zu den Studierendenzahlen stehenden Beitrags
 Der Kanton Neuenburg zahlt als Sitzkanton der HS-ARC die Gesamtheit des Beitrags, der im Verhältnis
 zur Zahl der aufgenommenen Studierenden steht, womit der Standortvorteil ausgeglichen wird.
+
 Art. 52
 Aufteilung des im Verhältnis zu den Studierendenzahlen stehenden Beitrags
 1 Der vom Kanton Neuenburg bezahlte Betrag wird auf der Grundlage folgender Kriterien auf die
@@ -1486,7 +1668,6 @@ den Unterzeichnerkantonen vor.
 4 Die Einzelheiten der Weiterverrechnung bedürfen der Genehmigung durch den strategischen
 
 Ausschuss der FH-WCH sowie der FH-GS; diese Genehmigung bleibt vorbehalten.
-
 Art. 53
 Verteilung der Überschüsse
 1 Die Überschüsse werden pro Fachbereich auf der Grundlage der Kostenrechnung der HS-ARC ermittelt.
@@ -1542,6 +1723,7 @@ ausgeführt haben.
 3 Die anderen Einnahmen werden von der Generaldirektion unter Vorbehalt der Klauseln, Auflagen und
 
 Bedingungen im Zusammenhang mit Vergabungen und Legaten frei verteilt.
+
 5.3 Liegenschaften
 Art. 56
 1 Die Gebäude und Anlagen, die für die Tätigkeiten der HS-ARC genutzt werden, bleiben im Eigentum der
@@ -1615,7 +1797,6 @@ Art. 64
 Organisation
 Der strategische Ausschuss legt, unter Vorbehalt des Verwaltungsrechtspflegeverfahrens des Kantons
 Neuenburg, die Organisation der Rekurskommission in einem Reglement fest.
-
 7. Schiedsgerichtsbarkeit
 Art. 65
 1 Wenn es den Unterzeichnerparteien nicht gelingt, eine Einigung zu erzielen, legen sie die Streitigkeiten
@@ -1675,7 +1856,6 @@ Präsidenten des Verwaltungsgerichts des Kantons Neuenburg bestimmt.
 
 bestehen, und zwar so lange, bis eine oder mehrere andere Institutionen die Tätigkeiten der HS-ARC
 übernehmen.
-
 8.3 Evaluation
 Art. 70
 Erste Evaluation
@@ -1725,6 +1905,7 @@ fünf Jahren vornehmen muss.
 
 nach dem in jedem Kanton üblichen Voranschlagsverfahren zur Genehmigung vorgelegt.
 9.2 Interparlamentarische Kommission
+
 Art. 74
 Zusammensetzung, Aufgaben
 1 Die drei Unterzeichnerkantone vereinbaren, eine interparlamentarische Kommission zu bilden, die sich
@@ -1786,6 +1967,7 @@ eigenen Verfahren zur Kenntnis zu nehmen.
 10.1 Übergangsbestimmungen
 Art. 79
 Änderung der Rechtsstellung der bestehenden Schulen
+
 1 Die auf dem Gebiet der Kantone Neuenburg und Jura sowie auf dem Gebiet des französischsprachigen
 
 Teils (Berner Jura) des Kantons Bern liegenden Schulen der Stufe Fachhochschule gehören ab
@@ -1808,7 +1990,6 @@ informiert sie die entsprechenden Vertragspartnerinnen und Vertragspartner.
 
 ARC integriert sind, abgeschlossen worden sind, um die Standorte gewisser Tätigkeiten zu regeln, gehen
 nicht auf die HS-ARC über.
-
 Art. 81
 Übernahme der Dienst- und Arbeitsverhältnisse
 1 Die HS-ARC verpflichtet sich, die Dienst- und Arbeitsverhältnisse der unter ihrem Dach vereinten
@@ -1845,553 +2026,19 @@ Standort der Schulen der HS-ARC innerhalb von drei Jahren aufzulösen.
 Art. 85
 Veröffentlichung
 Die Unterzeichnerkantone veröffentlichen diese Vereinbarung in ihren jeweiligen Gesetzessammlungen.
+
 Art. 86
 Inkrafttreten
 Diese Vereinbarung tritt am 1. August 2004 oder zu einem späteren, vom strategischen Ausschuss
 bestimmten Zeitpunkt in Kraft.
-Anhang 3
-Interkantonales Konkordat über die Errichtung einer Fachhochschule Westschweiz (FH-WCH)
-Die Kantone Freiburg, Genf, Jura, Neuenburg, Wallis und Waadt möchten in der Westschweizer Region
-eine qualitativ hoch stehende Berufsbildung von universitärem Niveau sicherstellen, die gleichzeitig
-wissenschaftlich fundiert sowie praxisorientiert ist, und die Berufsaussichten der jungen Menschen
-verbessern.
-1. Allgemeines
-Art. 1
-Rechtsgrundlagen
-Die Kantone Freiburg, Genf, Jura, Neuenburg, Wallis und Waadt beschliessen die Errichtung einer
-Fachhochschule Westschweiz (FH-WCH), dies im Einklang mit dem Bundesgesetz vom 6. Oktober 1995
-über die Fachhochschulen (FHSG), der Verordnung über die Fachhochschulen (FHSV) und der
+Anhang 3... [Aufgehoben am 11. 9. 2012]
 
-Verordnung über die Zulassung zu Fachhochschulstudien und über die Anerkennung ausländischer
-Diplome vom 12. September 1996, die am 1. Oktober 1996 in Kraft getreten ist.
-Art. 2
-Spezielle Vereinbarungen
-Die FH-WCH kann spezielle Vereinbarungen schliessen, um die Zusammenarbeit mit anderen
-Institutionen oder Organismen, vor allem mit anderen Schweizer Fachhochschulen, zu fördern. Zur
-Förderung der Zusammenarbeit mit dem Kanton Bern schliesst die FH-WCH eine Rahmenvereinbarung, in
-der die besonderen Vereinbarungen der Konkordatskantone mit dem Kanton Bern behandelt werden.
-Art. 3
-Subsidiaritätsprinzip
-Die Kompetenzen, die nicht ausdrücklich der FH-WCH und ihren Organen zugewiesen sind, werden nach
-kantonalem Recht von den zuständigen Stellen wahrgenommen.
-Art. 4
-Anwendungsbereich
-Die FH-WCH besteht aus Schulen in den Kantonen, die auf den Gebieten Industrie, Gewerbe und Arbeit,
-Dienstleistungen und Landwirtschaft von der Eidgenossenschaft anerkannte Ausbildungszweige anbieten.
-Die Schulen können sich pro Bereich, pro Kanton oder pro Region zu Hochschulen zusammenschliessen.
-Der Führungsausschuss erstellt periodisch die Liste dieser Schulen und Hochschulen.
-Art. 5
-Rechtspersönlichkeit
-Die FH-WCH ist ein öffentlich-rechtliches Institut mit juristischer Rechtspersönlichkeit.
-Sie geht keiner gewinnbringenden Tätigkeit nach.
-Die zivilrechtliche Haftung der zentralen Organe der FH-WCH wird durch die im Standortkanton gültigen
-Gesetze und Bestimmungen geregelt.
-Art. 6
-Verwaltungssitz
-Der Verwaltungssitz der FH-WCH befindet sich in Delsberg im Kanton Jura.
-Art. 7
-Gleichstellung von Mann und Frau
-Die Bezeichnungen für Personen, Status oder Funktion beziehen sich gleichermassen auf beide
-Geschlechter.
-2. Organe
-Art. 8
-Die FH-WCH besteht aus folgenden Organen:
-1.
-
-Zentrale Organe
-
-1.1
-
-Strategisches Organ
-
-1.1.1 Der strategische Ausschuss
-1.2
-
-Ausführende Organe
-
-1.2.1 Der Führungsausschuss
-1.2.2 Der Generalsekretär
-1.3
-
-Beratende Organe
-
-1.3.1 Der Rat der FH-WCH
-1.3.2 Die wissenschaftlichen Kommissionen
-1.3.3 Die Direktorenkonferenzen
-1.4
-
-Kontrollorgan
-
-2.
-
-Schulen und Hochschulen
-
-2.1
-
-Schul- und Hochschulräte
-
-2.2
-
-Schul- und Hochschuldirektoren
-
-1. Zentrale Organe
-1.1 Strategisches Organ
-1.1.1 Der strategische Ausschuss
-Art. 9
-Zusammensetzung
-Der strategische Ausschuss besteht aus sechs, die Kantone vertretenden Staatsräten. Sie können nicht
-vertreten werden.
-Art. 10
-Kompetenzen
-Der strategische Ausschuss hat folgende Kompetenzen
-a
-
-Er legt auf Vorschlag des Führungsausschusses die strategischen Ziele fest, wählt vor allem die
-Spezialgebiete aus, bestimmt die Studiengänge und die Fort- und Weiterbildungsprogramme,
-definiert und verteilt die Kompetenzzentren.
-
-b
-
-Er bestimmt das jährliche Budget und den mehrjährigen Finanzplan auf Vorschlag des
-Führungsausschusses.
-
-c
-
-Er legt im Rahmen des Budgets die strategische Reserve fest.
-
-d
-
-Er setzt gemäss den im vorliegenden Konkordat genannten Kriterien die kantonalen Beiträge und
-die Beiträge für die Wiederverteilung an Schulen oder Hochschulen fest.
-
-e
-
-Er bestimmt die Höhe des Kursgeldes.
-
-f
-
-Er legt die Rahmenbedingungen für die Anstellung von Lehr- und Forschungspersonal fest.
-
-g
-
-Er überwacht die Erreichung der strategischen Ziele.
-
-h
-
-Er schliesst Vereinbarungen mit anderen Institutionen oder Organismen, im Besonderen mit
-anderen Schweizer Fachhochschulen.
-
-i
-
-Er schliesst eine Rahmenvereinbarung mit dem Kanton Bern.
-
-j
-
-Er genehmigt die Jahresbuchhaltung.
-
-k
-
-Er ernennt den Rat der FH-WCH.
-
-l
-
-Er ernennt den Führungsausschuss, seinen Präsidenten und Vizepräsidenten.
-
-m Er stellt den Generalsekretär an und erstellt dessen Pflichtenheft auf Vorschlag des
-Führungsausschusses.
-n
-
-Er bestimmt das Kontrollorgan.
-
-o
-
-Er unterzeichnet die Abkommen mit privatrechtlichen Schulen.
-
-Art. 11
-Entscheide
-Die Entscheide werden gemeinsam getroffen.
-Art. 12
-Versammlungen
-Der strategische Ausschuss versammelt sich mindestens zweimal jährlich; der Vorsitz wird turnusweise
-von einem der Mitglieder übernommen.
-1.2 Ausführende Organe
-
-1.1.1 Der Führungsausschuss
-Art. 13
-Zusammensetzung
-Der Führungsausschuss besteht aus elf Mitgliedern, wovon mindestens je ein Vertreter pro
-Konkordatskanton; die Direktoren der Schulen oder Hochschulen werden von fünf von den jeweiligen
-Direktorenkonferenzen vorgeschlagenen Mitgliedern vertreten.
-Der Generalsekretär nimmt im Beraterstatus an den Sitzungen teil.
-Die Mitglieder werden für vier Jahre ernannt und können wiedergewählt werden. Die Dauer des Mandats
-ist auf zwölf Jahre begrenzt.
-Der Führungsausschuss bestimmt über seine Organisation.
-Art. 14
-Kompetenzen
-Der Führungsausschuss hat folgende ausführende Kompetenzen:
-a
-
-Er bereitet alle für den strategischen Ausschuss notwendigen Dokumente vor, damit dieser seine
-Entscheidungen treffen kann.
-
-b
-
-Er führt die Entscheide des strategischen Ausschusses aus.
-
-c
-
-Er kontrolliert das Erreichen der strategischen Ziele und die Einhaltung des Budgets.
-
-d
-
-Er genehmigt die Entwicklungspläne der Schulen oder Hochschulen.
-
-e
-
-Er genehmigt die Budgets, die Finanzpläne und die Buchhaltungen der Schulen oder
-Hochschulen.
-
-f
-
-Er organisiert die Beurteilung der Schulen oder Hochschulen.
-
-g
-
-Er kündigt die Nominierung der Schul- oder Hochschuldirektoren an.
-
-h
-
-Er koordiniert regionale, lokale oder bilaterale, von den Schulen oder Hochschulen geschlossene
-Abkommen.
-
-i
-
-Er vertritt die FH-WCH.
-
-j
-
-Er stellt Regeln über die Organisation der Studien auf.
-
-k
-
-Er legt die Bedingungen für den Wechsel von einem Studiengang in einen anderen und von einer
-Schule in eine andere fest.
-
-l
-
-Er erstellt Richtlinien über Aufnahme, Promotion, Übertritt, Abschlussprüfungen und Diplome.
-
-Art. 15
-Entscheide
-Bei Entscheiden des Führungsausschusses muss die Stimmenmehrheit der Mitglieder erreicht werden.
-Der Führungsausschuss ist mit acht anwesenden Mitgliedern beschlussfähig.
-1.1.2 Der Generalsekretär
-Art. 16
-Anstellung
-Der Generalsekretär wird vom strategischen Ausschuss auf Vorschlag des Führungsausschusses für eine
-Dauer von vier Jahren angestellt und kann wiedergewählt werden.
-Art. 17
-Sekretariat
-Das Personal für Sekretariat und Administration wird vom Generalsekretär angestellt.
-1.3 Beratende Organe
-1.3.1 Der Rat der FH-WCH
-Art. 18
-
-Zusammensetzung
-Der Rat der FH-WCH ist ein beratendes Organ des strategischen Ausschusses.
-Er setzt sich aus 11–15 Vertretern der Wirtschaft und der Universitäten zusammen.
-Der Generalsekretär und der Präsident des Führungsausschusses nehmen im Beraterstatus an den
-Sitzungen teil.
-Der Rat bestimmt seinen Präsidenten und Vizepräsidenten.
-Die Mitglieder werden für vier Jahre ernannt und können wiedergewählt werden. Die Dauer des Mandats
-ist auf zwölf Jahre begrenzt.
-Art. 19
-Kompetenzen
-Der Rat erstellt zuhanden des strategischen Ausschusses Empfehlungen über die allgemeine Politik der
-FH-WCH, im Besonderen über die strategischen Ziele, die Kompetenzzentren, die Aus-, Fort- und
-Weiterbildungsprogramme, die Forschungs- und Entwicklungsprogramme sowie deren Finanzierung. Er
-handelt auf Anfrage des strategischen Ausschusses oder aus eigenem Antrieb.
-Er bestimmt die wissenschaftlichen Kommissionen.
-1.3.1 Die wissenschaftlichen Kommissionen
-Art. 20
-Die wissenschaftlichen Kommissionen unterbreiten dem Rat der FH-WCH Vorschläge zu einem
-bestimmten Thema. Ihre Empfehlungen berücksichtigen die Interdisziplinarität zwischen den Ausbildungsund Forschungszweigen.
-1.3.1 Die Direktorenkonferenzen
-Art. 21
-Die Direktorenkonferenzen bestehen aus allen Direktoren eines bestimmten Bereichs.
-Sie schlagen dem strategischen Ausschuss ihre(n) Vertreter für den Führungsausschuss vor.
-Durch ihre(n) Vertreter geben sie dem Führungsausschuss ihre Empfehlungen ab über die strategischen
-Ziele, die Studiengänge, die Vertiefungsrichtungen, die Kompetenzzentren, die Aus-, Fort- und
-Weiterbildungsprogramme und die Forschungs- und Entwicklungsprogramme. Ihre Empfehlungen
-berücksichtigen die Interdisziplinarität zwischen den Ausbildungs- und Forschungszweigen.
-1.4 Kontrollorgan
-Art. 22
-Es ist Aufgabe des Kontrollorgans, die Buchhaltung sowie die Verwaltung der FH-WCH zu überprüfen.
-Es legt dem strategischen Ausschuss seinen Jahresbericht vor.
-2. Schulen und Hochschulen
-Art. 23
-Status – zivilrechtliche Haftung
-Die Schulen oder Hochschulen haben einen öffentlich-rechtlichen Status mit oder ohne juristischer
-Rechtspersönlichkeit oder aber einen privatrechtlichen Status.
-Die privatrechtlichen Schulen können einen besonderen Status innehaben, der durch eine vom
-strategischen Ausschuss unterzeichnete Vereinbarung geregelt ist.
-Die Schulen oder Hochschulen mit einer juristischen Rechtspersönlichkeit sind zivilrechtlich haftbar.
-Gegebenenfalls übernehmen die Standortkantone die zivilrechtliche Haftung gemäss ihren eigenen
-rechtlichen Bestimmungen.
-2.1 Schul- oder Hochschulräte
-Art. 24
-Zusammensetzung
-Die Schul- oder Hochschulräte setzen sich im Wesentlichen aus Vertretern der kantonalen Behörden und
-der Wirtschaft zusammen.
-Art. 25
-
-Kompetenzen
-Die Schul- oder Hochschulräte haben im Rahmen der strategischen Ziele, des Budgets und der
-Bestimmungen der FH-WCH folgende Kompetenzen:
-a
-
-Sie geben den Vorbescheid zu den Entwicklungsplänen.
-
-b
-
-Sie geben den Vorbescheid zu den Budgets, Finanzplänen und der Buchhaltung.
-
-c
-
-Sie schlagen unter Vorbehalt des Vorbescheids des Führungsausschusses die Wahl des
-Direktors vor.
-
-d
-
-Sie geben den Vorbescheid für die Anstellung von stellvertretenden Direktoren, Abteilungsleitern,
-Lehr- und Forschungspersonal.
-
-e
-
-Sie geben den Vorbescheid zum Abschluss von lokalen, regionalen oder bilateralen Abkommen.
-
-Die Kantone können diese Kompetenzen erweitern.
-2.2 Schul- und Hochschuldirektionen
-Art. 26
-Zusammensetzung
-Die Direktion einer Schule oder Hochschule besteht aus dem Direktor, den stellvertretenden Direktoren
-und den Abteilungsleitern.
-Art. 27
-Kompetenzen
-Der Direktor hat folgende Kompetenzen:
-a
-
-Er schlägt dem Führungsausschuss den Entwicklungsplan vor.
-
-b
-
-Er schlägt dem Führungsausschuss die Budgets, die Finanzpläne und die Buchhaltung vor.
-
-c
-
-Er übernimmt die Verantwortung für die allgemeine Entwicklung der Schule oder Hochschule.
-
-d
-
-Er übernimmt die Verantwortung für die Aus- und Weiterbildungsprogramme sowie für die
-Forschungs- und Entwicklungsprogramme.
-
-e
-
-Er stellt die Verantwortung für die Bewertungen und Prüfungen sicher.
-
-f
-
-Er schlägt die Anstellung oder die Wahl der stellvertretenden Direktoren, der Abteilungsleiter und
-des Lehr- und Forschungspersonals gemäss den Rahmenbedingungen der FH-WCH und den
-kantonalen Bestimmungen vor.
-
-g
-
-Er verwaltet das Personalwesen und das Material.
-
-h
-
-Er schlägt die Anstellung von technischem und administrativem Personal gemäss den kantonalen
-Bestimmungen vor.
-
-i
-
-Er stellt die Kontakte zu den lokalen oder regionalen Wirtschaftskreisen sicher.
-
-j
-
-Er schliesst regionale, lokale oder bilaterale Abkommen mit Ausbildungs- und Forschungsstätten
-unter Vorbehalt der Koordination mit dem Führungsausschuss.
-
-k
-
-Er verwaltet Forschungsprojekte und -mandate.
-
-3. Personal der Schulen und Hochschulen
-Art. 28
-Direktor
-Der Direktor jeder Schule oder Hochschule wird gemäss den kantonalen Bestimmungen unter vorheriger
-Benachrichtigung des Führungsausschusses gewählt.
-Art. 29
-Lehr- und Forschungspersonal
-Die stellvertretenden Direktoren, Abteilungsleiter sowie das Lehr- und Forschungspersonal werden auf
-Empfehlung des Direktors gemäss den Rahmenbedingungen der FH-WCH und den kantonalen
-Bestimmungen angestellt oder gewählt. Sie können dazu aufgerufen werden, ihre Tätigkeit in einer
-anderen Schule oder Hochschule auszuüben.
-
-Art. 30
-Technisches und administratives Personal
-Das technische und administrative Personal wird gemäss den kantonalen Bestimmungen auf Empfehlung
-des Direktors angestellt.
-Art. 31
-Konsultation und Mitwirkung des Personals
-Das Personal wird konsultiert und wirkt bei den es betreffenden Entscheidungen mit.
-Art. 32
-Streitigkeiten
-Streitigkeiten zwischen Schule, Hochschule und Personal werden gemäss den kantonalen Bestimmungen
-geschlichtet.
-4. Studenten
-Art. 33
-Aufnahmebedingungen
-Innerhalb eines Studiengangs sind die Aufnahmebedingungen für alle Kandidaten identisch. Der Zugang
-zu den Studien steht generell allen Kandidaten offen, die die Aufnahmebedingungen der FH-WCH erfüllen.
-Art. 34
-Immatrikulation
-Die Studenten werden in einer Schule oder Hochschule durch Übertragung der Kompetenzen der FHWCH immatrikuliert.
-Art. 35
-Schulgeld
-Die Schulen oder Hochschulen erheben für jeden Studiengang ein einheitliches Schulgeld, dessen Höhe
-vom strategischen Ausschuss festgesetzt wird.
-Die Höhe des Schulgelds wird gemäss dem Gegenseitigkeitsprinzip mit den Gebühren der anderen
-Schweizer Fachhochschulen harmonisiert.
-Jeder Kanton kann den in seinem Hoheitsgebiet wohnhaften Studenten das ganze Schulgeld oder einen
-Teil rückvergüten.
-Art. 36
-Studiengebühren
-Die Schulen oder Hochschulen können im Einvernehmen mit der FH-WCH für gewisse besondere
-Leistungen Beiträge zu den Studiengebühren erheben.
-Art. 37
-Wechsel von einer Schule in die andere
-Die Übertrittsbedingungen von einem Studiengang in einen anderen werden vom Führungsausschuss
-festgesetzt.
-Art. 38
-Diplome
-Die vom Präsidenten oder einem Mitglied des strategischen Ausschusses und vom Direktor der Schule
-oder Hochschule unterzeichneten Diplome werden von der FH-WCH verliehen.
-Art. 39
-Rekurs
-Die Studentenrekurse unterstehen den kantonalen Verfahren des Standortkantons der Schule oder
-Hochschule.
-5. Finanzierung
-
-Art. 40
-Geldmittel
-Die Geldmittel der FH-WCH stammen hauptsächlich aus eidgenössischen Subventionen und finanziellen
-Beiträgen der Kantone.
-Die finanzielle Beteiligung der Kantone wird vom strategischen Ausschuss im Rahmen des vierjährigen
-Finanzplanes unter Vorbehalt der budgettechnischen Kompetenzen der kantonalen Parlamente
-festgesetzt und besteht aus drei Teilen:
-–
-
-ein von den Kantonen bezahlter Pauschalbeitrag;
-
-–
-
-ein von jedem Kanton proportional zur Anzahl Studenten dieses Kantons in der FH-WCH
-bezahlter Beitrag;
-
-–
-
-ein von den Standortkantonen proportional zur Anzahl Studenten, die eine Schule oder
-Hochschule dieses Kantons besuchen, bezahlter Beitrag.
-
-Art. 41
-Geldmittel der Schulen und Hochschulen
-Die Einnahmen der Schulen oder Hochschulen stammen aus folgenden Quellen:
-Direkte Einnahmen der Schulen
-–
-
-Schulgeld und Beteiligung an den Studiengebühren der Studenten
-
-–
-
-Einnahmen aus Forschungsarbeiten, Mandaten und anderen Aktivitäten für Dritte
-
-–
-
-Beteiligung der Kantone, die nicht Mitglied der FH-WCH sind
-
-Beiträge von der FH-WCH
-– Pauschalbetrag pro Student und nach Studiengang
-–
-
-Impulsbeträge aus der strategischen Reserve
-
-Beiträge vom Standortkanton jeder Schule oder Hochschule
-– Rest der Ausgaben, die von den direkten Einnahmen der Schulen und den Beiträgen der FHWCH nicht gedeckt werden.
-Art. 42
-Angemessenheit
-Zwischen den finanziellen Beiträgen der Kantone und den an ihre Schulen oder Hochschulen
-rückvergüteten Beträgen besteht eine angemessene Beziehung.
-Art. 43
-Fakturierung
-Der strategische Ausschuss kann eine Fakturierung einer Schule oder einer Hochschule an eine andere
-oder eines Kantons an einen anderen genehmigen.
-Art. 44
-Strategische Reserven
-Die strategische Reserve soll gemäss den Bestimmungen des strategischen Ausschusses vor allem
-Spezialgebiete und Kompetenzzentren sowie die berufliche Fort- und Weiterbildung entwickeln und
-fördern.
-Diese Reserve muss mindestens zehn Prozent des Jahresbudgets betragen.
-Art. 45
-Immobilien
-Die Schulgebäude mit ihrer Ausstattung bleiben Eigentum des Kantons.
-Art. 46
-Finanzielle Verwaltung
-Die finanzielle Verwaltung der FH-WCH ist durch ein vereinheitlichtes Finanz- und Buchhaltungssystem
-gemäss einheitlichen Verfahren sichergestellt.
-
-6. Gerichtsbarkeit
-Art. 47
-Streitigkeiten
-Die Kantone unterbreiten ihre aus der Anwendung des vorliegenden Konkordats hervorgehenden
-Streitigkeiten einem aus drei Schiedsrichtern bestehenden Schiedsgericht, falls es den Parteien nicht
-gelungen ist, ihren Streit aussergerichtlich zu schlichten.
-Jede Partei bestimmt einen Schiedsrichter, die beide gemeinsam den dritten Schiedsrichter wählen, der
-den Vorsitz innehat. Bei Unstimmigkeiten zwischen den Parteien wird der Präsident des Schiedsgerichts
-vom Präsidenten des Gerichts des für das Verwaltungsrecht zuständigen Standortkantons der FH-WCH
-bestimmt.
-Das Schiedsgericht entscheidet gerecht und wendet das Verwaltungsverfahren des Standortkantons der
-FH-WCH an.
-Berufungsinstanz gegen Gerichtsentscheide ist das Bundesgericht.
-7. Dauer, Evaluation und Kündigung
-Art. 48
-Dauer
-Das Konkordat gilt für eine unbestimmte Dauer.
-Art. 49
-Evaluation
-Der strategische Ausschuss wird die Anwendung des Konkordats innerhalb von vier Jahren ab seinem
-Inkrafttreten ein erstes Mal evaluieren und gegebenenfalls diesbezügliche Massnahmen vorschlagen.
-Art. 50
-Kündigung
-Das Konkordat kann von einem oder mehreren Kantonen unter Einhaltung einer Kündigungsfrist von drei
-Jahren zu Anfang eines Schuljahres aufgelöst werden.
-Die Nichtbezahlung der finanziellen Beiträge durch einen Kanton kommt einer Kündigung gleich.
-Die Studenten, die ihr Studium konkordatskonform begonnen haben, können ihre Ausbildung trotz
-Konkordatskündigung zu den gleichen Bedingungen beenden.
-8. Übergangs- und Schlussbestimmungen
-Art. 51
-Anpassung der kantonalen Gesetzgebung
-Die Kantone verfügen ab Inkrafttreten des Konkordats über eine Frist von drei Jahren, um ihre kantonale
-Gesetzgebung und ihre interkantonalen Abkommen den Bestimmungen dieses Konkordats anzupassen.
-Art. 52
-Inkrafttreten
-Dieses Konkordat tritt nach der Ratifizierung durch den Bundesrat bei seiner Veröffentlichung in der
-amtlichen Sammlung des Bundesrechts in Kraft.
 Anhang 4
 Das vorliegende Konkordat wurde von der Konferenz der Departementsvorsteher der vom
 Fachhochschuldossier (Dossier FH-WCH) betroffenen Kantone anlässlich der Sitzung vom 9. Januar 1997
 in Chavannes-près-Renens genehmigt.
 8.9.2004 G
 BAG 05–23, in Kraft am 1. 10. 2004
+Änderungen
+11.9.2012 G
+BAG 13–14, in Kraft am 1. 1. 2013
