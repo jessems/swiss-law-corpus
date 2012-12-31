@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation)"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20120601-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur la transplantation d’organes, de tissus et de cellules
 d’origine humaine
 (Ordonnance sur la transplantation)
-du 16 mars 2007 (Etat le 1er juin 2012)
+du 16 mars 2007 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 8, al. 8, 9, al. 2, 10, al. 3, 14, al. 4, 15, 24, al. 2, 25, al. 4, 26,
@@ -1465,12 +1465,12 @@ Mise à jour des annexes
 Le Département fédéral de l’intérieur peut mettre à jour les annexes 1 à 6 afin de les
 adapter aux évolutions internationales ou aux progrès techniques. Il procède aux
 mises à jour qui pourraient constituer des entraves techniques au commerce en
-accord avec le Département fédéral de l’économie.
+accord avec le Département fédéral de l’économie, de la formation et de la recherche15.
 Art. 54
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1996 sur le contrôle des transplants15 est abrogée.
+L’ordonnance du 26 juin 1996 sur le contrôle des transplants16 est abrogée.
 Art. 55
 
 Modification du droit en vigueur
@@ -1484,10 +1484,10 @@ Dispositions transitoires
 
 cés avant l’entrée en vigueur de la présente ordonnance peuvent être poursuivis
 jusqu’à la prochaine modification essentielle apportée au protocole ou jusqu’à
-l’expiration de l’autorisation, mais jusqu’au 1er juillet 2012 au plus tard, conformément aux dispositions de l’ordonnance du 26 juin 1996 sur le contrôle des transplants16.
-2 …17
+l’expiration de l’autorisation, mais jusqu’au 1er juillet 2012 au plus tard, conformément aux dispositions de l’ordonnance du 26 juin 1996 sur le contrôle des transplants17.
+2 …18
 
-Art. 56a18
+Art. 56a19
 
 Dispositions transitoires relative à la modification
 du 10 septembre 2008
@@ -1505,9 +1505,12 @@ La présente ordonnance entre en vigueur le 1er juillet 2007.
 16
 17
 18
+19
 
 20
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 [RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
 [RO 1996 2309, 1999 1403, 2001 1508 3294 ch. II 10, 2002 82]
 Abrogé par le ch. I de l’O du 10 sept. 2008, avec effet au 15 oct. 2008 (RO 2008 4461).
@@ -1517,7 +1520,7 @@ Introduit par le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2
 Ordonnance sur la transplantation
 
 810.211
-Annexe 119
+Annexe 120
 (art. 7, 27, 29, al. 1, let. a, et 51, al. 3)
 
 Directives
@@ -1526,21 +1529,26 @@ Directives
 Ch. II, chap. 1 et 2, et ch. III, chap. A à C, des directives médico-éthiques de
 l’Académie suisse des sciences médicales relatives au diagnostic de la mort
 dans le contexte de la transplantation d’organes, dans leur version du
-24 mai 201120.
+24 mai 201121.
 
 2.
 
 Directives des bonnes pratiques cliniques de la Conférence internationale sur
-l’harmonisation (Directives ICH), dans leur version du 10 juin 199621.
+l’harmonisation (Directives ICH), dans leur version du 10 juin 199622.
 
 3.
 
-Lignes directrices de la World Marrow Donor Association (association mondiale des donneurs de moelle), dans leur version du 1er novembre 200822.
+Lignes directrices de la World Marrow Donor Association (association mondiale des donneurs de moelle), dans leur version du 1er novembre 200823.
 
-19
+20
+21
 
-Mise à jour selon le ch. I al. 1 de l'O du DFI du 12 janv. 2010 (RO 2010 373) et le ch. I de
-l’O du DFI du 15 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3797).
+22
+
+23
+
+Mise à jour selon le ch. I al. 1 de l’O du DFI du 12 janv. 2010 (RO 2010 373) et le ch. I
+de l’O du DFI du 15 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3797).
 Ce texte peut être consulté gratuitement auprès de l’Office fédéral de la santé publique,
 division Biomédecine, 3003 Berne. Il peut être obtenu auprès de l’Académie suisse des
 sciences médicales, Petersplatz 13, 4051 Bâle ou téléchargé à l’adresse Internet
@@ -1552,29 +1560,23 @@ Ce texte peut être commandé contre paiement, consulté gratuitement auprès de
 fédéral de le santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse
 Internet www.bag.admin.ch/transplantation/.
 
-20
-
-21
-
-22
-
 21
 
 810.211
 
 Médecine et dignité humaine
 
-Annexe 223
+Annexe 224
 (art. 13, 14, al. 1 et 2, 16, let. d, 17, let. b, 18, let. b, et 34, let. b)
 
 Règles internationales concernant la sécurité et l’assurance
 qualité applicables à l’utilisation d’organes, de tissus et
 de cellules
 Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules du
-Conseil de l’Europe, dans sa version de 200924, est applicable de la façon suivante:
+Conseil de l’Europe, dans sa version de 200925, est applicable de la façon suivante:
 
-23
 24
+25
 
 22
 
@@ -1591,7 +1593,7 @@ greffe sont régies par les dispositions du chap. 4;
 
 le prélèvement, la préparation et le stockage de tissus et de cellules, exception faite des cellules souches hématopoïétiques, sont régis par les dispositions du chap. 5 (à l’exception du ch. 7) et du chap. 6.
 
-Mise à jour selon le ch. I al. 1 de l'O du DFI du 12 janv. 2010, en vigueur depuis le
+Mise à jour selon le ch. I al. 1 de l’O du DFI du 12 janv. 2010, en vigueur depuis le
 1er fév. 2010 (RO 2010 373).
 Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules
 (3e édition et addendum 2009) peut être commandé contre paiement ou consulté gratuitement auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne.
@@ -1600,40 +1602,40 @@ Le Guide sur la sécurité et l’assurance de qualité des organes, tissus et c
 
 Ordonnance sur la transplantation
 
-Annexe 325
+Annexe 326
 (art. 14, al. 2)
 
 Règles internationales de Bonnes pratiques de fabrication
 Les dispositions applicables au titre des règles de Bonnes pratiques de fabrication
 (BPF) sont les suivantes:
 
-25
 26
-
 27
 
 28
+
+29
 
 1.
 
 Directive 2003/94/CE de la Commission du 8 octobre 2003 établissant les
 principes et lignes directrices de bonnes pratiques de fabrication concernant
 les médicaments à usage humain et les médicaments expérimentaux à usage
-humain26;
+humain27;
 
 2.
 
-Guide de bonnes pratiques de fabrication établies par la Commission européenne pour les médicaments à usage humain et les médicaments vétérinaires, (EudraLex, volume 4)27.
+Guide de bonnes pratiques de fabrication établies par la Commission européenne pour les médicaments à usage humain et les médicaments vétérinaires, (EudraLex, volume 4)28.
 
 3.
 
 Principes et lignes directrices de bonnes pratiques de fabrication établies en
 vertu de la Convention du 8 octobre 1970 pour la reconnaissance mutuelle
-des inspections concernant la fabrication des produits pharmaceutiques28,
+des inspections concernant la fabrication des produits pharmaceutiques29,
 dans leur version de janvier 2009.
 
 Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008 (RO 2008 4461) et le ch. I al. 1 de
-l'O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
+l’O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
 JO L 262 du 14.10.2003, p. 22. Ce texte directive peut être commandé contre paiement,
 consulté gratuitement auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne ou téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
 Le texte du guide «Rules Governing Medicinal Products in the European Union,
@@ -1650,7 +1652,7 @@ auprès de l’Office fédéral de la santé publique, division Biomédecine, 30
 
 Médecine et dignité humaine
 
-Annexe 429
+Annexe 430
 (art. 14, al. 3)
 
 Règles internationales concernant l’utilisation de cellules souches
@@ -1658,24 +1660,24 @@ hématopoïétiques
 Les dispositions applicables à l’utilisation de cellules souches hématopoïétiques sont
 les suivantes:
 
-29
 30
-
 31
+
+32
 
 24
 
 1.
 
 Normes internationales régissant le prélèvement, la préparation et la transplantation de cellules souches hématopoïétiques, quatrième édition, dans
-leur version d’octobre 200830.
+leur version d’octobre 200831.
 
 2.
 
 Normes internationales régissant le prélèvement, la préparation, la soumission à des tests, le stockage, la sélection et la remise du sang de cordon
-ombilical, dans leur version de décembre 200831.
+ombilical, dans leur version de décembre 200832.
 
-Nouvelle teneur selon le ch. I al. 2 de l'O du DFI du 12 janv. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I al. 2 de l’O du DFI du 12 janv. 2010, en vigueur depuis le
 1er fév. 2010 (RO 2010 373).
 Le texte intitulé «FACT-JACIE International Standards for Cellular Therapy Product
 Collection, Processing, and Administration» peut être commandé contre paiement,
@@ -1691,7 +1693,7 @@ www.bag.admin.ch/transplantation/.
 Ordonnance sur la transplantation
 
 810.211
-Annexe 532
+Annexe 533
 (art. 14, al. 3, et 23, al. 2)
 
 Evaluation de l’aptitude au don, exclusion du don,
@@ -1730,10 +1732,10 @@ cinq ans;
 2. les personnes atteintes par une affection maligne pour les dons de
 cornée, à l’exception toutefois des personnes atteintes d’un rétinoblastome, d’un néoplasme hématologique ou d’une tumeur maligne susceptible d’affecter le pôle antérieur de l’œil.
 
-32
+33
 
 Mise à jour selon le ch. II al. 1 de l’O du 10 sept. 2008 (RO 2008 4461) et le ch. I al. 1 de
-l'O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
+l’O du DFI du 12 janv. 2010, en vigueur depuis le 1er fév. 2010 (RO 2010 373).
 
 25
 
@@ -2031,9 +2033,9 @@ Annexe 7
 (art. 55)
 
 Modification du droit en vigueur
-…33
+…34
 
-33
+34
 
 Les mod. peuvent être consultées au RO 2007 1961
 

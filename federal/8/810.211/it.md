@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule umani (Ordinanza sui trapianti)"
 lang: "it"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20120601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20120601-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente il trapianto di organi, tessuti e cellule umani
 (Ordinanza sui trapianti)
-del 16 marzo 2007 (Stato 1° giugno 2012)
+del 16 marzo 2007 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 8 capoverso 8, 9 capoverso 2, 10 capoverso 3,
@@ -1345,12 +1345,12 @@ Art. 53
 Adeguamento degli allegati
 
 Il Dipartimento federale dell’interno può adeguare gli allegati 1–6 ai più recenti
-sviluppi a livello internazionale o nel campo della tecnica. Esso procede agli adeguamenti che possono rivelarsi ostacoli tecnici al commercio, d’intesa con il Dipartimento federale dell’economia.
+sviluppi a livello internazionale o nel campo della tecnica. Esso procede agli adeguamenti che possono rivelarsi ostacoli tecnici al commercio, d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca15.
 Art. 54
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 giugno 199615 concernente il controllo degli espianti è abrogata.
+L’ordinanza del 26 giugno 199616 concernente il controllo degli espianti è abrogata.
 Art. 55
 
 Modifica del diritto vigente
@@ -1364,10 +1364,10 @@ Disposizioni transitorie
 
 dell’entrata in vigore della presente ordinanza, possono essere proseguite fino alla
 seguente modifica essenziale del protocollo delle sperimentazioni o fino alla scadenza dell’autorizzazione, ma al più tardi fino al 1° luglio 2012, secondo le disposizioni
-dell’ordinanza del 26 giugno 199616 concernente il controllo degli espianti.
-2 …17
+dell’ordinanza del 26 giugno 199617 concernente il controllo degli espianti.
+2 …18
 
-Art. 56a18
+Art. 56a19
 
 Disposizione transitoria della modifica del 10 settembre 2008
 
@@ -1381,10 +1381,15 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
 15
+
 16
 17
 18
+19
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 [RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
 [RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
 Abrogato dal n. I dell’O del 10 set. 2008, con effetto dal 15 ott. 2008 (RU 2008 4461).
@@ -1396,7 +1401,7 @@ Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 20
 
 Medicina e dignità umana
 
-Allegato 119
+Allegato 120
 (art. 7, 27, 29 cpv. 1 lett. a e 51 cpv. 3)
 
 Direttive
@@ -1405,24 +1410,24 @@ Direttive
 Numero II 1 e 2 nonché numero III A–C delle Direttive medico-etiche
 dell’Accademia svizzera delle scienze mediche concernenti l’accertamento
 della morte nel contesto del trapianto di organi, nella versione del 24 maggio
-201120.
+201121.
 
 2.
 
 Direttive della Buona prassi clinica della Conferenza internazionale di
-armonizzazione, nella versione del 10 giugno 199621 (Direttive ICH).
+armonizzazione, nella versione del 10 giugno 199622 (Direttive ICH).
 
 3.
 
 Direttive della World Marrow Donor Association nella versione del
-1° novembre 200822.
+1° novembre 200823.
 
-19
 20
-
 21
 
 22
+
+23
 
 20
 
@@ -1442,16 +1447,16 @@ dal sito Internet www.bag.admin.ch/transplantation/.
 Ordinanza sui trapianti
 
 810.211
-Allegato 223
+Allegato 224
 (art. 13, 14 cpv. 1 e 2, 16 lett. d, 17 lett. b, 18 lett. b e 34 lett. b)
 
 Norme internazionali concernenti la sicurezza e la garanzia
 della qualità nell’impiego di organi, tessuti e cellule
 La guida del Consiglio d’Europa concernente la sicurezza e la garanzia della qualità
-di organi, tessuti e cellule nella versione del 200924 è applicabile come segue:
+di organi, tessuti e cellule nella versione del 200925 è applicabile come segue:
 
-23
 24
+25
 
 1.
 
@@ -1477,35 +1482,35 @@ Divisione biomedicina, 3003 Berna.
 
 Medicina e dignità umana
 
-Allegato 325
+Allegato 326
 (art. 14 cpv. 2)
 
 Norme internazionali della Buona prassi di fabbricazione
 Quali norme della Buona prassi di fabbricazione (Good Manufacturing Practice;
 GMP) sono applicabili le seguenti disposizioni:
 
-25
 26
-
 27
 
 28
+
+29
 
 22
 
 1.
 
-Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200326, che stabilisce le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
+Direttiva 2003/94/CE della Commissione, dell’8 ottobre 200327, che stabilisce le linee direttrici delle buone prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione;
 
 2.
 
 Guida per la Buona prassi di fabbricazione, medicinali per uso umano e
 medicamenti per uso veterinario della Commissione europea (EudraLex,
-volume 4)27;
+volume 4)28;
 
 3.
 
-Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197028 per il riconoscimento reciproco delle ispezioni
+Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione dell’8 ottobre 197029 per il riconoscimento reciproco delle ispezioni
 concernenti la fabbricazione dei prodotti farmaceutici, nella versione del
 gennaio 2009.
 
@@ -1527,7 +1532,7 @@ richiamato dal sito Internet www.samw.ch > Rubrica Etica > Direttive.
 Ordinanza sui trapianti
 
 810.211
-Allegato 429
+Allegato 430
 (art. 14 cpv. 3)
 
 Norme internazionali concernenti l’utilizzazione
@@ -1535,21 +1540,21 @@ di cellule staminali del sangue
 Quali norme per l’impiego di cellule staminali del sangue sono applicabili le
 seguenti disposizioni:
 
-29
 30
-
 31
+
+32
 
 1.
 
 norme internazionali concernenti il prelievo, la preparazione e il trapianto di
-cellule staminali ematopoietiche, quarta versione dell’ottobre 200830;
+cellule staminali ematopoietiche, quarta versione dell’ottobre 200831;
 
 2.
 
 norme internazionali concernenti il prelievo, la preparazione, l’analisi, la
 conservazione, la selezione e la consegna di sangue del cordone ombelicale,
-nella versione del dicembre 200831.
+nella versione del dicembre 200832.
 
 Nuovo testo giusta il n. I cpv. 2 dell’O del DFI del 12 gen. 2010, in vigore dal
 1° feb. 2010 (RU 2010 373).
@@ -1567,7 +1572,7 @@ visionato gratuitamente presso l’Ufficio federale della sanità pubblica, Divi
 
 Medicina e dignità umana
 
-Allegato 532
+Allegato 533
 (art. 14 cpv. 3, 23 cpv. 2)
 
 Valutazione dell’idoneità alla donazione, esclusione dalla
@@ -1606,7 +1611,7 @@ un’esclusione:
 2. nel caso di donatori di cornea che soffrono di affezioni maligne,
 purché non si tratti di persone affette da retinoblastoma, da neoplasie ematologiche o da tumori maligni del fondo dell’occhio.
 
-32
+33
 
 24
 
@@ -1916,9 +1921,9 @@ Allegato 7
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…33
+…34
 
-33
+34
 
 30
 
