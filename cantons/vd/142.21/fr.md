@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "142.21"
 title: "LOI sur l'aide aux requérants d'asile et à certaines catégories d'étrangers"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/103806fa-cc31-4b83-8dc3-69f3aab18aab/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d31543a2-a174-4270-a223-2aea04f53da1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23805"
 format: "portal-html"
 ---
@@ -21,7 +21,7 @@ LE GRAND CONSEIL DU CANTON DE VAUD
 
 vu la loi fédérale sur l'asile[^1] et ses ordonnances d'application
 
-vu la législation fédérale en matière d'étrangers
+vu la législation fédérale en matière d'étrangers[^2]
 
 vu le projet de loi présenté par le Conseil d'Etat
 
@@ -38,7 +38,7 @@ décrète
 - la création et le financement de l'organisme chargé d'octroyer cette aide ;
 - la transmission de données entre les autorités et organismes d'application de la LAsi.
 
-###### Art. 2 Chanp d'application personnel[^2]
+###### Art. 2 Champ d'application personnel[^3]
 
 <sup>1</sup> La présente loi s'applique
 
@@ -58,7 +58,7 @@ décrète
 - Mineur non accompagné : demandeur d'asile n'ayant pas atteint l'âge de la majorité et dont le représentant légal ne se trouve pas sur territoire suisse ;
 - Assistance : aide ordinaire prodiguée conformément à l'article 80 LAsi[^1] et aux dispositions de la présente loi ;
 - Normes d'assistance : Principes de base sur lesquels se fonde l'octroi de l'assistance aux personnes qui y ont droit en vertu de la LAsi et de la présente loi ;
-- Aide d'urgence : aide minimale au sens des articles 12 de la Constitution fédérale , 33 et 34 de la Constitution du 14 avril 2003 , dont le contenu est défini par la loi sur l'action sociale vaudoise[^3] .
+- Aide d'urgence : aide minimale au sens des articles 12 de la Constitution fédérale[^4] , 33 et 34 de la Constitution du 14 avril 2003[^5] , dont le contenu est défini par la loi sur l'action sociale vaudoise[^6] .
 
 # Titre II Autorités compétentes
 
@@ -68,7 +68,7 @@ décrète
 
 <sup>1</sup> Le Grand Conseil vote la subvention cantonale octroyée à l'Etablissement cantonal pour l'accueil des requérants d'asile (ci-après : l'établissement) dans le cadre du budget de l'Etat.
 
-###### Art. 5 Conseil d'Etat[^4]
+###### Art. 5 Conseil d'Etat[^7]
 
 <sup>1</sup> Le Conseil d'Etat :
 
@@ -86,7 +86,7 @@ décrète
 - aide et conseil en vue du retour;
 - établissement et renouvellement des autorisations de prise d'emploi et des pièces de légitimation pour les demandeurs d'asile.
 
-<sup>2</sup> Le département assume les tâches du bureau de coordination au sens de l'article 4 de l'ordonnance 2 sur l'asile relative au financement[^5] . Dans ce cadre, il établit la facturation des frais remboursés par la Confédération, perçoit et répartit les forfaits versés par cette dernière et négocie la convention de subventionnement conclue avec l'établissement.
+<sup>2</sup> Le département assume les tâches du bureau de coordination au sens de l'article 4 de l'ordonnance 2 sur l'asile relative au financement[^8] . Dans ce cadre, il établit la facturation des frais remboursés par la Confédération, perçoit et répartit les forfaits versés par cette dernière et négocie la convention de subventionnement conclue avec l'établissement.
 
 <sup>3</sup> Le département décide de l'octroi de l'aide d'urgence aux personnes qui séjournent illégalement sur territoire vaudois.
 
@@ -116,7 +116,7 @@ décrète
 
 <sup>1</sup> L'établissement est un établissement autonome de droit public doté de la personnalité juridique.
 
-###### Art. 10 Missions[^6]
+###### Art. 10 Missions[^9]
 
 <sup>1</sup> L'établissement octroie l'assistance aux demandeurs d'asile et aux mineurs non accompagnés.
 
@@ -167,7 +167,7 @@ décrète
 
 <sup>1</sup> Une Convention collective de travail régit les rapports de travail au sein de l'établissement.
 
-<sup>2</sup> Pour les points non réglés par ladite convention, le Code des obligations[^7] est applicable au titre de droit cantonal supplétif.
+<sup>2</sup> Pour les points non réglés par ladite convention, le Code des obligations[^10] est applicable au titre de droit cantonal supplétif.
 
 ###### Art. 17 Secret de fonction
 
@@ -183,7 +183,7 @@ décrète
 
 <sup>1</sup> L'établissement pourvoit à sa propre organisation.
 
-<sup>2</sup> Il adopte pour ce faire un ou plusieurs règlements internes[^8] , approuvés par le Conseil d'Etat.
+<sup>2</sup> Il adopte pour ce faire un ou plusieurs règlements internes[^11] , approuvés par le Conseil d'Etat.
 
 # Titre III Assistance aux demandeurs d'asile
 
@@ -210,7 +210,7 @@ décrète
 
 <sup>2</sup> Sur cette base, le département édicte des directives permettant d'établir l'assistance octroyée dans chaque cas, en tenant compte de la situation du bénéficiaire.
 
-###### Art. 22 Obligation de renseigner[^9]
+###### Art. 22 Obligation de renseigner[^12]
 
 <sup>1</sup> Les bénéficiaires de l'assistance sont tenus de fournir des renseignements complets sur leur situation personnelle et financière et d'autoriser l'autorité compétente à prendre des informations à leur sujet. Ils doivent signaler sans retard tout changement de leur situation pouvant entraîner la réduction ou la suppression de l'assistance.
 
@@ -230,9 +230,9 @@ décrète
 
 <sup>3</sup> Lorsqu'il constate que des prestations ont été fournies indûment, l'établissement fixe le montant à restituer et le réclame, par voie de décision, auprès de la personne concernée.
 
-<sup>4</sup> La décision entrée en force de l'établissement est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^10] .
+<sup>4</sup> La décision entrée en force de l'établissement est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^13] .
 
-###### Art. 25 Prescription[^11]
+###### Art. 25 Prescription[^14]
 
 <sup>1</sup> L'obligation de restitution se prescrit par dix ans à compter du jour où la dernière prestation a été fournie.
 
@@ -240,7 +240,7 @@ décrète
 
 ###### Art. 26
 
-<sup>1</sup> ...[^12]
+<sup>1</sup> ...
 
 ###### Art. 27 Subrogation
 
@@ -252,7 +252,7 @@ décrète
 
 ### Section I Hébergement
 
-###### Art. 28 Principe[^13]
+###### Art. 28 Principe[^15]
 
 <sup>1</sup> Les demandeurs d'asile sont en principe hébergés dans des centres d'accueil ou dans des appartements.
 
@@ -270,7 +270,7 @@ décrète
 
 <sup>2</sup> La décision fixe le lieu, le début et la fin de l'hébergement, ainsi que ses modalités.
 
-###### Art. 31 Prolongation de l'hébergement et expulsion[^14]
+###### Art. 31 Prolongation de l'hébergement et expulsion[^16]
 
 <sup>1</sup> Lorsque l'assistance prend fin, l'établissement peut, par décision et moyennant indemnité, prolonger la durée de l'hébergement jusqu'à trois mois.
 
@@ -278,7 +278,7 @@ décrète
 
 ###### Art. 32 Contrôle
 
-<sup>1</sup> Pendant toute la durée de l'hébergement, l'établissement veille à ce que l'utilisation des locaux qu'il met à disposition soit conforme à la législation en matière d'aménagement du territoire et des constructions[^15] , ainsi qu'à la décision d'hébergement. A cet effet, il est habilité à effectuer des contrôles.
+<sup>1</sup> Pendant toute la durée de l'hébergement, l'établissement veille à ce que l'utilisation des locaux qu'il met à disposition soit conforme à la législation en matière d'aménagement du territoire et des constructions[^17] , ainsi qu'à la décision d'hébergement. A cet effet, il est habilité à effectuer des contrôles.
 
 <sup>2</sup> Des visites non annoncées des locaux sont possibles.
 
@@ -296,11 +296,11 @@ décrète
 
 <sup>1</sup> Le département en charge de la santé conclut des conventions avec un ou plusieurs assureurs concernant l'affiliation à l'assurance-maladie et accidents des demandeurs d'asile partiellement ou totalement assistés.
 
-<sup>2</sup> A défaut de convention, il veille à affilier les demandeurs d'asile auprès d'un ou plusieurs assureurs autorisés à pratiquer dans le canton au sens de l'article 13 de la loi fédérale sur l'assurance-maladie[^16] .
+<sup>2</sup> A défaut de convention, il veille à affilier les demandeurs d'asile auprès d'un ou plusieurs assureurs autorisés à pratiquer dans le canton au sens de l'article 13 de la loi fédérale sur l'assurance-maladie[^18] .
 
 <sup>3</sup> Il peut confier l'affiliation et la gestion des dossiers qui en découlent à un tiers.
 
-###### Art. 35 Mutations et annonces de sinistres[^17]
+###### Art. 35 Mutations et annonces de sinistres[^19]
 
 <sup>1</sup> L'établissement représente les demandeurs d'asile dans le système d'affiliation de l'assurance-maladie obligatoire. A ce titre, il doit veiller à ce que ces derniers soient assurés et annoncer à l'assureur ou au tiers désigné conformément à l'article précédent toutes les mutations des situations ayant un impact sur les conditions d'assurance, ainsi que les cas d'accident survenus au sein de la population qu'elle assiste.
 
@@ -367,25 +367,25 @@ décrète
 
 <sup>1</sup> Sous réserve des dispositions du présent titre, les mineurs non accompagnés ont droit aux mêmes prestations d'assistance que les demandeurs d'asile.
 
-###### Art. 45 Hébergement[^18]
+###### Art. 45 Hébergement[^20]
 
-<sup>1</sup> L'établissement gère, en conformité avec les exigences de la convention internationale relative aux droits de l'enfant, des structures adaptées à la prise en charge des mineurs non accompagnés placés par l'Office du tuteur général, quel que soit leur statut.
+<sup>1</sup> L'établissement gère, en conformité avec les exigences de la convention internationale relative aux droits de l'enfant[^21] , des structures adaptées à la prise en charge des mineurs non accompagnés placés par l'Office des curatelles et tutelles professionnelles, quel que soit leur statut.
 
-###### Art. 46 Collaboration avec le département en charge de la protection de la jeunesse[^19]
+###### Art. 46 Collaboration avec le département en charge de la protection de la jeunesse[^22]
 
-<sup>1</sup> Dans l'exécution de sa mission d'assistance à l'égard des mineurs non accompagnés, l'établissement collabore avec l'Office du tuteur général et le département en charge de la protection de la jeunesse.
+<sup>1</sup> Dans l'exécution de sa mission d'assistance à l'égard des mineurs non accompagnés, l'établissement collabore avec l'Office des curatelles et tutelles professionnelles et le département en charge de la protection de la jeunesse[^23] .
 
-###### Art. 47 Mesures tutélaires[^20]
+###### Art. 47 Mesures de protection[^24]
 
-<sup>1</sup> Le département annonce sans délai à l'autorité tutélaire compétente l'arrivée d'un mineur non accompagné dans le canton. Il en informe l'Office du tuteur général.
+<sup>1</sup> Le département annonce sans délai à l'autorité de protection de l'enfant compétente l'arrivée d'un mineur non accompagné dans le canton. Il en informe l'Office des curatelles et tutelles professionnelles.
 
 ###### Art. 48 Loi sur la protection des mineurs
 
-<sup>1</sup> Pour le surplus, la loi sur la protection des mineurs[^21] est applicable aux mineurs non accompagnés.
+<sup>1</sup> Pour le surplus, la loi sur la protection des mineurs[^25] est applicable aux mineurs non accompagnés.
 
-# Titre V Aide aux personnes séjournant illégalement sur territoire vaudois[^22]
+# Titre V Aide aux personnes séjournant illégalement sur territoire vaudois[^26]
 
-###### Art. 49 Principe[^23]
+###### Art. 49 Principe[^27]
 
 <sup>1</sup> Les personnes séjournant illégalement sur territoire vaudois ont droit à l'aide d'urgence, si elles se trouvent dans une situation de détresse et ne sont pas en mesure de subvenir à leur entretien.
 
@@ -494,9 +494,9 @@ décrète
 
 <sup>4</sup> Le déficit du fonds est supporté par l'Etat, en sus de la subvention annuelle.
 
-###### Art. 63 Participation des communes[^24]
+###### Art. 63 Participation des communes[^28]
 
-<sup>1</sup> Les dépenses et revenus engagés pour l'hospitalisation des personnes qui bénéficient de l'aide d'urgence au titre de la présente loi sont répartis entre l'Etat et les communes selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^25] .
+<sup>1</sup> Les dépenses et revenus engagés pour l'hospitalisation des personnes qui bénéficient de l'aide d'urgence au titre de la présente loi sont répartis entre l'Etat et les communes selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^29] .
 
 # Titre VIII Contrôle
 
@@ -519,21 +519,21 @@ décrète
 
 ###### Art. 66 Suppression, réduction et restitution de la subvention cantonale
 
-<sup>1</sup> L'article 30 de la loi sur les subventions[^26] n'est pas applicable à la subvention octroyée à l'établissement.
+<sup>1</sup> L'article 30 de la loi sur les subventions[^30] n'est pas applicable à la subvention octroyée à l'établissement.
 
 # Titre IX Transmission de données personelles
 
-###### Art. 67 Accès[^27]
+###### Art. 67 Accès[^31]
 
 <sup>1</sup> Dans le cadre de l'exécution des tâches qui lui sont confiées par la présente loi, l'établissement a accès aux données gérées par les autorités fédérales et cantonales concernant les personnes auxquelles il apporte aide d'urgence ou assistance.
 
 <sup>2</sup> Ces données demeurent la propriété exclusive des autorités dont elles émanent.
 
-###### Art. 68 Traitement des données[^28]
+###### Art. 68 Traitement des données[^32]
 
 <sup>1</sup> Les données transmises à l'établissement en vertu de l'article 67 sont traitées confidentiellement.
 
-<sup>2</sup> Pour le surplus, la loi sur les fichiers informatiques et la protection des données personnelles[^29] est applicable au traitement des données transmises à l'établissement.
+<sup>2</sup> Pour le surplus, la loi sur les fichiers informatiques et la protection des données personnelles[^33] est applicable au traitement des données transmises à l'établissement.
 
 # Titre X Sanctions et voies de droit
 
@@ -549,11 +549,11 @@ décrète
 
 <sup>1</sup> L'établissement est compétent pour prononcer les sanctions prévues à l'article précédent.
 
-###### Art. 71 Contravention[^30]
+###### Art. 71 Contravention[^34]
 
 <sup>1</sup> Celui qui contrevient aux dispositions de la présente loi ou de ses dispositions d'exécution est passible d'une amende de dix mille francs au plus.
 
-<sup>2</sup> Ces infractions sont réprimées conformément à la loi sur les contraventions[^31] .
+<sup>2</sup> Ces infractions sont réprimées conformément à la loi sur les contraventions[^35] .
 
 ## Chapitre II Voies de droit
 
@@ -565,15 +565,15 @@ décrète
 
 <sup>3</sup> Le directeur statue à bref délai sur l'opposition.
 
-###### Art. 73 Recours au département[^32]
+###### Art. 73 Recours au département[^36]
 
 <sup>1</sup> Les décisions sur opposition rendues par le directeur de l'établissement peuvent faire l'objet d'un recours au département.
 
 <sup>2</sup> …
 
-###### Art. 74 Procédure[^33]
+###### Art. 74 Procédure[^37]
 
-<sup>1</sup> Au surplus, la loi sur la procédure administrative[^34] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
+<sup>1</sup> Au surplus, la loi sur la procédure administrative[^38] est applicable aux décisions rendues en vertu de la présente loi, ainsi qu'aux recours contre dites décisions.
 
 # Titre XI Dispositions transitoires et finales
 
@@ -596,43 +596,43 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte, conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Loi sur l’asile du 26.06.1998 (RS 142.31)
-[^2]: Historique: Modif. 5 du 26.11.2019 (Introduction Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
-[^3]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^4]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
-[^5]: Ordonnance 2 du 11.08.1999 sur l'asile relative au financement (RS 142.312)
-[^6]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
-[^7]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^8]: Il s'agit d'un règlement du 7 janvier 2010 d'organisation de l'Etablissement vaudois d'accueil des migrants, approuvé par le Conseil d'Etat dans sa séance du 17 mars 2010 et disponiible auprès du Service de la population.
-[^9]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Introduction Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
-[^10]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^11]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
-[^12]: L'art. 26 a été annulé par arrêt de la Cour constitutionnellle du 14.09.2006 (FAO 22.09.2006 ; CCST.2006.004).
-[^13]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022) / Modif. 6 du 25.03.2025 (Modification Al. 2; entrée en vigueur au 01.07.2025; Introduction Al. 2, a-b; entrée en vigueur au 01.07.2025; Modification Al. 3-4; entrée en vigueur au 01.07.2025; Modification Al. 4, a-b; entrée en vigueur au 01.07.2025; Introduction Al. 4, c; entrée en vigueur au 01.07.2025; Introduction Al. 4bis; entrée en vigueur au 01.07.2025; Modification Al. 7; entrée en vigueur au 01.07.2025; Introduction Al. 7bis,9; entrée en vigueur au 01.07.2025)
-[^14]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
-[^15]: Voir l'ensemble de la section 700
-[^16]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^17]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
-[^18]: Historique: Modif. 4 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^19]: Historique: Modif. 4 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^20]: Historique: Modif. 4 du 29.05.2012 (Modification Art. 47; entrée en vigueur au 01.01.2013)
-[^21]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
-[^22]: Historique: Modif. 5 du 26.11.2019 (Modification ; entrée en vigueur au 01.01.2022)
-[^23]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
-[^24]: Historique: Modif. 3 du 15.06.2010 (Modification Art. 63; entrée en vigueur au 01.01.2011)
-[^25]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-[^26]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^27]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
-[^28]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
-[^29]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^30]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022; Modification tArt; entrée en vigueur au 01.01.2022; Modification Al. 1-2; entrée en vigueur au 01.01.2022)
-[^31]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^32]: Historique: Modif. 2 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^33]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Art. 74; entrée en vigueur au 01.01.2009)
-[^34]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^35]: Code des obligations du 30 mars 1911, RS 220
-[^36]: Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)
-[^37]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^38]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^39]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^40]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[^41]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+[^3]: Historique: Modif. 5 du 26.11.2019 (Introduction Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^4]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^5]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^6]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^7]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^8]: Ordonnance 2 du 11.08.1999 sur l'asile relative au financement (RS 142.312)
+[^9]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^10]: Code des obligations du 30 mars 1911, RS 220
+[^11]: Il s'agit d'un règlement du 7 janvier 2010 d'organisation de l'Etablissement vaudois d'accueil des migrants, approuvé par le Conseil d'Etat dans sa séance du 17 mars 2010 et disponiible auprès du Service de la population.
+[^12]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Introduction Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^13]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^14]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^15]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022) / Modif. 6 du 25.03.2025 (Modification Al. 2; entrée en vigueur au 01.07.2025; Introduction Al. 2, a-b; entrée en vigueur au 01.07.2025; Modification Al. 3-4; entrée en vigueur au 01.07.2025; Modification Al. 4, a-b; entrée en vigueur au 01.07.2025; Introduction Al. 4, c; entrée en vigueur au 01.07.2025; Introduction Al. 4bis; entrée en vigueur au 01.07.2025; Modification Al. 7; entrée en vigueur au 01.07.2025; Introduction Al. 7bis,9; entrée en vigueur au 01.07.2025)
+[^16]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^17]: Voir l'ensemble de la section 700
+[^18]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^19]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^20]: Historique: Modif. 4 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^21]: Convention des Nations Unies du 20.11.1989 relative aux droits de l'enfant (RS 0.107)
+[^22]: Historique: Modif. 4 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^23]: Voir l'organigramme de l'Etat de Vaud
+[^24]: Historique: Modif. 4 du 29.05.2012 (Modification Art. 47; entrée en vigueur au 01.01.2013)
+[^25]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
+[^26]: Historique: Modif. 5 du 26.11.2019 (Modification ; entrée en vigueur au 01.01.2022)
+[^27]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Modification Al. 1; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^28]: Historique: Modif. 3 du 15.06.2010 (Modification Art. 63; entrée en vigueur au 01.01.2011)
+[^29]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^30]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^31]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^32]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Abrogation tArt; entrée en vigueur au 01.01.2022; Abrogation Al. 1-2; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022)
+[^33]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^34]: Historique: Modif. 5 du 26.11.2019 (Introduction Art. 2, Al. 1, 6; entrée en vigueur au 01.01.2022; Introduction Art. 5, Al. 1, Tiret 5; entrée en vigueur au 01.01.2022; Introduction Art. 10, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 18a; entrée en vigueur au 01.01.2022; Introduction Art. 22, Al. 1bis,1quater,1ter,3,4; entrée en vigueur au 01.01.2022; Introduction Art. 22a; entrée en vigueur au 01.01.2022; Introduction Art. 22b; entrée en vigueur au 01.01.2022; Introduction Art. 25, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 28, Al. 3-8; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3; entrée en vigueur au 01.01.2022; Introduction Art. 51a; entrée en vigueur au 01.01.2022; Introduction Art. 68a; entrée en vigueur au 01.01.2022; Introduction Art. 68b; entrée en vigueur au 01.01.2022; Introduction Art. 68c; entrée en vigueur au 01.01.2022; Introduction Art. 68d; entrée en vigueur au 01.01.2022; Modification tArt; entrée en vigueur au 01.01.2022; Modification Al. 1-2; entrée en vigueur au 01.01.2022)
+[^35]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^36]: Historique: Modif. 2 du 28.10.2008 (Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^37]: Historique: Modif. 1 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 2 du 28.10.2008 (Modification Art. 74; entrée en vigueur au 01.01.2009)
+[^38]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^39]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^40]: L'art. 26 a été annulé par arrêt de la Cour constitutionnellle du 14.09.2006 (FAO 22.09.2006 ; CCST.2006.004).
+[^41]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
