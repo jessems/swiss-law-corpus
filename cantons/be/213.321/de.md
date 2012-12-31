@@ -1,135 +1,100 @@
 ---
 jurisdiction: "BE"
 number: "213.321"
-title: "Verordnung über die Vormundschaftspflege in der Burgergemeinde Bern und ihren burgerlichen Korporationen"
+title: "Verordnung über die Organisation der Oberwaisenkammer"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/121555/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/253435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21969"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-213.321
-16. März 2005
+Verordnung über die Organisation der Oberwaisenkammer \* (OWKV)
 
-Verordnung
-über die Vormundschaftspflege in der Burgergemeinde Bern und
-ihren burgerlichen Korporationen
+vom 16.03.2005 (Stand 01.01.2013)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 28 und 30 Absatz 2 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des
-Schweizerischen Zivilgesetzbuches (EG ZGB [BSG 211.1]),
-auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
+gestützt auf Artikel 52 Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)[^1],
+
+auf Antrag der Justiz-, Gemeinde- und Kirchendirektion, \*
+
 beschliesst:
 
-Art. 1
-Burgerliche Vormundschaftsbehörden
-1 Die Burgergemeinde Bern und ihre burgerlichen Korporationen bestimmen in ihren
+###### Art. 1 \*…
 
-Organisationsreglementen die für ihre Burgerinnen und Burger mit Wohnsitz im Kanton Bern zuständigen
-Vormundschaftsbehörden.
-2 Diesen stehen die gleichen Rechte und Pflichten zu wie den ordentlichen Vormundschaftsbehörden.
+###### Art. 2 \* Oberwaisenkammer 1. Aufgaben
 
-Art. 2
-Oberwaisenkammer
-1. Aufgaben
-1 Die Oberwaisenkammer ist an Stelle der Regierungsstatthalterin oder des Regierungsstatthalters die
+<sup>1</sup> Die Oberwaisenkammer entscheidet an Stelle der Regierungsstatthalterinnen und Regierungsstatthalter über Beschwerden gegen Verfügungen der Sozialhilfebehörden der Burgergemeinde Bern sowie ihrer Zünfte und Gesellschaften.
 
-erstinstanzliche Aufsichtsbehörde für die Vormundschaftsbehörden der Burgergemeinde Bern und ihre
-burgerlichen Korporationen.
-2 Ihr stehen unter Vorbehalt von Artikel 6 alle Aufgaben zu, welche durch die eidgenössische und
+###### Art. 3 2. Wahl und Organisation
 
-kantonale Gesetzgebung der erstinstanzlichen Aufsichtsbehörde zugewiesen werden.
-Art. 3
-2. Wahl und Organisation
-1 Der Regierungsrat wählt auf unverbindlichen Vorschlag des Kleinen Burgerrates aus den
+<sup>1</sup> Der Regierungsrat wählt auf unverbindlichen Vorschlag des Kleinen Burgerrates aus den Stimmberechtigten der Burgergemeinde Bern auf eine Amtsdauer von vier Jahren die Präsidentin oder den Präsidenten, zwei Mitglieder sowie zwei Ersatzmitglieder. \*
 
-Stimmberechtigten der Burgergemeinde Bern auf eine Amtsdauer von vier Jahren die Präsidentin oder
-den Präsidenten, vier Mitglieder sowie zwei Ersatzmitglieder.
-2 Der Regierungsrat wählt auf unverbindlichen Vorschlag der Oberwaisenkammer aus den
+<sup>2</sup> Der Regierungsrat wählt auf unverbindlichen Vorschlag der Oberwaisenkammer aus den Stimmberechtigten der Burgergemeinde Bern auf eine Amtsdauer von vier Jahren die Sekretärin oder den Sekretär.
 
-Stimmberechtigten der Burgergemeinde Bern auf eine Amtsdauer von vier Jahren die Sekretärin oder den
-Sekretär.
-3 Die Oberwaisenkammer wählt aus ihrer Mitte die Vizepräsidentin oder den Vizepräsidenten.
+<sup>3</sup> Die Oberwaisenkammer wählt aus ihrer Mitte die Vizepräsidentin oder den Vizepräsidenten.
 
-Art. 4
-3. Beschlussfassung
-1 Die Oberwaisenkammer kann gültig verhandeln und beschliessen, wenn wenigstens drei Mitglieder
+###### Art. 4 3. Beschlussfassung
 
-anwesend sind.
-2 Die Präsidentin oder der Präsident entscheidet über den Beizug von Ersatzmitgliedern.
-3 Über vorsorgliche Massnahmen und betreffend die aufschiebende Wirkung von Beschwerden
+<sup>1</sup> Die Oberwaisenkammer kann gültig verhandeln und beschliessen, wenn wenigstens drei Mitglieder anwesend sind.
 
-entscheidet die Präsidentin oder der Präsident.
-Art. 5
-4. Entschädigungen
-Die Burgergemeinde Bern bestimmt die Entschädigung der Mitglieder und der Sekretärin oder des
-Sekretärs.
+<sup>2</sup> Die Präsidentin oder der Präsident entscheidet über den Beizug von Ersatzmitgliedern.
 
-Art. 6
-Regierungsstatthalterin oder Regierungsstatthalter
-Der Regierungsstatthalterin oder dem Regierungsstatthalter bleiben im Bereiche der burgerlichen
-Vormundschaftspflege die folgenden Zuständigkeiten der erstinstanzlichen Aufsichtsbehörde vorbehalten:
-a
+<sup>3</sup> Über vorsorgliche Massnahmen und betreffend die aufschiebende Wirkung von Beschwerden entscheidet die Präsidentin oder der Präsident.
 
-Entgegennahme und Prüfung des Antrages auf Entmündigung sowie Anhörung der zu
-bevormundenden Person (Art. 31 und 32 EG ZGB [BSG 211.1]),
+###### Art. 5 4. Entschädigungen
 
-b
+<sup>1</sup> Die Burgergemeinde Bern bestimmt die Entschädigung der Mitglieder und der Sekretärin oder des Sekretärs.
 
-Entmündigung bei unwidersprochenem Antrag und auf eigenes Begehren (Art. 32 und 33 EG
-ZGB),
+###### Art. 6 \*…
 
-c
+###### Art. 7 Regierungsrat und Obergericht \*
 
-Überweisung der Akten an das Regionalgericht [Fassung vom 27. 10. 2010] bei bestrittenem
-Antrag auf Entmündigung (Art. 34 EG ZGB),
+<sup>1</sup> Die Oberwaisenkammer steht unter der Aufsicht des Regierungsrates.
 
-d
+<sup>2</sup> Ist streitig, ob die Regierungsstatthalterin bzw. der Regierungsstatthalter oder die Oberwaisenkammer zuständig ist, entscheidet das Obergericht über die Zuständigkeit. \*
 
-Vollziehung und Veröffentlichung der Bevormundung sowie Zustimmung zum Verzicht darauf
-(Art. 38 EG ZGB und Art. 375 des Schweizerischen Zivilgesetzbuches [ZGB [SR 210]]),
+###### Art. 8 Aufhebung eines Erlasses
 
-e
+<sup>1</sup> Die Verordnung des Regierungsrates vom 10. November 1911 betreffend die burgerliche Vormundschaftspflege in der Stadt Bern (BSG 213.311) wird aufgehoben.
 
-Beschränkung der Handlungsfähigkeit (Art. 40 EG ZGB und Art. 395 ZGB),
+###### Art. 9 Inkrafttreten
 
-f
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 2005 in Kraft.
 
-Aufhebung der Entmündigung (Art. 40 EG ZGB und Art. 433 ZGB),
+Bern, 16. März 2005 Im Namen des Regierungsrates Die Präsidentin: Egger-Jenzer Der Staatsschreiber: Nuspliger
 
-g
-
-Aufhebung der Beiratschaft (Art. 40 EG ZGB und Art. 439 Abs. 3 ZGB),
-
-h
-
-Verhaftung eines säumigen Vormundes und Beschlagnahme seines Vermögens (Art. 47 EG
-ZGB).
-
-h
-Art. 7
-Regierungsrat und Obergericht [Fassung vom 29. 10. 2008]
-1 Die Oberwaisenkammer steht unter der Aufsicht des Regierungsrates.
-2 Ist streitig, ob die Regierungsstatthalterin bzw. der Regierungsstatthalter oder die Oberwaisenkammer
-
-zuständig ist, entscheidet das Obergericht über die Zuständigkeit. [Fassung vom 29. 10. 2008]
-Art. 8
-Aufhebung eines Erlasses
-Die Verordnung des Regierungsrates vom 10. November 1911 betreffend die burgerliche
-Vormundschaftspflege in der Stadt Bern (BSG 213.311) wird aufgehoben.
-Art. 9
-Inkrafttreten
-Diese Verordnung tritt am 1. Juni 2005 in Kraft.
-Bern, 16. März 2005
-Im Namen des Regierungsrates
-Die Präsidentin: Egger-Jenzer
-Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 26. April 2005
-Anhang
-16.3.2005 V
-BAG 05–24, in Kraft am 1. 6. 2005
-Änderungen
-29.10.2008 V
-BAG 08–122, in Kraft am 1. 1. 2009
-27.10.2010 V
-BAG 10–108, in Kraft am 1. 1. 2011
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 16.03.2005 | 01.06.2005 | Erlass | Erstfassung | 05-24 |
+| 29.10.2008 | 01.01.2009 | Art. 7 | Titel geändert | 08-122 |
+| 29.10.2008 | 01.01.2009 | Art. 7 Abs. 2 | geändert | 08-122 |
+| 27.10.2010 | 01.01.2011 | Art. 6 | geändert | 10-108 |
+| 24.10.2012 | 01.01.2013 | Erlasstitel | geändert | 12-97 |
+| 24.10.2012 | 01.01.2013 | Ingress | geändert | 12-97 |
+| 24.10.2012 | 01.01.2013 | Art. 1 | aufgehoben | 12-97 |
+| 24.10.2012 | 01.01.2013 | Art. 2 | geändert | 12-97 |
+| 24.10.2012 | 01.01.2013 | Art. 3 Abs. 1 | geändert | 12-97 |
+| 24.10.2012 | 01.01.2013 | Art. 6 | aufgehoben | 12-97 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.03.2005 | 01.06.2005 | Erstfassung | 05-24 |
+| Erlasstitel | 24.10.2012 | 01.01.2013 | geändert | 12-97 |
+| Ingress | 24.10.2012 | 01.01.2013 | geändert | 12-97 |
+| Art. 1 | 24.10.2012 | 01.01.2013 | aufgehoben | 12-97 |
+| Art. 2 | 24.10.2012 | 01.01.2013 | geändert | 12-97 |
+| Art. 3 Abs. 1 | 24.10.2012 | 01.01.2013 | geändert | 12-97 |
+| Art. 6 | 27.10.2010 | 01.01.2011 | geändert | 10-108 |
+| Art. 6 | 24.10.2012 | 01.01.2013 | aufgehoben | 12-97 |
+| Art. 7 | 29.10.2008 | 01.01.2009 | Titel geändert | 08-122 |
+| Art. 7 Abs. 2 | 29.10.2008 | 01.01.2009 | geändert | 08-122 |
+
+[^1]: BSG 860.1
