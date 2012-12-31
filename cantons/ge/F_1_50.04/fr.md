@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.04"
 title: "Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/170192/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/170193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30920"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ c) détenues à titre extraditionnel;
 d) détenues sur ordre des autorités fédérales.
 3 Exceptionnellement, elle peut accueillir :
 a) des adolescents à la demande du Tribunal des mineurs; (7)
-b) des condamnés autres que les personnes mentionnées à l’alinéa 2, lettre a.
+b) des condamnés autres que les personnes mentionnées à l’alinéa 2, lettre a;
 c) des détenus à la demande de l’autorité d’un autre canton et avec l’accord du directeur.
 4 Demeurent réservées les dispositions sur l’exécution des arrêts répressifs, sur l’exécution des peines d’arrêts et d’emprisonnement par journées séparées et sous forme de semidétention.
 Art. 2 Mandat et ordre d’écrou
@@ -56,8 +56,8 @@ Art. 5 Accès aux différents quartiers
 1 L’accès du quartier des femmes est interdit aux hommes et celui des hommes interdit aux femmes.
 2 Sont réservés les besoins de la sécurité et les nécessités du service.
 Art. 6 Personnes étrangères à l’établissement
-1 Sous réserve des visites officielles et des cas prévus par le présent règlement, l'accès de la prison est interdit aux personnes qui lui sont étrangères. Le directeur de l'office
-pénitentiaire ou le directeur de la prison peuvent autoriser une personne en mesure de justifier d'un intérêt légitime à visiter l'établissement.(3)
+1 Sous réserve des visites officielles et des cas prévus par le présent règlement, l'accès de la prison est interdit aux personnes qui lui sont étrangères. Le directeur général de l'office
+cantonal de la détention ou le directeur de la prison peuvent autoriser une personne en mesure de justifier d'un intérêt légitime à visiter l'établissement.(8)
 2 Les visites ont lieu sous la conduite d’un fonctionnaire de la prison désigné par le directeur. Aucun contact avec les détenus n’est permis.
 Art. 7 Respect des règles en vigueur dans l’établissement
 1 Les personnes admises à pénétrer dans l’établissement, notamment les visiteurs et les avocats, justifient de leur identité.
@@ -87,8 +87,8 @@ a) les prévenus;
 b) les condamnés;
 c) les adolescents.
 Art. 14 Classement
-1 La direction donne au personnel les ordres relatifs au classement des détenus. Demeurent réservées les instructions spéciales émanant de la direction de l'office pénitentiaire ou de
-l'autorité judiciaire.(3)
+1 La direction donne au personnel les ordres relatifs au classement des détenus. Demeurent réservées les instructions spéciales émanant de la direction générale de l'office cantonal
+de la détention ou de l'autorité judiciaire.(8)
 
 2 En règle générale et indépendamment des dispositions de l’article 13, le classement s’effectue d’après l’âge des détenus, la gravité et la nature des actes qui leur sont imputés.
 Art. 15 Locaux de détention
@@ -190,9 +190,9 @@ Art. 39 Visites interdites
 Art. 40 Correspondance
 1 Sous réserve de dispositions particulières de l’autorité compétente, la correspondance des détenus n’est, en règle générale, pas limitée.
 2 L’utilisation de papier à lettre personnel est autorisée. L’établissement fournit papier et enveloppes aux détenus qui en font la demande.
-3 Le courrier expédié et reçu par les détenus est contrôle par l'autorité dont ils dépendent. Il peut également être contrôlé par le directeur de la prison. Le courrier partant doit être remis
-ouvert. Demeure réservé le droit du détenu de correspondre librement avec son avocat de même que de s'adresser au directeur de la prison, au directeur de l'office pénitentiaire, au
-service médical, au magistrat dont il dépend, au conseil supérieur de la magistrature, au département ou à la commission des visiteurs officiels du Grand Conseil.(3)
+3 Le courrier expédié et reçu par les détenus est contrôlé par l'autorité dont ils dépendent. Il peut également être contrôlé par le directeur de la prison. Le courrier partant doit être remis
+ouvert. Demeure réservé le droit du détenu de correspondre librement avec son avocat de même que de s'adresser au directeur de la prison, au directeur général de l'office cantonal
+de la détention, au service médical, au magistrat dont il dépend, au conseil supérieur de la magistrature, au département ou à la commission des visiteurs officiels du Grand Conseil.(8)
 4 Les lettres contenant des appréciations ou des indications inconvenantes sur l’établissement et le personnel ne sont ni expédiées, ni délivrées.
 5 En principe, la correspondance entre personnes détenues à Champ-Dollon n’est pas autorisée.
 6 L’autorité compétente apprécie s’il y a lieu de transmettre la correspondance échangée entre détenus et personnes libérées ou détenues ailleurs.
@@ -201,8 +201,9 @@ Art. 41 Marchandises
 2 Les colis doivent être remis ou adressés à l’établissement avec l’indication de l’expéditeur, sous peine d’être refusés.
 
 Chapitre X Discipline et sanctions
-Art. 42(3) Devoir général
-Les détenus doivent observer les dispositions du présent règlement, les instructions du directeur de l'office pénitentiaire, les ordres du directeur et des fonctionnaires de la prison.
+Art. 42(8) Devoir général
+Les détenus doivent observer les dispositions du présent règlement, les instructions du directeur général de l'office cantonal de la détention, les ordres du directeur et des
+fonctionnaires de la prison.
 Art. 43(6)
 Art. 44 Attitude des détenus
 En toute circonstance, les détenus doivent observer une attitude correcte à l’égard du personnel de la prison, des autres personnes incarcérées et des tiers.
@@ -229,8 +230,8 @@ d) suppression de l’usage des moyens audiovisuels pour 15 jours au plus;
 e) privation de travail;
 f) placement en cellule forte pour 5 jours au plus.
 4 Les sanctions prévues à l’alinéa 3, lettres a à f, peuvent être cumulées. (4)
-5 Le directeur de l'office pénitentiaire peut ordonner, sur proposition du directeur de la prison, le placement en cellule forte pour 10 jours au plus. Le détenu placé en cellule forte peut
-en tout temps faire appel au service médical.(3)
+5 Le directeur général de l'office cantonal de la détention peut ordonner, sur proposition du directeur de la prison, le placement en cellule forte pour 10 jours au plus. Le détenu placé
+en cellule forte peut en tout temps faire appel au service médical.(8)
 6 La direction tient un registre des placements en cellule forte.
 7 Demeure réservée l’application des lois pénales en cas de crime, délit ou contravention.
 
@@ -241,9 +242,9 @@ Tant que le prévenu n’a pas été entendu par le Ministère public, et sauf o
 Art. 49(7) Régime normal
 Après avoir été entendu par le Ministère public, et sauf ordre contraire de ce dernier, le prévenu est soumis au régime normal de la détention.
 Art. 50(1) Sécurité renforcée
-1 Le procureur général, le directeur de l'office pénitentiaire et le directeur de la prison sont compétents pour interdire la détention en commun si elle présente des inconvénients ou des
+1 Le procureur général, le directeur général de l'office cantonal de la détention et le directeur de la prison sont compétents pour interdire la détention en commun si elle présente des
 
-risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective.(7)
+inconvénients ou des risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective.(8)
 2 La décision de placement en régime de sécurité renforcée peut être ordonnée pour une durée de 6 mois au maximum; elle peut être renouvelée aux mêmes conditions.
 Art. 51 Travail et rémunération
 1 Sauf ordre contraire de l’autorité compétente, le prévenu peut, sur demande, être affecté à un travail dans les ateliers ou les services généraux de l’établissement ou en cellule, sous
@@ -256,8 +257,8 @@ De 18 heures à 7 heures, les violons du Palais de Justice sont une annexe de la
 Chapitre II Condamnés
 Art. 52(1) Régime
 1 Les condamnés sont soumis au régime normal de la détention et bénéficient, sous réserve de la place disponible, d’une cellule individuelle.
-2 Le directeur de l'office pénitentiaire ou le directeur de la prison sont compétents pour ordonner le placement du condamné en régime de sécurité renforcée lorsque le régime normal
-de la détention présente des inconvénients ou des risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective.(3)
+2 Le directeur général de l'office cantonal de la détention ou le directeur de la prison sont compétents pour ordonner le placement du condamné en régime de sécurité renforcée
+lorsque le régime normal de la détention présente des inconvénients ou des risques, notamment pour ce qui concerne la sauvegarde de la sécurité collective. (8)
 3 La décision de placement en régime de sécurité renforcée peut être ordonnée pour une durée de 6 mois au maximum; elle peut être renouvelée aux mêmes conditions.
 Art. 53 Travail et rémunération
 1 Dans la mesure des places disponibles, les condamnés sont astreints au travail.
@@ -284,12 +285,12 @@ Art. 57 Appel d’urgence
 Art. 58 Requêtes
 1 Lorsqu’un détenu a une requête ou une remarque à formuler, il s’adresse au personnel.
 2 Si un différend subsiste, la direction en est saisie.
-Art. 59(7) Pétitions, plaintes et dénonciations
-En tout temps, le détenu peut adresser sous pli fermé une pétition, une plainte ou une dénonciation au directeur de l'office pénitentiaire, au directeur de la prison, au magistrat dont il
-dépend, au Ministère public, au chef du département ou à la commission des visiteurs officiels du Grand Conseil.
-Art. 60(7) Recours
-Un recours peut être formé auprès de la chambre administrative de la Cour de justice contre toute sanction prononcée par le directeur de l'office pénitentiaire ou le directeur de la
-prison.
+Art. 59(8) Pétitions, plaintes et dénonciations
+En tout temps, le détenu peut adresser sous pli fermé une pétition, une plainte ou une dénonciation au directeur général de l'office cantonal de la détention, au directeur de la prison, au
+magistrat dont il dépend, au Ministère public, au chef du département ou à la commission des visiteurs officiels du Grand Conseil.
+Art. 60(8) Recours
+Un recours peut être formé auprès de la chambre administrative de la Cour de justice contre toute sanction prononcée par le directeur général de l'office cantonal de la détention ou le
+directeur de la prison.
 
 Titre V Grâce et libération conditionnelle
 Art. 61 Recours en grâce
@@ -302,9 +303,9 @@ s’entretient avec chaque condamné et prépare le dossier nécessaire à l’e
 3 Le directeur est tenu de signaler au chef du département tout cas qui n’aurait pas été examiné dans le délai prescrit par le code pénal suisse.
 
 Titre VI Dispositions finales et transitoires
-Art. 63(3) Instructions complémentaires
-Le directeur de l'office pénitentiaire et le directeur de la prison édictent, sur la base du présent règlement, les instructions complémentaires nécessaires. Les ordres de service du
-directeur de la prison sont transmis au directeur de l'office pénitentiaire.
+Art. 63(8) Instructions complémentaires
+Le directeur général de l'office cantonal de la détention et le directeur de la prison édictent, sur la base du présent règlement, les instructions complémentaires nécessaires. Les ordres
+de service du directeur de la prison sont transmis au directeur de l'office cantonal de la détention.
 Art. 64 Clause abrogatoire
 Le règlement sur le régime intérieur de la prison de Champ-Dollon, du 28 novembre 1977, est abrogé.
 Art. 65 Entrée en vigueur
@@ -336,6 +337,7 @@ Entrée en vigueur
 29.07.2005
 07.10.2009
 06.04.2011
+19.12.2012
 
 27.04.2000
 09.05.2002
@@ -343,6 +345,7 @@ Entrée en vigueur
 06.08.2005
 31.10.2009
 14.04.2011
+01.01.2013
 
 Modifications :
 1. n.t. : 8/1, 10/1, 12/1, 26/4, 28, 30/2, 50, 52;
@@ -353,3 +356,4 @@ a. : 27/2
 5. n. : 51A
 6. a. : 43
 7. n.t. : cons., 1/3a, 36/1, 37/3, 48, 49, 50/1, 54, 56/1, 59, 60
+8. n.t. : 6/1, 14/1, 40/3, 42, 47/5, 50/1, 52/2, 59, 60, 63
