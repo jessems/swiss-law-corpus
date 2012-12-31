@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.250"
 title: "Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien"
 lang: "de"
-version: "2012-03-25"
-source: "https://www.lexfind.ch/tolv/16573/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/16575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3838"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Aufnahme von Pflegekindern: Verordnung
 
 Verordnung über die Aufnahme von Kindern in Heimen und
 Pflegefamilien 1)
-Vom 9. September 1997 (Stand 25. März 2012)
+Vom 9. September 1997 (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 54 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 27. April 1911 2), erlässt in Ausführung der Bundesverordnung über die Aufnahme von Pflegekindern vom 19. Oktober
 1977 3) folgende Verordnung:
@@ -88,16 +88,13 @@ Das zuständige Departement fördert das Pflegekinderwesen im Sinne von Art. 3 A
 Kindern zur Pflege und zur Adoption (PAVO) und erlässt die entsprechenden Richtlinien und Weisungen.
 1
 
-§ 5.
+§ 5. 7)
 
 Rechtshilfe
 
 Die kantonalen Behörden und Amtsstellen leisten den zuständigen
-Institutionen Amts- und Rechtshilfe. Die Institutionen sind berechtigt, zum Wohl des Kindes insbesondere beim Gesundheitsamt 7) und
-der dazugehörenden Fachstelle für Alkohol- und Drogenfragen 8), bei
-der Psychiatrischen Universitäts-Poliklinik, bei der Psychiatrischen
-Universitätsklinik sowie bei der Vormundschaftsbehörde Auskünfte
-über Pflege- und Tageseltern einzuholen.
+Institutionen Amts- und Rechtshilfe. Die Institutionen sind berechtigt, zum Wohl des Kindes insbesondere bei den Gesundheitsdiensten
+und der dazugehörenden Abteilung Sucht, beim Kinder- und Jugenddienst, bei der Psychiatrischen Universitäts-Poliklinik, bei den Universitären Psychiatrischen Kliniken sowie bei der Kindes- und Erwachsenenschutzbehörde (KESB) Auskünfte über Pflege- und Tageseltern einzuholen.
 1
 
 § 6.
@@ -108,17 +105,15 @@ Für die Betreuung eines Kindes können gestützt auf die kantonale
 Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen (Kinderbetreuungsverordnung) Kantonsbeiträge beantragt werden.
 1
 
-§ 7.
+§ 7. 8)
 
 Auskunftspflicht und Aufsicht
 
 Eltern, Pflegeeltern oder Heimpersonal sind verpflichtet, den für die
-Aufsicht zuständigen Instanzen jederzeit die erforderlichen Auskünfte zu erteilen; Gefährdungen sind der Vormundschaftsbehörde zu
-melden.
-1
-
-§ 8.
-Die zuständigen Institutionen führen die in Art. 21 der Bundesverordnung verlangten Akten.
+Aufsicht zuständigen Instanzen jederzeit die erforderlichen Auskünfte zu erteilen; Gefährdungen sind der KESB oder gestützt auf § 8
+Abs. 2 der Verordnung zum Kindes- und Erwachsenenschutzgesetz
+dem Kinder- und Jugenddienst (KJD), wenn eine Hilfestellung auf
+freiwilliger Basis erbracht werden kann, zu melden.
 1
 
 § 3 Abs. 2 in der Fassung von § 33 Ziff. 4 der Informations- und Daten schutzverordnung (IDV) vom 9. 8. 2011 (wirksam seit 1. 1. 2012, SG
@@ -127,9 +122,13 @@ Die zuständigen Institutionen führen die in Art. 21 der Bundesverordnung verla
 § 4 geändert durch Abschnitt XII. der Tagesbetreuungsverordnung vom 23.
 12. 2003 (wirksam seit 1. 1. 2004, SG 815.110).
 7)
-§ 5: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000.
+§ 5 in der Fassung von § 40 Abs. 2 lit. d der Verordnung zum kantonalen
+Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013 (wirksam
+seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
 8)
-§ 5: Heutige Bezeichnung: Alkohol- und Suchtberatung.
+§ 7 in der Fassung von § 40 Abs. 2 lit. d der Verordnung zum kantonalen
+Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013 (wirksam
+seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
 5)
 
 2
@@ -137,6 +136,10 @@ Die zuständigen Institutionen führen die in Art. 21 der Bundesverordnung verla
 Aufnahme von Pflegekindern: Verordnung
 
 212.250
+
+§ 8.
+Die zuständigen Institutionen führen die in Art. 21 der Bundesverordnung verlangten Akten.
+1
 
 2. Familienpflege
 2.1. Allgemeine Bestimmungen
@@ -152,8 +155,8 @@ b)
 die Pflegeeltern und ihre Hausgenossen dürfen nicht an einer
 Krankheit leiden, welche die Gesundheit des Kindes gefährdet;
 c)
-die Pflegeeltern müssen in der Lage sein, für das leibliche und
-seelische Wohl des Kindes zu sorgen.
+die Pflegeeltern müssen in der Lage sein, für das leibliche
+und seelische Wohl des Kindes zu sorgen.
 2
 … 10)
 1
@@ -162,19 +165,6 @@ seelische Wohl des Kindes zu sorgen.
 § 10. 11)
 § 11. 12)
 § 12. 13)
-
-2.3. Wochen- und Dauerpflege
-§ 13.
-
-Bewilligungspflicht und -erteilung
-
-Bewilligungspflichtig ist die Aufnahme eines Kindes unter 16 Jahren.
-2
-Wer Kinder zur Wochen- oder Dauerpflege aufnimmt, unterliegt
-den Bestimmungen über die Heimpflege, wenn die Zahl der Kinder
-unter 16 Jahren – unter Einschluss der eigenen Kinder – fünf übersteigt. Das Erziehungsdepartement kann im Einzelfall Abweichungen
-von dieser Bestimmung bewilligen.
-1
 
 § 9 in der Fassung des RRB vom 15. 1. 2008 (wirksam seit 1. 1. 2008; publiziert am 19. 1. 2008).
 10)
@@ -196,12 +186,24 @@ von dieser Bestimmung bewilligen.
 
 Personen- und Familienrecht
 
+2.3. Wochen- und Dauerpflege
+§ 13.
+
+Bewilligungspflicht und -erteilung
+
+Bewilligungspflichtig ist die Aufnahme eines Kindes unter 16 Jahren.
+2
+Wer Kinder zur Wochen- oder Dauerpflege aufnimmt, unterliegt
+den Bestimmungen über die Heimpflege, wenn die Zahl der Kinder
+unter 16 Jahren – unter Einschluss der eigenen Kinder – fünf übersteigt. Das Erziehungsdepartement kann im Einzelfall Abweichungen
+von dieser Bestimmung bewilligen.
+3
 Die Bewilligung ist bei der für die Wochen- und Dauerpflege zuständigen Institution zu beantragen.
 4
 Wer gewöhnlichen Aufenthalt in der Schweiz hat und ein Kind, das
 noch nicht 18 Jahre alt ist, zur Adoption aufnehmen oder ein Kind,
 das noch nicht 18 Jahre alt ist, aus dem Ausland adoptieren will, be nötigt eine Bewilligung der zuständigen Behörde. 14)
-3
+1
 
 § 14.
 
@@ -226,8 +228,9 @@ vorliegt.
 3
 Das Erziehungsdepartement erteilt die Pflegeplatzbewilligung unter
 Vorbehalt der Erteilung einer Aufenthaltsbewilligung durch die
-kantonale Migrationsbehörde. Es leitet dazu die Bewilligung zusammen mit einem Bericht über das aufzunehmende Pflegekind und die
-gesamten Umstände an die Migrationsbehörde weiter.
+kantonale Migrationsbehörde. Es leitet dazu die Bewilligung
+zusammen mit einem Bericht über das aufzunehmende Pflegekind
+und die gesamten Umstände an die Migrationsbehörde weiter.
 4
 Die Migrationsbehörde entscheidet über die Aufenthaltsbewilligung
 oder beantragt beim Bundesamt für Migration die Zustimmung. Der
@@ -241,8 +244,20 @@ ein Konsultations- und Zustimmungsverfahren gemäss Art. 33 des
 Haager Kindesschutzübereinkommens (HKsÜ) zu prüfen.
 1
 
+§ 13 Abs. 4 in der Fassung des RRB vom 20. 3. 2012 (wirksam seit 25. 3.
+2012).
+15)
+§ 15 in der Fassung des RRB vom 20. 3. 2012 (wirksam seit 25. 3. 2012).
+14)
+
+4
+
+Aufnahme von Pflegekindern: Verordnung
+
 § 16.
 1
+
+212.250
 
 Inhalt der Bewilligung
 
@@ -260,19 +275,7 @@ die Wohnung,
 f)
 allfällige Bedingungen oder Auflagen.
 
-§ 13 Abs. 4 in der Fassung des RRB vom 20. 3. 2012 (wirksam seit 25. 3.
-2012).
-15)
-§ 15 in der Fassung des RRB vom 20. 3. 2012 (wirksam seit 25. 3. 2012).
-14)
-
-4
-
-Aufnahme von Pflegekindern: Verordnung
-
 § 17.
-
-212.250
 
 Eignungsbescheinigung 16)
 
@@ -319,14 +322,6 @@ Inhalt der Bewilligung
 Die Bewilligung hält fest:
 a)
 die Anzahl Plätze,
-b)
-das Alter der aufzunehmenden Kinder,
-c)
-die Räumlichkeiten,
-d)
-die zuständige Person, in der Regel die Heimleitung,
-e)
-allfällige Bedingungen oder Auflagen.
 
 § 17 Titel in der Fassung des RRB vom 20. 3. 2012 (wirksam seit 25. 3. 2012).
 § 17 Abs. 2 augehoben durch RRB vom 20. 3. 2012 (wirksam seit 25. 3.
@@ -339,8 +334,17 @@ allfällige Bedingungen oder Auflagen.
 5
 
 212.250
+b)
+c)
+d)
+e)
 
 Personen- und Familienrecht
+
+das Alter der aufzunehmenden Kinder,
+die Räumlichkeiten,
+die zuständige Person, in der Regel die Heimleitung,
+allfällige Bedingungen oder Auflagen.
 
 4. Gebühren
 § 22.
@@ -372,30 +376,31 @@ Aufhebung und Änderung bisherigen Rechts
 Mit der Wirksamkeit dieser Verordnung wird die Verordnung des
 Kantons Basel-Stadt über die Aufnahme von Pflegekindern vom 11.
 April 1978 aufgehoben.
-2
-In der Verordnung über Beiträge an die Betreuung von Kindern und
-Jugendlichen (Kinderbetreuungsverordnung) vom 25. Oktober
-1988 19) lautet § 15 neu: 20)
 1
-
-19)
-20)
 
 6
 
-SG 212.470.
-§ 26 Abs. 2: Diese Änderung wird hier nicht abgedruckt.
-
 Aufnahme von Pflegekindern: Verordnung
 
-§ 27.
-
 212.250
+
+In der Verordnung über Beiträge an die Betreuung von Kindern und
+Jugendlichen (Kinderbetreuungsverordnung) vom 25. Oktober
+1988 19) lautet § 15 neu: 20)
+2
+
+§ 27.
 
 Wirksamkeit
 
 Diese Verordnung ist zu publizieren; sie wird ab 1. Oktober 1997
 wirksam.
 1
+
+19)
+20)
+
+SG 212.470.
+§ 26 Abs. 2: Diese Änderung wird hier nicht abgedruckt.
 
 7
