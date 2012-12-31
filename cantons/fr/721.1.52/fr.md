@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.1.52"
 title: "Verordnung über das Pilzreservat La Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28835/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28837/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6103"
 format: "pdf"
 ---
@@ -16,7 +16,6 @@ du 14 décembre 2009
 concernant la réserve mycologique La Chanéaz, sur le
 territoire de la commune de Montagny, forêt domaniale de
 la Chanéaz
-
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 1er juillet 1966 sur la protection de la nature et du
 paysage ;
@@ -73,7 +72,6 @@ forêts,
 Arrête :
 Art. 1
 1 Est déclaré « réserve mycologique La Chanéaz » l'intérieur du périmètre
-
 de 3,6 ha de forêt sis au nord-est du point 574, dont le pourtour est délimité
 par les chemins forestiers. Les coordonnées centrales du périmètre sont :
 566.690/183.510.
@@ -83,6 +81,7 @@ mycologique » et comprenant un plan.
 symbioses entre forêt et champignons est mis en place et maintenu pour la
 durée de la réserve. Des visites régulières sont organisées, et une animation
 est assurée durant la saison des champignons.
+
 Art. 2
 1 A l'intérieur de la réserve, la cueillette, l'arrachage et la destruction des
 
@@ -90,7 +89,6 @@ champignons sont interdits.
 La réserve actuelle et ses anciennes placettes restent en tout temps
 accessibles à l'Institut fédéral de recherches sur la forêt, la neige et le
 paysage (WSL) pour ses travaux.
-
 2
 
 2
@@ -112,11 +110,13 @@ ordonnance.
 sentier didactique et dûment légitimées par le Service des forêts et de la
 faune.
 Art. 4
+La personne qui contrevient à l’une des interdictions énoncées dans
+l’article 2 est passible d’une amende, conformément aux dispositions du
+droit fédéral.
+2 La poursuite et le jugement de ces infractions ont lieu conformément à la
+loi sur la justice.
 1
 
-La personne qui contrevient à l'une des interdictions énoncées dans
-l'article 2 est passible d'une amende.
-2 La peine est prononcée par le préfet, conformément à la loi sur la justice.
 Art. 5
 L'arrêté du 12 octobre 1999 concernant la réserve mycologique La
 Chanéaz, sur le territoire de la commune de Montagny, forêt domaniale de
