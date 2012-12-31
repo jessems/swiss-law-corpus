@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.1"
 title: "Loi sur la police neuchâteloise"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57654/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/57661/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10914"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la police neuchâteloise (LPol)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre b, et 92, alinéa 1, de la Constitution de la
@@ -234,7 +234,7 @@ ou à des conditions supplémentaires se rapportant, notamment, à la formation,
 l'état de santé, aux aptitudes en particulier relationnelles, ainsi qu'aux
 connaissances linguistiques. Elle peut dépendre du résultat d'un examen ou
 d'un stage.
-
+Formation
 4)
 5)
 
@@ -245,8 +245,6 @@ Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
 3
 
 561.1
-Formation
-
 Art. 15 1Le département veille à ce que les agent-e-s de police et les
 assistant-e-s de sécurité publique disposent d’une formation adéquate et d’une
 instruction régulière.
@@ -418,8 +416,14 @@ la police judiciaire.
 
 Le Conseil d’Etat définit la structure hiérarchique de la police judiciaire.
 
+1bis. Composition
+
+Art. 26a12)
 8)
 
+1
+
+La police judiciaire est composée:
 er
 
 Teneur selon L du 28 janvier 2009 (FO 2009 N° 5) avec effet au 1 juillet 2009
@@ -436,14 +440,6 @@ Abrogé par L du 28 janvier 2009 (FO 2009 N° 5) avec effet au 1 juillet 2009
 5
 
 561.1
-1bis. Composition
-
-Art. 26a12)
-
-1
-
-La police judiciaire est composée:
-
 1. des membres officiers de la police neuchâteloise, qui ont qualité de
 membres officiers de la police judiciaire;
 2. des autres membres de la police neuchâteloise, qui sont les agents ou les
@@ -484,8 +480,9 @@ opérations auxquelles elle procède et sur les faits qui sont parvenus à sa
 connaissance dans l'exercice de ses fonctions.
 2
 
-Les auteurs de rapports et de dénonciations sont toutefois autorisés à
-témoigner devant les juridictions pénales du canton.
+Les auteurs de rapports et de dénonciations, ainsi que les agents ayant
+exécuté des actes d'enquête dans le cadre d'une même affaire, sont toutefois
+autorisés à témoigner devant les juridictions pénales du canton.
 3
 
 Le secret de fonction des membres de la police judiciaire ne peut être invoqué
@@ -529,7 +526,9 @@ er
 Teneur selon L du 28 janvier 2009 (FO 2009 N° 5) avec effet au 1 juillet 2009
 14)
 er
-Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+Introduit par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et modifié par
+er
+L du 6 novembre 2012 (FO 2012 N°46) avec effet au 1 janvier 2013
 15)
 er
 Teneur selon L du 28 janvier 2009 (FO 2009 N° 5) avec effet au 1 juillet 2009 et L du 27
@@ -568,7 +567,7 @@ a) de l'administration générale;
 b) de la comptabilité et de l'économat;
 c) des locaux, du mobilier, du matériel, de l'armement et des véhicules;
 d) des transmissions;
-e) des locaux, du matériel, de l'armement et des véhicules.
+e) abrogé.
 2
 
 Il collabore étroitement avec les différents services de la police neuchâteloise
@@ -593,12 +592,15 @@ particulières fixées par le Conseil d'Etat.
 
 Assermentation
 
-Art. 32 1Les membres de la police neuchâteloise prêtent serment de remplir
+Art. 32 Les membres de la police neuchâteloise prêtent serment de remplir
 fidèlement les devoirs de leur charge.
+
+1
+
 2
 
-Le ou la chef-fe du département procède à leur assermentation, en principe
-avant leur entrée en fonction.
+Le ou la chef-fe du département procède à leur assermentation, en principe avant leur
+entrée en fonction.
 Promotion et
 avancement
 
@@ -609,13 +611,17 @@ compte dans sa décision de la formation professionnelle, de l'expérience
 acquise, de la qualité et de l'efficacité du travail, de la capacité de chef-fe, de la
 conduite, des années de service et de l'âge de l'intéressé-e.
 
+Domicile
+
 17)
 
 er
 
 Introduit par L du 28 janvier 2009 (FO 2009 N° 5) avec effet au 1 juillet 2009
 er
-Teneur selon L du 28 janvier 2009 (FO 2009 N° 5) avec effet au 1 juillet 2009
+Teneur selon L du 28 janvier 2009 (FO 2009 N° 5) avec effet au 1 juillet 2009 et L du 6
+er
+novembre 2012 (FO 2012 N°46) avec effet au 1 janvier 2013
 19)
 er
 Introduit par L du 28 janvier 2009 (FO 2009 N° 5) avec effet au 1 juillet 2009
@@ -626,8 +632,6 @@ RSN 152.510
 7
 
 561.1
-Domicile
-
 Art. 34 1A condition que la marche du service ne soit pas perturbée, les
 membres de la police neuchâteloise peuvent choisir librement leur domicile en
 Suisse.
@@ -704,7 +708,8 @@ la présente loi, elles sont accomplies par la police neuchâteloise.
 Les interventions dans le domaine de la police judiciaire, de police-secours ou
 lors d’évènements extraordinaires et imprévisibles ne relèvent pas des tâches
 de police communale, mais de la seule compétence de la police neuchâteloise.
-
+Prestations
+gratuites
 21)
 
 8
@@ -714,9 +719,6 @@ er
 Teneur selon L du 28 janvier 2009 (FO 2009 N° 5) avec effet au 1 juillet 2009
 
 561.1
-Prestations
-gratuites
-
 Art. 41 1Dans le cadre des compétences que lui confère l'article 40, la police
 neuchâteloise fournit aux communes des prestations gratuites relevant du
 domaine de la police de circulation et de la police de proximité pour autant
@@ -787,8 +789,7 @@ en la matière et versées dans la caisse de l'Etat.
 Toutefois, les montants des amendes sont partagés par moitié entre l'Etat et
 la commune sur le territoire de laquelle la contravention a eu lieu, lorsque
 celle-ci a été dénoncée dans le cadre d'un contrat de prestations. Il en va de
-même lorsqu’elle est constatée par un ou une assistant-e de sécurité publique
-engagé-e par la commune.
+
 22)
 
 RSN 152.130
@@ -796,6 +797,8 @@ RSN 152.130
 9
 
 561.1
+même lorsqu’elle est constatée par un ou une assistant-e de sécurité publique
+engagé-e par la commune.
 3
 
 Les amendes pour les contraventions aux règlements communaux sont
@@ -839,6 +842,431 @@ des décisions prises.
 Le Grand Conseil est informé des activités déployées au niveau fédéral ou
 intercantonal dans le cadre des rapports de gestion annuels du Conseil d’Etat.
 
+CHAPITRE 5A23)
+Traitement des données par la police neuchâteloise
+Droit applicable
+
+Art. 49a24) 1Le traitement des données de police est régi par les dispositions
+du présent chapitre.
+2
+
+Les règles cantonales sur la protection des données s'appliquent pour le
+surplus.
+Principe et finalité
+
+Art. 49b25) 1La police neuchâteloise est habilitée à collecter et à traiter toutes
+les données nécessaires à l'accomplissement de ses tâches légales.
+2
+
+Les données concernant les convictions politiques, syndicales, morales,
+religieuses ou relatives à la santé ne peuvent être enregistrées que si elles
+sont en relation étroite avec la commission d'un crime ou d'un délit.
+Systèmes
+d'information
+
+Art. 49c26) 1La police neuchâteloise exploite des systèmes d'information
+relatifs à ses missions légales, soit notamment:
+23)
+
+er
+
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+25)
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+26)
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+24)
+
+10
+
+561.1
+Celles relevant de ses tâches de sécurité publique:
+a) la résolution des problèmes de sécurité locaux (police de proximité au sens
+strict);
+b) la gestion des situations d'urgence et d'assistance en cas de danger grave,
+d'accidents ou de catastrophes;
+c) la protection de l'Etat;
+d) la protection des personnes et des biens;
+e) la prévention et la répression des atteintes à l'ordre et à la sécurité publics;
+f) la surveillance, la régulation et la signalisation de la circulation routière,
+Celles relevant de ses tâches de police judiciaire:
+g) la prévention des infractions;
+h) la recherche et la répression des crimes, délits ou contraventions
+relevant du droit pénal fédéral, cantonal ou communal;
+i) la gestion des traces et des preuves;
+j) la gestion des données signalétiques des personnes;
+Celles relevant de ses tâches de police administrative:
+k) la gestion des armes, accessoires d'armes et munitions, ainsi que des
+explosifs;
+l) la gestion des autorisations en matière d'entreprises de sécurité privée;
+m) le contrôle et la surveillance des établissements publics;
+n) le contrôle et la surveillance des commerces;
+o) la gestion des permis de pêches;
+p) la notification des actes judiciaires, commandements de payer;
+q) le retrait des plaques minéralogiques.
+2
+
+La police neuchâteloise exploite des systèmes d'information, sans lien avec
+ses missions mais à des fins de gestion administrative.
+3
+
+Le-la commandant-e de la police neuchâteloise fixe par voie de directive
+l'étendue de l'accès des membres de la police aux différents systèmes
+d'information.
+4
+
+Les fichiers constitués aux fins d'enquête de police judiciaire peuvent, pour
+des raisons impérieuses liées à la protection des investigations de police, se
+voir attribuer un caractère confidentiel.
+5
+
+Le Conseil d'Etat détermine les conditions auxquelles les fichiers de police
+peuvent être considérés comme confidentiels.
+Définition des
+données de police
+
+Art. 49d27)
+
+1
+
+On entend par données de police toutes les informations:
+
+a) relatives à un crime, à un délit ou à une contravention relevant du droit
+pénal fédéral, cantonal ou communal;
+
+27)
+
+er
+
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+
+11
+
+561.1
+b) utiles à la prévention, à la répression des infractions, à la recherche de leur
+auteur ainsi qu'à la protection de l'Etat.
+2
+
+Le Conseil d'Etat édicte un catalogue des données pouvant constituer des
+données de police.
+Communication
+des données
+
+Art. 49e28) 1La police neuchâteloise est habilitée à transférer des données
+personnelles à toute autorité de poursuite pénale fédérale, cantonale,
+communale ou étrangère pour autant qu'une base légale le prévoie ou que la
+communication soit nécessaire à l'accomplissement des tâches de police.
+2
+
+Elle ne peut communiquer des informations à un autre département de
+l'administration cantonale ou à des tiers justifiant d'un intérêt légitime que si
+une base légale le prévoit ou moyennant l'autorisation du-de la commandant-e
+de la police neuchâteloise.
+3
+
+La police neuchâteloise peut autoriser d'autres autorités à accéder à toute ou
+partie des données qu'elle gère pour l'accomplissement de leurs tâches
+légales.
+Limites à la
+communication
+des données
+
+Art. 49f29) 1La communication de données peut être limitée, suspendue ou
+refusée, conformément aux règles cantonales sur la protection des données,
+lorsqu'elle est de nature à entraver l'action de la police, notamment pour
+prévenir la commission de crimes ou de délits ou encore pour permettre la
+recherche d'infractions et de leurs auteurs. Il en va de même lorsque la
+demande de renseignement est contraire à des intérêts prépondérants ou
+légitimes de tiers.
+2
+
+Si la communication est limitée, suspendue ou refusée, l'intéressé peut
+s'adresser à l'autorité de surveillance selon la procédure prévue par les règles
+cantonales sur la protection des données.
+Échange de
+données à des fins Art. 49g30) 1La police neuchâteloise peut échanger avec des autorités ou des tiers
+de prévention et
+privés justifiant d'un intérêt légitime toutes les données, y compris les données
+de détection des
+fiscales, nécessaires à prévenir la commission d'infractions graves ou à détecter celles
+infractions
+
+qui pourraient être commises.
+2
+
+Le destinataire des données transmises dans ce contexte s'engage, par écrit, auprès
+de la police à respecter les prescriptions cantonales en matière de protection des
+données, en particulier à ne pas divulguer les données transmises et à prendre toutes
+les mesures pour empêcher une utilisation contraire au but prévu.
+3
+
+Les données échangées sont détruites sitôt que les risques de commission
+d'infraction ont disparus.
+Droit d'accès aux
+données de police
+
+Art. 49h31) Les droits d'accès des particuliers aux données de police les
+concernant sont exercés selon les règles cantonales sur la protection des
+données, sauf dispositions contraires de la présente loi.
+
+Limitation du droit
+d'accès
+
+Art. 49i32) 1Outre les motifs prévus par les règles cantonales sur la protection
+des données, l'accès aux données de police est refusé ou restreint à l'égard du
+particulier qui en fait la demande lorsque cela est nécessaire pour:
+28)
+
+er
+
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+30)
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+31)
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+29)
+
+12
+
+561.1
+a) éviter de nuire aux déroulements d'enquêtes, de recherches ou de
+procédures judiciaires en cours,
+b) éviter de nuire à la prévention, la détection, à la recherche et à la poursuite
+d'infractions ou pour exécuter des sanctions pénales,
+c) assurer la protection de la sécurité publique,
+d) assurer la sûreté de l'Etat,
+e) assurer la protection des droits et libertés d'autrui.
+2
+
+Aucun droit d'accès n'est accordé aux fichiers auxquels il est attribué un
+caractère confidentiel au sens de l'article 49c alinéa 3 de la présente loi.
+3
+
+En cas de refus fondé sur l'alinéa 2 du présent article, le requérant peut
+s'adresser au préposé cantonal à la gestion de l'information, afin que celui-ci
+vérifie la légalité du fichier dont l'accès a été refusé.
+Protection de l'Etat Art. 49j33)
+
+1
+
+Dans les domaines touchant à la protection de l'Etat, les organes
+de police sont habilités à collecter, à traiter et à conserver des données
+concernant:
+a) l'incitation publique, la préparation et l'exécution d'actes terroristes;
+b) l'incitation publique, la préparation et l'exécution d'actes de violence motivés
+par des considérations de nature raciste, xénophobe, politique ou
+religieuse;
+c) la préparation et l'exécution
+démocratiques étrangers;
+
+d'actes
+
+subversifs
+
+contre
+
+des
+
+états
+
+d) les activités d'espionnage sur le territoire de la Confédération au profit d'un
+Etat étranger ou d'une entreprise étrangère;
+e) les activités déployées dans le contexte de la criminalité organisée, en
+particulier dans le cadre du trafic de drogues ou d'armes, dans le domaine
+économique et dans celui du blanchissage d'argent.
+2
+
+Les demandes d'enquêtes émanant des autorités fédérales, d'autres cantons
+ou de polices municipales compétentes dans le domaine de la protection de
+l'Etat doivent être adressées par écrit à l'organe de police désigné par le
+Conseil d'Etat qui a la compétence d'y donner suite ou non.
+3
+
+Si cet organe de police estime opportun de communiquer à la Confédération,
+à d'autres cantons ou à des polices municipales des données entrant dans le
+cadre de la protection de l'Etat, il en fait la demande écrite à l'organe de police
+désigné par le Conseil d'Etat qui prend la décision.
+4
+
+L'organe de police désigné par le Conseil d'Etat renseigne régulièrement ce
+dernier sur les demandes d'enquête et de communications de données qui lui
+sont adressées, ainsi que sur les décisions qu'il est amené à prendre. Il
+sollicite au besoin ses instructions.
+Vidéosurveillance
+
+Art. 49k34) 1La police neuchâteloise peut utiliser à des fins sécuritaires des
+systèmes de vidéosurveillance, dans les différents lieux suivants:
+a) aux accès de ses bâtiments,
+32)
+
+er
+
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+34)
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+33)
+
+13
+
+561.1
+b) dans les cellules détention de ses locaux,
+c) sur les axes routiers et tunnels du canton.
+2
+
+Les données recueillies par ces différents types de vidéosurveillance peuvent
+être ou non enregistrées et visionnées en direct sur un écran ou
+ultérieurement.
+3
+
+Les données recueillies dans le cadre de la surveillance des axes routiers et
+tunnels du canton sont enregistrées en boucle par période de 30 minutes.
+L'enregistrement continu n'est activé qu'en cas d'événements particuliers.
+Consultation
+
+Art. 49l35)
+données.
+
+1
+
+La police neuchâteloise est l'entité responsable du traitement des
+
+2
+
+Le-la commandant-e de la police neuchâteloise fixe par voie de directive le
+cercle des personnes autorisées à consulter les données.
+3
+
+Il ou elle veille au respect des mesures organisationnelles et techniques
+propres à assurer l'intégrité, la disponibilité et la confidentialité des données.
+4
+
+Il ou elle rend les décisions qui sont de la compétence du maître de fichier
+selon la législation en matière de protection des données et de transparence.
+Enregistrement
+des appels de
+détresse
+
+Art. 49m36) 1La police neuchâteloise peut enregistrer les appels de détresse
+gérés par sa centrale d'engagement et de transmission, à des fins probatoires,
+de compréhension, de formation, de contrôle qualité.
+2
+
+Les enregistrements sont conservés pendant un an, puis détruit à la fin de
+cette période.
+Prises d'images
+
+Art. 49n37) 1En cas de risque de graves troubles de l'ordre public, la police
+neuchâteloise peut filmer ou photographier des personnes ou des groupes de
+personnes et enregistrer leurs propos s'il y a de sérieuses raisons de penser
+que des actes punissables d’une certaine gravité pourraient être commis à
+l'encontre de personnes ou d'objets.
+2
+
+Les enregistrements d'images peuvent être conservés pour une durée
+maximale de 96 heures avant d'être effacés.
+3
+
+Ils ne peuvent être conservés au-delà de ce délai que dans l'intérêt d'une
+enquête policière en cours ou d'une procédure pénale ouverte.
+Conservation des
+données de police
+
+Art. 49o38) 1La police neuchâteloise peut conserver les données recueillies
+dans l'accomplissement de ses tâches, en vue de les réutiliser à des fins de
+police.
+2
+
+La durée de conservation peut varier en fonction des données concernées et
+du but de la conservation. Elle ne saurait toutefois excéder cinquante ans.
+3
+
+Le Conseil d'Etat définit la durée de conservation des différentes données de
+police en tenant compte de la nature des données et du but de la conservation.
+Effacement des
+données de police
+
+Art. 49p39) 1Les données qui ne sont plus nécessaires à l'accomplissement
+des tâches de la police neuchâteloise sont effacées.
+35)
+
+er
+
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+37)
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+38)
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+36)
+
+14
+
+561.1
+2
+
+La police neuchâteloise règle par le biais d'une directive interne les modalités
+ainsi que la procédure d'effacement de ses données.
+3
+
+Conformément aux règles cantonales sur la protection des données, toute
+personne mise formellement hors de cause peut demander, par écrit, à la
+police neuchâteloise la destruction des pièces du dossier, ainsi que
+l'effacement du matériel photographique et dactyloscopique recueilli.
+4
+
+Le-la commandant-e de la police, ou le collaborateur désigné par lui, ordonne
+l'exécution de l'effacement.
+5
+
+Aussi longtemps que la conservation des données représente un intérêt pour
+la poursuite pénale, le commandant en refuse la destruction.
+Destruction des
+données de police
+
+Art. 49q40)
+sont:
+
+1
+
+À l'échéance du délai de conservation, les données de police
+
+a) versées aux Archives de l'Etat selon les prescriptions de la loi sur les
+archives de l'Etat ou,
+b) détruites.
+2
+
+Le-la commandant-e de la police neuchâteloise peut, sur la base d'une
+analyse des circonstances d'un cas d'espèce, décider de prolonger la
+conservation des données échues pour une durée qu'il détermine. Celle-ci ne
+saurait toutefois dépasser le délai maximal prévu par la loi. La prolongation
+n'est pas renouvelable.
+3
+
+La prolongation est admise notamment:
+
+a) lorsque la conservation des données échues demeure nécessaire pour la
+prévention ou la poursuite d'infractions graves,
+b) lorsque la conservation se justifie en raison de motifs particuliers
+notamment d'ordre scientifiques, didactiques ou statistiques.
+4
+
+Le commandant de la police neuchâteloise informe le Conseil d'Etat des
+décisions de prolongation.
+
 CHAPITRE 6
 Principes régissant l'action de la police neuchâteloise
 Principe de légalité Art. 50
@@ -867,6 +1295,18 @@ la moins grave aux personnes et aux biens.
 
 Une mesure ne doit pas causer une atteinte disproportionnée par rapport au
 résultat recherché.
+39)
+40)
+
+er
+
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+
+15
+
+561.1
 3
 
 Une mesure doit être levée lorsque le but est atteint ou lorsqu'il se révèle
@@ -878,13 +1318,10 @@ Pour le surplus, le droit fédéral et le droit cantonal s’appliquent.
 Mode
 d'intervention
 
-10
-
 Art. 53 Les agent-e-s de la police neuchâteloise ainsi que les assistant-e-s de
 sécurité publique accomplissent leurs missions conformément aux dispositions
 légales et réglementaires applicables, ainsi qu'aux ordres de service.
 
-561.1
 Légitimation
 
 Art. 54 1Les agent-e-s de la police neuchâteloise et les assistant-e-s de
@@ -904,10 +1341,12 @@ sécurité publique peuvent faire usage de la force si une personne interpellée
 ou arrêtée leur résiste, ou s'il s'agit de garantir l'intégrité physique de cette
 dernière ou d'un tiers.
 
-Usage des armes
+Port et usage de
+l'arme
 
-Art. 56 1Les agent-e-s de la police neuchâteloise sont armé-e-s pour
-accomplir leur service.
+Art. 5641) 1Les agent-e-s de la police neuchâteloise sont armé-e-s pour
+accomplir leur service. Le-la commandant-e de la police neuchâteloise peut
+prévoir des exceptions pour certaines fonctions.
 2
 
 L'usage des armes doit être proportionné aux circonstances et n'est autorisé
@@ -917,7 +1356,7 @@ que comme ultime moyen de défense ou de contrainte.
 Le ou la commandant-e de la police neuchâteloise fixe les modalités de
 l’usage des armes dans un règlement sanctionné par le Conseil d’Etat, publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
-Détention dans les Art. 5723) 1Le personnel officier de police peut ordonner la détention d'une
+Détention dans les Art. 5742) 1Le personnel officier de police peut ordonner la détention d'une
 locaux de police
 personne dans les locaux de police:
 
@@ -934,6 +1373,20 @@ renvoi, d'expulsion ou d’extradition.
 Le personnel officier ou agent de police peut emmener une personne au poste
 de police lorsque les circonstances permettent de retenir qu'elle représente un
 danger pour l'intégrité physique d'autrui.
+
+41)
+42)
+
+16
+
+er
+
+Teneur selon L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011 et L du 2
+novembre 2010 (FO 2010 N° 45)
+
+561.1
 3
 
 La détention au motif que la personne représente un danger pour autrui ne
@@ -946,7 +1399,7 @@ périmètre en cas
 de violence
 a) généralités
 
-Art. 57a24) 1Le personnel officier de police peut expulser une personne de son
+Art. 57a43) 1Le personnel officier de police peut expulser une personne de son
 logement et de ses environs immédiats, et lui interdire l'accès à certains locaux
 et lieux pour une durée de dix jours au plus, si elle représente un danger
 sérieux pour l'intégrité physique ou psychique d'autrui.
@@ -954,20 +1407,6 @@ sérieux pour l'intégrité physique ou psychique d'autrui.
 
 Il communique par écrit à la personne expulsée la durée de la mesure, ainsi
 que les locaux et lieux concernés par l'interdiction, et la menace de la peine
-23)
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1
-novembre 2010 (FO 2010 N° 45)
-24)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45)
-
-er
-
-janvier 2011 et L du 2
-
-11
-
-561.1
 prévue par l'article 292 du code pénal suisse en cas d'insoumission à une
 décision de l'autorité.
 3
@@ -982,14 +1421,14 @@ Il communique une copie de la décision d'expulsion à la personne menacée.
 
 b) approbation
 
-Art. 57b25) 1Sur requête de la personne expulsée ou interdite, ou d'office en
+Art. 57b44) 1Sur requête de la personne expulsée ou interdite, ou d'office en
 cas de mesure prononcée pour une durée supérieure à quatre jours, le
 personnel officier de police transmet un exemplaire de la décision au Tribunal
 des mesures de contrainte pour approbation.
 
 c) prolongation
 
-Art. 57c26) 1S'il s'avère que la nécessité de la mesure se prolongera
+Art. 57c45) 1S'il s'avère que la nécessité de la mesure se prolongera
 vraisemblablement au-delà de la durée pour laquelle elle a été prise ou audelà de la durée qui est de sa compétence, le personnel officier de police en
 demande la prolongation au Tribunal des mesures de contrainte.
 2
@@ -998,7 +1437,7 @@ Le Tribunal des mesures de contrainte peut prolonger l'expulsion jusqu'à une
 durée totale de 20 jours.
 Procédure
 
-Art. 57d27) 1En matière de détention au motif que la personne représente un
+Art. 57d46) 1En matière de détention au motif que la personne représente un
 danger pour autrui, ainsi que d'expulsion et d'interdiction de périmètre, le
 Tribunal des mesures de contrainte applique la procédure prévue par le CPP
 en matière de détention provisoire.
@@ -1010,40 +1449,156 @@ recours à l'Autorité de recours en matière pénale.
 
 L'Autorité de recours en matière pénale applique la procédure prévue par le
 CPP en matière de recours.
-Prise d'images
+Art. 5847)
 
-Art. 58 1En cas de risque de graves troubles de l'ordre public, la police
-neuchâteloise peut filmer ou photographier des personnes ou des groupes de
-personnes et enregistrer leur propos s'il y a de sérieuses raisons de penser
-que des actes punissables d’une certaine gravité pourraient être commis à
-l'encontre de personnes ou d'objets.
+43)
+
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45)
+45)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45)
+46)
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45)
+47)
+er
+Abrogé par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+44)
+
+17
+
+561.1
+Mesures de
+protection en
+dehors de la
+procédure pénale
+
+Art. 58a48) 1La police neuchâteloise peut en tout temps ordonner les mesures
+qui lui paraissent adéquates pour la protection d'une personne en dehors d'une
+procédure pénale.
 2
 
-La police neuchâteloise détruit les images ainsi enregistrées dès qu'il est
-établi qu'elles ne seront pas utilisées pour la poursuite d'infractions commises
-à l'occasion de la réunion, mais au plus tard, si aucune enquête n'a été
-ouverte, trois mois après les événements.
+Pour bénéficier de cette protection, la personne ayant pris part à la procédure
+ou ses proches doivent être exposés à un danger sérieux menaçant leur vie ou
+leur intégrité corporelle ou à un autre inconvénient grave.
 
-CHAPITRE 7
+CHAPITRE 8
+Mesures d'investigation préliminaires
+Observation
+préventive
+
+Art. 58b49) 1Avant l'ouverture d'une instruction pénale par le ministère public,
+la police neuchâteloise peut observer secrètement des personnes, des choses
+et des lieux librement accessibles aux conditions suivantes:
+a) elle dispose de soupçons concrets laissant présumer qu'un crime ou un
+délit pourrait être commis et que
+b) d'autres mesures d'investigation n'ont aucune chance d'aboutir ou sont
+excessivement difficiles.
+2
+
+La poursuite d'une observation préventive au-delà d'un mois est soumise à
+l'autorisation du ministère public.
+3
+
+Au surplus, les articles 141 et 283 CPP s'appliquent par analogie.
+
+Utilisation des
+mesures
+techniques de
+surveillance
+
+Art. 58c50) Dans le cadre d'une observation préventive, les agents de la
+police neuchâteloise peuvent utiliser dans les lieux librement accessibles au
+public des dispositifs techniques aux fins:
+a) d'écouter ou d'enregistrer des conversations;
+b) d'effectuer des enregistrements vidéo;
+c) de localiser une personne ou une chose.
+
+Recherches
+préliminaires
+secrètes
+
+Art. 58d51) 1Avant l'ouverture d'une instruction pénale par le ministère public,
+la police neuchâteloise peut mener des recherches préliminaires secrètes aux
+conditions suivantes:
+a) elle dispose de soupçons concrets laissant présumer qu'un crime ou un
+délit pourrait être commis et que;
+b) d'autres mesures d'investigation n'ont aucune chance d'aboutir ou sont
+excessivement difficiles.
+2
+
+La poursuite de recherches préliminaires secrètes au-delà d'un mois est
+soumise à l'autorisation du ministère public.
+3
+
+Les agent-e-s affecté-e-s aux recherches préliminaires secrètes ne sont pas
+munis d'une identité d'emprunt. Leur véritable identité ainsi que leur fonction
+figurent dans les dossiers de la procédure et sont divulguées lors des
+auditions.
+4
+
+Au surplus, les articles 141 et 283 CPP s'appliquent par analogie.
+
+48)
+
+er
+
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+50)
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+51)
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+49)
+
+18
+
+561.1
+Investigations
+préliminaires
+secrètes
+
+Art. 58e52) 1Avant l'ouverture d'une instruction pénale par le ministère public,
+la police neuchâteloise peut ordonner une investigation préliminaire secrète
+aux conditions suivantes:
+a) elle dispose de soupçons concrets laissant présumer qu'un crime ou un
+délit pourrait être commis;
+b) la gravité ou la particularité de l'infraction justifie l'emploi de la méthode et
+que;
+c) d'autres mesures d'investigation n'ont aucune chance d'aboutir ou sont
+excessivement difficiles.
+2
+
+Le-la commandant-e de la police neuchâteloise peut doter les agents infiltrés
+d'une identité d'emprunt.
+3L'intervention d'agent-e-s infiltré-e-s requiert l'approbation du tribunal des
+mesures de contrainte. La demande doit intervenir, au plus tard, dans les 24
+heures après que l'investigation préliminaire secrète a été ordonnée.
+4
+
+Au surplus, les articles 141, 151 et 286 à 298 CPP s'appliquent par analogie.
+
+Protection des
+agents infiltrés
+
+Art. 58f53) 1La police neuchâteloise prend toutes les mesures nécessaires afin
+de protéger les agents infiltrés, en dehors de la procédure pénale.
+2
+
+Dans ce contexte, la police neuchâteloise peut dote les agents infiltrés d'une
+identité d'emprunt.
+
+CHAPITRE 754)
 Responsabilité – assistance de tiers – remboursement de frais
 Responsabilité
 
 Art. 59 L'Etat répond du dommage causé par les organes de la police
 neuchâteloise dans l'exercice de leurs fonctions, selon les dispositions de la loi
-
-25)
-
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45)
-27)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45)
-26)
-
-12
-
-561.1
 sur la responsabilité des collectivités publiques et de leurs agents, du 26 juin
-198928).
+198955).
+
 Assistance de tiers Art. 60
 
 Les tiers ayant prêté assistance à la police neuchâteloise dans
@@ -1070,6 +1625,23 @@ Les manifestations politiques autorisées sont exemptes d’émoluments.
 
 Le Conseil d'Etat arrête les modalités d'exécution, sur préavis du Conseil
 cantonal de sécurité publique.
+52)
+
+er
+
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+54)
+er
+Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1 janvier 2013
+55)
+RSN 150.10
+53)
+
+19
+
+561.1
 Dispositifs
 d'alarme
 
@@ -1079,7 +1651,7 @@ biens.
 
 CHAPITRE 8
 Procédure et voies de recours
-Procédure et voies Art. 6429) 1Les décisions prises par la police neuchâteloise en vertu de la
+Procédure et voies Art. 6456) 1Les décisions prises par la police neuchâteloise en vertu de la
 de recours
 présente loi peuvent faire l’objet d’un recours auprès du département.
 2
@@ -1109,16 +1681,6 @@ Délais
 
 Art. 66 1Au moment de l’entrée en vigueur de la présente loi, les communes
 ont un délai d’une année pour manifester leur intention de conclure un contrat
-28)
-29)
-
-RSN 150.10
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-
-13
-
-561.1
 de prestations avec la police neuchâteloise au sens de l’article 42. Passé ce
 délai, la prochaine échéance est fixée au 1er janvier 2011.
 2
@@ -1147,7 +1709,17 @@ personnel des polices communales.
 
 Jusqu’au moment de son transfert dans la police neuchâteloise, le personnel
 des polices communales demeure régi par la loi sur la police locale, du 23
-janvier 198930), ainsi que par les accords et modalités prévalant au 1er janvier
+
+56)
+
+20
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+
+561.1
+janvier 198957), ainsi que par les accords et modalités prévalant au 1er janvier
 2006, notamment en matière de police-secours.
 2. Formation
 nécessaire
@@ -1182,32 +1754,17 @@ Abrogation et
 modification du
 droit en vigueur
 
-Art. 7231)
+Art. 7258)
 
 1
 
 Sont abrogées:
 
-a) la loi sur la police cantonale, du 23 mars 198832);
-b) la loi sur la police locale, du 23 janvier 198933).
-
-30)
-
-RLN XIV 119
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-32)
-RLN XII 373
-33)
-RLN XIV 119
-31)
-
-14
-
-561.1
+a) la loi sur la police cantonale, du 23 mars 198859);
+b) la loi sur la police locale, du 23 janvier 198960).
 2
 
-La modification du droit en vigueur figure en annexe34).
+La modification du droit en vigueur figure en annexe61).
 
 Référendum
 
@@ -1225,227 +1782,308 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 18 avril 2007.
 L'entrée en vigueur est fixée avec effet au 1er septembre 2007.
 
-34)
+57)
 
+RLN XIV 119
+er
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+59)
+RLN XII 373
+60)
+RLN XIV 119
+61)
 Annexe non publiée au RSN, voir FO 2007 N° 15
+58)
 
-15
+21
 
 561.1
 LOI SUR LA POLICE NEUCHATELOISE
 TABLE DES MATIERES
 Articles
+
+22
+
 CHAPITRE 1
+
+Dispositions générales
+Mission générale ..............................................................................................
+1
+Surveillance .....................................................................................................
+2
+Conseil cantonal de sécurité publique .............................................................
+3
+Conseils régionaux de sécurité publique .........................................................
+4
+Missions de la police .......................................................................................
+5
+Police de proximité ..........................................................................................
+6
+Police de circulation .........................................................................................
+7
+Police-secours .................................................................................................
+8
+Police judiciaire ................................................................................................
+9
+Subsidiarité des compétences .........................................................................
+10
+Information .......................................................................................................
+11
+12
+Entreprises de sécurité ....................................................................................
 
 CHAPITRE 2
 
-CHAPITRE 3
-
-CHAPITRE 4
-16
-
-Dispositions générales
-Mission générale ................................................................................
-1
-Surveillance .......................................................................................
-2
-Conseil cantonal de sécurité publique ................................................
-3
-Conseils régionaux de sécurité publique ............................................
-4
-Missions de la police ..........................................................................
-5
-Police de proximité .............................................................................
-6
-Police de circulation ...........................................................................
-7
-Police-secours ....................................................................................
-8
-Police judiciaire ..................................................................................
-9
-Subsidiarité des compétences ............................................................
-10
-Information .........................................................................................
-11
-Entreprises de sécurité .......................................................................
-12
 Agent-e-s de police et assistant-e-s de sécurité
 publique
-Principe ..............................................................................................
+Principe ............................................................................................................
 13
-Conditions d'admission .......................................................................
+Conditions d'admission ....................................................................................
 14
-Formation ...........................................................................................
 15
+Formation .........................................................................................................
+
+CHAPITRE 3
+
 Organisation de la police neuchâteloise
-Principe ..............................................................................................
+Principe ............................................................................................................
 16
-Subordination .....................................................................................
+Subordination ...................................................................................................
 17
 Réquisition
-1. Principe .........................................................................................
+1. Principe .......................................................................................................
 18
-2. Exécution .......................................................................................
+2. Exécution ....................................................................................................
 19
-Organisation .......................................................................................
+Organisation ....................................................................................................
 20
-Comité de direction ............................................................................
+Comité de direction ..........................................................................................
 21
 Gendarmerie
-1. Organisation ..................................................................................
+1. Organisation ...............................................................................................
 22
-2. Unités opérationnelles ...................................................................
+2. Unités opérationnelles ................................................................................
 23
-Abrogé ...............................................................................................
+Abrogé .............................................................................................................
 24
-4. Missions et tâches .........................................................................
+4. Missions et tâches ......................................................................................
 25
 Police judiciaire
-1. Organisation ..................................................................................
+1. Organisation ...............................................................................................
 26
-1bis. Composition . ..............................................................................
+1bis. Composition . ...........................................................................................
 26a
 Orga
-2. Détachements ...............................................................................
+2. Détachements ............................................................................................
 27
-3. Brigades et services spécialisés ....................................................
+3. Brigades et services spécialisés ................................................................
 28
-3bis. Secret de fonction . .....................................................................
+3bis. Secret de fonction . ..................................................................................
 28a
 Orga
-4. Missions et tâches .........................................................................
+4. Missions et tâches ......................................................................................
 29
-L'Etat-major opérationnel ...................................................................
+L'Etat-major opérationnel .................................................................................
 29a
-Le service de planification et de l'information .....................................
+Le service de planification et de l'information ..................................................
 29b
-Le service de l'administration et de la gestion ....................................
+Le service de l'administration et de la gestion .................................................
 30
-Le service des ressources humaines .................................................
+Le service des ressources humaines ..............................................................
 30a
-Statut .................................................................................................
+Statut ...............................................................................................................
 31
-Assermentation ..................................................................................
+Assermentation ................................................................................................
 32
-Promotion et avancement ...................................................................
+Promotion et avancement ................................................................................
 33
-Domicile .............................................................................................
+Domicile ...........................................................................................................
 34
-Indemnités .........................................................................................
 35
+Indemnités .......................................................................................................
+
+CHAPITRE 4
+
 Tâches de police communale
+Principe ............................................................................................................
+36
+Partenariat .......................................................................................................
+37
+Exécution
+1. Principe .......................................................................................................
+38
+2. Par la commune .........................................................................................
+39
+3. Par la police neuchâteloise ........................................................................
+40
 
 561.1
-
+Prestations gratuites ........................................................................................
+41
+Contrats de prestations
+1. Principe .......................................................................................................
+42
+2. Rémunération .............................................................................................
+43
+3. Différend .....................................................................................................
+44
+Manifestations extraordinaires .........................................................................
+45
+46
+Amendes ..........................................................................................................
 CHAPITRE 5
+
+Collaboration
+Principes ..........................................................................................................
+47
+Conventions .....................................................................................................
+48
+49
+Entraide ...........................................................................................................
+
+CHAPITRE 5A
+
+Traitement des données par la police neuchâteloise
+49a
+Droit applicable .................................................................................................
+49b
+Principe et finalité .............................................................................................
+49c
+Systèmes d'information ....................................................................................
+49d
+Définition des données de police......................................................................
+49e
+Communication des données ...........................................................................
+49f
+Limites à la communication des données ........................................................
+Échange de données à des fins de prévention et de
+49g
+détection des infractions ...................................................................................
+49h
+Droit d'accès aux données de la police ............................................................
+49i
+Limitation du droit d'accès ................................................................................
+49j
+Protection de l'Etat ............................................................................................
+49k
+Vidéosurveillance..............................................................................................
+49l
+Consultation ......................................................................................................
+49m
+Enregistrement des appels de détresse ...........................................................
+49n
+Prises d'images ................................................................................................
+49o
+Conservation des données de police ...............................................................
+49p
+Effacement des données de police ..................................................................
+49q
+Destruction des données de police ..................................................................
 
 CHAPITRE 6
 
-Principe ..............................................................................................
-36
-Partenariat .........................................................................................
-37
-Exécution
-1. Principe .........................................................................................
-38
-2. Par la commune ............................................................................
-39
-3. Par la police neuchâteloise ............................................................
-40
-Prestations gratuites ...........................................................................
-41
-Contrats de prestations
-1. Principe .........................................................................................
-42
-2. Rémunération ................................................................................
-43
-3. Différend ........................................................................................
-44
-Manifestations extraordinaires ............................................................
-45
-Amendes ............................................................................................
-46
-Collaboration
-Principes ............................................................................................
-47
-Conventions .......................................................................................
-48
-Entraide ..............................................................................................
-49
 Principes régissant l'action de la police
 neuchâteloise
-Principe de légalité .............................................................................
+Principe de légalité ..........................................................................................
 50
-Clause générale de police ..................................................................
+Clause générale de police ...............................................................................
 51
-Principe de la proportionnalité ............................................................
+Principe de la proportionnalité .........................................................................
 52
-Mode d'intervention ............................................................................
+Mode d'intervention .........................................................................................
 53
-Légitimation ........................................................................................
+Légitimation .....................................................................................................
 54
-Usage de la force ...............................................................................
+Usage de la force .............................................................................................
 55
-Usage des armes ...............................................................................
+Usage des armes .............................................................................................
 56
-Détention dans les locaux de police ...................................................
+Détention dans les locaux de police ................................................................
 57
-Expulsion et interdiction de périmètre en cas de
-violence
-a) généralités .....................................................................................
+Expulsion et interdiction de périmètre en cas de violence
+a) généralités ..................................................................................................
 57a
-b) approbation ....................................................................................
+b) approbation .................................................................................................
 57b
-c) prolongation ...................................................................................
+c) prolongation ................................................................................................
 57c
-Procédure ..........................................................................................
+Procédure ........................................................................................................
 57d
-Prise d'images ....................................................................................
+Abrogé ..............................................................................................................
 58
+58a
+Mesures de protection en dehors de la procédure pénale ...............................
+
+CHAPITRE 8
+
+Mesures d'investigation préliminaires
+58b
+Observation préventive .....................................................................................
+58c
+Utilisation des mesures techniques de surveillance .........................................
+58d
+Recherches préliminaires secrètes ..................................................................
+
+23
+
+561.1
+58e
+Investigations préliminaires secrètes................................................................
+58f
+Protection des agents infiltrés ..........................................................................
+
+24
+
+CHAPITRE 7
 
 Responsabilité – assistance de tiers –
 remboursement de frais
-Responsabilité ....................................................................................
+Responsabilité .................................................................................................
 59
-Assistance de tiers .............................................................................
+Assistance de tiers ..........................................................................................
 60
-Récompense ......................................................................................
+Récompense ....................................................................................................
 61
-Remboursement des frais ..................................................................
+Remboursement des frais ...............................................................................
 62
-Dispositifs d'alarme ............................................................................
 63
-CHAPITRE 8 Procédures et voies de recours
-Procédures et voies de recours ..........................................................
+Dispositifs d'alarme ..........................................................................................
+
+CHAPITRE 8
+
+Procédures et voies de recours
 64
-CHAPITRE 9 Disposition pénale
-Port interdit de l'uniforme ....................................................................
+Procédures et voies de recours .......................................................................
+
+CHAPITRE 9
+
+Disposition pénale
 65
-CHAPITRE 10 Dispositions transitoires
-Délais .................................................................................................
+Port interdit de l'uniforme .................................................................................
+
+CHAPITRE 10
+
+Dispositions transitoires
+Délais ...............................................................................................................
 66
 Personnel
-1. Principe .........................................................................................
+1. Principe .......................................................................................................
 67
-2. Formation nécessaire ....................................................................
+2. Formation nécessaire .................................................................................
 68
-3. Rémunération ................................................................................
+3. Rémunération .............................................................................................
 69
-4. Caisse de pension .........................................................................
+4. Caisse de pension ......................................................................................
 70
-CHAPITRE 7
-
-17
-
-561.1
-5. Matériel ..........................................................................................
 71
-CHAPITRE 11 Dispositions finales
-Abrogation et modification du droit en vigueur ....................................
-72
-Référendum .......................................................................................
-73
-Promulgation et entrée en vigueur ......................................................
-74
+5. Matériel .......................................................................................................
 
-18
+CHAPITRE 11
+
+Dispositions finales
+Abrogation et modification du droit en vigueur ................................................
+72
+Référendum .....................................................................................................
+73
+74
+Promulgation et entrée en vigueur ..................................................................
