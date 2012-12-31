@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/3929/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4073/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.01.2012)
+Vom 13.03.1977 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -855,7 +855,7 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 - c) in Sachen einer Behörde, Kollektiv- oder Kommanditgesellschaft, deren Mitglied er ist oder einer juristischen Person, deren Organ er angehört;
 - d)\* wenn er in der gleichen Sache bereits als Richter, Haftrichter, Schiedsrichter, Oberstaatsanwalt, Staatsanwalt, Jugendanwalt, Untersuchungsbeamter, Gerichtsschreiber, Parteivertreter oder Verwaltungsbeamter tätig war. Vorbehalten bleiben die in der Prozessgesetzgebung vorgesehenen Ausnahmen;
 - e) wenn er in der gleichen Sache bereits als Zeuge oder Sachverständiger einvernommen worden ist;
-- f) wenn er als Beamter, Notar, Vormund oder in ähnlicher Eigenschaft die Handlung, deren Gültigkeit bestritten wird, allein oder in Gemeinschaft mit andern Personen vorgenommen hat.
+- f)\* wenn er als Beamter, Notar, Vormund, Beistand oder in ähnlicher Eigenschaft die Handlung, deren Gültigkeit bestritten wird, allein oder in Gemeinschaft mit anderen Personen vorgenommen hat.
 
 ###### § 93 2. Ablehnungsfälle
 
@@ -1347,6 +1347,7 @@ GS 87, 195
 | 22.03.2011 | 01.09.2011 | § 60<sup>quater</sup> Abs. 1 | geändert | GS 9, 2011 |
 | 22.03.2011 | 01.09.2011 | § 60<sup>quater</sup> Abs. 1, g) | eingefügt | GS 9, 2011 |
 | 24.08.2011 | 01.01.2012 | § 30 Abs. 1, f) | eingefügt | GS 2011, 19 |
+| 25.01.2012 | 01.01.2013 | § 92 Abs. 1, f) | geändert | GS 2012, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1550,6 +1551,7 @@ GS 87, 195
 | § 92 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 92 Abs. 1, a) | 28.06.2006 | 01.01.2007 | geändert | - |
 | § 92 Abs. 1, d) | 05.11.2003 | 01.08.2005 | geändert | - |
+| § 92 Abs. 1, f) | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 93 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | Titel 9.3. | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 98 Abs. 1, b) | 10.03.2010 | 01.01.2011 | aufgehoben | - |
