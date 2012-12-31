@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/130123/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/130130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -87,16 +87,18 @@ présentées séparément dans les comptes des fonds.
 3 Le solde de l’enveloppe financière selon l’article 20 LStP [RSB 102.1] qui n’a pas été dépensé durant
 
 une année reste disponible pour les années suivantes.
-4. Subventions cantonales prélevées sur le Fonds pour les actions culturelles
+4. Subventions cantonales prélevées sur le Fonds d'encouragement des activités culturelles
+[Teneur du 7. 11. 2012]
+
 Art. 9
 Dépôt des demandes et gestion des affaires
-1 Les demandes de subventions à prélever sur le Fonds pour les actions culturelles provenant du Jura
+1 Les demandes de subventions à prélever sur le Fonds d'encouragement des activités culturelles
 
-bernois doivent être déposées auprès de l’Office de la culture.
-2 L’Office de la culture enregistre et gère les demandes et les transmet au Conseil du Jura bernois, le cas
+[Teneur du 7. 11. 2012] provenant du Jura bernois doivent être déposées auprès de l'Office de la culture.
+2 L'Office de la culture enregistre et gère les demandes et les transmet au Conseil du Jura bernois, le cas
 
-échéant avec une proposition de la Commission germanophone chargée des affaires culturelles
-générales.
+échéant avec une proposition de la Commission francophone [Teneur du 7. 11. 2012] chargée des affaires
+culturelles générales.
 Art. 10
 Compétences du Conseil du Jura bernois
 1 Le Conseil du Jura bernois mène la procédure administrative en collaboration avec l’Office de la culture
@@ -118,22 +120,10 @@ séparément dans le compte du fonds.
 3 Le solde de l’enveloppe financière selon l’article 17 LStP [RSB 102.1] qui n’a pas été dépensé durant
 
 une année reste disponible pour les années suivantes.
-5. Subventions cantonales prélevées sur les moyens budgétaires de la Direction de l'instruction
-publique
+5. ... [Abrogé le 7. 11. 2012]
 
 Art. 12
-1 Les dispositions des articles 9 et 10 s’appliquent par analogie au dépôt des demandes, à la gestion des
-
-affaires et aux compétences du Conseil du Jura bernois lorsqu’il s’agit de subventions à prélever sur les
-moyens budgétaires de la Direction de l’instruction publique.
-2 Le versement des subventions incombe à l’Office de la culture.
-3 La somme des subventions octroyées par le Conseil du Jura bernois et le Conseil-exécutif est présentée
-
-séparément dans les comptes de l’Office de la culture.
-4 L’Office de la culture informe le Conseil du Jura bernois des demandes de subventions inférieures à 20
-
-000 francs. Lorsque de telles subventions concernent des activités se déroulant dans le district de Bienne,
-il informe le Conseil des affaires francophones du district bilingue de Bienne.
+... [Abrogé le 7. 11. 2012]
 6. Conception de politique culturelle générale
 Art. 13
 Elaboration par le Conseil du Jura bernois
@@ -146,10 +136,11 @@ affaires francophones du district bilingue de Bienne.
 Art. 14
 Commission francophone chargée des affaires culturelles générales et Conférence de coordination
 francophone
-1 La Commission francophone chargée des affaires culturelles générales est l’organe de consultation du
+1 La commission francophone chargée des affaires culturelles générales est l'organe consultatif du CJB.
 
-Conseil du Jura bernois au sens des articles 2 et 3 du décret du 11 mars 1998 sur les commissions
-culturelles (DCC) [RSB 423.411].
+En cette qualité, elle assume les tâches désignées aux articles 11 et 12 de l'ordonnance du 7 novembre
+2012 sur l'organisation de l'encouragement des activités culturelles cantonales et sur les commissions
+culturelles (OOCC) [RSB 423.411.1] . [Teneur du 7. 11. 2012]
 2 La Conférence de coordination francophone coordonne les relations entre les services compétents et
 
 participe à la gestion administrative des affaires.
@@ -188,6 +179,7 @@ Art. 18
 Les délégations désignées par le Conseil du Jura bernois et par le Conseil des affaires francophones du
 district bilingue de Bienne ou des membres de celles-ci forment conjointement avec les membres de la
 Conférence de coordination francophone la délégation de la partie francophone du canton dans les
+
 commissions non permanentes et les groupes de travail intercantonaux de la CIIP SR+TI.
 8. Participation politique
 Art. 19
@@ -250,10 +242,10 @@ h
 chef ou cheffe de la Police territoriale et de la Police mobile du Jura bernois.
 
 Art. 20
-Objets au sens de l’article 46, alinéa 1 LStP
-1 La participation politique prévue par l’article 46, alinéa 1 LStP [RSB 102.1] porte sur les affaires
+Objets au sens de l'article 46, alinéa 1 LStP
+1 La participation politique prévue par l'article 46, alinéa 1 LStP [RSB 102.1] porte sur les affaires
 
-suivantes émanant des Directions et de la Chancellerie d’Etat:
+suivantes émanant des Directions et de la Chancellerie d'Etat:
 a
 
 décisions qui concernent spécifiquement la population francophone du district bilingue de Bienne
@@ -262,12 +254,12 @@ et sont pour elle de portée générale ou revêtent une grande importance polit
 b
 
 décisions qui concernent spécifiquement et globalement le personnel francophone de
-l’administration cantonale.
+l'administration cantonale.
 
-2 La participation politique prévue par l’article 46, alinéa 1, lettre b LStP porte sur les demandes de
+2 La participation politique prévue par l'article 46, alinéa 1, lettre b LStP porte sur les demandes de
 
-subventions cantonales aux activités culturelles dont le montant dépasse 20 000 francs.
-3 La participation politique prévue par l’article 46, alinéa 1, lettre d LStP porte sur les décisions de
+subvention cantonale aux activités culturelles du district bilingue de Bienne. [Teneur du 7. 11. 2012]
+3 La participation politique prévue par l'article 46, alinéa 1, lettre d LStP porte sur les décisions de
 
 nomination aux fonctions suivantes:
 a
@@ -277,11 +269,11 @@ vice-chancelier ou vice-chancelière de langue française,
 b
 
 secrétaire général ou secrétaire général adjoint ou secrétaire générale ou secrétaire générale
-adjointe de langue française de la Direction de l’instruction publique,
+adjointe de langue française de la Direction de l'instruction publique,
 
 c
 
-conservateur ou conservatrice du registre foncier de l’arrondissement II,
+conservateur ou conservatrice du registre foncier de l'arrondissement II,
 
 d
 
@@ -290,7 +282,7 @@ ou suppléante du préposé ou de la préposée,
 
 e
 
-chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l’office des poursuites et des
+chef ou cheffe ou adjoint ou adjointe du chef ou de la cheffe de l'office des poursuites et des
 faillites de la région Jura bernois–Seeland,
 
 f
@@ -339,7 +331,10 @@ Les actes législatifs suivants sont modifiés:
 (Ordonnance d'organisation CHA, OO CHA) [RSB 152.211]:
 3. Ordonnance du 27 novembre 1995 sur l'organisation et les tâches de la Direction de l'instruction
 publique (Ordonnance d'organisation INS, OO INS) [RSB 152.221.181]:
-4. Ordonnance du 7 octobre 1998 sur les commissions culturelles (OCC) [RSB 423.411.1] :
+4. Ordonnance du 7 octobre 1998 sur les commissions culturelles (OCC) [Abrogée par O du 7. 11.
+2012 sur l'organisation de l'encouragement cantonal des activités culturelles et sur les commissions
+culturelles (OOCC); RSB 423.411.1]:
+
 5. Ordonnance du 29 octobre 2003 sur le Fonds du sport [Abrogée par O du 24. 3. 2010 sur le Fonds
 du sport; RSB 437.63]:
 6. Ordonnance du 20 octobre 2004 sur les loteries (OL) [RSB 935.520]:
@@ -347,19 +342,22 @@ Art. 24
 Abrogation d’un acte législatif
 L'ordonnance du 25 mai 1994 sur le renforcement de la participation politique du Jura bernois et de la
 population francophone du district de Bienne (ordonnance sur la participation politique; OPJB) (RSB
-
 104.111) est abrogée.
 Art. 25
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 Berne, le 2 novembre 2005
+
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 Appendice
 2.11.2005 O
 ROB 05–130; en vigueur dès le 1. 1. 2006
-Modification
+Modifications
 14.10.2009 O
 ROB 09–119; O sur l'adaptation d'ordonnances à la réforme de l'administration cantonale décentralisée;
 en vigueur dès le 1. 1. 2010
+7.11.2012 O
+ROB 12–105 (art. 35); O sur l'organisation de l'encouragement cantonal des activités culturelles et sur les
+commissions culturelles (OOCC); en vigueur dès le 1. 1. 2013
