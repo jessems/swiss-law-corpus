@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/1"
 title: "Ordonnance du 16 décembre 2009 sur le système de gestion de personnes, de dossiers et d'affaires (PAGIRUS) de l'Office fédéral de la justice (Ordonnance PAGIRUS)"
 lang: "fr"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/1/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-1-20100201-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/1/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-1-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur le système de gestion de personnes, de dossiers et
 d’affaires (PAGIRUS) de l’Office fédéral de la justice
 (Ordonnance PAGIRUS)
-du 16 décembre 2009 (Etat le 1er février 2010)
+du 16 décembre 2009 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 57h de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -262,7 +262,11 @@ Division principale Services: Domaine RIPOL recherche de personnes disparues;
 e.
 
 Etat-major: section Service juridique et protection des données, Bureau de
-communication en matière de blanchiment d’argent MROS.
+communication en matière de blanchiment d’argent MROS;
+
+f.3
+
+Service de protection des témoins de la Confédération.
 
 2 Dans la mesure où le dossier pertinent a été établi avant le 1er janvier 2002, les
 
@@ -288,36 +292,40 @@ l’entraide judiciaire internationale en matière pénale, qui sont nécessaire
 EIMP, et dans la mesure où le dossier pertinent a été établi avant le 1er janvier 2002,
 la Division centrale d’engagement de fedpol de la Division principale Coopération
 policière internationale a en outre accès en ligne:
+a.
+
+3
 
 4
-
-a.
 
 aux données relevant du domaine du droit international privé et de la procédure civile internationale visés à l’art. 3, let. b, qui sont nécessaires à la localisation des dossiers; à l’exception des données afférentes au recouvrement
 international d’aliments, à l’enlèvement international d’enfants, aux adoptions internationales et à la protection internationale des enfants;
 
+Introduite par le ch. 5 de l’annexe à l’O du 7 nov. 2012 sur la protection extraprocédurale
+des témoins, en vigueur depuis le 1er janv. 2013 (RO 2012 6731).
+
+Ordonnance PAGIRUS
+
 b.
+
+351.12
 
 aux données relatives à l’entraide administrative visée à l’art. 3, let. c, qui
 sont nécessaires à la localisation des dossiers.
 
-Ordonnance PAGIRUS
-
 Art. 8
-
-351.12
 
 Accès du Service de renseignement de la Confédération
 
 1 Les unités organisationnelles du Service de renseignement de la Confédération qui
 
 sont compétentes pour l’exécution de la loi fédérale du 21 mars 1997 instituant des
-mesures visant au maintien de la sûreté intérieure3 ont accès en ligne à l’identité des
+mesures visant au maintien de la sûreté intérieure4 ont accès en ligne à l’identité des
 personnes au sujet desquelles l’OFJ traite des données dans le domaine de l’entraide
 judiciaire internationale en matière pénale.
-2 Dans la meure où le dossier pertinent a été établi avant le 1er janvier 2002, les
-
+2 Dans la mesure où le dossier pertinent a été établi avant le 1er janvier 2002, les
 unités organisationnelles du Service de renseignement de la Confédération mentionnées à l’al. 1 ont en outre accès en ligne:
+
 a.
 
 à l’identité des personnes au sujet desquelles l’OFJ traite des données dans
@@ -356,8 +364,7 @@ des domaines d’application visés à l’art. 3, let. a, b et c, dans la mesur
 chargés de tâches en rapport avec ces domaines, sauf si ces données concernent le
 recouvrement international d’aliments, l’enlèvement international d’enfants, les
 adoptions internationales et la protection internationale des mineurs.
-
-3
+4
 
 RS 120
 
@@ -428,11 +435,11 @@ Sécurité informatique
 a.
 
 ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
-données4;
+données5;
 
 b.
 
-dispositions de la section sur la sécurité informatique fixées dans l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale5;
+dispositions de la section sur la sécurité informatique fixées dans l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale6;
 
 c.
 
@@ -473,17 +480,20 @@ Statistiques
 1 L’utilisation à des fins de statistique de données personnelles enregistrées dans
 
 PAGIRUS est régie par l’art. 22 de la loi fédérale du 19 juin 1992 sur la protection
-des données6.
+des données7.
 2 Les données utilisées et publiées à des fins de statistique doivent être présentées
 
 sous une forme qui empêche toute identification des personnes concernées.
 
-4
 5
 6
 
+7
+
 RS 235.11
-RS 172.010.58
+[RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491. RO 2011
+6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 sur l’informatique dans
+l’administration fédérale (RS 172.010.58).
 RS 235.1
 
 7
