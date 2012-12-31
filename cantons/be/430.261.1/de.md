@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/116309/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/116313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -426,7 +426,7 @@ Bern, 24. August 2005
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
-Anhang 1 [Fassung vom 14. 12. 2011]
+Anhang 1 [Fassung vom 7. 11. 2012]
 Zu Artikel 1 Absatz 2
 Gemeinde
 
@@ -929,10 +929,6 @@ Tägertschi
 Bern–Süd
 
 Toffen
-
-Bern–Süd
-
-Trimstein
 
 Bern–Süd
 
@@ -1860,10 +1856,6 @@ Nidau
 
 Seeland
 
-Niederried bei Kallnach
-
-Seeland
-
 Oberwil bei Büren
 
 Seeland
@@ -1885,10 +1877,6 @@ Radelfingen
 Seeland
 
 Rapperswil (BE)
-
-Seeland
-
-Ruppoldsried
 
 Seeland
 
@@ -1975,12 +1963,14 @@ Kraft am 1. 1. 2008
 Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 11.11.2009 V
 über die Regionalkonferenzen, BAG 09–142 (II.), in Kraft am 1. 1. 2010
-
 1.12.2010 V
 über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
 22.12.2010 V
 über die Regionalkonferenzen, BAG 11–6 (II.), in Kraft am 1. 1. 2011
+
 14.12.2011 V
 über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
 2.5.2012 V
 BAG 12–41, in Kraft am 1. 7. 2012
+7.11.2012 V
+über die Regionalkonferenzen, BAG 12–104 (II.), in Kraft am 1. 1. 2013

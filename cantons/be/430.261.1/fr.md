@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.1"
 title: "Verordnung für die Wahl der Delegierten der Bernischen Lehrerversicherungskasse"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/116309/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/116313/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21230"
 format: "pdf"
 ---
@@ -420,7 +420,7 @@ Berne, le 24 août 2005
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
-Annexe [Teneur du 14. 12. 2011]
+Annexe [Teneur du 7. 11. 2012]
 à l'article 1, alinéa 2
 Commune
 
@@ -923,10 +923,6 @@ Tägertschi
 Berne-Sud
 
 Toffen
-
-Berne-Sud
-
-Trimstein
 
 Berne-Sud
 
@@ -1854,10 +1850,6 @@ Nidau
 
 Seeland
 
-Niederried bei Kallnach
-
-Seeland
-
 Oberwil bei Büren
 
 Seeland
@@ -1879,10 +1871,6 @@ Radelfingen
 Seeland
 
 Rapperswil (BE)
-
-Seeland
-
-Ruppoldsried
 
 Seeland
 
@@ -1965,11 +1953,11 @@ cercles pour la nomination des agents et des agentes de poursuites; en vigueur d
 ROB 07–131 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2008
 15.10.2008 O
-
 ROB 08–115 (II.); O concernant la subdivision des régions de poursuite et d'administration des faillites en
 cercles pour la nomination des agents et des agentes de poursuites; en vigueur dès le 1. 1. 2009 et le 1. 1.
 2010
 11.11.2009 O
+
 ROB 09–142 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2010
 1.12.2010 O
 ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
@@ -1979,3 +1967,5 @@ ROB 11–6 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1
 ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
 2.5.2012 O
 ROB 12–41; en vigueur dès le 1. 7. 2012
+7.11.2012 O
+ROB 12–104 (II.) O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2013
