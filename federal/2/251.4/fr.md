@@ -4,542 +4,230 @@ sr: "251.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1658_1658_1658"
 title: "Ordonnance du 17 juin 1996 sur le contrôle des concentrations d'entreprises"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1658_1658_1658/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1658_1658_1658-20040401-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1658_1658_1658/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1658_1658_1658-20130101-fr-xml-6.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur le contrôle des concentrations d’entreprises
-
 251.4
 
-du 17 juin 1996 (Etat le 23 mars 2004)
+Ordonnance<br>sur le contrôle des concentrations d’entreprises
+
+du 17 juin 1996 (État le 1<sup>er</sup> janvier 2013)
 
 Le Conseil fédéral suisse,
-vu l’art. 60 de la loi fédérale du 6 octobre 19951 sur les cartels (loi),
+
+vu l’art. 60 de la loi fédérale du 6 octobre 1995 sur les cartels (loi)[^1],
+
 arrête:
-Art. 1
 
-Acquisition du contrôle
+###### Art. 1 Acquisition du contrôle
 
-Une entreprise est réputée acquérir le contrôle d’une entreprise jusque-là indépendante (art. 4, al. 3, let. b, de la loi) lorsque, par la prise de participations au capital ou
-par tout autre moyen, elle est en mesure d’exercer une influence déterminante sur
-l’activité de cette entreprise. Constituent notamment, seuls ou combinés, des moyens
-de contrôle:
-a.
+Une entreprise est réputée acquérir le contrôle d’une entreprise jusque-là indépendante (art. 4, al. 3, let. b, de la loi) lorsque, par la prise de participations au capital ou par tout autre moyen, elle est en mesure d’exercer une influence déterminante sur l’activité de cette entreprise. Constituent notamment, seuls ou combinés, des moyens de contrôle:
 
-les droits de propriété ou de jouissance sur tout ou partie des biens de
-l’entreprise;
+- a. les droits de propriété ou de jouissance sur tout ou partie des biens de l’entreprise;
+- b. les droits ou les contrats qui confèrent une influence déterminante sur la composition, les délibérations ou les décisions des organes de l’entreprise.
 
-b.
+###### Art. 2 Entreprises communes
 
-les droits ou les contrats qui confèrent une influence déterminante sur la
-composition, les délibérations ou les décisions des organes de l’entreprise.
+<sup>1</sup> L’opération par laquelle deux ou plusieurs entreprises prennent le contrôle en commun d’une entreprise qu’elles ne contrôlaient antérieurement pas en commun constitue une concentration d’entreprises au sens de l’art. 4, al. 3, let. b, de la loi, lorsque l’entreprise commune accomplit de manière durable toutes les fonctions d’une entité économique autonome.
 
-Art. 2
+<sup>2</sup> La création, par deux ou plusieurs entreprises, d’une entreprise qu’elles ont l’intention de contrôler en commun constitue une concentration d’entreprises lorsque l’entreprise commune accomplit les fonctions mentionnées à l’al. 1 et que des activités d’au moins une des entreprises exerçant le contrôle passent à l’entreprise commune.
 
-Entreprises communes
+###### Art. 3 Entreprises participantes
 
-1 L’opération par laquelle deux ou plusieurs entreprises prennent le contrôle en
+<sup>1</sup>
 
-commun d’une entreprise qu’elles ne contrôlaient antérieurement pas en commun
-constitue une concentration d’entreprises au sens de l’art. 4, al. 3, let. b, de la loi,
-lorsque l’entreprise commune accomplit de manière durable toutes les fonctions
-d’une entité économique autonome.
-2 La création, par deux ou plusieurs entreprises, d’une entreprise qu’elles ont l’inten-
+Le calcul des valeurs seuils visées à l’art. 9, al. 1 à 3, de la loi a lieu sur la base des chiffres d’affaires réalisés par les entreprises participant à la concentration. Sont des entreprises participantes au sens de la présente ordonnance:
 
-tion de contrôler en commun constitue une concentration d’entreprises lorsque
-l’entreprise commune accomplit les fonctions mentionnées à l’al. 1 et que des activités d’au moins une des entreprises exerçant le contrôle passent à l’entreprise commune.
-Art. 3
+- a. en cas de fusion, les entreprises qui fusionnent;
+- b. en cas d’acquisition du contrôle, les entreprises qui acquièrent le contrôle et celles que vise l’acquisition du contrôle.
 
-Entreprises participantes
+<sup>2</sup> Lorsque la concentration concerne une partie d’entreprise, cette partie est réputée entreprise participante.
 
-1 Le calcul des valeurs seuils visées à l’art. 9, al. 1 à 3, de la loi a lieu sur la base des
+###### Art. 4 Calcul du chiffre d’affaires
 
-chiffres d’affaires réalisés par les entreprises participant à la concentration. Sont des
-entreprises participantes au sens de la présente ordonnance:
+<sup>1</sup> Pour calculer le chiffre d’affaires, les réductions sur vente, tels que les escomptes et les rabais, ainsi que la taxe sur la valeur ajoutée, les impôts de consommation et les autres impôts directement liés au chiffre d’affaires seront déduits des montants résultant de la vente de produits et de la prestation de services réalisées par les entreprises participantes au cours du dernier exercice et correspondant à leurs activités ordinaires.
 
-RO 1996 1658
-1
-RS 251
+<sup>2</sup> Les exercices d’une durée inférieure à douze mois seront convertis en périodes annuelles sur la base de la moyenne des mois effectifs. Les chiffres d’affaires en monnaies étrangères seront convertis en francs suisses selon les règles comptables en vigueur en Suisse.
 
-1
+<sup>3</sup> Si deux ou plusieurs transactions ont lieu au cours d’une période de deux années entre les mêmes entreprises concernant l’acquisition du contrôle de parties de celles-ci, elles sont réputées, pour le calcul du chiffre d’affaires, constituer une seule concentration. La date de la dernière transaction est déterminante.
 
-251.4
+###### Art. 5 Chiffre d’affaires d’une entreprise participante
 
-Cartels
+<sup>1</sup>
 
-a.
+Le chiffre d’affaires d’une entreprise participante résulte de la somme des chiffres d’affaires découlant de ses propres activités et des chiffres d’affaires:
 
-en cas de fusion, les entreprises qui fusionnent;
+- a. des entreprises dans lesquelles elle dispose soit de plus de la moitié du capital ou des droits de vote, soit du pouvoir de désigner plus de la moitié des membres des organes représentant légalement l’entreprise, ou encore de tout autre droit de conduire les affaires de l’entreprise (filiales);
+- b. des entreprises qui disposent seules ou conjointement dans celle-ci des droits ou pouvoirs mentionnés à la let. a (sociétés mères);
+- c. des entreprises dans lesquelles une entreprise selon la let. b dispose des droits ou pouvoirs mentionnés à la let. a (sociétés affiliées);
+- d. des entreprises dans lesquelles plusieurs entreprises visées au présent alinéa disposent conjointement des droits ou pouvoirs énoncés à la let. a (entreprises communes).
 
-b.
+<sup>2</sup> Lors du calcul du chiffre d’affaires total d’une entreprise participante, il ne sera pas tenu compte des chiffres d’affaires résultant d’opérations entre les entreprises mentionnées à l’al. 1.
 
-en cas d’acquisition du contrôle, les entreprises qui acquièrent le contrôle et
-celles que vise l’acquisition du contrôle.
+<sup>3</sup> Les chiffres d’affaires d’une entreprise commune contrôlée en commun par les entreprises participantes seront imputés à parts égales à ces dernières. L’al. 2 est applicable par analogie.
 
-2 Lorsque la concentration concerne une partie d’entreprise, cette partie est réputée
+###### Art. 6 Calcul du montant total des primes brutes pour les sociétés d’assurances
 
-entreprise participante.
-Art. 4
+<sup>1</sup> Le montant total des primes brutes comprend toutes les primes comptabilisées lors du dernier exercice au titre d’assurances et de réassurances, y compris les montants cédés pour la réassurance, après déduction des impôts ou des taxes parafiscales perçus sur les primes d’assurance. Lors du calcul de la part réalisée en Suisse, il sera tenu compte des primes brutes versées par les personnes domiciliées en Suisse.
 
-Calcul du chiffre d’affaires
+<sup>2</sup> Les art. 4, al. 2 et 3, et 5 sont applicables par analogie.
 
-1 Pour calculer le chiffre d’affaires, les réductions sur vente, tels que les escomptes
+###### Art. 7[^2]
 
-et les rabais, ainsi que la taxe sur la valeur ajoutée, les impôts de consommation et
-les autres impôts directement liés au chiffre d’affaires seront déduits des montants
-résultant de la vente de produits et de la prestation de services réalisées par les
-entreprises participantes au cours du dernier exercice et correspondant à leurs activités ordinaires.
-2 Les exercices d’une durée inférieure à douze mois seront convertis en périodes
+###### Art. 8[^3] Participation de banques ou d’autres intermédiaires financiers et valeurs seuils
 
-annuelles sur la base de la moyenne des mois effectifs. Les chiffres d’affaires en
-monnaies étrangères seront convertis en francs suisses selon les règles comptables
-en vigueur en Suisse.
-3 Si deux ou plusieurs transactions ont lieu au cours d’une période de deux années
+<sup>1</sup>
 
-entre les mêmes entreprises concernant l’acquisition du contrôle de parties de cellesci, elles sont réputées, pour le calcul du chiffre d’affaires, constituer une seule concentration. La date de la dernière transaction est déterminante.
-Art. 5
+Les rendements bruts englobent tous les rendements générés au cours du dernier exercice par les activités ordinaires telles que définies dans la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^4] et ses dispositions d’exécution, y compris:
 
-Chiffre d’affaires d’une entreprise participante
+- a. le produit des intérêts et des escomptes;
+- b. le produit des intérêts et des dividendes des portefeuilles destinés au négoce;
+- c. le produit des intérêts et des dividendes des immobilisations financières;
+- d. le produit des commissions sur les opérations de crédit;
+- e. le produit des commissions sur les opérations de négoce de titres et les placements;
+- f. le produit des commissions sur les autres prestations de services;
+- g. le résultat des opérations de négoce;
+- h. le résultat des aliénations d’immobilisations financières;
+- i. le produit des participations;
+- j. le résultat des immeubles; et
+- k. les autres produits ordinaires.
 
-1 Le chiffre d’affaires d’une entreprise participante résulte de la somme des chiffres
+<sup>2</sup> La taxe sur la valeur ajoutée et les autres impôts directement perçus sur les rendements bruts peuvent être déduits.
 
-d’affaires découlant de ses propres activités et des chiffres d’affaires:
-a.
+<sup>3</sup> Les banques et les autres intermédiaires financiers appliquant les règles comptables internationales calculent les rendements bruts par analogie aux dispositions susmentionnées.
 
-des entreprises dans lesquelles elle dispose soit de plus de la moitié du capital ou des droits de vote, soit du pouvoir de désigner plus de la moitié des
-membres des organes représentant légalement l’entreprise, ou encore de tout
-autre droit de conduire les affaires de l’entreprise (filiales);
+<sup>4</sup> Si les entreprises participantes ne sont pas toutes des banques ou des intermédiaires financiers ou qu’elles ne conduisent que partiellement de telles activités, il sera tenu compte, pour déterminer si les valeurs seuils sont atteintes, des rendements bruts de ces entreprises ou parties d’entreprises, montant qui viendra s’ajouter au chiffre d’affaires ou au montant total des primes brutes des autres entreprises participantes ou parties d’entreprises participantes.
 
-b.
+<sup>5</sup> L’art. 4, al. 2 et 3, et l’art. 5 sont applicables par analogie.
 
-des entreprises qui disposent seules ou conjointement dans celle-ci des droits
-ou pouvoirs mentionnés à la let. a (sociétés mères);
+###### Art. 9 Notification d’une opération de concentration
 
-c.
+<sup>1</sup>
 
-des entreprises dans lesquelles une entreprise selon la let. b dispose des
-droits ou pouvoirs mentionnés à la let. a (sociétés affiliées);
+La notification d’une opération de concentration sera remise en cinq exemplaires au secrétariat de la Commission de la concurrence (ci-après «le secrétariat»):
 
-d.
+- a. en cas de fusion, conjointement par les entreprises participantes;
+- b. en cas d’acquisition du contrôle, par l’entreprise ou conjointement par les entreprises qui acquièrent le contrôle.
 
-des entreprises dans lesquelles plusieurs entreprises visées au présent alinéa
-disposent conjointement des droits ou pouvoirs énoncés à la let. a (entreprises communes).
+<sup>2</sup> En cas de notification conjointe, les entreprises notifiantes désigneront au moins un représentant commun.
 
-2 Lors du calcul du chiffre d’affaires total d’une entreprise participante, il ne sera pas
+<sup>3</sup> Les entreprises notifiantes ou leur représentant dont le siège ou le domicile est à l’étranger désigneront un domicile de notification en Suisse.
 
-tenu compte des chiffres d’affaires résultant d’opérations entre les entreprises mentionnées à l’al. 1.
-3 Les chiffres d’affaires d’une entreprise commune contrôlée en commun par les
+###### Art. 10 Information de l’Autorité fédérale de surveillance des marchés financiers[^5]
 
-entreprises participantes seront imputés à parts égales à ces dernières. L’al. 2 est
-applicable par analogie.
-2
+La Commission de la concurrence (ci-après «la commission») informera sans tarder l’Autorité fédérale de surveillance des marchés financiers de la notification des opérations de concentration de banques au sens de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne[^6].
 
-Contrôle des concentrations d'entreprises
+###### Art. 11 Contenu de la notification
 
-Art. 6
+<sup>1</sup>
 
-251.4
+La notification contiendra les informations suivantes:
 
-Calcul du montant total des primes brutes pour les sociétés
-d’assurances
+- a. le nom, le siège et une brève description de l’activité des entreprises qui, en vertu des art. 4 à 8, doivent être prises en compte pour déterminer si les valeurs seuils sont atteintes et quels sont les aliénateurs de participations;
+- b. une description de l’opération de concentration et un exposé des faits et circonstances pertinents ainsi que des objectifs poursuivis par l’opération de concentration;
+- c. les chiffres d’affaires, les sommes des bilans ou le montant total des primes brutes des entreprises participantes, calculés conformément aux art. 4 à 8, ainsi que la part réalisée en Suisse par les entreprises participantes;
+- d. les données relatives aux marchés de produits et aux marchés géographiques affectés par la concentration, sur lesquels la part de marché totale en Suisse de deux ou plusieurs entreprises participantes est de 20 % ou plus, ou sur lesquels la part de marché en Suisse de l’une des entreprises participantes est de 30 pour cent ou plus; en outre, une description de ces marchés qui indiquera au moins la structure de la distribution et de la demande ainsi que l’importance de la recherche et du développement;
+- e. pour les marchés affectés selon la let. d, les parts de marché des entreprises participantes pour les trois dernières années et, si elles sont connues, celles de chacun des trois principaux concurrents, ainsi qu’un exposé des bases de calcul utilisées pour déterminer les parts de marché;
+- f. pour les marchés affectés selon la let. d, des informations sur les entreprises entrées sur le marché au cours des cinq dernières années et sur celles qui pourraient le faire dans les trois ans qui suivent; les coûts d’une entrée sur le marché seront, si possible, indiqués.
 
-1 Le montant total des primes brutes comprend toutes les primes comptabilisées lors
+<sup>2</sup>
 
-du dernier exercice au titre d’assurances et de réassurances, y compris les montants
-cédés pour la réassurance, après déduction des impôts ou des taxes parafiscales perçus sur les primes d’assurance. Lors du calcul de la part réalisée en Suisse, il sera
-tenu compte des primes brutes versées par les personnes domiciliées en Suisse.
-2 Les art. 4, al. 2 et 3, et 5 sont applicables par analogie.
+Les documents suivants seront joints à la notification:
 
-Art. 72
-Art. 83
+- a. des copies des comptes et rapports annuels les plus récents des entreprises participantes;
+- b. des copies des contrats qui mettent en œuvre la concentration et de ceux qui lui sont liés, pour autant que leur contenu essentiel ne ressorte pas déjà des informations fournies en vertu de l’al. 1, let. b;
+- c. dans le cas d’une offre publique d’achat, des copies du document de l’offre;
+- d. des copies des rapports, des analyses et des études et enquêtes élaborés en vue de la concentration qui contiennent des informations importantes pour l’évaluation de cette dernière, si ces informations ne ressortent pas déjà de la description fournie en vertu de l’al. 1, let. b.
 
-Participation de banques ou d’autres intermédiaires financiers et
-valeurs seuils
+<sup>3</sup>
 
-1 Les rendements bruts englobent tous les rendements générés au cours du dernier
+Les marchés de produits et les marchés géographiques visés à l’al. 1, let. d à f, sont délimités comme suit:
 
-exercice par les activités ordinaires telles que définies dans la loi fédérale du
-8 novembre 1934 sur les banques et les caisses d’épargne4 et ses dispositions
-d’exécution, y compris:
-a.
+- a. le marché de produits comprend tous les produits ou services que les partenaires potentiels de l’échange considèrent comme substituables en raison de leurs caractéristiques et de l’usage auquel ils sont destinés;
+- b. le marché géographique comprend le territoire sur lequel les partenaires potentiels de l’échange sont engagés du côté de l’offre ou de la demande pour les produits ou services qui composent le marché de produits.
 
-le produit des intérêts et des escomptes;
+<sup>4</sup> La notification aura lieu dans une langue officielle. Sauf accord contraire, celle-ci sera la langue de la procédure. Les documents annexes pourront être déposés en anglais.
 
-b.
+###### Art. 12 Notification facilitée
 
-le produit des intérêts et des dividendes des portefeuilles destinés au négoce;
+Les entreprises participantes et le secrétariat peuvent, avant la notification d’une concentration, convenir du contenu précis de la notification. Si le secrétariat est d’avis que certains renseignements ou documents mentionnés à l’art. 11, al. 1 et 2, ne sont pas indispensables pour évaluer le cas, il pourra libérer les entreprises participantes de l’obligation de les produire. Est réservée l’obligation de produire des informations et des documents additionnels en vertu de l’art. 15.
 
-c.
+###### Art. 13 Formulaires de notification et notes explicatives
 
-le produit des intérêts et des dividendes des immobilisations financières;
+<sup>1</sup> La commission peut préciser dans des formulaires de notification les informations à fournir en vertu de l’art. 11, et dans des notes explicatives, les conditions de la notification. Elle peut fixer dans quelle mesure une notification déposée auprès d’une autorité étrangère est utilisable pour la notification d’une opération de concentration en Suisse.
 
-d.
+<sup>2</sup> La commission ordonne la publication dans la Feuille fédérale des formulaires de notification et des notes explicatives.
 
-le produit des commissions sur les opérations de crédit;
+###### Art. 14 Confirmation que la notification est complète
 
-e.
+Le secrétariat délivre dans les dix jours aux entreprises notifiantes un accusé de réception de la notification et une attestation écrite selon laquelle la notification est complète. Si les informations ou les documents annexes sont incomplets sur un point essentiel, il invite dans le même délai les entreprises notifiantes à compléter la notification.
 
-le produit des commissions sur les opérations de négoce de titres et les placements;
+###### Art. 15 Informations et documents additionnels
 
-f.
+<sup>1</sup> Même si l’attestation selon laquelle la notification est complète leur a été délivrée, les entreprises participantes, celles qui leur sont liées au sens de l’art. 5 et les aliénateurs de participations doivent fournir au secrétariat, dans le délai qu’il leur impartit, les informations et les documents additionnels d’intérêt pour l’évaluation de l’opération de concentration. Ils communiquent en particulier des informations sur leurs ventes, réalisées ou prévues, en valeur et en volume, sur l’évolution du marché et sur leur position dans la concurrence internationale.
 
-le produit des commissions sur les autres prestations de services;
+<sup>2</sup> Le secrétariat peut se procurer auprès de tiers concernés les informations d’intérêt pour l’évaluation de l’opération de concentration. Ce faisant, il peut les informer de façon appropriée de cette opération, tout en sauvegardant les secrets d’affaires des entreprises participantes, de celles qui leur sont liées au sens de l’art. 5 et des aliénateurs.
 
-g.
+###### Art. 16 Autorisation de réaliser la concentration
 
-le résultat des opérations de négoce;
+<sup>1</sup> Les entreprises participantes sont autorisées à réaliser la concentration avant la fin du délai d’un mois prescrit à l’art. 32, al. 2, de la loi, lorsque la commission leur communique que la concentration ne soulève pas d’objection.
 
-h.
+<sup>2</sup> Si la commission autorise la réalisation de la concentration en vertu des art. 32, al. 2, et 33, al. 2, de la loi, elle peut l’assortir de conditions et de charges. Si l’autorisation de réaliser une concentration est liée à une offre publique d’achat, elle peut en particulier exiger que les droits de vote obtenus par l’entreprise acquéreur ne soient exercés que pour le maintien de la valeur de l’investissement effectué.
 
-le résultat des aliénations d’immobilisations financières;
+###### Art. 17 Autorisation de réaliser la concentration pour les banques
 
-i.
+Si l’Autorité fédérale de surveillance des marchés financiers juge qu’une concentration de banques est nécessaire pour protéger les créanciers, elle peut, d’office ou à la demande des banques participantes, décider à tout moment de la procédure et, si nécessaire, avant la réception de la notification de l’opération de concentration, d’autoriser la réalisation de la concentration selon les art. 32, al. 2, et 33, al. 2, de la loi, en relation avec l’art. 10, al. 3, de la loi. Elle invite auparavant la commission à donner son avis.
 
-le produit des participations;
+###### Art. 18 Publication de l’ouverture d’une procédure d’examen
 
-j.
+La décision de la commission d’ouvrir une procédure d’examen au sens de l’art. 32 de la loi est publiée le plus tôt possible dans la Feuille fédérale et dans la Feuille officielle suisse du commerce. La publication contient le nom, le siège, la nature de l’activité des entreprises participantes, une brève description de la concentration et le délai dans lequel des tiers peuvent communiquer leur avis sur cette dernière.
 
-le résultat des immeubles; et
+###### Art. 19 Avis de tiers
 
-k.
+Les avis de tiers au sens de l’art. 33, al. 1, de la loi doivent être fournis par écrit. Dans des cas particuliers, le secrétariat peut procéder à une audition.
 
-les autres produits ordinaires.
+###### Art. 20 Délais
 
-2 La taxe sur la valeur ajoutée et les autres impôts directement perçus sur les rende-
+<sup>1</sup> Le délai d’un mois pour ouvrir la procédure d’examen au sens de l’art. 32, al. 1, de la loi, commence à courir le lendemain de la réception de la notification complète et prend fin le même quantième du mois suivant ou, à défaut, le dernier jour du mois suivant. L’art. 22*a*de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^7] n’est pas applicable.
 
-ments bruts peuvent être déduits.
-3 Les banques et les autres intermédiaires financiers appliquant les règles comptables
+<sup>2</sup> La décision de procéder à l’examen est notifiée aux entreprises participantes dans le délai d’un mois en vertu de l’art. 32, al. 1, de la loi.
 
-internationales calculent les rendements bruts par analogie aux dispositions susmentionnées.
-4 Si les entreprises participantes ne sont pas toutes des banques ou des intermédiaires
+<sup>3</sup> Le délai pour procéder à l’examen selon l’art. 33, al. 3, de la loi commence à courir le lendemain de la notification de la décision de la commission de procéder à l’examen en vertu de l’art. 10 de la loi. Pour la supputation du délai, l’al. 1 est applicable par analogie.
 
-financiers ou qu’elles ne conduisent que partiellement de telles activités, il sera tenu
-2
-3
-4
+###### Art. 21 Modifications essentielles de la situation
 
-Abrogé par le ch. I de l’O du 12 mars 2004 (RO 2004 1395).
-Nouvelle teneur selon le ch. I de l’O du 12 mars 2004 (RO 2004 1395).
-RS 952.0
+Les modifications essentielles des faits contenus dans la notification doivent être communiquées spontanément et sans délai au secrétariat. Lorsque ces modifications sont de nature à influer de manière significative sur l’évaluation de l’opération de concentration, le secrétariat ou la commission peut, le premier avant, la seconde après l’ouverture de la procédure d’examen, décider que le délai applicable selon l’art. 20 ne commencera à courir que le lendemain de la réception de la communication des modifications essentielles.
 
-3
+###### Art. 22 Rapports relatifs aux concentrations ne soulevant pas d’objection
 
-251.4
+La commission présente au Département fédéral de l’économie, de la formation et de la recherche[^8] un rapport sur chaque concentration qui, à son avis, ne soulève aucune objection. Elle y indique les entreprises participantes et expose brièvement les raisons pour lesquelles elle n’a pas procédé à l’examen (art. 32, al. 1, de la loi) d’une concentration soumise à la notification obligatoire, renonçant par là à l’interdire ou à l’admettre après l’avoir assortie de conditions ou de charges.
 
-Cartels
+###### Art. 23 Publication de la décision après la clôture de l’examen
 
-compte, pour déterminer si les valeurs seuils sont atteintes, des rendements bruts de
-ces entreprises ou parties d’entreprises, montant qui viendra s’ajouter au chiffre
-d’affaires ou au montant total des primes brutes des autres entreprises participantes
-ou parties d’entreprises participantes.
-5 L’art. 4, al. 2 et 3, et l’art. 5 sont applicables par analogie.
+Le secrétariat ordonne la publication dans la Feuille fédérale et dans la Feuille officielle suisse du commerce de la décision de la commission après la clôture de l’examen. La publication contient le nom et le siège des entreprises participantes, une brève description de l’opération de concentration, un résumé des motifs et le dispositif de la décision.
 
-Art. 9
+###### Art. 24 Dispositions transitoires
 
-Notification d’une opération de concentration
+<sup>1</sup>
 
-1 La notification d’une opération de concentration sera remise en cinq exemplaires
+Les concentrations d’entreprises au sens de la loi ne sont pas soumises, dans les quatre mois suivant l’entrée en vigueur de la loi, à la notification obligatoire:
 
-au secrétariat de la Commission de la concurrence (ci-après «le secrétariat»):
-a.
+- a. si le contrat qui scelle la concentration a été conclu avant l’entrée en vigueur de la loi;
+- b. si une offre publique d’achat a été publiée avant l’entrée en vigueur de la loi.
 
-en cas de fusion, conjointement par les entreprises participantes;
+<sup>2</sup> Si la réalisation de la concentration en Suisse est empêchée par une interdiction d’exécution provisoire découlant d’une procédure d’autorisation de droit public engagée en Suisse ou résultant d’un régime étranger de contrôle des concentrations, le délai de quatre mois cesse de courir jusqu’à la levée de cette interdiction.
 
-b.
+###### Art. 25 Entrée en vigueur
 
-en cas d’acquisition du contrôle, par l’entreprise ou conjointement par les
-entreprises qui acquièrent le contrôle.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 1996.
 
-2 En cas de notification conjointe, les entreprises notifiantes désigneront au moins un
-
-représentant commun.
-3 Les entreprises notifiantes ou leur représentant dont le siège ou le domicile est à
-
-l’étranger désigneront un domicile de notification en Suisse.
-Art. 10
-
-Information de la Commission fédérale des banques
-
-La Commission de la concurrence (ci-après «la commission») informera sans tarder
-la Commission fédérale des banques de la notification des opérations de concentration de banques au sens de la loi fédérale du 8 novembre 1934 sur les banques et les
-caisses d’épargne5.
-Art. 11
-
-Contenu de la notification
-
-1 La notification contiendra les informations suivantes:
-
-5
-
-4
-
-a.
-
-le nom, le siège et une brève description de l’activité des entreprises qui, en
-vertu des art. 4 à 8, doivent être prises en compte pour déterminer si les
-valeurs seuils sont atteintes et quels sont les aliénateurs de participations;
-
-b.
-
-une description de l’opération de concentration et un exposé des faits et circonstances pertinents ainsi que des objectifs poursuivis par l’opération de
-concentration;
-
-c.
-
-les chiffres d’affaires, les sommes des bilans ou le montant total des primes
-brutes des entreprises participantes, calculés conformément aux art. 4 à 8,
-ainsi que la part réalisée en Suisse par les entreprises participantes;
-
-d.
-
-les données relatives aux marchés de produits et aux marchés géographiques
-affectés par la concentration, sur lesquels la part de marché totale en Suisse
-de deux ou plusieurs entreprises participantes est de 20 % ou plus, ou sur
-lesquels la part de marché en Suisse de l’une des entreprises participantes est
-de 30 pour cent ou plus; en outre, une description de ces marchés qui
-
-RS 952.0
-
-Contrôle des concentrations d'entreprises
-
-251.4
-
-indiquera au moins la structure de la distribution et de la demande ainsi que
-l’importance de la recherche et du développement;
-e.
-
-pour les marchés affectés selon la let. d, les parts de marché des entreprises
-participantes pour les trois dernières années et, si elles sont connues, celles
-de chacun des trois principaux concurrents, ainsi qu’un exposé des bases de
-calcul utilisées pour déterminer les parts de marché;
-
-f.
-
-pour les marchés affectés selon la let. d, des informations sur les entreprises
-entrées sur le marché au cours des cinq dernières années et sur celles qui
-pourraient le faire dans les trois ans qui suivent; les coûts d’une entrée sur le
-marché seront, si possible, indiqués.
-
-2 Les documents suivants seront joints à la notification:
-
-a.
-
-des copies des comptes et rapports annuels les plus récents des entreprises
-participantes;
-
-b.
-
-des copies des contrats qui mettent en œuvre la concentration et de ceux qui
-lui sont liés, pour autant que leur contenu essentiel ne ressorte pas déjà des
-informations fournies en vertu de l’al. 1, let. b;
-
-c.
-
-dans le cas d’une offre publique d’achat, des copies du document de l’offre;
-
-d.
-
-des copies des rapports, des analyses et des études et enquêtes élaborés en
-vue de la concentration qui contiennent des informations importantes pour
-l’évaluation de cette dernière, si ces informations ne ressortent pas déjà de la
-description fournie en vertu de l’al. 1, let. b.
-
-3 Les marchés de produits et les marchés géographiques visés à l’al. 1, let. d à f, sont
-délimités comme suit:
-
-a.
-
-le marché de produits comprend tous les produits ou services que les partenaires potentiels de l’échange considèrent comme substituables en raison de
-leurs caractéristiques et de l’usage auquel ils sont destinés;
-
-b.
-
-le marché géographique comprend le territoire sur lequel les partenaires
-potentiels de l’échange sont engagés du côté de l’offre ou de la demande
-pour les produits ou services qui composent le marché de produits.
-
-4 La notification aura lieu dans une langue officielle. Sauf accord contraire, celle-ci
-
-sera la langue de la procédure. Les documents annexes pourront être déposés en
-anglais.
-Art. 12
-
-Notification facilitée
-
-Les entreprises participantes et le secrétariat peuvent, avant la notification d’une
-concentration, convenir du contenu précis de la notification. Si le secrétariat est
-d’avis que certains renseignements ou documents mentionnés à l’art. 11, al. 1 et 2,
-ne sont pas indispensables pour évaluer le cas, il pourra libérer les entreprises participantes de l’obligation de les produire. Est réservée l’obligation de produire des
-informations et des documents additionnels en vertu de l’art. 15.
-
-5
-
-251.4
-Art. 13
-
-Cartels
-
-Formulaires de notification et notes explicatives
-
-1 La commission peut préciser dans des formulaires de notification les informations
-
-à fournir en vertu de l’art. 11, et dans des notes explicatives, les conditions de la
-notification. Elle peut fixer dans quelle mesure une notification déposée auprès
-d’une autorité étrangère est utilisable pour la notification d’une opération de concentration en Suisse.
-2 La commission ordonne la publication dans la Feuille fédérale des formulaires de
-
-notification et des notes explicatives.
-Art. 14
-
-Confirmation que la notification est complète
-
-Le secrétariat délivre dans les dix jours aux entreprises notifiantes un accusé de
-réception de la notification et une attestation écrite selon laquelle la notification est
-complète. Si les informations ou les documents annexes sont incomplets sur un point
-essentiel, il invite dans le même délai les entreprises notifiantes à compléter la notification.
-Art. 15
-
-Informations et documents additionnels
-
-1 Même si l’attestation selon laquelle la notification est complète leur a été délivrée,
-
-les entreprises participantes, celles qui leur sont liées au sens de l’art. 5 et les aliénateurs de participations doivent fournir au secrétariat, dans le délai qu’il leur impartit,
-les informations et les documents additionnels d’intérêt pour l’évaluation de
-l’opération de concentration. Ils communiquent en particulier des informations sur
-leurs ventes, réalisées ou prévues, en valeur et en volume, sur l’évolution du marché
-et sur leur position dans la concurrence internationale.
-2 Le secrétariat peut se procurer auprès de tiers concernés les informations d’intérêt
-pour l’évaluation de l’opération de concentration. Ce faisant, il peut les informer de
-façon appropriée de cette opération, tout en sauvegardant les secrets d’affaires des
-entreprises participantes, de celles qui leur sont liées au sens de l’art. 5 et des aliénateurs.
-
-Art. 16
-
-Autorisation de réaliser la concentration
-
-1 Les entreprises participantes sont autorisées à réaliser la concentration avant la fin
-
-du délai d’un mois prescrit à l’art. 32, al. 2, de la loi, lorsque la commission leur
-communique que la concentration ne soulève pas d’objection.
-2 Si la commission autorise la réalisation de la concentration en vertu des art. 32,
-
-al. 2, et 33, al. 2, de la loi, elle peut l’assortir de conditions et de charges. Si
-l’autorisation de réaliser une concentration est liée à une offre publique d’achat, elle
-peut en particulier exiger que les droits de vote obtenus par l’entreprise acquéreur ne
-soient exercés que pour le maintien de la valeur de l’investissement effectué.
-
-6
-
-Contrôle des concentrations d'entreprises
-
-Art. 17
-
-251.4
-
-Autorisation de réaliser la concentration pour les banques
-
-Si la Commission fédérale des banques juge qu’une concentration de banques est
-nécessaire pour protéger les créanciers, elle peut, d’office ou à la demande des banques participantes, décider à tout moment de la procédure et, si nécessaire, avant la
-réception de la notification de l’opération de concentration, d’autoriser la réalisation
-de la concentration selon les art. 32, al. 2, et 33, al. 2, de la loi, en relation avec
-l’art. 10, al. 3, de la loi. Elle invite auparavant la commission à donner son avis.
-Art. 18
-
-Publication de l’ouverture d’une procédure d’examen
-
-La décision de la commission d’ouvrir une procédure d’examen au sens de l’art. 32
-de la loi est publiée le plus tôt possible dans la Feuille fédérale et dans la Feuille
-officielle suisse du commerce. La publication contient le nom, le siège, la nature de
-l’activité des entreprises participantes, une brève description de la concentration et le
-délai dans lequel des tiers peuvent communiquer leur avis sur cette dernière.
-Art. 19
-
-Avis de tiers
-
-Les avis de tiers au sens de l’art. 33, al. 1, de la loi doivent être fournis par écrit.
-Dans des cas particuliers, le secrétariat peut procéder à une audition.
-Art. 20
-
-Délais
-
-1 Le délai d’un mois pour ouvrir la procédure d’examen au sens de l’art. 32, al. 1, de
-
-la loi, commence à courir le lendemain de la réception de la notification complète et
-prend fin le même quantième du mois suivant ou, à défaut, le dernier jour du mois
-suivant. L’art. 22a de la loi fédérale du 20 décembre 1968 sur la procédure administrative6 n’est pas applicable.
-2 La décision de procéder à l’examen est notifiée aux entreprises participantes dans
-
-le délai d’un mois en vertu de l’art. 32, al. 1, de la loi.
-3 Le délai pour procéder à l’examen selon l’art. 33, al. 3, de la loi commence à courir
-
-le lendemain de la notification de la décision de la commission de procéder à
-l’examen en vertu de l’art. 10 de la loi. Pour la supputation du délai, l’al. 1 est applicable par analogie.
-Art. 21
-
-Modifications essentielles de la situation
-
-Les modifications essentielles des faits contenus dans la notification doivent être
-communiquées spontanément et sans délai au secrétariat. Lorsque ces modifications
-sont de nature à influer de manière significative sur l’évaluation de l’opération de
-concentration, le secrétariat ou la commission peut, le premier avant, la seconde
-après l’ouverture de la procédure d’examen, décider que le délai applicable selon
-l’art. 20 ne commencera à courir que le lendemain de la réception de la communication des modifications essentielles.
-
-6
-
-RS 172.021
-
-7
-
-251.4
-Art. 22
-
-Cartels
-
-Rapports relatifs aux concentrations ne soulevant pas d’objection
-
-La commission présente au Département fédéral de l’économie publique un rapport
-sur chaque concentration qui, à son avis, ne soulève aucune objection. Elle y indique
-les entreprises participantes et expose brièvement les raisons pour lesquelles elle n’a
-pas procédé à l’examen (art. 32, al. 1, de la loi) d’une concentration soumise à la
-notification obligatoire, renonçant par là à l’interdire ou à l’admettre après l’avoir
-assortie de conditions ou de charges.
-Art. 23
-
-Publication de la décision après la clôture de l’examen
-
-Le secrétariat ordonne la publication dans la Feuille fédérale et dans la Feuille officielle suisse du commerce de la décision de la commission après la clôture de
-l’examen. La publication contient le nom et le siège des entreprises participantes,
-une brève description de l’opération de concentration, un résumé des motifs et le
-dispositif de la décision.
-Art. 24
-
-Dispositions transitoires
-
-1 Les concentrations d’entreprises au sens de la loi ne sont pas soumises, dans les
-
-quatre mois suivant l’entrée en vigueur de la loi, à la notification obligatoire:
-a.
-
-si le contrat qui scelle la concentration a été conclu avant l’entrée en vigueur
-de la loi;
-
-b.
-
-si une offre publique d’achat a été publiée avant l’entrée en vigueur de la loi.
-
-2 Si la réalisation de la concentration en Suisse est empêchée par une interdiction
-
-d’exécution provisoire découlant d’une procédure d’autorisation de droit public
-engagée en Suisse ou résultant d’un régime étranger de contrôle des concentrations,
-le délai de quatre mois cesse de courir jusqu’à la levée de cette interdiction.
-Art. 25
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juillet 1996.
-
-8
+[^1]: RS 251
+[^2]: Abrogé par le ch. I de l’O du 12 mars 2004, avec effet au 1er avril 2004 (RO 2004 1395).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 12 mars 2004, en vigueur depuis le 1er avril 2004 (RO 2004 1395).
+[^4]: RS 952.0
+[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+[^6]: RS 952.0
+[^7]: RS 172.021
+[^8]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
