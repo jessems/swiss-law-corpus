@@ -4,19 +4,19 @@ sr: "944.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/380"
 title: "Ordonnance du DEFR du 7 juin 2010 sur la déclaration concernant le bois et les produits en bois"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 944.021.1
-Ordonnance du DFE
+Ordonnance du DEFR
 sur la déclaration concernant le bois et les produits en bois
-du 7 juin 2010 (Etat le 1er janvier 2012)
+du 7 juin 2010 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie (DFE),
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu les art. 1, al. 2, et 2, al. 2, de l’ordonnance du 4 juin 2010 sur la déclaration
-concernant le bois et les produits en bois1,
+concernant le bois et les produits en bois2,
 arrête:
 Art. 1
 
@@ -32,11 +32,11 @@ Les nomenclatures de référence applicables à la déclaration de l’espèce d
 a.
 
 la liste des bois commerciaux établie par la Centrale suisse du commerce de
-bois2, et
+bois3, et
 
 b.
 
-la norme SN EN 13556:20033.
+la norme SN EN 13556:20034.
 
 Art. 3
 
@@ -46,12 +46,16 @@ La présente ordonnance entre en vigueur le 1er octobre 2010.
 
 RO 2010 2877
 1
-RS 944.021
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 2
-La liste peut être consultée sur: www.consommation.admin.ch
+RS 944.021
 3
-Le texte de cette norme peut être obtenu auprès du Centre suisse d’information sur les
-règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+La liste peut être consultée sur: www.consommation.admin.ch
+4
+Le texte de cette norme peut être obtenu auprès du l’Association suisse de normalisation,
+Bürglistr. 29, 8400 Winterthour (www.snv.ch).
 
 1
 
@@ -59,7 +63,7 @@ règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 
 Protection des consommateurs
 
-Annexe4
+Annexe5
 (art. 1)
 
 Bois et produits en bois auxquels s’applique l’obligation
@@ -139,9 +143,9 @@ Sièges ayant des composants principaux en bois massif
 
 Autres meubles ayant des composants principaux en bois massif
 
-4
+5
 
 2
 
-Mise à jour selon le ch. I de l’O du DFE du 2 déc. 2011, en vigueur depuis le
+Mise à jour selon le ch. I de l’O du DEFR du 2 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6267).
