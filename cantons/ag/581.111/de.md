@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.111"
 title: "Verordnung zum Feuerwehrgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.111/versions/1181/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.111/versions/1642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1020"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Feuerwehrgesetz
 
 (Feuerwehrverordnung, FwV)
 
-Vom 04.12.1996 (Stand 01.01.2012)
+Vom 04.12.1996 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -117,7 +117,7 @@ beschliesst:
 
 <sup>3</sup> Die Grösse der Löschreserve wird durch die Aargauische Gebäudeversicherung festgelegt. Sie richtet sich grundsätzlich nach Gebäudezahl, vorherrschender Bauweise und besonderen Risiken, muss jedoch mindestens 100 m³ betragen. Ausreichend ist ein dynamischer Druck (Fliessdruck) am Hydranten von 3,5 bar bei der massgebenden Löschwasserbezugsmenge. Sofern die Feuerwehr über Druckverstärkungseinrichtungen wie Tanklöschfahrzeuge oder Motorspritzen verfügt, genügt ein dynamischer Druck von 2 bar. Für die Löschwasserbezugsmenge und die Löschwasserbezugsdauer wird auf die Richtlinie «Leitfaden für die Versorgung mit Löschwasser», Ausgabe 2003, des Schweizerischen Feuerwehrverbandes verwiesen. \*
 
-<sup>4</sup> Entsprechend der im Einzelfall benötigten Wassermenge müssen in genügender Zahl Wasserbezugsorte (Überflurhydranten) vorhanden sein. Sie sind in der Regel in Abständen von 60 bis max. 100 m so zu setzen, dass alle sich im Hydrantenbereich befindenden Gebäude mit Normal-Schlauchmaterial von max. 70 m Länge erreicht werden können.
+<sup>4</sup> Entsprechend der im Einzelfall benötigten Wassermenge müssen in genügender Zahl Wasserbezugsorte (Überflurhydranten) vorhanden sein. \*
 
 <sup>5</sup> Jede Gemeinde hat nach den Richtlinien der Aargauischen Gebäudeversicherung einen Hydrantenplan anzulegen und nachzuführen, der der Feuerwehr in genügender Anzahl zur Verfügung zu stellen ist. \*
 
@@ -179,7 +179,7 @@ beschliesst:
 | Detachementschef / -chefin | Oblt | Lt |
 | Offizier / Offizierin des Stabes, sofern er bzw. sie nicht aus früheren Funktionen einen höheren Grad bekleidet | Lt/Oblt |  |
 | Zugchef / -chefin | Lt/Oblt | Unteroffizier bzw. Unteroffizierin mit Offizierskurs/Lt |
-| Chef / Chefin Betriebslöschgruppe | Lt/Oblt | Unteroffizier bzw. Unter offizierin/Lt |
+| Chef / Chefin Betriebslöschgruppe | Lt/Oblt | Unteroffizier bzw. Unteroffizierin/Lt |
 | Ausbildungs- / Dienstchef bzw. -chefin | Lt/Oblt | Wachtmeister (Wm)/Lt |
 | Chef / Chefin einer Gruppe | Kpl/Wm | Korporal (Kpl) |
 
@@ -376,6 +376,7 @@ Pfirter
 | 02.05.2007 | 01.01.2008 | § 29a | eingefügt | 2007 S. 193 |
 | 02.05.2007 | 01.01.2008 | § 30 | totalrevidiert | 2007 S. 193 |
 | 03.11.2010 | 01.01.2012 | § 22 Abs. 5 | geändert | 2011/6-02 |
+| 27.06.2012 | 01.01.2013 | § 11 Abs. 4 | geändert | 2012/6-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -391,6 +392,7 @@ Pfirter
 | § 8 Abs. 3 | 13.09.2006 | 01.01.2007 | geändert | 2006 S. 180 |
 | § 11 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 11 Abs. 3 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 11 Abs. 4 | 27.06.2012 | 01.01.2013 | geändert | 2012/6-10 |
 | § 11 Abs. 5 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 11 Abs. 6 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 13 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
