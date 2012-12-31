@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/392_392_392"
 title: "Loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services (LSE)"
 short: "LSE"
 lang: "fr"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20110401-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/392_392_392/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-392_392_392-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service de l’emploi et la location de services
 823.11
 
 (LSE)
-du 6 octobre 1989 (Etat le 1er avril 2011)
+du 6 octobre 1989 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 2, 34ter, al. 1, let. a et e, 64, al. 2, et 64bis de la constitution1,2
@@ -938,21 +938,18 @@ relevant du droit de la famille ou des successions;
 d.
 
 aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles leur
-sont nécessaires pour établir les faits en cas de crime ou de délit.
+sont nécessaires pour établir les faits en cas de crime ou de délit;
 
-2 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
-
-peuvent être communiquées:
-a.
+e.19 aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4,
+du code civil20;
 
 15
 16
 17
 18
+19
 
-aux autres organes chargés d’appliquer la présente loi ou d’en contrôler ou
-surveiller l’exécution, lorsqu’elles sont nécessaires à l’accomplissement des
-tâches que leur assigne cette loi;
+20
 
 RS 837.0
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
@@ -960,12 +957,25 @@ Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
 Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
 (RO 2000 2744; FF 2000 219).
 RS 831.20
+Introduite par le ch. 25 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit
+des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013
+(RO 2011 725; FF 2006 6635).
+RS 210
 
 13
 
 823.11
 
 Marché du travail et possibilités de travail
+
+2 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
+
+peuvent être communiquées:
+a.
+
+aux autres organes chargés d’appliquer la présente loi ou d’en contrôler ou
+surveiller l’exécution, lorsqu’elles sont nécessaires à l’accomplissement des
+tâches que leur assigne cette loi;
 
 b.
 
@@ -974,7 +984,7 @@ aux organes d’une assurance sociale, lorsque l’obligation de les communiquer
 c.
 
 aux organes de la statistique fédérale, conformément à la loi du 9 octobre
-1992 sur la statistique fédérale19;
+1992 sur la statistique fédérale21;
 
 d.
 
@@ -1008,7 +1018,7 @@ personne concernée.
 
 fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux
 particulièrement importants.
-Art. 34b20
+Art. 34b22
 
 Consultation du dossier
 
@@ -1016,8 +1026,8 @@ Consultation du dossier
 
 rants sont sauvegardés:
 
-19
-20
+21
+22
 
 14
 
@@ -1031,6 +1041,14 @@ les personnes ayant un droit ou une obligation découlant de la présente loi,
 pour les données qui leur sont nécessaires pour exercer ce droit ou remplir
 cette obligation;
 
+RS 431.01
+Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2744; FF 2000 219).
+
+Service de l’emploi – LF
+
+823.11
+
 c.
 
 les personnes ou institutions habilitées à faire valoir un moyen de droit contre une décision fondée sur la présente loi, pour les données nécessaires à
@@ -1042,19 +1060,11 @@ les autorités habilitées à statuer sur des recours contre des décisions fond
 sur la présente loi, pour les données nécessaires à l’accomplissement de cette
 tâche.
 
-RS 431.01
-Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2744; FF 2000 219).
-
-Service de l’emploi – LF
-
-823.11
-
 2 S’il s’agit de données sur la santé dont la communication pourrait entraîner une
 
 atteinte à la santé de la personne autorisée à consulter le dossier, celle-ci peut être
 tenue de désigner un médecin qui les lui communiquera.
-Art. 3521
+Art. 3523
 
 Système d’information
 
@@ -1066,7 +1076,7 @@ faciliter le placement;
 
 b.
 
-assurer l’exécution de la loi du 25 juin 1982 sur l’assurance-chômage22;
+assurer l’exécution de la loi du 25 juin 1982 sur l’assurance-chômage24;
 
 c.
 
@@ -1078,20 +1088,20 @@ faciliter la collaboration entre les organes du service public de l’emploi, de
 l’assurance-chômage, de l’assurance-invalidité et les services d’orientation
 professionnelle;
 
-e. 23 faciliter la collaboration entre les organes de l’assurance-chômage, le service
+e. 25 faciliter la collaboration entre les organes de l’assurance-chômage, le service
 public de l’emploi, le placement privé et les employeurs.
 2 Ce système d’information peut contenir des données personnelles, y compris des
 
 données sensibles au sens de l’art. 33a, al. 2, et des profils de la personnalité.
 3 Les organes suivants peuvent accéder en ligne au système d’information dans
 
-l’accomplissement de leurs tâches légales: 24
+l’accomplissement de leurs tâches légales: 26
 
-21
-22
 23
 24
 25
+26
+27
 
 a.
 
@@ -1099,7 +1109,7 @@ le SECO;
 
 b.
 
-l’ODM25;
+l’ODM27;
 
 c.
 
@@ -1121,14 +1131,6 @@ g.
 
 les organes de l’assurance-invalidité;
 
-h.
-
-les services d’orientation professionnelle;
-
-i.
-
-la Centrale suisse pour le travail à domicile.
-
 Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le
 1er janv. 2001 (RO 2000 2744; FF 2000 219).
 RS 837.0
@@ -1145,10 +1147,20 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Marché du travail et possibilités de travail
 
-3bis L’échange de données personnelles, y compris les données sensibles et les profils de la personnalité, entre les systèmes d’information du service public de l’emploi
+h.
+
+les services d’orientation professionnelle;
+
+i.
+
+la Centrale suisse pour le travail à domicile.
+
+3bis L’échange de données personnelles, y compris les données sensibles et les pro-
+
+fils de la personnalité, entre les systèmes d’information du service public de l’emploi
 et ceux de l’assurance-chômage (art. 83, al. 1, let. i, de la loi du 25 juin 1982 sur
-l’assurance-chômage26) est autorisé dans la mesure où il est nécessaire à l’exécution
-de la présente loi et de la loi du 25 juin 1982 sur l’assurance-chômage. 27
+l’assurance-chômage28) est autorisé dans la mesure où il est nécessaire à l’exécution
+de la présente loi et de la loi du 25 juin 1982 sur l’assurance-chômage. 29
 4 La Confédération participe aux frais dans la mesure où ceux-ci sont occasionnés
 
 par l’accomplissement de tâches qui lui incombent.
@@ -1183,37 +1195,30 @@ g.
 
 la sécurité des données.
 
-Art. 35a28
+Art. 35a30
 
 Collaboration interinstitutionnelle et collaboration avec les placeurs
-privés29
+privés31
 
 1 Aux fins de la collaboration interinstitutionnelle prévue à l’art. 85f de la loi du
 
-25 juin 1982 sur l’assurance-chômage30, les données nécessaires du système d’information peuvent être communiquées cas par cas aux services d’orientation professionnelle, aux services sociaux des cantons et des communes, aux organes d’exécution des lois cantonales relatives à l’aide aux chômeurs et de la législation sur l’asile,
+25 juin 1982 sur l’assurance-chômage32, les données nécessaires du système d’information peuvent être communiquées cas par cas aux services d’orientation professionnelle, aux services sociaux des cantons et des communes, aux organes d’exécution des lois cantonales relatives à l’aide aux chômeurs et de la législation sur l’asile,
 aux organes d’exécution de l’assurance-invalidité et de l’assurance-maladie, aux
 autorités cantonales responsables en matière de formation professionnelle, à la
 Caisse nationale suisse d’assurance en cas d’accidents ainsi qu’à d’autres institutions
 publiques ou privées importantes pour l’intégration des chômeurs, aux conditions
 suivantes:
+a.
 
-26
-27
 28
 29
 30
 31
+32
 
 16
 
-a.
-
 l’intéressé reçoit des prestations de l’organe concerné et donne son accord;
-
-b.
-
-l’organe concerné accorde la réciprocité aux organes d’exécution de
-l’assurance-chômage.31
 
 RS 837.0
 Introduit par le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er avril 2011 (RO
@@ -1223,12 +1228,15 @@ Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le
 1er juillet 2003 (RO 2003 1728; FF 2001 2123).
 RS 837.0
-Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le
-1er juillet 2003 (RO 2003 1728; FF 2001 2123).
 
 Service de l’emploi – LF
 
+b.
+
 823.11
+
+l’organe concerné accorde la réciprocité aux organes d’exécution de
+l’assurance-chômage.33
 
 1bis Les organes d’exécution de l’assurance-chômage et les services de l’assuranceinvalidité sont mutuellement libérés de l’obligation de garder le secret dans le cadre
 de la collaboration interinstitutionnelle dans la mesure où:
@@ -1243,18 +1251,20 @@ les renseignements et documents transmis servent à déterminer, lorsqu’il
 n’est pas encore possible d’établir clairement quelle autorité doit prendre les
 frais à sa charge:
 1. la mesure d’intégration la mieux adaptée à la situation de l’intéressé;
-2. les droits de l’intéressé envers l’assurance-chômage et l’assuranceinvalidité.32
+2.
+
+les droits de l’intéressé envers l’assurance-chômage et l’assuranceinvalidité.34
 
 1ter Les données visées à l’al. 1bis peuvent aussi être communiquées sans le consen-
 
 tement de la personne concernée et, dans le cas particulier, oralement. La personne
-concernée sera ensuite informée de cette communication et de son contenu.33
+concernée sera ensuite informée de cette communication et de son contenu.35
 2 Les placeurs privés qui possèdent une autorisation peuvent accéder à des données
 
 du système d’information sur les demandeurs d’emploi par une procédure d’appel.
 Ces données doivent avoir été rendues anonymes. L’anonymat ne peut être levé que
 si le demandeur d’emploi y a consenti par écrit.
-Art. 35b34
+Art. 35b36
 
 Fichier des entreprises de placement et de location
 de services autorisées
@@ -1272,17 +1282,16 @@ Observation du marché du travail
 
 1 Le Conseil fédéral ordonne les enquêtes nécessaires à l’observation du marché de
 
-l’emploi.35
-2 Les offices du travail observent la situation et l’évolution du marché du travail
+l’emploi.37
 
-dans leur canton. Ils font rapport au SECO sur la situation du marché du travail ainsi
-que sur le service public de l’emploi, le placement privé et la location de services.
-
-32
 33
 34
 35
+36
+37
 
+Nouvelle teneur selon le ch. II de la LF du 22 mars 2002, en vigueur depuis le
+1er juillet 2003 (RO 2003 1728; FF 2001 2123).
 Introduit par le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
 (RO 2003 1728; FF 2001 2123).
 Introduit par le ch. II de la LF du 22 mars 2002, en vigueur depuis le 1er juillet 2003
@@ -1298,14 +1307,18 @@ fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
 
 Marché du travail et possibilités de travail
 
+2 Les offices du travail observent la situation et l’évolution du marché du travail
+
+dans leur canton. Ils font rapport au SECO sur la situation du marché du travail ainsi
+que sur le service public de l’emploi, le placement privé et la location de services.
 3 Les résultats des observations sont diffusés sous une forme qui ne permette pas
-d’identifier les personnes concernées.36
+d’identifier les personnes concernées.38
 4 Les données recueillies au titre de l’observation du marché du travail ne peuvent
 
 être utilisées qu’à des fins statistiques.
 Art. 37
 
-Commission de la politique économique37
+Commission de la politique économique39
 
 Le Conseil fédéral institue une Commission de la politique économique. La Confédération, les cantons, les milieux scientifiques, les employeurs et les travailleurs sont
 représentés au sein de la commission.
@@ -1323,26 +1336,26 @@ a.
 une autorité cantonale au moins pour les décisions prises par les offices du
 travail;
 
-b.38 le Tribunal administratif fédéral pour les décisions prises en première instance par des autorités fédérales;
-c.39 le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal
-fédéral40.
+b.40 le Tribunal administratif fédéral pour les décisions prises en première instance par des autorités fédérales;
+c.41 le Tribunal fédéral conformément à la loi du 17 juin 2005 sur le Tribunal
+fédéral42.
 d.
 
-...41
+...43
 
 3 La procédure devant les autorités cantonales est régie par le droit cantonal, pour
 
 autant que le droit fédéral n’en dispose pas autrement. La procédure devant les
-autorités fédérales est régie par les dispositions générales de la procédure fédérale.42
-
-36
-37
+autorités fédérales est régie par les dispositions générales de la procédure fédérale.44
 
 38
 39
+
 40
 41
 42
+43
+44
 
 18
 
@@ -1383,7 +1396,7 @@ b.
 aura placé des étrangers ou les aura engagés pour en louer les services sans
 observer les prescriptions légales en matière de main-d’oeuvre étrangère. Est
 réservée une sanction supplémentaire en application de l’art. 23 de la loi
-fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers43.
+fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers45.
 
 2 Sera puni d’une amende de 40 000 francs au maximum celui qui, intentionnelle-
 
@@ -1423,11 +1436,11 @@ aura enfreint l’al. 1 ou 2, let. b à f. Dans les cas de peu de gravité, la p
 4 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
 niaire quiconque obtient une autorisation en donnant des indications inexactes ou
-fallacieuses ou en taisant des faits importants.44
+fallacieuses ou en taisant des faits importants.46
 
-43
+45
 
-44
+46
 
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685
@@ -1447,7 +1460,7 @@ Marché du travail et possibilités de travail
 5 Si des infractions sont commises dans la gestion d’entreprises ou d’autres établis-
 
 sements analogues, les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal
-administratif45 sont applicables.
+administratif47 sont applicables.
 6 La poursuite pénale incombe aux cantons.
 
 Chapitre 9
@@ -1474,24 +1487,30 @@ Art. 42
 
 Modification et abrogation du droit en vigueur
 
-1 ...46
+1 ...48
 2 Sont abrogées:
 
 a.
 
-la loi fédérale du 22 juin 1951 sur le service de l’emploi47;
+la loi fédérale du 22 juin 1951 sur le service de l’emploi49;
 
 b.
 
-la loi fédérale du 22 mars 1888 concernant les opérations des agences d’émigration48.
+la loi fédérale du 22 mars 1888 concernant les opérations des agences d’émigration50.
 
-Art. 4349
+Art. 4351
+Art. 44
 
-45
-46
+Référendum et entrée en vigueur
+
+1 La présente loi est sujette au référendum facultatif.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
 47
 48
 49
+50
+51
 
 20
 
@@ -1505,20 +1524,13 @@ droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
 Service de l’emploi – LF
 
-Art. 44
-
 823.11
 
-Référendum et entrée en vigueur
+Date de l’entrée en vigueur: 1er juillet 199152
+Art. 42, al. 1: 1er janv. 199253
 
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er juillet 199150
-Art. 42, al. 1: 1er janv. 199251
-
-50
-51
+52
+53
 
 ACF du 16 janv. 1991
 O du 30 oct. 1991 (RO 1991 2373)
