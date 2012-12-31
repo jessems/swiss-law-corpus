@@ -4,8 +4,8 @@ sr: "901.022.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/887"
 title: "Verordnung vom 28. November 2007 über die Festlegung der Anwendungsgebiete für Steuererleichterungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/887/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-887-20080101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/887/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-887-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ der Anwendungsgebiete für Steuerleichterungen
 
 901.022.1
 
-vom 28. November 2007 (Stand am 1. Januar 2008)
+vom 28. November 2007 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 3 Absatz 1 der Verordnung vom 28. November 20071 über die
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung1,
+gestützt auf Artikel 3 Absatz 1 der Verordnung vom 28. November 20072 über die
 Gewährung von Steuerleichterungen im Rahmen der Regionalpolitik,
 verordnet:
+
 Art. 1
 
 Anwendungsgebiete
@@ -33,9 +34,7 @@ im Kanton Bern:
 Moutier, Oberhasli, Obersimmental, Saanen, Schwarzenburg, Signau,
 Wangen,
 2. im Amtsbezirk Bern: die Gemeinde Oberbalm
-3. Im Amtsbezirk Büren: die Gemeinden Arch, Büren an der Aare,
-Lengnau, Leuzigen, Meienried, Meinisberg, Oberwil bei Büren, Rüti
-bei Büren,
+3. Im Amtsbezirk Büren: die Gemeinden Arch, Büren an der Aare, Lengnau, Leuzigen, Meienried, Meinisberg, Oberwil bei Büren, Rüti bei Büren,
 4. im Amtsbezirk Frutigen: die Gemeinden Adelboden, Frutigen, Kandergrund, Kandersteg, Reichenbach im Kandertal,
 5. im Amtsbezirk Konolfingen: die Gemeinde Landiswil,
 6. im Amtsbezirk Seftigen: die Gemeinden Niedermuhlern, Riggisberg,
@@ -52,15 +51,11 @@ c.
 
 der Kanton Uri;
 
-d.
-
-im Kanton Glarus:
-Die Gemeinden Betschwanden, Bilten, Braunwald, Elm, Engi, Ennenda,
-Glarus, Haslen, Linthal, Luchsingen, Matt, Mitlödi, Mollis, Näfels, Netstal,
-Niederurnen, Oberurnen, Riedern, Rüti, Schwanden, Schwändi, Sool;
-
 AS 2007 6871
 1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+2
 SR 901.022
 
 1
@@ -68,6 +63,13 @@ SR 901.022
 901.022.1
 
 Regionalpolitik
+
+d.
+
+im Kanton Glarus:
+Die Gemeinden Betschwanden, Bilten, Braunwald, Elm, Engi, Ennenda,
+Glarus, Haslen, Linthal, Luchsingen, Matt, Mitlödi, Mollis, Näfels, Netstal,
+Niederurnen, Oberurnen, Riedern, Rüti, Schwanden, Schwändi, Sool;
 
 e.
 
@@ -102,8 +104,8 @@ i.
 im Kanton Wallis:
 1. die Bezirke Goms, Leuk, Visp,
 2. im Bezirk Brig: die Gemeinde Eggerberg,
-3. im Bezirk Raron: die Gemeinden Ausserberg, Blatten, Bürchen, Eischoll, Ferden, Grengiols, Hohtenn, Kippel, Martisberg, Niedergesteln,
-Raron, Steg, Unterbäch, Wiler (Lötschen);
+3. im Bezirk Raron: die Gemeinden Ausserberg, Blatten, Bürchen,
+Eischoll, Ferden, Grengiols, Hohtenn, Kippel, Martisberg, Niedergesteln, Raron, Steg, Unterbäch, Wiler (Lötschen);
 
 j.
 
