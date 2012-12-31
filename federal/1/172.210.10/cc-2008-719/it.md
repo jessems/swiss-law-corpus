@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/719"
 title: "Ordinanza del 29 ottobre 2008 sull'organizzazione della Cancelleria federale (OrgCaF)"
 short: "OrgCaF"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/719/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-719-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione della Cancelleria federale
 172.210.10
 
 (OrgCaF)
-del 29 ottobre 2008 (Stato 1° gennaio 2010)
+del 29 ottobre 2008 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 capoverso 2 della legge del 21 marzo 19971 sull’organizzazione
@@ -83,12 +83,7 @@ pubblica, con la massima sollecitudine e la qualità richiesta, i testi giuridic
 gli altri documenti da pubblicare in virtù della legislazione federale sulle
 pubblicazioni ufficiali;
 
-c.
-
-fornisce le prestazioni di traduzione, terminologia e coordinamento previste
-dall’ordinanza del 19 giugno 19954 sulla traduzione nell’amministrazione
-generale della Confederazione ed esegue i compiti affidatile dalla legislazione sulle lingue.
-
+c.4 fornisce le prestazioni linguistiche e di coordinamento previste dall’ordinanza del 14 novembre 20125 sui servizi linguistici ed esegue i compiti affidatile dalla legislazione sulle lingue.
 Art. 2
 
 Principi operativi
@@ -133,10 +128,13 @@ In particolare:
 
 3
 4
+5
 
 2
 
 RS 101
+Nuovo testo giusta l’art.17 dell’O del 14 nov. 2012 sui servizi linguistici, in vigore dal
+1° gen. 2013 (RU 2012 6457).
 RS 172.081
 
 Organizzazione della Cancelleria federale
@@ -254,7 +252,7 @@ momento il proprio consenso alla pubblicazione estesa dei propri dati.
 Art. 6
 
 Pubblicazione della giurisprudenza delle autorità amministrative
-della Confederazione nonché di studi, valutazioni e rapporti esterni5
+della Confederazione nonché di studi, valutazioni e rapporti esterni6
 
 1 In collaborazione con i servizi interessati, la Cancelleria federale pubblica i testi
 concernenti il diritto federale di importanza fondamentale per la giurisprudenza delle
@@ -264,8 +262,8 @@ amministrative della Confederazione, GAAC). Pubblica regolarmente la GAAC in
 forma elettronica.
 2 La Cancelleria federale offre una piattaforma centralizzata per la pubblicazione di
 
-studi, valutazioni e rapporti realizzati fuori dell’Amministrazione. Con la pubblicazione sono in particolare fornite indicazioni relative al servizio mandante, al mandatario, alle spese e al bilancio gravato. La pubblicazione avviene in modo decentralizzato e compete ai dipartimenti e agli uffici federali.6
-Art. 6a7
+studi, valutazioni e rapporti realizzati fuori dell’Amministrazione. Con la pubblicazione sono in particolare fornite indicazioni relative al servizio mandante, al mandatario, alle spese e al bilancio gravato. La pubblicazione avviene in modo decentralizzato e compete ai dipartimenti e agli uffici federali.7
+Art. 6a8
 
 Portale elettronico delle autorità
 
@@ -285,17 +283,17 @@ richiesta nell’esercizio dei loro compiti in materia di comunicazione.
 
 federale.
 
-5
 6
 7
+8
 
 4
 
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6177).
-Nuovo testo giusta il n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6177).
-Introdotto dal n. I dell'O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
+Introdotto dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6177).
 
 Organizzazione della Cancelleria federale
 
@@ -324,9 +322,8 @@ diritto pubblico nell’interesse dell’intero Paese;
 b.
 
 apposizione della postilla conformemente all’articolo 2 della Convenzione
-internazionale dell’Aia del 5 ottobre 19618 che sopprime la legalizzazione
-degli atti pubblici esteri e al decreto federale del 27 aprile 19729 che approva
-detta Convenzione.
+internazionale dell’Aia del 5 ottobre 19619 che sopprime la legalizzazione
+degli atti pubblici esteri e al decreto federale del 27 aprile 197210 che approva detta Convenzione.
 
 Art. 9
 
@@ -353,8 +350,8 @@ gato amministrativamente alla Cancelleria federale.
 
 dei dati.
 
-8
 9
+10
 
 RS 0.172.030.4
 RU 1973 348
@@ -370,7 +367,7 @@ Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 5 maggio 199910 sull’organizzazione della Cancelleria federale è
+L’ordinanza del 5 maggio 199911 sull’organizzazione della Cancelleria federale è
 abrogata.
 Art. 12
 
@@ -383,7 +380,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1 gennaio 2009.
 
-10
+11
 
 6
 
@@ -396,49 +393,15 @@ Allegato
 (art. 12)
 
 Modifica del diritto vigente
-Le ordinanze qui appresso sono modificate come segue:
+…12
 
-1. Ordinanza del 17 novembre 200411 sulle pubblicazioni ufficiali
-Art. 16a
-…
-Art. 29 cpv. 3
-…
-
-2. Ordinanza del 10 settembre 196912 sulle tasse e spese nella procedura
-amministrativa
-Art. 18
-…
-
-3. Ordinanza del 19 giugno 199513 sulla traduzione
-nell’amministrazione generale della Confederazione
-Titolo prima dell’art. 12a
-
-…
-Art. 12a
-…
-
-11
 12
-13
 
-RS 170.512.1. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 172.041.0. La modifica qui appresso é inserita nell’O menzionata.
-RS 172.081. Le modifiche qui appresso sono inserite nell’O menzionata.
+Le mod. possono essere consultate alla RU 2008 5153.
 
 7
 
 172.210.10
-Titolo prima dell’art. 13
-
-…
-Art. 13 rubrica
-Abrogata
-Titolo prima dell’art. 14
-
-…
-Titolo prima dell’art. 16
-
-…
 
 8
 
