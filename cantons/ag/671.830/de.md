@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "671.830"
 title: "Dekret über die Sicherung der öffentlichen Heilquellen und das Graben nach solchen in Baden und Ennetbaden"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/671.830/versions/1355/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/671.830/versions/3769/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über die Sicherung der öffentlichen Heilquellen und das Graben nach solchen in Baden und Ennetbaden
 
-Vom 12.01.1869 (Stand 01.01.2007)
+Vom 12.01.1869 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -31,9 +31,7 @@ beschliesst:
 
 <sup>2</sup> Ebenso wenig dürfen die Ausläufe an bestehenden Quellen verändert werden.
 
-###### § 3
-
-<sup>1</sup> Daherige Begehren sind dem Bezirksamt Baden schriftlich unter Angabe der Gründe einzureichen, welches unter Zuziehung von Abgeordneten der interessierten Gemeindebehörden eine Lokaluntersuchung vorzunehmen und die Eingaben mit einem daherigen Befund dem Regierungsrat zum gutfindenden Entscheid einzusenden hat.
+###### § 3 \* …
 
 ###### § 4
 
@@ -53,7 +51,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Zu besserer Handhabung dieses Dekretes ist das Bezirksamt Baden befugt, jederzeit unterirdische oder im Erdgeschoss befindliche Austiefungen jeder Art im planmässig festgesetzten Quellengebiet selbst zu untersuchen oder untersuchen zu lassen.
+<sup>1</sup> Zu besserer Handhabung dieses Dekretes ist das zuständige Departement befugt, jederzeit unterirdische oder im Erdgeschoss befindliche Austiefungen jeder Art im planmässig festgesetzten Quellengebiet selbst zu untersuchen oder untersuchen zu lassen. \*
 
 ###### § 9
 
@@ -99,13 +97,17 @@ Bd. 1 S. 258
 |---|---|---|---|---|
 | 12.01.1869 | 12.01.1869 | Erlass | Erstfassung | Bd. 1 S. 258 |
 | 14.11.2006 | 01.01.2007 | § 5 | totalrevidiert | 2006 S. 257 |
+| 16.03.2010 | 01.01.2013 | § 3 | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 8 Abs. 1 | geändert | 2010/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.01.1869 | 12.01.1869 | Erstfassung | Bd. 1 S. 258 |
+| § 3 | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-03 |
 | § 5 | 14.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 257 |
+| § 8 Abs. 1 | 16.03.2010 | 01.01.2013 | geändert | 2010/5-03 |
 
 [^1]: Heute: Departement Bau, Verkehr und Umwelt
 [^2]: Heute: Departement Bau, Verkehr und Umwelt
