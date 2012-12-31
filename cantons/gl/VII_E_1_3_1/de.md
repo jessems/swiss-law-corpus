@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Vollzugsverordnung über den Energiefonds"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/38686/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/38690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "pdf"
 ---
 
 VII E/1/3/1
 Vollzugsverordnung über den Energiefonds
-Vom 21. Dezember 2010 (Stand 1. Juli 2012)
+Vom 21. Dezember 2010 (Stand 1. Januar 2013)
 
 Der Regierungsrat,
 gestützt auf die Artikel 7 und 8 der Verordnung über den Energiefonds 1),
@@ -29,8 +29,8 @@ Vorhaben in den Gemeinden Glarus Nord und Glarus um 40 Prozent und in
 der Gemeinde Glarus Süd um 50 Prozent erhöht. Voraussetzung ist, dass
 die Anforderungen des nationalen Gebäudeprogramms eingehalten werden. *
 2
-Als Gesamtsanierungsbonus wird ein Pauschalbeitrag von 10 000 Franken
-für Ein- und Zweifamilienhäuser bzw. 15 000 Franken für Mehrfamilienhäuser
+Als Gesamtsanierungsbonus wird ein Pauschalbeitrag von 10'000 Franken
+für Ein- und Zweifamilienhäuser bzw. 15'000 Franken für Mehrfamilienhäuser
 ausbezahlt, falls 80 Prozent der Aussenhülle (Dach, Wand, Fenster) gleichzeitig saniert werden. Beiträge nach Absatz 1 entfallen. Der Förderbetrag ist
 in Glarus Süd um 25 Prozent erhöht. Voraussetzung ist die Einhaltung der
 Anforderungen des nationalen Gebäudeprogramms. *
@@ -45,7 +45,7 @@ Für Neubauten (EFH) im Minergiestandard wird ein Pauschalbeitrag von
 2
 Für grössere Neubauten (MFH ab drei Wohnungen) im Minergiestandard
 wird ein Beitrag von 20 Franken pro Quadratmeter Energiebezugsfläche,
-maximal 16 000 Franken, gewährt.
+maximal 16'000 Franken, gewährt.
 3
 Beiträge für spezielle Minergie-Standards werden gegenüber den Ansätzen
 für die Grundversion wie folgt multipliziert:
@@ -67,7 +67,7 @@ Gebühren für die Zertifizierung von Minergiebauten werden vom Kanton
 
 1)
 
-GS GS VII E/1/3
+GS VII E/1/3
 
 SBE XI/8 527
 
@@ -80,8 +80,8 @@ Minergiebauten, Sanierungen
 
 1
 
-Für Sanierungen von Einfamilienhäusern (inkl. Doppel-EFH) im Minergiestandard wird ein Pauschalbeitrag von 16 000 Franken gewährt. Für grössere Bauten (MFH ab drei Wohnungen) gilt ein Beitrag von 40 Franken pro
-Quadratmeter, im Maximum 30 000 Franken.
+Für Sanierungen von Einfamilienhäusern (inkl. Doppel-EFH) im Minergiestandard wird ein Pauschalbeitrag von 16'000 Franken gewährt. Für grössere Bauten (MFH ab drei Wohnungen) gilt ein Beitrag von 40 Franken pro
+Quadratmeter, im Maximum 30'000 Franken.
 2
 Die Beiträge für spezielle Minergie-Standards werden gegenüber den Ansätzen für die Grundversion wie folgt multipliziert:
 a.
@@ -105,19 +105,20 @@ Energieeffizienz
 
 1
 
-Der Einbau von Thermostatenventilen und von energieeffizienten Umwälzpumpen von Zentralheizungen wird bis maximal Ende 2012 mit einem Beitrag von 50 bzw. 250 Franken unterstützt.
+…… *
 2
 Für den Ersatz der Beleuchtung in Industrie, Gewerbe, Bürobauten und
-Verkaufslokalen wird ein Beitrag von 15 Prozent bzw. maximal 10 000 Franken gewährt.
+Verkaufslokalen wird ein Beitrag von 15 Prozent bzw. maximal 10'000 Franken gewährt.
 3
-Für Betriebe mit einem Elektrizitätsverbrauch von mehr als 60 000 kWh pro
+Für Betriebe mit einem Elektrizitätsverbrauch von mehr als 60'000 kWh pro
 Jahr kann der Kanton an die Kosten einer Energieberatung nach den Vorgaben der Energieagentur der Wirtschaft (EnAW) 25 Prozent, im Maximum
 2000 Franken, an die Beratungskosten leisten. Diese Fördermassnahme ist
 befristet bis zum 31. Dezember 2014. *
 Art. 4
-1
 
 Energiecoaching
+
+1
 
 Neubauten und Totalsanierungen können durch Energie-Coaches begleitet
 werden. Energie-Coaches sind ausgewiesene und unabhängige Energiefachpersonen, die von der kantonalen Energiefachstelle als Energie-Coaches zugelassen werden.
@@ -126,6 +127,14 @@ In der Vorstudienphase gewährt der Kanton einen Beitrag von 800 Franken
 an die Kosten des Coachings bzw. 3000 Franken an die Kosten des ElektroCoachings. *
 3
 In der Ausführungsphase gewährt der Kanton einen Beitrag von 1000 Franken an die Kosten des Coachings.
+Art. 4a *
+1
+
+Gebäudeenergieausweis
+
+Für die Erarbeitung des Gebäudeenergieausweises Plus wird ein Beitrag
+von 1000 Franken für Ein- und Zweifamilienhäuser, bzw. 1500 Franken für
+ein Mehrfamilienhaus gewährt.
 
 2
 
@@ -145,7 +154,7 @@ eingehalten sein.
 …… *
 3
 Für Holzfeuerungen mit einer Leistung über 70 kW wird ein Beitrag von
-10 Prozent der Kosten, im Maximum 12 000 Franken gewährt.
+10 Prozent der Kosten, im Maximum 12'000 Franken gewährt.
 Art. 6
 
 Thermische Sonnennutzung
@@ -153,15 +162,31 @@ Thermische Sonnennutzung
 1
 
 Für thermische Solaranlagen wird ein Grundbeitrag von 2000 Franken und
-ein Flächenbeitrag von 250 Franken pro Quadratmeter gewährt.
+ein Flächenbeitrag von 250 Franken pro Quadratmeter gewährt. Hybridkollektoren werden mit einem Faktor von 1.6 bewertet. Für thermische Solaranlagen wird maximal ein Förderbeitrag von 10'000 Franken ausbezahlt. *
 Art. 7
 
 Ersatz von Elektroheizungen
 
 1
 
-Für den Ersatz von Elektroheizungen durch Holzfeuerungen, Sole/Wasseroder Wasser/Wasser-Wärmepumpen wird bis zum 31. Dezember 2012 ein
-Beitrag von 4000 Franken gewährt.
+Für den Ersatz von Elektroheizungen durch Holzfeuerungen, Sole/Wasseroder Wasser/Wasser-Wärmepumpen wird bis zum 31. Dezember 2014 ein
+Beitrag von 4000 Franken gewährt. *
+2
+Falls aufgrund geologischer Verhältnisse eine Wasser/Wasser- bzw.
+Sole/Wasser-Wärmepumpe nicht möglich ist, wird auch für eine
+Luft/Wasser-Wärmepumpe ein entsprechender Beitrag gewährt. *
+3
+Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen oder Holzzentralheizungen wird an den Einbau des hydraulischen Systems ein Beitrag
+von 10 Prozent der Investitionen, maximal 5000 Franken für Ein- und Zweifamilienhäuser oder 3000 Franken pro Wohnung in einem Mehrfamilienhaus
+gewährt. *
+Art. 7a *
+
+Anschluss an Wärmenetze
+
+1
+
+Für den Anschluss an Wärmenetze wird ein pauschaler Beitrag von
+4500 Franken für Ein- und Zweifamilienhäuser, 9000 Franken für Mehrfamilienhäuser, 9000 Franken für Nichtwohnbauten gewährt, wenn das Wärmenetz im Jahresmittel zu mehr als 50 Prozent mit erneuerbaren Energiequellen gespiesen wird.
 Art. 8
 
 Einzelfallweise Festlegung von Beiträgen *
@@ -171,17 +196,22 @@ Einzelfallweise Festlegung von Beiträgen *
 Für folgende Vorhaben werden die Kantonsbeiträge im Einzelfall festgelegt:
 a.
 Fernwärmenetze,
+
+3
+
+VII E/1/3/1
 b.
-Wärmeverbunde (mit einer erneuerbaren oder teilerneuerbaren Energiequelle),
 c.
-Abwärmenutzungen,
 d.
-Wärmekraftkopplungsanlagen (mit einer erneuerbaren Energiequelle),
 e.
-wegweisende Projekte für den Kanton zur Energienutzung (Leuchtturmprojekte),
 f.
-Nutzungsgradverbesserungen (gewerbliche/industrielle Prozesse),
 g.
+
+Wärmeverbunde (mit einer erneuerbaren oder teilerneuerbaren Energiequelle),
+Abwärmenutzungen,
+Wärmekraftkopplungsanlagen (mit einer erneuerbaren Energiequelle),
+wegweisende Projekte für den Kanton zur Energienutzung (Leuchtturmprojekte),
+Nutzungsgradverbesserungen (gewerbliche/industrielle Prozesse),
 Weiterbildungskurse, Informationsveranstaltungen.
 
 3. Allgemeine Bestimmungen
@@ -193,10 +223,6 @@ Kumulierung von Beiträgen
 
 Beiträge für Vorhaben im Gebäudebereich und im Bereich erneuerbare
 Energie können kumuliert werden, sofern die Förderkriterien in den einzelnen Bereichen erfüllt sind.
-
-3
-
-VII E/1/3/1
 Art. 10
 
 Ausgeschlossene Vorhaben
@@ -327,6 +353,76 @@ eingefügt
 
 SBE XII/4 311
 
+22.01.2013
+
+01.01.2013
+
+Art. 3a Abs. 1
+
+aufgehoben
+
+SBE 2013 03
+
+22.01.2013
+
+01.01.2013
+
+Art. 4a
+
+eingefügt
+
+SBE 2013 03
+
+22.01.2013
+
+01.01.2013
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE 2013 03
+
+22.01.2013
+
+01.01.2013
+
+Art. 7 Abs. 1
+
+geändert
+
+SBE 2013 03
+
+22.01.2013
+
+01.01.2013
+
+Art. 7 Abs. 2
+
+eingefügt
+
+SBE 2013 03
+
+22.01.2013
+
+01.01.2013
+
+Art. 7 Abs. 3
+
+eingefügt
+
+SBE 2013 03
+
+22.01.2013
+
+01.01.2013
+
+Art. 7a
+
+eingefügt
+
+SBE 2013 03
+
 5
 
 VII E/1/3/1
@@ -402,6 +498,16 @@ eingefügt
 
 SBE XII/3 216
 
+Art. 3a Abs. 1
+
+22.01.2013
+
+01.01.2013
+
+aufgehoben
+
+SBE 2013 03
+
 Art. 3a Abs. 3
 
 19.06.2012
@@ -422,6 +528,16 @@ geändert
 
 SBE XII/3 216
 
+Art. 4a
+
+22.01.2013
+
+01.01.2013
+
+eingefügt
+
+SBE 2013 03
+
 Art. 5 Abs. 2
 
 29.11.2011
@@ -431,6 +547,56 @@ Art. 5 Abs. 2
 aufgehoben
 
 SBE XII/3 216
+
+Art. 6 Abs. 1
+
+22.01.2013
+
+01.01.2013
+
+geändert
+
+SBE 2013 03
+
+Art. 7 Abs. 1
+
+22.01.2013
+
+01.01.2013
+
+geändert
+
+SBE 2013 03
+
+Art. 7 Abs. 2
+
+22.01.2013
+
+01.01.2013
+
+eingefügt
+
+SBE 2013 03
+
+Art. 7 Abs. 3
+
+22.01.2013
+
+01.01.2013
+
+eingefügt
+
+SBE 2013 03
+
+Art. 7a
+
+22.01.2013
+
+01.01.2013
+
+eingefügt
+
+SBE 2013 03
 
 Art. 8
 
