@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.050"
 title: "Verordnung über den Schulpsychologischen Dienst im Kanton Graubünden"
 lang: "it"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/47666/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47669/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8970"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ consigli scolastici;
 2) Ora art. 10 della legge scoastica, CSC 421.000
 3) CSC 420.500
 
-1.1.2009
+1.1.2013
 
 1
 
@@ -109,7 +109,7 @@ a) chi ha una formazione universitaria completa in psicologia o pedagogia specia
 che una formazione supplementare nel campo della consulenza per
 l'educazione;
 
-1.1.2009
+1.1.2013
 
 Ordinanza concernente il Servizio psicologico scolastico
 b)
@@ -144,19 +144,21 @@ Art. 11
 1
 Se si vuol far capo al Servizio psicologico scolastico, gli annunci devono Annuncio
 essere fatti agli uffici regionali di consulenza scolastica e per l'educazione.
-2
+2 2)
 Sono autorizzati ad annunciare bambini e adolescenti le madri, i padri,
 gli insegnanti, le educatrici di scuola dell'infanzia, gli ispettorati scolastici
 e delle scuole dell'infanzia, le commissioni per le scuole dell'infanzia e i
-consigli scolastici, le autorità tutorie nonché i servizi di assistenza sociale,
-i medici, i servizi di psichiatria dei ragazzi e degli adolescenti e il servizio
-di ortopedagogia.
+consigli scolastici, le autorità di protezione dei minori, nonché i servizi di
+assistenza sociale, i medici, i servizi di psichiatria dei ragazzi e degli
+adolescenti e i servizi di ortopedagogia.
 3
 Per l'annuncio occorre il consenso di un rappresentante legale del bambino.
-
 1) CSC 170.400
+2) Testo giusta O sull'adeguamento di ordinanze del Gran Consiglio alla revisione
 
-1.1.2009
+parziale del Codice civile svizzero; posto in vigore il 1° gennaio 2013 con DG
+dell'11 dicembre 2012
+1.1.2013
 
 3
 
@@ -193,4 +195,4 @@ strutture e delle prestazioni per il risanamento delle finanze cantonali, 3; PGC
 
 4
 
-1.1.2009
+1.1.2013
