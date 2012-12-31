@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.331"
 title: "Verordnung über die Inventaraufnahme und Schätzung im Erbgang"
 lang: "de"
-version: "2007-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.331/versions/3427/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.331/versions/4043/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15256"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Inventaraufnahme und Schätzung im Erbgang
 
 (Inventarisations-Verordnung)
 
-Vom 18.08.1959 (Stand 01.01.2007)
+Vom 18.08.1959 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -60,11 +60,13 @@ beschliesst:
 
 <sup>1</sup> Letzter Wohnsitz des Erblassers ist derjenige Ort, wo er sich vor seinem Tode mit der Absicht dauernden Verbleibens aufgehalten hat (Art. 23 ZGB).
 
-<sup>2</sup> Der Wohnsitz des Ehemannes gilt als Wohnsitz der Ehefrau, der Wohnsitz von Vater und Mutter als Wohnsitz der unter ihrer Gewalt stehenden Kinder, der Sitz der Vormundschaftsbehörde als Wohnsitz der bevormundeten Person. Ist die Ehefrau berechtigt, getrennt zu leben, so kann sie einen selbständigen Wohnsitz haben (Art. 25 ZGB).
+<sup>2</sup> Als Wohnsitz des Kindes unter elterlicher Sorge gilt der Wohnsitz der Eltern oder, wenn die Eltern keinen gemeinsamen Wohnsitz haben, der Wohnsitz des Elternteils, unter dessen Obhut das Kind steht; in den übrigen Fällen gilt sein Aufenthaltsort als Wohnsitz (Art. 25 ZGB).\*
 
-###### § 7 b) Aufenthalt in Anstalten
+<sup>3</sup> Bevormundete Kinder haben ihren Wohnsitz am Sitz der Kindesschutzbehörde, Volljährige unter umfassender Beistandschaft haben ihren Wohnsitz am Sitz der Erwachsenenschutzbehörde (Art. 25, 26 ZGB).\*
 
-<sup>1</sup> Der Aufenthalt in einem Spital, einer Erziehungs-, Versorgungs-, Heil-, Pflege- oder Strafanstalt begründet keinen Wohnsitz (Art. 26 ZGB).
+###### § 7 b) Aufenthalt in Einrichtungen\*
+
+<sup>1</sup> Der Aufenthalt zum Zweck der Ausbildung oder die Unterbringung einer Person in einer Erziehungs- oder Pflegeeinrichtung, einem Spital oder einer Strafanstalt begründet für sich alleine keinen Wohnsitz (Art. 23 ZGB).\*
 
 <sup>2</sup> Hingegen darf in der Regel bei Aufenthalt in Altersheimen Wohnsitz angenommen werden.
 
@@ -152,30 +154,32 @@ beschliesst:
 
 <sup>2</sup> Die Erben sind, soweit möglich, rechtzeitig und mit besonderem Formular zur Inventaraufnahme einzuladen. Das Erscheinen ist ihnen freigestellt (§ 177 EG ZGB).
 
-###### § 20 II. Vertretung der Erben 1. Bei Minderjährigen und Bevormundeten
+###### § 20 II. Vertretung der Erben 1. Bei Minderjährigen und Verbeiständeten\*
 
-<sup>1</sup> Sind die mutmasslichen Erben minderjährig oder bevormundet, so hat der Gemeindepräsident für die minderjährigen Kinder den Inhaber der elterlichen Gewalt (Vater oder Mutter) und für den Bevormundeten den Vormund zur Aufnahme des Inventars einzuladen.
+<sup>1</sup> Sind die mutmasslichen Erben minderjährige oder verbeiständete Personen, denen die Befugnis zur selbständigen Besorgung ihrer finanziellen Angelegenheiten ganz oder teilweise entzogen ist, so hat der Gemeindepräsident für die minderjährigen Kinder den Inhaber der elterlichen Sorge (Vater oder Mutter) oder den Vormund und für die verbeiständete Person den Beistand zur Aufnahme des Inventars einzuladen.\*
 
-###### § 21 2. Bestellung durch die Vormundschaftsbehörde
+<sup>2</sup> Sind der Inhaber der elterlichen Sorge, der Vormund oder der Beistand selbst an der Erbschaft beteiligt, hat der Gemeindepräsident die zuständige Kindes- und Erwachsenenschutzbehörde aufzufordern, die notwendige Vertretung zu bestellen.\*
 
-<sup>1</sup> Wenn der überlebende Ehegatte mit eigenen minderjährigen Kindern an der Erbschaft beteiligt ist oder wenn die mutmasslichen Erben unbekannt sind, hat der Gemeindepräsident die zuständige Vormundschaftsbehörde aufzufordern, die notwendige Vertretung sofort zu bestellen.
+###### § 21 2. Bei abwesenden Erben\*
+
+<sup>1</sup> Ist ein mutmasslicher Erbe unbekannten Aufenthalts, hat der Gemeindepräsident die zuständige Kindes- und Erwachsenenschutzbehörde aufzufordern, die notwendige Vertretung zu bestellen.\*
 
 ###### § 22 3. Zuständigkeit
 
-<sup>1</sup> Die Vormundschaftsbehörde der Einwohnergemeinde des Wohnortes des Erblassers ist zuständig:
+<sup>1</sup> Zuständig ist die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person. Ist ein Verfahren rechtshängig, so bleibt die Zuständigkeit bis zu dessen Abschluss erhalten (Art. 442 Abs. 1 ZGB).\*
 
-- a) wenn der zu vertretende Erbe am Wohnort des Erblassers wohnt und nicht Ortsbürger ist (§ 113 EG ZGB);
-- b) wenn der unbekannt abwesende Erbe Ausländer ist (§ 191 EG ZGB);
-- c) wenn ein ausländischer Erbe nicht in der Lage ist, selber einen Vertreter zu bezeichnen (§ 191 EG ZGB);
+- a)\* …
+- b)\* …
+- c)\* …
 
-<sup>2</sup> Die Vormundschaftsbehörde der Bürgergemeinde des Wohnortes des Erblassers ist zuständig, wenn der zu vertretende Erbe am Wohnort des Erblassers wohnt und zugleich Ortsbürger ist (§ 113 EG ZGB).
+<sup>2</sup> Ist Gefahr im Verzug, so ist auch die Behörde am Ort zuständig, wo sich die betroffene Person aufhält (Art. 442 Abs. 2 ZGB).\*
 
-<sup>3</sup> Die Vormundschaftsbehörde des Heimatortes des Erben ist zuständig:
+<sup>3</sup> Für eine Beistandschaft wegen Abwesenheit ist auch die Behörde des Ortes zuständig, wo das Vermögen in seinem Hauptbestandteil verwaltet worden oder der betroffenen Person zugefallen ist (Art. 442 Abs. 3 ZGB).\*
 
-- a) wenn der unbekannt abwesende Erbe Schweizer ist (§ 191 EG ZGB);
-- b) wenn ein schweizerischer Erbe nicht in der Lage ist, selber einen Vertreter zu bezeichnen (§ 191 EG ZGB).
+- a)\* …
+- b)\* …
 
-<sup>4</sup> In den Fällen von Absatz 1 literae b und c und Absatz 3 hat die Ernennung auf Antrag des Amtschreibers zu erfolgen (§ 191 EG ZGB).
+<sup>4</sup> …\*
 
 ###### § 23 III. Protokoll über die Inventaraufnahme
 
@@ -418,9 +422,9 @@ beschliesst:
 
 <sup>1</sup> Die Vermögenslosigkeitsbescheinigung ist vom Gemeindepräsidenten und von den bei der ammannamtlichen Verhandlung anwesenden Erben zu unterzeichnen (§ 183 EG ZGB).
 
-<sup>2</sup> Haben die Erben einen Vormund, Beirat oder Beistand, sind die Erben unbekannt abwesend oder hinterlässt der Erblasser unmündige Kinder, so hat, wenn die Vormundschaftsbehörde am Wohnsitz des Erblassers zuständig ist, auch diese Behörde die Erklärung zu unterzeichnen.
+<sup>2</sup> …\*
 
-<sup>3</sup> Ist keiner der Erben anwesend und hat die Vormundschaftsbehörde am letzten Wohnort des Erblassers keine Handlungen vorzunehmen, genügt die alleinige Unterzeichnung durch den Gemeindepräsidenten. Diese Tatsache ist in der Vermögenslosigkeitsbescheinigung festzustellen.
+<sup>3</sup> …\*
 
 # 6. Kosten
 
@@ -486,6 +490,26 @@ GS 81, 155
 | 29.04.1985 | 30.05.1985 | § 62 | aufgehoben | - |
 | 23.10.2006 | 01.01.2007 | § 5 Abs. 1, a) | geändert | - |
 | 23.10.2006 | 01.01.2007 | § 25 Abs. 2 | geändert | - |
+| 03.09.2012 | 01.01.2013 | § 6 Abs. 2 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 6 Abs. 3 | eingefügt | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 7 | Sachüberschrift geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 20 | Sachüberschrift geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 20 Abs. 1 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 20 Abs. 2 | eingefügt | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 21 | Sachüberschrift geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 21 Abs. 1 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 22 Abs. 1 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 22 Abs. 1, a) | aufgehoben | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 22 Abs. 1, b) | aufgehoben | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 22 Abs. 1, c) | aufgehoben | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 22 Abs. 2 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 22 Abs. 3 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 22 Abs. 3, a) | aufgehoben | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 22 Abs. 3, b) | aufgehoben | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 22 Abs. 4 | aufgehoben | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 59 Abs. 2 | aufgehoben | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 59 Abs. 3 | aufgehoben | GS 2012, 55 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -493,8 +517,28 @@ GS 81, 155
 |---|---|---|---|---|
 | Erlass | 18.08.1959 | 27.10.1959 | Erstfassung | GS 81, 155 |
 | § 5 Abs. 1, a) | 23.10.2006 | 01.01.2007 | geändert | - |
+| § 6 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 6 Abs. 3 | 03.09.2012 | 01.01.2013 | eingefügt | GS 2012, 55 |
+| § 7 | 03.09.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 55 |
+| § 7 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 20 | 03.09.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 55 |
+| § 20 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 20 Abs. 2 | 03.09.2012 | 01.01.2013 | eingefügt | GS 2012, 55 |
+| § 21 | 03.09.2012 | 01.01.2013 | Sachüberschrift geändert | GS 2012, 55 |
+| § 21 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 22 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 22 Abs. 1, a) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
+| § 22 Abs. 1, b) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
+| § 22 Abs. 1, c) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
+| § 22 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 22 Abs. 3 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 22 Abs. 3, a) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
+| § 22 Abs. 3, b) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
+| § 22 Abs. 4 | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
 | § 25 Abs. 2 | 23.10.2006 | 01.01.2007 | geändert | - |
 | § 42 | 27.11.1979 | 15.07.1979 | aufgehoben | - |
+| § 59 Abs. 2 | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
+| § 59 Abs. 3 | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
 | § 60 Abs. 2 | 29.04.1985 | 30.05.1985 | aufgehoben | - |
 | § 61 Abs. 3 | 29.04.1985 | 30.05.1985 | aufgehoben | - |
 | § 62 | 29.04.1985 | 30.05.1985 | aufgehoben | - |
