@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.111"
 title: "Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2005-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.111/versions/3696/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.111/versions/4070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16347"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsgesetz RVOG)
 
-Vom 07.02.1999 (Stand 01.08.2005)
+Vom 07.02.1999 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -190,7 +190,7 @@ beschliesst:
 
 - a) die Aufsicht über Wahlen und Abstimmungen;
 - b) die polizeilichen Vollstreckungsmassnahmen;
-- c) Leistungen im Sozial- und Vormundschaftsbereich;
+- c)\* Leistungen im Sozialbereich sowie im Kindes- und Erwachsenenschutz;
 - d) Leistungen im Beratungs- und Vermittlungsbereich;
 - e) das Schlichtungswesen in Mietfragen;
 - f) das Schlichtungswesen im Bereich der Gleichstellung der Geschlechter.
@@ -281,6 +281,7 @@ GS 94, 756
 | 03.09.2003 | 01.01.2005 | § 18 | aufgehoben | - |
 | 03.09.2003 | 01.01.2005 | § 27 Abs. 3<sup>bis</sup> | eingefügt | - |
 | 24.06.2004 | 01.08.2005 | § 1 Abs. 4 | geändert | - |
+| 25.01.2012 | 01.01.2013 | § 25 Abs. 1, c) | geändert | GS 2012, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -295,6 +296,7 @@ GS 94, 756
 | § 18 | 03.09.2003 | 01.01.2005 | aufgehoben | - |
 | § 19 Abs. 2 | 25.06.2003 | 01.01.2005 | geändert | - |
 | § 21 Abs. 2 | 25.06.2003 | 01.01.2005 | geändert | - |
+| § 25 Abs. 1, c) | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 27 Abs. 3<sup>bis</sup> | 03.09.2003 | 01.01.2005 | eingefügt | - |
 
 [^1]: BGS 111.1.
