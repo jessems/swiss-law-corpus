@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "390.211"
 title: "Verordnung zum Einführungsgesetz zum Tierseuchengesetz"
 lang: "de"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/5217/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1405"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zum Tierseuchengesetz
 (V EG TSG)
-Vom 19. November 2008 (Stand 1. Mai 2012)
+Vom 19. November 2008 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 2 und 3, 3 Abs. 3, 5 Abs. 4, 11 Abs. 3 und 18 des Einführungsgesetzes zum Tierseuchengesetz (EG TSG) vom 6. Mai 2008 1) und § 50
@@ -40,10 +40,6 @@ e)
 die Fleischkontrolleurinnen und Fleischkontrolleure,
 f)
 die Bieneninspektorinnen und Bieneninspektoren,
-g)
-die Schätzungsexpertinnen und Schätzungsexperten,
-h)
-Personen und Organe mit tierseuchenpolizeilichen Spezialaufgaben,
 
 1)
 2)
@@ -57,6 +53,10 @@ AGS 2008 S. 539
 1
 
 390.211
+g)
+die Schätzungsexpertinnen und Schätzungsexperten,
+h)
+Personen und Organe mit tierseuchenpolizeilichen Spezialaufgaben,
 i)
 die Gemeinderäte,
 k)
@@ -225,9 +225,8 @@ Tierhalterbeiträge
 Der Tierhalterbeitrag beträgt
 a) * pro Grossvieheinheit (GVE)
 Fr. 5.–
-b)
-pro Bienenvolk
-Fr. 0.75
+b) * pro Bienenvolk
+Fr. 1.–
 c)
 pro 100 kg Fische
 Fr. 2.–
@@ -236,7 +235,7 @@ Sofern das Inkasso des Tierhalterbeitrags für Bienenvölker direkt durch einen 
 Sinne von § 5 Abs. 5 EG TSG erfolgt, entfällt der Mindestbeitrag gemäss § 5 Abs. 3
 EG TSG.
 3
-Vom eingezogenen Betrag von Fr. 0.75 pro Bienenvolk kann der Bienenzüchterverein Fr. 0.25 als Aufwandentschädigung behalten.
+Vom eingezogenen Betrag von Fr. 1.– pro Bienenvolk kann der Bienenzüchterverein Fr. 0.25 als Aufwandentschädigung behalten. *
 4
 Als Mindestbestand für die Tierhalterbeitragspflicht gilt
 a)
@@ -258,6 +257,14 @@ und Alpakas sowie für Nutzgeflügel und Nutzkaninchen richtet sich nach den ent
 3
 Für Bienenvölker ist der Tierbestand am Stichtag 15. März massgebend.
 
+1)
+
+SR 919.117.71
+
+5
+
+390.211
+
 2. Entsorgung tierischer Nebenprodukte
 § 13
 Entsorgungsverantwortung
@@ -266,20 +273,11 @@ Tierische Nebenprodukte sind in der von der Gemeinde bezeichneten Sammelstelle
 zu entsorgen. Davon ausgenommen sind
 a)
 tierische Nebenprodukte gemäss Art. 35 der Verordnung über die Entsorgung
-von tierischen Nebenprodukten (VTNP) vom 23. Juni 2004 2).
+von tierischen Nebenprodukten (VTNP) vom 23. Juni 2004 1).
 b)
 Direktabholungen gemäss § 14,
 c)
 Entsorgungen über ein bewilligtes Tierkrematorium,
-1)
-2)
-
-SR 919.117.71
-SR 916.441.22
-
-5
-
-390.211
 d)
 Entsorgungen von Kleintieren bis 10 kg durch Vergraben auf privatem Grund.
 2
@@ -316,6 +314,13 @@ Die Rechnungstellung gemäss Absatz 1 und 3 erfolgt halbjährlich, jene gemäss
 Absatz 2 monatlich.
 1
 
+1)
+
+6
+
+SR 916.441.22
+
+390.211
 3. Schlussbestimmungen
 § 16
 Meldepflicht
@@ -328,9 +333,6 @@ Gegen Entscheide des Kantonalen Veterinärdienstes kann beim Departement Gesundh
 Verwaltungsgericht angefochten werden.
 1
 
-6
-
-390.211
 § 18
 Übergangsrecht
 1
@@ -361,18 +363,24 @@ Beschluss
 29.02.2012
 29.02.2012
 29.02.2012
+29.02.2012
+29.02.2012
 
 8
 
 Inkrafttreten
 01.05.2012
 01.05.2012
+01.01.2013
+01.01.2013
 01.05.2012
 01.05.2012
 
 Element
 § 5 Abs. 2
 § 11 Abs. 1, lit. a)
+§ 11 Abs. 1, lit. b)
+§ 11 Abs. 3
 § 15 Abs. 1
 § 15 Abs. 2
 
@@ -381,8 +389,12 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 
 AGS Fundstelle
+AGS 2012/2-3
+AGS 2012/2-3
 AGS 2012/2-3
 AGS 2012/2-3
 AGS 2012/2-3
@@ -394,6 +406,8 @@ AGS 2012/2-3
 Element
 § 5 Abs. 2
 § 11 Abs. 1, lit. a)
+§ 11 Abs. 1, lit. b)
+§ 11 Abs. 3
 § 15 Abs. 1
 § 15 Abs. 2
 
@@ -402,10 +416,14 @@ Beschluss
 29.02.2012
 29.02.2012
 29.02.2012
+29.02.2012
+29.02.2012
 
 Inkrafttreten
 01.05.2012
 01.05.2012
+01.01.2013
+01.01.2013
 01.05.2012
 01.05.2012
 
@@ -414,8 +432,12 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
 
 AGS Fundstelle
+AGS 2012/2-3
+AGS 2012/2-3
 AGS 2012/2-3
 AGS 2012/2-3
 AGS 2012/2-3
