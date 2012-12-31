@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Ordinanza del 7 novembre 2001 concernente gli impianti elettrici a bassa tensione (Ordinanza sugli impianti a bassa tensione, OIBT)"
 short: "OIBT"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20120701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente gli impianti elettrici a bassa tensione
 734.27
 
 (Ordinanza sugli impianti a bassa tensione, OIBT)
-del 7 novembre 2001 (Stato 1° luglio 2012)
+del 7 novembre 2001 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 55 numero 3 della legge del 24 giugno 19021 sugli impianti elettrici (LIE);
@@ -206,8 +206,7 @@ cercano di accordarsi. Se non pervengono a un accordo, decide il Dipartimento, p
 International Elettronical Commission (Commissione elettrotecnica internazionale).
 Comité Européen de Normalisation ELECtrotechnique (Comitato europeo di
 normalizzazione elettrotecnica).
-L’elenco dei titoli delle norme e i relativi testi possono essere richiesti al Centro svizzero
-d’informazioni sulle norme tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo.
+Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 RS 734.5
 Nuovo testo giusta il n. II 5 dell'all. 3 all'O del 18 nov. 2009 sulla compatibilità
 elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
@@ -303,19 +302,18 @@ f.
 ha superato un esame equivalente all’esame superiore di maestro installatore
 elettricista in un Paese membro del CENELEC con garanzia di reciprocità e
 può certificare lo svolgimento in Svizzera di un’attività pratica sotto la sorveglianza di una persona competente nel settore dell’installazione per un
-periodo di tre anni. L’Ispettorato decide nei casi di dubbio, previa consultazione dell’Ufficio federale della formazione professionale e della tecnologia
-(UFFT); esso può esigere un esame.
+periodo di tre anni. L’Ispettorato decide nei casi di dubbio, previa consultazione della Segreteria di Stato per la formazione, la ricerca e l’innovazione
+(SEFRI)12 esso può esigere un esame.
 
 2 I particolari dell’esame pratico sono disciplinati dalla Commissione degli esami
 
-professionali e di maestria USIE12/UCS13 con la partecipazione dell’UFFT. Diverse
-materie d’esame possono essere definite in base alla formazione precedente, mentre
-i settori delle norme, delle tecniche di misurazione e dei controlli degli impianti
-devono essere esaminati in ogni caso.
+professionali e di maestria USIE13/UCS14 con la partecipazione della SEFRI. Diverse materie d’esame possono essere definite in base alla formazione precedente,
+mentre i settori delle norme, delle tecniche di misurazione e dei controlli degli
+impianti devono essere esaminati in ogni caso.
 3 L’Ispettorato decide circa l’equivalenza di una formazione e riguardo alle profes-
 
 sioni affini a quelle di montatore o disegnatore elettricista, previa consultazione
-dell’UFFT.
+della SEFRI.
 Art. 9
 
 Autorizzazione per le imprese
@@ -323,7 +321,21 @@ Autorizzazione per le imprese
 1 Ottengono l’autorizzazione generale d’installazione le imprese che:
 
 12
+
 13
+14
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+Unione svizzera degli installatori elettricisti.
+Unione delle centrali svizzere di elettricità.
+
+5
+
+734.27
+
+Energia
 
 a.
 
@@ -334,15 +346,6 @@ esercitare con efficacia la sorveglianza tecnica sui lavori d’installazione
 b.
 
 offrono la garanzia di rispettare le prescrizioni della presente ordinanza.
-
-Unione svizzera degli installatori elettricisti.
-Unione delle centrali svizzere di elettricità.
-
-5
-
-734.27
-
-Energia
 
 2 Queste condizioni si applicano anche alle succursali gestite in modo autonomo.
 3 Se un’impresa occupa il responsabile tecnico a tempo parziale, l’autorizzazione
@@ -376,7 +379,7 @@ che:
 a.
 
 possiedono un attestato federale di capacità di montatore elettricista o un
-diploma equivalente; l’Ispettorato decide circa l’equivalenza dopo aver consultato l’UFFT; o
+diploma equivalente; l’Ispettorato decide circa l’equivalenza dopo aver consultato la SEFRI; o
 
 b.
 
@@ -402,17 +405,18 @@ Autorizzazione sostitutiva
 
 rato può rilasciare un’autorizzazione sostitutiva se l’impresa occupa almeno un controllore elettricista / capo montatore o una persona che soddisfi le condizioni poste
 agli elettricisti di fabbrica (art. 13). Tale persona deve essere menzionata nell’autorizzazione sostitutiva.
-2 L’autorizzazione sostitutiva è valida sei mesi; essa può essere prorogata al mas-
-
-simo di sei mesi.
-
 6
 
 Impianti a bassa tensione
 
 734.27
 
-3 Per tutto il tempo in cui l’impresa dispone di un’autorizzazione sostitutiva, l’Ispettorato controlla particolarmente i suoi lavori d’installazione. Le spese sono a carico
+2 L’autorizzazione sostitutiva è valida sei mesi; essa può essere prorogata al mas-
+
+simo di sei mesi.
+3 Per tutto il tempo in cui l’impresa dispone di un’autorizzazione sostitutiva, l’Ispet-
+
+torato controlla particolarmente i suoi lavori d’installazione. Le spese sono a carico
 del titolare dell’autorizzazione sostitutiva.
 
 Sezione 3: Autorizzazione d’installazione limitata
@@ -480,16 +484,17 @@ c.
 
 sui cantieri, tutti i lavori d’installazione a valle del distributore principale.
 
+7
+
+734.27
+
+Energia
+
 4 Il titolare dell’autorizzazione provvede affinché sia sempre garantita l’assistenza
 
 tecnica professionale dei dipendenti impiegati nell’azienda da parte di un servizio
 d’ispezione accreditato.
-7
-
-734.27
 Art. 14
-
-Energia
 
 Autorizzazione per installazioni speciali
 
@@ -541,23 +546,23 @@ secondo l’articolo 8, i controllori di impianti elettrici / capo montatori e i
 elettricisti titolari dell’attestato federale di capacità, i quali eseguono lavori d’installazione nei locali da loro abitati e nei locali annessi di loro proprietà.
 2 Non è inoltre necessaria un’autorizzazione d’installazione per:
 
-8
-
 a.
+
+8
 
 i lavori d’installazione eseguiti in locali abitati personalmente e nei locali
 annessi, in circuiti monofase per lampade e prese di corrente preceduti da
-ruttori di sovraintensità, e protetti da ruttore differenziale con un’intensità
-nominale di funzionamento non superiore a 30 mA;
-
-b.
-
-il montaggio e lo smontaggio di fonti luminose, con i relativi interruttori, nei
-locali abitati personalmente e nei locali annessi.
 
 Impianti a bassa tensione
 
 734.27
+
+ruttori di sovraintensità, e protetti da ruttore differenziale con un’intensità
+nominale di funzionamento non superiore a 30 mA;
+b.
+
+il montaggio e lo smontaggio di fonti luminose, con i relativi interruttori, nei
+locali abitati personalmente e nei locali annessi.
 
 3 Gli impianti elettrici di cui ai capoversi 1 e 2 lettera a devono essere controllati dal
 
@@ -625,18 +630,16 @@ mane, ogni fattispecie che richiede una modifica dell’autorizzazione d’insta
 a.
 
 le condizioni per il rilascio non sono più soddisfatte;
+9
 
+734.27
 b.
+
+Energia
 
 nonostante diffida, il titolare dell’autorizzazione o il suo personale infrangono gravemente la presente ordinanza.
 
 3 L’Ispettorato può rendere pubblica la revoca di un’autorizzazione d’installazione.
-
-9
-
-734.27
-
-Energia
 
 Art. 20
 
@@ -703,16 +706,15 @@ d’installazione
 
 zazione sostitutiva deve annunciare al gestore della rete che alimenta l’impianto,
 mediante notificazione, i lavori effettuati sull’impianto, prima della loro esecuzione.
-Se la potenza di allacciamento degli impianti è inferiore complessivamente a
-3,6 kVA, i lavori d’installazione possono essere eseguiti senza avviso d’installazione
-al gestore della rete. Il rapporto di sicurezza deve essere allestito in ogni caso.
-
 10
 
 Impianti a bassa tensione
 
 734.27
 
+Se la potenza di allacciamento degli impianti è inferiore complessivamente a
+3,6 kVA, i lavori d’installazione possono essere eseguiti senza avviso d’installazione
+al gestore della rete. Il rapporto di sicurezza deve essere allestito in ogni caso.
 2 Dopo il controllo finale, il proprietario notifica al gestore della rete la conclusione
 
 dei lavori d’installazione consegnandogli il rapporto di sicurezza.
@@ -774,6 +776,13 @@ l’Ispettorato.
 2 Gli organi di controllo indipendenti e i servizi d’ispezione accreditati necessitano
 
 di un’autorizzazione dell’Ispettorato per effettuare il controllo.
+
+11
+
+734.27
+
+Energia
+
 3 I gestori di rete possono assumere i compiti di un organo di controllo indipendente
 
 o di un servizio d’ispezione accreditato solo se:
@@ -781,12 +790,8 @@ a.
 
 costituiscono un’unità organizzativa indipendente sul piano giuridico e
 finanziario; o
-11
 
-734.27
 b.
-
-Energia
 
 effettuano controlli tecnici come organo di controllo indipendente o servizio
 d’ispezione accreditato solo per impianti che non sono alimentati dalle loro
@@ -796,7 +801,7 @@ devono tenere una contabilità separata.
 4 L’accreditamento
 
 dei servizi d’ispezione è retto dall’ordinanza del 17 giugno
-199614 sull’accreditamento e sulla designazione. Il Dipartimento può stabilire i
+199615 sull’accreditamento e sulla designazione. Il Dipartimento può stabilire i
 requisiti tecnici dell’accreditamento; a tale scopo sente l’Ispettorato e le organizzazioni professionali.
 Art. 27
 
@@ -853,9 +858,15 @@ Modifica, revoca ed estinzione dell’autorizzazione di controllo
 mane, ogni fattispecie che richiede una modifica dell’autorizzazione di controllo.
 2 L’autorizzazione di controllo è revocata se:
 
-14
+15
 
 12
+
+RS 946.512
+
+Impianti a bassa tensione
+
+734.27
 
 a.
 
@@ -864,12 +875,6 @@ le condizioni per il rilascio non sono più soddisfatte;
 b.
 
 nonostante diffida, il titolare dell’autorizzazione o il suo personale infrangono gravemente la presente ordinanza.
-
-RS 946.512
-
-Impianti a bassa tensione
-
-734.27
 
 3 L’autorizzazione
 
@@ -1139,7 +1144,7 @@ Art. 41
 Tasse
 
 Per l’attività di controllo e per le decisioni secondo la presente ordinanza, l’Ispettorato preleva tasse conformemente agli articoli 9 e 10 dell’ordinanza del 7 dicembre
-199215 sull’Ispettorato federale degli impianti a corrente forte.
+199216 sull’Ispettorato federale degli impianti a corrente forte.
 Art. 42
 
 Disposizioni penali
@@ -1164,12 +1169,12 @@ Art. 43
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 settembre 198916 concernente gli impianti elettrici a bassa tensione è abrogata.
+L’ordinanza del 6 settembre 198917 concernente gli impianti elettrici a bassa tensione è abrogata.
 Art. 44
 
 Disposizioni transitorie
 
-1 e 2 ...17
+1 e 2 ...18
 3 Gli attestati di competenza rilasciati secondo il diritto anteriore rimangono validi.
 4 Il titolare, secondo il diritto anteriore, di un’autorizzazione per eseguire controlli di
 
@@ -1180,9 +1185,9 @@ controllo entro due anni dall’entrata in vigore della presente ordinanza.
 6 I periodi di controllo fissati in base al diritto anteriore sono mantenuti. Se il controllo di un impianto richiesto dal diritto anteriore non ha ancora avuto luogo al
 momento dell’entrata in vigore della presente ordinanza, deve essere eseguito secondo le prescrizioni procedurali anteriori:
 
-15
 16
 17
+18
 
 RS 734.24
 [RU 1989 1834, 1990 924, 1992 2499 art. 15 n. 1, 1997 1008 all. n. 3, 1998 54 all. n. 4,
