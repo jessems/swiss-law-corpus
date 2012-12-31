@@ -4,8 +4,8 @@ sr: "921.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085"
 title: "Regolamento del 2 agosto 1994 concernente la formazione pratica dei diplomati universitari in ambito forestale"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei diplomati universitari in ambito forestale1
 
 921.211.1
 
-del 2 agosto 1994 (Stato 1° gennaio 2008)
+del 2 agosto 1994 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni, 2
@@ -56,29 +56,34 @@ c.
 
 imparare a trattare con le autorità, con i proprietari di boschi e con la popolazione e mettere in pratica le capacità acquisite.
 
-2 I praticanti devono inoltre imparare quali sono i compiti principali dell’attività
-
-forestale e come eseguirli personalmente.
 RU 1994 2085
 1
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
 2
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
 3
 RS 921.01
 4
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
 5
-Introdotta dal n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
+Introdotta dal n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
 
 1
 
 921.211.1
-Art. 36
 
 Foreste
 
+2 I praticanti devono inoltre imparare quali sono i compiti principali dell’attività
+
+forestale e come eseguirli personalmente.
 Durata e svolgimento della pratica
+
+Art. 36
 
 1 La pratica dura almeno 12 mesi e si divide in una parte obbligatoria e in una parte
 
@@ -136,34 +141,34 @@ un major in gestione forestale e paesaggistica presso il PFZ.
 2 I relativi attestati devono essere inoltrati alla Commissione al più tardi un mese
 
 dopo l’inizio della pratica.
-3 In base all’articolo 5 dell’ordinanza dell’11 settembre 19968 sulle scuole univer-
 
-sitarie professionali, il riconoscimento dell’equivalenza di diplomi esteri è affidato
-all’UFFT per quanto riguarda il settore delle scuole universitarie professionali, e alla
-Conferenza dei Rettori delle Università Svizzere (CRUS) per quanto riguarda il
-settore universitario.
 6
 7
-8
 
 2
 
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-RS 414.711
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
 
-Formazione pratica dei diplomati universitari in ambito forestale
-
-Art. 5
+Formazione pratica dei diplomati universitari in ambito forestale. R
 
 921.211.1
+
+3 In base all’articolo 5 dell’ordinanza dell’11 settembre 19968 sulle scuole universitarie professionali, il riconoscimento dell’equivalenza di diplomi esteri è affidato
+alla Segreteria di Stato per la formazione, la ricerca e l’innovazione9 per quanto
+riguarda il settore delle scuole universitarie professionali, e alla Conferenza dei
+Rettori delle Università Svizzere (CRUS) per quanto riguarda il settore universitario.
+
+Art. 5
 
 Luoghi della pratica
 
 1 La parte obbligatoria deve aver luogo in un servizio forestale pubblico in Svizzera.
 2 La parte opzionale da assolvere può essere eseguita nel settore forestale o in un
 
-settore affine in Svizzera o all’estero. 9
+settore affine in Svizzera o all’estero. 10
 Art. 6
 
 Iscrizione provvisoria e definitiva
@@ -171,7 +176,7 @@ Iscrizione provvisoria e definitiva
 1 L’iscrizione provvisoria deve essere inoltrata alla Commissione almeno sei mesi
 
 prima dell’inizio della pratica. Successivamente la Commissione assegna il luogo
-della parte obbligatoria e designa un membro della Commissione quale esperto. 10
+della parte obbligatoria e designa un membro della Commissione quale esperto. 11
 2 L’iscrizione definitiva deve essere inoltrata alla Commissione almeno due mesi
 
 prima dell’inizio della pratica, così come la programmazione didattica con indicazione del piano cronologico, dei luoghi e dei contenuti, compresi i corsi che si intendono frequentare.
@@ -187,41 +192,48 @@ dopo la designazione del luogo in cui si svolgerà la parte obbligatoria della
 pratica, mettersi in contatto con l’insegnante e l’esperto per concordare
 l’inizio della pratica, il relativo piano cronologico e il contenuto;
 
-b.11 una settimana dopo l’inizio della parte obbligatoria della pratica e di ogni
+b.12 una settimana dopo l’inizio della parte obbligatoria della pratica e di ogni
 blocco della parte opzionale ancora da eseguire, inoltrare all’esperto il piano
 cronologico e il piano particolareggiato del programma di formazione;
 c.
 
+8
+9
+
+10
+11
+12
+
 informare senza indugio l’esperto su ogni modifica importante apportata al
 piano cronologico e al contenuto della pratica;
 
-d.12 redigere un rapporto finale sia sulla parte obbligatoria della pratica sia sui
+RS 414.711
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
+con effetto dal 1° gen. 2013.
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+
+3
+
+921.211.1
+
+Foreste
+
+d.13 redigere un rapporto finale sia sulla parte obbligatoria della pratica sia sui
 singoli blocchi della parte opzionale ancora da eseguire e allegarvi i progetti,
 le relazioni e le trattazioni su problemi particolari;
-e.13 inviare i rapporti finali vistati dagli insegnanti e gli allegati all’esperto
+e.14 inviare i rapporti finali vistati dagli insegnanti e gli allegati all’esperto
 almeno tre settimane dopo la fine sia della parte obbligatoria sia dei singoli
 blocchi della parte opzionale della pratica ancora da eseguire.
 2 I rapporti finali devono fornire una visione d’assieme sul periodo di pratica e sui
 lavori eseguiti.
 
-9
-10
-11
-12
-13
-
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-
-3
-
-921.211.1
 Art. 8
-
-Foreste
 
 Certificato di pratica e certificato di eleggibilità
 
@@ -234,10 +246,10 @@ obiettivi della formazione.
 imporre di ripetere la parte obbligatoria della pratica, completamente o in parte.
 3 La Commissione rilascia ai titolari del certificato di pratica anche un certificato di
 
-eleggibilità previa presentazione del diploma universitario in ambito forestale. 14
+eleggibilità previa presentazione del diploma universitario in ambito forestale. 15
 
 Sezione 3: Commissione
-Art. 915
+Art. 916
 
 Composizione
 
@@ -265,11 +277,32 @@ Compiti della Commissione
 1 La Commissione organizza la pratica ed emana istruzioni per il corpo insegnante e i
 
 praticanti.
+
+13
+14
+15
+16
+
+4
+
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+
+Formazione pratica dei diplomati universitari in ambito forestale. R
+
+921.211.1
+
 2 Stabilisce il contenuto e la durata dei corsi di formazione per gli insegnanti e li
 
 attua in collaborazione con i Cantoni.
 3 In collaborazione con i Cantoni e le associazioni offre corsi per praticanti.
-4 ... 16
+4 ... 17
 5 Valuta
 
 l’idoneità professionale dei praticanti in base alla proposta dell’esperto
@@ -281,21 +314,6 @@ Decisioni
 1 Le decisioni della Commissione vengono prese generalmente durante le sedute
 
 della stessa; su disposizione del presidente, possono essere prese mediante circolazione degli atti.
-
-14
-15
-16
-
-4
-
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Abrogato dal n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-
-Formazione pratica dei diplomati universitari in ambito forestale
-
-921.211.1
-
 2 La Commissione decide a maggioranza dei membri presenti; nel caso di decisioni
 
 mediante circolazione degli atti, a maggioranza dei membri.
@@ -308,7 +326,7 @@ Esperti
 1 Può essere nominato quale esperto chi lavora come dirigente di un ufficio di cir-
 
 condario forestale o ricopre un’altra funzione superiore nel servizio forestale pubblico e ha già istruito praticanti oppure chi è attivo in un altro settore forestale e dispone
-di elevate competenze professionali. 17
+di elevate competenze professionali. 18
 2 Un esperto assiste in genere non più di quattro praticanti.
 3 Gli esperti devono:
 
@@ -336,6 +354,9 @@ pratica in base a detto rapporto e alla valutazione da parte del corpo insegnant
 
 4 Il rapporto dell’esperto verte su:
 
+17
+18
+
 a.
 
 un controllo che la pratica si svolge in maniera conforme al regolamento;
@@ -344,7 +365,17 @@ b.
 
 una valutazione dei compiti eseguiti e
 
+Abrogato dal n. I dell’O del DATEC del 30 nov. 2006, con effetto dal 12 dic. 2006
+(RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+
+5
+
+921.211.1
 c.
+
+Foreste
 
 una valutazione sul raggiungimento delle mete poste dal programma di formazione.
 
@@ -359,17 +390,6 @@ Corpo insegnante per la parte obbligatoria della pratica
 dario forestale o ricopre un’altra carica superiore nel servizio forestale pubblico, ha
 frequentato un corso di formazione per insegnanti e offre garanzia per il raggiungimento degli scopi della formazione.
 3 Gli insegnanti devono frequentare periodicamente corsi di aggiornamento.
-
-17
-
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-
-5
-
-921.211.1
-
-Foreste
-
 4 La Commissione può raccomandare ai Cantoni di esonerare dal loro compito gli
 
 insegnanti il cui insegnamento non corrisponde agli scopi della formazione o è gravemente carente.
@@ -380,7 +400,7 @@ Posti e insegnanti per la parte opzionale della pratica
 1 I posti per la parte opzionale della pratica ancora da eseguire sono autorizzati
 
 dall’esperto su proposta del praticante se detti posti garantiscono il raggiungimento
-degli obiettivi della formazione. 18
+degli obiettivi della formazione. 19
 2 Si raccomanda agli insegnanti della parte opzionale della pratica di frequentare un
 
 corso di formazione apposito.
@@ -393,49 +413,53 @@ Compiti del corpo insegnante
 assicurando la messa in pratica delle conoscenze acquisite durante lo studio, possibilmente in tutte le materie forestali.
 2 Nella prima settimana della parte obbligatoria e dei singoli blocchi previsti per la
 
-parte opzionale ancora da eseguire, gli insegnanti devono elaborare insieme ai praticanti il piano cronologico e i programmi particolareggiati di formazione. 19
+parte opzionale ancora da eseguire, gli insegnanti devono elaborare insieme ai praticanti il piano cronologico e i programmi particolareggiati di formazione. 20
 3 Entro quattro settimane dalla fine della pratica, gli insegnanti devono redigere e
 
 inoltrare all’esperto e comunicare al praticante una valutazione delle capacità professionali del praticante.
 4 Un insegnante può seguire solo un praticante.
+
+19
+20
+
+6
+
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
+
+Formazione pratica dei diplomati universitari in ambito forestale. R
+
+921.211.1
 
 Sezione 5: Disposizioni finali
 Art. 16
 
 Diritto previgente: abrogazione
 
-Il regolamento del 23 maggio 197320 concernente la pratica forestale è abrogato.
-Art. 1721
-Art. 17a22
+Il regolamento del 23 maggio 197321 concernente la pratica forestale è abrogato.
+Art. 1722
+Art. 17a23
 
 Disposizione transitoria della modifica del 30 novembre 2006
 
 Per i titolari di un diploma di ingegnere forestale del PFZ si applica il diritto previgente.
-
-18
-19
-20
-21
-22
-
-6
-
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-[RU 1973 968]
-Abrogato dal n. V 22 dell'O del 22 ago. 2007 concernente l'aggiornamento formale del
-diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-Introdotto dal n. I dell’O del DATEC del 30 nov. 2006 (RU 2006 5241).
-
-Formazione pratica dei diplomati universitari in ambito forestale
-
 Art. 18
-
-921.211.1
 
 Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° luglio 1995.
+
+21
+22
+23
+
+[RU 1973 968]
+Abrogato dal n. V 22 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+Introdotto dal n. I dell’O del DATEC del 30 nov. 2006, in vigore dal 12 dic. 2006
+(RU 2006 5241).
 
 7
 

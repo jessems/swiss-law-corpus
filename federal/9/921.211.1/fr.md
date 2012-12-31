@@ -4,8 +4,8 @@ sr: "921.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085"
 title: "Règlement du 2 août 1994 sur la formation forestière pratique des diplômés des hautes écoles dans le domaine forestier"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20080101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2085_2085_2085/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2085_2085_2085-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des hautes écoles dans le domaine forestier1
 
 921.211.1
 
-du 2 août 1994 (Etat le 1er janvier 2008)
+du 2 août 1994 (Etat le 1er janvier 2013)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication,2
@@ -27,9 +27,11 @@ Section 1
 Objet
 
 Art. 1
-1 Le présent règlement règle la formation forestière pratique (stage) des diplômés des
+1 Le présent règlement règle la formation forestière pratique (stage) des diplômés
 
-hautes écoles dans le domaine forestier qui veulent être nommés à la tête d’un arrondissement forestier ou assumer une autre fonction supérieure dans un service forestier public, fédéral ou cantonal.4
+des hautes écoles dans le domaine forestier qui veulent être nommés à la tête d’un
+arrondissement forestier ou assumer une autre fonction supérieure dans un service
+forestier public, fédéral ou cantonal.4
 2 Il règle en outre la composition et les tâches de la commission qui organise et
 
 surveille le stage, ainsi que les tâches des maîtres de stage.
@@ -60,28 +62,32 @@ propriétaires de forêt et la population.
 
 RO 1994 2085
 1
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
 2
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
 3
 RS 921.01
 4
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
 5
-Introduite par le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Introduite par le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
 
 1
 
 921.211.1
 
-Forêts
+Forêt
 
 2 Ils doivent en outre apprendre à connaître les travaux les plus importants de la
 
 pratique forestière et savoir les exécuter.
-Art. 36
-
 Durée et organisation du stage
+
+Art. 36
 
 1 Le stage dure au minimum douze mois et est constitué d’une partie obligatoire et
 
@@ -114,8 +120,8 @@ demande de prise en considération selon l’al. 4 doit être déposée avec
 l’inscription préalable; la commission statue.
 
 6 Les cours proposés (art. 10, al. 3) ou conseillés par la commission sont pris en
-
 considération dans la durée totale du stage.
+
 Art. 47
 
 Admission
@@ -129,7 +135,10 @@ d’agronomie de Zollikofen;
 
 b.
 
-a obtenu un diplôme de «bachelor» en sciences de l’environnement avec spécialisation en forêt et gestion du paysage de l’EPFZ et accompli le stage professionnel (30 crédits) prescrit dans le cadre de la filière «master» en sciences de l’environnement de l’EPFZ;
+a obtenu un diplôme de «bachelor» en sciences de l’environnement avec
+spécialisation en forêt et gestion du paysage de l’EPFZ et accompli le stage
+professionnel (30 crédits) prescrit dans le cadre de la filière «master» en
+sciences de l’environnement de l’EPFZ;
 
 c.
 
@@ -145,27 +154,32 @@ après le début du stage.
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
 
-Formation forestière pratique des diplômés des hautes écoles
+Formation forestière pratique des diplômés
+des hautes écoles dans le domaine forestier. R
 
 921.211.1
 
 3 La reconnaissance des diplômes étrangers incombe, en vertu de l’art. 5 de l’ordon-
 
-nance du 11 septembre 1996 sur les hautes écoles spécialisées8, à l’OFFT pour le
-domaine des hautes écoles spécialisées et à la Conférence des recteurs des universités suisses (CRUS) pour le domaine universitaire.
+nance du 11 septembre 1996 sur les hautes écoles spécialisées8, au Secrétariat d’Etat
+à la formation, à la recherche et à l’innovation9 pour le domaine des hautes écoles
+spécialisées et à la Conférence des recteurs des universités suisses (CRUS) pour le
+domaine universitaire.
 Art. 5
 
 Lieux de stage
 
-1 La partie obligatoire du stage doit être accomplie dans un service forestier public en
+1 La partie obligatoire du stage doit être accomplie dans un service forestier public
 
-Suisse.
+en Suisse.
 2 Le solde de la partie obligatoire à option peut être effectué dans le domaine fores-
 
-tier ou dans un domaine apparenté, en Suisse ou à l’étranger.9
+tier ou dans un domaine apparenté, en Suisse ou à l’étranger.10
 Art. 6
 
 Inscription préalable et définitive
@@ -173,7 +187,7 @@ Inscription préalable et définitive
 1 L’inscription préalable doit être adressée à la commission au plus tard six mois
 
 avant le début du stage; la commission désigne ensuite le lieu du stage pour la partie
-obligatoire et l’expert parmi les membres de la commission.10
+obligatoire et l’expert parmi les membres de la commission.11
 2 L’inscription définitive doit être adressée à la commission au plus tard deux mois
 
 avant le début du stage. La planification du stage doit lui être remise en même temps
@@ -191,17 +205,15 @@ de prendre contact avec le maître de stage et l’expert après désignation du
 lieu de stage pour la partie obligatoire, afin de discuter du début du stage et
 de son déroulement (calendrier et activités);
 
-b.11 de présenter à l’expert le calendrier et le programme de formation détaillé de
+b.12 de présenter à l’expert le calendrier et le programme de formation détaillé de
 la partie obligatoire et de chaque bloc du solde de la partie obligatoire à
 option, une semaine après le début de la partie concernée;
 c.
 
 d’annoncer à l’expert à l’avance toute modification importante du déroulement du stage concernant le calendrier ou les activités;
 
-d.12 de rédiger un rapport final sur la partie obligatoire du stage et sur chaque
-bloc du solde de la partie obligatoire à option; les projets élaborés, les comptes rendus et les mémoires sur des problèmes particuliers seront joints au
-rapport;
-
+d.13 de rédiger un rapport final sur la partie obligatoire du stage et sur chaque
+bloc du solde de la partie obligatoire à option; les projets élaborés, les
 8
 9
 10
@@ -209,23 +221,29 @@ rapport;
 12
 
 RS 414.711
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
 
 3
 
 921.211.1
 
-Forêts
+Forêt
 
-e.13 de remettre à l’expert le rapport final et ses annexes visés par le maître de
+comptes rendus et les mémoires sur des problèmes particuliers seront joints
+au rapport;
+e.14 de remettre à l’expert le rapport final et ses annexes visés par le maître de
 stage, au plus tard trois semaines après l’achèvement de la partie obligatoire
 du stage ou de chacun des blocs du solde de la partie obligatoire à option.
 2 Le rapport final doit donner un aperçu des travaux exécutés et des périodes de
-
 formation prises en considération.
+
 Art. 8
 
 Attestation de stage et certificat d’éligibilité
@@ -239,13 +257,13 @@ ordonner la répétition partielle ou totale de la partie obligatoire du stage.
 3 Sur présentation du certificat attestant la réussite des études dans une haute école
 
 dans le domaine forestier, la commission délivre en outre le certificat d’éligibilité
-aux détenteurs d’une attestation de stage.14
+aux détenteurs d’une attestation de stage.15
 
 Section 3
 
 Commission
 
-Art. 915
+Art. 916
 
 Composition
 
@@ -276,25 +294,30 @@ stage et pour les stagiaires.
 2 Elle fixe le programme et la durée des cours de formation destinés aux maîtres de
 
 stage et organise ces cours en collaboration avec les cantons.
-3 En collaboration avec les cantons et les associations, elle offre des cours destinés
-
-aux stagiaires.
-
 13
 14
 15
+16
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
 
-Formation forestière pratique des diplômés des hautes écoles
+Formation forestière pratique des diplômés
+des hautes écoles dans le domaine forestier. R
 
 921.211.1
 
-4 ...16
+3 En collaboration avec les cantons et les associations, elle offre des cours destinés
+aux stagiaires.
+4 ...17
 5 Elle juge l’aptitude professionnelle des stagiaires, en se fondant sur la proposition
 
 de l’expert (art. 12, al. 3, let. e).
@@ -318,7 +341,7 @@ Experts
 
 tier ou exerce une autre fonction supérieure dans un service forestier public et a déjà
 formé des stagiaires ou celle qui exerce avec des compétences professionnelles
-élevées une fonction dans un autre domaine forestier.17
+élevées une fonction dans un autre domaine forestier.18
 2 Un expert s’occupe en général de quatre stagiaires au maximum.
 3 Les experts doivent:
 
@@ -348,8 +371,8 @@ l’attestation de stage.
 
 4 Le rapport de l’expert contiendra:
 
-16
 17
+18
 
 a.
 
@@ -359,18 +382,19 @@ b.
 
 une appréciation des tâches accomplies;
 
-c.
-
-une appréciation indiquant si les buts de la formation ont été atteints.
-
-Abrogé par le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Abrogé par le ch. I de l’O du DETEC du 30 nov. 2006, avec effet au 12 déc. 2006
+(RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
 
 5
 
 921.211.1
+c.
 
-Forêts
+Forêt
+
+une appréciation indiquant si les buts de la formation ont été atteints.
 
 Section 4
 
@@ -384,8 +408,8 @@ Maîtres de stage pour la partie obligatoire
 2 Peut être nommé maître de stage la personne qui dirige un arrondissement forestier
 
 ou exerce une autre fonction supérieure dans un service forestier public, a suivi un
-cours de formation destiné aux maîtres de stage et offre toute garantie que les buts de
-la formation pourront être atteints.
+cours de formation destiné aux maîtres de stage et offre toute garantie que les buts
+de la formation pourront être atteints.
 3 Les maîtres de stage suivront périodiquement des séminaires de formation conti-
 
 nue.
@@ -400,7 +424,7 @@ Maîtres de stage pour la partie obligatoire à option
 1 L’expert approuve la place de stage pour le solde de la partie obligatoire à option
 
 proposée par le stagiaire à condition qu’elle présente les garanties nécessaires pour
-que les buts visés par la formation puissent être atteints.18
+que les buts visés par la formation puissent être atteints.19
 2 Il est recommandé aux maîtres de stage pour la partie obligatoire à option de suivre
 
 un cours de formation.
@@ -413,23 +437,27 @@ Tâches des maîtres de stage
 assurent l’application dans la pratique du savoir acquis pendant les études, dans
 toutes les disciplines forestières si possible.
 2 Pendant la première semaine de la partie obligatoire du stage et de chaque bloc du
+
 solde de la partie obligatoire à option, les maîtres de stage établissent le calendrier et
-les programmes de formation détaillés, en collaboration avec les stagiaires.19
+les programmes de formation détaillés, en collaboration avec les stagiaires.20
 3 Dans un délai de quatre semaines après l’achèvement du stage, ils procèdent à une
 
 appréciation des capacités professionnelles du stagiaire, qu’ils remettent à l’expert et
 qu’ils communiquent au stagiaire.
 4 Un maître de stage ne peut s’occuper que d’un stagiaire à la fois.
 
-18
 19
+20
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
 
-Formation forestière pratique des diplômés des hautes écoles
+Formation forestière pratique des diplômés
+des hautes écoles dans le domaine forestier. R
 
 Section 5
 
@@ -441,9 +469,9 @@ Abrogation du droit en vigueur
 
 921.211.1
 
-Le règlement du 23 mai 197320 concernant le stage forestier est abrogé.
-Art. 1721
-Art. 17a22
+Le règlement du 23 mai 197321 concernant le stage forestier est abrogé.
+Art. 1722
+Art. 17a23
 
 Disposition transitoire de la modification du 30 novembre 2006
 
@@ -455,14 +483,15 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er juillet 1995.
 
-20
 21
 22
+23
 
 [RO 1973 968]
 Abrogé par le ch. V 22 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-Introduit par le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
+Introduit par le ch. I de l’O du DETEC du 30 nov. 2006, en vigueur depuis le
+12 déc. 2006 (RO 2006 5241).
 
 7
 
@@ -470,4 +499,4 @@ Introduit par le ch. I de l’O du DETEC du 30 nov. 2006 (RO 2006 5241).
 
 8
 
-Forêts
+Forêt
