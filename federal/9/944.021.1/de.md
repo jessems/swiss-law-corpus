@@ -4,19 +4,19 @@ sr: "944.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/380"
 title: "Verordnung des WBF vom 7. Juni 2010 über die Deklaration von Holz und Holzprodukten"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 944.021.1
-Verordnung des EVD
+Verordnung des WBF
 über die Deklaration von Holz und Holzprodukten
-vom 7. Juni 2010 (Stand am 1. Januar 2012)
+vom 7. Juni 2010 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD),
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 1 Absatz 2 und 2 Absatz 2 der Verordnung vom
-4. Juni 20101 über die Deklaration von Holz und Holzprodukten,
+4. Juni 20102 über die Deklaration von Holz und Holzprodukten,
 verordnet:
 Art. 1
 
@@ -30,11 +30,11 @@ Referenzsystem für die Deklaration der Holzart
 Als Referenzsystem zur Deklaration der Holzart gelten:
 a.
 
-das Handelshölzerverzeichnis der Schweizer Holzhandelszentrale2; und
+das Handelshölzerverzeichnis der Schweizer Holzhandelszentrale3; und
 
 b.
 
-die Norm SN EN 13556:20033.
+die Norm SN EN 13556:20034.
 
 Art. 3
 
@@ -44,10 +44,13 @@ Diese Verordnung tritt am 1. Oktober 2010 in Kraft.
 
 AS 2010 2877
 1
-SR 944.021
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
-Das Verzeichnis kann eingesehen werden unter: www.konsum.admin.ch.
+SR 944.021
 3
+Das Verzeichnis kann eingesehen werden unter: www.konsum.admin.ch.
+4
 Der Text dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
 für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
@@ -57,7 +60,7 @@ für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 
 Konsumentenschutz
 
-Anhang4
+Anhang5
 (Art. 1)
 
 Hölzer und Holzprodukte, für welche die Deklarationspflicht gilt
@@ -124,14 +127,14 @@ Schindeln
 
 Pfosten und Balken aus Massivholz
 
-4
+5
 
 2
 
-Bereinigt gemäss Ziff. I der V des EVD vom 2. Dez. 2011, in Kraft seit 1. Jan. 2012
+Bereinigt gemäss Ziff. I der V des WBF vom 2. Dez. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 6267).
 
-Deklaration von Holz und Holzprodukten. V des EVD
+Deklaration von Holz und Holzprodukten. V des WBF
 
 Zolltarifnummer
 

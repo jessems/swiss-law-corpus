@@ -4,21 +4,21 @@ sr: "944.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/380"
 title: "Ordinanza del DEFR del 7 giugno 2010 sulla dichiarazione concernente il legno e i prodotti del legno"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DFE
+Ordinanza del DEFR
 sulla dichiarazione concernente il legno e
 i prodotti del legno
 
 944.021.1
 
-del 7 giugno 2010 (Stato 1° gennaio 2012)
+del 7 giugno 2010 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia (DFE),
-visti gli articoli 1 capoverso 2 e 2 capoverso 2 dell’ordinanza del 4 giugno 20101
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
+visti gli articoli 1 capoverso 2 e 2 capoverso 2 dell’ordinanza del 4 giugno 20102
 sulla dichiarazione concernente il legno e i prodotti del legno,
 ordina:
 Art. 1
@@ -34,11 +34,11 @@ Sistema di riferimento per la dichiarazione del tipo di legno
 Per la dichiarazione del tipo di legno valgono i seguenti sistemi di riferimento:
 a.
 
-l’elenco dei tipi di legno commerciali della Centrale svizzera per il commercio del legno2; e
+l’elenco dei tipi di legno commerciali della Centrale svizzera per il commercio del legno3; e
 
 b.
 
-la norma SN EN 13556:20033.
+la norma SN EN 13556:20034.
 
 Art. 3
 
@@ -48,10 +48,14 @@ La presente ordinanza entra in vigore il 1° ottobre 2010.
 
 RU 2010 2877
 1
-RS 944.021
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
-L’elenco può essere consultato sul sito Internet www.konsum.admin.ch.
+RS 944.021
 3
+L’elenco può essere consultato sul sito Internet www.konsum.admin.ch.
+4
 Il testo di tale norma può essere richiesto al Centro svizzero d’informazione sulle regole
 tecniche (switec), Bürglistrasse 29, 8400 Winterthur, Internet: www.snv.ch
 
@@ -61,7 +65,7 @@ tecniche (switec), Bürglistrasse 29, 8400 Winterthur, Internet: www.snv.ch
 
 Protezione dei consumatori
 
-Allegato4
+Allegato5
 (art. 1)
 
 Legno e prodotti del legno per i quali vale l’obbligo
@@ -133,14 +137,14 @@ Pali e travi in legno massiccio
 
 Mobili per sedersi con parti principali in legno massiccio
 
-4
+5
 
 2
 
-Aggiornato dal n. I dell’O del DFE del 2 dic. 2011, in vigore dal 1° gen. 2012
+Aggiornato dal n. I dell’O del DEFR del 2 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6267).
 
-Dichiarazione concernente il legno e i prodotti del legno. O del DFE
+Dichiarazione concernente il legno e i prodotti del legno. O del DEFR
 
 Voce di tariffa
 (VT)
