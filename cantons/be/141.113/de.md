@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.113"
 title: "Verordnung über das Stimmregister"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128825/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/128831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22949"
 format: "pdf"
 ---
@@ -89,10 +89,12 @@ Einzutragende Personen
 
 Wohnsitz in der Gemeinde haben, sind im Stimmregister einzutragen:
 1. als in eidgenössischen und kantonalen Angelegenheiten stimmberechtigt: alle
-Schweizerbürgerinnen und Schweizerbürger, die nicht wegen Geisteskrankheit oder
-Geistesschwäche entmündigt sind (Art. 369 ZGB [SR 210]) und im Kanton Bern ihren politischen
-Wohnsitz haben, sowie Auslandschweizerinnen und Auslandschweizer, welche die Gemeinde als
-ihre Stimmgemeinde bezeichnet haben;
+Schweizerbürgerinnen und Schweizerbürger, die nicht wegen dauernder Urteilsunfähigkeit unter
+umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten
+werden und im Kanton Bern ihren politischen Wohnsitz haben, sowie Auslandschweizerinnen
+und Auslandschweizer, welche die Gemeinde als ihre Stimmgemeinde bezeichnet haben;
+[Fassung vom 24. 10. 2012]
+
 2. als in Gemeindeangelegenheiten stimmberechtigt: alle seit drei Monaten in der Gemeinde
 wohnhaften Schweizerbürgerinnen und Schweizerbürger, die in kantonalen Angelegenheiten
 stimmberechtigt sind.
@@ -111,16 +113,13 @@ angemeldet ist.
 
 usw.) hinterlegt, erwirbt hier politischen Wohnsitz nur, wenn er schriftlich nachweist, dass er am Ort, wo
 der Heimatschein liegt, nicht im Stimmregister eingetragen ist.
-3 In einer andern Gemeinde als der ihres zivilrechtlichen Wohnsitzes (Sitz der Vormundschaftsbehörde)
-
-können Entmündigte politischen Wohnsitz nur begründen, wenn sie schriftlich nachweisen, dass sie nicht
-im Stimmregister ihres zivilrechtlichen Wohnsitzes und auch nicht im Stimmregister des Ortes eingetragen
-sind, wo der Heimatschein hinterlegt ist. [Fassung vom 23. 10. 2002]
+3 … [Aufgehoben am 24. 10. 2012]
 4 Die Vorschriften über die politischen Rechte der Auslandschweizer bleiben vorbehalten. [Entspricht dem
 
 bisherigen Absatz 3]
 
 Art. 13 [Fassung vom 23. 10. 2002]
+
 Beginn der Einwohnungsfrist
 Die Frist von drei Monaten für die Erlangung des Stimmrechts in Gemeindeangelegenheiten beginnt mit
 der ordnungsgemässen Anmeldung bei der Einwohnerkontrolle zu laufen.
@@ -212,6 +211,7 @@ Kenntnis.
 2 ... [Aufgehoben am 23. 10. 2002]
 
 Art. 18
+
 Abschluss des Stimmregisters
 1 Vor einer Abstimmung oder Wahl ist das Stimmregister rechtzeitig abzuschliessen (Art. 15 Abs. 2).
 2 Eintragungen sind vorzunehmen, wenn feststeht, dass die Teilnahmevoraussetzungen am
@@ -275,8 +275,7 @@ Art. 24
 Kirchgemeinden
 Auf die Stimmregister der Kirchgemeinden ist diese Verordnung sinngemäss anwendbar, soweit die
 Verordnung vom 8. Mai 1996 über die Pfarrwahlen [Aufgehoben, jetzt V vom 19. 10. 2011 über das
-
-Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarrer- und Hilfspfarrstellen, BSG 414.311] nicht etwas
+Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen, BSG 414.311] nicht etwas
 anderes bestimmt. [Fassung vom 23. 10. 2002]
 
 Art. 25
@@ -314,3 +313,5 @@ BAG 08–122, in Kraft am 1. 1. 2009
 gemäss Ziffern 1.6.1 bis 1.6.10 des Anhangs 1 zur RegV gilt erst ab dem 1. Januar 2011.
 2. Die Gemeinden setzen Artikel 14 Buchstabe h der Verordnung über das Stimmregister bis
 spätestens am 30. November 2011 um.
+24.10.2012 V
+über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
