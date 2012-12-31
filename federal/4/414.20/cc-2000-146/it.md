@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Legge federale dell' 8 ottobre 1999 sull'aiuto alle università e la cooperazione nel settore universitario (Legge sull'aiuto alle università, LAU)"
 short: "LAU"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore universitario
 414.20
 
 (Legge sull’aiuto alle università, LAU)
-dell’8 ottobre 1999 (Stato 1° gennaio 2012)
+dell’8 ottobre 1999 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 63a capoversi 2 e 4 della Costituzione federale1;
@@ -433,11 +433,10 @@ Art. 176
 
 Contributi fissi agli istituti
 
-La Segreteria di Stato per l’educazione e la ricerca7 può concludere contratti di
-prestazioni con gli istituti che hanno diritto a un sussidio e versare loro un contributo
-fisso alle spese di gestione invece di un sussidio calcolato conformemente
-all’articolo 15. Questo contributo non deve superare il 45 per cento delle spese di
-gestione effettive.
+La Segreteria di Stato per la formazione, la ricerca e l’innovazione 7 può concludere
+contratti di prestazioni con gli istituti che hanno diritto a un sussidio e versare loro
+un contributo fisso alle spese di gestione invece di un sussidio calcolato conformemente all’articolo 15. Questo contributo non deve superare il 45 per cento delle
+spese di gestione effettive.
 
 Sezione 4: Sussidi agli investimenti
 Art. 18
@@ -463,8 +462,8 @@ spesa superiore a 3 milioni di franchi per il singolo caso;
 Nuovo testo giusta il n. II 3 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento
 di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187;
 FF 2001 3431).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Nuova espr. giusta il n. I 10 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655).
 
 Aiuto alle università - LF
 
@@ -505,10 +504,10 @@ Criteri di calcolo e procedura di versamento
 
 adottare un sistema di calcolo globale per tutti i tipi di investimento. Per le costruzioni, i tassi massimi sono fissati per metro quadrato di superficie utile.
 2 Disciplina la procedura di versamento.
-3 Il Dipartimento federale dell’interno (Dipartimento) statuisce sulle domande di
+3 Il Dipartimento federale dell’economia, della formazione e della ricerca9 statuisce
 
-sussidi agli investimenti. Può delegare la decisione all’ufficio federale competente se
-l’importo non supera 5 milioni di franchi.
+sulle domande di sussidi agli investimenti. Può delegare la decisione all’ufficio
+federale competente se l’importo non supera 5 milioni di franchi.
 
 Sezione 5: Sussidi subordinati a progetti
 Art. 20
@@ -527,20 +526,26 @@ progetto per un periodo determinato.
 2 In linea di principio, i Cantoni universitari, le università cantonali o gli istituti che
 
 partecipano ai progetti devono fornire un proprio contributo adeguato.
-3 Il Consiglio federale disciplina il calcolo delle spese sussidiabili. Valuta il contri-
-
-buto che il beneficiario è tenuto a fornire conformemente al capoverso 2.
 8
+
+9
 
 Nuovo testo giusta il n. II 5 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+Nuova espr. giusta il n. I 10 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il
+presente testo.
 
 7
 
 414.20
 
 Scuola universitaria
+
+3 Il Consiglio federale disciplina il calcolo delle spese sussidiabili. Valuta il contri-
+
+buto che il beneficiario è tenuto a fornire conformemente al capoverso 2.
 
 Capitolo 4: Competenza di concludere accordi internazionali
 Art. 22
@@ -564,9 +569,10 @@ partecipazione a programmi promozionali internazionali.
 
 svizzera e le direzioni delle università interessate.
 4 Su questioni importanti consulta anche gli studenti.
-5 Può delegare al Dipartimento la competenza di concludere accordi quando questi
+5 Può delegare al Dipartimento federale dell’economia, della formazione e della
 
-sono di natura puramente tecnica.
+ricerca la competenza di concludere accordi quando questi sono di natura puramente
+tecnica.
 6 L’Assemblea federale vota i crediti mediante decreto federale semplice.
 
 Capitolo 5: Disposizioni finali
@@ -580,15 +586,15 @@ Art. 24
 
 Diritto previgente: abrogazione
 
-La legge federale del 22 marzo 19919 sull’aiuto alle università è abrogata.
+La legge federale del 22 marzo 199110 sull’aiuto alle università è abrogata.
 Art. 25
 
 Modifica del diritto vigente
 
-…10
+…11
 
-9
 10
+11
 
 8
 
@@ -610,22 +616,22 @@ fintanto che più della metà dei possibili contraenti da parte dei Cantoni hann
 2 Se la Conferenza universitaria svizzera non può assumere o svolgere i suoi com-
 
 piti, il Consiglio federale prende provvedimenti per versare gli aiuti finanziari.
-Art. 27 e 2811
+Art. 27 e 2812
 
 Sezione 3: Referendum, entrata in vigore e durata di validità
 Art. 29
 1 La presente legge sottostà al referendum facoltativo.
 2 La presente legge rimane in vigore fino al 31 dicembre 2007.
 3 Il Consiglio federale ne determina l’entrata in vigore.
-4 La validità della presente legge è prorogata sino al 31 dicembre 2011.12
-5 La validità della presente legge è prorogata sino al 31 dicembre 2016.13
+4 La validità della presente legge è prorogata sino al 31 dicembre 2011.13
+5 La validità della presente legge è prorogata sino al 31 dicembre 2016.14
 
-Data dell’entrata in vigore: dal 1° aprile 200014
+Data dell’entrata in vigore: dal 1° aprile 200015
 
-11
 12
 13
 14
+15
 
 Abgrogati dal n. II 18 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).

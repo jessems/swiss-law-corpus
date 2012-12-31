@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/146"
 title: "Loi fédérale du 8 octobre 1999 sur l'aide aux universités et la coopération dans le domaine des hautes écoles (Loi sur l'aide aux universités, LAU)"
 short: "LAU"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/146/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-146-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine des hautes écoles
 414.20
 
 (Loi sur l’aide aux universités, LAU)
-du 8 octobre 1999 (Etat le 1er janvier 2012)
+du 8 octobre 1999 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 63a, al. 2 et 4, de la Constitution1,
@@ -172,7 +172,7 @@ Introduite par le ch. I de la LF du 3 oct. 2003, en vigueur depuis le 1er mai 20
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 al. 1 LREC;
 RO 1974 1051).
 
-Aide aux universités. LF
+L sur l’aide aux universités
 
 414.20
 
@@ -342,7 +342,7 @@ c.
 
 appliquent le principe de la reconnaissance mutuelle des unités de cours;
 
-Aide aux universités. LF
+L sur l’aide aux universités
 
 414.20
 
@@ -461,9 +461,10 @@ Art. 177
 
 Contributions forfaitaires allouées aux institutions
 
-Le Secrétariat d’Etat à l’éducation et à la recherche8 peut conclure des contrats de
-prestations avec les institutions ayant droit à des subventions et leur allouer une
-contribution forfaitaire pour la couverture de leurs frais en lieu et place d’une subvention au sens de l’art. 15. La contribution ne peut excéder 45 % des frais
+Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation 8 peut conclure
+des contrats de prestations avec les institutions ayant droit à des subventions et leur
+allouer une contribution forfaitaire pour la couverture de leurs frais en lieu et place
+d’une subvention au sens de l’art. 15. La contribution ne peut excéder 45 % des frais
 d’exploitation effectifs.
 
 Section 4
@@ -487,10 +488,10 @@ allouées pour l’enseignement, la recherche et d’autres services dans les un
 Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 22 mars 2002 sur l’adaptation des
 dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
 (RO 2003 187; FF 2001 3657).
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle expression selon le ch. I 10 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 
-Aide aux universités. LF
+L sur l’aide aux universités
 
 414.20
 
@@ -536,10 +537,9 @@ Calcul et versement des contributions
 peut prévoir un mode de calcul forfaitaire pour chaque type d’investissement. Pour
 les constructions, les taux maximaux sont fixés par mètre carré de surface utile.
 2 Il règle les modalités de versement.
-3 Le Département fédéral de l’intérieur (département) statue sur les demandes de
-
-contributions. Il peut déléguer cette compétence à l’office compétent si le montant
-ne dépasse pas 5 millions de francs.
+3 Le Département fédéral de l’économie, de la formation et de la recherche10 statue
+sur les demandes de contributions. Il peut déléguer cette compétence à l’office
+compétent si le montant ne dépasse pas 5 millions de francs.
 
 Section 5
 
@@ -557,13 +557,14 @@ Règles de subventionnement et procédure
 1 Les contributions sont versées pour l’étude, la réalisation et l’exploitation d’un
 
 projet durant une période déterminée.
-2 Les cantons universitaires, les universités et les institutions participant au projet
-
-doivent fournir, en principe, une contribution appropriée.
 9
+10
 
 Nouvelle teneur selon le ch. II 5 de la LF du 6 oct. 2006 (Réforme de la péréquation
 financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+Nouvelle expression selon le ch. I 10 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
+de cette mod. dans tout le texte.
 
 7
 
@@ -571,6 +572,9 @@ financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 Haute école
 
+2 Les cantons universitaires, les universités et les institutions participant au projet
+
+doivent fournir, en principe, une contribution appropriée.
 3 Le Conseil fédéral règle le calcul des dépenses donnant droit à une subvention. Il
 
 évalue la contribution que le bénéficiaire est tenu d’apporter en vertu de l’al. 2.
@@ -600,9 +604,10 @@ la participation à des programmes internationaux.
 
 tes des hautes écoles universitaires concernées avant de conclure un accord.
 4 Il consulte également les étudiants sur les questions importantes.
-5 Il peut déléguer au département la compétence de conclure des accords quand ils
+5 Il peut déléguer au Département fédéral de l’économie, de la formation et de la
 
-sont de nature purement technique.
+recherche la compétence de conclure des accords quand ils sont de nature purement
+technique.
 6 L’Assemblée fédérale vote les crédits par voie d’arrêté fédéral simple.
 
 Chapitre 5
@@ -620,22 +625,22 @@ Art. 24
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 22 mars 1991 sur l’aide aux universités10 est abrogée.
+La loi fédérale du 22 mars 1991 sur l’aide aux universités11 est abrogée.
 Art. 25
 
 Modification du droit en vigueur
 
-...11
+…12
 
-10
 11
+12
 
 8
 
 [RO 1992 1027, 1993 2080 annexe ch. 8, 1994 1634 ch. I 2, 1996 565]
 La mod. peut être consultée au RO 2000 948.
 
-Aide aux universités. LF
+L sur l’aide aux universités
 
 414.20
 
@@ -655,7 +660,7 @@ et tant que cette condition est remplie.
 
 ses tâches, le Conseil fédéral prend des mesures garantissant l’octroi des aides
 financières.
-Art. 27 et 2812
+Art. 27 et 2813
 
 Section 3
 
@@ -665,15 +670,15 @@ Art. 29
 1 La présente loi est sujette au référendum facultatif.
 2 Elle a effet jusqu’au 31 décembre 2007.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-4 La présente loi est prorogée jusqu’au 31 décembre 2011.13
-5 La durée de validité de la présente loi est prolongée jusqu’au 31 décembre 2016.14
+4 La présente loi est prorogée jusqu’au 31 décembre 2011.14
+5 La durée de validité de la présente loi est prolongée jusqu’au 31 décembre 2016.15
 
-Date de l’entrée en vigueur: 1er avril 200015
+Date de l’entrée en vigueur: 1er avril 200016
 
-12
 13
 14
 15
+16
 
 Abrogés par le ch. II 18 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
@@ -681,7 +686,7 @@ Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2
 (RO 2008 307; FF 2007 1149).
 Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 5871; FF 2011 715).
-ACF du 13 mars 2000.
+ACF du 13 mars 2000
 
 9
 
