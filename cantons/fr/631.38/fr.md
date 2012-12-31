@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.38"
 title: "Beschluss über das Steuerinventar im Todesfall"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/24388/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/24390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5467"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Arrêté
 du 20 mars 2001
 
 sur l’inventaire fiscal au décès
-
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 195 et suivants de la loi du 6 juin 2000 sur les impôts
 cantonaux directs (LICD) ;
@@ -38,18 +37,18 @@ Arrête :
 Art. 1
 Toutes les règles applicables à l’impôt fédéral direct pour l’établissement
 de l’inventaire de la succession sont applicables par analogie à l’impôt
-cantonal direct.
+cantonal direct et à l’impôt sur les successions.
 Art. 2
-1 L’inventaire de la succession établi en conformité des articles 195 et
-suivants LICD est dressé indépendamment d’un inventaire prévu par le
-droit civil.
+1 L’autorité compétente pour dresser l’inventaire fiscal au décès est le ou la
+juge de paix.
 
 1
 
 631.38
-2 Un seul inventaire est établi pour l’impôt fédéral direct et l’impôt cantonal
+2 Un seul inventaire est établi pour l’impôt fédéral direct, l’impôt cantonal
 
-direct.
+direct et l’impôt sur les successions. Il sert d’inventaire conservatoire.
+
 Art. 3
 L’arrêté du 5 janvier 1995 sur l’inventaire fiscal au décès (RSF 631.38) est
 abrogé.
