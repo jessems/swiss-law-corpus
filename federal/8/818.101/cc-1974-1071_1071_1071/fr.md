@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071"
 title: "Loi fédérale du 18 décembre 1970 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies)"
 short: "LEp"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20080801-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’homme
 818.101
 
 (Loi sur les épidémies)
-du 18 décembre 1970 (Etat le 1er août 2008)
+du 18 décembre 1970 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, 118, al. 2, 119, 120 et 123 de la Constitution1,2
@@ -49,21 +49,22 @@ RO 1974 1071
 1
 RS 101
 2
-Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 21 mars 2003 sur le génie
-génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
+Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 21 mars 2003 sur le génie
+génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 3
 FF 1970 I 389
 4
 RS 818.102
 5
-Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II
-1337). Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 21 mars 2003 sur le génie
-génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
+Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995 (RO 1997 1155;
+FF 1993 II 1337). Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 21 mars 2003
+sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803;
+FF 2000 2283).
 6
 RS 814.91
 7
-Introduit par le ch. 7 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
-en vigueur depuis le 1er janv. 2004 (RS 814.91).
+Introduit par le ch. 7 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en
+vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 
 1
 
@@ -120,19 +121,20 @@ fur et à mesure aux derniers développements de la science.13
 2
 
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II
-1337). Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 21 mars 2003 sur le génie
-génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995 (RO 1997 1155;
+FF 1993 II 1337). Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 21 mars 2003
+sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803;
+FF 2000 2283).
 Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 concernant l’adaptation
-des dispositions du droit fédéral aux nouvelles dénominations des départements et des
-offices (non publié). Il a été tenu compte de cette modification dans tout le présent texte.
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avril 1980 (Nouvelles
+dénominations des départements et des offices; non publié). Il a été tenu compte de cette
+mod. dans tout le présent texte.
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 
 818.101
 
@@ -186,26 +188,25 @@ thérapeutiques
 16
 17
 
-18
-
 Le Conseil fédéral veille à ce que la population soit suffisamment
 approvisionnée en produits thérapeutiques les plus importants pour
 lutter contre les maladies transmissibles dans la mesure où cet approvisionnement ne peut être assuré au moyen des mesures prévues
-par la loi fédérale du 8 octobre 1982 sur l’approvisionnement du
-pays18.
 
 Introduit par l’annexe à l’AF du 22 mars 1996 sur le contrôle des transplants
-[RO 1996 2296]. Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 15 déc. 2000
-sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
+(RO 1996 2296; FF 1999 3151). Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du
+15 déc. 2000 sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002
+(RO 2001 2790; FF 1999 3151).
 Introduit par l’annexe à l’AF du 22 mars 1996 sur le contrôle des transplants
-[RO 1996 2296]. Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 15 déc. 2000
-sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2006 (Approvisionnement de la
-population en produits thérapeutiques), en vigueur jusqu’au 31 déc. 2012
-(RO 2006 4137; FF 2006 5333).
-RS 531
+(RO 1996 2296; FF 1999 3151). Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du
+15 déc. 2000 sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002
+(RO 2001 2790; FF 1999 3151).
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 15 déc. 2000 sur les produits
+thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
+Nouvelle teneur selofn le ch. I de la LF du 6 oct. 2006 (Approvisionnement de la
+population en produits thérapeutiques; RO 2006 4137; FF 2006 5333). Validité prorogée
+par le ch. I de la LF du 14 déc. 2012 jusqu’à l’entrée en vigueur de la LF du
+28 sept. 2012 sur les épidémies (FF 2012 7543), mais au plus tard jusqu’au 31 déc. 2016
+(RO 2012 7281; FF 2012 8323).
 
 3
 
@@ -213,6 +214,8 @@ RS 531
 
 Lutte contre les maladies
 
+par la loi fédérale du 8 octobre 1982 sur l’approvisionnement du
+pays18.
 Art. 7
 Trafic
 international
@@ -268,21 +271,25 @@ Art. 12
 Personnel
 spécialisé
 
+18
+
+4
+
+RS 531
+
 1 Chaque canton doit charger un médecin ayant les aptitudes néces-
 
 saires (médecin cantonal) de diriger les mesures à prendre contre les
-maladies transmissibles. Ce médecin devra être formé et parfaire ses
-connaissances en vue de cette activité.
-2 Les cantons peuvent convenir d’engager conjointement du person-
-
-nel spécialisé.
-
-4
 
 818.101
 
 Epidémies
 
+maladies transmissibles. Ce médecin devra être formé et parfaire ses
+connaissances en vue de cette activité.
+2 Les cantons peuvent convenir d’engager conjointement du person-
+
+nel spécialisé.
 Art. 13
 Analyses
 microbiologiques et
@@ -341,15 +348,6 @@ Les personnes visées à l’art. 15, al. 2 peuvent être tenues de se prêter
 à des examens médicaux et à des prélèvements pour analyse, si ces
 mesures sont nécessaires pour prévenir la propagation d’une maladie
 transmissible.
-Art. 18
-
-Prise en charge
-des frais
-
-1 S’il se révèle qu’un sujet-contact, un sujet-contact suspect ou un
-
-excréteur suspect n’est pas contagieux, le canton peut prendre à sa
-charge les frais occasionnés par les mesures ordonnées conformément aux art. 15, 16 et 17.
 
 5
 
@@ -357,6 +355,14 @@ charge les frais occasionnés par les mesures ordonnées conformément aux art. 
 
 Lutte contre les maladies
 
+Art. 18
+Prise en charge
+des frais
+
+1 S’il se révèle qu’un sujet-contact, un sujet-contact suspect ou un
+
+excréteur suspect n’est pas contagieux, le canton peut prendre à sa
+charge les frais occasionnés par les mesures ordonnées conformément aux art. 15, 16 et 17.
 2 Les autres personnes, soumises à de telles mesures et non couvertes
 
 par une assurance, ont à supporter elles-mêmes les frais, pour autant
@@ -413,19 +419,20 @@ la baignade en certains endroits.
 3 Il n’est pas permis de mettre le ban sur des localités entières ou des
 
 régions.
-Art. 22
-Enquêtes
-épidémiologiques
 
 6
-
-Les cantons font effectuer les enquêtes épidémiologiques nécessaires.
 
 818.101
 
 Epidémies
 
+Art. 22
+Enquêtes
+épidémiologiques
+
+Les cantons font effectuer les enquêtes épidémiologiques nécessaires.
 Art. 23
+
 Vaccinations
 
 1 Les cantons doivent offrir la possibilité de se faire vacciner gratui-
@@ -461,6 +468,12 @@ Rapport
 Les cantons adressent chaque année au Conseil fédéral un rapport
 sur l’application de la loi et les observations qu’ils ont faites.
 
+7
+
+818.101
+
+Lutte contre les maladies
+
 IV. Mesures incombant aux médecins,
 aux hôpitaux et aux laboratoires
 Art. 2719
@@ -473,23 +486,11 @@ missibles de l’homme, le Conseil fédéral arrête des dispositions
 prescrivant:
 a.
 
-19
-
 aux médecins, aux hôpitaux et aux autres institutions publiques ou privées du domaine de la santé de déclarer à
-
-Nouvelle teneur selon le ch. III 2 de la LF du 24 mars 2000 sur la création et
-l’adaptation de bases légales concernant le traitement de données personnelles,
-en vigueur depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-
-7
-
-818.101
-
-Lutte contre les maladies
-
 l’autorité cantonale compétente les cas de maladies transmissibles chez des personnes malades, infectées ou exposées,
 avec des indications permettant d’identifier ces personnes;
 l’autorité cantonale transmet les déclarations à l’Office fédéral de la santé publique;
+
 b.
 
 aux laboratoires de déclarer à l’autorité cantonale compétente les résultats d’analyses infectiologiques avec des indications permettant d’identifier les personnes malades ou infectées.
@@ -520,27 +521,28 @@ des suspects, des sujets-contacts ou des excréteurs, prend les mesures en son p
 éliminer la source de l’infection. S’il estime nécessaire que les
 autorités interviennent, il en informe le médecin officiel compétent.
 
+19
+
+8
+
+Nouvelle teneur selon le ch. III 2 de la LF du 24 mars 2000 sur la création et
+l’adaptation de bases légales concernant le traitement de données personnelles, en
+vigueur depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
+
+818.101
+
+Epidémies
+
 V. Obligation de prendre toutes précautions utiles,
 régime de l’autorisation, contrôle officiel
 Art. 2920
 Précautions à
 prendre
 
-20
-
-8
-
 Quiconque utilise des agents pathogènes ou leurs produits métaboliques est tenu de prendre toutes les mesures propres à empêcher tout
 dommage pour l’homme et les animaux.
-
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-
-818.101
-
-Epidémies
-
 Art. 29a21
+
 Dissémination
 volontaire et
 mise dans les
@@ -573,17 +575,41 @@ b.
 donner des instructions sur la façon d’utiliser correctement
 les agents pathogènes, de sorte qu’ils ne mettent pas en danger la santé de l’homme.
 
-2 ...23
+2 …23
 
 Art. 29c24
 Mesures de
 confinement
+
+20
+21
+22
+23
+24
 
 1 Quiconque utilise des agents pathogènes qu’il ne peut ni dissémi-
 
 ner à des fins de recherche ni mettre dans le commerce (art. 29a),
 doit prendre toutes les mesures de confinement exigées par le danger
 qu’ils présentent.
+
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+Abrogé par le ch. 7 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, avec
+effet au 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+
+9
+
+818.101
+
+Lutte contre les maladies
+
 2 Le
 
 Conseil fédéral soumet à notification ou à autorisation
@@ -595,27 +621,6 @@ dérogations à l’obligation de les notifier ou à l’obligation d’être
 titulaire d’une autorisation si, compte tenu de l’état de la science ou
 compte tenu de l’expérience, lesdits agents ne constituent pas un
 danger pour la santé.
-
-21
-22
-23
-24
-
-Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-Abrogé par le ch. 7 de l’annexe à la loi du 21 mars 2003 sur le génie génétique, avec
-effet au 1er janv. 2004 (RS 814.91).
-Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-
-9
-
-818.101
-
-Lutte contre les maladies
-
 Art. 29d25
 Autres prescriptions du Conseil
 fédéral
@@ -654,44 +659,38 @@ par la loi du 21 mars 2003 sur le génie génétique27 conseille le
 Conseil fédéral dans l’élaboration de prescriptions; de même, elle
 conseille les autorités dans l’exécution de la présente loi.
 Art. 3028
-Art. 30a29
-Art. 3130
 
 25
 26
 
 27
 28
-29
-
-30
 
 10
 
 Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 Introduit par le ch. 5 de l’annexe à la LF du 21 déc. 1995 (RO 1997 1155;
-FF 1993 II 1337). Nouvelle teneur selon le ch. 7 de l’annexe à la loi du 21 mars 2003
-sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
+FF 1993 II 1337). Nouvelle teneur selon le ch. 7 de l’annexe à la LF du 21 mars 2003
+sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803;
+FF 2000 2283).
 RS 814.91
-Abrogé par le ch. II 6 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques (RS 812.21).
-Introduit par l’annexe à l’AF du 22 mars 1996 sur le contrôle des transplants
-[RO 1996 2296]. Abrogé par le ch. II 6 de l’annexe à la loi du 15 déc. 2000 sur les
-produits thérapeutiques (RS 812.21).
-Abrogé par le ch. II 3 de l’annexe à la loi du 15 déc. 2000 sur les produits chimiques,
-avec effet au 1er août 2005 (RS 813.1; RO 2005 2293).
+Abrogé par le ch. II 6 de l’annexe à la LF du 15 déc. 2000 sur les produits
+thérapeutiques (RO 2001 2790; FF 1999 3151).
 
 818.101
 
 Epidémies
+
+Art. 30a29
+Art. 3130
 
 VI. Prestations financières de la Confédération
 Art. 32
 Subventions
 fédérales
 
-1 ...31
+1 …31
 2 La Confédération alloue des subventions aux laboratoires désignés
 
 comme centres nationaux (art. 5, al. 3) pour les dépenses qu’ils font
@@ -722,6 +721,39 @@ la loi fédérale du 19 juin 1992 sur l’assurance militaire35.
 3 Lorsque les produits ne sont pas pris en charge conformément à
 
 l’al. 2, la Confédération en assume les coûts.
+
+29
+
+30
+31
+32
+
+33
+34
+35
+
+Introduit par l’annexe à l’AF du 22 mars 1996 sur le contrôle des transplants
+(RO 1996 2296; FF 1999 3151). Abrogé par le ch. II 6 de l’annexe à la LF du
+15 déc. 2000 sur les produits thérapeutiques (RO 2001 2790; FF 1999 3151).
+Abrogé par le ch. II 3 de l’annexe à la LF du 15 déc. 2000 sur les produits chimiques,
+avec effet au 1er août 2005 (RO 2005 2293 2005 2293; FF 2000 623).
+Abrogé par le ch. I 2 de la LF du 5 oct. 1984 supprimant des subventions mineures dans
+le domaine de la santé publique (RO 1985 1992; FF 1981 III 705).
+Introduit par le ch. I de la LF du 6 oct. 2006 (Approvisionnement de la population en
+produits thérapeutiques; RO 2006 4137; FF 2006 5333). Validité prorogée par le ch. I de
+la LF du 14 déc. 2012 jusqu’à l’entrée en vigueur de la LF du 28 sept. 2012 sur les
+épidémies (FF 2012 7543), mais au plus tard jusqu’au 31 déc. 2016 (RO 2012 7281;
+FF 2012 8323).
+RS 832.10
+RS 832.20
+RS 833.1
+
+11
+
+818.101
+
+Lutte contre les maladies
+
 Art. 32b36
 Promotion de la
 production
@@ -735,33 +767,6 @@ la Confédération peut promouvoir la production en Suisse de produits thérapeu
 2 La Confédération peut accorder ces aides financières, dans la limite
 
 des crédits alloués, sous forme de contributions de base, de contributions aux investissements et de contributions liées à des projets.
-
-31
-32
-
-33
-34
-35
-36
-
-Abrogé par le ch. I 2 de la LF du 5 oct. 1984 supprimant des subventions mineures dans
-le domaine de la santé publique (RO 1985 1992; FF 1981 III 705).
-Introduit par le ch. I de la LF du 6 oct. 2006 (Approvisionnement de la population en
-produits thérapeutiques), en vigueur jusqu’au 31 déc. 2012 (RO 2006 4137;
-FF 2006 5333).
-RS 832.10
-RS 832.20
-RS 833.1
-Introduit par le ch. I de la LF du 6 oct. 2006 (Approvisionnement de la population en
-produits thérapeutiques), en vigueur jusqu’au 31 déc. 2012 (RO 2006 4137;
-FF 2006 5333).
-
-11
-
-818.101
-
-Lutte contre les maladies
-
 3 Ces contributions peuvent être allouées si le producteur des pro-
 
 duits thérapeutiques:
@@ -797,27 +802,32 @@ Frais à la
 charge de la
 Confédération
 
-La Confédération supporte les frais relatifs à l’examen, à la surveillance, à l’isolement, à la vaccination et au traitement des voyageurs internationaux, lorsque ces mesures ont été ordonnées par ses
-organes.
-
-VII. ...
-Art. 3438
+36
 
 37
 
-38
-
 12
 
+La Confédération supporte les frais relatifs à l’examen, à la surveillance, à l’isolement, à la vaccination et au traitement des voyageurs internationaux, lorsque ces mesures ont été ordonnées par ses
+organes.
+
 Introduit par le ch. I de la LF du 6 oct. 2006 (Approvisionnement de la population en
-produits thérapeutiques), en vigueur jusqu’au 31 déc. 2012 (RO 2006 4137;
-FF 2006 5333).
-Abrogé par le ch. 95 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+produits thérapeutiques; RO 2006 4137; FF 2006 5333). Validité prorogée par le ch. I de
+la LF du 14 déc. 2012 jusqu’à l’entrée en vigueur de la LF du 28 sept. 2012 sur les
+épidémies (FF 2012 7543), mais au plus tard jusqu’au 31 déc. 2016 (RO 2012 7281;
+FF 2012 8323).
+Introduit par le ch. I de la LF du 6 oct. 2006 (Approvisionnement de la population en
+produits thérapeutiques; RO 2006 4137; FF 2006 5333). Validité prorogée par le ch. I de
+la LF du 14 déc. 2012 jusqu’à l’entrée en vigueur de la LF du 28 sept. 2012 sur les
+épidémies (FF 2012 7543), mais au plus tard jusqu’au 31 déc. 2016 (RO 2012 7281;
+FF 2012 8323).
 
 818.101
 
 Epidémies
+
+VII. …
+Art. 3438
 
 VIII. Dispositions pénales
 Art. 35
@@ -827,53 +837,64 @@ Infractions
 
 pénal39, est puni d’une peine privative de liberté de trois ans au plus
 ou d’une peine pécuniaire quiconque, intentionnellement ou par
-négligence: 40
-a.41 transporte illégalement des cadavres présentant un danger de
+négligence:40
+a.
+
+transporte illégalement des cadavres présentant un danger de
 contagion (art. 8);
-b.42 se soustrait à la surveillance médicale exigée (art. 15);
-c.43 se soustrait aux mesures d’isolement exigées (art. 16);
-d.44 refuse de se prêter aux examens médicaux ou aux prélèvements pour analyse exigés (art. 17);
-e.45 ne respecte pas les prescriptions de la loi sur les épidémies
+
+b.
+
+se soustrait à la surveillance médicale exigée (art. 15);
+
+c.
+
+se soustrait aux mesures d’isolement exigées (art. 16);
+
+d.
+
+refuse de se prêter aux examens médicaux ou aux prélèvements pour analyse exigés (art. 17);
+
+e.
+
+ne respecte pas les prescriptions de la loi sur les épidémies
 concernant l’exercice de certaines activités ou professions
 (art. 19);
-f.46 omet de prendre les mesures de confinement nécessaires lors
+
+f.
+
+omet de prendre les mesures de confinement nécessaires lors
 de l’utilisation d’agents pathogènes (art. 29c, al. 1);
-g.47 dissémine ou met dans le commerce, sans autorisation, des
+
+g.
+
+dissémine ou met dans le commerce, sans autorisation, des
 agents pathogènes (art. 29a);
-h.48 met dans le commerce des agents pathogènes sans informer
+
+h.
+
+met dans le commerce des agents pathogènes sans informer
 le preneur des caractéristiques de ces agents touchant la santé, ni lui donner des instructions sur la façon de les utiliser
 correctement, de sorte qu’ils ne mettent pas en danger la santé de l’homme (art. 29b, al. 1);
 
+i.41 …
+k.42 …
+l.43 …44
+38
 39
 40
 41
 42
-43
-44
-45
-46
-47
-48
 
+Abrogé par le ch. 95 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
+1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 RS 311.0
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Abrogée par le ch. 7 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, avec
+effet au 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+Abrogée par le ch. II 6 de l’annexe à la LF du 15 déc. 2000 sur les produits
+thérapeutiques (RO 2001 2790; FF 1999 3151).
 
 13
 
@@ -881,24 +902,12 @@ Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de 
 
 Lutte contre les maladies
 
-i.
-
-...49
-
-k.
-
-...50
-
-l.
-
-... 51. 52
-
 2 Est passible de l’amende quiconque contrevient intentionnellement
 
-ou par négligence,53 aux art. 5, al. 1bis et 1ter, 7, al. 1, 10, 11, 21, al.
+ou par négligence,45 aux art. 5, al. 1bis et 1ter, 7, al. 1, 10, 11, 21, al.
 1, 23, al. 2, 24, 27, 28, 29 et 29d, ou encore aux mesures ordonnées
 ou aux actes édictés en exécution des dispositions précitées, assortis
-de la menace de la peine prévue.54
+de la menace de la peine prévue.46
 3 La poursuite pénale incombe aux cantons.
 
 Art. 36
@@ -907,8 +916,8 @@ morales, sociétés
 et entreprises
 individuelles
 
-Lorsqu’une infraction a été commise dans l’entreprise d’une personne morale ou d’une société en nom collectif ou en commandite
-ou dans une entreprise individuelle ou dans l’exercice d’une activité
+Lorsqu’une infraction a été commise dans l’entreprise d’une personne morale ou d’une société en nom collectif ou en commandite ou
+dans une entreprise individuelle ou dans l’exercice d’une activité
 commerciale ou professionnelle en faveur d’un tiers, les dispositions
 pénales sont applicables aux personnes qui ont commis l’acte.
 
@@ -918,62 +927,51 @@ Modification
 de la loi sur la
 tuberculose
 
-La loi fédérale du 13 juin 1928 sur la lutte contre la tuberculose55 est
-modifiée comme il suit:
-Art. 2 à 5
-Abrogés
-Art. 8
-Abrogé
-Art. 13
-Abrogé
-
-49
-50
-51
-52
-53
-54
-55
-
-14
-
-Abrogée par le ch. 7 de l’annexe à la loi du 21 mars 2003 sur le génie génétique, avec
-effet au 1er janv. 2004 (RS 814.91).
-Abrogée par le ch. II 6 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques (RS 812.21).
-Abrogée par le ch. II 34 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
-1er juillet 1997 (RO 1997 1155 1176; FF 1993 II 1337).
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon le ch. II 6 de l’annexe à la loi du 15 déc. 2000 sur les produits
-thérapeutiques, en vigueur depuis le 1er janv. 2002 (RS 812.21).
-RS 818.102. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-818.101
-
-Epidémies
-
-Art. 14, al. 1, let. a
-Abrogé
-Art. 16
-...
-Art. 17
-...
-Art. 20
-Abrogé
+…47
 Art. 38
+
 Dispositions
 d’exécution
 
 1 Le Conseil fédéral édicte les dispositions d’exécution nécessaires
 
 après avoir entendu les cantons et les milieux spécialisés compétents.
-2 Les cantons édictent les dispositions d’exécution pour leur terri-
+2 Les cantons édictent les dispositions d’exécution pour leur territoi-
 
-toire; ...56
-Art. 38a57
+re; …48
+Art. 38a49
+
+43
+44
+45
+46
+47
+48
+
+49
+
+14
+
+Abrogée par le ch. II 34 de la LF du 20 mars 2008 relative à la mise à jour formelle du
+droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le
+1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+Nouvelle teneur selon le ch. II 6 de l’annexe à la LF du 15 déc. 2000 sur les produits
+thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
+Les mod. peuvent être consultées au RO 1974 1071.
+2e membre de la phrase abrogé par le ch. II 405 de la LF du 15 déc. 1989 relative à
+l’approbation d’actes législatifs des cantons par la Confédération (RO 1991 362;
+FF 1988 II 1293).
+Introduit par l’annexe à l’AF du 22 mars 1996 sur le contrôle des transplants
+(RO 1996 2296; FF 1999 3151). Abrogé par le ch. II 6 de l’annexe à la LF du 15 déc.
+2000 sur les produits thérapeutiques (RO 2001 2790; FF 1999 3151).
+
+818.101
+
+Epidémies
+
 Art. 39
 Entrée en
 vigueur,
@@ -987,25 +985,15 @@ loi.
 2 Sont abrogées à cette date les dispositions fédérales et cantonales
 
 contraires à la présente loi, notamment la loi fédérale du 2 juillet
-188658 concernant les mesures à prendre contre les épidémies offrant
+188650 concernant les mesures à prendre contre les épidémies offrant
 un danger général.
-Date de l’entrée en vigueur: 1er juillet 197459
+Date de l’entrée en vigueur: 1er juillet 197451
 
-56
+50
+51
 
-57
-
-58
-59
-
-2e membre de la phrase abrogé par le ch. II 405 de la LF du 15 déc. 1989 relative à
-l’approbation d’actes législatifs des cantons par la Confédération (RO 1991 362;
-FF 1988 II 1293).
-Introduit par l’annexe à l’AF du 22 mars 1996 sur le contrôle des transplants
-[RO 1996 2296]. Abrogé par le ch. II 6 de l’annexe à la loi du 15 déc. 2000 sur les
-produits thérapeutiques (RS 812.21).
-[RS 4 359; RO 1959 961 art. II let. a]
-Al. 2 de l’ACF du 17 juin 1974 (RO 1974 1081)
+(RS 4 359; RO 1959 961 art. II let. a)
+Al. 2 de l’ACF du 17 juin 1974
 
 15
 
