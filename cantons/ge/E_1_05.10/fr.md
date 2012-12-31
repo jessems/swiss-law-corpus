@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05.10"
 title: "Règlement fixant le tarif des frais en matière civile"
 lang: "fr"
-version: "2012-06-07"
-source: "https://www.lexfind.ch/tolv/179869/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/179870/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31872"
 format: "pdf"
 ---
@@ -108,10 +108,7 @@ de 2 000 F à 8 000 F
 
 de 5 000 F à 30 000 F
 
-- dès 1 000 001 F à 10 000 000 F
-
-de 20 000 F à 100 000 F
-
+- dès 1 000 001 F à 10 000 000 F de 20 000 F à 100 000 F
 - dès 10 000 001 F
 
 de 100 000 F à 200 000 F
@@ -199,12 +196,7 @@ L'émolument forfaitaire de décision pour la révision est fixé entre 500 F et
 Art. 44 Interprétation, rectification
 1 L'émolument forfaitaire de décision est fixé entre 200 F et 2 000 F.
 2 Il n'est pas dû d'émolument lorsque le juge agit d'office.
-
-Sous-section 4 Causes soumises à la Cour de justice en matière tutélaire et de justice de paix
-Art. 45 Décisions en matière non contentieuse
-Les décisions en matière non contentieuse peuvent donner lieu à un émolument forfaitaire de décision de 100 F à 2 000 F.
-Art. 46 Recours et appels en matière contentieuse
-Les décisions sur recours ou appel peuvent donner lieu à un émolument forfaitaire de décision de 100 F à 5 000 F.
+[Art. 45, 46] (2)
 
 Chapitre IV Arbitrage
 Art. 47 Nomination, récusation, destitution, remplacement d'arbitre
@@ -218,27 +210,27 @@ Art. 50 Dépôt d'une sentence
 1 L'émolument pour le dépôt d'une sentence arbitrale est fixé entre 200 F et 500 F.
 2 Si aucune des parties n'est domiciliée en Suisse, l'émolument est doublé.
 
-Titre II Tribunal tutélaire et Justice de paix
+Titre II(2) Tribunal de protection de l'adulte et de l'enfant et chambre de surveillance de la Cour de justice
 Chapitre I Disposition commune
 Art. 51 Récusation
 L'émolument forfaitaire pour une décision d'irrecevabilité ou de rejet d'une requête en récusation est fixé entre 200 F et 2 000 F.
 
-Chapitre II Tribunal tutélaire
-Art. 52 Interdiction, conseil légal, curatelle
-1 L'émolument forfaitaire de décision d'interdiction, de conseil légal ou de curatelle est fixé entre 200 F et 5 000 F.
-2 L'émolument forfaitaire de décision désignant un représentant légal provisoire est fixé entre 200 F et 1 000 F.
-Art. 53 Examen des comptes
-1 L'émolument forfaitaire de décision pour l'examen des comptes de tutelle, de conseil légal ou de curatelle est fixé à 100 F, majoré d'un émolument complémentaire égal à 2‰ de la
-valeur nette de la fortune si elle dépasse 50 000 F et de 3‰ si elle dépasse 300 000 F.
-2 Le pupille insolvable ou sans revenu peut être exempté d'émolument.
-Art. 54 Fixation du droit de visite
-L'émolument forfaitaire de décision est fixé entre 300 F et 1 000 F.
-Art. 55 Approbation d'une convention
-L'émolument forfaitaire de décision est de 400 F.
+Chapitre II(2) Tribunal de protection de l'adulte et de l'enfant
+Art. 52(2) Décisions du Tribunal de protection de l'adulte et de l'enfant
+1 L'émolument forfaitaire de décision dans le cadre de mesures personnelles anticipées et de mesures appliquées de plein droit est fixé entre 200 F et 1 000 F.
+2 L'émolument forfaitaire de décision de mesures prises aux fins de garantir l'assistance et la protection de la personne qui a besoin d'aide est fixé entre 200 F et 5 000 F.
+Art. 53(2) Examen des comptes
+1 L'émolument forfaitaire de décisions pour l'examen des comptes de curatelle est fixé à 100 F, majoré d'un émolument complémentaire égal à 2‰ de la valeur nette de la fortune si elle
+dépasse 50 000 F et de 3‰si elle dépasse 300 000 F.
+2 La personne concernée insolvable ou sans revenu peut être exemptée d'émolument.
+Art. 54(2) Fixation du droit de visite
+L'émolument forfaitaire de décision est fixé entre 300 F et 3 000 F.
+Art. 55(2) Approbation d'une convention
+L'émolument forfaitaire de décision est fixé entre 200 F et 2 000 F.
 Art. 56 Autres actes
 Les actes non visés par les dispositions de la présente section peuvent donner lieu à un émolument forfaitaire de décision n'excédant pas 10 000 F.
 
-Chapitre III Justice de paix
+Chapitre III(2) Actes relevant de la justice de paix
 Art. 57 Scellés et inventaire
 1 L'émolument forfaitaire pour l'établissement d'un procès-verbal d'apposition ou de levée des scellés est de 200 F à 500 F.
 2 Le greffier délégué pour dresser un inventaire ou pour toutes opérations relatives aux scellés perçoit en outre, pour ses frais de déplacement, par kilomètre, aller et retour, tous frais
@@ -250,13 +242,15 @@ Art. 59 Administration d'office
 2 L'émolument forfaitaire de décision ordonnant l'envoi en possession est de 300 F, majoré de 5‰ de la valeur des biens excédant 5 000 F.
 Art. 60 Dépôt de dispositions testamentaires
 1 Le dépôt de dispositions testamentaires donne lieu aux émoluments suivants :
-a) testament ou pacte successoral
+a)
 
 250 F
+testament ou pacte successoral
 
-b) codicille
+b)
 
 100 F
+codicille
 
 2 L'émolument peut être réduit ou supprimé si la succession est insolvable ou si le testament est caduc, révoqué ou sans objet.
 3 Un avis à un exécuteur testamentaire ou une communication de dispositions testamentaires, en vertu des articles 517 et 558 du code civil suisse, donne lieu à un émolument de 50 F.
@@ -270,12 +264,19 @@ Art. 64 Désignation d'un représentant
 L'émolument forfaitaire de décision désignant un représentant de la communauté héréditaire est fixé entre 500 F et 1 000 F.
 Art. 65 Majoration de l'émolument
 Si l'importance des biens de la succession ou les démarches nécessitées par son règlement le justifient, l'émolument peut être majoré jusqu'à 10 000 F au maximum.
-
 Art. 66 Communication écrite de renseignements
 La communication par écrit de renseignements relatifs à une succession peut donner lieu à un émolument entre 10 F et 20 F.
+
 Art. 67 Autres actes
 1 L'émolument forfaitaire pour les décisions et actes non visés par les dispositions de la présente section s'élève entre 250 F et 10 000 F.
 2 Sont exemptées d'émolument les répudiations de successions et les renonciations à une communauté ou à un legs.
+
+Chapitre IV(2) Causes soumises à la chambre de surveillance de la Cour de justice en matière de protection
+de l'adulte et de l'enfant
+Art. 67A(2) Décisions en matière non contentieuse
+Les décisions en matière non contentieuse peuvent donner lieu à un émolument forfaitaire de décision de 300 à 3 000 F.
+Art. 67B(2) Recours et appels en matière contentieuse
+Les décisions sur recours ou appel peuvent donner lieu à un émolument forfaitaire de décision de 300 F à 5 000 F.
 
 Titre III Tribunal des prud'hommes et chambre des prud'hommes de la Cour de justice
 Chapitre I Disposition commune
@@ -297,10 +298,7 @@ de 200 F (1) à 2 000 F
 
 de 1 000 F à 3 000 F
 
-- de 300 001 F à 1 000 000 F
-
-de 2 000 F à 8 000 F
-
+- de 300 001 F à 1 000 000 F de 2 000 F à 8 000 F
 - dès 1 000 001 F
 
 10 000 F
@@ -322,10 +320,7 @@ de 200 F (1) à 2 000 F
 
 de 1 000 F à 3 000 F
 
-- de 300 001 F à 1 000 000 F
-
-de 2 000 F à 8 000 F
-
+- de 300 001 F à 1 000 000 F de 2 000 F à 8 000 F
 - dès 1 000 001 F
 
 10 000 F
@@ -367,6 +362,7 @@ La préparation d'une insertion dans la Feuille d'avis officielle ou dans la Feu
 
 5e partie Dépens
 Art. 84 Généralités
+
 Le défraiement d'un représentant professionnel est, en règle générale, proportionnel à la valeur litigieuse. Sans effet sur les rapports contractuels entre l'avocat et son client, il est fixé
 d'après l'importance de la cause, ses difficultés, l'ampleur du travail et le temps employé.
 Art. 85 Affaires pécuniaires
@@ -406,7 +402,7 @@ Défraiement
 
 - au-delà de 300 000 F et jusqu'à 600 000 F
 
-19 400 F plus 2 % de la valeur litigieuse dépassant 300 000 F
+19 400 F plus 2% de la valeur litigieuse dépassant 300 000 F
 
 - au-delà de 600 000 F et jusqu'à 1 million de F
 
@@ -462,10 +458,20 @@ Entrée en vigueur
 
 01.01.2011
 
-07.06.2012
-
-07.06.2012
-
-Modifications :
 1. n.t. : 17, 18, 69, 71;
 a. : 70, 72 (ATF 2C_122/2011)
+
+07.06.2012
+
+07.06.2012
+
+2. n. : chap. IV du titre II de la 2 e partie, 67A, 67B;
+n.t. : titre II de la 2 e partie, chap. II du titre II de la 2 e partie, 52, 53, 54, 55, chap. III du titre II de la 2 e partie;
+
+16.01.2013
+
+01.01.2013
+
+Modifications :
+
+a. : sous-section 4 de la section 4 du chap. III du titre I de la 2 e partie, 45, 46
