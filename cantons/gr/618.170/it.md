@@ -3,111 +3,60 @@ jurisdiction: "GR"
 number: "618.170"
 title: "Gebührentarif für arbeitsmarktliche Überprüfung von Ausländergesuchen"
 lang: "it"
-version: "1995-02-01"
-source: "https://www.lexfind.ch/tolv/43852/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/263337/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8163"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-618.170
+Tariffa degli emolumenti per l'esame di richieste di stranieri relative al mercato del lavoro
 
-Tariffa per l'esame di richieste di stranieri relative
-al mercato del lavoro
-emanata dal Governo il 20 dicembre 1994
-in base all'art. 12 cpv. 2 lett. 1 e cpv. 3 dell'ordinanza del Consiglio federale sulle tasse da riscuotere in applicazione della legge federale concernente la dimora e il domicilio degli stranieri del 20 maggio 1987 1)
-Art. 1
-Le tasse per datori di lavoro per l'assegnazione del contingente ammon- Assegnazione del
-contingente alle
-tano:
-imprese
-a) per permessi annuali 1 unità di contingente
-fr.
-250.–
-per ogni ulteriore unità
-fr.
-100.–
-b) per permessi stagionali 1 unità di contingente
-fr.
-80.–
-per ogni ulteriore unità
-fr.
-30.–
-per l'industria edile per ogni decisione, indipendentemente
-da numero delle unità di contingente assegnate
-fr.
-100.–
-c) per permessi per dimoranti temporanei (art. 20 OLS)
-1 unità di contingente
-fr.
-80.–
-per ogni ulteriore unità
-fr.
-50.–
-Art. 2
-Le tasse per datori di lavoro ammontano:
-a) per l'esame di richieste di permessi annuali per ogni
-domanda
-fr.
-b) per l'esame di richieste di permessi stagionali per ogni
-domanda
-fr.
-c) per l'esame di richieste di permessi per dimoranti temporanei per ogni domanda
-fr.
-d) per l'esame di richieste di permessi per frontalieri per
-ogni domanda
-fr.
-e) per l'esame di richieste per l'occupazione di richiedenti
-l'asilo, ammessi provvisoriamente ecc. per ogni
-domanda
-fr.
-f) per l'esame di richieste di proroga, cambiamento del
-posto, assunzione d'impiego e cambiamento di cantone
-e approvazione per ogni domanda
-fr.
+del 27 novembre 2012 (stato 1 gennaio 2013)
 
-Tasse
+emanata dal Governo il 27 novembre 2012
 
-200.–
-30.–
-30.–
-30.–
-30.–
-30.–
+in virtù dell'art. 9 dell'ordinanza del Consiglio federale del 24 ottobre 2007 sugli emolumenti della legge federale sugli stranieri (OEmol-LStr)[^1]
 
-1) RS 142.241
+###### Art. 1 Richieste di un primo rilascio di permessi
 
-1
+<sup>1</sup> Per l'esame di richieste vengono riscossi per ogni richiesta i seguenti emolumenti:
 
-618.170
+- a) Permessi di soggiorno fr. 200.–
+- b) Permessi di breve durata fr. 100.–
+- c) Permessi di breve durata per la realizzazione di un servizio transfrontaliero
+  - 1. concernente la prima persona fr. 80.–
+  - 2. per ogni ulteriore persona fr. 30.–
 
-Tariffa per l'esame di richieste di stranieri rel. al mercato del lavoro
-g)
-h)
-i)
-k)
+###### Art. 2 Richieste di proroga di permessi
 
-Entrata in vigore
+<sup>1</sup> Per richieste di proroga di un permesso di soggiorno, nonché di proroga o rinnovo di un permesso di breve durata viene riscosso un emolumento di 80 franchi.
 
-per l'esame di richieste di trasformazione di permessi stagionali in permessi annuali per ogni domanda
-fr.
-per decisioni di rifiuto a seconda del tempo
-impiegato
-max. fr.
-per l'esame di richieste per l'entrata anticipata
-nell'industria edile per ogni domanda max.
-fr.
-per provvedimenti giusta l'articolo 55 OLS a seconda del
-tempo impiegato max
-fr.
+###### Art. 3 Casi particolarmente onerosi
 
-Art. 3
-La presente ordinanza entra in vigore il 1o febbraio 1995 1).
+<sup>1</sup> In casi particolarmente onerosi relativi al primo rilascio o alla proroga o al rinnovo di un permesso di soggiorno o di breve durata viene fatturato un supplemento del 50 per cento.
 
-1) Pubblicata sul FUC del 13 gennaio 1995
+###### Art. 4 Ulteriori decisioni
 
-2
+<sup>1</sup> Gli emolumenti per ulteriori decisioni vengono determinati in base all'onere di tempo.
 
-70.–
-250.–
-50.–
-250.–
+###### Art. 5 Abrogazione del diritto previgente
+
+<sup>1</sup> La tariffa degli emolumenti per l'esame di richieste di stranieri relative al mercato del lavoro del 20 dicembre 1994 viene abrogata.
+
+###### Art. 6 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 2013.
+
+Tabella modifiche - Secondo decisione
+
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 27.11.2012 | 01.01.2013 | atto normativo | prima versione | - |
+
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 27.11.2012 | 01.01.2013 | prima versione | - |
+
+[^1]: RS 142.209
