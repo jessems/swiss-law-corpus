@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "261"
 title: "Kantonsratsbeschluss über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons in Gerichtsbezirke"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62460/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/62461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11804"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 261
 Kantonsratsbeschluss
 über die Sitze der Gerichte und Schlichtungsbehörden und die Einteilung des Kantons
 in Gerichtsbezirke
-vom 10. Mai 2010 * (Stand 1. Januar 2011)
+vom 10. Mai 2010* (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Luzern,
 gestützt auf die §§ 5 und 24 Absatz 2 des Gesetzes über die Organisation der Gerichte
@@ -41,7 +41,7 @@ Der Gerichtsbezirk Luzern umfasst die Gemeinde Luzern.
 1
 SRL Nr. 260 (G 2010 129)
 2
-Erscheint in den Verhandlungen des Kantonsrates 2010.
+KR 2010 534
 
 2
 
@@ -83,10 +83,11 @@ Das Bezirksgericht Willisau hat seinen Sitz in Willisau.
 
 Der Gerichtsbezirk Willisau umfasst die Gemeinden Alberswil, Altbüron, Altishofen,
 Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil,
-Eich, Entlebuch, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Marbach,
-Mauensee, Menznau, Nebikon, Neudorf, Neuenkirch, Nottwil, Oberkirch, Ohmstal,
-Pfaffnau, Pfeffikon, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon,
-Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell.
+Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee,
+Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach,
+Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach,
+Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und
+Zell. 3
 
 III. Arbeitsgericht
 §6
@@ -95,6 +96,9 @@ Das Arbeitsgericht hat seinen Sitz in Luzern.
 IV. Kriminalgericht
 §7
 Das Kriminalgericht hat seinen Sitz in Luzern.
+3
+Fassung gemäss Änderungen vom 14. Mai 2012 (G 2012 122) bzw. vom 18. Juni 2012 (G 2012 167,
+169, 171), in Kraft seit dem 1. Januar 2013.
 
 Nr. 261
 
@@ -132,7 +136,7 @@ Die Schlichtungsbehörde Gleichstellung hat ihren Sitz beim Arbeitsgericht in Lu
 XI. Schlussbestimmungen
 § 14
 Der Kantonsratsbeschluss tritt gleichzeitig mit dem Gesetz über die Organisation der
-Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 3 in Kraft. Er ist
+Gerichte und Behörden in Zivil- und Strafverfahren vom 10. Mai 2010 4 in Kraft. Er ist
 zu veröffentlichen.
 
 Luzern, 10. Mai 2010
@@ -140,6 +144,6 @@ Im Namen des Kantonsrates
 Der Präsident: Hans Luternauer
 Der Staatsschreiber: Markus Hodel
 
-3
+4
 
 SRL Nr. 260 (G 2010 129). Das Gesetz tritt am 1. Januar 2011 in Kraft.
