@@ -4,279 +4,149 @@ sr: "151.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/634"
 title: "Verordnung vom 14. Oktober 2009 über Menschenrechts- und Antirassismusprojekte"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/634/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-634-20100101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/634/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2009-634-20130101-de-xml-3.xml"
+format: "akn"
 ---
 
-Verordnung
-über Menschenrechts- und Antirassismusprojekte
-
 151.21
 
-vom 14. Oktober 2009 (Stand am 1. Januar 2010)
+Verordnung<br>über Menschenrechts- und Antirassismusprojekte
+
+vom 14. Oktober 2009 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 386 Absatz 4 des Strafgesetzbuches1
-sowie in Ausführung von Artikel 7 des Internationalen Übereinkommens vom
-21. Dezember 19652 zur Beseitigung jeder Form von Rassendiskriminierung,
-verordnet:
-Art. 1
 
-Gegenstand
+gestützt auf Artikel 386 Absatz 4 des Strafgesetzbuches[^1] <br>sowie in Ausführung von Artikel 7 des Internationalen Übereinkommens vom 21. Dezember 1965[^2] zur Beseitigung jeder Form von Rassendiskriminierung,
+
+verordnet:
+
+###### Art. 1 Gegenstand
 
 Diese Verordnung regelt:
-a.
 
-die Durchführung von Projekten zur Sensibilisierung für die Menschenrechte sowie zur Prävention von Antisemitismus, Rassismus und Fremdenfeindlichkeit durch den Bund;
+- a. die Durchführung von Projekten zur Sensibilisierung für die Menschenrechte sowie zur Prävention von Antisemitismus, Rassismus und Fremdenfeindlichkeit durch den Bund;
+- b. die Ausrichtung von Unterstützungsbeiträgen des Bundes an Projekte nach Buchstabe a, die von Dritten durchgeführt werden.
 
-b.
+###### Art. 2 Anforderungen an Projekte
 
-die Ausrichtung von Unterstützungsbeiträgen des Bundes an Projekte nach
-Buchstabe a, die von Dritten durchgeführt werden.
+<sup>1</sup> Die Projekte müssen der Prävention von Antisemitismus, Rassismus oder Fremdenfeindlichkeit, der Sensibilisierung für die Menschenrechte sowie der Intervention und der Beratung in Konfliktfällen dienen. Sie müssen insbesondere Schule und Bildung berücksichtigen.
 
-Art. 2
+<sup>2</sup>
 
-Anforderungen an Projekte
+Zur Erreichung dieser Ziele müssen die Projekte:
 
-1 Die Projekte müssen der Prävention von Antisemitismus, Rassismus oder Frem-
+- a. geeignet sein, eine möglichst grosse Breiten- und Multiplikatorenwirkung zu erzielen;
+- b. nach Möglichkeit den Einbezug von Direktbetroffenen sicherstellen;
+- c. auf Langfristigkeit und Nachhaltigkeit ausgerichtet sein;
+- d. eine Evaluation ihrer Durchführung und Wirkung ermöglichen.
 
-denfeindlichkeit, der Sensibilisierung für die Menschenrechte sowie der Intervention
-und der Beratung in Konfliktfällen dienen. Sie müssen insbesondere Schule und
-Bildung berücksichtigen.
-2 Zur Erreichung dieser Ziele müssen die Projekte:
+<sup>3</sup> Zur Erreichung der Ziele der Projekte können auch Beiträge für den Aufbau und die Konsolidierung der erforderlichen Strukturen ausgerichtet werden. Die Beiträge dürfen jedoch nicht dem Unterhalt von Strukturen dienen.
 
-a.
+###### Art. 3 Aufgaben der Fachstelle für Rassismusbekämpfung
 
-geeignet sein, eine möglichst grosse Breiten- und Multiplikatorenwirkung zu
-erzielen;
+Die Fachstelle für Rassismusbekämpfung (Fachstelle) im Generalsekretariat des Eidgenössischen Departements des Innern (EDI) hat die folgenden Aufgaben:
 
-b.
+- a. Sie fördert und koordiniert Aktivitäten zur Prävention von Rassismus, Antisemitismus und Fremdenfeindlichkeit und zur Förderung der Menschenrechte auf eidgenössischer, kantonaler und kommunaler Ebene.
+- b. Sie koordiniert ihre Tätigkeiten mit der Bundesverwaltung, den ausserparlamentarischen Kommissionen, den Kantonen, den Gemeinden und den zuständigen interkantonalen Konferenzen.
+- c. Sie führt selber und in Zusammenarbeit mit Dritten Projekte durch.
+- d. Sie prüft die Projekte Dritter, begleitet und betreut sie und überwacht ihren Fortschritt. Sie evaluiert die Projekte.
+- e. Sie koordiniert die Projekte Dritter.
+- f. Sie ist für die begleitende Öffentlichkeitsarbeit zuständig.
 
-nach Möglichkeit den Einbezug von Direktbetroffenen sicherstellen;
-
-c.
-
-auf Langfristigkeit und Nachhaltigkeit ausgerichtet sein;
-
-d.
-
-eine Evaluation ihrer Durchführung und Wirkung ermöglichen.
-
-3 Zur Erreichung der Ziele der Projekte können auch Beiträge für den Aufbau und
-
-die Konsolidierung der erforderlichen Strukturen ausgerichtet werden. Die Beiträge
-dürfen jedoch nicht dem Unterhalt von Strukturen dienen.
-
-AS 2009 5327
-1
-SR 311.0
-2
-SR 0.104
-
-1
-
-151.21
-
-Grundrechte
-
-Art. 3
-
-Aufgaben der Fachstelle für Rassismusbekämpfung
-
-Die Fachstelle für Rassismusbekämpfung (Fachstelle) im Generalsekretariat des
-Eidgenössischen Departements des Innern (EDI) hat die folgenden Aufgaben:
-a.
-
-Sie fördert und koordiniert Aktivitäten zur Prävention von Rassismus, Antisemitismus und Fremdenfeindlichkeit und zur Förderung der Menschenrechte auf eidgenössischer, kantonaler und kommunaler Ebene.
-
-b.
-
-Sie koordiniert ihre Tätigkeiten mit der Bundesverwaltung, den ausserparlamentarischen Kommissionen, den Kantonen, den Gemeinden und den
-zuständigen interkantonalen Konferenzen.
-
-c.
-
-Sie führt selber und in Zusammenarbeit mit Dritten Projekte durch.
-
-d.
-
-Sie prüft die Projekte Dritter, begleitet und betreut sie und überwacht ihren
-Fortschritt. Sie evaluiert die Projekte.
-
-e.
-
-Sie koordiniert die Projekte Dritter.
-
-f.
-
-Sie ist für die begleitende Öffentlichkeitsarbeit zuständig.
-
-Art. 4
-
-Aufteilung der Unterstützungsbeiträge für Projekte Dritter
+###### Art. 4 Aufteilung der Unterstützungsbeiträge für Projekte Dritter
 
 Der zur Verfügung stehende Beitrag für Projekte Dritter wird im Rahmen der jährlich bewilligten Voranschlagskredite wie folgt aufgeteilt:
-a.
 
-rund zwei Drittel für Projekte im nichtschulischen Bereich;
+- a. rund zwei Drittel für Projekte im nichtschulischen Bereich;
+- b. rund ein Drittel für Projekte im schulischen Bereich.
 
-b.
+###### Art. 5 Unterstützungsbeiträge
 
-rund ein Drittel für Projekte im schulischen Bereich.
+<sup>1</sup> Für ein Projekt wird ein Unterstützungsbeitrag zugesprochen.
 
-Art. 5
+<sup>2</sup> In begründeten Fällen können für gleichartige Projekte weitere Beiträge zugesprochen werden.
 
-Unterstützungsbeiträge
+<sup>3</sup> Projektbeiträge, die über das Voranschlagsjahr hinausgehen, stehen unter dem Vorbehalt der Kreditbewilligung durch die eidgenössischen Räte.
 
-1 Für ein Projekt wird ein Unterstützungsbeitrag zugesprochen.
-2 In begründeten Fällen können für gleichartige Projekte weitere Beiträge zugespro-
+###### Art. 6 Einreichung der Gesuche
 
-chen werden.
-3 Projektbeiträge,
+<sup>1</sup> Gesuche um Unterstützungsbeiträge sind bei der Fachstelle einzureichen.
 
-die über das Voranschlagsjahr hinausgehen, stehen unter dem
-Vorbehalt der Kreditbewilligung durch die eidgenössischen Räte.
-Art. 6
+<sup>2</sup>
 
-Einreichung der Gesuche
+Sie müssen folgende Unterlagen enthalten:
 
-1 Gesuche um Unterstützungsbeiträge sind bei der Fachstelle einzureichen.
-2 Sie müssen folgende Unterlagen enthalten:
+- a. einen Projektbeschrieb;
+- b. ein Budget;
+- c. einen Finanzierungsplan;
+- d. ein Evaluationskonzept.
 
-a.
+<sup>3</sup> Die Fachstelle kann weitere Unterlagen verlangen.
 
-einen Projektbeschrieb;
+<sup>4</sup> Sie kann Richtlinien für die Gesuchseinreichung erlassen.
 
-b.
+###### Art. 7 Prüfung der Gesuche
 
-ein Budget;
+<sup>1</sup> Die Fachstelle prüft, ob das Gesuch die Anforderungen nach Artikel 2 erfüllt. Es stellt dem EDI Antrag.
 
-c.
+<sup>2</sup> Erachtet sie das Gesuch als ungenügend, so weist sie die Gesuchstellerin oder den Gesuchsteller auf die Möglichkeit der Ergänzung hin.
 
-einen Finanzierungsplan;
+###### Art. 8 Interdepartementale Arbeitsgruppe
 
-d.
+<sup>1</sup> Eine interdepartementale Arbeitsgruppe unterstützt und begleitet die Tätigkeiten der Fachstelle.
 
-ein Evaluationskonzept.
+<sup>2</sup>
 
-3 Die Fachstelle kann weitere Unterlagen verlangen.
-4 Sie kann Richtlinien für die Gesuchseinreichung erlassen.
+Die Arbeitsgruppe besteht aus Vertretungen der folgenden Departemente:
 
-2
+- a. EDI;
+- b. Eidgenössisches Departement für auswärtige Angelegenheiten;
+- c. Eidgenössisches Justiz- und Polizeidepartement;
+- d. Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport;
+- e. Eidgenössisches Departement für Wirtschaft, Bildung und Forschung[^3].
 
-Menschenrechts- und Antirassismusprojekte
+<sup>3</sup> Das EDI leitet die Arbeitsgruppe.
 
-Art. 7
+###### Art. 9 Stiftung éducation21
 
-151.21
+<sup>1</sup> Das EDI beauftragt die Stiftung éducation21[^4] mit der Prüfung der Gesuche um Unterstützung von Projekten im schulischen Bereich sowie mit der Begleitung und Evaluation dieser Projekte.
 
-Prüfung der Gesuche
+<sup>2</sup> Es regelt die Zusammenarbeit der Stiftung éducation21 mit der Fachstelle in einer Leistungsvereinbarung.
 
-1 Die Fachstelle prüft, ob das Gesuch die Anforderungen nach Artikel 2 erfüllt. Es
+<sup>3</sup> Die Stiftung éducation21 überweist die Gesuche mit ihrem Antrag an das EDI zum Entscheid.
 
-stellt dem EDI Antrag.
-2 Erachtet sie das Gesuch als ungenügend, so weist sie die Gesuchstellerin oder den
+###### Art. 10 Entscheid
 
-Gesuchsteller auf die Möglichkeit der Ergänzung hin.
-Art. 8
+<sup>1</sup> Das EDI entscheidet über die Gewährung von Unterstützungsbeiträgen an Projekte Dritter.
 
-Interdepartementale Arbeitsgruppe
+<sup>2</sup> Es kann diese Kompetenz an die Fachstelle delegieren.
 
-1 Eine interdepartementale Arbeitsgruppe unterstützt und begleitet die Tätigkeiten
+###### Art. 11 Berichterstattung und Auskunftspflicht
 
-der Fachstelle.
-2 Die Arbeitsgruppe besteht aus Vertretungen der folgenden Departemente:
+<sup>1</sup> Werden Projekte Dritter unterstützt, so haben diese der Fachstelle über die Durchführung und Wirkung der Projekte Bericht zu erstatten.
 
-a.
+<sup>2</sup> Sie müssen auf Verlangen Einsicht in die Projektunterlagen gewähren und die notwendigen Auskünfte erteilen.
 
-EDI;
+<sup>3</sup> Die Fachstelle kann Richtlinien für die Berichterstattung erlassen.
 
-b.
-
-Eidgenössisches Departement für auswärtige Angelegenheiten;
-
-c.
-
-Eidgenössisches Justiz- und Polizeidepartement;
-
-d.
-
-Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und
-Sport;
-
-e.
-
-Eidgenössisches Volkswirtschaftsdepartement.
-
-3 Das EDI leitet die Arbeitsgruppe.
-
-Art. 9
-
-Stiftung Bildung und Entwicklung
-
-1 Das EDI beauftragt die Stiftung Bildung und Entwicklung (SBE) mit der Prüfung
-
-der Gesuche um Unterstützung von Projekten im schulischen Bereich sowie mit der
-Begleitung und Evaluation dieser Projekte.
-2 Es regelt die Zusammenarbeit der SBE mit der Fachstelle in einer Leistungsverein-
-
-barung.
-3 Die SBE überweist die Gesuche mit ihrem Antrag an das EDI zum Entscheid.
-
-Art. 10
-
-Entscheid
-
-1 Das EDI entscheidet über die Gewährung von Unterstützungsbeiträgen an Projekte
-
-Dritter.
-2 Es kann diese Kompetenz an die Fachstelle delegieren.
-
-Art. 11
-
-Berichterstattung und Auskunftspflicht
-
-1 Werden Projekte Dritter unterstützt, so haben diese der Fachstelle über die Durch-
-
-führung und Wirkung der Projekte Bericht zu erstatten.
-2 Sie müssen auf Verlangen Einsicht in die Projektunterlagen gewähren und die
-
-notwendigen Auskünfte erteilen.
-3 Die Fachstelle kann Richtlinien für die Berichterstattung erlassen.
-
-3
-
-151.21
-Art. 12
-
-Grundrechte
-
-Rechtsschutz
+###### Art. 12 Rechtsschutz
 
 Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
-Art. 13
 
-Aufhebung und Änderung bisherigen Rechts
+###### Art. 13 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Menschenrechts- und Antirassismusprojekte-Verordnung vom 27. Juni 20013
+<sup>1</sup> Die Menschenrechts- und Antirassismusprojekte-Verordnung vom 27. Juni 2001[^5] wird aufgehoben.
 
-wird aufgehoben.
-2 Die Organisationsverordnung vom 28. Juni 20004 für das Eidgenössische Depar-
+<sup>2</sup> …[^6]
 
-tement des Innern wird wie folgt geändert:
-Art. 3 Abs. 2 Bst. c
-…
-Art. 14
-
-Inkrafttreten
+###### Art. 14 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2010 in Kraft.
 
-3
-4
-
-4
-
-[AS 2001 1785, 2005 5675]
-SR 172.212.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[^1]: SR 311.0
+[^2]: SR 0.104
+[^3]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+[^4]: Ursprünglich: Stiftung Bildung und Entwicklung (SBE). Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^5]: [AS 2001 1785; 2005 5675]
+[^6]: Die Änderung kann unter AS 2009 5327 konsultiert werden.
