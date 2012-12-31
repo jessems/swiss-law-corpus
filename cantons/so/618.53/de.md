@@ -1,136 +1,211 @@
 ---
 jurisdiction: "SO"
 number: "618.53"
-title: "Weisung über die Kontroll- und Reinigungsfristen von wärmetechnischen Anlagen"
+title: "Reglement über die sicherheitstechnische Wartung von wärmetechnischen Anlagen"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/79366/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/79368/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15988"
 format: "pdf"
 ---
 
 618.53
-Weisung über die Kontroll- und
-Reinigungsfristen von wärmetechnischen Anlagen (Russordnung)
-Vom 2. Juli 2009 (Stand 1. Oktober 2009)
+Reglement über die
+sicherheitstechnische Wartung von
+wärmetechnischen Anlagen
+(Kaminfeger-Reglement)
+Vom 26. Oktober 2012 (Stand 1. Januar 2013)
 
 Die Verwaltungskommission der Solothurnischen Gebäudeversicherung
 gestützt auf § 78 Absatz 2 der Vollzugsverordnung zum Gesetz über die
 Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 13. Januar 19871)
 beschliesst:
-
-1. Allgemeines
 § 1
+Allgemeines
 1
-Sämtliche nachfolgenden Personenbezeichnungen gelten in gleicher Weise für Männer und Frauen.
-§ 2
-1
-Wärmetechnische Anlagen, umfassend Feuerungsaggregate und Abgasanlagen, sind periodisch zu kontrollieren und wenn nötig zu reinigen.
-§ 3
-1
-Kontrollen und Reinigungen sind in zweckmässigen Zeitabständen vorzunehmen. Bei zweimaliger Reinigung pro Jahr ist mindestens eine Reinigung in der Heizperiode vorzunehmen.
-§ 4
-1
-Die angegebenen Reinigungsfristen basieren auf einem störungsfreien
-Funktionie-ren der Feuerungsanlage bei normaler Betriebszeit, sowie auf
-einer daraus zu er-wartenden Verschmutzung.
+An wärmetechnischen Anlagen ist in zweckmässigen Zeitabständen durch
+den verantwortlichen Kreiskaminfeger eine sicherheitstechnische Wartung
+vorzunehmen.
 2
-Bei übermässiger oder geringer Verschmutzung kann, nach Rücksprache
-mit dem Gebäudeeigentümer, dessen Vertretung oder dem Benützer, vom
-festgelegten Kontroll- und Reinigungsintervall abgewichen werden.
+Mit der sicherheitstechnischen Wartung sollen Personensicherheit und
+Brandschutz garantiert sowie Lufthygiene, Energieeffizienz und Betriebssicherheit von Feuerungsaggregaten und -einrichtungen gewährleistet weden.
+3
+Die sicherheitstechnische Wartung besteht aus der Kontrolle und wenn
+nötig der Reinigung von wärmetechnischen Anlagen und darf nur durch
+den verantwortlichen Kreiskaminfeger und seine entsprechend ausgebildeten Mitarbeitenden vorgenommen werden.
+4
+Der Kreiskaminfeger verrechnet den Aufwand für die sicherheitstechnische Wartung gemäss dem geltenden Kaminfegertarif für den Kanton Solothurn.
+5
+Die sicherheitstechnische Wartung kann auf Wunsch des Anlageeigentümers oder der Anlageeigentümerin durch weitere Dienstleistungen des
+Kreiskaminfegers sinnvoll ergänzt werden:
+a)
+Wartung von wärmetechnischen Anlagen;
+b)
+Störungs- und Notfalldienst;
+c)
+Beratung in allen Fragen zu wärmetechnischen Anlagen, Brennstoffen und Umweltschutz.
+6
+Als wärmetechnische Anlagen gelten insbesondere Feuerungsaggregate
+und -einrichtungen für feste, flüssige, oder gasförmige Brennstoffe. Dazu
+gehören namentlich das Feuerungsaggregat, die Transport-, Verteil-, Steuer- und Sicherheitseinrichtungen sowie die Einrichtungen zur Ableitung
+der Abgase (Rauchrohre, Kamine) und der Kondensate.
 
 1)
 
 BGS 618.112.
 
-GS 104, 124
+GS 2012, 73
 
 1
 
 618.53
-2. Mindeste Anzahl Kontrollen gegebenenfalls
-Reinigungen
-§ 5
-
-Die Kontroll- und Reinigungsarbeiten an Feuerungsanlagen sind
-in der Regel wie folgt vorzunehmen:
+§ 2
+Fristen
 1
-Feuerungsanlagen für Raumheizung,Warmwasseraufbereitung und zu
-Kochzwecken (ohne Gasherde):
+Die sicherheitstechnische Wartung ist in der Regel in folgenden Zeitabständen vorzunehmen:
 a)
-Anlagen mit flüssigen Brennstoffen
+Gas
 1.
-Anlagen mit Ölverdampferbrenner / Ölofen
-2 x pro Jahr
+Atmosphärischer Brenner
+1 x in 2 Jahren
 2.
-Anlagen mit Gebläsebrenner < 70 kW
-1 x pro Jahr
+Gebläsebrenner unter 70 kW
+1 x in 2 Jahren
 3.
-Anlagen mit Gebläsebrenner > 70 kW
-2 x pro Jahr
+Gebläsebrenner ab 70 kW
+1 x pro Jahr
 b)
-Anlagen mit festen Brennstoffen
+Öl
 1.
-Naturzugfeuerungen
+Verdampfungsbrenner / Ölofen
 2 x pro Jahr
 2.
-Gebläsegestützte Feuerungen
-2 x pro Jahr
-3.
-Zusatzanlagen (Cheminée, Cheminéeofen, usw.) 1 x pro Jahr1)
-c)
-Anlagen mit gasförmigen Brennstoffen
-1.
-Anlagen mit Gebläsebrenner < 70 kW
-1 x pro 2 Jahre
-2.
-Anlagen mit Gebläsebrenner > 70 kW
+Gebläsebrenner unter 70 kW
 1 x pro Jahr
 3.
-Anlagen mit atmosphärischem Brenner
-1 x pro 2 Jahre
-d)
-Anlagen mit verschiedenen Brennstoffen: Die Reinigungsfristen der
-lit. a), b) und c) sind sinngemäss anzuwenden, wobei die Aufteilung
-der Betriebszeiten für die einzelnen Brennstoffe massgebend ist.
+Gebläsebrenner ab 70 kW
+2 x pro Jahr
+c)
+Holz
+1.
+Holzfeuerungen
+2 x pro Jahr
+2.
+Zusatzanlagen (Cheminée, Cheminéeofen etc.) 1 x pro Jahr 1)
 2
-Gewerbliche und industrielle Feuerungsanlagen:
-Dabei handelt es sich um Feuerungsanlagen, die nicht unter die oben genannten Klassen fallen, wie Rauchkammern, Käsereikessel, Konditoreiöfen,
-Dampfkessel, Einbrennanlagen, Trocknungsanlagen, etc. Die Kontroll- und
-Reinigungsintervalle sind mit der Betriebsleitung zu vereinbaren. Die Kontroll- und Reinigungsfristen sind sinngemäss anzuwenden. Verbrennungsanlagen für Siedlungs- und Sonderabfälle unterstehen diesen Regelungen
-nicht.
+Die angegebenen Fristen basieren auf einem störungsfreien Funktionieren der wärmetechnischen Anlagen bei normaler Betriebszeit sowie auf einer daraus zu erwartenden Verschmutzung. Bei übermässiger oder geringer Verschmutzung kann nach Rücksprache mit dem Anlageeigentümer
+oder der Anlageeigentümerin von den festgelegten Fristen abgewichen
+werden.
 3
-Spezialfeuerungsanlagen:
-Auf Gesuch hin kann nach Anhören des zuständigen Kreiskaminfegers die
-Reinigung von Spezialfeuerungsanlagen und Fabrikkaminen dem betroffenen Betrieb überlassen werden, unter dem Vorbehalt der Nachkontrolle
-durch den Kreiskaminfeger.
-
-3. Vollzug
-§ 6
+Bei zweimaliger sicherheitstechnischer Wartung pro Jahr ist mindestens
+eine Wartung in der Heizperiode vorzunehmen.
+4
+Bei Anlagen mit verschiedenen Brennstoffen sind die Fristen sinngemäss
+anzuwenden, wobei die Aufteilung der Betriebszeiten für die einzelnen
+Brennstoffe massgebend ist.
+5
+Bei gewerblichen und industriellen wärmetechnischen Anlagen, wie z. B.
+Rauchkammern, Käsereikesseln, Konditoreiöfen, Dampfkesseln, Einbrennanlagen, Trocknungsanlagen etc., sind die Fristen basierend auf einem störungsfreien Funktionieren der Feuerungsanlage bei normaler Betriebszeit
+sowie auf einer daraus zu erwartenden Verschmutzung sinngemäss anzuwenden und mit der Betriebsleitung zu vereinbaren.
+§ 3
+Kontrolle
 1
-Der Kreiskaminfeger ist für die Kontrollen und Reinigungen verantwortlich. Er legt innerhalb des Kaminfegerkreises die Kontroll- und Reinigungsturnusse fest.
-
+Die Kontrolle der einzelnen Komponenten einer wärmetechnischen Anlage umfasst im Allgemeinen folgende Kontrollpunkte:
+a)
+Heizungsräume und Aufstellungsräume für Feuerungsaggregat:
+1.
+Nutzung und Zugänglichkeit;
+2.
+Brandabschnittbildung, Bauart und Ausbau;
+3.
+Unterlagsplatte, Vorbelag, Rückwand;
+4.
+Raumbelüftung.
+b)
+Brennstoffe:
+1.
+Lagerraum;
+2.
+Lagermengen;
+3.
+Abstände zum Feuerungsaggregat;
+4.
+Dichtigkeit von Gasarmaturen und -verschraubungen;
 1)
 
 2
 
-Sofern nur gelegentlich in Betrieb: nach Absprache mit dem Gebäudeeigentümer,
-dessen Vertretung oder dem Benützer.
+Sofern nur gelegentlich in Betrieb: Frist nach Absprache mit dem Anlageeigentümer oder der Anlageeigentümerin.
 
 618.53
-§ 7
-1
-Beim Vorliegen besonderer Verhältnisse oder bei Meinungsverschiedenheiten entscheidet der Direktor der Solothurnischen Gebäudeversicherung.
-§ 8
-1
-Gegen Verfügungen des Direktors der Gebäudeversicherung steht der Gebäudeeigentümerin bzw. dem Gebäudeeigentümer die Beschwerde an die
-Ver-waltungskommission zu. Die Beschwerde ist innerhalb 10 Tagen seit
-Zustellung der Verfügung mit einer Begründung schriftlich einzureichen.
+c)
 
-4. Schlussbestimmung
-§ 9
+d)
+
+e)
+
+5.
+Entsorgung von Asche.
+Feuerungsaggregate:
+1.
+Zugänglichkeit;
+2.
+Sicherheitsabstände;
+3.
+Sicherheitseinrichtungen;
+4.
+Abgasführende Teile;
+5.
+Verbrennungsrückstände und Ablagerungen;
+6.
+Verbrennungsluftzufuhr.
+Abgasanlagen, Kamine und Verbindungsrohre:
+1.
+Schacht, Ummauerung;
+2.
+Sicherheitsabstände;
+3.
+Verbrennungsrückstände und Ablagerungen;
+4.
+Dichtigkeit;
+5.
+Reinigungsöffnungen;
+6.
+Abgasventilatoren;
+7.
+Mess- und Sicherheitseinrichtungen;
+8.
+Zubehör.
+Kondensatführende Teile:
+1.
+Ableitung;
+2.
+Rückstände.
+
+§ 4
+Reinigung
 1
-Diese Weisung tritt am 1. Oktober 2009 in Kraft und ersetzt diejenige
-vom 27. Februar 2003.
+Eine Reinigung von Komponenten einer wärmetechnischen Anlage ist nötig, wenn:
+a)
+der Kaminfeger bei der Kontrolle Rückstände und Verschmutzungen
+feststellt, welche die Sicherheit und Effizienz der Anlage beeinträchtigen können;
+b)
+eine optische Kontrolle nicht möglich ist.
+2
+Der Kaminfeger wendet jene Reinigungsmethode an, die dem Stand der
+Technik entspricht und unter den gegebenen Umständen eine effiziente
+Reinigung gewährleistet.
+§ 5
+Vollzug
+1
+Der Kreiskaminfeger ist für die Anwendung dieses Reglements verantwortlich und erster Ansprechpartner für den Anlageeigentümer oder die
+Anlageeigentümerin.
+2
+Bei besonderen Verhältnissen oder bei Meinungsverschiedenheiten entscheidet die Direktion der Solothurnischen Gebäudeversicherung.
+3
+Gegen Entscheide der Direktion steht dem Anlageeigentümer oder der
+Anlageeigentümerin die Beschwerde an die Verwaltungskommission zu.
+Inkrafttreten am 1. Januar 2013.
+Publiziert im Amtsblatt vom 23. November 2012.
 
 3
