@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.050"
 title: "Verordnung über den Schulpsychologischen Dienst im Kanton Graubünden"
 lang: "de"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/47666/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47669/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8970"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ k) Mitwirkung bei Schulversuchen und -projekten.
 2) BR 420.500
 3) B vom 9. Februar 1993, 8; GRP 1993/94, 135
 
-1.7.2004
+01.01.2013
 
 1
 
@@ -96,7 +96,7 @@ sich über eine Zusatzausbildung in Erziehungsberatung ausweist.
 Art. 7
 Das Departement kann für besondere Aufgaben Fachleute beiziehen.
 
-1.7.2004
+01.01.2013
 
 Verordnung über den Schulpsychologischen Dienst
 
@@ -121,25 +121,25 @@ Art. 11
 1
 Wird der Schulpsychologische Dienst beansprucht, so sind die Anmel- Anmeldung
 dungen an die regionalen Schul- und Erziehungsberatungsstellen zu richten.
-2
-Zur Anmeldung von Kindern und Jugendlichen sind befugt Mutter, Vater,
-Lehrkräfte, Kindergärtnerinnen, Schul- und Kindergarteninspektorate,
-Kindergartenkommissionen und Schulräte, Vormundschaftsbehörden sowie Sozialdienste, Ärzteschaft, kinder- und jugendpsychiatrische Dienste
-und der Heilpädagogische Dienst.
+2 2)
+Zur Anmeldung von Kindern und Jugendlichen sind befugt Mutter,
+Vater, Lehrkräfte, Kindergärtnerinnen, Schul- und Kindergarteninspektorate, Kindergartenkommission und Schulräte, Kindesschutzbehörden, sowie Sozialdienste, Ärzteschaft, kinder- und jugendpsychiatrische Dienste und Heilpädagogische Dienste.
 3
 Die Anmeldung bedarf des Einverständnisses eines gesetzlichen Vertreters des Kindes.
-Art. 12 2)
+Art. 12 3)
 Die schulpsychologische Abklärung und Beratung ist für die Erziehungs- Kosten
 berechtigten unentgeltlich. Die Gemeinden beteiligen sich an den Kosten
 des Schulpsychologischen Dienstes mit einem Beitrag von 20 Franken pro
 Schüler oder Schülerin beziehungsweise Kindergartenkind.
 
 1) BR 170.400
-2) Fassung gemäss GRB vom 26. August 2003; B vom 11. März 2003 zur Struk-
+2) Fassung gemäss VO über die Anpassung grossrätlicher Verordnungen an die
 
-tur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts, 3; GRP
+Teilrevision des Schweizerischen Zivilgesetzbuches; mit RB vom 11. Dezember
+2012 auf den 1. Januar 2013 in Kraft gesetzt.
+3) Fassung gemäss GRB vom 26. August 2003; B vom 11. März 2003 zur Struktur- und Leistungsüberprüfung zur Sanierung des Kantonshaushalts, 3; GRP
 2003/2004, 252; tritt auf den 1. März 2004 in Kraft
-1.7.2004
+01.01.2013
 
 3
 
@@ -163,4 +163,4 @@ Diese Verordnung ersetzt die gleichnamige Verordnung vom 28. November 1968. 2)
 
 4
 
-1.7.2004
+01.01.2013

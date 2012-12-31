@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.050"
 title: "Verordnung über den Schulpsychologischen Dienst im Kanton Graubünden"
 lang: "rm"
-version: "2004-03-01"
-source: "https://www.lexfind.ch/tolv/47666/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47669/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8970"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ g) da cussegliar las cumissiuns da scolina ed ils cussegls da scola;
 2) DG 420.500
 3) M dals 9 da favrer 1993, 8; PCG 1993/94, 135
 
-1-1-2011
+1-1-2013
 
 1
 
@@ -65,9 +65,7 @@ k)
 Organisaziun
 
 Cussegliaders da
-scola e
-d'educaziun
-communals
+scola e d'educaziun communals
 
 Elegibladad
 a) direcziun
@@ -124,7 +122,7 @@ d'experientscha da scola sco era d'ina scolaziun supplementara sin il
 sectur da la cussegliaziun d'educaziun;
 b) tgi che è en possess d'in attestat final d'in seminari svizzer per
 pedagogia curativa u d'in attestat equivalent e tgi che po cumprovar
-1-1-2011
+1-1-2013
 
 Ordinaziun davart il servetsch psicologic da scola
 
@@ -162,19 +160,22 @@ Art. 11
 Sch'i vegn fatg diever dal servetsch psicologic da scola, ston las Annunzia
 annunzias vegnir drizzadas als posts regiunals per la cussegliaziun da
 scola e d'educaziun.
-2
+2 2)
 Autorisads d'annunziar uffants e giuvenils èn la mamma, il bab, las
 persunas d'instrucziun, las mussadras, ils inspecturats da scola e da
-scolina, las cumissiuns da scolina ed ils cussegls da scola, las autoritads
-d'avugadia sco era ils servetschs socials, ils medis, ils servetschs
-psichiatrics per uffants e per giuvenils ed il servetsch da pedagogia
-curativa.
+scolina, la cumissiun da scolina ed ils cussegls da scola, las autoritads per
+la protecziun d'uffants sco er ils servetschs socials, ils medis, ils
+servetschs psichiatrics per uffants e per giuvenils e servetschs da
+pedagogia curativa.
 3
 L'annunzia dovra il consentiment d'in represchentant legal da l'uffant.
 
 1) DG 170.400
+2) versiun tenor l'ordinaziun davart l'adattaziun d'ordinaziuns dal cussegl grond a
 
-1-1-2011
+la revisiun parziala dal cudesch civil svizzer; mess en vigur cun CR dals 11 da
+december 2012 per il 1. da schaner 2013
+1-1-2013
 
 3
 
@@ -208,4 +209,4 @@ chantun, 3; PCG 2003/2004, 252; entra en vigur il 1. da mars 2004
 
 4
 
-1-1-2011
+1-1-2013
