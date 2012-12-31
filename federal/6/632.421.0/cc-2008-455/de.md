@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/455"
 title: "Verordnung vom 18. Juni 2008 über die Zollansätze für Waren im Verkehr mit EU- und EFTA-Mitgliedstaaten (Freihandelsverordnung 1)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/455/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-455-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit EU- und EFTA-Mitgliedstaaten
 632.421.0
 
 (Freihandelsverordnung 1)
-vom 18. Juni 2008 (Stand am 1. Januar 2012)
+vom 18. Juni 2008 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 3 des Bundesgesetzes vom 25. Juni 19821
@@ -91,12 +91,14 @@ Art. 4
 
 Schutzmassnahmen bei der Ausfuhr
 
-1 Das Eidgenössische Volkswirtschaftsdepartement kann im Einvernehmen mit dem
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung6 kann im
 
-Eidgenössischen Finanzdepartement die Zollansätze nach Anhang 4 sistieren oder
-die Ausfuhr der Waren von Bedingungen abhängig machen oder mit Auflagen
-versehen, damit verhindert wird, dass durch Wiederausfuhr in Länder, die weder
-EU- oder EFTA-Mitgliedstaaten noch Freihandelspartner sind, die für die betreffenden Länder gültigen Zölle des schweizerischen Ausfuhrtarifs umgangen werden.
+Einvernehmen mit dem Eidgenössischen Finanzdepartement die Zollansätze nach
+Anhang 4 sistieren oder die Ausfuhr der Waren von Bedingungen abhängig machen
+oder mit Auflagen versehen, damit verhindert wird, dass durch Wiederausfuhr in
+Länder, die weder EU- oder EFTA-Mitgliedstaaten noch Freihandelspartner sind,
+die für die betreffenden Länder gültigen Zölle des schweizerischen Ausfuhrtarifs
+umgangen werden.
 2 Die Sistierung der Zollansätze oder die anderen Massnahmen nach Absatz 1 wer-
 
 den aufgehoben, sobald es die Umstände erlauben.
@@ -114,6 +116,8 @@ der Tarifnummern 2309.1021 und 2309.1029 werden zum «PräferenzZollansatz EU» 
 Anteils am Zollkontingent Nr. 32 die entsprechende Ausfuhrlizenz AGREX der EU
 beigelegt wird und nachgewiesen wird, dass:
 
+6
+
 2
 
 a.
@@ -124,6 +128,9 @@ b.
 
 für die betreffenden landwirtschaftlichen Erzeugnisse keine Exporterstattungen der EU ausgerichtet worden sind.
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+
 Freihandelsverordnung 1
 
 Art. 6
@@ -133,27 +140,27 @@ Art. 6
 Zollpräferenzen für Waren je nach Verwendungszweck
 
 Ist die Gewährung von Zollpräferenzen von einem bestimmten Verwendungszweck
-der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 20066 anwendbar.
+der Ware abhängig, so sind die Bestimmungen der Artikel 50–54 der Zollverordnung vom 1. November 20067 anwendbar.
 Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 8. März 20027 über die Zollansätze für Waren im Verkehr mit
+Die Verordnung vom 8. März 20028 über die Zollansätze für Waren im Verkehr mit
 der EFTA und der EG wird aufgehoben.
 Art. 8
 
 Änderung bisherigen Rechts
 
-…8
+…9
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2008 in Kraft.
 
-6
 7
 8
+9
 
 SR 631.01
 [AS 2002 1158, 2004 4599 4971, 2005 569, 2006 867 Anhang Ziff. 3 2901 2995 Anhang 4 Ziff. II 8 4659, 2007 1469 Anhang 4 Ziff. 22 2273 3417].
@@ -172,32 +179,32 @@ Liste der Übereinkommen, Abkommen und Abmachungen
 in Form von Briefwechseln
 1.
 
-9
 10
 11
 12
 13
 14
 15
+16
 
 4
 
 Abkommen und Abmachungen in Form von Briefwechseln mit der Europäischen Union (EU):
-a. Abkommen vom 22. Juli 19729 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit
+a. Abkommen vom 22. Juli 197210 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft (mit
 Anhängen und Briefwechseln);
-b. Abkommen vom 22. Juli 197210 und den Mitgliedstaaten der Europäischen Gemeinschaft zwischen der Schweizerischen Eidgenossenschaft
+b. Abkommen vom 22. Juli 197211 und den Mitgliedstaaten der Europäischen Gemeinschaft zwischen der Schweizerischen Eidgenossenschaft
 für Kohle und Stahl;
-c. Zusatzprotokoll vom 14. Juli 198611 zum Abkommen zwischen der
+c. Zusatzprotokoll vom 14. Juli 198612 zum Abkommen zwischen der
 Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft im Anschluss an den Beitritt des Königreichs Spanien
 und der Portugiesischen Republik zur Gemeinschaft (mit Anhängen);
-d. Briefwechsel vom 14. Juli 198612 zwischen der Schweiz und der EGKommission über die Anpassung der bestehenden Agrarvereinbarungen
+d. Briefwechsel vom 14. Juli 198613 zwischen der Schweiz und der EGKommission über die Anpassung der bestehenden Agrarvereinbarungen
 und die gegenseitigen Zugeständnisse für bestimmte Landwirtschaftserzeugnisse (mit Anhang);
-e. Zweites Zusatzprotokoll vom 20. März 198913 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+e. Zweites Zusatzprotokoll vom 20. März 198914 zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Wirtschaftsgemeinschaft im Anschluss an den Beitritt des Königreichs
 Spanien und der Portugiesischen Republik zur Gemeinschaft;
-f. Drittes Zusatzprotokoll vom 23. Juni 198914 zum Abkommen zwischen
+f. Drittes Zusatzprotokoll vom 23. Juni 198915 zum Abkommen zwischen
 der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft im Anschluss an den Beitritt des Königreichs Spanien und der Portugiesischen Republik zur Gemeinschaft;
-g. Briefwechsel vom 30. Juni 199615 zwischen der Schweiz und der
+g. Briefwechsel vom 30. Juni 199616 zwischen der Schweiz und der
 EG-Kommission über Konsultationen, welche im Rahmen der WTO
 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft stattgefunden haben;
@@ -216,19 +223,19 @@ h.
 
 2.
 
-16
 17
 18
+19
 
 632.421.0
 
-Abkommen vom 21. Juni 199916 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel
+Abkommen vom 21. Juni 199917 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel
 mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte).
 
 Übereinkommen und Abkommen im Rahmen der Europäischen Freihandelsassoziation (EFTA):
-a. Übereinkommen vom 4. Januar 196017 zur Errichtung der Europäischen
+a. Übereinkommen vom 4. Januar 196018 zur Errichtung der Europäischen
 Freihandelsassoziation (mit Anhängen, Schlussakte und Erklärung);
-b. Abkommen vom 21. Juni 200118 zur Änderung des Übereinkommens
+b. Abkommen vom 21. Juni 200119 zur Änderung des Übereinkommens
 vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation.
 
 SR 0.916.026.81
@@ -241,7 +248,7 @@ AS 2003 2685
 
 Zolltarife
 
-Anhang 219
+Anhang 220
 (Art. 1)
 
 Einfuhrzölle: Waren und Zollansätze
@@ -268,7 +275,7 @@ anwendbarer
 1491
 2781
 2791
-19
+20
 
 6
 
@@ -1812,7 +1819,7 @@ minus
 
 Zolltarife
 
-Anhang 320
+Anhang 321
 (Art. 2 Abs. 1)
 
 Zollkontingente
@@ -1828,7 +1835,7 @@ Zollkontingents
 
 105
 
-20
+21
 
 22
 
