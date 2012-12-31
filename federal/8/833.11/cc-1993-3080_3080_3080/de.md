@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 833.11
 
 (MVV)
-vom 10. November 1993 (Stand am 1. Januar 2011)
+vom 10. November 1993 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -575,7 +575,7 @@ und bei der Invalidenrente
 
 1 Der Höchstbetrag des versicherten Jahresverdienstes nach Artikel 28 Absatz 4 des
 
-Gesetzes für die Ermittlung des Taggeldes und nach Artikel 40 Absatz 3 des Gesetzes für die Ermittlung der Invalidenrente beträgt 146 206 Franken.45
+Gesetzes für die Ermittlung des Taggeldes und nach Artikel 40 Absatz 3 des Gesetzes für die Ermittlung der Invalidenrente beträgt 149 423 Franken.45
 2 Der Verdienst, der den Betrag des höchstversicherten Verdienstes übersteigt, wird
 
 nicht berücksichtigt. Vorbehalten bleibt die Ermittlung des Grades der Arbeitsunfähigkeit nach Artikel 28 Absatz 3 des Gesetzes oder des Grades der Invalidität
@@ -609,8 +609,8 @@ Nettoeinkommen, namentlich in der Aufbauphase eines Betriebs, unverhältnismäs-
 SR 832.10
 Fassung gemäss Anhang Ziff. 5 der V vom 27. Juni 1995 über die Krankenversicherung,
 in Kraft seit 1. Jan. 1996 (AS 1995 3867).
-Fassung gemäss Art. 5 der MV-Anpassungsverordnung vom 17. Nov. 2010, in Kraft seit
-1. Jan. 2011 (AS 2010 5527).
+Fassung gemäss Art. 5 der MV-Anpassungsverordnung vom 30. Nov. 2012, in Kraft seit
+1. Jan. 2013 (AS 2012 7167).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3937).
 
