@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50679/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/50682/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ promuovono la comprensione e gli scambi fra le comunità linguistiche.
 1) M del 15 gen. 2002, 479; PGC 2002/2003; 216 e 346 (1a lettura) e 464 e 690 (2a
 
 lettura); garanzia del 15 giu. 2004, FF 2004, 3241
-1.1.2011
+1.1.2013
 
 1
 
@@ -138,14 +138,16 @@ Il diritto di voto e di elezione spetta a tutte le persone di cittadinanza
 svizzera che hanno compiuto il diciottesimo anno di età e che abitano nel
 Cantone.
 
-1.1.2011
+1.1.2013
 
 Costituzione del Cantone dei Grigioni
 
 110.100
 
-Sono escluse dal diritto di voto e di elezione le persone interdette per
-debolezza o infermità mentali.
+2 1)
+Sono escluse dal diritto di voto e di elezione le persone che a causa di
+durevole incapacità di discernimento sono sottoposte a curatela generale o
+sono rappresentate da una persona che hanno designato con mandato precauzionale.
 3
 La legge disciplina il diritto di voto e di elezione delle svizzere e degli
 svizzeri all'estero per questioni cantonali.
@@ -153,7 +155,6 @@ svizzeri all'estero per questioni cantonali.
 I comuni possono conferire, in conformità al diritto comunale, alle svizzere e agli svizzeri all'estero rispettivamente alle straniere e agli stranieri il
 diritto di voto nonché il diritto di eleggere e di essere eletta o eletto per
 questioni comunali.
-2
 
 Art. 10
 1
@@ -181,29 +182,23 @@ degli Stati;
 8. altre autorità e altre detentrici e altri detentori di cariche, a
 norma di legge.
 
-2.
-
 Competenze
 d'elezione
 
-INIZIATIVA POPOLARE
+1) Testo giusta decisione popolare dell'11 marzo 2012; M del 20 settembre 2011,
 
-Art. 12
-1
-4000 aventi diritto di voto o un settimo dei comuni possono chiedere, Oggetto
-mediante un'iniziativa, la revisione totale o parziale della Costituzione
-cantonale.
-2
-3000 aventi diritto di voto o un ottavo dei comuni possono chiedere,
-mediante un'iniziativa:
-1. l'emanazione, la modifica o l'abrogazione di una legge o di un decreto
-sottoposto a votazione popolare ai sensi della Costituzione cantonale;
-2. l'inoltro di un'iniziativa cantonale all'Assemblea federale.
-1.1.2011
+1009; PGC 2011/2012, 480; posto in vigore il 1° gennaio 2013 con DG dell'11
+dicembre 2012
+1.1.2013
 
 3
 
 110.100
+
+Costituzione del Cantone dei Grigioni
+
+2.
+Oggetto
 
 Forma
 
@@ -211,8 +206,21 @@ Nullità
 
 Procedura
 
-Costituzione del Cantone dei Grigioni
+4
 
+INIZIATIVA POPOLARE
+
+Art. 12
+1
+4 000 aventi diritto di voto o un settimo dei comuni possono chiedere,
+mediante un'iniziativa, la revisione totale o parziale della Costituzione
+cantonale.
+2
+3 000 aventi diritto di voto o un ottavo dei comuni possono chiedere,
+mediante un'iniziativa:
+1. l'emanazione, la modifica o l'abrogazione di una legge o di un decreto
+sottoposto a votazione popolare ai sensi della Costituzione cantonale;
+2. l'inoltro di un'iniziativa cantonale all'Assemblea federale.
 Art. 13
 1
 Un'iniziativa può essere inoltrata sotto forma di proposta generica o di
@@ -247,16 +255,20 @@ Il Gran Consiglio può opporre un controprogetto a ogni iniziativa.
 3
 L'iniziativa e il controprogetto sono posti in votazione contemporaneamente.
 
-3.
-Referendum
-obbligatorio
+1.1.2013
 
-4
+Costituzione del Cantone dei Grigioni
+
+3.
+
+110.100
 
 REFERENDUM
 
 Art. 16
+Referendum
 Sottostanno al voto del Popolo:
+obbligatorio
 1. le modifiche della Costituzione cantonale;
 2. la stipulazione, la modifica o la denuncia di convenzioni intercantonali e internazionali con contenuto modificante la Costituzione
 cantonale;
@@ -265,19 +277,10 @@ oppone un controprogetto;
 4. i decreti del Gran Consiglio in merito a nuove spese uniche di oltre
 dieci milioni di franchi e a nuove spese annualmente ricorrenti di
 oltre un milione di franchi;
-1.1.2011
-
-Costituzione del Cantone dei Grigioni
-5.
-6.
-
-110.100
-
-i decreti del Gran Consiglio concernenti le questioni di principio ai
+5. i decreti del Gran Consiglio concernenti le questioni di principio ai
 sensi dell'articolo 19 capoverso 1;
-gli affari che il Gran Consiglio intende di sua iniziativa sottoporre a
+6. gli affari che il Gran Consiglio intende di sua iniziativa sottoporre a
 votazione.
-
 Art. 17
 1
 Su richiesta di 1500 aventi diritto di voto o di un decimo dei comuni Referendum
@@ -307,37 +310,36 @@ Art. 19
 1
 Il Gran Consiglio può decretare votazioni popolari su questioni di
 principio.
-2
-Può proporre una variante ad un progetto sottoposto al referendum obbligatorio o facoltativo.
-3
-Se la votazione popolare ha luogo, devono essere sottoposte alle e agli
-aventi diritto di voto, oltre al progetto principale, anche la variante. La
-variante decade, qualora la votazione popolare non abbia luogo.
-
-4.
-
-PARTITI POLITICI
-
-Art. 20
-1
-I partiti politici cooperano alla formazione dell'opinione e della volontà Funzione
-popolari.
-
-1.1.2011
+1.1.2013
 
 5
 
 110.100
 
 Costituzione del Cantone dei Grigioni
-A tale scopo essi possono essere sostenuti dal Cantone e dai comuni, se
-nei loro obiettivi e nella loro organizzazione rispecchiano i principi democratici e dello Stato di diritto.
-
+Può proporre una variante ad un progetto sottoposto al referendum obbligatorio o facoltativo.
+3
+Se la votazione popolare ha luogo, devono essere sottoposte alle e agli
+aventi diritto di voto, oltre al progetto principale, anche la variante. La
+variante decade, qualora la votazione popolare non abbia luogo.
 2
+
+4.
+Funzione
 
 Eleggibilità
 
 Incompatibilità
+
+PARTITI POLITICI
+
+Art. 20
+1
+I partiti politici cooperano alla formazione dell'opinione e della volontà
+popolari.
+2
+A tale scopo essi possono essere sostenuti dal Cantone e dai comuni, se
+nei loro obiettivi e nella loro organizzazione rispecchiano i principi democratici e dello Stato di diritto.
 
 IV.
 
@@ -362,17 +364,6 @@ Art. 22
 1
 Nessuno può rivestire una carica in seno alla propria diretta autorità di
 vigilanza.
-2
-I membri del Governo e delle autorità giudiziarie nonché il personale
-cantonale impiegato a tempo pieno e a titolo principale non possono
-essere membri del Gran Consiglio.
-3
-Una o un giudice non può essere contemporaneamente membro del Governo o di un'altra autorità giudiziaria nel Cantone.
-4
-I membri del Governo e i membri a tempo pieno di un'autorità giudiziaria non possono essere eletti nell'Assemblea federale o nel Tribunale
-federale.
-5
-La legge disciplina altri casi di incompatibilità relativi a cariche e compiti, regola l'esclusione per legami di parentela nonché le eccezioni.
 
 1) Testo giusta decisione popolare del 26 nov. 2006; M del 30 mag. 2006, 457,
 
@@ -384,11 +375,23 @@ garanzia del 6 mar. 2008, FF 2008, 2171
 
 6
 
-1.1.2011
+1.1.2013
 
 Costituzione del Cantone dei Grigioni
 
 110.100
+
+2
+I membri del Governo e delle autorità giudiziarie nonché il personale
+cantonale impiegato a tempo pieno e a titolo principale non possono
+essere membri del Gran Consiglio.
+3
+Una o un giudice non può essere contemporaneamente membro del Governo o di un'altra autorità giudiziaria nel Cantone.
+4
+I membri del Governo e i membri a tempo pieno di un'autorità giudiziaria non possono essere eletti nell'Assemblea federale o nel Tribunale
+federale.
+5
+La legge disciplina altri casi di incompatibilità relativi a cariche e compiti, regola l'esclusione per legami di parentela nonché le eccezioni.
 
 Art. 23
 I membri del Gran Consiglio, del Governo, dei tribunali e del Consiglio Durata del
@@ -424,41 +427,43 @@ Organizzazione
 
 Art. 27
 1
-Composizione ed
 Il Gran Consiglio è composto di 120 membri.
-elezione
 2
 L'elezione avviene secondo il sistema maggioritario.
-3
-I circondari formano i circondari elettorali.
-4
-I seggi sono ripartiti tra i circondari elettorali in proporzione alla
-popolazione svizzera ivi residente.
-5
-La legge disciplina la designazione delle e dei supplenti.
-Art. 28
-1
-I membri del Gran Consiglio deliberano e votano senza istruzioni.
-Statuto dei
-membri del Gran
-2
-Riservato il segreto professionale, sono tenuti a rendere pubblici i loro Consiglio
-legami con gruppi di interesse.
+1.1.2013
 
-1.1.2011
+Composizione ed
+elezione
 
 7
 
 110.100
 
 Costituzione del Cantone dei Grigioni
-Nei confronti dell'Amministrazione beneficiano dei diritti speciali all'informazione e alla consultazione di atti, previsti tramite legge o ordinanza.
+I circondari formano i circondari elettorali.
+I seggi sono ripartiti tra i circondari elettorali in proporzione alla
+popolazione svizzera ivi residente.
+5
+La legge disciplina la designazione delle e dei supplenti.
 3
+4
+
+Statuto dei
+membri del Gran
+Consiglio
 
 Carattere
 pubblico delle
 sedute
 
+Art. 28
+1
+I membri del Gran Consiglio deliberano e votano senza istruzioni.
+2
+Riservato il segreto professionale, sono tenuti a rendere pubblici i loro
+legami con gruppi di interesse.
+3
+Nei confronti dell'Amministrazione beneficiano dei diritti speciali all'informazione e alla consultazione di atti, previsti tramite legge o ordinanza.
 Art. 29
 Di regola le sedute del Gran Consiglio sono pubbliche.
 
@@ -466,10 +471,6 @@ B.
 Principio
 
 Legiferazione
-
-Ulteriori
-competenze
-normative
 
 8
 
@@ -497,10 +498,18 @@ cantonale.
 3
 La validità delle leggi può essere limitata. Prima di essere prorogate, le
 leggi vanno esaminate circa la loro efficacia.
+
+1.1.2013
+
+Costituzione del Cantone dei Grigioni
+
+110.100
+
 Art. 32
 1
-Qualora non sia prescritto un atto legislativo sotto forma di legge, il
-Gran Consiglio può emanare ordinanze nella misura in cui vi sia
+Qualora non sia prescritto un atto legislativo sotto forma di legge, il Ulteriori
+Gran Consiglio può emanare ordinanze nella misura in cui vi sia competenze
+normative
 espressamente autorizzato dalla legge.
 2
 Approva tutte le convenzioni intercantonali e internazionali, sempre che
@@ -508,13 +517,6 @@ la loro approvazione non sia di esclusiva competenza del Governo.
 3
 Il Gran Consiglio dev'essere adeguatamente coinvolto nella preparazione
 di importanti convenzioni intercantonali e internazionali.
-
-1.1.2011
-
-Costituzione del Cantone dei Grigioni
-
-110.100
-
 Art. 33
 1
 Il Gran Consiglio esercita la vigilanza sul Governo nonché sul Tribunale Vigilanza e alta
@@ -553,22 +555,23 @@ Il Gran Consiglio elegge:
 
 Elezioni
 
-Art. 37
-Il Gran Consiglio delibera sulle domande di grazia. La legge può deman- Domande di
-grazia
-dare al Governo questa competenza.
-
 1) Testo giusta decisione popolare del 26 set. 2004; M del 2 mar. 2004, 93; PGC
 
 2004/05, 137; posto in vigore il 1° gen. 2005 con DG del 14 dic. 2004.;
 garanzia del 6 ott. 2005, FF 2005, 5337
-1.1.2011
+1.1.2013
 
 9
 
 110.100
 
+Domande di
+grazia
+
 Costituzione del Cantone dei Grigioni
+
+Art. 37
+Il Gran Consiglio delibera sulle domande di grazia. La legge può demandare al Governo questa competenza.
 
 3.
 
@@ -618,9 +621,6 @@ B.
 Compiti del
 Governo
 
-Direzione
-dell'Amministrazione
-
 10
 
 Compiti
@@ -637,20 +637,21 @@ Cura l'esecuzione delle leggi, delle ordinanze e dei decreti del Gran
 Consiglio.
 4
 Rappresenta il Cantone dentro e fuori i suoi confini.
-Art. 43
-Il Governo è preposto all'Amministrazione cantonale.
-2
-Vigila affinché l'Amministrazione operi efficientemente e in conformità
-alla legge e definisce, nel quadro del diritto cantonale, l'organizzazione
-della stessa.
-1
 
-1.1.2011
+1.1.2013
 
 Costituzione del Cantone dei Grigioni
 
 110.100
 
+Art. 43
+1
+Il Governo è preposto all'Amministrazione cantonale.
+Direzione
+dell'Amministra2
+Vigila affinché l'Amministrazione operi efficientemente e in conformità zione
+alla legge e definisce, nel quadro del diritto cantonale, l'organizzazione
+della stessa.
 Art. 44
 1
 Il Governo prepara gli oggetti da sottoporre al Gran Consiglio, per Cooperazione in
@@ -691,8 +692,7 @@ nenti, come pure a situazioni d'emergenza sociale.
 2
 Tali ordinanze e decreti devono essere approvati dal Gran Consiglio e
 perdono di validità al più tardi entro un anno dalla loro entrata in vigore.
-
-1.1.2011
+1.1.2013
 
 11
 
@@ -768,7 +768,7 @@ conto annuale e il rapporto annuale.
 
 12
 
-1.1.2011
+1.1.2013
 
 Costituzione del Cantone dei Grigioni
 
@@ -828,7 +828,7 @@ dicembre 2010; garanzia dell'8 giugno 2010, FF 2010, 3839
 2) Testo giusta decisione popolare del 26 nov. 2006; M del 30 mag. 2006, 457,
 PGC 2006/2007, 205; posto in vigore il 1° gen. 2007 con DG del 12 dic. 2006;
 garanzia del 6 mar. 2008, FF 2008, 2171
-1.1.2011
+1.1.2013
 
 13
 
@@ -904,7 +904,7 @@ I comuni politici sono corporazioni del diritto pubblico cantonale con
 personalità giuridica propria. Sono costituiti dall'insieme delle persone
 domiciliate nel proprio territorio.
 
-1.1.2011
+1.1.2013
 
 Costituzione del Cantone dei Grigioni
 
@@ -970,7 +970,7 @@ Organi obbligatori dei comuni politici sono:
 I comuni possono prevedere che l'assemblea comunale sia sostituita o
 affiancata da una forma di parlamento comunale.
 
-1.1.2011
+1.1.2013
 
 15
 
@@ -1040,7 +1040,7 @@ Art. 70
 1
 I circoli sono corporazioni del diritto pubblico cantonale con personalità
 giuridica propria.
-1.1.2011
+1.1.2013
 
 Costituzione del Cantone dei Grigioni
 
@@ -1092,7 +1092,7 @@ Per quanto attiene ai compiti che i comuni hanno delegato ai circoli e
 alle corporazioni regionali, la vigilanza si limita al controllo della legalità,
 salvo diversa disposizione di legge.
 
-1.1.2011
+1.1.2013
 
 17
 
@@ -1163,7 +1163,7 @@ emergenza.
 
 18
 
-1.1.2011
+1.1.2013
 
 Costituzione del Cantone dei Grigioni
 
@@ -1224,7 +1224,7 @@ Il Cantone e i comuni creano condizioni quadro favorevoli ad un'econo- Politica
 economica
 mia efficiente e sostenibile. Promuovono attivamente l'economia.
 
-1.1.2011
+1.1.2013
 
 19
 
@@ -1291,7 +1291,7 @@ Promuovono e sostengono la prevenzione sanitaria e delle tossicodipendenze.
 Art. 88
 Il Cantone e i comuni creano condizioni quadro favorevoli alle famiglie.
 
-1.1.2011
+1.1.2013
 
 Costituzione del Cantone dei Grigioni
 
@@ -1356,7 +1356,7 @@ Ogni uscita presuppone una base legale, un decreto di concessione del
 credito e un'autorizzazione al pagamento.
 4
 In linea di principio le spese devono essere assunte da chi le ha causate.
-1.1.2011
+1.1.2013
 
 21
 
@@ -1432,7 +1432,7 @@ Art. 99
 Le Chiese riconosciute dallo Stato e i loro comuni parrocchiali sono
 autonomi nella loro gestione nei limiti del diritto cantonale.
 
-1.1.2011
+1.1.2013
 
 Costituzione del Cantone dei Grigioni
 
@@ -1496,7 +1496,7 @@ sottostà a referendum.
 
 1) aRB 1 e modifiche secondo l’indice della AGS
 
-1.1.2011
+1.1.2013
 
 23
 
@@ -1558,7 +1558,7 @@ unicamente al Cantone. Eventuali imposte progressive non possono
 eccedere le norme di progressione stabilite dalla vigente legge
 tributaria cantonale.
 
-1.1.2011
+1.1.2013
 
 Costituzione del Cantone dei Grigioni
 
@@ -1609,7 +1609,7 @@ I progetti già approvati dal Gran Consiglio al momento dell'entrata in
 vigore della presente Costituzione cantonale sottostanno a votazione popolare secondo il diritto previgente.
 3
 Le iniziative popolari per una revisione parziale della Costituzione cantonale previgente, inoltrate fino al momento dell'accettazione della nuova
-1.1.2011
+1.1.2013
 
 25
 
@@ -1634,4 +1634,4 @@ Il consiglio di direzione delle corporazioni regionali ha il compito di
 presentare agli organi e ai comuni competenti entro il 31 dicembre 2004
 proposte per la futura configurazione di una corporazione regionale.
 
-1.1.2011
+1.1.2013
