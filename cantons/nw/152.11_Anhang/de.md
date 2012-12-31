@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2010-12-21"
-source: "https://www.lexfind.ch/tolv/68044/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/68046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
 
-152.11_Anhang Aufgaben und Gliederung der Direktionen 1
+152.11_Anhang Aufgaben und gliederung der Direktionen 1
 I.
 
 Staatskanzlei
@@ -352,12 +352,10 @@ Bauten und Anlagen ausserhalb der Bauzonen
 
 Natur- und Landschaftsschutz
 
-4.
-
-Amtliche Vermessung
-
+4. 7
 5.
 
+Geoinformation
 Fusswege
 
 2 Der Baudirektion sind zugewiesen:
@@ -411,14 +409,6 @@ Aufsicht über Gemeinden und Gemeindeverbände (ohne Rechnungswesen)
 
 Aufsicht über die Ausübung der Volksrechte und über den gesetzmässigen Bestand der Behörden
 
-b.
-
-c.
-
-d.
-
-e.
-
 9.
 
 Rechtshilfe
@@ -435,9 +425,9 @@ Enteignung, soweit nicht eine andere Direktion zuständig
 
 Staatshaftung
 
-13.
+13. 7
 
-Nomenklatur
+b.
 
 14.
 
@@ -472,9 +462,17 @@ Ausweise
 
 Migration
 
-7.
+7. 8
 
-Zuständigkeit im Bereich des EG ZGB
+c.
+
+d.
+
+e.
+
+…
+
+Zuständigkeit im Bereich des EG ZGB (mit Ausnahme des Kindes- und Erwachsenenschutzes)
 
 8.
 
@@ -1082,9 +1080,9 @@ Pflegekinderaufsicht und –bewilligung
 
 Adoption
 
-5.
+5. 8
 
-Amtsvormundschaft
+Amtsbeistandschaft
 
 6.
 
@@ -1140,9 +1138,6 @@ Sozialversicherungen (AHV, IV, EO, Ergänzungsleistungen, Familienzulagen usw.)
 Versicherungsobligatorium, Prämienverbilligung und Regressdienst für die Krankenversicherung
 
 Laboratorium der Urkantone
-
-VIII.
-
 1.
 
 Lebensmittelinspektorat, Gebrauchsgegenstände, Chemikalien
@@ -1151,6 +1146,12 @@ Lebensmittelinspektorat, Gebrauchsgegenstände, Chemikalien
 
 Veterinärdienst, Tiergesundheit, Tierarzneimittel, Tierschutz, Lebensmittelsicherheit, Viehhandel, Hunde
 (ohne Hundeverzeichnis und Hundesteuer), Berufe im Bereich der Tiergesundheit
+
+d. 8
+
+Kindes- und Erwachsenenschutzbehörde
+
+VIII.
 
 Volkswirtschaftsdirektion
 
@@ -1226,11 +1227,11 @@ Preisbekanntgabe
 
 Gastgewerbe, Handel mit alkoholischen Getränken
 
+c.
+
 10.
 
 Schutz vor Passivrauchen
-
-c.
 
 11.
 
@@ -1306,24 +1307,32 @@ Arbeitslosenkasse Obwalden/Nidwalden
 Endnoten
 1
 
-Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2008, A 2008, 2563
+Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2008, A 2008, 2563; in Kraft seit 1. Januar 2009
 
 2
 
-Fassung gemäss Regierungsratsbeschluss vom 12. Januar 2010, A 2010, 72
+Fassung gemäss Regierungsratsbeschluss vom 12. Januar 2010, A 2010, 72; in Kraft seit 1. Mai 2010
 
 3
 
-Fassung gemäss Regierungsratsbeschluss vom 22. Juni 2010, A 2010, 1253
+Fassung gemäss Regierungsratsbeschluss vom 22. Juni 2010, A 2010, 1253; in Kraft seit 1. August 2010
 
 4
 
-Fassung gemäss Regierungsratsbeschluss vom 7. September 2010, A 2010, 1679
+Fassung gemäss Regierungsratsbeschluss vom 7. September 2010, A 2010, 1679; in Kraft seit 1. November 2010
 
 5
 
-Fassung gemäss Regierungsratsbeschluss vom 9. November 2010, A 2010, 1971
+Fassung gemäss Regierungsratsbeschluss vom 9. November 2010, A 2010, 1971; in Kraft seit 1. Dezember 2010
 
 6
 
-Fassung gemäss Regierungsratsbeschluss vom 21. Dezember 2010, A 2011, 18
+Fassung gemäss Regierungsratsbeschluss vom 21. Dezember 2010, A 2011, 18; in Kraft seit 1. Januar 2011
+
+7
+
+Fassung gemäss Regierungsratsbeschluss vom 25. September 2012, A 2012, 1861; in Kraft seit 1. Dezember 2012
+
+8
+
+Fassung gemäss Regierungsratsbeschluss vom 4. Dezember 2012, A 2012, 1851; in Kraft seit 1. Januar 2013
