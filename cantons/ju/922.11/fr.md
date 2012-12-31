@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "922.11"
 title: "Loi sur la chasse et la protection de la faune sauvage"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/48932/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/48936/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9237"
 format: "pdf"
 ---
@@ -105,14 +105,18 @@ formation et perfectionnement des gardes, des gardes auxiliaires et
 des chasseurs (art. 14, al. 2);
 communication des prescriptions cantonales à l'Office fédéral (art.
 25, al. 3);
+fixation des dommages et intérêts dus par les auteurs d'un délit de
+chasse ou d'une contravention, conformément aux tarifs édictés par
+le Gouvernement (art. 23)12);
 b) l'ordonnance fédérale sur la chasse2) :
 utilisation de moyens et d'engins de chasse prohibés (art. 3);
-naturalisation d'animaux protégés (art. 5);
-régulation d'animaux retournés à l'état sauvage (art. 8, al. 2);
-mesures individuelles de protection (art. 9, al. 2);
+
 2
 
 922.11
+naturalisation d'animaux protégés (art. 5);
+régulation d'animaux retournés à l'état sauvage (art. 8, al. 2);
+mesures individuelles de protection (art. 9, al. 2);
 marquage d'animaux (art. 13, al. 1);
 communication de statistiques de la chasse et de la naturalisation
 d'animaux protégés (art. 16, al. 1).
@@ -162,13 +166,13 @@ chasse
 
 Art. 9 1 Sur tout le territoire du Canton, l'exercice de la chasse n'est
 possible qu'aux conditions et dans les formes prévues par la présente loi.
+3
+
+922.11
 2
 
 Il ne peut être affermé.
 
-3
-
-922.11
 3
 
 Par exercice de la chasse, il faut comprendre toute action visant à
@@ -219,6 +223,11 @@ et de la faune, ainsi qu'une instruction théorique et pratique.
 
 Le Gouvernement règle par voie d'ordonnance les modalités de la
 formation.
+
+4
+
+922.11
+
 Certificat
 d'aptitude à la
 chasse
@@ -226,11 +235,6 @@ chasse
 
 Art. 13 1 Le certificat d'aptitude à la chasse est délivré aux personnes qui
 ont passé avec succès les examens jurassiens.
-
-4
-
-922.11
-
 2
 
 Les examens portent sur la connaissance :
@@ -247,11 +251,6 @@ de l'estimation de distances et des aptitudes au tir.
 aux examens
 
 Art. 14 Sont admises aux examens les personnes :
-qui ont dix-huit ans révolus lors de la première session d'examens;
-qui remplissent les conditions posées dans l'ordonnance relative à la
-formation et aux examens des candidats chasseurs;
-qui ne se trouvent pas dans une situation de refus ou de retrait du
-permis de chasse au sens des articles 19 et 20 de la présente loi.
 
 3. Modalités des
 examens
@@ -260,59 +259,87 @@ Art. 15 Le Gouvernement règle par voie d'ordonnance les modalités et
 l'organisation des examens.
 
 4. Equivalence
+A. Certificats
+de cantons
+accordant la
+réciprocité
 
 Art. 16 1 Le titulaire d'un certificat d'aptitude à la chasse d'un autre canton
-peut, sous réserve de réciprocité et de formation équivalente, être
-dispensé de suivre la formation et de passer les épreuves d'examens.
+peut, sous réserve de réciprocité et de formation équivalente ainsi que de
+l'article 17, être dispensé de suivre la formation et de passer les épreuves
+d'examens.13)
+
+qui ont seize ans révolus lors de la première session d'examens13);
+qui remplissent les conditions posées dans l'ordonnance relative à la
+formation et aux examens des candidats chasseurs;
+qui ne se trouvent pas dans une situation de refus ou de retrait du
+permis de chasse au sens des articles 19 et 20 de la présente loi.
+
 2
 
 Au besoin, un examen complémentaire peut être exigé selon les
 modalités fixées par le Département.
 3
 
+B. Certificats
+d'autres cantons
+ou pays
+
+Le Département statue sur les cas de dispense.
+
+Art. 16a12) Le titulaire d'un certificat d'aptitude à la chasse d'un canton
+n'accordant pas la réciprocité ou d'un autre pays peut exercer
+provisoirement la chasse dans le canton du Jura aux conditions suivantes :
+a) être domicilié dans le canton du Jura;
+b) avoir exercé la chasse durant deux ans au moins, dans les dix années
+précédant la demande de permis;
+5
+
+922.11
+c) suivre la formation des candidats chasseurs dans le canton du Jura et
+avoir passé avec succès une partie des examens, selon les modalités
+fixées par le Département.
 5. Retrait du
 certificat
 d'aptitude à la
 chasse
 
-Le Département statue sur les cas de dispense.
-
 Art. 17 1 Le certificat d'aptitude à la chasse est retiré à son titulaire
-lorsqu'aucun permis ne lui a été délivré durant dix années consécutives ou
-qu'il s'est vu refuser ou retirer son permis pour une durée de cinq années
-consécutives.
+lorsqu'aucun permis annuel en Suisse ne lui a été délivré durant dix
+années consécutives ou qu'il s'est vu refuser ou retirer son permis pour
+une durée de cinq années consécutives.13)
 2
 
 Les années d'activités déployées officiellement par les gardes et les
 gardes auxiliaires sont assimilées à la délivrance d'un permis pour ces
 années.
-
-5
-
-922.11
-
 Délivrance du
 permis de
 chasse :
 conditions
 
-Art. 18 Le permis de chasse est délivré à la personne qui justifie :
+Art. 18 1 Le permis de chasse est délivré à la personne qui justifie :
+a) être détentrice du certificat d'aptitude;
+b)13) avoir atteint l'âge de dix-huit ans révolus;
+c) être au bénéfice d'une assurance responsabilité civile en matière de
+chasse, à concurrence du montant minimal de la couverture fixée par
+le Conseil fédéral;
+d) …14);
+e)13) de l'accomplissement d'un travail d'une journée dans le domaine du
+patrimoine naturel ou, en cas d'empêchement pour un motif dûment
+justifié, de l'acquittement d'une contribution de remplacement d'un
+montant compris entre 200 et 500 francs;
+f) …14).
+2
 
+Le Gouvernement règle, par voie d'ordonnance, l'organisation des
+journées de travail dans le domaine du patrimoine naturel. Il règle de
+même l'organisation du contrôle périodique de l'aptitude au tir prévu par
+l'article 2, alinéa 2bis, de l'ordonnance fédérale sur la chasse2).12)
 Refus du permis
 
 Art. 19 Le permis de chasse est refusé, nonobstant la réalisation des
 conditions posées à l'article 18, lorsque :
-
-a) être détentrice du certificat d'aptitude;
-b) avoir atteint l'âge de vingt ans révolus;
-c) être au bénéfice d'une assurance responsabilité civile en matière de
-chasse, à concurrence du montant minimal de la couverture fixée par le
-Conseil fédéral;
-d) s'être acquittée du prix du permis;
-e) de l'accomplissement d'un travail d'une journée dans le domaine du
-patrimoine naturel;
-f) avoir subi avec succès la dernière épreuve périodique de tir.
-
 a) la personne qui en fait la demande est frappée d'une interdiction de
 chasser en vertu d'une décision prise par une autorité judiciaire ou
 administrative suisse ou étrangère;
@@ -323,41 +350,53 @@ menace pour des tiers.
 En cas de doute, l'Office des eaux et de la protection de la nature est
 habilité à prendre les renseignements nécessaires et peut exiger un
 certificat médical.
+
+6
+
+922.11
+3
+
+Lorsque le requérant fait l'objet d'une poursuite pénale pour une infraction
+mentionnée à l'article 20, alinéa 1, de la loi fédérale sur la chasse1), la
+décision relative à l'octroi du permis est différée jusqu'au prononcé définitif
+de l'autorité judiciaire compétente.12)
 Retrait du
 permis
 
-Art. 20 Le permis de chasse est retiré lorsque la personne qui l'a obtenu
-cesse de remplir les conditions légales pour sa délivrance.
-2
+Art. 2013) Le permis de chasse est retiré lorsque la personne qui l'a
+obtenu cesse de remplir les conditions légales pour sa délivrance; il est
+également retiré lorsqu'il a été obtenu frauduleusement.
 
-Dès l'entrée en force de la décision de retrait du permis de chasse, le
-titulaire est tenu de le restituer immédiatement à l'Office des eaux et de la
-protection de la nature.
 Interdiction de
 chasser
 
-Art. 21 1 Une interdiction de chasser est prononcée à l'encontre de la
-personne qui a été condamnée pour infraction intentionnelle ou pour trois
-infractions par négligence à la législation sur la chasse durant les cinq
-années précédant la demande. Le retrait judiciaire de l'autorisation de
-chasser demeure réservé.
+Art. 2113) 1 Une interdiction de chasser est prononcée à l'encontre de la
+personne qui a été condamnée pour une infraction intentionnelle ou pour
+trois infractions par négligence, sur une durée de cinq ans, à la législation
+sur la chasse. Le retrait judiciaire de l'autorisation de chasser demeure
+réservé.
 2
+
+L'interdiction de chasser est de un à cinq ans. Elle porte sur des saisons
+de chasse complètes.
+3
+
+En cas de non-respect des prescriptions en matière de traque aux
+sangliers constaté par les gardes ou par le chef de chasse, un retrait du
+permis jusqu'à un mois peut être prononcé.
+4
 
 Saisie et retrait
 provisoires du
 permis
 
-La durée de l'interdiction de chasser est de cinq ans au maximum.
+Dans les cas de peu de gravité, un avertissement peut être prononcé.
 
 1
 Art. 22
 Les gardes et les gardes auxiliaires peuvent saisir
 immédiatement et provisoirement le permis lors de flagrants délits dans les
 cas mentionnés à l'article 20, alinéa 1, de la loi fédérale sur la chasse1).
-
-6
-
-922.11
 2
 
 L'Office des eaux et de la protection de la nature se prononce dans les
@@ -375,6 +414,10 @@ Voies de droit
 Art. 24 1 Les décisions de l'Office des eaux et de la protection de la nature
 sont sujettes à opposition, puis à recours à la Cour administrative,
 conformément au Code de procédure administrative4).
+
+7
+
+922.11
 2
 
 L'opposition et le recours n'ont pas d'effet suspensif.
@@ -416,63 +459,45 @@ e) entraînement de chiens de chasse hors des périodes de chasse.
 Validité du
 permis
 
-Art. 28 1 Le permis est personnel et intransmissible.
-
-7
-
-922.11
+Art. 2813) 1 Le permis est personnel et intransmissible. Il n'est valable
+qu'une fois l'émolument payé.
 2
 
-Il est valable sur tout le territoire de la République et Canton du Jura.
-
-3
-
-Il est valable durant la période de chasse pour laquelle il a été délivré,
-sous réserve des restrictions prévues par la législation fédérale ainsi que
-par la présente loi et ses dispositions d'exécution.
+Il est valable sur tout le territoire de la République et Canton du Jura
+durant la période de chasse pour laquelle il a été délivré, sous réserve des
+restrictions prévues par la législation fédérale ainsi que par la présente loi
+et ses dispositions d'exécution.
 Types de permis
 
 Art. 29 Le Gouvernement détermine les types de permis de chasse en
 fonction des droits concédés.
 
-Prix du permis
-1. Fixation
+Emoluments
 
-Art. 30 1 Le Gouvernement fixe le prix du permis de chasse.
+Art. 3013) 1 Dans les limites de la législation sur les émoluments, le
+Gouvernement fixe le tarif des émoluments, notamment ceux dus pour les
+permis de chasse. Les émoluments doivent couvrir, dans une mesure
+équitable, les coûts directement liés à la gestion de la chasse.
+
+8
+
+922.11
 2
 
-Le prix du permis se compose d'un émolument de base et d'émoluments
-complémentaires.
-3
-
-L'émolument de base est fixé en tenant compte :
-
-a) du type de permis;
-b) des charges afférentes à la gestion de la chasse (surveillance,
-repeuplement, etc.);
-c) de tout ou partie des indemnités versées aux organisations auxquelles
-des tâches ont été déléguées (art. 7);
-d) du coût effectif des fournitures délivrées avec le permis.
-4
-
-L'émolument de base peut être majoré de 200 % au maximum pour les
+Il peut majorer l'émolument jusqu'à 200 % au maximum pour les
 personnes domiciliées hors du Canton.
-5
-
-Les émoluments complémentaires sont fixés en fonction des besoins des
-fonds (art. 67 et 70).
-2. Fournitures
+Fournitures
 
 Art. 31 Le Gouvernement prescrit la nature des fournitures délivrées avec
 le permis.
 
-3. Gratuité du
+Gratuité du
 permis
 
 Art. 32 Tout chasseur qui a obtenu 49 permis de chasse dans le Canton
 reçoit gratuitement son 50ème permis ou un permis spécial.
 
-4. Remboursement du prix du
+Remboursement du prix du
 permis
 
 Art. 33 1 L'Office des eaux et de la protection de la nature rembourse, sur
@@ -482,9 +507,6 @@ a) le titulaire est empêché de chasser en raison de maladie, d'accident, de
 décès ou de tout autre motif important;
 b) le permis a été refusé avant l'ouverture de la chasse;
 c) la chasse a dû être interdite par les autorités.
-8
-
-922.11
 2
 
 Il n'y a pas de droit au remboursement lorsque la chasse a pu être
@@ -516,6 +538,9 @@ Art. 36 La chasse est interdite :
 a) en dehors des jours de chasse et des périodes fixées par le
 Gouvernement;
 b) le dimanche et les jours fériés officiels.
+9
+
+922.11
 
 Exceptions
 
@@ -539,10 +564,6 @@ groupe
 
 Art. 39 Le Gouvernement fixe le nombre maximum des participants admis
 aux chasses en groupe.
-
-9
-
-922.11
 
 Aide à la chasse
 et restriction
@@ -581,6 +602,11 @@ L'utilisation des moyens et engins mentionnés à l'article 2 de
 l'ordonnance fédérale sur la chasse2), ainsi que le téléphone mobile, sont
 interdits pour l'exercice de la chasse. Le Gouvernement peut interdire
 l'utilisation d'autres méthodes et engins de chasse.
+
+10
+
+922.11
+
 Transport et
 vente
 
@@ -607,9 +633,6 @@ Chiens
 Art. 46 Le Département édicte les prescriptions concernant l'utilisation des
 chiens de chasse et fixe les conditions auxquelles les chiens de chasse et
 de compagnie peuvent être lâchés.
-10
-
-922.11
 
 Contrôle du
 gibier tiré et
@@ -641,8 +664,12 @@ Gouvernement
 
 Art. 49 Le Gouvernement fixe les périodes, les jours et les heures de
 chasse. Il contingente le nombre d'animaux qu'il est permis de tirer.
-CHAPITRE IV : Surveillance de la chasse et de la faune sauvage
 
+11
+
+922.11
+
+CHAPITRE IV : Surveillance de la chasse et de la faune sauvage
 Organes de
 10)
 surveillance
@@ -664,11 +691,6 @@ l'organisation de la surveillance, sont réglés par le Département.
 
 Les gardes auxiliaires travaillent à titre bénévole. Une indemnité leur est
 versée pour l'exécution de tâches spéciales ou pour couvrir leurs frais.
-
-11
-
-922.11
-
 4
 
 Les agents de la gendarmerie cantonale et des polices municipales, ainsi
@@ -699,6 +721,11 @@ Art. 52 1 Les organes chargés de la surveillance, à l'exclusion des gardes
 auxiliaires, ont qualité d'agents de police judiciaire au sens des
 dispositions de procédure pénale lorsqu'ils agissent dans le cadre de la
 législation sur la chasse et la protection de la faune sauvage.10)
+
+12
+
+922.11
+
 2
 
 Pour la poursuite des infractions, ils appliquent les dispositions du Code
@@ -721,11 +748,6 @@ c) intercepter et fouiller les véhicules;
 d) en cas de flagrant délit, saisir le produit de l'infraction, les armes,
 véhicules et autres moyens de preuve, à charge pour eux d'en informer
 immédiatement l'autorité judiciaire.
-
-12
-
-922.11
-
 Légitimation
 
 Art. 53 Les gardes et les gardes auxiliaires doivent justifier leur qualité
@@ -764,6 +786,10 @@ Art. 57 La responsabilité civile des gardes et des gardes auxiliaires est
 régie par les dispositions de la loi sur le statut des magistrats,
 fonctionnaires et employés de la République et Canton du Jura6).
 
+13
+
+922.11
+
 Assistance
 judiciaire
 
@@ -779,15 +805,6 @@ Sauvegarde et
 espèces
 
 Art. 59 La sauvegarde et l'équilibre des espèces sont assurés :
-a) par la protection des espèces rares et des biotopes qui leur sont
-favorables;
-b) par le maintien de prédateurs en proportion convenable;
-c) par un plan de tir établi en fonction de la capacité des espaces vitaux et
-exécuté au moyen d'une chasse appropriée.
-
-13
-
-922.11
 
 Diversité des
 espèces
@@ -795,6 +812,13 @@ espèces
 Art. 60 1 L'Etat prend les mesures nécessaires au développement
 harmonieux des diverses espèces, en tenant compte des conditions
 locales; il peut en particulier :
+
+a) par la protection des espèces rares et des biotopes qui leur sont
+favorables;
+b) par le maintien de prédateurs en proportion convenable;
+c) par un plan de tir établi en fonction de la capacité des espaces vitaux et
+exécuté au moyen d'une chasse appropriée.
+
 a) lutter contre les maladies de la faune sauvage;
 b) aménager des biotopes favorables;
 c) délimiter des refuges.
@@ -809,26 +833,22 @@ Détention et
 d'animaux
 sauvages
 
-Art. 61 1 La détention et l'élevage d'animaux sauvages sont soumis à
-autorisation de l'Office des eaux et de la protection de la nature. La
-législation fédérale sur la protection des animaux demeure réservée.
-2
+Art. 6113) Une autorisation cantonale est requise pour la détention
+d'animaux sauvages visés par la loi fédérale sur la chasse1). Elle est
+délivrée par :
+a) le Service de la consommation et des affaires vétérinaires, pour les
+espèces pour lesquelles une autorisation est exigée en vertu de la
+législation fédérale sur la protection des animaux. Le Service sollicite
+préalablement l'avis de l'Office de l'environnement;
+b) l'Office de l'environnement, pour les espèces pour lesquelles une
+autorisation n'est exigée qu'en vertu de la législation fédérale sur la
+chasse. L'Office sollicite préalablement l'avis du Service de la
+consommation et des affaires vétérinaires.
 
-Aux conditions prévues par le droit fédéral pour la détention d'animaux
-protégés et dans la mesure où il n'en résulte pas une réduction des
-espaces vitaux pour le gibier et les animaux protégés, l'Office des eaux et
-de la protection de la nature peut autoriser, après consultation du Service
-vétérinaire, la détention et l'élevage d'animaux sauvages lorsque :
-a) ils sont destinés au repeuplement dans le Canton;
-b) ils sont destinés à promouvoir des recherches à but cynégétique;
-c) ils sont détenus à des fins touristiques;
-d) il s'agit d'animaux nés en captivité;
-e) ils sont destinés à la commercialisation alimentaire.
-3
+14
 
-L'Office des eaux et de la protection de la nature est compétent pour
-délivrer l'autorisation de soigner des animaux protégés prévue par le droit
-fédéral.
+922.11
+
 Mesures de
 protection
 contre les
@@ -839,14 +859,16 @@ dérangements de la faune sauvage. Il le fait en collaboration avec les
 responsables des perturbations et d'autres tiers concernés.
 2
 
+Le Gouvernement peut ordonner des restrictions dans la pratique
+d'activités ou l'organisation de manifestations susceptibles d'engendrer des
+dérangements, notamment durant la période générale de reproduction et
+de dépendance de la faune sauvage.13)
+3
+
 Les gardes, les gardes auxiliaires et les agents de la gendarmerie
 cantonale ou des polices municipales peuvent abattre un chien errant à la
-recherche ou à la poursuite du gibier s'il n'est pas possible de le capturer.
-
-14
-
-922.11
-
+recherche ou à la poursuite du gibier s'il n'est pas possible de le
+capturer.12)
 SECTION 2 : Biotopes
 Biotopes
 
@@ -861,8 +883,8 @@ maintenir ou de créer des biotopes, en particulier dans le cadre de projets
 publics et d'améliorations foncières.
 3
 
-Le financement des mesures préconisées à l'alinéa 1 est assuré par le
-fonds de protection du gibier (art. 70).
+…14)
+
 CHAPITRE VI : Dommages causés par la faune sauvage
 Prévention
 1. Mesures
@@ -879,6 +901,11 @@ c) l'affouragement du gibier;
 d) la création de biotopes favorables à la faune sauvage;
 e) l'emploi de sirènes et d'autres engins dissuasifs;
 f) la pose de protections à la charge de l'ouvrage, lors de travaux publics.
+
+15
+
+922.11
+
 2
 
 L'Office des eaux et de la protection de la nature détermine les mesures
@@ -898,14 +925,9 @@ Les mesures de prévention sont notamment :
 
 a) la pose de clôtures ou d'autres moyens reconnus;
 b) la pose de protection individuelle aux arbres et arbustes;
-15
-
-922.11
-c) l'utilisation, sous réserve d'autorisation, de
+c) l'utilisation, sous réserve d'autorisation, de produits
 compatibles avec l'environnement;
 d) l'acquisition d'animaux de garde (âne, chien, etc.).
-
-produits
 
 répulsifs
 
@@ -932,25 +954,14 @@ publiques et exploités par ces dernières, ne donnent pas lieu à
 indemnisation.
 4
 
-Fonds des
-dommages
-causés par la
-faune sauvage
-
 Le Gouvernement règle les modalités et la procédure d'indemnisation.
 
-Art. 67 1 Le fonds des dommages causés par la faune sauvage sert à
-financer ces derniers ainsi que les mesures de prévention.
-2
+Art. 6714)
 
-Il est géré par l'Office des eaux et de la protection de la nature.
+16
 
-3
+922.11
 
-Il est alimenté annuellement par :
-
-a) un émolument complémentaire prélevé sur chaque permis délivré;
-b) les revenus du fonds.
 CHAPITRE VII : Information, formation continue, recherche
 Information
 
@@ -959,10 +970,6 @@ concernées, à l'information de la population sur le mode de vie et la
 gestion des animaux sauvages, leurs besoins et les mesures de protection
 nécessaires. Une attention particulière est portée à l'information des
 jeunes.
-
-16
-
-922.11
 
 Recherche
 
@@ -979,29 +986,7 @@ aménager et de les repeupler avec des espèces indigènes en voie de
 disparition ou ayant disparu;
 c) les recherches entreprises aux fins de prévenir les dommages causés
 par la faune sauvage.
-Fonds de
-protection de la
-faune sauvage
-
-Art. 70 1 Le fonds de protection de la faune sauvage sert à financer
-l'information, la formation continue des chasseurs, la formation des chiens
-de rouge, la recherche en faveur de la faune sauvage, le repeuplement, le
-nourrissage, le maintien et la création de territoires naturels.
-2
-
-Il est géré par l'Office des eaux et de la protection de la nature.
-
-3
-
-Il est alimenté annuellement par :
-
-a) un émolument complémentaire prélevé sur chaque permis délivré;
-b) le produit de la vente des animaux tués accidentellement;
-c) les taxes perçues lors de tirs par erreur ou de prélèvements
-complémentaires;
-d) le produit des amendes, des confiscations, des dévolutions à l'Etat et
-des créances compensatrices;
-e) les revenus du fonds.
+Art. 7014)
 CHAPITRE VIII : Dispositions pénales
 Contraventions
 
@@ -1014,10 +999,6 @@ auxiliaire, l'a menacé ou a porté atteinte à son intégrité corporelle;
 e) a contrevenu aux prescriptions des articles 35 à 47 et 61;
 f) a traqué, ébloui ou recherché du gibier au moyen de phares ou de
 projecteurs;
-
-17
-
-922.11
 g) a pris une part active à la chasse en qualité de traqueur ou de rabatteur
 sans être titulaire du permis de chasse ou d'une autorisation
 particulière ;
@@ -1027,21 +1008,28 @@ la chasse.
 
 La tentative et la complicité sont punissables.
 
-3
+17
 
-Les articles 17 et 18 de la loi fédérale1) sur la chasse sont réservés.
+922.11
+3
 
 Confiscation,
 dévolution à
 l'Etat
 
-Art. 72 La confiscation d'animaux sauvages, d'armes, de véhicules et
+Les articles 17 et 18 de la loi fédérale1) sur la chasse sont réservés.
+
+Art. 72 1 La confiscation d'animaux sauvages, d'armes, de véhicules et
 d'objets qui sont le produit ou le résultat d'une infraction, qui ont servi à la
 commettre ou qui étaient destinés à la commettre, ainsi que la dévolution à
 l'Etat des dons et autres avantages qui ont servi ou devaient servir à
 décider ou à récompenser l'auteur d'une infraction, sont régies par le Code
 pénal suisse7).
+2
 
+Le produit des amendes, des confiscations, des dévolutions à l'Etat et
+des créances compensatrices est versé sur le compte de l'Office de
+l'environnement.12)
 Communication
 des jugements
 
@@ -1077,6 +1065,9 @@ Le vice-chancelier : Jean-Claude Montavon
 Les articles 4, lettre a, 5, 6, alinéa 1, et 62 ont été approuvés par le Département
 fédéral de l'environnement, des transports, de l'énergie et de la communication le
 13 juin 2003
+La modification du 24 octobre 2012 des articles 6, alinéa 1, lettre a, et 62, alinéas
+2 et 3, a été approuvée par le Département fédéral de l'environnement, des
+transports, de l'énergie et de la communication le 2 avril 2013
 
 1)
 
@@ -1104,6 +1095,14 @@ en vigueur depuis le 1er février 2010 (RSJU 923.11)
 Nouvelle teneur selon le ch. XXVIII de la loi du 1er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre
 2010
+12)
+Introduit par le ch. I de la loi du 24 octobre 2012, en vigueur depuis le 1er janvier 2013
+13)
+Nouvelle teneur selon le ch. I de la loi du 24 octobre 2012, en vigueur depuis le 1er
+janvier 2013
+14)
+Abrogé(e) par le ch. I de la loi du 24 octobre 2012, en vigueur depuis le 1er janvier
+2013
 
 2)
 
