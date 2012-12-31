@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "851.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/851.1/versions/426/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/851.1/versions/789/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1792"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die öffentliche Sozialhilfe
 
 (Sozialhilfegesetz, SHG)
 
-vom 24.09.2007 (Stand 01.01.2011)
+vom 24.09.2007 (Stand 01.01.2013)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -219,7 +219,7 @@ beschliesst:
 
 <sup>2</sup> Vor dem Erlass einer solchen Massnahme ist die betroffene Person grundsätzlich auf die möglichen Folgen der Pflichtverletzung hinzuweisen, und es ist ihr Frist zur Pflichterfüllung anzusetzen.
 
-<sup>3</sup> Wenn weitere Massnahmen angezeigt sind, hat die Sozialhilfebehörde im Einzelfall zu prüfen, ob der zuständigen Vormundschaftsbehörde Meldung zu machen ist.
+<sup>3</sup> Wenn weitere Massnahmen angezeigt sind, hat die Sozialhilfebehörde im Einzelfall zu prüfen, ob der zuständigen Kindes- und Erwachsenenschutzbehörde Meldung zu machen ist. \*
 
 ###### Art. 23 Strafbestimmung
 
@@ -261,7 +261,7 @@ beschliesst:
 
 <sup>3</sup> Wer mit unwahren oder unvollständigen Angaben Unterstützungsleistungen erhalten hat, ist in jedem Fall zur Rückerstattung verpflichtet.
 
-<sup>4</sup> Der Rückerstattungsanspruch erstreckt sich auf Leistungen, die die hilfsbedürftige Person für sich, ihren Ehegatten, ihre eingetragene Partnerin oder ihren eingetragenen Partner oder ihre unmündigen Kinder erhalten hat.
+<sup>4</sup> Der Rückerstattungsanspruch erstreckt sich auf Leistungen, die die hilfsbedürftige Person für sich, ihren Ehegatten, ihre eingetragene Partnerin oder ihren eingetragenen Partner oder ihre minderjährigen Kinder erhalten hat. \*
 
 <sup>5</sup> Die Rückerstattungsverpflichtung geht bis zur Höhe des erhaltenen Erbteils auf die Erben über.
 
@@ -401,13 +401,17 @@ Lf. Nr. / Abl. 1002
 |---|---|---|---|---|
 | 24.09.2007 | 01.01.2008 | Erlass | Erstfassung | 1002 |
 | 13.09.2010 | 01.01.2011 | Art. 23 Abs. 3 | geändert | 1173 / 2010, S. 1124 |
+| 20.02.2012 | 01.01.2013 | Art. 22 Abs. 3 | geändert | 1206 / 2012, S. 246 |
+| 20.02.2012 | 01.01.2013 | Art. 27 Abs. 4 | geändert | 1206 / 2012, S. 246 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 24.09.2007 | 01.01.2008 | Erstfassung | 1002 |
+| Art. 22 Abs. 3 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 | Art. 23 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | 1173 / 2010, S. 1124 |
+| Art. 27 Abs. 4 | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
 
 [^1]: Verfassung des Kantons Appenzell A.Rh. vom 30. April 1995 (KV, bGS 111.1)
 [^2]: Vgl. Art. 39 KV
