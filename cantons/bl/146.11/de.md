@@ -1,187 +1,296 @@
 ---
 jurisdiction: "BL"
 number: "146.11"
-title: "Dienstordnung der Bildungs-, Kultur- und Sportdirektion"
+title: "Dienstordnung der Bildungs-, Kultur- und Sportdirektion BL"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/12416/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/12424/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3103"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Dienstordnung
-der Bildungs-, Kultur- und Sportdirektion
-
 1
 
-SGS-Nr.
-
 146.11
-
-GS-Nr.
-
-33.0549
 
 Dienstordnung
-der Bildungs-, Kultur- und Sportdirektion1
-
-Erlass-Datum
-
-22. Dezember 1998
-
-In Kraft seit
-
-1. Januar 1999
-
-Inkrafttreten der
-letzten Änderung
-
-1. Januar 2012
-
-146.11
-
-Vom 22. Dezember 1998
-
-GS 33.0549
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 6 des Dekretes
-vom 6. Juni 19832 zum Verwaltungsorganisationsgesetz, beschliesst:
-§1
+der Bildungs-, Kultur- und Sportdirektion BL
+Vom 15. Januar 2013 (Stand 1. Januar 2013)
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 6 des Dekretes vom 6. Juni 19831) zum Verwaltungsorganisationsgesetz, beschliesst:
+§ 1
 Aufgaben
 1
-In den Geschäftsbereich der Bildungs-, Kultur- und Sportdirektion (kurz: Direktion) fallen alle Aufgaben auf dem Gebiet des Bildungs- und Erziehungswesens
-sowie der Kultur und des Sports, soweit nicht andere Direktionen, die Gemeinden
-oder Kommissionen zuständig sind.3
-2
-Die Direktionsvorsteherin oder der Direktionsvorsteher entscheidet überall dort,
-wo nicht ausdrücklich der Landrat, der Regierungsrat, eine Kommission oder eine
-Dienststelle für den Entscheid zuständig ist.
-3
-Die Direktionsvorsteherin oder der Direktionsvorsteher kann an die Leitung des
-Generalsekretariates oder deren Stellvertretung die Zeichnungsberechtigung
-delegieren.4
-4
-Die Leitungen der Dienststellen entscheiden in allen Fragen, für die sie gemäss
-ihrer Dienstordnung zuständig sind.
-§ 25
-Dienststellen
-Die Direktion umfasst folgende Dienststellen:
-a. Generalsekretariat,
-b. Amt für Berufsbildung und Berufsberatung,
-c. Amt für Kultur,
-d. Amt für Volksschulen,
-e. Dienststelle Gymnasien,
-f. Fachstelle Erwachsenenbildung,
-
+In den Geschäftsbereich der Bildungs-, Kultur- und Sportdirektion (BKSD) fallen alle Aufgaben auf den Gebieten der Bildung auf allen Stufen, Kind und Jugend, Behindertenangebote sowie Kultur und Sport, sofern und soweit sie nicht
+ausdrücklich einer anderen Direktion, den Gemeinden, einem speziellen Gremium oder einer Institution zugewiesen sind.
+§ 2
+Gliederung der Direktion
 1
+Die BKSD untersteht der Direktionsvorsteherin oder dem Direktionsvorsteher
+und umfasst folgende Dienststellen:
+a.
+Generalsekretariat,
+b.
+Volksschulen,
+c.
+Gymnasien,
+d.
+Berufsbildung und Berufsberatung,
+e.
+Erwachsenenbildung,
+f.
+Schulpsychologie,
+g.
+Kind, Jugend und Behindertenangebote,
+h.
+Kultur,
+i.
+Sport,
+j.
+Schul- und Büromaterial und Verlag des Kantons Basel-Landschaft.
 2
+Sie nimmt zudem Aufgaben in den folgenden Bereichen wahr:
+a.
+Projekte im Bildungssektor,
+b.
+Trägerschaftsverantwortung für die Hochschulen.
+§ 3
+Führung der Direktion
+1
+Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion und
+ist im Rahmen der vom Regierungsrat beschlossenen Ziele für die Planung,
+Koordination und Kontrolle aller in den Zuständigkeitsbereich der Direktion fallenden Geschäfte verantwortlich.
+1) GS 28.448, SGS 140.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0001
+
+2
+
+146.11
+
+Zu ihrer oder seiner direkten Unterstützung in der Führungsverantwortung finden in der Regel wöchentlich Koordinationssitzungen mit der Generalsekretärin
+oder dem Generalsekretär sowie den jeweiligen Assistenzen statt.
 3
+Unter der Leitung der Direktionsvorsteherin oder des Direktionsvorstehers finden regelmässig Konferenzen der Dienststellenleiterinnen und Dienststellenleiter und der Leiterinnen und Leiter der Stäbe des Generalsekretariats statt. Bei
+Bedarf werden zudem Klausuren durchgeführt.
 4
+Die Konferenzen dienen insbesondere der Sicherstellung der koordinierten
+Umsetzung der Aufgaben der Direktion, der Beratung der Strategieentwicklung,
+dem Austausch wichtiger Informationen und Erfahrungen sowie der Abstimmung einer einheitlichen Haltung der Direktion gegen innen, aussen und künftigem Handeln.
 5
-
-Fassung vom 9. September 2003 (GS 34.1166), rückwirkend in Kraft seit 1. August 2003.
-GS 28.448, SGS 140.1
-Fassung vom 9. September 2003 (GS 34.1166), rückwirkend in Kraft seit 1. August 2003.
-Fassung vom 9. September 2003 (GS 34.1166), rückwirkend in Kraft seit 1. August 2003.
-Fassung vom 22. Juni 2004 (GS 35.181), in Kraft seit 1. August 2004.
-
-88 - 1.1.2012
-
+Bei Abwesenheiten von Dienststellenleiterinnen oder Dienststellenleitern sowie Leiterinnen und Leitern von Stäben nehmen in der Regel deren Stellvertreterinnen oder Stellvertreter an den Konferenzen teil.
+6
+Zur Koordination und Ressourcenplanung wird eine Übersicht über die bedeutenden, komplexen, schnittstellen- und ressourcenintensiven Projekte und
+Geschäfte der Direktion geführt, welche den Dienststellenleiterinnen und
+Dienstellenleitern sowie den Leiterinnen und Leitern Stäbe zugänglich ist.
 2
+
+§ 4
+Koordination Bildungsbereich
+1
+Die Planungs- und Umsetzungsarbeit im Bildungsbereich wird entlang der
+Schullaufbahn und unter Berücksichtigung der interkantonalen Entwicklung koordiniert und gesteuert.
+2
+Zuständig für die Koordination sind im Bereich Planung der Stab Bildung, im
+Bereich Umsetzung die Dienststellen Volksschulen, Berufsbildung und Berufsberatung sowie Gymnasien. Bei Bedarf werden weitere Dienststellen und Stäbe beigezogen bzw. haben Zugang zur Gruppe.
+3
+Die Verantwortung und die Federführung bestimmen sich nach den ordentlichen Zuständigkeiten. Bei Schnittstellenaufgaben verständigen sich die involvierten Stellen über die Zuständigkeiten.
+§ 5
+
+Zuständigkeiten der Direktionsvorsteherin oder des Direktionsvorstehers
+1
+Die Direktionsvorsteherin oder der Direktionsvorsteher entscheidet grundsätzlich in allen der Direktion zugeordneten Belangen. Ausgenommen sind ausdrücklich dem Landrat, dem Regierungsrat, einem spezifischen Gremium oder
+einer Dienststelle zugeordnete Entscheidbefugnisse.
+2
+Sie oder er führt die Dienststellenleiterinnen und Dienststellenleiter und erlässt für diese je einen Stellenbeschrieb.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0001
+
+3
 
 146.11
 
+Sie oder er entscheidet im Rahmen der bewilligten Kredite über öffentliche
+Vergaben, Vereinbarungen und Aufträge mit einem Auftragswert bis zu
+CHF 100'000, sofern die Kompetenz zum Vertragsschluss nicht durch einen
+Rechtserlass oder den Entscheid einer übergeordneten Behörde an eine andere Instanz delegiert ist.
+4
+Sie oder er entscheidet über Leistungsprämien, Zulagen und Beschleunigung
+resp. Nichtgewährung des ES-Stufenanstieges für Dienststellenleitende, sowie
+bei Unstimmigkeiten zwischen Dienststellenleitenden und Stab Personal zu
+Lohneinreihungen, Funktionsänderungen, Leistungsprämien, Zulagen und Beschleunigung resp. Nichtgewährung des ES-Stufenanstieges von Mitarbeitenden der Dienststellen.
+5
+Sie oder er bzw. in deren oder dessen Auftrag die Generalsekretärin oder der
+Generalsekretär mandatieren die Dienststellen mit in ihren Arbeitsbereich fallenden Aufgaben, soweit diese nicht bereits in der jeweiligen Dienstordnung als
+Grundauftrag delegiert sind.
+6
+Sie oder er kann operative und administrative Entscheidungen an die Generalsekretärin oder den Generalsekretär delegieren.
 3
 
-g.6 Amt für Kind, Jugend und Behindertenangebote
-h. Schulpsychologischer Dienst,
-i. Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft,
-j. Sportamt.
-
-2
-
-§3
-
-Befugnisse der Direktionsvorsteherin oder des
-Direktionsvorstehers
+§ 6
+Führung Dienststellen
 1
-Die Direktionsvorsteherin oder der Direktionsvorsteher kann:
-a. die Pflichtenhefte für die Leitungen der Dienststellen erlassen,
-b. die Stellvertretung der Dienststellenleitungen ordnen,
-c. ...2
+Die Dienststellen werden von einer Dienststellenleiterin oder von einem
+Dienststellenleiter geführt. Diese sind für die Erfüllung ihrer Leistungsaufträge
+verantwortlich, organisieren ihre Dienststelle aufgabenorientiert, effektiv und effizient, sorgen für die konsequente Umsetzung der Direktionsdirektiven, ein
+Aufgabencontrolling sowie eine stetige Qualitätsentwicklung und -sicherung.
+2
+Sie beraten die Direktionsvorsteherin oder den Direktionsvorsteher in den ihnen zugewiesenen Fachbereichen und vertreten sie oder ihn in deren oder
+dessen Auftrag.
+3
+Die Dienststellenleiterin oder der Dienststellenleiter bestimmt ihre oder seine
+Stellvertretung und unterbreitet ihren oder seinen Entscheid der Direktionsvorsteherin oder dem Direktionsvorsteher zur Genehmigung.
+4
+Die Dienststellenleiterinnen und Dienststellenleiter stellen bei Geschäften, die
+auch andere Dienststellen in- und ausserhalb der Direktion betreffen, deren
+Einbezug sicher. Bei Geschäften im strategischen oder politischen Bereich erfolgt der Einbezug von Dienststellen anderer Direktionen über die Direktionsvorsteherin oder den Direktionsvorsteher. Die fachzuständigen Stäbe des Generalsekretariates sind rechtzeitig beizuziehen.
+§ 7
+
+Zuständigkeiten und Kompetenzen der Dienststellenleiterinnen
+oder Dienststellenleiter
+1
+Die Dienststellenleiterin oder der Dienststellenleiter entscheidet in allen Belangen, für die sie oder er gemäss der jeweiligen Dienstordnung zuständig ist.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0001
+
+4
 
 146.11
-...1
 
-§ 72
-Das Organigramm gemäss Anhang ist Bestandteil dieser Dienstordnung.
-§8
-Schlussbestimmungen
-1
-Die Dienstordnung der Erziehungs- und Kulturdirektion vom 12. September
-19953 wird aufgehoben.
-2
-Diese Dienstordnung tritt am 1. Januar 1999 in Kraft.
-
-2
-
-Die Direktionsvorsteherin oder der Direktionsvorsteher oder in deren oder
-dessen Auftrag die Leitung des Generalsekretariates oder deren Stellvertretung
-überweist den Dienststellen die in ihren Arbeitsbereich fallenden Geschäfte.3
+Sie oder er stellt Mitarbeitende der Dienststelle an und entscheidet in Absprache mit dem Stab Personal über Lohneinreihungen, Funktionsänderungen,
+Leistungsprämien, Zulagen und Beschleunigung resp. Nichtgewährung des
+ES-Stufenanstieges. Bei Unstimmigkeiten entscheidet die Direktionsvorsteherin oder der Direktionsvorsteher.
 3
-Innerhalb der Dienststellen verteilt die Leitung oder deren Stellvertretung die
-Geschäfte.
-§4
-Direktionsleitung
-1
-Die Direktionsleitung ist das erste Führungsinstrument der Direktionsvorsteherin
-oder des Direktionsvorstehers.
+Sie oder er beauftragt innerhalb der Dienststellen die Organisationseinheiten
+oder Stäbe mit in ihren Arbeitsbereich fallenden Geschäften, soweit diese nicht
+bereits in der jeweiligen Dienstordnung als Grundauftrag delegiert sind.
+4
+Sie oder er ernennt Vertreterinnen und Vertreter in externen Arbeitsgruppen.
+5
+Sie oder er führt eine Übersicht über laufende Projekte unter Federführung
+der Dienststelle zur Sicherstellung der Koordination und Ressourcenplanung.
+6
+Die Dienststellen unterbreiten der Direktionsvorsteherin oder dem Direktionsvorsteher zur Genehmigung und Unterschrift:
+a.
+Anträge an den Regierungsrat;
+b.
+Verfügungen und Entscheide, die nicht an eine Dienststelle delegiert sind;
+c.
+Anträge über interne Kreditverschiebungen zwischen Dienststellen;
+d.
+Korrespondenz mit grundsätzlich politischem oder öffentlichkeitswirksamem Inhalt;
+e.
+Entscheide über öffentliche Vergaben, Entscheide über Vereinbarungen
+und Aufträge ab einem Auftragswert von CHF 50'000 im Rahmen der bewilligten Kredite sowie Vereinbarungen und Aufträge unter diesen Werten, deren Tragweite von übergeordnetem Interesse ist, sofern die Kompetenz zum Vertragsschluss nicht durch einen Rechtserlass oder den
+Entscheid einer übergeordneten Behörde an die Dienststelle delegiert ist;
+f.
+Anstellungsverträge von ihnen direkt unterstellten Kadermitarbeiterinnen
+und mitarbeitern in ihrer Anstellungskompetenz.
 2
-An ihr nehmen ausser der Direktionsvorsteherin oder dem Direktionsvorsteher
-die Leitung des Generalsekretariates und deren Stellvertretung sowie die persönliche Mitarbeiterin oder der persönliche Mitarbeiter der Direktionsvorsteherin oder
-des Direktionsvorstehers teil.4
-3
-Die Direktionsleitung tagt nach dem Ermessen der Direktionsvorsteherin oder
-des Direktionsvorstehers, mindestens aber einmal wöchentlich.
-§ 55
-Zur Koordination der Aufgaben der Direktion und zur gegenseitigen Orientierung
-finden nach Anordnung der Direktionsvorsteherin oder des Direktionsvorstehers
-oder der Leitung des Generalsekretariates oder deren Stellvertretung Direktionskonferenzen mit den Leitungen der Dienststellen statt.
-§6
+
+§ 8
+Unterschriftenregelung in den Dienststellen
+1
+Die Dienststellen legen unter angemessener Berücksichtigung des Vieraugenprinzips innerhalb der Dienststelle die Unterschriftsberechtigung fest.
+§ 9
+Budget- und Stellenplanverantwortung der Dienststellen
+1
+Die Dienststellenleiterin oder der Dienststellenleiter ist für die Erstellung und
+Einhaltung ihres oder seines Budgets und aller Kredite sowie des Stellenplans
+verantwortlich.
+§ 10
 Dienstordnungen der Dienststellen
 1
-Die Organisation und die Befugnisse der Dienststellen werden in besonderen
-Dienstordnungen geregelt.
-1
-2
-3
-4
+Die Organisation, Aufgaben und fachspezifischen Zuständigkeiten und Kompetenzen der Dienststellen werden in besonderen Dienstordnungen geregelt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0001
+
 5
-
-Fassung vom 18. Oktober 2012 (GS 37.655), in Kraft seit 1. Januar 2012.
-Aufgehoben am 9. September 2003 (GS 34.1166), rückwirkend in Kraft ab 1. August 2003.
-Fassung vom 9. September 2003 (GS 34.1166), rückwirkend in Kraft seit 1. August 2003.
-Fassung vom 9. September 2003 (GS 34.1166), rückwirkend in Kraft seit 1. August 2003.
-Fassung vom 9. September 2003 (GS 34.1166), rückwirkend in Kraft seit 1. August 2003.
-
-1
-2
-3
-
-Aufgehoben am 9. September 2003 (GS 34.1166), rückwirkend in Kraft ab 1. August 2003.
-Fassung vom 9. September 2003 (GS 34.1166), rückwirkend in Kraft seit 1. August 2003.
-GS 32.245, SGS 146.11
-
-88 - 1.1.2012
-
-4
 
 146.11
 
-Organigramm der Bildungs-, Kultur- und Sportdirektion 1
-
+§ 11
+Organigramm
 1
+Das Organigramm gemäss Anhang I bildet integrierender Bestandteil dieser
+Dienstordnung.
+§ 12
+Schlussbestimmungen
+1
+Die Dienstordnung vom 22. Dezember 1998 1) der Bildungs-, Kultur- und
+Sportdirektion wird aufgehoben.
+2
+Diese Dienstordnung tritt rückwirkend am 1. Januar 2013 in Kraft.
 
-Fassung vom 9. September 2003 (GS 34.1166), rückwirkend in Kraft seit 1. August 2003.
+Anhang: Organigramm
+
+1) GS 33.549, SGS 146.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0001
+
+146.11
+
+6
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+15.01.2013
+
+01.01.2013
+
+Erlass
+
+Erstfassung
+
+GS 38.0001
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0001
+
+146.11
+
+7
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+15.01.2013
+
+01.01.2013
+
+Erstfassung
+
+GS 38.0001
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0001
