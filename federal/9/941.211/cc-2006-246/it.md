@@ -4,8 +4,8 @@ sr: "941.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/246"
 title: "Ordinanza del DFGP del 19 marzo 2006 sulle misure di volume"
 lang: "it"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/246/20061030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-246-20061030-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/246/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-246-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,17 +14,12 @@ sulle misure di volume
 
 941.211
 
-del 19 marzo 2006 (Stato 2 maggio 2006)
+del 19 marzo 2006 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale di giustizia e polizia,
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
-visti gli articoli 5 capoverso 2, 7 capoverso 1, 11 capoverso 2, 16 capoverso 2,
-17 capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20062
-sugli strumenti di misurazione (ordinanza sugli strumenti di misurazione);
-in esecuzione dell’Accordo del 21 giugno 19993 tra la Confederazione Svizzera
-e la Comunità europea sul reciproco riconoscimento in materia di valutazione della
-conformità,
+Il Dipartimento federale di giustizia e polizia (DFGP),
+visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 16 capoverso 2, 17
+capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20061 sugli
+strumenti di misurazione (ordinanza sugli strumenti di misurazione),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -63,20 +58,7 @@ c.
 alle altre misure di volume, se utilizzate nel commercio e nelle operazioni
 commerciali nonché per la determinazione ufficiale di fatti.
 
-RU 2006 1525
-1
-RS 941.20
-2
-RS 941.210
-3
-RS 0.946.526.81
-
-1
-
-941.211
 Art. 3
-
-Commercio
 
 Definizioni
 
@@ -89,6 +71,19 @@ b.
 
 misura per lo spaccio: misura di volume per la determinazione di un volume
 specificato per la mescita di bevande sciolte;
+
+RU 2006 1525
+1
+RS 941.210
+2
+Nuovo testo giusta il n. I 6 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+
+1
+
+941.211
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 c.
 
@@ -112,13 +107,13 @@ a.
 
 temperatura in generale:
 
-20 °C;
+20 °C
 
 b.
 
 temperatura per combustibili e carburanti:
 
-15 °C.
+15 °C
 
 Sezione 2: Misure per lo spaccio
 Art. 5
@@ -158,10 +153,6 @@ c.
 dichiarazione di conformità basata sulla garanzia di qualità del processo di
 produzione (modulo D1);
 
-Misure di volume
-
-941.211
-
 d.
 
 dichiarazione di conformità basata sulla garanzia di qualità delle ispezioni e
@@ -178,7 +169,11 @@ esame del tipo (modulo B) seguito dalla dichiarazione di conformità al tipo
 basata sulla garanzia di qualità dell’ispezione e delle prove effettuate sul
 prodotto finale (modulo E);
 
+Misure di volume
+
 g.
+
+941.211
 
 dichiarazione di conformità basata sulla garanzia di qualità totale (modulo H).
 
@@ -208,8 +203,8 @@ soddisfa i requisiti essenziali.
 3 Le competenti autorità o laboratori controllano, su campioni scelti a caso, che i
 
 fusti marcati con tali segni distintivi siano conformi alle prescrizioni. Il controllo ha
-luogo secondo istruzioni dell’Ufficio federale di metrologia (Ufficio federale),
-presso il fabbricante o, se del caso, presso l’importatore.
+luogo secondo istruzioni dell’Istituto federale di metrologia (METAS)3, presso il
+fabbricante o, se del caso, presso l’importatore.
 Art. 9
 
 Procedure per il mantenimento della stabilità di misurazione
@@ -221,17 +216,22 @@ ha validità illimitata.
 
 quattro anni a un ufficio di verificazione cantonale per la verificazione successiva
 conformemente all’allegato 7 numero 1 dell’ordinanza sugli strumenti di misurazione.
+3 La validità della verificazione cessa in caso di deformazione permanente della
+
+camera di misurazione o in caso di riparazione.
+4 Per i fusti e le cisterne trasferibili, può essere verificato il volume o la tara.
+
+3
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo.
 
 3
 
 941.211
 
-Commercio
-
-3 La validità della verificazione cessa in caso di deformazione permanente della
-
-camera di misurazione o in caso di riparazione.
-4 Per i fusti e le cisterne trasferibili, può essere verificato il volume o la tara.
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Sezione 4: Altre misure di volume
 Art. 10
@@ -246,8 +246,8 @@ Procedure per l’immissione sul mercato
 
 Per le misure di volume ai sensi dell’articolo 2 lettera c è prescritta la verificazione
 iniziale conformemente all’allegato 5 numero 2 dell’ordinanza sugli strumenti di
-misurazione. Ai fini della verificazione, l’Ufficio federale disciplina nei singoli casi
-i requisiti della misura di volume.
+misurazione. Ai fini della verificazione, il METAS disciplina nei singoli casi i
+requisiti della misura di volume.
 Art. 12
 
 Procedure per il mantenimento della stabilità di misurazione
@@ -276,6 +276,11 @@ Disposizioni transitorie
 
 cazione prima dell’entrata in vigore della presente ordinanza possono essere sottoposte alla verificazione successiva. In occasione della verificazione successiva le
 misure di volume devono rispettare gli errori massimi tollerati secondo le disposizioni previgenti.
+2 Le misure di volume che soddisfano le disposizioni secondo il diritto previgente
+
+possono ancora essere immesse sul mercato e sottoposte alla verificazione iniziale
+conformemente all’allegato 5 numero 2 dell’ordinanza sugli strumenti di misurazione per dieci anni a decorrere dall’entrata in vigore della presente ordinanza. Potranno essere sottoposte alla verificazione successiva anche dopo che sono trascorsi i
+dieci anni.
 
 4
 
@@ -287,11 +292,6 @@ Misure di volume
 
 941.211
 
-2 Le misure di volume che soddisfano le disposizioni secondo il diritto previgente
-
-possono ancora essere immesse sul mercato e sottoposte alla verificazione iniziale
-conformemente all’allegato 5 numero 2 dell’ordinanza sugli strumenti di misurazione per dieci anni a decorrere dall’entrata in vigore della presente ordinanza. Potranno essere sottoposte alla verificazione successiva anche dopo che sono trascorsi i
-dieci anni.
 3 Le misure di volume che soddisfano le disposizioni secondo il diritto previgente e
 
 per le quali era ammesso il segno distintivo del fabbricante in vece della verificazione iniziale possono ancora essere immesse sul mercato per dieci anni a decorrere
@@ -306,7 +306,7 @@ La presente ordinanza entra in vigore il 30 ottobre 2006.
 
 941.211
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 1
 (art. 5)
@@ -359,19 +359,19 @@ con linea di fiducia
 
 Misure di trasferimento
 Vn < 100 ml
-± 2 ml
+ 2 ml
 Vn ≥ 100 ml
 
-±3%
+3%
 
 Misure per bere
 Vn < 200 ml
 
-±5%
+5%
 
 Vn ≥ 200 ml
 
-± (5 ml + 2,5 % di Vn)
+ (5 ml + 2,5 % di Vn)
 
 *
 
@@ -432,7 +432,7 @@ per garantire che durante l’uso gli errori massimi tollerati non siano superat
 
 941.211
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 2
 (art. 7)
@@ -446,13 +446,13 @@ Gli errori massimi tollerati per i fusti e le cisterne sono:
 1.1
 
 Classe di accuratezza A:
-± 0,5 % del volume nominale, ma non meno di 0,10 L per i fusti e le cisterne
+ 0,5 % del volume nominale, ma non meno di 0,10 L per i fusti e le cisterne
 di metallo.
 
 1.2
 
 Classe di accuratezza B:
-± 1,0 % del volume nominale, ma non meno di 0,15 L per i fusti e le cisterne
+ 1,0 % del volume nominale, ma non meno di 0,15 L per i fusti e le cisterne
 fabbricati con altri materiali che il metallo.
 
 2

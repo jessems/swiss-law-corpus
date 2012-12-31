@@ -4,8 +4,8 @@ sr: "941.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/246"
 title: "Verordnung des EJPD vom 19. März 2006 über Raummasse"
 lang: "de"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/246/20061030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-246-20061030-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/246/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-246-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,17 +14,12 @@ Verordnung des EJPD
 
 941.211
 
-vom 19. März 2006 (Stand am 2. Mai 2006)
+vom 19. März 2006 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Justiz- und Polizeidepartement,
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771
-über das Messwesen
-und die Artikel 5 Absatz 2, 7 Absatz 1, 11 Absatz 2, 16 Absatz 2, 17 Absatz 2,
-24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20062
-(Messmittelverordnung)
-sowie in Ausführung des Abkommens vom 21. Juni 19993 zwischen
-der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft
-über die gegenseitige Anerkennung von Konformitätsbewertungen,
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 16 Absatz 2,
+17 Absatz 2, 24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20061
+(Messmittelverordnung),2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -63,20 +58,7 @@ c.
 übrige Raummasse, sofern sie im Handel und im Geschäftsverkehr sowie für
 die amtliche Feststellung von Sachverhalten verwendet werden.
 
-AS 2006 1525
-1
-SR 941.20
-2
-SR 941.210
-3
-SR 0.946.526.81
-
-1
-
-941.211
 Art. 3
-
-Handel
 
 Begriffe
 
@@ -92,6 +74,19 @@ Schankgefässe: Raummasse für die Bestimmung eines festgelegten Volumens beim O
 c.
 
 Fässer und Tanks: mobile oder ortsfeste, geschlossene Raummasse mit verschliessbaren Öffnungen, die zur Volumenbestimmung dienen;
+
+AS 2006 1525
+1
+SR 941.210
+2
+Fassung gemäss Ziff. I 6 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+
+1
+
+941.211
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 d.
 
@@ -165,10 +160,6 @@ d.
 Konformitätserklärung auf der Grundlage der Qualitätssicherung für das
 Produkt (Modul E1);
 
-941.211
-
-Raummasse
-
 e.
 
 Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität mit der
@@ -183,6 +174,10 @@ Bauart auf der Grundlage der Qualitätssicherung für das Produkt (Modul E);
 g.
 
 Konformitätserklärung auf der Grundlage einer umfassenden Qualitätssicherung (Modul H).
+
+941.211
+
+Raummasse
 
 2 Sieht das gewählte Verfahren vor, dass für Lose oder Sendungen eine Kopie der
 
@@ -210,8 +205,7 @@ der Markierung bestätigt die Herstellerin, dass das Fass die grundlegenden Anfo
 3 Markierte Fässer werden von der zuständigen Behörde oder Stelle durch Stichpro-
 
 ben auf Einhaltung der Vorschriften geprüft. Die Prüfung erfolgt nach Weisungen des
-Bundesamtes für Metrologie (Bundesamt) bei der Herstellerin oder gegebenenfalls
-bei der Importeurin.
+Eidgenössischen Instituts für Metrologie (METAS)3 bei der Herstellerin oder gegebenenfalls bei der Importeurin.
 Art. 9
 
 Verfahren zur Erhaltung der Messbeständigkeit
@@ -229,9 +223,15 @@ derung der Messkammer oder nach einer Reparatur.
 
 3
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Die Anpassung wurde im ganzen Text vorgenommen.
+
+3
+
 941.211
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 4. Abschnitt: Übrige Raummasse
 Art. 10
@@ -245,7 +245,7 @@ Art. 11
 Verfahren für das Inverkehrbringen
 
 Raummasse nach Artikel 2 Buchstabe c bedürfen einer Ersteichung nach Anhang 5
-Ziffer 2 der Messmittelverordnung. Das Bundesamt regelt die Anforderungen an das
+Ziffer 2 der Messmittelverordnung. Das METAS regelt die Anforderungen an das
 Raummass bei der Eichung im Einzelfall.
 Art. 12
 
@@ -303,7 +303,7 @@ Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
 
 941.211
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 1
 (Art. 5)
@@ -350,11 +350,11 @@ Randmass*
 Ausschankgefässe
 Vn < 100 ml
 
-± 2 ml
+ 2 ml
 
 Vn ≥ 100 ml
 
-±3%
+3%
 
 0
 + 4 ml
@@ -364,11 +364,11 @@ Vn ≥ 100 ml
 Trinkgefässe
 Vn < 200 ml
 
-±5%
+5%
 
 Vn ≥ 200 ml
 
-± (5 ml + 2,5 % von Vn)
+ (5 ml + 2,5 % von Vn)
 
 *
 
@@ -431,7 +431,7 @@ sicherzustellen, dass die Fehlergrenzen während des Gebrauchs nicht überschrit
 
 941.211
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Anhang 2
 (Art. 7)
@@ -445,13 +445,13 @@ Die Fehlergrenzen von Fässern und Tanks betragen:
 1.1
 
 Genauigkeitsklasse A:
-± 0,5 % des Nennvolumens, jedoch nicht weniger als 0,10 L für Fässer und
+ 0,5 % des Nennvolumens, jedoch nicht weniger als 0,10 L für Fässer und
 Tanks aus Metall.
 
 1.2
 
 Genauigkeitsklasse B:
-± 1,0 % des Nennvolumens, jedoch nicht weniger als 0,15 L für Fässer und
+ 1,0 % des Nennvolumens, jedoch nicht weniger als 0,15 L für Fässer und
 Tanks bestehend aus anderen Materialien als Metall.
 
 2
