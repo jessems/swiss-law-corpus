@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.444"
 title: "Verordnung des Regierungsrates über die Gebühren für Geodaten"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.444/versions/495/show_as_json"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.444/versions/564/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18541"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über die Gebühren für Geodaten
 
-vom 22.11.2011 (Stand 01.01.2012)
+vom 22.11.2011 (Stand 01.01.2013)
 
 # 1. Allgemeine Bestimmungen
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Gebühren für den Bezug von Daten und Produkten der amtlichen Vermessung (AV), der Orthofotos sowie für deren Nutzung zum Eigengebrauch und für gewerbliche Zwecke.
+<sup>1</sup> Diese Verordnung regelt die Gebühren für den Bezug von Daten und Produkten der amtlichen Vermessung (AV), von Auszügen aus dem Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster), von Orthofotos sowie für deren Nutzung zum Eigengebrauch und für gewerbliche Zwecke. \*
 
 <sup>2</sup> Sie regelt die Gebühren für den Bezug der übrigen Geodaten, soweit diese in den Geltungsbereich der Gesetzgebung über Geoinformation fallen.
 
@@ -35,7 +35,7 @@ vom 22.11.2011 (Stand 01.01.2012)
 
 ###### § 3 Bemessungselemente
 
-<sup>1</sup> Die Gebühr für den Bezug von Daten und Produkten der amtlichen Vermessung und für Orthofotos sowie für die Nutzung zum Eigengebrauch oder für gewerbliche Zwecke setzt sich zusammen aus:
+<sup>1</sup> Die Gebühr für den Bezug von Daten und Produkten der amtlichen Vermessung, von Auszügen aus dem ÖREB-Kataster und von Orthofotos sowie für deren Nutzung zum Eigengebrauch oder für gewerbliche Zwecke setzt sich zusammen aus: \*
 
 - 1. der Grundgebühr (G);
 - 2. dem Rabatt (R);
@@ -240,3 +240,5 @@ ABl. 47/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 22.11.2011 | 01.01.2012 | Erstfassung | ABl. 47/2011 |
+| § 1 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | ABl. 51/2012 |
+| § 3 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | ABl. 51/2012 |
