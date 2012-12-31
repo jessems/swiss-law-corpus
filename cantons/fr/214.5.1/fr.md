@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.1"
 title: "Gesetz über das Grundbuch"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/26170/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/26174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5730"
 format: "pdf"
 ---
@@ -14,13 +14,10 @@ Loi
 du 28 février 1986
 
 sur le registre foncier
-
 Le Grand Conseil du canton de Fribourg
 Vu les articles 942 à 977 du code civil suisse (CC) ;
 Vu les articles 38 à 48, et 52 du titre final de ce code ;
 Vu l’ordonnance fédérale du 22 février 1910 sur le registre foncier (ORF) ;
-Vu l’article 346 de la loi du 22 novembre 1911 d’application du code civil
-suisse pour le canton de Fribourg (LACC) ;
 Vu le message du Conseil d’Etat du 2 juillet 1985 ;
 Sur la proposition de cette autorité,
 
@@ -36,45 +33,60 @@ Art. 1
 1 Il est formé un ou plusieurs arrondissements pour la tenue du registre
 
 foncier.
-2 Chaque arrondissement comprend un service chargé de la tenue du
+Chaque arrondissement comprend un service chargé de la tenue du
 registre foncier 1) (ci-après : le Service).
+2
+
 1) Actuellement : Registres fonciers de district.
 
 Art. 2
+
 2. Services
+
 1 Chaque Service est dirigé par un conservateur ou une conservatrice.
-2 Les conservateurs et conservatrices sont engagés sur le préavis de
+
+Les conservateurs et conservatrices sont engagés sur le préavis de
 l’Autorité de surveillance du registre foncier (ci-après : l’Autorité de
+surveillance) ; ils doivent être titulaires d’une licence ou d’un master en
+droit suisse.
+
+2
+
 1
 
 Registre foncier – L
 
 214.5.1
 
-surveillance) ; ils doivent être titulaires d’une licence ou d’un master en
-droit suisse.
 3 Pour la gestion administrative, les Services dépendent de la Direction
+
 compétente 1) (ci-après : la Direction).
+
 1) Actuellement : Direction des finances.
 
 Art. 3
+
 3. Suppléance
+
 Pour chaque Service, la Direction désigne, sur le préavis de l’Autorité de
 surveillance, un conservateur ou une conservatrice suppléant-e, qui est
 appelé-e notamment en cas de récusation ou d’absence de longue durée du
 conservateur ou de la conservatrice.
 Art. 4
-
 4. Recours de l’Etat
-
 Le droit de recours de l’Etat contre les membres du personnel du Service,
 par suite de dommage causé dans la tenue du registre foncier (art. 955 al. 2
 CC), est régi par la législation spéciale.
 Art. 5
+
 5. Adjoint ou adjointe
-1 Pour chaque Service et sur le préavis du conservateur ou de la
+
+Pour chaque Service et sur le préavis du conservateur ou de la
 conservatrice, la Direction désigne un ou plusieurs adjoints ou adjointes qui
 peuvent exercer les fonctions suivantes :
+
+1
+
 a) signer les extraits ;
 b) procéder seuls à d’autres opérations clairement énumérées par la
 Direction sur la proposition du conservateur ou de la conservatrice et de
@@ -87,27 +99,30 @@ Art. 6 et 7
 CHAPITRE 2
 Autorité de surveillance du registre foncier
 Art. 8
-
 1. Composition
-
-1 L’Autorité de surveillance est composée de trois membres
-
-et de trois
+L’Autorité de surveillance est composée de trois membres et de trois
 membres suppléants, dont l’élection est régie par une loi spéciale.
+
+1
+
 2 Elle choisit son ou sa secrétaire.
+
+Elle est rattachée administrativement à la Direction. Toutefois, la
+surveillance de l’organisation et du fonctionnement appartient au Conseil
+de la magistrature, conformément à la législation spéciale.
+
+3
+
 2
 
 Registre foncier – L
 
 214.5.1
 
-3
-
-Elle est rattachée administrativement à la Direction. Toutefois, la
-surveillance de l’organisation et du fonctionnement appartient au Conseil
-de la magistrature, conformément à la législation spéciale.
-4 Le règlement d’exécution définit l’organisation de l’Autorité de
+Le règlement d’exécution définit l’organisation de l’Autorité de
 surveillance.
+4
+
 Art. 9
 2. Récusation et recours de l’Etat
 1 La récusation des membres et du ou de la secrétaire de l’Autorité de
@@ -124,9 +139,13 @@ a) Surveillance
 surveillance régulière ; elle inspecte au moins une fois par an chaque
 Service.
 2 Elle peut édicter les instructions nécessaires.
-3 Elle adresse chaque année au Conseil d’Etat un rapport sur le
+
+Elle adresse chaque année au Conseil d’Etat un rapport sur le
 fonctionnement du registre foncier dans le canton et au Conseil de la
 magistrature un rapport sur son organisation et son fonctionnement.
+
+3
+
 Art. 11
 
 b) Recours
@@ -139,23 +158,32 @@ Art. 12
 c) Pouvoir disciplinaire
 
 …
-
-3
-
-Registre foncier – L
-
-214.5.1
-
 TITRE DEUXIÈME
 Etablissement du registre foncier fédéral
 CHAPITRE PREMIER
 Procédure ordinaire
 I. Règles générales
 Art. 13
+
 1. Champ d’application
+
 1 Le registre foncier fédéral est établi selon la procédure ordinaire
-a) lorsqu’une nouvelle mensuration parcellaire a été exécutée
+
+3
+
+214.5.1
+
+Registre foncier – L
+
+a) lorsqu’une nouvelle mensuration parcellaire
 indépendamment d’un remaniement parcellaire, ou
+
+a
+
+été
+
+exécutée
+
 b) lorsqu’il n’est pas procédé à une nouvelle mensuration parcellaire.
 2 Le registre foncier fédéral ne peut être établi sans nouvelle mensuration
 parcellaire préalable que si les conditions de l’article 40 du titre final du
@@ -172,32 +200,22 @@ la planification de l’Etat, ou
 e) cela est nécessaire pour que le registre foncier d’une même commune
 soit tenu selon un système uniforme.
 Art. 14
-
 2. Décision d’exécution
-
 1 Le Conseil d’Etat ordonne l’établissement du registre foncier fédéral pour
-
 une commune ou une partie de commune.
 2 Cette décision est publiée par les soins du Service.
 3 La publication invite notamment les personnes qui prétendent avoir des
+
 droits non inscrits antérieurs à l’entrée en vigueur du code civil (le 1er
 janvier 1912) à en demander l’inscription; cette demande est adressée par
 réquisition écrite faite au Service, au plus tard deux mois après la
 publication.
-4
-
-Registre foncier – L
-
-214.5.1
 
 4 Le règlement d’exécution fixe les modalités de la publication.
 
 Art. 15
-
 3. Subrogation et mention
-
-1 L’acquéreur-e de droits réels sur un immeuble est subrogé-e dans les
-
+L’acquéreur-e de droits réels sur un immeuble est subrogé-e dans les
 droits et obligations de l’aliénateur ou de l’aliénatrice qui résultent de
 l’exécution des travaux d’établissement du registre foncier fédéral.
 2 L’acte notarié doit contenir l’attestation des parties selon laquelle elles ont
@@ -205,10 +223,16 @@ l’exécution des travaux d’établissement du registre foncier fédéral.
 droits et obligations.
 3 Le Service opère d’office la mention « Etablissement du registre foncier
 fédéral en cours » sur le feuillet de chaque immeuble concerné.
+1
+
+4
+
+Registre foncier – L
+
+214.5.1
+
 Art. 16
-
 4. Collaboration des propriétaires
-
 Les propriétaires concernés sont tenus de collaborer à l’exécution des
 travaux relatifs à l’établissement du registre foncier fédéral.
 II. Préparation des reconnaissances
@@ -216,11 +240,12 @@ Art. 17
 
 1. Complètement et mise à jour du cadastre transitoire
 
-1
-
 Le cadastre transitoire établi conformément à la législation sur la
 mensuration officielle est complété et mis à jour par le conservateur ou la
 conservatrice, qui :
+
+1
+
 a) contrôle les indications de droit figurant au cadastre transitoire,
 b) y porte, au besoin complète, toutes les inscriptions, annotations et
 mentions figurant au cadastre cantonal,
@@ -236,15 +261,10 @@ a) But
 1 L’épuration des droits est destinée à constater ceux-ci de façon claire et
 précise.
 2 Elle tend en particulier
+
 a) à éliminer les inscriptions qui ne peuvent plus être opérées ou qui ont
 perdu toute valeur juridique, et
 b) à adapter les inscriptions à la situation de fait actuelle.
-5
-
-Registre foncier – L
-
-214.5.1
-
 Art. 19
 
 b) Mode
@@ -256,6 +276,13 @@ conservatrice en détermine le libellé.
 2 Les indications figurant au cadastre cantonal qui équivalent à des
 annotations ou des mentions sont d’office traitées comme telles au cadastre
 transitoire.
+
+5
+
+Registre foncier – L
+
+214.5.1
+
 Art. 20
 
 bb) Inscriptions opérées du consentement des personnes
@@ -288,27 +315,23 @@ c) en cas de propriété commune, du rapport juridique d’où résulte la
 communauté.
 2 Le conservateur ou la conservatrice veille à ce que les servitudes foncières
 puissent être inscrites en droit et en charge, avec le libellé correspondant.
+3 Le conservateur ou la conservatrice cherche, en accord avec les parties, à
+inscrire au cadastre transitoire la valeur des charges foncières.
+III. Procédure des reconnaissances
+Art. 23
+1. Convocation
+Le conservateur ou la conservatrice convoque aux séances de
+reconnaissances :
+1
 
+a) les propriétaires des biens-fonds compris dans le périmètre,
+b) les titulaires de droits distincts et permanents immatriculés,
 6
 
 Registre foncier – L
 
 214.5.1
 
-3 Le conservateur ou la conservatrice cherche, en accord avec les parties, à
-
-inscrire au cadastre transitoire la valeur des charges foncières.
-III. Procédure des reconnaissances
-Art. 23
-
-1. Convocation
-
-1
-
-Le conservateur ou la conservatrice convoque aux séances de
-reconnaissances :
-a) les propriétaires des biens-fonds compris dans le périmètre,
-b) les titulaires de droits distincts et permanents immatriculés,
 c) dans la mesure où ils doivent consentir à une modification ou une
 radiation envisagées ou à l’inscription d’un droit produit, les autres
 titulaires de droits réels limités, et
@@ -325,12 +348,8 @@ signature, elles ne sont pas convoquées.
 5 Le conservateur ou la conservatrice peut renoncer à convoquer les
 personnes dont les droits ne sont pas modifiés.
 Art. 24
-
 2. Commission de reconnaissance
-
-1
-
-Les reconnaissances sont effectuées par le conservateur ou la
+1 Les reconnaissances sont effectuées par le conservateur ou la
 conservatrice, en présence du ou de la géomètre adjudicataire et de la
 personne déléguée par le conseil communal.
 2 Exceptionnellement et avec l’accord du service spécialisé en matière de
@@ -341,19 +360,9 @@ conservatrice dispense le ou la géomètre et la personne déléguée par la
 commune de participer aux séances.
 1) Actuellement : Service du cadastre et de la géomatique.
 
-7
-
-Registre foncier – L
-
 Art. 25
-
-214.5.1
-
 3. Séances de reconnaissances
-
-1
-
-Le conservateur ou la conservatrice informe les personnes qui
+1 Le conservateur ou la conservatrice informe les personnes qui
 comparaissent de la teneur des inscriptions, les oriente sur les droits
 produits ainsi que sur les modifications ou radiations survenues ou
 envisagées et, s’il y a lieu, sollicite leur consentement au sens de l’article
@@ -362,14 +371,18 @@ envisagées et, s’il y a lieu, sollicite leur consentement au sens de l’arti
 consentement par l’apposition de leur signature sur le cadastre transitoire.
 3 Au besoin, le conservateur ou la conservatrice demande en outre aux
 personnes qui comparaissent l'adresse des titulaires de droits réels limités
+
+7
+
+Registre foncier – L
+
+214.5.1
+
 sur leurs immeubles et informe les propriétaires des possibilités légales
 d’épuration des droits de gage.
 Art. 26
-
 4. Actes authentiques
-
 1 Lorsque l’épuration des droits ou la constitution d’un nouveau droit exige
-
 la conclusion d’un acte en la forme authentique, cet acte peut être
 instrumenté par le conservateur ou la conservatrice.
 2 L’article 21 de la loi du 20 septembre 1967 sur le notariat est applicable
@@ -384,6 +397,7 @@ l’accord, le cas échéant le prix ou la soulte et le mode de paiement.
 conservateur ou la conservatrice atteste que la convention a été passée en sa
 présence et signe l’acte.
 5 L’original de l’acte sert de pièce justificative pour le registre foncier.
+
 Art. 27
 
 5. Clôture de la procédure des reconnaissances
@@ -397,26 +411,32 @@ de reconnaissance, en particulier que toutes les personnes qui devaient
 b) tous les consentements nécessaires au sens de l’article 20 ont été
 obtenus, notamment ceux des titulaires de droits de gage et de
 servitudes personnelles,
+c) le ou la géomètre a opéré sur les documents cadastraux les
+modifications survenues lors des reconnaissances, et
+d) il n’y a plus de cas en suspens.
+2 La décision est contresignée par les autres membres de la commission de
+reconnaissance.
+
 8
 
 Registre foncier – L
 
 214.5.1
 
-c) le ou la géomètre a opéré sur les documents cadastraux les
-modifications survenues lors des reconnaissances, et
-d) il n’y a plus de cas en suspens.
-2 La décision est contresignée par les autres membres de la commission de
-reconnaissance.
 IV. Mise à l’enquête du registre foncier fédéral
 Art. 28
+
 1. Principe
+
 Sur la base du cadastre transitoire reconnu, le conservateur ou la
 conservatrice établit le registre foncier fédéral et le met à l’enquête lorsque
 la procédure de reconnaissance est close.
 Art. 29
+
 2. Publications
+
 1 L’enquête est annoncée
+
 a) par publication faite dans la Feuille officielle, et
 b) par avis personnels adressés
 1. à tous les propriétaires des biens-fonds compris dans le périmètre,
@@ -443,21 +463,20 @@ Art. 30
 1 L’enquête dure trente jours.
 2 Le dossier d’enquête est déposé au Service ; il comprend notamment :
 
+a) le feuillet,
+b) le cadastre transitoire, et
+c) les plans.
+3 Ces documents peuvent être consultés, en présence d’un collaborateur ou
+d’une collaboratrice du Service, aux conditions de l’article 970 CC.
+
 9
 
 Registre foncier – L
 
 214.5.1
 
-a) le feuillet,
-b) le cadastre transitoire, et
-c) les plans.
-3 Ces documents peuvent être consultés, en présence d’un collaborateur ou
-d’une collaboratrice du Service, aux conditions de l’article 970 CC.
 Art. 31
-
 4. Objet
-
 L’enquête porte sur la conformité du contenu du registre foncier fédéral
 avec
 a) l’état descriptif qui figure au cadastre transitoire, et
@@ -479,23 +498,21 @@ clairement leur objet.
 que si le retard est dû à de justes motifs.
 4 Les réclamations peuvent être faites oralement ou par écrit.
 5 Le conservateur ou la conservatrice tient un registre des réclamations et
+
 des décisions prises à leur sujet ; si la réclamation est faite oralement, la
 personne qui réclame appose sa signature sur ce registre.
 Art. 33
+
 b) Décision
+
 1 Le conservateur ou la conservatrice statue sur les réclamations.
 2 Si l’acceptation de la réclamation affecte le contenu de droits de tierces
+
 personnes, le conservateur ou la conservatrice s’assure, sauf exception
 légale, du consentement de ces dernières ; à défaut de consentement, la
 réclamation est rejetée.
 3 Sauf en cas d’admission immédiate d’une réclamation orale, la décision
 est communiquée par écrit ; la décision négative est communiquée avec
-10
-
-Registre foncier – L
-
-214.5.1
-
 accusé de réception, en indiquant les motifs de celle-là ainsi que l’autorité
 et le délai de recours.
 Art. 34
@@ -506,16 +523,28 @@ Art. 34
 
 jours dès leur notification, auprès de l’Autorité de surveillance. Les articles
 67 à 75 sont applicables par analogie.
+
+10
+
+Registre foncier – L
+
+214.5.1
+
 2 Les décisions de l’Autorité de surveillance sont sujettes à recours auprès
+
 d’une cour d’appel du Tribunal cantonal ; l’article 75a al. 2 est applicable.
 V. Mise en vigueur du registre foncier fédéral et frais
 Art. 35
+
 1. Décision
+
 1 Dès que les décisions sur réclamations sont rendues, le conservateur ou la
+
 conservatrice décrète la mise en vigueur du registre foncier fédéral et de la
 nouvelle mensuration parcellaire pour la commune ou partie de commune
 concernée.
 2 La décision est publiée dans la Feuille officielle ; elle précise :
+
 a) la date de la mise en vigueur,
 b) que les recours pendants sont réservés, et
 c) que les droits réels non inscrits au registre foncier seront abolis,
@@ -533,20 +562,11 @@ Les droits réels non inscrits, au sens de l’article 44 al. 2 du Titre final d
 code civil, sont abolis si, dans les deux mois à compter de la publication, ils
 n’ont fait l’objet d’aucune inscription ou inscription provisoire.
 Art. 37
-
 3. Frais
-
 Les frais relatifs à l’établissement du registre foncier fédéral sont supportés
 par l’Etat, sous réserve
 a) des frais liés à la présence de la personne déléguée par la commune aux
 séances de reconnaissances, qui sont supportés par la commune,
-
-11
-
-Registre foncier – L
-
-214.5.1
-
 b) des frais d’établissement d’actes ou de plans, qui sont supportés par les
 bénéficiaires,
 c) des frais d’établissement des titres hypothécaires et de mise à jour des
@@ -555,6 +575,12 @@ gage, et
 d) lorsque le registre foncier fédéral est établi en relation avec l’exécution
 d’une nouvelle mensuration parcellaire, des frais liés à la présence du
 ou de la géomètre aux séances de reconnaissances, qui sont inclus dans
+11
+
+Registre foncier – L
+
+214.5.1
+
 la répartition des frais prévue dans la législation sur la mensuration
 officielle.
 CHAPITRE 2
@@ -563,12 +589,12 @@ Art. 38
 
 1. Champ d’application
 
-1
-
 Les dispositions suivantes sont applicables lorsque le registre foncier
 fédéral est établi après un remaniement parcellaire.
 2 La législation sur les améliorations foncières et sur la mensuration
 officielle est réservée.
+1
+
 Art. 39
 
 2. Etablissement du registre transitoire
@@ -589,13 +615,6 @@ cadastre transitoire,
 b) procède à l’épuration des droits réels, des annotations et des mentions,
 dans la mesure où ces indications n’ont pas été traitées par la
 commission de classification, et
-
-12
-
-Registre foncier – L
-
-214.5.1
-
 c) détermine le libellé de toutes les indications de droit figurant au
 cadastre transitoire.
 5 Le conservateur ou la conservatrice prépare les reconnaissances et y
@@ -607,15 +626,19 @@ b) Feuillet
 Le conservateur ou la conservatrice établit un registre transitoire en
 reportant sur le feuillet les données du cadastre transitoire ; les indications
 de l’état descriptif sont provisoires.
+12
+
+Registre foncier – L
+
+214.5.1
+
 Art. 41
-
 c) Enquête
-
 1 Immédiatement après la clôture des reconnaissances, le conservateur ou la
-
 conservatrice met à l’enquête le registre transitoire ; les articles 29 à 34
 sont applicables par analogie.
 2 L’enquête porte sur la conformité du contenu du registre transitoire avec :
+
 a) les données qui ont fait l’objet de l’enquête du cadastre transitoire et de
 l’enquête des gages, sous réserve de l’article 39 al. 4 let. c, et
 b) les autres données qui figurent au cadastre cantonal, sous réserve :
@@ -632,6 +655,7 @@ d) Mise en vigueur
 
 conservatrice décrète la mise en vigueur du registre transitoire.
 2 La décision est publiée dans la Feuille officielle ; elle précise
+
 a) la date de la mise en vigueur,
 b) que les recours pendants sont réservés, et
 c) que les créanciers-gagistes sont invités à produire au Service, dans le
@@ -639,13 +663,6 @@ délai de trois mois à compter de la seconde publication, leurs titres et
 actes hypothécaires pour mise à jour.
 3 Le registre transitoire en vigueur produit les effets du registre foncier
 fédéral.
-
-13
-
-Registre foncier – L
-
-214.5.1
-
 Art. 43
 
 3. Etablissement du registre foncier fédéral
@@ -657,15 +674,22 @@ descriptif résultant de celle-là.
 applicables par analogie, à l’exception de l’article 29 let. b.
 3 L’enquête porte sur la conformité de l’état descriptif avec les résultats de
 la nouvelle mensuration.
+
+13
+
+Registre foncier – L
+
+214.5.1
+
 Art. 44
-
 b) Mise en vigueur
-
 Le conservateur ou la conservatrice décide de la mise en vigueur du registre
 foncier fédéral et de la nouvelle mensuration parcellaire, conformément à
 l’article 35 appliqué par analogie.
 Art. 45
+
 4. Frais
+
 L’article 37 est applicable aux frais d’établissement du registre foncier
 fédéral après remaniement parcellaire.
 TITRE IIa
@@ -683,16 +707,11 @@ la nouvelle mensuration.
 4 Le conservateur ou la conservatrice décide de la mise en vigueur des
 modifications, conformément à l’article 35 appliqué par analogie.
 
-14
-
-Registre foncier – L
-
-214.5.1
-
 TITRE IIb
 Procédures d’épuration publique
 Art. 45b
 1 Le Conseil d’Etat ordonne les procédures d’épuration publique (art. 976c
+
 al. 1 CC).
 2 Le conservateur ou la conservatrice établit, pour les immeubles concernés,
 un cadastre transitoire selon les principes applicables à la procédure
@@ -701,6 +720,12 @@ d’établissement du registre foncier fédéral.
 frais, sous les réserves suivantes :
 a) lorsque des propriétaires ou des ayants droit refusent, manifestement
 sans motif légitime, de consentir à l’épuration des inscriptions proposée
+14
+
+Registre foncier – L
+
+214.5.1
+
 par le conservateur ou la conservatrice, celui-ci ou celle-ci peut, par une
 décision, notifier qu’il ou elle procédera à cette épuration ;
 b) une opposition écrite et motivée contre cette décision peut, dans les
@@ -712,11 +737,8 @@ Tenue du registre foncier fédéral
 CHAPITRE PREMIER
 Documents du registre foncier
 Art. 46
-
 1. En général
-
 1 Les documents du registre foncier sont tenus par commune ou par secteur
-
 de commune.
 2 Toutefois, le journal et le registre des inscriptions provisoires sont tenus
 par arrondissement ; les pièces justificatives sont classées par
@@ -731,12 +753,6 @@ Art. 47
 
 commune ne sont faites que dans une langue.
 
-15
-
-Registre foncier – L
-
-214.5.1
-
 2 Cette langue est déterminée par le règlement d’exécution, qui tient compte
 
 notamment de la langue de la majorité des personnes domiciliées dans la
@@ -749,12 +765,16 @@ les frais de traduction sont payés, moitié par l’Etat, moitié par la commun
 intéressée.
 4 La traduction des registres a lieu globalement ; les prescriptions y
 relatives sont arrêtées dans le règlement d’exécution.
+
+15
+
+Registre foncier – L
+
+214.5.1
+
 Art. 48
-
 3. Sécurité
-
 1 Les mesures nécessaires doivent être prises pour parer aux risques de
-
 disparition ou de destruction des données du registre foncier.
 2 La sauvegarde des données informatiques est garantie selon le concept de
 sécurité informatique de l’Etat.
@@ -762,9 +782,7 @@ sécurité informatique de l’Etat.
 être périodiquement établi. Les modalités sont réglées dans des instructions
 de l’Autorité de surveillance.
 Art. 49
-
 4. Grand livre
-
 Le grand livre est tenu sous forme de fiches fédérales ou par traitement
 électronique des données.
 Art. 50
@@ -774,14 +792,14 @@ a) Plan
 
 …
 Art. 51
-
 b) Pièces justificatives
+Les pièces justificatives sont numérotées et classées dans l’ordre
+chronologique de leur dépôt.
 
 1
 
-Les pièces justificatives sont numérotées et classées dans l’ordre
-chronologique de leur dépôt.
 2…
+
 Art. 52
 
 c) Etat descriptif
@@ -791,12 +809,6 @@ c) Etat descriptif
 
 a) la référence au plan,
 b) le nom local ou le nom de rue,
-16
-
-Registre foncier – L
-
-214.5.1
-
 c) la désignation des bâtiments, avec leur numéro,
 d) les remarques relatives à la mensuration parcellaire qui sont autorisées
 selon la législation sur la mensuration officielle, et
@@ -805,19 +817,28 @@ e) s’il se rapporte à un bien-fonds, la surface de celui-ci.
 distincts et permanents sont celles qui sont indiquées par les organes de la
 mensuration officielle.
 4…
+
 Art. 53
+
 6. Registres accessoires
+
 Le règlement d’exécution peut prévoir la tenue de registres accessoires.
+16
+
+214.5.1
+
+Registre foncier – L
+
 Art. 53a
 
 7. Consultation par Internet
 
 1…
 1bis Chacun a le droit d'apprendre, directement par Internet, qui est inscrit
-
 comme propriétaire d'un immeuble au registre foncier et d'accéder à l'état
 descriptif de cet immeuble.
 2 Le règlement d’exécution fixe les modalités d’un tel traitement.
+
 CHAPITRE 2
 Opérations au registre foncier
 Art. 54
@@ -829,67 +850,61 @@ l’usage public sont immatriculés au registre foncier.
 2 Toutefois, le règlement d’exécution peut prévoir des exceptions pour les
 routes cantonales, les routes communales et les ruisseaux peu importants.
 3 ...
+
 Art. 55
-
 b) Parts de propriété par étages
-
 L’attestation officielle visée par l’article 68 al. 2 ORF est délivrée par le
 préfet.
-Art. 55a
-
-1bis. Droits de gage collectifs
-
+Art. 55a 1bis. Droits de gage collectifs
 Le titre d’une cédule hypothécaire constituée comme gage collectif sur
 plusieurs immeubles situés dans différents arrondissements est établi par le
 conservateur ou la conservatrice requis-e (art. 61 al. 1).
+Art. 55b
+
+1ter. Hypothèques légales
+
+1 La présentation des hypothèques légales est identique à celle des gages
+
+conventionnels.
+Lorsque ces hypothèques ont un rang préférable
+conventionnels, le rang est indiqué comme il suit : « rang 0 ».
+
+2
+
+aux gages
+
+Art. 55c 1quater. Titres cancellés
+Les titres cancellés ou radiés qui ne sont pas remis à l’ayant droit (art. 152
+al. 3 et 4 ORF) sont détruits.
 
 17
 
 Registre foncier – L
 
-Art. 55b
-
 214.5.1
 
-1ter. Hypothèques légales
-
-1 La présentation des hypothèques légales est identique à celle des gages
-conventionnels.
-2 Lorsque ces hypothèques ont un rang préférable aux gages
-conventionnels, le rang est indiqué comme il suit : « rang 0 ».
-
-Art. 55c
-
-1quater. Titres cancellés
-
-Les titres cancellés ou radiés qui ne sont pas remis à l’ayant droit (art. 152
-al. 3 et 4 ORF) sont détruits.
 Art. 56
-
 2. Inscriptions provisoires
-
 Le président ou la présidente du tribunal d’arrondissement statue sur les
 demandes d’inscriptions provisoires au registre foncier.
 Art. 57
-
 3. Avis
-
 Les avis du Service adressés après chaque opération sont déterminés par le
 règlement d’exécution, sous réserve de ceux qui sont prévus par le droit
 fédéral.
 Art. 58
+
 4. Attestations
+
+1
+
 Sur demande d’une partie, le Service indique brièvement sur une ou
 plusieurs copies de la pièce justificative la date et l’objet des opérations
 survenues.
 2 Lorsque l’expédition a été produite sous forme électronique, cette
 indication est fournie par voie électronique (art. 38 let. b ch. 2 ORF).
-1
-
 Art. 59
-
 5. Rectifications
-
 Le ou la juge compétent-e au sens des articles 976b et 977 CC est le
 président ou la présidente du tribunal d’arrondissement.
 Art. 59a
@@ -899,30 +914,38 @@ a) Principes
 1 Les acquisitions de propriété immobilière sont publiées dans la Feuille
 officielle.
 2 Ne sont pas publiées, outre les acquisitions faites par voie de succession,
+
 a) les acquisitions de biens-fonds non bâtis d’une surface inférieure à 50
 m2 pour les terrains à bâtir et à 1000 m2 pour les autres terrains,
 b) les acquisitions de biens-fonds opérées en vertu d’actes authentiques
 instrumentés par les géomètres ou les conservateurs ou conservatrices,
 et
+c) les acquisitions de parts de copropriété ou de propriété par étages
+d’importance minime, notamment lorsque ces parts ne confèrent à leur
+titulaire que l’utilisation d’une place de stationnement, d’un garage,
+d’une cave ou d’un local analogue.
+Art. 59b
+
+b) Procédure
+
+1 La réquisition d’inscription des actes notariés translatifs de propriété qui
+
+doivent être publiés est accompagnée d’une déclaration contenant les
+éléments de la publication. La Direction établit une formule en vue de cette
+déclaration.
 18
 
 Registre foncier – L
 
 214.5.1
 
-c) les acquisitions de parts de copropriété ou de propriété par étages
-d’importance minime, notamment lorsque ces parts ne confèrent à leur
-titulaire que l’utilisation d’une place de stationnement, d’un garage,
-d’une cave ou d’un local analogue.
-Art. 59b b) Procédure
-1 La réquisition d’inscription des actes notariés translatifs de propriété qui
-doivent être publiés est accompagnée d’une déclaration contenant les
-éléments de la publication. La Direction établit une formule en vue de cette
-déclaration.
 2 Si cette déclaration n’est pas produite, le conservateur ou la conservatrice
+
 suspend la réquisition qui doit être complétée dans un délai de dix jours. A
 défaut, l’acte est rejeté.
+
 3 Pour le reste, la procédure est définie par le règlement d’exécution.
+
 CHAPITRE 3
 Conditions des opérations au registre foncier
 Art. 60
@@ -932,43 +955,28 @@ a) Langue
 Le conservateur ou la conservatrice peut accepter une réquisition dans
 l’autre langue officielle du canton.
 Art. 61
-
 b) Réquisitions d’inscription de gage collectif
-
 1 Lorsqu’un gage collectif doit grever des immeubles situés dans plusieurs
-
 arrondissements, le conservateur ou la conservatrice requis-e (art. 110 al. 2
 ORF) provoque d’office l’inscription des droits de gages dans les autres
 arrondissements (art. 110 al. 4 ORF).
 2 Pour tous les immeubles, la date de l’inscription est celle de la première
 réquisition.
 Art. 62
-
 c) Réquisitions liées aux actes authentiques
-
 1 Les personnes ayant qualité pour dresser les actes authentiques requièrent
-
 l’inscription des actes qu’elles reçoivent.
 2 ...
+
 Art. 63
 
 2. Titre
 a) Langue
 
 …
-
-19
-
-Registre foncier – L
-
 Art. 64
-
-214.5.1
-
 b) Actes notariés, actes d’autorités
-
 1 A titre exceptionnel, le conservateur ou la conservatrice peut exiger la
-
 production d’une copie vidimée des pièces annexées à la minute
 (procurations, autorisations, etc.).
 2 Lorsque l’acte dont l’inscription est requise emporte modification,
@@ -976,16 +984,23 @@ division ou réunion de biens-fonds, ou immatriculation ou modification
 d’un droit distinct et permanent de superficie sur un immeuble, le verbal
 établi conformément à la législation sur la mensuration officielle est joint à
 l’expédition destinée au Service.
+
+19
+
+Registre foncier – L
+
+214.5.1
+
 3 Les réquisitions, autorisations et autres déclarations faites par les autorités
+
 doivent être signées et munies des sceaux officiels.
+
 Art. 65
-
 c) Actes sous seing privé
-
 1 Les actes sous seing privé doivent être produits en original ou en copie
-
 certifiée conforme.
 2…
+
 Art. 66
 
 3. Décisions d’irrecevabilité et rejets
@@ -1007,13 +1022,6 @@ Art. 67
 1. Représentation
 1 La personne qui recourt peut agir personnellement ou se faire représenter
 par :
-
-20
-
-Registre foncier – L
-
-214.5.1
-
 a) les notaires ou les personnes autorisées à exercer la profession d’avocat
 dans le canton, ou
 b) les géomètres officiels qui ont instrumenté les actes dont les
@@ -1023,6 +1031,13 @@ réquisitions d’inscription ont été rejetées ou déclarées irrecevables.
 surveillance délégué à l’instruction de la cause (ci-après : la personne
 déléguée à l’instruction) lui fixe un bref délai pour produire une
 procuration, sous peine d’irrecevabilité.
+
+20
+
+Registre foncier – L
+
+214.5.1
+
 Art. 68
 2. Calcul des délais
 1 Le délai de recours commence à courir le lendemain du jour de la
@@ -1037,13 +1052,11 @@ délai.
 5 La restitution du délai a lieu conformément à la législation relative à la
 procédure pour les recours administratifs.
 Art. 69
-
 3. Forme
-
 1 Le recours s’exerce par l’envoi ou par le dépôt au siège de l’Autorité de
-
 surveillance d’un mémoire en trois exemplaires.
 2 Le mémoire contient notamment :
+
 a) la désignation de la décision attaquée,
 b) les conclusions,
 c) les motifs à l’appui du recours,
@@ -1054,31 +1067,24 @@ de la réquisition, sont jointes au mémoire.
 4 Si les exigences relatives à la forme ou au contenu du mémoire ne sont
 pas respectées, la personne déléguée à l’instruction fixe à la personne qui
 recourt, sous peine d’irrecevabilité, un bref délai pour qu’il y soit remédié.
+Art. 70
+4. Avance de frais
+1 La personne déléguée à l’instruction invite la personne qui recourt à
+fournir, dans un délai déterminé, une avance en garantie des frais présumés.
+2 Sur requête, elle peut prolonger ce délai.
+3 Si l’avance n’est pas fournie dans le délai fixé, le recours est déclaré
+
+irrecevable.
 
 21
 
 Registre foncier – L
 
-Art. 70
-
 214.5.1
 
-4. Avance de frais
-
-1
-
-La personne déléguée à l’instruction invite la personne qui recourt à
-fournir, dans un délai déterminé, une avance en garantie des frais présumés.
-2 Sur requête, elle peut prolonger ce délai.
-3 Si l’avance n’est pas fournie dans le délai fixé, le recours est déclaré
-irrecevable.
 Art. 71
-
 5. Observations
-
-1
-
-Un exemplaire du recours est transmis au conservateur ou à la
+1 Un exemplaire du recours est transmis au conservateur ou à la
 conservatrice dont la décision est attaquée ou la gestion critiquée ; celui-ci
 ou celle-ci fait parvenir à la personne déléguée à l’instruction :
 a) ses observations,
@@ -1090,35 +1096,28 @@ seraient touchés par l’admission du recours.
 personnes dont les intérêts seraient atteints par l’admission du recours sont
 invitées à se déterminer sur celui-ci.
 Art. 72
-
 6. Instruction et procédure
-
 1 La personne déléguée à l’instruction procède aux mesures d’instruction
-
 nécessaires pour statuer sur le recours.
 2 L’Autorité de surveillance statue sans débats et peut, par une décision
 sommairement motivée, rejeter un recours à l’évidence mal fondé.
 3 La décision peut être prise par voie de circulation, à moins que la
 discussion ne soit requise par l’un des membres.
+Art. 72a
 
-Art. 72a 7. Prononcé présidentiel
+7. Prononcé présidentiel
+
 1 Le président ou la présidente de l’Autorité de surveillance est compétent-e
+
 pour :
+
 a) écarter un recours manifestement irrecevable ;
 b) prononcer le classement des procédures devenues sans objet par suite
 de retrait du recours ou pour une autre raison.
 2 Le prononcé présidentiel peut être sommairement motivé.
 
-22
-
-Registre foncier – L
-
 Art. 73
-
-214.5.1
-
 8. Effet de la décision
-
 Si le recours est admis, l’Autorité de surveillance annule la décision
 attaquée et ordonne au conservateur ou à la conservatrice de procéder aux
 mesures nécessaires.
@@ -1130,6 +1129,12 @@ Art. 74
 
 a) à la personne qui recourt,
 b) au conservateur ou à la conservatrice concerné-e,
+22
+
+Registre foncier – L
+
+214.5.1
+
 c) aux personnes intéressées qui ont été appelées à présenter leurs
 observations, et
 d) en cas de rejet d’un recours tendant à une opération au registre foncier,
@@ -1137,11 +1142,8 @@ aux autres personnes intéressées.
 2 L’Autorité de surveillance assure, sous une forme neutre, la publicité de
 ses décisions.
 Art. 75
-
 10. Frais
-
 1 En cas de rejet ou d’irrecevabilité, la personne qui recourt supporte en
-
 règle générale les frais de procédure. Une indemnité équitable en faveur des
 personnes qui ont présenté leurs observations et qui l’ont demandée peut
 également être mise à la charge de la personne qui recourt ; l’article 139 du
@@ -1151,8 +1153,10 @@ circonstances le justifient, allouer, sur demande, à la personne qui recourt
 une indemnité équitable, qui est à la charge de l’Etat.
 3 Les frais de procédure sont arrêtés dans le règlement d’exécution.
 4 Les décisions de l’Autorité de surveillance fixant le montant des frais
+
 peuvent faire l’objet d’une réclamation préalable auprès de celle-ci, lorsque
 seule cette partie de la décision est contestée.
+
 CHAPITRE 4a
 Recours au Tribunal cantonal
 Art. 75a
@@ -1160,11 +1164,6 @@ Art. 75a
 d’une cour d’appel du Tribunal cantonal.
 2 La procédure est régie par le code de procédure et de juridiction
 administrative ; l’article 67 de la présente loi est toutefois applicable.
-23
-
-Registre foncier – L
-
-214.5.1
 
 CHAPITRE 5
 Emoluments
@@ -1173,8 +1172,16 @@ Art. 76
 1. Montants
 a) Emoluments proportionnels
 aa) Cas
+
 1 Des émoluments proportionnels sont perçus
+
 a) en cas de transfert de propriété
+23
+
+Registre foncier – L
+
+214.5.1
+
 1. entre vifs (vente, échange, donation, abandon de biens, partage,
 fusion de sociétés, etc.), ou
 2. pour cause de mort, à titre de legs ;
@@ -1186,13 +1193,17 @@ de titulature (changement de nom par suite de mariage, changement de
 raison sociale, etc.) ne donnent pas lieu à la perception d’émoluments
 proportionnels.
 Art. 77
+
 bb) Calcul
+
 1 Les émoluments proportionnels sont calculés
+
 a) pour les transferts de propriété : sur le prix ou, à défaut de prix, sur la
 valeur des immeubles exprimée dans l’acte, mais, au minimum, sur la
 valeur fiscale ; et
 b) pour les droits de gage : sur le montant garanti par le gage.
 2 Ils sont fixés
+
 a) pour la valeur jusqu’à 200 000 francs : à 1,5‰, et
 b) pour la valeur supérieure à 200 000 francs : à 1‰.
 3 Les montants sur lesquels les émoluments proportionnels sont perçus sont
@@ -1203,6 +1214,17 @@ la plus élevée.
 5 Pour chaque cas soumis à prélèvement, le montant ne dépassera pas le
 maximum fixé par le Conseil d’Etat conformément au principe de la
 proportionnalité.
+6 Le service chargé de l’administration des impôts directs 1) communique
+sur demande les éléments nécessaires au calcul des émoluments. Ces
+données peuvent être rendues accessibles au moyen d’une procédure
+d’appel électronique.
+1) Actuellement : Service cantonal des contributions.
+
+Art. 78
+b) Emoluments fixes
+1 Des émoluments fixes sont perçus pour les opérations au registre foncier,
+même dans les cas où un émolument proportionnel est dû.
+2…
 
 24
 
@@ -1210,31 +1232,12 @@ Registre foncier – L
 
 214.5.1
 
-6 Le service chargé de l’administration des impôts directs 1) communique
-
-sur demande les éléments nécessaires au calcul des émoluments. Ces
-données peuvent être rendues accessibles au moyen d’une procédure
-d’appel électronique.
-1) Actuellement : Service cantonal des contributions.
-
-Art. 78
-
-b) Emoluments fixes
-
-1 Des émoluments fixes sont perçus pour les opérations au registre foncier,
-
-même dans les cas où un émolument proportionnel est dû.
-2…
 Art. 79
-
 2. Débiteur ou débitrice
-
 Les émoluments sont dus par la personne qui bénéficie du service ou de
 l’opération au registre foncier.
 Art. 80
-
 3. Perception
-
 Les émoluments sont payables dans les trente jours ; passé ce délai, il est
 dû un intérêt moratoire dont le taux correspond à celui qui est fixé en
 application de l’article 207 al. 3 de la loi du 6 juin 2000 sur les impôts
@@ -1250,13 +1253,12 @@ réclamations sont adressées par écrit au Service, dans les trente jours qui
 suivent la date de la réception du bordereau des émoluments.
 2 Le Service statue sur les réclamations.
 3 Sauf en cas d’admission immédiate d’une réclamation orale, la décision
+
 du Service est communiquée par écrit ; dans les autres cas, elle est
 communiquée avec accusé de réception, indication des motifs ainsi que de
 l’autorité et du délai de recours.
 Art. 82
-
 b) Recours
-
 Les décisions prises sur réclamation sont sujettes à recours au Tribunal
 cantonal.
 Art. 83
@@ -1264,19 +1266,16 @@ Art. 83
 c) Effets
 
 …
+Art. 83a 5. Hypothèque légale
+Les émoluments sont garantis par une hypothèque légale sans inscription
+(art. 73 LACC).
 
 25
 
 Registre foncier – L
 
-Art. 83a
-
 214.5.1
 
-5. Hypothèque légale
-
-Les émoluments sont garantis par une hypothèque légale sans inscription
-(art. 324 LACC).
 TITRE QUATRIÈME
 Dispositions transitoires et finales
 CHAPITRE PREMIER
@@ -1290,6 +1289,7 @@ Art. 94a
 sous forme de fiches font l’objet d’une informatisation dans les dix ans qui
 suivent cette date.
 2 La procédure est définie dans le règlement d’exécution.
+
 Ib. Opérations électroniques
 Art. 94b
 Le Conseil d’Etat détermine la date à partir de laquelle les opérations
@@ -1302,28 +1302,25 @@ a) Principe
 1 Si, au moment de l’entrée en vigueur de la présente loi, une disposition du
 règlement d’exécution prise en application de l’article 47 rend nécessaire la
 traduction des registres d’une commune, cette traduction a lieu
-
-26
-
-Registre foncier – L
-
-214.5.1
-
 a) pour les communes ou parties de communes où les cadastres cantonaux
 sont encore en vigueur, lorsque la procédure d’établissement du registre
 foncier fédéral est entreprise, et
 b) dans les autres cas, lorsque le Conseil d’Etat l’ordonne, après s’être
 entendu avec l’autorité communale concernée, notamment quant au
 partage des frais.
+26
+
+Registre foncier – L
+
+214.5.1
+
 2 La Direction désigne un traducteur ou une traductrice, sur la proposition
+
 de l’Autorité de surveillance.
+
 Art. 96
-
 b) Procédure
-
-1
-
-Lorsque la traduction est effectuée à l’occasion d’une procédure
+1 Lorsque la traduction est effectuée à l’occasion d’une procédure
 d’établissement du registre foncier fédéral, elle a lieu en même temps que
 la préparation des reconnaissances (art. 17 à 22 ; art. 39) ; dans ce cas, elle
 fait également l’objet de l’enquête du registre foncier fédéral (art. 28 à 34)
@@ -1355,31 +1352,24 @@ qui sont faites au registre foncier fédéral ; cependant, les tierces personnes
 ne peuvent se fier à l’inexistence de droits non inscrits, à l’exclusion de
 ceux qui, sous l’ancien droit déjà, devaient être inscrits pour être
 opposables aux tierces personnes.
+Art. 99
+bb) Cadastre
+1 Le cadastre contient, par propriétaire, un folio qui indique le ou les
+immeubles qui lui appartiennent.
+2 Le folio précise, pour chaque immeuble,
+
+a) l’état descriptif,
 27
 
 Registre foncier – L
 
-Art. 99
-
 214.5.1
 
-bb) Cadastre
-
-1
-
-Le cadastre contient, par propriétaire, un folio qui indique le ou les
-immeubles qui lui appartiennent.
-2 Le folio précise, pour chaque immeuble,
-a) l’état descriptif,
 b) les servitudes,
 c) les annotations, et
 d) les mentions.
-Art. 100
-
-cc) Registre hypothécaire et casier
-
+Art. 100 cc) Registre hypothécaire et casier
 1 Le registre hypothécaire contient les indications relatives aux droits de
-
 gage ; il sert également de registre des titulaires des droits de gage.
 2 Le casier contient, pour chaque immeuble, sous une numérotation
 continue des articles,
@@ -1399,19 +1389,9 @@ reliés
 …
 CHAPITRE 2
 Dispositions finales
-Art. 102
-
-1. Abrogation
-
+Art. 102 1. Abrogation
 Le décret du 5 juillet 1848 concernant le contrôle des hypothèques est
 abrogé.
-
-28
-
-Registre foncier – L
-
-214.5.1
-
 Art. 103
 
 2. Modifications
@@ -1425,13 +1405,22 @@ b) Loi sur le notariat
 
 La loi du 20 septembre 1967 sur le notariat est modifiée comme suit :
 ...
+28
+
+Registre foncier – L
+
 Art. 105
+
+214.5.1
 
 c) Loi sur le domaine public
 
 La loi du 4 février 1972 sur le domaine public est modifiée comme suit :
 ...
-Art. 106 3. Règlement d’exécution
+Art. 106
+
+3. Règlement d’exécution
+
 Le Conseil d’Etat arrête le règlement d’exécution de la présente loi.
 Art. 107. 4. Entrée en vigueur et exécution
 1 Le Conseil d’Etat est chargé de l’exécution de cette loi, dont il fixe la date
@@ -1449,16 +1438,15 @@ police le 3.6.1994
 police le 3.1.1996
 3. loi du 17.9.1998 : approuvée par le Département fédéral de justice et
 police le 11.12.1998
+4. loi du 7.10.2003 : approuvée par le Département fédéral de justice et
+police le 22.12.2003
+5. loi du 8.9.2011 : approuvée par le Département fédéral de justice et
+police le 21.12.2011
 
 29
 
 Registre foncier – L
 
 214.5.1
-
-4. loi du 7.10.2003 : approuvée par le Département fédéral de justice et
-police le 22.12.2003
-5. loi du 8.9.2011 : approuvée par le Département fédéral de justice et
-police le 21.12.2011
 
 30
