@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/348"
 title: "Ordinanza del 19 maggio 2010 sulla sicurezza dei prodotti (OSPro)"
 short: "OSPro"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-348-20100701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/348/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-348-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla sicurezza dei prodotti
 930.111
 
 (OSPro)
-del 19 maggio 2010 (Stato 1° luglio 2010)
+del 19 maggio 2010 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoverso 1, 7, 9 e 14 capoverso 1 della legge federale
@@ -397,9 +397,9 @@ all’Ufficio svizzero per la prevenzione degli infortuni (upi);
 c.
 
 alle organizzazioni specializzate designate dal Dipartimento federale
-dell’economia (DFE).
+dell’economia, della formazione e della ricerca (DEFR)15.
 
-2 Il DFE disciplina le competenze degli organi di controllo e concorda con essi
+2 Il DEFR disciplina le competenze degli organi di controllo e concorda con essi
 
 l’entità e il finanziamento delle attività di controllo.
 
@@ -407,6 +407,7 @@ l’entità e il finanziamento delle attività di controllo.
 12
 13
 14
+15
 
 6
 
@@ -414,6 +415,9 @@ RS 819.14
 RS 819.13
 RS 819.121
 RS 819.122
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 930.111
 
@@ -423,16 +427,16 @@ Art. 21
 
 Collaborazione di altre autorità e organizzazioni
 
-1 Gli organi di esecuzione della legge del 13 marzo 196415 sul lavoro vigilano,
+1 Gli organi di esecuzione della legge del 13 marzo 196416 sul lavoro vigilano,
 
 nell’ambito della loro attività, affinché i datori di lavoro utilizzino prodotti conformi
 alle prescrizioni di sicurezza.
 2 Gli organi di esecuzione notificano alla SECO e agli organi di controllo i prodotti
 
 che presentano o si presuppone presentino carenze in materia di sicurezza.
-3 Il DFE può chiedere la collaborazione di altre autorità e organizzazioni e conclude-
+3 Il DEFR può chiedere la collaborazione di altre autorità e organizzazioni e conclu-
 
-re con essi accordi in tal senso.
+dere con essi accordi in tal senso.
 4 Gli organi di controllo possono chiedere all’Amministrazione federale delle doga-
 
 ne, per un determinato periodo, informazioni sull’importazione di prodotti designati
@@ -482,7 +486,7 @@ accedere ai locali commerciali durante il normale orario di lavoro.
 
 4 Gli organi di controllo possono ordinare una verifica tecnica del prodotto se sussistono dubbi sul fatto che questi:
 
-15
+16
 
 a.
 
@@ -519,7 +523,7 @@ Art. 23
 
 Procedura degli organi di controllo
 
-La legge federale del 20 dicembre 196816 sulla procedura amministrativa si applica
+La legge federale del 20 dicembre 196817 sulla procedura amministrativa si applica
 parimenti agli organi di controllo non sottoposti al diritto pubblico.
 Art. 24
 
@@ -547,14 +551,14 @@ Art. 26
 
 Finanziamento dell’esecuzione
 
-Il DFE disciplina il finanziamento dell’esecuzione delle prescrizioni sulla sorveglianza del mercato.
+Il DEFR disciplina il finanziamento dell’esecuzione delle prescrizioni sulla sorveglianza del mercato.
 Art. 27
 
 Emolumenti
 
 Le autorità riscuotono emolumenti per:
 
-16
+17
 
 8
 
@@ -589,7 +593,7 @@ gli emolumenti secondo l’articolo 27;
 b.
 
 gli emolumenti per la designazione e i controlli di organismi di valutazione
-della conformità secondo gli articoli 24–33 OAccD17 in relazione a prodotti
+della conformità secondo gli articoli 24–33 OAccD18 in relazione a prodotti
 conformemente alla presente sezione.
 
 2 La tariffa oraria ammonta a 200 franchi.
@@ -603,7 +607,7 @@ Applicabilità dell’ordinanza generale sugli emolumenti
 1 Se
 
 la presente ordinanza non dispone altrimenti, si applicano le disposizioni
-dell’ordinanza generale dell’8 settembre 200418 sugli emolumenti (OgeEm).
+dell’ordinanza generale dell’8 settembre 200419 sugli emolumenti (OgeEm).
 
 2 Per i controlli e le decisioni degli organi di controllo secondo l’articolo 20 si applicano per analogia gli articoli 2 e 6–14 OgeEm.
 
@@ -631,8 +635,8 @@ In nome del Consiglio federale svizzero:
 La presidente della Confederazione, Doris Leuthard
 La cancelliera della Confederazione, Corina Casanova
 
-17
 18
+19
 
 RS 946.512
 RS 172.041.1
@@ -666,13 +670,13 @@ Per gli apparecchi a gas fabbricati in pezzi unici o in piccole quantità il pro
 
 B. Dispositivi di protezione individuale (DPI)
 
-19
+20
 
 10
 
 a.
 
-Per i DPI ai sensi dell’articolo 8 paragrafo 3 della direttiva CEE sui DPI19 il
+Per i DPI ai sensi dell’articolo 8 paragrafo 3 della direttiva CEE sui DPI20 il
 produttore o il suo rappresentante con sede in Svizzera può procedere personalmente alla valutazione della conformità. Per gli altri DPI, il modello deve
 essere sottoposto a un esame per la certificazione.
 
@@ -1311,14 +1315,14 @@ secondo l’allegato 1 è stata trasmessa unicamente la documentazione;
 B. Apparecchi a gas
 Per gli apparecchi a gas si applicano inoltre le seguenti disposizioni:
 
-20
+21
 
 22
 
 a.
 
 Per quanto riguarda i dispositivi ai sensi dell’articolo 1 paragrafo 1 della
-direttiva CE sugli apparecchi a gas20, la dichiarazione di conformità deve
+direttiva CE sugli apparecchi a gas21, la dichiarazione di conformità deve
 inoltre indicare le condizioni di incorporamento in un apparecchio o di montaggio, che contribuiscano al rispetto dei requisiti essenziali applicabili agli
 apparecchi terminati.
 
@@ -1403,27 +1407,27 @@ I
 Le seguenti ordinanze sono abrogate:
 1.
 
-ordinanza del 12 giugno 199521 sulla sicurezza delle installazioni e degli
+ordinanza del 12 giugno 199522 sulla sicurezza delle installazioni e degli
 apparecchi tecnici;
 
 2.
 
-ordinanza del DFE del 12 giugno 199522 sulle procedure di valutazione della
+ordinanza del DFE del 12 giugno 199523 sulle procedure di valutazione della
 conformità di apparecchi a gas e dispositivi di protezione individuale;
 
 3.
 
-ordinanza del DFE del 16 giugno 200623 concernente gli emolumenti per le
+ordinanza del DFE del 16 giugno 200624 concernente gli emolumenti per le
 installazioni e gli apparecchi tecnici.
 
 II
 Le ordinanze qui appresso sono modificate come segue:
-...24
+...25
 
-21
 22
 23
 24
+25
 
 24
 
