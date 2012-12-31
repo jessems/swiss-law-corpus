@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/251"
 title: "Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione dei gas di scarico dei motori a combustione (OSGS)"
 short: "OSGS"
 lang: "it"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20061030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20061030-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,17 +17,12 @@ dei motori a combustione
 941.242
 
 (OSGS)
-del 19 marzo 2006 (Stato 2 maggio 2006)
+del 19 marzo 2006 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale di giustizia e polizia,
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
-sulla metrologia;
-visti gli articoli 5 capoverso 2, 7 capoverso 1, 11 capoverso 2, 16 capoverso 2,
-17 capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20062
-sugli strumenti di misurazione (ordinanza sugli strumenti di misurazione);
-in esecuzione dell’Accordo del 21 giugno 19993 tra la Confederazione Svizzera
-e la Comunità europea sul reciproco riconoscimento in materia di valutazione
-della conformità,
+Il Dipartimento federale di giustizia e polizia (DFGP),
+visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 16 capoverso 2,
+17 capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del 15 febbraio 20061 sugli
+strumenti di misurazione (ordinanza sugli strumenti di misurazione),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -36,12 +31,10 @@ Art. 1
 Oggetto
 
 La presente ordinanza disciplina:
-a.
-
-i requisiti degli strumenti di misurazione delle frazioni di gas di scarico di
-motori con accensione comandata e degli strumenti di misurazione del fumo
-di motori ad autoaccensione;
-
+a.3 i requisiti degli strumenti di misurazione delle frazioni di gas di scarico di
+motori con accensione comandata, degli strumenti di misurazione del fumo
+diesel di motori ad autoaccensione e degli strumenti di misurazione delle
+nanoparticelle dei motori a combustione;
 b.
 
 le procedure per l’immissione di tali strumenti sul mercato;
@@ -55,49 +48,51 @@ Art. 2
 Campo d’applicazione
 
 La presente ordinanza si applica agli strumenti destinati alla misurazione delle
-frazioni di gas di scarico e agli strumenti destinati alla misurazione del fumo diesel,
-utilizzati per:
+frazioni di gas di scarico, agli strumenti destinati alla misurazione del fumo diesel e
+agli strumenti destinati alla misurazione delle nanoparticelle, utilizzati per:4
+a.
+
+la manutenzione del sistema antinquinamento da parte di aziende conformemente all’articolo 35 dell’ordinanza del 19 giugno 19955 concernente le
+esigenze tecniche per i veicoli stradali (OETV);
 
 RU 2006 1599
 1
-RS 941.20
-2
 RS 941.210
+2
+Nuovo testo giusta il n. I 14 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 3
-RS 0.946.526.81
+Nuovo testo giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371).
+4
+Nuovo testo giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371).
+5
+RS 741.41
 
 1
 
 941.242
-
-Commercio
-
-a.
-
-la manutenzione del sistema antinquinamento da parte di aziende conformemente all’articolo 35 dell’ordinanza del 19 giugno 19954 concernente le
-esigenze tecniche per i veicoli stradali (OETV);
-
 b.
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 i controlli successivi dei gas di scarico da parte delle autorità d’immatricolazione conformemente all’articolo 36 dell’OETV e i controlli successivi dei gas di scarico da parte della polizia;
 
-c.
-
-i controlli periodici o i controlli successivi dei gas di scarico conformemente
-alle disposizioni d’esecuzione previste al numero 16.1 dell’ordinanza del
-13 dicembre 19935 sulle prescrizioni in materia di gas di scarico dei motori
-di battelli nelle acque svizzere;
-
+c.6 i controlli periodici e i controlli successivi dei gas di scarico conformemente
+all’ordinanza del 13 dicembre 19937 sulle prescrizioni in materia di gas di
+scarico dei motori di battelli nelle acque svizzere e alle disposizioni esecutive del 9 gennaio 20098 dell’ordinanza sulle prescrizioni in materia di gas di
+scarico dei motori di battelli nelle acque svizzere;
 d.
 
 la manutenzione del sistema antinquinamento o i controlli periodici dei gas
 di scarico conformemente all’articolo 13.11a capoverso 7 dell’ordinanza del
-17 gennaio 19766 concernente la navigazione sul lago di Costanza;
+17 gennaio 19769 concernente la navigazione sul lago di Costanza;
 
-e.
-
-la determinazione di valori di riferimento da parte delle autorità d’immatricolazione.
-
+e.10 i controlli e le misurazioni delle emissioni conformemente all’articolo 13
+dell’ordinanza del 16 dicembre 198511 contro l’inquinamento atmosferico
+(OIAt) effettuati sulle macchine di cantiere;
+f.12 la determinazione di valori di riferimento da parte delle autorità d’immatricolazione.
 Art. 3
 
 Definizioni
@@ -113,7 +108,39 @@ presente;
 b.
 
 strumento di misurazione del fumo diesel: strumento di misurazione che serve a determinare il valore di punta dell’opacità visiva in una corrente parziale del gas di scarico di un motore ad autoaccensione, in accelerazione libera,
-al regime minimo e a un regime prestabilito.
+al regime minimo e a un regime prestabilito;
+
+c. 13 strumento di misurazione delle nanoparticelle dei motori a combustione:
+strumento di misurazione che serve a determinare la concentrazione numerica di nanoparticelle in una corrente parziale del gas di scarico di un motore
+a combustione.
+
+6
+7
+8
+9
+10
+11
+12
+13
+
+2
+
+Nuovo testo giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371).
+RS 747.201.3
+RS 747.201.31
+RS 747.223.1
+Nuovo testo giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371).
+RS 814.318.142.1
+Introdotta dal n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371).
+Introdotta dal n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371).
+
+Strumenti di misurazione dei gas di scarico dei motori a combustione
+
+941.242
 
 Sezione 2: Strumenti di misurazione delle frazioni di gas di scarico
 Art. 4
@@ -123,22 +150,7 @@ Requisiti essenziali
 Gli strumenti di misurazione delle frazioni di gas di scarico devono soddisfare i
 requisiti essenziali di cui all’allegato 1 dell’ordinanza sugli strumenti di misurazione
 e all’allegato 1 della presente ordinanza.
-
-4
-5
-6
-
-2
-
-RS 741.41
-RS 747.201.3
-RS 747.223.1
-
-Strumenti di misurazione dei gas di scarico dei motori a combustione
-
 Art. 5
-
-941.242
 
 Procedure per l’immissione sul mercato
 
@@ -167,6 +179,9 @@ Procedure per il mantenimento della stabilità di misurazione
 
 Gli strumenti di misurazione delle frazioni di gas di scarico devono essere sottoposti
 alle seguenti procedure per il mantenimento della stabilità di misurazione:
+
+14
+
 a.
 
 la verificazione successiva conformemente all’allegato 7 numero 1 dell’ordinanza sugli strumenti di misurazione e all’allegato 3 numero 1 della presente
@@ -174,15 +189,23 @@ ordinanza, eseguite ogni anno da un ufficio cantonale di verificazione;
 
 b.
 
-la revisione conformemente all’allegato 7 numero 7 dell’ordinanza sugli
-strumenti di misurazione e all’allegato 3 numero 2 della presente ordinanza,
-eseguite almeno una volta l’anno da una persona competente; e
+la manutenzione14 conformemente all’allegato 7 numero 7 dell’ordinanza
+sugli strumenti di misurazione e all’allegato 3 numero 2 della presente ordinanza, eseguite almeno una volta l’anno da una persona competente; e
 
 c.
 
 la regolazione conformemente all’allegato 7 numero 8 dell’ordinanza sugli
 strumenti di misurazione e all’allegato 3 numero 3 della presente ordinanza,
 eseguite almeno una volta l’anno da una persona competente.
+
+Nuovo termine giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371). Di detta mod. è tenuto conto in tutto il presente testo.
+
+3
+
+941.242
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Sezione 3: Strumenti di misurazione del fumo diesel
 Art. 7
@@ -204,12 +227,6 @@ Procedure per il mantenimento della stabilità di misurazione
 
 Gli strumenti di misurazione del fumo diesel devono essere sottoposti alle seguenti
 procedure per il mantenimento della stabilità di misurazione:
-3
-
-941.242
-
-Commercio
-
 a.
 
 la verificazione successiva conformemente all’allegato 7 numero 1 dell’ordinanza sugli strumenti di misurazione e all’allegato 3 numero 1 della presente
@@ -217,9 +234,70 @@ ordinanza, eseguite ogni anno da un ufficio cantonale di verificazione; e
 
 b.
 
-la revisione conformemente all’allegato 7 numero 7 dell’ordinanza sugli
-strumenti di misurazione e all’allegato 3 numero 2 della presente ordinanza,
-eseguite almeno una volta l’anno da una persona competente.
+la manutenzione conformemente all’allegato 7 numero 7 dell’ordinanza sugli strumenti di misurazione e all’allegato 3 numero 2 della presente ordinanza, eseguite almeno una volta l’anno da una persona competente.
+
+Sezione 3a:15
+Strumenti di misurazione delle nanoparticelle dei motori a combustione
+Art. 9a
+
+Requisiti essenziali
+
+Gli strumenti di misurazione delle nanoparticelle dei motori a combustione devono
+soddisfare i requisiti essenziali di cui all’allegato 1 dell’ordinanza sugli strumenti di
+misurazione e all’allegato 4 lettera B numeri 1–5 della presente ordinanza.
+Art. 9b
+
+Procedure per l’immissione sul mercato
+
+La conformità degli strumenti di misurazione delle nanoparticelle dei motori a
+combustione ai requisiti essenziali secondo l’articolo 9a è valutata e attestata secondo le seguenti procedure che figurano nell’allegato 2 dell’ordinanza sugli strumenti
+di misurazione:
+
+15
+
+4
+
+a.
+
+esame del tipo (modulo B); e
+
+b.
+
+dichiarazione di conformità al tipo basata sulla verifica del prodotto
+(modulo F).
+
+Introdotta dal n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371).
+
+Strumenti di misurazione dei gas di scarico dei motori a combustione
+
+Art. 9c
+
+941.242
+
+Procedure per il mantenimento della stabilità di misurazione
+
+Gli strumenti di misurazione delle nanoparticelle dei motori a combustione devono
+essere sottoposti alle seguenti procedure per il mantenimento della stabilità di misurazione:
+a.
+
+la verificazione successiva conformemente all’allegato 7 numero 1 dell’ordinanza sugli strumenti di misurazione e all’allegato 4 lettera B numero 6 della
+presente ordinanza, eseguite ogni anno dall’Istituto federale di metrologia o
+da un laboratorio di verificazione legittimato; e
+
+b.
+
+la manutenzione conformemente all’allegato 7 numero 7 dell’ordinanza
+sugli strumenti di misurazione e all’allegato 4 lettera B numero 6 della
+presente ordinanza, eseguita almeno una volta l’anno da una persona competente.
+
+Art. 9d
+
+Marcature
+
+Gli strumenti di misurazione delle nanoparticelle dei motori a combustione devono
+essere munite della marcatura di conformità e della marcatura metrologica prescritte
+nell’allegato 5.
 
 Sezione 4: Obblighi dell’utilizzatore
 Art. 10
@@ -235,17 +313,28 @@ dell’osservanza delle istruzioni del fabbricante relative alla manutenzione
 dello strumento.
 
 Sezione 5: Errori massimi tollerati in caso di controlli
-Art. 11
+Art. 1116
 In caso di contestazione ai sensi dell’articolo 29 capoverso 1 dell’ordinanza sugli
-strumenti di misurazione o in occasione dei controlli ufficiali fuori della verificazione, si applicano gli errori massimi tollerati di cui agli allegati 1 e 2 della presente
-ordinanza.
+strumenti di misurazione o in occasione dei controlli ufficiali fuori della verificazione, si applicano gli errori massimi tollerati di cui agli allegati 1, 2 e 4 della
+presente ordinanza.
+
+16
+
+Nuovo testo giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371).
+
+5
+
+941.242
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Sezione 6: Disposizioni finali
 Art. 12
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 20 ottobre 19937 sugli strumenti di misura dei gas di scarico dei
+L’ordinanza del 20 ottobre 199317 sugli strumenti di misura dei gas di scarico dei
 motori a combustione è abrogata.
 Art. 13
 
@@ -256,16 +345,6 @@ Disposizioni transitorie
 misurazione del fumo diesel che sono stati sottoposti alla verificazione prima
 dell’entrata in vigore della presente ordinanza possono essere sottoposti alla verificazione successiva. In occasione della verificazione successiva tali strumenti devono
 rispettare gli errori massimi tollerati secondo le disposizioni previgenti.
-7
-
-4
-
-[RU 1993 2985, 1998 1796 art. 1 n. 23]
-
-Strumenti di misurazione dei gas di scarico dei motori a combustione
-
-941.242
-
 2 Gli strumenti di misurazione delle frazioni di gas di scarico e gli strumenti di
 misurazione del fumo diesel che sono stati ammessi secondo il diritto previgente
 possono ancora essere immessi sul mercato e sottoposti alla verificazione iniziale
@@ -279,12 +358,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 30 ottobre 2006.
 
-5
+17
+
+6
+
+[RU 1993 2985, 1998 1796 art. 1 n. 23]
+
+Strumenti di misurazione dei gas di scarico dei motori a combustione
 
 941.242
-
-Commercio
-
 Allegato 1
 (art. 4)
 
@@ -302,7 +384,7 @@ biossido di carbonio (CO2), l’ossigeno (O2) e gli idrocarburi (HC).
 Il tenore in idrocarburi è espresso come concentrazione di n-esano (C6H14);
 la misurazione è eseguita con tecniche di assorbimento a infrarossi.
 Le frazioni volumetriche del CO, del CO2 e dell’O2 sono espresse in percentuale (% vol), mentre la frazione volumetrica degli HC in parti per milione
-(ppm vol)8.
+(ppm vol)18.
 Parametro lambda
 È un valore non dimensionale rappresentativo dell’efficienza di combustione
 in un motore in termini di rapporto aria/carburante nei gas di scarico. È
@@ -311,19 +393,19 @@ Il parametro lambda è calcolato da strumenti di misurazione delle frazioni di
 gas di scarico a partire dalle frazioni volumetriche dei componenti dei gas di
 scarico.
 
-8
-
-6
+18
 
 Nella presente O le quantità percentuali e le frazioni volumetriche di sostanze sono
 considerate equivalenti.
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+7
+
+941.242
 
 B
 1
 
-941.242
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Requisiti metrologici
 Classi di strumenti
@@ -388,16 +470,16 @@ Gli errori massimi tollerati sono definiti come segue:
 
 3.1
 
+8
+
 Per ciascuna frazione misurata, il valore massimo ammesso dello scarto in
 condizioni di funzionamento nominali conformemente all’allegato 1 numero
 1.1 dell’ordinanza sugli strumenti di misurazione è il maggiore dei due valori riportati nella tabella 2. I valori assoluti sono espressi in % vol o in ppm
 vol; i valori in % sono percentuali del valore reale.
 
-7
-
 941.242
 
-Commercio
+Strumenti di misurazione dei gas di scarico dei motori a combustione
 
 Errori massimi tollerati
 
@@ -445,7 +527,7 @@ frazione di O2
 
 Gli errori massimi tollerati nel calcolo del parametro lambda sono dello
 0,3 %. Per il calcolo del valore reale convenzionale si ricorre alla formula
-che figura nell’allegato 1 sezione 5.3.7.3 della Direttiva 98/69/CE9 del Parlamento europeo e del Consiglio relativa alle misure da adottare contro
+che figura nell’allegato 1 sezione 5.3.7.3 della Direttiva 98/69/CE19 del Parlamento europeo e del Consiglio relativa alle misure da adottare contro
 l’inquinamento atmosferico da emissioni dei veicoli a motore, che modifica
 la Direttiva 70/220/CEE del Consiglio. A tale scopo sono utilizzati i valori
 indicati dallo strumento di misurazione.
@@ -500,15 +582,15 @@ HC
 * 0,01 % vol per valori del misurando inferiori o pari al 4 % vol, altrimenti 0,1 % vol.
 
 Il parametro lambda va indicato con una risoluzione di 0,001.
-9
-
-8
+19
 
 GUCE n. L 350 del 28.12.1998 pag. 17.
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+9
 
 941.242
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 5.2
 
@@ -566,15 +648,15 @@ del canale di ossigeno dovuta a usura o danneggiamento della linea di connession
 
 Se uno strumento di misurazione delle frazioni di gas di scarico può essere
 impiegato per diversi carburanti come benzina o gas liquefatto, deve essere
-possibile scegliere il coefficiente adeguato per il calcolo del parametro lambda in modo che non vi siano ambiguità per quanto riguarda la formula da
-impiegare.
+possibile scegliere il coefficiente adeguato per il calcolo del parametro
+lambda in modo che non vi siano ambiguità per quanto riguarda la formula
+da impiegare.
 
-9
+10
+
+Strumenti di misurazione dei gas di scarico dei motori a combustione
 
 941.242
-
-Commercio
-
 Allegato 2
 (art. 7)
 
@@ -585,12 +667,12 @@ Requisiti
 
 1.1
 
-Gli strumenti di misurazione del fumo diesel devono fornire gli stessi risultati degli opacimetri previsti per la misurazione secondo il metodo dell’accelerazione libera conformemente alla Direttiva 72/306/CEE10 e al Regolamento CEE numero 2411.
+Gli strumenti di misurazione del fumo diesel devono fornire gli stessi risultati degli opacimetri previsti per la misurazione secondo il metodo dell’accelerazione libera conformemente alla Direttiva 72/306/CEE20 e al Regolamento CEE numero 2421.
 
 1.2
 
 I requisiti relativi alla costruzione e alle caratteristiche metrologiche di uno
-strumento di misurazione del fumo diesel ai sensi dell’articolo 7 sono considerati adempiuti se lo strumento soddisfa i requisiti della norma ISO 1161412
+strumento di misurazione del fumo diesel ai sensi dell’articolo 7 sono considerati adempiuti se lo strumento soddisfa i requisiti della norma ISO 1161422
 e delle disposizioni seguenti.
 
 2
@@ -624,13 +706,11 @@ Gli strumenti di misurazione del fumo diesel devono essere muniti di una
 stampante. La trasmissione dei dati dallo strumento alla stampante deve
 essere concepita in modo che non siano possibili falsificazioni. Se il dispositivo di controllo dello strumento rileva un difetto significativo o un errore di
 
-10
+20
 
-11
+21
 
-12
-
-10
+22
 
 Direttiva 72/306/CEE del Consiglio, del 2 agosto 1972, per il ravvicinamento delle
 legislazioni degli Stati membri relative alle misure da adottare contro l’ inquinamento
@@ -641,14 +721,16 @@ Commissione economica per l’Europa (CEE): «Accordo relativo all’adozione di
 possono essere installati o utilizzati sui veicoli a motore ed alle condizioni del
 riconoscimento reciproco delle omologazioni rilasciate sulla base di tali prescrizioni»,
 appendice 23: Regolamento CEE n. 24 del 20 aprile 1986 relativo all’Accordo.
-Informazioni sul Regolamento CEE n. 24 possono essere richieste all’Ufficio federale di
-metrologia e accreditamento (METAS), 3003 Berna-Wabern.
+Informazioni sul Regolamento CEE n. 24 possono essere richieste all’Istituto federale di
+metrologia (METAS), 3003 Berna-Wabern.
 International Standard ISO 11614, «Reciprocating internal combustion compressionignition engines – Apparatus for measurement of the opacity and for the determination of
 the light absorption coefficient of the exhaust gas», edizione 1999-09-01.
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+11
 
 941.242
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 funzionamento, la stampa di documenti a carattere legale deve essere impedita.
 2.6
@@ -712,11 +794,12 @@ regimi considerati non deve essere superiore né al più alto valore di
 Alla fine della misurazione ufficiale, lo strumento di misurazione del fumo
 diesel deve stampare la ricevuta ufficiale secondo la norma ISO 11614
 numero 10.1.6 lettera f, completata con i valori misurati per il regime.
-11
+
+12
+
+Strumenti di misurazione dei gas di scarico dei motori a combustione
 
 941.242
-
-Commercio
 
 5.3
 
@@ -738,18 +821,16 @@ misurazione, tutti i componenti dello strumento di misurazione devono recare le 
 Istruzioni per l’uso e per la manutenzione
 A complemento dell’allegato 1 numero 9.3 dell’ordinanza sugli strumenti di
 misurazione, nelle istruzioni per l’uso devono figurare indicazioni:
-– sullo svolgimento di una misurazione ufficiale in conformità alla Direttiva 72/306/CEE13 o al Regolamento CEE numero 2414, in particolare
+– sullo svolgimento di una misurazione ufficiale in conformità alla Direttiva 72/306/CEE23 o al Regolamento CEE numero 2424, in particolare
 sulla preparazione del motore, sulla pulizia del tubo di scarico e sulla
 procedura per la prova in accelerazione libera;
 – se necessario, sulle classi di veicoli diesel per le quali lo strumento di
 misurazione del fumo diesel può essere utilizzato per misurazioni ufficiali;
 – se disponibili, sulle condizioni d’uso di ogni sonda prevista.
 
-13
+23
 
-14
-
-12
+24
 
 Direttiva 72/306/CEE del Consiglio, del 2 agosto 1972, per il ravvicinamento delle
 legislazioni degli Stati membri relative alle misure da adottare contro l’ inquinamento
@@ -761,13 +842,16 @@ prescrizioni tecniche uniformi applicabili ai veicoli a motore, agli accessori e
 che possono essere installati o utilizzati sui veicoli a motore ed alle condizioni del
 riconoscimento reciproco delle omologazioni rilasciate sulla base di tali prescrizioni»,
 appendice 23: Regolamento CEE n. 24 del 20 aprile 1986 relativo all’Accordo.
-Informazioni sul Regolamento CEE n. 24 possono essere richieste all’Ufficio federale di
-metrologia e accreditamento (METAS), 3003 Berna-Wabern.
+Informazioni sul Regolamento CEE n. 24 possono essere richieste all’Istituto federale di
+metrologia (METAS), 3003 Berna-Wabern.
 
-Strumenti di misurazione dei gas di scarico dei motori a combustione
+13
 
 941.242
-Allegato 3
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Allegato 325
 (art. 6 e 9)
 
 Procedure per il mantenimento della stabilità di misurazione
@@ -782,7 +866,8 @@ Verificazione successiva
 Gli strumenti di misurazione di frazioni di miscela dei gas e gli strumenti di
 misurazione del fumo diesel sono verificati nelle condizioni di funzionamento usuali. Se possibile dal profilo metrologico, l’esame va eseguito nel luogo
 d’impiego. La limitazione dell’esame a singole parti è consentita unicamente
-se motivi validi lo esigono. L’Ufficio federale di metrologia e accreditamento regola i dettagli della verificazione.
+se motivi validi lo esigono. L’Istituto federale di metrologia determina la
+procedura di verificazione successiva caso per caso, secondo il tipo di strumento di misurazione.
 
 1.2
 
@@ -820,11 +905,16 @@ firma.
 Gli strumenti speciali di misurazione e di prova utilizzati nella manutenzione
 devono essere riferibili a campioni nazionali.
 
-13
+25
+
+14
+
+Aggiornato giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371).
+
+Strumenti di misurazione dei gas di scarico dei motori a combustione
 
 941.242
-
-Commercio
 
 3
 
@@ -834,7 +924,7 @@ Regolazione
 
 La regolazione di strumenti di misurazione di frazioni di miscela dei gas
 deve essere eseguita da una persona competente mediante un campione di
-miscela di gas certificato secondo la norma ISO 3930/OIML R 9915 allegato
+miscela di gas certificato secondo la norma ISO 3930/OIML R 9926 allegato
 B (gas di taratura). Tale miscela di gas deve contenere le seguenti percentuali di sostanze: l’1,5 % di CO, l’11 % di CO2, 600 ppm di propano e il resto
 azoto.
 
@@ -852,11 +942,349 @@ HC espressa in n-esano, la frazione volumetrica di propano deve essere moltiplic
 Tale fattore è una grandezza caratteristica del valore misurato al ricettore e
 deve figurare in modo permanente e ben leggibile sullo strumento di misurazione oppure poter essere indicata facilmente.
 
-15
-
-14
+26
 
 Norme Internationale ISO 3930 – Recommandation Internationale OIML R 99,
 «Instruments de mesure des gaz d’échappement des véhicules», edizione ISO/OIML
-2000. Informazioni sulle Raccomandazioni OIML possono essere richieste all’Ufficio
-federale di metrologia e accreditamento (METAS), 3003 Berna-Wabern.
+2000. Informazioni sulle Raccomandazioni OIML possono essere richieste all’Istituto
+federale di metrologia (METAS), 3003 Berna-Wabern.
+
+15
+
+941.242
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Allegato 427
+(art. 9a e 9c)
+
+Requisiti specifici degli strumenti di misurazione
+delle nanoparticelle dei motori a combustione
+A
+
+Definizioni e spiegazioni
+Diametro di mobilità
+Diametro di una particella che, durante la misurazione eseguita in un analizzatore di mobilità secondo la norma ISO 15900:200928, presenta la stessa
+mobilità elettrica di particella di forma sferica il cui diametro è conosciuto.
+Nanoparticelle
+Componenti solidi, a base di carbone, presenti nel gas di scarico caldo del
+terminale di scarico dei motori a combustione.
+Le particelle presentano un diametro di mobilità compreso tra 20 nm e
+300 nm.
+Le frazioni condensate non sono qualificate come nanoparticelle.
+Concentrazione numerica di particelle
+Numero di nanoparticelle per unità volumetrica indicato per centimetro cubo
+(cm3).
+Efficienza E
+Quoziente della concentrazione numerica di particelle indicata e della
+concentrazione numerica di particelle misurata all’entrata dello strumento di
+misurazione.
+
+27
+28
+
+16
+
+Introdotto dal n. II dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5371).
+ISO 15900:2009, Determination of particle size distribution — Differential electrical
+mobility analysis for aerosol particles. La norma è disponibile presso l’Associazione
+svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+È inoltre consultabile gratuitamente presso l'Istituto federale di metrologia, 3003 Berna.
+
+941.242
+
+Strumenti di misurazione dei gas di scarico dei motori a combustione
+
+B
+
+Requisiti metrologici
+
+1
+
+Campo di misurazione
+
+1.1
+
+Il campo di misurazione per la concentrazione numerica di nanoparticelle si
+situa almeno tra 5 × 104 cm–3 e 5 × 106 cm–3.
+
+1.2
+
+Per valori che si situano al di fuori del campo di misurazione, lo strumento
+di misurazione deve indicare se il valore misurato è inferiore o superiore al
+campo di misurazione fissato. Se ciò non è possibile, non può essere fornito
+alcun valore.
+
+1.3
+
+La concentrazione numerica di particelle deve essere indicata per le condizioni ambientali prevalenti ad ogni singola misurazione
+
+2
+
+Condizioni di funzionamento nominali
+Le seguenti condizioni di funzionamento nominali devono essere soddisfatte:
+
+2.1
+
+Ambienti climatici, meccanici e elettromagnetici:
+– campo per la temperatura ambiente da –10 °C a 40 °C;
+– campo per la pressione ambiente da 860 hPa a 1060 hPa;
+– classe ambientale meccanica M3;
+– classe ambientale elettromagnetica E2.
+
+2.2
+
+I valori nominali delle condizioni di funzionamento elettriche indicati dal
+fabbricante fanno riferimento:
+– ai campi di tensione e di frequenza per l’alimentazione in corrente alternata;
+– ai limiti dell’alimentazione in corrente continua.
+
+3
+
+Errori massimi tollerati
+Gli errori massimi tollerati sono definiti come segue:
+a seconda della dimensione e della composizione delle particelle, lo strumento di misurazione deve mantenere per tutto il campo di misurazione
+un’efficienza E entro i valori di variazione critici di cui alla tabella 1.
+Efficienza degli strumenti di misurazione di nanoparticelle
+
+Tabella 1
+
+Diametro di mobilità
+
+Valori limite dell’efficienza E
+
+nanoparticelle 23 nm
+
+E < 50 %
+
+nanoparticelle 41 nm
+
+50 % < E
+
+nanoparticelle 80 nm
+
+70 % < E < 130 %
+
+nanoparticelle 200 nm
+
+E < 200 %
+
+goccioline di tetracontano 30 nm
+(concentrazione numerica fino a 105 cm–3)
+
+E<5%
+
+17
+
+941.242
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+4
+
+Effetti ammissibili di disturbi
+
+4.1
+
+Sono considerati disturbi:
+– le nanoparticelle di diametro inferiore a 20 nm derivanti segnatamente
+da additivi per carburanti di motori a combustione;
+– spruzzi d’acqua, componenti corrosivi dei gas di scarico, polvere;
+– calore nel campione e nell’ambiente del campionamento in presenza di
+temperature di 300 °C durante 5 minuti;
+– condensazione di componenti dei gas di scarico;
+– concentrazione di particelle molto elevata come durante misurazioni su
+motori senza un filtro antiparticolato o con un filtro antiparticolato danneggiato;
+– insudiciamento dei sensori dello strumento di misurazione, segnatamente a causa del deposito di fuliggine o di prodotti di condensazione.
+
+4.2
+
+L’influenza di un’interferenza deve essere tale che:
+– la variazione del risultato della misurazione non supera il valore di
+variazione critico di cui al numero 3;
+– l’indicazione del risultato della misurazione non può essere interpretata
+come risultato valido.
+
+4.3
+
+L’utilizzatore deve essere avvertito e una misurazione ufficiale deve essere
+soppressa quando disturbi provocano variazioni superiori di quelle ammesse
+al numero 4.2.
+
+5
+
+Altri requisiti
+
+5.1
+
+Il processo di misurazione deve essere automatizzato in modo da eliminare
+le influenze soggettive dell’utilizzatore.
+
+5.2
+
+Al momento della misurazione ufficiale di cui al numero 7, la risposta al
+gradino del valore misurato da 10 a 90 per cento deve durare, per una variazione rettangolare della concentrazione in entrata (crescente o decrescente),
+da 4.5 s a 5.5 s (tempo di riposta).
+
+5.3
+
+La durata dell’entrata del gas di scarico al momento del campionamento fino
+all’indicazione della concentrazione numerica deve essere inferiore a 10 s
+(tempo di ritardo).
+
+5.4
+
+Per l’esame del tipo i dati di misurazione devono essere emessi elettronicamente in un file di testo recante la marcatura oraria e la concentrazione
+numerica e prevedere un tasso di rilevamento di almeno 10 Hz. Il file di
+testo deve poter essere scaricato con un interfaccia su computer disponibili
+in commercio.
+
+5.5
+
+Lo strumento di misurazione deve essere concepito per il funzionamento
+all’aperto in modo portatile.
+
+18
+
+Strumenti di misurazione dei gas di scarico dei motori a combustione
+
+941.242
+
+6
+
+Stabilità di misurazione
+
+6.1
+
+Conformemente all’allegato 1 numero 9.3 dell’ordinanza sugli strumenti di
+misurazione le informazioni sul funzionamento dello strumento di misurazione contengono indicazioni dettagliate, in particolare sull’obbligo della
+manutenzione da parte dell’utilizzatore, su tutti i lavori di manutenzione,
+nonché sulla loro frequenza e i documenti per attestarne l’esecuzione.
+
+6.2
+
+Rientrano nei lavori di manutenzione almeno i lavori seguenti:
+– la pulizia dei componenti che entrano in contatto con particelle;
+– il controllo dei sensori integrati riguardanti segnatamente l’umidità, la
+temperatura e la pressione;
+– all’occorrenza, la regolazione dei sensori importanti per la misurazione
+della concentrazione numerica di particelle.
+
+6.3
+
+Lo strumento di misurazione deve essere concepito in modo tale che i lavori
+di manutenzione bastano per mantenere le caratteristiche metrologiche entro
+i limiti degli errori massimi tollerati durante il termine di verificazione.
+
+6.4
+
+Se uno strumento di misurazione è sottoposto a una regolazione dopo la
+manutenzione, è necessario procedere anche a una verificazione successiva.
+
+6.5
+
+L'Istituto federale di metrologia determina la procedura di verificazione
+successiva caso per caso, secondo il tipo di strumento di misurazione.
+
+7
+
+Misurazione ufficiale
+
+7.1
+
+Per misurazione ufficiale si intende il processo di misurazione regolamentato
+per la misurazione ufficiale dei gas di scarico.
+
+7.2
+
+La misurazione ufficiale deve:
+– essere iniziata e finita dall’utilizzatore;
+– essere eseguita senza interruzioni;
+– durare al massimo 5 minuti;
+– determinare il valore massimo a partire dai valori misurati;
+– indicare almeno i valori seguenti: il valore misurato attuale, il valore
+massimo e la durata della misurazione, in secondi, dall’inizio della
+misurazione ufficiale.
+
+7.3
+
+Alla fine della misurazione ufficiale, lo strumento di misurazione deve
+registrare su un supporto durevole le seguenti indicazioni:
+– la dicitura «misurazione ufficiale»;
+– la data e l’ora della misurazione;
+– il valore massimo della concentrazione numerica;
+– la durata della misurazione.
+
+19
+
+941.242
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+Allegato 529
+(art. 9d)
+
+Marcature di conformità e iscrizioni supplementari richiesti
+per gli strumenti di misurazione di nanoparticelle
+Marchi e iscrizioni
+1
+
+Simbolo
+Gli strumenti di misurazione delle nanoparticelle devono essere muniti:
+a. del seguente marchio di conformità e del numero d’identificazione:
+1. l’altezza del marchio rappresentato dal simbolo seguente non può
+essere inferiore a 5 mm:
+
+CH
+2.
+
+b.
+
+c.
+
+2
+
+il(i) numero(i) d’identificazione dello(degli) organismo(i) di valutazione della conformità che ha(hanno) effettuato la(le) operazione(i) di verifica;
+della seguente marcatura metrologica: lettera «M» e ultime due cifre
+dell’anno di apposizione della marcatura, iscritti in un rettangolo dove
+l’altezza del rettangolo corrisponde all’altezza della marcatura di conformità; l’altezza del rettangolo corrisponde all’altezza della marcatura
+di conformità; la marcatura metrologica è posta immediatamente dopo
+la marcatura di conformità;
+delle seguenti iscrizioni:
+1. il nome del fabbricante,
+2. il numero del certificato di esame del tipo,
+3. il modello e il numero di serie dello strumento di misurazione.
+
+Dispositivo per l’apposizione del marchio di conformità
+Gli strumenti di misurazione devono essere muniti del marchio di conformità e delle iscrizioni. Il marchio di conformità e le iscrizioni devono essere
+apposti sullo strumento in modo che sia impossibile rimuoverli senza danneggiare lo stesso e devono essere chiaramente visibili quando lo strumento
+è installato nella sua posizione regolare di funzionamento. Il marchio di conformità e le iscrizioni devono essere apposti insieme sullo strumento ma in
+maniera distinta.
+
+29
+
+20
+
+Introdotto dal n. II dell’O del DFGP del 22 ago. 2012 (RU 2012 5371). Aggiornato dal
+n. I 14 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia di metrologia), in
+vigore dal 1° gen. 2013 (RU 2012 7183).
+
+Strumenti di misurazione dei gas di scarico dei motori a combustione
+
+3
+
+941.242
+
+Utilizzazione di una targhetta di supporto
+Se si utilizza una targhetta di supporto, questa deve essere assicurata
+mediante sigillatura, a meno che la sua eventuale asportazione dello strumento comporti il danneggiamento della medesima. Se la targhetta di supporto va assicurata mediante sigillatura, deve essere possibile apporvi un
+sigillo di garanzia.
+
+21
+
+941.242
+
+22
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi

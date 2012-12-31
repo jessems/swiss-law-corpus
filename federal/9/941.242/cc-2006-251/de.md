@@ -5,28 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/251"
 title: "Verordnung des EJPD vom 19. März 2006 über Abgasmessmittel für Verbrennungsmotoren (VAMV)"
 short: "VAMV"
 lang: "de"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20061030/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20061030-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-251-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung des EJPD
-über Abgasmessgeräte für Verbrennungsmotoren
+über Abgasmessmittel für Verbrennungsmotoren1
 
 941.242
 
 (VAMV)
-vom 19. März 2006 (Stand am 2. Mai 2006)
+vom 19. März 2006 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Justiz- und Polizeidepartement,
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771
-über das Messwesen
-und die Artikel 5 Absatz 2, 7 Absatz 1, 11 Absatz 2, 16 Absatz 2, 17 Absatz 2,
-24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20062
-(Messmittelverordnung)
-sowie in Ausführung des Abkommens vom 21. Juni 19993 zwischen
-der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft
-über die gegenseitige Anerkennung von Konformitätsbewertungen,
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 11 Absatz 2, 16 Absatz 2,
+17 Absatz 2, 24 Absatz 3 und 33 der Messmittelverordnung vom 15. Februar 20062
+(Messmittelverordnung),3
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -35,67 +30,71 @@ Art. 1
 Gegenstand
 
 Diese Verordnung regelt:
-a.
-
-die Anforderungen an Messgeräte für Gasgemischanteile für Motoren mit
-Fremdzündung und Messgeräte für Dieselrauch für Motoren mit Selbstzündung;
-
+a.4 die Anforderungen an Messmittel für Gasgemischanteile für Motoren mit
+Fremdzündung, Messmittel für Dieselrauch für Motoren mit Selbstzündung
+und Messmittel für Nanopartikel aus Verbrennungsmotoren;
 b.
 
-die Verfahren für das Inverkehrbringen dieser Messgeräte;
+die Verfahren für das Inverkehrbringen dieser Messmittel5;
 
 c.
 
-die Verfahren zur Erhaltung der Messbeständigkeit dieser Messgeräte.
+die Verfahren zur Erhaltung der Messbeständigkeit dieser Messmittel.
 
 Art. 2
 
 Geltungsbereich
 
-Dieser Verordnung unterstehen Messgeräte für Gasgemischanteile und Messgeräte
-für Dieselrauch, die für:
+Dieser Verordnung unterstehen Messmittel für Gasgemischanteile, Messmittel für
+Dieselrauch und Messmittel für Nanopartikel, die für:6
 a.
 
 die Abgaswartung durch Betriebe nach Artikel 35 der Verordnung vom
-19. Juni 1995 4 über die technischen Anforderungen an Strassenfahrzeuge
+19. Juni 1995 7 über die technischen Anforderungen an Strassenfahrzeuge
 (VTS) eingesetzt werden;
-
-b.
-
-die Abgasnachkontrolle nach Artikel 36 VTS durch die Zulassungsbehörde
-sowie die Abgasnachkontrolle durch die Polizei eingesetzt werden;
 
 AS 2006 1599
 1
-SR 941.20
+Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371).
 2
 SR 941.210
 3
-SR 0.946.526.81
+Fassung gemäss Ziff. I 14 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen
+im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 4
+Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371).
+5
+Ausdruck gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371). Die Anpassung wurde im ganzen Text vorgenommen.
+6
+Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371).
+7
 SR 741.41
 
 1
 
 941.242
+b.
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
-c.
+die Abgasnachkontrolle nach Artikel 36 VTS durch die Zulassungsbehörde
+sowie die Abgasnachkontrolle durch die Polizei eingesetzt werden;
 
-die Abgasnachuntersuchung oder die Abgasnachkontrolle nach den Ausführungsbestimmungen zu Ziffer 16.1 der Verordnung vom 13. Dezember 19935
-über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern eingesetzt werden;
-
+c.8 die Abgasnachuntersuchung oder die Abgasnachkontrolle nach der Verordnung vom 13. Dezember 19939 über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern und den Ausführungsbestimmungen vom
+9. Januar 200910 zur Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern eingesetzt werden;
 d.
 
-die Abgaswartung oder Abgasnachuntersuchung nach Artikel 13.11a Absatz 7 der Verordnung vom 17. Januar 19766 über die Schifffahrt auf dem
+die Abgaswartung oder Abgasnachuntersuchung nach Artikel 13.11a Absatz 7 der Verordnung vom 17. Januar 197611 über die Schifffahrt auf dem
 Bodensee eingesetzt werden;
 
-e.
-
-die von Zulassungsbehörden zur Ermittlung von Referenzwerten eingesetzt
+e.12 die Emissionsmessungen und -kontrollen nach Artikel 13 der Luftreinhalte-Verordnung vom 16. Dezember 1985 13 bei Baumaschinen eingesetzt
+werden;
+f.14 die Ermittlung von Referenzwerten von Zulassungsbehörden eingesetzt
 werden.
-
 Art. 3
 
 Begriffe
@@ -103,64 +102,82 @@ Begriffe
 In dieser Verordnung bedeuten:
 a.
 
-Messgerät für Gasgemischanteile: Messgerät, das die Volumenanteile von
+Messmittel für Gasgemischanteile: Messmittel, das die Volumenanteile von
 Abgasbestandteilen aus einem Teilstrom des Abgases eines im Stationärbetrieb laufenden Motors mit Fremdzündung bei vorhandener Feuchtigkeit
 bestimmt;
 
 b.
 
-Messgerät für Dieselrauch: Messgerät, das den Spitzenwert der optischen
+Messmittel für Dieselrauch: Messmittel, das den Spitzenwert der optischen
 Trübung aus einem Teilstrom des Abgases eines Motors mit Selbstzündung
 bei freier Beschleunigung, die Leerlaufdrehzahl und die Abregeldrehzahl
-bestimmt.
+bestimmt;
 
-2. Abschnitt: Messgeräte für Gasgemischanteile
+c.15 Messmittel für Nanopartikel aus Verbrennungsmotoren: Messmittel, das die
+Anzahlkonzentration von Nanopartikeln aus einem Teilstrom des Abgases
+eines Verbrennungsmotors bestimmt.
+
+8
+9
+10
+11
+12
+13
+14
+15
+
+2
+
+Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371).
+SR 747.201.3
+SR 747.201.31
+SR 747.223.1
+Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371).
+SR 814.318.142.1
+Eingefügt durch Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371).
+Eingefügt durch Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371).
+
+Abgasmessmittel für Verbrennungsmotoren
+
+941.242
+
+2. Abschnitt: Messmittel für Gasgemischanteile
 Art. 4
 
 Grundlegende Anforderungen
 
-Messgeräte für Gasgemischanteile müssen die grundlegenden Anforderungen nach
+Messmittel für Gasgemischanteile müssen die grundlegenden Anforderungen nach
 Anhang 1 der Messmittelverordnung und nach Anhang 1 der vorliegenden Verordnung erfüllen.
 Art. 5
 
 Verfahren für das Inverkehrbringen
 
-Die Konformität der Messgeräte für Gasgemischanteile mit den grundlegenden
+Die Konformität der Messmittel für Gasgemischanteile mit den grundlegenden
 Anforderungen nach Artikel 4 wird nach Wahl der Herstellerin nach einem der
-folgenden Verfahren nach Anhang 2 der Messmittelverordnung bewertet und
-bescheinigt:
-
-5
-6
-
-2
-
+folgenden Verfahren nach Anhang 2 der Messmittelverordnung bewertet und bescheinigt:
 a.
 
 Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität mit der
-Bauart auf der Grundlage der Qualitätssicherung für die Produktion
-(Modul D);
+Bauart auf der Grundlage der Qualitätssicherung für die Produktion (Modul D);
 
 b.
 
 Bauartprüfung (Modul B), gefolgt von der Erklärung der Konformität mit der
 Bauart auf der Grundlage einer Prüfung der Produkte (Modul F);
 
-SR 747.201.3
-SR 747.223.1
-
-Abgasmessgeräte für Verbrennungsmotoren
-
 c.
+
+Konformitätserklärung auf der Grundlage einer umfassenden Qualitätssicherung, ergänzt durch eine Entwurfsprüfung (Modul H1).
 
 Art. 6
 
-941.242
-
-Konformitätserklärung auf der Grundlage einer umfassenden Qualitätssicherung, ergänzt durch eine Entwurfsprüfung (Modul H1).
 Verfahren zur Erhaltung der Messbeständigkeit
 
-Messgeräte für Gasgemischanteile müssen folgenden Verfahren zur Erhaltung der
+Messmittel für Gasgemischanteile müssen folgenden Verfahren zur Erhaltung der
 Messbeständigkeit unterzogen werden:
 a.
 
@@ -176,27 +193,32 @@ eine fachkompetente Person; und
 
 c.
 
-Justierung nach Anhang 7 Ziffer 8 der Messmittelverordnung und nach
-Anhang 3 Ziffer 3 der vorliegenden Verordnung mindestens jährlich durch
-eine fachkompetente Person.
+Justierung nach Anhang 7 Ziffer 8 der Messmittelverordnung und nach Anhang 3 Ziffer 3 der vorliegenden Verordnung mindestens jährlich durch eine
+fachkompetente Person.
 
-3. Abschnitt: Messgeräte für Dieselrauch
+3. Abschnitt: Messmittel für Dieselrauch
 Art. 7
 
 Grundlegende Anforderungen
 
-Messgeräte für Dieselrauch müssen die grundlegenden Anforderungen nach
-Anhang 1 der Messmittelverordnung und nach Anhang 2 der vorliegenden Verordnung erfüllen.
+Messmittel für Dieselrauch müssen die grundlegenden Anforderungen nach Anhang 1 der Messmittelverordnung und nach Anhang 2 der vorliegenden Verordnung
+erfüllen.
+
+3
+
+941.242
 Art. 8
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Verfahren für das Inverkehrbringen
 
-Messgeräte für Dieselrauch bedürfen einer ordentlichen Zulassung und einer Ersteichung nach Anhang 5 der Messmittelverordnung.
+Messmittel für Dieselrauch bedürfen einer ordentlichen Zulassung und einer Ersteichung nach Anhang 5 der Messmittelverordnung.
 Art. 9
 
 Verfahren zur Erhaltung der Messbeständigkeit
 
-Messgeräte für Dieselrauch müssen folgenden Verfahren zur Erhaltung der Messbeständigkeit unterzogen werden:
+Messmittel für Dieselrauch müssen folgenden Verfahren zur Erhaltung der Messbeständigkeit unterzogen werden:
 a.
 
 Nacheichung nach Anhang 7 Ziffer 1 der Messmittelverordnung und nach
@@ -209,11 +231,65 @@ Instandhaltung nach Anhang 7 Ziffer 7 der Messmittelverordnung und nach
 Anhang 3 Ziffer 2 der vorliegenden Verordnung mindestens jährlich durch
 eine fachkompetente Person.
 
-3
+3a. Abschnitt:16 Messmittel für Nanopartikel aus Verbrennungsmotoren
+Art. 9a
+
+Grundlegende Anforderungen
+
+Messmittel für Nanopartikel aus Verbrennungsmotoren müssen die grundlegenden
+Anforderungen nach Anhang 1 der Messmittelverordnung und nach Anhang 4
+Buchstabe B Ziffern 1–5 der vorliegenden Verordnung erfüllen.
+Art. 9b
+
+Verfahren für das Inverkehrbringen
+
+Die Konformität der Messmittel für Nanopartikel aus Verbrennungsmotoren mit den
+Anforderungen nach Artikel 9a wird nach folgenden Verfahren nach Anhang 2 der
+Messmittelverordnung bewertet und bescheinigt:
+a.
+
+Bauartprüfung (Modul B); und
+
+b.
+
+Erklärung der Konformität mit der Bauart auf der Grundlage einer Prüfung
+der Produkte (Modul F).
+
+Art. 9c
+
+Verfahren zur Erhaltung der Messbeständigkeit
+
+Messmittel für Nanopartikel aus Verbrennungsmotoren müssen folgenden Verfahren
+zur Erhaltung der Messbeständigkeit unterzogen werden:
+a.
+
+16
+
+4
+
+Nacheichung nach Anhang 7 Ziffer 1 der Messmittelverordnung und nach
+Anhang 4 Buchstabe B Ziffer 6 der vorliegenden Verordnung jährlich durch
+das Eidgenössische Institut für Metrologie oder eine ermächtigte Eichstelle;
+und
+
+Eingefügt durch Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371).
+
+Abgasmessmittel für Verbrennungsmotoren
+
+b.
 
 941.242
 
-Handel
+Instandhaltung nach Anhang 7 Ziffer 7 der Messmittelverordnung und nach
+Anhang 4 Buchstabe B Ziffer 6 der vorliegenden Verordnung mindestens
+jährlich durch eine fachkompetente Person.
+
+Art. 9d
+
+Kennzeichnung
+
+Messmittel für Nanopartikel aus Verbrennungsmotoren müssen mit dem Konformitätskennzeichen und dem Metrologie-Kennzeichen nach Anhang 5 versehen sein.
 
 4. Abschnitt: Pflichten der Verwenderin
 Art. 10
@@ -222,73 +298,73 @@ trägt die Verwenderin auch die Verantwortung dafür, dass:
 a.
 
 die Anweisungen der Herstellerin zum Einbau und zur Inbetriebnahme des
-Messgeräts befolgt werden;
+Messmittels befolgt werden;
 
 b.
 
-die Messgeräte gemäss den Vorgaben der Herstellerin in Stand gehalten
+die Messmittel gemäss den Vorgaben der Herstellerin in Stand gehalten
 werden.
 
 5. Abschnitt: Fehlergrenzen bei Kontrollen
-Art. 11
+Art. 1117
 Bei Beanstandungen im Sinne von Artikel 29 Absatz 1 der Messmittelverordnung
 oder bei der amtlichen Kontrolle von Messmitteln ausserhalb der Eichung gelten die
-in den Anhängen 1 und 2 der vorliegenden Verordnung festgelegten Fehlergrenzen.
+in den Anhängen 1, 2 und 4 der vorliegenden Verordnung festgelegten Fehlergrenzen.
 
 6. Abschnitt: Schlussbestimmungen
 Art. 12
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Oktober 19937 über Abgasmessgeräte für Verbrennungsmotoren wird aufgehoben.
+Die Verordnung vom 20. Oktober 1993 18 über Abgasmessgeräte für Verbrennungsmotoren wird aufgehoben.
 Art. 13
 
 Übergangsbestimmungen
 
-1 Messgeräte für Gasgemischanteile und Messgeräte für Dieselrauch, die vor dem
+1 Messmittel für Gasgemischanteile und Messmittel für Dieselrauch, die vor dem
 
 Inkrafttreten dieser Verordnung geeicht wurden, dürfen weiterhin der Nacheichung
-unterzogen werden. Die Messgeräte müssen bei der Nacheichung die Fehlergrenzen
-nach den bisherigen Bestimmungen einhalten.
-2 Messgeräte
 
-für Gasgemischanteile und Messgeräte für Dieselrauch, die nach
-bisherigem Recht zugelassen wurden, können noch während zehn Jahren nach dem
-Inkrafttreten dieser Verordnung in Verkehr gebracht und der Ersteichung nach
-Anhang 5 Ziffer 2 der Messmittelverordnung unterzogen werden. Sie dürfen auch
-nach Ablauf der zehn Jahre nachgeeicht werden.
+17
+18
 
-7
-
-4
-
+Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371).
 [AS 1993 2985, 1998 1796 Art. 1 Ziff. 23]
-
-Abgasmessgeräte für Verbrennungsmotoren
-
-Art. 14
-
-941.242
-
-Inkrafttreten
-
-Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
 
 5
 
 941.242
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
+unterzogen werden. Die Messmittel müssen bei der Nacheichung die Fehlergrenzen
+nach den bisherigen Bestimmungen einhalten.
+2 Messmittel für Gasgemischanteile und Messmittel für Dieselrauch, die nach bishe-
+
+rigem Recht zugelassen wurden, können noch während zehn Jahren nach dem Inkrafttreten dieser Verordnung in Verkehr gebracht und der Ersteichung nach Anhang
+5 Ziffer 2 der Messmittelverordnung unterzogen werden. Sie dürfen auch nach Ablauf
+der zehn Jahre nachgeeicht werden.
+Art. 14
+
+Inkrafttreten
+
+Diese Verordnung tritt am 30. Oktober 2006 in Kraft.
+
+6
+
+Abgasmessmittel für Verbrennungsmotoren
+
+941.242
 Anhang 1
 (Art. 4)
 
-Spezifische Anforderungen an Messgeräte für Gasgemischanteile
+Spezifische Anforderungen an Messmittel für Gasgemischanteile
 A
 
 Begriffsbestimmungen und Erläuterungen
-Messgeräte für Gasgemischanteile
-Messgerät zur Ermittlung der Volumenanteile bestimmter Bestandteile des
+Messmittel für Gasgemischanteile
+Messmittel zur Ermittlung der Volumenanteile bestimmter Bestandteile des
 Abgases eines Motorfahrzeugmotors mit Fremdzündung bei vorhandener
 Feuchtigkeit der analysierten Probe.
 Bei diesen Abgasbestandteilen handelt es sich um Kohlenmonoxid (CO),
@@ -296,32 +372,31 @@ Kohlendioxid (CO2), Sauerstoff (O2) und Kohlenwasserstoffe (HC).
 Der Kohlenwasserstoff-Anteil ist als äquivalente Konzentration von n-Hexan
 (C6H14) anzugeben; die Messung erfolgt mit Nahinfrarot-Absorptionstechniken.
 Die Volumenanteile der Abgasbestandteile CO, CO2 und O2 werden als
-Prozentsatz (% vol) ausgedrückt, die Volumenanteile der HC-Abgasbestandteile als Teile pro Million (ppm vol)8.
+Prozentsatz (% vol) ausgedrückt, die Volumenanteile der HC-Abgasbestandteile als Teile pro Million (ppm vol)19.
 Lambda-Wert
 Dimensionsloser Wert zur Darstellung des Verbrennungswirkungsgrades
 eines Motors als Luft/Treibstoff-Verhältnis in den Abgasen. Er wird mit einer
 genormten Referenzformel bestimmt.
-Der Lambda-Wert wird vom Messgerät für Gasgemischanteile aus den
+Der Lambda-Wert wird vom Messmittel für Gasgemischanteile aus den
 Volumenanteilen der Abgasbestandteile errechnet.
 
-8
-
-6
+19
 
 Stoffmengenanteile von Abgasbestandteilen sind in dieser Verordnung den Volumenanteilen gleichgesetzt.
 
-941.242
+7
 
-Abgasmessgeräte für Verbrennungsmotoren
+941.242
 
 B
 1
 
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
 Messtechnische Anforderungen
 Geräteklassen
-Für Messgeräte für Gasgemischanteile sind zwei Geräteklassen (0 und I)
-definiert. Die jeweiligen Mindestmessbereiche für diese Klassen sind in
-Tabelle 1 angegeben.
+Für Messmittel für Gasgemischanteile sind zwei Geräteklassen (0 und I)
+definiert. Die jeweiligen Mindestmessbereiche für diese Klassen sind in Tabelle 1 angegeben.
 Geräteklassen und Messbereiche
 
 2
@@ -387,11 +462,11 @@ Prozent des wahren Wertes ausgedrückt.
 
 Es gelten folgende Fehlergrenzen:
 
-7
+8
 
 941.242
 
-Handel
+Abgasmessmittel für Verbrennungsmotoren
 
 Fehlergrenzen
 
@@ -439,10 +514,10 @@ O2-Anteil
 
 Die Fehlergrenze bei der Berechnung des Lambda-Werts beträgt 0,3 %. Die
 Berechnung des konventionellen wahren Werts erfolgt nach der Formel in
-Abschnitt 5.3.7.3 von Anhang I der Richtlinie 98/69/EG9 des Europäischen
+Abschnitt 5.3.7.3 von Anhang I der Richtlinie 98/69/EG20 des Europäischen
 Parlaments und des Rates über Massnahmen gegen die Verunreinigung der
 Luft durch Emissionen von Kraftfahrzeugen und zur Änderung der Richtlinie
-70/220/EWG des Rates. Die vom Messgerät angezeigten Werte werden zu
+70/220/EWG des Rates. Die vom Messmittel angezeigten Werte werden zu
 diesem Zweck für die Berechnung verwendet.
 
 4
@@ -451,7 +526,7 @@ Zulässige Auswirkung von Störgrössen
 
 4.1
 
-Für jeden durch das Messgerät gemessenen Volumenanteil entspricht der
+Für jeden durch das Messmittel gemessenen Volumenanteil entspricht der
 Grenzwert der Fehlergrenze für den betreffenden Parameter.
 
 4.2
@@ -495,15 +570,15 @@ HC
 
 Der Lambda-Wert ist mit einer Auflösung von 0,001 anzuzeigen.
 
-9
-
-8
+20
 
 ABl. L 350 vom 28.12.1998, S. 17.
 
-Abgasmessgeräte für Verbrennungsmotoren
+9
 
 941.242
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 5.2
 
@@ -511,13 +586,11 @@ Die Standardabweichung von 20 Messungen darf einen Drittel der Fehlergrenze des 
 
 5.3
 
-Bei der Messung von CO, CO2 und HC muss das Messgerät unter Einschluss
-des vorgegebenen Gaszuführungssystems 95 % des mit Kalibriergasen
-ermittelten Endwerts innerhalb von 15 s nach Umschalten von einem Nullgas,
-z. B. Frischluft, anzeigen. Bei der Messung von O2 muss das Messgerät unter
-vergleichbaren Bedingungen einen um weniger als 0,1 % vol von Null
-abweichenden Wert innerhalb von 60 s nach Umschalten von Frischluft auf
-ein sauerstofffreies Gas anzeigen.
+Bei der Messung von CO, CO2 und HC muss das Messmittel unter Einschluss
+des vorgegebenen Gaszuführungssystems 95 % des mit Kalibriergasen ermittelten Endwerts innerhalb von 15 s nach Umschalten von einem Nullgas,
+z. B. Frischluft, anzeigen. Bei der Messung von O2 muss das Messmittel unter
+vergleichbaren Bedingungen einen um weniger als 0,1 % vol von Null abweichenden Wert innerhalb von 60 s nach Umschalten von Frischluft auf ein
+sauerstofffreies Gas anzeigen.
 
 5.4
 
@@ -533,60 +606,60 @@ enthalten sind, dürfen das Messergebnis um höchstens die Hälfte der Fehlergre
 
 5.5
 
-Ein Messgerät für Gasgemischanteile muss über eine Justiereinrichtung für
+Ein Messmittel für Gasgemischanteile muss über eine Justiereinrichtung für
 das Nullstellen, die Gaskalibrierung und die interne Justierung verfügen. Das
 Nullstellen und die interne Justierung müssen automatisch erfolgen.
 
 5.6
 
-Bei automatischen oder halbautomatischen Justiereinrichtungen darf das
-Messgerät eine Messung erst ausführen, nachdem die Justierungen vorgenommen worden sind.
+Bei automatischen oder halbautomatischen Justiereinrichtungen darf das v
+eine Messung erst ausführen, nachdem die Justierungen vorgenommen worden sind.
 
 5.7
 
-Ein Messgerät für Gasgemischanteile muss Kohlenwasserstoffrückstände im
+Ein Messmittel für Gasgemischanteile muss Kohlenwasserstoffrückstände im
 Gaszuführungssystem erkennen. Die Durchführung einer Messung darf nicht
 möglich sein, wenn die Konzentration der vor einer Messung vorhandenen
 Kohlenwasserstoffrückstände 20 ppm vol überschreitet.
 
 5.8
 
-Ein Messgerät für Gasgemischanteile muss über eine Einrichtung verfügen,
+Ein Messmittel für Gasgemischanteile muss über eine Einrichtung verfügen,
 die eine Funktionsstörung des Sensors des Sauerstoffkanals aufgrund von
 Verschleiss oder Beschädigung der Anschlussleitung erkennt.
 
 5.9
 
-Kann ein Messgerät für Gasgemischanteile für verschiedene Treibstoffe wie
+Kann ein Messmittel für Gasgemischanteile für verschiedene Treibstoffe wie
 Benzin oder Flüssiggas verwendet werden, muss es möglich sein, die geeigneten Koeffizienten für die Lambda-Berechnung so zu wählen, dass keine
 Unklarheit in Bezug auf die anzuwendende Formel besteht.
 
-9
+10
 
 941.242
 
-Handel
+Abgasmessmittel für Verbrennungsmotoren
 
 Anhang 2
 (Art. 7)
 
-Spezifische Anforderungen an Messgeräte für Dieselrauch
+Spezifische Anforderungen an Messmittel für Dieselrauch
 1
 
 Anforderungen
 
 1.1
 
-Die Messgeräte für Dieselrauch müssen die gleichen Resultate liefern wie die
+Die Messmittel für Dieselrauch müssen die gleichen Resultate liefern wie die
 Trübungsmessgeräte, die für die Messung nach dem Verfahren der freien
-Beschleunigung nach EG-Richtlinie 72/306/EWG 10 und ECE-Reglement
-Nr. 2411 vorgesehen sind.
+Beschleunigung nach EG-Richtlinie 72/306/EWG 21 und ECE-Reglement
+Nr. 2422 vorgesehen sind.
 
 1.2
 
 Die Anforderungen über den Aufbau und die messtechnischen Eigenschaften
-der Messgeräte für Dieselrauch nach Artikel 7 gelten als erfüllt, wenn die
-Messgeräte für Dieselrauch den Anforderungen der Norm ISO 1161412 und
+der Messmittel für Dieselrauch nach Artikel 7 gelten als erfüllt, wenn die
+Messmittel für Dieselrauch den Anforderungen der Norm ISO 1161423 und
 den folgenden Bestimmungen genügen.
 
 2
@@ -595,37 +668,35 @@ Bauart
 
 2.1
 
-Bei den Messgeräten für Dieselrauch muss der Messprozess maximal automatisiert sein, damit die subjektiven Einflüsse der Person, welche die Messungen vornimmt, eliminiert werden.
+Bei den Messmittel für Dieselrauch muss der Messprozess maximal automatisiert sein, damit die subjektiven Einflüsse der Person, welche die Messungen
+vornimmt, eliminiert werden.
 
 2.2
 
-Die Messgeräte müssen Teilstrom-Trübungsmessgeräte nach ISO 11614
+Die Messmittel müssen Teilstrom-Trübungsmessgeräte nach ISO 11614
 Ziffern 5.1 und 9.1 sein.
 
 2.3
 
-Die Messgeräte für Dieselrauch müssen die Rauchmenge nach dem Verfahren
+Die Messmittel für Dieselrauch müssen die Rauchmenge nach dem Verfahren
 der freien Beschleunigung nach ISO 11614 Ziffer 9.4 bestimmen.
 
 2.4
 
-Die Messgeräte müssen den Anforderungen nach ISO 11614 Ziffern
+Die Messmittel müssen den Anforderungen nach ISO 11614 Ziffern
 10.1–10.3 genügen.
 
 2.5
 
-Die Messgeräte müssen mit einem Drucker ausgerüstet sein. Die Datenübertragung zwischen Instrument und Drucker muss so ausgelegt sein, dass keine
+Die Messmittel müssen mit einem Drucker ausgerüstet sein. Die Datenübertragung zwischen Instrument und Drucker muss so ausgelegt sein, dass keine
 Verfälschung möglich ist. Der Ausdruck von Dokumenten mit rechtlichem
-Charakter muss verhindert werden, wenn die Kontrollvorrichtung eine
-bedeutende Störung oder einen Funktionsfehler des Instruments ausweist.
+Charakter muss verhindert werden, wenn die Kontrollvorrichtung eine bedeutende Störung oder einen Funktionsfehler des Instruments ausweist.
 
-10
+21
 
-11
+22
 
-12
-
-10
+23
 
 Richtlinie des Rates 72/306/EWG vom 2. Aug. 1972 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission verunreinigender
 Stoffe aus Dieselmotoren zum Antrieb von Fahrzeugen; ABl. L 190 vom 20.8.1972, S. 1,
@@ -635,14 +706,15 @@ Wirtschaftskommission für Europa (ECE): «Übereinkommen über die Annahme
 einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile
 von Motorfahrzeugen und über die gegenseitige Anerkennung der Genehmigung», Anlage
 23: ECE-Reglement Nr. 24 vom 20. April 1986 zum Übereinkommen.
-Auskunft über das ECE-Reglement Nr. 24 erteilt das Bundesamt für Metrologie (METAS),
-3003 Bern-Wabern.
+Auskunft über das ECE-Reglement Nr. 24 erteilt das Eidgenössische Institut für Metrologie (METAS), 3003 Bern-Wabern.
 International Standard ISO 11614, «Reciprocating internal combustion compression-ignition engines – Apparatus for measurement of the opacity and for determination of
 the light absorption coefficient of exhaust gas», Ausgabe 1999-09-01.
 
-Abgasmessgeräte für Verbrennungsmotoren
+11
 
 941.242
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 2.6
 
@@ -658,7 +730,7 @@ Der offizielle Beleg muss mindestens folgende Angaben enthalten:
 3
 
 Messgrössen
-Die Messgeräte für Dieselrauch müssen folgende Messgrössen bei der freien
+Die Messmittel für Dieselrauch müssen folgende Messgrössen bei der freien
 Beschleunigung von Motoren bestimmen:
 – maximale Trübungskoeffizienten k [m-1] nach ISO 11614 Ziffer 7;
 – Drehzahlen des Motors [min-1] im Leerlauf und die Abregeldrehzahlen.
@@ -676,7 +748,7 @@ Fehlergrenzen für den Trübungskoeffizienten k [m-1] in Bezug auf das Normal:
 
 4.2
 
-Bei einer statischen Kontrolle des Messgeräts mit einem externen System
+Bei einer statischen Kontrolle des Messmittels mit einem externen System
 (Linearitätskontrolle nach ISO 11614 Ziffer 7.3.5) betragen die maximalen
 Abweichungen zu einem vorgegebenen Wert k:
 – ± 0,05 m-1 für k ≤ 2 m-1;
@@ -696,7 +768,7 @@ grösseren Wert von 100 min-1 und 10 % des Mittelwertes überschreiten.
 
 5.2
 
-Am Ende der offiziellen Messung muss das Messgerät für Dieselrauch den
+Am Ende der offiziellen Messung muss das Messmittel für Dieselrauch den
 offiziellen Beleg nach ISO 11614 Ziffer 10.1.6 Buchstabe f ergänzt um die
 Messwerte für die Drehzahl drucken.
 
@@ -705,17 +777,17 @@ Messwerte für die Drehzahl drucken.
 Wenn die Messung die Bedingungen nach Ziffer 5.1 nicht erfüllt, muss der
 offizielle Beleg deutlich als ungültig bezeichnet sein.
 
-11
+12
 
-941.242
+Abgasmessmittel für Verbrennungsmotoren
 
 6
 
-Handel
+941.242
 
-Angaben auf dem Messgerät für Dieselrauch
+Angaben auf dem Messmittel für Dieselrauch
 In Ergänzung zu Anhang 1 Ziffer 9.1 der Messmittelverordnung müssen auf
-allen Komponenten des Messgeräts folgende zusätzlichen Angaben gemacht
+allen Komponenten des Messmittels folgende zusätzlichen Angaben gemacht
 werden:
 – Baujahr;
 – Zulassungszeichen und Ordnungsnummer;
@@ -728,38 +800,37 @@ Bedienungs- und Wartungsanleitung
 In Ergänzung zu Anhang 1 Ziffer 9.3 der Messmittelverordnung müssen in
 der Bedienungsanleitung Angaben gemacht werden zu:
 – dem Ablauf einer offiziellen Messung nach der Richtlinie
-72/306/EWG 13 oder dem ECE-Reglement Nr. 24 14 , insbesondere zur
+72/306/EWG 24 oder dem ECE-Reglement Nr. 24 25 , insbesondere zur
 Vorbereitung des Motors, zur Reinigung des Auspuffsystems und zum
 Verfahren der freien Beschleunigung;
-– falls nötig, den Klassen von Dieselfahrzeugen, an welchen das Messgerät für Dieselrauch für offizielle Messungen benutzt werden darf;
+– falls nötig, den Klassen von Dieselfahrzeugen, an welchen das Messmittel für Dieselrauch für offizielle Messungen benutzt werden darf;
 – falls vorhanden, den Gebrauchsbedingungen für jede vorgesehene
 Sonde.
 
-13
+24
 
-14
-
-12
+25
 
 Richtlinie des Rates 72/306/EWG vom 2. Aug. 1972 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission verunreinigender
 Stoffe aus Dieselmotoren zum Antrieb von Fahrzeugen; ABl. L 190 vom 20.8.1972, S. 1,
 geändert durch die Richtlinien 89/491/EWG (ABl. L 238 vom 15.8.1989, S. 43) und
 97/20/EG (ABl. L 125 vom 16.5.1997, S. 21).
-Wirtschaftskommission für Europa (ECE): «Übereink. vom 20. März 1958 über die
-Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände
-und Teile von Motorfahrzeugen und über die gegenseitige Anerkennung der
-Genehmigung», Anlage 23: ECE-Reglement Nr. 24 vom 20. April 1986 zum Übereink.
-Auskunft über das ECE-Reglement Nr. 24 erteilt das Bundesamt für Metrologie (METAS),
-3003 Bern-Wabern.
+Wirtschaftskommission für Europa (ECE): «Übereink. vom 20. März 1958 über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und
+Teile von Motorfahrzeugen und über die gegenseitige Anerkennung der Genehmigung»,
+Anlage 23: ECE-Reglement Nr. 24 vom 20. April 1986 zum Übereink.
+Auskunft über das ECE-Reglement Nr. 24 erteilt das Eidgenössische Institut für Metrologie (METAS), 3003 Bern-Wabern.
 
-Abgasmessgeräte für Verbrennungsmotoren
+13
 
 941.242
-Anhang 3
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+Anhang 326
 (Art. 6 und 9)
 
 Verfahren zur Erhaltung der Messbeständigkeit
-für Messgeräte für Gasgemischanteile und Messgeräte
+für Messmittel für Gasgemischanteile und Messmittel
 für Dieselrauch
 1
 
@@ -767,15 +838,17 @@ Nacheichung
 
 1.1
 
-Messgeräte für Gasgemischanteile und Messgeräte für Dieselrauch werden
-unter den üblichen Betriebsbedingungen geeicht. Falls messtechnisch möglich, ist die Prüfung am Einsatzort vorzunehmen. Die Beschränkung der Prüfung auf einzelne Teile ist nur gestattet, wenn zwingende Gründe dies erfordern. Das Bundesamt für Metrologie legt das Vorgehen bei der Eichung im
-Einzelnen fest.
+Messmittel für Gasgemischanteile und Messmittel für Dieselrauch werden
+unter den üblichen Betriebsbedingungen geeicht. Falls messtechnisch möglich, ist die Prüfung am Einsatzort vorzunehmen. Die Beschränkung der
+Prüfung auf einzelne Teile ist nur gestattet, wenn zwingende Gründe dies
+erfordern. Das Eidgenössische Institut für Metrologie bestimmt das Vorgehen
+bei der Nacheichung im Einzelfall aufgrund der Bauart eines Messmittels.
 
 1.2
 
 Wenn sich die messtechnischen Eigenschaften massiv verschlechtern oder
 wenn die Instandhaltungspflicht nach Artikel 10 Buchstabe b grob verletzt
-wurde, kann ein Messgerät so plombiert werden, dass es nicht mehr benützt
+wurde, kann ein Messmittel so plombiert werden, dass es nicht mehr benützt
 werden kann. Diese Plombierung besteht beispielsweise aus dem Überkleben
 des Druckers oder Verschliessen der Stromversorgung. Das zuständige
 Eichamt gibt für die Instandstellung durch eine fachkompetente Person eine
@@ -787,7 +860,7 @@ Instandhaltung
 
 2.1
 
-Die Informationen über die Funktionsweise von Messgeräten für Gasgemischanteile und Messgeräten für Dieselrauch enthalten nach Anhang 1
+Die Informationen über die Funktionsweise von Messmitteln für Gasgemischanteile und Messmitteln für Dieselrauch enthalten nach Anhang 1
 Ziffer 9.3 der Messmittelverordnung insbesondere detaillierte Angaben über
 die Instandhaltungspflicht des Halters, alle Instandhaltungsarbeiten, deren
 Intervalle und Nachweis.
@@ -807,14 +880,20 @@ Person, welche die Instandhaltung durchgeführt hat, und die Unterschrift.
 
 2.4
 
-Spezielle Mess- und Prüfmittel, die bei der Instandhaltung der Messgeräte zur
-Anwendung kommen, müssen auf nationale Normale rückverfolgbar sein.
+Spezielle Mess- und Prüfmittel, die bei der Instandhaltung der Messmittel zur
+Anwendung kommen, müssen auf nationale Normale rückführbar sein.
 
-13
+26
+
+14
+
+Bereinigt gemäss Ziff. I der V des EJPD vom 22. Aug. 2012 (AS 2012 5371) und gemäss
+Ziff. I 14 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen),
+in Kraft seit 1. Jan. 2013 (AS 2012 7183).
+
+Abgasmessmittel für Verbrennungsmotoren
 
 941.242
-
-Handel
 
 3
 
@@ -822,9 +901,9 @@ Justierung
 
 3.1
 
-Die Justierung von Messgeräten für Gasgemischanteile muss von einer
+Die Justierung von Messmitteln für Gasgemischanteile muss von einer
 fachkompetenten Person mit einem zertifizierten Gasgemischnormal gemäss
-ISO 3930/OIML R 99 15 Anhang B erfolgen (Kalibriergas). Dieses Gasgemisch muss folgende Stoffmengenanteile enthalten: CO 1,5 %, CO2 11 %
+ISO 3930/OIML R 99 27 Anhang B erfolgen (Kalibriergas). Dieses Gasgemisch muss folgende Stoffmengenanteile enthalten: CO 1,5 %, CO2 11 %
 und Propan 600 ppm, Rest Stickstoff.
 
 3.2
@@ -836,14 +915,334 @@ in der Bedienungsanleitung fest. Sie erfolgt mindestens jährlich.
 
 Die Justierung der HC-Anzeige wird mit Propan anstelle von Hexan ausgeführt. Für die Nennwertbestimmung des Volumenanteils von HC ausgedrückt
 als n-Hexan muss der Volumenanteil von Propan mit dem Propanäquivalenzfaktor (PEF) multipliziert werden. Dieser ist eine Kenngrösse des
-Messwertaufnehmers und muss dauerhaft und gut lesbar am Messgerät
-angebracht sein oder leicht angezeigt werden können.
+Messwertaufnehmers und muss dauerhaft und gut lesbar am Messmittel angebracht sein oder leicht angezeigt werden können.
 
-15
-
-14
+27
 
 Norme Internationale ISO 3930 – Recommandation Internationale OIML R 99,
 «Instruments de mesure des gaz d’échappement des véhicules», Ausgabe ISO/OIML 2000.
-Auskunft über die OIML-Empfehlung können bei Bundesamt für Metrologie (METAS),
-3003 Bern-Wabern angefordert werden.
+Auskunft über die OIML-Empfehlung können beim Eidgenössischen Institut für Metrologie (METAS), 3003 Bern-Wabern angefordert werden.
+
+15
+
+941.242
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+Anhang 428
+(Art. 9a und 9c)
+
+Spezifische Anforderungen an Messmittel für Nanopartikel
+aus Verbrennungsmotoren
+A
+
+Begriffsbestimmungen und Erläuterungen
+Beweglichkeitsdurchmesser
+Durchmesser eines Partikels, das bei der Messung in einem Beweglichkeitsanalysator gemäss ISO 15900:2009 29 die gleiche elektrische Beweglichkeit aufweist wie ein kugelförmiges Partikel, dessen Durchmesser bekannt ist.
+Nanopartikel
+Feste, kohlenstoffhaltige Bestandteile des heissen Abgases im Auspuffendrohr von Verbrennungsmotoren.
+Die Partikel weisen einen Beweglichkeitsdurchmesser im Bereich von 20 nm
+bis 300 nm auf.
+Die kondensierenden Anteile werden nicht als Nanopartikel qualifiziert.
+Partikelanzahlkonzentration
+Anzahl Nanopartikel pro Volumeneinheit, angegeben pro Kubikzentimeter
+(cm3).
+Effizienz E
+Quotient aus der angezeigten Partikelanzahlkonzentration und der Partikelanzahlkonzentration beim Eintritt in das Messmittel.
+
+B
+
+Messtechnische Anforderungen
+
+1
+
+Messbereich
+
+1.1
+
+Der Messbereich für die Partikelanzahlkonzentration von Nanopartikeln liegt
+mindestens zwischen 5 × 104 cm–3 und 5 × 106 cm–3.
+
+28
+29
+
+16
+
+Eingefügt durch Ziff. II der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 5371).
+ISO 15900:2009, Determination of particle size distribution – Differential electrical
+mobility analysis for aerosol particles. Der Text der Norm kann bei der Schweizerischen
+Normen-Vereinigung (SNV), 8400 Winterthur, www.snv.ch bezogen oder beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen werden.
+
+941.242
+
+Abgasmessmittel für Verbrennungsmotoren
+
+1.2
+
+Bei Messwerten ausserhalb des Messbereichs muss das Messmittel angeben,
+ob der Messwert unter oder über dem Messbereich liegt. Ist keine Zuordnung
+möglich, so darf kein Wert ausgegeben werden.
+
+1.3
+
+Die Partikelanzahlkonzentration muss für die bei der einzelnen Messung
+herrschenden Umgebungsbedingungen angegeben werden.
+
+2
+
+Nennbetriebsbedingungen
+Folgende Nennbetriebsbedingungen müssen erfüllt werden:
+
+2.1
+
+Klimatische, mechanische und elektromagnetische Umgebungsbedingungen:
+– Bereich für Umgebungstemperatur von –10 °C bis 40 °C;
+– Bereich für Umgebungsdruck von 860 hPa bis 1060 hPa;
+– mechanische Umgebungsklasse M3;
+– elektromagnetische Umgebungsklasse E2.
+
+2.2
+
+Die elektrischen Nennbetriebsbedingungen richten sich nach den Angaben
+der Herstellerin zu:
+– dem Spannungs- und Frequenzbereich für die Wechselspannungsversorgung;
+– den Grenzwerten der Gleichspannungsversorgung.
+
+3
+
+Fehlergrenzen
+Es gelten folgende Fehlergrenzen:
+In Abhängigkeit der Partikelgrösse und der Partikelzusammensetzung muss
+das Messmittel über den ganzen Messbereich eine Effizienz E innerhalb der
+Grenzwerte nach der Tabelle 1 einhalten.
+Effizienz der Messmittel für Nanopartikel
+
+Tabelle 1
+
+Beweglichkeitsdurchmesser
+
+Grenzwerte der Effizienz E
+
+23 nm Nanopartikel
+
+E < 50 %
+
+41 nm Nanopartikel
+
+50 % < E
+
+80 nm Nanopartikel
+
+70 % < E < 130 %
+
+200 nm Nanopartikel
+
+E < 200 %
+
+30 nm Tröpfchen aus Tetracontan
+(Anzahlkonzentration bis 105 cm–3)
+
+E<5%
+
+4
+
+Zulässige Auswirkung von Störgrössen
+
+4.1
+
+Als Störgrössen gelten:
+– Nanopartikel mit einem Durchmesser unter 20 nm, namentlich aus
+Treibstoff-Additiven für Verbrennungsmotoren;
+– Spritzwasser, korrosive Abgasbestandteile, Staub;
+
+17
+
+941.242
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+–
+
+Hitze in der Probe und in der Umgebung der Probenahme bei Temperaturen von 300 °C während 5 Minuten;
+Kondensation von Abgasbestandteilen;
+sehr hohe Partikelkonzentration, wie bei Messung an Motoren ohne oder
+mit beschädigtem Partikelfilter;
+Verschmutzung von Sensoren des Messmittels, namentlich durch Ablagerung von Russ und Kondensaten.
+
+–
+–
+–
+4.2
+
+Störgrössen dürfen sich nur so weit auswirken, als:
+– die Veränderung des Messergebnisses nicht ausserhalb der in Ziffer 3
+festgelegten Grenzwerte zu liegen kommt;
+– die Ausgabe des Messergebnisses nicht als gültiges Ergebnis ausgelegt
+werden kann.
+
+4.3
+
+Die Verwenderin muss gewarnt werden und eine offizielle Messung muss
+unterdrückt werden, wenn Störgrössen sich stärker auswirken, als es nach
+Ziffer 4.2 zulässig ist.
+
+5
+
+Sonstige Anforderungen
+
+5.1
+
+Der Messprozess muss so automatisiert sein, dass die subjektiven Einflüsse
+der Verwenderin eliminiert werden.
+
+5.2
+
+Bei der offiziellen Messung nach Ziffer 7 muss die Sprungantwort des
+Messwerts von 10 Prozent auf 90 Prozent bei einer rechteckförmigen, aufsteigenden oder absteigenden Änderung der Eingangskonzentration 4.5 s bis
+5.5 s (Ansprechzeit) dauern.
+
+5.3
+
+Die Dauer des Abgaseintritts bei der Probenahme bis zur Anzeige der Anzahlkonzentration muss kleiner sein als 10 s (Verzögerungszeit).
+
+5.4
+
+Für die Bauartprüfung ist eine elektronische Ausgabe der Messdaten in eine
+Textdatei mit Zeitstempel und Anzahlkonzentration und eine Erfassungsrate
+von mindestens 10 Hz vorzusehen. Die Datei muss via Schnittstelle an handelsübliche Computer herausgegeben werden können.
+
+5.5
+
+Das Messmittel ist für den portablen Betrieb im Freien auszulegen.
+
+6
+
+Messbeständigkeit
+
+6.1
+
+Die Informationen über die Funktionsweise des Messmittels enthalten nach
+Anhang 1 Ziffer 9.3 der Messmittelverordnung insbesondere detaillierte
+Angaben über die Instandhaltungspflicht des Halters, die Instandhaltungsarbeiten, deren Intervalle und Nachweis.
+
+6.2
+
+Mindestens folgende Arbeiten gehören zu den Instandhaltungsarbeiten:
+– Reinigung der mit Partikeln in Berührung kommenden Komponenten;
+– Kontrolle der eingebauten Sensoren, namentlich für Feuchtigkeit,
+Temperatur und Druck;
+– bei Bedarf eine Justierung der zur Messung der Partikelanzahl relevanten
+Sensoren.
+
+18
+
+Abgasmessmittel für Verbrennungsmotoren
+
+941.242
+
+6.3
+
+Das Messmittel muss so ausgelegt sein, dass die Instandhaltungsarbeiten
+ausreichen, um die messtechnischen Eigenschaften während der Eichfrist
+innerhalb der Fehlergrenzen zu erhalten.
+
+6.4
+
+Erfolgt nach der Instandhaltung eine Justierung des Messmittels, so ist eine
+Nacheichung erforderlich.
+
+6.5
+
+Das Eidgenössische Institut für Metrologie bestimmt das Vorgehen bei der
+Nacheichung im Einzelfall aufgrund der Bauart eines Messmittels.
+
+7
+
+Offizielle Messung
+
+7.1
+
+Als offizielle Messung gilt der für die offizielle Abgasmessung reglementierte
+Messablauf.
+
+7.2
+
+Die offizielle Messung muss:
+– von der Verwenderin ein- und ausgeschaltet werden;
+– ohne Unterbruch durchgeführt werden;
+– maximal 5 Minuten dauern;
+– aus den Messwerten den Spitzenwert bestimmen;
+– mindestens folgende Werte anzeigen: aktueller Messwert, Spitzenwert
+sowie Messdauer nach Einschalten der offiziellen Messung in Sekunden.
+
+7.3
+
+Am Ende der offiziellen Messung muss das Messmittel folgende Angaben
+dauerhaft aufzeichnen:
+– Bezeichnung «offizielle Messung»;
+– Datum und Zeit der Messung;
+– Spitzenwert der Anzahlkonzentration;
+– Dauer der Messung.
+
+19
+
+941.242
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
+
+Anhang 530
+(Art. 9d)
+
+Konformitätskennzeichen und zusätzliche erforderliche
+Aufschriften für Messmittel für Nanopartikel
+Kennzeichen und Aufschriften
+1
+
+Symbol
+Messmittel für Nanopartikel müssen versehen sein mit:
+a. folgendem Konformitätskennzeichen und folgender Kennnummer:
+1. Konformitätskennzeichen, dargestellt durch folgendes Symbol, mit
+einer Mindesthöhe von 5 mm:
+
+CH
+2.
+
+b.
+
+c.
+
+2
+
+Kennnummer(n) der Konformitätsbewertungsstelle(n), die die
+Produktprüfung(en) vorgenommen hat (haben);
+folgendem Metrologie-Kennzeichen: Buchstabe «M» und die letzten
+beiden Ziffern des Jahres, in dem das Kennzeichen angebracht wurde,
+eingerahmt durch ein Rechteck, wobei die Höhe des Rechtecks der Höhe
+des Konformitätskennzeichens entspricht; das Metrologie-Kennzeichen
+steht unmittelbar hinter dem Konformitätskennzeichen;
+folgenden Aufschriften:
+1. Name der Herstellerin,
+2. Nummer des Bauartprüfzertifikats,
+3. Modell und Seriennummer des Messmittels.
+
+Einrichtung zum Anbringen des Konformitätskennzeichens
+Am Messmittel sind geeignete Einrichtungen zum Anbringen des Konformitätskennzeichens und der Aufschriften vorzusehen. Sie müssen so beschaffen sein, dass sich die Kennzeichen und Aufschriften nicht entfernen
+lassen, ohne beschädigt zu werden, und dass die Kennzeichen und Aufschriften bei normaler Gebrauchslage des Messmittels gut sichtbar sind. Das
+Kennzeichen und die Aufschriften sind einander deutlich zugeordnet am
+Messmittel anzubringen.
+
+3
+
+Verwendung eines Kennzeichnungsschilds
+Wird ein Kennzeichnungsschild verwendet, so muss es gesichert werden
+können, es sei denn, es lässt sich nicht entfernen, ohne zerstört zu werden. Ist
+das Kennzeichnungsschild zu sichern, so muss ein Sicherungsstempel angebracht werden können.
+
+30
+
+20
+
+Eingefügt durch Ziff. II der V des EJPD vom 22. Aug. 2012 (AS 2012 5371). Bereinigt
+gemäss Ziff. I 14 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im
+Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
