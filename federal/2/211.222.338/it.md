@@ -5,33 +5,31 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1977 sull'accoglimento di minori a scopo di affiliazione (Ordinanza sull'affiliazione, OAMin)"
 short: "OAMin"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1931_1931_1931/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1931_1931_1931-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 211.222.338
 Ordinanza
 sull’accoglimento di minori a scopo di affiliazione
-e di adozione
-(OAMin)1
-del 19 ottobre 1977 (Stato 1° gennaio 2012)
+(Ordinanza sull’affiliazione, OAMin)1
+del 19 ottobre 1977 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 316 capoverso 2 del Codice civile (CC)2;
-visto l’articolo 26 della legge federale del 22 giugno 20013 relativa alla Convenzione
-dell’Aia sull’adozione e a provvedimenti per la protezione del minore nelle adozioni
-internazionali (LF-CAA);
-visto l’articolo 30 capoverso 1 lettera c della legge federale del 16 dicembre 20054
-sugli stranieri,5
+visto l’articolo 30 capoverso 2 della legge del 16 dicembre 20053 sugli stranieri;
+in esecuzione della Convenzione del 20 novembre 19894 sui diritti del fanciullo;
+in esecuzione della Convenzione dell’Aia del 19 ottobre 19965 sulla protezione
+dei minori,6
 ordina:
 
 Sezione 1. Disposizioni generali
 Art. 1
 
-Principio
+Principi7
 
-1 L’accoglimento di minorenni fuori della casa dei genitori abbisogna di un’autoriz-
+1 L’accoglimento di minori8 fuori della casa dei genitori abbisogna di un’autoriz-
 
 zazione ai sensi della presente ordinanza e soggiace a vigilanza.
 2 Indipendentemente
@@ -41,28 +39,36 @@ vietato se le persone interessate non sono all’altezza del compito per quanto 
 
 3 Sono riservate:
 
-a.
-
-le competenze dei genitori, degli organi di tutela e della giustizia penale dei
-minorenni;
-
+a.9 le competenze dei genitori, dell’autorità di protezione dei minori e della giustizia penale minorile;
 b.
 
-le disposizioni del diritto pubblico per la protezione dei minorenni, soprattutto in merito alla lotta contro la tubercolosi.
+le disposizioni del diritto pubblico per la protezione dei minori, soprattutto in
+merito alla lotta contro la tubercolosi.
 
 RU 1977 1931
 1
-Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4167).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
 2
 RS 210
 3
-RS 211.221.31
-4
 RS 142.20
+4
+RS 0.107
 5
-Nuovo testo giusta il n. I 1 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5627).
+RS 0.211.231.011
+6
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+7
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+8
+Nuovo termine giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801). Di detta mod. é tenuto conto in tutto il presente testo.
+9
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
 
 1
 
@@ -70,40 +76,122 @@ Nuovo testo giusta il n. I 1 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2
 
 Disposizioni di complemento e d'applicazione del CC
 
-Autorità competente
+4 Non è richiesta un’autorizzazione per accudire e collocare minori nell’ambito di
 
-Art. 26
+programmi di scambio scolastici, soggiorni alla pari e simili soggiorni fuori dalla
+casa dei genitori, che non sono ordinati da un’autorità.10
+Art. 1a11
 
-1 L’autorità competente per il rilascio dell’autorizzazione e l’esercizio della vigilan-
+Bene del minore
 
-za (detta qui di seguito autorità) è:
+1 Nella
+
+decisione sulla concessione o la revoca di un’autorizzazione nonché
+nell’esercizio della vigilanza il criterio preminente di giudizio è il bene del minore.
+
+2 L’autorità di protezione dei minori provvede affinché il minore accudito presso una
+
+famiglia affiliante o in istituto:
 a.
 
-in materia di accoglimento in una famiglia, in istituti e a giornata, l’autorità
-tutoria del luogo del collocamento del minorenne.
+venga informato, in modo adeguato alla sua età, circa i propri diritti, in particolare procedurali;
 
 b.
 
-...7
+ottenga una persona di fiducia a cui possa rivolgersi in caso di domande o
+problemi;
 
-2 I Cantoni possono affidare i compiti di cui al capoverso 1 lettera a ad altre autorità
+c.
 
-o uffici idonei.
+partecipi, in modo adeguato alla sua età, a tutte le decisioni determinanti per
+la sua vita.
+
+Art. 212
+
+Autorità competente
+
+1 L’autorità competente per il rilascio dell’autorizzazione, la ricezione delle comuni-
+
+cazioni e l’esercizio della vigilanza (di seguito «autorità») è,
+a.
+
+in caso di accoglimento in una famiglia, in un istituto o a giornata: l’autorità
+di protezione dei minori del luogo del collocamento del minore;
+
+b.
+
+in caso di servizi offerti nell’ambito dell’accoglimento in famiglia: un’autorità centrale cantonale designata dal Cantone in cui ha sede o domicilio il
+fornitore.
+
+2 I Cantoni possono affidare i compiti di cui al capoverso 1 lettera a:
+
+a.
+
+ad altre autorità cantonali o comunali idonee, in caso di accoglimento in una
+famiglia o in un istituto;
+
+b.
+
+ad altre autorità o servizi cantonali o comunali idonei, in caso di accoglimento a giornata.
+
+Art. 2a13
+
+Relazioni internazionali
+
+1 L’autorità
+
+competente può ordinare un collocamento a tempo determinato di
+minore presso una famiglia o un istituto all’estero se:
+a.
+
+10
+11
+12
+13
+
+2
+
+ha designato una persona di fiducia in Svizzera a cui il minore accudito
+all’estero può rivolgersi in caso di domande o problemi;
+
+Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+
+Accoglimento di minori a scopo di affiliazione e di adozione
+
+211.222.338
+
+b.
+
+prima del collocamento, coinvolge l’autorità centrale cantonale di cui
+all’articolo 2 della legge federale del 21 dicembre 200714 sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei
+minori e degli adulti e ottiene dall’autorità straniera competente in materia il
+consenso per il collocamento; e
+
+c.
+
+la famiglia affiliante o l’istituto all’estero dispongono di un’autorizzazione
+della competente autorità straniera e sono sottoposti alla sua vigilanza.
+
+2 Se il minore è accolto da parenti o da persone prossime con domicilio all’estero
+
+designate dai suoi genitori, è possibile in singoli casi derogare alle condizioni di cui
+alle lettere a–c se l’autorità competente ha previamente accertato che il bene del
+minore non è compromesso.
 Art. 3
 
 Diritto cantonale
 
-1 I Cantoni sono autorizzati a emanare, a protezione dei minorenni che crescono
+1 I Cantoni sono autorizzati a emanare, a protezione dei minori che crescono fuori
 
-fuori della casa dei genitori, disposizioni che vanno oltre quelle della presente ordinanza.
+della casa dei genitori, disposizioni che vanno oltre quelle della presente ordinanza.
 2 È riservato ai Cantoni di promuovere l’affiliazione soprattutto:
 
-a.
-
-adottando provvedimenti per la formazione, il perfezionamento e la consulenza dei genitori affilianti, degli educatori di bambini e degli educatori negli
-istituti, come pure per la mediazione di buoni posti per gli affiliati nelle
-famiglie e negli istituti;
-
+a.15 adottando provvedimenti per la formazione, il perfezionamento e la consulenza di genitori affilianti e degli esperti, come pure per la mediazione di
+buoni posti per gli affiliati nelle famiglie e negli istituti;
 b.
 
 approntando modelli di contratti di affiliazione e moduli per istanze e comunicazioni, adottando direttive relative alla determinazione dei compensi e
@@ -111,44 +199,51 @@ distribuendo fogli d’istruzione su i diritti e i doveri dei genitori e dei gen
 affilianti.
 
 Sezione 2. Accoglimento in una famiglia
-Art. 4
+Art. 416
 
 Obbligo d’autorizzazione
 
-1 Chi accoglie nella propria economia domestica per la cura e l’educazione, durante
+1 Chi accoglie nella propria economia domestica un minore a scopo di affiliazione
 
-più di tre mesi o a tempo indeterminato, gratuitamente o verso compenso, un minorenne che sia ancora sottoposto all’obbligo scolastico o che non abbia ancora
-compiuto i quindici anni d’età, dev’esserne autorizzato dall’autorità.8
-2 L’obbligo d’autorizzazione sussiste anche:
-
-6
-7
-8
-
-2
-
+necessita di un’autorizzazione dell’autorità se il minore è accolto:
 a.
 
-se il collocamento del minorenne è ordinato da un’autorità;
+per più di un mese dietro compenso; oppure
 
 b.
 
-se l’affiliato non trascorre il fine settimana nella famiglia affiliante.
+per più di tre mesi a titolo gratuito.
 
-Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4167).
-Abrogata dal n. II 1 dell’all. all’O del 29 giu. 2011 sull’adozione, con effetto dal
-1° gen. 2012 (RU 2011 3637).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4167).
+2 Chi, nell’ambito di interventi in situazioni di crisi, accoglie regolarmente minori
 
-Accoglimento di minori a scopo di affiliazione e di adozione
+nella propria economia domestica, dietro compenso o a titolo gratuito, necessita di
+un’autorizzazione indipendentemente dalla durata dell’accoglimento.
+3 L’obbligo d’autorizzazione sussiste anche:
+
+14
+15
+16
+
+RS 211.222.32
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+
+3
 
 211.222.338
 
-3 I Cantoni possono abrogare l’obbligo d’autorizzazione per l’accoglimento di mino-
+Disposizioni di complemento e d'applicazione del CC
 
-renni da parte di loro congiunti.
+a.
+
+se il collocamento del minore è ordinato da un’autorità;
+
+b.
+
+se il minore non trascorre il fine settimana nella famiglia affiliante.
+
 Art. 5
 
 Premesse generali dell’autorizzazione
@@ -158,9 +253,9 @@ Premesse generali dell’autorizzazione
 viventi, per la loro personalità, salute e idoneità a educare l’affiliato, come pure per
 le condizioni d’abitazione, offrono garanzia per la cura, l’educazione e la formazione dell’affiliato e se non è messo in pericolo il bene degli altri figli che vivono nella
 famiglia affiliante.
-2 e 3 ...9
+2 e 3 ...17
 
-Art. 610
+Art. 618
 
 Accoglimento di affiliandi stranieri
 
@@ -177,19 +272,21 @@ ufficiali svizzere, l’autorità può esigerne la traduzione.
 
 dell’affiliando in Svizzera come se fosse loro figlio, indipendentemente dall’evoluzione del rapporto di affiliazione, come pure a rimborsare all’ente pubblico le
 spese di mantenimento dell’affiliando sopportate in loro vece.
-Art. 6a11
-Art. 6b12
+Art. 6a19
+Art. 6b20
 
-Accoglimento agevolato di minorenni stranieri
+Accoglimento agevolato di minori stranieri
 
 Le condizioni di cui all’articolo 6 non si applicano all’accoglimento di un affiliando
-straniero che abbia vissuto finora all’estero, se:13
+straniero che abbia vissuto finora all’estero, se:21
 
-9
-10
-11
-12
-13
+17
+18
+19
+20
+21
+
+4
 
 a.
 
@@ -199,20 +296,19 @@ b.
 
 egli è stato collocato per ordine o intervento di un’autorità federale.
 
-Abrogati dal n. I dell’O del 29 nov. 2002 (RU 2002 4167).
+Abrogati dal n. I dell’O del 29 nov. 2002, con effetto dal 1° gen. 2003 (RU 2002 4167).
 Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4167).
-Abrogato dal n. I dell’O del 29 nov. 2002 (RU 2002 4167).
-Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
+Abrogato dal n. I dell’O del 29 nov. 2002, con effetto dal 1° gen. 2003 (RU 2002 4167).
+Introdotto dal n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
 Nuovo testo giusta il n. I dell’O del 29 nov. 2002, in vigore dal 1° gen. 2003
 (RU 2002 4167).
 
-3
+Accoglimento di minori a scopo di affiliazione e di adozione
 
-211.222.338
 Art. 7
 
-Disposizioni di complemento e d'applicazione del CC
+211.222.338
 
 Indagine
 
@@ -221,7 +317,7 @@ Indagine
 deve indagare sulle circostanze in maniera adeguata, soprattutto con
 visite in casa e, se necessario, facendo ricorso a periti.
 
-2 ...14
+2 ...22
 
 Art. 8
 
@@ -235,23 +331,24 @@ liato.
 limitata nel tempo e gravata di oneri e condizioni.
 3 L’affiliato deve essere convenientemente assicurato contro le malattie, gli infortuni
 
-e la responsabilità civile.15
+e la responsabilità civile.23
 4 L’autorizzazione rilasciata per l’accoglimento di un affiliando straniero che abbia
 
 vissuto finora all’estero (art. 6) produce effetti soltanto dopo che sia rilasciato il
-visto o assicurato il permesso di dimora (art. 8a).16
-Art. 8a17
+visto o assicurato il permesso di dimora (art. 8a).24
+Art. 8a25
 
-Ufficio cantonale degli stranieri
+Autorità cantonale competente in materia di migrazione
 
-1 L’autorità trasmette all’ufficio cantonale degli stranieri l’autorizzazione per l’acco-
+1 L’autorità trasmette all’autorità cantonale competente in materia di migrazione
 
-glimento di un affiliando straniero che abbia vissuto finora all’estero, con il proprio
-rapporto sulla famiglia affiliante.
-2 L’ufficio cantonale degli stranieri decide del rilascio del visto o dell’assicurazione
+l’autorizzazione per l’accoglimento di un minore straniero che abbia vissuto fino a
+quel momento all’estero, corredato del proprio rapporto sulla famiglia affiliante.
+2 L’autorità cantonale competente in materia di migrazione decide se rilasciare il
 
-del permesso di dimora per l’affiliando e comunica la decisione all’autorità.
-Art. 8b18
+visto o assicurare la concessione del permesso di dimora per il minore e comunica la
+propria decisione all’autorità.
+Art. 8b26
 
 Obbligo di annuncio
 
@@ -260,89 +357,28 @@ Art. 9
 
 Modificazione delle circostanze
 
-1 I genitori affilianti devono comunicare immediatamente all’autorità tutte le modi-
+1 I genitori affilianti devono comunicare immediatamente all’autorità tutte le modifi-
 
-ficazioni importanti delle circostanze, soprattutto il cambiamento d’abitazione, come
+cazioni importanti delle circostanze, soprattutto il cambiamento d’abitazione, come
 pure la rescissione del rapporto di affiliazione e, se è conosciuto, il nuovo luogo di
-dimora del figlio.
-2 Essi devono comunicare gli avvenimenti importanti anche al rappresentante legale
+dimora del minore.27
+22
+23
+24
+25
+26
+27
 
-o a chi ha provveduto al collocamento.
-14
-15
-16
-17
-18
-
-4
-
-Abrogato dal n. I dell’O del 29 nov. 2002 (RU 2002 4167).
-Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
+Abrogato dal n. I dell’O del 29 nov. 2002, con effetto dal 1° gen. 2003 (RU 2002 4167).
+Introdotto dal n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
 Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54). Nuovo testo giusta il n. I dell’O
 del 29 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4167).
 Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54). Nuovo testo giusta il n. I dell’O
-del 29 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4167).
+del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
 Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54). Nuovo testo giusta il n. I dell’O
 del 29 nov. 2002, in vigore dal 1° gen. 2003 (RU 2002 4167).
-
-Accoglimento di minori a scopo di affiliazione e di adozione
-
-Art. 10
-
-211.222.338
-
-Vigilanza
-
-1 L’autorità designa una persona adatta che visiti la famiglia affiliante quando neces-
-
-sario, ma almeno una volta l’anno.
-2 Il visitatore accerta che siano adempiute le premesse della continuazione del rap-
-
-porto di affiliazione; egli consiglia i genitori affilianti e li aiuta a superare le difficoltà.
-3 Ove sia data la garanzia che il rapporto di affiliazione sia sufficientemente sorve-
-
-gliato dal rappresentante legale o da chi ha provveduto al collocamento, o che una
-messa in pericolo appaia esclusa per altri motivi, l’autorità può sospendere le visite.
-4 L’autorità
-
-vigila affinché sia debitamente regolata la rappresentanza legale
-dell’affiliando.19
-
-Art. 11
-
-Revoca dell’autorizzazione
-
-1 Ove deficienze o difficoltà non possano essere eliminate neppure in collaborazione
-
-con il rappresentante legale o con chi ha provveduto al collocamento e appaiano
-inutili altri provvedimenti, l’autorità revoca l’autorizzazione e invita il rappresentante legale o chi ha provveduto al collocamento, a collocare il figlio altrove, entro un
-termine ragionevole.
-2 Se tale invito risulta vano, l’autorità ne informa l’autorità tutoria del domicilio e, se
-
-del caso, del luogo di dimora dell’affiliato (art. 315 CC).
-3 Se vi è pericolo nel ritardo, l’autorità ritira subito l’affiliato, informandone l’auto-
-
-rità tutoria, e lo colloca temporaneamente altrove.
-
-Sezione 2a:20
-Art. 11a a 11j
-Abrogati
-
-Sezione 3. Accoglimento a giornata
-Art. 12
-1 Chi si offre genericamente di accogliere regolarmente nella propria economia do-
-
-mestica, durante la giornata e dietro compenso, minorenni di meno di dodici anni,
-deve informarne le autorità.
-2 Alla vigilanza dell’autorità sono applicabili analogicamente le disposizioni sull’ac-
-
-coglimento in una famiglia (art. 5 e 10).
-19
-20
-
-Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
-Introdotta dal n. I dell’O del 29 nov. 2002 (RU 2002 4167). Abrogata dal n. II 1 dell’all.
-all’O del 29 giu. 2011 sull’adozione, con effetto dal 1° gen. 2012 (RU 2011 3637).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
 
 5
 
@@ -350,8 +386,70 @@ all’O del 29 giu. 2011 sull’adozione, con effetto dal 1° gen. 2012 (RU 2011
 
 Disposizioni di complemento e d'applicazione del CC
 
-3 L’autorità vieta ai genitori affilianti a giornata, informandone il rappresentante legale, l’ulteriore accoglimento di minorenni, ove altri provvedimenti per eliminare
-deficienze e difficoltà siano risultati vani, oppure appaiano insufficienti sin
+2 Essi devono comunicare gli avvenimenti importanti anche al rappresentante legale
+
+o a chi ha provveduto al collocamento.
+Art. 1028
+
+Vigilanza
+
+1 Un esperto designato dall’autorità visita la famiglia affiliante quando necessario,
+
+ma almeno una volta all’anno; redige un verbale di queste visite.
+2 L’esperto accerta che siano adempiute le premesse della continuazione del rapporto
+
+di affiliazione. Consiglia i genitori affilianti in caso di necessità.
+3 L’autorità
+
+vigila affinché la rappresentanza legale del minore sia debitamente
+disciplinata e quest’ultimo partecipi, in modo adeguato alla sua età, alle decisioni
+determinanti per la sua vita.
+Art. 1129
+
+Revoca dell’autorizzazione
+
+1 Ove deficienze o difficoltà non possano essere eliminate neppure in collaborazione
+
+con il rappresentante legale o con chi ha provveduto al collocamento e appaiano
+inutili altri provvedimenti, l’autorità revoca l’autorizzazione e invita il rappresentante legale o chi ha provveduto al collocamento a collocare il minore altrove, entro
+un termine ragionevole.
+2 Se tale invito risulta vano, l’autorità ne informa l’autorità di protezione dei minori
+
+del domicilio e, se del caso, del luogo di dimora del minore.
+3 Se vi è pericolo nel ritardo, l’autorità ritira subito il minore, informandone l’auto-
+
+rità di protezione dei minori, e lo colloca temporaneamente altrove.
+Art. 11a a 11j30
+
+Sezione 3. Accoglimento a giornata
+Art. 12
+1 Chi si offre genericamente di accogliere regolarmente nella propria economia do-
+
+mestica, durante la giornata e dietro compenso, minori di meno di dodici anni, deve
+informarne le autorità.
+2 Alla vigilanza dell’autorità sono applicabili analogicamente le disposizioni sull’ac-
+
+coglimento in una famiglia (art. 5 e 10).
+3 L’autorità vieta ai genitori affilianti a giornata, informandone il rappresentante le-
+
+gale, l’ulteriore accoglimento di minori, ove altri provvedimenti per eliminare defi28
+29
+30
+
+6
+
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+Introdotta dal n. I dell’O del 29 nov. 2002 (RU 2002 4167). Abrogata dal n. II 1 dell’all.
+all’O del 29 giu. 2011 sull’adozione, con effetto dal 1° gen. 2012 (RU 2011 3637).
+
+Accoglimento di minori a scopo di affiliazione e di adozione
+
+211.222.338
+
+cienze e difficoltà siano risultati vani, oppure appaiano insufficienti sin
 dall’inizio.
 
 Sezione 4. Accoglimento in istituti
@@ -363,12 +461,11 @@ Obbligo d’autorizzazione
 
 a.
 
-ospitare minorenni, di giorno e di notte, per l’educazione, l’assistenza, la formazione, l’osservazione o il trattamento;
+ospitare minori, di giorno e di notte, per l’educazione, l’assistenza, la formazione, l’osservazione o il trattamento;
 
 b.
 
-accogliere e assistere regolarmente durante la giornata minorenni di meno di
-dodici anni (asili nido, ricreatori e simili).
+accogliere e assistere regolarmente durante la giornata minori di meno di dodici anni (asili nido, ricreatori e simili).
 
 2 Non soggiacciono ad autorizzazione:
 
@@ -379,8 +476,7 @@ a vigilanza particolare in virtù della legislazione sociale, scolastica o sanit
 
 b.
 
-le scuole speciali ammesse dall’Ufficio federale delle assicurazioni sociali,
-nell’ambito dell’assicurazione per l’invalidità;
+...31
 
 c.
 
@@ -389,9 +485,9 @@ divergenti;
 
 d.
 
-le istituzioni designate dal diritto cantonale per minorenni che hanno adempiuto l’obbligo scolastico.
+... 32
 
-3 I minorenni possono essere accolti soltanto dopo il rilascio dell’autorizzazione.
+3 I minori possono essere accolti soltanto dopo il rilascio dell’autorizzazione.
 
 Art. 14
 
@@ -405,8 +501,7 @@ scopo, forma giuridica e base finanziaria dell’istituto;
 
 b.
 
-numero, età e genere di minorenni che possono essere accolti e, se del caso,
-programma d’insegnamento o cure terapeutiche offerte;
+numero, età e genere di minori che possono essere accolti e, se del caso, programma d’insegnamento o cure terapeutiche offerte;
 
 c.
 
@@ -422,13 +517,18 @@ tempo libero.
 resi noti gli organi.
 3 L’autorità può richiedere documenti giustificativi e altre informazioni utili.
 
-6
+31
+32
 
-Accoglimento di minori a scopo di affiliazione e di adozione
+Abrogata dal n. I dell’O del 10 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 5801).
+Abrogata dal n. I dell’O del 10 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 5801).
 
-Art. 15
+7
 
 211.222.338
+Art. 15
+
+Disposizioni di complemento e d'applicazione del CC
 
 Premesse dell’autorizzazione
 
@@ -436,13 +536,13 @@ Premesse dell’autorizzazione
 
 a.
 
-è assicurata la cura necessaria allo sviluppo fisico e mentale dei minorenni;
+è assicurata la cura necessaria allo sviluppo fisico e mentale dei minori;
 
 b.
 
 il direttore e i suoi collaboratori sono adatti, quanto a personalità, stato di
 salute, idoneità a educare e formazione, ad assumere il compito che li
-attende e se il numero dei collaboratori basta per la cura dei minorenni
+attende e se il numero dei collaboratori basta per la cura dei minori
 accolti nell’istituto;
 
 c.
@@ -460,8 +560,8 @@ l’istituto ha una base economica sicura;
 
 f.
 
-i minorenni sono convenientemente assicurati contro le malattie, gli infortuni
-e la responsabilità civile.
+i minori sono convenientemente assicurati contro le malattie, gli infortuni e
+la responsabilità civile.
 
 2 Prima di rilasciare l’autorizzazione, l’autorità esamina in modo adeguato, in parti-
 
@@ -479,16 +579,50 @@ all’organismo da cui dipende l’istituto.
 essere rilasciata in prova o limitata nel tempo e gravata di oneri e condizioni.
 3 Se cambia il direttore responsabile, dev’essere richiesta una nuova autorizzazione.
 
-Art. 17
+Art. 16a33
 
-Lista dei minorenni
+Nuovo collocamento
 
-1 Dev’essere tenuta una lista dei minorenni accolti nella quale figurino i dati se-
+1 Un istituto può procedere a un nuovo collocamento di minore presso una famiglia
 
-guenti:
+affiliante o un altro istituto, se:
 a.
 
-generalità del minorenne e dei genitori;
+la famiglia affiliante o l’altro istituto dispone di un’autorizzazione e soggiace
+a vigilanza;
+
+b.
+
+la persona o l’autorità che ha disposto il collocamento in istituto ha approvato il nuovo collocamento; e
+
+c.
+
+il minore è stato reso partecipe della decisione in modo adeguato alla sua età.
+
+2 Ai nuovi collocamenti all’estero si applica inoltre l’articolo 2a.
+3 I capoversi 1 e 2 si applicano anche ai collocamenti regolari durante i fine setti-
+
+mana e le vacanze.
+
+33
+
+8
+
+Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+
+Accoglimento di minori a scopo di affiliazione e di adozione
+
+Art. 17
+
+211.222.338
+
+Lista dei minori
+
+1 Dev’essere tenuta una lista dei minori accolti nella quale figurino i dati seguenti:
+
+a.
+
+generalità del minore34 e dei genitori;
 
 b.
 
@@ -510,16 +644,10 @@ f.
 
 avvenimenti particolari.
 
-2 Per gli istituti che accolgono minorenni soltanto durante la giornata, devono figu-
+2 Per gli istituti che accolgono minori soltanto durante la giornata, devono figurare
 
-rare unicamente le generalità degli stessi e dei genitori o dei genitori affilianti.
-
-7
-
-211.222.338
+unicamente le generalità degli stessi e dei genitori o dei genitori affilianti.
 Art. 18
-
-Disposizioni di complemento e d'applicazione del CC
 
 Modificazione delle circostanze
 
@@ -529,10 +657,10 @@ tempestivamente all’autorità previste modificazioni rilevanti dell’organizz
 delle attrezzature o dell’attività dell’istituto, soprattutto anche l’ampliamento, il trasferimento o la chiusura dell’esercizio.
 2 Inoltre devono essere comunicati tutti gli avvenimenti particolari che concernono
 
-la salute o la sicurezza dei minorenni, soprattutto malattie gravi, infortuni o decessi.
-3 L’autorizzazione può essere mantenuta soltanto se è assicurato il bene dei mino-
+la salute o la sicurezza dei minori, soprattutto malattie gravi, infortuni o decessi.
+3 L’autorizzazione può essere mantenuta soltanto se è assicurato il bene dei minori;
 
-renni; essa deve essere, se del caso, modificata e gravata di nuovi oneri e condizioni.
+essa deve essere, se del caso, modificata e gravata di nuovi oneri e condizioni.
 Art. 19
 
 Vigilanza
@@ -542,7 +670,7 @@ Vigilanza
 sario, tuttavia almeno ogni due anni.
 2 Essi hanno il compito di farsi un giudizio, in ogni maniera adeguata, in particolare
 
-anche con colloqui, sullo stato di salute dei minorenni e sulle cure loro prodigate.
+anche con colloqui, sullo stato di salute dei minori e sulle cure loro prodigate.
 3 Essi vigilano affinché siano adempiute le premesse per il rilascio dell’autorizza-
 
 zione e rispettati gli oneri e le condizioni.
@@ -557,41 +685,52 @@ cui dipende l’istituto, a provvedere immediatamente alla rimozione delle medes
 2 L’autorità può sottoporre l’istituto a vigilanza speciale ed emanare in merito
 prescrizioni particolari.
 3 Ove tali provvedimenti risultino vani, oppure appaiano insufficienti sin dall’inizio,
-l’autorità revoca l’autorizzazione, prende tempestivamente le disposizioni necessarie
-alla chiusura dell’istituto e aiuta, se del caso, chi ha provveduto al collocamento a
-collocare altrove i minorenni; se vi è pericolo nel ritardo l’autorità decide la chiusura
-istantanea dell’istituto.
+l’autorità revoca l’autorizzazione. Prende tempestivamente le disposizioni necessarie
+
+34
+
+Nuovo termine giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801). Di detta mod. é tenuto conto in tutto il presente testo.
+
+9
+
+211.222.338
+
+Disposizioni di complemento e d'applicazione del CC
+
+alla chiusura dell’istituto e aiuta, se necessario, a collocare altrove i minori; se vi è
+pericolo nel ritardo decide immediatamente le misure necessarie.35
 
 Sezione 5. Procedura
 Art. 21
 
 Inserti
 
-1 L’autorità tiene inserti ordinati:
-
-8
+1 L’autorità tiene inserti:36
 
 a.
 
-sui minorenni accolti in una famiglia, con i dati seguenti: generalità dell’affiliato e dei genitori affilianti, inizio e fine del rapporto di affiliazione, esito
-delle visite ed eventuali provvedimenti;
+sui minori accolti in una famiglia, con i dati seguenti: generalità dell’affiliato
+e dei genitori affilianti, inizio e fine del rapporto di affiliazione, esito delle
+visite ed eventuali provvedimenti;
 
 b.
 
 sui genitori affilianti a giornata, con i dati seguenti: generalità degli affilianti, numero dei posti disponibili, esito delle visite ed eventuali provvedimenti;
 
-Accoglimento di minori a scopo di affiliazione e di adozione
-
 c.
 
-211.222.338
+sugli istituti, con i dati seguenti: generalità del direttore e, se del caso, l’organismo da cui dipendono, numero dei minori, esito delle visite ed eventuali
+provvedimenti;
 
-sugli istituti, con i dati seguenti: generalità del direttore e, se del caso, l’organismo da cui dipendono, numero dei minorenni, esito delle visite ed eventuali provvedimenti.
-
-2 Il diritto cantonale può prevedere il rilevamento di altri dati.21
+d.37 sui fornitori di servizi nell’ambito dell’accoglimento in famiglia, con le
+seguenti indicazioni: generalità delle persone preposte alla gestione; generalità dei genitori affilianti con cui sussiste una collaborazione; generalità dei
+minori a cui è stato procurato un posto o che sono stati collocati; risultati
+dell’attività di sorveglianza ed eventuali misure.
+2 Il diritto cantonale può prevedere il rilevamento di altri dati.38
 3 Il Dipartimento federale di giustizia e polizia può ordinare l’esecuzione di indagini
 statistiche sugli affiliati ed emanare le disposizioni necessarie; l’Ufficio federale di
-statistica esegue le indagini.22
+statistica esegue le indagini.39
 
 Art. 22
 
@@ -599,22 +738,43 @@ Segreto
 
 Tutte le persone attive nella vigilanza sugli affiliati sono obbligate a serbare il
 segreto nei confronti di terzi.
+
+35
+36
+37
+38
+39
+
+10
+
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+Introdotta dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+Nuovo testo giusta il n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989
+(RU 1989 54).
+Introdotto dal n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
+
+Accoglimento di minori a scopo di affiliazione e di adozione
+
 Art. 23
+
+211.222.338
 
 Comunicazione
 
-1 Il controllo degli abitanti nel Comune deve comunicare all’autorità i nominativi dei
+1 Il controllo degli abitanti del Comune comunica all’autorità l’arrivo di minori che
 
-minorenni giunti nel Comune che non hanno ancora adempiuto l’obbligo scolastico
-o raggiunto il quindicesimo anno d’età e che non vivono con il loro genitori.
-2 Se l’autorità viene a conoscenza del fatto che un minorenne è collocato presso una
-
+non vivono presso i loro genitori.40
+2 Se l’autorità viene a conoscenza del fatto che un minore è collocato presso una
 famiglia affiliante, ne informa l’autorità competente di tale luogo; ciò vale analogicamente se una famiglia affiliante ha trasferito il proprio domicilio.
+
 Art. 24
 
 Assistenza fra le autorità
 
-Le autorità alle quali è affidata la vigilanza sugli affiliati e le altre autorità responsabili della protezione dei minorenni si devono reciproca assistenza amministrativa e
+Le autorità alle quali è affidata la vigilanza sugli affiliati e le altre autorità responsabili della protezione dei minori si devono reciproca assistenza amministrativa e
 giudiziaria.
 Art. 25
 
@@ -625,51 +785,54 @@ Gratuità
 zione in una famiglia o a giornata soltanto se vi sono stati ripetuti o gravi reclami.
 2 Gli esborsi supplementari dell’autorità, quali spese per lavori affidati a terzi, pos-
 
-sono essere messi a carico dei richiedenti.23
+sono essere messi a carico dei richiedenti.41
 Art. 26
 
-Sanzioni24
+Sanzioni42
 
 1 L’autorità infligge una multa disciplinare fino a 1000 franchi a chi intenzionalmen-
 
 te o per negligenza viola gli obblighi risultanti dalla presente ordinanza o da una
-decisione presa in base alla stessa.25
-
-21
-22
-23
-24
-25
-
-Nuovo testo giusta il n. I dell’O del 21 dic. 1988 (RU 1989 54).
-Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
-Introdotto dal n. I dell’O del 21 dic. 1988 (RU 1989 54).
-Nuovo testo giusta il n. I dell’O del 21 dic. 1988 (RU 1989 54).
-Nuovo testo giusta il n. I dell’O del 21 dic. 1988 (RU 1989 54).
-
-9
-
-211.222.338
-
-Disposizioni di complemento e d'applicazione del CC
-
+decisione presa in base alla stessa.43
 2 Se è inflitta una multa disciplinare, l’autorità può, in caso di recidiva, comminare la
 
 pena della multa per disobbedienza a decisioni delle autorità, ai sensi dell’articolo
-292 del Codice penale26.27
+292 del Codice penale44.45
 3 Autorità o funzionari che nell’esercizio della loro attività accertano o apprendono
 
 che un’infrazione è stata commessa contro le disposizioni della presente ordinanza
 sono obbligati a denunziarla subito all’autorità.
+
+40
+41
+42
+43
+44
+45
+
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+Introdotto dal n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989 (RU 1989 54).
+Nuovo testo giusta il n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989
+(RU 1989 54).
+Nuovo testo giusta il n. I dell’O del 21 dic. 1988, in vigore dal 1° gen. 1989
+(RU 1989 54).
+RS 311.0
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
+dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+
+11
+
+211.222.338
 Art. 27
+
+Disposizioni di complemento e d'applicazione del CC
 
 Procedura di ricorso
 
-1 Contro
+1 Contro le decisioni emanate dall’autorità di protezione dei minori in applicazione
 
-le decisioni emanate dall’autorità tutoria in applicazione della presente
-ordinanza, è dato ricorso all’autorità di vigilanza sulle tutele (art. 420 CC).
-
+della presente ordinanza è dato ricorso al giudice competente (art. 450 CC).46
 2 Se le competenze dell’autorità sono state affidate ad altri uffici, il ricorso contro le
 
 decisioni è retto dal diritto cantonale.
@@ -697,24 +860,51 @@ Abolizione di disposizioni cantonali
 1 Con
 
 l’entrata in vigore della presente ordinanza sono abrogate le disposizioni
-cantonali sulla protezione dei minorenni che vivono fuori della casa dei genitori,
-salvo diversa disposizione del diritto federale (art. 51 tit. fin. CC).
+cantonali sulla protezione dei minori che vivono fuori della casa dei genitori, salvo
+diversa disposizione del diritto federale (art. 51 tit. fin. CC).
 
-2 Le disposizioni cantonali sull’organizzazione della protezione dei minorenni che
+2 Le
 
+disposizioni cantonali sull’organizzazione della protezione dei minori che
 vivono fuori della casa dei genitori restano in vigore fintanto che i Cantoni non
 dispongono altrimenti.
+Art. 29a47
+
+Disposizione transitoria della modifica del 10 ottobre 2012
+
+1 Per i rapporti di affiliazione che secondo il diritto anteriore non soggiacciono
+
+all’obbligo d’autorizzazione e per i quali il nuovo diritto richiede invece un’autorizzazione, la domanda d’autorizzazione deve essere presentata entro il 31 marzo 2013.
+I rapporti di affiliazione esistenti continuano a essere ammessi fino a decisione
+dell’autorità in merito alla domanda.
+2 L’autorità di cui all’articolo 2 capoverso 1 lettera b è istituita al 1° gennaio 2014.
+3 A quel momento i fornitori di servizi nell’ambito dell’accoglimento in famiglia
+
+devono comunicare la propria attività all’autorità istituita nel Cantone in cui hanno
+sede o domicilio.
+46
+47
+
+12
+
+Nuovo testo giusta il n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5801).
+Introdotto dal n. I dell’O del 10 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 5801).
+
+Accoglimento di minori a scopo di affiliazione e di adozione
+
 Art. 30
+
+211.222.338
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1978.
 
-26
-27
+13
 
-10
+211.222.338
 
-RS 311.0
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
-dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+14
+
+Disposizioni di complemento e d'applicazione del CC
