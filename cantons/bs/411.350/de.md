@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "411.350"
 title: "Verordnung für die Schulleitungen der Volksschulen"
 lang: "de"
-version: "2012-08-13"
-source: "https://www.lexfind.ch/tolv/20518/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4701"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Schulleitungen der Volksschule: Verordnung
 411.350
 
 Verordnung für die Schulleitungen der Volksschulen
-Vom 26. Juni 2012 (Stand 13. August 2012)
+Vom 26. Juni 2012 (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 74 Abs. 2 lit. o des Schulgesetzes vom 4. April 1929 1),
 auf Antrag des Erziehungsrats,
@@ -110,12 +110,11 @@ die Konzepte für
 da)
 die Organisation des Unterrichts,
 db)
-die Berufsorientierung innerhalb der Sekundarschule
-und die Gewährleistung der Durchlässigkeit innerhalb
-der Sekundarschule und beim Übergang in die Angebote der Sekundarstufe II,
+die Berufsorientierung innerhalb der Sekundarschule und die Gewährleistung der Durchlässigkeit innerhalb der Sekundarschule und beim Übergang in die
+Angebote der Sekundarstufe II,
 dc)
-die Lernorganisation für Schülerinnen und Schüler mit
-besonderem Bildungsbedarf,
+die Lernorganisation für Schülerinnen und Schüler
+mit besonderem Bildungsbedarf,
 dd)
 die Tagesstrukturen,
 de)
@@ -228,8 +227,7 @@ Behörden/Personal
 b)
 
 das von der Volksschulleitung bzw. der zuständigen Stelle der
-Gemeinden zur Verfügung gestellte Budget für die Entlastung
-und Entschädigung von Lehrpersonen;
+Gemeinden zur Verfügung gestellte Budget für die Entlastung und Entschädigung von Lehrpersonen;
 c)
 das Budget für den Tagesstrukturbetrieb;
 d)
@@ -263,20 +261,20 @@ Der Führungsstil wahrt die folgenden Prinzipien: Partizipation, Kooperation, Tr
 Die Schulleitung hat insbesondere die folgenden Aufgaben:
 a)
 Sie trifft die Personalauswahl und ist Anstellungsbehörde.
-Eine neu zu besetzende Stelle oder eine Veränderung des Beschäftigungsgrads muss vor dem Entscheid von der Volksschulleitung freigegeben werden. Die Anstellung von Lehrund Fachpersonen muss von der Volksschulleitung genehmigt
-werden.
+Eine neu zu besetzende Stelle oder eine Veränderung des
+Beschäftigungsgrads muss vor dem Entscheid von der Volksschulleitung freigegeben werden. Die Anstellung von Lehrund Fachpersonen muss von der Volksschulleitung genehmigt werden.
 b)
 Sie fördert die Zusammenarbeit zwischen allen Mitarbeitenden der Schule.
 c)
 Sie legt im Rahmen des Anstellungsvertrags den Beschäftigungsumfang der Lehr- und Fachpersonen fest und teilt den
-Lehrpersonen die Lektionen, Fächer und Klassen zu. Sie kann
-die Präsenzzeit der Lehr- und Fachpersonen festlegen und sie
-verständigt sich mit ihnen, wie sie neben dem Unterricht die
-weiteren im Berufsauftrag definierten Arbeitsfelder erfüllen.
+Lehrpersonen die Lektionen, Fächer und Klassen zu. Sie
+kann die Präsenzzeit der Lehr- und Fachpersonen festlegen
+und sie verständigt sich mit ihnen, wie sie neben dem Unterricht die weiteren im Berufsauftrag definierten Arbeitsfelder
+erfüllen.
 d)
 Sie bestimmt die Verantwortlichen für die Pensenlegung, die
-Materialverwaltung, das Mentorat und die Schulbibliothek sowie Gesundheitsbeauftragte, Qualitätsbeauftragte und weitere
-besondere Aufgabenträgerinnen und -träger.
+Materialverwaltung, das Mentorat und die Schulbibliothek
+sowie Gesundheitsbeauftragte, Qualitätsbeauftragte und weitere besondere Aufgabenträgerinnen und -träger.
 1
 
 4
@@ -287,9 +285,8 @@ Schulleitungen der Volksschule: Verordnung
 
 e)
 
-Sie führt die Mitarbeitendengespräche (§§ 13–14) und besucht
-in regelmässigen Abständen den Unterricht der Lehrpersonen
-(§ 12) sowie die Förder- oder Betreuungsangebote der Fachpersonen.
+Sie führt die Mitarbeitendengespräche (§§ 13–14) und besucht in regelmässigen Abständen den Unterricht der Lehrpersonen (§ 12) sowie die Förder- oder Betreuungsangebote
+der Fachpersonen.
 f)
 Sie führt die Personalakte.
 g)
@@ -312,7 +309,8 @@ k)
 Sie behandelt Aufsichtsbeschwerden gegen Lehr- und Fachpersonen und andere Mitarbeitende der Schule.
 l)
 Sie kontrolliert die Einhaltung der Vorschriften für Nebenbeschäftigungen.
-m) Sie schlägt dem Erziehungsdepartement die Anstellung der
+m)
+Sie schlägt dem Erziehungsdepartement die Anstellung der
 Schulhauswartinnen und Schulhauswarte vor.
 4
 Für schulbetriebliche und pädagogische Fragen ist die Schulleitung
@@ -420,10 +418,9 @@ gegenüber den Schülerinnen und Schülern Weisungsbefugnis.
 Die Schulleitung hat insbesondere die folgenden Aufgaben:
 a)
 Sie entscheidet im Rahmen der gesetzlichen Vorgaben und
-des Lektionenbudgets für den Unterricht über die Klassenund Lerngruppenbildung sowie über die Führung von Kursen.
-Auf der Primarstufe entscheidet sie über die Zuteilung der
-Kinder auf die zum Standort zugehörigen Kindergärten. Die
-Überschreitung von Klassengrössen meldet sie der Volksschulleitung und, bei den von den Gemeinden geführten Schulen, zusätzlich der zuständigen Stelle der Gemeinden.
+des Lektionenbudgets für den Unterricht über die Klassenund Lerngruppenbildung sowie über die Führung von
+Kursen. Auf der Primarstufe entscheidet sie über die Zuteilung der Kinder auf die zum Standort zugehörigen Kindergärten. Die Überschreitung von Klassengrössen meldet sie
+der Volksschulleitung und, bei den von den Gemeinden geführten Schulen, zusätzlich der zuständigen Stelle der Gemeinden.
 b)
 Sie legt den Stundenplan der Schülerinnen und Schüler fest,
 teilt die Schülerinnen und Schüler in die Klassen ein und ist
@@ -440,9 +437,9 @@ Sie sorgt zusammen mit den zuständigen Fachstellen für die
 Integration von Schülerinnen und Schülern mit besonderem
 Bildungsbedarf, verantwortet die Zuteilung der Förderressourcen und entscheidet nach § 21a der Sonderpädagogikverordnung über die Festlegung von individuellen Lernzielen.
 f)
-Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten der Schülerinnen und Schüler in Schulfragen und
-sorgt für eine förderliche Kooperation zwischen der Schule
-und den Erziehungsberechtigten (siehe § 91 Schulgesetz).
+Sie berät die Schülerinnen und Schüler sowie die Erziehungsberechtigten der Schülerinnen und Schüler in Schulfragen
+und sorgt für eine förderliche Kooperation zwischen der
+Schule und den Erziehungsberechtigten (siehe § 91 Schulgesetz).
 g)
 Sie entscheidet, ob besonders leistungsfähige Schülerinnen
 und Schüler ein Schuljahr überspringen oder in Einzelfällen
@@ -450,15 +447,14 @@ während des Schuljahres in eine nächsthöhere Klasse oder
 Schulstufe wechseln können (siehe § 57a Schulgesetz).
 h)
 Sie kann einzelne Schülerinnen und Schüler zu zusätzlichem
-Unterricht oder zur Teilnahme an Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig ist
-(§ 66 Schulgesetz).
+Unterricht oder zur Teilnahme an Förderangeboten verpflichten, wenn es für das schulische Fortkommen notwendig
+ist (§ 66 Schulgesetz).
 i)
 Sie entscheidet auf Antrag des Lehrpersonenteams über
 Massnahmen zum Nachteilsausgleich.
 j)
 Sie ist zuständig für die Beurlaubung und die Dispensation
-von Schülerinnen und Schülern gemäss § 66 des Schulgesetzes
-und den Bestimmungen der Schulordnung.
+von Schülerinnen und Schülern gemäss § 66 des Schulgesetzes und den Bestimmungen der Schulordnung.
 1
 
 7
@@ -470,27 +466,34 @@ Behörden/Personal
 k)
 
 Sie ist Disziplinarinstanz für Schülerinnen und Schüler und
-verhängt Sanktionen gemäss § 58 lit. b, c, d und e der Schul ordnung. Sie kann zudem Schülerinnen und Schüler von fakultativen Fächern ausschliessen (§ 39 Schulordnung) oder
+verhängt Sanktionen gemäss § 58 lit. b, c, d und e der Schulordnung. Sie kann zudem Schülerinnen und Schüler von fakultativen Fächern ausschliessen (§ 39 Schulordnung) oder
 nach der Bestimmung von § 60 Schulordnung ein Schulausschlussverfahren einleiten.
-l)
-Sie meldet der Vormundschaftsbehörde Gefährdungen der
-Entwicklung von Schülerinnen und Schülern.
-m) Sie übernimmt die in der Schullaufbahnverordnung festgelegten Aufgaben für die Beurteilung und die Laufbahnentscheide
-der Schülerinnen und Schüler.
+l) 2)
+Sie meldet Gefährdungen der Entwicklung von Schülerinnen
+und Schülern der Kindes- und Erwachsenenschutzbehörde
+(KESB) oder gestützt auf § 8 Abs. 2 der Verordnung zum
+Kindes- und Erwachsenenschutzgesetz dem Kinder- und Jugenddienst (KJD), wenn eine Hilfestellung auf freiwilliger
+Basis erbracht werden kann.
+m)
+Sie übernimmt die in der Schullaufbahnverordnung festgelegten Aufgaben für die Beurteilung und die Laufbahnentscheide der Schülerinnen und Schüler.
 n)
 Sie bewilligt die von Lehrpersonen durchgeführten Anlässe
 wie Ausflüge, Exkursionen, Lager oder Sportveranstaltungen.
 o)
 Sie kann schulinterne Anlässe für obligatorisch erklären.
 p)
-Sie befragt regelmässig, in der Regel ein Mal jährlich, die Mitarbeitenden der Schule zu ihrer Leitungsqualität und informiert die Volksschulleitung bzw. die zuständige Stelle der Gemeinden über das Ergebnis. Zum Verfahren wird die Schulkonferenz angehört.
+Sie befragt regelmässig, in der Regel ein Mal jährlich, die
+Mitarbeitenden der Schule zu ihrer Leitungsqualität und informiert die Volksschulleitung bzw. die zuständige Stelle der
+Gemeinden über das Ergebnis. Zum Verfahren wird die
+Schulkonferenz angehört.
 q)
 Sie kann Schulkonferenzen (§ 118 Schulgesetz) und Schulsitzungen anordnen.
 r)
 Sie leitet das Sekretariat.
 s)
-Sie ist für die Kommunikation an die Schulöffentlichkeit (z.B.
-Internetauftritt, Elternbriefe) zuständig und pflegt das Ansehen der Schule im Umfeld.
+Sie ist für die Kommunikation an die Schulöffentlichkeit
+(z.B. Internetauftritt, Elternbriefe) zuständig und pflegt das
+Ansehen der Schule im Umfeld.
 t)
 Sie ist verantwortlich für den Aufbau und die Durchführung
 des Qualitätsmanagements nach den kantonalen Vorgaben.
@@ -508,6 +511,18 @@ für die Kommunikation nach aussen. Bei Vorkommnissen in den von
 den Gemeinden geführten Schulen wird zwischen der Leitung Volksschulen und der zuständigen Stelle der Gemeinden vereinbart, wer
 die Kommunikation nach aussen übernimmt.
 
+2)
+
+8
+
+§ 16 Abs. 2 lit. l in der Fassung von § 40 Abs. 2 lit. m der Verordnung zum
+kantonalen Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4.
+2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
+
+Schulleitungen der Volksschule: Verordnung
+
+411.350
+
 VI. Anstellung der Mitglieder der Schulleitung
 § 17.
 
@@ -521,16 +536,9 @@ b)
 Unterrichtserfahrung;
 c)
 eine anerkannte Schulleitungsausbildung.
-1
-
-8
-
-Schulleitungen der Volksschule: Verordnung
-
-411.350
-
-Die Schulleitungsausbildung kann auch unmittelbar nach der Anstellung erworben werden.
 2
+Die Schulleitungsausbildung kann auch unmittelbar nach der Anstellung erworben werden.
+1
 
 § 18.
 
@@ -579,7 +587,14 @@ Volksschulleitung und zuständige Stelle der Gemeinden
 
 Für die vom Kanton geführten Schulen ist die Volksschulleitung die
 vorgesetzte Stelle der Schulleitung.
-2
+1
+
+9
+
+411.350
+
+Behörden/Personal
+
 Die Volksschulleitung schliesst jährlich mit der Schulleitung einer
 vom Kanton geführten Schule eine Zielvereinbarung ab. Im Rahmen
 dieser Vereinbarung werden die zu erreichenden Ziele und das dafür
@@ -589,14 +604,9 @@ für das Mitarbeitendengespräch und den Abschluss einer neuen Zielvereinbarung.
 Für die von den Gemeinden geführten Schulen wird die vorgesetzte
 Stelle von den Gemeinden bezeichnet. Die Volksschulleitung kann
 den Schulleitungen der Gemeinden fachliche Weisungen erteilen.
-1
+2
 
-9
-
-411.350
 § 23.
-
-Behörden/Personal
 
 Leitungskonferenzen
 
