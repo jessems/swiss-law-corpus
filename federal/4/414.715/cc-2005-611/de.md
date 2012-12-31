@@ -4,21 +4,21 @@ sr: "414.715"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/611"
 title: "Verordnung des WBF vom 2. September 2005 über die Zulassung zu Fachhochschulstudien"
 lang: "de"
-version: "2005-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20051005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20051005-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/611/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-611-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des WBF
 über die Zulassung zu Fachhochschulstudien
 
 414.715
 
-vom 2. September 2005 (Stand am 4. Oktober 2005)
+vom 2. September 2005 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf Artikel 5 Absatz 3 des Fachhochschulgesetzes vom
-6. Oktober 19951 (FHSG),
+6. Oktober 19952 (FHSG),
 verordnet:
 Art. 1
 
@@ -53,9 +53,13 @@ Arbeitswelterfahrung nachweisen.
 
 dreijährigen Ausbildung auf Sekundarstufe II werden nach Bestehen einer Aufnahmeprüfung aufgenommen, wenn sie eine mindestens einjährige Arbeitswelterfahrung nachweisen. Die Aufnahmeprüfung muss feststellen, ob die Kandidatin oder
 der Kandidat die Fachhochschulreife erreicht hat.
-
 AS 2005 4665
 1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+2
 SR 414.71
 
 1
@@ -74,10 +78,10 @@ Arbeitswelterfahrung muss berufspraktische und berufstheoretische Kenntnisse in 
 2 Die
 
 Fachhochschulen sorgen in Zusammenarbeit mit den Berufsverbänden für
-einheitliche Anforderungen an die Arbeitswelterfahrung und legen diese in Lernzielplänen fest. Die Anforderungen richten sich nach den Lernzielen in den Grundausbildungen der einzelnen Fachbereiche. Diese sind in den Reglementen und Lehrplänen sowie in den Bildungsverordnungen des Bundesamtes für Berufsbildung und
-Technologie (Bundesamt) festgelegt2.
+einheitliche Anforderungen an die Arbeitswelterfahrung und legen diese in Lernzielplänen fest. Die Anforderungen richten sich nach den Lernzielen in den Grundausbildungen der einzelnen Fachbereiche. Diese sind in den Reglementen und Lehrplänen sowie in den Bildungsverordnungen des Staatssekretariats für Bildung,
+Forschung und Innovation (SBFI)3 festgelegt4.
 
-3 Die Lernzielpläne müssen dem Bundesamt zur Kenntnis gebracht werden.
+3 Die Lernzielpläne müssen dem SBFI zur Kenntnis gebracht werden.
 4 Die Arbeitswelterfahrung kann in einem Betrieb oder in einer anderen geeigneten
 
 Ausbildungsstätte erworben werden.
@@ -92,20 +96,23 @@ Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 11. September 19963 über die Zulassung zu Fachhochschulstudien und über die Anerkennung ausländischer Diplome wird aufgehoben.
+Die Verordnung vom 11. September 19965 über die Zulassung zu Fachhochschulstudien und über die Anerkennung ausländischer Diplome wird aufgehoben.
 Art. 8
 
 Inkrafttreten
 
 Diese Verordnung tritt am 5. Oktober 2005 in Kraft.
 
-2
-
 3
 
+4
+5
+
 2
 
-Nicht in der AS veröffentlicht. Sie können beim Bundesamt für Berufsbildung und
-Technologie (BBT), Effingerstrasse 27, 3003 Bern, bezogen werden und unter
-www.bbt.admin.ch eingesehen werden.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+Nicht in der AS veröffentlicht. Sie können beim SBFI, Effingerstrasse 27, 3003 Bern,
+bezogen werden und unter www.bbt.admin.ch eingesehen werden.
 [AS 1996 2609, 1998 1833 Art. 2 Bst. o]
