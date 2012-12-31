@@ -4,22 +4,22 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Verordnung des WBF vom 2. September 2005 über Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen"
 lang: "de"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20111101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des WBF
 über Studiengänge, Nachdiplomstudien und
 Titel an Fachhochschulen
 
 414.712
 
-vom 2. September 2005 (Stand am 1. November 2011)
+vom 2. September 2005 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 7 Absatz 3, 8 Absatz 2 Buchstaben a und c und
-16 Absatz 3 des Fachhochschulgesetzes vom 11. September 19961,
+16 Absatz 3 des Fachhochschulgesetzes vom 11. September 19962,
 verordnet:
 
 1. Abschnitt: Gegenstand
@@ -45,6 +45,9 @@ ergibt.
 
 AS 2005 4659
 1
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+2
 SR 414.71
 
 1
@@ -60,7 +63,7 @@ Umfang
 
 punkte nach dem Europäischen Kredittransfersystem (European Credit Transfer
 System, ECTS) erreicht werden. Ein Kreditpunkt entspricht einem Arbeitsaufwand
-von 25–30 Stunden gemäss Artikel 2 Absatz 2 der Richtlinien des Fachhochschulrats vom 5. Dezember 20022 für die Umsetzung der Erklärung von Bologna an den
+von 25–30 Stunden gemäss Artikel 2 Absatz 2 der Richtlinien des Fachhochschulrats vom 5. Dezember 20023 für die Umsetzung der Erklärung von Bologna an den
 Fachhochschulen und den Pädagogischen Hochschulen in der Fassung vom 1. April
 2004.
 2 Der Nachdiplomstudiengang wird mit einer Masterarbeit abgeschlossen.
@@ -99,7 +102,7 @@ Vertiefung in [Bezeichnung der Vertiefungsrichtung]» (Abkürzung: BA
 Fachhochschulen können für ein eidgenössisch anerkanntes Masterdiplom
 folgende geschützte Titel vergeben:
 
-2
+3
 
 2
 
@@ -114,9 +117,9 @@ b.
 «Master of Arts [Name der FH] in [Bezeichnung des Studiengangs] mit Vertiefung in [Bezeichnung der Vertiefungsrichtung]» (Abkürzung: MA [Name
 der FH]).
 
-Nicht in der AS veröffentlicht. Die Richtlinien können beim Bundesamt für
-Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern bezogen und auf
-der Website der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+Die Richtlinien werden in der AS nicht veröffentlicht; sie können beim Staatssekretariat
+für Bildung, Forschung und Innovation (SBFI), Effingerstrasse 27, 3003 Bern bezogen
+und auf der Website der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
 (www.edk.ch) eingesehen werden.
 
 Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen
@@ -168,7 +171,7 @@ Diese Verordnung tritt am 5. Oktober 2005 in Kraft.
 
 Hochschule
 
-Anhang3
+Anhang4
 (Art. 2)
 
 Fachbereiche und Bachelorstudiengänge
@@ -217,15 +220,15 @@ Molecular Life Sciences
 d. Land- und Forstwirtschaft
 (Agriculture and Forestry)
 
-3
+4
 
 4
 
 Agronomie (Agronomy)
 Forstwirtschaft (Forestry)
 
-Fassung gemäss Ziff. I der V des EVD vom 13. Jan. 2011 (AS 2011 289). Bereinigt
-gemäss Ziff. I der V vom 30. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4569).
+Fassung gemäss Ziff. I der V des WBF vom 13. Jan. 2011 (AS 2011 289). Bereinigt gemäss Ziff. I der V des WBF vom 30. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011
+4569).
 
 Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen
 

@@ -4,20 +4,20 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Ordinanza del DEFR del 2 settembre 2005 concernente i cicli di studio, gli studi postdiploma e i titoli delle scuole universitarie professionali"
 lang: "it"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20111101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 414.712
-Ordinanza del DFE
+Ordinanza del DEFR
 concernente i cicli di studio, gli studi postdiploma e i titoli
 delle scuole universitarie professionali
-del 2 settembre 2005 (Stato 1° novembre 2011)
+del 2 settembre 2005 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 7 capoverso 3, 8 capoverso 2 lettere a e c nonché 16 capoverso 3 della
-legge dell’11 settembre 19961 sulle scuole universitarie professionali,
+legge dell’11 settembre 19962 sulle scuole universitarie professionali,
 ordina:
 
 Sezione 1: Oggetto
@@ -42,11 +42,16 @@ ammessi se sono in grado di comprovare in altro modo la loro idoneità.
 
 RU 2005 4659
 1
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
+2013. Di detta mod. è tenuto conto in tutto il presente testo.
+2
 RS 414.71
 
 1
 
 414.712
+
 Art. 4
 
 Scuola universitaria
@@ -57,7 +62,7 @@ Estensione
 
 secondo l’European Credit Transfer System (ECTS). Un punto di credito corrisponde
 a un carico di lavoro di 25–30 ore secondo l’articolo 2 capoverso 2 delle direttive del
-5 dicembre 2002 2 del Consiglio delle SUP, nell’edizione del 1° aprile 2004, per
+5 dicembre 2002 3 del Consiglio delle SUP, nell’edizione del 1° aprile 2004, per
 l’attuazione della Dichiarazione di Bologna presso le scuole universitarie professionali e le alte scuole pedagogiche.
 2 Il ciclo di studio postdiploma termina con un lavoro di master.
 
@@ -96,7 +101,7 @@ approfondimento in [designazione dell’indirizzo di approfondimento]»
 
 professionali possono rilasciare i seguenti titoli protetti:
 
-2
+3
 
 2
 
@@ -112,8 +117,8 @@ b.
 approfondimento in [designazione dell’indirizzo di approfondimento]»
 (abbreviazione: MA [nome della SUP]).
 
-Non pubblicate nella RU. Le direttive possono essere richieste presso l’Ufficio federale
-della formazione professionale e della tecnologia (UFFT), Effingerstrasse 27, 3003 Berna,
+Non pubblicate nella RU. Le direttive possono essere richieste presso la Segreteria di Stato
+per la formazione, la ricerca e l’innovazione (SEFRI), Effingerstrasse 27, 3003 Berna,
 oppure consultate sul sito della Conferenza svizzera dei direttori cantonali della pubblica
 educazione (www.edk.ch).
 
@@ -169,7 +174,7 @@ La presente ordinanza entra in vigore il 5 ottobre 2005.
 
 Scuola universitaria
 
-Allegato3
+Allegato4
 (art. 2)
 
 Campi specifici e cicli di studio con bachelor
@@ -227,12 +232,12 @@ forestale
 Agronomia (Agronomy)
 Economia forestale (Forestry)
 
-3
+4
 
 4
 
-Nuovo testo giusta il n. I dell’O del DFE del 13 gen. 2011 (RU 2011 289). Aggiornato dal
-n. I dell'O del 30 set. 2011, in vigore dal 1° nov. 2011 (RU 2011 4569).
+Nuovo testo giusta il n. I dell’O del DEFR del 13 gen. 2011 (RU 2011 289). Aggiornato dal
+n. I dell’O del DEFR del 30 set. 2011, in vigore dal 1° nov. 2011 (RU 2011 4569).
 
 Cicli di studio, studi postdiploma e titoli delle scuole
 universitarie professionali
