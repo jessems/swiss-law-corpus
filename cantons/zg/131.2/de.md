@@ -3,22 +3,23 @@ jurisdiction: "ZG"
 number: "131.2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2010-07-03"
-source: "https://www.lexfind.ch/tolv/115563/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/115575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21161"
 format: "pdf"
 ---
+
+Kanton Zug
 
 131.2
 
 Verordnung
 zum Wahl- und Abstimmungsgesetz
 (Wahl- und Abstimmungsverordnung, WAV)
-Vom 29. April 2008 (Stand 3. Juli 2010)
+Vom 29. April 2008 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 72 des Wahl- und Abstimmungsgesetzes (WAG) vom 28.
-September 20061),
+gestützt auf § 72 des Wahl- und Abstimmungsgesetzes (WAG) vom 28. September 20061),
 beschliesst:
 
 1. Politischer Wohnsitz; Stimmregister
@@ -27,8 +28,8 @@ beschliesst:
 Politischer Wohnsitz
 1
 Einen politischen Wohnsitz, der nicht dem zivilrechtlichen entspricht, können insbesondere haben:
-a) Bevormundete,
-b) Wochenaufenthalterinnen und Wochenaufenthalter
+a) * Unter umfassender Beistandschaft stehende Personen,
+b) * Wochenaufenthalterinnen und Wochenaufenthalter,
 c) Verheiratete und in eingetragener Partnerschaft lebende Personen, die
 sich im Einverständnis der Partnerin oder des Partners, auf richterliche
 Anordnung oder aufgrund unmittelbarer gesetzlicher Befugnis mit der
@@ -60,9 +61,9 @@ Daten gesichert sind und jederzeit ausgedruckt werden können.
 § 3
 Inhalt
 1
-Die Stimmberechtigten sind in alphabetischer Reihenfolge aufzuführen
-mit Angabe von Name, Vorname, Geburtsdatum, Wohnadresse, Heimatort
-und Konfession.
+Die Stimmberechtigten sind in alphabetischer Reihenfolge aufzuführen mit
+Angabe von Name, Vorname, Geburtsdatum, Wohnadresse, Heimatort und
+Konfession.
 2
 Für die bei der zuständigen Schweizer Vertretung immatrikulierten und für
 die Ausübung der politischen Rechte angemeldeten Auslandschweizerinnen
@@ -81,9 +82,9 @@ Behörden abzuklären.
 § 5
 Meldepflichten
 1
-Die zuständigen Behörden melden Entmündigungen wegen Geisteskrankheit oder Geistesschwäche (Art. 369 ZGB) oder deren Aufhebung sowie
-Amtsunfähigkeitserklärungen (Art. 51 StGB) nach Eintritt der Rechtskraft
-den Stimmregisterführerinnen und -führern der zuständigen Gemeinde.
+Die zuständige Behörde meldet die Errichtung einer umfassenden Beistandschaft (Art. 398 ZGB) oder deren Aufhebung nach Eintritt der
+Rechtskraft den Stimmregisterführerinnen und -führern der zuständigen
+Gemeinde. *
 2
 Die Stimmregisterführerinnen und -führer melden Personen, die vom
 Stimmrecht ausgeschlossen sind und aus der Gemeinde ausziehen, der zuständigen Behörde.
@@ -150,8 +151,7 @@ zählen,
 b) die Einlegung der Stimm- und Wahlzettel zu überwachen,
 c) die Stimm- und Wahlzettel vor dem Einlegen mit dem amtlichen
 Stempel oder einer anderen amtlichen Kennzeichnung zu versehen,
-d) die Stimm- und Wahlzettel zu zählen und über deren Gültigkeit zu
-entscheiden,
+d) die Stimm- und Wahlzettel zu zählen und über deren Gültigkeit zu entscheiden,
 e) über die Wahl oder Abstimmung ein Protokoll zu erstellen.
 2
 Das mit der Abstempelung der Zettel betraute Mitglied des Stimmbüros
@@ -175,7 +175,8 @@ Haupt- und Nebenurnen
 1
 Der Gemeinderat bestimmt, in welchen Lokalen die Haupt- und in welchen die Nebenurnen aufzustellen sind und wo die Ermittlung der Ergebnisse erfolgt.
 2
-In jedem Wahl- und Abstimmungslokal ist mindestens eine verschliessbare Urne aufzustellen.
+In jedem Wahl- und Abstimmungslokal ist mindestens eine verschliessbare
+Urne aufzustellen.
 § 14
 
 Sicherungsmassnahmen bei vorzeitiger und brieflicher
@@ -190,14 +191,14 @@ die vorzeitige und briefliche Stimmabgabe.
 
 Vorzeitig und brieflich eingegangene Rücksendekuverts sind zu zählen
 und umgehend unter Wahrung des Stimmgeheimnisses in einem sicheren
-Behältnis (versiegelte Urne, Tresor usw.) zu verschliessen. Die Zahl der
-eingegangenen Rücksendekuverts ist täglich schriftlich festzuhalten.
+Behältnis (versiegelte Urne, Tresor usw.) zu verschliessen. Die Zahl der eingegangenen Rücksendekuverts ist täglich schriftlich festzuhalten.
 § 15
 Mitteilung, Veröffentlichung
 1
 Bei eidgenössischen und kantonalen Wahlen und Abstimmungen teilt der
-Gemeinderat den Standort der Wahl- und Abstimmungslokale sowie die Urnenöffnungszeiten am Abstimmungssonntag und an den Vortagen spätestens bis am achtletzten Montag vor dem Wahl- oder Abstimmungssonntag
-der Staatskanzlei mit.
+Gemeinderat den Standort der Wahl- und Abstimmungslokale sowie die Urnenöffnungszeiten am Abstimmungssonntag und an den Vortagen spätestens
+bis am achtletzten Montag vor dem Wahl- oder Abstimmungssonntag der
+Staatskanzlei mit.
 2
 Die Staatskanzlei veröffentlicht in den beiden letzten Amtsblättern vor
 dem Abstimmungssonntag eine Zusammenstellung der Wahl- und Abstimmungslokale und -zeiten in sämtlichen Gemeinden.
@@ -281,14 +282,15 @@ Rücksendekuvert
 1
 Das amtliche Rücksendekuvert für die briefliche Stimmabgabe, in welches
 der Stimmrechtsausweis und das verschlossene Stimmzettelkuvert eingelegt
-werden, ist mit einem Sichtfenster auszustatten. Ausserdem können die Gemeinden auf eigene Kosten den Gemeindenamen und das Gemeindewappen
-aufdrucken.
+werden, ist mit einem Sichtfenster auszustatten. Ausserdem können die
+Gemeinden auf eigene Kosten den Gemeindenamen und das Gemeindewappen aufdrucken.
 § 25
 Ersatz für vermisstes Stimmmaterial
 1
 Wer sein Stimmmaterial nicht rechtzeitig erhalten hat oder sonst vermisst,
-teilt dies bis zum Büroschluss am Freitagabend vor dem Wahl- oder Abstimmungssonntag der Gemeindekanzlei mit. Die oder der Stimmberechtigte erhält dann einen Stimmrechtsausweis, der als Doppel zu kennzeichnen
-ist, sowie das übrige Stimmmaterial. Im Stimmregister ist ein entsprechender Vermerk anzubringen.
+teilt dies bis zum Büroschluss am Freitagabend vor dem Wahl- oder Abstimmungssonntag der Gemeindekanzlei mit. Die oder der Stimmberechtigte erhält dann einen Stimmrechtsausweis, der als Doppel zu kennzeichnen ist,
+sowie das übrige Stimmmaterial. Im Stimmregister ist ein entsprechender
+Vermerk anzubringen.
 2
 In gleicher Weise kann das Stimmbüro der Haupturne einer stimmberechtigten Person ausnahmsweise das Stimmmaterial am Abstimmungssonntag
 abgeben.
@@ -342,8 +344,7 @@ Grundsätze
 Das Stimmbüro beginnt am Abstimmungssonntag mit der Auszählung in
 einem dafür geeigneten Raum; es führt sie so rasch wie möglich zu Ende.
 2
-Die Urnen dürfen nur in Anwesenheit der zur Auszählung bestimmten
-Mitglieder des Stimmbüros geöffnet werden.
+Die Urnen dürfen nur in Anwesenheit der zur Auszählung bestimmten Mitglieder des Stimmbüros geöffnet werden.
 3
 Anschliessend sind die Zettel in gültige, leere und ungültige aufzuteilen
 und auszuzählen.
@@ -406,9 +407,9 @@ Stimmbüros zu versehen.
 131.2
 2
 
-Bei Rücksendekuverts ist der Grund, weshalb sie im Sinne von § 15 Abs.
-2 des Gesetzes für den Urnengang ausser Betracht fallen, in gleicher Weise
-zu vermerken.
+Bei Rücksendekuverts ist der Grund, weshalb sie im Sinne von § 15 Abs. 2
+des Gesetzes für den Urnengang ausser Betracht fallen, in gleicher Weise zu
+vermerken.
 
 8. Protokollierung; Sicherung des Stimmmaterials
 § 38
@@ -530,6 +531,7 @@ Unzulässige Wiederholung von Kandidatennamen
 Wiederholungszeichen oder Ausdrücke, die eine Wiederholung andeuten
 (Gänsefüsschen, «dito» usw.) zum Zwecke der doppelten Eintragung eines
 Kandidatennamens sind ungültig. Die Linien, die solche Zeichen oder Ausdrücke enthalten, gelten als leere Linien.
+
 12
 
 131.2
@@ -598,19 +600,39 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+29.04.2008
 29.06.2010
+27.11.2012
+27.11.2012
+27.11.2012
 
 Inkrafttreten
+01.07.2008
 03.07.2010
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
+Erlass
 § 41 Abs. 2
+§ 1 Abs. 1, a)
+§ 1 Abs. 1, b)
+§ 5 Abs. 1
 
 Änderung
+Erstfassung
+geändert
+geändert
+geändert
 geändert
 
 GS Fundstelle
+GS 29, 707
 GS 30, 519
+GS 31, 687
+GS 31, 687
+GS 31, 687
 
 15
 
@@ -618,18 +640,38 @@ GS 30, 519
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
+§ 1 Abs. 1, a)
+§ 1 Abs. 1, b)
+§ 5 Abs. 1
 § 41 Abs. 2
 
 16
 
 Beschluss
+29.04.2008
+27.11.2012
+27.11.2012
+27.11.2012
 29.06.2010
 
 Inkrafttreten
+01.07.2008
+01.01.2013
+01.01.2013
+01.01.2013
 03.07.2010
 
 Änderung
+Erstfassung
+geändert
+geändert
+geändert
 geändert
 
 GS Fundstelle
+GS 29, 707
+GS 31, 687
+GS 31, 687
+GS 31, 687
 GS 30, 519
