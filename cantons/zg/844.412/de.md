@@ -3,18 +3,20 @@ jurisdiction: "ZG"
 number: "844.412"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2009-09-05"
-source: "https://www.lexfind.ch/tolv/115932/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/115947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21196"
 format: "pdf"
 ---
+
+Kanton Zug
 
 844.412
 
 Verordnung
 zum Einführungsgesetz zum Bundesgesetz über die
 Familienzulagen
-Vom 25. November 2008 (Stand 5. September 2009)
+Vom 25. November 2008 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 23 des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen vom 30. April 20091),
@@ -33,10 +35,10 @@ FamZG).
 Die Berichte der Revisionsstellen sind der Familienausgleichskasse Zug
 spätestens bis am 30. Juni des Folgejahres einzureichen.
 § 2
-Beitragssatz für Arbeitnehmende
+Beitragssatz für Erwerbstätige *
 1
 Der Beitragssatz der Familienausgleichskasse Zug für die Finanzierung
-der Familienzulagen für Arbeitnehmende beträgt 1.4 Prozent der AHVpflichtigen Lohnsumme (§ 11 Abs. 3 FamZG). *
+der Familienzulagen für Erwerbstätige beträgt 1.6 Prozent des AHV-pflichtigen Einkommens (§ 11 Abs. 3 FamZG). *
 § 3
 Nichterwerbstätige
 1
@@ -94,29 +96,44 @@ GS 22, 381
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+25.11.2008
 01.09.2009
 01.09.2009
 01.09.2009
+11.09.2012
+11.09.2012
 
 Inkrafttreten
+01.01.2009
 05.09.2009
 05.09.2009
 05.09.2009
+01.01.2013
+01.01.2013
 
 Element
+Erlass
 §1
 § 2 Abs. 1
 § 4 Abs. 1
+§2
+§ 2 Abs. 1
 
 Änderung
+Erstfassung
 Titel geändert
 geändert
 geändert
+Titel geändert
+geändert
 
 GS Fundstelle
+GS 29, 985
 GS 30, 251
 GS 30, 251
 GS 30, 251
+GS 31, 619
+GS 31, 619
 
 3
 
@@ -124,28 +141,43 @@ GS 30, 251
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 §1
+§2
+§ 2 Abs. 1
 § 2 Abs. 1
 § 4 Abs. 1
 
 4
 
 Beschluss
+25.11.2008
 01.09.2009
+11.09.2012
 01.09.2009
+11.09.2012
 01.09.2009
 
 Inkrafttreten
+01.01.2009
 05.09.2009
+01.01.2013
 05.09.2009
+01.01.2013
 05.09.2009
 
 Änderung
+Erstfassung
 Titel geändert
+Titel geändert
+geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 29, 985
 GS 30, 251
+GS 31, 619
 GS 30, 251
+GS 31, 619
 GS 30, 251
