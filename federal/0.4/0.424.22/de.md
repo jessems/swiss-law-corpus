@@ -4,8 +4,8 @@ sr: "0.424.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/32"
 title: "Abkommen vom 13. November 2008 zwischen dem Schweizerischen Bundesrat und dem Institut Max von Laue-Paul Langevin (ILL) über die wissenschaftliche Mitgliedschaft der Schweiz (mit Anhang)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/32/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-32-20090101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/32/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-32-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,10 +20,10 @@ dem Institut Max von Laue-Paul Langevin (ILL)
 Abgeschlossen am 13. November 2008
 In Kraft getreten am 1. Januar 2009
 
-(Stand am 1. Januar 2009)
+(Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat
-vertreten durch das Staatssekretariat für Bildung und Forschung, Bern, Schweiz,
+vertreten durch das Staatssekretariat für Bildung und Forschung2, Bern, Schweiz,
 (nachfolgend «der Schweizer Partner»)
 Und
 das Institut Max von Laue – Paul Langevin, ILL, Grenoble, Frankreich
@@ -33,28 +33,24 @@ in Anerkennung der erfolgreichen Beteiligung der Schweizer Neutronenstreuungsgem
 der Neutronendiffusion am Hochflussreaktor in Grenoble,
 in Anbetracht der fruchtbaren Zusammenarbeit und der von der Schweiz seit 1988
 erbrachten Beiträge sowie der erfolgreichen Anwendung des bis zum 31. Dezember
-2008 laufenden Abkommens vom 13. Mai 2004 über die wissenschaftliche Mitgliedschaft2,
+2008 laufenden Abkommens vom 13. Mai 2004 über die wissenschaftliche Mitgliedschaft3,
 im Wunsch, die Beteiligung für weitere fünf Jahre zu verlängern,
 haben sich, in Anerkennung der beidseitigen diesbezüglichen Ermächtigung, über
 ein Abkommen geeinigt,
 das wie folgt geregelt ist:
 Erstens
+1.1
 
 Nutzung des ILL
 
-1.1
-
 Der Direktor des ILL fasst ein Betriebsprogramm von rund 5600 Instrumententagen pro Jahr ins Auge.
-
-1.2
-
-Benutzer aus der Schweiz haben das gleiche Zugangsrecht zur geplanten
-Strahlzeit am ILL wie Benutzer aus Mitgliedländern des ILL. Wissenschaftler aus der Schweiz können folglich entweder in ihrem eigenen Namen
 
 AS 2009 197
 1
 Übersetzung des englischen Originaltextes.
 2
+Heute: Staatsekretariat für Bildung, Forschung und Innovation (siehe AS 2012 3631).
+3
 In der AS nicht veröffentlicht.
 
 1
@@ -63,7 +59,12 @@ In der AS nicht veröffentlicht.
 
 Wissenschaft und Forschung
 
+1.2
+
+Benutzer aus der Schweiz haben das gleiche Zugangsrecht zur geplanten
+Strahlzeit am ILL wie Benutzer aus Mitgliedländern des ILL. Wissenschaftler aus der Schweiz können folglich entweder in ihrem eigenen Namen
 oder in Zusammenarbeit mit Wissenschaftlern aus anderen Ländern Experimentvorschläge unterbreiten.
+
 1.3
 
 Die Strahlzeit wird vom Direktor des ILL auf Grund des durch eine Peer
@@ -106,18 +107,17 @@ Zahlung.
 Andere Zahlungsvereinbarungen können zwischen dem Direktor und den
 Wissenschaftlichen Mitgliedern von Fall zu Fall getroffen werden.
 
-2.3
-
-Verfahren
-Im Interesse der Teilhaber und der Wissenschaftlichen Mitglieder investiert
-das ILL die nicht unmittelbar benötigten Mittel mit Vorsicht, um seinen finanziellen Verpflichtungen nachkommen zu können.
-
 2
 
 Wissenschaftliche Mitgliedschaft der Schweiz. Abk. mit dem ILL
 
+2.3
+
 0.424.22
 
+Verfahren
+Im Interesse der Teilhaber und der Wissenschaftlichen Mitglieder investiert
+das ILL die nicht unmittelbar benötigten Mittel mit Vorsicht, um seinen finanziellen Verpflichtungen nachkommen zu können.
 Nach Ende jedes Quartals werden die für das betreffende Quartal erhaltenen
 Zinsen unter den Teilhabern und Wissenschaftlichen Mitgliedern im Verhältnis zu Ihren rechtzeitig überwiesenen Zuschüssen/Beiträgen aufgeteilt.
 Der Anteil des Schweizer Partners am Zinsgewinn wird jährlich entsprechend seinem Zahlungssystem zugemessen. Wenn der Schweizer Partner
@@ -133,6 +133,7 @@ Zahlungseinladungen zu begleichen oder zu vermindern.
 Der Beitrag des Schweizer Partners wird im Haushalt des ILL eingestellt
 und unterliegt den allgemeinen Regeln für diesen Haushalt. Für die Verrechnung dieses Betrags wird kein besonderes oder separates Haushaltskonto eröffnet. Während der Gültigkeitsdauer dieses Abkommens erhält der Schweizer Partner die dem Steuerungsausschuss des ILL zugestellten Unterlagen,
 einschliesslich Jahresabschluss und Bericht der Rechnungsprüfungskommission des ILL.
+
 Drittens
 
 Beteiligung in den Ausschüssen
@@ -153,21 +154,16 @@ des Wissenschaftlichen Rates abwesend ist.
 3.3
 
 Nach Übereinkommen mit dem Direktor des ILL kann der Schweizer Partner drei Wissenschaftler als Mitglieder der Unterausschüsse des Wissenschaftlichen Rates ernennen, die für die Peer Review der Experimentvorschläge und für die Beratung über die Instrumentenentwicklung verantwortlich sind.
-
-3.4
-
-Alle Mitglieder des ILL ernennen gemeinsam:
 3
 
 0.424.22
+3.4
 
 Wissenschaft und Forschung
 
-−
-−
-
-einen Beobachter im Unterausschuss für Administrative Fragen und
-einen Beobachter an den offenen Sitzungen der Versammlungen der
+Alle Mitglieder des ILL ernennen gemeinsam:
+ einen Beobachter im Unterausschuss für Administrative Fragen und
+ einen Beobachter an den offenen Sitzungen der Versammlungen der
 Teilhaber.
 
 Viertens
@@ -243,9 +239,9 @@ Der Austausch von Personal und Informationen zwischen Hochschulen
 und/oder Forschungseinrichtungen und dem ILL erfolgt unter gleichen Bedingungen wie zwischen dem ILL und den vier Teilhabern des ILL. Dieser
 Austausch erstreckt sich somit auch, jedoch nicht in einschränkendem Sinn,
 auf:
-− Ausschreibungen von ständigen und befristeten wissenschaftlichen
+ Ausschreibungen von ständigen und befristeten wissenschaftlichen
 Stellen und Stellen für Ingenieure und Techniker und
-− Ausschreibungen von langfristigen und kurzfristigen Stellen für Gastwissenschaftler.
+ Ausschreibungen von langfristigen und kurzfristigen Stellen für Gastwissenschaftler.
 Neuntens
 
 Dauer
@@ -272,14 +268,14 @@ Mauro Dell’Ambrogio
 Für das ILL:
 Richard Wagner
 
-Anhang zum Abkommen über die wissenschaftliche
-Mitgliedschaft der Schweiz am ILL (2009–2013)
 5
 
 0.424.22
 
 Wissenschaft und Forschung
 
+Anhang zum Abkommen über die wissenschaftliche
+Mitgliedschaft der Schweiz am ILL (2009–2013)
 Beitrag
 Wie zwischen den Wissenschaftlichen Partnern und dem ILL vereinbart, umfasst der
 Jahresbeitrag einen festen Beitrag als Entschädigung für Investitionen und künftige
