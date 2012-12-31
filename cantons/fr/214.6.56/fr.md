@@ -3,46 +3,43 @@ jurisdiction: "FR"
 number: "214.6.56"
 title: "Tarif betreffend die Honorare der patentierten Ingenieur-Geometer des Kantons Freiburg für die Nachführung der Grundbuchvermessungen infolge Grenzänderungen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22910/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/220330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5215"
 format: "pdf"
 ---
 
 214.6.56
-Tarif
-du 4 février 1974
+Tarif relatif aux honoraires des ingénieurs-géomètres
+officiels du canton de Fribourg, pour la conservation des
+mensurations cadastrales, modification des limites des biensfonds
+du 04.02.1974 (version entrée en vigueur le 01.01.2013)
 
-relatif aux honoraires des ingénieurs-géomètres officiels du
-canton de Fribourg, pour la conservation des mensurations
-cadastrales, modification des limites des biens-fonds
-
-Le Conseil d’Etat du canton de Fribourg
-Vu les articles 4 et 20 de l’ordonnance fédérale du 12 mai 1971 sur la
-mensuration cadastrale ;
+Le Conseil d'Etat du canton de Fribourg
+Vu les articles 4 et 20 de l'ordonnance fédérale du 12 mai 1971 sur la mensuration cadastrale;
 Vu le règlement cantonal du 29 novembre 1966 pour la conservation des
-mensurations cadastrales ;
+mensurations cadastrales;
 Sur la proposition de la Direction des finances,
 
-Arrête :
-CHAPITRE PREMIER
+Arrête:
+1
+
 Dispositions générales
+
 Art. 1
-
-Champ d’application
-
-Le présent arrêté fixe les honoraires des ingénieurs-géomètres officiels
-relatifs à la modification des limites des biens-fonds et à la mise à jour des
-documents de la mensuration cadastrale, à l’exception des verbaux de
-routes et des cours d’eau.
+Champ d'application
+1
+Le présent arrêté fixe les honoraires des ingénieurs-géomètres officiels relatifs à la modification des limites des biens-fonds et à la mise à jour des documents de la mensuration cadastrale, à l'exception des verbaux de routes et des
+cours d'eau.
 Art. 2
 Bases du calcul des prix
-1 Les bases du calcul des prix sont celles qui sont appliquées dans le tarif
-fédéral d’honoraires pour la conservation des mensurations cadastrales
-(édition 1966), établi par le groupe patronal de la Société suisse des
-mensurations et améliorations foncières (SSMAF) et approuvé par le
-Département fédéral de justice et police.
-2 Sont réservées d’éventuelles modifications des bases de calcul en cas de
+1
+Les bases du calcul des prix sont celles qui sont appliquées dans le tarif fédéral d'honoraires pour la conservation des mensurations cadastrales (édition
+1966), établi par le groupe patronal de la Société suisse des mensurations et
+améliorations foncières (SSMAF) et approuvé par le Département fédéral de
+justice et police.
+2
+Sont réservées d'éventuelles modifications des bases de calcul en cas de
 nouvelles conventions entre le Département fédéral de justice et police et le
 groupe patronal de la SSMAF.
 
@@ -53,101 +50,307 @@ groupe patronal de la SSMAF.
 Ingénieurs-géomètres officiels, honoraires – T
 
 Art. 3
+Prix forfaitaires
+1
+Les prix forfaitaires sont calculés au moyen des structures de personnel et
+des temps indiqués dans le tarif fédéral susmentionné pour ce qui concerne le
+procédé normal fédéral. Les opérations dues aux particularités du cadastre
+fribourgeois et de son organisation ont été évaluées paritairement par le Service du cadastre et de la géomatique (ci-après: le Service) et la commission
+des tarifs du groupe patronal SSMAF, section de Fribourg.
+Art. 4
+Opérations non prévues dans le tarif
+1
+Les opérations qui ne sont pas fixées par les prix forfaitaires du présent tarif, ou qui les dépassent par suite de difficultés extraordinaires, sont en principe facturées en régie.
+Art. 5
+Adaptation de l'indice
+1
+Le présent tarif correspond à l'indice 100. L'adaptation de l'indice est identique à celle qui est fixée pour le tarif fédéral. L'indice est communiqué
+chaque année par la Direction des finances.
+2 Tarif
+2.1
 
 Prix forfaitaires
 
-Les prix forfaitaires sont calculés au moyen des structures de personnel et
-des temps indiqués dans le tarif fédéral susmentionné pour ce qui concerne
-le procédé normal fédéral. Les opérations dues aux particularités du
-cadastre fribourgeois et de son organisation ont été évaluées paritairement
-par le Service du cadastre et de la géomatique (ci-après : le Service) et la
-commission des tarifs du groupe patronal SSMAF, section de Fribourg.
-Art. 4
-
-Opérations non prévues dans le tarif
-
-Les opérations qui ne sont pas fixées par les prix forfaitaires du présent
-tarif, ou qui les dépassent par suite de difficultés extraordinaires, sont en
-principe facturées en régie.
-Art. 5
-Adaptation de l’indice
-Le présent tarif correspond à l’indice 100. L’adaptation de l’indice est
-identique à celle qui est fixée pour le tarif fédéral. L’indice est
-communiqué chaque année par la Direction des finances.
-CHAPITRE II
-Tarif
-A. Prix forfaitaires
 Art. 6
-1. Mandat, lever, documents techniques, verbal
-a) Prix de base
-Position
+2.2
 
-Unités
+[Le contenu de l'article 6 figure dans l'annexe 1.]
 
-MCA*
+Prix de régie
 
-Fr.
-30.–
+Art. 7
+1
+Les prix horaires sont calculés conformément aux chiffres 4.1 et 4.2 du tarif
+fédéral pour la conservation des mensurations cadastrales.
+2
+Les prix horaires moyens sont fixés par la Direction des finances, après
+avoir entendu la commission des tarifs du groupe patronal SSMAF, section
+de Fribourg. Il en est de même des indemnités kilométriques et des prix pour
+matériel fourni.
+3
 
-1.1 Mandat
+Facturation
 
-Mandat
-
-1.2 Lever
-
-Parcelle nouvelle ou
-modifiée
-3.–
-–.–
-Station de lever
-Station de lever
-14.–
-
-MFA*
-
-MFN*
-Op.**
-
-Cons.**
-
-Fr.
-33.–
-
-Fr.
-35.–
-(32.-)
-
-Fr.
-15.-
-
-3.–
-
-3.–
-(1.–)
-14.–
-
-2.–
-1.–
-
-14.–
-
+Art. 8
+Formule de décompte
+1
+Les honoraires sont à calculer sur une formule de décompte éditée par le
+groupe patronal de la section fribourgeoise SSMAF et approuvée par le Service.
 2
 
 214.6.56
 
 Ingénieurs-géomètres officiels, honoraires – T
 
+Sur la base des montants calculés sur la formule de décompte, le géomètre
+établit sa note d'honoraires.
+3
+Les formules de décompte sont conservées dans le bureau du géomètre opérateur pendant une durée de 5 ans.
+2
+
+Art. 9
+
+Honoraires pour mise à jour annuelle des plans du registre foncier et des communes
+1
+Sur la formule de décompte susmentionnée, le géomètre calcule également
+les honoraires pour la mise à jour annuelle des plans. Le montant total est inscrit sur le verbal, à la colonne réservée à cet effet. Ce montant sera facturé et
+encaissé par le conservateur du registre foncier et versé au géomètre conservateur après la mise à jour annuelle des plans.
+Art. 10
+
+Honoraires pour report et calcul des surfaces sur les documents
+originaux MFN
+1
+Au cas où le report et le calcul des surfaces sur les documents originaux
+MFN n'a pas été fait par le géomètre-opérateur, le géomètre conservateur ou
+le Service adresse au géomètre opérateur – en même temps que les indications de surface – une formule de décompte, sur laquelle se trouve calculé le
+montant réclamé. Cette formule tient lieu de facture, payable dans le délai de
+deux mois.
+Art. 11
+Honoraires pour mise à jour annuelle des documents originaux
+1
+Le géomètre officiel qui a établi un verbal de mutation facture ces honoraires à son mandant.
+2
+Si la mise à jour est faite par un autre géomètre, il transmet ces honoraires à
+ce dernier.
+Art. 12
+Communication d'éléments au Service
+1
+Le géomètre opérateur remettra au Service, en même temps que le verbal,
+une formule indiquant la pente (P), les facteurs Z, les éléments de décompte,
+ainsi que les montants pour mise à jour annuelle des plans double et des documents originaux MFN.
+2
+Cette formule sera éditée par le Service.
+4
+
+...
+
+Art. 13
+
+…
+
+Art. 14
+
+…
+3
+
+214.6.56
+
+Ingénieurs-géomètres officiels, honoraires – T
+
+5
+
+Dispositions finales
+
+Art. 15
+Entrée en vigueur
+1
+Le présent tarif entre en vigueur rétroactivement le 1er janvier 1974. Il sera
+publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en
+livrets.
+
+ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
+Annexe 1:
+
+Prix forfaitaires (art. 6)
+
+Approbation
+Ce tarif a été approuvé par le Département fédéral de justice et police le
+03.04.1974.
+
+4
+
+214.6.56
+
+Ingénieurs-géomètres officiels, honoraires – T
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+04.02.1974
+03.12.1991
+03.12.1991
+03.12.1991
+28.09.1992
+14.11.2002
+14.11.2002
+14.11.2002
+14.11.2002
+11.12.2012
+11.12.2012
+
+Acte
+Section 4
+Art. 13
+Art. 14
+Art. 11
+Art. 3
+Art. 8
+Art. 10
+Art. 12
+Art. 6
+Annexe 1
+
+Type de
+modification
+acte de base
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+contenu modifié
+
+Entrée en
+vigueur
+01.01.1974
+01.01.1992
+01.01.1992
+01.01.1992
+01.10.1992
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2013
+01.01.2013
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.1974
+01.01.2003
+01.01.2013
+01.01.2003
+01.01.2003
+01.10.1992
+01.01.2003
+01.01.1992
+01.01.1992
+01.01.1992
+01.01.2013
+
+Source (ROF depuis 2002)
+
+BL/AGS 1974 f 18 / d 19
+BL/AGS 1991 f 753 / d 767
+BL/AGS 1991 f 753 / d 767
+BL/AGS 1991 f 753 / d 767
+BL/AGS 1992 f 390 / d 391
+2002_120
+2002_120
+2002_120
+2002_120
+2012_122
+2012_122
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Art. 3
+Art. 6
+Art. 8
+Art. 10
+Art. 11
+Art. 12
+Section 4
+Art. 13
+Art. 14
+Annexe 1
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+contenu modifié
+
+Adoption
+04.02.1974
+14.11.2002
+11.12.2012
+14.11.2002
+14.11.2002
+28.09.1992
+14.11.2002
+03.12.1991
+03.12.1991
+03.12.1991
+11.12.2012
+
+5
+
+BL/AGS 1974 f 18 / d 19
+2002_120
+2012_122
+2002_120
+2002_120
+BL/AGS 1992 f 390 / d 391
+2002_120
+BL/AGS 1991 f 753 / d 767
+BL/AGS 1991 f 753 / d 767
+BL/AGS 1991 f 753 / d 767
+2012_122
+
+214.6.56
+
+Ingénieurs-géomètres officiels, honoraires – T
+
+ANNEXE 1
+Prix forfaitaires (art. 6)
+1. Mandat, lever, documents techniques, verbal
+a) Prix de base
 Position
 
-1.3 Docu–
-ments
-techn.
+1.1 Mandat
 
 Unités
 
 MCA*
 
+Mandat
+
 MFA*
+
+Fr.
+
+Fr.
+
+30.–
+
+33.–
 
 MFN*
 Op.**
@@ -158,36 +361,55 @@ Fr.
 
 Fr.
 
-Fr.
+35.–
 
-Fr.
+15.-
 
-9.–
-4.–
-3.-
+(32.-)
+Parcelle nouvelle ou
+modifiée
+1.2 Lever
 
-9.–
-4.–
+1.3 Docu–
+ments
+techn.
+
 3.–
 
-9.–
-4.–
 3.–
 
-50.–
-42.–
+3.–
 
-50.–
+2.–
 
-41.–
+(1.–)
 
-29.–
+1.–
 
-29.–
+Station de lever
 
+–.–
+
+Station de lever
 Point limite nouveau,
 1 à 10
 en plus du 10e
+
+14.–
+
+14.–
+
+14.–
+
+9.–
+4.–
+
+9.–
+4.–
+
+9.–
+4.–
+
 Point nature nouveau
 PP nouveau,
 1er avec alt.
@@ -196,6 +418,23 @@ PP, en plus
 du 1er avec alt.
 PP, en plus
 du 1er sans alt.
+
+3.-
+
+3.–
+
+3.–
+
+41.–
+
+50.–
+42.–
+
+50.–
+
+29.–
+
+29.–
 
 18.–
 
@@ -213,116 +452,150 @@ Mandat
 
 12.–
 
-5.–
-7.–
-
-3.–
-6.–
-
-(8.–)
-(3.–)
-
-8.–
-3.–
-
-6.–
-6.–
-3.–
-4.–
-
-4.–
-3.–
-2.–
-3.–
-
-(3.–)
-(3.–)
-(2.–)
-(3.–)
-
-3.–
-3.–
-2.–
-3.–
-
-3.–
-
-3.–
-
-(3.–)
-
-3.–
-
-1.–
-4.–
-
-1.–
-3.–
-
-(1.–)
-(5.–)
-
-1.–
-5.–
-
-29.–
-26.–
-19.–
-
-(29.–)
-(26.–)
-(19.–)
-
-29.–
-26.–
-19.–
-
 Parcelle nouvelle
 ou modif.
+
+5.–
+
+3.–
+
+(8.–)
+
+8.–
+
+7.–
+
+6.–
+
+(3.–)
+
+3.–
+
 Station de lever
 Point limite
-nouveau, 1 à 10
-en plus du 10e
-Point nature nouveau
-Surface calculée
-S des surfaces cal.
-par 10 a, jus. 1 ha
-S des surfaces cal.,
-par 10,
-de 1 à 5 ha
-Surf. de nature cal.
-PP nouveau,
-1er avec alt.
-1er sans alt.
-PP suivants, avec alt
+1
 
 4
-
-3
 
 214.6.56
 
 Ingénieurs-géomètres officiels, honoraires – T
-
 Position
 
 Unités
 
 MCA*
 
-MFA*
-
 MFN*
 Op.**
 
-Fr.
+Cons.**
+
+nouveau, 1 à 10
+en plus du 10e
 
 Fr.
+6.–
+6.–
+
+Fr.
+4.–
+3.–
+
+Fr.
+(3.–)
+(3.–)
+
+Fr.
+3.–
+3.–
+
+Point nature nouveau
+
+3.–
+
+2.–
+
+(2.–)
+
+2.–
+
+Surface calculée
+S des surfaces cal.
+par 10 a, jus. 1 ha
+S des surfaces cal.,
+par 10,
+de 1 à 5 ha
+
+4.–
+
+3.–
+
+(3.–)
+
+3.–
+
+3.–
+
+3.–
+
+(3.–)
+
+3.–
+
+1.–
+
+1.–
+
+(1.–)
+
+1.–
+
+4.–
+
+3.–
+
+(5.–)
+
+5.–
+
+29.–
+26.–
+
+(29.–)
+(26.–)
+
+29.–
+26.–
+
+PP suivants, avec alt
+
+19.–
+
+(19.–)
+
+19.–
+
+PP suivants, sans alt.
+
 17.–
 
-Fr.
-Fr.
-(17.–) 17.–
+(17.–)
+
+17.–
+
+Surf. de nature cal.
+PP nouveau,
+1er avec alt.
+1er sans alt.
+
+1.4 Verbal
+
+MFA*
+
+Verbal
+Parcelle nouvelle
+ou modif.
 
 41.–
 
@@ -331,56 +604,86 @@ Fr.
 43.–
 
 7.–
-1.–
-1.–
-1.–
-1.–
-1.–
 
 8.–
-4.–
-3.–
-1.–
-1.–
-2.–
-2.–
 
 8.–
-2.–
-3.–
-1.–
-1.–
-2.–
-2.–
 
-5.–
-
-5.–
-
-5.–
-
-PP suivants, sans alt.
-1.4 Verbal
-
-Verbal
-Parcelle nouvelle
-ou modif.
 Station de lever
+
+1.–
+
+4.–
+
+2.–
+
 Point limite nouveau
+
+1.–
+
+3.–
+
+3.–
+
 Point nature nouveau
+
+1.–
+
+1.–
+
+1.–
+
 Surface calculée
+
+1.–
+
+1.–
+
+1.–
+
 Surface de nature cal.
+
+1.–
+
+2.–
+
+2.–
+
+2.–
+
+2.–
+
+5.–
+
+5.–
+
 PP nouveau
 Servitudes examinées
 ou nouvelles
 
-Cons.**
+5.–
 
-MCA* = mensuration cantonale ancienne
-MFA* = mensuration fédérale ancienne
-MFN* = mensuration fédérale nouvelle
+MCA*
+
+= mensuration cantonale ancienne
+
+MFA*
+
+= mensuration fédérale ancienne
+
+MFN*
+
+= mensuration fédérale nouvelle
+2
+
+Ingénieurs-géomètres officiels, honoraires – T
+
 Op**
+
+214.6.56
+
 = géomètre opérateur ; Cons.** = géomètre conservateur
+
 PP
 = point de polygone
 Remarque :
@@ -396,12 +699,6 @@ c) Commentaires
 ad 1.1. Mandat :
 – Dans ces prix sont compris : réception du mandat et préparatifs y
 relatifs, tels que correspondance courante, téléphones, ports, fiches de
-4
-
-Ingénieurs-géomètres officiels, honoraires – T
-
-214.6.56
-
 travail, préparation de l’esquisse de terrain et des formules de lever,
 déplacement et dépouillement au bureau du registre foncier, ainsi que
 l’échange des documents techniques entre le géomètre opérateur et le
@@ -427,8 +724,17 @@ calculées deux fois. Pour les surfaces de contrôle, calculées une seule
 fois, ces prix sont comptés pour la moitié seulement. Les soldes de
 surfaces, calculés par différence arithmétique, ne sont pas considérés
 comme surfaces calculées.
-– Somme des surfaces calculées : les mêmes critères que pour «surfaces
+3
+
+Ingénieurs-géomètres officiels, honoraires – T
+
+–
+
+214.6.56
+
+Somme des surfaces calculées : les mêmes critères que pour «surfaces
 calculées» sont applicables.
+
 ad. 1.4. Verbal :
 – Dans ces prix sont compris la fourniture et l’établissement du verbal, le
 texte de reconnaissance, ainsi que le contrôle et la signature du
@@ -440,144 +746,58 @@ commentaires de la Direction fédérale des mensurations cadastrales
 indiquent – sauf dispositions contraires du présent tarif – le détail des
 opérations comprises dans les prix forfaitaires.
 2. Mise à jour annuelle des documents originaux MFN
-
-5
-
-Ingénieurs-géomètres officiels, honoraires – T
-
-214.6.56
-
 Mise à jour définitive du plan original (plaque d’aluminium), du calque
 original, de l’état des contenances, de la statistique des surfaces et du
 registre des mutations, le cas échéant du croquis calque :
 Fr.
 
+Par verbal
+Par parcelle nouvelle ou modifiée
+Par point limite nouveau
+Par point nature nouveau
+Par surface de nature calculée
+Par point de polygone nouveau
+
 Fr.
 
-Par verbal
 1.– (6.–)
-Par parcelle nouvelle ou modifiée
 4.– (9.–)
-Par point limite nouveau
 2.– (5.–)
-Par point nature nouveau
 (2.–)
-Par surface de nature calculée
 3.– (5.–)
-Par point de polygone nouveau
 (4.–)
+
 Les montants entre ( ) sont applicables si le croquis calque est mis à jour.
 3. Mise à jour annuelle des plans du registre foncier et des communes
 Fr.
 
 Par verbal
-9.–
 Par parcelle nouvelle ou modifiée
-1.–
 Par point limite nouveau
-1.–
 Par hm entier de nouvelles limites de nature
-1.–
 Par point de polygone nouveau
-3.–
 Par folio de plan supplémentaire
+
+9.–
+1.–
+1.–
+1.–
+3.–
 5.–
+
 4. Opérations courantes, non comprises dans les prix forfaitaires
 Les opérations suivantes sont en principe comptées en régie :
 4.1 Reconnaissance de l’état des points de polygone et points limite de
 rattachement, sauf en cas de points de polygone nouveaux
 4.2 Piquetage des nouveaux points limite
+4
+
+Ingénieurs-géomètres officiels, honoraires – T
+
 4.3 Pose des bornes
 4.4 Reconstruction des points de polygone et des points limite
-4.5 Conventions selon art. 211 LACC et séances de signatures
-B. Prix de régie
-Art. 7
-1 Les prix horaires sont calculés conformément aux chiffres 4.1 et 4.2 du
+4.5 …
 
-tarif fédéral pour la conservation des mensurations cadastrales.
-2 Les prix horaires moyens sont fixés par la Direction des finances, après
-
-avoir entendu la commission des tarifs du groupe patronal SSMAF, section
-de Fribourg. Il en est de même des indemnités kilométriques et des prix
-pour matériel fourni.
-6
-
-Ingénieurs-géomètres officiels, honoraires – T
+5
 
 214.6.56
-
-CHAPITRE III
-Facturation
-Art. 8
-Formule de décompte
-1 Les honoraires sont à calculer sur une formule de décompte éditée par le
-groupe patronal de la section fribourgeoise SSMAF et approuvée par le
-Service.
-2 Sur la base des montants calculés sur la formule de décompte, le géomètre
-établit sa note d’honoraires.
-3 Les formules de décompte sont conservées dans le bureau du géomètre
-opérateur pendant une durée de 5 ans.
-Art. 9
-
-Honoraires pour mise à jour annuelle des plans du registre
-foncier et des communes
-Sur la formule de décompte susmentionnée, le géomètre calcule également
-les honoraires pour la mise à jour annuelle des plans. Le montant total est
-inscrit sur le verbal, à la colonne réservée à cet effet. Ce montant sera
-facturé et encaissé par le conservateur du registre foncier et versé au
-géomètre conservateur après la mise à jour annuelle des plans.
-Art. 10
-
-Honoraires pour report et calcul des surfaces sur les documents
-originaux MFN
-Au cas où le report et le calcul des surfaces sur les documents originaux
-MFN n’a pas été fait par le géomètre-opérateur, le géomètre conservateur
-ou le Service adresse au géomètre opérateur – en même temps que les
-indications de surface – une formule de décompte, sur laquelle se trouve
-calculé le montant réclamé. Cette formule tient lieu de facture, payable
-dans le délai de deux mois.
-Art. 11
-
-Honoraires pour mise à jour annuelle des documents originaux
-
-1
-
-Le géomètre officiel qui a établi un verbal de mutation facture ces
-honoraires à son mandant.
-2 Si la mise à jour est faite par un autre géomètre, il transmet ces honoraires
-à ce dernier.
-Art. 12
-
-Communication d’éléments au Service
-
-1 Le géomètre opérateur remettra au Service, en même temps que le verbal,
-
-une formule indiquant la pente (P), les facteurs Z, les éléments de
-décompte, ainsi que les montants pour mise à jour annuelle des plans
-double et des documents originaux MFN.
-
-7
-
-Ingénieurs-géomètres officiels, honoraires – T
-
-214.6.56
-
-2 Cette formule sera éditée par le Service.
-
-CHAPITRE IV
-Réclamations et recours
-Art. 13 et 14
-...
-CHAPITRE V
-Dispositions finales
-Art. 15
-Entrée en vigueur
-Le présent tarif entre en vigueur rétroactivement le 1er janvier 1974. Il sera
-publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé
-en livrets.
-
-Approbation
-Ce tarif a été approuvé par le Département fédéral de justice et police le
-3.4.1974.
-
-8
