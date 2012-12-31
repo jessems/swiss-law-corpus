@@ -5,29 +5,29 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Ordonnance du DFI du 23 novembre 2005 réglant l'hygiène dans la production laitière (OHyPL)"
 short: "OHyPL"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DFE
+Ordonnance du DFI
 réglant l’hygiène dans la production laitière
 
 916.351.021.1
 
 (OHyPL)
-du 23 novembre 2005 (Etat le 1er janvier 2011)
+du 23 novembre 2005 (Etat le 1er janvier 2013)
 
-Le Département fédéral de l’économie,
-vu l’art. 2 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait1,
-vu l’art. 7, al. 1, de l’ordonnance du 23 novembre 2005 sur la production primaire2,3
+Le Département fédéral de l’intérieur (DFI)1,
+vu l’art. 2 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait2,
+vu l’art. 7, al. 1, de l’ordonnance du 23 novembre 2005 sur la production primaire3,4
 arrête:
 
 Section 1
 
 Champ d’application
 
-Art. 14
+Art. 15
 La présente ordonnance s’applique:
 a.
 
@@ -57,19 +57,24 @@ du lait.
 
 RO 2005 6667
 1
-RS 916.351.0
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 2
-RS 916.020
+RS 916.351.0
 3
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 oct. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5025).
+RS 916.020
 4
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 oct. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5025).
+5
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5025).
 
 1
 
 916.351.021.1
+
 Art. 3
 
 Agriculture
@@ -109,7 +114,7 @@ Affouragement sans ensilage
 
 1 Lorsque le lait est destiné à la fabrication de fromage au sens de l’art. 3 de l’ordon-
 
-nance du 7 décembre 1998 sur le soutien du prix du lait5, l’affouragement des animaux en lactation doit être exempt d’ensilage. L’annexe 2, ch. 1, fixe les exigences
+nance du 7 décembre 1998 sur le soutien du prix du lait6, l’affouragement des animaux en lactation doit être exempt d’ensilage. L’annexe 2, ch. 1, fixe les exigences
 qui doivent être remplies pour passer à l’affouragement sans ensilage.
 2 Les fourrages visés à l’annexe 2, ch. 2, sont interdits ou d’utilisation restreinte
 
@@ -130,27 +135,28 @@ Contrôles sanitaires laitiers
 
 ler au moins une fois par mois, à l’aide du test de Schalm, les mamelles de toutes
 les vaches dont le lait est livré. Est défectueux le lait des quartiers réagissant positivement (++, +++) au test.
-2 Dans les exploitations d’estivage, le premier contrôle doit être effectué au plus tard
-
-sept jours après l’arrivée à l’alpage.
-5
+6
 
 2
 
 [RO 1999 1226, 2000 406, 2001 842, 2002 213 3050, 2003 5491, 2005 2545, 2006 893,
-2007 1469 annexe 4 ch. 57. RO 2008 3839 art. 15 ch. 1]. Voir actuellement l'O du 25 juin
+2007 1469 annexe 4 ch. 57. RO 2008 3839 art. 15 ch. 1]. Voir actuellement l’O du 25 juin
 2008 (RS 916.350.2).
 
 916.351.021.1
 
 Hygiène dans la production laitière
 
+2 Dans les exploitations d’estivage, le premier contrôle doit être effectué au plus tard
+
+sept jours après l’arrivée à l’alpage.
 3 Le test de Schalm peut être remplacé par le dénombrement, pour chaque vache, des
+
 cellules du lait de mélange du soir et du matin effectué par les fédérations d’élevage
 ou par la mesure permanente de la conductibilité du lait par quartier. Si le nombre de
 cellules est supérieur à 150 000 ou si la conductibilité du lait d’un quartier s’écarte
 de plus de 50 % de la norme, il faut procéder au test de Schalm.
-4 Les résultats des contrôles sont consignés par écrit et conservés pendant trois ans.6
+4 Les résultats des contrôles sont consignés par écrit et conservés pendant trois ans.7
 
 Art. 7
 
@@ -159,7 +165,7 @@ Traitement médicamenteux
 1 Les
 
 traitements médicamenteux doivent être conformes aux dispositions de
-l’ordonnance du 18 août 2004 sur les médicaments vétérinaires7.
+l’ordonnance du 18 août 2004 sur les médicaments vétérinaires8.
 
 2 L’obligation de tenir un registre est régie par les art. 25 à 29 de l’ordonnance du
 
@@ -171,15 +177,15 @@ Exigences applicables au lait
 
 Art. 8
 
-Exigences d’hygiène que le lait doit satisfaire8
+Exigences d’hygiène que le lait doit satisfaire9
 
 1 Seul peut être livré le lait de qualité irréprochable dont la composition n’a pas été
 
 modifiée et issu d’animaux en bonne santé.
 2 Le lait doit remplir les exigences suivantes, compte tenu de la variabilité due à la
 
-méthode de mesure utilisée: 9
-a.10 Lait de vache
+méthode de mesure utilisée: 10
+a.11 Lait de vache
 Critère
 
 Exigence
@@ -195,24 +201,25 @@ non détectables
 1
 2
 
-6
 7
 8
 9
 10
+11
 
 Moyenne géométrique mensuelle calculée à partir des résultats de l’analyse d’au
 moins deux échantillons par mois calendaire
 Moyenne géométrique mensuelle calculée à partir des résultats de l’analyse d’au
 moins deux échantillons par mois calendaire
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 13 fév. 2008 (RO 2008 567).
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er
+mars 2008 (RO 2008 567).
 RS 812.212.27
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 oct. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5025).
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 oct. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5025).
-Nouvelle teneur selon le ch. I de l'O du DFE du 20 oct. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5025).
 
 3
@@ -221,7 +228,7 @@ Nouvelle teneur selon le ch. I de l'O du DFE du 20 oct. 2010, en vigueur depuis 
 
 Agriculture
 
-b.11 Lait d’autres espèces animales
+b.12 Lait d’autres espèces animales
 Critère
 
 Exigence
@@ -238,7 +245,7 @@ Substances inhibitrices
 
 3 Durant les mois de production laitière, le lait doit être contrôlé au moins deux fois
 
-par mois pour vérifier si les exigences fixées à l’al. 2 sont satisfaites.12
+par mois pour vérifier si les exigences fixées à l’al. 2 sont satisfaites.13
 Art. 9
 
 Lait qui ne remplit pas les exigences
@@ -251,8 +258,8 @@ Lait dont la livraison est interdite
 
 1 Il est interdit de livrer le lait suivant:
 
-11
 12
+13
 
 4
 
@@ -285,6 +292,14 @@ e.
 
 provenant de mamelles visiblement enflammées et de mamelles positives au
 test de Schalm;
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er
+mars 2008 (RO 2008 567).
+Introduit par le ch. I de l’O du DFI du 20 oct. 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 5025).
+
+Hygiène dans la production laitière
+
+916.351.021.1
 
 f.
 
@@ -294,14 +309,6 @@ ou à proximité de celle-ci ou d’autres blessures qui peuvent altérer le lai
 g.
 
 obtenu durant les huit premiers jours suivant le début de la lactation;
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 13 fév. 2008 (RO 2008 567).
-Introduit par le ch. I de l'O du DFE du 20 oct. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 5025).
-
-Hygiène dans la production laitière
-
-916.351.021.1
 
 h.
 
@@ -327,10 +334,10 @@ suite à un traitement vétérinaire doivent être identifiés.
 mamelle ne peut être utilisé pour la consommation humaine si ce n’est conformément aux instructions du vétérinaire.
 4 Le colostrum au sens de l’art. 66a de l’ordonnance du DFI du 23 novembre 2005
 
-sur les denrées alimentaires d’origine animale13, trait au cours des cinq premiers
+sur les denrées alimentaires d’origine animale14, trait au cours des cinq premiers
 jours au plus suivant la mise bas, peut être commercialisé. Le colostrum doit être
 séparé de l’autre lait et identifié en tant que tel pour pouvoir être livré. Il est interdit
-de mélanger le colostrum au lait. Les prescriptions d'hygiène en matière de production laitière s’appliquent par analogie.14
+de mélanger le colostrum au lait. Les prescriptions d’hygiène en matière de production laitière s’appliquent par analogie.15
 
 Section 5
 
@@ -350,7 +357,19 @@ proximité du lieu de traite.
 déclarer au producteur de lait toute maladie éventuelle décelée par un médecin. Le
 producteur est tenu d’informer son personnel du caractère obligatoire de cette déclaration.
 
+14
+15
+
+RS 817.022.108
+Introduit par le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 567).
+
+5
+
+916.351.021.1
 Art. 12
+
+Agriculture
 
 Traite
 
@@ -361,18 +380,6 @@ résiduelle.
 2 Avant de commencer la traite, les trayons, la mamelle et les parties adjacentes doi-
 
 vent être propres.
-13
-14
-
-RS 817.022.108
-Introduit par le ch. I de l'O du DFE du 13 fév. 2008 (RO 2008 567).
-
-5
-
-916.351.021.1
-
-Agriculture
-
 3 Le lait de chaque animal doit être contrôlé, lors des premiers jets, en vue de détec-
 
 ter des caractéristiques organoleptiques ou physico-chimiques anormales. Le lait
@@ -420,23 +427,18 @@ de la matière grasse préjudiciable à la qualité du lait ne doit se produire.
 6 La première traite peut être entreposée pendant 48 heures au maximum jusqu’à son
 
 acheminement vers l’établissement de transformation.
-7 Pour la fabrication de fromages, le transformateur de lait peut fixer d'autres tempé-
+7 Pour la fabrication de fromages, le transformateur de lait peut fixer d’autres tempé-
 
 ratures de refroidissement. La température d’entreposage ne peut cependant dépasser
-18 °C. Si elle dépasse 8 °C, le lait doit être transformé au plus tard 24 heures après la
-traite la plus ancienne. La sécurité alimentaire doit être garantie à tout moment.15
-
-15
-
 6
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 13 fév. 2008 (RO 2008 567).
 
 Hygiène dans la production laitière
 
-Art. 15
-
 916.351.021.1
+
+18 °C. Si elle dépasse 8 °C, le lait doit être transformé au plus tard 24 heures après la
+traite la plus ancienne. La sécurité alimentaire doit être garantie à tout moment.16
+Art. 15
 
 Transport du lait
 
@@ -489,6 +491,9 @@ Locaux de nettoyage
 
 Les locaux où sont nettoyés les récipients, les installations de traite et les ustensiles à
 lait doivent remplir les exigences suivantes:
+
+16
+
 a.
 
 parois et sols lavables, résistant aux acides;
@@ -505,7 +510,15 @@ d.
 
 bon éclairage et bonne aération.
 
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le
+1er mars 2008 (RO 2008 567).
+
+7
+
+916.351.021.1
 Art. 18
+
+Agriculture
 
 Produits de nettoyage et de désinfection
 
@@ -515,13 +528,6 @@ lage d’origine ou placés dans des récipients spéciaux pourvus des dispositi
 désignation exigés par la législation sur les produits chimiques; ils doivent être bien
 fermés et conservés à un endroit suffisamment séparé des denrées alimentaires et des
 denrées fourragères.
-
-7
-
-916.351.021.1
-
-Agriculture
-
 2 Après avoir nettoyé à fond la surface des équipements, on peut utiliser de l’eau
 
 chaude d’une température de 85 °C au moins à la place des produits de désinfection.
@@ -539,7 +545,7 @@ Ustensiles de nettoyage auxiliaires
 ustensiles de nettoyage auxiliaires hygiéniquement irréprochables. L’usage de torchons et de chiffons est interdit.
 2 Le matériel auxiliaire servant au nettoyage des ustensiles à lait ne doit pas être utilisé à d’autres fins.
 
-Art. 2116
+Art. 2117
 
 Entretien
 
@@ -564,7 +570,19 @@ de traite doivent être conçus de façon à garantir la propreté et l’hygiè
 2 Les sols des espaces d’attente et des lieux de traite doivent être pourvus d’un re-
 
 vêtement stable.
+
+17
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 13 fév. 2008, en vigueur depuis le
+1er mars 2008 (RO 2008 567).
+
+Hygiène dans la production laitière
+
 Art. 23
+
+916.351.021.1
 
 Locaux, récipients et ustensiles destinés à l’entreposage du lait
 
@@ -579,17 +597,7 @@ autant que faire se peut, les risques de contamination du lait.
 
 pulation, le refroidissement, l’entreposage, le transport et la reprise du lait, mais pas
 pour l’entreposage du petit-lait ou du lait écrémé.
-16
-
-8
-
-Nouvelle teneur selon le ch. I de l'O du DFE du 13 fév. 2008 (RO 2008 567).
-
-Hygiène dans la production laitière
-
 Art. 24
-
-916.351.021.1
 
 Locaux d’entreposage du lait
 
@@ -645,6 +653,12 @@ lieu propre, protégé des influences climatiques, des odeurs et des souillures,
 sol en dur est lisse et suffisamment incliné pour permettre une bonne évacuation de
 l’eau. Toutes les ouvertures de la citerne doivent pouvoir être fermées.
 
+9
+
+916.351.021.1
+
+Agriculture
+
 Section 9
 
 Dispositions finales
@@ -654,23 +668,22 @@ Art. 26
 Abrogation du droit en vigueur
 
 L’ordonnance du DFE du 13 avril 1999 réglant l’assurance de la qualité dans
-l’exploitation de production laitière17 est abrogée.
+l’exploitation de production laitière18 est abrogée.
 Art. 27
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-17
+18
+
+10
 
 [RO 1999 1930, 2000 2707, 2003 343, 2004 4093]
 
-9
+Hygiène dans la production laitière
 
 916.351.021.1
-
-Agriculture
-
 Annexe 1
 (art. 4, al. 2)
 
@@ -732,7 +745,7 @@ Oignons
 –
 
 Fourrages ne répondant pas aux exigences de l’ordonnance du 10 juin 1999
-sur le Livre des aliments pour animaux18
+sur le Livre des aliments pour animaux19
 
 –
 
@@ -740,9 +753,7 @@ Fourrages composés qui ne sont pas destinés aux animaux laitiers.
 
 2. Fourrages à usage quantitativement limité
 
-18
-
-10
+19
 
 –
 
@@ -760,9 +771,11 @@ animal et par jour
 
 RS 916.307.1
 
-Hygiène dans la production laitière
+11
 
 916.351.021.1
+
+Agriculture
 
 3. Fourrages interdits à certaines périodes
 –
@@ -772,6 +785,9 @@ Ensilage de feuilles de betterave: interdit durant la période de végétation
 4. Affouragement de petit-lait et d’autres sous-produits laitiers liquides
 En cas d’affouragement de petit-lait et d’autres sous-produits laitiers, il y a lieu de
 respecter les exigences suivantes:
+
+12
+
 –
 
 L’affouragement doit avoir lieu à l’extérieur de l’étable et de la zone de traite.
@@ -819,12 +835,9 @@ Le petit-lait non conservé et les autres sous-produits laitiers liquides non
 conservés repris la veille au soir ou le matin doivent être affouragés à midi
 au plus tard (dans les exploitations d’estivage le même jour).
 
-11
+Hygiène dans la production laitière
 
 916.351.021.1
-
-Agriculture
-
 Annexe 2
 (art. 5)
 
@@ -868,8 +881,6 @@ la durée de la production fromagère et durant les quatre semaines qui la préc
 2.1 Fourrages interdits
 –
 
-12
-
 Fourrages secs humidifiés
 
 –
@@ -891,10 +902,11 @@ Ensilage séché ultérieurement
 –
 
 Tous types de sucre et eau sucrée comme fourrage simple
-
-Hygiène dans la production laitière
+13
 
 916.351.021.1
+
+Agriculture
 
 2.2 Fourrage interdit à certaines périodes
 Flocons de pommes de terre: leur distribution directe dans la crèche vide est interdite
@@ -950,6 +962,9 @@ Il est garanti que le lisier d’animaux qui reçoivent de l’ensilage ne s’�
 pas dans l’étable du bétail laitier.
 
 3.4 Exigences en matières d’organisation
+
+14
+
 –
 
 L’aire extérieure réservée aux animaux laitiers est suffisamment éloignée
@@ -960,13 +975,9 @@ des animaux qui reçoivent de l’ensilage.
 Il est garanti que les voies d’accès aux animaux laitiers ne sont pas utilisées
 par les animaux qui reçoivent de l’ensilage.
 
-13
+Hygiène dans la production laitière
 
 916.351.021.1
-
-14
-
-Agriculture
 
 –
 
@@ -981,3 +992,11 @@ jours au moins après avoir reçu leur dernière ration d’ensilage.
 
 Les pâturages des animaux laitiers et les voies d’accès aux pâturages ne doivent pas être utilisés ou empruntées durant la même période par les animaux
 qui reçoivent de l’ensilage.
+
+15
+
+916.351.021.1
+
+16
+
+Agriculture

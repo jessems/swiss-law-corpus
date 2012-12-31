@@ -5,27 +5,27 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/824"
 title: "Verordnung des EDI vom 23. November 2005 über die Hygiene bei der Milchproduktion (VHyMP)"
 short: "VHyMP"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/824/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-824-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des EDI
 über die Hygiene bei der Milchproduktion
 
 916.351.021.1
 
 (VHyMP)
-vom 23. November 2005 (Stand am 1. Januar 2011)
+vom 23. November 2005 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 2 der Milchprüfungsverordnung vom 20. Oktober 20101
-und Artikel 7 Absatz 1 der Verordnung vom 23. November 20052
-über die Primärproduktion,3
+Das Eidgenössische Departement des Innern (EDI)1,
+gestützt auf Artikel 2 der Milchprüfungsverordnung vom 20. Oktober 20102
+und Artikel 7 Absatz 1 der Verordnung vom 23. November 20053
+über die Primärproduktion,4
 verordnet:
 
 1. Abschnitt: Geltungsbereich
-Art. 14
+Art. 15
 Diese Verordnung gilt:
 a.
 
@@ -48,29 +48,33 @@ Zustand zu halten.
 
 andere geeignete Einstreu in einwandfreiem Zustand erlaubt, die die Tiergesundheit
 nicht gefährden und die Milch nicht beeinträchtigen.
-Art. 3
 
-Haltung und Pflege der Tiere
-
-Für die Tierhaltung gelten folgende Grundsätze:
 AS 2005 6667
 1
-SR 916.351.0
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
+Die Anpassung wurde im ganzen Text vorgenommen.
 2
-SR 916.020
+SR 916.351.0
 3
-Fassung gemäss Ziff. I der V des EVD vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5025).
+SR 916.020
 4
-Fassung gemäss Ziff. I der V des EVD vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
+Fassung gemäss Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5025).
+5
+Fassung gemäss Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5025).
 
 1
 
 916.351.021.1
+Art. 3
 
 Landwirtschaft
 
+Haltung und Pflege der Tiere
+
+Für die Tierhaltung gelten folgende Grundsätze:
 a.
 
 Die Milchtiere sind sauber und gesund zu halten.
@@ -100,7 +104,7 @@ Fütterung ohne Silage
 
 1 Wird Milch zur Käseherstellung nach Artikel 3 der Milchpreisstützungsverordnung
 
-vom 7. Dezember 19985 produziert, so darf den laktierenden Tieren keine Silage
+vom 7. Dezember 19986 produziert, so darf den laktierenden Tieren keine Silage
 verfüttert werden. Anhang 2 Ziffer 1 legt die Anforderungen für die Umstellung auf
 Fütterung ohne Silage fest.
 2 Die Futtermittel nach Anhang 2 Ziffer 2 dürfen in den vier Wochen vor sowie
@@ -126,10 +130,8 @@ Bestossung durchzuführen.
 3 Anstelle des Schalmtests können die Einzelkuh-Zellzahlbestimmungen im 4/4-Tages-
 
 gemelk, die von den Viehzuchtverbänden durchgeführt werden, oder die permanente,
-viertelsweise Leitfähigkeitsmessung als Kontrolle herangezogen werden. Ist die
-Zellzahl der Milch einer Kuh höher als 150 000 oder weicht die Leitfähigkeit der
 
-5
+6
 
 2
 
@@ -140,17 +142,19 @@ Zellzahl der Milch einer Kuh höher als 150 000 oder weicht die Leitfähigkeit d
 
 Hygiene bei der Milchproduktion
 
+viertelsweise Leitfähigkeitsmessung als Kontrolle herangezogen werden. Ist die
+Zellzahl der Milch einer Kuh höher als 150 000 oder weicht die Leitfähigkeit der
 Milch eines Viertels um 50 Prozent von der Norm ab, so ist der Schalmtest durchzuführen.
 4 Die Ergebnisse der Kontrollen sind schriftlich festzuhalten und drei Jahre aufzu-
 
-bewahren.6
+bewahren.7
 Art. 7
 
 Behandlung mit Arzneimitteln
 
 1 Bei der Behandlung mit Arzneimitteln müssen die Anforderungen der Tierarznei-
 
-mittelverordnung vom 18. August 20047 eingehalten werden.
+mittelverordnung vom 18. August 20048 eingehalten werden.
 2 Die Aufzeichnungen richten sich nach den Artikeln 25–29 der Tierarzneimittel-
 
 verordnung vom 18. August 2004.
@@ -158,7 +162,7 @@ verordnung vom 18. August 2004.
 4. Abschnitt: Anforderungen an die Milch
 Art. 8
 
-Hygienische Anforderungen an die Milch8
+Hygienische Anforderungen an die Milch9
 
 1 Es darf nur einwandfreie Milch mit unverändertem Gehalt abgeliefert werden, die
 
@@ -166,8 +170,8 @@ von Tieren stammt, deren allgemeiner Gesundheitszustand gut ist.
 2 Die
 
 Milch muss folgenden Anforderungen genügen, wobei die methodische
-Streuung berücksichtigt ist:9
-a.10 Kuhmilch
+Streuung berücksichtigt ist:10
+a.11 Kuhmilch
 Kriterium
 
 Anforderung
@@ -183,25 +187,30 @@ nicht nachweisbar
 1
 2
 
-6
+Pro Monat ermittelter geometrischer Mittelwert bei mindestens zwei Proben je
+Kalendermonat
+Pro Monat ermittelter geometrischer Mittelwert bei mindestens zwei Proben je
+Kalendermonat
+
+b.12 Milch von anderen Tierarten
 7
 8
 9
 10
+11
+12
 
-Pro Monat ermittelter geometrischer Mittelwert bei mindestens zwei Proben je
-Kalendermonat
-Pro Monat ermittelter geometrischer Mittelwert bei mindestens zwei Proben je
-Kalendermonat
-
-Fassung gemäss Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
+Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+(AS 2008 567).
 SR 812.212.27
-Fassung gemäss Ziff. I der V des EVD vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
+Fassung gemäss Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5025).
-Fassung gemäss Ziff. I der V des EVD vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
+Fassung gemäss Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5025).
-Fassung gemäss Ziff. I der V des EVD vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
+Fassung gemäss Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5025).
+Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+(AS 2008 567).
 
 3
 
@@ -209,7 +218,6 @@ Fassung gemäss Ziff. I der V des EVD vom 20. Okt. 2010, in Kraft seit 1. Jan. 2
 
 Landwirtschaft
 
-b.11 Milch von anderen Tierarten
 Kriterium
 
 Anforderung
@@ -225,7 +233,7 @@ Hemmstoffe
 
 3 In jedem Monat, in dem Milch produziert wird, muss die Milch mindestens zweimal
 
-darauf untersucht werden, ob sie die Anforderungen nach Absatz 2 erfüllt.12
+darauf untersucht werden, ob sie die Anforderungen nach Absatz 2 erfüllt.13
 Art. 9
 
 Milch, die den Anforderungen nicht entspricht
@@ -256,20 +264,18 @@ f. Milch von Tieren mit offenen eiternden Wunden am oder in der Nähe des
 Euters oder anderen Wunden, die die Milch nachteilig beeinflussen können;
 g. Milch, die in den ersten acht Tagen nach Beginn der Laktation gewonnen
 wird;
-11
-12
+h. Milch von Tieren, die weniger als zweimal pro Tag gemolken werden;
+13
 
 4
 
-Fassung gemäss Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
-Eingefügt durch Ziff. I der V des EVD vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
+Eingefügt durch Ziff. I der V des EDI vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5025).
 
 Hygiene bei der Milchproduktion
 
 916.351.021.1
 
-h. Milch von Tieren, die weniger als zweimal pro Tag gemolken werden;
 i. Milch von Kühen, die weniger als zwei Liter Milch pro Tag geben;
 j. Milch, die für die vorgesehene Verwendungsart untauglich ist;
 k. Milch aus dem Vorgemelk.
@@ -279,12 +285,12 @@ tragen können, müssen gekennzeichnet werden.
 3 Milch von Tieren mit klinischen Anzeichen einer Euterkrankheit darf nur nach
 
 Anweisung einer Tierärztin oder eines Tierarztes als Lebensmittel verwendet werden.
-4 Kolostrum nach Artikel 66a der Verordnung des EDI vom 23. November 200513
+4 Kolostrum nach Artikel 66a der Verordnung des EDI vom 23. November 200514
 
 über Lebensmittel tierischer Herkunft, das bis maximal fünf Tage nach der Geburt
 gewonnen wurde, darf vermarktet werden. Kolostrum muss getrennt von der übrigen
 Milch und mit entsprechender Bezeichnung abgegeben werden. Eine Vermischung
-von Kolostrum mit Milch ist verboten. Die Hygieneanforderungen an die Milchproduktion gelten für Kolostrum sinngemäss.14
+von Kolostrum mit Milch ist verboten. Die Hygieneanforderungen an die Milchproduktion gelten für Kolostrum sinngemäss.15
 
 5. Abschnitt: Milchgewinnung
 Art. 11
@@ -318,11 +324,12 @@ physikalisch-chemische Merkmale hin kontrolliert werden. Milch mit abweichender
 Organoleptik und abnormen physikalisch-chemischen Merkmalen darf nicht als
 Lebensmittel verwendet werden.
 
-13
 14
+15
 
 SR 817.022.108
-Eingefügt durch Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
+Eingefügt durch Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+(AS 2008 567).
 
 5
 
@@ -374,7 +381,7 @@ mässig zu überprüfen. Während der Kühlung und Lagerung darf keine qualität
 abweichende Kühltemperaturen festlegen. Die Lagertemperatur darf jedoch maximal
 18 °C betragen. Sofern die Lagertemperatur über 8 °C liegt, muss die Verarbeitung
 spätestens 24 Stunden nach der Gewinnung des ältesten Gemelkes erfolgen. Die
-Lebensmittelsicherheit ist jederzeit zu gewährleisten.15
+Lebensmittelsicherheit ist jederzeit zu gewährleisten.16
 Art. 15
 
 Milchtransport
@@ -382,12 +389,12 @@ Milchtransport
 1 Die Milch ist schonend und hygienisch in den Verarbeitungsbetrieb zu transportie-
 
 ren.
-
-15
+16
 
 6
 
-Fassung gemäss Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
+Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+(AS 2008 567).
 
 Hygiene bei der Milchproduktion
 
@@ -485,7 +492,7 @@ Reinigungshilfsmittel
 Hilfsmittel verwendet werden. Die Verwendung von Tüchern und Lappen ist verboten.
 2 Die für die Reinigung der Milchgeräte bestimmten Hilfsmittel dürfen nicht anderweitig verwendet werden.
 
-Art. 2116
+Art. 2117
 
 Unterhalt
 
@@ -522,11 +529,12 @@ mination der Milch möglichst vermieden wird.
 und Milchgeräte dürfen nur zum Melken, für die Milchbehandlung, -kühlung, -lagerung und den Milchtransport sowie zur Rücknahme, jedoch nicht
 zur Lagerung von Schotte und Magermilch verwendet werden.
 
-16
+17
 
 8
 
-Fassung gemäss Ziff. I des EVD vom 13. Febr. 2008 (AS 2008 567).
+Fassung gemäss Ziff. I des EDI vom 13. Febr. 2008, in Kraft seit 1. März 2008
+(AS 2008 567).
 
 Hygiene bei der Milchproduktion
 
@@ -595,10 +603,10 @@ Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVD vom 13. April 199917 über die Qualitätssicherung bei der
+Die Verordnung des EVD vom 13. April 199918 über die Qualitätssicherung bei der
 Milchproduktion wird aufgehoben.
 
-17
+18
 
 [AS 1999 1930, 2000 2707, 2003 343, 2004 4093]
 
@@ -679,7 +687,7 @@ Zwiebelgewächse
 –
 
 Futtermittel, die die Anforderungen der Futtermittelbuch-Verordnung vom
-10. Juni 199918 nicht erfüllen
+10. Juni 199919 nicht erfüllen
 
 –
 
@@ -702,7 +710,7 @@ Lebertran und Lebertranprodukte: max. 50 g pro Tier und Tag
 
 3 Zeitlich begrenzt einsetzbare Futtermittel
 –
-18
+19
 
 Rübenblattsilage: während der Vegetationsperiode verboten
 SR 916.307.1
@@ -910,10 +918,6 @@ die Silage erhalten, benützt werden.
 Es ist sichergestellt, dass das Futter der laktierenden Tiere nicht mit Silage
 vermischt oder kontaminiert wird.
 
-Hygiene bei der Milchproduktion
-
-916.351.021.1
-
 –
 
 Tiere dürfen erst in den Milchviehstall übergeführt werden, nachdem ihnen
@@ -923,11 +927,3 @@ mindestens zehn Tage keine Silage verfüttert worden ist.
 
 Weiden und Austriebswege der Milchtiere dürfen in der gleichen Periode
 nicht von Tieren benützt werden, die Silage erhalten.
-
-15
-
-916.351.021.1
-
-16
-
-Landwirtschaft
