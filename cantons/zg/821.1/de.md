@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.1"
 title: "Gesetz über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2009-03-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.1/versions/341/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.1/versions/1134/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20655"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Gesundheitswesen im Kanton Zug
 
 (Gesundheitsgesetz; GesG)
 
-Vom 30. Oktober 2008 (Stand 1. März 2009)
+Vom 30. Oktober 2008 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -318,19 +318,19 @@ beschliesst:
 
 ###### § 32 Selbstbestimmung
 
-<sup>1</sup> Medizinische oder pflegerische Massnahmen dürfen nur mit Zustimmung der aufgeklärten, urteilsfähigen Patientin oder des aufgeklärten, urteilsfähigen Patienten durchgeführt werden. Für Massnahmen ohne Eingriffscharakter und einfache Eingriffe genügt die stillschweigende Zustimmung.
+<sup>1</sup> Medizinische oder pflegerische Massnahmen dürfen nur mit Zustimmung der aufgeklärten, urteilsfähigen Patientin oder des aufgeklärten, urteilsfähigen Patienten durchgeführt werden. \*
 
-<sup>2</sup> Eine urteilsfähige Person kann im Voraus ihren Willen in einer schriftlichen Patientenverfügung kundtun. Sie kann auch eine natürliche Person bezeichnen, die im Fall ihrer Urteilsunfähigkeit in ihrem Namen entscheiden soll.
+<sup>2</sup> Für Massnahmen ohne Eingriffscharakter und einfache Eingriffe genügt die stillschweigende Zustimmung. \*
 
-<sup>3</sup> Der Patientenverfügung wird entsprochen, sofern sie weder gegen gesetzliche Vorschriften verstösst noch begründete Zweifel bestehen, dass sie den mutmasslichen Willen der Patientin oder des Patienten wiedergibt.
+<sup>3</sup> Für Äusserungen in Patientenverfügungen und Vertretungen bei medizinischen Massnahmen gelten die Bestimmungen des Schweizerischen Zivilgesetzbuches[^4]. \*
 
 ###### § 33 Behandlung urteilsunfähiger Personen
 
-<sup>1</sup> Hat eine urteilsunfähige Person sich nicht im Voraus in einer Patientenverfügung zur Behandlung oder zur Vertretung bei medizinischen Massnahmen geäussert, bedarf es der Zustimmung der gesetzlichen Vertretung.
+<sup>1</sup> Die Behandlung von urteilsunfähigen Patientinnen und Patienten richtet sich nach den Bestimmungen des Schweizerischen Zivilgesetzbuches[^5]. \*
 
-<sup>2</sup> Verweigert die berechtigte Vertreterin oder der berechtigte Vertreter die Zustimmung, kann sich die behandelnde Person ungeachtet der Schweigepflicht an die Vormundschaftsbehörde wenden.
+<sup>2</sup> … \*
 
-<sup>3</sup> Im Notfall oder bis zur Bezeichnung einer gesetzlichen Vertreterin oder eines gesetzlichen Vertreters sind die dringlichen und notwendigen medizinischen Massnahmen nach dem mutmasslichen Willen und den Interessen der urteilsunfähigen Person zu ergreifen.
+<sup>3</sup> … \*
 
 ###### § 34 Mitwirkungspflicht
 
@@ -360,7 +360,7 @@ beschliesst:
 
 <sup>3</sup> Es sind die erforderlichen sicherheitstechnischen Massahmen zu treffen, damit nur Berechtigte Zugang zu den Aufzeichnungen haben.
 
-<sup>4</sup> Die Dokumentation ist während mindestens zehn Jahren nach Abschluss der letzten Behandlung aufzubewahren, sofern sie nicht vorzeitig der Patientin oder dem Patienten übergeben wird. Vorbehalten bleiben längere Fristen nach Bundesrecht[^4]. Spätestens zwanzig Jahre nach der letzten Behandlung ist sie unaufgefordert zu vernichten. Das Archivgesetz[^5] kommt zur Anwendung, soweit dieser Paragraph nicht besondere Bestimmungen enthält.
+<sup>4</sup> Die Dokumentation ist während mindestens zehn Jahren nach Abschluss der letzten Behandlung aufzubewahren, sofern sie nicht vorzeitig der Patientin oder dem Patienten übergeben wird. Vorbehalten bleiben längere Fristen nach Bundesrecht[^6]. Spätestens zwanzig Jahre nach der letzten Behandlung ist sie unaufgefordert zu vernichten. Das Archivgesetz[^7] kommt zur Anwendung, soweit dieser Paragraph nicht besondere Bestimmungen enthält.
 
 <sup>5</sup> Die Patientinnen und Patienten können die Dokumentation kostenlos einsehen oder eine Kopie verlangen. Nach Ablauf der Mindestaufbewahrungsfrist von zehn Jahren haben sie Anspruch auf kostenlose Herausgabe der Dokumentation und weiterer Unterlagen im Original (ohne Rückbehaltung von Kopien). Das Einsichts- und Herausgaberecht kann aus überwiegenden schützenswerten Interessen Dritter eingeschränkt werden.
 
@@ -377,7 +377,7 @@ beschliesst:
 <sup>2</sup> Sie sind von der Schweigepflicht befreit
 
 - a) bei Einwilligung der oder des Berechtigten;
-- b) bei schriftlicher Bewilligung der Gesundheitsdirektion als Aufsichtsbehörde im Sinne des Schweizerischen Strafgesetzbuches[^6].
+- b) bei schriftlicher Bewilligung der Gesundheitsdirektion als Aufsichtsbehörde im Sinne des Schweizerischen Strafgesetzbuches[^8].
 
 <sup>3</sup> Sofern die Patientin oder der Patient nicht andere Anweisungen gegeben hat oder aus den Umständen nicht auf einen Geheimhaltungswillen geschlossen werden muss, wird die Einwilligung vermutet für
 
@@ -388,36 +388,36 @@ beschliesst:
 
 ###### § 38 Berechtigte Personen
 
-<sup>1</sup> Berechtigte Personen im Sinne von § 37 Abs. 3 Bst. a sind
+<sup>1</sup> Berechtigte Personen im Sinne von § 37 Abs. 3 Bst. a sind die vertretungsberechtigten Personen nach Schweizerischem Zivilgesetzbuch[^9]. \*
 
-- a) die in einer Patientenverfügung zur Vertretung bei medizinischen Massnahmen bezeichneten Personen;
-- b) die gesetzliche Vertreterin oder der gesetzliche Vertreter;
-- c) die Ehegattin oder der Ehegatte, die Partnerin oder der Partner bei einer eingetragenen Partnerschaft beziehungsweise die Lebenspartnerin oder der Lebenspartner;
-- d) die Nachkommen;
-- e) die Eltern;
-- f) die Geschwister, sofern berechtigte Personen im Sinne von § 38 Bst. a bis e fehlen.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
 
 ## 5.2. Medizinische und pflegerische Zwangsmassnahmen
 
 ###### § 39 Anordnung von medizinischen und pflegerischen Zwangsmassnahmen
 
-<sup>1</sup> Jede Zwangsmassnahme wie Zwangsmedikation, physischer Zwang, Fixation oder Isolation bedarf der Anordnung durch eine Arztperson. Pflegerische Zwangsmassnahmen wie Fixation oder Isolation dürfen auch durch diplomierte Pflegepersonen angeordnet werden.
+<sup>1</sup> Die Anordnung von Einschränkungen in der Bewegungsfreiheit und von medizinischen Zwangsmassnahmen richtet sich nach den Bestimmungen des Schweizerischen Zivilgesetzbuches[^10]. Diese gelten für Zwangsmassnahmen in somatischen Akutspitälern sinngemäss. \*
 
-<sup>2</sup> Die Zwangsmassnahme ist nur zulässig bei Patientinnen und Patienten, die urteilsunfähig sind oder die gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches[^7] über die fürsorgerische Freiheitsentziehung in eine Behandlungseinrichtung eingewiesen wurden.
+<sup>2</sup> Einschränkungen in der Bewegungsfreiheit müssen durch Arztpersonen oder diplomierte Pflegepersonen angeordnet werden. \*
 
-<sup>3</sup> Die Massnahme muss notwendig sein, um eine unmittelbare und schwere Gefährdung des Lebens oder der Gesundheit der Patientin oder des Patienten oder Dritter abzuwenden bzw. um eine akute schwerwiegende Störung des Zusammenlebens zu beseitigen.
+<sup>3</sup> … \*
 
-###### § 40 Aufzeichnungen und Mitteilungen
+###### § 40 Mitteilung an die Kantonsärztin bzw. den Kantonsarzt \*
 
-<sup>1</sup> Die Arzt- oder diplomierte Pflegeperson hat die Zulässigkeit und die Gründe für die Anordnung der Zwangsmassnahme, die Art und Weise ihrer Durchführung und ihre voraussichtliche Dauer schriftlich festzuhalten. Veränderungen sind laufend nachzutragen.
+<sup>1</sup> Eine Kopie des Anordnungsprotokolls ist der Kantonsärztin bzw. dem Kantonsarzt unverzüglich zuzustellen. \*
 
-<sup>2</sup> Das Anordnungsdokument hat den Hinweis zu enthalten, dass die Patientin oder der Patient oder eine von ihr bzw. ihm bezeichnete Vertrauensperson das Gericht anrufen kann und dass die Anordnung von der Kantonsärztin oder vom Kantonsarzt überprüft wird.
+<sup>2</sup> … \*
 
-<sup>3</sup> Je eine Ausfertigung des Dokuments über die Anordnung der Zwangsmassnahme ist der Patientin oder dem Patienten und der Vertrauensperson sowie der Kantonsärztin bzw. dem Kantonsarzt unverzüglich auszuhändigen bzw. zuzustellen.
+<sup>3</sup> … \*
 
 ###### § 41 Vorprüfung der Anordnung
 
-<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt prüft anhand der Aufzeichnungen des Anordnungsdokuments unverzüglich, ob die Massnahme nach § 39 Abs. 2 und 3 zulässig und notwendig erscheint und die Aufzeichnungen und Mitteilungen nach § 40 erfolgt sind.
+<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt prüft anhand des Anordnungsprotokolls unverzüglich, ob die Massnahme zulässig und notwendig erscheint und die Aufzeichnungen und Mitteilungen erfolgt sind. \*
 
 ###### § 42 Nähere Überprüfung der Anordnung
 
@@ -433,7 +433,7 @@ beschliesst:
 
 ###### § 43 Entnahme von Organen, Geweben oder Zellen
 
-<sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie daraus hergestellten Produkten (Transplantatprodukte), die zur Transplantation auf den Menschen bestimmt sind, richtet sich nach den Bestimmungen des Transplantationsgesetzes[^8].
+<sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie daraus hergestellten Produkten (Transplantatprodukte), die zur Transplantation auf den Menschen bestimmt sind, richtet sich nach den Bestimmungen des Transplantationsgesetzes[^11].
 
 <sup>2</sup> Der Regierungsrat regelt die Zuständigkeiten sowie die Organisation und Koordination im Zusammenhang mit Transplantationen.
 
@@ -526,7 +526,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat erlässt Vorschriften zur Verhütung und Bekämpfung übertragbarer Krankheiten, soweit diese nicht durch Bundesrecht geregelt sind.
 
-<sup>2</sup> Die Kantonsärztin oder der Kantonsarzt leitet die Massnahmen gegen übertragbare Krankheiten nach diesem Gesetz und der Bundesgesetzgebung, namentlich dem Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)[^9].
+<sup>2</sup> Die Kantonsärztin oder der Kantonsarzt leitet die Massnahmen gegen übertragbare Krankheiten nach diesem Gesetz und der Bundesgesetzgebung, namentlich dem Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)[^12].
 
 <sup>3</sup> Die Gesundheitsdirektion kann die Durchführung von Massnahmen zur Verhütung und Bekämpfung übertragbarer Krankheiten den Gesundheitsbehörden der Gemeinden, den Ärztinnen und Ärzten, Tierärztinnen und Tierärzten sowie Apothekerinnen und Apothekern übertragen oder andere Organisationen damit beauftragen. Der Kanton leistet Beiträge an die Kosten, die den Beauftragten dadurch entstehen.
 
@@ -581,7 +581,7 @@ beschliesst:
 
 ###### § 62 Ausführungsrecht
 
-<sup>1</sup> Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung über die Arzneimittel und Medizinprodukte (HMG)[^10].
+<sup>1</sup> Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung über die Arzneimittel und Medizinprodukte (HMG)[^13].
 
 <sup>2</sup> Er bestimmt durch Verordnung insbesondere
 
@@ -598,7 +598,7 @@ beschliesst:
 
 ###### § 64 Vollzug der Bundesgesetzgebung
 
-<sup>1</sup> Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung über die Lebensmittel und Gebrauchsgegenstände[^11] sowie über den Schutz vor gefährlichen Stoffen und Zubereitungen[^12].
+<sup>1</sup> Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung über die Lebensmittel und Gebrauchsgegenstände[^14] sowie über den Schutz vor gefährlichen Stoffen und Zubereitungen[^15].
 
 ###### § 65 Konsumentenschutz
 
@@ -614,7 +614,7 @@ beschliesst:
 
 <sup>2</sup> Entscheide des Gemeinderates, der Gesundheitsdirektion, der Ethikkommission und Veranlagungsverfügungen der Berufsverbände im Bereich der Notfalldienst-Ersatzabgaben sowie Verfügungen von Amtsstellen und Amtspersonen, die der Gesundheitsdirektion unterstellt sind, können mit Beschwerde an den Regierungsrat weitergezogen werden.
 
-<sup>3</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^13].
+<sup>3</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^16].
 
 ###### § 67 Beschwerderecht bei Zwangsmassnahmen
 
@@ -624,13 +624,13 @@ beschliesst:
 
 <sup>3</sup> Im Übrigen sind die Verfahrensvorschriften über die fürsorgerische Freiheitsentziehung sinngemäss anzuwenden.
 
-<sup>4</sup> Wird eine Zwangsmassnahme im Rahmen einer fürsorgerischen Freiheitsentziehung gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches[^14] angeordnet und ist gegen diese bereits eine Beschwerde beim Verwaltungsgericht hängig, so entscheidet das Verwaltungsgericht über beide Beschwerden in der Regel gleichzeitig.
+<sup>4</sup> Wird eine Zwangsmassnahme im Rahmen einer fürsorgerischen Freiheitsentziehung gemäss den Bestimmungen des Schweizerischen Zivilgesetzbuches[^17] angeordnet und ist gegen diese bereits eine Beschwerde beim Verwaltungsgericht hängig, so entscheidet das Verwaltungsgericht über beide Beschwerden in der Regel gleichzeitig.
 
 ## 10.2. Strafbestimmung
 
 ###### § 68 Massgebendes Recht
 
-<sup>1</sup> Sofern nicht bundesrechtliche Tatbestände oder Tatbestände der §§ 17, 29 oder 30 des Polizeistrafgesetzes erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss § 8 des Polizeistrafgesetzes[^15] geahndet.
+<sup>1</sup> Sofern nicht bundesrechtliche Tatbestände oder Tatbestände der §§ 17, 29 oder 30 des Polizeistrafgesetzes erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss § 8 des Polizeistrafgesetzes[^18] geahndet.
 
 <sup>2</sup> Bei Widerhandlungen gegen §§ 48 bis 50 dieses Gesetzes ist auch die fahrlässige Tat strafbar.
 
@@ -650,17 +650,17 @@ beschliesst:
 
 <sup>6</sup> Bis zur Schaffung eidgenössisch anerkannter Diplome der Komplementär- und Alternativmedizin kann der Regierungsrat die Bewilligungspflicht nach diesem Gesetz auf Personen ausdehnen, die unter einem kantonal anerkannten Diplom der Komplementär- und Alternativmedizin tätig werden.
 
-###### § 70 Änderung bisherigen Rechts[^16]
+###### § 70 Änderung bisherigen Rechts[^19]
 
 ###### § 71 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Vorschriften aufgehoben, insbesondere das Gesetz über das Gesundheitswesen im Kanton Zug vom 21. Mai 1970[^17].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Vorschriften aufgehoben, insbesondere das Gesetz über das Gesundheitswesen im Kanton Zug vom 21. Mai 1970[^20].
 
 ###### § 72 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^18].
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung[^21].
 
-<sup>2</sup> Der Regierungsrat beschliesst das Inkrafttreten[^19].
+<sup>2</sup> Der Regierungsrat beschliesst das Inkrafttreten[^22].
 
 GS 30, 1
 
@@ -669,29 +669,74 @@ GS 30, 1
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 30.10.2008 | 01.03.2009 | Erlass | Erstfassung | GS 30, 1 |
+| 26.01.2012 | 01.01.2013 | § 32 Abs. 1 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 32 Abs. 2 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 32 Abs. 3 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 33 Abs. 1 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 33 Abs. 2 | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 33 Abs. 3 | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 38 Abs. 1 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 38 Abs. 1, a) | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 38 Abs. 1, b) | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 38 Abs. 1, c) | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 38 Abs. 1, d) | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 38 Abs. 1, e) | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 38 Abs. 1, f) | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 39 Abs. 1 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 39 Abs. 2 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 39 Abs. 3 | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 40 | Titel geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 40 Abs. 1 | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 40 Abs. 2 | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 40 Abs. 3 | aufgehoben | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 41 Abs. 1 | geändert | GS 31, 441 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.10.2008 | 01.03.2009 | Erstfassung | GS 30, 1 |
+| § 32 Abs. 1 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 32 Abs. 2 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 32 Abs. 3 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 33 Abs. 1 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 33 Abs. 2 | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 33 Abs. 3 | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 38 Abs. 1 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 38 Abs. 1, a) | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 38 Abs. 1, b) | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 38 Abs. 1, c) | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 38 Abs. 1, d) | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 38 Abs. 1, e) | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 38 Abs. 1, f) | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 39 Abs. 1 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 39 Abs. 2 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 39 Abs. 3 | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 40 | 26.01.2012 | 01.01.2013 | Titel geändert | GS 31, 441 |
+| § 40 Abs. 1 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 40 Abs. 2 | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 40 Abs. 3 | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
+| § 41 Abs. 1 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 
 [^1]: BGS 111.1
 [^2]: KVG, SR 832.10; KVV, SR 832.102
 [^3]: SR 812.21
-[^4]: Art. 40 Abs. 1 HMG (SR 812.21); Art. 35 Transplantationsgesetz (SR 810.21)
-[^5]: BGS 152.4
-[^6]: SR 311.0
-[^7]: SR 210
-[^8]: SR 810.21
-[^9]: SR 818.101
-[^10]: SR 812.21
-[^11]: SR 817.0
-[^12]: SR 813.1
-[^13]: BGS 162.1
-[^14]: SR 210
-[^15]: BGS 311.1
-[^16]: Die Änderungen sind in den entsprechenden Erlassen publiziert.
-[^17]: GS 19, 749
-[^18]: BGS 111.1
-[^19]: Inkrafttreten am 1. März 2009
+[^4]: ZGB; SR 201, insb. Art. 370 ff. (Patientenverfügung) und Art. 377 ff. (Vertretung bei medizinischen Massnahmen)
+[^5]: Art. 360 ff. ZGB
+[^6]: Art. 40 Abs. 1 HMG (SR 812.21); Art. 35 Transplantationsgesetz (SR 810.21)
+[^7]: BGS 152.4
+[^8]: SR 311.0
+[^9]: Art. 378 ZGB
+[^10]: Art. 360 ff. ZGB
+[^11]: SR 810.21
+[^12]: SR 818.101
+[^13]: SR 812.21
+[^14]: SR 817.0
+[^15]: SR 813.1
+[^16]: BGS 162.1
+[^17]: SR 210
+[^18]: BGS 311.1
+[^19]: Die Änderungen sind in den entsprechenden Erlassen publiziert.
+[^20]: GS 19, 749
+[^21]: BGS 111.1
+[^22]: Inkrafttreten am 1. März 2009
