@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/855"
 title: "Ordinanza del 23 novembre 2011 sulla promozione della cultura (OPCu)"
 short: "OPCu"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/855/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-855-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione della cultura
 442.11
 
 (OPCu)
-del 23 novembre 2011 (Stato 1° gennaio 2012)
+del 23 novembre 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46 della legge dell’11 dicembre 20091 sulla promozione della cultura
@@ -33,14 +33,58 @@ in un accordo tra questi enti pubblici. Gli ambienti interessati, segnatamente g
 promotori della cultura non statali, sono coinvolti in forma adeguata nel dialogo
 culturale.
 
-Sezione 2: Promozione della cultura
+Sezione 2: Progetti accessibili al pubblico2
+(art. 7 LPCu)
+
 Art. 2
 
-Progetti accessibili al pubblico
-(art. 7 LPCu)
+... 3
 
 Sono sostenuti soltanto i progetti che non subordinano l’accesso del pubblico
 all’appartenenza a un determinato gruppo d’interesse.
+
+RU 2011 6143
+1
+RS 442.1
+2
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6079).
+3
+Abrogata dal n. I dell’O del 7 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6079).
+
+1
+
+442.11
+
+Promozione della cultura
+
+Sezione 2a: Misure promozionali e di sostegno4
+Art. 2a5
+
+Sicurezza sociale degli operatori culturali
+(art. 9 LPCu)
+
+1 L’articolo 9 LPCu è applicabile agli operatori culturali assicurati presso l’assicu-
+
+razione per la vecchiaia e per i superstiti (AVS).
+2 Le misure di cui all’articolo 9 LPCu competono all’Ufficio federale della cultura
+
+(UFC) e alla Fondazione Pro Helvetia.
+3 La quota degli aiuti finanziari secondo l’articolo 9 capoverso 1 LPCu ammonta al
+
+12 per cento delle prestazioni di lavoro sussidiate. Il calcolo non contempla le spese
+e i costi analoghi. Se non è possibile accertare le spese e i costi analoghi con un
+dispendio di mezzi ragionevole, alle prestazioni di lavoro si applica una deduzione
+forfettaria del 20 per cento. Non sono corrisposti importi inferiori ai 50 franchi.
+4 Al momento della presentazione della domanda, ma al più tardi 60 giorni dopo
+
+avere ricevuto la notifica della decisione positiva, i richiedenti comunicano all’UFC
+e alla Fondazione Pro Helvetia i dati necessari per effettuare il versamento della
+percentuale degli aiuti finanziari. Non viene effettuato alcun versamento prima della
+comunicazione di detti dati.
+5 Se non riceve i dati entro cinque anni dalla notifica della decisione positiva, l’UFC
+
+versa la percentuale degli aiuti finanziari al fondo sociale all’associazione Suisseculture Sociale. I rimanenti diritti ad aiuti finanziari dell’UFC si estinguono.
 Art. 3
 
 Misure di salvaguardia del patrimonio culturale
@@ -55,16 +99,7 @@ dalle prestazioni di terzi volte alla salvaguardia del patrimonio culturale.
 3 Per spese d’esercizio s’intendono tutte le spese risultanti a un museo, una colle-
 
 zione o una rete di terzi dall’attività di esercizio corrente.
-RU 2011 6143
-1
-RS 442.1
-
-1
-
-442.11
 Art. 4
-
-Promozione della cultura
 
 Promozione delle nuove leve
 (art. 11 LPCu)
@@ -72,19 +107,30 @@ Promozione delle nuove leve
 Per nuove leve s’intendono le persone di età inferiore ai 35 anni:
 a.
 
+4
+5
+
+2
+
 che al momento dell’inoltro della richiesta di promozione hanno concluso la
 loro formazione professionale artistica nella stessa disciplina artistica da non
 più di 5 anni; oppure
 
+Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6079).
+Introdotto dal n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6079).
+
+442.11
+
+Ordinanza
+
 b.
+
+Art. 5
 
 la cui prima presentazione pubblica di un’opera risale a non più di 5 anni
 prima dell’inoltro della richiesta di promozione qualora esse non abbiano
 concluso alcuna formazione professionale oppure l’abbiano conclusa in
 un’altra disciplina artistica.
-
-Art. 5
-
 Premi, riconoscimenti e acquisti
 (art. 13 LPCu)
 
@@ -124,13 +170,6 @@ Manifestazioni culturali e progetti
 (art. 16 LPCu)
 
 1 Sono considerate speciali le manifestazioni la cui concezione è unica.
-
-2
-
-442.11
-
-Ordinanza
-
 2 Sono considerate speciali anche le feste di cultura popolare rivolte al grande pub-
 
 blico.
@@ -138,7 +177,13 @@ blico.
 
 ziali nuovi o avveniristici riguardo alla mediazione artistica, alla creazione culturale
 o agli scambi culturali.
+
+3
+
+442.11
 Art. 8
+
+Promozione della cultura
 
 Promozione della mediazione artistica
 (art. 19 LPCu)
@@ -167,37 +212,44 @@ Commissione federale d’arte e Commissione federale del design
 1 La Commissione federale d’arte (CFA) è competente per l’assegnazione dei premi
 
 e dei riconoscimenti e per gli acquisti nell’ambito delle arti visive. Presta consulenza
-all’Ufficio federale della cultura (UFC) su tutte le misure di promozione concernenti
-l’arte contemporanea e l’architettura nonché all’Ufficio federale delle costruzioni e
-della logistica nell’ambito degli interventi artistici nell’architettura pubblica.
+all’UFC su tutte le misure di promozione concernenti l’arte contemporanea e l’architettura nonché all’Ufficio federale delle costruzioni e della logistica nell’ambito
+degli interventi artistici nell’architettura pubblica.6
 2 La Commissione federale del design (CFD) è competente per l’assegnazione dei
 
 premi e dei riconoscimenti e per gli acquisti nell’ambito del design.
 3 La CFA e la CFD sono commissioni extraparlamentari ai sensi dell’articolo 8a
 
-capoverso 2 dell’ordinanza del 25 novembre 19982 sull’organizzazione del Governo
+capoverso 2 dell’ordinanza del 25 novembre 19987 sull’organizzazione del Governo
 e dell’Amministrazione.
 4 Il Consiglio federale nomina i presidenti e i membri della CFA e della CFD.
 5 La durata del mandato dei membri della CFA e della CFD è limitata a otto anni.
 6 La CFA e la CFD si organizzano autonomamente.
 
-2
-
-RS 172.010.1
-
-3
-
-442.11
 Art. 11
-
-Promozione della cultura
 
 Giurie per letteratura, danza, teatro e musica
 
 1 Il Dipartimento federale dell’interno (DFI) istituisce giurie specifiche con funzione
 
-di organi consultivi ai sensi dell’articolo 57 della legge del 21 marzo 19973
-sull’organizzazione del Governo e dell’Amministrazione incaricate dell’assegnazione dei premi e dei riconoscimenti nell’ambito della letteratura, della danza, del
+di organi consultivi ai sensi dell’articolo 57 della legge del 21 marzo 19978
+sull’organizzazione del Governo e dell’Amministrazione incaricate dell’assegna-
+
+6
+7
+8
+
+4
+
+Nuovo testo giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6079).
+RS 172.010.1
+RS 172.010
+
+442.11
+
+Ordinanza
+
+zione dei premi e dei riconoscimenti nell’ambito della letteratura, della danza, del
 teatro e della musica.
 2 Il DFI nomina i presidenti e i membri delle giurie. Provvede affinché
 
@@ -220,7 +272,7 @@ Composizione delle commissioni e delle giurie e ricusazione
 4 Per la ricusazione dei membri delle commissioni e delle giurie nonché degli spe-
 
 cialisti cui si è fatto capo si applica per analogia l’articolo 10 della legge federale del
-20 dicembre 19684 sulla procedura amministrativa.
+20 dicembre 19689 sulla procedura amministrativa.
 Art. 13
 
 Procedura decisionale
@@ -244,17 +296,15 @@ voto.
 
 partecipa con diritto di voto alle riunioni delle commissioni.
 
-3
-4
+9
 
-4
-
-RS 172.010
 RS 172.021
+
+5
 
 442.11
 
-Ordinanza
+Promozione della cultura
 
 Sezione 4: Disposizioni finali
 Art. 14
@@ -264,16 +314,16 @@ Diritto previgente: abrogazione
 Sono abrogate:
 1.
 
-l’ordinanza del 16 marzo 20015 sull’utile di coniatura;
+l’ordinanza del 16 marzo 200110 sull’utile di coniatura;
 
 2.
 
-l’ordinanza del 29 settembre 19246 sulla tutela delle belle arti da parte della
+l’ordinanza del 29 settembre 192411 sulla tutela delle belle arti da parte della
 Confederazione;
 
 3.
 
-l’ordinanza del 7 dicembre 20077 sulla promozione del design.
+l’ordinanza del 7 dicembre 200712 sulla promozione del design.
 
 Art. 15
 
@@ -281,18 +331,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-5
+10
+11
+12
+
 6
-7
 
 [RU 2001 1026, 2006 4705 n. II 106]
 [CS 4 203; RU 1971 1164, 1979 219, 1994 1427, 2006 4705 n. II 32]
 [RU 2007 7043]
-
-5
-
-442.11
-
-6
-
-Promozione della cultura
