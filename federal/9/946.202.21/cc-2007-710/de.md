@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/710"
 title: "Verordnung vom 17. Oktober 2007 über die Kontrolle von Chemikalien mit ziviler und militärischer Verwendungsmöglichkeit (Chemikalienkontrollverordnung, ChKV)"
 short: "ChKV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/710/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-710-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 über die Kontrolle von Chemikalien mit
 ziviler und militärischer Verwendungsmöglichkeit
 (Chemikalienkontrollverordnung, ChKV)
-vom 17. Oktober 2007 (Stand am 1. Januar 2010)
+vom 17. Oktober 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4, 11 und 22 des Güterkontrollgesetzes
@@ -106,7 +106,9 @@ Art. 3
 
 Änderung des Anhangs
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD) führt die Chemikalienlisten nach, wenn es internationale Verpflichtungen der Schweiz erfordern.
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)4
+führt die Chemikalienlisten nach, wenn es internationale Verpflichtungen der
+Schweiz erfordern.
 
 2. Abschnitt: Produktion, Verarbeitung, Verbrauch und Lagerung
 Art. 4
@@ -139,22 +141,25 @@ Menge dieser Chemikalien höchstens 1 t/Jahr beträgt.
 3 Das Bewilligungsgesuch ist spätestens 200 Tage vor der erstmaligen Aufnahme
 
 der bewilligungspflichtigen Tätigkeit einzureichen.
-4 Es muss folgende Angaben enthalten: Name, Standort, eine ausführliche techni-
-
-sche Beschreibung der Anlage und ihrer betroffenen Teile sowie eine Beschreibung
-der geplanten Tätigkeit.
 
 3
+4
 
 2
 
 SR 0.515.08
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 Chemikalienkontrollverordnung
 
-Art. 5
-
 946.202.21
+
+4 Es muss folgende Angaben enthalten: Name, Standort, eine ausführliche techni-
+
+sche Beschreibung der Anlage und ihrer betroffenen Teile sowie eine Beschreibung
+der geplanten Tätigkeit.
+Art. 5
 
 Meldepflichten für Chemikalien der Liste 1
 
@@ -220,17 +225,17 @@ b.
 
 spätestens 90 Tage vor Jahresbeginn eine Meldung über die voraussichtlichen Tätigkeiten im kommenden Kalenderjahr.
 
-3 Sie müssen mindestens folgende Angaben enthalten:
-
-a.
-
-Angaben über das Werk, seinen genauen Standort mit Adresse und die Bezeichnung der Firma, die es betreibt;
-
 3
 
 946.202.21
 
 Aussenhandel
+
+3 Sie müssen mindestens folgende Angaben enthalten:
+
+a.
+
+Angaben über das Werk, seinen genauen Standort mit Adresse und die Bezeichnung der Firma, die es betreibt;
 
 b.
 
@@ -284,20 +289,20 @@ abgelaufenen Kalenderjahr in einem Werk mehr als 30 t einer Chemikalie der Liste
 werden.
 2 Die jährlichen Meldungen umfassen:
 
-4
-
 a.
+
+4
 
 spätestens 60 Tage nach Jahresende eine Meldung über die Tätigkeiten im
 abgelaufenen Kalenderjahr;
 
-b.
-
-spätestens 90 Tage vor Jahresbeginn eine Meldung über die voraussichtlichen Tätigkeiten im kommenden Kalenderjahr.
-
 Chemikalienkontrollverordnung
 
+b.
+
 946.202.21
+
+spätestens 90 Tage vor Jahresbeginn eine Meldung über die voraussichtlichen Tätigkeiten im kommenden Kalenderjahr.
 
 3 Sie müssen mindestens folgende Angaben enthalten:
 
@@ -365,16 +370,16 @@ b.
 die Anzahl der Betriebe im Werk, die organische Chemikalien produzierten,
 sowie die im Werk gesamthaft produzierte Menge organischer Chemikalien;
 
-c.
-
-die Anzahl der Betriebe im Werk, die über 30 t einer PSF-Chemikalie produzierten, mit Angabe der Produktionsmengen.
-
 5
 
 946.202.21
-Art. 12
+c.
 
 Aussenhandel
+
+die Anzahl der Betriebe im Werk, die über 30 t einer PSF-Chemikalie produzierten, mit Angabe der Produktionsmengen.
+
+Art. 12
 
 Meldepflichten für Mittel zur Bekämpfung von Unruhen
 
@@ -394,7 +399,7 @@ CS, o-Chlorbenzylidenmalodinitril, CAS-Nr. 2698-41-1;
 
 b.
 
-CN, ω-Chloracetophenon, CAS-Nr. 532-27-4;
+CN, -Chloracetophenon, CAS-Nr. 532-27-4;
 
 c.
 
@@ -435,13 +440,16 @@ Chemikalien der Liste 1 ohne Rücksicht auf deren Konzentration.
 2 Das Gesuch für eine Bewilligung ist spätestens 40 Tage vor der Ein- oder Ausfuhr
 
 einzureichen und muss folgende Angaben enthalten:
+a.
 
 6
 
-a.
-
 die chemische Bezeichnung mit CAS-Nummer und die genaue Menge der
 Chemikalie;
+
+Chemikalienkontrollverordnung
+
+946.202.21
 
 b.
 
@@ -450,10 +458,6 @@ Name(n) und Adresse(n) des/der Endverbraucher(s);
 c.
 
 eine detaillierte Beschreibung der vorgesehenen Verwendung der Chemikalie;
-
-Chemikalienkontrollverordnung
-
-946.202.21
 
 d.
 
@@ -519,7 +523,12 @@ b.
 Chemikalien der Liste 2B in Mischungen mit einer Konzentration von über
 30 Gewichtsprozent.
 
+7
+
+946.202.21
 Art. 19
+
+Aussenhandel
 
 Bewilligungspflicht für die Ausfuhr von Chemikalien der Liste 3
 
@@ -527,12 +536,6 @@ Bewilligungspflicht für die Ausfuhr von Chemikalien der Liste 3
 2 Die Bewilligungspflicht gilt auch für Chemikalien der Liste 3 in Mischungen mit
 
 einer Konzentration von über 30 Gewichtsprozent.
-7
-
-946.202.21
-
-Aussenhandel
-
 3 Für die Ausfuhr von Chemikalien der Liste 3 an Nichtvertragsstaaten hat der
 
 Gesuchsteller der Bewilligungsstelle zusammen mit dem Gesuchsformular eine
@@ -551,7 +554,7 @@ eine detaillierte Beschreibung der vorgesehenen Verwendung der Chemikalie;
 
 d.
 
-eine Bestätigung, dass die Chemikalie nur für nach dem CWÜ4 nicht verbotene Zwecke verwendet wird;
+eine Bestätigung, dass die Chemikalie nur für nach dem CWÜ5 nicht verbotene Zwecke verwendet wird;
 
 e.
 
@@ -581,17 +584,13 @@ Art. 22
 
 Nachweis der bewilligungsfreien Ausfuhr
 
-1 Wer Chemikalien ausführt, die unter die Zolltarifkapitel5 28, 29, 30 (nur die Tarif-
+1 Wer Chemikalien ausführt, die unter die Zolltarifkapitel6 28, 29, 30 (nur die Tarif-
 
 nummern 3002.1000/9000), 34, 36–40 und 81 fallen und deren Ausfuhr nicht der
 Bewilligungspflicht unterliegt, muss auf der Ausfuhrzollanmeldung den Vermerk
 «bewilligungsfrei» anbringen.
-2 Auf Verlangen des Staatssekretariats für Wirtschaft (SECO) muss mit entsprechenden Unterlagen jederzeit nachgewiesen werden können, dass die Ausfuhr zu
-Recht bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt fünf Jahre nach der
-Zollveranlagung.
-
-4
 5
+6
 
 8
 
@@ -600,9 +599,13 @@ SR 632.10 Anhang
 
 Chemikalienkontrollverordnung
 
-Art. 23
-
 946.202.21
+
+2 Auf Verlangen des Staatssekretariats für Wirtschaft (SECO) muss mit entsprechenden Unterlagen jederzeit nachgewiesen werden können, dass die Ausfuhr zu
+Recht bewilligungsfrei erfolgt ist. Die Nachweispflicht erlischt fünf Jahre nach der
+Zollveranlagung.
+
+Art. 23
 
 Durchfuhr
 
@@ -619,7 +622,7 @@ neuen Bestimmungsland nachweisen kann.
 
 beim Verbringen der Chemikalie ins Zollgebiet zu erbringen. In begründeten Fällen
 kann eine Nachfrist gewährt werden.
-4 Besteht Grund zur Annahme, dass eine Durchfuhr dem CWÜ6 widerspricht, so
+4 Besteht Grund zur Annahme, dass eine Durchfuhr dem CWÜ7 widerspricht, so
 
 verbietet das SECO die Durchfuhr.
 5 Der Durchfuhr gleichgestellt ist die Auslagerung aus einem offenen Zolllager,
@@ -636,8 +639,8 @@ Bewilligungsstelle
 
 das SECO im Einvernehmen mit den zuständigen Stellen des Eidgenössischen
 Departements für auswärtige Angelegenheiten und des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (VBS) sowie nach Anhörung
-des Nachrichtendienstes des Bundes.7
-3 Kommt keine Einigung zustande, so entscheidet auf Antrag des EVD der Bundes-
+des Nachrichtendienstes des Bundes.8
+3 Kommt keine Einigung zustande, so entscheidet auf Antrag des WBF der Bundes-
 
 rat.
 Art. 25
@@ -648,30 +651,29 @@ Beizug von Experten
 
 Labor Spiez (LS), sowie die Schweizerische Gesellschaft für Chemische Industrie
 (SGCI) oder andere fachkundige Organisationen und Experten beiziehen.
-2 Das Personal der fachkundigen Organisationen und die Experten sind zur Wahrung
 
-des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuchs8 verpflichtet.
-
-6
 7
 8
 
 SR 0.515.08
 Fassung gemäss Anhang 4 Ziff. II 23 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
-SR 311.0
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
 
 9
 
 946.202.21
-Art. 26
 
 Aussenhandel
+
+2 Das Personal der fachkundigen Organisationen und die Experten sind zur Wahrung
+
+des Amtsgeheimnisses im Sinne von Artikel 320 des Strafgesetzbuchs9 verpflichtet.
+Art. 26
 
 Meldestelle
 
 Meldestelle ist das LS, das als Fachstelle im Auftrag des SECO die Meldungen
-sammelt, überprüft und nach Massgabe des CWÜ9 zusammenstellt.
+sammelt, überprüft und nach Massgabe des CWÜ10 zusammenstellt.
 Art. 27
 
 Anforderungen an Bewilligungsgesuche und Meldungen
@@ -696,7 +698,7 @@ Art. 29
 
 Verweigerung der Bewilligung
 
-1 Bewilligungen werden verweigert, wenn die beabsichtigte Tätigkeit dem CWÜ10
+1 Bewilligungen werden verweigert, wenn die beabsichtigte Tätigkeit dem CWÜ11
 
 widerspricht.
 2 Die
@@ -727,23 +729,24 @@ dieser Chemikalien in der Schweiz für solche Zwecke 1 Tonne übersteigt.
 Gesamtmenge von Chemikalien der Liste 1 in der Schweiz 1 Tonne übersteigen
 würde.
 4 Die Ausfuhrbewilligung wird insbesondere verweigert, wenn:
-
-a.
-
 9
 10
+11
 
 10
 
-Chemikalien der Liste 1 für andere als für Zwecke der Forschung, der Medizin, der Pharmazeutik oder für Schutzzwecke bestimmt sind oder in einen
-Drittstaat wieder ausgeführt werden sollen;
-
+SR 311.0
 SR 0.515.08
 SR 0.515.08
 
 Chemikalienkontrollverordnung
 
 946.202.21
+
+a.
+
+Chemikalien der Liste 1 für andere als für Zwecke der Forschung, der Medizin, der Pharmazeutik oder für Schutzzwecke bestimmt sind oder in einen
+Drittstaat wieder ausgeführt werden sollen;
 
 b.
 
@@ -781,7 +784,7 @@ Art. 32
 Generalausfuhrbewilligung
 
 Für die Ausfuhr von Chemikalien der Listen 2 und 3 kann das SECO eine Generalausfuhrbewilligung (GAB) erteilen, wenn die Chemikalien für Endverwender mit
-Sitz oder Wohnsitz in einem Vertragsstaat des CWÜ11 bestimmt sind.
+Sitz oder Wohnsitz in einem Vertragsstaat des CWÜ12 bestimmt sind.
 Art. 33
 
 Voraussetzungen für die Generalausfuhrbewilligung
@@ -790,9 +793,13 @@ Voraussetzungen für die Generalausfuhrbewilligung
 
 oder liechtensteinischen Handelsregister eingetragen ist, erteilt werden, wenn sie
 nachweisen kann, dass:
+
+12
+13
+
 a.
 
-die Tätigkeiten des Endverwenders mit dem CWÜ12 vereinbar sind;
+die Tätigkeiten des Endverwenders mit dem CWÜ13 vereinbar sind;
 
 b.
 
@@ -801,14 +808,6 @@ sie grenzüberschreitende Geschäfte ordnungsgemäss abwickelt; und
 c.
 
 sie eine zuverlässige firmeninterne Kontrolle bei der Ausfuhr von kontrollierten Chemikalien gewährleistet.
-
-2 Die GAB kann verweigert werden, wenn die Gesuchstellerin oder ihre Organe in
-
-den letzten zwei Jahren rechtskräftig verurteilt worden sind wegen Widerhandlungen
-gegen:
-
-11
-12
 
 SR 0.515.08
 SR 0.515.08
@@ -819,6 +818,10 @@ SR 0.515.08
 
 Aussenhandel
 
+2 Die GAB kann verweigert werden, wenn die Gesuchstellerin oder ihre Organe in
+
+den letzten zwei Jahren rechtskräftig verurteilt worden sind wegen Widerhandlungen
+gegen:
 a.
 
 das Güterkontrollgesetz vom 13. Dezember 1996,
@@ -826,8 +829,8 @@ das Güterkontrollgesetz vom 13. Dezember 1996,
 b.
 
 Aus-, Ein- oder Durchfuhrbestimmungen des Kriegsmaterialgesetzes vom
-13. Dezember 199613, des Bundesgesetzes vom 25. Juni 198214 über aussenwirtschaftliche Massnahmen oder des Kernenergiegesetzes vom 21. März
-200315.
+13. Dezember 199614, des Bundesgesetzes vom 25. Juni 198215 über aussenwirtschaftliche Massnahmen oder des Kernenergiegesetzes vom 21. März
+200316.
 
 Art. 34
 
@@ -862,6 +865,13 @@ Art. 36
 Widerruf
 
 Die Bewilligungsstelle widerruft die GAB, wenn:
+
+14
+15
+16
+
+12
+
 a.
 
 die Voraussetzungen für eine Erteilung nicht mehr gegeben sind; oder
@@ -869,6 +879,14 @@ die Voraussetzungen für eine Erteilung nicht mehr gegeben sind; oder
 b.
 
 die an die Bewilligung geknüpften Bedingungen und Auflagen nicht eingehalten werden.
+
+SR 514.51
+SR 946.201
+SR 732.1
+
+Chemikalienkontrollverordnung
+
+946.202.21
 
 5. Abschnitt: Kontrollmassnahmen und Mitwirkungspflichten
 Art. 37
@@ -879,21 +897,7 @@ Inspektionen
 2 Meldungen über die Produktion von Chemikalien der Liste 1 können neben In-
 
 spektionen auch durch eigens installierte Instrumente vor Ort überprüft werden.
-13
-14
-15
-
-12
-
-SR 514.51
-SR 946.201
-SR 732.1
-
-Chemikalienkontrollverordnung
-
 Art. 38
-
-946.202.21
 
 Inspektionsteam und Begleitequipe
 
@@ -944,6 +948,12 @@ Duldung von Inspektionen und Mitwirkung
 jeder Art (Verpflichtete) werden von den Bundesbehörden unverzüglich über die
 von der Organisation angekündigte Inspektion unterrichtet. Es werden ihnen Zeitpunkt und Ort der Inspektion, die Zusammensetzung des Inspektionsteams sowie die
 Namen der Personen der Begleitequipe mitgeteilt.
+13
+
+946.202.21
+
+Aussenhandel
+
 2 Die
 
 Verpflichteten haben Inspektionen zu dulden und dabei mitzuwirken. Sie
@@ -955,11 +965,6 @@ eine Person zu benennen, die befugt ist, alle zur Durchführung der Inspektion e
 b.
 
 das Inspektionsteam in Bezug auf die Inspektionsstätte, die dort durchgeführten Tätigkeiten, die für die Inspektion notwendigen Sicherheitsmassnahmen und die dazugehörige Verwaltung und Logistik zu informieren;
-13
-
-946.202.21
-
-Aussenhandel
 
 c.
 
@@ -985,7 +990,7 @@ Inspektion geboten ist und dem keine Sicherheitsbedenken entgegenstehen;
 
 g.
 
-auf Verlangen der Leitung der Begleitequipe bei Inspektionen nach Artikel IX CWÜ16 Daten über alle Ausfahrbewegungen von Fahrzeugen zu
+auf Verlangen der Leitung der Begleitequipe bei Inspektionen nach Artikel IX CWÜ17 Daten über alle Ausfahrbewegungen von Fahrzeugen zu
 Land, zu Wasser und in der Luft zu sammeln oder die Begleitequipe hierbei
 zu unterstützen;
 
@@ -1012,30 +1017,28 @@ dieses prüft die Gesuche und leitet sie an die Organisation weiter.
 4 Werden Verpflichtete im Rahmen von Inspektionen durch Dritte geschädigt, so
 
 unterstützt sie der Bund im Rahmen seiner gesetzlichen Befugnisse bei der Durchsetzung ihrer Rechtsansprüche.
-Art. 41
-
-Inspektionsbefugnisse
-
-1 Soweit es zur Durchführung der Inspektionen nach den Artikeln VI und IX CWÜ17
-
-erforderlich ist, ist das Inspektionsteam insbesondere befugt:
-a.
-
-16
 17
 
 14
 
-Grundstücke und Räume während der üblichen Betriebs- und Geschäftszeiten zu betreten und zu besichtigen;
-
-SR 0.515.08
 SR 0.515.08
 
 Chemikalienkontrollverordnung
 
-b.
+Art. 41
 
 946.202.21
+
+Inspektionsbefugnisse
+
+1 Soweit es zur Durchführung der Inspektionen nach den Artikeln VI und IX CWÜ18
+
+erforderlich ist, ist das Inspektionsteam insbesondere befugt:
+a.
+
+Grundstücke und Räume während der üblichen Betriebs- und Geschäftszeiten zu betreten und zu besichtigen;
+
+b.
 
 die nach dem CWÜ zugelassene Ausrüstung unter Berücksichtigung der in
 der Anlage bestehenden Sicherheitsvorschriften zu benützen;
@@ -1086,6 +1089,9 @@ Inspektionsbegleitung
 
 rung einer wirksamen und fristgerechten Inspektion unter Wahrung der schutzwürdigen Interessen der Verpflichteten. Die Verantwortung der Begleitequipe umfasst
 insbesondere:
+
+18
+
 a.
 
 die notwendigen Voraussetzungen für eine geringstmögliche Störung des
@@ -1105,6 +1111,14 @@ d.
 nach Absprache mit den Verpflichteten über die Verfügbarkeit vertraulicher
 Informationen für das Inspektionsteam zu entscheiden;
 
+SR 0.515.08
+
+15
+
+946.202.21
+
+Aussenhandel
+
 e.
 
 auf Verlangen der Verpflichteten dafür zu sorgen, dass bestimmte Informationen den inspizierten Bereich nicht verlassen;
@@ -1113,12 +1127,6 @@ f.
 
 mit dem Inspektionsteam spezielle Verfahren und Vorgehensweisen zum
 Schutz sensitiver Anlageteile und Objekte auszuhandeln;
-
-15
-
-946.202.21
-
-Aussenhandel
 
 g.
 
@@ -1131,7 +1139,7 @@ den Bericht mit den vorläufigen Feststellungen des Inspektionsteams entgegenzun
 2 Die Haftung für Schäden, die auf widerrechtliches Verhalten der Bundesvertreter
 
 in der Begleitequipe zurückgehen, richtet sich nach dem Verantwortlichkeitsgesetz
-vom 14. März 195818.
+vom 14. März 195819.
 
 6. Abschnitt: Strafbestimmungen
 Art. 43
@@ -1154,11 +1162,11 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Chemikalienkontrollverordnung vom 3. September 199719;
+Chemikalienkontrollverordnung vom 3. September 199720;
 
 2.
 
-Chemikalienkontrollverordnung EVD vom 12. September 199720.
+Chemikalienkontrollverordnung EVD vom 12. September 199721.
 
 Art. 45
 
@@ -1171,10 +1179,9 @@ Art. 46
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
-
-18
 19
 20
+21
 
 16
 
@@ -1188,18 +1195,18 @@ Chemikalienkontrollverordnung
 Anhang
 (Art. 3)
 
-Chemikalienlisten21
-(vgl. auch Exportkontrollnummer 1C350 von Anhang 2 Teil 2 der Güterkontrollverordnung vom 25. Juni 199722)
+Chemikalienlisten22
+(vgl. auch Exportkontrollnummer 1C350 von Anhang 2 Teil 2 der Güterkontrollverordnung vom 25. Juni 199723)
 Liste 1A
 
 Toxische Chemikalien
 
-1. O-Alkyl (≤ C10 einschliesslich Cycloalkyl)-alkyl (Me, Et, n-Pr
+1. O-Alkyl ( C10 einschliesslich Cycloalkyl)-alkyl (Me, Et, n-Pr
 oder i-Pr-)phosphonofluoride
 z.B.
 Sarin: O-Isopropylmethylophosophonofluorid
 Soman: O-Pinakolylmethylphosphonofluorid
-2. O-Alkyl (≤ C10 einschliesslich Cycloalkyl)-N, N-dialkyl (Me, Et,
+2. O-Alkyl ( C10 einschliesslich Cycloalkyl)-N, N-dialkyl (Me, Et,
 n-Pr oder i-Pr)-phosphoramidocyanide
 z.B.
 Tabun: O-Ethyl-N, Ndimethylphosphoramidocyanid
@@ -1211,7 +1218,7 @@ CAS-Nr.
 
 77-81-6
 
-3. O-Alkyl (H oder ≤ C10 einschliesslich Cycloalkyl)-S-2-dialkyl
+3. O-Alkyl (H oder  C10 einschliesslich Cycloalkyl)-S-2-dialkyl
 (Me, Et, n-Pr oder i-Pr)-aminoethylalkyl (Me, Et, n-Pr oder
 i-Pr)-phosphonothiolate sowie entsprechende alkylierte und
 protonierte Salze
@@ -1246,9 +1253,9 @@ Lewisit 3: Tris-(2-chlorvinyl)-arsin
 40334-69-8
 40334-70-1
 
-21
-
 22
+
+23
 
 2625-76-5
 505-60-2
@@ -1297,7 +1304,7 @@ Ausgangsstoffe
 9. Alkyl (Me, Et, n-Pr oder i-Pr)-phosphonsäuredifluoride
 z.B.
 DF: Methylphosponsäuredifluorid
-10. O-Alkyl (H oder ≤ C10 einschliesslich Cycloalkyl)-O-2-Dialkyl
+10. O-Alkyl (H oder  C10 einschliesslich Cycloalkyl)-O-2-Dialkyl
 (Me, Et, n-Pr oder i-Pr)-aminoethylalkyl (Me, Et, n-Pr oder i-Pr)phosphonite und entsprechende alkylierte und protonierte Salze
 z.B.
 QL: O-Ethyl-O-2diisopropylaminoethylmethylphosphonit
@@ -1333,11 +1340,11 @@ und entsprechende alkylierte und protonierte Salze
 
 382-21-8
 
-3. BZ: 3-Chinuclidinylbenzilat (*)23
+3. BZ: 3-Chinuclidinylbenzilat (*)24
 
 6581-06-2
 
-23
+24
 
 18
 
