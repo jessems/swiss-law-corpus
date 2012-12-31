@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.111"
 title: "Verordnung über das Einbürgerungsverfahren"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/129529/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/129534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -82,9 +82,9 @@ Gebühren
 sowie Kinder zwischen dem vollendeten 11. und dem vollendeten 15. Altersjahr, die sich selbstständig
 einbürgern lassen, entrichten der Gemeinde eine Gebühr gemäss Absatz 1 in reduzierter Höhe. [Fassung
 vom 12. 8. 2009]
-3 Erstreckt sich das Gesuch auf unmündige Kinder, entrichten diese keine Gebühren, auch wenn sie
+3 Erstreckt sich das Gesuch auf minderjährige Kinder, entrichten diese keine Gebühren, auch wenn sie
 
-während des Verfahrens mündig werden.
+während des Verfahrens volljährig werden. [Fassung vom 24. 10. 2012]
 4 Erfolgt die Einbürgerung ehrenhalber, verzichtet der Kanton auf die Erhebung einer Gebühr.
 5 Die Gebühren des Kantons und des Bundes richten sich im Übrigen nach den entsprechenden
 
@@ -129,9 +129,9 @@ e
 
 Bescheinigung über die Bezahlung der Steuern. [Fassung vom 12. 8. 2009]
 
-2 Für unmündige Kinder, die in das Gesuch eines Elternteils eingeschlossen werden, sind ein
+2 Für minderjährige [Fassung vom 24. 10. 2012] Kinder, die in das Gesuch eines Elternteils eingeschlossen
 
-Personenstandsausweis sowie eine Wohnsitzbescheinigung einzureichen.
+werden, sind ein Personenstandsausweis sowie eine Wohnsitzbescheinigung einzureichen.
 Art. 7
 Eintreten
 Auf das Einbürgerungsgesuch wird eingetreten, wenn der Nachweis erbracht ist, dass
@@ -152,9 +152,9 @@ Antrag über die Erteilung oder Zusicherung des Gemeindebürgerrechts bzw. des B
 
 2 Die Abklärungen erstrecken sich auf alle in die Einbürgerung eines Elternteils einzubeziehenden
 
-unmündigen Kinder. Wenn sie das 16. Altersjahr zurückgelegt haben oder diese Altersgrenze
-voraussichtlich noch während des Verfahrens erreichen, ist für sie ein separater Bericht gemäss Artikel 3
-zu erstellen.
+minderjährigen [Fassung vom 24. 10. 2012] Kinder. Wenn sie das 16. Altersjahr zurückgelegt haben oder
+diese Altersgrenze voraussichtlich noch während des Verfahrens erreichen, ist für sie ein separater Bericht
+gemäss Artikel 3 zu erstellen.
 3 Das Gesuch kann im Einvernehmen mit den betroffenen Personen für höchstens zwei Jahre eingestellt
 
 werden, wenn die Voraussetzungen für die Einbürgerung noch nicht vollumfänglich erfüllt sind.
@@ -261,12 +261,14 @@ h
 Bestätigung der Verständigungsfähigkeit in der Amtssprache des jeweiligen Verwaltungskreises
 gemäss Artikel 11b. [Eingefügt am 12. 8. 2009]
 
-3 Unmündige Kinder, die in das Gesuch eines Elternteils einbezogen werden, haben gestützt auf Absatz 1
+3 Minderjährige [Fassung vom 24. 10. 2012] Kinder, die in das Gesuch eines Elternteils einbezogen
 
-nur ihre Geburtsurkunde mit Angaben der Abstammung, den Nachweis über den aktuellen Namen und die
-Staatsangehörigkeit einzureichen. Im Rahmen der Gesuchseinreichung bei der Gemeinde sind der
-Nachweis über den Wohnsitz sowie eine Aufstellung über alle bisherigen Wohn- und Schulorte
-einzureichen. Vorbehalten bleiben Artikel 11a und 11b. [Fassung vom 12. 8. 2009]
+werden, haben gestützt auf Absatz 1 nur ihre Geburtsurkunde mit Angaben der Abstammung, den
+Nachweis über den aktuellen Namen und die Staatsangehörigkeit einzureichen. Im Rahmen der
+Gesuchseinreichung bei der Gemeinde sind der Nachweis über den Wohnsitz sowie eine Aufstellung über
+alle bisherigen Wohn- und Schulorte einzureichen. Vorbehalten bleiben Artikel 11a und 11b. [Fassung vom
+12. 8. 2009]
+
 Art. 11a [Eingefügt am 12. 8. 2009]
 Einbürgerungskurs
 1 Ausländerinnen und Ausländer haben im Rahmen des Einbürgerungsverfahrens bei der Gemeinde
@@ -396,9 +398,9 @@ die innere und äussere Sicherheit der Schweiz nicht gefährdet.
 
 2 Die Abklärungen erstrecken sich auf alle in die Einbürgerung eines Elternteils einzubeziehenden
 
-unmündigen Kinder. Wenn sie das 16. Altersjahr zurückgelegt haben oder diese Altersgrenze
-voraussichtlich noch während des Verfahrens erreichen, ist für sie ein separater Bericht gemäss Artikel 3
-zu erstellen.
+minderjährigen [Fassung vom 24. 10. 2012] Kinder. Wenn sie das 16. Altersjahr zurückgelegt haben oder
+diese Altersgrenze voraussichtlich noch während des Verfahrens erreichen, ist für sie ein separater Bericht
+gemäss Artikel 3 zu erstellen.
 3 Gestützt auf die Erhebungen stellt die zuständige Stelle der Gemeinde dem Gemeinderat Antrag über
 
 die Zusicherung des Gemeindebürgerrechts.
@@ -499,3 +501,5 @@ BAG 09–92, in Kraft am 1. 1. 2010
 werden nach bisherigem Recht beurteilt.
 2. Die durch Gesuche gemäss Ziffer 1 eingeleiteten Verfahren sind durch die Gemeindebehörde
 binnen zwei Jahren nach Inkrafttreten dieser Änderung abzuschliessen.
+24.10.2012 V
+über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
