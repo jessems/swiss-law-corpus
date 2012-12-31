@@ -4,20 +4,20 @@ sr: "941.210.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/639"
 title: "Ordonnance du DFJP du 24 septembre 2010 sur les instruments de mesure des émissions sonores"
 lang: "fr"
-version: "2012-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20120315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20120315-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.210.1
 Ordonnance du DFJP
 sur les instruments de mesure des émissions sonores
-du 24 septembre 2010 (Etat le 15 mars 2012)
+du 24 septembre 2010 (Etat le 1er janvier 2013)
 
 Le Département fédéral de justice et police (DFJP),
-vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
-vu les art. 5, al. 2, 8, al. 2, 16, al. 2, 24, al. 3, et 33 de l’ordonnance
-du 15 février 2006 sur les instruments de mesure2,
+vu les art. 5, al. 2, 8, al. 2, 16, al. 2, 24, al. 3, et 33 de l’ordonnance du
+15 février 2006 sur les instruments de mesure (ordonnance sur les instruments
+de mesure)1,2
 arrête:
 Art. 1
 
@@ -66,9 +66,10 @@ et les calibreurs.
 
 RO 2010 4501
 1
-RS 941.20
-2
 RS 941.210
+2
+Nouvelle teneur selon le ch. I 2 de l’O du DFJP du 7 déc. 2012 (Nouvelles bases légales
+en métrologie), en vigueur depuis le 1er janv. 2013 (RO 2012 7183).
 3
 RS 741.41
 4
@@ -81,7 +82,7 @@ RS 814.49
 941.210.1
 Art. 4
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 Exigences essentielles
 
@@ -93,16 +94,17 @@ Art. 5
 Procédures de mise sur le marché
 
 Les instruments de mesure des émissions sonores sont soumis à une approbation
-ordinaire et à une vérification initiale par le METAS selon l’annexe 5 de l’ordonnance du 15 février 2006 sur les instruments de mesure.
+ordinaire et à une vérification initiale par METAS selon l’annexe 5 de l’ordonnance
+du 15 février 2006 sur les instruments de mesure.
 Art. 6
 
 Procédures de maintien de la stabilité de mesure
 
 1 Les instruments de mesure des émissions sonores doivent être soumis à une vérifi-
 
-cation ultérieure effectuée tous les deux ans par le METAS ou par un laboratoire de
-vérification habilité selon l’annexe 7, ch.1, de l’ordonnance du 15 février 2006 sur
-les instruments de mesure.
+cation ultérieure effectuée tous les deux ans par l’Institut fédéral de métrologie
+(METAS)6 ou par un laboratoire de vérification habilité selon l’annexe 7, ch.1, de
+l’ordonnance du 15 février 2006 sur les instruments de mesure.
 2 Avant chaque utilisation, les sonomètres doivent être étalonnés avec un calibreur
 
 verifié selon l’annexe 7, ch.6, de l’ordonnance du 15 février 2006 sur les instruments
@@ -131,12 +133,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2011.
 
+6
+
 2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 Instruments de mesure des émissions sonores
 
 941.210.1
-Annexe6
+Annexe7
 (art. 4)
 
 Exigences spécifiques applicables aux instruments
@@ -150,7 +158,7 @@ b.
 
 permettre de déterminer directement ou indirectement le niveau moyen Leq.
 
-2. Les instruments de mesure des émissions sonores doivent satisfaire aux normes7
+2. Les instruments de mesure des émissions sonores doivent satisfaire aux normes8
 suivantes:
 Sonomètres
 IEC 61672-1
@@ -182,8 +190,8 @@ Octave-band and fractional-octave-band filters
 Calibreurs
 IEC 60942
 
-6
 7
+8
 
 edition 3.0, 2003, Electroacoustics – Sound calibrators
 
@@ -191,14 +199,14 @@ Mise à jour selon le ch. I de l'O du DFJP du 10 fév. 2012, en vigueur depuis l
 2012 (RO 2012 929)
 Les normes techniques mentionnées ci-dessus peuvent être commandées contre paiement
 auprès de Electrosuisse, Luppmenstrasse 1, 8320 Fehraltdorf ou à l’adresse
-www.electrosuisse.ch. Elles peuvent être consultées gratuitement auprès de l’Office
+www.electrosuisse.ch. Elles peuvent être consultées gratuitement auprès de l’Institut
 fédéral de métrologie (METAS), 3003 Berne.
 
 3
 
 941.210.1
 
-Commerce
+Monnaie. Poids et mesures. Métaux précieux. Substances explosibles
 
 3. Les sonomètres doivent appartenir aux classes d’exactitude ci-après selon les
 normes correspondantes IEC fixées au ch. 2:
@@ -207,16 +215,16 @@ Champ d’application
 Classe de précision
 
 Ordonnance du 19 juin 1995 sur les exigences techniques
-requises pour les véhicules routiers8
+requises pour les véhicules routiers9
 
 Classe 1
 
-Ordonnance du 15 décembre 1986 sur la protection contre le bruit9 Classe 1
-Ordonnance son et laser du 28 février 200710
+Ordonnance du 15 décembre 1986 sur la protection contre le bruit10 Classe 1
+Ordonnance son et laser du 28 février 200711
 
-8
 9
 10
+11
 
 4
 

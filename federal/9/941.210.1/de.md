@@ -4,8 +4,8 @@ sr: "941.210.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/639"
 title: "Verordnung des EJPD vom 24. September 2010 über Messmittel für die Schallmessung"
 lang: "de"
-version: "2012-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20120315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20120315-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,11 @@ Verordnung des EJPD
 
 941.210.1
 
-vom 24. September 2010 (Stand am 15. März 2012)
+vom 24. September 2010 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
-gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771 über das
-Messwesen
-und auf die Artikel 5 Absatz 2, 8 Absatz 2, 16 Absatz 2, 24 Absatz 3 sowie 33 der
-Messmittelverordnung vom 15. Februar 20062 (Messmittelverordnung),
+gestützt auf die Artikel 5 Absatz 2, 8 Absatz 2, 16 Absatz 2, 24 Absatz 3 und 33 der
+Messmittelverordnung vom 15. Februar 20061 (Messmittelverordnung),2
 verordnet:
 Art. 1
 
@@ -67,9 +65,9 @@ Als Messmittel für die Schallmessung gelten Schallpegelmesser, Filter und Kalib
 
 AS 2010 4501
 1
-SR 941.20
-2
 SR 941.210
+2
+Fassung gemäss Ziff. I 2 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
 3
 SR 741.41
 4
@@ -82,7 +80,7 @@ SR 814.49
 941.210.1
 Art. 4
 
-Handel
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
 
 Grundlegende Anforderungen
 
@@ -93,7 +91,8 @@ Art. 5
 Verfahren für das Inverkehrbringen
 
 Messmittel für die Schallmessung bedürfen einer ordentlichen Zulassung und einer
-Ersteichung nach Anhang 5 der Messmittelverordnung durch das METAS.
+Ersteichung nach Anhang 5 der Messmittelverordnung durch das Eidgenössische
+Institut für Metrologie (METAS)6.
 Art. 6
 
 Verfahren zur Erhaltung der Messbeständigkeit
@@ -131,12 +130,18 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
+6
+
 2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+941.210.1
 
 Messmittel für die Schallmessung
 
-941.210.1
-Anhang6
+Anhang7
 (Art. 4)
 
 Spezifische Anforderungen an Messmittel für die Schallmessung
@@ -150,7 +155,7 @@ b.
 Sie müssen die direkte oder indirekte Bestimmung des Mittelungspegels Leq
 ermöglichen.
 
-2. Messmittel für die Schallmessung müssen folgende Normen7 erfüllen:
+2. Messmittel für die Schallmessung müssen folgende Normen8 erfüllen:
 Schallpegelmesser
 IEC 61672-1
 
@@ -181,48 +186,46 @@ Octave-band and fractional-octave-band filters
 Kalibratoren
 IEC 60942
 
-6
-7
-
 edition 3.0, 2003, Electroacoustics – Sound calibrators
-
-Bereinigt gemäss Ziff. I der V des EJPD vom 10. Febr. 2012, in Kraft seit 15. März 2012
-(AS 2012 929).
-Der Text dieser Normen kann bei Electrosuisse, Luppmenstrasse 1, 8320 Fehraltdorf,
-oder unter der Internetadresse www.electrosuisse.ch gegen Rechnung bezogen werden.
-Die Normen können zudem beim Bundesamt für Metrologie (METAS), 3003 Bern,
-kostenlos eingesehen werden.
-
-3
-
-941.210.1
-
-Handel
 
 3. Die Schallpegelmesser müssen folgenden Genauigkeitsklassen nach den entsprechenden IEC-Normen nach Ziffer 2 angehören:
 Anwendungsbereich
 
 Genauigkeitsklasse
 
-Verordnung vom 19. Juni 19958 über die technischen
+Verordnung vom 19. Juni 19959 über die technischen
 Anforderungen an Strassenfahrzeuge
 
 Klasse 1
 
-Lärmschutz-Verordnung vom 15. Dezember 19869
+Lärmschutz-Verordnung vom 15. Dezember 198610
 
 Klasse 1
 
-Schall- und Laserverordnung vom 28. Februar 200710
+Schall- und Laserverordnung vom 28. Februar 200711
 
 Klasse 2
 
+7
 8
+
 9
 10
+11
 
-4
-
+Bereinigt gemäss Ziff. I der V des EJPD vom 10. Febr. 2012, in Kraft seit 15. März 2012
+(AS 2012 929).
+Der Text dieser Normen kann bei Electrosuisse, Luppmenstrasse 1, 8320 Fehraltdorf,
+oder unter www.electrosuisse.ch gegen Rechnung bezogen oder beim Eidgenössischen
+Institut für Metrologie (METAS), 3003 Bern kostenlos eingesehen werden.
 SR 741.41
 SR 814.41
 SR 814.49
+
+3
+
+941.210.1
+
+4
+
+Geld. Mass und Gewicht. Edelmetalle. Sprengstoffe
