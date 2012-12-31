@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Milchprüfungsverordnung vom 20. Oktober 2010 (MiPV)"
 short: "MiPV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Milchprüfungsverordnung
 916.351.0
 
 (MiPV)
-vom 20. Oktober 2010 (Stand am 1. Januar 2012)
+vom 20. Oktober 2010 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 Absatz 1 des Lebensmittelgesetzes
@@ -44,11 +44,10 @@ Technische Vorschriften
 
 1 Das
 
-Eidgenössische Volkswirtschaftsdepartement (EVD) erlässt Vorschriften
-technischer Natur über die Hygiene bei der Milchproduktion, insbesondere über die
-Fütterung und Tierhaltung, die Tiergesundheit, die Anforderungen an die Milch, die
-Milchgewinnung, die Milchbehandlung und -lagerung, die Reinigung und Desinfektion sowie die Gebäude, Anlagen und Geräte.
-
+Eidgenössische Departement des Innern3 erlässt Vorschriften technischer
+Natur über die Hygiene bei der Milchproduktion, insbesondere über die Fütterung
+und Tierhaltung, die Tiergesundheit, die Anforderungen an die Milch, die Milchgewinnung, die Milchbehandlung und -lagerung, die Reinigung und Desinfektion
+sowie die Gebäude, Anlagen und Geräte.
 2 Es
 
 berücksichtigt dabei die international anerkannten Richtlinien und Normen
@@ -63,16 +62,15 @@ Verantwortlichkeit
 ten) sind für die hygienische Milchproduktion verantwortlich. Sie sorgen dafür, dass
 die Vorschriften über die Hygiene nach Artikel 2 Absatz 1 eingehalten und die
 eingesetzten Mittel und Hilfsstoffe bestimmungsgemäss verwendet werden.
-2 Die
-
-nationalen Organisationen der Produzentinnen und Produzenten und der
-Milchverwerterinnen und Milchverwerter (Verwerterinnen und Verwerter) (Produzenten- und Verwerterorganisationen) sind für die Durchführung, die Koordination
 
 AS 2010 5019
 1
 SR 817.0
 2
 SR 910.1
+3
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 
 1
 
@@ -80,6 +78,10 @@ SR 910.1
 
 Landwirtschaft
 
+2 Die
+
+nationalen Organisationen der Produzentinnen und Produzenten und der
+Milchverwerterinnen und Milchverwerter (Verwerterinnen und Verwerter) (Produzenten- und Verwerterorganisationen) sind für die Durchführung, die Koordination
 und die Weiterentwicklung der Milchprüfung sowie für die Aufsicht über die Milchprüfung verantwortlich.
 
 2. Abschnitt: Milchprüfung
@@ -115,7 +117,38 @@ Stelle (Administrationsstelle).
 2 Sie müssen die Ergebnisse den zuständigen Vollzugsstellen melden, wenn die
 
 Voraussetzungen für eine Milchliefersperre nach Artikel 15 erfüllt sind.
+3 Sie geben regelmässig die folgenden Angaben in die Labor-Datenbank des BVET
+
+nach Artikel 312 Absatz 4 der Tierseuchenverordnung vom 27. Juni 19954 ein:
+
+4
+5
+
+2
+
+a.
+
+Herkunft der Proben;
+
+b.
+
+Identifikationsnummern der Tierhaltungen, von denen die Proben stammen;
+
+c.
+
+Ergebnisse der Untersuchungen, die im Rahmen dieser Verordnung und der
+vom EDI gestützt auf Artikel 2 dieser Verordnung erlassenen Bestimmungen
+über die Hygiene bei der Milchproduktion durchgeführt worden sind.5
+
+SR 916.401
+Eingefügt durch Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6857).
+
+Milchprüfungsverordnung
+
 Art. 7
+
+916.351.0
 
 Zugriff auf die Prüfungsdaten
 
@@ -134,14 +167,7 @@ Art. 8
 Preisabzüge und -zuschläge
 
 Die Produzenten- und Verwerterorganisationen können einheitliche und verbindliche Preisabzüge beziehungsweise -zuschläge für Milch vereinbaren, die die Hygieneanforderungen nicht erfüllt beziehungsweise diese übertrifft.
-
-2
-
-Milchprüfungsverordnung
-
 Art. 9
-
-916.351.0
 
 Kostenübernahme bei der Milchprüfung
 
@@ -170,11 +196,21 @@ Art. 11
 
 Prüflaboratorien
 
-1 –3…3
+1–3…6
 4 Das BVET erlässt Weisungen über die technischen Mindeststandards der Prüflabo-
 
 ratorien.
+
+6
+
+Diese Absätze treten erst am 1. Jan. 2015 in Kraft (siehe Art. 20 Abs. 2).
+
+3
+
+916.351.0
 Art. 12
+
+Landwirtschaft
 
 Aufsicht
 
@@ -188,8 +224,6 @@ Nationales Referenzlaboratorium
 Agroscope.
 2 Das nationale Referenzlaboratorium hat folgende Aufgaben:
 
-3
-
 a.
 
 Es schlägt dem BVET die offiziellen Prüfverfahren vor.
@@ -202,19 +236,12 @@ durch.
 c.
 
 Es sorgt für die Koordination zwischen den Prüflaboratorien und dem Referenzlaboratorium der Europäischen Union.
-Diese Absätze treten erst am 1. Jan. 2015 in Kraft (siehe Art. 20 Abs. 2).
-
-3
-
-916.351.0
-
-Landwirtschaft
 
 3 Für
 
 die Durchführung der Eignungsprüfungen wird das Referenzlaboratorium
 durch die Schweizerische Akkreditierungsstelle nach der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 19964 akkreditiert.
+Bezeichnungsverordnung vom 17. Juni 19967 akkreditiert.
 
 4. Abschnitt: Kontrolle der Tierhaltungen und der Tiere
 Art. 14
@@ -239,13 +266,31 @@ rungen nicht entspricht, so muss es tierärztlich untersucht werden.
 4 Die Kantone können zur Kontrolle Stellen beiziehen, die nach der europäischen
 
 Norm ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen
-von Stellen, die Inspektionen durchführen»5 und der Akkreditierungs- und
-Bezeichnungsverordnung vom 17. Juni 19966 akkreditiert sind.7
+von Stellen, die Inspektionen durchführen»8 und der Akkreditierungs- und
+Bezeichnungsverordnung vom 17. Juni 19969 akkreditiert sind.10
+
+7
+8
+9
+10
+
+4
+
+SR 946.512
+Der Text dieser Norm kann bezogen werden bei der Schweizerischen NormenVereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+SR 946.512
+Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+
+Milchprüfungsverordnung
+
+916.351.0
+
 5 Die
 
 Kontrollfrequenz, die Koordination der Kontrollen und die Erfassung der
 Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom
-26. Oktober 20118.9
+26. Oktober 201111.12
 
 5. Abschnitt: Verwaltungsmassnahmen
 Art. 15
@@ -254,30 +299,8 @@ Art. 15
 Produzentin oder einen Produzenten:
 a.
 
-4
-5
-6
-7
-8
-9
-
-4
-
 bei der dritten Beanstandung der Keimzahl in Kuhmilch beim gemittelten
 Monatsergebnis innert vier Untersuchungsmonaten;
-
-SR 946.512
-Der Text dieser Norm kann bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur (www.snv.ch) bezogen werden.
-SR 946.512
-Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-SR 910.15
-Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
-26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-
-Milchprüfungsverordnung
-
-916.351.0
 
 b.
 
@@ -302,36 +325,40 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Milchqualitätsverordnung vom 23. November 200510 wird aufgehoben.
+Die Milchqualitätsverordnung vom 23. November 200513 wird aufgehoben.
 Art. 18
 
 Änderung bisherigen Rechts
 
-Die nachstehenden Verordnungen werden wie folgt geändert:
-…11
+…14
 Art. 19
 
 Übergangsbestimmung
 
 Für die Bestimmung der Prüflaboratorien, welche die Milch prüfen, gilt bis zum
 31. Dezember 2014 das bisherige Recht.
-Art. 20
 
-Inkrafttreten
-
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2011 in Kraft.
-2 Artikel 11 Absätze 1–3 tritt am 1. Januar 2015 in Kraft.
-
-10
 11
+12
+13
+14
 
+SR 910.15
+Fassung gemäss Anhang 2 Ziff. 8 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
 [AS 2005 5567, 2006 4863 5217 Anhang Ziff. 5, 2007 6167 Ziff. 2, 2008 565, 2009 559]
 Die Änderungen können unter AS 2010 5019 konsultiert werden.
 
 5
 
 916.351.0
-
-6
+Art. 20
 
 Landwirtschaft
+
+Inkrafttreten
+
+1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2011 in Kraft.
+2 Artikel 11 Absätze 1–3 tritt am 1. Januar 2015 in Kraft.
+
+6

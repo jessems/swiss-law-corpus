@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordonnance du 20 octobre 2010 sur le contrôle du lait (OCL)"
 short: "OCL"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-713-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le contrôle du lait
 916.351.0
 
 (OCL)
-du 20 octobre 2010 (Etat le 1er janvier 2012)
+du 20 octobre 2010 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37, al. 1 de la loi du 9 octobre 1992 sur les denrées
@@ -45,15 +45,15 @@ Art. 2
 
 Prescriptions techniques
 
-1 Le Département fédéral de l’économie (DFE) édicte des prescriptions de nature
+1 Le Département fédéral de l’intérieur (DFI)3 édicte des prescriptions de nature
 
 technique relatives à l’hygiène dans la production laitière, notamment des prescriptions sur l’alimentation, la détention et la santé des animaux, les exigences auxquelles doivent satisfaire le lait, la traite, le traitement et le stockage du lait, le nettoyage
 et la désinfection ainsi que des prescriptions relatives aux locaux, installations et
 ustensiles.
-2 Lorsqu’il édicte ses prescriptions, le DFE tient compte des directives et des normes
+2 Lorsqu’il édicte ses prescriptions, le DFI tient compte des directives et des normes
+
 internationales ainsi que des conditions à remplir pour préserver la capacité
 d’exporter du lait et des produits laitiers.
-
 Art. 3
 
 Responsabilité
@@ -61,14 +61,16 @@ Responsabilité
 1 Les producteurs de lait (producteurs) sont responsables de l’hygiène de la produc-
 
 tion laitière. Ils veillent à ce que les prescriptions concernant l’hygiène visées à
-l’art, 2, al. 1 soient respectées et à ce que les équipements et les moyens auxiliaires
-soient employés conformément à l’usage auquel ils sont destinés.
 
 RO 2010 5019
 1
 RS 817.0
 2
 RS 910.1
+3
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 1
 
@@ -76,6 +78,8 @@ RS 910.1
 
 Agriculture
 
+l’art, 2, al. 1 soient respectées et à ce que les équipements et les moyens auxiliaires
+soient employés conformément à l’usage auquel ils sont destinés.
 2 Les organisations nationales de producteurs et d’utilisateurs de lait (organisations
 
 de producteurs et d’utilisateurs) sont responsables de l’exécution, de la coordination,
@@ -115,6 +119,38 @@ désigné par les organisations de producteurs et d’utilisateurs (service admi
 2 Ils doivent communiquer les résultats aux autorités d’exécution compétentes si les
 
 conditions d’une interdiction de livrer le lait visées à l’art. 15 sont réunies.
+3 Ils saisissent régulièrement dans la banque de données des laboratoires gérée par
+
+l’OVF citée à l’art. 312, al. 4, de l’ordonnance du 7 juin 1995 sur les épizooties4 les
+données suivantes:
+
+4
+5
+
+2
+
+a.
+
+la provenance des échantillons;
+
+b.
+
+le numéro d’identification des unités d’élevage dont proviennent les échantillons;
+
+c.
+
+les résultats de toutes les analyses effectuées en application de la présente
+ordonnance et des dispositions réglant l’hygiène de la production laitière
+édictées par le DFI sur la base de l’art. 2 de la présente ordonnance.5
+
+RS 916.401
+Introduit par le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6857).
+
+916.351.0
+
+Contrôle du lait
+
 Art. 7
 
 Accès aux données relatives au contrôle du lait
@@ -132,13 +168,6 @@ Réduction et majoration du prix du lait
 
 Les organisations de producteurs et d’utilisateurs peuvent convenir d’un système
 uniforme et contraignant de réduction du prix du lait s’il ne satisfait pas aux exigences d’hygiène et de majoration du prix du lait s’il les dépasse.
-
-2
-
-916.351.0
-
-Contrôle du lait
-
 Art. 9
 
 Prise en charge des coûts du contrôle du lait
@@ -173,11 +202,21 @@ Art. 11
 
 Laboratoires d’essais
 
-1 à 3 ...3
+1 à 3 ...6
 4 L’OVF édicte des directives relatives aux normes techniques minimales applica-
 
 bles aux laboratoires d’essais.
+
+6
+
+Les al. 1 à 3 entrent en vigueur le 1er janv. 2015 (voir art. 20 al. 2).
+
+3
+
+916.351.0
 Art. 12
+
+Agriculture
 
 Surveillance
 
@@ -193,8 +232,6 @@ Laboratoire national de référence
 recherche Agroscope.
 2 Le laboratoire national de référence accomplit les tâches suivantes:
 
-3
-
 a.
 
 il propose les méthodes d’analyse officielles à l’OVF;
@@ -204,21 +241,14 @@ b.
 il effectue les tests de compétence des laboratoires d’essais en application de
 l’art. 11;
 
-Les al. 1 à 3 entrent en vigueur le 1er janv. 2015 (voir art. 20 al. 2).
-
-3
-
-916.351.0
 c.
-
-Agriculture
 
 il veille à la coordination entre les laboratoires d’essais et le laboratoire de
 référence de l’Union européenne.
 
 3 Il est accrédité par le Service d’accréditation suisse, conformément à l’ordonnance
 
-du 17 juin 1996 sur l’accréditation et la désignation4, pour effectuer les tests de
+du 17 juin 1996 sur l’accréditation et la désignation7, pour effectuer les tests de
 compétence des laboratoires d’essais.
 
 Section 4
@@ -245,12 +275,31 @@ relatives aux médicaments, la bête sera examinée par un vétérinaire.
 4 Les cantons peuvent déléguer les contrôles à des services accrédités conformément
 
 à la norme ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents
-types d’organismes procédant à l’inspection»5 et à l’ordonnance du 17 juin 1996 sur
-l’accréditation et la désignation6.7
+types d’organismes procédant à l’inspection»8 et à l’ordonnance du 17 juin 1996 sur
+l’accréditation et la désignation9.10
+
+7
+8
+9
+10
+
+4
+
+RS 946.512
+Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+RS 946.512
+Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+
+916.351.0
+
+Contrôle du lait
+
 5 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
 
 ves aux contrôles sont régis par l’ordonnance du 26 octobre 2011 sur la coordination
-des contrôles8.9
+des contrôles11.12
 
 Section 5
 
@@ -262,30 +311,8 @@ Art. 15
 contre un producteur:
 a.
 
-4
-5
-6
-7
-8
-9
-
-4
-
 à la troisième contestation du nombre de germes dans le lait de vache
 (moyenne des résultats mensuels) en l’espace de quatre mois d’analyses;
-RS 946.512
-Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
-Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-RS 946.512
-Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
-contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
-RS 910.15
-Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
-contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
-
-916.351.0
-
-Contrôle du lait
 
 b.
 
@@ -313,29 +340,28 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 novembre 2005 sur la qualité du lait10 est abrogée.
+L’ordonnance du 23 novembre 2005 sur la qualité du lait13 est abrogée.
 Art. 18
 
 Modification du droit en vigueur
 
 Les ordonnances suivantes sont modifiées comme suit:
-...11
+...14
 Art. 19
 
 Disposition transitoire
 
 La désignation des laboratoires d’essais qui effectueront le contrôle du lait est faite
 jusqu’au 31 décembre 2014 sur la base de l’ancien droit.
-Art. 20
 
-Entrée en vigueur
-
-1 La présente ordonnance entre en vigueur le 1er janvier 2011 sous réserve de l’al. 2.
-2 L’art. 11, al. 1 à 3, entre en vigueur le 1er janvier 2015.
-
-10
 11
+12
+13
+14
 
+RS 910.15
+Nouvelle teneur selon le ch. 8 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 [RO 2005 5567, 2006 4863 5217 annexe ch. 5, 2007 6167 annexe ch. 2, 2008 565,
 2009 559]
 Les mod. peuvent être consultées au RO 2010 5019.
@@ -343,7 +369,13 @@ Les mod. peuvent être consultées au RO 2010 5019.
 5
 
 916.351.0
-
-6
+Art. 20
 
 Agriculture
+
+Entrée en vigueur
+
+1 La présente ordonnance entre en vigueur le 1er janvier 2011 sous réserve de l’al. 2.
+2 L’art. 11, al. 1 à 3, entre en vigueur le 1er janvier 2015.
+
+6
