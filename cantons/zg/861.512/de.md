@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.512"
 title: "Verordnung zum Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.512/versions/455/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.512/versions/1107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21278"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über soziale Einrichtungen
 
 (SEV)
 
-Vom 16. November 2010 (Stand 1. Januar 2011)
+Vom 16. November 2010 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -122,7 +122,7 @@ beschliesst:
 
 ###### § 14 Verzeichnis der betreuten Personen
 
-<sup>1</sup> Das Verzeichnis einer Einrichtung über die von ihnen zu betreuenden Personen hat insbesondere Angaben zu deren zivilrechtlichen Wohnsitz, allfälligen errichteten vormundschaftlichen Massnahmen, Rentenstatus, Grad der Hilflosigkeit, Art und Tarif der von ihnen bezogenen Leistung zu enthalten.
+<sup>1</sup> Das Verzeichnis einer Einrichtung über die von ihnen zu betreuenden Personen hat insbesondere Angaben zu deren zivilrechtlichen Wohnsitz, allfälligen errichteten Massnahmen des Kindes- und Erwachsenenschutzrechts, Rentenstatus, Grad der Hilflosigkeit, Art und Tarif der von ihnen bezogenen Leistung zu enthalten. \*
 
 # 5. Anerkennung
 
@@ -169,7 +169,7 @@ beschliesst:
 
 ###### § 22 Bewilligungspflichtige Investitionen
 
-<sup>1</sup> Als bewilligungspflichtige Investitionen gelten Neubauten, Umbauten, Erweiterungsbauten, Instandsetzungen oder Anschaffungen gemäss § 24 Abs. 4 SEG[^10], deren Kosten mindestens Fr. 100’000.– betragen.
+<sup>1</sup> Als bewilligungspflichtige Investitionen gelten Neubauten, Umbauten, Erweiterungsbauten, Instandsetzungen oder Anschaffungen gemäss § 26 Abs. 4 SEG[^10], deren Kosten mindestens Fr. 100’000.– betragen. \*
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn:
 
@@ -261,12 +261,16 @@ GS 30, 691
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 16.11.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 691 |
+| 27.11.2012 | 01.01.2013 | § 14 Abs. 1 | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 22 Abs. 1 | geändert | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.11.2010 | 01.01.2011 | Erstfassung | GS 30, 691 |
+| § 14 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 22 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 
 [^1]: BGS 111.1
 [^2]: BGS 861.5
