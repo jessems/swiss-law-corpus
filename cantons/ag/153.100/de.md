@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/3083/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/3087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der
 kantonalen Verwaltung (Organisationsgesetz)
-Vom 26. März 1985 (Stand 1. Januar 2012)
+Vom 26. März 1985 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 94 Abs. 1 der Kantonsverfassung,
@@ -145,7 +145,7 @@ unselbstständige Staatsanstalten örtlich ausgliedern.
 § 7*
 Verhältnis zum Grossen Rat und zu den Gerichten
 Der Regierungsrat spricht die administrative Zusammenarbeit mit dem Büro des
-Grossen Rates und dem Leitungsorgan der Gerichte ab.
+Grossen Rates und der Justizleitung ab. *
 
 1
 
@@ -476,42 +476,27 @@ Kreise
 Die Zuteilung der Gemeinden zu Kreisen erfolgt nach Anhörung der betroffenen
 Gemeinden durch Dekret. *
 § 38
-Bezirksverwaltung
+
+Grundbuchämter und Nachführungsgeometerinnen und Nachführungsgeometer *
+1
 Der Grosse Rat legt die Anzahl der Grundbuchämter fest. *
 2
-Die Bezirksverwaltungsstellen erfüllen die ihnen durch die Rechtsetzung übertragenen Aufgaben.
-1
+…*
+§ 39 *
 
-§ 39
-Organisation der Bezirksverwaltungsstellen
-Jeder Bezirk hat einen Bezirksamtmann, der das Bezirksamt führt, und einen Stellvertreter.
+…
 
-1
+§ 40 *
+
+…
 
 9
 
 153.100
-2
-
-Der Bezirksamtmann sorgt als Vertreter des Regierungsrates insbesondere für die
-Wahrung der öffentlichen Ordnung und Sicherheit. Er kann dafür die Kantonspolizei
-in Anspruch nehmen und bei den zuständigen Gemeindebehörden Gemeindepolizei
-anfordern.
-3
-Im Übrigen regelt der Regierungsrat die Organisation der Bezirksverwaltungsstellen.
-§ 40
-Sitz der Bezirksverwaltungsstellen
-Das Bezirksamt hat seinen Sitz am Bezirkshauptort.
-2
-Der Regierungsrat kann die übrigen Bezirksverwaltungsstellen an andere Orte
-verlegen.
-1
-
 § 40a * Stellvertretung Bezirksämter
-Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können
-sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten.
-
 1
+Die Bezirksamtmänner sowie ihre Stellvertreterinnen und Stellvertreter können
+sich bei der Erfüllung ihrer Aufgaben bezirksübergreifend vertreten 1). *
 
 5. Zusammenarbeit in der Verwaltung
 § 41
@@ -536,14 +521,11 @@ zwischen den Departementen Koordinationsstellen wie Arbeitsgruppen und Projektle
 In die Koordinationsstellen können auch Mitglieder berufen werden, die der Verwaltung nicht angehören.
 1
 
-10
-
-153.100
 6. Übergangs- und Schlussbestimmungen
 § 44
 Verwaltungsrechtspflegegesetz
 1
-Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 1) wird wie folgt
+Das Gesetz über die Verwaltungsrechtspflege vom 9. Juli 1968 2) wird wie folgt
 ergänzt:
 Text im betreffenden Erlass eingefügt.
 § 45
@@ -554,12 +536,15 @@ Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat best
 
 1)
 
+2)
+
+10
+
+Materiell überholt aufgrund der mit § 102 der Verfassung des Kantons Aargau (Fassung
+vom 16. März 2010) aufgehobenen Bezirksämter.
 AGS Bd. 7 S. 199
 
-11
-
 153.100
-
 § 46
 Aufhebung bisherigen Rechts
 1
@@ -596,8 +581,6 @@ Inkrafttreten: 1. Januar 1986 6)
 5)
 6)
 
-12
-
 AGS Bd. 1 S. 121
 AGS Bd. 7 S. 171
 AGS Bd. 7 S. 229, 795
@@ -605,6 +588,8 @@ AGS Bd. 7 S. 229, 795
 (Finanzhaushaltsdekret, FHD) vom 19. März 1991, in Kraft seit 1. September 1993, aufgehoben. (AGS Bd. 14 S. 421)
 AGS Bd. 2 S. 407
 RRB vom 21. Oktober 1985 (AGS Bd. 11 S. 576).
+
+11
 
 153.100
 
@@ -633,6 +618,11 @@ Beschluss
 24.10.2006
 04.12.2007
 16.03.2010
+16.03.2010
+16.03.2010
+16.03.2010
+16.03.2010
+16.03.2010
 21.09.2010
 21.09.2010
 
@@ -659,7 +649,12 @@ Inkrafttreten
 01.07.2008
 01.07.2008
 01.01.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2011
+01.01.2013
 01.07.2011
 01.07.2011
 
@@ -669,6 +664,7 @@ Inkrafttreten
 03.05.2011
 24.05.2011
 07.06.2011
+06.12.2011
 
 01.07.2011
 01.07.2011
@@ -676,6 +672,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
+
+12
 
 Element
 § 5b
@@ -700,7 +699,12 @@ Element
 § 12
 § 13 Abs. 4
 § 23 Abs. 3
+§ 38
+§ 38 Abs. 2
+§ 39
+§ 40
 § 40a
+§ 40a Abs. 1
 § 36 Abs. 1
 § 36 Abs. 2, Tabelle,
 "Zurzach" / "Gemeinde"
@@ -710,6 +714,7 @@ Element
 § 34 Abs. 4
 § 38 Abs. 1
 § 2a
+§ 7 Abs. 1
 
 Änderung
 eingefügt
@@ -734,7 +739,12 @@ eingefügt
 totalrevidiert
 geändert
 eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
+geändert
 aufgehoben
 geändert
 
@@ -762,6 +772,11 @@ AGS 2008 S. 66
 AGS 2008 S. 66
 AGS 2008 S. 355
 AGS 2010/5-3
+AGS 2010/5-3
+AGS 2010/5-3
+AGS 2010/5-3
+AGS 2010/5-3
+AGS 2010/5-3
 AGS 2011/3-4
 AGS 2011/3-4
 
@@ -771,6 +786,7 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+geändert
 
 AGS 2011/3-4
 AGS 2011/3-4
@@ -778,8 +794,7 @@ AGS 2011/3-4
 AGS 2011/6-5
 AGS 2011/6-8
 AGS 2011/6-11
-
-13
+AGS 2012/5-2
 
 153.100
 
@@ -793,6 +808,7 @@ Element
 § 5c
 § 5d
 §7
+§ 7 Abs. 1
 §9
 § 11
 § 12
@@ -812,13 +828,16 @@ Element
 "Zurzach" / "Gemeinde"
 § 37 Abs. 1
 § 37 Abs. 2
+§ 38
 § 38 Abs. 1
 § 38 Abs. 1
+§ 38 Abs. 2
+§ 39
+§ 40
 § 40a
+§ 40a Abs. 1
 § 46 Abs. 1
 § 47
-
-14
 
 Beschluss
 02.07.2002
@@ -829,6 +848,7 @@ Beschluss
 26.02.2002
 19.09.2006
 11.01.2005
+06.12.2011
 16.09.1997
 11.01.2005
 24.10.2006
@@ -855,6 +875,7 @@ Inkrafttreten
 01.01.2003
 01.01.2008
 01.08.2005
+01.01.2013
 01.01.1998
 01.08.2005
 01.07.2008
@@ -881,6 +902,7 @@ eingefügt
 eingefügt
 eingefügt
 totalrevidiert
+geändert
 totalrevidiert
 aufgehoben
 totalrevidiert
@@ -907,6 +929,7 @@ AGS 1997 S. 346
 AGS 2002 S. 351
 AGS 2007 S. 174
 AGS 2005 S. 226
+AGS 2012/5-2
 AGS 1997 S. 346
 AGS 2005 S. 226
 AGS 2008 S. 66
@@ -926,32 +949,54 @@ AGS 2011/3-4
 
 21.09.2010
 21.09.2010
+16.03.2010
 09.03.1999
 24.05.2011
+16.03.2010
+16.03.2010
+16.03.2010
+16.03.2010
 16.03.2010
 21.09.2010
 26.02.2002
 
 01.07.2011
 01.07.2011
+01.01.2013
 01.08.1999
 01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2011
+01.01.2013
 01.07.2011
 01.01.2003
 
 aufgehoben
 geändert
+Titel geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 
 AGS 2011/3-4
 AGS 2011/3-4
+AGS 2010/5-3
 AGS 1999 S. 115
 AGS 2011/6-8
 AGS 2010/5-3
+AGS 2010/5-3
+AGS 2010/5-3
+AGS 2010/5-3
+AGS 2010/5-3
 AGS 2011/3-4
 AGS 2002 S. 351
+
+13
