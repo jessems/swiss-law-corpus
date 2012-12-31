@@ -4,8 +4,8 @@ sr: "531.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/956_956_956"
 title: "Verordnung vom 6. Juli 1983 über die allgemeinen Grundsätze der Vorratshaltung (Vorratshaltungsverordnung)"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20120601-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Vorratshaltung
 531.211
 
 (Vorratshaltungsverordnung)
-vom 6. Juli 1983 (Stand am 1. Juni 2012)
+vom 6. Juli 1983 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4, 8, 10, 10a, 11, 16, 27, 28 Absatz 4, 52, 55, 56 und 57 des
@@ -153,19 +153,17 @@ dass der Pflichtlagerhalter einen Teil seiner Lagerpflicht einem geeigneten Drit
 2 Als Dritte gelten auch Gesellschaften, die für einen Wirtschaftszweig vorwiegend
 
 das Lagerhaltungsgeschäft mit Pflichtlagern betreiben (gemeinsame Pflichtlagerhaltung).
-3 Das
+3 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)13
+bestimmt in Weisungen den Anteil der Lagerpflicht, welche Pflichtlagerhalter einem
+Dritten übertragen dürfen.
 
-Eidgenössische Volkswirtschaftsdepartement (Departement) bestimmt in
-Weisungen den Anteil der Lagerpflicht, welche Pflichtlagerhalter einem Dritten
-übertragen dürfen.
 Art. 7
 
 Pflichtlagerfinanzierung
 
-1 Zur
+1 Zur finanziellen Entlastung der Pflichtlagerhalter trifft das WBF Massnahmen, die
 
-finanziellen Entlastung der Pflichtlagerhalter trifft das Departement Massnahmen, die eine Kreditbeschaffung zu niedrigem Zins ermöglichen.
-
+eine Kreditbeschaffung zu niedrigem Zins ermöglichen.
 2 Die Pflichtlagerhalter, die einen vom Bund garantierten Bankkredit aufnehmen
 
 wollen, müssen der Bank gegenüber ihre Zahlungsfähigkeit nachweisen und für den
@@ -173,8 +171,8 @@ Kredit Eigenwechsel zugunsten der Bank ausstellen. Der Kredit darf 90 Prozent de
 massgebenden Warenwertes des Pflichtlagers nicht überschreiten.
 3 Bei Pflichtlagern mit amortisierten Basispreisen, die deutlich unter dem Marktwert
 
-liegen, darf der Kredit bis 100 Prozent des massgebenden Warenwertes des Pflichtlagers betragen.13
-Art. 7a14
+liegen, darf der Kredit bis 100 Prozent des massgebenden Warenwertes des Pflichtlagers betragen.14
+Art. 7a15
 
 Steuerliche Behandlung von Pflichtlagern
 
@@ -182,6 +180,13 @@ Steuerliche Behandlung von Pflichtlagern
 
 stand eines Pflichtlagervertrags sind, folgende steuerwirksame Wertberichtigungen
 zulässig:
+
+12
+13
+
+14
+15
+
 a.
 
 bei obligatorischen Pflichtlagern höchstens 50 Prozent auf dem Grundpreis;
@@ -191,15 +196,10 @@ b.
 bei freiwilligen Pflichtlagern höchstens 80 Prozent auf dem Erwerbs- oder
 dem Gestehungspreis; ist der effektive Warenwert tiefer, so bildet er die Berechnungsbasis der Wertberichtigung.
 
-2 Die Besteuerung von stillen Reserven, die durch Wertberichtigungen nach Absatz 1
-
-entstehen, erfolgt im Zeitpunkt der Auflösung der Wertberichtigung.
-12
-13
-14
-
 Eingefügt durch Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1448).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3279).
 Eingefügt durch Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Febr. 2007
@@ -211,6 +211,9 @@ Eingefügt durch Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Febr. 2007
 
 Wirtschaftliche Verteidigung
 
+2 Die Besteuerung von stillen Reserven, die durch Wertberichtigungen nach Absatz 1
+
+entstehen, erfolgt im Zeitpunkt der Auflösung der Wertberichtigung.
 3 Unterliegen
 
 Lagerbestände auf Grund einer Änderung des Pflichtlagervertrags
@@ -262,26 +265,21 @@ Art. 10
 Pflichtlagerkontrolle
 
 Das Bundesamt erlässt Weisungen an die mit der Durchführung der Pflichtlagerkontrolle beauftragten Organe.
-Art. 10a15
+
+4
+
+531.211
+
+Vorratshaltung
+
+Art. 10a16
 
 Auskunftspflicht
 
 Die Eidgenössische Zollverwaltung und das Schweizerische Heilmittelinstitut
 (Swissmedic) stellen dem Bundesamt und den von ihm mit der Erteilung von Einfuhrbewilligungen oder der Erfassung der Lagerpflichtigen beauftragten Organisationen die nötigen Bewilligungs- oder Einfuhrdaten, insbesondere Zolldeklarationen,
 in geeigneter Form zur Verfügung.
-
-15
-
-4
-
-Eingefügt durch Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Febr. 2007
-(AS 2006 5341).
-
-531.211
-
-Vorratshaltung
-
-Art. 1116
+Art. 1117
 
 Garantiefonds und ähnliche Einrichtungen
 
@@ -297,13 +295,13 @@ Genehmigung vorlegen:
 a.
 
 Bestimmungen, welche die Rechte und Pflichten der Mitglieder näher regeln
-und sich auf Statuten stützen, die das Departement genehmigt hat;
+und sich auf Statuten stützen, die das WBF genehmigt hat;
 
 b.
 
-Beschlüsse über Beiträge an Garantiefonds.17
+Beschlüsse über Beiträge an Garantiefonds.18
 
-2bis Die Genehmigung erfolgt durch Verfügung.18
+2bis Die Genehmigung erfolgt durch Verfügung.19
 3 Garantiefonds
 
 und ähnliche Einrichtungen müssen jährlich mindestens einmal
@@ -315,25 +313,16 @@ dem Bundesamt jährlich einen Bericht über den Umfang und das Ergebnis der Prü
 Einrichtungen zweckentsprechend verwendet werden und dass die erhobenen Beiträge in einem angemessenen Verhältnis zu den benötigten Mitteln stehen. Ist die
 Mittelverwendung nicht zweckentsprechend oder stehen die Beiträge nicht in einem
 angemessenen Verhältnis zu den benötigten Mitteln, so verpflichtet das Bundesamt
-die betreffende Körperschaft, die erforderlichen Anpassungen vorzunehmen.19
-Art. 11a20
+die betreffende Körperschaft, die erforderlichen Anpassungen vorzunehmen.20
 
-Festsetzung der maximal zulässigen Höhe
-für Garantiefondsbeiträge
-
-1 Das Departement kann die maximal zulässige Höhe der im Rahmen des Agrarabkommens der Uruguay-Runde der WTO21 tarifizierten Garantiefondsbeiträge für
-Zucker, Speisefett, Speiseöl, Futtermittel und Feldsämereien bestimmen.
-2 Wird die maximal zulässige Höhe der tarifizierten Garantiefondsbeiträge aufgrund
-
-von Verpflichtungen des WTO reduziert, so erfolgt der Abbau dieser Beiträge im
-selben Verhältnis wie der Zollansatz für die betreffenden Waren.
 16
 17
 18
 19
 20
-21
 
+Eingefügt durch Ziff. I der V vom 22. Nov. 2006, in Kraft seit 1. Febr. 2007
+(AS 2006 5341).
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1448).
 Fassung gemäss Ziff. I der V vom 25. April 2012, in Kraft seit 1. Juni 2012
@@ -342,28 +331,37 @@ Eingefügt durch Ziff. I der V vom 25. April 2012, in Kraft seit 1. Juni 2012
 (AS 2012 2579).
 Eingefügt durch Ziff. I der V vom 15. Jan. 2003 (AS 2003 251). Fassung gemäss Ziff. I
 der V vom 25. April 2012, in Kraft seit 1. Juni 2012 (AS 2012 2579).
-Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
-(AS 1995 1796).
-SR 0.632.20
 
 5
 
 531.211
+Art. 11a21
 
 Wirtschaftliche Verteidigung
 
+Festsetzung der maximal zulässigen Höhe
+für Garantiefondsbeiträge
+
+1 Das WBF kann die maximal zulässige Höhe der im Rahmen des Agrarabkommens
+
+der Uruguay-Runde der WTO22 tarifizierten Garantiefondsbeiträge für Zucker,
+Speisefett, Speiseöl, Futtermittel und Feldsämereien bestimmen.
+2 Wird die maximal zulässige Höhe der tarifizierten Garantiefondsbeiträge aufgrund
+
+von Verpflichtungen des WTO reduziert, so erfolgt der Abbau dieser Beiträge im
+selben Verhältnis wie der Zollansatz für die betreffenden Waren.
 3 Von dieser Regel kann abgewichen werden, wenn die Ziele der wirtschaftlichen
 
 Landesversorgung durch die Herabsetzung der Garantiefondsbeiträge gefährdet
 werden oder wenn die verfügbaren Mittel der betreffenden Garantiefonds eine weitergehende Herabsetzung der Beiträge zulassen.
 
-3. Abschnitt:22
+3. Abschnitt:23
 Freigabe von Pflichtlagern bei schweren Mangellagen
 Art. 12
 1 Führen Marktstörungen zu schweren Mangellagen (3. Titel LVG), so kann das
 
-Departement die Freigabe von Pflichtlagern anordnen. Es kann die Freigabe von
-bestimmten Voraussetzungen abhängig machen.
+WBF die Freigabe von Pflichtlagern anordnen. Es kann die Freigabe von bestimmten
+Voraussetzungen abhängig machen.
 2 Das Bundesamt regelt mit den Pflichtlagerhaltern die Freigabe im Einzelfall. Im
 Bereiche der obligatorischen Pflichtlagerhaltung zieht es dafür die betroffenen Organisationen der Wirtschaft bei.
 
@@ -375,24 +373,15 @@ den Landesbedarf und die Produktionskapazitäten für lebenswichtige Güter und
 Dienstleistungen sind mit den übrigen Statistiken des Bundes zu koordinieren.
 2 Das Bundesamt kann die beim Vollzug erhaltenen Angaben statistisch auswerten.
 
-5. Abschnitt: Schlussbestimmungen
-Art. 1423
-
-Vollzug
-
-1 Das Bundesamt vollzieht diese Verordnung, soweit das Departement nicht eine an-
-
-dere Amtsstelle mit dem Vollzug beauftragt. Es kann die Durchführung von Kontrollen und Erhebungen unter seiner Aufsicht den Bereichen, Kantonen oder öffentlichrechtlichen und privaten Körperschaften sowie Organisationen der Wirtschaft übertragen.
-2 Das Departement erlässt nach Anhören der beteiligten Wirtschaftskreise zu Handen
-
-der Körperschaften, welche einen Garantiefonds oder ähnliche Einrichtungen verwalten, Weisungen im Zusammenhang mit der Durchführung der Pflichtlagerhaltung.
+21
 22
 23
 
 6
 
-Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
-(AS 2001 1448).
+Eingefügt durch Ziff. I der V vom 17. Mai 1995, in Kraft seit 1. Juli 1995
+(AS 1995 1796).
+SR 0.632.20
 Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 (AS 2001 1448).
 
@@ -400,11 +389,24 @@ Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
 
 Vorratshaltung
 
+5. Abschnitt: Schlussbestimmungen
+Art. 1424
+
+Vollzug
+
+1 Das Bundesamt vollzieht diese Verordnung, soweit das WBF nicht eine andere
+
+Amtsstelle mit dem Vollzug beauftragt. Es kann die Durchführung von Kontrollen
+und Erhebungen unter seiner Aufsicht den Bereichen, Kantonen oder öffentlichrechtlichen und privaten Körperschaften sowie Organisationen der Wirtschaft übertragen.
+2 Das WBF erlässt nach Anhören der beteiligten Wirtschaftskreise zu Handen der
+
+Körperschaften, welche einen Garantiefonds oder ähnliche Einrichtungen verwalten,
+Weisungen im Zusammenhang mit der Durchführung der Pflichtlagerhaltung.
 Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 15. Juli 195824 über die wirtschaftliche Kriegsvorsorge (Vorbereitungsmassnahmen und Massnahmen in unsicheren Zeiten) wird aufgehoben.
+Die Verordnung vom 15. Juli 195825 über die wirtschaftliche Kriegsvorsorge (Vorbereitungsmassnahmen und Massnahmen in unsicheren Zeiten) wird aufgehoben.
 Art. 16
 
 Übergangsbestimmung
@@ -418,7 +420,10 @@ Inkrafttreten
 Diese Verordnung tritt am 1. September 1983 in Kraft.
 
 24
+25
 
+Fassung gemäss Ziff. I der V vom 25. April 2001, in Kraft seit 1. Juli 2001
+(AS 2001 1448).
 [AS 1958 462, 1959 597, 1969 77 Ziff. II Bst. E Ziff. 10]
 
 7

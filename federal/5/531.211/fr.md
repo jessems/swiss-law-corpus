@@ -4,17 +4,16 @@ sr: "531.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/956_956_956"
 title: "Ordonnance du 6 juillet 1983 sur les principes généraux de la constitution de réserves (Ordonnance sur la constitution de réserves)"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20120601-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/956_956_956/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-956_956_956-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 531.211
 Ordonnance
-sur les principes généraux
-de la constitution de réserves
+sur les principes généraux de la constitution de réserves
 (Ordonnance sur la constitution de réserves)
-du 6 juillet 1983 (Etat le 1er juin 2012)
+du 6 juillet 1983 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 4, 8, 10, 10a, 11, 16, 27, 28, al. 4, 52, 55, 56 et 57 de la loi du
@@ -52,20 +51,20 @@ RS 531
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2006 5341).
 3
-Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1448).
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil. 2001
+(RO 2001 1448).
 4
-Abrogé par le ch. I de l’O du 25 avril 2001, avec effet au 1er juillet 2001 (RO 2001 1448).
+Abrogé par le ch. I de l’O du 25 avr. 2001, avec effet au 1er juil. 2001 (RO 2001 1448).
 5
-Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1448).
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil. 2001
+(RO 2001 1448).
 
 1
 
 531.211
 Art. 4
 
-Défense économique
+Approvisionnement économique
 
 Provisions de ménage
 
@@ -78,7 +77,7 @@ ménage.
 les ménages et les personnes seules pour couvrir leurs propres besoins restent à la
 disposition des propriétaires sans être imputées sur les attributions auxquelles ils ont
 droit.
-3 ...6
+3 …6
 
 Section 2
 
@@ -121,19 +120,19 @@ forme. Ils seront conformes aux art. 6 à 11 LAP.
 
 2
 
-Abrogé par le ch. I de l’O du 25 avril 2001, avec effet au 1er juillet 2001 (RO 2001 1448).
-Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1448).
-Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1448).
-Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1448).
-Introduit par le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juillet 2001
+Abrogé par le ch. I de l’O du 25 avr. 2001, avec effet au 1er juil. 2001 (RO 2001 1448).
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil. 2001
 (RO 2001 1448).
-Introduit par le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juillet 2001
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil. 2001
+(RO 2001 1448).
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil. 2001
+(RO 2001 1448).
+Introduit par le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil.2001
+(RO 2001 1448).
+Introduit par le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil. 2001
 (RO 2001 1448).
 
-Constitution de réserves. Principes généraux
+O sur la constitution de réserves
 
 531.211
 
@@ -156,17 +155,17 @@ de stockage à un tiers qualifié (stockage obligatoire par délégation).
 
 ves obligatoires pour une branche économique donnée (stockage obligatoire en
 commun).
-3 Le Département fédéral de l’économie (Département) fixe par voie d’instructions
+3 Le
 
-la part de réserves obligatoires que le propriétaire est autorisé à faire stocker par un
-tiers.
+Département fédéral de l’économie, de la formation et de la recherche
+(DEFR)13 fixe par voie d’instructions la part de réserves obligatoires que le propriétaire est autorisé à faire stocker par un tiers.
 Art. 7
 
 Financement des réserves obligatoires
 
-1 Afin de réduire les charges des propriétaires de réserves obligatoires, le Départe-
+1 Afin de réduire les charges des propriétaires de réserves obligatoires, le DEFR
 
-ment prend des mesures visant à procurer des crédits à des taux d’intérêt faibles.
+prend des mesures visant à procurer des crédits à des taux d’intérêt faibles.
 2 Les propriétaires de réserves obligatoires qui désirent obtenir un crédit bancaire
 
 garanti par la Confédération doivent donner à la banque des preuves suffisantes de
@@ -174,8 +173,8 @@ leur solvabilité et souscrire en sa faveur des billets à ordre. Le crédit ne 
 3 Lorsque les prix de base de marchandises en réserves obligatoires sont amortis et
 
 nettement en dessous de la valeur du marché, le crédit peut porter jusqu’à 100 % de
-la valeur déterminante de la réserve.13
-Art. 7a14
+la valeur déterminante de la réserve.14
+Art. 7a15
 
 Traitement fiscal des réserves obligatoires
 
@@ -187,13 +186,17 @@ a.
 
 12
 13
+
 14
+15
 
 pour les réserves obligatoires proprement dites, au maximum 50 % du prix
 de base;
-
-Introduit par le ch. I de l’O du 25 avril 2001, en vigueur depuis le 1er juillet 2001
+Introduit par le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil. 2001
 (RO 2001 1448).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
 Introduit par le ch. I de l’O du 25 nov. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 3279).
 Introduit par le ch. I de l’O du 22 nov. 2006, en vigueur depuis le 1er fév. 2007
@@ -204,7 +207,7 @@ Introduit par le ch. I de l’O du 22 nov. 2006, en vigueur depuis le 1er fév. 
 531.211
 b.
 
-Défense économique
+Approvisionnement économique
 
 pour les réserves obligatoires librement convenues, au maximum 80 % du
 prix d’achat ou de revient; si le prix effectif de la marchandise est inférieur,
@@ -223,8 +226,8 @@ fiscales au maximum. Si le propriétaire d’une réserve obligatoire dissout vo
 cantonaux directs.
 Art. 8
 
-Risques non assurables encourus par les propriétaires
-de réserves obligatoires
+Risques non assurables encourus par les propriétaires de
+réserves obligatoires
 
 La Confédération peut couvrir les risques liés au stockage obligatoire dans la mesure
 où ceux-ci ne sont pas assurables auprès de compagnies d’assurances privées ou
@@ -269,9 +272,9 @@ L’Office fédéral édicte des instructions à l’intention des organes charg
 
 4
 
-Constitution de réserves. Principes généraux
+O sur la constitution de réserves
 
-Art. 10a15
+Art. 10a16
 
 531.211
 
@@ -281,7 +284,7 @@ L’Administration fédérale des douanes et l’Institut suisse des produits th
 permis ou les importations – notamment les déclarations de douane – à la disposition
 de l’Office fédéral et des organisations chargées, par ce dernier, d’accorder les
 permis d’importation ou de recenser les personnes soumises au stockage obligatoire.
-Art. 1116
+Art. 1117
 
 Fonds de garantie et institutions analogues
 
@@ -297,13 +300,13 @@ forme d’une requête motivée:
 a.
 
 les dispositions réglant les droits et obligations de leurs membres, fondées
-sur les statuts approuvés par le Département;
+sur les statuts approuvés par le DEFR;
 
 b.
 
-les décisions concernant les contributions aux fonds de garantie.17
+les décisions concernant les contributions aux fonds de garantie.18
 
-2bis L’approbation est donnée par voie de décision.18
+2bis L’approbation est donnée par voie de décision.19
 3 Les fonds de garantie et autres institutions analogues doivent être révisés, au moins
 
 une fois par an, par des organes de contrôle ou de révision indépendants. Ceux-ci
@@ -315,39 +318,38 @@ institutions analogues soient utilisés conformément à leur affectation et à 
 contributions prélevées soient proportionnées aux besoins financiers. Si l’utilisation
 des moyens financiers n’est pas conforme ou si les contributions sont sans commune
 mesure avec les moyens requis, l’Office fédéral exigera de la collectivité concernée
-qu’elle procède aux ajustements qui s’imposent.19
+qu’elle procède aux ajustements qui s’imposent.20
 
-15
 16
 17
 18
 19
+20
 
 Introduit par le ch. I de l’O du 22 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2006 5341).
-Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1448).
-Nouvelle teneur selon le ch. I de l’O du 25 avril 2012, en vigueur depuis le 1er juin 2012
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil. 2001
+(RO 2001 1448).
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 2012, en vigueur depuis le 1er juin 2012
 (RO 2012 2579).
-Introduit par le ch. I de l’O du 25 avril 2012, en vigueur depuis le 1er juin 2012
+Introduit par le ch. I de l’O du 25 avr. 2012, en vigueur depuis le 1er juin 2012
 (RO 2012 2579).
-Introduit par le ch. I de l’O du 15 janv. 2003 (RO 2003 251). Nouvelle teneur selon le ch.
-I de l’O du 25 avril 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2579).
+Introduit par le ch. I de l’O du 15 janv. 2003 (RO 2003 251). Nouvelle teneur selon le
+ch. I de l’O du 25 avr. 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2579).
 
 5
 
 531.211
-Art. 11a20
+Art. 11a21
 
-Défense économique
+Approvisionnement économique
 
-Fixation du niveau maximum des contributions aux fonds
-de garantie
+Fixation du niveau maximum des contributions aux fonds de garantie
 
-1 Le Département peut fixer le niveau maximum des contributions aux fonds de
+1 Le DEFR peut fixer le niveau maximum des contributions aux fonds de garantie
 
-garantie tarifées dans le cadre de l’accord agricole de l’Uruguay-Round/OMC pour
-le sucre, les graisses et les huiles comestibles, les denrées et les semences fourragères.
+tarifées dans le cadre de l’accord agricole de l’Uruguay-Round/OMC pour le sucre,
+les graisses et les huiles comestibles, les denrées et les semences fourragères.
 2 Si le niveau maximum des contributions aux fonds de garantie tarifées est réduit en
 fonction des obligations de l’OMC, ces montants sont diminués dans la même proportion que le droit de douane s’appliquant aux marchandises concernées.
 3 Il peut être dérogé à cette règle si les objectifs de l’approvisionnement économique
@@ -356,12 +358,13 @@ du pays sont menacés par l’abaissement des contributions aux fonds de garanti
 si les moyens disponibles des fonds de garantie en question permettent de réduire les
 contributions dans une plus large mesure.
 
-Section 321
+Section 322
 Libération de réserves obligatoires en cas de graves pénuries
 Art. 12
 1 Si les perturbations des marchés entraînent de graves pénuries (Titre troisième
 
-LAP), le Département peut ordonner de libérer des réserves obligatoires. Il peut assujettir cette libération à des conditions spécifiques.
+LAP), le DEFR peut ordonner de libérer des réserves obligatoires. Il peut assujettir
+cette libération à des conditions spécifiques.
 2 L’Office fédéral règle cette libération, au cas par cas, avec les propriétaires de ré-
 
 serves obligatoires. Pour les réserves obligatoires proprement dites, il fait appel aux
@@ -381,23 +384,23 @@ Confédération.
 
 l’exécution.
 
-20
 21
+22
 
 6
 
-Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juillet 1995
+Introduit par le ch. I de l’O du 17 mai 1995, en vigueur depuis le 1er juil. 1995
 (RO 1995 1796).
-Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1448).
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil. 2001
+(RO 2001 1448).
 
-Constitution de réserves. Principes généraux
+O sur la constitution de réserves
 
 Section 5
 
 Dispositions finales
 
-Art. 1422
+Art. 1423
 
 Exécution
 
@@ -405,17 +408,17 @@ Exécution
 
 1 L’Office fédéral est chargé d’exécuter la présente ordonnance pour autant que le
 
-Département ne confie pas cette tâche à un autre service. Il peut charger les unités de
+DEFR ne confie pas cette tâche à un autre service. Il peut charger les unités de
 domaines, les cantons, les collectivités de droit public ou privé ainsi que des organisations économiques de procéder, sous sa surveillance, à des contrôles et enquêtes.
-2 Après avoir consulté les milieux économiques concernés, le Département élabore
+2 Après avoir consulté les milieux économiques concernés, le DEFR élabore des
 
-des instructions concernant la constitution de réserves obligatoires à l’intention des
+instructions concernant la constitution de réserves obligatoires à l’intention des
 collectivités gérant un fonds de garantie ou des institutions analogues.
 Art. 15
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 15 juillet 195823 sur la préparation de la défense nationale économique (mesures préparatoires et mesures à prendre en période troublée) est abrogée.
+L’ordonnance du 15 juillet 195824 sur la préparation de la défense nationale économique (mesures préparatoires et mesures à prendre en période troublée) est abrogée.
 Art. 16
 
 Disposition transitoire
@@ -428,11 +431,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 1983.
 
-22
 23
+24
 
-Nouvelle teneur selon le ch. I de l’O du 25 avril 2001, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1448).
+Nouvelle teneur selon le ch. I de l’O du 25 avr. 2001, en vigueur depuis le 1er juil. 2001
+(RO 2001 1448).
 [RO 1958 482, 1959 619, 1969 81 ch. II let. E ch. 10]
 
 7
@@ -441,4 +444,4 @@ le 1er juillet 2001 (RO 2001 1448).
 
 8
 
-Défense économique
+Approvisionnement économique
