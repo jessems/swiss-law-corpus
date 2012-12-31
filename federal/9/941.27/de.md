@@ -5,675 +5,336 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/902"
 title: "Bundesgesetz vom 17. Juni 2011 über das Eidgenössische Institut für Metrologie (EIMG)"
 short: "EIMG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/902/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-902-20120101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/902/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2011-902-20130101-de-xml-2.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über das Eidgenössische Institut für Metrologie
-
 941.27
+
+Bundesgesetz*<br>*über das Eidgenössische Institut für Metrologie
 
 (EIMG)
-vom 17. Juni 2011 (Stand am 1. Januar 2012)
+
+vom 17. Juni 2011 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 125 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 27. Oktober 20102,
+
+gestützt auf Artikel 125 der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 27. Oktober 2010[^2],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Rechtsform und Organisation
+###### Art. 1 Rechtsform und Organisation
 
-1 Das Eidgenössische Institut für Metrologie (Institut) ist eine öffentlich-rechtliche
+<sup>1</sup> Das Eidgenössische Institut für Metrologie (Institut) ist eine öffentlich-rechtliche Anstalt des Bundes mit eigener Rechtspersönlichkeit. Es wird im Handelsregister eingetragen.
 
-Anstalt des Bundes mit eigener Rechtspersönlichkeit. Es wird im Handelsregister
-eingetragen.
-2 Es ist in seiner Organisation und Betriebsführung selbstständig und führt eine
+<sup>2</sup> Es ist in seiner Organisation und Betriebsführung selbstständig und führt eine eigene Rechnung. Es wird nach betriebswirtschaftlichen Grundsätzen geführt.
 
-eigene Rechnung. Es wird nach betriebswirtschaftlichen Grundsätzen geführt.
-3 Der Bundesrat legt die Firma und den Sitz des Instituts fest.
+<sup>3</sup> Der Bundesrat legt die Firma und den Sitz des Instituts fest.
 
-Art. 2
+###### Art. 2 Ziele
 
-Ziele
+<sup>1</sup>
 
-1 Der Bund strebt mit dem Institut folgende Ziele an:
+Der Bund strebt mit dem Institut folgende Ziele an:
 
-a.
+- a. Sicherstellung richtiger und gesetzeskonformer Messungen zum Schutz von Mensch und Umwelt;
+- b. Bereitstellung und Vermittlung der für die Schweizer Wirtschaft, Forschung und Verwaltung nötigen metrologischen Infrastruktur und Kompetenz.
 
-Sicherstellung richtiger und gesetzeskonformer Messungen zum Schutz von
-Mensch und Umwelt;
+<sup>2</sup> Das Institut erfüllt zu diesem Zweck die Aufgaben nach Artikel 3 und kann gewerbliche Leistungen nach Artikel 25 erbringen.
 
-b.
+# 2. Abschnitt: Aufgaben und Zusammenarbeit
 
-Bereitstellung und Vermittlung der für die Schweizer Wirtschaft, Forschung
-und Verwaltung nötigen metrologischen Infrastruktur und Kompetenz.
+###### Art. 3 Aufgaben
 
-2 Das Institut erfüllt zu diesem Zweck die Aufgaben nach Artikel 3 und kann ge-
+<sup>1</sup> Das Institut ist das nationale Metrologieinstitut der Schweiz.
 
-werbliche Leistungen nach Artikel 25 erbringen.
+<sup>2</sup>
 
-AS 2011 6515
-1
-SR 101
-2
-BBl 2010 8013
+Es hat folgende Aufgaben:
 
-1
+- a. Es stellt international anerkannte Masseinheiten mit der erforderlichen Genauigkeit zur Verfügung.
+- b. Es vergleicht die Normale in zweckmässigen zeitlichen Abständen mit denjenigen anderer nationaler Metrologieinstitute oder vergleichbarer Institutionen.
+- c. Es verbreitet die gesetzliche Zeit der Schweiz.
+- d. Es führt die nötigen wissenschaftlich-technischen Untersuchungen und Entwicklungsarbeiten durch, erforscht namentlich die Auswirkungen neuer Techniken und entwickelt praktisch anwendbare Messmethoden, die dem Stand der wissenschaftlichen Erkenntnisse entsprechen.
+- e. Es erfüllt die ihm im Messgesetz vom 17. Juni 2011[^3] übertragenen Aufgaben.
+- f. Es beteiligt sich an der technischen Zusammenarbeit auf dem Gebiet des Messwesens.
+- g. Es berät die Bundesbehörden in Fragen des Messwesens.
+- h. Es stellt die Rückführbarkeit der Normale der kantonalen Vollzugsorgane sicher.
+- i. Es gibt Masseinheiten nach Buchstabe a durch Kalibrierungen und Referenzmaterialien weiter.
 
-941.27
+<sup>3</sup> Das Institut wirkt bei der Vorbereitung von Erlassen in den Bereichen nach Absatz 2 mit.
 
-Handel
+<sup>4</sup> Der Bundesrat kann das Institut ermächtigen, den Bund in internationalen Organisationen und Vereinigungen in Angelegenheiten des Messwesens zu vertreten.
 
-2. Abschnitt: Aufgaben und Zusammenarbeit
-Art. 3
+<sup>5</sup> Er kann dem Institut im Rahmen der Ziele nach Artikel 2 gegen Abgeltung weitere Aufgaben übertragen.
 
-Aufgaben
+###### Art. 4 Zusammenarbeit und Beizug Dritter
 
-1 Das Institut ist das nationale Metrologieinstitut der Schweiz.
-2 Es hat folgende Aufgaben:
+<sup>1</sup> Zur Erfüllung der Aufgaben nach Artikel 3 Absatz 2 Buchstaben a–d kann das Institut an den Arbeiten nationaler oder internationaler Organisationen mitwirken und mit ausländischen nationalen Metrologieinstituten zusammenarbeiten.
 
-a.
+<sup>2</sup> Das Institut kann Personen des öffentlichen oder privaten Rechts mit Aufgaben nach Artikel 3 Absatz 2 Buchstaben a–d betrauen. Der Bundesrat regelt die Voraussetzungen, die Rechte und Pflichten dieser Personen sowie deren Beaufsichtigung.
 
-Es stellt international anerkannte Masseinheiten mit der erforderlichen
-Genauigkeit zur Verfügung.
+<sup>3</sup> Der Bundesrat kann Verträge über den Beitritt zu und die Beteiligung an ausländischen oder internationalen Organisationen oder Gesellschaften des öffentlichen oder privaten Rechts, die für die Zusammenarbeit nach Absatz 1 geschaffen werden, abschliessen.
 
-b.
+<sup>4</sup> Der Bund kann Beiträge an Forschungsprogramme von Organisationen oder Gesellschaften nach Absatz 3 gewähren.
 
-Es vergleicht die Normale in zweckmässigen zeitlichen Abständen mit denjenigen anderer nationaler Metrologieinstitute oder vergleichbarer Institutionen.
+# 3. Abschnitt: Organe und Personal
 
-c.
-
-Es verbreitet die gesetzliche Zeit der Schweiz.
-
-d.
-
-Es führt die nötigen wissenschaftlich-technischen Untersuchungen und Entwicklungsarbeiten durch, erforscht namentlich die Auswirkungen neuer
-Techniken und entwickelt praktisch anwendbare Messmethoden, die dem
-Stand der wissenschaftlichen Erkenntnisse entsprechen.
-
-e.
-
-Es erfüllt die ihm im Messgesetz vom 17. Juni 20113 übertragenen Aufgaben.
-
-f.
-
-Es beteiligt sich an der technischen Zusammenarbeit auf dem Gebiet des
-Messwesens.
-
-g.
-
-Es berät die Bundesbehörden in Fragen des Messwesens.
-
-h.
-
-Es stellt die Rückführbarkeit der Normale der kantonalen Vollzugsorgane
-sicher.
-
-i.
-
-Es gibt Masseinheiten nach Buchstabe a durch Kalibrierungen und Referenzmaterialien weiter.
-
-3 Das
-
-Institut wirkt bei der Vorbereitung von Erlassen in den Bereichen nach
-Absatz 2 mit.
-
-4 Der Bundesrat kann das Institut ermächtigen, den Bund in internationalen Organi-
-
-sationen und Vereinigungen in Angelegenheiten des Messwesens zu vertreten.
-5 Er kann dem Institut im Rahmen der Ziele nach Artikel 2 gegen Abgeltung weitere
-
-Aufgaben übertragen.
-Art. 4
-
-Zusammenarbeit und Beizug Dritter
-
-1 Zur Erfüllung der Aufgaben nach Artikel 3 Absatz 2 Buchstaben a–d kann das
-
-Institut an den Arbeiten nationaler oder internationaler Organisationen mitwirken
-und mit ausländischen nationalen Metrologieinstituten zusammenarbeiten.
-2 Das Institut kann Personen des öffentlichen oder privaten Rechts mit Aufgaben
-
-nach Artikel 3 Absatz 2 Buchstaben a–d betrauen. Der Bundesrat regelt die Voraussetzungen, die Rechte und Pflichten dieser Personen sowie deren Beaufsichtigung.
-3
-
-2
-
-SR 941.20; BBl 2011 4865
-
-Eidgenössisches Institut für Metrologie
-
-941.27
-
-3 Der Bundesrat kann Verträge über den Beitritt zu und die Beteiligung an ausländi-
-
-schen oder internationalen Organisationen oder Gesellschaften des öffentlichen oder
-privaten Rechts, die für die Zusammenarbeit nach Absatz 1 geschaffen werden,
-abschliessen.
-4 Der
-
-Bund kann Beiträge an Forschungsprogramme von Organisationen oder
-Gesellschaften nach Absatz 3 gewähren.
-
-3. Abschnitt: Organe und Personal
-Art. 5
-
-Organe
+###### Art. 5 Organe
 
 Die Organe des Instituts sind:
-a.
 
-der Institutsrat;
+- a. der Institutsrat;
+- b. die Geschäftsleitung;
+- c. die Revisionsstelle.
 
-b.
+###### Art. 6 Zusammensetzung und Wahl des Institutsrats
 
-die Geschäftsleitung;
+<sup>1</sup> Der Institutsrat setzt sich aus fünf bis sieben fachkundigen Mitgliedern zusammen.
 
-c.
+<sup>2</sup> Der Bundesrat wählt die Mitglieder des Institutsrats und die Präsidentin oder den Präsidenten; die Wahl erfolgt für eine Amtsdauer von vier Jahren. Wiederwahl ist zweimal möglich.
 
-die Revisionsstelle.
+<sup>3</sup> Der Bundesrat kann Mitglieder des Institutsrats aus wichtigen Gründen abberufen.
 
-Art. 6
+<sup>4</sup> Die Mitglieder des Institutsrats müssen ihre Aufgaben und Pflichten mit aller Sorgfalt erfüllen und die Interessen des Instituts in guten Treuen wahren. Der Institutsrat trifft die organisatorischen Vorkehren zur Wahrung der Interessen des Instituts und zur Verhinderung von Interessenkonflikten.
 
-Zusammensetzung und Wahl des Institutsrats
+###### Art. 7 Entschädigung der Mitglieder des Institutsrats
 
-1 Der Institutsrat setzt sich aus fünf bis sieben fachkundigen Mitgliedern zusammen.
-2 Der Bundesrat wählt die Mitglieder des Institutsrats und die Präsidentin oder den
-Präsidenten; die Wahl erfolgt für eine Amtsdauer von vier Jahren. Wiederwahl ist
-zweimal möglich.
-3 Der Bundesrat kann Mitglieder des Institutsrats aus wichtigen Gründen abberufen.
-4 Die Mitglieder des Institutsrats müssen ihre Aufgaben und Pflichten mit aller
+Der Bundesrat legt die Entschädigung der Mitglieder des Institutsrats fest. Artikel 6*a* des Bundespersonalgesetzes vom 24. März 2000[^4] (BPG) ist anwendbar.
 
-Sorgfalt erfüllen und die Interessen des Instituts in guten Treuen wahren. Der Institutsrat trifft die organisatorischen Vorkehren zur Wahrung der Interessen des Instituts und zur Verhinderung von Interessenkonflikten.
-Art. 7
-
-Entschädigung der Mitglieder des Institutsrats
-
-Der Bundesrat legt die Entschädigung der Mitglieder des Institutsrats fest. Artikel 6a
-des Bundespersonalgesetzes vom 24. März 20004 (BPG) ist anwendbar.
-Art. 8
-
-Aufgaben des Institutsrats
+###### Art. 8 Aufgaben des Institutsrats
 
 Der Institutsrat ist das oberste Leitungsorgan des Instituts. Er hat folgende Aufgaben:
 
-4
+- a. Er sorgt für die Umsetzung der strategischen Ziele des Bundesrates und erstattet diesem jährlich Bericht über deren Erreichung.
+- b. Er erlässt das Organisationsreglement.
+- c. Er erlässt unter Vorbehalt der Genehmigung durch den Bundesrat eine Personalverordnung, die Entlöhnung, Nebenleistungen und weitere Vertragsbedingungen regelt.
+- d. Er schliesst unter Vorbehalt der Genehmigung durch den Bundesrat den Anschlussvertrag mit der Pensionskasse des Bundes (PUBLICA) ab.
+- e. Er regelt die Zusammensetzung, das Wahlverfahren und die Organisation des paritätischen Organs für das Vorsorgewerk.
+- f. Er beantragt dem Bundesrat die vom Bund zu erbringenden Abgeltungen.
+- g. Er erstellt für jedes Geschäftsjahr einen Geschäftsbericht, der sich aus der Jahresrechnung (Erfolgsrechnung, Bilanz, Anhang) und dem Jahresbericht zusammensetzt, unterbreitet ihn vor der Veröffentlichung dem Bundesrat zur Genehmigung und stellt gleichzeitig Antrag über die Verwendung eines allfälligen Gewinns.
+- h. Er verabschiedet das Forschungs- und Entwicklungsprogramm, die Mittelfristplanung und den Voranschlag.
+- i. Er entscheidet auf Antrag der Direktorin oder des Direktors über die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses der weiteren Mitglieder der Geschäftsleitung.
+- j. Er überwacht die Geschäftsleitung und sorgt für ein internes Kontrollsystem und Risikomanagement.
+- k. Er bestimmt unter Vorbehalt von Artikel 20 die Verwendung der Reserven.
 
-a.
+###### Art. 9 Zusammensetzung und Wahl der Geschäftsleitung
 
-Er sorgt für die Umsetzung der strategischen Ziele des Bundesrates und
-erstattet diesem jährlich Bericht über deren Erreichung.
+<sup>1</sup> Die Geschäftsleitung setzt sich aus der Direktorin oder dem Direktor und weiteren Mitgliedern zusammen. Sie wird von der Direktorin oder dem Direktor geleitet.
 
-b.
+<sup>2</sup> Der Bundesrat entscheidet über die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses der Direktorin oder des Direktors.
 
-Er erlässt das Organisationsreglement.
+###### Art. 10 Aufgaben der Geschäftsleitung
 
-SR 172.220.1
+<sup>1</sup>
 
-3
+Die Geschäftsleitung ist das operative Organ. Sie hat insbesondere folgende Aufgaben:
 
-941.27
+- a. Sie ist für die Geschäftsführung verantwortlich und erstattet dem Institutsrat regelmässig, bei besonderen Ereignissen ohne Verzug, Bericht.
+- b. Sie bereitet die Grundlagen für die Entscheide des Institutsrats vor.
+- c. Sie erlässt die Verfügungen.
+- d. Sie vertritt das Institut nach aussen.
+- e. Sie entscheidet unter Vorbehalt der Artikel 8 Buchstabe i und 9 Absatz 2 über die Begründung, die Änderung und die Beendigung der Arbeitsverhältnisse des Personals des Instituts.
+- f. Sie erfüllt alle Aufgaben, die dieses Gesetz nicht einem anderen Organ zuweist.
 
-Handel
+<sup>2</sup> Das Organisationsreglement regelt die Einzelheiten.
 
-c.
+<sup>3</sup> Die Direktorin oder der Direktor nimmt an den Sitzungen des Institutsrats mit beratender Stimme teil und kann Anträge stellen. Die übrigen Angestellten des Instituts können nach Bedarf beigezogen werden.
 
-Er erlässt unter Vorbehalt der Genehmigung durch den Bundesrat eine Personalverordnung, die Entlöhnung, Nebenleistungen und weitere Vertragsbedingungen regelt.
+###### Art. 11 Revisionsstelle
 
-d.
+<sup>1</sup> Der Bundesrat wählt die Revisionsstelle. Er kann sie abberufen.
 
-Er schliesst unter Vorbehalt der Genehmigung durch den Bundesrat den
-Anschlussvertrag mit der Pensionskasse des Bundes (PUBLICA) ab.
+<sup>2</sup> Die Revision richtet sich sinngemäss nach den Bestimmungen des Aktienrechts (Art. 727 ff. des Obligationenrechts[^5]).
 
-e.
+<sup>3</sup> Die Revisionsstelle erstattet dem Institutsrat und dem Bundesrat über das Ergebnis ihrer Prüfung Bericht. Der Bundesrat kann bestimmte Sachverhalte durch die Revisionsstelle abklären lassen.
 
-Er regelt die Zusammensetzung, das Wahlverfahren und die Organisation
-des paritätischen Organs für das Vorsorgewerk.
+###### Art. 12 Personalrecht
 
-f.
+<sup>1</sup> Die Geschäftsleitung und das übrige Personal unterstehen dem BPG[^6].
 
-Er beantragt dem Bundesrat die vom Bund zu erbringenden Abgeltungen.
+<sup>2</sup> Das Institut ist Arbeitgeber nach Artikel 3 Absatz 2 BPG.
 
-g.
+###### Art. 13 Pensionskasse
 
-Er erstellt für jedes Geschäftsjahr einen Geschäftsbericht, der sich aus der
-Jahresrechnung (Erfolgsrechnung, Bilanz, Anhang) und dem Jahresbericht
-zusammensetzt, unterbreitet ihn vor der Veröffentlichung dem Bundesrat zur
-Genehmigung und stellt gleichzeitig Antrag über die Verwendung eines allfälligen Gewinns.
+<sup>1</sup> Die Geschäftsleitung und das übrige Personal sind bei PUBLICA nach den Artikeln 32*a*–32*m* BPG[^7] versichert.
 
-h.
+<sup>2</sup> Das Institut ist Arbeitgeber nach Artikel 32*b* Absatz 2 BPG.
 
-Er verabschiedet das Forschungs- und Entwicklungsprogramm, die Mittelfristplanung und den Voranschlag.
+# 4. Abschnitt: Finanzen
 
-i.
-
-Er entscheidet auf Antrag der Direktorin oder des Direktors über die
-Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses der
-weiteren Mitglieder der Geschäftsleitung.
-
-j.
-
-Er überwacht die Geschäftsleitung und sorgt für ein internes Kontrollsystem
-und Risikomanagement.
-
-k.
-
-Er bestimmt unter Vorbehalt von Artikel 20 die Verwendung der Reserven.
-
-Art. 9
-
-Zusammensetzung und Wahl der Geschäftsleitung
-
-1 Die Geschäftsleitung setzt sich aus der Direktorin oder dem Direktor und weiteren
-
-Mitgliedern zusammen. Sie wird von der Direktorin oder dem Direktor geleitet.
-2 Der Bundesrat entscheidet über die Begründung, die Änderung und die Beendi-
-
-gung des Arbeitsverhältnisses der Direktorin oder des Direktors.
-Art. 10
-
-Aufgaben der Geschäftsleitung
-
-1 Die Geschäftsleitung ist das operative Organ. Sie hat insbesondere folgende Auf-
-
-gaben:
-
-4
-
-a.
-
-Sie ist für die Geschäftsführung verantwortlich und erstattet dem Institutsrat
-regelmässig, bei besonderen Ereignissen ohne Verzug, Bericht.
-
-b.
-
-Sie bereitet die Grundlagen für die Entscheide des Institutsrats vor.
-
-c.
-
-Sie erlässt die Verfügungen.
-
-d.
-
-Sie vertritt das Institut nach aussen.
-
-e.
-
-Sie entscheidet unter Vorbehalt der Artikel 8 Buchstabe i und 9 Absatz 2
-über die Begründung, die Änderung und die Beendigung der Arbeitsverhältnisse des Personals des Instituts.
-
-Eidgenössisches Institut für Metrologie
-
-f.
-
-941.27
-
-Sie erfüllt alle Aufgaben, die dieses Gesetz nicht einem anderen Organ zuweist.
-
-2 Das Organisationsreglement regelt die Einzelheiten.
-3 Die Direktorin oder der Direktor nimmt an den Sitzungen des Institutsrats mit
-
-beratender Stimme teil und kann Anträge stellen. Die übrigen Angestellten des
-Instituts können nach Bedarf beigezogen werden.
-Art. 11
-
-Revisionsstelle
-
-1 Der Bundesrat wählt die Revisionsstelle. Er kann sie abberufen.
-2 Die Revision richtet sich sinngemäss nach den Bestimmungen des Aktienrechts
-
-(Art. 727 ff. des Obligationenrechts5).
-3 Die Revisionsstelle erstattet dem Institutsrat und dem Bundesrat über das Ergebnis
-
-ihrer Prüfung Bericht. Der Bundesrat kann bestimmte Sachverhalte durch die Revisionsstelle abklären lassen.
-Art. 12
-
-Personalrecht
-
-1 Die Geschäftsleitung und das übrige Personal unterstehen dem BPG6.
-2 Das Institut ist Arbeitgeber nach Artikel 3 Absatz 2 BPG.
-
-Art. 13
-
-Pensionskasse
-
-1 Die Geschäftsleitung und das übrige Personal sind bei PUBLICA nach den Arti-
-
-keln 32a–32m BPG7 versichert.
-2 Das Institut ist Arbeitgeber nach Artikel 32b Absatz 2 BPG.
-
-4. Abschnitt: Finanzen
-Art. 14
-
-Finanzierung
+###### Art. 14 Finanzierung
 
 Das Institut finanziert seine Tätigkeiten aus:
-a.
 
-Gebühren;
+- a. Gebühren;
+- b. Abgeltungen des Bundes;
+- c. Drittmitteln.
 
-b.
-
-Abgeltungen des Bundes;
-
-c.
-
-Drittmitteln.
-
-Art. 15
-
-Gebühren
+###### Art. 15 Gebühren
 
 Das Institut erhebt Gebühren für seine Verfügungen und Dienstleistungen.
 
-5
-6
-7
+###### Art. 16 Abgeltungen des Bundes
 
-SR 220
-SR 172.220.1
-SR 172.220.1
+Der Bund gewährt dem Institut jährlich Beiträge zur Abgeltung der Aufgaben nach Artikel 3 Absatz 2 Buchstaben a–h und Absätze 3–5.
 
-5
+###### Art. 17 Drittmittel
 
-941.27
+<sup>1</sup> Das Institut darf Mittel von dritter Seite entgegennehmen, soweit dies mit seiner Unabhängigkeit und seinen Aufgaben und Zielen vereinbar ist.
 
-Handel
+<sup>2</sup>
 
-Art. 16
+Das Institut beschafft sich Drittmittel insbesondere durch:
 
-Abgeltungen des Bundes
+- a. Einnahmen aus gewerblichen Leistungen nach Artikel 25;
+- b. Beiträge aus Forschungsprogrammen.
 
-Der Bund gewährt dem Institut jährlich Beiträge zur Abgeltung der Aufgaben nach
-Artikel 3 Absatz 2 Buchstaben a–h und Absätze 3–5.
-Art. 17
+###### Art. 18 Tresorerie
 
-Drittmittel
+<sup>1</sup> Die Eidgenössische Finanzverwaltung (EFV) verwaltet im Rahmen ihrer zentralen Tresorerie die liquiden Mittel des Instituts.
 
-1 Das Institut darf Mittel von dritter Seite entgegennehmen, soweit dies mit seiner
+<sup>2</sup> Sie gewährt dem Institut zur Sicherstellung der Zahlungsbereitschaft im Rahmen seiner Aufgabenerfüllung Darlehen zu marktkonformen Bedingungen.
 
-Unabhängigkeit und seinen Aufgaben und Zielen vereinbar ist.
-2 Das Institut beschafft sich Drittmittel insbesondere durch:
+<sup>3</sup> Die Einzelheiten werden in einer Vereinbarung zwischen dem Institut und der EFV geregelt.
 
-a.
+###### Art. 19 Rechnungslegung
 
-Einnahmen aus gewerblichen Leistungen nach Artikel 25;
+<sup>1</sup> Die Rechnungslegung muss die Vermögens-, die Finanzierungs- und die Ertragslage des Instituts den tatsächlichen Verhältnissen entsprechend vollständig darstellen.
 
-b.
+<sup>2</sup> Sie folgt den Grundsätzen der Wesentlichkeit, der Vollständigkeit, der Verständlichkeit, der Klarheit, der Stetigkeit und der Bruttodarstellung und orientiert sich an allgemein anerkannten Standards.
 
-Beiträge aus Forschungsprogrammen.
+<sup>3</sup> Die aus den Rechnungslegungsgrundsätzen abgeleiteten Bilanzierungs- und Bewertungsregeln sind im Anhang zur Jahresrechnung offenzulegen.
 
-Art. 18
+<sup>4</sup> Das betriebliche Rechnungswesen ist so auszugestalten, dass Aufwände und Erträge der einzelnen Dienstleistungen ausgewiesen werden können.
 
-Tresorerie
+<sup>5</sup> Der Bundesrat kann für das Institut Vorschriften zur Rechnungslegung erlassen.
 
-1 Die Eidgenössische Finanzverwaltung (EFV) verwaltet im Rahmen ihrer zentralen
-
-Tresorerie die liquiden Mittel des Instituts.
-2 Sie gewährt dem Institut zur Sicherstellung der Zahlungsbereitschaft im Rahmen
-
-seiner Aufgabenerfüllung Darlehen zu marktkonformen Bedingungen.
-3 Die Einzelheiten werden in einer Vereinbarung zwischen dem Institut und der EFV
-
-geregelt.
-Art. 19
-
-Rechnungslegung
-
-1 Die Rechnungslegung muss die Vermögens-, die Finanzierungs- und die Ertrags-
-
-lage des Instituts den tatsächlichen Verhältnissen entsprechend vollständig darstellen.
-2 Sie folgt den Grundsätzen der Wesentlichkeit, der Vollständigkeit, der Verständ-
-
-lichkeit, der Klarheit, der Stetigkeit und der Bruttodarstellung und orientiert sich an
-allgemein anerkannten Standards.
-3 Die
-
-aus den Rechnungslegungsgrundsätzen abgeleiteten Bilanzierungs- und
-Bewertungsregeln sind im Anhang zur Jahresrechnung offenzulegen.
-
-4 Das betriebliche Rechnungswesen ist so auszugestalten, dass Aufwände und Er-
-
-träge der einzelnen Dienstleistungen ausgewiesen werden können.
-5 Der Bundesrat kann für das Institut Vorschriften zur Rechnungslegung erlassen.
-
-Art. 20
-
-Reserven
+###### Art. 20 Reserven
 
 Zur Finanzierung künftiger Investitionen kann der Bundesrat Reserven festlegen.
-Art. 21
 
-Steuern
+###### Art. 21 Steuern
 
-Das Institut wird von jeder Besteuerung der nicht gewerblichen Leistungen durch
-Bund, Kantone und Gemeinden befreit. Vorbehalten bleibt das Bundesrecht über:
+Das Institut wird von jeder Besteuerung der nicht gewerblichen Leistungen durch Bund, Kantone und Gemeinden befreit. Vorbehalten bleibt das Bundesrecht über:
 
-6
+- a. die Mehrwertsteuer;
+- b. die Verrechnungssteuer.
 
-Eidgenössisches Institut für Metrologie
+###### Art. 22 Liegenschaften
 
-a.
+<sup>1</sup> Der Bund überträgt dem Institut die genutzten Liegenschaften zur Nutzniessung. Die Liegenschaften verbleiben im Eigentum des Bundes und werden von diesem unterhalten.
 
-die Mehrwertsteuer;
+<sup>2</sup> Der Bund verrechnet dem Institut für die Liegenschaftsnutzung ein angemessenes Entgelt.
 
-b.
+<sup>3</sup> Die Begründung der Nutzniessung und die Einzelheiten der Liegenschaftsnutzung werden in einem öffentlich-rechtlichen Vertrag zwischen dem Bund und dem Institut festgelegt.
 
-die Verrechnungssteuer.
+# 5. Abschnitt: Wahrung der Bundesinteressen
 
-Art. 22
-
-941.27
-
-Liegenschaften
-
-1 Der Bund überträgt dem Institut die genutzten Liegenschaften zur Nutzniessung.
-
-Die Liegenschaften verbleiben im Eigentum des Bundes und werden von diesem
-unterhalten.
-2 Der Bund verrechnet dem Institut für die Liegenschaftsnutzung ein angemessenes
-
-Entgelt.
-3 Die Begründung der Nutzniessung und die Einzelheiten der Liegenschaftsnutzung
-
-werden in einem öffentlich-rechtlichen Vertrag zwischen dem Bund und dem Institut festgelegt.
-
-5. Abschnitt: Wahrung der Bundesinteressen
-Art. 23
-
-Strategische Ziele
+###### Art. 23 Strategische Ziele
 
 Der Bundesrat legt für jeweils vier Jahre die strategischen Ziele des Instituts verbindlich fest. Er sorgt dafür, dass der Institutsrat vorgängig angehört wird.
-Art. 24
 
-Aufsicht
+###### Art. 24 Aufsicht
 
-1 Das Institut untersteht der Aufsicht des Bundesrates.
-2 Der Bundesrat übt seine Aufsichts- und Kontrollfunktion insbesondere aus durch:
+<sup>1</sup> Das Institut untersteht der Aufsicht des Bundesrates.
 
-a.
+<sup>2</sup>
 
-die Wahl und die Abberufung der Präsidentin oder des Präsidenten sowie der
-weiteren Mitglieder des Institutsrats;
+Der Bundesrat übt seine Aufsichts- und Kontrollfunktion insbesondere aus durch:
 
-b.
+- a. die Wahl und die Abberufung der Präsidentin oder des Präsidenten sowie der weiteren Mitglieder des Institutsrats;
+- b. die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses der Direktorin oder des Direktors;
+- c. die Wahl und die Abberufung der Revisionsstelle;
+- d. die Genehmigung der Personalverordnung und des Anschlussvertrags mit PUBLICA;
+- e. die Genehmigung des Geschäftsberichts sowie den Beschluss über die Verwendung eines allfälligen Gewinns;
+- f. die Entlastung des Institutsrates;
+- g. die jährliche Überprüfung der Erreichung der strategischen Ziele.
 
-die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses
-der Direktorin oder des Direktors;
+<sup>3</sup> Der Bundesrat kann Einsicht in die Geschäftsunterlagen des Instituts nehmen und sich über dessen Geschäftstätigkeit informieren lassen.
 
-c.
+<sup>4</sup> Die gesetzlichen Befugnisse der Eidgenössischen Finanzkontrolle sowie die Oberaufsicht des Parlaments bleiben vorbehalten.
 
-die Wahl und die Abberufung der Revisionsstelle;
+# 6. Abschnitt: Gewerbliche Leistungen
 
-d.
+###### Art. 25
 
-die Genehmigung der Personalverordnung und des Anschlussvertrags mit
-PUBLICA;
+<sup>1</sup>
 
-e.
+Das Institut kann Dritten gewerbliche Leistungen erbringen, wenn diese:
 
-die Genehmigung des Geschäftsberichts sowie den Beschluss über die Verwendung eines allfälligen Gewinns;
+- a. mit den Hauptaufgaben in einem engen Zusammenhang stehen;
+- b. die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
+- c. keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
 
-f.
+<sup>2</sup>
 
-die Entlastung des Institutsrates;
+Es kann insbesondere:
 
-g.
+- a. Beratungen und Expertisen durchführen;
+- b. Dritten Messmittel, Gebäude oder Liegenschaften zur Verfügung stellen oder daran Rechte einräumen.
 
-die jährliche Überprüfung der Erreichung der strategischen Ziele.
+<sup>3</sup> Es muss für seine gewerblichen Leistungen mindestens kostendeckende Preise festsetzen und das betriebliche Rechnungswesen so ausgestalten, dass Kosten und Erträge der einzelnen Leistungen ausgewiesen werden können. Eine Quersubventionierung der gewerblichen Leistungen ist nicht zulässig.
 
-3 Der Bundesrat kann Einsicht in die Geschäftsunterlagen des Instituts nehmen und
+<sup>4</sup> Das Institut ist im Bereich der gewerblichen Leistungen denselben Vorschriften unterstellt wie die privaten Anbieterinnen und Anbieter.
 
-sich über dessen Geschäftstätigkeit informieren lassen.
-4 Die gesetzlichen Befugnisse der Eidgenössischen Finanzkontrolle sowie die Ober-
+# 7. Abschnitt: Schlussbestimmungen
 
-aufsicht des Parlaments bleiben vorbehalten.
-
-7
-
-941.27
-
-Handel
-
-6. Abschnitt: Gewerbliche Leistungen
-Art. 25
-1 Das Institut kann Dritten gewerbliche Leistungen erbringen, wenn diese:
-
-a.
-
-mit den Hauptaufgaben in einem engen Zusammenhang stehen;
-
-b.
-
-die Erfüllung der Hauptaufgaben nicht beeinträchtigen; und
-
-c.
-
-keine bedeutenden zusätzlichen sachlichen und personellen Mittel erfordern.
-
-2 Es kann insbesondere:
-
-a.
-
-Beratungen und Expertisen durchführen;
-
-b.
-
-Dritten Messmittel, Gebäude oder Liegenschaften zur Verfügung stellen
-oder daran Rechte einräumen.
-
-3 Es muss für seine gewerblichen Leistungen mindestens kostendeckende Preise
-
-festsetzen und das betriebliche Rechnungswesen so ausgestalten, dass Kosten und
-Erträge der einzelnen Leistungen ausgewiesen werden können. Eine Quersubventionierung der gewerblichen Leistungen ist nicht zulässig.
-4 Das Institut ist im Bereich der gewerblichen Leistungen denselben Vorschriften
-
-unterstellt wie die privaten Anbieterinnen und Anbieter.
-
-7. Abschnitt: Schlussbestimmungen
-Art. 26
-
-Änderung bisherigen Rechts
+###### Art. 26 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…8
-Art. 27
 
-Übergang von Rechten und Pflichten
+…[^8]
 
-1 Der Bundesrat bestimmt den Zeitpunkt, in dem das Institut eigene Rechtspersön-
+###### Art. 27 Übergang von Rechten und Pflichten
 
-lichkeit erlangt. Auf diesen Zeitpunkt tritt es an die Stelle des Bundesamts für
-Metrologie; es tritt in die bisher geltenden Rechtsverhältnisse ein und regelt diese
-neu, wo dies erforderlich ist.
-2 Der Bundesrat bezeichnet die Rechte, Pflichten und Werte, die auf das Institut
+<sup>1</sup> Der Bundesrat bestimmt den Zeitpunkt, in dem das Institut eigene Rechtspersönlichkeit erlangt. Auf diesen Zeitpunkt tritt es an die Stelle des Bundesamts für Metrologie; es tritt in die bisher geltenden Rechtsverhältnisse ein und regelt diese neu, wo dies erforderlich ist.
 
-übergehen, und genehmigt das entsprechende Inventar. Er legt den Eintritt der
-Rechtswirkungen fest und genehmigt die Eröffnungsbilanz.
-3 Der
+<sup>2</sup> Der Bundesrat bezeichnet die Rechte, Pflichten und Werte, die auf das Institut übergehen, und genehmigt das entsprechende Inventar. Er legt den Eintritt der Rechtswirkungen fest und genehmigt die Eröffnungsbilanz.
 
-Bundesrat trifft alle weiteren notwendigen Vorkehren für den Übergang,
-erlässt die entsprechenden Bestimmungen und fasst die entsprechenden Beschlüsse.
-Er kann namentlich dem Institut die im Bundesbudget für das Bundesamt für Metrologie eingestellten Kredite und Dienstleistungen zur Verfügung stellen, sofern beim
+<sup>3</sup> Der Bundesrat trifft alle weiteren notwendigen Vorkehren für den Übergang, erlässt die entsprechenden Bestimmungen und fasst die entsprechenden Beschlüsse. Er kann namentlich dem Institut die im Bundesbudget für das Bundesamt für Metrologie eingestellten Kredite und Dienstleistungen zur Verfügung stellen, sofern beim Inkrafttreten dieses Gesetzes die zur Erfüllung der Aufgaben des Instituts notwendigen Mittel noch nicht verfügbar sind.
 
-8
+<sup>4</sup> Eintragungen in das Grundbuch, in das Handelsregister und in andere öffentliche Register im Zusammenhang mit der Gründung des Instituts sind steuer- und gebührenfrei.
 
-8
+<sup>5</sup> Die EFV kann dem Institut für den Aufbau Darlehen nach Artikel 18 Absatz 2 gewähren.
 
-Die Änderungen können unter AS 2011 6515 konsultiert werden.
+<sup>6</sup> Auf die Gründung des Instituts sind die Bestimmungen des Fusionsgesetzes vom 3. Oktober 2003[^9] nicht anwendbar.
 
-Eidgenössisches Institut für Metrologie
+###### Art. 28 Übergang der Arbeitsverhältnisse
 
-941.27
+<sup>1</sup> Die Arbeitsverhältnisse des Personals des Bundesamts für Metrologie gehen im Zeitpunkt, in dem das Institut Rechtspersönlichkeit erlangt, auf das Institut über und sind ab diesem Zeitpunkt seinem Personalrecht unterstellt. Vorbehalten bleibt die Ernennung der Mitglieder der Geschäftsleitung (Art. 8 Bst. i und 9 Abs. 2).
 
-Inkrafttreten dieses Gesetzes die zur Erfüllung der Aufgaben des Instituts notwendigen Mittel noch nicht verfügbar sind.
-4 Eintragungen in das Grundbuch, in das Handelsregister und in andere öffentliche
+<sup>2</sup> Es besteht kein Anspruch auf Weiterführung der Funktion, des Arbeitsbereichs und der organisatorischen Eingliederung. Hingegen besteht während eines Jahres Anspruch auf den bisherigen Lohn, solange ein Arbeitsverhältnis besteht und aufgrund von Personalbeurteilungen keine Lohnsenkung fällig ist.
 
-Register im Zusammenhang mit der Gründung des Instituts sind steuer- und gebührenfrei.
-5 Die EFV kann dem Institut für den Aufbau Darlehen nach Artikel 18 Absatz 2
+###### Art. 29 Zuständiger Arbeitgeber
 
-gewähren.
-6 Auf die Gründung des Instituts sind die Bestimmungen des Fusionsgesetzes vom
+<sup>1</sup>
 
-3. Oktober 20039 nicht anwendbar.
-Art. 28
+Das Institut gilt als zuständiger Arbeitgeber für die Rentenbezügerinnen und Rentenbezüger:
 
-Übergang der Arbeitsverhältnisse
+- a. die dem Bundesamt für Metrologie zugeordnet sind; und
+- b. deren Alters-, Invaliden- oder Hinterlassenenrenten aus der beruflichen Vorsorge vor dem Inkrafttreten dieses Gesetzes bei PUBLICA zu laufen begonnen haben.
 
-1 Die Arbeitsverhältnisse des Personals des Bundesamts für Metrologie gehen im
+<sup>2</sup> Das Institut gilt ebenfalls als zuständiger Arbeitgeber, wenn eine Invalidenrente nach Inkrafttreten dieses Gesetzes zu laufen beginnt, die Arbeitsunfähigkeit, deren Ursache zur Invalidität geführt hat, aber vor dem Inkrafttreten dieses Gesetzes eingetreten war.
 
-Zeitpunkt, in dem das Institut Rechtspersönlichkeit erlangt, auf das Institut über und
-sind ab diesem Zeitpunkt seinem Personalrecht unterstellt. Vorbehalten bleibt die
-Ernennung der Mitglieder der Geschäftsleitung (Art. 8 Bst. i und 9 Abs. 2).
-2 Es besteht kein Anspruch auf Weiterführung der Funktion, des Arbeitsbereichs
+###### Art. 30 Referendum und Inkrafttreten
 
-und der organisatorischen Eingliederung. Hingegen besteht während eines Jahres
-Anspruch auf den bisherigen Lohn, solange ein Arbeitsverhältnis besteht und aufgrund von Personalbeurteilungen keine Lohnsenkung fällig ist.
-Art. 29
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Zuständiger Arbeitgeber
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-1 Das
+Inkrafttreten: 1. Januar 2013[^10]<br>Die Artikel 5–13, 18 Absatz 3, 19, 22 Absatz 3, 23, 24 und 27: 1. Januar 2012
 
-Institut gilt als zuständiger Arbeitgeber für die Rentenbezügerinnen und
-Rentenbezüger:
-a.
-
-die dem Bundesamt für Metrologie zugeordnet sind; und
-
-b.
-
-deren Alters-, Invaliden- oder Hinterlassenenrenten aus der beruflichen Vorsorge vor dem Inkrafttreten dieses Gesetzes bei PUBLICA zu laufen begonnen haben.
-
-2 Das Institut gilt ebenfalls als zuständiger Arbeitgeber, wenn eine Invalidenrente
-
-nach Inkrafttreten dieses Gesetzes zu laufen beginnt, die Arbeitsunfähigkeit, deren
-Ursache zur Invalidität geführt hat, aber vor dem Inkrafttreten dieses Gesetzes
-eingetreten war.
-Art. 30
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Inkrafttreten: 1. Januar 201310
-Die Artikel 5–13, 18 Absatz 3, 19, 22 Absatz 3, 23, 24 und 27: 1. Januar 2012
-9
-10
-
-SR 221.301
-BRB vom 16. Dez. 2011
-
-9
-
-941.27
-
-10
-
-Handel
+[^1]: SR 101
+[^2]: BBl 2010 8013
+[^3]: SR 941.20; BBl 2011 4865
+[^4]: SR 172.220.1
+[^5]: SR 220
+[^6]: SR 172.220.1
+[^7]: SR 172.220.1
+[^8]: Die Änderungen können unter AS 2011 6515 konsultiert werden.
+[^9]: SR 221.301
+[^10]: BRB vom 16. Dez. 2011

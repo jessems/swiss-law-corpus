@@ -5,677 +5,336 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/902"
 title: "Legge federale del 17 giugno 2011 sull'Istituto federale di metrologia (LIFM)"
 short: "LIFM"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/902/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-902-20120101-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/902/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2011-902-20130101-it-xml-2.xml"
+format: "akn"
 ---
 
-Legge federale
-sull’Istituto federale di metrologia
-
 941.27
+
+Legge federale<br>sull’Istituto federale di metrologia
 
 (LIFM)
-del 17 giugno 2011 (Stato 1° gennaio 2012)
+
+del 17 giugno 2011 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 125 della Costituzione federale1;
-visto il messaggio del Consiglio federale del 27 ottobre 20102,
+
+visto l’articolo 125 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 27 ottobre 2010[^2],
+
 decreta:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Forma giuridica e organizzazione
+###### Art. 1 Forma giuridica e organizzazione
 
-1 L’Istituto federale di metrologia (Istituto) è un ente di diritto pubblico della Confe-
+<sup>1</sup> L’Istituto federale di metrologia (Istituto) è un ente di diritto pubblico della Confederazione dotato di personalità giuridica. È iscritto nel registro di commercio.
 
-derazione dotato di personalità giuridica. È iscritto nel registro di commercio.
-2 Esso gode di autonomia organizzativa e gestionale e tiene una contabilità propria.
+<sup>2</sup> Esso gode di autonomia organizzativa e gestionale e tiene una contabilità propria. È gestito secondo i principi dell’economia aziendale.
 
-È gestito secondo i principi dell’economia aziendale.
-3 Il Consiglio federale stabilisce la ragione sociale e la sede dell’Istituto.
+<sup>3</sup> Il Consiglio federale stabilisce la ragione sociale e la sede dell’Istituto.
 
-Art. 2
+###### Art. 2 Obiettivi e scopo
 
-Obiettivi e scopo
+<sup>1</sup>
 
-1 La Confederazione persegue con l’Istituto gli obiettivi seguenti:
+La Confederazione persegue con l’Istituto gli obiettivi seguenti:
 
-a.
+- a. garantire misurazioni corrette e conformi alla legge al fine di tutelare l’essere umano e l’ambiente;
+- b. mettere a disposizione le infrastrutture e le competenze metrologiche necessarie all’economia, alla ricerca e all’amministrazione svizzere.
 
-garantire misurazioni corrette e conformi alla legge al fine di tutelare
-l’essere umano e l’ambiente;
+<sup>2</sup> L’Istituto svolge a tal fine i compiti di cui all’articolo 3 e può fornire le prestazioni commerciali di cui all’articolo 25.
 
-b.
+# Sezione 2: Compiti e collaborazione
 
-mettere a disposizione le infrastrutture e le competenze metrologiche necessarie all’economia, alla ricerca e all’amministrazione svizzere.
+###### Art. 3 Compiti
 
-2 L’Istituto svolge a tal fine i compiti di cui all’articolo 3 e può fornire le prestazioni
+<sup>1</sup> L’Istituto è l’istituto nazionale di metrologia della Svizzera.
 
-commerciali di cui all’articolo 25.
+<sup>2</sup>
 
-Sezione 2: Compiti e collaborazione
-Art. 3
+L’Istituto ha i seguenti compiti:
 
-Compiti
+- a. mette a disposizione unità di misura internazionalmente riconosciute con la necessaria precisione;
+- b. confronta, a intervalli di tempo adeguati, i campioni di riferimento con quelli di altri istituti di metrologia nazionali o di istituzioni analoghe;
+- c. rende nota l’ora in vigore in Svizzera;
+- d. esegue i necessari studi e lavori di sviluppo tecnico-scientifici, segnatamente analizza gli effetti di nuove tecniche e sviluppa metodi pratici di misurazione corrispondenti allo stato più recente delle conoscenze scientifiche;
+- e. adempie i compiti assegnatigli dalla legge federale del 17 giugno 2011[^3] sulla metrologia;
+- f. partecipa alla cooperazione tecnica nel settore della metrologia;
+- g. fornisce consulenza alle autorità federali in materia di metrologia;
+- h. garantisce la riferibilità dei campioni degli organi esecutivi cantonali;
+- i. diffonde le unità di misura di cui alla lettera a mediante tarature e materiali di riferimento.
 
-1 L’Istituto è l’istituto nazionale di metrologia della Svizzera.
-2 L’Istituto ha i seguenti compiti:
+<sup>3</sup> L’Istituto partecipa alla preparazione di atti legislativi riguardanti i settori di cui al capoverso 2.
 
-RU 2011 6515
-1
-RS 101
-2
-FF 2010 7073
+<sup>4</sup> Il Consiglio federale può incaricare l’Istituto di rappresentare la Confederazione presso organizzazioni e associazioni internazionali per questioni relative al settore della metrologia.
 
-1
+<sup>5</sup> Il Consiglio federale può assegnare, dietro compenso, altri compiti all’Istituto nell’ambito degli obiettivi di cui all’articolo 2.
 
-941.27
+###### Art. 4 Collaborazione e coinvolgimento di terzi
 
-Commercio
+<sup>1</sup> Per adempiere i compiti previsti dall’articolo 3 capoverso 2 lettere a–d, l’Istituto può partecipare ai lavori di organizzazioni nazionali o internazionali e collaborare con istituti di metrologia nazionali esteri.
 
-a.
+<sup>2</sup> L’Istituto può incaricare persone di diritto pubblico o privato di adempiere i compiti di cui all’articolo 3 capoverso 2 lettere a–d. Il Consiglio federale definisce i requisiti, i diritti, gli obblighi di tali persone e la loro vigilanza.
 
-mette a disposizione unità di misura internazionalmente riconosciute con la
-necessaria precisione;
+<sup>3</sup> Il Consiglio federale può stipulare trattati sull’adesione e la partecipazione a organizzazioni o società di diritto pubblico o privato, estere o internazionali, istituite a scopo di collaborazioni ai sensi del capoverso 1.
 
-b.
+<sup>4</sup> La Confederazione può accordare contributi a programmi di ricerca delle organizzazioni o delle società di cui al capoverso 3.
 
-confronta, a intervalli di tempo adeguati, i campioni di riferimento con quelli
-di altri istituti di metrologia nazionali o di istituzioni analoghe;
+# Sezione 3: Organi e personale
 
-c.
-
-rende nota l’ora in vigore in Svizzera;
-
-d.
-
-esegue i necessari studi e lavori di sviluppo tecnico-scientifici, segnatamente
-analizza gli effetti di nuove tecniche e sviluppa metodi pratici di misurazione
-corrispondenti allo stato più recente delle conoscenze scientifiche;
-
-e.
-
-adempie i compiti assegnatigli dalla legge federale del 17 giugno 20113 sulla
-metrologia;
-
-f.
-
-partecipa alla cooperazione tecnica nel settore della metrologia;
-
-g.
-
-fornisce consulenza alle autorità federali in materia di metrologia;
-
-h.
-
-garantisce la riferibilità dei campioni degli organi esecutivi cantonali;
-
-i.
-
-diffonde le unità di misura di cui alla lettera a mediante tarature e materiali
-di riferimento.
-
-3 L’Istituto partecipa alla preparazione di atti legislativi riguardanti i settori di cui al
-
-capoverso 2.
-4 Il Consiglio federale può incaricare l’Istituto di rappresentare la Confederazione
-
-presso organizzazioni e associazioni internazionali per questioni relative al settore
-della metrologia.
-5 Il
-
-Consiglio federale può assegnare, dietro compenso, altri compiti all’Istituto
-nell’ambito degli obiettivi di cui all’articolo 2.
-Art. 4
-
-Collaborazione e coinvolgimento di terzi
-
-1 Per adempiere i compiti previsti dall’articolo 3 capoverso 2 lettere a–d, l’Istituto
-
-può partecipare ai lavori di organizzazioni nazionali o internazionali e collaborare
-con istituti di metrologia nazionali esteri.
-2 L’Istituto può incaricare persone di diritto pubblico o privato di adempiere i com-
-
-piti di cui all’articolo 3 capoverso 2 lettere a–d. Il Consiglio federale definisce i
-requisiti, i diritti, gli obblighi di tali persone e la loro vigilanza.
-3 Il Consiglio federale può stipulare trattati sull’adesione e la partecipazione a orga-
-
-nizzazioni o società di diritto pubblico o privato, estere o internazionali, istituite a
-scopo di collaborazioni ai sensi del capoverso 1.
-4 La Confederazione può accordare contributi a programmi di ricerca delle organiz-
-
-zazioni o delle società di cui al capoverso 3.
-
-3
-
-2
-
-RS 941.20; FF 2011 4357
-
-Istituto federale di metrologia
-
-941.27
-
-Sezione 3: Organi e personale
-Art. 5
-
-Organi
+###### Art. 5 Organi
 
 Gli organi dell’Istituto sono:
-a.
 
-il Consiglio d’istituto;
+- a. il Consiglio d’istituto;
+- b. la direzione;
+- c. l’ufficio di revisione.
 
-b.
+###### Art. 6 Composizione e nomina del Consiglio d’istituto
 
-la direzione;
+<sup>1</sup> Il Consiglio d’istituto è composto da cinque o al massimo sette esperti in materia.
 
-c.
+<sup>2</sup> Il Consiglio federale nomina i membri del Consiglio d’istituto e ne designa il presidente; il mandato dura quattro anni. È rinnovabile due volte.
 
-l’ufficio di revisione.
+<sup>3</sup> Il Consiglio federale può, per gravi motivi, revocare membri del Consiglio d’istituto.
 
-Art. 6
+<sup>4</sup> I membri del Consiglio d’istituto adempiono i propri compiti e obblighi con ogni diligenza e tutelano in buona fede gli interessi dell’Istituto. Il Consiglio d’istituto prende i provvedimenti organizzativi necessari per tutelare gli interessi dell’Istituto e per evitare i conflitti d’interesse.
 
-Composizione e nomina del Consiglio d’istituto
+###### Art. 7 Indennità dei membri del Consiglio d’istituto
 
-1 Il Consiglio d’istituto è composto da cinque o al massimo sette esperti in materia.
-2 Il Consiglio federale nomina i membri del Consiglio d’istituto e ne designa il
+Il Consiglio federale stabilisce l’ammontare dell’indennità corrisposta ai membri del Consiglio d’istituto. L’articolo 6*a* della legge del 24 marzo 2000[^4] sul personale federale (LPers) è applicabile.
 
-presidente; il mandato dura quattro anni. È rinnovabile due volte.
-3 Il
+###### Art. 8 Compiti del Consiglio d’istituto
 
-Consiglio federale può, per gravi motivi, revocare membri del Consiglio
-d’istituto.
+Il Consiglio d’istituto è il massimo organo direttivo dell’Istituto. Ha i seguenti compiti:
 
-4 I membri del Consiglio d’istituto adempiono i propri compiti e obblighi con ogni
+- a. provvede all’attuazione degli obiettivi strategici del Consiglio federale, al quale riferisce annualmente sul loro adempimento;
+- b. emana il regolamento di organizzazione;
+- c. emana, fatta salva l’approvazione del Consiglio federale, un regolamento del personale che disciplina la remunerazione, le prestazioni accessorie e le altre condizioni contrattuali;
+- d. stipula il contratto di affiliazione alla Cassa pensioni della Confederazione (PUBLICA), fatta salva l’approvazione del Consiglio federale;
+- e. stabilisce la composizione, la procedura di nomina e l’organizzazione dell’organo paritetico per l’istituto di previdenza;
+- f. richiede al Consiglio federale le indennità a carico della Confederazione;
+- g. redige per ogni anno d’esercizio un rapporto di gestione composto dal conto annuale (conto economico, bilancio, allegato) e dal rapporto annuale, lo presenta per approvazione al Consiglio federale prima della pubblicazione e allo stesso tempo presenta una proposta sull’impiego di eventuali utili;
+- h. approva il programma di ricerca e sviluppo, la pianificazione a medio termine e il bilancio preventivo;
+- i. decide, su proposta del direttore, in merito all’inizio, alla modifica e alla fine del rapporto di lavoro degli altri membri della direzione;
+- j. sorveglia la direzione e provvede a un sistema di controllo interno e di gestione del rischio;
+- k. decide l’utilizzazione delle riserve, fatto salvo l’articolo 20.
 
-diligenza e tutelano in buona fede gli interessi dell’Istituto. Il Consiglio d’istituto
-prende i provvedimenti organizzativi necessari per tutelare gli interessi dell’Istituto e
-per evitare i conflitti d’interesse.
-Art. 7
+###### Art. 9 Composizione e nomina della direzione
 
-Indennità dei membri del Consiglio d’istituto
+<sup>1</sup> La direzione è composta dal direttore e da altri membri. È presieduta dal direttore.
 
-Il Consiglio federale stabilisce l’ammontare dell’indennità corrisposta ai membri del
-Consiglio d’istituto. L’articolo 6a della legge del 24 marzo 20004 sul personale
-federale (LPers) è applicabile.
-Art. 8
+<sup>2</sup> Il Consiglio federale decide in merito all’inizio, alla modifica e alla fine del rapporto di lavoro del direttore.
 
-Compiti del Consiglio d’istituto
+###### Art. 10 Compiti della direzione
 
-Il Consiglio d’istituto è il massimo organo direttivo dell’Istituto. Ha i seguenti
-compiti:
+<sup>1</sup>
 
-4
+La direzione è l’organo operativo. Ha in particolare i seguenti compiti:
 
-a.
+- a. è responsabile della gestione dell’Istituto e riferisce regolarmente al Consiglio d’istituto, senza indugio in caso di eventi eccezionali;
+- b. prepara le basi per le decisioni del Consiglio d’istituto;
+- c. emana le decisioni;
+- d. rappresenta l’Istituto verso l’esterno;
+- e. decide in merito all’inizio, alla modifica e alla fine del rapporto di lavoro del personale dell’Istituto, fatti salvi gli articoli 8 lettera i e 9 capoverso 2;
+- f. svolge tutti i compiti che la presente legge non attribuisce ad un altro organo.
 
-provvede all’attuazione degli obiettivi strategici del Consiglio federale, al
-quale riferisce annualmente sul loro adempimento;
+<sup>2</sup> I dettagli sono disciplinati nel regolamento organizzativo.
 
-b.
+<sup>3</sup> Il direttore assiste alle sedute del Consiglio d’istituto con voto consultivo e può presentare proposte. All’occorrenza possono essere coinvolti anche altri collaboratori dell’Istituto.
 
-emana il regolamento di organizzazione;
+###### Art. 11 Ufficio di revisione
 
-c.
+<sup>1</sup> Il Consiglio federale nomina l’Ufficio di revisione. Può revocarlo.
 
-emana, fatta salva l’approvazione del Consiglio federale, un regolamento del
-personale che disciplina la remunerazione, le prestazioni accessorie e le altre
-condizioni contrattuali;
+<sup>2</sup> La revisione è retta per analogia dalle disposizioni del diritto della società anonima (art. 727 segg. del Codice delle obbligazioni[^5]).
 
-d.
+<sup>3</sup> L’ufficio di revisione riferisce al Consiglio d’istituto e al Consiglio federale sul risultato della sua verifica. Il Consiglio federale può incaricare l’Ufficio di revisione di accertare determinati fatti.
 
-stipula il contratto di affiliazione alla Cassa pensioni della Confederazione
-(PUBLICA), fatta salva l’approvazione del Consiglio federale;
+###### Art. 12 Diritto del personale
 
-e.
+<sup>1</sup> La direzione e il rimanente personale sottostanno alla LPers[^6].
 
-stabilisce la composizione, la procedura di nomina e l’organizzazione dell’organo paritetico per l’istituto di previdenza;
+<sup>2</sup> L’Istituto è un datore di lavoro ai sensi dell’articolo 3 capoverso 2 LPers.
 
-RS 172.220.1
+###### Art. 13 Cassa pensioni
 
-3
+<sup>1</sup> La direzione e il rimanente personale sono assicurati presso PUBLICA secondo gli articoli 32*a*–32*m* LPers[^7].
 
-941.27
+<sup>2</sup> L’Istituto è un datore di lavoro ai sensi dell’articolo 32*b* capoverso 2 LPers.
 
-Commercio
+# Sezione 4: Finanze
 
-f.
-
-richiede al Consiglio federale le indennità a carico della Confederazione;
-
-g.
-
-redige per ogni anno d’esercizio un rapporto di gestione composto dal conto
-annuale (conto economico, bilancio, allegato) e dal rapporto annuale, lo presenta per approvazione al Consiglio federale prima della pubblicazione e
-allo stesso tempo presenta una proposta sull’impiego di eventuali utili;
-
-h.
-
-approva il programma di ricerca e sviluppo, la pianificazione a medio termine e il bilancio preventivo;
-
-i.
-
-decide, su proposta del direttore, in merito all’inizio, alla modifica e alla fine
-del rapporto di lavoro degli altri membri della direzione;
-
-j.
-
-sorveglia la direzione e provvede a un sistema di controllo interno e di
-gestione del rischio;
-
-k.
-
-decide l’utilizzazione delle riserve, fatto salvo l’articolo 20.
-
-Art. 9
-
-Composizione e nomina della direzione
-
-1 La direzione è composta dal direttore e da altri membri. È presieduta dal direttore.
-2 Il Consiglio federale decide in merito all’inizio, alla modifica e alla fine del rapporto di lavoro del direttore.
-
-Art. 10
-
-Compiti della direzione
-
-1 La direzione è l’organo operativo. Ha in particolare i seguenti compiti:
-
-a.
-
-è responsabile della gestione dell’Istituto e riferisce regolarmente al Consiglio d’istituto, senza indugio in caso di eventi eccezionali;
-
-b.
-
-prepara le basi per le decisioni del Consiglio d’istituto;
-
-c.
-
-emana le decisioni;
-
-d.
-
-rappresenta l’Istituto verso l’esterno;
-
-e.
-
-decide in merito all’inizio, alla modifica e alla fine del rapporto di lavoro del
-personale dell’Istituto, fatti salvi gli articoli 8 lettera i e 9 capoverso 2;
-
-f.
-
-svolge tutti i compiti che la presente legge non attribuisce ad un altro
-organo.
-
-2 I dettagli sono disciplinati nel regolamento organizzativo.
-3 Il direttore assiste alle sedute del Consiglio d’istituto con voto consultivo e può
-
-presentare proposte. All’occorrenza possono essere coinvolti anche altri collaboratori dell’Istituto.
-
-4
-
-Istituto federale di metrologia
-
-Art. 11
-
-941.27
-
-Ufficio di revisione
-
-1 Il Consiglio federale nomina l’Ufficio di revisione. Può revocarlo.
-2 La revisione è retta per analogia dalle disposizioni del diritto della società anonima
-
-(art. 727 segg. del Codice delle obbligazioni5).
-3 L’ufficio di revisione riferisce al Consiglio d’istituto e al Consiglio federale sul
-
-risultato della sua verifica. Il Consiglio federale può incaricare l’Ufficio di revisione
-di accertare determinati fatti.
-Art. 12
-
-Diritto del personale
-
-1 La direzione e il rimanente personale sottostanno alla LPers6.
-2 L’Istituto è un datore di lavoro ai sensi dell’articolo 3 capoverso 2 LPers.
-
-Art. 13
-
-Cassa pensioni
-
-1 La direzione e il rimanente personale sono assicurati presso PUBLICA secondo gli
-
-articoli 32a–32m LPers7.
-2 L’Istituto è un datore di lavoro ai sensi dell’articolo 32b capoverso 2 LPers.
-
-Sezione 4: Finanze
-Art. 14
-
-Finanziamento
+###### Art. 14 Finanziamento
 
 L’Istituto finanzia le proprie attività mediante:
-a.
 
-emolumenti;
+- a. emolumenti;
+- b. indennità della Confederazione;
+- c. mezzi di terzi.
 
-b.
-
-indennità della Confederazione;
-
-c.
-
-mezzi di terzi.
-
-Art. 15
-
-Emolumenti
+###### Art. 15 Emolumenti
 
 L’Istituto riscuote emolumenti per le sue decisioni e prestazioni.
-Art. 16
 
-Indennità della Confederazione
+###### Art. 16 Indennità della Confederazione
 
-La Confederazione accorda annualmente all’Istituto indennità per i compiti di cui
-all’articolo 3 capoverso 2 lettere a–h e capoversi 3–5.
+La Confederazione accorda annualmente all’Istituto indennità per i compiti di cui all’articolo 3 capoverso 2 lettere a–h e capoversi 3–5.
 
-5
-6
-7
+###### Art. 17 Mezzi di terzi
 
-RS 220
-RS 172.220.1
-RS 172.220.1
+<sup>1</sup> L’Istituto può accettare mezzi da parte di terzi per quanto compatibile con la sua autonomia, i suoi compiti e obiettivi.
 
-5
+<sup>2</sup>
 
-941.27
-Art. 17
+L’Istituto si procura mezzi provenienti da terzi in particolare mediante:
 
-Commercio
+- a. entrate risultanti dalle prestazioni commerciali di cui all’articolo 25;
+- b. contributi dai programmi di ricerca.
 
-Mezzi di terzi
+###### Art. 18 Tesoreria
 
-1 L’Istituto può accettare mezzi da parte di terzi per quanto compatibile con la sua
+<sup>1</sup> L’Amministrazione federale delle finanze (AFF) gestisce le liquidità dell’Istituto nell’ambito della sua tesoreria centrale.
 
-autonomia, i suoi compiti e obiettivi.
-2 L’Istituto si procura mezzi provenienti da terzi in particolare mediante:
+<sup>2</sup> Essa concede all’Istituto prestiti a condizioni di mercato per garantirne la solvibilità necessaria allo svolgimento dei suoi compiti.
 
-a.
+<sup>3</sup> I dettagli sono disciplinati in una convenzione tra l’Istituto e l’AFF.
 
-entrate risultanti dalle prestazioni commerciali di cui all’articolo 25;
+###### Art. 19 Presentazione dei conti
 
-b.
+<sup>1</sup> La presentazione dei conti ha lo scopo di esporre in modo completo la situazione reale inerente al patrimonio, alle finanze e ai ricavi dell’Istituto.
 
-contributi dai programmi di ricerca.
+<sup>2</sup> La presentazione dei conti è retta dai principi dell’essenzialità, della completezza, della comprensibilità, della chiarezza, della continuità e dell’espressione al lordo e si fonda su norme generalmente riconosciute.
 
-Art. 18
+<sup>3</sup> Le norme di iscrizione a bilancio e di valutazione derivanti dai principi contabili vanno espressamente indicate nell’allegato al conto annuale.
 
-Tesoreria
+<sup>4</sup> La contabilità d’esercizio deve essere impostata in modo da poter documentare spese e ricavi delle singole prestazioni.
 
-1 L’Amministrazione federale delle finanze (AFF) gestisce le liquidità dell’Istituto
+<sup>5</sup> Il Consiglio federale può emanare disposizioni per la presentazione dei conti dell’Istituto.
 
-nell’ambito della sua tesoreria centrale.
-2 Essa concede all’Istituto prestiti a condizioni di mercato per garantirne la solvibi-
+###### Art. 20 Riserve
 
-lità necessaria allo svolgimento dei suoi compiti.
-3 I dettagli sono disciplinati in una convenzione tra l’Istituto e l’AFF.
+Il Consiglio federale può decidere la costituzione di riserve per il finanziamento di investimenti futuri.
 
-Art. 19
+###### Art. 21 Imposte
 
-Presentazione dei conti
+L’Istituto è esente da qualsiasi imposizione fiscale da parte della Confederazione, dei Cantoni e dei Comuni per le sue prestazioni di carattere non commerciale. È fatto salvo il diritto federale concernente:
 
-1 La presentazione dei conti ha lo scopo di esporre in modo completo la situazione
+- a. l’imposta sul valore aggiunto;
+- b. l’imposta preventiva.
 
-reale inerente al patrimonio, alle finanze e ai ricavi dell’Istituto.
-2 La presentazione dei conti è retta dai principi dell’essenzialità, della completezza,
+###### Art. 22 Immobili
 
-della comprensibilità, della chiarezza, della continuità e dell’espressione al lordo e si
-fonda su norme generalmente riconosciute.
-3 Le norme di iscrizione a bilancio e di valutazione derivanti dai principi contabili
+<sup>1</sup> La Confederazione concede all’Istituto l’usufrutto degli immobili che utilizza. Gli immobili rimangono di proprietà della Confederazione che provvede alla loro manutenzione.
 
-vanno espressamente indicate nell’allegato al conto annuale.
-4 La contabilità d’esercizio deve essere impostata in modo da poter documentare
+<sup>2</sup> La Confederazione fattura all’Istituto un’indennità adeguata per l’utilizzo degli immobili.
 
-spese e ricavi delle singole prestazioni.
-5 Il
+<sup>3</sup> La costituzione dell’usufrutto e i dettagli relativi all’utilizzo degli immobili sono disciplinati in un contratto di diritto pubblico tra la Confederazione e l’Istituto.
 
-Consiglio federale può emanare disposizioni per la presentazione dei conti
-dell’Istituto.
-Art. 20
+# Sezione 5: Tutela degli interessi della Confederazione
 
-Riserve
-
-Il Consiglio federale può decidere la costituzione di riserve per il finanziamento di
-investimenti futuri.
-Art. 21
-
-Imposte
-
-L’Istituto è esente da qualsiasi imposizione fiscale da parte della Confederazione,
-dei Cantoni e dei Comuni per le sue prestazioni di carattere non commerciale. È
-fatto salvo il diritto federale concernente:
-
-6
-
-a.
-
-l’imposta sul valore aggiunto;
-
-b.
-
-l’imposta preventiva.
-
-Istituto federale di metrologia
-
-Art. 22
-
-941.27
-
-Immobili
-
-1 La Confederazione concede all’Istituto l’usufrutto degli immobili che utilizza. Gli
-
-immobili rimangono di proprietà della Confederazione che provvede alla loro manutenzione.
-2 La Confederazione fattura all’Istituto un’indennità adeguata per l’utilizzo degli
-
-immobili.
-3 La costituzione dell’usufrutto e i dettagli relativi all’utilizzo degli immobili sono
-
-disciplinati in un contratto di diritto pubblico tra la Confederazione e l’Istituto.
-
-Sezione 5: Tutela degli interessi della Confederazione
-Art. 23
-
-Obiettivi strategici
+###### Art. 23 Obiettivi strategici
 
 Il Consiglio federale fissa ogni quattro anni in modo vincolante gli obiettivi strategici dell’Istituto. Provvede affinché il Consiglio d’istituto sia previamente sentito.
-Art. 24
 
-Vigilanza
+###### Art. 24 Vigilanza
 
-1 L’Istituto sottostà alla vigilanza del Consiglio federale.
-2 Il Consiglio federale esercita la sua funzione di vigilanza e di controllo in parti-
+<sup>1</sup> L’Istituto sottostà alla vigilanza del Consiglio federale.
 
-colare:
-a.
+<sup>2</sup>
 
-nominando e revocando il presidente e gli altri membri del Consiglio
-d’istituto;
+Il Consiglio federale esercita la sua funzione di vigilanza e di controllo in particolare:
 
-b.
+- a. nominando e revocando il presidente e gli altri membri del Consiglio d’istituto;
+- b. decidendo in merito all’inizio, alla modifica e alla fine del rapporto di lavoro del direttore;
+- c. nominando e revocando l’ufficio di revisione;
+- d. approvando l’ordinanza sul personale e il contratto di affiliazione a PUBLICA;
+- e. approvando il rapporto di gestione e decidendo in merito all’impiego di eventuali utili;
+- f. dando il discarico al Consiglio d’istituto;
+- g. verificando annualmente il raggiungimento degli obiettivi strategici.
 
-decidendo in merito all’inizio, alla modifica e alla fine del rapporto di lavoro
-del direttore;
+<sup>3</sup> Il Consiglio federale ha il diritto di visionare i documenti commerciali e di informarsi sull’attività dell’Istituto.
 
-c.
+<sup>4</sup> Sono fatte salve le attribuzioni legali del Controllo federale delle finanze e l’alta vigilanza del Parlamento.
 
-nominando e revocando l’ufficio di revisione;
+# Sezione 6: Prestazioni commerciali
 
-d.
+###### Art. 25
 
-approvando l’ordinanza sul personale e il contratto di affiliazione a
-PUBLICA;
+<sup>1</sup>
 
-e.
+L’Istituto può fornire prestazioni commerciali a terzi se queste:
 
-approvando il rapporto di gestione e decidendo in merito all’impiego di
-eventuali utili;
+- a. sono strettamente correlate ai compiti principali;
+- b. non pregiudicano l’adempimento dei compiti principali; e
+- c. non richiedono considerevoli risorse materiali e di personale supplementari.
 
-f.
+<sup>2</sup>
 
-dando il discarico al Consiglio d’istituto;
+Esso può in particolare:
 
-g.
+- a. fornire consulenze e perizie;
+- b. mettere a disposizione di terzi strumenti di misurazione, edifici o immobili, o conferire loro diritti sugli stessi.
 
-verificando annualmente il raggiungimento degli obiettivi strategici.
+<sup>3</sup> Per le sue prestazioni commerciali l’Istituto deve fissare prezzi che consentano almeno di coprire i costi e impostare la contabilità aziendale in modo da poter documentare spese e ricavi delle singole prestazioni. Il sovvenzionamento trasversale delle prestazioni commerciali non è consentito.
 
-3 Il Consiglio federale ha il diritto di visionare i documenti commerciali e di infor-
+<sup>4</sup> Per quanto riguarda le prestazioni commerciali, l’Istituto sottostà alle stesse norme applicabili agli offerenti privati.
 
-marsi sull’attività dell’Istituto.
-4 Sono fatte salve le attribuzioni legali del Controllo federale delle finanze e l’alta
+# Sezione 7: Disposizioni finali
 
-vigilanza del Parlamento.
-
-7
-
-941.27
-
-Commercio
-
-Sezione 6: Prestazioni commerciali
-Art. 25
-1 L’Istituto può fornire prestazioni commerciali a terzi se queste:
-
-a.
-
-sono strettamente correlate ai compiti principali;
-
-b.
-
-non pregiudicano l’adempimento dei compiti principali; e
-
-c.
-
-non richiedono considerevoli risorse materiali e di personale supplementari.
-
-2 Esso può in particolare:
-
-a.
-
-fornire consulenze e perizie;
-
-b.
-
-mettere a disposizione di terzi strumenti di misurazione, edifici o immobili,
-o conferire loro diritti sugli stessi.
-
-3 Per le sue prestazioni commerciali l’Istituto deve fissare prezzi che consentano
-
-almeno di coprire i costi e impostare la contabilità aziendale in modo da poter
-documentare spese e ricavi delle singole prestazioni. Il sovvenzionamento trasversale delle prestazioni commerciali non è consentito.
-4 Per quanto riguarda le prestazioni commerciali, l’Istituto sottostà alle stesse norme
-
-applicabili agli offerenti privati.
-
-Sezione 7: Disposizioni finali
-Art. 26
-
-Modifica del diritto vigente
+###### Art. 26 Modifica del diritto vigente
 
 Le leggi federali qui appresso sono modificate come segue:
-...8
-Art. 27
 
-Trasferimento di diritti e obblighi
+...[^8]
 
-1 Il Consiglio federale determina il momento in cui l’Istituto acquisisce la persona-
+###### Art. 27 Trasferimento di diritti e obblighi
 
-lità giuridica. A partire da tale momento l’Istituto subentra all’Ufficio federale di
-metrologia; subentra nei rapporti giuridici in vigore fino a quel momento e, se
-necessario, li ridefinisce.
-2 Il Consiglio federale specifica i diritti, gli obblighi e i valori trasferiti all’Istituto e
+<sup>1</sup> Il Consiglio federale determina il momento in cui l’Istituto acquisisce la personalità giuridica. A partire da tale momento l’Istituto subentra all’Ufficio federale di metrologia; subentra nei rapporti giuridici in vigore fino a quel momento e, se necessario, li ridefinisce.
 
-approva il relativo inventario. Determina il momento in cui il trasferimento ha
-efficacia giuridica e approva il bilancio d’apertura.
-3 Il Consiglio federale prende tutte le ulteriori misure necessarie al trasferimento,
-emana le disposizioni del caso e adotta le relative decisioni. Può segnatamente
-mettere a disposizione dell’Istituto i crediti e le prestazioni preventivati per l’Ufficio
-federale di metrologia nel bilancio della Confederazione se all’entrata in vigore della
+<sup>2</sup> Il Consiglio federale specifica i diritti, gli obblighi e i valori trasferiti all’Istituto e approva il relativo inventario. Determina il momento in cui il trasferimento ha efficacia giuridica e approva il bilancio d’apertura.
 
-8
+<sup>3</sup> Il Consiglio federale prende tutte le ulteriori misure necessarie al trasferimento, emana le disposizioni del caso e adotta le relative decisioni. Può segnatamente mettere a disposizione dell’Istituto i crediti e le prestazioni preventivati per l’Ufficio federale di metrologia nel bilancio della Confederazione se all’entrata in vigore della presente legge non sono ancora disponibili i mezzi necessari all’adempimento dei compiti dell’Istituto.
 
-8
+<sup>4</sup> Le iscrizioni nel registro fondiario, nel registro di commercio e in altri registri pubblici in relazione alla costituzione dell’Istituto sono esenti da tasse e imposte .
 
-Le modifiche possono essere consultate alla RU 2011 6515.
+<sup>5</sup> L’AFF può concedere all’Istituto prestiti per la sua costituzione conformemente all’articolo 18 capoverso 2.
 
-Istituto federale di metrologia
+<sup>6</sup> Le disposizioni della legge del 3 ottobre 2003[^9] sulle fusioni non sono applicabili alla costituzione dell’Istituto.
 
-941.27
+###### Art. 28 Trasferimento dei rapporti di lavoro
 
-presente legge non sono ancora disponibili i mezzi necessari all’adempimento dei
-compiti dell’Istituto.
-4 Le iscrizioni nel registro fondiario, nel registro di commercio e in altri registri
+<sup>1</sup> Dal momento in cui l’Istituto acquisisce la personalità giuridica, i rapporti di lavoro del personale dell’Ufficio federale di metrologia sono trasferiti all’Istituto e sottostanno al diritto in materia di personale di quest’ultimo. È fatta salva la nomina dei membri della direzione (art. 8 lett. i e 9 cpv. 2).
 
-pubblici in relazione alla costituzione dell’Istituto sono esenti da tasse e imposte .
-5 L’AFF può concedere all’Istituto prestiti per la sua costituzione conformemente
+<sup>2</sup> Non sussiste alcun diritto a mantenere la funzione, l’ambito di attività o l’unità organizzativa. Sussiste invece il diritto al mantenimento dell’attuale stipendio per un periodo di un anno, a condizione che sussista un rapporto di lavoro e non sia prevista una riduzione dello stipendio sulla base della valutazione del personale.
 
-all’articolo 18 capoverso 2.
-6 Le disposizioni della legge del 3 ottobre 20039 sulle fusioni non sono applicabili
+###### Art. 29 Datore di lavoro competente
 
-alla costituzione dell’Istituto.
-Art. 28
+<sup>1</sup>
 
-Trasferimento dei rapporti di lavoro
+L’Istituto è il datore di lavoro competente per i beneficiari di rendite:
 
-1 Dal momento in cui l’Istituto acquisisce la personalità giuridica, i rapporti di
+- a. che dipendono dall’Ufficio federale di metrologia; e
+- b. la cui rendita di vecchiaia, d’invalidità o per superstiti della previdenza professionale versata da PUBLICA abbia iniziato a decorrere prima dell’entrata in vigore della presente legge.
 
-lavoro del personale dell’Ufficio federale di metrologia sono trasferiti all’Istituto e
-sottostanno al diritto in materia di personale di quest’ultimo. È fatta salva la nomina
-dei membri della direzione (art. 8 lett. i e 9 cpv. 2).
-2 Non sussiste alcun diritto a mantenere la funzione, l’ambito di attività o l’unità
-organizzativa. Sussiste invece il diritto al mantenimento dell’attuale stipendio per un
-periodo di un anno, a condizione che sussista un rapporto di lavoro e non sia prevista
-una riduzione dello stipendio sulla base della valutazione del personale.
+<sup>2</sup> L’Istituto è il datore di lavoro competente anche se la rendita d’invalidità inizia a decorrere dopo l’entrata in vigore della presente legge, ma l’incapacità al lavoro all’origine della stessa è sopravvenuta prima dell’entrata in vigore della legge.
 
-Art. 29
+###### Art. 30 Referendum ed entrata in vigore
 
-Datore di lavoro competente
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-1 L’Istituto è il datore di lavoro competente per i beneficiari di rendite:
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-a.
+Data dell’entrata in vigore[^10]: 1<sup>°</sup> gennaio 2013<br>Art. 5‒13, 18 cpv. 3, 19, 22 cpv. 3, 23, 24 e 27: 1<sup>°</sup> gennaio 2012.
 
-che dipendono dall’Ufficio federale di metrologia; e
-
-b.
-
-la cui rendita di vecchiaia, d’invalidità o per superstiti della previdenza professionale versata da PUBLICA abbia iniziato a decorrere prima dell’entrata
-in vigore della presente legge.
-
-2 L’Istituto è il datore di lavoro competente anche se la rendita d’invalidità inizia a
-
-decorrere dopo l’entrata in vigore della presente legge, ma l’incapacità al lavoro
-all’origine della stessa è sopravvenuta prima dell’entrata in vigore della legge.
-Art. 30
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore10: 1° gennaio 2013
-Art. 5‒13, 18 cpv. 3, 19, 22 cpv. 3, 23, 24 e 27: 1° gennaio 2012.
-
-9
-10
-
-RS 221.301
-DCF del 16 dic. 2011
-
-9
-
-941.27
-
-10
-
-Commercio
+[^1]: RS 101
+[^2]: FF 2010 7073
+[^3]: RS 941.20; FF 2011 4357
+[^4]: RS 172.220.1
+[^5]: RS 220
+[^6]: RS 172.220.1
+[^7]: RS 172.220.1
+[^8]: Le modifiche possono essere consultate alla RU 2011 6515.
+[^9]: RS 221.301
+[^10]: DCF del 16 dic. 2011
