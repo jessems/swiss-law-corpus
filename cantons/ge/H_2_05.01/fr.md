@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170407/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/170410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ intéressés.
 Art. 6 Composition
 1 Cette commission est composée d'un représentant de chacune des fédérations, associations ou organisations intéressées à l'aménagement des rives du lac dont la liste est dressée
 par le département. (4)
-2 Les membres titulaires et suppléants sont nommés par le département sur proposition des organisations concernées.
+2 Les membres titulaires et suppléants sont nommés, par voie d'arrêté, par le Conseil d'Etat, sur proposition des organisations concernées. (9)
 3 Le chef du département ou des représentants désignés par lui, assiste, avec voix consultative, aux séances de la commission.
 Art. 7 Bureau et secrétariat
 1 Au début de chaque année, mais au plus tard en mars, la commission est convoquée en assemblée générale pour élire son bureau formé du président, du vice-président et de 3
@@ -114,7 +114,8 @@ d'amarrage et ne pas créer de gêne à la navigation.
 2 Les utilisateurs veillent au bon état de leur matériel et signalent au service (1) les défectuosités qu'ils pourraient constater sur le matériel d'amarrage fourni par l'Etat.
 Art. 15 Pare-battages
 1 Les bateaux amarrés doivent être équipés de pare-battages en nombre suffisant et de dimensions en rapport avec celles des embarcations. L'usage de pneus comme pare-battages
-est interdit.2 Les pare-battages doivent assurer une réelle protection avec les embarcations voisines.
+est interdit.
+2 Les pare-battages doivent assurer une réelle protection avec les embarcations voisines.
 Art. 16 Usage et entretien des places d’amarrage et des places à terre (2)
 1 Les détenteurs de bateaux doivent maintenir en parfait état de propreté les emplacements qu'ils sont autorisés à occuper à terre. Ils veillent à ne pas polluer les eaux.
 2 Les bateaux au bénéfice d'une place à terre doivent être entreposés sur un ber ou une remorque prévue à cet effet. Les bers et remorques doivent être maintenus en parfait état
@@ -144,51 +145,61 @@ Art. 18(2) Hivernage
 3 Les places d'hivernage sont soumises à la redevance prévue à l'article 19, lettre e.
 4 Le service a le droit de déplacer les bateaux pendant la période d'hivernage, pour des motifs d'organisation des quais ou de sécurité notamment.
 Art. 19(6) Redevances
-1 Pour l'adaptation en 2011, le niveau de l'indice s'élève à 104,1 points.
-2 Les montants indexés (TVA comprise) s'élèvent à :
-a) place d'amarrage sur le lac, par m 2 (longueur x largeur du bateau) et par an
+1 Pour l'adaptation en 2013, le niveau de l'indice s'élève à 103,8 points. (10)
+2 Les montants indexés (TVA non comprise) s'élèvent à :
+a) place d'amarrage sur le lac, par m 2 (longueur x largeur du bateau, selon le permis de navigation) et par an
 
-39 F
+43 F
 
 b) place d'amarrage sur les cours d'eau, par an
 
-137 F
+127 F
 
 c) chaînes et corps-morts fournis et placés par l'Etat, par an
 
-409 F
+378 F
 
-d) chaînes et corps-morts, ainsi que tout autre point d'amarrage, fournis et placés par un particulier, par an 206 F
+d) chaînes et corps-morts, ainsi que tout autre point d'amarrage, fournis et placés par un particulier, par an
+
+190 F
+
 e) place à terre
 
-275 F
+254 F
 
 f) râtelier planche à voile, par an
 
-75 F
+69 F
 
 g) râtelier planche à voile avec casier, par an
 
-137 F
+127 F
 
 h) râtelier youyou, par an
 
-111 F
+103 F
 
 i) place de travail (dépôt provisoire), durée limitée à 3 semaines,
 par semaine (du lundi au dimanche)
 
-76 F
+70 F
+
+j) place pour annexe à l'eau, par an
+
+127 F
+
+k) place d'amarrage sur le lac, à usage des professionnels, par m 2 (longueur x largeur de la place) et par an 43 F(10)
+3 Le montant fixé à l'alinéa 2, lettre e, est majoré de 50% pour les bateaux ayant plusieurs coques, dont la largeur excède 2,50 m. (9)
 
 Chapitre V Conducteurs et bateaux
 Art. 20 Navigateurs de passage
 1 Sont considérés de passage les navigateurs qui s’arrêtent sur une place visiteur, pour y séjourner une nuitée au moins à bord de leur bateau.
+
 2 Ils doivent s’annoncer immédiatement au service (1) ou à toute autre personne désignée par l’autorité.
-3 Un navigateur de passage ne peut séjourner plus de trois nuitées par mois dans les ports disposant de places pour les visiteurs.
+3 Un navigateur de passage ne peut séjourner plus de 3 nuitées par mois dans les ports disposant de places pour les visiteurs.
 Art. 21 Interdiction de monter sur les bateaux
 1 Il est interdit à toute personne non autorisée par le propriétaire ou le détenteur de monter à bord du bateau d’autrui, de le déplacer ou de le détacher, si ce n’est pour porter secours.
 2 Les services officiels peuvent cependant monter à bord ou déplacer une embarcation dans le cadre de leurs fonctions.
-
 Art. 22 Entretien des bateaux
 1 Les bateaux dont le détenteur est au bénéfice d'une autorisation d'amarrage ou de dépôt sur le domaine public doivent être maintenus en permanence en parfait état d’entretien et de
 propreté.
@@ -259,6 +270,7 @@ amendes, ainsi que les bordereaux y relatifs sont assimilés à des jugements ex
 1889.
 
 Chapitre IX Dispositions finales et transitoires
+
 Art. 39 Clause abrogatoire
 Sont abrogés :
 a) le règlement d’application de la loi sur la navigation dans les eaux genevoises, du 14 juin 1993;
@@ -294,6 +306,8 @@ Entrée en vigueur
 19.10.2011
 29.02.2012
 03.09.2012
+05.09.2012
+10.04.2013
 
 29.01.2009
 01.06.2010
@@ -301,6 +315,8 @@ Entrée en vigueur
 01.01.2011
 07.03.2012
 03.09.2012
+01.01.2013
+01.01.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2, 11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2, 13/4, 14/2, 17/1, 20/2, 25/2, 29)
@@ -314,3 +330,5 @@ n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h, 16 (note), 16/2, 18, 19/a
 6. n.t. : 19
 7. n. :11/5; n.t. : 3/2, 12/1a
 8. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2 phr. 1, 3 (note), 3/1 phr. 1, 31, 32/1, 34/1)
+9. n. : 19/2j, 19/2k, 19/3; n.t. : 6/2, 19/2a
+10. n.t. : 19/1, 19/2
