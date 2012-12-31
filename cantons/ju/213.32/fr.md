@@ -1,1046 +1,564 @@
 ---
 jurisdiction: "JU"
 number: "213.32"
-title: "Loi sur les mesures d'assistance et la privation de liberté"
+title: "Loi sur les mesures et le placement à des fins d'assistance"
 lang: "fr"
-version: "2007-04-01"
-source: "https://www.lexfind.ch/tolv/46321/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/46324/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8668"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-213.32
+Loi sur les mesures et le placement à des fins d'assistance[^1]
 
-Loi
-sur les mesures d'assistance et la privation de liberté
 du 24 octobre 1985
 
 Le Parlement de la République et Canton du Jura,
-vu l'article 52 du titre final du Code civil suisse (CC)1),
-vu les articles 18, alinéas 1 et 2, 24 et 25 de la Constitution cantonale2),
+
+vu l'article 52 du titre final du Code civil suisse (CC)[^2],
+
+vu les articles 18, alinéas 1 et 2, 24 et 25 de la Constitution cantonale[^3],
+
 arrête :
 
-CHAPITRE PREMIER : Champ d'application et dispositions générales
-SECTION 1 : Champ d'application
-But
+# CHAPITRE PREMIER : Champ d'application et dispositions générales
 
-Article premier 1 La présente loi a pour but de régler l'application des
-dispositions fédérales concernant la privation de liberté à des fins d'assistance
-(art. 397a et suivants CC1)).
-2
+## SECTION 1 : Champ d'application
 
-Elle fixe en outre les conditions dans lesquelles peuvent être ordonnées des
-mesures préalables destinées à éviter une privation de liberté à des fins
-d'assistance.
-Personnes
-assujetties
+###### Article premier[^4] But
 
-Art. 2 Sont assujetties à la présente loi toutes les personnes majeures ou
-interdites; les dispositions de la présente loi, à l'exception du chapitre II et des
-articles 52 à 54, sont également applicables aux mineurs.
+<sup>1</sup> La présente loi a pour but de régler l'application des dispositions fédérales concernant le placement à des fins d'assistance (art. 426 et suivants CC[^2]).
 
-Rapport avec le
-droit pénal
+<sup>2</sup> Elle fixe en outre les conditions dans lesquelles peuvent être ordonnées des mesures préalables destinées à éviter un placement à des fins d'assistance.
 
-Art. 3 La présente loi n'est pas applicable aux mesures privatives de liberté
-découlant du droit pénal ou de la procédure pénale, y compris les dispositions
-applicables aux mineurs délinquants.
+###### Art. 2[^4] Personnes assujetties
 
-Maintien de la
-sécurité et de
-l'ordre publics
+Les dispositions de la présente loi s'appliquent aux personnes adultes et, à l'exception du chapitre II et des articles 52 à 54, aux mineurs.
 
-Art. 4 Les privations de liberté ordonnées pour maintenir la sécurité et l'ordre
-publics ne tombent pas sous le coup des dispositions de la présente loi.
+###### Art. 3 Rapport avec le droit pénal
 
-Mesures
-ordonnées par le
-juge civil
+La présente loi n'est pas applicable aux mesures privatives de liberté découlant du droit pénal ou de la procédure pénale, y compris les dispositions applicables aux mineurs délinquants.
 
-Art. 5 Demeurent réservées les mesures à prendre envers des enfants
-mineurs par le juge civil.
+###### Art. 4 Maintien de la sécurité et de l'ordre publics
 
-1
+Les privations de liberté ordonnées pour maintenir la sécurité et l'ordre publics ne tombent pas sous le coup des dispositions de la présente loi.
 
-213.32
+###### Art. 5 Mesures ordonnées par le juge civil
 
-Mesures
-tutélaires
+Demeurent réservées les mesures à prendre envers des enfants mineurs par le juge civil.
 
-Art. 6 Est également réservée aux autorités de tutelle la possibilité de
-prendre des mesures autres que celles prévues par la présente loi,
-conformément aux dispositions du Code civil suisse.
-SECTION 2 : Dispositions générales
+###### Art. 6[^4] Mesures de protection
 
-Principe
+Est également réservée à l'autorité de protection de l'enfant et de l'adulte la possibilité de prendre des mesures autres que celles prévues par la présente loi, conformément aux dispositions du Code civil suisse[^2].
 
-Art. 7 1 L'autorité veille à l'application stricte du principe de proportionnalité
-en s'abstenant notamment d'ordonner une mesure sévère si une mesure plus
-légère est suffisante.
-2
+## SECTION 2 : Dispositions générales
 
-L'autorité s'assure la collaboration des proches et des services publics et
-privés qui se sont occupés de la personne en cause.
+###### Art. 7 Principe
 
-Ouverture
-d'office de la
-procédure
+<sup>1</sup> L'autorité veille à l'application stricte du principe de proportionnalité en s'abstenant notamment d'ordonner une mesure sévère si une mesure plus légère est suffisante.
 
-Art. 8 Dès qu'elle a connaissance d'un cas nécessitant des mesures au sens
-de la présente loi, l'autorité ouvre la procédure.
+<sup>2</sup> L'autorité s'assure la collaboration des proches et des services publics et privés qui se sont occupés de la personne en cause.
 
-Intervention de
-tiers
+###### Art. 8 Ouverture d'office de la procédure
 
-Art. 9 1 Les autorités judiciaires et administratives peuvent annoncer à
-l'autorité compétente les cas nécessitant la prise de mesures au sens de la
-présente loi et dont elles ont connaissance dans l'exercice de leurs tâches;
-cette faculté appartient également aux personnes soumises au secret
-professionnel.
-2
+Dès qu'elle a connaissance d'un cas nécessitant des mesures au sens de la présente loi, l'autorité ouvre la procédure.
 
-Toute personne ou organisation a le droit de signaler à l'autorité compétente
-les cas nécessitant des mesures au sens de la présente loi.
+###### Art. 9 Intervention de tiers
 
-3
+<sup>1</sup> Les autorités judiciaires et administratives peuvent annoncer à l'autorité les cas nécessitant la prise de mesures au sens de la présente loi et dont elles ont connaissance dans l'exercice de leurs tâches. Cette faculté appartient également aux personnes soumises au secret professionnel; elles doivent préalablement se faire délier dudit secret.[^4]
 
-Demeure réservée l'obligation de dénoncer de tels cas prévue par des
-dispositions légales particulières.
-Instruction
+<sup>2</sup> Toute personne ou organisation a le droit de signaler à l'autorité les cas nécessitant des mesures au sens de la présente loi.[^4]
 
-Art. 10 1 L'autorité établit les faits d'office.
-2
+<sup>3</sup> Demeure réservée l'obligation de dénoncer de tels cas prévue par des dispositions légales particulières.
 
-Elle entend l'intéressé en personne, pour autant que son état le permette;
-les déclarations sont consignées dans un procès-verbal.
+###### Art. 10 Instruction
 
-3
+<sup>1</sup> L'autorité établit les faits d'office.
 
-L'autorité demande, en règle générale, des renseignements et rapports aux
-proches ainsi qu'aux services publics et privés qui se sont occupés de
-l'intéressé.
+<sup>2</sup> Elle entend l'intéressé en personne, pour autant que son état le permette; les déclarations sont consignées dans un procès-verbal.
 
-Mandat
-d'amener
+<sup>3</sup> L'autorité demande, en règle générale, des renseignements et rapports aux proches ainsi qu'aux services publics et privés qui se sont occupés de l'intéressé.
 
-Art. 11 1 Si, sans excuse valable, l'intéressé ne donne pas suite à une
-convocation de l'autorité, il peut faire l'objet d'un mandat d'amener.
+###### Art. 11 Mandat d'amener
 
-2
+<sup>1</sup> Si, sans excuse valable, l'intéressé ne donne pas suite à une convocation de l'autorité, il peut faire l'objet d'un mandat d'amener.
 
-213.32
+<sup>2</sup> Dans ce cas, les dispositions du Code de procédure pénale suisse[^5] sont applicables par analogie.[^4]
 
-2
+###### Art. 12 Défense d'office
 
-Dans ce cas, les dispositions du Code de procédure pénale3) sont
-applicables par analogie.
-Défense d'office
+En cas de nécessité, l'autorité procure d'office un avocat à la personne faisant l'objet de la procédure de placement à des fins d'assistance. Le mandataire désigné est rémunéré selon les normes applicables à l'assistance judiciaire gratuite.[^4]
 
-Art. 12 En cas de besoin, l'autorité procure d'office un avocat à la personne
-faisant l'objet de la procédure de privation de liberté; pour le surplus, sont
-applicables par analogie les dispositions du Code de procédure pénale sur la
-défense d'office.
+###### Art. 13 Représentation
 
-Représentation
+La personne en cause peut se faire représenter dans toutes les phases de la procédure par l'un de ses proches, par une personne de confiance ou par un avocat.[^4]
 
-Art. 13 La personne en cause peut se faire représenter dans toutes les
-phases de la procédure par l'un de ses proches ou par un avocat.
+###### Art. 14 Notification de la décision
 
-Notification de la
-décision
+<sup>1</sup> La décision, qui contient notamment les motifs justifiant la mesure prise, est communiquée par écrit à l'intéressé et, le cas échéant, à son mandataire, à son représentant légal et à la personne de confiance.[^4]
 
-Art. 14 1 La décision, qui contient notamment les motifs justifiant la mesure
-prise, est communiquée par écrit à l'intéressé, le cas échéant à son
-mandataire et à son représentant légal.
-2
+<sup>2</sup> A moins que cela ne porte préjudice à l'intéressé, le dispositif de la décision est également communiqué à l'un de ses proches.
 
-A moins que cela ne porte préjudice à l'intéressé, le dispositif de la décision
-est également communiqué à l'un de ses proches.
-3
+<sup>3</sup> La décision indique clairement les voies de droit (art. 56 et suivants).
 
-La décision indique clairement les voies de droit (art. 56 et suivants).
+###### Art. 15[^4] Information des autorités de prévoyance sociale
 
-Information des
-autorités de
-prévoyance
-sociale
+Lorsque l'autorité prononce un placement à des fins d'assistance, elle en informe en temps utile l'autorité compétente si des mesures doivent être prises envers les personnes dont l'intéressé a la charge ou concernant ses biens.
 
-Art. 15 Lorsque l'autorité prononce une mesure privative de liberté, elle en
-informe en temps utile l'autorité compétente si des mesures doivent être
-prises envers les personnes dont l'intéressé a la charge ou concernant ses
-biens.
+###### Art. 16[^4] Information de l'autorité de protection de l'enfant et de l'adulte du domicile
 
-Information de
-l'autorité de
-tutelle du
-domicile
+L'autorité de protection de l'enfant et de l'adulte du lieu de résidence de la personne en cause ou le médecin informe sans délai l'autorité de protection de l'enfant et de l'adulte du domicile des mesures prises ou qui paraissent devoir être prises en vertu de la présente loi.
 
-Art. 16 1 L'autorité de tutelle du lieu de résidence de la personne en cause, le
-tuteur ou le médecin informe sans délai l'autorité de tutelle du domicile des
-mesures prises ou qui paraissent devoir être prises en vertu de la présente
-loi.
-2
+###### Art. 17 Dispositions de procédure complémentaires
 
-Si l'autorité de tutelle du domicile se trouve dans un autre canton ou à
-l'étranger, la communication mentionnée à l'alinéa 1 ci-dessus doit être faite
-au Département de la Justice4) qui se charge de la transmettre aux autorités
-compétentes.
-Dispositions de
-procédure
-complémentaires
+Sauf disposition contraire de la présente loi, la procédure est réglée par les dispositions du Code de procédure administrative[^6].
 
-Art. 17 Sauf disposition contraire de la présente loi, la procédure est réglée
-par les dispositions du Code de procédure administrative5).
+# CHAPITRE II : Mesures préalables
 
-3
+## SECTION 1 : Définition et types de mesures préalables
 
-213.32
+###### Art. 18[^4] Définition
 
-CHAPITRE II : Mesures préalables
-SECTION 1 : Définition et types de mesures préalables
-Définition
+Sont considérées comme mesures préalables toutes les interventions officielles ou privées faites en faveur d'une personne pour la traiter, la soigner ou l'assister afin de lui éviter un placement à des fins d'assistance.
 
-Art. 18 Sont considérées comme mesures préalables toutes les interventions
-officielles ou privées faites envers une personne pour la traiter, la soigner ou
-l'assister afin de lui éviter une mesure privative de liberté.
+###### Art. 19 Subsidiarité des mesures officielles
 
-Subsidiarité des
-mesures
-officielles
+<sup>1</sup> En règle générale, des mesures préalables officielles ne sont ordonnées que si les dispositions prises par des privés (proches ou organismes d'entraide) se révèlent insuffisantes.
 
-Art. 19 1 En règle générale, des mesures préalables officielles ne sont
-ordonnées que si les dispositions prises par des privés (proches ou
-organismes d'entraide) se révèlent insuffisantes.
-2
+<sup>2</sup> L'autorité ne rend contraignante, par une décision formelle, une mesure préalable que si l'intéressé ne l'accepte pas.
 
-L'autorité ne rend contraignante, par une décision formelle, une mesure
-préalable que si l'intéressé ne l'accepte pas.
-Traitement
-ambulatoire
+###### Art. 20[^4] Traitement ambulatoire
 
-Art. 20 L'autorité compétente, après avoir pris l'avis d'un médecin, peut
-astreindre l'intéressé à suivre un traitement ambulatoire.
+L'autorité, après avoir pris l'avis d'un médecin, peut astreindre l'intéressé à suivre un traitement ambulatoire.
 
-Assistance
+###### Art. 21 Assistance
 
-Art. 21 L'assistance consiste à s'entretenir avec l'intéressé et à l'aider en ce
-qui concerne notamment sa situation personnelle, son logement, son travail et
-l'utilisation de ses moyens d'existence.
+L'assistance consiste à s'entretenir avec l'intéressé et à l'aider en ce qui concerne notamment sa situation personnelle, son logement, son travail et l'utilisation de ses moyens d'existence.
 
-Exécution de
-l'assistance
+###### Art. 22 Exécution de l'assistance
 
-Art. 22 L'assistance est confiée à une personne, à un office ou à un service
-approprié; au besoin, elle est déléguée à des spécialistes.
+L'assistance est confiée à une personne, à un office ou à un service approprié; au besoin, elle est déléguée à des spécialistes.
 
-Avertissement
+###### Art. 23 Avertissement
 
-Art. 23 1 La personne à protéger peut faire l'objet d'un avertissement.
-2
+<sup>1</sup> La personne à protéger peut faire l'objet d'un avertissement.
 
-L'avertissement consiste à attirer l'attention de l'intéressé sur son
-comportement et à lui enjoindre de s'amender.
-3
+<sup>2</sup> L'avertissement consiste à attirer l'attention de l'intéressé sur son comportement et à lui enjoindre de s'amender.
 
-L'intéressé est rendu attentif au fait que d'autres mesures plus sévères
-pourront être ordonnées s'il ne tient pas compte de l'avertissement.
+<sup>3</sup> L'intéressé est rendu attentif au fait que d'autres mesures plus sévères pourront être ordonnées s'il ne tient pas compte de l'avertissement.
 
-4
+<sup>4</sup> En règle générale, l'avertissement est donné verbalement et inscrit dans un procès-verbal contresigné par la personne à laquelle il s'adresse.
 
-En règle générale, l'avertissement est donné verbalement et inscrit dans un
-procès-verbal contresigné par la personne à laquelle il s'adresse.
+###### Art. 24 Interdiction de l'alcool et des auberges
 
-Interdiction de
-l'alcool et des
-auberges
+La personne sujette à l'alcoolisme peut faire l'objet, pour une durée de six mois à deux ans, d'une interdiction de la consommation d'alcool et de la fréquentation des établissements qui débitent des boissons alcooliques.
 
-Art. 24 La personne sujette à l'alcoolisme peut faire l'objet, pour une durée
-de six mois à deux ans, d'une interdiction de la consommation d'alcool et de
-la fréquentation des établissements qui débitent des boissons alcooliques.
+###### Art. 25 Entrée de plein gré en établissement
 
-4
+Si les mesures préalables officielles sont demeurées sans effet, l'autorité invite l'intéressé à entrer de plein gré dans un établissement approprié à son cas; l'intéressé doit donner par écrit son accord à son placement et l'établissement doit être désigné expressément.
 
-213.32
+## SECTION 2 : Autorités compétentes et procédure
 
-Entrée de plein
-gré en
-établissement
+###### Art. 26[^4] Autorité de protection de l'enfant et de l'adulte
 
-Art. 25 Si les mesures préalables officielles sont demeurées sans effet,
-l'autorité invite l'intéressé à entrer de plein gré dans un établissement
-approprié à son cas; l'intéressé doit donner par écrit son accord à son
-placement et l'établissement doit être désigné expressément.
-SECTION 2 : Autorités compétentes et procédure
+Les mesures préalables décrites aux articles 20 à 25 sont prises par l'autorité de protection de l'enfant et de l'adulte.
 
-Compétence de
-l'autorité tutélaire
+###### Art. 27[^7]
 
-Art. 26 1 Les mesures préalables décrites aux articles 20 à 23 et 25 sont
-prises par l'autorité tutélaire du domicile de la personne menacée, en cas
-d'urgence par l'autorité tutélaire du lieu où se trouve la personne en cause.
-2
+###### Art. 28 Mainlevée de la mesure
 
-Compétence du
-Département de
-la Justice
+L'autorité lève la mesure dès que l'état de la personne en cause le permet.
 
-Sont réservées les compétences du tuteur en présence d'un interdit.
+# CHAPITRE III : Placement ou maintien dans un établissement
 
-Art. 27 1 Les mesures décrites aux articles 20 à 23 et 25 sont prises par le
-Département de la Justice en cas de carence manifeste de l'autorité tutélaire
-ou à l'issue d'une procédure de privation de liberté au sens du chapitre III si
-ces mesures semblent préférables à une privation de liberté.
-2
+## SECTION 1 : Conditions de placement et de maintien en établissement
 
-L'interdiction de l'alcool et de la fréquentation des auberges (art. 24) est
-toujours prise par le Département de la Justice.
-Mainlevée de la
-mesure
+###### Art. 29[^4] Principe
 
-Art. 28 L'autorité lève la mesure dès que l'état de la personne en cause le
-permet.
-CHAPITRE III : Placement ou maintien dans un établissement
-SECTION 1 : Conditions de placement et de maintien en établissement
+<sup>1</sup> Le placement ou le maintien de personnes dans un établissement approprié n'est possible que si les conditions des articles 426 et 427 du Code civil suisse[^2] sont remplies.
 
-Principe
+<sup>2</sup> Le placement ou le maintien de mineurs en établissement est autorisé aux conditions de l'article 310 du Code civil suisse[^2].
 
-Art. 29 1 Le placement ou le maintien de personnes majeures ou interdites
-dans un établissement approprié n'est possible que si les conditions de
-l'article 397a du Code civil suisse sont remplies.
-2
+###### Art. 30[^4] Lien avec les mesures préalables
 
-Le placement ou le maintien de mineurs en établissement est autorisé aux
-conditions des articles 307 et 310 du Code civil suisse.
-Lien avec les
-mesures
-préalables
+Le placement à des fins d'assistance ne peut être ordonné que si les mesures préalables décrites au chapitre II ci-dessus ou des mesures de protection se sont révélées ou se révèleraient insuffisantes.
 
-Art. 30 Une privation de liberté à des fins d'assistance ne peut être ordonnée
-que si les mesures préalables décrites au chapitre II ci-dessus ou des
-mesures tutélaires se sont révélées ou se révèleraient insuffisantes.
+## SECTION 2 : Autorités compétentes
 
-5
+###### Art. 31[^4] Autorité de protection de l'enfant et de l'adulte
 
-213.32
+<sup>1</sup> L'autorité de protection de l'enfant et de l'adulte est l'autorité compétente pour prononcer le placement à des fins d'assistance à l'égard des personnes domiciliées dans le Canton.
 
-SECTION 2 : Autorités compétentes
-Département de
-la Justice
+<sup>2</sup> En cas de péril en la demeure, elle est en outre compétente pour prononcer de telles mesures envers toutes les personnes qui se trouvent dans le Canton.
 
-Art. 31 1 Le Département de la Justice est l'autorité compétente pour
-prononcer la privation de liberté à l'égard des personnes majeures ou
-interdites domiciliées dans le Canton.
-2
+###### Art. 32 à 34[^7]
 
-En cas de péril en la demeure, il est en outre compétent pour prononcer de
-telles mesures envers toutes les personnes qui se trouvent dans le Canton.
-Autorité tutélaire
-du domicile
+###### Art. 35[^4] Médecin
 
-Art. 32 L'autorité tutélaire du domicile est compétente pour ordonner la
-privation de liberté à l'égard des mineurs.
+<sup>1</sup> En cas de péril en la demeure ou lorsqu'il doit être opéré à bref délai, le placement à des fins d'assistance peut être ordonné par un médecin autorisé à pratiquer sur le territoire cantonal.
 
-Autorité tutélaire
-de résidence
+<sup>2</sup> Le médecin doit être indépendant de l'établissement dans lequel il place la personne en cause.
 
-Art. 33 1 La compétence d'ordonner la privation de liberté à l'égard d'un
-enfant ou d'un mineur sous tutelle appartient également, en cas de péril en la
-demeure, à l'autorité tutélaire du lieu de résidence.
-2
+## SECTION 3 : Dispositions spéciales de procédure
 
-L'autorité tutélaire de résidence est également compétente pour le
-placement en établissement d'enfants vivant chez des parents nourriciers ou
-hors de la communauté familiale des père et mère.
+###### Art. 36[^4] Expertise
 
-Tuteur
+<sup>1</sup> Le placement ou le maintien dans un établissement d'une personne souffrant de troubles psychiques ou d'une déficience mentale ne peut être ordonné par l'autorité qu'avec le concours d'un expert médical.
 
-Art. 34 Lorsqu'il y a péril en la demeure, la compétence de placer ou de
-retenir dans un établissement l'interdit ou le mineur sous tutelle appartient
-également au tuteur.
+<sup>2</sup> L'autorité sollicite également l'avis d'un expert dans les autres cas lorsque les conditions du placement à des fins d'assistance ne peuvent pas être constatées clairement ou afin de déterminer l'établissement approprié.
 
-Médecin
+<sup>3</sup> Lorsque, pour les besoins de l'expertise, la personne en cause doit être internée, la durée de l'internement sera strictement limitée au temps nécessaire à l'examen; les prescriptions sur le placement à des fins d'assistance sont applicables par analogie.
 
-Art. 35 En cas de péril en la demeure, la privation de liberté peut en outre
-être ordonnée par tout médecin autorisé à pratiquer dans le Canton; ce
-médecin doit être indépendant de l'établissement dans lequel il place la
-personne en cause.
-SECTION 3 : Dispositions spéciales de procédure
+###### Art. 37[^4] Rapport de la commune
 
-Expertise
+Avant de statuer, l'autorité de protection de l'enfant et de l'adulte demande un rapport à la commune de domicile sur la situation personnelle de la personne en cause.
 
-Art. 36 1 Le placement ou le maintien d'un malade psychique dans un
-établissement ne peut être ordonné par l'autorité compétente qu'avec le
-concours d'un expert médical.
-2
+###### Art. 38 Suspension de la procédure
 
-L'autorité sollicite également l'avis d'un expert dans les autres cas lorsque
-les conditions de privation de liberté ne peuvent pas être constatées
-clairement ou afin de déterminer l'établissement approprié.
+<sup>1</sup> L'autorité peut suspendre la procédure de placement lorsqu'elle prend connaissance de l'ouverture d'une procédure pénale pour crime ou délit et que l'intéressé est mis en détention préventive; le cas échéant, le juge pénal est informé.
 
-6
+<sup>2</sup> Si les autorités de justice pénale prononcent une mesure de sûreté, un placement chez des particuliers ou dans un établissement d'éducation ou de traitement ou une peine privative de liberté de six mois au plus sans sursis, la procédure de placement est abandonnée; elle est reprise dans les autres cas, en règle générale, dès l'entrée en force du jugement pénal.[^4]
 
-213.32
+###### Art. 39 Décision
 
-3
+<sup>1</sup> La décision, prise après un examen approfondi de tous les éléments rassemblés durant la procédure, indique notamment le nom et le lieu de l'établissement au cas où le placement à des fins d'assistance est ordonné.[^4]
 
-Lorsque, pour les besoins de l'expertise, la personne en cause doit être
-internée, la durée de l'internement sera strictement limitée au temps
-nécessaire à l'examen; les prescriptions sur la privation de liberté à des fins
-d'assistance sont applicables par analogie.
-Rapport de
-l'autorité tutélaire
+<sup>2</sup> Si l'autorité renonce au placement, elle peut ordonner des mesures préalables au sens des articles 18 et suivants.
 
-Art. 37 Lorsque la décision est prise par le Département de la Justice, ce
-dernier, avant de statuer, est tenu de demander un rapport à l'autorité tutélaire
-sur la situation personnelle de la personne en cause et sur les mesures
-préalables au sens des articles 18 et suivants dont cette personne a fait
-l'objet.
+###### Art. 40 Transfert dans un autre établissement
 
-Suspension de la
-procédure
+S'il s'avère que l'établissement où la mesure est exécutée n'est pas ou plus approprié, l'autorité compétente ordonne le transfert dans un autre établissement pour autant que les conditions du maintien en établissement soient toujours remplies; les dispositions des articles 36 et 39 sont applicables par analogie.
 
-Art. 38 1 L'autorité peut suspendre la procédure de placement lorsqu'elle
-prend connaissance de l'ouverture d'une procédure pénale pour crime ou délit
-et que l'intéressé est mis en détention préventive; le cas échéant, le juge
-pénal est informé.
-2
+###### Art. 41[^4] Mesures provisoires 1. Conditions
 
-Si les autorités de justice pénale prononcent une mesure de sûreté, un
-placement familial ou en maison d'éducation ou une peine privative de liberté
-de six mois au plus sans sursis, la procédure de placement est abandonnée;
-elle est reprise dans les autres cas, en règle générale, dès l'entrée en force
-du jugement pénal.
-Décision
+<sup>1</sup> En cas de péril en la demeure, le placement à des fins d'assistance peut être ordonné à titre provisoire selon les conditions ci-après.
 
-Art. 39 1 La décision, prise après un examen approfondi de tous les éléments
-rassemblés durant la procédure, indique notamment le nom et le lieu de
-l'établissement au cas où la privation de liberté est ordonnée.
-2
+<sup>2</sup> Si l'autorité de protection de l'enfant et de l'adulte n'est pas encore en possession d'une expertise là où elle est requise, elle ordonne le placement sous réserve d'acceptation par l'établissement. En cas de divergence de vues, ce dernier informe immédiatement, avec l'indication des motifs, l'autorité qui a ordonné le placement. Celle-ci confirme ou rapporte sa décision.
 
-Si l'autorité renonce au placement, elle peut ordonner des mesures
-préalables au sens des articles 18 et suivants.
-Transfert dans
-un autre
-établissement
+<sup>3</sup> La décision de placement provisoire peut être notifiée et motivée oralement par l'autorité de protection de l'enfant et de l'adulte ou le médecin qui l'ordonne. L'intéressé doit cependant être informé par écrit de son droit de recourir. La décision est confirmée par écrit dans les quarante-huit heures. Au surplus, l'article 14 est applicable.
 
-Art. 40 S'il s'avère que l'établissement où la mesure est exécutée n'est pas
-ou plus approprié, l'autorité compétente ordonne le transfert dans un autre
-établissement pour autant que les conditions du maintien en établissement
-soient toujours remplies; les dispositions des articles 36 et 39 sont applicables
-par analogie.
+###### Art. 42[^4] 2. Transmission du dossier
 
-Mesures
-provisoires
-1. Conditions
+<sup>1</sup> Lorsque la décision de placement provisoire a été rendue par un médecin, ce dernier la communique dans tous les cas à l'autorité de protection de l'enfant et de l'adulte et lui transmet le dossier y relatif, dans les quarante-huit heures.
 
-Art. 41 1 En cas de péril en la demeure, la privation de liberté peut être
-ordonnée à titre provisoire, selon les conditions ci-après.
+<sup>2</sup> Sauf levée de la mesure dans l'intervalle, l'autorité de protection de l'enfant et de l'adulte ouvre une procédure de placement ordinaire; elle prend contact avec le responsable de l'établissement où la personne est placée pour déterminer si le placement est toujours nécessaire.
 
-7
+<sup>3</sup> L'autorité de protection de l'enfant et de l'adulte rend une décision en procédure ordinaire sur le maintien en établissement dans les six semaines suivant la décision de placement provisoire à des fins d'assistance.
 
-213.32
+<sup>4</sup> Si la décision n'est pas rendue dans ce délai, la décision de placement provisoire devient caduque.
 
-2
+###### Art. 43[^4] 3. Maintien provisoire en établissement
 
-Dans les cas où la décision doit être prise par une des autorités
-mentionnées aux articles 31 à 34 et si l'autorité compétente n'est pas encore
-en possession d'une expertise là où elle est nécessaire (art. 397e, ch. 5, CC),
-la privation de liberté n'est possible que si un certificat médical, établi par un
-médecin autorisé à pratiquer dans le Canton, conclut à la nécessité d'un
-internement immédiat; le certificat médical doit être fondé sur un examen
-médical fait au moment où le cas de péril en la demeure se manifeste.
-3
+<sup>1</sup> Le maintien provisoire en établissement d'une personne entrée de son plein gré qui demande à en sortir peut être décidé par le médecin-chef de l'établissement si elle met gravement en danger sa vie ou son intégrité corporelle ou celles d'autrui.
 
-La décision de privation de liberté provisoire peut être notifiée et motivée
-oralement; l'intéressé doit cependant être informé par écrit de son droit de
-recourir; la décision est confirmée par écrit dans les quarante-huit heures; au
-surplus, l'article 14 est applicable.
+<sup>2</sup> La décision de maintien provisoire peut être notifiée et motivée oralement par l'établissement. L'intéressé doit cependant être informé par écrit de son droit de recourir. La décision est confirmée par écrit dans les quarante-huit heures. Au surplus, l'article 14 est applicable.
 
-4
+<sup>3</sup> La décision est communiquée sans délai à l'autorité de protection de l'enfant et de l'adulte avec le dossier y relatif.
 
-Les alinéas 1 à 3 ci-dessus sont applicables par analogie lorsque la décision
-est prise par un médecin (art. 35).
+<sup>4</sup> Sauf confirmation de la mesure par l'autorité de protection de l'enfant et de l'adulte ou par un médecin indépendant de l'établissement, la décision de maintien provisoire en établissement est valable trois jours au plus.
 
-2. Transmission
-du dossier
+<sup>5</sup> Pour le surplus, l'article 42, alinéas 2 à 4, s'applique par analogie.
 
-Art. 42 1 La décision doit dans tous les cas être communiquée dans les
-quarante-huit heures, avec le dossier y relatif, à l'autorité compétente pour
-rendre une décision en procédure ordinaire; cette autorité prend contact avec
-les responsables de l'établissement où la personne a été placée pour
-déterminer si l'internement est toujours nécessaire.
-2
+###### Art. 44[^4] Entrée en établissement
 
-Elle rend une décision en procédure ordinaire sur le maintien en
-établissement dans les six semaines suivant la décision de privation de liberté
-provisoire.
-3
+<sup>1</sup> Toute personne entrant de son plein gré ou sur décision de l'autorité dans un établissement dans lequel des placements à des fins d'assistance sont effectués régulièrement ou occasionnellement reçoit, de même que son représentant légal et la personne de confiance, une note écrite l'informant de son droit d'en appeler au juge contre son maintien dans cet établissement ou le rejet d'une demande de libération.
 
-Si la décision n'est pas rendue dans ce délai, la décision de privation de
-liberté provisoire devient caduque.
+<sup>2</sup> Lorsque l'établissement ne s'occupe qu'exceptionnellement de placement à des fins d'assistance, il veille à faire connaître sans délai les voies de droit à la personne en cause, à son représentant légal et à la personne de confiance.
 
-3. Maintien
-provisoire en
-établissement
+# CHAPITRE IV : Mainlevée du placement et mesures postérieures
 
-Art. 43 1 Le maintien provisoire en établissement peut être décidé par la
-direction de l'établissement à l'encontre d'une personne entrée de son plein
-gré et qui demande à en sortir, pour autant que les conditions de l'article 397a
-du Code civil suisse soient remplies.
-2
+###### Art. 45 I. Mainlevée du placement Principe
 
-Entrée en
-établissement
+La personne placée ou maintenue en établissement doit être libérée dès que son état le permet.
 
-L'article 41, alinéa 3, et l'article 42 sont applicables par analogie.
+###### Art. 46[^4] En cas de mesure provisoire
 
-Art. 44 1 Toute personne entrant de plein gré ou sur décision de l'autorité
-dans un établissement dans lequel des privations de liberté sont subies
-régulièrement ou occasionnellement reçoit, de même que son représentant
-légal, une note écrite l'informant de son droit d'en appeler au juge contre son
-maintien dans cet établissement ou le rejet d'une demande de libération.
+<sup>1</sup> Lorsque le placement à des fins d'assistance a été ordonné par une mesure provisoire, la personne en cause doit être libérée dès que le danger qu'elle présente pour elle-même ou pour autrui n'est plus imminent.
 
-8
+<sup>2</sup> Demeure réservé l'article 42, alinéa 4.
 
-213.32
+###### Art. 47[^4] Autorités compétentes
 
-2
+Lorsque le placement à des fins d'assistance a été ordonné en procédure ordinaire par l'autorité de protection de l'enfant et de l'adulte, celle-ci est aussi compétente pour en prononcer la mainlevée. Dans les autres cas, la compétence appartient à l'établissement.
 
-Lorsque l'établissement ne s'occupe qu'exceptionnellement de privation de
-liberté à des fins d'assistance, il veille à faire connaître sans délai les voies de
-droit à la personne en cause et à son représentant légal.
-CHAPITRE IV : Mainlevée du placement et mesures postérieures
-I. Mainlevée du
-placement
-Principe
+###### Art. 48[^4] Contrôle d'office
 
-Art. 45 La personne placée ou maintenue en établissement doit être libérée
-dès que son état le permet.
+<sup>1</sup> L'autorité de protection de l'enfant et de l'adulte examine d'office, dans les six mois qui suivent le placement, si les conditions du maintien de la mesure sont encore remplies et si l'institution est toujours appropriée.
 
-En cas de
-mesure
-provisoire
+<sup>2</sup> Elle effectue un deuxième contrôle au cours des six mois qui suivent. Par la suite, elle effectue l'examen aussi souvent que nécessaire, mais au moins une fois par an.
 
-Art. 46 1 Lorsque la privation de liberté a été ordonnée par une mesure
-provisoire (art. 41), la personne en cause doit être libérée dès que le danger
-qu'elle présente pour elle-même ou pour autrui n'est plus imminent.
-2
+<sup>3</sup> En principe, le résultat de l'examen est communiqué aux intéressés.
 
-Demeure réservé l'article 42, alinéa 3.
+###### Art. 49[^4] Devoir de l'établissement
 
-Autorités
-compétentes
+Dès que l'état d'une personne ne nécessite plus son internement, l'établissement est tenu de la libérer, dans les cas où il est compétent pour prononcer la mainlevée ou, si cette compétence ne lui appartient pas, de proposer la mainlevée à l'autorité de protection de l'enfant et de l'adulte; cette dernière statue rapidement.
 
-Art. 47 Si le placement ou le maintien dans un établissement a été ordonné
-par une autorité de tutelle, celle-ci est aussi compétente pour en prononcer la
-mainlevée; dans les autres cas, la compétence appartient à l'établissement.
+###### Art. 50 Demande de libération
 
-Contrôle d'office
+<sup>1</sup> La personne placée, son représentant légal ou conventionnel, l'un de ses proches ou la personne de confiance, peut saisir en tout temps l'établissement d'une demande de libération; ce dernier statue rapidement.[^4]
 
-Art. 48 Les autorités compétentes examinent d'office, deux fois par an au
-moins, si le maintien en établissement est encore nécessaire; en principe, le
-résultat de cet examen est communiqué aux intéressés.
+<sup>2</sup> Si l'établissement n'est pas compétent pour prononcer la mainlevée, il transmet sans délai la demande à l'autorité de protection de l'enfant et de l'adulte, avec son préavis.[^4]
 
-Devoir de
-l'établissement
+<sup>3</sup> Les demandes de libération adressées à une autorité ou à un service incompétents sont transmises sans délai aux autorités compétentes.
 
-Art. 49 Dès que l'état d'une personne ne nécessite plus son internement,
-l'établissement est tenu de la libérer dans les cas où il est compétent pour
-prononcer la mainlevée ou, si cette compétence ne lui appartient pas, de
-proposer la mainlevée à l'autorité compétente; cette dernière statue
-rapidement.
+<sup>4</sup> Les demandes de libération sont traitées rapidement.
 
-Demande de
-libération
+###### Art. 51 Procédure
 
-Art. 50 1 La personne placée, son représentant légal ou conventionnel, ou
-l'un de ses proches, peut saisir en tout temps l'établissement d'une demande
-de libération; ce dernier statue rapidement.
-2
+Les dispositions des articles 36 et 39 sont applicables par analogie aux décisions de maintien en établissement ou au rejet d'une demande de libération.
 
-Si l'établissement n'est pas compétent pour prononcer la mainlevée, il
-transmet sans délai la demande à l'autorité compétente, avec son préavis.
-3
+###### Art. 52 II. Mesures postérieures 1. Définition
 
-Les demandes de libération adressées à une autorité ou à un service
-incompétents sont transmises sans délai aux autorités compétentes.
+Des mesures postérieures portant sur un traitement ambulatoire ou sur d'autres règles de conduite peuvent être soit conseillées (art. 53) soit ordonnées (art. 54) par l'autorité, afin d'éviter un nouveau placement.
 
-9
+###### Art. 53 2. Mesures non contraignantes
 
-213.32
-4
+<sup>1</sup> Lorsqu'une personne est libérée, l'autorité compétente pour prononcer sa libération peut lui conseiller de se soumettre à un traitement ambulatoire ou d'observer d'autres règles de conduite.
 
-Les demandes de libération sont traitées rapidement.
+<sup>2</sup> Le cas échéant, l'autorité compétente pour prononcer la libération fait ordonner les mesures de protection qui s'imposent.[^4]
 
-Procédure
+###### Art. 54[^4] 3. Mesures contraignantes
 
-Art. 51 Les dispositions des articles 36 et 39 sont applicables par analogie
-aux décisions de maintien en établissement ou au rejet d'une demande de
-libération.
+<sup>1</sup> L'autorité de protection de l'enfant et de l'adulte peut, si nécessaire, obliger la personne en cause à se soumettre à de telles mesures sous peine de réintégration en établissement; la réintégration ne peut être ordonnée qu'aux conditions de l'article 426 du Code civil suisse[^2].
 
-II. Mesures
-postérieures
-1. Définition
+<sup>2</sup> Lorsque l'établissement prononce la libération et que des mesures postérieures s'imposent, il en informe l'autorité de protection de l'enfant et de l'adulte; la compétence de prononcer des mesures contraignantes appartient à cette dernière.
 
-Art. 52 Des mesures postérieures portant sur un traitement ambulatoire ou
-sur d'autres règles de conduite peuvent être soit conseillées (art. 53) soit
-ordonnées (art. 54) par l'autorité, afin d'éviter un nouveau placement.
+###### Art. 55[^7]
 
-2. Mesures non
-contraignantes
+# CHAPITRE V : Contrôle judiciaire
 
-Art. 53 1 Lorsqu'une personne est libérée, l'autorité compétente pour
-prononcer sa libération peut lui conseiller de se soumettre à un traitement
-ambulatoire ou d'observer d'autres règles de conduite.
-2
+###### Art. 56[^4] Recours contre des mesures préalables ou postérieures et contre les mesures de placement 1. Recours au juge administratif
 
-Le cas échéant, l'autorité compétente pour prononcer la libération fait
-ordonner les mesures tutélaires qui s'imposent.
+Les décisions portant sur des mesures préalables ou postérieures fondées sur les dispositions des chapitres II et IV, ainsi que les décisions fondées sur l'article 439 du Code civil suisse[^2], peuvent, dans les dix jours dès leur communication, faire l'objet d'un recours auprès du juge administratif du Tribunal de première instance.
 
-3. Mesures
-contraignantes
+###### Art. 57[^4] 2. Recours à la Cour administrative
 
-Art. 54 1 Les autorités de tutelle compétentes pour prononcer la libération
-peuvent, si nécessaire, obliger la personne en cause à se soumettre à de
-telles mesures sous peine de réintégration en établissement; la réintégration
-ne peut être ordonnée qu'aux conditions de l'article 397a du Code civil suisse.
-2
+Les décisions du juge administratif du Tribunal de première instance et de l'autorité de protection de l'enfant et de l'adulte en matière de mesures préalables ou postérieures et de placement à des fins d'assistance peuvent être attaquées dans les dix jours dès leur communication auprès de la Cour administrative du Tribunal cantonal.
 
-Lorsque l'établissement prononce la libération et que des mesures
-postérieures s'imposent, il en informe les autorités de tutelle; la compétence
-de prononcer des mesures contraignantes appartient dans ce cas au
-Département de la Justice s'il s'agit d'un majeur ou d'un interdit, et à l'autorité
-tutélaire s'il s'agit d'un mineur.
-4. Compétences
-du tuteur
+###### Art. 58[^4] 3. Qualité pour recourir
 
-Art. 55 Sont réservées les compétences du tuteur en présence d'un interdit.
-CHAPITRE V : Contrôle judiciaire
+Le recours peut être déposé par la personne en cause, par un de ses proches ou par la personne de confiance.
 
-Recours contre
-des mesures
-préalables ou
-postérieures
-1. Recours au
-Département de
-la Justice
+###### Art. 59[^7]
 
-Art. 56 Les décisions portant sur des mesures préalables ou postérieures
-fondées sur les dispositions des chapitres II et IV peuvent, dans les dix jours,
-faire l'objet d'un recours auprès du Département de la Justice.
+###### Art. 60 Opposition
 
-10
+La procédure d'opposition au sens des articles 94 et suivants du Code de procédure administrative n'est pas ouverte contre les décisions prises en application de la présente loi.
 
-213.32
+###### Art. 61[^4] Autorité incompétente
 
-2. Recours à la
-Cour
-administrative
+Le recours qui parvient à une autorité ou à un service incompétents doit être transmis immédiatement à l'autorité compétente.
 
-Art. 57 Les décisions du Département de la Justice portant sur des mesures
-préalables ou postérieures rendues en première instance ou sur recours
-peuvent être attaquées dans les dix jours auprès de la Cour administrative du
-Tribunal cantonal.
+###### Art. 62 Procédure
 
-3. Qualité pour
-recourir
+<sup>1</sup> L'autorité compétente conduit la procédure avec célérité; il lui est loisible de renoncer à l'échange des mémoires; dans ce cas, l'autorité dont la décision est attaquée doit être entendue oralement par l'autorité de recours.
 
-Art. 58 Le recours peut être déposé par la personne en cause ou par une
-personne qui lui est proche.
+<sup>2</sup> La personne en cause doit dans tous les cas être entendue oralement.
 
-Demande de
-décision
-judiciaire
+###### Art. 63 Débats
 
-Art. 59 En cas de décision relative à un placement ou à un maintien en
-établissement (y compris le rejet d'une demande de libération) fondée sur les
-dispositions des chapitres III et IV, la personne en cause ou une personne qui
-lui est proche peut en appeler à la Cour administrative du Tribunal cantonal
-dans les dix jours à compter de la communication de la décision.
+Les débats ne sont pas publics.
 
-Opposition
+###### Art. 64 Effet suspensif et mesures provisionnelles
 
-Art. 60 La procédure d'opposition au sens des articles 94 et suivants du
-Code de procédure administrative n'est pas ouverte contre les décisions
-prises en application de la présente loi.
+<sup>1</sup> Le recours prévu aux articles 56 et 57 n'a pas d'effet suspensif, à moins que l'autorité ne le prévoie dans la décision ou que l'autorité de recours n'en décide autrement, d'office ou sur requête.[^4]
 
-Autorité
-incompétente
+<sup>2</sup> Si l'état de l'intéressé le requiert, l'autorité de recours peut en tout temps retirer l'effet suspensif accordé conformément à l'alinéa 1 ou prendre d'autres mesures provisionnelles.
 
-Art. 61 Le recours ou la demande de décision judiciaire qui parvient à une
-autorité ou à un service incompétents doit être transmis immédiatement à
-l'autorité compétente.
+###### Art. 65 Pouvoir d'examen et de décision
 
-Procédure
+<sup>1</sup> L'autorité de recours peut revoir la décision en fait, en droit et en opportunité.
 
-Art. 62 1 L'autorité compétente conduit la procédure avec célérité; il lui est
-loisible de renoncer à l'échange des mémoires; dans ce cas, l'autorité dont la
-décision est attaquée doit être entendue oralement par l'autorité de recours.
-2
+<sup>2</sup> La décision ne peut être réformée au détriment de la personne en cause.
 
-La personne en cause doit dans tous les cas être entendue oralement.
+<sup>3</sup> L'autorité de recours peut toutefois décider que le placement sera effectué dans un autre établissement.[^4]
 
-Débats
+###### Art. 65a[^8][^4] Juge unique
 
-Art. 63 Les débats ne sont pas publics.
+Le président de la Cour administrative statue seul sur les recours relatifs à des mesures provisoires.
 
-Effet suspensif et
-mesures
-provisionnelles
+###### Art. 66 Dispositions complémentaires de procédure
 
-Art. 64 1 Le recours prévu aux articles 56 et 57 et la demande de décision
-judiciaire (art. 59) n'ont pas d'effet suspensif, à moins que l'autorité ne le
-prévoie dans la décision, ou que l'autorité de recours n'en décide autrement,
-d'office ou sur requête.
-2
+Pour le surplus, la procédure devant l'autorité de recours se règle conformément aux articles 7 à 17, 36, 38 et 39.
 
-Si l'état de l'intéressé le requiert, l'autorité de recours peut en tout temps
-retirer l'effet suspensif accordé conformément à l'alinéa 1 ou prendre d'autres
-mesures provisionnelles.
+# CHAPITRE VI : Exécution des mesures
 
-11
+###### Art. 67 Etablissements
 
-213.32
+<sup>1</sup> L'Etat veille à ce que les établissements nécessaires à l'exécution des placements à des fins d'assistance soient à disposition; il peut à cet effet conclure des conventions avec d'autres cantons ou avec des établissements privés.[^4]
 
-Pouvoir
-d'examen et
-de décision
+<sup>2</sup> Les mineurs sont placés dans des établissements spéciaux ou des divisions particulières.
 
-Art. 65 1 L'autorité de recours peut revoir la décision en fait, en droit et en
-opportunité.
-2
+###### Art. 68 Règlement des établissements
 
-La décision ne peut être réformée au détriment de la personne en cause.
+Les établissements édictent un règlement concernant leur fonctionnement, les droits et devoirs des pensionnaires et les mesures disciplinaires; ce règlement est soumis à l'approbation du Département de la Justice.
 
-3
+###### Art. 69 But du séjour en établissement et mesures limitant la liberté de mouvement[^9][^4]
 
-L'autorité de recours peut toutefois décider que la privation de liberté sera
-subie dans un autre établissement.
-Juge unique
+<sup>1</sup> Dans la mesure du possible, le séjour en établissement doit avoir pour effet d'aider la personne en cause à retrouver son indépendance.
 
-Art. 65a6) Le président de la Cour administrative statue seul sur les
-demandes de décisions judiciaires relatives à des mesures provisoires
-(art. 41).
+<sup>2</sup> Les mesures limitant la liberté de mouvement telles que notamment l'isolement, la contention, la limitation des contacts avec l'extérieur, de même que le traitement médicamenteux ne peuvent être ordonnés qu'aux conditions des articles 383 du Code civil suisse[^2] et 28a de la loi sanitaire[^10].[^9][^4]
 
-Dispositions
-complémentaires
-de procédure
+###### Art. 70 Congés
 
-Art. 66 Pour le surplus, la procédure devant l'autorité de recours se règle
-conformément aux articles 7 à 17, 36, 38 et 39.
-CHAPITRE VI : Exécution des mesures
+La direction de l'établissement détermine librement si la personne placée peut bénéficier de congés.
 
-Etablissements
+###### Art. 71 Réintégration
 
-Art. 67 1 L'Etat veille à ce que les établissements nécessaires à l'exécution
-de mesures privatives de liberté soient à disposition; il peut à cet effet
-conclure des conventions avec d'autres cantons ou avec des établissements
-privés.
-2
+<sup>1</sup> Lorsqu'une personne placée contre son gré en établissement le quitte sans autorisation, sa réintégration peut s'accomplir sans formalités particulières si elle a lieu dans les trois semaines.
 
-Les mineurs sont placés dans des établissements spéciaux ou des divisions
-particulières.
+<sup>2</sup> Passé ce délai, la personne en cause ne peut être réadmise en établissement que si une telle décision privative de liberté est prise conformément à la présente loi.
 
-Règlement des
-établissements
+###### Art. 71a[^11][^4] Mesures d'urgence ordonnées par le médecin
 
-Art. 68
-Les établissements édictent un règlement concernant leur
-fonctionnement, les droits et devoirs des pensionnaires et les mesures
-disciplinaires; ce règlement est soumis à l'approbation du Département de la
-Justice.
+Un médecin appelé à intervenir pour ordonner une mesure de placement à des fins d'assistance en cas de péril en la demeure peut imposer des mesures de contrainte au sens de l'article 69, alinéa 2, lorsque l'urgence l'exige, notamment aux fins du transfert du patient en établissement.
 
-But du séjour en
-établissement et
-mesures de
-contrainte15)
+###### Art. 72[^4] Concours de la police
 
-Art. 69 1 Dans la mesure du possible, le séjour en établissement doit avoir
-pour effet d'aider la personne en cause à retrouver son indépendance.
-2
+En cas de nécessité, l'exécution d'une mesure de placement à des fins d'assistance peut être exécutée avec l'aide de la police.
 
-L'isolement, la contention, la limitation des contacts avec l'extérieur, de
-même que le traitement médicamenteux peuvent être ordonnés, à titre de
-mesures de contrainte, aux conditions des articles 28a et 28b de la loi
-sanitaire17).15)
+###### Art. 73[^9][^4] Surveillance des établissements
 
-12
+La surveillance des établissements où sont exécutées des mesures de placement à des fins d'assistance incombe à la commission de surveillance des droits des patients.
 
-213.32
+###### Art. 74 Registre
 
-Congés
+<sup>1</sup> L'autorité de protection de l'enfant et de l'adulte tient un registre des personnes pour lesquelles sont ordonnées des mesures au sens de la présente loi.[^4]
 
-Art. 70 La direction de l'établissement détermine librement si la personne
-placée peut bénéficier de congés.
+<sup>2</sup> Le registre est examiné par la Cour administrative du Tribunal cantonal.[^4]
 
-Réintégration
+<sup>3</sup> Le Gouvernement règle par voie d'ordonnance les questions relatives à la tenue de ce registre et à l'accès à celui-ci.
 
-Art. 71 1 Lorsqu'une personne placée contre son gré en établissement le
-quitte sans autorisation, sa réintégration peut s'accomplir sans formalités
-particulières si elle a lieu dans les trois semaines.
-2
+###### Art. 75[^4] Placements ordonnés par d'autres cantons
 
-Passé ce délai, la personne en cause ne peut être réadmise en
-établissement que si une telle décision privative de liberté est prise
-conformément à la présente loi.
-Mesures
-d'urgence
-ordonnées par
-le médecin
+Le Département de la Justice peut autoriser des autorités d'autres cantons à placer des personnes dans les établissements sis sur territoire jurassien pour autant que ceux-ci soient capables de les recevoir et que les frais inhérents au placement soient garantis.
 
-Art. 71a16) Un médecin appelé à intervenir pour ordonner une mesure de
-privation de liberté à des fins d'assistance en cas de péril en la demeure peut
-imposer des mesures de contrainte au sens de l'article 69, alinéa 2, lorsque
-l'urgence l'exige, notamment aux fins du transfert du patient en établissement.
+# CHAPITRE VII : Frais
 
-Concours de la
-police
+###### Art. 76 Emoluments
 
-Art. 72 En cas de nécessité, l'exécution d'une mesure de privation de liberté
-à des fins d'assistance peut être exécutée avec l'aide de la police.
+La procédure devant les autorités administratives ou judiciaires est libre d'émoluments.
 
-Surveillance des
-établissements
+###### Art. 77[^4] Débours
 
-Art. 7315) La surveillance des établissements où sont exécutées des mesures
-de privation de liberté à des fins d'assistance incombe à la commission de
-surveillance des droits des patients.
+Les débours sont supportés par l'Etat, sous réserve de répartition des dépenses conformément à la législation sur l'action sociale.
 
-Registre
+###### Art. 78 Procédure téméraire
 
-Art. 74 1 L'autorité tutélaire et le Département de la Justice tiennent un
-registre des personnes envers lesquelles sont ordonnées des mesures au
-sens de la présente loi.
-2
+Lorsqu'une personne engage une procédure de recours de manière téméraire, elle pourra être condamnée au paiement de l'émolument qui serait perçu pour une affaire ordinaire ainsi qu'aux débours.
 
-Le registre tenu par l'autorité tutélaire est examiné par l'autorité tutélaire de
-surveillance lors de ses inspections; celui du Département de la Justice l'est
-par la Cour administrative du Tribunal cantonal.
-3
+###### Art. 79 Frais d'exécution des mesures et frais accessoires
 
-Le Gouvernement règle par voie d'ordonnance les questions relatives à la
-tenue de ce registre et à l'accès à celui-ci.
-Placements
-ordonnés par
-d'autres cantons
+<sup>1</sup> Sauf disposition légale ou conventionnelle contraire, les frais découlant de l'exécution des mesures prévues par la présente loi et les frais accessoires sont supportés par la collectivité tenue à l'aide sociale, sous réserve de répartition des dépenses conformément à la législation sur l'action sociale.[^4]
 
-Art. 75
-Le Département de la Justice peut autoriser des autorités
-administratives ou tutélaires d'autres cantons à placer des personnes dans les
-établissements sis sur territoire jurassien pour autant que ceux-ci soient
-capables de les recevoir et que les frais inhérents au placement soient
-garantis.
+<sup>2</sup> Sont notamment considérés comme frais d'exécution la pension due à l'établissement, les frais de traitement, les dépenses faites par l'assistant dans l'accomplissement de son mandat et, le cas échéant, l'indemnité équitable qui lui est allouée pour son travail par la collectivité tenue à l'aide sociale.
 
-13
+<sup>3</sup> Sont réputés frais accessoires les frais médico-pharmaceutiques, les frais de transport et les primes d'assurances.
 
-213.32
+###### Art. 80[^4] Action récursoire
 
-CHAPITRE VII : Frais
-Emoluments
+<sup>1</sup> Pour les frais mentionnés à l'article 79, la collectivité tenue à l'aide sociale dispose d'un droit de recours envers la personne au bénéfice de la mesure, les personnes tenues de pourvoir à son entretien ou de la soutenir en vertu de la loi ou d'une convention, ainsi qu'envers les autres personnes tenues à remboursement selon la législation sur l'action sociale.
 
-Art. 76 La procédure devant les autorités administratives ou judiciaires est
-libre d'émoluments.
+<sup>2</sup> Ce droit de recours est exercé conformément aux dispositions de la législation sur l'action sociale.
 
-Débours
+# CHAPITRE VIII : Responsabilité
 
-Art. 77 Les débours sont supportés par la collectivité de droit public chargée
-de l'aide sociale.
+###### Art. 81[^4] Compétence du juge civil
 
-Procédure
-téméraire
+Le juge civil statue sur les prétentions à des indemnités fondées sur l'article 454 du Code civil suisse[^2].
 
-Art. 78 Lorsqu'une personne engage une procédure de recours de manière
-téméraire, elle pourra être condamnée au paiement de l'émolument qui serait
-perçu pour une affaire ordinaire ainsi qu'aux débours.
+# CHAPITRE IX : Dispositions pénales
 
-Frais d'exécution
-des mesures et
-frais accessoires
+###### Art. 82[^12] Infraction à l'interdiction de l'alcool et des auberges
 
-Art. 79 1 Sauf disposition légale ou conventionnelle contraire, les frais
-découlant de l'exécution des mesures prévues par la présente loi et les frais
-accessoires sont supportés par la collectivité tenue à l'aide sociale sous
-réserve de répartition, conformément à la législation sur les œuvres sociales.
-2
+Quiconque enfreint l'interdiction de l'alcool ou des auberges prononcée en vertu de l'article 24 est passible de l'amende.
 
-Sont notamment considérés comme frais d'exécution la pension due à
-l'établissement, les frais de traitement, les dépenses faites par l'assistant dans
-l'accomplissement de son mandat et, le cas échéant, l'indemnité équitable qui
-lui est allouée pour son travail par la collectivité tenue à l'aide sociale.
+###### Art. 83[^12] Incitation à la consommation abusive d'alcool
 
-3
+Quiconque incite à la consommation abusive d'alcool des personnes sous le coup d'une mesure prévue par la présente loi est passible de l'amende; demeurent réservées les dispositions pénales de la loi sur les auberges[^13].
 
-Sont réputés frais accessoires les frais médico-pharmaceutiques, les frais de
-transport et les primes d'assurances.
+###### Art. 84[^12] Incitation au non-respect des mesures
 
-Droit
+Quiconque incite une personne à ne pas respecter une mesure prise envers elle sur la base de la présente loi est passible de l'amende.
 
-Art. 80 1 Pour les frais mentionnés à l'article 79, la collectivité tenue à l'aide
-sociale dispose d'un droit de recours envers la personne faisant l'objet de la
-mesure, les personnes tenues de pourvoir à son entretien ou de la soutenir en
-vertu de la loi ou d'une convention, ainsi qu'envers les autres personnes
-tenues à remboursement selon la législation sur les œuvres sociales.
-2
+# CHAPITRE X : Dispositions transitoires et finales
 
-Ce droit de recours est exercé conformément aux dispositions de la
-législation sur les œuvres sociales.
+## SECTION 1 : Dispositions transitoires
 
-CHAPITRE VIII : Responsabilité
-Compétence du
-juge civil
+###### Art. 85 Procédures pendantes et mesures en cours
 
-Art. 81 Le juge civil statue sur les prétentions à des indemnités fondées sur
-l'article 429a du Code civil suisse.
+<sup>1</sup> La présente loi s'applique à toutes les procédures pendantes au moment de son entrée en vigueur.
 
-14
+<sup>2</sup> Elle s'applique également aux mesures en cours d'exécution prononcées selon l'ancien droit; ces dernières deviennent caduques dans la mesure où elles sont contraires au nouveau droit.
 
-213.32
+###### Art. 86 Transmission des dossiers
 
-CHAPITRE IX : Dispositions pénales
-Infraction à
-l'interdiction de
-l'alcool et des
-auberges
+Lorsque, selon le nouveau droit, une autorité n'est plus compétente pour prononcer la mesure, y mettre fin ou statuer sur recours, elle transmet immédiatement le dossier à l'autorité compétente selon le nouveau droit et informe de ce changement la personne, le service ou l'établissement chargé de l'exécution de la mesure.
 
-Art. 8214) Quiconque enfreint l'interdiction de l'alcool ou des auberges
-prononcée en vertu de l'article 24 est passible de l'amende.
+## SECTION 2 : Dispositions finales
 
-Incitation à la
-consommation
-abusive d'alcool
+###### Art. 87 Décret
 
-Art. 8314) Quiconque incite à la consommation abusive d'alcool des
-personnes sous le coup d'une mesure prévue par la présente loi est passible
-de l'amende; demeurent réservées les dispositions pénales de la loi sur les
-auberges7).
+Le Parlement règle par voie de décret les modalités d'admission et de sortie des patients en établissement psychiatrique.
 
-Incitation au
-non-respect
-des mesures
+###### Art. 88 Abrogation des dispositions légales
 
-Art. 8414) Quiconque incite une personne à ne pas respecter une mesure
-prise envers elle sur la base de la présente loi est passible de l'amende.
-CHAPITRE X : Dispositions transitoires et finales
-SECTION 1 : Dispositions transitoires
+La présente loi abroge toutes les dispositions contraires, en particulier la loi du 26 octobre 1978 sur les mesures éducatives et de placement[^14].
 
-Procédures
-pendantes et
-mesures en
-cours
+###### Art. 89 Modification des dispositions légales
 
-Art. 85 1 La présente loi s'applique à toutes les procédures pendantes au
-moment de son entrée en vigueur.
-2
+<sup>1</sup> La loi du 26 octobre 1978 sur les œuvres sociales[^15] est modifiée comme il suit :
 
-Elle s'applique également aux mesures en cours d'exécution prononcées
-selon l'ancien droit; ces dernières deviennent caduques dans la mesure où
-elles sont contraires au nouveau droit.
-Transmission
-des dossiers
-
-Art. 86 Lorsque, selon le nouveau droit, une autorité n'est plus compétente
-pour prononcer la mesure, y mettre fin ou statuer sur recours, elle transmet
-immédiatement le dossier à l'autorité compétente selon le nouveau droit et
-informe de ce changement la personne, le service ou l'établissement chargé
-de l'exécution de la mesure.
-SECTION 2 : Dispositions finales
-
-Décret
-
-Art. 87 Le Parlement règle par voie de décret les modalités d'admission et de
-sortie des patients en établissement psychiatrique.
-
-Abrogation des
-dispositions
-légales
-
-Art. 88 La présente loi abroge toutes les dispositions contraires, en particulier
-la loi du 26 octobre 1978 sur les mesures éducatives et de placement8).
-
-15
-
-213.32
-
-Modification des
-dispositions
-légales
-
-Art. 89 1 La loi du 26 octobre 1978 sur les œuvres sociales9) est modifiée
-comme il suit :
 Art. 56
-…10)
+
+…[^16]
+
 Art. 57, al. 1
-…10)
+
+…[^16]
+
 Art. 57a
-…10)
+
+…[^16]
+
 Art. 58, al. 1 et 3
-…10)
-2
 
-Le décret d'organisation du Gouvernement et de l'administration cantonale
-du 6 décembre 197811) est modifié comme il suit :
+…[^16]
+
+<sup>2</sup> Le décret d'organisation du Gouvernement et de l'administration cantonale du 6 décembre 1978[^17] est modifié comme il suit :
+
 Art. 19, lettre e quater
-…12)
 
-Exécution
+…[^18]
 
-Art. 90 Le Gouvernement exécute la présente loi.
+###### Art. 90 Exécution
 
-Entrée en
-vigueur
+Le Gouvernement exécute la présente loi.
 
-Art. 91 Le Gouvernement fixe l'entrée en vigueur13) de la présente loi.
+###### Art. 91 Entrée en vigueur
+
+Le Gouvernement fixe l'entrée en vigueur[^19] de la présente loi.
+
 Delémont, le 24 octobre 1985
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Martin Oeuvray
-Le secrétaire : Jean-Claude Montavon
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Martin Oeuvray Le secrétaire : Jean-Claude Montavon
 
-16
-
-213.32
-
-1)
-
-RS 210
-RSJU 101
-3)
-RSJU 321.1
-4)
-Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
-l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
-172.111). Il a été tenu compte de cette modification dans toute la présente loi
-5)
-RSJU 175.1
-6)
-Introduit par le ch. III de la loi du 13 septembre 2000 modifiant les actes législatifs liés à la
-réforme de la justice, en vigueur depuis le 1er janvier 2001
-7)
-RSJU 935.11
-8)
-ROJU 1978 850.3
-9)
-RSJU 850.1
-10)
-Texte inséré dans ladite loi
-11)
-RSJU 172.111
-12)
-Texte inséré dans ledit décret
-13)
-15 janvier 1986
-14)
-Nouvelle teneur selon le ch. lX de la loi du 22 novembre 2006 modifiant les actes législatifs
-liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
-15)
-Nouvelle teneur selon la section 3 de la loi du 20 décembre 2006 sur les droits des
-patients (RSJU 810.02), en vigueur depuis le 1er avril 2007
-16)
-Introduit par la section 3 de la loi du 20 décembre 2006 sur les droits des patients (RSJU
-810.02), en vigueur depuis le 1er avril 2007
-17)
-RSJU 810.01
-2)
-
-17
+[^1]: Nouvelle teneur du titre selon le ch. I de la loi du 23 mai 2012, en vigueur depuis le 1er janvier 2013
+[^2]: RS 210
+[^3]: RSJU 101
+[^4]: Nouvelle teneur selon le ch. I de la loi du 23 mai 2012, en vigueur depuis le 1er janvier 2013
+[^5]: RS 312.0
+[^6]: RSJU 175.1
+[^7]: Abrogé(s) par le ch. I de la loi du 23 mai 2012, en vigueur depuis le 1er janvier 2013
+[^8]: Introduit par le ch. III de la loi du 13 septembre 2000 modifiant les actes législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
+[^9]: Nouvelle teneur selon la section 3 de la loi du 20 décembre 2006 sur les droits des patients, en vigueur depuis le 1er avril 2007 (RSJU 810.02)
+[^10]: RSJU 810.01
+[^11]: Introduit par la section 3 de la loi du 20 décembre 2006 sur les droits des patients, en vigueur depuis le 1er avril 2007 (RSJU 810.02)
+[^12]: Nouvelle teneur selon le ch. lX de la loi du 22 novembre 2006 modifiant les actes législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
+[^13]: RSJU 935.11
+[^14]: ROJU 1978 850.3
+[^15]: RSJU 850.1
+[^16]: Texte inséré dans ladite loi
+[^17]: RSJU 172.111
+[^18]: Texte inséré dans ledit décret
+[^19]: 15 janvier 1986
