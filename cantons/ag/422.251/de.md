@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.251"
 title: "Verordnung über die Berufsmaturität an Berufsmittelschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.251/versions/693/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.251/versions/1641/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1333"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Berufsmaturität an Berufsmittelschulen
 
 (V Berufsmaturität BMS)
 
-Vom 07.11.2007 (Stand 01.08.2010)
+Vom 07.11.2007 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -80,15 +80,15 @@ beschliesst:
 <sup>2</sup> Bei der kaufmännischen Richtung werden folgende Fächer geprüft:
 
 - a) Deutsch: schriftlich, 90 Minuten
-- b) Französisch: schriftlich, 70 Minuten
-- c) Englisch: schriftlich, 70 Minuten
+- b) \* Französisch: schriftlich, 60 Minuten
+- c) \* Englisch: schriftlich, 60 Minuten
 - d) Finanz- und Rechnungswesen: schriftlich, 120 Minuten
 
 <sup>3</sup> Bei der gestalterischen, technischen, naturwissenschaftlichen, gesundheitlichen und sozialen Richtung werden folgende Fächer geprüft:
 
 - a) Deutsch: schriftlich, 90 Minuten
-- b) Französisch: schriftlich, 70 Minuten
-- c) Englisch: schriftlich, 70 Minuten
+- b) \* Französisch: schriftlich, 45 Minuten
+- c) \* Englisch: schriftlich, 45 Minuten
 - d) Mathematik: schriftlich, 60 Minuten
 
 ###### § 9 \* Bestehensnormen
@@ -301,6 +301,10 @@ Dr. Grünenfelder
 | 19.05.2010 | 01.08.2010 | § 14 Abs. 2 | geändert | 2010 S. 92 |
 | 19.05.2010 | 01.08.2010 | § 17 Abs. 1 | geändert | 2010 S. 92 |
 | 19.05.2010 | 01.08.2010 | § 17 Abs. 3 | geändert | 2010 S. 92 |
+| 27.06.2012 | 01.01.2013 | § 8 Abs. 2, lit. b) | geändert | 2012/6-09 |
+| 27.06.2012 | 01.01.2013 | § 8 Abs. 2, lit. c) | geändert | 2012/6-09 |
+| 27.06.2012 | 01.01.2013 | § 8 Abs. 3, lit. b) | geändert | 2012/6-09 |
+| 27.06.2012 | 01.01.2013 | § 8 Abs. 3, lit. c) | geändert | 2012/6-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -309,6 +313,10 @@ Dr. Grünenfelder
 | Erlass | 07.11.2007 | 01.01.2008 | Erstfassung | 2007 S. 463 |
 | Ingress | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 113 |
 | § 1 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 113 |
+| § 8 Abs. 2, lit. b) | 27.06.2012 | 01.01.2013 | geändert | 2012/6-09 |
+| § 8 Abs. 2, lit. c) | 27.06.2012 | 01.01.2013 | geändert | 2012/6-09 |
+| § 8 Abs. 3, lit. b) | 27.06.2012 | 01.01.2013 | geändert | 2012/6-09 |
+| § 8 Abs. 3, lit. c) | 27.06.2012 | 01.01.2013 | geändert | 2012/6-09 |
 | § 9 | 19.11.2008 | 01.01.2009 | totalrevidiert | 2008 S. 549 |
 | § 10 | 19.11.2008 | 01.01.2009 | totalrevidiert | 2008 S. 549 |
 | § 14 Abs. 2 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 92 |
