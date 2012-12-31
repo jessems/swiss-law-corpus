@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Ordonnance du 4 décembre 2000 sur la procréation médicalement assistée (OPMA)"
 short: "OPMA"
 lang: "fr"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20010101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20010101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
 sur la procréation médicalement assistée
 
-814.902.2
+810.112.2
 
 (OPMA)
-du 4 décembre 2000 (Etat le 28 décembre 2000)
+du 4 décembre 2000 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 14 et 25, al. 3, de la loi fédérale du 18 décembre 1998 sur la procréation
@@ -57,21 +57,23 @@ approfondie en endocrinologie gynécologique et en médecine de la procréation 
 être titulaire d’un titre postgrade étranger équivalent et reconnu. Elle doit au surplus
 avoir l’autorisation cantonale d’exercer la profession à titre indépendant.
 2 Si elle entend pratiquer uniquement l’insémination avec du sperme provenant de
+
 dons, il suffit qu’elle soit titulaire du titre postgrade fédéral en gynécologie et obstétrique ou d’un titre postgrade étranger équivalent et reconnu, ainsi que de
 l’autorisation cantonale d’exercer la profession à titre indépendant.
+
+RO 2000 3068
+1
+RS 810.11
+
+1
+
+810.112.2
+
+Médecine et dignité humaine
+
 3 Les titres FMH correspondants sont équivalents au titre postgrade fédéral selon les
 
 al. 1 et 2 jusqu’à l’entrée en vigueur de la modification de la loi fédérale du
-RO 2000 3068
-1
-RS 814.90
-
-1
-
-814.902.2
-
-Protection de l'équilibre écologique
-
 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien
 et de vétérinaire dans la Confédération suisse2.
 Art. 3
@@ -84,9 +86,10 @@ du patrimoine germinal
 tiquer la cession de sperme provenant de dons, sans mettre elle-même en œuvre les
 méthodes de procréation médicalement assistée, doit être titulaire d’un titre postgrade fédéral en médecine ou d’un titre étranger reconnu. Elle doit au surplus avoir
 l’autorisation cantonale d’exercer la profession à titre indépendant.
-2 Jusqu’à l’entrée en vigueur de la modification de la loi du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans
-la Confédération suisse3, le diplôme fédéral de médecin ou une qualification universitaire équivalente est suffisant pour exercer la profession selon l’al. 1.
+2 Jusqu’à l’entrée en vigueur de la modification de la loi du 19 décembre 1877 con-
 
+cernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans
+la Confédération suisse3, le diplôme fédéral de médecin ou une qualification universitaire équivalente est suffisant pour exercer la profession selon l’al. 1.
 Art. 4
 
 Laboratoire
@@ -136,11 +139,11 @@ l’art. 24 de la loi et de l’art. 17 de la présente ordonnance.
 RS 811.11
 RS 811.11
 
-Procréation médicalement assistée - O
+Procréation médicalement assistée. O
 
 Art. 6
 
-814.902.2
+810.112.2
 
 Conseils et accompagnement
 
@@ -156,6 +159,7 @@ Informations sur les collaborateurs scientifiques
 
 rateurs scientifiques.
 2 Les changements de personnel doivent être annoncés. L’autorité de surveillance
+
 peut prévoir des exceptions lors de l’octroi de l’autorisation.
 
 Section 3
@@ -170,8 +174,9 @@ Compétence
 
 du département chargé du domaine de la santé dans le canton où s’exercera l’activité
 visée à l’art. 8, al. 1, de la loi.
-2 Les cantons peuvent déléguer ces tâches à une autorité ayant qualité pour les accomplir .
+2 Les cantons peuvent déléguer ces tâches à une autorité ayant qualité pour les
 
+accomplir.
 Art. 9
 
 Autorisation
@@ -193,17 +198,17 @@ Surveillance
 
 dans l’année qui suit l’octroi de l’autorisation. Par la suite, un contrôle non annoncé
 est effectué aussi souvent que nécessaire, mais au moins tous les deux ans.
-2 L'autorité de surveillance peut faire appel à un expert indépendant.
+2 L’autorité de surveillance peut faire appel à un expert indépendant.
 3 Les personnes chargées d’effectuer le contrôle doivent avoir accès à tout moment
+
 aux locaux et aux installations servant à l’exercice de l’activité.
 
 3
 
-814.902.2
-
+810.112.2
 Art. 11
 
-Protection de l'équilibre écologique
+Médecine et dignité humaine
 
 Révocation
 
@@ -220,7 +225,8 @@ ne sont plus remplies.
 
 a.
 
-a violé gravement ou, malgré un avertissement, de manière répétée ses devoirs professionnels;
+a violé gravement ou, malgré un avertissement, de manière répétée ses
+devoirs professionnels;
 
 b.
 
@@ -237,8 +243,8 @@ Art. 13
 
 Expiration
 
-L’autorisation expire lorsque le titulaire cesse d'exercer l’activité autorisée. Il doit
-l'annoncer à l’autorité de surveillance.
+L’autorisation expire lorsque le titulaire cesse d’exercer l’activité autorisée. Il doit
+l’annoncer à l’autorité de surveillance.
 Art. 14
 
 Rapport d’activité
@@ -248,12 +254,18 @@ Rapport d’activité
 prévu à l’art. 11 de la loi à l’autorité de surveillance au plus tard le 1er mai de
 l’année suivante.
 2 L’autorité de surveillance transmet les données, sous forme anonyme, à l’Office
+
 fédéral de la statistique au plus tard le 1er juillet de l’année de la remise du rapport, à
-des fins d’exploitation et de publication. Elles ne doivent pas permettre d'identifier
+des fins d’exploitation et de publication. Elles ne doivent pas permettre d’identifier
 les centres de la médecine de la reproduction.
 3 Pour garantir une récolte uniforme des données, l’Office fédéral de la statistique
+
 met un formulaire à la disposition des autorités de surveillance. Ce formulaire peut
 également être utilisé pour établir le rapport d’activités selon l’al. 1.
+
+4
+
+Procréation médicalement assistée. O
 
 Chapitre 2
 Section 1
@@ -261,38 +273,182 @@ Section 1
 Données relatives à l’ascendance
 Registre des donneurs de sperme
 
-Art. 15
+Art. 154
 
 Autorité compétente
 
-1 L’Office fédéral de l’état civil (office) tient un registre contenant les données vi-
+810.112.2
 
-sées à l’art. 24 de la loi (registre des donneurs de sperme).
-2 L’office édicte un règlement sur l’institution et la gestion du registre, en particulier
+1 L’Office fédéral de l’état civil (office) tient un registre contenant les données
+
+visées à l’art. 24 de la loi (registre des donneurs de sperme).
+2 L’office édicte un règlement sur l’institution et la tenue du registre, en particulier
+
 sur la structure et les processus ainsi que sur les autorisations d’accès.
+Art. 15a5
+
+Tenue informatisée
+
+1 Le registre des donneurs de sperme est tenu sous forme électronique.
+2 Les données transmises sont conservées sous forme électronique.
+3 Le système électronique utilisé pour la tenue du registre et la conservation des
+
+données doit remplir les exigences suivantes:
+a.
+
+l’existence et la qualité des données saisies sont garanties à long terme;
+
+b.
+
+la sauvegarde des données correspond aux normes reconnues et à l’état
+actuel de la technique;
+
+c.
+
+le programme et le format des données sont documentés.
+
+Art. 15b6
+
+Structure du registre des donneurs de sperme
+
+1 Le registre comprend un répertoire des donneurs de sperme.
+2 A chaque dossier de don de sperme sont rattachées les informations suivantes:
 
 4
+5
+6
 
-Procréation médicalement assistée - O
+a.
 
-Art. 16
+les données transmises par le médecin traitant au moyen du formulaire de
+consignation (art. 16, al. 1);
 
-814.902.2
+b.
+
+les résultats des examens médicaux (art. 16, al. 1);
+
+c.
+
+le cas échéant, les autres données consignées sur demande du donneur de
+sperme (art. 17).
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+
+5
+
+810.112.2
+Art. 167
+
+Médecine et dignité humaine
 
 Transmission des données à l’office
 
-1 La transmission des données par le médecin à l’office selon l’art. 25 de la loi doit
+1 La transmission des données par le médecin traitant à l’office selon les art. 24 et 25
 
-être faite au moyen du formulaire en annexe. Toutes autres données doivent être
-transmises séparément.
-2 Les résultats des examens médicaux doivent être transmis en même temps que les
+de la loi s’effectue en même temps que l’annonce, sur papier (art. 16a) ou sous
+forme électronique (art. 16b), au moyen du formulaire de consignation établi par
+l’office.
+2 Les autres données peuvent être communiquées à une date ultérieure à celle de la
+transmission visée à l’al. 1.
+3 Le formulaire de consignation contient les données suivantes:
 
-autres données, mais à part, dans une enveloppe fermée sur laquelle le contenu est
-clairement mentionné.
+a.
+
+concernant le donneur:
+1. nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou
+nationalité, profession et formation,
+2. date du don de sperme,
+3. résultats des examens médicaux,
+4. renseignements sur l’aspect physique: corpulence, taille, couleur des
+cheveux, couleur des yeux, couleur de la peau, signes particuliers;
+
+b.
+
+concernant la femme bénéficiaire du don de sperme et son mari:
+1. nom et prénom, date et lieu de naissance, domicile, lieu d’origine ou
+nationalité,
+2. date de l’insémination ou du transfert de l’embryon;
+
+c.
+
+concernant l’enfant, si le médecin en a connaissance: nom et prénom, date et
+lieu de naissance, sexe, domicile; s’il n’a pas connaissance de la naissance:
+la date présumée de celle-ci;
+
+d.
+
+le cas échéant concernant le médecin qui a conservé ou qui a cédé le sperme,
+s’il ne s’agit pas du médecin traitant: nom et adresse.
+
+Art. 16a8
+
+Transmission sur papier
+
+1 S’il est rempli à la main, le formulaire doit être rédigé de manière lisible, en carac-
+
+tères d’imprimerie, et signé.
+2 Si le formulaire est illisible, incomplet, non signé ou qu’il présente une autre
+
+irrégularité, l’office peut le renvoyer au médecin en l’avertissant que s’il ne remédie
+pas à l’irrégularité constatée, il viole son obligation de transmettre les données
+conformément à l’art. 25 de la loi.
 3 La transmission à l’office des données visées à l’art. 24 de la loi et à l’art. 17 de la
+
 présente ordonnance doit être faite par lettre recommandée ou par un service de
 courrier privé.
 
+7
+8
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+
+Procréation médicalement assistée. O
+
+Art. 16b9
+
+810.112.2
+
+Transmission sous forme électronique
+
+1 L’office peut exiger des médecins qui désirent transmettre leurs données par voie
+
+électronique qu’ils s’enregistrent sur une plateforme de messagerie sécurisée reconnue au sens de l’art. 2 de l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière
+de poursuite pour dettes et de faillite10.
+2 Les médecins utilisent le formulaire électronique mis à leur disposition par l’office
+
+sur son site internet, sur la plateforme de messagerie sécurisée ou par envoi postal.
+3 Le formulaire doit être muni d’une signature électronique qualifiée basée sur un
+
+certificat qualifié qui émane d’un fournisseur reconnu de services de certification au
+sens de la loi du 19 décembre 2003 sur la signature électronique11.
+4 Une signature électronique qualifiée n’est pas requise lorsque l’identification de
+
+l’expéditeur et l’intégrité de la communication sont assurées de manière adéquate
+par d’autres moyens.
+5 Le résultat des examens médicaux est adressé à l’office en format PDF/A.
+6 Les médecins doivent envoyer à l’office par lettre recommandée ou par un service
+
+de courrier privé les documents qui n’ont pas été transmis sous forme électronique.
+7 Les fichiers électroniques sont transmis à l’adresse électronique de l’office et
+
+cryptés au moyen de la clé publique de celui-ci.
+8 L’inscription sur la plateforme de messagerie sécurisée vaut acceptation de rece-
+
+voir des courriers électroniques de l’office. L’acceptation peut être révoquée en tout
+temps.
+9 Les principes relatifs à la constatation et à la réparation des irrégularités présentées
+
+par les formulaires transmis sur papier (art. 16a, al. 2) sont applicables par analogie.
 Art. 17
 
 Consignation d’autres données
@@ -305,26 +461,63 @@ Mise à jour des données
 
 Le couple concerné peut demander une mise à jour des données consignées dans le
 registre des donneurs de sperme. Il transmet les indications nécessaires.
-Art. 19
+
+9
+10
+11
+
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+RS 272.1
+RS 943.03
+
+7
+
+810.112.2
+Art. 1912
+
+Médecine et dignité humaine
 
 Sécurité des données
 
 1 L’office prend les mesures propres à garantir une conservation sûre des données
 
-consignées dans le registre des donneurs de sperme et des annexes, conformément
-aux principes fixés par le droit sur la protection des données. Il les protège en particulier contre les risques d’incendie, d’inondation, de vol et de traitement non autorisé des données.
-2 Il microfilme à intervalles réguliers le registre et veille à conserver les microfilms
+consignées dans le registre des donneurs de sperme et des données visées à
+l’art. 15b, al. 2, conformément aux principes fixés par le droit sur la protection des
+données.
+2 Il protège les données en particulier contre les risques d’incendie, d’inondation, de
 
-en sûreté.
-Art. 20
+vol et de traitement non autorisé.
+Art. 19a13
 
-Destruction des données
+Supports électroniques
 
-Les données consignées dans le registre des donneurs de sperme et les annexes doivent être détruites 80 ans après la transmission à l’office (art. 26 de la loi).
+1 Les dossiers sur papier sont numérisés et conservés sous forme électronique. Après
+
+les opérations de numérisation, le support papier est détruit.
+2 L’office peut confier ces opérations à une entreprise externe, qui s’engage à numé-
+
+riser l’intégralité des données et à garantir leur confidentialité et leur sécurité dans le
+cadre d’une convention écrite. L’art. 10a de la loi fédérale du 19 juin 1992 sur la
+protection des données14 est applicable par analogie.
+3 L’office certifie sur demande que les documents numérisés sont conformes aux
+
+originaux figurant sur un support papier.
+Art. 2015
+
+Archivage et destruction des données
+
+1 A l’expiration du délai de conservation de 80 ans (art. 26 de la loi), les données du
+
+registre des donneurs de sperme et les données visées à l’art. 15b, al. 2, sont proposées aux Archives fédérales.
+2 Les
+
+données que les Archives fédérales jugent sans valeur archivistique sont
+détruites.
 
 Section 2
 
-Procédure en cas de demande d'information
+Procédure en cas de demande d’information
 
 Art. 21
 
@@ -336,16 +529,29 @@ demande par écrit à l’office en vertu de l’art. 27, al. 1 ou al. 2, de la 
 2 Il doit attester de son identité et prouver que les conditions fixées par l’art. 27, al. 1
 ou 2, de la loi sont remplies.
 
-5
+12
+13
+14
+15
 
-814.902.2
+8
 
-Protection de l'équilibre écologique
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+Introduit par le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+RS 235.1
+Nouvelle teneur selon le ch. I de l’O du 31 oct. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6097).
+
+Procréation médicalement assistée. O
+
+810.112.2
 
 3 Si l’enfant n’est manifestement pas en mesure d’agir lui-même, l’office peut lui
+
 demander de faire appel à un représentant. S’il ne le fait pas dans le délai imparti,
 l’office en nomme un.
-
 Art. 22
 
 Information du donneur
@@ -355,10 +561,12 @@ Information du donneur
 demande à connaître l’identité du donneur, l’office est tenu de rechercher l’adresse
 actuelle de celui-ci. Ce faisant, il évite dans la mesure du possible de révéler le motif
 de la recherche.
-2 Les autorités fédérales, cantonales et communales qui peuvent fournir des renseignements utiles sont tenues de prêter assistance à l’office s’il le demande.
-3 L’office informe le donneur que son identité va être communiquée à l’enfant. Il lui
-impartit un délai raisonnable pour dire s’il accepte d'avoir des contacts avec ce dernier.
+2 Les autorités fédérales, cantonales et communales qui peuvent fournir des rensei-
 
+gnements utiles sont tenues de prêter assistance à l’office s’il le demande.
+3 L’office informe le donneur que son identité va être communiquée à l’enfant. Il lui
+
+impartit un délai raisonnable pour dire s’il accepte d’avoir des contacts avec ce dernier.
 Art. 23
 
 Information de l’enfant sur l’identité du donneur
@@ -379,16 +587,17 @@ Rejet de la demande
 le registre des donneurs de sperme ne contient aucune donnée relative à
 l’ascendance de l’enfant ou si les conditions fixées par l’art. 27, al. 1 ou 2, de la loi
 ne sont pas remplies, l’office en informe l’enfant immédiatement.
+
 2 Il l’informe de son droit à obtenir une décision pouvant faire l’objet d’un recours.
 
 Art. 25
 
 Protection des données
 
-1 Les offices et les personnes concernés doivent prendre les mesures propres à ga-
+1 Les offices et les personnes concernés doivent prendre les mesures propres à
 
-rantir que tout contact avec le donneur de sperme ou l’enfant ait lieu dans une totale
-discrétion.
+garantir que tout contact avec le donneur de sperme ou l’enfant ait lieu dans une
+totale discrétion.
 2 Ils doivent s’assurer à chaque fois de l’identité du donneur de sperme.
 
 Art. 26
@@ -397,15 +606,16 @@ Emoluments
 
 Les émoluments et les débours perçus pour la communication des informations sont
 réglés par l’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état
-civil4.
-
-4
-
-6
+civil16.
+16
 
 RS 172.042.110
 
-Procréation médicalement assistée - O
+9
+
+810.112.2
+
+Médecine et dignité humaine
 
 Chapitre 3
 
@@ -415,18 +625,7 @@ Art. 27
 
 Modification du droit en vigueur
 
-814.902.2
-
-L’ordonnance du 27 octobre 1999 sur les émoluments en matière d’état civil5 est
-modifiée comme suit:
-Préambule
-...
-Art. 1, al. 1, 2e phrase
-...
-Art. 10, al. 3
-...
-Annexe 4, ch. 7
-...
+...17
 Art. 28
 
 Dispositions transitoires
@@ -444,124 +643,25 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2001.
 
-5
-
-RS 172.042.110. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-
-7
-
-814.902.2
-
-Protection de l'équilibre écologique
-
-Annexe
-(art. 24 et 25)
-CONFIDENTIEL
-Formulaire pour la consignation des données relatives aux donneurs
-de sperme
-auprès de l’Office fédéral de l’état civil, selon les art. 24 et 25 de la loi
-du 18 décembre 1998 sur la procréation médicalement assistée (LPMA)
-
-R (Date de réception)
-A remplir, de manière exhaustive et lisible, par le médecin traitant au sens de
-l’art. 25 LPMA:
-Donneur de sperme
-Nom de famille
-
-Prénom(s)
-
-Lieu de naissance (commune, canton ou autre Date de naissance (jour, mois, année)
-subdivision, pays)
-Commune d’origine
-
-Nationalité
-
-Domicile (adresse exacte)
-Formation
-Profession
-Date du don de sperme
-Aspect physique
-Corpulence:
-Couleur des cheveux:
-
-Couleur des yeux:
-
-Taille en cm:
-
-Couleur de la peau:
-
-Signes particuliers:
-Résultats de l’examen médical, annexe dans une enveloppe fermée (no):
-Autres données (év. renvoi aux annexes):
-
-8
-
-814.902.2
-
-Procréation médicalement assistée - O
-
-Mère de l’enfant
-Nom de famille
-
-Prénom(s)
-
-Lieu de naissance (commune, canton ou autre Date de naissance (jour, mois, année)
-subdivision, pays)
-Commune d’origine
-
-Nationalité
-
-Domicile (adresse exacte)
-Date de l’insémination
-
-Epoux de la mère
-Nom de famille
-
-Prénom(s)
-
-Lieu de naissance (commune, canton ou autre Date de naissance (jour, mois, année)
-subdivision, pays)
-Commune d’origine
-
-Nationalité
-
-Domicile (adresse exacte)
-
-Enfant (si le médecin en a connaissance)
-Nom de famille
-
-Prénom(s)
-
-Lieu de naissance (commune, canton ou autre Date de naissance (jour, mois, année)
-subdivision, pays)
- effective:
- présumée:
-Domicile (adresse exacte)
-
-Nom et adresse du médecin qui a conservé ou qui a cédé le sperme (s’il n’est pas le médecin
-traitant):
-
-Lieu et date de l’envoi:
-
-Timbre et signature du médecin:
-
-9
-
-814.902.2
-
-Protection de l'équilibre écologique
-
-Envoyer à (par lettre recommandée ou par service de courrier privé)
-Office fédéral de l’état civil
-A traiter par le chef de section en personne
-3003 Berne
-
-A remplir par l’Office fédéral de l’état civil
-Date d’enregistrement:
-
-Numéro d’enregistrement:
-
-Timbre et signature
+17
 
 10
+
+Les mod. peuvent être consultées au RO 2000 3068.
+
+Procréation médicalement assistée. O
+
+810.112.2
+Annexe18
+
+18
+
+Abrogée par le ch. II de l’O du 31 oct. 2012, avec effet au 1er janv. 2013 (RO 2012 6097).
+
+11
+
+810.112.2
+
+12
+
+Médecine et dignité humaine

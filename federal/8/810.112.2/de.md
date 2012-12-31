@@ -5,17 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/555"
 title: "Fortpflanzungsmedizinverordnung vom 4. Dezember 2000 (FMedV)"
 short: "FMedV"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20010101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/555/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-555-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Fortpflanzungsmedizinverordnung
 
-814.902.2
+810.112.2
 
 (FMedV)
-vom 4. Dezember 2000 (Stand am 28. Dezember 2000)
+vom 4. Dezember 2000 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14 und 25 Absatz 3 des Fortpflanzungsmedizingesetzes
@@ -51,20 +51,19 @@ ausländischen Weiterbildungstitel. Zudem ist die kantonale Bewilligung zur selb
 mit Samenzellen eines Dritten beschränken, so genügt neben der kantonalen Bewilligung zur selbständigen Berufsausübung der eidgenössische Weiterbildungstitel für
 Gynäkologie und Geburtshilfe oder ein gleichwertiger anerkannter ausländischer
 Weiterbildungstitel.
-
-AS 2000 3068
-1
-SR 814.90
-
-1
-
-814.902.2
-
-Schutz des ökologischen Gleichgewichts
-
 3 Bis zum Inkrafttreten des revidierten Bundesgesetzes vom 19. Dezember 18772
 
-betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft gelten die entsprechenden Weiterbildungstitel der FMH anstelle der
+betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen EidAS 2000 3068
+1
+SR 810.11
+
+1
+
+810.112.2
+
+Medizin und Menschenwürde
+
+genossenschaft gelten die entsprechenden Weiterbildungstitel der FMH anstelle der
 eidgenössischen Weiterbildungstitel nach den Absätzen 1 und 2.
 Art. 3
 
@@ -90,8 +89,8 @@ Leiters oder einer Leiterin mit geeigneter universitärer Hochschulausbildung in
 Veterinärmedizin, Zahnmedizin, Pharmazie, Chemie, Physik, Biochemie, Biologie
 oder Mikrobiologie stehen.
 2 Das Departement des Innern kann den Inhalt der Weiterbildung regeln, über die
-sich die leitende Person auszuweisen hat.
 
+sich die leitende Person auszuweisen hat.
 Art. 5
 
 Verwendung gespendeter Samenzellen
@@ -122,18 +121,21 @@ Artikel 17 dieser Verordnung sichergestellt wird.
 3 Änderungen sind der Aufsichtsbehörde zu melden.
 
 2
+
 3
 
 2
 
-SR 811.11
-SR 811.11
+[BS 4 291; AS 2000 1891 Ziff. III 1, 2002 701 Ziff. I 3, 2006 2197 Anhang Ziff. 88. AS
+2007 4031 Art. 61]. Siehe heute: das BG vom 23. Juni 2006 über die universitären Medizinalberufe (SR 811.11).
+[BS 4 291; AS 2000 1891 Ziff. III 1, 2002 701 Ziff. I 3, 2006 2197 Anhang Ziff. 88. AS
+2007 4031 Art. 61]. Siehe heute: das BG vom 23. Juni 2006 über die universitären Medizinalberufe (SR 811.11).
 
 Fortpflanzungsmedizinverordnung
 
 Art. 6
 
-814.902.2
+810.112.2
 
 Beratung und Betreuung
 
@@ -169,17 +171,19 @@ Art. 9
 
 Bewilligung
 
-1
+1 Die
 
-Die Bewilligung für die Anwendung von Fortpflanzungsverfahren kann auf
+Bewilligung für die Anwendung von Fortpflanzungsverfahren kann auf
 bestimmte Verfahren beschränkt werden.
+
 2 Die Bewilligung kann befristet sowie mit Bedingungen und Auflagen verbunden
 
 werden.
 3 Sofern die Aufsichtsbehörde die Bewilligung nicht befristet und das kantonale
-Recht zur selbständigen Berufsausübung keine frühere Altersgrenze festsetzt, gilt sie
-bis zum Ablauf des 70. Altersjahres der gesuchstellenden Person. Sind die Bewilligungsvoraussetzungen noch gegeben, so wird die Bewilligung auf Gesuch hin befristet erneuert.
 
+Recht zur selbständigen Berufsausübung keine frühere Altersgrenze festsetzt, gilt sie
+bis zum Ablauf des 70. Altersjahres der gesuchstellenden Person. Sind die Bewilligungsvoraussetzungen noch gegeben, so wird die Bewilligung auf Gesuch hin
+befristet erneuert.
 Art. 10
 
 Aufsicht
@@ -195,12 +199,13 @@ Experten beiziehen.
 
 3
 
-814.902.2
+810.112.2
 
-Schutz des ökologischen Gleichgewichts
+Medizin und Menschenwürde
 
-3 Den mit der Inspektion beauftragten Personen ist jederzeit Zugang zu den Räumlichkeiten und Einrichtungen zu gewähren, die der Berufsausübung dienen.
+3 Den mit der Inspektion beauftragten Personen ist jederzeit Zugang zu den Räum-
 
+lichkeiten und Einrichtungen zu gewähren, die der Berufsausübung dienen.
 Art. 11
 
 Widerruf
@@ -257,72 +262,250 @@ Tätigkeitsbericht nach Absatz 1 verwendet werden.
 
 Fortpflanzungsmedizinverordnung
 
-814.902.2
+810.112.2
 
 2. Kapitel: Abstammungsdaten
-1. Abschnitt: Spenderdatenverzeichnis
-Art. 15
+1. Abschnitt: Spenderdatenregister4
+Art. 155
 
 Zuständige Behörde
 
-1 Das Eidgenössische Amt für das Zivilstandswesen (Amt) richtet zur Aufbewahrung
+1 Das Eidgenössische Amt für das Zivilstandswesen (Amt) führt zur Aufbewahrung
 
-der Samenspenderdaten nach Artikel 24 des Gesetzes ein Verzeichnis ein (Spenderdatenverzeichnis).
+der Samenspenderdaten nach Artikel 24 des Gesetzes ein Register (Spenderdatenregister).
 2 Das Amt regelt in einem Bearbeitungsreglement die Einrichtung und Führung des
 
-Spenderdatenverzeichnisses, insbesondere die Aufbau- und Ablauforganisation
-sowie die Zugriffsberechtigung.
-Art. 16
+Spenderdatenregisters, insbesondere dessen Aufbau, die Ablauforganisation und die
+Zugriffsberechtigung.
+Art. 15a6
 
-Übermittlung von Spenderdaten an das Amt
+Elektronische Führung
 
-1 Die nach Artikel 25 des Gesetzes zur Übermittlung der Daten verpflichtete Person
+1 Das Spenderdatenregister wird elektronisch geführt.
+2 Die übermittelten Daten werden in elektronischer Form aufbewahrt.
+3 Das elektronische System zur Führung des Registers und zur Aufbewahrung der
 
-muss das im Anhang vorgesehene Formular benützen. Weitere Daten sind als Beilagen zu übermitteln.
-2 Die Ergebnisse der medizinischen Untersuchung sind gleichzeitig mit den übrigen
+Daten muss folgende Anforderungen erfüllen:
+a.
 
-Daten, aber gesondert in einem verschlossenen, den Inhalt eindeutig bezeichnenden
-Umschlag zu übermitteln.
-3 Die Daten nach Artikel 24 des Gesetzes und Artikel 17 dieser Verordnung müssen
-dem Amt mit eingeschriebener Post oder per Kurier übermittelt werden.
+Bestand und Qualität der Daten sind langfristig sichergestellt.
 
+b.
+
+Die Sicherung der Daten entspricht anerkannten Standards und dem aktuellen Stand der Technik.
+
+c.
+
+Die Programmierung und das Dateiformat der Daten sind dokumentiert.
+
+Art. 15b7
+
+Struktur des Spenderdatenregisters
+
+1 Das Register enthält ein Verzeichnis der Samenspender.
+2 Jedem Samenspendedossier sind folgende Informationen beigefügt:
+
+4
+5
+6
+7
+
+a.
+
+die Daten, die durch die behandelnde Ärztin oder durch den behandelnden
+Arzt mit dem Formular zur Eintragung von Samenspenderdaten übermittelt
+werden (Art. 16 Abs. 1);
+
+b.
+
+die Ergebnisse der medizinischen Untersuchungen (Art. 16 Abs. 1);
+
+c.
+
+die weiteren, auf Wunsch des Samenspenders aufzubewahrenden Spenderdaten (Art. 17).
+
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6097).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6097).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6097).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6097).
+
+5
+
+810.112.2
+Art. 168
+
+Medizin und Menschenwürde
+
+Übermittlung der Daten an das Amt
+
+1 Die Übermittlung der Daten durch die behandelnde Ärztin oder den behandelnden
+
+Arzt an das Amt nach den Artikeln 24 und 25 des Gesetzes erfolgt gleichzeitig mit
+der Meldung der Samenspenderdaten; das Formular kann in Papierform (Art. 16a)
+oder elektronisch (Art. 16b) übermittelt werden; das Amt erstellt das Formular.
+2 Die weiteren Daten können zu einem späteren Zeitpunkt als nach Absatz 1 über-
+
+mittelt werden.
+3 Das Formular zur Eintragung von Samenspenderdaten enthält folgende Daten:
+
+a.
+
+betreffend den Spender:
+1. Name und Vorname, Geburtsdatum und Geburtsort, Wohnort, Heimatort oder Staatsangehörigkeit, Beruf und Ausbildung,
+2. Datum der Samenspende,
+3. Ergebnisse der medizinischen Untersuchungen,
+4. Beschreibung der äusseren Erscheinung: Statur, Grösse, Haarfarbe,
+Augenfarbe, Hautfarbe, besondere Merkmale;
+
+b.
+
+betreffend die Empfängerin der Samenspende und ihren Ehemann:
+1. Name und Vorname, Geburtsdatum und Geburtsort, Wohnort, Heimatort oder Staatsangehörigkeit,
+2. Datum der Insemination oder des Embryotransfers;
+
+c.
+
+betreffend das Kind, falls der behandelnden Ärztin oder dem behandelnden
+Arzt bekannt: Name und Vorname, Geburtsdatum und Geburtsort,
+Geschlecht, Wohnort; falls die Geburt nicht bekannt ist: das mutmassliche
+Geburtsdatum;
+
+d.
+
+betreffend die Ärztin oder den Arzt, die oder der die Samenspende aufbewahrt oder vermittelt hat, sofern es sich nicht um die behandelnde Ärztin
+oder den behandelnden Arzt handelt: Name und Adresse.
+
+Art. 16a9
+
+Übermittlung in Papierform
+
+1 Wird das Formular von Hand ausgefüllt, so muss es lesbar mit Druckbuchstaben
+
+ausgefüllt und unterschrieben werden.
+2 Ist das Formular unleserlich, unvollständig, nicht unterschrieben oder weist es
+
+andere Mängel auf, so kann das Amt es an die Ärztin oder den Arzt mit dem Hinweis zurücksenden, dass sie oder er die Pflicht nach Artikel 25 des Gesetzes zur
+Übermittlung der Daten verletzt, wenn die festgestellten Mängel nicht behoben
+werden.
+
+8
+9
+
+6
+
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2012
+(AS 2012 6097).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2012
+(AS 2012 6097).
+
+Fortpflanzungsmedizinverordnung
+
+810.112.2
+
+3 Die Übermittlung der Daten nach Artikel 24 des Gesetzes und Artikel 17 der
+
+vorliegenden Verordnung erfolgt mit eingeschriebenem Brief oder mittels Privatkurier.
+Art. 16b10
+
+Übermittlung in elektronischer Form
+
+1 Das Amt kann von den Ärztinnen und Ärzten, welche die Daten elektronisch
+
+übermitteln wollen, verlangen, dass sie sich auf einer anerkannten Plattform für die
+sichere Zustellung nach Artikel 2 der Verordnung vom 18. Juni 201011 über die
+elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von
+Schuldbetreibungs- und Konkursverfahren eintragen.
+2 Die Ärztinnen und Ärzte benutzen das vom Amt auf seiner Internetseite, auf der
+
+Plattform für die sichere Zustellung oder per Post zur Verfügung gestellte elektronische Formular.
+3 Das Formular muss mit einer qualifizierten elektronischen Signatur versehen sein,
+
+die auf einem qualifizierten Zertifikat beruht, das durch eine anerkannte Anbieterin
+von Zertifizierungsdiensten nach dem Bundesgesetz vom 19. Dezember 200312 über
+die elektronische Signatur ausgestellt wurde.
+4 Eine qualifizierte elektronische Signatur ist nicht erforderlich, wenn die Identifizie-
+
+rung der Absenderin oder des Absenders und die Integrität der Übermittlung in
+anderer geeigneter Weise sichergestellt sind.
+5 Das Ergebnis der medizinischen Untersuchungen wird dem Amt im PDF/A-Format
+
+übermittelt.
+6 Die Ärztinnen und Ärzte senden die nicht elektronisch übermittelten Dokumente
+
+mit eingeschriebenem Brief oder mittels Privatkurier an das Amt.
+7 Die elektronischen Dateien werden an die elektronische Zustelladresse des Amtes
+
+übermittelt und mit dessen öffentlichem Schlüssel verschlüsselt.
+8 Der Eintrag auf der Plattform für die sichere Zustellung gilt als Einverständnis,
+
+dass Zustellungen des Amtes auf elektronischem Weg erfolgen können. Das Einverständnis kann jederzeit widerrufen werden.
+9 Die Grundsätze bezüglich der Feststellung und Behebung von Mängeln für in
+
+Papierform übermittelte Formulare (Art. 16a Abs. 2) gelten sinngemäss.
 Art. 17
 
 Aufbewahrung weiterer Spenderdaten
 
 Auf Wunsch des Samenspenders werden ausser den in Artikel 24 des Gesetzes
 erwähnten Daten weitere Spenderdaten, namentlich Bilder des Spenders, aufbewahrt.
-Art. 18
+
+10
+11
+12
+
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6097).
+SR 272.1
+SR 943.03
+
+7
+
+810.112.2
+Art. 1813
+
+Medizin und Menschenwürde
 
 Nachführung der aufbewahrten Daten
 
-Auf Verlangen des behandelten Paares werden die im Spenderdatenverzeichnis enthaltenen Daten nachgeführt. Das Paar liefert dazu die Angaben.
-Art. 19
+Auf Verlangen des behandelten Paares werden die im Spenderdatenregister enthaltenen Daten nachgeführt. Das Paar liefert dazu die Angaben.
+Art. 1914
 
-Datensicherheit bei der Aufbewahrung
+Datensicherheit
 
-1 Das Amt sorgt dafür, dass die Einträge im Spenderdatenverzeichnis sowie die
+1 Das Amt sorgt dafür, dass die Daten im Spenderdatenregister und die Daten nach
 
-dazugehörigen Beilagen nach datenschutzrechtlichen Grundsätzen sicher aufbewahrt
-werden. Es sorgt insbesondere für den Schutz vor Feuer, Wasser, Einbruch sowie
-unbefugter Bearbeitung der Daten.
-2 Das Amt nimmt in regelmässigen Abständen eine Mikroverfilmung des Verzeich-
+Artikel 15b Absatz 2 nach datenschutzrechtlichen Grundsätzen sicher aufbewahrt
+werden.
+2 Es sorgt insbesondere für den Schutz vor Feuer, Wasser, Einbruch sowie unbefug-
 
-nisses vor und sorgt für die sichere Einlagerung des Filmgutes.
+ter Bearbeitung der Daten.
+Art. 19a15
 
-5
+Elektronische Datenträger
 
-814.902.2
+1 Die in Papierform übermittelten Akten werden digitalisiert und in elektronischer
 
-Art. 20
+Form aufbewahrt. Nach der Digitalisierung wird die Papierform vernichtet.
+2 Das Amt kann diese Aufgaben einem externen Auftragnehmer übertragen, der sich
 
-Schutz des ökologischen Gleichgewichts
+in einer schriftlichen Vereinbarung verpflichtet, sämtliche Daten elektronisch zu
+erfassen, vertraulich zu behandeln und deren Sicherheit zu gewährleisten. Artikel 10a des Bundesgesetzes vom 19. Juni 199216 über den Datenschutz ist sinngemäss anwendbar.
+3 Das Amt bestätigt auf Anfrage, dass die digitalisierten Dokumente dem Original in
 
-Vernichtung der aufbewahrten Daten
+Papierform entsprechen.
+Art. 2017
 
-Die im Spenderdatenverzeichnis vorhandenen Einträge sowie die dazugehörigen
-Beilagen werden 80 Jahre nach der Übermittlung an das Amt vernichtet (Art. 26 des
-Gesetzes).
+Archivierung und Vernichtung der Daten
+
+1 Nach Ablauf der Aufbewahrungsfrist von 80 Jahren (Art. 26 des Gesetzes) werden
+
+die Daten des Spenderdatenregisters und die Daten nach Artikel 15b Absatz 2 dem
+Bundesarchiv zur Archivierung angeboten.
+2 Die vom Bundesarchiv als nicht archivwürdig beurteilten Daten werden vernichtet.
 
 2. Abschnitt: Auskunftsverfahren
 Art. 21
@@ -332,6 +515,28 @@ Auskunftsgesuch
 1 Das Kind muss das Auskunftsgesuch nach Artikel 27 Absatz 1 oder 2 des Gesetzes
 
 unter Nennung der Personalien der Mutter dem Amt schriftlich einreichen.
+13
+14
+15
+16
+17
+
+8
+
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6097).
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6097).
+Eingefügt durch Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6097).
+SR 235.1
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2012
+(AS 2012 6097).
+
+Fortpflanzungsmedizinverordnung
+
+810.112.2
+
 2 Das Kind muss seine Identität und die Erfüllung der Voraussetzungen nach Arti-
 
 kel 27 Absatz 1 oder 2 des Gesetzes nachweisen.
@@ -366,23 +571,18 @@ des Samenspenders
 Identität, einen schriftlichen Bericht über die Personalien des Samenspenders. Wenn
 möglich erfolgt die Auskunftserteilung in Anwesenheit einer sozialpsychologisch
 geschulten Person.
-2 Ausnahmsweise kann die Auskunft in einer anderen Form erteilt werden, namentlich wenn das Kind aus gesundheitlichen Gründen nicht persönlich beim Amt
+2 Ausnahmsweise kann die Auskunft in einer anderen Form erteilt werden, nament-
+
+lich wenn das Kind aus gesundheitlichen Gründen nicht persönlich beim Amt
 erscheinen kann.
-
-6
-
-Fortpflanzungsmedizinverordnung
-
 Art. 24
-
-814.902.2
 
 Abweisung des Gesuchs
 
-1 Enthält das Spenderdatenverzeichnis keine das Kind betreffende Daten oder sind
+1 Enthält das Spenderdatenregister keine das Kind betreffenden Daten oder sind die
 
-die Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes nicht erfüllt, so
-teilt das Amt dies dem Kind unverzüglich mit.
+Voraussetzungen nach Artikel 27 Absatz 1 oder 2 des Gesetzes nicht erfüllt, so teilt
+das Amt dies dem Kind unverzüglich mit.18
 2 Das Amt macht das Kind auf sein Recht aufmerksam, eine beschwerdefähige Ver-
 
 fügung zu verlangen.
@@ -393,44 +593,33 @@ Datenschutz
 1 Bei jeder Kontaktnahme mit dem Samenspender oder mit dem Kind haben die
 
 beteiligten Personen und Amtsstellen strenge Vertraulichkeit zu wahren.
-2 Vor jeder Kontaktnahme mit dem Samenspender muss Sicherheit über dessen
-Identität bestehen.
+18
 
+Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6097).
+
+9
+
+810.112.2
+
+Medizin und Menschenwürde
+
+2 Vor jeder Kontaktnahme mit dem Samenspender muss Sicherheit über dessen
+
+Identität bestehen.
 Art. 26
 
 Gebühren
 
-Die Gebühren und Auslagen im Auskunftsverfahren richten sich nach der Verordnung vom 27. Oktober 19994 über die Gebühren im Zivilstandswesen.
+Die Gebühren und Auslagen im Auskunftsverfahren richten sich nach der Verordnung vom 27. Oktober 199919 über die Gebühren im Zivilstandswesen.
 
 3. Kapitel: Schlussbestimmungen
 Art. 27
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 27. Oktober 19995 über die Gebühren im Zivilstandswesen
-wird wie folgt geändert:
-Ingress
-...
-Art. 1 Abs. 1 zweiter Satz
-...
-Art. 10 Abs. 3
-...
-Anhang 4 Ziff. 7
-...
-
-4
-5
-
-SR 172.042.110
-SR 172.042.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-
-7
-
-814.902.2
-
+...20
 Art. 28
-
-Schutz des ökologischen Gleichgewichts
 
 Übergangsbestimmung
 
@@ -447,139 +636,28 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 
-8
-
-814.902.2
-
-Fortpflanzungsmedizinverordnung
-
-Anhang
-(Art. 24 und 25)
-VERTRAULICH
-
-Formular zur Eintragung von Samenspenderdaten
-beim Eidgenössischen Amt für das Zivilstandswesen nach Artikel 24 und 25 des
-Fortpflanzungsmedizingesetzes vom 18. Dezember 1998 (FMedG)
-
-E
-
-(Eingangsstempel)
-
-Von der behandelnden Ärztin oder dem behandelnden Arzt im Sinne von Artikel 25
-FMedG einwandfrei leserlich auszufüllen:
-Samenspender
-Name
-
-Vorname(n)
-
-Geburtsort
-(Gemeinde, Kanton / Provinz, Staat)
-
-Geburtsdatum (Tag, Monat, Jahr)
-
-Heimatgemeinde
-
-Staatsangehörigkeit
-
-Genaue Adresse
-Ausbildung
-Beruf
-Datum der Samenspende
-Beschreibung der äusseren Erscheinung
-Statur:
-Haarfarbe:
-
-Augenfarbe:
-
-Grösse in cm:
-
-Hautfarbe:
-
-Besondere Merkmale:
-Ergebnisse der medizinischen Untersuchung, Beilage verschlossener Umschlag (Nr.):
-Weitere Daten (evt. Verweis auf Beilagen):
-
-9
-
-814.902.2
-
-Schutz des ökologischen Gleichgewichts
-
-Mutter des Kindes
-Name
-
-Vorname(n)
-
-Geburtsort
-(Gemeinde, Kanton / Provinz, Staat)
-
-Geburtsdatum (Tag, Monat, Jahr)
-
-Heimatgemeinde
-
-Staatsangehörigkeit
-
-Genaue Adresse
-Datum der Insemination
-
-Ehemann der Mutter
-Name
-
-Vorname(n)
-
-Geburtsort
-(Gemeinde, Kanton / Provinz, Staat)
-
-Geburtsdatum (Tag, Monat, Jahr)
-
-Heimatgemeinde
-
-Staatsangehörigkeit
-
-Genaue Adresse
-
-Kind (falls bekannt)
-Name
-Geburtsort
-(Gemeinde, Kanton / Provinz, Staat)
-
-Vorname(n)
-Geburtsdatum (Tag, Monat, Jahr)
-
- effektiv:
- errechnet:
-
-Genaue Adresse
-
-Name und Adresse der Ärztin oder des Arztes, welche/r die Samenspende aufbewahrt bzw.
-vermittelt hat (falls nicht identisch mit anmeldender Person):
-
-Ort und Datum des Datenversands
+19
+20
 
 10
 
-Stempel und Unterschrift der Ärztin oder
-des Arztes:
-
-814.902.2
+SR 172.042.110
+Die Änderung kann unter AS 2000 3068 konsultiert werden.
 
 Fortpflanzungsmedizinverordnung
 
-Adresse (Eingeschriebene Post oder Kurier)
-Eidgenössisches Amt für das Zivilstandswesen
-Persönlich z. H. Sektionschef
-3003 Bern
+810.112.2
+Anhang21
 
-Vom Eidgenössischen Amt für das Zivilstandswesen auszufüllen
-Datum der Registrierung:
+21
 
-Registrierungsnummer:
-Stempel und Unterschrift
+Aufgehoben durch Ziff. II der V vom 31. Okt. 2012, mit Wirkung seit 1. Jan. 2013
+(AS 2012 6097).
 
 11
 
-814.902.2
+810.112.2
 
 12
 
-Schutz des ökologischen Gleichgewichts
+Medizin und Menschenwürde
