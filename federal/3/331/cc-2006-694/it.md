@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20121201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul casellario giudiziale
 331
 
 (Ordinanza VOSTRA)
-del 29 settembre 2006 (Stato 1° dicembre 2012)
+del 29 settembre 2006 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 367 capoversi 3 e 6 del Codice penale1 (CP) e
@@ -40,8 +40,7 @@ l’eliminazione dei dati;
 
 d.
 
-le autorità partecipanti e i loro obblighi di iscrizione, comunicazione e
-cooperazione;
+le autorità partecipanti e i loro obblighi di iscrizione, comunicazione e cooperazione;
 
 e.
 
@@ -123,9 +122,8 @@ le condanne per contravvenzioni previste dal CP, dal CPM o da altre leggi
 federali se:
 1. è inflitta una multa superiore a 5000 franchi o lavoro di pubblica utilità
 per oltre 180 ore, o
-2. l’autorità giudicante è autorizzata o obbligata esplicitamente nella
-rispettiva legge federale a pronunciare, in caso di nuovo reato, una multa di un determinato ammontare minimo o, oltre alla multa, una pena
-pecuniaria o una pena detentiva;
+2. l’autorità giudicante è autorizzata o obbligata esplicitamente nella rispettiva legge federale a pronunciare, in caso di nuovo reato, una multa
+di un determinato ammontare minimo o, oltre alla multa, una pena pecuniaria o una pena detentiva;
 
 d.
 
@@ -209,8 +207,7 @@ modifica di iscrizioni esistenti:
 
 a.
 
-la revoca o il rifiuto della revoca della sospensione condizionale o della
-sospensione condizionale parziale della pena; vanno iscritte anche le conseguenze di una revoca o di un rifiuto della revoca: la pena unica, l’ammonimento, la protrazione del periodo di prova, la disposizione dell’assistenza
+la revoca o il rifiuto della revoca della sospensione condizionale o della sospensione condizionale parziale della pena; vanno iscritte anche le conseguenze di una revoca o di un rifiuto della revoca: la pena unica, l’ammonimento, la protrazione del periodo di prova, la disposizione dell’assistenza
 riabilitativa e di norme di condotta (art. 46 e 95 CP, art. 40 CPM7 e art. 35
 cpv. 2 DPMin8 in combinato disposto con l’art. 31 DPMin);
 
@@ -246,8 +243,7 @@ a.
 le decisioni dell’autorità competente o del tribunale di cui alle disposizioni
 seguenti:
 1. CP: articoli 62 capoversi 1–4, 62a capoversi 1–3 e 5, 62c capoversi 1–
-4, 63a capoverso 2, 63b capoversi 2, 4 e 5, 64a capoversi 1–3, 95 capoversi 4 e 5, 86 (compresa la liberazione condizionale in caso di pena
-detentiva sostitutiva), 87 e 89 capoverso 2,
+4, 63a capoverso 2, 63b capoversi 2, 4 e 5, 64a capoversi 1–3, 95 capoversi 4 e 5, 86 (compresa la liberazione condizionale in caso di pena detentiva sostitutiva), 87 e 89 capoverso 2,
 2. DPMin9: articoli 18, 19, 28 capoverso 1, 29 capoversi 1–3 e 31 capoversi 1–3;
 
 b.
@@ -311,9 +307,8 @@ Ordinanza VOSTRA
 
 c.
 
-le sentenze di assoluzione che comprendono soltanto una pubblicazione
-della sentenza (art. 68 CP e art. 50b CPM10), una confisca (art. 69–72 CP e
-art. 51–52 CPM) o assegnamenti al danneggiato (art. 73 CP e art. 53 CPM);
+le sentenze di assoluzione che comprendono soltanto una pubblicazione della sentenza (art. 68 CP e art. 50b CPM10), una confisca (art. 69–72 CP e art.
+51–52 CPM) o assegnamenti al danneggiato (art. 73 CP e art. 53 CPM);
 
 d.
 
@@ -324,7 +319,10 @@ e.
 
 le decisioni che commutano:
 1. pene pecuniarie o multe in lavoro di pubblica utilità o pene detentive,
-2. lavoro di pubblica utilità in pene pecuniarie, multe o pene detentive;
+2. lavoro di pubblica utilità in pene pecuniarie, multe o pene detentive,
+3.11 prestazioni personali in multe o privazione della libertà,
+4.12 multe in prestazioni personali o privazione della libertà,
+5.13 privazione della libertà in prestazioni personali;
 
 f.
 
@@ -359,11 +357,25 @@ settimane dall’apertura del procedimento penale o dal cambiamento intervenuto.
 
 mette in questione lo scopo del procedimento penale.
 
+10
+11
+12
+13
+
+RS 321.0
+Introdotto dal n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971).
+Introdotto dal n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971).
+Introdotto dal n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971).
+
+5
+
+331
+
+Casellario giudiziale
+
 Sezione 4: Eliminazione dei dati
 Art. 12
 1 Sono eliminati senza indugio da VOSTRA:
-
-10
 
 a.
 
@@ -381,14 +393,6 @@ d.
 
 i procedimenti penali pendenti abbandonati o conclusi con una sentenza;
 
-RS 321.0
-
-5
-
-331
-
-Casellario giudiziale
-
 e.
 
 le richieste di estratti di casellari giudiziali stranieri, non appena le autorità
@@ -403,7 +407,7 @@ Sezione 5: Autorità partecipanti e i loro obblighi di iscrizione,
 comunicazione e cooperazione
 Art. 13
 
-Ufficio federale di giustizia (UFG)
+Ufficio federale di giustizia
 
 1 L’UFG iscrive in VOSTRA i dati seguenti:
 
@@ -435,16 +439,23 @@ svizzere collegate.
 4 Comunica allo Stato d’origine, se noto, condanne e decisioni successive contro
 
 cittadini stranieri in virtù della Convenzione europea di assistenza giudiziaria in
-materia penale del 20 aprile 195911 e dei trattati internazionali vigenti. Il Dipartimento federale di giustizia e polizia (DFGP) può emanare istruzioni circa le comunicazioni alle autorità estere.
+materia penale del 20 aprile 195914 e dei trattati internazionali vigenti. Il Dipartimento federale di giustizia e polizia (DFGP) può emanare istruzioni circa le comunicazioni alle autorità estere.
+
+14
+
+6
+
+RS 0.351.1
+
+Ordinanza VOSTRA
+
 Art. 14
+
+331
 
 Servizi di coordinamento cantonali
 
 1 I servizi di coordinamento cantonali hanno i compiti seguenti:
-
-11
-
-6
 
 a.
 
@@ -463,12 +474,6 @@ ordinanza e delle relative istruzioni.
 d.
 
 aiutano l’UFG a controllare il trattamento dei dati.
-
-RS 0.351.1
-
-Ordinanza VOSTRA
-
-331
 
 2 I Cantoni possono demandare al loro servizio di coordinamento altri compiti relati-
 
@@ -527,6 +532,12 @@ Autorità non collegate che comunicano dati per iscrizione
 autorità cantonali della giustizia e dell’esecuzione penale non collegate a
 VOSTRA comunicano i dati al competente servizio di coordinamento cantonale.
 
+7
+
+331
+
+Casellario giudiziale
+
 2 Le autorità della giustizia militare non collegate a VOSTRA comunicano i loro dati
 
 al servizio di coordinamento della giustizia militare per iscrizione in VOSTRA.
@@ -542,13 +553,6 @@ grazia o l’amnistia all’UFG per iscrizione in VOSTRA.
 
 grazia o l’amnistia al competente servizio di coordinamento cantonale per iscrizione
 in VOSTRA.
-
-7
-
-331
-
-Casellario giudiziale
-
 Art. 18
 
 Dovere di diligenza e principi del trattamento dei dati
@@ -584,32 +588,26 @@ degli abitanti
 
 Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire gratuitamente informazioni alle autorità abilitate all’iscrizione per verificare i dati personali
 da trattare.
+
+8
+
+Ordinanza VOSTRA
+
 Art. 20
+
+331
 
 Comunicazione circa l’insuccesso del periodo di prova
 
 1 Se nell’ambito dell’iscrizione della sentenza constata che una pena sospesa condi-
 
-zionalmente è stata revocata senza che sia stata pronunciata una pena unica conformemente all’articolo 46 capoverso 1 CP, all’articolo 40 capoverso 1 CPM12 o all’articolo 31 capoverso 2 DPMin13, l’autorità che procede all’iscrizione comunica la
+zionalmente è stata revocata senza che sia stata pronunciata una pena unica conformemente all’articolo 46 capoverso 1 CP, all’articolo 40 capoverso 1 CPM15 o all’articolo 31 capoverso 2 DPMin16, l’autorità che procede all’iscrizione comunica la
 revoca all’autorità competente per l’esecuzione della sentenza revocata.
 2 Se in occasione dell’iscrizione di una sentenza pronunciata all’estero constata che
 
-il fatto giudicato all’estero rientra nel periodo di prova di una pena con la sospensione condizionale o con la sospensione condizionale parziale già iscritta, l’UFG
-comunica l’insuccesso del periodo di prova al tribunale svizzero che ha ordinato la
+il fatto giudicato all’estero rientra nel periodo di prova di una pena con la sospensione condizionale o con la sospensione condizionale parziale già iscritta, l’UFG comunica l’insuccesso del periodo di prova al tribunale svizzero che ha ordinato la
 sospensione condizionale o la sospensione condizionale parziale della pena. Se una
 sentenza pronunciata all’estero rientra nel periodo di prova di una liberazione condizionale, l’UFG comunica l’insuccesso del periodo di prova all’autorità d’esecuzione.
-12
-13
-
-8
-
-RS 321.0
-RS 311.1
-
-Ordinanza VOSTRA
-
-331
-
 3 Se nell’ambito dell’iscrizione della sentenza constata che una liberazione condizionale dall’esecuzione delle pene o delle misure è stata revocata senza che sia stata
 pronunciata una pena unica conformemente agli articoli 62a capoverso 2, 89 capoverso 6 CP o all’articolo 31 capoverso 2 DPMin, l’autorità che procede all’iscrizione
 comunica la revoca all’autorità competente per l’esecuzione della pena residua
@@ -623,18 +621,39 @@ Art. 21
 
 Accesso mediante procedura di richiamo
 
-1 L’accesso mediante procedura di richiamo è retto dall’articolo 367 capoversi 2 e 4 CP.
+1 L’accesso mediante procedura di richiamo è retto dall’articolo 367 capoversi 2, 2bis
+
+e 4 CP.17
 2 L’Ufficio federale di polizia può inoltre accedere mediante procedura di richiamo
 
-ai dati concernenti sentenze e procedimenti penali pendenti, se l’adempimento dei
-compiti seguenti lo richiede (art. 367 cpv. 3 CP):
-a.14 prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 della legge federale
-del 21 marzo 199715 sulle misure per la salvaguardia della sicurezza interna
+ai dati concernenti sentenze di cui all’articolo 366 capoversi 1, 2 e 3 lettere a e b CP
+nonché procedimenti penali pendenti, se l’adempimento dei compiti seguenti lo
+richiede (art. 367 cpv. 3 CP):18
+a.19 prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 della legge federale
+del 21 marzo 199720 sulle misure per la salvaguardia della sicurezza interna
 (LMSI), nella misura in cui rientra nel suo settore di competenza;
-
-14
 15
 16
+17
+18
+19
+20
+
+RS 321.0
+RS 311.1
+Nuovo testo giusta il n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013
+(RU 2010 5971).
+Nuovo testo giusta il n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013
+(RU 2010 5971).
+Nuovo testo giusta il n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+RS 120
+
+9
+
+331
+
+Casellario giudiziale
 
 b.
 
@@ -664,25 +683,9 @@ direzione dell’Ufficio di comunicazione in materia di riciclaggio di denaro;
 g.
 
 pronuncia o revoca delle misure d’allontanamento nei confronti di stranieri
-secondo la legge federale del 26 marzo 193116 concernente la dimora e il
+secondo la legge federale del 26 marzo 193121 concernente la dimora e il
+domicilio degli stranieri come pure preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale22;
 
-Nuovo testo giusta il n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-RS 120
-[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
-1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
-701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685
-all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1,
-2007 359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri
-(RS 142.20).
-
-9
-
-331
-
-Casellario giudiziale
-
-domicilio degli stranieri come pure preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale17;
 h.
 
 trasmissione di informazioni all’Ufficio europeo di polizia Europol ai sensi
@@ -691,21 +694,49 @@ gli scopi di cui alle lettere a e b.
 
 i.
 
-…18
+…23
 
 3 Inoltre, per quanto necessario all’espletamento di procedure di naturalizzazione, le
 
 autorità cantonali competenti in materia di naturalizzazione possono consultare,
-mediante una procedura di richiamo, dati concernenti sentenze e procedure penali
-pendenti (art. 367 cpv. 3 CP).19
+mediante una procedura di richiamo, dati concernenti sentenze di cui all’articolo 366
+capoversi 1, 2 e 3 lettere a e b CP nonché procedure penali pendenti (art. 367 cpv. 3
+CP).24
 4 Il Servizio delle attività informative della Confederazione può inoltre accedere
-mediante procedura di richiamo ai dati concernenti sentenze e procedimenti penali
-pendenti, se l’adempimento dei compiti seguenti lo richiede (art. 367 cpv. 3 CP):20
+mediante procedura di richiamo ai dati concernenti sentenze di cui all’articolo 366
+capoversi 1, 2 e 3 lettere a e b CP nonché procedure penali pendenti, se l’adempimento dei compiti seguenti lo richiede (art. 367 cpv. 3 CP):25
 
 a.
 
+21
+
+22
+23
+24
+25
+
+10
+
 prevenzione di reati secondo l’articolo 2 capoversi 1 e 2 LMSI, nella misura
 in cui rientra nel suo settore di competenza;
+
+[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
+1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
+701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685
+all. n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1,
+2007 359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri
+(RS 142.20).
+RS 101
+Abrogata dal n. 13 dell’all. all’O del 12 dic. 2008, con effetto dal 1° gen. 2009
+(RU 2008 6305).
+Introdotto dal n. I dell’O del 14 dic. 2007 (RU 2008 51). Nuovo testo giusta il n. I 2
+dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971).
+Nuovo testo giusta il n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013
+(RU 2010 5971).
+
+331
+
+Ordinanza VOSTRA
 
 b.
 
@@ -716,14 +747,12 @@ gli scopi di cui alla lettera a;
 c.
 
 esame delle misure di respingimento nei confronti di stranieri secondo la
-legge federale del 16 dicembre 2005 sugli stranieri nonché preparazione
-delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della
-Costituzione federale;
+legge federale del 16 dicembre 2005 sugli stranieri nonché preparazione delle decisioni di espulsione ai sensi dell’articolo 121 capoverso 2 della Costituzione federale;
 
 d.
 
 trasmissione di informazioni ad autorità estere di sicurezza nell’ambito di
-richieste di nullaosta (richieste clearing); i dati la cui trasmissione non rientra nell’interesse della persona in questione possono essere trasmessi unicamente con il suo consenso.21
+richieste di nullaosta (richieste clearing); i dati la cui trasmissione non rientra nell’interesse della persona in questione possono essere trasmessi unicamente con il suo consenso.26
 
 Art. 22
 
@@ -731,36 +760,17 @@ Estratti rilasciati ad autorità svizzere su richiesta scritta
 
 1 Le seguenti autorità non collegate a VOSTRA possono richiedere, sotto forma di
 
-un estratto di VOSTRA, i dati concernenti sentenze, necessari all’adempimento dei
-compiti elencati:
+un estratto di VOSTRA, i dati concernenti sentenze di cui all’articolo 366 capoversi
+1, 2 e 3 lettere a e b CP, necessari all’adempimento dei compiti elencati:27
+
+26
+27
+28
+
 a.
-
-17
-18
-19
-20
-21
-
-10
 
 le autorità di cui all’articolo 367
 capoverso 2 CP:
-
-per l’adempimento dei loro compiti
-legali secondo l’articolo 365 capoverso 2 CP;
-
-RS 101
-Abrogata dal n. 13 dell’all. all’O del 12 dic. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6305).
-Introdotto dal n. I dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008 (RU 2008 51).
-Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
-Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-
-331
-
-Ordinanza VOSTRA
 
 b.
 
@@ -798,7 +808,7 @@ ziali;
 f.
 
 le autorità cantonali competenti per per controlli di sicurezza civili e militari secondo l’articolo 2 capoverso 4
-l’esecuzione dei controlli di siculettera c LMSI22;
+l’esecuzione dei controlli di siculettera c LMSI28;
 rezza relativi alle persone:
 
 g.
@@ -806,9 +816,27 @@ g.
 le autorità federali e cantonali
 competenti in materia di grazia:
 
+per l’adempimento dei loro compiti
+legali secondo l’articolo 365 capoverso 2 CP;
+
+per l’espletamento di procedure di
+grazia;
+
+Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+Nuovo testo giusta il n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013
+(RU 2010 5971).
+RS 120
+
+11
+
+331
+
+Casellario giudiziale
+
 h.
 
-… 23
+… 29
 
 i.
 
@@ -822,7 +850,7 @@ sussistono indizi secondo cui potrebbero costituire un pericolo per persone
 degne di protezione giusta l’articolo 22
 capoverso 1 LMSI;
 
-j.24 l’Autorità federale di sorveglianza
+j.30 l’Autorità federale di sorveglianza
 dei revisori:
 
 per la concessione o la revoca delle
@@ -832,41 +860,18 @@ confronti delle persone fisiche attive
 per conto di imprese di revisione sotto
 sorveglianza statale.
 
-per l’espletamento di procedure di
-grazia;
+1bis L’autorità cantonale secondo l’articolo 316 capoverso 1bis del Codice civile31
 
-1bis L’autorità cantonale secondo l’articolo 316 capoverso 1bis del Codice civile25
+può richiedere, sotto forma di un estratto di VOSTRA, i dati concernenti sentenze di
+cui all’articolo 366 capoversi 1, 2 e 3 lettere a e b CP e procedimenti penali pendenti
+ai fini della verifica dell’idoneità dei futuri genitori adottivi secondo l’articolo 5
+capoverso 6 dell’ordinanza del 29 giugno 201132 sull’adozione.33
+1ter Le autorità non collegate a VOSTRA possono richiedere, per l’adempimento dei
 
-può richiedere, sotto forma di un estratto di VOSTRA, i dati concernenti sentenze e
-procedimenti penali pendenti ai fini della verifica dell’idoneità dei futuri genitori
-adottivi secondo l’articolo 5 capoverso 6 dell’ordinanza del 29 giugno 201126
-sull’adozione.27
-
-22
-23
-24
-25
-26
-27
-
-RS 120
-Abrogata dal n. I dell’O del n. I dell’O del 14 dic. 2007, con effetto dal 15 feb. 2008
-(RU 2008 51).
-Introdotta dal n. II dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
-RS 210
-RS 211.221.36
-Introdotto dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal
-1° gen. 2012 (RU 2011 3637).
-
-11
-
-331
-
-Casellario giudiziale
-
+compiti elencati nell’articolo 367 capoverso 2bis CP, un estratto concernente sentenze di cui all’articolo 366 capoversi 1, 2 e 3 lettere a e b CP.34
 2 A tale scopo le autorità presentano richiesta scritta all’UFG o al servizio di coordi-
 
-namento cantonale.28
+namento cantonale.35
 Art. 23
 
 Estratti rilasciati ad autorità estere
@@ -883,6 +888,32 @@ Estratti rilasciati a privati
 
 1 Soltanto l’UFG è abilitato al rilascio di estratti a privati.
 2 Il privato deve comprovare la propria identità.
+29
+30
+31
+32
+33
+34
+35
+
+12
+
+Abrogata dal n. I dell’O del n. I dell’O del 14 dic. 2007, con effetto dal 15 feb. 2008
+(RU 2008 51).
+Introdotta dal n. II dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6071).
+RS 210
+RS 211.221.36
+Introdotto dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal 1° gen.
+2012 (RU 2011 3637 5195).
+Introdotto dal n. I 2 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971
+2011 5195).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal
+1° gen. 2012 (RU 2011 3637).
+
+Ordinanza VOSTRA
+
+331
+
 3 Un privato può ottenere un estratto su terzi unicamente se questi danno il loro
 
 consenso scritto.
@@ -912,11 +943,6 @@ indirizzo (n. 1.10).
 
 a privati giusta l’articolo 371 CP, vengono indicati i seguenti dati su sentenze (all. 1
 n. 4) o su decisioni successive e decisioni d’esecuzione (all. 1 n. 5):
-
-28
-
-12
-
 1.
 
 data della sentenza, della notifica e del passaggio in giudicato nonché autorità giudicante (n. 4.2);
@@ -950,14 +976,7 @@ nonché durata della parte della pena con la condizionale (n. 4.13);
 
 ammontare e valuta delle multe, pene detentive sostitutive (n. 4.14);
 
-Nuovo testo giusta il n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal
-1° gen. 2012 (RU 2011 3637).
-
-Ordinanza VOSTRA
-
 9.
-
-331
 
 durata del periodo di prova (n. 4.15);
 
@@ -973,6 +992,12 @@ dell’attività o interdizione di esercitare autonomamente l’attività) (n. 4
 16. tipo di decisione (n. 5.4);
 17. data della liberazione (n. 5.5);
 18. pena eseguita, non eseguita (n. 5.6);
+13
+
+331
+
+Casellario giudiziale
+
 19. misura (revoca, modifica o nuova misura) (n. 5.7);
 20. durata del periodo di prova prorogato (n. 5.8);
 21. menzione di un’eventuale norma di condotta o assistenza riabilitativa
@@ -994,18 +1019,7 @@ Art. 26
 
 conto. All’occorrenza può consultare l’iscrizione completa che la concerne; sono
 fatte salve le restrizioni del diritto d’accesso secondo l’articolo 9 della legge federale
-del 19 giugno 199229 sulla protezione dei dati (LPD).
-
-29
-
-RS 235.1
-
-13
-
-331
-
-Casellario giudiziale
-
+del 19 giugno 199236 sulla protezione dei dati (LPD).
 2 Chi intende far valere il proprio diritto all’informazione deve comprovare la pro-
 
 pria identità e presentare una domanda scritta.
@@ -1024,14 +1038,24 @@ Sicurezza dei dati
 
 1 Per garantire la sicurezza dei dati si applicano in particolare:
 
+36
+
+14
+
+RS 235.1
+
+Ordinanza VOSTRA
+
+331
+
 a.
 
-l’ordinanza del 26 settembre 200330 sull’informatica nell’Amministrazione
+l’ordinanza del 26 settembre 200337 sull’informatica nell’Amministrazione
 federale;
 
 b.
 
-l’ordinanza del 14 giugno 199331 relativa alla legge federale sulla protezione
+l’ordinanza del 14 giugno 199338 relativa alla legge federale sulla protezione
 dei dati.
 
 2 Le autorità collegate prendono, nel proprio settore, provvedimenti adeguati d’or-
@@ -1063,18 +1087,6 @@ Emolumenti per estratti rilasciati a privati
 1 L’UFG riscuote un emolumento di 20 franchi per il rilascio di un estratto del
 
 casellario giudiziale a privati.
-30
-31
-
-14
-
-RS 172.010.58
-RS 235.11
-
-Ordinanza VOSTRA
-
-331
-
 2 Se per la medesima persona sono chiesti più estratti, l’emolumento di 20 franchi è
 
 riscosso per ogni estratto.
@@ -1084,9 +1096,24 @@ riscosso per ogni estratto.
 zione di terzi, le prestazioni in relazione al traffico dei pagamenti e all’incasso
 nonché nell’ambito della trasmissione, della comunicazione e del trattamento delle
 ordinazioni.
-5 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200432 sugli emo-
+5 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200439 sugli emo-
 
 lumenti.
+
+37
+38
+39
+
+RS 172.010.58
+RS 235.11
+RS 172.041.1
+
+15
+
+331
+
+Casellario giudiziale
+
 Art. 31
 
 Ripartizione dei costi tra Confederazione e Cantoni
@@ -1107,7 +1134,7 @@ Art. 32
 
 Diritto applicabile
 
-Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 22 della LPD33.
+Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 22 della LPD40.
 Art. 33
 
 Comunicazione dei dati ’
@@ -1121,34 +1148,24 @@ mette periodicamente a disposizione dell’Ufficio federale di statistica,
 sotto forma informatizzata, i dati di VOSTRA necessari per l’adempimento dei suoi
 compiti.
 
-32
-33
-
-RS 172.041.1
-RS 235.1
-
-15
-
-331
-
-Casellario giudiziale
-
 Sezione 11: Disposizioni finali
 Art. 34
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 1° dicembre 199934 sul casellario giudiziale informatizzato è abrogata.
+L’ordinanza del 1° dicembre 199941 sul casellario giudiziale informatizzato è abrogata.
 Art. 35
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-34
+40
+41
 
 16
 
+RS 235.1
 [RU 1999 3509, 2000 2964, 2003 3669 all. n. 7 5267 all. n. 1, 2004 4813 all. n. 9,
 2006 939]
 
@@ -1462,7 +1479,7 @@ Autorità estera richiesta
 
 Casellario giudiziale
 
-Allegato 235
+Allegato 242
 (art. 8 cpv. 3 e 10 cpv. 2)
 
 Diritto di trattamento dei dati del casellario giudiziale da parte di autorità federali
@@ -1477,6 +1494,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 1. Dati personali
@@ -1484,25 +1510,24 @@ Numero attribui- A
 to ai dati personali (numero
 sistematico
 progressivo)
-Cognome,
-E
-cognome di
-nascita, nome
-35
+
+42
 
 20
 
-previa richiesta scritta
+A
 
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+A
+
+A
+
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
+(AFC 1) Confedera- informatizione
 ve della
 competenti Confedeper i
 razione
@@ -1547,26 +1572,6 @@ A
 
 A
 
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
 Organo
 preposto
 all’esecuzione del
@@ -1586,8 +1591,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -1602,33 +1608,17 @@ A
 
 A
 
-A
-
-A
-
-A
-
-A
-
 –
 
 A
 
 A
 
-E
-
 A
-
-A
-
-A
-
-–
 
 Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione (RU 2009 6937). Aggiornato dal n. 3
-dell’all. 3 dell’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone (RU 2011 1031) e dal n. II dell’O del 14 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6071).
+dell’all. 3 all’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone (RU 2011 1031), dal n. II dell’O del 14 nov. 2012 (RU 2012 6071) e dal n. I 2
+dell’O del 3 dic. 2010, in vigore dal 1° gen. 2013 (RU 2010 5971)
 
 VOSTRA. O
 
@@ -1642,117 +1632,19 @@ federale
 di
 giustizia
 
-Ufficio
-federale
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
 della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Settore
-dell’asilo
-
-Settore
-degli
-stranieri
-
-Cittadinanza
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-E
-E
-
-E
-E
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-E
-E
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-E
-
-E
-
-A
-
-E
-
-A
-
-A
+federale militare
+giustizia di polizia
+penale
 
 Casellario giudiziale
 
+Cognome,
+cognome di
+nascita, nome
 Cognomi
 precedenti
 Data, luogo e
@@ -1770,24 +1662,44 @@ dimora
 
 21
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
-ve della
+(AFC 1) Confedera- informative della
+zione
 competenti Confedeper i
 razione
 controlli di
 sicurezza
 relativi alle
 persone
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
 
 Organo
 preposto
@@ -1808,8 +1720,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -1820,7 +1733,13 @@ materia
 di
 amnistia
 
+E
+
+E
+
 A
+
+E
 
 A
 
@@ -1829,10 +1748,6 @@ A
 A
 
 A
-
-A
-
-–
 
 A
 
@@ -1850,6 +1765,91 @@ A
 
 –
 
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+E
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
 A
 A
 
@@ -1877,6 +1877,24 @@ A
 –
 –
 
+E
+E
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
 A
 A
 
@@ -1906,6 +1924,18 @@ A
 
 –
 –
+
+E
+
+E
+
+A
+
+E
+
+A
+
+A
 
 A
 
@@ -1939,6 +1969,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 Annotazione
@@ -1964,17 +2003,13 @@ penale pendente
 
 22
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
+(AFC 1) Confedera- informatizione
 ve della
 competenti Confedeper i
 razione
@@ -2007,60 +2042,6 @@ stranieri
 
 Cittadinanza
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 Organo
 preposto
 all’esecuzione del
@@ -2080,8 +2061,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -2104,24 +2086,6 @@ A
 
 A
 
-–
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-–
-
 A
 
 A
@@ -2139,6 +2103,78 @@ A
 A
 
 –
+
+E
+
+A
+
+E
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -2172,16 +2208,36 @@ giustizia
 
 previa richiesta scritta
 
-Autorità Ufficio Giustizia Personale Autorità di Servizio
+Autorità Ufficio Giustizia
 della
-federale militare dell’eser- controllo
-delle
+federale militare
 giustizia di polizia
-cito (J1) della
-attività
 penale
-Confedera- informatizione
-ve della
+
+Casellario giudiziale
+
+Menzione di
+A
+un’eventuale
+domanda
+pendente al
+casellario
+giudiziale
+straniero
+Data della
+A
+prima iscrizione
+e dell’ultima
+mutazione
+
+Personale Autorità di Servizio
+dell’
+controllo
+delle
+esercito della
+attività
+(AFC 1) Confedera- informative della
+zione
 competenti Confedeper i
 razione
 controlli di
@@ -2213,6 +2269,60 @@ stranieri
 
 Cittadinanza
 
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Autorità
+Ufficio Servizio Autorità
+amminifederale federale compestrative
+di
+di
+tente in
+federali
+giustizia sicurezza materia
+che pronun(SFS) e di grazia
+Assisten- Autorità
+ciano
+za giudecisioni
+federale
+diziaria di
+penali
+sorveglianza
+dei
+revisori
+(ASR)
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
 A
 
 A
@@ -2242,6 +2352,14 @@ A
 A
 
 A
+
+A
+
+A
+
+A
+
+–
 
 2. Dati concernenti false identità
 Cognome, nome E
@@ -2264,26 +2382,55 @@ A
 A
 
 A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
 
 A
 
 A
 
-Casellario giudiziale
+A
 
-Menzione di
 A
-un’eventuale
-domanda
-pendente al
-casellario
-giudiziale
-straniero
-Data della
+
+–
+
 A
-prima iscrizione
-e dell’ultima
-mutazione
+
+–
+
+A
+
+A
+
+–
+
+–
+
+–
 
 3. Dati su procedimenti penali pendenti
 Numero attribui- A
@@ -2294,112 +2441,6 @@ to ai dati personali giusta il
 n. 1.1
 
 23
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
-di
-di
-tente in
-federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
-Assisten- Autorità
-ciano
-za giudecisioni
-federale
-diziaria di sorpenali
-veglianza
-dei
-revisori
-(ASR)
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-–
-–
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-–
-
-–
-
-–
 
 331
 
@@ -2413,6 +2454,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 Data di notifica E
@@ -2420,8 +2470,8 @@ del procedimento
 Autorità respon- E
 sabile del
 procedimento
-E
 Numero di
+E
 riferimento
 utilizzato
 dall’autorità
@@ -2437,17 +2487,13 @@ progressivo)
 
 24
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
+(AFC 1) Confedera- informatizione
 ve della
 competenti Confedeper i
 razione
@@ -2480,68 +2526,6 @@ stranieri
 
 Cittadinanza
 
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-–
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 Organo
 preposto
 all’esecuzione del
@@ -2561,8 +2545,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -2573,53 +2558,15 @@ materia
 di
 amnistia
 
-A
+E
 
-–
+A
 
 E
 
 A
 
-–
-
-–
-
-–
-
-–
-
 A
-
-–
-
-E
-
-A
-
-–
-
-–
-
-–
-
-A
-
-–
-
-A
-
-–
-
-E
-
-A
-
-–
-
-–
-
-–
 
 A
 
@@ -2640,6 +2587,106 @@ A
 –
 
 –
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+E
+
+A
+
+–
+
+–
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+E
+
+A
+
+–
+
+–
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+E
+
+A
+
+–
+
+–
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -2672,6 +2719,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 Data della
@@ -2698,18 +2754,14 @@ cuzione (sentenza militare)
 
 25
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
-ve della
+(AFC 1) Confedera- informative della
+zione
 competenti Confedeper i
 razione
 controlli di
@@ -2741,60 +2793,6 @@ stranieri
 
 Cittadinanza
 
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
 Organo
 preposto
 all’esecuzione del
@@ -2814,8 +2812,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -2826,7 +2825,7 @@ materia
 di
 amnistia
 
-A
+E
 
 A
 
@@ -2837,24 +2836,6 @@ A
 A
 
 A
-
-–
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
 
 A
 
@@ -2873,6 +2854,78 @@ A
 A
 
 –
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
 
 A
 
@@ -2904,6 +2957,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 In contradditto- E
@@ -2920,24 +2982,20 @@ E
 forma di perpetrazione
 Tasso alcoleE
 mico
-Data della
 E
+Data della
 perpetrazione
 (data o periodo)
 
 26
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
+(AFC 1) Confedera- informatizione
 ve della
 competenti Confedeper i
 razione
@@ -2970,68 +3028,6 @@ stranieri
 
 Cittadinanza
 
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
 Organo
 preposto
 all’esecuzione del
@@ -3051,8 +3047,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -3063,7 +3060,7 @@ materia
 di
 amnistia
 
-A
+E
 
 A
 
@@ -3072,44 +3069,6 @@ E
 A
 
 A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
 
 A
 
@@ -3130,6 +3089,106 @@ A
 A
 
 –
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
 
 A
 
@@ -3162,6 +3221,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 E
@@ -3185,18 +3253,14 @@ giornaliera
 
 27
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
-ve della
+(AFC 1) Confedera- informative della
+zione
 competenti Confedeper i
 razione
 controlli di
@@ -3228,38 +3292,6 @@ stranieri
 
 Cittadinanza
 
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
 Organo
 preposto
 all’esecuzione del
@@ -3279,8 +3311,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -3290,6 +3323,22 @@ competente in
 materia
 di
 amnistia
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -3304,6 +3353,22 @@ A
 A
 
 –
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -3331,6 +3396,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 In caso di pena E
@@ -3344,24 +3418,20 @@ E
 valuta delle
 multe, pene
 detentive sostitutive
-E
 Durata del
+E
 periodo di prova
 Tipo di misura E
 
 28
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
+(AFC 1) Confedera- informatizione
 ve della
 competenti Confedeper i
 razione
@@ -3394,60 +3464,6 @@ stranieri
 
 Cittadinanza
 
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
 Organo
 preposto
 all’esecuzione del
@@ -3467,8 +3483,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -3479,7 +3496,7 @@ materia
 di
 amnistia
 
-A
+E
 
 A
 
@@ -3490,24 +3507,6 @@ A
 A
 
 A
-
-–
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
 
 A
 
@@ -3526,6 +3525,78 @@ A
 A
 
 –
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
 
 A
 
@@ -3556,10 +3627,19 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
-In caso di
 E
+In caso di
 interdizione
 dell’esercizio di
 una professione,
@@ -3579,18 +3659,14 @@ computato
 
 29
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
-ve della
+(AFC 1) Confedera- informative della
+zione
 competenti Confedeper i
 razione
 controlli di
@@ -3622,38 +3698,6 @@ stranieri
 
 Cittadinanza
 
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
 Organo
 preposto
 all’esecuzione del
@@ -3673,8 +3717,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -3684,6 +3729,22 @@ competente in
 materia
 di
 amnistia
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -3698,6 +3759,22 @@ A
 A
 
 –
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -3725,6 +3802,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 Menzione di
@@ -3735,17 +3821,13 @@ Pene accessorie E
 Regole relative E
 alla commisurazione della pena
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
+(AFC 1) Confedera- informatizione
 ve della
 competenti Confedeper i
 razione
@@ -3778,6 +3860,32 @@ stranieri
 
 Cittadinanza
 
+Autorità
+Ufficio Servizio Autorità
+amminifederale federale compestrative
+di
+di
+tente in
+federali
+giustizia sicurezza materia
+che pronun(SFS) e di grazia
+Assisten- Autorità
+ciano
+za giudecisioni
+federale
+diziaria di
+penali
+sorveglianza
+dei
+revisori
+(ASR)
+
+Autorità
+competente in
+materia
+di
+amnistia
+
 E
 
 A
@@ -3794,6 +3902,20 @@ A
 
 A
 
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
 E
 E
 
@@ -3816,12 +3938,94 @@ A
 A
 
 A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
 
 A
 
 A
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
 
 5. Dati su decisioni successive e decisioni d’esecuzione
 A
@@ -3832,12 +4036,12 @@ A
 Numero della
 decisione (numero sistematico
 progressivo)
-E
-E
-A
-E
-A
 Data della
+E
+E
+A
+E
+A
 decisione, della
 notifica e del
 passaggio in
@@ -3858,127 +4062,6 @@ all’esecuzione del
 servizio
 civile
 
-Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
-di
-di
-tente in
-federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
-Assisten- Autorità
-ciano
-za giudecisioni
-federale
-diziaria di sorpenali
-veglianza
-dei
-revisori
-(ASR)
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-–
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-–
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
 VOSTRA. O
 
 Nome del campo
@@ -3990,6 +4073,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 Tipo di
@@ -4003,8 +4095,8 @@ non eseguita
 Misura (revoca, E
 modifica o
 nuova misura)
-Durata del
 E
+Durata del
 periodo di prova
 prorogato
 Menzione di
@@ -4017,18 +4109,14 @@ stata o no revoca
 
 31
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
-ve della
+(AFC 1) Confedera- informative della
+zione
 competenti Confedeper i
 razione
 controlli di
@@ -4059,81 +4147,6 @@ degli
 stranieri
 
 Cittadinanza
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-A
-
-E
-
-A
-
-E
-
-A
-
-E
-
-A
-
-E
-
-E
-E
-
-A
-A
-
-E
-E
 
 Organo
 preposto
@@ -4154,8 +4167,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -4166,95 +4180,11 @@ materia
 di
 amnistia
 
-A
-
-A
-
 E
 
 A
 
-A
-
 E
-
-M
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
 
 A
 
@@ -4279,6 +4209,165 @@ A
 E
 
 M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+E
+
+A
+A
+
+E
+E
 
 A
 A
@@ -4328,6 +4417,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 Menzione se vi E
@@ -4345,17 +4443,13 @@ Grazia e
 E
 amnistia
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
+(AFC 1) Confedera- informatizione
 ve della
 competenti Confedeper i
 razione
@@ -4388,6 +4482,107 @@ stranieri
 
 Cittadinanza
 
+Autorità
+Ufficio Servizio Autorità
+amminifederale federale compestrative
+di
+di
+tente in
+federali
+giustizia sicurezza materia
+che pronun(SFS) e di grazia
+Assisten- Autorità
+ciano
+za giudecisioni
+federale
+diziaria di
+penali
+sorveglianza
+dei
+revisori
+(ASR)
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+E
+E
+
+M
+M
+
 E
 
 A
@@ -4404,28 +4599,7 @@ A
 
 A
 
-E
-E
-
 A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
 
 A
 
@@ -4435,15 +4609,71 @@ A
 
 A
 
-A
+E
+
+M
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
 
 6. Dati concernenti richieste a casellari giudiziali stranieri
-E
-–
-E
-–
-–
 Dati personali E
+E
+–
+E
+–
+–
 giusta il n. 1
 Motivo della
 E
@@ -4469,141 +4699,6 @@ all’esecuzione del
 servizio
 civile
 
-Autorità
-Ufficio Servizio Autorità
-amminifederale federale compestrative
-di
-di
-tente in
-federali
-giustizia sicurezza materia
-che pronun(SFS) e di grazia
-Assisten- Autorità
-ciano
-za giudecisioni
-federale
-diziaria di sorpenali
-veglianza
-dei
-revisori
-(ASR)
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-A
-A
-
-A
-A
-
-A
-A
-
-E
-E
-
-A
-A
-
-A
-A
-
-E
-E
-
-M
-M
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-E
-
-M
-
-E
-
-E
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-E
-
-E
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-E
-
-E
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
 VOSTRA. O
 
 Nome del campo
@@ -4615,6 +4710,15 @@ Ufficio
 federale
 di
 giustizia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia
+della
+federale militare
+giustizia di polizia
+penale
+
 Casellario giudiziale
 
 Autorità
@@ -4627,18 +4731,14 @@ ra richiesta
 
 33
 
-previa richiesta scritta
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
+Personale Autorità di Servizio
+dell’
+controllo
 delle
-giustizia di polizia
-cito (J1) della
+esercito della
 attività
-penale
-Confedera- informatizione
-ve della
+(AFC 1) Confedera- informative della
+zione
 competenti Confedeper i
 razione
 controlli di
@@ -4670,34 +4770,6 @@ stranieri
 
 Cittadinanza
 
-E
-
-–
-
-E
-
-–
-
-–
-
-E
-
-E
-
-E
-
-–
-
-E
-
-–
-
-–
-
-E
-
-E
-
 Organo
 preposto
 all’esecuzione del
@@ -4717,8 +4789,9 @@ Assisten- Autorità
 ciano
 za giudecisioni
 federale
-diziaria di sorpenali
-veglianza
+diziaria di
+penali
+sorveglianza
 dei
 revisori
 (ASR)
@@ -4729,7 +4802,19 @@ materia
 di
 amnistia
 
+E
+
 –
+
+E
+
+–
+
+–
+
+E
+
+E
 
 –
 
@@ -4742,6 +4827,22 @@ amnistia
 –
 
 –
+
+–
+
+E
+
+–
+
+E
+
+–
+
+–
+
+E
+
+E
 
 –
 
@@ -4761,7 +4862,7 @@ amnistia
 
 Casellario giudiziale
 
-Allegato 336
+Allegato 343
 (art. 8 cpv. 3 e 10 cpv. 2)
 
 Diritto di trattamento dei dati del casellario giudiziale da parte di autorità cantonali
@@ -4789,8 +4890,9 @@ E
 nascita
 Sesso
 E
-36
-37
+
+43
+44
 
 34
 
@@ -4835,7 +4937,7 @@ di sicurezza
 relativi alle
 persone
 secondo la
-LMSI37
+LMSI44
 
 Autorità
 competente
@@ -6613,8 +6715,8 @@ E
 
 41
 
-331
+Casellario giudiziale
 
 42
 
-Casellario giudiziale
+331
