@@ -1,122 +1,385 @@
 ---
 jurisdiction: "SZ"
 number: "110.111"
-title: "Vollziehungsverordnung zum eidgenössischen und kantonalen Gesetz über Erwerb und Verlust des Bürgerrechts"
+title: "Bürgerrechtsverordnung"
 lang: "de"
-version: "1971-01-01"
-source: "https://www.lexfind.ch/tolv/82125/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/82127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16664"
 format: "pdf"
 ---
 
 110.111
-Vollziehungsverordnung zum eidgenössischen und kantonalen Gesetz über
+Bürgerrechtsverordnung
+
 1
-Erwerb und Verlust des Bürgerrechts
-(Vom 7. Dezember 1970)
+
+(Vom 5. Juni 2012)
 
 Der Regierungsrat des Kantons Schwyz,
-in Vollziehung des Bundesgesetzes über Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 1952 und gestützt auf § 22 des Gesetzes über
-Erwerb und Verlust des Kantons- und Gemeindebürgerrechts vom 19. Februar
-2
-1970,
+in Ausführung des Bundesgesetzes über Erwerb und Verlust des Schweizer Bürgerrechts vom 29. September 1952 (BüG)2 und gestützt auf § 4 Abs. 3, § 7
+Abs. 3 sowie § 22 Abs. 3 des Bürgerrechtsgesetzes vom 20. April 2011
+(kBüG),3
 
 beschliesst:
-
+I. Allgemeines
 §1
-
-1. Zuständigkeit
-a) Regierungsrat
-
-1
-
-Der Regierungsrat ist zuständig:
-a) für die Bestimmung des Gemeindebürgerrechts des erleichtert eingebürgerten Ausländers, der irrtümlich als Schweizerbürger behandelt worden ist
-(Art. 29 Abs. 2 des Bundesgesetzes);
-b) für die Zustimmung zur Nichtigerklärung einer Einbürgerung durch das
-Eidgenössische Justiz- und Polizeidepartement und für die Nichtigerklärung
-einer Einbürgerung (Art. 41 Abs. 1 und 2 des Bundesgesetzes);
-c) für die Entlassung aus dem Gemeinde-, Kantons- und Schweizerbürgerrecht
-(Art 42. Abs. 2 und 45 Abs. 1 des Bundesgesetzes);
-d) für die Zustimmung zum Entzug des Schweizerbürgerrechts (Art. 48 des
-Bundesgesetzes);
-e) für die Feststellung des Gemeinde-, Kantons- und Schweizerbürgerrechts
-(Art. 49 Abs. 1 des Bundesgesetzes);
-f) für die Beschwerdeführung (Art. 52 Buchstabe a des Bundesgesetzes);
-g) für die in den §§ 15 Abs. 1, 17 Abs. 1 und 2 sowie 19 Abs. 1 des kantonalen Gesetzes vorgesehenen Massnahmen.
-2
-Vorbehalten bleibt § 2 Abs. 3.
+Diese Verordnung regelt Zuständigkeiten und Verfahren bei Einbürgerungen und
+legt die Voraussetzungen für den Erwerb des Kantons- und Gemeindebürgerrechts fest.
+II. Zuständigkeiten
 §2
 
-b) Departement des Innern
+Regierungsrat
+
+Der Regierungsrat ist zuständig:
+a) für die Bestimmung des Gemeindebürgerrechts des erleichtert eingebürgerten Ausländers, der irrtümlich als Schweizer Bürger behandelt worden ist
+(Art. 29 Abs. 2 BüG);
+b) für die Nichtigerklärung einer Einbürgerung (Art. 41 Abs. 2 BüG);
+c) für die Entlassung aus dem Schweizer Bürgerrecht (Art. 42 Abs. 2 BüG);
+d) für die Feststellung des Gemeinde-, Kantons- und Schweizer Bürgerrechts
+(Art. 49 Abs. 1 BüG);
+e) zur Beschwerdeführung gegen Entscheide der Verwaltungsbehörden des
+Bundes in Bürgerrechtssachen (Art. 51 Abs. 2 BüG).
+§3
+
+Departement des Innern
 
 1
+Das Departement des Innern ist zuständig:
+a) für Bericht und Antrag zuhanden des Bundes um Erteilung der eidgenössischen Einbürgerungsbewilligung (Art. 13 f. BüG) sowie zur Wiedereinbürgerung (Art. 25 BüG) und erleichterten Einbürgerung (Art. 32 BüG);
+b) zur Entgegennahme von Erhebungsaufträgen des Bundes (Art. 37 BüG) und
+deren Weiterleitung an die Einbürgerungsbehörde oder Polizei (§ 15 Abs. 2
+kBüG);
+c) für die Zustimmung zur Nichtigerklärung einer Einbürgerung durch die Bundesinstanz (Art. 41 Abs. 1 BüG);
 
-Das Departement des Innern trifft alle andern Anordnungen, welche zum Vollzug des Bundes- und des kantonalen Rechts erforderlich sind.
-2
-Es holt die Vernehmlassungen des zuständigen Gemeinderates ein, wenn sich
-die Anordnungen auch auf das Gemeindebürgerrecht auswirken.
-3
-Bei der Stellungnahme zu Gesuchen um Erteilung der eidgenössischen Einbürgerungsbewilligung, um Wiedereinbürgerung oder um erleichterte Einbürgerung
-unterbreitet das Departement die Akten dem Regierungsrat zum Entscheid,
-wenn es sich der Auffassung des zuständigen Gemeinderates nicht anschliessen
-kann.
-SRSZ 31.1.2000
+SRSZ 1.2.2013.
 
 1
 
 110.111
-§3
-
-c) Zivilstandsamt
-
-Die Zivilstandsbeamten erstatten dem Departement des Innern unverzüglich mit
-besonderem Formular Meldung, wenn
-a) minderjährige Schweizerkinder von einem Kantonsbürger adoptiert worden
-sind,
-b) Kantonsbürger durch Adoption das Bürgerrecht eines andern Kantons oder
-einer andern schwyzerischen Gemeinde erworben haben,
-c) Ehefrau und unmündige Kinder, die das Kantonsbürgerrecht besitzen, zusammen mit dem bisher ausländischen Ehemann und Vater das Bürgerrecht
-eines andern Kantons oder einer andern schwyzerischen Gemeinde erworben
-haben,
-d) Kantonsbürger das Bürgerrecht eines andern Kantons oder einer andern
-schwyzerischen Gemeinde erworben haben.
+d) für die Zustimmung zum Entzug des Schweizer Bürgerrechts (Art. 48 BüG);
+e) für die Entlassung aus dem Kantonsbürgerrecht (§ 16 kBüG);
+f) für den Vollzug der ordentlichen Einbürgerungen und für das Mitteilungsverfahren in Bürgerrechtsfällen.
+2
+Es trifft überdies alle anderen Anordnungen, welche zum Vollzug des eidgenössischen und kantonalen Rechts erforderlich sind.
 §4
 
-2. Entlassung aus dem Kantons- und Gemeindebürgerrecht
+Einbürgerungsbehörden
 
-1
+Die Einbürgerungsbehörden können die Polizei mit dem Erstellen von Erhebungsberichten beauftragen.
+III. Ordentliche Einbürgerung
 
-Gesuche um Entlassung aus dem Kantonsbürgerrecht sind beim Regierungsrat
-einzureichen.
-2
-Der Regierungsrat bewilligt die Entlassung aus dem Kantons- und Gemeindebürgerrecht nach Einholung eines Berichtes des Gemeinderates.
-3
-Der Verlust des Kantons- und Gemeindebürgerrechts tritt mit der Zustellung der
-Entlassungsurkunde ein.
+A. Materielle Voraussetzungen
 §5
 
-3. Aufhebung früheren Rechts
+Deutschkenntnisse
 
-Mit Inkrafttreten dieser Verordnung wird der Regierungsratsbeschluss vom 4.
-Februar 1953 betreffend den Vollzug des Bundesgesetzes über Erwerb und
+Der Gesuchsteller muss mindestens über schriftliche Deutschkenntnisse auf
+Referenzniveau B1 und mündliche Deutschkenntnisse auf Referenzniveau B2
+des gemeinsamen europäischen Referenzrahmens für Sprachen des Europarates
+verfügen.
+2
+Der Nachweis über die mündlichen Deutschkenntnisse kann in Standarddeutsch oder Dialekt erbracht werden.
 3
-Verlust des Schweizerbürgerrechts aufgehoben.
+Der auf eigene Kosten zu erbringende Nachweis über ausreichende Deutschkenntnisse ist erfüllt, wenn der Gesuchsteller:
+a) deutscher Muttersprache ist;
+b) während mindestens sieben Jahren in der Schweiz den Unterricht auf Volksschulstufe oder Sekundarstufe II in deutscher Sprache besucht hat und eine
+Bestätigung über den Unterrichtsbesuch vorlegt; oder
+c) über ein Sprachdiplom einer vom Departement des Innern anerkannten
+Bildungseinrichtung verfügt, das Deutschkenntnisse auf den geforderten Referenzniveaus ausweist.
+1
+
 §6
+
+Gesellschaftliche und politische Grundkenntnisse
+
+Der Gesuchsteller muss über Grundkenntnisse der gesellschaftlichen und
+politischen Verhältnisse in der Schweiz, im Kanton Schwyz und in der Gemeinde
+verfügen. Dazu gehören Grundkenntnisse insbesondere in den Bereichen:
+a) Geschichte und Geographie;
+b) Demokratie und Föderalismus;
+c) politische Rechte;
+d) soziale Sicherheit;
+e) Schule und Ausbildung.
+2
+Die Einbürgerungsbehörde beurteilt die Grundkenntnisse im Rahmen der persönlichen Anhörung oder verpflichtet den Gesuchsteller, auf seine Kosten bei
 1
+
 2
 
-4. Inkraftsetzung
+110.111
+einer vom Departement des Innern anerkannten Bildungseinrichtung eine Prüfung über die Grundkenntnisse abzulegen.
+§7
 
-Diese Verordnung tritt am 1. Januar 1971 in Kraft.
-Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+Finanzielle Verhältnisse
 
 1
+Geordnete finanzielle Verhältnisse sind im Zeitpunkt der Einreichung des Gesuchs gegeben, wenn
+a) das Betreibungsregister für die letzten fünf Jahre keine Einträge von Verlustscheinen und Betreibungen aufweist;
+b) alle fälligen Steuerforderungen bezahlt sind;
+c) in den letzten fünf Jahren keine wirtschaftliche Hilfe gemäss Sozialhilfegesetz bezogen wurde und in den fünf Jahren zuvor bezogene wirtschaftliche
+Hilfe vollständig zurückbezahlt ist; und
+d) die Lebenshaltungskosten und Unterhaltsverpflichtungen durch Einkommen,
+Vermögen und Rechtsansprüche gegen Dritte gedeckt sind.
+2
+Geordnete finanzielle Verhältnisse müssen während des ganzen Einbürgerungsverfahrens vorliegen.
 
-GS 15-825.
-GS 15-716.
+§8
+
+Leumund
+
+Einen tadellosen Leumund besitzt, wer seinen rechtlichen, sozialen und ethischen Verpflichtungen während längerer Zeit korrekt nachkommt.
+2
+Ein tadelloser strafrechtlicher Leumund ist im Zeitpunkt der Einreichung des
+Gesuchs gegeben, wenn
+a) der Strafregisterauszug für Privatpersonen keinen Eintrag aufweist;
+b) der Gesuchsteller in den letzten fünf Jahren vor Gesuchseinreichung nicht
+wegen eines Verbrechens, Vergehens oder einer Übertretung mit Busse über
+Fr. 1000.-- verurteilt wurde; und
+c) gegen den Gesuchsteller kein Strafverfahren hängig ist.
 3
-GS 13-449.
+Ein tadelloser Leumund muss während des ganzen Einbürgerungsverfahrens
+vorliegen.
+1
+
+§9
+
+Charta
+
+1
+Jeder volljährige Gesuchsteller hat eine Charta mit folgendem Inhalt zu unterzeichnen:
+„Ich anerkenne die demokratische und rechtsstaatliche Grundordnung der
+Schweiz und die grundlegenden Werte der schweizerischen Bundesverfassung
+wie die Menschenwürde, die Rechtsgleichheit und Gleichberechtigung von Mann
+und Frau, die Meinungsfreiheit und persönliche Freiheit jedes Menschen sowie
+das Gewaltmonopol des Staates.
+Ich halte mich an die Gesetze von Bund, Kanton und Gemeinde, kenne meine
+Rechte als Bürger und will alle Pflichten eines Bürgers gewissenhaft erfüllen.“
+2
+Die Einbürgerungsbehörde bestimmt, ob die Charta zusammen mit dem Gesuch unterzeichnet einzureichen ist oder ob die Unterzeichnung erst an der
+persönlichen Anhörung erfolgt.
+
+SRSZ 1.2.2013.
+
+3
+
+110.111
+§ 10
+
+Ausnahmen
+
+1
+Minderjährige und Personen mit einer psychischen oder geistigen Beeinträchtigung haben die Voraussetzungen entsprechend ihren Fähigkeiten zu erfüllen.
+2
+Die Einbürgerungsbehörden können in Einzelfällen Ausnahmen vorsehen, insbesondere aus Rücksicht auf das Alter, die Gesundheit oder andere ausserordentliche persönliche Umstände des Gesuchstellers.
+
+B. Formelle Voraussetzungen
+§ 11
+
+Gesuch
+
+Das Einbürgerungsgesuch ist auf dem amtlichen Formular zusammen mit den
+erforderlichen Unterlagen bei der Einbürgerungsbehörde der Wohnsitzgemeinde
+einzureichen.
+2
+Die Einbürgerungsbehörde stellt dem Departement des Innern eine Kopie des
+Formulars zu.
+3
+Ein gemeinsames Einbürgerungsgesuch können einreichen:
+a) Ehepaare;
+b) Personen in einer eingetragenen Partnerschaft;
+c) Eltern mit ihren minderjährigen Kindern.
+1
+
+§ 12
+
+Unterlagen
+
+1
+Dem Gesuch sind insbesondere die folgenden aktuellen Unterlagen beizulegen:
+a) Personenstandsdokumente über Geburt, Geschlecht, Namen, Abstammung
+und Zivilstand;
+b) Lebenslauf mit einer Aufstellung über die Aufenthalts- und Schulorte sowie
+die Arbeitsstellen in der Schweiz;
+c) allenfalls Familienausweis bzw. Ausweis über den registrierten Personenstand oder Personenstandsausweis;
+d) Wohnsitzbescheinigungen der letzten zwölf Jahre;
+e) Kopien der Niederlassungsbewilligung (Ausweis C) und des Reisepasses;
+f) Auszug aus dem Betreibungsregister;
+g) Bescheinigungen der Steuer- und der Fürsorgebehörden;
+h) Auszug aus dem Schweizerischen Strafregister und Erklärung betreffend
+hängiger Strafverfahren;
+i) Ausweis über ausreichende Deutschkenntnisse;
+j) Angabe von Referenzpersonen;
+k) unterzeichnete Charta, sofern die Unterzeichnung nicht an der persönlichen
+Anhörung erfolgt;
+l) Ausweis über die gesellschaftlichen und politischen Grundkenntnisse, sofern
+diese nicht an der persönlichen Anhörung beurteilt werden.
+2
+Gesuchsbeilagen, die nicht in deutscher Sprache abgefasst sind, müssen mit
+einer amtlich beglaubigten Übersetzung ergänzt werden.
+3
+Nach Einreichung des Gesuchs eintretende Änderungen im Personen- und
+Familienstand, im Namen, im Bürgerrecht und in der Adresse sowie Geburten
+
+4
+
+110.111
+und Todesfälle in der Familie sind der Einbürgerungsbehörde unverzüglich zu
+melden.
+§ 13
+
+Publikation
+
+1
+Innert drei Monaten nach Eingang des vollständigen Gesuchs ist dieses im
+Amtsblatt und in ortsüblicher Weise zu publizieren.
+2
+Sind die Voraussetzungen von § 7 Abs. 2 kBüG nicht erfüllt, so ist ohne Publikation auf das Gesuch nicht einzutreten.
+3
+Ein Nichteintretensbeschluss kann innert 20 Tagen nach der Verordnung über
+die Verwaltungsrechtspflege vom 6. Juni 19744 beim Verwaltungsgericht angefochten werden.
+
+§ 14
+
+Anhörung
+
+1
+Jeder Gesuchsteller wird von der Einbürgerungsbehörde oder einer Delegation
+persönlich angehört. Davon ausgenommen sind Kinder unter dem 12. Altersjahr.
+2
+Eingegangene Einwände und Bemerkungen werden dem Gesuchsteller in anonymisierter Form eröffnet, sofern sie nicht offensichtlich haltlos sind, keinerlei
+Zusammenhang mit dem konkreten Gesuch haben oder die Persönlichkeitsrechte des Gesuchstellers offensichtlich verletzen.
+3
+Der Gesuchsteller kann dazu an der Anhörung mündlich oder nachträglich
+schriftlich Stellung nehmen.
+
+§ 15
+
+Personenstandsregister
+
+Ist der Gesuchsteller im schweizerischen Personenstandsregister „Infostar“
+noch nicht eingetragen, lässt er sich im Verlaufe des kommunalen Einbürgerungsverfahrens beim zuständigen Zivilstandsamt registrieren.
+2
+Die Einbürgerungsbehörde koordiniert die Registrierung mit dem zuständigen
+Zivilstandsamt und dem Gesuchsteller.
+1
+
+C. Abschluss des Verfahrens
+§ 16
+
+Verlauf
+
+Nach rechtskräftiger Erteilung des Gemeindebürgerrechts stellt die Einbürgerungsbehörde die Einbürgerungsakten dem Departement des Innern zu.
+2
+Das Departement leitet die Akten nach deren Prüfung an das Bundesamt für
+Migration zur Erteilung der eidgenössischen Einbürgerungsbewilligung weiter.
+3
+Nach Erteilung der eidgenössischen Einbürgerungsbewilligung stellt der Regierungsrat dem Kantonsrat Antrag auf Erteilung des Kantonsbürgerrechts.
+1
+
+§ 17
+
+Bürgerrechtsurkunde
+
+Nach Rechtskraft der Einbürgerung stellt der Regierungsrat dem Neubürger eine
+Bürgerrechtsurkunde aus.
+SRSZ 1.2.2013.
+
+5
+
+110.111
+IV. Weitere Bürgerrechtsverfahren
+§ 18
+
+Wiedereinbürgerung und erleichterte Einbürgerung
+
+Gesuche um Wiedereinbürgerung oder um erleichterte Einbürgerung sind auf
+amtlichem Formular beim Bundesamt für Migration einzureichen.
+§ 19
+
+Bürgerrechtsentlassung
+
+1
+Gesuche um Entlassung aus dem Kantons- und Gemeindebürgerrecht sind
+beim Departement des Innern einzureichen.
+2
+Es legt die einzureichenden Unterlagen fest.
+
+V. Gebühren
+§ 20
+1
+Soweit für die gebührenpflichtigen Verrichtungen der kantonalen Behörden
+nicht die Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton
+Schwyz vom 20. Januar 19755 massgebend ist, werden je nach Arbeitsaufwand
+folgende Gebühren erhoben:
+a) ordentliche Einbürgerung Einzelpersonen
+Fr. 100.-- bis
+500.-b) ordentliche Einbürgerung Ehepaare,
+registrierte Partnerschaften und Familien
+Fr. 100.-- bis 1 000.-die Hälfte der Maximalgebühren
+c) Einbürgerung von Schweizern
+d) Entlassung aus dem Bürgerrecht
+Fr. 100.-- bis
+500.-e) weitere Bürgerrechtsverfahren oder -vorgänge Fr. 100.-- bis
+500.-2
+Die Höchstansätze dieser Gebühren dürfen bis 100 % überschritten werden,
+wenn die Behandlung eines Gesuchs einen überdurchschnittlichen Arbeitsaufwand erfordert.
+3
+Die vom Gemeinderat erlassene Gebührenordnung für das kommunale Einbürgerungsverfahren bedarf der Genehmigung durch den Regierungsrat.
+
+VI. Übergangs- und Schlussbestimmungen
+§ 21
+
+Übergangsbestimmung
+
+1
+Für Gesuchsteller, die im Zeitpunkt des Inkrafttretens dieser Verordnung die
+eidgenössische Einbürgerungsbewilligung besitzen, wird das Einbürgerungsverfahren unter Vorbehalt von §§ 7 und 8 nach bisherigem Recht fortgesetzt.
+2
+Für Zuständigkeit und Rechtsmittelverfahren gilt das neue Recht.
+
+6
+
+110.111
+§ 22
+
+Aufhebung früheren Rechts
+
+Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
+a) Vollziehungsverordnung zum eidgenössischen und kantonalen Gesetz über
+Erwerb und Verlust des Bürgerrechts vom 7. Dezember 1970;6
+b) Regierungsratsbeschluss betreffend den Eid oder das Handgelübde der
+Neubürger vom 5. Juni 1943;7
+c) Verordnung über vorläufige Regelungen zur Erteilung des Gemeindebürgerrechts vom 26. August 2003.8
+§ 23
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2013 in Kraft.9
+Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+1
 2
 
+1
+
+GS 23-36.
+SR 141.0.
+3
+SRSZ 110.100.
+4
+SRSZ 234.110.
+5
+SRSZ 173.111.
+6
+GS 15-825; SRSZ 110.111.
+7
+GS 12-324; SRSZ 110.112.
+8
+GS 20-409; SRSZ 110.113.
+9
+Abl 2012 1386.
 2
+
+SRSZ 1.2.2013.
+
+7
