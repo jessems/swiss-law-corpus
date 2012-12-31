@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/27310/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27314/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 30 mai 1990
 
 sur les améliorations foncières (LAF)
-
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 29 avril 1998 sur l’agriculture (LAgr) et ses
 ordonnances d’exécution ;
@@ -24,8 +23,6 @@ Vu la loi du 3 octobre 2006 sur l’agriculture (LAgri) ;
 Vu la loi du 2 mars 1999 sur les forêts et la protection contre les
 catastrophes naturelles (LFCN) ;
 Vu les articles 702 et 703 du code civil suisse ;
-Vu l’article 285 de la loi du 22 novembre 1911 d’application du code civil
-suisse pour le canton de Fribourg ;
 Vu le message du Conseil d’Etat du 8 juillet 1988 ;
 Sur la proposition de cette autorité,
 
@@ -36,30 +33,25 @@ Art. 1
 
 Champ d’application
 
-1 La loi régit les améliorations foncières entreprises sur
-
-le territoire du
+La loi régit les améliorations foncières entreprises sur le territoire du
 canton avec le concours des pouvoirs publics.
 2 Elle s’applique aux immeubles agricoles, viticoles et forestiers, selon le
 régime propre à chacun d’eux.
 3 Le remembrement des terrains à bâtir est régi par la loi sur l’aménagement
 du territoire et les constructions, sous réserve de l’article 85 al. 3 de la
 présente loi.
+1
 
+Art. 2
+Définition des améliorations foncières
+1 Sont réputés améliorations foncières les mesures et les ouvrages, y
+compris les bâtiments ruraux, tendant à assurer une utilisation rationnelle
 1
 
 Améliorations foncières – L
 
-Art. 2
-
 917.1
 
-Définition des améliorations foncières
-
-1
-
-Sont réputés améliorations foncières les mesures et les ouvrages, y
-compris les bâtiments ruraux, tendant à assurer une utilisation rationnelle
 du sol, à en maintenir ou accroître le rendement, à en faciliter l’exploitation
 et à le préserver des dévastations ou destructions que pourraient causer les
 éléments naturels.
@@ -69,6 +61,7 @@ Art. 3
 
 Attributions
 1. Conseil d’Etat
+
 Le Conseil d’Etat :
 a) exerce la haute surveillance dans le domaine des améliorations
 foncières ;
@@ -88,28 +81,25 @@ sont réservées.
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
 Art. 5
-
 3. Services
-
-1
-
-Le Service de l’agriculture est le service chargé des améliorations
+1 Le Service de l’agriculture est le service chargé des améliorations
 foncières agricoles et viticoles et le Service des forêts et de la faune, celui à
 qui incombent les améliorations forestières.
 2 Ils collaborent étroitement, lorsque les deux domaines sont touchés.
 3 Chacun dans son domaine :
+
 a) veille à ce que les diverses opérations envisagées se déroulent
 conformément à la loi ;
 b) donne à cette fin les conseils, ordres et instructions nécessaires ;
+c) contrôle la gestion de l’entreprise ;
+d) prend les décisions que la loi ou le règlement d’exécution placent dans
+sa compétence.
 2
 
 Améliorations foncières – L
 
 917.1
 
-c) contrôle la gestion de l’entreprise ;
-d) prend les décisions que la loi ou le règlement d’exécution placent dans
-sa compétence.
 Art. 6
 
 4. Commission pour l’amélioration des structures
@@ -117,6 +107,7 @@ en agriculture et experts
 1 L’article 12 de la loi du 3 octobre 2006 sur l’agriculture s’applique aux
 requêtes importantes de subventions d’améliorations foncières.
 2 Le Conseil d’Etat peut faire appel à des experts.
+
 Art. 7
 
 Direction technique de l’entreprise
@@ -153,17 +144,20 @@ Art. 10
 Amélioration imposée
 1 Dans l’intérêt public, notamment lors de la construction de routes, de
 voies ferrées ou lors de corrections de cours d’eau, le Conseil d’Etat peut
+ordonner l’exécution d’un remaniement parcellaire ou d’une autre
+amélioration foncière, ainsi que les mesures propres à assurer le maintien
+des aires agricole, viticole et forestière.
+
 3
 
 Améliorations foncières – L
 
 917.1
 
-ordonner l’exécution d’un remaniement parcellaire ou d’une autre
-amélioration foncière, ainsi que les mesures propres à assurer le maintien
-des aires agricole, viticole et forestière.
-2 L’entreprise s’organise sous la forme d’un syndicat d’améliorations
+L’entreprise s’organise sous la forme d’un syndicat d’améliorations
 foncières. Au besoin, le Conseil d’Etat décide de cette organisation.
+2
+
 Art. 11
 Etendue de l’entreprise
 1 L’entreprise d’améliorations foncières s’étend, en règle générale, à une
@@ -172,11 +166,8 @@ région pourvue de limites naturelles ou formant une entité économique.
 d’amélioration, elle ne doit pas compromettre la réalisation ultérieure d’un
 plan d’ensemble.
 Art. 12
-
 Entreprises intercantonales
-
 1 Lorsqu’une entreprise s’étend au-delà du territoire cantonal, le Conseil
-
 d’Etat cherche une entente avec le canton voisin.
 2 Lorsque les améliorations foncières entreprises par un canton voisin
 touchent une partie du sol fribourgeois, le Conseil d’Etat peut décider que
@@ -185,21 +176,21 @@ Art. 13
 
 Raccordement à une autre entreprise
 
-1
-
 La Direction est compétente pour décider, après avoir pris l’avis des
 autres Directions que cela concerne, le raccordement d’une entreprise
 d’améliorations foncières à une autre entreprise du même genre.
+
+1
+
 2 Elle décide s’il y a lieu de verser une indemnité et en fixe le montant.
+
 Art. 14
-
 Coordination
-
 1 Lors de l’élaboration de projets d’améliorations foncières, le Service de
-
 l’agriculture ou le Service des forêts et de la faune assure la coordination
 avec les services et les commissions cantonales que concernent ces projets.
 2 ...
+
 Art. 15
 Protection de la région
 Tout projet d’améliorations foncières doit tenir compte des intérêts de la
@@ -209,9 +200,12 @@ Art. 16
 
 Enquête publique
 
-1 Le maître de l’ouvrage met à l’enquête publique pendant trente jours
-
+Le maître de l’ouvrage met à l’enquête publique pendant trente jours
 chaque phase du projet à réaliser et les documents y relatifs.
+
+1
+
+2 ...
 
 4
 
@@ -219,7 +213,6 @@ Améliorations foncières – L
 
 917.1
 
-2 ...
 3 L’avis d’enquête est publié une fois dans la Feuille officielle, affiché au
 
 pilier public de chaque commune et communiqué sous pli recommandé à
@@ -228,11 +221,8 @@ chaque propriétaire.
 procédure d’opposition. Il indique également le local où est déposé le
 dossier d’enquête.
 Art. 17
-
 Enquête restreinte
-
 1 Si le projet est de minime importance et ne touche qu’un nombre restreint
-
 de personnes, il est mis à l’enquête, durant trente jours, auprès de ces
 personnes seulement, à la condition toutefois qu’une enquête publique ne
 soit pas exigée par la législation spéciale.
@@ -262,15 +252,11 @@ législation sur les routes.
 3 Toutefois, les ouvrages du bâtiment sont soumis exclusivement à
 l’enquête publique et à l’obligation du permis de construire prévues par la
 législation sur l’aménagement du territoire et les constructions.
-Art. 18b
-
-b) Procédure d’approbation
-
-1
-
-La Direction statue sur les recours contre les décisions prises sur
+Art. 18b b) Procédure d’approbation
+1 La Direction statue sur les recours contre les décisions prises sur
 opposition (art. 209 al. 3) et rend sa décision relative à l’approbation du
 projet.
+
 5
 
 Améliorations foncières – L
@@ -316,21 +302,20 @@ Initiateurs
 1 Les initiateurs (art. 9) adressent leur demande au service compétent et
 
 requièrent le concours des pouvoirs publics.
+
 2 Le service compétent se prononce après avoir, au besoin, pris l’avis de la
+
 commission consultative et celui d’experts.
 
 6
 
 Améliorations foncières – L
 
-Art. 22
-
 917.1
 
+Art. 22
 Travaux préparatoires
-
 1 Lorsque le concours des pouvoirs publics est assuré, les initiateurs font
-
 établir, en accord avec le service compétent, un avant-projet comprenant
 notamment l’énumération des opérations envisagées, un devis estimatif, le
 périmètre proposé et les sous-périmètres envisagés.
@@ -356,8 +341,11 @@ Frais
 1 Si le syndicat ne se constitue pas, les frais des opérations préliminaires
 
 sont pris en charge par l’Etat.
+
 2 Si le syndicat se constitue, ces frais sont à sa charge, sous réserve des
+
 subventions.
+
 B. Constitution du syndicat
 Art. 25
 
@@ -377,14 +365,11 @@ registre foncier et sis dans le périmètre proposé.
 
 Améliorations foncières – L
 
-Art. 27
-
 917.1
 
+Art. 27
 3. Représentation
-
 1 Les titulaires d’un droit de copropriété ou de propriété commune sont
-
 représentés par un seul mandataire, porteur d’une procuration écrite et ne
 disposant que d’une seule voix.
 2 Les autres propriétaires peuvent se faire représenter par une personne
@@ -402,8 +387,11 @@ générale ultérieure à la même majorité.
 3 Les voix des propriétaires absents, ou qui n’ont pas voté, ou qui ont voté
 blanc, et les voix nulles sont ajoutées à celles des votants favorables.
 Art. 29
+
 5. Autres attributions
+
 1 En outre, l’assemblée :
+
 a) adopte les statuts du syndicat ;
 b) nomme le président, les autres membres du comité, les vérificateurs des
 comptes et leurs suppléants ;
@@ -416,18 +404,12 @@ soit la surface de ses immeubles. En cas d’égalité, le président départage
 3 Les mêmes décisions peuvent aussi être prises lors d’une assemblée
 générale ultérieure.
 Art. 30
-
 Approbation des statuts
-
 Les statuts et leurs modifications sont soumis à l’approbation du Conseil
 d’Etat.
 Art. 31
-
 Effets de l’approbation
-
-1
-
-L’approbation des statuts confère au syndicat la personnalité de droit
+1 L’approbation des statuts confère au syndicat la personnalité de droit
 public.
 
 8
@@ -436,8 +418,6 @@ Améliorations foncières – L
 
 917.1
 
-2
-
 L’entreprise devient alors obligatoire pour tout ayant droit sur les
 immeubles inclus dans le périmètre de constitution, qu’il soit titulaire de
 droits réels ou personnels.
@@ -445,11 +425,11 @@ droits réels ou personnels.
 en droits et en obligations. L’acte notarié doit contenir une attestation de
 l’acquéreur selon laquelle il a été informé par le syndicat de l’état de ces
 droits et obligations.
+2
+
 Art. 32
 
 Mention
-
-1
 
 Dès l’approbation des statuts, le service compétent requiert le
 conservateur du registre foncier de mentionner, sur les feuillets de tous les
@@ -459,6 +439,8 @@ précédant l’établissement du registre foncier fédéral, la procédure
 d’établissement dudit registre.
 2 A cet effet, il produit un exemplaire des statuts approuvés et un plan du
 périmètre de constitution.
+1
+
 C. Organisation du syndicat
 Art. 33
 
@@ -486,12 +468,10 @@ enquêtes.
 
 Améliorations foncières – L
 
-Art. 34
-
 917.1
 
+Art. 34
 Droit supplétif
-
 A défaut de prescription légale ou statutaire, les dispositions du code civil
 sur les associations sont applicables par analogie.
 Art. 35
@@ -518,6 +498,7 @@ Art. 37
 1 L’assemblée est le pouvoir suprême du syndicat.
 2 Sous réserve des articles 28 al. 2 et 29 al. 3, elle a notamment les
 attributions suivantes :
+
 a) elle adopte la modification des statuts ;
 b) elle réélit ou remplace le président, les autres membres du comité, les
 vérificateurs des comptes et leurs suppléants, les membres de la
@@ -526,13 +507,9 @@ c) elle statue sur les avances de frais et le mode de paiement ;
 d) elle décide des modifications importantes du projet ;
 e) elle décide de la création de sous-périmètres ;
 f) elle décide de la dissolution du syndicat.
-
 Art. 38
-
 3. Convocation
-
 1 Jusqu’au décompte final, l’assemblée générale se réunit chaque année et,
-
 de plus, sur convocation du comité ou demande écrite et motivée du
 cinquième des membres du syndicat.
 2 La convocation, portant l’ordre du jour, est adressée individuellement au
@@ -578,9 +555,7 @@ L’Etat et, si elles ne sont pas représentées au comité, les communes qui
 accordent des subventions sont invités aux séances du comité. Leurs
 délégués ont voix consultative.
 Art. 42
-
 Vérificateurs des comptes
-
 Les vérificateurs des comptes et leurs suppléants peuvent être choisis en
 dehors des membres du syndicat.
 Art. 43
@@ -607,19 +582,26 @@ Art. 44
 1 La commission prend toutes les décisions que placent dans sa compétence
 la loi, le règlement d’exécution et les statuts.
 2 Le syndicat peut lui confier d’autres tâches.
+
 Art. 45
+
 Mesures de surveillance
+
 1 Le syndicat ou, à défaut d’une décision de celui-là, le Conseil d’Etat
+
 prend les mesures appropriées à l’encontre des membres des organes,
 secrétaire, caissier ou direction technique, lorsqu’ils négligent ou violent
 intentionnellement leurs obligations.
 2 Les mesures sont :
+
 a) l’avertissement ;
 b) l’amende jusqu’à 5000 francs ;
 c) la révocation.
 D. Le périmètre et ses modifications
 Art. 46
+
 Obligation de déterminer un périmètre
+
 Un périmètre est déterminé pour tous les syndicats d’améliorations
 foncières.
 Art. 47
@@ -638,23 +620,17 @@ périmètre de constitution, le comité soumet le cas à l’assemblée généra
 
 Améliorations foncières – L
 
-Art. 48
-
 917.1
 
+Art. 48
 2. Mise à l’enquête
-
-1
-
-Le périmètre délimité par la commission de classification est mis à
+1 Le périmètre délimité par la commission de classification est mis à
 l’enquête publique.
 2 Après liquidation des oppositions et recours, il devient définitif.
+
 Art. 49
-
 3. Modifications
-
 1 Pour toutes les modifications ultérieures, il est procédé conformément aux
-
 articles 47 et 48.
 2 Le Conseil d’Etat peut ordonner la modification du périmètre de
 l’entreprise.
@@ -678,9 +654,7 @@ définitif, un géomètre breveté est habilité à établir d’office et sans 
 signature du propriétaire un verbal de division. Il en requiert l’inscription
 au registre foncier.
 Art. 52
-
 Modification des mentions
-
 Dès que le périmètre est définitivement fixé et pour chaque modification
 ultérieure, le service compétent requiert le registre foncier de procéder aux
 compléments ou radiations de mentions nécessaires.
@@ -698,15 +672,11 @@ commission de classification et mis à l’enquête publique.
 
 Améliorations foncières – L
 
-Art. 54
-
 917.1
 
+Art. 54
 2. Exécution des opérations
-
-1
-
-Les opérations d’améliorations foncières ne concernant qu’un souspérimètre sont décidées par les membres du syndicat dont les immeubles
+1 Les opérations d’améliorations foncières ne concernant qu’un souspérimètre sont décidées par les membres du syndicat dont les immeubles
 sont compris dans celui-là.
 2 L’assemblée de ces membres peut, au besoin, nommer une commission de
 classification ayant pour tâche d’exécuter les opérations décidées dans le
@@ -727,9 +697,7 @@ Travaux nécessaires
 Les voisins d’un syndicat sont tenus de supporter, moyennant d’éventuelles
 indemnités, les travaux nécessaires à l’exécution des améliorations.
 Art. 56
-
 Emprise nécessaire
-
 Si la réalisation d’une amélioration foncière exige, hors périmètre, une
 emprise de terrain peu importante, le propriétaire est tenu d’y consentir,
 moyennant compensation en nature ou, subsidiairement, pleine indemnité.
@@ -750,10 +718,10 @@ Art. 59
 
 Procédure
 
-1
-
 La commission de classification recherche une entente avec le
 propriétaire.
+1
+
 14
 
 Améliorations foncières – L
@@ -812,20 +780,16 @@ Améliorations foncières – L
 2 Le tableau de répartition est dressé par la commission de classification qui
 
 peut, au besoin, exiger la production des valeurs fiscales.
+
 Art. 64
-
 2. Décompte final
-
 Le décompte final est adressé à chacun personnellement, sous pli
 recommandé, avec indication du délai d’opposition, après la liquidation des
 oppositions et des recours déposés contre le tableau de répartition des frais
 d’exécution.
 Art. 65
-
 3. Avis aux créanciers gagistes
-
 1 Lorsque des soultes sont dues par le syndicat, les créanciers gagistes sont
-
 informés par publication dans la Feuille officielle que le décompte final est
 établi et qu’il peut être consulté auprès du syndicat.
 2 Ils disposent d’un délai péremptoire de soixante jours dès la publication
@@ -845,7 +809,7 @@ Art. 67
 
 1 Les contributions fixées dans le décompte final sont garanties par une
 
-hypothèque légale (art. 324 LACC), moyennant inscription au registre
+hypothèque légale (art. 73 LACC), moyennant inscription au registre
 foncier.
 2 L’inscription est requise par le comité dans les trois mois qui suivent
 l’échéance de chaque annuité.
@@ -863,14 +827,12 @@ collectivité publique.
 
 Améliorations foncières – L
 
-Art. 69
-
 917.1
 
+Art. 69
 2. Hypothèque légale
-
 Les contributions d’entretien sont garanties par une hypothèque légale (art.
-324 LACC).
+73 LACC).
 Art. 70
 
 Force exécutoire
@@ -891,8 +853,6 @@ Art. 72
 
 Dissolution par l’Etat
 
-1
-
 Lorsqu’un syndicat a atteint le but fixé par ses statuts et rempli ses
 obligations, mais que ses organes ne veulent ou ne peuvent décider sa
 dissolution, le Conseil d’Etat le dissout d’office.
@@ -901,10 +861,10 @@ par ses statuts ou ne peut manifestement pas l’atteindre ni remplir ses
 obligations. Le Conseil d’Etat arrête les mesures à prendre ; il décide
 notamment du paiement des frais, du remboursement des subventions et de
 l’attribution des actifs éventuels.
+1
+
 Art. 73
-
 Affectation du solde des avoirs
-
 Lors de la dissolution du syndicat, l’excédent éventuel des avoirs doit être
 affecté à l’entretien des ouvrages.
 CHAPITRE DEUXIÈME
@@ -913,11 +873,11 @@ Art. 74
 
 Définition
 
-1
-
 Sont considérées comme entreprises de droit privé les améliorations
 foncières qui sont réalisées par un seul propriétaire ou par plusieurs
 propriétaires unanimes.
+1
+
 17
 
 Améliorations foncières – L
@@ -927,24 +887,22 @@ Améliorations foncières – L
 2 Elles sont régies par le droit privé, sous réserve des articles 75 à 78.
 
 Art. 75
+
 Convention
+
 1 Les propriétaires passent une convention et s’organisent conformément au
+
 droit privé.
 2 Lorsque l’amélioration foncière peut être subventionnée, la convention est
 soumise à l’approbation du service compétent.
 Art. 76
-
 Enquête publique
-
 Les mises à l’enquête à l’intention des tiers sont faites conformément à
 l’article 16.
+
 Art. 77
-
 Obligations des voisins
-
-1
-
-Les voisins de l’entreprise de droit privé sont tenus de supporter,
+1 Les voisins de l’entreprise de droit privé sont tenus de supporter,
 moyennant d’éventuelles indemnités, les travaux nécessaires à l’exécution
 des améliorations.
 2 Les contestations relatives à la nécessité de ces travaux ou à
@@ -975,14 +933,11 @@ d’intérêt public tels qu’adductions d’eau, assainissements et chemins.
 
 Améliorations foncières – L
 
-Art. 80
-
 917.1
 
+Art. 80
 Entreprises à caractère d’amélioration foncière prépondérant
-
 1 Le titre troisième de la loi ne s’applique aux entreprises communales et
-
 intercommunales qui répondent de manière prépondérante à la définition de
 l’amélioration foncière que dans la mesure des exigences et principes
 propres à chaque genre d’amélioration, et le titre sixième que dans la
@@ -990,6 +945,7 @@ mesure prévue aux articles 197 al. 1 let. b et 203.
 2 En cas de contestation sur le caractère prépondérant de l’entreprise, le
 Conseil d’Etat statue.
 3 Sont en outre applicables à de telles entreprises :
+
 a) par analogie les articles 55 à 59 relatifs aux droits et aux obligations des
 voisins, les compétences de la commission de classification étant
 dévolues au conseil communal ou au comité de direction ;
@@ -1039,12 +995,18 @@ dans le périmètre.
 
 Art. 84
 Direction technique
-1 La direction technique est assumée par un géomètre breveté. Sa
+La direction technique est assumée par un géomètre breveté. Sa
 nomination est soumise à la ratification de la Direction.
+
+1
+
 2 Le géomètre assume le secrétariat de la commission de classification.
-3 La direction technique peut lui être retirée s’il abuse directement ou
+
+La direction technique peut lui être retirée s’il abuse directement ou
 indirectement de sa fonction au profit de ses intérêts personnels ou de ceux
 de ses proches.
+3
+
 Art. 85
 
 Périmètre
@@ -1061,12 +1023,8 @@ opérations de remaniement que s’ils sont indispensables à la réalisation du
 projet ou si leurs propriétaires le requièrent.
 
 Art. 86
-
 Modifications des immeubles
-
-1
-
-Dès l’inscription au registre foncier de la mention « amélioration
+1 Dès l’inscription au registre foncier de la mention « amélioration
 foncière » et jusqu’à l’entrée en vigueur du nouvel état de propriété, aucune
 modification de fait ou de droit ne peut être apportée aux immeubles inclus
 dans le périmètre sans l’autorisation du service compétent. La commission
@@ -1088,18 +1046,20 @@ propriété doivent cependant être visés par le service compétent.
 5 Le conservateur du registre foncier refuse l’inscription des actes ne
 portant pas l’autorisation ou le visa requis.
 Art. 87
+
 Droits non inscrits
+
 1 Lorsque le remaniement parcellaire est suivi de l’établissement du registre
+
 foncier fédéral, le conservateur, après avoir opéré la mention de la
 procédure d’améliorations foncières, invite par deux fois les titulaires de
 droits réels non inscrits sur les immeubles concernés à en demander
 l’inscription par réquisition écrite, à lui adressée, dans les deux mois à
 compter de la seconde publication.
 2 Le Conseil d’Etat fixe les modalités de la publication.
+
 Art. 88
-
 Mutations
-
 Dès la constitution du syndicat et jusqu’à la mise en vigueur du cadastre
 transitoire, les mutations se font conjointement sur la base du registre
 foncier et des documents du remaniement.
@@ -1112,12 +1072,14 @@ l’inscription du nouvel état au registre foncier, le droit de préemption lé
 des voisins est supprimé.
 Art. 90
 Restrictions dans les mutations
-1 La commission de classification n’est pas tenue de prendre en
+La commission de classification n’est pas tenue de prendre en
 considération les mutations intervenues dans le laps de temps nécessaire à
 la mise au point précise du nouvel état et pendant l’enquête sur le nouvel
 état de propriété.
 2 Le comité informe les membres du syndicat par publication dans la
 Feuille officielle.
+1
+
 Art. 91
 Ancien état
 1 Le géomètre établit le document relatif à l’ancien état des propriétés, sur
@@ -1144,7 +1106,7 @@ jusqu’à l’entrée en vigueur du registre transitoire. Le géomètre tient �
 les documents du remaniement parcellaire.
 Art. 92
 Traitement des droits non inscrits
-1 Lorsque la production d’un droit non inscrit n’est pas manifestement
+Lorsque la production d’un droit non inscrit n’est pas manifestement
 infondée, le conservateur, d’entente avec le géomètre, convoque le
 propriétaire du fonds prétendument grevé et, au besoin, les autres
 intéressés, et sollicite leur consentement à l’inscription de ce droit.
@@ -1154,10 +1116,10 @@ inscription ou non ; dans ce dernier cas, l’avis précise que, si une
 inscription ou une inscription provisoire du droit n’est pas obtenue du juge
 dans les deux mois à compter de la clôture de l’enquête de l’ancien état, ce
 droit sera aboli.
+1
+
 Art. 93
-
 Abolition des droits réels non inscrits
-
 Les droits réels qui n’ont pas fait l’objet d’une inscription ou d’une
 inscription provisoire dans les deux mois dès la clôture de l’enquête de
 l’ancien état sont définitivement abolis.
@@ -1173,12 +1135,10 @@ techniques des chemins sur la proposition de la commission de
 classification et sous réserve de l’approbation du service compétent. Les
 communes sont consultées.
 3 Ces décisions sont prises avant l’établissement du nouvel état.
+
 Art. 95
-
 2. Reprise des chemins
-
 1 Généralement et sous réserve de l’approbation de l’autorité communale
-
 compétente, les chemins sont repris par la commune.
 
 22
@@ -1187,10 +1147,11 @@ Améliorations foncières – L
 
 917.1
 
-2
-
 Les chemins non repris peuvent être classés chemins publics de
 dévestiture par la commission de classification.
+
+2
+
 Art. 96
 
 3. Chemins non repris
@@ -1217,8 +1178,11 @@ deviennent propriété des intéressés, de la commune ou d’un syndicat
 d’entretien constitué selon l’article 174. La commission de classification
 décide de cette attribution.
 Art. 98
+
 Prise de possession anticipée
+
 1 Lorsque des chemins et ouvrages d’intérêt général sont construits avant la
+
 mise en culture, les propriétaires sont tenus de mettre à la disposition du
 syndicat les terrains nécessaires.
 2 En cas d’inconvénients importants, une compensation est due ; elle est
@@ -1243,12 +1207,9 @@ périmètre.
 
 Améliorations foncières – L
 
-Art. 101
-
 917.1
 
-3. Taxes de détail
-
+Art. 101 3. Taxes de détail
 Dès que les taxes types ont été fixées, la commission de classification
 délimite et taxe les terres comprises dans le périmètre, de façon à permettre
 le calcul de la valeur totale de chaque propriété (prétention brute).
@@ -1299,15 +1260,10 @@ d’intérêt.
 
 Améliorations foncières – L
 
-Art. 106
-
 917.1
 
-Plus-values et moins-values
-
-1
-
-Les plus-values et moins-values sont des améliorations ou des
+Art. 106 Plus-values et moins-values
+1 Les plus-values et moins-values sont des améliorations ou des
 dépréciations de terrains résultant de travaux exécutés après la taxation de
 détail.
 2 Elles font l’objet d’une taxation spéciale et sont compensées si possible en
@@ -1353,12 +1309,9 @@ répartis équitablement entre tous les membres du syndicat.
 
 Améliorations foncières – L
 
-Art. 111
-
 917.1
 
-Propriété de minime importance
-
+Art. 111 Propriété de minime importance
 Si les opérations de remaniement ne permettent pas d’attribuer à un
 propriétaire d’une parcelle de minime importance, en compensation de sa
 prétention nette, une parcelle qui soit économiquement et rationnellement
@@ -1373,7 +1326,9 @@ opérations sont nécessaires à la réalisation du remaniement parcellaire.
 2 Elle reporte les droits maintenus.
 3 Elle taxe, au besoin, les droits traités.
 4 Les droits et leur taxation éventuelle sont mis à l’enquête en même temps
+
 que le nouvel état de propriété.
+
 Art. 113 2. des sentiers publics
 La commission de classification adapte également les sentiers publics,
 conformément à l’article 112.
@@ -1408,9 +1363,11 @@ Améliorations foncières – L
 
 917.1
 
-3 Le comité peut également mettre les frais d’exécution à la charge du
+3 Le comité peut également
 
+mettre les frais d’exécution à la charge du
 récalcitrant et exiger de celui-ci la réparation du dommage.
+
 Art. 116
 
 Cadastre transitoire
@@ -1418,7 +1375,9 @@ Cadastre transitoire
 1 Le cadastre transitoire est l’ensemble des documents qui décrivent les
 
 immeubles et leur statut juridique à la suite du remaniement parcellaire.
+
 2 Le géomètre établit le cadastre transitoire qui comprend :
+
 a) les plans et l’état descriptif des biens-fonds ;
 b) l’état des droits de propriété, des annotations, des mentions et des droits
 réels limités, à l’exclusion des droits de gages ;
@@ -1429,14 +1388,15 @@ du registre foncier fédéral.
 4 Les limites indiquées sur les plans ne comprennent pas nécessairement les
 points limites.
 5 Les droits reportés, mais non traités, ne font pas l’objet d’une enquête.
+
 Art. 117
 
 Report des droits de gages
 
 1 Le cadastre transitoire est remis au conservateur du registre foncier.
 2 Le conservateur du registre foncier reporte les droits de gages et les met à
-
 l’enquête, conformément à la législation sur le registre foncier.
+
 Art. 118
 
 Approbation et entrée en vigueur
@@ -1462,20 +1422,15 @@ Améliorations foncières – L
 
 917.1
 
-2
-
 Si des limites sont sensiblement modifiées, la commission de
 classification requiert l’accord des propriétaires touchés ou prend une
 décision. Les modifications doivent figurer sur les plans d’abornement et
 dans les documents du remaniement.
 3 Une copie des plans d’abornement est déposée au registre foncier et
 remplace ceux du cadastre transitoire.
-Art. 120
+2
 
-Objet des enquêtes
-
-1
-
+Art. 120 Objet des enquêtes
 Le comité met à l’enquête, conformément à l’article 16, les phases
 suivantes :
 a) le périmètre général de l’entreprise et les sous-périmètres éventuels
@@ -1487,6 +1442,8 @@ c) les principes de taxation, les taxes types, les taxes de détail et les
 prétentions de chaque propriétaire ;
 d) le réseau général des chemins et les autres ouvrages collectifs, leur
 classification ainsi que leurs principales caractéristiques ;
+1
+
 e) les retenues ;
 f) le nouvel état de propriété, des servitudes, des charges foncières, des
 droits personnels annotés et des sentiers publics ainsi que les soultes et
@@ -1509,22 +1466,21 @@ Améliorations foncières – L
 CHAPITRE DEUXIÈME
 Remaniements parcellaires occasionnés par des travaux d’intérêt
 public
-Art. 121 Droit applicable
-1 Sous réserve des articles 122 à 128, les remaniements exécutés à
+Art. 121
+
+Droit applicable
+
+Sous réserve des articles 122 à 128, les remaniements exécutés à
 l’occasion de travaux d’intérêt public, volontaires ou imposés, sont régis
 par les dispositions applicables aux remaniements parcellaires agricoles.
 2 En cas de contestation sur le caractère d’intérêt public de l’ouvrage à
 réaliser, le Conseil d’Etat statue.
-Art. 122
+1
 
-Avant-projet
-
+Art. 122 Avant-projet
 L’avant-projet de remaniement est établi conformément à la législation
 spéciale.
-Art. 123
-
-Périmètre
-
+Art. 123 Périmètre
 Le périmètre est fixé de manière à permettre une nouvelle répartition des
 terres qui puisse efficacement et rationnellement réparer les inconvénients
 causés à la propriété par l’exécution des travaux.
@@ -1557,14 +1513,10 @@ remaniement.
 
 Améliorations foncières – L
 
-Art. 126
-
 917.1
 
-Frais
-
+Art. 126 Frais
 1 Les frais administratifs, d’étude, de travaux géométriques et ceux de la
-
 commission de classification sont à la charge du maître de l’ouvrage
 d’intérêt public.
 2 Les frais des travaux collectifs sont entièrement à la charge du maître de
@@ -1574,6 +1526,7 @@ l’ont déjà été.
 des travaux collectifs sont répartis d’entente entre le syndicat et le maître de
 l’ouvrage.
 4 En cas de contestation, le Conseil d’Etat décide.
+
 Art. 127 Décompte final
 A l’achèvement des travaux du remaniement, le comité établit le décompte
 final et le soumet pour approbation au maître de l’ouvrage d’intérêt public.
@@ -1582,6 +1535,7 @@ Art. 128 Indemnités pour inconvénients
 d’améliorations foncières, la commission de classification fixe les
 indemnités dues au lésé par le maître de l’ouvrage.
 2 En cas de litige, la législation sur l’expropriation est applicable.
+
 CHAPITRE TROISIÈME
 Remaniements parcellaires viticoles
 Art. 129
@@ -1596,10 +1550,7 @@ Art. 130 Droit applicable
 Les remaniements parcellaires viticoles et les sous-périmètres viticoles sont
 régis par les dispositions applicables aux remaniements parcellaires
 agricoles, sous réserve des articles 131 et 132.
-Art. 131
-
-Valeurs passagères
-
+Art. 131 Valeurs passagères
 Les ceps, les échalas ou autres supports, les constructions légères et les
 installations de sulfatage sont des valeurs passagères.
 
@@ -1607,14 +1558,10 @@ installations de sulfatage sont des valeurs passagères.
 
 Améliorations foncières – L
 
-Art. 132
-
 917.1
 
-Alignement des ceps
-
+Art. 132 Alignement des ceps
 1 L’alignement des ceps est fixé par la commission de classification après
-
 consultation des organisations viticoles de la région et du service
 compétent.
 2 Il est mis à l’enquête publique au plus tard avec le réseau général des
@@ -1640,16 +1587,18 @@ Art. 135
 
 Travaux et direction techniques
 
-1
-
 Les travaux techniques sont confiés à un géomètre breveté et à un
 ingénieur forestier. Ils sont nommés par l’assemblée générale, sous réserve
 de ratification par la Direction.
+1
+
 2 En règle générale, le géomètre assume la direction technique.
+
 Art. 136 Taxation
 1 La taxation du sol et du peuplement ligneux est établie par la commission
 de classification.
 2 La valeur du sol et du peuplement constitue la prétention brute.
+
 Art. 137 Principes de répartition
 Pour la répartition des nouvelles parcelles, la commission de classification
 tient compte notamment de la composition des peuplements.
@@ -1658,26 +1607,22 @@ tient compte notamment de la composition des peuplements.
 
 Améliorations foncières – L
 
-Art. 138
-
 917.1
 
-Restriction dans les coupes
-
+Art. 138 Restriction dans les coupes
 1 Le comité fixe la date à partir de laquelle toute coupe est interdite. Il
-
 communique sa décision au Service des forêts et de la faune et aux
 propriétaires.
 2 En cas de nécessité impérieuse, un permis de coupe ne peut être accordé
 qu’après consultation de la commission de classification.
 CHAPITRE CINQUIÈME
 Réunions parcellaires de forêts
-
 Art. 139 Définition
 1 La réunion parcellaire de forêts consiste à réunir les parcelles de plusieurs
 propriétaires, en vue de leur aménagement et de leur exploitation en
 commun, au sens de la législation fédérale sur les forêts.
 2 Elle peut être réalisée à l’occasion d’un remaniement parcellaire.
+
 Art. 140
 
 Projet
@@ -1688,18 +1633,23 @@ après examen par le Service des forêts et de la faune.
 2 Le Conseil d’Etat peut subordonner son approbation à la condition que la
 réunion parcellaire comporte une surface minimale.
 3 L’approbation par l’autorité fédérale est réservée.
+
 Art. 141
 
 Organisation
-
-1
 
 Pour réaliser la réunion parcellaire, les propriétaires forment une
 copropriété, selon les articles 646 et suivants du code civil.
 2 Les copropriétaires conviennent d’un règlement d’utilisation et
 d’administration, sous réserve de l’article 145.
-Art. 142 Contrat constitutif
+1
+
+Art. 142
+
+Contrat constitutif
+
 1 Le contrat constitutif précise notamment l’objet de la copropriété et les
+
 quotes-parts de chacun fondées en particulier sur la valeur du sol et du
 peuplement ligneux.
 2 Il doit garantir en outre le maintien du nouvel état de propriété et le
@@ -1711,14 +1661,10 @@ la Direction.
 
 Améliorations foncières – L
 
-Art. 143
-
 917.1
 
-Réunion imposée
-
+Art. 143 Réunion imposée
 1 Le Conseil d’Etat peut ordonner une réunion parcellaire de forêts lorsque
-
 cette mesure est nécessaire pour conserver les forêts protectrices et assurer
 le rôle qu’elles ont à remplir.
 2 Les propriétaires s’organisent conformément aux articles 141 et 142. Au
@@ -1730,6 +1676,7 @@ Art. 145 Plan d’aménagement
 1 Un plan d’aménagement pour les forêts réunies est établi par le Service
 des forêts et de la faune.
 2 Le traitement sylvicole est dirigé par le personnel forestier du canton.
+
 Art. 146 Inscription au registre foncier
 1 L’inscription au registre foncier est opérée sur la base du contrat
 constitutif et du verbal de mutation ou du cadastre transitoire, après
@@ -1752,12 +1699,9 @@ c) à un échange de parcelles non contiguës.
 
 Améliorations foncières – L
 
-Art. 148
-
 917.1
 
-Convention
-
+Art. 148 Convention
 Pour le groupement volontaire de parcelles, la convention indique de
 manière précise les immeubles visés par le projet, le géomètre officiel
 chargé des opérations et la répartition des frais.
@@ -1787,24 +1731,15 @@ Art. 151 Définition
 Les améliorations alpestres comprennent les mesures tendant à rationaliser
 l’exploitation et à améliorer le rendement des alpages et des forêts en
 montagne.
-Art. 152
-
-Chemins alpestres
-
+Art. 152 Chemins alpestres
 1 Est considéré notamment comme amélioration alpestre l’aménagement de
-
 chemins qui permettent une meilleure exploitation des alpages et des forêts
 en montagne.
 2 Les chemins alpestres sont aménagés sous la surveillance du Service de
 l’agriculture ou du Service des forêts et de la faune, selon qu’ils desservent
 de manière prépondérante des alpages ou des forêts.
-Art. 153
-
-Projet
-
-1
-
-Le maître de l’ouvrage fait établir le projet d’entente avec le service
+Art. 153 Projet
+1 Le maître de l’ouvrage fait établir le projet d’entente avec le service
 compétent.
 34
 
@@ -1815,6 +1750,7 @@ Améliorations foncières – L
 2 Le réseau général des chemins et leurs principales caractéristiques sont
 
 mis à l’enquête publique.
+
 Art. 154
 
 Emprise pour un chemin alpestre
@@ -1822,13 +1758,13 @@ Emprise pour un chemin alpestre
 1 Lorsque le chemin est construit par un syndicat, les propriétaires sont
 
 tenus de mettre à disposition le terrain nécessaire à son emprise.
+
 2 Si, de ce fait, un propriétaire subit un dommage manifeste par rapport aux
+
 autres, il a droit à une indemnité fixée par la commission de classification.
 Art. 155
 
 Adaptation des servitudes et des limites
-
-1
 
 La construction de chemins alpestres implique la suppression, la
 modification ou la création de servitudes de passage garantissant à toute
@@ -1841,12 +1777,15 @@ d’enquête, et approuvé par la Direction sert de pièce justificative pour la
 mise à jour du registre foncier.
 3 L’adaptation des servitudes est contrôlée et, au besoin, complétée par le
 conservateur du registre foncier, avant la mise à l’enquête.
+1
+
 Art. 156 Modification des immeubles
 1 Dès l’inscription au registre foncier de la mention « améliorations
 foncières », aucune modification de fait ou de droit ne peut être apportée
 aux immeubles inclus dans le périmètre sans l’autorisation du service
 compétent.
 2 L’article 86 al. 4 et 5 est applicable.
+
 Art. 157
 
 Statut des chemins
@@ -1905,8 +1844,6 @@ Art. 162
 
 Définition
 
-1
-
 Les entreprises à buts multiples englobent les divers genres
 d’améliorations du sol à réaliser sur une surface représentant une unité
 géographique.
@@ -1914,20 +1851,16 @@ géographique.
 rationaliser les travaux à entreprendre, en tenant compte notamment des
 objectifs de l’aménagement du territoire, des exigences de la protection de
 la nature et des sites ainsi que des besoins de l’économie régionale.
+1
 
 36
 
 Améliorations foncières – L
 
-Art. 163
-
 917.1
 
-Projet
-
-1
-
-Les initiateurs requièrent le concours des communes et de tous les
+Art. 163 Projet
+1 Les initiateurs requièrent le concours des communes et de tous les
 services intéressés.
 2 Sur leur requête, le Conseil d’Etat décide du bien-fondé de l’entreprise et
 de l’élaboration d’un projet.
@@ -1935,10 +1868,8 @@ de l’élaboration d’un projet.
 d’Etat nomme un comité chargé d’élaborer le projet et fixe le mode de
 financement des études et la participation de l’Etat.
 4 La législation sur les forêts est réservée.
-Art. 164
 
-Exécution
-
+Art. 164 Exécution
 Lorsque les études sont achevées, l’exécution complète ou partielle du
 projet est assumée, en règle générale, par un ou plusieurs syndicats.
 CHAPITRE NEUVIÈME
@@ -1952,10 +1883,10 @@ les étables communautaires, les fermes de colonisation, les bâtiments
 d’alpage, les installations destinées à recueillir les engrais naturels et les
 fromageries de village.
 Art. 166
-…
 
 Commission de coordination
 
+…
 Art. 167
 
 Projet et subventions
@@ -1963,10 +1894,11 @@ Projet et subventions
 1 Le projet retenu doit répondre à des critères techniques et économiques
 
 adaptés à l’exploitation envisagée.
-2 Le subventionnement des bâtiments ruraux importants est fondé en
+Le subventionnement des bâtiments ruraux importants est fondé en
 particulier sur un programme d’occupation des volumes, un budget
 d’exploitation et un plan de financement démontrant que les frais restant à
 la charge du maître de l’ouvrage sont supportables.
+2
 
 37
 
@@ -1976,7 +1908,10 @@ Améliorations foncières – L
 
 CHAPITRE DIXIÈME
 Autres améliorations foncières
-Art. 168 Autres améliorations
+Art. 168
+
+Autres améliorations
+
 Toute amélioration foncière au sens de l’article 2, dont la procédure
 d’exécution n’est pas expressément prévue par la loi, est régie par les
 dispositions applicables au genre d’amélioration qui s’en rapproche le plus.
@@ -1987,18 +1922,12 @@ Art. 169 Principe
 conformément à leur affectation et les ouvrages entretenus
 convenablement.
 2 Les services compétents en surveillent l’entretien et l’utilisation.
-Art. 170
 
-Modification de l’utilisation des ouvrages
-
+Art. 170 Modification de l’utilisation des ouvrages
 Une modification dans l’utilisation des ouvrages ne peut se faire qu’avec le
 consentement de la Direction.
-Art. 171
-
-Désaffectation
-
+Art. 171 Désaffectation
 1 La Direction est compétente pour appliquer les dispositions relatives à
-
 l’interdiction de désaffecter les immeubles et les ouvrages (art. 102ss
 LAgr).
 2 En cas de désaffectation, elle peut exiger le remboursement total ou
@@ -2029,7 +1958,6 @@ Améliorations foncières – L
 l’entretien des ouvrages communautaires et perçoivent les contributions des
 intéressés. Elles peuvent aussi prendre ces frais à leur charge, en totalité ou
 partiellement.
-
 Art. 174 b) Exception
 1 Exceptionnellement et avec l’autorisation de la Direction, l’entretien d’un
 ou plusieurs ouvrages peut être assumé par un ou plusieurs propriétaires
@@ -2050,10 +1978,8 @@ est nécessaire et qu’un syndicat d’entretien ou une entreprise de droit pri
 ne soit pas constitué, le conseil communal dresse le nouveau tableau
 d’office ou sur requête d’un ou de plusieurs propriétaires intéressés.
 2 Le nouveau tableau de répartition doit être mis à l’enquête.
-Art. 176
 
-3. Ouvrages des autres entreprises
-
+Art. 176 3. Ouvrages des autres entreprises
 L’entretien des ouvrages construits par une entreprise de droit privé ou par
 une entreprise communale ou intercommunale incombe au maître de
 l’ouvrage.
@@ -2070,6 +1996,7 @@ Dommages
 1 Celui qui détériore un ouvrage est passible des peines prévues par l’article
 
 145 du code pénal.
+
 2 Les dommages et intérêts sont réservés.
 
 39
@@ -2103,6 +2030,7 @@ et du montant maximal subventionné. Elle peut déléguer cette tâche pour
 les aides de moindre importance. L’article 5 let. b de la loi du 3 octobre
 2006 sur l'agriculture est réservé.
 2 Elle en fixe le taux en tenant compte :
+
 a) de l’intérêt public, de la situation économique de la région, de
 l’ampleur et du genre d’amélioration ;
 b) des autres contributions et subventions, notamment celles de la
@@ -2135,16 +2063,10 @@ ne sont plus réunies ou si le projet n’est pas réalisé dans un délai
 raisonnable.
 2 Aux mêmes conditions, le remboursement des acomptes déjà versés est
 exigé.
-Art. 183
-
-Responsabilité
-
+Art. 183 Responsabilité
 L’octroi d’une subvention n’engage ni la responsabilité de l’Etat ni, le cas
 échéant, celle des communes.
-Art. 184
-
-Acceptation des subventions
-
+Art. 184 Acceptation des subventions
 Dans le délai qui lui est imparti par le service compétent, le bénéficiaire des
 subventions doit déclarer qu’il accepte les sommes octroyées et les
 conditions de leur octroi.
@@ -2161,7 +2083,9 @@ Décompte final
 1 Le montant définitif de la subvention est calculé sur la base des coûts
 
 effectifs des travaux subventionnés.
+
 2 Sont réservées les subventions accordées forfaitairement.
+
 Art. 187
 
 Financement
@@ -2179,7 +2103,10 @@ Améliorations foncières – L
 
 CHAPITRE DEUXIÈME
 Fonds des améliorations foncières
-Art. 188 But
+Art. 188
+
+But
+
 Le Fonds des améliorations foncières (ci-après : le Fonds) sert à
 subventionner les entreprises définies à l’article 191.
 Art. 189
@@ -2194,7 +2121,10 @@ supplémentaires alloués en cours d’année par la Confédération.
 2 Dès que le capital dépasse 3 millions de francs, le surplus est versé à la
 caisse générale de l’Etat en vue du financement ordinaire des améliorations
 foncières.
-Art. 190 Ressources
+Art. 190
+
+Ressources
+
 Le Fonds est alimenté par :
 a) l’impôt destiné à compenser la diminution de l’aire agricole;
 b) les subventions remboursées provenant du Fonds ;
@@ -2225,42 +2155,42 @@ Améliorations foncières – L
 
 917.1
 
-2
-
 Exceptionnellement, l’aide du Fonds peut être accordée à d’autres
 entreprises en relation avec les améliorations foncières agricoles et
 viticoles.
+
+2
+
 Art. 192
 
 Conditions et taux
-
-1
 
 Les entreprises définies à l’article 191 ne peuvent recevoir l’aide du
 Fonds si elles bénéficient déjà des subventions ordinaires.
 2 Le Conseil d’Etat fixe les autres conditions d’octroi et les taux maximaux
 des subventions.
-Art. 193 Procédure
-1 La demande de subvention est adressée au Service de l’agriculture.
-2 La subvention est décidée par la Direction. Celle-ci peut déléguer cette
-tâche pour les aides de moindre importance.
-3 Les ouvrages entrepris avant la décision de la Direction ne peuvent être
-subventionnés que s’ils ont été autorisés par le service compétent.
-Art. 194
-
-Versement
-
 1
 
-La subvention est versée après la reconnaissance des travaux et la
+Art. 193
+
+Procédure
+
+1 La demande de subvention est adressée au Service de l’agriculture.
+2 La subvention est décidée par la Direction. Celle-ci peut déléguer cette
+
+tâche pour les aides de moindre importance.
+
+3 Les ouvrages entrepris avant la décision de la Direction ne peuvent être
+
+subventionnés que s’ils ont été autorisés par le service compétent.
+
+Art. 194 Versement
+1 La subvention est versée après la reconnaissance des travaux et la
 vérification du décompte final par le Service de l’agriculture.
 2 Des acomptes peuvent être versés selon l’avancement des travaux.
-Art. 195
 
-Mention
-
+Art. 195 Mention
 1 En principe, le Service de l’agriculture requiert une mention au registre
-
 foncier ou la modification d’une mention existante.
 2 La mention peut être, au besoin, remplacée par une déclaration de
 garantie.
@@ -2282,8 +2212,12 @@ TITRE SIXIÈME
 Voies de droit
 CHAPITRE PREMIER
 Opposition
-Art. 197 Décisions sujettes à opposition
+Art. 197
+
+Décisions sujettes à opposition
+
 1 Peuvent faire l’objet d’une opposition auprès de l’organe qui a rendu la
+
 décision :
 a) les décisions du comité et de la commission de classification d’un
 syndicat, à l’exception des décisions prises conformément à l’article 59
@@ -2303,6 +2237,7 @@ Qualité pour faire opposition
 
 ce qu’elle soit annulée ou modifiée a le droit de faire opposition.
 2 Le droit de faire opposition appartient également :
+
 a) à la Commission pour la protection de la nature et du paysage et à la
 Commission des biens culturels ;
 b) aux associations d’importance nationale et à leurs filiales cantonales
@@ -2314,8 +2249,11 @@ intérêts personnels de leurs membres sont atteints.
 sont habilitées à recourir en vertu de l’article 12 de la loi fédérale sur la
 protection de la nature et du paysage.
 Art. 199 Délai
-1 Les oppositions doivent être déposées avant l’expiration du délai
+Les oppositions doivent être déposées avant l’expiration du délai
 d’enquête.
+
+1
+
 44
 
 Améliorations foncières – L
@@ -2327,17 +2265,25 @@ Améliorations foncières – L
 doit être déposée dans un délai de trente jours à compter de celui où
 l’opposant en a eu connaissance, mais au plus tard dans les douze mois qui
 suivent la décision.
+
 Art. 200 Contenu
 Les oppositions sont succinctement motivées et contiennent les conclusions
 de l’opposant.
 Art. 201 Effet suspensif
 L’opposition suspend l’exécution de la décision attaquée dans la mesure
 des conclusions formulées ; l’article 115 al. 1 est réservé.
-Art. 202 Conciliation et décision
+Art. 202
+
+Conciliation et décision
+
 1 L’autorité convoque l’opposant et les tiers intéressés par l’opposition et
+
 recherche avec eux les bases d’un accord.
+
 2 Si aucune entente n’intervient, l’autorité rend une décision motivée, qui
+
 mentionne le délai et l’autorité de recours.
+
 Art. 202a Opposition aux projets de construction
 L’opposition aux projets de construction (art. 18a) est régie par application
 analogique des articles 197 à 202.
@@ -2363,14 +2309,10 @@ d’autres lois, notamment en matière de remembrements de terrains à bâtir.
 
 Améliorations foncières – L
 
-Art. 204
-
 917.1
 
-Composition de la Commission
-
+Art. 204 Composition de la Commission
 1 La Commission est composée d’un président, d’un vice-président et de
-
 neuf assesseurs, dont l’élection est régie par une loi spéciale.
 2 Le secrétaire et son suppléant sont nommés pour cinq ans par le Conseil
 d’Etat.
@@ -2382,11 +2324,13 @@ Art. 205
 Organisation de la Commission
 
 1 La Commission est indépendante dans l’exercice de ses attributions.
-2
 
 Elle est rattachée administrativement à la Direction. Toutefois, la
 surveillance de l’organisation et du fonctionnement appartient au Conseil
 de la magistrature, conformément à la législation spéciale.
+
+2
+
 Art. 206
 
 Qualité pour recourir
@@ -2402,6 +2346,7 @@ Procédure
 de juridiction administrative.
 2 En règle générale, la Commission ordonne des débats. Elle statue
 nonobstant l’absence des parties à ceux-ci. Il n’y a pas de relief.
+
 Art. 207a Information du public et publicité des jugements
 La Commission assure l'information du public et la publicité de ses
 jugements. Les dispositions de la loi sur la justice sont applicables par
@@ -2428,11 +2373,12 @@ Améliorations foncières – L
 les trente jours suivant l’assemblée, les décisions de l’assemblée
 constitutive et de l’assemblée générale d’un syndicat.
 Art. 209
+
 1
 
-Cas particuliers
-
 ...
+
+Cas particuliers
 
 2 Les décisions prises en application des articles 50 et 174 al. 1 sont sujettes
 
@@ -2440,10 +2386,7 @@ Cas particuliers
 3 Les décisions rendues sur opposition et qui concernent les projets de
 construction (art. 202a) sont susceptibles d’un recours à la Direction. La
 décision de la Direction est sujette à recours au Tribunal cantonal.
-Art. 210
-
-Décisions des conservateurs du registre foncier
-
+Art. 210 Décisions des conservateurs du registre foncier
 Les décisions des conservateurs du registre foncier peuvent être attaquées
 auprès de l’Autorité de surveillance du registre foncier, dans la mesure où
 la législation spéciale le prévoit.
@@ -2468,10 +2411,10 @@ Art. 212 à 222
 TITRE SEPTIÈME
 Dispositions transitoires et finales
 Art. 223
-...
 
 Droit transitoire
 
+...
 47
 
 Améliorations foncières – L
@@ -2512,10 +2455,7 @@ Art. 230
 
 La loi du 15 décembre 1967 sur les routes est modifiée comme suit :
 ...
-Art. 231
-
-6. Loi sur l’aménagement des eaux
-
+Art. 231 6. Loi sur l’aménagement des eaux
 La loi du 26 novembre 1975 sur l’aménagement des eaux est modifiée
 comme suit :
 ...
@@ -2525,19 +2465,19 @@ Art. 232
 
 La loi du 28 février 1986 sur le registre foncier est modifiée comme suit :
 ...
-Art. 233 Abrogation
+Art. 233
+
+Abrogation
+
 La loi du 28 juin 1960 sur les améliorations foncières est abrogée.
 
 48
 
 Améliorations foncières – L
 
-Art. 234
-
 917.1
 
-Règlement d’exécution
-
+Art. 234 Règlement d’exécution
 Le Conseil d’Etat arrête dans un règlement les dispositions d’exécution de
 la loi.
 Art. 235
