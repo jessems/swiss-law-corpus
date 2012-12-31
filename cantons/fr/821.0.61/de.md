@@ -3,212 +3,131 @@ jurisdiction: "FR"
 number: "821.0.61"
 title: "Verordnung über den Tarif der Gebühren im Zusammenhang mit der Anwendung des Gesundheitsgesetzes"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/31362/de"
+version: "2013-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.61/versions/7435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6469"
-format: "pdf"
+format: "lexwork"
 ---
 
 821.0.61
-Verordnung
-vom 21. Juni 2011
 
-über den Tarif der Gebühren im Zusammenhang mit der
-Anwendung des Gesundheitsgesetzes
+Verordnung über den Tarif der Gebühren im Zusammenhang mit der Anwendung des Gesundheitsgesetzes
+
+vom 21.06.2011 (Fassung in Kraft getreten am 01.01.2013)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 129 des Gesundheitsgesetzes vom 16. November 1999
-(GesG);
+
+gestützt auf Artikel 129 des Gesundheitsgesetzes vom 16. November 1999 (GesG);
+
 auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
-Art. 1
-Gegenstand und Geltungsbereich
-1 Diese Verordnung setzt den Tarif der Gebühren fest, die von der
-Direktion für Gesundheit und Soziales und den anderen für die Anwendung
-des Gesundheitsgesetzes und dessen Ausführungsbestimmungen
-zuständigen Organen erhoben werden.
-2 Die Verfahrenskosten im Zusammenhang mit einer Disziplinarmassnahme
-(Art. 125ff. GesG) werden im Gesetz über die Verwaltungsrechtspflege
-geregelt.
-3 Vorbehalten bleiben zudem:
-a) der Beschluss vom 28. November 1995 über die Gebühren des
-Kantonalen Laboratoriums;
-b) der vom Heilmittelinspektorat der Westschweiz («Inspectorat de Suisse
-occidentale des produits thérapeutiques», ISOPTh) festgesetzte Tarif
-für Kosten für Inspektionen und weitere Aufgaben im Zusammenhang
-mit der Aufsicht über Betriebe, die eine Bewilligung von Swissmedic
-brauchen.
-Art. 2
-Grundsätze
-1 Die Gebühren werden anhand eines Grundtarifs und eines Stundentarifs
-festgesetzt.
-2 Der Grundtarif gilt für standardisierte Leistungen, insbesondere für
-Bewilligungsverfahren. Er enthält einen Pauschalbeitrag für die Eröffnung
-1
 
-Tarif der Gebühren des Gesundheitsgesetzes – V
+###### Art. 1 Gegenstand und Geltungsbereich
 
-821.0.61
+<sup>1</sup> Diese Verordnung setzt den Tarif der Gebühren fest, die von der Direktion für Gesundheit und Soziales und den anderen für die Anwendung des Gesundheitsgesetzes und dessen Ausführungsbestimmungen zuständigen Organen erhoben werden.
 
-und die normale Bearbeitung des Dossiers und für die allgemeine
-Verwaltung der erbrachten Leistung.
-3 Der Stundentarif gilt für andere Leistungen oder administrative Schritte,
-namentlich:
-a) Inspektionen und weitere Kontrolltätigkeiten, einschliesslich
-Vorbereitung, Bericht und Fahrkosten (Arbeitszeit, Auslagen). Im
-Bereich der Heilmittel sind die Kosten der ordentlichen Inspektion
-allerdings in der Grundgebühr inbegriffen;
-b) Disziplinarmassnahmen, die in Anwendung von Artikel 124 GesG
-getroffen werden;
-c) Disziplinarmassnahmen aufgrund der Nichteinhaltung von Fristen oder
-Meldepflichten;
-d) administrative
-Arbeit
-aufgrund
-von
-zurückgezogenen
-Bewilligungsgesuchen;
-e) zusätzlich zum Grundtarif: für administrative Arbeit im Zusammenhang
-mit ausserordentlichen, an Bedingungen oder Auflagen geknüpften
-Bewilligungen, sowie für zusätzliche administrative Arbeit für die
-Bearbeitung unvollständiger Dossiers;
-f) die Übernahme von Patientendossiers durch die Aufsichtskommission
-in Anwendung von Artikel 59 Abs. 3 GesG.
-4 Die Gebühr kann reduziert werden, wenn die betreffende Tätigkeit vom
-Staat subventioniert wird. Die Reduktion beträgt in der Regel 30 %.
-Art. 3
+<sup>2</sup> Die Verfahrenskosten im Zusammenhang mit einer Disziplinarmassnahme (Art. 125ff. GesG) werden im Gesetz über die Verwaltungsrechtspflege geregelt.
 
-Externe Fachpersonen
+<sup>3</sup> Vorbehalten bleiben zudem:
 
-Kosten im Zusammenhang mit dem Beizug von verwaltungsexternen
-Auftragnehmerinnen und -nehmern, namentlich einer Expertin oder eines
-Experten, werden zusätzlich zur Gebühr vollständig verrechnet.
-Art. 4
+- a) der Beschluss vom 28. November 1995 über die Gebühren des Amts für Lebensmittelsicherheit und Veterinärwesen / Kantonschemikerin oder Kantonschemiker;
+- b) der vom Heilmittelinspektorat der Westschweiz («Inspectorat de Suisse occidentale des produits thérapeutiques», ISOPTh) festgesetzte Tarif für Kosten für Inspektionen und weitere Aufgaben im Zusammenhang mit der Aufsicht über Betriebe, die eine Bewilligung von Swissmedic brauchen.
 
-Grundtarif
+###### Art. 2 Grundsätze
 
-Der Grundtarif beträgt:
-a) Berufe des Gesundheitswesens
-1. Bewilligung für die Ausübung eines universitären
-Medizinalberufs
-2. Bewilligung für die Ausübung eines anderen Berufs
-des Gesundheitswesens
-3. Stellvertretungsbewilligung
-4. Bewilligung für die Berufsausübung unter Aufsicht
+<sup>1</sup> Die Gebühren werden anhand eines Grundtarifs und eines Stundentarifs festgesetzt.
 
-Fr.
+<sup>2</sup> Der Grundtarif gilt für standardisierte Leistungen, insbesondere für Bewilligungsverfahren. Er enthält einen Pauschalbeitrag für die Eröffnung und die normale Bearbeitung des Dossiers und für die allgemeine Verwaltung der erbrachten Leistung.
 
-500.–
-400.–
-80.–
-150.–
+<sup>3</sup> Der Stundentarif gilt für andere Leistungen oder administrative Schritte, namentlich:
 
-2
+- a) Inspektionen und weitere Kontrolltätigkeiten, einschliesslich Vorbereitung, Bericht und Fahrkosten (Arbeitszeit, Auslagen). Im Bereich der Heilmittel sind die Kosten der ordentlichen Inspektion allerdings in der Grundgebühr inbegriffen;
+- b) administrative Massnahmen, die in Anwendung von Artikel 124 GesG getroffen werden;
+- c) Disziplinarmassnahmen aufgrund der Nichteinhaltung von Fristen oder Meldepflichten;
+- d) administrative Arbeit aufgrund von zurückgezogenen Bewilligungsgesuchen;
+- e) zusätzlich zum Grundtarif: für administrative Arbeit im Zusammenhang mit ausserordentlichen, an Bedingungen oder Auflagen geknüpften Bewilligungen, sowie für zusätzliche administrative Arbeit für die Bearbeitung unvollständiger Dossiers;
+- f) die Übernahme von Patientendossiers durch die Aufsichtskommission in Anwendung von Artikel 59 Abs. 3 GesG.
 
-Tarif der Gebühren des Gesundheitsgesetzes – V
+<sup>4</sup> Die Gebühr kann reduziert werden, wenn die betreffende Tätigkeit vom Staat subventioniert wird. Die Reduktion beträgt in der Regel 30 %.
 
-821.0.61
+###### Art. 3 Externe Fachpersonen
 
-5. Bescheinigung der Fähigkeit zur Berufsausübung im
-Alter von über 70 Jahren
-80.–
-6. Unbedenklichkeitsbescheinigung
-(«Certificate of Good Standing»):
-– zum interkantonalen Gebrauch
-80.–
-– zum internationalen Gebrauch
-(nach offiziellem Formular)
-80 – 100.–
-b) Institutionen des Gesundheitswesens
-1. Betriebsbewilligungen für stationäre Institutionen
-des Gesundheitswesens
-900.–
-2. Betriebsbewilligungen für ambulante Institutionen
-des Gesundheitswesens
-600.–
-3. Erneuerung der zuvor aufgezählten Bewilligungen:
-– periodisch
-½ der Bewilligungsgebühr
-– ausserordentlich
-100 – 200.–
-c) Heilmittel
-1. Betriebsbewilligung für eine öffentliche Apotheke
-600.–
-2. Betriebsbewilligung für eine Institutionsapotheke
-450.–
-3. Betriebsbewilligung für eine Privatapotheke
-450.–
-4. Betriebsbewilligung für eine Drogerie
-450.–
-5. Bewilligung für den Versandhandel
-600.–
-6. Bewilligung für die Blutlagerung
-450.–
-7. Bewilligung für die Abgabe von Arzneimitteln in
-Zoo- und Imkerfachgeschäften
-80.–
-8. Bewilligung für das Inverkehrbringen einer
-Hausspezialität
-80.–
-9. Erneuerung der zuvor aufgezählten Bewilligungen:
-– periodisch
-½ der Bewilligungsgebühr
-(mindestens 80 Franken)
-– ausserordentlich
-80 – 200.–
-d) Gesundheitspolizei
-1. Genehmigung
-von
-Friedhofreglementen der
-Gemeinden
-200.–
+<sup>1</sup> Kosten im Zusammenhang mit dem Beizug von verwaltungsexternen Auftragnehmerinnen und -nehmern, namentlich einer Expertin oder eines Experten, werden zusätzlich zur Gebühr vollständig verrechnet.
 
-3
+###### Art. 4 Grundtarif
 
-Tarif der Gebühren des Gesundheitsgesetzes – V
+<sup>1</sup> Der Grundtarif beträgt:
 
-2. Bewilligung für die Beisetzung auf einem
-Privatfriedhof
-3. Bewilligung zur Exhumierung
-4. Bewilligung für den Betrieb eines öffentlichen
-Friedhofs oder eines Privatfriedhofs
-e) Verschiedenes
-1. Beglaubigung von Unterschriften
-2. Ausstellen eines Doppels
-Art. 5
+- a) Berufe des Gesundheitswesens:
+  -  Bewilligung für die Ausübung eines universitären Medizinalberufs:
+  -  Bewilligung für die Ausübung eines anderen Berufs des Gesundheitswesens:
+  -  Stellvertretungsbewilligung:
+  -  Bewilligung für die Berufsausübung unter Aufsicht:
+  -  Bescheinigung der Fähigkeit zur Berufsausübung im Alter von über 70 Jahren:
+  -  Unbedenklichkeitsbescheinigung («Certificate of Good Standing»):
+  -  zum interkantonalen Gebrauch:
+  -  zum internationalen Gebrauch (nach offiziellem Formular):
+- b) Institutionen des Gesundheitswesens:
+  -  Betriebsbewilligungen für stationäre Institutionen des Gesundheitswesens:
+  -  Betriebsbewilligungen für ambulante Institutionen des Gesundheitswesens:
+  -  Erneuerung der zuvor aufgezählten Bewilligungen:
+  -  periodisch: ½ der Bewilligungsgebühr
+  -  ausserordentlich:
+- c) Heilmittel:
+  -  Betriebsbewilligung für eine öffentliche Apotheke:
+  -  Betriebsbewilligung für eine Institutionsapotheke:
+  -  Betriebsbewilligung für eine Privatapotheke:
+  -  Betriebsbewilligung für eine Drogerie:
+  -  Bewilligung für den Versandhandel:
+  -  Bewilligung für die Blutlagerung:
+  -  Bewilligung für die Abgabe von Arzneimitteln in Zoo- und Imkerfachgeschäften:
+  -  Bewilligung für das Inverkehrbringen einer Hausspezialität:
+  -  Erneuerung der zuvor aufgezählten Bewilligungen:
+  -  periodisch: ½ der Bewilligungsgebühr (mindestens 80 Franken)
+  -  ausserordentlich:
+- d) Gesundheitspolizei:
+  -  Genehmigung von Friedhofreglementen der Gemeinden:
+  -  Bewilligung für die Beisetzung auf einem Privatfriedhof:
+  -  Bewilligung zur Exhumierung:
+  -  Bewilligung für den Betrieb eines öffentlichen Friedhofs oder eines Privatfriedhofs:
+- e) Verschiedenes:
+  -  Beglaubigung von Unterschriften:
+  -  Ausstellen eines Doppels:
 
-80.–
-100.–
-300 – 600.–
-10.–
-80.–
+###### Art. 5 Stundentarif
 
-Stundentarif
+<sup>1</sup> Der Stundentarif beträgt:
 
-1 Der Stundentarif beträgt:
+- a) Mitarbeitende der Lohnklasse 20 und höher:
+- b) Mitarbeitende der Lohnklasse 19 und tiefer:
 
-a) Mitarbeitende der Lohnklasse 20 und höher
-b) Mitarbeitende der Lohnklasse 19 und tiefer
-2 Es werden mindestens 80 Franken verrechnet.
-Art. 6
+<sup>2</sup> Es werden mindestens 80 Franken verrechnet.
 
-821.0.61
+###### Art. 6 Änderung bisherigen Rechts
 
-Fr./Stunde
+<sup>1</sup> Der Tarif vom 9. Januar 1968 der Verwaltungsgebühren (SGF 126.21) wird wie folgt geändert:
 
-180.–
-80.–
-
-Änderung bisherigen Rechts
-
-Der Tarif vom 9. Januar 1968 der Verwaltungsgebühren (SGF 126.21) wird
-wie folgt geändert:
 ...
-Art. 7
 
-Inkrafttreten
+###### Art. 7 Inkrafttreten
 
-Diese Verordnung tritt am 1. Juli 2011 in Kraft.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 
-4
+2011_059
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 21.06.2011 | Erlass | Grunderlass | 01.07.2011 | 2011_059 |
+| 03.12.2012 | Art. 1 | geändert | 01.01.2013 | 2012_115 |
+| 14.11.2014 | Art. 2 | geändert | 01.07.2011 | 2011_059a |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 21.06.2011 | 01.07.2011 | 2011_059 |
+| Art. 1 | geändert | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 2 | geändert | 14.11.2014 | 01.07.2011 | 2011_059a |
