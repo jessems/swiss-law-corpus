@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.56"
 title: "Verordnung über den Vollzug der Zwangsmassnahmen im Ausländerrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/211.56-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/211.56-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21727"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -61,7 +61,7 @@ Die Person ausländischer Nationalität wird auf ihre Rechte, insbesondere die V
 
 ###### § 8[^3] Minderjährige
 
-Richtet sich ein Verfahren gegen Minderjährige und kann keine Person mit elterlicher Sorge oder eine anderweitige gesetzliche Vertretung umgehend erreicht werden, wird die Vormundschaftsbehörde benachrichtigt.
+Richtet sich ein Verfahren gegen Minderjährige und kann keine Person mit elterlicher Sorge oder eine anderweitige gesetzliche Vertretung umgehend erreicht werden, wird die Kindes- und Erwachsenenschutzbehörde[^7] benachrichtigt.
 
 ## II. Ausländerrechtliche Haft[^1]
 
@@ -108,3 +108,4 @@ Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 [^4]: SR 142.20.
 [^5]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 769; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^6]: LS 175.2.
+[^7]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 600; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
