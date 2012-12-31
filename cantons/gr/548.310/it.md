@@ -1,270 +1,259 @@
 ---
 jurisdiction: "GR"
 number: "548.310"
-title: "Ausführungsbestimmungen zum Gesetz über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden"
+title: "Verordnung über die Förderung der familienergänzenden Kinderbetreuung im Kanton Graubünden"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/44147/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/245017/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8200"
 format: "pdf"
 ---
 
 548.310
 
-Disposizioni esecutive della legge sulla promozione
-dell'assistenza ai bambini complementare alla
-famiglia nel Cantone dei Grigioni
-emanate dal Governo l'11 novembre 2003
-visto l'art. 10 della legge sulla promozione dell'assistenza ai bambini
-complementare alla famiglia del 18 maggio 2003 1)
+Ordinanza sulla promozione dell'assistenza ai bambini
+complementare alla famiglia nel Cantone dei Grigioni
+del 15 gennaio 2013 (stato 1 gennaio 2013)
 
-I.
-
-Disposizioni generali
-
+emanata dal Governo il 15 gennaio 2013
+visto l'art. 10 della legge sulla promozione dell'assistenza ai bambini complementare
+alla famiglia nel Cantone dei Grigioni del 18 maggio 20031)
 Art. 1
-1 2)
-Negli asili nido o nei doposcuola i bambini vengono assistiti per Concetti
-almeno una mezza giornata alla settimana.
+Campo d'applicazione
+1
+La presente ordinanza si applica alle offerte di assistenza ai bambini complementare alla famiglia.
 2
-Nell'assistenza diurna i bambini vengono assistiti da genitori
-diurni/madri diurne durante il giorno o la notte.
-3
-L'assistenza sul mezzogiorno comprende l'assistenza ai bambini durante
-il mezzogiorno da parte di fornitori di servizi riconosciuti esterni alla
-scuola.
-Art. 2 3)
-Il Dipartimento competente è il Dipartimento dell'economia pubblica e Dipartimento
-competente
-socialità.
+Sono escluse dal campo d'applicazione:
+a)
+le offerte nel quadro di strutture diurne più ampie conformemente alla legislazione sulla scuola;
+b)
+l'assistenza durante gli orari fissi conformemente alla legislazione sulla scuola.
+Art. 2
+Competenze
+1
+Il Dipartimento dell'economia pubblica e socialità è competente per:
+a)
+il riconoscimento delle offerte e l'approvazione delle tariffe;
+b)
+la determinazione dei posti di assistenza aventi diritto a sussidi per ogni offerta;
+c)
+le riduzioni di sussidi.
+2
+L'Ufficio del servizio sociale è competente per:
+a)
+la consulenza e il sostegno ai comuni e agli offerenti, in particolare nella pianificazione dell'offerta;
+b)
+il coordinamento delle offerte;
+c)
+il conteggio e il versamento dei sussidi cantonali e comunali;
+d)
+un adeguamento nel corso dell'anno dei posti di assistenza aventi diritto a sussidi, nei limiti del credito a disposizione;
+e)
+la determinazione del piano dei conti per il calcolo dei costi standard.
+1)
 
-II.
+CSC 548.300
 
-Compiti
-
-Art. 3
-Entro il 31 maggio dell'anno precedente i comuni inoltrano all'Ufficio Comuni
-cantonale del servizio sociale i risultati della pianificazione del fabbisogno
-per l'anno successivo.
-Art. 4
-Il Dipartimento fissa entro il 31 luglio dell'anno precedente il numero dei Cantone
-1. Dipartimento
-posti d'assistenza sussidiabili per l'anno successivo per ciascuna offerta.
-1) CSC 548.300
-2) Testo giusta DG del 3 lug. 2007; entra in vigore il 1° gen. 2008
-3) Testo giusta l'appendice 2 OOGA; AGS 2006, FUC 4298; entrato in vigore il
-
-1° gen. 2007
-1.1.2008
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 548.310
-
-2. Ufficio del
-servizio sociale
-
-DE della legge sulla promozione dell’assistenza ai bambini
-
+Art. 3
+Definizioni
+1
+Le seguenti offerte significano:
+a)
+struttura di custodia collettiva diurna: i bambini vengono assistiti per almeno
+mezza giornata a settimana;
+b)
+assistenza diurna: i bambini vengono assistiti dai genitori diurni o da una
+mamma diurna durante il giorno o durante la notte;
+c)
+assistenza sul mezzogiorno: i bambini vengono assistiti durante il mezzogiorno da parte di offerenti riconosciuti.
+Art. 4
+Determinazione del bisogno del comune
+1
+Il comune stabilisce il bisogno per l'anno successivo e lo comunica entro il 31 agosto all'Ufficio del servizio sociale.
+2
+Il bisogno si orienta alle ore di assistenza effettivamente fornite l'anno precedente
+nel quadro del bisogno stabilito e allo sviluppo delle offerte.
+3
+Un bisogno manifestatosi a posteriori in un trimestre e stabilito dal comune, va comunicato nel trimestre successivo.
 Art. 5
-All'Ufficio cantonale del servizio sociale compete la consulenza e
-l'assistenza ai comuni, nonché ai fornitori di servizi per l'assistenza ai
-bambini complementare alla famiglia, il coordinamento dei servizi per
-l'assistenza complementare alla famiglia e il conteggio e il versamento dei
-sussidi cantonali e comunali.
-
-III.
-Unità di
-prestazione
-
-Costi standard
-
-Finanziamento
-
-Art. 6
+Unità di prestazione e riconoscimento
 1
 Un'unità di prestazione comprende un'ora di assistenza per bambino.
 2
-Per gli asili nido e i doposcuola si calcolano per posto al massimo 11 ore
-per giorno e 240 giorni all'anno.
+Per strutture di custodia collettiva diurna e per l'assistenza diurna vengono riconosciute al massimo undici unità di prestazione per posto e giorno.
 3
-Per l'assistenza sul mezzogiorno si calcolano per posto al massimo 2,2
-ore per giorno e 240 giorni all'anno.
-Art. 7
-1 1)
-La base per il calcolo dei costi standard è costituita dal piano dei conti
-prescritto dal Governo.
-2 2)
-Non sono considerati costi standard:
-– altre spese per il personale;
-– alimenti e bibite;
-– prestazioni domestiche da parte di terzi;
-– accantonamenti;
-– escursioni / visite / campeggi;
-– spese ente responsabile;
-– altre spese d'ufficio e amministrative;
-– spese per persone assistite;
-– altre spese materiali.
-
-Determinazione
-dei costi standard
-e della percentuale contributiva
-
-Art. 8
+Per l'assistenza sul mezzogiorno vengono riconosciute al massimo 2,2 unità di prestazione per posto e giorno.
+Art. 6
+Costi standard e aliquota di sussidio
 1
-I costi standard e la percentuale contributiva del Cantone vengono fissati
-dal Governo entro il 15 settembre dell'anno precedente. È fatta salva
-l'approvazione del credito necessario da parte del Gran Consiglio.
+L'ammontare dei costi standard e dell'aliquota di sussidio viene stabilito dal Governo entro il 15 settembre dell'anno precedente. È fatta salva l'approvazione del credito
+necessario da parte del Gran Consiglio.
 2
+I costi standard si orientano alle spese sostenute dagli offerenti riconosciuti negli
+anni precedenti. Essi vengono riesaminati periodicamente.
+3
 I costi standard fissati dal Governo valgono per tutte le offerte.
-
-Tariffe
-
-Art. 9
+4
+Il piano dei conti funge da base per il calcolo dei costi standard.
+Art. 7
+Capacità economica
 1
-I fornitori di servizi riconosciuti devono sottoporre all'approvazione del
-Dipartimento le tariffe per l'anno successivo entro il 31 ottobre.
-1) Testo giusta DG del 3 lug. 2007; entra in vigore il 1° gen. 2008
-2) Introduzione giusta DG del 3 lug. 2007; entra in vigore il 1° gen. 2008
+Per la capacità economica delle persone esercitanti l'autorità parentale è decisivo il
+reddito computabile determinante l'aliquota più il dieci per cento della sostanza
+computabile determinante l'aliquota secondo dati fiscali attuali.
+2
+Il reddito computabile di persone tassate alla fonte viene calcolato secondo l'articolo 99 della legge sulle imposte per il Cantone dei Grigioni dell'8 giugno 19862).
+2)
 
 2
 
-1.1.2008
-
-DE della legge sulla promozione dell’assistenza ai bambini
+CSC 720.000
 
 548.310
-
-... 1)
-La decisione riguardante l'approvazione delle tariffe viene presa entro il
-15 dicembre.
-2
 3
+
+Le coppie in concubinato vanno considerate come unità per il calcolo della capacità
+economica.
+4
+Se i dati fiscali disponibili non corrispondono all'attuale capacità economica, il reddito computabile viene fissato d'ufficio dagli offerenti, sulla base di una richiesta
+motivata delle persone esercitanti l'autorità parentale.
+Art. 8
+Conteggio
+1
+Gli offerenti devono allestire trimestralmente un conteggio dettagliato, secondo le
+direttive dell'Ufficio del servizio sociale. Vanno indicate in particolare le prestazioni
+per giorno fatturate alle persone esercitanti l'autorità parentale, suddivise per bambino, comune di domicilio, categoria d'offerta e unità di prestazione.
+2
+Il conteggio va inoltrato all'Ufficio del servizio sociale al più tardi dieci giorni dopo la conclusione del trimestre. L'inosservanza di questo termine può portare alla riduzione dei sussidi.
+3
+Il conteggio con gli offerenti del sussidio cantonale e comunale viene effettuato al
+più tardi 30 giorni dopo la conclusione del trimestre sulla base delle ore di assistenza
+effettivamente prestate. Il numero di ore fatturate non deve superare il numero delle
+ore di assistenza stabilite nel quadro dei posti di assistenza aventi diritto a sussidi.
+4
+Il sussidio del comune di domicilio viene versato dal Cantone in misura del sussidio cantonale. Se l'aliquota di sussidio del comune di domicilio è superiore a quella
+del Cantone, l'ente responsabile deve richiedere la quota corrispondente al comune
+di domicilio.
+5
+Entro il 30 giugno, il Cantone fattura al comune un anticipo pari al presumibile ammontare della sua quota per l'anno in corso.
+Art. 9
+Domanda di riconoscimento
+1
+Alla domanda di riconoscimento vanno allegati i seguenti documenti:
+a)
+dati relativi all'ente responsabile;
+b)
+pianificazione del fabbisogno dei comuni;
+c)
+prova dell'appartenenza a un'organizzazione professionale cantonale;
+d)
+concetto di assistenza e d'esercizio;
+e)
+contratto d'acquisto e d'affitto;
+f)
+dati relativi al numero, alla grandezza e alla dotazione dei locali;
+g)
+regolamento tariffario;
+h)
+organigramma e qualifica dei collaboratori;
+i)
+bilancio di previsione e piano di liquidità;
+j)
+mandato a un ufficio di revisione;
+k)
+prova di una protezione assicurativa sufficiente;
+
+3
+
+548.310
+l)
+
+autorizzazione d'esercizio conformemente all'ordinanza sull'accoglimento di
+minori a scopo di affiliazione e di adozione3), nonché conformemente alla legge sull'affiliazione4).
 
 Art. 10
+Validità del riconoscimento
 1
-Per la capacità economica delle persone esercitanti l'autorità parentale è Capacità
-decisivo il reddito computabile determinante l'aliquota più il 10 percento economica
-della sostanza computabile determinante l'aliquota secondo i dati fiscali
-cantonali disponibili al momento.
-2
-Il reddito computabile di persone tassate alla fonte viene calcolato giusta
-l'articolo 99 della legge sulle imposte per il Cantone dei Grigioni.
-3
-Coppie in concubinato vanno considerate come unità per il calcolo della
-capacità economica.
-4
-Se i dati fiscali disponibili non coincidono con l'attuale capacità economica, il reddito computabile viene fissato d'ufficio dal fornitore di servizi,
-sulla base di una richiesta motivata delle persone esercitanti l'autorità
-parentale.
+Il riconoscimento con approvazione delle tariffe viene rilasciato per al massimo
+quattro anni.
 Art. 11
-Il Cantone offre ai fornitori di servizi, nel limite del credito e dei posti
-autorizzati, anticipi fino al 100 percento del sussidio cantonale e comunale
-presumibile per l'anno in corso.
-2
-L'anticipo viene concesso entro il 30 giugno.
-3
-Per il termine di pagamento il Cantone fattura ai comuni la loro quota
-all'anticipo.
+Rinnovo del riconoscimento
 1
-
+La domanda di rinnovo del riconoscimento deve essere inoltrata all'Ufficio del servizio sociale almeno sei mesi prima della scadenza. Le modifiche subentrate
+dall'ultimo riconoscimento vanno comunicate e devono essere dimostrate con documenti recenti.
 Art. 12
-1 2)
-I fornitori di servizi devono presentare annualmente per il 31 Conteggio
-dicembre, secondo le direttive dell'Ufficio del servizio sociale, un
-conteggio dettagliato che indichi i servizi giornalieri fatturati alle persone
-esercitanti l'autorità parentale, suddivisi per bambino, comune di
-domicilio, categoria d'offerta e unità di prestazione. Il conteggio deve
-essere trasmesso entro il 31 marzo dell'anno successivo all'Ufficio
-cantonale del servizio sociale.
-2
-Il conteggio del sussidio cantonale e il pagamento residuo avvengono nel
-limite dei crediti e dei posti di assistenza autorizzati entro il 30 giugno
-dell'anno successivo. Se l'anticipo supera il sussidio cantonale e comunale, il fornitore di servizi deve rimborsare la differenza.
-3
-Il versamento del sussidio del comune di domicilio da parte del Cantone
-avviene in misura del sussidio cantonale. Se la percentuale contributiva
-1) Abrogazione giusta DG del 3 lug. 2007; entra in vigore il 1° gen. 2008
-2) Testo giusta DG del 3 lug. 2007; entra in vigore il 1° gen. 2008
-
-1.1.2008
-
-3
-
-548.310
-
-DE della legge sulla promozione dell’assistenza ai bambini
-del comune di domicilio è superiore a quella del Cantone, l'ente responsabile deve richiedere la quota corrispondente al comune di domicilio.
-4
-Per il termine di pagamento il Cantone fattura ai comuni la loro quota al
-pagamento a saldo.
-5
-Se l'anticipo supera il sussidio cantonale e comunale, la differenza deve
-essere rimborsata.
-
-IV.
-
-Riconoscimento
-
-Art. 13
-Alla domanda di riconoscimento vanno allegati i seguenti documenti:
-a) dati relativi all'ente responsabile;
-b) pianificazione del fabbisogno dei comuni;
-c) comprova dell'appartenenza ad un'organizzazione professionale
-cantonale;
-d) concetto di assistenza e d'esercizio;
-e) contratto d'acquisto e d'affitto;
-f) dati relativi al numero, alla grandezza e alla dotazione dei locali;
-g) regolamento tariffario;
-h) organigramma e qualifica delle collaboratrici e dei collaboratori;
-i) bilancio di previsione e piano di liquidità;
-j) mandato ad un ufficio di revisione;
-k) comprova di una protezione assicurativa sufficiente;
-l) 1)autorizzazione d'esercizio secondo le disposizioni federali dell'ordinanza sull'accoglimento di minori a scopo di affiliazione e di adozione, nonché delle disposizioni cantonali della legge
-sull'affiliazione.
-
-Durata
-
-Rinnovo
-
 Tasse
-
+1
+Per il riconoscimento e il relativo rinnovo viene riscossa una tassa da 250 fino a
+1000 franchi.
+Art. 13
+Disposizione transitoria
+1
+Il conteggio finale 2012 viene effettuato entro il 30 giugno 2013.
+2
+Fino al momento dell'entrata in vigore della nuova legge scolastica, le offerte esistenti vengono finanziate tramite le presenti disposizioni esecutive.
 Art. 14
-Il riconoscimento viene concesso per al massimo tre anni.
-Art. 15
-La domanda di rinnovo del riconoscimento va inoltrata al Dipartimento
-almeno sei mesi prima della scadenza. Nella domanda vanno resi noti i
-cambiamenti sopraggiunti dopo il riconoscimento e documentati
-allegando la documentazione aggiornata.
-Art. 16
-Per il riconoscimento ed il relativo rinnovo viene riscossa una tassa da
-250 fino a 1 000 franchi.
+Abrogazione del diritto previgente, entrata in vigore
+1
+Le disposizioni esecutive della legge sulla promozione dell'assistenza ai bambini
+complementare alla famiglia nel Cantone dei Grigioni dell'11 novembre 2003 5) sono
+abrogate.
+2
+La presente ordinanza entra in vigore retroattivamente il 1° gennaio 2013, fatta eccezione per l'articolo 1.
+3
+L'articolo 1 entra in vigore il 1° agosto 2013.
 
-1) Testo giusta DG del 3 lug. 2007; entra in vigore il 1° gen. 2008
+3)
+4)
+5)
 
 4
 
-1.1.2008
-
-DE della legge sulla promozione dell’assistenza ai bambini
-
-V.
-
-Disposizioni finali
-
-Art.
-
-17 1)
-
-Art. 18
-Le presenti disposizioni esecutive entrano in vigore il 15 novembre 2003.
+RS 211.222.338
+CSC 219.050
+AGS 2003, FUC 3606
 
 548.310
+
+Tabella modifiche - Secondo decisione
+Decisione
+15.01.2013
 
 Entrata in vigore
+01.01.2013
 
-1) Abrogazione giusta DG del 3 lug. 2007; entra in vigore il 1° gen. 2008
+Elemento
+atto normativo
 
-1.1.2008
+Cambiamento
+prima versione
+
+Rimando AGS
+-
 
 5
+
+548.310
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+6
+
+Decisione
+15.01.2013
+
+Entrata in vigore
+01.01.2013
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
