@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/389/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/1139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden
 
 (Gemeindegesetz)
 
-Vom 4. September 1980 (Stand 1. Januar 2010)
+Vom 4. September 1980 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -513,7 +513,7 @@ beschliesst:
 - 2. die Sicherstellung der elementaren Lebensbedürfnisse;
 - 3. \* die Aufrechterhaltung von Ruhe und Ordnung sowie die Gewährleistung der öffentlichen Sicherheit. Vorbehalten bleiben Regelungen in andern Erlassen, insbesondere im Polizeirecht;
 - 4. das Volksschulwesen;
-- 5. das Sozial- und Vormundschaftswesen;
+- 5. \* das Sozialwesen
 - 6. die Förderung des kulturellen Lebens und der Volksgesundheit;
 - 7. \* …
 - 8. die Ortsplanung;
@@ -997,7 +997,7 @@ beschliesst:
 <sup>1</sup> Die Bürgergemeinde hat folgende Aufgaben:
 
 - 1. Erteilung des Gemeindebürgerrechts;
-- 2. Sozial- und Vormundschaftswesen für die an ihrem Heimatort wohnenden Bürger;
+- 2. \* Sozialwesen für die an ihrem Heimatort wohnenden Bürgerinnen und Bürger;
 - 3. Verwaltung des Bürgergutes;
 - 4. Förderung der Heimatverbundenheit.
 
@@ -1224,6 +1224,8 @@ GS 22, 95
 | 30.10.2008 | 01.01.2009 | § 57e | eingefügt | GS 30, 31 |
 | 30.10.2008 | 01.01.2009 | § 57f | eingefügt | GS 30, 31 |
 | 30.09.2010 | 01.01.2010 | § 59 Abs. 1, 7. | aufgehoben | GS 30, 755 |
+| 26.01.2012 | 01.01.2013 | § 59 Abs. 1, 5. | geändert | GS 31, 441 |
+| 26.01.2012 | 01.01.2013 | § 120 Abs. 1, 2. | geändert | GS 31, 441 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1261,6 +1263,7 @@ GS 22, 95
 | § 57e | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
 | § 57f | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
 | § 59 Abs. 1, 3. | 30.11.2006 | 01.01.2008 | geändert | GS 29, 33 |
+| § 59 Abs. 1, 5. | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 | § 59 Abs. 1, 7. | 30.09.2010 | 01.01.2010 | aufgehoben | GS 30, 755 |
 | § 64 Abs. 2 | 28.09.2006 | 16.12.2006 | geändert | GS 28, 904 |
 | § 64 Abs. 2, 6. | 28.09.2006 | 16.12.2006 | geändert | GS 28, 904 |
@@ -1273,6 +1276,7 @@ GS 22, 95
 | § 92 Abs. 1, 5. | 29.01.2004 | 09.04.2004 | geändert | GS 28, 55 |
 | § 113 Abs. 1 | 26.11.1992 | 26.11.1992 | geändert | GS 24, 211 |
 | § 114 Abs. 3 | 28.09.2006 | 16.12.2006 | geändert | GS 28, 904 |
+| § 120 Abs. 1, 2. | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 | § 133 Abs. 1 | 28.09.2006 | 16.12.2006 | geändert | GS 28, 905 |
 | § 133 Abs. 2 | 28.09.2006 | 16.12.2006 | aufgehoben | GS 28, 905 |
 
