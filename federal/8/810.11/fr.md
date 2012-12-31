@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA)"
 short: "LPMA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20070101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-554-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la procréation médicalement assistée
 810.11
 
 (LPMA)
-du 18 décembre 1998 (Etat le 13 juin 2006)
+du 18 décembre 1998 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24novies, al. 1 et 2, 64 et 64bis de la constitution1,
@@ -68,6 +68,11 @@ e.
 
 gamètes: les spermatozoïdes et les ovules;
 
+f.
+
+cellules germinatives: les gamètes (y compris les cellules germinales primitives), ovules imprégnés et cellules embryonnaires dont l’information
+génétique est transmise aux descendants;
+
 RO 2000 3055
 1
 [RS 1 3; RO 1992 1579]. Aux dispositions mentionnées correspondent actuellement les
@@ -80,11 +85,6 @@ FF 1996 III 197
 810.11
 
 Médecine et dignité humaine
-
-f.
-
-cellules germinatives: les gamètes (y compris les cellules germinales primitives), ovules imprégnés et cellules embryonnaires dont l’information
-génétique est transmise aux descendants;
 
 g.
 
@@ -141,11 +141,8 @@ a.
 à l’égard desquels un rapport de filiation peut être établi (au sens des art. 252
 à 263 du code civil, CC3), et
 
-b.
-
-qui, en considération de leur âge et de leur situation personnelle, paraissent
+b.4 qui, en considération de leur âge et de leur situation personnelle, paraissent
 être à même d’élever l’enfant jusqu’à sa majorité.
-
 3 Seul un couple marié peut recourir à un don de sperme.
 4 Il est interdit d’utiliser les gamètes ou les ovules imprégnés d’une personne après
 
@@ -155,11 +152,16 @@ Art. 4
 Pratiques interdites
 
 Le don d’ovules et d’embryons ainsi que la maternité de substitution sont interdits.
+
 3
+4
 
 2
 
 RS 210
+La mod. selon le ch. 20 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit
+des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013, ne concerne que
+le texte allemand (RO 2011 725; FF 2006 6635).
 
 Procréatiom médicalement assistée – LF
 
@@ -377,7 +379,7 @@ tions d’octroi de cette dernière et, le cas échéant, les charges dont elle 
 2 Elle effectue des contrôles non annoncés.
 3 Si elle constate une violation grave de la présente loi, elle retire l’autorisation.
 
-Art. 134
+Art. 135
 Art. 14
 
 Dispositions d’exécution
@@ -401,7 +403,7 @@ Conservation des gamètes
 à conserver pour assurer leur propre descendance avant un traitement médical ou
 l’exercice d’une activité qui peut les rendre stériles ou endommager leur patrimoine
 héréditaire.
-4
+5
 
 Abrogé par le ch. 87 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
@@ -516,7 +518,7 @@ donneurs.
 2 Le sperme d’un même donneur ne peut être utilisé que pour la procréation de huit
 
 enfants au plus.
-3 Aucun lien de parenté au sens de l’art. 95 CC5 ne doit exister entre les personnes
+3 Aucun lien de parenté au sens de l’art. 95 CC6 ne doit exister entre les personnes
 
 dont proviennent les gamètes.
 4 Seuls le groupe sanguin et la ressemblance physique du donneur avec l’homme à
@@ -530,7 +532,7 @@ Lien de filiation
 1 L’enfant conçu au moyen d’un don de sperme, conformément aux dispositions de
 
 la présente loi, ne peut pas contester le lien de filiation à l’égard du mari de sa mère.
-L’action en désaveu du mari est régie par les dispositions du CC6.
+L’action en désaveu du mari est régie par les dispositions du CC7.
 2 Lorsqu’un enfant a été conçu au moyen d’un don de sperme, l’action en paternité
 
 contre le donneur (art. 261 ss CC) est exclue; elle est toutefois admise si le donneur
@@ -545,8 +547,8 @@ Consignation des données
 
 ceux-ci de manière sûre.
 
-5
 6
+7
 
 RS 210
 RS 210
@@ -631,7 +633,7 @@ Procréatiom médicalement assistée – LF
 4 Le Conseil fédéral peut confier le traitement des demandes à une commission fédé-
 
 rale.
-5 ...7
+5 ...8
 
 Chapitre 3
 
@@ -667,7 +669,7 @@ de la médecine humaine. Il édicte les dispositions d’exécution.
 
 Chapitre 4
 
-Dispositions pénales8
+Dispositions pénales9
 
 Art. 29
 
@@ -680,8 +682,8 @@ que celui d’induire ou de permettre d’induire une grossesse sera puni de l�
 
 but que celui d’induire ou de permettre d’induire une grossesse.
 
-7
 8
+9
 
 Abrogé par le ch. 87 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
 fédéral, avec effet au 1er janv. 2007 (RS 173.32).
@@ -851,7 +853,7 @@ Dispositions finales
 Modification du droit en vigueur
 
 Art. 39
-Le code civil9 est modifié comme suit:
+Le code civil10 est modifié comme suit:
 Art. 256, al. 3
 ...
 
@@ -888,18 +890,18 @@ Conservation d’embryons
 
 embryons doit le signaler à l’autorité qui délivre l’autorisation dans un délai de trois
 mois. L’art. 11 est applicable.
-2 Les embryons peuvent être conservés à des fins de procréation au plus tard jus-
+2 ...11
 
-qu’au 31 décembre 2005. Si ces embryons ne sont pas utilisés à cette fin ou si leur
-délai de conservation expire, et pour autant que le couple concerné ait été dûment
-informé et ait donné son consentement éclairé par écrit, ils peuvent être conservés à
-des fins de recherche jusqu’au 31 décembre 2008 et utilisés selon les dispositions de
-la loi y relative au moment où celle-ci entrera en vigueur. Le couple concerné peut
-exiger que son consentement soit sollicité une nouvelle fois avant qu’un embryon
-soit utilisé à des fins de recherche.10
+Art. 43
 
-9
+Lien de filiation
+
+L’art. 23 s’applique également aux enfants conçus avant l’entrée en vigueur de la
+présente loi au moyen d’une méthode de procréation médicalement assistée utilisant
+le sperme d’un donneur.
+
 10
+11
 
 12
 
@@ -909,17 +911,9 @@ Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur jusqu’au 31
 
 Procréatiom médicalement assistée – LF
 
-Art. 43
+Section 3
 
 810.11
-
-Lien de filiation
-
-L’art. 23 s’applique également aux enfants conçus avant l’entrée en vigueur de la
-présente loi au moyen d’une méthode de procréation médicalement assistée utilisant
-le sperme d’un donneur.
-
-Section 3
 
 Référendum et entrée en vigueur
 
@@ -927,9 +921,9 @@ Art. 44
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 200111
+Date de l’entrée en vigueur: 1er janvier 200112
 
-11
+12
 
 ACF du 4 déc. 2000 (RO 2000 3067)
 
