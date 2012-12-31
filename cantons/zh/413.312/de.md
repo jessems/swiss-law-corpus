@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.312"
 title: "Verordnung über die Finanzierung von Leistungen der Berufsbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/413.312-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/413.312-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23086"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -59,9 +59,53 @@ Das Amt kann die Ausrichtung von Staatsbeiträgen von Auflagen wie Mindest- oder
 
 ###### § 5 Pauschalen
 
-<sup>1</sup> Die Höhe von Pauschalen gemäss § 36 Abs. 3 EG BBG richtet sich nach den durchschnittlichen anrechenbaren Kosten der im Kanton bestehenden vergleichbaren Angebote. Fehlen solche, wird auf die Angebote in andern Kantonen abgestellt.
+<sup>1</sup> Soweit diese Verordnung nichts anderes bestimmt, richtet sich die Höhe der Pauschalen gemäss § 36 Abs. 3 EG BBG nach den durchschnittlichen anrechenbaren Kosten der im Kanton bestehenden vergleichbaren Angebote. Fehlen solche, wird auf die Angebote in anderen Kantonen abgestellt.[^4]
 
 <sup>2</sup> Kann ein Bildungsangebot mittel- oder langfristig nicht anders sichergestellt werden, können befristet höhere Pauschalen festgesetzt werden.
+
+###### § 5a[^5] Kostenanteile für überbetriebliche Kurse
+
+<sup>1</sup> An überbetriebliche Kurse und Kurse an vergleichbaren Lernorten gemäss § 36 Abs. 2 lit. d EG BBG richtet das Amt Pauschalen pro lernende Person und Kurstag aus.
+
+<sup>2</sup> Die Höhe der Pauschale bestimmt sich nach dem Beschluss der Schweizerischen Berufsbildungsämter-Konferenz über die Festlegung der Pauschale betreffend die Finanzierung der überbetrieblichen Kurse (ÜK-Pauschale)\*.
+
+<sup>3</sup> Die Zahl der Kurstage bestimmt sich nach den berufsspezifischen Verordnungen des Staatssekretariats für Bildung, Forschung und Innovation über die berufliche Grundbildung. \* Fundstelle: www.mba.zh.ch/internet/bildungsdirektion/mba/de/ personal_finanzen/finanzen/beitragswesen.html.
+
+###### § 5b[^5] Subventionen – a. Vorbereitende Kurse
+
+<sup>1</sup> An vorbereitende Kurse für eidgenössische Berufsprüfungen und eidgenössische höhere Fachprüfungen gemäss § 37 Abs. 1 lit. a EG BBG richtet das Amt eine Lektionenpauschale von Fr. 7 pro Studentin oder Student mit stipendienrechtlichem Wohnsitz im Kanton Zürich aus.
+
+<sup>2</sup> Die Subvention beträgt höchstens Fr. 3500 pro Studentin oder Student.
+
+###### § 5c[^5] b. Höhere Fachschulen
+
+<sup>1</sup> An Bildungsgänge der höheren Fachschulen gemäss § 37 Abs. 1 lit. b EG BBG richtet das Amt Semesterpauschalen pro Studentin oder Student mit stipendienrechtlichem Wohnsitz im Kanton Zürich aus.
+
+<sup>2</sup> Die Höhe der Semesterpauschalen bestimmt sich nach Anhang 2.
+
+###### § 5d[^5] c. Berufsorientierte Weiterbildung
+
+<sup>1</sup> Kantonale Schulen und Bildungseinrichtungen, die im Auftrag des Kantons Berufsfachschul- oder Berufsmaturitätsunterricht oder überbetriebliche Kurse durchführen, können berufsorientierte Weiterbildung gemäss § 37 Abs. 1 lit. c EG BBG anbieten.
+
+<sup>2</sup> Werden solche Angebote vom Amt bewilligt, richtet es eine Lektionenpauschale von Fr. 7 pro Teilnehmerin oder Teilnehmer aus.
+
+<sup>3</sup> Das Amt kann bewilligen:
+
+- a. Angebote, welche die berufliche Qualifikation erweitern oder erhalten (Förderung der berufsorientierten Fachkompetenz),
+- b. Angebote, die der Herstellung, Erhaltung oder Verbesserung der Arbeitsmarktfähigkeit dienen, wie Angebote in den Bereichen Arbeitstechnik, Präsentation, Rhetorik, Projektmanagement oder Informations- und Kommunikationstechnologien (Förderung der überfachlichen Kompetenzen),
+- c. Fremdsprachenkurse der Landessprachen sowie Englisch.
+
+<sup>4</sup> Bei Bildungseinrichtungen, die keinen Auftrag im Sinne von Abs. 1 erfüllen, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten.
+
+###### § 5e[^5] d. Allgemeine Weiterbildung
+
+<sup>1</sup> Der Kanton kann Angebote der allgemeinen Weiterbildung gemäss § 37 Abs. 1 lit. c EG BBG unterstützen, sofern diese Grundkompetenzen in den Bereichen Lesen und Schreiben, Alltagsmathematik und Anwendung von Informations- und Kommunikationstechnologien fördern.
+
+<sup>2</sup> Über Beitragsgesuche entscheidet das Amt.
+
+<sup>3</sup> Die Subvention beträgt Fr. 16 pro Teilnehmerin oder Teilnehmer und Lektion.
+
+<sup>4</sup> Für Angebote der allgemeinen Weiterbildung, die keine Grundkompetenzen im Sinne von Abs. 1 vermitteln, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten.
 
 ###### § 6 Investitionsbeiträge
 
@@ -113,9 +157,9 @@ Beiträge können durch das Amt gekürzt, verweigert oder zurückgefordert werde
 
 # D. Gebühren
 
-###### § 14 Gebühren
+###### § 14[^4] Gebühren
 
-Das Amt und die Leistungsanbietenden erheben die in § 41 EG BBG vorgesehenen Gebühren gemäss dem Anhang zu dieser Verordnung.
+Das Amt und die Leistungsanbietenden erheben die in § 41 EG BBG vorgesehenen Gebühren nach Anhang 1.
 
 # E. Schul- und Kursgelder
 
@@ -143,7 +187,7 @@ Wird eine mit der Bildungseinrichtung vereinbarte Mindestzahl an Teilnehmenden n
 
 ###### § 18 d. Nachholbildung
 
-<sup>1</sup> Personen, die eine Nachholbildung gemäss § 42 lit. b der Verordnung zum EG BBG vom 8. Juli 2009 (VEG BBG)[^4] absolvieren, entrichten
+<sup>1</sup> Personen, die eine Nachholbildung gemäss § 42 lit. b der Verordnung zum EG BBG vom 8. Juli 2009 (VEG BBG)[^6] absolvieren, entrichten
 
 - a. ein Schul- oder Kursgeld,
 - b. die im Zusammenhang mit dem Qualifikationsverfahren stehenden Materialkosten,
@@ -185,7 +229,21 @@ Für Unterrichtsmaterial und von der Bildungseinrichtung abgegebene persönliche
 
 <sup>3</sup> Die Übergangsbestimmungen gemäss Abs. 1 und 2 gelten bis 31. Dezember 2012.
 
-# Anhang
+# Übergangsbestimmungen zur Änderung vom 19. Dezember 2012
+
+(OS 68, 54)
+
+###### § 1 Höhere Berufsbildung
+
+<sup>1</sup> Sind die nach §§ 5 b und 5 c berechneten Subventionen für Bildungsgänge der höheren Berufsbildung tiefer als die bisher geleisteten, werden bis 31. Dezember 2016 Subventionen im bisherigen Umfang ausgerichtet.
+
+<sup>2</sup> Hat ein Bildungsgang der höheren Berufsbildung bisher keine Subventionen erhalten, können solche ab 2014 ausgerichtet werden.
+
+###### § 2 Allgemeine und berufsorientierte Weiterbildung
+
+Erfüllt ein Angebot der berufsorientierten oder der allgemeinen Weiterbildung die Voraussetzungen nach §§ 5 d und 5 e nicht oder ergäbe sich eine geringere Subvention als bisher, werden dafür bis 31. Dezember 2014 Subventionen im bisherigen Umfang ausgerichtet.
+
+# Anhang 1[^4]
 
 Gebühren (§ 14)
 
@@ -210,7 +268,69 @@ Gebühren (§ 14)
 
 - 4. Gebühr für Einspracheentscheide nach Aufwand, (§ 46 EG BBG; § 54 VEG BBG) mindestens Fr. 100
 
+# Anhang 2[^5]
+
+Semesterpauschalen (§ 5 c)
+
+| Angebot | Pauschale (in Franken) |  |
+|---|---|---|
+|  | Teilzeit | Vollzeit |
+| 1. HF Technik |  |  |
+| a. Bauführung | 1 500 | 3 500 |
+| b. Bauplanung | 2 000 | 3 500 |
+| c. Elektrotechnik | 2 000 | 5 500 |
+| d. Gebäudetechnik | 1 500 |  |
+| e. Holztechnik | 5 000 | 3 000 |
+| f. Informatik | 3 000 | 6 000 |
+| g. Lebensmitteltechnologie |  | 6 500 |
+| h. Maschinenbau | 2 000 | 4 500 |
+| i. Medien | 2 000 |  |
+| j. Metallbau | 1 500 | 5 000 |
+| k. Mikrotechnik | 1 000 | 3 000 |
+| l. Systemtechnik | 2 000 | 5 000 |
+| m. Telekommunikation | 1 500 | 3 000 |
+| n. Textil | 3 000 | 2 500 |
+| o. Unternehmensprozesse | 2 000 |  |
+| 2. HF Gastronomie, Tourismus und Hauswirtschaft |  |  |
+| a. Hauswirtschaftliche Betriebsleitung | 2 000 | 2 000 |
+| b. Hotellerie und Gastronomie |  | 6 000 |
+| c. Tourismus |  | 3 000 |
+| 3. HF Wirtschaft |  |  |
+| a. Agro-Wirtschaft | 1 500 |  |
+| b. Bankwirtschaft | 2 500 |  |
+| c. Betriebswirtschaft | 2 500 | 4 500 |
+| d. Drogerieführung |  | 4 000 |
+| e. Marketingmanagement | 2 000 |  |
+| f. Rechtsassistenz | 2 500 |  |
+| g. Textilwirtschaft | 3 500 | 7 500 |
+| h. Wirtschaftsinformatik | 1 500 | 2 500 |
+|  | Teilzeit | Vollzeit |
+| 4. HF Künste und Gestaltung |  |  |
+| a. bildende Kunst | 3 000 | 3 000 |
+| b. Kommunikationsdesign | 3 500 | 3 000 |
+| c. Produktdesign |  | 3 500 |
+| 5. HF Transport und Verkehr a. Verkehrspilot |  | 8 000 |
+| 6. HF Land- und Waldwirtschaft |  |  |
+| a. Agro-Technik | 2 500 | 10 500 |
+| b. Waldwirtschaft |  | 6 000 |
+| 7. HF Gesundheit |  |  |
+| a. Aktivierung |  | 7 000 |
+| b. Dentalhygiene |  | 8 000 |
+| c. medizinisches Labor |  | 4 500 |
+| d. medizinisch-technische Radiologin |  | 4 500 |
+| e. Operationstechnik |  | 4 500 |
+| f. Orthoptik |  | 6 000 |
+| g. Pflege | 1 000 | 4 500 |
+| h. Podologie |  | 6 000 |
+| i. Rettungssanität |  | 3 500 |
+| 8. HF Soziales und Erwachsenenbildung |  |  |
+| a. Erwachsenenbildung | 1 000 |  |
+| b. Kindererziehung | 6 500 | 3 000 |
+| c. Sozialpädagogik | 3 000 | 3 500 |
+
 [^1]: OS 65, 914; Begründung siehe ABl 2010, 2650.
 [^2]: Inkrafttreten: 1. Januar 2011.
 [^3]: LS 413.31.
-[^4]: LS 413.311.
+[^4]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^5]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
+[^6]: LS 413.311.
