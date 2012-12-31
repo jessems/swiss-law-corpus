@@ -4,68 +4,46 @@ sr: "941.299.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1984/1105_1105_1105"
 title: "Sommerzeitverordnung vom 24. September 1984"
 lang: "de"
-version: "2001-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1105_1105_1105/20011101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1105_1105_1105-20011101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1105_1105_1105/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1984-1105_1105_1105-20130101-de-xml-5.xml"
+format: "akn"
 ---
+
+941.299.1
 
 Sommerzeitverordnung
 
-941.299.1
-
-vom 24. September 1984 (Stand am 9. Oktober 2001)
+vom 24. September 1984 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 2 des Zeitgesetzes vom 21. März 19801,
+
+gestützt auf Artikel 15 Absatz 2 des Messgesetzes vom 17. Juni 2011[^1],[^2]
+
 verordnet:
 
-Art. 1
+###### Art. 1[^3] Gültigkeit
 
-Gültigkeit
+In der Schweiz wird die Sommerzeit für den gleichen Zeitraum festgelegt wie in der Europäischen Union.
 
-In der Schweiz wird die Sommerzeit für den gleichen Zeitraum festgelegt wie in den
-Europäischen Gemeinschaften.
-Art. 2
+###### Art. 2 Beginn und Ende
 
-Beginn und Ende
+<sup>1</sup> Die Sommerzeit beginnt am letzten Sonntag des Monats März, morgens um 2 Uhr mitteleuropäischer Zeit (MEZ). Zu diesem Zeitpunkt wird die Stundenzählung jeweils um eine Stunde von 2 Uhr auf 3 Uhr vorgestellt.[^4]
 
-1 Die Sommerzeit beginnt am letzten Sonntag des Monats März, morgens um 2 Uhr
+<sup>2</sup> Die Sommerzeit endet am letzten Sonntag des Monats Oktober morgens um 3 Uhr Sommerzeit. Zu diesem Zeitpunkt wird die Stundenzählung jeweils um eine Stunde von 3 auf 2 Uhr zurückgestellt.[^5]
 
-mitteleuropäischer Zeit (MEZ). Zu diesem Zeitpunkt wird die Stundenzählung jeweils um eine Stunde von 2 Uhr auf 3 Uhr vorgestellt.2
-2 Die Sommerzeit endet am letzten Sonntag des Monats Oktober morgens um 3 Uhr
+<sup>3</sup> …[^6]
 
-Sommerzeit. Zu diesem Zeitpunkt wird die Stundenzählung jeweils um eine Stunde
-von 3 auf 2 Uhr zurückgestellt.3
-3 Das Eidgenössische Justiz- und Polizeidepartement kann, in Übereinstimmung mit
-der in den Europäischen Gemeinschaften geltenden Regelung, Anfang und Ende der
-Sommerzeit abweichend festlegen. Die entsprechende Departementsverordnung ist
-spätestens neun Monate vor dem betreffenden Datum in der Sammlung der eidgenössischen Gesetze zu veröffentlichen.
+###### Art. 3 Umstellungsstunde
 
-Art. 3
+Von der beim Übergang von Sommerzeit auf mitteleuropäische Zeit doppelt erscheinenden Stunde von 2 Uhr bis 3 Uhr morgens wird die erste Stunde mit 2 A (2 A.01 Minute usw.), die zweite Stunde mit 2 B bezeichnet.
 
-Umstellungsstunde
-
-Von der beim Übergang von Sommerzeit auf mitteleuropäische Zeit doppelt erscheinenden Stunde von 2 Uhr bis 3 Uhr morgens wird die erste Stunde mit 2 A (2 A. 01
-Minute usw.), die zweite Stunde mit 2 B bezeichnet.
-Art. 4
-
-Inkrafttreten
+###### Art. 4 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1985 in Kraft.
 
-AS 1984 1105
-1
-SR 941.299
-2
-Fassung gemäss Ziff. I der V vom 17. April 1985 (AS 1985 487).
-3
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Nov. 2001
-(AS 2001 2435).
-
-1
-
-941.299.1
-
-2
-
-Handel
+[^1]: SR 941.20
+[^2]: Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7247).
+[^3]: Fassung gemäss Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 7247).
+[^4]: Fassung gemäss Ziff. I der V vom 17. April 1985, in Kraft seit 1. Mai 1985 (AS 1985 487).
+[^5]: Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Nov. 2001 (AS 2001 2435).
+[^6]: Aufgehoben durch Ziff. I der V vom 7. Dez. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 7247).
