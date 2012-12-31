@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.32.1"
 title: "Gesetz über das Trinkwasser"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/18598/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/18602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4340"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Loi
 du 6 octobre 2011
 
 sur l’eau potable (LEP)
-
 Le Grand Conseil du canton de Fribourg
 Vu les articles 58, 75 et 77 de la Constitution du canton de Fribourg du 16
 mai 2004 ;
@@ -51,12 +50,14 @@ Eau potable – L
 
 821.32.1
 
-2
-
 Lorsqu’elle est distribuée à des tiers, l’eau potable doit répondre aux
 exigences fixées par la législation fédérale sur les denrées alimentaires et
 les objets usuels.
+
+2
+
 3 Dans ce cadre, la présente loi vise notamment à :
+
 a) assurer le contrôle de la qualité de l’eau potable distribuée à des tiers ;
 b) déterminer des règles d’organisation permettant une gestion efficace et
 coordonnée des différentes tâches en lien avec l’eau potable, en
@@ -72,14 +73,17 @@ f) favoriser, dans la mesure du possible, la mise en valeur des ressources
 locales en eau ;
 g) promouvoir une utilisation rationnelle des ressources en eau.
 Art. 2
+
 Champ d’application
+
 1 La présente loi s’applique :
+
 a) à l’eau potable distribuée à des tiers ;
 b) aux ouvrages de captage ou de traitement, de transport, de stockage et
 de distribution d’eau potable (ci-après : infrastructures d’eau potable) ;
 c) aux appareils, installations et procédés de traitement ou de
 conditionnement de l’eau potable à l’intérieur de bâtiments (ci-après :
-installations intérieures).
+installations techniques).
 2 La législation spéciale, en particulier en matière de protection des eaux et
 d’aménagement des cours d’eau, sur l’aménagement du territoire et les
 constructions ainsi que sur la police du feu et la protection contre les
@@ -111,7 +115,8 @@ potable
 doivent être prélevées en priorité pour les besoins de l’alimentation
 humaine.
 2
-Les concessions d’utilisation des eaux publiques pour
+Les concessions d’utilisation des eaux
+publiques pour
 l’approvisionnement en eau potable ne peuvent être octroyées qu’à des
 collectivités publiques ou des personnes morales entièrement détenues par
 elles.
@@ -131,6 +136,7 @@ non publiques
 eaux qui ne font pas partie du domaine public peuvent être soit propriété
 des collectivités publiques, soit propriété privée.
 2 L’article 19 est réservé.
+
 SECTION 3
 Planification
 Art. 7
@@ -159,11 +165,8 @@ relative.
 3 Il est réexaminé lorsque les circonstances se sont notablement modifiées,
 mais au moins tous les dix ans.
 Art. 8
-
 Planification communale
-
 1 Chaque commune établit pour son territoire un plan des infrastructures
-
 d’eau potable (ci-après : PIEP) en conformité avec le PSIEau. Elle veille
 notamment :
 a) à ce qu’il soit coordonné avec le plan d’aménagement local ;
@@ -175,6 +178,7 @@ de défense contre l’incendie.
 en œuvre. La commune en tient compte dans son programme d’équipement
 au sens de la LATeC.
 3 Le PIEP contient:
+
 a) un plan général des infrastructures existantes ;
 b) la valeur de remplacement de ces infrastructures et leur durée de vie
 estimée ;
@@ -201,7 +205,9 @@ Organes d’exécution et attributions
 SECTION 1
 Etat
 Art. 9
+
 Conseil d’Etat
+
 Le Conseil d’Etat a les attributions suivantes :
 a) il exerce la haute surveillance dans le domaine de l’eau potable ;
 b) il édicte le règlement d’exécution ;
@@ -209,9 +215,7 @@ c) il répartit les tâches entre les organes d’exécution de l’Etat ;
 d) il prend toute mesure utile pour assurer la collaboration intercantonale ;
 e) il fixe le tarif des émoluments.
 Art. 10
-
 Direction chargée du contrôle des denrées alimentaires
-
 La Direction chargée du contrôle des denrées alimentaires 1) (ci-après : la
 Direction) accomplit toutes les tâches découlant de la présente loi et de la
 législation fédérale qui ne sont pas expressément confiées à un autre organe
@@ -219,9 +223,7 @@ d’exécution.
 1) Actuellement : Direction des institutions, de l’agriculture et des forêts.
 
 Art. 11
-
 Service chargé du contrôle des denrées alimentaires
-
 Le service chargé du contrôle des denrées alimentaires 1) (ci-après : le
 Service) assure en particulier la coordination des tâches en lien avec la
 distribution de l’eau potable. Il accomplit en particulier les tâches
@@ -251,9 +253,7 @@ vétérinaires.
 militaires.
 
 Art. 12
-
 Service chargé de la protection de la population
-
 Le service chargé de la protection de la population 1) accomplit les tâches
 suivantes :
 a) il participe à l’élaboration du PSIEau ;
@@ -279,8 +279,6 @@ Art. 14
 
 b) Exceptions
 
-1
-
 L’obligation prévue à l’article 13 s’éteint lorsque les destinataires
 disposent de suffisamment d’eau potable provenant de leurs ressources
 privées. Les législations spéciales en lien avec l’obligation de disposer
@@ -291,6 +289,7 @@ valoir le droit déduit de l’article 13, l’obligation de la commune renaît.
 d’eau potable pour des installations nécessitant des besoins exceptionnels
 que si elles peuvent le faire sans que l’exécution de leurs obligations en soit
 affectée.
+1
 
 6
 
@@ -306,6 +305,7 @@ a) Principe
 territoire. Au besoin, elles collaborent entre elles selon les formes prévues
 par la loi sur les communes.
 2 Les exceptions à cette règle sont définies à l’article 16.
+
 Art. 16
 b) Exceptions
 1 La distribution de l’eau potable peut être confiée par les communes à des
@@ -327,12 +327,14 @@ Approvisionnement en eau
 1 En principe, les communes se procurent l’eau qu’elles sont tenues de
 
 distribuer en utilisant :
+
 a) soit des eaux publiques dont l’utilisation leur a été concédée ;
 b) soit les ressources en eau dont elles sont propriétaires.
 2 Dans la mesure du possible, et à la condition que cela soit
 économiquement supportable, elles acquièrent et valorisent les ressources
 en eau non publiques disponibles sur leur territoire.
 3 Les autres modes d’approvisionnement doivent demeurer subsidiaires.
+
 Art. 18
 
 Obligation temporaire des tiers d’approvisionner et de
@@ -352,7 +354,7 @@ Eau potable – L
 2 A défaut d’entente entre les parties, la Direction fixe simultanément le
 
 tarif de cette eau.
-3 A titre subsidiaire, et dans les mêmes conditions, la Direction peut
+A titre subsidiaire, et dans les mêmes conditions, la Direction peut
 également exiger du ou de la propriétaire d’une eau qui ne fait pas partie du
 domaine public qu’il ou elle approvisionne les communes concernées en
 eau potable.
@@ -361,11 +363,11 @@ potable et si de telles infrastructures sont indispensables pour une
 distribution efficace et rationnelle de l’eau réquisitionnée, le ou la
 propriétaire de ces infrastructures peut faire l’objet, aux mêmes conditions,
 d’une obligation temporaire de distribuer.
+3
+
 Art. 19
 
 Expropriation
-
-1
 
 Les eaux non publiques utilisées pour l’approvisionnement en eau
 potable, ainsi que les infrastructures d’eau potable privées auxquelles elles
@@ -379,15 +381,19 @@ ces utilisateurs et utilisatrices d’eau potable ou demandent pour elle une
 rétribution dépassant excessivement le prix coûtant et
 c) il n’existe pas d’autre moyen permettant à la commune de remplir de
 manière permanente son obligation légale de distribuer de l’eau potable.
+
+1
+
 2 Pour le surplus, la législation sur l’expropriation est applicable.
-B. Infrastructures, installations intérieures et qualité de l’eau distribuée
+
+B. Infrastructures, installations techniques et qualité de l’eau distribuée
 Art. 20
 Infrastructures
 Les infrastructures doivent répondre aux exigences du programme
 d’équipement et être conformes aux règles reconnues de la technique.
 Art. 21
-Installations intérieures
-Les installations intérieures doivent être conformes aux règles reconnues de
+Installations techniques
+Les installations techniques doivent être conformes aux règles reconnues de
 la technique.
 
 8
@@ -413,12 +419,20 @@ b) Résultat des analyses et frais
 1 Le résultat des analyses est communiqué par le Service aux distributeurs
 
 concernés.
+
 2 S’il le juge nécessaire, le Service prescrit les mesures à prendre.
-3 Le Service facture ses prestations selon un tarif arrêté par le Conseil
+
+Le Service facture ses prestations selon un tarif arrêté par le Conseil
 d’Etat.
+
+3
+
 Art. 24
+
 c) Eau souillée
+
 1 Lorsqu’il est constaté que l’eau destinée à la consommation est souillée
+
 ou présente des anomalies, le distributeur informe immédiatement les
 autorités communales concernées ainsi que le Service et prend toutes les
 mesures utiles.
@@ -430,10 +444,12 @@ Cas de nécessité
 d’une eau de secours ne répondant pas aux exigences de la législation
 fédérale sur les denrées alimentaires.
 2 Il peut le faire aux conditions suivantes :
+
 a) en cas de pénurie d’eau potable rendant impossible le recours à l’article
 18 ;
 b) à la demande des communes concernées.
 3 Le Service fixe les conditions d’utilisation de cette eau.
+
 Art. 26
 
 Dossier des eaux potables
@@ -448,11 +464,12 @@ Eau potable – L
 
 821.32.1
 
-2
-
 Le dossier contient, en particulier, les documents d’autocontrôle et le
 cadastre du réseau de distribution. Le règlement d’exécution détermine les
 modalités de l’établissement de ce dossier.
+
+2
+
 C. Financement des coûts d’infrastructures d’eau potable
 Art. 27
 
@@ -466,6 +483,7 @@ bâtiments ainsi que de la quantité d’eau potable consommée.
 aux infrastructures d’eau potable ; les coûts à caractère intercommunal en
 font partie intégrante.
 3 Les contributions sont les suivantes :
+
 a) la taxe de raccordement ;
 b) la charge de préférence ;
 c) la taxe de base annuelle ;
@@ -493,20 +511,15 @@ l’ensemble du fonds constituerait une charge financière excessive.
 
 Eau potable – L
 
-Art. 30
-
 821.32.1
 
+Art. 30
 3. Hors zone à bâtir
-
 Pour les fonds situés hors zone à bâtir, la taxe de raccordement est calculée
 en fonction d’une surface et d’un indice théoriques.
 Art. 31
-
 c) Charge de préférence
-
 1 Pour les fonds non raccordés mais raccordables situés en zone à bâtir, une
-
 charge de préférence correspondant au maximum à 70 % de la taxe de
 raccordement est perçue. Son produit est affecté à la couverture des coûts
 de construction des infrastructures d’eau potable.
@@ -545,21 +558,16 @@ et 3.
 
 Eau potable – L
 
-Art. 33
-
 821.32.1
 
+Art. 33
 e) Taxe d’exploitation
-
-1
-
-La taxe d’exploitation vise à couvrir les charges liées au volume de
+1 La taxe d’exploitation vise à couvrir les charges liées au volume de
 consommation.
 2 Elle est calculée par mètre cube d’eau consommée.
+
 Art. 34
-
 Echéance, débiteurs ou débitrices
-
 Les échéances des contributions ainsi que les personnes des débiteurs ou
 débitrices sont déterminées par application de l’article 103 al. 1 à 4 de la loi
 du 2 décembre 2008 sur l’aménagement du territoire et les constructions.
@@ -568,24 +576,23 @@ Art. 35
 Hypothèque légale
 
 Les contributions prévues par la présente loi et par un règlement communal
-sont garanties par une hypothèque légale.
+sont garanties par une hypothèque légale (art. 73 LACC).
 D. Planification et réglementation communales
 Art. 36
+
 Planification communale
+
 La planification communale est régie par l’article 8.
 Art. 37
-
 Règlement communal
-
 1 Les modalités de la distribution de l’eau potable, en particulier le calcul et
-
 la perception de la taxe de raccordement, de la taxe de base annuelle et de
 la taxe d’exploitation, sont fixées par un règlement communal de portée
 générale.
 2 Ce règlement est soumis pour approbation à la Direction.
+
 CHAPITRE 3
 Voies de droit et poursuite pénale
-
 Art. 38
 Opposition
 1 Conformément au droit fédéral, les décisions concernant les mesures
@@ -599,14 +606,11 @@ conclusions de l’opposant.
 
 Eau potable – L
 
-Art. 39
-
 821.32.1
 
+Art. 39
 Recours
-
 1 Conformément au droit fédéral, le délai de recours contre les décisions
-
 ayant trait à des mesures relevant du contrôle des denrées alimentaires est
 de dix jours (art. 55 al. 2 LDAl).
 2 Pour le surplus, le code de procédure et de juridiction administrative est
@@ -622,7 +626,8 @@ Art. 41
 Dispositions transitoires
 a) Concessions pour l’approvisionnement en eau potable
 1
-Les concessions d’utilisation des eaux publiques pour
+Les concessions d’utilisation des eaux
+publiques pour
 l’approvisionnement en eau potable octroyées à des bénéficiaires qui, au
 moment de l’entrée en vigueur de la présente loi, ne répondent pas aux
 exigences fixées à l’article 4 al. 2 ne peuvent pas être renouvelées à leur
@@ -653,11 +658,11 @@ Eau potable – L
 
 821.32.1
 
-2
-
 Les contrats de droit administratif portant délégation de la tâche de
 distribution conclus avant l’entrée en vigueur de la présente loi doivent être
 adaptés aux nouvelles exigences à leur première échéance.
+2
+
 Art. 44
 
 d) Elaboration du PSIEau et des PIEP
@@ -706,11 +711,12 @@ Art. 50
 
 Referendum et entrée en vigueur
 
-1
-
 La présente loi est soumise au referendum législatif. Elle n’est pas
 soumise au referendum financier.
+1
+
 2 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
+
 14
 
 Eau potable – L
