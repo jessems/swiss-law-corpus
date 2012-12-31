@@ -5,214 +5,131 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/216"
 title: "Ordonnance du 24 avril 2002 concernant la tenue et la conservation des livres de comptes (Olico)"
 short: "Olico"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/216/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-216-20020601-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/216/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-216-20130101-fr-xml-5.xml"
+format: "akn"
 ---
 
 221.431
-Ordonnance
-concernant la tenue et la conservation des livres de comptes
+
+Ordonnance<br>concernant la tenue et la conservation des livres de comptes
+
 (Olico)
-du 24 avril 2002 (Etat le 18 juin 2002)
+
+du 24 avril 2002 (État le 1<sup>er</sup> janvier 2013)
 
 Le Conseil fédéral suisse,
-vu l’art. 957, al. 5, du code des obligations1,
+
+vu l’art. 958*f*, al. 4, du code des obligations[^1],[^2]
+
 arrête:
 
-Section 1
+# Section 1 Livres
 
-Livres
+###### Art. 1
 
-Art. 1
-1 Toute personne astreinte à tenir des livres doit tenir un grand livre et, selon la nature et la taille de l’entreprise, des livres auxiliaires.
-2 Le grand livre se compose:
+<sup>1</sup> Toute personne astreinte à tenir des livres doit tenir un grand livre et, selon la nature et la taille de l’entreprise, des livres auxiliaires.
 
-a.
+<sup>2</sup>
 
-des comptes (structuration par regroupements logiques et thématiques de
-toutes les transactions enregistrées), sur la base desquels sont établis le
-compte d’exploitation et le bilan;
+Le grand livre se compose:
 
-b.
+- a. des comptes (structuration par regroupements logiques et thématiques de toutes les transactions enregistrées), sur la base desquels sont établis le compte d’exploitation et le bilan;
+- b. du journal (saisie chronologique de toutes les transactions enregistrées).
 
-du journal (saisie chronologique de toutes les transactions enregistrées).
+<sup>3</sup> Les livres auxiliaires doivent contenir, en complément du grand livre, les données nécessaires pour établir la situation financière de l’entreprise, l’état des dettes et des créances se rattachant à l’exploitation, et le résultat des exercices annuels. En font partie notamment la comptabilité des salaires, la comptabilité des débiteurs et des créanciers, et l’inventaire mis à jour en continu des stocks de marchandises ou des prestations qui n’ont pas encore été facturées.
 
-3 Les livres auxiliaires doivent contenir, en complément du grand livre, les données
+# Section 2 Principes généraux
 
-nécessaires pour établir la situation financière de l’entreprise, l’état des dettes et des
-créances se rattachant à l’exploitation, et le résultat des exercices annuels. En font
-partie notamment la comptabilité des salaires, la comptabilité des débiteurs et des
-créanciers, et l’inventaire mis à jour en continu des stocks de marchandises ou des
-prestations qui n’ont pas encore été facturées.
+###### Art. 2 Comptabilité et conservation conformes au principe de régularité
 
-Section 2
+<sup>1</sup> La tenue des livres et la saisie des pièces comptables doivent être conformes aux principes commerciaux reconnus (comptabilité conforme au principe de régularité).
 
-Principes généraux
+<sup>2</sup> Lorsque les livres sont tenus et conservés par un moyen électronique ou par un moyen comparable, et lorsque les pièces comptables sont saisies et conservées par un moyen électronique ou par un moyen comparable, le traitement des données sera conforme au principe de régularité.[^3]
 
-Art. 2
+<sup>3</sup> La régularité de la tenue et de la conservation des livres est régie par les normes comptables reconnues dans la mesure où la législation notamment le titre trente-deuxième du code des obligations et la présente ordonnance n’en disposent pas autrement.[^4]
 
-Comptabilité et conservation conformes au principe de régularité
+###### Art. 3[^5] Intégrité (authenticité et infalsifiabilité)
 
-1 La tenue des livres et la saisie des pièces comptables doivent être conformes aux
+Le mode de tenue, de saisie et de conservation doit garantir que les livres et les pièces comptables ne puissent être modifiés sans que la modification soit apparente.
 
-principes commerciaux reconnus (comptabilité conforme au principe de régularité).
-2 Lorsque les livres sont tenus et conservés par un moyen électronique ou par un
+###### Art. 4 Documentation
 
-moyen comparable, et lorsque les pièces comptables et la correspondance sont saisies et conservées par un moyen électronique ou par un moyen comparable, le traitement des données sera conforme au principe de régularité.
+<sup>1</sup> En fonction de la nature et de la taille de l’entreprise, l’organisation, les compétences, les modes de travail et les procédures, ainsi que l’infrastructure (matériel et logiciels) utilisés pour la tenue et la conservation des livres sont consignés dans des instructions de travail de manière à ce que les livres et les pièces comptables puissent être compris.[^6]
 
-RO 2002 1399
-1
-RS 220
+<sup>2</sup> Les instructions de travail sont actualisées et conservées selon les même principes – et pour une période équivalente – que les livres qu’elles ont servi à établir.
 
-1
+# Section 3 Conservation conforme au principe de régularité
 
-221.431
+###### Art. 5[^7] Devoir général de diligence
 
-Dispositions complémentaires et d'exécution du CO
+Les livres et les pièces comptables doivent être conservés avec soin et ordre, et tenus à l’abri des effets dommageables.
 
-3 Sauf dispositions particulières de la présente ordonnance ou de réglementations
+###### Art. 6 Disponibilité
 
-fondées sur elle, la régularité est régie par les règles qui font autorité en matière
-comptable et les recommandations de la profession.
-Art. 3
+<sup>1</sup> Jusqu’à la fin du délai de conservation, toute personne autorisée doit pouvoir, en tout temps et dans un délai raisonnable, consulter et vérifier les livres et les pièces comptables.[^8]
 
-Intégrité (authenticité et infalsifiabilité)
+<sup>2</sup> Le personnel, les appareils et les instruments auxiliaires sont mis à disposition en tant qu’ils sont nécessaires à la consultation et à la vérification.
 
-Le mode de tenue, de saisie et de conservation doit garantir que les livres, les pièces
-comptables et la correspondance ne puissent être modifiés sans que la modification
-soit apparente.
-Art. 4
+<sup>3</sup> Dans le cadre du droit de consultation, la possibilité doit être offerte, à la personne autorisée qui le demande, de rendre les livres lisibles sans l’aide d’instruments auxiliaires.
 
-Documentation
+###### Art. 7 Organisation
 
-1 En fonction de la nature et de la taille de l’entreprise, l’organisation, les compé-
+<sup>1</sup> Les informations archivées sont séparées des informations actuelles, ou sont signalées de telle manière que la distinction soit possible. La responsabilité des données archivées doit être clairement réglée et consignée dans un document.
 
-tences, les modes de travail et les procédures, ainsi que l’infrastructure (matériel et
-logiciels) utilisés pour la tenue et la conservation des livres sont consignés dans des
-instructions de travail de manière à ce que les livres, les pièces comptables et la correspondance puissent être compris.
-2 Les instructions de travail sont actualisées et conservées selon les même principes
+<sup>2</sup> L’accès aux données archivées doit être possible dans un délai raisonnable.
 
-– et pour une période équivalente – que les livres qu’elles ont servi à établir.
+###### Art. 8 Archives
 
-Section 3
+Les informations sont inventoriées systématiquement et protégées contre les accès non autorisés. Les consultations et les accès sont enregistrés. Ces enregistrements sont soumis à la même obligation de conservation que les supports de données.
 
-Conservation conforme au principe de régularité
+# Section 4 Supports d’information
 
-Art. 5
+###### Art. 9 Supports d’information autorisés
 
-Devoir général de diligence
+<sup>1</sup>
 
-Les livres, les pièces comptables et la correspondance doivent être conservés avec
-soin et ordre, et tenus à l’abri des effets dommageables.
-Art. 6
+Sont autorisés pour la conservation de documents:
 
-Disponibilité
+- a. les supports d’information non modifiables, notamment le papier, les supports d’images et les supports de données non modifiables;
+- b.
+  les supports d’information modifiables si:
+  - 1. des procédés techniques (p. ex. signature électronique) sont utilisés, qui garantissent l’intégrité des informations enregistrées,
+  - 2. le moment où les informations ont été enregistrées peut être prouvé sans possibilité de falsification (p. ex. grâce à un système d’horodatage),
+  - 3. les autres prescriptions relatives à l’utilisation du procédé en question qui existent au moment de l’enregistrement sont respectées, et
+  - 4. les procédures et les modes d’utilisation de ces supports sont consignés et les informations nécessaires (protocoles, journal de bord des connexions [log files]) sont également conservées.
 
-1 Jusqu’à la fin du délai de conservation, toute personne autorisée doit pouvoir, en
+<sup>2</sup> Les supports d’information sont réputés modifiables lorsqu’ils peuvent être modifiés ou effacés sans que l’opération soit détectable sur le support de données lui-même (p. ex. bandes magnétiques, disquettes magnétiques ou optico-magnétiques, disques durs ou disques amovibles, disques à l’état solide [solid-state]).
 
-tout temps et dans un délai raisonnable, consulter et vérifier les livres, les pièces
-comptables et la correspondance.
-2 Le personnel, les appareils et les instruments auxiliaires sont mis à disposition en
+###### Art. 10 Contrôle et migration des données
 
-tant qu’ils sont nécessaires à la consultation et à la vérification.
-3 Dans le cadre du droit de consultation, la possibilité doit être offerte, à la personne
+<sup>1</sup> L’intégrité et la lisibilité des supports d’information sont régulièrement contrôlées.
 
-autorisée qui le demande, de rendre les livres lisibles sans l’aide d’instruments auxiliaires.
-Art. 7
+<sup>2</sup>
 
-Organisation
+Le format des données peut être modifié et les données peuvent être transférées sur d’autres supports d’information (migration), s’il est garanti:
 
-1 Les informations archivées sont séparées des informations actuelles, ou sont si-
+- a. que les informations restent complètes et exactes, et
+- b. que la disponibilité et la lisibilité continuent de satisfaire aux exigences légales.
 
-gnalées de telle manière que la distinction soit possible. La responsabilité des données archivées doit être clairement réglée et consignée dans un document.
-2 L’accès aux données archivées doit être possible dans un délai raisonnable.
+<sup>3</sup> Le transfert des données d’un support d’information à un autre doit faire l’objet d’un procès-verbal. Ce dernier est conservé avec les informations.
 
-2
+# Section 5 Dispositions finales
 
-Tenue et conservation des livres de comptes
+###### Art. 11 Abrogation du droit en vigueur
 
-Art. 8
+L’ordonnance du 2 juin 1976 concernant l’enregistrement des documents à conserver[^9] est abrogée.
 
-221.431
+###### Art. 12 Entrée en vigueur
 
-Archives
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2002.
 
-Les informations sont inventoriées systématiquement et protégées contre les accès
-non autorisés. Les consultations et les accès sont enregistrés. Ces enregistrements
-sont soumis à la même obligation de conservation que les supports de données.
-
-Section 4
-
-Supports d’information
-
-Art. 9
-
-Supports d’information autorisés
-
-1 Sont autorisés pour la conservation de documents:
-
-a.
-
-les supports d’information non modifiables, notamment le papier, les supports d’images et les supports de données non modifiables;
-
-b.
-
-les supports d’information modifiables si:
-1. des procédés techniques (p. ex. signature électronique) sont utilisés, qui
-garantissent l’intégrité des informations enregistrées,
-2. le moment où les informations ont été enregistrées peut être prouvé
-sans possibilité de falsification (p. ex. grâce à un système d’horodatage),
-3. les autres prescriptions relatives à l’utilisation du procédé en question
-qui existent au moment de l’enregistrement sont respectées, et
-4. les procédures et les modes d’utilisation de ces supports sont consignés
-et les informations nécessaires (protocoles, journal de bord des connexions [log files]) sont également conservées.
-
-2 Les supports d’information sont réputés modifiables lorsqu’ils peuvent être modifiés ou effacés sans que l’opération soit détectable sur le support de données luimême (p. ex. bandes magnétiques, disquettes magnétiques ou optico-magnétiques,
-disques durs ou disques amovibles, disques à l’état solide [solid-state]).
-
-Art. 10
-
-Contrôle et migration des données
-
-1 L’intégrité et la lisibilité des supports d’information sont régulièrement contrôlées.
-2 Le format des données peut être modifié et les données peuvent être transférées sur
-d’autres supports d’information (migration), s’il est garanti:
-
-a.
-
-que les informations restent complètes et exactes, et
-
-b.
-
-que la disponibilité et la lisibilité continuent de satisfaire aux exigences légales.
-
-3 Le transfert des données d’un support d’information à un autre doit faire l’objet
-d’un procès-verbal. Ce dernier est conservé avec les informations.
-
-3
-
-221.431
-
-Dispositions complémentaires et d'exécution du CO
-
-Section 5
-
-Dispositions finales
-
-Art. 11
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 2 juin 1976 concernant l’enregistrement des documents à conserver2 est abrogée.
-Art. 12
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er juin 2002.
-
-2
-
-4
-
-[RO 1976 1334]
+[^1]: RS 220
+[^2]: Nouvelle teneur selon l’annexe à l’O du 21 nov. 2012 sur les normes comptables reconnues, en vigueur depuis le 1er janv. 2013 (RO 2012 6709).
+[^3]: Nouvelle teneur selon l’annexe à l’O du 21 nov. 2012 sur les normes comptables reconnues, en vigueur depuis le 1er janv. 2013 (RO 2012 6709).
+[^4]: Nouvelle teneur selon l’annexe à l’O du 21 nov. 2012 sur les normes comptables reconnues, en vigueur depuis le 1er janv. 2013 (RO 2012 6709).
+[^5]: Nouvelle teneur selon l’annexe à l’O du 21 nov. 2012 sur les normes comptables reconnues, en vigueur depuis le 1er janv. 2013 (RO 2012 6709).
+[^6]: Nouvelle teneur selon l’annexe à l’O du 21 nov. 2012 sur les normes comptables reconnues, en vigueur depuis le 1er janv. 2013 (RO 2012 6709).
+[^7]: Nouvelle teneur selon l’annexe à l’O du 21 nov. 2012 sur les normes comptables reconnues, en vigueur depuis le 1er janv. 2013 (RO 2012 6709).
+[^8]: Nouvelle teneur selon l’annexe à l’O du 21 nov. 2012 sur les normes comptables reconnues, en vigueur depuis le 1er janv. 2013 (RO 2012 6709).
+[^9]: [RO 1976 1334]
