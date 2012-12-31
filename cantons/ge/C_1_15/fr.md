@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 15"
 title: "Accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/176980/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/176981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31558"
 format: "pdf"
 ---
@@ -96,7 +96,7 @@ les décisions de recours, des émoluments allant d’un montant minimum de 100 
 du temps et du travail que nécessite le traitement de la demande de reconnaissance.
 
 3 Le comité de la conférence compétente fixe dans un règlement les montants des différents émoluments.
-Art. 12A Liste intercantonale des enseignants auxquels a été retiré le droit d’enseigner
+Art. 12bis Liste intercantonale des enseignants auxquels a été retiré le droit d’enseigner
 1 La CDIP tient une liste des enseignants auxquels a été retiré, par décision cantonale, le droit d’enseigner. Les cantons ont l’obligation de communiquer au Secrétariat général de la
 CDIP les données personnelles stipulées à l’alinéa 2 dès que la décision est exécutoire.
 2 La liste contient le nom de l’enseignant, la date de l’octroi du diplôme ou de l’autorisation d’exercer la profession, la date du retrait du droit d’enseigner, le nom de l’autorité
@@ -108,7 +108,7 @@ concernant.
 5 Tout enseignant inscrit dans la liste peut, dans un délai de 30 jours après notification, interjeter contre cette décision un recours écrit et dûment motivé auprès de la commission de
 recours, comme le prévoit l’article 10, alinéa 2, du présent accord.
 6 Dans tout autre cas, les principes du droit du canton de Berne sur la protection des données s’appliquent mutatis mutandis.
-Art. 12B Registre des professionnels de la santé
+Art. 12ter Registre des professionnels de la santé
 1 La CDS tient un registre des titulaires de diplômes suisses et étrangers de fin d’études pour les professions de la santé énumérées dans une annexe à l’accord. Elle peut déléguer
 cette tâche à des tiers.
 2 Le secrétariat central de la CDS tient à jour cette annexe.
@@ -131,7 +131,7 @@ après leur levée.
 10 Dans tout autre cas, les principes du droit du canton de Berne sur la protection des données s’appliquent mutatis mutandis.
 Art. 13 Adhésion/dénonciation
 1 Les déclarations d'adhésion au présent accord sont adressées au comité de la conférence suisse des directeurs de l'instruction publique. Celui-ci les communique au Conseil fédéral.
-2 L'accord peut être dénoncé pour la fin de chaque année civile moyennant un délai de résiliation de trois ans.
+2 L'accord peut être dénoncé pour la fin de chaque année civile moyennant un délai de résiliation de 3 ans.
 Art. 14 Entrée en vigueur
 1 Le comité de la conférence des directeurs de l’instruction publique décide de l’entrée en vigueur de l’accord lorsque 17 cantons au moins ont fait acte d’adhésion et après que l’accord
 a été approuvé par la Confédération.
@@ -139,6 +139,31 @@ Modifications du 16 juin 2005
 
 2 Le comité de la Conférence suisse des directeurs cantonaux de l'instruction publique décide l'entrée en vigueur du nouvel accord lorsque tous les cantons signataires de l’accord de
 1993 l’ont approuvé. Le nouvel accord est porté à la connaissance de la Confédération.
+
+Annexe(c)
+Annexe conformément à l’article 12ter, alinéa 1
+– ostéopathe diplômé CDS
+– logopédiste diplômé (CDIP)
+– diététicienne et diététicien HES*
+– ergothérapeute HES*
+– sage-femme HES*
+– physiothérapeute HES*
+– infirmière et infirmier (ES/HES*)
+– spécialiste en activation ES
+– technicienne et technicien en analyses biomédicales ES
+– hygiéniste dentaire ES
+– droguiste ES
+– technicienne et technicien en radiologie médicale ES/Bachelor of Science HES-SO en technique en radiologie médicale* **
+– technicienne et technicien en salle d’opération ES
+– orthoptiste ES
+– podologue ES
+– ambulancière et ambulancier ES
+– masseuse et masseur médical (brevet fédéral)
+– opticienne et opticien CFC
+– infirmière et infirmier de santé publique* ***
+* Inscription actuellement uniquement dans le Registre de la Croix-Rouge suisse (CRS).
+** Filière d'études autorisée jusqu’au début du semestre d'hiver 2014/15, actuellement offerte exclusivement par la Haute école spécialisée de Suisse occidentale (HES-SO).
+*** La délivrance de diplômes cesse fin 2013.
 
 RSG
 
@@ -165,12 +190,17 @@ Modifications :
 
 —
 
-b. modifications adoptées par la Conférence des directrices et directeurs cantonaux de la santé, le 19 mai 2005, et par la Conférence des directeurs cantonaux de
-l’instruction publique, le 16 juin 2005
+b. modifications adoptées par la Conférence suisse des directrices et directeurs cantonaux de la santé, le 19 mai 2005, et par la Conférence des directeurs cantonaux
+de l’instruction publique, le 16 juin 2005
+c. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé
 
 —
 
 01.01.2008
+
+08.03.2012
+
+01.01.2013
 
 1. Neuchâtel
 2. Bâle-Ville
