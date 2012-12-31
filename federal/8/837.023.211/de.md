@@ -4,68 +4,43 @@ sr: "837.023.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/792"
 title: "Verordnung des WBF vom 26. November 2010 über die Haftungsrisikovergütung an die Träger der Arbeitslosenkassen"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/792/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-792-20110101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/792/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2010-792-20130101-de-xml-7.xml"
+format: "akn"
 ---
 
 837.023.211
-Verordnung des EVD
-über die Haftungsrisikovergütung an die Träger
-der Arbeitslosenkassen
-vom 26. November 2010 (Stand am 1. Januar 2011)
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD),
-gestützt auf Artikel 114a der Arbeitslosenversicherungsverordnung
-vom 31. August 19831 (AVIV),
+Verordnung des WBF <br>über die Haftungsrisikovergütung an die Träger der Arbeitslosenkassen
+
+vom 26. November 2010 (Stand am 1. Januar 2013)
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^1],
+
+gestützt auf Artikel 114*a* der Arbeitslosenversicherungsverordnung vom 31. August 1983[^2] (AVIV),
+
 verordnet:
-Art. 1
 
-Berechnungsgrundlage der Haftungsrisikovergütung
+###### Art. 1 Berechnungsgrundlage der Haftungsrisikovergütung
 
-1 Grundlage
+<sup>1</sup> Grundlage für die Berechnung der Haftungsrisikovergütung an die Träger der Arbeitslosenkassen ist die durchschnittliche jährliche Haftungssumme der in den beiden vorangehenden Jahren rechtskräftig verfügten Haftungen.
 
-für die Berechnung der Haftungsrisikovergütung an die Träger der
-Arbeitslosenkassen ist die durchschnittliche jährliche Haftungssumme der in den
-beiden vorangehenden Jahren rechtskräftig verfügten Haftungen.
+<sup>2</sup> Nicht berücksichtigt werden Haftungen für Schäden, die vorsätzlich oder durch Missachtung einer fallbezogenen Anweisung der Ausgleichsstelle oder durch strafbare Handlungen verursacht worden sind.
 
-2 Nicht berücksichtigt werden Haftungen für Schäden, die vorsätzlich oder durch
+###### Art. 2 Vergütungssumme
 
-Missachtung einer fallbezogenen Anweisung der Ausgleichsstelle oder durch strafbare Handlungen verursacht worden sind.
-Art. 2
+Die Vergütungssumme entspricht 75 Prozent der Haftungssumme nach Artikel 1 Absatz 1.
 
-Vergütungssumme
+###### Art. 3 Ausrichtung
 
-Die Vergütungssumme entspricht 75 Prozent der Haftungssumme nach Artikel 1
-Absatz 1.
-Art. 3
+<sup>1</sup> Die Vergütungssumme wird im Verhältnis der Anzahl Fälle, die im Vorjahr von der Ausgleichsstelle geprüft worden sind (Art. 83 Abs. 1 Bst. d des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^3]) und der Anzahl eingereichter Gesuche um Befreiung von der Ersatzpflicht aus uneinbringlichen, kasseneigenen Rückforderungen (Art. 115 AVIV) an die einzelnen Kassenträger ausgerichtet, wobei die Zahl der geprüften Fälle doppelt gewichtet wird.
 
-Ausrichtung
+<sup>2</sup> Die Vergütung für das Vorjahr wird im zweiten Quartal des laufenden Jahres ausgerichtet.
 
-1 Die Vergütungssumme wird im Verhältnis der Anzahl Fälle, die im Vorjahr von
-
-der Ausgleichsstelle geprüft worden sind (Art. 83 Abs. 1 Bst. d des Arbeitslosenversicherungsgesetzes vom 25. Juni 19822) und der Anzahl eingereichter Gesuche um
-Befreiung von der Ersatzpflicht aus uneinbringlichen, kasseneigenen Rückforderungen (Art. 115 AVIV) an die einzelnen Kassenträger ausgerichtet, wobei die Zahl der
-geprüften Fälle doppelt gewichtet wird.
-2 Die Vergütung für das Vorjahr wird im zweiten Quartal des laufenden Jahres
-
-ausgerichtet.
-Art. 4
-
-Inkrafttreten
+###### Art. 4 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
-AS 2010 5531
-1
-SR 837.02
-2
-SR 837.0
-
-1
-
-837.023.211
-
-2
-
-Arbeitslosenversicherung
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^2]: SR 837.02
+[^3]: SR 837.0
