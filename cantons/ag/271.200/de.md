@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.200"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5185/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1397"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Verwaltungsrechtspflege
 (Verwaltungsrechtspflegegesetz, VRPG)
-Vom 4. Dezember 2007 (Stand 1. Januar 2011)
+Vom 4. Dezember 2007 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 78 Abs. 1 der Kantonsverfassung,
@@ -216,14 +216,11 @@ auszuweisen.
 
 Unter Vorbehalt von Sonderbestimmungen in anderen Erlassen können vor den
 Verwaltungsjustizbehörden, ausgenommen dem Versicherungsgericht, nur Anwältinnen oder Anwälte eine Partei verbeiständen oder vertreten. Hievon sind ausgenommen *
-a) * das Handeln eines Ehegatten für den andern, von eingetragenen Partnern füreinander, von Eltern für mündige Kinder und umgekehrt sowie von Geschwistern füreinander,
+a) * das Handeln eines Ehegatten für den andern, von eingetragenen Partnern füreinander, von Eltern für volljährige Kinder und umgekehrt sowie von Geschwistern füreinander,
 b) * bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften
 ausser dem Handeln von Organen auch das Handeln eines Mitglieds eines Organs in einer mündlichen Verhandlung,
 c) * das Handeln eines Prokuristen,
-d) * das Handeln von handlungsfähigen Personen im erst- und zweitinstanzlichen
-Verfahren in Schuldbetreibungs- und Konkurssachen gemäss § 20 Abs. 1 und
-2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und
-Konkurs (EG SchKG) vom 22. Februar 2005 1).
+d) * …
 4
 Wer ordentliches Mitglied einer Behörde ist, kann vor dieser nicht als Beistand
 oder Vertretung handeln.
@@ -256,23 +253,18 @@ angefochten ist oder die mittels verbindlicher Weisung oder Teilentscheid am
 angefochtenen Entscheid beteiligt war,
 e)
 aus anderen Gründen in der Sache befangen sein könnte.
-
-1
-
-1)
-
-SAR 231.200
-
-5
-
-271.200
 2
-
 Wird der Entscheid eines Departements beim Regierungsrat angefochten, hat das
 dem Departement vorstehende Regierungsratsmitglied beratende Stimme.
 3
 Beratung im Rahmen der amtlichen Pflichten ist in der Regel kein Ausstandsgrund.
+1
+
+5
+
+271.200
 4
+
 Ist der Ausstand streitig, entscheidet darüber die Aufsichtsbehörde oder, wenn es
 sich um den Ausstand eines Mitglieds einer Kollegialbehörde handelt, diese Behörde unter Ausschluss des betreffenden Mitglieds.
 § 17
@@ -316,17 +308,19 @@ Die Behörde hört die Parteien an, bevor sie entscheidet.
 Die Anhörung kann ausnahmsweise unterbleiben, wenn Gefahr im Verzug ist oder
 eine vorgängige Anhörung den Zweck der behördlichen Anordnung vereiteln würde.
 Die Anhörung ist umgehend nachzuholen und es ist ein neuer Entscheid zu erlassen.
+§ 22
+b) Akteneinsicht
+Die Parteien haben das Recht, in die Verfahrensakten Einsicht zu nehmen. Nicht zu
+den Verfahrensakten gehören Notizen, Entwürfe, Referate und dergleichen, wenn sie
+nur dem internen Gebrauch dienen.
+
+1
 
 6
 
 271.200
-§ 22
-b) Akteneinsicht
-1
-Die Parteien haben das Recht, in die Verfahrensakten Einsicht zu nehmen. Nicht zu
-den Verfahrensakten gehören Notizen, Entwürfe, Referate und dergleichen, wenn sie
-nur dem internen Gebrauch dienen.
 2
+
 Die Einsichtnahme in ein Aktenstück kann zur Wahrung wichtiger öffentlicher
 oder schutzwürdiger privater Interessen verweigert werden.
 3
@@ -370,14 +364,17 @@ oder mit einer Ordnungsbusse bis Fr. 1'000.– bestrafen.
 
 1
 
+§ 26
+Eröffnung, Begründung
+Entscheide sind als solche zu bezeichnen und den Parteien mit Rechtsmittelbelehrung schriftlich zu eröffnen; die Eröffnung an betroffene Dritte ist möglich. Eine vorgängige mündliche Entscheideröffnung ist zulässig.
+
+1
+
 7
 
 271.200
-§ 26
-Eröffnung, Begründung
-1
-Entscheide sind als solche zu bezeichnen und den Parteien mit Rechtsmittelbelehrung schriftlich zu eröffnen; die Eröffnung an betroffene Dritte ist möglich. Eine vorgängige mündliche Entscheideröffnung ist zulässig.
 2
+
 Entscheide sind schriftlich zu begründen. Auf die Begründung kann verzichtet
 werden, wenn
 a)
@@ -422,14 +419,13 @@ Verwaltungsjustizbehörden; abweichende Bestimmungen in anderen Erlassen bleiben
 3
 Soweit es das Gesetz nicht ausdrücklich vorsieht, können gesetzlich bestimmte
 Fristen nicht erstreckt werden.
+4
+Behördlich bestimmte Fristen können aus zureichenden Gründen erstreckt werden,
+wenn vor Ablauf darum nachgesucht wird.
 
 8
 
 271.200
-4
-
-Behördlich bestimmte Fristen können aus zureichenden Gründen erstreckt werden,
-wenn vor Ablauf darum nachgesucht wird.
 § 29
 
 Kosten
@@ -437,7 +433,6 @@ a) Begriff
 1
 Die Kosten bestehen aus Verfahrenskosten (Gebühren und Auslagen) und notwendigen Parteikosten (Kosten der Vertretung oder Verbeiständung durch Anwältinnen
 und Anwälte oder weitere vor Verwaltungsjustizbehörden zugelassene Vertretungen).
-
 § 30
 b) Kostenvorschuss
 Die instruierende Behörde kann in Beschwerdeverfahren unter Ansetzung einer
@@ -654,6 +649,9 @@ Verfahrens.
 2
 Sie ist unter Vorbehalt einer anderslautenden Weisung der entscheidkompetenten
 Behörde berechtigt, alle notwendigen Anordnungen zu treffen und Beweise abzunehmen, um das Verfahren zum Sachentscheid zu führen.
+3
+Endet das Verfahren durch Vergleich, Klageanerkennung, Klagerückzug oder aus
+anderen Gründen ohne Entscheid, schreibt sie es ab. *
 1
 
 § 48
@@ -703,11 +701,11 @@ Mit Beschwerde können unter Vorbehalt besonderer gesetzlicher Bestimmungen
 alle Mängel des Verfahrens und des angefochtenen Entscheids geltend gemacht
 werden.
 
-4.2.4. Beschwerde an ein Spezialverwaltungsgericht
+4.2.4. Beschwerde an das Spezialverwaltungsgericht *
 § 53
 Geltungsbereich und Verfahren
 1
-Die Beschwerde an ein Spezialverwaltungsgericht ist in den vom Gesetz vorgesehenen Fällen zulässig.
+Die Beschwerde an das Spezialverwaltungsgericht ist in den vom Gesetz vorgesehenen Fällen zulässig. *
 2
 Das Verfahren richtet sich unter Vorbehalt besonderer Bestimmungen nach den
 Regeln für das verwaltungsgerichtliche Beschwerdeverfahren. Für die Beschwerdegründe gilt § 52.
@@ -716,7 +714,7 @@ Regeln für das verwaltungsgerichtliche Beschwerdeverfahren. Für die Beschwerde
 § 54
 Grundsatz und Ausnahmen
 1
-Gegen letztinstanzliche Entscheide der Verwaltungsbehörden und, wenn vorgesehen, gegen Entscheide der Spezialverwaltungsgerichte ist die Verwaltungsgerichtsbeschwerde zulässig.
+Gegen letztinstanzliche Entscheide der Verwaltungsbehörden und gegen Entscheide des Spezialverwaltungsgerichts ist die Verwaltungsgerichtsbeschwerde zulässig. *
 
 14
 
@@ -762,8 +760,7 @@ Festlegung der Klassengrössen an Schulen.
 Die Rüge der Unangemessenheit ist zulässig
 a)
 bei Sprungbeschwerden,
-b)
-bei der Fürsorgerischen Freiheitsentziehung,
+b) * …
 c)
 bei Erteilung und Entzug von Führerausweisen,
 d)
@@ -812,14 +809,14 @@ das verwaltungsgerichtliche Beschwerdeverfahren. Sonderbestimmungen in anderen
 Erlassen bleiben vorbehalten.
 
 4.3. Verwaltungsrechtliche Klagen
-4.3.1. Klage an ein Spezialverwaltungsgericht
+4.3.1. Klage an das Spezialverwaltungsgericht *
 § 59
 Zuständigkeit
 1
-Die Klage an ein Spezialverwaltungsgericht ist in den vom Gesetz vorgesehenen
-Fällen zulässig.
+Die Klage an das Spezialverwaltungsgericht ist in den vom Gesetz vorgesehenen
+Fällen zulässig. *
 2
-Sind in Sachgebieten Spezialverwaltungsgerichte für Beschwerdeentscheide eingesetzt, erstreckt sich deren Zuständigkeit auch auf das Klageverfahren.
+Ist in Sachgebieten das Spezialverwaltungsgericht für Beschwerdeentscheide eingesetzt, erstreckt sich dessen Zuständigkeit auch auf das Klageverfahren. *
 3
 Das Verfahren richtet sich unter Vorbehalt besonderer Bestimmungen nach den
 Regeln für das Klageverfahren vor Verwaltungsgericht.
@@ -837,26 +834,24 @@ SR 830.1
 Zuständigkeit
 1
 Das Verwaltungsgericht urteilt als einzige Instanz über
-a)
-Streitigkeiten aus verwaltungsrechtlichen Verträgen, wenn nicht ein Spezialverwaltungsgericht zuständig ist,
+a) * Streitigkeiten aus verwaltungsrechtlichen Verträgen, wenn nicht das Spezialverwaltungsgericht zuständig ist,
 b)
 Streitigkeiten über Konzessionen sowie über wohlerworbene Rechte an öffentlichen Sachen, wenn nicht die Verwaltungsgerichtsbeschwerde zulässig
 ist,
-c)
-vermögensrechtliche Streitigkeiten, an denen der Kanton, eine Gemeinde oder
+c) * vermögensrechtliche Streitigkeiten, an denen der Kanton, eine Gemeinde oder
 eine öffentlich-rechtliche Körperschaft oder Anstalt des kantonalen oder
-kommunalen Rechts beteiligt ist, wenn nicht die Verwaltungsgerichtsbeschwerde gegeben oder ein Zivil- oder ein Spezialverwaltungsgericht zuständig ist,
+kommunalen Rechts beteiligt ist, wenn nicht die Verwaltungsgerichtsbeschwerde gegeben oder ein Zivilgericht oder das Spezialverwaltungsgericht
+zuständig ist,
 d)
 öffentlich-rechtliche Streitigkeiten in anderen Angelegenheiten, wenn in
 Rechtspositionen von Privaten eingegriffen wird, ohne dass ein Entscheid ergeht oder Klage vor einer anderen Instanz erhoben werden kann.
 § 61
 Vorverfahren
+1
 Vor Einreichung der Klage soll die klagende der beklagten Partei ihr Begehren
 schriftlich mitteilen und sie um Stellungnahme innert angemessener Frist ersuchen.
 2
 Unterbleibt die Mitteilung oder die Stellungnahme, kann darauf bei der Kostenauflage Rücksicht genommen werden.
-1
-
 § 62
 Vermittlung
 Das mit der Instruktion betraute Mitglied des Verwaltungsgerichts kann den Parteien einen schriftlichen Vergleichsvorschlag zur Stellungnahme unterbreiten oder
@@ -865,7 +860,7 @@ sie zu einer Vermittlungsverhandlung einladen.
 1
 
 § 63
-Verweisung auf die Zivilprozessordnung
+Verweisung auf das Zivilprozessrecht *
 Im Übrigen kommen die Bestimmungen des Zivilprozessrechts sinngemäss zur
 Anwendung. *
 
@@ -1137,6 +1132,19 @@ Beschluss
 23.03.2010
 23.03.2010
 23.03.2010
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 
 Inkrafttreten
 01.01.2010
@@ -1155,6 +1163,19 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 54 Abs. 2, lit. a)
@@ -1173,6 +1194,19 @@ Element
 § 63 Abs. 1
 § 64 Abs. 3
 § 79 Abs. 1
+§ 14 Abs. 3, lit. a)
+§ 14 Abs. 3, lit. d)
+§ 47 Abs. 3
+Titel 4.2.4.
+§ 53 Abs. 1
+§ 54 Abs. 1
+§ 55 Abs. 3, lit. b)
+Titel 4.3.1.
+§ 59 Abs. 1
+§ 59 Abs. 2
+§ 60 Abs. 1, lit. a)
+§ 60 Abs. 1, lit. c)
+§ 63
 
 Änderung
 geändert
@@ -1191,6 +1225,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 
 AGS Fundstelle
 AGS 2009 S. 259
@@ -1209,6 +1256,19 @@ AGS 2010/5-7
 AGS 2010/5-7
 AGS 2010/5-7
 AGS 2010/5-7
+AGS 2012/6-3
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/6-3
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
 
 23
 
@@ -1220,15 +1280,28 @@ Element
 § 13 Abs. 2, lit. b)
 § 14 Abs. 3
 § 14 Abs. 3, lit. a)
+§ 14 Abs. 3, lit. a)
 § 14 Abs. 3, lit. b)
 § 14 Abs. 3, lit. c)
+§ 14 Abs. 3, lit. d)
 § 14 Abs. 3, lit. d)
 § 24 Abs. 4
 § 26 Abs. 3
 § 34
 § 34 Abs. 2bis
 § 34 Abs. 3
+§ 47 Abs. 3
+Titel 4.2.4.
+§ 53 Abs. 1
+§ 54 Abs. 1
 § 54 Abs. 2, lit. a)
+§ 55 Abs. 3, lit. b)
+Titel 4.3.1.
+§ 59 Abs. 1
+§ 59 Abs. 2
+§ 60 Abs. 1, lit. a)
+§ 60 Abs. 1, lit. c)
+§ 63
 § 63 Abs. 1
 § 64 Abs. 3
 § 79 Abs. 1
@@ -1240,15 +1313,28 @@ Beschluss
 23.03.2010
 23.03.2010
 23.03.2010
+06.12.2011
+23.03.2010
+23.03.2010
+23.03.2010
+06.12.2011
 23.03.2010
 23.03.2010
 23.03.2010
 23.03.2010
 23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 10.03.2009
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 23.03.2010
 23.03.2010
 23.03.2010
@@ -1258,15 +1344,28 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2013
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1276,15 +1375,28 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 geändert
 geändert
 Titel geändert
 eingefügt
 geändert
+eingefügt
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1294,15 +1406,28 @@ AGS 2010/5-7
 AGS 2010/5-7
 AGS 2010/5-7
 AGS 2010/5-7
+AGS 2012/6-3
+AGS 2010/5-7
+AGS 2010/5-7
+AGS 2010/5-7
+AGS 2012/5-2
 AGS 2010/5-7
 AGS 2010/5-7
 AGS 2010/5-7
 AGS 2010/5-7
 AGS 2010/5-7
-AGS 2010/5-7
-AGS 2010/5-7
-AGS 2010/5-7
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2009 S. 259
+AGS 2012/6-3
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2010/5-7
 AGS 2010/5-7
 AGS 2010/5-7
