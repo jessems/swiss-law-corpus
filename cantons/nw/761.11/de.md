@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "761.11"
 title: "Vollziehungsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/180902/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/180904/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32108"
 format: "pdf"
 ---
 
-761.11 Vollziehungsverordnung zum Gesetz über die Sozialhilfe
-(Sozialhilfeverordnung 1)
+761.11 Vollziehungsverordnung zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung 1, SHV 1
+13 )
 vom 02. Juli 1997 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 82 des Gesetzes vom 29. Januar 1997 über die
@@ -171,32 +171,21 @@ Vermittlung von Kindern zur späteren Adoption;
 Aufsicht über die Adoptionsvermittlung;
 
 18. 11
-19.
 
 Betreuung von Personen im Strafvollzug, die ihm von Organen der Strafrechtspflege übertragen wird;
 
-Aufsicht über private Heime und ähnliche Einrichtungen gemäss Art. 44 des Sozialhilfegesetzes;
-
+19. 13 Durchführung der Aufsicht über Einrichtungen gemäss Art. 44 des Sozialhilfegesetzes 2 ;
 20. 11
-
-...
-
 21.
+
+…
 
 Abklärung und Antragstellung betreffend die Gewährung von individueller Sozialhilfe für anerkannte Flüchtlinge
 gemäss Art. 48 Abs. 1 des Sozialhilfegesetzes zuhanden der zuständigen Direktion;
 
-22.
-
-Abklärung und Antragstellung zuhanden der Vormundschaftsbehörden für die Anordnung von
-vormundschaftlichen Massnahmen und von Kindesschutzmassnahmen auf Antrag der Vormundschafts- oder
-Sozialbehörde der Gemeinde;
-
-23.
-
-Durchführung von Abklärungen im Auftrage von Justizbehörden im Zusammenhang von vormundschaftlichen
-Massnahmen und von Kindesschutzmassnahmen;
-
+22. 13 Abklärungen im Zusammenhang mit der Anordnung von Kindes- und Erwachsenenschutzmassnahmen im
+Auftrag der Kindes- und Erwachsenenschutzbehörde oder der Justizbehörden;
+23. 13 …;
 24.
 
 Erfüllung von weiteren ihm durch die Gesetzgebung zugewiesenen Aufgaben.
@@ -286,7 +275,7 @@ wurde;
 
 3.
 
-Gewährung von Beiträgen im Sinne der Art. 58-65 des Sozialhilfegesetzes;
+Gewährung von Beiträgen im Sinne der Art. 58–65 des Sozialhilfegesetzes;
 
 4.
 
@@ -337,7 +326,6 @@ Anrechnung als eigene Mittel
 1 Die Anrechnung von Vermögenswerten, auf die verzichtet worden ist, erfolgt im Umfang gemäss Art. 17a der
 
 eidgenössischen Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung 5 .
-
 2 Einkünfte, auf die verzichtet worden ist, sind vollumfänglich als eigene Mittel anrechenbar.
 
 § 13
@@ -418,8 +406,8 @@ ergänzt werden.
 
 Meldepflicht
 
-1 Die Inhaberin beziehungsweise der Inhaber der Bewilligung hat der zuständigen Direktion die Planung
-wesentlicher Änderungen in der Organisation oder an den Gebäulichkeiten und Einrichtungen rechtzeitig zu melden.
+1 Die Inhaberin beziehungsweise der Inhaber der Bewilligung hat der zuständigen Direktion die Planung wesentlicher
+Änderungen in der Organisation oder an den Gebäulichkeiten und Einrichtungen rechtzeitig zu melden.
 2 Diese Meldepflicht gilt insbesondere für eine allfällige Erweiterung oder Einstellung des Betriebes sowie für den
 Wechsel der für die Betriebsführung verantwortlichen Person.
 
@@ -430,12 +418,14 @@ Kontrolle
 1 Die bewilligungspflichtigen Privathaushalte, Heime und sonstigen Einrichtungen sind durch das kantonale Sozialamt
 unter allfälligem Beizug der Kantonsärztin beziehungsweise des Kantonsarztes periodisch zu kontrollieren.
 2 Durch die Kontrolle ist insbesondere abzuklären, ob die für die Erteilung der Bewilligung massgebenden
-
 Voraussetzungen weiterhin erfüllt sind.
+
 b)
-§ 20
 
 Alimenteninkasso und Alimentenbevorschussung
+
+§ 20
+
 Geltendmachung
 
 1 Der Anspruch auf Alimenteninkasso und Alimentenbevorschussung ist von der unterhaltsberechtigten Person
@@ -445,10 +435,10 @@ Abtretungserklärung ermächtigt das kantonale Sozialamt, die rückständigen un
 einzukassieren und die eingehenden Zahlungen für laufende Unterhaltsbeiträge mit den bevorschussten laufenden
 Unterhaltsbeiträgen zu verrechnen.
 
-§ 21
-
 Alimenteninkasso 12
 1. anerkannte Rechtstitel
+
+§ 21
 
 1 Als anerkannte Rechtstitel für das Alimenteninkasso gemäss Art. 45 Abs. 3 des Sozialhilfegesetzes gelten
 insbesondere:
@@ -458,42 +448,45 @@ insbesondere:
 rechtskräftige Urteile sowie Entscheide schweizerischer Gerichte, soweit diese Unterhaltsbeiträge gemäss den
 Bestimmungen über die Ehe und die eingetragene Partnerschaft sowie die Unterhaltspflicht der Eltern festlegen;
 
-2.
+2. 13
 
-von der Vormundschaftsbehörde oder vom Gericht genehmigte Unterhaltsverträge (Art. 287 ZGB);
+3. 13
 
-3.
+von der Kindes- und Erwachsenenschutzbehörde oder vom Gericht genehmigte Unterhaltsverträge (Art. 287
+ZGB) 4 und Schuldanerkennungen über Kinderunterhaltsbeiträge;
+schriftliche Schuldanerkennungen über Unterhaltsbeiträge für Erwachsene.
 
-schriftliche Schuldanerkennungen über Unterhaltsbeiträge.
 2 Ausländische Urteile betreffend Unterhaltsbeiträge gelten als anerkannte Rechtstitel, wenn sie die zuständige
-
 kantonale Behörde gemäss der Zivilprozessordnung 6 , der Einführungsverordnung zum Lugano-Übereinkommen 7
 sowie der Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs 8 anerkennt.
-§ 22
 
 2. Unentgeltlichkeit 12
+
+§ 22
 
 Die Beratungstätigkeit des kantonalen Sozialamtes im Zusammenhang mit der Inkassohilfe ist für Unterhaltsberechtigte
 unentgeltlich; die Leistung von Auslagen und Kostenvorschüssen, namentlich für den Zahlungsbefehl, richtet sich nach
 den Bestimmungen des Sozialhilfegesetzes betreffend die direkte wirtschaftliche Sozialhilfe.
-§ 23
-
 Alimentenbevorschussung 12
 1. anerkannte Rechtstitel
 
-1 Als anerkannte Rechtstitel für das Alimenteninkasso gemäss Art. 46 Abs. 2 des Sozialhilfegesetzes gelten:
+§ 23
 
+1 Als anerkannte Rechtstitel für die Bevorschussung von Kinderalimenten gemäss Art. 46 Abs. 2 des
+
+Sozialhilfegesetzes 2 gelten 13 :
 1.
 
 rechtskräftige Urteile sowie Entscheide schweizerischer Gerichte, soweit diese Unterhaltsbeiträge zugunsten von
 Kindern gemäss den Bestimmungen über die Ehe und die eingetragene Partnerschaft sowie die Unterhaltspflicht
 der Eltern festlegen;
 
-2.
-
-von der Vormundschaftsbehörde oder vom Gericht genehmigte Unterhaltsverträge (Art. 287 ZGB);
+2. 13
 
 3.
+
+von der Kindes- und Erwachsenenschutzbehörde oder vom Gericht genehmigte Unterhaltsverträge (Art. 287
+ZGB) 4 ;
 
 schriftliche Schuldanerkennungen über Unterhaltsbeiträge nach Anerkennung durch die Sozialbehörde der
 Politischen Gemeinde beziehungsweise des Kantons gemäss Art. 48 des Sozialhilfegesetzes.
@@ -516,9 +509,10 @@ a) allgemein
 1 Die Berechnung der Alimentenbevorschussung erfolgt grundsätzlich auf der Grundlage der Richtlinien für
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (AHV-Merkblatt 5.01).
 2 Massgebend sind die jeweils gegenwärtig bestehenden Verhältnisse, umgerechnet auf ein Jahr.
-3 Der bevorschusste Betrag entspricht der Differenz zwischen den anrechenbaren Ausgaben und dem anrechenbaren
 
+3 Der bevorschusste Betrag entspricht der Differenz zwischen den anrechenbaren Ausgaben und dem anrechenbaren
 Einkommen; vorbehalten bleibt § 24.
+
 § 26
 
 b) anrechenbare Ausgaben
@@ -591,7 +585,7 @@ c) anrechenbares Einkommen
 
 1.
 
-Netto-Erwerbseinkommen, nach Abzug der Sozialversicherungs-Beiträge sowie eines Freibetrages von Fr. 1500.-;
+Netto-Erwerbseinkommen, nach Abzug der Sozialversicherungs-Beiträge sowie eines Freibetrages von Fr. 1500.–;
 
 2.
 
@@ -731,3 +725,7 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1736, A 2007, 5;
 12
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+13
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
