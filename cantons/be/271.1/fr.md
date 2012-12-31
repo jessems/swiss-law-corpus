@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/120310/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/120326/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -1026,48 +1026,48 @@ Art. 68
 Le Grand Conseil règle les frais de procédure par voie de décret (art. 424 CPP).
 3.10 Exécution
 Art. 69
-Peines privatives de liberté, travail d’intérêt général et mesures (art. 439 CPP
-1 Le service compétent de la Direction de la police et des affaires militaires est responsable de l’exécution
+Peines privatives de liberté, travail d'intérêt général et mesures (art. 439 CPP
+1 Le service compétent de la Direction de la police et des affaires militaires est responsable de l'exécution
 
-des peines privatives de liberté, du travail d’intérêt général et des mesures.
-2 L’exécution est régie par la loi sur l’exécution des peines et mesures.
+des peines privatives de liberté, du travail d'intérêt général et des mesures.
+2 L'exécution est régie par la loi sur l'exécution des peines et mesures.
 3 Le service compétent de la Direction de la police et des affaires militaires rend les décisions ultérieures
 
 nécessaires dans ce domaine, à moins que le droit fédéral ou le droit cantonal ne prévoie expressément la
-compétence d’un tribunal. Il est en particulier compétent dans les cas suivants prévus par le Code pénal
+compétence d'un tribunal. Il est en particulier compétent dans les cas suivants prévus par le Code pénal
 suisse:
-Article 38: accomplissement d’un travail d’intérêt général
+Article 38: accomplissement d'un travail d'intérêt général
 
 Article 59, alinéa 3: traitement dans un établissement fermé
 Article 59, alinéa 4: requête de prolongation de la mesure
 Article 60, alinéa 4: requête de prolongation de la mesure
-Article 62, alinéas 1 à 3: libération conditionnelle, décision concernant le délai d’épreuve, décisions
+Article 62, alinéas 1 à 3: libération conditionnelle, décision concernant le délai d'épreuve, décisions
 imposant un traitement ambulatoire, une assistance de probation et des règles de conduite
-Article 62, alinéa 4: requête de prolongation du délai d’épreuve Article
+Article 62, alinéa 4: requête de prolongation du délai d'épreuve Article
 62a, alinéa 3: requête de réintégration Article
-62a, alinéa 6: décision au sens de l’article 95, alinéa 4, dans la mesure où l’autorité d’exécution a imposé
+62a, alinéa 6: décision au sens de l'article 95, alinéa 4, dans la mesure où l'autorité d'exécution a imposé
 une assistance de probation ou des règles de conduite
-Article 62c, alinéa 1: levée d’une mesure institutionnelle
-Article 62c, alinéa 4: requête d’internement
-Article 62c, alinéa 5: avis aux autorités de tutelle
+Article 62c, alinéa 1: levée d'une mesure institutionnelle
+Article 62c, alinéa 4: requête d'internement
+Article 62c, alinéa 5: avis aux autorités de protection de l'enfant et de l'adulte [Teneur du 1. 2. 2012]
 Article 62d: libération conditionnelle et levée de la mesure
 Article 63, alinéa 3: décision imposant un traitement institutionnel initial temporaire
 Article 63, alinéa 4: requête de prolongation du traitement ambulatoire
-Article 63a, alinéas 1 et 2: décision ordonnant la poursuite ou l’arrêt du traitement ambulatoire
-Article 63b, alinéa 3: décision concernant l’exécution de la peine privative de liberté
-Article 64a, alinéa 2: requête de prolongation du délai d’épreuve Article
+Article 63a, alinéas 1 et 2: décision ordonnant la poursuite ou l'arrêt du traitement ambulatoire
+Article 63b, alinéa 3: décision concernant l'exécution de la peine privative de liberté
+Article 64a, alinéa 2: requête de prolongation du délai d'épreuve Article
 64a, alinéa 3: requête de réintégration
-Article 64a, alinéa 4: décision au sens de l’article 95, alinéa 4 Article
+Article 64a, alinéa 4: décision au sens de l'article 95, alinéa 4 Article
 64b, alinéa 1, lettre a: décision concernant la libération conditionnelle
-Article 64b, alinéa 1, lettre b: requête visant à ce qu’un traitement thérapeutique institutionnel soit ordonné
+Article 64b, alinéa 1, lettre b: requête visant à ce qu'un traitement thérapeutique institutionnel soit ordonné
 Article 86: libération conditionnelle
-Article 87, alinéas 1 et 2: décision impartissant un délai d’épreuve, décisions imposant une assistance de
+Article 87, alinéas 1 et 2: décision impartissant un délai d'épreuve, décisions imposant une assistance de
 probation ou des règles de conduite
-Article 87, alinéa 3: requête de prolongation de l’assistance de probation ou des règles de conduite,
+Article 87, alinéa 3: requête de prolongation de l'assistance de probation ou des règles de conduite,
 requête visant au prononcé de règles de conduite
 4 La Cour suprême statue en qualité de dernière instance cantonale sur les recours contre les décisions
 
-et décisions sur recours relatives à l’exécution de mesures.
+et décisions sur recours relatives à l'exécution de mesures.
 5 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives.
 
 Art. 70
@@ -1507,3 +1507,5 @@ ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueu
 16.6.2011 L
 ROB 11–117 (art. 25); L sur les mesures restreignant la liberté des mineurs dans le cadre de l'exécution
 des peines et mesures et de l'aide à la jeunesse (LMMin); en vigueur dès le 1. 1. 2012
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
