@@ -4,26 +4,20 @@ sr: "941.213"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/243"
 title: "Ordinanza del DFGP del 16 aprile 2004 sugli strumenti per pesare a funzionamento non automatico (OSPNA)"
 lang: "it"
-version: "2006-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20061030/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20061030-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/243/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-243-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.213
 Ordinanza del DFGP
 sugli strumenti per pesare a funzionamento non automatico
-del 16 aprile 2004 (Stato 24 ottobre 2006)
+del 16 aprile 2004 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale di giustizia e polizia,
-visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771 sulla
-metrologia;
-visti gli articoli 5 capoverso 2, 24 capoverso 3 e 33 dell’ordinanza del
-15 febbraio 20062 sugli strumenti di misurazione;
-in applicazione della legge federale del 6 ottobre 19953 sugli ostacoli tecnici al
-commercio;
-in applicazione dell’Accordo del 21 giugno 19994 tra la Confederazione Svizzera e
-la Comunità europea sul reciproco riconoscimento in materia di valutazione della
-conformità,5
+Il Dipartimento federale di giustizia e polizia (DFGP),
+visti gli articoli 5 capoverso 2, 8 capoverso 2, 11 capoverso 2, 24 capoverso 3 e 33
+dell’ordinanza del 15 febbraio 20061 sugli strumenti di misurazione (ordinanza sugli
+strumenti di misurazione),2
 ordina:
 
 Sezione 1: Disposizioni generali
@@ -52,24 +46,7 @@ di pazienti per ragioni di controllo, di diagnosi e di cura, nella preparazione
 in farmacia di medicine su prescrizione medica e nelle analisi in laboratori
 medici e farmaceutici;
 
-RU 2004 2093
-1
-RS 941.20
-2
-RS 941.210
-3
-RS 946.51
-4
-RS 0.946.526.81
-5
-Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
-
-1
-
-941.213
 c.
-
-Commercio
 
 la determinazione del prezzo in funzione della massa nella vendita diretta al
 pubblico e nella preparazione di imballaggi preconfezionati.
@@ -83,9 +60,22 @@ a.
 
 strumento per pesare: uno strumento di misura che determina la massa di un
 corpo in funzione della forza di gravità che agisce su di esso oppure che
+
+RU 2004 2093
+1
+RS 941.210
+2
+Nuovo testo giusta il n. I 8 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+
+1
+
+941.213
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 determina altre grandezze, quantità, parametri o caratteristiche connesse con
 la massa;
-
 b.
 
 strumento per pesare a funzionamento non automatico: uno strumento per
@@ -101,7 +91,7 @@ d.
 
 divisione di verifica (e): valore, espresso in unità di massa, utilizzato per la
 classificazione degli strumenti per pesare e per la definizione degli errori
-massimi tollerati6;
+massimi tollerati3;
 
 e.
 
@@ -122,7 +112,7 @@ tonnellata
 carato metrico
 Art. 5
 
-(μg)
+(g)
 (mg)
 (g)
 (kg)
@@ -134,11 +124,6 @@ Condizioni di riferimento, pesi campione
 
 della conformità o di una verificazione successiva, le condizioni di riferimento sono
 date dai seguenti valori:
-
-6
-
-2
-
 a.
 
 temperatura
@@ -157,16 +142,9 @@ massa volumetrica dell’aria
 
 1,2 kg/m3.
 
-Nuova espressione giusta il n. II 1 dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
-Di detta modifica è stato tenuto conto in tutto il presente testo.
-
-Strumenti per pesare a funzionamento non automatico
-
-941.213
-
 2 I pesi campioni o i carichi utilizzati per la verificazione non devono essere affetti
 
-da un errore superiore a un terzo dell'errore massimo tollerato7 dello strumento per
+da un errore superiore a un terzo dell'errore massimo tollerato4 dello strumento per
 pesare da verificare.
 Art. 6
 
@@ -176,12 +154,25 @@ Strumenti per pesare della classe di precisione
 
 secondo l’allegato 1 numero 2 possono essere utilizzati soltanto per pesare
 materiali minerali da costruzione, rifiuti, materiali di demolizione e immondizie.
+3
+4
+
+2
+
+Nuova espressione giusta il n. II 1 dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
+Di detta modifica è stato tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. II 1 dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
+
+Strumenti per pesare a funzionamento non automatico
+
+941.213
+
 2 Negli altri casi, gli strumenti per pesare della classe di precisione
 possono
-essere utilizzati soltanto con l’autorizzazione dell’Ufficio federale di metrologia
-(Ufficio federale). L’Ufficio federale può accordare l’autorizzazione segnatamente
-nell’ambito della sorveglianza del traffico o del commercio di merci a buon mercato
-di grande consumo.8
+essere utilizzati soltanto con l’autorizzazione dell’Istituto federale di metrologia
+(METAS)5. Il METAS può accordare l’autorizzazione segnatamente nell’ambito
+della sorveglianza del traffico o del commercio di merci a buon mercato di grande
+consumo.6
 
 Sezione 2: Immissione sul mercato
 Art. 7
@@ -221,18 +212,6 @@ la verifica dell’esemplare unico secondo l’allegato 3 numero 4.
 
 strumenti per pesare a funzionamento non automatico che non contengono dispositivi elettronici e il cui dispositivo di misurazione del carico non utilizza molle per
 controbilanciare il carico è sufficiente la dichiarazione di conformità al tipo basata
-7
-8
-
-Nuova espr. giusta il n. II 1 dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
-Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
-
-3
-
-941.213
-
-Commercio
-
 sulla garanzia della qualità della produzione secondo l’allegato 3 numero 2 o la
 verifica del prodotto secondo l’allegato 3 numero 3.
 Art. 9
@@ -241,7 +220,21 @@ Organismi di valutazione della conformità
 
 Gli organismi che espletano le procedure di valutazione della conformità di cui
 all’articolo 8 devono dimostrare di adempire i criteri definiti nell’allegato 4.
+5
+
+6
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
+
+3
+
+941.213
 Art. 10
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Dichiarazione di conformità
 
@@ -304,10 +297,6 @@ ufficiali della Svizzera o in inglese.
 
 4
 
-Strumenti per pesare a funzionamento non automatico
-
-941.213
-
 a.
 
 la descrizione generale dello strumento per pesare;
@@ -321,14 +310,18 @@ c.
 
 i documenti necessari alla relativa procedura di valutazione della conformità.
 
+Strumenti per pesare a funzionamento non automatico
+
 Art. 12
+
+941.213
 
 Obbligo di annunciare e di informare
 
 Chi immette sul mercato, a titolo professionale, strumenti per pesare a funzionamento non automatico deve:
 a.
 
-annunciare all’Ufficio federale il proprio nome e indirizzo e la categoria
+annunciare al METAS il proprio nome e indirizzo e la categoria
 egli strumenti per pesare, al più tardi al momento della loro immissione sul
 mercato;
 
@@ -372,12 +365,7 @@ per pesare di cui si serve.
 servizio di uno strumento per pesare ed essere in grado di informare in ogni momento tale autorità sugli strumenti per pesare di cui si serve.
 3 È responsabile dell’esecuzione tempestiva della verificazione successiva.
 
-5
-
-941.213
 Art. 16
-
-Commercio
 
 Strumenti per pesare utilizzati per gli scopi di cui all’articolo 2
 lettera b
@@ -385,6 +373,13 @@ lettera b
 1 L’utilizzatore è responsabile della conformità alle esigenze legali dello strumento
 
 per pesare di cui si serve.
+
+5
+
+941.213
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 2 Deve essere in grado di informare in ogni momento la competente autorità canto-
 
 nale d’esecuzione sugli strumenti per pesare di cui si serve.
@@ -397,19 +392,16 @@ Controlli degli strumenti per pesare dopo la loro immissione
 sul mercato
 Art. 17
 
-Controllo successivo (sorveglianza del mercato)
+Sorveglianza del mercato7
 
-1 Gli
+1 Gli strumenti per pesare a funzionamento non automatico sono sottoposti alla
 
-strumenti per pesare a funzionamento non automatico sono sottoposti al
-controllo successivo (sorveglianza del mercato).
-
+sorveglianza del mercato.8
 2 Nell’ambito
 
-del controllo successivo (sorveglianza del mercato), i competenti
-organi d’esecuzione controllano se gli strumenti per pesare che sono stati immessi
-sul mercato o che sono stati messi in servizio adempiono le prescrizioni della
-presente ordinanza.
+della sorveglianza del mercato, i competenti organi d’esecuzione
+controllano se gli strumenti per pesare che sono stati immessi sul mercato o che sono
+stati messi in servizio adempiono le prescrizioni della presente ordinanza.9
 
 3 I controlli sono effettuati mediante sondaggio o in base a presunzione fondata che
 uno strumento per pesare non adempie le prescrizioni.
@@ -421,12 +413,16 @@ Verificazione successiva, durata di validità della verificazione
 
 1 Gli strumenti per pesare a funzionamento non automatico che sono utilizzati per gli
 
-scopi di cui all’articolo 2 lettere a e c sono sottoposti periodicamente alla verificazione successiva conformemente all’allegato 7 numero 1 dell’ordinanza del 15 febbraio 2006 sugli strumenti di misurazione.9
+scopi di cui all’articolo 2 lettere a e c sono sottoposti periodicamente alla verificazione successiva conformemente all’allegato 7 numero 1 dell’ordinanza del
+15 febbraio 2006 sugli strumenti di misurazione.10
 2 La verificazione successiva degli strumenti per pesare a funzionamento non auto-
 
 matico deve aver luogo:
 
+7
+8
 9
+10
 
 6
 
@@ -444,6 +440,12 @@ ogni anno per:
 stazioni di riempimento e di confezione;
 2. i pesa-assi utilizzati dalla polizia per i controlli stradali;
 
+Nuovo testo giusta il n. I 8 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+Nuovo testo giusta il n. I 8 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+Nuovo testo giusta il n. I 8 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
 
 Strumenti per pesare a funzionamento non automatico
@@ -462,8 +464,7 @@ gli strumenti per pesare utilizzati in zone umide delle aziende (mattatoi,
 aziende chimiche);
 gli strumenti per pesare a equilibrio automatico o semiautomatico
 utilizzati nei mercati pubblici;
-gli strumenti per pesare permanentemente sottocarico montati su un
-veicolo;
+gli strumenti per pesare permanentemente sottocarico montati su un veicolo;
 gli strumenti per pesare montati su un carrello elevatore a mano o su un
 carrello elevatore a forca;
 
@@ -512,21 +513,25 @@ Art. 20
 
 Provvedimenti
 
-1 Se nell’ambito del controllo successivo (sorveglianza del mercato) si constata che
+1 Se nell’ambito della sorveglianza del mercato si constata che uno strumento per
 
-uno strumento per pesare a funzionamento non automatico non adempie le prescrizioni legali, l’Ufficio federale comunica il risultato alla persona responsabile
-dell’immissione sul mercato e le dà l’opportunità di prendere posizione. A tale scopo
-l’Ufficio federale ordina i provvedimenti appropriati e accorda un termine adeguato
-per la loro attuazione. Può in particolare vietare l’ulteriore immissione sul mercato,
-ordinare il ritiro, la confisca o il sequestro oppure pubblicare i provvedimenti che ha
-preso.
-2 L’Ufficio federale informa:
+pesare a funzionamento non automatico non adempie le prescrizioni legali, il
+METAS comunica il risultato alla persona responsabile dell’immissione sul mercato
+e le dà l’opportunità di prendere posizione. A tale scopo il METAS ordina i provvedimenti appropriati e accorda un termine adeguato per la loro attuazione. Può in
+particolare vietare l’ulteriore immissione sul mercato, ordinare il ritiro, la confisca o
+il sequestro oppure pubblicare i provvedimenti che ha preso.11
+11
+
+Nuovo testo giusta il n. I 8 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 
 7
 
 941.213
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+2 Il METAS informa:12
 
 a.
 
@@ -544,20 +549,20 @@ mercato o messi in servizio.
 la sua utilizzazione non sono conformi alle prescrizioni, il competente organo
 d’esecuzione dispone i provvedimenti appropriati per ripristinare la situazione
 legale.
-4 Se nell’ambito del controllo successivo (sorveglianza del mercato) o dell’ispezione
+4 Se nell’ambito della sorveglianza del mercato o dell’ispezione generale si constata
 
-generale si constata che uno strumento per pesare non è conforme alle prescrizioni,
-le infrazioni sono punite secondo le disposizioni penali previste agli articoli 21–24
-della legge federale del 9 giugno 1977 sulla metrologia, agli articoli 23–30 della
-legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio e all’articolo 248 del Codice penale10.
-Art. 2111
+che uno strumento per pesare non è conforme alle prescrizioni, le infrazioni sono
+punite secondo le disposizioni penali previste agli articoli 20–24 della legge federale
+del 17 giugno 201113 sulla metrologia, agli articoli 23–30 della legge federale del
+6 ottobre 199514 sugli ostacoli tecnici al commercio e all’articolo 248 del Codice
+penale15.16
+Art. 2117
 
 Tasse per il controllo
 
-Se nell’ambito del controllo successivo (sorveglianza del mercato) o dell’ispezione
-generale constata un’infrazione alle prescrizioni della presente ordinanza, l’autorità
-di controllo riscuote una tassa calcolata in base al tempo impiegato, conformemente
-all’ordinanza del 23 novembre 200512 sulle tasse di verificazione.
+Se nell’ambito della sorveglianza del mercato o dell’ispezione generale constata
+un’infrazione alle prescrizioni della presente ordinanza, l’autorità di controllo
+riscuote una tassa calcolata in base al tempo impiegato, conformemente all’ordinanza del 23 novembre 200518 sulle tasse di verificazione.
 
 Sezione 5: Disposizioni finali
 Art. 22
@@ -566,35 +571,45 @@ Disposizioni transitorie
 
 1 Gli strumenti per pesare a funzionamento non automatico che sono stati ammessi
 
-secondo l’ordinanza del DFGP del 15 agosto 198613 sugli strumenti per pesare
+secondo l’ordinanza del DFGP del 15 agosto 198619 sugli strumenti per pesare
 possono ancora essere immessi sul mercato e presentati alla verificazione iniziale
 secondo l’allegato 5 numero 2 dell’ordinanza 15 febbraio 2006 sugli strumenti di
-misurazione fino al 30 aprile 2009.14
-2 Gli strumenti per pesare a funzionamento non automatico, che sono stati oggetto
-
-della verificazione iniziale secondo il capoverso 1 e quelli che sono già stati oggetto
-di verificazioni prima dell’entrata in vigore della presente ordinanza, possono
-ulteriormente essere presentati alla verificazione successiva.
-
-7
-11
+misurazione fino al 30 aprile 2009.20
 12
 13
 14
+15
+16
+17
+18
+19
+20
 
 8
 
+Nuovo testo giusta il n. I 8 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+RS 941.20
+RS 946.51
 RS 311.0
-Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
+Nuovo testo giusta il n. I 8 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
+Nuovo testo giusta il n. I 8 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia
+di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
 RS 941.298.1
 [RU 1986 2013, 2002 2136, 2004 2119. RU 2005 5145 art. 11]
 Nuovo testo giusta il n. I dell'O del DFGP del 2 ott. 2006 (RU 2006 4189).
 
 Strumenti per pesare a funzionamento non automatico
 
-Art. 23
-
 941.213
+
+2 Gli strumenti per pesare a funzionamento non automatico, che sono stati oggetto
+
+della verificazione iniziale secondo il capoverso 1 e quelli che sono già stati oggetto
+di verificazioni prima dell’entrata in vigore della presente ordinanza, possono
+ulteriormente essere presentati alla verificazione successiva.
+Art. 23
 
 Entrata in vigore
 
@@ -604,7 +619,7 @@ La presente ordinanza entra in vigore il 1° maggio 2004.
 
 941.213
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 1
 (art. 6 e 7 cpv. 1)
@@ -612,7 +627,7 @@ Allegato 1
 Esigenze fondamentali per gli strumenti per pesare a
 funzionamento non automatico
 La terminologia utilizzata è quella adottata dall’Organizzazione internazionale di
-metrologia legale (OIML15).
+metrologia legale (OIML21).
 
 Osservazione preliminare
 Per gli strumenti per pesare, che comprendono o sono collegati a più dispositivi di
@@ -647,14 +662,14 @@ fine
 media
 ordinaria
 Le caratteristiche di queste classi sono indicate nella tabella 1.
-15
+21
 
 10
 
 OIML: Organisation Internationale de Métrologie Légale, Paris.
 Vocabulaire international des termes de métrologie légale (VIML), edizione 2000.
-Si possono ottenere informazioni sulle Raccomandazioni OIML presso l’Ufficio federale
-di metrologia e di accreditamento (METAS), Lindenweg 50, 3003 Berna-Wabern.
+Si possono ottenere informazioni sulle Raccomandazioni OIML presso l’Istituto federale
+di metrologia (METAS), Lindenweg 50, 3003 Berna-Wabern.
 
 941.213
 
@@ -664,10 +679,12 @@ Classi di precisione
 Tabella 1
 Classe
 
-Divisione di verifica (e)
+Divisione di verifica (e)
 
 Portata minima
 (Min)
+
+
 
 Numero di divisioni di verifica
 n = Max / e
@@ -677,7 +694,7 @@ Valore massimo
 
 I
 
-0,001 g ≤ e
+0,001 g e
 
 100 e
 
@@ -687,8 +704,8 @@ I
 
 II
 
-0,001 g ≤ e ≤ 0,05 g
-0,1 g ≤ e
+0,001 g e  0,05 g
+0,1 g  e
 
 20 e
 50 e
@@ -701,8 +718,8 @@ II
 
 III
 
-0,1 g ≤ e ≤ 2 g
-5g≤e
+0,1 g e  2 g
+5ge
 
 20 e
 20 e
@@ -721,7 +738,7 @@ III
 
 IIII
 
-5g≤e
+5 g e
 
 La portata minima è ridotta a 5 e per gli strumenti per pesare delle classi II
 e III che servono per determinare una tariffa di trasporto.
@@ -744,7 +761,7 @@ d=e
 
 Per gli strumenti per pesare con dispositivi indicatori complementari valgono:
 e = 1×10k g
-d < e ≤ 10 d
+d < e  10 d
 fatti salvi gli strumenti per pesare della classe I con d < 10–4 g, per i quali
 e = 10–3 g.
 
@@ -770,7 +787,7 @@ campi di pesatura rientrano in classi di precisione differenti, lo strumento per
 
 941.213
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 pesare deve soddisfare le prescrizioni più severe. I campi di pesatura devono
 essere indicati sullo strumento per pesare.
@@ -837,7 +854,7 @@ n = Maxi/ ei
 
 I
 
-0,001 g ≤ ei
+0,001 g  ei
 
 100 ei
 
@@ -847,8 +864,8 @@ I
 
 II
 
-0,001 g ≤ ei ≤ 0,05 g
-0,1 g ≤ ei
+0,001 g  ei  0,05 g
+0,1 g  ei
 
 20 ei
 50 ei
@@ -861,7 +878,7 @@ II
 
 III
 
-0,1 g ≤ ei
+0,1 g  ei
 
 20 ei
 
@@ -871,7 +888,7 @@ III
 
 IIII
 
-5 g ≤ ei
+5 g  ei
 
 10 ei
 
@@ -883,7 +900,7 @@ IIII
 
 12
 
-Divisione di verifica (e)
+Divisione di verifica (e)
 
 Per i = r, i valori sono quelli della corrispondente colonna della tabella 1
 sostituendo e con er
@@ -926,26 +943,26 @@ IIII
 
 5
 
-0 ≤ m ≤ 50 000 e
-0 ≤ m ≤ 5 000 e
-0 ≤ m ≤ 500 e
-0≤m≤
+0  m  50 000 e
+0  m  5 000 e
+0  m  500 e
+0m
 50 e
 
 ±1e
 
 ± 1,5 e
 
-50 000 e < m ≤ 200 000 e
-5 000 e < m ≤ 20 000 e
-500 e < m ≤ 2 000 e
-50 e < m ≤
+50 000 e < m  200 000 e
+5 000 e < m  20 000 e
+500 e < m  2 000 e
+50 e < m 
 200 e
 
 200 000 e < m
-20 000 e < m ≤ 100 000 e
-2 000 e < m ≤ 10 000 e
-200 e < m ≤ 1 000 e
+20 000 e < m  100 000 e
+2 000 e < m  10 000 e
+200 e < m  1 000 e
 
 I risultati della pesatura di uno strumento per pesare devono essere ripetuti e
 riprodotti dagli altri dispositivi indicatori utilizzati dallo strumento e secondo
@@ -982,7 +999,7 @@ di temperatura è da –10 °C a +40 °C.
 941.213
 7.3
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Gli strumenti per pesare alimentati a corrente elettrica di rete devono soddisfare le esigenze metrologiche in condizioni di alimentazione entro i limiti di
 normale fluttuazione.
@@ -1079,7 +1096,7 @@ consentire una facile lettura dell’indicazione in normali condizioni di utiliz
 9.2
 
 I nomi e i simboli delle unità di cui all’articolo 4 devono essere conformi
-alle disposizioni dell’ordinanza del 23 novembre 199416 sulle unità.
+alle disposizioni dell’ordinanza del 23 novembre 199422 sulle unità.
 
 9.3
 
@@ -1117,7 +1134,7 @@ Gli strumenti per pesare possono essere muniti di dispositivi di azzeramento.
 Il funzionamento di questi dispositivi deve produrre un azzeramento preciso
 e non deve causare risultati incorretti della misurazione.
 
-16
+22
 
 RS 941.202
 
@@ -1126,7 +1143,7 @@ RS 941.202
 941.213
 13
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Dispositivi di tara e di prefissazione della tara
 Gli strumenti per pesare possono essere muniti di uno o più dispositivi di
@@ -1208,10 +1225,10 @@ Allegato 2
 
 Norme armonizzate per strumenti per pesare
 a funzionamento non automatico
-Norma europea EN 45501:199217
+Norma europea EN 45501:199223
 Aspetti metrologici di strumenti per pesare a funzionamento non automatico
 
-17
+23
 
 Le norme menzionate possono essere ottenute preso l’Associazione svizzera di normalizzazione SNV, Bürglistrasse 29, 8400 Winterthur.
 
@@ -1219,9 +1236,9 @@ Le norme menzionate possono essere ottenute preso l’Associazione svizzera di n
 
 941.213
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 318
+Allegato 324
 (art. 8)
 
 Procedure di valutazione della conformità degli strumenti per
@@ -1283,7 +1300,7 @@ dell’esame, le eventuali condizioni di validità del certificato stesso, i dat
 necessari per l’identificazione dello strumento per pesare approvato e, se
 necessario, una descrizione del suo funzionamento. Devono essere allegati al
 
-18
+24
 
 18
 
@@ -1347,7 +1364,7 @@ stato un tale esame, e che soddisfano le disposizioni della presente ordinanza.
 
 941.213
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Il fabbricante, o il suo mandatario, appone su ogni strumento per pesare il
 marchio di conformità nonché le iscrizioni previste all’allegato 5 e redige
@@ -1464,7 +1481,7 @@ il suo mandatario domiciliato in Svizzera, garantisce e dichiara che gli strumen
 
 941.213
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 plare tipo descritto nel certificato di approvazione del tipo, sempre che vi sia
 stato un tale esame, e che soddisfano le esigenze della presente ordinanza.
@@ -1601,7 +1618,7 @@ degli esami e delle prove che sono stati effettuati.
 
 941.213
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 La parte incaricata della seconda fase della procedura effettua gli esami e le
 prove non ancora eseguiti.
@@ -1696,7 +1713,7 @@ di designazione.
 
 941.213
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 5
 (art. 13 cpv. 1)
@@ -1801,4 +1818,4 @@ del quadrato.
 
 28
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
