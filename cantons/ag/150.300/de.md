@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.300"
 title: "Unvereinbarkeitsgesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.300/versions/1409/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.300/versions/1968/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1139"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Unvereinbarkeitsgesetz
 
-Vom 29.11.1983 (Stand 01.07.2011)
+Vom 29.11.1983 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -30,8 +30,8 @@ beschliesst:
 <sup>2</sup> Der gleiche Verwandtenausschluss gilt auch zwischen
 
 - a) Regierungsräten und Staatsschreiber,
-- b) Regierungsräten und Bezirksamtmännern sowie deren Stellvertretern,
-- c) Bezirksamtmännern und deren Stellvertretern,
+- b) \* …
+- c) \* …
 - d) \* Departementsvorstehern und ihnen unmittelbar unterstellten Mitarbeitern des Kantons,
 - e) Richtern und Gerichtsschreibern sowie deren Stellvertretern,
 - f) \* Mitgliedern des Gemeinderates und der Finanzkommission,
@@ -64,16 +64,16 @@ beschliesst:
 <sup>1</sup> Dem Grossen Rat können nicht angehören:
 
 - a) Personen, die in einem öffentlichrechtlichen Dienstverhältnis des kantonalen Rechts stehen; ausgenommen sind die Lehrkräfte der Volksschule, die Aushilfsmitarbeiter, die Praktikanten sowie die in Teilzeit angestellten Mitarbeiter mit einem Pensum von 20 % und weniger,
-- b) Bezirksamtmänner und ihre Stellvertreter,
-- c) Mitglieder des Obergerichtes, des Handels- und Versicherungsgerichtes, des Verwaltungsgerichtes, der kantonalen Rekurs- und Schätzungskommissionen sowie der Bezirks-, Arbeits- und Jugendgerichte.
+- b) \* …
+- c) \* Mitglieder des Obergerichts, des Spezialverwaltungsgerichts, des Justizgerichts sowie der Bezirksgerichte.
 
 ###### § 5 Verwaltungsbehörden a) Gemeinderat
 
-<sup>1</sup> Das Amt als Gemeinderätin oder Gemeinderat sowie die Tätigkeit der Gemeindeschreiberin oder des Gemeindeschreibers und der Stellvertreterin oder des Stellvertreters können nicht gleichzeitig ausüben: \*
+<sup>1</sup> Das Amt als Gemeinderätin oder Gemeinderat sowie die Tätigkeit der Gemeindeschreiberin oder des Gemeindeschreibers und deren Stellvertreterin beziehungsweise dessen Stellvertreters können nicht gleichzeitig ausüben: \*
 
 - a) die Mitglieder des Regierungsrates und der Staatsschreiber,
-- b) \* die Mitglieder des Obergerichtes, des Handels- und Versicherungsgerichtes, des Verwaltungsgerichtes, der kantonalen Rekurs- und Schätzungskommissionen und die Mitglieder sowie Gerichtsschreiber der Bezirks-, Arbeits- und Jugendgerichte,
-- c) der Bezirksamtmann und sein Stellvertreter, der Friedensrichter und sein Statthalter.
+- b) \* die Mitglieder des Justizgerichts, die hauptamtlichen Mitglieder des Obergerichts und des Spezialverwaltungsgerichts sowie die Mitglieder und Gerichtsschreiberinnen und Gerichtsschreiber der Bezirksgerichte,
+- c) \* die Friedensrichterin und der Friedensrichter.
 
 <sup>2</sup> Mit dem Amt eines Mitgliedes des Gemeinderates sind zusätzlich nicht vereinbar die Tätigkeit als Leiterin oder Leiter Finanzen sowie Arbeitsverhältnisse von Mitarbeitenden der Gemeinde und von Gemeindeanstalten mit einem Pensum von mehr als 20 %. \*
 
@@ -93,9 +93,11 @@ beschliesst:
 
 ###### § 8 Richterliche Behörden
 
-<sup>1</sup> Der Friedensrichter und sein Statthalter dürfen kein anderes richterliches Amt ausüben.
+<sup>1</sup> Friedensrichterinnen und Friedensrichter dürfen kein anderes richterliches Amt ausüben. \*
 
-<sup>2</sup> Mitarbeiter der kantonalen Verwaltung und Mitglieder der kantonalen Rekurs- und Schätzungskommissionen dürfen dem Verwaltungsgericht nicht angehören. \*
+<sup>2</sup> Mitarbeitende der kantonalen Verwaltung dürfen weder dem Verwaltungsgericht noch dem Spezialverwaltungsgericht angehören. Mitglieder des Spezialverwaltungsgerichtes dürfen nicht dem Verwaltungsgericht angehören. \*
+
+<sup>2<sup>bis</sup></sup> Richterinnen und Richter des Justizgerichts dürfen keinem anderen Gericht im Kanton angehören. \*
 
 <sup>3</sup> Anderen Gerichten dürfen die Mitarbeitenden der kantonalen Verwaltung als nebenamtliche Richterinnen und Richter nur dann nicht angehören, wenn sich Interessenkollisionen ergeben könnten. \*
 
@@ -163,10 +165,21 @@ Bd. 11 S. 213
 | 20.03.2007 | 01.01.2008 | § 1 Abs. 1 | geändert | 2007 S. 317 |
 | 20.03.2007 | 01.01.2008 | § 1 Abs. 3 | geändert | 2007 S. 317 |
 | 04.12.2007 | 01.01.2009 | § 8 Abs. 3 | geändert | 2008 S. 355 |
+| 16.03.2010 | 01.01.2013 | § 1 Abs. 2, lit. b) | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 1 Abs. 2, lit. c) | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 4 Abs. 1, lit. b) | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2013 | § 5 Abs. 1, lit. c) | geändert | 2010/5-03 |
 | 21.09.2010 | 01.07.2011 | § 1 Abs. 2, lit. f) | geändert | 2011/3-08 |
 | 21.09.2010 | 01.07.2011 | § 1 Abs. 2, lit. g) | geändert | 2011/3-08 |
 | 21.09.2010 | 01.07.2011 | § 5 Abs. 1 | geändert | 2011/3-08 |
 | 21.09.2010 | 01.07.2011 | § 5 Abs. 2 | geändert | 2011/3-08 |
+| 06.12.2011 | 01.01.2013 | § 4 Abs. 1, lit. c) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 5 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 5 Abs. 1, lit. b) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 5 Abs. 1, lit. c) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 8 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 8 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 8 Abs. 2<sup>bis</sup> | eingefügt | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -174,18 +187,29 @@ Bd. 11 S. 213
 |---|---|---|---|---|
 | Erlass | 29.11.1983 | 01.07.1984 | Erstfassung | Bd. 11 S. 213 |
 | § 1 Abs. 1 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 317 |
+| § 1 Abs. 2, lit. b) | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-03 |
+| § 1 Abs. 2, lit. c) | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-03 |
 | § 1 Abs. 2, lit. d) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
 | § 1 Abs. 2, lit. f) | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 1 Abs. 2, lit. g) | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 1 Abs. 3 | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 317 |
 | § 1a | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
 | § 4 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
+| § 4 Abs. 1, lit. b) | 16.03.2010 | 01.01.2013 | aufgehoben | 2010/5-03 |
+| § 4 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 5 Abs. 1 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
+| § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 5 Abs. 1, lit. b) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
+| § 5 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 5 Abs. 1, lit. c) | 16.03.2010 | 01.01.2013 | geändert | 2010/5-03 |
+| § 5 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 5 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
 | § 5 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 6 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
+| § 8 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 8 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 199 |
+| § 8 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 8 Abs. 2<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 8 Abs. 3 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 355 |
 | § 12 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 199 |
 
