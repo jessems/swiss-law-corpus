@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Ordonnance du DDPS du 28 novembre 2003 sur l'organisation de l'armée (OOA-DDPS)"
 short: "OOA-DDPS"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.111
 
 (OOA-DDPS)
-du 28 novembre 2003 (Etat le 1er janvier 2012)
+du 28 novembre 2003 (Etat le 1er janvier 2013)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -38,9 +38,9 @@ a.
 
 la désignation et le numéro de la formation;
 
-b.
+b.3
 
-...3
+…
 
 c.
 
@@ -85,7 +85,7 @@ Abrogée par le ch. I de l’O du DDPS du 1er déc. 2008, avec effet au 1er janv
 513.111
 Art. 4
 
-Organisation de l'armée
+Organisation de l’armée
 
 Exécution
 
@@ -135,9 +135,10 @@ Appendice 38
 7
 8
 
-Ces appendices et leurs mod. ne sont pas publiés au RO (voir RO 2004 5385, 2005 5445,
-2007 81 5255, 2008 6451, 2009 6501, 2010 6103 et 2011 6197).
-Cet appendice et ses mod. ne sont pas publiés au RO (voir RO 2004 5385 et 2011 6197).
+Ces appendices et leurs mod. ne sont publiés ni au RO ni au RS (voir RO 2004 5385,
+2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197 et 2012 6987).
+Cet appendice et leurs mod. ne sont publiés ni au RO ni au RS (voir RO 2004 5385 et
+2011 6197).
 
 3
 
@@ -145,4 +146,4 @@ Cet appendice et ses mod. ne sont pas publiés au RO (voir RO 2004 5385 et 2011 
 
 4
 
-Organisation de l'armée
+Organisation de l’armée
