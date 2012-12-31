@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.271"
 title: "Verordnung über das Nachlassinventar"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.271/versions/666/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.271/versions/1636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/120"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Nachlassinventar
 
-Vom 22.11.2000 (Stand 01.09.2005)
+Vom 22.11.2000 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -68,7 +68,7 @@ beschliesst:
 <sup>1</sup> Die Inventurbehörde stellt je eine Ausfertigung des Inventars folgenden Personen und Amtsstellen zu:
 
 - a) den erbberechtigten Personen bzw. deren gesetzlichen Vertreterinnen oder Vertretern oder Beiständen,
-- b) bei minderjährigen Kindern der Vormundschaftsbehörde,
+- b) \* bei minderjährigen Kindern der Kindes- und Erwachsenenschutzbehörde,
 - c) den mit der Willensvollstreckung beauftragten Personen,
 - d) dem Gemeindesteueramt am letzten Wohnsitz der verstorbenen Person,
 - e) dem Kantonalen Steueramt.
@@ -93,7 +93,7 @@ beschliesst:
 
 ###### § 9 2. Mitwirkung von erbberechtigten Personen
 
-<sup>1</sup> Zur Siegelung sind mindestens eine handlungsfähige erbberechtigte Person sowie die Vertreterinnen bzw. Vertreter von unmündigen oder entmündigten Erbberechtigten vorzuladen.
+<sup>1</sup> Zur Siegelung sind mindestens eine handlungsfähige erbberechtigte Person sowie die Vertreterinnen bzw. Vertreter von minderjährigen oder unter umfassender Beistandschaft stehenden Erbberechtigten vorzuladen. \*
 
 ###### § 10 3. Protokoll und Siegel
 
@@ -135,7 +135,7 @@ beschliesst:
 
 <sup>1</sup> Vom öffentlichen Inventar wird nach Genehmigung durch das Bezirksgericht den in § 6 dieser Verordnung genannten erbberechtigten Personen bzw. ihren Vertreterinnen oder Vertretern sowie der Willensvollstreckerin oder dem Willensvollstrecker ein Doppel zugestellt. Das Bezirksgericht fordert die erbberechtigten Personen auf, die Annahme der Erbschaft unter öffentlichem Inventar oder deren Ausschlagung zu erklären. Die Originale des Inventars und der Belege können während der Ausschlagungsfrist bei der Gerichtskanzlei durch die Beteiligten eingesehen werden.
 
-<sup>2</sup> Das Sicherungsinventar hat das Bezirksgericht nur den nacherbberechtigten Personen, der zuständigen Vormundschaftsbehörde oder dem gesuchstellenden erbberechtigten Personen zuzustellen.
+<sup>2</sup> Das Sicherungsinventar hat das Bezirksgericht nur den nacherbberechtigten Personen, der zuständigen Kindes- und Erwachsenenschutzbehörde oder den gesuchstellenden erbberechtigten Personen zuzustellen. \*
 
 <sup>3</sup> In jedem Fall ist ein Doppel mit dem Genehmigungsvermerk (§ 17 Abs. 2 dieser Verordnung) der Inventurbehörde zuzustellen und das Original im Gerichtsarchiv aufzubewahren.
 
@@ -177,12 +177,18 @@ Pfirter
 |---|---|---|---|---|
 | 22.11.2000 | 01.01.2001 | Erlass | Erstfassung | 2000 S. 322 |
 | 10.08.2005 | 01.09.2005 | § 18 | totalrevidiert | 2005 S.423 |
+| 30.05.2012 | 01.01.2013 | § 6 Abs. 1, lit. b) | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 9 Abs. 1 | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 16 Abs. 2 | geändert | 2012/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.11.2000 | 01.01.2001 | Erstfassung | 2000 S. 322 |
+| § 6 Abs. 1, lit. b) | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 9 Abs. 1 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 16 Abs. 2 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 18 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S.423 |
 
 [^1]: SAR 651.100
