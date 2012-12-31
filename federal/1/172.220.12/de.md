@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Verordnung vom 19. Dezember 2003 über die Entlöhnung und weitere Vertragsbedingungen der obersten Kader und Leitungsorgane von Unternehmen und Anstalten des Bundes (Kaderlohnverordnung)"
 lang: "de"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20121201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20121201-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,54 +15,51 @@ Verordnung
 der obersten Kader und Leitungsorgane von Unternehmen
 und Anstalten des Bundes
 (Kaderlohnverordnung)
-vom 19. Dezember 2003 (Stand am 1. Dezember 2012)
+vom 19. Dezember 2003 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 6a und 15 Absatz 6 des Bundespersonalgesetzes vom
-24. März 20001 (BPG),
-die Artikel 4 Absatz 5 und 8 Absatz 3 des Bundesgesetzes vom 24. März 19952 über
-Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum (IGEG),
-die Artikel 6 Absatz 4 und 9 Absatz 2 des Bundesgesetzes vom
-22. Juni 20073 über das Eidgenössische Nuklearsicherheitsinspektorat (ENSIG),
-die Artikel 71 Absatz 2 und 75 Absatz 2 des Heilmittelgesetzes vom
-15. Dezember 20004 (HMG),
-die Artikel 63 Absätze 2 und 3 des Bundesgesetzes vom 20. März 19815 über
-die Unfallversicherung (UVG),
-die Artikel 24 Absatz 5 und 27 Absatz 3 des Exportrisikoversicherungsgesetzes vom
-16. Dezember 20056 und
-die Artikel 9 Absatz 3 und 13 Absatz 3 des Finanzmarktaufsichtsgesetzes vom
-22. Juni 20077,8
+gestützt auf die Artikel 6a und 15 Absatz 6 des Bundespersonalgesetzes
+vom 24. März 20001 (BPG),
+die Artikel 4 Absatz 5 und 8 Absatz 3 des Bundesgesetzes vom 24. März 19952
+über Statut und Aufgaben des Eidgenössischen Instituts für Geistiges Eigentum,
+die Artikel 30 Absatz 4 und 33 Absatz 3 des Revisionsaufsichtsgesetzes
+vom 16. Dezember 20053,
+die Artikel 34 Absatz 6 und 39 Absatz 3 des Kulturförderungsgesetzes
+vom 11. Dezember 20094,
+die Artikel 6 Absatz 4 und 9 Absatz 2 des Bundesgesetzes vom 22. Juni 20075
+über das Eidgenössische Nuklearsicherheitsinspektorat,
+die Artikel 71 Absatz 2 und 75 Absatz 2 des Heilmittelgesetzes
+vom 15. Dezember 20006,
+die Artikel 63 Absätze 2 und 3 des Bundesgesetzes vom 20. März 19817 über
+die Unfallversicherung,
+die Artikel 24 Absatz 5 und 27 Absatz 3 des Exportrisikoversicherungsgesetzes
+vom 16. Dezember 20058
+und die Artikel 9 Absatz 3 und 13 Absatz 3 des Finanzmarktaufsichtsgesetzes
+vom 22. Juni 20079,10
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
-
-Sachlicher Geltungsbereich
-
-Diese Verordnung gilt für:
-a.9 die Schweizerischen Bundesbahnen SBB sowie die Unternehmen und Anstalten des Bundes, die als dezentralisierte Verwaltungseinheiten dem BPG
-unterstehen;
 AS 2004 439
 1
 SR 172.220.1
 2
 SR 172.010.31
 3
-SR 732.2
+SR 221.302
 4
-SR 812.21
+SR 442.1
 5
-SR 832.20
+SR 732.2
 6
-SR 946.10
+SR 812.21
 7
-SR 956.1
+SR 832.20
 8
-Fassung gemäss Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+SR 946.10
 9
-Fassung gemäss Anhang Ziff. 2 der Postorganisationsverordnung vom 24. Okt. 2012, in
-Kraft seit 1. Dez. 2012 (AS 2012 6089).
+SR 956.1
+10
+Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6677).
 
 1
 
@@ -70,6 +67,14 @@ Kraft seit 1. Dez. 2012 (AS 2012 6089).
 
 Bundespersonal
 
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 1
+
+Sachlicher Geltungsbereich
+
+Diese Verordnung gilt für:
+a.11 die Schweizerischen Bundesbahnen SBB sowie die Unternehmen und Anstalten des Bundes, die als dezentralisierte Verwaltungseinheiten dem BPG
+unterstehen;
 b.
 
 das Eidgenössische Institut für Geistiges Eigentum;
@@ -82,9 +87,11 @@ d.
 
 die Schweizerische Unfallversicherungsanstalt SUVA;
 
-e.10 die Schweizerische Exportrisikoversicherung;
-f.11 das Eidgenössische Nuklearsicherheitsinspektorat;
-g.12 die Eidgenössische Finanzmarktaufsicht.
+e.12 die Schweizerische Exportrisikoversicherung;
+f.13 das Eidgenössische Nuklearsicherheitsinspektorat;
+g.14 die Eidgenössische Finanzmarktaufsicht;
+h.15 die Revisionsaufsichtsbehörde;
+i.16 Pro Helvetia.
 Art. 2
 
 Persönlicher Geltungsbereich
@@ -103,6 +110,32 @@ Entlöhnung
 1 Die Entlöhnung des obersten Kaders umfasst, jeweils in Bruttobeträgen, den Lohn
 
 nach Absatz 2 und die Nebenleistungen nach Artikel 5.
+
+11
+12
+13
+14
+15
+16
+
+2
+
+Fassung gemäss Anhang Ziff. 2 der Postorganisationsverordnung vom 24. Okt. 2012, in
+Kraft seit 1. Dez. 2012 (AS 2012 6089).
+Eingefügt durch Art. 30 Ziff. 2 der V vom 25. Okt. 2006 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (AS 2006 4403).
+Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6677).
+Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6677).
+
+Kaderlohnverordnung
+
+172.220.12
+
 2 Zum Lohn gehören:
 
 a.
@@ -126,23 +159,7 @@ Honorar
 Erfüllung ihrer Aufgabe ausbezahlten Geldleistungen.
 2 Das Honorar kann mit Nebenleistungen nach Artikel 5 ergänzt werden.
 
-10
-11
-12
-
-2
-
-Eingefügt durch Art. 30 Ziff. 2 der V vom 25. Okt. 2006 über die Schweizerische Exportrisikoversicherung, in Kraft seit 1. Jan. 2007 (AS 2006 4403).
-Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-
-Kaderlohnverordnung
-
 Art. 5
-
-172.220.12
 
 Nebenleistungen
 
@@ -193,8 +210,12 @@ Branche;
 d.
 
 die Entlöhnung und die weiteren Vertragsbedingungen der obersten Kaderfunktionen des Bundes.
+3
 
+172.220.12
 Art. 8
+
+Bundespersonal
 
 Bonifikationen
 
@@ -202,26 +223,20 @@ Die Bonifikationen bemessen sich grundsätzlich nach dem durchschnittlichen Erfo
 während mindestens zweier Jahre und erhöhen oder vermindern sich entsprechend.
 Als Beurteilungskriterien sind sowohl finanzielle als auch qualitative Massstäbe
 anzuwenden.
-
-3
-
-172.220.12
 Art. 9
-
-Bundespersonal
 
 Leistungen an die berufliche Vorsorge
 
 1 Bei der beruflichen Vorsorge wird höchstens das Zweieinhalbfache des oberen
 
-Grenzbetrags nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 198213 über
+Grenzbetrags nach Artikel 8 Absatz 1 des Bundesgesetzes vom 25. Juni 198217 über
 die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge im Leistungsprimat
 versichert.
 2 Der Arbeitgeber übernimmt in der Regel keine Eintritts- oder zusätzlichen Ein-
 
 kaufsleistungen an die berufliche Vorsorge. Ist im Einzelfall die Übernahme von
 Leistungen notwendig, so beteiligt er sich höchstens zur Hälfte daran.
-3 Artikel 7 des Freizügigkeitsgesetzes vom 17. Dezember 199314 ist in jedem Fall
+3 Artikel 7 des Freizügigkeitsgesetzes vom 17. Dezember 199318 ist in jedem Fall
 anwendbar.
 
 Art. 10
@@ -261,15 +276,8 @@ die Ausübung einer Beratungstätigkeit.
 
 licher Nebenbeschäftigungen nach Absatz 1 der vorgesetzten Stelle. Stellt das oberste Leitungsorgan fest, dass die Nebenbeschäftigung die Leistungsfähigkeit im Sinne
 von Absatz 3 vermindern würde oder zu Interessenkonflikten nach Absatz 4 führen
-könnte, so leitet es die Meldung an das zuständige Departement weiter. Dieses
-beurteilt, ob eine Zustimmung des Bundesrats erforderlich ist.
-3 Die Leistungsfähigkeit gilt als vermindert, wenn die gesamte zeitliche Beanspru-
-
-chung durch die Haupt- und die Nebenbeschäftigung ein volles Arbeitspensum um
-mehr als 10 Prozent übersteigt. Das oberste Leitungsorgan kann einschränkende
-Bestimmungen erlassen.
-13
-14
+17
+18
 
 4
 
@@ -280,6 +288,13 @@ Kaderlohnverordnung
 
 172.220.12
 
+könnte, so leitet es die Meldung an das zuständige Departement weiter. Dieses
+beurteilt, ob eine Zustimmung des Bundesrats erforderlich ist.
+3 Die Leistungsfähigkeit gilt als vermindert, wenn die gesamte zeitliche Beanspru-
+
+chung durch die Haupt- und die Nebenbeschäftigung ein volles Arbeitspensum um
+mehr als 10 Prozent übersteigt. Das oberste Leitungsorgan kann einschränkende
+Bestimmungen erlassen.
 4 Die Zulässigkeit von Nebenbeschäftigungen ist näher zu prüfen, wenn diese in
 derselben oder einer verwandten Branche ausgeübt werden oder zu einer direkten
 Geschäftsbeziehung oder Beteiligung führen können.
@@ -324,28 +339,24 @@ zugänglich. Sie kommentieren die Abweichungen zu den Angaben des Vorjahres.
 2 Als oberste Kaderfunktionen der Bundesverwaltung nach Artikel 15 Absatz 6 BPG
 
 gelten die in die Lohnklassen 34–38 eingereihten Funktionen.
-3 Auf Verlangen bekannt zu geben sind die an die obersten Kaderfunktionen ausge-
-
-richteten:
-
-15
-
-a.
-
-Ortszuschläge nach Artikel 43 der Bundespersonalverordnung vom 3. Juli
-200115 (BPV);
-
-b.
-
-Funktionszulagen nach Artikel 46 BPV;
-
-SR 172.220.111.3
 
 5
 
 172.220.12
 
 Bundespersonal
+
+3 Auf Verlangen bekannt zu geben sind die an die obersten Kaderfunktionen ausge-
+
+richteten:
+a.
+
+Ortszuschläge nach Artikel 43 der Bundespersonalverordnung vom 3. Juli
+200119 (BPV);
+
+b.
+
+Funktionszulagen nach Artikel 46 BPV;
 
 c.
 
@@ -373,4 +384,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2004 in Kraft.
 
+19
+
 6
+
+SR 172.220.111.3

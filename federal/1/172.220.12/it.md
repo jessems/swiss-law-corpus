@@ -4,8 +4,8 @@ sr: "172.220.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/30"
 title: "Ordinanza del 19 dicembre 2003 sulla retribuzione e su altre condizioni contrattuali stipulate con i quadri superiori e gli organi direttivi di imprese e istituti della Confederazione (Ordinanza sulla retribuzione dei quadri)"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20121201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/30/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-30-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,32 +15,29 @@ sulla retribuzione e su altre condizioni contrattuali
 stipulate con i quadri superiori e gli organi direttivi
 di imprese e istituti della Confederazione
 (Ordinanza sulla retribuzione dei quadri)
-del 19 dicembre 2003 (Stato 1° dicembre 2012)
+del 19 dicembre 2003 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6a e 15 capoverso 6 della legge del 24 marzo 20001 sul personale
 della Confederazione (LPers);
 visti gli articoli 4 capoverso 5 e 8 capoverso 3 della legge federale del
 24 marzo 19952 sullo statuto e sui compiti dell’Istituto federale della proprietà
-intellettuale (LIPI);
+intellettuale;
+visti gli articoli 30 capoverso 4 e 33 capoverso 3 della legge del 16 dicembre 20053
+sui revisori;
+visti gli articoli 34 capoverso 6 e 39 capoverso 3 della legge dell’11 dicembre 20094
+sulla promozione della cultura;
 visti gli articoli 6 capoverso 4 e 9 capoverso 2 della legge federale del
-22 giugno 20073 sull’Ispettorato federale della sicurezza nucleare (LIFSN);
-visti gli articoli 71 capoverso 2 e 75 capoverso 2 della legge del 15 dicembre 20004
-sugli agenti terapeutici (LATer);
-visto l’articolo 63 capoversi 2 e 3 della legge federale del 20 marzo 19815
-sull’assicurazione contro gli infortuni (LAINF);
-visti gli articoli 24 capoverso 5 e 27 capoverso 3 della legge del 16 dicembre 20056
+22 giugno 20075 sull’Ispettorato federale della sicurezza nucleare;
+visti gli articoli 71 capoverso 2 e 75 capoverso 2 della legge del 15 dicembre 20006
+sugli agenti terapeutici;
+visto l’articolo 63 capoversi 2 e 3 della legge federale del 20 marzo 19817
+sull’assicurazione contro gli infortuni;
+visti gli articoli 24 capoverso 5 e 27 capoverso 3 della legge del 16 dicembre 20058
 sull’assicurazione contro i rischi delle esportazioni;
-visti gli articoli 9 capoverso 3 e 13 capoverso 3 della legge del 22 giugno 20077
-sulla vigilanza dei mercati finanziari,8
+visti gli articoli 9 capoverso 3 e 13 capoverso 3 della legge del 22 giugno 20079 sulla
+vigilanza dei mercati finanziari,10
 ordina:
-
-Sezione 1: Disposizioni generali
-Art. 1
-
-Campo d’applicazione materiale
-
-La presente ordinanza si applica:
 
 RU 2004 439
 1
@@ -48,18 +45,22 @@ RS 172.220.1
 2
 RS 172.010.31
 3
-RS 732.2
+RS 221.302
 4
-RS 812.21
+RS 442.1
 5
-RS 832.20
+RS 732.2
 6
-RS 946.10
+RS 812.21
 7
-RS 956.1
+RS 832.20
 8
-Nuovo testo giusta il n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RU 2008 5363).
+RS 946.10
+9
+RS 956.1
+10
+Nuovo testo giusta il n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6677).
 
 1
 
@@ -67,7 +68,13 @@ in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 Personale federale
 
-a.9 alle Ferrovie federali svizzere nonché alle imprese e agli istituti della Confederazione soggetti alla LPers in qualità di unità amministrative decentralizzate;
+Sezione 1: Disposizioni generali
+Art. 1
+
+Campo d’applicazione materiale
+
+La presente ordinanza si applica:
+a.11 alle Ferrovie federali svizzere nonché alle imprese e agli istituti della Confederazione soggetti alla LPers in qualità di unità amministrative decentralizzate;
 b.
 
 all’Istituto federale della proprietà intellettuale;
@@ -80,9 +87,11 @@ d.
 
 all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI);
 
-e.10 all’Assicurazione svizzera contro i rischi delle esportazioni;
-f.11 all’Ispettorato federale della sicurezza nucleare;
-g.12 all’Autorità federale di vigilanza sui mercati finanziari
+e.12 all’Assicurazione svizzera contro i rischi delle esportazioni;
+f.13 all’Ispettorato federale della sicurezza nucleare;
+g.14 all’Autorità federale di vigilanza sui mercati finanziari;
+h.15 all’Autorità di sorveglianza dei revisori;
+i.16 a Pro Helvetia.
 Art. 2
 
 Campo d’applicazione personale
@@ -102,6 +111,31 @@ Retribuzione
 1 La retribuzione dei quadri superiori comprende lo stipendio lordo ai sensi del
 
 capoverso 2 e le prestazioni accessorie lorde ai sensi dell’articolo 5.
+
+11
+12
+13
+14
+15
+16
+
+2
+
+Nuovo testo giusta il n. 2 dell’all. all’O del 24 ott. 2012 sull’organizzazione della Posta
+Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
+Introdotta dall’art. 30 n. 2 dell’O del 25 ott. 2006 concernente l’Assicurazione svizzera
+contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RU 2006 4403).
+Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Introdotta dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6677).
+Introdotta dal n. I dell’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6677).
+
+Retribuzione dei quadri
+
+172.220.12
+
 2 Lo stipendio è composto di:
 
 a.
@@ -124,26 +158,6 @@ Onorario
 1 Per onorario s’intendono le prestazioni in denaro versate ai membri degli organi
 
 direttivi superiori per lo svolgimento dei loro compiti.
-9
-10
-11
-12
-
-2
-
-Nuovo testo giusta il n. 2 dell’all. all’O del 24 ott. 2012 sull’organizzazione della Posta
-Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
-Introdotta dall’art. 30 n. 2 dell’O del 25 ott. 2006 concernente l’Assicurazione svizzera
-contro i rischi delle esportazioni, in vigore dal 1° gen. 2007 (RU 2006 4403).
-Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RU 2008 5363).
-Introdotta dal n. 3 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RU 2008 5363).
-
-Retribuzione dei quadri
-
-172.220.12
-
 2 L’onorario può essere completato con prestazioni accessorie ai sensi dell’articolo 5.
 
 Art. 5
@@ -190,6 +204,12 @@ b.
 
 delle dimensioni dell’azienda;
 
+3
+
+172.220.12
+
+Personale federale
+
 c.
 
 della retribuzione e delle altre condizioni contrattuali in uso nel ramo interessato;
@@ -204,25 +224,19 @@ Provvigioni
 
 Le provvigioni sono calcolate di regola in funzione del risultato medio conseguito
 sull’arco di almeno due anni e aumentano o diminuiscono in maniera corrispondente. Per valutarle si applicano criteri finanziari e qualitativi.
-
-3
-
-172.220.12
 Art. 9
-
-Personale federale
 
 Prestazioni alla previdenza professionale
 
 1 Per quanto concerne la previdenza professionale, viene assicurato secondo il pri-
 
 mato delle prestazioni l’importo limite superiore di cui all’articolo 8 capoverso 1
-della legge federale del 25 giugno 198213 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, moltiplicato per 2,5.
+della legge federale del 25 giugno 198217 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, moltiplicato per 2,5.
 2 Il datore di lavoro non si assume di regola prestazioni d’entrata o prestazioni sup-
 
 plementari di riscatto per la previdenza professionale. Se in singoli casi l’assunzione
 di prestazioni è necessaria, esso vi partecipa al massimo per la metà.
-3 L’articolo 7 della legge federale del 17 dicembre 199314 sul libero passaggio è in
+3 L’articolo 7 della legge federale del 17 dicembre 199318 sul libero passaggio è in
 
 ogni caso applicabile.
 Art. 10
@@ -243,6 +257,11 @@ Occupazioni accessorie
 
 1 Per occupazioni accessorie s’intendono in particolare:
 
+17
+18
+
+4
+
 a.
 
 l’esercizio di un mandato politico;
@@ -256,6 +275,13 @@ c.
 
 l’esercizio di un’attività di consulenza.
 
+RS 831.40
+RS 831.42
+
+Retribuzione dei quadri
+
+172.220.12
+
 2 I membri dei quadri superiori comunicano all’autorità superiore la prevista assun-
 
 zione di occupazioni accessorie remunerate ai sensi del capoverso 1. Se l’organo
@@ -267,19 +293,6 @@ valuta se è necessaria l’approvazione da parte del Consiglio federale.
 
 dedicato all’attività principale e a quella accessoria supera di almeno il 10 per cento
 il tempo pieno. L’organo direttivo superiore può emanare disposizioni restrittive.
-
-13
-14
-
-4
-
-RS 831.40
-RS 831.42
-
-Retribuzione dei quadri
-
-172.220.12
-
 4 L’ammissibilità di occupazioni accessorie esercitate nello stesso ramo o in uno
 
 affine oppure che possono condurre a una relazione d’affari o a una partecipazione
@@ -318,6 +331,13 @@ Pubblicazione
 1 Le aziende e gli istituti pubblicano le informazioni di cui all’articolo 13 capover-
 
 so 2 nel loro rapporto annuale o in un organo d’informazione equivalente. Commentano i dati che si scostano da quelli dell’anno precedente.
+
+5
+
+172.220.12
+
+Personale federale
+
 2 Le funzioni superiori dei quadri dell’Amministrazione federale ai sensi dell’arti-
 
 colo 15 capoverso 6 sono equiparate alle funzioni inserite nelle classi di stipendio 34–38.
@@ -326,17 +346,8 @@ colo 15 capoverso 6 sono equiparate alle funzioni inserite nelle classi di stipe
 superiori dei quadri:
 a.
 
-15
-
-indennità di residenza ai sensi dell’articolo 43 dell’O del 3 luglio 200115 sul
+indennità di residenza ai sensi dell’articolo 43 dell’O del 3 luglio 200119 sul
 personale federale (OPers);
-RS 172.220.111.3
-
-5
-
-172.220.12
-
-Personale federale
 
 b.
 
@@ -368,4 +379,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2004.
 
+19
+
 6
+
+RS 172.220.111.3
