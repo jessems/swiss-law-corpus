@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1611"
 title: "VERORDNUNG über das sonderpädagogische Angebot im Kanton Uri"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/89275/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/89277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18033"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 10.1611
 VERORDNUNG
 über das sonderpädagogische Angebot im Kanton Uri
-(vom 24. September 2007 1 ; Stand am 1. Januar 2008)
+(vom 24. September 2007 1 ; Stand am 1. Januar 2013)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 13 Absatz 2 und Artikel 67 des Schulgesetzes vom
@@ -147,7 +147,8 @@ c) Oberstufe 16 000 Franken.
 an den Volksschulen. Gestützt darauf passt er die Standardkosten nach
 Absatz 1 der Kostenentwicklung an.
 3 Bei Massnahmen nach Artikel 3 Buchstabe g, die nicht aufgrund einer Invalidität im Sinne von Artikel 8 des Bundesgesetzes über den Allgemeinen
-Teil des Sozialversicherungsrechts 5 angeordnet werden, richtet sich die Beteiligung der Gemeinden nach Artikel 37 Absatz 2 des Sozialhilfegesetzes 6 .
+Teil des Sozialversicherungsrechts 5 angeordnet werden, haben die Gemeinden die entsprechenden Kosten zu tragen. Vorbehalten bleibt Artikel
+11. 6
 Artikel 11
 
 Kostenbeitrag der Eltern
@@ -166,10 +167,11 @@ Der Regierungsrat und, soweit diese Verordnung es bestimmt, der Erziehungsrat vo
 
 ___________
 5
-6
 
 SR 830.1
-SR 20.3421
+Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 1. Juli 2011).
+6
 
 3
 
