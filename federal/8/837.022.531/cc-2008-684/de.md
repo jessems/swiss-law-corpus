@@ -4,19 +4,19 @@ sr: "837.022.531"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/684"
 title: "Verordnung des WBF vom 26. August 2008 über die Vergütung von arbeitsmarktlichen Massnahmen"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/684/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-684-20090101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/684/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-684-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 837.022.531
-Verordnung des EVD
+Verordnung des WBF
 über die Vergütung von arbeitsmarktlichen Massnahmen
-vom 26. August 2008 (Stand am 1. Januar 2009)
+vom 26. August 2008 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf Artikel 102c der Arbeitslosenversicherungsverordnung
-vom 31. August 19831 (AVIV),
+vom 31. August 19832 (AVIV),
 verordnet:
 Art. 1
 
@@ -26,15 +26,14 @@ Bemessung
 
 gewiesenen notwendigen Kosten, abzüglich der aus den Massnahmen resultierenden
 Einnahmen.
-2 Ein
+2 Ein Übertrag von Kosten oder einer nicht beanspruchten Vergütung auf das nächs-
 
-Übertrag von Kosten oder einer nicht beanspruchten Vergütung auf das
-nächste Jahr ist ausgeschlossen.
+te Jahr ist ausgeschlossen.
+3 Die speziellen Massnahmen nach den Artikeln 65–71d des Arbeitslosenversiche-
 
-3 Die speziellen Massnahmen nach den Artikeln 65–71d des Arbeitslosenversicherungsgesetzes vom 25. Juni 19822 sowie die Massnahmen für von Arbeitslosigkeit
+rungsgesetzes vom 25. Juni 19823 sowie die Massnahmen für von Arbeitslosigkeit
 bedrohte Personen nach Artikel 98a AVIV werden nicht nach dieser Verordnung
 vergütet.
-
 Art. 2
 
 Höchstbeträge für kantonale Massnahmen
@@ -64,8 +63,11 @@ höhere Zahl.
 
 AS 2008 4887
 1
-SR 837.02
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 2
+SR 837.02
+3
 SR 837.0
 
 1
@@ -148,13 +150,12 @@ Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EVD vom 30. Juni 20053 über die Vergütung von arbeitsmarktlichen Massnahmen wird aufgehoben.
+Die Verordnung des EVD vom 30. Juni 20054 über die Vergütung von arbeitsmarktlichen Massnahmen wird aufgehoben.
 Art. 8
 
 Übergangsbestimmung
 
-Im Jahr 2009 kann die Ausgleichsstelle einem Kanton auf dessen begründetes
-Gesuch hin eine Erhöhung des Höchstbetrags nach Artikel 2 um maximal 5 Prozent
+Im Jahr 2009 kann die Ausgleichsstelle einem Kanton auf dessen begründetes Gesuch hin eine Erhöhung des Höchstbetrags nach Artikel 2 um maximal 5 Prozent
 bewilligen. Sie informiert die Aufsichtskommission über diese Erhöhung.
 Art. 9
 
@@ -162,7 +163,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-3
+4
 
 [AS 2005 4695]
 

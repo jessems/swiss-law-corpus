@@ -4,19 +4,19 @@ sr: "837.022.531"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/684"
 title: "Ordinanza del DEFR del 26 agosto 2008 sul rimborso dei provvedimenti inerenti al mercato del lavoro"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/684/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-684-20090101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/684/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-684-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 837.022.531
-Ordinanza del DFE
+Ordinanza del DEFR
 sul rimborso dei provvedimenti inerenti al mercato
 del lavoro
-del 26 agosto 2008 (Stato 1° gennaio 2009)
+del 26 agosto 2008 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
-visto l’articolo 102c dell’ordinanza del 31 agosto 19831 sull’assicurazione contro
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
+visto l’articolo 102c dell’ordinanza del 31 agosto 19832 sull’assicurazione contro
 la disoccupazione (OADI),
 ordina:
 Art. 1
@@ -30,7 +30,7 @@ gli introiti provenienti dai provvedimenti.
 2 Il riporto all’anno successivo delle spese o del saldo non utilizzato dell’importo
 
 massimo è escluso.
-3 I provvedimenti speciali di cui agli articoli 65–71d della legge del 25 giugno 19822
+3 I provvedimenti speciali di cui agli articoli 65–71d della legge del 25 giugno 19823
 
 sull'assicurazione contro la disoccupazione e i provvedimenti a favore di persone
 minacciate da disoccupazione di cui all’articolo 98a OADI non rientrano nel campo
@@ -61,23 +61,27 @@ c.
 1700 franchi moltiplicato per il numero di persone in cerca d’impiego, per
 un tasso di persone in cerca d’impiego tra il 4 e il 10 per cento.
 
-2 I Cantoni calcolano il proprio numero di persone in cerca d’impiego sulla base
-
-della media dell’anno precedente o dell’anno contabile. È determinante la cifra più
-elevata.
-
 RU 2008 4887
 1
-RS 837.02
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 2
+RS 837.02
+3
 RS 837.0
 
 1
 
 837.022.531
-Art. 3
 
 Assicurazione contro la disoccupazione
+
+2 I Cantoni calcolano il proprio numero di persone in cerca d’impiego sulla base
+
+della media dell’anno precedente o dell’anno contabile. È determinante la cifra più
+elevata.
+Art. 3
 
 Importi massimi a favore dei provvedimenti nazionali
 
@@ -152,7 +156,7 @@ Art. 7
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFE del 30 giugno 20053 sul rimborso dei provvedimenti inerenti al
+L’ordinanza del DFE del 30 giugno 20054 sul rimborso dei provvedimenti inerenti al
 mercato del lavoro è abrogata.
 Art. 8
 
@@ -167,7 +171,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2009.
 
-3
+4
 
 [RU 2005 4695]
 
