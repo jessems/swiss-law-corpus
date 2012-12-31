@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2211"
 title: "GESETZ über die direkten Steuern im Kanton Uri"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/89124/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/89126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18010"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 3.2211
 GESETZ
 über die direkten Steuern im Kanton Uri
-(vom 26. September 2010 1 ; Stand am 1. Januar 2012)
+(vom 26. September 2010 1 ; Stand am 1. Januar 2013)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 59 Absatz 1 Buchstabe a und Artikel 90 Absatz 1 der
@@ -3830,18 +3830,20 @@ Behörden
 
 gemeinderat zu bestimmende Stelle des Ortes zuständig, an dem die verstorbene Person ihren letzten steuerrechtlichen Wohnsitz oder Aufenthalt
 gehabt oder steuerbare Werte besessen hat.
-2 Ordnet die Vormundschaftsbehörde, die Richterin oder der Richter eine
-Inventaraufnahme an, so wird eine Ausfertigung des Inventars der Inventarbehörde zugestellt. Diese kann es übernehmen oder nötigenfalls ergänzen.
-3 Das zuständige Amt 74 informiert bei einem Todesfall unverzüglich die
+2 Ordnet die Kindes- und Erwachsenenschutzbehörde, die Richterin oder
+der Richter eine Inventaraufnahme an, so wird eine Ausfertigung des Inventars der Inventarbehörde zugestellt. Diese kann es übernehmen oder nötigenfalls ergänzen. 74
+3 Das zuständige Amt 75 informiert bei einem Todesfall unverzüglich die
 Steuerbehörde am letzten steuerrechtlichen Wohnsitz oder Aufenthalt der
 verstorbenen Person.
-4 Die zuständige Direktion 75 erlässt die erforderlichen Weisungen.
-
+4 Die zuständige Direktion 76 erlässt die erforderlichen Weisungen.
 ___________
 74
-75
 
+Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
+75
 Amt für Justiz; siehe Organisationsreglement (RB 2.3322).
+76
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 
 79
@@ -3864,7 +3866,7 @@ Steuerbezugsbehörde
 a) die Kantons- und Einwohnergemeindesteuern der natürlichen Personen;
 b) die Quellensteuern.
 2 Die Landeskirchen oder deren Kirchgemeinden beziehen die Kirchensteuern der natürlichen Personen. Sie können den Steuerbezug gegen eine angemessene Entschädigung den Einwohnergemeinden übertragen.
-3 Das zuständige Amt 76 bezieht:
+3 Das zuständige Amt 77 bezieht:
 a) die Kantons-, Einwohnergemeinde- und Kirchensteuern der juristischen
 Personen;
 b) die Grundstückgewinnsteuern;
@@ -3889,7 +3891,7 @@ a) am Tag, an dem die steuerpflichtige Person, die das Land dauernd verlassen wi
 b) mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person im Handelsregister;
 c) im Zeitpunkt, in dem die ausserkantonale oder ausländische steuerpflichtige Person ihren Geschäftsbetrieb oder ihre Beteiligung an einem Geschäftsbetrieb, ihre Betriebsstätte, ihren Grundbesitz oder ihre durch
 ___________
-76
+77
 
 Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
 
@@ -4008,13 +4010,13 @@ Erlass der Steuern
 der Steuern, eines Zinses oder einer Busse wegen Übertretung eine grosse
 Härte bedeuten würde, können die geschuldeten Beträge ganz oder teilweise erlassen werden.
 2 Das Erlassgesuch muss schriftlich begründet und mit den nötigen Beweismitteln bei der Verwaltung der zuständigen Einwohnergemeinde eingereicht werden.
-3 Über das Erlassgesuch entscheidet der Einwohnergemeinderat. Bei Kantonssteuern über 10 000 Franken pro Steuerjahr und bei Grundstückgewinn-, Erbschafts- und Schenkungssteuern über 10 000 Franken ist die Zustimmung der zuständigen Direktion 77 erforderlich.
+3 Über das Erlassgesuch entscheidet der Einwohnergemeinderat. Bei Kantonssteuern über 10 000 Franken pro Steuerjahr und bei Grundstückgewinn-, Erbschafts- und Schenkungssteuern über 10 000 Franken ist die Zustimmung der zuständigen Direktion 78 erforderlich.
 4 Im Erlassverfahren sind die gleichen Rechtsmittel gegeben wie gegen eine
 Veranlagungsverfügung.
 5 Das Erlassverfahren ist kostenfrei. Der gesuchstellenden Person können
 indessen die Kosten ganz oder teilweise auferlegt werden, wenn sie ein
 offensichtlich unbegründetes Gesuch eingereicht hat.
-6 Die zuständige Direktion 78 erlässt die erforderlichen Weisungen.
+6 Die zuständige Direktion 79 erlässt die erforderlichen Weisungen.
 Artikel 233
 
 Rückforderung bezahlter Steuern
@@ -4030,8 +4032,8 @@ eine Veranlagungsverfügung nach Artikel 199. Der Anspruch erlischt zehn
 Jahre nach Ablauf des Zahlungsjahres.
 
 ___________
-77
 78
+79
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
@@ -4063,15 +4065,15 @@ Arrest
 
 Sicherstellungsverfügung gilt als Arrestbefehl nach Artikel 274 des
 Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs
-(SchKG) 79 . Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
-2 Die Einsprache gegen den Arrestbefehl nach Artikel 278 SchKG 80 ist nicht
+(SchKG) 80 . Der Arrest wird durch das zuständige Betreibungsamt vollzogen.
+2 Die Einsprache gegen den Arrestbefehl nach Artikel 278 SchKG 81 ist nicht
 zulässig.
 Artikel 236
 
 Zustimmung zur Löschung im Handelsregister
 
 Eine juristische Person darf im Handelsregister erst gelöscht werden, wenn
-das zuständige Amt 81 dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
+das zuständige Amt 82 dem Handelsregisteramt angezeigt hat, dass die geschuldeten Steuern bezahlt oder sichergestellt sind.
 Artikel 237
 
 Eintrag im Grundbuch
@@ -4081,29 +4083,29 @@ Eintrag im Grundbuch
 bzw. domiziliert ist und im Kanton ausschliesslich aufgrund von Grundbesitz
 nach Artikel 5 Absatz 1 Buchstabe c bzw. Artikel 70 Absatz 1 Buchstabe c
 steuerpflichtig ist, ein im Kanton gelegenes Grundstück, so darf die Erwerberin oder der Erwerber im Grundbuch nur mit schriftlicher Zustimmung des
-zuständigen Amtes 82 als Eigentümerin oder Eigentümer eingetragen werden.
+zuständigen Amtes 83 als Eigentümerin oder Eigentümer eingetragen werden.
 ___________
-79
+80
 
 SR 281.1
 SR 281.1
-81
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 82
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-80
+83
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+81
 
 84
 
 3.2211
-2 Das zuständige Amt 83
+2 Das zuständige Amt 84
 
 bescheinigt der veräussernden Person zuhanden
 des Amtes für das Grundbuch seine Zustimmung zum Eintrag, wenn die mit
 dem Besitz und der Veräusserung des Grundstücks in Zusammenhang stehenden Steuern bezahlt oder sichergestellt sind oder wenn feststeht, dass
 keine Steuern geschuldet sind oder die veräussernde Person hinreichend
 Gewähr für die Erfüllung der Steuerpflicht bietet.
-3 Verweigert das zuständige Amt 84 die Bescheinigung, so kann dagegen
+3 Verweigert das zuständige Amt 85 die Bescheinigung, so kann dagegen
 innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde beim
 Obergericht erhoben werden.
 Artikel 238
@@ -4120,7 +4122,7 @@ für die Vermittlungstätigkeit geschuldeten Steuerbetrags zu hinterlegen.
 Steuerabrechnung und Steuerablieferung
 
 Artikel 239
-Für die Steuerabrechnung und Steuerablieferung zwischen den Steuerhoheiten erlässt die zuständige Direktion 85 die erforderlichen Weisungen.
+Für die Steuerabrechnung und Steuerablieferung zwischen den Steuerhoheiten erlässt die zuständige Direktion 86 die erforderlichen Weisungen.
 8. Titel:
 
 STEUERSTRAFRECHT
@@ -4140,9 +4142,9 @@ zes oder nach einer aufgrund dieses Gesetzes getroffenen Anordnung obliegt, trot
 a) die Steuererklärung oder die dazu verlangten Beilagen nicht einreicht;
 b) eine Bescheinigungs-, Auskunfts- oder Meldepflicht nicht erfüllt;
 ___________
-83
 84
 85
+86
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
@@ -4265,10 +4267,10 @@ b) sie die Veranlagungsbehörde bei der Festsetzung der Nachsteuern vorbehaltlos
 c) sie sich ernstlich um die Bezahlung der geschuldeten Nachsteuern bemüht.
 2 Die straflose Selbstanzeige kann auch eingereicht werden:
 a) nach einer Änderung der Firma oder einer Verlegung des Sitzes innerhalb der Schweiz;
-b) nach einer Umwandlung nach den Artikeln 53 bis 68 des Bundesgesetzes vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung (FusG) 86 durch die neue juristische Person für die
+b) nach einer Umwandlung nach den Artikeln 53 bis 68 des Bundesgesetzes vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung (FusG) 87 durch die neue juristische Person für die
 vor der Umwandlung begangenen Steuerhinterziehungen;
-c) nach einer Absorption nach Artikel 3 Absatz 1 Buchstabe a FusG 87 oder
-Abspaltung nach Artikel 29 Buchstabe b FusG 88 durch die weiter bestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
+c) nach einer Absorption nach Artikel 3 Absatz 1 Buchstabe a FusG 88 oder
+Abspaltung nach Artikel 29 Buchstabe b FusG 89 durch die weiter bestehende juristische Person für die vor der Absorption oder Abspaltung begangenen Steuerhinterziehungen.
 3 Die straflose Selbstanzeige muss von den Organen oder der Vertretung
 der juristischen Person eingereicht werden. Von einer Strafverfolgung gegen diese Organe oder Vertretung wird abgesehen und ihre Solidarhaftung
 entfällt.
@@ -4277,9 +4279,9 @@ an und ist die Steuerhinterziehung keiner Steuerbehörde bekannt, so wird
 von einer Strafverfolgung der juristischen Person, sämtlicher aktueller und
 ausgeschiedener Mitglieder der Organe und sämtlicher aktueller und ausgeschiedener Vertretungen abgesehen. Ihre Solidarhaftung entfällt.
 ___________
-86
 87
 88
+89
 
 SR 221.301
 SR 221.301
@@ -4327,7 +4329,7 @@ Artikel 250
 
 3. Verfügung
 
-Nach Abschluss der Untersuchung erlässt das zuständige Amt 89 eine
+Nach Abschluss der Untersuchung erlässt das zuständige Amt 90 eine
 Einstellungs- oder Bussenverfügung.
 Artikel 251
 
@@ -4337,7 +4339,7 @@ Artikel 251
 
 mündlich. Zur Wahrung wesentlicher öffentlicher oder privater Interessen
 kann das Obergericht auf Antrag einer Partei die Öffentlichkeit von den Ver___________
-89
+90
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 
@@ -4346,7 +4348,7 @@ Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 3.2211
 handlungen ganz oder teilweise ausschliessen. Nach Anhörung der Parteien kann das Gericht auch ein Steuerstrafverfahren schriftlich durchführen.
 2 Gegen Entscheide des Obergerichts können die verurteilte Person, das
-zuständige Amt 90 , die kantonale Steuerkommission und die Eidgenössische
+zuständige Amt 91 , die kantonale Steuerkommission und die Eidgenössische
 Steuerverwaltung beim Bundesgericht Beschwerde in öffentlich-rechtlichen
 Angelegenheiten erheben. Die Strafgerichtsbarkeit ist ausgeschlossen.
 Artikel 252
@@ -4384,7 +4386,7 @@ Steuerbetrug
 243 gefälschte, verfälschte oder inhaltlich unwahre Urkunden wie Geschäftsbücher, Bilanzen, Erfolgsrechnungen oder Lohnausweise und andere Bescheinigungen Dritter zur Täuschung gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
 ___________
-90
+91
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 
@@ -4413,11 +4415,11 @@ Artikel 255
 
 Verfahren
 
-1 Vermutet das zuständige Amt 91 , es sei ein Vergehen nach den Artikeln
+1 Vermutet das zuständige Amt 92 , es sei ein Vergehen nach den Artikeln
 
 253 und 254 begangen worden, so erstattet es der für die Verfolgung des
-Steuervergehens zuständigen Behörde 92 Anzeige.
-2 Das Verfahren richtet sich nach den Bestimmungen der kantonalen Strafrechtspflege 93 .
+Steuervergehens zuständigen Behörde 93 Anzeige.
+2 Das Verfahren richtet sich nach den Bestimmungen der kantonalen Strafrechtspflege 94 .
 3 Letztinstanzliche Entscheide unterliegen der Beschwerde in Strafsachen
 an das Bundesgericht.
 Artikel 256
@@ -4434,9 +4436,9 @@ Täterin, dem Täter, der Anstifterin, dem Anstifter, der Gehilfin oder dem Gehi
 Sie kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben
 werden.
 ___________
-91
 92
 93
+94
 
 Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 RB 2.3221; RB 3.9222
@@ -4455,10 +4457,10 @@ Aufhebung bisherigen Rechts
 
 Folgende Gesetze werden aufgehoben:
 1. das Gesetz vom 17. Mai 1992 über die direkten Steuern im Kanton Uri
-(StG) 94 ,
+(StG) 95 ,
 2. das Gesetz vom 1. Dezember 1996 über die Grundstückgewinnsteuer
-(GStG) 95 ,
-3. das Gesetz vom 2. Juni 1991 über die Erbschafts- und Schenkungssteuer (ESchG) 96 .
+(GStG) 96 ,
+3. das Gesetz vom 2. Juni 1991 über die Erbschafts- und Schenkungssteuer (ESchG) 97 .
 Artikel 258
 
 Anwendbares Recht
@@ -4490,9 +4492,9 @@ Zeitlicher Geltungsbereich
 Für die zeitliche Abgrenzung des Geltungsbereichs dieses Gesetzes ist,
 vorbehältlich der folgenden Bestimmungen, für die periodischen Steuern die
 ___________
-94
 95
 96
+97
 
 RB 3.2211
 RB 3.2231
@@ -4616,7 +4618,7 @@ Wassen
 94
 
 3.2211
-Basis der rechtskräftigen Veranlagungen per 31. Dezember 2012. Die zuständige Direktion 97 regelt die Einzelheiten.
+Basis der rechtskräftigen Veranlagungen per 31. Dezember 2012. Die zuständige Direktion 98 regelt die Einzelheiten.
 Artikel 270
 
 Vollzug
@@ -4634,7 +4636,7 @@ Der Landammann: Markus Züst
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-97
+98
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 
