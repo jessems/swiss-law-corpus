@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.19"
 title: "Ordonnance concernant les élections communales"
 lang: "fr"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/47660/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/47663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8969"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ du 4 septembre 1984
 Le Gouvernement de la République et Canton du Jura,
 vu l'article premier, alinéa 2, de la loi du 26 octobre 1978 sur les droits
 politiques1),
-vu l'article 137, alinéa 1, de la loi du 9 novembre 1978 sur les communes2),
+vu l'article 137, alinéa 1, de la loi du 9 novembre 1978 sur les communes 2),
 arrête :
 
 SECTION 1 : Dispositions générales
@@ -44,18 +44,17 @@ a) les Suisses âgés de dix-huit ans, domiciliés depuis trente jours dans la
 commune;
 b) les étrangers âgés de dix-huit ans et domiciliés en Suisse depuis dix ans,
 dans le Canton depuis un an et dans la commune depuis trente jours.3)16)
-2
+2 Sont électeurs en matière bourgeoise tous les bourgeois domiciliés dans la
 
-Sont électeurs en matière bourgeoise tous les bourgeois domiciliés dans la
 commune ou section de commune, âgés de dix-huit ans et qui ont le droit de
 vote en matière cantonale. Le règlement de la commune bourgeoise peut
 accorder le droit de vote à tous les bourgeois jouissant des droits civiques et
 domiciliés hors de la commune.3)
 3
 
-Les personnes interdites pour cause de maladie mentale ou de faiblesse
-d'esprit ne sont pas électeurs.
-
+Les personnes qui, en raison d'une incapacité durable de discernement,
+sont protégées par une curatelle de portée générale ou par un mandat pour
+cause d'inaptitude ne sont pas électeurs.18)
 1
 
 161.19
@@ -77,20 +76,14 @@ d) comme fonctionnaires communaux, toutes les personnes ayant l'exercice
 des droits civils et politiques;
 e) comme membre des commissions communales, les Suisses âgés de
 seize ans au moins et les étrangers.
-2
+2 Le règlement communal peut limiter la rééligibilité des membres d'autorités
 
-Le règlement communal peut limiter la rééligibilité des membres d'autorités
 communales.
-
-3
-
-La durée de non-éligibilité ne peut excéder une période de fonction.
-
+3 La durée de non-éligibilité ne peut excéder une période de fonction.
 4
 
 Le règlement communal peut introduire une limite d'âge pour les
 fonctionnaires.15)
-
 Fonctions
 incompatibles
 
@@ -99,15 +92,12 @@ communale :
 a) les fonctions de membre du Gouvernement et de juge permanent;
 b) la qualité de fonctionnaire communal à plein-temps, immédiatement
 subordonné à cette autorité.
-2
+2 Les fonctions de maire, de conseiller communal, de président et de vice-
 
-Les fonctions de maire, de conseiller communal, de président et de viceprésident de l'assemblée communale sont incompatibles.
+président de l'assemblée communale sont incompatibles.
+3 Les communes peuvent, dans leurs règlements, étendre l'incompatibilité à
 
-3
-
-Les communes peuvent, dans leurs règlements, étendre l'incompatibilité à
 d'autres fonctions communales.
-
 Incompatibilité
 tenant à la
 parenté
@@ -127,17 +117,15 @@ frères ou sœurs.
 
 Les personnes ainsi apparentées ne peuvent pas non plus occuper des
 emplois communaux dont l'un est immédiatement subordonné à l'autre.
-3
+3 Le règlement communal peut étendre jusqu'au quatrième degré l'exclusion
 
-Le règlement communal peut étendre jusqu'au quatrième degré l'exclusion
 pour cause de parenté de sang ou d'alliance dans la ligne collatérale.
 4
 
 Il peut restreindre ou supprimer intégralement cette exclusion en ce qui
 concerne le conseil général.
-5
+5 L'exclusion pour cause d'alliance ne cesse pas du fait de la dissolution du
 
-L'exclusion pour cause d'alliance ne cesse pas du fait de la dissolution du
 mariage ou du partenariat enregistré.16)
 6
 
@@ -149,15 +137,13 @@ d'élimination
 Art. 6 1 En cas d'incompatibilité touchant une même personne, un délai
 d'option lui est imparti par le Service des communes. A défaut d'option, le sort
 décide.
-2
+2 En cas d'élection simultanée de personnes qui s'excluent en vertu de l'article
 
-En cas d'élection simultanée de personnes qui s'excluent en vertu de l'article
 5, sont réputées élues, en l'absence d'un désistement volontaire, celles qui
 ont obtenu le plus grand nombre de voix. En cas d'égalité, le Service des
 communes procède à un tirage au sort, auquel les intéressés sont invités.
-3
+3 Lorsqu'un nouvel élu se trouve, à l'égard d'une personne déjà en fonction,
 
-Lorsqu'un nouvel élu se trouve, à l'égard d'une personne déjà en fonction,
 dans un rapport de parenté entraînant l'incompatibilité au sens de l'article 5 de
 la présente ordonnance ou selon le règlement communal, son élection est
 nulle si cette personne ne se retire pas.
@@ -180,27 +166,24 @@ e) des commissions.
 
 161.19
 
-2
+2 Les
 
-Les ayants droit au vote élisent obligatoirement, par les urnes, selon les
+ayants droit au vote élisent obligatoirement, par les urnes, selon les
 dispositions de la présente ordonnance :
 a) le maire;
 b) le président des assemblées;
 c) les membres du conseil communal;
 d) les membres du conseil général.
-
 3
 
 Le règlement communal peut prévoir l'élection d'un vice-président des
 assemblées; dans ce cas, son élection se déroule conformément aux
 dispositions de la présente ordonnance.
-
 4
 
 Si le règlement communal prévoit d'autres élections par les urnes, les
 dispositions de la présente ordonnance s'appliquent.
 SECTION 2 : Exercice du droit de vote
-
 Lieu du scrutin
 
 Art. 8 Le scrutin se déroule dans les locaux désignés par le conseil
@@ -210,13 +193,9 @@ Temps du scrutin
 
 Art. 93) 1 Les locaux de vote doivent être ouverts le dimanche de 10 à 12
 heures.16)
-2
+2 Le conseil communal peut en outre fixer l'ouverture dès le vendredi.16)
+3 Le bureau électoral suspend les opérations à l'heure précise fixée et déclare
 
-Le conseil communal peut en outre fixer l'ouverture dès le vendredi.16)
-
-3
-
-Le bureau électoral suspend les opérations à l'heure précise fixée et déclare
 clos le scrutin. Il est interdit de voter une fois cette clôture prononcée.
 Matériel de vote
 
@@ -231,11 +210,10 @@ Art. 11 1 Pour les élections générales prévues à l'article 21, le Service d
 communes procède à la publication dans le Journal officiel. Dans les autres
 cas, le conseil communal convoque les électeurs par publication dans le
 Journal officiel et selon l'usage local.
-2
+2 La convocation est publiée, au plus tard, dans l'édition du Journal officiel de
 
-La convocation est publiée, au plus tard, dans l'édition du Journal officiel de
 la huitième semaine précédant le jour du scrutin; elle indique le genre,
-l'horaire et le lieu du scrutin et de l'éventuel ballottage.16)
+l'horaire et le lieu du scrutin et de l'éventuel ballottage. 16)
 
 4
 
@@ -254,29 +232,23 @@ du matériel
 Art. 13 1 La commune fait parvenir à tous les électeurs, au moins dix jours
 avant celui du scrutin, leur carte d'électeur ainsi que le ou les bulletins(s)
 officiel(s).
-2
+2 Un duplicata de la carte d'électeur peut être obtenu au plus tard vingt-quatre
 
-Un duplicata de la carte d'électeur peut être obtenu au plus tard vingt-quatre
 heures avant l'ouverture du scrutin. La nouvelle carte délivrée doit porter la
 mention "duplicata". A l'ouverture du scrutin, l'administration communale
 communique au bureau électoral les noms des personnes ayant obtenu un
 duplicata.3)
-3
+3 La commune prend en charge les frais d'impression et de distribution du ou
 
-La commune prend en charge les frais d'impression et de distribution du ou
 des bulletin(s) officiel(s).
-4
-
-…5)
-
+4 …5)
 5
 
 Si, lors d'élection selon le système majoritaire, le nombre des actes de
 candidature dépasse celui de trois, le conseil communal peut se borner à
 distribuer un bulletin officiel blanc et la liste des candidatures déposées.
-6
+6 Les mandataires des listes peuvent obtenir des bulletins supplémentaires
 
-Les mandataires des listes peuvent obtenir des bulletins supplémentaires
 auprès de l'administration communale. Les frais y relatifs sont à la charge des
 personnes ou organisations qui les ont commandés.
 Manière de voter
@@ -288,17 +260,9 @@ Art. 15 à 175)
 Secret du vote
 
 Art. 18 1 Le secret du vote doit être assuré.
-2
-
-…5)
-
-3
-
-…5)
-
-4
-
-…5)
+2 …5)
+3 …5)
+4 …5)
 
 Art. 195)
 5
@@ -330,16 +294,12 @@ Parlement.16)
 
 Le règlement de la commune bourgeoise fixe le calendrier des élections
 bourgeoises.
+3 Les autorités se constituent dans les quinze premiers jours de l'année civile
 
-3
-
-Les autorités se constituent dans les quinze premiers jours de l'année civile
 qui suit le jour de l'élection.
-4
+4 Leurs charges prennent fin la veille de la séance constitutive des nouvelles
 
-Leurs charges prennent fin la veille de la séance constitutive des nouvelles
 autorités.
-
 Ballottage
 
 Art. 223) Les scrutins de ballottage ont lieu le troisième dimanche après le
@@ -371,15 +331,12 @@ résultats
 
 Art. 26 1 Dès la clôture du dépouillement, un exemplaire du procès-verbal est
 remis sans retard au conseil communal.
-2
+2 Un exemplaire du procès-verbal d'élection est transmis immédiatement au
 
-Un exemplaire du procès-verbal d'élection est transmis immédiatement au
 Service des communes.
-3
+3 La commune informe les élus de leur élection.
 
 Recours
-
-La commune informe les élus de leur élection.
 
 Art. 27 1 Les élections peuvent être attaquées par voie de recours devant le
 juge administratif.
@@ -387,18 +344,16 @@ juge administratif.
 
 Le recours doit être interjeté dans les dix jours qui suivent la décision
 attaquée; en cas de scrutin, il doit être interjeté dans les dix jours qui suivent.
-3
+3 Lorsque les résultats du scrutin sont publiés dans le Journal officiel, on peut
 
-Lorsque les résultats du scrutin sont publiés dans le Journal officiel, on peut
 encore recourir dans les trois jours suivant cette publication même si le délai
 de dix jours susmentionné est écoulé.
 4
 
 Le juge administratif statue sous réserve de recours auprès de la Cour
 constitutionnelle.
-5
+5 Le recours à la Cour constitutionnelle doit être adressé dans les dix jours
 
-Le recours à la Cour constitutionnelle doit être adressé dans les dix jours
 suivant la notification de la décision attaquée.
 Conservation du
 matériel de vote
@@ -451,28 +406,18 @@ des listes
 
 Art. 31 1 Les listes de candidats doivent être remises au conseil communal le
 lundi de la sixième semaine qui précède l'élection, jusqu'à 18 heures.16)
-2
-
-Une liste ne peut porter plus de noms qu'il n'y a de sièges à pourvoir.
-
+2 Une liste ne peut porter plus de noms qu'il n'y a de sièges à pourvoir.
 3
 
 Chaque liste indique le nom, le prénom, l'année de naissance et la
 profession.
+4 Elle doit porter une dénomination qui la distingue des autres listes.
+5 Les listes et les actes de candidature doivent porter la signature manuscrite
 
-4
-
-Elle doit porter une dénomination qui la distingue des autres listes.
-
-5
-
-Les listes et les actes de candidature doivent porter la signature manuscrite
 d'au moins cinq électeurs domiciliés dans la commune, ainsi que la mention
 de deux mandataires et d'un suppléant; pour l'élection des conseils généraux,
 ce nombre est porté à vingt.14)
-6
-
-Un électeur ne peut apposer sa signature sur plus d'une liste.
+6 Un électeur ne peut apposer sa signature sur plus d'une liste.
 
 Domicile
 
@@ -499,13 +444,10 @@ précède l'élection.16)
 
 Les mandataires de la liste la corrigent ou la complètent, s'il y a lieu,
 jusqu'au lundi de la troisième semaine qui précède l'élection, à 18 heures.
-3
+3 Les candidatures déclinées ou contraires à la loi sont considérées comme
 
-Les candidatures déclinées ou contraires à la loi sont considérées comme
 nulles.
-4
-
-L'article 45 est réservé.
+4 L'article 45 est réservé.
 
 Bulletins officiels
 
@@ -517,9 +459,7 @@ Manière de voter
 
 Art. 36 1 Chaque électeur dispose d'autant de suffrages qu'il y a de sièges
 dans la commune.
-2
-
-Sous réserve de l'article 37, il peut voter de l'une des manières suivantes :
+2 Sous réserve de l'article 37, il peut voter de l'une des manières suivantes :
 
 a) il dépose dans l'urne un bulletin officiel imprimé sans le modifier;
 b) il dépose un bulletin officiel imprimé qu'il a modifié, en y biffant des noms,
@@ -534,13 +474,8 @@ il attribue ses suffrages à une liste de son choix en la désignant
 clairement;
 e) il dépose un bulletin officiel blanc où il désigne la liste de son choix ainsi
 que le nom d'un ou de plusieurs candidats.
-3
-
-Aucun candidat ne peut recevoir plus de deux suffrages par bulletin.
-
-4
-
-Les candidats en surnombre sont annulés comme suit :
+3 Aucun candidat ne peut recevoir plus de deux suffrages par bulletin.
+4 Les candidats en surnombre sont annulés comme suit :
 
 a) sur les bulletins imprimés, les derniers noms imprimés;
 b) sur les bulletins blancs, les derniers noms inscrits.
@@ -598,15 +533,11 @@ suffrages nominatifs.
 
 Les candidats non élus sont rangés selon le nombre des suffrages
 nominatifs obtenus par eux.
+3 En cas d'égalité des suffrages, est élu le candidat qui a obtenu le plus de
 
-3
-
-En cas d'égalité des suffrages, est élu le candidat qui a obtenu le plus de
 suffrages sur la liste où son nom figurait. En cas de nouvelle égalité, le sort
 décide.
-4
-
-Le bureau électoral procède au tirage au sort.
+4 Le bureau électoral procède au tirage au sort.
 
 10
 
@@ -635,9 +566,8 @@ Art. 43 1 En cas de vacance durant la législature, celui qui quitte un des
 organes mentionnés à l'article 30 de la présente ordonnance est remplacé par
 le premier suppléant figurant sur la même liste. Si celui-ci refuse de siéger, le
 suivant prend sa place.
-2
+2 S'il ne reste aucun candidat, la majorité des électeurs qui ont signé la liste
 
-S'il ne reste aucun candidat, la majorité des électeurs qui ont signé la liste
 peuvent désigner un candidat supplémentaire, qui est élu sans vote; faute de
 désignation dans le délai imparti par le conseil communal, on procède à une
 élection complémentaire.
@@ -646,9 +576,9 @@ complémentaires
 
 Art. 44 1 Si un seul siège est vacant, l'élection complémentaire a lieu à la
 majorité relative.
-2
+2 Si plusieurs sièges
 
-Si plusieurs sièges sont vacants, l'élection a lieu selon le système de la
+sont vacants, l'élection a lieu selon le système de la
 représentation proportionnelle.
 Défaut de liste
 
@@ -661,9 +591,8 @@ particulière
 
 Art. 46 1 La règlement d'organisation de la commune peut prévoir l'élection
 de suppléants.
-2
+2 Si le règlement d'organisation prévoit l'élection de suppléants pour le conseil
 
-Si le règlement d'organisation prévoit l'élection de suppléants pour le conseil
 général, le mode d'élection de ceux-ci fera l'objet d'une réglementation
 communale particulière à soumettre à l'approbation du Service des
 communes.
@@ -692,16 +621,12 @@ candidature
 
 Art. 48 1 Les actes de candidature doivent être remis au conseil communal le
 lundi de la sixième semaine qui précède l'élection, jusqu'à 18 heures.16)
-2
+2 L'acte de candidature indique le nom, le prénom, l'année de naissance, la
 
-L'acte de candidature indique le nom, le prénom, l'année de naissance, la
 profession du candidat ou des candidats.
+3 Il doit porter la signature manuscrite du candidat et celle d'au moins cinq
 
-3
-
-Il doit porter la signature manuscrite du candidat et celle d'au moins cinq
 électeurs domiciliés dans la commune.
-
 Corrections et
 compléments
 
@@ -712,17 +637,11 @@ troisième semaine qui précède l'élection, jusqu'à 18 heures.
 Ils ne peuvent être complétés que dans le cas où un candidat devient
 inéligible. Ce complément peut être apporté jusqu'au lundi qui précède
 l'élection, jusqu'à 18 heures.
+3 La candidature, une fois signée, ne peut plus être déclinée.
+4 L'article 61 est réservé.
 
 Report de
 l'élection
-
-3
-
-La candidature, une fois signée, ne peut plus être déclinée.
-
-4
-
-L'article 61 est réservé.
 
 Art. 5016) Si un candidat devient inéligible entre le lundi qui précède l'élection
 et la clôture du scrutin, l'élection est annulée et reportée. Le conseil
@@ -743,13 +662,10 @@ Manière de voter
 
 Art. 52 1 Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à
 pourvoir.
-2
+2 Il ne peut donner ses suffrages qu'à des candidats et n'en peut donner qu'un
 
-Il ne peut donner ses suffrages qu'à des candidats et n'en peut donner qu'un
 à chaque candidat.
-3
-
-Les candidats en surnombre sont annulés comme suit :
+3 Les candidats en surnombre sont annulés comme suit :
 
 a) sur les bulletins imprimés, les derniers noms imprimés;
 b) sur les bulletins blancs, les derniers noms inscrits.
@@ -767,9 +683,8 @@ des élus
 
 Art. 54 1 Sont élus les candidats qui ont obtenu un nombre de suffrages
 supérieur à la moitié du nombre des bulletins valables (majorité absolue).
-2
+2 Si le nombre des candidats ayant obtenu la majorité absolue dépasse celui
 
-Si le nombre des candidats ayant obtenu la majorité absolue dépasse celui
 des sièges ou postes à pourvoir, sont élus ceux d'entre eux qui ont obtenu le
 plus grand nombre de suffrages.
 3
@@ -779,7 +694,7 @@ complémentaire départage les candidats ayant obtenu le même nombre de
 suffrages.
 4
 
-Les dispositions du décret sur la protection des minorités7) demeurent
+Les dispositions du décret sur la protection des minorités 7) demeurent
 réservées.
 Candidatures
 pour le second
@@ -792,12 +707,10 @@ second tour.
 
 161.19
 
-2
+2 Les candidatures doivent être remises au conseil communal le mercredi qui
 
-Les candidatures doivent être remises au conseil communal le mercredi qui
 suit le premier tour, jusqu'à 18 heures. Elles sont rendues publiques selon
 l'usage local.3)
-
 3
 
 Ne peuvent faire acte de candidature que les personnes qui s'étaient
@@ -825,22 +738,18 @@ Election tacite
 Art. 59 1 Si les candidats présentés au premier ou second tour ne sont pas
 plus nombreux que les sièges à pourvoir, ils sont élus sans vote (élection
 tacite).
-2
+2 S'ils sont moins nombreux, il est procédé, pour les sièges non pourvus, à
 
-S'ils sont moins nombreux, il est procédé, pour les sièges non pourvus, à
 une élection complémentaire à la majorité relative.
-
 Vacance
 pendant la
 législature
 
 Art. 6016) 1 En cas de vacance pendant la législature, il est procédé à une
 élection complémentaire selon le système majoritaire à deux tours.
-2
+2 Les personnes élues le sont pour la fin de la législature.
 
 Défaut de liste
-
-Les personnes élues le sont pour la fin de la législature.
 
 Art. 61 Si aucun acte de candidature n'est déposé, l'élection se fait à la
 majorité relative. Les électeurs peuvent donner leurs suffrages à toute
@@ -862,7 +771,7 @@ lieu en assemblée, selon les dispositions dudit règlement.
 SECTION 7 : Dispositions pénales
 Code pénal
 
-Art. 63 Les dispositions des articles 279 à 283 du Code pénal suisse8) sont
+Art. 63 Les dispositions des articles 279 à 283 du Code pénal suisse 8) sont
 applicables.
 
 Amendes
@@ -870,14 +779,12 @@ Amendes
 Art. 64 1 Le conseil communal peut infliger une amende de 20 à 200 francs
 aux membres du bureau électoral qui font défaut entièrement ou partiellement
 aux opérations d'un vote ou d'une élection sans excuse suffisante.
-2
+2 Les infractions à la présente ordonnance et aux décisions qui en découlent
 
-Les infractions à la présente ordonnance et aux décisions qui en découlent
 sont passibles d'une amende de 1'000 francs au plus, pour autant que
 d'autres mesures ne soient pas applicables.
-3
+3 Le conseil communal prononce les amendes selon le décret concernant le
 
-Le conseil communal prononce les amendes selon le décret concernant le
 pouvoir répressif des communes9).
 SECTION 8 : Voies de recours et droit supplétif
 Voies de recours
@@ -894,9 +801,8 @@ légales
 Art. 66 1 Les questions non traitées par la présente ordonnance seront
 tranchées par analogie aux dispositions légales cantonales en vigueur,
 éventuellement par analogie aux dispositions fédérales.
-2
+2 Sont notamment réservées les dispositions figurant dans les textes légaux
 
-Sont notamment réservées les dispositions figurant dans les textes légaux
 suivants :
 a) Constitution de la République et Canton du Jura11);
 b) loi sur les droits politiques1);
@@ -949,8 +855,6 @@ Le chancelier : Joseph Boinay
 5)
 6)
 7)
-8)
-9)
 
 RSJU 161.1
 RSJU 190.11
@@ -960,27 +864,28 @@ Abrogé(e)(s) par le ch. I de l'ordonnance du 13 juin 2000
 RSJU 161.11
 RSJU 192.222
 
+8)
+
 RS 311.0
 
+9)
+
 RSJU 325.1
-RSJU 175.1
-11)
-RSJU 101
-12)
-RSJU 161.15
-13)
-RSJU 190.111
-14)
-Nouvelle teneur selon le ch. l de l'ordonnance du 6 septembre 2005
-15)
-Nouvelle teneur selon le ch. l de l'ordonnance du 20 juin 2006, en vigueur depuis le
+
+10) RSJU 175.1
+11) RSJU 101
+12) RSJU 161.15
+13) RSJU 190.111
+14) Nouvelle teneur selon le ch. l de l'ordonnance du 6 septembre 2005
+15) Nouvelle
+
+teneur selon le ch. l de l'ordonnance du 20 juin 2006, en vigueur depuis le
 1er septembre 2006
-16)
-Nouvelle teneur selon le ch. l de l'ordonnance du 11 janvier 2011, en vigueur depuis le
+16) Nouvelle teneur selon le ch. l de l'ordonnance du 11 janvier 2011, en vigueur depuis le
 1er février 2011
-17)
-Abrogée par le ch. l de l'ordonnance du 11 janvier 2011, en vigueur depuis le 1er février
+17) Abrogée par le ch. l de l'ordonnance du 11 janvier 2011, en vigueur depuis le 1er février
 2011
-10)
+18) Nouvelle teneur selon l'article 22 de l'ordonnance du 11 décembre 2012 concernant la
+protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
 
 16
