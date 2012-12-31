@@ -3,15 +3,13 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlichrechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/67886/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/67888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "pdf"
 ---
 
-165.1 Gesetz über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz, PersG)
-18
-
+165.1 Gesetz über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz, PersG) 18
 vom 03. Juni 1998 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 10 Ziff. 3, Art. 46 und Art. 52a Ziff. 1 der Kantonsverfassung,
@@ -191,10 +189,9 @@ Art. 14
 Begründung
 
 1 Das Arbeitsverhältnis wird durch einen schriftlichen Vertrag begründet.
-
 2 Der Arbeitsvertrag wird durch die Anstellungsinstanz beziehungsweise durch den Regierungsrat für die vom Landrat
-gewählten Mitarbeiterinnen und Mitarbeiter abgeschlossen.
 
+gewählten Mitarbeiterinnen und Mitarbeiter abgeschlossen.
 Art. 15
 
 Inpflichtnahme
@@ -373,8 +370,8 @@ Art. 30
 2. Begriffe
 
 1 Der Funktionslohn ist die Abgeltung der Anforderungen und Belastungen einer Stelle, unabhängig von der Leistung
-
 und der Erfahrung.
+
 2 Der Leistungslohn ist der jährlich durch die Vorgesetzten neu festgelegte individuelle Lohnanteil.
 
 Art. 31
@@ -462,6 +459,7 @@ Art. 40
 3. Berufliche Vorsorge
 
 Die berufliche Vorsorge richtet sich nach der Gesetzgebung über die kantonale Pensionskasse 3 .
+
 Art. 41
 
 Mitsprache- und Vorschlagsrecht
@@ -545,20 +543,19 @@ Mitgliedschaft in Behörden
 1 Für die im Rahmen der Gesetzgebung zulässige Wahl in eine Behörde ist die Bewilligung des Regierungsrates
 beziehungsweise der zuständigen Gerichtsbehörde erforderlich.
 2 Die Mitgliedschaft in der Behörde darf die Aufgabenerfüllung nicht beeinträchtigen.
-
 3 Gleichzeitig ist festzulegen, ob für die Beanspruchung während der ordentlichen Arbeitszeit ein Lohnabzug zu
-erfolgen hat.
 
+erfolgen hat.
 Art. 50
 
 Wohnsitz
 
 Die Anstellungsinstanz ist berechtigt, Mitarbeiterinnen und Mitarbeiter in begründeten Fällen zur Wohnsitznahme in
 einem begrenzten Umkreis des Arbeitsortes zu verpflichten.
-Art. 51
-
 Arbeitszeit 13
 1. Leistungserfassung
+
+Art. 51
 
 1 Die Mitarbeiterinnen und Mitarbeiter erfassen ihre Arbeitszeit und ihre Leistungen.
 2 Die Arbeitszeit wird den Leistungen zugeordnet.
@@ -580,10 +577,10 @@ vorgesetzten Person zu überweisen:
 
 in eigener Sache, oder wenn sie sonst ein unmittelbares persönliches Interesse am Geschäft haben;
 
-2. 14
+2. 21
 
-in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt
-oder verschwägert ist;
+in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie verwandt oder
+verschwägert ist;
 
 2a. 14
 in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
@@ -591,12 +588,10 @@ Partnerschaft;
 2b. 14
 in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener
 Partnerschaft von Geschwistern;
-3.
-
-in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder Pflegekindes sowie einer Person, deren Vormund,
-Beirat oder Beistand sie sind;
-
+3. 21
 4.
+
+in Sachen der Pflegeeltern, eines Pflegekindes sowie einer Person, deren Beistand oder Vormund sie sind;
 
 in Sachen einer juristischen Person des öffentlichen oder privaten Rechts, der sie als Organ angehören, und in
 Sachen einer Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie sind;
@@ -740,7 +735,6 @@ die Mitarbeiterin oder der Mitarbeiter mangelnde Fach-, Führungs- oder Sozialko
 4a. 18
 die Mitarbeiterin oder der Mitarbeiter ungenügend mit Vorgesetzten und Mitarbeitenden im Sinne der
 gemeinsamen Zielsetzung kooperiert;
-
 5.
 
 die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Verpflichtungen verletzt hat;
@@ -752,7 +746,7 @@ korrekten Aufgabenerfüllung nicht vereinbar ist.
 
 2 Soll die Kündigung mangels erforderlicher Fach-, Führungs- oder Sozialkompetenz beziehungsweise wegen
 mangelnder Kooperationsbereitschaft oder ungenügender Leistungen ausgesprochen werden, ist der Mitarbeiterin
-beziehungsweise dem Mitarbeiter vorgängig eine angemessene Bewährungsfrist einzuräumen 18 .
+beziehungsweise dem Mitarbeiter vorgängig eine angemessene Bewährungsfrist einzuräumen. 18
 
 Art. 60
 
@@ -844,8 +838,8 @@ Mitarbeiters aus dem Arbeitsverhältnis zu vereiteln;
 4.
 
 erfolgt, weil die Mitarbeiterin oder der Mitarbeiter nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis
-geltend macht;
 
+geltend macht;
 5.
 
 ausgesprochen wird, weil die Mitarbeiterin oder der Mitarbeiter schweizerischen obligatorischen Militär- oder
@@ -1226,3 +1220,7 @@ NG 311.1
 20
 
 SR 220
+
+21
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
