@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/270"
 title: "Ordinanza del 7 marzo 2003 sull'organizzazione del Dipartimento federale della difesa, della protezione della popolazione e dello sport (OOrg-DDPS)"
 short: "OOrg-DDPS"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20121001-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/270/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-270-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sull’organizzazione del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport
 (OOrg-DDPS)
-del 7 marzo 2003 (Stato 1° ottobre 2012)
+del 7 marzo 2003 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoversi 2 e 3 e 47 capoverso 2 della legge federale del
@@ -213,8 +213,8 @@ Introdotto dal n. I dell’O del 12 dic. 2008 (RU 2008 6405). Abrogato dal n. I 
 
 Cancelleria federale e Dipartimenti federali
 
-Sezione 2:15 …
-Art. 7
+Sezione 2: …
+Art. 715
 
 Sezione 3:16 Servizio informazioni civile
 Art. 817
@@ -490,15 +490,22 @@ relativi alle persone nell’ambito degli impianti nucleari.
 
 4 Emana istruzioni e direttive nei settori di cui al capoverso 1.
 
-Sezione 6: Aggruppamento armasuisse
-Art. 12
+Art. 11b31
 
-Obiettivi e funzioni
+Medico in capo dell’esercito
 
-1 In quanto centro per i sistemi militari e civili, l’Aggruppamento armasuisse assicura
+1 Il medico in capo dell’esercito vigila:
 
-all’esercito, al DDPS e a terzi, conformemente alle opzioni politiche, un approvvigionamento, tempestivo e fondato su principi economici, con prodotti e prestazioni
+a.
 
+sull’apprezzamento medico dell’idoneità al servizio militare e dell’idoneità a
+prestare servizio militare;
+
+b.
+
+sull’apprezzamento medico dell’idoneità al servizio di protezione civile.
+
+2 Provvede alla protezione e alla sicurezza dei dati sanitari.
 24
 25
 26
@@ -507,6 +514,7 @@ all’esercito, al DDPS e a terzi, conformemente alle opzioni politiche, un appr
 29
 
 30
+31
 
 Introdotta dal n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005 (RU 2004 5257).
 Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5257). Nuovo testo giusta il n. I dell’O
@@ -518,6 +526,8 @@ RS 510.411
 2009 6937 all. 4 n. II 2. RU 2011 1031 art. 31 cpv. 1]. Vedi ora l’O del 4 mar. 2011
 (RS 120.4).
 RS 732.143.3
+Introdotto dal n. 1 dell’all. 2 all’O del 14 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6493).
 
 7
 
@@ -525,13 +535,29 @@ RS 732.143.3
 
 Cancelleria federale e Dipartimenti federali
 
-nei settori dei sistemi d’arma, dei sistemi informatici, del materiale e delle costruzioni.31
+3 È l’istanza di ricorso per le decisioni mediche prese dall’Istituto di medicina aero-
+
+nautica.
+4 È competente per l’apprezzamento dell’idoneità medica degli alti ufficiali superiori
+
+nonché di altre persone, nella misura in cui un simile apprezzamento sia prescritto o
+previsto.
+
+Sezione 6: Aggruppamento armasuisse
+Art. 12
+
+Obiettivi e funzioni
+
+1 In quanto centro per i sistemi militari e civili, l’Aggruppamento armasuisse assicura
+
+all’esercito, al DDPS e a terzi, conformemente alle opzioni politiche, un approvvigionamento, tempestivo e fondato su principi economici, con prodotti e prestazioni
+nei settori dei sistemi d’arma, dei sistemi informatici, del materiale e delle costruzioni.32
 2 Per
 
 perseguire l’obiettivo di cui al capoverso 1, l’Aggruppamento armasuisse
 assume le funzioni seguenti:
-a.32 valuta beni e prestazioni per il DDPS, l’esercito e l’Amministrazione federale
-e li acquista giusta l’ordinanza del 22 novembre 200633 concernente l’organizzazione degli acquisti pubblici della Confederazione. Liquida i sistemi, il
+a.33 valuta beni e prestazioni per il DDPS, l’esercito e l’Amministrazione federale
+e li acquista giusta l’ordinanza del 22 novembre 200634 concernente l’organizzazione degli acquisti pubblici della Confederazione. Liquida i sistemi, il
 materiale e le costruzioni radiati dall’inventario militare;
 b.
 
@@ -547,7 +573,7 @@ d.
 offre, in quanto centro di competenza della Confederazione per le questioni
 topografiche, dati territoriali di riferimento.
 
-Art. 1334
+Art. 1335
 
 Unità amministrative subordinate e loro funzioni
 
@@ -562,7 +588,26 @@ messa fuori servizio nel rispettivo settore specialistico assegnato e offrono le
 proprie competenze ai responsabili dei sistemi nelle fasi di pianificazione,
 d’utilizzo e di messa fuori servizio;
 
+32
+33
+34
+35
+
+8
+
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5257).
+Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6405).
+RS 172.056.15
+Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6405).
+
+Organizzazione del DDPS
+
 b.
+
+172.214.1
 
 il settore di competenza Acquisti e cooperazioni:
 acquista beni e prestazioni nel settore specialistico assegnato per l’intera
@@ -573,38 +618,16 @@ c.
 
 il settore di competenza armasuisse Immobili:
 assume il ruolo di organo della costruzione e degli immobili per il portafoglio
-immobiliare del DDPS giusta l’ordinanza del 14 dicembre 1998 35 sulla
+immobiliare del DDPS giusta l’ordinanza del 14 dicembre 1998 36 sulla
 gestione immobiliare e la logistica della Confederazione;
 
 d.
-31
-32
-33
-34
-35
-
-8
 
 il settore di competenza Scienza e tecnologia:
-
-Nuovo testo giusta il n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005
-(RU 2004 5257).
-Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6405).
-RS 172.056.15
-Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6405).
-[RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. n. 1 5047 all. II 1,
-2004 305 all. II 2, 2005 481, 2006 5613 art. 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1.
-RU 2008 6279 art 42]. Vedi ora l’O del 5 dic. 2008 (RS 172.010.21).
-
-Organizzazione del DDPS
-
-172.214.1
-
 assicura il supporto tecnologico per armasuisse e, nell’ambito di reti e
 cooperazioni con partner svizzeri ed esteri, copre le esigenze del DDPS in
 campo scientifico e tecnologico;
+
 e.
 
 l’Ufficio federale di topografia (swisstopo):
@@ -635,9 +658,21 @@ contribuisce, unitamente ai suoi partner, a far fronte a detti eventi.
 della popolazione assume le funzioni seguenti:
 a.
 
+36
+
 individua le minacce e i pericoli per la popolazione, per le sue basi vitali e i
 beni culturali, sviluppa strategie e tecnologie atte a contrastarli e provvede
 alla ricerca e allo sviluppo necessari;
+
+[RU 1999 1167, 2000 1227 all. n. II 3, 2002 2047, 2003 4501 all. n. 1 5047 all. II 1,
+2004 305 all. II 2, 2005 481, 2006 5613 art. 30 cpv. 2 n. 2, 2007 2819 5957 all. 4 n. II 1.
+RU 2008 6279 art 42]. Vedi ora l’O del 5 dic. 2008 (RS 172.010.21).
+
+9
+
+172.214.1
+
+Cancelleria federale e Dipartimenti federali
 
 b.
 
@@ -657,17 +692,11 @@ d.
 sorveglia l’esecuzione da parte dei Cantoni delle prescrizioni federali concernenti la protezione civile e fornisce loro assistenza nell’istruzione e
 nell’impiego delle organizzazioni della protezione della popolazione;
 
-9
-
-172.214.1
-
-Cancelleria federale e Dipartimenti federali
-
-e.36 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
+e.37 rende possibile la diffusione di informazioni in situazioni straordinarie mettendo a disposizione le infrastrutture tecniche necessarie nel caso di mancato
 funzionamento dei mezzi civili ordinari.
 
 Sezione 8: Ufficio federale dello sport
-Art. 1537
+Art. 1538
 1 L’Ufficio federale dello sport è il centro nazionale di competenza della Confe-
 
 derazione per le questioni inerenti allo sport. Promuove, conformemente alle opzioni
@@ -677,8 +706,8 @@ sociali.
 2 Per perseguire tali obiettivi l’Ufficio federale dello sport assume in particolare le
 funzioni seguenti:
 
-36
 37
+38
 
 10
 
@@ -707,6 +736,14 @@ e.
 in collaborazione con le federazioni sportive nazionali promuove e sostiene lo
 sport giovanile di competizione e lo sport di punta nonché l’organizzazione di
 manifestazioni sportive internazionali in Svizzera;
+Nuovo testo giusta il n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5257).
+Nuovo testo giusta l’art. 82 n. 2 dell’O del 23 mag. 2012 sulla promozione dello sport, in
+vigore dal 1° ott. 2012 (RU 2012 3967).
+
+Organizzazione del DDPS
+
+172.214.1
 
 f.
 
@@ -738,14 +775,6 @@ acquista il materiale sportivo per la Confederazione;
 l.
 
 gestisce un centro di documentazione nel campo dello sport;
-Nuovo testo giusta il n. I dell’O del 10 dic. 2004, in vigore dal 1° gen. 2005
-(RU 2004 5257).
-Nuovo testo giusta l’art. 82 n. 2 dell’O del 23 mag. 2012 sulla promozione dello sport, in
-vigore dal 1° ott. 2012 (RU 2012 3967).
-
-Organizzazione del DDPS
-
-172.214.1
 
 m. fornisce prestazioni commerciali nel suo settore d’attività;
 n.
@@ -763,7 +792,7 @@ Art. 17
 
 Diritto previgente: abrogazione e modifica
 
-1 L’ordinanza del 13 dicembre 199938 sull’organizzazione del DDPS è abrogata.
+1 L’ordinanza del 13 dicembre 199939 sull’organizzazione del DDPS è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato.
 
 Art. 18
@@ -772,7 +801,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-38
+39
 
 [RU 2000 330, 2001 124 art. 12 cpv. 1, 2002 723 all. 2 n. 1 1453, 2003 237]
 
@@ -786,9 +815,9 @@ Allegato
 (art. 17 cpv. 2)
 
 Modifica del diritto vigente
-…39
+…40
 
-39
+40
 
 12
 
