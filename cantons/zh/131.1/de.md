@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/126210/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/126217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22579"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ vermehrt, so erfolgt sie durch Gesetz.
 schlüsse unterliegen der Genehmigung des Regierungsrates.
 2 Der Kantonsrat kann von sich aus die Vereinigung von Schulgemeinden mit der politischen Gemeinde oder mit anderen Schulgemeinden anordnen, wenn die besonderen Verhältnisse der Gemeinden die Vereinigung als zweckmässig erscheinen lassen.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 1
 
@@ -137,7 +137,7 @@ der Behörden stattzufinden habe.
 der Kantonsrat auf Antrag des Regierungsrates und auf Ersuchen der von Gemeindenamen
 Gemeinde.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 3
 
@@ -227,7 +227,7 @@ bürgerrecht
 2 Der Angehörige eines anderen Schweizer Kantons erwirbt das
 Kantonsbürgerrecht mit der Erteilung des Gemeindebürgerrechtes.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 5
 
@@ -317,11 +317,8 @@ oder von den Untersuchungsbehörden oder Gerichten angeordnet ist.
 Kraftloserklärung des erstausgestellten erteilt werden. Von einer
 Kraftloserklärung kann nach den Umständen des Falles mit Bewilligung des Statthalteramtes Umgang genommen werden, wenn sie als
 offenbar zwecklos erscheint.
-§ 29. 1 Ein Bürger kann vom Gemeinderat die Entlassung aus D. Entlassung
-dem Gemeindebürgerrecht verlangen, wenn er nicht in der Gemeinde
-wohnt und nachweist, dass er das Bürgerrecht einer andern Gemeinde
-des Kantons besitzt.23
-1. 7. 12 - 77
+
+1. 1. 13 - 79
 
 7
 
@@ -329,6 +326,12 @@ des Kantons besitzt.23
 
 Gemeindegesetz (GG)
 
+D. Entlassung
+
+§ 29. 1 Ein Bürger kann vom Gemeinderat die Entlassung aus
+dem Gemeindebürgerrecht verlangen, wenn er nicht in der Gemeinde
+wohnt und nachweist, dass er das Bürgerrecht einer andern Gemeinde
+des Kantons besitzt.23
 2 Die Entlassung aus dem Kantonsbürgerrecht erfolgt durch den
 Regierungsrat oder die von ihm als zuständig bezeichnete Direktion
 nach Anhören des Gemeinderates. Sie darf nur gewährt werden, wenn
@@ -341,16 +344,13 @@ E. Bürgerrecht
 von Ehefrau
 und Kindern
 
-§ 30. 1 Die Aufnahme des Ehemannes in das Bürgerrecht und die
-Entlassung daraus erstrecken sich ohne weiteres auch auf die Ehefrau
-und die unter seiner elterlichen Gewalt stehenden Kinder, sofern die
-zuständige Behörde nicht ausdrücklich anders beschliesst.
-2 Stehen die Kinder unter der elterlichen Gewalt ihrer Mutter, so
+§ 30.71 1 Die Aufnahme des Ehemannes in das Bürgerrecht und
+die Entlassung daraus erstrecken sich ohne Weiteres auch auf die Ehefrau und die unter seiner elterlichen Sorge stehenden Kinder, sofern
+die zuständige Behörde nicht ausdrücklich anders beschliesst.
+2 Stehen die Kinder unter der elterlichen Sorge ihrer Mutter, so
 erstrecken sich die Aufnahme der Mutter in das Bürgerrecht und die
-Entlassung daraus ohne weiteres auch auf die Kinder, sofern die
+Entlassung daraus ohne Weiteres auch auf die Kinder, sofern die
 zuständige Behörde nicht ausdrücklich anders beschliesst.
-3 Für Unmündige und entmündigte Personen, die unter Vormundschaft stehen, bleiben die Bestimmungen des Schweizerischen Zivilgesetzbuches über die Mitwirkung der vormundschaftlichen Behörden
-beim Erwerb des Bürgerrechtes und beim Verzicht darauf vorbehalten.
 
 F. Verfahren
 
@@ -412,7 +412,7 @@ wenn sie sich zum Aufenthalt meldet.
 4 Kommt eine Person ihrer Melde- und Auskunftspflicht nicht nach,
 kann die Gemeinde beim Arbeitgeber Auskünfte einholen.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 9
 
@@ -500,7 +500,7 @@ tümern und
 a. der Gemeinde die Angaben zu machen, die für die Vergabe der Liegenschaftsamtlichen Wohnungsnummern und für die Nachführung des GWR verwaltungen
 erforderlich sind,
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 11
 
@@ -588,7 +588,7 @@ für Statistik
 die zentrale Informatik- und Kommunikationsplattform des Bundes
 (Sedex) an.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 13
 
@@ -674,7 +674,7 @@ dass sie nicht mit dem Sonntag-Vormittagsgottesdienst zusammenfällt.
 nahme an allen oder einzelnen Gemeindeversammlungen verpflichten
 oder die Gemeindevorsteherschaft ermächtigen, die Teilnahme an einzelnen Gemeindeversammlungen unter Androhung einer Ordnungsbusse obligatorisch zu erklären.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 15
 
@@ -774,7 +774,7 @@ Abstimmung
 mungsfolge bekannt.
 2 Die Abstimmung erfolgt offen, sofern nicht ein Viertel der anwesenden Stimmberechtigten die geheime Abstimmung verlangt.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 17
 
@@ -875,7 +875,7 @@ Rechte5.
 Gegenstand der Gemeindeverwaltung von allgemeinem Interesse eine
 Anfrage an die Gemeindevorsteherschaft zu richten.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 19
 
@@ -964,7 +964,7 @@ Urkunden usw. Aufschluss zu geben hat, von sämtlichen mitwirkenden
 Personen zu unterzeichnen und im Archiv des Bezirksrates und bei der
 betreffenden Amtsstelle aufzubewahren ist.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 21
 
@@ -1059,7 +1059,7 @@ lichung kann sich auf die Bezeichnung des Beschlusses und die Fristansetzung bes
 Gemeinderatskanzlei aufliegt.
 § 68 b.29 Die Gemeindevorsteherschaft sorgt innert angemessener 6. Information
 Frist für eine geeignete Veröffentlichung ihrer Beschlüsse von öffentlichem Interesse und informiert die Bevölkerung über wesentliche Gemeindeangelegenheiten.
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 23
 
@@ -1090,7 +1090,7 @@ unterliegen der gleichen Schweigepflicht.
 VI. Arbeitsverhältnis
 
 § 72.52 1 Das Arbeitsverhältnis des Personals von Gemeinden,
-Zweckverbänden und selbstständigen Anstalten ist öffentlichrechtlich.
+Zweckverbänden und selbstständigen Anstalten ist öffentlich-rechtlich.
 2 Soweit die Gemeinden keine eigenen Vorschriften erlassen, sind
 die Bestimmungen des Personalgesetzes und seiner Ausführungserlasse sinngemäss anwendbar.
 3 Bei der Übertragung von Gemeindeaufgaben an einen Zweckverband oder eine selbstständige Anstalt gehen damit verbundene
@@ -1116,13 +1116,15 @@ gesamten Ortspolizei zu. Er sorgt für die Aufrechterhaltung der öffentlichen R
 Eigentum gegen Schädigungen und Gefahren jeder Art und trifft alle
 Vorkehren für die richtige Erfüllung der Aufgaben der Ortspolizei auf
 allen Verwaltungsgebieten.
-2 Die Gemeinde erlässt zu diesem Zwecke eine Polizeiverordnung.
 
 24
 
 Gemeindegesetz (GG)
+2
 
 131.1
+
+Die Gemeinde erlässt zu diesem Zwecke eine Polizeiverordnung.
 
 §§ 75−77.28
 § 78. 1 Die in der Gemeinde verbürgerten Mitglieder des Ge- II. Bürgerliche
@@ -1158,7 +1160,7 @@ Beratungsgegenstände ausgeschlossen werden.53
 § 82. 1 Die besonderen Aufgaben der Schulpflege werden durch 2. Befugnisse
 die Gesetzgebung über das Schulwesen bestimmt.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 25
 
@@ -1240,7 +1242,7 @@ in der Regel nur zulässig, wenn die auf dem Gebiet der politischen
 Gemeinde bestehenden Schul- und Zivilgemeinden63 gänzlich mit der
 politischen Gemeinde verschmolzen werden. Vermag die politische
 Gemeinde diese Voraussetzungen nicht zu erfüllen, so kann der Regierungsrat eine Ausnahme bewilligen.
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 27
 
@@ -1341,7 +1343,7 @@ Sache.
 2 Bei Abstimmungen nach Abs. 1 lit. b–d richtet sich das Verfahren
 nach den Vorschriften des GPR5 über die gleichzeitige Abstimmung
 über zwei einander ausschliessende Vorlagen.62
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 29
 
@@ -1423,7 +1425,7 @@ wichtigen Gründen kann die Öffentlichkeit der Verhandlungen aufgehoben werden.
 Grossen Gemeinderates nichts anderes bestimmt ist, gelten für die I. Im
 Wahlen und Abstimmungen die entsprechenden Vorschriften für die Allgemeinen
 Gemeindeversammlung.
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 31
 
@@ -1514,7 +1516,7 @@ waltungsstrafen sowie die Befugnis zur direkten Antragstellung bei
 den Oberbehörden und bei den Gerichten verleihen.
 2 Gegen Anordnungen dieser Beamten ist der Rekurs zulässig.40
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 33
 
@@ -1594,7 +1596,7 @@ kein erheblicher Entscheidungsspielraum bleibt.
 § 122.30 Der Gemeindesteuerfuss wird zusammen mit dem Vor- E. Steuerfussfestsetzung
 anschlag festgesetzt.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 35
 
@@ -1689,7 +1691,7 @@ anschlag. Sie wird ergänzt durch
 1. die Bilanz mit einer Aufstellung über die einzelnen Vermögenswerte und Schulden,
 2. die Sonderrechnungen gemäss §§ 126−129.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 37
 
@@ -1772,7 +1774,7 @@ Beschluss selbst fassen. Der Bezirksrat kann die Gemeinde zur Anhebung der Veran
 pflichtwidrigen Verhalten einzelner Organe Anzeige zu machen, sofern
 der Mangel nicht von der Gemeindebehörde selbst abgestellt wird.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 39
 
@@ -1867,7 +1869,7 @@ gemäss Verwaltungsrechtspflegegesetz7 erhoben werden.
 § 153.26 Abweichende Bestimmungen über besondere Gegen- IV. Sonderregelung
 stände und Zuständigkeiten bleiben vorbehalten.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 41
 
@@ -1952,7 +1954,7 @@ Gemeinden
 der Gesetzmässigkeit, des Haushaltsgleichgewichts, der Sparsamkeit, der Wirtschaftlichkeit, der Verursacherfinanzierung und nach
 dem Verbot der Zweckbindung von Hauptsteuern.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 43
 
@@ -2050,7 +2052,7 @@ d. die Verwaltungsrechnung setzt sich zusammen aus der Laufenden Rechnung und de
 Ertrag einer Rechnungsperiode. Diese verändern das Eigenkapital Rechnung
 oder den Bilanzfehlbetrag.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 45
 
@@ -2137,7 +2139,7 @@ Vorschriften den externen Voranschlag betreffen.
 Gesetzes
 rungsbeschlusses des Kantonsrates folgenden Tag in Kraft2.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 47
 
@@ -2147,7 +2149,7 @@ Gemeindegesetz (GG)
 
 Anhang:
 Verzeichnis der Gemeinden des Kantons Zürich
-Stand 1. Januar 2012
+Stand 1. Januar 2013
 
 Die politischen Gemeinden19
 
@@ -2302,7 +2304,7 @@ Dachsen
 Dorf
 Feuerthalen
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 49
 
@@ -2450,7 +2452,7 @@ Thalwil
 Bezirk Horgen
 Hütten
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 51
 
@@ -2587,7 +2589,7 @@ Rickenbach
 Schlatt
 Turbenthal
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 Elgg
 Elsau-Schlatt
@@ -2725,7 +2727,7 @@ Stadel
 Steinmaur
 Weiach
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 55
 
@@ -2803,7 +2805,7 @@ diesen Pflichten nicht nach, kann die Gemeinde die Wohnung auf Kosten des Grunde
 nummerieren.
 3 Die Pflichten nach Abs. 1 gelten auch für die Bewohner von Wohnungen.
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 57
 
@@ -2853,6 +2855,7 @@ Kraft seit 1. Januar 1986 (OS 49, 165).
 28 Aufgehoben durch G vom 23. September 1984 (OS 49, 155). In Kraft seit
 1. Januar 1986 (OS 49, 165).
 29 Eingefügt durch G vom 23. September 1984 (OS 49, 155). In Kraft seit 1. Januar 1986 (OS 49, 165).
+30 Fassung gemäss G vom 23. September 1984 (OS 49, 155). In Kraft seit 1. Januar 1986 (OS 49, 165).
 2
 
 58
@@ -2861,10 +2864,9 @@ Gemeindegesetz (GG)
 
 131.1
 
-30
+31
 
-Fassung gemäss G vom 23. September 1984 (OS 49, 155). In Kraft seit 1. Januar 1986 (OS 49, 165).
-31 Fassung gemäss G über die Bezirksverwaltung vom 10. März 1985 (OS 49,
+Fassung gemäss G über die Bezirksverwaltung vom 10. März 1985 (OS 49,
 363). In Kraft seit 1. Juli 1985 (OS 49, 369).
 32 Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
 seit 1. Januar 1991 (OS 51, 350).
@@ -2906,19 +2908,19 @@ seit 1. Januar 2002 (OS 57, 93).
 seit 1. April 2005 (OS 60, 67).
 51 Eingefügt durch G über selbstständige Gemeindeanstalten vom 25. Oktober
 2004 (OS 60, 71; ABl 2003, 2219). In Kraft seit 1. April 2005 (OS 60, 73).
+52 Fassung gemäss G über selbstständige Gemeindeanstalten vom 25. Oktober
+2004 (OS 60, 71; ABl 2003, 2219). In Kraft seit 1. April 2005 (OS 60, 73).
 
-1. 7. 12 - 77
+1. 1. 13 - 79
 
 59
 
 131.1
-52
+53
 
 Gemeindegesetz (GG)
 
-Fassung gemäss G über selbstständige Gemeindeanstalten vom 25. Oktober
-2004 (OS 60, 71; ABl 2003, 2219). In Kraft seit 1. April 2005 (OS 60, 73).
-53 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
+Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
 412). In Kraft seit 21. August 2006 (OS 61, 219).
 54 Eingefügt durch G vom 7. Mai 2007 (OS 62, 418; ABl 2006, 1239). In Kraft seit
 1. Januar 2008.
@@ -2956,5 +2958,7 @@ In Kraft seit 1. Januar 2011.
 2009, 172). In Kraft seit 1. Januar 2012.
 70 Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011
 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+71 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
+vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 
 60
