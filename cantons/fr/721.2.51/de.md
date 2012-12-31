@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.2.51"
 title: "Reglement betreffend das Naturschutzgebiet des Vanil-Noir"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28558/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6062"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Reglement
 vom 11. Januar 1983
 
 betreffend das Naturschutzgebiet des Vanil-Noir
-
 Einleitung
 Die Gegend des Vanil-Noir ist wegen ihrer landschaftlichen Schönheit und
 wegen ihrer sehr reichen Fauna und Flora ästhetisch und wissenschaftlich
@@ -39,9 +38,7 @@ Naturschutzgebietes und das entsprechende Reglement.
 
 Reglement
 Art. 1
-1
-
-Das «Naturschutzgebiet Vanil-Noir» umfasst die Gebiete, die sich
+1 Das «Naturschutzgebiet Vanil-Noir» umfasst die Gebiete, die sich
 innerhalb der zwei auf dem beiliegenden Plan eingezeichneten Perimeter
 befinden. 1)
 2 Es umfasst die Besitzungen von Pro Natura und jene Gebiete, auf denen
@@ -51,11 +48,9 @@ des Grundbuchs:
 
 Naturschutzgebiet des Vanil-Noir – R
 
-–
-
-–
-
 721.2.51
+
+–
 
 Gemeinde Charmey:
 Eigentum: 32b, 33, 51, 52, 676, 677, 683, 764, 765, 766, 767, 1488,
@@ -63,6 +58,9 @@ Eigentum: 32b, 33, 51, 52, 676, 677, 683, 764, 765, 766, 767, 1488,
 Dienstbarkeiten: 29, 30, 31, 32a, 34, 505, 506, 507a, 507b, 559, 560,
 674, 675, 678, 679, 680, 681, 682, 684, 685, 768, 769, 770, 771aa,
 771ab.
+
+–
+
 Gemeinde Grandvillard:
 Eigentum: 529, 618, 653, 697, 698, 699a, 699b, 700, 709, 710a, 710b.
 1) Weder in der BDLF noch in der SGF veröffentlicht.
@@ -126,10 +124,9 @@ Die Aufsicht über das Schutzgebiet ist in Artikel 9 des Beschlusses vom
 12. März 1973 über den Schutz der freiburgischen Fauna und Flora
 geregelt.
 Art. 9
-1 Wer gegen ein Verbot nach den Artikeln 2, 4, 5 und 6 verstösst, wird mit
-
-Busse bestraft. Die Strafe wird vom Oberamtmann nach dem Justizgesetz
-ausgesprochen.
+1 Wer gegen ein Verbot nach den Artikeln 2 und 4–6 verstösst, wird mit
+Busse bestraft. Zuwiderhandlungen werden nach dem Justizgesetz verfolgt
+und beurteilt.
 2 Die Strafbestimmungen des Bundesgesetzes über den Natur- und
 Heimatschutz bleiben vorbehalten.
 Art. 10
@@ -144,10 +141,12 @@ Naturschutzgebiet des Vanil-Noir – R
 
 Art. 11
 1 Dieses Reglement tritt mit seiner Genehmigung in Kraft.
-2
 
 Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+2
+
 ———————
 
 Genehmigung
