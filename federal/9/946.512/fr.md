@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Ordonnance du 17 juin 1996 sur le système suisse d'accréditation et la désignation de laboratoires d'essais et d'organismes d'évaluation de la conformité, d'enregistrement et d'homologation (Ordonnance sur l'accréditation et la désignation, OAccD)"
 short: "OAccD"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20120601-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le système suisse d’accréditation et la désignation
 de laboratoires d’essais et d’organismes d’évaluation
 de la conformité, d’enregistrement et d’homologation
 (Ordonnance sur l’accréditation et la désignation, OAccD)
-du 17 juin 1996 (Etat le 1er juin 2012)
+du 17 juin 1996 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 10, 15 et 16 de la loi fédérale du 6 octobre 1995 sur les entraves
@@ -295,7 +295,6 @@ du SAS délivre ou refuse l’accréditation.18
 3 L’octroi de l’accréditation peut être assorti de charges ou de conditions. Lorsqu’un
 organisme accrédité exploite plusieurs centres, la décision d’accréditation définit
 leurs domaines de compétences.20
-
 4 A titre de confirmation, le requérant reçoit un document d’accréditation qui con-
 
 tient notamment le nom et l’adresse de l’organisme accrédité ainsi que le domaine et
@@ -303,6 +302,17 @@ la durée de l’accréditation. Si l’accréditation porte sur la compétence 
 d’appliquer des prescriptions spécifiques, celles-ci devront figurer dans le document
 d’accréditation.
 
+Section 8
+
+Effet de l’accréditation
+
+Art. 15
+
+Durée de l’accréditation
+
+L’accréditation est octroyée pour une durée limitée qui n’excède pas cinq ans. Sur
+demande, et après réévaluation, elle peut être prolongée pour une durée maximum de
+cinq ans.
 16
 17
 18
@@ -322,21 +332,9 @@ Nouvelle teneur selon le ch. II de l'O du 7 nov. 2007, en vigueur depuis le 1er 
 5
 
 946.512
+Art. 16
 
 Commerce extérieur
-
-Section 8
-
-Effet de l’accréditation
-
-Art. 15
-
-Durée de l’accréditation
-
-L’accréditation est octroyée pour une durée limitée qui n’excède pas cinq ans. Sur
-demande, et après réévaluation, elle peut être prolongée pour une durée maximum de
-cinq ans.
-Art. 16
 
 Droits des organismes accrédités
 
@@ -383,19 +381,25 @@ nisme accrédité ne satisfait plus aux conditions d’accréditation, le SAS pe
 temps procéder à des examens.
 2 Les art. 11 et 12 s’appliquent par analogie.
 
-6
-
-Accréditation et désignation
-
 Art. 2021
-
-946.512
 
 Adaptation des documents d’accréditation
 
 Si le statut juridique ou la situation d’un organisme accrédité subissent une modification sans influence sur le personnel, les installations ou l’organisation, le chef du
 SAS peut adapter les documents d’accréditation sur demande.
+
+21
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+
+Accréditation et désignation
+
 Art. 21
+
+946.512
 
 Suspension et révocation de l’accréditation
 
@@ -420,9 +424,6 @@ Information
 Art. 23
 1 Sur demande, le SAS fournit des renseignements sur:
 
-21
-22
-
 a.
 
 les principes, les conditions à remplir, la procédure, les émoluments et les effets de l’accréditation;
@@ -436,17 +437,6 @@ c.
 les adresses des organismes étrangers d’accréditation avec lesquels le SAS a
 conclu des arrangements.
 
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-
-7
-
-946.512
-
-Commerce extérieur
-
 2 Le SAS tient à jour un registre des organismes accrédités en Suisse dans lequel
 
 sont indiqués le nom, l’adresse et les personnes responsables ainsi que la durée et le
@@ -459,6 +449,18 @@ Section 1
 Principe
 Art. 24
 1 La désignation et ses effets sont régis par l’accord international applicable.
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+
+7
+
+946.512
+
+Commerce extérieur
+
 2 Pour autant que l’accord international n’en dispose pas autrement:
 
 a.23 les art. 29, 31, al. 2, 33, al. 1 et 3, et 34 à 36 et 38 s’appliquent aux organismes qui, en vertu d’autres règlements, sont habilités à exercer des fonctions
@@ -485,23 +487,6 @@ une présomption de conformité aux conditions de désignation dans le domaine d
 satisfaire aux conditions de l’annexe 5, sauf disposition contraire d’un autre acte.24
 4 Il n’existe pas de droit à la désignation.25
 
-23
-24
-25
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
-(RO 2012 2887).
-Introduit par le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 2140).
-
-Accréditation et désignation
-
-946.512
-
 Section 3
 Demande de désignation et exigences applicables à
 l’autorité de désignation26
@@ -515,7 +500,31 @@ le domaine concerné (autorité de désignation).
 2 Si la demande relève de la compétence de plusieurs autorités fédérales, celles-ci se
 
 concertent et désignent l’autorité principalement responsable de la demande.
+
+23
+24
+25
+26
+27
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2887).
+Introduit par le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 2140).
+Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2887).
+Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2887).
+
+Accréditation et désignation
+
 Art. 26a28
+
+946.512
 
 Exigences applicables à l’autorité de désignation
 
@@ -544,30 +553,7 @@ dans l’accord international.
 2 Lors du traitement de la demande, elle collabore avec le SAS si, pour l’évaluation
 
 de la compétence de l’organisme, il est fait référence à l’accréditation.30
-
-26
-27
-28
-29
-30
-
-Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
-(RO 2012 2887).
-Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
-(RO 2012 2887).
-Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
-(RO 2012 2887).
-Nouvelle dénomination selon l’art. 21 ch. 22 de l’O du 17 nov. 1999, en vigueur depuis le
-1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le texte.
-Introduit par le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-
-9
-
-946.512
 Art. 2931
-
-Commerce extérieur
 
 Transmission de la demande
 
@@ -583,7 +569,30 @@ Rejet de la demande
 
 Si le requérant ne remplit pas les conditions visée à l’art. 25, l’autorité de désignation prononce le rejet de la demande, après avoir consulté le SECO.
 
+28
+29
+30
+31
+32
+
+Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2887).
+Nouvelle dénomination selon l’art. 21 ch. 22 de l’O du 17 nov. 1999, en vigueur depuis le
+1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette mod. dans tout le texte.
+Introduit par le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+
+9
+
+946.512
+
 Section 533
+
+Commerce extérieur
 
 Décision
 
@@ -617,23 +626,6 @@ réfère à l’accréditation.
 2 Les organismes désignés annoncent spontanément et sans délai à l’autorité de dési-
 
 gnation toute modification concernant les conditions de désignation.
-31
-32
-33
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-
-Accréditation et désignation
-
-946.512
-
 3 L’autorité de désignation a le droit de procéder en tout temps à des contrôles si des
 
 indices portent à croire qu’un organisme désigné ne satisfait plus aux conditions de
@@ -652,6 +644,18 @@ charges ou interdire à l’organisme désigné d’exercer son activité jusqu�
 remédie aux manquements constatés.
 1bis Sur demande de l’organisme désigné, l’autorité de désignation retire la désignation si l’organisme désigné renonce à la désignation. Elle en informe immédiatement
 le SAS et le SECO.34
+
+33
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+
+Accréditation et désignation
+
+946.512
+
 2 L’autorité de désignation agit en accord avec le SECO. Elle collabore avec le SAS
 si pour l’évaluation de la compétence de l’organisme, la désignation se réfère à l’accréditation.
 3 Le SECO transmet la décision à l’instance compétente en vertu de l’accord international.
@@ -682,20 +686,6 @@ Etablissement de l’attestation de conformité
 
 lorsque son produit remplit les conditions fixées dans les exigences essentielles ou
 dans les normes harmonisées ou spécifications techniques correspondantes.
-34
-35
-
-Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
-(RO 2012 2887).
-Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
-(RO 2012 2887).
-
-11
-
-946.512
-
-Commerce extérieur
-
 2 Dans le cas où son produit ne remplit pas les exigences visées à l’al. 1, l’organisme
 
 désigné exige du client des mesures correctives.
@@ -710,7 +700,24 @@ cadre de la surveillance, il conclut que le produit du client ne remplit pas les
 3 Il informe l’autorité de désignation de tout suspension ou retrait d’une attestation
 
 de conformité.
+
+34
+35
+36
+
+Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2887).
+Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2887).
+Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2887).
+
+11
+
+946.512
 Art. 34c37
+
+Commerce extérieur
 
 Recours à des tiers
 
@@ -744,21 +751,6 @@ Emoluments
 
 L’organisme supporte les coûts qu’il engendre dans le cadre des procédures prévues
 dans la présente ordonnance. Les émoluments perçus à cet effet sont fixés sur la base
-
-36
-37
-
-12
-
-Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
-(RO 2012 2887).
-Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
-(RO 2012 2887).
-
-Accréditation et désignation
-
-946.512
-
 des prescriptions applicables par les autorités compétentes dans le cadre des procédures correspondantes.38
 Art. 38
 
@@ -772,6 +764,26 @@ suisses accrédités ou susceptibles de l’être.40
 2 Le SECO, en accord avec l’autorité de désignation, peut délivrer aux organismes
 
 étrangers compétents l’autorisation, au sens de l’art. 271, al. 1, du code pénal,
+
+37
+38
+39
+40
+
+12
+
+Introduit par le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
+(RO 2012 2887).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4323).
+RS 311.0
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+
+Accréditation et désignation
+
+946.512
+
 d’évaluer l’autorité de désignation ou des organismes suisses désignés ou susceptibles de l’être.41
 3 L’autorisation peut être assortie de charges et de conditions et elle est en tout temps
 
@@ -789,13 +801,6 @@ en matière d’évaluation de la conformité
 1 Le SECO désigne et conduit la délégation suisse auprès des organes des accords
 
 suivants:
-
-38
-39
-40
-41
-42
-
 a.
 
 Accord du 3 décembre 1998 entre la Confédération suisse et le Canada sur la
@@ -810,21 +815,6 @@ c.
 
 Annexe I de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier
 1960 instituant l’Association européenne de libre-échange (AELE).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4323).
-RS 311.0
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er juin 2002
-(RO 2002 2140).
-
-13
-
-946.512
-
-Commerce extérieur
 
 2 En accord avec les autorités concernées, le SECO peut consentir aux décisions
 
@@ -848,18 +838,39 @@ Art. 4043
 
 Modification des annexes
 
-En accord avec les autres départements concernés, le DFE peut adapter les annexes à
+En accord avec les autres départements concernés, le Département fédéral de
+l’économie, de la formation et de la recherche44 peut adapter les annexes à
 l’évolution internationale.
+
+41
+42
+43
+44
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2002, en vigueur depuis le 1er juin 2002
+(RO 2002 2140).
+Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 1089).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+13
+
+946.512
 Art. 41
+
+Commerce extérieur
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 30 octobre 199144 sur le système suisse d’accréditation est abrogée.
+L’ordonnance du 30 octobre 199145 sur le système suisse d’accréditation est abrogée.
 Art. 42
 
 Dispositions transitoires
 
-1 Les accréditations octroyées en vertu de l’ordonnance du 30 octobre 199145
+1 Les accréditations octroyées en vertu de l’ordonnance du 30 octobre 199146
 
 sur le
 système suisse d’accréditation, demeurent valables conformément aux dispositions
@@ -876,14 +887,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1996.
 
-43
-44
 45
+46
 
 14
 
-Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1er avril 2006
-(RO 2006 1089).
 [RO 1991 2317]
 [RO 1991 2317]
 
@@ -891,17 +899,17 @@ Nouvelle teneur selon le ch. I de l’O du 10 mars 2006, en vigueur depuis le 1e
 
 Accréditation et désignation
 
-Annexe 146
+Annexe 147
 (art. 5, al. 2, et art. 9)
 
 Critères internationaux pertinents auxquels doit répondre
-le Service d’accréditation suisse47
+le Service d’accréditation suisse48
 Evaluation de la conformité – Exigences générales pour les organes d’accréditation
 procédant à l’accréditation des organes d’évaluation de la conformité: ISO/CEI
 17011.
 
-46
 47
+48
 
 Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
 (RO 2012 2887).
@@ -914,14 +922,14 @@ normalisation (SNV), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 
 Commerce extérieur
 
-Annexe 248
+Annexe 249
 (art. 7, al. 1)
 
 Critères internationaux applicables aux aux organismes
-d’évaluation de la conformité49
+d’évaluation de la conformité50
 
-48
 49
+50
 
 16
 
@@ -975,9 +983,9 @@ normalisation (SNV), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 Accréditation et désignation
 
 946.512
-Annexe 350
+Annexe 351
 
-50
+51
 
 Abrogée par le ch. II al. 2 de l’O du 29 mai 2002, avec effet au 1er juin 2002
 (RO 2002 2140).
@@ -997,7 +1005,7 @@ Annexe 4
 
 Accréditation et désignation
 
-Annexe 551
+Annexe 552
 (art. 25, al. 3)
 
 Conditions pour la désignation d’organismes d’évaluation
@@ -1043,7 +1051,7 @@ Lorsqu’un organisme désigné confie des travaux spécifiques à un sous-trait
 sectorielle relative aux produits et ces conditions. L’organisme désigné tient
 à la disposition des organes de contrôle compétents les documents relatifs à
 
-51
+52
 
 Introduite par le ch. II al. 3 de l’O du 29 mai 2002 (RO 2002 2140). Mise à jour selon le
 ch. II de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012 (RO 2012 2887).
