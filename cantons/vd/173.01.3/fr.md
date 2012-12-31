@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/120469/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/120476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "pdf"
 ---
@@ -136,8 +136,8 @@ Elle intervient d'office ou sur dénonciation.
 
 3
 
-Elle peut en outre suspendre provisoirement un agent d'affaires breveté, sous réserve des compétences de la Chambre des
-agents d'affaires brevetés (art.63LPAg B).
+…
+
 Art. 10
 Organisation et procédure
 1
@@ -385,7 +385,9 @@ Au vu du rapport de la commission d'examens, elle accorde ou refuse les brevets 
 l'alinéa 1 (art. 29, al. 1 LPAv, art. 15 LPAg, art. 6 du règlement concernant les représentants professionnels autorisés
 conformément à l'article 27, alinéa 2 LP).
 Art. 36
-Avocats et agents d'affaires brevetés
+
+Avocats, agents d'affaires brevetés et représentants autorisés conformément à l'article 27, alinéa 2,
+LP
 1
 La Cour administrative :
 a.
@@ -398,29 +400,30 @@ g.
 h.
 i.
 
-statue sur les requêtes d'inscription au tableau des avocats stagiaires (art. 17ss LPAv A), au tableau des agents
-d'affaires brevetés (art. 22 LPAg B) et au tableau des représentants autorisés conformément à l'article 27,
-alinéa 2 LP C(art. 7 du règlement sur les représentants professionnels autorisés) ;
-accorde l'autorisation préalable concernant les modalités du stage (art. 21, al. 2 LPAv) et statue sur les
-demandes d'admission aux examens (art. 26, al. 2bis à 4 LPAv) ;
-dresse la liste des organisations reconnues d'utilité publique (art. 31, al.2 LPAv) ;
-agrée les employés d'agents d'affaires brevetés (art. 37ss LPAg) ;
-suspend un agent d'affaires breveté ou lui retire l'autorisation de pratiquer (art. 29 à 31, 44 LPAg) ;
-pourvoit à la suppléance des agents d'affaires brevetés (art. 34ss LPAg) ;
-délie du secret professionnel un avocat ou un agent d'affaires breveté (art. 321, ch. 2 CP D) ;
+statue sur les requêtes d'inscription au tableau des avocats stagiaires (art. 17 ss LPAv ) et au tableau des
+représentants autorisés conformément à l'article 27, alinéa 2, LP (art. 7 du règlement sur les représentants
+professionnels autorisés) ;
+accorde l'autorisation préalable concernant les modalités du stage (art.21, al.2 LPAv) et statue sur les demandes
+d'admission aux examens (art.26, al.2bis à 4 LPAv) ;
+dresse la liste des organisations reconnues d'utilité publique (art.31, al.2LPAv) ;
+fait publier dans la Feuille des avis officiels les décisions mentionnées à l'article 11a LPAg ;
+suspend un représentant autorisé conformément à l'article 27, alinéa 2, LP qui a obtenu un sursis concordataire,
+même provisoire ou le radie du tableau lorsque l'une des conditions de l'article 30 LPAg est remplie
+(art. 9 al. 3 du règlement sur les représentants professionnels autorisés) ;
+...
+délie du secret professionnel un avocat (art. 321, ch. 2 CP) ou un représentant autorisé conformément à
+l'article 27, alinéa 2 LP (art. 11 al. 2 du règlement sur les représentants professionnels autorisés) ;
 fixe les indemnités allouées aux membres de la Chambre des avocats (art. 16, al. 2 LPAv) ;
-statue dans le cadre de la procédure d'appel à la garantie des agents d'affaires brevetés (art. 45, al. 2 et 46,
-al. 2 LPAg et 4 et suivants du règlement concernant la garantie des agents d'affaires brevetés E).
-
-Art. 37
-Promesses solennelles
-1
-La Cour administrative reçoit les promesses solennelles :
+...
 
 173.01.3
 
 Organisation judiciaire
 
+Art. 37
+Promesses solennelles
+1
+La Cour administrative reçoit les promesses solennelles :
 a.
 b.
 
@@ -533,12 +536,12 @@ Art. 45
 Coordination
 1
 Le secrétaire général coordonne les activités des offices judiciaires afin d'en harmoniser les pratiques.
+
+173.01.3
 2
 
 Il réunit périodiquement les chefs d'office pour la communication et le partage d'informations et pour la recherche
 commune d'améliorations de méthodes et de pratiques.
-
-173.01.3
 Art. 46
 Contrôle
 1
@@ -632,13 +635,13 @@ f) Formation
 Art. 58
 1
 Le secrétaire général met en œuvre les plans de formation définis par la Cour administrative.
-2
-
-Il se prononce sur les requêtes particulières.
 
 173.01.3
 
 Organisation judiciaire
+2
+
+Il se prononce sur les requêtes particulières.
 
 Art. 59
 Infrastructure
@@ -666,7 +669,7 @@ b. des magistrats et collaborateurs de l'ordre judiciaire, ainsi que des experts
 c. des avocats, des avocats-conseils et des stagiaires ;
 d. des agents d'affaires brevetés et des représentants autorisés conformément à l'article 27 LP A ;
 e. des porteurs du certificat de capacité pour l'exercice de la profession d'agent d'affaires breveté ;
-f. des employés agréés d'agents d'affaires brevetés.
+f. des stagiaires d'un agent d'affaires breveté.
 2
 Il tient à jour les registres prescrits par la loi sur la profession d'avocat Bet la loi sur la profession d'agent d'affaires breveté
 C.
@@ -1296,67 +1299,67 @@ lien vers acte en vigueur
 Règlement d'administration de l'ordre judiciaire (RAOJ)
 du 13.11.2007
 Préambule
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
-Comm. B : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 173.31)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
+Comm. B : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 173.31)
 
 Art. 1
 
 lien vers article
 
-Comm. A : Règlement organique du 07.07.1992 du Tribunal cantonal ( RSV 173.31.1)
-Comm. B : Règlement du 13.06.2006 de l’ordre judiciaire sur l’information ( RSV 170.21.2)
+Comm. A : Règlement organique du 07.07.1992 du Tribunal cantonal (RSV 173.31.1)
+Comm. B : Règlement du 13.06.2006 de l’ordre judiciaire sur l’information (RSV 170.21.2)
 
 Art. 2
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 5
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 9
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
-Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
+Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
 
 Art. 10
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 19
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 21
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 Comm. B : Loi du 16.12.2009 sur la juridiction en matière de bail ( RSV 173.655)
 Comm. C : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-Comm. D : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés ( RSV 179.11)
+Comm. D : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (RSV 179.11)
 
 Art. 22
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 en vigueur
 
@@ -1364,13 +1367,13 @@ Art. 24
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 25
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 26
 
@@ -1378,27 +1381,27 @@ lien vers article
 
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 Comm. B : Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
+poursuite pour dettes et la faillite (RSV 280.05)
 
 Art. 27
 
 lien vers article
 
 Comm. A : Loi du 02.02.2010 d'introduction de la loi fédérale du 20.03.2009 sur la procédure applicable
-aux mineurs ( RSV 312.05)
+aux mineurs (RSV 312.05)
 
 Art. 30
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 31
 
 lien vers article
 
-Comm. A : Règlement du 13.06.2006 de l’ordre judiciaire sur l’information ( RSV 170.21.2)
-Comm. B : Loi du 24.09.2002 sur l'information ( RSV 170.21)
+Comm. A : Règlement du 13.06.2006 de l’ordre judiciaire sur l’information (RSV 170.21.2)
+Comm. B : Loi du 24.09.2002 sur l'information (RSV 170.21)
 
 Art. 32
 
@@ -1411,25 +1414,25 @@ Art. 33
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 34
 
 lien vers article
 
-Comm. A : Règlement du 13.06.2006 de l’ordre judiciaire sur l’information ( RSV 170.21.2)
+Comm. A : Règlement du 13.06.2006 de l’ordre judiciaire sur l’information (RSV 170.21.2)
 
 Art. 35
 
 lien vers article
 
 Comm. A : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés ( RSV 179.11)
+Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (RSV 179.11)
 Comm. C : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
+poursuite pour dettes et la faillite (RSV 280.05)
 Comm. D : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 Comm. E : Règlement du 15.07.1997 concernant les représentants
-conformément à l'article 27, alinéa 2, LP ( RSV 280.07.1)
+conformément à l'article 27, alinéa 2, LP (RSV 280.07.1)
 
 Art. 36
 
@@ -1441,21 +1444,29 @@ professionnels
 
 autorisés
 
-Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés ( RSV 179.11)
+Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (RSV 179.11)
 Comm. C : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 Comm. D : Code pénal suisse du 21.12.1937 (RS 311.0)
-Comm. E : Règlement du 24.06.2003 concernant la garantie des agents d'aﬀaires brevetés ( RSV
-179.11.2)
+Comm. E : Règlement du 24.06.2003 concernant la garantie
+(RSV 179.11.2). Abrogé par arrêté du 20.11.2012
 
 Art. 37
+
+des
+
+agents
+
+d'aﬀaires
+
+brevetés
 
 lien vers article
 
 Comm. A : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés ( RSV 179.11)
+Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (RSV 179.11)
 Comm. C : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 Comm. D : Règlement du 15.07.1997 concernant les représentants
-conformément à l'article 27, alinéa 2, LP ( RSV 280.07.1)
+conformément à l'article 27, alinéa 2, LP (RSV 280.07.1)
 
 Art. 38
 
@@ -1465,36 +1476,36 @@ autorisés
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
-Comm. B : Code de droit privé judiciaire vaudois du 12.01.2010 ( RSV 211.02)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
+Comm. B : Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 
 Art. 41
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 Comm. B : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de
-Vaud ( RSV 172.31.1)
+Vaud (RSV 172.31.1)
 
 Art. 46
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 54
 
 lien vers article
 
 Comm. A : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de
-Vaud ( RSV 172.31.1)
+Vaud (RSV 172.31.1)
 
 Art. 56
 
 lien vers article
 
-Comm. A : Règlement du 13.06.2006 de l’ordre judiciaire sur l’information ( RSV 170.21.2)
-Comm. B : Loi du 24.09.2002 sur l'information ( RSV 170.21)
+Comm. A : Règlement du 13.06.2006 de l’ordre judiciaire sur l’information (RSV 170.21.2)
+Comm. B : Loi du 24.09.2002 sur l'information (RSV 170.21)
 
 Art. 61
 
@@ -1502,77 +1513,77 @@ lien vers article
 
 Comm. A : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 Comm. B : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-Comm. C : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté ( RSV 179.11)
+Comm. C : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
 
 Art. 63
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 Comm. B : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de
-Vaud ( RSV 172.31.1)
+Vaud (RSV 172.31.1)
 Comm. B : Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de
-Vaud ( RSV 172.31.1)
+Vaud (RSV 172.31.1)
 
 Art. 73
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 
 Art. 74
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 
 Art. 80
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 Comm. B : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de
-Vaud ( RSV 172.31.1)
+Vaud (RSV 172.31.1)
 
 Art. 81
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
-Comm. B : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
+Comm. B : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 
 Art. 85
 
 lien vers article
 
 Comm. A : Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite ( RSV 280.05)
+poursuite pour dettes et la faillite (RSV 280.05)
 
 Art. 86
 
 lien vers article
 
 Comm. A : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de
-Vaud ( RSV 172.31.1)
+Vaud (RSV 172.31.1)
 
 Art. 89
 
 lien vers article
 
 Comm. A : Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de
-Vaud ( RSV 172.31.1)
+Vaud (RSV 172.31.1)
 
 Art. 91
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 95
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire ( RSV 173.01)
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 
 Art. 96a
 
