@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170871/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/170872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -398,7 +398,7 @@ a) entre parents en ligne directe au premier degré, entre époux lorsqu’il ex
 
 500 001 à 1 000 000 F
 
-à 6,00% de 1 000 001 et au-dessus
+à 6,00% de 1 000 001à et au-dessus
 Pour les héritiers en ligne directe descendante et ascendante au deuxième degré, les droits sont majorés de 20%.
 Pour les héritiers en ligne directe au-delà du deuxième degré, les droits sont majorés de 30%;
 Epoux sans enfants
@@ -781,7 +781,7 @@ d) les codicilles.
 Art. 175 Droit fixe de 1 F
 Sont soumis au droit fixe de 1 F :
 a) les contrats de mariage soumis à l’inscription dans un registre des régimes matrimoniaux suisses;
-b) les inventaires faits par les notaires, les greffiers de la Justice de paix et les autorités tutélaires (art. 197, lettre h). Le droit est perçu sur chaque vacation; (235)
+b) les inventaires faits par les notaires et le Tribunal de protection de l’adulte et de l’enfant (art. 197, lettre h). Le droit est perçu sur chaque vacation; (241)
 c) les polices d’assurances visées dans l’article 174;
 d) tous titres, pièces et autres actes civils, qui, par une disposition spéciale, ne sont pas soumis à un autre droit ou exemptés de tous droits.
 
@@ -865,7 +865,7 @@ d) les actes dont les frais d’enregistrement sont à la charge de l’Etat;
 e) les contrats d’apprentissage donnés par les établissements de bienfaisance;
 f) les exploits, ordonnances, jugements et procès-verbaux pour arriver à l’expropriation forcée pour cause d’utilité publique;
 g) les procès-verbaux d’apposition et de levée de scellés;
-h) les inventaires des biens de mineurs ou d’interdits, lorsque l’actif net est inférieur à 1 000 F;
+h) les inventaires des biens de mineurs ou de personnes sous curatelle de portée générale, lorsque l’actif net est inférieur à 1 000 F; (241)
 i) les actes mentionnés sous lettres b, c, d, f, g, i, j et k de l’article 198, lorsque leur enregistrement est requis.
 
 Sous-section 3 Actes exemptés de l’enregistrement
@@ -884,16 +884,16 @@ g) les actes émanant des autorités législatives et administratives du canton 
 
 h) les actes ayant une date certaine antérieure au 20 novembre 1816;
 i) les ventes publiques de meubles faites par les établissements de charité;
-j) les actes de nomination des tuteurs et des autres préposés sur les tutelles;
-k) les règlements de comptes, reconnaissances, papiers, comptes et autres documents servant à établir la comptabilité des tuteurs et curateurs;
+j) les actes de nomination des tuteurs d’enfants et des curateurs; (241)
+k) les règlements de comptes, reconnaissances, papiers, comptes et autres documents servant à établir la comptabilité des tuteurs d’enfants et des curateurs; (241)
 l) les actes, titres, pièces et documents décrits dans un inventaire;
 m) les titres et obligations des sociétés par actions, les cédules hypothécaires, les lettres de change et les billets à ordre;
 n) les certificats de vie, même ceux délivrés par les notaires;
 o) les procès-verbaux de non-conciliation délivrés par les juges;
 p) les reconnaissances et les quittances délivrées par la caisse des consignations;
 q) les cautionnements pour mise en liberté provisoire de prévenus;
-r) les procès-verbaux d'apposition d'affiches mentionnés à l'article 84, alinéa 2, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28
-novembre 2010;(235)
+r) les procès-verbaux d'apposition d'affiches mentionnés à l'article 218, alinéa 2, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11
+octobre 2012;(241)
 s) les certificats délivrés par les greffiers constatant le dépôt au greffe d’actes, extraits d’actes ou autres pièces dans les cas prévus par la loi;
 t) les pièces officielles concernant la poursuite pour dettes et la faillite;
 u) les actes de signification, actes d’ajournement et d’appel, citations et assignations, faits par le ministère d’un huissier ou par voie postale;
@@ -955,8 +955,8 @@ Art. 212 Inventaire
 1 A l’ouverture de toute succession, l’officier d’état civil en avise le département et le juge de paix.
 2 Le département fait procéder, par un juge de paix ou par un notaire commis par ce dernier, dans les huit jours du décès, à l’inventaire de la succession. Si un inventaire est requis par
 les héritiers ou s’il est exigé par la loi civile, l’inventaire est valable pour le département, à la condition que ce département soit appelé à son ouverture et à toutes vacations ultérieures.
-3 Le juge de paix ou le notaire procèdent conformément aux articles 70 à 73 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010,
-et consignent toutes observations faites par le représentant du département. L'Etat peut toujours faire compléter l'inventaire.(235)
+3 Le juge de paix ou le notaire procèdent conformément aux articles 106 à 109 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012,
+et consignent toutes observations faites par le représentant du département. L'Etat peut toujours faire compléter l'inventaire.(241)
 4 La signature de l’inventaire officiel par les héritiers ne comporte pas pour eux l’acceptation de la succession.
 5 L’inventaire doit être clos dans le mois du décès; ce délai peut être prolongé par le juge de paix.
 6 Les dispositions ci-dessus sont applicables aux successions de personnes ayant leur domicile à Genève qui décèdent à l’étranger.
@@ -972,8 +972,8 @@ Justifications
 4 Les déclarations doivent être signées par les héritiers ou par leur mandataire. Le département peut exiger des signataires de la déclaration qu’ils en confirment l’exactitude sous la foi
 du serment ou par promesse solennelle.
 Art. 214 Délai pour la remise des déclarations
-1 Le délai pour la remise des déclarations est de trois mois, à dater du décès, lorsque la personne dont on recueille la succession est décédée dans le canton et de six mois si elle est
 
+1 Le délai pour la remise des déclarations est de trois mois, à dater du décès, lorsque la personne dont on recueille la succession est décédée dans le canton et de six mois si elle est
 décédée hors du canton.
 2 L’accomplissement de cette formalité, ainsi que le paiement des droits prévus à l’article suivant, n’emporte pas renonciation au droit d’accepter la succession sous bénéfice
 d’inventaire ou de la répudier.
@@ -1017,8 +1017,8 @@ d’application du code civil suisse et autres lois fédérales en matière civi
 3 Il peut arrêter en mains de toutes personnes et de tous établissements les fonds et valeurs appartenant ou ayant appartenu au défunt. Tout paiement fait au mépris de ces retenues
 n’est pas opposable à l’administration de l’enregistrement et engage la responsabilité de ceux qui l’ont fait.
 Art. 221 Personnes devant acquitter les droits
-1 Les héritiers légaux et institués, les usufruitiers, les légataires, les bénéficiaires d’assurances, de rentes et de libéralités, les tuteurs et curateurs, sont tenus d’acquitter les droits de
-succession, intérêts, amendes, frais et émoluments.
+1 Les héritiers légaux et institués, les usufruitiers, les légataires, les bénéficiaires d’assurances, de rentes et de libéralités, les tuteurs d’enfants et les curateurs, sont tenus d’acquitter
+les droits de succession, intérêts, amendes, frais et émoluments.(241)
 2 Les exécuteurs testamentaires, administrateurs d’office, liquidateurs officiels sont tenus d’acquitter sur les biens de la succession les droits de succession, intérêts, amendes, frais et
 émoluments.
 Solidarité
@@ -1041,8 +1041,8 @@ Art. 226 Expertise
 Lorsque le résultat de l’expertise prévue par l’article 100 donne une valeur excédant de plus d’un quart celle qui a été déclarée, le jugement qui homologue le rapport des experts peut
 prononcer une amende dont le maximum ne dépasse pas le droit à percevoir sur le supplément de l’estimation.
 Art. 227 Responsabilité
-1 Les héritiers, usufruitiers, légataires, bénéficiaires d’assurances, de rentes et de libéralités, les tuteurs et curateurs, administrateurs d’office et liquidateurs officiels par le fait desquels
-les contraventions ont eu lieu, en sont personnellement responsables.
+1 Les héritiers, usufruitiers, légataires, bénéficiaires d’assurances, de rentes et de libéralités, les tuteurs d’enfants et curateurs, administrateurs d’office et liquidateurs officiels par le fait
+desquels les contraventions ont eu lieu, en sont personnellement responsables. (241)
 2 Ils ne peuvent, en aucun cas, exercer de recours pour les peines qu’ils ont encourues en vertu des articles précédents.
 Art. 228 Prolongation des délais
 Dans les cas extraordinaires, le département est autorisé à prolonger les délais fixés pour la remise des déclarations et le paiement des droits.
@@ -1057,6 +1057,7 @@ d) par les parties, pour les actes sous signatures privées et pour ceux passés
 Art. 230 Débiteurs selon la nature des actes
 1 Les droits de tous les actes emportant obligation, libération et transmission de propriété ou d’usufruit sont à la charge des débiteurs et des nouveaux possesseurs. Le droit, pour les
 autres actes, est supporté par les parties auxquelles ils profitent.
+
 2 Le tout à moins de stipulations contraires.
 
 Sous-section 3 Délais pour l’enregistrement des actes
@@ -1143,9 +1144,9 @@ d) les noms et prénoms des parties;
 e) la relation de l’enregistrement.
 Art. 251 Présentation pour visa
 Ces répertoires sont présentés dans la première quinzaine des mois de janvier, avril, juillet et octobre au receveur de l’enregistrement, qui les vise et qui indique sur son visa le nombre
+
 des actes inscrits.
 Art. 252 Retard
-
 Tout retard donne lieu à une amende de 10 F, laquelle est triplée s’il se prolonge au-delà du mois dans lequel le visa devait avoir lieu.
 Art. 253 Obligation de communiquer
 1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux poursuites, l’office des faillites et le directeur du registre foncier ne peuvent refuser de
@@ -1209,12 +1210,12 @@ a) dès la remise du bordereau pour les droits de succession;
 b) dès l’enregistrement de l’acte ou dès la notification du bordereau pour les droits d’enregistrement dans les cas où l’administration est appelée à en établir.
 2 La réclamation est adressée au département par écrit, sur papier libre, avec indication des motifs et, s’il y a lieu, dépôt des pièces justificatives.
 Art. 265 Recours
-Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première instance (238) contre la décision du département dans le délai de 30 jours
+Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première instance (239) contre la décision du département dans le délai de 30 jours
 dès la notification qui lui en est faite par lettre ordinaire.
 
 Section 4 Avances et recouvrement des frais de justice et des amendes
 Art. 266 Avance des frais
-Le département de la sécurité (239) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité (240) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 Art. 267 Recouvrement
 Il est chargé du recouvrement de ces mêmes frais, ainsi que de celui des confiscations et des amendes prononcées par les tribunaux du canton.
 Art. 268 Poursuites
@@ -1228,22 +1229,15 @@ La contribution du timbre est établie sur les papiers destinés aux actes civil
 
 Section 2 Timbre fixe et de dimension
 Art. 270 Timbrage
-
 1 Tous les papiers employés pour les écritures et actes, soit publics, soit sous signature privée doivent être frappés d’un timbre dit de dimension, au plus tard dans les 3 jours qui
 suivent leur rédaction.
 2 Le timbrage peut être effectué au moyen d’estampilles mobiles apposées ou remises par le bureau du timbre. Les estampilles apposées doivent être oblitérées au moyen d’un timbre
 à date ou par la signature avec date manuscrite de la personne qui l’a apposée.
 Art. 271 (132) Dimensions du papier
 Les droits sur le timbre fixe sont, en règle générale, déterminés d’après les diverses dimensions du papier, comme suit :
-Droit du timbre
+Droit du timbre Désignation du papier
 
-Désignation du papier
-
-Hauteur
-
-Largeur
-
-Superficie
+Hauteur Largeur Superficie
 
 1,50 F
 
@@ -1251,17 +1245,9 @@ Petit papier (la demi-feuille)
 
 24 cm
 
-18 cm
-
-432 cm 2
-
 2,50 F
 
-Moyen papier (la demi-feuille)
-
-29,7 cm
-
-21 cm
+Moyen papier (la demi-feuille) 29,7 cm 21 cm
 
 623,7 cm2
 
@@ -1294,6 +1280,10 @@ Grand papier (la feuille)
 48 cm
 
 1728 cm2
+
+18 cm
+
+432 cm 2
 
 Art. 272 (132) Droit maximum
 Il n’y a pas de droit fixe supérieur à 6 F, quelle que soit la dimension du papier.
@@ -1364,10 +1354,10 @@ Art. 286 Fraudes
 Ceux qui abusent des timbres ou estampilles pour timbrer et vendre frauduleusement du papier timbré sont poursuivis criminellement comme coupables de faux.
 
 Chapitre III Dispositions générales
+
 Art. 287 Organisation des bureaux
 Le Conseil d’Etat fixe :
 a) l’organisation des bureaux de l’enregistrement et du timbre;
-
 Emoluments du registre foncier
 
 b) les émoluments perçus par le registre foncier pour les divers actes et formalités de son ressort.
@@ -1458,10 +1448,10 @@ communes intéressées, proportionnellement au bénéfice réalisé et au capita
 Art. 296 (101) Séjour dans une autre commune que celle du domicile
 Lorsqu’un contribuable séjourne pendant plus de 3 mois dans une autre commune du canton que celle où il est domicilié, la part proportionnelle de l’impôt cantonal sur le revenu et sur
 la fortune qui serait afférente à la commune du domicile est répartie entre cette commune et celle où le contribuable a séjourné, proportionnellement au temps pendant lequel il a habité
+
 dans chacune d’elles, la commune du domicile ayant seule droit à l’attribution de la part privilégiée prévue à l’article 295A.
 Art. 297 Déclarations des contribuables
 1 Pour permettre d’effectuer le fractionnement de l’impôt cantonal entre les communes intéressées, les contribuables qui sont imposables dans plusieurs communes doivent, dans leur
-
 déclaration pour l’impôt, déclarer d’une manière distincte :
 a) la situation, la valeur et le revenu de chacun de leurs immeubles;
 b) pour chaque commune dans laquelle ils exploitent un commerce, une industrie ou une entreprise, ou y exercent une profession, la partie de leur fortune qui y est engagée et le
@@ -1520,8 +1510,8 @@ c) le fermage que le contribuable reçoit lorsqu’une activité exercée dans d
 d) lors de la cessation de l’activité du contribuable, les montants bruts provenant de la liquidation de ses stocks.
 3 Ne sont pas compris dans le chiffre des affaires pour autant qu’ils ressortent clairement de la comptabilité :
 a) les rabais et escomptes accordés aux clients;
-b) les impôts à la consommation, tels que l’ICHA, les taxes à l’importation sur les carburants et les combustibles, les impôts spéciaux sur les boissons et sur le tabac, ainsi que le
-droit des pauvres;
+b) les impôts à la consommation, tels que la TVA, les taxes à l’importation sur les carburants et les combustibles, ainsi que les impôts spéciaux sur les boissons et sur le
+tabac;(238)
 c) les droits de douane;
 d) les émoluments administratifs, pour autant qu’ils constituent des frais directs d’exploitation;
 e) les bénéfices en capital, sauf s’ils constituent le produit d’une activité lucrative, même accessoire;
@@ -1543,11 +1533,11 @@ temporaire, à l’exclusion des apprentis sous contrat.
 2 Les contribuables exerçant une activité indépendante, même s’ils travaillent seuls, sont assimilés à des chefs d’entreprises.
 3 La part de taxe relative au personnel à temps partiel ou temporaire est calculée proportionnellement. Les administrateurs qui n’exercent pas une activité continue dans l’entreprise ne
 sont pas comptés dans l’effectif du personnel de celle-ci.
+
 Art. 307 (150) Groupes professionnels
 1 Les contribuables sont classés par l’autorité de taxation dans le groupe professionnel correspondant à leur activité principale ou auquel elle peut être rattachée par analogie.
 2 Les coefficients prévus pour les groupes professionnels correspondant aux éventuelles activités accessoires des contribuables sont applicables au chiffre des affaires provenant de
 chacune de ces activités distinctes.
-
 3 La création, la modification et la suppression des groupes professionnels sont de la compétence du Conseil d’Etat, par voie de règlement.
 Art. 307A(150) Coefficients
 1 Les coefficients applicables au chiffre des affaires ne peuvent dépasser :
@@ -1638,10 +1628,10 @@ pas sujettes à recours.
 Art. 310D(150) Renseignements
 1 A la demande de l’autorité communale de taxation, le département fournit les renseignements nécessaires à la détermination de la taxe professionnelle communale.
 2 Conformément à l’article 14 de la loi de procédure fiscale, du 4 octobre 2001, les autres administrations publiques sont également tenues de fournir des informations. (210)
+
 3 Les renseignements visés aux alinéas 1 et 2 sont soumis au secret le plus absolu, tel que prévu à l’article 313, alinéa 1.
 Art. 311 (150) Autorité de taxation
 1 L’autorité de taxation est constituée par le maire ou un conseiller administratif.
-
 2 Cette autorité peut déléguer sa fonction à un adjoint du maire ou à un service municipal placé sous sa responsabilité.
 3 Cependant, elle ne peut déléguer sa compétence d’accorder des remises de taxe professionnelle communale au sens de l’article 317 ainsi que des allégements fiscaux au sens de
 l’article 310C.
@@ -1791,15 +1781,15 @@ a) les enfants mineurs;
 b) (161)
 c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne
 dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231)
-d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (238);(219)
+d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (239);(219)
 e) (103)
 f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 h) les catégories de chômeurs désignées par le Conseil d’Etat.
+
 Art. 378 (213) Recouvrement
 La taxe est recouvrée par l'administration fiscale.
 
 Titre II(159)
-
 [Art. 379, 380, 381, 382, 383, 384, 385](159)
 
 Titre III(159)
@@ -1850,7 +1840,7 @@ L’impôt est dû par le détenteur du cyclomoteur.
 Art. 403 Exclusion des centimes additionnels
 Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présent titre.
 Art. 404 (166) Perception
-L’impôt est perçu par le département de la sécurité (239) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de la sécurité (240) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 Art. 405 (166) Montant
 Le montant de l’impôt est de 10 F.
 Art. 406 (166) Dégrèvement
@@ -1869,10 +1859,10 @@ prévues par le présent titre.
 Art. 410 (60)
 
 Titre VI(60) Impôts sur les véhicules à moteur et sur leurs remorques
+
 Chapitre I Principe
 Art. 411 (228) Assiette
 Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui sont immatriculés ou auraient dû être immatriculés dans le canton de Genève.
-
 Art. 412 (166)
 Art. 413 Débiteur
 L’impôt est dû par le détenteur du véhicule à moteur ou de la remorque.
@@ -1884,33 +1874,23 @@ Art. 415 (209) Voitures de tourisme
 1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur
 calculée en kilowatts (kW) et d'après leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230)
 2 Le barème est le suivant :
-a)
-
-jusqu’à 31 kW
+a) jusqu’à 31 kW
 
 165 F
 
-b)
-
-en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW
+b) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW
 
 5F
 
-c)
-
-en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW
+c) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW
 
 20 F
 
-d)
-
-en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW
+d) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW
 
 30 F
 
-e)
-
-en sus, par tranche ou fraction de tranche de 5 kW
+e) en sus, par tranche ou fraction de tranche de 5 kW
 
 40 F
 
@@ -1984,21 +1964,15 @@ celle du conducteur).
 Art. 418 (209) Motocyclettes, tricycles, quadricycles
 1 Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en kW.
 2 Le barème est le suivant :
-a)
-
-jusqu’à 2 kW
+a) jusqu’à 2 kW
 
 25 F
 
-b)
-
-en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW
+b) en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW
 
 4F
 
-c)
-
-en sus, par tranche ou fraction de tranche de 5 kW
+c) en sus, par tranche ou fraction de tranche de 5 kW
 
 4F
 
@@ -2007,32 +1981,20 @@ charge au détenteur du véhicule d’amener la preuve de la puissance inférieu
 Art. 419 (209) Tracteurs
 1 L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 F.
 2 L’impôt sur les tracteurs industriels et les tracteurs à sellette est de :
-a)
-
-pour un poids total jusqu’à 3 500 kg
+a) pour un poids total jusqu’à 3 500 kg
 
 300 F
 
-b)
-
-pour un poids total supérieur à 3 500 kg
-
-750 F
+b) pour un poids total supérieur à 3 500 kg 750 F
 
 Art. 420 Chariots et machines de travail
 1 Les chariots et machines de travail sont taxés d’après leur poids total. (209)
 2 Le barème est le suivant :
-a)
-
-jusqu’à 3 500 kg
+a) jusqu’à 3 500 kg
 
 77 F
 
-b)
-
-plus de 3 500 kg
-
-153 F (95)
+b) plus de 3 500 kg 153 F (95)
 
 Art. 421 (95) Taxis, ambulances
 L’impôt sur les taxis et les ambulances est de 128 F.
@@ -2104,7 +2066,6 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 Chapitre II(115) Tarif
 Art. 434 (209) Barème
 Le barème est le suivant :
-
 a) bateau à rames et embarcations assimilées
 
 20 F
@@ -2175,45 +2136,14 @@ Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du 
 Titre VIII(159)
 [Art. 438, 439, 440, 441, 442](159)
 
-Titre IX Droit des pauvres
-Art. 443 Principe
-1 Il est institué une taxe dite « droit des pauvres » dont le produit, sous déduction des frais de perception et de contrôle, est versé à raison de :
-a) 70% à l’Hospice général; (130)
-b) 30% à l’Etat, pour être affecté à des activités et à des entreprises en faveur de la santé publique et du bien-être social;
-2 Toute allocation prise sur la part attribuée à l’Etat doit faire l’objet d’une loi si elle atteint ou dépasse la somme de 10 000 F pour la même œuvre et dans la même année. (56)
-Art. 444 Objet et perception
-1 Cette taxe est due sur les loteries et les tombolas de tout genre ainsi que sur les jeux divers, à l'exclusion des jeux provenant de l'exploitation des casinos B. (215)
-2 Elle est perçue par l’entreprise ou les organisateurs responsables pour le compte de l’Etat; elle est immédiatement exigible.
-3 Le département des affaires régionales, de l'économie et de la santé (233) surveille et dirige la perception de la taxe. Il prend toutes mesures nécessaires pour le contrôle des
-recettes.(159)
-4 Cette taxe n’est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont organisés par des sociétés locales, sans but lucratif, ou caritatives
-constituées, en principe, depuis 2 ans. Le règlement d’application fixe le détail.(208)
-5 Elle n’est pas non plus perçue sur la part dont le produit net est versé à des oeuvres de bienfaisance. (208)
-Art. 445 (215) Taux
-La taxe s'élève à 13% de la recette brute versée par l'ensemble des joueurs ou autres participants.
+Titre IX(238)
+[Art. 443, 444, 445] (238)
 [Art. 446, 447] (208)
-Art. 448 (159) Autorisation
-1 Quiconque organise pour son compte ou pour le compte d’autrui une activité soumise au droit des pauvres est tenu de se munir préalablement d’une autorisation du département des
-affaires régionales, de l'économie et de la santé(233), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment
-en ce qui concerne les requêtes, de percevoir le droit des pauvres légalement dû et d’en opérer le versement au département des affaires régionales, de l'économie et de la santé (233)
-dans le délai fixé.(208)
-2 Si les organisateurs n’ont pas accompli ces formalités dans le délai fixé, s’ils ne les ont accomplies qu’en partie ou s’ils ont refusé de fournir les renseignements et justifications
-demandés, ils peuvent être taxés d’office par le département des affaires régionales, de l'économie et de la santé(233), d’après les indications dont il dispose, cela sans préjudice des
-mesures administratives ou pénales dont ils peuvent être l’objet.
-3 S’il le juge nécessaire, le département peut exiger le dépôt préalable de sûretés.
+Art. 448 (238)
 Art. 449 (201)
-Art. 450 (218) Sanctions
-
-1 Les contrevenants aux dispositions du présent titre ou de ses règlements d’exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d’entraver le contrôle du droit
-des pauvres, notamment en refusant de fournir au département des affaires régionales, de l'économie et de la santé (233) ou à ses représentants les renseignements nécessaires, ou
-fournissent des renseignements incomplets ou inexacts, seront punis de l'amende.
-2 Celui qui frustre en totalité ou en partie le droit des pauvres sera puni d'une peine privative de liberté d'un an au plus ou d'une peine pécuniaire, sans préjudice du paiement des droits
-éludés.
+Art. 450 (238)
 Art. 451 (218)
-Art. 452 (159) Mesures administratives
-Indépendamment des sanctions pénales ci-dessus, le département des affaires régionales, de l'économie et de la santé (233) peut ordonner la fermeture temporaire ou définitive de tout
-établissement qui refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département des affaires régionales, de l'économie et de la santé(233) dans le délai
-fixé, ou qui a contrevenu à réitérées reprises aux dispositions du présent titre ou de ses règlements d’exécution.
+Art. 452 (238)
 Art. 453 (159)
 Art. 454 (208)
 
@@ -2225,6 +2155,7 @@ contre les incendies, à une taxe annuelle minimale de 5 centimes pour 1 000 F d
 Art. 456 (167) Obligation des compagnies d’assurance
 Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances (184), le montant de la somme assurée l’année précédente.
 Art. 457 (81) Répartition
+
 Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusqu’à concurrence de 2% du montant perçu chaque année, est réparti comme suit :
 a) 40% aux caisses de secours des sapeurs-pompiers du canton, au prorata du nombre des sapeurs;
 b) 15% à la Ville de Genève; (193)
@@ -2861,8 +2792,6 @@ a. : 189
 236. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2)
 237. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396;
 a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399
-238. n.t. : rectification selon 7C/1, B 2 05 (265, 377/d)
-239. n.t. : rectification selon 7C/1, B 2 05 (266, 404)
 
 17.11.1993 01.01.1994
 28.04.1994 25.06.1994
@@ -2925,5 +2854,16 @@ a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e p
 28.11.2010 01.01.2011
 01.01.2011 01.01.2011
 27.11.2011 01.01.2012
+
+238. n.t. : 304/3b;
+
+27.11.2011 01.01.2013
+
+a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
+239. n.t. : rectification selon 7C/1, B 2 05 (265, 377/d)
+240. n.t. : rectification selon 7C/1, B 2 05 (266, 404)
+241. n.t. : 175/b, 197/h, 198/j, 198/k, 198/r, 212/3, 221/1, 227/1
+
 21.02.2012 21.02.2012
 03.09.2012 03.09.2012
+11.10.2012 01.01.2013
