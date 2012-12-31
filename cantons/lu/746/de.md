@@ -3,56 +3,59 @@ jurisdiction: "LU"
 number: "746"
 title: "Kaminfegertarif"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/59875/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/59879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11331"
 format: "pdf"
 ---
 
 Nr. 746
 Kaminfegertarif
-vom 6. Februar 1996* (Stand 1. Januar 2012)
+vom 6. Februar 1996 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 75 des Gesetzes über den Feuerschutz vom 5. November 1957 1,
 auf Antrag des Finanzdepartementes,
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+1 Allgemeine Bestimmungen
+§ 1
 
 Geltungsbereich
-
 Dieser Tarif ordnet die Entschädigung für die dem Kaminfegermeister übertragenen
 Reinigungsarbeiten und feuerpolizeilichen Kontrollen an den Feuerungs- und Rauchabzugsanlagen.
+1
 
-§2
+§ 2
 
 Reinigungsmethode
-
+Der Kaminfeger hat die Reinigungsmethode anzuwenden, die eine fachgemässe Reinigung gewährleistet.
 1
 
-Der Kaminfeger hat die Reinigungsmethode anzuwenden, die eine fachgemässe Reinigung gewährleistet.
 2
+
 In besonderen Fällen kann die Gebäudeversicherung die Reinigungsmethode vorschreiben.
 
-* G 1996 36
 1
+
+*
+
 SRL Nr. 740
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 1996 36
 
 2
 
 Nr. 746
 
-II. Entschädigung
-§3
+2 Entschädigung
+§ 3
 
 Grundsätze der Bemessung
-
-1
-
 Die Entschädigung für Kaminfegerarbeiten bemisst sich entweder nach Vorgabezeit
 und Grundtaxe oder nach Aufwand und Grundtaxe. Hinzu kommen allfällige Sonderkosten.
+1
 
 2
 
@@ -60,20 +63,17 @@ Der Stundenansatz zur Berechnung der Grundtaxe, der Entschädigung nach Vorgabez
 3
 
 Die Entschädigung für Kaminfegerarbeiten an Anlagen und Einrichtungen, die in diesem Tarif nicht aufgeführt sind, bemisst sich nach Aufwand und Grundtaxe.
-
 4
 
 Sind Anlagen oder Einrichtungen durch den Kaminfeger nur zu kontrollieren, bemisst
 sich die Entschädigung nach Aufwand und Grundtaxe.
 
-§4
+§ 4
 
 Tarif nach Vorgabezeit
-
+Die Entschädigung für Kaminfegerarbeiten an den im Tarifanhang 2 aufgeführten Anlagen und Einrichtungen bemisst sich nach Vorgabezeiten.
 1
 
-Die Entschädigung für Kaminfegerarbeiten an den im Tarifanhang 2 aufgeführten
-Anlagen und Einrichtungen bemisst sich nach Vorgabezeiten.
 2
 
 Mit dem Tarif nach Vorgabezeit gemäss Tarifanhang 2 werden die objektbezogenen
@@ -82,71 +82,73 @@ Geräten, Werkzeugen und Maschinen, abgegolten. Die Vorgabezeiten entsprechen de
 durchschnittlichen Zeitaufwand bei normaler Verschmutzung. Beratung, Inkasso sowie
 feuerpolizeiliche Kontrollen sind darin eingeschlossen.
 3
+
 Es ist unerheblich, ob die Arbeit durch den Meister, den Gesellen oder den Lehrling
 ausgeführt wird.
 4
 
-Wird die Vorgabezeit aus Gründen, die in der Anlage oder Einrichtung liegen, um
-mehr als 20 Prozent, mindestens aber um 10 Minuten, über- oder unterschritten, so ist
-nach Aufwand und Grundtaxe abzurechnen.
+Wird die Vorgabezeit aus Gründen, die in der Anlage oder Einrichtung liegen, um mehr
+als 20 Prozent, mindestens aber um 10 Minuten, über- oder unterschritten, so ist nach
+Aufwand und Grundtaxe abzurechnen.
 
-§5
+§ 5
 
 Tarif nach Aufwand
-
-Mit dem Tarif nach Aufwand werden die objektbezogenen Reinigungskosten nach Zeitaufwand pro Person für die Arbeiten an der Anlage oder Einrichtung, einschliesslich
+Mit dem Tarif nach Aufwand werden die objektbezogenen Reinigungskosten nach
+Zeitaufwand pro Person für die Arbeiten an der Anlage oder Einrichtung, einschliesslich
 Beratung, Inkasso und feuerpolizeiliche Kontrolle, abgegolten.
+1
 
-§6
+§ 6
 
 Grundtaxe
-
 Mit der Grundtaxe gemäss Tarifanhang 2 wird ein Teil jener Kosten abgegolten, welche
 der einzelnen Anlage oder Einrichtung nicht direkt zugerechnet werden können, insbesondere Arbeitsweg, Reinigungsanzeige, Arbeitsvorbereitung und Arbeitsanweisungen,
-Bereitstellen und Versorgen der Geräte, Fahrzeuge, Werkzeuge und Maschinen,
-Abrechnung, Arbeitspausen und persönliche Reinigung des Kaminfegers.
+Bereitstellen und Versorgen der Geräte, Fahrzeuge, Werkzeuge und Maschinen, Abrechnung, Arbeitspausen und persönliche Reinigung des Kaminfegers.
+1
 
 Nr. 746
 
-§7
-
 3
+
+§ 7
+
 Zusatzarbeiten
-
-Zusatzarbeiten, insbesondere die alkalische Reinigung von Anlagen oder Einrichtungen,
-dürfen nur mit dem Einverständnis des Eigentümers, des Mieters oder deren Vertreter
-ausgeführt werden.
-
-§8
-
-Besondere Fälle
-
+Zusatzarbeiten, insbesondere die alkalische Reinigung von Anlagen oder Einrichtungen, dürfen nur mit dem Einverständnis des Eigentümers, des Mieters oder deren Vertreter ausgeführt werden.
 1
 
-Für Arbeiten ausserhalb des ordentlichen Reinigungs- und Kontrollturnus oder des
-zugeteilten Gebiets kann die Gebäudeversicherung die Grundtaxe angemessen erhöhen.
+§ 8
+
+Besondere Fälle
+Für Arbeiten ausserhalb des ordentlichen Reinigungs- und Kontrollturnus oder des zugeteilten Gebiets kann die Gebäudeversicherung die Grundtaxe angemessen erhöhen.
+1
+
 2
 
-Bei Reinigungs- und Kontrollarbeiten in Siedlungen, die nicht mit Motorfahrzeugen
-erreicht werden können, kann die entsprechende Fusswegzeit nach Aufwand berechnet
+Bei Reinigungs- und Kontrollarbeiten in Siedlungen, die nicht mit Motorfahrzeugen erreicht werden können, kann die entsprechende Fusswegzeit nach Aufwand berechnet
 werden. Die aufgewendete Zeit ist auf die einzelnen Anlagen und Einrichtungen zu verteilen. Dasselbe gilt für allfällige Fahrbewilligungsgebühren und Transportkosten.
 
-§9
+§ 9
+
 Vereitelte Reinigung oder Kontrolle
 Kann die ordentlich angekündigte Reinigung oder Kontrolle wegen Verschuldens des
 Eigentümers oder des Mieters oder deren Vertreter nicht erfolgen, kann die Grundtaxe
 verrechnet werden.
+1
+
 § 10
 
 Überzeit
-Für vom Kunden angeforderte Kaminfegerarbeiten ausserhalb der ordentlichen Arbeitszeit sind die gemäss diesem Tarif berechnete Entschädigung sowie folgende Zuschläge
-zu entrichten:
-Überzeit (18.00–20.00, 6.00–7.00 Uhr)
-25 %
-Samstags- und Nachtarbeit (20.00–6.00 Uhr)
-50 %
-Sonntagsarbeit
-100 %
+Für vom Kunden angeforderte Kaminfegerarbeiten ausserhalb der ordentlichen
+Arbeitszeit sind die gemäss diesem Tarif berechnete Entschädigung sowie folgende
+Zuschläge zu entrichten:
+a.
+Überzeit (18.00–20.00, 6.00–7.00 Uhr): 25 %
+b.
+Samstags- und Nachtarbeit (20.00–6.00 Uhr): 50 %
+c.
+Sonntagsarbeit: 100 %
+1
 
 § 11
 
@@ -159,8 +161,8 @@ Sonderentschädigungen für spezielle Arbeiten, insbesondere für das Einsteigen
 
 Das für die Reinigung benötigte Verbrauchsmaterial ist im Stundenansatz eingeschlossen. Davon ausgenommen sind die auf die einzelne Anlage oder Einrichtung bezogenen
 Kosten, insbesondere für Gas, Schlämmmaterial und Konservierungsmittel.
-
 3
+
 Der Einsatz von Spezialgeräten für die Reinigung und Kontrolle von Grossfeuerungsanlagen, wie Kehrichtverbrennungsanlagen, industrielle Grossfeuerungen und ähnliche
 Anlagen oder Einrichtungen, kann zusätzlich verrechnet werden.
 
@@ -171,55 +173,127 @@ Nr. 746
 § 12
 
 Rechnungsstellung
-
+Der Kaminfeger ist verpflichtet, dem Kunden den detaillierten Arbeitsrapport auf dem
+von der Gebäudeversicherung genehmigten Formular auszuhändigen. Das Formular
+enthält den Zeitaufwand, den Rechnungsbetrag und die Grundsätze des Tarifs.
 1
 
-Der Kaminfeger ist verpflichtet, dem Kunden den detaillierten Arbeitsrapport auf dem
-von der Gebäudeversicherung genehmigten Formular auszuhändigen. Das Formular enthält den Zeitaufwand, den Rechnungsbetrag und die Grundsätze des Tarifs.
 2
 
 Reklamationen sind beim zuständigen Kaminfegermeister anzubringen.
 
-III. Schlussbestimmungen
-§ 13 2
+3 Schlussbestimmungen
+§ 13 *
 
 Rechtsmittel
-
 Beschwerden gegenüber Kaminfegermeistern bezüglich Anwendung dieses Tarifs sind
-innert 30 Tagen seit erfolgter Rechnungsstellung bei der Gebäudeversicherung des Kantons Luzern unter Beilage der Rechnung einzureichen.
+innert 30 Tagen seit erfolgter Rechnungsstellung bei der Gebäudeversicherung Luzern 2
+unter Beilage der Rechnung einzureichen.
+1
 
 § 14
+1
 
 Weisungen
-
 Die Gebäudeversicherung kann für die Anwendung dieses Tarifs Weisungen erteilen.
 
 § 15
+1
 
 Aufhebung eines Erlasses
-Der Kaminfegertarif vom 23. Februar 1988 3 wird aufgehoben.
+
+Der Kaminfegertarif vom 23. Februar 19883 wird aufgehoben.
 
 § 16
-
-Inkrafttreten
-
-Der Tarif tritt am 1. März 1996 in Kraft. Er ist zu veröffentlichen.
-
-Luzern, 6. Februar 1996
-Im Namen des Regierungsrates
-Der Schultheiss: Fellmann
-Der Staatsschreiber: Baumeler
+1
 
 2
+
 3
 
-Fassung gemäss Änderung vom 13. Februar 2009, in Kraft seit dem 1. März 2009 (G 2009 55).
+Inkrafttreten
+Der Tarif tritt am 1. März 1996 in Kraft. Er ist zu veröffentlichen.
+
+Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde
+die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern»
+ersetzt.
 G 1988 50 (SRL Nr. 746)
 
 Nr. 746
 
 5
-Anhang 1 4
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§ 13
+Anhang 1
+Anhang 2
+
+Beschlussdatum
+06.02.1996
+13.02.2009
+14.11.2006
+29.11.2011
+
+Inkrafttreten
+01.03.1996
+01.03.2009
+01.01.2007
+01.01.2012
+
+Änderung
+Erstfassung
+geändert
+Inhalt geändert
+Inhalt geändert
+
+Fundstelle G
+G 1996 36
+G 2009 55
+G 2006 331
+G 2011 371
+
+6
+
+Nr. 746
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+06.02.1996
+14.11.2006
+13.02.2009
+29.11.2011
+
+Inkrafttreten
+01.03.1996
+01.01.2007
+01.03.2009
+01.01.2012
+
+Element
+Erlass
+Anhang 1
+§ 13
+Anhang 2
+
+Änderung
+Erstfassung
+Inhalt geändert
+geändert
+Inhalt geändert
+
+Fundstelle G
+G 1996 36
+G 2006 331
+G 2009 55
+G 2011 371
+
+Nr. 746-A1
+
+1
+Anhang 1
+(Stand 01.01.2007)
 
 Stundenansatz und Umrechnungstabelle
 Der Stundenansatz exkl. MWSt. beträgt
@@ -297,8 +371,6 @@ in Fr.
 180.00
 192.00
 204.00
-
-4
 
 Zeitaufwand
 
@@ -396,11 +468,9 @@ in Fr.
 72.00
 76.50
 
-Fassung gemäss Änderung vom 14. November 2006, in Kraft seit dem 1. Januar 2007 (G 2006 331).
+2
 
-6
-
-Nr. 746
+Nr. 746-A1
 
 Arbeiten nach Vorgabezeit
 Grundtaxe
@@ -466,21 +536,24 @@ in Fr.
 103.50
 108.00
 
-Nr. 746
+Nr. 746-A2
 
-7
+1
 Anhang 2
+(Stand 01.01.2012)
 
 Vorgabezeit
 1.
 
-Grundtaxe 5
+Grundtaxe
 
 17 Min.
 
 Die Grundtaxe darf nur einmal pro selbständigen Haushalt verrechnet werden.
-Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen Arbeitsgang gereinigt werden, beträgt die Vorgabezeit 5 Minuten pro Wohnung, mindestens aber
-die volle Grundtaxe pro Haus. Bei gewerblich genutzten Häusern ist diese Regelung sinngemäss anzuwenden.
+Bei Mehrfamilienhäusern mit Einzelfeuerungen, die im gleichen Arbeitsgang
+gereinigt werden, beträgt die Vorgabezeit 5 Minuten pro Wohnung, mindestens
+aber die volle Grundtaxe pro Haus. Bei gewerblich genutzten Häusern ist diese
+Regelung sinngemäss anzuwenden.
 2.
 
 Zentralheizungen
@@ -566,8 +639,6 @@ bis –
 860 000
 Anlagen mit einer Leistung von über 1000 kW
 
-5
-
 Vorgabezeit
 in Minuten
 
@@ -594,11 +665,9 @@ in Minuten
 250
 nach Aufwand
 
-Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
+2
 
-8
-
-Nr. 746
+Nr. 746-A2
 
 2.2
 
@@ -612,7 +681,7 @@ ab 6 Bestandteilen
 3.
 
 Kochherd-, Kachel- und Backofenzentralheizungen, inkl. drei
-Züge 6
+Züge
 bis 20 kW (17 200 kcal/h)
 ab 20,1 kW (17 201 kcal/h)
 Zuschlag für jeden weiteren Zug
@@ -620,21 +689,6 @@ Zuschlag für Bratöfen
 Zuschlag für Schalenbrenner
 
 4.
-
-7
-8
-
-10 Min.
-4 Min.
-4 Min.
-
-Plattenherde 8
-bis 30 dm2 Herdoberfläche
-Zuschlag für weitere 10 dm2 je
-Zuschlag für Warmwasser- und Boilereinbauten
-Zuschlag für Bratöfen
-
-6
 
 12 Min.
 4 Min.
@@ -656,7 +710,7 @@ Zuschlag für Warmwasser- und Boilereinbauten
 10 Min.
 
 Heiz-, Sitz-, Trag-, Kachel-, Bade-, Backöfen und ähnliche
-Anlagen 7
+Anlagen
 Grundansatz inkl. ein Zug
 Zuschlag für jeden weiteren Zug
 Zuschlag je Aufsatz
@@ -665,20 +719,26 @@ Zuschlag je Aufsatz
 
 nach Aufwand
 
+10 Min.
+4 Min.
+4 Min.
+
+Plattenherde
+bis 30 dm2 Herdoberfläche
+Zuschlag für weitere 10 dm2 je
+Zuschlag für Warmwasser- und Boilereinbauten
+Zuschlag für Bratöfen
+
 18 Min.
 4 Min.
 4 Min.
 4 Min.
 
-Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
-Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
-Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
-
-Nr. 746
+Nr. 746-A2
 
 7.
 
-9
+3
 
 Ölöfen
 bis 10 kW (8600 kcal/h), 1 Brenner
@@ -698,7 +758,7 @@ nach Aufwand
 
 9.1
 
-Kamine und Verbindungswege 9
+Kamine und Verbindungswege
 Bei Zentralheizungen (Ziff. 2) sind Kontrolle und Reinigung der Kamine und bis
 3 m lange Verbindungswege in der entsprechenden Vorgabezeit eingeschlossen.
 Längere Verbindungswege werden nach Pos. 9.4 verrechnet. Bei allen speziellen
@@ -726,7 +786,7 @@ nach Aufwand
 
 9.4
 
-Verbindungswege 10
+Verbindungswege
 1–5 m Länge
 5–8 m Länge
 ab 8 m Länge
@@ -741,18 +801,12 @@ nach Aufwand
 
 10. Gasfeuerungen
 Feuerungs- und Rauchabzugsanlagen
-9
 
 nach Aufwand
 
-Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
-Fassung gemäss Änderung vom 29. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 371).
+4
 
-10
-
-10
-
-Nr. 746
+Nr. 746-A2
 
 11. Gewerbliche Feuerungsanlagen
 Nicht der Raumheizung dienend, in gewerblichen, industriellen und ähnlichen Betrieben
