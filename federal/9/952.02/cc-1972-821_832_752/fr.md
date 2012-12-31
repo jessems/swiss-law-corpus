@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/821_832_752"
 title: "Ordonnance du 17 mai 1972 sur les banques et les caisses d'épargne (Ordonnance sur les banques, OB)"
 short: "OB"
 lang: "fr"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20110901-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les banques et les caisses d’épargne
 952.02
 
 (Ordonnance sur les banques, OB1)2
-du 17 mai 1972 (Etat le 1er septembre 2011)
+du 17 mai 1972 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, let. b, 4, al. 2, 4bis, al. 2, 6, al. 5, 20, al. 1, 21, al. 1, 23, al. 4,
@@ -44,7 +44,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 août 1989, en vigueur depuis le 1
 3
 RS 952.0
 4
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5279).
 5
 Abrogés par le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
@@ -59,10 +59,9 @@ Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1
 1
 
 952.02
-
-Banques et caisses d'épargne
-
 b.
+
+Banques et caisses d’épargne
 
 se refinancent dans une mesure importante auprès de plusieurs banques ne
 participant pas de manière notable à leur capital dans le but de financer pour
@@ -70,10 +69,7 @@ leur propre compte, de quelque manière que ce soit, un nombre indéterminé
 de personnes ou d’entreprises avec lesquelles elles ne forment pas une entité
 économique; ou
 
-c.
-
-…8
-
+c.8 …
 Art. 39
 1 Celui qui, selon l’art. 1, al. 2, de la loi, a l’interdiction d’accepter des dépôts du
 
@@ -93,6 +89,14 @@ accepter des dépôts du public à titre professionnel.
 professionnel au sens de la loi.
 3 Ne sont pas considérés comme des dépôts:
 
+8
+9
+10
+11
+12
+
+2
+
 a.
 
 les fonds reçus en contrepartie d’un contrat de transfert de propriété ou de
@@ -104,31 +108,22 @@ les emprunts par obligations et les autres obligations émises sous une forme
 standardisée et diffusées en grand nombre ou les droits ayant la même fonction (droits-valeurs), lorsque les créanciers sont informés de manière équivalente aux prescriptions prévues par l’art. 1156 du code des obligations
 (CO)12;
 
-c.13 les soldes en compte de clients auprès de négociants en valeurs mobilières
-ou en métaux précieux, auprès de gérants de fortune ou d’entreprises analogues qui servent uniquement à exécuter des opérations de clients, lorsqu’aucun intérêt n’est accordé sur les comptes;
-8
-9
-10
-11
-12
-13
-
-2
-
-Abrogée par l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses (RO 1997 85).
+Abrogée par l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, avec effet au
+1er fév. 1997 (RO 1997 85).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
-Cet article est abrogé.
+Cet art. est abrogé.
 Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
 RS 220
-Nouvelle teneur selon le ch. I de l’O du 14 mars 2008 (RO 2008 1199).
 
 Ordonnance
 
-d.
-
 952.02
+
+c.13 les soldes en compte de clients auprès de négociants en valeurs mobilières
+ou en métaux précieux, auprès de gérants de fortune ou d’entreprises analogues qui servent uniquement à exécuter des opérations de clients, lorsqu’aucun intérêt n’est accordé sur les comptes;
+d.
 
 les fonds dont l’acceptation est liée de manière indissoluble à un contrat
 d’assurance sur la vie, à la prévoyance professionnelle ou à d’autres formes
@@ -169,38 +164,31 @@ nature, la valeur des actifs apportés et le montant des passifs repris doivent 
 vérifiés par une société d’audit agréée par l’Autorité fédérale de surveillance des
 marchés financiers (FINMA); il en sera de même en cas de transformation d’une
 entreprise en banque.16
-2 En cas de transformation d’une entreprise existante en banque, le capital libéré
 
-peut être inférieur à 10 millions de francs si le total des fonds propres de base selon
-l’art. 23 de l’ordonnance du 29 septembre 2006 sur les fonds propres17 atteint au
-moins ce montant. La FINMA18 décide dans chaque cas d’espèce.19
+13
 14
 15
 16
-17
-18
 
-19
-
+Nouvelle teneur selon le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1199).
 RS 831.40
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5279).
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-RS 952.03
-Nouvelle expression selon le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu
-compte de cette modification dans tout le présent texte.
-Introduit par le ch. I de l’O du 12 déc. 1994 (RO 1995 253). Nouvelle teneur selon le ch. 1
-de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres, en vigueur depuis le
-1er janv. 2007 (RO 2006 4307).
 
 3
 
 952.02
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
 
+2 En cas de transformation d’une entreprise existante en banque, le capital entière-
+
+ment libéré peut être inférieur à 10 millions de francs si le total des fonds propres de
+base durs selon l’art. 21 de l’ordonnance du 1er juin 2012 sur les fonds propres
+(OFR)17 et compte tenu des corrections selon les art. 31 à 40 OFR atteint ce montant. La FINMA décide à ce sujet dans chaque cas d’espèce.18
 3 Dans des cas particuliers, la FINMA peut autoriser des exceptions, notamment:
 
 a.
@@ -216,7 +204,7 @@ risques sur une base consolidée, et
 
 c.
 
-lorsque la direction de l’organisme central peut donner des instructions obligatoires aux banques affiliées.20
+lorsque la direction de l’organisme central peut donner des instructions obligatoires aux banques affiliées.19
 
 Art. 5
 1 La réciprocité prévue à l’art. 3bis, al. 1, de la loi est assurée en particulier lorsque:
@@ -235,32 +223,29 @@ applicables aux banques étrangères établies en Suisse.
 
 al. 1, de la loi, la réciprocité est assurée lorsque des banques suisses peuvent ouvrir
 dans l’Etat étranger des représentations permanentes assumant des fonctions identiques.
-Art. 621
+Art. 620
 1 Les demandes d’autorisation pour l’ouverture de nouvelles banques doivent conte-
 
 nir des indications sur les personnes chargées d’administrer et de gérer la banque au
 sens de l’art. 3, al. 2, let. c, de la loi, et sur les détenteurs de participations qualifiées
 au sens de l’art. 3, al. 2, let. cbis, de la loi. Elles doivent notamment contenir:
+a.
 
+17
+18
+
+19
 20
-21
 
 4
 
-a.
-
 pour les personnes physiques: des informations sur la nationalité, sur le
 domicile, sur les participations qualifiées détenues dans d’autres entités et
-sur d’éventuelles procédures judiciaires et administratives pendantes, ainsi
-qu’un curriculum vitae signé, des références et un extrait du casier judiciaire;
 
-b.
-
-pour les sociétés: les statuts, un extrait du Registre du commerce ou une
-attestation analogue, une description des activités, de la situation financière
-et, le cas échéant, de la structure du groupe ainsi que des informations sur
-d’éventuelles procédures judiciaires et administratives, pendantes ou terminées.
-
+RS 952.03
+Introduit par le ch. I de l’O du 12 déc. 1994 (RO 1995 253). Nouvelle teneur selon le ch. 2
+de l’annexe 6 à l’O du 1er juin 2012 sur les fonds propres, en vigueur depuis le
+1er janv. 2013 (RO 2012 5441).
 Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
@@ -270,13 +255,22 @@ Ordonnance
 
 952.02
 
+sur d’éventuelles procédures judiciaires et administratives pendantes, ainsi
+qu’un curriculum vitae signé, des références et un extrait du casier judiciaire;
+b.
+
+pour les sociétés: les statuts, un extrait du Registre du commerce ou une
+attestation analogue, une description des activités, de la situation financière
+et, le cas échéant, de la structure du groupe ainsi que des informations sur
+d’éventuelles procédures judiciaires et administratives, pendantes ou terminées.
+
 2 Les demandes d’autorisation complémentaires selon l’art. 3ter de la loi et les communications concernant la détention de participations qualifiées, conformément à
 l’art. 3, al. 5 et 6, de la loi, doivent contenir les informations prévues à l’al. 1.
 3 Les actionnaires détenant des participations qualifiées doivent déclarer s’ils acquiè-
 
 rent la participation pour leur propre compte ou à titre fiduciaire pour le compte de
 tiers et s’ils ont accordé sur celle-ci des options ou autres droits de même nature.
-Art. 6a22
+Art. 6a21
 1 La
 
 banque annonce l’état des participations qualifiées à la FINMA dans les
@@ -288,7 +282,7 @@ actionnaires détenant des participations qualifiées à la date de clôture ain
 3 Les informations prévues à l’art. 6, al. 1 et 3, doivent en outre être fournies en ce
 
 qui concerne les actionnaires qui n’ont pas été annoncés auparavant.
-Art. 6b23
+Art. 6b22
 1 Avant d’être active à l’étranger selon l’art. 3, al. 7, de la loi, la banque communi-
 
 que à la FINMA toutes les informations nécessaires à l’appréciation de cette activité,
@@ -307,7 +301,7 @@ le nom des personnes chargées de l’administration et de la gestion;
 
 d.
 
-la société d’audit24;
+la société d’audit23;
 
 e.
 
@@ -316,10 +310,9 @@ l’autorité chargée de la surveillance du pays d’accueil.
 2 La banque doit communiquer également la cessation ou toute modification notable
 
 de l’activité ainsi que tout changement de réviseur et d’autorité de surveillance.
-
+21
 22
 23
-24
 
 Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
@@ -332,20 +325,20 @@ marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
 952.02
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
 
 3. Organisation interne
 Art. 7
 1 La banque doit définir de façon précise le champ et le rayon géographique de ses
 
-activités dans ses statuts, ses contrats de société ou ses règlements.25
-2 …26
+activités dans ses statuts, ses contrats de société ou ses règlements.24
+2 …25
 3 Le champ d’activité et le rayon géographique d’activité doivent correspondre aux
 ressources financières et à l’organisation administrative de la banque.
 4 La direction effective de la banque doit se situer en Suisse. Sont réservées les
 
 directives générales et les décisions relatives à la surveillance du groupe, lorsque la
-banque fait partie d’un groupe exerçant une activité dans le domaine financier soumis à une surveillance des autorités étrangères sur une base consolidée appropriée.27
+banque fait partie d’un groupe exerçant une activité dans le domaine financier soumis à une surveillance des autorités étrangères sur une base consolidée appropriée.26
 Art. 8
 1 Si la nature ou l’ampleur des opérations exige la création d’un organe responsable
 
@@ -357,7 +350,7 @@ lance et du contrôle d’une banque ne peut faire partie de la direction.
 3 Dans des cas spéciaux, la FINMA peut accorder une exception en la subordonnant
 
 à certaines conditions.
-Art. 928
+Art. 927
 1 La banque veille sur le plan interne à une séparation efficace des fonctions entre le
 
 négoce, la gestion de fortunes et l’exécution des transactions. La FINMA peut, si les
@@ -369,16 +362,17 @@ gestion des risques ainsi que les compétences et la procédure en matière d’
 l’autorisation d’effectuer des opérations à risques. Elle doit notamment déterminer,
 limiter et contrôler les risques de crédit, les risques de pertes, les risques liés au marché, à l’exécution des transactions et au manque de liquidité, les risques opérationnels et juridiques, ainsi que les risques susceptibles de ternir sa réputation.
 
+24
 25
 26
 27
-28
 
 6
 
 Nouvelle teneur selon l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, en vigueur
 depuis le 1er fév. 1997 (RO 1997 85).
-Abrogé par l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses (RO 1997 85).
+Abrogé par l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, avec effet au
+1er fév. 1997 (RO 1997 85).
 Introduit par le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
 (RO 1995 253).
 Nouvelle teneur selon l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses, en vigueur
@@ -391,16 +385,16 @@ Ordonnance
 3 La documentation interne de la banque concernant les décisions et la surveillance
 
 relatives aux affaires comportant des risques doit être conçue de façon à permettre à
-la société d’audit d’apprécier correctement les activités.29
+la société d’audit d’apprécier correctement les activités.28
 4 La banque veille à ce qu’il y ait un système de contrôle interne efficace. Elle insti-
 
 tue notamment un organe interne de révision indépendant de la direction (inspectorat). La FINMA peut, si les circonstances le justifient, exempter une banque de
-l’obligation d’instituer un organe interne de révision.30
+l’obligation d’instituer un organe interne de révision.29
 Art. 10
 Les banquiers privés sont tenus de consigner dans leur contrat de société ou dans un
 règlement les dispositions afférentes à l’organisation de leur établissement.
 
-4.31 Surveillance des groupes et des conglomérats
+4.30 Surveillance des groupes et des conglomérats
 Art. 11
 
 Domaine financier
@@ -419,7 +413,7 @@ actives dans le domaine financier (société holding).
 
 2 L’activité en qualité d’entreprise d’assurances (domaine des assurances) est assimi-
 
-lée à une activité dans le domaine financier si la présente ordonnance ou l’ordonnance du 29 septembre 2006 sur les fonds propres32 ne prévoit pas de prescriptions
+lée à une activité dans le domaine financier si la présente ordonnance ou l’ordonnance du 29 septembre 2006 sur les fonds propres31 ne prévoit pas de prescriptions
 dérogatoires.
 Art. 12
 
@@ -433,12 +427,13 @@ entreprises ou les domine d’une autre manière.
 
 8 novembre 1934 sur les banques peut résulter d’autres circonstances, comme en
 particulier
-
+a.
+28
 29
 30
 31
-32
 
+des implications personnelles ou financières;
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des
@@ -451,11 +446,7 @@ RS 952.03
 
 952.02
 
-Banques et caisses d'épargne
-
-a.
-
-des implications personnelles ou financières;
+Banques et caisses d’épargne
 
 b.
 
@@ -550,325 +541,295 @@ Ordonnance
 
 financiers.
 
-5. Liquidités
-Art. 1533
-Art. 1634
+5. …
+Art. 1532
+Art. 1633
+Art. 16a34
+Art. 1735
+Art. 17a36
+Art. 18 à 2037
 
-Actifs disponibles
+6.38 …
+6a. Plan d’urgence pour les banques d’importance systémique39
+Art. 2140
 
-1 Sont réputés actifs disponibles (liquidités) selon l’art. 4 de la loi, pour leur valeur
+Plan d’urgence
 
-comptable:
-a.
+1 La
 
-les fonds immédiatement disponibles;
+banque d’importance systémique s’assure que ses fonctions d’importance
+systémique au sens de l’art. 8 de la loi peuvent être poursuivies sans interruption,
+indépendamment des autres parties de la banque, en cas de menace d’insolvabilité.
+Elle prend les mesures nécessaires à cet effet.
 
-b.
-
-les valeurs admises en pension (opérations «repos») par la Banque nationale
-dans le cadre de la politique monétaire;
-
-c.35 les titres de créance de débiteurs domestiques négociés sur un marché représentatif, à l’exception des propres titres de la banque et des sociétés formant
-avec elle une entité économique;
-d.
-
-les valeurs admises au réescompte, en nantissement (lombard) ou en pension
-(«opérations repos») par la banque centrale étrangère du pays où est
-implantée une succursale;
-
-e.36 les titres de créance d’Etats étrangers et d’autres collectivités de droit public
-négociés sur un marché représentatif;
-f.37 les titres de créance et les acceptations de banques étrangères de premier
-ordre ainsi que d’autres titres équivalents jusqu’à six mois d’échéance;
-g.
-
-les métaux précieux (or, argent, platine, palladium) et les avoirs en métaux
-précieux jusqu’à un mois d’échéance, sous déduction des engagements respectifs correspondants;
-
-h.38 les comptes courants débiteurs et les avances à terme fixe jusqu’à un mois
-d’échéance, garantis par des valeurs selon les let. b et c;
-i.
-
+32
 33
 34
 35
 36
 37
 38
-
-l’excédent des actifs disponibles à compenser (art. 16a) sur les engagements
-à court terme à compenser (art. 17a).
+39
+40
 
 Abrogé par le ch. I de l’O du 24 mars 2004, avec effet au 1er janv. 2005 (RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
+Abrogés par l’art. 32 de l’O du 30 nov. 2012 sur les liquidités, avec effet au 1er janv. 2013
+(RO 2012 7251).
+Introduit par le ch. I de l’O du 25 nov. 1987 (RO 1988 106). Abrogé par l’art. 32 de l’O
+du 30 nov. 2012 sur les liquidités, avec effet au 1er janv. 2013 (RO 2012 7251).
+Abrogé par l’art. 32 de l’O du 30 nov. 2012 sur les liquidités, avec effet au 1er janv. 2013
+(RO 2012 7251).
+Introduit par le ch. I de l’O du 25 nov. 1987 (RO 1988 106). Abrogé par l’art. 32 de l’O
+du 30 nov. 2012 sur les liquidités, avec effet au 1er janv. 2013 (RO 2012 7251).
+Abrogés par l’art. 32 de l’O du 30 nov. 2012 sur les liquidités, avec effet au 1er janv. 2013
+(RO 2012 7251).
+Abrogé par le ch. 1 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres, avec effet
+au 1er janv. 2007 (RO 2006 4307).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5435).
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5435).
 
 9
 
 952.02
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
 
-2 Les actifs disponibles, représentant des engagements de débiteurs à l’étranger, ne
+2 Elle décrit dans un plan d’urgence les mesures requises et prouve ainsi à la FINMA
 
-peuvent être pris en considération que dans la mesure où le paiement en monnaie
-suisse ou le transfert en Suisse de paiements à effectuer en monnaie étrangère est
-assuré.
-3 Les actifs disponibles remis en nantissement doivent être déduits jusqu’à concur-
+qu’elle est à même de remplir ses obligations selon l’al. 1, 1re phrase, conformément
+à l’expérience générale et en l’état actuel des connaissances.
+3 Les mesures du plan d’urgence doivent être appliquées à titre préparatoire si cela
 
-rence des engagements existants pour lesquels ils répondent, y compris la marge de
-couverture.
-Art. 16a39
+est nécessaire à la poursuite sans interruption des fonctions d’importance systémique. La FINMA accorde aux banques un délai approprié pour leur mise en œuvre.
+4 La
 
-Actifs disponibles à compenser40
+banque d’importance systémique doit actualiser le plan d’urgence chaque
+année, avant la fin du deuxième trimestre, et le remettre à la FINMA. Des actualisations doivent également être remises si des modifications impliquent un remaniement du document ou si la FINMA le demande.
+Art. 21a41
 
-Les actifs disponibles suivants, jusqu’à un mois d’échéance, doivent être compensés:41
+Examen du plan d’urgence
+
+La FINMA examine les mesures du plan d’urgence quant à leur efficacité en cas de
+menace d’insolvabilité de la banque. Lors de cet examen, elle tient compte du degré
+d’application des mesures prévues à l’art. 21, al. 3. Elle examine notamment si:
+
+41
+
+10
+
 a.
 
-les avoirs en banque à vue ou à terme;
+la poursuite des fonctions d’importance systémique est garantie sur le plan
+technique aussi bien qu’organisationnel, en tenant compte du temps à disposition, du coût, des obstacles juridiques et des ressources nécessaires;
 
-b.42
+b.
 
-les titres de créance, dans la mesure où ils ne sont pas pris en compte selon
-l’art. 16;
+les rapports juridiques et économiques au sein du groupe financier, notamment les garanties et les financements internes, et les rapports de même
+nature relatifs aux clients et à d’autres tiers n’entravent pas la poursuite des
+fonctions d’importance systémique;
 
 c.
 
-les créances comptables à court terme; les créances comptables à court terme
-sont des créances non garanties à terme fixe jusqu’à un an d’échéance envers
-des débiteurs de premier ordre qui ont émis des obligations, des «notes» ou
-des papiers monétaires;
+la planification des fonds propres et des liquidités destinés à la poursuite des
+fonctions d’importance systémique prévoit une dotation correspondante suffisante pour appliquer le plan d’urgence;
 
 d.
 
-les avoirs figurant sous «autres actifs».
+des processus adéquats et l’infrastructure requise pour l’opérabilité des fonctions d’importance systémique sont prévus et l’accès aux ressources nécessaires est garanti à tout moment, indépendamment des parties de la banque
+n’ayant pas une importance systémique;
 
-Art. 1743
+e.
 
-Engagements à court terme devant être couverts44
+les ressources personnelles nécessaires à la poursuite des fonctions d’importance systémique sont disponibles, fonctions de conduite et de contrôle comprises;
 
-Les engagements à court terme suivants doivent être couverts:45
-a.46 l’excédent des engagements à court terme à compenser (art. 17a) sur les
-actifs disponibles à compenser (art. 16a);
+f.
 
-39
-40
-41
+les contrats relatifs à la poursuite des fonctions d’importance systémique
+conclus au sein du groupe, notamment les garanties et les financements
+internes, de même que les contrats de même nature conclus avec des clients
+et d’autres tiers sont enregistrés avec les documents d’affaires correspondants et si la liste est mise à jour régulièrement;
+
+g.
+
+le plan d’urgence est compatible avec les lois et les exigences de surveillance essentielles à l’étranger.
+
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5435).
+
+952.02
+
+Ordonnance
+
+Art. 21b42
+
+Correction des lacunes et mesures ordonnées
+
+1 Si le plan d’urgence ne répond pas aux exigences relatives à la poursuite des fonc-
+
+tions d’importance systémique en cas de menace d’insolvabilité, la FINMA fixe à la
+banque un délai adéquat pour corriger les lacunes constatées. Elle peut à cet égard
+faire des propositions concrètes.
+2 Si la banque ne comble pas ces lacunes dans le délai imparti, la FINMA lui accorde
+
+un délai supplémentaire. Lorsque les lacunes ne sont toujours pas corrigées à l’issue
+du délai supplémentaire, la FINMA peut notamment ordonner les mesures suivantes:
+a.
+
+constitution d’une entité juridique indépendante en Suisse, à laquelle les
+fonctions d’importance systémique pourront être transférées;
+
+b.
+
+adaptation de la structure juridique et opérationnelle de la banque afin que
+les fonctions d’importance systémique puissent être dissociées rapidement;
+
+c.
+
+dissociation de l’infrastructure et des services nécessaires à la poursuite des
+fonctions d’importance systémique dans une société dirigée de manière centralisée au sein du groupe financier ou dans une entité hors de ce dernier.
+
+Art. 21c43
+
+Déclenchement du plan d’urgence
+
+1 Lorsque les conditions prévues à l’art. 25, al. 1, de la loi sont remplies, la FINMA
+
+peut ordonner, sur la base du plan d’urgence, les mesures protectrices et les mesures
+applicables en cas d’insolvabilité selon le chapitre XI de la loi qui sont requises pour
+garantir les fonctions d’importance systémique.
+2 Une banque d’importance systémique ne satisfait pas aux exigences en matière de
+
+fonds propres selon l’art. 25, al. 1, de la loi sur les banques:
+a.
+
+lorsque la conversion ou l’abandon de créances selon l’art. 130, al. 2, OFR44
+doit être déclenché; ou
+
+b.
+
+dans le cas prévu à l’art. 42, al. 4, OFR.
+
+6b. Amélioration de la capacité d’assainissement et de liquidation
+des banques d’importance systémique45
+Art. 2246
+
+Plan de stabilisation et plan de liquidation
+
+1 La banque d’importance systémique est tenue d’élaborer un plan de stabilisation
+
+(recovery plan). La banque y présente les mesures qu’elle entend prendre pour se
 42
 43
 44
 45
 46
 
-10
-
-b.
-
-50 % des créanciers à vue de même que d’autres comptes, livrets ou carnets
-sans limitation de retrait;
-
-c.
-
-15 % des avoirs sur livrets, carnets, comptes d’épargne ou de dépôt et des
-comptes similaires avec limitation de retrait (sans les fonds déposés dans le
-cadre de la prévoyance liée).
-Introduit par le ch. I de l’O du 25 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1988 106).
-Introduit par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
-Nouvelle teneur selon le ch. I de l’O du 25 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1988 106).
-Introduit par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-
-952.02
-
-Ordonnance
-
-Art. 17a47
-
-Engagements à court terme à compenser48
-
-1 Les engagements à court terme suivants, jusqu’à un mois d’échéance, doivent être
-
-compensés:49
-a.
-
-les engagements en banque à vue ou à terme;
-
-b.
-
-les créanciers à terme;
-
-c.
-
-les fonds déposés dans le cadre de la prévoyance liée;
-
-d.
-
-les obligations, obligations de caisse et bons de caisse;
-
-e.
-
-les engagements sur métaux précieux, sous déduction des avoirs ou des
-stocks correspondants;
-
-f.
-
-les engagements figurant sous «autres passifs».
-
-2 Les dettes contractées contre nantissement d’actifs disponibles (art. 16, al. 3) peu-
-
-vent être déduites au préalable du montant des engagements à court terme et
-n’entrent pas dans cette compensation.50
-Art. 1851
-
-Taux de couverture, obligation d’annoncer et consolidation52
-
-1 Les actifs disponibles (art. 16) doivent constamment représenter au moins 33 %
-
-des engagements à court terme (art. 17). Pour le calcul, il faut tout d’abord compenser les actifs disponibles selon l’art. 16a et les engagements à court terme selon
-l’art. 17a. Le solde correspond à l’excédent au sens de l’art. 16, al. 1, let. i, ou de
-l’art. 17, let. a.53
-2 La banque est tenue d’avertir la société d’audit54 lorsque ses engagements à vue et
-jusqu’à un mois d’échéance envers un client ou une banque excédent 10 % de
-l’ensemble des engagements à vue et jusqu’à un mois d’échéance qui ne sont pas
-compensés. On ne prendra en compte les dépôts au sens de l’art. 17, let. c, qu’au
-taux prévu à ce même article. Les engagements à l’égard de sociétés juridiquement
-indépendantes et de personnes physiques qui, en raison de leurs liens, concentrent en
-leurs mains plus de 50 % du capital sont considérés comme formant une seule entité.
-
-47
-48
-49
-50
-51
-52
-53
-54
-
-Introduit par le ch. I de l’O du 25 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1988 106).
-Introduit par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 25 nov. 1987, en vigueur depuis le 1er janv. 1988
-(RO 1988 106).
-Introduit par le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
-Nouvelle expression selon le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5435).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5435).
+RS 952.03
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5435).
+Nouvelle teneur selon le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5435).
 
 11
 
 952.02
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
 
-3 Les banques doivent veiller à disposer d’une liquidité adéquate dans le groupe
+stabiliser durablement en cas de crise de manière à pouvoir poursuivre son activité
+sans intervention de l’Etat. Ce plan doit être soumis à l’approbation de la FINMA.
+2 La FINMA élabore un plan de liquidation (resolution plan) dans lequel elle indique
 
-financier et dans le conglomérat financier au sens des art. 6 à 12 de l’ordonnance du
-29 septembre 2006 sur les fonds propres55.56
-Art. 1957
+comment réaliser l’assainissement ou la liquidation de la banque d’importance
+systémique qu’elle a ordonnés. La banque doit fournir les informations nécessaires à
+cet effet.
+3 Le plan de stabilisation et le plan de liquidation doivent tenir compte des disposi-
 
-Liquidités complémentaires
+tions relatives à la stabilisation, à l’assainissement et à la liquidation émises par les
+autorités de surveillance et les banques centrales étrangères.
+4 La banque d’importance systémique remet à la FINMA chaque année, avant la fin
 
-1 Les banques qui détiennent des dépôts privilégiés au sens de l’art. 37a de la loi
+du deuxième trimestre, le plan de stabilisation et les informations nécessaires au plan
+de liquidation. Les mêmes documents doivent être remis si des modifications impliquent un remaniement du document ou si la FINMA le demande.
+5 Lors de la remise des documents, elle décrit les mesures mentionnées à l’art. 22b
 
-doivent disposer, en plus des liquidités de l’art. 18, d’actifs disponibles supplémentaires au sens de l’art. 16 dans la mesure de leur obligation de garantie au sens de
-l’art. 37h, al. 3, de la loi.58
-2 Les banques communiquent à la FINMA, dans le cadre du système d’annonce
+qui visent à améliorer la capacité d’assainissement et de liquidation en Suisse et à
+l’étranger qu’elle a prévues ou déjà réalisées.
+Art. 22a47
 
-général, la somme:
+Assouplissements relatifs à la composante progressive
+des fonds propres
+
+1 La FINMA accorde des assouplissements relatifs à la composante progressive
+
+en vertu de l’art. 130 OFR48 si la banque d’importance systémique améliore très
+vraisemblablement sa capacité d’assainissement et de liquidation en Suisse et à
+l’étranger grâce aux mesures selon l’art. 22b. Pour ce faire, elle tient compte du
+degré d’application de ces mesures en Suisse et à l’étranger.
+2 Le respect des exigences énoncées à l’art. 9, al. 2, let. d, de la loi ne donne droit à
+
+aucun assouplissement.
+Art. 22b49
+
+Mesures visant à améliorer la capacité d’assainissement
+et de liquidation
+
+Les mesures visant à améliorer la capacité d’assainissement et de liquidation de la
+banque peuvent notamment comprendre les éléments suivants:
 a.
 
-des dépôts inscrits selon l’art. 25, al. 1, dans les rubriques 2.3 à 2.5 du bilan,
-pour la fin de chaque exercice;
-
-b. 59 des dépôts inscrits au bilan selon la let. a et qui sont privilégiés selon
-l’art. 37a de la loi;
-c.60 des dépôts selon la let. b qui sont garantis par l’art. 37h de la loi.
-3 La FINMA calcule, sur la base des données communiquées selon l’al. 2, let. c, les
-
-liquidités complémentaires nécessaires et les communique à chaque banque. 61
-4 Les liquidités complémentaires doivent être garanties proportionnellement dès le
-
-1er juillet.
-5 La FINMA peut exceptionnellement exiger d’une banque qu’elle publie de manière
-
-appropriée le montant à annoncer selon l’al. 2, let. c, si cela parait nécessaire à la
-protection des créanciers non privilégiés.62
-Art. 2063
-
-Etat de liquidité
-
-1 La FINMA a recours à la Banque nationale pour contrôler le respect des disposi-
-
-tions relatives à la liquidité.
-
-55
-56
-57
-58
-59
-60
-61
-62
-63
+47
+48
+49
 
 12
 
+améliorations et décentralisations structurelles:
+1. structure juridique axée sur les unités d’affaires (business-aligned legal
+entities),
+2. création d’unités de service juridiquement indépendantes,
+3. suppression ou prévention des devoirs d’assistance de fait, notamment
+en créant une structure de conduite indépendante,
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5435).
 RS 952.03
-Nouvelle teneur selon le ch. 1 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres,
-en vigueur depuis le 1er janv. 2007 (RO 2006 4307).
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2005 4849).
-Nouvelle teneur selon le ch. I de l’O du 24 août 2011, en vigueur depuis le 1er sept. 2011
-(RO 2011 3931).
-Nouvelle teneur selon le ch. I de l’O du 24 août 2011, en vigueur depuis le 1er sept. 2011
-(RO 2011 3931).
-Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 2465).
-Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 2465).
-Nouvelle teneur selon le ch. I de l'O du 13 mai 2009, en vigueur depuis le 1er juin 2009
-(RO 2009 2465).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 2875).
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 5435).
 
 952.02
 
 Ordonnance
 
-2 Les banques établissent trimestriellement un état de liquidité. La FINMA élabore le
+4.
 
-formulaire prévu à cet effet.
+réduction des asymétries géographiques ou bilancielles;
 
-6.64 …
-Art. 21 à 22
+b.
 
-7.65 Comptes annuels
+décentralisations financières pour limiter les risques de contagion:
+1. réduction des participations en capital entre les entités juridiques (sur le
+plan horizontal),
+2. limitation de l’octroi de crédits et de garanties sans sûretés au sein du
+groupe financier (sur le plan horizontal),
+3. création d’une structure incitative en vue d’un financement interne aussi
+proche que possible du marché;
+
+c.
+
+décentralisation opérationnelle pour protéger les données et poursuivre les
+principales prestations d’exploitation:
+1. octroi d’un accès aux portefeuilles de données, aux banques de données
+et aux moyens informatiques et garantie de leur utilisation,
+2. séparation ou dissociation durable des fonctions essentielles,
+3. accès aux systèmes essentiels à l’exploitation et poursuite de leur utilisation.
+
+7.50 Comptes annuels
 Art. 23
 
 Eléments constitutifs
@@ -898,10 +859,18 @@ reconnus régissant l’établissement des comptes de groupe.
 
 qui occupent moins de 50 personnes sont libérés de l’obligation de dresser des
 comptes consolidés.
-4 Les comptes consolidés doivent néanmoins être établis si:
+50
 
-64
-65
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
+(RO 1995 253).
+
+13
+
+952.02
+
+Banques et caisses d’épargne
+
+4 Les comptes consolidés doivent néanmoins être établis si:
 
 a.
 
@@ -915,17 +884,6 @@ c.
 
 des participants qui représentent ensemble 10 % au moins du capital social
 l’exigent;
-
-Abrogé par le ch. 1 de l’annexe 7 à l’O du 29 sept. 2006 sur les fonds propres, avec effet
-au 1er janv. 2007 (RO 2006 4307).
-Nouvelle teneur selon le ch. I de l’O du 12 déc. 1994, en vigueur depuis le 1er fév. 1995
-(RO 1995 253).
-
-13
-
-952.02
-
-Banques et caisses d'épargne
 
 d.
 
@@ -993,6 +951,10 @@ d.
 
 le caractère essentiel des informations;
 
+952.02
+
+Ordonnance
+
 e.
 
 la prudence;
@@ -1008,10 +970,6 @@ la continuité dans la présentation et l’évaluation;
 h.
 
 la délimitation dans le temps;
-
-952.02
-
-Ordonnance
 
 i.
 
@@ -1081,25 +1039,20 @@ Passifs
 2.1
 2.2
 2.3
+
+Engagements résultant de papiers monétaires
+Engagements envers les banques
+Engagements envers la clientèle sous forme d’épargne et de placements
+
+15
+
+952.02
 2.4
 2.5
 2.6
 2.7
 2.8
 2.9
-
-Engagements résultant de papiers monétaires
-Engagements envers les banques
-Engagements envers la clientèle sous forme d’épargne et de placements
-Autres engagements envers la clientèle
-Obligations de caisse
-Prêts des centrales d’émission de lettres de gage et emprunts
-Comptes de régularisation
-Autres passifs
-Correctifs de valeurs et provisions
-15
-
-952.02
 2.10
 2.11
 2.12
@@ -1109,8 +1062,14 @@ Correctifs de valeurs et provisions
 2.16
 2.17
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
 
+Autres engagements envers la clientèle
+Obligations de caisse
+Prêts des centrales d’émission de lettres de gage et emprunts
+Comptes de régularisation
+Autres passifs
+Correctifs de valeurs et provisions
 Réserves pour risques bancaires généraux
 Capital social
 Réserve légale générale
@@ -1170,6 +1129,13 @@ sous la rubrique correctifs de valeurs et provisions selon l’al. 1, ch. 2.9.
 5 Les propres titres de participation du portefeuille destiné au négoce ne sont pas pris
 
 en compte lors de la constitution de la réserve spécifique selon l’al. 1, ch. 2.13.
+
+16
+
+952.02
+
+Ordonnance
+
 6 Le bilan intermédiaire doit être dressé conformément à l’al. 1. Les rubriques créan-
 
 ces et engagements envers les sociétés du groupe et les participants qualifiés citées à
@@ -1181,12 +1147,6 @@ Structure du compte de résultat
 1 Le compte de résultat du bouclement individuel doit contenir au moins les rubri-
 
 ques suivantes:
-16
-
-952.02
-
-Ordonnance
-
 1
 
 Produits et charges de l’activité bancaire ordinaire
@@ -1260,21 +1220,6 @@ Charges extraordinaires
 Impôts
 Bénéfice/Perte de l’exercice
 
-3
-
-Répartition du bénéfice/Couverture de la perte
-
-3.1
-3.2
-3.3
-3.4
-
-Bénéfice/Perte de l’exercice
-Bénéfice/Perte reporté
-Bénéfice/Perte au bilan
-Répartition du bénéfice
-– Attribution à la réserve légale générale
-
 1.1.3
 1.1.4
 1.1.5
@@ -1289,18 +1234,33 @@ Répartition du bénéfice
 
 952.02
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
 
+3
+
+Répartition du bénéfice/Couverture de la perte
+
+3.1
+3.2
+3.3
+3.4
+
+Bénéfice/Perte de l’exercice
+Bénéfice/Perte reporté
+Bénéfice/Perte au bilan
+Répartition du bénéfice
+– Attribution à la réserve légale générale
 – Attribution à d’autres réserves
 – Distributions sur le capital social
 – Autres répartitions du bénéfice
+
+3.5
+
 Perte à couvrir
 – Prélèvement sur la réserve légale générale
 – Prélèvement sur d’autres réserves
 – Autres modes de couverture de la perte
 Bénéfice/Perte reporté
-
-3.5
 
 2 Les autres rubriques essentielles pour une banque doivent être mentionnées en sus
 
@@ -1336,8 +1296,11 @@ l’origine de la variation des liquidités durant l’exercice.
 2 Le tableau de financement du bouclement individuel doit contenir au moins les
 
 rubriques suivantes:
-
 18
+
+952.02
+
+Ordonnance
 
 a.
 
@@ -1354,10 +1317,6 @@ flux de fonds des mutations dans l’actif immobilisé;
 d.
 
 flux de fonds de l’activité bancaire.
-
-952.02
-
-Ordonnance
 
 3 Le flux de fonds de l’activité bancaire doit être structuré de manière à présenter le
 
@@ -1435,19 +1394,19 @@ Montant total des actifs mis en gage ou cédés en garantie de propres
 engagements ainsi que des actifs qui font l’objet d’une réserve de
 propriété.
 
+19
+
+952.02
+
 3.7
+
+Banques et caisses d’épargne
 
 Engagements envers les propres institutions de prévoyance professionnelle.
 
 3.8
 
 Emprunts obligataire en cours.
-
-19
-
-952.02
-
-Banques et caisses d'épargne
 
 3.9
 
@@ -1521,6 +1480,12 @@ Répartition des actifs et des passifs entre la Suisse et l’étranger selon le
 principe du domicile, pour autant que la banque présente un total du
 bilan d’un milliard de francs au moins ou occupe plus de 50 personnes.
 
+20
+
+952.02
+
+Ordonnance
+
 3.15
 
 Répartition du total des actifs par pays ou groupes de pays, pour autant
@@ -1531,12 +1496,6 @@ plus de 50 personnes.
 3.15.1
 
 La banque peut définir elle-même le degré de détail de la répartition.
-
-20
-
-952.02
-
-Ordonnance
 
 3.15.2
 
@@ -1601,22 +1560,22 @@ Répartition de la rubrique autres charges d’exploitation en coût des
 locaux, de l’informatique, des machines, du mobilier, des véhicules et
 des autres installations ainsi qu’en autres charges d’exploitation.
 
+21
+
+952.02
+
+Banques et caisses d’épargne
+
 5.5
 
 Commentaire des pertes essentielles, des produits et charges extraordinaires ainsi que des dissolutions essentielles de réserves latentes, de
 réserves pour risques bancaires généraux et de correctifs de valeurs et
 provisions devenus libres.
 
-21
-
-952.02
-
-Banques et caisses d'épargne
-
 5.6
 
 Réévaluations au sein de l’actif immobilisé au plus à concurrence de la
-valeur d’acquisition (art. 665 à 665a CO66); les réévaluations doivent
+valeur d’acquisition (art. 665 à 665a CO51); les réévaluations doivent
 être motivées.
 
 5.7
@@ -1665,11 +1624,7 @@ présumée constituer une influence importante.
 d’une participation majoritaire ou d’une domination d’autre manière, elles peuvent
 être consolidées selon la méthode de l’intégration globale. Dans les deux hypothèses, les influences essentielles sur des rubriques individuelles des comptes annuels
 doivent être mises en évidence dans l’annexe.
-5 Les participations de 50 % dans des entreprises conjointes peuvent être intégrées
-
-dans la consolidation selon la méthode de l’intégration proportionnelle ou prises en
-compte selon la méthode de la mise en équivalence.
-66
+51
 
 22
 
@@ -1679,6 +1634,10 @@ RS 220
 
 Ordonnance
 
+5 Les participations de 50 % dans des entreprises conjointes peuvent être intégrées
+
+dans la consolidation selon la méthode de l’intégration proportionnelle ou prises en
+compte selon la méthode de la mise en équivalence.
 6 Les participations temporaires ne doivent pas être consolidées. Les participations
 
 non consolidées sont portées au bilan à la valeur d’acquisition, déduction faite des
@@ -1730,19 +1689,18 @@ Structure du tableau de financement consolidé
 al. 2 et 3.
 2 Les rubriques sont élargies en fonction des particularités des comptes de groupe.
 
+23
+
+952.02
 Art. 25i
+
+Banques et caisses d’épargne
 
 Annexe des comptes consolidés
 
 1 Dans la mesure où les alinéas suivants n’en disposent pas autrement, l’annexe des
 
 comptes de groupe doit être établie selon l’art. 25c, al. 1.
-23
-
-952.02
-
-Banques et caisses d'épargne
-
 2 Les principes d’établissement des comptes de groupe doivent être indiqués en sus
 
 des indications citées à l’art. 25c, al. 1, ch. 2.
@@ -1795,6 +1753,13 @@ gestion et leurs éventuels bouclements intermédiaires.
 4 Le rapport de gestion et le bouclement intermédiaire doivent être adressés en trois
 
 exemplaires tant à la FINMA qu’à la Banque nationale suisse.
+
+24
+
+952.02
+
+Ordonnance
+
 Art. 27
 
 Délais de publication
@@ -1803,12 +1768,6 @@ Délais de publication
 
 disposition du public en consultation selon l’art. 26, respectivement dans les quatre
 mois et dans les deux mois qui suivent la date de bouclement.
-24
-
-952.02
-
-Ordonnance
-
 2 Si une banque ne peut pas observer les délais prévus à l’al. 1, elle doit demander en
 
 temps utile une prolongation à la FINMA. Celle-ci accorde un délai supplémentaire
@@ -1823,63 +1782,64 @@ ments intermédiaires, les directives de la FINMA doivent être observées.
 2 La
 
 FINMA peut admettre dans ses directives que l’établissement de comptes
-s’écarte des dispositions précitées, lorsqu’ils sont dressés selon des normes internationales reconnues qui garantissent une information du public au moins équivalente.67
+s’écarte des dispositions précitées, lorsqu’ils sont dressés selon des normes internationales reconnues qui garantissent une information du public au moins équivalente.52
 
-8. 68 ...
-Art. 29
+8. …
+Art. 2953
 
-9.69 …
-Art. 30
+9. …
+Art. 3054
 
-10.70 …
-Art. 31 et 32
+10. …
+Art. 31 et 3255
 
-11. 71 ...
-Art. 33
+52
+53
+54
+55
 
-67
-68
-69
-70
-71
-
-Introduit par le ch. I de l’O du 8 déc. 1997 (RO 1998 16).
-Abrogé par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
+Introduit par le ch. I de l’O du 8 déc. 1997, en vigueur depuis le 31 déc. 1997
+(RO 1998 16).
+Abrogé par le ch. I de l’O du 12 déc. 1994, avec effet au 1er fév. 1995 (RO 1995 253).
 Abrogé par le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-Abrogé par le ch. I de l’O du 30 oct. 1996 (RO 1996 3094).
-Abrogé par le ch. I de l'O du 14 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5279).
+Abrogés par le ch. I de l’O du 30 oct. 1996, avec effet au 1er janv. 1997 (RO 1996 3094).
 
 25
 
 952.02
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
+
+11. …
+Art. 3356
 
 12. …
-Art. 3472
-Art. 35 à 4073
-Art. 40a74
-Art. 41 et 4275
+Art. 3457
+Art. 35 à 4058
+Art. 40a59
+Art. 41 et 4260
 
 13. …
-Art. 43 à 4776
-Art. 47a77
-Art. 48 et 4978
+Art. 43 à 4761
+Art. 47a62
+Art. 48 et 4963
 
-72
-73
-74
+56
+57
+58
+59
 
-75
-76
-77
+60
+61
+62
 
-78
+63
 
 26
 
-Abrogé par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
+Abrogé par le ch. I de l’O du 14 oct. 2009, avec effet au 1er janv. 2010 (RO 2009 5279).
+Abrogé par le ch. I de l’O du 12 déc. 1994, avec effet au 1er fév. 1995 (RO 1995 253).
 Abrogés par le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Introduit par l’art. 57 ch. 1 de l’O du 2 déc. 1996 sur les bourses (RO 1997 85). Abrogé
@@ -1900,14 +1860,14 @@ financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 Ordonnance
 
 14. …
-Art. 5079
-Art. 50a80
-Art. 5181
-Art. 51a et 51b82
-Art. 52 à 5483
+Art. 5064
+Art. 50a65
+Art. 5166
+Art. 51a et 51b67
+Art. 52 à 5468
 
-15.84 Garantie des dépôts
-Art. 55 et 5685
+15.69 Garantie des dépôts
+Art. 55 et 5670
 Art. 57
 
 Plan de remboursement
@@ -1916,23 +1876,23 @@ Plan de remboursement
 
 nommé par la FINMA dresse un plan de remboursement comprenant les créances
 inscrites dans les livres de la banque qui sont considérées comme dépôts garantis au
-sens de l’art. 37h de la loi et ne sont pas remboursées selon l’art. 37b de la loi. 86
+sens de l’art. 37h de la loi et ne sont pas remboursées selon l’art. 37b de la loi.71
 2 Aucune obligation n’incombe au mandataire de vérifier les créances à inscrire dans
 
 le plan de remboursement sur la base des livres de la banque. Les créances manifestement injustifiées ne sont pas inscrites dans le plan de remboursement.
-3 ... 87
+3 …72
 
-79
-80
+64
+65
 
-81
-82
+66
+67
 
-83
-84
-85
-86
-87
+68
+69
+70
+71
+72
 
 Abrogé par le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
@@ -1956,21 +1916,21 @@ Abrogé par le ch. I de l’O du 24 août 2011, avec effet au 1er sept. 2011 (RO
 27
 
 952.02
-Art. 5888
+Art. 5873
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
 
 Remboursement des dépôts garantis
 
 Si le montant mis à disposition du mandant par l’organisme de garantie des dépôts
 au sens de l’art. 37i, al. 2, de la loi ne suffit pas à rembourser l’ensemble des créances inscrites dans le plan de remboursement, le paiement de chacune d’elles est
 effectué de manière proportionnelle.
-Art. 5989
-Art. 60 et 6190
+Art. 5974
+Art. 60 et 6175
 
-16. Dispositions finales91
-Art. 6292
-Art. 62a93
+16. Dispositions finales76
+Art. 6277
+Art. 62a78
 
 Dispositions transitoires de la modification du 14 mars 2008
 
@@ -1986,7 +1946,7 @@ activité jusqu’à ce que l’autorité de surveillance ait rendu sa décision
 
 de surveillance peut, dans des cas particuliers, prolonger les délais
 mentionnés dans le présent article.
-Art. 62b94
+Art. 62b79
 
 Dispositions transitoires de la modification du 14 octobre 2009
 
@@ -1995,16 +1955,14 @@ Dispositions transitoires de la modification du 14 octobre 2009
 vigueur de la modification de la présente ordonnance, détiennent des dépôts du
 public de façon non conforme à l’art. 1, al. 2 de la loi, doivent les rembourser dans
 un délai de deux ans à compter de l’entrée en vigueur de la présente modification.
-2 L’autorité de surveillance peut, le cas échéant, prolonger ce délai lorsque des
 
-circonstances spéciales le justifient.
-88
-89
-90
-91
-92
-93
-94
+73
+74
+75
+76
+77
+78
+79
 
 28
 
@@ -2017,60 +1975,75 @@ Nouvelle teneur selon le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1
 (RO 2005 4849).
 Abrogé par le ch. 7 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-Introduit par le ch. I de l’O du 14 mars 2008 (RO 2008 1199).
-Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 14 mars 2008, en vigueur depuis le 1er avril 2008
+(RO 2008 1199).
+Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 5279).
 
 952.02
 
 Ordonnance
 
+2 L’autorité de surveillance peut, le cas échéant, prolonger ce délai lorsque des
+
+circonstances spéciales le justifient.
+Art. 62c80
+
+Disposition transitoire de la modification du 1er juin 2012
+
+Dans des cas justifiés, la FINMA peut accorder aux banques d’importance systémique des délais appropriés pour la première mise en œuvre de mesures des plans
+d’urgence, de stabilisation et de liquidation devant être appliquées immédiatement.
 Art. 63
 
-Entrée en vigueur95
+Entrée en vigueur81
 
 1 La présente ordonnance entre en vigueur le 1er juillet 1972.
-2 …96
+2 …82
 
-Dispositions finales de la modification du 1er décembre 198097
-Dispositions finales de la modification du 23 août 198998
-Dispositions finales de la modification du 4 décembre 198999
-Dispositions finales de la modification du 12 décembre 1994100
-Dispositions transitoires de la modification du 29 novembre 1995101
-Dispositions finales de la modification du 8 décembre 1997102
+Dispositions finales de la modification du 1er décembre 198083
+Dispositions finales de la modification du 23 août 198984
+Dispositions finales de la modification du 4 décembre 198985
+Dispositions finales de la modification du 12 décembre 199486
+Dispositions transitoires de la modification du 29 novembre 199587
+Dispositions finales de la modification du 8 décembre 199788
+80
+81
+82
+83
+84
+85
+86
+87
+88
 
-95
-
+Introduit par le ch. I de l’O du 1er juin 2012, en vigueur depuis le 1er janv. 2012
+(RO 2012 5435)
 Introduit par le ch. I de l’O du 30 sept. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 4849).
-96
 Abrogé par le ch. I de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
-97
 RO 1980 1814. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
-98
 RO 1989 1772. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
-99
 RO 1989 2542. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
-100 RO 1995 253. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+RO 1995 253. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
-101 RO 1996 45. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+RO 1996 45. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
-102 RO 1998 16. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
+RO 1998 16. Abrogées par le ch. II de l’O du 30 sept. 2005, avec effet au 1er janv. 2006
 (RO 2005 4849).
 
 29
 
 952.02
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
 
-Annexe I103
+Annexe I89
 
-103
+89
 
 30
 
@@ -2080,11 +2053,11 @@ Abrogée par le ch. II de l’O du 24 mars 2004, avec effet au 1er janv. 2005
 Ordonnance
 
 952.02
-Annexe II104
+Annexe II90
 
-104
+90
 
-Abrogée par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
+Abrogée par le ch. I de l’O du 12 déc. 1994, avec effet au 1er fév. 1995 (RO 1995 253).
 
 31
 
@@ -2092,4 +2065,4 @@ Abrogée par le ch. I de l’O du 12 déc. 1994 (RO 1995 253).
 
 32
 
-Banques et caisses d'épargne
+Banques et caisses d’épargne
