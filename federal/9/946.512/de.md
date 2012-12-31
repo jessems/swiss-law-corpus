@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Verordnung vom 17. Juni 1996 über das schweizerische Akkreditierungssystem und die Bezeichnung von Prüf-, Konformitätsbewertungs-, Anmelde- und Zulassungsstellen (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)"
 short: "AkkBV"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20120601-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 und die Bezeichnung von Prüf-, Konformitätsbewertungs-,
 Anmelde- und Zulassungsstellen
 (Akkreditierungs- und Bezeichnungsverordnung, AkkBV)
-vom 17. Juni 1996 (Stand am 1. Juni 2012)
+vom 17. Juni 1996 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 10, 15 und 16 des Bundesgesetzes vom 6. Oktober 19951
@@ -40,7 +40,7 @@ Gegenstand
 
 a.
 
-die Akkreditierung von Stellen, welche Produkte prüfen oder deren Konformität bewerten (Konformitätsbewertungsstellen) oder gleich-artige Tätigkeiten hinsichtlich Personen, Dienstleistungen oder Verfahren ausüben;
+die Akkreditierung von Stellen, welche Produkte prüfen oder deren Konformität bewerten (Konformitätsbewertungsstellen) oder gleichartige Tätigkeiten hinsichtlich Personen, Dienstleistungen oder Verfahren ausüben;
 
 b.
 
@@ -784,13 +784,13 @@ Art. 4047
 
 Änderung der Anhänge
 
-Das EVD kann die Anhänge im Einvernehmen mit den anderen betroffenen Departementen der internationalen Entwicklung anpassen.
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung48 kann die
+Anhänge im Einvernehmen mit den anderen betroffenen Departementen der internationalen Entwicklung anpassen.
 Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. Oktober 199148 über das schweizerische Akkreditierungssystem wird aufgehoben.
-
+Die Verordnung vom 30. Oktober 199149 über das schweizerische Akkreditierungssystem wird aufgehoben.
 42
 43
 44
@@ -798,6 +798,8 @@ Die Verordnung vom 30. Oktober 199148 über das schweizerische Akkreditierungssy
 46
 47
 48
+
+49
 
 Fassung gemäss Ziff. I der V vom 29. Mai 2002, in Kraft seit 1. Juni 2002
 (AS 2002 2140).
@@ -807,6 +809,8 @@ BBl 2001 5028
 SR 0.632.31
 Fassung gemäss Ziff. I der V vom 10. März 2006, in Kraft seit 1. April 2006
 (AS 2006 1089).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst.
 [AS 1991 2317]
 
 13
@@ -818,7 +822,7 @@ Aussenhandel
 
 Übergangsbestimmungen
 
-1 Akkreditierungen, welche gestützt auf die Verordnung vom 30. Oktober 199149
+1 Akkreditierungen, welche gestützt auf die Verordnung vom 30. Oktober 199150
 
 über das schweizerische Akkreditierungssystem erteilt worden sind, bleiben nach
 Massgabe der darin enthaltenen Vorschriften gültig. Vorbehalten sind die Artikel
@@ -834,7 +838,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 
-49
+50
 
 14
 
@@ -843,19 +847,19 @@ Diese Verordnung tritt am 1. Juli 1996 in Kraft.
 Akkreditierungs- und Bezeichnungsverordnung
 
 946.512
-Anhang 150
+Anhang 151
 (Art. 5 Abs. 2 und Art. 9)
 
 International massgebende Anforderungen,
-welche die Schweizerische Akkreditierungsstelle zu erfüllen hat51
+welche die Schweizerische Akkreditierungsstelle zu erfüllen hat52
 Konformitätsbewertung – Allgemeine Anforderungen an Akkreditierungsstellen, die
 Konformitätsbewertungsstellen akkreditieren: ISO/IEC 17011.
 
-50
 51
+52
 
 Fassung gemäss Ziff. II der V vom 10. März 2006 (AS 2006 1089).
-Die in diesem Anhang aufgeführten Normen können bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.
+Die in diesem Anhang aufgeführten Normen können bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 15
 
@@ -863,14 +867,14 @@ Die in diesem Anhang aufgeführten Normen können bezogen werden bei der Schweiz
 
 Aussenhandel
 
-Anhang 252
+Anhang 253
 (Art. 7 Abs. 1)
 
 International massgebende Anforderungen an
-Konformitätsbewertungsstellen53
+Konformitätsbewertungsstellen54
 
-52
 53
+54
 
 16
 
@@ -918,14 +922,14 @@ zertifizieren: ISO/IEC 17024.
 
 Fassung gemäss Ziff. II der V vom 10. März 2006 (AS 2006 1089). Bereinigt gemäss
 Ziff. II der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
-Die in diesem Anhang aufgeführten Normen können bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Die in diesem Anhang aufgeführten Normen können bezogen werden bei der Schweizerischen Normen-Vereinigung, Bürglistrasse 29, 8400 Winterthur; www.snv.ch
 
 Akkreditierungs- und Bezeichnungsverordnung
 
 946.512
-Anhang 354
+Anhang 355
 
-54
+55
 
 Aufgehoben durch Ziff. II Abs. 2 der V vom 29. Mai 2002, mit Wirkung seit 1. Juni 2002
 (AS 2002 2140).
@@ -953,7 +957,7 @@ d. Zeichen der akkreditierten Inspektionsstelle
 Akkreditierungs- und Bezeichnungsverordnung
 
 946.512
-Anhang 555
+Anhang 556
 (Art. 25 Abs. 3)
 
 Voraussetzungen für die Bezeichnung
@@ -999,7 +1003,7 @@ Wenn eine bezeichnete Stelle spezielle Arbeiten im Zusammenhang mit der
 Feststellung und Verifizierung von Sachverhalten einem Unterauftragnehmer überträgt, muss sie zuvor sicherstellen, dass die Anforderungen des
 betreffenden Produkterechts und diese Voraussetzungen von dem Unterauftragnehmer eingehalten werden. Die bezeichnete Stelle hält die einschlägigen Dokumente zur Bewertung der Sachkompetenz des Unterauftragneh-
 
-55
+56
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 29. Mai 2002 (AS 2002 2140). Bereinigt
 gemäss Ziff. II der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2887).
