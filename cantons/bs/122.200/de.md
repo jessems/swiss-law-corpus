@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "122.200"
 title: "Gesetz über das Aufenthaltswesen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.200/versions/1997/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/122.200/versions/2361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Aufenthaltswesen
 
 (Aufenthaltsgesetz)
 
-Vom 16. September 1998 (Stand 1. Januar 2012)
+Vom 16. September 1998 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -89,7 +89,7 @@ beschliesst:
 
 <sup>2</sup> Die Anmeldung kann persönlich, schriftlich oder in begründeten Fällen durch eine bevollmächtigte Drittperson erfolgen. Die Meldepflichtigen können zu Abklärungen oder zur weiteren Auskunftserteilung persönlich vorgeladen werden. Vorbehalten bleiben strengere Bestimmungen über die Anmeldung von Drittstaatsangehörigen im Sinne der Schengener Assoziierungsabkommen und der Übernahme der Weiterentwicklungen des Schengen-Besitzstandes. \*
 
-<sup>3</sup> Für die rechtzeitige Anmeldung Minderjähriger oder Bevormundeter sind die gesetzlichen Vertreterinnen und Vertreter sowie die obhutsberechtigten Personen mitverantwortlich.
+<sup>3</sup> Für die rechtzeitige Anmeldung Minderjähriger oder Personen unter umfassender Beistandschaft sind die gesetzlichen Vertreterinnen und Vertreter sowie die obhutsberechtigten Personen mitverantwortlich. \*
 
 ###### § 10 \* Auskunftspflicht
 
@@ -321,6 +321,7 @@ KB 19.09.1998
 | 14.04.2010 | 30.05.2010 | § 30 Abs. 6 | geändert | - |
 | 09.06.2010 | 01.01.2012 | § 30 Abs. 1 | geändert | - |
 | 09.06.2010 | 01.01.2012 | § 30 Abs. 7 | geändert | - |
+| 12.09.2012 | 01.01.2013 | § 9 Abs. 3 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -333,6 +334,7 @@ KB 19.09.1998
 | § 4 | 14.04.2010 | 30.05.2010 | totalrevidiert | - |
 | § 8 Abs. 3 | 14.04.2010 | 30.05.2010 | aufgehoben | - |
 | § 9 Abs. 2 | 14.04.2010 | 30.05.2010 | geändert | - |
+| § 9 Abs. 3 | 12.09.2012 | 01.01.2013 | geändert | - |
 | § 10 | 14.04.2010 | 30.05.2010 | totalrevidiert | - |
 | § 13 | 14.04.2010 | 30.05.2010 | totalrevidiert | - |
 | § 15 | 14.04.2010 | 30.05.2010 | totalrevidiert | - |
