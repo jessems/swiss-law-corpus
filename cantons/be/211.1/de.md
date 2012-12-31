@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/122191/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/122209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -22,13 +22,11 @@ beschliesst:
 Erster Titel: Zuständige Behörden
 Art. 1 bis 4
 ... [Aufgehoben am 11. 6. 2009]
-Art. 5 [Fassung vom 11. 6. 2009]
+Art. 5 [Fassung vom 1. 2. 2012]
 B. Verwaltungsbehörden
 I. Präsident des Einwohnergemeinderates
 Der Präsident des Einwohnergemeinderates oder die von der Gemeinde hierfür bezeichnete Amtsstelle ist
 die zuständige Behörde in folgenden vom Zivilgesetzbuch vorgesehenen Fällen:
-Art. 333 Abs. 3. Anordnung der erforderlichen Vorkehren betreffend geistesschwache oder geisteskranke
-Hausgenossen;
 Art. 720 und 721 Abs. 2. Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung
 gefundener Sachen.
 Art. 6 [Absatz 1 Fassung vom 26. 11. 1998]
@@ -58,16 +56,14 @@ Notariatsregister des Kantons Bern eingetragenen Notarinnen und Notare zur Eröf
 Verfügungen und zur Ausstellung von Erbenscheinen gemäss der Notariatsgesetzgebung vorbehalten.
 [Eingefügt am 22. 11. 2005]
 
-Art. 7 [Fassung vom 28. 3. 2006]
+Art. 7 [Fassung vom 1. 2. 2012]
 III. Regierungsstatthalter
 Der Regierungsstatthalter ist die zuständige Behörde in folgenden vom Zivilgesetzbuch und vom
 Obligationenrecht vorgesehenen Fällen:
 ZGB Art. 330. Feststellung der zu ersetzenden Auslagen für den Unterhalt eines Findelkindes;
-
-Art. 371. Mitteilung der Freiheitsstrafen an die Vormundschaftsbehörde zum Zwecke der Bevormundung;
-Art. 397b. Anordnung der fürsorgerischen Freiheitsentziehung;
 Art. 518. Aufsicht über Willensvollstrecker;
 Art. 570, 574, 575 und 576. Entgegennahme von Erbschaftsausschlagungen und Anordnung der
+
 daherigen Massnahmen;
 Art. 580 und 581. Bewilligung und Anordnung des öffentlichen Inventars;
 Art. 588. Entgegennahme der Erklärung der Erben nach Durchführung des öffentlichen Inventars;
@@ -125,10 +121,10 @@ Obergerichts entscheiden, richtet sich nach den Bestimmungen des Gesetzes vom 23
 Verwaltungsrechtspflege (VRPG) [BSG 155.21]. Die Weiterziehung an das Obergericht ist binnen 30
 Tagen zu erheben. Abweichende Vorschriften dieses Gesetzes und der besonderen Gesetzgebung
 bleiben vorbehalten. [Fassung vom 11. 6. 2009]
-
 4 ... [Aufgehoben am 22. 11. 1989]
 
 Zweiter Titel: Organisatorische Bestimmungen und kantonales Zivilrecht
+
 Erster Abschnitt: Allgemeine Bestimmungen
 Art. 11
 A. Öffentliche Beurkundung [Fassung vom 8. 2. 1978]
@@ -151,13 +147,11 @@ B. Veröffentlichung
 I. Im allgemeinen
 Die durch das Bundeszivilrecht und die kantonalen Ausführungsbestimmungen vorgeschriebenen
 Veröffentlichungen und die amtlichen Mitteilungen der Behörden erfolgen in den amtlichen Anzeigern.
-Art. 14
+Art. 14 [Fassung vom 1. 2. 2012]
 II. Besondere Bekanntmachung
 1. Im Amtsblatt
-In den Fällen der Artikel 36, 375, 377, 386, 397, 435, 440, 555, 558, 582, 662 ZGB, 43 Schlusstitel ZGB,
-359a OR und 68 EG ZGB hat die Veröffentlichung ausserdem stets im kantonalen Amtsblatt zu erfolgen.
-[Fassung vom 11. 6. 2009]
-
+In den Fällen der Artikel 36, 555, 558, 582, 662 ZGB, 43 Schlusstitel ZGB, des Artikels 359a OR und des
+Artikels 68 EG ZGB hat die Veröffentlichung ausserdem stets in den kantonalen Amtsblättern zu erfolgen.
 Art. 15
 2. Dreimalige Bekanntmachung
 In den Fällen der Artikel 36, 555, 558, 582, 662, 43 Schlusstitel ZGB und des Artikels 68 EG muss die
@@ -179,10 +173,10 @@ Zweiter Abschnitt: Personenrecht
 Art. 17 [Fassung vom 26. 11. 1998]
 Zivilstandsdienst
 1. Zuständigkeit und Rechtsschutz [Fassung vom 10. 4. 2008]
-
 1 Der Zivilstandsdienst ist Aufgabe des Kantons.
 2 Die Zivilstandsämter unterstehen dem zuständigen Amt der Polizei- und Militärdirektion.
 3 Aufsichtsbehörde in Zivilstandssachen ist die Polizei- und Militärdirektion.
+
 4 Beschwerdeentscheide der Polizei- und Militärdirektion können binnen 30 Tagen an das Obergericht
 
 [Fassung vom 11. 6. 2009] weitergezogen werden. [Eingefügt am 10. 4. 2008]
@@ -267,11 +261,11 @@ Gemeindegesetzes.
 Statuten und Reglemente der zuständigen Verwaltungseinheit zur Genehmigung vorlegen. Diese kann
 ihnen hierfür unter Strafandrohung eine Frist ansetzen.
 Art. 20a [Fassung vom 10. 4. 2008]
-
 Rechtsschutz bei der Aufsicht über die Stiftungen
 1 Bei Stiftungen im Sinne von Artikel 80 ff. ZGB können die Betroffenen gegen Verfügungen der
 
 Aufsichtsbehörden Beschwerde an die Justiz-, Gemeinde- und Kirchendirektion erheben.
+
 2 Gegen Verfügungen der Umwandlungs- und Abänderungsbehörde können die Betroffenen
 
 a
@@ -312,74 +306,17 @@ gemäss Art. 52 ff IPRG.
 Güterrechtsregisters.
 3 Das Recht, in das Güterrechtsregister Einsicht zu nehmen, bleibt gewahrt.
 
-Art. 21a [Eingefügt am 22. 11. 1989]
-C. Feststellung der Vaterschaft; Befragung der Mutter
-Sobald eine unverheiratete Frau während der Schwangerschaft die Vormundschaftsbehörde darum
-ersucht oder diese von der Niederkunft Kenntnis erhält, hört die von der Vormundschaftsbehörde
-bezeichnete Amtsstelle oder der für das Kind ernannte Beistand (Art. 309 ZGB [SR 210]) die Mutter an
-und nimmt ihre Antworten zu Protokoll.
-Art. 22 [Fassung vom 8. 2. 1978]
-D. Elterliche Sorge
-I. Entziehung [Fassung vom 19. 2. 2004]
-1 Soll den Eltern nach Artikel 311 ZGB die elterliche Sorge [Fassung vom 19. 2. 2004] entzogen werden, so
-
-hat die Vormundschaftsbehörde den Antrag unter Angabe der Gründe dem Regierungsstatthalter
-einzureichen. Sie trifft die notwendigen vorsorglichen Massnahmen.
-2 Der Regierungsstatthalter hört, wenn es möglich ist, die Eltern über den Antrag an, nimmt die allfällig
-
-notwendigen Erhebungen vor, entscheidet über den Antrag und eröffnet seinen Entscheid den Eltern und
-der Vormundschaftsbehörde.
-Art. 23
-II. Wiederherstellung
-1 Der Antrag auf Wiederherstellung der elterlichen Sorge [Fassung vom 19. 2. 2004] ist unter Angabe der
-
-Gründe dem Regierungsstatthalter einzureichen, der, wenn der Antrag nicht von der
-Vormundschaftsbehörde herrührt, diese darüber einvernimmt, allfällige Erhebungen macht, seinen
-
-Entscheid fällt und den Eltern und der Vormundschaftsbehörde eröffnet.
-2 Die Wiederherstellung der elterlichen Sorge [Fassung vom 19. 2. 2004] von Amtes wegen erfolgt nach
-
-Anhörung der Eltern, sowie der Vormundschaftsbehörde.
-Art. 23a [Eingefügt am 8. 2. 1978]
-III. Weiterziehung [Fassung vom 22. 11. 1989]
-1 Den Entscheid des Regierungsstatthalters gemäss den Artikeln 22 und 23 können sowohl die Eltern als
-
-auch die antragstellende Behörde binnen zehn Tagen an das Obergericht [Fassung vom 11. 6. 2009]
-weiterziehen. Die Weiterziehung kann schriftlich begründet werden. Der Gegenpartei ist diesfalls
-Gelegenheit zur schriftlichen Stellungnahme zu geben.
-2 Diese Bestimmungen gelten auch für Beschwerdeentscheide des Regierungsstatthalters bei Entzug der
-
-elterlichen Sorge [Fassung vom 19. 2. 2004] durch die Vormundschaftsbehörde gemäss Artikel 312 ZGB.
-3 Das Obergericht [Fassung vom 11. 6. 2009] hat von Amtes wegen die zur Feststellung der Tatsachen
-
-erforderlichen Erhebungen vorzunehmen und die geeignet erscheinenden Beweismassnahmen zu treffen;
-den Parteien ist Gelegenheit zur Stellungnahme zu geben. Werden die Akten als vollständig erachtet,
-entscheidet das Obergericht [Fassung vom 11. 6. 2009] und eröffnet sein Urteil den Beteiligten und dem
-Regierungsstatthalter. [Fassung vom 14. 3. 1995]
-Art. 24
-E. Kinderfürsorge
-I. Im allgemeinen [Fassung vom 22. 11. 1989]
-Die Vormundschaftsbehörde ist unter ihrer Verantwortlichkeit (Art. 31 Abs. 2 EG) verpflichtet, jeder
-unmündigen Person, die sich nicht unter der elterlichen Sorge [Fassung vom 19. 2. 2004] befindet, einen
-Vormund zu bestellen.
-Art. 25
-II. Anzeigepflicht
-1 Jeder Angestellte [Fassung vom 11. 6. 2009] , der in Ausübung seines Amtes Kenntnis von einem Fall
-
-erhält, der das Einschreiten gegen pflichtvergessene Eltern rechtfertigt, ist verpflichtet und jedermann, der
-diese Kenntnis erhält, ist berechtigt, der Vormundschaftsbehörde Anzeige zu machen.
-2 Die Vormundschaftsbehörden und die von ihnen beauftragten Personen sind von der Anzeigepflicht an
-
-die Staatsanwaltschaft für von Amtes wegen zu verfolgende Verbrechen gemäss Artikel 48 des
-Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur
-Jugendstrafprozessordnung (EG ZSJ) [BSG 271.1] befreit. [Fassung vom 11. 6. 2009]
+Art. 21a bis Art. 25
+... [Aufgehoben am 1. 2. 2012]
 Art. 26 [Fassung vom 22. 11. 1989]
 III. Pflegekinderwesen
 1. Bewilligungspflicht; Bewilligungsbehörden für die Familien- und Heimpflege [Fassung vom 29. 10. 1997]
-1 Die Vormundschaftsbehörde oder eine andere von der Gemeinde gemäss Artikel 316 ZGB [SR 210]
+1 Die kantonalen Kindes- und Erwachsenenschutzbehörden und die burgerliche Kindes- und
 
-bezeichnete Stelle (Fachkommission, gemeindeeigener Sozialdienst) erteilen die Bewilligung zur
-Aufnahme von inländischen Pflegekindern.
+Erwachsenenschutzbehörde erteilen die Bewilligungen zur Aufnahme von inländischen Pflegekindern, die
+nicht zum Zweck der späteren Adoption aufgenommen werden. Der Regierungsrat kann durch Verordnung
+die Bewilligungskompetenz an geeignete kantonale oder kommunale Behörden übertragen. In diesem Fall
+gehen auch die Aufsichtsaufgaben nach Artikel 26a auf diese Behörden über. [Fassung vom 1. 2. 2012]
 2 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] erteilt die
 
 Bewilligung zur Aufnahme von ausländischen Pflegekindern, die bisher im Ausland gelebt haben.
@@ -390,21 +327,31 @@ eines Kindes zur späteren Adoption. [Fassung vom 19. 2. 2004]
 
 Bewilligung zur Führung eines Heimpflegebetriebes gemäss Art. 316 ZGB [SR 210] und den
 entsprechenden Ausführungsbestimmungen. [Entspricht dem bisherigen Absatz 3]
-Art. 26a [Eingefügt am 22. 11. 1989]
+Art. 26a [Fassung vom 1. 2. 2012]
 2. Aufsicht
-a durch die Vormundschaftsbehörde oder andere Stellen [Fassung vom 29. 10. 1997]
-1 Die Vormundschaftsbehörde oder die von der Gemeinde bezeichnete andere Stelle führen die Aufsicht
+a. durch die Kindes- und Erwachsenenschutzbehörde
+1 Die kantonalen Kindes- und Erwachsenenschutzbehörden führen die Aufsicht über alle Tages- und
 
-über alle in der Gemeinde befindlichen Pflegekinder. Sie sind befugt, für die Kinderfürsorge die Mithilfe von
-Vereinen und Bürgern in Anspruch zu nehmen, die sich für die Besorgung solcher Obliegenheiten eignen.
-2 Sie sind berechtigt, bei der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung
+Pflegeeltern, die den Wohnsitz in ihrem Zuständigkeitsgebiet haben. Sie können einzelne
+Aufsichtsaufgaben an die Sozialdienste oder an geeignete Private zur Erledigung übertragen. Für die
+dauerhafte Aufgabenübertragung an Private ist ein Leistungsvertrag abzuschliessen, in dem Art, Menge
 
-vom 29. 10. 1997] für ausländische Kinder in Familienpflege und für Kinder in Heimpflege Anträge zu
+und Qualität der Leistungen, deren Abgeltung und die Qualitätssicherung geregelt werden. Der
+Leistungsvertrag bedarf der Zustimmung durch die Geschäftsleitung der Kindes- und
+Erwachsenenschutzbehörden. Er ist der Justiz-, Gemeinde- und Kirchendirektion zur Kenntnis zu bringen.
+2 Die burgerliche Kindes- und Erwachsenenschutzbehörde führt die Aufsicht über Tages- und
 
-stellen.
-3 Notwendige Massnahmen treffen sie in Zusammenarbeit mit dem Inhaber der Obhut über das
+Pflegeeltern, die einer Burgergemeinde angehören, für welche die Kindes- und
+Erwachsenenschutzbehörde zuständig ist, sowie über Einrichtungen und Tageseltern- und
+Pflegeelterndienste, die von einer solchen Burgergemeinde betrieben werden oder in ihrem Auftrag tätig
+sind.
+3 Die Kindes- und Erwachsenenschutzbehörde ist berechtigt, bei der zuständigen Stelle der Justiz-,
 
-Pflegekind und den zuständigen Kindesschutzbehörden (Art. 315 und 315 a ZGB [SR 210]).
+Gemeinde- und Kirchendirektion Anträge für ausländische Kinder in Familienpflege und für Kinder in
+Heimpflege zu stellen.
+4 Notwendige Massnahmen trifft sie in Zusammenarbeit mit der Inhaberin oder dem Inhaber der Obhut
+
+über das Pflegekind.
 Art. 26b [Eingefügt am 22. 11. 1989]
 b durch die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997]
 1 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] übt die
@@ -414,353 +361,41 @@ Aufsicht über die Heimpflegebetriebe aus.
 
 210] und den entsprechenden Ausführungsbestimmungen.
 
-Art. 26c [Eingefügt am 22. 11. 1989]
-3. Rechtsschutz
-a Beschwerde [Fassung vom 29. 10. 2008]
-1 Verfügungen der Organe der Pflegekinderaufsicht (Aufsichtspersonen, Fachkommissionen,
-
-Sozialdienste) unterliegen der Beschwerde an die Vormundschaftsbehörde.
-2 Verfügungen und Entscheide der Vormundschaftsbehörde sowie Verfügungen der zuständigen Stelle
-
-der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] unterliegen der Beschwerde an die
-Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 10. 11. 1993] .
-3 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können binnen 30 Tagen an das
-
-Obergericht [Fassung vom 11. 6. 2009] weitergezogen werden. Für das Verfahren gelten die Bestimmungen
-von Artikel 23a Absatz 3 sinngemäss. [Fassung vom 14. 3. 1995]
-Art. 26d [Fassung vom 11. 6. 2009]
-b Anwendbares Verfahrensrecht [Fassung vom 14. 3. 1995]
-1 Der Rechtsschutz im Pflegekinderwesen richtet sich in Bezug auf Zuständigkeit nach diesem Gesetz,
-
-nach der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO) [SR 272] und dem Gesetz
-vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) [BSG 155.21].
-2 In Rechtsmittelverfahren vor dem Obergericht in öffentlich-rechtlichen Angelegenheiten, die in engem
-
-Zusammenhang mit dem Zivilrecht stehen, ist das VRPG anwendbares Verfahrensrecht.
-Art. 26e [Eingefügt am 14. 3. 1995]
-IV. Adoptionsverfahren
-1 Verfügungen und Entscheide der Justiz-, Gemeinde- und Kirchendirektion in Adoptionssachen gemäss
-
-Artikel 264 bis 268b ZGB können binnen 30 Tagen an das Obergericht [Fassung vom 11. 6. 2009]
-weitergezogen werden.
-2 Für das Verfahren gelten die Bestimmungen von Artikel 23a Absatz 3 sinngemäss.
-3 Das Obergericht [Fassung vom 11. 6. 2009] teilt seine Entscheide dem Regierungsrat mit.
-
-Art. 26f [Eingefügt am 19. 2. 2004]
-V. Anhörung von Kindern bei Anordnungen betreffend Kinderbelange
-Treffen die vormundschaftlichen Behörden Anordnungen, welche Kinderbelange betreffen (Art. 134, 298f.
-und 314 Ziffer 1 ZGB), so sind die Bestimmungen über die Anhörung von Kindern gemäss Artikel 298 ZPO
-[Fassung vom 11. 6. 2009] sinngemäss anwendbar.
-Art. 27 [Fassung vom 23. 6. 1993]
-F. Vormundschaftsordnung
-I. Vormundschaftliche Behörden
-1. Ordentliche Vormundschaftsbehörde
-1 Die ordentliche Vormundschaftsbehörde für alle Einwohner der Gemeinde ist der
-
-Einwohnergemeinderat; ausnahmsweise können die Gemeinden unter Zustimmung der zuständigen Stelle
-der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] eine oder mehrere besondere
-Vormundschaftskommissionen als Vormundschaftsbehörden einsetzen.
-2 Mehrere Einwohnergemeinden können sich mit Genehmigung der zuständigen Stelle der Justiz-,
-
-Gemeinde- und Kirchendirektion zur Besorgung des Vormundschaftswesens zu einem
-Vormundschaftskreis vereinigen. [Fassung vom 20. 11. 2002]
-3 Die bezüglichen Reglemente unterliegen der Genehmigung der zuständigen Stelle der Justiz-,
-
-Gemeinde- und Kirchendirektion [Fassung vom 29. 10. 1997] .
-Art. 28 [Fassung vom 22. 11. 1989]
-2. Burgerliche Vormundschaftsbehörde [Fassung vom 19. 2. 2004]
-1 Den Burgergemeinden und burgerlichen Korporationen, die bis dahin die Vormundschaftspflege
-
-ausübten und burgerliche Armenverwaltung führen, steht auch fernerhin die Vormundschaftspflege über
-ihre im Kanton wohnenden Burger gemäss ihrer Organisation zu, jedoch nur solange, als sie die
-burgerliche Armenpflege beibehalten.
-2 Die besondere Gesetzgebung über die fürsorgerische Freiheitsentziehung bleibt vorbehalten.
-
-Art. 29
-3. Zuständigkeit
-Die Vormundschaftsbehörde ist nebst den Fällen, für die sie das Zivilgesetzbuch als zuständig erklärt, die
-zuständige Behörde [Einleitungssatz Fassung vom 19. 2. 2004]
-1. für die Behandlung von Beschwerden gegen die Verweigerung der Zustimmung zur
-Eheschliessung im Sinne von Artikel 94 Absatz 2 ZGB; [Fassung vom 19. 2. 2004]
-2. ... [Aufgehoben am 8. 2. 1978]
-3. für die Entgegennahme von Anzeigen betreffend Eintritt eines Bevormundungsfalles (Art. 368,
-369 und 371 ZGB);
-4. für die Veröffentlichung der vorläufigen Entziehung der Handlungsfähigkeit (Art. 386 Abs. 2
-ZGB);
-5. für die Entlassung des Beistandes aus der Vermögensverwaltung (Art. 439 Abs. 2 ZGB);
-6. für das Begehren um Verschollenerklärung gemäss Artikel 550 ZGB.
-Art. 30
-4. Aufsichtsbehörden
-1 Der Regierungsstatthalter ist die erstinstanzliche, der Regierungsrat die oberinstanzliche
-
-Aufsichtsbehörde.
-2 Für die Burgergemeinde der Stadt Bern ist an Stelle des Regierungsstatthalters die Oberwaisenkammer
-
-die erstinstanzliche Aufsichtsbehörde; ihre Organisation wird durch Verordnung des Regierungsrates
-geordnet.
-3 Der Regierungsstatthalter beurteilt Beschwerden im Sinne des Artikels 378 ZGB.
-
-Art. 31
-II. Entmündigungsverfahren
-1. Antrag
-1 Die Vormundschaftsbehörde hat, sobald ihr der Eintritt eines Bevormundungsfalles in der Gemeinde zur
-
-Kenntnis kommt, die Pflicht, beim Regierungsstatthalter den Antrag auf Entmündigung zu stellen. Dieses
-Antragsrecht steht auch den nach Artikel 328 Absatz 1 ZGB [SR 210] unterstützungspflichtigen
-Verwandten und dem Ehegatten zu. [Fassung vom 22. 11. 1989]
-2 Unterlässt es die Vormundschaftsbehörde aus Arglist oder Fahrlässigkeit, dieser Pflicht nachzukommen,
-
-so ist sie für den hieraus entstehenden Schaden verantwortlich.
-3 Der Antrag muss unter Angabe der begründeten Tatsachen und Beweismittel schriftlich gestellt werden.
-4 Die Vormundschaftsbehörde trifft die notwendigen vorsorglichen Massnahmen und kann insbesondere
-
-die vorläufige Entziehung der Handlungsfähigkeit aussprechen.
-Art. 32 [Fassung vom 14. 3. 1995]
-2. Bei unwidersprochenem Antrag
-1 Der Regierungsstatthalter hat den zu Bevormundenden persönlich anzuhören und sich einen
-
-unmittelbaren Eindruck von ihm zu verschaffen. Den unmittelbaren Eindruck soll er sich in der üblichen
-
-Umgebung des Betroffenen verschaffen, wenn dieser es verlangt oder wenn es der Sachaufklärung dient
-und der Betroffene nicht widerspricht.
-2 Die persönliche Anhörung des Betroffenen kann unterbleiben, wenn nach ärztlichem Gutachten hiervon
-
-erhebliche Nachteile für die Gesundheit des Betroffenen zu befürchten sind oder der Betroffene nach dem
-unmittelbaren Eindruck des Regierungsstatthalters offensichtlich nicht in der Lage ist, seinen Willen kund
-zu tun.
-3 Unterzieht sich der zu Bevormundende dem Antrag, so verfügt der Regierungsstatthalter die
-
-Entmündigung.
-Art. 33 [Fassung vom 14. 3. 1995]
-3. Bei eigenem Begehren
-1 Liegt das eigene Begehren einer Person um Bevormundung vor und ist nachgewiesen, dass gesetzliche
-
-Gründe vorhanden sind (Art. 372 ZGB), so verfügt der Regierungsstatthalter nach Anhörung der
-Vormundschaftsbehörde die Entmündigung.
-2 Artikel 32 Absätze 1 und 2 gelten entsprechend.
-
-Art. 34
-4. Bei widersprochenem Antrag
-a Untersuchung
-1 In allen andern Fällen übermacht der Regierungsstatthalter die Akten dem Einzelgericht des
-
-Regionalgerichts [Fassung vom 11. 6. 2009] .
-2 Das Einzelgericht des Regionalgerichts verfährt gemäss Artikel 32 Absatz 1 und 2. Ausserdem holt es
-
-die nach Artikel 374 ZGB erforderlichen Gutachten ein. [Fassung vom 11. 6. 2009]
-3 ... [Aufgehoben am 14. 3. 1995]
-
-Art. 35
-b Entscheid
-1 Nach Schluss der Untersuchung bestimmt das Einzelgericht des Regionalgerichts den Beteiligten zur
-
-Behandlung der Sache einen Termin. [Fassung vom 11. 6. 2009]
-2 Am Urteilstermine können die Beteiligten ihre Gründe dem Gerichte mündlich vortragen.
-3 In Verfahren vormundschaftlicher Massnahmen für geistig Behinderte ist bezüglich des persönlichen
-
-Erscheinens auf ihre besondere Situation Rücksicht zu nehmen. [Fassung vom 14. 3. 1995]
-4 Der Richter kann die ihm nötig erscheinenden weitern Erhebungen beschliessen. Er entscheidet sodann
-
-über den Entmündigungsantrag, eröffnet den Entscheid allen Beteiligten und stellt ihn dem
-Regierungsstatthalter zu, sobald er rechtskräftig geworden ist. [Eingefügt am 14. 3. 1995]
-Art. 36
-c Weiterziehung
-1 Den Entscheid des Einzelgerichts des Regionalgerichts können sowohl der zu Bevormundende als der
-
-Antragsteller binnen zehn Tagen an das Obergericht weiterziehen. Die Weiterziehung kann schriftlich
-begründet werden. Der Gegenpartei ist diesfalls Gelegenheit zur schriftlichen Stellungnahme zu geben.
-[Fassung vom 11. 6. 2009]
-2 Das Obergericht nimmt von Amtes wegen die zur Feststellung der Tatsachen erforderlichen Erhebungen
-
-vor und trifft die geeignet erscheinenden Beweismassnahmen; den Parteien ist Gelegenheit zur
-Stellungnahme zu geben. Werden die Akten als vollständig erachtet, entscheidet das Obergericht und
-eröffnet sein Urteil den Beteiligten und dem zuständigen Regierungsstatthalteramt [Fassung vom 11. 6.
-2009].
-Art. 37 [Fassung vom 22. 10. 1961]
-5. Kostentragung
-1 Die Kosten des Verfahrens trägt der zu Bevormundende, wenn dem Antrag ganz oder teilweise
-
-entsprochen wird.
-2 Wird dem Antrag nicht entsprochen, so werden die Kosten einem antragsstellenden
-
-Familienangehörigen, in den übrigen Fällen dem Staat auferlegt. [Fassung vom 22. 11. 1989]
-
-3 Die Kosten im Entmündigungsverfahren für geistig Behinderte trägt der Staat, sofern die finanziellen
-
-Verhältnisse des zu Bevormundenden nicht etwas anderes gebieten. [Fassung vom 14. 3. 1995]
-Art. 38 [Fassung vom 14. 3. 1995]
-6. Veröffentlichung
-1 Der Regierungsstatthalter sorgt für die Vollziehung und die gesetzliche Veröffentlichung der
-
-Bevormundung.
-2 Die Aufsichtsbehörde kann eine Veröffentlichung aufschieben, wenn die Urteilsunfähigkeit für sorgfältige
-
-Dritte erkennbar ist oder wenn geistig Behinderte mit Sicherheit für alle grösseren verpflichtenden
-Rechtsgeschäfte nicht urteilsfähig sind.
-Art. 39 [Fassung vom 28. 3. 2006]
-7. Vormundschaftsverzeichnis
-Die Vormundschaftsbehörde und die Aufsichtsbehörde führen ein Verzeichnis über sämtliche
-Vormundschaften und Beistandschaften der Gemeinde oder des Verwaltungskreises.
-Art. 40
-8. Beschränkung der Handlungsfähigkeit und Aufhebung der Entmündigung
-Für die Beschränkung der Handlungsfähigkeit (Art. 395 ZGB) sowie für die Aufhebung der Entmündigung
-und die Aufhebung der Beistandschaft des Beirates (Art. 433 und 439 Abs. 3 ZGB) findet das Verfahren
-der Artikel 31 bis 38 EG sinngemässe Anwendung.
-Art. 40a [Fassung vom 19. 2. 2004]
-IIa. Beschwerde bei Verweigerung der Zustimmung zur Eheschliessung
-Die Frist für Beschwerden bei der Vormundschaftsbehörde gegen die Verweigerung der Zustimmung zur
-Eheschliessung im Sinne von Artikel 94 Absatz 2 ZGB beträgt zehn Tage. Auf das weitere Verfahren findet
-Artikel 40b Anwendung.
-Art. 40b [Eingefügt am 19. 2. 2004]
-III. Übrige Vormundschaftssachen
-1 Verfügungen und Entscheide der Vormundschaftsbehörde in allen übrigen Vormundschaftssachen
-
-unterliegen innert zehn Tagen der Beschwerde an den Regierungsstatthalter.
-2 Beschwerden [Fassung vom 29. 10. 2008] gegen Verfügungen der Vormundschaftsbehörden der
-
-Burgergemeinde Bern werden von der Oberwaisenkammer beurteilt.
-3 Verfügungen und Entscheide des Regierungsstatthalters oder der Oberwaisenkammer können innert
-
-zehn Tagen an das Obergericht [Fassung vom 11. 6. 2009] weitergezogen werden. Für das Verfahren gilt
-Artikel 23a sinngemäss.
-Art. 41
-IV. Amtsvormund [Fassung vom 14. 3. 1995]
-Die Führung von Vormundschaften, für die keine geeigneten Vormünder vorhanden sind, und von
-Beistandschaften in den hierzu geeigneten Fällen, insbesondere für aussereheliche Kinder (Art. 309
-[Fassung vom 22. 11. 1989] ZGB), sowie die Aufsicht über die in der Gemeinde untergebrachten
-Pflegekinder (Art. 26 EG) kann einem ständigen Amtsvormund übertragen werden, der von der Gemeinde
-angemessen zu entschädigen ist.
-Art. 42
-V. Ablehnung des Amtes des Vormundes [Fassung vom 14. 3. 1995]
-Ausser den in Artikel 383 ZGB, 1 bis 5, genannten Fällen können die Übernahme des
-vormundschaftlichen Amtes ablehnen: die Mitglieder des Regierungsrates und des Obergerichts, die
-Staatsanwälte, Regierungsstatthalter und Gerichtspräsidenten des Regionalgerichts [Fassung vom 11. 6.
-2009].
-Art. 43
-VI. Inventaraufnahme [Fassung vom 14. 3. 1995]
-Die Aufnahme eines öffentlichen Inventars im Sinne des Artikels 398 Absatz 3 ZGB erfolgt nach den
-
-Vorschriften über das öffentliche Inventar des Erbrechtes; an Stelle des Massaverwalters tritt der
-Vormund, der Beirat [Fassung vom 22. 11. 1989] oder der Beistand.
-Art. 44
-VII. Aufbewahrung der Wertschriften u. dgl., Anlage der Barschaft [Fassung vom 14. 3. 1995]
-1 Wertschriften, Kostbarkeiten, wichtige Dokumente und dergleichen sind von der
-
-Vormundschaftsbehörde in Verwahrung zu nehmen und an sicherem Orte aufzubewahren.
-2 Bares Geld kann bei der Schweizerischen Nationalbank, der Kantonalbank oder bei anderen
-
-Bankinstituten, die von der Vormundschaftsbehörde unter ihrer Verantwortlichkeit (Art. 426 ZGB) zu
-bezeichnen sind, angelegt werden. [Fassung vom 10. 11. 1993]
-Art. 45
-VIII. Bericht über die persönlichen Verhältnisse [Fassung vom 14. 3. 1995]
-1 Der Vormund hat mindestens alle zwei Jahre der Vormundschaftsbehörde über die persönlichen
-
-Verhältnisse und den Aufenthaltsort des Bevormundeten, bei Unmündigen insbesondere über die
-körperliche und geistige Entwicklung und die Berufsbildung Bericht zu erstatten.
-2 Diese Berichterstattung kann mit der Rechnungsablage verbunden werden.
-
-Art. 46
-IX. Rechnungsablage
-1. Inhalt und Frist [Fassung vom 14. 3. 1995]
-1 Die Rechnung des Vormundes soll die vollständige Angabe der Einnahmen und der Ausgaben während
-
-der Rechnungsperiode enthalten.
-2 Wenn eine Einnahme oder eine Ausgabe infolge Weisung der vormundschaftlichen Behörden gemacht
-
-worden ist, so ist das Datum der Weisung dabei anzumerken.
-3 Jede Verhandlung soll mit den erforderlichen Bescheinigungen belegt werden. Am Schlusse der
-
-Rechnung ist der dermalige Bestand des Vermögens anzugeben; die Rechnungsschrift ist vom Vormund
-zu unterschreiben.
-4 Die Rechnungsablage hat spätestens innerhalb zwei Monaten nach Ablauf der Rechnungsperiode zu
-
-erfolgen.
-Art. 47
-2. Massnahmen bei Säumnis
-Bei Säumnis in der Berichterstattung und Rechnungsstellung kann die Vormundschaftsbehörde den
-säumigen Vormund nach fruchtloser Warnung seines Amtes entheben und, wenn Gefahr im Verzug ist,
-beim Regierungsstatthalter seine Verhaftung und die Beschlagnahme seines Vermögens verlangen.
-Art. 48
-3. Prüfung durch den Bevormundeten
-1 Ist der Bevormundete urteilsfähig und wenigstens 16 Jahre alt, so soll ihm die Vormundschaftsbehörde,
-
-soweit tunlich, die Rechnung zur Durchsicht übergeben und sich dies auf der Rechnung bescheinigen
-lassen.
-2 Sie bestimmt sodann dem Vormund und dem Bevormundeten einen Termin zur Prüfung der Rechnung.
-3 Die Erben des Bevormundeten sind berechtigt, von der Rechnung des Vormundes Einsicht zu nehmen.
-
-Art. 49
-4. Prüfung und Genehmigung
-a Durch die Vormundschaftsbehörde
-1 Die Vormundschaftsbehörde prüft die Rechnung sowohl hinsichtlich der gesetzlichen Erfordernisse als
-
-der Zweckmässigkeit der einzelnen Verhandlungen und der Richtigkeit.
-2 Sie soll dabei auf die Bemerkungen des Bevormundeten billige Rücksicht nehmen.
-3 Das Ergebnis der Prüfung ist in der Rechnungsschrift einzutragen und darauf die Rechnung mit Belegen
-
-dem Regierungsstatthalter zur Passation vorzulegen.
-
-Art. 50
-b Durch den Regierungsstatthalter
-1 Der Regierungsstatthalter macht den Tag der Passation der Vormundschaftsbehörde für sich und
-
-zuhanden des Vormundes und des Bevormundeten (Art. 48 EG) bekannt mit der Einladung, sich dazu
-einzufinden.
-2 Der Regierungsstatthalter prüft die Rechnung, wie es in Artikel 49 EG vorgeschrieben ist, bestätigt oder
-
-berichtigt das Befinden der Vormundschaftsbehörde und bestimmt bei dem Ergebnis der Rechnung die
-Summe, die der Vormund von dem Bevormundeten oder dieser vom Vormund zu fordern hat.
-3 Die Passation ist in die Rechnungsschrift einzutragen und der Vormundschaftsbehörde und, soweit
-
-tunlich, dem Bevormundeten zur Kenntnis zu bringen.
-Art. 51 [Fassung vom 10. 4. 2008]
-5. Rechtsschutz
-1 Die Vormundschaftsbehörde, der Vormund und der Bevormundete können bei der Justiz-, Gemeinde-
-
-und Kirchendirektion gegen die Rechnungspassation Beschwerde führen.
-2 Beschwerdeentscheide der Justiz-, Gemeinde- und Kirchendirektion können binnen 30 Tagen an das
-
-Obergericht [Fassung vom 11. 6. 2009] weitergezogen werden.
-Art. 52
-6. Aufbewahrung der vormundschaftlichen Rechnungen
-1 Die genehmigten Vormundschaftsrechnungen und die ihnen zugrunde liegenden Inventarien werden auf
-
-dem Regierungsstatthalteramte aufbewahrt.
-2 Die letzte Rechnung bleibt bis zur nächsten Rechnungsablage beim Vormund.
-3 Schlussrechnungen sind binnen drei Monaten vom Tage der Passation an dem Regierungsstatthalter
-
-abzuliefern.
-4 Der Sekretär der Vormundschaftsbehörde führt ein Buch, in das alle Vormundschaftsrechnungen
-
-abschriftlich eingetragen werden.
-Art. 53
-X. Verantwortlichkeit [Fassung vom 14. 3. 1995]
-Wird der Schaden, für den der Vormund und die Mitglieder der Vormundschaftsbehörde verantwortlich
-sind, nicht gedeckt, so haftet für den Ausfall vorerst die beteiligte Gemeinde oder der Vormundschaftskreis
-(Art. 27 Abs. 2 EG).
-Art. 53a [Fassung vom 19. 2. 2004]
-XI Gebühren und Entschädigungen
-1 Die Vormundschaftsbehörden erheben Gebühren für die ihnen durch die eidgenössische und kantonale
-
-Gesetzgebung übertragenen Verrichtungen.
-2 Wer als vormundschaftliches Organ tätig ist, hat nach Massgabe der nachstehenden Bestimmungen
-
-Anspruch auf Auslagenersatz und Entschädigung. Der Regierungsrat regelt den Anspruch auf
-Auslagenersatz und Entschädigung durch Verordnung.
-3 Der Regierungsrat erlässt einen Gebührentarif in Vormundschaftssachen. Er trägt den Grundsätzen des
-
-Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG [BSG 620.0])
-Rechnung.
-Art. 53b [Eingefügt am 19. 2. 2004]
-XII. Fürsorgerische Freiheitsentziehung
-Die fürsorgerische Freiheitsentziehung richtet sich nach den Bestimmungen des besonderen Gesetzes.
+Art. 26c [Fassung vom 1. 2. 2012]
+3. Verfahren und Rechtspflege
+1 Gegen Verfügungen der kantonalen Kindes- und Erwachsenenschutzbehörden und der burgerlichen
+
+Kindes- und Erwachsenenschutzbehörde betreffend die Aufnahme von inländischen Pflegekindern, die
+nicht zum Zweck der späteren Adoption aufgenommen werden (Art. 26 Abs. 1), kann Beschwerde an das
+Kindes- und Erwachsenenschutzgericht geführt werden.
+2 Gegen Verfügungen betreffend die Aufnahme von ausländischen Pflegekindern (Art. 26 Abs. 2 EG ZGB)
+
+und die Aufnahme eines Kindes zur späteren Adoption (Art. 26 Abs. 3 EG ZGB) kann bei der Justiz-,
+Gemeinde- und Kirchendirektion Beschwerde erhoben werden. Deren Entscheide unterliegen der
+Beschwerde an das Kindes- und Erwachsenenschutzgericht.
+3 Die Verfahren richten sich nach dem VRPG.
+
+Art. 26d
+... [Aufgehoben am 1. 2. 2012]
+Art. 26e [Fassung vom 1. 2. 2012]
+IV. Rechtspflege in Adoptionssachen
+1 Gegen Verfügungen und Entscheide der Justiz-, Gemeinde- und Kirchendirektion in Adoptionssachen
+
+kann innert 30 Tagen Beschwerde beim Kindes- und Erwachsenenschutzgericht geführt werden.
+2 Das Verfahren richtet sich nach dem Gesetz vom 1. Februar 2012 über den Kindes- und
+
+Erwachsenenschutz (KESG) [BSG 213.316].
+3 ... [Aufgehoben am 1. 2. 2012]
+
+Art. 26f bis Art. 53b
+... [Aufgehoben am 1. 2. 2012]
 Art. 54
 G. Ertragsgemeinderschaft [Fassung vom 22. 11. 1989]
 Die Festsetzung des Anteils am Reingewinn einer Ertragsgemeinderschaft nach Artikel 347 ZGB findet
 bei Grundstücken durch die in Artikel 113 Ziffer 1 EG genannten ständigen Kommissionen statt.
-
 Art. 55
 ... [Aufgehoben am 11. 6. 2009]
+
 Vierter Abschnitt: Erbrecht
 Art. 56
 A. Pflichtteilsrecht der Geschwister
@@ -811,9 +446,9 @@ lastenden Verpflichtungen enthalten. [Fassung vom 22. 11. 2005]
 2 Der Regierungsrat regelt das Verfahren des Erbschaftsinventars durch Verordnung.
 
 Art. 62
-
 III. Aufbewahrung letztwilliger Verfügungen
 1 Die letztwilligen Verfügungen bleiben nach ihrer Eröffnung in der Verwahrung der Eröffnungsbehörde.
+
 2 Wird die Erbschaft durch eine im Notariatsregister des Kantons Bern eingetragene Notarin oder einen im
 
 Notariatsregister des Kantons Bern eingetragenen Notar liquidiert, so bleibt die Verfügung in der
@@ -926,9 +561,9 @@ Art. 74 [Fassung vom 21. 6. 1995]
 III. Schätzung von Grundstücken bei Erbteilungen
 Bei Erbteilungen erfolgt die Feststellung des Verkehrswertes nach den Artikeln 617, 618 und 619 ZGB
 durch die Gültschätzungskommission.
-
 Art. 74a [Eingefügt am 10. 4. 2008]
 F. Rechtsschutz
+
 Verfügungen und Beschwerdeentscheide der Regierungstatthalterin oder des Regierungsstatthalters
 betreffend die Aufsicht über Willensvollstreckerinnen und Willensvollstrecker und andere erbrechtliche
 Vertreterinnen und Vertreter, Massregeln für die Sicherung der Erbschaft sowie das öffentliche Inventar
@@ -986,10 +621,10 @@ III. Dauernde Bodenverschiebung
 Die Gemeinden bezeichnen im Rahmen der amtlichen Vermessung die Gebiete mit dauernder
 Bodenverschiebung gemäss Artikel 660a ZGB [SR 210].
 Art. 79 [Fassung vom 7. 6. 1970]
-
 C. Nachbarrecht
 I. Bauten und Pflanzungen
 1. Grenzabstände
+
 1 Für Bauten, welche den gewachsenen Boden in irgendeinem Punkte um mehr als 1,20 m überragen, ist
 
 gegenüber den Nachbargrundstücken ein Grenzabstand von wenigstens 3 m einzuhalten. Vorbehalten
@@ -1045,10 +680,10 @@ der beteiligten Nachbarn an der Brandmauer festzulegen ist.
 können im Grundbuch angemerkt werden.
 Art. 79g [Eingefügt am 7. 6. 1970]
 c Erhöhung
-
 Jeder Miteigentümer ist berechtigt, die Brandmauer auf seine Kosten zu erhöhen oder tiefer in den Boden
 hinunterzuführen. Baut der Nachbar an das neuerstellte Mauerstück an, so hat er sich gemäss Artikel 79f
 Absatz 2 einzukaufen.
+
 Art. 79h [Eingefügt am 7. 6. 1970]
 7. Stützmauern und Böschungen
 a Pflicht zur Errichtung; Ausführung
@@ -1106,10 +741,10 @@ Art. 79n [Eingefügt am 7. 6. 1970]
 11. Benützung von Mauern an der Grenze
 An Mauern und Wänden, die sich an oder auf der Grenze befinden, darf der Nachbar unentgeltlich
 unschädliche Vorrichtungen, namentlich Spaliere, anbringen.
-
 Art. 79o [Eingefügt am 7. 6. 1970]
 12. Betreten des nachbarlichen Grundes
 Der Nachbar hat das Betreten oder die vorübergehende Benützung seines Grundstückes zu gestatten,
+
 wenn dies erforderlich ist für die Errichtung oder den Unterhalt von Bauten, Strassen, Pflanzungen längs
 der Grenze oder von sonstigen Anlagen wie Leitungen. Er ist rechtzeitig zu benachrichtigen und hat
 Anspruch auf möglichste Schonung und vollen Schadenersatz.
@@ -1155,10 +790,10 @@ V. Bodenverbesserungen
 ... [Aufgehoben am 26. 5. 1963]
 Art. 101 [Fassung vom 11. 6. 2009]
 E. Fortleitung von Quellen
-
 In Bezug auf die Fortleitung von Quell- und Grundwasser findet das Wassernutzungsgesetz vom 23.
 November 1997 (WNG [BSG 752.41]) Anwendung.
 Art. 102
+
 F. Gemeinschaftliche Alpen, Wälder, Weiden u. a. Ausschluss der Teilung
 Bei Alpen, Weiden, Wäldern, Brunnen und Bächen, die Allmendgenossenschaften oder andern derartigen
 Korporationen gehören oder bei denen durch die Teilung ein sachgemässer Betrieb oder Gebrauch
@@ -1214,11 +849,11 @@ Art. 107
 H. Grundpfandrechte
 I. Einseitige Ablösung
 1 Die einseitige Ablösung von Grundpfandrechten (Art. 828 bis 830 ZGB) ist gestattet.
-
 2 Der Betrag der Ablösungssumme kann auf Begehren der sämtlichen Gläubiger und im Einverständnis
 
 mit dem Erwerber durch amtliche Schätzung (Art. 113 EG) festgesetzt werden. [Fassung vom 21. 6. 1995]
 Art. 108
+
 II. Grundpfandrechte der Hypothekarkasse
 Bis zu seiner Revision wird das Gesetz vom 18. Juli 1875 über die Hypothekarkasse [Aufgehoben durch
 BAG 03–108] abgeändert und ergänzt wie folgt:
@@ -1284,7 +919,7 @@ der Liegenschaftssteuer an der betreffenden Liegenschaft,
 d
 
 der Beiträge der Grundeigentümerinnen und Grundeigentümer an die Kosten von
-Erschliessungsanlagen nach Artikel 115 des Baugesetzes vom 9. Juni 1985 (BauG) [BSG 721.1]
+Erschliessungsanlagen nach Artikel 115 des Baugesetzes vom 9. Juni 1985 (BauG) [BSG 721.0]
 und nach dem vom Grossen Rat gestützt auf Artikel 143 Absatz 1 Buchstabe c BauG erlassenen
 Dekret am betreffenden Grundstück,
 
@@ -1793,7 +1428,7 @@ Der weitgehend überholte Anhang I (Übersicht der wichtigeren das Zivilrecht be
 des kantonalen öffentlichen Rechtes) und der Anhang II (aufgehobene zivilrechtliche Bestimmungen) sind
 hier weggelassen; sie befinden sich im Band II der GS, Seiten 515 ff.
 Anhang III
-21.3.1911 G
+28.5.1911 G
 GS II/457, in Kraft am 1. 1. 1912
 Änderungen
 3. 9. 1939 G
@@ -1893,3 +1528,5 @@ zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnu
 Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
 16.6.2011 G
 BAG 11–116, in Kraft am 1. 1. 2012
+1.2.2012 G
+über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
