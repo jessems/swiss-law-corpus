@@ -5,16 +5,16 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers)"
 short: "O-OPers"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 172.220.111.31
-Ordinanza
-del DFF concernente l’ordinanza sul personale federale
+Ordinanza del DFF
+concernente l’ordinanza sul personale federale
 (O-OPers)
-del 6 dicembre 2001 (Stato 1° gennaio 2011)
+del 6 dicembre 2001 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale delle finanze
 visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20011
@@ -140,7 +140,7 @@ Art. 73
 Capitolo 3:4 Pensionamento anticipato5
 Art. 86
 
-... 7
+…7
 
 Il rapporto di lavoro termina:
 a.
@@ -191,15 +191,15 @@ l’anno successivo è calcolato di regola in misura proporzionale.
 
 7
 
-Abrogato dal n. I dell'O del DFF dell'11 dic. 2009, con effetto dal 1° gen. 2010
+Abrogato dal n. I dell’O del DFF dell’11 dic. 2009, con effetto dal 1° gen. 2010
 (RU 2009 6575).
 Originario avanti art. 7.
-Nuovo testo giusta il n. I dell'O del DFF dell'11 dic. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6575).
 Nuovo testo giusta il n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del
 diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
 1° lug. 2008 (RU 2008 2739).
-Abrogata dal n. I dell'O del DFF dell'11 dic. 2009, con effetto dal 1° gen. 2010
+Abrogata dal n. I dell’O del DFF dell’11 dic. 2009, con effetto dal 1° gen. 2010
 (RU 2009 6575).
 
 3
@@ -286,7 +286,7 @@ l’articolo 66 capoverso 3 OPers.8
 
 4
 
-Nuovo testo giusta il n. I dell'O del DFF dell'11 dic. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6575).
 
 Personale federale. O del DFF
@@ -350,7 +350,7 @@ L’indennità in funzione del mercato del lavoro è verificata almeno una volta
 
 RS 822.11
 RS 822.111
-Nuovo testo giusta il n. I dell'O del DFF dell'11 dic. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6575).
 Abrogato dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
 sistema salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
@@ -470,13 +470,14 @@ a.
 
 15
 16
+17
 
 per l’impiegato divenuto invalido a causa di un infortunio professionale
-1. l’ultimo stipendio da esso percepito prima dell’infortunio (inclusi
-indennità di residenza, assegni di custodia e compensazione del rincaro),
-
-RS 832.202
+1. l’ultimo stipendio da esso percepito prima dell’infortunio (inclusi indennità di residenza, assegni di custodia e compensazione del rincaro),
+2.17 le indennità di funzione e i premi di prestazione versati in virtù degli articoli 46 e 49 OPers nell’anno precedente all’infortunio nonché le inRS 832.202
 RS 833.11
+Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
 
 7
 
@@ -484,9 +485,7 @@ RS 833.11
 
 Personale federale
 
-2.17 le indennità di funzione e i premi di prestazione versati in virtù degli
-articoli 46 e 49 OPers nell’anno precedente all’infortunio nonché le
-indennità percepite ai sensi dell’articolo 45 capoverso 1 lettera a e
+dennità percepite ai sensi dell’articolo 45 capoverso 1 lettera a e
 dell’articolo 70 capoverso 2 OPers,
 3.18 gli aumenti di stipendio corrispondenti al livello di valutazione 3 che
 l’impiegato poteva aspettarsi nei successivi tre anni, ma non superiori
@@ -524,24 +523,7 @@ malattia professionale equiparabile a un infortunio professionale sono versate s
 4 In caso di decesso dell’impiegato a seguito di un infortunio sul lavoro i superstiti
 
 ricevono un contributo dell’importo di 5000 franchi per le spese del rito funebre.
-
-17
-18
-19
-
-8
-
-Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
-sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
-Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
-sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
-RS 831.10
-
-Personale federale. O del DFF
-
 Art. 27
-
-172.220.111.31
 
 Riduzione o rifiuto di prestazioni della Confederazione in caso di
 malattia o infortunio
@@ -550,6 +532,20 @@ malattia o infortunio
 1 Le prestazioni della Confederazione possono essere temporaneamente o durevol-
 
 mente ridotte oppure in casi particolarmente gravi rifiutate se:
+
+18
+19
+
+8
+
+Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
+sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
+RS 831.10
+
+Personale federale. O del DFF
+
+172.220.111.31
+
 a.
 
 l’impiegato ha causato o peggiorato l’evento dannoso intenzionalmente o nel
@@ -557,8 +553,7 @@ compimento intenzionale di un crimine o di un delitto; oppure
 
 b.
 
-l’impiegato si è esposto consapevolmente a un pericolo eccezionale o ha
-affrontato un’impresa rischiosa.
+l’impiegato si è esposto consapevolmente a un pericolo eccezionale o ha affrontato un’impresa rischiosa.
 
 2 In caso di grave negligenza sono determinanti i principi dell’articolo 37 della legge
 
@@ -599,6 +594,12 @@ Differenti forme di durata del lavoro
 di durata del lavoro, la durata del lavoro calcolata sull’arco dell’anno, l’orario del
 lavoro effettuato in gruppo, il congedo sabbatico, l’orario di lavoro basato sulla
 fiducia e il telelavoro.
+2 Le differenti forme di durata del lavoro sono concordate per iscritto tra il servizio
+
+competente e l’impiegato se l’esercizio e i mezzi finanziari lo consentono.
+3 Le disposizioni sull’orario di lavoro flessibile (art. 28 e 29) sono applicabili anche
+
+alle differenti forme di durata del lavoro. Nel caso della durata del lavoro calcolata
 
 20
 21
@@ -613,12 +614,6 @@ Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° 
 
 Personale federale
 
-2 Le differenti forme di durata del lavoro sono concordate per iscritto tra il servizio
-
-competente e l’impiegato se l’esercizio e i mezzi finanziari lo consentono.
-3 Le disposizioni sull’orario di lavoro flessibile (art. 28 e 29) sono applicabili anche
-
-alle differenti forme di durata del lavoro. Nel caso della durata del lavoro calcolata
 sull’arco dell’anno (art. 32) la regola del saldo orario è applicabile solo alla fine
 dell’anno civile.22
 4 …23
@@ -802,8 +797,7 @@ civile l’impiegato è assente dal lavoro più di:
 a.
 
 90 giorni complessivi per malattia, infortunio o servizio obbligatorio. Nel
-calcolo della riduzione non si tiene conto dei primi 90 giorni di assenza;
-oppure
+calcolo della riduzione non si tiene conto dei primi 90 giorni di assenza; oppure
 
 b.
 
@@ -900,7 +894,7 @@ l’appuntamento non può essere spostato fuori dall’orario di lavoro e non si
 tratta di una questione privata;
 
 Nuovo testo giusta il n. I dell’O del DFF del 4 dic. 2007 (RU 2007 6629).
-Nuovo testo giusta il n. I dell'O del DFF dell'11 dic. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6575).
 
 13
@@ -946,9 +940,9 @@ Art. 42
 Viaggi di servizio
 (art. 72 lett. a e b OPers)
 
-1 Per i viaggi di servizio si utilizzano di massima i mezzi di trasporto pubblici
+1 Per i viaggi di servizio si utilizzano di massima i mezzi di trasporto pubblici oppu-
 
-oppure i veicoli a motore appartenenti alla Confederazione.
+re i veicoli a motore appartenenti alla Confederazione.
 2 L’utilizzo di veicoli a motore privati può essere autorizzato se ne risulta un note-
 
 vole risparmio di tempo o denaro e se non sono disponibili veicoli della Confederazione.
@@ -1116,7 +1110,7 @@ coniuge o del convivente.
 16
 
 FF 2006 2309
-Nuovo testo giusta il n. I dell'O del DFF dell'11 dic. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6575).
 
 Personale federale. O del DFF
@@ -1182,18 +1176,13 @@ famiglia è calcolato in base all’allegato 2.
 
 rare i 3600 franchi mensili, mentre per quella di un bambino di età maggiore il
 rimborso non può superare i 2400 franchi mensili.
-3 Dal rimborso sono dedotti:
-
-a.
 
 37
 38
 
-gli sconti concessi dalle strutture di custodia, dai genitori diurni o dalle persone private cui è affidata la custodia;
-
-Introdotto dal n. I dell'O del DFF dell'8 dic. 2010, in vigore dal 1° gen. 2011
+Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5967).
-Introdotto dal n. I dell'O del DFF dell'8 dic. 2010, in vigore dal 1° gen. 2011
+Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5967).
 
 17
@@ -1201,6 +1190,12 @@ Introdotto dal n. I dell'O del DFF dell'8 dic. 2010, in vigore dal 1° gen. 2011
 172.220.111.31
 
 Personale federale
+
+3 Dal rimborso sono dedotti:
+
+a.
+
+…39
 
 b.
 
@@ -1230,7 +1225,7 @@ rati, percepito dall’impiegato il giorno dell’esigibilità.
 di fedeltà è versato corrispondentemente al tasso di occupazione medio degli ultimi
 cinque anni. Determinante per il calcolo dell’importo in contanti è lo stipendio
 annuale computato al 100 per cento al momento della esigibilità del premio.
-Art. 5339
+Art. 5340
 
 Abbonamento generale e abbonamento metà-prezzo delle FFS
 (art. 76 OPers)
@@ -1250,6 +1245,7 @@ un abbonamento generale «adulti» a prezzo ridotto delle FFS.
 che, con questo abbonamento:
 
 39
+40
 
 18
 
@@ -1269,7 +1265,9 @@ d.
 
 viaggiano per ragioni di servizio almeno 90 giorni all’anno: al 100 per cento.
 
-Nuovo testo giusta il n. I dell'O del DFF dell'11 dic. 2009, in vigore dal 1° gen. 2010
+Abrogata dal n. I dell’O del DFF del 30 nov. 2012, con effetto dal 1° gen. 2013
+(RU 2012 6973).
+Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6575).
 
 Personale federale. O del DFF
@@ -1333,7 +1331,7 @@ sono a carico dell’unità organizzativa che trae beneficio dall’idea.
 19
 
 172.220.111.31
-Art. 5740
+Art. 5741
 
 Personale federale
 
@@ -1354,7 +1352,7 @@ Computo di redditi provenienti da un’attività lucrativa
 capoverso 1 OPers insieme al reddito da attività lucrativa che l’interessato percepisce dopo la sua uscita dall’Amministrazione federale, ma prima del raggiungimento del 65° anno di età, superano lo stipendio, l’indennità di residenza e gli assegni assicurati di un impiegato paragonabile, le prestazioni della Cassa pensioni sono
 ridotte.
 2 Il reddito da attività lucrativa ai sensi del capoverso 1 è ridotto dell’importo delle
-deduzioni ammesse in virtù dell’ordinanza del DFF del 10 febbraio 199341 sulla
+deduzioni ammesse in virtù dell’ordinanza del DFF del 10 febbraio 199342 sulla
 deduzione delle spese professionali delle persone esercitanti un’attività lucrativa
 dipendente ai fini dell’imposta federale diretta. È possibile rendere forfettario
 l’importo, specialmente in caso di attività lucrativa indipendente.
@@ -1383,12 +1381,12 @@ di terzi
 1 Il reddito proveniente da attività a favore di terzi determinante per il calcolo
 
 dell’importo da versare è stabilito una volta all’anno.
-40
 41
+42
 
 20
 
-Nuovo testo giusta il n. I dell'O del DFF dell'11 dic. 2009, in vigore dal 1° gen. 2010
+Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
 (RU 2009 6575).
 RS 642.118.1
 
@@ -1416,7 +1414,7 @@ medico al servizio competente. In caso di assenze ripetute per malattia tale ter
 può essere ridotto.
 2bis In caso di pandemie che costituiscono una minaccia per la salute pubblica, il
 termine di cui al capoverso 2 è prorogato a dieci giorni di lavoro. Il DFF stabilisce
-l’inizio e la fine della misura.42
+l’inizio e la fine della misura.43
 3 Se il ritorno da un viaggio all’estero è reso impossibile da una malattia o da un
 
 infortunio un medico deve certificare la durata dell’incapacità di viaggiare.
@@ -1435,16 +1433,16 @@ necessari per la determinazione e il versamento delle prestazioni del datore di 
 favore di terzi.
 2 Se ha sciolto il rapporto di lavoro e riceve prestazioni in virtù degli articoli 63 e 79
 
-capoverso 5 OPers, l’impiegato annuncia in modo veritiero alla sua unità organizzativa gli altri redditi da attività lucrativa e rendite.43
+capoverso 5 OPers, l’impiegato annuncia in modo veritiero alla sua unità organizzativa gli altri redditi da attività lucrativa e rendite.44
 3 Gli
 
 impiegati devono essere informati in maniera appropriata dell’obbligo di
 annuncio in virtù dei capoversi 1 e 2.
 
-42
 43
+44
 
-Introdotto dal n. I dell'O del DFF del 22 set. 2009, in vigore dal 1° ott. 2009
+Introdotto dal n. I dell’O del DFF del 22 set. 2009, in vigore dal 1° ott. 2009
 (RU 2009 4771).
 Nuovo testo giusta il n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del
 diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
@@ -1474,8 +1472,7 @@ lo stipendio iniziale (scarti rispetto alla media) e l’evoluzione dello stipen
 
 c.
 
-la tutela di una certa uniformità nella struttura degli stipendi tra gli uffici
-federali e le unità organizzative a essi assimilabili;
+la tutela di una certa uniformità nella struttura degli stipendi tra gli uffici federali e le unità organizzative a essi assimilabili;
 
 d.
 
@@ -1494,43 +1491,42 @@ Diritto previgente: abrogazione
 I seguenti atti legislativi sono abrogati:
 1.
 
-Ordinanza del DFF del 5 dicembre 198644 sul computo del tempo di viaggio;
+Ordinanza del DFF del 5 dicembre 198645 sul computo del tempo di viaggio;
 
 2.
 
-Ordinanza del DFF del 18 dicembre 198745 sui giorni di riposo del personale
+Ordinanza del DFF del 18 dicembre 198746 sui giorni di riposo del personale
 dell’Amministrazione generale della Confederazione;
-Ordinanza del DFF del 30 giugno 198746 concernente il reddito determinante e l’obbligo di cessione nel campo di occupazioni accessorie;
+Ordinanza del DFF del 30 giugno 198747 concernente il reddito determinante e l’obbligo di cessione nel campo di occupazioni accessorie;
 
 3.
 
-44
 45
 46
 47
 48
 49
 50
+51
 
 22
 
 4.
 
-Ordinanza del DFF del 21 dicembre 197247 concernente l’indennità di residenza prevista nella legge sull’ordinamento del funzionari federali;
+Ordinanza del DFF del 21 dicembre 197248 concernente l’indennità di residenza prevista nella legge sull’ordinamento del funzionari federali;
 
 5.
 
-Ordinanza del DFF del 5 maggio 198948 concernente la Commissione peritale incaricata di valutare le funzioni nell’amministrazione generale della
+Ordinanza del DFF del 5 maggio 198949 concernente la Commissione peritale incaricata di valutare le funzioni nell’amministrazione generale della
 Confederazione (O Commissione I);
 
 6.
 
-Ordinanza del DFF del 1 settembre 198949 della Commissione peritale incaricata di valutare le funzioni superiori (O CFS II);
+Ordinanza del DFF del 1 settembre 198950 della Commissione peritale incaricata di valutare le funzioni superiori (O CFS II);
 
 7.
 
-Ordinanza del DFF del 18 dicembre 198750 sull’indennità per servizio
-domenicale nei giorni festivi;
+Ordinanza del DFF del 18 dicembre 198751 sull’indennità per servizio domenicale nei giorni festivi;
 
 [RU 1987 25, 1995 5128]
 [RU 1988 387, 1995 5129]
@@ -1547,29 +1543,29 @@ Personale federale. O del DFF
 
 8.
 
-Ordinanza del DFF del 4 novembre 199151 concernente il servizio di picchetto nell’amministrazione generale della Confederazione
+Ordinanza del DFF del 4 novembre 199152 concernente il servizio di picchetto nell’amministrazione generale della Confederazione
 
 9.
 
-Ordinanza del DFF del 30 giugno 198752 concernente la gratificazione per
+Ordinanza del DFF del 30 giugno 198753 concernente la gratificazione per
 anzianità di servizio;
 
-10. Ordinanza del DFF del 18 dicembre 198753 concernente le vacanze del personale dell’amministrazione generale della Confederazione
-11. Regolamento del DFF del 3 febbraio 199754 dell’istanza paritetica di ricorso
+10. Ordinanza del DFF del 18 dicembre 198754 concernente le vacanze del personale dell’amministrazione generale della Confederazione
+11. Regolamento del DFF del 3 febbraio 199755 dell’istanza paritetica di ricorso
 conformemente all’ordinamento dei funzionari;
-12. Ordinanza del DFF del 13 settembre 199355 sull’assunzione temporanea di
+12. Ordinanza del DFF del 13 settembre 199356 sull’assunzione temporanea di
 ex apprendisti;
-13. Ordinanza del DFF del 17 febbraio 196056 concernente il servizio medico
+13. Ordinanza del DFF del 17 febbraio 196057 concernente il servizio medico
 dell’amministrazione generale della Confederazione;
-14. Ordinanza del DFF del 14 novembre 198957 sul lavoro allo schermo visualizzatore;
-15. Ordinanza del DFF del 5 giugno 199158 sull’aumento del salario reale del
+14. Ordinanza del DFF del 14 novembre 198958 sul lavoro allo schermo visualizzatore;
+15. Ordinanza del DFF del 5 giugno 199159 sull’aumento del salario reale del
 personale federale nel 1991;
-16. Ordinanza del DFF del 20 dicembre 199559 concernenti differenti forme di
+16. Ordinanza del DFF del 20 dicembre 199560 concernenti differenti forme di
 durata del lavoro nell’Amministrazione generale della Confederazione
 (OFDL);
-17. Ordinanza del DFF del 18 aprile 199160 concernente le indennità per assenze
+17. Ordinanza del DFF del 18 aprile 199161 concernente le indennità per assenze
 di servizio;
-18. Ordinanza del DFF del 26 agosto 196861 concernente il guadagno determinante per il calcolo delle prestazioni assistenziali della Confederazione in
+18. Ordinanza del DFF del 26 agosto 196862 concernente il guadagno determinante per il calcolo delle prestazioni assistenziali della Confederazione in
 caso d’infortunio di servizio.
 Art. 65
 
@@ -1579,7 +1575,6 @@ Disposizioni transitorie per la valutazione delle funzioni
 La valutazione delle funzioni secondo l’articolo 52 capoverso 4 OPers si basa per
 analogia sui numeri tra 2001 e 5024 delle prescrizioni del 1° gennaio 1989 concernenti le promozioni del DFF, purché l’OPers e la presente ordinanza non stabiliscano diversamente.
 
-51
 52
 53
 54
@@ -1590,6 +1585,7 @@ analogia sui numeri tra 2001 e 5024 delle prescrizioni del 1° gennaio 1989 conc
 59
 60
 61
+62
 
 [RU 1992 7]
 [RU 1987 936, 1995 5138]
@@ -1609,7 +1605,7 @@ analogia sui numeri tra 2001 e 5024 delle prescrizioni del 1° gennaio 1989 conc
 
 Personale federale
 
-Art. 6662
+Art. 6663
 Art. 67
 
 Disposizioni transitorie per il versamento proporzionale
@@ -1628,7 +1624,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-62
+63
 
 24
 
@@ -6005,8 +6001,8 @@ Mattstetten
 3
 Matzendorf
 0
-Matzingen
 0
+Matzingen
 Mauensee
 0
 Maur
@@ -6726,8 +6722,8 @@ Oberegg
 1
 Oberehrendingen
 2
-1
 Oberembrach
+1
 Oberems
 2
 Oberengstringen
@@ -10007,11 +10003,10 @@ oltre i 12 anni esso ammonta a 1275 franchi (stato dell’indice del 2001).
 
 Personale federale
 
-Allegato 263
+Allegato 264
 (art. 51b cpv. 1)
 
-Tariffe per il rimborso dei costi per la custodia di bambini
-complementare alla famiglia
+Tariffe per il rimborso dei costi per la custodia di bambini complementare alla famiglia
 Reddito lordo dell’economia domestica al mese
 (in franchi)
 
@@ -10041,9 +10036,9 @@ meno di 4 600
 95
 100
 
-63
+64
 
 58
 
-Introdotto dal n. II dell'O del DFF dell'8 dic. 2010, in vigore dal 1° gen. 2011
+Introdotto dal n. II dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5967).

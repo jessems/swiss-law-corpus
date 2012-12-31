@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV)"
 short: "VBPV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20110101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Bundespersonalverordnung
 172.220.111.31
 
 (VBPV)
-vom 6. Dezember 2001 (Stand am 1. Januar 2011)
+vom 6. Dezember 2001 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf Artikel 116 Absatz 1 der Bundespersonalverordnung
@@ -1161,8 +1161,7 @@ höchstens 2400 Franken vergütet.
 
 a.
 
-Rabatte der Kinderbetreuungsstätte, der Tageseltern oder der betreuenden
-Privatpersonen;
+…38
 
 b.
 
@@ -1192,14 +1191,17 @@ Treueprämie entsprechend dem durchschnittlichen Beschäftigungsgrad der letzten
 fünf Jahre ausgerichtet. Basis für die Berechnung des Barbetrages ist der im Zeitpunkt der Fälligkeit auf 100 Prozent aufgerechnete Jahreslohn.
 
 37
+38
 
 Eingefügt durch Ziff. I der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5967).
+Aufgehoben durch Ziff. I der V des EFD vom 30. Nov. 2012, mit Wirkung seit
+1. Jan. 2013 (AS 2012 6973).
 
 17
 
 172.220.111.31
-Art. 5338
+Art. 5339
 
 Bundespersonal
 
@@ -1267,7 +1269,7 @@ eigenverantwortliche und leistungsbereite Denken und Handeln zu begünstigen und
 damit zu einem zielorientierten und effizienten Wirken beizusteuern. Die Angestellten und Teams sollen sich aktiv an den Veränderungs- und Verbesserungsprozessen
 beteiligen. Die Vorgesetzten sind in den Innovationsprozess zu integrieren.
 
-38
+39
 
 18
 
@@ -1303,7 +1305,7 @@ Höchstbetrag nach Absatz 4 maximal verdoppelt werden.
 6 Die Prämien und Leistungen werden aus der Rubrik «Personalbezüge» bezahlt und
 
 gehen zu Lasten der Organisationseinheit, welcher die Idee zugute kommt.
-Art. 5739
+Art. 5740
 
 Zuständigkeiten
 (Art. 74 BPV)
@@ -1323,15 +1325,15 @@ satz 1 BPV zusammen mit dem Erwerbseinkommen, das eine Person nach dem Ausscheid
 den Lohn, den Ortszuschlag und die versicherten Zulagen einer vergleichbaren angestellten Person, so werden die Pensionskassenleistungen gekürzt.
 2 Das Erwerbseinkommen nach Absatz 1 wird um die Abzüge vermindert, die nach
 
-der Verordnung des EFD vom 10. Februar 199340 über den Abzug von Berufskosten
+der Verordnung des EFD vom 10. Februar 199341 über den Abzug von Berufskosten
 der unselbstständigen Erwerbstätigkeit bei der direkten Bundessteuer zulässig sind.
 Eine Pauschalisierung, namentlich bei einer selbstständigen Erwerbstätigkeit, ist
 möglich.
 3 Von einer Anrechnung kann ganz oder teilweise abgesehen werden, wenn sie eine
 
 soziale Härte darstellen würde oder aus andern Gründen als unbillig erscheint.
-39
 40
+41
 
 Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6575).
@@ -1382,7 +1384,7 @@ oder Unfall der Arbeit fernbleiben müssen.
 digen Stelle ein ärztliches Zeugnis ein. Bei wiederholten krankheitsbedingten Abwesenheiten kann diese Frist verkürzt werden.
 2bis Bei Pandemien, die eine Bedrohung für die öffentliche Gesundheit darstellen,
 wird die Frist nach Absatz 2 auf zehn Arbeitstage verlängert. Das EFD legt Anfang
-und Ende der Massnahme fest.41
+und Ende der Massnahme fest.42
 3 Verunmöglichen Krankheit oder Unfall im Ausland die Rückreise, so hat ein Arzt
 
 oder eine Ärztin zu bescheinigen, wie lange die Reiseunfähigkeit dauert.
@@ -1391,7 +1393,7 @@ oder eine Ärztin zu bescheinigen, wie lange die Reiseunfähigkeit dauert.
 bei der zuständigen Stelle ein schriftliches Gesuch ein. Sie legt dem Gesuch in
 einem verschlossenen Briefumschlag ein entsprechendes Zeugnis zuhanden des ärztlichen Dienstes bei oder stellt es diesem direkt zu.
 
-41
+42
 
 20
 
@@ -1413,7 +1415,7 @@ Festlegung und Ausrichtung von Leistungen des Arbeitgebers erforderlichen Angabe
 
 Leistungen nach den Artikeln 63 und 79 Absatz 5 BPV, so meldet sie anderweitige
 Renten oder Erwerbseinkommen wahrheitsgetreu der Organisationseinheit, bei der
-sie zuletzt angestellt war.42
+sie zuletzt angestellt war.43
 3 Die Angestellten sind in geeigneter Form auf die Meldepflichten nach Absatz 1
 
 und 2 aufmerksam zu machen.
@@ -1456,11 +1458,11 @@ Aufhebung bisherigen Rechts
 Die folgenden Erlasse werden aufgehoben:
 1.
 
-42
-
 43
 
-Verordnung des EFD vom 5. Dezember 198643 über die Anrechnung von
+44
+
+Verordnung des EFD vom 5. Dezember 198644 über die Anrechnung von
 Reisezeiten;
 
 Fassung gemäss Ziff. I 1 der V des EFD vom 16. Juni 2008 über Änderungen des
@@ -1476,50 +1478,49 @@ Bundespersonal
 
 2.
 
-Verordnung des EFD vom 18. Dezember 198744 über Ruhetage für das Personal der allgemeinen Bundesverwaltung;
+Verordnung des EFD vom 18. Dezember 198745 über Ruhetage für das Personal der allgemeinen Bundesverwaltung;
 
 3.
 
-Verordnung des EFD vom 30. Juni 198745 über das anrechenbare Einkommen und die Ablieferung bei Nebenbeschäftigungen;
+Verordnung des EFD vom 30. Juni 198746 über das anrechenbare Einkommen und die Ablieferung bei Nebenbeschäftigungen;
 
 4.
 
-Verordnung des EFD vom 21. Dezember 197246 über den Ortszuschlag des
+Verordnung des EFD vom 21. Dezember 197247 über den Ortszuschlag des
 Beamtengesetzes;
 
 5.
 
-Verordnung des EFD vom 5. Mai 198947 für die begutachtende Kommission
+Verordnung des EFD vom 5. Mai 198948 für die begutachtende Kommission
 für Stellenbewertung in der allgemeinen Bundesverwaltung (V BeKo I);
 
 6.
 
-Verordnung des EFD vom 1. September 198948 der begutachtenden Kommission für die Bewertung höherer Stellen (V BeKo II);
+Verordnung des EFD vom 1. September 198949 der begutachtenden Kommission für die Bewertung höherer Stellen (V BeKo II);
 
 7.
 
-Verordnung des EFD vom 18. Dezember 198749 über die Vergütung von
+Verordnung des EFD vom 18. Dezember 198750 über die Vergütung von
 Sonntagsdienst an Feiertagen;
 
 8.
 
-Verordnung des EFD vom 4. November 199150 über den Pikettdienst in der
+Verordnung des EFD vom 4. November 199151 über den Pikettdienst in der
 allgemeinen Bundesverwaltung;
 
 9.
 
-Verordnung des EFD vom 30. Juni 198751 über das Dienstaltersgeschenk;
+Verordnung des EFD vom 30. Juni 198752 über das Dienstaltersgeschenk;
 
-10. Verordnung des EFD vom 18. Dezember 198752 über Ferien für das Personal der allgemeinen Bundesverwaltung;
-11. Geschäftsordnung des EFD vom 3. Februar 199753 der paritätischen Beschwerdeinstanz nach dem Beamtengesetz;
-12. Verordnung des EFD vom 13. September 199354 über die befristete Anstellung arbeitsloser Lehrabgänger und Lehrabgängerinnen;
-13. Verordnung des EFD vom 17. Februar 196055 über den ärztlichen Dienst der
+10. Verordnung des EFD vom 18. Dezember 198753 über Ferien für das Personal der allgemeinen Bundesverwaltung;
+11. Geschäftsordnung des EFD vom 3. Februar 199754 der paritätischen Beschwerdeinstanz nach dem Beamtengesetz;
+12. Verordnung des EFD vom 13. September 199355 über die befristete Anstellung arbeitsloser Lehrabgänger und Lehrabgängerinnen;
+13. Verordnung des EFD vom 17. Februar 196056 über den ärztlichen Dienst der
 allgemeinen Bundesverwaltung;
-14. Verordnung des EFD vom 14. November 198956 über die Arbeit an Bildschirmgeräten;
-15. Verordnung des EFD vom 5. Juni 199157 über die Reallohnerhöhung 1991;
-16. Verordnung des EFD vom 20. Dezember 199558 über die flexible Arbeitszeit
+14. Verordnung des EFD vom 14. November 198957 über die Arbeit an Bildschirmgeräten;
+15. Verordnung des EFD vom 5. Juni 199158 über die Reallohnerhöhung 1991;
+16. Verordnung des EFD vom 20. Dezember 199559 über die flexible Arbeitszeit
 in der allgemeinen Bundesverwaltung (FLAZV);
-44
 45
 46
 47
@@ -1534,6 +1535,7 @@ in der allgemeinen Bundesverwaltung (FLAZV);
 56
 57
 58
+59
 
 22
 
@@ -1557,9 +1559,9 @@ Verordnung des EFD zur Bundespersonalverordnung
 
 172.220.111.31
 
-17. Verordnung des EFD vom 18. April 199159 über die Spesenvergütung bei
+17. Verordnung des EFD vom 18. April 199160 über die Spesenvergütung bei
 dienstlicher Abwesenheit;
-18. Verfügung des EFD vom 26. August 196860 betreffend massgebender Verdienst für die Berechnung der Fürsorgeleistungen des Bundes bei Betriebsunfällen.
+18. Verfügung des EFD vom 26. August 196861 betreffend massgebender Verdienst für die Berechnung der Fürsorgeleistungen des Bundes bei Betriebsunfällen.
 Art. 65
 
 Übergangsbestimmung für die Funktionsbewertung
@@ -1568,7 +1570,7 @@ Art. 65
 Die Bewertung der Funktionen nach Artikel 52 Absatz 4 BPV richtet sich sinngemäss nach den Ziffern 2001-5024 der Beförderungsvorschriften des EFD vom
 1. Januar 1989, soweit die BPV und die vorliegende Verordnung nichts anderes
 regeln.
-Art. 6661
+Art. 6662
 Art. 67
 
 Übergangsbestimmung für die anteilsmässige Ausrichtung
@@ -1590,9 +1592,9 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-59
 60
 61
+62
 
 [AS 1991 1091, 1995 5136]
 [AS 1968 1086]
@@ -9807,7 +9809,7 @@ Der Zuschlag beträgt pro Jahr für Kinder bis zu 12 Jahren 1099 Franken. Für K
 Verordnung des EFD zur Bundespersonalverordnung
 
 172.220.111.31
-Anhang 262
+Anhang 263
 (Art. 51b Abs. 1)
 
 Tarifliste für die Vergütung von Kosten
@@ -9841,7 +9843,7 @@ unter 4 600
 95
 100
 
-62
+63
 
 Eingefügt durch Ziff. II der V des EFD vom 8. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5967).
