@@ -4,8 +4,8 @@ sr: "531.215.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/314"
 title: "Verordnung vom 4. April 2007 über die Pflichtlagerhaltung von Dünger (Düngerpflichtlagerverordnung)"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/314/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-314-20070701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/314/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-314-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,19 +15,20 @@ Verordnung
 531.215.25
 
 (Düngerpflichtlagerverordnung)
-vom 4. April 2007 (Stand am 1. Juli 2007)
+vom 4. April 2007 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 27, 52, 55 und 57 des Landesversorgungsgesetzes vom
 8. Oktober 19821 (LVG),
 verordnet:
+
 Art. 1
 
 Obligatorische Lagerpflicht
 
 Die im Anhang aufgeführten Waren sind zur Sicherstellung der Versorgung des
 Landes mit Dünger der obligatorischen Pflichtlagerhaltung unterstellt.
-Art 2
+Art. 2
 
 Lagerpflicht des ersten Inverkehrbringers
 
@@ -53,34 +54,39 @@ Art. 3
 
 Meldepflichten
 
-1 Wer Waren nach Artikel 1 zum ersten Mal in Verkehr bringt, muss der Treuhand-
+1 Wer Waren nach Artikel 1 zum ersten Mal in Verkehr bringt, muss der Agricura
 
-stelle der Schweizerischen Düngerpflichtlagerhalter (TSD) unverzüglich und unaufgefordert davon Kenntnis geben.
-2 Wer zur Pflichtlagerhaltung verpflichtet ist, hat der TSD nach den Weisungen des
-
-BWL periodisch über Art und Menge der in Verkehr gebrachten Güter Meldung zu
-erstatten.
+Genossenschaft (Agricura)2 unverzüglich und unaufgefordert davon Kenntnis geben.
 
 AS 2007 2257
 1
 SR 531
+2
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 1
 
 531.215.25
 
-Wirtschaftliche Verteidigung
+Wirtschaftliche Landesversorgung
 
-3 Die TSD gibt ihrerseits dem BWL im Hinblick auf den Abschluss, die Änderung
+2 Wer zur Pflichtlagerhaltung verpflichtet ist, hat der Agricura nach den Weisungen
 
-oder die Aufhebung eines Pflichtlagervertrags vom Inhalt dieser Meldungen Kenntnis.
+des BWL periodisch über Art und Menge der in Verkehr gebrachten Güter Meldung
+zu erstatten.
+3 Die Agricura gibt ihrerseits dem BWL im Hinblick auf den Abschluss, die Ände-
+
+rung oder die Aufhebung eines Pflichtlagervertrags vom Inhalt dieser Meldungen
+Kenntnis.
 Art. 4
 
 Feststellen der Lagerpflicht
 
-1 Das BWL stellt in strittigen Fällen gestützt auf die Meldungen der TSD gegenüber
+1 Das BWL stellt in strittigen Fällen gestützt auf die Meldungen der Agricura ge-
 
-dem Inverkehrbringer durch Verfügung fest:
+genüber dem Inverkehrbringer durch Verfügung fest:
 a.
 
 die Pflicht zum Abschluss eines Pflichtlagervertrags über Waren nach Artikel 1;
@@ -107,8 +113,8 @@ Art. 6
 
 Ausmass und Qualität der Pflichtlager
 
-Das Eidgenössische Volkswirtschaftsdepartement (EVD) bestimmt nach Anhören
-der beteiligten Wirtschaftskreise:
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)3
+bestimmt nach Anhören der beteiligten Wirtschaftskreise:
 a.
 
 diejenigen Waren des Anhangs, die an Pflichtlager gelegt werden müssen;
@@ -122,7 +128,19 @@ Art. 7
 Periodische Meldungen
 
 Der Pflichtlagerhalter muss periodisch nach den Weisungen des BWL seine gesamten Lagerbestände an den im Anhang aufgeführten Waren melden.
+
+3
+
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+
+Düngerpflichtlagerverordnung
+
 Art. 8
+
+531.215.25
 
 Kontrollen
 
@@ -132,28 +150,20 @@ unterlagen von Firmen und Betrieben nehmen und deren Geschäftsräumlichkeiten,
 Plätze, Lagerräume, Silos und Transportmittel überprüfen und kontrollieren.
 2 Das BWL kann die Überprüfung der Voraussetzungen der Lagerpflicht sowie die
 
-damit verbundenen Befugnisse der TSD oder Dritten übertragen.
-
-2
-
-Düngerpflichtlagerverordnung
-
+damit verbundenen Befugnisse der Agricura oder Dritten übertragen.
 Art. 9
-
-531.215.25
 
 Vollzug und Änderung des Anhangs
 
 1 Das BWL vollzieht diese Verordnung.
-2 Das
+2 Das WBF kann nach Anhören der beteiligten Wirtschaftskreise den Anhang än-
 
-EVD kann nach Anhören der beteiligten Wirtschaftskreise den Anhang
-ändern.
+dern.
 Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. März 19922 über die Pflichtlagerhaltung von Düngern und
+Die Verordnung vom 16. März 19924 über die Pflichtlagerhaltung von Düngern und
 zu Düngzwecken bestimmten Produkten wird aufgehoben.
 Art. 11
 
@@ -161,7 +171,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
-2
+4
 
 [AS 1992 787, 1995 4932 Art. 3 Ziff. 4, 2006 2995 Anhang 4 Ziff. II 3]
 
@@ -169,13 +179,13 @@ Diese Verordnung tritt am 1. Juli 2007 in Kraft.
 
 531.215.25
 
-Wirtschaftliche Verteidigung
+Wirtschaftliche Landesversorgung
 
 Anhang
 (Art. 1)
 
 Warenliste
-Zolltarifnummer3
+Zolltarifnummer5
 
 Warenbezeichnung
 
@@ -198,7 +208,7 @@ Stickstoff-, phosphat- und kalihaltige Produkte
 3102.1000/9090
 ex 3105.2000/5900, 9000
 
-3
+5
 
 4
 
