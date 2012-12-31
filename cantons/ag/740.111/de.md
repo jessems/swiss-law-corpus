@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.111"
 title: "Verordnung über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/5928/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1559"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Geoinformation im Kanton Aargau (Kantonale
 Geoinformationsverordnung, KGeoIV)
-Vom 16. November 2011 (Stand 1. Januar 2012)
+Vom 16. November 2011 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 5, 7, 8 Abs. 3, 9 Abs. 3 und 4, 11 Abs. 2, 13, 19 Abs. 3,
@@ -41,6 +41,7 @@ Rechts.
 SAR 740.100
 SAR 153.100
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2011/6-27
 
 1
@@ -331,23 +332,18 @@ AGIS-Organe
 Organe des Aargauischen Geografischen Informationssystems (AGIS) sind
 a)
 die Fachstellen gemäss § 11 KGeoIG,
-b)
-die zentrale GIS-Stelle (AGIS Service Center),
-c)
-das fachliche GIS-Organ (AGIS Konferenz),
-d)
-das strategische GIS-Organ (AGIS Board).
+b) * die zentrale GIS-Stelle (AGIS-Servicecenter),
+c) * das fachliche GIS-Organ (AGIS-Konferenz),
+d) * das strategische GIS-Organ (AGIS-Board).
 § 22
 Fachstellen
-Die zuständigen Fachstellen werden im Anhang 1 bezeichnet.
-
 1
-
+Die zuständigen Fachstellen werden im Anhang 1 bezeichnet.
 § 23
-AGIS Service Center
-Das AGIS Service Center ist als Organisationseinheit des Departements Finanzen
+AGIS-Servicecenter *
+Das AGIS-Servicecenter ist als Organisationseinheit des Departements Finanzen
 und Ressourcen zuständig für den Aufbau, Unterhalt und Betrieb der zentralen
-Dienstleistungen des AGIS, namentlich
+Dienstleistungen des AGIS, namentlich *
 a)
 der Dateninfrastruktur,
 b)
@@ -364,10 +360,10 @@ des Schulungsangebots.
 1
 
 § 24
-AGIS Konferenz
-Die AGIS Konferenz besteht aus Vertretungen der Fachstellen und des AGIS Service Centers. Das AGIS Board kann weitere Mitglieder bestimmen.
+AGIS-Konferenz *
+Die AGIS-Konferenz besteht aus Vertretungen der Fachstellen und des AGISServicecenters. Das AGIS-Board kann weitere Mitglieder bestimmen. *
 2
-Sie stellt die Koordination und den Informationsaustausch zwischen den Fachstellen und dem AGIS Service Center sicher.
+Sie stellt die Koordination und den Informationsaustausch zwischen den Fachstellen und dem AGIS-Servicecenter sicher. *
 1
 
 1)
@@ -379,15 +375,15 @@ SR 510.620
 740.111
 3
 
-Sie erarbeitet die kantonale GIS-Strategie zuhanden des AGIS Boards.
+Sie erarbeitet die kantonale GIS-Strategie zuhanden des AGIS-Boards. *
 
 § 25
-AGIS Board
-Das AGIS Board besteht aus Vertretungen der AGIS Konferenz sowie des AGIS
-Service Centers und wird vom Regierungsrat eingesetzt. Die Departemente und die
-Staatskanzlei sind im AGIS Board vertreten.
+AGIS-Board *
+1
+Das AGIS-Board besteht aus Vertretungen der AGIS-Konferenz sowie des AGISServicecenters und wird vom Regierungsrat eingesetzt. Die Departemente und die
+Staatskanzlei sind im AGIS-Board vertreten. *
 2
-Das AGIS Board ist zuständig für
+Das AGIS-Board ist zuständig für *
 a)
 die Genehmigung der Geodatenmodelle,
 b)
@@ -401,7 +397,6 @@ den Beschluss der departementsübergreifenden Beschaffung von Geodaten,
 wie Orthofotos und historische Karten,
 f)
 die Erarbeitung der GIS-Strategie zuhanden des Regierungsrats.
-1
 
 3. Vollzug des Bundesrechts
 § 26
@@ -411,7 +406,7 @@ Anhang 2 bezeichnet die zuständige Stelle für die Geobasisdaten des Bundesrech
 § 27
 Geodienste
 Die Zugänglichmachung der Geobasisdaten mittels Geodienst erfolgt durch das
-AGIS Service Center.
+AGIS-Servicecenter. *
 
 1
 
@@ -424,8 +419,8 @@ Es erstellt die Archivierungskonzepte in Zusammenarbeit mit den Fachstellen.
 
 § 29
 Meldung von Luftaufnahmen
-Das AGIS Service Center koordiniert die Flüge für Luftaufnahmen des Kantons
-und der Gemeinden und meldet diese dem Bundesamt für Landestopografie.
+Das AGIS-Servicecenter koordiniert die Flüge für Luftaufnahmen des Kantons und
+der Gemeinden und meldet diese dem Bundesamt für Landestopografie. *
 
 1
 
@@ -573,8 +568,13 @@ Es ist für alle Arbeiten und Entscheidungen in der amtlichen Vermessung zustän
 oder Stelle bezeichnet.
 1
 
+11
+
+740.111
+
 § 42
 Nachführungsgeometerinnen und Nachführungsgeometer
+1
 Die Nachführungsgeometerinnen und Nachführungsgeometer sind in ihrem Nachführungskreis zuständig für
 a)
 die laufende Nachführung der amtlichen Vermessung, einschliesslich der
@@ -589,11 +589,6 @@ e)
 die Gewährung des Zugangs zu den Daten der amtlichen Vermessung,
 f)
 die Datenabgabe,
-1
-
-11
-
-740.111
 g)
 das Ausstellen von Auszügen,
 h)
@@ -623,8 +618,13 @@ b)
 Unternehmenskonzept: 50 %.
 1
 
+12
+
+740.111
+
 § 44
 Leistungsvereinbarung
+1
 Die öffentlich-rechtliche Leistungsvereinbarung regelt mindestens
 a)
 die Bezeichnung der Person, welche die Funktion der Nachführungsgeometerin beziehungsweise des Nachführungsgeometers wahrnimmt,
@@ -647,14 +647,8 @@ die Sanktionen bei Schlecht- und Nichterfüllung.
 2
 Das Departement Volkswirtschaft und Inneres schliesst die Leistungsvereinbarung
 namens des Kantons ab.
-1
-
-12
-
-740.111
 § 45
 Meldewesen
-1
 Die für die Bewilligung von Bauten, Strassenbauten und Infrastruktureinrichtungen
 zuständigen Stellen des Kantons und der Gemeinden melden der zuständigen Nachführungsgeometerin beziehungsweise dem zuständigen Nachführungsgeometer innert 10 Tagen
 a)
@@ -663,6 +657,8 @@ einer oder mehreren Informationsebenen der amtlichen Vermessung führen
 und
 b)
 die Abnahme solcher Vorhaben.
+
+1
 
 4.4 Kosten
 § 46
@@ -674,6 +670,10 @@ Beiträge des Bundes zu 70 % vom Kanton und zu 30 % von den Grundeigentümerinne
 2
 Der Anteil der Grundeigentümerinnen und Grundeigentümer wird diesen je zur
 Hälfte nach der Fläche und nach der Steuerschatzung der Liegenschaften beziehungsweise mangels einer solchen nach dem um 40 % reduzierten Versicherungswert der Aargauischen Gebäudeversicherung auferlegt.
+
+13
+
+740.111
 § 47
 Nachführung
 1
@@ -701,14 +701,12 @@ Arbeiten im Zusammenhang mit Landumlegungen, Grenzbereinigungen sowie
 Strassen- und Gewässerkorrektionen geht.
 3
 Die zum Zeitpunkt der Rechnungsstellung im Grundbuch eingetragenen Grundeigentümerinnen und Grundeigentümer tragen alle übrigen Nachführungskosten.
-
-13
-
-740.111
 § 48
 Vermarkung
-1
 Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten der Vermarkung.
+
+1
+
 § 49
 Kostenentscheid
 Die Nachführungsgeometerin beziehungsweise der Nachführungsgeometer entscheidet über die Kostenverteilung gemäss § 47 Abs. 2 und 3 sowie § 48.
@@ -729,33 +727,32 @@ Lagebezug
 1
 Für die amtliche Vermessung gilt für das ganze Kantonsgebiet bis zum 31. Dezember 2015 das Lagebezugssystem CH1903 mit Lagebezugsrahmen LV03, ab dem
 1. Januar 2016 das Lagebezugssystem CH1903+ mit Lagebezugsrahmen LV95.
+
+14
+
+740.111
 § 52
 Übergangsbestimmungen
 1
 Die Geobasisdaten des kantonalen Rechts entsprechen ab dem 1. Januar 2021 vollumfänglich den qualitativen und technischen Anforderungen des KGeoIG und dieser
 Verordnung.
 2
-Das AGIS Board beschliesst innert 12 Monaten nach Inkrafttreten dieser Verordnung einen verbindlichen Umsetzungsplan.
+Das AGIS-Board beschliesst innert 12 Monaten nach Inkrafttreten dieser Verordnung einen verbindlichen Umsetzungsplan. *
 3
 An die Kosten, die den Gemeinden auf der Grundlage des Umsetzungsplans wegen
 zwingender Anpassungen der IT-Infrastruktur, der Software und der Modellierungen
 an die neuen qualitativen und technischen Anforderungen entstehen, bezahlt der
 Kanton 20 %.
 4
-Die Gemeinden reichen ein Gesuch um Kostenerstattung mit einer Schlussabrechnung und den Belegen bis spätestens zum 31. Dezember 2021 beim AGIS Service
-Center ein.
+Die Gemeinden reichen ein Gesuch um Kostenerstattung mit einer Schlussabrechnung und den Belegen bis spätestens zum 31. Dezember 2021 beim AGISServicecenter ein. *
 5
 Die Tragung der Kosten der amtlichen Vermessung richtet sich nach dem beim
 Beginn der Vermessungsvorhaben geltenden Recht.
-
-14
-
-740.111
-
 § 53
 Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2012 in Kraft.
+
+1
 
 Aarau, 16. November 2011
 
@@ -768,12 +765,202 @@ DR. GRÜNENFELDER
 15
 
 740.111
-Anhang 1 1) (Stand 1. Januar 2012)
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+
+16
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 21 Abs. 1, lit. b)
+§ 21 Abs. 1, lit. c)
+§ 21 Abs. 1, lit. d)
+§ 23
+§ 23 Abs. 1
+§ 24
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 25
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 27 Abs. 1
+§ 29 Abs. 1
+§ 52 Abs. 2
+§ 52 Abs. 4
+
+Änderung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+
+740.111
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 21 Abs. 1, lit. b)
+§ 21 Abs. 1, lit. c)
+§ 21 Abs. 1, lit. d)
+§ 23
+§ 23 Abs. 1
+§ 24
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 3
+§ 25
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 27 Abs. 1
+§ 29 Abs. 1
+§ 52 Abs. 2
+§ 52 Abs. 4
+
+Beschluss
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+31.10.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+AGS 2012/7-27
+
+17
+
+740.111
+Anhang 1 1 (Stand 1. Januar 2013)
 Katalog der Geobasisdaten nach kantonalem Recht
 
 3-AG Kantonales Objektregister
 
-1)
+1
 
 Kanton
 
@@ -785,8 +972,8 @@ DVI ARP VA
 SAR 117.110 § 2
 SAR 122.200 §§ 6, 19
 DVI GA
-SAR 122.211 §§ 9-10, 19
-ff., Anhang 2
+SAR 122.211 §§ 9-10,
+19 ff., Anhang 2
 
 Gemeinde
 
@@ -842,7 +1029,7 @@ A
 SAR 210.170 § 1,
 Anhang
 
-DVI ARP BP
+DVI ARP
 
 A
 
@@ -911,13 +1098,13 @@ A
 740.111
 13-AG Inventar der Baudenkmäler
 
-SAR 495.200 §§ 23 lit a,
+SAR 495.200 §§ 23 lit. a,
 24 lit. a, 26
 SAR 495.211 §§ 23
 Abs. 1 und 2, 26
 SAR 401.100 § 51
 SAR 401.115 § 13
-SAR 495.200 §§ 23 lit c,
+SAR 495.200 §§ 23 lit. c,
 24 lit. b, 40
 SAR 495.211 §§ 23
 Abs. 5, 30
@@ -1116,7 +1303,7 @@ A
 
 •
 
-SAR 713.111 § 7a
+SAR 713.121 § 1
 33-AG Erschliessungspläne
 
 SAR 713.100 §§ 16-17
@@ -1131,7 +1318,7 @@ A
 
 34-AG Gestaltungspläne
 
-SAR 713.111 §§ 1a-1d
+SAR 713.121 §§ 5-7
 SAR 713.100 § 21
 
 [BVU ARE]
@@ -1142,7 +1329,7 @@ A
 
 •
 
-SAR 713.111 § 3
+SAR 713.121 § 8
 SAR 713.100 § 40
 
 BVU ALG NL
@@ -1159,7 +1346,7 @@ A
 
 •
 
-SAR 713.100 § 41
+SAR 713.100 § 63
 
 BVU AfU BW
 
@@ -1186,12 +1373,11 @@ SAR 713.100 § 54a
 
 [BVU AVK]
 
-SAR 713.111 § 24
-SAR 713.100 §§ 59-66
+SAR 713.121 §§ 2-3
+SAR 713.100 § 63
 
 BVU AfB
 
-SAR 713.111 §§ 31 ff.
 40-AG Basisdaten Kantonsstrassen SAR 713.100 §§ 80, 81,
 83, 86 Abs. 1 lit. a
 SAR 751.100 § 2
@@ -1202,23 +1388,6 @@ SAR 751.100 § 2
 42-AG Basisdaten GemeindeSAR 713.100 §§ 80, 81,
 84, 86 Abs. 1 lit. b
 strassen
-43-AG Versorgungsrouten
-
-SAR 713.100 § 87 a
-
-44-AG Rechtsgültige Projekte
-Kantonsstrassen
-
-SAR 751.172 §§ 6-9,
-Anhänge 1, 2
-SAR 713.100 §§ 93
-Abs. 1, 94, 95
-SAR 751.120 § 1
-SAR 713.100 §§ 10, 111
-
-45-AG Baulinien Kantonsstrassen
-
-6
 
 •
 
@@ -1252,25 +1421,25 @@ A
 
 •
 
-BVU AVK
-
-A
-
-•
-
 BVU ATB
 
 A
 
 •
 
+45-AG Baulinien Kantonsstrassen
+
+SAR 713.100 §§ 93
+Abs. 1, 94, 95
+SAR 751.120 § 1
+SAR 713.100 §§ 10, 111
+
 BVU AVK
 
 A
 
 •
 
-740.111
 46-AG Gewässernetz
 
 SAR 713.100 § 114
@@ -1278,6 +1447,16 @@ SAR 713.100 § 114
 BVU ALG
 
 A
+
+•
+
+43-AG Aufgehoben.
+44-AG Rechtsgültige Projekte
+Kantonsstrassen
+
+6
+
+740.111
 
 47-AG Planung Wasserbauprojekte
 
@@ -1316,7 +1495,8 @@ A
 
 •
 
-SAR 751.125 § 1, Anhang
+SAR 751.125 § 1,
+Anhang
 SAR 740.100 § 19
 
 DVI ARP VA
@@ -1340,8 +1520,6 @@ A
 52-AG Einzelobjekte (ErweiteSAR 740.100 § 19
 rungen und Mehranforderungen gemäss DM.01-AVAG)
 (Erweiterung von 56)
-
-•
 
 7
 
@@ -1411,9 +1589,9 @@ BVU AfU
 
 B
 
-SAR 773.100 § 14 Abs. 1
+SAR 773.200 § 14 Abs. 1
 
-[BVU FE]
+[BVU AE]
 
 SAR 781.200 § 12
 
@@ -1522,7 +1700,7 @@ A
 70-AG Strukturverbesserungen
 Land- und Forstwirtschaft
 
-SAR 910.100 §§ 8-28
+SAR 910.200 §§ 7-30
 
 DFR LWAG
 SSR
@@ -1532,7 +1710,7 @@ A
 66-AG Kataster der bewilligten
 Tankanlagen
 
-SAR 913.710 §§ 72-93
+SAR 913.761 §§ 3-26
 
 •
 
@@ -1549,7 +1727,7 @@ von Trinkwasservorkommen, Gewässern oder
 Böden
 73-AG Kontrollierte Ursprungsbezeichnungen Weinbau
 
-SAR 910.100 § 28a
+SAR 910.200 § 41
 
 DFR LWAG
 SDB
@@ -1618,7 +1796,7 @@ Waldwege
 10
 
 SAR 910.131 § 6
-SAR 910.100 § 28b
+SAR 910.200 § 44
 SAR 910.131 § 7
 
 SAR 931.111 § 31 Abs. 3
@@ -1713,9 +1891,71 @@ A
 86-AG Parkierungsanlagen und
 Anlagen der kombinierten
 Mobilität
+
+A
+
+•
+
+BVU AfB
+
+A
+
+•
+
+88-AG Rheinstrecke zwischen
+Basel und Rheinfelden
+(Schifffahrtsrecht der
+Rheinschifffahrtsdirektion)
+89-AG Schifffahrtsbeschränkungen SAR 997.111 §§ 10 ff.
+
+BVU ALG GN
+
+A
+
+•
+
+BVU ALG GN
+
+A
+
+•
+
+90-AG Standplätze Schifffahrt
+
+SAR 997.111 § 37
+
+BVU ALG GN
+
+A
+
+•
+
+91-AG Geotope
+92-AG Netzgebiete: Elektrizitätsversorgung
+93-AG Energieleitungen
+Stromversorgung
+
+SAR 785.110 § 4
+SAR 773.200 § 23 Abs. 3
+
+BVU AfU BW
+BVU AE
+
+A
+
+•
+
+SAR 773.200 §§ 21
+Abs. 4, 23 Abs. 3
+SAR 773.211 § 31 Abs. 1
+
+BVU AE
+
 87-AG Nicht eidgenössisch
 konzessionierte Seilbahnen
 und Skilifte
+
+12
 
 SAR 995.100 § 2 Abs. 3
 
@@ -1723,65 +1963,45 @@ SAR 995.100 § 2 Abs. 3
 
 SAR 713.100 §§ 54b, 56,
 58
-SAR 995.710 § 2
-
-12
-
-A
-
-•
-
-BVU AVK
-
-A
-
-•
-
-BVU ALG GN
-
-A
-
-•
-
-BVU ALG GN
-
-A
-
-•
-
-BVU ALG GN
-
-A
-
-•
-
-SAR 995.712
-
-SAR 751.100 § 7
-88-AG Rheinstrecke zwischen
+SR 743.01 Art. 22
+SAR 713.100 § 63 Abs. 1
+lit. g
 SAR 997.010 §§ 9, 10
-Basel und Rheinfelden
-(Schifffahrtsrecht der
-Rheinschifffahrtsdirektion)
-89-AG Schifffahrtsbeschränkungen SAR 997.111 §§ 10 ff.
-90-AG Standplätze Schifffahrt
 
 •
 
-SAR 997.111 § 37
+A
+B
 
 740.111
-Anhang 2 1) (Stand 1. Januar 2012)
+94-AG Energieleitungen
+Erdgasversorgung
+95-AG Energieleitungen
+Wärme
+
+SAR 773.200 §§ 21
+Abs. 4, 23 Abs. 3
+SAR 773.211 § 31 Abs. 1
+SAR 773.200 §§ 21
+Abs. 4, 23 Abs. 3
+
+BVU AE
+B
+BVU AE
+B
+
+SAR 773.211 § 31 Abs. 1
+
+13
+
+740.111
+Anhang 2 1 (Stand 1. Januar 2013)
 Kantonale Zuständigkeiten für die Geobasisdaten nach Bundesrecht
 
 Identifikator
 nach Bundesrecht
 
 Bezeichnung
-
-Kanton
-[zuständige
-Fachstelle]
 
 7
 8
@@ -1797,47 +2017,43 @@ Fachstelle]
 
 29
 
-1)
+1
 
 Zuständige Stelle
 
-Grundbuch: öffentlich zugängliche Informationen
-Grundbuch: übrige Daten
-gemäss eGRISDM
-Strassenverkehrszählung
-regionales und lokales Netz
-Inventar der historischen
-Verkehrswege der Schweiz
-regional und lokal
-Biotope von regionaler und
-lokaler Bedeutung
-Kantonales Inventar der Auengebiete von nationaler und
-regionaler Bedeutung
-Kantonales Inventar der Hochund Übergangsmoore von
-nationaler und regionaler
-Bedeutung
-Kantonales Inventar der Flachmoore von nationaler und
-regionaler Bedeutung
-Kantonales Inventar der
-Amphibienlaichgebiete von
-nationaler und regionaler
-Bedeutung
+Kanton
+[zuständige
+Fachstelle]
 
 Gemeinde
 
+Grundbuch: öffentlich zugängliche DVI ARP GN
+Informationen
+Grundbuch: übrige Daten gemäss
 DVI ARP GN
-DVI ARP GN
-BVU AVK
+eGRISDM
+Strassenverkehrszählung regionales BVU AVK
+und lokales Netz
+Inventar der historischen
 BKS AK
-
+Verkehrswege der Schweiz
+regional und lokal
+Biotope von regionaler und lokaler BVU ALG NL
+Bedeutung
+Kantonales Inventar der AuenBVU ALG NL
+gebiete von nationaler und
+regionaler Bedeutung
+Kantonales Inventar der Hoch- und BVU ALG NL
+Übergangsmoore von nationaler
+und regionaler Bedeutung
+Kantonales Inventar der FlachBVU ALG NL
+moore von nationaler und
+regionaler Bedeutung
+Kantonales Inventar der
 BVU ALG NL
-BVU ALG NL
-
-BVU ALG NL
-
-BVU ALG NL
-
-BVU ALG NL
+Amphibienlaichgebiete von
+nationaler und regionaler
+Bedeutung
 
 Anhang 2 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geoinformationsverordnung, KGeoIV) vom 16. November 2011 (SAR 740.111)
 
@@ -1845,7 +2061,6 @@ Anhang 2 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geo
 
 740.111
 30
-
 51
 52
 54
@@ -1865,14 +2080,13 @@ Anhang 2 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geo
 68
 69
 73A
-
+73B
+73C
 2
 
-Kantonales Inventar der Moorlandschaften von besonderer
-Schönheit und von nationaler
-Bedeutung
-Plan für das Grundbuch
-(amtliche Vermessung)
+Aufgehoben.
+Plan für das Grundbuch (amtliche
+Vermessung)
 Basisplan-AV-CH (amtliche
 Vermessung)
 Fixpunkte LFP2, HFP2, LFP3,
@@ -1885,12 +2099,14 @@ Nomenklatur (amtliche Vermessung)
 Liegenschaften (amtliche Vermessung)
 Gebäudeadressen (amtliche
 Vermessung)
-Dauernde Bodenverschiebungen (amtliche Vermessung)
+Dauernde Bodenverschiebungen
+(amtliche Vermessung)
 Hoheitsgrenzen (amtliche Vermessung)
 Administrative Einteilungen
 (amtliche Vermessung)
 Rohrleitungen (amtliche Vermessung)
-Inventar Trinkwasserversorgung in Notlagen
+Inventar Trinkwasserversorgung in
+Notlagen
 Velowegnetz kantonaler
 Bedeutung
 Velowegnetze kommunaler
@@ -1898,10 +2114,11 @@ Bedeutung
 Fruchtfolgeflächen gemäss
 Sachplan FFF
 Richtpläne der Kantone
-Nutzungsplanung (kantonal,
-Teil ALG)
-
-BVU ALG NL
+Nutzungsplanung (kantonal, Teil
+ALG)
+Nutzungsplanung (kantonal, Teil
+ARE)
+Nutzungsplanung (kommunal)
 
 DVI ARP VA
 DVI ARP VA
@@ -1919,37 +2136,25 @@ DVI ARP VA
 BVU AfU BW
 BVU AVK
 [BVU AVK]
+
+•
+
 BVU ARE
 BVU ARE
 BVU ALG
+BVU ARE
+[BVU ARE]
 
 •
 
 740.111
-73B
-
-BVU ARE
-
-73C
-
-Nutzungsplanung (kantonal,
-Teil ARE)
-Nutzungsplanung (kommunal)
-
-[BVU ARE]
-
-•
-
 74
 75
 
 Stand der Erschliessung
-Landumlegungsperimeter
+Aufgehoben.
 
 BVU ARE
-[BVU ARE]
-
-•
 
 76A
 76B
@@ -1971,31 +2176,28 @@ Fusswegnetze
 
 Wanderwegnetze
 BVU AVK
-Hochwasserschutz und -sicher- BVU ALG WB
-heit (weitere Erhebungen)
-Übersicht Wasserentnahmen
-BVU ALG GN
-Wasserrechtsverzeichnis
-BVU ALG GN
+Hochwasserschutz und -sicherheit BVU ALG WB
+(weitere Erhebungen)
+Aufgehoben.
+Aufgehoben.
 Schifffahrts-Gewässernetz
 BVU ALG GN
-Risikokataster (Erhebungen der DGS AVS CS
+Risikokataster (Erhebungen der
+DGS AVS CS
 Kantone)
 Abfallanlagen
 BVU AfU AA
 Deponieverzeichnis
 BVU AfU AA
-Kataster der belasteten
+Kataster der belasteten Standorte
 BVU AfU AA
-Standorte
 Kantonale Erhebungen der
 BVU AfU LL
 Luftbelastung (Messnetze)
-Ergebnisse Kantonale BeoBVU AfU BW
-bachtung Bodenbelastung
-(FABO)
-Regionale EntwässerungsBVU AfU AS
-planung REP
+Ergebnisse Kantonale Beobachtung BVU AfU BW
+Bodenbelastung (FABO)
+Regionale Entwässerungsplanung BVU AfU AS
+REP
 Kommunale Entwässerungs[BVU AfU AS]
 planung GEP
 Gewässerschutzbereiche
@@ -2012,7 +2214,6 @@ Grundwasserschutzzonen
 116
 122
 125
-
 128
 129
 130
@@ -2021,14 +2222,20 @@ Grundwasserschutzzonen
 134
 136
 138
+139
+
+140
 
 Grundwasserschutzareale
 Wasserqualität (weitere
 Erhebungen)
 Hydrologische Verhältnisse
 (weitere Erhebungen)
-Trinkwasserversorgung
-(weitere Erhebungen)
+Trinkwasserversorgung (weitere
+Erhebungen)
+Inventar über Grundwasservorkommen und Wasserversorgungsanlagen
+Inventar der bestehenden
+Wasserentnahmen
 
 •
 •
@@ -2041,19 +2248,18 @@ BVU AfU BW
 BVU AfU BW
 BVU AfU BW
 BVU AfU BW
+BVU AfU BW
+
+BVU ALG GN
 
 3
 
 740.111
-139
-
-140
 141
 
 144
 145
 146
-
 151
 152
 153
@@ -2061,7 +2267,6 @@ BVU AfU BW
 156
 157
 158
-
 159
 160
 161
@@ -2070,49 +2275,54 @@ BVU AfU BW
 166B
 166C
 167A
+167B
+168
+172
+173
+174
+182
+183
 
 4
 
-Inventar über Grundwasservorkommen und Wasserversorgungsanlagen
-Inventar der bestehenden
-Wasserentnahmen
 Grundwasseraustritte,
--fassungen und -anreicherungsanlagen
-Lärmbelastungskataster für
-Haupt- und übrige Strassen
+-fassungen und
+-anreicherungsanlagen
+Lärmbelastungskataster für Hauptund übrige Strassen
 Lärmempfindlichkeitsstufen
 (in Nutzungszonen)
-Standortdatenblätter für Basisstationen öffentlicher Mobilfunknetze (Planungsdaten)
+Aufgehoben.
 Rebbaukataster
 Hang- und Steillagen
-Landwirtschaftliche
-Kulturflächen
+Landwirtschaftliche Kulturflächen
 Gebietsüberwachung
 Schadorganismen
 Waldfeststellungen
 Waldgrenzen (in Bauzonen)
-
-BVU AfU BW
-
-Waldgebiete mit eingeschränkter Zugänglichkeit
-(Schongebiete)
+Aufgehoben.
 Waldabstandslinien
 Waldreservate
 Forstliche Planung (Standortverhältnisse, Waldfunktionen)
-Kantonale Walderhebungen
-(Grundlagendaten)
-Gefahrenkarten: Prozesse
-Sturz, Rutschung
+Aufgehoben.
+Gefahrenkarten: Prozesse Sturz,
+Rutschung
 Gefahrenkarten: Prozess
 Hochwasser
 Gefahrenkarten: Synoptische
 Karte
-Gefahrenkataster: Prozesse
-Sturz, Rutschung
+Gefahrenkataster: Prozesse Sturz,
+Rutschung
+Gefahrenkataster: Prozess
+Hochwasser
+Jagd- und Jagdbanngebiete
+kantonal
+Vogelreservate kantonal
+Aufgehoben.
+Fischschongebiete
+Radondatenbank
+Stromversorgungssicherheit:
+Netzgebiete
 
-BVU AW
-
-BVU ALG GN
 BVU AfU BW
 
 BVU ATB
@@ -2120,55 +2330,80 @@ BVU ATB
 
 •
 
-BVU AfU LL
-
 DFR LWAG
 DFR LWAG
 DFR LWAG
 DFR LWAG
 BVU AW KFA
 [BVU AW KFA]
+BVU AW
+BVU AW
+BVU AW
 
 BVU AW
-BVU AW
-BVU AW
-BVU AW
-BVU AW
 BVU ALG WB
 BVU ALG WB
 BVU AW
+BVU ALG WB
+BVU AW SJF
+BVU AW SJF
+BVU AW SJF
+DGS AVS CS
+BVU AE
 
 •
 
 740.111
-167B
-168
-172
-173
-174
+184
+185
+187
+188
 
-Gefahrenkataster: Prozess
-Hochwasser
-Jagd- und Jagdbanngebiete
-kantonal
-Vogelreservate kantonal
-Gebiete Selbsthilfemassnahmen Wildschaden
-Fischschongebiete
+189
 
+190
+191
+192
+194
+195
+
+Kantonale
+BVU AVK
+Ausnahmetransportrouten
+Rodungen und Rodungsersatz
+BVU AW
+Pärke von nationaler Bedeutung
+BVU ALG NL
+Kantonales Inventar der Kultur[BKS AK DP]
+güter von regionaler und lokaler
+Bedeutung
+Kantonales Inventar der Trocken- BVU ALG NL
+wiesen und -weiden von nationaler,
+regionaler und lokaler Bedeutung
+Gewässerraum
 BVU ALG WB
-BVU AW SJF
-BVU AW SJF
-BVU AW SJF
-BVU AW SJF
+Planung der Revitalisierungen von BVU ALG WB
+Gewässern
+Planung und Berichterstattung der BVU ALG WB
+Sanierung Wasserkraft
+Stauanlagen unter kantonaler
+BVU ALG WB
+Aufsicht
+Ruhezonen für Wildtiere (inkl.
+BVU AW
+Routennetz)
+
+•
 
 5
 
 740.111
-Anhang 3 1) (Stand 1. Januar 2012)
+Anhang 3 1 (Stand 1. Januar 2013)
 Abkürzungsverzeichnis zu den Anhängen 1 und 2
 Abkürzung
 
 AA
+AE
 AfB
 AfU
 AGV
@@ -2185,7 +2420,6 @@ AVS
 AW
 AWA
 BKS
-BP
 BVU
 BW
 CS
@@ -2193,11 +2427,12 @@ DFR
 DGS
 DP
 DVI
-1)
+1
 
 Organisationseinheit
 
 Abfälle und Altlasten
+Abteilung Energie
 Abteilung für Baubewilligungen
 Abteilung für Umwelt
 Aargauische Gebäudeversicherung
@@ -2214,7 +2449,6 @@ Amt für Verbraucherschutz
 Abteilung Wald
 Amt für Wirtschaft und Arbeit
 Departement Bildung, Kultur und Sport
-Bürgerrecht und Personenstand
 Departement Bau, Verkehr und Umwelt
 Boden und Wasser
 Chemiesicherheit
@@ -2228,7 +2462,6 @@ Anhang 3 zur Verordnung über die Geoinformation im Kanton Aargau (Kantonale Geo
 1
 
 740.111
-FE
 GA
 GN
 GN
@@ -2257,7 +2490,6 @@ WB
 
 2
 
-Fachstelle Energie
 Gemeindeabteilung
 Gewässernutzung (BVU)
 Grundbuch und Notariat (DVI)
