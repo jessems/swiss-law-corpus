@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/72005/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/72007/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
 format: "pdf"
 ---
@@ -322,7 +322,10 @@ Bargen, Büttenhardt, Dörflingen, Lohn, Merishausen, Schaffhausen, Stetten;
 b) Region Neuhausen:
 Neuhausen am Rheinfall;
 c) Region Klettgau:
-Beggingen, Beringen, Gächlingen, Guntmadingen, Hallau, Löhningen, Neunkirch, Oberhallau, Schleitheim, Siblingen, Trasadingen, Wilchingen;
+12)
+Beggingen, Beringen, Gächlingen, … , Hallau, Löhningen,
+Neunkirch, Oberhallau, Schleitheim, Siblingen, Trasadingen,
+Wilchingen;
 8)
 d) Region Thayngen: Thayngen;
 10)
@@ -348,7 +351,7 @@ Gemeinden
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 7
 
@@ -441,7 +444,7 @@ gen können (Subsidiaritätsprinzip).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 9
 
@@ -456,8 +459,9 @@ und wirtschaftlichen Kriterien sinnvoll, notwendig und vertretbar ist.
 dass die betroffene Person anderweitig angemessen betreut wird
 (Überführung in ein Spital oder Heim bei Bedarf). Die Angehörigen
 sowie die Hausärztin bzw. der Hausarzt sind zu informieren.
-4 Kann eine angemessene Anschluss-Betreuung der Betroffenen
-anderweitig nicht gesichert werden, ist die zuständige Vormundschaftsbehörde zu informieren.
+4 Kann eine angemessene Anschlussbetreuung der Betroffenen
+anderweitig nicht gesichert werden, ist die Kindes- und Erwachse13)
+nenschutzbehörde zu informieren.
 
 § 24
 Erreichbarkeit
@@ -611,6 +615,7 @@ Schaffhauser Rechtsbuch 1997
 V zum Altersbetreuungs- und Pflegegesetz
 
 2 Für Heime mit kommunalen Leistungsaufträgen werden die Finanzierungs-Richtwerte im Sinne von Art. 10b Abs. 4 des Gesetzes
+11)
 wie folgt festgesetzt (Beträge in Fr. pro Pflegetag):
 
 Pflegestufe
@@ -642,45 +647,40 @@ Minuten
 201 - 220
 über 220
 
-Anrechenbare
-Pflegekosten
-10.30.50.70.90.110.130.150.170.190.210.230.-
+Anrechenbare Pflegekosten
+11.33.55.77.99.121.143.165.187.209.231.253.-
 
 Beiträge
 Versicherer
+9.18.27.36.45.54.63.72.81.90.99.108.-
 
-Patientin/
+Patientin /
 Patient
+2.15.21.60
+21.60
+21.60
+21.60
+21.60
+21.60
+21.60
+21.60
+21.60
+21.60
 
 Beitrag
 Gemeinden
-
-9.18.27.36.45.54.63.72.81.90.99.108.-
-
-1.12.21.60
-21.60
-21.60
-21.60
-21.60
-21.60
-21.60
-21.60
-21.60
-21.60
-
-1.40
-12.40
-23.40
-34.40
+6.40
+19.40
+32.40
 45.40
-56.40
-67.40
-78.40
-89.40
-100.40
+58.40
+71.40
+84.40
+97.40
+110.40
+123.40
 
-3
-Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Absatz 2 nicht finanziert werden können, ist die Finanzierungslücke
+3 Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Absatz 2 nicht finanziert werden können, ist die Finanzierungslücke
 mit Zusatzbeiträgen der auftraggebenden Gemeinden zu schliessen. Die Vertrags- bzw. Trägergemeinden regeln die Einzelheiten.
 4 Bei Heimen mit ausserordentlich günstigen Betriebskosten können die Gemeindebeiträge an die Pflegekosten durch Beschluss
 der Standortgemeinde um maximal 5 Franken pro Tag unter die
@@ -699,10 +699,11 @@ ohne
 ohne öffentlichen Leistungsauftrag werden auf deren begründeten Anbieter
 LeistungsAntrag hin durch separaten Beschluss des Regierungsrates festge- auftrag
 legt.
-
+2 Die Abrechnungen der Leistungserbringer sind den von den
+Wohngemeinden der Klientinnen bzw. Klienten bezeichneten Stellen einzureichen. Neben den Forderungen an die Gemeinden sind
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 13
 
@@ -710,24 +711,23 @@ Schaffhauser Rechtsbuch 1997
 
 V zum Altersbetreuungs- und Pflegegesetz
 
-2 Die Abrechnungen der Leistungserbringer sind den von den
-Wohngemeinden der Klientinnen bzw. Klienten bezeichneten Stellen einzureichen. Neben den Forderungen an die Gemeinden sind
 die gegenüber den Versicherern und den Klientinnen bzw. Klienten
 gemäss KVG verrechneten Beiträge differenziert auszuweisen.
-
 10)
 
 Patientenbeiträge an die
 Pflegekosten
 
 § 29c
-1 Sind mehrere Leistungserbringer in die ambulante Pflege einer
+Sind mehrere Leistungserbringer in die ambulante Pflege einer
 Person involviert, stehen die zulässigen Patientenbeiträge an die
 Pflegekosten in der Regel jenem Leistungserbringer zu, der die
 Koordination im Sinne von § 25a sicherstellt und die Pflegeleistungen ausserhalb der Normalarbeitszeiten erbringt. Abweichende
 Regelungen sind zwischen den involvierten Partnern ausdrücklich
 zu vereinbaren.
 2 Beim Übertritt einer Person von einer stationären PflegeInstitution in eine andere kann der Patientenbeitrag von der abgebenden Institution in Rechnung gestellt werden.
+1
+
 8)
 
 Gemeindebeiträge an die
@@ -748,8 +748,7 @@ Gemeinden
 Die Kantonsbeiträge gemäss Art. 12 des Gesetzes werden durch
 das Gesundheitsamt aufgrund der von den Gemeinden beigebrachten Angaben ermittelt. Die Angaben sind nach den Weisungen des Gesundheitsamtes unter Beilage der Gemeinderechnung
 vor Ende Juli des Folgejahres einzureichen.
-2
-Die Auszahlung der Beiträge erfolgt vor Ende Oktober.
+2 Die Auszahlung der Beiträge erfolgt vor Ende Oktober.
 1
 
 § 32
@@ -758,14 +757,19 @@ Gemeinden
 
 14
 
-1 Die anrechenbaren Leistungen der Gemeinden im Sinne von Art.
+Die anrechenbaren Leistungen der Gemeinden im Sinne von Art.
 12 Abs. 2 des Gesetzes sowie allfällige Betriebsgewinne und
 Rückzahlungen im Sinne von Art. 12 Abs. 4 des Gesetzes sind in
 den Gemeinderechnungen separat auszuweisen.
-2
-Die Rechnungen kommunaler Heime, die als besondere Betriebsrechnungen im Sinne von Art. 75 des Gemeindegesetzes geführt
+2 Die Rechnungen kommunaler Heime, die als besondere Betriebsrechnungen im Sinne von Art. 75 des Gemeindegesetzes geführt
 werden, sind nach den Normen des Branchenverbandes curaviva
 zu führen.
+3 Die ungetilgten Anlagewerte von Heimen, die über die Investitionsrechnung finanziert wurden (Buchwerte), sind in der Bestandes10)
+rechnung der Gemeinden gesondert auszuweisen.
+4
+Die Abschreibungen und die Zinskosten sind im Rahmen der
+Heimrechnungen auszuweisen. Der angerechnete Zins darf den für
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -773,13 +777,8 @@ V zum Altersbetreuungs- und Pflegegesetz
 
 813.501
 
-3 Die ungetilgten Anlagewerte von Heimen, die über die Investitionsrechnung finanziert wurden (Buchwerte), sind in der Bestandes10)
-rechnung der Gemeinden gesondert auszuweisen.
-4 Die Abschreibungen und die Zinskosten sind im Rahmen der
-Heimrechnungen auszuweisen. Der angerechnete Zins darf den für
 siebenjährige Bundesobligationen geltenden Satz nicht überstei10)
 gen.
-
 8)
 
 § 33
@@ -793,8 +792,7 @@ V. Übergangsbestimmungen
 Die Gemeinden bezeichnen die zuständigen Stellen gemäss § 4 Zuständigkeiten
 dieser Verordnung bis Ende 2009.
 § 35
-1
-Betriebsbewilligungen für Heime, die vor Inkrafttreten dieser Ver- Betriebsbewilligungen
+1 Betriebsbewilligungen für Heime, die vor Inkrafttreten dieser VerBetriebsbewilligungen
 ordnung erteilt wurden, behalten ihre Gültigkeit.
 für Heime
 2 Die Voraussetzungen gemäss § 7 und § 8 dieser Verordnung,
@@ -807,17 +805,24 @@ mit
 vor dem 31. Dezember 2009 zur Prüfung im Sinne vom § 27 Abs. 1 Verträge
 Heimen
 dieser Verordnung einzureichen.
-2 Das Departement entscheidet über eine allfällige Erstreckung der
+2
+Das Departement entscheidet über eine allfällige Erstreckung der
 Frist und über das weitere Vorgehen nach Vorliegen der neuen
 bundesrechtlichen Bestimmungen zur Pflegefinanzierung gemäss
 KVG.
-3
-Die Rechnungen der Heime sind spätestens per 1. Januar 2010
+3 Die Rechnungen der Heime sind spätestens per 1. Januar 2010
 nach den Normen des Branchenverbandes curaviva zu führen.
+
+§ 37
+1 Die Gemeinden erarbeiten gemeinsam pro Versorgungsregion bis
+VersorgungsEnde 2009 die Entwürfe der Verbandsordnungen bzw. Verträge im regionen der
+Hilfe und Pflege
+Sinne von § 18 dieser Verordnung.
+zu Hause
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 15
 
@@ -825,15 +830,7 @@ Schaffhauser Rechtsbuch 1997
 
 V zum Altersbetreuungs- und Pflegegesetz
 
-Versorgungsregionen der
-Hilfe und Pflege
-zu Hause
-
-Die Gemeinden erarbeiten gemeinsam pro Versorgungsregion bis
-Ende 2009 die Entwürfe der Verbandsordnungen bzw. Verträge im
-Sinne von § 18 dieser Verordnung.
-2
-Die Entwürfe basieren auf geklärten Grundsätzen insbesondere in
+2 Die Entwürfe basieren auf geklärten Grundsätzen insbesondere in
 den folgenden Belangen:
 a) Bezeichnung der hauptverantwortlichen Trägerschaften für die
 operative Leistungserbringung im Sinne von § 19 dieser Verordnung;
@@ -847,9 +844,6 @@ zur Prüfung einzureichen. Das Departement nimmt in Absprache
 mit dem Amt für Justiz und Gemeinden vor Ende März 2010 dazu
 Stellung.
 
-§ 37
-1
-
 8)
 
 Akut- und
@@ -857,11 +851,11 @@ Akut- und
 pflege
 
 § 38
-1
-Die Krankenversicherer beteiligen sich nach den für die übrigen
+1 Die Krankenversicherer beteiligen sich nach den für die übrigen
 Pflegeleistungen geltenden Ansätzen an den Kosten der Akut- und
 Übergangspflege, so lange dafür keine speziellen Tarifverträge bestehen.
-2 Für Pflegeleistungen, die auf Anordnung von Spitalärztinnen bzw.
+2
+Für Pflegeleistungen, die auf Anordnung von Spitalärztinnen bzw.
 Spitalärzten im unmittelbaren Anschluss an stationäre Spitalbehandlungen durch die Pflegeabteilungen der Spitäler Schaffhausen
 sowie durch Organisationen mit Leistungsaufträgen der Gemeinden erbracht werden, bleibt die Einforderung von Patientenbeiträgen an die Pflegekosten während der gesetzlichen Fristen ausgeschlossen (14 Tage bei ambulanter Pflege gemäss Bundesrecht,
 60 Tage bei stationärer Pflege nach kantonalem Recht).
@@ -874,25 +868,24 @@ Hause durch
 Anbieter ohne
 Leistungsauftrag
 
-16
-
 § 38 a
 Für die Restfinanzierung ambulanter Pflegeleistungen, die durch
 Anbieter ohne Leistungsauftrag der Gemeinden erbracht werden (§
 29b dieser Verordnung), gilt bis zum Vorliegen abweichender Beschlüsse des Regierungsrates der Ansatz gemäss Beschluss vom
 14. Juni 2011 (Fr. 9.60 pro Stunde).
+8)
+
+§ 39
+1 Die Abschreibungen von Investitionsbeiträgen der Gemeinden an
+betreute Alterswohnungen, die vom Regierungsrat vor Ende 2010
+16
+
 Schaffhauser Rechtsbuch 1997
 
 V zum Altersbetreuungs- und Pflegegesetz
 
 813.501
 
-8)
-
-§ 39
-1
-Die Abschreibungen von Investitionsbeiträgen der Gemeinden an
-betreute Alterswohnungen, die vom Regierungsrat vor Ende 2010
 als anrechenbar anerkannt wurden, bleiben bis zur vollständigen
 Tilgung subventionsberechtigt im Sinne des alten Rechts.
 2 Gesuche um Anerkennung von Investitionsbeiträgen, die von den
@@ -910,9 +903,7 @@ Rechts
 § 41
 1 Diese Verordnung tritt auf den 1. April 2009 in Kraft.
 Inkrafttreten
-7)
-2
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+2 Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
 1) SHR 813.500.
@@ -926,10 +917,14 @@ Fussnoten:
 9) Aufgehoben durch RRB vom 15. November 2011, in Kraft
 getreten am 1. Januar 2012 (Amtsblatt 2011, S. 1553).
 10) Eingefügt durch RRB vom 15. November 2011, in Kraft getreten am 1. Januar 2012 (Amtsblatt 2011, S. 1553).
+11) Fassung gemäss RRB vom 6. November 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1651).
+12) Aufgehoben durch RRB vom 20. November 2012, in Kraft
+getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1729).
+13) Fassung gemäss RRB vom 4. Dezember 2012, in Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S 1817).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2013
 
 17
 
