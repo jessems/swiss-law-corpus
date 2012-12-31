@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.110"
 title: "Verordnung betreffend die Zuständigkeiten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20385/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/20386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4681"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Zuständigkeitsverordnung
 153.110
 
 Verordnung betreffend die Zuständigkeiten
-Vom 9. Dezember 2008 (Stand 1. Januar 2011)
+Vom 9. Dezember 2008 (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 29 des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom 22. April 1976 1),
 beschliesst:
@@ -50,6 +50,9 @@ b) 3)
 Den Verkehr mit dem Regierungsrat gemäss
 § 50 Abs. 3 besorgt das Justiz- und Sicherheitsdepartement.
 1a. 4) Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911 (SG 211.100): Adoptionsbehörde gemäss § 43 ist das Erziehungsdepartement.
+2. 5)
+Kindes- und Erwachsenenschutzgesetz (SG 212.400): Der
+Vollzug des Gesetzes obliegt dem Departement für Wirtschaft, Soziales und Umwelt.
 1
 
 SG 153.100.
@@ -66,8 +69,6 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
 1
 
 153.110
-2.
-
 3.
 4.
 
@@ -83,8 +84,6 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
 
 Regierung und Verwaltung
 
-Gesetz über die Vormundschaftsbehörde und den behördlichen Jugendschutz 5) (SG 212.400): Der Vollzug des Gesetzes
-obliegt dem Departement für Wirtschaft, Soziales und Umwelt.
 Übertretungsstrafgesetz (SG 253.100): Für die Schliessung
 der Salons gemäss § 38a Abs. 2 ist das Justiz- und Sicherheitsdepartement zuständig.
 Strafprozessordnung des Kantons Basel-Stadt (SG 257.100) 6):
@@ -116,21 +115,6 @@ Verkehrsdepartements. Sie oder er kann denVorsitz ausser
 bei der Behandlung von Rekursen der Leiterin oder dem
 Leiter der Stadtgärtnerei übertragen.
 
-§ 2 Ziff. 2: Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Kindesund Erwachsenenschutzgesetz vom 12. 9. 2012 (SG 212.400).
-§ 2 Ziff. 4: Diese O ist aufgehoben. Massgebend sind jetzt die StPO vom 5.
-10. 2007 (SR 312.0) und das EG StPO vom 13.10.2010 (SG 257.100).
-7)
-§ 2 Ziff. 8: Jetzt Departement für Wirtschaft, Soziales und Umwelt.
-5)
-
-6)
-
-2
-
-Zuständigkeitsverordnung
-
-153.110
-
 § 3.
 1
 
@@ -138,48 +122,69 @@ Zuständigkeitsverordnung
 1.
 Die Verordnung zum Bürgerrechtsgesetz (BüRV) vom 8.
 September 1992 9) wird wie folgt geändert:
+
+§ 2 Ziff. 2 in der Fassung von § 40 Abs. 2 lit. a der Verordnung zum kantona len Kindes- und Erwachsenenschutzgesetzes (VoKESG) vom 16. 4. 2013
+(wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
+6)
+§ 2 Ziff. 4: Diese O ist aufgehoben. Massgebend sind jetzt die StPO vom 5.
+10. 2007 (SR 312.0) und das EG StPO vom 13.10.2010 (SG 257.100).
+7)
+§ 2 Ziff. 8: Jetzt Departement für Wirtschaft, Soziales und Umwelt.
+8)
+Die Änderungen werden hier nicht abgedruckt.
+9)
+SG 121.110.
+5)
+
+2
+
+Zuständigkeitsverordnung
+
 2.
+3.
+
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
+11.
+12.
+13.
+
+153.110
+
 Die Verordnung zum Gesetz über die Integration der Migrationsbevölkerung (Integrationsverordnung, IntV) vom 18.
 Dezember 2007 10) wird wie folgt geändert:
-3.
 Der Beschluss des Regierungsrates betreffend Verfolgung
 der Verstösse gegen die Bestimmungen über die Erwerbstätigkeit ausländischer Arbeitskräfte (u.a. Schwarzarbeit,
 Nichteinhalten des Mindestlohnes) vom 8. Januar 1991 11)
 wird wie folgt geändert:
-4.
 Die Verordnung zum Gesetz über Wahlen und Abstimmungen (Wahlverordnung) vom 3. Januar 1995 12) wird wie folgt
 geändert:
-5.
 Die Verordnung betreffend Publikation, Wirksamkeit und
 Aufhebung allgemeinverbindlicher Erlasse (Publikationsverordnung) vom 3. Januar 1984 13) wird wie folgt geändert:
-6.
 Der Beschluss des Regierungsrates betreffend Neuordnung
 des Verwaltungs- und Rekursverfahrens vom 28. Juni 1977 14)
 wird wie folgt geändert:
-7.
 Die Verordnung über die Sicherstellung der Regierungs- und
 Verwaltungstätigkeit in besonderen und ausserordentlichen
 Lagen vom 27. Juni 2006 15) wird wie folgt geändert:
-8.
 Die Verordnung betreffend das Gleichstellungsbüro und den
 Frauenrat Basel-Stadt vom 11. Juni 1991 16) wird wie folgt geändert:
-9.
 Die Verordnung über die Registraturen und das Archivieren
 (Registratur- und Archivierungsverordnung) vom 13. Oktober 1998 17) wird wie folgt geändert:
-10.
 Das Reglement betreffend Beaufsichtigung der Staatsanwaltschaft durch den Regierungsrat unter Mitwirkung der Justizkommission vom 22. September 1969 18) wird wie folgt geändert:
-11.
 Die Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel vom 28. November 2000 19)
 wird wie folgt geändert:
-12.
 Die Verordnung betreffend Dienstwohnungen vom 16. Dezember 1980 20) wird wie folgt geändert:
+Die Verordnung betreffend Personalausschüsse der öffentlichen Verwaltung vom 11. Februar 1975 21) wird wie folgt geändert:
 
-Die Änderungen werden hier nicht abgedruckt.
-SG 121.110.
 SG 122.510.
-11)
 SG 122.710.
-12)
 SG 132.110.
 13)
 SG 151.300.
@@ -197,15 +202,15 @@ SG 154.940.
 SG 162.890.
 20)
 SG 163.200.
-8)
-9)
-
+21)
+SG 169.300.
 10)
+11)
+12)
 
 3
 
 153.110
-13.
 14.
 15.
 16.
@@ -219,10 +224,11 @@ SG 163.200.
 24.
 25.
 26.
+27.
+28.
 
 Regierung und Verwaltung
 
-Die Verordnung betreffend Personalausschüsse der öffentlichen Verwaltung vom 11. Februar 1975 21) wird wie folgt geändert:
 Die Verordnung über die Gemeindeaufsicht vom 10. Juni
 1997 22) wird wie folgt geändert:
 Die Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 9. Dezember 1911 23) wird wie
@@ -253,11 +259,11 @@ wird wie folgt geändert:
 Die Verordnung zum Bundesgesetz über den Konsumkredit
 und zur Bundesverordnung zum Konsumkreditgesetz vom
 20. Januar 2004 34) wird wie folgt geändert:
+Die Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht vom 16. Dezember 1986 35) wird wie folgt geändert:
+Der Normalarbeitsvertrag für Hauspersonal im Kanton Basel-Stadt vom 20. November 1990 36) wird wie folgt geändert:
 
-SG 169.300.
 SG 170.110.
 SG 211.110.
-24)
 SG 212.100.
 25)
 SG 212.300.
@@ -279,16 +285,18 @@ SG 214.600.
 SG 214.710.
 34)
 SG 215.210.
-21)
+35)
+SG 215.500.
+36)
+SG 215.700.
 22)
 23)
+24)
 
 4
 
 Zuständigkeitsverordnung
 
-27.
-28.
 29.
 30.
 31.
@@ -302,11 +310,10 @@ Zuständigkeitsverordnung
 39.
 40.
 41.
+42.
 
 153.110
 
-Die Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht vom 16. Dezember 1986 35) wird wie folgt geändert:
-Der Normalarbeitsvertrag für Hauspersonal im Kanton Basel-Stadt vom 20. November 1990 36) wird wie folgt geändert:
 Die Verordnung über die Verfolgung von Straftaten im Verzeigungsverfahren vom 16. Dezember 1997 37) wird wie folgt
 geändert:
 Die Verordnung über die Befugnisse innerhalb der Staatsanwaltschaft vom 16. Dezember 1997 38) wird wie folgt geändert:
@@ -330,13 +337,12 @@ Die Verordnung betreffend den Tierschutz und das Halten
 gefährlicher Tiere (Tierschutzverordnung) vom 22. Dezember 1981 48) wird wie folgt geändert:
 Die Verordnung über das Bestattungs- und Friedhofwesen
 (Friedhofordnung) vom 30. März 1999 49) wird wie folgt geändert:
+Der Beschluss des Regierungsrates betreffend Bewilligung
+eines besonderen israelitischen Friedhofs vom 18. November
+1947 50) wird wie folgt geändert:
 
-SG 215.500.
-SG 215.700.
 SG 257.110.
-38)
 SG 257.120.
-39)
 SG 258.800.
 40)
 SG 258.900.
@@ -358,14 +364,15 @@ SG 365.110.
 SG 365.500.
 49)
 SG 390.110.
-35)
-36)
+50)
+SG 390.900.
 37)
+38)
+39)
 
 5
 
 153.110
-42.
 43.
 
 44.
@@ -381,11 +388,10 @@ SG 390.110.
 
 54.
 
+55.
+
 Regierung und Verwaltung
 
-Der Beschluss des Regierungsrates betreffend Bewilligung
-eines besonderen israelitischen Friedhofs vom 18. November
-1947 50) wird wie folgt geändert:
 Die Verordnung über die Bestehensnormen des Eidgenössischen Fähigkeitszeugnisses und der kaufmännischen Berufsmaturität an der Informatikmittelschule Basel (Prüfungsverordnung IMS) vom 22. Juni 2004 51) wird wie folgt geändert:
 Die Verordnung betreffend die Kommission für Jugendfragen vom 11. Dezember 1984 52) wird wie folgt geändert:
 Die Richtlinie betreffend die Tätigkeit und Organisation des
@@ -414,11 +420,11 @@ zum gewerbsmässigen Prämienloshandel vom 4. November
 Verordnung zum Gesetz über das Hausierwesen, die Wanderlager, den zeitweiligen Gewerbebetrieb, die öffentlichen
 Aufführungen und Schaustellungen sowie das Trödel- und
 Pfandleihgewerbe vom 16. Juni 1934 62) wird wie folgt geändert:
+Die Verordnung zum Gastgewerbegesetz vom 12. Juli 2005 63)
+wird wie folgt geändert:
 
-SG 390.900.
 SG 413.750.
 SG 415.150.
-53)
 SG 415.170.
 54)
 SG 420.210.
@@ -438,15 +444,16 @@ SG 561.120.
 SG 561.300.
 62)
 SG 562.350.
-50)
+63)
+SG 563.110.
 51)
 52)
+53)
 
 6
 
 Zuständigkeitsverordnung
 
-55.
 56.
 57.
 58.
@@ -461,11 +468,10 @@ Zuständigkeitsverordnung
 
 66.
 67.
+68.
 
 153.110
 
-Die Verordnung zum Gastgewerbegesetz vom 12. Juli 2005 63)
-wird wie folgt geändert:
 Die Verordnung zum Bundesgesetz über die gebrannten
 Wasser vom 12. Juli 2005 64) wird wie folgt geändert:
 Das Reglement über den Fähigkeitsausweis und über die
@@ -498,11 +504,10 @@ Die Verordnung zum Gesetz über die direkten Steuern
 folgt geändert:
 Die Vollziehungsverordnung zum Gesetz betreffend die Erhebung einer Gasttaxe vom 22. November 1994 75) wird wie
 folgt geändert:
+Die Verordnung zum Gesetz über die Besteuerung der Motorfahrzeuge vom 3. Januar 1967 76) wird wie folgt geändert:
 
-SG 563.110.
 SG 563.130.
 SG 563.150.
-66)
 SG 563.170.
 67)
 SG 563.210.
@@ -522,14 +527,15 @@ SG 576.700.
 SG 640.110.
 75)
 SG 650.410.
-63)
+76)
+SG 650.510.
 64)
 65)
+66)
 
 7
 
 153.110
-68.
 69.
 70.
 71.
@@ -545,10 +551,10 @@ SG 650.410.
 80.
 81.
 82.
+83.
 
 Regierung und Verwaltung
 
-Die Verordnung zum Gesetz über die Besteuerung der Motorfahrzeuge vom 3. Januar 1967 76) wird wie folgt geändert:
 Das Betriebsreglement für die öffentlichen Materiallagerplätze Basel-Dreispitz (Dreispitzverwaltung) vom 26. September
 1955 77) wird wie folgt geändert:
 Das Kanalisationsreglement für die Dreispitzverwaltung Basel vom 11. September 1956 78) wird wie folgt geändert:
@@ -578,11 +584,11 @@ Die Verordnung betreffend die Wässerungsverhältnisse am
 Riehenteich vom 30. April 1895 89) wird wie folgt geändert:
 Die Verordnung zum Energiegesetz vom 11. Mai 1999 90) wird
 wie folgt geändert:
+Die Verordnung zur Solarstrombörse vom 26. Oktober
+1999 91) wird wie folgt geändert:
 
-SG 650.510.
 SG 685.340.
 SG 685.360.
-79)
 SG 717.110.
 80)
 SG 721.700.
@@ -606,15 +612,16 @@ SG 771.510.
 SG 771.920.
 90)
 SG 772.110.
-76)
+91)
+SG 772.120.
 77)
 78)
+79)
 
 8
 
 Zuständigkeitsverordnung
 
-83.
 84.
 85.
 86.
@@ -630,11 +637,10 @@ Zuständigkeitsverordnung
 95.
 96.
 97.
+98.
 
 153.110
 
-Die Verordnung zur Solarstrombörse vom 26. Oktober
-1999 91) wird wie folgt geändert:
 Die Verordnung zur Lenkungsabgabe und zum StrompreisBonus vom 11. Mai 1999 92) wird wie folgt geändert:
 Die Verordnung betreffend Organisation der Energie- und
 Trinkwasserversorgung vom 19. September 1989 93) wird wie
@@ -664,11 +670,12 @@ Die Bodenschutzverordnung Basel-Stadt (BoSV) vom 5. Juli
 2005 104) wird wie folgt geändert:
 Die Verordnung über den Natur- und Landschaftsschutz vom
 8. September 1998 105) wird wie folgt geändert:
+Die Verordnung über Abgeltungsbeiträge zur Schaffung und
+Erhaltung von ökologischen Ausgleichsflächen vom 27. Juni
+1995 106) wird wie folgt geändert:
 
-SG 772.120.
 SG 772.140.
 SG 772.310.
-94)
 SG 772.400.
 95)
 SG 772.580.
@@ -692,14 +699,15 @@ SG 786.160.
 SG 787.100.
 105)
 SG 789.110.
-91)
+106)
+SG 789.600.
 92)
 93)
+94)
 
 9
 
 153.110
-98.
 99.
 100.
 101.
@@ -713,11 +721,11 @@ SG 789.110.
 
 109.
 
+110.
+111.
+
 Regierung und Verwaltung
 
-Die Verordnung über Abgeltungsbeiträge zur Schaffung und
-Erhaltung von ökologischen Ausgleichsflächen vom 27. Juni
-1995 106) wird wie folgt geändert:
 Die Verordnung über die vom Amt für Berufsbildung und
 Berufsberatung zu erhebenden Gebühren (Gebührenverordnung AfBB) vom 4. Januar 2005 107) wird wie folgt geändert:
 Die Verordnung betreffend Arbeits- und Ruhezeit der Taxiführer im Kanton Basel-Stadt vom 9. März 1982 108) wird wie
@@ -747,11 +755,13 @@ Versicherung) vom 19. Dezember 1968 vom 25. Januar
 Die Verordnung betreffend Ergänzungsleistungen und
 kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung (VELG) vom 12. Dezember 1989 117) wird
 wie folgt geändert:
+Die Verordnung über die Vergütung von Krankheits- und
+Behinderungskosten bei den Ergänzungsleistungen (KBV)
+vom 18. Dezember 2007 118) wird wie folgt geändert:
+Die Verordnung über die berufliche Vorsorge vom 22. Februar 2005 119) wird wie folgt geändert:
 
-SG 789.600.
 SG 810.150.
 SG 812.350.
-109)
 SG 812.500.
 110)
 SG 812.810.
@@ -769,16 +779,18 @@ SG 820.500.
 SG 832.110.
 117)
 SG 832.710.
-106)
+118)
+SG 832.720.
+119)
+SG 833.100.
 107)
 108)
+109)
 
 10
 
 Zuständigkeitsverordnung
 
-110.
-111.
 112.
 113.
 114.
@@ -793,13 +805,11 @@ Zuständigkeitsverordnung
 121.
 122.
 123.
+124.
+125.
 
 153.110
 
-Die Verordnung über die Vergütung von Krankheits- und
-Behinderungskosten bei den Ergänzungsleistungen (KBV)
-vom 18. Dezember 2007 118) wird wie folgt geändert:
-Die Verordnung über die berufliche Vorsorge vom 22. Februar 2005 119) wird wie folgt geändert:
 Die Verordnung zum Bundesgesetz über die Unfallversicherung (UVG) vom 31. Juli 1990 120) wird wie folgt geändert:
 Die Verordnung zum Gesetz betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 23. Juli 1996 121) wird wie
 folgt geändert:
@@ -825,13 +835,14 @@ Säugetiere und Vögel (Jagdverordnung) vom 24. August
 Die Verordnung zum Gesetz über die Fischerei im Kanton
 Basel-Stadt (Fischereiverordnung) vom 18. März 2003 131)
 wird wie folgt geändert:
+Die Verordnung zum Gesetz über öffentliche Beschaffungen
+(Beschaffungsverordnung, VöB) vom 11. April 2000 132) wird
+wie folgt geändert:
+Die Verordnung über den Strassenverkehr vom 7. Dezember
+1964 133) wird wie folgt geändert:
 
-SG 832.720.
-SG 833.100.
 SG 834.800.
-121)
 SG 835.210.
-122)
 SG 835.510.
 123)
 SG 869.150.
@@ -851,24 +862,21 @@ SG 911.610.
 SG 912.210.
 131)
 SG 912.510.
-118)
-119)
+132)
+SG 914.110.
+133)
+SG 952.200.
 120)
+121)
+122)
 
 11
 
 153.110
-124.
-125.
 126.
 
 Regierung und Verwaltung
 
-Die Verordnung zum Gesetz über öffentliche Beschaffungen
-(Beschaffungsverordnung, VöB) vom 11. April 2000 132) wird
-wie folgt geändert:
-Die Verordnung über den Strassenverkehr vom 7. Dezember
-1964 133) wird wie folgt geändert:
 Die Verordnung über das unbeschränkte Parkieren in Blauen
 Zonen (Parkkartenverordnung) vom 8. April 1986 134) wird
 wie folgt geändert:
@@ -918,24 +926,13 @@ im Blauen Haus vom 30. Juni 1944;
 der Beschluss des Regierungsrates betreffend das Stundungsgericht, das Konkursgericht und die Nachlassbehörde für
 Banken vom 23. April 1935.
 
-SG 914.110.
-SG 952.200.
-134)
-SG 952.560.
-132)
-133)
-
-12
-
-Zuständigkeitsverordnung
-
-153.110
-
 Diese Verordnung ist zu publizieren. Sie wird gleichzeitig mit der Änderung des Organisationsgesetzes rückwirkend auf den 1. Januar 2009
 wirksam. 135)
 
+134)
 135)
 
+SG 952.560.
 Publiziert am 18. 3. 2009.
 
-13
+12
