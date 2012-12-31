@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.191"
 title: "Fleischkontrollverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/104889/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/104893/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20085"
 format: "pdf"
 ---
@@ -23,8 +23,9 @@ auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
 I. Geltungsbereich
 Art. 1 [Fassung vom 21. 10. 2009]
-Diese Verordnung regelt den Vollzug der Lebensmittel- und Tierschutzgesetzgebung in den Bereichen
-Tierhaltung in Schlachtbetrieben, Schlachtung sowie Schlachttier- und Fleischuntersuchung.
+Diese Verordnung regelt den Vollzug der Lebensmittel-, Tierseuchen- [Fassung vom 4. 7. 2012] und
+Tierschutzgesetzgebung in den Bereichen Tierhaltung in Schlachtbetrieben, Schlachtung sowie
+Schlachttier- und Fleischuntersuchung.
 II. Organisation
 Art. 2
 Aufsicht und Koordination
@@ -73,58 +74,48 @@ Veterinärwesen (BVET) zuständig ist, [Fassung vom 21. 10. 2009]
 
 e
 
-Information der Öffentlichkeit nach Artikel 43 LMG,
+Information der Öffentlichkeit nach Artikel 43 LMG.
 
 f
 
-Betrauung von Tierärztinnen und Tierärzten mit dem amtlichen Auftrag zur Schlachttier- und
-Fleischuntersuchung in Kleinbetrieben oder Betrieben in Berg- und Randgebieten. [Eingefügt am
-21. 10. 2009]
+... [Aufgehoben am 4. 7. 2012]
 
 Art. 4
 ... [Aufgehoben am 21. 10. 2009]
-Art. 5 [Fassung vom 21. 10. 2009]
-2. Kommunale Organe der Schlachttier- und Fleischuntersuchung
-1 Der Kantonale Veterinärdienst bestimmt für jeden Schlachtbetrieb die nötige Anzahl amtlicher
+Art. 5 [Fassung vom 4. 7. 2012]
+2. Organe der Schlachttier- und Fleischuntersuchung
+1 Der Kantonale Veterinärdienst bestimmt für jeden Schlachtbetrieb die zur Schlachttier- und
 
-Tierärztinnen und Tierärzte oder Tierärztinnen und Tierärzte mit amtlichem Auftrag zur Schlachttier- und
-Fleischuntersuchung sowie Stellvertreterinnen und Stellvertreter und legt deren Aufgabenbereich fest.
-2 Er bestimmt bei Bedarf die Anzahl zusätzlicher amtlicher Fachassistentinnen und Fachassistenten
+Fleischuntersuchung erforderliche Anzahl amtlicher Tierärztinnen und Tierärzte, amtlicher
+Fachassistentinnen und -assistenten sowie Stellvertreterinnen und Stellvertreter. Er legt deren
+Aufgabenbereich fest.
+2 Er kann in Kleinbetrieben oder Betrieben in Berg- und Randregionen nichtamtliche Tierärztinnen und
 
-Schlachttier- und Fleischuntersuchung. Diese arbeiten nach den Anweisungen der amtlichen Tierärztinnen
-und Tierärzte oder Tierärztinnen und Tierärzte mit amtlichem Auftrag zur Schlachttier- und
-Fleischuntersuchung.
+Tierärzte mit der Schlachttier- und Fleischuntersuchung betrauen.
 3 Die Kontrollorgane nach den Absätzen 1 und 2 haben Zutritt zu den Räumen, Einrichtungen,
 
 Fahrzeugen, Gegenständen und Tieren, soweit es für den Vollzug der Vorschriften und Verfügungen
 erforderlich ist; sie haben bei der Ausübung ihrer Funktionen die Eigenschaft von Organen der
-gerichtlichen Polizei.
-4 Sie werden durch die Gemeinden ernannt und entschädigt. Diese orientieren den Kantonalen
+gerichtlichen Polizei. [Fassung vom 21. 10. 2009]
+4 ... [Aufgehoben am 4. 7. 2012]
+5 ... [Aufgehoben am 4. 7. 2012]
 
-Veterinärdienst über die Ernennung.
-5 Die Volkswirtschaftsdirektion kann die Ernennung von Kontrollorganen in Gemeinden aufheben, falls die
-
-ernannte Person die bundesrechtlich vorgeschriebenen Voraussetzungen nicht erfüllt oder
-schwerwiegende Amtspflichtverletzungen begangen hat.
 Art. 6
 ... [Aufgehoben am 21. 10. 2009]
-Art. 7 [Fassung vom 21. 10. 2009]
-Genusstauglichkeitskennzeichen
-Der Kantonale Veterinärdienst gibt den Gemeinden die Genusstauglichkeitskennzeichen nach Artikel 8
-der Verordnung des EVD vom 23. November 2005 über die Hygiene beim Schlachten (VHyS [SR
-817.190.1]) zum Selbstkostenpreis ab.
+Art. 7
+... [Aufgehoben am 4. 7. 2012]
 III. Aus-, Weiter- und Fortbildung [Titel Fassung vom 21. 10. 2009]
 Art. 8 [Fassung vom 21. 10. 2009]
 1 Voraussetzungen, Umfang und Dauer der Aus-, Weiter- und Fortbildung der Kontrollorgane richten sich
 
 nach der eidgenössischen Verordnung über die Aus-, Weiter- und Fortbildung der Personen im
 öffentlichen Veterinärdienst.
-2 Der Kantonale Veterinärdienst orientiert die Gemeinden und weitere Interessentinnen und Interessenten
+2 Der Kantonale Veterinärdienst orientiert [Fassung vom 4. 7. 2012] Interessentinnen und Interessenten auf
 
-auf Anfrage über die vom BVET angebotene Weiter- und Fortbildung für die amtlichen Tierärztinnen und
+Anfrage über die vom BVET angebotene Weiter- und Fortbildung für die amtlichen Tierärztinnen und
 Tierärzte und die amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und
 Fleischuntersuchung sowie über die für die praktische Ausbildung zugelassenen Betriebe.
-3 Für Kurse und Prüfungen können Expertinnen und Experten beigezogen werden.
+3 ... [Aufgehoben am 4. 7. 2012]
 
 IV. Ermittlung des Schlachtgewichts
 Art. 9
@@ -143,11 +134,12 @@ Der Kantonale Veterinärdienst kann eine regelmässige Fleischuntersuchung für 
 vorschreiben, welche Hausgeflügel, Hauskaninchen, Wild - soweit nicht solches betroffen ist, dessen
 Fleisch schon von Bundesrechts wegen der regelmässigen Fleischuntersuchung untersteht - oder Fische
 in grosser Zahl schlachten und bearbeiten.
-VI. Gemeindegebühren und Rechtspflege
-Art. 11 [Fassung vom 21. 10. 2009]
-Gemeindegebühren
-Für die Schlachttier- und Fleischuntersuchung erheben die Gemeinden Gebühren im von der
-eidgenössischen Lebensmittelgesetzgebung zugelassenen Rahmen.
+VI. Gebühren, Lastenausgleich und Rechtspflege [Titel Fassung vom 4. 7. 2012]
+Art. 11 [Fassung vom 4. 7. 2012]
+
+Gebühren
+Für die Schlachttier- und Fleischuntersuchung werden Gebühren im von der eidgenössischen
+Lebensmittelgesetzgebung zugelassenen Rahmen erhoben.
 Art. 12
 Rechtsschutz
 1 Entscheide der amtlichen Tierärztinnen und Tierärzte oder Tierärztinnen und Tierärzte mit amtlichem
@@ -188,7 +180,6 @@ Art. 16
 Aufhebung eines Erlasses
 Die Vollziehungsverordnung vom 2. Mai 1958 zur eidgenössischen Fleischschauverordnung vom 11.
 Oktober 1957 wird aufgehoben.
-
 Art. 17
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1997 in Kraft.
@@ -197,6 +188,7 @@ Im Namen des Regierungsrates
 Der Präsident: Lauri
 Der Staatsschreiber: Nuspliger
 Anhang
+
 23.10.1996 V
 BAG 96–96, in Kraft am 1. 1. 1997
 Änderungen
@@ -209,3 +201,13 @@ BAG 09–125, in Kraft am 1. 1. 2010
 Übergangsbestimmung
 Die bisherigen kommunalen Kontrollorgane sind bis zum 1. April 2012 durch Kontrollorgane nach Artikel 5
 FlKV zu ersetzen.
+4.7.2012 V
+BAG 12–60, in Kraft am 1. 1. 2013
+Übergangsbestimmungen
+1. In den Verwaltungsregionen Bern-Mittelland, Emmental-Oberaargau und Seeland gelten bis zum
+31. Dezember 2013 die am 31. Dezember 2012 in Kraft stehenden Bestimmungen dieser
+Verordnung.
+2. Die Volkswirtschaftsdirektion beantragt dem Regierungsrat nach Anhörung der
+Interessenverbände der Gemeinden bis Ende 2016 eine Anpassung des Betrags nach Artikel
+11a, um allfällige Differenzen zu korrigieren, die sich zwischen Voranschlag und Rechnung des
+Jahres 2014 ergeben.
