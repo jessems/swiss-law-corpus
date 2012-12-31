@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/49664/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49665/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -3050,9 +3050,10 @@ renoncent à prendre une retraite avant le 1er mars 2015.
 2
 
 Les dispositions concernant l’horaire de travail de la voirie du Service des
-ponts et chaussées et de la Police cantonale, à l’exclusion de celles relatives
-au compte-épargne, applicables antérieurement à l’entrée en vigueur de la
-présente ordonnance continuent de s’appliquer jusqu’au 31 décembre 2012.
+ponts et chaussées, de la Police cantonale et des agents de détention, à
+l’exclusion de celles relatives au compte-épargne, applicables antérieurement
+à l’entrée en vigueur de la présente ordonnance continuent de s’appliquer
+jusqu’au 31 décembre 2013.12)
 3
 
 Le Service des ressources humaines règle les modalités de mise en
@@ -3221,6 +3222,9 @@ RSJU 410.111
 RSJU 413.254
 11)
 Texte inséré dans ladite ordonnance
+12)
+Nouvelle teneur selon le ch. I de l'ordonnance du 27 novembre 2012, en vigueur depuis le
+1er janvier 2013
 2)
 
 53
