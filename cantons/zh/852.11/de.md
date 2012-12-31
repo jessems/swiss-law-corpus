@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.11"
 title: "Kinder- und Jugendhilfeverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/126908/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/126912/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22679"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ vor Ablauf der Geltungsdauer einzureichen.
 § 5. 1 Der Regierungsrat bestimmt die Präsidentin oder den Prä- Jugendhilfesidenten der Jugendhilfekommission. Diese konstituiert sich im Übri- kommission
 gen selbst.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 1
 
@@ -93,8 +93,8 @@ Subventionen
 
 Revision
 
-§ 11. 1 Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für vormundschaftliche Aufträge ist Aufgabe der zuständigen
-vormundschaftlichen Behörden.
+§ 11. 1 Die Kontrolle des Zahlungsverkehrs und der Rechnungslegung für Aufträge aus dem Bereich des Kindesschutzes ist Aufgabe
+der zuständigen Kindes- und Erwachsenenschutzbehörde.4
 
 2
 
@@ -106,56 +106,39 @@ Kinder- und Jugendhilfeverordnung (KJHV)
 hat.
 
 D. Gebühren
-a.
-
-b.
-
-c.
-d.
-
-e.
-f.
-
-g.
-h.
-
-i.
-
-j.
-
 § 12. 1 Die Gebühren betragen für:
-Gutachten und Berichte im Auftrag von
-Gerichten oder anderen Behörden,
-pro Stunde Aufwand
-Anhörung von Kindern im Auftrag von
-Gerichten oder anderen Behörden:
+a.4 Gutachten und Berichte im Auftrag von
+Gerichten oder Kindes- und Erwachsenenschutzbehörden, pro Stunde Aufwand
+b.4 Anhörung von Kindern im Auftrag von
+Gerichten oder Kindes- und Erwachsenenschutzbehörden:
 1. bis zu einem Aufwand von drei Stunden,
 pauschal
 2. pro zusätzliche Stunde Aufwand
-Konflikt- und Scheidungsberatungen
+c. Konflikt- und Scheidungsberatungen
 bei Paaren mit Kindern, pro Stunde Aufwand
-Erarbeitung von Unterhaltsverträgen und
-Elternvereinbarungen bei mehr als fünf Stunden
-Zeitaufwand, pro zusätzliche Stunde Aufwand
-Begleitung bei der Ausübung von Besuchsrechten, pro Tag
-vorübergehende Betreuung von Kindern und
-weitere Hilfestellungen zugunsten von Familien
-vor Ort, pro Stunde Aufwand
-Teilnahme an Elternbildungsveranstaltungen,
+d. Erarbeitung von Unterhaltsverträgen und
+Elternvereinbarungen bei mehr als fünf
+Stunden Zeitaufwand, pro zusätzliche
+Stunde Aufwand
+e. Begleitung bei der Ausübung von Besuchsrechten, pro Tag
+f.
+vorübergehende Betreuung von Kindern
+und weitere Hilfestellungen zugunsten
+von Familien vor Ort, pro Stunde Aufwand
+g. Teilnahme an Elternbildungsveranstaltungen,
 pro Veranstaltungsstunde
-Abklärungen und Berichte in Adoptionsverfahren:
+h. Abklärungen und Berichte in Adoptionsverfahren:
 1. bis zu einem Aufwand von 20 Stunden,
 pauschal
 2. pro zusätzliche Stunde Aufwand
+i.
 Abklärungen und Berichte in Adoptionsverfahren bei Stiefkinderadoptionen:
 1. bis zu einem Aufwand von zehn Stunden
 2. pro zusätzliche Stunde Aufwand
-Eignungsbescheinigungen und Bewilligungen
-in Adoptionsverfahren, pauschal
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
-a. Gebührenrahmen
+Gebührenrahmen
 
 Fr. 100 bis 200
 
@@ -178,7 +161,6 @@ Fr. 100 bis 200
 
 Fr. 1000 bis 2000
 Fr. 100 bis 200
-Fr. 300 bis 700
 
 3
 
@@ -186,14 +168,21 @@ Fr. 300 bis 700
 
 Kinder- und Jugendhilfeverordnung (KJHV)
 
+j.
+
+Eignungsbescheinigungen und Bewilligungen
+in Adoptionsverfahren, pauschal
 k. Nachlassregelungen in Erbschaftsfällen
 bei Nachlässen von über Fr. 50 000,
 pro Stunde Aufwand
-l. Erteilung und Erneuerung von Bewilligungen
+l.
+Erteilung und Erneuerung von Bewilligungen
 gemäss § 32 KJHG, pauschal
 2 Das Amt legt den Gebührentarif fest.
-b. Einkommensund vermögensabhängige
-Gebühren
+Einkommensund vermögensabhängige
+Gebühren4
+
+Fr. 300 bis 700
 
 Fr. 100 bis 300
 Fr. 200 bis 800
@@ -221,8 +210,8 @@ gemäss letzter definitiver Steuerrechnung. Bei Personen, die der Quellensteuer 
 4 Bei erheblichen Veränderungen der finanziellen Verhältnisse kann
 von der Berücksichtigung der Einkommens- und Vermögensverhältnisse
 gemäss Abs. 1 abgewichen werden.
-c. Weitere
-Bestimmungen
+Weitere
+Bestimmungen4
 
 § 14. 1 Gebührenpflichtige Stellen und Personen werden vor dem
 Leistungsbezug auf die Gebührenpflicht aufmerksam gemacht.
@@ -231,7 +220,6 @@ Ab der zweiten Beratungsstunde werden angebrochene Viertelstunden
 aufgerundet und die Gebühren anteilmässig festgesetzt.
 3 Meldet sich jemand weniger als 24 Stunden vor einem Termin ab,
 wird eine Stunde in Rechnung gestellt. Bei Terminen für die Begleitung bei der Ausübung von Besuchsrechten muss die Abmeldung spätestens 72 Stunden vor Öffnung des Besuchstreffs erfolgen. Andernfalls wird die Gebühr für den ganzen Tag in Rechnung gestellt.
-4 Meldet sich jemand nach Anmeldeschluss von einer Veranstaltung ab, ist die volle Gebühr geschuldet.
 
 4
 
@@ -239,6 +227,7 @@ Kinder- und Jugendhilfeverordnung (KJHV)
 
 852.11
 
+4 Meldet sich jemand nach Anmeldeschluss von einer Veranstaltung ab, ist die volle Gebühr geschuldet.
 5 Auf die Erhebung von Gebühren kann verzichtet werden, wenn
 jemand aus wichtigen Gründen verhindert ist und die Beratungs- oder
 Veranstaltungsstelle umgehend darüber in Kenntnis setzt.
@@ -248,8 +237,10 @@ Veranstaltungsstelle umgehend darüber in Kenntnis setzt.
 OS 66, 1003; Begründung siehe ABl 2011, 3592.
 Inkrafttreten: 1. Januar 2012 (ABl 2011, 3592).
 3 LS 852.1.
+4 Fassung gemäss RRB vom 7. November 2012 (OS 67, 621; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
 2
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 5
