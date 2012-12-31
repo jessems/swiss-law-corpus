@@ -3,248 +3,157 @@ jurisdiction: "GR"
 number: "504.300"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Betäubungsmittel"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45513/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/263145/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8485"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-504.300
+Ordinanza d'esecuzione della legge federale sugli stupefacenti
 
-Ordinanza d'esecuzione della legge federale sugli
-stupefacenti
-emanata dal Gran Consiglio il 30 settembre 1980 1)
+del 30 settembre 1980 (stato 1 gennaio 2013)
 
-I.
+emanata dal Gran Consiglio il 30 settembre 1980[^1]
 
-Competenza
+# 1. Competenza
 
-Art. 1
-1
-Il Governo vigila sull'esecuzione della legge federale sugli stupefa- Governo
-centi. 2)
-2
-Esso designa gli uffici competenti per l'informazione e la consulenza, per
-il trattamento nonché per l'assistenza e la reintegrazione dei tossicomani.
-3
-Per il trattamento, l'assistenza e la reintegrazione dei tossicomani si deve
-tendere possibilmente a soluzioni intercantonali. Il Governo può delegare
-determinati compiti e facoltà anche a organizzazioni private (art. 15 a LF
-sugli stupefacenti) e a commissioni.
-Art. 2
-1
-Il Dipartimento d'igiene esegue, per quanto non vengono designate altre Dipartimento
-autorità o altri uffici, la legge federale 3) ed emana le relative disposizioni d'igiene
-previste.
-2
-Esso esercita la vigilanza sugli uffici pubblici come anche sulle istituzioni ammesse di trattamento e d'assistenza (art. 34 cpv. 1 lett. e LF sugli
-stupefacenti).
-3
-Il Dipartimento d'igiene è competente in modo particolare per il rilascio
-e la revoca:
-a) del permesso di fabbricare o preparare stupefacenti e di farne commercio (art. 4 LF sugli stupefacenti);
-b) dell'autorizzazione al traffico di stupefacenti (art. 9 cpv. 2 lett. a) e 12
-LF sugli stupefacenti) 4);
-c) dell'autorizzazione a stabilimenti ospedalieri e istituti scientifici a
-procurarsi, detenere e usare stupefacenti (art. 9 cpv. 5 e 14 LF sugli
-stupefacenti);
-d) dell'autorizzazione al trattamento dei tossicomani mediante stupefacenti (art. 15 a cpv. 5 LF sugli stupefacenti).
-1) M 23 giu. 1980, 112; PGC 1980/81, 228
-2) RS 812.121
-3) RS 812.121
-4) RS 812.121
+###### Art. 1 Governo
 
-1.1.2011
+<sup>1</sup> Il Governo vigila sull'esecuzione della legge federale sugli stupefacenti.[^2]
 
-1
+<sup>2</sup> Esso designa gli uffici competenti per l'informazione e la consulenza, per il trattamento nonché per l'assistenza e la reintegrazione dei tossicomani.
 
-504.300
+<sup>3</sup> Per il trattamento, l'assistenza e la reintegrazione dei tossicomani si deve tendere possibilmente a soluzioni intercantonali. Il Governo può delegare determinati compiti e facoltà anche a organizzazioni private (art. 15a LF sugli stupefacenti) e a commissioni.
 
-OE della LF sugli stupefacenti
-Il Dipartimento d'igiene è competente inoltre per:
-a) il divieto d'acquisto di stupefacenti (art. 15a cpv. 4 LF sugli stupefacenti);
-b) la vigilanza sulla trasformazione o distruzione di stupefacenti vietati
-(art. 8 cpv. 4 LF sugli stupefacenti);
-c) il controllo sugli stupefacenti (art. da 16 a 18 LF sugli stupefacenti);
-d) l'ordine di utilizzare, detenere o distruggere stupefacenti (art. 33 LF
-sugli stupefacenti);
-e) l'ordine di trattamento ambulatorio successivo o di controllo successivo dei tossicomani (art. 15b cpv. 2 LF sugli stupefacenti).
-4
+###### Art. 2 Dipartimento di giustizia, sicurezza e sanità
 
-Medico cantonale
+<sup>1</sup> Il Dipartimento di giustizia, sicurezza e sanità esegue, per quanto non vengono designate altre autorità o altri uffici, la legge federale[^3] ed emana le relative disposizioni previste.
 
-Art. 3
-Il medico cantonale accoglie le notifiche circa i casi di abuso di stupefacenti (art. 15 cpv. 1 LF sugli stupefacenti) e consiglia il Dipartimento
-d'igiene circa le misure da adottare.
+<sup>2</sup> Esso esercita la vigilanza sugli uffici pubblici come anche sulle istituzioni ammesse di trattamento e d'assistenza (art. 34 cpv. 1 lett. e LF sugli stupefacenti).
 
-Organi di
-istruttoria
+<sup>3</sup> Il Dipartimento di giustizia, sicurezza e sanità è competente in modo particolare per il rilascio e la revoca:
 
-Art. 4 1)
-La competenza per il sequestro, la garanzia e la detenzione di stupefacenti
-nell'ambito di un'azione penale si conforma alle disposizioni del Codice di
-procedura penale 2) e della legislazione cantonale d'applicazione.
-II.
+- a) del permesso di fabbricare o preparare stupefacenti e di farne commercio (art. 4 LF sugli stupefacenti);
+- b) dell'autorizzazione al traffico di stupefacenti (art. 9 cpv. 2 lett. a) e 12 LF sugli stupefacenti)[^4];
+- c) dell'autorizzazione a stabilimenti ospedalieri e istituti scientifici a procurarsi, detenere e usare stupefacenti (art. 9 cpv. 5 e 14 LF sugli stupefacenti);
+- d) dell'autorizzazione al trattamento dei tossicomani mediante stupefacenti (art. 15a cpv. 5 LF sugli stupefacenti).
 
-Esonero
-dall'obbligo di
-autorizzazione
+<sup>4</sup> Il Dipartimento di giustizia, sicurezza e sanità è competente inoltre per:
 
-Moduli di ricette
+- a) il divieto d'acquisto di stupefacenti (art. 15a cpv. 4 LF sugli stupefacenti);
+- b) la vigilanza sulla trasformazione o distruzione di stupefacenti vietati (art. 8 cpv. 4 LF sugli stupefacenti);
+- c) il controllo sugli stupefacenti (art. da 16 a 18 LF sugli stupefacenti);
+- d) l'ordine di utilizzare, detenere o distruggere stupefacenti (art. 33 LF sugli stupefacenti);
+- e) l'ordine di trattamento ambulatorio successivo o di controllo successivo dei tossicomani (art. 15b cpv. 2 LF sugli stupefacenti).
 
-Autorizzazione e controllo
+###### Art. 3 Medico cantonale
 
-Art. 5
-1
-I medici, dentisti, veterinari abilitati ad esercitare liberamente la professione nel Cantone dei Grigioni nonché i dirigenti responsabili di farmacie
-pubbliche o ospedaliere non hanno bisogno di un'autorizzazione cantonale
-per l'acquisto, il deposito, l'uso e la consegna di stupefacenti.
-2
-La Polizia cantonale è autorizzata a detenere piccole quantità di stupefacenti a scopi didattici.
-Art. 6
-Per tutte le prescrizioni di stupefacenti vanno usati speciali blocchetti di
-ricette per stupefacenti, che vanno ritirati presso il Dipartimento d'igiene.
-2
-La perdita o la sottrazione di moduli di ricette vanno notificate immediatamente al Dipartimento d'igiene indicandone il numero.
-3
-Le ricette per stupefacenti vanno conservate per 10 anni.
-1
+<sup>1</sup> Il medico cantonale accoglie le notifiche circa i casi di abuso di stupefacenti (art. 15 cpv. 1 LF sugli stupefacenti) e consiglia il Dipartimento di giustizia, sicurezza e sanità circa le misure da adottare.
 
-1) Testo giusta ordinanza sull'abrogazione e l'adeguamento di ordinanze del Gran
+###### Art. 4 \* Organi di istruttoria
 
-Consiglio in relazione all'entrata in vigore del Codice di procedura penale e
-della legge cantonale d'applicazione articolo 2 numero 5, AGS 2010, FUC
-4805; entrato in vigore il 1° gennaio 2011
-2) RS 312.0
+<sup>1</sup> La competenza per il sequestro, la garanzia e la detenzione di stupefacenti nell'ambito di un'azione penale si conforma alle disposizioni del Codice di procedura penale[^5] e della legislazione cantonale d'applicazione.
 
-2
+# 2. Autorizzazione e controllo
 
-1.1.2011
+###### Art. 5 Esonero dall'obbligo di autorizzazione
 
-OE della LF sugli stupefacenti
+<sup>1</sup> I medici, dentisti, veterinari abilitati ad esercitare liberamente la professione nel Cantone dei Grigioni nonché i dirigenti responsabili di farmacie pubbliche o ospedaliere non hanno bisogno di un'autorizzazione cantonale per l'acquisto, il deposito, l'uso e la consegna di stupefacenti.
 
-504.300
+<sup>2</sup> La Polizia cantonale è autorizzata a detenere piccole quantità di stupefacenti a scopi didattici.
 
-Art. 7
-1
-A prescrivere, consegnare e somministrare stupefacenti per il trattamento Trattamento di
-di tossicomani sono competenti solo i medici autorizzati dal Dipartimento tossicomani
-mediante
-d'igiene in generale o nel caso singolo. L'inizio, il tipo e la fine del tratta- stupefacenti
-mento nonché il nome di ogni paziente vanno notificati al Dipartimento
-d'igiene.
-2
-Il Dipartimento d'igiene tiene un elenco delle autorizzazioni rilasciate e
-delle notifiche che gli sono pervenute ai sensi del capoverso 1. Il medico
-cantonale è autorizzato a dare informazioni in merito ad altri medici qualora lo richiedano motivi d'ordine medico.
-3
-In casi d'emergenza i medici possono prescrivere, consegnare e somministrare stupefacenti a tossicomani. Il paziente va assegnato immediatamente ad un medico in possesso di un'autorizzazione ai sensi del capoverso 1.
-Art. 8
-Per la competenza e la procedura di collocamento o trattenimento dei tos- Tossiconmani
-o
-sicomani ai sensi dell'articolo 15b LF sugli stupefacenti 1) fanno stato le trattenuti
-collocati
-relative disposizioni del codice civile svizzero e della legge d'introduzione
-al codice civile svizzero 2) sulla sottrazione della libertà a scopo di assistenza. 3)
-Art. 9
-Per qualsiasi fornitura di stupefacenti a medici, dentisti, veterinari e ospe- Bollettini di
-dali i farmacisti compilano tre bollettini di consegna. Un esemplare va al consegna
-destinatario; gli altri due vanno spediti di volta in volta per ogni primo del
-mese all'Ufficio federale della sanità pubblica.
-Art. 10
-I medici, dentisti e veterinari che dispensano essi stessi stupefacenti, i far- Controllo dei
-macisti responsabili di farmacie pubbliche e i dirigenti responsabili di far- depositi
-macie private presso ospedali, cliniche, sanatori e case di cura devono
-tenere un controllo aggiornato dei depositi. La consistenza degli stupefacenti, verificata il 1o luglio di ogni anno, va notificata entro un mese al
-Dipartimento d'igiene su un modulo speciale.
+###### Art. 6 Moduli di ricette
 
-1) RS 812.121
-2) RS 210
-3) CSC 210.100, art. 85a sgg.
+<sup>1</sup> Per tutte le prescrizioni di stupefacenti vanno usati speciali blocchetti di ricette per stupefacenti, che vanno ritirati presso il Dipartimento di giustizia, sicurezza e sanità.
 
-1.1.2011
+<sup>2</sup> La perdita o la sottrazione di moduli di ricette vanno notificate immediatamente al Dipartimento di giustizia, sicurezza e sanità indicandone il numero.
 
-3
+<sup>3</sup> Le ricette per stupefacenti vanno conservate per 10 anni.
 
-504.300
+###### Art. 7 Trattamento di tossicomani mediante stupefacenti
 
-OE della LF sugli stupefacenti
+<sup>1</sup> A prescrivere, consegnare e somministrare stupefacenti per il trattamento di tossicomani sono competenti solo i medici autorizzati dal Dipartimento di giustizia, sicurezza e sanità in generale o nel caso singolo. L'inizio, il tipo e la fine del trattamento nonché il nome di ogni paziente vanno notificati al Dipartimento di giustizia, sicurezza e sanità.
 
-Organi di
-controllo
+<sup>2</sup> Il Dipartimento di giustizia, sicurezza e sanità tiene un elenco delle autorizzazioni rilasciate e delle notifiche che gli sono pervenute ai sensi del capoverso 1. Il medico cantonale è autorizzato a dare informazioni in merito ad altri medici qualora lo richiedano motivi d'ordine medico.
 
-Art. 11
-Il Dipartimento d'igiene designa gli organi aventi facoltà di controllo ai
-sensi degli articoli da 16 a 18 LF sugli stupefacenti e impartisce le necessarie istruzioni.
+<sup>3</sup> In casi d'emergenza i medici possono prescrivere, consegnare e somministrare stupefacenti a tossicomani. Il paziente va assegnato immediatamente ad un medico in possesso di un'autorizzazione ai sensi del capoverso 1.
 
-III.
-Tasse
+###### Art. 8 \* Tossiconmani trattenuti o collocati
 
-Disposizioni
-penali
+<sup>1</sup> Per la competenza e la procedura di collocamento o trattenimento dei tossicomani ai sensi dell'articolo 15b LF sugli stupefacenti[^6] fanno stato le relative disposizioni del codice civile svizzero[^7] e della legge d'introduzione al codice civile svizzero sul ricovero a scopo di assistenza[^8].
 
-Tasse, pene 1)
+###### Art. 9 Bollettini di consegna
 
-Art. 12
-Per l'autorizzazione e per speciali provvedimenti e controlli vengono
-riscosse delle tasse secondo la tariffa del Dipartimento d'igiene. 2)
-Art. 13 3)
-1
-Le contravvenzioni agli articoli 6, 7, 9 e 10 vengono punite dall'Ufficio
-con la multa. La procedura si conforma alle disposizioni concernenti la
-procedura penale dinanzi ad autorità amministrative.
-2
-Per la competenza e la procedura in caso di contravvenzioni alla LStup 4)
-oppure all'ordinanza d'esecuzione del Consiglio federale 5) fanno stato le
-disposizioni del Codice di procedura penale 6) e della legge cantonale
-d'applicazione 7).
-Art.
+<sup>1</sup> Per qualsiasi fornitura di stupefacenti a medici, dentisti, veterinari e ospedali i farmacisti compilano tre bollettini di consegna. Un esemplare va al destinatario; gli altri due vanno spediti di volta in volta per ogni primo del mese all'Ufficio federale della sanità pubblica.
 
-14 8)
+###### Art. 10 Controllo dei depositi
 
-1) Testo giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze del
+<sup>1</sup> I medici, dentisti e veterinari che dispensano essi stessi stupefacenti, i farmacisti responsabili di farmacie pubbliche e i dirigenti responsabili di farmacie private presso ospedali, cliniche, sanatori e case di cura devono tenere un controllo aggiornato dei depositi. La consistenza degli stupefacenti, verificata il 1o luglio di ogni anno, va notificata entro un mese al Dipartimento di giustizia, sicurezza e sanità su un modulo speciale.
 
-Gran Consiglio in relazione all'emanazione della legge sulla giustizia
-amministrativa; AGS 2006, FUC 2006_5017; entrato in vigore il 1° gen. 2007
-2) CSC 500.100
-3) Testo giusta ordinanza sull'abrogazione e l'adeguamento di ordinanze del Gran
-Consiglio in relazione all'entrata in vigore del Codice di procedura penale e
-della legge cantonale d'applicazione articolo 2 numero 5, AGS 2010, FUC
-4805; entrato in vigore il 1° gennaio 2011
-4) RS 812.121
-5) RS 812.121.1
-6) RS 312.0
-7) CSC 350.100
-8) Abrogazione giusta ordinanza sull'abrogazione e sull'adeguamento di ordinanze
-del Gran Consiglio in relazione all'emanazione della legge sulla giustizia
-amministrativa; AGS 2006, FUC 2006_5017; entrata in vigore il 1° gen. 2007
+###### Art. 11 Organi di controllo
 
-4
+<sup>1</sup> Il Dipartimento di giustizia, sicurezza e sanità designa gli organi aventi facoltà di controllo ai sensi degli articoli da 16 a 18 LF sugli stupefacenti e impartisce le necessarie istruzioni.
 
-1.1.2011
+# 3. Tasse, pene \*
 
-OE della LF sugli stupefacenti
+###### Art. 12 Tasse
 
-IV.
+<sup>1</sup> Per l'autorizzazione e per speciali provvedimenti e controlli vengono riscosse delle tasse secondo la tariffa del Dipartimento di giustizia, sicurezza e sanità.[^9]
 
-504.300
+###### Art. 13 \* Disposizioni penali
 
-Disposizioni finali
+<sup>1</sup> Le contravvenzioni agli articoli 6, 7, 9 e 10 vengono punite dall'Ufficio con la multa. La procedura si conforma alle disposizioni concernenti la procedura penale dinanzi ad autorità amministrative.
 
-Art. 15
-Le autorizzazioni vigenti all'entrata in vigore della presente ordinanza Autorizzazioni
-vigenti
-possono essere rinnovate e adattate alla LF sugli stupefacenti. 1)
-Art. 16
-La presente ordinanza d'esecuzione viene dichiarata in vigore dal Entrata in vigore,
-Governo 2) dopo l'approvazione da parte del Consiglio federale. 3) A tal abrogazione
-data viene abrogata l'ordinanza d'esecuzione della LF sui prodotti stupefacenti, emanata dal Gran Consiglio il 24 novembre 1952. 4)
+<sup>2</sup> Per la competenza e la procedura in caso di contravvenzioni alla LStup[^10] oppure all'ordinanza d'esecuzione del Consiglio federale[^11] fanno stato le disposizioni del Codice di procedura penale[^12] e della legge cantonale d'applicazione[^13].
 
-1) RS 812.121
-2) DG 29 dic. 1980, dichiarato in vigore il 1o feb. 1981
-3) Approvata dal Consiglio federale il 27 nov. 1980
-4) PDG, 291
+###### Art. 14 \*…
 
-1.1.2011
+# 4. Disposizioni finali
 
-5
+###### Art. 15 Autorizzazioni vigenti
+
+<sup>1</sup> Le autorizzazioni vigenti all'entrata in vigore della presente ordinanza possono essere rinnovate e adattate alla LF sugli stupefacenti.[^14]
+
+###### Art. 16 Entrata in vigore, abrogazione
+
+<sup>1</sup> La presente ordinanza d'esecuzione viene dichiarata in vigore dal Governo[^15] dopo l'approvazione da parte del Consiglio federale.[^16] A tal data viene abrogata l'ordinanza d'esecuzione della LF sui prodotti stupefacenti, emanata dal Gran Consiglio il 24 novembre 1952.[^17]
+
+Tabella modifiche - Secondo decisione
+
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 30.09.1980 | 01.02.1981 | atto normativo | prima versione | - |
+| 31.08.2006 | 01.01.2007 | Titolo 3. | modifica | 2006, 5017 |
+| 31.08.2006 | 01.01.2007 | Art. 14 | abrogazione | 2006, 5017 |
+| 16.06.2010 | 01.01.2011 | Art. 4 | revisione totale | 2010, 4805 |
+| 16.06.2010 | 01.01.2011 | Art. 13 | revisione totale | 2010, 4805 |
+| 11.12.2012 | 01.01.2013 | Art. 8 | revisione totale | - |
+
+Tabella modifiche - Secondo articolo
+
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 30.09.1980 | 01.02.1981 | prima versione | - |
+| Art. 4 | 16.06.2010 | 01.01.2011 | revisione totale | 2010, 4805 |
+| Art. 8 | 11.12.2012 | 01.01.2013 | revisione totale | - |
+| Titolo 3. | 31.08.2006 | 01.01.2007 | modifica | 2006, 5017 |
+| Art. 13 | 16.06.2010 | 01.01.2011 | revisione totale | 2010, 4805 |
+| Art. 14 | 31.08.2006 | 01.01.2007 | abrogazione | 2006, 5017 |
+
+[^1]: M 23 giu. 1980, 112; PGC 1980/81, 228
+[^2]: RS 812.121
+[^3]: RS 812.121
+[^4]: RS 812.121
+[^5]: RS 312.0
+[^6]: RS 812.121
+[^7]: RS 210
+[^8]: CSC 210.100, art. 85a sgg
+[^9]: CSC 500.100
+[^10]: RS 812.121
+[^11]: RS 812.121.1
+[^12]: RS 312.0
+[^13]: CSC 350.000
+[^14]: RS 812.121
+[^15]: DG 29 dic. 1980, dichiarato in vigore il 1o feb. 1981
+[^16]: Approvata dal Consiglio federale il 27 nov. 1980
+[^17]: PDG, 291
