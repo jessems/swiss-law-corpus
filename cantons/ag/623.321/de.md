@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "623.321"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Stempelabgaben"
 lang: "de"
-version: "1918-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/623.321/versions/664/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/623.321/versions/3764/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1159"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zum Bundesgesetz über die Stempelabgaben
 
-Vom 30.03.1918 (Stand 01.04.1918)
+Vom 30.03.1918 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -34,7 +34,7 @@ beschliesst:
 
 ###### § 3
 
-<sup>1</sup> Die Verwaltungs- und Gerichtsbeamten des Kantons, der Bezirke, Kreise und Gemeinden, die Betreibungs- und Konkursbeamten, die Fürsprecher, Notare und Geschäftsagenten sind verpflichtet, von jeder Übertretung des Stempelgesetzes, von der sie in Ausübung ihrer amtlichen Tätigkeit Kenntnis erhalten, der Eidgenössischen Steuerverwaltung in Bern Anzeige zu machen. Die Notare haben im Protestregister bei jedem eingetragenen Wechsel anzumerken, ob derselbe gestempelt sei und welches Entwertungsdatum die Stempelmarken tragen.
+<sup>1</sup> Die Verwaltungs- und Gerichtsbeamten des Kantons, der Bezirke, Kreise und Gemeinden, die Betreibungs- und Konkursbeamten, die Fürsprecher, Urkundspersonen und Geschäftsagenten sind verpflichtet, von jeder Übertretung des Stempelgesetzes, von der sie in Ausübung ihrer amtlichen Tätigkeit Kenntnis erhalten, der Eidgenössischen Steuerverwaltung in Bern Anzeige zu machen. \*
 
 <sup>2</sup> Die Verletzung dieser Pflichten wird nach Massgabe der kantonalen Gesetze disziplinarisch bestraft.
 
@@ -61,12 +61,14 @@ Bd. 2 S. 156
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 30.03.1918 | 01.04.1918 | Erlass | Erstfassung | Bd. 2 S. 156 |
+| 04.07.2012 | 01.01.2013 | § 3 Abs. 1 | geändert | 2012/4-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.03.1918 | 01.04.1918 | Erstfassung | Bd. 2 S. 156 |
+| § 3 Abs. 1 | 04.07.2012 | 01.01.2013 | geändert | 2012/4-12 |
 
 [^1]: Heute: Bundesgesetz über die Stempelabgaben (StG) vom 27. Juni 1973 (SR 641.10) und Verordnung über die Stempelabgaben (StV) vom 3. Dezember 1973 (SR 641.101).
 [^2]: AGS Bd. 1 S. 566; aufgehoben (AGS 1999 S. 335)
