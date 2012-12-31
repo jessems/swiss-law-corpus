@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "28.1"
 title: "Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/25402/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/25405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5626"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 11 mai 1891
 
 concernant l’exécution de la loi fédérale sur la poursuite
 pour dettes et la faillite
-
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite ;
 Sur la proposition du Conseil d’Etat,
@@ -25,8 +24,11 @@ I. Organisation
 Offices de poursuite et de faillite
 Art. 1
 1 Le territoire de chaque district administratif forme un arrondissement de
+
 poursuite.
+
 2 Le territoire du canton forme un seul arrondissement de faillite.
+
 Art. 2
 1 Le siège des offices de poursuite est au chef-lieu du district.
 2 Le siège de l’Office cantonal des faillites est à Fribourg.
@@ -60,6 +62,7 @@ Art. 6
 1 Le préposé accomplit tous les actes de la poursuite qui, aux termes de la
 loi fédérale ou de la présente loi, ne ressortissent pas à une autre autorité.
 2 ...
+
 Art. 7 et 8
 ...
 Art. 9
@@ -74,6 +77,7 @@ Art. 10 à 12
 ...
 Autorité de surveillance
 Art. 13
+
 La surveillance des offices de poursuite et de faillite appartient au Tribunal
 cantonal. Cette autorité désigne chaque année, parmi ses membres, une
 Chambre des poursuites et faillites, composée de trois juges et de deux
@@ -81,7 +85,6 @@ suppléants.
 Art. 14
 La Chambre des poursuites et faillites adresse au Conseil d’Etat un rapport
 annuel sur le fonctionnement des offices de poursuite et de faillite.
-
 2
 
 Poursuite pour dettes et faillite – L
@@ -104,6 +107,7 @@ Chambre des poursuites et faillites. ...
 Autorités judiciaires
 Art. 18
 1 Le président du tribunal d’arrondissement connaît :
+
 a) ...
 b) de l’opposition à la participation à une saisie sans poursuite préalable
 (art. 111, loi fédérale sur la poursuite pour dettes et la faillite et art. 529,
@@ -150,8 +154,10 @@ k) autorisation de séquestre (art. 272, loi fédérale) ;
 l) demande de règlement amiable des dettes et décisions y relatives (art.
 333 à 335, loi fédérale).
 2…
+
 Art. 20
 1 Le président du tribunal d’arrondissement connaît :
+
 a) de la recevabilité de l’opposition faite à une poursuite pour effet de
 change (art. 181, 182, 183, 185, loi fédérale) ;
 b) des réquisitions de faillite (art. 166ss, 171ss et 190ss, loi fédérale ;
@@ -164,6 +170,7 @@ f) de la révocation du concordat (art. 313 et 316, loi fédérale) ;
 g) de l’opposition à l’ordonnance de séquestre (art. 278, loi fédérale) ;
 h) du sursis extraordinaire (art. 337ss, loi fédérale).
 2…
+
 4
 
 Poursuite pour dettes et faillite – L
@@ -208,16 +215,9 @@ Poursuite pour dettes et faillite – L
 
 Participation à la saisie sans poursuite préalable
 Art. 36
-1 Sont admis à participer à la saisie dans les quarante jours, sans poursuite
-préalable (art. 111, loi fédérale) :
-a) le conjoint ou le partenaire enregistré du débiteur pour obtenir le
-paiement de tout ou partie de la reconnaissance ou de l’assignat non
-couvert par la réalisation du gage ;
-b) les enfants pour une créance contre leur père ou leur mère résultant de
-l’exercice de la puissance paternelle ;
-c) les personnes au bénéfice d’une créance résultant de la tutelle ou
-curatelle.
-2 Sont réservées les dispositions des articles 312, 357 du code civil.
+Les personnes autorisées à participer à la saisie sans poursuite préalable
+durant un délai de quarante jours à compter de l’exécution de la saisie sont
+énoncées à l’article 111 de la loi fédérale.
 Privilège de la femme du failli
 Art. 37
 La femme du failli a droit au privilège de la quatrième classe prévue à
@@ -239,21 +239,22 @@ la loi fédérale.
 locataires (art. 94, loi fédérale).
 1
 
+Mutation en cas d’expropriation d’immeubles
+Art. 40
+1 Dans la poursuite par voie de saisie ou en réalisation de gage, l’immeuble
+
+est vendu avec ses charges, spécialement avec les hypothèques préférables
+à celles du créancier poursuivant.
+2 Dans la faillite l’immeuble est vendu franc et libre.
+
 6
 
 Poursuite pour dettes et faillite – L
 
 28.1
 
-Mutation en cas d’expropriation d’immeubles
-Art. 40
-1 Dans la poursuite par voie de saisie ou en réalisation de gage, l’immeuble
-est vendu avec ses charges, spécialement avec les hypothèques préférables
-à celles du créancier poursuivant.
-2 Dans la faillite l’immeuble est vendu franc et libre.
 Art. 41
 1 La mutation de propriété au cadastre, en cas d’expropriation d’immeubles,
-
 est opérée sur la présentation d’un extrait de l’acte d’adjudication.
 2 L’extrait est délivré par le préposé.
 
@@ -267,6 +268,7 @@ pas inscrite au registre hypothécaire.
 2 Il est de plus exigé des sûretés reconnues suffisantes, par le préposé, à
 moins que l’adjudicataire ne paie comptant le quart du prix.
 3 La mutation de propriété au cadastre est provisoire.
+
 Art. 44
 L’acquéreur ne peut aussi longtemps que la mutation est provisoire, aliéner
 ni hypothéquer l’immeuble vendu.
@@ -280,6 +282,10 @@ mois dès la date de l’adjudication.
 Art. 47
 La créance hypothécaire non acquittée sur le prix de l’immeuble subsiste
 comme créance chirographaire, le cas échéant, avec ses autres garanties.
+Conséquences de droit public attachées à la saisie infructueuse et à la
+faillite (art. 26, loi fédérale)
+Art. 48 à 52
+...
 
 7
 
@@ -287,10 +293,6 @@ Poursuite pour dettes et faillite – L
 
 28.1
 
-Conséquences de droit public attachées à la saisie infructueuse et à la
-faillite (art. 26, loi fédérale)
-Art. 48 à 52
-...
 IV. Dispositions pénales
 Art. 53 à 59
 ...
@@ -314,16 +316,15 @@ loi du 25 septembre 1848 concernant l’impôt sur les fortunes ;
 i) la loi du 16 mai 1881 sur le séquestre ;
 j) les articles 257, 258, 264 let. f, 265, 267, 427, 428, No 4 et 435 du code
 pénal.
+Art. 68
+Le Conseil d’Etat est chargé de la publication de la présente loi qui entrera
+en vigueur le 1er janvier 1892.
 
 8
 
 Poursuite pour dettes et faillite – L
 
 28.1
-
-Art. 68
-Le Conseil d’Etat est chargé de la publication de la présente loi qui entrera
-en vigueur le 1er janvier 1892.
 
 Approbation
 Cette loi a été approuvée par le Conseil fédéral le 6.6.1891.

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "28.1"
 title: "Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/25402/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/25405/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5626"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 11. Mai 1891
 
 betreffend Einführung des Bundesgesetzes über
 Schuldbetreibung und Konkurs
-
 Der Grosse Rat des Kantons Freiburg
 Im Hinblick auf das Bundesgesetz
 Schuldbetreibung und Konkurs;
@@ -35,15 +34,24 @@ beschliesst:
 I. Organisation
 Betreibungs- und Konkursämter
 Art. 1
-1
-Das Gebiet eines jeden Verwaltungsbezirks bildet einen
+Das Gebiet eines
 Schuldbetreibungskreis.
+1
+
+jeden
+
+Verwaltungsbezirks
+
+bildet
+
+einen
+
 2 Das Gebiet des Kantons Freiburg bildet einen einzigen Konkurskreis.
+
 Art. 2
 1 Der Sitz der Betreibungsämter befindet sich am Bezirkshauptort.
 2 Der Sitz des kantonalen Konkursamtes befindet sich in Freiburg.
 3 Die Kollokationspläne, die Lastenverzeichnisse und ähnliche Dokumente,
-
 deren Auflage den Gläubigern durch Veröffentlichung bekannt gegeben
 werden muss, stehen diesen auf dem Betreibungsamt des Konkursortes zur
 Verfügung (Art. 46 SchKG). Eine Kopie dieser Dokumente ist beim
@@ -73,6 +81,7 @@ Art. 6
 Verfahrens aus, welche nicht kraft des Bundesgesetzes oder des
 gegenwärtigen Gesetzes einer anderen Behörde übertragen sind.
 2 ...
+
 Art. 7 und 8
 ...
 Art. 9
@@ -112,9 +121,11 @@ Beschluss den Betreffenden durch eingeschriebenen Brief mit.
 Art. 17
 1 Die im Bundesgesetz vorgesehenen Bussen werden von der Betreibungsund Konkurskammer ausgesprochen. ...
 2 ...
+
 Gerichtsbehörden
 Art. 18
 1 Der Bezirksgerichtspräsident erkennt :
+
 a) ...
 b) über die Bestreitung des Anspruches auf Teilnahme an einer Pfändung
 ohne vorgängige Betreibung (Art. 111 des Bundesgesetzes über
@@ -147,14 +158,19 @@ h) über die Klage auf Feststellung des neuen Vermögens (Bundesgesetz
 wird der Streitwert durch den im Verlustschein angegebenen Betrag
 bestimmt.
 2…
+
 Art. 19
 1 Der Bezirksgerichtspräsident urteilt in folgenden Fällen:
+
 a) Bewilligung eines Rechtsvorschlages (Bundesgesetz, Art. 77);
 b) Aufhebung eines Rechtsvorschlags (Bundesgesetz, Art. 80 ff. und
 153a);
 c) Aufnahme eines Güterverzeichnisses (Bundesgesetz, Art. 83);
 d) Aufhebung oder Einstellung der Betreibung (Bundesgesetz, Art. 85);
-dbis) Konkursbegehren bei Wechselbetreibung (Bundesgesetz, Art. 189);
+dbis)
+
+Konkursbegehren bei Wechselbetreibung (Bundesgesetz, Art. 189);
+
 e) Widerruf des Konkurses (Bundesgesetz, Art. 195 und 196);
 f) Einstellung des Konkursverfahrens (Bundesgesetz, Art. 230);
 g) Summarisches Konkursverfahren (Bundesgesetz, Art. 231);
@@ -163,9 +179,13 @@ i) ...
 j) Entscheid über die Feststellung neuen Vermögens (Bundesgesetz,
 Art. 265a Abs. 1–3);
 k) Arrestbewilligung (Bundesgesetz, Art. 272);
-l) Gesuch um einvernehmliche private Schuldenbereinigung und
+l) Gesuch um einvernehmliche private Schuldenbereinigung
 diesbezügliche Entscheide (Bundesgesetz, Art. 333–335).
+
+und
+
 2…
+
 Art. 20
 1 Der Bezirksgerichtspräsident entscheidet:
 
@@ -189,6 +209,7 @@ f) über den Widerruf des Nachlassvertrages (Bundesgesetz, Art. 313 und
 g) über die Einsprache gegen den Arrestbefehl (Bundesgesetz, Art. 278);
 h) über die Notstundung (Bundesgesetz, Art. 337 ff.).
 2…
+
 Art. 21
 Der Bezirksgerichtspräsident entscheidet zudem in allen Fällen, die nach
 Artikel 251 der Zivilprozessordnung oder aufgrund des Bundesgesetzes
@@ -210,7 +231,6 @@ III. Besondere Regeln
 Schuldbetreibung gegen Gemeinden
 Art. 35
 1 Die Zwangsvollstreckung gegen eine Gemeinde kann nur auf dem Wege
-
 der Pfändung geschehen. Ist durch die Betreibung nur ein Verlustschein
 erwirkt worden, so wendet sich der Gläubiger an den Staatsrat.
 
@@ -220,30 +240,20 @@ Schuldbetreibung und Konkurs – G
 
 28.1
 
-2
-
 Der Staatsrat verordnet die Erhebung der Steuern, und trifft die zur
 Richtigstellung der Sachlage erforderlichen Massregeln. Die Sicherheit der
 Gemeindegläubiger ist nicht bloss durch das Vermögen der betreibenden
 Gemeinde als juristische Person, sondern auch durch das steuerbare
 Vermögen gebildet.
+2
+
 3 In keinem Falle kann über eine Gemeinde der Konkurs verhängt werden.
+
 Teilnahme an einer Pfändung ohne vorgängige Betreibung
 Art. 36
-1
-
-Während der vierzigtägigen Frist können auch ohne vorgängige
-Betreibung an einer Pfändung teilnehmen (Bundesgesetz, Art. 111):
-a) der Ehegatte oder der eingetragene Partner des Schuldners behufs
-gänzlicher oder teilweiser Bezahlung ihres nicht durch
-Pfandverwertung gedeckten, aber anerkannten oder versicherten
-Vermögens;
-b) die Kinder für eine Forderung gegen ihren Vater oder ihre Mutter aus
-dem Verhältnis der elterlichen Gewalt;
-c) Personen mit einer Forderung aus dem vormund- oder vogtschaftlichen
-Verhältnisse.
-2 Die Bestimmungen der Artikel 312 und 357 des Zivilgesetzes bleiben
-vorbehalten.
+Die Personen, die zur Teilnahme an einer Pfändung ohne vorgängige
+Betreibung innert 40 Tagen nach ihrem Vollzug berechtigt sind, werden in
+Artikel 111 des Bundesgesetzes genannt.
 Vorrecht der Frau des Gemeinschuldners
 Art. 37
 Die Frau des Gemeinschuldners hat für ihr nicht durch Pfandverwertung
@@ -255,6 +265,15 @@ Art. 38
 Die Artikel 666 bis 670 des Zivilgesetzes bestimmen die Rangordnung der
 Hypothekargläubiger, sowie den Massstab, nach welchem die Zinse auf das
 durch das Pfand eingeräumte Vorrecht anspruchsberechtigt sind.
+Recht des Hypothekargläubigers auf die Ernte
+Art. 39
+1 Der Hypothekargläubiger hat, zu Zeit der Anhebung der Betreibung auf
+
+Pfandverwertung, Anrecht auf die auf dem Grundstück stehende Ernte,
+wofern selbe nicht vorher innert der im Artikel 94 des Bundesgesetzes
+vorgesehenen Fristen gepfändet oder verkauft worden ist.
+2 Desgleichen hat er, seit der den Pächtern oder Mietern zugestellten
+Kundmachung, Anrecht auf die Zivilfrüchte (Bundesgesetz, Art. 94).
 
 6
 
@@ -262,25 +281,16 @@ durch das Pfand eingeräumte Vorrecht anspruchsberechtigt sind.
 
 Schuldbetreibung und Konkurs – G
 
-Recht des Hypothekargläubigers auf die Ernte
-Art. 39
-1 Der Hypothekargläubiger hat, zu Zeit der Anhebung der Betreibung auf
-Pfandverwertung, Anrecht auf die auf dem Grundstück stehende Ernte,
-wofern selbe nicht vorher innert der im Artikel 94 des Bundesgesetzes
-vorgesehenen Fristen gepfändet oder verkauft worden ist.
-2 Desgleichen hat er, seit der den Pächtern oder Mietern zugestellten
-Kundmachung, Anrecht auf die Zivilfrüchte (Bundesgesetz, Art. 94).
 Handänderung infolge Liegenschaftsenteignung
 Art. 40
 1 In der Betreibung auf dem Wege der Pfändung oder der Pfandverwertung
-
 wird die Liegenschaft mit ihren Auflastungen, insbesondere mit den
 Grundpfändern verkauft, welche demjenigen des betreibenden Gläubigers
 vorzuziehen sind.
 2 Im Konkurse wird die Liegenschaft frei und ledig verkauft.
+
 Art. 41
 1 Im Falle von Liegenschaftsenteignung wird die Eigentumsänderung im
-
 Kataster auf Vorweisung eines Auszuges des Zuspruchaktes vorgenommen.
 2 Der Auszug wird vom Beamten ausgestellt.
 
@@ -305,15 +315,10 @@ sichergestellt; derselbe wird nicht ins Hypothekarregister eingetragen.
 verlangt, wofern der Käufer den Viertel des Ankaufspreises nicht bar
 bezahlt.
 3 Die Eigentumsänderung im Kataster ist provisorisch.
+
 Art. 44
 Der Käufer kann, solange die Eigentumsänderung nur provisorisch ist, die
 verkaufte Liegenschaft weder äussern noch verpfänden.
-7
-
-Schuldbetreibung und Konkurs – G
-
-28.1
-
 Art. 45
 Die provisorische Handänderung wird in eine endgültige umgeändert, wenn
 eine Erklärung des Beamten vorgewiesen wird, aus welcher die
@@ -321,6 +326,13 @@ Barbezahlung des Kaufpreises erhellt.
 Art. 46
 Die provisorische Eigentumsänderung wird hinfällig und die Liegenschaft
 neuerdings ins Kapitel des Enteignungsschuldners eingetragen, wenn die
+
+7
+
+Schuldbetreibung und Konkurs – G
+
+28.1
+
 endgültige Handänderung nicht innert sechsmonatlicher Frist seit dem
 Zuspruch an stattfindet.
 Art. 47
@@ -343,18 +355,18 @@ VI. Schlussbestimmungen
 Art. 67
 Alle diesem Gesetz zuwiderlaufenden Bestimmungen sind aufgehoben,
 insbesondere:
-8
-
-Schuldbetreibung und Konkurs – G
-
-28.1
-
 a) das Gesetz über die gerichtlichen Schuldbetreibungen vom 24. Oktober
 1849;
 b) das Geldstagsgesetz vom 12. Mai 1851;
 c) das Handelsgesetzbuch vom 14. Dezember 1882;
 d) das Handelsgesetzbuch vom Oktober 1849;
 e) das Dekret vom 14. November 1859 betreffend Schuldbetreibung;
+8
+
+Schuldbetreibung und Konkurs – G
+
+28.1
+
 f) das Gesetz vom 18. Mai 1867 über den Bezug der Strafkostenlisten;
 g) der Sportelntarif der Geschäftsagenten vom 6. März 1874;
 h) das Gesetz vom 12. Mai 1880 betreffend Abänderung der Abteilung II,
@@ -381,9 +393,3 @@ Polizeidepartement genehmigt am 11.12.1998
 Polizeidepartement genehmigt am 24.1.2003
 
 9
-
-Schuldbetreibung und Konkurs – G
-
-28.1
-
-10
