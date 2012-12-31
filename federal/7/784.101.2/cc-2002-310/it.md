@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/310"
 title: "Ordinanza del 14 giugno 2002 sugli impianti di telecomunicazione (OIT)"
 short: "OIT"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20100101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/310/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-310-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli impianti di telecomunicazione
 784.101.2
 
 (OIT)
-del 14 giugno 2002 (Stato 1° gennaio 2010)
+del 14 giugno 2002 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 21a capoverso 2, 31 capoverso 1, 32, 32a, 33 capoverso 2,
@@ -70,7 +70,8 @@ RS 784.10
 2
 RS 946.51
 3
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 995).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 995).
 
 1
 
@@ -137,19 +138,23 @@ istruzioni necessari al suo montaggio è equiparato ad un impianto di telecomuni
 
 2
 
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 677).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005
+(RU 2005 677).
 
 Impianti di telecomunicazione. O
 
-Art. 3
-
 784.101.2
+
+5 L’occupazione di una o più frequenze allo scopo di impedire o disturbare le tele-
+
+comunicazioni o la radiodiffusione è equiparata alla trasmissione di informazioni.5
+Art. 3
 
 Interfacce
 
 1 L’UFCOM
 
-delle comunicazioni (UFCOM5) stabilisce le prescrizioni tecniche
+delle comunicazioni (UFCOM6) stabilisce le prescrizioni tecniche
 applicabili alle interfacce e ne pubblica la lista sotto forma di ordinanza.
 2 Stabilisce l’ubicazione delle interfacce tenendo conto della prassi internazionale.
 
@@ -162,7 +167,7 @@ Norme tecniche
 rare norme tecniche.
 2 Le norme tecniche definite giusta l’articolo 31 capoverso 2 lettera a LTC sono
 
-pubblicate nel Foglio federale con i titoli e le referenze6.
+pubblicate nel Foglio federale con i titoli e le referenze7.
 Art. 5
 
 Categorie d’impianti
@@ -170,12 +175,12 @@ Categorie d’impianti
 1 L’UFCOM
 
 determina, tenendo conto della prassi internazionale, le categorie
-d’impianti e gli impianti che le compongono, e ne compila un elenco7.
+d’impianti e gli impianti che le compongono, e ne compila un elenco8.
 
 2 Una categoria comprende tipi d’impianti considerati simili e le interfacce alle quali
 
 gli impianti sono adibiti. Un impianto può appartenere a più categorie d’impianti.
-Art. 5a8
+Art. 5a9
 
 Impianti terminali di telecomunicazione collegati per filo basati
 sulla tecnologia CPL
@@ -184,6 +189,29 @@ Allo scopo di evitare interferenze, l’UFCOM può emanare prescrizioni tecniche
 amministrative concernenti l’installazione e l’esercizio d’impianti terminali di
 telecomunicazione collegati per filo che utilizzano la rete elettrica, compresi gli
 impianti domestici, per trasmettere dati (corrente portante in linea, CPL).
+
+5
+6
+7
+
+8
+9
+
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6561).
+Nuova espr. giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5837). Di detta mod. é tenuto conto in tutto il presente testo.
+L’elenco dei titoli delle norme e il loro testo può essere ottenuto presso l’Associazione
+svizzera di normalizzazione (snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch,
+o presso l’ASUT, Klösterlistutz 8, 3013 Berna
+Questo elenco è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
+l’Avenir 44, casella postale, 2501 Bienne.
+Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5837).
+
+3
+
+784.101.2
+
+Telecomunicazioni
 
 Capitolo 2:
 Offerta e immissione in commercio di impianti
@@ -196,27 +224,6 @@ Condizioni per l’offerta e l’immissione in commercio
 1 Gli impianti di telecomunicazione possono essere offerti o messi in commercio
 
 unicamente se soddisfano le esigenze fondamentali di cui all’articolo 7 e le disposizioni pertinenti della presente ordinanza.
-5
-6
-
-7
-8
-
-Nuova espr. giusta il n. I dell'O del 4 noc. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5837). Di detta modifica é stato tenuto conto in tutto il presente testo.
-L’elenco dei titoli delle norme e il loro testo possono essere richiesti al Centro
-informativo svizzero per norme tecniche (switec), Mühlebachstrasse 54, 8008 Zurigo,
-o presso l’ASUT, Klösterlistutz 8, 3013 Berna (RU 2009 5837).
-Questo elenco è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
-l’Avenir 44, casella postale, 2501 Bienne.
-Introdotto dal n. I dell'O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5837).
-
-3
-
-784.101.2
-
-Telecomunicazioni
-
 2 La loro conformità a suddette esigenze deve essere provata, fatto salvo l’arti-
 
 colo 16, mediante le procedure di valutazione della conformità giusta gli articoli 13
@@ -225,21 +232,13 @@ e 14.
 
 di valutazione della conformità secondo la presente ordinanza, soggiacciono alle
 disposizioni in materia di offerta e immissione in commercio dell’ordinanza del
-9 aprile 19979 sui prodotti elettrici a bassa tensione e dell’ordinanza del 18 novembre 200910 sulla compatibilità elettromagnetica. Sono fatti salvi gli articoli 4 e 22–25
-della presente ordinanza.11
-4 Devono soddisfare solo le esigenze fondamentali dell’articolo 7 capoverso 1 let-
+9 aprile 199710 sui prodotti elettrici a bassa tensione e dell’ordinanza del 18 novembre 200911 sulla compatibilità elettromagnetica. Sono fatti salvi gli articoli 4 e 22–25
+della presente ordinanza.12
+4 Agli
 
-tera a:
-a.
-
-gli impianti di telecomunicazione che provocano interferenze impiegati
-nell’interesse della sicurezza pubblica dalla polizia e dalle autorità incaricate
-dell’esecuzione delle pene;
-
-b.
-
-i sistemi di localizzazione e di sorveglianza impiegati nell’interesse della
-sicurezza pubblica dalle autorità.12
+impianti di telecomunicazione che provocano interferenze come pure ai
+sistemi di localizzazione e di sorveglianza impiegati dalle autorità per garantire la
+sicurezza pubblica si applica l’articolo 16a.13
 
 Art. 7
 
@@ -249,13 +248,11 @@ Esigenze fondamentali
 
 mentali:
 
-9
 10
 11
 12
 13
 14
-15
 
 4
 
@@ -263,7 +260,7 @@ a.
 
 la protezione della salute e la sicurezza dell’utente e di ogni altra persona,
 comprese le esigenze di sicurezza di cui all’articolo 2 e all’allegato 1 della
-Direttiva 2006/95/CE del Parlamento europeo e del Consiglio del 12 dicembre 200613 concernente il ravvicinamento delle legislazioni degli Stati membri relative al materiale elettrico destinato ad essere adoperato entro taluni
+Direttiva 2006/95/CE del Parlamento europeo e del Consiglio del 12 dicembre 200614 concernente il ravvicinamento delle legislazioni degli Stati membri relative al materiale elettrico destinato ad essere adoperato entro taluni
 limiti di tensione, ma senza applicazione dei limiti di tensione;
 
 b.
@@ -271,28 +268,25 @@ b.
 le esigenze in materia di protezione, per quanto concerne la compatibilità
 elettromagnetica, di cui all’articolo 5 e all’allegato 1 della Direttiva
 2004/108/CE del Parlamento europeo e del Consiglio del 15 dicembre
-200414 concernente il ravvicinamento delle legislazioni degli Stati membri
-relative alla compatibilità elettromagnetica e che abroga la direttiva
-89/336/CEE.15
 
 RS 734.26
 RS 734.5
-Nuovo testo giusta il n. II 7 dell’all 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RS 734.5).
+Nuovo testo giusta il n. II 7 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 Introdotto dal n. I dell’O del 5 dic. 2003 (RU 2003 4771). Nuovo testo giusta il n. I dell’O
-del 9 mar. 2007 (RU 2007 995).
+del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6561).
 GU L 374 del 27.12.2006, pag. 10. Il testo di questa direttiva è ottenibile presso l’Ufficio
 federale dell’energia, 3003 Berna.
-GU L 390 del 31.12.2004, pag. 24. Il testo di questa direttiva è ottenibile presso l’Ufficio
-federale della comunicazione, rue de l’Avenir 44, casella postale, 2501 Bienne.
-Nuovo testo giusta il n. I dell'O del 16 apr. 2008 (RU 2008 1903).
 
 Impianti di telecomunicazione. O
 
 784.101.2
 
+200415 concernente il ravvicinamento delle legislazioni degli Stati membri
+relative alla compatibilità elettromagnetica e che abroga la direttiva
+89/336/CEE.16
 2 Le esigenze sancite nel capoverso 1 lettera b non sono applicabili ai trasmettitori
 
-per radioamatori, salvo se si tratta di impianti disponibili in commercio.16
+per radioamatori, salvo se si tratta di impianti disponibili in commercio.17
 3 Gli impianti di radiocomunicazione devono inoltre essere costruiti in modo da uti-
 
 lizzare efficacemente lo spettro attribuito alle radiocomunicazioni terrestri o spaziali
@@ -343,28 +337,31 @@ tecniche di cui all’articolo 31 capoverso 2 lettera a LTC soddisfino le esigen
 solo in parte o non corrispondono affatto alle norme tecniche di cui all’articolo 31
 capoverso 2 lettera a LTC deve poter provare che gli impianti soddisfano in altro
 modo le esigenze fondamentali per quanto riguarda gli aspetti sottoposti alla disposizione citata.
+
+15
+16
+17
+
+GU L 390 del 31.12.2004, pag. 24. Il testo di questa direttiva è ottenibile presso l’Ufficio
+federale della comunicazione, rue de l’Avenir 44, casella postale, 2501 Bienne.
+Nuovo testo giusta il n. I dell’O del 16 apr. 2008, in vigore dal 15 mag. 2008
+(RU 2008 1903).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005
+(RU 2005 677).
+
+5
+
+784.101.2
 Art. 9
+
+Telecomunicazioni
 
 Notifica degli impianti di radiocomunicazione
 
 1 Chi desidera offrire o immettere in commercio impianti di radiocomunicazione che
 
 utilizzano bande di frequenza il cui impiego non è armonizzato a livello internazionale deve notificare all’UFCOM la sua intenzione. L’UFCOM compila l’elenco
-degli impianti di radiocomunicazione che non devono essere notificati17.
-
-16
-17
-
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 677).
-Questo elenco è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
-l’Avenir 44, casella postale, 2501 Bienne.
-
-5
-
-784.101.2
-
-Telecomunicazioni
-
+degli impianti di radiocomunicazione che non devono essere notificati18.
 2 La notifica fornisce segnatamente informazioni circa le caratteristiche radio degli
 
 impianti e indica, se del caso, il numero d’identificazione dell’organismo di valutazione della conformità (art. 21 OIT). La notifica deve avvenire almeno 4 settimane
@@ -375,20 +372,51 @@ capoverso 2, che l’impianto di radiocomunicazione non soddisfa le prescrizioni
 adottare le misure previste all’articolo 33 capoverso 3 LTC.
 4 L’UFCOM emana le necessarie prescrizioni amministrative.
 
-Art. 10
+Art. 1019
 
 Dichiarazione di conformità
 
-1 Chi offre o mette in commercio un impianto di telecomunicazione deve allegarvi
+1 Chi offre o immette in commercio un impianto di telecomunicazione deve allegarvi
 
-una dichiarazione di conformità alle esigenze fondamentali.
-2 La dichiarazione di conformità deve essere redatta dal fabbricante o dal suo man-
+una dichiarazione che ne attesta la conformità alle esigenze fondamentali. Può
+scegliere di allegare una dichiarazione di conformità completa ai sensi dell’articolo 10a o abbreviata ai sensi dell’articolo 10b.
+2 La dichiarazione di conformità completa deve essere rilasciata dal fabbricante o dal
 
-datario con sede in Svizzera.
+suo mandatario con sede in Svizzera.
 3 Se l’impianto di telecomunicazione è soggetto a più normative che richiedono una
 
-dichiarazione di conformità, è sufficiente una sola dichiarazione.
-4 La dichiarazione di conformità datata e firmata comprende segnatamente:
+dichiarazione di conformità, è sufficiente una sola dichiarazione completa.
+4 La dichiarazione di conformità deve essere redatta in una delle lingue ufficiali
+
+della Svizzera o in inglese.
+5 Il fabbricante, il suo mandatario o, se nessuno dei due ha sede in Svizzera, le per-
+
+sone responsabili dell’offerta e dell’immissione in commercio devono essere in
+grado di presentare una copia della dichiarazione di conformità completa per dieci
+anni a decorrere dalla data di fabbricazione dell’impianto di telecomunicazione. In
+caso di fabbricazione in serie, il termine decorre dalla data di fabbricazione
+dell’ultimo esemplare.
+Art. 10a20
+
+Contenuto della dichiarazione di conformità completa
+
+La dichiarazione di conformità completa comprende segnatamente le seguenti indicazioni:
+
+18
+19
+20
+
+6
+
+Questo elenco è ottenibile presso l’Ufficio federale delle comunicazioni, rue de
+l’Avenir 44, casella postale, 2501 Bienne.
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6561).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6561).
+
+Impianti di telecomunicazione. O
+
+784.101.2
 
 a.
 
@@ -396,22 +424,46 @@ il nome e l’indirizzo del fabbricante o del suo mandatario con sede in Svizzer
 
 b.
 
-una descrizione dell’impianto di telecomunicazione che permetta di identificarlo;
+una descrizione dell’impianto di telecomunicazione che ne permetta l’identificazione;
 
 c.
 
-le prescrizioni, norme tecniche o altre specificazioni applicate;
+il riferimento alla presente ordinanza o ad un atto legislativo riconosciuto
+nell’ambito di un accordo internazionale;
 
 d.
 
-l’identità della persona che firma la dichiarazione di conformità per il fabbricante o per il suo mandatario con sede in Svizzera.
+le prescrizioni, le norme tecniche o le altre specifiche applicate, con
+l’indicazione della versione;
 
-5 Dev’essere redatta in una delle lingue ufficiali della Svizzera o in inglese.
-6 Il fabbricante, il suo mandatario, o se nessuno dei due ha sede in Svizzera, le per-
+e.
 
-sone responsabili dell’offerta e dell’immissione in commercio, devono poter presentare una copia della dichiarazione di conformità per dieci anni a decorrere dal
-giorno di fabbricazione dell’impianto di telecomunicazione. In caso di fabbricazione
-in serie, il termine decorre dalla data di fabbricazione dell’ultimo esemplare.
+la data della dichiarazione;
+
+f.
+
+l’identità e la firma della persona autorizzata a firmare la dichiarazione.
+
+Art. 10b21
+
+Contenuto della dichiarazione di conformità abbreviata
+
+1 La dichiarazione di conformità abbreviata comprende segnatamente l’indicazione
+
+secondo la quale l’impianto di telecomunicazione è conforme alle disposizioni della
+presente ordinanza o ad un atto legislativo riconosciuto nell’ambito di un accordo
+internazionale.
+2 Questa indicazione è accompagnata da:
+
+a.
+
+la menzione del luogo esatto dove può essere ottenuta una copia della
+dichiarazione di conformità ai sensi dell’articolo 10a; o
+
+b.
+
+una copia della dichiarazione di conformità ai sensi dell’articolo 10a, in lingua originale.
+
 Art. 11
 
 Informazioni per l’utente
@@ -424,21 +476,28 @@ essere collegato.
 2 L’articolo 10 capoverso 6 è applicabile per analogia.
 3 L’UFCOM emana le necessarie prescrizioni amministrative.
 
-6
-
-Impianti di telecomunicazione. O
-
 Art. 12
-
-784.101.2
 
 Documentazione tecnica
 
 1 Senza pregiudizio delle disposizioni previste dalle procedure di valutazione della
 
 conformità (allegati II–V), la persona responsabile dell’offerta e dell’immissione in
-commercio degli impianti di telecomunicazione deve poter presentare la documentazione tecnica che provi la loro conformità alle esigenze fondamentali.18
+commercio degli impianti di telecomunicazione deve poter presentare la documentazione tecnica che provi la loro conformità alle esigenze fondamentali.22
 2 La documentazione tecnica deve contenere almeno quanto segue:
+
+21
+22
+
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6561).
+Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
+(RU 2009 5837).
+
+7
+
+784.101.2
+
+Telecomunicazioni
 
 a.
 
@@ -500,18 +559,7 @@ norme tecniche stabilite dall’UFCOM (art. 31 cpv. 2 lett. a LTC) possono esser
 sottoposti a una delle seguenti procedure:
 a.
 
-18
-
 procedura del controllo di fabbricazione interno, più prove specifiche (allegato III);
-
-Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5837).
-
-7
-
-784.101.2
-
-Telecomunicazioni
 
 b.
 
@@ -525,6 +573,9 @@ procedura della garanzia qualità totale (allegato V).
 
 sfano del tutto o solo parzialmente le norme tecniche stabilite dall’UFCOM (art. 31
 cpv. 2 lett. a LTC) possono essere sottoposti a una delle seguenti procedure:
+
+8
+
 a.
 
 procedura del dossier tecnico di fabbricazione (allegato IV);
@@ -533,11 +584,15 @@ b.
 
 procedura della garanzia qualità totale (allegato V).
 
+Impianti di telecomunicazione. O
+
+784.101.2
+
 4 Al fine di provare la loro conformità alle esigenze fondamentali in virtù dell’ar-
 
 ticolo 7 capoverso 1 lettera a, gli impianti di radiocomunicazione possono essere
 sottoposti anche alla procedura del controllo di fabbricazione interno (allegato II).
-5 …19
+5 …23
 
 Art. 14
 
@@ -563,7 +618,7 @@ procedura della garanzia qualità totale (allegato V).
 ticolo 7 capoverso 1 lettera a, gli impianti terminali di telecomunicazione collegati
 per filo possono essere sottoposti anche alla procedura del controllo di fabbricazione
 interno (allegato II).
-3 …20
+3 …24
 
 Sezione 3:
 Laboratori di prova e organismi di valutazione della conformità
@@ -571,16 +626,9 @@ Art. 15
 1 I laboratori di prova e gli organismi di valutazione della conformità che elaborano
 
 rapporti o rilasciano attestazioni devono essere:
-
-19
-20
-21
-
-8
-
 a.
 
-accreditati conformemente all’ordinanza del 17 giugno 199621 sull’accreditamento e sulla designazione;
+accreditati conformemente all’ordinanza del 17 giugno 199625 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -590,27 +638,33 @@ c.
 
 autorizzati altrimenti secondo il diritto svizzero.
 
-Abrogato dal n. II 7 dell’all 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica,
-con effetto dal 1° gen. 2010 (RS 734.5).
-Abrogato dal n. II 7 dell’all 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica,
-con effetto dal 1° gen. 2010 (RS 734.5).
-RS 946.512
-
-Impianti di telecomunicazione. O
-
-784.101.2
-
 2 Chi si fonda su documenti di un servizio diverso da quelli citati nel capoverso 1
 
 deve provare con verosimiglianza che le procedure di prova o di valutazione e le
 qualificazioni di detto servizio soddisfano le esigenze svizzere (art. 18 cpv. 2
 LOTC).
 
+23
+24
+25
+
+Abrogato dal n. II 7 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica,
+con effetto dal 1° gen. 2010 (RU 2009 6243).
+Abrogato dal n. II 7 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica,
+con effetto dal 1° gen. 2010 (RU 2009 6243).
+RS 946.512
+
+9
+
+784.101.2
+
+Telecomunicazioni
+
 Sezione 4:
 Impianti di telecomunicazione non soggetti alla valutazione della
-conformità22
+conformità26
 Art. 16
-Non sono soggetti alla valutazione della conformità:23
+Non sono soggetti alla valutazione della conformità:27
 a.
 
 gli impianti di telecomunicazione installati ed esercitati esclusivamente per
@@ -630,53 +684,52 @@ d.
 
 gli impianti di radiocomunicazione installati ed esercitati su frequenze inferiori a 9 kHz e superiori a 3000 Ghz;
 
-e.24 gli impianti di radiocomunicazione per radioamatori non disponibili in commercio;
-ebis.25 i kit di montaggio (art. 2 cpv. 4) per radioamatori, a prescindere dal fatto
+e.28 gli impianti di radiocomunicazione per radioamatori non disponibili in commercio;
+ebis.29 i kit di montaggio (art. 2 cpv. 4) per radioamatori, a prescindere dal fatto
 che siano disponibili o meno in commercio;
-eter. 26 gli impianti di radiocomunicazione per radioamatori disponibili in commercio, che sono stati modificati per uso proprio da un radioamatore autorizzato conformemente all’articolo 33 capoversi 4 o 5 dell’ordinanza del 9
-marzo 200727 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione;
+eter. 30 gli impianti di radiocomunicazione per radioamatori disponibili in commercio, che sono stati modificati per uso proprio da un radioamatore autorizzato conformemente all’articolo 33 capoversi 4 o 5 dell’ordinanza del 9
+marzo 200731 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione;
 f.
 
-22
-23
-24
-25
 26
 27
+28
+29
+30
+31
+
+10
 
 gli impianti di radiocomunicazione che persone aventi domicilio o sede
 all’estero installano temporaneamente ed esercitano per un periodo non
 superiore a tre mesi, se:
-Nuovo testo giusta il n. I dell’O del 16 apr. 2008 (RU 2008 1903).
-Nuovo testo giusta il n. I dell’O del 16 apr. 2008 (RU 2008 1903).
+1. l’installazione e l’esercizio di tali impianti sono ammessi nel relativo
+Stato e
+2. la potenza e le frequenze degli impianti sono conformi alle prescrizioni
+tecniche definite dall’UFCOM;
+
+Nuovo testo giusta il n. I dell’O del 16 apr. 2008, in vigore dal 15 mag. 2008
+(RU 2008 1903).
+Nuovo testo giusta il n. I dell’O del 16 apr. 2008, in vigore dal 15 mag. 2008
+(RU 2008 1903).
 Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5837).
 Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5837).
 Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5837).
 RS 784.102.1
 
-9
+Impianti di telecomunicazione. O
+
+g.
 
 784.101.2
-
-Telecomunicazioni
-
-1.
-
-l’installazione e l’esercizio di tali impianti sono ammessi nel relativo
-Stato e
-la potenza e le frequenze degli impianti sono conformi alle prescrizioni
-tecniche definite dall’UFCOM;
-
-2.
-g.
 
 gli impianti di radiotelefonia e di radionavigazione fissi installati ed esercitati esclusivamente su aeromobili, che servono a coordinare il traffico aereo
 e a garantire un pilotaggio sicuro degli aeromobili, e che sono riconosciuti a
 tale scopo dall’Ufficio federale dell’aviazione civile; quest’ultimo comunica
 all’UFCOM gli impianti riconosciuti;
 
-gbis.28 gli impianti riceventi di radiocomunicazione utilizzati esclusivamente per
+gbis.32 gli impianti riceventi di radiocomunicazione utilizzati esclusivamente per
 la ricezione dei segnali emessi dalle stazioni di radiofaro e dai satelliti di
 radionavigazione;
 h.
@@ -684,42 +737,77 @@ h.
 gli impianti che servono unicamente alla ricezione di programmi radiofonici
 e televisivi;
 
-hbis. 29 gli impianti riceventi di radiocomunicazione utilizzati esclusivamente per
+hbis. 33 gli impianti riceventi di radiocomunicazione utilizzati esclusivamente per
 la ricezione della frequenza campione e del segnale orario;
-i.30 gli impianti terminali di telecomunicazione collegati per filo installati ed
+i.34 gli impianti terminali di telecomunicazione collegati per filo installati ed
 esercitati esclusivamente allo scopo di effettuare prove tecniche per un massimo di 18 mesi;
-j.31 gli impianti terminali di telecomunicazione collegati per filo installati ed
+j.35 gli impianti terminali di telecomunicazione collegati per filo installati ed
 esercitati esclusivamente da beneficiari istituzionali di privilegi, immunità e
 facilitazioni di cui all’articolo 2 capoverso 1 lettere a, b, d–f, i e k–l della
-legge del 22 giugno 200732 sullo Stato ospite nei propri edifici o parti di edificio o in un’area contigua;
-k.33 gli impianti di telecomunicazione per misurazioni e per prove, ossia quelli
+legge del 22 giugno 200736 sullo Stato ospite nei propri edifici o parti di edificio o in un’area contigua;
+k.37 gli impianti di telecomunicazione per misurazioni e per prove, ossia quelli
 installati ed esercitati da persone specializzate nel settore delle telecomunicazioni per individuare e diagnosticare i problemi al momento della messa in
 servizio, dell’installazione e dell’esercizio degli impianti di telecomunicazione oppure per determinare le loro caratteristiche e verificare il loro corretto funzionamento;
-l.34 gli impianti di telecomunicazione di cui all’articolo 6 capoverso 4.
+l.38 gli impianti di telecomunicazione di cui all’articolo 6 capoverso 4.
 
-28
-29
-30
-31
 32
 33
 34
+35
+36
+37
+38
 
-10
-
-Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 4771).
-Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 4771).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 995).
-Nuovo testo giusta il n. 12 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite (RS 192.121).
+Introdotta dal n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 4771).
+Introdotta dal n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 4771).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 995).
+Nuovo testo giusta il n. 12 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RU 2007 6657).
 RS 192.12
-Nuovo testo giusta il n. I dell’O del 19 gen. 2005 (RU 2005 677).
-Introdotta dal n. I dell’O del 5 dic. 2003 (RU 2003 4771).
+Nuovo testo giusta il n. I dell’O del 19 gen. 2005, in vigore dal 1° feb. 2005
+(RU 2005 677).
+Introdotta dal n. I dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 4771).
 
-Impianti di telecomunicazione. O
+11
 
 784.101.2
 
+Telecomunicazioni
+
 Sezione 5: Disposizioni particolari
+Art. 16a39
+
+Offerta ed immissione in commercio di impianti
+di telecomunicazione che provocano interferenze, come pure
+di sistemi di localizzazione e di sorveglianza impiegati
+dalle autorità per garantire la sicurezza pubblica
+
+1 In deroga all’articolo 6 capoverso 1, i seguenti impianti devono soddisfare soltanto
+
+le esigenze fondamentali di cui all’articolo 7 capoverso 1 lettera a:
+a.
+
+gli impianti di telecomunicazione che provocano interferenze impiegati
+nell’interesse della sicurezza pubblica dalle autorità di polizia e di perseguimento penale;
+
+b.
+
+i sistemi di localizzazione e i sistemi di sorveglianza impiegati dalle autorità
+nell’interesse della sicurezza pubblica.
+
+2 Tali impianti possono essere offerti e consegnati soltanto alle autorità menzionate.
+
+Possono essere esercitati soltanto da queste ultime alle condizioni fissate agli articoli 49–55 dell’ordinanza del 9 marzo 200740 sulla gestione delle frequenze e sulle
+concessioni di radiocomunicazione.
+3 Chi vuole offrire e immettere in commercio questi impianti deve dapprima ottenere
+
+un’autorizzazione dell’UFCOM. Quest’ultimo disciplina le condizioni e gli oneri
+relativi all’autorizzazione.
+4 In caso di mancato rispetto delle condizioni e degli oneri relativi all’autorizzazione, l’UFCOM può ritirare quest’ultima senza indennizzo.
+5 L’UFCOM tiene a disposizione delle autorità di cui al capoverso 1 una lista delle
+
+persone titolari di un’autorizzazione.
 Art. 17
 
 Restrizioni
@@ -727,19 +815,36 @@ Restrizioni
 1 Gli impianti di telecomunicazione di cui all’articolo 16 capoverso 1 lettere b, c, f, i
 
 e j non possono essere né offerti né messi in commercio.
-1bis Gli impianti di telecomunicazione di cui all’articolo 6 capoverso 4 lettera a
-possono essere offerti e consegnati solo alla polizia e alle autorità incaricate
-dell’esecuzione delle pene.35
-1ter Gli impianti di telecomunicazione di cui all’articolo 6 capoverso 4 lettera b pos-
-
-sono essere offerti e consegnati solo alle autorità.36
+1bis e 1ter ...41
 2 Gli impianti riceventi di radiocomunicazione per l’ascolto di trasmissioni di radio-
 
-comunicazione pubbliche ai sensi dell’articolo 179bis del Codice penale37 possono
-essere offerti unicamente a tale scopo.38
-3 …39
+comunicazione pubbliche ai sensi dell’articolo 179bis del Codice penale42 possono
+essere offerti unicamente a tale scopo.43
+3 …44
+
+39
+40
+41
+42
+43
+44
+
+12
+
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6561).
+RS 784.102.1
+Introdotti dal n. I dell’O del 9 mar. 2007 (RU 2007 995). Abrogati dal n. I dell’O del
+31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6561).
+RS 311.0
+Nuovo testo giusta il n. II dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
+(RU 2007 7085).
+Abrogato dal n. I dell’O del 16 apr. 2008, con effetto dal 15 mag. 2008 (RU 2008 1903).
+
+Impianti di telecomunicazione. O
 
 Art. 18
+
+784.101.2
 
 Fiere e dimostrazioni
 
@@ -754,59 +859,65 @@ ottenere il consenso di quest’ultimo.
 3 Chi vuole installare ed esercitare per dimostrazione un impianto di radiocomunica-
 
 zione che non soddisfa le condizioni richieste per la sua immissione in commercio
-deve ottenere la necessaria concessione (art. 37 dell’O del 9 mar. 200740 sulla
-gestione delle frequenze e sulle concessioni di radiocomunicazione).41
-4 Rimane salvo l’articolo 18 dell’ordinanza del 9 aprile 199742 sui prodotti elettrici a
+deve ottenere la necessaria concessione (art. 37 dell’O del 9 mar. 200745 sulla
+gestione delle frequenze e sulle concessioni di radiocomunicazione).46
+4 Rimane salvo l’articolo 18 dell’ordinanza del 9 aprile 199747 sui prodotti elettrici a
 bassa tensione.
 
-Art. 1943
+Art. 1948
 
 Offerta di impianti di radiocomunicazione il cui esercizio è vietato
 
 Chi offre un impianto di radiocomunicazione che non può essere esercitato in Svizzera deve garantire che l’acquirente sia informato del divieto.
 
-35
-36
-37
-38
-39
-40
-41
-42
-43
+Capitolo 3:
+Offerta, immissione in commercio, installazione ed esercizio di impianti
+di telecomunicazione usati49
+Art. 20
 
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 995).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 995).
-RS 311.0
-Nuovo testo giusta il n. II dell’O del 7 dic. 2007 (RU 2007 7085).
-Abrogato dal n. I dell'O del 16 apr. 2008 (RU 2008 1903).
+Offerta e immissione in commercio di impianti di telecomunicazione
+usati50
+
+1 Gli impianti di telecomunicazione usati possono essere offerti e immessi in com-
+
+mercio unicamente se rispettano le disposizioni in vigore al momento in cui erano
+stati offerti o immessi in commercio per la prima volta.51
+2 Gli impianti di telecomunicazione usati, i cui componenti importanti per il funzionamento sono stati modificati, sono soggetti alle stesse disposizioni applicabili agli
+impianti nuovi.
+
+45
+46
+47
+48
+49
+50
+51
+
 RS 784.102.1
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 995).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 995).
 RS 734.26
-Nuovo testo giusta il n. I dell’O del 16 apr. 2008 (RU 2008 1903).
+Nuovo testo giusta il n. I dell’O del 16 apr. 2008, in vigore dal 15 mag. 2008
+(RU 2008 1903).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 995).
+Introdotta dal n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 995).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007 , in vigore dal 1° apr. 2007
+(RU 2007 995).
 
-11
+13
 
 784.101.2
 
 Telecomunicazioni
 
-Capitolo 3:
-Offerta, immissione in commercio, installazione ed esercizio di impianti
-di telecomunicazione usati44
-Art. 20
+3 Chi vuole immettere in commercio un impianto di telecomunicazione usato deve
 
-Offerta e immissione in commercio di impianti di telecomunicazione
-usati45
+trasmettere all’acquirente le informazioni sulle eventuali restrizioni d’utilizzo di cui
+l’impianto era corredato al momento dell’acquisto.52
+4 L’articolo 19 è applicabile per analogia.53
 
-1 Gli impianti di telecomunicazione usati possono essere offerti e immessi in com-
-
-mercio unicamente se rispettano le disposizioni in vigore al momento in cui erano
-stati offerti o immessi in commercio per la prima volta.46
-2 Gli impianti di telecomunicazione usati, i cui componenti importanti per il funzionamento sono stati modificati, sono soggetti alle stesse disposizioni applicabili agli
-impianti nuovi.
-
-Art. 20a47
+Art. 20a54
 
 Installazione ed esercizio di impianti di telecomunicazione usati
 
@@ -836,7 +947,7 @@ d.
 
 se del caso, l’identificatore della categoria d’impianti (art. 5);
 
-e.48 il contrassegno di conformità.
+e.55 il contrassegno di conformità.
 2 Devono
 
 inoltre recare il numero d’identificazione dell’organismo responsabile
@@ -844,27 +955,9 @@ della valutazione della conformità gli impianti di telecomunicazione che non so
 stati oggetto di:
 a.
 
-44
-45
-46
-47
-48
-
-12
-
 una procedura del controllo di fabbricazione interno (allegato II); oppure
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 995).
-Introdotta dal n. I dell’O del 9 mar. 2007 (RU 2007 995).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 995).
-Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 995). Nuovo testo giusta il n. I dell’O
-del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5837).
-Introdotta dal n. I dell’O del 16 apr. 2008 (RU 2008 1903).
-
-Impianti di telecomunicazione. O
 
 b.
-
-784.101.2
 
 una procedura del controllo di fabbricazione interno, più prove specifiche
 (allegato III), per quanto le norme tecniche di cui all’articolo 4 capoverso 2
@@ -879,7 +972,24 @@ può riconoscere numeri d’identificazione esteri o altre indicazioni
 attinenti all’organo responsabile della valutazione della conformità. Tali numeri e
 indicazioni sostituiscono i numeri d’identificazione di cui al capoverso 2.
 
-4bis L’UFCOM determina i contrassegni di conformità.49
+52
+53
+54
+55
+
+14
+
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6561).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6561).
+Introdotto dal n. I dell’O del 9 mar. 2007 (RU 2007 995). Nuovo testo giusta il n. I dell’O
+del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5837).
+Introdotta dal n. I dell’O del 16 apr. 2008, in vigore dal 15 mag. 2008 (RU 2008 1903).
+
+Impianti di telecomunicazione. O
+
+784.101.2
+
+4bis L’UFCOM determina i contrassegni di conformità.56
 5 Le indicazioni di cui ai capoversi 1 e 2 devono essere apposte dal fabbricante, dal
 
 suo mandatario oppure dalla persona responsabile dell’offerta o dell’immissione in
@@ -910,20 +1020,8 @@ una domanda di concessione, a patto che, nell’ambito di una domanda di concess
 in merito agli impianti di telecomunicazione importati su un arco di tempo determinato.
 4 Per quanto attiene agli impianti di telecomunicazione militari, rimane salva l’or-
 
-dinanza del 2 maggio 199050 concernente la protezione delle opere militari.
-
-49
-50
-
-Introdotto dal n. I dell’O del 16 apr. 2008 (RU 2008 1903).
-RS 510.518.1
-
-13
-
-784.101.2
+dinanza del 2 maggio 199057 concernente la protezione delle opere militari.
 Art. 23
-
-Telecomunicazioni
 
 Mezzi di controllo
 
@@ -933,7 +1031,22 @@ Mezzi di controllo
 responsabile dell’offerta o dell’immissione in commercio i documenti e le informazioni necessari per verificare se gli impianti di telecomunicazione sono conformi alle
 disposizioni della presente ordinanza e alle proprie prescrizioni, nonché a esigere la
 consegna gratuita di impianti per esaminarli o farli esaminare da uno dei servizi di
-cui all’articolo 15.51
+cui all’articolo 15.58
+
+56
+57
+58
+
+Introdotto dal n. I dell’O del 16 apr. 2008, in vigore dal 15 mag. 2008 (RU 2008 1903).
+RS 510.518.1
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 995).
+
+15
+
+784.101.2
+
+Telecomunicazioni
 
 2 Durante i controlli, l’utente è tenuto a fornire i documenti in suo possesso relativi
 
@@ -963,9 +1076,9 @@ telecomunicazione rispetta le esigenze richieste;
 
 e.
 
-lo richiede la persona responsabile dell’offerta o dell’immissione in commercio.52
+lo richiede la persona responsabile dell’offerta o dell’immissione in commercio.59
 
-4 …53
+4 …60
 5 I costi legati alle prove sono assunti dalla persona responsabile dell’offerta o del-
 
 l’immissione in commercio:
@@ -981,34 +1094,65 @@ se dalle prove risulta che gli impianti non soddisfano le esigenze.
 
 6 Prima di far esaminare gli impianti da un servizio di cui all’articolo 15, l’UFCOM
 
-sente la persona responsabile dell’offerta o dell’immissione in commercio.54
-Art. 24
+sente la persona responsabile dell’offerta o dell’immissione in commercio.61
+Art. 2462
 
 Misure
 
-1 Se dal controllo o dalla verifica legati alla prova risulta che le disposizioni della
+1 Se dal controllo o dalla verifica eseguiti risulta che le disposizioni della presente
 
-presente ordinanza o le prescrizioni dell’UFCOM sono state disattese, quest’ultimo
+ordinanza o le prescrizioni dell’UFCOM sono state disattese, quest’ultimo, dopo
+aver sentito la persona responsabile dell’offerta, dell’immissione in commercio o
+dell’esercizio, può ordinare le misure previste dall’articolo 33 capoverso 3 LTC. Può
+pubblicare le misure adottate o renderle accessibili mediante procedura di richiamo.
+2 L’articolo 19 capoverso 7 LOTC è applicabile.
 
-51
-52
-53
-54
+59
+60
+61
+62
 
-14
+16
 
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 995).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 995).
-Abrogato dal n. I dell’O del 9 mar. 2007 (RU 2007 995).
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 995).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 995).
+Abrogato dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 995).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 995).
+Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6561).
 
 Impianti di telecomunicazione. O
 
 784.101.2
 
-può, dopo aver sentito la persona responsabile dell’offerta o dell’immissione in
-commercio, ordinare le misure previste dall’articolo 33 capoverso 3 LTC.
-2 Può pubblicare le misure adottate.
+3 L’UFCOM
+
+può informare la popolazione della non-conformità tecnica di un
+impianto di telecomunicazione, in particolare quando non è possibile identificare
+tutti i responsabili dell’immissione in commercio o se questi ultimi sono troppo
+numerosi. A tal fine pubblica le seguenti informazioni in Internet o in un’altra
+forma:
+a.
+
+le misure adottate;
+
+b.
+
+l’uso cui l’impianto di telecomunicazione è destinato;
+
+c.
+
+il contrassegno e altre informazioni che ne permettono l’identificazione,
+come il fabbricante, il marchio e il tipo;
+
+d.
+
+fotografie dell’impianto di telecomunicazione e del suo imballaggio;
+
+e.
+
+la data della decisione di non conformità.
 
 Art. 25
 
@@ -1022,61 +1166,60 @@ adottare le misure previste dall’articolo 34 LTC.
 
 Capitolo 6: Disposizioni transitorie
 Sezione 1: Impianti di telecomunicazione
-Art. 2655
+Art. 2663
 1 Fatte
 
 salve modifiche sostanziali delle norme tecniche applicabili, i seguenti
 impianti di telecomunicazione usati possono ancora essere offerti e immessi in
 commercio:
+
+63
+64
+65
+66
+67
+
 a.
 
 gli impianti di telecomunicazione omologati secondo l’ordinanza del
-25 marzo 199256 sugli impianti d’utente;
+25 marzo 199264 sugli impianti d’utente;
 
 b.
 
 gli impianti di diffusione e di ridiffusione approvati dall’Azienda delle
-PTT57 secondo l’ordinanza del 16 marzo 199258 sulla radiotelevisione;
+PTT65 secondo l’ordinanza del 16 marzo 199266 sulla radiotelevisione;
 
 c.
 
-gli impianti di telecomunicazione omologati secondo l’ordinanza del 6 ottobre 199759 sugli impianti di telecomunicazione;
+gli impianti di telecomunicazione omologati secondo l’ordinanza del 6 ottobre 199767 sugli impianti di telecomunicazione;
 
 d.
 
 gli impianti di telecomunicazione conformi alle esigenze fondamentali di cui
-all’articolo 5 della Direttiva 98/13/CE del Parlamento europeo e del Consiglio, del 12 febbraio 199860, relativa alle apparecchiature terminali di telecomunicazione e alle apparecchiature di stazioni terrestri di comunicazione
-via satellite, incluso il reciproco riconoscimento della loro conformità e che
-sono stati oggetto di una procedura di valutazione della conformità prima del
-1° maggio 2000.
+all’articolo 5 della Direttiva 98/13/CE del Parlamento europeo e del Consi-
 
-2 Gli impianti di telecomunicazione che cumulativamente soddisfano le condizioni
-
-seguenti possono ancora essere installati ed esercitati senza essere sottoposti a una
-procedura di valutazione della conformità se:
-
-55
-56
-57
-58
-59
-60
-
-Nuovo testo giusta il n. I dell’O del 9 mar. 2007 (RU 2007 995).
+Nuovo testo giusta il n. I dell’O del 9 mar. 2007, in vigore dal 1° apr. 2007
+(RU 2007 995).
 [RU 1992 901, 1993 2551, 1995 5241. RU 1997 2853 art. 34 cpv. 1]
 Attualmente «Swisscom SA»
 [RU 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 n. I 67, 1997 152.
 RU 1997 2903 art. 57]
 [RU 1997 2853, 1999 370, 2000 1058 3012. RU 2002 2068 art. 32]
-GU L 74 del 12.3.1998, pag. 1. Il testo della direttiva è ottenibile presso l’Ufficio federale
-delle comunicazioni, 44, Rue de l’Avenir, casella postale, 2501 Bienne.
 
-15
+17
 
 784.101.2
 
 Telecomunicazioni
 
+glio, del 12 febbraio 199868, relativa alle apparecchiature terminali di telecomunicazione e alle apparecchiature di stazioni terrestri di comunicazione
+via satellite, incluso il reciproco riconoscimento della loro conformità e che
+sono stati oggetto di una procedura di valutazione della conformità prima del
+1° maggio 2000.
+2 Gli impianti di telecomunicazione che cumulativamente soddisfano le condizioni
+
+seguenti possono ancora essere installati ed esercitati senza essere sottoposti a una
+procedura di valutazione della conformità se:
 a.
 
 non erano soggetti all’ordinanza del 25 marzo 1992 sugli impianti d’utente;
@@ -1107,13 +1250,30 @@ conformità prima del 1° maggio 2001, possono continuare a essere installati ed
 esercitati senza essere sottoposti a una procedura di valutazione della conformità.
 Essi non possono essere offerti né immessi in commercio senza essere oggetto di
 una procedura di valutazione della conformità.
-7 Gli impianti di telecomunicazione sprovvisti di contrassegno di conformità ai sensi
+7 ...69
+8 Le dichiarazioni di conformità possono essere rilasciate senza rimando alla pre-
 
-dell’articolo 21 capoverso 1 lettera e possono essere ancora offerti e immessi in
-commercio fino al 30 aprile 2009.61
+sente ordinanza o ad un atto legislativo riconosciuto nell’ambito di un accordo
+internazionale (art. 10a lett. c) fino al 30 giugno 2013.70
 
-Sezione 2:62 …
-Art. 27 a 29
+68
+69
+70
+
+18
+
+GU L 74 del 12.3.1998, pag. 1. Il testo della direttiva è ottenibile presso l’Ufficio federale
+delle comunicazioni, 44, Rue de l’Avenir, casella postale, 2501 Bienne.
+Introdotto dal n. I dell’O del 16 apr. 2008 (RU 2008 1903). Abrogato dal n. I dell’O del
+31 ott. 2012, con effetto dal 1° gen. 2013 (RU 2012 6561).
+Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6561).
+
+Impianti di telecomunicazione. O
+
+784.101.2
+
+Sezione 2: …
+Art. 27 a 2971
 
 Sezione 3: Valutazione della conformità da parte dell’UFCOM
 Art. 30
@@ -1124,19 +1284,6 @@ procedure del controllo di fabbricazione interno, più prove specifiche (allegat
 del dossier tecnico di fabbricazione (allegato IV) e della garanzia qualità totale
 (allegato V). Esso regola le modalità transitorie in collaborazione con il Segretariato
 di stato dell’economia.
-
-61
-62
-
-16
-
-Introdotto dal n. I dell’O del 16 apr. 2008 (RU 2008 1903).
-Abrogata dal n. I dell’O del 9 mar. 2007 (RU 2007 995).
-
-Impianti di telecomunicazione. O
-
-784.101.2
-
 2 L’UFCOM rilascia un certificato di garanzia qualità totale (allegato V) se il richie-
 
 dente prova che:
@@ -1162,18 +1309,20 @@ Art. 32
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 6 ottobre 199763 sugli impianti di telecomunicazione è abrogata.
+L’ordinanza del 6 ottobre 199772 sugli impianti di telecomunicazione è abrogata.
 Art. 33
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1o luglio 2002.
 
-63
+71
+72
 
+Abrogati dal n. I dell’O del 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 995).
 [RU 1997 2853, 1999 370, 2000 1058 3012]
 
-17
+19
 
 784.101.2
 
@@ -1199,7 +1348,7 @@ Allegato V
 
 Procedura della garanzia qualità totale
 
-18
+20
 
 Impianti di telecomunicazione. O
 
@@ -1231,13 +1380,13 @@ Il fabbricante adotta tutte le misure necessarie affinché il processo di fabbri
 documentazione tecnica di cui all’articolo 12 capoverso 2 e alle esigenze
 dell’ordinanza ad essi applicabili.
 
-19
+21
 
 784.101.2
 
 Telecomunicazioni
 
-Allegato III64
+Allegato III73
 (art. 13, 21 e 30)
 
 Procedura del controllo di fabbricazione interno,
@@ -1261,11 +1410,11 @@ Il fabbricante o il suo mandatario con sede in Svizzera o la persona responsabil
 dichiara che le prove sono state effettuate e che l’impianto di telecomunicazione soddisfa le esigenze fondamentali; nel corso del processo di fabbricazione egli appone il numero di identificazione dell’organismo di valutazione
 della conformità.
 
-64
+73
 
-20
+22
 
-Aggiornato dal n. II dell’O del 5 dic. 2003 (RU 2003 4771).
+Aggiornato dal n. II dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 4771).
 
 Impianti di telecomunicazione. O
 
@@ -1308,13 +1457,13 @@ LTC.
 Il fabbricante, il suo mandatario con sede in Svizzera o la persona responsabile per 1’immissione in commercio dell’impianto di telecomunicazione tiene il dossier a disposizione delle autorità nazionali competenti, a fini ispettivi, per almeno dieci anni dalla data di fabbricazione dell’ultimo impianto di
 telecomunicazione.
 
-21
+23
 
 784.101.2
 
 Telecomunicazioni
 
-Allegato V65
+Allegato V74
 (art. 13, 14 e 30)
 
 Procedura della garanzia qualità totale
@@ -1361,11 +1510,11 @@ degli interventi sistematici che verranno applicati alla progettazione
 degli impianti di telecomunicazione appartenenti alla categoria
 d’impianti in questione,
 
-65
+74
 
-22
+24
 
-Aggiornato dal n. II dell’O del 5 dic. 2003 (RU 2003 4771).
+Aggiornato dal n. II dell’O del 5 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 4771).
 
 Impianti di telecomunicazione. O
 
@@ -1394,7 +1543,7 @@ del sistema qualità.
 
 L’organismo di valutazione della conformità valuta il sistema garanzia qualità per determinare se soddisfa le esigenze di cui al punto 3.2. Esso presume
 la conformità a tali esigenze dei sistemi garanzia qualità che soddisfano la
-norma corrispondente66.
+norma corrispondente75.
 L’organismo di valutazione della conformità esamina in particolare se il
 sistema controllo garanzia qualità garantisce la conformità degli impianti di
 telecomunicazione alle esigenze dell’ordinanza alla luce della pertinente
@@ -1420,12 +1569,12 @@ decide se il sistema garanzia qualità modificato continua a soddisfare le esige
 L’organismo di valutazione della conformità comunica la sua decisione al
 fabbricante. La notifica deve contenere le conclusioni dell’esame e la motivazione circostanziata della decisione.
 
-66
+75
 
 Questa norma (EN ISO 9001) sarà completata in modo da tener conto della specificità
 degli impianti di telecomunicazione.
 
-23
+25
 
 784.101.2
 
@@ -1490,4 +1639,4 @@ riferimenti agli impianti di telecomunicazione in questione.
 La documentazione e la corrispondenza concernenti le procedure di garanzia
 qualità totale devono essere redatte in una delle lingue ufficiali della Confederazione o in inglese.
 
-24
+26
