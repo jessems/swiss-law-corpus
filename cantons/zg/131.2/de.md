@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2010-07-03"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.2/versions/730/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.2/versions/1094/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Wahl- und Abstimmungsgesetz
 
 (Wahl- und Abstimmungsverordnung, WAV)
 
-Vom 29. April 2008 (Stand 3. Juli 2010)
+Vom 29. April 2008 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -31,8 +31,8 @@ beschliesst:
 
 <sup>1</sup> Einen politischen Wohnsitz, der nicht dem zivilrechtlichen entspricht, können insbesondere haben:
 
-- a) Bevormundete,
-- b) Wochenaufenthalterinnen und Wochenaufenthalter
+- a) \* Unter umfassender Beistandschaft stehende Personen,
+- b) \* Wochenaufenthalterinnen und Wochenaufenthalter,
 - c) Verheiratete und in eingetragener Partnerschaft lebende Personen, die sich im Einverständnis der Partnerin oder des Partners, auf richterliche Anordnung oder aufgrund unmittelbarer gesetzlicher Befugnis mit der Absicht dauernden Verbleibens ausserhalb des gemeinsamen Haushalts aufhalten.
 
 <sup>2</sup> Die Vorschriften über die politischen Rechte der Auslandschweizerinnen und -schweizer[^2] bleiben vorbehalten.
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### § 5 Meldepflichten
 
-<sup>1</sup> Die zuständigen Behörden melden Entmündigungen wegen Geisteskrankheit oder Geistesschwäche (Art. 369 ZGB) oder deren Aufhebung sowie Amtsunfähigkeitserklärungen (Art. 51 StGB) nach Eintritt der Rechtskraft den Stimmregisterführerinnen und -führern der zuständigen Gemeinde.
+<sup>1</sup> Die zuständige Behörde meldet die Errichtung einer umfassenden Beistandschaft (Art. 398 ZGB) oder deren Aufhebung nach Eintritt der Rechtskraft den Stimmregisterführerinnen und -führern der zuständigen Gemeinde. \*
 
 <sup>2</sup> Die Stimmregisterführerinnen und -führer melden Personen, die vom Stimmrecht ausgeschlossen sind und aus der Gemeinde ausziehen, der zuständigen Behörde.
 
@@ -410,12 +410,18 @@ GS 29, 707
 |---|---|---|---|---|
 | 29.04.2008 | 01.07.2008 | Erlass | Erstfassung | GS 29, 707 |
 | 29.06.2010 | 03.07.2010 | § 41 Abs. 2 | geändert | GS 30, 519 |
+| 27.11.2012 | 01.01.2013 | § 1 Abs. 1, a) | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 1 Abs. 1, b) | geändert | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 5 Abs. 1 | geändert | GS 31, 687 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.04.2008 | 01.07.2008 | Erstfassung | GS 29, 707 |
+| § 1 Abs. 1, a) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 1 Abs. 1, b) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 5 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 41 Abs. 2 | 29.06.2010 | 03.07.2010 | geändert | GS 30, 519 |
 
 [^1]: BGS 131.1
