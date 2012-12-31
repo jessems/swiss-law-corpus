@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "331.5"
 title: "Verordnung über das automatisierte Strafregister"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128153/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/128155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22857"
 format: "pdf"
 ---
@@ -20,26 +20,23 @@ Der Regierungsrat,
 gestützt auf die Art. 359 ff. des Strafgesetzbuches3 und die Verordnung
 des Bundesrates über das automatisierte Strafregister vom 1. Dezember 19995,
 beschliesst:
+
 I. Kantonale Koordinationsstelle
 § 1. Das Amt für Justizvollzug betreibt die kantonale Koordina- Unterstellung
 tionsstelle für das automatisierte Strafregister gemäss Art. 360bis des
 Strafgesetzbuches3.
-§ 2. 1 Die kantonale Koordinationsstelle
+§ 2. 1 Die kantonale Koordinationsstelle10
 Aufgaben
-– erfüllt die Aufgaben gemäss Art. 6 Abs. 1 der Verordnung des Bundesrates über das automatisierte Strafregister (Bundesverordnung)5,
-– trägt die Entscheide des Amtes für Justizvollzug im automatisierten Strafregister ein und nimmt für dieses die Abfragen vor,
-– erstellt Auszüge aus dem automatisierten Strafregister für die Vormundschaftsbehörden und die Bezirksräte in Vormundschaftsfällen und für den fürsorgerischen Freiheitsentzug,
-– nimmt für die Statthalter und die dazu berechtigten Verwaltungsbehörden die Eintragungen im automatisierten Strafregister vor
+a. erfüllt die Aufgaben gemäss Art. 6 Abs. 1 der Verordnung des Bundesrates über das automatisierte Strafregister (Bundesverordnung)5,
+b. trägt die Entscheide des Amtes für Justizvollzug im automatisierten Strafregister ein und nimmt für dieses die Abfragen vor,
+c. erstellt Auszüge aus dem automatisierten Strafregister für die Kindes- und Erwachsenenschutzbehörden in Fällen des Kindes- und
+Erwachsenenschutzes und für die fürsorgerische Unterbringung,
+d. nimmt für die Statthalter und die dazu berechtigten Verwaltungsbehörden die Eintragungen im automatisierten Strafregister vor
 und erstellt die von diesen angeforderten Auszüge aus dem Register.
 2 Die kantonale Koordinationsstelle kann auch für kantonale Stellen, die zum direkten Verkehr mit dem automatisierten Strafregister
 berechtigt sind, gegen Vergütung des Aufwandes Abfragen und Eintragungen vornehmen.7
 
-II. Verkehr mit dem automatisierten Strafregister
-§ 3. 1 Die Gerichte, die Staatsanwaltschaften und die Jugend- Grundsatz
-anwaltschaften tragen Verurteilungen und nachträgliche Entscheide
-selbst im automatisierten Strafregister ein und nehmen Abfragen im
-Rahmen von Strafverfahren selbst vor.8
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -47,8 +44,14 @@ Rahmen von Strafverfahren selbst vor.8
 
 Verordnung über das automatisierte Strafregister
 
-2 Die Gerichte nehmen in Vormundschaftsfällen und solchen des
-fürsorgerischen Freiheitsentzuges Abfragen im automatisierten Strafregister selbst vor.
+II. Verkehr mit dem automatisierten Strafregister
+Grundsatz
+
+§ 3. 1 Die Gerichte, die Staatsanwaltschaften und die Jugendanwaltschaften tragen Verurteilungen und nachträgliche Entscheide
+selbst im automatisierten Strafregister ein und nehmen Abfragen im
+Rahmen von Strafverfahren selbst vor.8
+2 Die Gerichte nehmen in Fällen des Kindes- und Erwachsenenschutzes und solchen der fürsorgerischen Unterbringung Abfragen im
+automatisierten Strafregister selbst vor.10
 3 Die Kantonspolizei, das kantonale Migrationsamt, die Abteilung
 Bürgerrecht des Gemeindeamtes und das Strassenverkehrsamt nehmen
 Abfragen im automatisierten Strafregister selbst vor, wenn sie Aufgaben gemäss Art. 359 Abs. 2 lit. d, e, f, g und h des Strafgesetzbuches3
@@ -75,20 +78,11 @@ Eintragungen
 1. Umfang,
 Inhalt und Form
 
-§ 6. 1 Die Gerichte und Amtsstellen, für die die kantonale Koordinationsstelle Eintragungen im automatisierten Strafregister vornimmt, übermitteln dieser alle gemäss Art. 9 der Bundesverordnung5
-einzutragenden Entscheide mit den gemäss Art. 16 der Verordnung5
-erforderlichen Angaben.
-2 Die Direktion der Justiz und des Innern kann dafür die Verwendung der von der Koordinationsstelle zur Verfügung gestellten
-Formulare vorschreiben und generell oder für bestimmte Stellen die
-Übermittlung in elektronischer Form zulassen und die zu verwendenden Übermittlungsprotokolle vorschreiben. Auf diese Übermittlung
-ist die Informatiksicherheitsverordnung2 anwendbar.
-
-2. Frist
-
-§ 7. Die für die Eintragung im automatisierten Strafregister
-erforderlichen Mitteilungen sind der kantonalen Koordinationsstelle
-innert sieben Tagen nach Eintritt der Rechtskraft des Urteiles oder
-nachträglichen Entscheides zuzustellen.
+§ 6. 1 Die Gerichte und Amtsstellen, für die die kantonale Koordinationsstelle Eintragungen im automatisierten Strafregister vornimmt,
+übermitteln dieser alle gemäss Art. 9 der Bundesverordnung5 einzutragenden Entscheide mit den gemäss Art. 16 der Verordnung5 erforderlichen Angaben.
+2 Die Direktion der Justiz und des Innern kann dafür die Verwendung der von der Koordinationsstelle zur Verfügung gestellten Formulare vorschreiben und generell oder für bestimmte Stellen die Übermittlung in elektronischer Form zulassen und die zu verwendenden
+Übermittlungsprotokolle vorschreiben. Auf diese Übermittlung ist die
+Informatiksicherheitsverordnung2 anwendbar.
 
 2
 
@@ -96,6 +90,10 @@ Verordnung über das automatisierte Strafregister
 
 331.5
 
+§ 7. Die für die Eintragung im automatisierten Strafregister 2. Frist
+erforderlichen Mitteilungen sind der kantonalen Koordinationsstelle
+innert sieben Tagen nach Eintritt der Rechtskraft des Urteiles oder
+nachträglichen Entscheides zuzustellen.
 § 8. 1 Gerichte und Amtsstellen, für die die kantonale Koordina- Abfragen
 tionsstelle Abfragen im automatisierten Strafregister vornimmt, übermitteln dieser die dafür erforderlichen Angaben schriftlich.
 2 Die Direktion der Justiz und des Innern kann generell oder für
@@ -124,6 +122,15 @@ V. Schlussbestimmungen
 sierten Strafregister selbst vornehmen, für eine Dauer von höchstens
 einem Jahr ab Inkrafttreten dieser Verordnung dazu ermächtigen, dies
 auf dem Weg über die kantonale Koordinationsstelle zu tun.
+
+1. 1. 13 - 79
+
+3
+
+331.5
+
+Verordnung über das automatisierte Strafregister
+
 § 12. Diese Verordnung tritt am 1. Januar 2000 in Kraft. Die Verordnung über das kantonale Strafregister vom 12. März 1975 wird auf
 diesen Zeitpunkt aufgehoben.
 
@@ -134,25 +141,15 @@ LS 170.8.
 3 SR 311.0.
 4 SR 321.0.
 5 SR 331.
-2
-
-1. 1. 11 - 71
-
-3
-
-331.5
-
-6
-
-Verordnung über das automatisierte Strafregister
-
-Fassung gemäss RRB vom 14. Mai 2003 (OS 58, 108). In Kraft seit 1. Juni 2003.
-Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 376). In Kraft seit
+6 Fassung gemäss RRB vom 14. Mai 2003 (OS 58, 108). In Kraft seit 1. Juni 2003.
+7 Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 376). In Kraft seit
 1. Januar 2004.
 8 Fassung gemäss RRB vom 8. Dezember 2004 (OS 59, 469). In Kraft seit
 1. Januar 2005.
 9 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 797; ABl 2010, 2429).
 In Kraft seit 1. Januar 2011.
-7
+10 Fassung gemäss RRB vom 7. November 2012 (OS 67, 605; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
+2
 
 4
