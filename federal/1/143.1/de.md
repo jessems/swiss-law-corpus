@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/441"
 title: "Bundesgesetz vom 22. Juni 2001 über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG)"
 short: "AwG"
 lang: "de"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20120301-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/441/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-441-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 143.1
 
 (Ausweisgesetz, AwG)
-vom 22. Juni 2001 (Stand am 1. März 2012)
+vom 22. Juni 2001 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 38 Absatz 1 der Bundesverfassung1,
@@ -129,9 +129,6 @@ Signatur- und Verschlüsselungsfunktionen enthalten.8
 
 Künstler- oder Partnerschaftsnamen sowie Angaben über besondere Kennzeichen
 wie Behinderungen, Prothesen oder Implantate enthalten.9
-5 Auf Verlangen kann der Ausweis für unmündige Personen die Namen der gesetz-
-
-lichen Vertretung enthalten.
 
 5
 
@@ -168,7 +165,10 @@ BBl 2007 5159).
 
 Ausweisgesetz
 
-Art. 2a10
+5 Auf Verlangen kann der Ausweis für minderjährige10 Personen die Namen des
+gesetzlichen Vertreters11 enthalten.
+
+Art. 2a12
 
 Sicherheit und Auslesen des Datenchips
 
@@ -190,26 +190,36 @@ Gültigkeitsdauer
 Ausweise sind befristet gültig. Der Bundesrat regelt ihre Gültigkeitsdauer.
 
 2. Abschnitt:
-Ausstellung, Ausfertigung, Entzug und Verlust des Ausweises11
+Ausstellung, Ausfertigung, Entzug und Verlust des Ausweises13
 Art. 4
 
 Ausstellende Behörde
 
-1 Ausweise werden im Inland von den Stellen ausgestellt, welche die Kantone be-
+1 Ausweise
 
-zeichnen. Der Bundesrat kann weitere Stellen bezeichnen. Verfügt ein Kanton über
-mehrere ausstellende Behörden, so bestimmt er eine für die Ausstellung von Ausweisen verantwortliche Stelle.12
+werden im Inland von den Stellen ausgestellt, welche die Kantone
+bezeichnen. Der Bundesrat kann weitere Stellen bezeichnen. Verfügt ein Kanton
+über mehrere ausstellende Behörden, so bestimmt er eine für die Ausstellung von
+Ausweisen verantwortliche Stelle.14
+
 2 Ausweise werden im Ausland von den Stellen ausgestellt, welche der Bundesrat
 
 bezeichnet.
 3 Der Bundesrat regelt die örtlichen und sachlichen Zuständigkeiten.
-
 10
 
 11
 
 12
 
+13
+
+14
+
+Ausdruck gemäss Anhang Ziff. 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Anhang Ziff. 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und
 die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die
 biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521;
@@ -229,7 +239,7 @@ BBl 2007 5159).
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Art. 4a13
+Art. 4a15
 
 Antrag auf Identitätskarte bei der Wohnsitzgemeinde
 
@@ -242,42 +252,45 @@ Anträge ist.
 2 Der Bundesrat kann den Kantonen die Befugnis einräumen, die Wohnsitzgemein-
 
 den zu ermächtigen, auch Anträge für andere Typen von Identitätskarten entgegenzunehmen.
-Art. 514
+Art. 516
 
 Antrag auf Ausstellung
 
 1 Wer einen Ausweis erhalten will, muss in der Schweiz bei der vom Wohnsitz-
 
 kanton bezeichneten Stelle oder bei der schweizerischen Vertretung im Ausland
-persönlich vorsprechen, um den Antrag auf Ausstellung eines Ausweises einzureichen. Unmündige und entmündigte Personen benötigen die schriftliche Einwilligung
-ihrer gesetzlichen Vertretung.
+persönlich vorsprechen, um den Antrag auf Ausstellung eines Ausweises einzureichen. Minderjährige und Personen unter umfassender Beistandschaft17 benötigen die
+schriftliche Einwilligung ihres gesetzlichen Vertreters.
 2 Der Bundesrat erlässt Bestimmungen zum Antrags- und Ausstellungsverfahren,
 
 namentlich betreffend:
 a.
 
-die für die Ausstellung von Ausweisen zu verwendenden Daten und die Datenquellen;
+die für die Ausstellung von Ausweisen zu verwendenden Daten und die
+Datenquellen;
 
-b.15 die Anforderungen an die ausstellenden Behörden und, was die Beantragung
+b.18 die Anforderungen an die ausstellenden Behörden und, was die Beantragung
 von Identitätskarten betrifft, die Anforderungen an die Wohnsitzgemeinden;
 c.
 
 die technische Infrastruktur;
 
-d.16 die Art und Weise, wie Wohnsitzgemeinden Anträge für Identitätskarten
+d.19 die Art und Weise, wie Wohnsitzgemeinden Anträge für Identitätskarten
 entgegennehmen, bearbeiten und weiterleiten.
 3 Der Bundesrat kann unter Berücksichtigung der internationalen Vorgaben und der
 
 technischen Möglichkeiten Ausnahmen von der persönlichen Erscheinungspflicht
 vorsehen.
 
-13
-
-14
-
 15
 
 16
+
+17
+
+18
+
+19
 
 4
 
@@ -287,6 +300,8 @@ Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung un
 die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die
 biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521;
 BBl 2007 5159).
+Ausdruck gemäss Anhang Ziff. 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+Diese Änd. wurde im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Bezug nicht biometrischer Identitätskarten bei der Wohnsitzgemeinde), in Kraft seit 1. März 2012 (AS 2011 5003;
 BBl 2011 2277 2291).
 Eingefügt durch Ziff. I des BG vom 17. Juni 2011 (Bezug nicht biometrischer Identitätskarten bei der Wohnsitzgemeinde), in Kraft seit 1. März 2012 (AS 2011 5003;
@@ -303,14 +318,14 @@ Entscheid
 1 Die Wohnsitzgemeinden prüfen die Anträge für Identitätskarten, einschliesslich
 
 der geltend gemachten Identität, und leiten diese an die ausstellende Behörde des
-Kantons weiter.17
+Kantons weiter.20
 1bis Die ausstellende Behörde prüft, ob die Angaben auf den bei ihr eingegangenen
 und von ihr entgegengenommenen Anträgen korrekt und vollständig sind, und
-überprüft die geltend gemachte Identität.18
+überprüft die geltend gemachte Identität.21
 2 Die ausstellende Behörde entscheidet über den Antrag. Stimmt sie der Ausstellung
 
 des Ausweises zu, so gibt sie der mit der Ausfertigung betrauten Stelle den Auftrag
-zur Ausweisausfertigung. Sie übermittelt ihr die notwendigen Daten.19
+zur Ausweisausfertigung. Sie übermittelt ihr die notwendigen Daten.22
 3 Die Ausstellung eines Ausweises wird verweigert, wenn:
 
 a.
@@ -327,23 +342,23 @@ die antragstellende Person bei einer Schweizer Strafverfolgungs- oder Strafvollz
 Ausstellung eines Ausweises wird im Einvernehmen mit der zuständigen
 Behörde verweigert, wenn die antragstellende Person wegen eines Verbrechens oder
 Vergehens im automatisierten Polizeifahndungssystem RIPOL zur Verhaftung
-ausgeschrieben ist.20
+ausgeschrieben ist.23
 
 5 Die Ausstellung eines Ausweises wird verweigert, wenn die antragstellende Person
 
 im Ausland ein Gesuch stellt und im Ausland wegen einer Straftat verfolgt wird oder
 verurteilt worden ist, die nach schweizerischem Recht ein Verbrechen oder Vergehen darstellt, und wenn Gründe zur Annahme bestehen, dass sie sich der Strafverfolgung oder dem Strafvollzug entziehen will. Von der Verweigerung ist abzusehen,
 wenn die angedrohte Sanktion zu einem Ergebnis führen würde, das mit dem
-schweizerischen Ordre public unvereinbar ist.21
-
-17
-
-18
-
-19
+schweizerischen Ordre public unvereinbar ist.24
 
 20
+
 21
+
+22
+
+23
+24
 
 Fassung gemäss Ziff. I des BG vom 17. Juni 2011 (Bezug nicht biometrischer Identitätskarten bei der Wohnsitzgemeinde), in Kraft seit 1. März 2012 (AS 2011 5003;
 BBl 2011 2277 2291).
@@ -365,7 +380,7 @@ BBl 2007 5159).
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Art. 6a22
+Art. 6a25
 
 Ausfertigungsstellen, Generalunternehmer, Dienstleistungserbringer
 und Lieferanten
@@ -394,7 +409,7 @@ d.
 oder eines anderen vergleichbaren Organs, Mitglieder der Geschäftsleitung und
 andere Personen, die einen massgebenden Einfluss auf die Unternehmung oder die
 Ausweisproduktion haben oder haben können, müssen über einen guten Ruf verfügen. Es können Sicherheitsüberprüfungen im Sinne von Artikel 6 der Verordnung
-vom 19. Dezember 200123 über die Personensicherheitsprüfungen durchgeführt
+vom 19. Dezember 200126 über die Personensicherheitsprüfungen durchgeführt
 werden.
 3 Die notwendigen Unterlagen zur Überprüfung der in den Absätzen 1 und 2 ge-
 
@@ -408,22 +423,19 @@ für die Ausweisherstellung sind.
 5 Der Bundesrat legt die weiteren Anforderungen an die Ausfertigungsstellen, die
 
 Generalunternehmer, die Dienstleistungserbringer und die Lieferanten fest.
-Art. 6b24
+Art. 6b27
 
 Aufgaben des Bundesamtes für Polizei
 
 Neben den weiteren in diesem Gesetz und den Ausführungsbestimmungen genannten Aufgaben nimmt das Bundesamt für Polizei folgende Aufgaben wahr:
-a.
 
-22
+25
 
-23
+26
 
-24
+27
 
 6
-
-Es überwacht die Einhaltung der Vorschriften gemäss Artikel 6a.
 
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und
 die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die
@@ -441,6 +453,10 @@ BBl 2007 5159).
 
 Ausweisgesetz
 
+a.
+
+Es überwacht die Einhaltung der Vorschriften gemäss Artikel 6a.
+
 b.
 
 Es erteilt, Geheimhaltungs- und Datenschutzinteressen vorbehalten, Auskünfte und Anweisungen betreffend Schweizer Ausweise an in- und ausländische Stellen.
@@ -451,7 +467,8 @@ Es erteilt, Geheimhaltungs- und Datenschutzinteressen vorbehalten, Auskünfte be
 
 d.
 
-Es erteilt Auskünfte und Anweisungen an die Ausfertigungsstellen und Generalunternehmer und überwacht die Einhaltung der Spezifikationen.
+Es erteilt Auskünfte und Anweisungen an die Ausfertigungsstellen und
+Generalunternehmer und überwacht die Einhaltung der Spezifikationen.
 
 e.
 
@@ -486,7 +503,7 @@ c.
 
 er falsche oder nicht amtliche Eintragungen enthält oder anderweitig abgeändert worden ist.
 
-2 Ein Ausweis kann von der zuständigen Stelle des Bundes25 nach Rücksprache mit
+2 Ein Ausweis kann von der zuständigen Stelle des Bundes28 nach Rücksprache mit
 der zuständigen Strafverfolgungs- oder Strafvollzugsbehörde entzogen oder für
 ungültig erklärt werden, wenn seine Inhaberin oder sein Inhaber sich im Ausland
 befindet und:
@@ -500,7 +517,7 @@ b.
 von einem schweizerischen Gericht rechtskräftig verurteilt worden und die
 Strafe oder Massnahme weder verjährt noch verbüsst ist.
 
-Art. 826
+Art. 829
 
 Verlust
 
@@ -508,8 +525,8 @@ Jeder Verlust eines Ausweises ist der Polizei anzuzeigen. Diese gibt den Verlust
 das automatisierte Polizeifahndungssystem RIPOL ein. RIPOL übermittelt die
 Verlustanzeige automatisch an das Informationssystem nach Artikel 11.
 
-25
-26
+28
+29
 
 Zurzeit Bundesamt für Polizei
 Fassung gemäss Anhang 1 Ziff. 3 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
@@ -528,14 +545,14 @@ Gebühr
 nen und die Höhe der Gebühren.
 2 Die Höhe der durch den Bundesrat festgelegten Gebühren muss familienfreundlich
 
-sein.27
+sein.30
 
 3. Abschnitt: Datenbearbeitung
 Art. 10
 
 Grundsatz
 
-Die Datenbearbeitung im Rahmen dieses Gesetzes richtet sich nach dem Bundesgesetz vom 19. Juni 199228 über den Datenschutz.
+Die Datenbearbeitung im Rahmen dieses Gesetzes richtet sich nach dem Bundesgesetz vom 19. Juni 199231 über den Datenschutz.
 Art. 11
 
 Informationssystem
@@ -543,15 +560,15 @@ Informationssystem
 1 Das Bundesamt für Polizei führt ein Informationssystem. Es enthält die im Aus-
 
 weis aufgeführten und gespeicherten Daten einer Person und zusätzlich folgende
-Daten:29
-a.30 die ausstellende Behörde sowie die Ausfertigungsstelle;
-
-27
-
-28
-29
+Daten:32
+a.33 die ausstellende Behörde sowie die Ausfertigungsstelle;
 
 30
+
+31
+32
+
+33
 
 8
 
@@ -578,11 +595,13 @@ oder Verlust des Ausweises;
 
 g.
 
-Einträge über Schutzmassnahmen für unmündige oder entmündigte Personen, die sich auf die Ausstellung von Ausweisen beziehen;
+Einträge über Schutzmassnahmen für Minderjährige und Personen unter
+umfassender Beistandschaft, die sich auf die Ausstellung von Ausweisen
+beziehen;
 
 h.
 
-Unterschrift/en der gesetzlichen Vertretung bei Ausweisen für unmündige
+Unterschrift/en des gesetzlichen Vertreters bei Ausweisen für minderjährige
 Personen;
 
 Eingefügt durch Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und
@@ -611,13 +630,13 @@ behördlichen Beschluss;
 j.
 
 Besonderheiten von Ausweisen, deren Inhaberinnen und Inhaber nach dem
-Wiener Übereinkommen vom 18. April 196131 über diplomatische Beziehungen oder nach dem Wiener Übereinkommen vom 24. April 196332 über
+Wiener Übereinkommen vom 18. April 196134 über diplomatische Beziehungen oder nach dem Wiener Übereinkommen vom 24. April 196335 über
 konsularische Beziehungen Vorrechte und Immunitäten besitzen.
 
 2 Die Datenbearbeitung dient der Ausstellung von Ausweisen, der Verhinderung
 
-einer unberechtigten Ausstellung eines Ausweises sowie der Verhinderung missbräuchlicher Verwendung.33
-Art. 1234
+einer unberechtigten Ausstellung eines Ausweises sowie der Verhinderung missbräuchlicher Verwendung.36
+Art. 1237
 
 Datenbearbeitung und Datenbekanntgabe
 
@@ -639,6 +658,13 @@ die Ausfertigungsstellen.
 2 Folgende Behörden oder Stellen können zur Erfüllung ihrer gesetzlichen Aufgaben
 
 Daten im Abrufverfahren abfragen:
+
+34
+35
+36
+
+37
+
 a.
 
 das Bundesamt für Polizei;
@@ -664,16 +690,6 @@ f.
 die für aus dem Ausland eingehende Anfragen zur Identitätsabklärung als
 zuständig bezeichnete Polizeistelle des Bundes, ausschliesslich zur Identitätsabklärung.
 
-3 Zur Identifikation von Opfern von Unfällen, Naturkatastrophen und Gewalttaten
-
-sowie von vermissten Personen dürfen Daten aus dem Informationssystem weitergegeben werden. Auskünfte an weitere Behörden richten sich nach den Grundsätzen
-der Amtshilfe.
-31
-32
-33
-
-34
-
 SR 0.191.01
 SR 0.191.02
 Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und
@@ -691,11 +707,15 @@ BBl 2007 5159).
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
+3 Zur Identifikation von Opfern von Unfällen, Naturkatastrophen und Gewalttaten
+
+sowie von vermissten Personen dürfen Daten aus dem Informationssystem weitergegeben werden. Auskünfte an weitere Behörden richten sich nach den Grundsätzen
+der Amtshilfe.
 4 Die zuständigen Behörden nach Absatz 2 Buchstaben c und d können die Daten im
 
 Informationssystem auch anhand des Namens und der biometrischen Daten der
 betreffenden Person im Abrufverfahren abfragen, sofern diese keinen Ausweis vorlegen kann.
-Art. 1335
+Art. 1338
 
 Meldepflicht
 
@@ -711,8 +731,9 @@ die Ausweishinterlegung sowie deren Aufhebung;
 
 c.
 
-die Schutzmassnahmen für unmündige oder entmündigte Personen, die sich
-auf die Ausweisausstellung beziehen, sowie deren Aufhebung;
+die Schutzmassnahmen für Minderjährige und Personen unter umfassender
+Beistandschaft, die sich auf die Ausweisausstellung beziehen, sowie deren
+Aufhebung;
 
 d.
 
@@ -732,6 +753,11 @@ Art. 15
 Ausführungsbestimmungen
 
 Der Bundesrat erlässt Ausführungsbestimmungen über:
+
+38
+
+10
+
 a.
 
 die Verantwortung für das Informationssystem;
@@ -748,24 +774,6 @@ d.
 
 technische und organisatorische Massnahmen.
 
-4. Abschnitt: Schlussbestimmungen
-Art. 1636
-
-Vollzug
-
-Der Bundesrat regelt den Vollzug dieses Gesetzes. Er berücksichtigt dabei soweit
-notwendig die Bestimmungen der Europäischen Union und die Empfehlungen und
-Standards der Internationalen Zivilluftfahrt-Organisation (ICAO) über Ausweise.
-35
-
-36
-
-10
-
-Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und
-die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die
-biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521;
-BBl 2007 5159).
 Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und
 die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die
 biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521;
@@ -775,6 +783,14 @@ BBl 2007 5159).
 
 Ausweisgesetz
 
+4. Abschnitt: Schlussbestimmungen
+Art. 1639
+
+Vollzug
+
+Der Bundesrat regelt den Vollzug dieses Gesetzes. Er berücksichtigt dabei soweit
+notwendig die Bestimmungen der Europäischen Union und die Empfehlungen und
+Standards der Internationalen Zivilluftfahrt-Organisation (ICAO) über Ausweise.
 Art. 17
 
 Referendum und Inkrafttreten
@@ -782,16 +798,22 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 200237
+Datum des Inkrafttretens: 1. Oktober 200240
 
-Übergangsbestimmung der Änderung vom 13. Juni 200838
+Übergangsbestimmung der Änderung vom 13. Juni 200841
 Identitätskarten ohne Datenchip können im Inland nach dem Inkrafttreten dieser
 Gesetzesänderung noch während längstens zweier Jahre wie bisher in der Wohnsitzgemeinde beantragt werden; die Kantone bestimmen, ab wann Identitätskarten nur
 noch bei den ausstellenden Behörden beantragt werden können.
 
-37
-38
+39
 
+40
+41
+
+Fassung gemäss Art. 2 Ziff. 1 des BB vom 13. Juni 2008 über die Genehmigung und
+die Umsetzung des Notenaustauschs zwischen der Schweiz und der EG betreffend die
+biometrischen Pässe und Reisedokumente, in Kraft seit 1. März 2010 (AS 2009 5521;
+BBl 2007 5159).
 Abs. 1 der V vom 20. Sept. 2002 (AS 2002 3067)
 AS 2009 5521
 
