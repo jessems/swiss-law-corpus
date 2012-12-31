@@ -3,18 +3,20 @@ jurisdiction: "ZG"
 number: "161.7"
 title: "Verordnung über die Kosten in der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/102180/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/102194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19833"
 format: "pdf"
 ---
+
+Kanton Zug
 
 161.7
 
 Verordnung
 über die Kosten in der Zivil- und Strafrechtspflege
 (Kostenverordnung Obergericht, KoV OG)
-Vom 15. Dezember 2011 (Stand 1. Januar 2012)
+Vom 15. Dezember 2011 (Stand 1. Januar 2013)
 
 Das Obergericht des Kantons Zug,
 gestützt auf Art. 96 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 20081), Art. 424 der Schweizerischen
@@ -74,15 +76,16 @@ Bei Erledigungsbeschlüssen und -verfügungen oder wenn das Verfahren
 einen besonders geringen Aufwand erfordert, können die Mindestansätze
 angemessen unterschritten werden.
 2
-Verlangen die Parteien keine schriftliche Begründung des Entscheids,
-kann die Entscheidgebühr um höchstens die Hälfte ermässigt werden.
+Verlangen die Parteien keine schriftliche Begründung des Entscheids, kann
+die Entscheidgebühr um höchstens die Hälfte ermässigt werden.
 3
 Wenn die Umstände es rechtfertigen, kann auf das Erheben von Kosten
 verzichtet werden.
 § 6
 Gebühren für nicht ausdrücklich erwähnte Verrichtungen
 1
-Soweit diese Verordnung für die Amtstätigkeit keine besonderen Gebühren vorsieht, beträgt die Gebühr in der Regel Franken 100.– bis 3’000.–.
+Soweit diese Verordnung für die Amtstätigkeit keine besonderen Gebühren
+vorsieht, beträgt die Gebühr in der Regel Franken 100.– bis 3’000.–.
 § 7
 Aufführung der Kosten im Entscheid
 1
@@ -93,7 +96,8 @@ Vorbehalt ist im Entscheid aufzuführen.
 § 8
 Einzug der Kosten
 1
-Die Obergerichtskanzlei, vertreten durch die Gerichtskasse, zieht die Kosten ein.
+Die Obergerichtskanzlei, vertreten durch die Gerichtskasse, zieht die
+Kosten ein.
 2
 
 161.7
@@ -138,15 +142,19 @@ bis und mit 1’000.–
 
 500.– bis 1’200.–
 
-in Prozessen ohne bestimmten Streitwert 100.– bis 800.–
+in Prozessen ohne bestimmten Streitwert
+
+100.– bis 800.–
+
 2
 
 Für einen Entscheid nach Art. 212 ZPO oder einen Urteilsvorschlag nach
 Art. 210 f. ZPO kann ein Zuschlag von Franken 100.– bis 500.– erhoben
 werden.
 3
-Vorbehalten bleiben die kostenlosen Verfahren gemäss Art. 113 Abs. 2
-und 114 ZPO. Das Entscheidverfahren vor der Schlichtungsbehörde Mietund Pachtrecht wird diesen Verfahren gleichgestellt.
+Vorbehalten bleiben die kostenlosen Verfahren gemäss Art. 113 Abs. 2 und
+114 ZPO. Das Entscheidverfahren vor der Schlichtungsbehörde Miet- und
+Pachtrecht wird diesen Verfahren gleichgestellt.
 § 11
 Ordentliches und vereinfachtes Verfahren
 1
@@ -252,18 +260,22 @@ Für die Entgegennahme einer Schutzschrift beträgt die Gebühr Franken
 500.– bis 2’000.–.
 § 13
 
-Besondere eherechtliche Verfahren und Verfahren bei
-eingetragener Partnerschaft
+Eherechtliche Verfahren und Verfahren bei eingetragener
+Partnerschaft *
 1
 Im Scheidungsverfahren nach den Art. 274 – 294 ZPO und im Verfahren
-betreffend Auflösung und Ungültigkeit der eingetragenen Partnerschaft
-nach Art. 307 ZPO beträgt die Entscheidgebühr Franken 1’600.– bis
-10’000.–.
+betreffend Auflösung und Ungültigkeit der eingetragenen Partnerschaft nach
+Art. 307 ZPO beträgt die Entscheidgebühr Franken 1’600.– bis 10’000.–.
 2
 In summarischen Verfahren kann diese Gebühr bis zur Hälfte ermässigt
 werden.
 3
 Werden im Scheidungsverfahren güterrechtliche Ansprüche oder im Verfahren betreffend Auflösung und Ungültigkeit der eingetragenen Partnerschaft vermögensrechtliche Ansprüche über Franken 100’000.– geltend gemacht, kommen die Ansätze von § 11 Abs. 1 zur Anwendung.
+4
+Die Entschädigung an die Vertretung des Kindes in eherechtlichen Verfahren gemäss Art. 299 ZPO wird aufgrund des vereinbarten Stundenansatzes
+und des Zeitaufwandes festgesetzt. Ist die Vertretung eine Rechtsanwältin
+oder ein Rechtsanwalt, bemisst sich die Entschädigung nach der Verordnung
+des Obergerichts über den Anwaltstarif1). *
 § 14
 Besondere Entscheide im laufenden Verfahren
 1
@@ -275,20 +287,23 @@ die Hälfte bis drei Viertel der ordentlichen Gebühr.
 Rechtsmittelverfahren
 1
 Im Rechtsmittelverfahren finden die für die Vorinstanz geltenden Ansätze
-und Bemessungsgrundsätze Anwendung. Als Streitwert gilt das vor der
-Vorinstanz zuletzt aufrecht erhaltene Rechtsbegehren.
+und Bemessungsgrundsätze Anwendung. Als Streitwert gilt das vor der Vorinstanz zuletzt aufrecht erhaltene Rechtsbegehren.
 2
 Bei der Ablehnung eines Revisionsgesuches beträgt die Entscheidgebühr
 Franken 200.– bis 5’000.–.
+
+1)
+
+BGS 163.4
+
+5
+
+161.7
 § 16
 Erläuterungsverfahren
 1
 Wird ein Gesuch um Erläuterung, Berichtigung oder Ergänzung eines Entscheides abgewiesen, kann eine Entscheidgebühr von Franken 100.– bis
 2’000.– erhoben werden.
-
-5
-
-161.7
 § 17
 Rechtshilfeverfahren
 1
@@ -322,20 +337,20 @@ d) Kosten für die Mitwirkung anderer Behörden;
 e) Post-, Telefon- und ähnliche Spesen;
 f)
 Kosten für Zeugen und Auskunftspersonen.
+
+6
+
+161.7
 § 21
 Vorverfahren
 1
 Für das Vorverfahren, die polizeilichen Ermittlungen eingeschlossen, wird
 eine Gebühr von Franken 100.– bis 20’000.– erhoben.
-
-6
-
-161.7
 § 22
 Strafbefehlsverfahren
 1
-Im Strafbefehlsverfahren gegen Erwachsene wird eine Pauschalgebühr von
-Franken 100.– bis 5’000.– erhoben, im Strafbefehlsverfahren gegen Jugendliche eine solche von Franken 50.– bis 1’000.–.
+Im Strafbefehlsverfahren gegen Erwachsene wird eine Pauschalgebühr
+von Franken 100.– bis 5’000.– erhoben, im Strafbefehlsverfahren gegen Jugendliche eine solche von Franken 50.– bis 1’000.–.
 2
 Deckt die Pauschalgebühr die Auslagen offensichtlich nicht, sind diese separat zu erheben.
 § 23
@@ -372,7 +387,6 @@ StPO,
 c) in selbstständigen Einziehungsverfahren nach Art. 376 – 378 StPO,
 d) bei der Anordnung einer Friedensbürgschaft in einem selbstständigen
 Verfahren nach Art. 372 f. StPO.
-
 7
 
 161.7
@@ -504,3 +518,63 @@ EG BGFA) werden aufgehoben.
 10
 
 GS 25, 171
+
+161.7
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+15.12.2011
+18.12.2012
+18.12.2012
+
+Inkrafttreten
+01.01.2012
+01.01.2013
+01.01.2013
+
+Element
+Erlass
+§ 13
+§ 13 Abs. 4
+
+Änderung
+Erstfassung
+Titel geändert
+eingefügt
+
+GS Fundstelle
+GS 31, 349
+GS 31, 751
+GS 31, 751
+
+11
+
+161.7
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+§ 13
+§ 13 Abs. 4
+
+12
+
+Beschluss
+15.12.2011
+18.12.2012
+18.12.2012
+
+Inkrafttreten
+01.01.2012
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+Titel geändert
+eingefügt
+
+GS Fundstelle
+GS 31, 349
+GS 31, 751
+GS 31, 751
