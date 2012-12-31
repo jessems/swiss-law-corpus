@@ -1,551 +1,832 @@
 ---
 jurisdiction: "BE"
 number: "916.812"
-title: "Kantonale Tierschutzverordnung"
+title: "Verordnung über den Tierschutz und die Hunde"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/100706/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/100723/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19633"
 format: "pdf"
 ---
 
-916.812
-21. Januar 2009
+1
 
-Kantonale Tierschutzverordnung (KTSchV)
+916.812
+
+Verordnung
+über den Tierschutz und die Hunde * (THV)
+vom 21.01.2009 (Stand 01.01.2013)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 42 des eidgenössischen Tierschutzgesetzes vom 16. Dezember 2005 (TSchG [SR
-455]) sowie die Artikel 13, 45 und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG
-[BSG 910.1]),
-auf Antrag der Volkswirtschaftsdirektion,
+gestützt auf Artikel 42 des eidgenössischen Tierschutzgesetzes vom 16. Dezember 2005 (TSchG)1), die Artikel 13, 45 und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 (KLwG) 2) sowie die Artikel 5 Absatz 3, 6 Absatz 2, 9 Absatz 2 und 11 Absatz 2 des Hundegesetzes vom 27. März 2012 3),
+auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
-1. Gegenstand
-Art. 1
-Diese Verordnung regelt den Vollzug der eidgenössischen Tierschutzgesetzgebung durch die kantonalen
-Behörden.
-2. Tierschutzorgane
+
+1 Gegenstand
+Art. 1 *
+1
+Diese Verordnung regelt den Vollzug der eidgenössischen Tierschutzgesetzgebung durch die kantonalen Behörden sowie den Vollzug des Hundegesetzes.
+
+2 Tierschutzorgane
 Art. 2
 Veterinärdienst
-1 Der Veterinärdienst ist die kantonale Fachstelle für Tierschutz im Sinne von Artikel 33 TSchG.
-2 Er vollzieht die Tierschutzgesetzgebung, sofern durch die eidgenössische oder kantonale Gesetzgebung
+1
+Der Veterinärdienst ist die kantonale Fachstelle für Tierschutz im Sinne von
+Artikel 33 TSchG.
+2
 
-nicht andere Organe als zuständig erklärt werden.
+Er vollzieht die Tierschutzgesetzgebung, sofern durch die eidgenössische
+oder kantonale Gesetzgebung nicht andere Organe als zuständig erklärt werden.
 Art. 3
 Kantonspolizei
-1 Die Kantonspolizei führt die nötigen Ermittlungen durch zur Aufklärung und Verfolgung von Verstössen
+1
+Die Kantonspolizei führt die nötigen Ermittlungen durch zur Aufklärung und
+Verfolgung von Verstössen gegen die Tierschutzgesetzgebung.
 
-gegen die Tierschutzgesetzgebung.
-2 Sie leistet dem Veterinärdienst und den von diesem beigezogenen Behörden die nötige Amts- und
+1)
 
-Vollzugshilfe.
+SR 455
+BSG 910.1
+3)
+BSG 916.31
+* Änderungstabellen am Schluss des Erlasses
+09-19
+2)
+
+916.812
+
+2
+
+2
+
+Sie leistet dem Veterinärdienst und den von diesem beigezogenen Behörden
+die nötige Amts- und Vollzugshilfe.
 Art. 4
+
 Koordination zwischen dem Veterinärdienst und der Kantonspolizei
-Die Tätigkeiten des Veterinärdienstes und der Kantonspolizei sind so zu koordinieren, dass der Schutz
-der Tiere und optimale Voraussetzungen für die strafrechtlichen Ermittlungen gewährleistet sind.
-Art. 4a [Eingefügt am 27. 10. 2010]
+1
+Die Tätigkeiten des Veterinärdienstes und der Kantonspolizei sind so zu koordinieren, dass der Schutz der Tiere und optimale Voraussetzungen für die strafrechtlichen Ermittlungen gewährleistet sind.
+Art. 4a *
+
 Behörde in Strafverfahren
 1. Bezeichnung
-1 Als kantonale Behörde, der in Strafverfahren betreffend Tierschutzdelikte Parteirechte zukommen, wird
+1
+Als kantonale Behörde, der in Strafverfahren betreffend Tierschutzdelikte Parteirechte zukommen, wird der Dachverband Berner Tierschutzorganisationen
+(DBT) bezeichnet.
+2
 
-der Dachverband Berner Tierschutzorganisationen (DBT) bezeichnet.
-2 Der DBT steht in diesem Bereich unter der Aufsicht der Volkswirtschaftsdirektion und erstattet dieser
+Der DBT steht in diesem Bereich unter der Aufsicht der Volkswirtschaftsdirektion und erstattet dieser jährlich Bericht über seine Tätigkeit.
+3
 
-jährlich Bericht über seine Tätigkeit.
-3 Einzelheiten der Aufgabenerfüllung und der Aufsicht regelt eine Vereinbarung zwischen dem DBT und
-
-der Volkswirtschaftsdirektion.
-Art. 4b [Eingefügt am 27. 10. 2010]
+Einzelheiten der Aufgabenerfüllung und der Aufsicht regelt eine Vereinbarung
+zwischen dem DBT und der Volkswirtschaftsdirektion.
+Art. 4b *
 2. Parteirechte
-1 Der DBT hat im Rahmen von tierschutzrechtlichen Strafverfahren sämtliche Rechte einer Partei gemäss
+1
+Der DBT hat im Rahmen von tierschutzrechtlichen Strafverfahren sämtliche
+Rechte einer Partei gemäss der Schweizerischen Strafprozessordnung vom 5.
+Oktober 2007 (Strafprozessordnung, StPO) 1). Ausgeschlossen ist die Anfechtung eines Entscheids hinsichtlich der ausgesprochenen Sanktion.
+2
 
-der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) [SR 312.0].
-Ausgeschlossen ist die Anfechtung eines Entscheids hinsichtlich der ausgesprochenen Sanktion.
-2 Der DBT kann jederzeit schriftlich oder mündlich zu Protokoll erklären, er verzichte auf die ihm
+Der DBT kann jederzeit schriftlich oder mündlich zu Protokoll erklären, er verzichte auf die ihm zustehenden Parteirechte. Der Verzicht ist endgültig.
 
-zustehenden Parteirechte. Der Verzicht ist endgültig.
-3. Zusammenarbeit mit Dritten
+3 Zusammenarbeit mit Dritten
 Art. 5
 Beizug weiterer Behörden durch den Veterinärdienst
+1
 Der Veterinärdienst kann für Vollzugs- und Kontrollaufgaben weitere Behörden beiziehen, insbesondere
 a
+b
+c
+d
+e
+1)
 
 die Gemeinden,
-
-b
-
 die Regierungsstatthalterinnen und Regierungsstatthalter,
-
-c
-
 die Organe der Tierseuchenpolizei,
-
-d
-
 die Organe der Fleisch- und der Lebensmittelkontrolle,
-
-e
-
 das Jagdinspektorat und die Wildhut,
+SR 312.0
 
+3
 f
-
-das Fischereiinspektorat und die Fischereiaufsicht,
-
 g
 
+916.812
+das Fischereiinspektorat und die Fischereiaufsicht,
 das Naturschutzinspektorat.
 
 Art. 6
 Beizug Privater
-1 Die Volkswirtschaftsdirektion kann für Teilaufgaben im Rahmen des Vollzugs der
+1
+Die Volkswirtschaftsdirektion kann für Teilaufgaben im Rahmen des Vollzugs
+der Tierschutzgesetzgebung mittels Leistungsvereinbarung geeignete Personen oder Organisationen beiziehen.
+2
 
-Tierschutzgesetzgebung mittels Leistungsvereinbarung geeignete Personen oder Organisationen
-beiziehen.
-2 Der Veterinärdienst kann im Einzelfall geeignete Personen oder Organisationen beiziehen.
-
+Der Veterinärdienst kann mit Tierheimen Vereinbarungen über die Unterbringung und Vermittlung von beschlagnahmten Tieren abschliessen sowie im Einzelfall geeignete Personen oder Organisationen beiziehen. *
 Art. 7
 Zusammenarbeit mit dem Bund
-Der Regierungsrat kann mit dem Bundesrat Zielvereinbarungen gemäss Artikel 37 TSchG über
-Teilbereiche des Vollzugs der Tierschutzgesetzgebung abschliessen.
-4. Kantonale Kommissionen
+1
+Der Regierungsrat kann mit dem Bundesrat Zielvereinbarungen gemäss Artikel 37 TSchG über Teilbereiche des Vollzugs der Tierschutzgesetzgebung abschliessen.
+
+4 Kantonale Kommissionen
 4.1 Kantonale Kommission für Tierversuche
 Art. 8
 Aufgaben
-1 Die kantonale Kommission für Tierversuche erfüllt die ihr von der eidgenössischen
+1
+Die kantonale Kommission für Tierversuche erfüllt die ihr von der eidgenössischen Tierschutzgesetzgebung zugewiesenen Aufgaben.
+2
 
-Tierschutzgesetzgebung zugewiesenen Aufgaben.
-2 Die Kommission oder ihre Mitglieder kontrollieren zudem die Versuchstierhaltungen und die
-
-Durchführung der Tierversuche. Die Kommission beantragt dem Veterinärdienst die nötigen Massnahmen.
+Die Kommission oder ihre Mitglieder kontrollieren zudem die Versuchstierhaltungen und die Durchführung der Tierversuche. Die Kommission beantragt
+dem Veterinärdienst die nötigen Massnahmen.
 Art. 9
 Zusammensetzung
+1
 Die Kommission besteht aus höchstens zwölf Mitgliedern. Ihr gehören namentlich an:
 a
-
-Vertreterinnen und Vertreter von Tierschutzorganisationen (mindestens zwei),
-
 b
-
-Ärztinnen und Ärzte,
-
 c
-
-Tierärztinnen und Tierärzte,
-
 d
-
-Apothekerinnen und Apotheker,
-
 e
-
-Biologinnen und Biologen,
-
 f
-
-Ethologinnen und Ethologen,
-
 g
 
-Tierversuche durchführende Wissenschafterinnen und Wissenschafter aus Hochschule und
-Industrie.
+Vertreterinnen und Vertreter von Tierschutzorganisationen (mindestens
+zwei),
+Ärztinnen und Ärzte,
+Tierärztinnen und Tierärzte,
+Apothekerinnen und Apotheker,
+Biologinnen und Biologen,
+Ethologinnen und Ethologen,
+Tierversuche durchführende Wissenschafterinnen und Wissenschafter
+aus Hochschule und Industrie.
+
+916.812
+
+4
 
 Art. 10
-
 Wahl
-Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und die weiteren Mitglieder
-der Kommission werden vom Regierungsrat auf Antrag der Volkswirtschaftsdirektion für eine Amtsdauer
-von vier Jahren gewählt.
+1
+Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident und die weiteren Mitglieder der Kommission werden vom Regierungsrat
+auf Antrag der Volkswirtschaftsdirektion für eine Amtsdauer von vier Jahren
+gewählt.
 Art. 11
 Entschädigung
-1 Die Kommissionsmitglieder werden für ihre Sitzungsarbeit und ihre Reisekosten gemäss der
+1
+Die Kommissionsmitglieder werden für ihre Sitzungsarbeit und ihre Reisekosten gemäss der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1) entschädigt.
+2
 
-Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher
-Kommissionen [BSG 152.256] entschädigt.
-2 Die Verrichtungen der Kommissionsmitglieder im Rahmen ihrer Vollzugs- und Kontrollaufgaben werden
+Die Verrichtungen der Kommissionsmitglieder im Rahmen ihrer Vollzugs- und
+Kontrollaufgaben werden nach Taxpunktwerten entschädigt.
+3
 
-nach Taxpunktwerten entschädigt.
-3 Als Basis gilt ein Taxpunktwert von 1 Franken 47 Rappen. Dieser kann von der Volkswirtschaftsdirektion
+Als Basis gilt ein Taxpunktwert von 1 Franken 47 Rappen. Dieser kann von
+der Volkswirtschaftsdirektion nach Anhörung der Kommission an die Teuerung
+angepasst werden.
+4
 
-nach Anhörung der Kommission an die Teuerung angepasst werden.
-4 Für die Verrichtungen der Kommissionsmitglieder gelten folgende Tarife:
-
+Für die Verrichtungen der Kommissionsmitglieder gelten folgende Tarife:
 Verrichtung
 
 Ausführung durch
 
-Taxpunkte
-
 a
 
 Beurteilung des
-Präsidentin oder Präsident
 Schweregrades sowie
-und Vizepräsidentin oder
-Beurteilung und Empfehlung Vizepräsident
-zu Tierversuchsgesuchen
+Beurteilung und Empfehlung zu Tierversuchsgesuchen
 
-110
-pro Stunde
+Präsidentin oder Präsi- 110 pro Stunde
+dent und Vizepräsidentin oder Vizepräsident
 
 b
 
-Kontrolle der Durchführung
-von Tierversuchen
+Kontrolle der Durchalle Kommissionsmitführung von Tierversu- glieder
+chen
 
-alle Kommissionsmitglieder
-
-200
-pro Halbtag
-350
+200 pro Halbtag, 350
 pro Ganztag
 
 c
 
-Kontrolle der
-Versuchstierhaltungen
+Kontrolle der Versuchstierhaltungen
 
 alle Kommissionsmitglieder
 
-200
-pro Halbtag
-350
+200 pro Halbtag, 350
 pro Ganztag
 
 d
 
-Abklärungen zu
-Tierversuchsgesuchen,
-Korrespondenz, Berichte
-usw.
+Abklärungen zu Tierversuchsgesuchen,
+Korrespondenz, Berichte usw.
 
 alle Kommissionsmitglieder
 
-90
-pro Stunde
+90 pro Stunde
+
+1)
+
+BSG 152.256
+
+Taxpunkte
+
+5
+
+916.812
 
 4.2 Kantonale Kommission für Tierschutz
 Art. 12
 Aufgaben
-1 Die kantonale Kommission für Tierschutz berät den Veterinärdienst in grundsätzlichen Vollzugsfragen
+1
+Die kantonale Kommission für Tierschutz berät den Veterinärdienst in grundsätzlichen Vollzugsfragen aus dem gesamten Gebiet des Tierschutzes mit Ausnahme der Tierversuche.
+2
 
-aus dem gesamten Gebiet des Tierschutzes mit Ausnahme der Tierversuche.
-2 Sowohl der Veterinärdienst als auch einzelne Kommissionsmitglieder können solche Vollzugsfragen zur
-
-Beratung vorschlagen.
+Sowohl der Veterinärdienst als auch einzelne Kommissionsmitglieder können
+solche Vollzugsfragen zur Beratung vorschlagen.
 Art. 13
 Zusammensetzung
-1 Die Kommission besteht aus höchstens zwölf Mitgliedern. Diese sind Vertreterinnen und Vertreter
-
+1
+Die Kommission besteht aus höchstens zwölf Mitgliedern. Diese sind Vertreterinnen und Vertreter
 a
-
-von Tierschutzorganisationen (mindestens zwei),
-
 b
-
-der bernischen Tierärzteschaft,
-
 c
-
-kynologischer Organisationen,
-
 d
-
-aus dem Bereich Nutztierhaltung,
-
 e
-
-aus den Bereichen Wildtierhaltung oder Zoofachhandel,
-
 f
-
-aus den Fachbereichen Ethologie oder Wildbiologie,
-
 g
 
+von Tierschutzorganisationen (mindestens zwei),
+der bernischen Tierärzteschaft,
+kynologischer Organisationen,
+aus dem Bereich Nutztierhaltung,
+aus den Bereichen Wildtierhaltung oder Zoofachhandel,
+aus den Fachbereichen Ethologie oder Wildbiologie,
 der Gemeinden.
-
-2 Die Kantonstierärztin oder der Kantonstierarzt gehört der Kommission von Amtes wegen an. Sie oder er
-
-kann sich durch eine Mitarbeiterin oder einen Mitarbeiter des Veterinärdienstes vertreten lassen.
+2
+Die Kantonstierärztin oder der Kantonstierarzt gehört der Kommission von
+Amtes wegen an. Sie oder er kann sich durch eine Mitarbeiterin oder einen Mitarbeiter des Veterinärdienstes vertreten lassen.
 Art. 14
 Wahl
-1 Die Präsidentin oder der Präsident und die Kommissionsmitglieder werden vom Regierungsrat auf
+1
+Die Präsidentin oder der Präsident und die Kommissionsmitglieder werden
+vom Regierungsrat auf Antrag der Volkswirtschaftsdirektion für eine Amtsdauer
+von vier Jahren gewählt.
+2
 
-Antrag der Volkswirtschaftsdirektion für eine Amtsdauer von vier Jahren gewählt.
-2 Die interessierten Organisationen können der Volkswirtschaftsdirektion Vertreterinnen oder Vertreter zur
-
-Wahl vorschlagen.
+Die interessierten Organisationen können der Volkswirtschaftsdirektion Vertreterinnen oder Vertreter zur Wahl vorschlagen.
 Art. 15
 Entschädigung
-Die Kommissionsmitglieder werden gemäss der Verordnung über die Taggelder und
-Reiseentschädigungen der Mitglieder staatlicher Kommissionen entschädigt.
+1
+Die Kommissionsmitglieder werden gemäss der Verordnung über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen entschädigt.
+
+916.812
+
+6
+
 4.3 Gemeinsame Bestimmungen
 Art. 16
 Sekretariat
+1
 Der Veterinärdienst führt die Sekretariate der Kommissionen.
 Art. 17
 Sitzungen
-1 Die Kommissionen werden durch die Präsidentin oder den Präsidenten zu Sitzungen einberufen, so oft
+1
+Die Kommissionen werden durch die Präsidentin oder den Präsidenten zu Sitzungen einberufen, so oft es die Geschäfte erfordern.
+2
 
-es die Geschäfte erfordern.
-2 Der Veterinärdienst kann die Kommissionen jederzeit zu Sitzungen aufbieten.
+Der Veterinärdienst kann die Kommissionen jederzeit zu Sitzungen aufbieten.
 
 Art. 18
 Ausschüsse, Beizug von Expertinnen und Experten
-1 Die Kommissionen können Fachausschüssen, einzelnen Kommissionsmitgliedern oder ihrem
+1
+Die Kommissionen können Fachausschüssen, einzelnen Kommissionsmitgliedern oder ihrem Sekretariat die Vorbereitung von Geschäften übertragen.
+2
 
-Sekretariat die Vorbereitung von Geschäften übertragen.
-2 Sie können zu ihren Sitzungen Expertinnen oder Experten beiziehen oder diesen mit Zustimmung des
-
-Veterinärdienstes Gutachteraufträge erteilen.
+Sie können zu ihren Sitzungen Expertinnen oder Experten beiziehen oder diesen mit Zustimmung des Veterinärdienstes Gutachteraufträge erteilen.
 Art. 19
 Beschlussfassung
-1 Die Kommissionen sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-2 Sie beschliessen mit dem einfachen Mehr der abgegebenen Stimmen.
-3 Die Präsidentin oder der Präsident stimmt mit und fällt bei Stimmengleichheit den Stichentscheid.
+1
+Die Kommissionen sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+2
 
+Sie beschliessen mit dem einfachen Mehr der abgegebenen Stimmen.
+
+3
+
+Die Präsidentin oder der Präsident stimmt mit und fällt bei Stimmengleichheit
+den Stichentscheid.
 Art. 20
 Protokollführung und Berichterstattung
-1 Die Kommissionen führen ein Protokoll über jede Sitzung. Das Protokoll enthält wenigstens die
+1
+Die Kommissionen führen ein Protokoll über jede Sitzung. Das Protokoll enthält wenigstens die Beschlüsse und die wichtigsten Erwägungen.
+2
 
-Beschlüsse und die wichtigsten Erwägungen.
-2 Die Kommissionen erstatten der Volkswirtschaftsdirektion jährlich Bericht über ihre Tätigkeit.
+Die Kommissionen erstatten der Volkswirtschaftsdirektion jährlich Bericht über
+ihre Tätigkeit.
 
-5. Zutrittsrecht, Meldepflichten und Datenbekanntgabe
+5 Zutrittsrecht, Meldepflichten und Datenbekanntgabe
 5.1 Zutrittsrecht
 Art. 21
-Das Zutrittsrecht nach Artikel 39 TSchG erstreckt sich auch auf die beigezogenen Privaten, sofern sie
+1
+Das Zutrittsrecht nach Artikel 39 TSchG erstreckt sich auch auf die beigezogenen Privaten, sofern sie gemeinsam mit der Behörde auftreten.
 
-gemeinsam mit der Behörde auftreten.
+7
+
+916.812
+
 5.2 Meldepflichten
 Art. 22
 Polizeiorgane
-1 Die Organe der Kantons-, der Tierseuchen- und der Jagdpolizei, der Fleisch- und der
+1
+Die Organe der Kantons-, der Tierseuchen- und der Jagdpolizei, der Fleischund der Lebensmittelkontrolle, die Polizeiorgane der Gemeinden sowie das Naturschutzinspektorat und die mit der Fischereiaufsicht betrauten Organe melden dem Veterinärdienst in amtlicher Funktion wahrgenommene Verstösse gegen die Tierschutzgesetzgebung mit Ausnahme von geringfügigen Verfehlungen.
+2
 
-Lebensmittelkontrolle, die Polizeiorgane der Gemeinden sowie das Naturschutzinspektorat und die mit der
-Fischereiaufsicht betrauten Organe melden dem Veterinärdienst in amtlicher Funktion wahrgenommene
-Verstösse gegen die Tierschutzgesetzgebung mit Ausnahme von geringfügigen Verfehlungen.
-2 Die Kantonspolizei und die Polizeiorgane der Gemeinden melden dem Veterinärdienst
+Die Kantonspolizei und die Polizeiorgane der Gemeinden melden dem Veterinärdienst Wildtierhaltungen, bei denen Hinweise darauf bestehen, dass die öffentliche Sicherheit nicht gewährleistet ist.
+3
 
-Wildtierhaltungen, bei denen Hinweise darauf bestehen, dass die öffentliche Sicherheit nicht gewährleistet
-ist.
-3 Weitergehende Meldepflichten nach der besonderen Gesetzgebung bleiben vorbehalten.
-
+Weitergehende Meldepflichten nach der besonderen Gesetzgebung bleiben
+vorbehalten.
 Art. 23
 Beigezogene Dritte
-1 Beigezogene Behörden und Private melden dem Veterinärdienst Verstösse gegen die
+1
+Beigezogene Behörden und Private melden dem Veterinärdienst Verstösse
+gegen die Tierschutzgesetzgebung, die sie im Rahmen der ihnen übertragenen
+Aufgaben wahrnehmen.
+2
 
-Tierschutzgesetzgebung, die sie im Rahmen der ihnen übertragenen Aufgaben wahrnehmen.
-2 Für mittels Leistungsvereinbarung beigezogene Personen und Organisationen kann eine
+Für mittels Leistungsvereinbarung beigezogene Personen und Organisationen kann eine eingeschränkte Meldepflicht in der Leistungsvereinbarung festgelegt werden.
 
-eingeschränkte Meldepflicht in der Leistungsvereinbarung festgelegt werden.
 5.3 Datenbekanntgabe
 Art. 24
-Der Veterinärdienst ist berechtigt, den mittels Leistungsvereinbarung oder im Einzelfall beigezogenen
-Behörden und Privaten die zur Erfüllung ihrer Aufgaben nötigen Daten der Tierhalterinnen und Tierhalter
-zur Verfügung zu stellen.
-6. Tierschutzrechtliche Probleme in Nutztierhaltungen
+1
+Der Veterinärdienst ist berechtigt, den mittels Leistungsvereinbarung oder im
+Einzelfall beigezogenen Behörden und Privaten die zur Erfüllung ihrer Aufgaben nötigen Daten der Tierhalterinnen und Tierhalter zur Verfügung zu stellen.
+
+6 Tierschutzrechtliche Probleme in Nutztierhaltungen
 Art. 25
 Früherkennung von tierschutzrechtlichen Problemen
-Der Veterinärdienst nutzt die Zusammenarbeit mit Dritten sowie die vorgeschriebenen Meldungen zur
-Früherkennung von tierschutzrechtlich problematischen Nutztierhaltungen.
+1
+Der Veterinärdienst nutzt die Zusammenarbeit mit Dritten sowie die vorgeschriebenen Meldungen zur Früherkennung von tierschutzrechtlich problematischen Nutztierhaltungen.
+
+916.812
+
+8
+
 Art. 26
 Einsatz von Begleitgruppen
-1 Geht beim Veterinärdienst eine Meldung über eine mutmasslich nicht tierschutzkonforme
+1
+Geht beim Veterinärdienst eine Meldung über eine mutmasslich nicht tierschutzkonforme Nutztierhaltung ein, trifft er die nötigen Sachverhaltsabklärungen.
+2
 
-Nutztierhaltung ein, trifft er die nötigen Sachverhaltsabklärungen.
-2 Er zieht nach Bedarf die Gemeindebehörden, die Regierungsstatthalterin oder den
+Er zieht nach Bedarf die Gemeindebehörden, die Regierungsstatthalterin oder
+den Regierungsstatthalter, Sachverständige landwirtschaftlicher Organisationen, Beraterinnen oder Berater des Inforama, Tierärztinnen und Tierärzte oder
+andere geeignete Personen bei und sorgt für die nötige Koordination innerhalb
+solcher Begleitgruppen.
+3
 
-Regierungsstatthalter, Sachverständige landwirtschaftlicher Organisationen, Beraterinnen oder Berater
-des Inforama, Tierärztinnen und Tierärzte oder andere geeignete Personen bei und sorgt für die nötige
-Koordination innerhalb solcher Begleitgruppen.
-3 Der Einsatz von Begleitgruppen zielt auf eine dem Einzelfall angemessene Begleitung der Tierhalterin
+Der Einsatz von Begleitgruppen zielt auf eine dem Einzelfall angemessene
+Begleitung der Tierhalterin oder des Tierhalters ab, damit eine tierschutzkonforme Nutztierhaltung rasch und nachhaltig wieder gewährleistet ist.
+4
 
-oder des Tierhalters ab, damit eine tierschutzkonforme Nutztierhaltung rasch und nachhaltig wieder
-gewährleistet ist.
-4 Die bundesrechtlichen Bestimmungen über das behördliche Einschreiten bleiben vorbehalten.
+Die bundesrechtlichen Bestimmungen über das behördliche Einschreiten bleiben vorbehalten.
 
-7. Hunde
+7 Hunde
 7.1 Massnahmen
 Art. 27
 Melde- und Informationspflicht
-1 Die Meldepflicht gemäss Artikel 78 Absatz 1 der eidgenössischen Tierschutzverordnung vom 23. April
+1
+Die Meldepflicht gemäss Artikel 78 Absatz 1 der eidgenössischen Tierschutzverordnung vom 23. April 2008 (TSchV) 1) gilt auch für die Kantonspolizei und
+für die Polizeiorgane der Gemeinden.
+2
 
-2008 (TSchV [SR 455.1]) gilt auch für die Kantonspolizei und für die Polizeiorgane der Gemeinden.
-
-2 Der Veterinärdienst und die Gemeinden informieren sich gegenseitig über getroffene Einzelverfügungen
-
-betreffend gefährliche Hunde.
-Art. 28
-Auskunftsrecht
-Der Veterinärdienst ist berechtigt, seine Einzelverfügungen sowie diejenigen der Gemeinden auf Anfrage
-den zuständigen Stellen anderer Kantone zur Kenntnis zu bringen.
-Art. 29
-Massnahmen im Einzelfall
-1 Der Veterinärdienst ordnet gestützt auf Artikel 79 Absatz 3 TSchV insbesondere folgende Massnahmen
-
-an:
+Die Vollzugsstellen der Gemeinden und die Kantonspolizei melden dem Veterinärdienst *
 a
 
-Verhaltensüberprüfung des Hundes durch Sachverständige,
-
+alle Vorfälle mit verhaltensauffälligen Hunden, die zu Verfügungen oder
+Strafanzeigen geführt haben,
 b
-
-Verpflichtung der Halterin oder des Halters zum Besuch von Ausbildungskursen mit oder ohne
-Hund,
-
+alle Hundehaltungen, bei denen Verletzungen von Menschen oder Tieren
+oder ein übermässiges Aggressionsverhalten oder sonstige Verhaltensauffälligkeiten eines Hundes aufgetreten sind,
 c
+alle Hundehalterinnen und Hundehalter, bei denen eine sichere und verantwortungsbewusste Hundehaltung fraglich ist.
+3
+Die Vollzugsstellen der Gemeinden und die Kantonspolizei informieren sich
+gegenseitig über die Meldungen nach Absatz 2; der Veterinärdienst informiert
+sie über alle von ihm verfügten Massnahmen. *
 
-Verpflichtung der Halterin oder des Halters zum Besuch einer Verhaltenstherapie mit dem Hund,
+1)
 
-d
+SR 455.1
 
-Verbot, einen Hund zum Schutzdienst auszubilden oder dafür einzusetzen,
+9
 
-e
+916.812
 
-Verpflichtung der Halterin oder des Halters, den Hund auf öffentlichem Grund an der Leine zu
-führen oder ihm einen Maulkorb anzulegen oder beides zu tun,
-
-f
-
-namentliche Bezeichnung der Personen, die den Hund ausführen dürfen,
-
-g
-
-Verpflichtung der Halterin oder des Halters, bauliche oder andere Vorkehrungen zu treffen, die
-verhindern, dass sich der Hund vom privaten Grund entfernen kann,
-
-h
-
-vorübergehende Platzierung des Hundes in einem Tierheim oder in einer andern geeigneten
-Tierhaltung zur Beobachtung,
-
-i
-
-Beschlagnahme des Hundes,
-
-k
-
-befristetes oder unbefristetes Verbot zum Halten von Hunden im Allgemeinen oder von Hunden
-bestimmter Rassen, einschliesslich deren Kreuzungen,
-
-l
-
-Zuchtverbot oder Auflagen für die Zucht,
-
-m Sterilisation oder Kastration des Hundes,
-n
-
-Tötung des Hundes.
-
-2 Die Massnahmen können vorsorglich angeordnet werden.
-
+Art. 28
+Auskunftsrecht
+1
+Der Veterinärdienst ist berechtigt, seine Einzelverfügungen sowie diejenigen
+der Gemeinden auf Anfrage den zuständigen Stellen anderer Kantone zur
+Kenntnis zu bringen.
+Art. 28a * Datenerhebung und -zugriff
+1
+Die Kennzeichnung und Registrierung der Hunde und ihrer Halterinnen und
+Halter sowie der Zugriff auf die entsprechenden Daten richten sich nach Artikel
+13 der Kantonalen Tierseuchenverordnung vom 3. November 1999 (KTSV) 1).
+Art. 29 *
+Mindestdeckungssumme der Haftpflichtversicherung
+1
+Die Mindestdeckungssumme der Haftpflichtversicherung für Hundehalterinnen und -halter nach Artikel 11 des Hundegesetzes beträgt drei Millionen Franken.
 Art. 30
 Koordination des Leinenzwangs auf Gemeindeebene
-1 Benachbarte Gemeinden koordinieren ihre Anordnungen betreffend Leinenzwang in
+1
+Benachbarte Gemeinden koordinieren ihre Anordnungen betreffend Leinenzwang in gemeindeübergreifenden Naherholungsgebieten und entlang von
+Gewässern.
+2
 
-gemeindeübergreifenden Naherholungsgebieten und entlang von Gewässern.
-2 Sie bringen ihre Anordnungen dem Veterinärdienst zur Kenntnis.
+Sie bringen ihre Anordnungen dem Veterinärdienst zur Kenntnis.
 
 Art. 31
 Kosten
-Die Kosten für vom Veterinärdienst angeordnete Abklärungen und Massnahmen trägt die Hundehalterin
-oder der Hundehalter.
-7.2 Ausbildung
+1
+Die Kosten für vom Veterinärdienst angeordnete Abklärungen und Massnahmen trägt die Hundehalterin oder der Hundehalter.
+
+7.2 Ausbildungsanforderungen und Bewilligung von Kunstbauen *
 Art. 32
 Hundehalterinnen und -halter
-Hundehalterinnen und -halter haben auf Verlangen nachzuweisen, dass sie die erforderlichen
-Sachkundenachweise erbringen oder von diesen befreit sind.
-Art. 33
+1
+Hundehalterinnen und -halter haben auf Verlangen nachzuweisen, dass sie
+die erforderlichen Sachkundenachweise erbringen oder von diesen befreit sind.
+Art. 32a * Herdenschutzhunde
+1
+Als Herdenschutzhunde im Sinne von Artikel 5 Absatz 3 des Hundegesetzes
+gelten nur Hunde, die im Rahmen eines Vertrags mit der nationalen Herdenschutzkoordinationsstelle eingesetzt werden.
 
-Jagdhunde
-Der Veterinärdienst bewilligt Kunstbaue zur Abrichtung und Prüfung von Bodenhunden im Einvernehmen
-mit dem Jagdinspektorat.
-8. Wildtiere
+1)
+
+BSG 916.51
+
+916.812
+
+10
+
+Art. 32b * Ausführen von Hunden im Rudel
+1
+Mehr als drei Hunde, die älter als vier Monate sind, dürfen gleichzeitig ausgeführt werden, wenn
+a
+
+die ausführende Person über die Befähigung als Ausbilderin oder Ausbilder für Hundehalterinnen und Hundehalter nach Artikel 203 der eidgenössischen Tierschutzverordnung vom 23. April 2008 (TSchV)1) verfügt,
+b
+die ausführende Person als Spezialistin oder Spezialist zur Abklärung von
+Verhaltensauffälligkeiten bei Hunden im Sinne von Artikel 68 Absatz 2
+Buchstabe b TSchV tätig ist,
+c
+die ausführende Person über eine fachspezifische berufsunabhängige
+Ausbildung im Sinne von Artikel 192 Absatz 1 Buchstabe b TSchV betreffend die gewerbliche Zucht und Haltung von Hunden verfügt,
+d
+die ausführende Person eine anerkannte Jagdprüfung erfolgreich abgeschlossen hat und die von ihr ausgeführten Hunde alle eine Gehorsamsprüfung im Sinne von Artikel 7 Absatz 1 Buchstabe b der Direktionsverordnung vom 27. März 2003 über die Jagd (JaDV)2) bestanden haben oder
+e
+die ausführende Person einen vom Bundesamt für Veterinärwesen anerkannten Sachkundenachweis für Schlittenhundehalterinnen und -halter
+mit dem entsprechenden Gespann erbracht hat.
+2
+Das Mitführen und der Einsatz von Hunden für das Treiben auf der Jagd gelten nicht als Ausführen im Rudel.
+Art. 33 *
+Bewilligung von Kunstbauen für die Bodenhundeausbildung
+1
+Der Veterinärdienst bewilligt Kunstbaue zur Abrichtung und Prüfung von Bodenhunden im Einvernehmen mit dem Jagdinspektorat.
+
+7.3 Hundetaxe *
+Art. 33a *
+1
+Hilfs- und Begleithunde im Sinne von Artikel 13 Absatz 3 Buchstabe a des
+Hundegesetzes sind Blinden- oder Gehörlosenführhunde sowie die durch die
+Organisation «Le Copain» ausgebildeten Hilfshunde von motorisch Behinderten oder Epileptikerinnen und Epileptikern.
+
+1)
+2)
+
+SR 455.1
+BSG 922.111.1
+
+11
+
+916.812
+
+8 Wildtiere
 8.1 Wildtierhaltebewilligungen
 Art. 34
 Gesuchsunterlagen
-1 Der Veterinärdienst prüft Bewilligungsgesuche zur Wildtierhaltung auch unter Gesichtspunkten der
+1
+Der Veterinärdienst prüft Bewilligungsgesuche zur Wildtierhaltung auch unter
+Gesichtspunkten der öffentlichen Sicherheit.
+2
 
-öffentlichen Sicherheit.
-2 Die Gesuchstellerin oder der Gesuchsteller hat nachzuweisen, dass sie oder er eine Wildtierhaltung
+Die Gesuchstellerin oder der Gesuchsteller hat nachzuweisen, dass sie oder
+er eine Wildtierhaltung gewährleistet, die Dritte nicht gefährdet.
+3
 
-gewährleistet, die Dritte nicht gefährdet.
-3 Der Veterinärdienst kann von der Gesuchstellerin oder vom Gesuchsteller alle zur Beurteilung nötigen
+Der Veterinärdienst kann von der Gesuchstellerin oder vom Gesuchsteller alle
+zur Beurteilung nötigen Unterlagen sowie eine Wohnsitzbescheinigung, einen
+Straf- und einen Betreibungsregisterauszug verlangen. Bei Bedarf kann er bei
+der Wohnsitzgemeinde der Gesuchstellerin oder des Gesuchstellers ein Handlungsfähigkeitszeugnis einholen.
+4
 
-Unterlagen sowie eine Wohnsitzbescheinigung, einen Straf- und einen Betreibungsregisterauszug
-verlangen. Bei Bedarf kann er bei der Wohnsitzgemeinde der Gesuchstellerin oder des Gesuchstellers ein
-Handlungsfähigkeitszeugnis einholen.
-4 Die Gesuchstellerin oder der Gesuchsteller hat nachzuweisen, dass eine Haftpflichtversicherung
-
-besteht, die das mit den gehaltenen Tieren verbundene Risiko einschliesst.
+Die Gesuchstellerin oder der Gesuchsteller hat nachzuweisen, dass eine
+Haftpflichtversicherung besteht, die das mit den gehaltenen Tieren verbundene
+Risiko einschliesst.
 Art. 35
 Bewilligung
-1 Der Veterinärdienst kann die Bewilligung mit geeigneten sicherheitspolizeilichen Auflagen verbinden.
-2 Er bringt Haltebewilligungen für gefährliche Wildtiere wie insbesondere Giftschlangen und Raubtiere der
+1
+Der Veterinärdienst kann die Bewilligung mit geeigneten sicherheitspolizeilichen Auflagen verbinden.
+2
 
-Wohnsitzgemeinde der Bewilligungsinhaberin oder des Bewilligungsinhabers zur Kenntnis.
+Er bringt Haltebewilligungen für gefährliche Wildtiere wie insbesondere Giftschlangen und Raubtiere der Wohnsitzgemeinde der Bewilligungsinhaberin
+oder des Bewilligungsinhabers zur Kenntnis.
 Art. 36
 Koordination
-1 Über Bewilligungen für die Haltung von einheimischen oder wild vorkommenden Wildtieren entscheidet
+1
+Über Bewilligungen für die Haltung von einheimischen oder wild vorkommenden Wildtieren entscheidet der Veterinärdienst auf Antrag des Jagdinspektorats.
+2
 
-der Veterinärdienst auf Antrag des Jagdinspektorats.
-2 Das Jagd-, das Fischerei- und das Naturschutzinspektorat konsultieren den Veterinärdienst für
+Das Jagd-, das Fischerei- und das Naturschutzinspektorat konsultieren den
+Veterinärdienst für Tierschutzfragen bei Tieren, für deren Haltung eine
+spezialgesetzliche, nicht aber eine tierschutzrechtliche Haltebewilligung nötig
+ist.
 
-Tierschutzfragen bei Tieren, für deren Haltung eine spezialgesetzliche, nicht aber eine tierschutzrechtliche
-Haltebewilligung nötig ist.
+916.812
+
+12
+
 8.2 Fische und Krebse
 Art. 37
 Angelfischereibetriebe
-1 Bewilligungspflichtige Angelfischereibetriebe müssen nachweisen, dass die Anglerinnen und Angler
+1
+Bewilligungspflichtige Angelfischereibetriebe müssen nachweisen, dass die
+Anglerinnen und Angler jederzeit durch sachkundige Personen betreut werden.
+2
 
-jederzeit durch sachkundige Personen betreut werden.
-2 Die Betreuungspersonen müssen über einen Sachkundenachweis nach Artikel 5a der eidgenössischen
+Die Betreuungspersonen müssen über einen Sachkundenachweis nach Artikel 5a der eidgenössischen Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)1) oder nach Artikel 198 TSchV sowie über
+eine dreijährige Erfahrung in der Angelfischerei verfügen.
+3
 
-Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF [SR 923.01]) oder nach
-Artikel 198 TSchV sowie über eine dreijährige Erfahrung in der Angelfischerei verfügen.
-3 Die Betreiberin oder der Betreiber muss den Anglerinnen und Anglern ein Informationsblatt abgeben,
-
-das die wichtigsten Aspekte des tierschutzgerechten Verhaltens beim Fischen darstellt.
+Die Betreiberin oder der Betreiber muss den Anglerinnen und Anglern ein Informationsblatt abgeben, das die wichtigsten Aspekte des tierschutzgerechten
+Verhaltens beim Fischen darstellt.
 Art. 38
 Tierschutz bei der Fangausübung
-Ausnahmen vom Verbot des Verwendens von lebenden einheimischen Köderfischen und von Angeln mit
-Widerhaken richten sich nach der Fischereigesetzgebung.
+1
+Ausnahmen vom Verbot des Verwendens von lebenden einheimischen Köderfischen und von Angeln mit Widerhaken richten sich nach der Fischereigesetzgebung.
 Art. 39
 Fischereiberufe
-Das Fischereiinspektorat entscheidet, welche Ausbildungen und welche praktische Erfahrung den
-Ausbildungen mit eidgenössischem Fachausweis gleichwertig sind.
+1
+Das Fischereiinspektorat entscheidet, welche Ausbildungen und welche praktische Erfahrung den Ausbildungen mit eidgenössischem Fachausweis gleichwertig sind.
 
-9. Rechtspflege
+9 Rechtspflege
 Art. 40
-1 Verfügungen, die gestützt auf diese Verordnung erlassen werden, unterliegen der Beschwerde an die
+1
+Verfügungen, die gestützt auf diese Verordnung erlassen werden, unterliegen
+der Beschwerde an die Volkswirtschaftsdirektion.
+2
 
-Volkswirtschaftsdirektion.
-2 Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
-
-(VRPG [BSG 155.21]).
+Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)2).
 Art. 41
 Änderung eines Erlasses
-Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung;
-GebV [BSG 154.21]) wird wie folgt geändert:
+1
+Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)3) wird wie folgt geändert:
+
+1)
+2)
+3)
+
+SR 923.01
+BSG 155.21
+BSG 154.21
+
+13
+
+916.812
+
 Art. 42
 Aufhebung von Erlassen
+1
 Folgende Erlasse werden aufgehoben:
-1. Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung (EV
-TSchG) (BSG 916.812),
-2. Verordnung vom 25. September 1985 über die Kommission für Tierversuche (BSG 916.813),
-3. RRB 3858 vom 2. September 1987 betreffend Kommission für Tierversuche; Entschädigung.
+1.
+2.
+3.
+
+Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung (EV TSchG) (BSG 916.812),
+Verordnung vom 25. September 1985 über die Kommission für Tierversuche (BSG 916.813),
+RRB 3858 vom 2. September 1987 betreffend Kommission für Tierversuche; Entschädigung.
+
 Art. 43
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. April 2009 in Kraft.
+
 Bern, 21. Januar 2009
+
 Im Namen des Regierungsrates
 Der Vizepräsident: Käser
 Der Staatsschreiber: Nuspliger
-Anhang
-21.1.2009 V
-BAG 09–19, in Kraft am 1. 4. 2009
-Änderungen
-27.10.2010 V
-BAG 10–102, in Kraft am 1. 1. 2011
+
+916.812
+
+14
+
+Änderungstabelle - nach Beschluss
+Beschluss
+21.01.2009
+27.10.2010
+27.10.2010
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+
+Inkrafttreten
+01.04.2009
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+Erlass
+Art. 4a
+Art. 4b
+Erlasstitel
+Ingress
+Art. 1
+Art. 6 Abs. 2
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 28a
+Art. 29
+Titel 7.2
+Art. 32a
+Art. 32b
+Art. 33
+Titel 7.3
+Art. 33a
+
+Änderung
+Erstfassung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+09-19
+10-102
+10-102
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+
+15
+
+916.812
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Erlasstitel
+Ingress
+Art. 1
+Art. 4a
+Art. 4b
+Art. 6 Abs. 2
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 28a
+Art. 29
+Titel 7.2
+Art. 32a
+Art. 32b
+Art. 33
+Titel 7.3
+Art. 33a
+
+Beschluss
+21.01.2009
+19.09.2012
+19.09.2012
+19.09.2012
+27.10.2010
+27.10.2010
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+
+Inkrafttreten
+01.04.2009
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+09-19
+12-92
+12-92
+12-92
+10-102
+10-102
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
+12-92
