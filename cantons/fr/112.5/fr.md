@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.5"
 title: "Gesetz über die Zahl und den Umfang der Verwaltungsbezirke"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/28330/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28334/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6032"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 11 février 1988
 
 déterminant le nombre et la circonscription des districts
 administratifs
-
 Le Grand Conseil du canton de Fribourg
 Vu les articles 22 al. 1 let. b et al. 2, et 23 de la Constitution cantonale ;
 Vu le message du Conseil d’Etat du 24 novembre 1987 ;
@@ -23,7 +22,9 @@ Sur la proposition de cette autorité,
 
 Décrète :
 Art. 1
+
 Districts
+
 Le canton de Fribourg est divisé en sept districts administratifs qui sont :
 1. le district de la Sarine ; chef-lieu : Fribourg ;
 2. le district de la Singine ; chef-lieu : Tafers ;
@@ -68,13 +69,15 @@ Art. 5
 
 District du Lac
 
-Le district du Lac est composé des vingt-six communes suivantes :
-Barberêche, Bas-Vully, Büchslen, Courgevaux, Courlevon, Courtepin,
-Cressier, Fräschels, Galmiz, Gempenach, Greng, Gurmels, Haut-Vully,
-Jeuss, Kerzers, Kleinbösingen, Lurtigen, Meyriez, Misery-Courtion, Morat,
+Le district du Lac est composé des vingt-cinq communes suivantes :
+Barberêche, Bas-Vully, Courgevaux, Courlevon, Courtepin, Cressier,
+Fräschels, Galmiz, Gempenach, Greng, Gurmels, Haut-Vully, Jeuss,
+Kerzers, Kleinbösingen, Lurtigen, Meyriez, Misery-Courtion, Morat,
 Muntelier, Ried bei Kerzers, Salvenach, Ulmiz, Villarepos, Wallenried.
 Art. 6
+
 District de la Glâne
+
 Le district de la Glâne est composé des dix-neuf communes suivantes :
 Auboranges, Billens-Hennens, Chapelle, Le Châtelard, Châtonnaye,
 Ecublens, La Folliaz, Grangettes, Massonnens, Mézières, Montet, Romont,
@@ -101,18 +104,14 @@ Saint-Martin, Semsales, La Verrerie.
 
 Nombre et circonscription des districts administratifs – L
 
-Art. 9
-
 112.5
 
+Art. 9
 Abrogation
-
 La loi du 12 mai 1858 déterminant le nombre et la circonscription des
 districts administratifs est abrogée.
 Art. 10
-
 Entrée en vigueur
-
 Le Conseil d’Etat est chargé de l’exécution de cette loi dont il fixe la date
 d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er juillet 1988 (ACE 31.5.1988).
@@ -645,9 +644,6 @@ Nombre et circonscription des districts administratifs – L
 
 Ancien nom
 
-Estavayer-le-Lac,
-Font
-
 112.5
 
 Nouveau nom
@@ -656,10 +652,21 @@ Depuis le
 
 Décret de fusion
 
+Estavayer-le-Lac,
+Font
+
 Estavayer-le-Lac
 
 1.1.2012
 
 04.11.2011
+
+Büchslen, Morat
+
+Morat
+
+1.1.2013
+
+11.09.2012
 
 7

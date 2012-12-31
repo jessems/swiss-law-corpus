@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.5"
 title: "Gesetz über die Zahl und den Umfang der Verwaltungsbezirke"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/28330/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6032"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Gesetz
 vom 11. Februar 1988
 
 über die Zahl und den Umfang der Verwaltungsbezirke
-
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 22 Abs. 1 Bst. b und Abs. 2 sowie Artikel 23 der
 Staatsverfassung;
@@ -71,12 +70,11 @@ Art. 5
 
 Seebezirk
 
-Der Seebezirk besteht aus folgenden sechsundzwanzig Gemeinden:
-Barberêche, Bas-Vully, Büchslen, Courgevaux, Courlevon, Courtepin,
-Cressier, Fräschels, Galmiz, Gempenach, Greng, Gurmels, Haut-Vully,
-Jeuss, Kerzers, Kleinbösingen, Lurtigen, Meyriez, Misery-Courtion,
-Muntelier, Murten, Ried bei Kerzers, Salvenach, Ulmiz, Villarepos,
-Wallenried.
+Der Seebezirk besteht aus folgenden fünfundzwanzig Gemeinden:
+Barberêche, Bas-Vully, Courgevaux, Courlevon, Courtepin, Cressier,
+Fräschels, Galmiz, Gempenach, Greng, Gurmels, Haut-Vully, Jeuss,
+Kerzers, Kleinbösingen, Lurtigen, Meyriez, Misery-Courtion, Muntelier,
+Murten, Ried bei Kerzers, Salvenach, Ulmiz, Villarepos, Wallenried.
 Art. 6
 
 Glanebezirk
@@ -86,7 +84,9 @@ Auboranges, Billens-Hennens, Chapelle, Le Châtelard, Châtonnaye,
 Ecublens, La Folliaz, Grangettes, Massonnens, Mézières, Montet, Romont,
 Rue, Siviriez, Torny, Ursy, Villaz-Saint-Pierre, Villorsonnens, Vuisternensdevant-Romont.
 Art. 7
+
 Broyebezirk
+
 Der Broyebezirk besteht aus folgenden dreissig Gemeinden:
 Bussy, Châbles, Châtillon, Cheiry, Cheyres, Cugy, Delley-Portalban,
 Domdidier, Dompierre, Estavayer-le-Lac, Fétigny, Gletterens, Léchelles,
@@ -94,10 +94,13 @@ Lully, Ménières, Montagny, Les Montets, Morens, Murist, Nuvilly,
 Prévondavaux, Rueyres-les-Prés, Russy, Saint-Aubin, Sévaz, Surpierre,
 Vallon, Vernay, Villeneuve, Vuissens.
 Art. 8
+
 Vivisbachbezirk
+
 Der Vivisbachbezirk besteht aus folgenden neun Gemeinden:
 Attalens, Bossonnens, Châtel-Saint-Denis, Le Flon, Granges, Remaufens,
 Saint-Martin, Semsales, La Verrerie.
+
 2
 
 112.5
@@ -105,15 +108,11 @@ Saint-Martin, Semsales, La Verrerie.
 Zahl und Umfang der Verwaltungsbezirke – G
 
 Art. 9
-
 Aufhebung
-
 Das Gesetz vom 12. Mai 1858 über die Zahl und den Umfang der
 Verwaltungsbezirke wird aufgehoben.
 Art. 10
-
 Inkrafttreten
-
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
 Datum des Inkrafttretens fest 1).
 1) Datum des Inkrafttretens: 1. Juli 1988 (StRB 31.5.1988).
@@ -648,19 +647,27 @@ Zahl und Umfang der Verwaltungsbezirke – G
 
 Früherer Name
 
-Estavayer-le-Lac,
-Font
-
 Neuer Name
 
 Seit
 
 Dekret
 
+Estavayer-le-Lac,
+Font
+
 Estavayer-le-Lac
 
 1.1.2012
 
 04.11.2011
+
+Büchslen, Murten
+
+Murten
+
+1.1.2013
+
+11.09.2012
 
 7
