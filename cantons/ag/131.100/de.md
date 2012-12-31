@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/1408/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/1656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (GPR)
 
-Vom 10.03.1992 (Stand 01.01.2012)
+Vom 10.03.1992 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -85,11 +85,11 @@ beschliesst:
 
 ###### § 9 b) Vorsitz bei Gemeinderatswahlen
 
-<sup>1</sup> Bei Gemeinderatswahlen führt der Friedensrichter oder sein Statthalter den Vorsitz im Wahlbüro.
+<sup>1</sup> Bei Gemeinderatswahlen führt eine Friedensrichterin oder ein Friedensrichter den Vorsitz im Wahlbüro. \*
 
-<sup>2</sup> Er leitet die Verhandlung bei der Durchführung dieser Wahl in der Gemeindeversammlung.
+<sup>2</sup> Sie oder er leitet die Verhandlung bei der Durchführung dieser Wahl in der Gemeindeversammlung. \*
 
-<sup>3</sup> Sind beide durch zwingende Gründe an der Ausübung des Amtes verhindert, bezeichnet das zuständige Departement den Friedensrichter oder den Statthalter eines anderen Kreises als vorsitzende Person. \*
+<sup>3</sup> Sind alle Friedensrichterinnen oder Friedensrichter durch zwingende Gründe an der Ausübung des Amtes verhindert, bezeichnet das zuständige Departement die Friedensrichterin oder den Friedensrichter eines anderen Kreises als Vorsitzende oder Vorsitzenden. \*
 
 ###### § 10 c) Entschädigung
 
@@ -284,10 +284,10 @@ beschliesst:
   -  die Regierungsräte;
   -  die Ständeräte;
 - 2. im Wahlkreis des Bezirks
-  -  die Bezirksamtmänner und ihre Stellvertreter;
-  -  die Gerichtspräsidenten, die Bezirksrichter und die Ersatzrichter;
+  -  …
+  -  die Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten sowie die Bezirksrichterinnen und Bezirksrichter;
   -  die Schulräte des Bezirks;
-- 3. im Wahlkreis des Kreises die Friedensrichter und ihre Statthalter;
+- 3. \* im Wahlkreis des Kreises die Friedensrichterinnen und Friedensrichter;
 - 4. im Wahlkreis der Gemeinde
   -  die Gemeinderäte, der Gemeindeammann und der Vizeammann in gleichzeitiger Wahl, soweit die Gemeinde in ihrer Gemeindeordnung nicht die separate Wahl von Gemeindeammann und Vizeammann vorsieht;
   -  die Schulpflege;
@@ -846,10 +846,16 @@ Bd. 14 S. 169
 | 16.03.2010 | 01.01.2012 | § 34 Abs. 2, lit. c) | aufgehoben | 2010/5-03 |
 | 16.03.2010 | 01.01.2012 | § 36 Abs. 1 | geändert | 2010/5-03 |
 | 16.03.2010 | 01.01.2012 | § 63 Abs. 2 | geändert | 2010/5-03 |
+| 16.10.2010 | 01.01.2013 | § 27 Abs. 1, lit. 2., a) | aufgehoben | 2010/5-03 |
 | 03.05.2011 | 01.01.2012 | § 13 Abs. 2 | eingefügt | 2011/6-05 |
 | 03.05.2011 | 01.01.2012 | § 29a Abs. 1 | geändert | 2011/6-05 |
 | 03.05.2011 | 01.07.2011 | § 32 Abs. 1 | geändert | 2011/3-23 |
 | 03.05.2011 | 01.01.2012 | § 33 Abs. 3 | geändert | 2011/6-05 |
+| 06.12.2011 | 01.01.2013 | § 9 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 9 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 9 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 27 Abs. 1, lit. 2., b) | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 27 Abs. 1, lit. 3. | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -857,7 +863,10 @@ Bd. 14 S. 169
 |---|---|---|---|---|
 | Erlass | 10.03.1992 | 01.01.1993 | Erstfassung | Bd. 14 S. 169 |
 | § 1 Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
+| § 9 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 9 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 9 Abs. 3 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
+| § 9 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 11 | 07.03.2000 | 01.07.2000 | Titel geändert | 2000 S. 84 |
 | § 11 Abs. 2 | 07.03.2000 | 01.07.2000 | aufgehoben | 2000 S. 84 |
 | § 12 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
@@ -884,6 +893,9 @@ Bd. 14 S. 169
 | § 25 Abs. 2 | 16.03.2010 | 01.01.2012 | eingefügt | 2010/5-03 |
 | § 26 Abs. 1 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 26 Abs. 2 | 16.03.2010 | 01.01.2012 | eingefügt | 2010/5-03 |
+| § 27 Abs. 1, lit. 2., a) | 16.10.2010 | 01.01.2013 | aufgehoben | 2010/5-03 |
+| § 27 Abs. 1, lit. 2., b) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 27 Abs. 1, lit. 3. | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 27 Abs. 1, lit. 4., a) | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
 | § 27a | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
 | § 27a Abs. 2 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
