@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.1"
 title: "Gesetz über die Versicherung der Gebäude gegen Brand und andere Schäden"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/22697/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/22702/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5170"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 6 mai 1965
 
 sur l’assurance des bâtiments contre l’incendie et les autres
 dommages
-
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d’Etat, du 14 avril 1964 ;
 Sur la proposition de cette autorité,
@@ -24,11 +23,15 @@ Décrète :
 CHAPITRE PREMIER
 Généralités
 Art. 1
+
 Obligation d’assurance
+
 1 Tous les bâtiments construits ou en construction sur le territoire du canton
+
 doivent être assurés contre les risques d’incendie et de dommages causés
 par les éléments naturels.
 2 Ne sont pas soumis à cette obligation :
+
 a) les bâtiments dont la valeur n’atteint pas un montant fixé par le
 règlement d’exécution ;
 b) les remparts des villes et les tours qui en font partie ;
@@ -50,15 +53,11 @@ assuré à la valeur à neuf, selon les normes prévues dans la présente loi.
 
 Assurance immobilière – L
 
-Art. 3
-
 732.1.1
 
+Art. 3
 Monopole de l’Etablissement
-
-1
-
-Tous les bâtiments soumis à l’obligation prévue à l’article premier,
+1 Tous les bâtiments soumis à l’obligation prévue à l’article premier,
 doivent être assurés auprès de l’Etablissement cantonal d’assurance des
 bâtiments (ci-après : l’Etablissement).
 2 Eu égard aux charges que l’Etablissement assume dans le secteur de la
@@ -166,9 +165,7 @@ rapprochés par suite de négligence grave ;
 d) un bâtiment dont le propriétaire donne lui-même lieu à des motifs
 graves d’exclusion.
 Art. 8
-
 Assurance privée des risques et éléments non couverts
-
 Peuvent être assurés auprès d’une compagnie d’assurance privée, sauf dans
 les cas d’exclusion prévus à l’article 6, les risques ou éléments qui ne sont
 pas couverts par l’Etablissement, soit :
@@ -179,9 +176,7 @@ c) les frais de déblaiement dépassant le 5% prévu à l’article 62 ;
 d) la valeur historique ou artistique d’un bâtiment soumis à l’obligation
 d’assurance.
 Art. 9
-
 Enrichissement exclu
-
 L’assurance ne doit pas constituer une source de bénéfice pour l’assuré. Ce
 dernier a droit, dans le cadre de la présente loi, à la compensation du
 dommage réellement subi, compte tenu de la valeur assurée des bâtiments
@@ -202,17 +197,15 @@ d’Etat 1).
 
 Assurance immobilière – L
 
-Art. 11
-
 732.1.1
 
+Art. 11
 But
-
 1 L’Etablissement est chargé d’assurer les bâtiments selon les prescriptions
-
 prévues dans la présente loi et de favoriser les mesures de prévention et de
 défense contre l’incendie et les éléments naturels.
 2 L’assurance est basée sur le principe de la mutualité entre assurés.
+
 Art. 12
 
 Organes
@@ -230,6 +223,7 @@ pour quatre ans par le Conseil d’Etat. Le conseiller d’Etat-Directeur en est
 membre d’office et le préside.
 2 Le conseil d’administration désigne son vice-président et son secrétaire.
 3 Le directeur participe aux séances du conseil d’administration avec voix
+
 consultative.
 Art. 14
 
@@ -269,20 +263,21 @@ Le directeur
 
 d’administration.
 2 ...
+
 3 Le directeur est chargé de la conduite opérationnelle de l’Etablissement et
+
 procède à tous les actes de gestion courante.
+
 4 Il assure l’application de la législation qui régit le champ d’activité de
+
 l’Etablissement.
+
 Art. 16
-
 Le contrôle
-
 Le Conseil d’Etat désigne l’organe de contrôle qui est chargé de lui faire
 rapport sur les comptes et le bilan à l’intention du Grand Conseil.
 Art. 17
-
 Signature sociale
-
 L’Etablissement est valablement engagé envers les tiers par la signature à
 deux, d’une part du président ou d’un membre du conseil d’administration,
 d’autre part du directeur ou de son adjoint.
@@ -293,7 +288,9 @@ Le personnel
 1 Le statut du directeur et du personnel de l’Etablissement est régi par la
 
 législation sur le personnel de l’Etat.
+
 2 Toutefois, l’Etablissement peut, pour des motifs de gestion, adopter des
+
 dispositions spécifiques, dérogeant aux dispositions de rang réglementaire
 applicables au personnel de l’Etat. Le personnel de l’Etablissement est
 préalablement consulté.
@@ -304,6 +301,7 @@ a) le Conseil d’Etat ;
 b) le préfet ;
 c) la commission de taxation de district ;
 d) le président de la commission de district ;
+
 6
 
 Assurance immobilière – L
@@ -312,7 +310,9 @@ Assurance immobilière – L
 
 e) ...
 Art. 20
+
 Conseil d’Etat
+
 Le Conseil d’Etat :
 a) édicte les règlements d’exécution ;
 b) désigne la Direction à laquelle est rattaché l’Etablissement 1) ;
@@ -357,14 +357,14 @@ Assurance immobilière – L
 
 732.1.1
 
-2
-
 Ne peuvent être simultanément membres d'une même commission de
 taxation les personnes qui se trouvent dans un des degrés de parenté
 énumérés à l'article 16 de la loi du 31 mai 2010 sur la justice.
 3 Pour prendre valablement ses décisions, la commission doit être
 composée de trois membres dont le président ou le vice-président et deux
 membres désignés de cas en cas par le président ou le vice-président.
+2
+
 Art. 23
 
 b) Attributions
@@ -380,7 +380,9 @@ et 48 ;
 e) préavisent les demandes d’assurance à la valeur à neuf ;
 f) évaluent les dommages causés par les sinistres.
 Art. 24
+
 c) Récusation
+
 Un membre d’une commission de taxation doit se récuser :
 a) lorsqu’il est propriétaire ou mandataire du propriétaire du bâtiment à
 taxer ;
@@ -403,12 +405,10 @@ bâtiments remis en état (art. 79).
 
 Assurance immobilière – L
 
-Art. 26
-
 732.1.1
 
+Art. 26
 Rétribution
-
 La rétribution des membres des organes de taxation est fixée par le conseil
 d’administration de l’Etablissement.
 CHAPITRE III
@@ -421,11 +421,13 @@ Principe
 1 Tout bâtiment soumis par la présente loi à l’obligation d’assurance est
 
 l’objet d’une taxation ; il est pourvu d’un numéro d’assurance.
-2 Les parties intégrantes (art. 199 LACCS) sont assurées avec le bâtiment,
-sous réserve des dispositions spéciales que l’Etablissement peut édicter,
-après avoir entendu la Chambre fribourgeoise des agents généraux, pour
-délimiter les objets soumis à l’assurance immobilière et ceux qui le sont à
-l’assurance mobilière.
+
+2 Les parties intégrantes sont assurées avec le bâtiment, sous réserve des
+
+dispositions spéciales que l’Etablissement peut édicter, après avoir entendu
+la Chambre fribourgeoise des agents généraux, pour délimiter les objets
+soumis à l’assurance immobilière et ceux qui le sont à l’assurance
+mobilière.
 3 Les bâtiments en construction sont provisoirement assurés, sans taxation
 préalable, dès l’octroi du permis. Il en est de même pour des travaux de
 transformation, d’agrandissement, de reconstruction et de pose
@@ -452,22 +454,22 @@ considération pour fixer la valeur de remplacement.
 
 Assurance immobilière – L
 
-Art. 29
-
 732.1.1
 
+Art. 29
 Valeur à neuf
-
 1 La valeur à neuf correspond à la valeur de remplacement, augmentée d’un
-
 supplément destiné à compenser la moins-value due à son état de vétusté,
 d’entretien ou à d’autres éléments qui peuvent en diminuer la valeur
 objective.
 2 Elle ne peut dépasser de 50 % la taxe de base.
 
 Art. 30
+
 Valeur assurée
+
 1 La valeur assurée est en principe la valeur de remplacement fixée lors de
+
 la taxation, ou la valeur à neuf déterminée selon l’article 29.
 2 Elle est périodiquement adaptée, sur décision du Conseil d’Etat, aux
 variations du coût de construction.
@@ -484,6 +486,7 @@ Obligation du propriétaire
 1 Tout propriétaire a l’obligation de signaler à l’Etablissement, en vue de la
 
 taxation :
+
 a) un bâtiment neuf dès qu’il est achevé ;
 b) un bâtiment transformé ou agrandi, dès que les travaux sont terminés ;
 c) un bâtiment dont la valeur assurée ne correspond plus à sa valeur
@@ -522,16 +525,21 @@ transformation, d’agrandissement, de démolition partielle, de mauvais
 entretien, doivent être l’objet d’une nouvelle taxation.
 2 L’inscription de la valeur d’assurance des bâtiments complètement
 détruits ou démolis est radiée dans les registres respectifs.
+
 Art. 33
 Bâtiment neuf ou transformé
-1 La préfecture communique à l’Etablissement et à la commission de
+La préfecture communique à l’Etablissement et à la commission de
 district une copie de tout permis de construire qu’elle accorde pour la
 construction d’un nouveau bâtiment ou pour la transformation,
 l’agrandissement, la démolition ou la reconstruction de bâtiments existants.
 2 Dès que les travaux sont terminés, le propriétaire adresse une demande à
 l’Etablissement qui fait procéder à la taxation par la commission de district.
+1
+
 Art. 34
+
 Bâtiment déjà taxé
+
 Un bâtiment déjà taxé peut être l’objet d’une nouvelle taxation :
 a) à la demande du propriétaire ;
 b) à la demande de l’Etablissement, lorsqu’il en juge la taxe insuffisante
@@ -564,16 +572,15 @@ taxation, atteste que cette communication lui a été faite.
 3 Si le propriétaire est absent, la commission lui communique, par avis
 recommandé, le montant de la taxe et la classe du bâtiment.
 4 La commission notifie sans délai le verbal de taxation à l’Etablissement.
+
 Art. 37
-
 Valeur à neuf
-
 1 Le conseil d’administration de l’Etablissement décide si un bâtiment peut
-
 être assuré à la valeur à neuf et fixe le montant du supplément de taxe. Il
 prend auparavant le préavis de la commission de district.
 2 Il communique sa décision au propriétaire par avis recommandé.
 3 ...
+
 Art. 37bis Réclamation
 ...
 Art. 38
@@ -582,11 +589,8 @@ Recours
 
 ...
 Art. 39
-
 Frais de taxation
-
 1 Les frais d’une taxation demandée par le propriétaire sont mis à sa charge.
-
 Un acompte dont le montant est fixé par le règlement doit être versé avant
 la taxation.
 2 Les frais d’une taxation demandée par l’Etablissement sont à la charge de
@@ -594,14 +598,17 @@ celui-ci.
 3 Le Conseil d’Etat règle, dans l’arrêté ordonnant une revision générale, la
 répartition éventuelle des frais de cette revision.
 Art. 40
-...
 
 Frais de recours
 
+...
 D. Divers
 Art. 41
+
 Entrée en vigueur des taxes
+
 1 Une taxe déploie ses effets pour l’assurance dès le versement de l’avance
+
 de l’émolument, à ce défaut dès la date de la taxation ; le supplément pour
 12
 
@@ -612,10 +619,9 @@ Assurance immobilière – L
 la valeur à neuf n’entre en vigueur qu’au moment de la décision du conseil
 d’administration (art. 37).
 2 Sont réservées les dispositions de l’article 27 al. 3.
+
 Art. 42
-
 Police d’assurance
-
 L’Etablissement délivre au propriétaire de chaque bâtiment une police
 d’assurance indiquant la valeur assurée au moment où la taxe est entrée en
 vigueur.
@@ -640,8 +646,11 @@ le dépôt de l’acte, tout transfert de propriété de bâtiments.
 CHAPITRE IV
 Les primes et contributions
 Art. 45
+
 Principes
+
 1 Le propriétaire paie une prime annuelle ainsi qu’une contribution pour la
+
 prévention et la défense contre les dommages (ci-après : la contribution) en
 pour-mille de la valeur assurée ; le taux varie en fonction :
 a) de la classe d’assurance du bâtiment ;
@@ -674,9 +683,13 @@ Classes de bâtiments
 1 Les bâtiments sont répartis en trois classes d’assurance selon les risques
 d’incendie que fait courir la nature des matériaux employés.
 2 La classification est fixée par le règlement.
+
 Art. 47
+
 Surprime pour risque spécial
+
 1 Le propriétaire d’un bâtiment :
+
 a) dans lequel ou aux abords duquel s’exerce une activité comportant un
 danger spécial ;
 b) dans lequel ou aux abords duquel sont entreposées des matières
@@ -704,37 +717,37 @@ fonction du risque accru que crée cette situation.
 
 Assurance immobilière – L
 
-Art. 49
-
 732.1.1
 
+Art. 49
 Durée de l’assujettissement
-
 La prime et la contribution sont dues dès le 1er janvier de chaque année, ou
 dès le premier jour du trimestre où la nouvelle taxation est entrée en
 vigueur, jusqu’au 31 décembre ou jusqu’à la fin du trimestre lorsque le
 bâtiment a été radié de l’assurance. La créance se prescrit par dix ans.
 Art. 50
-...
 
 Titre exécutoire
 
+...
 Art. 51
 
 Hypothèque légale
 
+Le paiement des primes et surprimes ainsi que des contributions est
+garanti par une hypothèque légale (art. 73 LACC).
 1
 
-Le paiement des primes et surprimes ainsi que des contributions est
-garanti par une hypothèque légale (art. 324 LACC).
 2 Il en est de même des émoluments et des frais de révision de taxes.
-3 En cas de retard dans le paiement des primes, des contributions, des
+
+En cas de retard dans le paiement des primes, des contributions, des
 émoluments ou des frais, l’Etablissement informe les créanciers
 hypothécaires par avis chargé.
+
+3
+
 Art. 52
-
 Transfert de propriété
-
 En cas de transfert de propriété, le nouveau propriétaire est responsable du
 paiement des primes et des contributions échues ainsi que de la prime et de
 la contribution pour l’année au cours de laquelle le transfert s’effectue,
@@ -743,8 +756,11 @@ CHAPITRE V
 Déclaration et constatation du sinistre
 A. Devoirs en cas de sinistre
 Art. 53
+
 Devoirs du propriétaire, des occupants
+
 1 En cas de sinistre, le propriétaire et les occupants du bâtiment sinistré
+
 prennent toutes mesures utiles pour restreindre le dommage, notamment en
 combattant les progrès du sinistre et en appelant immédiatement des
 secours.
@@ -759,18 +775,16 @@ sapeurs-pompiers fait aviser immédiatement la préfecture.
 
 Assurance immobilière – L
 
-Art. 55
-
 732.1.1
 
+Art. 55
 Déclaration du propriétaire
-
 1 S’il s’agit d’un incendie pour lequel l’alarme n’a pas été donnée ou d’un
-
 sinistre provoqué par des éléments naturels, le propriétaire l’annonce à la
 préfecture immédiatement mais au plus tard dans les 48 heures dès qu’il en
 a connaissance.
 2 S’il contrevient à ce devoir, il encourt les sanctions prévues à l’article 69.
+
 Art. 56
 Etat des lieux
 1 Sous réserve des mesures de sécurité et des mesures conservatoires
@@ -815,6 +829,7 @@ Assurance immobilière – L
 2 L’Etablissement ordonne les mesures nécessaires à la conservation des
 
 parties intactes du bâtiment.
+
 CHAPITRE VI
 Evaluation du dommage
 Art. 59
@@ -835,9 +850,13 @@ b) par la commission de taxation de district, pour les dommages d’un
 montant plus élevé.
 3 Le propriétaire du bâtiment sinistré a le droit d’être entendu.
 4 L’Etablissement peut se faire représenter aux opérations de taxation.
+
 Art. 60
+
 Facteurs d’évaluation
+
 1 Le dommage est fixé :
+
 a) en cas de destruction totale d’un bâtiment, à la somme assurée au
 moment du sinistre ;
 b) en cas de destruction partielle, à un pourcentage de la somme assurée
@@ -859,14 +878,12 @@ Assurance immobilière – L
 
 732.1.1
 
-5
-
 Si le bâtiment est assuré pour une somme inférieure à sa valeur de
 remplacement, l’indemnité est réduite proportionnellement.
+5
+
 Art. 61
-
 Estimation des installations
-
 Lors de la fixation des dommages causés à des installations assurées avec le
 bâtiment, l’organe de taxation tient compte équitablement de la moinsvalue consécutive à l’usure ou à toute autre cause.
 Art. 62
@@ -878,14 +895,19 @@ Supplément pour frais de déblaiement
 de déblaiement et d’évacuation des matériaux à l’emplacement adéquat le
 plus proche.
 2 Le supplément ne peut dépasser 5 % du montant des dégâts.
+
 Art. 63
+
 Procès-verbal de taxation
+
 1 L’organe de taxation dresse un procès-verbal des taxations de dommages
+
 qu’il effectue ; il le transmet à l’Etablissement après l’avoir signé et soumis
 à la signature du propriétaire.
 2 Les taxations effectuées en l’absence du propriétaire lui sont
 communiquées par avis recommandé.
 3 La commission notifie sans délai le verbal de taxation à l’Etablissement.
+
 Art. 64
 
 Recours
@@ -903,7 +925,6 @@ lorsque sont connus le montant du dommage et les résultats de l’enquête
 administrative sur les causes du sinistre.
 2 Elle correspond au montant du dommage évalué selon les prescriptions du
 chapitre VI, sous réserve de l’article 66 et les dispositions du chapitre VIII.
-
 Art. 66
 Cas de non-reconstruction
 1 Si le bâtiment sinistré n’est pas reconstruit, l’indemnité est fixée à la
@@ -937,8 +958,6 @@ Art. 68
 
 Avis aux tiers
 
-1
-
 L’Etablissement avise les tiers intéressés de chaque destruction
 importante totale. Il les informe également de la façon dont l’indemnité
 sera payée.
@@ -946,6 +965,8 @@ sera payée.
 sont bénéficiaires de droits de gage, de servitudes, de charges foncières, de
 droit d’usufruit, de droit d’habitation ou de restrictions du droit d’aliéner
 annotés au registre foncier.
+1
+
 CHAPITRE VIII
 Réduction ou suppression de l’indemnité
 Art. 69
@@ -978,6 +999,7 @@ négligence ou imprudence grave.
 3 La réduction est proportionnée au degré de gravité de la faute.
 4 En cas de récidive de l’assuré ou des tiers intéressés, l’indemnité peut être
 supprimée.
+
 Art. 70
 
 Manœuvres frauduleuses
@@ -998,15 +1020,14 @@ Sinistre intentionnel
 1 L’assuré perd tout droit à l’indemnité si le sinistre a été causé ou aggravé
 
 par un délit intentionnel dont il est l’auteur, l’instigateur ou le complice.
+
 2 Il peut être poursuivi pour le remboursement des indemnités et des frais
+
 que l’Etablissement doit payer ou qu’il a payés à des tiers. L’Etablissement
 est subrogé, jusqu’à due concurrence, aux droits des tiers.
 Art. 72
-
 Relation avec la poursuite pénale
-
 1 La réduction ou la suppression de l’indemnité s’opère indépendamment
-
 du sort des poursuites pénales.
 2 L’auteur, l’instigateur ou le complice d’un délit intentionnel ou d’une
 négligence ou imprudence grave qui a causé ou aggravé le sinistre, alors
@@ -1043,22 +1064,23 @@ aggravé le sinistre en qualité d’auteur, de coauteur, d’instigateur ou de
 complice, par une faute intentionnelle, une négligence ou une imprudence
 grave.
 Art. 75
-
 Procédure
-
 1 La décision de réduction ou de suppression de l’indemnité est prise par le
-
 conseil d’administration de l’Etablissement.
 2 Elle est notifiée par envoi recommandé, avec accusé de réception du
 destinataire, au propriétaire et aux tiers intéressés dans les cas prévus à
 l’article 77.
 3 ...
+
 CHAPITRE IX
 Paiement de l’indemnité
 A. Ayants-droit
 Art. 76
+
 Propriétaire
+
 1 L’indemnité est versée entièrement au propriétaire dans les cas suivants :
+
 a) si le bâtiment est franc de gages, servitudes et charges ;
 b) s’il a été réparé ou reconstruit de telle façon qu’il représente une valeur
 au moins égale à celle qu’il avait avant le sinistre ;
@@ -1082,9 +1104,12 @@ intéressés, selon leur rang, dans la mesure du préjudice que leur cause le
 fait que le bâtiment n’est pas reconstruit ou ne l’est que pour une valeur
 inférieure.
 2 En cas de contestation, le montant de l’indemnité est consigné.
+
 B. Conditions et moment du paiement
 Art. 78
+
 Dégâts peu importants
+
 Lorsque les dommages sont peu importants, l’indemnité est versée dès la
 fin des réparations, sur présentation des factures visées par le président de
 la commission de taxation.
@@ -1109,7 +1134,6 @@ partie non reconstruite et les restes inutilisables ont été complètement
 déblayés.
 3 Lorsque, dans les deux ans après le sinistre, le propriétaire reconstruit un
 bâtiment qu’il avait primitivement renoncé à reconstruire, le supplément
-
 22
 
 Assurance immobilière – L
@@ -1119,9 +1143,7 @@ Assurance immobilière – L
 d’indemnité prévu à l’article 66 al. 2 lui est versé après la nouvelle
 taxation.
 Art. 81
-
 Non-reconstruction ou reconstruction sur un autre emplacement
-
 En cas de non-reconstruction ou de reconstruction sur un autre
 emplacement, l’Etablissement retient, jusqu’à complet déblaiement des
 restes, une fraction de l’indemnité pouvant aller jusqu’à 20 % du dommage.
@@ -1133,30 +1155,30 @@ Dans tous les versements d’indemnités, l’Etablissement peut retenir les
 primes et les contributions impayées des années précédentes et de l’année
 courante.
 Art. 83
+
 Prescription
+
 Toute prétention à indemnité se prescrit par cinq ans dès la date du sinistre.
 CHAPITRE X
 Subventions – récompenses – contributions
 Art. 84
+
 Subventions
+
 1 L’Etablissement accorde des subventions pour des dépenses faites en vue
+
 de la prévention et de la défense contre l’incendie.
 2 Le taux des subventions est fixé par le Conseil d’Etat, dans un règlement
 spécial.
 3 Le conseil d’administration de l’Etablissement fixe et indexe le taux des
 subventions pour l’instruction des sapeurs-pompiers.
 Art. 85
-
 Suppression des subventions aux particuliers
-
 Celui qui, par dol, fournit des données inexactes perd tout droit à la
 subvention sans préjudice des poursuites pénales.
 Art. 86
-
 Récompenses
-
 1 L’Etablissement peut accorder des récompenses aux particuliers et aux
-
 corps de sapeurs-pompiers pour des services extraordinaires.
 2 Il peut offrir des récompenses à qui contribuera à faire découvrir un
 incendiaire.
@@ -1191,12 +1213,8 @@ a) Principe
 sujettes à réclamation auprès de l’Etablissement, dans les trente jours dès la
 signature du verbal ou la notification de la décision.
 2 L’Etablissement n’est pas lié par un éventuel retrait de la réclamation.
-Art. 87b
 
-b) Forme et contenu
-
-1
-
+Art. 87b b) Forme et contenu
 La réclamation doit être écrite et brièvement motivée et contenir les
 conclusions du réclamant. Celui-ci indique également ses moyens de
 preuve et joint les documents utiles en sa possession.
@@ -1204,10 +1222,9 @@ preuve et joint les documents utiles en sa possession.
 l’exposé des motifs.
 3 Les réclamations qui ne contiennent ni conclusions ni motifs sont
 irrecevables.
-Art. 87c
+1
 
-Recours du particulier
-
+Art. 87c Recours du particulier
 Les décisions de l’Etablissement prises sur réclamation sont sujettes à
 recours au Tribunal cantonal, dans les trente jours dès la notification de la
 décision.
@@ -1219,6 +1236,7 @@ a) Principe
 décisions des commissions de taxation qui n’ont pas fait l’objet d’une
 réclamation du particulier.
 2 Le délai de recours est de trente jours dès la fin du délai de réclamation.
+
 24
 
 Assurance immobilière – L
@@ -1227,8 +1245,12 @@ Assurance immobilière – L
 
 3 Le recours peut être formé aussi pour inopportunité.
 
-Art. 87e b) Recours joint
+Art. 87e
+
+b) Recours joint
+
 1 Dans les trente jours dès la communication du mémoire de recours de
+
 l’Etablissement, le particulier peut se joindre au recours pour demander la
 modification de la décision au détriment du recourant principal.
 2 Le recours joint est présenté dans les formes du recours principal. Un
@@ -1236,10 +1258,7 @@ exemplaire est communiqué immédiatement au recourant principal pour
 observations.
 3 Le recours joint devient caduc si le recours principal est retiré ou déclaré
 irrecevable.
-Art. 87f
-
-Survenance d’un sinistre en cours de procédure
-
+Art. 87f Survenance d’un sinistre en cours de procédure
 Tant que la réclamation ou le recours n’est pas liquidé, la taxe, le
 supplément, la classe, la catégorie du risque spécial, l’évaluation du
 dommage ou le montant de l’indemnité contestés font règle en cas de
@@ -1286,18 +1305,23 @@ Gestion
 1 Les fonds de l’Etablissement sont gérés conformément aux dispositions de
 la loi sur les finances de l’Etat.
 2 Ils sont placés selon les critères de sécurité et de rendement.
+
 Art. 91
 Réassurance
 L’Etablissement peut se réassurer auprès d’institutions présentant des
 garanties suffisantes.
-2 Les contrats de réassurance sont soumis à l’approbation du Conseil d’Etat.
 1
+
+2 Les contrats de réassurance sont soumis à l’approbation du Conseil d’Etat.
 
 CHAPITRE XII
 Dispositions pénales
 Art. 92
+
 Contraventions
+
 1 Est passible d’une amende de 50 à 1000 francs :
+
 a) celui qui assure ailleurs des risques couverts par l’Etablissement ;
 b) celui qui ne fait pas les communications prévues à l’article 31 ;
 c) celui qui contrevient aux dispositions des articles 53 à 56 sur les
@@ -1305,10 +1329,15 @@ devoirs en cas de sinistre ;
 d) celui qui contrevient à d’autres prescriptions de la présente loi et de ses
 dispositions d’exécution.
 2 Le maximum de l’amende peut être porté à 2000 francs en cas de récidive.
-3 Les contraventions sont punissables même si elles sont commises par
+
+Les contraventions sont punissables même si elles sont commises par
 négligence.
+
+3
+
 4…
 5…
+
 Art. 93
 
 Autorité de répression
