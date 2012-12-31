@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598"
 title: "Ordinanza dell'11 settembre 1996 sull'istituzione e la gestione delle scuole universitarie professionali (Ordinanza sulle scuole universitarie professionali, OSUP)"
 short: "OSUP"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20090501-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2598_2598_2598/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2598_2598_2598-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ universitarie professionali
 414.711
 
 (Ordinanza sulle scuole universitarie professionali, OSUP)
-dell’11 settembre 1996 (Stato 1° maggio 2009)
+dell’11 settembre 1996 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 1, 19 capoverso 2 e 23 della legge federale del
@@ -35,9 +35,9 @@ Cicli di studio
 
 1 Le scuole universitarie professionali possono proporre cicli di studio nei campi
 specifici di cui all’articolo 1 capoverso 1 LSUP.4
-2 Il Dipartimento federale dell’economia5 (dipartimento) opera nel settore della sel-
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca (diparti-
 
-vicoltura d’intesa con il Dipartimento federale dell’interno.
+mento) opera nel settore dell’economia forestale d’intesa con il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni.5
 3 Il dipartimento tiene un elenco delle scuole universitarie professionali e dei cicli di
 
 studio riconosciuti che esse propongono.
@@ -45,35 +45,39 @@ studio riconosciuti che esse propongono.
 
 sperimentale e limitato nel tempo, autorizzare nuovi cicli di studio e stabilirne la
 designazione a livello di bachelor e di master.6
-Art. 27
-
-Lingue d’insegnamento
-
-Le lingue d’insegnamento sono le lingue nazionali. L’inglese è ammesso come
-lingua d’insegnamento supplementare.
 
 RU 1996 2598
 1
 RS 414.71
 2
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
 3
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
 4
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
 5
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Nuovo testo giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3631).
 6
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-7
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
 
 1
 
 414.711
-Art. 3
 
 Scuola universitaria
+
+Lingue d’insegnamento
+
+Art. 27
+
+Le lingue d’insegnamento sono le lingue nazionali. L’inglese è ammesso come
+lingua d’insegnamento supplementare.
+Art. 3
 
 Pratica professionale
 (art. 5 cpv. 1 lett. b LSUP)8
@@ -86,11 +90,10 @@ Art. 510
 Riconoscimento di diplomi esteri
 (art. 7 cpv. 5 LSUP)
 
-1 L’Ufficio
+1 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI)11
 
-federale della formazione professionale e della tecnologia (Ufficio
-federale) oppure terzi ai sensi dell’articolo 5 capoverso 7 LSUP possono parificare
-diplomi e certificati esteri al diploma di una scuola universitaria professionale se:
+oppure terzi ai sensi dell’articolo 5 capoverso 7 LSUP possono parificare diplomi e
+certificati esteri al diploma di una scuola universitaria professionale se:
 a.
 
 sono stati rilasciati o riconosciuti dal paese d’origine; e
@@ -120,8 +123,31 @@ il ciclo di formazione comprende qualificazioni pratiche oltre a quelle teoriche
 
 3 Sono fatti salvi gli accordi internazionali.
 
-Art. 5a11
-Art. 612
+7
+8
+9
+10
+11
+
+2
+
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+Abrogato dal n. I dell’O del 14 set. 2005, con effetto dal 5 ott. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo
+
+Scuole universitarie professionali. O
+
+414.711
+
+Art. 5a12
+Art. 613
 
 Attività di perfezionamento
 (art. 8 LSUP)
@@ -136,30 +162,11 @@ Ricerca applicata e sviluppo, servizi
 1 Gli organi responsabili di scuole universitarie professionali garantiscono che i
 
 progetti di ricerca applicata e sviluppo siano eseguiti, di regola, in stretta collaborazione con il mondo del lavoro o con altre cerchie interessate. I risultati dei lavori di
-8
-9
-10
-11
-12
-
-2
-
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Abrogato dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Introdotto dal n. I dell’O del 24 apr. 2002 (RU 2002 1358). Abrogato dal n. I dell’O del
-14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-
-Scuole universitarie professionali – O
-
-414.711
-
 ricerca e sviluppo finanziati con fondi pubblici devono essere pubblicati in modo
-adeguato.13
+adeguato.14
 2 Le scuole universitarie professionali forniscono in particolare servizi quali attività
 
-di perfezionamento, consulenze, studi e perizie nonché ricerca applicata e sviluppo.14
+di perfezionamento, consulenze, studi e perizie nonché ricerca applicata e sviluppo.15
 3I
 
 servizi sono di principio fatturati ai prezzi praticati sul mercato. Gli organi
@@ -169,18 +176,41 @@ struttura dei prezzi.
 Sezione 2:
 Criteri concernenti l’istituzione e l’esercizio di una scuola
 universitaria professionale
-Art. 8 e 915
+Art. 8 e 916
 Art. 11
 
 Obiettivi fissati dalla Confederazione
 (art. 16 cpv. 1 LSUP)
 
 1 Gli obiettivi fissati dalla Confederazione sono definiti nell’allegato.
-2 Le modifiche dell’allegato sono elaborate congiuntamente dal dipartimento e dal
-Dipartimento federale dell’interno. Esse tengono conto degli obiettivi fissati dalla
-Confederazione in materia di politica delle scuole universitarie e della ricerca.
+2 Le modifiche dell’allegato sono elaborate dal dipartimento. Esse tengono conto
 
+degli obiettivi fissati dalla Confederazione in materia di politica delle scuole universitarie e della ricerca.17
+12
+13
+14
+15
+16
+17
+
+Introdotto dal n. I dell’O del 24 apr. 2002 (RU 2002 1358). Abrogato dal n. I dell’O del
+14 set. 2005, con effetto dal 5 ott. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+Abrogati dal n. I dell’O del 14 set. 2005, con effetto dal 5 ott. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3631).
+
+3
+
+414.711
 Art. 12
+
+Scuola universitaria
 
 Programmi di sviluppo delle scuole universitarie professionali
 (art. 17 cpv. 1 LSUP)
@@ -215,20 +245,6 @@ Dati statistici
 1 Le scuole universitarie professionali mettono a disposizione delle autorità federali
 
 competenti le indicazioni o i dati necessari, ossia
-13
-14
-15
-
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Abrogati dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
-
-3
-
-414.711
-
-Scuola universitaria
-
 a.
 
 per gli studenti, in particolare il numero, la formazione preliminare, lo svolgimento degli studi, l’esito degli esami e la situazione sociale;
@@ -252,17 +268,23 @@ spese.
 rilevazione unitarie per quanto concerne le liste e le definizioni delle caratteristiche,
 la periodicità e le scadenze.
 
+4
+
+Scuole universitarie professionali. O
+
+414.711
+
 Capitolo 2: Sussidi federali
-Sezione 1: Diritto ai sussidi16
+Sezione 1: Diritto ai sussidi18
 Art. 14
 
-…17
-(art. 15 e 18 cpv. 2 LSUP)18
+…19
+(art. 15 e 18 cpv. 2 LSUP)20
 
 Nell’autorizzare l’istituzione e l’esercizio di una scuola universitaria professionale si
 stabilisce per quali cicli di studio e settori di ricerca la scuola universitaria professionale ha diritto ai sussidi federali.
 
-Sezione 2:19 Sussidi per i costi d’esercizio legati all’insegnamento
+Sezione 2:21 Sussidi per i costi d’esercizio legati all’insegnamento
 (art. 18 cpv. 1 e art. 19 LSUP)
 
 Art. 15
@@ -279,29 +301,10 @@ immobili. Le spese di infrastruttura non sono considerate spese di esercizio.
 
 tenenti a terzi, gli interessi effettivi o contabili e gli ammortamenti di investimenti
 per quanto questi ultimi siano stati cofinanziati da indennità a fondo perso.
-
-16
-17
-18
-19
-
-4
-
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
-(RU 2002 1358).
-Rubrica abrogata dal n. I dell’O del 24 apr. 2002 (RU 2002 1358).
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Originario avanti l’art.17. Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal
-1° gen. 2003 (RU 2002 1358).
-
-Scuole universitarie professionali – O
-
-414.711
-
 3 Il Dipartimento può stabilire che le spese amministrative sono prese in considera-
 
 zione soltanto fino a una determinata quota dei costi totali d’esercizio.
-Art. 1620
+Art. 1622
 
 Calcolo dei sussidi
 
@@ -309,11 +312,34 @@ I sussidi per l’insegnamento sono calcolati in base alla media svizzera dei co
 d’esercizio delle scuole universitarie professionali per lo stesso ciclo di studi o per
 un ciclo comparabile oppure in base a un tasso standard dei costi fissato d’intesa con
 i Cantoni. Per assicurare una migliore comparabilità dei costi d’esercizio, le scuole
-universitarie professionali utilizzano il manuale sul calcolo dei costi dell’Ufficio
-federale.
-Art. 16a21
+universitarie professionali utilizzano il manuale sul calcolo dei costi della SEFRI.
 
-Sezione 3:22 Sussidi d’esercizio per la ricerca applicata e per lo sviluppo
+18
+19
+20
+21
+22
+
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
+(RU 2002 1358).
+Rubrica abrogata dal n. I dell’O del 24 apr. 2002, con effetto dal 1° giu. 2002
+(RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+Originario avanti l’art.17. Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal
+1° gen. 2003 (RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+
+5
+
+414.711
+
+Scuola universitaria
+
+Art. 16a23
+
+Sezione 3:24 Sussidi d’esercizio per la ricerca applicata e per lo sviluppo
 (art. 18 cpv. 1 e art. 19 LSUP)
 
 Art. 16b
@@ -323,11 +349,6 @@ applicata e lo sviluppo.
 2 I sussidi accordati alle scuole universitarie professionali sono calcolati nel modo
 
 seguente:
-
-20
-21
-22
-
 a.
 
 il 60 per cento dell’importo del sussidio è ripartito in funzione delle attività
@@ -343,17 +364,7 @@ il 40 per cento dell’importo del sussidio è ripartito in funzione dei fondi
 apportati da terzi. Il sussidio è accordato alla scuola universitaria professionale in funzione della sua quota nell’ammontare totale dei fondi apportati da
 terzi.
 
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Abrogato dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
-
-5
-
-414.711
-
-Scuola universitaria
-
-Sezione 4:23
+Sezione 4:25
 Sussidi per i costi d’esercizio delle misure di qualificazione per
 lo sviluppo di competenze in materia di ricerca e di perfezionamento
 (art. 18 cpv. 1 e art. 19 LSUP)
@@ -362,19 +373,34 @@ Art. 16c
 1 Il Dipartimento destina al massimo il 5 per cento dei crediti autorizzati a misure di
 
 qualificazione volte a sviluppare competenze in materia di ricerca e di perfezionamento.
+
+23
+24
+25
+
+6
+
+Abrogato dal n. I dell’O del 14 set. 2005, con effetto dal 5 ott. 2005 (RU 2005 4645).
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
+
+Scuole universitarie professionali. O
+
+414.711
+
 2 Sono segnatamente considerate misure di qualificazione:
 
 a.
 
 l’elaborazione di misure di perfezionamento didattico e metodologico destinate agli insegnanti;
 
-b.24 la promozione delle nuove leve scientifiche.
+b.26 la promozione delle nuove leve scientifiche.
 3 I sussidi sono calcolati in base ai costi d’esercizio di questo campo secondo l’arti-
 
 colo 15 capoverso 1.
 4 I sussidi ammontano al 50 per cento al massimo dei costi d’esercizio computabili.
 
-Sezione 4a:25
+Sezione 4a:27
 Sussidi per misure volte alla parità effettiva fra donna e uomo
 (art. 3 cpv. 5; 18 cpv. 1 e art. 19 LSUP)
 
@@ -403,21 +429,7 @@ misure volte a promuovere la ricerca sui sessi.
 
 giusta l’articolo 15 capoverso 1.
 
-23
-24
-25
-
-6
-
-Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Introdotta dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
-
-Scuole universitarie professionali – O
-
-414.711
-
-Sezione 5:26
+Sezione 5:28
 Sussidi ai costi d’esercizio per la locazione di oggetti appartenenti
 a terzi
 (art. 18 cpv. 1 e art. 19 LSUP)
@@ -427,19 +439,35 @@ Art. 16d
 
 appartenenti a terzi, per quanto detti locali ed edifici non siano già stati cofinanziati
 come investimenti immobiliari.
+
+26
+27
+28
+
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+Introdotta dal n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005 (RU 2005 4645).
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
+
+7
+
+414.711
+
+Scuola universitaria
+
 2 Il calcolo è effettuato per m2 di superficie utile (forfait per unità di superficie) in
 
 base al contratto di locazione, senza tener conto del terreno. Secondo il caso, i costi
 determinanti per il calcolo del sussidio possono essere limitati dal forfait per unità di
 superficie.
-3 L’Ufficio federale emana direttive sulla procedura di presentazione delle domande,
+3 La SEFRI emana direttive sulla procedura di presentazione delle domande, di
 
-di calcolo e di pagamento.
+calcolo e di pagamento.
 
-Sezione 6: Sussidi per gli investimenti27
+Sezione 6: Sussidi per gli investimenti29
 (art. 18 cpv. 1 e art. 19 LSUP)
 
-Art. 1728
+Art. 1730
 
 Condizioni
 
@@ -449,7 +477,7 @@ chiaramente delimitati nel tempo e nello spazio, che non eccedono 300 000 franch
 2 Sono considerati progetti di costruzione l’acquisizione, la costruzione e la trasfor-
 
 mazione di edifici, comprese le loro prime attrezzature.
-Art. 1829
+Art. 1831
 
 Importo del sussidio
 
@@ -457,40 +485,46 @@ Importo del sussidio
 
 locali approvato (forfait per unità di superficie). Il Dipartimento stabilisce i criteri di
 calcolo.
-2 L’Ufficio federale può eccezionalmente calcolare l’importo del sussidio fondando-
+2 La SEFRI può eccezionalmente calcolare l’importo del sussidio fondandosi sui
 
-si sui costi di costruzione computabili in base al progetto di costruzione e al preventivo dei costi.
+costi di costruzione computabili in base al progetto di costruzione e al preventivo dei
+costi.
 3 Emana direttive sulla procedura di presentazione delle domande, di calcolo e di
 
 pagamento. Di massima sono applicate le direttive per la determinazione dei sussidi
 federali per le costruzioni.
-26
-27
-28
-29
 
-Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
-Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
-(RU 2002 1358).
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
-(RU 2002 1358).
-
-7
-
-414.711
-
-Scuola universitaria
-
-Sezione 7: Procedura di concessione dei sussidi30
+Sezione 7: Procedura di concessione dei sussidi32
 (art. 19 cpv. 2 LSUP)
 
-Art. 1931
+Art. 1933
 
 Presentazione della domanda
 
-La domanda di sussidio è presentata all’Ufficio federale.
-Art. 2032
+La domanda di sussidio è presentata alla SEFRI.
+
+29
+30
+31
+32
+33
+
+8
+
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
+(RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
+(RU 2002 1358).
+Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
+Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
+(RU 2002 1358).
+
+Scuole universitarie professionali. O
+
+Art. 2034
+
+414.711
 
 Domanda di sussidio per gli investimenti
 
@@ -518,44 +552,41 @@ i costi e il finanziamento previsti.
 
 2 La scuola universitaria professionale che domanda un sussidio per un investimento
 
-edile i cui costi previsti ammontano a più di 10 milioni di franchi sottopone il programma dei locali all’Ufficio federale, prima dell’elaborazione dei piani, indicando
-le spese susseguenti prevedibili annue. Esaminata la domanda, l’Ufficio federale
-invita la scuola universitaria professionale a sottoporgli, per approvazione, il progetto preliminare, il programma dei locali e la valutazione dei costi. L’assegnazione dei
-contributi federali si conforma al progetto di costruzione.33
+edile i cui costi previsti ammontano a più di 10 milioni di franchi sottopone il programma dei locali alla SEFRI, prima dell’elaborazione dei piani, indicando le spese
+susseguenti prevedibili annue. Esaminata la domanda, la SEFRI invita la scuola
+universitaria professionale a sottoporgli, per approvazione, il progetto preliminare, il
+programma dei locali e la valutazione dei costi. L’assegnazione dei contributi federali si conforma al progetto di costruzione.35
 3 Per gli investimenti edili non superiori a 10 milioni di franchi, la scuola universita-
 
-ria professionale presenta, per approvazione, il programma dei locali all’Ufficio
-federale prima dell’elaborazione dei piani. Se l’Ufficio federale l’approva, essa gli
-presenta il progetto edile, il programma dei locali, la descrizione del progetto e un
-preventivo.
+ria professionale presenta, per approvazione, il programma dei locali alla SEFRI
+federale prima dell’elaborazione dei piani. Se la SEFRI l’approva, essa gli presenta
+il progetto edile, il programma dei locali, la descrizione del progetto e un preventivo.
 4 La domanda deve essere accompagnata dall’attestazione scritta secondo cui l’organo responsabile ha dato il suo consenso di principio di assumere la propria parte di
 finanziamento. Inoltre, la scuola universitaria professionale deve fornire la prova che
 non vi sono più infrastrutture disponibili a livello regionale.
 
-Art. 2134
+Art. 2136
 
-30
-31
-32
-33
+Capitolo 3: …
+Art. 2237
+
 34
+35
+36
+37
 
-8
-
-Introdotta dal n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003 (RU 2002 1358).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
 (RU 2002 1358).
-Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° gen. 2003
-(RU 2002 1358).
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Abrogato dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+Abrogato dal n. I dell’O del 14 set. 2005, con effetto dal 5 ott. 2005 (RU 2005 4645).
+Abrogato dal n. I dell’O del 14 set. 2005, con effetto dal 5 ott. 2005 (RU 2005 4645).
 
-Scuole universitarie professionali – O
+9
 
 414.711
 
-Capitolo 3:35 …
-Art. 22
+Scuola universitaria
 
 Capitolo 4: Esecuzione
 Sezione 1: Commissione federale delle scuole universitarie professionali
@@ -568,7 +599,7 @@ Composizione
 
 composta di 20 membri al massimo. Vi sono rappresentati la Confederazione, i
 Cantoni, le organizzazioni del mondo del lavoro, le cerchie scientifiche e le scuole
-universitarie professionali.36
+universitarie professionali.38
 2 Il Consiglio federale elegge il presidente e i membri per un periodo di quattro anni.
 
 Art. 24
@@ -579,22 +610,24 @@ Regolamento, funzionamento e segretariato
 1 La commissione elabora un regolamento che sottostà all’approvazione del dipartimento.
 2 La commissione può stabilire contatti in modo autonomo con gli organi competenti
 in materia di politica delle scuole universitarie e della ricerca.
-3 …37
+3 …39
 
-Sezione 2:38 Emolumenti
-Art. 2539
-1 Gli emolumenti per le decisioni e le prestazioni riguardanti il campo d’attività
+Sezione 2:40 Emolumenti
+Art. 2541
+1 Gli emolumenti per le decisioni e le prestazioni riguardanti il campo d’attività della
 
-dell’Ufficio federale sono disciplinati nell’ordinanza sugli emolumenti UFFT del
-16 giugno 200640.
+Segreteria di Stato sono disciplinati nell’ordinanza sugli emolumenti SEFRI del
+16 giugno 200642.43
 2 Non è riscosso alcun emolumento per:
 
-35
-36
-37
 38
 39
 40
+41
+42
+43
+
+10
 
 a.
 
@@ -607,31 +640,33 @@ l’autorizzazione di programmi di sviluppo (art. 17 LSUP);
 c.
 
 la determinazione di nuovi cicli di studio (art. 16 cpv. 3 LSUP);
-Abrogato dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Abrogato dal n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. I dell’O del 14 set. 2005 (RU 2005 4645).
-Nuovo testo giusta il n. 4 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT,
-in vigore dal 1° ago. 2006 (RS 412.109.3).
-RS 412.109.3
-
-9
-
-414.711
-
-Scuola universitaria
 
 d.
 
 il riconoscimento di diplomi (art. 7 cpv. 3 lett. a LSUP e art. 8 cpv. 2 lett. b
 LSUP);
 
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+Abrogato dal n. I dell’O del 14 set. 2005, con effetto dal 5 ott. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. I dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
+Nuovo testo giusta il n. 4 dell’all. all’O dal 16 giu. 2006 sugli emolumenti dell’UFFT,
+in vigore dal 1° ago. 2006 (RU 2006 2639).
+RS 412.109.3
+Nuovo testo giusta il n. I 7 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3631).
+
+Scuole universitarie professionali. O
+
 e.
+
+414.711
 
 l’accreditamento di scuole universitarie professionali o di cicli di studio da
 parte del Dipartimento (art. 17a cpv. 2 LSUP).
 
-Sezione 3:41
+Sezione 3:44
 Riconoscimento di agenzie per la valutazione e l’accreditamento
 di scuole universitarie professionali e dei loro cicli di studio
 Art. 25a
@@ -639,7 +674,7 @@ Il Dipartimento emana prescrizioni sul riconoscimento di agenzie per la valutazi
 e l’accreditamento di scuole universitarie professionali e dei loro cicli di studio.
 
 Capitolo 5: Disposizioni finali
-Art. 2642
+Art. 2645
 
 Disposizioni transitorie
 (art. 25 cpv. 1 LSUP)
@@ -668,20 +703,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1996.
 
-41
-42
+44
+45
 
-10
-
-Introdotta dal n. I dell'O del 2 mag. 2007 (RU 2007 2065).
+Introdotta dal n. I dell’O del 2 mag. 2007, in vigore dal 15 mag. 2007 (RU 2007 2065).
 Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002
 (RU 2002 1358).
 
-Scuole universitarie professionali – O
+11
 
 414.711
 
-Disposizioni transitorie relative alla modifica del 14 settembre 200543
+Scuola universitaria
+
+Disposizioni transitorie relative alla modifica del 14 settembre 200546
 A
 Titoli protetti
 1 Chiunque ha conseguito un diploma di scuola universitaria professionale secondo il
@@ -689,7 +724,7 @@ Titoli protetti
 diritto vigente nei campi specifici di cui all’articolo 1 capoverso 1 lettere a–g LSUP
 prima dell’entrata in vigore della modifica del 14 settembre 2005 dell’ordinanza
 sulle scuole universitarie professionali o in virtù della disposizione transitoria A
-della modifica del 17 dicembre 200444 della LSUP, può portare i seguenti titoli
+della modifica del 17 dicembre 200447 della LSUP, può portare i seguenti titoli
 protetti a dipendenza del campo specifico di studio:
 a.
 
@@ -715,7 +750,7 @@ f.
 
 informatica di gestione SUP/informatico di gestione SUP;
 
-fbis.45 giurista d’impresa SUP;
+fbis.48 giurista d’impresa SUP;
 g.
 
 designer SUP;
@@ -754,23 +789,23 @@ specialista in radiologia medico-tecnica diplomata SUP/specialista in radiologia
 specifici di cui all’articolo 1 capoverso 1 lettere h–k LSUP prima dell’entrata in
 vigore della modifica del 14 settembre 2005 dell’ordinanza sulle scuole universitarie
 professionali o in virtù della disposizione transitoria A della modifica del 17 dicembre 2004 della LSUP, può portare i rispettivi titoli protetti in virtù della decisione del
-25 ottobre 200146 del Consiglio delle scuole universitarie professionali (allegata al
-43
-44
-45
+25 ottobre 200149 del Consiglio delle scuole universitarie professionali (allegata al
 46
+47
+48
+49
+
+12
 
 RU 2005 4645
 RS 414.71 in fine
-Introdotta dal n. I dell'O del 25 mar. 2009, in vigore dal 1° mag. 2009 (RU 2009 1499).
-Non pubblicato nella RU. Il testo della Dec. può essere richiesto all’UFFT,
-Effingerstrasse 27, 3003 Berna, oppure consultato all’indirizzo www.bbt.admin.ch.
+Introdotta dal n. I dell’O del 25 mar. 2009, in vigore dal 1° mag. 2009 (RU 2009 1499).
+Non pubblicato nella RU. Il testo della Dec. può essere richiesto alla SEFRI,
+Effingerstrasse 27, 3003 Berna, oppure consultato all’indirizzo: www.sefri.admin.ch
 
-11
+Scuole universitarie professionali. O
 
 414.711
-
-Scuola universitaria
 
 regolamento della Conferenza dei direttori cantonali della pubblica educazione
 (CDPE) del 10 giugno 1999 sul riconoscimento dei diplomi cantonali delle scuole
@@ -784,10 +819,10 @@ B
 Titoli supplementari
 1 Chiunque ha conseguito un diploma di scuola universitaria professionale secondo il
 
-diritto precedente prima dell’entrata in vigore della modifica del … dell’OSUP o in
-virtù della disposizione transitoria A della modifica del 17 dicembre 200447 della
-LSUP, può portare, a partire dal 1o gennaio 2009, i seguenti titoli protetti, in aggiunta ai titoli in virtù della disposizione transitoria A della modifica del 14 settembre
-2005 dell’ordinanza sulle scuole universitarie professionali:
+diritto precedente prima dell’entrata in vigore della modifica del 14 settembre 2005
+dell’OSUP o in virtù della disposizione transitoria A della modifica del 17 dicembre
+200450 della LSUP, può portare, a partire dal 1° gennaio 2009, i seguenti titoli protetti, in aggiunta ai titoli in virtù della disposizione transitoria A della modifica del
+14 settembre 2005 dell’OSUP:
 a.
 
 «Bachelor of Science [nome della SUP] in [designazione del ciclo di studio]
@@ -813,21 +848,21 @@ per il perfezionamento delle scuole universitarie professionali.
 3 L’importo viene distribuito alle scuole universitarie professionali in proporzione ai
 diplomi di perfezionamento rilasciati l’anno precedente.
 
-47
-
-12
+50
 
 RS 414.71 in fine
 
-Scuole universitarie professionali – O
+13
 
 414.711
+
+Scuola universitaria
 
 D
 Aiuti finanziari
 1 Il credito annualmente disponibile per aiuti finanziari secondo la lettera C delle
 
-disposizioni transitorie della modifica del 17 dicembre 200448 della LSUP è ripartito
+disposizioni transitorie della modifica del 17 dicembre 200451 della LSUP è ripartito
 come segue:
 a.
 
@@ -860,29 +895,26 @@ musica, teatro e altre arti nonché linguistica applicata: fattore 2.
 
 legati all’insegnamento, alla ricerca applicata e allo sviluppo in ciascun campo e al
 massimo al 40 per cento dei costi per progetti e misure di qualificazione.
-4 Le domande per aiuti finanziari sono da inoltrare all’Ufficio federale.
+4 Le domande per aiuti finanziari sono da inoltrare alla SEFRI.
 
-48
+51
+
+14
 
 RS 414.71 in fine
 
-13
+Scuole universitarie professionali. O
 
 414.711
-
-Scuola universitaria
-
-Allegato49
+Allegato52
 (art. 11)
 
 Obiettivi della Confederazione
 Gli obiettivi fissati dal Consiglio federale servono a definire l’evoluzione, su scala
-nazionale, delle scuole universitarie professionali giusta l’articolo 1 LSUP considerando la politica nazionale delle scuole universitarie professionali e della ricerca50.
+nazionale, delle scuole universitarie professionali giusta l’articolo 1 LSUP considerando la politica nazionale delle scuole universitarie professionali e della ricerca53.
 
-49
-50
-
-14
+52
+53
 
 1.
 
@@ -916,7 +948,17 @@ scopo, elaborano congiuntamente i principi e criteri per l’assegnazione dei
 sussidi in conformità alla legislazione in materia (ad esempio tasso standard
 dei costi e dimensioni minime dei cicli di studio).
 
-Nuovo testo giusta il n. IV dell’O del 14 set. 2005 (RU 2005 4645).
+Nuovo testo giusta il n. IV dell’O del 14 set. 2005, in vigore il 5 ott. 2005
+(RU 2005 4645).
 Vedi DCF del 17 nov. 2004 sugli obiettivi di riforma del «panorama universitario
 svizzero 2008». Il relativo comunicato stampa del 18 nov. 2004 può essere richiesto
-all’UFFT, Effingerstrasse 27, 3003 Berna oppure consultato all’indirizzo www.admin.ch.
+alla SEFRI, Effingerstrasse 27, 3003 Berna oppure consultato all’indirizzo:
+www.sefri.admin.ch.
+
+15
+
+414.711
+
+16
+
+Scuola universitaria
