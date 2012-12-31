@@ -1,40 +1,56 @@
 ---
 jurisdiction: "TI"
 number: "2.5.4.5.2"
-title: "Decreto legislativo concernente la riduzione temporanea della misura dell’adeguamento degli stipendi al rincaro"
+title: "Decreto legislativo concernente l’introduzione di un contributo straordinario a carico dei dipendenti dello Stato, dei Magistrati e dei Consiglieri di Stato"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/116635/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/116640/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21268"
 format: "pdf"
 ---
 
 2.5.4.5.2
 Decreto legislativo
-concernente la riduzione temporanea della misura
-dell’adeguamento degli stipendi al rincaro
-(del 19 dicembre 2007)
+concernente l’introduzione di un contributo straordinario
+a carico dei dipendenti dello Stato, dei Magistrati
+e dei Consiglieri di Stato
+(del 20 dicembre 2012)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
--
+–
+–
 
-richiamata la Legge concernente l’adeguamento degli stipendi statali al rincaro del 10 giugno 1985;
-visto il messaggio 9 ottobre 2007 n. 5974 del Consiglio di Stato sul Preventivo 2008;
-visto il rapporto 4 dicembre 2007 n. 5974 R della Commissione della gestione e delle finanze;
-d e c r e t a :
-1
+visto il messaggio 15 ottobre 2012 n. 6697 del Consiglio di Stato,
+visto il rapporto 18 dicembre 2012 n. 6697 R5 della maggioranza della Commissione della
+gestione e delle finanze,
+decreta:
 
 Art. 1
-Per l’anno 2008, riservato il cpv. 2, l’adeguamento all’evoluzione dell’indice nazionale dei prezzi
-al consumo previsto dall’art. 1 della Legge concernente l’adeguamento degli stipendi statali al rincaro del 10
-giugno 1985 è riconosciuto nella misura del 50%.
-2
-L’adeguamento al rincaro è integrale per i primi 20’000.-- franchi di stipendio.
+Per l’anno 2013 viene introdotto un contributo straordinario a carico dei dipendenti dello
+Stato, dei Magistrati e dei Consiglieri di Stato.
+Esso corrisponde a una riduzione del 2% degli stipendi di cui all’art. 3 legge sugli stipendi degli
+impiegati dello Stato e dei docenti del 5 novembre 1954, aggiornati al 1° gennaio 2013. Sono
+esentati i primi fr. 65’000.–.
 Art. 2
-Il rincaro viene corrisposto integralmente se il conto d’esercizio chiude a pareggio a consuntivo
-dopo conteggio del rincaro effettivo dell’anno.
-Art. 3
-Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto legislativo è
-pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio 2008.
 
-Pubblicato nel BU 2008, 114.
+Per i gradi d’occupazione parziale la quota esente è ridotta proporzionalmente.
+
+Art. 3
+Il contributo straordinario di cui all’art. 1 è maggiorato dell’1% per i Consiglieri di Stato e
+per i dipendenti con uno stipendio annuo pari o maggiore a quello previsto dall’art. 6 della legge
+sull’onorario e sulle previdenze a favore dei membri del Consiglio di Stato.
+Art. 4
+Il contributo straordinario sarà restituito per intero se il conto d’esercizio chiude in
+pareggio a consuntivo dopo la restituzione.
+Art. 5
+Ai fini dell’applicazione dell’art. 10 della legge sulla Cassa pensioni dei dipendenti dello
+Stato, lo stipendio assicurato è calcolato sullo stipendio base, non decurtato dal contributo
+straordinario di cui all’art. 1.
+Art. 6
+Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto legislativo
+è pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio
+2013.
+
+Pubblicato nel BU 2013, 97.
+
+1
