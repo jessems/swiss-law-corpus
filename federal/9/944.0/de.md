@@ -5,257 +5,160 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/910_910_910"
 title: "Bundesgesetz vom 5. Oktober 1990 über die Information der Konsumentinnen und Konsumenten (Konsumenteninformationsgesetz, KIG)"
 short: "KIG"
 lang: "de"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/910_910_910/20020101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-910_910_910-20020101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/910_910_910/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1992-910_910_910-20130101-de-xml-9.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Information der Konsumentinnen
-und Konsumenten
-
 944.0
+
+Bundesgesetz <br>über die Information der Konsumentinnen <br>und Konsumenten
 
 (Konsumenteninformationsgesetz, KIG)
-vom 5. Oktober 1990 (Stand am 27. November 2001)
+
+vom 5. Oktober 1990 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 31sexies Absatz 1 der Bundesverfassung1,2
-nach Einsicht in eine Botschaft des Bundesrates vom 7. Mai 19863,
+
+gestützt auf Artikel 31<sup>sexies</sup> Absatz 1 der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 7. Mai 1986[^3],
+
 beschliesst:
 
-1. Abschnitt: Zweck
-Art. 1
+# 1. Abschnitt: Zweck
+
+###### Art. 1
+
 Dieses Gesetz bezweckt, die objektive Information der Konsumentinnen und Konsumenten (Konsumenten) zu fördern durch:
-a.
 
-Vorschriften über die Waren- und Dienstleistungsdeklaration;
+- a. Vorschriften über die Waren- und Dienstleistungsdeklaration;
+- b. Finanzhilfen an Konsumentenorganisationen.
 
-b.
+# 2. Abschnitt: Waren- und Dienstleistungsdeklaration
 
-Finanzhilfen an Konsumentenorganisationen.
+###### Art. 2 Grundsätze
 
-2. Abschnitt: Waren- und Dienstleistungsdeklaration
-Art. 2
+<sup>1</sup>
 
-Grundsätze
+Liegt es im Interesse der Konsumenten, so sind in vergleichbarer Form zu deklarieren:
 
-1 Liegt es im Interesse der Konsumenten, so sind in vergleichbarer Form zu dekla-
+- a. die wesentlichen Eigenschaften der zum Kauf oder Gebrauch angebotenen Waren;
+- b. der wesentliche Inhalt der vom Bundesrat bezeichneten Dienstleistungen.
 
-rieren:
-a.
+<sup>2</sup> Wer solche Waren in Verkehr bringt oder solche Dienstleistungen anbietet, ist zur Deklaration verpflichtet.
 
-die wesentlichen Eigenschaften der zum Kauf oder Gebrauch angebotenen
-Waren;
+<sup>3</sup> Ausländische Deklarationen sind anzuerkennen, wenn sie mit den inländischen vergleichbar sind.
 
-b.
+<sup>4</sup> Das Geschäfts- und Fabrikationsgeheimnis bleibt gewahrt.
 
-der wesentliche Inhalt der vom Bundesrat bezeichneten Dienstleistungen.
+<sup>5</sup> Vorbehalten bleibt die Kennzeichnungspflicht nach andern Bundesvorschriften.[^4]
 
-2 Wer solche Waren in Verkehr bringt oder solche Dienstleistungen anbietet, ist zur
+<sup>6</sup> Die Deklarationen erfolgen in den Amtssprachen des Bundes.
 
-Deklaration verpflichtet.
-3 Ausländische Deklarationen sind anzuerkennen, wenn sie mit den inländischen
+###### Art. 3 Privatrechtliche Vereinbarungen
 
-vergleichbar sind.
+Die betroffenen Organisationen der Wirtschaft und der Konsumenten vereinbaren, welche Waren deklariert werden müssen. Sie vereinbaren auch die Anforderungen an Form und Inhalt der Deklarationen über diese Waren und die vom Bundesrat bezeichneten Dienstleistungen. Sie berücksichtigen dabei die internationalen Normen sowie den Grundsatz der Nichtdiskriminierung.
 
-AS 1992 910
-1
-[BS 1 3; AS 1981 1244]. Der genannten Bestimmung entspricht heute Art. 97 der BV
-vom 18. April 1999 (SR 101).
-2
-Fassung gemäss Anhang Ziff. II 10 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft
-seit 1. Jan. 2002 (SR 812.21).
-3
-BBl 1986 II 354
+###### Art. 4 Verordnungen des Bundesrates
 
-1
+Der Bundesrat kann nach Anhören der betroffenen Organisationen der Wirtschaft und der Konsumenten die Deklaration durch Verordnung regeln, wenn:
 
-944.0
+- a. innert angemessener Frist keine Vereinbarung zustande gekommen ist oder
+- b. eine Vereinbarung unzureichend erfüllt wird.
 
-Handel
+# 3. Abschnitt: Finanzhilfe an Konsumentenorganisationen
 
-4 Das Geschäfts- und Fabrikationsgeheimnis bleibt gewahrt.
-5 Vorbehalten bleibt die Kennzeichnungspflicht nach andern Bundesvorschriften.4
-6 Die Deklarationen erfolgen in den Amtssprachen des Bundes.
+###### Art. 5 Grundsätze
 
-Art. 3
+<sup>1</sup>
 
-Privatrechtliche Vereinbarungen
+Der Bund kann Konsumentenorganisationen, deren Tätigkeit von gesamtschweizerischer Bedeutung ist und die sich statutengemäss ausschliesslich dem Konsumentenschutz widmen, im Rahmen der bewilligten Kredite Finanzhilfe von höchstens 50 Prozent der anrechenbaren Kosten gewähren für:
 
-Die betroffenen Organisationen der Wirtschaft und der Konsumenten vereinbaren,
-welche Waren deklariert werden müssen. Sie vereinbaren auch die Anforderungen
-an Form und Inhalt der Deklarationen über diese Waren und die vom Bundesrat bezeichneten Dienstleistungen. Sie berücksichtigen dabei die internationalen Normen
-sowie den Grundsatz der Nichtdiskriminierung.
-Art. 4
+- a. die objektive und fachgerechte Information in gedruckten oder in elektronischen Medien;
+- b. die Durchführung vergleichender Tests über wesentliche und eindeutig erfassbare Eigenschaften von Waren und über den wesentlichen Inhalt von Dienstleistungen;
+- c. das Aushandeln von Vereinbarungen über Deklarationen.
 
-Verordnungen des Bundesrates
+<sup>2</sup> Der Bund kann Finanzhilfe nach Absatz 1 Buchstabe a auch andern Organisationen gewähren, deren Tätigkeit von gesamtschweizerischer Bedeutung ist und die sich statutengemäss der Konsumenteninformation widmen.
 
-Der Bundesrat kann nach Anhören der betroffenen Organisationen der Wirtschaft
-und der Konsumenten die Deklaration durch Verordnung regeln, wenn:
-a.
+###### Art. 6 Finanzhilfe an die Durchführung vergleichender Tests
 
-innert angemessener Frist keine Vereinbarung zustande gekommen ist oder
+<sup>1</sup>
 
-b.
+Finanzhilfe an die Durchführung vergleichender Tests gewährt der Bund nur, wenn die Konsumentenorganisation in ihrer gesamten Testtätigkeit:
 
-eine Vereinbarung unzureichend erfüllt wird.
+- a. bei der Auswahl der Testthemen und bei der Durchführung der Tests auf das Informationsbedürfnis der Konsumenten abstellt;
+- b. die Tests nach wissenschaftlichen Prinzipien durchführt;
+- c. eine technisch einwandfreie, fachkundige und neutrale Durchführung der Tests sicherstellt;
+- d. den betroffenen Anbietern ein Anhörungsrecht einräumt;
 
-3. Abschnitt: Finanzhilfe an Konsumentenorganisationen
-Art. 5
+<sup>2</sup> Die zuständige Bundesstelle sorgt für die Koordination der Testtätigkeit der um Finanzhilfe nachsuchenden Konsumentenorganisationen.
 
-Grundsätze
+###### Art. 7 Unabhängigkeit bei der Durchführung von Tests
 
-1 Der Bund kann Konsumentenorganisationen, deren Tätigkeit von gesamtschwei-
+Eine Organisation, welche für die Durchführung vergleichender Tests gemäss Artikel 5 Absatz 1 Buchstabe b Finanzhilfe erhält, muss so unabhängig sein, dass die objektive Durchführung der Tests gewährleistet ist.
 
-zerischer Bedeutung ist und die sich statutengemäss ausschliesslich dem Konsumentenschutz widmen, im Rahmen der bewilligten Kredite Finanzhilfe von höchstens
-50 Prozent der anrechenbaren Kosten gewähren für:
-a.
+# 4. Abschnitt: Auskunftspflicht
 
-die objektive und fachgerechte Information in gedruckten oder in elektronischen Medien;
+###### Art. 8
 
-b.
+<sup>1</sup> Organisationen, die Finanzhilfe beanspruchen, müssen der zuständigen Verwaltungseinheit alle erforderlichen Auskünfte erteilen und Einblick in die Unterlagen gewähren.
 
-die Durchführung vergleichender Tests über wesentliche und eindeutig erfassbare Eigenschaften von Waren und über den wesentlichen Inhalt von
-Dienstleistungen;
+<sup>2</sup> Die betroffenen Organisationen der Wirtschaft und der Konsumenten sowie die Anbieter von Waren und Dienstleistungen müssen der zuständigen Verwaltungseinheit alle Auskünfte erteilen, die für den Vollzug von Vorschriften des Bundesrates über die Waren- und Dienstleistungsdeklaration (Art. 4) erforderlich sind.
 
-c.
+# 5. Abschnitt: Eidgenössische Kommission für Konsumentenfragen
 
-das Aushandeln von Vereinbarungen über Deklarationen.
+###### Art. 9
 
-2 Der Bund kann Finanzhilfe nach Absatz 1 Buchstabe a auch andern Organisatio-
+<sup>1</sup> Der Bundesrat bestellt eine Eidgenössische Kommission für Konsumentenfragen, in der die Konsumenten, die Wirtschaft und die Wissenschaft vertreten sind.
 
-nen gewähren, deren Tätigkeit von gesamtschweizerischer Bedeutung ist und die
-sich statutengemäss der Konsumenteninformation widmen.
-Art. 6
+<sup>2</sup> Die Kommission berät den Bundesrat und die Departemente in Angelegenheiten, die die Konsumenten betreffen.
 
-Finanzhilfe an die Durchführung vergleichender Tests
+<sup>3</sup> Die Kommission fördert die partnerschaftliche Lösung von Konsumentenfragen.
 
-1 Finanzhilfe an die Durchführung vergleichender Tests gewährt der Bund nur, wenn
+# 6. Abschnitt: Verfahren und Strafbestimmungen
 
-die Konsumentenorganisation in ihrer gesamten Testtätigkeit:
-4
-
-2
-
-Fassung gemäss Anhang Ziff. II 10 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft
-seit 1. Jan. 2002 (SR 812.21).
-
-Konsumenteninformationsgesetz
-
-944.0
-
-a.
-
-bei der Auswahl der Testthemen und bei der Durchführung der Tests auf das
-Informationsbedürfnis der Konsumenten abstellt;
-
-b.
-
-die Tests nach wissenschaftlichen Prinzipien durchführt;
-
-c.
-
-eine technisch einwandfreie, fachkundige und neutrale Durchführung der
-Tests sicherstellt;
-
-d.
-
-den betroffenen Anbietern ein Anhörungsrecht einräumt;
-
-2 Die zuständige Bundesstelle sorgt für die Koordination der Testtätigkeit der um
-
-Finanzhilfe nachsuchenden Konsumentenorganisationen.
-Art. 7
-
-Unabhängigkeit bei der Durchführung von Tests
-
-Eine Organisation, welche für die Durchführung vergleichender Tests gemäss Artikel 5 Absatz 1 Buchstabe b Finanzhilfe erhält, muss so unabhängig sein, dass die
-objektive Durchführung der Tests gewährleistet ist.
-
-4. Abschnitt: Auskunftspflicht
-Art. 8
-1 Organisationen, die Finanzhilfe beanspruchen, müssen der zuständigen Verwal-
-
-tungseinheit alle erforderlichen Auskünfte erteilen und Einblick in die Unterlagen
-gewähren.
-2 Die betroffenen Organisationen der Wirtschaft und der Konsumenten sowie die
-
-Anbieter von Waren und Dienstleistungen müssen der zuständigen Verwaltungseinheit alle Auskünfte erteilen, die für den Vollzug von Vorschriften des Bundesrates
-über die Waren- und Dienstleistungsdeklaration (Art. 4) erforderlich sind.
-
-5. Abschnitt: Eidgenössische Kommission für Konsumentenfragen
-Art. 9
-1 Der Bundesrat bestellt eine Eidgenössische Kommission für Konsumentenfragen,
-
-in der die Konsumenten, die Wirtschaft und die Wissenschaft vertreten sind.
-2 Die Kommission berät den Bundesrat und die Departemente in Angelegenheiten,
-
-die die Konsumenten betreffen.
-3 Die Kommission fördert die partnerschaftliche Lösung von Konsumentenfragen.
-
-3
-
-944.0
-
-Handel
-
-6. Abschnitt: Verfahren und Strafbestimmungen
-Art. 10
-
-Rechtsschutz
+###### Art. 10 Rechtsschutz
 
 Der Rechtsschutz richtet sich nach den Bestimmungen über die Bundesverwaltungsrechtspflege.
-Art. 11
 
-Strafbare Handlungen
+###### Art. 11 Strafbare Handlungen
 
-1 Mit Busse wird bestraft, wer vorsätzlich:
+<sup>1</sup>
 
-a.
+Mit Busse wird bestraft, wer vorsätzlich:
 
-gegen eine Vorschrift des Bundesrates über die Waren- und Dienstleistungsdeklaration (Art. 4) verstösst, die eine Strafandrohung enthält;
+- a. gegen eine Vorschrift des Bundesrates über die Waren- und Dienstleistungsdeklaration (Art. 4) verstösst, die eine Strafandrohung enthält;
+- b. die Auskunftspflicht nach Artikel 8 Absatz 2 nicht erfüllt.
 
-b.
+<sup>2</sup> Handelt der Täter fahrlässig, so beträgt die Busse bis zu 2000 Franken.
 
-die Auskunftspflicht nach Artikel 8 Absatz 2 nicht erfüllt.
+<sup>3</sup> In besonders leichten Fällen kann auf die Bestrafung verzichtet werden.
 
-2 Handelt der Täter fahrlässig, so beträgt die Busse bis zu 2000 Franken.
-3 In besonders leichten Fällen kann auf die Bestrafung verzichtet werden.
+###### Art. 12 Verhältnis zum Bundesgesetz über das Verwaltungsstrafrecht
 
-Art. 12
+<sup>1</sup> Für die Strafverfolgung und die Beurteilung der strafbaren Handlungen gilt das Verwaltungsstrafrechtsgesetz[^5].
 
-Verhältnis zum Bundesgesetz über das Verwaltungsstrafrecht
+<sup>2</sup> Verfolgende und urteilende Verwaltungseinheit ist das Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^6].
 
-1 Für die Strafverfolgung und die Beurteilung der strafbaren Handlungen gilt das
+# 7. Abschnitt: Schlussbestimmungen
 
-Verwaltungsstrafrechtsgesetz5.
-2 Verfolgende und urteilende Verwaltungseinheit ist das Eidgenössische Volkswirt-
+###### Art. 13 Vollzug
 
-schaftsdepartement.
+<sup>1</sup> Der Bundesrat vollzieht dieses Gesetz. Er erlässt die Ausführungsbestimmungen.
 
-7. Abschnitt: Schlussbestimmungen
-Art. 13
+<sup>2</sup> Er kann für den Vollzug der Vorschriften die betroffenen Organisationen der Wirtschaft und der Konsumenten beiziehen.
 
-Vollzug
+###### Art. 14 Referendum und Inkrafttreten
 
-1 Der Bundesrat vollzieht dieses Gesetz. Er erlässt die Ausführungsbestimmungen.
-2 Er kann für den Vollzug der Vorschriften die betroffenen Organisationen der Wirt-
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-schaft und der Konsumenten beiziehen.
-Art. 14
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Referendum und Inkrafttreten
+Datum des Inkrafttretens: 1. Mai 1992[^7]
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Mai 19926
-
-5
-6
-
-4
-
-SR 313.0
-BRB vom 1. April 1992 (AS 1992 913).
+[^1]: [BS 1 3; AS 1981 1244]. Der genannten Bestimmung entspricht heute Art. 97 der BV vom 18. April 1999 (SR 101).
+[^2]: Fassung gemäss Anhang Ziff. II 10 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
+[^3]: BBl 1986 II 354
+[^4]: Fassung gemäss Anhang Ziff. II 10 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit 1. Jan. 2002 (AS 2001 2790; BBl 1999 3453).
+[^5]: SR 313.0
+[^6]: Ausdruck gemäss Ziff. I 34 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+[^7]: BRB vom 1. April 1992
