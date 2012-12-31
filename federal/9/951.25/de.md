@@ -4,8 +4,8 @@ sr: "951.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/138"
 title: "Bundesgesetz vom 6. Oktober 2006 über die Finanzhilfen an Bürgschaftsorganisationen für KMU"
 lang: "de"
-version: "2007-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20070715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20070715-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/138/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-138-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bürgschaftsorganisationen
 
 951.25
 
-vom 6. Oktober 2006 (Stand am 15. Juli 2007)
+vom 6. Oktober 2006 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 103 der Bundesverfassung1,
@@ -150,7 +150,7 @@ SR 952.0
 SR 901.2
 SR 837.0
 
-Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen -BG
+Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen. BG
 
 Art. 7
 
@@ -188,24 +188,26 @@ Art. 9
 
 Anerkennung und Überwachung
 
-1 Das
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)7
 
-Eidgenössische Volkswirtschaftsdepartement (Departement) anerkennt auf
-Gesuch hin Organisationen, welche die Voraussetzungen nach den Artikeln 3 und 4
-erfüllen. Die Anerkennung kann mit Auflagen verbunden werden.
-
+anerkennt auf Gesuch hin Organisationen, welche die Voraussetzungen nach den
+Artikeln 3 und 4 erfüllen. Die Anerkennung kann mit Auflagen verbunden werden.
 2 Es überwacht die Einhaltung der Voraussetzungen und Auflagen. Die begünstigten
 
-Organisationen stellen dem Departement dazu die erforderlichen Informationen zur
-Verfügung.
-3 Das Departement kann einer Organisation die Anerkennung entziehen, wenn diese
+Organisationen stellen dem WBF dazu die erforderlichen Informationen zur Verfügung.
+3 Das WBF kann einer Organisation die Anerkennung entziehen, wenn diese die
 
-die Voraussetzungen nicht mehr erfüllt.
+Voraussetzungen nicht mehr erfüllt.
 Art. 10
 
 Rechtschutz
 
-Entscheide des Departements unterliegen der Beschwerde an das Bundesverwaltungsgericht.
+Entscheide des WBF unterliegen der Beschwerde an das Bundesverwaltungsgericht.
+
+7
+
+Ausdruck gemäss Ziff. I 37 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änderung wurde im ganzen Text vorgenommen.
 
 3
 
@@ -224,47 +226,22 @@ Art. 12
 Vollzug
 
 1 Der Bundesrat erlässt die Ausführungsbestimmungen.
-2 Das Departement ist mit dem Vollzug dieses Gesetzes betraut. Es kann Aufgaben
+2 Das WBF ist mit dem Vollzug dieses Gesetzes betraut. Es kann Aufgaben zum
 
-zum Vollzug dieses Gesetzes an Dritte delegieren.
+Vollzug dieses Gesetzes an Dritte delegieren.
 3 Die Übertragung von Vollzugsaufgaben erfolgt durch Leistungsaufträge.
 
 Art. 13
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Der Bundesbeschluss vom 22. Juni 19497 über die Förderung der gewerblichen
+1 Der Bundesbeschluss vom 22. Juni 19498 über die Förderung der gewerblichen
 
 Bürgschaftsgenossenschaften wird aufgehoben.
 2 Die nachstehenden Gesetze werden wie folgt geändert:
 
-1. Bundesgesetz vom 25. Juni 19768 über die Gewährung von Bürgschaften und
-Zinskostenbeiträgen in Berggebieten
-Art. 10 Abs. 4
-...
-2. Arbeitslosenversicherungsgesetz vom 25. Juni 19829
-Art. 71a Abs. 2
-...
-Art. 71b Abs. 2
-...
-Art. 71d Abs. 1
-...
-
-7
-8
-9
-
-4
-
-AS 1949 II 1657, 1968 101
-SR 901.2. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 837.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
-
-Finanzhilfen an gewerbeorientierte Bürgschaftsorganisationen -BG
-
+...9
 Art. 14
-
-951.25
 
 Übergangsbestimmung
 
@@ -281,18 +258,16 @@ Datum des Inkrafttretens:
 Art. 1-12: 15. März 200711
 Art. 13-15: 15. Juli 200712
 
+8
+9
 10
 11
 12
 
-AS 1949 II 1657, 1968 101
-BRB vom 28. Febr. 2007 (AS 2007 697)
+4
+
+[AS 1949 II 1657, 1968 101]
+Die Änderungen können unter AS 2007 693 konsultiert werden.
+[AS 1949 II 1657, 1968 101]
+BRB vom 28. Febr. 2007
 Abs. 1 des einzigen Art. der V vom 27. Juni 2007 (AS 2007 3363)
-
-5
-
-951.25
-
-6
-
-Kredit
