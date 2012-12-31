@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "30.2111"
 title: "GESUNDHEITSGESETZ"
 lang: "de"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/88691/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/88693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17944"
 format: "pdf"
 ---
 
 30.2111
 GESUNDHEITSGESETZ (GG)
-(vom 1. Juni 2008 1 ; Stand am 1. September 2008)
+(vom 1. Juni 2008 1 ; Stand am 1. Januar 2013)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 45, 46 und 90 Absatz 1 der Kantonsverfassung 2 ,
@@ -709,16 +709,19 @@ erwarten ist. Sie sind in der Krankengeschichte detailliert festzuhalten.
 13
 
 30.2111
-4 Gegen die Anordnung einer Zwangsmassnahme kann die betroffene Per-
+4 Für Einschränkungen der Bewegungsfreiheit in Wohn- und Pflegeeinrich-
 
-son direkt gerichtliche Überprüfung beim zuständigen Haftgericht verlangen.
-Die entsprechenden Bestimmungen der Strafprozessordnung 26 sind sinngemäss anzuwenden.
+tungen sowie für Zwangsmassnahmen im Rahmen einer fürsorgerischen
+Unterbringung bleiben die Bestimmungen des Schweizerischen Zivilgesetzbuchs 26 vorbehalten. 27
+5 Gegen Zwangsmassnahmen nach diesem Gesetz kann Beschwerde beim
+Obergericht erhoben werden. Die entsprechenden Bestimmungen des Gesetzes über die Einführung des Kindes- und Erwachsenenschutzrechts 28
+sind anzuwenden. 29
 Artikel 49
 
 Transplantation
 
 Die Transplantation von Organen, Geweben oder Zellen richtet sich nach
-den Bestimmungen des Transplantationsgesetzes 27 .
+den Bestimmungen des Transplantationsgesetzes 30 .
 Artikel 50
 
 Obduktion
@@ -730,9 +733,30 @@ Person vorher zugestimmt hat oder wenn an ihrer Stelle die Ehegattin oder
 der Ehegatte, die Lebenspartnerin oder der Lebenspartner, die Partnerin
 oder der Partner bei einer eingetragenen Partnerschaft oder die Nachkommen zustimmen. Sind diese nicht vorhanden, bedarf es der Zustimmung der
 übrigen nächsten Angehörigen.
-2 Vorbehalten bleibt die Obduktion auf Anordnung der Strafverfolgungsbehörden oder der zuständigen Direktion 28 zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine übertragbare Krankheit.
+2 Vorbehalten bleibt die Obduktion auf Anordnung der Strafverfolgungsbehörden oder der zuständigen Direktion 31 zur Sicherung der Diagnose, insbesondere bei Verdacht auf eine übertragbare Krankheit.
 3 Jedes Mitglied der nächsten Angehörigen und die gesetzliche Vertretung
 können Einsicht in den Obduktionsbefund verlangen.
+
+___________
+26
+
+siehe namentlich Artikel 383 und 433 ZGB
+Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
+28
+RB 9.2113
+29
+Eingefügt durch VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. September 2011).
+30
+SR 810.21
+31
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+27
+
+14
+
+30.2111
 7. Kapitel:
 
 MITTEILUNGSPFLICHT UND ZUTRITTSRECHT
@@ -743,36 +767,18 @@ Informationspflicht
 
 1 Fachpersonen sowie Organisationen und Einrichtungen, die diesem Ge-
 
-setz unterstehen, haben der zuständigen Direktion 29 alle Informationen zu
+setz unterstehen, haben der zuständigen Direktion 32 alle Informationen zu
 liefern, die sie benötigt, um ihre Aufsichtspflicht wahrnehmen zu können.
-2 Die Strafuntersuchungsbehörde hat die zuständige Direktion 30 zu informieren, wenn gegen Personen oder Organisationen und Einrichtungen, denen
+2 Die Strafuntersuchungsbehörde hat die zuständige Direktion 33 zu informieren, wenn gegen Personen oder Organisationen und Einrichtungen, denen
 eine Bewilligung nach diesem Gesetz erteilt worden ist, ein Strafverfahren
 wegen eines Verbrechens oder Vergehens eröffnet wird, das mit der Berufsausübung in Zusammenhang steht.
 3 Das urteilende Gericht hat Verfügungen und Entscheide, die auf Grund
-der eidgenössischen oder der kantonalen Gesundheitsgesetzgebung ergangen sind, der zuständigen Direktion 31 mitzuteilen.
-___________
-26
-
-RB 3.9222
-SR 810.21
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-29
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-30
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-31
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-27
-28
-
-14
-
-30.2111
+der eidgenössischen oder der kantonalen Gesundheitsgesetzgebung ergangen sind, der zuständigen Direktion 34 mitzuteilen.
 Artikel 52
 
 Zutrittsrecht
 
-Die zuständige Direktion 32 kann jederzeit Inspektionen und Kontrollen
+Die zuständige Direktion 35 kann jederzeit Inspektionen und Kontrollen
 durchführen oder durchführen lassen, die mit ihrer Aufsichtspflicht nach diesem Gesetz zusammenhängen. Ihren Organen ist der unbeschränkte Zutritt
 zu den Praxis- und Geschäftsräumen zu gewähren.
 8. Kapitel:
@@ -793,36 +799,37 @@ verletzt;
 e) den gesundheitspolizeilichen Vorschriften dieses Gesetzes oder dessen
 Ausführungsbestimmungen zuwiderhandelt;
 f) den Vorschriften zur Bekämpfung des Suchtmittelmissbrauchs zuwiderhandelt;
+___________
+32
+
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+34
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+35
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+33
+
+15
+
+30.2111
 wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft.
 2 Versuch und Gehilfenschaft sind strafbar.
-3 Das Verfahren richtet sich nach der Strafprozessordnung 33 .
+3 Das Verfahren richtet sich nach der Strafprozessordnung 36 .
 Artikel 54
 
 Rechtsschutz
 
 Verfügungen und Entscheide nach diesem Gesetz oder der darauf gestützten Ausführungsbestimmungen sind nach den Vorschriften der Verordnung
-über die Verwaltungsrechtspflege 34 anfechtbar, soweit nicht ausdrücklich
+über die Verwaltungsrechtspflege 37 anfechtbar, soweit nicht ausdrücklich
 etwas anderes bestimmt ist.
-
-___________
-32
-33
-34
-
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-RB 3.9222
-RB 2.2345
-
-15
-
-30.2111
 Artikel 55
 
 Gebühren
 
 Die Gebühren für Verfügungen und Entscheide nach diesem Gesetz oder
 der darauf gestützten Ausführungsbestimmungen richten sich nach den
-Vorschriften der Gebührenverordnung 35 und des Gebührenreglements 36 .
+Vorschriften der Gebührenverordnung 38 und des Gebührenreglements 39 .
 9. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -836,7 +843,7 @@ Artikel 57
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz vom 27. September 1970 über das Gesundheitswesen 37 wird
+Das Gesetz vom 27. September 1970 über das Gesundheitswesen 40 wird
 aufgehoben.
 Artikel 58
 
@@ -850,9 +857,25 @@ Gesetzes.
 dieses Gesetzes erteilte Bewilligung gültig.
 3 Personen oder Organisationen und Einrichtungen, die bisher eine Tätigkeit
 ausgeübt haben, die neu bewilligungspflichtig ist, haben innerhalb von
+___________
+36
+
+RB 3.9222
+RB 2.2345
+38
+RB 3.2512
+39
+RB 3.2521
+40
+RB 30.2111
+37
+
+16
+
+30.2111
 sechs Monaten seit Inkrafttreten dieses Gesetzes ein Bewilligungsgesuch
 einzureichen, ansonsten die weitere Ausübung dieser Tätigkeit untersagt ist.
-4 Die zuständige Direktion 38 kann genügend qualifizierten Personen, die vor
+4 Die zuständige Direktion 41 kann genügend qualifizierten Personen, die vor
 Inkrafttreten dieses Gesetzes während mindestens drei Jahren einen Beruf
 selbstständig ausgeübt haben, der neu bewilligungspflichtig ist, die Berufsausübungsbewilligung für höchstens fünf Jahre erteilen, auch wenn die
 gesetzlich geforderten Voraussetzungen nicht erfüllt sind.
@@ -860,21 +883,7 @@ gesetzlich geforderten Voraussetzungen nicht erfüllt sind.
 Bewilligung einreichen.
 6 Personen oder Organisationen und Einrichtungen, die beim Inkrafttreten
 dieses Gesetzes über eine Berufsausübungsbewilligung beziehungsweise
-Betriebsbewilligung verfügen, müssen innert dreier Monate nach Inkrafttre___________
-35
-
-RB 3.2512
-RB 3.2521
-37
-RB 30.2111
-38
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-36
-
-16
-
-30.2111
-ten dieses Gesetzes eine Haftpflichtversicherung nach Artikel 31 beziehungsweise Artikel 40 abschliessen.
+Betriebsbewilligung verfügen, müssen innert dreier Monate nach Inkrafttreten dieses Gesetzes eine Haftpflichtversicherung nach Artikel 31 beziehungsweise Artikel 40 abschliessen.
 7 Für die Umsetzung von Artikel 17 und 18 wird eine Umsetzungsfrist von
 einem Jahr gewährt.
 Artikel 59
@@ -882,15 +891,17 @@ Artikel 59
 Inkrafttreten
 
 1 Dieses Gesetz unterliegt der Volksabstimmung.
-2 Der Regierungsrat bestimmt, wann es in Kraft tritt 39 .
+2 Der Regierungsrat bestimmt, wann es in Kraft tritt 42 .
 
 Im Namen des Volkes
 Der Landammann: Dr. Markus Stadler
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-39
+41
+42
 
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
 Vom Regierungsrat in Kraft gesetzt auf den 1. September 2008 (AB vom 27. Juni 2008).
 
 17
