@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Bélarus"
 lang: "fr"
-version: "2012-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20121214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20121214-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Bélarus
 
 946.231.116.9
 
-du 28 juin 2006 (Etat le 14 décembre 2012)
+du 28 juin 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -227,7 +227,7 @@ Pinsk district
 
 ADDRESS
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 12 déc. 2012, en vigueur depuis le 14 déc. 2012 (RO 2012 7295).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 12 déc. 2012, en vigueur depuis le 14 déc. 2012 (RO 2012 7295).
 
 PASSPORT
 NUMBER
@@ -12478,7 +12478,7 @@ L’interdiction d’entrée et de transit frappe toutes les personnes physiques
 
 155
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 24 août 2011, en vigueur depuis le 27 août 2011 (RO 2011 3983).
+Nouvelle teneur selon le ch. I de l’O du DEFR du 24 août 2011, en vigueur depuis le 27 août 2011 (RO 2011 3983).
 
 946.231.116.9
 

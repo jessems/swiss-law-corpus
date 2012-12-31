@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2012-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20121214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20121214-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Bielorussia
 
 946.231.116.9
 
-del 28 giugno 2006 (Stato 14 dicembre 2012)
+del 28 giugno 2006 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -61,7 +61,7 @@ dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (R
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 b.
 
@@ -152,7 +152,7 @@ La presente ordinanza entra in vigore il 29 giugno 2006.
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 Allegato 13
 (art. 1 cpv. 1)
@@ -220,9 +220,9 @@ district
 Parahonsk,
 Pinsk district
 
-Nuovo testo giusta il n. I dell’O del DFE del 12 dic. 2012, in vigore dal 14 dic. 2012 (RU 2012 7295).
-
 ADDRESS
+
+Nuovo testo giusta il n. I dell’O del DEFR del 12 dic. 2012, in vigore dal 14 dic. 2012 (RU 2012 7295).
 
 PASSPORT
 NUMBER
@@ -247,6 +247,7 @@ Administration, he was
 directly responsible for
 organising fraudulent
 elections in 2006 and in
+the subsequent repres-
 
 946.231.116.9
 
@@ -306,6 +307,7 @@ Mogilev
 Praliaskouski, Aleh
 Vitoldavich
 Proleskovski, Oleg
+Vitoldovich (Proleskovsky,
 
 ПраляскоўсKк ПРОЛЕСКОВС
 i Алег
@@ -332,7 +334,7 @@ NUMBER
 
 POSITION
 
-the subsequent repression of peaceful demonstrators.
+sion of peaceful demonstrators.
 ID:
 Assistant to the Presi4241072A01 dent and former Deputy
 2PB1
@@ -358,10 +360,11 @@ support for the regime.
 Minister of Information,
 former Deputy Head of
 the President’s Administration, former Head of
+the General Directorate
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -384,7 +387,6 @@ ADDRESS
 PASSPORT
 NUMBER
 
-Vitoldovich (Proleskovsky,
 Oleg Vitoldovich
 
 6.
@@ -416,7 +418,6 @@ ID:
 
 POSITION
 
-the General Directorate
 for Ideology in the
 President’s Administration, former Director of
 the Centre of Analysis
@@ -446,6 +447,7 @@ repression of opposition
 students, and organised
 students in order to
 force them to vote for
+the regime. He played
 
 946.231.116.9
 
@@ -515,7 +517,6 @@ NUMBER
 
 POSITION
 
-the regime. He played
 an active role in organising fraudulent elections in 2008, 2010 and
 2012, and in the
 subsequent repression of
@@ -544,10 +545,11 @@ society and the
 democratic opposition.
 He also denied or
 deprived registration for
+NGOs and political
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -614,7 +616,6 @@ NUMBER
 
 POSITION
 
-NGOs and political
 parties and he ignored
 unlawful acts undertaken by the security
 services against the
@@ -640,8 +641,8 @@ Belarus.
 ID:
 Has close ties with
 3030154A12 President Lukashenka
-with whom he worked
 4PB9
+with whom he worked
 closely during the 1980s
 and mainly in 1990s.
 Former Chairman of the
@@ -649,6 +650,7 @@ Lower House of the
 Parliament, appointed
 by the President. He
 was one of the main
+actors in the fraudulent
 
 946.231.116.9
 
@@ -735,7 +737,6 @@ NUMBER
 
 POSITION
 
-actors in the fraudulent
 presidential election in
 2006.
 ID:
@@ -760,18 +761,19 @@ Lukashenko regime.
 ID:
 Has actively undermined
 3280966A01 democracy in Belarus.
-1PB2
 Former Member of the
+1PB2
 Upper House and a
 former leader of BRSM
 (Belarusian youth
 union). In particular, in
 the latter position, he
 was the main organiser
+behind actions by
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -837,7 +839,6 @@ NUMBER
 
 POSITION
 
-behind actions by
 BRSM activists against
 peaceful demonstrators
 protesting against the
@@ -868,6 +869,7 @@ of civil society from
 2004 to 2008. Since his
 appointment to the
 Constitutional Court in
+2008, he has faithfully
 
 946.231.116.9
 
@@ -915,7 +917,6 @@ NUMBER
 
 POSITION
 
-2008, he has faithfully
 implemented the repressive policies of the
 regime and has validated repressive laws
 even when they violated
@@ -944,10 +945,11 @@ democratic opposition,
 by refusing registration
 of NGOs and political
 parties, which in many
+cases has lead to their
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -963,6 +965,9 @@ NAMES
 
 Kharyton, Aliaksandr
 Khariton, Aleksandr
+
+ХАРИТОН
+Александр
 
 ХАРИТОН
 Александр
@@ -988,6 +993,7 @@ Ravutskaia, Nadzeia
 Zalauna (Ravutskaya,
 Nadzeya Zalauna)
 Reutskaia, Nadezhda
+Zalovna (Reutskaya,
 
 Равуцкая
 Надзея
@@ -995,20 +1001,17 @@ Reutskaia, Nadezhda
 
 12
 
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ХАРИТОН
-Александр
-
 РЕУТСКАЯ
 Надежда
 Заловна
 
+DATE OF
+BIRTH
+
 15.3.1949
+
+PLACE OF
+BIRTH
 
 Riazan district, Russia
 
@@ -1019,7 +1022,6 @@ NUMBER
 
 POSITION
 
-cases has lead to their
 abolition.
 Senior Consultant of the
 Division of Social
@@ -1052,6 +1054,7 @@ district of Minsk.
 Responsible for the
 repression of civil
 society and of the
+democratic opposition.
 
 946.231.116.9
 
@@ -1067,7 +1070,6 @@ spelling)
 NAMES
 (Russian spelling)
 
-Zalovna (Reutskaya,
 Nadezhda Zalovna)
 
 20.
@@ -1091,6 +1093,7 @@ Kupryianau, Mikalai
 Mikhailavich
 Kupriianov, Nikolai
 Mikhailovich (Kuprianov,
+Nikolai Mikhailovich;
 
 Купрыянаў
 Мiкалай
@@ -1115,7 +1118,6 @@ NUMBER
 
 POSITION
 
-democratic opposition.
 The way she has
 implemented her role
 has contributed to the
@@ -1144,10 +1146,11 @@ One of the main actors
 of the crackdown and
 repression of the
 democratic opposition
+and of civil society
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -1170,7 +1173,6 @@ ADDRESS
 PASSPORT
 NUMBER
 
-Nikolai Mikhailovich;
 Kupriyanov, Nikolai
 Mikhailovich)
 
@@ -1221,7 +1223,6 @@ ID:
 
 POSITION
 
-and of civil society
 between 2002 and 2008.
 Former Deputy Prosecutor General, a key role
 in the judicial system of
@@ -1250,6 +1251,7 @@ deputy Chairman of the
 KGB (2005–2007),
 former Deputy Head of
 the State Customs
+Committee.
 
 946.231.116.9
 
@@ -1312,7 +1314,6 @@ NUMBER
 
 POSITION
 
-Committee.
 Responsible for the
 repressive work of the
 KGB against civil
@@ -1344,10 +1345,11 @@ Member of the Central
 3210358C03 Election Committee and
 3PB6
 Chairman of the Regional Election Committee of the Brest region.
+As a Member of the
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -1411,6 +1413,7 @@ Pristupovschina,
 Minsk region
 д.
 Приступовщин
+а
 
 ADDRESS
 
@@ -1419,7 +1422,6 @@ NUMBER
 
 POSITION
 
-As a Member of the
 Central Electoral Commission, he was responsible for the violations
 of international electoral
 standards in the Presidential elections in 2006
@@ -1445,6 +1447,7 @@ democracy in Belarus.
 Former Сhairman of the
 Regional Electoral
 Commission of the
+Grodno district.
 
 946.231.116.9
 
@@ -1466,7 +1469,6 @@ BIRTH
 PLACE OF
 BIRTH
 
-а
 Дзержинского
 р-на Минской
 обл
@@ -1512,7 +1514,6 @@ NUMBER
 
 POSITION
 
-Grodno district.
 As Chairman of a
 Regional Electoral
 Commission, he was
@@ -1541,10 +1542,11 @@ democracy in Belarus.
 Former Сhairman of the
 Regional Electoral
 Commission of the
+Minsk region.
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -1606,7 +1608,6 @@ Minsk
 
 POSITION
 
-Minsk region.
 As Chairman of a
 Regional Electoral
 Commission, he was
@@ -1633,7 +1634,6 @@ Court. A former Judge
 of the Minsk Moskovski
 District Court and
 currently judge of the
-Supreme court. He
 
 946.231.116.9
 
@@ -1688,6 +1688,7 @@ MP0469554
 
 POSITION
 
+Supreme court. He
 sentenced the former
 presidential candidate,
 Alyaksandr Kazulin, to
@@ -1718,10 +1719,11 @@ In April 2012, he also
 gave his agreement to
 imposing preventive
 police supervision for
+two years on the promi-
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -1747,6 +1749,7 @@ Mihun, Andrei Arkadzevich
 Arkadzevich)
 Migun, Andrei Arkadievich
 (Migun, Andrey
+Arkadievich)
 
 20
 
@@ -1791,7 +1794,7 @@ Maksima 5316, Minsk
 
 POSITION
 
-two years on the prominent political activist,
+nent political activist,
 Pavel Vinagradau.
 Deputy President of the
 Minsk Central District
@@ -1819,6 +1822,7 @@ In 2006, he dealt with
 the case of the Civic
 Initiative «Partnership»
 for monitoring the
+Presidential elections in
 
 946.231.116.9
 
@@ -1830,17 +1834,6 @@ NAMES
 NAMES
 (Belarusian
 spelling)
-
-NAMES
-(Russian spelling)
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-Arkadievich)
 
 35.
 
@@ -1868,9 +1861,18 @@ Vladimirovich
 
 21
 
+NAMES
+(Russian spelling)
+
 ШЕЙМАН
 Виктор
 Владимирович
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
 
 26.5.1958
 
@@ -1887,7 +1889,6 @@ NUMBER
 
 POSITION
 
-Presidential elections in
 2006. The accusation
 presented by him against
 Nikolai Astreiko, Timofei
@@ -1912,10 +1913,11 @@ Gonchar, Anatoly
 Krasovski and Dmitri
 Zavadski in Belarus in
 1999-2000. Former
+Minister of Interior and
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -1979,7 +1981,6 @@ NUMBER
 
 POSITION
 
-Minister of Interior and
 also former Head of the
 President’s Security
 Service.
@@ -2005,6 +2006,7 @@ the Ministry of Interior’s Association of
 the veterans from
 special forces from the
 Ministry of Interior,
+former Head of the
 
 946.231.116.9
 
@@ -2067,7 +2069,20 @@ Podobed, Iuri Nikolaevich
 Slutsk (Minsk
 Region)
 
+41.
+
+Lukashenka, Viktar
+Aliaksandravich
+
+Лукашэнка
+Виктор
+Вiктар
+Александрович
+Аляксандравiч
+
 23
+
+28.11.1975
 
 ADDRESS
 
@@ -2076,7 +2091,6 @@ NUMBER
 
 POSITION
 
-former Head of the
 Special Response Group
 at the ministry of
 Interior (SOBR).
@@ -2101,10 +2115,13 @@ and was directly involved in the violent
 repression of peaceful
 demonstrations, notably
 in 2004 and 2008.
+Assistant/Aid to the
+President in National
+Security Affairs.
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -2113,22 +2130,21 @@ NAMES
 (Belarusian
 spelling)
 
-41.
+NAMES
+(Russian spelling)
 
-Lukashenka, Viktar
-Aliaksandravich
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
 Lukashenko, Viktor
 Aleksandrovich
 
-Лукашэнка
-Виктор
-Вiктар
-Александрович
-Аляксандравiч
-
-28.11.1975
-
 42.
+
+24
 
 Bazanau, Aliaksandr
 Viktaravich
@@ -2138,22 +2154,11 @@ Bazanov, Aleksandr Viktorovich
 Аляскандр
 Вiктаравiч
 
-26.11.1962
-
-24
-
-NAMES
-(Russian spelling)
-
 Базанов
 Александр
 Викторович
 
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
+26.11.1962
 
 Kazakhstan
 
@@ -2164,9 +2169,6 @@ NUMBER
 
 POSITION
 
-Assistant/Aid to the
-President in National
-Security Affairs.
 As one of the closest
 collaborators of his
 father, he has played a
@@ -2192,6 +2194,9 @@ He is one of the main
 sources of state propaganda, which supports
 and justifies the repression of the democratic
 opposition and of civil
+society. Democratic
+opposition and civil
+society are systemati-
 
 946.231.116.9
 
@@ -2200,27 +2205,40 @@ Provvedimenti nei confronti della Bielorussia
 NAMES
 (English transcription)
 
-43.
+NAMES
+(Belarusian
+spelling)
 
-25
+NAMES
+(Russian spelling)
+
+43.
 
 Guseu, Aliaksei Viktaravich
 Gusev, Aleksei Viktorovich
 (Gusev, Alexey Viktorovich)
 
-NAMES
-(Belarusian
-spelling)
-
 Гусеў
 Аляксей
 Вiктаравiч
 
-NAMES
-(Russian spelling)
-
 Гусев Алексей
 Викторович
+
+44.
+
+Kryshtapovich, Leu
+Eustafievich (Kryshtapovich, Leu Yeustafievich)
+
+Крыштаповiч
+Леў
+Еўстафьевiч
+
+Криштапович
+Лев
+Евстафьевич
+
+25
 
 DATE OF
 BIRTH
@@ -2235,9 +2253,7 @@ NUMBER
 
 POSITION
 
-society. Democratic
-opposition and civil
-society are systematically highlighted in a
+cally highlighted in a
 negative and derogatory
 way using falsified
 information.
@@ -2258,19 +2274,15 @@ opposition and civil
 society are systematically
 highlighted in a negative and derogatory way
 using falsified information.
+Deputy Director, Information and Analytical
+Centre of the Administration of the President.
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
-
-44.
-
-45.
-
-26
 
 NAMES
 (Belarusian
@@ -2279,27 +2291,23 @@ spelling)
 NAMES
 (Russian spelling)
 
-Kryshtapovich, Leu
-Крыштаповiч
-Eustafievich (KryshtaЛеў
-povich, Leu Yeustafievich) Еўстафьевiч
 Krishtapovich, Lev
 Evstafievich (Krishtapovich,
 Lev Yevstafievich)
 
-Криштапович
-Лев
-Евстафьевич
+45.
+
+26
 
 Kolas, Alena Piatrovna
 Kolos, Elena Petrovna
 (Kolos, Yelena Petrovna)
 
-Колос Елена
-Петровна
-
 Колас Алена
 Пятроўна
+
+Колос Елена
+Петровна
 
 DATE OF
 BIRTH
@@ -2314,8 +2322,6 @@ NUMBER
 
 POSITION
 
-Deputy Director, Information and Analytical
-Centre of the Administration of the President.
 An important source
 and voice of state
 propaganda, which
@@ -2339,6 +2345,9 @@ which provokes, supports and justifies the
 repression of the democratic opposition and of
 civil society. Democratic
 opposition and civil
+society are systematically highlighted in a
+negative and derogatory
+way using falsified
 
 946.231.116.9
 
@@ -2413,9 +2422,6 @@ NUMBER
 
 POSITION
 
-society are systematically highlighted in a
-negative and derogatory
-way using falsified
 information.
 ID:
 Minister for Foreign
@@ -2441,10 +2447,14 @@ He is the main creator
 of the regime’s ideology
 and state propaganda,
 which supports and
+justifies the repression
+of the democratic
+opposition and of civil
+society. Democratic
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -2455,8 +2465,6 @@ spelling)
 
 NAMES
 (Russian spelling)
-
-48.
 
 Maltsau, Leanid
 Siamionavich
@@ -2476,6 +2484,9 @@ Vtiurin, Andrei
 Aleksandrovich (Vtiurin,
 Andrey Aleksandrovich;
 Vtyurin, Andrei Aleksandrovich)
+Ipatau, Vadzim
+Dzmitryevich
+Ipatov, Vadim Dmitrievich
 
 Уцюрын
 Втюрин,
@@ -2483,21 +2494,7 @@ Vtyurin, Andrei Aleksandrovich)
 Андрей
 Аляксандравiч Александрович
 
-28
-
-МАЛЬЦЕВ
-Леонид
-Семенович
-
-DATE OF
-BIRTH
-
-29.8.1949
-
 1971
-
-PLACE OF
-BIRTH
 
 Vetenevka,
 Slonim raion,
@@ -2511,6 +2508,35 @@ Region
 области
 Penza, Russia
 
+Iпатаў Вадзiм
+Дзмiтрыевiч
+
+30.10.1964
+
+Ukraine
+
+28
+
+ИПАТОВ
+Вадим
+Дмитриевич
+
+29.8.1949
+
+PLACE OF
+BIRTH
+
+48.
+
+50.
+
+МАЛЬЦЕВ
+Леонид
+Семенович
+
+DATE OF
+BIRTH
+
 ADDRESS
 
 PASSPORT
@@ -2518,10 +2544,6 @@ NUMBER
 
 POSITION
 
-justifies the repression
-of the democratic
-opposition and of civil
-society. Democratic
 opposition and civil
 society are systematically highlighted in a
 negative and derogatory
@@ -2546,6 +2568,12 @@ service took part in
 interrogations of political activists after the
 demonstrations on
 19 December 2010.
+ID:
+Deputy Chairperson,
+3301064A00 Central Electoral Com4PB5
+mission (CEC). As a
+Member of the CEC, he
+was responsible for the
 
 946.231.116.9
 
@@ -2561,29 +2589,6 @@ spelling)
 NAMES
 (Russian spelling)
 
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-50.
-
-Ipatau, Vadzim
-Dzmitryevich
-Ipatov, Vadim Dmitrievich
-
-Iпатаў Вадзiм
-Дзмiтрыевiч
-
-ИПАТОВ
-Вадим
-Дмитриевич
-
-30.10.1964
-
-Ukraine
-
 51.
 
 Bushnaia, Natallia
@@ -2593,26 +2598,42 @@ Bushnaia, Natalia
 Vladimirovna (Bushnaya,
 Natalya Vladimirovna)
 
-Бушная
-Бушная,
-Наталля
-Наталья
-Уладзiмiраўна Владимировна
-
-1953
-
-Mogilev
-
 52.
 
 Bushchyk, Vasil Vasilievich Бушчык
 Bushchik, Vasili Vasilievich Васiль
 Васiльевiч
 
-29
-
 Бущик, Василий
 Васильевич
+
+53.
+
+Katsuba, Sviatlana Piatrouna Кацуба
+Katsubo, Svetlana Petrovna Святлана
+Пятроўна
+
+Кацубо,
+Светлана
+Петровна
+
+29
+
+Бушная
+Бушная,
+Наталля
+Наталья
+Уладзiмiраўна Владимировна
+
+DATE OF
+BIRTH
+
+1953
+
+PLACE OF
+BIRTH
+
+Mogilev
 
 ADDRESS
 
@@ -2621,12 +2642,6 @@ NUMBER
 
 POSITION
 
-ID:
-Deputy Chairperson,
-3301064A00 Central Electoral Com4PB5
-mission (CEC). As a
-Member of the CEC, he
-was responsible for the
 violations of international electoral standards in the Presidential
 elections on
 19 December 2010.
@@ -2646,10 +2661,16 @@ CEC, he was responsible for the violations
 of international electoral
 standards in the Presidential elections on
 19 December 2010.
+Member of the Central
+Electoral Commission
+(CEC). As a Member of
+the CEC, she was
+responsible for the
+violations of interna-
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -2660,16 +2681,6 @@ spelling)
 
 NAMES
 (Russian spelling)
-
-53.
-
-Katsuba, Sviatlana Piatrouna Кацуба
-Katsubo, Svetlana Petrovna Святлана
-Пятроўна
-
-Кацубо,
-Светлана
-Петровна
 
 54.
 
@@ -2704,6 +2715,21 @@ Eduard Vasilyevich)
 Эдуард
 Васильевич
 
+56.
+
+Rakhmanava, Maryna
+Iurievna
+Rakhmanova, Marina
+Iurievna
+
+Рахманава
+Марына
+Юр’еўна
+
+Рахманова,
+Марина
+Юрьевна
+
 30
 
 DATE OF
@@ -2719,12 +2745,7 @@ NUMBER
 
 POSITION
 
-Member of the Central
-Electoral Commission
-(CEC). As a Member of
-the CEC, she was
-responsible for the
-violations of international electoral standards in the Presidential
+tional electoral standards in the Presidential
 elections on
 19 December 2010.
 Has actively undermined democracy in
@@ -2744,6 +2765,10 @@ responsible for the
 violations of international electoral standards in the Presidential
 elections on
 19 December 2010.
+Member of the Electoral
+Commission (CEC).
+As a Member of the
+Central Electoral Commission, she was responsible for the viola-
 
 946.231.116.9
 
@@ -2758,21 +2783,6 @@ spelling)
 
 NAMES
 (Russian spelling)
-
-56.
-
-Rakhmanava, Maryna
-Iurievna
-Rakhmanova, Marina
-Iurievna
-
-Рахманава
-Марына
-Юр’еўна
-
-Рахманова,
-Марина
-Юрьевна
 
 57.
 
@@ -2816,10 +2826,7 @@ NUMBER
 
 POSITION
 
-Member of the Electoral
-Commission (CEC).
-As a Member of the
-Central Electoral Commission, she was responsible for the violations of international
+tions of international
 electoral
 standards in the Presidential elections on
 19 December 2010.
@@ -2840,10 +2847,15 @@ pro-regime regional
 trade union organisation.
 As Chairman of a
 Regional Electoral
+Commission, he was
+responsible for the
+violations of international electoral
+standards in the Presidential elections on 19
+December 2010 in the
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -2868,6 +2880,10 @@ Vyacheslav Yefimovich)
 Вячаслаў
 Яфiмавiч
 
+Крюковский,
+Вячеслав
+Ефимович
+
 60.
 
 Stosh, Mikalai Mikalaevich
@@ -2877,11 +2893,19 @@ Stosh, Nikolai Nikolaevich
 Мiкалаевiч
 Николаевич
 
+61.
+
+Sauko, Valery Iosifavich
+Savko, Valeri Iosifovich
+
+Саўко
+Валерый
+Iосiфавiч
+
 32
 
-Крюковский,
-Вячеслав
-Ефимович
+Савко, Валерий
+Иосифович
 
 DATE OF
 BIRTH
@@ -2896,11 +2920,6 @@ NUMBER
 
 POSITION
 
-Commission, he was
-responsible for the
-violations of international electoral
-standards in the Presidential elections on 19
-December 2010 in the
 Brest region.
 Head of Regional
 Election Commission
@@ -2920,6 +2939,15 @@ Chairman of a Regional
 Electoral Commission,
 he was responsible for
 the violations of international electoral
+standards in the Presidential elections on
+19 December 2010 in
+the Gomel region.
+Head of Regional
+Election Commission
+(REC), Grodno Region.
+As Chairman of a
+Regional Electoral
+Commission, he was
 
 946.231.116.9
 
@@ -2932,18 +2960,6 @@ NAMES
 (Belarusian
 spelling)
 
-NAMES
-(Russian spelling)
-
-61.
-
-Sauko, Valery Iosifavich
-Savko, Valeri Iosifovich
-
-Саўко
-Валерый
-Iосiфавiч
-
 62.
 
 Vasilieu, Aliaksei
@@ -2953,16 +2969,27 @@ Vasiliev, Aleksei
 Aleksandrovich (Vasilyev,
 Alexey Alexandrovich)
 
+63.
+
+Berastau, Valery Vasilievich Берастаў
+Berestov, Valeri Vasilievich Валерый
+Васiльевiч
+(Berestov, Valeriy Vasilyevich)
+
+33
+
+NAMES
+(Russian spelling)
+
 Васiльеў
 Васильев,
 Аляксей
 Алексей
 Аляксандравiч Александрович
 
-33
-
-Савко, Валерий
-Иосифович
+Берестов,
+Валерий
+Васильевич
 
 DATE OF
 BIRTH
@@ -2977,15 +3004,6 @@ NUMBER
 
 POSITION
 
-standards in the Presidential elections on
-19 December 2010 in
-the Gomel region.
-Head of Regional
-Election Commission
-(REC), Grodno Region.
-As Chairman of a
-Regional Electoral
-Commission, he was
 responsible for the
 violations of international electoral standards
 in the Presidential
@@ -3002,10 +3020,19 @@ violations of international electoral standards in the
 Presidential elections on
 19 December 2010 in
 the Minsk region.
+Head of Regional
+Election Commission
+in the Mogilev region.
+As the Chairman of a
+Regional Electoral
+Commission, he was
+responsible for the
+violations of international electoral standards in the Presidential
+elections on 19 December 2010 in the Mogilev
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -3017,16 +3044,8 @@ spelling)
 NAMES
 (Russian spelling)
 
-63.
-
-Berastau, Valery Vasilievich Берастаў
-Berestov, Valeri Vasilievich Валерый
-Васiльевiч
-(Berestov, Valeriy Vasilyevich)
-
-Берестов,
-Валерий
-Васильевич
+DATE OF
+BIRTH
 
 64.
 
@@ -3044,6 +3063,8 @@ Grigoriy Alekseyevich)
 Григорий
 Алексеевич
 
+13.2.1955
+
 65.
 
 Shved, Andrei Ivanavich
@@ -3058,11 +3079,6 @@ Iванавiч
 
 34
 
-DATE OF
-BIRTH
-
-13.2.1955
-
 PLACE OF
 BIRTH
 
@@ -3073,15 +3089,6 @@ NUMBER
 
 POSITION
 
-Head of Regional
-Election Commission
-in the Mogilev region.
-As the Chairman of a
-Regional Electoral
-Commission, he was
-responsible for the
-violations of international electoral standards in the Presidential
-elections on 19 December 2010 in the Mogilev
 region.
 ID:
 Prosecutor General.
@@ -3102,6 +3109,17 @@ Upon request of the
 KGB, he initiated the
 investigation of the
 case of Ales Byaliatski,
+one of the most prominent human rights
+defenders, Chief of the
+Belarusian Human
+Rights Centre ’Vyasna’,
+Vice President of FIDH.
+A. Byalyatski was active
+in defending and providing assistance to
+those who suffered
+from repression in
+relation to the
+19 December 2010
 
 946.231.116.9
 
@@ -3137,6 +3155,17 @@ Aleksandrovich
 Конан Вiктар Конон, Виктoр
 Аляксандравiч Александрович
 
+68.
+
+Stuk, Aliaksei
+Kanstantsinavich
+Stuk, Aleksei
+Konstantinovich (Stuk,
+Alexey Konstantinovich)
+
+Стук Аляксей Стук, Алексей
+Канстанцiнавiч Константинович
+
 35
 
 Лашин,
@@ -3156,17 +3185,6 @@ NUMBER
 
 POSITION
 
-one of the most prominent human rights
-defenders, Chief of the
-Belarusian Human
-Rights Centre ’Vyasna’,
-Vice President of FIDH.
-A. Byalyatski was active
-in defending and providing assistance to
-those who suffered
-from repression in
-relation to the
-19 December 2010
 elections and the
 repression of civil
 society and of the
@@ -3185,10 +3203,21 @@ General, he was in
 charge and directly
 involved in all the
 intelligence activities
+carried out by the
+Prosecutor General’s
+office against independent and opposition
+entities, including in
+2010.
+Deputy Prosecutor
+General.
+In 2007-2008, he
+opened cases against
+independent media,
+journalists and opposi-
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -3200,17 +3229,6 @@ spelling)
 NAMES
 (Russian spelling)
 
-68.
-
-Stuk, Aliaksei
-Kanstantsinavich
-Stuk, Aleksei
-Konstantinovich (Stuk,
-Alexey Konstantinovich)
-
-Стук Аляксей Стук, Алексей
-Канстанцiнавiч Константинович
-
 69.
 
 Kuklis, Mikalai Ivanovich
@@ -3219,63 +3237,6 @@ Kuklis, Nikolai Ivanovich
 Куклiс
 Мiкалай
 Iванавiч
-
-36
-
-Куклис,
-Николай
-Иванович
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
-carried out by the
-Prosecutor General’s
-office against independent and opposition
-entities, including in
-2010.
-Deputy Prosecutor
-General.
-In 2007-2008, he
-opened cases against
-independent media,
-journalists and opposition parties. He authorised searches by the
-KGB officers of the
-premises of «Radio
-Racyja», «ERB» television «Belsat», in the
-Grodno office of the
-Belarusian Popular
-Front and the NGO
-«Batskavshchyna», as
-well the apartments of
-17 journalists.
-Deputy Prosecutor
-General. Responsible
-for the repression of
-civil society following
-the December 2010
-elections.
-
-946.231.116.9
-
-Provvedimenti nei confronti della Bielorussia
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian
-spelling)
 
 70.
 
@@ -3297,8 +3258,70 @@ Dysko, Gennadi Iosifovich
 Генадзь
 Iосiфавiч
 
+36
+
+Куклис,
+Николай
+Иванович
+
 Дыско, Генадий
 Иосифович
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
+tion parties. He authorised searches by the
+KGB officers of the
+premises of «Radio
+Racyja», «ERB» television «Belsat», in the
+Grodno office of the
+Belarusian Popular
+Front and the NGO
+«Batskavshchyna», as
+well the apartments of
+17 journalists.
+Deputy Prosecutor
+General. Responsible
+for the repression of
+civil society following
+the December 2010
+elections.
+Prosecutor of the
+District of Brest.
+Responsible for the
+repression of civil
+society following the
+December 2010 elections.
+Prosecutor of the
+District of Vitebsk.
+Responsible for the
+repression of civil
+society following the
+December 2010 elections.
+
+946.231.116.9
+
+Provvedimenti nei confronti della Bielorussia
+
+NAMES
+(English transcription)
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
 
 72.
 
@@ -3320,77 +3343,13 @@ Mikalaevich
 Morozov, Viktor
 Nikolaevich
 
-Морозов,
-Виктор
-Николаевич
-
-37
-
 Марозаў
 Вiктар
 Мiкалаевiч
 
-NAMES
-(Russian spelling)
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
-Prosecutor of the
-District of Brest.
-Responsible for the
-repression of civil
-society following the
-December 2010 elections.
-Prosecutor of the
-District of Vitebsk.
-Responsible for the
-repression of civil
-society following the
-December 2010 elections.
-Deputy Head of the
-Investigation Committee, former Prosecutor
-of the District of Gomel.
-Responsible for the
-repression of civil
-society following the
-December 2010 elections.
-Prosecutor of the
-District of Grodno.
-Responsible for the
-repression of civil
-society following the
-December 2010 elections.
-
-946.231.116.9
-
-Commercio con l’estero
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
+Морозов,
+Виктор
+Николаевич
 
 74.
 
@@ -3407,10 +3366,6 @@ Mikhailovich
 Александр
 Михайлович
 
-1959
-
-Mogilev
-
 75.
 
 Siankevich, Eduard
@@ -3424,6 +3379,65 @@ Aleksandrovich
 Эдуард
 Аляксандравiч Александрович
 
+37
+
+DATE OF
+BIRTH
+
+1959
+
+PLACE OF
+BIRTH
+
+Mogilev
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
+Deputy Head of the
+Investigation Committee, former Prosecutor
+of the District of Gomel.
+Responsible for the
+repression of civil
+society following the
+December 2010 elections.
+Prosecutor of the
+District of Grodno.
+Responsible for the
+repression of civil
+society following the
+December 2010 elections.
+Prosecutor of the
+District of Minsk.
+Responsible for the
+repression of civil
+society following the
+December 2010 elections.
+Prosecutor of the
+District of Mogilev.
+Responsible for the
+repression of civil
+society following the
+December 2010 elections.
+
+946.231.116.9
+
+Commercio con l'estero
+
+NAMES
+(English transcription)
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
+
 76.
 
 Kulik, Mikalai Mikalaevich
@@ -3432,6 +3446,9 @@ Kulik, Nikolai Nikolaievich
 Кулiк
 Мiкалай
 Мiкалаевiч
+
+Кулик, Николай
+Николаевич
 
 77.
 
@@ -3451,19 +3468,41 @@ Konstantinovich
 Dranitsa, Aliaksandr
 Mikalaevich
 Dranitsa, Aleksandr
+Nikolaevich
 
 Дранiца
 Аляксандр
 Мiкалаевiч
 
-38
-
-Кулик, Николай
-Николаевич
-
 Драница,
 Александр
 Николаевич
+
+79.
+
+Bileichyk, Aliaksandr
+Uladzimiravich
+Bileichik, Aleksandr
+Vladimirovich (Bileychik,
+Aleksandr Vladimirovich)
+
+Бiлейчык
+Аляксандр
+Уладзiмiравiч
+
+БИЛЕЙЧИК
+Александр
+Владимирович
+
+38
+
+DATE OF
+BIRTH
+
+1964
+
+PLACE OF
+BIRTH
 
 ADDRESS
 
@@ -3472,18 +3511,6 @@ NUMBER
 
 POSITION
 
-Prosecutor of the
-District of Minsk.
-Responsible for the
-repression of civil
-society following the
-December 2010 elections.
-Prosecutor of the
-District of Mogilev.
-Responsible for the
-repression of civil
-society following the
-December 2010 elections.
 Prosecutor of the City of
 Minsk until 31 July
 2012. Responsible for
@@ -3499,6 +3526,19 @@ December 2010 elections.
 Army Prosecutor.
 Responsible for the
 repression of civil
+society following the
+December 2010 elections.
+First Deputy Minister
+of Justice, in charge of
+the judicial services, the
+civil status and the
+notaries’ services.
+His functions include
+the supervision of,
+and control over, the
+Legal Bar. He has
+played a major role in
+almost systematically
 
 946.231.116.9
 
@@ -3520,25 +3560,6 @@ BIRTH
 PLACE OF
 BIRTH
 
-Nikolaevich
-79.
-
-Bileichyk, Aliaksandr
-Uladzimiravich
-Bileichik, Aleksandr
-Vladimirovich (Bileychik,
-Aleksandr Vladimirovich)
-
-Бiлейчык
-Аляксандр
-Уладзiмiравiч
-
-БИЛЕЙЧИК
-Александр
-Владимирович
-
-1964
-
 80.
 
 Lomats, Zianon Kuzmich
@@ -3552,9 +3573,27 @@ Lomat, Zenon Kuzmich
 
 1944
 
-39
-
 Karabani
+
+81.
+
+Kuliashou, Anatol Nilavich
+Kuleshov, Anatoli Nilovich
+
+Куляшоў
+Анатоль
+Нiлавiч
+
+Кулешов
+Анатолий
+Нилович
+
+25.07.1959
+
+Ali-Bairamly,
+Azerbaijan
+
+39
 
 ADDRESS
 
@@ -3563,19 +3602,6 @@ NUMBER
 
 POSITION
 
-society following the
-December 2010 elections.
-First Deputy Minister
-of Justice, in charge of
-the judicial services, the
-civil status and the
-notaries’ services.
-His functions include
-the supervision of,
-and control over, the
-Legal Bar. He has
-played a major role in
-almost systematically
 debarring lawyers who
 defended political
 prisoners.
@@ -3593,65 +3619,6 @@ Belarusian Human
 Rights Centre ’Vyasna’,
 Vice President of FIDH.
 A. Byalyatski was active
-
-946.231.116.9
-
-Commercio con l’estero
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-81.
-
-Kuliashou, Anatol Nilavich
-Kuleshov, Anatoli Nilovich
-
-Куляшоў
-Анатоль
-Нiлавiч
-
-82.
-
-Piakarski, Aleh
-Anatolievich
-Pekarski, Oleg Anatolievich
-
-Пякарскi Алег Пекарский,
-Анатольевiч
-Олег
-Анатольевич
-
-40
-
-Кулешов
-Анатолий
-Нилович
-
-DATE OF
-BIRTH
-
-25.07.1959
-
-PLACE OF
-BIRTH
-
-Ali-Bairamly,
-Azerbaijan
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
 in defending and providing assistance to
 those who suffered from
 repression in relation to
@@ -3666,27 +3633,10 @@ Has been actively
 sion of civil society in
 Belarus. In his former role
 as Minister of Interior he
-commanded the troops
-of the Ministry of
-Interior that brutally
-repressed the peaceful
-demonstrations on
-19 December 2010 and
-showed some pride for
-this responsibility.
-Assigned to the army
-reserve forces in January 2012.
-ID:
-Has been actively
-3130564A04 involved in the repres1PB9
-sion of civil society in
-Belarus. As former first
-Deputy Minister of
-Interior, he was responsible for the repression
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -3700,6 +3650,17 @@ NAMES
 
 DATE OF
 BIRTH
+
+82.
+
+Piakarski, Aleh
+Anatolievich
+Pekarski, Oleg Anatolievich
+
+Пякарскi Алег Пекарский,
+Анатольевiч
+Олег
+Анатольевич
 
 83.
 
@@ -3729,10 +3690,6 @@ Iauseev, Ihar
 Uladzimiravich (Yauseev,
 Ihar Uladzimiravich;
 Yauseyev, Ihar
-Uladzimiravich)
-Evseev, Igor Vladimirovich
-(Yevseev, Igor Vladimirovich; Yevseyev, Igor
-Vladimirovich)
 
 Яўсееў Iгар
 Уладзiмiравiч
@@ -3742,7 +3699,7 @@ Vladimirovich)
 
 1968
 
-41
+40
 
 PLACE OF
 BIRTH
@@ -3754,6 +3711,23 @@ NUMBER
 
 POSITION
 
+commanded the troops
+of the Ministry of
+Interior that brutally
+repressed the peaceful
+demonstrations on
+19 December 2010 and
+showed some pride for
+this responsibility.
+Assigned to the army
+reserve forces in January 2012.
+ID:
+Has been actively
+3130564A04 involved in the repres1PB9
+sion of civil society in
+Belarus. As former first
+Deputy Minister of
+Interior, he was responsible for the repression
 of civil society following the December 2010
 elections.
 ID:
@@ -3769,6 +3743,55 @@ Head of the regional
 Vitebsk police. Former
 Deputy Head of Minsk
 Police and Head of the
+
+946.231.116.9
+
+Provvedimenti nei confronti della Bielorussia
+
+NAMES
+(English transcription)
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
+
+DATE OF
+BIRTH
+
+Uladzimiravich)
+Evseev, Igor Vladimirovich
+(Yevseev, Igor Vladimirovich; Yevseyev, Igor
+Vladimirovich)
+
+85.
+
+41
+
+Farmahei, Leanid
+Фармагей
+ФАРМАГЕЙ,
+27.08.1962
+Kanstantsinavich (FarЛеанiд
+Леонид
+mahey, Leanid KanstantsiКанстанцiнавiч Константинович
+navich)
+Farmagei, Leonid
+Konstantinovich (Farmagey,
+Leonid Konstantinovich)
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
 Minsk anti- riot
 (OMON) operation
 team. He commanded
@@ -3785,67 +3808,6 @@ In 2011, he also
 commanded the troops
 that repressed several
 other protests by
-
-946.231.116.9
-
-Commercio con l’estero
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-DATE OF
-BIRTH
-
-85.
-
-Farmahei, Leanid
-Фармагей
-ФАРМАГЕЙ,
-27.08.1962
-Kanstantsinavich (FarЛеанiд
-Леонид
-mahey, Leanid KanstantsiКанстанцiнавiч Константинович
-navich)
-Farmagei, Leonid
-Konstantinovich (Farmagey,
-Leonid Konstantinovich)
-
-86.
-
-Lukomski, Aliaksandr
-Valiantsinavich
-Lukomski, Aleksandr
-Valentinovich
-
-42
-
-Лукомскi
-Аляксандр
-Валянцiнавiч
-
-Лукомский,
-Александр
-Валентинович
-
-12.08.1971
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
 political activists and
 peaceful citizens in
 Minsk.
@@ -3859,6 +3821,64 @@ former role (until June
 Minsk, he commanded
 the Minsk militia forces
 that brutally repressed a
+
+946.231.116.9
+
+Commercio con l'estero
+
+NAMES
+(English transcription)
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
+
+86.
+
+Lukomski, Aliaksandr
+Valiantsinavich
+Lukomski, Aleksandr
+Valentinovich
+
+Лукомскi
+Аляксандр
+Валянцiнавiч
+
+87.
+
+Zaitsau, Vadzim Iurievich
+Zaitsev, Vadim Iurievich
+
+Зайцаў Вадзiм Зайцев, Вадим
+Юр’евiч
+Юрьевич
+
+42
+
+Лукомский,
+Александр
+Валентинович
+
+DATE OF
+BIRTH
+
+12.08.1971
+
+1964
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
 demonstration on
 19 December 2010.
 ID:
@@ -3877,47 +3897,6 @@ acknowledgement letter
 from President Lukashenka in February
 2011. In June 2011, he
 also commanded troops
-
-946.231.116.9
-
-Provvedimenti nei confronti della Bielorussia
-
-NAMES
-(English transcription)
-
-87.
-
-43
-
-Zaitsau, Vadzim Iurievich
-Zaitsev, Vadim Iurievich
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-Зайцаў Вадзiм Зайцев, Вадим
-Юр’евiч
-Юрьевич
-
-DATE OF
-BIRTH
-
-1964
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
 that repressed peaceful
 citizens in Minsk.
 Head of the KGB.
@@ -3931,25 +3910,10 @@ through the media, of
 false information about
 the demonstrators on
 19 December 2010,
-alleging that they had
-brought materials to be
-used as weapons. He
-personally threatened
-the lives and health of
-the wife and child of
-former presidential
-candidate, Andrei
-Sannikov. He is the
-main initiator of orders
-for unlawful harassment
-of democratic opposition, the torture of
-political opponents and
-the mistreatment of
-prisoners.
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -3960,9 +3924,6 @@ spelling)
 
 NAMES
 (Russian spelling)
-
-DATE OF
-BIRTH
 
 88.
 
@@ -3978,8 +3939,6 @@ Nikolaevich
 Дедков, Леонид
 Николаевич
 
-10.1964
-
 89.
 
 Bakhmatau, Ihar
@@ -3993,16 +3952,12 @@ Andreevich
 Бахматов, Игорь
 Андреевич
 
-90.
+43
 
-Tsertsel, Ivan Stanislavavich Церцель Iван
-Станiслававiч
-Tertel, Ivan Stanislavovich
+DATE OF
+BIRTH
 
-Тертель Иван
-Станиславович
-
-44
+10.1964
 
 PLACE OF
 BIRTH
@@ -4012,12 +3967,27 @@ ADDRESS
 PASSPORT
 NUMBER
 
-POSITION
-
 ID:
 3271064M0
 00PB3
 
+POSITION
+
+alleging that they had
+brought materials to be
+used as weapons. He
+personally threatened
+the lives and health of
+the wife and child of
+former presidential
+candidate, Andrei
+Sannikov. He is the
+main initiator of orders
+for unlawful harassment
+of democratic opposition, the torture of
+political opponents and
+the mistreatment of
+prisoners.
 As Deputy Head of the
 KGB, shares responsibility for the repressive
 work of the KGB
@@ -4031,24 +4001,10 @@ KGB, in charge of the
 staff and the organisation of their tasks, he
 was responsible for the
 repressive work of the
-KGB against civil
-society and democratic
-opposition. Reassigned
-to the reserve forces in
-May 2012.
-Deputy Head of the
-KGB, in charge of
-economic crime and the
-fight against corruption.
-Responsible for the
-repressive work of the
-KGB against civil society
-and the democratic
-opposition.
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -4059,6 +4015,15 @@ spelling)
 
 NAMES
 (Russian spelling)
+
+90.
+
+Tsertsel, Ivan Stanislavavich Церцель Iван
+Станiслававiч
+Tertel, Ivan Stanislavovich
+
+Тертель Иван
+Станиславович
 
 91.
 
@@ -4086,7 +4051,7 @@ Vegera, Viktor Pavlovich
 Вегера Виктор
 Павлович
 
-45
+44
 
 DATE OF
 BIRTH
@@ -4101,6 +4066,20 @@ NUMBER
 
 POSITION
 
+KGB against civil
+society and democratic
+opposition. Reassigned
+to the reserve forces in
+May 2012.
+Deputy Head of the
+KGB, in charge of
+economic crime and the
+fight against corruption.
+Responsible for the
+repressive work of the
+KGB against civil society
+and the democratic
+opposition.
 Deputy Head of CIS
 Anti-terrorism Centre
 and Former Deputy
@@ -4117,23 +4096,11 @@ KGB.
 Responsible for the
 repressive work of the
 KGB against civil society
-and democratic opposition. He was the initiator of the case of the
-political prisoner Ales
-Byaliatski, one of the
-most prominent human
-rights defenders, Chief
-of the Belarusian
-Human Rights Centre
-«Vyasna», Vice President of FIDH. A.
-Byalyatski was active in
-defending and providing
-assistance to those who
-suffered from repression
-in relation to the
+and democratic opposi-
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -4162,13 +4129,11 @@ Konstantinovich
 
 Tratsiak, Piotr
 Uladzimiravich
-Tretiak, Petr Vladimirovich
-(Tretyak, Piotr Vladimirovich)
 
 Траццяк Петр
 Уладзiмiравiч
 
-46
+45
 
 Третьяк, Петр
 Владимирович
@@ -4186,6 +4151,19 @@ NUMBER
 
 POSITION
 
+tion. He was the initiator of the case of the
+political prisoner Ales
+Byaliatski, one of the
+most prominent human
+rights defenders, Chief
+of the Belarusian
+Human Rights Centre
+«Vyasna», Vice President of FIDH. A.
+Byalyatski was active in
+defending and providing
+assistance to those who
+suffered from repression
+in relation to the
 19 December 2010
 elections and the
 crackdown on civil
@@ -4200,21 +4178,11 @@ work of the KGB
 against civil society and
 democratic opposition.
 Has been actively
-involved in the repression of civil society in
-Belarus. As a former
-Deputy Head of the
-KGB and Member of
-the Commission of the
-Security Council on
-radio frequencies, he
-was responsible for the
-repressive work of the
-KGB against civil society
-and democratic opposition.
+involved in the repres-
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -4225,6 +4193,9 @@ spelling)
 
 NAMES
 (Russian spelling)
+
+Tretiak, Petr Vladimirovich
+(Tretyak, Piotr Vladimirovich)
 
 95.
 
@@ -4246,18 +4217,14 @@ Iванавiч
 
 Talstashou, Aliaksandr
 Alehavich
-Tolstashov, Aleksandr
-Olegovich
 
 Талсташоў
 Аляксандр
-Алегавiч
 
 Толсташов
 Александр
-Олегович
 
-47
+46
 
 DATE OF
 BIRTH
@@ -4272,6 +4239,17 @@ NUMBER
 
 POSITION
 
+sion of civil society in
+Belarus. As a former
+Deputy Head of the
+KGB and Member of
+the Commission of the
+Security Council on
+radio frequencies, he
+was responsible for the
+repressive work of the
+KGB against civil society
+and democratic opposition.
 Has been actively
 involved in the repression of civil society in
 Belarus. A s a former
@@ -4289,16 +4267,10 @@ demonstration on 19
 December 2010.
 Head of the KGB Board
 on Protection of the
-Constitutional Order and
-Fight Against Terrorism.
-Responsible for the
-repressive work of the
-KGB against civil society
-and democratic opposition.
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -4310,8 +4282,12 @@ spelling)
 NAMES
 (Russian spelling)
 
-DATE OF
-BIRTH
+Tolstashov, Aleksandr
+Olegovich
+
+Алегавiч
+
+Олегович
 
 97.
 
@@ -4325,8 +4301,6 @@ Vladimirovich
 
 Русак Виктор
 Владимирович
-
-7.2.1955
 
 98.
 
@@ -4352,10 +4326,15 @@ Voropaev, Igor Grigorievich
 (Voropayev, Igor
 Grigoryevich)
 
-48
+47
 
 Воропаев Игорь
 Григорьевич
+
+DATE OF
+BIRTH
+
+7.2.1955
 
 PLACE OF
 BIRTH
@@ -4367,6 +4346,12 @@ NUMBER
 
 POSITION
 
+Constitutional Order and
+Fight Against Terrorism.
+Responsible for the
+repressive work of the
+KGB against civil society
+and democratic opposition.
 ID:
 Head of the KGB Board
 3070255A00 on Economic Security.
@@ -4390,18 +4375,18 @@ control of the State
 military- industrial
 committee and former
 Head of the KGB Board
-on State Communications. Responsible for
-the repressive work of
-the KGB against civil
-society and democratic
-opposition.
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
+
+100. Kalach, Uladzimir
+Viktaravich
+Kalach, Vladimir
+Viktorovich
 
 NAMES
 (Belarusian
@@ -4431,28 +4416,13 @@ Busko, Igor Evgenievich
 102. Korzh, Ivan Aliakseevich
 Korzh, Ivan Alekseevich
 
-Корж Iван
-Аляксеевiч
-
 Корж Иван
 Алексеевич
 
-103. Siarheenka, Ihar Piatrovich
-Sergeenko, Igor Petrovich
-(Sergeyenko, Igor Petrovich)
+48
 
-Сяргеенка
-Iгар Пятровiч
-
-Сергеенко
-Игорь Петрович
-
-100. Kalach, Uladzimir
-Viktaravich
-Kalach, Vladimir
-Viktorovich
-
-49
+Корж Iван
+Аляксеевiч
 
 DATE OF
 BIRTH
@@ -4467,6 +4437,11 @@ NUMBER
 
 POSITION
 
+on State Communications. Responsible for
+the repressive work of
+the KGB against civil
+society and democratic
+opposition.
 Head of the KGB of the
 region and city of
 Minsk and former
@@ -4487,24 +4462,13 @@ repressive work of the
 KGB against civil society
 and democratic opposition in the region of
 Grodno.
-Head of the KGB of the
-City District of Mogilev.
-Responsible for the
-repressive work of the
-KGB against civil society
-and democratic opposi-
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
-
-104. Herasimenka, Henadz
-Anatolievich
-Gerasimenko, Gennadi
-Anatolievich
 
 NAMES
 (Belarusian
@@ -4512,6 +4476,21 @@ spelling)
 
 NAMES
 (Russian spelling)
+
+103. Siarheenka, Ihar Piatrovich
+Sergeenko, Igor Petrovich
+(Sergeyenko, Igor Petrovich)
+
+Сяргеенка
+Iгар Пятровiч
+
+Сергеенко
+Игорь Петрович
+
+104. Herasimenka, Henadz
+Anatolievich
+Gerasimenko, Gennadi
+Anatolievich
 
 Герасiменка
 Генадзь
@@ -4532,17 +4511,14 @@ Leskovski, Ivan Anatolievich Анатольевiч
 Анатольевич
 
 106. Maslakou, Valery Anatolievich
-Maslakov, Valeri Anatolievich
 
 Маслаков
 Валерий
-Анатольевич
 
-50
+49
 
 Маслакоў
 Валерый
-Анатольевiч
 
 DATE OF
 BIRTH
@@ -4557,7 +4533,12 @@ NUMBER
 
 POSITION
 
-tion in the region of
+Head of the KGB of the
+City District of Mogilev.
+Responsible for the
+repressive work of the
+KGB against civil society
+and democratic opposition in the region of
 Mogilev.
 Deputy Head of the
 Institute of National
@@ -4578,14 +4559,11 @@ against civil society and
 democratic opposition in
 the region of Gomel.
 Head of the KGB Board
-of Intelligence. Responsible for the repressive
-work of the KGB
-against civil society and
-the democratic opposition.
+of Intelligence. Respon-
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -4596,6 +4574,12 @@ spelling)
 
 NAMES
 (Russian spelling)
+
+Maslakov, Valeri Anatolievich
+
+Анатольевiч
+
+Анатольевич
 
 107. Volkau, Siarhei Mikhailavich
 Volkov, Sergei Mikhailovich (Volkov, Sergey
@@ -4621,16 +4605,7 @@ Zhadobin, Iuri Viktorovich
 Юрий
 Викторович
 
-109. Krasheuski, Viktar
-Krashevski, Viktor
-
-Крашэўскi
-Вiктар
-
-КРАШЕВСКИЙ
-Виктор
-
-51
+50
 
 DATE OF
 BIRTH
@@ -4647,6 +4622,10 @@ NUMBER
 
 POSITION
 
+sible for the repressive
+work of the KGB
+against civil society and
+the democratic opposition.
 Has been actively
 involved in the repression of civil society in
 Belarus. A s a former
@@ -4673,17 +4652,29 @@ defeat of destructive
 forces», when referring
 to the democratic
 opposition.
-Head of the GRU.
-Responsible for the work
-of the intelligence
-services in the repres-
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
+
+109. Krasheuski, Viktar
+Krashevski, Viktor
+
+Крашэўскi
+Вiктар
+
+КРАШЕВСКИЙ
+Виктор
 
 110. Ananich, Liliia
 Stanislavauna (Ananich,
@@ -4695,10 +4686,6 @@ Stanislavovna (Ananich,
 Lilia Stanislavovna;
 Ananich, Liliya Stanislavovna)
 
-NAMES
-(Belarusian
-spelling)
-
 Ананiч Лiлiя
 АНАНИЧ
 Станiславаўна Лилия
@@ -4709,10 +4696,7 @@ kalaevich
 Мiкалаевiч
 Laptionok, Igor Nikolaevich
 
-52
-
-NAMES
-(Russian spelling)
+51
 
 ЛАПТЕНОК
 Игорь
@@ -4737,7 +4721,10 @@ NUMBER
 
 POSITION
 
-sion of civil society and
+Head of the GRU.
+Responsible for the work
+of the intelligence
+services in the repression of civil society and
 of the democratic
 opposition.
 ID:
@@ -4763,14 +4750,10 @@ the dissemination of
 falsified information
 through the statecontrolled media. As
 former Deputy Head
-Minister of Information,
-he played a major role
-in promoting state
-propaganda which
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -4780,7 +4763,7 @@ Branislavavich
 Davydko, Gennadi
 Bronislavovich
 
-53
+52
 
 NAMES
 (Belarusian
@@ -4815,6 +4798,10 @@ NUMBER
 
 POSITION
 
+Minister of Information,
+he played a major role
+in promoting state
+propaganda which
 supports and justifies
 the repression of the
 democratic opposition
@@ -4837,12 +4824,11 @@ society after the elections in December
 2010. Democratic
 opposition and civil
 society are systematically
-highlighted in a negative and derogatory way
-using falsified information.
+highlighted in a nega-
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -4859,36 +4845,24 @@ Koziiatko, Iuri Vasilievich
 (Koziatko, Yuri Vasilievich;
 Koziyatko, Yuri Vasilievich)
 
-114. Iakubovich, Pavel Izotavich
-(Yakubovich, Pavel
-Izotavich)
-Iakubovich, Pavel Izotovich
-(Yakubovich, Pavel
-
-54
+53
 
 NAMES
 (Russian spelling)
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
 
 КОЗИЯТКО
 Юрий
 Васильевич
 
+DATE OF
+BIRTH
+
 1964
 
+PLACE OF
+BIRTH
+
 Brest
-
-Якубовiч
-ЯКУБОВИЧ
-Павел Iзотавiч Павел Изотович
-
-23.9.1946
 
 ADDRESS
 
@@ -4897,6 +4871,8 @@ NUMBER
 
 POSITION
 
+tive and derogatory way
+using falsified information.
 General Director
 of the public TV channel «Stolichnoe
 Televidenie», author
@@ -4922,17 +4898,22 @@ peaceful demonstrations
 on 19 December 2010
 and on subsequent
 protests.
-Member of the Upper
-House of the Parliament appointed by
-President Lukashenka,
-editor-in-Chief of the
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
+
+114. Iakubovich, Pavel Izotavich
+(Yakubovich, Pavel
+Izotavich)
+Iakubovich, Pavel Izotovich
+(Yakubovich, Pavel
+Izotovich)
+
+54
 
 NAMES
 (Belarusian
@@ -4941,27 +4922,14 @@ spelling)
 NAMES
 (Russian spelling)
 
+Якубовiч
+ЯКУБОВИЧ
+Павел Iзотавiч Павел Изотович
+
 DATE OF
 BIRTH
 
-Izotovich)
-
-115. Lemiashonak, Anatol
-Ivanavich
-Lemeshenok, Anatoli
-Ivanovich
-
-55
-
-Лемяшонак
-Анатоль
-Iванавiч
-
-ЛЕМЕШЕНОК
-Анатолий
-Иванович
-
-14.05.1947
+23.9.1946
 
 PLACE OF
 BIRTH
@@ -4973,6 +4941,10 @@ NUMBER
 
 POSITION
 
+Member of the Upper
+House of the Parliament appointed by
+President Lukashenka,
+editor-in-Chief of the
 newspaper of the
 President’s Administration and main propaganda newspaper
 «Sovietskaia Belarus».
@@ -4996,33 +4968,17 @@ peaceful demonstrations
 on 19 December 2010
 and on subsequent
 protests.
-Editor-in-Chief of
-«Republika», newspaper
-of the Council of
-Ministers. In his position he is one of the
-most vocal and influen-
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
 
-116. Prakopau, Yury Viktaravich
-(Prakopau, Iury Viktaravich)
-Prokopov, Iuri Viktorovich
-(Prokopov, Yuri Viktorovich)
-
-56
-
 NAMES
 (Belarusian
 spelling)
-
-Пракопаў
-Юрый
-Вiктаравiч
 
 NAMES
 (Russian spelling)
@@ -5030,8 +4986,34 @@ NAMES
 DATE OF
 BIRTH
 
+115. Lemiashonak, Anatol
+Ivanavich
+Lemeshenok, Anatoli
+Ivanovich
+
+Лемяшонак
+Анатоль
+Iванавiч
+
+ЛЕМЕШЕНОК
+Анатолий
+Иванович
+
+14.05.1947
+
+116. Prakopau, Yury Viktaravich
+(Prakopau, Iury Viktaravich)
+Prokopov, Iuri Viktorovich
+(Prokopov, Yuri Viktorovich)
+
+Пракопаў
+Юрый
+Вiктаравiч
+
 Прокопов Юрий 07.10.1978
 Викторович
+
+55
 
 PLACE OF
 BIRTH
@@ -5043,7 +5025,11 @@ NUMBER
 
 POSITION
 
-tial members of the state
+Editor-in-Chief of
+«Republika», newspaper
+of the Council of
+Ministers. In his position he is one of the
+most vocal and influential members of the state
 propaganda machine in
 the printed press. He
 has supported and
@@ -5069,14 +5055,10 @@ This programme is an
 instrument of state
 propaganda on TV,
 which supports and
-justifies the repression of
-the democratic opposition and of civil society.
-The opposition and
-civil society are systematically highlighted in a
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -5085,7 +5067,7 @@ NAMES
 Mikhalchenko, Aleksei
 (Mikhalchenko, Alexey)
 
-57
+56
 
 NAMES
 (Belarusian
@@ -5115,6 +5097,10 @@ NUMBER
 
 POSITION
 
+justifies the repression of
+the democratic opposition and of civil society.
+The opposition and
+civil society are systematically highlighted in a
 negative and derogatory
 way using extensive
 falsified information.
@@ -5140,16 +5126,10 @@ opposition and of civil
 society. The opposition
 and civil society are
 systematically highlighted in a negative and
-derogatory way using
-falsified information. He
-was particularly active
-in this regard after the
-crackdown on peaceful
-demonstrations on
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -5171,7 +5151,6 @@ Taranda, Aleksandr Mikhailovich
 119. Gardzienka, Siarhei
 Aliaksandravich
 Gordienko, Sergei
-Aleksandrovich (Gordiyenko, Sergey Aleksandrovich)
 
 Гардзiенка
 Гордиенко
@@ -5179,7 +5158,7 @@ Aleksandrovich (Gordiyenko, Sergey Aleksandrovich)
 Сергей
 Аляксандравiч Александрович
 
-58
+57
 
 Таранда
 Александр
@@ -5198,6 +5177,12 @@ NUMBER
 
 POSITION
 
+derogatory way using
+falsified information. He
+was particularly active
+in this regard after the
+crackdown on peaceful
+demonstrations on
 19 December 2010 and
 on subsequent protests.
 Deputy Editor of the
@@ -5218,36 +5203,34 @@ information, in particular after the Presidential
 elections in 2010.
 Deputy Editor of the
 newspaper of the
-President’s Administration and main propaganda newspaper
-«Sovietskaia Belarus».
-Responsible for
-relaying state propaganda in the printed
-press, which has sup-
+President’s Administration and main propa-
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
+
+Aleksandrovich (Gordiyenko, Sergey Aleksandrovich)
 
 120. Tarapetskaia, Halina Mikhailauna (Tarapetskaya,
 Halina Mikhailauna)
 Toropetskaia, Galina Mikhailovna (Toropetskaya,
 Galina Mikhailovna)
 
-59
-
-NAMES
-(Belarusian
-spelling)
+58
 
 Тарапецкая
 Галiна
 Мiхайлаўна
-
-NAMES
-(Russian spelling)
 
 Торопецкая
 Галина
@@ -5266,7 +5249,11 @@ NUMBER
 
 POSITION
 
-ported and justified the
+ganda newspaper
+«Sovietskaia Belarus».
+Responsible for
+relaying state propaganda in the printed
+press, which has supported and justified the
 repression of the democratic opposition and of
 civil society, systematically highlighted in a
 negative and derogatory
@@ -5287,13 +5274,10 @@ and justified the repression of the democratic
 opposition and of civil
 society, systematically
 highlighted in a negative
-and derogatory way
-using falsified information, in particular after
-the Presidential elections in 2010.
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -5324,7 +5308,7 @@ Aleksandrovich
 Жук Дзмiтрый Жук Дмитрий
 Аляксандравiч Александрович
 
-60
+59
 
 DATE OF
 BIRTH
@@ -5341,6 +5325,9 @@ NUMBER
 
 POSITION
 
+and derogatory way
+using falsified information, in particular after
+the Presidential elections in 2010.
 Former Deputy Editorin-Chief of the newspaper of the President’s
 Administration and
 main propaganda
@@ -5363,12 +5350,10 @@ Responsible for relaying
 state propaganda in the
 media, which has supported and justified the
 repression of the democratic opposition and of
-civil society on 19 December 2010 using
-falsified information.
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -5410,7 +5395,7 @@ Sergey Vladimirovich)
 
 24.9.1956
 
-61
+60
 
 PLACE OF
 BIRTH
@@ -5426,6 +5411,8 @@ NUMBER
 
 POSITION
 
+civil society on 19 December 2010 using
+falsified information.
 Editor-in-Chief, «Belorusskaia Dumka»
 monthly journal of the
 President’s Administration.
@@ -5449,12 +5436,10 @@ students from the
 University because they
 participated in the
 demonstrations on 19
-December 2010 and in
-other peaceful demonstrations in 2011.
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -5465,6 +5450,9 @@ spelling)
 
 NAMES
 (Russian spelling)
+
+DATE OF
+BIRTH
 
 125. Sirenka, Viktar Ivanavich
 Sirenko, Viktor Ivanovich
@@ -5486,10 +5474,7 @@ Ananich, Elena Nikolaevna
 Ананич Елена
 Николаевна
 
-62
-
-DATE OF
-BIRTH
+61
 
 PLACE OF
 BIRTH
@@ -5501,6 +5486,8 @@ NUMBER
 
 POSITION
 
+December 2010 and in
+other peaceful demonstrations in 2011.
 ID:
 Head of the Committee
 3040362B06 for Health Care of
@@ -5527,13 +5514,11 @@ repression of the peaceful demonstrators on 19
 December 2010. On 20
 December 2010 she
 sentenced civil society
-activists Paval Shalamitski, Mikhail Piatrenka,
-Yauhen Batura and
-Tatsiana Grybouskaya
+activists Paval Shalamit-
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -5558,7 +5543,7 @@ Tatiana Vladimirovna;
 Revinskaya, Tatyana
 Vladimirovna)
 
-63
+62
 
 DATE OF
 BIRTH
@@ -5573,6 +5558,9 @@ NUMBER
 
 POSITION
 
+ski, Mikhail Piatrenka,
+Yauhen Batura and
+Tatsiana Grybouskaya
 to 10 days in jail, as
 well as Tornike Berydze
 to 11 days in jail. Her
@@ -5601,7 +5589,7 @@ accused.
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -5637,7 +5625,7 @@ Alexey Viktorovich)
 Аляксей
 Вiктаравiч
 
-64
+63
 
 Бычко Алексей
 Викторович
@@ -5688,7 +5676,7 @@ to 10 days in jail. The
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -5698,7 +5686,7 @@ Aliaksandr Alyaksandrauvich
 Khodanovich, Aleksandr
 Aleksandrovich
 
-65
+64
 
 NAMES
 (Belarusian
@@ -5759,7 +5747,7 @@ Alyaksandr Saldatsenka
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -5770,7 +5758,7 @@ Baranovski, Andrei
 Fedorovich (Baranovski,
 Andrey Fedorovich
 
-66
+65
 
 NAMES
 (Belarusian
@@ -5829,7 +5817,7 @@ jail. The way he con-
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -5864,7 +5852,7 @@ Tupik, Vera Mikhailovna
 Тупик Вера
 Михайловна
 
-67
+66
 
 DATE OF
 BIRTH
@@ -5911,7 +5899,7 @@ directly involved in the
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -5922,7 +5910,7 @@ Nekrasova, Elena
 Timofeevna (Nekrasova,
 Yelena Timofeyevna)
 
-68
+67
 
 NAMES
 (Belarusian
@@ -5981,7 +5969,7 @@ On 20 December 2010,
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -5992,7 +5980,7 @@ Lapteva, Elena
 Viacheslavovna (Lapteva,
 Yelena Vyacheslavovna)
 
-69
+68
 
 NAMES
 (Belarusian
@@ -6051,7 +6039,7 @@ December 2010. On 20
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -6061,7 +6049,7 @@ Vasilievich
 Bolovnev, Nikolai
 Vasilievich
 
-70
+69
 
 NAMES
 (Belarusian
@@ -6119,7 +6107,7 @@ Pashyk, Anton Davydzenka, Artsem Liaudanski and Artsem
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -6129,7 +6117,7 @@ Uladzimiravich
 Kazak, Viktor
 Vladimirovich
 
-71
+70
 
 NAMES
 (Belarusian
@@ -6189,7 +6177,7 @@ jail for his participation
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -6204,7 +6192,7 @@ spelling)
 Shilko, Elena Nikolaevna
 (Shilko, Yelena Nikolaevna) Мiкалаеўна
 
-72
+71
 
 NAMES
 (Russian spelling)
@@ -6257,7 +6245,7 @@ December 2010, she
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -6308,11 +6296,11 @@ and democratic opposition. Her way of conducting the trials is a
 clear violation of the
 Code of Criminal
 
-73
+72
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -6322,7 +6310,7 @@ Siarheeuna
 Simakhina, Liubov
 Sergeevna
 
-74
+73
 
 NAMES
 (Belarusian
@@ -6381,7 +6369,7 @@ the accused.
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -6427,7 +6415,7 @@ Kuznetsova, Natalia
 Anatolievna (Kuznetsova,
 Natalya Anatolyevna)
 
-75
+74
 
 ADDRESS
 
@@ -6468,7 +6456,7 @@ Barsukou to 10 days in
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -6482,7 +6470,7 @@ Cherniak, Elena Leonidovna Леанiдаўна
 (Cherniak, Yelena Leonidovna; Chernyak, Yelena
 Leonidovna)
 
-76
+75
 
 NAMES
 (Russian spelling)
@@ -6532,7 +6520,7 @@ accused.
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -6563,7 +6551,7 @@ Motyl, Tatiana Iaroslavovna
 Мотыль Татьяна
 Ярославовна
 
-77
+76
 
 Матыль
 Таццяна
@@ -6614,7 +6602,7 @@ December 2010.
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -6668,11 +6656,11 @@ society activist activists
 in 2011. On 4 and 7
 July 2011, she sentenced Anton Glinisty
 
-78
+77
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -6729,11 +6717,11 @@ Uladzimir Yaromenak,
 Zmitser Kremenetski
 and Raman Vasiliev to
 
-79
+78
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -6745,7 +6733,7 @@ Khatkevich, Evgeni
 Viktorovich (Khatkevich,
 Yevgeni Viktorovich)
 
-80
+79
 
 NAMES
 (Belarusian
@@ -6806,7 +6794,7 @@ Zmitser Bandarchuk,
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -6814,7 +6802,7 @@ NAMES
 146. Husakova, Volha Arkadzieuna
 Gusakova, Olga Arkadievna
 
-81
+80
 
 NAMES
 (Belarusian
@@ -6876,28 +6864,39 @@ trial was a clear violation of the Code of
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
-
-147. Shahrai, Ryta Piatrouna
-Shagrai, Rita Petrovna
-
-82
 
 NAMES
 (Belarusian
 spelling)
 
-Шаграй Рыта
-Пятроўна
-
 NAMES
 (Russian spelling)
 
+147. Shahrai, Ryta Piatrouna
+Shagrai, Rita Petrovna
+
+Шаграй Рыта
+Пятроўна
+
 Шаграй Рита
 Петровна
+
+148. Mitrakhovich, Iryna
+Aliakseeuna
+
+Мiтраховiч
+Iрына
+Аляксееўна
+
+Митрахович
+Ирина
+Алексеевна
+
+81
 
 DATE OF
 BIRTH
@@ -6937,20 +6936,16 @@ the Code of Criminal
 Procedure. She sustained the use of
 evidence and testimonies irrelevant to the
 accused.
+Judge at the Oktiabrski
+Rayon Court of the city
+of Minsk.
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
-
-148. Mitrakhovich, Iryna
-Aliakseeuna
-Mitrakhovich, Irina
-Alekseevna
-
-83
 
 NAMES
 (Belarusian
@@ -6959,13 +6954,20 @@ spelling)
 NAMES
 (Russian spelling)
 
-Мiтраховiч
-Iрына
-Аляксееўна
+Mitrakhovich, Irina
+Alekseevna
 
-Митрахович
-Ирина
-Алексеевна
+149. Pratasavitskaia, Natallia
+Uladzimirauna
+Protosovitskaia, Natalia
+Vladimirovna (Protosovitskaya, Natalia Vladimirovna; Protosovitskaya,
+
+82
+
+Пратасавiцкая Протосовицкая
+Наталля
+Наталья
+Уладзiмiраўна Владимировна
 
 DATE OF
 BIRTH
@@ -6980,9 +6982,6 @@ NUMBER
 
 POSITION
 
-Judge at the Oktiabrski
-Rayon Court of the city
-of Minsk.
 She was directly involved in the judicial
 repression of peaceful
 demonstrators on 19
@@ -7006,10 +7005,15 @@ Criminal Procedure. She
 sustained the use of
 evidence and testimonies irrelevant to the
 accused.
+Judge at the Oktiabrski
+Rayon Court of Minsk.
+She was directly involved in the judicial
+repression of peaceful
+demonstrators on 19
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -7021,25 +7025,16 @@ spelling)
 NAMES
 (Russian spelling)
 
-149. Pratasavitskaia, Natallia
-Uladzimirauna
-Protosovitskaia, Natalia
-Vladimirovna (Protosovitskaya, Natalia Vladimirovna; Protosovitskaya,
 Natalya Vladimirovna)
-
-Пратасавiцкая Протосовицкая
-Наталля
-Наталья
-Уладзiмiраўна Владимировна
 
 150. Lapko, Maksim Fiodaravich
 Lapko, Maksim Fedorovich
 (Lapko, Maxim Fyodorovich)
 
+83
+
 Лапко Максiм
 Фёдаравiч
-
-84
 
 Лапко Максим
 Федорович
@@ -7057,11 +7052,6 @@ NUMBER
 
 POSITION
 
-Judge at the Oktiabrski
-Rayon Court of Minsk.
-She was directly involved in the judicial
-repression of peaceful
-demonstrators on 19
 December 2010. On 20
 December 2010, she
 sentenced civil society
@@ -7085,10 +7075,16 @@ Judge at the Oktiabrski
 Rayon Court of the city
 of Minsk.
 He was directly involved in the judicial
+repression of peaceful
+demonstrators on 19
+December 2010. On
+20 December 2010, he
+sentenced civil society
+activists Raman Scher-
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -7097,8 +7093,21 @@ NAMES
 (Belarusian
 spelling)
 
+Варэнiк
+151. Varenik, Natallia
+Наталля
+Siamionauna
+Varenik, Natalia Semenovna Сямёнаўна
+(Varenik, Natalya Semyonovna)
+
+84
+
 NAMES
 (Russian spelling)
+
+Вареник
+Наталья
+Семеновна
 
 DATE OF
 BIRTH
@@ -7113,12 +7122,7 @@ NUMBER
 
 POSITION
 
-repression of peaceful
-demonstrators on 19
-December 2010. On
-20 December 2010, he
-sentenced civil society
-activists Raman Scherbau and Vital Tratsiakou
+bau and Vital Tratsiakou
 to 10 days in jail, Yuri
 Krylovich and Pavel
 Kavalenka to 15 days in
@@ -7143,33 +7147,17 @@ Criminal Procedure. He
 sustained the use of
 evidence and testimonies irrelevant to the
 accused.
-
-85
+Judge at the Frunzenski
+Rayon Court of the city
+of Minsk.
+She was directly involved in the judicial
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-151. Varenik, Natallia
-Варэнiк
-Siamionauna
-Наталля
-Varenik, Natalia Semenovna Сямёнаўна
-(Varenik, Natalya Semyonovna)
-
-Вареник
-Наталья
-Семеновна
 
 152. Zhukouskaia, Zhanna
 Aliakseeuna (Zhukouskaya,
@@ -7178,15 +7166,22 @@ Zhukovskaia, Zhanna
 Alekseevna (Zhukovskaya,
 Zhanna Alekseyevna)
 
-Жуковская
-Жанна
-Алексеевна
+85
 
-86
+NAMES
+(Belarusian
+spelling)
 
 Жукоўская
 Жанна
 Аляксееўна
+
+NAMES
+(Russian spelling)
+
+Жуковская
+Жанна
+Алексеевна
 
 DATE OF
 BIRTH
@@ -7201,10 +7196,6 @@ NUMBER
 
 POSITION
 
-Judge at the Frunzenski
-Rayon Court of the city
-of Minsk.
-She was directly involved in the judicial
 repression of peaceful
 demonstrators on
 19 December 2010.
@@ -7228,10 +7219,14 @@ demonstrators on
 19 December 2010. On
 20 December 2010, she
 sentenced civil society
+activists Iryna Yarashevich and Mikhail
+Yakavenka respectively
+to 15 and 10 days in
+jail. On 7 July 2011,
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -7245,7 +7240,7 @@ Samoliuk, Anna Valerievna Ганна
 Валер’еўна
 (Samolyuk, Anna Valeryevna)
 
-87
+86
 
 NAMES
 (Russian spelling)
@@ -7266,10 +7261,6 @@ NUMBER
 
 POSITION
 
-activists Iryna Yarashevich and Mikhail
-Yakavenka respectively
-to 15 and 10 days in
-jail. On 7 July 2011,
 she sentenced civil
 society activist Barys
 Sidareika to 10 days in
@@ -7294,10 +7285,14 @@ sentenced civil society
 activist Alyaksandr
 Stsiashenka to 10 days
 in jail. Her way of
+conducting the trial was
+a clear violation of the
+Code of Criminal
+Procedure. She sustained the use of evi-
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -7324,11 +7319,11 @@ spelling)
 Михайлaвiч
 
 156. Kuzniatsou, Ihar NikoКузняцоў Iгар
-Нiконaвiч
 navich
+Нiконaвiч
 Kuznetsov, Igor Nikonovivh
 
-88
+87
 
 NAMES
 (Russian spelling)
@@ -7354,10 +7349,7 @@ NUMBER
 
 POSITION
 
-conducting the trial was
-a clear violation of the
-Code of Criminal
-Procedure. She sustained the use of evidence and testimonies
+dence and testimonies
 irrelevant to the accused.
 Businessman, active
 participation in financial
@@ -7380,10 +7372,14 @@ region and in Minsk
 city.
 As the person responsible for preparing and
 training KGB staff,
+he was responsible for
+the repressive work of
+the KGB against civil
+society and the democratic opposition. In
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -7411,7 +7407,7 @@ Sergey Viktorovich)
 Вiктаравiч
 Викторович
 
-89
+88
 
 Гайдукевич
 Валерий
@@ -7437,10 +7433,6 @@ NUMBER
 
 POSITION
 
-he was responsible for
-the repressive work of
-the KGB against civil
-society and the democratic opposition. In
 relation to his previous
 functions, he was
 responsible for the same
@@ -7466,11 +7458,14 @@ involved in the repression of civil society in
 Belarus. As a former
 Deputy Minister of
 Interior and Head of
-Preliminary Investiga-
+Preliminary Investigation, he was responsible
+for the violent suppression of protests and
+violations of human
+rights during investiga-
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -7479,7 +7474,7 @@ NAMES
 Uladzimiravich (Kachanov
 Vladimir Vladimirovich)
 
-90
+89
 
 NAMES
 (Belarusian
@@ -7509,10 +7504,7 @@ NUMBER
 
 POSITION
 
-tion, he was responsible
-for the violent suppression of protests and
-violations of human
-rights during investigation proceedings in
+tion proceedings in
 relation to the December
 2010 elections. Joined
 the reserve forces in
@@ -7534,11 +7526,13 @@ NGOs and political
 parties, taking decisions
 against lawyers who
 defend political prisoners, as well as deliberately ignoring the
-unlawful acts under-
+unlawful acts undertaken by the security
+services against the
+population.
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -7578,24 +7572,22 @@ Aleksandr Anatolievich)
 
 1952
 
-91
+90
 
 PLACE OF
 BIRTH
-
-Gomel
 
 ADDRESS
 
 PASSPORT
 NUMBER
 
+SP0013023
+
+Gomel
+
 POSITION
 
-taken by the security
-services against the
-population.
-SP0013023
 Deputy Minister of
 Justice, in charge of
 legal support to the
@@ -7624,10 +7616,12 @@ control of the implementation of sentences.
 His functions include
 the supervision and
 control of the judiciary
+staff. He was responsible for the role and the
+action of the Ministry of
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -7637,7 +7631,7 @@ Heraninavich
 Tushinski Igor
 Geroninovich
 
-92
+91
 
 NAMES
 (Belarusian
@@ -7664,8 +7658,6 @@ NUMBER
 
 POSITION
 
-staff. He was responsible for the role and the
-action of the Ministry of
 Justice and judiciary of
 Belarus, which are
 major instruments of
@@ -7689,10 +7681,12 @@ and the action of the
 Belarusian Ministry of
 Justice and of the
 judiciary, which are
+major instruments of
+repression of the population, by imposing
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -7717,7 +7711,7 @@ Sergey)
 
 Iваноў Сяргей
 
-93
+92
 
 Иванов Сергей
 
@@ -7734,8 +7728,6 @@ NUMBER
 
 POSITION
 
-major instruments of
-repression of the population, by imposing
 state propaganda in the
 judiciary, which provokes, and justifies the
 repression of the
@@ -7758,29 +7750,39 @@ Deputy Head of Supply
 Division of the Ideological and Personnel
 Directorate of the Minsk
 Municipal Department
+of Interior.
+In February 2011, he
+received an award and
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
-
-165. Kadzin, Raman
-Kadin, Roman
-
-94
 
 NAMES
 (Belarusian
 spelling)
 
-Кадзiн Раман
-
 NAMES
 (Russian spelling)
 
+165. Kadzin, Raman
+Kadin, Roman
+
+Кадзiн Раман
+
 Кадин Роман
+
+166. Komar, Volha (Komar,
+Olga)
+
+Комар Вольга
+
+Комар Ольга
+
+93
 
 DATE OF
 BIRTH
@@ -7795,9 +7797,6 @@ NUMBER
 
 POSITION
 
-of Interior.
-In February 2011, he
-received an award and
 an acknowledgement
 letter from President
 Lukashenka for his
@@ -7820,10 +7819,17 @@ orders during the
 repression of the
 19 December 2010
 demonstrations.
+Judge of the Frunzenski
+District of Minsk,
+dealing with the case of
+protestor Vasili Parfenkov. Responsible for
+implementing the
+politically motivated
+administrative and
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -7835,20 +7841,10 @@ spelling)
 NAMES
 (Russian spelling)
 
-166. Komar, Volha (Komar,
-Olga)
-
-Комар Вольга
-
-Комар Ольга
-
 167. Zaharouski, Anton
 Zagorovski, Anton
 
 Загароўскi
-Антон
-
-Загоровский
 Антон
 
 168. Charkas, Tatsiana
@@ -7863,7 +7859,10 @@ Cherkas, Tatiana Stanislavovna)
 Таццяна
 Станiславаўна
 
-95
+94
+
+Загоровский
+Антон
 
 DATE OF
 BIRTH
@@ -7878,13 +7877,6 @@ NUMBER
 
 POSITION
 
-Judge of the Frunzenski
-District of Minsk,
-dealing with the case of
-protestor Vasili Parfenkov. Responsible for
-implementing the
-politically motivated
-administrative and
 criminal sanctions
 against representatives
 of civil society.
@@ -7908,10 +7900,17 @@ Otroshchenkov (sentenced to a
 term), Aleksandr
 Molchanov (3 years)
 and Dmitri Novik
+(3.5 years of restricted
+imprisonment). Responsible for implementing
+the politically-motivated
+administrative and
+criminal sanctions
+against representatives
+of civil society.
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -7944,7 +7943,7 @@ Mikhail Petrovich)
 Михаил
 Петрович
 
-96
+95
 
 DATE OF
 BIRTH
@@ -7959,13 +7958,6 @@ NUMBER
 
 POSITION
 
-(3.5 years of restricted
-imprisonment). Responsible for implementing
-the politically-motivated
-administrative and
-criminal sanctions
-against representatives
-of civil society.
 Prosecutor of the
 Frunzenski District of
 Minsk, dealing with the
@@ -7981,11 +7973,18 @@ President’s Administration and main propaganda newspaper
 «Sovietskaia Belarus».
 Source of progovernmental policy,
 falsifying facts and
-making unfair com-
+making unfair comments on the ongoing
+processes in Belarus
+against the democratic
+opposition and civil
+society, which have
+been systematically
+highlighted in a negative
+and derogatory way, in
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -8029,12 +8028,26 @@ Piotr Dmitrievich)
 Батура Михаил
 Павлович
 
-97
+174. Chasnouski, Mechyslau
+Edvardavich (Chesnovski,
+Mechislav Edvardovich)
+
+Часноўскi
+Мечыслаў
+Эдвардавiч
+
+Чесновский
+Мечислав
+Эдвардович
+
+96
 
 DATE OF
 BIRTH
 
 22.02.1945
+
+18.05.1948
 
 PLACE OF
 BIRTH
@@ -8046,14 +8059,6 @@ NUMBER
 
 POSITION
 
-ments on the ongoing
-processes in Belarus
-against the democratic
-opposition and civil
-society, which have
-been systematically
-highlighted in a negative
-and derogatory way, in
 particular after the
 Presidential elections in
 2010.
@@ -8076,10 +8081,16 @@ following the December
 Rector of Minsk State
 University of Informatics and Radioelectronics; responsible for the
 expulsion of students
+involved in protests
+following the December
+2010 elections.
+Rector of Brest State
+University.Responsible
+for the expulsion of students involved in protests following the December 2010 elections.
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -8090,18 +8101,6 @@ spelling)
 
 NAMES
 (Russian spelling)
-
-174. Chasnouski, Mechyslau
-Edvardavich (Chesnovski,
-Mechislav Edvardovich)
-
-Часноўскi
-Мечыслаў
-Эдвардавiч
-
-Чесновский
-Мечислав
-Эдвардович
 
 175. Alpeeva, Tamara Mikhailauna (Alpeyeva, Tamara
 Mikhailauna; Alpeeva,
@@ -8127,12 +8126,25 @@ Shikarov, Vladislav Aleksandrovich
 Владислав
 Александрович
 
-98
+177. Merkul, Natallia Viktarauna
+Merkul, Natalia Viktorovna
+(Merkul, Natalya
+Viktorovna)
+
+Меркуль
+Наталля
+Вiктараўна
+
+Меркуль
+Наталья
+Викторовна
+
+97
 
 DATE OF
 BIRTH
 
-18.05.1948
+13.11.1964
 
 PLACE OF
 BIRTH
@@ -8144,12 +8156,6 @@ NUMBER
 
 POSITION
 
-involved in protests
-following the December
-2010 elections.
-Rector of Brest State
-University.Responsible
-for the expulsion of students involved in protests following the December 2010 elections.
 Rector of International
 Humanitarian-Economic
 Institute; responsible for
@@ -8164,51 +8170,43 @@ the fact that they were
 not found guilty by the
 Court of First Instance.
 Responsible for implementing the politicallymotivated administrative and criminal sanctions against representatives of civil society.
+Director of the Secondary School in Talkov
+City, Pukhovichi District. On 27 January
+2011 she fired Natalia
+Ilinich, a highly regarded teacher of the
+secondary school for her
+political views and for
+her participation at the
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-DATE OF
-BIRTH
-
-177. Merkul, Natallia Viktarauna
-Merkul, Natalia Viktorovna
-(Merkul, Natalya
-Viktorovna)
-
-Меркуль
-Наталля
-Вiктараўна
-
-Меркуль
-Наталья
-Викторовна
-
-13.11.1964
 
 178. Akulich, Sviatlana
 Rastsislavauna
 Okulich, Svetlana
 Rostislavovna
 
+NAMES
+(Belarusian
+spelling)
+
 Акулiч
 Святлана
 Расцiславаўна
 
+NAMES
+(Russian spelling)
+
 Окулич
 Светлана
 Ростиславовна
+
+DATE OF
+BIRTH
 
 27.08.1948
 or 1949
@@ -8221,10 +8219,17 @@ Pykina, Natalia Mikhailauna Мiхайлаўна
 Pikina, Natalia Mikhailovna
 (Pykina, Natalya Mikhailovna)
 
-99
-
 Пыкина Наталья 20.04.1971
 Михайловна
+
+180. Mazouka, Kiryl Viktaravich Мазоўка
+Mazovka, Kirill Viktorovich Кiрыл
+Вiктаравiч
+
+Мазовка Кирилл
+Викторович
+
+98
 
 PLACE OF
 BIRTH
@@ -8238,13 +8243,6 @@ NUMBER
 
 POSITION
 
-Director of the Secondary School in Talkov
-City, Pukhovichi District. On 27 January
-2011 she fired Natalia
-Ilinich, a highly regarded teacher of the
-secondary school for her
-political views and for
-her participation at the
 19 December 2010
 events.
 Responsible for implementing the politicallymotivated administrative and criminal sanctions against representatives of civil society.
@@ -8257,56 +8255,6 @@ teacher of the Secondary
 School in Talkov City.
 Responsible for implementing the politicallymotivated administrative and criminal sanctions against representatives of civil society.
 Judge of the Partizanski
-
-946.231.116.9
-
-Commercio con l’estero
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-180. Mazouka, Kiryl Viktaravich Мазоўка
-Mazovka, Kirill Viktorovich Кiрыл
-Вiктаравiч
-
-Мазовка Кирилл
-Викторович
-
-181. Aliaksandrau, Dzmitry
-Piatrovich
-Aleksandrov, Dmitri
-Petrovich
-
-Александров
-Дмитрий
-Петрович
-
-100
-
-Аляксандраў
-Дзмiтрый
-Пятровiч
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
 District Court dealing
 with Likhovid’s case.
 She sentenced Mr.
@@ -8317,6 +8265,62 @@ half years in prison.
 Prosecutor of the
 Dashkevich-Lobov case.
 Dmitri Dashkevich and
+
+946.231.116.9
+
+Provvedimenti nei confronti della Bielorussia
+
+NAMES
+(English transcription)
+
+181. Aliaksandrau, Dzmitry
+Piatrovich
+Aleksandrov, Dmitri
+Petrovich
+
+NAMES
+(Belarusian
+spelling)
+
+Аляксандраў
+Дзмiтрый
+Пятровiч
+
+182. Vakulchyk, Valery PauВакульчык
+lavich
+Валерый
+Vakulchik, Valeri Pavlovich Паўлавiч
+
+99
+
+NAMES
+(Russian spelling)
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+Александров
+Дмитрий
+Петрович
+
+Вакульчик
+Валерий
+Павлович
+
+19.06.1964
+
+Brest region
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
 Eduard Lobov, activists
 of the Young Front,
 were sentenced to
@@ -8332,10 +8336,19 @@ Economic Court. He
 sustained the ban of the
 independent «Autoradio» station. The radio
 station had been transmitting the electoral
+programme of Mr.
+Sannikov, one of the
+opposition candidates.
+Head of the Investigation Committee, former
+Chief of the Operational
+and Analytical Centre of
+the Presidential Administration, responsible for
+telecommunications,
+including monitoring,
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -8347,36 +8360,32 @@ spelling)
 NAMES
 (Russian spelling)
 
-182. Vakulchyk, Valery PauВакульчык
-lavich
-Валерый
-Vakulchik, Valeri Pavlovich Паўлавiч
-
-Вакульчик
-Валерий
-Павлович
-
 183. Chatviartkova, Natallia
 Chetvertkova, Natalia
 (Chetvertkova, Natalya)
 
+Чатвярткова
+Наталля
+
 Четверткова
 Наталья
 
-101
+184. Bulash, Ala
+Bulash, Alla
+Bulosh, Alla
 
-Чатвярткова
-Наталля
+Булаш Ала
+
+Булаш Алла
+БУЛОШ, Алла
+
+100
 
 DATE OF
 BIRTH
 
-19.06.1964
-
 PLACE OF
 BIRTH
-
-Brest region
 
 ADDRESS
 
@@ -8385,15 +8394,6 @@ NUMBER
 
 POSITION
 
-programme of Mr.
-Sannikov, one of the
-opposition candidates.
-Head of the Investigation Committee, former
-Chief of the Operational
-and Analytical Centre of
-the Presidential Administration, responsible for
-telecommunications,
-including monitoring,
 filtering, controlling and
 intervening different
 communication channels, for example the
@@ -8411,45 +8411,45 @@ Yeriomenok. Her way
 of conducting the trial is
 a clear violation of the
 Code of Criminal
-Procedure. She sustained the use of evi-
+Procedure. She sustained the use of evidence and testimonies
+irrelevant to the
+accused.
+Deputy President of the
+Kastrichnitski District
+Court of Minsk and
+former judge of the
+Oktiabrski (Kastrichnitski) District Court of
+Minsk. She dealt with
+the case of Pavel
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-184. Bulash, Ala
-Bulash, Alla
-Bulosh, Alla
-
-Булаш Ала
-
-Булаш Алла
-БУЛОШ, Алла
 
 185. Barovski Aliaksandr
 Genadzevich
 Borovski Aleksandr
 Gennadievich
 
+101
+
+NAMES
+(Belarusian
+spelling)
+
 Бароўскi
 Аляксандр
 Генадзевiч
 
+NAMES
+(Russian spelling)
+
 Боровский
 Александр
 Геннадиевич
-
-102
 
 DATE OF
 BIRTH
@@ -8464,16 +8464,6 @@ NUMBER
 
 POSITION
 
-dence and testimonies
-irrelevant to the
-accused.
-Deputy President of the
-Kastrichnitski District
-Court of Minsk and
-former judge of the
-Oktiabrski (Kastrichnitski) District Court of
-Minsk. She dealt with
-the case of Pavel
 Vinogradov, Dmitri
 Drozd, Ales Kirkevich,
 Andrei Protasenia and
@@ -8494,10 +8484,21 @@ Pavel Vinogradov,
 Dmitri Drozd, Ales
 Kirkevich, Vladimir
 Homichenko. The
+accusation presented by
+him has a clear and
+imminent political
+motivation and it is a
+clear violation of the
+Code of Criminal
+Procedure. It is based on
+wrong classification of
+the events of 19th
+December 2010, not
+sustained by evidences,
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -8507,8 +8508,6 @@ Valerevich
 Simanovski Dmitri
 Valerievich
 
-103
-
 NAMES
 (Belarusian
 spelling)
@@ -8517,12 +8516,22 @@ spelling)
 Дмiтрый
 Валер’евiч
 
+187. Brysina, Zhanna Leanidauna Брысiна
+Жанна
+Brysina, Zhanna LeoniЛеанiдаўна
+dovna
+
+102
+
 NAMES
 (Russian spelling)
 
 Симановский
 Дмитрий
 Валериевич
+
+Брысина Жанна
+Леонидовнa
 
 DATE OF
 BIRTH
@@ -8537,17 +8546,6 @@ NUMBER
 
 POSITION
 
-accusation presented by
-him has a clear and
-imminent political
-motivation and it is a
-clear violation of the
-Code of Criminal
-Procedure. It is based on
-wrong classification of
-the events of 19th
-December 2010, not
-sustained by evidences,
 proofs and testimonies
 of witnesses.
 Public Prosecutor of the
@@ -8566,10 +8564,21 @@ wrong classification of
 the events of 19 December 2010, not sustained
 by evidences, proofs and
 testimonies of witnesses.
+Deputy President of the
+Zavodskoi District Court
+of Minsk, former judge
+of the Zavodskoi
+District Court of Minsk.
+She dealt with the case
+of Khalip Irina, Martselev Sergei, Severinets
+Pavel, outstanding civil
+society representatives.
+Her way of conducting
+the trial was a clear
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -8581,28 +8590,29 @@ spelling)
 NAMES
 (Russian spelling)
 
-187. Brysina, Zhanna Leanidauna Брысiна
-Жанна
-Brysina, Zhanna LeoniЛеанiдаўна
-dovna
-
-Брысина Жанна
-Леонидовнa
-
 188. Zhukouski, Siarhei Kanstantsinavich
 Zhukovski, Sergei
 Konstantynovych
-
-Жуковский,
-Сергей
-Константинович
-
-104
 
 Жукоўскi
 Сяргей
 Канстанцiнавi
 ч
+
+Жуковский,
+Сергей
+Константинович
+
+189. Kazheunikau Andrey
+Kozhevnikov Andrey
+
+Кажэўнiкаў
+Андрэй
+
+Кожевников
+Андрей
+
+103
 
 DATE OF
 BIRTH
@@ -8617,17 +8627,6 @@ NUMBER
 
 POSITION
 
-Deputy President of the
-Zavodskoi District Court
-of Minsk, former judge
-of the Zavodskoi
-District Court of Minsk.
-She dealt with the case
-of Khalip Irina, Martselev Sergei, Severinets
-Pavel, outstanding civil
-society representatives.
-Her way of conducting
-the trial was a clear
 violation of the Code of
 Criminal Procedure. She
 sustained the use of
@@ -8647,31 +8646,45 @@ imminent political
 motivation and it is a
 clear violation of the
 Code of Criminal
+Procedure. It is based on
+wrong classification of
+the events of 19th
+December 2010, not
+sustained by evidences,
+proofs and testimonies
+of witnesses.
+Public prosecutor of the
+case against expresidential candidates
+Vladimir Neklyaev,
+Vitaly Rimashevsky,
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
 
-189. Kazheunikau Andrey
-Kozhevnikov Andrey
+190. Hrachova, Liudmila Andreeuna (Hrachova Lyudmila Andreyeuna)
+Gracheva Liudmila Andreevna (Grachova, Lyudmila Andreyevna;
+Grachiova Ludmila Andreevna)
 
-105
+104
 
 NAMES
 (Belarusian
 spelling)
 
-Кажэўнiкаў
-Андрэй
+Грачова
+Людмiла
+Андрэеўна
 
 NAMES
 (Russian spelling)
 
-Кожевников
-Андрей
+Грачева
+Людмила
+Андреевна
 
 DATE OF
 BIRTH
@@ -8686,17 +8699,6 @@ NUMBER
 
 POSITION
 
-Procedure. It is based on
-wrong classification of
-the events of 19th
-December 2010, not
-sustained by evidences,
-proofs and testimonies
-of witnesses.
-Public prosecutor of the
-case against expresidential candidates
-Vladimir Neklyaev,
-Vitaly Rimashevsky,
 members of Neklyaev’s
 campaign team Andrei
 Dmitriev, Aleksandr
@@ -8716,43 +8718,43 @@ of the events of
 sustained by evidence,
 proofs and testimonies
 of witnesses.
+Judge of the Leninski
+District Court of Minsk.
+She dealt with the case
+of ex-presidential
+candidates Nikolai
+Statkevich and Dmitri
+Uss, as well as political
+and civil society activists Andrei Pozniak,
+Aleksandr Klaskovski,
+Aleksandr Kvetkevich,
+Artiom Gribkov and
+Dmitri Bulanov. Her
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
+
+191. Chubkavets Kiril
+Chubkovets Kirill
+
+105
 
 NAMES
 (Belarusian
 spelling)
 
-NAMES
-(Russian spelling)
-
-190. Hrachova, Liudmila Andreeuna (Hrachova Lyudmila Andreyeuna)
-Gracheva Liudmila Andreevna (Grachova, Lyudmila Andreyevna;
-Grachiova Ludmila Andreevna)
-
-Грачова
-Людмiла
-Андрэеўна
-
-Грачева
-Людмила
-Андреевна
-
-191. Chubkavets Kiril
-Chubkovets Kirill
-
 Чубкавец
 Кiрыл
 
+NAMES
+(Russian spelling)
+
 Чубковец
 Кирилл
-
-106
 
 DATE OF
 BIRTH
@@ -8767,18 +8769,6 @@ NUMBER
 
 POSITION
 
-Judge of the Leninski
-District Court of Minsk.
-She dealt with the case
-of ex-presidential
-candidates Nikolai
-Statkevich and Dmitri
-Uss, as well as political
-and civil society activists Andrei Pozniak,
-Aleksandr Klaskovski,
-Aleksandr Kvetkevich,
-Artiom Gribkov and
-Dmitri Bulanov. Her
 way of conducting the
 trial was a clear violation of the Code of
 Criminal Procedure. She
@@ -8795,34 +8785,6 @@ Pozniak, Aleksandr
 Klaskovski, Aleksandr
 Kvetkevich, Artiom
 Gribkov and Dmitri
-
-946.231.116.9
-
-Provvedimenti nei confronti della Bielorussia
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
 Bulanov. The accusation
 presented by him had a
 clear political motivation and it was a clear
@@ -8834,67 +8796,35 @@ events of 19 December
 2010, not sustained by
 evidence, proofs and
 testimonies of witnesses.
-As a state prosecutor he
-opposed the appeal of
-Ales Byalyatski regarding the sentence imposed on him by the
-Pervomaiski District
-Court of Minsk even
-though Byalyatski’s trial
-was conducted in a way
-that was a clear violation of the Code of
-Criminal Procedure.
-Byalyatski was active in
-defending and providing
-assistance to those who
-suffered from repression
-in relation to the
-19 December 2010
-elections and the
-crackdown on civil
-
-107
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
 
 192. Peftsieu, Uladzimir Paulavich (Peftsiyeu, Uladzimir
 Paulavich)
 Peftiev Vladimir Pavlovich
 (Peftiyev, Vladimir Pavlovich)
 
+106
+
+NAMES
+(Belarusian
+spelling)
+
 Пефцiеў
 Уладзiмiр
 Паулавiч
 
+NAMES
+(Russian spelling)
+
 Пефтиев
 Владимир
 Павлович
-
-193. Kamisarau, Valery
-Mikalayevich
-Komissarov, Valeri
-Nikolaevich
-
-Камiсараў
-Валерый
-Мiкалаевiч
-
-Комиссаров
-Валерий
-Николаевич
-
-108
 
 DATE OF
 BIRTH
@@ -8918,6 +8848,23 @@ MP2405942
 
 POSITION
 
+As a state prosecutor he
+opposed the appeal of
+Ales Byalyatski regarding the sentence imposed on him by the
+Pervomaiski District
+Court of Minsk even
+though Byalyatski’s trial
+was conducted in a way
+that was a clear violation of the Code of
+Criminal Procedure.
+Byalyatski was active in
+defending and providing
+assistance to those who
+suffered from repression
+in relation to the
+19 December 2010
+elections and the
+crackdown on civil
 society and on the
 democratic opposition.
 Person associated with
@@ -8930,20 +8877,6 @@ Lukashenka and is a key
 financial sponsor of the
 Lukashenka regime
 through his business
-interests which include
-Sport Pari, BT Telecommunications and the
-Spirit and Vodka Company Aquadiv.
-Judge of the City Court
-of Minsk. He dismissed
-(as chief judge) the
-appeals against the
-sentences of political
-and civil society activists Dmitri Dashkevich,
-Eduard Lobov, Aleksandr Otroshchenkov,
-Dmitri Novik, Aleksandr Molchanov. These
-trials were a clear
-violation of the Code of
-Criminal Procedure.
 
 946.231.116.9
 
@@ -8952,19 +8885,30 @@ Provvedimenti nei confronti della Bielorussia
 NAMES
 (English transcription)
 
-194. Stsiapurka, Uladzimir
-Mikhailavich
-Stepurko, Vladimir
-Mikhailovich
-
-109
-
 NAMES
 (Belarusian
 spelling)
 
 NAMES
 (Russian spelling)
+
+193. Kamisarau, Valery
+Mikalayevich
+Komissarov, Valeri
+Nikolaevich
+
+Камiсараў
+Валерый
+Мiкалаевiч
+
+Комиссаров
+Валерий
+Николаевич
+
+194. Stsiapurka, Uladzimir
+Mikhailavich
+Stepurko, Vladimir
+Mikhailovich
 
 Сцяпурка
 Уладзiмiр
@@ -8973,6 +8917,8 @@ NAMES
 Степурко
 Владимир
 Михайлович
+
+107
 
 DATE OF
 BIRTH
@@ -8987,6 +8933,20 @@ NUMBER
 
 POSITION
 
+interests which include
+Sport Pari, BT Telecommunications and the
+Spirit and Vodka Company Aquadiv.
+Judge of the City Court
+of Minsk. He dismissed
+(as chief judge) the
+appeals against the
+sentences of political
+and civil society activists Dmitri Dashkevich,
+Eduard Lobov, Aleksandr Otroshchenkov,
+Dmitri Novik, Aleksandr Molchanov. These
+trials were a clear
+violation of the Code of
+Criminal Procedure.
 Judge of the City Court
 of Minsk. He dismissed
 (as chief judge) the
@@ -8996,26 +8956,10 @@ and civil society activists Irina Khalip, Sergei
 Martselev, Pavel Severinets, Dmitri Bondarenko, Dmitri
 Doronin, Sergei Kazakov, Vladimir Loban,
 Vitali Matsukevich,
-Evgeni Sekret and Oleg
-Fedorkevich. These
-trials were a clear
-violation of the Code of
-Criminal Procedure.
-On 24 January 2012
-rejected the appeal of
-Ales Byalyatski regarding the sentence imposed on him by the
-Pervomaiski District
-Court of Minsk even
-though Byalyatski’s trial
-was conducted in a way
-that was a clear violation of the Code of
-Criminal Procedure.
-Byalyatski was active in
-defending and providing
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -9025,7 +8969,7 @@ Fiodaravich
 Khripach, Sergei
 Fiodorovich
 
-110
+108
 
 NAMES
 (Belarusian
@@ -9054,6 +8998,22 @@ NUMBER
 
 POSITION
 
+Evgeni Sekret and Oleg
+Fedorkevich. These
+trials were a clear
+violation of the Code of
+Criminal Procedure.
+On 24 January 2012
+rejected the appeal of
+Ales Byalyatski regarding the sentence imposed on him by the
+Pervomaiski District
+Court of Minsk even
+though Byalyatski’s trial
+was conducted in a way
+that was a clear violation of the Code of
+Criminal Procedure.
+Byalyatski was active in
+defending and providing
 assistance to those who
 suffered from repression
 in relation to the 19
@@ -9066,6 +9026,48 @@ of Minsk. He dismissed
 appeals against the
 sentences of former
 presidential candidates
+
+946.231.116.9
+
+Provvedimenti nei confronti della Bielorussia
+
+NAMES
+(English transcription)
+
+196. Nazaranka, Vasil Andreyevich
+Nazarenko, Vasili
+Andreevich
+
+109
+
+NAMES
+(Belarusian
+spelling)
+
+Назаранка
+Васiль
+Андрэевiч
+
+NAMES
+(Russian spelling)
+
+Назаренко
+Василий
+Андреевич
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
 Andrei Sannikov,
 Nikolai Statkevich,
 Dmitri Uss, Vladimir
@@ -9083,10 +9085,22 @@ Gribkov, Dmitri Bulanov and (as associate
 judge) Dmitri Dashkevich, Eduard Lobov,
 Aleksandr Otroshchenkov, Dmitri Novik,
 Aleksandr Molchanov.
+These trials were a clear
+violation of the Code of
+Criminal Procedure.
+Judge of the City Court
+of Minsk. He dismissed
+(as chief judge) the
+appeals against the
+sentences of political
+and civil society activists Vasili Parfenkov
+and (as associate judge)
+Dmitri Dashkevich,
+Eduard Lobov. These
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -9097,18 +9111,6 @@ spelling)
 
 NAMES
 (Russian spelling)
-
-196. Nazaranka, Vasil Andreyevich
-Nazarenko, Vasili
-Andreevich
-
-Назаранка
-Васiль
-Андрэевiч
-
-Назаренко
-Василий
-Андреевич
 
 197. Kamarouskaya, Volha
 Paulauna
@@ -9122,7 +9124,16 @@ Pavlovna
 Комаровская
 Ольга Павловна
 
-111
+198. Zaitsava, Viktoryia
+Henadzeuna
+
+Зайцава
+Вiкторыя
+
+Зайцева
+Виктория
+
+110
 
 DATE OF
 BIRTH
@@ -9137,18 +9148,6 @@ NUMBER
 
 POSITION
 
-These trials were a clear
-violation of the Code of
-Criminal Procedure.
-Judge of the City Court
-of Minsk. He dismissed
-(as chief judge) the
-appeals against the
-sentences of political
-and civil society activists Vasili Parfenkov
-and (as associate judge)
-Dmitri Dashkevich,
-Eduard Lobov. These
 trials were a clear
 violation of the Code of
 Criminal Procedure.
@@ -9165,11 +9164,21 @@ Khalip, Sergei Martselev, Pavel Severinets,
 Aleksandr
 Otroshchenkov, Dmitri
 Novik, Aleksandr
-Molchanov, Ilia Vasilevich, Fiodor Mir-
+Molchanov, Ilia Vasilevich, Fiodor Mirzayanov, Oleg Gnedchik, Vladimir
+Yeriomenok, Dmitri
+Doronin, Sergei Kazakov, Vladimir Loban,
+Vitali Matsukevich,
+Evgeni Sekret and Oleg
+Fedorkevich. These
+trials were a clear
+violation of the Code of
+Criminal Procedure.
+Judge of the City Court
+of Minsk. She dismissed
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -9181,17 +9190,11 @@ spelling)
 NAMES
 (Russian spelling)
 
-198. Zaitsava, Viktoryia
-Henadzeuna
 Zaitseva, Viktoria
 Gennadievna
 
-Зайцава
-Вiкторыя
 Генадзеўна
 
-Зайцева
-Виктория
 Геннадьевна
 
 199. Unukevich, Tamara
@@ -9207,7 +9210,16 @@ Vasilievna
 Тамара
 Васильевна
 
-112
+200. Krot, Ihar Uladzimiravich
+Krot, Igor Vladimirovich
+
+Крот Iгар
+Уладзiмiравiч
+
+Крот Игорь
+Владимирович
+
+111
 
 DATE OF
 BIRTH
@@ -9222,17 +9234,6 @@ NUMBER
 
 POSITION
 
-zayanov, Oleg Gnedchik, Vladimir
-Yeriomenok, Dmitri
-Doronin, Sergei Kazakov, Vladimir Loban,
-Vitali Matsukevich,
-Evgeni Sekret and Oleg
-Fedorkevich. These
-trials were a clear
-violation of the Code of
-Criminal Procedure.
-Judge of the City Court
-of Minsk. She dismissed
 (as associate judge) the
 appeals against the
 sentences of ex presidential candidate Andrei
@@ -9250,45 +9251,45 @@ of Minsk. She dismissed
 (as associate judge) the
 appeals against the
 sentences of political
-and civil society activ-
+and civil society activists Irina Khalip, Sergei
+Martselev, Pavel Severinets. The trial was a
+clear violation of the
+Code of Criminal Procedure.
+Judge of the City Court
+of Minsk. He dismissed
+(as associate judge) the
+appeal against the
+sentence of the political
+activist Vasili Parfenkov. The trial was a
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-200. Krot, Ihar Uladzimiravich
-Krot, Igor Vladimirovich
-
-Крот Iгар
-Уладзiмiравiч
-
-Крот Игорь
-Владимирович
 
 201. Khrobastau, Uladzimir
 Ivanavich
 Khrobostov, Vladimir
 Ivanovich
 
+112
+
+NAMES
+(Belarusian
+spelling)
+
 Хробастаў
 Уладзiмiр
 Iванавiч
 
+NAMES
+(Russian spelling)
+
 Хробостов
 Владимир
 Иванович
-
-113
 
 DATE OF
 BIRTH
@@ -9303,16 +9304,6 @@ NUMBER
 
 POSITION
 
-ists Irina Khalip, Sergei
-Martselev, Pavel Severinets. The trial was a
-clear violation of the
-Code of Criminal Procedure.
-Judge of the City Court
-of Minsk. He dismissed
-(as associate judge) the
-appeal against the
-sentence of the political
-activist Vasili Parfenkov. The trial was a
 clear violation of the
 Code of Criminal Procedure.
 Judge of the City Court
@@ -9327,45 +9318,70 @@ On 24 January 2012
 rejected the appeal of
 Ales Byalyatski regarding the sentence imposed on him by the
 Pervomaiski District
+Court of Minsk even
+though Byalyatski’s trial
+was conducted in a way
+that was a clear violation of the Code of
+Criminal Procedure.
+Byalyatski was active in
+defending and providing
+assistance to those who
+suffered from repression
+in relation to the
+19 December 2010
+elections and the crack-
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
 
 202. Ihnatovich-Mishneva,
 Liudmila
 Ignatovich-Mishneva,
 Liudmila
 
+NAMES
+(Belarusian
+spelling)
+
 IгнатовiчМiшнева
 Людмiла
+
+NAMES
+(Russian spelling)
 
 ИгнатовичМишнева
 Людмила
 
 203. Yarmalitski, Siarhei
-Uladzimiravich
-Ermolitski, Sergei
-
 Ярмалiцкi
+Uladzimiravich
 Сяргей
 Уладзiмiравiч
+Ermolitski, Sergei
+Vladimirovich (Yermolitski,
+Sergei Vladimirovich)
 
 Ермолицкий
 Сергей
 Владимирович
 
-114
+204. Kavaliou, Aliaksandr
+Mikhailavich
+Kovalev, Aleksandr
+
+Ковалёв
+Александр
+Михайлович
+
+113
+
+Кавалёў
+Аляксандр
+Мiхайлавiч
 
 DATE OF
 BIRTH
@@ -9380,18 +9396,7 @@ NUMBER
 
 POSITION
 
-Court of Minsk even
-though Byalyatski’s trial
-was conducted in a way
-that was a clear violation of the Code of
-Criminal Procedure.
-Byalyatski was active in
-defending and providing
-assistance to those who
-suffered from repression
-in relation to the
-19 December 2010
-elections and the crackdown on civil society
+down on civil society
 and democratic opposition.
 Prosecutor of the City
 Court of Minsk dealing
@@ -9408,10 +9413,22 @@ Director of the prison
 camp in Shklov. He was
 responsible for the
 inhuman treatment of
+the detainees and
+persecution of former
+presidential candidate
+Nikolai Statkevich, who
+was imprisoned in
+relation to the
+19 December 2010
+events, and other inmates.
+Director of the prison
+camp in Gorki. He is
+responsible for the
+inhuman treatment of
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -9429,21 +9446,7 @@ BIRTH
 PLACE OF
 BIRTH
 
-Vladimirovich (Yermolitski,
-Sergei Vladimirovich)
-
-204. Kavaliou, Aliaksandr
-Mikhailavich
-Kovalev, Aleksandr
 Mikhailovich
-
-Кавалёў
-Аляксандр
-Мiхайлавiч
-
-Ковалёв
-Александр
-Михайлович
 
 205. Paluyan, Uladzimir
 Mikalaevich (Paluian,
@@ -9460,7 +9463,20 @@ Vladimir Nikolaevich)
 Владимир
 Николаевич
 
-115
+206. Kornau, Uladzimir
+Uladzimiravich
+Kornov, Vladimir
+Vladimirovich
+
+Корнаў
+Уладзiмiр
+Уладзiмiравiч
+
+Корнов
+Владимир
+Владимирович
+
+114
 
 1961
 
@@ -9477,18 +9493,6 @@ NUMBER
 
 POSITION
 
-the detainees and
-persecution of former
-presidential candidate
-Nikolai Statkevich, who
-was imprisoned in
-relation to the
-19 December 2010
-events, and other inmates.
-Director of the prison
-camp in Gorki. He is
-responsible for the
-inhuman treatment of
 the detainees, especially
 for persecution and
 torturous treatment of
@@ -9506,10 +9510,20 @@ Byalyatski using the
 pretext of tax evasion.
 Byalyatski was active in
 defending and providing
+assistance to those who
+suffered from repression
+in relation with the
+19 December 2010
+elections and the crackdown on civil society
+and democratic opposition.
+Judge at the City Court
+of Minsk who authorised the rejection of
+Byalyatski’s lawyers’s
+appeal. Byalyatski was
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -9520,19 +9534,6 @@ spelling)
 
 NAMES
 (Russian spelling)
-
-206. Kornau, Uladzimir
-Uladzimiravich
-Kornov, Vladimir
-Vladimirovich
-
-Корнаў
-Уладзiмiр
-Уладзiмiравiч
-
-Корнов
-Владимир
-Владимирович
 
 207. Shastakou Maksim
 Aliaksandravich (Shastakou
@@ -9550,7 +9551,22 @@ Aleksandrovich
 Максим
 Александрович
 
-116
+208. Herasimovich Volha
+Ivanavna (Herasimovich
+Volha Ivanovna)
+Gerasimovich Olga
+Ivanovna
+
+Герасiмовiч
+Вольга
+Иванаўна
+(Герасiмовiч
+Вольга
+
+Герасимович
+Ольга Ивановна
+
+115
 
 DATE OF
 BIRTH
@@ -9565,16 +9581,6 @@ NUMBER
 
 POSITION
 
-assistance to those who
-suffered from repression
-in relation with the
-19 December 2010
-elections and the crackdown on civil society
-and democratic opposition.
-Judge at the City Court
-of Minsk who authorised the rejection of
-Byalyatski’s lawyers’s
-appeal. Byalyatski was
 active in defending and
 providing assistance to
 those who suffered from
@@ -9591,10 +9597,20 @@ court regarding his
 detention. Byalyatski
 was active in defending
 and providing assistance
+to those who suffered
+from repression in
+relation with the
+19 December 2010
+elections and the crackdown on civil society
+and democratic opposition.
+Prosecutor who presented the case against
+Byalyatski in the City
+Court of Minsk after
+Byalyatski’s application
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -9606,26 +9622,22 @@ spelling)
 NAMES
 (Russian spelling)
 
-208. Herasimovich Volha
-Ivanavna (Herasimovich
-Volha Ivanovna)
-Gerasimovich Olga
-Ivanovna
+DATE OF
+BIRTH
 
-Герасiмовiч
-Вольга
-Иванаўна
-(Герасiмовiч
-Вольга
+PLACE OF
+BIRTH
+
+ADDRESS
+
 Иваноўна)
-
-Герасимович
-Ольга Ивановна
 
 209. Bandarenka Siarhei
 Uladzimiravich
 Bondarenko Sergei
 Vladimirovich
+
+116
 
 Бандарэнка
 Сяргей
@@ -9635,38 +9647,20 @@ Vladimirovich
 Сергей
 Владимирович
 
-117
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
 Department
 of law of
 administration of
 Pervomaysky district
 Chornogo K.
 5 office 417
+Tel.: +375
+17 2800264
 
 PASSPORT
 NUMBER
 
 POSITION
 
-to those who suffered
-from repression in
-relation with the
-19 December 2010
-elections and the crackdown on civil society
-and democratic opposition.
-Prosecutor who presented the case against
-Byalyatski in the City
-Court of Minsk after
-Byalyatski’s application
 to the court regarding
 his detention. Byalyatski
 was active in defending
@@ -9680,20 +9674,45 @@ Judge of the Pervomaiski District Court
 of Minsk. On 24 November 2011 he sentenced Ales Byalyatski,
 one of the most prominent human rights
 defenders, Chief of the
+Belarusian HR Centre
+«Vyasna», Vice President of FIDH. The trial
+was conducted in a way
+that was a clear violation of the Code of
+Criminal Procedure.
+Byalyatski was active in
+defending and providing
+assistance to those who
+suffered from repression
+in relation with the
+19 December 2010
+elections and the crack-
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
+
+210. Saikouski Valeri Yosifavich
+Saikovski Valeri Yosifovich
+
+117
 
 NAMES
 (Belarusian
 spelling)
 
+Сайкоўскi
+Валерый
+Iосiфавiч
+
 NAMES
 (Russian spelling)
+
+Сайковский
+Валерий
+Иосифович
 
 DATE OF
 BIRTH
@@ -9702,22 +9721,6 @@ PLACE OF
 BIRTH
 
 ADDRESS
-
-Tel.: +375
-17 2800264
-
-210. Saikouski Valeri Yosifavich
-Saikovski Valeri Yosifovich
-
-118
-
-Сайкоўскi
-Валерый
-Iосiфавiч
-
-Сайковский
-Валерий
-Иосифович
 
 Department
 of law of
@@ -9733,18 +9736,7 @@ NUMBER
 
 POSITION
 
-Belarusian HR Centre
-«Vyasna», Vice President of FIDH. The trial
-was conducted in a way
-that was a clear violation of the Code of
-Criminal Procedure.
-Byalyatski was active in
-defending and providing
-assistance to those who
-suffered from repression
-in relation with the
-19 December 2010
-elections and the crackdown on civil society
+down on civil society
 and democratic opposition.
 Appointed Deputy Head
 of Minsk Division of the
@@ -9762,49 +9754,6 @@ Centre «Vyasna», Vice
 President of FIDH. The
 accusation presented by
 the prosecutor in the
-
-946.231.116.9
-
-Provvedimenti nei confronti della Bielorussia
-
-NAMES
-(English transcription)
-
-211. Barsukou, Aliaksandr
-Piatrovich
-Barsukov, Aleksandr
-Petrovich
-
-119
-
-NAMES
-(Belarusian
-spelling)
-
-Барсукоў
-Аляксандр
-Пятровiч
-
-NAMES
-(Russian spelling)
-
-Барсуков
-Александр
-Петрович
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
 trial had a clear and
 imminent political
 motivation and was a
@@ -9818,24 +9767,10 @@ from repression in
 relation with the
 19 December 2010
 elections and the crackdown on civil society
-and democratic opposition.
-Colonel, Chief of Minsk
-police. Since his appointment as Minsk
-police chief on October
-21, 2011 he has been
-responsible, as commander, for the repression of approximately a
-dozen peaceful protesters in Minsk, who were
-later convicted for
-breaking the law on
-mass events. For several
-years he commanded
-police action against
-street protests of the
-opposition.
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -9846,6 +9781,19 @@ spelling)
 
 NAMES
 (Russian spelling)
+
+211. Barsukou, Aliaksandr
+Piatrovich
+Barsukov, Aleksandr
+Petrovich
+
+Барсукоў
+Аляксандр
+Пятровiч
+
+Барсуков
+Александр
+Петрович
 
 212. Putsyla, Uladzimir
 Ryhoravich (Putsila,
@@ -9865,7 +9813,7 @@ Vladimir Grigoryevich)
 Владимир
 Григорьевич
 
-120
+118
 
 DATE OF
 BIRTH
@@ -9880,6 +9828,20 @@ NUMBER
 
 POSITION
 
+and democratic opposition.
+Colonel, Chief of Minsk
+police. Since his appointment as Minsk
+police chief on October
+21, 2011 he has been
+responsible, as commander, for the repression of approximately a
+dozen peaceful protesters in Minsk, who were
+later convicted for
+breaking the law on
+mass events. For several
+years he commanded
+police action against
+street protests of the
+opposition.
 Chairman of the City
 Court of Minsk as last
 resort supervising the
@@ -9890,6 +9852,50 @@ by the court of appeal)
 in the case of internationally recognized
 political prisoner Pavel
 Severinets (the cochairman of the organizing committee to create
+
+946.231.116.9
+
+Provvedimenti nei confronti della Bielorussia
+
+NAMES
+(English transcription)
+
+213. Valchkova, Maryiana
+Leanidauna (Valchkova,
+Maryana Leanidauna)
+Volchkova, Marianna
+Leonidovna
+
+119
+
+NAMES
+(Belarusian
+spelling)
+
+Валчкова
+Марыяна
+Леанiдаўна
+
+NAMES
+(Russian spelling)
+
+Волчкова
+Марианна
+Леонидовна
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
 Belarusian Christian
 Democracy party and
 campaign’s manager for
@@ -9905,10 +9911,23 @@ denied the judicial plaint
 against these verdicts
 clearly violating the
 Code of Criminal Procedure.
+Judge at Partizanski
+District Court of Minsk.
+In 2010–2011 she fined
+or sentenced representatives of civil society for
+their peaceful protests to
+fines and prison sentences in the following
+cases:
+a) 2011.07.07, Lelikaw
+Andrey, 7 days in
+prison;
+b) 2011.07.07, Lapatsik
+Yawhen, punishment
+unknown;
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -9919,22 +9938,6 @@ spelling)
 
 NAMES
 (Russian spelling)
-
-213. Valchkova, Maryiana
-Leanidauna (Valchkova,
-Maryana Leanidauna)
-Volchkova, Marianna
-Leonidovna
-
-Валчкова
-Марыяна
-Леанiдаўна
-
-Волчкова
-Марианна
-Леонидовна
-
-121
 
 DATE OF
 BIRTH
@@ -9949,19 +9952,6 @@ NUMBER
 
 POSITION
 
-Judge at Partizanski
-District Court of Minsk.
-In 2010–2011 she fined
-or sentenced representatives of civil society for
-their peaceful protests to
-fines and prison sentences in the following
-cases:
-a) 2011.07.07, Lelikaw
-Andrey, 7 days in
-prison;
-b) 2011.07.07, Lapatsik
-Yawhen, punishment
-unknown;
 c) 2011.07.07, Syarheyew Uladzimir, 11
 days in prison;
 d) 2011.07.04,
@@ -9976,10 +9966,25 @@ BLR);
 g) 2010.12.20, Furman
 Viktar, 11 days in
 prison;
+h) 2010.12.20, Astashow Anton, 11 days
+in prison;
+i) 2010.12.20, Navumava Valyantsina, 11
+days in prison.
+Repeatedly imposed
+prison terms and large
+fines against those
+involved in peaceful
+protests and as a result
+bears responsibility for
+the repression of civil
+society and democratic
+opposition in Belarus.
+
+120
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -9990,7 +9995,7 @@ Aksana Anatolyeuna)
 Relyava, Aksana
 Anatolieuna
 
-122
+121
 
 NAMES
 (Belarusian
@@ -10019,19 +10024,6 @@ NUMBER
 
 POSITION
 
-h) 2010.12.20, Astashow Anton, 11 days
-in prison;
-i) 2010.12.20, Navumava Valyantsina, 11
-days in prison.
-Repeatedly imposed
-prison terms and large
-fines against those
-involved in peaceful
-protests and as a result
-bears responsibility for
-the repression of civil
-society and democratic
-opposition in Belarus.
 Judge at Sovetski
 District Court of Minsk.
 In 2010–2011 she fined
@@ -10047,34 +10039,6 @@ b) 2011.06.23, Rutski
 Alyaksandr, 20 daily
 base units (700 000
 BLR);
-
-946.231.116.9
-
-Provvedimenti nei confronti della Bielorussia
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
 c) 2011.03.28, Ivashkevich Viktar, 10 days in
 prison;
 d) 2010.12.21, Asmanaw Arsen, 15 days in
@@ -10086,27 +10050,10 @@ Vitaut, 15 days in
 prison;
 g) 2010.12.20, Assipenka Andrey, 15 days
 in prison;
-h) 2010.12.20, Ardabatski Dzyanis, 15 days in
-prison;
-i) 2010.12.20,
-Kazlowski Andrey, 15
-days in prison and
-1 050 000 BLR.
-Repeatedly imposed
-prison terms and large
-fines against those
-involved in peaceful
-protests and as a result
-bears responsibility
-for the repression of
-civil society and democratic opposition in
-Belarus.
-
-123
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -10123,7 +10070,7 @@ Zhanna Anatolieuna)
 Khvoinitskaya, Zhanna
 Anatolyevna (Khvoinitskaia, Zhanna Anatolievna)
 
-124
+122
 
 NAMES
 (Russian spelling)
@@ -10145,6 +10092,21 @@ NUMBER
 
 POSITION
 
+h) 2010.12.20, Ardabatski Dzyanis, 15 days in
+prison;
+i) 2010.12.20,
+Kazlowski Andrey, 15
+days in prison and
+1 050 000 BLR.
+Repeatedly imposed
+prison terms and large
+fines against those
+involved in peaceful
+protests and as a result
+bears responsibility
+for the repression of
+civil society and democratic opposition in
+Belarus.
 Judge at Zavodskoi
 District Court of Minsk.
 She fined or sentenced
@@ -10159,6 +10121,34 @@ days in prison;
 b) 2010.12.20, Bachyla
 Uladzimir, 30 daily base
 units (1 050 000 BLR);
+
+946.231.116.9
+
+Provvedimenti nei confronti della Bielorussia
+
+NAMES
+(English transcription)
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
 c) 2010.12.20, Kukalyew Syarhey, 10
 days in prison;
 d) 2010.12.20, Astafyew
@@ -10174,10 +10164,26 @@ Iryna,10 days in prison;
 h) 2010.12.20, Drahun
 Alyaksandr, 10 days in
 prison;
+i) 2010.12.20, Shambalava Tatsyana, 10
+days in prison;
+j) 2010.12.20,
+Dzyemidzyuk Barys, 10
+days in prison;
+k) 2010.12.20, Kassabuka Alyaksandr,
+10 days in prison.
+Repeatedly imposed
+prison terms and large
+fines against those
+involved in peaceful
+protests and as a result
+bears responsibility for
+the repression of civil
+
+123
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -10187,7 +10193,7 @@ Mazovko, Anzhelika Mikhailovna
 (Mazovka, Anzhelika
 Mikhailovna)
 
-125
+124
 
 NAMES
 (Belarusian
@@ -10220,20 +10226,6 @@ NUMBER
 
 POSITION
 
-i) 2010.12.20, Shambalava Tatsyana, 10
-days in prison;
-j) 2010.12.20,
-Dzyemidzyuk Barys, 10
-days in prison;
-k) 2010.12.20, Kassabuka Alyaksandr,
-10 days in prison.
-Repeatedly imposed
-prison terms and large
-fines against those
-involved in peaceful
-protests and as a result
-bears responsibility for
-the repression of civil
 society and democratic
 opposition in Belarus.
 Judge at Sovetski
@@ -10248,10 +10240,24 @@ Alyaksandr, 10 days in
 prison;
 b) 2011.07.14, Krukowski Syarhey, 8 days
 in prison;
+c) 2011.07.14, Kantsin
+Yahor, 10 days in
+prison;
+d) 2011.07.07, Sukhanossik Vyachaslaw,
+8 days in prison;
+e) 2010.12.21, Nyanakhaw Andrey, 15 days in
+prison;
+f) 2010.12.20, Myslivets
+Ihar, 15 days in prison;
+g) 2010.12.20, Vilkin
+Alyaksey, 12 days in
+prison;
+h) 2010.12.20, Kharitonaw Paval, 12 days in
+prison.
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -10261,7 +10267,7 @@ Kochik, Aleksandr
 Vasilyevich (Kochik,
 Alexandr Vasilievich)
 
-126
+125
 
 NAMES
 (Belarusian
@@ -10291,20 +10297,6 @@ NUMBER
 
 POSITION
 
-c) 2011.07.14, Kantsin
-Yahor, 10 days in
-prison;
-d) 2011.07.07, Sukhanossik Vyachaslaw,
-8 days in prison;
-e) 2010.12.21, Nyanakhaw Andrey, 15 days in
-prison;
-f) 2010.12.20, Myslivets
-Ihar, 15 days in prison;
-g) 2010.12.20, Vilkin
-Alyaksey, 12 days in
-prison;
-h) 2010.12.20, Kharitonaw Paval, 12 days in
-prison.
 Repeatedly imposed
 prison terms against
 those involved in peaceful protests and as a result bears responsibility
@@ -10316,36 +10308,7 @@ District Court of Minsk.
 In 2010–2011 he fined
 or sentenced representatives of civil society for
 their peaceful protests to
-fines and prison sen-
-
-946.231.116.9
-
-Provvedimenti nei confronti della Bielorussia
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
-tences in the following
+fines and prison sentences in the following
 cases:
 a) 2011.07.07, Revut
 Yawhen, 8 days in
@@ -10360,24 +10323,10 @@ Dzyezidzenka Dzianis,
 12 days in prison;
 e) 2010.12.20, Navumovich Syarhey,
 14 days in prison,
-f) 2010.12.20, Kavalenka Wsevalad, 15 days
-in prison;
-g) 2010.12.20, Tsupa
-Dzyanis,15 days in
-prison;
-h) 2010.12.20, Makashyn Syarhey, 10 days
-in prison;
-i) 2010.12.20, Zhakhavets Illya, 10 days in
-prison.
-Repeatedly imposed
-prison terms and large
-fines against those
-
-127
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -10389,7 +10338,7 @@ Korovina, Natalia
 Vladimirovna (Korovina,
 Natalya Vladimirovna)
 
-128
+126
 
 NAMES
 (Belarusian
@@ -10417,6 +10366,18 @@ NUMBER
 
 POSITION
 
+f) 2010.12.20, Kavalenka Wsevalad, 15 days
+in prison;
+g) 2010.12.20, Tsupa
+Dzyanis,15 days in
+prison;
+h) 2010.12.20, Makashyn Syarhey, 10 days
+in prison;
+i) 2010.12.20, Zhakhavets Illya, 10 days in
+prison.
+Repeatedly imposed
+prison terms and large
+fines against those
 involved in peaceful
 protests and as a result
 bears responsibility for
@@ -10432,6 +10393,34 @@ fines and prison sentences in the following
 cases:
 a) 2011.06 30,
 Tsyareshchanka
+
+946.231.116.9
+
+Provvedimenti nei confronti della Bielorussia
+
+NAMES
+(English transcription)
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
 Uladzimir, 25 daily base
 units
 (875 000 BLR);
@@ -10446,10 +10435,28 @@ Yukhnowski Dzyanis,
 25 daily base units
 (875 000 BLR);
 e) 2011.06.30, Sarachuk
+Yulian, 25 daily base
+units (875 000 BLR);
+f) 2011.06.23,
+Shewtsow Syarhey, 8
+daily base units (280
+000 BLR);
+g) 2010.12.20, Vashkevich Alyaksandr,
+10 days in prison;
+h) 2010.12.20, Myadzvedz Lyeanid, 10 days
+in prison.
+Repeatedly imposed
+prison terms and large
+fines against those
+involved in peaceful
+protests and as a result
+bears responsibility for
+
+127
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -10460,7 +10467,7 @@ Gorbatovski, Yuri
 Aleksandrovich (Gorbatovski, Iuri Aleksandrovich;
 Gorbatovski, Yuriy Alexandrovich)
 
-129
+128
 
 NAMES
 (Belarusian
@@ -10491,22 +10498,6 @@ NUMBER
 
 POSITION
 
-Yulian, 25 daily base
-units (875 000 BLR);
-f) 2011.06.23,
-Shewtsow Syarhey, 8
-daily base units (280
-000 BLR);
-g) 2010.12.20, Vashkevich Alyaksandr,
-10 days in prison;
-h) 2010.12.20, Myadzvedz Lyeanid, 10 days
-in prison.
-Repeatedly imposed
-prison terms and large
-fines against those
-involved in peaceful
-protests and as a result
-bears responsibility for
 the repression of civil
 society and democratic
 opposition in Belarus.
@@ -10518,34 +10509,6 @@ their peaceful protests to
 fines and prison sentences in the following
 cases:
 a) 2010.12.20, Hubskaya Iryna, 10 days in
-
-946.231.116.9
-
-Commercio con l’estero
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
 prison;
 b) 2010.12.20, Kaptsiuh
 Dzmitry, 10 days in
@@ -10560,20 +10523,6 @@ in prison;
 f) 2010.12.20, Shepuraw
 Mikita, 15 days in
 prison;
-g) 2010.12.20,
-Zadzyarkowski Andrey,
-10 days in prison;
-h) 2010.12.20, Yaromyenkaw Yawhen, 10
-days in prison.
-Repeatedly imposed prison terms against those
-involved in peaceful
-protests and as a result
-bears responsibility for
-the repression of civil
-society and democratic
-opposition in Belarus.
-
-130
 
 946.231.116.9
 
@@ -10589,18 +10538,18 @@ Liushtyk, Sergei
 Anatolievich (Lyushtyk,
 Sergey Anatolyevich)
 
-131
+129
 
 NAMES
 (Belarusian
 spelling)
 
-NAMES
-(Russian spelling)
-
 Люштык
 Сяргей
 Анатольевiч
+
+NAMES
+(Russian spelling)
 
 Люштык Сергей
 Анатольевич
@@ -10618,6 +10567,18 @@ NUMBER
 
 POSITION
 
+g) 2010.12.20,
+Zadzyarkowski Andrey,
+10 days in prison;
+h) 2010.12.20, Yaromyenkaw Yawhen, 10
+days in prison.
+Repeatedly imposed prison terms against those
+involved in peaceful
+protests and as a result
+bears responsibility for
+the repression of civil
+society and democratic
+opposition in Belarus.
 Judge at Pervomaiski
 District Court of Minsk.
 In 2010–2011 he fined
@@ -10632,22 +10593,10 @@ b) 2011.07.04, Shalamitski Paval, 10 days
 in prison;
 c) 2010.12.20, Sikirytskaya Tatsyana,
 10 days in prison;
-d) 2010.12.20, Dranchuk Yuliya, 13 days in
-prison;
-e) 2010.12.20, Lapko
-Mikalay, 12 days in
-prison;
-f) 2010.12.20, Pramatoraw Vadzim, 12 days
-in prison.
-Repeatedly imposed
-prison terms and large
-fines against those
-involved in peaceful
-protests and as a result
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -10666,7 +10615,7 @@ Yakunchikhin, Aleksandr
 Anatolyevich (Iakunchikhin,
 Alexandr Anatolievich)
 
-132
+130
 
 NAMES
 (Russian spelling)
@@ -10688,6 +10637,18 @@ NUMBER
 
 POSITION
 
+d) 2010.12.20, Dranchuk Yuliya, 13 days in
+prison;
+e) 2010.12.20, Lapko
+Mikalay, 12 days in
+prison;
+f) 2010.12.20, Pramatoraw Vadzim, 12 days
+in prison.
+Repeatedly imposed
+prison terms and large
+fines against those
+involved in peaceful
+protests and as a result
 bears responsibility for
 the repression of civil
 society and democratic
@@ -10704,18 +10665,6 @@ Makayew Alyaksandr, 5
 days in prison;
 b) 2011.07.07, Tukay
 Illya, 12 days in prison;
-c) 2011.07.07, Shapchyts Yawhen, 12 days
-in prison;
-d) 2011.01.31, Kulakow
-Lyeanid, 30 daily base
-units (1 050 000 BLR);
-e) 2010.12.21, Yaromyenak Uladzimir, 15
-days in prison;
-f) 2010.12.20, Daroshka
-Alyaksey, 12 days in
-prison;
-g) 2010.12.20, Kakhno
-Herman, 12 days in
 
 946.231.116.9
 
@@ -10729,7 +10678,7 @@ Sviataslavauna
 Zapasnik, Marina
 Sviatoslavovna
 
-133
+131
 
 NAMES
 (Belarusian
@@ -10760,6 +10709,18 @@ NUMBER
 
 POSITION
 
+c) 2011.07.07, Shapchyts Yawhen, 12 days
+in prison;
+d) 2011.01.31, Kulakow
+Lyeanid, 30 daily base
+units (1 050 000 BLR);
+e) 2010.12.21, Yaromyenak Uladzimir, 15
+days in prison;
+f) 2010.12.20, Daroshka
+Alyaksey, 12 days in
+prison;
+g) 2010.12.20, Kakhno
+Herman, 12 days in
 prison;
 h) 2010.12.20, Palyakow Vital, 15 days in
 prison.
@@ -10776,22 +10737,10 @@ Judge at Leninski
 District Court of Minsk.
 In 2011 she fined or sentenced representatives of
 civil society for their
-peaceful protests to fines
-and prison sentences in
-the following cases:
-a) 2011.07.18, Palyakow Vital, 12 days in
-prison;
-b) 2011.07.07, Marozaw
-S., 10 days in prison,
-c) 2011.07.07, Badrahin
-Alyaksandr, 10 days in
-prison,
-d) 2011.07.07, Marozova S., 10 days in
-prison,
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -10799,9 +10748,8 @@ NAMES
 223. Dubinina, Zhanna
 Piatrouna
 Dubinina, Zhanna
-Petrovna
 
-134
+132
 
 NAMES
 (Belarusian
@@ -10831,6 +10779,18 @@ NUMBER
 
 POSITION
 
+peaceful protests to fines
+and prison sentences in
+the following cases:
+a) 2011.07.18, Palyakow Vital, 12 days in
+prison;
+b) 2011.07.07, Marozaw
+S., 10 days in prison,
+c) 2011.07.07, Badrahin
+Alyaksandr, 10 days in
+prison,
+d) 2011.07.07, Marozova S., 10 days in
+prison,
 e) 2011.07.07, Varabey
 Alyaksandr, 15 days in
 prison;
@@ -10848,6 +10808,38 @@ Belarus.
 Judge at Zavodskoi
 District Court of Minsk.
 In 2010 she fined or
+
+946.231.116.9
+
+Provvedimenti nei confronti della Bielorussia
+
+NAMES
+(English transcription)
+
+Petrovna
+
+133
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
 sentenced representatives of civil society for
 their peaceful protests to
 fines and prison sentences in the following
@@ -10860,10 +10852,25 @@ Vaskabovich Lyudmila,
 30 daily base units
 (1 050 000 BLR),
 c) 2010.12.20, Urywski
+Alyaksandr, 10 days in
+prison;
+d) 2010.12.20, Stashulyonak Veranika,
+30 daily base units
+(1 050 000 BLR);
+e) 2010.12.20, Say
+Syarhey, 10 days in
+prison;
+f) 2010.12.20, Maksimenka Hastassya,
+10 days in prison;
+g) 2010.12.20, Nikitarovich Yuliya, 10 days
+in prison.
+Repeatedly imposed
+prison terms and large
+fines against those
 
 946.231.116.9
 
-Provvedimenti nei confronti della Bielorussia
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -10875,7 +10882,7 @@ Krasovskaya, Zinaida
 Vladimirovna (Krasovskaia,
 Zinaida Vladimirovna)
 
-135
+134
 
 NAMES
 (Belarusian
@@ -10903,21 +10910,6 @@ NUMBER
 
 POSITION
 
-Alyaksandr, 10 days in
-prison;
-d) 2010.12.20, Stashulyonak Veranika,
-30 daily base units
-(1 050 000 BLR);
-e) 2010.12.20, Say
-Syarhey, 10 days in
-prison;
-f) 2010.12.20, Maksimenka Hastassya,
-10 days in prison;
-g) 2010.12.20, Nikitarovich Yuliya, 10 days
-in prison.
-Repeatedly imposed
-prison terms and large
-fines against those
 involved in peaceful
 protests and as a result
 bears responsibility for
@@ -10930,34 +10922,6 @@ In 2010 she fined or
 sentenced representatives of civil society for
 their peaceful protests to
 fines and prison sentences in the following
-
-946.231.116.9
-
-Commercio con l’estero
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian
-spelling)
-
-NAMES
-(Russian spelling)
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
 cases:
 a) 2010.12.20, Krawchuk Volha, 30 daily
 base units (1 050 000
@@ -10973,19 +10937,6 @@ Alena, 12 days in
 prison;
 e) 2010.12.20, Syrakvash Andrey, 15 days in
 prison;
-f) 2010.12.20, Klimko
-Nastassiya, 12 days in
-prison;
-g) 2010.12.20, Kuwshinaw Viktar, 15 days in
-prison.
-Repeatedly imposed
-prison terms and large
-fines against those
-involved in peaceful
-protests and as a result
-bears responsibility for
-
-136
 
 946.231.116.9
 
@@ -10999,7 +10950,7 @@ Mikhailavich
 Germanovich, Sergei
 Mikhailovich (Germanovich, Sergey Mikhailovich)
 
-137
+135
 
 NAMES
 (Belarusian
@@ -11029,6 +10980,17 @@ NUMBER
 
 POSITION
 
+f) 2010.12.20, Klimko
+Nastassiya, 12 days in
+prison;
+g) 2010.12.20, Kuwshinaw Viktar, 15 days in
+prison.
+Repeatedly imposed
+prison terms and large
+fines against those
+involved in peaceful
+protests and as a result
+bears responsibility for
 the repression of civil
 society and democratic
 opposition in Belarus.
@@ -11046,20 +11008,10 @@ b) 2010.12.20,
 Lyskavets Paval, 15
 days in prison;
 c) 2010.12.20, Sachylka
-Syarhey, 15 days in
-prison;
-d) 2010.12.20,
-Krawtsow Dzianis, 10
-days in prison;
-e) 2010.12.20, Vyarbitski Uladzimir,
-5 days in prison;
-f) 2010.12.20, Newdakh
-Maksim, 15 days in
-prison.
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -11071,7 +11023,7 @@ Svistunova, Valentina
 Nikolaevna (Svistunova,
 Valentina Nikolayevna)
 
-138
+136
 
 NAMES
 (Belarusian
@@ -11101,6 +11053,16 @@ NUMBER
 
 POSITION
 
+Syarhey, 15 days in
+prison;
+d) 2010.12.20,
+Krawtsow Dzianis, 10
+days in prison;
+e) 2010.12.20, Vyarbitski Uladzimir,
+5 days in prison;
+f) 2010.12.20, Newdakh
+Maksim, 15 days in
+prison.
 Repeatedly imposed
 prison terms and large
 fines against those
@@ -11120,16 +11082,6 @@ following cases:
 a) 2011.07.21, Bandarenka Volha, 10 days
 in prison;
 b) 2011.07.21, Ruskaya
-Volha, 11 days in
-prison;
-c) 2010.12.20, Marchyk
-Stanislaw, 15 days in
-prison;
-d) 2010.12.20, Stanchyk
-Alyaksandr, 10 days in
-prison;
-e) 2010.12.20, Anyankow Syarhey, 10
-days in prison.
 
 946.231.116.9
 
@@ -11143,6 +11095,8 @@ NAMES
 Sheyko, Ina Valerieuna)
 Sheyko, Inna Valerievna
 (Sheiko, Inna Valeryevna)
+
+137
 
 NAMES
 (Belarusian
@@ -11172,6 +11126,16 @@ NUMBER
 
 POSITION
 
+Volha, 11 days in
+prison;
+c) 2010.12.20, Marchyk
+Stanislaw, 15 days in
+prison;
+d) 2010.12.20, Stanchyk
+Alyaksandr, 10 days in
+prison;
+e) 2010.12.20, Anyankow Syarhey, 10
+days in prison.
 Repeatedly imposed
 prison terms against
 those involved in
@@ -11189,22 +11153,10 @@ prison sentences in the
 following cases:
 a) 2011.07.21, Shapavalaw Paval, 12 days
 in prison;
-b) 2011.07.21, Ivanyuk
-Yawhen, 12 days in
-prison;
-c) 2011.07.14, Khadzinski Paval, 25 daily base
-units (875 000 BLR);
-d) 2011.06.23, Sudnik
-Andrey, 25 daily base
-units (875 000 BLR);
-e) 2011.06.23, Yatskow
-Usevalad, 30 daily base
-
-139
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -11216,7 +11168,7 @@ Lappo, Ludmila Ivanovna
 (Lappo, Liudmila Ivanovna;
 Lappo, Lyudmila Ivanovna)
 
-140
+138
 
 NAMES
 (Belarusian
@@ -11242,6 +11194,16 @@ NUMBER
 
 POSITION
 
+b) 2011.07.21, Ivanyuk
+Yawhen, 12 days in
+prison;
+c) 2011.07.14, Khadzinski Paval, 25 daily base
+units (875 000 BLR);
+d) 2011.06.23, Sudnik
+Andrey, 25 daily base
+units (875 000 BLR);
+e) 2011.06.23, Yatskow
+Usevalad, 30 daily base
 units (1 050 000 BLR);
 f) 2011.04.28, Kudlaew
 Alyaksandr, 50 daily
@@ -11261,16 +11223,7 @@ District Court of Minsk.
 In 2010–2011 she fined
 or sentenced representatives of civil society for
 their peaceful protests to
-fines and prison sentences in the following
-cases:
-a) 2011.07.07, Melyanets Mikalay, 10 days
-in prison;
-b) 2011.06.30,
-Shastseryk Uladzimir,
-10 days in prison;
-c) 2011.06.30, Zyakaw
-Eryk, 10 days in prison;
-d) 2011.04.25, Grynman
+fines and prison sen-
 
 946.231.116.9
 
@@ -11284,10 +11237,9 @@ Uladzimiravich (Barysyonak, Anatol Uladzimiravic)
 Borisenok, Anatoli
 Vladimirovich (Borisenok,
 Anatoli Vladimirovich;
-Borisionok, Anatoli Vladimirovich; Borisyonok,
-Anatoliy Vladimirovich)
+Borisionok, Anatoli Vladi-
 
-141
+139
 
 NAMES
 (Belarusian
@@ -11317,6 +11269,16 @@ NUMBER
 
 POSITION
 
+tences in the following
+cases:
+a) 2011.07.07, Melyanets Mikalay, 10 days
+in prison;
+b) 2011.06.30,
+Shastseryk Uladzimir,
+10 days in prison;
+c) 2011.06.30, Zyakaw
+Eryk, 10 days in prison;
+d) 2011.04.25, Grynman
 Nastassiya, 25 daily base
 units (875 000 BLR);
 e) 2010.12.20, Nikishyn
@@ -11336,43 +11298,36 @@ District Court of Minsk.
 In 2010–2011 he fined
 or sentenced representatives of civil society for
 their peaceful protests to
-fines and prison sentences in the following
-cases:
-a) 2011.06.23, Belush
-Zmitser, 20 daily base
-units (700 000 BLR);
-b) 2010.12.20, Zhawnyak Ihar, 30 daily base
-units (1 050 000 BLR);
-c) 2010.12.20, Nyestser
-Aleh, 10 days in prison,
-d) 2010.12.20, Trybush-
+fines and prison sen-
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
+
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
+
+mirovich; Borisyonok,
+Anatoliy Vladimirovich)
 
 230. Yuferytsyn, Dzmitry Viktaravich (Iuferytsyn, Dzmitry
 Viktaravich)
 Yuferitsyn, Dmitri (Dmitry)
 Viktorovich (Yuferitsin,
 Dmitri Viktorovich;
-Iuferitsyn, Dmitry Viktorovich)
 
-142
-
-NAMES
-(Belarusian
-spelling)
+140
 
 Юферыцын
 Дзмiтрый
 Вiктаравiч
-
-NAMES
-(Russian spelling)
 
 Юферицын
 Дмитрий
@@ -11391,7 +11346,16 @@ NUMBER
 
 POSITION
 
-ewski Kiryl, 10 days in
+tences in the following
+cases:
+a) 2011.06.23, Belush
+Zmitser, 20 daily base
+units (700 000 BLR);
+b) 2010.12.20, Zhawnyak Ihar, 30 daily base
+units (1 050 000 BLR);
+c) 2010.12.20, Nyestser
+Aleh, 10 days in prison,
+d) 2010.12.20, Trybushewski Kiryl, 10 days in
 prison;
 e) 2010.12.20, Murashkevich Vyachaslaw,
 10 days in prison.
@@ -11409,16 +11373,7 @@ District Court of Minsk.
 In 2010 he fined or
 sentenced representatives of civil society for
 their peaceful protests to
-fines and prison sentences in the following
-cases:
-a) 2010.12.20, Charukhin Kanstantsin,
-30 daily base units
-(1 050 000 BLR);
-b) 2010.12.20, Yarmola
-Mikalay, 15 days in
-prison;
-c) 2010.12.20, Halka
-Dzmitry, 10 days in
+fines and prison sen-
 
 946.231.116.9
 
@@ -11427,24 +11382,26 @@ Provvedimenti nei confronti della Bielorussia
 NAMES
 (English transcription)
 
+NAMES
+(Belarusian
+spelling)
+
+NAMES
+(Russian spelling)
+
+Iuferitsyn, Dmitry Viktorovich)
+
 231. Ziankevich, Valiantsina
 Mikalaeuna (Zyankevich,
 Valyantsina Mikalayeuna)
 Zenkevich, Valentina
 Nikolaevna
 
-143
-
-NAMES
-(Belarusian
-spelling)
+141
 
 Зянькевiч
 Валянцiна
 Мiкалаеўна
-
-NAMES
-(Russian spelling)
 
 Зенькевич
 Валентина
@@ -11463,6 +11420,16 @@ NUMBER
 
 POSITION
 
+tences in the following
+cases:
+a) 2010.12.20, Charukhin Kanstantsin,
+30 daily base units
+(1 050 000 BLR);
+b) 2010.12.20, Yarmola
+Mikalay, 15 days in
+prison;
+c) 2010.12.20, Halka
+Dzmitry, 10 days in
 prison;
 d) 2010.12.20, Navumaw Viktar, 12 days in
 prison;
@@ -11482,19 +11449,10 @@ Judge of Leninski
 District Court of Minsk.
 In 2010 she fined or
 sentenced representatives of civil society for
-their peaceful protests to
-prison sentences in the
-following cases:
-a) 2010.12.20, Yarmolaw Yahor, 12 days in
-prison;
-b) 2010.12.20, Palubok
-Alyaksandr, 15 days in
-prison;
-c) 2010.12.20, Mikhalkin Zakhar, 10 days
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -11504,9 +11462,8 @@ Aliaksandravich (Chyzh,
 Yury Aliaksandravich)
 Chizh, Iuri
 Aleksandrovich (Chizh,
-Yuri Aleksandrovich)
 
-144
+142
 
 NAMES
 (Belarusian
@@ -11534,10 +11491,6 @@ Soboli,
 Bierezowskij
 Rajon, Brestkaja Oblast
 (Соболи,
-Березовский
-район,
-Брестская
-область)
 
 ADDRESS
 
@@ -11551,6 +11504,15 @@ doubtful).
 
 POSITION
 
+their peaceful protests to
+prison sentences in the
+following cases:
+a) 2010.12.20, Yarmolaw Yahor, 12 days in
+prison;
+b) 2010.12.20, Palubok
+Alyaksandr, 15 days in
+prison;
+c) 2010.12.20, Mikhalkin Zakhar, 10 days
 in prison;
 d) 2010.10.20, Smalak
 Syarhey, 15 days in
@@ -11570,17 +11532,6 @@ financial support to the
 Lukashenka regime
 through his holding
 company LLC Triple
-which is active in
-numerous sectors of the
-Belarusian economy,
-including activities
-resulting from public
-awards and concessions
-from the regime. The
-sporting positions he
-retains, notably being
-Chair of the Board of
-the football club FC
 
 946.231.116.9
 
@@ -11596,9 +11547,24 @@ spelling)
 NAMES
 (Russian spelling)
 
+DATE OF
+BIRTH
+
+Yuri Aleksandrovich)
+
 233. Ternavsky, Anatoly Andreevich
 (Ternavski, Anatoli Andreevich; Ternavskiy, Anatoliy
 Andreyevich)
+
+143
+
+PLACE OF
+BIRTH
+
+Березовский
+район,
+Брестская
+область)
 
 ТЕРНАВСКИЙ,
 Анатолий
@@ -11608,26 +11574,7 @@ Andreyevich)
 Анатолий,
 Андреевич
 
-234. Zhuk Alena Siamionauna
-(Zhuk Alena Syamionauna)
-Zhuk Elena Semenovna
-(Zhuk Yelena Semyonovna)
-
-Жук Алена
-Сямёнаўна
-
-Жук Елена
-Семеновна
-
-145
-
-DATE OF
-BIRTH
-
 1950
-
-PLACE OF
-BIRTH
 
 Donetsk,
 Ukraine
@@ -11639,6 +11586,17 @@ NUMBER
 
 POSITION
 
+which is active in
+numerous sectors of the
+Belarusian economy,
+including activities
+resulting from public
+awards and concessions
+from the regime. The
+sporting positions he
+retains, notably being
+Chair of the Board of
+the football club FC
 Dynamo Minsk and
 Chair of the Belarusian
 Federation of wrestling,
@@ -11659,6 +11617,47 @@ only several individuals
 are entitled to operate in
 oil sector. His company
 Univest-M is one of the
+
+946.231.116.9
+
+Commercio con l'estero
+
+NAMES
+(English transcription)
+
+234. Zhuk Alena Siamionauna
+(Zhuk Alena Syamionauna)
+Zhuk Elena Semenovna
+(Zhuk Yelena Semyonovna)
+
+144
+
+NAMES
+(Belarusian
+spelling)
+
+Жук Алена
+Сямёнаўна
+
+NAMES
+(Russian spelling)
+
+Жук Елена
+Семеновна
+
+DATE OF
+BIRTH
+
+PLACE OF
+BIRTH
+
+ADDRESS
+
+PASSPORT
+NUMBER
+
+POSITION
+
 two major private oil
 exporters in Belarus.
 Judge of Pervomayskij
@@ -11668,10 +11667,28 @@ Syarhei Kavalenka, who
 has been considered as a
 political prisoner since
 the beginning of February 2012, to two years
+and one month in prison
+for violation of probation. She was directly
+responsible for violations of the human
+rights of a person
+because she denied
+Syarhei Kavalenka the
+right to a fair trial.
+Syarhei Kavalenka was
+previously given a
+suspended sentence for
+hanging out a banned
+historical white-redwhite flag in Vitsebsk.
+The subsequent sentence
+given by Alena Zhuk
+was disproportionately
+harsh given the nature of
+the crime and not in line
+with the criminal code
 
 946.231.116.9
 
-Commercio con l’estero
+Provvedimenti nei confronti della Bielorussia
 
 NAMES
 (English transcription)
@@ -11680,16 +11697,16 @@ NAMES
 (Belarusian
 spelling)
 
-Лутаў
 235. Lutau Dzmitry
-Дзмiтрый
+Лутаў
 Mikhailavich
+Дзмiтрый
 Мiхайлавiч
 Lutov Dmitri
 Mikhailovich (Lutov Dmitry
 Mikhailovich)
 
-146
+145
 
 NAMES
 (Russian spelling)
@@ -11710,24 +11727,6 @@ NUMBER
 
 POSITION
 
-and one month in prison
-for violation of probation. She was directly
-responsible for violations of the human
-rights of a person
-because she denied
-Syarhei Kavalenka the
-right to a fair trial.
-Syarhei Kavalenka was
-previously given a
-suspended sentence for
-hanging out a banned
-historical white-redwhite flag in Vitsebsk.
-The subsequent sentence
-given by Alena Zhuk
-was disproportionately
-harsh given the nature of
-the crime and not in line
-with the criminal code
 of Belarus. Her actions
 constituted a direct
 violation of the international commitments of
@@ -11738,50 +11737,6 @@ Syarhei Kavalenka who
 was sentenced to two
 years and one month in
 prison for violation of
-
-946.231.116.9
-
-Provvedimenti nei confronti della Bielorussia
-
-NAMES
-(English transcription)
-
-236. Atabekau Khazalbek Bakhtibekavich
-Atabekov Khazalbek Bakhtibekovich
-
-147
-
-NAMES
-(Belarusian
-spelling)
-
-Атабекаў
-Хазалбек
-Бактiбекавiч
-
-NAMES
-(Russian spelling)
-
-Атабеков
-Хазалбек
-Баxтибекович
-(Атабеков
-Кхазалбек
-Баxтибекович)
-
-DATE OF
-BIRTH
-
-PLACE OF
-BIRTH
-
-ADDRESS
-
-PASSPORT
-NUMBER
-
-POSITION
-
 probation. Syarhei
 Kavalenka was previously given a suspended
 sentence for hanging out
@@ -11799,20 +11754,10 @@ actions constituted a
 direct violation of the
 international commitments of Belarus in the
 field of human rights.
-Colonel, commander of
-a special brigade of
-Interior Troops in the
-Uruchie suburb of
-Minsk. He commanded
-his unit during the
-crackdown on the postelection protest demonstration in Minsk on 19
-December 2010 where
-an excessive use of
-force was applied. His
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -11824,6 +11769,20 @@ spelling)
 NAMES
 (Russian spelling)
 
+236. Atabekau Khazalbek Bakhtibekavich
+Atabekov Khazalbek Bakhtibekovich
+
+Атабекаў
+Хазалбек
+Бактiбекавiч
+
+Атабеков
+Хазалбек
+Баxтибекович
+(Атабеков
+Кхазалбек
+Баxтибекович)
+
 237. Charnyshou, Aleh Anatolievich
 Chernyshev, Oleg Anatolievich
 
@@ -11834,27 +11793,7 @@ Chernyshev, Oleg Anatolievich
 Черышев Олег
 Анатольевич
 
-238. Arlau Aliaksey (Arlau
-Aliaksei)
-Arlau Aliaksandr
-Uladzimiravich
-Orlov Aleksei (Orlov
-Alexey)
-Orlov Aleksandr
-Vladimirovich (Orlov
-
-Apлaў
-Аляксей
-Apлaў
-Аляксандр
-Уладзiмiравiч
-
-Opлов Алексей
-Opлов
-Александр
-Владимирович
-
-148
+146
 
 DATE OF
 BIRTH
@@ -11869,6 +11808,16 @@ NUMBER
 
 POSITION
 
+Colonel, commander of
+a special brigade of
+Interior Troops in the
+Uruchie suburb of
+Minsk. He commanded
+his unit during the
+crackdown on the postelection protest demonstration in Minsk on 19
+December 2010 where
+an excessive use of
+force was applied. His
 actions constituted a
 direct violation of the
 international commitments of Belarus in the
@@ -11885,16 +11834,6 @@ crackdown on the postelection protest demonstration in Minsk 19
 December 2010. His
 actions constituted a
 direct violation of the
-international commitments of Belarus in the
-field of human rights.
-Colonel, head of the
-KGB detention centre in
-Minsk. He was personally responsible for
-cruel, inhuman or
-degrading treatment or
-punishment of those
-who were detained in
-the weeks and months
 
 946.231.116.9
 
@@ -11910,18 +11849,37 @@ spelling)
 NAMES
 (Russian spelling)
 
+238. Arlau Aliaksey (Arlau
+Aliaksei)
+Arlau Aliaksandr
+Uladzimiravich
+Orlov Aleksei (Orlov
+Alexey)
+Orlov Aleksandr
+Vladimirovich (Orlov
 Alexandr Vladimirovich)
+
+Apлaў
+Аляксей
+Apлaў
+Аляксандр
+Уладзiмiравiч
+
+Opлов Алексей
+Opлов
+Александр
+Владимирович
 
 239. Sanko Ivan Ivanavich
 Sanko Ivan Ivanovich
-
-149
 
 Санько Iван
 Iванавiч
 
 Санько Иван
 Иванович
+
+147
 
 DATE OF
 BIRTH
@@ -11936,6 +11894,16 @@ NUMBER
 
 POSITION
 
+international commitments of Belarus in the
+field of human rights.
+Colonel, head of the
+KGB detention centre in
+Minsk. He was personally responsible for
+cruel, inhuman or
+degrading treatment or
+punishment of those
+who were detained in
+the weeks and months
 after the crackdown on
 the post-election protest
 demonstration in Minsk
@@ -11952,20 +11920,10 @@ against opposition
 activists in the KGB
 detention centre in
 Minsk after the crackdown on the postelection protest
-demonstration in Minsk
-on December 19th,
-2010. His actions
-constituted a clear
-violation of the human
-rights by denying the
-right to a fair trial and
-the international commitments of Belarus in
-the field of human
-rights.
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -11973,17 +11931,17 @@ NAMES
 240. Traulka Pavel
 Traulko Pavel
 
-150
+148
 
 NAMES
 (Belarusian
 spelling)
 
-NAMES
-(Russian spelling)
-
 Траулька
 Павел
+
+NAMES
+(Russian spelling)
 
 Траулько Павел
 
@@ -12000,6 +11958,16 @@ NUMBER
 
 POSITION
 
+demonstration in Minsk
+on December 19th,
+2010. His actions
+constituted a clear
+violation of the human
+rights by denying the
+right to a fair trial and
+the international commitments of Belarus in
+the field of human
+rights.
 Lieutenant Colonel,
 former operative of the
 military counterintelligence of the KGB
@@ -12017,12 +11985,6 @@ crackdown on the postelection protest demonstration in Minsk on
 December 19th, 2010.
 He was directly responsible for the use of cruel,
 inhuman or degrading
-treatment or punishments; and denying the
-right to a fair trial. His
-actions constituted a
-direct violation of the
-international commitments of Belarus in the
-field of human rights.
 
 946.231.116.9
 
@@ -12035,9 +11997,6 @@ NAMES
 (Belarusian
 spelling)
 
-NAMES
-(Russian spelling)
-
 241. Sukhau Dzmitri
 Сухаў Дзмiтрi
 Viachaslavavich (Sukhau
@@ -12046,23 +12005,13 @@ Dzimitry Vyachyaslavavich)
 Sukhov Dmitri Vyacheslavovich (Sukhov Dmitry
 Viacheslavovich)
 
+149
+
+NAMES
+(Russian spelling)
+
 Сухов Дмитрий
 Вячеславович
-
-Алиникаў
-Сяргей
-Аляксандрави
-ч
-
-Алeйникoв
-Сергей Aлександрович
-
-242. Alinikau Siarhei
-Aliaksandravich (Alinikau
-Siarhey Alyaksandravich)
-Aleinikov Sergei
-
-151
 
 DATE OF
 BIRTH
@@ -12077,6 +12026,12 @@ NUMBER
 
 POSITION
 
+treatment or punishments; and denying the
+right to a fair trial. His
+actions constituted a
+direct violation of the
+international commitments of Belarus in the
+field of human rights.
 Lieutenant-Colonel,
 operative of the military
 counter-intelligence of
@@ -12096,16 +12051,11 @@ activists by the use of
 excessive force against
 them. His actions
 constituted a direct
-violation of the international commitments of
-Belarus in the field of
-human rights.
-Major, head of operative
-unit of penal colony IK17 in Shklov, pressured
-political prisoners by
+violation of the interna-
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -12117,7 +12067,19 @@ spelling)
 NAMES
 (Russian spelling)
 
+242. Alinikau Siarhei
+Aliaksandravich (Alinikau
+Siarhey Alyaksandravich)
+Aleinikov Sergei
 Aleksandrovich
+
+Алиникаў
+Сяргей
+Аляксандрави
+ч
+
+Алeйникoв
+Сергей Aлександрович
 
 243. Shamionau Vadzim
 Iharavich
@@ -12125,14 +12087,14 @@ Shamenov Vadim
 Igorevich (Shamyonov
 Vadim Igorevich)
 
-152
-
 Шамёнаў
 Вадзiм
 Iгаравiч
 
 Шамёнов Вадим
 Игоревич
+
+150
 
 DATE OF
 BIRTH
@@ -12147,6 +12109,12 @@ NUMBER
 
 POSITION
 
+tional commitments of
+Belarus in the field of
+human rights.
+Major, head of operative
+unit of penal colony IK17 in Shklov, pressured
+political prisoners by
 denying their rights to
 correspondence and
 meetings, issued orders
@@ -12170,12 +12138,6 @@ Captain, head of operative unit of penal colony
 IK-17 in Shklov. He
 pressured political
 prisoners, denying their
-rights to correspondence, and made threats
-in order to extort confessions. Directly
-responsible for violating
-the human rights of
-political prisoners and
-opposition activists by
 
 946.231.116.9
 
@@ -12204,12 +12166,24 @@ NUMBER
 
 POSITION
 
+rights to correspondence, and made threats
+in order to extort confessions. Directly
+responsible for violating
+the human rights of
+political prisoners and
+opposition activists by
 the use of cruel, inhuman or degrading
 treatment or punishments. His actions
 constituted a direct
 violation of the international commitments of
 Belarus in the field of
 human rights.
+
+151
+
+946.231.116.9
+
+Commercio con l'estero
 
 B. Imprese e organizzazioni
 NAMES
@@ -12241,7 +12215,13 @@ companies. It supports and
 provides revenue to the Lukashenka regime by its sale of arms.
 Entity controlled by Peftiev Vladimir, through his entities Business
 Network and BT Telecommunications. Sport-Pari is controlled by
-Peftiev in conjunction with Luka-
+Peftiev in conjunction with Lukashenka, Dzmitry Aliaksandravich,
+through the latter’s control of the
+President’s Sports Club, which
+holds a mandatory, state-owned
+majority share in Sport-Pari.
+Entity controlled by Peftiev
+Vladimir
 
 1.
 
@@ -12258,41 +12238,47 @@ Sport-Pari
 республиканской
 лотереи)
 
-153
-
-946.231.116.9
-
-Commercio con l’estero
-
-NAMES
-(English transcription)
-
 3.
-4.
 
 Private Unitary Enterprise (PUE) BT Telecommunications
 LLC Delovaya Set
 
-NAMES
-(Belarusian spelling)
-
 частное унитарное
 предприятие (ЧУП) БТ
 Телекоммуникации
-ООО Деловая сеть
 
+4.
 5.
+
+152
 
 CJSC Sistema investicii i
 inovacii
+
+ООО Деловая сеть
+ЗАО Системы
+инвестиций и
+инноваций
+
+Entity controlled by Vladimir
+Peftiev.
+Entity controlled by Vladimir
+Peftiev.
+
+946.231.116.9
+
+Provvedimenti nei confronti della Bielorussia
+
+NAMES
+(English transcription)
+
+NAMES
+(Belarusian spelling)
 
 6.
 
 PUC Sen-Ko
 
-ЗАО Системы
-инвестиций и
-инноваций
 ЧУП Сен-Ко
 
 7.
@@ -12327,49 +12313,6 @@ Tekhnosoyuzpribor
 
 Техносоюзприбор
 
-154
-
-NAMES
-(Russian spelling)
-
-IDENTIFYING INFORMATION
-
-REASONS
-
-shenka, Dzmitry Aliaksandravich,
-through the latter’s control of the
-President’s Sports Club, which
-holds a mandatory, state-owned
-majority share in Sport-Pari.
-Entity controlled by Peftiev
-Vladimir
-Entity controlled by Vladimir
-Peftiev.
-Entity controlled by Vladimir
-Peftiev.
-Entity controlled by Vladimir
-Peftiev.
-Entity controlled by Vladimir
-Peftiev.
-Entity controlled by Vladimir
-Peftiev.
-Entity controlled by Vladimir
-Peftiev.
-Entity controlled by Vladimir
-Peftiev.
-Entity controlled by Vladimir
-Peftiev.
-
-946.231.116.9
-
-Provvedimenti nei confronti della Bielorussia
-
-NAMES
-(English transcription)
-
-NAMES
-(Belarusian spelling)
-
 12.
 
 LLC Triple
@@ -12392,31 +12335,9 @@ JSC Berezovsky KSI
 
 17.
 18.
-19.
-20.
-21.
-22.
-23.
-24.
-25.
-26.
-27.
 
 JV LLC Triple-Techno
 JLLC Variant
-JLLC Triple-Dekor
-JCJSC QuartzMelProm
-JCJSC Altersolutions
-JCJSC Prostoremarket
-JLLC AquaTriple
-LLC Rakowski browar
-MSSFC Logoysk
-Triple-Agro ACC
-CJCS Dinamo-Minsk
-
-28.
-
-JLLC Triplepharm
 
 СООО
 НефтеХимТрейдинг
@@ -12428,18 +12349,8 @@ JLLC Triplepharm
 изделий
 СП ООО Трайпл-Техно
 СООО Вариант
-СООО Трайпл-Декор
-СЗАО Кварцмелпром
-СЗАО Альтерсолюшнс
-СЗАО Простомаркет
-СП ООО Акватрайпл
-ООО Ракаўскi бровар
-ГСОК Логойск
-Трайпл-Агро
-ЗАО ФК ДинамоМинск
-СООО Трайплфарм
 
-155
+153
 
 NAMES
 (Russian spelling)
@@ -12448,6 +12359,13 @@ IDENTIFYING INFORMATION
 
 REASONS
 
+Entity controlled by Vladimir
+Peftiev.
+Entity controlled by Vladimir
+Peftiev.
+Entity controlled by Vladimir
+Peftiev.
+
 Pobediteley Avenue 51/2, Room
 15 220035 Minsk
 Республика Беларусь, 220035
@@ -12455,6 +12373,12 @@ Pobediteley Avenue 51/2, Room
 дом 51, корпус 2, помещение 15
 Registered 2002, Minsk
 
+Entity controlled by Vladimir
+Peftiev.
+Entity controlled by Vladimir
+Peftiev.
+Entity controlled by Vladimir
+Peftiev.
 Holding company of Iury Chyzh.
 Iury Chyzh provides financial
 support to the Lukashenka regime,
@@ -12466,20 +12390,10 @@ Subsidiary of LLC Triple.
 Subsidiary of LLC Triple
 Subsidiary of LLC Triple.
 Subsidiary of LLC Triple.
-Subsidiary of LLC Triple.
-Subsidiary of LLC Triple.
-Subsidiary of LLC Triple.
-Subsidiary of LLC Triple.
-Subsidiary of LLC Triple.
-Subsidiary of LLC Triple.
-Subsidiary of LLC Triple.
-Subsidiary of LLC Triple.
-Subsidiary of LLC Triple.
-Subsidiary of LLC Triple.
 
 946.231.116.9
 
-Commercio con l’estero
+Commercio con l'estero
 
 NAMES
 (English transcription)
@@ -12487,12 +12401,44 @@ NAMES
 NAMES
 (Belarusian spelling)
 
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+
+JLLC Triple-Dekor
+JCJSC QuartzMelProm
+JCJSC Altersolutions
+JCJSC Prostoremarket
+JLLC AquaTriple
+LLC Rakowski browar
+MSSFC Logoysk
+Triple-Agro ACC
+CJCS Dinamo-Minsk
+
+28.
 29.
 30.
 
+JLLC Triplepharm
 LLC Triple-Veles
 Univest-M
 
+СООО Трайпл-Декор
+СЗАО Кварцмелпром
+СЗАО Альтерсолюшнс
+СЗАО Простомаркет
+СП ООО Акватрайпл
+ООО Ракаўскi бровар
+ГСОК Логойск
+Трайпл-Агро
+ЗАО ФК ДинамоМинск
+СООО Трайплфарм
 ООО Трайплфарм
 Юнивест
 
@@ -12502,10 +12448,10 @@ Univest-M
 FLLC Unis Oil
 JLLC UnivestStroyInvest
 
+154
+
 ИООО Юнис Ойл
 СООО ЮнивестСтройИнвест
-
-156
 
 NAMES
 (Russian spelling)
@@ -12514,6 +12460,16 @@ IDENTIFYING INFORMATION
 
 REASONS
 
+Subsidiary of LLC Triple.
+Subsidiary of LLC Triple.
+Subsidiary of LLC Triple.
+Subsidiary of LLC Triple.
+Subsidiary of LLC Triple.
+Subsidiary of LLC Triple.
+Subsidiary of LLC Triple.
+Subsidiary of LLC Triple.
+Subsidiary of LLC Triple.
+Subsidiary of LLC Triple.
 Subsidiary of LLC Triple.
 Entity controlled by Anatoly
 Ternavsky
@@ -12531,12 +12487,12 @@ Il divieto di entrata e di transito si applica a tutte le persone fisiche menzio
 
 4
 
-157
+155
 
-Nuovo testo giusta il n. I dell’O del DFE del 24 ago. 2011, in vigore dal 27 ago. 2011 (RU 2011 3983).
+Nuovo testo giusta il n. I dell’O del DEFR del 24 ago. 2011, in vigore dal 27 ago. 2011 (RU 2011 3983).
 
 946.231.116.9
 
-158
+156
 
 Commercio con l'estero
