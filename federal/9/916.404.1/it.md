@@ -4,8 +4,8 @@ sr: "916.404.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/775"
 title: "Ordinanza del 26 ottobre 2011 concernente la banca dati sul traffico di animali (Ordinanza BDTA)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20120101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-775-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la banca dati sul traffico di animali
 916.404.1
 
 (Ordinanza BDTA)
-del 26 ottobre 2011 (Stato 1° gennaio 2012)
+del 26 ottobre 2011 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 15a capoverso 4, 16 e 53 capoverso 1 della legge del 1° luglio 19661
@@ -193,11 +193,8 @@ Dati notificati dai Cantoni
 1 I Cantoni notificano all’Ufficio federale dell’agricoltura (UFAG) i seguenti dati e
 
 le rispettive mutazioni:
-a.
-
-numero cantonale d’identificazione dell’azienda detentrice di animali di cui
-all’articolo 7 capoverso 2 OFE7;
-
+a.7 numero cantonale d’identificazione delle aziende detentrici di animali ad
+unghia fessa secondo l’articolo 7 capoverso 2 OFE8 e delle aziende detentrici di equidi secondo l’articolo 18a capoverso 4 OFE;
 b.
 
 nome, indirizzo e numero cantonale d’identificazione del detentore di animali;
@@ -216,7 +213,7 @@ specie di animali ad unghia fessa tenute ed equidi;
 
 f.
 
-numero del Comune di cui all’articolo 19 capoverso 1 lettera a dell’ordinanza del 21 maggio 20088 sui nomi geografici;
+numero del Comune di cui all’articolo 19 capoverso 1 lettera a dell’ordinanza del 21 maggio 20089 sui nomi geografici;
 
 g.
 
@@ -229,7 +226,7 @@ superficie dura, uscita su una superficie senza rivestimento, al pascolo).
 a.
 
 risultati delle ispezioni delle carni e degli animali da macello di cui
-all’articolo 60 capoverso 2 dell’ordinanza del 23 novembre 20059 concernente la macellazione e il controllo delle carni;
+all’articolo 60 capoverso 2 dell’ordinanza del 23 novembre 200510 concernente la macellazione e il controllo delle carni;
 
 b.
 
@@ -239,20 +236,16 @@ sanitario riguardo alla BVD degli animali e delle aziende detentrici.
 4 I dati di cui al capoverso 3 lettera b devono essere notificati entro una settimana dal
 
 momento in cui i risultati di laboratorio sono noti.
-Art. 5
-
-Dati concernenti animali della specie bovina
-
-1 Per le aziende detentrici di animali della specie bovina, i detentori di animali
-
-devono notificare al gestore i seguenti dati e le rispettive mutazioni:
 
 6
 7
 8
 9
+10
 
 RS 812.212.27
+Nuovo testo giusta il n. 1 dell’all. all’O del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6859).
 RS 916.401
 RS 510.625
 RS 817.190
@@ -260,9 +253,15 @@ RS 817.190
 3
 
 916.404.1
+Art. 5
 
 Agricoltura
 
+Dati concernenti animali della specie bovina
+
+1 Per le aziende detentrici di animali della specie bovina, i detentori di animali
+
+devono notificare al gestore i seguenti dati e le rispettive mutazioni:
 a.
 
 tipo di utilizzazione dell’azienda detentrice di animali;
@@ -328,11 +327,23 @@ il proprietario di un equide;
 b.
 
 la persona che identifica l’equide ai sensi dell’articolo 15a capoverso 2
-OFE10;
+OFE11;
 
-c.
+c.12 la persona incaricata del riconoscimento degli equidi (art. 15b cpv. 1bis
+oppure 15f cpv. 1 OFE).
 
-la persona che riconosce l’equide ai sensi dell’articolo 15b OFE.
+11
+12
+
+4
+
+RS 916.401
+Nuovo testo giusta il n. 1 dell’all. all’O del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6859).
+
+Ordinanza BDTA
+
+916.404.1
 
 2 Per gli equidi il proprietario deve notificare al gestore i dati di cui all’allegato 1
 
@@ -341,17 +352,6 @@ numero 3 lettere a‒g.
 
 gestore i dati di cui all’allegato 1 numero 3 lettera h e il nuovo proprietario i dati di
 cui all’allegato 1 numero 3 lettera i.
-
-10
-
-4
-
-RS 916.401
-
-Ordinanza BDTA
-
-916.404.1
-
 4 Alla macellazione di un equide, l’azienda di macellazione deve notificare al gesto-
 
 re i dati di cui all’allegato 1 numero 3 lettera j.
@@ -362,8 +362,7 @@ che lo identifica deve notificare al gestore i dati di cui all’allegato 1 nume
 notificare al gestore i dati di cui all’allegato 1 numero 3 lettera l.
 7 Al rilascio del passaporto per equide, il servizio preposto al rilascio del passaporto
 
-secondo l’articolo 15dbis OFE deve notificare al gestore i dati di cui all’allegato 1
-numero 3 lettera m.
+è tenuto a notificare al gestore i dati di cui all’allegato 1 numero 3 lettera m.13
 Art. 9
 
 Notifica da parte di terzi
@@ -389,38 +388,38 @@ per l’esecuzione della legislazione sull’agricoltura
 
 Ogni anno il gestore deve calcolare o determinare i dati seguenti sulla base dei dati
 di cui all’articolo 5 e memorizzarli nella banca dati:
-
-11
-12
-13
-
 a.
+
+13
+14
 
 l’effettivo di animali determinante della specie bovina e di bufali per ogni
 azienda detentrice di animali, calcolato secondo l’articolo 29 dell’ordinanza
-del 7 dicembre 199811 sui pagamenti diretti, con un elenco dei singoli animali;
+del 7 dicembre 199814 sui pagamenti diretti, con un elenco dei singoli animali;
+
+Nuovo testo giusta il n. 1 dell’all. all’O del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6859).
+RS 910.13
+
+5
+
+916.404.1
+
+Agricoltura
 
 b.
 
 gli effettivi di animali della specie bovina e di bufali per categoria e azienda
-detentrice di animali nel giorno di riferimento secondo l’articolo 5 capoverso 1 dell’ordinanza del 7 dicembre 199812 sui dati agricoli;
+detentrice di animali nel giorno di riferimento secondo l’articolo 5 capoverso 1 dell’ordinanza del 7 dicembre 199815 sui dati agricoli;
 
 c.
 
 gli effettivi di animali della specie bovina e di bufali per categoria e azienda
 detentrice di animali nelle aziende d’estivazione, nelle aziende con pascoli
 comunitari e nelle aziende pastorizie secondo l’articolo 24 capoverso 3
-dell’ordinanza del 14 novembre 200713 concernente i contributi d’estivazione;
-RS 910.13
-RS 919.117.71
-RS 910.133
+dell’ordinanza del 14 novembre 200716 concernente i contributi d’estivazione;
 
-5
-
-916.404.1
 d.
-
-Agricoltura
 
 l’evoluzione dell’effettivo di animali della specie bovina e di bufali per categoria e azienda detentrice di animali durante il periodo di riferimento secondo l’articolo 29 capoverso 1 lettera a dell’ordinanza del 7 dicembre 1998 sui
 pagamenti diretti.
@@ -440,7 +439,7 @@ dell’anno corrente, motivandola per scritto.
 3 Le domande di rettifica di dati di cui all’allegato 1 numero 1 lettere c–e, nonché
 
 numero 2 lettere b e c devono essere corredate dei certificati di accompagnamento di
-cui all’articolo 12 OFE14.
+cui all’articolo 12 OFE17.
 
 Sezione 3: Diritti di accesso
 Art. 12
@@ -470,6 +469,21 @@ riguardo alla BVD di un’azienda detentrice.
 2 Ogni persona può effettuare al massimo 30 accessi al giorno; tali accessi sono
 
 gratuiti.
+
+15
+16
+17
+
+6
+
+RS 919.117.71
+RS 910.133
+RS 916.401
+
+Ordinanza BDTA
+
+916.404.1
+
 3 Il numero BDTA dell’azienda detentrice di animali o il numero d’identificazione
 
 dell’animale funge da codice per la consultazione dei dati. L’utente si procura autonomamente tale codice.
@@ -483,16 +497,6 @@ articoli 9 e 10.
 2 Gli Uffici federali di veterinaria, di statistica, della sanità pubblica e per l’approv-
 
 vigionamento economico del Paese, l’Ufficio federale del consumo, l’Amministrazione federale delle dogane e l’Istituto svizzero per gli agenti terapeutici possono
-14
-
-6
-
-RS 916.401
-
-Ordinanza BDTA
-
-916.404.1
-
 acquisire presso il gestore e utilizzare i dati di cui agli articoli 4–8 di cui necessitano
 per svolgere i loro compiti.
 3 Gli organi cantonali competenti possono acquisire presso il gestore e utilizzare i
@@ -500,6 +504,8 @@ per svolgere i loro compiti.
 dati di cui agli articoli 4–8 di cui necessitano per l’esecuzione della legislazione
 sulle epizoozie, sulla protezione degli animali, sulle derrate alimentari, sugli agenti
 terapeutici e sull’agricoltura.
+4 Per gli organi competenti il trattamento dei dati è gratuito.18
+
 Art. 14
 
 Organizzazioni di allevamento, di produttori e di produzione
@@ -509,6 +515,9 @@ con label, nonché servizi d’igiene veterinaria
 
 servizi d’igiene veterinaria possono acquisire presso il gestore e utilizzare i seguenti
 dati concernenti i loro affiliati:
+
+18
+
 a.
 
 numero BDTA, ubicazione e coordinate geografiche delle aziende detentrici
@@ -542,6 +551,15 @@ g.
 per equidi: informazioni dettagliate, storia dell’animale e dati dell’animale di
 cui all’allegato 1 numero 3 di tutti gli equidi registrati presso l’organizzazione interessata.
 
+Introdotto dal n. 1 dell’all. all’O del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6859).
+
+7
+
+916.404.1
+
+Agricoltura
+
 2 Le organizzazioni di allevamento, di produttori e di produzione con label, nonché i
 
 servizi d’igiene veterinaria possono acquisire presso il gestore e utilizzare i dati
@@ -552,19 +570,13 @@ abbiano dato il loro consenso scritto.
 servizi d’igiene veterinaria possono acquisire presso il gestore e utilizzare gli altri
 dati di cui agli articoli 4–8 concernenti i loro affiliati, purché questi ultimi non lo
 abbiano vietato per scritto.
-
-7
-
-916.404.1
 Art. 15
-
-Agricoltura
 
 Servizi riconosciuti dall’UFAG
 per il rilascio di passaporti per equidi
 
 I servizi riconosciuti dall’UFAG per il rilascio di passaporti per equidi secondo
-l’articolo 15dbis OFE15 possono acquisire presso il gestore e utilizzare i dati di cui
+l’articolo 15dbis OFE19 possono acquisire presso il gestore e utilizzare i dati di cui
 all’allegato 1 numero 3 lettere a, c, f–i, k e l.
 Art. 16
 
@@ -608,7 +620,18 @@ i seguenti dati riguardanti animali che sono o erano di loro proprietà:
 
 ottenere dal gestore, consultare gratuitamente e senza restrizioni, nonché utilizzare le
 informazioni dettagliate riguardanti gli equidi.
+
+19
+
+8
+
+RS 916.401
+
+Ordinanza BDTA
+
 Art. 17
+
+916.404.1
 
 Persone incaricate
 
@@ -617,22 +640,9 @@ Persone incaricate
 sirli presso lo stesso gestore e utilizzarli come le persone di cui all’articolo 16.
 2 Per la consultazione e l’acquisizione di dati sono riscossi emolumenti in base alle
 
-aliquote di cui al numero 8 dell’allegato all’ordinanza del 16 giugno 200616 sugli
+aliquote di cui al numero 8 dell’allegato all’ordinanza del 16 giugno 200620 sugli
 emolumenti per il traffico di animali.
-
-15
-16
-
-8
-
-RS 916.401
-RS 916.404.2
-
-Ordinanza BDTA
-
 Art. 18
-
-916.404.1
 
 Consultazione a fini zootecnici o di ricerca scientifica
 
@@ -671,25 +681,29 @@ dati devono essere presentati in modo da evitare che si possa risalire alle sing
 aziende detentrici di animali, alle organizzazioni di allevamento, di produttori o di
 produzione con label, nonché ai servizi d’igiene veterinaria. Le pubblicazioni corrispondenti devono essere accessibili al pubblico.
 
+20
+
+RS 916.404.2
+
+9
+
+916.404.1
 Art. 21
+
+Agricoltura
 
 Compiti del gestore per l’esecuzione
 della legislazione sull’agricoltura
 
-1 Il 20 maggio di ogni anno, il gestore invia per via elettronica al detentore di ani-
+1 Il 20 maggio di ogni anno, il gestore invia per via elettronica ai detentori di animali
 
-mali un elenco degli animali della specie bovina e dei bufali in suo possesso, comprese le indicazioni di cui all’articolo 10 lettere a e b, nonché i dati sul tipo di utilizzazione ai sensi del capoverso 3. Su domanda del detentore di animali e contro
-pagamento di una tassa, l’elenco è fornito anche in forma cartacea.
+un elenco degli animali della specie bovina e dei bufali in loro possesso, comprese le
+indicazioni di cui all’articolo 10 lettere a e b, nonché i dati sul tipo di utilizzazione ai
+sensi del capoverso 3.21
 2 Mette a disposizione degli organi cantonali competenti, dell’UFAG e dell’Ufficio
 
 federale di statistica i dati di cui all’articolo 10 conformemente alle indicazioni
 dell’UFAG.
-9
-
-916.404.1
-
-Agricoltura
-
 3 Per gli animali della specie bovina, determina il tipo di utilizzazione della madre:
 
 a.
@@ -710,13 +724,23 @@ Art. 22
 
 Compiti del gestore nel settore degli equidi
 
-1 Il gestore attribuisce a ogni equide un UELN in base alla notifica di nascita. Se
+1 Il gestore attribuisce ad ogni equide un codice UELN in base alla notifica di
 
-esiste una convenzione ai sensi dell’articolo 15dbis capoverso 5 OFE17, un’organizzazione o un’associazione estera può attribuire l’UELN.
+nascita. Le deroghe per le organizzazioni riconosciute all’estero sono disciplinate
+dall’articolo 15f OFE22.23
 2 Trasmette
 
 al proprietario e al detentore di animali, in seguito alla notifica di
 nascita, un attestato di registrazione contenente:
+
+21
+22
+23
+24
+25
+
+10
+
 a.
 
 l’UELN attribuito all’animale;
@@ -733,10 +757,22 @@ d.
 
 una sezione per l’adempimento dell’obbligo di comunicazione in caso di
 cambiamento del detentore di cui all’articolo 23 dell’ordinanza del 18 agosto
-200418 sui medicamenti veterinari e della dichiarazione sanitaria di cui
-all’articolo 24 dell’ordinanza del 23 novembre 200519 concernente la macellazione e il controllo delle carni.
+200424 sui medicamenti veterinari e della dichiarazione sanitaria di cui
+all’articolo 24 dell’ordinanza del 23 novembre 200525 concernente la macellazione e il controllo delle carni.
+
+Nuovo testo giusta il n. 1 dell’all. all’O del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6859).
+RS 916.401
+Nuovo testo giusta il n. 1 dell’all. all’O del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6859).
+RS 812.212.27
+RS 817.190
+
+Ordinanza BDTA
 
 Art. 23
+
+916.404.1
 
 Notifica in caso di sospetto di infrazione
 
@@ -747,22 +783,7 @@ il competente servizio cantonale.
 
 relativa all’imposta sul valore aggiunto, il gestore informa il competente organo
 federale.
-
-17
-18
-19
-
-10
-
-RS 916.401
-RS 812.212.27
-RS 817.190
-
-Ordinanza BDTA
-
 Art. 24
-
-916.404.1
 
 Archiviazione dei dati
 
@@ -785,7 +806,7 @@ tori di animali.
 2 Prepara i passaporti per gli animali della specie bovina destinati all’esportazione.
 3 Prepara i passaporti per equidi o trasmette i dati necessari a tale scopo ai servizi
 
-competenti per il rilascio degli stessi ai sensi dell’articolo 15dbis OFE20.
+competenti per il rilascio degli stessi ai sensi dell’articolo 15dbis OFE26.
 4 In caso di cambiamento dello scopo d’utilizzo di un equide da animale da reddito
 
 ad animale domestico, recapita al proprietario il corrispondente autoadesivo da
@@ -797,6 +818,9 @@ Prestazioni supplementari
 1 Oltre ai dati di cui agli articoli 4–11 il gestore può trattare ulteriori dati, in partico-
 
 lare quelli del tipo indicato qui di seguito:
+
+26
+
 a.
 
 dati rilevanti dal profilo zootecnico;
@@ -821,16 +845,6 @@ f.
 
 classificazione neutrale della qualità delle carcasse di animali.
 
-2 Per il trattamento di dati di cui al capoverso 1 il gestore conclude un contratto con
-
-terzi. Il contratto deve essere sottoposto per approvazione all’UFAG prima della
-firma.
-3 Il gestore provvede affinché i dati di cui al capoverso 1 siano trattati separatamente
-
-dai dati di cui agli articoli 4–10.
-
-20
-
 RS 916.401
 
 11
@@ -838,6 +852,14 @@ RS 916.401
 916.404.1
 
 Agricoltura
+
+2 Per il trattamento di dati di cui al capoverso 1 il gestore conclude un contratto con
+
+terzi. Il contratto deve essere sottoposto per approvazione all’UFAG prima della
+firma.
+3 Il gestore provvede affinché i dati di cui al capoverso 1 siano trattati separatamente
+
+dai dati di cui agli articoli 4–10.
 
 Sezione 6: Disposizioni finali
 Art. 27
@@ -852,11 +874,11 @@ incaricati dell’esecuzione della legislazione sulle epizoozie sono tenuti a ef
 presso le aziende detentrici di animali .
 4 La frequenza e il coordinamento dei controlli, nonché la registrazione dei dati
 
-relativi ai controlli sono disciplinati nell’ordinanza del 26 ottobre 201121 sul coordinamento dei controlli.
+relativi ai controlli sono disciplinati nell’ordinanza del 26 ottobre 201127 sul coordinamento dei controlli.
 5 Per l’esecuzione dei controlli i Cantoni possono avvalersi di organi accreditati
 
-conformemente alla norma europea ISO/IEC 1702022 «Criteri generali per il funzionamento di vari tipi di organismi che effettuano attività di ispezione» e all’ordinanza
-del 17 giugno 199623 sull’accreditamento e sulla designazione.
+conformemente alla norma europea ISO/IEC 1702028 «Criteri generali per il funzionamento di vari tipi di organismi che effettuano attività di ispezione» e all’ordinanza
+del 17 giugno 199629 sull’accreditamento e sulla designazione.
 Art. 28
 
 Abrogazione e modifica del diritto vigente
@@ -875,10 +897,9 @@ capoverso 1.
 banca dati il proprietario deve notificare al gestore, entro il 31 dicembre 2012, i
 seguenti dati:
 
-21
-22
-23
-24
+27
+28
+29
 
 12
 
@@ -893,6 +914,15 @@ numero BDTA dell’azienda detentrice di animali;
 c.
 
 data di nascita dell’animale;
+
+RS 910.15
+Il testo di tale norma è ottenibile presso l’Associazione svizzera di normalizzazione,
+Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
+RS 946.512
+
+Ordinanza BDTA
+
+916.404.1
 
 d.
 
@@ -913,15 +943,7 @@ razza, colore e sesso dell’animale;
 h.
 
 scopo d’utilizzo (animale da reddito, animale domestico) di cui all’articolo 3
-dell’ordinanza del 18 agosto 200424 sui medicamenti veterinari;
-
-RS 910.15
-Il testo di tale norma è ottenibile presso l’Associazione svizzera di normalizzazione,
-Bürglistrasse 29, 8400 Winterthur (www.snv.ch).
-RS 946.512
-RS 812.212.27
-
-Ordinanza BDTA
+dell’ordinanza del 18 agosto 200430 sui medicamenti veterinari;
 
 i.
 
@@ -930,8 +952,6 @@ specie (cavallo, asino, mulo, bardotto);
 j.
 
 se per l’equide è già stato rilasciato un passaporto per equide.
-
-916.404.1
 
 3 Se dev’essere notificato un evento secondo l’allegato 1 numero 3, questo equide va
 
@@ -942,18 +962,24 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
+30
+
+RS 812.212.27
+
 13
 
 916.404.1
 
 Agricoltura
 
-Allegato 1
+Allegato 131
 (art. 5, 6, 8, 9, 11, 14, 15, 22 e 29)
 
 Dati da notificare al gestore
 1. Dati per animali della specie bovina
 Per animali della specie bovina devono essere notificati i seguenti dati:
+
+31
 
 14
 
@@ -997,6 +1023,9 @@ all’uscita di un animale:
 4. tipo d’uscita,
 5. data della notifica;
 
+Aggiornato dal n. 1 dell’all. all’O del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6859).
+
 Ordinanza BDTA
 
 916.404.1
@@ -1010,7 +1039,7 @@ alla macellazione di un animale:
 4. data di macellazione,
 5. data della notifica,
 6. esito della classificazione neutrale della qualità ai sensi dell’articolo 3
-capoverso 1 dell’ordinanza del 26 novembre 200325 sul bestiame da
+capoverso 1 dell’ordinanza del 26 novembre 200332 sul bestiame da
 macello;
 
 f.
@@ -1045,7 +1074,7 @@ al cambiamento del tipo di utilizzazione di una madre:
 Per animali della specie suina devono essere notificati i seguenti dati:
 a.
 
-25
+32
 
 all’importazione di animali:
 1. Paese di provenienza e numero d’identificazione dell’azienda detentrice
@@ -1094,7 +1123,7 @@ all’esportazione di animali:
 4. data d’esportazione,
 5. data della notifica.
 
-3. Dati per animali della specie equina
+3. Dati relativi agli equidi
 Per gli equidi devono essere notificati i seguenti dati:
 
 16
@@ -1135,13 +1164,13 @@ razza, colore e sesso dell’animale conformemente al passaporto per
 equide,
 7. eventuale castrazione conformemente al passaporto per equide,
 8. data d’importazione,
-9. scopo d’utilizzo di cui all’articolo 3 dell’ordinanza del 18 agosto 200426
+9. scopo d’utilizzo di cui all’articolo 3 dell’ordinanza del 18 agosto 200433
 sui medicamenti veterinari:
 – animale da reddito
 – animale domestico conformemente al passaporto per equide,
 10. specie (cavallo, asino, mulo, bardotto);
 
-26
+33
 
 c.
 
@@ -1238,7 +1267,7 @@ m. al rilascio di un passaporto per equide:
 1. UELN dell’animale,
 2. data del rilascio del passaporto,
 3. tipo di passaporto (primo rilascio, passaporto di sostituzione, duplicato),
-4. designazione del servizio preposto al rilascio del passaporto per equide.
+4. designazione del servizio che ha rilasciato il passaporto per equide.
 
 18
 
@@ -1250,14 +1279,14 @@ Allegato 2
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 23 novembre 200527 concernente la banca dati sul traffico di animali (Ordinanza BDTA) è abrogata.
+L’ordinanza del 23 novembre 200534 concernente la banca dati sul traffico di animali (Ordinanza BDTA) è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
 
-…28
+…35
 
-27
-28
+34
+35
 
 [RU 2005 5573, 2007 4477 n. IV 75 4659 6167 all. n. 3, 2008 2275 n. II 2 3579 5879,
 2009 4255 all. n. I, 2010 2531]
