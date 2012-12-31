@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170219/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/170220/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -67,7 +67,7 @@ i) renoncer à ordonner la réintégration ou une nouvelle mesure à l’encontr
 lui adresser un avertissement, ordonner un traitement ambulatoire, ordonner une assistance de probation, lui imposer des règles de conduite et prolonger le délai d’épreuve
 (art. 62a, al. 5, CP);
 j) lever la mesure thérapeutique institutionnelle, ordonner l’exécution du reste de la peine privative de liberté suspendue, suspendre l’exécution du reste de la peine privative de
-liberté, ordonner une nouvelle mesure, ordonner l’internement et proposer une mesure tutélaire (art. 62c, al. 1 à 5, et 62d CP);
+liberté, ordonner une nouvelle mesure, ordonner l’internement et proposer une mesure de protection (art. 62c, al. 1 à 5, et 62d CP);(3)
 k) remplacer une mesure thérapeutique institutionnelle par une autre (art. 62c, al. 6, et 62d CP);
 l) ordonner le traitement institutionnel initial temporaire de l’auteur astreint à un traitement ambulatoire (art. 63, al. 3, CP) lorsque la juridiction de jugement ne l’a pas prescrit;
 m) prolonger le traitement ambulatoire (art. 63, al. 4, phr. 2, CP);
@@ -644,11 +644,14 @@ Entrée en vigueur
 27.09.2011
 
 03.09.2012
+11.10.2012
 
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n. : 4/6, 34A, 79/4, 80/4, 86/d;
 n.t. : 42, 79/3, 80/3, 83, 85;
 a. : 3/ze, 11/5
 2. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69)
+3. n.t. : 3/j
