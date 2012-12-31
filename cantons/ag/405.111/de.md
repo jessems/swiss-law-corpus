@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.111"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.111/versions/1128/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.111/versions/1717/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1092"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Schuldienste \*
 
-Vom 25.04.1988 (Stand 01.08.2011)
+Vom 25.04.1988 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -238,7 +238,7 @@ beschliesst:
 
 <sup>2</sup> Die Schülerkarten und die Bestätigungen der privat durchgeführten Untersuchungen sind von der Schulärztin oder dem Schularzt aufzubewahren. Bei einem Wechsel der Schule sind diese nach Mitteilung der Schulleitung der Schulärztin oder dem Schularzt der neuen Schule zu übergeben.
 
-<sup>3</sup> Nach Abschluss der Volksschule beziehungsweise der Ausbildung an Mittelschulen werden die Schülerkarten und Bestätigungen den Eltern und bei Mündigkeit den Schülerinnen und Schülern ausgehändigt.
+<sup>3</sup> Nach Abschluss der Volksschule beziehungsweise der Ausbildung an Mittelschulen werden die Schülerkarten und Bestätigungen den Eltern und bei Volljährigkeit den Schülerinnen und Schülern ausgehändigt. \*
 
 ###### § 38 \* Tätigkeitsberichte
 
@@ -458,6 +458,7 @@ Bd. 12 S. 587
 | 24.03.2010 | 01.08.2011 | § 49 Abs. 1 | geändert | 2010 S. 83 |
 | 24.03.2010 | 01.08.2011 | § 49 Abs. 2 | geändert | 2010 S. 83 |
 | 24.03.2010 | 01.08.2011 | § 49 Abs. 3 | eingefügt | 2010 S. 83 |
+| 30.05.2012 | 01.01.2013 | § 37 Abs. 3 | geändert | 2012/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -512,6 +513,7 @@ Bd. 12 S. 587
 | § 36 Abs. 1 | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 418 |
 | § 36 Abs. 1, lit. b) | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 418 |
 | § 37 | 24.03.2010 | 01.08.2010 | totalrevidiert | 2010 S. 83 |
+| § 37 Abs. 3 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 | § 38 | 24.03.2010 | 01.08.2010 | totalrevidiert | 2010 S. 83 |
 | § 39 | 24.03.2010 | 01.08.2010 | totalrevidiert | 2010 S. 83 |
 | § 40 | 19.11.1997 | 01.01.1998 | totalrevidiert | 1997 S. 387 |
