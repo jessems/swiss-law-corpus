@@ -1,0 +1,175 @@
+---
+jurisdiction: "FR"
+number: "914.14.211"
+title: "Verordnung über die Bieneninspektorinnen und Bieneninspektoren"
+lang: "fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/31737/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6523"
+format: "pdf"
+---
+
+914.14.211
+Ordonnance sur les inspecteurs et inspectrices des ruchers
+du 20.12.2012 (version entrée en vigueur le 01.01.2013)
+
+La Direction des institutions, de l'agriculture et des forêts
+Vu l'article 5 de la loi fédérale du 1er juillet 1966 sur les épizooties (LFE);
+Vu l'arrêté du 9 février 1971 d'application de la législation fédérale sur les
+épizooties (AAE);
+Vu la loi du 13 février 2003 sur l'assurance des animaux de rente (LAAR);
+
+Adopte ce qui suit:
+Art. 1
+Mission
+1
+Les inspecteurs et inspectrices des ruchers et leurs suppléants et suppléantes (ci-après: les inspecteurs et inspectrices) sont chargés de collaborer
+à l'exécution, sur le plan local, des mesures de lutte contre les épizooties
+ainsi que d'autres tâches dans le domaine apicole.
+Art. 2
+Statut
+1
+Les inspecteurs et inspectrices sont soumis à la législation sur le personnel
+de l'Etat.
+2
+Pour les actes accomplis dans l'exercice de leur fonction, les inspecteurs et
+inspectrices sont des personnes exerçant une fonction publique accessoire
+au service des collectivités ou des unités qui les emploient.
+3
+En tant qu'organes de la police des épizooties, les inspecteurs et inspectrices ont qualité de fonctionnaires de la police judiciaire.
+Art. 3
+Gestion des questions de personnel
+1
+Le Service de la sécurité alimentaire et des affaires vétérinaires (ci-après:
+le Service) gère toutes les questions de personnel relatives aux inspecteurs
+et inspectrices.
+2
+Les inspecteurs et inspectrices sont placés sous sa surveillance.
+
+1
+
+914.14.211
+
+Ruchers, inspecteurs – O
+
+Art. 4
+Subordination
+1
+Les unités administratives de la Direction des institutions, de l'agriculture
+et des forêts (ci-après: la Direction) donnent aux inspecteurs et inspectrices
+les instructions nécessaires à l'accomplissement des tâches, générales ou
+particulières, qu'elles leur confient.
+Art. 5
+Procédure d'engagement – Mise au concours
+1
+A la demande du Service, les postes vacants d'inspecteurs et inspectrices
+sont repourvus selon les modalités fixées par le Service.
+2
+Après consultation de la Fédération cantonale d'apiculture, le Service
+adresse l'ensemble des propositions ainsi que son préavis à la Direction.
+Art. 6
+Procédure d'engagement – Engagement
+1
+La Direction engage les inspecteurs et inspectrices.
+2
+Pour être engagés, les inspecteurs et inspectrices doivent être en principe
+au bénéfice de plusieurs années d'expérience en apiculture et de connaissances informatiques.
+Art. 7
+Fin des rapports de service – Démission
+1
+Les inspecteurs et inspectrices remettent leur démission au Service.
+2
+La démission doit être remise par écrit six mois à l'avance et prendre effet
+pour la fin d'une année civile; pour des motifs dûment justifiés tels que ma ladie ou changement de domicile, le Service peut admettre des dérogations.
+Art. 8
+
+Fin des rapports de service – En cas d'erreurs ou de manquements répétés
+1
+Lorsque les inspecteurs et inspectrices commettent des erreurs ou des man quements répétés ou que, pour toute autre raison, ils ne se trouvent plus
+aptes à accomplir leurs tâches, le Service peut résilier les rapports de service.
+2
+Sauf dans les cas graves, la résiliation doit être précédée d'un avertissement.
+Art. 9
+Fin des rapports de service – De plein droit
+1
+En principe, lorsque les inspecteurs et inspectrices atteignent l'âge de 65
+ans, les rapports de service cessent de plein droit. Sur demande écrite de la
+personne et préavis favorable du Service, la Direction peut autoriser une
+prolongation jusqu'à 70 ans.
+
+2
+
+914.14.211
+
+Ruchers, inspecteurs – O
+
+Art. 10
+Rémunération et indemnité
+1
+La rémunération allouée aux inspecteurs et inspectrices est de 35 francs
+bruts l'heure pour les activités générales ordinaires, incluant la part des vacances, le treizième salaire et la part des jours fériés.
+2
+Une indemnité de déplacement conforme au règlement du personnel de
+l'Etat est versée en sus.
+3
+La participation aux conférences et autres cours de formation organisés par
+les unités administratives de l'Etat ou de la Confédération donne droit à une
+indemnisation de 120 francs forfaitaire par demi-journée ou soirée et de 190
+francs par journée entière.
+4
+La rémunération et les indemnités sont payées de manière centralisée par
+le Service du personnel et d'organisation.
+5
+Les dépenses y relatives sont imputées sur le budget de l'unité administra tive qui a requis la prestation.
+Art. 11
+Entrée en vigueur
+1
+Cette ordonnance entre en vigueur le 1 er janvier 2013.
+
+3
+
+914.14.211
+
+Ruchers, inspecteurs – O
+
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+20.12.2012
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.01.2013
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.01.2013
+
+Source (ROF depuis 2002)
+
+2012_134
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+20.12.2012
+
+4
+
+2012_134
