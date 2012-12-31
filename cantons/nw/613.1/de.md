@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "613.1"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2008-05-01"
-source: "https://www.lexfind.ch/tolv/65240/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/65244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12622"
 format: "pdf"
 ---
 
-613.1 Gesetz über den Feuerschutz (Feuerschutzgesetz) 13
+613.1 Gesetz über den Feuerschutz (Feuerschutzgesetz, FSG) 19
 vom 29. April 1973 1
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung,
@@ -35,8 +35,10 @@ Zusammenarbeit von Gemeinden
 1 Mehrere Gemeinden können vereinbaren, bestimmte Aufgaben des Feuerschutzes gemeinsam zu erfüllen; solche
 Vereinbarungen bedürfen der Genehmigung durch den Regierungsrat.
 2 Der Regierungsrat kann Gemeinden verpflichten, bestimmte Aufgaben des Feuerschutzes gemeinsam zu erfüllen,
-wenn dadurch der Feuerschutz wesentlich verbessert wird.
+wenn dadurch der Feuerschutz langfristig sichergestellt und verbessert werden kann. 19
+3 Die Verpflichtung zur Zusammenarbeit ist gestützt auf die Grundsätze der Feuerwehr Koordination Schweiz 20 zu
 
+beurteilen. 19
 Art. 3
 
 Feuerschutzorgane der Gemeinde
@@ -92,7 +94,6 @@ Art. 6
 
 Der gleichen Person können ganz oder teilweise die Aufgaben des Feuerwehrkommandanten und des Feuerschauers
 übertragen werden.
-
 2.
 
 Kanton
@@ -168,6 +169,7 @@ Art. 10d
 Verursachern in Rechnung gestellten Kosten durch die kantonale Sachversicherung getragen.
 2 Als Kosten im Sinne von Absatz 1 gelten die Betriebskosten, die Gebäudekosten, der Baurechtszins sowie die
 Anschaffung der Maschinen und Geräte.
+
 3 Nicht als Kosten für die Stützpunktfeuerwehr gelten:
 
 1.
@@ -327,6 +329,7 @@ Art. 20
 Zuständigkeit
 
 1 Der Gemeinderat ernennt auf die verfassungsmässige Amtsdauer einen Feuerschauer und einen Ersatzmann; der
+
 Landrat kann durch Verordnung die Durchführung der Feuerschau der kantonalen Sachversicherung 10 übertragen.
 2 Das kantonale Amt für Feuerschutz kann auf Verlangen oder von sich aus Feuerschauen durchführen.
 
@@ -354,8 +357,8 @@ Mängelbehebung
 1 Die Feuerschauer haben dem Eigentümer die Mängel unter Ansetzung einer Frist zur Behebung sofort mitzuteilen;
 mündliche Mitteilungen sind ohne Verzug schriftlich zu bestätigen, und eine Kopie ist der Feuerschutzkommission
 zuzustellen.
-2 Besteht eine unmittelbare Gefahr, haben die Feuerschauer die nötigen Massnahmen anzuordnen oder sofort
 
+2 Besteht eine unmittelbare Gefahr, haben die Feuerschauer die nötigen Massnahmen anzuordnen oder sofort
 durchzuführen.
 3 Die Feuerschauer haben die Mängelbehebung zu kontrollieren; nach ungenützt abgelaufener Frist hat der
 Gemeinderat die Mängel auf Kosten des Eigentümers beheben zu lassen.
@@ -387,6 +390,7 @@ Art. 26
 Wahl des Kaminfegers
 
 1 Als Kaminfeger ist nur wählbar, wer das eidgenössische Diplom oder den Fachausweis gemäss dem Bundesgesetz
+
 über die Berufsbildung 4 oder einen gleichwertigen ausländischen Ausweis besitzt.
 2 Sind mehrere politische Gemeinden zu einem Kaminfegerkreis zusammengefasst, haben sich die Gemeinderäte über
 die Wahl des Kaminfegers zu einigen; kommt keine Wahl zustande, wird der Kaminfeger von der zuständigen Direktion
@@ -409,7 +413,7 @@ Blitzschutz
 
 Art. 28
 
-... 16
+… 16
 
 Art. 29
 
@@ -430,19 +434,19 @@ Feuerwehr
 Art. 30
 
 Gemeindefeuerwehr
-1. allgemein
+1. allgemein 19
 
-1 Jede politische Gemeinde hat eine den örtlichen Verhältnissen und Bedürfnissen entsprechende Gemeindefeuerwehr
-zu organisieren, auszurüsten und zu unterhalten.
-2 Die Gemeindefeuerwehr wird von einem Kommandanten geführt.
+1 Die politischen Gemeinden haben den örtlichen Verhältnissen und Bedürfnissen entsprechende Feuerwehren zu
+organisieren, auszurüsten und zu unterhalten.
+2 Jede Feuerwehr wird von einer Kommandantin oder einem Kommandanten geführt.
 
 Art. 31
 
 2. Ausrüstung
 
 Die erforderlichen Ausrüstungen, Geräte, Fahrzeuge, Maschinen und Gebäulichkeiten sind der Gemeindefeuerwehr zur
-Verfügung zu stellen.
 
+Verfügung zu stellen.
 Art. 32
 
 Betriebsfeuerwehr
@@ -477,20 +481,17 @@ Art. 34
 
 2. Dauer 14
 
-1 Die Feuerwehrpflicht beginnt am 1. Januar desjenigen Jahres, in dem das 20. Altersjahr vollendet wird und endet am
-31. Dezember desjenigen Jahres, in dem das 40. Altersjahr vollendet wird.
+1 Die Feuerwehrpflicht beginnt am 1. Januar desjenigen Jahres, in dem das 20. Altersjahr vollendet wird. Sie endet
+entweder am 31. Dezember desjenigen Jahres, in dem das 48. Altersjahr vollendet wird oder nach 25 erfüllten
+Dienstjahren. 19
 2 Die Feuerschutzkommission kann nicht feuerwehrpflichtige Personen im Dienst belassen oder in den Dienst
 aufnehmen.
 
 Art. 35
 
-3. Besoldung 8
+3. Besoldung 19
 
-1 Der Landrat ordnet die Besoldung durch Verordnung.
-2 Er hat für das ganze Kantonsgebiet einheitliche Entschädigungen für Übungen und die ersten zwei Stunden von
-Ernstfalleinsätzen festzulegen.
-3 Er kann zur Sicherstellung dieser Entschädigungen einen Ausgleich unter den Gemeinden anordnen.
-
+Der Regierungsrat legt die Entschädigungen für die Feuerwehrdienstleistenden in einer Verordnung fest.
 Art. 36
 
 4. Pflicht zur Bekleidung eines Grades
@@ -522,12 +523,13 @@ Art. 38
 a) Grundsatz
 
 1 Feuerwehrpflichtige, die keinen Dienst leisten, entrichten unter Vorbehalt von Abs. 2 und 3 in ihrer
-Wohnsitzgemeinde jährlich eine Ersatzabgabe von Fr. 170.–.
+Wohnsitzgemeinde jährlich eine Ersatzabgabe von Fr. 250.–. 19
 2 Personen, die keine Einkommenssteuer gemäss Art. 40 des Steuergesetzes 5 zu entrichten haben, leisten jährlich
-eine Ersatzabgabe von Fr. 50.–.
-3 Die Ehegattin oder der Ehegatte beziehungsweise die Partnerin oder der Partner aus eingetragener Partnerschaft,
 
+eine Ersatzabgabe von Fr. 80.–. 19
+3 Die Ehegattin oder der Ehegatte beziehungsweise die Partnerin oder der Partner aus eingetragener Partnerschaft,
 welche beziehungsweise welcher mit der Dienst leistenden Person in rechtlich und tatsächlich ungetrennter Ehe
+
 beziehungsweise eingetragener Partnerschaft lebt, ist von der Leistung der Ersatzabgabe befreit. 18
 4 Der Regierungsrat kann die Ersatzabgabe der Teuerung anpassen.
 
@@ -580,11 +582,10 @@ Ausstellungen, Umzügen, Stossverkehr usw. heranziehen. 9
 
 Art. 44
 
-4. Koordination mit dem Zivilschutz
+4. Koordination mit dem Zivilschutz 19
 
-Zwischen der Gemeindefeuerwehr und dem Zivilschutz ist in personeller, taktischer und ausrüstungsmässiger Hinsicht
-eine Koordination zur Erreichung einer wirkungsvollen Zusammenarbeit und zur Gewährleistung eines reibungslosen
-Übergangs der Friedensfeuerwehr auf die örtliche Schutzorganisation beziehungsweise Kriegsfeuerwehr herbeizuführen.
+Die Feuerwehren der Gemeinden und der Zivilschutz haben im Hinblick auf eine wirkungsvolle Zusammenarbeit ihre
+Tätigkeiten in personeller, taktischer und ausrüstungsmässiger Hinsicht zu koordinieren.
 Art. 45
 
 Heranziehung Privater
@@ -604,8 +605,8 @@ Art. 47
 3. Inanspruchnahme von Sachen
 
 1 Die Feuerwehr kann sowohl im Ernstfall als auch zu Übungszwecken Liegenschaften, Gebäude, Fahrzeuge und
-
 andere Sachen Dritter benützen.
+
 2 Die Eigentümer der beanspruchten Sachen sind im Übungsfalle vorgängig und im Ernstfall so rasch als möglich vom
 Feuerwehrkommandanten oder dessen Stellvertretung zu orientieren.
 3 Auf schutzwürdige Interessen der Betroffenen ist Rücksicht zu nehmen.
@@ -683,10 +684,9 @@ Art. 55
 Löschmittel Dritter
 
 1 Eigentümer von Löschwasser oder anderer Löschmittel sind verpflichtet, diese im Brandfall zur Verfügung zu stellen.
-
 2 Die politische Gemeinde des Brandortes hat den entstandenen Schaden, soweit dieser nicht anderweitig ersetzt wird,
-zu vergüten.
 
+zu vergüten.
 IV.
 
 STRAF- UND RECHTSSCHUTZBESTIMMUNGEN 14
@@ -718,9 +718,9 @@ Beschwerde bei der zuständigen Direktion angefochten werden.
 3 Verfügungen und Beschwerdeentscheide der zuständigen Direktion sowie Verfügungen des Regierungsrates können
 binnen 20 Tagen nach erfolgter Zustellung mit Beschwerde beim Verwaltungsgericht angefochten werden.
 4 Streitigkeiten oder Schadenersatzansprüche von Motorfahrzeughalterinnen und -haltern oder Grundeigentümerinnen
+
 und -eigentümern gegenüber Gemeinden sowie das Rückgriffsrecht gemäss § 145 Abs. 3 der Feuerschutzverordnung 7
 unterliegen der Beurteilung durch die Zivilgerichte.
-
 V.
 
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
@@ -765,20 +765,27 @@ Art. 60b
 2. Abgeltung für die Investition 13
 
 1 Nebst den Kosten gemäss Art. 10d Abs. 2 hat die kantonale Sachversicherung an den Kanton jährlich eine Abgeltung
-für die Investition des Kantons für die Stützpunktfeuerwehr von Fr. 100'000.- bis zu einem Gesamtbetrag von Fr. 2.2 Mio.
-zu leisten.
+für die Investition des Kantons für die Stützpunktfeuerwehr von Fr. 100'000.– bis zu einem Gesamtbetrag von Fr. 2.2
+
+Mio. zu leisten.
 2 Eine allfällige Entschädigung der Gemeinde Stans im Sinne von Art. 8 der Vereinbarung vom 12. Juni / 28. August /
 25. September 1995 betreffend die Mitbenutzung des Feuerwehrgebäudes Stans für die Stützpunktfeuerwehr wird
 anteilsmässig zwischen dem Kanton und der kantonalen Sachversicherung aufgeteilt.
 
-Art. 60c
-
 Feuerwehrpflicht für Kadermitglieder 14
+
+Art. 60c
 
 1 Feuerwehrpflichtige Personen, die beim Inkrafttreten der Änderung vom 23. Oktober 2002 einem Kader angehören,
 können durch die Feuerschutzkommission während der ersten fünf Jahre nach dem Inkrafttreten dieser Änderung über
 die ordentliche Dauer der Feuerwehrpflicht hinaus der Dienstpflicht unterstellt werden.
 
+Übergangsbestimmung zur Änderung vom 28. März 2012 19
+
+Art. 60d
+
+Feuerwehrpflichtige, die beim Inkrafttreten der Änderung vom 28. März 2012 das 41. Altersjahr vollendet haben, sind von
+der Feuerwehrpflicht befreit.
 Art. 61
 
 Vollzug
@@ -809,7 +816,7 @@ die Rechtsmittel;
 
 6. 16
 
-...
+…
 
 3 Der Landrat kann auf dem Verordnungsweg Richtlinien anerkannter Fachinstanzen ganz oder teilweise
 allgemeinverbindlich erklären.
@@ -911,3 +918,11 @@ Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5;
 18
 
 Fassung gemäss Landratsbeschluss vom 23. Januar 2008, A 2008, 179, 694; in Kraft seit 1. Mai 2008
+
+19
+
+Fassung gemäss Landratsbeschluss vom 28. März 2012, A 2012, 529, 996; in Kraft seit 1. Januar 2013
+
+20
+
+www.feukos.ch
