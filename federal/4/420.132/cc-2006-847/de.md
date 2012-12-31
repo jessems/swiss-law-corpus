@@ -4,8 +4,8 @@ sr: "420.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/847"
 title: "Verordnung vom 22. November 2006 über die Begleitmassnahmen für die Beteiligung der Schweiz an den Forschungsrahmenprogrammen der Europäischen Gemeinschaften"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/847/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-847-20081001-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/847/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-847-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ der Europäischen Gemeinschaften
 
 420.132
 
-vom 22. November 2006 (Stand am 1. Oktober 2008)
+vom 22. November 2006 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Absatz 1 des Forschungsgesetzes vom 7. Oktober 19831
@@ -80,30 +80,30 @@ Art. 3
 
 Information und Beratung
 
-1 Das Staatssekretariat für Bildung und Forschung (Staatssekretariat) sorgt für die
+1 Das Staatssekretariats für Bildung, Forschung und Innovation (SBFI)4 sorgt für die
 
 Information und Beratung von Forschungsorganen, Organisationen und Unternehmen zu den Forschungsrahmenprogrammen.
-2 Das
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)5
 
-Eidgenössische Departement des Innern (Departement) kann Institutionen
-beauftragen, Aufgaben der Information und Beratung zu den Forschungsrahmenprogrammen zu erbringen. Es vereinbart mit diesen Institutionen die mit den Bundesmitteln zu erbringenden Leistungen.
+kann Institutionen beauftragen, Aufgaben der Information und Beratung zu den
+Forschungsrahmenprogrammen zu erbringen. Es vereinbart mit diesen Institutionen
+die mit den Bundesmitteln zu erbringenden Leistungen.
 Art. 4
 
 Überprüfung der Wirksamkeit und Berichterstattung
 
-1 Das
+1 Das SBFI sorgt dafür, dass die Schweizer Beteiligung an den Forschungsrahmen-
 
-Staatssekretariat sorgt dafür, dass die Schweizer Beteiligung an den Forschungsrahmenprogrammen laufend auf ihre Wirksamkeit überprüft wird.
-
+programmen laufend auf ihre Wirksamkeit überprüft wird.
 2 Es erstattet dem Bundesrat periodisch Bericht.
 
 Art. 5
 
 Vertretung von Schweizer Anliegen
 
-1 Das Staatssekretariat kann unter Einbezug der betroffenen Bundesstellen Expertin-
+1 Das SBFI kann unter Einbezug der betroffenen Bundesstellen Expertinnen und
 
-nen und Experten beiziehen zur Mitwirkung:
+Experten beiziehen zur Mitwirkung:
 a.
 
 bei der Vertretung von Schweizer Anliegen in Gremien und Institutionen
@@ -113,25 +113,30 @@ b.
 
 bei der administrativen Vorbereitung von Strukturen gemäss Artikel 169
 oder 171 des Vertrags zur Gründung der Europäischen Gemeinschaft in der
-Fassung vom 24. Dezember 20024, an der sich ein Forschungsorgan, eine
+Fassung vom 24. Dezember 20026, an der sich ein Forschungsorgan, eine
 Organisation oder ein Unternehmen mit Sitz in der Schweiz beteiligt;
 
-c.5 bei der Vertretung von Schweizer Anliegen in Gremien und Institutionen des
+c.7 bei der Vertretung von Schweizer Anliegen in Gremien und Institutionen des
 internationalen Projektes ITER/Broader Approach oder der technischen und
 administrativen Vorbereitung von Forschungs- und Entwicklungsprojekten
 im Rahmen des internationalen Projektes ITER/Broader Approach.
-2 Die entstehenden Zusatzkosten können durch das Staatssekretariat vergütet wer-
-
-den. Die Vergütung richtet sich nach:
 
 3
 4
+
 5
+
+6
+7
 
 2
 
 Eingefügt gemäss Ziff. I der V vom 3. Sept. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4143).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 ABl. C 325 vom 24. Dezember 2002, S. 33 oder
 http://eur-lex.europa.eu/de/treaties/index.htm
 Eingefügt gemäss Ziff. I der V vom 3. Sept. 2008, in Kraft seit 1. Okt. 2008
@@ -142,14 +147,18 @@ Forschungsrahmenprogrammen der Europäischen Gemeinschaften
 
 420.132
 
+2 Die
+
+entstehenden Zusatzkosten können durch das SBFI vergütet werden. Die
+Vergütung richtet sich nach:
 a.
 
-den Bestimmungen des 6. Abschnitts des 4. Kapitels (Art. 41–54) der Verordnung des EFD vom 6. Dezember 20016 zur Bundespersonalverordnung;
+den Bestimmungen des 6. Abschnitts des 4. Kapitels (Art. 41–54) der Verordnung des EFD vom 6. Dezember 20018 zur Bundespersonalverordnung;
 und
 
 b.
 
-den Bestimmungen der Richtlinien des Bundesrates vom 1. Februar 20067
+den Bestimmungen der Richtlinien des Bundesrates vom 1. Februar 20069
 für die Entsendung von Delegationen an internationale Konferenzen sowie
 für deren Vorbereitung und Folgearbeiten.
 
@@ -158,9 +167,9 @@ Art. 6
 Gewährung von Beiträgen für die Vorbereitung
 von Projektvorschlägen
 
-1 Das Staatssekretariat kann für die Vorbereitung eines im Rahmen der Forschungs-
+1 Das SBFI kann für die Vorbereitung eines im Rahmen der Forschungsrahmenpro-
 
-rahmenprogramme eingereichten Projektvorschlags auf Gesuch hin durch Verfügung nachträglich einen Pauschalbeitrag von 7000 Franken gewähren:
+gramme eingereichten Projektvorschlags auf Gesuch hin durch Verfügung nachträglich einen Pauschalbeitrag von 7000 Franken gewähren:
 a.
 
 Forschungsorganen, Organisationen und Unternehmen mit Sitz in der
@@ -188,33 +197,31 @@ Klein- und Mittelunternehmen sind Unternehmen mit höchstens 249
 Vollzeitstellen und einem Jahresumsatz von höchstens 77,5 Millionen Franken oder
 einer Jahresbilanzsumme von höchstens 66,7 Millionen Franken.
 
-4 Das Staatssekretariat erstellt eine Wegleitung über die Gesuchseinreichung und
+4 Das SBFI erstellt eine Wegleitung über die Gesuchseinreichung und stellt die
 
-stellt die entsprechenden Formulare zur Verfügung.
-Art. 6a8
+entsprechenden Formulare zur Verfügung.
 
-Gewährung von Beiträgen im Rahmen der Schweizer Teilnahme
-am internationalen Projekt ITER/Broader Approach
-
-1 Das Departement oder das Staatssekretariat kann für Forschungs- und Entwick-
-
-lungsarbeiten im Hinblick auf die Schweizer Teilnahme am internationalen Projekt
-ITER/Broader Approach Beiträge gewähren.
-
-6
-7
 8
+9
 
 SR 172.220.111.31
 BBl 2006 2455
-Eingefügt gemäss Ziff. I der V vom 3. Sept. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4143).
 
 3
 
 420.132
+Art. 6a10
 
 Wissenschaft und Forschung
+
+Gewährung von Beiträgen im Rahmen der Schweizer Teilnahme
+am internationalen Projekt ITER/Broader Approach
+
+1 Das
+
+WBF oder das SBFI kann für Forschungs- und Entwicklungsarbeiten im
+Hinblick auf die Schweizer Teilnahme am internationalen Projekt ITER/Broader
+Approach Beiträge gewähren.
 
 2 Beiträge werden auf Gesuch hin an Forschungsinstitutionen, Organisationen und
 
@@ -265,36 +272,41 @@ Durchführung von Forschungs- und Entwicklungsarbeiten im Rahmen der
 Schweizer Teilnahme am internationalen Projekt ITER/Broader Approach
 anfallen.
 
-4 Die Beitragsgesuche sind auf den dafür vorgesehenen Formularen beim Staatssek-
+4 Die
 
-retariat einzureichen.
+Beitragsgesuche sind auf den dafür vorgesehenen Formularen beim SBFI
+einzureichen.
+
 5 Die
 
 Kostenangaben im Beitragsgesuch müssen in Schweizerfranken und ohne
 Zuschlag der Mehrwertssteuer beziehungsweise mit Zuschlag der Mehrwertssteuer
 bei Projektkosten für Untervertragsnehmer gemacht werden.
 
-6 Über die Gewährung von Beiträgen bis 1 Million Franken entscheidet das Staats-
-
-sekretariat. Für Beiträge über 1 Million Franken entscheidet das Departement.
-Beiträge ab 2 Millionen Franken bedürfen der Zustimmung der Eidgenössischen
-Finanzverwaltung.
-7 Das Staatssekretariat erstellt eine Wegleitung über die Gesuchseinreichung und
-
-stellt die entsprechenden Formulare zur Verfügung.
+10
 
 4
+
+Eingefügt gemäss Ziff. I der V vom 3. Sept. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4143).
 
 Begleitmassnahmen für die Beteiligung der Schweiz an den
 Forschungsrahmenprogrammen der Europäischen Gemeinschaften
 
-Art. 7
-
 420.132
+
+6 Über die Gewährung von Beiträgen bis 1 Million Franken entscheidet das SBFI.
+
+Für Beiträge über 1 Million Franken entscheidet das WBF. Beiträge ab 2 Millionen
+Franken bedürfen der Zustimmung der Eidgenössischen Finanzverwaltung.
+7 Das SBFI erstellt eine Wegleitung über die Gesuchseinreichung und stellt die
+
+entsprechenden Formulare zur Verfügung.
+Art. 7
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 19. November 20039 über die Begleitmassnahmen für die
+Die Verordnung vom 19. November 200311 über die Begleitmassnahmen für die
 Beteiligung der Schweiz an den Sechsten Rahmenprogrammen der Europäischen
 Gemeinschaften in den Jahren 2002–2006 wird aufgehoben.
 Art. 8
@@ -303,7 +315,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
-9
+11
 
 [AS 2003 4595, 2004 5293]
 
