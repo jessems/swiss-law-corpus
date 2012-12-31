@@ -4,8 +4,8 @@ sr: "520.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/765"
 title: "Ordinanza del 20 ottobre 2010 sull'organizzazione di interventi in caso di eventi NBC e di catastrofi naturali (Ordinanza sugli interventi NBCN)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20110101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/765/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-765-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di eventi NBC e di catastrofi naturali
 520.17
 
 (Ordinanza sugli interventi NBCN)
-del 20 ottobre 2010 (Stato 1° gennaio 2011)
+del 20 ottobre 2010 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20021 sulla
@@ -491,13 +491,16 @@ Art. 13
 
 Impiego
 
-In caso di evento, su richiesta del Dipartimento federale dell'interno, del Dipartimento federale dell'economia o del Dipartimento federale dell'ambiente, dei trasporti,
-dell'energia e delle comunicazioni, lo SMF NBCN può assumere il coordinamento.
+In caso di evento, su richiesta del Dipartimento federale dell'interno, del Dipartimento federale dell’economia, della formazione e della ricerca7 o del Dipartimento
+federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni, lo
+SMF NBCN può assumere il coordinamento.
 Art. 14
 
 Compiti
 
 I seguenti uffici federali gestiscono un centro nazionale di assistenza e d’informazione e una hotline nazionale per la popolazione:
+
+7
 
 6
 
@@ -514,16 +517,18 @@ c.
 l’UFAG, in caso di evento con organismi nocivi per i vegetali utilizzati
 nell’agricoltura;
 
-d.
-
-l’UFAM, in caso di evento con altri organismi.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
 
 Ordinanza sugli interventi NBCN
 
+d.
 Art. 15
 
 520.17
 
+l’UFAM, in caso di evento con altri organismi.
 Mezzi
 
 Per svolgere i loro compiti, i Cantoni hanno in particolare a disposizione i servizi e i
@@ -587,7 +592,6 @@ Impiego
 
 In caso di evento lo SMF NBCN può, d’intesa con i Cantoni interessati, assumere il
 coordinamento e, eventualmente, la direzione.
-
 7
 
 520.17
@@ -765,17 +769,17 @@ Allegato 2
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 17 ottobre 20077 concernente l’organizzazione d’intervento in caso
+L’ordinanza del 17 ottobre 20078 concernente l’organizzazione d’intervento in caso
 di aumento della radioattività è abrogata.
 II
 Le ordinanze qui appresso sono modificate come segue:
-…8
+…9
 
-7
 8
+9
 
 [RU 2007 4943, 2008 5747 all. n. 11]
-Le modifiche possono essere consultate alla RU 2010 5395.
+Le mod. possono essere consultate alla RU 2010 5395.
 
 11
 
