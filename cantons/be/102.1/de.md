@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/130039/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/130042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -176,23 +176,28 @@ erforderlichen finanziellen Mittel zur Verfügung.
 2 Diese werden auf Grund der finanziellen Möglichkeiten des Kantons festgelegt und sind im Voranschlag
 
 der Staatskanzlei eingestellt.
-3.5 Befugnisse des Bernjurassischen Rats
+3.5 Befugnisse des Bernjurassischen Rats und Finanzrahmen für den Berner Jura [Titel Fassung vom
+12. 6. 2012]
+
 3.5.1 Staatsbeiträge an kulturelle Tätigkeiten
-Art. 15
-Umfang der Befugnisse
-1 Der Bernjurassische Rat bewilligt an Stelle der nach Artikel 14 des Kulturförderungsgesetzes vom 11.
+Art. 15 [Fassung vom 12. 6. 2012]
+Umfang der Befugnisse und Kostenverteilung
+1 Der Bernjurassische Rat bewilligt an Stelle der Erziehungsdirektion oder einer ihrer untergeordneten
 
-Februar 1975 (KFG [BSG 423.11]) zuständigen Behörde Staatsbeiträge an kulturelle Tätigkeiten im Berner
-Jura oder in der französischsprachigen Schweiz, die für den Berner Jura von besonderem Interesse sind,
-sofern der in Aussicht gestellte Staatsbeitrag über 20000 Franken liegt, die Ausgabenbefugnis der
-Erziehungsdirektion aber nicht übersteigt.
-2 Bei aus dem Berner Jura stammenden Gesuchen um Staatsbeiträge aus dem Fonds für kulturelle
+Stellen Staatsbeiträge aus dem Kulturförderungsfonds an kulturelle Tätigkeiten im Berner Jura oder mit
+besonderem Bezug zum Berner Jura, sofern der Beitrag nicht Vorhaben von nationaler, interkantonaler
+oder gesamtkantonaler Bedeutung dient, mit Ausnahme der interjurassischen Vorhaben.
+2 Übersteigt die Höhe des in Aussicht gestellten Staatsbeitrags die Befugnis der Erziehungsdirektion,
 
-Aktionen verfügt der Bernjurassische Rat an Stelle der Erziehungsdirektion.
-3 Übersteigt die Höhe des in Aussicht gestellten Staatsbeitrags die Ausgabenbefugnis der
+leitet der Bernjurassische Rat das Geschäft mit einem allfälligen Antrag an die zuständige Behörde weiter.
+Vorbehalten bleibt Absatz 3.
+3 Der Bernjurassische Rat beschliesst an Stelle des Regierungsrates über Leistungsverträge mit
 
-Erziehungsdirektion, leitet der Bernjurassische Rat das Geschäft mit einem allfälligen Antrag zuhanden der
-zuständigen Behörde an sie weiter.
+Kulturinstitutionen nach Artikel 22 des Kantonalen Kulturförderungsgesetzes vom 12. Juni 2012 (KKFG
+[BSG 423.11]), die sich im Berner Jura befinden. Er beschliesst mit den Leistungsverträgen gleichzeitig die
+damit verbundenen Ausgaben. Er kann von der Kostenverteilung gemäss Artikel 19 KKFG abweichen,
+wenn die zuständigen Organe der Standortgemeinde und der regionalen Organisationen der Gemeinden
+zustimmen.
 Art. 16
 Verfahren
 1 Der Bernjurassische Rat führt das Verwaltungsverfahren in Zusammenarbeit mit der zuständigen Stelle
@@ -201,20 +206,13 @@ der Erziehungsdirektion durch, die Anträge stellen kann.
 2 Er hört den Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel an,
 
 wenn das Geschäft auch die französischsprachige Bevölkerung des Amtsbezirks Biel betrifft.
-Art. 17
-
+Art. 17 [Fassung vom 12. 6. 2012]
 Finanzrahmen
-1 Dem Bernjurassischen Rat stehen jährlich ein Teil der finanziellen Mittel, die im Voranschlag der
+1 Für die Kulturförderung im Berner Jura steht jährlich ein Anteil der finanziellen Mittel des Kantons zur
 
-Erziehungsdirektion für die Gewährung von Beiträgen an kulturelle Tätigkeiten vorgesehen sind, sowie ein
-Teil der Einnahmen des Fonds für kulturelle Aktionen zur Verfügung.
-2 Die Anteile, die dem Bernjurassischen Rat zur Verfügung gestellt werden, entsprechen dem
+Verfügung.
+2 Der Anteil richtet sich nach dem Anteil des Berner Juras an der gesamten Kantonsbevölkerung.
 
-Bevölkerungsanteil des Berner Juras an der gesamten Kantonsbevölkerung.
-3 Staatsbeiträge im Sinne von Artikel 15 werden den Anteilen entnommen, die dem Bernjurassischen Rat
-
-gemäss Absatz 1 und 2 zugeteilt sind, ausser wenn sie auf Grund ihrer Höhe in die Ausgabenbefugnis des
-Grossen Rates fallen.
 Art. 18
 Geschäftsverwaltung
 Die administrative Verwaltung der Geschäfte obliegt der zuständigen Stelle der Erziehungsdirektion.
@@ -261,8 +259,8 @@ Westschweiz und des Tessins (EDK/ SR+TI) zu verkehren.
 
 in den Zuständigkeitsbereich der Erziehungsdirektion fallen, beschliessen der Bernjurassische Rat und der
 Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel gemeinsam.
-
 Art. 24
+
 Behandlung und Geschäftsverwaltung
 1 Der Bernjurassische Rat und der Rat für französischsprachige Angelegenheiten des zweisprachigen
 
@@ -286,7 +284,8 @@ Berufsberatung eingesetzt werden, [Fassung vom 27. 3. 2007]
 
 b
 
-französischsprachige Kommission für allgemeine kulturelle Fragen,
+französischsprachige Kommissionen, die durch die Gesetzgebung über die Kulturförderung
+eingesetzt werden, [Fassung vom 12. 6. 2012]
 
 c
 
@@ -294,7 +293,7 @@ Verwaltungsrat des Interregionalen Fortbildungszentrums,
 
 d
 
-Organe der Stiftung «Fondation Mémoires d’Ici»,
+Organe der Stiftung «Fondation Mémoires d'Ici»,
 
 e
 
@@ -331,8 +330,8 @@ Art. 30
 Entscheidungsbefugnis
 Die Entscheidungsbefugnis liegt in jedem Fall bei der zuständigen kantonalen Behörde.
 3.5.7 Politische Mitwirkung
-
 Art. 31
+
 Gegenstand
 Die politische Mitwirkung bezieht sich auf folgende Gegenstände:
 a
@@ -356,18 +355,26 @@ Kenntnisnahmen von Berichten, sofern sie den Berner Jura besonders betreffen,
 
 e
 
-Regierungsratsbeschlüsse, sofern sie den Berner Jura besonders betreffen,
+die Anordnung von Gemeindezusammenschlüssen gemäss Artikel 108 Absatz 3 der
+Kantonsverfassung, soweit Gemeinden aus dem Berner Jura betroffen sind, [Fassung vom 23. 9.
+2012]
 
 f
 
-durch Verordnung bestimmte Geschäfte im Zuständigkeitsbereich der Direktionen,
+Regierungsratsbeschlüsse, sofern sie den Berner Jura besonders betreffen, [Die Buchstaben f bis
+h entsprechen den bisherigen Buchstaben e bis g]
 
 g
+
+durch Verordnung bestimmte Geschäfte im Zuständigkeitsbereich der Direktionen, [Die
+Buchstaben f bis h entsprechen den bisherigen Buchstaben e bis g]
+
+h
 
 durch Verordnung bestimmte Ernennungsverfügungen bezüglich Mitarbeiterinnen und
 Mitarbeitern der Kantonsverwaltung, deren Hauptaufgabe auf Grund der
 Organisationsgesetzgebung darin besteht, auf Kaderstufe Geschäfte zu behandeln, die den
-Berner Jura betreffen.
+Berner Jura betreffen. [Die Buchstaben f bis h entsprechen den bisherigen Buchstaben e bis g]
 
 Art. 32
 Inhalt
@@ -406,9 +413,9 @@ Wahlverfahren in einem Reglement fest.
 2 Die Mitglieder, welche die Einwohnergemeinde Leubringen vertreten, werden durch die Leubringer
 
 Stimmberechtigten gewählt. Die Gemeinde legt das Wahlverfahren in einem Reglement fest.
+
 Art. 36
 Amtsdauer
-
 Die Amtsdauer der Mitglieder des Rats für französischsprachige Angelegenheiten des zweisprachigen
 Amtsbezirks Biel entspricht jener der Mitglieder des Bernjurassischen Rats.
 4.2 Organisation
@@ -462,6 +469,7 @@ dem Regierungsrat und der Oberaufsichtskommission jährlich einen Tätigkeitsber
 die ihm von diesen beiden Gemeinden übertragen worden sind.
 4.4 Finanzen
 Art. 43
+
 Finanzierung durch den Kanton
 1 Der Kanton stellt dem Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
 
@@ -503,8 +511,8 @@ im zweisprachigen Amtsbezirk Biel,
 c
 
 Geschäfte im Zusammenhang mit der Gewährung von Staatsbeiträgen aus dem Lotteriefonds,
-dem Fonds für kulturelle Aktionen und dem Sportfonds, sofern sie den zweisprachigen
-Amtsbezirk Biel betreffen,
+dem Kulturförderungsfonds [Fassung vom 12. 6. 2012] und dem Sportfonds, sofern sie den
+zweisprachigen Amtsbezirk Biel betreffen,
 
 d
 
@@ -532,11 +540,11 @@ Amtsbezirks Biel vertritt.
 5. Französischsprachige Organisationseinheiten für die Amtsbezirke des Berner Juras und den
 zweisprachigen Amtsbezirk Biel
 Art. 48
+
 1 Der Kanton unterhält eine dezentrale französischsprachige Organisationseinheit zur Erfüllung der
 
 Aufgaben in französischer Sprache im Zusammenhang mit dem Gemeindewesen und der Raumordnung
 in den drei bernjurassischen Amtsbezirken sowie im zweisprachigen Amtsbezirk Biel.
-
 2 Er unterhält im Berner Jura eine französischsprachige Organisationseinheit für die Tätigkeiten im
 
 Zusammenhang mit der französischsprachigen Koordination innerhalb der Erziehungsdirektion.
@@ -557,7 +565,7 @@ Kommunale Zweisprachigkeit
 Die Einwohnergemeinden Biel und Leubringen tragen der Zweisprachigkeit bei der Erfüllung ihrer
 Aufgaben Rechnung und können Massnahmen treffen, um den Schutz und die Förderung der
 Zweisprachigkeit sicherzustellen.
-7. Übertragung öffentlicher Aufgaben an die Stiftung «Fondation Mémoires d’Ici»
+7. Übertragung öffentlicher Aufgaben an die Stiftung «Fondation Mémoires d'Ici»
 Art. 52
 1 Die Stiftung «Fondation Mémoires d’Ici» trägt zur Bewahrung der bernjurassischen Identität bei, indem
 
@@ -601,7 +609,6 @@ sprachlichen oder der kulturellen Eigenart des Berner Juras stehen muss.
 
 Volksinitiativen geltenden Bestimmungen der Kantonsverfassung und des Gesetzes vom 5. Mai 1980 über
 die politischen Rechte (GPR [BSG 141.1]) zur Anwendung.
-
 Art. 55
 Gegenstand
 Die Regionalinitiative betrifft dieselben Gegenstände, die für die Volksinitiative zugelassen sind (Art. 58
@@ -653,8 +660,8 @@ Finanzierung und Organisation
 Vertrag festgelegt.
 Art. 62
 Streitigkeiten
-Für Streitigkeiten in Bezug auf die Anwendung des Vertrags gilt der Gerichtsstand der beklagten Partei.
 
+Für Streitigkeiten in Bezug auf die Anwendung des Vertrags gilt der Gerichtsstand der beklagten Partei.
 Art. 62a [Eingefügt am 17. 6. 2007]
 Regionalkonferenz
 1 Wird in den Verwaltungsregionen Berner Jura und Seeland eine Regionalkonferenz Biel/Bienne-
@@ -711,10 +718,19 @@ beizulegen.
 Art. 67
 Der Kanton kann einer Statistikstelle des Berner Juras eine Finanzhilfe zur Erstellung von Statistiken über
 den Berner Jura gewähren.
-12. Vollzug
+12. Vollzug und Rechtspflege [Titel Fassung vom 12. 6. 2012]
 Art. 68
-Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
 
+Vollzug [Fassung vom 12. 6. 2012]
+Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
+Art. 68a [Eingefügt am 12. 6. 2012]
+Rechtspflege
+1 Für das Verfahren und den Rechtsschutz gilt das Gesetz vom 23. Mai 1989 über die
+
+Verwaltungsrechtspflege (VRPG [BSG 155.21]).
+2 Abweichende Bestimmungen des Staatsbeitragsgesetzes vom 16. September 1992 (StBG [bsg 641.1] )
+
+über die Rechtspflege sind nicht anwendbar.
 13. Übergangs- und Schlussbestimmungen
 Art. 69
 Auflösung des Regionalrats
@@ -751,7 +767,12 @@ Anhang
 13.9.2004 G
 BAG 05–43, in Kraft am 1. 1. 2006
 Änderungen
+
 17.6.2007 G
 Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
 27.3.2007 G
 Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
+12.6.2012 G
+Kantonales Kulturförderungsgesetz, BAG 12–91 (Art. 43), in Kraft am 1. 1. 2013
+23.9.2012 G
+Gemeindegesetz, BAG 12–83 (II.), in Kraft am 1. 1. 2013
