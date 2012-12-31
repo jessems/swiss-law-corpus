@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "871.11"
 title: "Ordonnance sur la protection contre les incendies et les dangers naturels et sur le ramonage"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/49105/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49107/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9271"
 format: "pdf"
 ---
@@ -528,13 +528,13 @@ RSJU 175.1
 
 Annexe 1
 Prescriptions et recommandations techniques, normes
+Sont applicables les versions des prescriptions, recommandations techniques
+et normes en vigueur au moment de l'établissement du dossier
 N°
 
 Titre du document
 
 Auteur
-
-Version
 
 Réf.
 
@@ -545,417 +545,289 @@ La norme de protection incendie
 
 AEAI
 
-26.03.2003
-
 1-03f
 
 2
 
-La directive de protection incendie "Prévention
-incendie – Sécurité dans les exploitations et sur les
-chantiers"
+La directive de protection incendie "Prévention incendie –
+Sécurité dans les exploitations et sur les chantiers"
 
 AEAI
-
-26.03.2003
 
 11-03f
 
-La directive de protection incendie "Matériaux et
-parties de construction – Classification"
+La directive de protection incendie "Matériaux et parties de
+construction – Classification"
 
 AEAI
-
-26.03.2003
 
 12-03f
 
-3
-4
-
-La directive de protection incendie "Utilisation de
-matériaux de construction combustibles"
+La directive de protection incendie "Utilisation de matériaux de
+construction combustibles"
 
 AEAI
-
-26.03.2003
 
 13-03f
 
 5
 
-La directive de protection incendie "Systèmes
-porteurs"
+La directive de protection incendie "Systèmes porteurs"
 
 AEAI
-
-26.03.2003
 
 14-03f
 
 6
 
-La directive de protection incendie "Distances de
-sécurité - Compartiments coupe feu"
+La directive de protection incendie "Distances de sécurité Compartiments coupe feu"
 
 AEAI
-
-26.03.2003
 
 15-03f
 
-7
-
-La directive de protection incendie "Voies
-d'évacuation et de sauvetage"
+La directive de protection incendie "Voies d'évacuation et de
+sauvetage"
 
 AEAI
-
-26.03.2003
 
 16-03f
 
-8
-
-La directive de protection incendie "Signalisation des
-voies d'évacuation - Eclairage de sécurité Alimentation de sécurité"
+La directive de protection incendie "Signalisation des voies
+d'évacuation - Eclairage de sécurité - Alimentation de
+sécurité"
 
 AEAI
-
-26.03.2003
 
 17-03f
 
 9
 
-La directive de protection incendie "Dispositifs
-d'extinction"
+La directive de protection incendie "Dispositifs d'extinction"
 
 AEAI
-
-26.03.2003
 
 18-03f
 
 10
 
-La directive de protection incendie "Installations
-sprinklers"
+La directive de protection incendie "Installations sprinklers"
 
 AEAI
-
-26.03.2003
 
 19-03f
 
 11
 
-La directive de protection incendie "Installations de
-détection incendie"
+La directive de protection incendie "Installations de détection
+incendie"
 
 AEAI
-
-26.03.2003
 
 20-03f
 
-12
-
-La directive de protection incendie "Installations de
-détection de gaz"
+La directive de protection incendie "Installations de détection
+de gaz"
 
 AEAI
-
-26.03.2003
 
 21-03f
 
-13
-
-La directive de protection incendie "Installations
-d'extraction de fumée et de chaleur"
+La directive de protection incendie "Installations d'extraction
+de fumée et de chaleur"
 
 AEAI
-
-08.04.2003
 
 22-03f
 
-14
-
-La directive de protection incendie "Installations de
-protection contre la foudre"
+La directive de protection incendie "Installations de protection
+contre la foudre"
 
 AEAI
-
-26.03.2003
 
 23-03f
 
 15
 
-La directive de protection incendie "Installations
-d'ascenseurs"
+La directive de protection incendie "Installations d'ascenseurs"
 
 AEAI
-
-26.03.2003
 
 24-03f
 
 16
 
-La directive de protection incendie "Installations
-thermiques"
+La directive de protection incendie "Installations thermiques"
 
 AEAI
-
-26.03.2003
 
 25-03f
 
 17
 
-La directive de protection incendie "Installations
-aérauliques"
+La directive de protection incendie "Installations aérauliques"
 
 AEAI
-
-26.03.2003
 
 26-03f
 
-10
-
-871.11
-
 18
 
-La directive de protection incendie "Matières
-dangereuses"
+La directive de protection incendie "Matières dangereuses"
 
 AEAI
-
-26.03.2003
 
 27-03f
 
 19
 
-La directive de protection incendie "Liquides
-inflammables"
+La directive de protection incendie "Liquides inflammables"
 
 AEAI
-
-26.03.2003
 
 28-03f
 
-20
+3
+4
 
-Le répertoire "Définitions - Liste de termes
-importants pour les mesures de protection incendie"
+7
+8
+
+12
+13
+14
+
+10
+
+871.11
+20
+21
+
+Le répertoire "Définitions - Liste de termes importants pour les
+mesures de protection incendie"
 
 AEAI
-
-06.08.2003
 
 40-03f
 
-AEAI
+Le répertoire "Autres dispositions - Liste des autres
+prescriptions à respecter en plus des prescriptions de
+protection incendie de l'AEAI"
 
-02.05.2006
+AEAI
 
 41-03f
 
-21
-
-Le répertoire "Autres dispositions - Liste des autres
-prescriptions à respecter en plus des prescriptions
-de protection incendie de l'AEAI"
-
 II. Protection contre les dangers naturels
 1. Actions sur les structures porteuses
-1.1 Nouveaux ouvrages
 22
 
-Bases pour l'élaboration des projets de structures
-porteuses
+L'ensemble des normes sur les structures porteuses
 
 SIA
 
-2003
-
-Norme 260
+Normes 260
+à 269
 
 23
-
-Actions sur les structures porteuses
-
-SIA
-
-2003
-
-Norme 261
-
-24
-
-Actions sur les structures porteuses – Spécifications
-complémentaires
-
-SIA
-
-2003
-
-Norme 261/1
-
-1.2 Ouvrages existants
-25
-
-Evaluation de la sécurité structurale des ouvrages
-existants
-
-SIA
-
-1994
-
-Norme 462
-
-26
 
 Sécurité des ouvrages et des installations
 
 SIA
 
-1998
-
 Norme 465
 
-27
+24
 
 Conservation des ouvrages
 
 SIA
 
-1997
-
 Norme 469
 
-28
+25
 
-Vérification de la
-bâtiments existants
+Vérification de la sécurité parasismique des bâtiments
+existants
 
 SIA
 
-2004
-
 Norme 2018
 
-sécurité
+2. Autres recommandations
+26
 
-parasismique
-
-des
-
-1.3 Autres recommandations
-29
-
-Recommandations "Protection des objets contre les
-dangers naturels gravitationnels"
+Recommandations "Protection des objets contre les dangers
+naturels gravitationnels"
 
 AEAI
 
-2005
+27
 
-30
-
-Recommandations "Protection des objets contre les
-dangers naturels météorologiques"
+Recommandations "Protection des objets contre les dangers
+naturels météorologiques"
 
 AEAI
 
-2008
-
-31
+28
 
 Répertoire suisse de la protection contre la grêle
 
 AEAI
 
-2008
-
-32
+29
 
 Evacuation des eaux des biens-fonds
 
-2003
-
 SN 592000
 
-2. Normes relatives aux produits de
-constructions
-33
+3. Normes relatives aux produits de constructions
+30
 
-Façades préfabriquées
+Façades
 
 SIA
-
-2008
 
 Norme 329
 
-34
+31
 
-Fenêtres
+Fenêtres et portes-fenêtres
 
 SIA
-
-1988
 
 Norme 331
 
-35
+32
 
-Protection des baies contre le soleil et les
-intempéries
+Protection contre le soleil et les intempéries
 
 SIA
 
-1988
-
 Norme 342
 
-36
+33
 
 Portes
 
 SIA
 
-1990
-
 Norme 343
 
-37
+34
 
 L'étanchéité des bâtiments
 
 SIA
 
-2007
-
 Norme 271
-
-11
-
-871.11
 
 AEAI : Association des établissements cantonaux d'assurance incendie
 SIA : Société suisse des ingénieurs et des architectes
 Les normes, directives et recommandations de l'AEAI peuvent être consultées sur le site
 http://bsvonline.vkf.ch ou auprès de l'ECA Jura.
 
-12
+11
 
 871.11
 
@@ -1059,7 +931,7 @@ Installations avec brûleur atmosphérique
 
 1 fois tous les 2 ans
 
-13
+12
 
 871.11
 
@@ -1085,7 +957,7 @@ Les fréquences de contrôle et de nettoyage
 doivent être fixées d'entente avec la direction de
 l'exploitation.
 
-14
+13
 
 871.11
 
@@ -1211,7 +1083,7 @@ Jusqu'à
 
 210
 
-15
+14
 
 871.11
 600.1
@@ -1339,7 +1211,7 @@ Majoration pour chaque tranche de 10 dm supplémentaire
 18
 4
 
-16
+15
 
 871.11
 Majoration pour chauffe-eau et bouilleur intégrés
@@ -1444,7 +1316,7 @@ mentionnées au chiffre 1)
 
 temps effectif
 
-17
+16
 
 871.11
 
@@ -1477,7 +1349,7 @@ Nettoyage avec des produits alcalins
 Les coûts supplémentaires ne doivent pas excéder env. 50 % des coûts du
 nettoyage mécanique, sans compter la taxe de base. Dans ces coûts sont compris
 le temps de travail supplémentaire et le matériel.
-III.
+III.8)
 
 Salaire horaire
 
@@ -1489,19 +1361,22 @@ Par minute
 
 Maîtres ramoneurs, employés
 
-Fr. 69.60
+Fr. 72.00
 
-Fr. 1.16
+Fr. 1.20
 
 Apprentis (uniquement pour le travail
 selon le temps effectif)
 
-Fr. 23.30
+Fr. 24.00
 
-Fr. 0.39
+Fr. 0.40
 
 Le présent salaire horaire est arrêté à l'indice des prix à la consommation (IPC) de
-décembre 2007 : 102.6 points (décembre 2005 = 100).
+septembre 2012 : 99.3 points (décembre 2010 = 100).
+Le Département indexe, par voie d'arrêté, le salaire horaire en fonction de l'indice
+des prix à la consommation chaque fois que celui-ci a varié de 3 % depuis la
+dernière adaptation.
 
 1)
 2)
@@ -1511,6 +1386,10 @@ décembre 2007 : 102.6 points (décembre 2005 = 100).
 
 6)
 
+7)
+
+8)
+
 RSJU 871.1
 RSJU 173.31
 RSJU 173.11
@@ -1519,5 +1398,13 @@ Cette recommandation peut être consultée ou commandée auprès de l'ECA Jura, 
 Saignelégier
 Nouvelle teneur selon le ch. XXIV de l'ordonnance du 29 mai 2012 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
+Nouvelle teneur de l'annexe selon le ch. I de l'ordonnance du 6 novembre 2012, en
+vigueur depuis le 1er janvier 2013
+Nouvelle teneur selon le ch. I de l'ordonnance du 6 novembre 2012, en vigueur depuis le
+1er janvier 2013
+
+17
+
+871.11
 
 18
