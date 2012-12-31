@@ -3,126 +3,50 @@ jurisdiction: "LU"
 number: "151"
 title: "Verordnung über die Gemeinden im Kanton Luzern"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/62078/de"
+version: "2013-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/151/versions/2701/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11731"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 151
-Verordnung
-über die Gemeinden im Kanton Luzern
-vom 13. Februar 2009* (Stand 1. Januar 2010)
+151
+
+Verordnung<br>über die Gemeinden im Kanton Luzern
+
+(GV)
+
+vom 13.02.2009 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 3 Absatz 4 des Gemeindegesetzes vom 4. Mai 2004 1,
+
+gestützt auf § 3 Absatz 4 des Gemeindegesetzes vom 4. Mai 2004[^1],
+
 auf Antrag des Justiz- und Sicherheitsdepartementes,
+
 beschliesst:
 
-I. 2
-Im Kanton Luzern bestehen folgende Gemeinden:
+###### § 1 \*
 
-* G 2009 53; Abkürzung GV
-1
-SRL Nr. 150
-2
-Fassung gemäss Änderung vom 15. Dezember 2009, in Kraft seit dem 1. Januar 2010 (G 2009 460).
+<sup>1</sup> Im Kanton Luzern bestehen folgende Gemeinden: Adligenswil, Alberswil, Aesch, Altbüron, Altishofen, Altwis, Ballwil, Beromünster, Buchrain, Büron, Buttisholz, Dagmersellen, Dierikon, Doppleschwand, Ebersecken, Ebikon, Egolzwil, Eich, Emmen, Entlebuch, Ermensee, Eschenbach, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Gisikon, Greppen, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Knutwil, Kriens, Luthern, Luzern, Malters, Mauensee, Meggen, Meierskappel, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Rain, Reiden, Rickenbach, Roggliswil, Römerswil, Romoos, Root, Rothenburg, Ruswil, Schenkon, Schlierbach, Schongau, Schötz, Schüpfheim, Schwarzenberg, Sempach, Sursee, Triengen, Udligenswil, Ufhusen, Vitznau, Wauwil, Weggis, Werthenstein, Wikon, Willisau, Wolhusen, Zell.
 
-2
-Adligenswil
-Alberswil
-Aesch
-Altbüron
-Altishofen
-Altwis
-Ballwil
-Beromünster
-Buchrain
-Büron
-Buttisholz
-Dagmersellen
-Dierikon
-Doppleschwand
-Ebersecken
-Ebikon
-Egolzwil
-Eich
-Emmen
-Entlebuch
-Ermensee
-Eschenbach
-Escholzmatt
-Ettiswil
-Fischbach
-Flühli
-Gettnau
-Geuensee
-Gisikon
+###### § 2
 
-Nr. 151
-Greppen
-Grossdietwil
-Grosswangen
-Hasle
-Hergiswil
-Hildisrieden
-Hitzkirch
-Hochdorf
-Hohenrain
-Honau
-Horw
-Inwil
-Knutwil
-Kriens
-Luthern
-Luzern
-Malters
-Marbach
-Mauensee
-Meggen
-Meierskappel
-Menznau
-Nebikon
-Neudorf
-Neuenkirch
-Nottwil
-Oberkirch
-Ohmstal
-Pfaffnau
+<sup>1</sup> Die Verordnung tritt am 1. März 2009 in Kraft. Sie ist zu veröffentlichen.
 
-Pfeffikon
-Rain
-Reiden
-Rickenbach
-Roggliswil
-Römerswil
-Romoos
-Root
-Rothenburg
-Ruswil
-Schenkon
-Schlierbach
-Schongau
-Schötz
-Schüpfheim
-Schwarzenberg
-Sempach
-Sursee
-Triengen
-Udligenswil
-Ufhusen
-Vitznau
-Wauwil
-Weggis
-Werthenstein
-Wikon
-Willisau
-Wolhusen
-Zell
+G 2009 53
 
-II.
-Die Verordnung tritt am 1. März 2009 in Kraft. Sie ist zu veröffentlichen.
-Luzern, 13. Februar 2009
-Im Namen des Regierungsrates
-Der Präsident: Max Pfister
-Der Staatsschreiber: Markus Hodel
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 13.02.2009 | 01.03.2009 | Erstfassung | G 2009 53 |
+| § 1 | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 13.02.2009 | 01.03.2009 | Erlass | Erstfassung | G 2009 53 |
+| 04.12.2012 | 01.01.2013 | § 1 | geändert | G 2012 349 |
+
+[^1]: SRL Nr. 150
