@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2012-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20120323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20120323-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Zimbabwe
 
 946.209.2
 
-du 19 mars 2002 (Etat le 23 mars 2012)
+du 19 mars 2002 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -167,7 +167,7 @@ La présente ordonnance entre en vigueur le 20 mars 2002.
 
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3976).
-Abrogés par le ch. I de l’O du 30 oct. 2002 (RO 2002 3976).
+Abrogés par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3976).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3976).
 
@@ -233,7 +233,7 @@ c) nitroglycol,
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 1er avril 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 1er avril 2009, en vigueur depuis le
 15 avril 2009 (RO 2009 1523).
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch
@@ -446,7 +446,7 @@ de la réforme agraire
 au cabinet du président), née le
 25.2.1968
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 21 mars 2012, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 21 mars 2012, en vigueur depuis le
 23 mars 2012 (RO 2012 1529).
 
 7
