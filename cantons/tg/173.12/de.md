@@ -3,107 +3,79 @@ jurisdiction: "TG"
 number: "173.12"
 title: "Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/92906/de"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/173.12/versions/542/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18520"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.12
 
-Verordnung des Obergerichts über die personelle
-Organisation der Bezirksgerichte
-vom 18. Februar 2010
+Verordnung des Obergerichts über die personelle Organisation der Bezirksgerichte
 
-§ 1
-Es sind zu wählen:
-– für die Bezirksgerichte Arbon und Frauenfeld:
-Präsidentin oder Präsident, drei weitere Berufsrichterinnen oder
-Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder;
-– für die Bezirksgerichte Kreuzlingen, Münchwilen und Weinfelden:
-Präsidentin oder Präsident, zwei weitere Berufsrichterinnen oder
-Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder.
-§ 2
-Der gesamte Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter
-einschliesslich Präsidium beträgt:
-– für das Bezirksgericht Arbon
-320 %;
-– für das Bezirksgericht Frauenfeld
-380 %;
-– für das Bezirksgericht Kreuzlingen
-280 %;
-– für das Bezirksgericht Münchwilen
-260 %;
-– für das Bezirksgericht Weinfelden
-300 %.
-§ 3
-Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte sind mindestens zu 50 % und höchstens zu 100 % tätig.
-2
-Der Beschäftigungsgrad des Präsidiums und des Vizepräsidiums eines
-Bezirksgerichts muss mindestens 80 % betragen.
-1
+vom 18.02.2010 (Stand 01.01.2013)
 
-1/2011
+###### § 1 Zahl der Richterinnen und Richter
 
-Zahl der
-Richterinnen und
-Richter
+<sup>1</sup> Es sind zu wählen:
 
-Gesamter
-Beschäftigungsgrad der Berufsrichterinnen und
-Berufsrichter
+- 1. für die Bezirksgerichte Arbon und Frauenfeld: Präsidentin oder Präsident, drei weitere Berufsrichterinnen oder Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder;
+- 2. für die Bezirksgerichte Kreuzlingen, Münchwilen und Weinfelden: Präsidentin oder Präsident, zwei weitere Berufsrichterinnen oder Berufsrichter, vier nebenamtliche Mitglieder und drei Ersatzmitglieder.
 
-Voll- und Teilamt
+###### § 2 Gesamter Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter
 
-1
+<sup>1</sup> Der gesamte Beschäftigungsgrad der Berufsrichterinnen und Berufsrichter einschliesslich Präsidium beträgt:
 
-173.12
+- 1. für das Bezirksgericht Arbon:
+- 2. für das Bezirksgericht Frauenfeld:
+- 3. für das Bezirksgericht Kreuzlingen:
+- 4. für das Bezirksgericht Münchwilen:
+- 5. für das Bezirksgericht Weinfelden:
 
-Beschäftigungsgrad der
-einzelnen Berufsrichterinnen und
-Berufsrichter
+###### § 3 Voll- und Teilamt
 
-Gesamtpensum
-der Gerichtsschreiberinnen
-und Gerichtsschreiber
+<sup>1</sup> Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte sind mindestens zu 50 % und höchstens zu 100 % tätig.
 
-Inkrafttreten
+<sup>2</sup> Der Beschäftigungsgrad des Präsidiums und des Vizepräsidiums eines Bezirksgerichts muss mindestens 80 % betragen.
 
-2
+###### § 4 Beschäftigungsgrad der einzelnen Berufsrichterinnen und Berufsrichter
 
-Personelle Organisation der Bezirksgerichte - V des Obergerichtes
+<sup>1</sup> Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte legen ihr Pensum im Rahmen von § 2 in gegenseitiger Absprache fest. Kommt keine Einigung zustande, entscheidet das Obergericht.
 
-§ 4
-Die Berufsrichterinnen und Berufsrichter der Bezirksgerichte legen ihr
-Pensum im Rahmen von § 2 in gegenseitiger Absprache fest. Kommt
-keine Einigung zustande, entscheidet das Obergericht.
-2
-Liegt das gesamte von den Berufsrichterinnen und Berufsrichtern eines
-Bezirksgerichts festgelegte Pensum zu tief, um die Aufgabenerfüllung des
-Gerichts zu gewährleisten, kann das Obergericht bei geringen Differenzen
-das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber
-dieses Bezirksgerichts erhöhen; andernfalls ordnet es Nachwahlen an.
-1
+<sup>2</sup> Liegt das gesamte von den Berufsrichterinnen und Berufsrichtern eines Bezirksgerichts festgelegte Pensum zu tief, um die Aufgabenerfüllung des Gerichts zu gewährleisten, kann das Obergericht bei geringen Differenzen das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber dieses Bezirksgerichts erhöhen; andernfalls ordnet es Nachwahlen an.
 
-§ 5
-1
-Das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber
-des Bezirksgerichts beträgt:
-– für das Bezirksgericht Arbon
-240 %;
-– für das Bezirksgericht Frauenfeld
-290 %;
-– für das Bezirksgericht Kreuzlingen
-220 %;
-– für das Bezirksgericht Münchwilen
-200 %;
-– für das Bezirksgericht Weinfelden
-230 %.
-2
-Der Beschäftigungsgrad der einzelnen Gerichtsschreiberinnen und Gerichtsschreiber wird vom Bezirksgericht festgelegt.
-3
-Der Einsatz von ausserordentlichen Gerichtsschreiberinnen und Gerichtsschreibern bleibt vorbehalten.
-§ 6
-Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
+###### § 5 Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber
 
-1/2011
+<sup>1</sup> Das Gesamtpensum der Gerichtsschreiberinnen und Gerichtsschreiber des Bezirksgerichts beträgt:
+
+- 1. für das Bezirksgericht Arbon:
+- 2. für das Bezirksgericht Frauenfeld:
+- 3. für das Bezirksgericht Kreuzlingen:
+- 4. für das Bezirksgericht Münchwilen:
+- 5. für das Bezirksgericht Weinfelden:
+
+<sup>2</sup> Der Beschäftigungsgrad der einzelnen Gerichtsschreiberinnen und Gerichtsschreiber wird vom Bezirksgericht festgelegt.
+
+<sup>3</sup> Der Einsatz von ausserordentlichen Gerichtsschreiberinnen und Gerichtsschreibern bleibt vorbehalten.
+
+###### § 5a \* Gesamtpensum des Kanzleipersonals
+
+<sup>1</sup> Das gesamte Pensum des Kanzleipersonals des Bezirksgerichts einschliesslich des Weibeldienstes darf das Anderthalbfache des Ansatzes gemäss § 2 nicht überschreiten. Das Obergerichtspräsidium kann Ausnahmen bewilligen.
+
+###### § 5b \* Besoldung der Gerichtsschreiberinnen und Gerichtsschreiber
+
+<sup>1</sup> Das Obergerichtspräsidium erlässt nach Absprache mit dem Departement für Justiz und Sicherheit sowie dem Personalamt Richtlinien für die besoldungstechnische Einreihung der Gerichtsschreiberinnen und Gerichtsschreiber der Bezirksgerichte.
+
+###### § 6 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
+
+ABl. 9/2010
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 18.02.2010 | 01.01.2011 | Erstfassung | ABl. 9/2010 |
+| § 5a | 22.10.2012 | 01.01.2013 | eingefügt | 45/2012 |
+| § 5b | 22.10.2012 | 01.01.2013 | eingefügt | 45/2012 |
