@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "721.000"
 title: "Wasserbaugesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5236/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1408"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 1
 
 721.000
@@ -40,8 +40,7 @@ Sachwerten vor schädlichen Auswirkungen des Wassers, insbesondere vor Überschw
 3
 
 Der Hochwasserschutz erfolgt in erster Linie durch einen sachgerechten Unterhalt
-der Gewässer und durch raumplanerische Massnahmen. Sind bauliche Schutzmassnahmen in oder an Gewässern erforderlich, sind diese unter Wahrung oder
-Wiederherstellung möglichst naturnaher Verhältnisse vorzunehmen.
+der Gewässer und durch raumplanerische Massnahmen. Sind bauliche Schutzmassnahmen in oder an Gewässern erforderlich, sind diese unter Wahrung oder Wiederherstellung möglichst naturnaher Verhältnisse vorzunehmen.
 Art. 23
 1
 
@@ -58,13 +57,13 @@ fliessenden oder stehenden Gewässer, auch wenn sie eingedolt sind und wenn sie
 gemäss Gewässerschutzgesetzgebung nicht als Meteorwasserkanäle bezeichnet
 sind.
 
-1 Mit Revisionen vom 25. April 2004, 24. April 2005 und 26. April 2009.
+1 Mit Revisionen vom 25. April 2004, 24. April 2005, 26. April 2009 und 29. April 2012.
 2 Titel und Ingress abgeändert durch LdsgB vom 25. April 2004.
 3 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
 Geltungsbereich
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 721.000
 
@@ -99,9 +98,7 @@ Schutzziele, welche von der Standeskommission erlassen werden.
 
 Massnahmen zum Schutz vor Hochwasser sind auf diese Schutzziele auszurichten.
 Art. 6
-
-Gefahrenkataster
-und -karte
+Gefahrenkataster und -karte
 
 1
 
@@ -127,11 +124,10 @@ Baubewilligungen zu berücksichtigen.
 
 Die Bezirke und die Feuerschaugemeinde Appenzell berücksichtigen in ihren Nutzungsplänen die Gefahrengebiete durch die Ausscheidung überlagerter Gefahrenzonen. In diesen Zonen muss die Nutzung dem vorhandenen Gefahrenpotential
 angepasst sein.
-
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 1 Abgeändert (Abs. 3) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 3
 
 721.000
@@ -161,7 +157,7 @@ Gewässerbaulinien
 
 2
 
-Baulinien im Sinne von Abs. 1 dieses Artikels gehen allen anderen Abstandsvorschriften vor. Art. 34 des Baugesetzes vom 28. April 1985 (BauG) ist sinngemäss
+Baulinien im Sinne von Abs. 1 dieses Artikels gehen allen anderen Abstandsvorschriften vor. Art. 51 des Baugesetzes vom 29. April 2012 (BauG) ist sinngemäss
 anwendbar.
 3
 
@@ -179,34 +175,36 @@ Der Unterhalt umfasst insbesondere das Schneiden des Uferbewuchses, welcher
 das Durchflussprofil einengt, die Entfernung von Wildholz und Auflandungen, die
 Leerung von Geschiebesammlern und die Behebung von kleineren Schäden an den
 Verbauungswerken.
-
-Begriffe
-a) Gewässerunterhalt
-
 3
 
 Bei Unterhaltsarbeiten sind die regionalen und überregionalen Anliegen des Naturund Landschaftsschutzes, des Gewässerschutzes, der Fischerei und des Waldes
 angemessen zu berücksichtigen.
-Art. 11
-1
 
-Zum Gewässerbau gehören alle über den Unterhalt hinausgehenden Arbeiten, insbesondere alle baulichen Massnahmen zur Sicherung der Sohle und der Ufer sowie
-für den Geschieberückhalt.
-1 Abgeändert (Abs. 2 und 3) durch LdsgB vom 25. April 2004.
+1 Abgeändert (Abs. 2 und 3) durch LdsgB vom 25. April 2004. Abgeändert (Abs. 2) durch Baugesetz
+vom 29. April 2012 (Inkrafttreten: 1. Januar 2013).
 
-b) Gewässerbau
+Begriffe
+a) Gewässerunterhalt
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 721.000
 
 4
 
+Art. 11
+b) Gewässerbau
+
+1
+
+Zum Gewässerbau gehören alle über den Unterhalt hinausgehenden Arbeiten,
+insbesondere alle baulichen Massnahmen zur Sicherung der Sohle und der Ufer
+sowie für den Geschieberückhalt.
 2
 
-Unter den Begriff Gewässerbau fallen auch Wiederherstellungsarbeiten an Schutzanlagen, die trotz sorgfältigem Unterhalt durch Naturereignisse zerstört worden
-sind, die Erneuerung, die Offenlegung oder der Ersatz von Eindolungen, die Entwässerung von Rutschgebieten, die Aufforstung und Neubepflanzung von Hängen
-und Böschungen im Bereiche von Gewässern sowie die Wiederherstellung naturnaher Verhältnisse bei wasserbaulich belasteten Gewässern.
+Unter den Begriff Gewässerbau fallen auch Wiederherstellungsarbeiten an
+Schutzanlagen, die trotz sorgfältigem Unterhalt durch Naturereignisse zerstört worden sind, die Erneuerung, die Offenlegung oder der Ersatz von Eindolungen, die
+Entwässerung von Rutschgebieten, die Aufforstung und Neubepflanzung von Hängen und Böschungen im Bereiche von Gewässern sowie die Wiederherstellung naturnaher Verhältnisse bei wasserbaulich belasteten Gewässern.
 3
 
 Beim Gewässerbau sind die Anliegen gemäss Art. 10 Abs. 3 dieses Gesetzes zu
@@ -252,20 +250,19 @@ a) Zuständigkeit
 
 1
 
-Die Ausarbeitung eines Gewässerbauprojektes und dessen Ausführung sind Sache
-des Departementes.
-2
-
-Mit Zustimmung des Departementes können Ausarbeitung und Ausführung von
-Gewässerbauprojekten auch von den Baupflichtigen gemäss Art. 12 dieses Gesetzes übernommen werden.
+Die Ausarbeitung eines Gewässerbauprojektes und dessen Ausführung sind Sache des Departementes.
 
 1 Abgeändert (Abs. 2) durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 5
 
 721.000
 
+2
+
+Mit Zustimmung des Departementes können Ausarbeitung und Ausführung von
+Gewässerbauprojekten auch von den Baupflichtigen gemäss Art. 12 dieses Gesetzes übernommen werden.
 Art. 16
 Das Projekt wird vom Departement gleichzeitig mit einem allfälligen Perimeterplan
 während 30 Tagen öffentlich aufgelegt. Die betroffenen Grundeigentümer sind von
@@ -307,13 +304,12 @@ b) Gewässerbau
 
 Art. 21
 Bei Hochwasserkatastrophen kann die Standeskommission ausserordentliche Beiträge gewähren, um die sofortige Einleitung sichernder Massnahmen und den unverzüglichen Beginn der Wiederinstandstellungsarbeiten zu erleichtern.
-
 1 Neue Fassung durch LdsgB vom 25. April 2004.
 2 Abgeändert (Abs. 1) durch LdsgB vom 25. April 2004.
 
 c) Ausserordentliche Beiträge
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 721.000
 
@@ -325,9 +321,9 @@ a) Grundsatz
 
 1
 
-Die nach Abzug allfälliger Beiträge von Bund und Kanton verbleibenden Kosten des
-Gewässerbaus werden im Perimeterverfahren auf die Baupflichtigen verteilt, wenn
-sich die Beteiligten über die Kostenaufteilung nicht anders einigen können.
+Die nach Abzug allfälliger Beiträge von Bund und Kanton verbleibenden Kosten
+des Gewässerbaus werden im Perimeterverfahren auf die Baupflichtigen verteilt,
+wenn sich die Beteiligten über die Kostenaufteilung nicht anders einigen können.
 2
 
 Das Perimeterverfahren wird in der Verordnung geregelt.
@@ -336,7 +332,8 @@ Art. 23
 b) Anmerkung
 im Grundbuch
 
-Die Perimeterpflicht der einzelnen Grundstücke wird im Grundbuch angemerkt, ebenso allfällige Änderungen aufgrund einer Nachführung eines Perimeterplanes.
+Die Perimeterpflicht der einzelnen Grundstücke wird im Grundbuch angemerkt,
+ebenso allfällige Änderungen aufgrund einer Nachführung eines Perimeterplanes.
 Art. 24
 
 c) Unterhaltsperimeter
@@ -350,8 +347,7 @@ Eingriffe
 
 1
 
-Verrichtungen und Vorkehrungen, welche die Benützung der öffentlichen Gewässer
-oder die Zugänglichkeit der Ufer gefährden oder beeinträchtigen, sind verboten.
+Verrichtungen und Vorkehrungen, welche die Benützung der öffentlichen Gewässer oder die Zugänglichkeit der Ufer gefährden oder beeinträchtigen, sind verboten.
 2
 
 Der freie Abfluss eines öffentlichen Gewässers darf nicht durch Bauten, Anlagen,
@@ -380,7 +376,7 @@ der Entnahmemenge eine angemessene Gebühr erhoben werden kann.
 
 1 Abgeändert durch LdsgB vom 25. April 2004.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 7
 
 721.000
@@ -398,8 +394,7 @@ Eindolungen
 
 2
 
-Das Departement kann unter Abwägung der öffentlichen Interessen, wie Natur- und
-Landschaftsschutz, Gewässerschutz, Fischerei und Wald, Ausnahmen bewilligen.
+Das Departement kann unter Abwägung der öffentlichen Interessen, wie Naturund Landschaftsschutz, Gewässerschutz, Fischerei und Wald, Ausnahmen bewilligen.
 3
 
 Die Erneuerung und der Ersatz bestehender Eindolungen bedürfen einer Bewilligung des Departementes.
@@ -424,8 +419,9 @@ Grundpfandrecht
 Art. 311
 1
 
-Widerhandlungen gegen Vorschriften der kantonalen Wasserbaugesetzgebung und
-der gestützt darauf erlassenen Verfügungen werden mit Busse bestraft. Das Strafverfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung.
+Widerhandlungen gegen Vorschriften der kantonalen Wasserbaugesetzgebung
+und der gestützt darauf erlassenen Verfügungen werden mit Busse bestraft. Das
+Strafverfahren richtet sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung.
 2
 
 Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektivoder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für diese gehandelt haben
@@ -437,7 +433,7 @@ oder hätten handeln sollen, für Bussen und Kosten jedoch unter solidarischer M
 
 Strafbestimmungen
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2013
 
 721.000
 
@@ -448,9 +444,8 @@ Ersatzvornahme
 
 1
 
-Wird eine gestützt auf die eidgenössische oder kantonale Wasserbaugesetzgebung
-erlassene Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen
-Massnahmen auf Kosten des Pflichtigen ergreifen oder von einem Dritten durchführen lassen.
+Wird eine gestützt auf die eidgenössische oder kantonale Wasserbaugesetzgebung erlassene Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen Massnahmen auf Kosten des Pflichtigen ergreifen oder von einem Dritten
+durchführen lassen.
 2
 
 Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter Ansetzung
