@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/95801/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/95804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "pdf"
 ---
@@ -1529,9 +1529,10 @@ anerkannten
 sozialpädagogischen Einrichtungen
 1
 Der Staat beteiligt sich an den Betriebskosten mit einer Betriebssubvention,
-welche höchstens 65 Prozent der anerkannten Betriebskosten betragen darf.
+welche höchstens 75 Prozent der anerkannten Betriebskosten betragen darf.
 Die Subventionierung stützt sich auf die Anzahl Tage der platzierten und im
-Wallis wohnhaften Kinder.
+Wallis wohnhaften Kinder. Diese Betriebssubvention kann nicht 100 Prozent
+der Kosten der anerkannten Leistungen überschreiten. 5
 2
 Für die Berechnung des Subventionsbetrages wird die Kapazität der
 Selbstfinanzierung der Einrichtung mitberücksichtigt.
@@ -1627,6 +1628,222 @@ Das Departement kann jederzeit von seinem Einsichtsrecht in den Betrieb,
 die Geschäftsbücher, die Belege und die Akten der begünstigten Einrichtung
 Gebrauch machen.
 
+850.400
+- 27 -
+
+7. Abschnitt:
+
+Freiheitsbeschränkende Massnahme für
+Minderjährige und Bedingungen bezüglich
+Einrichtung geschlossener Zimmer (47bis,
+47ter, 47quater)
+
+Art. 98a 5 Ziele und Grundsätze der freiheitsbeschränkenden Massnahmen
+1
+
+Als freiheitsbeschränkende Massnahmen gelten disziplinarische Sanktionen,
+Sicherheitsmassnahmen sowie Zwangsmittel.
+2
+Ziel einer disziplinarischen Sanktion ist, die Ordnung in der Einrichtung
+aufrechtzuerhalten, das Verantwortungsbewusstsein der Minderjährigen zu
+stärken und diese zugunsten einer verbesserten Integration in der Einrichtung
+und der Öffentlichkeit zu beeinflussen.
+3
+Sicherheitsmassnahmen und Zwangsmittel dienen dem Schutz der
+Minderjährigen sowie des Personals der Einrichtungen und der Gemeinschaft.
+4
+Freiheitsbeschränkende Massnahmen dürfen nur dann angewendet werden,
+wenn das Ziel mit anderen Mitteln nicht erreicht werden kann.
+5
+Der Einsatz von freiheitsbeschränkenden Massnahmen darf den
+Minderjährigen Menschen nicht gefährden.
+6
+Der Minderjährige kann seinen gesetzlichen Vertreter über die
+freiheitsbeschränkende Massnahme informieren, sobald diese ausgesprochen
+wurde.
+7
+Das Personal der Einrichtung wird für die Umsetzung von
+freiheitsbeschränkenden Massnahmen ausgebildet und sensibilisiert.
+8
+Sicherheitsmassnahmen und Zwangsmittel können gegen jeden in einer
+Einrichtung platzierten Minderjährigen ausgesprochen werden, sofern dies im
+Konzept der Einrichtung vorgesehen ist.
+9
+Bei der Anwendung von Sicherheitsmassnahmen oder Zwangsmittel wird der
+Entwicklungsstand und die Persönlichkeit des Minderjährigen berücksichtigt.
+10
+Sobald der Grund für den Einsatz von Zwangsmitteln und/oder
+Sicherheitsmassnahmen nicht mehr besteht, werden diese unmittelbar beendet.
+Art. 98b 5 Disziplinartatbestände
+1
+
+Disziplinarische Sanktionen können Minderjährigen auferlegt werden, die
+schuldhaft einer Vorschrift, welche das Zusammenleben in der Einrichtung
+regelt, oder einer Anordnungen der Direktion, des Personals der Einrichtung
+oder der einweisenden Behörde zuwiderhandeln.
+2
+Als Disziplinartatbestände gelten:
+a) körperliche, sexuelle oder verbale Gewalt gegenüber dem Personal,
+anderen Bewohnern oder Drittpersonen, die in der Einrichtung zugegen
+sind;
+b) der Handel, Besitz und Konsum von Alkohol oder Betäubungsmitteln
+sowie der Missbrauch von Medikamenten;
+c) das Weglaufen oder jegliche diesbezügliche Vorbereitung;
+d) rechtswidrige Eingriffe in fremde Vermögenswerte;
+e) Störung des Erziehungsprogramms, der Arbeit oder der Kurse;
+
+850.400
+- 28 f) die missbräuchliche Nutzung von elektronischen Kommunikationsgeräten
+oder Unterhaltungselektronik, Software und Hardware;
+g) der Besitz von unerlaubten Gegenständen;
+h) jede andere Handlung, die vom Strafgesetz geahndet wird.
+3
+Die Einrichtungen können weitere Disziplinartatbestände in ihrem
+Reglement vorsehen, das von der zuständigen Aufsichtsbehörde genehmigt
+wird.
+4
+Versuch, Gehilfenschaft und Anstiftung zu Disziplinarverstössen können
+ebenfalls bestraft werden.
+5
+Die strafrechtliche Verfolgung bleibt vorbehalten.
+Art. 98c 5 Disziplinarische Sanktionen
+1
+
+Disziplinarische Sanktionen sind:
+a) der Verweis;
+b) die schriftliche Verwarnung;
+c) die Reduktion des Taschengeldes;
+d) die Einschränkung der Teilnahme an Freizeitveranstaltungen;
+e) der Entzug oder die Einschränkung des Urlaubsrechts;
+f) der Entzug oder die Einschränkung des Besitzes von elektronischen
+Kommunikationsgeräten oder Unterhaltungselektronik, Software und
+elektronischen Speichermedien;
+g) das Einschliessen im Zimmer;
+h) die Platzierung in einem geschlossenen Zimmer;
+i) die disziplinarischen Massnahmen ausserhalb der Einrichtung.
+2
+Beim Zimmereinschluss verbringt der Minderjährige die Ruhe- und Freizeit
+in seinem Zimmer.
+3
+Während dem Zimmereinschluss wird der Minderjährige von seinem
+Erzieher betreut.
+4
+Die bei den Buchstaben c, d, e und f vorgesehenen Sanktionen dürfen
+höchstens bis zu 15 Tagen dauern; die Sanktionen unter g und h höchstens
+sieben Tage.
+5
+Die Sanktion unter dem Buchstaben h darf nur in der Einrichtung La
+Fontanelle angewendet werden.
+6
+Die disziplinarischen Massnahmen ausserhalb der Institution müssen vorab
+von der zuständigen Behörde bewilligt werden.
+7
+Die disziplinarischen Sanktionen bei den Buchstaben g und h dürfen nicht
+kombiniert werden.
+Art. 98d 5 Zuständiges Organ und Ausmass der Sanktion
+1
+
+Die disziplinarischen Sanktionen werden durch die Leitung der Institution
+schriftlich verfügt; diese sorgt dafür, dass dem Empfänger deren Sinn erläutert
+wird.
+2
+Richtet sich die Widerhandlung gegen die Direktion, werden die
+disziplinarischen Sanktionen von der zuständigen Aufsichtsbehörde
+ausgesprochen.
+
+850.400
+- 29 Sofern keine Gefahr weiterbesteht, wird dem Minderjährigen vor dem Erlass
+der disziplinarischen Sanktion schriftlich oder mündlich das rechtliche Gehör
+gewährt.
+4
+Bei der Festlegung der disziplinarischen Sanktion werden insbesondere die
+Schwere des Verschuldens oder der Verletzung bzw. die Gefährdung der
+Ordnung und der Sicherheit in der Einrichtung berücksichtigt.
+5
+Ebenfalls berücksichtigt werden die persönliche Situation des
+Minderjährigen und die Auswirkung der Sanktion auf seine Entwicklung.
+6
+Versuch, Anstiftung und Gehilfenschaft können sanktioniert werden.
+3
+
+Art. 98e 5 Bestimmungen bezüglich die Schaffung eines geschlossenen
+Zimmers
+1
+Das geschlossene Zimmer muss mit einer ausreichenden Frischluftzufuhr
+versehen werden und Tageslicht einlassen. Es stehen angemessene sanitäre
+Einrichtungen zur Verfügung.
+2
+In seiner Anordnung unterscheidet es sich nicht von einem normalen
+Zimmer. Das geschlossene Zimmer muss mit einer Gegensprechanlage
+ausgerüstet sein, die während 24 Stunden in Betrieb ist.
+3
+Zudem sind bei der Schaffung eines solchen Zimmers die vom Bundesamt
+für Justiz erlassenen Normen einzuhalten.
+Art. 98f 5 Bedingungen für die Benutzung eines geschlossenen Zimmers
+1
+
+Institutionen, die ein geschlossenes Zimmer nutzen, haben dies vorab
+ausdrücklich in ihrem Konzept vorzusehen. Diese Massnahme darf nur bei
+Kindern angewandt werden, die ihr 15. Lebensjahr abgeschlossen haben.
+2
+Bevor ein Minderjähriger in einem geschlossenen Zimmer platziert werden
+kann, ist eine ärztliche und/oder psychologische Meinung einzuholen.
+3
+Der Minderjährige, der im geschlossenen Zimmer platziert ist, nimmt nicht
+am gemeinschaftlichen Leben teil. Er hat Anspruch auf einen täglichen,
+einstündigen Aufenthalt an der frischen Luft unter Aufsicht.
+4
+Der Minderjährige wird weiterhin von seinem Erzieher betreut und arbeitet
+mit ihm zusammen an einer persönlichen Reflexion. Diese Reflexion dient
+insbesondere als Vorbereitung für das Verlassen des geschlossenen Zimmers
+bzw. als Vorbereitung auf die Rückkehr des Minderjährigen in seine Gruppe.
+Art. 98g 5 Sicherheitsmassnahmen
+1
+
+Die Direktion der Institution oder das von ihr bezeichnete Personal kann
+folgende Massnahmen anordnen:
+a) die Kontrolle von persönlichen Gegenständen und des Zimmers; diese
+findet grundsätzlich in Anwesenheit des Minderjährigen statt;
+b) oberflächliche Leibesvisitation, wobei die Bekleidung belassen wird;
+c) oberflächliche Leibesvisitation, wobei sich die untersuchte Person der
+Bekleidung entledigt, sofern es die Umstände erfordern;
+d) invasive Leibesvisitation;
+e) körperliche Untersuchungen (Atem, Blut, Urin, usw.).
+
+850.400
+- 30 Die oberflächliche Leibesvisitation mit Bekleidung wird durch eine Person
+gleichen Geschlechts durchgeführt.
+3
+Die oberflächliche Leibesvisitation ohne Bekleidung wird durch eine Person
+gleichen Geschlechts und unter Beizug einer Drittperson gleichen Geschlechts
+durchgeführt.
+4
+Die invasive Leibesvisitation kann nicht vom Personal der Einrichtung
+durchgeführt werden, sondern ist an medizinisches und/oder dazu
+ausgebildetes Personal zu delegieren.
+2
+
+Art. 98h 5 Zwangsmittel
+Die Direktion der Institution oder das von ihr bezeichnete Personal können bei
+unmittelbarer Gefahr für den Minderjährigen, für Dritte oder Sachen sowie bei
+Weglaufen oder einem entsprechenden Versuch körperliche Zwangsmittel
+einsetzen, sofern keine andere Möglichkeit besteht, die Gefährdung
+abzuwenden.
+Art. 98i 5 Gütliche Einigung
+1
+
+Bei Beschwerden gegen eine Verfügung über freiheitsbeschränkende
+Massnahmen entscheidet das Departement. Das Departement kann die
+zuständige Dienststelle beauftragen, zu versuchen, eine gütliche Einigung zu
+erzielen.
+2
+Die Einrichtung hat Stellung zu nehmen. Der Minderjährige muss angehört
+werden.
+3
+Kann innerhalb von 30 Tagen nach Eingang der Beschwerde keine gütliche
+Einigung getroffen werden, nimmt das Verfahren im Sinne der Verfügung
+seinen Lauf.
+
 10. Kapitel: Heilpädagogische Frühberatung (Art. 51ff JG)
 Art. 99
 1
@@ -1634,14 +1851,12 @@ Die heilpädagogische Frühberatung bietet dem Kind, welches in der
 Entwicklung gefährdet, gestört oder behindert ist, pädagogisch-therapeutische
 Leistungen zu Hause an, dies seit seiner Geburt und bis zu seiner Integration
 in eine angepasste Schulstruktur.
-
-850.400
-- 27 Sie beinhaltet ebenfalls die Beratung und Unterstützung der Eltern sowie der
+2
+Sie beinhaltet ebenfalls die Beratung und Unterstützung der Eltern sowie der
 Personen, die mit der Erziehung dieses Kindes betraut sind.
 3
 Ihr Hauptziel verfolgt die Ermöglichung und/oder Erleichterung der
 schulischen Integration des Kindes.
-2
 
 1. Abschnitt:
 
@@ -1654,10 +1869,13 @@ Kantonsgebiet sicher.
 2
 Die Amtsstelle, welche zur Erbringung der heilpädagogischen Frühberatung
 beauftragt ist, ist das Amt für heilpädagogische Frühberatung (AHF).
-3
-Das Departement kann eine Vereinbarung oder einen Leistungsvertrag mit
+
+850.400
+- 31 Das Departement kann eine Vereinbarung oder einen Leistungsvertrag mit
 einem privaten Verein abschliessen, welcher befähigt ist, diese Art von
 Leistungen zu erbringen.
+3
+
 Art. 101 Ausbildung
 1
 Um Leistungen der heilpädagogischen Frühberatung erbringen zu können,
@@ -1694,9 +1912,7 @@ Die Fachleute, die im Rahmen eines privaten Vereins der Berufsausübung
 nachgehen, sind an eine absolute Diskretion bezüglich der Informationen
 gehalten, welche sie in Ausübung ihrer Funktion erfahren. Diese Pflicht
 besteht auch nach Abschluss ihrer Berufstätigkeit.
-
-850.400
-- 28 Art. 105 Meldepflicht
+Art. 105 Meldepflicht
 1
 Wenn ein Mitarbeiter Kenntnis von einer Situation, welche die Entwicklung
 eines Kindes gefährdet, erlangt, und nicht selber Abhilfe schaffen kann, hat er
@@ -1713,8 +1929,11 @@ Kindsmisshandlung), hat er die Pflicht, sich an den Dienstchef oder an seinen
 Vorgesetzen zu wenden, wenn die Fachperson im Rahmen eines Privatvereins
 tätig ist, gegebenenfalls an den Vorstand, welcher den Sachverhalt beim
 Strafuntersuchungsrichter anzeigt.
+
+850.400
 3
-Der Artikel 54 des Jugendgesetzes findet Anwendung.
+
+- 32 Der Artikel 54 des Jugendgesetzes findet Anwendung.
 
 2. Abschnitt:
 
@@ -1760,9 +1979,7 @@ Die Weisungen des Departements für Erziehung, Kultur und Sport bezüglich
 der Richtlinien für die Tagesplatzierung von Kindern in Tagesstätten und im
 privaten Wohnbereich vom 1. Oktober 1998 bleiben bis zum 1. Januar 2002
 anwendbar.
-
-850.400
-- 29 Art. 109
+Art. 109
 
 Kantonale Beteiligung an der Finanzierung der familienexternen
 Tagesbetreuung von Kindern (Art. 42 bis 45)
@@ -1776,7 +1993,9 @@ b) die Einrichtung entspricht einem nachweisbaren Bedürfnis und wird von
 der kommunalen oder regionalen Planung genehmigt;
 c) ein Leistungsvertrag oder eine Vereinbarung zwischen der Dienststelle
 und der Betreuungsstruktur wurde unterzeichnet.
-Art. 110 Ferienkolonien und Lager (Art. 56 bis 62 JG)
+
+850.400
+- 33 Art. 110 Ferienkolonien und Lager (Art. 56 bis 62 JG)
 Die Bewilligungsgesuche, welche zur Zeit bearbeitet werden und vor dem
 Inkrafttreten des neuen JG eingereicht wurden, werden nach den neuen
 Bestimmungen geregelt.
@@ -1809,15 +2028,16 @@ Das Departement ist mit dem Vollzug dieser Verordnung beauftragt.
 Art. 115 Veröffentlichung und Inkrafttreten
 Diese Verordnung wird im Amtsblatt publiziert und tritt gleichzeitig mit dem
 Gesetz in Kraft.
-
-850.400
-- 30 So angenommen im Staatsrat zu Sitten, den 9. Mai 2001.
+So angenommen im Staatsrat zu Sitten, den 9. Mai 2001.
 Der Präsident des Staatsrates: Wilhelm Schnyder
 Der Staatskanzler: Henri v. Roten
-Titel und Änderungen
+
+850.400
+- 34 Titel und Änderungen
 1
 
 Änderung vom 4.06.2003
+2
 Änderung vom 28.06.2006
 3
 Fassung gemäss Art. 10 Ziff. 16 des
@@ -1826,22 +2046,27 @@ Zivilprozessordnung (EGZPO) vom
 11.02.2009
 4
 Änderung vom 21.12.2011
-2
+5
+Änderung vom 21.11.2012
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
+
+Inkrafftreten
+
 GS/VS 2001, 335
 GS/VS 2003, 150
 GS/VS 2006, 125
 Abl. Nr. 26/2010
 
-Inkrafftreten
 1.06.2001
 1.06.2003
 1.07.2006
 1.01.2011
 
 Abl. Nr. 52/2011
+Abl. Nr. 48/2012
 
 1.01.2012
+1.01.2013
