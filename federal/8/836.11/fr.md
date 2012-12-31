@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/896_916_912"
 title: "Règlement du 11 novembre 1952 sur les allocations familiales dans l'agriculture (RFA)"
 short: "RFA"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/896_916_912/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-896_916_912-20090101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/896_916_912/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-896_916_912-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations familiales dans l’agriculture
 836.11
 
 (RFA)1
-du 11 novembre 1952 (Etat le 1er janvier 2009)
+du 11 novembre 1952 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit
@@ -38,12 +38,12 @@ que s’ils exécutent d’une manière prépondérante des travaux agricoles.
 2 Le conjoint du propriétaire d’une exploitation agricole – qu’il s’agisse de la pro-
 
 priété, de la copropriété ou de la propriété en main commune – n’est pas réputé travailleur agricole.5
-3 …6
+3 ...6
 
 RO 1952 916
 1
-Nouvelle teneur selon le ch. I de l’O du 17 mars 1980 (RO 1980 281). Selon la même
-disposition, les titres marginaux ont été remplacés par des titres médiants.
+Nouvelle teneur selon le ch. I de l’O du 17 mars 1980, en vigueur depuis le 1er avril 1980
+(RO 1980 281). Selon la même disp., les tit. marginaux sont remplacés par des tit. médians.
 2
 RS 830.1
 3
@@ -57,7 +57,7 @@ Nouvelle teneur selon le ch. I de l’O du 4 mars 1985, en vigueur depuis le 1er
 6
 Introduit par le ch. I de l’ACF du 21 sept. 1962 (RO 1962 1104). Abrogé par le ch. 3 de
 l’annexe à l’O du 31 oct. 2007 sur les allocations familiales, avec effet au 1er janv. 2009
-(RS 836.21).
+(RO 2008 145).
 
 1
 
@@ -105,12 +105,13 @@ pas considérés comme des salariés.
 personnes qui consacrent la plupart de leur temps au cours de l’année à
 l’exploitation de leur bien rural et auxquelles cette activité permet d’assurer en
 majeure partie l’entretien de leur famille.12
+3 Sont réputées exercer leur activité accessoire comme agriculteurs indépendants les
 
+personnes qui, ne remplissant pas les conditions fixées à l’al. 2, retirent de leur
 7
 8
 9
 10
-
 11
 12
 
@@ -118,24 +119,20 @@ majeure partie l’entretien de leur famille.12
 
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 31 oct. 2007 sur les allocations
 familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 145).
-Introduit par le ch. 3 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales,
-en vigueur depuis le 1er janv. 2009 (RS 836.21).
+Introduit par le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales,
+en vigueur depuis le 1er janv. 2009 (RO 2008 131).
 RS 836.2
 Nouvelle expression selon le ch. I du R du 14 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2008 325). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 2008 (RO 2008 325). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’ACF du 21 sept. 1962, en vigueur depuis
-le 1er juillet 1962 (RO 1962 1104).
+le 1er juil. 1962 (RO 1962 1104).
 Introduit par le ch. I de l’O du 27 mars 1974 (RO 1974 692). Nouvelle teneur selon
-le ch. I de l’O du 17 mars 1980 (RO 1980 281).
+le ch. I de l’O du 17 mars 1980, en vigueur depuis le 1er avril 1980 (RO 1980 281).
 
-Dans l’agriculture – R
+Dans l’agriculture.
 
 836.11
 
-3 Sont réputées exercer leur activité accessoire comme agriculteurs indépendants les
-
-personnes qui, ne remplissant pas les conditions fixées à l’al. 2, retirent de leur
 exploitation agricole un revenu annuel de 2000 francs au moins ou y exercent une
 activité correspondant à la garde d’une unité de gros bétail.13
 4 Sont réputées exploitants d’alpages les personnes qui, en qualité d’indépendants,
@@ -146,16 +143,19 @@ Art. 3b16
 
 Concours de droits
 
-1 Si un agriculteur indépendant à titre principal exerce une activité accessoire dépen-
+1 Si
 
-dante, il a droit au versement de la différence lorsque les allocations familiales
-régies par la LFA sont plus élevées que celles provenant de l’activité accessoire.
+un agriculteur indépendant à titre principal exerce une activité accessoire
+dépendante ou indépendante en dehors de l’agriculture, il a droit au versement de la
+différence lorsque les allocations familiales régies par la LFA sont plus élevées que
+celles provenant de l’activité accessoire.17
+
 2 En cas de concours de droits entre plusieurs personnes, lorsque les allocations
 
-familiales du second ayant droit au sens de l’art. 7, al. 1, LAFam17 sont régies par la
+familiales du second ayant droit au sens de l’art. 7, al. 1, LAFam18 sont régies par la
 LFA et sont plus élevées que celles de l’ayant droit prioritaire selon un régime
 cantonal sur les allocations familiales, le second ayant droit peut prétendre au versement de la différence.
-Art. 4 à 618
+Art. 4 à 619
 
 3. Dispositions communes
 Art. 7
@@ -165,15 +165,36 @@ Exploitations soumises
 1 La loi fédérale est applicable à toutes les exploitations où l’on pratique la culture
 
 des céréales et des plantes sarclées, l’arboriculture fruitière, la viticulture et la culture maraîchère, la garde et l’élevage du bétail, l’aviculture et l’apiculture.
+
 2 Ne sont pas assujetties à la loi fédérale:
 
 13
 14
 15
-
 16
 17
 18
+19
+
+Introduit par le ch. I de l’O du 17 mars 1980, en vigueur depuis le 1er avril 1980 (RO 1980
+281).
+Introduit par le ch. I de l’O du 17 mars 1980, en vigueur depuis le 1er avril 1980 (RO 1980
+281).
+Introduit par le ch. I de l’O du 4 mars 1985 (RO 1985 318). Abrogé par le ch. I du R du
+14 nov. 2007, avec effet au 1er janv. 2008 (RO 2008 325 575).
+Introduit par le ch. 2 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales,
+en vigueur depuis le 1er janv. 2009 (RO 2008 131).
+Nouvelle teneur selon le ch. II de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2013
+(RO 2011 4951).
+RS 836.2
+Abrogés par le ch. I du R du 14 nov. 2007, avec effet au 1er janv. 2008
+(RO 2008 325 575).
+
+3
+
+836.11
+
+Allocations familiales
 
 a.
 
@@ -185,23 +206,7 @@ b.
 
 Les forêts qui ne font pas partie intégrante d’une exploitation agricole.
 
-Introduit par le ch. I de l’O du 17 mars 1980 (RO 1980 281).
-Introduit par le ch. I de l’O du 17 mars 1980 (RO 1980 281).
-Introduit par le ch. I de l’O du 4 mars 1985, en vigueur depuis le 1er avril 1986
-(RO 1985 318). Abrogé par le ch. I du R du 14 nov. 2007, avec effet au 1er janv. 2008
-(RO 2008 325 575).
-Introduit par le ch. 3 de l’annexe à l’O du 31 oct. 2007 sur les allocations familiales,
-en vigueur depuis le 1er janv. 2009 (RS 836.21).
-RS 836.2
-Abrogés par le ch. I du R du 14 nov. 2007, avec effet au 1er janv. 2008
-(RO 2008 325 575).
-
-3
-
-836.11
 Art. 8
-
-Allocations familiales
 
 Exploitants
 
@@ -218,7 +223,7 @@ Exercice du droit aux allocations; questionnaire
 rempliront un questionnaire qu’ils remettront à la caisse cantonale de compensation
 à laquelle leur employeur est affilié; les agriculteurs indépendants feront parvenir
 cette pièce à la caisse de compensation de leur canton de domicile.
-2 …19
+2 ...20
 
 Art. 10
 
@@ -244,39 +249,48 @@ attestation sera adressée pour chaque mois écoulé jusqu’au 10 du mois suiva
 2 Lorsque les allocations familiales sont servies par l’employeur, celui-ci doit faire
 parvenir à la caisse, à la demande de cette dernière, une pièce signée du travailleur
 donnant quittance des allocations reçues; cette pièce indiquera en même temps la
-durée de l’activité du travailleur dans l’agriculture.20
-3 Les agriculteurs indépendants doivent indiquer à la caisse pour quelles périodes ils
-ont déjà reçu des allocations en vertu d’autres dispositions légales. Les caisses sont
-autorisées à contrôler la durée de l’activité dans l’exploitation agricole au moyen de
-certificats de travail.21
+durée de l’activité du travailleur dans l’agriculture.21
 
-19
 20
 21
 
 4
 
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3944).
-Nouvelle teneur selon le ch. I de l’O du 17 mars 1980 (RO 1980 281).
-Introduit par le ch. I de l’O du 17 mars 1980 (RO 1980 281).
+Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3944).
+Nouvelle teneur selon le ch. I de l’O du 17 mars 1980, en vigueur depuis le 1er avril 1980
+(RO 1980 281).
 
-Dans l’agriculture – R
+Dans l’agriculture.
 
 836.11
 
-Art. 1222
+3 Les agriculteurs indépendants doivent indiquer à la caisse pour quelles périodes ils
+ont déjà reçu des allocations en vertu d’autres dispositions légales. Les caisses sont
+autorisées à contrôler la durée de l’activité dans l’exploitation agricole au moyen de
+certificats de travail.22
+
+Art. 1223
 
 III. Disposition finale
 Art. 13
 1 Le présent règlement a effet au 1er janvier 1953.
-2 Le Département fédéral de l’économie23 est chargé de son exécution.
+2 Le Département fédéral de l’économie, de la formation et de la recherche24 est
+
+chargé de son exécution25.
 
 22
 23
+24
+25
 
-Abrogé par le ch. I de l’O du 11 sept. 2002 (RO 2002 3944).
-Actuellement «Le Département fédéral de l’intérieur» [art. 1er ch. 2 let. m de l’O
-du 9 mai 1979 sur l’attribution des offices aux départements et des services à la Chancellerie fédérale – RO 1979 680].
+Introduit par le ch. I de l’O du 17 mars 1980, en vigueur depuis le 1er avril 1980 (RO 1980
+281).
+Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3944).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Actuellement «Le Département fédéral de l’intérieur» (art. 1er ch. 2 let. m de l’O
+du 9 mai 1979 sur l’attribution des offices aux départements et des services à la
+Chancellerie fédérale; RO 1979 680).
 
 5
 
