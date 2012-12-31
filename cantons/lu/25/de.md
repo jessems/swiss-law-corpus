@@ -3,456 +3,262 @@ jurisdiction: "LU"
 number: "25"
 title: "Gesetz über die Harmonisierung amtlicher Register"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/62188/de"
+version: "2013-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/25/versions/2553/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11754"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 25
-Gesetz
-über die Harmonisierung amtlicher Register
+25
+
+Gesetz<br>über die Harmonisierung amtlicher Register
+
 (Registergesetz)
-vom 25. Mai 2009* (Stand 1. Januar 2010)
+
+vom 25.05.2009 (Stand 01.01.2013)
 
 Der Kantonsrat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 20. Januar 2009 1,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 20. Januar 2009[^1],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Zweck
-Das Gesetz vollzieht das Bundesgesetz über die Harmonisierung der Einwohnerregister
-und anderer amtlicher Personenregister (Registerharmonisierungsgesetz) vom 23. Juni
-2006 2 und die dazugehörigen Ausführungserlasse des Bundes.
-1
+###### § 1 Zweck
 
-2
+<sup>1</sup> Das Gesetz vollzieht das Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz) vom
 
-Es bezweckt zudem durch die Harmonisierung der von den Gemeinden und dem Kanton geführten Register die Vereinfachung des Datenaustauschs.
-3
+23. Juni 2006[^2] und die dazugehörigen Ausführungserlasse des Bundes.
 
-Es regelt den Aufbau und den Betrieb der kantonalen Einwohnerplattform, des kantonalen Gebäude- und Wohnungsregisters und des kantonalen Betriebs- und Unternehmensregisters sowie die systematische Verwendung der AHV-Versichertennummer.
+<sup>2</sup> Es bezweckt zudem durch die Harmonisierung der von den Gemeinden und dem Kanton geführten Register die Vereinfachung des Datenaustauschs.
 
-§2
+<sup>3</sup> Es regelt den Aufbau und den Betrieb der kantonalen Einwohnerplattform, des kantonalen Gebäude- und Wohnungsregisters und des kantonalen Betriebs- und Unternehmensregisters sowie die systematische Verwendung der AHV-Versichertennummer.
 
-Zuständigkeit
+###### § 2 Zuständigkeit
 
-1
+<sup>1</sup> Die zuständige Stelle für die Koordination, die Durchführung und die Qualitätskontrolle der Registerharmonisierung gemäss Artikel 9 des Registerharmonisierungsgesetzes ist die zentrale Statistikstelle des Kantons.
 
-Die zuständige Stelle für die Koordination, die Durchführung und die Qualitätskontrolle der Registerharmonisierung gemäss Artikel 9 des Registerharmonisierungsgesetzes ist
-die zentrale Statistikstelle des Kantons.
+<sup>2</sup> Sie ist auch für die Führung der kantonalen Einwohnerplattform, des kantonalen Gebäude- und Wohnungsregisters und des kantonalen Betriebs- und Unternehmensregisters verantwortlich.
 
-* K 2009 1459 und G 2009 253
-1
-Erscheint in den Verhandlungen des Kantonsrates 2009.
-2
-SR 431.02. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+# 2 Begriffe
 
-2
+###### § 3 Hauptwohnsitz
 
-Nr. 25
+<sup>1</sup> Hauptwohnsitz im Sinn dieses Gesetzes hat eine Person in der Gemeinde, in der sie beabsichtigt, dauernd zu verbleiben, um dort den Mittelpunkt ihres Lebens zu begründen.
 
-2
+<sup>2</sup> Für Ausländerinnen und Ausländer mit Anmeldepflicht nach Artikel 12 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005[^3] ist der Hauptwohnsitz in jener Gemeinde, für welche die Aufenthalts- oder Niederlassungsbewilligung erteilt wurde.
 
-Sie ist auch für die Führung der kantonalen Einwohnerplattform, des kantonalen Gebäude- und Wohnungsregisters und des kantonalen Betriebs- und Unternehmensregisters
-verantwortlich.
+<sup>3</sup> Eine Person kann nur einen Hauptwohnsitz haben.
 
-II. Begriffe
-§3
+###### § 4 Nebenwohnsitz
 
-Hauptwohnsitz
+<sup>1</sup> Nebenwohnsitz im Sinn dieses Gesetzes hat eine Person in der Gemeinde, in der sie sich zu einem bestimmten Zweck ohne Absicht dauernden Verbleibens mindestens während dreier aufeinanderfolgender Monate oder dreier Monate innerhalb eines Jahres aufhält.
 
-1
+<sup>2</sup> Eine Person kann mehrere Nebenwohnsitze haben.
 
-Hauptwohnsitz im Sinn dieses Gesetzes hat eine Person in der Gemeinde, in der sie beabsichtigt, dauernd zu verbleiben, um dort den Mittelpunkt ihres Lebens zu begründen.
-2
+<sup>3</sup> Hat eine Person in der Schweiz einen oder mehrere Nebenwohnsitze, aber keinen Hauptwohnsitz nach § 3, ist ein schweizerischer Hauptwohnsitz zu bezeichnen.
 
-Für Ausländerinnen und Ausländer mit Anmeldepflicht nach Artikel 12 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005 3 ist der Hauptwohnsitz in jener Gemeinde, für welche die Aufenthalts- oder Niederlassungsbewilligung erteilt wurde.
-3
+###### § 5 Eidgenössischer Gebäudeidentifikator
 
-Eine Person kann nur einen Hauptwohnsitz haben.
+<sup>1</sup> Der eidgenössische Gebäudeidentifikator (EGID) ist der Gebäudeidentifikator nach dem eidgenössischen Gebäude- und Wohnungsregister.
 
-§4
+###### § 6 Eidgenössischer Wohnungsidentifikator
 
-Nebenwohnsitz
+<sup>1</sup> Der eidgenössische Wohnungsidentifikator (EWID) ist der Wohnungsidentifikator nach dem eidgenössischen Gebäude- und Wohnungsregister.
 
-1
+# 3 Registerführung
 
-Nebenwohnsitz im Sinn dieses Gesetzes hat eine Person in der Gemeinde, in der sie
-sich zu einem bestimmten Zweck ohne Absicht dauernden Verbleibens mindestens während dreier aufeinanderfolgender Monate oder dreier Monate innerhalb eines Jahres aufhält.
-2
+###### § 7 Allgemeines
 
-Eine Person kann mehrere Nebenwohnsitze haben.
+<sup>1</sup> Die Gemeinden und der Kanton arbeiten zusammen, um die Aktualität, die Richtigkeit und die Vollständigkeit der Register sicherzustellen.
 
-3
+<sup>2</sup> Die zentrale Statistikstelle des Kantons Luzern legt nach Rücksprache mit den Gemeinden, den betroffenen kantonalen Verwaltungsorganen sowie den betroffenen selbständigen öffentlich-rechtlichen Anstalten und Körperschaften die technischen Voraussetzungen für den Aufbau und den Betrieb der kantonalen Register fest.
 
-Hat eine Person in der Schweiz einen oder mehrere Nebenwohnsitze, aber keinen
-Hauptwohnsitz nach § 3, ist ein schweizerischer Hauptwohnsitz zu bezeichnen.
+###### § 8 Einwohnerregister der Gemeinden
 
-§5
+<sup>1</sup> Die Gemeinden führen ein Einwohnerregister gemäss § 13 des Gesetzes über die Niederlassung und den Aufenthalt vom 1. Dezember 1948[^4]. \*
 
-Eidgenössischer Gebäudeidentifikator
+<sup>2</sup> Im Einwohnerregister werden alle Personen mit Haupt- oder Nebenwohnsitz in der Gemeinde registriert.
 
-Der eidgenössische Gebäudeidentifikator (EGID) ist der Gebäudeidentifikator nach dem
-eidgenössischen Gebäude- und Wohnungsregister.
+###### § 9 Kantonale Einwohnerplattform
 
-§6
+<sup>1</sup> Der Kanton betreibt zur Erfüllung der gesetzlich vorgeschriebenen Aufgaben des Kantons und der Gemeinden sowie zu statistischen Zwecken eine kantonale Einwohnerplattform als Replikat der Einwohnerregister der Gemeinden.
 
-Eidgenössischer Wohnungsidentifikator
+<sup>2</sup> Die kantonale Einwohnerplattform enthält die Merkmale der Einwohnerregister der Gemeinden gemäss § 13 Absatz 2 des Gesetzes über die Niederlassung und den Aufenthalt sowie diejenigen Merkmale, deren Führung der Regierungsrat gestützt auf § 13 Absatz 3 des gleichen Gesetzes in der Verordnung zusätzlich vorschreibt. \*
 
-Der eidgenössische Wohnungsidentifikator (EWID) ist der Wohnungsidentifikator nach
-dem eidgenössischen Gebäude- und Wohnungsregister.
+###### § 10 Kantonales Gebäude- und Wohnungsregister
 
-3
+<sup>1</sup> Der Kanton betreibt zur Erfüllung der gesetzlich vorgeschriebenen Aufgaben des Kantons und der Gemeinden sowie zu statistischen Zwecken ein eidgenössisch anerkanntes kantonales Gebäude- und Wohnungsregister.
 
-SR 142.20
+<sup>2</sup> Im kantonalen Gebäude- und Wohnungsregister werden Gebäude mit und ohne Wohnnutzung, provisorische Unterkünfte sowie Sonderbauten gemäss den Definitionen und Anforderungen des Merkmalskatalogs des eidgenössischen Gebäude- und Wohnungsregisters geführt.
 
-Nr. 25
+<sup>3</sup> Folgende Merkmale werden im kantonalen Gebäude- und Wohnungsregister geführt:
 
-3
+- a. Merkmale gemäss Merkmalskatalog des eidgenössischen Gebäude- und Wohnungsregisters,
+- b. Zustelladresse der Liegenschaftsverwaltung oder des Eigentümers oder der Eigentümerin.
 
-III. Registerführung
-§7
+<sup>4</sup> Der Regierungsrat kann nach Rücksprache mit dem oder der Beauftragten für den Datenschutz die Führung zusätzlicher Merkmale vorsehen.
 
-Allgemeines
+<sup>5</sup> Das kantonale Gebäude- und Wohnungsregister wird mit Meldungen aus dem eidgenössischen Gebäude- und Wohnungsregister sowie Meldungen von Gemeinden, von kantonalen Verwaltungsorganen und von selbständigen öffentlich-rechtlichen Anstalten und Körperschaften nachgeführt.
 
-1
+###### § 11 Kantonales Betriebs- und Unternehmensregister
 
-Die Gemeinden und der Kanton arbeiten zusammen, um die Aktualität, die Richtigkeit
-und die Vollständigkeit der Register sicherzustellen.
-2
-Die zentrale Statistikstelle des Kantons Luzern legt nach Rücksprache mit den Gemeinden, den betroffenen kantonalen Verwaltungsorganen sowie den betroffenen selbständigen öffentlich-rechtlichen Anstalten und Körperschaften die technischen Voraussetzungen für den Aufbau und den Betrieb der kantonalen Register fest.
+<sup>1</sup> Der Kanton betreibt zur Erfüllung der gesetzlich vorgeschriebenen Aufgaben des Kantons und der Gemeinden sowie zu statistischen Zwecken ein kantonales Betriebs- und Unternehmensregister.
 
-§8
+<sup>2</sup> Im kantonalen Betriebs- und Unternehmensregister werden die Merkmale des eidgenössischen Betriebs- und Unternehmensregisters geführt.
 
-Einwohnerregister der Gemeinden
+<sup>3</sup> Der Regierungsrat kann nach Rücksprache mit dem oder der Beauftragten für den Datenschutz die Führung zusätzlicher Merkmale vorsehen.
 
-1
+<sup>4</sup> Das kantonale Betriebs- und Unternehmensregister wird mit Meldungen aus dem eidgenössischen Betriebs- und Unternehmensregister sowie Meldungen von Gemeinden, von kantonalen Verwaltungsorganen und von selbständigen öffentlich-rechtlichen Anstalten und Körperschaften nachgeführt.
 
-Die Gemeinden führen ein Einwohnerregister gemäss § 13 des Gesetzes über die Niederlassung und den Aufenthalt vom 1. Dezember 1948 4. 5
-2
+<sup>5</sup> Der Inhalt des kantonalen Betriebs- und Unternehmensregisters kann an das eidgenössische Betriebs- und Unternehmensregister weitergegeben werden.
 
-Im Einwohnerregister werden alle Personen mit Haupt- oder Nebenwohnsitz in der
-Gemeinde registriert.
+# 4 Eidgenössischer Gebäudeidentifikator und eidgenössischer Wohnungsidentifikator
 
-§9
+###### § 12 Führung und Bekanntgabe
 
-Kantonale Einwohnerplattform
+<sup>1</sup> Die Liegenschaftsverwaltungen beziehungsweise die Eigentümerinnen und Eigentümer sind verpflichtet, den eidgenössischen Gebäudeidentifikator (EGID) und den eidgenössischen Wohnungsidentifikator (EWID) zu führen.
 
-1
+<sup>2</sup> Die Liegenschaftsverwaltungen beziehungsweise die Vermieterinnen und Vermieter sind verpflichtet, den Mieterinnen und Mietern den EGID und den EWID der von ihnen belegten Wohnungen in einem Wohnungsausweis unentgeltlich bekannt zu machen.
 
-Der Kanton betreibt zur Erfüllung der gesetzlich vorgeschriebenen Aufgaben des Kantons und der Gemeinden sowie zu statistischen Zwecken eine kantonale Einwohnerplattform als Replikat der Einwohnerregister der Gemeinden.
-2
+# 5 Datenübermittlung
 
-Die kantonale Einwohnerplattform enthält die Merkmale der Einwohnerregister der
-Gemeinden gemäss § 13 Absatz 2 des Gesetzes über die Niederlassung und den Aufenthalt sowie diejenigen Merkmale, deren Führung der Regierungsrat gestützt auf § 13 Absatz 3 des gleichen Gesetzes in der Verordnung zusätzlich vorschreibt. 6
+###### § 13 Grundsätze der Datenübermittlung
 
-§ 10
+<sup>1</sup> Alle registerführenden Stellen der Gemeinden und des Kantons gemäss Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes sind an die zentrale Informatik- und Kommunikationsplattform des Bundes (Sedex) anzuschliessen.
 
-Kantonales Gebäude- und Wohnungsregister
+<sup>2</sup> Die Datenübermittlung zwischen den Registern gemäss den §§ 8 und 9 erfolgt ausschliesslich über Sedex.
 
-1
+###### § 14 Datenaustausch unter den Gemeinden
 
-Der Kanton betreibt zur Erfüllung der gesetzlich vorgeschriebenen Aufgaben des Kantons und der Gemeinden sowie zu statistischen Zwecken ein eidgenössisch anerkanntes
-kantonales Gebäude- und Wohnungsregister.
-2
+<sup>1</sup> Die für die Führung des Einwohnerregisters zuständigen Gemeindestellen tauschen beim Wegzug und Zuzug von Personen die Daten gemäss Artikel 6 des Registerharmonisierungsgesetzes untereinander aus.
 
-Im kantonalen Gebäude- und Wohnungsregister werden Gebäude mit und ohne Wohnnutzung, provisorische Unterkünfte sowie Sonderbauten gemäss den Definitionen und
-Anforderungen des Merkmalskatalogs des eidgenössischen Gebäude- und Wohnungsregisters geführt.
+<sup>2</sup> Die Gemeinden tauschen die Daten unentgeltlich aus.
 
-4
+###### § 15 Datenübermittlung an die zentrale Statistikstelle des Kantons
 
-SRL Nr. 5. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in
-Kraft seit dem 1. Januar 2010 (G 2009 349).
-6
-Fassung gemäss EG zum BG über die Ausländerinnen und Ausländer vom 14. September 2009, in
-Kraft seit dem 1. Januar 2010 (G 2009 349).
-5
+<sup>1</sup> Die Gemeinden, die zuständigen kantonalen Verwaltungsorgane und die selbständigen öffentlich-rechtlichen Anstalten und Körperschaften sind verpflichtet, der zentralen Statistikstelle des Kantons die erforderlichen Daten zum Aufbau, zur Nachführung und zur Qualitätskontrolle der kantonalen Register gemäss den §§ 9–11 unentgeltlich zu übermitteln. Der Regierungsrat bezeichnet die zur Nachführung berechtigten und dafür verantwortlichen Stellen.
 
-4
+<sup>2</sup> Die Datenübermittlung erfolgt für die Mutationen mindestens tagesaktuell.
 
-Nr. 25
+<sup>3</sup> Die zentrale Statistikstelle des Kantons legt die Periodizität von Bestandeslieferungen, die Schnittstellen und die technischen Modalitäten für die Datenübermittlung fest.
 
-3
-Folgende Merkmale werden im kantonalen Gebäude- und Wohnungsregister geführt:
-a. Merkmale gemäss Merkmalskatalog des eidgenössischen Gebäude- und Wohnungsregisters,
-b. Zustelladresse der Liegenschaftsverwaltung oder des Eigentümers oder der Eigentümerin.
-4
+###### § 16 Datenübermittlung an das Bundesamt für Statistik
 
-Der Regierungsrat kann nach Rücksprache mit dem oder der Beauftragten für den Datenschutz die Führung zusätzlicher Merkmale vorsehen.
-5
+<sup>1</sup> Die zentrale Statistikstelle des Kantons ist für die Datenübermittlung an das Bundesamt für Statistik gemäss Artikel 14 des Registerharmonisierungsgesetzes zuständig.
 
-Das kantonale Gebäude- und Wohnungsregister wird mit Meldungen aus dem eidgenössischen Gebäude- und Wohnungsregister sowie Meldungen von Gemeinden, von
-kantonalen Verwaltungsorganen und von selbständigen öffentlich-rechtlichen Anstalten
-und Körperschaften nachgeführt.
+<sup>2</sup> Sie ist weiter zuständig für die Regelung der Datenübermittlung an das Bundesamt für Statistik zur Aktualisierung des eidgenössischen Gebäude- und Wohnungsregisters sowie des eidgenössischen Betriebs- und Unternehmensregisters nach den Vorgaben des Bundes.
 
-§ 11
+# 6 AHV-Versichertennummer
 
-Kantonales Betriebs- und Unternehmensregister
+###### § 17 Systematische Verwendung
 
-1
+<sup>1</sup> Die vom Bundesrecht ermächtigten Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut sind, dürfen die AHV-Versichertennummer für die Erfüllung ihrer gesetzlichen Aufgaben systematisch verwenden.
 
-Der Kanton betreibt zur Erfüllung der gesetzlich vorgeschriebenen Aufgaben des Kantons und der Gemeinden sowie zu statistischen Zwecken ein kantonales Betriebs- und
-Unternehmensregister.
-2
+<sup>2</sup> Folgende Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut und nicht unter Absatz 1 genannt sind, dürfen die AHV-Versichertennummer für die Erfüllung ihrer gesetzlichen Aufgaben systematisch verwenden:
 
-Im kantonalen Betriebs- und Unternehmensregister werden die Merkmale des eidgenössischen Betriebs- und Unternehmensregisters geführt.
+- a. Luzerner Polizei[^5],
+- b. Strassenverkehrsamt,
+- c. Grundbuchämter,
+- d. Gebäudeversicherung Luzern[^6],
+- e. Kantonsärztliche Dienste,
+- f. Kollektivhaushalte, die gemäss Bundesrecht an die Einwohnerregister Daten liefern müssen.
 
-3
-Der Regierungsrat kann nach Rücksprache mit dem oder der Beauftragten für den Datenschutz die Führung zusätzlicher Merkmale vorsehen.
-4
+<sup>3</sup> Andere Stellen und Institutionen dürfen die AHV-Versichertennummer zur Erfüllung ihrer gesetzlichen Aufgaben nur dann systematisch verwenden, wenn ein Gesetz dies vorsieht.
 
-Das kantonale Betriebs- und Unternehmensregister wird mit Meldungen aus dem eidgenössischen Betriebs- und Unternehmensregister sowie Meldungen von Gemeinden,
-von kantonalen Verwaltungsorganen und von selbständigen öffentlich-rechtlichen Anstalten und Körperschaften nachgeführt.
-5
+# 7 Datenschutz
 
-Der Inhalt des kantonalen Betriebs- und Unternehmensregisters kann an das eidgenössische Betriebs- und Unternehmensregister weitergegeben werden.
+###### § 18 Auskunfts- und Einsichtsrecht
 
-IV. Eidgenössischer Gebäudeidentifikator
-und eidgenössischer Wohnungsidentifikator
-§ 12
+<sup>1</sup> Das Recht, Auskunft über die Personendaten der Register gemäss den §§ 8–11 zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Datenschutzgesetz vom
 
-Führung und Bekanntgabe
+2. Juli 1990[^7].
 
-1
+###### § 19 Sperrvermerke
 
-Die Liegenschaftsverwaltungen beziehungsweise die Eigentümerinnen und Eigentümer
-sind verpflichtet, den eidgenössischen Gebäudeidentifikator (EGID) und den eidgenössischen Wohnungsidentifikator (EWID) zu führen.
-2
+<sup>1</sup> Sperrvermerke im Einwohnerregister der Gemeinde gemäss § 11 Absatz 4 des Datenschutzgesetzes werden auch in die kantonale Einwohnerplattform übernommen.
 
-Die Liegenschaftsverwaltungen beziehungsweise die Vermieterinnen und Vermieter
-sind verpflichtet, den Mieterinnen und Mietern den EGID und den EWID der von ihnen
-belegten Wohnungen in einem Wohnungsausweis unentgeltlich bekannt zu machen.
+###### § 20 Zugriff auf die kantonalen Register
 
-Nr. 25
+<sup>1</sup> Die Gemeinden, die kantonalen Verwaltungsorgane und die selbständigen öffentlich-rechtlichen Anstalten und Körperschaften haben Zugriff auf diejenigen Daten der kantonalen Register gemäss den §§ 9–11, die für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich sind.
 
-5
+<sup>2</sup> Die zentrale Statistikstelle des Kantons kann zu statistischen Zwecken auf alle Daten der kantonalen Register zugreifen, wenn die Voraussetzungen gemäss den §§ 22–24 des Statistikgesetzes vom 13. Februar 2006[^8] eingehalten sind.
 
-V. Datenübermittlung
-§ 13
+<sup>3</sup> Der Regierungsrat legt nach Rücksprache mit dem oder der Beauftragten für den Datenschutz die Stellen gemäss Absatz 1 sowie die Art und den Inhalt ihrer Zugriffsberechtigung und allfällige Gebühren fest.
 
-Grundsätze der Datenübermittlung
+# 8 Schlussbestimmungen
 
-1
+###### § 21 Erstzuweisung des EWID
 
-Alle registerführenden Stellen der Gemeinden und des Kantons gemäss Artikel 2 Absatz 2 des Registerharmonisierungsgesetzes sind an die zentrale Informatik- und Kommunikationsplattform des Bundes (Sedex) anzuschliessen.
+<sup>1</sup> Die zentrale Statistikstelle des Kantons koordiniert kantonsweit die Erstzuweisung des EWID.
 
-2
+<sup>2</sup> Der Regierungsrat kann die zentrale Statistikstelle ermächtigen, mit der Ausführung bestimmter Teilprozesse Dritte zu beauftragen.
 
-Die Datenübermittlung zwischen den Registern gemäss den §§ 8 und 9 erfolgt ausschliesslich über Sedex.
+<sup>3</sup> Die Gemeinden oder die beauftragten Dritten sind für die Erstzuweisung des EWID berechtigt, die Gebäude bei Bedarf bis zur Wohnungstür zu begehen.
 
-§ 14
+<sup>4</sup> Auf Anfrage der Gemeinden, der zentralen Statistikstelle des Kantons oder der beauftragten Dritten sind folgende Stellen verpflichtet, bei ihnen verfügbare Daten, die der Erstzuweisung des EWID dienen, unentgeltlich zur Verfügung zu stellen:
 
-Datenaustausch unter den Gemeinden
+- a. Unternehmen der Elektrizitätsversorgung,
+- b. Eigentümerinnen und Eigentümer sowie Verwaltungen von Liegenschaften,
+- c. die Gebäudeversicherung Luzern,
+- d. Grundbuchämter,
+- e. mit der amtlichen Vermessung beauftragte Stellen.
 
-1
+<sup>5</sup> Reichen die Informationen gemäss Absatz 3 und 4 nicht aus, sind die Bewohnerinnen und Bewohner der betreffenden Wohnungen verpflichtet, der zentralen Statistikstelle des Kantons, den Gemeinden oder den beauftragten Dritten auf Anfrage Auskunft über Grösse und Lage der Wohnung sowie über die Namen und Vornamen der wohnhaften Personen zu erteilen.
 
-Die für die Führung des Einwohnerregisters zuständigen Gemeindestellen tauschen
-beim Wegzug und Zuzug von Personen die Daten gemäss Artikel 6 des Registerharmonisierungsgesetzes untereinander aus.
+###### § 22 Kosten der Erstzuweisung des EWID
 
-2
+<sup>1</sup> Der Kanton trägt die Hälfte der Kosten für die Erstzuweisung des EWID, welche an beauftragte Dritte gemäss § 21 Absatz 2 zu entrichten sind. Die Gemeinden tragen die andere Hälfte der Kosten. Der Regierungsrat regelt das Nähere. Er berücksichtigt dabei die Grösse und bereits erfolgte Vorarbeiten der einzelnen Gemeinden.
 
-Die Gemeinden tauschen die Daten unentgeltlich aus.
+###### § 23 Aufbau der kantonalen Register
 
-§ 15
+<sup>1</sup> Die kantonale Einwohnerplattform wird mittels Datenübernahme aus den Einwohnerregistern der Gemeinden aufgebaut.
 
-Datenübermittlung an die zentrale Statistikstelle des Kantons
+<sup>2</sup> Das kantonale Gebäude- und Wohnungsregister wird mittels Datenübernahme aus dem eidgenössischen Gebäude- und Wohnungsregister aufgebaut.
 
-1
+<sup>3</sup> Das kantonale Betriebs- und Unternehmensregister wird mittels Datenübernahme aus dem eidgenössischen Betriebs- und Unternehmensregister aufgebaut.
 
-Die Gemeinden, die zuständigen kantonalen Verwaltungsorgane und die selbständigen
-öffentlich-rechtlichen Anstalten und Körperschaften sind verpflichtet, der zentralen Statistikstelle des Kantons die erforderlichen Daten zum Aufbau, zur Nachführung und zur
-Qualitätskontrolle der kantonalen Register gemäss den §§ 9–11 unentgeltlich zu übermitteln. Der Regierungsrat bezeichnet die zur Nachführung berechtigten und dafür verantwortlichen Stellen.
-2
+###### § 24 Änderung von Erlassen
 
-Die Datenübermittlung erfolgt für die Mutationen mindestens tagesaktuell.
+<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^9] geändert:
 
-3
+- a. Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948[^10],
+- b. Statistikgesetz vom 13. Februar 2006[^11],
+- c. Datenschutzgesetz vom 2. Juli 1990[^12].
 
-Die zentrale Statistikstelle des Kantons legt die Periodizität von Bestandeslieferungen,
-die Schnittstellen und die technischen Modalitäten für die Datenübermittlung fest.
+###### § 25 Inkrafttreten
 
-§ 16
+<sup>1</sup> Das Gesetz tritt am 1. August 2009 in Kraft. Es unterliegt dem fakultativen Referendum.[^13]
 
-Datenübermittlung an das Bundesamt für Statistik
-Die zentrale Statistikstelle des Kantons ist für die Datenübermittlung an das Bundesamt
-für Statistik gemäss Artikel 14 des Registerharmonisierungsgesetzes zuständig.
+K 2009 1459 | G 2009 253
 
-1
+# Änderungstabelle - nach Paragraf
 
-2
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 25.05.2009 | 01.08.2009 | Erstfassung | K 2009 1459 \| G 2009 253 |
+| § 8 Abs. 1 | 14.09.2009 | 01.01.2010 | geändert | G 2009 349 |
+| § 9 Abs. 2 | 14.09.2009 | 01.01.2010 | geändert | G 2009 349 |
 
-Sie ist weiter zuständig für die Regelung der Datenübermittlung an das Bundesamt für
-Statistik zur Aktualisierung des eidgenössischen Gebäude- und Wohnungsregisters sowie des eidgenössischen Betriebs- und Unternehmensregisters nach den Vorgaben des
-Bundes.
+# Änderungstabelle - nach Beschlussdatum
 
-6
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 25.05.2009 | 01.08.2009 | Erlass | Erstfassung | K 2009 1459 \| G 2009 253 |
+| 14.09.2009 | 01.01.2010 | § 8 Abs. 1 | geändert | G 2009 349 |
+| 14.09.2009 | 01.01.2010 | § 9 Abs. 2 | geändert | G 2009 349 |
 
-Nr. 25
-
-VI. AHV-Versichertennummer
-§ 17
-
-Systematische Verwendung
-
-1
-
-Die vom Bundesrecht ermächtigten Stellen und Institutionen, die mit dem Vollzug von
-kantonalem Recht betraut sind, dürfen die AHV-Versichertennummer für die Erfüllung
-ihrer gesetzlichen Aufgaben systematisch verwenden.
-2
-
-Folgende Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut
-und nicht unter Absatz 1 genannt sind, dürfen die AHV-Versichertennummer für die Erfüllung ihrer gesetzlichen Aufgaben systematisch verwenden:
-a. Luzerner Polizei 7,
-b. Strassenverkehrsamt,
-c. Grundbuchämter,
-d. Gebäudeversicherung des Kantons Luzern,
-e. Kantonsärztliche Dienste,
-f. Kollektivhaushalte, die gemäss Bundesrecht an die Einwohnerregister Daten liefern
-müssen.
-3
-
-Andere Stellen und Institutionen dürfen die AHV-Versichertennummer zur Erfüllung
-ihrer gesetzlichen Aufgaben nur dann systematisch verwenden, wenn ein Gesetz dies
-vorsieht.
-
-VII. Datenschutz
-§ 18
-
-Auskunfts- und Einsichtsrecht
-
-Das Recht, Auskunft über die Personendaten der Register gemäss den §§ 8–11 zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Datenschutzgesetz vom 2.
-Juli 1990 8.
-
-§ 19
-
-Sperrvermerke
-Sperrvermerke im Einwohnerregister der Gemeinde gemäss § 11 Absatz 4 des Datenschutzgesetzes werden auch in die kantonale Einwohnerplattform übernommen.
-
-§ 20
-
-Zugriff auf die kantonalen Register
-
-1
-
-Die Gemeinden, die kantonalen Verwaltungsorgane und die selbständigen öffentlichrechtlichen Anstalten und Körperschaften haben Zugriff auf diejenigen Daten der kanto7
-Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2099 369), wurde
-der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-8
-SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 25
-
-7
-
-nalen Register gemäss den §§ 9–11, die für die Erfüllung ihrer gesetzlichen Aufgaben
-erforderlich sind.
-2
-
-Die zentrale Statistikstelle des Kantons kann zu statistischen Zwecken auf alle Daten
-der kantonalen Register zugreifen, wenn die Voraussetzungen gemäss den §§ 22–24 des
-Statistikgesetzes vom 13. Februar 2006 9 eingehalten sind.
-3
-
-Der Regierungsrat legt nach Rücksprache mit dem oder der Beauftragten für den Datenschutz die Stellen gemäss Absatz 1 sowie die Art und den Inhalt ihrer Zugriffsberechtigung und allfällige Gebühren fest.
-
-VIII. Schlussbestimmungen
-§ 21
-
-Erstzuweisung des EWID
-
-1
-
-Die zentrale Statistikstelle des Kantons koordiniert kantonsweit die Erstzuweisung des
-EWID.
-2
-
-Der Regierungsrat kann die zentrale Statistikstelle ermächtigen, mit der Ausführung
-bestimmter Teilprozesse Dritte zu beauftragen.
-3
-
-Die Gemeinden oder die beauftragten Dritten sind für die Erstzuweisung des EWID berechtigt, die Gebäude bei Bedarf bis zur Wohnungstür zu begehen.
-4
-
-Auf Anfrage der Gemeinden, der zentralen Statistikstelle des Kantons oder der beauftragten Dritten sind folgende Stellen verpflichtet, bei ihnen verfügbare Daten, die der
-Erstzuweisung des EWID dienen, unentgeltlich zur Verfügung zu stellen:
-a. Unternehmen der Elektrizitätsversorgung,
-b. Eigentümerinnen und Eigentümer sowie Verwaltungen von Liegenschaften,
-c. die Gebäudeversicherung des Kantons Luzern,
-d. Grundbuchämter,
-e. mit der amtlichen Vermessung beauftragte Stellen.
-
-5
-
-Reichen die Informationen gemäss Absatz 3 und 4 nicht aus, sind die Bewohnerinnen
-und Bewohner der betreffenden Wohnungen verpflichtet, der zentralen Statistikstelle
-des Kantons, den Gemeinden oder den beauftragten Dritten auf Anfrage Auskunft über
-Grösse und Lage der Wohnung sowie über die Namen und Vornamen der wohnhaften
-Personen zu erteilen.
-
-§ 22
-
-Kosten der Erstzuweisung des EWID
-
-Der Kanton trägt die Hälfte der Kosten für die Erstzuweisung des EWID, welche an beauftragte Dritte gemäss § 21 Absatz 2 zu entrichten sind. Die Gemeinden tragen die an9
-
-SRL Nr. 28a
-
-8
-
-Nr. 25
-
-dere Hälfte der Kosten. Der Regierungsrat regelt das Nähere. Er berücksichtigt dabei die
-Grösse und bereits erfolgte Vorarbeiten der einzelnen Gemeinden.
-
-§ 23
-
-Aufbau der kantonalen Register
-Die kantonale Einwohnerplattform wird mittels Datenübernahme aus den Einwohnerregistern der Gemeinden aufgebaut.
-
-1
-
-2
-
-Das kantonale Gebäude- und Wohnungsregister wird mittels Datenübernahme aus dem
-eidgenössischen Gebäude- und Wohnungsregister aufgebaut.
-3
-
-Das kantonale Betriebs- und Unternehmensregister wird mittels Datenübernahme aus
-dem eidgenössischen Betriebs- und Unternehmensregister aufgebaut.
-
-§ 24
-
-Änderung von Erlassen
-
-Die folgenden Erlasse werden gemäss Anhang 10 geändert:
-– Gesetz über die Niederlassung und den Aufenthalt sowie über die Zwangsmassnahmen im Ausländerrecht vom 1. Dezember 1948 11,
-– Statistikgesetz vom 13. Februar 2006 12,
-– Datenschutzgesetz vom 2. Juli 1990 13.
-
-§ 25
-
-Inkrafttreten
-
-Das Gesetz tritt am 1. August 2009 in Kraft. Es unterliegt dem fakultativen Referendum. 14
-
-Luzern, 25. Mai 2009
-Im Namen des Kantonsrates
-Der Präsident: Adrian Borgula
-Der Staatsschreiber: Markus Hodel
-
-10
-Die Erlassänderungen, die der Kantonsrat am 25. Mai 2009 zusammen mit dem Registergesetz beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 29. August 2009 in der Gesetzessammlung veröffentlicht wurde (G 2009 261). Bei
-der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-11
-SRL Nr. 5
-12
-SRL Nr. 28a
-13
-SRL Nr. 38
-14
-Die Referendumsfrist lief am 29. Juli 2009 unbenützt ab (K 2009 2127).
+[^1]: Erscheint in den Verhandlungen des Kantonsrates 2009.
+[^2]: SR 431.02 Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^3]: SR 142.20
+[^4]: SRL Nr. 5. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^5]: Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2099 369), wurde der Begriff «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+[^6]: Gemäss Änderung vom 10. September 2012, in Kraft seit dem 1. Januar 2013 (G 2012 247), wurde in den §§ 17 und 21 die Bezeichnung «Gebäudeversicherung des Kantons Luzern» durch «Gebäudeversicherung Luzern» ersetzt.
+[^7]: SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^8]: SRL Nr. 28a
+[^9]: Die Erlassänderungen, die der Kantonsrat am 25. Mai 2009 zusammen mit dem Registergesetz beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 29. August 2009 in der Gesetzessammlung veröffentlicht wurde (G 2009 261). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^10]: SRL Nr. 5
+[^11]: SRL Nr. 28a
+[^12]: SRL Nr. 38
+[^13]: Die Referendumsfrist lief am 29. Juli 2009 unbenützt ab (K 2009 2127).
