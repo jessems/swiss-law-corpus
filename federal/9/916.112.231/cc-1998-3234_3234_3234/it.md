@@ -4,1516 +4,453 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20120701-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20130101/it/xml/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20130101-it-xml-1.xml"
+format: "akn"
 ---
 
 916.112.231
-Ordinanza del DFE
-concernente le agevolazioni doganali, i valori di resa e le
-ricette standard1
-del 7 dicembre 1998 (Stato 1° luglio 2012)
 
-Il Dipartimento federale dell’economia (DFE),
-visto l’articolo 20 capoverso 6 della legge del 29 aprile 19982 sull’agricoltura;
-visti gli articoli 6 capoverso 5 e 28 capoversi 3 e 4 dell’ordinanza del
-26 ottobre 20113 sulle importazioni agricole,4
+Ordinanza del DEFR<br>concernente le agevolazioni doganali, i valori di resa e le ricette standard**<sup>[^1]</sup>**
+
+del 7 dicembre 1998 (Stato 1° gennaio 2013)
+
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)*[^2]*,
+
+visto l’articolo 20 capoverso 6 della legge del 29 aprile 1998[^3] sull’agricoltura;<br>visti gli articoli 6 capoverso 5 e 28 capoversi 3 e 4 dell’ordinanza del <br>26 ottobre 2011[^4] sulle importazioni agricole,[^5]
+
 ordina:
-Art. 1
 
-Agevolazioni doganali
+###### Art. 1[^6] Agevolazioni doganali
 
-1 Per i semi oleosi menzionati nell’allegato 1, utilizzati per la fabbricazione di ali-
+Per i semi oleosi menzionati nell’allegato 1, utilizzati per la fabbricazione di alimenti per l’alimentazione umana, di alimenti per animali o di altri oli, l’aliquota di dazio è inferiore di 13 franchi per 100 kg all’aliquota normale per la parte determinante dei panelli e dei grumi oleosi.
 
-menti per l’alimentazione umana, di alimenti per animali o di altri oli, l’aliquota di
-dazio è inferiore di 13 franchi per 100 kg all’aliquota normale per la parte determinante dei panelli e dei grumi oleosi.5
-2 Per i semi oleosi menzionati nell’allegato 1, utilizzati per la fabbricazione di ali-
+###### Art. 2[^7] Valori di resa
 
-menti per l’alimentazione umana, di alimenti per animali o di altri oli, l’aliquota di
-dazio è inferiore di 13 franchi per 100 kg all’aliquota normale per la parte determinante dei panelli e dei grumi oleosi.
-Art. 26
+<sup>1</sup> I valori di resa dei prodotti agricoli sono disciplinati nell’allegato 1.
 
-Valori di resa
+<sup>2</sup> I valori di resa dei prodotti trasformati e dei cereali destinati all’alimentazione umana sono disciplinati nell’allegato 2.
 
-1 I valori di resa dei prodotti agricoli sono disciplinati nell’allegato 1.
-2 I valori di resa dei prodotti trasformati e dei cereali destinati all’alimentazione
+###### Art. 2a[^8] Ricette standard degli alimenti preparati per animali
 
-umana sono disciplinati nell’allegato 2.
+<sup>1</sup> Per le merci delle voci di tariffa[^9] 2309.9011/9082/9089 l’aliquota di dazio è proporzionalmente calcolata in funzione della ricetta standard degli alimenti preparati per animali menzionata nell’allegato 3.
 
-RU 1998 3234
-1
-Nuovo testo giusta il n. I dell’O del DFE del 22 giu. 2010, in vigore dal 15 lug. 2010
-(RU 2010 2857).
-2
-RS 910.1
-3
-RS 916.01
-4
-Nuovo testo giusta il n. I dell’O del DFE del 26 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 6497).
-5
-Nuovo testo giusta il n. I dell’O del DFE del 16 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6261).
-6
-Nuovo testo giusta il n. I dell’O del DFE del 25 giu. 2008, in vigore dal 1° lug. 2009
-(RU 2008 3827).
+<sup>2</sup> Per le merci della voce di tariffa 2309.9081 l’aliquota di dazio è proporzionalmente calcolata in funzione della ricetta standard degli alimenti preparati per animali menzionata nell’allegato 3.
 
-1
+###### Art. 3 Pagamento suppletivo di dazi doganali
 
-916.112.231
-Art. 2a7
+<sup>1</sup> Se, nella media di un anno civile, in un’impresa di trasformazione la quantità delle merci menzionate nell’allegato 2 non utilizzate per l’alimentazione degli animali risulta essere inferiore ai valori di resa, essa è tenuta al pagamento posticipato del dazio sulla differenza rispetto alla resa minima secondo l’aliquota di dazio applicabile nel momento in cui sorge l’obbligazione doganale. Se tale momento non può essere determinato, si preleva l’aliquota di dazio media applicabile nel corso del relativo anno civile.[^10]
 
-Agricoltura
+<sup>2</sup> L’Amministrazione federale delle dogane decide in merito al pagamento suppletivo sulla base delle notifiche delle imprese di trasformazione o dei controlli da essa ordinati in tali imprese.
 
-Ricette standard degli alimenti preparati per animali
+###### Art. 4 Riserva concernente il pagamento suppletivo
 
-1 Per le merci delle voci di tariffa8 2309.9011/9082/9089 l’aliquota di dazio è pro-
+Se dalla trasformazione risulta un minor valore, l’obbligo di pagamento suppletivo viene ridotto proporzionalmente al minor valore dell’alimento per animali.
 
-porzionalmente calcolata in funzione della ricetta standard degli alimenti preparati
-per animali menzionata nell’allegato 3.
-2 Per le merci della voce di tariffa 2309.9081 l’aliquota di dazio è proporzionalmente
-
-calcolata in funzione della ricetta standard degli alimenti preparati per animali
-menzionata nell’allegato 3.
-Art. 3
-
-Pagamento suppletivo di dazi doganali
-
-1 Se, nella media di un anno civile, in un’impresa di trasformazione la quantità delle
-
-merci menzionate nell’allegato 2 non utilizzate per l’alimentazione degli animali
-risulta essere inferiore ai valori di resa, essa è tenuta al pagamento posticipato del
-dazio sulla differenza rispetto alla resa minima secondo l’aliquota di dazio applicabile nel momento in cui sorge l’obbligazione doganale. Se tale momento non può
-essere determinato, si preleva l’aliquota di dazio media applicabile nel corso del
-relativo anno civile.9
-2 L’Amministrazione federale delle dogane decide in merito al pagamento suppleti-
-
-vo sulla base delle notifiche delle imprese di trasformazione o dei controlli da essa
-ordinati in tali imprese.
-Art. 4
-
-Riserva concernente il pagamento suppletivo
-
-Se dalla trasformazione risulta un minor valore, l’obbligo di pagamento suppletivo
-viene ridotto proporzionalmente al minor valore dell’alimento per animali.
-Art. 5
-
-Esecuzione
+###### Art. 5 Esecuzione
 
 L’Amministrazione federale delle dogane esegue la presente ordinanza.
-Art. 6
 
-Entrata in vigore
+###### Art. 6 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-7
+# Disposizione transitoria relativa alla modifica del 25 giugno 2008[^11]
 
-8
-9
+Le aliquote di dazio calcolate secondo l’articolo 2*a* sono aumentate di 1 franco il quintale dal 1° luglio 2009 fino al 30 giugno 2011.
 
-2
+Allegato 1
 
-Introdotto dal n. I dell’O del DFE del 9 giu. 2006 (RU 2006 2523). Nuovo testo giusta il
-n. I dell’O del DFE del 25 giu. 2008, in vigore dal 1° lug. 2009 (RU 2008 3827). Vedi
-anche la disp. trans. della mod. del 25 giu. 2008 alla fine del presente testo.
-RS 632.10, all.
-Nuovo testo giusta il n. I dell’O del DFE del 18 dic. 2002, in vigore dal 1° gen. 2003
-(RU 2003 131).
-
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
-
-916.112.231
-
-Disposizione transitoria relativa alla modifica del 25 giugno 200810
-Le aliquote di dazio calcolate secondo l’articolo 2a sono aumentate di 1 franco il
-quintale dal 1° luglio 2009 fino al 30 giugno 2011.
-
-10
-
-RU 2008 3827
-
-3
-
-916.112.231
-
-Agricoltura
-
-Allegato 111
 (art. 2)
 
-Valori di resa dei prodotti agricoli oleosi
-Voce
-di tariffa
-
-Designazione della merce
-
-Onere all’importazione
-Resa per 100 kg di merce grezza
-in per cento
-Oli/grassi
-Base: raffinati
-
-0802.
-
-2120
-2220
-3120
-3220
-1201.
-9021
-9023
-9024
-9026
-9027
-1202.
-
-4121
-4123
-4124
-4126
-4127
-4221
-4223
-4224
-4226
-4227
-
-11
-
-4
-
-Altre frutta a guscio, fresche o secche, anche
-sgusciate o decorticate:
-nocciole:
-con guscio:
-per la fabbricazione di oli
-sgusciate:
-per la fabbricazione di oli
-noci comuni:
-con guscio:
-per la fabbricazione di oli
-sgusciate:
-per la fabbricazione di oli
-Fave di soia, anche frantumate:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali:
-per la fabbricazione di oli commestibili:
-tramite estrazione
-17
-tramite pressatura
-13
-altri:
-tramite estrazione
-tramite pressatura
-Arachidi non tostate né altrimenti cotte,
-anche sgusciate o frantumate:
-con guscio:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali:
-per la fabbricazione di oli commestibili:
-tramite estrazione
-35
-30
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-sgusciate o frantumate:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali:
-per la fabbricazione di oli commestibili:
-tramite estrazione
-43
-39.5
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-
-Panelli e grumi
-oleosi/estrazione
-
-87,5
-87,5
-62,5
-62,5
-82
-78
-82
-78
-82
-
-55
-50
-55
-50
-55
-55.5
-52
-55.5
-52
-55.5
-
-Aggiornato dal n. I delle O del DFE del 2 mag. 2005 (RU 2005 2153), del 18 nov. 2009
-(RU 2009 6359) e dal n. II del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 6497).
-
-916.112.231
-
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
-
-Voce
-di tariffa
-
-Designazione della merce
-
-Onere all’importazione
-Resa per 100 kg di merce grezza
-in per cento
-Oli/grassi
-Base: raffinati
-
-1203.
-0021
-0023
-0024
-0026
-0027
-1204.
-0021
-0023
-0024
-0026
-0027
-1205.
-
-1021
-1023
-1024
-1026
-1027
-1051
-1053
-1054
-1056
-1057
-
-9021
-9023
-9024
-9026
-9027
-
-Copra:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-58
-54
-tramite pressatura
-altro
-tramite estrazione
-tramite pressatura
-Semi di lino, anche frantumati:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-35
-30
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Semi di ravizzone o di colza, anche
-frantumati:
-Semi di ravizzone o di colza a basso tenore di
-acido erucico:
-semi di ravizzone:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-37
-tramite pressatura
-32
-altri:
-tramite estrazione
-tramite pressatura
-semi di colza:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-42
-tramite pressatura
-37
-altri:
-tramite estrazione
-tramite pressatura
-altri:
-semi di ravizzone:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-37
-32
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-semi di colza:
-
-Panelli e grumi
-oleosi/estrazione
-
-41
-37
-41
-37
-41
-65
-60
-65
-60
-65
-
-63
-58
-63
-58
-63
-58
-53
-58
-53
-58
-
-63
-58
-63
-58
-63
-
-5
-
-916.112.231
-
-Voce
-di tariffa
-
-Agricoltura
-
-Designazione della merce
-
-Onere all’importazione
-Resa per 100 kg di merce grezza
-in per cento
-Oli/grassi
-Base: raffinati
-
-9051
-9053
-9054
-9056
-9057
-1206.
-0021
-0023
-0024
-0026
-0027
-0041
-0053
-0054
-
-1207.
-
-0056
-0057
-
-1021
-1023
-1024
-1026
-1027
-2921
-2923
-2924
-2926
-2927
-3021
-3023
-
-6
-
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Semi di girasole, anche frantumati, non
-sgusciati:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-sgusciati:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Altri semi e frutti oleosi, anche frantumati:
-noci e mandorle di palmisti:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Semi di cotone:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali:
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Semi di ricino:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-
-Panelli e grumi
-oleosi/estrazione
-
-58
-42
-37
-
-53
-58
-53
-58
-
-51
-40
-34
-
-45
-51
-45
-51
-55
-
-45
-50
-
-50
-55
-50
-55
-
-58
-42
-37
-
-53
-58
-53
-58
-80
-
-20
-15
-
-75
-80
-75
-80
-55
-
-45
-
-50
-
-916.112.231
-
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
-
-Voce
-di tariffa
-
-Designazione della merce
-
-3024
-3026
-3027
-4021
-4023
-4024
-4026
-4027
-5021
-5023
-5024
-5026
-5027
-6021
-6023
-6024
-6026
-6027
-7021
-7023
-7024
-7026
-7027
-9113
-9114
-9115
-9116
-9117
-9922
-
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Semi di sesamo:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Semi di senape:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Semi di cartamo:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Semi di melone:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali:
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-Semi di papavero:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-tramite estrazione
-tramite pressatura
-Semi di karité:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali
-per la fabbricazione di oli commestibili:
-
-Onere all’importazione
-Resa per 100 kg di merce grezza
-in per cento
-Oli/grassi
-Base: raffinati
-
-Panelli e grumi
-oleosi/estrazione
-
-50
-
-55
-50
-55
-50
-
-50
-45
-
-45
-50
-45
-50
-80
-
-20
-15
-
-75
-80
-75
-80
-75
-
-25
-20
-
-70
-75
-70
-75
-65
-
-50
-45
-
-45
-50
-45
-50
-60
-
-40
-35
-
-55
-60
-55
-60
-65
-
-7
-
-916.112.231
-
-Voce
-di tariffa
-
-Designazione della merce
-
-9923
-9924
-9925
-9926
-
-9983
-9984
-9985
-9986
-9987
-
-8
-
-Agricoltura
-
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-altri:
-per la fabbricazione dell’olio:
-altri:
-per la fabbricazione dell’olio:
-per l’alimentazione di animali:
-per la fabbricazione di oli commestibili:
-tramite estrazione
-tramite pressatura
-altri:
-tramite estrazione
-tramite pressatura
-
-Onere all’importazione
-Resa per 100 kg di merce grezza
-in per cento
-Oli/grassi
-Base: raffinati
-
-Panelli e grumi
-oleosi/estrazione
-
-35
-30
-
-60
-65
-60
-65
-
-65
-50
-45
-
-45
-50
-45
-50
-
-916.112.231
-
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
-
-Allegato 212
-
-1 Valori di resa dei prodotti trasformati
-Voce di tariffa
-
-Designazione della merce
-
-0713.
-
-Legumi da granella, interi,
-non lavorati:
-per usi tecnici
-10
-per la fabbricazione di derrate 5
-alimentari
-
-1012, 1019
-2012, 2019
-3112, 3119
-3212, 3219
-3312, 3319
-3412, 3419
-3512, 3519
-3912, 3919
-4012, 4019
-5013, 5019
-6012, 6019
-9022, 9029
-1001.
-1940, 9940
-1002.
-1003.
-
-9040
-9020
-9030
-9041
-9060
-
-1004.
-
-12
-
-13
-
-14
-
-9021
-9040
-
-Onere
-all’importazione
-in % dell’aliquota di dazio
-per l’alimentazione degli
-animali
-
-Smercio minimo
-in kg per 100 kg
-della merce non
-utilizzata per
-l’alimentazione
-degli animali
-(valori di resa)
-
-Mancato
-raggiungimento
-gravato con
-l’aliquota della
-voce di tariffa
-
-75
-80
-
-0713.1011
-0713.2011
-0713.3111
-0713.3211
-0713.3311
-0713.3411
-0713.3511
-0713.3911
-0713.4011
-0713.5012
-0713.6011
-0713.9021
-
-80
-
-1001.1939,
-9939
-
-10
-
-80
-
-1002.9039
-
-50
-
-33
-
-1104.2933
-
-3
-
-80
-
-1003.9059
-
-23
-15
-
-6213
-
-75
-
-1003.9059
-1003.9059
-
-18
-25
-
-5014
-60
-
-1004.9039
-1004.9039
-
-Frumento (grano) e frumento
-segalato:
-per usi tecnici
-10
-Segale:
-per usi tecnici
-Orzo:
-malto poco germogliato o
-per la fabbricazione di malto
-per la fabbricazione di
-succedanei del caffè
-per l’alimentazione umana
-per usi tecnici
-Avena:
-per l’alimentazione umana
-per usi tecnici
-
-Aggiornato dal n. II delle O del DFE del 25 giu. 2008 (RU 2008 3827), del 26 ott. 2011
-(RU 2011 6497) e dal I dell'O del DFE del 14 giu.2012, in vigore dal 1° lug. 2012
-(RU 2012 3571).
-In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
-l’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01) va pagata
-posticipatamente l’aliquota di dazio fuori del contingente per l’orzo della voce di tariffa
-1003.9049.
-In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
-l’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01) va pagata
-posticipatamente l’aliquota di dazio fuori del contingente per l’avena della voce di tariffa
-1004.9029.
-
-9
-
-916.112.231
-
-Agricoltura
-
-Voce di tariffa
-
-Designazione della merce
-
-1005.
-
-Granoturco:
-per l’alimentazione umana
-25
-per usi tecnici
-10
-Riso:
-riso greggio (riso paddy o
-risone) per la trasformazione
-industriale in riso pronto per il
-consumo, per l’alimentazione
-umana
-riso decorticato (riso cargo o
-riso bruno) per la trasformazione industriale in riso pronto
-per il consumo, per
-l’alimentazione umana
-Sorgo a grani:
-per l’alimentazione umana
-50
-per usi tecnici
-3
-Grano saraceno:
-per l’alimentazione umana
-50
-per usi tecnici
-3
-Miglio:
-per l’alimentazione umana
-50
-per usi tecnici
-3
-Scagliola:
-per l’alimentazione umana
-50
-per usi tecnici
-3
-Fonio (Digitaria spp.):
-per l’alimentazione umana
-50
-per usi tecnici
-3
-Quinoa
-(Chenopodium quinoa):
-per l’alimentazione umana
-50
-per usi tecnici
-3
-Triticale:
-per l’alimentazione umana
-50
-per usi tecnici
-10
-Altri cereali:
-per l’alimentazione umana
-50
-per usi tecnici
-3
-Cereali mondati, per
-l’alimentazione umana:
-di avena:
-60
-50
-di miglio:
-di orzo:
-60
-Malto, anche torrefatto:
-
-1006.
-
-9021
-9040
-1090
-
-2090
-
-1007.
-1008.
-
-9029
-9040
-1029
-1040
-2929
-2940
-3020
-3040
-4029
-4040
-5029
-5040
-6039
-6050
-9027
-9040
-
-1104.
-2220
-2922
-2932
-1107.
-15
-
-10
-
-Onere
-all’importazione
-in % dell’aliquota di dazio
-per l’alimentazione degli
-animali
-
-Smercio minimo
-in kg per 100 kg
-della merce non
-utilizzata per
-l’alimentazione
-degli animali
-(valori di resa)
-
-Mancato
-raggiungimento
-gravato con
-l’aliquota della
-voce di tariffa
-
-5515
-80
-
-1005.9039
-1005.9039
-
-70
-
-1006.1029
-
-76
-
-1006.2029
-
-20
-80
-
-1007.9039
-1007.9039
-
-20
-80
-
-1008.1039
-1008.1039
-
-20
-80
-
-1104.2923
-1008.2939
-
-20
-80
-
-1008.3039
-1008.3039
-
-20
-80
-
-1008.4039
-1008.4039
-
-20
-80
-
-1008.5039
-1008.5039
-
-20
-80
-
-1008.6049
-1008.6049
-
-20
-80
-
-1008.9037
-1008.9037
-
-28
-36
-28
-
-1104.2230
-1104.2923
-1104.2933
-
-In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
-l’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01) va pagata
-posticipatamente l’aliquota di dazio fuori del contingente per il granoturco della voce di
-tariffa 1005.9029.
-
-916.112.231
-
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
-
-Voce di tariffa
-
-1012, 2012
-1201.
-9091
-1209.
-2912
-9912
-
-Designazione della merce
-
-Onere
-all’importazione
-in % dell’aliquota di dazio
-per l’alimentazione degli
-animali
-
-Smercio minimo
-in kg per 100 kg
-della merce non
-utilizzata per
-l’alimentazione
-degli animali
-(valori di resa)
-
-Mancato
-raggiungimento
-gravato con
-l’aliquota della
-voce di tariffa
-
-per l’alimentazione umana
-
-53
-
-33
-
-1107.1013,
-2013
-
-75
-
-1201.9010
-
-80
-80
-
-1209.2911
-1209.9911
-
-Fave di soia, anche
-frantumate:
-per la fabbricazione di derrate 10
-alimentari
-Semi, frutti e spore per usi
-tecnici:
-10
-di vecce e di lupino
-semi di tamarindo
-10
-
-2 Valori di resa dei cereali per l’alimentazione umana
-Voce di tariffa
-
-Designazione della merce
-
-Onere all’importazione in per cento
-per 100 kg di
-merce grezza
-
-1929
-
-Farina:
-di spelta
-52.5
-75.0
-di frumento (grano) o di frumento segalato
-di granoturco
-70.0
-di triticale:
-75.0
-75.0
-di segale
-di riso
-76.0
-di altri cereali
-75.0
-Semole e semolini:
-64.0
-di grano duro
-di altri tipi di frumento (grano)
-75.0
-50.0
-di granoturco
-di segale, di frumento segalato o di triticale
-75.0
-di avena
-62.0
-di riso
-70.0
-75.0
-di frumento (grano, spelta compresa), di segale, di frumento
-segalato o di triticale
-di altri cereali
-75.0
-Agglomerati in forma di pellets:
-di frumento (grano)
-75.0
-75.0
-di segale, di frumento segalato o di triticale
-di altri cereali
-75.0
-Cereali schiacciati o in fiocchi:
-di avena
-60.0
-di frumento (grano), di segale, di frumento segalato o di
-75.0
-triticale
-di orzo
-70.0
-
-1992
-
-di frumento (grano, spelta compresa), di segale, di frumento
-
-1101. 0043
-0048
-1102. 2010
-9011
-9044
-9051
-9061
-1103. 1119
-1199
-1390
-1919
-1929
-1939
-1992
-1999
-2019
-2029
-2099
-1104. 1290
-1919
-
-75.0
-
-11
-
-916.112.231
-
-Voce di tariffa
-
-1999
-2220
-2390
-2913
-2918
-2922
-2932
-2992
-2999
-3089
-1107. 1012
-1092
-1093
-2012
-2092
-2093
-2099
-
-12
-
-Agricoltura
-
-Designazione della merce
-
-segalato o di triticale
-di altri cereali
-Cereali altrimenti lavorati (p. es. mondati, perlati, tagliati o
-spezzati):
-di avena
-di granoturco
-di spelta
-di frumento (grano), di segale, di frumento segalato o
-di triticale
-di miglio
-di orzo
-di frumento (grano, spelta compresa), di segale, di frumento
-segalato o di triticale
-di altri cereali
-di germi di cereali, interi, schiacciati, in fiocchi o macinati
-Malto, anche torrefatto:
-non torrefatto, non franto
-non torrefatto:
-di frumento (grano, spelta compresa), di segale, di frumento
-segalato o di triticale
-di altri cereali
-torrefatto, non franto
-di frumento (grano, spelta compresa), di segale, di frumento
-segalato o di triticale
-torrefatto
-altro
-
-Onere all’importazione in per cento
-per 100 kg di
-merce grezza
-
-75.0
-65.0
-36.0
-70.0
-75.0
-75.0
-70.0
-75.0
-75.0
-75.0
-75.0
-75.0
-75.0
-75.0
-75.0
-75.0
-75.0
-
-916.112.231
-
-Agevolazioni doganali applicabili agli alimenti per animali
-e ai semi oleosi
-
-Allegato 316
-(art. 2a cpv. 1 e 2)
-
-Ricetta standard degli alimenti preparati per animali
-delle voci di tariffa 2309.9011/9082/9089
-Alimento per animali
-
-Voce di tariffa
-
-Aliquota in funzione
-della ricetta standard
-per l’aggravio daziario
-%
-
-Piselli proteici
-Frumento
-Orzo
-Avena
-Granoturco
-Rotture di riso
-Altri alimenti per animali
-Grassi
-Melassa
-Crusche
-Glutine di granoturco
-Residui solidi di soia
-Residui solidi o panelli di colza
-Premiscele
-Amidi e fecole
-
-0713.1011
-1001.9939
-1003.9059
-1004.9039
-1005.9039
-1006.4029
-1107.1013
-1502.1011
-1703.9091
-2302.3020
-2303.1018
-2304.0010
-2306.4110
-2309.9082
-3505.1010
-
-2.00
-24.00
-21.00
-1.00
-22.50
-2.00
-1.50
-0.50
-2.50
-1.50
-2.50
-13.50
-3.00
-2.00
-0.50
-
-Totale
-
-16
-
-100.00
-
-Introdotto dal n. II dell’O del DFE del 9 giu. 2006 (RU 2006 2523, 2010 509). Aggiornato
-dal n. I delle O del DFE del 16 nov. 2009 (RU 2009 5881) e dal n. II del 26 ott. 2011, in
-vigore dal 1° gen. 2012 (RU 2011 6497).
-
-13
-
-916.112.231
-
-Agricoltura
-
-Ricetta standard degli alimenti preparati per animali
-della voce di tariffa 2309.9081
-Alimento per animali
-
-Voce di tariffa
-
-Aliquota in funzione
-della ricetta standard
-per l’aggravio daziario
-%
-
-Latte scremato in polvere
-Latticello in polvere
-Siero di latte in polvere
-Grasso misto (GM)
-Destrosio
-Amidi e fecole pregelatinizzate
-Proteine di patate
-Proteine di frumento
-Proteine di soia
-Crema di avena
-Premiscele
-
-0402.1000
-0403.9099
-0404.1000
-1517.9010
-1702.3021
-3505.1010
-2303.1011
-1109.0000
-2304.0010
-1102.9062
-2309.9082
-
-41.0
-2.5
-9.0
-20.5
-11.0
-2.5
-1.0
-2.0
-2.5
-3.0
-5.0
-
-Totale
-
-14
-
-100.0
+# Valori di resa dei prodotti agricoli oleosi
+
+| Voce di tariffa | Designazione della merce | Onere all’importazione Resa per 100 kg di merce grezza in per cento |  |
+|---|---|---|---|
+|  |  | Oli/grassi<br>Base: raffinati | Panelli e grumi oleosi/estrazione |
+| 0802. | Altre frutta a guscio, fresche o secche, anche sgusciate o decorticate: |  |  |
+|  | nocciole: |  |  |
+|  | con guscio: |  |  |
+| 2120 | per la fabbricazione di oli |  | 87,5 |
+|  | sgusciate: |  |  |
+| 2220 | per la fabbricazione di oli |  | 87,5 |
+|  | noci comuni: con guscio: |  |  |
+| 3120 | per la fabbricazione di oli |  | 62,5 |
+|  | sgusciate: |  |  |
+| 3220 | per la fabbricazione di oli |  | 62,5 |
+| 1201. | Fave di soia, anche frantumate: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 9021 | per l’alimentazione di animali: |  | 82 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 9023 | tramite estrazione | 17 | 78 |
+| 9024 | tramite pressatura | 13 | 82 |
+|  | altri: |  |  |
+| 9026 | tramite estrazione |  | 78 |
+| 9027 | tramite pressatura |  | 82 |
+| 1202. | Arachidi non tostate né altrimenti cotte, anche sgusciate o frantumate: |  |  |
+|  | con guscio: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 4121 | per l’alimentazione di animali: |  | 55 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 4123 | tramite estrazione | 35 | 50 |
+| 4124 | tramite pressatura | 30 | 55 |
+|  | altri: |  |  |
+| 4126 | tramite estrazione |  | 50 |
+| 4127 | tramite pressatura |  | 55 |
+|  | sgusciate o frantumate: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 4221 | per l’alimentazione di animali: |  | 55.5 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 4223 | tramite estrazione | 43 | 52 |
+| 4224 | tramite pressatura | 39.5 | 55.5 |
+|  | altri: |  |  |
+| 4226 | tramite estrazione |  | 52 |
+| 4227 | tramite pressatura |  | 55.5 |
+| 1203. | Copra: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 0021 | per l’alimentazione di animali |  | 41 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 0023 | tramite estrazione | 58 | 37 |
+| 0024 | tramite pressatura | 54 | 41 |
+|  | altro |  |  |
+| 0026 | tramite estrazione |  | 37 |
+| 0027 | tramite pressatura |  | 41 |
+| 1204. | Semi di lino, anche frantumati: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 0021 | per l’alimentazione di animali |  | 65 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 0023 | tramite estrazione | 35 | 60 |
+| 0024 | tramite pressatura | 30 | 65 |
+|  | altri: |  |  |
+| 0026 | tramite estrazione |  | 60 |
+| 0027 | tramite pressatura |  | 65 |
+| 1205. | Semi di ravizzone o di colza, anche frantumati: |  |  |
+|  | Semi di ravizzone o di colza a basso tenore di acido erucico: |  |  |
+|  | semi di ravizzone: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 1021 | per l’alimentazione di animali |  | 63 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 1023 | tramite estrazione | 37 | 58 |
+| 1024 | tramite pressatura | 32 | 63 |
+|  | altri: |  |  |
+| 1026 | tramite estrazione |  | 58 |
+| 1027 | tramite pressatura |  | 63 |
+|  | semi di colza: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 1051 | per l’alimentazione di animali |  | 58 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 1053 | tramite estrazione | 42 | 53 |
+| 1054 | tramite pressatura | 37 | 58 |
+|  | altri: |  |  |
+| 1056 | tramite estrazione |  | 53 |
+| 1057 | tramite pressatura |  | 58 |
+|  | altri: |  |  |
+|  | semi di ravizzone: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 9021 | per l’alimentazione di animali |  | 63 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 9023 | tramite estrazione | 37 | 58 |
+| 9024 | tramite pressatura | 32 | 63 |
+|  | altri: |  |  |
+| 9026 | tramite estrazione |  | 58 |
+| 9027 | tramite pressatura |  | 63 |
+|  | semi di colza: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 9051 | per l’alimentazione di animali |  | 58 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 9053 | tramite estrazione | 42 | 53 |
+| 9054 | tramite pressatura | 37 | 58 |
+|  | altri: |  |  |
+| 9056 | tramite estrazione |  | 53 |
+| 9057 | tramite pressatura |  | 58 |
+| 1206. | Semi di girasole, anche frantumati, non sgusciati: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 0021 | per l’alimentazione di animali |  | 51 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 0023 | tramite estrazione | 40 | 45 |
+| 0024 | tramite pressatura | 34 | 51 |
+|  | altri: |  |  |
+| 0026 | tramite estrazione |  | 45 |
+| 0027 | tramite pressatura |  | 51 |
+|  | sgusciati: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 0041 | per l’alimentazione di animali |  | 55 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 0053 | tramite estrazione | 45 | 50 |
+| 0054 | tramite pressatura | 50 | 55 |
+|  | altri: |  |  |
+| 0056 | tramite estrazione |  | 50 |
+| 0057 | tramite pressatura |  | 55 |
+| 1207. | Altri semi e frutti oleosi, anche frantumati: |  |  |
+|  | noci e mandorle di palmisti: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 1021 | per l’alimentazione di animali |  | 58 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 1023 | tramite estrazione | 42 | 53 |
+| 1024 | tramite pressatura | 37 | 58 |
+|  | altri: |  |  |
+| 1026 | tramite estrazione |  | 53 |
+| 1027 | tramite pressatura |  | 58 |
+|  | Semi di cotone: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 2921 | per l’alimentazione di animali: |  | 80 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 2923 | tramite estrazione | 20 | 75 |
+| 2924 | tramite pressatura | 15 | 80 |
+|  | altri: |  |  |
+| 2926 | tramite estrazione |  | 75 |
+| 2927 | tramite pressatura |  | 80 |
+|  | Semi di ricino: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 3021 | per l’alimentazione di animali |  | 55 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 3023 | tramite estrazione | 45 | 50 |
+| 3024 | tramite pressatura | 50 | 55 |
+|  | altri: |  |  |
+| 3026 | tramite estrazione |  | 50 |
+| 3027 | tramite pressatura |  | 55 |
+|  | Semi di sesamo: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 4021 | per l’alimentazione di animali |  | 50 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 4023 | tramite estrazione | 50 | 45 |
+| 4024 | tramite pressatura | 45 | 50 |
+|  | altri: |  |  |
+| 4026 | tramite estrazione |  | 45 |
+| 4027 | tramite pressatura |  | 50 |
+|  | Semi di senape: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 5021 | per l’alimentazione di animali |  | 80 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 5023 | tramite estrazione | 20 | 75 |
+| 5024 | tramite pressatura | 15 | 80 |
+|  | altri: |  |  |
+| 5026 | tramite estrazione |  | 75 |
+| 5027 | tramite pressatura |  | 80 |
+|  | Semi di cartamo: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 6021 | per l’alimentazione di animali |  | 75 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 6023 | tramite estrazione | 25 | 70 |
+| 6024 | tramite pressatura | 20 | 75 |
+|  | altri: |  |  |
+| 6026 | tramite estrazione |  | 70 |
+| 6027 | tramite pressatura |  | 75 |
+|  | Semi di melone: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 7021 | per l’alimentazione di animali: |  | 65 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 7023 | tramite estrazione | 50 | 45 |
+| 7024 | tramite pressatura | 45 | 50 |
+|  | altri: |  |  |
+| 7026 | tramite estrazione |  | 45 |
+| 7027 | tramite pressatura |  | 50 |
+|  | Semi di papavero: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 9113 | per l’alimentazione di animali |  | 60 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 9114 | tramite estrazione | 40 | 55 |
+| 9115 | tramite pressatura | 35 | 60 |
+| 9116 | tramite estrazione |  | 55 |
+| 9117 | tramite pressatura |  | 60 |
+|  | Semi di karité: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 9922 | per l’alimentazione di animali |  | 65 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 9923 | tramite estrazione | 35 | 60 |
+| 9924 | tramite pressatura | 30 | 65 |
+|  | altri: |  |  |
+| 9925 | tramite estrazione |  | 60 |
+| 9926 | tramite pressatura |  | 65 |
+|  | altri: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+|  | altri: |  |  |
+|  | per la fabbricazione dell’olio: |  |  |
+| 9983 | per l’alimentazione di animali: |  | 65 |
+|  | per la fabbricazione di oli commestibili: |  |  |
+| 984 | tramite estrazione | 50 | 45 |
+| 9985 | tramite pressatura | 45 | 50 |
+|  | altri: |  |  |
+| 9986 | tramite estrazione |  | 45 |
+| 9987 | tramite pressatura |  | 50 |
+
+Allegato 2
+
+# 1 Valori di resa dei prodotti trasformati
+
+| Voce di tariffa | Designazione della merce | Onere all’importazione in % dell’ali-quota di dazio per l’alimentazione degli animali | Smercio minimo in kg per 100 kg della merce non utilizzata per l’alimentazione degli animali (valori di resa) | Mancato raggiungimento gravato con l’aliquota della voce di tariffa |
+|---|---|---|---|---|
+| 0713. | Legumi da granella, interi, non lavorati: |  |  |  |
+| 1012, 1019 | per usi tecnici | 10 | 75 | 0713.1011 |
+| 2012, 2019 | per la fabbricazione di derrate alimentari | 5 | 80 | 0713.2011 |
+| 3112, 3119 |  |  |  | 0713.3111 |
+| 3212, 3219 |  |  |  | 0713.3211 |
+| 3312, 3319 |  |  |  | 0713.3311 |
+| 3412, 3419 |  |  |  | 0713.3411 |
+| 3512, 3519 |  |  |  | 0713.3511 |
+| 3912, 3919 |  |  |  | 0713.3911 |
+| 4012, 4019 |  |  |  | 0713.4011 |
+| 5013, 5019 |  |  |  | 0713.5012 |
+| 6012, 6019 |  |  |  | 0713.6011 |
+| 9022, 9029 |  |  |  | 0713.9021 |
+| 1001. | Frumento (grano) e frumento segalato: |  |  |  |
+| 1940, 9940 | per usi tecnici | 10 | 80 | 1001.1939, 9939 |
+| 1002. | Segale: |  |  |  |
+| 9040 | per usi tecnici | 10 | 80 | 1002.9039 |
+| 1003. | Orzo: |  |  |  |
+| 9020 | malto poco germogliato o per la fabbricazione di malto | 50 | 33 | 1104.2933 |
+| 9030 | per la fabbricazione di succedanei del caffè | 3 | 80 | 1003.9059 |
+| 9041 | per l’alimentazione umana | 23 | 62[^12] | 1003.9059 |
+| 9060 | per usi tecnici | 15 | 75 | 1003.9059 |
+| 1004. | Avena: |  |  |  |
+| 9021 | per l’alimentazione umana | 18 | 50[^13] | 1004.9039 |
+| 9040 | per usi tecnici | 25 | 60 | 1004.9039 |
+| 1005. | Granoturco: |  |  |  |
+| 9021 | per l’alimentazione umana | 25 | 55[^14] | 1005.9039 |
+| 9040 | per usi tecnici | 10 | 80 | 1005.9039 |
+| 1006. | Riso: |  |  |  |
+| 1090 | riso greggio (riso paddy o risone) per la trasformazione industriale in riso pronto per il consumo, per l’alimentazione umana |  | 70 | 1006.1029 |
+| 2090 | riso decorticato (riso cargo o riso bruno) per la trasformazione industriale in riso pronto per il consumo, per l’alimentazione umana |  | 76 | 1006.2029 |
+| 1007. | Sorgo a grani: |  |  |  |
+| 9029 | per l’alimentazione umana | 50 | 20 | 1007.9039 |
+| 9040 | per usi tecnici | 3 | 80 | 1007.9039 |
+| 1008. | Grano saraceno: |  |  |  |
+| 1029 | per l’alimentazione umana | 50 | 20 | 1008.1039 |
+| 1040 | per usi tecnici | 3 | 80 | 1008.1039 |
+|  | Miglio: |  |  |  |
+| 2929 | per l’alimentazione umana | 50 | 20 | 1104.2923 |
+| 2940 | per usi tecnici | 3 | 80 | 1008.2939 |
+|  | Scagliola: |  |  |  |
+| 3020 | per l’alimentazione umana | 50 | 20 | 1008.3039 |
+| 3040 | per usi tecnici | 3 | 80 | 1008.3039 |
+|  | Fonio *(Digitaria spp.)*: |  |  |  |
+| 4029 | per l’alimentazione umana | 50 | 20 | 1008.4039 |
+| 4040 | per usi tecnici | 3 | 80 | 1008.4039 |
+|  | Quinoa <br>*(Chenopodium quin**o**a)*: |  |  |  |
+| 5029 | per l’alimentazione umana | 50 | 20 | 1008.5039 |
+| 5040 | per usi tecnici | 3 | 80 | 1008.5039 |
+|  | Triticale: |  |  |  |
+| 6039 | per l’alimentazione umana | 50 | 20 | 1008.6049 |
+| 6050 | per usi tecnici | 10 | 80 | 1008.6049 |
+|  | Altri cereali: |  |  |  |
+| 9027 | per l’alimentazione umana | 50 | 20 | 1008.9037 |
+| 9040 | per usi tecnici | 3 | 80 | 1008.9037 |
+| 1104. | Cereali mondati, per l’alimentazione umana: |  |  |  |
+| 2220 | di avena: | 60 | 28 | 1104.2230 |
+| 2922 | di miglio: | 50 | 36 | 1104.2923 |
+| 2932 | di orzo: | 60 | 28 | 1104.2933 |
+| 1107. | Malto, anche torrefatto: |  |  |  |
+| 1012, 2012 | per l’alimentazione umana | 53 | 33 | 1107.1013, 2013 |
+| 1201. | Fave di soia, anche frantumate: |  |  |  |
+| 9091 | per la fabbricazione di derrate alimentari | 10 | 75 | 1201.9010 |
+| 1209. | Semi, frutti e spore per usi tecnici: |  |  |  |
+| 2912 | di vecce e di lupino | 10 | 80 | 1209.2911 |
+| 9912 | semi di tamarindo | 10 | 80 | 1209.9911 |
+
+# 2 Valori di resa dei cereali per l’alimentazione umana
+
+| Voce di tariffa | Designazione della merce | Onere all’importazione in per cento per 100 kg di merce grezza |
+|---|---|---|
+|  | Farina: |  |
+| 1101. 0043 | di spelta | 52.5 |
+| 0048 | di frumento (grano) o di frumento segalato | 75.0 |
+| 1102. 2010 | di granoturco | 70.0 |
+| 9011 | di triticale: | 75.0 |
+| 9044 | di segale | 75.0 |
+| 9051 | di riso | 76.0 |
+| 9061 | di altri cereali | 75.0 |
+|  | Semole e semolini: |  |
+| 1103. 1119 | di grano duro | 64.0 |
+| 1199 | di altri tipi di frumento (grano) | 75.0 |
+| 1390 | di granoturco | 50.0 |
+| 1919 | di segale, di frumento segalato o di triticale | 75.0 |
+| 1929 | di avena | 62.0 |
+| 1939 | di riso | 70.0 |
+| 1992 | di frumento (grano, spelta compresa), di segale, di frumento segalato o di triticale | 75.0 |
+| 1999 | di altri cereali | 75.0 |
+|  | Agglomerati in forma di pellets: |  |
+| 2019 | di frumento (grano) | 75.0 |
+| 2029 | di segale, di frumento segalato o di triticale | 75.0 |
+| 2099 | di altri cereali | 75.0 |
+|  | Cereali schiacciati o in fiocchi: |  |
+| 1104. 1290 | di avena | 60.0 |
+| 1919 | di frumento (grano), di segale, di frumento segalato o di triticale | 75.0 |
+| 1929 | di orzo | 70.0 |
+| 1992 | di frumento (grano, spelta compresa), di segale, di frumento segalato o di triticale | 75.0 |
+| 1999 | di altri cereali | 75.0 |
+|  | Cereali altrimenti lavorati (p. es. mondati, perlati, tagliati o spezzati): |  |
+| 2220 | di avena | 65.0 |
+| 2390 | di granoturco | 36.0 |
+| 2913 | di spelta | 70.0 |
+| 2918 | di frumento (grano), di segale, di frumento segalato o di triticale | 75.0 |
+| 2922 | di miglio | 75.0 |
+| 2932 | di orzo | 70.0 |
+| 2992 | di frumento (grano, spelta compresa), di segale, di frumento segalato o di triticale | 75.0 |
+| 2999 | di altri cereali | 75.0 |
+| 3089 | di germi di cereali, interi, schiacciati, in fiocchi o macinati | 75.0 |
+|  | Malto, anche torrefatto: |  |
+| 1107. 1012 | non torrefatto, non franto | 75.0 |
+|  | non torrefatto: |  |
+| 1092 | di frumento (grano, spelta compresa), di segale, di frumento segalato o di triticale | 75.0 |
+| 1093 | di altri cereali | 75.0 |
+| 2012 | torrefatto, non franto | 75.0 |
+| 2092 | di frumento (grano, spelta compresa), di segale, di frumento segalato o di triticale | 75.0 |
+| 2093 | torrefatto | 75.0 |
+| 2099 | altro | 75.0 |
+
+Allegato 3
+
+(art. 2*a* cpv. 1 e 2)
+
+# Ricetta standard degli alimenti preparati per animali delle voci di tariffa 2309.9011/9082/9089
+
+| Alimento per animali | Voce di tariffa | Aliquota in funzione della ricetta standard per l’aggravio daziario % |
+|---|---|---|
+| Piselli proteici | 0713.1011 | 2.00 |
+| Frumento | 1001.9939 | 24.00 |
+| Orzo | 1003.9059 | 21.00 |
+| Avena | 1004.9039 | 1.00 |
+| Granoturco | 1005.9039 | 22.50 |
+| Rotture di riso | 1006.4029 | 2.00 |
+| Altri alimenti per animali | 1107.1013 | 1.50 |
+| Grassi | 1502.1011 | 0.50 |
+| Melassa | 1703.9091 | 2.50 |
+| Crusche | 2302.3020 | 1.50 |
+| Glutine di granoturco | 2303.1018 | 2.50 |
+| Residui solidi di soia | 2304.0010 | 13.50 |
+| Residui solidi o panelli di colza | 2306.4110 | 3.00 |
+| Premiscele | 2309.9082 | 2.00 |
+| Amidi e fecole | 3505.1010 | 0.50 |
+| Totale |  | 100.00 |
+
+# Ricetta standard degli alimenti preparati per animali della voce di tariffa 2309.9081
+
+| Alimento per animali | Voce di tariffa | Aliquota in funzione della ricetta standard per l’aggravio daziario % |
+|---|---|---|
+| Latte scremato in polvere | 0402.1000 | 41.0 |
+| Latticello in polvere | 0403.9099 | 2.5 |
+| Siero di latte in polvere | 0404.1000 | 9.0 |
+| Grasso misto (GM) | 1517.9010 | 20.5 |
+| Destrosio | 1702.3021 | 11.0 |
+| Amidi e fecole pregelatinizzate | 3505.1010 | 2.5 |
+| Proteine di patate | 2303.1011 | 1.0 |
+| Proteine di frumento | 1109.0000 | 2.0 |
+| Proteine di soia | 2304.0010 | 2.5 |
+| Crema di avena | 1102.9062 | 3.0 |
+| Premiscele | 2309.9082 | 5.0 |
+| Totale |  | 100.0 |
+
+[^1]: Nuovo testo giusta il n. I dell’O del DEFR del 25 giu. 2008, in vigore dal 1° lug. 2009 (RU 2008 3827).
+[^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^3]: RS 910.1
+[^4]: RS 916.01
+[^5]: Nuovo testo giusta il n. I dell’O del DEFR del 26 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 6497).
+[^6]: Nuovo testo giusta il n. I dell’O del DEFR del 22 giu. 2010, in vigore dal 15 lug. 2010 (RU 2010 2857).
+[^7]: Nuovo testo giusta il n. I dell’O del DEFR del 25 giu. 2008, in vigore dal 1° lug. 2009 (RU 2008 3827).
+[^8]: Introdotto dal n. I dell’O del DEFR del 9 giu. 2006 (RU 2006 2523). Nuovo testo giusta il n. I dell’O del DEFR del 25 giu. 2008, in vigore dal 1° lug. 2009 (RU 2008 3827). Vedi anche la disp. trans. della mod. del 25 giu. 2008 alla fine del presente testo.
+[^9]: RS 632.10,all.
+[^10]: Nuovo testo giusta il n. I dell’O del DEFR del 18 dic. 2002, in vigore dal 1° gen. 2003 (RU 2003 131).
+[^11]: RU 2008 3827
+[^12]: In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta l’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01) va pagata posticipatamente l’aliquota di dazio fuori del contingente per l’orzo della voce di tariffa 1003.9049.
+[^13]: In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta l’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01) va pagata posticipatamente l’aliquota di dazio fuori del contingente per l’avena della voce di tariffa 1004.9029.
+[^14]: In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta l’art. 32 cpv. 2 dell’O del 26 ott. 2011 sulle importazioni agricole (RS 916.01) va pagata posticipatamente l’aliquota di dazio fuori del contingente per il granoturco della voce di tariffa 1005.9029.
