@@ -4,15 +4,15 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée"
 lang: "fr"
-version: "2012-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20120529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20120529-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.138.1
 Ordonnance
 instituant des mesures à l’encontre de la Guinée
-du 24 février 2010 (Etat le 29 mai 2012)
+du 24 février 2010 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -502,5 +502,5 @@ Guinée.
 
 d.d.n.: 1.1.1960
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 11 mai 2012, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DEFR du 11 mai 2012, en vigueur depuis le
 29 mai 2012 (RO 2012 2881).

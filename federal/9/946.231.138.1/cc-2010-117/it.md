@@ -4,15 +4,15 @@ sr: "946.231.138.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/117"
 title: "Ordinanza del 24 febbraio 2010 che istituisce provvedimenti nei confronti della Guinea"
 lang: "it"
-version: "2012-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20120529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20120529-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/117/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-117-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.138.1
 Ordinanza
 che istituisce provvedimenti nei confronti della Guinea
-del 24 febbraio 2010 (Stato 29 maggio 2012)
+del 24 febbraio 2010 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -460,5 +460,5 @@ Guinea.
 
 d.d.n.: 1.1.1960
 
-Nuovo testo giusta il n. I dell'O del DFE dell'11 mag. 2012, in vigore dal 29 mag. 2012
+Nuovo testo giusta il n. I dell’O del DEFR dell’11 mag. 2012, in vigore dal 29 mag. 2012
 (RU 2012 2881).
