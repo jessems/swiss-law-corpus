@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.1"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28517/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/28521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6057"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 16 novembre 1965
 
 sur les prestations complémentaires à l’assurance-vieillesse,
 survivants et invalidité
-
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 19 mars 1965 sur les prestations complémentaires à
 l’assurance-vieillesse, survivants et invalidité et ses dispositions
@@ -27,17 +26,13 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
-
 Cercle des ayants droit
-
 1 Les personnes qui ont leur domicile dans le canton de Fribourg et qui
-
 remplissent les conditions de la loi fédérale ont droit aux prestations
 complémentaires à l’AVS et à l’AI.
 2 Le séjour dans un home, un hôpital ou tout autre établissement ne fonde
-aucune nouvelle compétence. Il en va de même du placement dans une
-famille d’une personne, interdite ou non, décidé par une autorité ou un
-organe de tutelle.
+aucune nouvelle compétence. Il en va de même du placement d’une
+personne dans une famille décidé par une autorité.
 Art. 2
 
 Compétences conférées au canton
@@ -65,19 +60,17 @@ remboursés et peut, selon l’alinéa 3 de cette disposition fédérale, fixer
 des montants maximaux pour le remboursement des frais de maladie et
 d’invalidité.
 Art. 2bis
-…
 
 Déduction pour loyer
 
+…
 Art. 3
 
 Revenu et fortune déterminants dans le temps
 
 ...
 Art. 4
-
 Nature juridique du droit
-
 Le droit aux prestations est incessible, ne peut être donné en gage et est
 soustrait à l’exécution forcée. Toute cession ou mise en gage est nulle.
 L’article 8 est réservé.
@@ -108,7 +101,9 @@ Prestations complémentaires à l'AVS/AI – L
 CHAPITRE III
 Organisation et procédure
 Art. 11
+
 Organisme cantonal
+
 L’application de la présente loi est confiée à la Caisse cantonale de
 compensation AVS (ci-après : la Caisse AVS).
 Art. 12
@@ -119,7 +114,6 @@ Requête et décision
 
 requérant.
 2 Le conseil communal vérifie si les renseignements données sont exacts et
-
 complets, puis transmet la requête à la Caisse AVS qui rend la décision et
 la notifie.
 3 Les communes prennent en charge les frais qui leur sont occasionnés par
@@ -127,8 +121,6 @@ l’application de la présente loi.
 Art. 13
 
 Obligation de renseigner et de garder le secret
-
-1
 
 Celui qui, pour lui-même ou pour un tiers, demande une prestation
 complémentaire ou en reçoit une, doit fournir aux organes chargés de
@@ -143,10 +135,14 @@ de fournir gratuitement aux organes chargés de l’application de la présente
 loi tous les renseignements et les documents qui leur sont nécessaires.
 3 Les organes chargés de l’application de la présente loi sont tenus de
 garder à l’égard des tiers le secret sur leurs constatations.
+1
+
 CHAPITRE IV
 Financement
 Art. 14
+
 Couverture financière
+
 Les prestations et les frais occasionnés à la Caisse AVS par l’application de
 la présente loi sont couverts :
 a) par la subvention fédérale allouée au canton ;
@@ -162,34 +158,33 @@ Art. 15
 Part de l’Etat et des communes
 
 1 L’Etat prend en charge 75 % de la contribution prévue à l’article 14 let. b.
-2
-
-Le solde de la contribution est pris en charge par l’ensemble des
+2 Le solde de la contribution est pris en charge par l’ensemble des
 communes. La répartition entre les communes s’opère au prorata de leur
 population dite légale, sur la base des derniers chiffres arrêtés par le
 Conseil d’Etat.
+
 CHAPITRE V
 Contentieux et dispositions pénales
 Art. 16
-...
 
 Décisions
 
+...
 Art. 17
 
 Voies de droit
-
-1
 
 Le Tribunal cantonal connaît des recours contre les décisions sur
 opposition de la Caisse cantonale de compensation AVS.
 2 Sous réserve des dispositions du droit fédéral, la procédure est régie par le
 code de procédure et de juridiction administrative.
+1
+
 Art. 18
-...
 
 Tribunal fédéral des assurances
 
+...
 Art. 19
 
 Dispositions pénales
@@ -199,32 +194,27 @@ Sont applicables les dispositions pénales de la loi fédérale du 6 octobre
 CHAPITRE VI
 Dispositions complémentaires, transitoires et finales
 Art. 20
+
 Dispositions complémentaires
+
 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires,
 notamment pour l’organisation, la procédure de fixation, de versement et de
 restitution des prestations complémentaires, ainsi que pour le contrôle de la
 Caisse AVS.
 Art. 21
-
 Abrogation
-
 La loi du 8 mai 1962 sur l’aide complémentaire à la vieillesse et aux
 survivants, modifiée et complétée par la loi du 13 novembre 1963 sur l’aide
 complémentaire aux invalides, est abrogée.
-
 4
 
 Prestations complémentaires à l'AVS/AI – L
 
-Art. 22
-
 841.3.1
 
+Art. 22
 Disposition transitoire
-
-1
-
-Jusqu’au 31 décembre 2015, l’Etat prend en charge 100 % de la
+1 Jusqu’au 31 décembre 2015, l’Etat prend en charge 100 % de la
 contribution prévue à l’article 14 let. b.
 2 Durant cette période, l’application des dispositions de l’article 15 est
 suspendue.
