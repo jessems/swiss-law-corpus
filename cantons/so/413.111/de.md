@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.111"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/4019/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.111/versions/4075/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16242"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Volksschulgesetz
 
-Vom 14.09.1969 (Stand 01.08.2012)
+Vom 14.09.1969 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -274,7 +274,7 @@ beschliesst:
 - b) Ermahnung mit Bussenandrohung der Inhaber der elterlichen Sorge auf Antrag der Lehrperson und Bussenverfügung bei erfolgloser Ermahnung (§ 24<sup>bis</sup> Abs. 3);
 - c) Versetzung in eine andere Klasse oder in ein anderes Schulhaus. Nötigenfalls wird die Versetzung an eine Schule einer anderen Gemeinde bei der zuständigen Behörde veranlasst;
 - d) Verweis oder Androhung des Ausschlusses von der Schule gemäss litera e) bei wiederholten oder schweren Verstössen;
-- e)\* Teilweiser oder vollständiger Ausschluss vom Unterricht während höchstens zwölf Wochen pro Schuljahr, mit zwingender Benachrichtigung der Vormundschaftsbehörde für Schüler, welche durch ihr Verhalten den ordentlichen Schulbetrieb erheblich beeinträchtigen oder das eigene Wohl oder dasjenige von anderen Personen schwerwiegend gefährden. Ein Schulausschluss beinhaltet gleichzeitig das Verbot, sich ohne Genehmigung des Schulleiters auf dem Schulareal aufzuhalten.
+- e)\* teilweiser oder vollständiger Ausschluss vom Unterricht während höchstens zwölf Wochen pro Schuljahr, mit zwingender Benachrichtigung der Kindesschutzbehörde für Schüler, welche durch ihr Verhalten den ordentlichen Schulbetrieb erheblich beeinträchtigen oder das eigene Wohl oder dasjenige von anderen Personen schwerwiegend gefährden. Bei einem Schulausschluss ist es gleichzeitig verboten, sich ohne Genehmigung des Schulleiters auf dem Schulareal aufzuhalten.
 
 ###### § 24<sup>quater</sup>\* c) Verfahren
 
@@ -288,7 +288,7 @@ beschliesst:
 
 <sup>1</sup> Bei einem Ausschluss sorgen die Inhaber der elterlichen Sorge, nötigenfalls unter Beizug von Fachstellen, für eine angemessene Betreuung und Beschäftigung, mit dem Ziel der Wiedereingliederung und ordentlichen Beendigung der obligatorischen Schulzeit. Die Lehrperson plant rechtzeitig die Wiedereingliederung.
 
-<sup>2</sup> Bei einem Ausschluss von der Schule (§ 24<sup>ter</sup> Abs. 3 lit. e) trifft die Vormundschaftsbehörde die nötigen Abklärungen und ordnet die erforderlichen schulexternen Massnahmen an.
+<sup>2</sup> Bei einem Ausschluss von der Schule (§ 24<sup>ter</sup> Abs. 3 Bst. e) trifft die Kindesschutzbehörde die nötigen Abklärungen und ordnet die erforderlichen schulexternen Massnahmen an.\*
 
 <sup>3</sup> Die Kostentragung für die Betreuung und Beschäftigung der von der Schule ausgeschlossenen Schüler richtet sich nach den Bestimmungen des zivilrechtlichen Kindesschutzes.
 
@@ -1272,6 +1272,8 @@ GS 84, 361
 | 24.01.2012 | 01.08.2012 | § 80 Abs. 5 | geändert | GS 2012, 5 |
 | 24.01.2012 | 01.08.2012 | Titel 7.4. | eingefügt | GS 2012, 5 |
 | 24.01.2012 | 01.08.2012 | § 100 | eingefügt | GS 2012, 5 |
+| 25.01.2012 | 01.01.2013 | § 24<sup>ter</sup> Abs. 3, e) | geändert | GS 2012, 8 |
+| 25.01.2012 | 01.01.2013 | § 24<sup>quinquies</sup> Abs. 2 | geändert | GS 2012, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1348,8 +1350,10 @@ GS 84, 361
 | § 24<sup>ter</sup> Abs. 1 | 16.05.2007 | 01.01.2008 | geändert | - |
 | § 24<sup>ter</sup> Abs. 3 | 16.05.2007 | 01.01.2008 | geändert | - |
 | § 24<sup>ter</sup> Abs. 3, e) | 16.05.2007 | 01.01.2008 | geändert | - |
+| § 24<sup>ter</sup> Abs. 3, e) | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 24<sup>quater</sup> | 16.05.2007 | 01.01.2008 | totalrevidiert | - |
 | § 24<sup>quinquies</sup> | 31.08.2004 | 01.01.2005 | eingefügt | - |
+| § 24<sup>quinquies</sup> Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 24<sup>sexies</sup> | 31.08.2004 | 01.01.2005 | eingefügt | - |
 | § 25 Abs. 1 | 24.04.2005 | 01.08.2006 | geändert | - |
 | § 25 Abs. 4 | 26.11.2006 | 01.01.2008 | geändert | GS 101, 227 |
