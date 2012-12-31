@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2012-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/1466/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/1563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.08.2012)
+Vom 19.01.1993 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -338,7 +338,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeinderat, bei Gemeindeverbänden der Vorstand, bestimmt die Beitragspflichtigen und deren einzelne Beiträge an die Grob- und Feinerschliessung in einem Beitragsplan. Dieser wird während 30 Tagen öffentlich aufgelegt. In Verfahren, die nur wenige Grundeigentümer betreffen, kann die öffentliche Auflage entweder durch eine auf die Beteiligten beschränkte Auflage oder durch Einzelverfügungen mit Zustellung des Kostenverteilers ersetzt werden.
 
-<sup>2</sup> Gegen den Beitragsplan kann während der Auflagefrist, gegen andere Abgabeverfügungen innert 30 Tagen seit Zustellung, beim verfügenden Organ Einsprache erhoben werden. Einspracheentscheide können mit Beschwerde bei der Schätzungskommission angefochten werden. \*
+<sup>2</sup> Gegen den Beitragsplan kann während der Auflagefrist, gegen andere Abgabeverfügungen innert 30 Tagen seit Zustellung, beim verfügenden Organ Einsprache erhoben werden. Einspracheentscheide können mit Beschwerde beim Spezialverwaltungsgericht angefochten werden. \*
 
 <sup>3</sup> … \*
 
@@ -360,7 +360,7 @@ beschliesst:
 
 <sup>1</sup> Eigentümer von Grundstücken, die im Einzugsgebiet der durch andere Grundeigentümer erstellten Erschliessungsanlagen liegen, sind zur Mitbenutzung berechtigt. Über die Ausgestaltung des Anspruchs auf Mitbenutzung entscheidet der Gemeinderat.
 
-<sup>2</sup> Auf Begehren der Grundeigentümer setzt die Schätzungskommission die Höhe der vorläufigen Kostenbeteiligung bis zur Übernahme der Erschliessungsanlagen durch die Gemeinde fest.
+<sup>2</sup> Auf Begehren der Grundeigentümer setzt das Spezialverwaltungsgericht die Höhe der vorläufigen Kostenbeteiligung bis zur Übernahme der Erschliessungsanlagen durch die Gemeinde fest. \*
 
 # 4. Nutzungs-, Bau- und Schutzvorschriften
 
@@ -404,7 +404,7 @@ beschliesst:
 
 <sup>2</sup> Die Grösse der Ausgleichsfläche entspricht höchstens 15 % der Fläche, die durch das Bauvorhaben verändert wird. Bei Materialabbaustellen kann der ökologische Ausgleich während des Abbaus geleistet werden.
 
-<sup>3</sup> Die Gemeinden können zweckgebundene Ersatzabgaben einführen. Entscheide über Ersatzabgaben können bei der Schätzungskommission angefochten werden.
+<sup>3</sup> Die Gemeinden können zweckgebundene Ersatzabgaben einführen. Entscheide über Ersatzabgaben können beim Spezialverwaltungsgericht angefochten werden. \*
 
 ###### § 40b \* Schutz der Kulturgüter
 
@@ -532,7 +532,7 @@ beschliesst:
 
 <sup>1</sup> Gemeinden, die ein Parkleitsystem einführen, können die Eigentümer öffentlich zugänglicher Parkierungsanlagen im Verfahren nach § 95 verpflichten, Daten über den Belegungsgrad zu liefern und sich angemessen an den Kosten zu beteiligen.
 
-<sup>2</sup> Gegen die Entscheide des Gemeinderats über die Kostenbeteiligung kann Einsprache und dann Beschwerde bei der Schätzungskommission geführt werden.
+<sup>2</sup> Gegen die Entscheide des Gemeinderats über die Kostenbeteiligung kann Einsprache und dann Beschwerde beim Spezialverwaltungsgericht geführt werden. \*
 
 ###### § 55 Pflicht zur Erstellung von Parkfeldern \*
 
@@ -605,7 +605,7 @@ beschliesst:
 
 ###### § 61 Vereinfachtes Verfahren
 
-<sup>1</sup> Der Gemeinderat kann Bauvorhaben, die weder nachbarliche noch öffentliche Interessen berühren, nach schriftlicher Mitteilung an direkte Anstösser ohne Auflage, Veröffentlichung und Profilierung bewilligen.
+<sup>1</sup> Der Gemeinderat kann Bauvorhaben von geringer Bedeutung ohne Auflage, Veröffentlichung und Profilierung bewilligen. Den direkten Anstössern ist Gelegenheit zu geben, innert 30 Tagen Einwendungen zu erheben, wenn sie nicht im Voraus schriftlich dem Bauvorhaben zugestimmt haben. \*
 
 ###### § 62 Vorentscheid
 
@@ -757,7 +757,7 @@ beschliesst:
   -  die Anordnungsverfügung des Gemeinderates
   -  den Bereinigungsplan.
 
-<sup>2</sup> Einspracheentscheide können mit Beschwerde an die Schätzungskommission weitergezogen werden.
+<sup>2</sup> Einspracheentscheide können mit Beschwerde an das Spezialverwaltungsgericht weitergezogen werden. \*
 
 ###### § 79 Kosten
 
@@ -995,7 +995,7 @@ beschliesst:
 
 <sup>1</sup> Bei Verkehrsunterbrechungen auf öffentlichen Strassen kann der Verkehr auf andere Strassen umgeleitet werden.
 
-<sup>2</sup> Der Eigentümer einer unterbrochenen Strasse hat die Eigentümer der durch die Umleitung beanspruchten Strassen für den entstandenen Schaden zu entschädigen. Im Streitfall entscheidet die Schätzungskommission.
+<sup>2</sup> Der Eigentümer einer unterbrochenen Strasse hat die Eigentümer der durch die Umleitung beanspruchten Strassen für den entstandenen Schaden zu entschädigen. Im Streitfall entscheidet das Spezialverwaltungsgericht. \*
 
 ## 6.6. Öffentliche Strassen und benachbartes Grundeigentum
 
@@ -1246,17 +1246,17 @@ beschliesst:
 
 <sup>2</sup> Der Ausdehnungsanspruch steht in jedem Fall sowohl dem Enteigneten als auch dem Enteigner zu, wenn die Teilenteignung den Wert des betroffenen Rechtes um mehr als zwei Drittel vermindert.
 
-<sup>3</sup> Die Schätzungskommission entscheidet über den Anspruch. Wird er bejaht, so setzt sie die bei Teil- und Gesamtenteignung zu leistenden Entschädigungen fest und eröffnet sie den Parteien. Der Gesuchsteller hat innert 60 Tagen zu erklären, ob er die Teilenteignung oder die Enteignung des ganzen Rechts bzw. die vorübergehende oder die dauernde Enteignung wählt.
+<sup>3</sup> Das Spezialverwaltungsgericht entscheidet über den Anspruch. Wird er bejaht, so setzt es die bei Teil- und Gesamtenteignung zu leistenden Entschädigungen fest und eröffnet sie den Parteien. Der Gesuchsteller hat innert 60 Tagen zu erklären, ob er die Teilenteignung oder die Enteignung des ganzen Rechts bzw. die vorübergehende oder die dauernde Enteignung wählt. \*
 
 ###### § 135 Zueignung
 
-<sup>1</sup> Restgrundstücke und für den Enteignungszweck nicht benötigte Teilflächen kann die Schätzungskommission den Eigentümern angrenzender Grundstücke gegen angemessene Vergütung zuteilen, sofern dadurch keine übermässige Belastung entsteht und eine selbstständige Verwendung nicht möglich ist.
+<sup>1</sup> Restgrundstücke und für den Enteignungszweck nicht benötigte Teilflächen kann das Spezialverwaltungsgericht den Eigentümern angrenzender Grundstücke gegen angemessene Vergütung zuteilen, sofern dadurch keine übermässige Belastung entsteht und eine selbstständige Verwendung nicht möglich ist. \*
 
-<sup>2</sup> Unter den gleichen Voraussetzungen kann die Schätzungskommission Flächen aufgehobener oder verlegter Strassen und Gewässer den Eigentümern angrenzender Grundstücke zuteilen.
+<sup>2</sup> Unter den gleichen Voraussetzungen kann das Spezialverwaltungsgericht Flächen aufgehobener oder verlegter Strassen und Gewässer den Eigentümern angrenzender Grundstücke zuteilen. \*
 
 ###### § 136 Verzicht
 
-<sup>1</sup> Der Enteigner kann innert 60 Tagen seit der rechtskräftigen Festsetzung der Entschädigung dem Enteigneten schriftlich den Verzicht auf die Enteignung erklären, sofern er nicht von einer vorzeitigen Besitzeinweisung Gebrauch gemacht hat. Über Gesuche um Fristerstreckung von höchstens nochmals 60 Tagen entscheidet die Schätzungskommission endgültig.
+<sup>1</sup> Der Enteigner kann innert 60 Tagen seit der rechtskräftigen Festsetzung der Entschädigung dem Enteigneten schriftlich den Verzicht auf die Enteignung erklären, sofern er nicht von einer vorzeitigen Besitzeinweisung Gebrauch gemacht hat. Über Gesuche um Fristerstreckung von höchstens nochmals 60 Tagen entscheidet das Spezialverwaltungsgericht endgültig. \*
 
 <sup>2</sup> Der Enteignete kann innert 6 Monaten seit der Verzichterklärung Ersatz des ihm durch das Enteignungsverfahren entstandenen Schadens geltend machen. Ferner kann er das im Grundbuch angemerkte Veränderungsverbot löschen lassen.
 
@@ -1264,7 +1264,7 @@ beschliesst:
 
 <sup>1</sup> Der Enteignete kann die Rückübertragung seines Rechts verlangen, wenn feststeht, dass es nicht zweckentsprechend verwendet wird. Er hat die erhaltene Entschädigung dem Enteigner zurückzuerstatten.
 
-<sup>2</sup> Der Enteignete kann die Rückübertragung seines Rechts innert 25 Jahren seit dessen Erwerb durch den Enteigner verlangen. Die Rückübertragung ist bei der Schätzungskommission innerhalb eines Jahres seit dem Zeitpunkt geltend zu machen, in dem der Enteignete erkennen konnte, dass ein Anspruch auf Rückübertragung besteht.
+<sup>2</sup> Der Enteignete kann die Rückübertragung seines Rechts innert 25 Jahren seit dessen Erwerb durch den Enteigner verlangen. Die Rückübertragung ist beim Spezialverwaltungsgericht innerhalb eines Jahres seit dem Zeitpunkt geltend zu machen, in dem der Enteignete erkennen konnte, dass ein Anspruch auf Rückübertragung besteht. \*
 
 ### 9.1.2. Materielle Enteignung
 
@@ -1290,7 +1290,7 @@ beschliesst:
 
 <sup>1</sup> Wird der Eingriff in das Recht nachträglich aufgehoben oder wesentlich gemildert, so hat sein Träger die Entschädigung samt Zins zurückzuerstatten.
 
-<sup>2</sup> Die Rückerstattung ist bei der Schätzungskommission innert eines Jahres seit der Aufhebung oder Milderung des Eingriffs geltend zu machen.
+<sup>2</sup> Die Rückerstattung ist beim Spezialverwaltungsgericht innert eines Jahres seit der Aufhebung oder Milderung des Eingriffs geltend zu machen. \*
 
 ## 9.2. Entschädigung
 
@@ -1345,17 +1345,17 @@ beschliesst:
 
 ### 9.3.1. Allgemeines
 
-###### § 148 Schätzungskommission
+###### § 148 Spezialverwaltungsgericht \*
 
-<sup>1</sup> Der Grosse Rat wählt auf die Dauer seiner Amtsperiode eine Schätzungskommission, bestehend aus dem Präsidenten, dem Stellvertreter und 10 Mitgliedern.
+<sup>1</sup> Das Spezialverwaltungsgericht vollzieht die Vorschriften über die Enteignung. \*
 
-<sup>2</sup> Die Schätzungskommission verhandelt in der Besetzung von 5 Mitgliedern unter der Leitung des Präsidenten oder seines Stellvertreters.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die Schätzungskommission vollzieht die Vorschriften über die Enteignung. Ihre Entscheide können beim Verwaltungsgericht angefochten werden. \*
+<sup>3</sup> … \*
 
 ###### § 149 Organisations- und Verfahrensvorschriften
 
-<sup>1</sup> Für die Organisation und das Verfahren der Schätzungskommission sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit keine anders lautende Regelung besteht.
+<sup>1</sup> Für die Organisation und das Verfahren des Spezialverwaltungsgerichts sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit keine anders lautende Regelung besteht. \*
 
 <sup>2</sup> In Enteignungsverfahren, in denen Entschädigungen zugesprochen werden, sind die Kosten des Verfahrens in der Regel vom entschädigungspflichtigen Gemeinwesen zu tragen.
 
@@ -1365,15 +1365,15 @@ beschliesst:
 
 <sup>1</sup> Die nötigen vorbereitenden Handlungen, wie Begehungen, Planaufnahmen, Bodenproben, Aussteckungen und Vermessungen haben die Grundeigentümer zu dulden. Sie sind rechtzeitig zu benachrichtigen.
 
-<sup>2</sup> Auf Begehren der betroffenen Grundeigentümer entscheidet die Schätzungskommission oder ihr Präsident endgültig über die Zulässigkeit der vorbereitenden Handlungen.
+<sup>2</sup> Auf Begehren der betroffenen Grundeigentümer entscheidet das Spezialverwaltungsgericht oder die Abteilungspräsidentin beziehungsweise der Abteilungspräsident endgültig über die Zulässigkeit der vorbereitenden Handlungen. \*
 
 <sup>3</sup> Für den Schaden aus vorbereitenden Handlungen ist Ersatz zu leisten.
 
 ###### § 151 Verfahrenseinleitung
 
-<sup>1</sup> Gesuche um Anordnung der Enteignung sowie um Einleitung des Enteignungsverfahrens und Festsetzung der Entschädigung sind bei der Schätzungskommission einzureichen.
+<sup>1</sup> Gesuche um Anordnung der Enteignung sowie um Einleitung des Enteignungsverfahrens und Festsetzung der Entschädigung sind beim Spezialverwaltungsgericht einzureichen. \*
 
-<sup>2</sup> Der Präsident der Schätzungskommission ordnet an, dass die Werkpläne, die Enteignungspläne und Erwerbstabellen während 30 Tagen in den betroffenen Gemeinden öffentlich aufgelegt werden. Er kann überdies anordnen, dass Veränderungen im Gelände markiert und profiliert werden.
+<sup>2</sup> Die Abteilungspräsidentin oder der Abteilungspräsident des Spezialverwaltungsgerichts ordnet an, dass die Werkpläne, die Enteignungspläne und Erwerbstabellen während 30 Tagen in den betroffenen Gemeinden öffentlich aufgelegt werden. Er kann überdies anordnen, dass Veränderungen im Gelände markiert und profiliert werden. \*
 
 <sup>3</sup> Personen, deren Rechte voraussichtlich in Anspruch genommen werden, sind vor Beginn der öffentlichen Auflage vom Enteigner zu benachrichtigen.
 
@@ -1381,7 +1381,7 @@ beschliesst:
 
 ###### § 152 Eingaben der Betroffenen
 
-<sup>1</sup> Innerhalb der Auflagefrist sind beim Gemeinderat zuhanden der Schätzungskommission anzumelden:
+<sup>1</sup> Innerhalb der Auflagefrist sind beim Gemeinderat zuhanden des Spezialverwaltungsgerichts anzumelden: \*
 
 - a) \* Einwendungen gegen die Enteignung oder deren Umfang und Begehren um Planänderung; Anträge, die bereits mit Einwendungen gegen den Nutzungsplan oder das Bauprojekt hätten gestellt werden können, sind unzulässig;
 - b) Entschädigungsforderungen;
@@ -1392,17 +1392,17 @@ beschliesst:
 
 ###### § 153 \* Einigungsverhandlung, Einigungsvertrag
 
-<sup>1</sup> Die Schätzungskommission oder ihr Präsident versucht zunächst, eine Einigung zwischen Enteigner und Enteigneten über die Einwendungen gegen die Enteignung, über Planänderungsbegehren, Entschädigungsforderungen und die weiteren Begehren herbeizuführen. Gelingt sie, so hat das unterzeichnete Einigungsprotokoll die Wirkung eines rechtskräftigen Entscheids. Die gleiche Wirkung kommt dem während des Verfahrens abgeschlossenen schriftlichen Enteignungsvertrag zu.
+<sup>1</sup> Das Spezialverwaltungsgericht oder die Abteilungspräsidentin beziehungsweise der Abteilungspräsident versucht zunächst, eine Einigung zwischen Enteigner und Enteigneten über die Einwendungen gegen die Enteignung, über Planänderungsbegehren, Entschädigungsforderungen und die weiteren Begehren herbeizuführen. Gelingt sie, so hat das unterzeichnete Einigungsprotokoll die Wirkung eines rechtskräftigen Entscheids. Die gleiche Wirkung kommt dem während des Verfahrens abgeschlossenen schriftlichen Enteignungsvertrag zu. \*
 
 ###### § 154 Entscheid
 
 <sup>1</sup> Der Regierungsrat entscheidet über die unerledigten Einwendungen gegen die Enteignung und Planänderungsbegehren. Der Entscheid des Regierungsrats kann mit Beschwerde beim Verwaltungsgericht angefochten werden. \*
 
-<sup>2</sup> Die Schätzungskommission entscheidet über die unerledigten Entschädigungsforderungen und Begehren um Ausdehnung der Enteignung sowie um Sachleistung. Die Höhe der Entschädigung ist nach den Verhältnissen im Zeitpunkt des Entscheides zu bemessen.
+<sup>2</sup> Das Spezialverwaltungsgericht entscheidet über die unerledigten Entschädigungsforderungen und Begehren um Ausdehnung der Enteignung sowie um Sachleistung. Die Höhe der Entschädigung ist nach den Verhältnissen im Zeitpunkt des Entscheides zu bemessen. \*
 
 ###### § 155 Nachträgliche Forderungen
 
-<sup>1</sup> Der Enteignete kann nachträgliche Forderungen und Begehren bei der Schätzungskommission geltend machen, wenn
+<sup>1</sup> Der Enteignete kann nachträgliche Forderungen und Begehren beim Spezialverwaltungsgericht geltend machen, wenn \*
 
 - a) ihm der Bestand eines beanspruchten Rechtes erst nach der Auflagefrist zur Kenntnis gelangt oder ihm die Geltendmachung seiner Ansprüche wegen unverschuldeter Hindernisse unmöglich gewesen ist;
 - b) der Enteigner ein Recht in Anspruch nimmt, das in den Unterlagen nicht als Gegenstand der Enteignung aufgeführt war;
@@ -1420,7 +1420,7 @@ beschliesst:
 
 ###### § 157 Vorzeitige Besitzeinweisung
 
-<sup>1</sup> Entstünden durch Zuwarten für das Werk bedeutende Nachteile, so kann die Schätzungskommission oder ihr Präsident den Enteigner nach Anhörung des Enteigneten vorzeitig in den Besitz einweisen, sofern sichergestellt ist, dass die Festsetzung der Entschädigung trotz der Besitzergreifung möglich ist. \*
+<sup>1</sup> Entstünden durch Zuwarten für das Werk bedeutende Nachteile, so kann das Spezialverwaltungsgericht oder die Abteilungspräsidentin beziehungsweise der Abteilungspräsident den Enteigner nach Anhörung des Enteigneten vorzeitig in den Besitz einweisen, sofern sichergestellt ist, dass die Festsetzung der Entschädigung trotz der Besitzergreifung möglich ist. \*
 
 <sup>2</sup> Der Enteigner hat auf Verlangen des Enteigneten eine angemessene Abschlagszahlung zu leisten.
 
@@ -1428,7 +1428,7 @@ beschliesst:
 
 ###### § 158 Entscheid über Pflicht zur Entschädigung
 
-<sup>1</sup> Die Schätzungskommission entscheidet darüber, ob eine materielle Enteignung vorliegt. Bejaht sie die Frage, so setzt sie die Höhe der Entschädigung fest.
+<sup>1</sup> Das Spezialverwaltungsgericht entscheidet darüber, ob eine materielle Enteignung vorliegt. Bejaht es die Frage, so setzt es die Höhe der Entschädigung fest. \*
 
 <sup>2</sup> Für die Beurteilung ist der Zeitpunkt des Eingriffs oder des Inkrafttretens der Eigentumsbeschränkung massgebend. \*
 
@@ -1742,8 +1742,35 @@ Bd. 14 S. 309
 | 24.05.2011 | 01.01.2012 | § 163 Abs. 1, lit. a) | geändert | 2011/6-07 |
 | 24.05.2011 | 01.01.2012 | § 163 Abs. 1, lit. c) | geändert | 2011/6-07 |
 | 24.05.2011 | 01.01.2012 | § 163 Abs. 2 | geändert | 2011/6-07 |
+| 06.12.2011 | 01.01.2013 | § 35 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 38 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 40a Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 54b Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 78 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 108 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 134 Abs. 3 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 135 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 135 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 136 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 137 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 141 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 148 | Titel geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 148 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 148 Abs. 2 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 148 Abs. 3 | aufgehoben | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 149 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 150 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 151 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 151 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 152 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 153 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 154 Abs. 2 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 155 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 157 Abs. 1 | geändert | 2012/5-02 |
+| 06.12.2011 | 01.01.2013 | § 158 Abs. 1 | geändert | 2012/5-02 |
 | 13.12.2011 | 01.08.2012 | § 72 Abs. 1, lit. e) | eingefügt | 2012/4-03 |
 | 13.12.2011 | 01.08.2012 | § 72 Abs. 3 | aufgehoben | 2012/4-03 |
+| 17.01.2012 | 01.09.2012 | § 61 Abs. 1 | geändert | 2012/5-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1800,12 +1827,15 @@ Bd. 14 S. 309
 | § 34 Abs. 2<sup>bis</sup> | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 35 | 31.08.1999 | 01.01.2000 | totalrevidiert | 1999 S. 387 |
 | § 35 Abs. 2 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
+| § 35 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 35 Abs. 3 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 368 |
+| § 38 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | Titel 4.1. | 31.03.2009 | 01.01.2010 | geändert | 2009 S. 304 |
 | § 39 | 04.09.2007 | 01.09.2008 | aufgehoben | 2008 S. 201 |
 | § 40 | 31.03.2009 | 01.01.2010 | Titel geändert | 2009 S. 304 |
 | § 40 Abs. 1 | 31.03.2009 | 01.01.2010 | geändert | 2009 S. 304 |
 | § 40a | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
+| § 40a Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 40b | 31.03.2009 | 01.01.2010 | eingefügt | 2009 S. 304 |
 | § 44 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
 | § 46 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
@@ -1826,6 +1856,7 @@ Bd. 14 S. 309
 | Titel 4.5. | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 54a | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 54b | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
+| § 54b Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 55 | 10.03.2009 | 01.01.2010 | Titel geändert | 2009 S. 237 |
 | § 55 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 55 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
@@ -1838,6 +1869,7 @@ Bd. 14 S. 309
 | § 58 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 58 Abs. 3 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 60 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 61 Abs. 1 | 17.01.2012 | 01.09.2012 | geändert | 2012/5-03 |
 | § 63 Abs. 1, lit. f) | 31.03.2009 | 01.01.2010 | geändert | 2009 S. 304 |
 | § 65 | 10.03.2009 | 01.01.2010 | Titel geändert | 2009 S. 237 |
 | § 65 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
@@ -1849,6 +1881,7 @@ Bd. 14 S. 309
 | § 71 | 26.03.2002 | 01.12.2002 | aufgehoben | 2002 S. 305 |
 | § 72 Abs. 1, lit. e) | 13.12.2011 | 01.08.2012 | eingefügt | 2012/4-03 |
 | § 72 Abs. 3 | 13.12.2011 | 01.08.2012 | aufgehoben | 2012/4-03 |
+| § 78 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 79 Abs. 2 | 31.08.1999 | 01.01.2000 | geändert | 1999 S. 387 |
 | § 81 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 334 |
 | § 81 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
@@ -1867,6 +1900,7 @@ Bd. 14 S. 309
 | § 101 Abs. 1, lit. a) | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 335 |
 | § 104 Abs. 2, lit. a) | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 335 |
 | § 105 Abs. 3, lit. a) | 26.06.2007 | 01.01.2008 | aufgehoben | 2007 S. 335 |
+| § 108 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 109 Abs. 3 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 111 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 111 Abs. 1, lit. b) | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
@@ -1881,12 +1915,32 @@ Bd. 14 S. 309
 | § 127 Abs. 3 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 127 Abs. 4 | 10.03.2009 | 01.01.2010 | eingefügt | 2009 S. 237 |
 | § 132 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
+| § 134 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 135 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 135 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 136 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 137 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 141 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 148 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/5-02 |
+| § 148 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 148 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 148 Abs. 3 | 04.12.2007 | 01.01.2009 | geändert | 2008 S. 368 |
+| § 148 Abs. 3 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 149 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 150 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 151 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 151 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 152 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 152 Abs. 1, lit. a) | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 153 | 10.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 237 |
+| § 153 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 154 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 154 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 155 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 156 Abs. 2 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 157 Abs. 1 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
+| § 157 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 158 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 158 Abs. 2 | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 160 Abs. 1 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 418 |
 | § 162 Abs. 2 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 418 |
