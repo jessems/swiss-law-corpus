@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.200"
 title: "Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.200/versions/887/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.200/versions/1602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1424"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender S
 
 (Jagdgesetz des Kantons Aargau, AJSG)
 
-Vom 24.02.2009 (Stand 01.01.2011)
+Vom 24.02.2009 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -110,7 +110,7 @@ beschliesst:
 
 <sup>2</sup> Berechtigt zum Bezug eines Jagdpasses sind Personen, die
 
-- a) urteilsfähig und mündig sind,
+- a) \* urteilsfähig und volljährig sind und nicht unter umfassender Beistandschaft stehen,
 - b) einen anerkannten Jagdfähigkeitsausweis haben,
 - c) ihre Schiessfertigkeit periodisch nachweisen,
 - d) gemäss den bundesrechtlichen Bestimmungen für Schäden durch die Jagdausübung versichert sind,
@@ -399,12 +399,14 @@ i.V. Ommerli
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 24.02.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 221 |
+| 06.12.2011 | 01.01.2013 | § 8 Abs. 2, lit. a) | geändert | 2012/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.02.2009 | 01.01.2010 | Erstfassung | 2009 S. 221 |
+| § 8 Abs. 2, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 
 [^1]: SR 922.0
 [^2]: SAR 271.200
