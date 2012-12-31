@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.02"
 title: "CODE de droit privé judiciaire vaudois"
 lang: "fr"
-version: "2011-08-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9e4b6367-fab9-4d6e-b95a-9121c8858cc5/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b87b9704-ce2d-4b47-82d0-a2fc0e538aea/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24246"
 format: "portal-html"
 ---
@@ -252,14 +252,14 @@ décrète
 
 ###### Art. 13[^16]
 
-<sup>1</sup> Le département en charge du registre foncier est chargé de la surveillance de celui-ci (art. 956 et 957 CC), conformément à la loi sur le registre foncier, le cadastre et le système d'information du territoire (LRF).
+<sup>1</sup> Le département en charge du registre foncier est chargé de la surveillance de celui-ci (art. 956 CC ), conformément à la loi sur le registre foncier (LRF)[^17] .
 
 ###### Art. 14
 
 <sup>1</sup> Sont de la compétence du département en charge de la protection de la jeunesse :
 
 - 1. l'autorisation de pratiquer à titre professionnel des placements en vue de l'adoption et la surveillance de ces placements (art. 316, al. 1 et 1bis CC ) ;
-- 2. les décisions relevant de l'autorité centrale selon l'article 3 de loi fédérale du 22 juin 2001 relative à la convention de la Haye sur l'adoption et les mesures de protection de l'enfant en cas d'adoption internationale[^17] .
+- 2. les décisions relevant de l'autorité centrale selon l'article 3 de loi fédérale du 22 juin 2001 relative à la convention de la Haye sur l'adoption et les mesures de protection de l'enfant en cas d'adoption internationale[^18] .
 
 ###### Art. 15
 
@@ -270,7 +270,7 @@ décrète
 <sup>1</sup> Sont de la compétence du département en charge de l'économie :
 
 - 1. l'autorisation d'établissement de crédit ou de sociétés coopératives de pratiquer le prêt sur engagement du bétail (art. 885 CC ) ;
-- 2. la surveillance des fonds recueillis en toute ou partie sur le territoire du canton (art. 89c CC), conformément à la loi sur l'exercice des activités économiques[^18] ;
+- 2. la surveillance des fonds recueillis en toute ou partie sur le territoire du canton (art. 89c CC), conformément à la loi sur l'exercice des activités économiques[^19] ;
 - 3. l'autorisation donnée à un entrepositaire de marchandises d'émettre des papiers-valeurs les représentant (art. 482 et 1155 CO[^8] ).
 
 <sup>2</sup> La loi sur l'exercice des activités économiques est applicable par analogie s'agissant des conditions générales d'autorisation et de surveillance.
@@ -280,7 +280,7 @@ décrète
 <sup>1</sup> Le service en charge des affaires juridiques est compétent :
 
 - 1. pour requérir la dissolution judiciaire d'associations ou de fondations de famille ou ecclésiastiques dont le but est illicite ou contraires aux mœurs (art. 78 et 88, al. 2 CC ;
-- 2. pour requérir par action civile une remise en l'état antérieur, ou obtenir en justice un prononcé de nullité ou d'annulation portant sur l'existence d'une personne morale, chaque fois qu'une loi fédérale le prévoit et après dénonciation de l'autorité compétente (notamment art. 27 de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger, LFAIE[^19] ) ;
+- 2. pour requérir par action civile une remise en l'état antérieur, ou obtenir en justice un prononcé de nullité ou d'annulation portant sur l'existence d'une personne morale, chaque fois qu'une loi fédérale le prévoit et après dénonciation de l'autorité compétente (notamment art. 27 de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger, LFAIE[^20] ) ;
 - 3. pour intenter d'office l'action en nullité de mariage ou de partenariat fondée sur une cause absolue (art. 106 CC ; art. 9, al. 2 LPart[^7] ) ;
 - 4. pour obtenir après la mort du donateur ou du disposant l'exécution d'une charge stipulée dans l'intérêt public, sans préjudice du droit d'action d'autres intéressés (art. 246, al. 2 CO[^8] ; art. 482 CC).
 
@@ -291,7 +291,7 @@ décrète
 <sup>1</sup> Les préposés aux offices des poursuites sont chargés :
 
 - 1. de la tenue du registre de l'engagement du bétail (art. 885 CC ) ;
-- 2. de la vente des objets mis en gage dans les établissements de prêts sur gages (art. 910, al. 1 CC), conformément aux règles du Code civil suisse et de la loi d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite (LVLP)[^20] .
+- 2. de la vente des objets mis en gage dans les établissements de prêts sur gages (art. 910, al. 1 CC), conformément aux règles du Code civil suisse et de la loi d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite (LVLP)[^21] .
 
 ###### Art. 19 Notaires
 
@@ -299,13 +299,13 @@ décrète
 
 ###### Art. 20 Animaux abandonnés ou trouvés
 
-<sup>1</sup> Un règlement du Conseil d'Etat[^21] fixe l'autorité cantonale compétente au sens de l'article 720a CC et la procédure à suivre en matière d'animaux abandonnés ou perdus.
+<sup>1</sup> Un règlement du Conseil d'Etat[^22] fixe l'autorité cantonale compétente au sens de l'article 720a CC et la procédure à suivre en matière d'animaux abandonnés ou perdus.
 
-###### Art. 21 Autres autorités[^22]
+###### Art. 21 Autres autorités[^23]
 
-<sup>1</sup> L'activité à titre professionnel de mandataires visant à la conclusion d'un mariage ou à l'établissement d'un partenariat est l'objet d'une loi spéciale[^23] (art. 406c CO[^8] ).
+<sup>1</sup> L'activité à titre professionnel de mandataires visant à la conclusion d'un mariage ou à l'établissement d'un partenariat est l'objet d'une loi spéciale[^24] (art. 406c CO[^8] ).
 
-<sup>2</sup> L'organisation des registres tenus par les autorités cantonales en application du droit privé fédéral fait l'objet de lois spéciales[^24] .
+<sup>2</sup> L'organisation des registres tenus par les autorités cantonales en application du droit privé fédéral fait l'objet de lois spéciales[^25] .
 
 ## Chapitre II Actes publics, publications, communications officielles
 
@@ -313,7 +313,7 @@ décrète
 
 ###### Art. 22 Actes authentiques en général
 
-<sup>1</sup> Sauf dispositions légales contraires, les actes pour lesquels le droit fédéral exige la forme authentique, ou auxquels les parties souhaitent conférer cette forme, sont instrumentés par un notaire dans les formes prévues par la loi sur le notariat (LNo)[^25] .
+<sup>1</sup> Sauf dispositions légales contraires, les actes pour lesquels le droit fédéral exige la forme authentique, ou auxquels les parties souhaitent conférer cette forme, sont instrumentés par un notaire dans les formes prévues par la loi sur le notariat (LNo)[^26] .
 
 <sup>2</sup> Les actes officiels de l'administration et des tribunaux ont un caractère authentique au sens de l'article 9 CC s'ils sont dressés par l'autorité compétente et selon les formes requises par la loi.
 
@@ -325,7 +325,7 @@ décrète
 
 <sup>1</sup> Les visas et légalisations sont de la compétence du notaire.
 
-<sup>2</sup> Les formes de la loi sur le notariat[^25] sont applicables.
+<sup>2</sup> Les formes de la loi sur le notariat[^26] sont applicables.
 
 <sup>3</sup> Demeurent réservées les légalisations opérées par les préposés et responsables des registres civils pour les réquisitions qui leur sont présentées.
 
@@ -353,7 +353,7 @@ décrète
 
 ### Section III Publications
 
-###### Art. 28 Publications[^26]
+###### Art. 28 Publications[^27]
 
 <sup>1</sup> Les publications prescrites par le droit privé fédéral ont lieu par insertion dans la Feuille des avis officiels, à moins qu'une disposition légale ou règlementaire ne prescrive un autre mode de publication.
 
@@ -361,11 +361,11 @@ décrète
 
 ### Section IV Communications officielles
 
-###### Art. 29 Communications officielles touchant l'Etat civil[^27]
+###### Art. 29 Communications officielles touchant l'Etat civil[^28]
 
 <sup>1</sup> En sus des informations prescrites par le droit fédéral de l'état civil, le département compétent communique le changement de nom ou de prénom, ainsi que le prononcé d'adoption, aux municipalités d'origine et de domicile de la personne qui change de nom ou de prénom, ou de l'adopté et des adoptants.
 
-###### Art. 30 Décès[^28]
+###### Art. 30 Décès[^29]
 
 <sup>1</sup> Les officiers d'état civil communiquent tout décès au juge de paix de l'arrondissement du domicile du disparu.
 
@@ -401,17 +401,17 @@ décrète
 
 ###### Art. 36 Représentation professionnelle des parties
 
-<sup>1</sup> Les agents d'affaires brevetés dûment autorisés à pratiquer peuvent représenter les parties dans les causes qui leur sont attribuées en vertu de la loi sur la profession d'agent d'affaires breveté (LPAg)[^29] ou dans les lois spéciales.
+<sup>1</sup> Les agents d'affaires brevetés dûment autorisés à pratiquer peuvent représenter les parties dans les causes qui leur sont attribuées en vertu de la loi sur la profession d'agent d'affaires breveté (LPAg)[^30] ou dans les lois spéciales.
 
 <sup>2</sup> Les représentants des organisations représentatives de locataires ou de bailleurs, préalablement autorisées par le Tribunal cantonal, peuvent représenter les parties devant les commissions de conciliation en matière de baux, le Tribunal des baux et pour les causes relevant de l'article 5, chiffre 30 de la présente loi. Les représentants des organisations représentatives de fermiers préalablement autorisées par le Tribunal cantonal peuvent également représenter les parties devant la commission préfectorale de conciliation.
 
-<sup>3</sup> Les représentants des organisations syndicales ou patronales, ou, s'agissant de prétentions fondées sur la loi fédérale sur l'égalité entre femmes et hommes (LEg)[^30] , les représentants des organisations visées par l'article 7 de cette loi peuvent représenter les parties devant les tribunaux de prud'hommes.
+<sup>3</sup> Les représentants des organisations syndicales ou patronales, ou, s'agissant de prétentions fondées sur la loi fédérale sur l'égalité entre femmes et hommes (LEg)[^31] , les représentants des organisations visées par l'article 7 de cette loi peuvent représenter les parties devant les tribunaux de prud'hommes.
 
-<sup>4</sup> La représentation professionnelle des parties par des mandataires non autorisés par le droit fédéral ou cantonal est punie d'une amende et poursuivie selon la loi sur les contraventions[^31] .
+<sup>4</sup> La représentation professionnelle des parties par des mandataires non autorisés par le droit fédéral ou cantonal est punie d'une amende et poursuivie selon la loi sur les contraventions[^32] .
 
-###### Art. 37 Frais et dépens[^32]
+###### Art. 37 Frais et dépens[^33]
 
-<sup>1</sup> Le tarif des frais[^33] est arrêté par le Tribunal cantonal.
+<sup>1</sup> Le tarif des frais[^34] est arrêté par le Tribunal cantonal.
 
 <sup>2</sup> En règle générale, la partie qui succombe est tenue de rembourser à la partie qui a obtenu gain de cause, selon le Tarif du Tribunal cantonal, tous les frais nécessaires causés par le litige.
 
@@ -421,7 +421,7 @@ décrète
 
 <sup>1</sup> La langue officielle du procès est le français.
 
-###### Art. 39 Assistance judiciaire[^34]
+###### Art. 39 Assistance judiciaire[^35]
 
 <sup>1</sup> Lorsque la procédure est pendante, le juge saisi statue sur l'octroi ou le retrait de l'assistance judiciaire.
 
@@ -493,11 +493,11 @@ décrète
 
 <sup>2</sup> Le tribunal compétent pour statuer sur l'action après opposition du dénoncé (art. 260, al. 2 CPC[^9] ) est celui compétent à raison de la matière ou de la valeur litigieuse.
 
-<sup>3</sup> L'autorité municipale est compétente pour la répression de la contravention à une mise à ban, conformément à la loi sur les contraventions[^31] .
+<sup>3</sup> L'autorité municipale est compétente pour la répression de la contravention à une mise à ban, conformément à la loi sur les contraventions[^32] .
 
 <sup>4</sup> Les procédures spéciales de la présente loi (art. 163) demeurent réservées.
 
-###### Art. 44a Preuve à futur[^35]
+###### Art. 44a Preuve à futur[^36]
 
 <sup>1</sup> Avant la litispendance, l'autorité compétente pour statuer sur les requêtes de preuve à futur est le président du tribunal d'arrondissement s'agissant de la preuve par témoin et par pièce, ou le juge de paix s'agissant de la preuve par expertise ou par inspection locale.
 
@@ -505,7 +505,7 @@ décrète
 
 ###### Art. 45 Exécution forcée
 
-<sup>1</sup> Le juge de paix est le tribunal de l'exécution forcée des prestations ne relevant pas de la loi fédérale sur la poursuite pour dettes et la faillite[^20] .
+<sup>1</sup> Le juge de paix est le tribunal de l'exécution forcée des prestations ne relevant pas de la loi fédérale sur la poursuite pour dettes et la faillite[^21] .
 
 <sup>2</sup> Le président du tribunal d'arrondissement statue toutefois sur le caractère exécutoire d'une décision étrangère à la Suisse (art. 335, al. 3, 338 et 339 CPC[^9] ).
 
@@ -513,7 +513,7 @@ décrète
 
 ###### Art. 46 Titre authentique exécutoire
 
-<sup>1</sup> Les notaires sont compétents pour établir les titres authentiques exécutoires aux conditions du Code de procédure civile suisse[^9] et dans les formes de la loi sur le notariat[^36] .
+<sup>1</sup> Les notaires sont compétents pour établir les titres authentiques exécutoires aux conditions du Code de procédure civile suisse[^9] et dans les formes de la loi sur le notariat[^37] .
 
 <sup>2</sup> Le caractère authentique du titre est défini par la loi sur le notariat.
 
@@ -535,7 +535,7 @@ décrète
 
 ## Chapitre I Droit cantonal matériel complémentaire
 
-###### Art. 48 Violence, menace et harcèlement[^37]
+###### Art. 48 Violence, menace et harcèlement[^38]
 
 <sup>1</sup> La police judiciaire peut ordonner l'expulsion immédiate du logement commun en cas de crise, notamment si l'auteur met en danger la vie ou l'intégrité corporelle, psychique ou sexuelle d'une ou de plusieurs autres personnes, ou menace sérieusement d'y attenter, en particulier dans les cas de violence domestique.
 
@@ -547,11 +547,11 @@ décrète
 
 <sup>5</sup> La police judiciaire remet à la personne expulsée et à la victime un exemplaire du formulaire d'expulsion. Elle établit un rapport de son intervention qu'elle transmet dans les vingt-quatre heures, avec le formulaire d'expulsion, au président du tribunal d'arrondissement du for de l'intervention.
 
-###### Art. 49[^38]
+###### Art. 49[^39]
 
 <sup>1</sup> Les frais d'intervention de la police judiciaire font l'objet d'un tarif fixé par le Conseil d'Etat. Ils sont en principe mis à la charge de la personne expulsée.
 
-###### Art. 50[^39]
+###### Art. 50[^40]
 
 <sup>1</sup> Le premier jour utile dès réception du rapport d'intervention, le président du tribunal d'arrondissement rend une ordonnance dans laquelle il confirme, réforme ou annule la mesure policière, en principe sans entendre les parties à ce stade.
 
@@ -563,7 +563,7 @@ décrète
 
 <sup>5</sup> Le président rend la victime attentive au fait que la mesure d'expulsion, le cas échéant, prend fin à la date fixée par l'ordonnance et que la victime doit déposer une requête pour en obtenir une éventuelle prolongation ; il attirera son attention sur le fait, cas échéant, que le juge compétent selon l'article 20, lettre a) CPC ou l'article 129 LDIP ne correspondra pas nécessairement au for de l'intervention.
 
-###### Art. 51[^40]
+###### Art. 51[^41]
 
 <sup>1</sup> A l'audience fixée par l'ordonnance de validation, le président entend les parties ensemble, puis séparément. A l'issue de l'audience, il constate, le cas échéant, la caducité des mesures prises.
 
@@ -571,19 +571,19 @@ décrète
 
 <sup>3</sup> Sous réserve de ce qui précède, le président statue selon les formes de la procédure sommaire de l'article 109 de la présente loi.
 
-###### Art. 52 Etat civil[^41]
+###### Art. 52 Etat civil[^42]
 
 <sup>1</sup> Les dispositions complémentaires du droit cantonal sur les registres et les autorités d'état civil, ainsi que sur les modalités de célébration des mariages et partenariats enregistrés, sont contenues dans une loi spéciale.
 
-###### Art. 53 Fondations et institutions de prévoyance[^42]
+###### Art. 53 Fondations et institutions de prévoyance[^43]
 
 <sup>1</sup> La surveillance des fondations et des institutions de prévoyance est régie par le Concordat sur la création et l'exploitation de l'Autorité de surveillance LPP et des fondations de Suisse occidentale.
 
 <sup>2</sup> Il n'y a pas de surveillance communale.
 
-###### Art. 54 …[^43]
+###### Art. 54 …[^44]
 
-###### Art. 55 …[^44]
+###### Art. 55 …[^45]
 
 ###### Art. 56 Collectes
 
@@ -613,7 +613,7 @@ décrète
 
 ###### Art. 61 Choses sans maîtres – a) Objets mobiliers
 
-<sup>1</sup> L'acquisition d'une propriété civile sur des animaux sauvages sans maître, vivants ou morts, est soumise à la législation sur la chasse et sur la pêche[^45] .
+<sup>1</sup> L'acquisition d'une propriété civile sur des animaux sauvages sans maître, vivants ou morts, est soumise à la législation sur la chasse et sur la pêche[^46] .
 
 ###### Art. 62 b) Immeubles
 
@@ -648,7 +648,7 @@ décrète
 - 4. les eaux de sources débordant ou traversant la frontière du canton ;
 - 5. les eaux souterraines dans les limites de la loi sur l'occupation et l'exploitation des eaux souterraines.
 
-<sup>2</sup> Toutefois, les eaux captées hors du canton et amenées par des ayants droit sur son territoire, de même que les eaux d'une source captée sur le fonds où elles jaillissent, et conduites hors de ce fonds par son propriétaire ou d'autres ayants droit, conformément au code rural et foncier[^46] , n'entrent dans le domaine que lorsqu'elles ont abandonné le lieu où les ayants droit ont cessé de les utiliser.
+<sup>2</sup> Toutefois, les eaux captées hors du canton et amenées par des ayants droit sur son territoire, de même que les eaux d'une source captée sur le fonds où elles jaillissent, et conduites hors de ce fonds par son propriétaire ou d'autres ayants droit, conformément au code rural et foncier[^47] , n'entrent dans le domaine que lorsqu'elles ont abandonné le lieu où les ayants droit ont cessé de les utiliser.
 
 ###### Art. 65 c) Utilisation
 
@@ -708,13 +708,13 @@ décrète
 
 ###### Art. 74 c) Fixation par remaniement parcellaire
 
-<sup>1</sup> Lorsque à l'intérieur d'un périmètre de terrain en mouvement permanent défini conformément aux dispositions qui précèdent, plusieurs propriétaires ne prêtent pas leur concours à la détermination des nouvelles limites de leurs parcelles, il y est procédé par la voie d'un remaniement parcellaire, conformément à la législation sur les améliorations foncières[^47] . Les procès civils en fixation de limites et en règlement des plus-values ou des moins-values sont suspendus dans la mesure où ils conservent leur objet.
+<sup>1</sup> Lorsque à l'intérieur d'un périmètre de terrain en mouvement permanent défini conformément aux dispositions qui précèdent, plusieurs propriétaires ne prêtent pas leur concours à la détermination des nouvelles limites de leurs parcelles, il y est procédé par la voie d'un remaniement parcellaire, conformément à la législation sur les améliorations foncières[^48] . Les procès civils en fixation de limites et en règlement des plus-values ou des moins-values sont suspendus dans la mesure où ils conservent leur objet.
 
 ###### Art. 75 Sources, droits d'eau
 
-<sup>1</sup> Les dispositions du code rural et foncier[^46] font règle en ce qui concerne les restrictions du droit de dériver des sources et l'utilisation par les riverains ou d'autres personnes de sources, fontaines et ruisseaux qui sont restés propriété privée.
+<sup>1</sup> Les dispositions du code rural et foncier[^47] font règle en ce qui concerne les restrictions du droit de dériver des sources et l'utilisation par les riverains ou d'autres personnes de sources, fontaines et ruisseaux qui sont restés propriété privée.
 
-<sup>2</sup> La loi sur l'expropriation[^48] est applicable aux cas des articles 711 et 712 CC .
+<sup>2</sup> La loi sur l'expropriation[^49] est applicable aux cas des articles 711 et 712 CC .
 
 ###### Art. 76 Choses trouvées – a) Avis
 
@@ -770,7 +770,7 @@ décrète
 
 ###### Art. 84 c) Autres passages
 
-<sup>1</sup> Les autres servitudes de passage au sens du Code civil suisse , liées à l'exploitation forestière ou agricole, ou à l'utilisation de l'eau, sont présumées avoir le contenu du droit légal correspondant à la teneur du code rural et foncier[^46] .
+<sup>1</sup> Les autres servitudes de passage au sens du Code civil suisse , liées à l'exploitation forestière ou agricole, ou à l'utilisation de l'eau, sont présumées avoir le contenu du droit légal correspondant à la teneur du code rural et foncier[^47] .
 
 <sup>2</sup> Cette présomption ne s'applique toutefois qu'à défaut d'usage local divergent.
 
@@ -784,7 +784,7 @@ décrète
 
 <sup>2</sup> L'offre de purge est communiquée aux créanciers par l'intermédiaire du conservateur du registre foncier de l'arrondissement dans lequel l'immeuble est situé pour sa plus grande partie.
 
-<sup>3</sup> Pour les immeubles relevant de la loi fédérale sur le droit foncier rural[^49] , ou pour les autres immeubles à la demande du propriétaire grevé, la vente aux enchères de l'article 829 CC est remplacée par une estimation officielle fixée par deux experts désignés par le juge de paix du for. Le juge est saisi par le conservateur, d'office pour les immeubles agricoles, ou sur demande du propriétaire dans les autres cas. La valeur arrêtée par les experts est communiquée par le juge de paix au conservateur, ainsi qu'au propriétaire et créanciers gagistes. Tout intéressé peut recourir contre l'estimation arrêtée par un recours limité au droit, l'article 109 de la présente loi étant applicable.
+<sup>3</sup> Pour les immeubles relevant de la loi fédérale sur le droit foncier rural[^50] , ou pour les autres immeubles à la demande du propriétaire grevé, la vente aux enchères de l'article 829 CC est remplacée par une estimation officielle fixée par deux experts désignés par le juge de paix du for. Le juge est saisi par le conservateur, d'office pour les immeubles agricoles, ou sur demande du propriétaire dans les autres cas. La valeur arrêtée par les experts est communiquée par le juge de paix au conservateur, ainsi qu'au propriétaire et créanciers gagistes. Tout intéressé peut recourir contre l'estimation arrêtée par un recours limité au droit, l'article 109 de la présente loi étant applicable.
 
 <sup>4</sup> S'il y a lieu à vente aux enchères, celle-ci n'intervient que si le propriétaire de l'immeuble confirme son offre de purge auprès du juge de paix du for. La vente n'intervient ensuite qu'à la demande d'un intéressé, qui en assume l'avance des frais. La vente est présidée par le juge de paix ou par une personne qu'il désigne, avec le concours d'un notaire qui en dresse le procès-verbal authentique.
 
@@ -792,7 +792,7 @@ décrète
 
 <sup>6</sup> Le prix payé par l'adjudicataire ou par le propriétaire est consigné sous l'autorité du juge de paix selon l'article 165 de la présente loi.
 
-<sup>7</sup> S'il y a plusieurs créanciers, le juge de paix fait établir un tableau de répartition par le conservateur du registre foncier et le communique aux intéressés, avec avis que la répartition aura lieu conformément au tableau à l'échéance d'un délai de dix jours, si aucune opposition n'y est faite. En cas d'opposition, le juge de paix renvoie les intéressés à se pourvoir en justice devant le juge compétent au même for, l'article 148 de la loi sur la poursuite pour dettes et la faillite[^20] étant applicable supplétivement, et le prix demeure consigné en tout ou en partie.
+<sup>7</sup> S'il y a plusieurs créanciers, le juge de paix fait établir un tableau de répartition par le conservateur du registre foncier et le communique aux intéressés, avec avis que la répartition aura lieu conformément au tableau à l'échéance d'un délai de dix jours, si aucune opposition n'y est faite. En cas d'opposition, le juge de paix renvoie les intéressés à se pourvoir en justice devant le juge compétent au même for, l'article 148 de la loi sur la poursuite pour dettes et la faillite[^21] étant applicable supplétivement, et le prix demeure consigné en tout ou en partie.
 
 <sup>8</sup> La radiation a lieu par le conservateur du registre foncier, moyennant le consentement écrit des créanciers. A défaut de ce consentement écrit, elle a lieu sur le vu d'une décision du juge de paix constatant que la répartition est effectuée ou que le prix en a été consigné sous son autorité.
 
@@ -820,7 +820,7 @@ décrète
 
 <sup>3</sup> L'inscription de l'hypothèque de droit public ne rend pas la créance imprescriptible. Au surplus, cette hypothèque est soumise aux dispositions du Code civil suisse.
 
-<sup>4</sup> Lorsque le débiteur n'est plus propriétaire des immeubles grevés, il ne peut invoquer l'article 41, alinéa 1 de la loi fédérale sur la poursuite pour dettes et la faillite[^20] .
+<sup>4</sup> Lorsque le débiteur n'est plus propriétaire des immeubles grevés, il ne peut invoquer l'article 41, alinéa 1 de la loi fédérale sur la poursuite pour dettes et la faillite[^21] .
 
 ###### Art. 90 d) Charges foncières
 
@@ -838,11 +838,11 @@ décrète
 
 ###### Art. 92 Prêt sur gage
 
-<sup>1</sup> Les dispositions cantonales complémentaires relatives au prêt sur gages et aux opérations qui lui sont assimilées (art. 914 CC ) sont contenues dans la loi sur l'exercice des activités économiques[^18] et dans la loi d'application de la loi fédérale sur la poursuite pour dettes et la faillite[^20] .
+<sup>1</sup> Les dispositions cantonales complémentaires relatives au prêt sur gages et aux opérations qui lui sont assimilées (art. 914 CC ) sont contenues dans la loi sur l'exercice des activités économiques[^19] et dans la loi d'application de la loi fédérale sur la poursuite pour dettes et la faillite[^21] .
 
 ###### Art. 93 Registre foncier – a) Propriété par étages
 
-<sup>1</sup> Le Conseil d'Etat fixe[^50] les dispositions complémentaires applicables aux écritures liées à la propriété par étages et à son droit transitoire.
+<sup>1</sup> Le Conseil d'Etat fixe[^51] les dispositions complémentaires applicables aux écritures liées à la propriété par étages et à son droit transitoire.
 
 ###### Art. 94 b) Epuration publique
 
@@ -866,7 +866,7 @@ décrète
 
 ###### Art. 96 Vente aux enchères publiques – a) Champ d'application
 
-<sup>1</sup> Les dispositions qui suivent règlent les formalités de la vente aux enchères publiques ordonnée par une autorité hors du champ d'application de la loi fédérale sur la poursuite pour dettes et la faillite[^20] , ainsi que les dispositions propres à la vente aux enchères publiques volontaires (art. 236 CO[^8] ).
+<sup>1</sup> Les dispositions qui suivent règlent les formalités de la vente aux enchères publiques ordonnée par une autorité hors du champ d'application de la loi fédérale sur la poursuite pour dettes et la faillite[^21] , ainsi que les dispositions propres à la vente aux enchères publiques volontaires (art. 236 CO[^8] ).
 
 ###### Art. 97 b) Vente pour une corporation publique
 
@@ -878,7 +878,7 @@ décrète
 
 <sup>1</sup> Les ventes aux enchères publiques volontaires pour le compte d'une personne privée se font, s'il s'agit d'immeubles, par le ministère d'un notaire.
 
-<sup>2</sup> Les ventes aux enchères publiques volontaires d'objets mobiliers ou de droits peuvent être confiées à un mandataire ou à un notaire librement choisi par le vendeur. Le mandataire ou notaire est responsable du respect des prescriptions de la loi sur l'exercice des activités économiques (LEAE)[^18] .
+<sup>2</sup> Les ventes aux enchères publiques volontaires d'objets mobiliers ou de droits peuvent être confiées à un mandataire ou à un notaire librement choisi par le vendeur. Le mandataire ou notaire est responsable du respect des prescriptions de la loi sur l'exercice des activités économiques (LEAE)[^19] .
 
 <sup>3</sup> La rémunération du mandataire chargé de la direction des enchères est librement convenue ; celle du notaire est tarifée au titre d'opération ministérielle.
 
@@ -1116,7 +1116,7 @@ décrète
 
 ###### Art. 130 c) Procès-verbal
 
-<sup>1</sup> Les actes à cause de mort remis au juge conformément à la loi civile ou à la loi sur le notariat[^25] sont l'objet d'une mention au procès-verbal.
+<sup>1</sup> Les actes à cause de mort remis au juge conformément à la loi civile ou à la loi sur le notariat[^26] sont l'objet d'une mention au procès-verbal.
 
 <sup>2</sup> Le juge conserve l'acte qui lui a été remis.
 
@@ -1342,7 +1342,7 @@ décrète
 
 <sup>2</sup> Il n'y a pas matière à intervention d'un notaire en présence d'un exécuteur testamentaire chargé de telles opérations.
 
-<sup>3</sup> Le notaire ne doit pas avoir participé à l'élaboration des dispositions à cause de mort et doit pour le surplus être habile à instrumenter au sens de la loi sur le notariat. Le refus de procéder ou le retard excessif est soumis au département en charge de la surveillance des notaires en application analogique de l'article 50, alinéa 2 de LNo[^25] .
+<sup>3</sup> Le notaire ne doit pas avoir participé à l'élaboration des dispositions à cause de mort et doit pour le surplus être habile à instrumenter au sens de la loi sur le notariat. Le refus de procéder ou le retard excessif est soumis au département en charge de la surveillance des notaires en application analogique de l'article 50, alinéa 2 de LNo[^26] .
 
 <sup>4</sup> Les frais d'intervention sont des dettes de la succession.
 
@@ -1358,11 +1358,11 @@ décrète
 
 <sup>2</sup> Les défenses administratives relevant de la législation forestière sont réservées.
 
-<sup>3</sup> La mise à ban de portions du domaine public ou d'ouvrages concessionnés sur ce domaine relève exclusivement de la législation cantonale sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^51] .
+<sup>3</sup> La mise à ban de portions du domaine public ou d'ouvrages concessionnés sur ce domaine relève exclusivement de la législation cantonale sur l'utilisation des lacs et cours d'eau dépendant du domaine public[^52] .
 
 ###### Art. 164 Consignation – a) Extrajudiciaire
 
-<sup>1</sup> Lorsque le droit fédéral autorise une consignation sans intervention de l'autorité, notamment pour des marchandises entreposées, cette opération intervient valablement, s'il s'agit de valeurs pécuniaires, dans un établissement soumis à la loi fédérale sur les banques et les caisses d'épargne[^52] ayant son siège ou une agence dans le canton.
+<sup>1</sup> Lorsque le droit fédéral autorise une consignation sans intervention de l'autorité, notamment pour des marchandises entreposées, cette opération intervient valablement, s'il s'agit de valeurs pécuniaires, dans un établissement soumis à la loi fédérale sur les banques et les caisses d'épargne[^53] ayant son siège ou une agence dans le canton.
 
 ###### Art. 165 b) Judiciaire
 
@@ -1390,11 +1390,11 @@ décrète
 
 <sup>1</sup> Le préposé au registre du commerce est chargé de la consultation des registres des régimes matrimoniaux.
 
-<sup>2</sup> En tant qu'elle ne relève pas de l'ancien droit fédéral, la procédure, la juridiction administrative et la surveillance relèvent de la loi sur le registre du commerce[^53] .
+<sup>2</sup> En tant qu'elle ne relève pas de l'ancien droit fédéral, la procédure, la juridiction administrative et la surveillance relèvent de la loi sur le registre du commerce[^54] .
 
 ###### Art. 169 Lettres de rentes
 
-<sup>1</sup> Jusqu'à l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse (Cédule hypothécaire de registre et autres modifications des droits réels)[^54] , l'estimation officielle applicable aux lettres de rentes est l'estimation fiscale des immeubles lorsque l'objet du gage ne relève pas du droit foncier rural.
+<sup>1</sup> Jusqu'à l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse (Cédule hypothécaire de registre et autres modifications des droits réels)[^55] , l'estimation officielle applicable aux lettres de rentes est l'estimation fiscale des immeubles lorsque l'objet du gage ne relève pas du droit foncier rural.
 
 <sup>2</sup> Avant comme après l'entrée en vigueur de la loi fédérale du 11 décembre 2009 modifiant le Code civil suisse (Cédule hypothécaire de registre et autres modifications des droits réels), le préfet est chargé de contrôler le tirage au sort des lettres de rentes émises en série (art. 882, al. 2 CC, teneur de 1907).
 
@@ -1410,7 +1410,7 @@ décrète
 
 ###### Art. 172 Arbitrage de droit public
 
-<sup>1</sup> Le Concordat intercantonal sur l'arbitrage[^55] approuvé par le Conseil fédéral le 27 août 1969 reste applicable en matière administrative si la convention des parties prévoit son application. Dans ce cas, le président de la Chambre des recours reste compétent pour l'application des articles 12, 16, 21, 23, 27, 38 et 43 du Concordat, et le greffe du Tribunal cantonal reçoit, notifie la sentence et y appose la mention de son caractère exécutoire (art. 35 et 44 du Concordat). L'interprétation et la révision relèvent du Code de procédure civile suisse[^9] .
+<sup>1</sup> Le Concordat intercantonal sur l'arbitrage[^56] approuvé par le Conseil fédéral le 27 août 1969 reste applicable en matière administrative si la convention des parties prévoit son application. Dans ce cas, le président de la Chambre des recours reste compétent pour l'application des articles 12, 16, 21, 23, 27, 38 et 43 du Concordat, et le greffe du Tribunal cantonal reçoit, notifie la sentence et y appose la mention de son caractère exécutoire (art. 35 et 44 du Concordat). L'interprétation et la révision relèvent du Code de procédure civile suisse[^9] .
 
 ## Chapitre II Abrogations et entrée en vigueur
 
@@ -1454,46 +1454,46 @@ décrète
 [^14]: Loi du 25.11.1987 sur l'état civil (BLV 211.11)
 [^15]: Loi fédérale du 18.12.1987 sur le droit international privé (RS 291)
 [^16]: Historique: Modif. 3 du 09.10.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^17]: Loi fédérale du 22.06.2001 relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale (RS 211.221.31)
-[^18]: Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
-[^19]: Loi fédérale du 16.12.1983 sur l’acquisition d’immeubles par des personnes à l’étranger (RS 211.412.41)
-[^20]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^21]: Pas encore adopté par le Conseil d'Etat
-[^22]: Historique: Modif. 8 du 07.11.2023 (Modification Al. 1; entrée en vigueur au 01.02.2024)
-[^23]: Loi du 08.11.1999 sur l'activité de courtage transnationale visant à la conclusion d'un mariage ou à l'établissement d'un partenariat (BLV 221.355)
-[^24]: Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
-[^25]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
-[^26]: Historique: Modif. 1 du 09.11.2010 (Introduction Al. 2; entrée en vigueur au 01.01.2011)
-[^27]: Historique: Modif. 8 du 07.11.2023 (Abrogation tArt; entrée en vigueur au 01.02.2024; Abrogation Al. 1; entrée en vigueur au 01.02.2024)
+[^17]: Loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur le territoire (BLV 216.61)
+[^18]: Loi fédérale du 22.06.2001 relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale (RS 211.221.31)
+[^19]: Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
+[^20]: Loi fédérale du 16.12.1983 sur l’acquisition d’immeubles par des personnes à l’étranger (RS 211.412.41)
+[^21]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^22]: Pas encore adopté par le Conseil d'Etat
+[^23]: Historique: Modif. 8 du 07.11.2023 (Modification Al. 1; entrée en vigueur au 01.02.2024)
+[^24]: Loi du 08.11.1999 sur l'activité de courtage transnationale visant à la conclusion d'un mariage ou à l'établissement d'un partenariat (BLV 221.355)
+[^25]: Loi du 02.02.2010 d'application de la loi fédérale du 23.06.2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes ( BLV 431.02)
+[^26]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
+[^27]: Historique: Modif. 1 du 09.11.2010 (Introduction Al. 2; entrée en vigueur au 01.01.2011)
 [^28]: Historique: Modif. 8 du 07.11.2023 (Abrogation tArt; entrée en vigueur au 01.02.2024; Abrogation Al. 1; entrée en vigueur au 01.02.2024)
-[^29]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
-[^30]: Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
-[^31]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^32]: Historique: Modif. 5 du 24.10.2017 (Modification Al. 3; entrée en vigueur au 01.02.2018)
-[^33]: Tarif du 28.09.2010 des frais judiciaires civils (BLV 270.11.5)
-[^34]: Historique: Modif. 6 du 11.12.2018 (Modification Al. 5; entrée en vigueur au 01.03.2019; Introduction Art. 39a; entrée en vigueur au 01.03.2019; Introduction Art. 39b; entrée en vigueur au 01.03.2019)
-[^35]: Historique: Modif. 1 du 09.11.2010 (Introduction Art. 44a; entrée en vigueur au 01.01.2011)
-[^36]: Loi du 10.12.1956 sur le notariat (RSV 178.11)
-[^37]: Historique: Modif. 4 du 26.09.2017 (Modification Al. t,1,2; entrée en vigueur au 01.11.2018; Introduction Al. 4bis; entrée en vigueur au 01.11.2018; Introduction Art. 51a; entrée en vigueur au 01.11.2018)
-[^38]: Historique: Modif. 4 du 26.09.2017 (Introduction Art. 48, Al. 4bis; entrée en vigueur au 01.11.2018; Abrogation Art. 49; entrée en vigueur au 01.11.2018; Introduction Art. 51a; entrée en vigueur au 01.11.2018)
-[^39]: Historique: Modif. 4 du 26.09.2017 (Introduction Art. 48, Al. 4bis; entrée en vigueur au 01.11.2018; Modification Al. 1,5; entrée en vigueur au 01.11.2018; Introduction Art. 51a; entrée en vigueur au 01.11.2018)
-[^40]: Historique: Modif. 4 du 26.09.2017 (Introduction Art. 48, Al. 4bis; entrée en vigueur au 01.11.2018; Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Art. 51a; entrée en vigueur au 01.11.2018)
-[^41]: Historique: Modif. 8 du 07.11.2023 (Modification Al. 1; entrée en vigueur au 01.02.2024)
-[^42]: Historique: Modif. 2 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.08.2011)
-[^43]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 54; entrée en vigueur au 01.08.2011)
-[^44]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 55; entrée en vigueur au 01.08.2011)
-[^45]: Voir la section RSV 922 et 923
-[^46]: Code rural et foncier du 08.12.1987 (BLV 211.41)
-[^47]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[^48]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-[^49]: Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
-[^50]: Voir arrêté du 18.06.1965 relatif à la propriété par étages (BLV 211.43.1)
-[^51]: Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV 731.01)
-[^52]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
-[^53]: Loi du 15.06.1999 sur le registre du commerce (BLV 221.41)
-[^54]: Feuille fédérale n°51 du 22.12.2009 p. 7943 ss
-[^55]: Concordat du 27.08.1969 sur l'arbitrage (BLV 278.91)
-[^56]: Loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur le territoire (BLV 216.61)
+[^29]: Historique: Modif. 8 du 07.11.2023 (Abrogation tArt; entrée en vigueur au 01.02.2024; Abrogation Al. 1; entrée en vigueur au 01.02.2024)
+[^30]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
+[^31]: Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
+[^32]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^33]: Historique: Modif. 5 du 24.10.2017 (Modification Al. 3; entrée en vigueur au 01.02.2018)
+[^34]: Tarif du 28.09.2010 des frais judiciaires civils (BLV 270.11.5)
+[^35]: Historique: Modif. 6 du 11.12.2018 (Modification Al. 5; entrée en vigueur au 01.03.2019; Introduction Art. 39a; entrée en vigueur au 01.03.2019; Introduction Art. 39b; entrée en vigueur au 01.03.2019)
+[^36]: Historique: Modif. 1 du 09.11.2010 (Introduction Art. 44a; entrée en vigueur au 01.01.2011)
+[^37]: Loi du 10.12.1956 sur le notariat (RSV 178.11)
+[^38]: Historique: Modif. 4 du 26.09.2017 (Modification Al. t,1,2; entrée en vigueur au 01.11.2018; Introduction Al. 4bis; entrée en vigueur au 01.11.2018; Introduction Art. 51a; entrée en vigueur au 01.11.2018)
+[^39]: Historique: Modif. 4 du 26.09.2017 (Introduction Art. 48, Al. 4bis; entrée en vigueur au 01.11.2018; Abrogation Art. 49; entrée en vigueur au 01.11.2018; Introduction Art. 51a; entrée en vigueur au 01.11.2018)
+[^40]: Historique: Modif. 4 du 26.09.2017 (Introduction Art. 48, Al. 4bis; entrée en vigueur au 01.11.2018; Modification Al. 1,5; entrée en vigueur au 01.11.2018; Introduction Art. 51a; entrée en vigueur au 01.11.2018)
+[^41]: Historique: Modif. 4 du 26.09.2017 (Introduction Art. 48, Al. 4bis; entrée en vigueur au 01.11.2018; Modification Al. t,1; entrée en vigueur au 01.11.2018; Introduction Art. 51a; entrée en vigueur au 01.11.2018)
+[^42]: Historique: Modif. 8 du 07.11.2023 (Modification Al. 1; entrée en vigueur au 01.02.2024)
+[^43]: Historique: Modif. 2 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.08.2011)
+[^44]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 54; entrée en vigueur au 01.08.2011)
+[^45]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 55; entrée en vigueur au 01.08.2011)
+[^46]: Voir la section RSV 922 et 923
+[^47]: Code rural et foncier du 08.12.1987 (BLV 211.41)
+[^48]: Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[^49]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^50]: Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
+[^51]: Voir arrêté du 18.06.1965 relatif à la propriété par étages (BLV 211.43.1)
+[^52]: Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV 731.01)
+[^53]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
+[^54]: Loi du 15.06.1999 sur le registre du commerce (BLV 221.41)
+[^55]: Feuille fédérale n°51 du 22.12.2009 p. 7943 ss
+[^56]: Concordat du 27.08.1969 sur l'arbitrage (BLV 278.91)
 [^57]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
 [^58]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 [^59]: Loi du 12.05.1948 réglant l’occupation et l’exploitation des eaux souterraines dépendant du domaine public cantonal (BLV 721.03)
