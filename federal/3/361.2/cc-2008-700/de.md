@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-700-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Bundesamt für Polizei
 361.2
 
 (IPAS-Verordnung)
-vom 15. Oktober 2008 (Stand am 1. Januar 2010)
+vom 15. Oktober 2008 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf den Artikel 19 des Bundesgesetzes vom 13. Juni 20081
@@ -778,175 +778,18 @@ Objekte (Nummer, Typ, Anmerkungen)
 
 11
 
-12
-
-22
-
-G
-A
-A
-
-G
-
-A
-
-INTERPOL
-
-G
-G
-G
-
-G
-G
-G
-
-ST DO GS
-
-G
-
-G
-A
-G
-
-GI
-
-G
-
-A
-G
-
-DO GS
-
-G
-
-G
-A
-G
-
-ST
-
-AFIS-DNA
-
-G
-G
-
-GI
-
-G
-
-G
-
-G
-A
-A
-
-G
-G
-G
-
-G
-G
-G
-
-ST DO GS
-
-EUROPOL
-
-G
-G
-
-GI
-
-G
-
-G
-
-G
-A
-A
-
-G
-G
-G
-
-G
-G
-G
-
-ST DO GS
-
-NSIS
-
-G
-G
-
-GI
-
-G
-
-G
-
-G
-A
-A
-
-G
-G
-A
-
-G
-G
-A
-
-ST DO GS
-
-VERMISSTE
-PERSONEN
-
-A
-
-GI
-
-G
-
-G
-
-G
-G
-A
-
-G
-G
-A
-
-ST DO GS
-
-G
-A
-A
-
 361.2
 
-A
-
-GI
-
-–
-
-–
-
-A
-A
-A
-
-GAV
+Polizeikoordination und Dienstleistungen
 
 Anhang 222
 (Art. 6 Abs. 2)
 
-ID-AUSWEISE
-
-Fassung gemäss Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes, in Kraft seit 1. Jan. 2010 (SR 121.1).
+IPAS Zugriffsrechte
+G = Get (anzeigen)
+A = Add (anzeigen, Daten erfassen, und die von der Verwaltungseinheit erfassten Daten ändern und löschen)
+Dienste
+AFIS-DNA
 
 Abteilung Nationale Polizeisysteme
 Abteilung AFIS-DNA
@@ -956,16 +799,410 @@ Zentralstellen Sprengstoff, Pyrotechnik und
 Waffen
 Fachbereich Hooliganismus
 
-Dienste
+22
 
-G = Get (anzeigen)
-A = Add (anzeigen, Daten erfassen, und die von der Verwaltungseinheit erfassten Daten ändern und löschen)
+12
 
-IPAS Zugriffsrechte
+INTERPOL
 
-Polizeikoordination und Dienstleistungen
+EUROPOL
 
-13
+NSIS
+
+ST
+
+DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+G
+A
+G
+
+A
+G
+
+G
+A
+G
+
+A
+
+G
+A
+A
+
+G
+G
+
+G
+A
+A
+
+G
+G
+
+G
+A
+A
+
+G
+G
+
+G
+A
+A
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+G
+
+IDAUSWEISE
+
+VERMISSTE
+PERSONEN
+
+G
+G
+G
+
+G
+G
+A
+
+G
+G
+A
+
+GAV
+
+GI
+
+ST DO GS
+
+A
+
+G
+A
+A
+
+G
+G
+A
+
+G
+G
+A
+
+GI
+
+A
+
+A
+A
+A
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+–
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+–
+
+Fassung gemäss Anhang 4 Ziff. II 16 der V vom 4. Dez. 2009 über den Nachrichtendienst des Bundes (AS 2009 6937). Bereinigt gemäss Anhang Ziff. 8 der V
+über den ausserprozessualen Zeugenschutz vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
+
+361.2
+
+IPAS-Verordnung
+
+Bundeskriminalpolizei
+AFIS-DNA
+ST
+
+BKP
+G
+Zeugenschutzstelle
+G
+Abteilung Koordination:
+G
+Kommissariat PP, BM, MM und AOK
+Abteilung EFI:
+Kommissariat Kontrolle JANUS&IPAS
+G
+Kontrolle IPAS (inkl. Admin) A
+
+INTERPOL
+
+EUROPOL
+
+NSIS
+
+ID-AUSWEIS
+
+VERMISSTE
+PERSONEN
+
+GI
+
+DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST
+
+DO GS
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+A
+G
+
+G
+
+G
+
+G
+
+A
+
+A
+
+A
+
+A
+
+A
+
+G
+
+G
+
+G
+
+A
+
+G
+
+G
+
+G
+
+A
+
+G
+
+G
+
+A
+
+G
+
+G
+
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+G
+A
+
+A
+
+ST DO GS
+
+GAV
+GI
+
+A
+
+A
+A
+
+Internationale Polizeikooperation
+AFIS-DNA
 
 Abteilung Einsatzzentrale
 Abteilung Operative Polizeikooperation:
@@ -974,426 +1211,325 @@ Kommissariat CCPD/Europol
 Kommissariat Polizeiattachés
 Kommissariat Internat. Identifizierungen
 
-Internationale Polizeikooperation
-
-BKP
-Abteilung Koordination:
-Kommissariat PP, BM, MM und AOK
-Abteilung EFI:
-Kommissariat Kontrolle JANUS&IPAS
-Kontrolle IPAS (inkl. Admin)
-
-Bundeskriminalpolizei
-
-IPAS-Verordnung
-
-G
-A
-
-G
-A
-
-G
-A
-
-G
-
-G
-G
-G
-G
-A
-
-G
-G
-G
-A
-
-G
-G
-G
-A
-
-G
-
-DO GS
-
-G
-
-ST
-
-G
-
-G
-
-G
-
-AFIS-DNA
-
-G
-
-DO GS
-
-G
-
-ST
-
-AFIS-DNA
-
-G
-G
-G
-A
-
-G
-
-GI
-
-G
-A
-
-G
-
-G
-
-GI
-
-G
-A
-
-A
-
-G
+13
 
 INTERPOL
 
-G
-A
-
-A
-
-G
-
-A
-A
-G
-A
-
-A
-A
-A
-G
-A
-
-A
-A
-A
-G
-A
-
-A
-
-ST DO GS
-
-G
-A
-
-A
-
-G
-
-ST DO GS
-
-INTERPOL
-
-A
-A
-G
-A
-
-A
-
-GI
-
-G
-A
-
-A
-
-G
-
-GI
-
-G
-A
-
-G
-
-G
-
 EUROPOL
-
-G
-A
-
-G
-
-G
-
-A
-A
-G
-A
-
-A
-A
-A
-G
-A
-
-A
-
-A
-A
-G
-A
-
-A
-
-ST DO GS
-
-G
-A
-
-A
-
-G
-
-ST DO GS
-
-EUROPOL
-
-A
-A
-G
-A
-
-A
-
-GI
-
-G
-A
-
-G
-
-G
-
-GI
-
-G
-A
-
-G
-
-G
 
 NSIS
 
-G
-A
-
-G
-
-G
-
-A
-A
-G
-A
-
-A
-
-A
-A
-G
-A
-
-A
-
-A
-A
-G
-A
-
-A
-
-ST DO GS
-
-G
-A
-
-A
-
-G
-
-ST DO GS
-
-NSIS
-
-A
-A
-G
-A
-
-A
-
-GI
-
-G
-A
-
-G
-
-G
-
-GI
-
-G
-A
-
-G
-
-G
-
-VERMISSTE
-PERSONEN
-
-G
-A
-
-G
-
-G
-
-A
-A
-G
-A
-
-A
-
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-G
-
-G
-
-ST DO GS
-
-G
-A
-
-A
-
-G
-
-ST DO GS
+IDAUSWEIS
 
 VERMISSTE
 PERSONEN
 
 GI
 
-A
+GAV
+
+ST
+
+DO GS
 
 GI
-
-G
-A
-
-G
-
-G
-
-G
-A
-
-G
-
-G
-
-A
-
-GI
-
-A
-A
-G
-A
-
-A
-
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-G
-
-G
 
 ST DO GS
 
 GI
 
-ID-AUSWEISE
+ST DO GS
 
-G
-A
-
-A
-
-G
+GI
 
 ST DO GS
 
-ID-AUSWEISE
+GI
+
+ST DO GS
+
+ST DO GS
+
+GI
+
+G
+
+G
+
+G
+
+G
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+G
+
+G
+
+A
+
+G
+
+G
+
+A
+
+G
+G
+G
+A
+
+G
+G
+G
+A
+
+G
+G
+G
+A
+
+G
+G
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+A
+A
+G
+A
+
+G
+G
+G
+G
+
+G
+G
+G
+G
+
+A
+A
+G
+A
+
+G
+G
+G
+G
+
+G
+G
+G
+G
 
 A
 A
 A
 A
-
-A
-
-GAV
-
-A
-A
-
-A
-
-A
-
-GAV
 
 361.2
 
-14
+Polizeikoordination und Dienstleistungen
+
+Stab
+AFIS-DNA
+
+Datenschutzberater/-in
+Rechtsdienst
+Meldestelle für Geldwäscherei
+
+INTERPOL
+
+EUROPOL
+
+NSIS
+
+IDAUSWEIS
+
+VERMISSTE
+PERSONEN
+
+GAV
+
+ST
+
+DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+G
+G
+G
+
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+G
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+–
+G
+
+Bundessicherheitsdienst
+AFIS-DNA
+ST
 
 Fachbereich Gefährdungslage
 Kommissariat Sicherheit Magistraten und
@@ -1401,226 +1537,121 @@ ausländische Vertretungen (SMAV)
 Kommissariat Sicherheit ausländische
 Besucher (SAB)
 
-Bundessicherheitsdienst
-
-Datenschutzberater/-in
-Rechtsdienst
-Meldestelle für Geldwäscherei
-
-Stab
-
-Polizeikoordination und Dienstleistungen
-
-G
-
-INTERPOL
-
-G
-
-INTERPOL
-
-G
-
-G
-
-ST DO GS
-
-G
-G
-G
-
-ST DO GS
-
-G
-
-GI
-
-G
-
-GI
-
-G
-G
+14
 
 DO GS
 
-AFIS-DNA
-
-G
-
-DO GS
-
-G
-G
-
-ST
-
-G
-G
-G
-
-ST
-
-AFIS-DNA
-
+INTERPOL
 GI
-
-G
-
-GI
-
-G
-
-EUROPOL
-
-G
-
-G
-
-G
-G
-
-ST DO GS
-
-G
-G
-G
 
 ST DO GS
 
 EUROPOL
-
 GI
-
-G
-
-GI
-
-G
-
-NSIS
-
-G
-
-G
-
-G
-G
-
-ST DO GS
-
-G
-G
-G
 
 ST DO GS
 
 NSIS
-
 GI
-
-G
-
-GI
-
-G
-
-VERMISSTE
-PERSONEN
-
-G
-
-G
-
-G
-G
 
 ST DO GS
 
-G
-G
-G
-
-ST DO GS
+IDAUSWEIS
 
 VERMISSTE
 PERSONEN
 
 GI
 
-G
-
-GI
-
-G
-
-G
-
-G
-
-GI
-
-G
-
-G
-G
-
 ST DO GS
 
 GI
 
-ID-AUSWEISE
-
-G
-G
-G
-
 ST DO GS
 
-ID-AUSWEISE
-
-–
-
-–
-–
-
 GAV
+GI
 
 G
-–
 G
 
-GAV
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+G
+G
+
+–
+–
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+–
 
 361.2
 
-G
+IPAS-Verordnung
 
-ST
-
-G
-
-G
-
-DO GS
-
+Informatik-Leistungserbringer
 AFIS-DNA
 
-G
-
-GI
-
-G
-
-G
-
-G
-
-ST DO GS
+Projektleiterin, resp. Projektleiter und Systemadministratoren
 
 INTERPOL
 
-G
+EUROPOL
+
+NSIS
+
+IDAUSWEIS
+
+VERMISSTE
+PERSONEN
+
+GAV
+
+ST
+
+DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
+
+GI
+
+ST DO GS
 
 GI
 
@@ -1630,11 +1661,54 @@ G
 
 G
 
-ST DO GS
+G
 
-EUROPOL
+G
 
-15
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+G
+
+Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
+Nachrichtendienst des Bundes
+AFIS-DNA
+ST
 
 Terrorismusabwehr
 Extremismusabwehr
@@ -1648,7 +1722,7 @@ Datenerfassung / Triage
 OSINT
 Ausländerdienst
 
-Nachrichtendienst des Bundes
+15
 
 G
 G
@@ -1661,159 +1735,100 @@ G
 G
 G
 G
-
-ST
 
 DO GS
-
-AFIS-DNA
-GI
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-ST DO GS
 
 INTERPOL
 GI
 
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
 ST DO GS
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
 
 EUROPOL
-
-Eidgenössisches Departement für Verteidigung, Bevölkerungsschutz und Sport
-
-Projektleiterin, resp. Projektleiter und Systemadministratoren
-
-Informatik-Leistungserbringer
-
-IPAS-Verordnung
-
 GI
+
+ST DO GS
 
 G
-
-GI
-
+G
+G
+G
+G
+G
+G
+G
+G
+G
 G
 
 NSIS
-
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-ST DO GS
-
-G
-
-ST DO GS
-
-NSIS
-
 GI
 
-G
-
-GI
-
-G
-
-VERMISSTE
-PERSONEN
-
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
 ST DO GS
 
 G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
 
-ST DO GS
+IDAUSWEIS
 
 VERMISSTE
 PERSONEN
 
 GI
 
+ST DO GS
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
 G
 
 GI
-
-G
-
-G
-
-G
-
-GI
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
 
 ST DO GS
 
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+GAV
 GI
 
-ID-AUSWEISE
-
-G
-
-ST DO GS
-
-ID-AUSWEISE
-
 –
 –
 –
@@ -1825,17 +1840,16 @@ ID-AUSWEISE
 –
 –
 –
-
-GAV
-
-G
-
-GAV
 
 361.2
 
-16
+Polizeikoordination und Dienstleistungen
 
+AFIS-DNA
+ST
+
+Auswertung / Analyse
+ComCenter
 Legende
 AFIS-DNA
 INTERPOL
@@ -1849,29 +1863,31 @@ GS
 GI
 GAV
 
-Auswertung / Analyse
-ComCenter
+16
 
-Polizeikoordination und Dienstleistungen
+G
+G
 
 DO GS
-
-GI
-
-G
-G
-
-ST DO GS
 
 INTERPOL
 GI
 
+ST DO GS
+
 G
 G
+
+EUROPOL
+GI
 
 ST DO GS
 
-EUROPOL
+NSIS
+GI
+
+G
+G
 
 Kategorie «AFIS-DNA»
 Kategorie «Interpol»
@@ -1885,43 +1901,32 @@ Geschäfte
 Geschäftsinhalt
 Geschäfts- und Aktenverwaltungssystem von fedpol
 
-G
-G
-
-ST
-
-AFIS-DNA
-GI
-
-G
-G
-
 ST DO GS
 
-NSIS
-GI
-
 G
 G
 
-ST DO GS
+IDAUSWEIS
 
 VERMISSTE
 PERSONEN
-GI
 
-G
-G
+GI
 
 ST DO GS
 
+G
+G
+
 GI
 
-ID-AUSWEISE
+ST DO GS
 
-–
-–
+G
+G
 
 GAV
+GI
 
-361.2
+–
+–
