@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "331.11"
 title: "Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/331.11/versions/3425/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/331.11/versions/4072/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15424"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung\*
 
-Vom 03.03.1991 (Stand 01.01.2011)
+Vom 03.03.1991 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -29,11 +29,11 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz regelt den Vollzug von Freiheitsstrafen, Ersatzfreiheitsstrafen, gemeinnütziger Arbeit, therapeutischen Massnahmen und Verwahrung nach dem Schweizerischen Strafgesetzbuch (StGB) vom 21. Dezember 1937[^4].\*
 
-<sup>2</sup> Andere Bestimmungen, insbesondere diejenigen der Schweizerischen Strafprozessordnung[^5] über den Vollzug der Untersuchungs- und Sicherheitshaft und diejenigen des Sozialgesetzes[^6] über die fürsorgerische Freiheitsentziehung bleiben vorbehalten.\*
+<sup>2</sup> Andere Bestimmungen, insbesondere diejenigen der Schweizerischen Strafprozessordnung[^5] über den Vollzug der Untersuchungs- und Sicherheitshaft und diejenigen des Sozialgesetzes[^6] sowie des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches[^7] über die fürsorgerische Unterbringung bleiben vorbehalten.\*
 
 ###### § 2 2. Konkordat
 
-<sup>1</sup> Die Bestimmungen des Konkordates über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz vom 4. März 1959[^7] (nachfolgend Konkordat genannt) bleiben vorbehalten.
+<sup>1</sup> Die Bestimmungen des Konkordates über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz vom 4. März 1959[^8] (nachfolgend Konkordat genannt) bleiben vorbehalten.
 
 <sup>2</sup> Der Kanton Solothurn kann mit Kantonen der andern Strafvollzugskonkordate zusammenarbeiten.
 
@@ -94,13 +94,13 @@ beschliesst:
 
 ###### § 8 1. Verfahren
 
-<sup>1</sup> Das Amt für öffentliche Sicherheit[^8] verfügt gestützt auf das Strafurteil den Antritt der Strafe oder der Massnahme.
+<sup>1</sup> Das Amt für öffentliche Sicherheit[^9] verfügt gestützt auf das Strafurteil den Antritt der Strafe oder der Massnahme.
 
 <sup>2</sup> Es bestimmt die Vollzugsform und die geeignete Anstalt, in welche die verurteilte Person eingewiesen wird.
 
-<sup>3</sup> Der vorzeitige Straf- und Massnahmenvollzug richtet sich nach Artikel 236 der Schweizerischen Strafprozessordnung[^9]. Der vorzeitige Massnahmenvollzug erfordert die Zustimmung des Amtes.\*
+<sup>3</sup> Der vorzeitige Straf- und Massnahmenvollzug richtet sich nach Artikel 236 der Schweizerischen Strafprozessordnung[^10]. Der vorzeitige Massnahmenvollzug erfordert die Zustimmung des Amtes.\*
 
-<sup>4</sup> Bei Nichtantritt zum Vollzug oder bei Entweichung veranlasst das Amt die polizeiliche Anhaltung, und bei Personen mit unbekanntem Aufenthalt die Ausschreibung gemäss Verordnung über das automatisierte Fahndungssystem vom 19. Juni 1995/RIPOL[^10].\*
+<sup>4</sup> Bei Nichtantritt zum Vollzug oder bei Entweichung veranlasst das Amt die polizeiliche Anhaltung, und bei Personen mit unbekanntem Aufenthalt die Ausschreibung gemäss Verordnung über das automatisierte Fahndungssystem vom 19. Juni 1995/RIPOL[^11].\*
 
 ###### § 9 2. Zuständigkeit des Jugendanwalts
 
@@ -166,7 +166,7 @@ beschliesst:
 
 ###### § 16 2. Hausordnungen
 
-<sup>1</sup> Das Departement[^11] erlässt die Hausordnungen, soweit es sich nicht um Privatanstalten handelt.
+<sup>1</sup> Das Departement[^12] erlässt die Hausordnungen, soweit es sich nicht um Privatanstalten handelt.
 
 ###### § 17 3. Einzelne Rechte a) Fürsorge
 
@@ -296,7 +296,7 @@ beschliesst:
 
 <sup>3</sup> Von einer Disziplinarstrafe kann abgesehen werden, wenn eine Rüge oder eine intensivere Betreuung des Insassen genügt.
 
-<sup>4</sup> Halbgefangene können disziplinarisch in den Normalvollzug[^12] versetzt werden.
+<sup>4</sup> Halbgefangene können disziplinarisch in den Normalvollzug[^13] versetzt werden.
 
 ###### § 37 5. Kontrollen
 
@@ -318,7 +318,7 @@ beschliesst:
 
 <sup>1</sup> Gegen Verfügungen einer Anstaltsverwaltung und gegen Verfügungen des Amtes für öffentliche Sicherheit kann innert 10 Tagen beim Departement Beschwerde eingereicht werden.
 
-<sup>2</sup> Gegen Verfügungen des Jugendanwalts kann innert 10 Tagen bei der Beschwerdekammer[^13] des Obergerichts Beschwerde eingereicht werden.
+<sup>2</sup> Gegen Verfügungen des Jugendanwalts kann innert 10 Tagen bei der Beschwerdekammer[^14] des Obergerichts Beschwerde eingereicht werden.
 
 ###### § 41 2. Kosten
 
@@ -350,8 +350,8 @@ beschliesst:
 
 <sup>2</sup> Insbesondere sind aufgehoben:
 
-- a) § 39 Ziffern 1, 3, 4, 6, 8, 9, 10 und 11, § 40 Absatz 4 und § 43 des Gesetzes über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches vom 14. September 1941[^14];
-- b) § 164 der Strafprozessordnung vom 7. Juni 1970[^15].
+- a) § 39 Ziffern 1, 3, 4, 6, 8, 9, 10 und 11, § 40 Absatz 4 und § 43 des Gesetzes über das kantonale Strafrecht und die Einführung des Schweizerischen Strafgesetzbuches vom 14. September 1941[^15];
+- b) § 164 der Strafprozessordnung vom 7. Juni 1970[^16].
 
 ###### § 46 7. Inkrafttreten
 
@@ -389,6 +389,7 @@ GS 92, 49
 | 03.11.2009 | 01.05.2010 | § 9<sup>bis</sup> | eingefügt | - |
 | 10.03.2010 | 01.01.2011 | § 1 Abs. 2 | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 8 Abs. 3 | geändert | - |
+| 25.01.2012 | 01.01.2013 | § 1 Abs. 2 | geändert | GS 2012, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -398,6 +399,7 @@ GS 92, 49
 | Erlasstitel | 13.12.2006 | 01.01.2007 | geändert | - |
 | § 1 Abs. 1 | 13.12.2006 | 01.01.2007 | geändert | - |
 | § 1 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 1 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 2<sup>bis</sup> | 13.12.2006 | 01.01.2007 | eingefügt | - |
 | § 3 | 13.12.2006 | 01.01.2007 | totalrevidiert | - |
 | § 4 Abs. 2 | 13.12.2006 | 01.01.2007 | geändert | - |
@@ -421,12 +423,13 @@ GS 92, 49
 [^4]: SR 311.0 (in der Fassung vom 13. Dezember 2002, BBl 2002, 8240).
 [^5]: SR 312.0.
 [^6]: BGS 831.1.
-[^7]: BGS 333.111.
-[^8]: Bezeichnung im ganzen Erlass Fassung vom 13. Dezember 2006.
-[^9]: SR 312.0.
-[^10]: SR 172.213.61.
-[^11]: Bezeichnung im ganzen Erlass Fassung vom 13. Dezember 2006.
-[^12]: Bezeichnung Fassung vom 13. Dezember 2006.
+[^7]: BGS 211.1.
+[^8]: BGS 333.111.
+[^9]: Bezeichnung im ganzen Erlass Fassung vom 13. Dezember 2006.
+[^10]: SR 312.0.
+[^11]: SR 172.213.61.
+[^12]: Bezeichnung im ganzen Erlass Fassung vom 13. Dezember 2006.
 [^13]: Bezeichnung Fassung vom 13. Dezember 2006.
-[^14]: GS 75, 300 (BGS 311.1).
-[^15]: GS 85, 73 (BGS 321.1).
+[^14]: Bezeichnung Fassung vom 13. Dezember 2006.
+[^15]: GS 75, 300 (BGS 311.1).
+[^16]: GS 85, 73 (BGS 321.1).
