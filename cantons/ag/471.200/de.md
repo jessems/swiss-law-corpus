@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "471.200"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2007-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/471.200/versions/511/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/471.200/versions/1598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1291"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Ausbildungsbeiträge
 
 (Stipendiengesetz, StipG)
 
-Vom 19.09.2006 (Stand 01.08.2007)
+Vom 19.09.2006 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -60,14 +60,14 @@ beschliesst:
 
 ###### § 5 Stipendienrechtlicher Wohnsitz
 
-<sup>1</sup> Gesuchstellende Personen haben stipendienrechtlichen Wohnsitz im Kanton Aargau, wenn sich der zivilrechtliche Wohnsitz der Eltern beziehungsweise des derzeitig oder zuletzt sorgeberechtigten Elternteils hier befindet oder die zuletzt zuständige Vormundschaftsbehörde hier ihren Sitz hat.
+<sup>1</sup> Gesuchstellende Personen haben stipendienrechtlichen Wohnsitz im Kanton Aargau, wenn sich der zivilrechtliche Wohnsitz der Eltern beziehungsweise des derzeitig oder zuletzt sorgeberechtigten Elternteils hier befindet oder die zuletzt zuständige Kindes- und Erwachsenenschutzbehörde hier ihren Sitz hat. \*
 
 <sup>2</sup> Ausserdem haben stipendienrechtlichen Wohnsitz im Kanton Aargau
 
 - a) Personen mit Aargauer Bürgerrecht, deren derzeitig oder zuletzt sorgeberechtigte Eltern im Ausland Wohnsitz haben oder die elternlos im Ausland wohnen, sofern sie weder in ihrem noch im Wohnsitzstaat ihrer Eltern gesuchsberechtigt sind; Personen mit Bürgerrecht in mehreren Kantonen haben stipendienrechtlichen Wohnsitz im Kanton Aargau, wenn sie das Aargauer Bürgerrecht zuletzt erworben haben,
-- b) mündige, von der Schweiz anerkannte Flüchtlinge und Staatenlose, die elternlos sind oder deren zuletzt sorgeberechtigte Eltern im Ausland Wohnsitz haben, wenn sich hier ihr zivilrechtlicher Wohnsitz befindet.
+- b) \* volljährige, von der Schweiz anerkannte Flüchtlinge und Staatenlose, die elternlos sind oder deren zuletzt sorgeberechtigte Eltern im Ausland Wohnsitz haben, wenn sich hier ihr zivilrechtlicher Wohnsitz befindet.
 
-<sup>3</sup> Mündige Personen, die nach Abschluss einer zur Berufsausübung befähigenden Ausbildung und vor Beginn einer neuen Ausbildung, für die sie Beiträge beanspruchen, während mindestens zwei Jahren ununterbrochen im Kanton Aargau wohnhaft und gleichzeitig aufgrund eigener Erwerbstätigkeit finanziell unabhängig waren, haben hier stipendienrechtlichen Wohnsitz. Der finanziellen Unabhängigkeit aufgrund eigener Erwerbstätigkeit ist die Führung des eigenen Familienhaushalts gleichgestellt.
+<sup>3</sup> Volljährige Personen, die nach Abschluss einer zur Berufsausübung befähigenden Ausbildung und vor Beginn einer neuen Ausbildung, für die sie Beiträge beanspruchen, während mindestens zwei Jahren ununterbrochen im Kanton Aargau wohnhaft und gleichzeitig aufgrund eigener Erwerbstätigkeit finanziell unabhängig waren, haben hier stipendienrechtlichen Wohnsitz. Der finanziellen Unabhängigkeit aufgrund eigener Erwerbstätigkeit ist die Führung des eigenen Familienhaushalts gleichgestellt. \*
 
 <sup>4</sup> Ein einmal begründeter stipendienrechtlicher Wohnsitz bleibt bis zum Erwerb eines neuen bestehen.
 
@@ -290,12 +290,18 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 19.09.2006 | 01.08.2007 | Erlass | Erstfassung | 2007 S. 43 |
+| 06.12.2011 | 01.01.2013 | § 5 Abs. 1 | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 5 Abs. 2, lit. b) | geändert | 2012/6-03 |
+| 06.12.2011 | 01.01.2013 | § 5 Abs. 3 | geändert | 2012/6-03 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.09.2006 | 01.08.2007 | Erstfassung | 2007 S. 43 |
+| § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 5 Abs. 2, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 5 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 
 [^1]: SR 0.142.112.681
 [^2]: SR 0.632.31
