@@ -4,8 +4,8 @@ sr: "194.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/75"
 title: "Legge federale del 5 ottobre 2007 che promuove l'informazione riguardante la piazza imprenditoriale svizzera"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/75/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-75-20080101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/75/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-75-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ la piazza imprenditoriale svizzera
 
 194.2
 
-del 5 ottobre 2007 (Stato 1° gennaio 2008)
+del 5 ottobre 2007 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 54 della Costituzione federale1;
@@ -59,28 +59,29 @@ Art. 3
 
 Mandato
 
-1 Il
+1 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)3
 
-Dipartimento federale dell’economia (DFE) può delegare la promozione
-dell’informazione riguardante la piazza imprenditoriale svizzera a uno o più terzi
-(mandatari). Tale mandato è assegnato mediante una convenzione di prestazioni, di
-diritto pubblico.
-
+può delegare la promozione dell’informazione riguardante la piazza imprenditoriale
+svizzera a uno o più terzi (mandatari). Tale mandato è assegnato mediante una
+convenzione di prestazioni, di diritto pubblico.
 2 La convenzione di prestazioni può essere conclusa per quattro anni al massimo. Per
 
-determinarne la durata il DFE tiene conto in particolare delle esigenze di pianificazione del mandatario.
-
+determinarne la durata il DEFR tiene conto in particolare delle esigenze di pianificazione del mandatario.
 RU 2008 303
 1
 RS 101
 2
 FF 2007 2029
+3
+Nuova espr. giusta il n. I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in
+vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente
+testo.
 
 1
 
 194.2
 
-Promozione dell'immagine della Svizzera all'estero
+Promozione dell’immagine della Svizzera all’estero
 
 Art. 4
 
@@ -89,7 +90,7 @@ Indennità e aiuti finanziari
 1 Per adempiere la convenzione di prestazioni sono accordati al mandatario inden-
 
 nità e aiuti finanziari nei limiti dei crediti stanziati.
-2 Per quanto la presente legge non disponga altrimenti, la legge del 5 ottobre 19903
+2 Per quanto la presente legge non disponga altrimenti, la legge del 5 ottobre 19904
 
 sui sussidi è applicabile.
 Art. 5
@@ -100,8 +101,8 @@ Obblighi del mandatario
 
 a.
 
-gestire la promozione dell’informazione riguardante la piazza imprenditoriale svizzera in modo appropriato, conveniente sotto il profilo dei costi e con
-spese e oneri amministrativi minimi;
+gestire la promozione dell’informazione riguardante la piazza imprenditoriale svizzera in modo appropriato, conveniente sotto il profilo dei costi e
+con spese e oneri amministrativi minimi;
 
 b.
 
@@ -117,7 +118,7 @@ d.
 
 prevedere un sistema di valutazione.
 
-2 Il DFE stabilisce nella convenzione di prestazioni tutti gli altri pertinenti obblighi
+2 Il DEFR stabilisce nella convenzione di prestazioni tutti gli altri pertinenti obblighi
 
 del mandatario.
 Art. 6
@@ -141,11 +142,11 @@ Art. 8
 
 Diritto previgente: abrogazione
 
-La legge federale del 16 dicembre 20054 che promuove l’informazione riguardante
+La legge federale del 16 dicembre 20055 che promuove l’informazione riguardante
 la piazza imprenditoriale svizzera è abrogata.
 
-3
 4
+5
 
 2
 
@@ -165,7 +166,7 @@ Referendum ed entrata in vigore
 
 vigore il 1° gennaio 2008. Altrimenti, l’entrata in vigore è determinata dal Consiglio
 federale.
-Data dell'entrata in vigore: 1° gennaio 2008
+Data dell’entrata in vigore: 1° gennaio 2008
 
 3
 
@@ -173,4 +174,4 @@ Data dell'entrata in vigore: 1° gennaio 2008
 
 4
 
-Promozione dell'immagine della Svizzera all'estero
+Promozione dell’immagine della Svizzera all’estero
