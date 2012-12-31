@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.100"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/19053/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4424"
 format: "pdf"
 ---
@@ -14,21 +14,21 @@ Zivilstandsverordnung
 212.100
 
 Kantonale Zivilstandsverordnung 1) 2)
-Vom 23. November 2004 (Stand 1. Januar 2009)
+Vom 23. November 2004 (Stand 1. Januar 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die eidgenössische Zivilstandsverordnung (ZStV) vom
 28. April 2004 3) sowie auf § 15 des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911 4),
 beschliesst:
 
 I. Teil: Behörden
-§ 1.
+§ 1
 Zivilstandsbehörde sind das Justiz- und Sicherheitsdepartement als
 kantonale Aufsichtsbehörde und das Zivilstandsamt Basel-Stadt.
 1
 
 II. Teil: Kantonale Aufsichtsbehörde
 A. Allgemeines
-§ 2.
+§ 2
 Das Justiz- und Sicherheitsdepartement nimmt unter Vorbehalt der
 Delegation an das Zivilstandsamt (§ 3) die Aufgaben wahr, die der
 Aufsichtsbehörde durch das Zivilgesetzbuch (Art. 45 ZGB) und die
@@ -42,10 +42,8 @@ Es lässt die Amtsführung des Zivilstandsamts regelmässig inspizieren.
 Es ist Beschwerdeinstanz gegenüber Verfügungen des Zivilstandsamts.
 1
 
-Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 16 (wirksam seit 1. 1. 2009,
-publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die
-damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1, 2
-Abs. 1, 3, 4 und 15 Abs. 4).
+Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 16 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1, 2 Abs. 1,
+3, 4 und 15 Abs. 4).
 2)
 Vom Eidg. Justiz- und Polizeidepartement genehmigt am 19. 5. 2005.
 3)
@@ -61,7 +59,7 @@ SG 211.100.
 Personen- und Familienrecht
 
 B. Delegation
-§ 3.
+§ 3
 Das Zivilstandsamt entscheidet in Vertretung des Justiz- und Sicherheitsdepartementes die Fragen, die sich bei Anwendung folgender
 Vorschriften der eidgenössischen Zivilstandsverordnung ergeben:
 Art. 14 Abs. 2 (Erklärung über die Unterstellung des Namens unter
@@ -75,8 +73,8 @@ Art. 32 Abs. 2 (Bewilligung zur Vernichtung durch Mikroverfilmung
 oder elektronische Speicherung gesicherter Belege)
 Art. 35 Abs. 2 und 3 (verspätete Geburts- oder Todesfallmeldung)
 Art. 36 Abs. 3 (Todeseintragung nach Bestattung)
-Art. 38 Abs. 3 (Findelkind, spätere Feststellung der Abstammung
-oder des Geburtsorts)
+Art. 38 Abs. 3 (Findelkind, spätere Feststellung der Abstammung oder
+des Geburtsorts)
 Art. 43 Abs. 1–3 (Zuständige Behörde, Form und Frist der Mitteilung)
 Art. 45 Abs. 2 (Bewilligung der Bekanntgabe)
 Art. 46 (Sperrung der Bekanntgabe)
@@ -93,7 +91,7 @@ Art. 98 Abs. 2 (Anmerkung von Geschlechtsänderungen)
 1
 
 C. Beschwerden
-§ 4.
+§ 4
 Gegen Verfügungen des Zivilstandsamtes und Entscheide des Justizund Sicherheitsdepartementes kann nach den Bestimmungen des
 kantonalen Organisationsgesetzes Beschwerde geführt werden.
 1
@@ -106,7 +104,7 @@ Zivilstandsverordnung
 
 III. Teil: Zivilstandsamt
 A. Allgemeines
-§ 5.
+§ 5
 
 1. Organisation
 
@@ -114,11 +112,11 @@ Das Zivilstandsamt besteht aus der Vorsteherin bzw. dem Vorsteher,
 den Zivilstandsbeamtinnen und Zivilstandsbeamten und dem übrigen
 Personal.
 2
-Die Vorsteherin oder der Vorsteher erlässt die zur Führung des Amtes notwendigen Anweisungen und entscheidet in allen Einzelfällen
-über die Erledigung einer Angelegenheit.
+Die Vorsteherin oder der Vorsteher erlässt die zur Führung des
+Amtes notwendigen Anweisungen und entscheidet in allen Einzelfällen über die Erledigung einer Angelegenheit.
 1
 
-§ 6.
+§ 6
 
 2. Begründung und Beendigung des Arbeitsverhältnisses
 
@@ -126,7 +124,7 @@ Begründung und Beendigung des Arbeitsverhältnisses der Mitarbeitenden des Zivi
 ZStV).
 1
 
-§ 7.
+§ 7
 
 3. Amtssitz und Amtssprache
 
@@ -137,49 +135,48 @@ Amtssprache ist die deutsche Sprache.
 1
 
 B. Aufgaben des Zivilstandsamtes
-§ 8.
+§ 8
 
 1. Elektronisches Personenstandsregister
 
 Das Zivilstandsamt beurkundet den Personenstand elektronisch
-über die zentrale Datenbank «Infostar» und nimmt diesbezügliche
-Erklärungen entgegen (Art. 7 ff. ZStV).
+über die zentrale Datenbank «Infostar» und nimmt diesbezügliche Erklärungen entgegen (Art. 7 ff. ZStV).
 2
 Das Zivilstandsamt ist zuständig für die Beurkundung der Urteile
 und Verfügungen der Gerichts- und Verwaltungsbehörden des
-Kantons (Art. 22 ZStV). Die Gerichte und Verwaltungsbehörden
-richten die entsprechenden Mitteilungen direkt an das Zivilstandsamt
+Kantons (Art. 22 ZStV). Die Gerichte und Verwaltungsbehörden richten die entsprechenden Mitteilungen direkt an das Zivilstandsamt
 (Art. 43 Abs. 3 ZStV).
 3
 Das Zivilstandsamt ist zuständig für die Beurkundung ausländischer
 Entscheidungen und Urkunden (Art. 23 ZStV).
 1
 
-§ 9.
+§ 9
 1
 
 2. Belege
 
 Das Zivilstandsamt sorgt für die sichere Aufbewahrung aller Belege.
 
-§ 10.
+§ 10
 
 3. Verkehr mit anderen Aufsichtsbehörden
 
-Das Zivilstandsamt verkehrt in der Regel mit den Aufsichtsbehörden des Bundes und der anderen Kantone direkt.
+Das Zivilstandsamt verkehrt in der Regel mit den Aufsichtsbehörden
+des Bundes und der anderen Kantone direkt.
 1
 
 3
 
 212.100
-§ 11.
+§ 11
 
 Personen- und Familienrecht
 
 4. Trauungen
 
-Im Trausaal am Amtssitz in Basel finden Trauungen an vier Wochentagen in der Regel vormittags statt. Das Zivilstandsamt kann
-auch an einzelnen Nachmittagen und Samstagen Trauungen durchführen.
+Im Trausaal am Amtssitz in Basel finden Trauungen an vier Wochentagen in der Regel vormittags statt. Das Zivilstandsamt kann auch an
+einzelnen Nachmittagen und Samstagen Trauungen durchführen.
 2
 In den Gemeinden Riehen und Bettingen finden an zwei Wochentagen (Montag und Freitag) vormittags oder nachmittags Trauungen
 statt.
@@ -190,7 +187,7 @@ oder deren Bürgerrecht besitzt. Auf Gesuch hin kann das Zivilstandsamt, im Einv
 Ausnahmen bewilligen.
 1
 
-§ 11a. 5)
+§ 11a 5)
 
 5. Eingetragene Partnerschaften
 
@@ -199,10 +196,9 @@ den Bestimmungen über die Trauungen gemäss § 11.
 1
 
 C. Innerkantonale Mitteilungen
-§ 12.
-Das Zivilstandsamt erlässt ausser der im 2. Abschnitt, Art. 49 ff.
-ZStV vorgeschriebenen «Bekanntgabe von Amtes wegen» folgende
-Mitteilungen:
+§ 12
+Das Zivilstandsamt erlässt ausser der im 2. Abschnitt, Art. 49 ff. ZStV
+vorgeschriebenen «Bekanntgabe von Amtes wegen» folgende Mitteilungen:
 1.
 Todesfälle, die Kantonseinwohnerinnen und Kantonseinwohner betreffen und dem Zivilstandsamt gemeldet werden unter
 Beifügung der bei der Anzeige des Todes von den Angehörigen gemachten Angaben über die gesetzlichen Erbinnen und
@@ -213,7 +209,7 @@ Riehen und Bettingen.
 1
 
 D. Veröffentlichungen
-§ 13.
+§ 13
 Die Geburten (mit Ausnahme der Totgeburten) und die Todesfälle,
 die Kantonseinwohnerinnen und Kantonseinwohner betreffen, werden regelmässig im Kantonsblatt veröffentlicht.
 2
@@ -236,48 +232,48 @@ Zivilstandsverordnung
 212.100
 
 IV. Teil: Mitwirkung anderer Behörden
-§ 14.
+§ 14
 
 1. Gefälschte Dokumente
 
 Gefälschte oder unrechtmässig verwendete Dokumente sind zuhanden der Staatsanwaltschaft einzuziehen (Art. 16 Abs. 7 ZStV).
 1
 
-§ 15.
+§ 15
 
 2. Findelkind
 
 Wer im Kantonsgebiet ein Kind unbekannter Abstammung findet,
 hat umgehend die Polizei zu benachrichtigen (Art. 38 ZStV).
 2
-Die Polizei erstattet Anzeige an das Zivilstandsamt sowie an die
-Vormundschaftsbehörde und versucht die Herkunft des Kindes zu ermitteln. Gelingt ihr dies, so macht sie dem Zivilstandsamt und der
-Vormundschaftsbehörde Mitteilung, andernfalls übermittelt sie die
-Akten dem Regierungsrat zur Einbürgerung des Kindes in der Fundgemeinde.
+Die Polizei erstattet Anzeige an das Zivilstandsamt sowie an die Kindes- und Erwachsenenschutzbehörde (KESB) und versucht die Herkunft des Kindes zu ermitteln. Gelingt ihr dies, so macht sie dem Zivilstandsamt und der KESB Mitteilung, andernfalls übermittelt sie die
+Akten dem Regierungsrat zur Einbürgerung des Kindes in der Fundgemeinde. 6)
 3
-Die Vormundschaftsbehörde hat für angemessene Unterkunft und
-Pflege des Kindes zu sorgen.
+Die KESB hat für angemessene Unterkunft und Pflege des Kindes
+zu sorgen. 7)
 4
-Die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartementes erteilt dem Kinde einen Namen. Diese Verfügung fällt
-dahin, soweit der angeborene Familienname oder der von der berechtigten Person erteilte Vorname ermittelt wird.
+Die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartementes erteilt dem Kinde einen Namen. Diese Verfügung fällt dahin, soweit der angeborene Familienname oder der von der berechtigten Person erteilte Vorname ermittelt wird.
 1
 
 V. Teil: Schlussbestimmungen
-§ 16.
+§ 16
 Diese Verordnung ist zu publizieren; sie wird mit Ausnahme von § 8
-Abs. 2 mit der Genehmigung durch den Bund wirksam. 6) § 8 Abs. 2
+Abs. 2 mit der Genehmigung durch den Bund wirksam. 8) § 8 Abs. 2
 (Gerichts- und Verwaltungsentscheide) wird gemäss Art. 100 Abs. 3
-ZStV gleichzeitig mit den Art. 22 und Art. 43 Abs. 1–3 ZStV wirksam. 7)
+ZStV gleichzeitig mit den Art. 22 und Art. 43 Abs. 1–3 ZStV wirksam. 9)
 2
 Mit Wirksamkeit dieser Verordnung werden folgende Erlasse aufgehoben:
 – Kantonale Zivilstandsverordnung vom 5. Dezember 1977,
 – Verordnung über den Heimatschein vom 23. Juni 1981.
 1
 
-6)
+§ 15 Abs. 2 in der Fassung von § 40 Abs. 2 lit. c der Verordnung zum kantona len Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
 7)
-
+§ 15 Abs. 3 in der Fassung von § 40 Abs. 2 lit. c der Verordnung zum kantona len Kindes- und Erwachsenenschutzgesetz (VoKESG) vom 16. 4. 2013 (wirksam seit 1. 1. 2013, publiziert am 20. 4. 2013, SG 212.410).
+8)
 Wirksam seit 19. 5. 2005.
+9)
 Wirksam seit 1. 7. 2005.
+6)
 
 5
