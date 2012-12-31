@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/800"
 title: "Ordonnance du DETEC du 27 novembre 2009 sur l'admission à la conduite de véhicules moteurs des chemins de fer (OCVM)"
 short: "OCVM"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/800/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-800-20100101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/800/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-800-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DETEC
 sur l’admission à la conduite de véhicules moteurs
 des chemins de fer
 (OCVM)
-du 27 novembre 2009 (Etat le 1er janvier 2010)
+du 27 novembre 2009 (Etat le 1er janvier 2013)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -338,16 +338,19 @@ ont obtenu la maturité fédérale;
 c.
 
 sont titulaires depuis au moins deux ans d’un permis et d’une attestation de
-catégorie A40, A, B60, B80, Ai40, Ai ou Bi, ou
+catégorie A40, A, B60, B80, Ai40, Ai ou Bi; ou
 
 d.
 
-suivent un apprentissage professionnel reconnu par l’Office fédéral de la
-formation professionnelle et de la technologie.
+suivent un apprentissage professionnel reconnu par le Secrétariat d’Etat à la
+formation, à la recherche et l’innovation (SEFRI)4.
 
 3 La formation de conducteur de locomotive de la catégorie B est ouverte aux per-
 
 sonnes qui:
+
+4
+
 a.
 
 ont achevé un apprentissage professionnel reconnu d’au moins trois ans;
@@ -363,23 +366,24 @@ catégorie A40, A, B60, B80, B100 ou Bi, ou
 
 d.
 
-suivent un apprentissage professionnel reconnu par l’Office fédéral de la
-formation professionnelle et de la technologie.
+suivent un apprentissage professionnel reconnu par le SEFRI.
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+5
+
+742.141.21
 Art. 13
+
+Chemins de fer
 
 Conditions médicales
 
 1 Les candidats à la formation de conducteur ou d’accompagnateur de véhicules
 
 moteurs selon les art. 4, 5 ou 10 doivent subir un examen médical.
-
-5
-
-742.141.21
-
-Chemins de fer
-
 2 Lors de l’examen médical, un médecin-conseil détermine si la personne examinée
 
 est médicalement apte à conduire ou accompagner des véhicules moteurs.
@@ -437,8 +441,6 @@ sujette à recours.
 6 La personne examinée s’engage à déclarer tous les faits psychologiques de façon
 
 véridique. Elle doit donner par écrit son accord pour que le psychologue-conseil
-ainsi que les experts chargés des examens spéciaux puissent obtenir à son sujet des
-renseignements médicaux ou psychologiques.
 
 6
 
@@ -446,6 +448,8 @@ Admission à la conduite de véhicules moteurs
 
 742.141.21
 
+ainsi que les experts chargés des examens spéciaux puissent obtenir à son sujet des
+renseignements médicaux ou psychologiques.
 7 En cas d’échec à l’examen d’aptitude psychologique, celui-ci peut être répété au
 
 plus tôt après une année et au maximum deux fois, mais une fois seulement lorsqu’il
@@ -513,16 +517,17 @@ b.
 la conduite non accompagnée, lorsque l’inscription ad hoc y figure.
 
 3 L’examinateur procède aux inscriptions visées à l’al. 2.
-4 Les formateurs veillent à ce que les formations pratiques soient effectuées en toute
-
-sécurité et que les élèves n’enfreignent pas les prescriptions.
 
 7
 
 742.141.21
-Art. 18
 
 Chemins de fer
+
+4 Les formateurs veillent à ce que les formations pratiques soient effectuées en toute
+
+sécurité et que les élèves n’enfreignent pas les prescriptions.
+Art. 18
 
 Inscriptions
 
@@ -735,7 +740,7 @@ Art. 30
 Contenu de l’examen théorique
 
 Les questions posées lors de l’examen théorique portent sur les domaines des prescriptions de circulation des trains édictées par l’OFT sur la base de l’art. 17, al. 3,
-LCdF4 (prescriptions suisses de circulation des trains), des prescriptions d’exploita4
+LCdF5 (prescriptions suisses de circulation des trains), des prescriptions d’exploita5
 
 10
 
@@ -839,7 +844,7 @@ permis ou un certificat conformément à l’art. 10.
 3 Pour les conducteurs de véhicules moteurs de la catégorie B engagés dans le trafic
 
 transfrontalier en dehors des lignes et gares énumérées à l’annexe 6, l’âge minimal
-est régi par l’art. 10 de la directive 2007/59/CE5.
+est régi par l’art. 10 de la directive 2007/59/CE6.
 
 Chapitre 4
 
@@ -885,7 +890,7 @@ deux premiers mois qui suivent la réussite de l’examen de capacité.
 3 Dans des cas isolés motivés, l’OFT peut autoriser une réduction de la pratique
 
 minimale de la conduite si la sécurité n’est pas menacée.
-5
+6
 
 12
 
@@ -987,7 +992,7 @@ cinq ans jusqu’à l’âge de 40 ans, ensuite tous les trois ans jusqu’à l�
 
 b.
 
-pour les conducteurs de locomotives selon l’art. 4, conformément aux prescriptions de l’annexe II, ch. 3, de la directive 2007/59/CE6 tous les trois ans
+pour les conducteurs de locomotives selon l’art. 4, conformément aux prescriptions de l’annexe II, ch. 3, de la directive 2007/59/CE7 tous les trois ans
 jusqu’à l’âge de 55 ans, ensuite annuellement s’ils sont engagés dans le trafic transfrontalier en dehors des lignes et des gares énumérées à l’annexe 6;
 
 c.
@@ -1019,7 +1024,7 @@ renseignements selon l’art. 15 ne s’y opposent pas.
 2 Les entreprises ferroviaires renouvellent les attestations sur demande des examina-
 
 teurs si l’examen périodique est réussi et sur la base de l’évaluation des médecinsconseil et des psychologues-conseil si la pratique de la conduite est attestée.
-6
+7
 
 14
 
@@ -1046,7 +1051,7 @@ Permis étrangers
 
 Les conducteurs de véhicules moteurs qui sont titulaires d’un permis étranger valable et reconnu par l’OFT et d’une attestation ont le droit de conduire sur les lignes
 définies à l’art. 11a, al. 2, de l’ordonnance du 23 novembre 1983 sur les chemins de
-fer (OCF)7.
+fer (OCF)8.
 Art. 45
 
 Examen
@@ -1073,7 +1078,7 @@ Pratique minimale de la conduite
 Les dispositions de l’art. 35 sur la pratique minimale de la conduite sont applicables.
 Les heures de conduite effectuées à l’étranger sont prises en compte.
 
-7
+8
 
 RS 742.141.1
 
@@ -1092,7 +1097,7 @@ Prérequis
 1 Les conducteurs de locomotives qui sont titulaires d’un permis étranger valable et
 
 reconnu par l’OFT peuvent exercer l’activité nécessitant un permis en dehors des
-tronçons visés à l’art. 11a, al. 2, OCF8 s’ils sont formés pour conduire le véhicule
+tronçons visés à l’art. 11a, al. 2, OCF9 s’ils sont formés pour conduire le véhicule
 concerné et s’ils le maîtrisent. Il y a lieu de les piloter.
 2 Pour les courses non pilotées, sur la base d’un examen de capacité réussi:
 
@@ -1143,7 +1148,7 @@ Conditions préalables
 
 a.
 
-8
+9
 
 16
 
@@ -1269,7 +1274,7 @@ Récusation
 ne peut s’acquitter de son mandat que s’il n’y a pas suspicion légitime de partialité.
 2 Par ailleurs, l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative9 s’applique par analogie.
+administrative10 s’applique par analogie.
 
 Section 2
 
@@ -1287,7 +1292,7 @@ Conditions préalables
 spécialisé FMH en médecine générale ou en médecine interne peuvent être nommés
 médecins-conseil:
 
-9
+10
 
 18
 
@@ -1360,9 +1365,9 @@ vité, il ne peut s’acquitter de son mandat que s’il n’y a pas suspicion l
 partialité.
 3 Par ailleurs, l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative10 s’applique par analogie.
+administrative11 s’applique par analogie.
 
-10
+11
 
 RS 172.021
 
@@ -1419,7 +1424,7 @@ b.
 
 s’ils ont travaillé pendant au moins un an au cours des cinq dernières années
 dans un service de psychologie des transports reconnu en établissant des
-diagnostics et exercé principalement en psychologie ferroviaire, et
+diagnostics et exercé principalement en psychologie ferroviaire; et
 
 c.
 
@@ -1486,7 +1491,7 @@ activité, il ne peut s’acquitter de son mandat que s’il n’y a pas suspici
 partialité.
 2 Par ailleurs, l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative11 s’applique par analogie.
+administrative12 s’applique par analogie.
 Art. 68
 
 Fin de l’activité de psychologue-conseil
@@ -1515,7 +1520,7 @@ Conservation des dossiers
 Les psychologues-conseil sont tenus de conserver les dossiers médicaux des conducteurs de véhicules moteurs aussi longtemps que ceux-ci sont titulaires d’un permis
 valable, mais au moins dix ans. Les entreprises responsables leur annoncent les
 
-11
+12
 
 RS 172.021
 
@@ -1545,7 +1550,7 @@ Art. 71
 Abrogation du droit en vigueur
 
 L’ordonnance du DETEC du 30 octobre 2003 sur l’admission des conducteurs de
-véhicules moteurs des chemins de fer12 est abrogée.
+véhicules moteurs des chemins de fer13 est abrogée.
 Art. 72
 
 Dispositions transitoires
@@ -1571,7 +1576,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-12
+13
 
 22
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/800"
 title: "Verordnung des UVEK vom 27. November 2009 über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen (VTE)"
 short: "VTE"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/800/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-800-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/800/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-800-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 über die Zulassung zum Führen von Triebfahrzeugen
 der Eisenbahnen
 (VTE)
-vom 27. November 2009 (Stand am 1. Januar 2010)
+vom 27. November 2009 (Stand am 1. Januar 2013)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -330,11 +330,15 @@ der Kategorie A40, A, B60, B80, Ai40, Ai oder Bi besitzt; oder
 
 d.
 
-eine vom Bundesamt für Berufsbildung und Technologie anerkannte Berufslehre absolviert.
+eine vom Staatssekretariat für Bildung, Forschung und Innovation (SBFI)4
+anerkannte Berufslehre absolviert.
 
 3 Zum Lokführer oder zur Lokführerin der Kategorie B kann ausgebildet werden,
 
 wer:
+
+4
+
 a.
 
 eine mindestens dreijährige anerkannte Berufslehre abgeschlossen hat;
@@ -350,7 +354,10 @@ Kategorie A40, A, B60, B80, B100 oder Bi besitzt; oder
 
 d.
 
-eine vom Bundesamt für Berufsbildung und Technologie anerkannte Berufslehre absolviert.
+eine vom SBFI anerkannte Berufslehre absolviert.
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 5
 
@@ -552,9 +559,6 @@ Art. 20
 Mindestalter
 
 Das Mindestalter für Lernfahrten beträgt:
-
-8
-
 a.
 
 17 Jahre für die Kategorien A40, A, B60, B80, Ai40, Ai und Bi;
@@ -563,27 +567,34 @@ b.
 
 18 Jahre für die Kategorien B100 und B.
 
-Zulassung zum Führen von Triebfahrzeugen
-
 Art. 21
-
-742.141.21
 
 Durchführung
 
 Lernfahrten dürfen nur durchgeführt werden in Begleitung von:
 a.
 
+8
+
 Triebfahrzeugführern und -führerinnen, die das 20. Altersjahr vollendet haben und:
-1. die Bescheinigung für die Kategorie B oder B100 seit mindestens drei
-Jahren besitzen oder eine Mindestfahrpraxis von 1500 Stunden nachweisen,
-2. die Bescheinigung für die Kategorie B 80 seit mindestens zwei Jahren
-besitzen oder eine Mindestfahrpraxis von 500 Stunden nachweisen,
-3. die Bescheinigung für die Kategorie A40, A, B60, Ai40, Ai oder Bi seit
-mindestens einem Jahr besitzen oder eine Mindestfahrpraxis von
-250 Stunden nachweisen;
+
+Zulassung zum Führen von Triebfahrzeugen
+
+1.
+2.
+3.
 
 b.
+
+742.141.21
+
+die Bescheinigung für die Kategorie B oder B100 seit mindestens drei
+Jahren besitzen oder eine Mindestfahrpraxis von 1500 Stunden nachweisen,
+die Bescheinigung für die Kategorie B 80 seit mindestens zwei Jahren
+besitzen oder eine Mindestfahrpraxis von 500 Stunden nachweisen,
+die Bescheinigung für die Kategorie A40, A, B60, Ai40, Ai oder Bi seit
+mindestens einem Jahr besitzen oder eine Mindestfahrpraxis von
+250 Stunden nachweisen;
 
 Prüfungsexperten und -expertinnen.
 
@@ -624,13 +635,6 @@ Prüfungszulassung
 
 wenn sie die für den Erwerb des Ausweises und der Bescheinigung erforderliche
 theoretische Ausbildung durchlaufen haben.
-
-9
-
-742.141.21
-
-Eisenbahnen
-
 2 Sie werden zur praktischen Prüfung zugelassen, wenn sie:
 
 a.
@@ -640,6 +644,11 @@ die theoretische Prüfung bestanden haben; und
 b.
 
 die für den Erwerb des Führerausweises und der Bescheinigung erforderliche praktische Ausbildung durchlaufen haben; das BAV kann in besonderen Fällen Ausnahmen gestatten.
+9
+
+742.141.21
+
+Eisenbahnen
 
 3 Für die Prüfungszulassung muss ein vollständig nachgeführter Lernfahrausweis
 
@@ -694,18 +703,18 @@ Ergebnis
 1 Über den Verlauf und das Ergebnis der Fähigkeitsprüfung führen die Prüfungs-
 
 experten und -expertinnen ein Protokoll.
+2 Die Prüfungsexperten und Prüfungsexpertinnen eröffnen den geprüften Personen
+
+die Ergebnisse der Fähigkeitsprüfungen und begründen das Nichtbestehen der Prüfung mündlich und auf Verlangen schriftlich. Auf Verlangen der geprüften Person
+stellt das BAV eine beschwerdefähige Verfügung aus.
 
 10
 
 Zulassung zum Führen von Triebfahrzeugen
 
-742.141.21
-
-2 Die Prüfungsexperten und Prüfungsexpertinnen eröffnen den geprüften Personen
-
-die Ergebnisse der Fähigkeitsprüfungen und begründen das Nichtbestehen der Prüfung mündlich und auf Verlangen schriftlich. Auf Verlangen der geprüften Person
-stellt das BAV eine beschwerdefähige Verfügung aus.
 Art. 29
+
+742.141.21
 
 Nachprüfungen
 
@@ -728,7 +737,7 @@ Art. 30
 Inhalte der theoretischen Prüfung
 
 Die in der theoretischen Prüfung gestellten Fragen betreffen die Teilgebiete der
-gestützt auf Artikel 17 Absatz 3 EBG4 vom BAV erlassenen Fahrdienstvorschriften
+gestützt auf Artikel 17 Absatz 3 EBG5 vom BAV erlassenen Fahrdienstvorschriften
 (Schweizerische Fahrdienstvorschriften) und der Betriebsvorschriften für die Bahnnetze der Eisenbahnunternehmen nach Anhang 1 sowie der Betriebsvorschriften der
 Eisenbahnverkehrsunternehmen. Der Schwierigkeitsgrad entspricht der Kategorie.
 Art. 31
@@ -739,9 +748,6 @@ Inhalte der praktischen Prüfung
 
 chenden Schwierigkeitsgrad auf. Die geprüfte Person muss bei der Bedienung eines
 Fahrzeuges insbesondere zeigen, dass sie:
-
-4
-
 a.
 
 die erforderlichen Geschwindigkeiten einhalten kann;
@@ -762,18 +768,13 @@ e.
 
 das Fahrzeug jederzeit so beherrscht, dass nie ernsthafte Zweifel an der Erfüllung der fahrdienstlichen Aufgabe entstehen.
 
-SR 742.101
-
-11
-
-742.141.21
-
-Eisenbahnen
-
 2 Die praktische Prüfung für das indirekte Führen weist einen der Kategorie entspre-
 
 chenden Schwierigkeitsgrad auf. Die geprüfte Person muss beim fahrdienstlichen
 Begleiten insbesondere zeigen, dass sie:
+
+5
+
 a.
 
 die Befehle so erteilen kann, dass sicher an der gewollten Stelle angehalten
@@ -782,6 +783,14 @@ werden kann;
 b.
 
 das erforderliche Urteilsvermögen und die notwendigen praktischen Fähigkeiten besitzt;
+
+SR 742.101
+
+11
+
+742.141.21
+
+Eisenbahnen
 
 c.
 
@@ -820,17 +829,7 @@ Triebfahrzeugführer und führerinnen, die nach Artikel 10 von der Ausweisund Be
 3 Für Lokführer und -führerinnen der Kategorie B im grenzüberschreitenden Einsatz
 
 ausserhalb der Strecken und Bahnhöfe nach Anhang 6 richtet sich das Mindestalter
-nach Artikel 10 der Richtlinie 2007/59/EG5.
-
-5
-
-12
-
-ABl. L 315 vom 3.12.2007, S. 51
-
-Zulassung zum Führen von Triebfahrzeugen
-
-742.141.21
+nach Artikel 10 der Richtlinie 2007/59/EG6.
 
 4. Kapitel: Fahrpraxis
 Art. 34
@@ -842,7 +841,18 @@ Allgemeines
 
 senbahnführer und -führerinnen können die Hälfte der Fahrpraxis durch Pilotieren
 erwerben, wobei eine Pilotierstunde als halbe Fahrstunde zählt.
+
+6
+
+12
+
+ABl. L 315 vom 3.12.2007, S. 51
+
+Zulassung zum Führen von Triebfahrzeugen
+
 Art. 35
+
+742.141.21
 
 Mindestfahrpraxis
 
@@ -896,6 +906,7 @@ von der Prüfungsexpertin festgelegte praktische Prüfung absolvieren.
 2 Nach einem Unterbruch von zwölf Monaten oder nach einem Unterbruch mit
 
 wesentlichen Änderungen der Schweizerischen Fahrdienstvorschriften oder Betriebsvorschriften kann der Prüfungsexperte oder die Prüfungsexpertin eine vollständige oder teilweise Wiederholung der theoretischen Prüfung verlangen.
+
 13
 
 742.141.21
@@ -948,7 +959,7 @@ der Vertrauensarzt oder die Vertrauensärztin keinen kürzeren Abstand
 festlegt, ist die periodische medizinische Untersuchung in folgenden Abständen
 durchzuführen:
 
-6
+7
 
 14
 
@@ -959,7 +970,7 @@ alle 3 Jahre sowie danach jährlich;
 
 b.
 
-bei Lokführern und -führerinnen nach Artikel 4 nach den Vorgaben von Anhang II Ziffer 3 der Richtlinie 2007/59/EG6 bis zum 55. Altersjahr alle
+bei Lokführern und -führerinnen nach Artikel 4 nach den Vorgaben von Anhang II Ziffer 3 der Richtlinie 2007/59/EG7 bis zum 55. Altersjahr alle
 3 Jahre sowie danach jährlich, wenn sie im grenzüberschreitenden Einsatz
 ausserhalb der Strecken und Bahnhöfe nach Anhang 6 fahren;
 
@@ -1017,11 +1028,11 @@ Art. 44
 
 Ausländische Ausweise
 
-Auf Strecken nach Artikel 11a Absatz 2 der Eisenbahnverordnung vom 23. November 19837 (EBV) dürfen Triebfahrzeugführer und -führerinnen mit einem vom BAV
+Auf Strecken nach Artikel 11a Absatz 2 der Eisenbahnverordnung vom 23. November 19838 (EBV) dürfen Triebfahrzeugführer und -führerinnen mit einem vom BAV
 anerkannten ausländischen Führerausweis und einer Bescheinigung Triebfahrzeuge
 führen.
 
-7
+8
 
 SR 742.141.1
 
@@ -1064,7 +1075,7 @@ Fachliche Voraussetzungen
 1 Lokführer und -führerinnen mit einem gültigen und vom BAV anerkannten aus-
 
 ländischen Ausweis dürfen die ausweispflichtige Tätigkeit ausserhalb der Strecken
-nach Artikel 11a Absatz 2 EBV8 ausüben, wenn sie auf dem zu führenden Triebfahrzeug ausgebildet sind und dieses beherrschen. Sie sind zu pilotieren.
+nach Artikel 11a Absatz 2 EBV9 ausüben, wenn sie auf dem zu führenden Triebfahrzeug ausgebildet sind und dieses beherrschen. Sie sind zu pilotieren.
 2 Für unpilotierte Fahrten kann aufgrund einer bestandenen Fähigkeitsprüfung:
 
 a.
@@ -1082,7 +1093,7 @@ nach Anhang 1.
 das BAV eine praktische Prüfung, so ist diese im Inland nach den
 Schweizerischen Fahrdienstvorschriften und den Betriebsvorschriften durchzuführen.
 
-8
+9
 
 16
 
@@ -1250,7 +1261,8 @@ Ausstand
 
 einer anderen Tätigkeit, so darf er oder sie die Prüfungen nur durchführen, wenn
 keine Befangenheit vorliegt.
-2 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 19689 über das
+2 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196810 über das
+
 Verwaltungsverfahren.
 
 2. Abschnitt: Vertrauensärzte und Vertrauensärztinnen
@@ -1299,7 +1311,7 @@ dass die vertrauensärztliche Tätigkeit unter seiner oder ihrer Verantwortung d
 
 Besuch der erforderlichen Fortbildung nachgewiesen wird.
 
-9
+10
 
 SR 172.021
 
@@ -1338,7 +1350,7 @@ nicht zulässig.
 
 aus einer anderen Tätigkeit, so darf er oder sie die vertrauensärztliche Untersuchung
 nur durchführen, wenn keine Befangenheit vorliegt.
-3 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196810 über das
+3 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196811 über das
 
 Verwaltungsverfahren.
 Art. 61
@@ -1371,7 +1383,7 @@ die Triebfahrzeugführer und -führerinnen aufbewahren, solange diese einen gül
 Ausweis besitzen. Die Unternehmen melden ihnen die entsprechenden Mutationen.
 Nach Beendigung der vertrauensärztlichen Tätigkeit ist der Zugriff der neu berechtigten Vertrauensärzte und Vertrauensärztinnen auf die Akten sicherzustellen.
 
-10
+11
 
 20
 
@@ -1462,7 +1474,7 @@ Ausstand
 1 Kennt ein Vertrauenspsychologe oder eine Vertrauenspsychologin eine zu unter-
 
 suchende Person aus einer anderen Tätigkeit, so darf er oder sie die vertrauenspsychologische Untersuchung nur durchführen, wenn keine Befangenheit vorliegt.
-2 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196811 über das
+2 Im Übrigen gilt Artikel 10 des Bundesgesetzes vom 20. Dezember 196812 über das
 
 Verwaltungsverfahren.
 Art. 68
@@ -1506,9 +1518,9 @@ Art. 71
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des UVEK vom 30. Oktober 200312 über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen wird aufgehoben.
-11
+Die Verordnung des UVEK vom 30. Oktober 200313 über die Zulassung zum Führen von Triebfahrzeugen der Eisenbahnen wird aufgehoben.
 12
+13
 
 22
 
