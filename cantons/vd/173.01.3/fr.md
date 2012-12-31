@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2012-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8c7f3b4a-a098-473b-9242-07d358c9e87c/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5a5d6690-69cc-45d7-8bf2-57de9220300f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "portal-html"
 ---
@@ -96,9 +96,9 @@ arrête
 
 <sup>2</sup> Elle intervient d'office ou sur dénonciation.
 
-<sup>3</sup> Elle peut en outre suspendre provisoirement un agent d'affaires breveté, sous réserve des compétences de la Chambre des agents d'affaires brevetés (art.63LPAg[^10] ).
+<sup>3</sup> …
 
-###### Art. 10 Organisation et procédure[^11]
+###### Art. 10 Organisation et procédure[^10]
 
 <sup>1</sup> L'organisation de l'autorité de surveillance ainsi que les procédures qui régissent son fonctionnement sont définies par la loi (art. 31 à 45 LOJV[^1] ).
 
@@ -114,7 +114,7 @@ arrête
 
 <sup>4</sup> Elle définit les activités de l'ordre judiciaire, l'adaptation de l'organisation de celui-ci à l'évolution des besoins et veille à la mise à disposition des ressources nécessaires ainsi qu'à l'utilisation optimale de ces dernières.
 
-###### Art. 12 Relations avec la Cour plénière[^12]
+###### Art. 12 Relations avec la Cour plénière[^11]
 
 <sup>1</sup> La Cour administrative soumet à la Cour plénière toute question ou décision lorsqu'elle le juge opportun.
 
@@ -173,7 +173,7 @@ arrête
 - a. définit et contrôle la délégation des compétences administratives ;
 - b. édicte les règles en matière de signature.
 
-###### Art. 21 Nominations[^13] – a) Au début de la législature
+###### Art. 21 Nominations[^12] – a) Au début de la législature
 
 <sup>1</sup> Dans le mois de janvier de la première année de chaque législature, la Cour administrative nomme pour cinq ans :
 
@@ -183,7 +183,7 @@ arrête
 - d. les membres de la Chambre des agents d'affaires brevetés, sur préavis de l'Association des agents d'affaires brevetés (art. 54 LPAg) ;
 - e. les membres de la Chambre patrimoniale cantonale (art. 96f, al. 3 LOJV).
 
-###### Art. 22 b) En cours de législature[^14]
+###### Art. 22 b) En cours de législature[^13]
 
 <sup>1</sup> En cas de vacance au cours des cinq ans, la Cour administrative procède aux nominations nécessaires.
 
@@ -193,13 +193,13 @@ arrête
 
 <sup>1</sup> En cas de vacance d'une charge de magistrat, la Cour administrative examine l'opportunité de la repourvoir et, le cas échéant, en fixe les modalités.
 
-###### Art. 24 d) Collaborateurs[^15]
+###### Art. 24 d) Collaborateurs[^14]
 
 <sup>1</sup> La Cour administrative est l'autorité d'engagement du secrétaire général adjoint, du chargé de communication, des préposés aux poursuites et faillites et du préposé au registre du commerce.
 
 <sup>2</sup> Hormis le Tribunal cantonal et le Tribunal neutre, la Cour administrative désigne pour chaque autorité judiciaire (art. 2 LOJV[^1] ) un chef d'office parmi les magistrats professionnels qui la composent.
 
-###### Art. 25 Discipline et surveillance[^16] – a) Magistrats
+###### Art. 25 Discipline et surveillance[^15] – a) Magistrats
 
 <sup>1</sup> La Cour administrative rappelle à l'ordre les magistrats judiciaires (art. 31, al. 2 LOJV[^1] ).
 
@@ -207,9 +207,9 @@ arrête
 
 ###### Art. 26 b) En matière de LP
 
-<sup>1</sup> La Cour administrative décide de l'ouverture d'une enquête et prononce les peines disciplinaires envers les préposés et autres collaborateurs des offices des poursuites et faillites (art. 14 LP[^17] et 9 LVLP[^18] ).
+<sup>1</sup> La Cour administrative décide de l'ouverture d'une enquête et prononce les peines disciplinaires envers les préposés et autres collaborateurs des offices des poursuites et faillites (art. 14 LP[^16] et 9 LVLP[^17] ).
 
-###### Art. 27[^19]
+###### Art. 27[^18]
 
 <sup>1</sup> La Cour administrative accorde aux collaborateurs du Tribunal des mineurs les autorisations prévues à l'article 9 LVPPMIN.
 
@@ -217,7 +217,7 @@ arrête
 
 <sup>1</sup> La Cour administrative est compétente pour statuer en matière d'activités accessoires ou de charges publiques (art. 89) s'agissant des magistrats, du secrétaire général et des collaborateurs énumérés à l'article 24.
 
-###### Art. 29 Description de postes[^20]
+###### Art. 29 Description de postes[^19]
 
 <sup>1</sup> La Cour administrative adopte les descriptions de postes du secrétaire général, de ses adjoints, des chefs d'office et de leurs remplaçants, ainsi que des premiers greffiers.
 
@@ -227,13 +227,13 @@ arrête
 
 <sup>2</sup> Elle met en oeuvre les actions de formation adéquates (art. 53 ss LOJV[^1] ).
 
-###### Art. 31 Secret de fonction et déposition en justice[^21]
+###### Art. 31 Secret de fonction et déposition en justice[^20]
 
-<sup>1</sup> Sous réserve des dispositions particulières du règlement de l'ordre judiciaire sur l'information[^5] , la Cour administrative délie les magistrats, le secrétaire général, le premier greffier du Tribunal cantonal et les collaborateurs énumérés à l'article 24 de leur secret de fonction (art.18 LInfo[^22] ) et les autorise à déposer en justice (art.19 LInfo).
+<sup>1</sup> Sous réserve des dispositions particulières du règlement de l'ordre judiciaire sur l'information[^5] , la Cour administrative délie les magistrats, le secrétaire général, le premier greffier du Tribunal cantonal et les collaborateurs énumérés à l'article 24 de leur secret de fonction (art.18 LInfo[^21] ) et les autorise à déposer en justice (art.19 LInfo).
 
-###### Art. 32 Action récursoire de l'Etat[^23]
+###### Art. 32 Action récursoire de l'Etat[^22]
 
-<sup>1</sup> La Cour administrative accorde ou refuse au Conseil d'Etat l'autorisation d'intenter une action directe ou récursoire contre un agent de l'ordre judiciaire et désigne, le cas échéant, le tribunal devant lequel cette action doit être portée (art. 19 de la loi du 16 mai 1961 sur la responsabilité de l'Etat, des communes et de leurs agents[^24] ).
+<sup>1</sup> La Cour administrative accorde ou refuse au Conseil d'Etat l'autorisation d'intenter une action directe ou récursoire contre un agent de l'ordre judiciaire et désigne, le cas échéant, le tribunal devant lequel cette action doit être portée (art. 19 de la loi du 16 mai 1961 sur la responsabilité de l'Etat, des communes et de leurs agents[^23] ).
 
 ###### Art. 33 Gestion financière
 
@@ -249,40 +249,40 @@ arrête
 
 <sup>2</sup> Les dispositions du règlement de l'ordre judiciaire sur l'information[^5] sont réservées.
 
-###### Art. 35 Examens professionnels[^25]
+###### Art. 35 Examens professionnels[^24]
 
 <sup>1</sup> La Cour administrative nomme, sur proposition des présidents des commissions concernées, les membres des commissions d'examens pour l'obtention des brevets d'avocat (art. 27, al. 1 LPAv) , d'agent d'affaires breveté (art. 16 LPAg) et de préposé aux poursuites et faillites (art. 10 LVLP), ainsi que de l'autorisation de représenter ou d'assister professionnellement les parties conformément à l'article 27, alinéa 2 LP (art. 5 du règlement sur les représentants professionnels autorisés).
 
 <sup>2</sup> Au vu du rapport de la commission d'examens, elle accorde ou refuse les brevets ou l'autorisation mentionnés à l'alinéa 1 (art. 29, al. 1 LPAv, art. 15 LPAg, art. 6 du règlement concernant les représentants professionnels autorisés conformément à l'article 27, alinéa 2 LP).
 
-###### Art. 36 Avocats et agents d'affaires brevetés[^26]
+###### Art. 36 Avocats, agents d'affaires brevetés et représentants autorisés conformément à l'article 27, alinéa 2, LP[^25]
 
 <sup>1</sup> La Cour administrative :
 
-- a. statue sur les requêtes d'inscription au tableau des avocats stagiaires (art. 17ss LPAv[^27] ), au tableau des agents d'affaires brevetés (art. 22 LPAg[^28] ) et au tableau des représentants autorisés conformément à l'article 27, alinéa 2 LP[^17] (art. 7 du règlement sur les représentants professionnels autorisés) ;
-- b. accorde l'autorisation préalable concernant les modalités du stage (art. 21, al. 2 LPAv) et statue sur les demandes d'admission aux examens (art. 26, al. 2bis à 4 LPAv) ;
-- c. dresse la liste des organisations reconnues d'utilité publique (art. 31, al.2 LPAv) ;
-- d. agrée les employés d'agents d'affaires brevetés (art. 37ss LPAg) ;
-- e. suspend un agent d'affaires breveté ou lui retire l'autorisation de pratiquer (art. 29 à 31, 44 LPAg) ;
-- f. pourvoit à la suppléance des agents d'affaires brevetés (art. 34ss LPAg) ;
-- g. délie du secret professionnel un avocat ou un agent d'affaires breveté (art. 321, ch. 2 CP ) ;
+- a. statue sur les requêtes d'inscription au tableau des avocats stagiaires (art. 17 ss LPAv ) et au tableau des représentants autorisés conformément à l'article 27, alinéa 2, LP (art. 7 du règlement sur les représentants professionnels autorisés) ;
+- b. accorde l'autorisation préalable concernant les modalités du stage (art.21, al.2 LPAv) et statue sur les demandes d'admission aux examens (art.26, al.2bis à 4 LPAv) ;
+- c. dresse la liste des organisations reconnues d'utilité publique (art.31, al.2LPAv) ;
+- d. fait publier dans la Feuille des avis officiels les décisions mentionnées à l'article 11a LPAg ;
+- e. suspend un représentant autorisé conformément à l'article 27, alinéa 2, LP qui a obtenu un sursis concordataire, même provisoire ou le radie du tableau lorsque l'une des conditions de l'article 30 LPAg est remplie (art. 9 al. 3 du règlement sur les représentants professionnels autorisés) ;
+- f. ...
+- g. délie du secret professionnel un avocat (art. 321, ch. 2 CP) ou un représentant autorisé conformément à l'article 27, alinéa 2 LP (art. 11 al. 2 du règlement sur les représentants professionnels autorisés) ;
 - h. fixe les indemnités allouées aux membres de la Chambre des avocats (art. 16, al. 2 LPAv) ;
-- i. statue dans le cadre de la procédure d'appel à la garantie des agents d'affaires brevetés (art. 45, al. 2 et 46, al. 2 LPAg et 4 et suivants du règlement concernant la garantie des agents d'affaires brevetés ).
+- i. ...
 
-###### Art. 37 Promesses solennelles[^29]
+###### Art. 37 Promesses solennelles[^26]
 
 <sup>1</sup> La Cour administrative reçoit les promesses solennelles :
 
 - a. des avocats stagiaires (art. 20 LPAv) ;
 - b. des agents d'affaires brevetés (art. 24 LPAg) et des représentants autorisés conformément à l'article 27, alinéa 2 LP (art. 6 du règlement sur les représentants professionnels autorisés).
 
-###### Art. 38[^30]
+###### Art. 38[^27]
 
 <sup>1</sup> La Cour administrative :
 
 - a. fixe les jours et heures d'ouverture des offices judiciaires (art. 12 LOJV[^1] ) ;
 - b. constitue des groupes d'étude selon les besoins ;
-- c. désigne les organisations représentatives de locataires ou de bailleurs (art. 36, al. 2 CDPJ[^31] ).
+- c. désigne les organisations représentatives de locataires ou de bailleurs (art. 36, al. 2 CDPJ[^28] ).
 
 ## Section V Président du Tribunal Cantonal
 
@@ -308,15 +308,15 @@ arrête
 
 ## Section VII Secrétaire général
 
-###### Art. 41 En général[^32]
+###### Art. 41 En général[^29]
 
 <sup>1</sup> Le secrétaire général assume la direction administrative de l'ordre judiciaire. Il est assisté par des adjoints.
 
-<sup>2</sup> Dans ses domaines de compétence, il exerce les fonctions de chef de service, en particulier au sens de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^33] et de ses dispositions d'application[^34] .
+<sup>2</sup> Dans ses domaines de compétence, il exerce les fonctions de chef de service, en particulier au sens de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^30] et de ses dispositions d'application[^31] .
 
 <sup>3</sup> Le secrétaire général adjoint remplace le secrétaire général en cas d'empêchement de celui-ci.
 
-###### Art. 42[^35]
+###### Art. 42[^32]
 
 <sup>1</sup> Le secrétaire général fournit aux autres organes de direction de l'ordre judiciaire le support et l'assistance nécessaires au fonctionnement et à la gestion des autorités et offices judiciaires ainsi qu'à leur adaptation aux nouveaux besoins.
 
@@ -370,13 +370,13 @@ arrête
 
 <sup>1</sup> Le secrétaire général établit les comptes annuels de l'ordre judiciaire et les soumet à la Cour administrative.
 
-###### Art. 51 Gestion du personnel[^36] – a) Décisions d'organisation
+###### Art. 51 Gestion du personnel[^33] – a) Décisions d'organisation
 
 <sup>1</sup> Le secrétaire général adopte les décisions d'organisation des offices judiciaires.
 
 <sup>2</sup> Il organise le secrétariat général et détermine les attributions qu'il délègue à chacun de ses adjoints.
 
-###### Art. 52 b) Description et niveau des postes[^37]
+###### Art. 52 b) Description et niveau des postes[^34]
 
 <sup>1</sup> Le secrétaire général établit les descriptions de postes de ses adjoints, des chefs d'office et de leurs remplaçants ainsi que des premiers greffiers. Il les soumet à la Cour administrative.
 
@@ -392,7 +392,7 @@ arrête
 
 ###### Art. 54 d) Autorité d'engagement
 
-<sup>1</sup> Le secrétaire général est l'autorité d'engagement des collaborateurs de l'ordre judiciaire sous réserve des compétences de la Cour plénière et de la Cour administrative (art.32 RLPers-VD[^34] ).
+<sup>1</sup> Le secrétaire général est l'autorité d'engagement des collaborateurs de l'ordre judiciaire sous réserve des compétences de la Cour plénière et de la Cour administrative (art.32 RLPers-VD[^31] ).
 
 <sup>2</sup> Il ratifie les engagements dont il a délégué la compétence aux chefs d'office, ainsi que les propositions de ces derniers relatives à la gestion des emplois.
 
@@ -402,9 +402,9 @@ arrête
 
 ###### Art. 56 Secret de fonction et déposition en justice
 
-<sup>1</sup> Sous réserve des dispositions particulières du règlement de l'ordre judiciaire sur l'information[^5] , le secrétaire général délie les collaborateurs mentionnés à l'article 54 de leur secret de fonction (art. 18 LInfo[^22] ) et les autorise à déposer en justice (art. 19 LInfo).
+<sup>1</sup> Sous réserve des dispositions particulières du règlement de l'ordre judiciaire sur l'information[^5] , le secrétaire général délie les collaborateurs mentionnés à l'article 54 de leur secret de fonction (art. 18 LInfo[^21] ) et les autorise à déposer en justice (art. 19 LInfo).
 
-###### Art. 57 e) Avances de traitement[^38]
+###### Art. 57 e) Avances de traitement[^35]
 
 <sup>1</sup> Le secrétaire général accorde les avances de traitement.
 
@@ -424,18 +424,18 @@ arrête
 
 <sup>1</sup> Le secrétaire général assure les moyens d'une information adéquate à l'intérieur et à l'extérieur de l'ordre judiciaire.
 
-###### Art. 61 Rôles et dossiers[^39]
+###### Art. 61 Rôles et dossiers[^36]
 
 <sup>1</sup> Le secrétaire général tient à jour les rôles et dossiers :
 
 - a. des juges et des juges suppléants du Tribunal cantonal (avec leur répartition entre les différentes cours et sections) ainsi que des assesseurs de la Cour de droit administratif et public et des assesseurs de la Cour des assurances sociales ;
 - b. des magistrats et collaborateurs de l'ordre judiciaire, ainsi que des experts du Tribunal des baux ;
 - c. des avocats, des avocats-conseils et des stagiaires ;
-- d. des agents d'affaires brevetés et des représentants autorisés conformément à l'article 27 LP[^17] ;
+- d. des agents d'affaires brevetés et des représentants autorisés conformément à l'article 27 LP ;
 - e. des porteurs du certificat de capacité pour l'exercice de la profession d'agent d'affaires breveté ;
-- f. des employés agréés d'agents d'affaires brevetés.
+- f. des stagiaires d'un agent d'affaires breveté.
 
-<sup>2</sup> Il tient à jour les registres prescrits par la loi sur la profession d'avocat[^27] et la loi sur la profession d'agent d'affaires breveté[^10] .
+<sup>2</sup> Il tient à jour les registres prescrits par la loi sur la profession d'avocat[^37] et la loi sur la profession d'agent d'affaires breveté[^38] .
 
 ###### Art. 62 Remises d'offices
 
@@ -443,9 +443,9 @@ arrête
 
 ## Section VIII Chefs d'offices judiciaires
 
-###### Art. 63 Définition[^40]
+###### Art. 63 Définition[^39]
 
-<sup>1</sup> Sont chefs d'office, au sens de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^33] , de ses dispositions d'application[^41] et du présent règlement :
+<sup>1</sup> Sont chefs d'office, au sens de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^30] , de ses dispositions d'application[^40] et du présent règlement :
 
 - a. ...
 - b. le premier président du Tribunal des mineurs ;
@@ -482,7 +482,7 @@ arrête
 
 <sup>2</sup> Il veille à son application.
 
-###### Art. 67 b) Description des postes[^42]
+###### Art. 67 b) Description des postes[^41]
 
 <sup>1</sup> Le chef d'office établit et tient à jour les descriptions de poste de chacun de ses collaborateurs.
 
@@ -524,9 +524,9 @@ arrête
 
 ###### Art. 73 Annonce publique
 
-<sup>1</sup> Les magistrats judiciaires sont nommés après une annonce publiée dans la Feuille des avis officiels du Canton de Vaud et, le cas échéant, dans d'autres journaux (art. 25 LOJV[^33] ).
+<sup>1</sup> Les magistrats judiciaires sont nommés après une annonce publiée dans la Feuille des avis officiels du Canton de Vaud et, le cas échéant, dans d'autres journaux (art. 25 LOJV[^30] ).
 
-###### Art. 74 Exception à l'annonce publique[^43]
+###### Art. 74 Exception à l'annonce publique[^42]
 
 <sup>1</sup> Les magistrats ci-après sont nommés sans annonce publique :
 
@@ -534,19 +534,19 @@ arrête
 - b. les assesseurs des tribunaux d'expropriation, sur proposition de l'une des associations professionnelles suivantes : L'Association des notaires vaudois, la Société vaudoise des ingénieurs géomètres et du génie rural, la Société vaudoise des ingénieurs et architectes ;
 - c. les juges assesseurs des tribunaux de prud'hommes, sur proposition des associations suivantes : la Fédération patronale vaudoise (FPV), la Chambre vaudoise du commerce et de l'industrie (CVCI), l'Union syndicale vaudoise (USV), la Société suisse des employés de commerce (SSEC) ;
 - d. le président du Tribunal de prud'hommes de l'Administration cantonale, après avis aux présidents des tribunaux d'arrondissement ;
-- e. les juges assesseurs du Tribunal de prud'hommes de l'Administration cantonale, sur proposition du Conseil d'Etat et des associations du personnel (art. 15, al. 6 LPers-VD[^33] ).
+- e. les juges assesseurs du Tribunal de prud'hommes de l'Administration cantonale, sur proposition du Conseil d'Etat et des associations du personnel (art. 15, al. 6 LPers-VD[^30] ).
 
-###### Art. 75[^44]
+###### Art. 75[^43]
 
 <sup>1</sup> Les vice-présidents et juges des tribunaux d'arrondissement sont nommés sur préavis du premier président.
 
 <sup>2</sup> …
 
-###### Art. 76[^45]
+###### Art. 76[^44]
 
 <sup>1</sup> Les assesseurs des justices de paix sont nommés sur préavis du premier juge de paix.
 
-###### Art. 77[^46]
+###### Art. 77[^45]
 
 <sup>1</sup> Les vice-présidents et les juges assesseurs du Tribunal des mineurs sont nommés sur préavis du premier président.
 
@@ -554,19 +554,19 @@ arrête
 
 <sup>1</sup> Les vice-présidents des tribunaux de prud'hommes et ceux du Tribunal de prud'hommes de l'Administration cantonale sont nommés sur préavis du président du tribunal concerné.
 
-###### Art. 79 …[^47]
+###### Art. 79 …[^46]
 
 ## Section II Collaborateurs de l'ordre judiciaire
 
 ###### Art. 80 Annonce publique
 
-<sup>1</sup> Les collaborateurs de l'ordre judiciaire sont nommés après une annonce publique, conformément aux articles 17, alinéa 1 LPers-VD[^33] et 26 à 29 RLPers-VD[^34] .
+<sup>1</sup> Les collaborateurs de l'ordre judiciaire sont nommés après une annonce publique, conformément aux articles 17, alinéa 1 LPers-VD[^30] et 26 à 29 RLPers-VD[^31] .
 
 ## Section III Promesse solennelle
 
 ###### Art. 81
 
-<sup>1</sup> Un règlement régit la promesse solennelle des magistrats et des collaborateurs de l'ordre judiciaire (art. 27 LOJV[^1] et 17, al. 3 LPers-VD[^33] ).
+<sup>1</sup> Un règlement régit la promesse solennelle des magistrats et des collaborateurs de l'ordre judiciaire (art. 27 LOJV[^1] et 17, al. 3 LPers-VD[^30] ).
 
 # Chapitre III Devoirs et obligations des magistrats et collaborateurs de l'ordre judiciaire
 
@@ -586,11 +586,11 @@ arrête
 
 <sup>1</sup> Les chefs d'office annoncent leurs absences au secrétaire général et l'informent des dispositions prises pour leur suppléance.
 
-<sup>2</sup> L'article 11 de la loi du 18 mai 1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite[^18] est réservé en ce qui concerne les préposés aux poursuites et faillites.
+<sup>2</sup> L'article 11 de la loi du 18 mai 1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite[^17] est réservé en ce qui concerne les préposés aux poursuites et faillites.
 
 ###### Art. 86 Voie de service
 
-<sup>1</sup> Tout acte à transmettre au Tribunal cantonal par la voie de service, conformément à l'article 20 RLPers-VD[^34] , doit être remis au chef de l'office, qui le fait suivre au secrétaire général.
+<sup>1</sup> Tout acte à transmettre au Tribunal cantonal par la voie de service, conformément à l'article 20 RLPers-VD[^31] , doit être remis au chef de l'office, qui le fait suivre au secrétaire général.
 
 <sup>2</sup> Le chef d'office y joint s'il y a lieu son préavis.
 
@@ -608,15 +608,15 @@ arrête
 
 <sup>1</sup> Les collaborateurs de l'ordre judiciaire doivent annoncer au secrétaire général toute activité accessoire rémunérée, même exercée en dehors du temps de travail, ainsi que toute activité accessoire non rémunérée lorsqu'elle peut s'avérer incompatible avec la fonction.
 
-<sup>2</sup> La Cour administrative, respectivement le secrétaire général, peuvent interdire l'activité accessoire si elle est incompatible avec la fonction du collaborateur ou la subordonner à certaines conditions conformément à l'article 127 RLPers-VD[^34] .
+<sup>2</sup> La Cour administrative, respectivement le secrétaire général, peuvent interdire l'activité accessoire si elle est incompatible avec la fonction du collaborateur ou la subordonner à certaines conditions conformément à l'article 127 RLPers-VD[^31] .
 
 <sup>3</sup> Les collaborateurs de l'ordre judiciaire doivent obtenir l'autorisation de la Cour administrative, respectivement du secrétaire général, avant d'accepter une charge publique non obligatoire.
 
 <sup>4</sup> Cette autorisation n'est pas requise pour les charges indiquées à l'article 129 RLPers-VD et pour la charge de conseiller communal ou de conseiller général.
 
-###### Art. 90 …[^48]
+###### Art. 90 …[^47]
 
-###### Art. 91 Cessation d'activité[^49]
+###### Art. 91 Cessation d'activité[^48]
 
 <sup>1</sup> Le magistrat qui doit prendre sa retraite ou résigner sa charge pour raison d'âge reste en charge jusqu'à la fin du mois au cours duquel il atteint l'âge prévu par la loi.
 
@@ -626,7 +626,7 @@ arrête
 
 # Chapitre IV Règles diverses
 
-###### Art. 92 Tenue d'audience[^50]
+###### Art. 92 Tenue d'audience[^49]
 
 <sup>1</sup> Un règlement régit la tenue aux audiences des magistrats et des collaborateurs de l'ordre judiciaire.
 
@@ -644,7 +644,7 @@ arrête
 
 <sup>2</sup> Lorsqu'un huissier entre en fonction, le chef d'office veille à ce qu'il reçoive de son prédécesseur les objets dont celui-ci avait la garde, en particulier la plaque officielle.
 
-###### Art. 95 Enquête disciplinaire (art. 14, al. 2 LP)[^51]
+###### Art. 95 Enquête disciplinaire (art. 14, al. 2 LP)[^50]
 
 <sup>1</sup> La procédure disciplinaire dirigée contre un collaborateur d'un office des poursuites et faillites est régie par analogie par les articles 33 à 45 LOJV[^1] .
 
@@ -658,11 +658,11 @@ arrête
 
 <sup>4</sup> Les registres et le catalogue des archives sont visés, à la date de la remise, par le chef d'office entrant en fonction et par son prédécesseur, son représentant ou celui de ses héritiers.
 
-###### Art. 96a Siège du Tribunal des baux[^52]
+###### Art. 96a Siège du Tribunal des baux[^51]
 
-<sup>1</sup> Le Tribunal des baux a son siège à Lausanne (art. 3, al. 1 LJB[^53] ).
+<sup>1</sup> Le Tribunal des baux a son siège à Lausanne (art. 3, al. 1 LJB[^52] ).
 
-###### Art. 96b Greffiers[^54]
+###### Art. 96b Greffiers[^53]
 
 <sup>1</sup> Sous l'autorité du magistrat en charge du dossier, le greffier a notamment pour tâches :
 
@@ -687,59 +687,59 @@ arrête
 [^7]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
 [^8]: Historique: Modif. 11 du 21.03.2023 (Abrogation ; entrée en vigueur au 01.04.2023)
 [^9]: Historique: Modif. 1 du 02.12.2008 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 5 du 20.11.2012 (Abrogation Al. 3; entrée en vigueur au 01.01.2013) / Modif. 11 du 21.03.2023 (Abrogation tArt; entrée en vigueur au 01.04.2023; Abrogation Al. 1-2; entrée en vigueur au 01.04.2023)
-[^10]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
-[^11]: Historique: Modif. 11 du 21.03.2023 (Abrogation tArt; entrée en vigueur au 01.04.2023; Abrogation Al. 1; entrée en vigueur au 01.04.2023)
-[^12]: Historique: Modif. 1 du 02.12.2008 (Abrogation Al. 4; entrée en vigueur au 01.01.2009)
-[^13]: Historique: Modif. 2 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Modification Al. 1 d; entrée en vigueur au 01.01.2016; Abrogation Al. 1 c; entrée en vigueur au 01.01.2016; Introduction Art. 22, Al. 3; entrée en vigueur au 01.01.2016; Introduction Art. 35, Al. 3; entrée en vigueur au 01.01.2016) / Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023; Modification Al. 1, a; entrée en vigueur au 01.04.2023)
-[^14]: Historique: Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Introduction Al. 3; entrée en vigueur au 01.01.2016; Introduction Art. 35, Al. 3; entrée en vigueur au 01.01.2016) / Modif. 10 du 01.05.2018 (Introduction Al. 4; entrée en vigueur au 01.05.2018) / Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
-[^15]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 1; entrée en vigueur au 01.04.2023)
-[^16]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 2; entrée en vigueur au 01.04.2023)
-[^17]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^18]: Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
-[^19]: Historique: Modif. 2 du 07.12.2010 (Modification Art. 27; entrée en vigueur au 01.01.2011) / Modif. 10 du 01.05.2018 (Introduction Art. 22, Al. 4; entrée en vigueur au 01.05.2018; Modification Al. 1; entrée en vigueur au 01.05.2018)
-[^20]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
-[^21]: Historique: Modif. 1 du 02.12.2008 (Modification Art. 31; entrée en vigueur au 01.01.2009)
-[^22]: Loi du 24.09.2002 sur l'information (BLV 170.21)
-[^23]: Historique: Modif. 2 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^24]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
-[^25]: Historique: Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Introduction Art. 22, Al. 3; entrée en vigueur au 01.01.2016; Modification Al. 1,2; entrée en vigueur au 01.01.2016; Introduction Al. 3; entrée en vigueur au 01.01.2016) / Modif. 11 du 21.03.2023 (Modification Al. 1,3; entrée en vigueur au 01.04.2023)
-[^26]: Historique: Modif. 5 du 20.11.2012 (Modification Al. 1 a,d,e,g,h; entrée en vigueur au 01.01.2013; Abrogation Al. 1 f,i; entrée en vigueur au 01.01.2013) / Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Introduction Art. 22, Al. 3; entrée en vigueur au 01.01.2016; Introduction Art. 35, Al. 3; entrée en vigueur au 01.01.2016; Modification Al. 1 a-c,h; entrée en vigueur au 01.01.2016; Abrogation Al. 1 d; entrée en vigueur au 01.01.2016) / Modif. 9 du 07.11.2017 (Modification Al. 1a, 1b, 1c, 1g, 1h, t; entrée en vigueur au 01.01.2018; Abrogation Al. 1e; entrée en vigueur au 01.01.2018)
-[^27]: Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
-[^28]: Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (BLV 179.11)
-[^29]: Historique: Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Introduction Art. 22, Al. 3; entrée en vigueur au 01.01.2016; Introduction Art. 35, Al. 3; entrée en vigueur au 01.01.2016; Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 9 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^30]: Historique: Modif. 2 du 07.12.2010 (Modification Art. 38; entrée en vigueur au 01.01.2011)
-[^31]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^32]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 1; entrée en vigueur au 01.04.2023)
-[^33]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^34]: Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^35]: Historique: Modif. 1 du 02.12.2008 (Introduction Al. 4; entrée en vigueur au 01.01.2009)
-[^36]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 2; entrée en vigueur au 01.04.2023)
-[^37]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1-2; entrée en vigueur au 01.04.2023)
-[^38]: Historique: Modif. 1 du 02.12.2008 (Modification Art. 57; entrée en vigueur au 01.01.2009)
-[^39]: Historique: Modif. 1 du 02.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 5 du 20.11.2012 (Modification Al. 1 f; entrée en vigueur au 01.01.2013) / Modif. 9 du 07.11.2017 (Modification Al. 1d; entrée en vigueur au 01.01.2018) / Modif. 11 du 21.03.2023 (Abrogation Al. 1, e; entrée en vigueur au 01.04.2023)
-[^40]: Historique: Modif. 2 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^41]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^42]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
-[^43]: Historique: Modif. 1 du 02.12.2008 (Modification Art. 74; entrée en vigueur au 01.01.2009) / Modif. 6 du 22.10.2013 (Modification Al. 1 a; entrée en vigueur au 01.11.2013) / Modif. 7 du 05.11.2013 (Modification Al. 1 a; entrée en vigueur au 01.11.2013)
-[^44]: Historique: Modif. 1 du 02.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 4 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.07.2012; Abrogation Al. 2; entrée en vigueur au 01.07.2012)
-[^45]: Historique: Modif. 4 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.07.2012)
-[^46]: Historique: Modif. 3 du 19.04.2011 (Modification Art. 77; entrée en vigueur au 01.05.2011)
-[^47]: Historique: Modif. 2 du 07.12.2010 (Abrogation Art. 79; entrée en vigueur au 01.01.2011)
-[^48]: Historique: Modif. 2 du 07.12.2010 (Abrogation Art. 90; entrée en vigueur au 01.01.2011)
-[^49]: Historique: Modif. 11 du 21.03.2023 (Abrogation Al. 2; entrée en vigueur au 01.04.2023)
-[^50]: Historique: Modif. 3 du 19.04.2011 (Modification Al. 2; entrée en vigueur au 01.05.2011)
-[^51]: Historique: Modif. 11 du 21.03.2023 (Abrogation tArt; entrée en vigueur au 01.04.2023; Abrogation Al. 1; entrée en vigueur au 01.04.2023)
-[^52]: Historique: Modif. 2 du 07.12.2010 (Introduction Art. 96a; entrée en vigueur au 01.01.2011)
-[^53]: Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
-[^54]: Historique: Modif. 2 du 07.12.2010 (Introduction Art. 96b; entrée en vigueur au 01.01.2011)
-[^55]: Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
-[^56]: Loi du 04.07.2006 sur l'exécution des condamnations pénales (BLV 340.01)
-[^57]: Règlement du 22.06.2010 sur les médiateurs civils agréés (BLV 211.01.4)
-[^58]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
-[^59]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^60]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
-[^61]: Règlement du 15.07.1997 concernant les représentants professionnels autorisés conformément à l'article 27, alinéa 2, LP (BLV 280.07.1). Ce règlement a été abrogé par règlement du 07.11.2017 (FAO 15.12.2017)
-[^62]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite (BLV 280.05)
+[^10]: Historique: Modif. 11 du 21.03.2023 (Abrogation tArt; entrée en vigueur au 01.04.2023; Abrogation Al. 1; entrée en vigueur au 01.04.2023)
+[^11]: Historique: Modif. 1 du 02.12.2008 (Abrogation Al. 4; entrée en vigueur au 01.01.2009)
+[^12]: Historique: Modif. 2 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Modification Al. 1 d; entrée en vigueur au 01.01.2016; Abrogation Al. 1 c; entrée en vigueur au 01.01.2016; Introduction Art. 22, Al. 3; entrée en vigueur au 01.01.2016; Introduction Art. 35, Al. 3; entrée en vigueur au 01.01.2016) / Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023; Modification Al. 1, a; entrée en vigueur au 01.04.2023)
+[^13]: Historique: Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Introduction Al. 3; entrée en vigueur au 01.01.2016; Introduction Art. 35, Al. 3; entrée en vigueur au 01.01.2016) / Modif. 10 du 01.05.2018 (Introduction Al. 4; entrée en vigueur au 01.05.2018) / Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
+[^14]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 1; entrée en vigueur au 01.04.2023)
+[^15]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 2; entrée en vigueur au 01.04.2023)
+[^16]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^17]: Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
+[^18]: Historique: Modif. 2 du 07.12.2010 (Modification Art. 27; entrée en vigueur au 01.01.2011) / Modif. 10 du 01.05.2018 (Introduction Art. 22, Al. 4; entrée en vigueur au 01.05.2018; Modification Al. 1; entrée en vigueur au 01.05.2018)
+[^19]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
+[^20]: Historique: Modif. 1 du 02.12.2008 (Modification Art. 31; entrée en vigueur au 01.01.2009)
+[^21]: Loi du 24.09.2002 sur l'information (BLV 170.21)
+[^22]: Historique: Modif. 2 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^23]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
+[^24]: Historique: Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Introduction Art. 22, Al. 3; entrée en vigueur au 01.01.2016; Modification Al. 1,2; entrée en vigueur au 01.01.2016; Introduction Al. 3; entrée en vigueur au 01.01.2016) / Modif. 11 du 21.03.2023 (Modification Al. 1,3; entrée en vigueur au 01.04.2023)
+[^25]: Historique: Modif. 5 du 20.11.2012 (Modification Al. 1 a,d,e,g,h; entrée en vigueur au 01.01.2013; Abrogation Al. 1 f,i; entrée en vigueur au 01.01.2013) / Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Introduction Art. 22, Al. 3; entrée en vigueur au 01.01.2016; Introduction Art. 35, Al. 3; entrée en vigueur au 01.01.2016; Modification Al. 1 a-c,h; entrée en vigueur au 01.01.2016; Abrogation Al. 1 d; entrée en vigueur au 01.01.2016) / Modif. 9 du 07.11.2017 (Modification Al. 1a, 1b, 1c, 1g, 1h, t; entrée en vigueur au 01.01.2018; Abrogation Al. 1e; entrée en vigueur au 01.01.2018)
+[^26]: Historique: Modif. 8 du 08.12.2015 (Introduction Art. 5a; entrée en vigueur au 01.01.2016; Introduction Art. 22, Al. 3; entrée en vigueur au 01.01.2016; Introduction Art. 35, Al. 3; entrée en vigueur au 01.01.2016; Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 9 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^27]: Historique: Modif. 2 du 07.12.2010 (Modification Art. 38; entrée en vigueur au 01.01.2011)
+[^28]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^29]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 1; entrée en vigueur au 01.04.2023)
+[^30]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^31]: Règlement du 09.12.2002 d'application de la loi du 12.11. 2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^32]: Historique: Modif. 1 du 02.12.2008 (Introduction Al. 4; entrée en vigueur au 01.01.2009)
+[^33]: Historique: Modif. 11 du 21.03.2023 (Modification Al. 2; entrée en vigueur au 01.04.2023)
+[^34]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1-2; entrée en vigueur au 01.04.2023)
+[^35]: Historique: Modif. 1 du 02.12.2008 (Modification Art. 57; entrée en vigueur au 01.01.2009)
+[^36]: Historique: Modif. 1 du 02.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 5 du 20.11.2012 (Modification Al. 1 f; entrée en vigueur au 01.01.2013) / Modif. 9 du 07.11.2017 (Modification Al. 1d; entrée en vigueur au 01.01.2018) / Modif. 11 du 21.03.2023 (Abrogation Al. 1, e; entrée en vigueur au 01.04.2023)
+[^37]: Loi du 24.09.2002 sur la profession d'avocat ( BLV 177.11)
+[^38]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
+[^39]: Historique: Modif. 2 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^40]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^41]: Historique: Modif. 11 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023)
+[^42]: Historique: Modif. 1 du 02.12.2008 (Modification Art. 74; entrée en vigueur au 01.01.2009) / Modif. 6 du 22.10.2013 (Modification Al. 1 a; entrée en vigueur au 01.11.2013) / Modif. 7 du 05.11.2013 (Modification Al. 1 a; entrée en vigueur au 01.11.2013)
+[^43]: Historique: Modif. 1 du 02.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 4 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.07.2012; Abrogation Al. 2; entrée en vigueur au 01.07.2012)
+[^44]: Historique: Modif. 4 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.07.2012)
+[^45]: Historique: Modif. 3 du 19.04.2011 (Modification Art. 77; entrée en vigueur au 01.05.2011)
+[^46]: Historique: Modif. 2 du 07.12.2010 (Abrogation Art. 79; entrée en vigueur au 01.01.2011)
+[^47]: Historique: Modif. 2 du 07.12.2010 (Abrogation Art. 90; entrée en vigueur au 01.01.2011)
+[^48]: Historique: Modif. 11 du 21.03.2023 (Abrogation Al. 2; entrée en vigueur au 01.04.2023)
+[^49]: Historique: Modif. 3 du 19.04.2011 (Modification Al. 2; entrée en vigueur au 01.05.2011)
+[^50]: Historique: Modif. 11 du 21.03.2023 (Abrogation tArt; entrée en vigueur au 01.04.2023; Abrogation Al. 1; entrée en vigueur au 01.04.2023)
+[^51]: Historique: Modif. 2 du 07.12.2010 (Introduction Art. 96a; entrée en vigueur au 01.01.2011)
+[^52]: Loi du 16.12.2009 sur la juridiction en matière de bail ( BLV 173.655)
+[^53]: Historique: Modif. 2 du 07.12.2010 (Introduction Art. 96b; entrée en vigueur au 01.01.2011)
+[^54]: Loi du 16.12.2009 sur la juridiction en matière de bail (BLV 173.655)
+[^55]: Loi du 04.07.2006 sur l'exécution des condamnations pénales (BLV 340.01)
+[^56]: Règlement du 22.06.2010 sur les médiateurs civils agréés (BLV 211.01.4)
+[^57]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^58]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^59]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
+[^60]: Règlement du 15.07.1997 concernant les représentants professionnels autorisés conformément à l'article 27, alinéa 2, LP (BLV 280.07.1). Ce règlement a été abrogé par règlement du 07.11.2017 (FAO 15.12.2017)
+[^61]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite (BLV 280.05)
+[^62]: Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (BLV 179.11)
 [^63]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 [^64]: Code pénal suisse du 21.12.1937, RS 311.0
 [^65]: Arrêté du 17.12.1956 d’exécution de la loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et la faillite (BLV 280.05.1)
