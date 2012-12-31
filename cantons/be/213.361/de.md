@@ -1,491 +1,335 @@
 ---
 jurisdiction: "BE"
 number: "213.361"
-title: "Verordnung über die Gebühren und Entschädigungen der Vormundschaftsbehörden"
+title: "Verordnung über die Entschädigung und den Spesenersatz für die Führung einer Beistandschaft"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/121520/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21961"
 format: "pdf"
 ---
 
-213.361
-17. Januar 1996
-
-Verordnung
-über Gebühren und Entschädigungen im Vormundschaftswesen
-(GEVV) [Titel Fassung vom 25. 4. 2007]
-Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 53a des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches (EG ZGB) [BSG 211.1], [Fassung vom 25. 4. 2007]
-auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
-beschliesst:
-I. Allgemeine Bestimmungen
-Art. 1
-Geltungsbereich
-1 Diese Verordnung gilt für die Erhebung von Gebühren und für die Ausrichtung von Entschädigungen
-
-und Auslagenersatz [Fassung vom 25. 4. 2007] durch die Vormundschaftsbehörde in allen
-Rechtsbereichen, wo die Gesetzgebung diese zum Erlass von Verfügungen ermächtigt oder zur
-Mitwirkung verpflichtet.
-2 Gebührenrechtliche Bestimmungen der besonderen Gesetzgebung bleiben vorbehalten.
-
-1. Gebühr
-Art. 2
-Begriffe
-1 Unter den Begriff der Gebühr fallen ausschliesslich Forderungen der Gemeinde zu Lasten der betreuten
-
-Person.
-2 Als betreute Person gilt eine durch eine Verfügung der Vormundschaftsbehörde betroffene Person.
-3 Bei Kindesschutzmassnahmen gelten die Eltern bzw. die Inhaberin oder der Inhaber der elterlichen
-
-Sorge als betroffene Person. [Eingefügt am 25. 4. 2007]
-Art. 3
-Vorbehalt des kantonalen Rechts
-1 Die gebührenpflichtigen Tatbestände der Vormundschaftsbehörde werden durch diese Verordnung
-
-abschliessend geregelt. Höhere oder andere Gebühren dürfen nicht gefordert werden.
-2 Vorbehalten bleiben Gebühren für Verrichtungen der Behörden beziehungsweise der Mitarbeiterinnen
-
-und Mitarbeiter der kantonalen Verwaltung.
-Art. 4
-Bemessung, Zeitpunkt
-1 Die Gebühr bemisst sich nach dem Aufwand der Behörde und nach der Bedeutung des Geschäfts. Bei
-
-der Bemessung ist auf die wirtschaftliche Leistungsfähigkeit der gebührenpflichtigen Person Rücksicht zu
-nehmen. [Fassung vom 25. 4. 2007]
-2 Die Gebühr wird in der Regel als Pauschale erhoben. Vorbehalten bleiben besondere Dienstleistungen
-
-für die betreute Person, wie Gutachten, Untersuchungen durch Dritte und dergleichen.
-3 ... [Aufgehoben am 25. 4. 2007]
-
-Art. 5 [Fassung vom 25. 4. 2007]
-Bemessungsgrundlagen
-Für die Gebührenfestsetzung ist das Einzelvermögen der betreuten Person massgebend, auch wenn die
-Vermögen mehrerer betreuter Personen gemeinsam verwaltet werden und über die Vermögen gemeinsam
-
-Rechnung abgelegt wird.
-Art. 6
-Taxpunktsystem
-1 Die Gebühren werden nach Taxpunkten festgesetzt. Der Wert des Taxpunktes richtet sich nach Artikel 4
-
-Absatz 2 der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21].
-2 Der Betrag der Gebühr in Franken berechnet sich durch Multiplikation der Anzahl Taxpunkte mit dem
-
-Wert des Taxpunktes.
-Art. 7
-Verwendung der Gebühr
-Die Gemeinden bestimmen, ob die Gebühr für Verrichtungen der Vormundschaftsbehörden oder anderer
-Gemeindeorgane in die Gemeindekasse fällt oder den betreffenden Funktionärinnen und Funktionären
-direkt zukommt.
-2. Entschädigung
-Art. 8
-Begriffe
-1 Unter den Begriff der Entschädigung fallen Entgelte für die Führung von Mandaten vormundschaftlicher
-
-Betreuerinnen und Betreuer sowie solche für die Mitwirkung der Mitglieder oder Beauftragten der
-Vormundschaftsbehörde bei der Aufnahme eines Inventares nach Artikel 398 ZGB [SR 210]. [Fassung vom
-25. 4. 2007]
-2 Als vormundschaftliche Betreuerinnen und Betreuer gelten Personen, die im ZGB [SR 210] als
-
-Vormund, Beirat oder Beistand bezeichnet werden.
-Art. 9
-Zuständigkeit, Form, Zeitpunkt [Fassung vom 25. 4. 2007]
-1 Die Entschädigung der vormundschaftlichen Betreuerinnen und Betreuer nach Artikel 416 ZGB und 417
-
-ZGB [SR 210] sowie die Entschädigung für die Mitglieder oder Beauftragten der Vormundschaftsbehörde
-bei der Aufnahme eines Inventares nach Artikel 398 ZGB bestimmt die Vormundschaftsbehörde.
-2 Unter Vorbehalt der besonderen Bestimmungen bei der Aufnahme des Inventars nach Artikel 398 des
-
-Schweizerischen Zivilgesetzbuches (ZGB) [SR 210] wird die Entschädigung gleichzeitig mit der
-Berichtsgenehmigung und in der Regel nach Ablauf einer Amtsdauer durch Verfügung festgesetzt.
-[Fassung vom 25. 4. 2007]
-3 Ist für die ordentliche Mandatsführung der Beizug Dritter erforderlich, wird die Höhe der Entschädigung
-
-im Verhältnis zur zeitlichen Entlastung der vormundschaftlichen Betreuerin oder des vormundschaftlichen
-Betreuers herabgesetzt.
-Art. 10 [Fassung vom 25. 4. 2007]
-Bemessung
-1 Der vormundschaftlichen Betreuungsperson steht für eine Amtsdauer von zwei Jahren eine
-
-Entschädigung von einem Prozent des verwalteten Vermögens ohne Liegenschaften zu. Für die
-Verwaltung von Liegenschaften wird eine Entschädigung von drei bis fünf Prozent des Bruttoertrages
-ausgerichtet.
-2 Sofern die nach Absatz 1 berechnete Entschädigung die nachstehenden Richtwerte unterschreitet,
-
-werden der vormundschaftlichen Betreuungsperson im Normalfall für die zweijährige Amtsdauer folgende
-Minimalentschädigungen ausgerichtet:
-a
-
-2000 bis 3000 Taxpunkte für eine intensive persönliche Betreuung mit Rechnungsführung,
-
-b
-
-1000 bis 2000 Taxpunkte für eine persönliche Betreuung mit Rechnungsführung,
-
-c
-
-500 bis 1000 Taxpunkte für eine persönliche Betreuung ohne nennenswerten Geldverkehr oder
-für eine Rechnungsführung ohne nennenswerte persönliche Betreuung,
-
-d
-
-bis 500 Taxpunkte bei geringem Aufwand und ohne Rechnungsführung.
-
-3 Beträgt die Amtsdauer weniger als zwei Jahre, wird die Entschädigung entsprechend gekürzt.
-
-4 In besonderen Fällen kann von den Ansätzen und Richtwerten gemäss Absatz 1 und 2 abgewichen
-
-werden. Abweichungen sind in den Erwägungen zu begründen und in den Rechnungen speziell zu
-vermerken.
-Art. 11
-Finanzierung
-1 Bei erwachsenen betreuten Personen wird die Entschädigung grundsätzlich aus deren Vermögen
-
-entrichtet, soweit dieses mindestens dem Wert von 15 000 Franken [Fassung vom 25. 4. 2007] entspricht.
-2 Soweit dies zumutbar erscheint, wird bei unmündigen betreuten Personen die Entschädigung den Eltern
-
-mit gesetzlicher Vertretungsbefugnis belastet.
-3 Die Entschädigung der mit der Überwachung des persönlichen Verkehrs gemäss Artikel 308 Absatz 2
-
-ZGB beauftragten Beistandspersonen werden den Eltern in der Regel je hälftig belastet. [Eingefügt am 25.
-4. 2007]
-
-Art. 12 [Fassung vom 25. 4. 2007]
-Bevorschussung und Finanzierung durch die Gemeinde
-1 Liegen die Voraussetzungen für die Ausrichtung der Entschädigung zulasten des Vermögens der
-
-betreuten Person nicht vor, wird diese durch die Gemeinde bevorschusst.
-2 Verbessern sich die wirtschaftlichen Verhältnisse der betreuten Person nachträglich, werden die
-
-während der vergangenen zehn Jahre ausgerichteten Bevorschussungen für Entschädigungen
-zurückgefordert, unter Beachtung der Vermögensgrenze von Artikel 11 Absatz 1. Treten die
-Voraussetzungen für eine nachträgliche Rückforderung nicht ein, trägt die Gemeinde die Entschädigung.
-3 Rückerstattungsansprüche gegenüber andern Gemeinwesen, die die Gemeinde für ihre
-
-Entschädigungskosten entlasten, bleiben vorbehalten.
-Art. 13 [Fassung vom 25. 4. 2007]
-Rückerstattung bei Tod der betreuten Person
-1 Im Todesfall der erwachsenen betreuten Person kann die Vormundschaftsbehörde die Rückerstattung
-
-von bevorschussten Zahlungen für Entschädigungen aus deren Vermögen nachträglich verlangen, sofern
-a
-
-die Auszahlung der Entschädigung nicht mehr als zehn Jahre zurückliegt,
-
-b
-
-kein Härtefall besteht,
-
-c
-
-die Schlussrechnung von der Aufsichtsbehörde noch nicht genehmigt ist.
-
-2 Für die Betreuung unmündiger Personen besteht kein Rückerstattungsanspruch.
-
-3. Auslagen
-Art. 14
-Begriff
-1 Unter den Begriff der Auslagen fallen die eigenen Kosten (Fahrkosten, Verpflegung, Unterkunft und
-
-dergleichen) der vormundschaftlichen Betreuerinnen und Betreuer im Rahmen ihrer Mandatsführung für
-die betreute Person sowie solche für die Mitwirkung der Abgeordneten der Vormundschaftsbehörde bei
-der Aufnahme eines Inventares nach Artikel 398 ZGB [SR 210] und die Geschäftsbesorgung der
-Vormundschaftsbehörde anstelle einer vormundschaftlichen Betreuungsperson. [Fassung vom 25. 4. 2007]
-2 Die besonderen Bestimmungen dieser Verordnung bleiben vorbehalten.
-
-Art. 15 [Fassung vom 25. 4. 2007]
-Zuständigkeit, Bemessung
-1 Die Vormundschaftsbehörde legt den Auslagenersatz fest.
-2 Durch Gemeindereglement kann diese Zuständigkeit einem andern Organ übertragen werden. Dieses
-
-arbeitet mit der Vormundschaftsbehörde zusammen.
-3 ... [Aufgehoben am, 25. 4. 2007]
-
-Art. 16
-
-Form, Zeitpunkt
-Unter Vorbehalt der besonderen Bestimmungen bei der Aufnahme des Inventars nach Artikel 398 ZGB
-[SR 210] wird der Auslagenersatz gleichzeitig mit der Entschädigung in der Regel nach Ablauf einer
-Amtsdauer durch Verfügung festgesetzt. [Fassung vom 25. 4. 2007]
-
-Art. 17
-Besondere Auslagen
-a fachspezifische Tätigkeit
-Setzt die Führung einer vormundschaftlichen Massnahme besondere Fachkenntnisse voraus, kann der
-Zeitaufwand der vormundschaftlichen Betreuerin oder des vormundschaftlichen Betreuers für die
-fachspezifische Tätigkeit mit detaillierter Honorarnote nach den unteren Tarifansätzen des entsprechenden
-Berufsverbandes als Auslage in Rechnung gestellt werden.
-Art. 18
-b Tätigkeit der Vormundschaftsbehörde
-1 Die Kosten für Verrichtungen und Auslagen der Vormundschaftsbehörde werden dem Vermögen der
-
-betreuten Person nur belastet, wenn die Vormundschaftsbehörde anstelle einer vormundschaftlichen
-Betreuerin oder eines vormundschaftlichen Betreuers Geschäfte besorgt. [Fassung vom 25. 4. 2007]
-2
-
-Abweichende besondere Bestimmungen dieser Verordnung bleiben vorbehalten.
-
-Art. 19
-Finanzierung
-1 Bei erwachsenen betreuten Personen wird der Auslagenersatz grundsätzlich aus deren Vermögen
-
-entrichtet, soweit dieses mindestens dem Wert von 4000 Franken [Fassung vom 25. 4. 2007] nach Abzug
-der Entschädigungskosten entspricht.
-2 Soweit dies zumutbar erscheint, wird bei unmündigen betreuten Personen der Auslagenersatz den
-
-Eltern mit gesetzlicher Vertretungsbefugnis belastet.
-Art. 20 [Fassung vom 25. 4. 2007]
-Bevorschussung und Finanzierung durch die Gemeinde
-1 Liegen die Voraussetzungen für die Ausrichtung des Auslagenersatzes aus dem Vermögen der
-
-betreuten Person nicht vor, wird dieser durch die Gemeinde bevorschusst.
-2 Verbessern sich die wirtschaftlichen Verhältnisse der betreuten Person nachträglich, werden die
-
-während der vergangenen zehn Jahre ausgerichteten Bevorschussungen für Auslagenersatz
-zurückgefordert, unter Vorbehalt der Vermögensgrenze von Artikel 19 Absatz 1. Treten die
-Voraussetzungen für eine Rückforderung nicht ein, trägt die Gemeinde den Auslagenersatz.
-3 Rückerstattungsansprüche gegenüber andern Gemeinwesen für den Auslagenersatz bleiben
-
-vorbehalten.
-Art. 21 [Fassung vom 25. 4. 2007]
-Rückerstattung bei Tod der betreuten Person
-1 Im Todesfall der erwachsenen betreuten Person kann aus deren Vermögen die Rückerstattung von
-
-bevorschussten Zahlungen für Auslagenersatz verlangt werden, sofern
-a
-
-die Auszahlung des Auslagenersatzes nicht mehr als zehn Jahre zurückliegt,
-
-b
-
-kein Härtefall besteht,
-
-c
-
-die Schlussrechnung von der vormundschaftlichen Aufsichtsbehörde noch nicht genehmigt ist.
-
-2 Für die Betreuung unmündiger Personen besteht kein Rückerstattungsanspruch.
-
-II. Besondere Bestimmungen
-1. Aufnahme des Inventars
-Art. 22
-Form
-
-1 Ein Inventar nach Artikel 398 ZGB [SR 210] ist auf Normalseiten (Format A4) zu erstellen.
-2 Sämtliche Gebühren, Entschädigungen und Auslagen sind im Inventar unter einer besonderen Rubrik
-
-einzeln aufzuführen.
-Art. 23
-Entschädigung für die Inventaraufnahme [Fassung vom 25. 4. 2007]
-1 Für die Aufnahme und für die Mitwirkung bei der Aufnahme eines Inventars nach Artikel 398 ZGB [SR
-
-210] können von der vormundschaftlichen Betreuerin oder vom vormundschaftlichen Betreuer, von der
-
-Vertretung der Vormundschaftsbehörde und der ihnen allfällig beigegebenen Sekretariatsperson pro
-Halbtag der Wert von je 100 bis 250 Taxpunkten [Fassung vom 25. 4 2007] als Entschädigung in Rechnung
-gestellt werden.
-2 Zur Aufnahme eines Inventars nach Artikel 398 ZGB kann eine Notarin oder ein Notar beigezogen
-
-werden, sofern besondere Vermögensverhältnisse es rechtfertigen. [Fassung vom 25. 4. 2007] .
-3 Die Entschädigung ist sofort nach der Inventaraufnahme festzusetzen und auszurichten.
-
-Art. 24
-Gebühr für die Inventaraufnahme, Auslagenersatz [Fassung vom 25. 4. 2007]
-Die Aufwendungen für die abgeschlossene Inventaraufnahme können der betreuten Person sofort oder
-nach Ablauf der ersten Amtsperiode der vormundschaftlichen Betreuerin oder des vormundschaftlichen
-Betreuers in Rechnung gestellt werden.
-2. Rechnungen und Berichte
-Art. 25
-Form
-1 Rechnungen und Berichte sind auf Normalseiten (Format A4) zu erstellen.
-2 Sämtliche Gebühren, Entschädigungen und Auslagen sind in den Rechnungen unter einer besondern
-
-Rubrik einzeln aufzuführen.
-Art. 26
-Entschädigung, Auslagenersatz [Fassung vom 25. 4. 2007]
-1 Entschädigungen und Auslagen für die Abfassung von Rechnungen und Berichten der
-
-vormundschaftlichen Betreuerinnen und Betreuer werden pauschal nach den allgemeinen Bestimmungen
-festgesetzt.
-2 Weitere Entschädigungen wie für die Führung des Rechnungsmanuals, das Ordnen und Numerieren der
-
-Beilagen, die Entgegennahme und Weiterleitung von Rechnungsmaterial, die Einholung von Unterschriften
-und dergleichen dürfen nicht besonders gefordert werden.
-3. Rechnungsprüfung
-Art. 27
-Sondergebühren der Vormundschaftsbehörde
 1
 
-Für die Prüfung einer Rechnung oder eines Berichtes gemäss Artikel 423 ZGB [SR 210] und Artikel
-49 EG ZGB [BSG 211.1] kann von jeder erwerbstätigen betreuten Person eine besondere Gebühr im Wert
-von 25 Taxpunkten [Fassung vom 25. 4. 2007] erhoben werden.
+213.361
+
+Verordnung
+über die Entschädigung und den Spesenersatz für die Führung einer
+Beistandschaft (ESBV)
+vom 19.09.2012 (Stand 01.01.2013)
+
+Der Regierungsrat des Kantons Bern,
+gestützt auf Artikel 404 Absatz 3 des Schweizerischen Zivilgesetzbuchs (ZGB) 1)
+sowie Artikel 36 Absatz 2 des Gesetzes vom 1. Februar 2012 über den Kindesund Erwachsenenschutz (KESG)2),
+auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+beschliesst:
+
+1 Gegenstand
+Art. 1
+1
+Diese Verordnung regelt die Entschädigung und den Spesenersatz für die
+Führung einer Beistandschaft sowie die weiteren von der Kindes- und Erwachsenenschutzbehörde (KESB) festzulegenden Entschädigungen.
 2
 
-Jede betreute Person bezahlt zudem einen Zuschlag bei einem reinen Vermögen
-Taxpunkte
+Die Bestimmungen über die Beistandschaft sind sinngemäss anwendbar auf
+Vormundschaften über Minderjährige.
 
-von über CHF 15 000.– bis CHF
+2 Entschädigung und Spesenersatz
+Art. 2
+Anspruch
+1
+Private Beiständinnen und Beistände haben Anspruch auf eine angemessene
+Entschädigung und auf Ersatz der notwendigen Spesen.
+2
 
-50 000.–
+Berufsbeiständinnen und Berufsbeistände sind für die Führung einer Beistandschaft durch ihr Gehalt abgegolten. Ein weitergehender Anspruch steht
+ihnen nicht zu.
 
-50
+1)
 
-von über CHF 50 000.– bis CHF
+SR 210
+BSG 213.316
+* Änderungstabellen am Schluss des Erlasses
+12-79
+2)
 
-100 000.–
+213.361
 
-100
+2
 
-von über CHF 100 000.– bis CHF
+Art. 3
+Arten von Entschädigungen
+1
+Die Entschädigung erfolgt entweder durch Abgeltung des gebotenen Aufwands (Entschädigung mittels Stundenansatz) oder in Form einer Jahrespauschale.
+2
 
-250 000.–
+Von der Möglichkeit der Jahrespauschale ist namentlich Gebrauch zu machen, wenn die Beiständin oder der Beistand in einer nahen Beziehung zur
+betroffenen Person steht oder aus freien Stücken bereit ist, auf eine Aufwandentschädigung zu verzichten.
+Art. 4
+Bemessung der Aufwandentschädigung
+1
+Bei der Abgeltung des gebotenen Aufwands trägt die KESB namentlich dem
+Umfang und der Komplexität der von der Beiständin oder dem Beistand zu erfüllenden Aufgaben Rechnung.
+2
 
-150
-
-von über CHF 250 000.– bis CHF
-
-500 000.–
-
-200
-
-von über CHF 500 000.– bis CHF
-
-750 000.–
-
-450
-
-von über CHF 750 000.– bis CHF 1 000 000.–
-
-500
-
-für den Vermögenswert jeder weiteren Million Franken 250 Taxpunkte mehr, jedoch höchstens 2500
-Taxpunkte. Bruchteile von zusätzlichen 500 000 Franken werden als ganze Million gerechnet. [Fassung
-vom 25. 4. 2007]
-
-Art. 28... [Aufgehobem am 25. 4. 2007]
-
-4. Andere gebührenpflichtige Verrichtungen der Vormundschaftsbehörde
-Art. 29 [Fassung vom 25. 4. 2007]
-Besondere gebührenpflichtige Verrichtungen
-Es können bezogen werden für
+Der Stundenansatz beträgt höchstens 120 Franken. Bei seiner Festlegung
+berücksichtigt die KESB die konkreten Umstände des Einzelfalls, namentlich
 a
-
-die Verwahrung von Kostbarkeiten, Wertschriften und dergleichen jährlich höchstens fünf
-Promille des Kurswertes, wobei ein angefangenes Tausend voll zu berechnen ist und bereits
-bezahlte Bankdepotgebühren abzuziehen sind,
-
 b
-
-die Verwahrung von Vermögensgegenständen, deren Wert nicht bestimmbar ist, und von
-wichtigen Dokumenten 10 bis 50 Taxpunkte pro Jahr,
-
 c
 
-die Anordnung vorsorglicher Massnahmen (Art. 386 ZGB und Art. 31 EG ZGB) 50 bis 250
-Taxpunkte zuzüglich der Auslagen für die Veröffentlichung der Massnahmen,
-
+die wirtschaftliche Situation der verbeiständeten Person,
+die Höhe des zu verwaltenden Vermögens,
+die berufliche und persönliche Situation der Beiständin oder des Beistands,
 d
-
-die Errichtung einer Beistandschaft für eine erwachsene oder juristische Person und den Antrag
-auf Beschränkung (Beiratschaft) oder Entziehung (Entmündigung) der Handlungsfähigkeit sowie
-die entsprechende Aufhebung der Massnahme, inbegriffen vorausgegangene Abklärungen und
-die Vertretung vor Gericht, 50 bis 500 Taxpunkte,
-
+die mit der Führung der Beistandschaft übernommene Verantwortung,
 e
+allfällige branchenübliche Tarifansätze.
+3
+Setzt die Erfüllung der Aufgaben besondere Fachkenntnisse voraus, kann der
+Zeitaufwand für die fachspezifische Tätigkeit mittels einer detaillierten Honorarnote nach den unteren Tarifansätzen des entsprechenden Berufsverbands in
+Rechnung gestellt werden.
+4
 
-die Ernennung einer anderen vormundschaftlichen Betreuerin oder eines andern
-vormundschaftlichen Betreuers bei einer bereits geführten Massnahme 50 bis 300 Taxpunkte,
-wogegen bei einer unbestrittenen Wiederernennung nach Ablauf einer Amtsperiode keine
-Gebühren erhoben werden dürfen,
+In begründeten Fällen kann die KESB von den Regeln nach den Absätzen 1
+bis 3 abweichen.
+Art. 5
+Bemessung der Jahrespauschale
+1
+Die Jahrespauschale beträgt
+a
+b
+c
 
-f
+1000 bis 4000 Franken für eine persönliche Betreuung mit oder ohne
+Rechnungsführung bei insgesamt grossem Aufwand,
+500 bis 2000 Franken für eine persönliche Betreuung mit Rechnungsführung,
+bis 1000 Franken für eine persönliche Betreuung ohne Rechnungsführung
+bei geringem Aufwand.
 
-die Behandlung und Beurteilung von Beschwerden gegen die vormundschaftliche Betreuerin
-oder gegen den vormundschaftlichen Betreuer (Art. 420 ZGB) 50 bis 500 Taxpunkte,
+3
 
-g
+213.361
 
-Anordnungen und Massnahmen im Adoptions- und Kindesrecht (Art. 264 bis 327 ZGB), soweit
-es die Umstände ausnahmsweise rechtfertigen 50 bis 500 Taxpunkte,
+2
 
-h
+Bei der Festlegung der Jahrespauschale innerhalb der Tarifrahmen berücksichtigt die KESB die Kriterien nach Artikel 4 Absatz 2 Buchstaben a bis d.
+3
 
-Kinderzuteilungsberichte im Ehescheidungs- und Eheschutzverfahren 250 bis 1000 Taxpunkte,
+In begründeten Fällen kann sie von den Regeln nach den Absätzen 1 und 2
+abweichen.
+Art. 6
+Bemessung des Spesenersatzes
+1
+Der Spesenersatz richtet sich
+a
 
-i
+bei privaten Beiständinnen und Beiständen, die von einer kantonalen
+KESB eingesetzt worden sind, nach der kantonalen Personalgesetzgebung, wobei für die Benützung öffentlicher Verkehrsmittel Billette zweiter
+Klasse zu verrechnen sind,
+b
+bei privaten Beiständinnen und Beiständen, die von der burgerlichen
+KESB eingesetzt worden sind, nach dem Personalrecht der Burgergemeinde Bern,
+c
+bei Berufsbeiständinnen und Berufsbeiständen nach dem für sie geltenden Personalrecht.
+2
+In begründeten Fällen kann die KESB von den Regeln nach Absatz 1 abweichen.
+3
 
-Prozessvertretung des Kindes nach Artikel 146 ZGB 75 bis 150 Taxpunkte pro Stunde,
+Soweit Infrastrukturspesen von privaten Beiständinnen und Beiständen (Telefon-, Porto-, Papier-, Kopierkosten und dergleichen) nicht bereits in der Entschädigung enthalten sind, werden sie durch eine Infrastrukturpauschale von
+jährlich 100 bis 200 Franken abgegolten.
+Art. 7
+Festlegung von Entschädigung und Spesenersatz
+1
+Die KESB legt die Art der Entschädigung (Aufwandentschädigung oder Jahrespauschale) wenn möglich bereits bei der Bestellung der Beiständin oder des
+Beistands fest.
+2
 
-k
+Über die Höhe der Entschädigung und des Spesenersatzes entscheidet sie in
+der Regel gleichzeitig mit der periodischen Berichts- und Rechnungsprüfung
+(Art. 36 Abs. 1 KESG) durch Verfügung. Die Beiständin oder der Beistand
+macht der KESB die dazu nötigen Angaben und reicht die erforderlichen Unterlagen ein.
+3
 
-Inventarisierung des Kindesvermögens und Bewilligung zur Anzehrung des Kindesvermögens 50
-bis 500 Taxpunkte,
+Im Falle der Mitwirkung der Beiständin oder des Beistands an einer Inventaraufnahme werden die Entschädigung und der Spesenersatz unmittelbar nach
+der Inventaraufnahme festgelegt.
 
-l
+213.361
 
-Zuteilung der gemeinsamen elterlichen Sorge (Art. 298a ZGB) inklusive Erarbeitung und
-Genehmigung der Vereinbarung 50 bis 750 Taxpunkte,
+4
 
-m Vaterschaftsabklärungen und Unterhaltsregelungen 50 bis 750 Taxpunkte,
-n
+Art. 8
+Akontozahlung
+1
+Bei besonders aufwendigen Beistandschaften oder Einzelgeschäften kann die
+KESB einer privaten Beiständin oder einem privaten Beistand eine angemessene Akontozahlung zusprechen.
 
-Regelung des persönlichen Verkehrs 50 bis 750 Taxpunkte,
+3 Kostentragung
+Art. 9
+Kostentragung
+1
+Die Entschädigung und der Spesenersatz werden aus dem Vermögen der
+betroffenen Person bezahlt, soweit dieses mindestens dem Wert von 15 000
+Franken entspricht.
+2
 
-o
+Können die Mittel für die Entschädigung und den Spesenersatz nicht oder nur
+teilweise dem Vermögen der betroffenen Person entnommen werden, so werden die Kosten vom Kanton oder von der für die Sozialhilfe zuständigen Burgergemeinde vorfinanziert.
+3
 
-Änderung eherechtlicher Urteile (Art. 134 ZGB) 50 bis 750 Taxpunkte,
+Bei Minderjährigen werden die Kosten für die Führung einer Beistandschaft
+oder Vormundschaft den Eltern in Rechnung gestellt, sofern diese die Voraussetzungen nach Absatz 1 erfüllen.
+4
 
-p
+Die Entschädigung von Beiständinnen und Beiständen, die mit der Überwachung des persönlichen Verkehrs gemäss Artikel 308 Absatz 2 ZGB beauftragt
+worden sind, werden den Eltern in der Regel je zur Hälfte belastet.
+Art. 10
+Berufsbeistandschaft
+1
+Soweit die Entschädigung für Berufsbeiständinnen und Berufsbeistände, die
+von einer kantonalen KESB eingesetzt wurden, aus dem Vermögen der betroffenen Person bezahlt wird, tritt der Kanton in den entsprechenden Anspruch
+des Arbeitgebers ein (Art. 404 Abs. 1 Satz 2 ZGB).
+2
 
-Zustimmungen zu den in Artikel 421 ZGB unter den Ziffern 1 bis 9 und 11 genannten
-Rechtshandlungen 50 bis 500 Taxpunkte,
+Der aus dem Vermögen der betroffenen Person bezahlte Spesenersatz steht
+dem Arbeitgeber der Berufsbeiständin oder des Berufsbeistandes zu.
+Art. 11
+Nachzahlung
+1
+Werden die Kosten für die Entschädigung und den Spesenersatz vorfinanziert, so ist die betroffene Person zur Nachzahlung verpflichtet, wenn sich ihre
+wirtschaftlichen Verhältnisse so weit verbessert haben, dass sie die Voraussetzungen von Artikel 9 Absatz 1 erfüllt und ihr eine Nachzahlung zugemutet werden kann.
 
-q
+5
 
-Massregeln und Anordnungen gemäss Artikel 490 und Artikel 551 bis 555 ZGB,
-Erbschaftssteueranzeigen und Verrechnungssteuerrückforderungen in Erbfällen, soweit die
-Gemeinde keine eigene Regelung erlassen hat, 50 bis 750 Taxpunkte.
+213.361
 
-Art. 30
-Auszüge und Abschriften
-Für Auszüge oder Abschriften von vormundschaftlichen Rechnungen und Berichten gelten die
-Tarifbestimmungen von Artikel 25 der Verordnung vom 22. Februar 1995 über die Gebühren der
-Kantonsverwaltung [BSG 154.21], sofern die Gemeinde keine eigene Regelung erlassen hat.
+2
 
-III. Rechtspflege
-Art. 31
-Beschwerde
-1 Gegen die Festsetzung der Gebühr, der Entschädigung oder der Auslagen kann bei der
+Eine Nachzahlungspflicht besteht auch dann, wenn die betroffene Person von
+einer Berufsbeiständin oder einem Berufsbeistand betreut wird. Der Nachzahlungsanspruch steht in diesem Fall zu:
+a
+b
 
-Regierungsstatthalterin oder beim Regierungsstatthalter Beschwerde gemäss dem Gesetz vom 23. Mai
-1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) erhoben werden. [Fassung vom 29. 10. 2008]
-2 Das Verfahren vor der Regierungsstatthalterin oder vor dem Regierungsstatthalter ist kostenlos.
-3 Vorbehalten bleiben die besonderen Rechtsmittel, insbesondere die Beschwerde gegen die
+dem Kanton für die Entschädigung,
+der Burgergemeinde für die Entschädigung und den Spesenersatz.
+3
+Beim Tod der betroffenen Person sind die Erbinnen und Erben bis zur Höhe
+der nach dem Schuldenabzug verbleibenden Erbschaft zur Nachzahlung der
+Kosten verpflichtet.
+Art. 12
+Verfahren und Verjährung
+1
+Die KESB, welche die Beiständin oder den Beistand eingesetzt hat, ordnet
+die Nachzahlung durch Verfügung an.
+2
 
-Rechnungspassation (Art. 51 EG ZGB [BSG 211.1]) und die Vormundschaftsbeschwerde (Art. 420 ZGB
-[SR 210]).
-IV. Übergangs- und Schlussbestimmungen
-Art. 32
+Der Nachzahlungsanspruch verjährt mit Ablauf eines Jahres, seit dem die Behörde nach Absatz 1 von seiner Entstehung Kenntnis erhalten hat, in jedem
+Fall aber zehn Jahre nach seiner Entstehung.
+
+4 Besondere Bestimmungen
+Art. 13
+
+Entschädigung bei entgeltlichem Vorsorgeauftrag (Art. 366 Abs. 1
+ZGB)
+1
+Die Festlegung der Entschädigung für die mit einem Vorsorgeauftrag betraute
+Person richtet sich sinngemäss nach den Bestimmungen über die Entschädigung der Beiständinnen und Beistände.
+2
+
+Der Kanton und die Burgergemeinde sind nicht zur Vorfinanzierung verpflichtet.
+Art. 14
+Entschädigung von nach Artikel 392 ZGB beauftragten Personen
+1
+Soweit eine Entschädigung von nach Artikel 392 ZGB beauftragten Personen
+zwar nicht verabredet, aber üblich ist, wird sie von der KESB in sinngemässer
+Anwendung der Bestimmungen über die Entschädigung für Beiständinnen und
+Beistände festgelegt.
+2
+
+Die Bestimmungen über die Kostentragung finden sinngemäss Anwendung,
+wenn die Mittel nicht dem Vermögen der betroffenen Person entnommen werden können.
+
+213.361
+
+6
+
+5 Rechtspflege
+Art. 15
+1
+Gegen Verfügungen in Anwendung dieser Verordnung kann beim Kindes- und
+Erwachsenenschutzgericht Beschwerde geführt werden.
+2
+
+Das Verfahren richtet sich nach KESG und dem Gesetz vom 23. Mai 1989
+über die Verwaltungsrechtspflege (VRPG)1).
+
+6 Übergangs- und Schlussbestimmungen
+Art. 16
 Übergangsrechtliche Wirkung
-Die Verordnung findet auch auf die im Zeitpunkt des Inkrafttretens hängigen Verfahren Anwendung.
-Art. 33
+1
+Diese Verordnung findet auf sämtliche zum Zeitpunkt ihres Inkrafttretens hängigen Verfahren Anwendung.
+2
+
+Die dem Vermögen der betroffenen Person entnommenen Mittel für die Entschädigung von Berufsbeiständinnen und Berufsbeiständen, die vor dem Inkrafttreten dieser Verordnung eingesetzt wurden, stehen dem Arbeitgeber zu,
+soweit sie die Zeit bis zum Inkrafttreten dieser Verordnung betreffen. Dasselbe
+gilt für Nachzahlungsansprüche aufgrund von Vorfinanzierungen, welche die
+Zeit bis zum Inkrafttreten dieser Verordnung betreffen.
+Art. 17
 Aufhebung eines Erlasses
-Die Verordnung vom 26. Februar 1975 über die Gebühren in Vormundschaftssachen wird aufgehoben.
-Art. 34
+1
+Die Verordnung vom 17. Januar 1996 über Gebühren und Entschädigungen
+im Vormundschaftswesen (GEVV) wird aufgehoben (BSG 213.361).
+Art. 18
 Inkrafttreten
-Diese Verordnung tritt auf den 1. April 1996 in Kraft.
-Bern, 17. Januar 1996
-Im Namen des Regierungsrates
-Die Präsidentin: Schär
+1
+Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+
+Bern, 19. September 2012
+
+1)
+
+BSG 155.21
+
+Im Namen des Grossen Rates
+Der Präsident: Rickenbacher
 Der Staatsschreiber: Nuspliger
-Anhang
-17.1.1996 V
-BAG 96–20, in Kraft am 1. 4. 1996
-Änderungen
-25.10.2006 V
-BAG 06–122, in Kraft am 1. 1. 2007
-25.4.2007
-BAG 07–47, in Kraft am 1. 7. 2007
-29.10.2008 V
-BAG 08–122, in Kraft am 1. 1. 2009
+
+7
+
+213.361
+
+Änderungstabelle - nach Beschluss
+Beschluss
+19.09.2012
+
+Inkrafttreten
+01.01.2013
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+12-79
+
+213.361
+
+8
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+19.09.2012
+
+Inkrafttreten
+01.01.2013
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+12-79
