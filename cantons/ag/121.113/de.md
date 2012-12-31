@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "121.113"
 title: "Verordnung über die Gebühren im Bürgerrechtswesen"
 lang: "de"
-version: "2007-11-01"
-source: "https://www.lexfind.ch/tolv/4720/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/4722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1305"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren im Bürgerrechtswesen (KBüGGV)
-Vom 12. September 2007 (Stand 1. November 2007)
+Vom 12. September 2007 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 15 Abs. 2 des Gesetzes über das Kantons- und Gemeindebürgerrecht
@@ -25,22 +25,21 @@ beschliesst:
 § 1
 Geltungsbereich
 1
-Diese Verordnung regelt die Gebühren des Kantons und der Gemeinden im
-Bürgerrechtswesen.
+Diese Verordnung regelt die Gebühren des Kantons und der Gemeinden im Bürgerrechtswesen.
 § 2
 Gebührenpflicht
-1
 Wer ein Gesuch einreicht, wird gebührenpflichtig.
 2
-Für unmündige Personen haften die Personen, welche sie gesetzlich vertreten,
-solidarisch mit.
+Für minderjährige Personen haften die Personen, die sie gesetzlich vertreten, solidarisch mit. *
+1
+
 § 3
 Gebührenzuschlag
-1
 Die Gebühr kann um höchstens 100 Prozent erhöht werden, wenn die Behandlung
 des Gesuchs einen ausserordentlichen Arbeitsaufwand erfordert.
 2
 Gebührenzuschläge sind zu begründen und separat auszuweisen.
+1
 
 1)
 2)
@@ -48,6 +47,7 @@ Gebührenzuschläge sind zu begründen und separat auszuweisen.
 SAR 121.100
 SAR 661.110
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2007 S. 145
 
 1
@@ -56,8 +56,7 @@ AGS 2007 S. 145
 § 4
 Gebührenermässigung oder -erlass
 1
-Die Gebühr kann ermässigt oder erlassen werden, wenn das Gesuch
-zurückgezogen oder gegenstandslos wird.
+Die Gebühr kann ermässigt oder erlassen werden, wenn das Gesuch zurückgezogen oder gegenstandslos wird.
 § 5
 Auslagen
 Auslagen werden separat nach effektivem Aufwand berechnet und grundsätzlich
@@ -69,14 +68,12 @@ Porti und Telekommunikationsgebühren,
 b)
 Reise- und Transportkosten,
 c)
-Kosten für die Beschaffung von notwendigen Informationen und
-Dokumenten,
+Kosten für die Beschaffung von notwendigen Informationen und Dokumenten,
 d)
 Kosten für Arbeitsleistungen anderer Behörden oder Dritter, insbesondere für
 Übersetzungen.
 3
-Auslagen sind auch dann in vollem Umfang zu vergüten, wenn die Gebühren
-gemäss § 4 ermässigt oder erlassen werden.
+Auslagen sind auch dann in vollem Umfang zu vergüten, wenn die Gebühren gemäss § 4 ermässigt oder erlassen werden.
 1
 
 2. Gebührenbemessung
@@ -94,8 +91,7 @@ c)
 Entlassung aus dem Bürgerrecht
 Fr. 100.00
 2
-Die in Absatz 1 vorgesehenen Gebühren betragen die Hälfte für unmündige
-Kinder, die in das Gesuch der Eltern einbezogen werden.
+Für minderjährige Kinder, die in das Gesuch der Eltern einbezogen werden, betragen die Gebühren die Hälfte der in Absatz 1 vorgesehenen Ansätze. *
 3
 Die Gemeinden können auf die Erhebung einer Gebühr gemäss Absatz 1 lit. b ganz
 oder teilweise verzichten.
@@ -113,8 +109,7 @@ c)
 Feststellung des Bürgerrechts
 Fr. 300.00
 2
-Die in Absatz 1 vorgesehenen Gebühren betragen die Hälfte für unmündige
-Kinder, die in das Gesuch der Eltern einbezogen werden.
+Für minderjährige Kinder, die in das Gesuch der Eltern einbezogen werden, betragen die Gebühren die Hälfte der in Absatz 1 vorgesehenen Ansätze. *
 
 2
 
@@ -123,15 +118,12 @@ Kinder, die in das Gesuch der Eltern einbezogen werden.
 § 8
 Publikation und Inkraftsetzung
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. November 2007 in Kraft.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. November 2007 in Kraft.
 § 9
 Übergangsrecht
-Gebühren für Entscheide auf Gemeindeebene richten sich nach derjenigen
-Rechtsordnung, die im Zeitpunkt des Gemeindeentscheids in Kraft ist.
+Gebühren für Entscheide auf Gemeindeebene richten sich nach derjenigen Rechtsordnung, die im Zeitpunkt des Gemeindeentscheids in Kraft ist.
 2
-Gebühren für Entscheide auf Kantonsebene richten sich nach derjenigen
-Rechtsordnung, die im Zeitpunkt des Kantonsentscheids in Kraft ist.
+Gebühren für Entscheide auf Kantonsebene richten sich nach derjenigen Rechtsordnung, die im Zeitpunkt des Kantonsentscheids in Kraft ist.
 1
 
 Aarau, 12. September 2007
@@ -143,3 +135,63 @@ Staatsschreiber
 DR. GRÜNENFELDER
 
 3
+
+121.113
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+30.05.2012
+30.05.2012
+30.05.2012
+
+4
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+
+Element
+§ 2 Abs. 2
+§ 6 Abs. 2
+§ 7 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+
+121.113
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 2 Abs. 2
+§ 6 Abs. 2
+§ 7 Abs. 2
+
+Beschluss
+30.05.2012
+30.05.2012
+30.05.2012
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2012/6-7
+AGS 2012/6-7
+AGS 2012/6-7
+
+5
