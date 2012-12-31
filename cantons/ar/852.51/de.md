@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "852.51"
 title: "Verordnung zur Interkantonalen Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2008-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/852.51/versions/303/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/852.51/versions/803/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2543"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Interkantonalen Vereinbarung für Soziale Einrichtungen
 
-vom 11.12.2007 (Stand 01.01.2008)
+vom 11.12.2007 (Stand 01.01.2013)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -99,7 +99,7 @@ verordnet:
 - a) Im Bereich A gemäss IVSE (Stationäre Einrichtungen für Kinder und Jugendliche):
   -  die Jugendanwaltschaft, soweit der Aufenthalt von ihr angeordnet worden ist;
   -  das Amt für Volksschule und Sport für Sonderschulen mit Internat, soweit der Aufenthalt von ihm angeordnet oder bewilligt worden ist;
-  -  die betroffene Gemeinde, soweit der Aufenthalt aus vormundschaftlichen Gründen angeordnet oder im Rahmen von Kindesschutzmassnahmen erforderlich ist;
+  -  die betroffene Gemeinde, soweit der Aufenthalt aus kindes- oder erwachsenenschutzrechtlichen Gründen angeordnet ist;
 - b) im Bereich B gemäss IVSE (Einrichtungen für erwachsene Personen mit Behinderung) das Amt für Soziale Einrichtungen;
 - c) im Bereich C gemäss IVSE (Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich) die betreffende Gemeinde;
 - d) im Bereich D gemäss IVSE (Sonderschulen) das Amt für Volksschule und Sport, soweit der Aufenthalt von ihm angeordnet oder bewilligt worden ist.
@@ -124,13 +124,13 @@ verordnet:
 
 ###### Art. 12 Einzelfragen
 
-<sup>1</sup> Die Kostenübernahmegarantie wird in der Regel für die Aufenthaltsdauer erteilt. Dauert eine vor dem Eintritt der Mündigkeit begonnene Ausbildung der Sekundarstufe II länger, gilt die Kostenübernahmegarantie grundsätzlich bis zum Abschluss dieser Ausbildung.
+<sup>1</sup> Die Kostenübernahmegarantie wird in der Regel für die Aufenthaltsdauer erteilt. Dauert eine vor dem Eintritt der Volljährigkeit begonnene Ausbildung der Sekundarstufe II länger, gilt die Kostenübernahmegarantie grundsätzlich bis zum Abschluss dieser Ausbildung. \*
 
 <sup>2</sup> Im Bereich Sonderschulung wird die Kostenübernahmegarantie in der Regel befristet und kann maximal bis zum 20. Altersjahr erteilt werden.
 
 <sup>3</sup> Die Kostenübernahmegarantie für Kinder- und Jugendheime kann erteilt werden:
 
-- a) Bei der vormundschaftlichen Unterbringung, wenn die Vormundschaftsbehörde die Unterbringung beschlossen hat;
+- a) \* Bei der Unterbringung, wenn die Kindes- und Erwachsenenschutzbehörde die Unterbringung beschlossen hat;
 - b) ausnahmsweise bei der Unterbringung durch die Eltern, wenn die zuständige Behörde der Wohnsitzgemeinde Richtigkeit, Notwendigkeit sowie Dringlichkeit bestätigt hat.
 
 <sup>4</sup> Die Kostenbeteiligung beim Aufenthalt in Behinderteneinrichtungen nach Art. 28 IVSE umfasst:
@@ -186,12 +186,18 @@ Lf. Nr. / Abl. 1056
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 11.12.2007 | 01.01.2008 | Erlass | Erstfassung | 1056 |
+| 11.12.2012 | 01.01.2013 | Art. 9 Abs. 1, a), 3. | geändert | 1241 / 2012, S. 1504 |
+| 11.12.2012 | 01.01.2013 | Art. 12 Abs. 1 | geändert | 1241 / 2012, S. 1504 |
+| 11.12.2012 | 01.01.2013 | Art. 12 Abs. 3, a) | geändert | 1241 / 2012, S. 1504 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1056 |
+| Art. 9 Abs. 1, a), 3. | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
+| Art. 12 Abs. 1 | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
+| Art. 12 Abs. 3, a) | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
 
 [^1]: IVSE (bGS 852.5)
 [^2]: KV (bGS 111.1)
