@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/533"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG)"
 short: "RAG"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-533-20070901-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/533/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-533-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Revisorinnen und Revisoren
 221.302
 
 (Revisionsaufsichtsgesetz, RAG)
-vom 16. Dezember 2005 (Stand am 1. September 2007)
+vom 16. Dezember 2005 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 122 Absatz 1 und 123 Absatz 1
@@ -46,8 +46,7 @@ In diesem Gesetz gelten als:
 a.
 
 Revisionsdienstleistungen: Prüfungen und Bestätigungen, die nach bundesrechtlichen Vorschriften durch eine zugelassene Revisionsexpertin, einen
-zugelassenen Revisionsexperten, eine zugelassene Revisorin oder einen
-zugelassenen Revisor vorgenommen werden müssen;
+zugelassenen Revisionsexperten, eine zugelassene Revisorin oder einen zugelassenen Revisor vorgenommen werden müssen;
 
 b.
 
@@ -65,7 +64,7 @@ SR 101
 2
 BBl 2004 3969
 3
-SR 220; BBl 2005 7289
+SR 220
 
 1
 
@@ -207,43 +206,10 @@ beaufsichtigte Revisionsunternehmen zugelassen, wenn sie die gesetzlichen Voraus
 3
 
 221.302
-Art. 8
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-Sonderfälle im internationalen Verhältnis
-
-1 Einer Zulassung als staatlich beaufsichtigtes Revisionsunternehmen bedürfen auch
-
-Revisionsunternehmen, die Revisionsdienstleistungen im Sinne von Artikel 2 Buchstabe a oder diesen vergleichbare Dienstleistungen nach ausländischem Recht
-erbringen für:
-a.
-
-Gesellschaften nach ausländischem Recht, deren Beteiligungspapiere an
-einer Schweizer Börse kotiert sind;
-
-b.
-
-Gesellschaften nach ausländischem Recht, die in der Schweiz Anleihensobligationen ausstehend haben;
-
-c.
-
-Gesellschaften nach schweizerischem oder ausländischem Recht, die mindestens 20 Prozent der Aktiven oder des Umsatzes zur Konzernrechnung
-einer Gesellschaft nach Buchstabe a oder b beitragen;
-
-d.
-
-Gesellschaften nach ausländischem Recht, die mindestens 20 Prozent der
-Aktiven oder des Umsatzes zur Konzernrechnung einer schweizerischen
-Publikumsgesellschaft im Sinne von Artikel 727 Absatz 1 Ziffer 1 Buchstabe a oder b des OR4 beitragen.
-
-2 Die Zulassungspflicht entfällt, wenn das Revisionsunternehmen einer vom Bundes-
-
-rat anerkannten ausländischen Revisionsaufsichtsbehörde untersteht.
-3 Die
-
-Zulassungspflicht gemäss Absatz 1 Buchstabe b entfällt zudem, wenn die
-Anleihensobligationen durch eine Gesellschaft garantiert werden, die über ein Revisionsunternehmen verfügt, das entweder Absatz 1 oder 2 erfüllt.
+Art. 84
 Art. 9
 
 Voraussetzungen
@@ -279,16 +245,6 @@ muss der Aufsichtsbehörde (Art. 28) eingereicht werden.
 2 Der Bundesrat regelt die Einzelheiten, insbesondere bestimmt er die dem Gesuch
 beizulegenden Unterlagen.
 
-4
-
-4
-
-SR 220; BBl 2005 7289
-
-Revisionsaufsichtsgesetz
-
-221.302
-
 4. Abschnitt:
 Pflichten staatlich beaufsichtigter Revisionsunternehmen
 Art. 11
@@ -300,6 +256,12 @@ Unabhängigkeit
 stelle hinaus (Art. 728 OR5) müssen staatlich beaufsichtigte Revisionsunternehmen
 bei der Erbringung von Revisionsdienstleistungen für Publikumsgesellschaften
 folgende Grundsätze einhalten:
+
+4
+5
+
+4
+
 a.
 
 Die jährlichen Honorare aus Revisions- und anderen Dienstleistungen für
@@ -311,7 +273,14 @@ Treten Personen, die in einer Gesellschaft eine Entscheidfunktion innehatten
 oder in leitender Stellung in der Rechnungslegung tätig waren, in ein Revisionsunternehmen über und übernehmen sie dort eine leitende Stellung, so
 darf dieses während zwei Jahren ab Übertritt keine Revisionsdienstleistungen für diese Gesellschaft erbringen.
 
+Noch nicht in Kraft.
+SR 220
+
+Revisionsaufsichtsgesetz
+
 c.
+
+221.302
 
 Treten Personen, die in einer Gesellschaft in der Rechnungslegung mitgewirkt haben, in ein Revisionsunternehmen über, so dürfen sie während
 zwei Jahren ab Übertritt keine Revisionsdienstleistungen für diese Gesellschaft leiten.
@@ -331,9 +300,6 @@ zur Sicherung der Qualität ihrer Revisionsdienstleistungen notwendig sind.
 2 Sie stellen eine geeignete Organisation sicher und erlassen insbesondere schrift-
 
 liche Weisungen über:
-
-5
-
 a.
 
 die Anstellung, die Aus- und Weiterbildung, die Beurteilung, die Zeichnungsberechtigung und das gebotene Verhalten der Mitarbeiterinnen und
@@ -347,14 +313,6 @@ c.
 
 die Überwachung der Massnahmen zur Sicherung der Unabhängigkeit und
 der Qualität.
-
-SR 220; BBl 2005 7289
-
-5
-
-221.302
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 3 Sie gewährleisten bei den einzelnen Revisionsdienstleistungen insbesondere:
 
@@ -398,6 +356,12 @@ Meldungen an die Aufsichtsbehörde
 jedes Jahr jeweils per 30. Juni aktualisieren und bis zum 30. September bei der
 Aufsichtsbehörde einreichen. Unverändert gültige Unterlagen müssen nicht erneut
 eingereicht werden.
+5
+
+221.302
+
+Ergänzungs- und Ausführungserlasse zum OR
+
 2 Staatlich
 
 beaufsichtigte Revisionsunternehmen müssen die Aufsichtsbehörde
@@ -423,8 +387,6 @@ Zulassung und Registrierung
 
 1 Die Aufsichtsbehörde entscheidet auf Gesuch hin über die Zulassung von:
 
-6
-
 a.
 
 Revisorinnen und Revisoren;
@@ -436,10 +398,6 @@ Revisionsexpertinnen und Revisionsexperten;
 c.
 
 staatlich beaufsichtigten Revisionsunternehmen.
-
-Revisionsaufsichtsgesetz
-
-221.302
 
 2 Sie
 
@@ -479,6 +437,13 @@ die Einhaltung und Umsetzung der von ihr erteilten Anweisungen.
 3 Sie erstellt zuhanden des obersten Leitungs- oder Verwaltungsorgans des Revi-
 
 sionsunternehmens einen schriftlichen Bericht über das Ergebnis der Überprüfung.
+
+6
+
+Revisionsaufsichtsgesetz
+
+221.302
+
 4 Stellt sie Verstösse gegen gesetzliche Pflichten fest, so erteilt sie dem staatlich
 
 beaufsichtigten Revisionsunternehmen einen schriftlichen Verweis, gibt Anweisungen zur Wiederherstellung des ordnungsgemässen Zustands und setzt ihm dafür
@@ -490,7 +455,7 @@ Entzug der Zulassung
 
 1 Erfüllt eine Revisorin, ein Revisor, eine Revisionsexpertin oder ein Revisions-
 
-experte die Zulassungsvoraussetzungen der Artikel 4−6 nicht mehr, so kann die
+experte die Zulassungsvoraussetzungen der Artikel 46 nicht mehr, so kann die
 Aufsichtsbehörde die Zulassung befristet oder unbefristet entziehen. Sofern die
 Zulassungsvoraussetzungen wiederhergestellt werden können, ist der Entzug vorher
 anzudrohen.
@@ -503,13 +468,7 @@ groben Verstössen gegen das Gesetz.
 3 Die Aufsichtsbehörde informiert die betroffenen Gesellschaften und die Börse über
 
 den Entzug der Zulassung.
-
-7
-
-221.302
 Art. 18
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 Massnahmen gegenüber natürlichen Personen,
 die für staatlich beaufsichtigte Revisionsunternehmen tätig sind
@@ -539,7 +498,12 @@ erbringt, unabhängig sein.
 3 Sie haben über Feststellungen, die sie im Rahmen ihrer Tätigkeit machen, das
 Geheimnis zu wahren.
 
+7
+
+221.302
 Art. 21
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Finanzierung
 
@@ -558,18 +522,13 @@ Bemessung der Aufsichtsabgabe und deren Aufteilung auf die beaufsichtigten Revis
 
 6. Abschnitt: Amts- und Rechtshilfe
 Art. 22
-1 Die
 
 Spezialgesetzliche Aufsichtsbehörden
 
+1 Die
+
 Aufsichtsbehörde und die spezialgesetzlichen Aufsichtsbehörden müssen
 einander alle Auskünfte erteilen und Unterlagen übermitteln, die sie für die Durchsetzung der jeweiligen Gesetzgebung benötigen. Sie koordinieren ihre Aufsichtstätigkeiten, um Doppelspurigkeiten zu vermeiden.
-
-8
-
-Revisionsaufsichtsgesetz
-
-221.302
 
 2 Sie informieren sich gegenseitig über hängige Verfahren und Entscheide, die für
 
@@ -604,6 +563,13 @@ gewährt wurde. Sie darf Auskünfte und Unterlagen nicht an Dritte weitergeben.
 3 Erhält die Aufsichtsbehörde in Ausübung ihrer dienstlichen Pflichten Kenntnis von
 
 strafbaren Handlungen, so benachrichtigt sie die zuständigen Strafverfolgungsbehörden.
+
+8
+
+Revisionsaufsichtsgesetz
+
+221.302
+
 4 Die Strafverfolgungsbehörden melden der Aufsichtsbehörde sämtliche Verfahren,
 
 die im Zusammenhang mit einer von einem staatlich beaufsichtigten Revisionsunternehmen erbrachten Revisionsdienstleistung stehen; sie übermitteln ihr die
@@ -628,22 +594,7 @@ Zivilgerichte
 Die kantonalen Zivilgerichte und das Bundesgericht melden der Aufsichtsbehörde
 sämtliche Verfahren betreffend die Revisionshaftung (Art. 755 OR9) im Zusammenhang mit einer von einem staatlich beaufsichtigten Revisionsunternehmen erbrachten Revisionsdienstleistung und stellen ihr die Urteile sowie andere Entscheide zu,
 welche ein solches Verfahren abschliessen.
-6
-7
-8
-9
-
-SR 311.0
-SR 952.0
-SR 954.1
-SR 220; BBl 2005 7289
-
-9
-
-221.302
 Art. 26
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 Zusammenarbeit mit ausländischen Revisionsaufsichtsbehörden
 
@@ -678,7 +629,22 @@ Einvernehmen mit dem Bundesamt für Justiz.
 4 Der Bundesrat ist im Rahmen von Absatz 2 befugt, die Zusammenarbeit mit aus-
 
 ländischen Revisionsaufsichtsbehörden in Staatsverträgen zu regeln.
+6
+7
+8
+9
+
+SR 311.0
+SR 952.0
+SR 954.1
+SR 220
+
+9
+
+221.302
 Art. 27
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Grenzüberschreitende Prüfungshandlungen
 
@@ -691,13 +657,11 @@ ersuchen. Auf Grund einer Ermächtigung in einem Staatsvertrag oder mit vorgäng
 Ersuchen ausländischer Revisionsaufsichtsbehörden nimmt die Aufsichtsbehörde für diese Prüfungshandlungen im Inland vor, wenn der ersuchende Staat
 Gegenrecht hält. Artikel 26 Absätze 2 und 3 finden entsprechende Anwendung.
 
-3 Auf
+3 Auf Grund einer Ermächtigung in einem Staatsvertrag oder mit vorgängiger Zu-
 
-Grund einer Ermächtigung in einem Staatsvertrag oder mit vorgängiger
-Zustimmung der Aufsichtsbehörde können ausländische Revisionsaufsichtsbehörden
+stimmung der Aufsichtsbehörde können ausländische Revisionsaufsichtsbehörden
 Prüfungshandlungen in der Schweiz selbst vornehmen, wenn der ersuchende Staat
 Gegenrecht hält. Artikel 26 Absätze 2 und 3 findet entsprechende Anwendung.
-
 4 Die Aufsichtsbehörde kann die ausländische Revisionsaufsichtsbehörde bei deren
 
 Aufsichtshandlungen in der Schweiz begleiten. Die betroffene Person oder das
@@ -705,12 +669,6 @@ betroffene Unternehmen kann eine solche Begleitung verlangen.
 5 Der Bundesrat ist im Rahmen der Absätze 2 und 3 befugt, die Zusammenarbeit mit
 
 ausländischen Revisionsaufsichtsbehörden in Staatsverträgen zu regeln.
-
-10
-
-Revisionsaufsichtsgesetz
-
-221.302
 
 7. Abschnitt: Organisation der Aufsichtsbehörde
 Art. 28
@@ -745,13 +703,18 @@ c.
 die Revisionsstelle.
 
 Art. 30
+1 Der
 
 Verwaltungsrat
 
-1 Der
-
 Bundesrat wählt den Verwaltungsrat, bestimmt das Präsidium sowie das
 Vizepräsidium und legt die Entschädigungen fest.
+
+10
+
+Revisionsaufsichtsgesetz
+
+221.302
 
 2 Der
 
@@ -773,8 +736,7 @@ durch den Bundesrat.
 
 c.
 
-Er überwacht die Erfüllung der Aufgaben durch die Direktorin oder den
-Direktor.
+Er überwacht die Erfüllung der Aufgaben durch die Direktorin oder den Direktor.
 
 d.
 
@@ -786,19 +748,9 @@ Er genehmigt den Voranschlag und die Jahresrechnung.
 
 4 Für das Honorar der Mitglieder des Verwaltungsrates und die weiteren mit diesen
 
-Personen vereinbarten Vertragsbedingungen findet Artikel 6a Absätze 1−5 des
+Personen vereinbarten Vertragsbedingungen findet Artikel 6a Absätze 15 des
 Bundespersonalgesetzes vom 24. März 200010 entsprechende Anwendung.
-
-10
-
-SR 172.220.1
-
-11
-
-221.302
 Art. 31
-
-Ergänzungs- und Ausführungserlasse zum OR
 
 Direktorin oder Direktor
 
@@ -823,14 +775,25 @@ Personal
 
 1 Die Aufsichtsbehörde stellt ihr Personal privatrechtlich an.
 2 Der Bundesrat erlässt Vorschriften zur Vermeidung von Interessenkonflikten.
-3 Für
+3 Für den Lohn der Direktorin oder des Direktors sowie der Angehörigen des ge-
 
-den Lohn der Direktorin oder des Direktors sowie der Angehörigen des
-geschäftsleitenden Kaders und des weiteren Personals, das in vergleichbarer Weise
-entlöhnt wird, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen findet Artikel 6a Absätze 1−5 des Bundespersonalgesetzes vom
+schäftsleitenden Kaders und des weiteren Personals, das in vergleichbarer Weise
+entlöhnt wird, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen findet Artikel 6a Absätze 15 des Bundespersonalgesetzes vom
 24. März 200012 entsprechende Anwendung.
+10
+11
+12
 
+SR 172.220.1
+SR 614.0
+SR 172.220.1
+
+11
+
+221.302
 Art. 34
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Amtsgeheimnis
 
@@ -861,21 +824,25 @@ Aufsichtsbehörde verfügt beim Bund über ein Kontokorrent und legt die
 2 Der Bund gewährt der Aufsichtsbehörde für deren Aufbau sowie zur Sicherstel-
 
 lung ihrer Zahlungsfähigkeit Darlehen zu Marktzinsen.
-11
-12
-13
+Art. 36a14
 
-12
+Verantwortlichkeit
 
-SR 614.0
-SR 172.220.1
-SR 220; BBl 2005 7289
+1 Die Verantwortlichkeit der Aufsichtsbehörde, ihrer Organe, ihres Personals sowie
 
-Revisionsaufsichtsgesetz
+der von der Aufsichtsbehörde beigezogenen Drittpersonen richtet sich unter Vorbehalt von Absatz 2 nach dem Verantwortlichkeitsgesetz vom 14. März 195815.
+2 Die Aufsichtsbehörde haftet nur, wenn:
+
+a.
+
+sie wesentliche Amtspflichten verletzt hat; und
+
+b.
+
+Schäden nicht auf Pflichtverletzungen einer Revisorin, eines Revisors, einer
+Revisionsexpertin, eines Revisionsexperten oder eines Revisionsunternehmens zurückzuführen sind.
 
 Art. 37
-
-221.302
 
 Steuerbefreiung
 
@@ -891,6 +858,21 @@ Aufsicht
 2 Sie erstattet dem Bundesrat und der Bundesversammlung jährlich Bericht über ihre
 
 Tätigkeit.
+13
+14
+
+15
+
+12
+
+SR 220
+Eingefügt durch Anhang Ziff. 3 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in
+Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
+SR 170.32
+
+Revisionsaufsichtsgesetz
+
+221.302
 
 8. Abschnitt: Strafbestimmungen
 Art. 39
@@ -902,7 +884,7 @@ Art. 39
 a.
 
 die Grundsätze zur Unabhängigkeit nach Artikel 11 sowie nach Artikel 728
-des OR14;
+des OR16;
 
 b.
 
@@ -926,17 +908,14 @@ auf die Strafdrohung dieses Artikels erlassen wurde.
 3 Die
 
 Aufsichtsbehörde verfolgt und beurteilt diese Widerhandlungen nach den
-Vorschriften des Bundesgesetzes vom 22. März 197415 über das Verwaltungsstrafrecht.
+Vorschriften des Bundesgesetzes vom 22. März 197417 über das Verwaltungsstrafrecht.
 4 Die Verfolgung von Übertretungen verjährt nach sieben Jahren.
 
 Art. 40
 
 Vergehen
 
-1 Mit Gefängnis oder mit Busse bis zu 1 000 000 Franken wird bestraft, wer:
-
-14
-15
+1 Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:18
 
 a.
 
@@ -947,8 +926,28 @@ b.
 
 der Aufsichtsbehörde die verlangten Auskünfte nicht erteilt oder ihr die verlangten Unterlagen nicht herausgibt, ihr gegenüber falsche oder unvollständige Angaben macht oder ihr keinen Zutritt zu seinen Geschäftsräumlichkeiten gewährt (Art. 13);
 
-SR 220; BBl 2005 7289
+c.
+
+als staatlich beaufsichtigtes Revisionsunternehmen gegen die Pflichten zur
+Dokumentation und zur Aufbewahrung verstösst (Art. 730c OR19);
+
+d.
+
+während oder nach Beendigung der Tätigkeit als von der Aufsichtsbehörde
+beauftragte Drittperson (Art. 20) ein Geheimnis offenbart, das ihr in dieser
+Eigenschaft anvertraut worden ist oder das sie in dieser Eigenschaft wahrgenommen hat; vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die Zeugnispflicht und die Auskunftspflicht gegenüber einer Behörde.
+
+2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 100 000 Franken.
+16
+17
+18
+19
+
+SR 220
 SR 313.0
+Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+SR 220
 
 13
 
@@ -956,20 +955,6 @@ SR 313.0
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-c.
-
-als staatlich beaufsichtigtes Revisionsunternehmen gegen die Pflichten zur
-Dokumentation und zur Aufbewahrung verstösst (Art. 730c OR16);
-
-d.
-
-während oder nach Beendigung der Tätigkeit als von der Aufsichtsbehörde
-beauftragte Drittperson (Art. 20) ein Geheimnis offenbart, das ihr in dieser
-Eigenschaft anvertraut worden ist oder das sie in dieser Eigenschaft wahrgenommen hat; vorbehalten bleiben die eidgenössischen und kantonalen
-Bestimmungen über die Zeugnispflicht und die Auskunftspflicht gegenüber
-einer Behörde.
-
-2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 100 000 Franken.
 3 Strafverfolgung und Beurteilung sind Sache der Kantone.
 
 9. Abschnitt: Schlussbestimmungen
@@ -984,6 +969,7 @@ Art. 42
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
+
 Art. 43
 
 Übergangsbestimmungen
@@ -1003,21 +989,10 @@ Revisionsunternehmen einreichen, dürfen bis zum Entscheid über die Zulassung
 Revisionsdienstleistungen im Sinne von Artikel 2 Buchstabe a erbringen. Die Aufsichtsbehörde bestätigt der Gesuchstellerin oder dem Gesuchsteller schriftlich die
 fristgerechte Einreichung des Gesuchs. Sie macht der Börse Mitteilung über die
 eingereichten Gesuche um Zulassung als staatlich beaufsichtigtes Revisionsunternehmen.
-
-16
-
-14
-
-SR 220; BBl 2005 7289
-
-Revisionsaufsichtsgesetz
-
-221.302
-
 4 Fachpraxis, die bis zwei Jahre nach Inkrafttreten dieses Gesetzes unter der Beauf-
 
 sichtigung von Personen erworben wurde, welche die Voraussetzungen nach der
-Verordnung vom 15. Juni 199217 über die fachlichen Anforderungen an besonders
+Verordnung vom 15. Juni 199220 über die fachlichen Anforderungen an besonders
 befähigte Revisoren erfüllen, gilt als Fachpraxis im Sinne von Artikel 4.
 5 Fachpraxis, die bis zwei Jahre nach Inkrafttreten dieses Gesetzes unter der Beauf-
 
@@ -1025,15 +1000,26 @@ sichtigung von Personen erworben wurde, welche die Voraussetzungen an die Ausbil
 6 Die Aufsichtsbehörde kann in Härtefällen auch Fachpraxis anerkennen, die den
 
 gesetzlichen Anforderungen nicht genügt, sofern eine einwandfreie Erbringung von
+20
+
+14
+
+[AS 1992 1210]
+
+Revisionsaufsichtsgesetz
+
+221.302
+
 Revisionsdienstleistungen auf Grund einer langjährigen praktischen Erfahrung
 nachgewiesen wird.
 Art. 44
 
 Übergangsbestimmung zum Rechtsschutz
 
-Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 200518 wird der
+Bis zum Inkrafttreten des Verwaltungsgerichtsgesetzes vom 17. Juni 200521 wird der
 Rechtsschutz in Ergänzung zu den allgemeinen Bestimmungen über die Bundesrechtspflege wie folgt geregelt: Die Rekurskommission EVD beurteilt Beschwerden
 gegen Verfügungen der Aufsichtsbehörde.
+
 Art. 45
 
 Referendum und Inkrafttreten
@@ -1041,21 +1027,19 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:19
+Datum des Inkrafttretens:22
 Artikel 28, 29, 30 Absätze 1, 2, 3 Buchstaben a–c und e sowie 4,
 31, 32, 33 Absätze 1 und 3, 34, 35 Absätze 1 und 2, 36, 37 und
 38 Absatz 1:
 Art. 8:
 
-17
-18
-19
+21
+22
 
 1. September 2007
 1. November 2006
 später
 
-[AS 1992 1210]
 SR 173.32
 V vom 22. Aug 2007 (AS 2007 3969)
 
@@ -1070,21 +1054,10 @@ Anhang
 
 Änderungen bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
+…23
 
-1. Finanzkontrollgesetz vom 28. Juni 196720
-Ersatz eines Ausdrucks
-Betrifft nur den italienischen Text.
-Art. 8 Abs. 2
-...
-
-2. Börsengesetz vom 24. März 199521
-Art. 8 Abs. 3bis
-...
-
-20
-21
+23
 
 16
 
-SR 614.0. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 954.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Die Änderungen können unter AS 2007 3971 konsultiert werden.
