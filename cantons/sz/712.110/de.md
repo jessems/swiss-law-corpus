@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "712.110"
 title: "Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/83531/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16915"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kantonale Verordnung zum Bundesgesetz über den Schutz der Gewässer 1
 
 Der Kantonsrat des Kantons Schwyz,
 in Ausführung von Art. 45 des Bundesgesetzes über den Schutz der Gewässer
-vom 24. Januar 1991 (GSchG),2 gestützt auf § 40 Bst. e und h der Kantonsverfassung,3 nach Einsicht in Bericht und Vorlage des Regierungsrates,
+vom 24. Januar 1991 (GSchG), 2 gestützt auf § 40 Bst. e und h der Kantonsverfassung, 3 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -24,11 +24,12 @@ I. Allgemeine Bestimmungen
 
 1. Geltungsbereich
 
+1
 Diese Verordnung stellt den Vollzug des Bundesrechts über den Schutz der
 Gewässer sicher.
 2
-Sie regelt insbesondere die Aufgabenteilung und Finanzierung der Massnahmen zum Schutze der Gewässer durch Kanton, Bezirke und Gemeinden.
-1
+Sie regelt insbesondere die Aufgabenteilung und Finanzierung der Massnahmen
+zum Schutze der Gewässer durch Kanton, Bezirke und Gemeinden.
 
 §2
 
@@ -41,6 +42,7 @@ Grundeigentümer, Inhaber, Verursacher usw. gelten für Personen beider Geschlec
 3. Zuständigkeiten
 a) Regierungsrat
 
+1
 Der Regierungsrat übt die Oberaufsicht über den Schutz der Gewässer aus. Er
 regelt Zuständigkeit und Verfahren des Vollzugs, soweit diese Verordnung keine
 Bestimmungen enthält.
@@ -51,7 +53,6 @@ und der Durchführung anderer Massnahmen zum Schutze der Gewässer dienen.
 Sind Bezirke und Gemeinden davon betroffen, hört er diese zuvor an.
 3
 Er kann Normen und Richtlinien von Fachinstanzen als verbindlich erklären.
-1
 
 §4
 
@@ -64,7 +65,7 @@ Es erfüllt die ihm nach der Gesetzgebung zustehenden Aufgaben und fördert
 die Zusammenarbeit der Departemente, Amtsstellen, Gemeinwesen untereinander und mit Privaten.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2013
 
 1
 
@@ -97,17 +98,16 @@ Sie erfüllen die ihnen in dieser Verordnung übertragenen Aufgaben.
 
 e) Gemeinden
 
+1
 Die Gemeinden erbringen die ihnen nach dieser Verordnung oder den Ausführungserlassen obliegenden Leistungen und arbeiten bei der Durchführung von
 Gewässerschutzmassnahmen mit den übrigen zuständigen Stellen zusammen.
 2
 Sie können zur Erbringung ihrer Leistungen mit anderen Gemeinden Vereinbarungen abschliessen, Zweckverbände oder andere Organisationen gründen.
-1
 
 §8
 
 4. Vollzug
 
-1
 Kanton, Bezirke und Gemeinden können Vollzugsaufgaben, insbesondere für
 die Durchführung von Gewässerschutzmassnahmen, für Kontrolle und Überwachung gemeinsam erfüllen oder Leistungen durch geeignete öffentlich-rechtliche
 Körperschaften oder Private erstellen lassen.
@@ -118,14 +118,13 @@ sind. Die betroffenen Gemeinwesen sind zuvor anzuhören.
 3
 Er kann Bezirke und Gemeinden zu einem Zweckverband zusammenschliessen
 oder einen Bezirk oder eine Gemeinde zum Eintritt in einen Zweckverband verpflichten. Die betroffenen Gemeinwesen sind zuvor anzuhören.
+1
 
 II. Siedlungsentwässerung und Abwasseranlagen
 §9
-
 1. Abwasserreglement
-
-1
 Die Gemeindeversammlung erlässt ein Reglement über die Siedlungsentwässerung.
+1
 
 2
 
@@ -143,7 +142,6 @@ Die Reglemente bedürfen zu ihrer Verbindlichkeit der Genehmigung des Regierungs
 2. Entwässerungsplanung
 a) Pflicht
 
-1
 Die Gemeinde erarbeitet für ihr Gemeindegebiet einen generellen Entwässerungsplan (GEP). Ausnahmsweise können Entwässerungspläne auch für Teilgebiete erlassen werden.
 2
 Der generelle Entwässerungsplan ist mit den Entwässerungsplänen benachbarter Gemeinden und betroffener Zweckverbände abzustimmen, soweit dies für die
@@ -153,16 +151,17 @@ Der Regierungsrat kann in Absprache mit den betroffenen Gemeinden und
 Zweckverbänden die Erstellung eines regionalen Entwässerungsplanes (REP)
 anordnen, wenn dies erforderlich und zweckmässig ist. Der von den betroffenen
 Gemeinden ausgearbeitete regionale Entwässerungsplan wird durch den Regierungsrat behördenverbindlich erlassen.
+1
 
 § 11
 
 b) Inhalt
 
-1
 Der generelle Entwässerungsplan enthält die Zustandsberichte sowie die
 Grundlagen und Planungen für die Siedlungsentwässerung.
 2
 Er bildet Grundlage für den Erschliessungsplan der Gemeinde oder einen kantonalen Nutzungsplan.
+1
 
 § 12
 
@@ -171,11 +170,11 @@ c) Zuständigkeit und Verfahren
 Der Gemeinderat erarbeitet den generellen Entwässerungsplan und legt den
 Entwurf der kantonalen Gewässerschutzfachstelle zur Vorprüfung vor.
 2
-Hernach wird der Entwurf unter Bekanntgabe im Amtsblatt und in den örtlichen Publikationsorganen während 30 Tagen öffentlich aufgelegt. Im Übrigen
-gilt das Erlassverfahren für kommunale Richtpläne.
+Hernach wird der Entwurf unter Bekanntgabe im Amtsblatt und in den örtlichen
+Publikationsorganen während 30 Tagen öffentlich aufgelegt. Im Übrigen gilt das
+Erlassverfahren für kommunale Richtpläne.
 3
-Geringfügige Änderungen beschliesst der Gemeinderat und informiert die
-betroffenen Grundeigentümer. Die öffentliche Auflage entfällt.
+Geringfügige Änderungen beschliesst der Gemeinderat und informiert die betroffenen Grundeigentümer. Die öffentliche Auflage entfällt.
 1
 
 § 13
@@ -183,23 +182,21 @@ betroffenen Grundeigentümer. Die öffentliche Auflage entfällt.
 3. Abwasseranlagen
 a) öffentliche
 
-Die Gemeinden planen, bauen, betreiben, unterhalten und beaufsichtigen alle
-im generellen Entwässerungsplan enthaltenen öffentlichen Kanalisationen,
-Sonderbauwerke und Abwasserreinigungsanlagen.
-2
-Alle Abwassersammelkanäle mit Ausnahme der Gebäude- und Grundstücksanschlussleitungen sind in der Regel öffentlich.
 1
+Die Gemeinden planen, bauen, betreiben, unterhalten und beaufsichtigen alle
+im generellen Entwässerungsplan enthaltenen öffentlichen Kanalisationen, Sonderbauwerke und Abwasserreinigungsanlagen.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2013
 
 3
 
 712.110
+Alle Abwassersammelkanäle mit Ausnahme der Gebäude- und Grundstücksanschlussleitungen sind in der Regel öffentlich.
+3
 Ist die Groberschliessung Sache mehrerer Grundeigentümer, so beschliessen
 sie gemeinsam über den Bau und Betrieb von Abwasseranlagen oder übertragen
-die Aufgabe einer Flurgenossenschaft im Sinne von § 68 des Einführungsgesetzes zum Zivilgesetzbuch.5
-
-3
+die Aufgabe einer Flurgenossenschaft im Sinne von § 68 des Einführungsgesetzes zum Zivilgesetzbuch. 5
+2
 
 § 14
 
@@ -243,7 +240,6 @@ und Hofdünger, die Düngerabnahmeverträge, die notwendigen Lagereinrichtungen 
 
 e) Bewilligungsverfahren
 
-1
 Abwasseranlagen dürfen dem generellen Entwässerungsplan nicht widersprechen.
 2
 Einer Bewilligung der kantonalen Gewässerschutzfachstelle bedarf:
@@ -251,20 +247,20 @@ a) die Erstellung oder Änderung von öffentlichen Abwasseranlagen mit Ausnahme 
 b) die Erstellung oder Änderung von privaten Anlagen, deren behandeltes Abwasser in ein Gewässer eingeleitet oder versickert wird;
 c) die Zuleitung von stetig anfallendem, unverschmutztem Abwasser zu einer
 zentralen Abwasserreinigungsanlage;
-d) die Einleitung von industriellem oder gewerblichem Abwasser in die öffentliche Kanalisation;
-e) die Einleitung von unverschmutztem Abwasser in ein Oberflächengewässer,
-sofern der generelle Entwässerungsplan dies nicht allgemein zulässt.
+1
 
 4
 
 712.110
+d) die Einleitung von industriellem oder gewerblichem Abwasser in die öffentliche Kanalisation;
+e) die Einleitung von unverschmutztem Abwasser in ein Oberflächengewässer,
+sofern der generelle Entwässerungsplan dies nicht allgemein zulässt.
+3
 Das Bewilligungsverfahren für Abwasseranlagen sowie die vorzeitige Erstellung
 von öffentlichen Anlagen durch bauwillige Grundeigentümer richten sich nach
-den Bestimmungen des Planungs- und Baugesetzes.6 Die Bewilligungsbehörden
+den Bestimmungen des Planungs- und Baugesetzes. 6 Die Bewilligungsbehörden
 können zur Beurteilung der notwendigen Abwasserreinigungsmassnahmen auf
 Kosten der Gesuchsteller Gutachten von Sachverständigen einholen.
-3
-
 § 18
 
 4. Überwachung und Kontrolle
@@ -284,7 +280,6 @@ Stelle der Anlageninhaber und auf deren Kosten die Schlammentsorgung durchführe
 
 5. Klärschlammbeseitigung
 
-1
 Der Regierungsrat erlässt den Klärschlamm-Entsorgungsplan. Dieser ist für die
 Inhaber der Abwasserreinigungsanlagen verbindlich.
 2
@@ -292,6 +287,7 @@ Klärschlamm zur landwirtschaftlichen Verwertung darf grundsätzlich weder aus
 anderen Kantonen ein- noch in andere Kantone ausgeführt werden.
 3
 Die kantonale Gewässerschutzfachstelle kann die Ein- und Ausfuhr von Klärschlamm generell oder im Einzelfall bewilligen.
+1
 
 III. Planerischer Schutz
 § 20
@@ -307,20 +303,20 @@ Diese werden in Gewässerschutzkarten dargestellt. Sie können von jedermann
 eingesehen werden.
 1
 
-§ 21
-
-2. Gewässerschutzbereiche und Grundwasserschutzareale
-
-1
-Das zuständige Departement teilt das Kantonsgebiet in Gewässerschutzbereiche ein und scheidet nach Anhörung der betroffenen Gemeinden und Wasserversorgungen Grundwasserschutzareale aus.
-2
-Der Regierungsrat regelt das Verfahren.
-
-SRSZ 1.2.2009
+SRSZ 1.2.2013
 
 5
 
 712.110
+§ 21
+
+2. Gewässerschutzbereiche und Grundwasserschutzareale
+
+Das zuständige Departement teilt das Kantonsgebiet in Gewässerschutzbereiche ein und scheidet nach Anhörung der betroffenen Gemeinden und Wasserversorgungen Grundwasserschutzareale aus.
+2
+Der Regierungsrat regelt das Verfahren.
+1
+
 § 22
 
 3. Grundwasserschutzzonen
@@ -355,36 +351,35 @@ gelten für den Fassungsbereich S1 die Abtretungs- und Übernahmepflicht sowie
 die Eigentumsbeschränkungen gemäss den Bestimmungen des Planungs- und
 Baugesetzes.
 IV. Weitere Schutzmassnahmen
-§ 25
+§ 25 7
 
 1. Schadenwehr
 
-Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Schadenwehr bei drohenden oder eingetretenen Gewässerverschmutzungen.
+1
+Der Gemeinde obliegt die Sorge für die Gewässer vor Ort und die örtliche Hilfeleistung bei drohenden oder eingetretenen Gewässerverschmutzungen.
 2
 Der Regierungsrat regelt im Einzelnen diese Aufgaben und bestimmt, wieweit
 kantonale Amtsstellen oder Organisationen diese Aufgaben erfüllen.
-1
-
 3
-Im Übrigen gilt die Verordnung über die Schadenwehr7 sowie die Vollzugsverordnung zur Verordnung über Massnahmen bei schweren Unglücksfällen und
-Katastrophen.8
+Im Übrigen gilt die Verordnung über den Feuerschutz vom 12. Dezember
+2012 8 sowie das Gesetz über den Bevölkerungsschutz und den Zivilschutz vom
+16. März 2005 9.
 
+6
+
+712.110
 § 26
 
 2. Treibgut bei Stauanlagen und auf Seen
 
+1
 Zur Beseitigung von Treibgut bei Stauanlagen ist der Werksinhaber zuständig,
 bei Seen die Ufergemeinden.
 2
 Bei Stauanlagen trägt der Werksinhaber die Kosten für die Beseitigung, auf
 Seen der Kanton.
-1
-
-6
-
-712.110
-Wird das Treibgut auf Seen durch die Spülung oder Entleerung einer Stauanlage verursacht, so trägt der Werksinhaber die Kosten für dessen Beseitigung.
 3
+Wird das Treibgut auf Seen durch die Spülung oder Entleerung einer Stauanlage verursacht, so trägt der Werksinhaber die Kosten für dessen Beseitigung.
 
 § 27
 
@@ -400,7 +395,7 @@ Lieferanten von wassergefährdenden Flüssigkeiten und Revisionsunternehmen
 sind verpflichtet, die kantonale Gewässerschutzfachstelle über Anlagen mit
 Mängeln und mit abgelaufener Sanierungs- oder Revisionsfrist zu informieren.
 
-§ 28 9
+§ 28 10
 
 4. Erhaltung natürlicher Oberflächengewässer
 
@@ -435,8 +430,14 @@ damit Grundwasservorkommen erhalten bleiben. Wird kein baurechtliches Bewilligun
 
 6. Sicherung angemessener Restwassermengen
 
+1
 Die zuständige kantonale Behörde erstellt das Inventar der bestehenden Wasserentnahmen und den Sanierungsbericht (Art. 82 GSchG).
-2
+
+SRSZ 1.2.2013
+
+7
+
+712.110
 Bei bestehenden Wasserentnahmen aus Fliessgewässern legen die Bezirke die
 Sanierungsfristen und -massnahmen fest (Art. 80, 81 und 83 GSchG). Allfällige
 Entschädigungen tragen Kanton, Bezirke und Gemeinden im Verhältnis ihres
@@ -444,13 +445,8 @@ Anteils am Wasserzins.
 3
 Bei allen neuen Wasserentnahmen legt die zuständige kantonale Behörde eine
 angemessene Restwassermenge fest (Art. 29 ff. GSchG).
-1
+2
 
-SRSZ 1.2.2009
-
-7
-
-712.110
 V. Finanzierung
 § 31
 
@@ -463,8 +459,7 @@ der Regel vom Verursacher zu tragen (Art. 3a, 60a GSchG).
 2. Abgaben
 a) Allgemeines
 
-Die Gemeinden decken die Aufwendungen für die Siedlungsentwässerung
-durch
+Die Gemeinden decken die Aufwendungen für die Siedlungsentwässerung durch
 a) Anschlussgebühren;
 b) Benutzungsgebühren; und
 c) Abgeltungen und Beiträge von Bund und Kanton.
@@ -497,20 +492,21 @@ Zahlungen bei der Erteilung der Baubewilligung vorsehen. Es legt die Fälligkeit
 der Anschlussgebühr in den übrigen Fällen fest.
 1
 
+8
+
+712.110
 § 34
 
 c) Benutzungsgebühren
 
-1
 Die Benutzungsgebühr wird jährlich für die Benutzung der Abwasseranlagen
 erhoben und deckt insbesondere die Aufwendungen für den Betrieb und den
 Unterhalt dieser Anlagen. Sie besteht aus einer konstanten Grundgebühr und
 einer variablen Mengengebühr. Für besondere Fälle kann das Abwasserreglement
 Pauschalgebühren vorsehen.
 
-8
+1
 
-712.110
 Die Grundgebühr bestimmt sich einzeln oder kombiniert nach Wohneinheiten,
 Einwohnergleichwerten, versiegelter Fläche oder der massgebenden Nutzfläche.
 3
@@ -538,7 +534,6 @@ c) besondere Vorteile für den Grundeigentümer.
 3. Abgeltungen und Beiträge
 a) Grundlage
 
-1
 Der Kanton vermittelt den Gemeinden und Zweckverbänden die Abgeltungen
 und Finanzhilfen des Bundes. Er leistet selbst Beiträge von 20 Prozent der anrechenbaren Kosten, sofern und solange der Bund Abgeltungen und Finanzhilfen
 zusichert.
@@ -550,20 +545,27 @@ Umfang beteiligt.
 3
 Für die generelle Planung von Abwasseranlagen leistet er im Rahmen des Voranschlages Beiträge an die Gemeinden und Zweckverbände von 20 Prozent der
 anrechenbaren Kosten.
+1
 
 § 37
 
 b) Beitragsverfahren
 
 Die anrechenbaren Kosten bestimmen sich nach der Gewässerschutzgesetzgebung des Bundes.
-2
-Mit einem beitragsberechtigten Vorhaben darf erst begonnen werden, wenn
-vom Kanton eine Beitragszusicherung erteilt worden ist. In Ausnahmefällen kann
-das zuständige Departement die Bewilligung für einen vorzeitigen Arbeitsbeginn
+1
+
+SRSZ 1.2.2013
+
+9
+
+712.110
+Mit einem beitragsberechtigten Vorhaben darf erst begonnen werden, wenn vom
+Kanton eine Beitragszusicherung erteilt worden ist. In Ausnahmefällen kann das
+zuständige Departement die Bewilligung für einen vorzeitigen Arbeitsbeginn
 erteilen, ohne dass der Beitragsanspruch entfällt.
 3
 Der Regierungsrat regelt die Einzelheiten des Beitragsverfahrens.
-1
+2
 
 § 38
 
@@ -572,26 +574,19 @@ c) Verfall und Rückforderung
 Die Zusicherungen von Beiträgen des Kantons an Abwasseranlagen verfallen
 nach fünf Jahren, sofern innert dieser Frist das Vorhaben nicht ausgeführt und
 die Abrechnung eingereicht wird.
-1
-
-SRSZ 1.2.2009
-
-9
-
-712.110
 2
 Zu Unrecht bezogene Leistungen des Kantons werden zurückgefordert. Dies gilt
 auch, wenn eine Anlage oder Einrichtung zweckentfremdet wird.
 3
 Die Ansprüche des Kantons aus Rückforderung verjähren zehn Jahre nach ihrer
 Entstehung.
+1
 
 VI. Verfahrensbestimmungen
-§ 39 10
+§ 39 11
 
 1. Allgemeines
 
-1
 Das Verfahren für den Erlass von Verfügungen und Entscheiden richtet sich
 nach der Verordnung über die Verwaltungsrechtspflege. Das Baubewilligungsverfahren richtet sich nach den Bestimmungen der Planungs- und Baugesetzgebung.
 2
@@ -601,6 +596,7 @@ Anordnungen mit anderen Behörden und interessierten Stellen.
 Verfügungen und Entscheide der Gemeinden und Bezirke, die sich auf das
 Gewässerschutzgesetz oder dessen Ausführungsrecht stützen, sind der kantonalen Gewässerschutzfachstelle gemäss deren Anordnung gleichzeitig wie den
 Betroffenen mitzuteilen.
+1
 
 § 40
 
@@ -615,9 +611,13 @@ dessen Ausführungsrecht stützen, die Rechtsmittel des kantonalen Rechts ergrei
 1
 Zur Sicherstellung der Erfüllung der an eine Bewilligung geknüpften Bedingungen und Auflagen kann die zuständige Behörde eine angemessene Sicherheit
 (Abschluss einer Versicherung, Solidarbürgschaft, Kaution usw.) verlangen.
-2
+
+10
+
+712.110
 Zudem steht dem Gemeinwesen für alle Forderungen, die sich auf die Gewässerschutzgesetzgebung des Bundes und des Kantons sowie das Abwasserreglement der Gemeinde stützen und für die der Grundeigentümer haftet, ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes
 zum schweizerischen Zivilgesetzbuch zu.
+2
 
 § 42
 
@@ -629,9 +629,6 @@ Enteignungs- und Schätzungsverfahren.
 Der Regierungsrat kann Zweckverbänden und anderen öffentlich- oder privatrechtlichen Körperschaften für Massnahmen des Gewässerschutzes das Enteignungsrecht erteilen.
 1
 
-10
-
-712.110
 § 43
 
 5. Zutrittsrecht und Auskunftspflicht
@@ -667,39 +664,39 @@ haftet für den dadurch entstehenden Schaden.
 Aufwendungen für Massnahmen zum Schutze der Gewässer werden durch den
 Verursacher getragen.
 
-§ 46 11
+§ 46 12
 
 8. Ersatzvornahme
 
-1
 Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie
 durchgeführt wird, zu Gunsten des Gemeinwesens ein gesetzliches Grundpfandrecht gemäss den Bestimmungen des Einführungsgesetzes zum schweizerischen
 Zivilgesetzbuch.
-2
+
+1
+
+SRSZ 1.2.2013
+
+11
+
+712.110
 Vernachlässigt ein Gemeinwesen die ihm auferlegten Verpflichtungen, verfügt
-oder erlässt das zuständige Departement nach erfolgloser Mahnung und gleichzeitiger Androhung der Ersatzvornahme die notwendigen Massnahmen. Die
-Kosten trägt das säumige Gemeinwesen.
+oder erlässt das zuständige Departement nach erfolgloser Mahnung und gleichzeitiger Androhung der Ersatzvornahme die notwendigen Massnahmen. Die Kosten trägt das säumige Gemeinwesen.
 3
 Gegen die Anordnung einer Ersatzvornahme durch das zuständige Departement
 kann das betroffene Gemeinwesen nach den Vorschriften der Verordnung über
 die Verwaltungsrechtspflege Beschwerde an den Regierungsrat erheben.
+2
 
 VII. Straf-, Übergangs- und Schlussbestimmungen
+
 § 47
 
 1. Strafbestimmungen
 a) Strafbare Widerhandlungen
 
 Mit Haft oder Busse bis zu Fr. 20 000.-- wird bestraft,
-a) wer bei privaten Abwasseranlagen den Schlamm nicht periodisch fachgerecht entsorgt (§ 18);
-
-1
-
-SRSZ 1.2.2009
-
-11
-
-712.110
+a) wer bei privaten Abwasseranlagen den Schlamm nicht periodisch fachgerecht
+entsorgt (§ 18);
 b) wer Klärschlamm ohne Bewilligung ein- oder ausführt (§ 19);
 c) wer Anlagen mit wassergefährdenden Flüssigkeiten ohne gültiges Dokument,
 mit abgelaufener Sanierungs- oder Revisionsfrist oder mit offensichtlichen
@@ -709,10 +706,13 @@ e) den zuständigen Behörden oder den mit Kontrollen beauftragten Stellen den
 Zutritt verweigert oder falsche Auskünfte erteilt (§ 43).
 2
 Vorbehalten bleiben die Strafbestimmungen des Bundesrechts.
+1
+
 § 48
 
 b) Mitteilungspflicht
 
+1
 Alle Polizeirapporte sowie die Verfügungen und Urteile der Strafbehörden, die
 sich auf das Gewässerschutzgesetz oder dessen Ausführungsrecht stützen, sind
 der kantonalen Gewässerschutzfachstelle und dem betreffenden Gemeinwesen
@@ -720,7 +720,6 @@ mitzuteilen.
 2
 Die kantonale Gewässerschutzfachstelle kann im Strafverfahren Parteirechte
 ausüben.
-1
 
 § 49
 
@@ -728,28 +727,31 @@ ausüben.
 a) Generelles Kanalisationsprojekt (GKP)
 
 Bis zur Genehmigung des generellen Entwässerungsplanes bleiben für die Gemeinden das generelle Kanalisationsprojekt (GKP) und der kantonale Sanierungsplan, die beim Inkrafttreten dieser Verordnung gültig sind, in Rechtskraft.
+12
+
+712.110
 § 50
 
 b) Beiträge an Gewässerschutzmassnahmen
 
+1
 Beim Inkrafttreten dieser Verordnung bestehende Beitragszusicherungen für
 Abwasseranlagen fallen dahin, wenn die entsprechenden Vorhaben bis zum
 1. Januar 2003 nicht ausgeführt und die Abrechnungen nicht eingereicht werden.
 2
 Vorbehalten bleiben abweichende Befristungen im Einzelfall.
-1
 
 § 51
 
 c) Grundwasserschutzzonen
 
-1
 Für die von öffentlichen Wasserversorgungen genutzten Grundwasserpumpwerke und Quellfassungen sind die Schutzzonen mit den zugehörigen Vorschriften
 bis 1. Januar 2002 öffentlich aufzulegen.
 2
 Für bestehende Trinkwasserfassungen, die mehr als fünf angeschlossenen
 Haushaltungen oder der Öffentlichkeit zugängliche Gebäude wie Restaurants
 usw. versorgen, sind die Grundwasserschutzzonen mit den zugehörigen Vorschriften bis spätestens 1. Januar 2003 öffentlich aufzulegen.
+1
 
 § 52
 
@@ -757,9 +759,6 @@ d) Anpassung kommunaler Erlasse
 
 Abwasserreglemente, die Bestimmungen dieser Verordnung, insbesondere dem
 Verursacherprinzip, widersprechen, sind innert drei Jahren seit Inkrafttreten
-12
-
-712.110
 dieser Verordnung anzupassen. Bis dahin gehen Gemeindevorschriften, welche
 dieser Verordnung widersprechen, vor.
 § 53
@@ -767,10 +766,10 @@ dieser Verordnung widersprechen, vor.
 3. Aufhebung und Änderung von Erlassen
 
 Mit dem Inkrafttreten dieser Verordnung wird die Kantonale Vollzugsverordnung
-zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 197312
+zum Bundesgesetz über den Schutz der Gewässer vom 24. Oktober 1973 13
 aufgehoben.
 2
-Das Wasserrechtsgesetz13 wird wie folgt geändert:
+Das Wasserrechtsgesetz 14 wird wie folgt geändert:
 1
 
 § 9 Abs. 3
@@ -786,9 +785,16 @@ Konzession Einsprache erhoben werden.
 Behörden und Amtsstellen des Kantons, der Bezirke und Gemeinden sorgen
 dafür, dass öffentliche und private Gewässer als Lebensräume für einheimische
 Tier- und Pflanzenarten sowie als Landschaftselemente erhalten und wenn möglich verbessert werden.
-2
+SRSZ 1.2.2013
+
+13
+
+712.110
+
 Kanton und Bezirke unterstützen und fördern Massnahmen, die der Revitalisierung eines Fliessgewässers dienen oder einen naturnahen Hochwasserschutz
 darstellen.
+2
+
 § 56 Abs. 1
 Muss zur Ausführung von Verbauungs-, Renaturierungs- oder Unterhaltsarbeiten
 an Gewässern privater Grund und Boden vorübergehend oder dauernd in Anspruch genommen werden, so kann der Bezirksrat die Enteignung verfügen.
@@ -805,47 +811,47 @@ Der bisherige Absatz wird zu Absatz 2.
 1
 Diese Verordnung wird dem fakultativen Referendum gemäss § 31 Abs. 1 der
 Kantonsverfassung unterstellt.
-
-SRSZ 1.2.2009
-
-13
-
-712.110
+2
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.14
-2
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. 15
 
 1
+
 GS 19-580 mit Änderungen vom 28. März 2007 (Umsetzung NFA, GS 21-115h), vom 19.
-September 2007 (PBG, GS 21-146c) und vom 24. Oktober 2007 (VRP, GS 21-148i).
+September 2007 (PBG, GS 21-146c), vom 24. Oktober 2007 (VRP, GS 21-148i) und vom 12.
+Dezember 2012 (Verordnung über den Feuerschutz, GS 23-61d).
 2
 SR 814.20.
 3
 SRSZ 100.000.
 4
+
 Abs. 2 in der Fassung vom 28. März 2007.
-5
 SRSZ 210.100.
 6
 SRSZ 400.100.
 7
-SRSZ 530.110.
+Überschrift, Abs. 1, 3 in der Fassung vom 12. Dezember 2012.
 8
-SRSZ 513.111.
+SRSZ 530.110.
 9
-Abs. 3 in der Fassung vom 19. September 2007.
+SRSZ 512.100.
 10
-Abs. 1 in der Fassung vom 19. September 2007.
+Abs. 3 in der Fassung vom 19. September 2007.
 11
-Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
+Abs. 1 in der Fassung vom 19. September 2007.
 12
-GS 16-347.
+Abs. 3 Satz 2 aufgehoben am 24. Oktober 2007.
 13
-SRSZ 451.100.
+GS 16-347.
 14
+SRSZ 451.100.
+15
 1. Januar 2001 (Abl 2000 1900). Änderungen vom 28. März 2007 sind am 1. Januar 2008
-(Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314) und vom 24.
-Oktober 2007 am 1. Januar 2009 (Abl 2008 2697) in Kraft getreten.
+(Abl 2007 2398), vom 19. September 2007 am 1. Juli 2008 (Abl 2008 1314), vom 24. Oktober
+2007 am 1. Januar 2009 (Abl 2008 2697) und vom 12. Dezember 2012 am 1. Januar 2013 (Abl
+2013 813) in Kraft getreten.
+5
 
 14
