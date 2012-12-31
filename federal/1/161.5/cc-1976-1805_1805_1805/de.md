@@ -4,8 +4,8 @@ sr: "161.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805"
 title: "Bundesgesetz vom 19. Dezember 1975 über die politischen Rechte der Auslandschweizer"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1805_1805_1805-20100101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1805_1805_1805/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1805_1805_1805-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz
 
 161.5
 
-vom 19. Dezember 1975 (Stand am 1. Januar 2010)
+vom 19. Dezember 1975 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 40 der Bundesverfassung1,2
@@ -53,26 +53,26 @@ SR 101
 2
 Fassung gemäss Ziff. I 1 des BG vom 20. März 2009 zur Schaffung der Grundlagen für
 die Unterstützung der Schweizer im Ausland, in Kraft seit 1. Jan. 2010
-(AS 2009 5685 5687; BBl 2008 3551).
+(AS 2009 5685; BBl 2008 3551).
 3
 BBl 1975 I 1285
 4
 Fassung gemäss Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Juli 1992
-(AS 1991 2388 2390; BBl 1990 III 445).
+(AS 1991 2388; BBl 1990 III 445).
 5
 SR 161.1
 6
 Zweiter Satz eingefügt durch Ziff. II des BG vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3193 3199; BBl 2001 6401).
+(AS 2002 3193; BBl 2001 6401).
 7
 Fassung gemäss Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Juli 1992
-(AS 1991 2388 2390; BBl 1990 III 445).
+(AS 1991 2388; BBl 1990 III 445).
 8
 SR 101
 9
 Fassung gemäss Ziff. I 1 des BG vom 20. März 2009 zur Schaffung der Grundlagen für
 die Unterstützung der Schweizer im Ausland, in Kraft seit 1. Jan. 2010
-(AS 2009 5685 5687; BBl 2008 3551).
+(AS 2009 5685; BBl 2008 3551).
 
 1
 
@@ -80,19 +80,21 @@ die Unterstützung der Schweizer im Ausland, in Kraft seit 1. Jan. 2010
 
 Politische Rechte
 
-Art. 4
+Art. 410
 
-Ausschluss
+Ausschluss vom Stimmrecht
 
-Vom Stimmrecht in eidgenössischen Angelegenheiten ist ausgeschlossen:
+Als vom Stimmrecht ausgeschlossene Entmündigte im Sinne von Artikel 136
+Absatz 1 der Bundesverfassung gelten Personen:
 a.
 
-wer nach schweizerischem Recht wegen Geisteskrankheit oder Geistesschwäche (Art. 369 ZGB10) entmündigt ist;
+die nach schweizerischem Recht wegen dauernder Urteilsunfähigkeit unter
+umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden;
 
 b.
 
-wer aus den gleichen Gründen im Ausland entmündigt wurde, sofern die
-Entmündigung auch nach schweizerischem Recht hätte ausgesprochen werden können.
+für die nach ausländischem Recht wegen dauernder Urteilsunfähigkeit eine
+Massnahme des Erwachsenenschutzes besteht, welche die Handlungsfähigkeit entfallen lässt.
 
 Art. 511
 
@@ -142,19 +144,19 @@ b.
 die Daten regelmässig elektronisch an ein zentral geführtes Stimmregister für
 Auslandschweizer weitergegeben werden.
 
-SR 210
+Fassung gemäss Anhang Ziff. 4 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 Fassung gemäss Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Juli 1992
-(AS 1991 2388 2390; BBl 1990 III 445).
+(AS 1991 2388; BBl 1990 III 445).
 Aufgehoben durch Ziff. I 2 des BG vom 23. März 2007 betreffend die Änderung der
 Bundesgesetzgebung über die politischen Rechte, mit Wirkung seit 1. Jan. 2008
-(AS 2007 4635 4637; BBl 2006 5261).
+(AS 2007 4635; BBl 2006 5261).
 Eingefügt durch Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Juli 1992
-(AS 1991 2388 2390; BBl 1990 III 445).
+(AS 1991 2388; BBl 1990 III 445).
 Eingefügt durch Ziff. I 2 des BG vom 23. März 2007 betreffend die Änderung der
 Bundesgesetzgebung über die politischen Rechte, in Kraft seit 1. Jan. 2008
-(AS 2007 4635 4637; BBl 2006 5261).
+(AS 2007 4635; BBl 2006 5261).
 
-Auslandschweizer – BG
+Auslandschweizer. BG
 
 Art. 6
 
@@ -162,7 +164,8 @@ Art. 6
 
 Beschwerden
 
-Auf Beschwerden gegen Verfügungen der letzten kantonalen Instanz oder der Bundeskanzlei sind die allgemeinen Bestimmungen über die Bundesrechtspflege
+Auf Beschwerden gegen Verfügungen der letzten kantonalen Instanz oder der
+Bundeskanzlei sind die allgemeinen Bestimmungen über die Bundesrechtspflege
 anwendbar.
 Art. 7
 
@@ -205,10 +208,9 @@ Ausführung
 
 und der Nachweis des Wohnsitzes im Ausland auf andere Weise erbracht werden
 kann.
-3 Die
+3 Die kantonalen Ausführungsbestimmungen bedürfen zu ihrer Gültigkeit der Ge-
 
-kantonalen Ausführungsbestimmungen bedürfen zu ihrer Gültigkeit der
-Genehmigung des Bundes.16
+nehmigung des Bundes.16
 
 15
 
@@ -216,10 +218,10 @@ Genehmigung des Bundes.16
 
 Eingefügt durch Ziff. I 1 des BG vom 20. März 2009 zur Schaffung der Grundlagen für
 die Unterstützung der Schweizer im Ausland, in Kraft seit 1. Jan. 2010
-(AS 2009 5685 5687; BBl 2008 3551).
+(AS 2009 5685; BBl 2008 3551).
 Aufgehoben durch Ziff. I des BG vom 9. Okt. 1987 (AS 1988 353; BBl 1987 II 838,
 III 89). Fassung gemäss Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Juli 1992
-(AS 1991 2388 2390; BBl 1990 III 445).
+(AS 1991 2388; BBl 1990 III 445).
 
 3
 
@@ -239,4 +241,4 @@ Datum des Inkrafttretens: 1. Januar 197717
 
 4
 
-BRB vom 25. Aug. 1976 (AS 1976 1808)
+BRB vom 25. Aug. 1976
