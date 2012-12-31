@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/271"
 title: "Verordnung vom 9. April 2008 über die Beglaubigung des nichtpräferenziellen Ursprungs von Waren (VUB)"
 short: "VUB"
 lang: "de"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20080501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-271-20080501-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-271-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Ursprungs von Waren
 946.31
 
 (VUB)
-vom 9. April 2008 (Stand am 1. Mai 2008)
+vom 9. April 2008 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 2, 4 Absatz 1, 5 und 7 Absatz 5 des Bundesgesetzes
@@ -47,8 +47,7 @@ Begriffe
 Im Sinne dieser Verordnung gelten als:
 a.
 
-Herstellen: jede Be- oder Verarbeitung einer Ware einschliesslich des
-Zusammenbaus oder spezifischer Vorgänge;
+Herstellen: jede Be- oder Verarbeitung einer Ware einschliesslich des Zusammenbaus oder spezifischer Vorgänge;
 
 b.
 
@@ -57,8 +56,7 @@ Herstellungsvorgang verwendet werden soll;
 
 c.
 
-Vormaterialien: die bei der Herstellung eines Erzeugnisses verwendeten
-Zutaten, Rohstoffe, Komponenten oder Teile;
+Vormaterialien: die bei der Herstellung eines Erzeugnisses verwendeten Zutaten, Rohstoffe, Komponenten oder Teile;
 
 d.
 
@@ -66,13 +64,12 @@ Waren: sowohl Erzeugnisse als auch Vormaterialien;
 
 AS 2008 1833
 1
-2
-3
-4
-
 SR 946.201
+2
 SR 0.632.20 Anhang 1A.11
+3
 SR 0.631.121.1
+4
 Fassung gemäss Protokoll vom 26. Juni 1999 zur Änderung des Übereinkommens;
 SR 0.631.21
 
@@ -131,6 +128,12 @@ Andere Bescheinigungen im Ursprungsbereich
 
 Die Beglaubigungsstellen können nachweisbare Sachverhalte im Ursprungsbereich
 bescheinigen, insbesondere:
+
+5
+6
+
+2
+
 a.
 
 Be- oder Verarbeitungen, die im Inland an Waren durchgeführt worden sind,
@@ -140,7 +143,14 @@ b.
 
 den Versand von Waren.
 
+SR 0.632.20 Anhang 1A.9
+SR 0.632.11
+
+Beglaubigung des nichtpräferenziellen Ursprungs von Waren. V
+
 Art. 5
+
+946.31
 
 Ursprungsdeklaration
 
@@ -150,27 +160,15 @@ Ursprungsdeklaration dient zum Nachweis des schweizerischen Ursprungs
 einer Ware. Sie kann von Lieferanten mit Wohnsitz oder Sitz im Inland auf der
 Handelsrechnung oder einem anderen Handelsdokument angebracht werden.
 
-5
-6
-
-2
-
-SR 0.632.20 Anhang 1A.9
-SR 0.632.11
-
-Beglaubigung des nichtpräferenziellen Ursprungs von Waren. V
-
-946.31
-
 2 Sie gilt ausschliesslich als Vordokument im Inland.
 
 Art. 6
 
 Beglaubigungsstellen
 
-1 Das Eidgenössische Volkswirtschaftsdepartement (EVD) bezeichnet die Beglaubi-
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)7
 
-gungsstellen und deren Zuständigkeitsgebiet.
+bezeichnet die Beglaubigungsstellen und deren Zuständigkeitsgebiet.
 2 Die Beglaubigungsstellen stellen Ursprungsbeglaubigungen aus für Personen und
 
 Unternehmungen, die:
@@ -205,7 +203,7 @@ Ursprungsauskünfte
 
 Die Zollverwaltung erteilt auf schriftliche Anfrage schriftliche Auskunft über den
 nichtpräferenziellen Ursprung von Waren; Artikel 20 Absätze 2–5 des Zollgesetzes
-vom 18. März 20057 (ZG) ist anwendbar.
+vom 18. März 20058 (ZG) ist anwendbar.
 Art. 8
 
 Gebühren
@@ -215,28 +213,31 @@ Gebühren
 beglaubigungen sowie für andere Dienstleistungen im Rahmen dieser Verordnung.
 2 Die Gebührentarife der Beglaubigungsstellen bedürfen der Genehmigung durch
 
-das EVD.
-3 Die Zollverwaltung erhebt Gebühren nach der Verordnung vom 4. April 20078
+das WBF.
+3 Die Zollverwaltung erhebt Gebühren nach der Verordnung vom 4. April 20079
 
 über die Gebühren der Zollverwaltung.
-4 Im
-
-Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung
-vom 8. September 20049.
 
 7
+
 8
 9
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 SR 631.0
 SR 631.035
-SR 172.041.1
 
 3
 
 946.31
 
 Aussenhandel
+
+4 Im
+
+Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung
+vom 8. September 200410.
 
 2. Abschnitt: Ursprungskriterien
 Art. 9
@@ -301,29 +302,32 @@ Ausreichende Be- oder Verarbeitung
 
 1 Ein Erzeugnis gilt als ausreichend be- oder verarbeitet, wenn:
 
-4
-
 a.
+
+10
+
+4
 
 der Wert aller zu seiner Herstellung verwendeten Vormaterialien ausländischen Ursprungs 50 Prozent seines Ab-Werk-Preises nicht übersteigt;
 
+SR 172.041.1
+
+Beglaubigung des nichtpräferenziellen Ursprungs von Waren. V
+
+946.31
+
 b.
 
-es aufgrund der Be- oder Verarbeitung in einer anderen Nummer des
-Harmonisierten Systems einzureihen ist als die zu seiner Herstellung verwendeten Erzeugnisse ausländischen Ursprungs; oder
+es aufgrund der Be- oder Verarbeitung in einer anderen Nummer des Harmonisierten Systems einzureihen ist als die zu seiner Herstellung verwendeten Erzeugnisse ausländischen Ursprungs; oder
 
 c.
 
 allfällige spezifische ursprungsverleihende Be- oder Verarbeitungen nach
 Absatz 2 vorgenommen worden sind.
 
-Beglaubigung des nichtpräferenziellen Ursprungs von Waren. V
-
-946.31
-
 2 Das
 
-EVD kann für bestimmte Erzeugnisse spezifische ursprungsverleihende
+WBF kann für bestimmte Erzeugnisse spezifische ursprungsverleihende
 Be- oder Verarbeitungen festlegen. Es kann für einzelne dieser Erzeugnisse die
 Anwendbarkeit von Absatz 1 Buchstaben a und b ausschliessen.
 
@@ -362,20 +366,22 @@ c.
 
 einfache Verpackungsarbeiten, namentlich:
 1. das Auswechseln von Umschliessungen, das Aufteilen oder Zusammenstellen von Packstücken,
-2. das einfache Abfüllen in Flaschen, Fläschchen, Säcke, Etuis, Schachteln, das Befestigen auf Brettchen, das Vakuumverpacken und das
-Umhüllen in kontrollierter Atmosphäre;
+2. das einfache Abfüllen in Flaschen, Fläschchen, Säcke, Etuis, Schachteln, das Befestigen auf Brettchen, das Vakuumverpacken und das Umhüllen in kontrollierter Atmosphäre;
 
 d.
 
-das Anbringen von Warenmarken, Etiketten oder anderen gleichartigen
-Unterscheidungszeichen auf den Erzeugnissen selbst oder auf ihren
-Umschliessungen;
+das Anbringen von Warenmarken, Etiketten oder anderen gleichartigen Unterscheidungszeichen auf den Erzeugnissen selbst oder auf ihren Umschliessungen;
 
 e.
 
 einfaches Mischen von Erzeugnissen, auch verschiedener Arten, wenn ein
 oder mehrere Bestandteile der Mischung nicht die Voraussetzungen erfüllen,
 um als Ursprungserzeugnisse zu gelten;
+5
+
+946.31
+
+Aussenhandel
 
 f.
 
@@ -385,17 +391,13 @@ g.
 
 das Zusammentreffen zweier oder mehrerer Behandlungen nach den Buchstaben a–f;
 
-5
-
-946.31
 h.
-
-Art. 14
-
-Aussenhandel
 
 das Schlachten von Tieren und das Zerkleinern (Zerlegen, Schnetzeln und
 Hacken) von Fleisch.
+
+Art. 14
+
 Für die Ursprungsbestimmung massgebende Einheit
 
 1 Ein aus Teilen bestehendes Erzeugnis gilt als Einheit, wenn es in einer einzigen
@@ -493,7 +495,7 @@ Beglaubigungsstelle in Papierform oder elektronisch einzureichen.
 
 verwaltung die erforderlichen Auskünfte erteilen, Einsicht in die Unterlagen und
 Zutritt zu den Betriebsräumen gewähren.
-3 Das EVD regelt:
+3 Das WBF regelt:
 
 a.
 
@@ -510,7 +512,7 @@ Vereinbarungen über die Vereinfachung des Verfahrens
 
 1 Die Beglaubigungsstellen können mit Personen und Unternehmungen die Verein-
 
-fachung des Verfahrens für die Ausstellung von Ursprungsbeglaubigungen vereinbaren. Das EVD regelt die Einzelheiten.
+fachung des Verfahrens für die Ausstellung von Ursprungsbeglaubigungen vereinbaren. Das WBF regelt die Einzelheiten.
 2 Die Vereinbarungen über die Vereinfachung des Verfahrens bedürfen der Geneh-
 
 migung durch die Zollverwaltung.
@@ -521,11 +523,9 @@ Elektronisches Beglaubigungsverfahren
 1 Die Beglaubigungsstellen können die elektronische Ausstellung von Ursprungs-
 
 beglaubigungen vorsehen.
-2 Das
+2 Das Verfahren muss den ordnungsgemässen Ablauf und die Datensicherheit ge-
 
-Verfahren muss den ordnungsgemässen Ablauf und die Datensicherheit
-gewährleisten.
-
+währleisten.
 3 Die Beglaubigungsstellen schliessen mit Personen und Unternehmungen, die zum
 
 elektronischen Beglaubigungsverfahren zugelassen werden, eine Vereinbarung nach
@@ -550,8 +550,8 @@ Verordnung verletzt worden sind, so erstattet die Beglaubigungsstelle der Zollve
 
 3 Die Organe, Angestellten und Beauftragten der Beglaubigungsstelle unterstehen
 
-dem Verantwortlichkeitsgesetz vom 14. März 195810 und der Schweigepflicht nach
-Artikel 320 des Strafgesetzbuchs11.
+dem Verantwortlichkeitsgesetz vom 14. März 195811 und der Schweigepflicht nach
+Artikel 320 des Strafgesetzbuchs12.
 Art. 23
 
 Nachprüfungen durch die Beglaubigungsstelle und
@@ -576,13 +576,13 @@ im öffentlichen Beschaffungswesen
 Ware ein Zuschlagskriterium, so stellt die Beglaubigungsstelle die erforderlichen
 Ursprungszeugnisse und Ursprungsbescheinigungen aus. Diese sind mit einem
 entsprechenden Vermerk zu versehen und gelten nur für die Angebotseingabe.
-2 Das EVD regelt das Verfahren.
+2 Das WBF regelt das Verfahren.
 
 Art. 25
 
 Anbringen von Ursprungsdeklarationen
 
-1 Das EVD regelt Form und Inhalt der Ursprungsdeklarationen.
+1 Das WBF regelt Form und Inhalt der Ursprungsdeklarationen.
 2 Die Artikel 19 Absatz 2, 22 Absätze 2 und 3 sowie 23 gelten sinngemäss für Liefe-
 
 ranten, die Ursprungsdeklarationen anbringen.
@@ -594,11 +594,9 @@ Aufbewahrungspflicht
 
 von Ursprungsdeklarationen und deren Belege während mindestens fünf Jahren
 aufbewahren.
-2 Die Beglaubigungsstellen müssen die Beglaubigungsgesuche während mindestens
 
-fünf Jahren aufbewahren.
-10
 11
+12
 
 8
 
@@ -609,9 +607,12 @@ Beglaubigung des nichtpräferenziellen Ursprungs von Waren. V
 
 946.31
 
+2 Die Beglaubigungsstellen müssen die Beglaubigungsgesuche während mindestens
+
+fünf Jahren aufbewahren.
 3 Für die Aufbewahrungsform sowie für organisatorische Massnahmen und Sicher-
 
-heitsmassnahmen gelten die Artikel 97 und 98 der Zollverordnung vom 1. November 200612.
+heitsmassnahmen gelten die Artikel 97 und 98 der Zollverordnung vom 1. November 200613.
 
 4. Abschnitt: Aufsicht und Kontrollen
 Art. 27
@@ -626,12 +627,10 @@ Rückruf und Widerruf von Ursprungsbeglaubigungen
 1 Hat eine Beglaubigungsstelle eine Ursprungsbeglaubigung zu Unrecht ausgestellt,
 
 so ordnet sie deren Rückruf an.
-2 Bleibt
+2 Bleibt der Rückruf erfolglos oder befindet sich die zu Unrecht ausgestellte Ur-
 
-der Rückruf erfolglos oder befindet sich die zu Unrecht ausgestellte
-Ursprungsbeglaubigung nicht mehr im Inland, so verfügt die Zollverwaltung ihren
+sprungsbeglaubigung nicht mehr im Inland, so verfügt die Zollverwaltung ihren
 Widerruf.
-
 3 Ist der Widerruf rechtskräftig, so kann die Zollverwaltung diesen auch der Waren-
 
 empfängerin und den zuständigen Behörden des Empfängerlandes mitteilen.
@@ -665,9 +664,9 @@ eingestellt.
 
 eine Beglaubigungsstelle wiederholt unrichtige Ursprungsbeglaubigungen
 ausgestellt oder in anderer Form dieser Verordnung zuwidergehandelt, so kann ihr
-das EVD die Beglaubigungsbefugnis entziehen.
+das WBF die Beglaubigungsbefugnis entziehen.
 
-12
+13
 
 SR 631.01
 
@@ -738,9 +737,9 @@ direktion, der Abteilung Strafsachen der Oberzolldirektion sowie der Sektion Unt
 bekannt.
 3 Die Datenbekanntgabe an inländische und ausländische Behörden durch die Zoll-
 
-verwaltung richtet sich nach den Artikeln 112 und 113 ZG13.
+verwaltung richtet sich nach den Artikeln 112 und 113 ZG14.
 
-13
+14
 
 10
 
@@ -763,7 +762,7 @@ Art. 35
 Datenschutz bei der Zollverwaltung und Datenbekanntgabe
 an die Beglaubigungsstellen
 
-1 Für den Datenschutz gelten die Artikel 110–113 ZG14 sinngemäss.
+1 Für den Datenschutz gelten die Artikel 110–113 ZG15 sinngemäss.
 2 Die Zollverwaltung kann zur Erfüllung ihrer Aufgaben Daten aus Informations-
 
 systemen der Beglaubigungsstellen bearbeiten. Sie kann diesen im Rahmen von
@@ -783,7 +782,7 @@ inländischen Ursprungsbeglaubigungen bestätigen.
 
 kann ausländische Behörden um Amtshilfe im Bereich der Ursprungsbeglaubigung ersuchen.
 
-4 Artikel 115 Absätze 2–4 ZG15 gilt sinngemäss.
+4 Artikel 115 Absätze 2–4 ZG16 gilt sinngemäss.
 5 Die betroffene Beglaubigungsstelle kann von der Zollverwaltung für die Nach-
 
 prüfung beigezogen werden. Sie übergibt ihr die Beweismittel.
@@ -795,11 +794,11 @@ Nachprüfung von Ursprungsdeklarationen
 
 Unternehmungen mit Wohnsitz oder Sitz in einem anderen Zuständigkeitsgebiet
 ausgestellt worden sind und als Vordokument für die Ausstellung eines Ursprungszeugnisses oder einer Ursprungsbescheinigung dienen, von der zuständigen Beglaubigungsstelle oder der Zollverwaltung nachprüfen lassen.
-2 Artikel 115 Absätze 2–4 ZG16 gilt sinngemäss.
+2 Artikel 115 Absätze 2–4 ZG17 gilt sinngemäss.
 
-14
 15
 16
+17
 
 SR 631.0
 SR 631.0
@@ -816,7 +815,7 @@ Art. 38
 1 Verfügungen im Geltungsbereich dieser Verordnung werden von der Zollverwal-
 
 tung erlassen.
-2 Der Rechtsschutz richtet sich nach Artikel 116 ZG17.
+2 Der Rechtsschutz richtet sich nach Artikel 116 ZG18.
 
 7. Abschnitt: Strafbestimmungen
 Art. 39
@@ -854,13 +853,13 @@ ausstellen
 1 Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer in der
 
 Absicht, jemanden am Vermögen oder an anderen Rechten zu schädigen oder sich
-oder einer anderen Person einen unrechtmässigen Vorteil zu verschaffen, den
-Ursprung, den Wert oder den Preis einer Ware in einer Ursprungsdeklaration unrichtig angibt.
+oder einer anderen Person einen unrechtmässigen Vorteil zu verschaffen, den Ursprung, den Wert oder den Preis einer Ware in einer Ursprungsdeklaration unrichtig
+angibt.
 2 Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse bis 20 000
 
 Franken.
 
-17
+18
 
 12
 
@@ -983,14 +982,14 @@ bei einer nicht zuständigen Beglaubigungsstelle eine Ursprungsbeglaubigung ersc
 Franken.
 3 Vorbehalten bleibt die Überweisung an ein Strafgericht nach Artikel 285 oder 286
 
-des Strafgesetzbuchs18.
+des Strafgesetzbuchs19.
 Art. 46
 
 Strafverfolgung
 
 1 Widerhandlungen werden nach dieser Verordnung und nach dem Bundesgesetz
 
-vom 22. März 197419 über das Verwaltungsstrafrecht verfolgt und beurteilt.
+vom 22. März 197420 über das Verwaltungsstrafrecht verfolgt und beurteilt.
 2 Verfolgende und urteilende Behörde ist die Zollverwaltung.
 3 Sie kann für die Untersuchung die Beglaubigungsstellen beiziehen.
 
@@ -1001,8 +1000,8 @@ Verfolgungsverjährung
 Die Verfolgungsverjährung richtet sich nach Artikel 7 Absatz 3 des Bundesgesetzes
 vom 25. Juni 1982 über aussenwirtschaftliche Massnahmen.
 
-18
 19
+20
 
 14
 
@@ -1023,7 +1022,7 @@ Art. 49
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 4. Juli 198420 über die Ursprungsbeglaubigung wird aufgehoben.
+Die Verordnung vom 4. Juli 198421 über die Ursprungsbeglaubigung wird aufgehoben.
 Art. 50
 
 Änderung bisherigen Rechts
@@ -1034,7 +1033,7 @@ Art. 51
 Übergangsbestimmung
 
 Vereinbarungen nach Artikel 20, die aufgrund von Artikel 12a der Verordnung vom
-4. Juli 198421 über die Ursprungsbeglaubigung abgeschlossen worden sind, behalten
+4. Juli 198422 über die Ursprungsbeglaubigung abgeschlossen worden sind, behalten
 ihre Gültigkeit.
 Art. 52
 
@@ -1042,8 +1041,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2008 in Kraft.
 
-20
 21
+22
 
 [AS 1984 913, 1987 2675, 1993 2429, 2000 187 Art. 21 Ziff. 20, 2006 2995 Anhang 4
 Ziff. II 16 4705 Ziff. II 110]
@@ -1060,36 +1059,10 @@ Anhang
 (Art. 50)
 
 Änderung bisherigen Rechts
-Die nachstehenden Verordnungen werden wie folgt geändert:
+…23
 
-1. Verordnung vom 5. Dezember 198822 über die Statistik des
-Aussenhandels
-Art. 10 Abs. 2 Bst. a
-...
-
-2. Verordnung vom 28. Mai 199723 über die Ausstellung von
-Ursprungsnachweisen
-Ingress
-...
-
-3. Verordnung vom 25. Oktober 200624 über die Schweizerische
-Exportrisikoversicherung
-Art. 3 Abs. 1
-...
-
-4. Verordnung vom 17. April 199625 über die Ursprungsregeln
-für Zollpräferenzen zugunsten der Entwicklungsländer
-Ingress
-...
-
-22
 23
-24
-25
 
 16
 
-SR 632.14. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 632.411.3. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 946.101. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 946.39. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2008 1833 konsultiert werden.

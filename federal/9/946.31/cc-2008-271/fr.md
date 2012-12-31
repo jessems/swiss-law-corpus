@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/271"
 title: "Ordonnance du 9 avril 2008 sur l'attestation de l'origine non préférentielle des marchandises (OOr)"
 short: "OOr"
 lang: "fr"
-version: "2008-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20080501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-271-20080501-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/271/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-271-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des marchandises
 946.31
 
 (OOr)
-du 9 avril 2008 (Etat le 1er mai 2008)
+du 9 avril 2008 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 3, al. 2, 4, al. 1, 5 et 7, al. 5, de la loi fédérale du 25 juin 1982
@@ -88,13 +88,13 @@ e.
 
 valeur en douane: la valeur déterminée conformément à l’Accord du 15 avril
 1994 sur la mise en œuvre de l’art. VII de l’Accord général sur les tarifs
-douaniers et le commerce de 1994 (Accord OMC sur l’évaluation en
-douane)5;
+douaniers et le commerce de 1994 (Accord OMC sur l’évaluation en douane)5;
 
 f.
 
 prix départ usine: le prix payé pour la marchandise au départ de l’usine,
-déduction faite de toutes les taxes intérieures qui peuvent être restituées lorsque le produit est exporté;
+déduction faite de toutes les taxes intérieures qui peuvent être restituées
+lorsque le produit est exporté;
 
 g.
 
@@ -171,15 +171,15 @@ Art. 6
 
 Bureaux de l’origine
 
-1 Le Département fédéral de l’économie (DFE) désigne les bureaux de l’origine et
+1 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)7
 
-fixe leur zone de compétence.
+désigne les bureaux de l’origine et fixe leur zone de compétence.
 2 Les bureaux de l’origine délivrent des preuves documentaires aux personnes et aux
 
 entreprises:
 a.
 
-qui produisent des marchandises ou en font le commerce, et
+qui produisent des marchandises ou en font le commerce; et
 
 b.
 
@@ -205,7 +205,7 @@ Art. 7
 Renseignements en matière d’origine
 
 Sur demande écrite, l’administration des douanes fournit par écrit des renseignements sur l’origine non préférentielle de marchandises; l’art. 20, al. 2 à 5, de la loi
-du 18 mars 2005 sur les douanes (LD)7 est applicable.
+du 18 mars 2005 sur les douanes (LD)8 est applicable.
 Art. 8
 
 Emoluments
@@ -213,26 +213,30 @@ Emoluments
 1 Les bureaux de l’origine perçoivent des émoluments pour la délivrance de preuves
 
 documentaires et pour d’autres prestations fournies au titre de la présente ordonnance.
-2 Les tarifs des émoluments perçus par les bureaux de l’origine doivent être approuvés par le DFE.
+2 Les tarifs des émoluments perçus par les bureaux de l’origine doivent être approuvés par le DEFR.
 3 L’administration des douanes perçoit des émoluments conformément à l’ordon-
 
-nance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes8.
-4 Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu-
-
-ments9 sont également applicables.
+nance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes9.
 7
+
 8
 9
 
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 RS 631.0
 RS 631.035
-RS 172.041.1
 
 3
 
 946.31
 
 Commerce extérieur
+
+4 Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu-
+
+ments10 sont également applicables.
 
 Section 2
 
@@ -302,6 +306,8 @@ Ouvraison ou transformation suffisantes
 
 suffisantes lorsque:
 
+10
+
 4
 
 a.
@@ -314,15 +320,17 @@ l’ouvraison ou la transformation a pour effet de classer le produit dans une
 position du Système harmonisé différente de celle des produits d’origine
 étrangère entrant dans sa fabrication, ou que
 
-c.
-
-d’éventuelles opérations d’ouvraison ou de transformation spécifiques conférant le caractère originaire ont été effectuées selon l’al. 2.
+RS 172.041.1
 
 Attestation de l’origine non préférentielle des marchandises. O
 
+c.
+
 946.31
 
-2 Pour des produits donnés, le DFE peut fixer des opérations d’ouvraison ou de
+d’éventuelles opérations d’ouvraison ou de transformation spécifiques conférant le caractère originaire ont été effectuées selon l’al. 2.
+
+2 Pour des produits donnés, le DEFR peut fixer des opérations d’ouvraison ou de
 
 transformation spécifiques conférant le caractère originaire. Il peut exclure l’application de l’al. 1, let. a et b, pour certains de ces produits.
 3 Il peut fixer des règles de tolérance pour les produits visés aux al. 1, let. b, et 2.
@@ -336,9 +344,10 @@ Matières indigènes
 sur le territoire et qui est utilisé pour la fabrication d’un autre produit est réputé
 matière d’origine suisse. La matière peut avoir été fabriquée dans la même entreprise
 ou dans une autre entreprise.
-2 Les matières d’origine étrangère utilisées pour la fabrication d’une matière indigène au sens de l’al. 1 ne sont pas prises en compte dans la détermination de
-l’origine de l’autre produit.
+2 Les matières d’origine étrangère utilisées pour la fabrication d’une matière indigè-
 
+ne au sens de l’al. 1 ne sont pas prises en compte dans la détermination de l’origine
+de l’autre produit.
 Art. 13
 
 Ouvraison ou transformation insuffisantes
@@ -482,7 +491,7 @@ bureau de l’origine compétent sous forme imprimée ou électronique.
 2 Le requérant doit fournir au bureau de l’origine et, le cas échéant, à l’administra-
 
 tion des douanes les renseignements nécessaires, les autoriser à consulter les documents et leur accorder l’accès aux locaux commerciaux.
-3 Le DFE règle:
+3 Le DEFR règle:
 
 a.
 
@@ -499,7 +508,7 @@ Conventions sur la simplification de la procédure
 1 Les bureaux de l’origine peuvent conclure, avec des personnes et des entreprises,
 
 des conventions sur la simplification de la procédure de délivrance des preuves
-documentaires. Le DFE règle les modalités.
+documentaires. Le DEFR règle les modalités.
 2 Les conventions sur la simplification de la procédure sont soumises à l’approbation
 
 de l’administration des douanes.
@@ -536,7 +545,7 @@ ordonnance, le bureau de l’origine le signale à l’administration des douane
 transmet les moyens de preuve.
 3 Les organes, les employés et les mandataires du bureau de l’origine sont soumis à
 
-la loi du 14 mars 1958 sur la responsabilité10 et au devoir de discrétion conformément à l’art. 320 du code pénal11.
+la loi du 14 mars 1958 sur la responsabilité11 et au devoir de discrétion conformément à l’art. 320 du code pénal12.
 Art. 23
 
 Contrôles a posteriori effectués par le bureau de l’origine et
@@ -561,13 +570,13 @@ marchés publics
 
 marché public, le bureau de l’origine délivre les certificats d’origine et les attestations d’origine nécessaires. Ces preuves documentaires doivent porter une mention
 correspondante et servent uniquement à la soumission de l’offre.
-2 Le DFE règle la procédure.
+2 Le DEFR règle la procédure.
 
 Art. 25
 
 Etablissement des déclarations d’origine
 
-1 Le DFE règle la forme et le contenu des déclarations d’origine.
+1 Le DEFR règle la forme et le contenu des déclarations d’origine.
 2 Les art. 19, al. 2, 22, al. 2 et 3, et 23 s’appliquent par analogie aux fournisseurs qui
 
 établissent des déclarations d’origine.
@@ -583,8 +592,8 @@ pendant au moins cinq ans.
 
 dant au moins cinq ans.
 
-10
 11
+12
 
 8
 
@@ -598,7 +607,7 @@ Attestation de l’origine non préférentielle des marchandises. O
 3 Les formes de conservation ainsi que les mesures organisationnelles et les mesures
 
 de sécurité sont régies par les art. 97 et 98 de l’ordonnance du 1er novembre 2006
-sur les douanes12.
+sur les douanes13.
 
 Section 4
 
@@ -652,10 +661,10 @@ suspendues de leurs fonctions par le bureau de l’origine pour toute la durée 
 procédure.
 3 Si un bureau de l’origine a délivré à plusieurs reprises des preuves documentaires
 
-inexactes ou a contrevenu de quelqu’autre façon à la présente ordonnance, le DFE
+inexactes ou a contrevenu de quelqu’autre façon à la présente ordonnance, le DEFR
 peut lui retirer ses attributions en matière d’attestation de l’origine.
 
-12
+13
 
 RS 631.01
 
@@ -734,8 +743,8 @@ douanes, à la division Affaires pénales de la Direction générale des douanes
 qu’aux sections Enquêtes des directions d’arrondissement des douanes.
 3 La communication de données aux autorités suisses ou étrangères par l’adminis-
 
-tration des douanes est régie par les art. 112 et 113 LD13.
-13
+tration des douanes est régie par les art. 112 et 113 LD14.
+14
 
 10
 
@@ -758,7 +767,7 @@ Art. 35
 Protection des données au sein de l’administration des douanes et
 communication de données aux bureaux de l’origine
 
-1 Les art. 110 à 113 LD14 s’appliquent par analogie à la protection des données.
+1 Les art. 110 à 113 LD15 s’appliquent par analogie à la protection des données.
 2 Dans l’accomplissement de ses tâches, l’administration des douanes peut traiter des
 
 données issues des systèmes d’information des bureaux de l’origine. Elle peut les
@@ -780,7 +789,7 @@ l’intention d’une autorité étrangère, qui en fait la demande, l’authent
 3 Elle peut demander l’assistance administrative à des autorités étrangères en matière
 
 de preuve documentaire.
-4 L’art. 115, al. 2 à 4 LD15 s’applique par analogie.
+4 L’art. 115, al. 2 à 4 LD16 s’applique par analogie.
 5 Le bureau de l’origine concerné peut être sollicité par l’administration des douanes
 
 pour le contrôle a posteriori. Il lui transmet les moyens de preuve.
@@ -794,11 +803,11 @@ l’administration des douanes de contrôler a posteriori des déclarations d’
 établies par des personnes ou des entreprises dont le domicile ou le siège se situe
 hors de leur zone de compétence lorsque ces déclarations d’origine servent de
 documents de référence pour la délivrance d’un certificat d’origine ou d’une attestation d’origine.
-2 L’art. 115, al. 2 à 4 LD16 s’applique par analogie.
+2 L’art. 115, al. 2 à 4 LD17 s’applique par analogie.
 
-14
 15
 16
+17
 
 RS 631.0
 RS 631.0
@@ -817,7 +826,7 @@ Voies de droit
 Art. 38
 1 Les décisions entrant dans le champ d’application de la présente ordonnance sont
 rendues par l’administration des douanes.
-2 Les voies de droit sont régies par l’art. 116 LD17.
+2 Les voies de droit sont régies par l’art. 116 LD18.
 
 Section 7
 
@@ -851,9 +860,9 @@ déclaration d’origine.
 l’auteur de l’infraction a agi par négligence, la peine est une amende de
 20 000 francs au plus.
 
-3 Si l’auteur de l’infraction rectifie le constat ou le rapport faux de sa propre initia-
+3 Si l’auteur de l’infraction rectifie le constat ou le rapport faux de sa propre initiati-
 
-tive avant que la preuve documentaire ou la déclaration d’origine ne soit utilisée, il
+ve avant que la preuve documentaire ou la déclaration d’origine ne soit utilisée, il
 peut être exempté de toute peine.
 Art. 40
 
@@ -870,7 +879,7 @@ déclaration d’origine.
 l’auteur de l’infraction a agi par négligence, la peine est une amende de
 20 000 francs au plus.
 
-17
+18
 
 12
 
@@ -996,14 +1005,14 @@ l’auteur de l’infraction a agi par négligence, la peine est une amende de
 
 3 Le renvoi devant le juge de l’auteur d’une infraction à l’art. 285 ou 286 du code
 
-pénal18 est réservé.
+pénal19 est réservé.
 Art. 46
 
 Poursuite pénale
 
 1 Les infractions sont poursuivies et jugées conformément à la présente ordonnance
 
-et à la loi fédérale du 22 mars 1974 sur le droit pénal administratif19.
+et à la loi fédérale du 22 mars 1974 sur le droit pénal administratif20.
 2 L’autorité de poursuite et de jugement est l’administration des douanes.
 3 Elle peut faire appel aux bureaux de l’origine pour l’enquête.
 
@@ -1014,8 +1023,8 @@ Prescription de l’action pénale
 L’action pénale se prescrit conformément à l’art. 7, al. 3, de la loi fédérale du 25 juin
 1982 sur les mesures économiques extérieures.
 
-18
 19
+20
 
 14
 
@@ -1040,7 +1049,7 @@ Art. 49
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 4 juillet 1984 sur l’origine20 est abrogée.
+L’ordonnance du 4 juillet 1984 sur l’origine21 est abrogée.
 Art. 50
 
 Modification du droit en vigueur
@@ -1051,15 +1060,15 @@ Art. 51
 Disposition transitoire
 
 Les conventions visées à l’art. 20 qui ont été conclues en vertu de l’art. 12a de
-l’ordonnance du 4 juillet 1984 sur l’origine21 restent valables.
+l’ordonnance du 4 juillet 1984 sur l’origine22 restent valables.
 Art. 52
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mai 2008.
 
-20
 21
+22
 
 [RO 1984 913, 1987 2675, 1993 2429, 2000 187 art. 21 ch. 20, 2006 2995 annexe 4
 ch. II 16 4705 ch. II 110]
@@ -1076,36 +1085,10 @@ Annexe
 (art. 50)
 
 Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
+…23
 
-1. Ordonnance du 5 décembre 1988 sur la statistique
-du commerce extérieur22
-Art. 10, al. 2, let. a
-...
-
-2. Ordonnance du 28 mai 1997 sur l’établissement
-des preuves d’origine23
-Préambule
-...
-
-3. Ordonnance du 25 octobre 2006 sur l’Assurance suisse contre
-les risques à l’exportation24
-Art. 3, al. 1
-...
-
-4. Ordonnance du 17 avril 1996 relative aux règles d’origine régissant
-l’octroi de préférences tarifaires aux pays en développement25
-Préambule
-...
-
-22
 23
-24
-25
 
 16
 
-RS 632.14. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 632.411.3. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 946.101. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 946.39. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Les mod. peuvent être consultées au RO 2008 1833.
