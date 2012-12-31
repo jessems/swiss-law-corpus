@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordinanza del 22 novembre 2006 sugli investimenti collettivi di capitale (Ordinanza sugli investimenti collettivi, OICol)"
 short: "OICol"
 lang: "it"
-version: "2011-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20110715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20110715-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli investimenti collettivi di capitale
 951.311
 
 (Ordinanza sugli investimenti collettivi, OICol)
-del 22 novembre 2006 (Stato 15 luglio 2011)
+del 22 novembre 2006 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 vista la legge del 23 giugno 20061 sugli investimenti collettivi di capitale
@@ -570,7 +570,6 @@ agli averi dei soci illimitatamente responsabili.
 
 sommati al capitale soltanto se da una dichiarazione scritta irrevocabile depositata
 presso una società di audit9 risulta che:10
-
 9
 
 10
@@ -580,7 +579,8 @@ presso una società di audit9 risulta che:10
 Nuova espr. giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
 in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta mod. é tenuto conto in tutto il
 presente testo.
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008
+(RU 2008 571).
 
 Investimenti collettivi. O
 
@@ -1220,12 +1220,12 @@ Capitale minimo
 
 La direzione del fondo deve attestare un capitale azionario di almeno 1 milione di
 franchi, versato in contanti.
-
 17
 18
 
 RS 220
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008
+(RU 2008 571).
 
 17
 
@@ -1345,11 +1345,10 @@ e.
 
 ⅛ per cento per la quota che supera 250 milioni di franchi.
 
-3 Se la direzione del fondo fornisce ulteriori servizi ai sensi dell’articolo 29 della
+3 Se la direzione del fondo fornisce ulteriori prestazioni di servizi ai sensi dell’arti-
 
-legge, i rischi operativi derivanti da queste attività sono coperti conformemente
-all’approccio dell’indicatore di base di cui all’articolo 80 dell’ordinanza del
-29 settembre 200619 sui fondi propri.
+colo 29 della legge, i rischi operativi derivanti da queste attività sono coperti conformemente all’approccio dell’indicatore di base di cui all’articolo 92 dell’ordinanza
+del 1° giugno 201219 sui fondi propri (OFoP).20
 4 Se la direzione del fondo è incaricata dell’amministrazione del patrimonio di una
 
 SICAV ai sensi dell’articolo 51 capoverso 5 della legge, il suo patrimonio complessivo deve essere integrato per il calcolo dei mezzi propri secondo il capoverso 2.
@@ -1370,14 +1369,17 @@ del fondo consegna il proprio rapporto di attività alla FINMA.
 2 Essa allega al rapporto di attività un elenco dei mezzi propri prescritti per il giorno
 
 di riferimento del bilancio e di quelli disponibili.
-3 Le prescrizioni del CO20 sono determinanti per l’allestimento e la struttura del
+3 Le prescrizioni del CO21 sono determinanti per l’allestimento e la struttura del
 
 consuntivo annuale.
 
 19
 20
+21
 
 RS 952.03
+Nuovo testo giusta il n. 1 dell’all. 6 dell’O del 1° giu. 2012 sui fondi propri, in vigore dal
+1° gen. 2012 (RU 2012 5441).
 RS 220
 
 19
@@ -1600,7 +1602,7 @@ a.
 
 non sia necessaria per legge;
 
-b.21 tocchi i diritti degli azionisti; o
+b.22 tocchi i diritti degli azionisti; o
 c.
 
 non sia esclusivamente di natura formale.
@@ -1612,7 +1614,7 @@ con l’indicazione degli uffici dove tali modifiche testuali possono essere ott
 gratuitamente.
 5 La disposizione sulle decisioni importanti dell’assemblea generale di una società
 
-anonima (art. 704 CO) non trova applicazione.22
+anonima (art. 704 CO) non trova applicazione.23
 Art. 64
 
 Consiglio di amministrazione
@@ -1622,7 +1624,7 @@ Consiglio di amministrazione
 
 a.
 
-l’adempimento delle attribuzioni di cui all’articolo 716a CO23;
+l’adempimento delle attribuzioni di cui all’articolo 716a CO24;
 
 b.
 
@@ -1663,14 +1665,13 @@ Delega dell’amministrazione
 la SICAV, i diritti e gli obblighi dei partner contrattuali devono essere enumerati in
 un contratto scritto, segnatamente:
 a.
-
-21
 22
 23
+24
 
 i compiti attribuiti;
-
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008
+(RU 2008 571).
 Introdotto dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
 in vigore dal 1° gen. 2009 (RU 2008 5363).
 RS 220
@@ -2309,9 +2310,9 @@ regolamento del fondo.
 
 legge, iscritti a registro fondiario su indicazione della direzione del fondo, a nome di
 quest’ultima con menzione dell’appartenenza al fondo immobiliare oppure a nome
-della SICAV:24
+della SICAV:25
 
-24
+25
 
 32
 
@@ -2330,7 +2331,8 @@ c.
 le costruzioni a utilizzazione mista, che servono a scopi sia abitativi sia
 commerciali; è data utilizzazione mista se il reddito della parte commerciale
 rappresenta più del 20 per cento, ma meno del 60 per cento del reddito immobiliare;
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008
+(RU 2008 571).
 
 Investimenti collettivi. O
 
@@ -2427,7 +2429,7 @@ ambito di comproprietà abituale
 gono della maggioranza delle quote di comproprietà e dei voti.
 2 Esse devono riservarsi, nel quadro di un regolamento per l’uso e l’amministrazione
 
-ai sensi dell’articolo 647 capoverso 1 del Codice civile25, tutti i diritti, i provvedimenti e gli atti previsti dagli articoli 647a–651 CC.
+ai sensi dell’articolo 647 capoverso 1 del Codice civile26, tutti i diritti, i provvedimenti e gli atti previsti dagli articoli 647a–651 CC.
 3 Il diritto di prelazione ai sensi dell’articolo 682 CC non può essere soppresso
 
 contrattualmente.
@@ -2468,7 +2470,7 @@ Strumenti finanziari derivati
 Per garantirsi dai rischi di interesse, valuta e mercato sono ammessi strumenti finanziari derivati. In questo caso si applicano per analogia le disposizioni relative ai
 fondi in valori mobiliari (art. 72).
 
-25
+26
 
 34
 
@@ -2662,7 +2664,7 @@ a.
 assumere crediti di entità non superiore al 25 per cento del patrimonio netto
 del fondo;
 
-b.26 costituire in pegno il 60 per cento al massimo del patrimonio netto del fondo
+b.27 costituire in pegno il 60 per cento al massimo del patrimonio netto del fondo
 o trasferirlo a titolo di garanzia;
 c.
 
@@ -2679,7 +2681,7 @@ a.
 assumere crediti di entità non superiore al 50 per cento del patrimonio netto
 del fondo;
 
-b.27 costituire in pegno il 100 per cento al massimo del patrimonio netto del fondo o trasferirlo a titolo di garanzia;
+b.28 costituire in pegno il 100 per cento al massimo del patrimonio netto del fondo o trasferirlo a titolo di garanzia;
 c.
 
 assumere un impegno complessivo del 600 per cento al massimo del patrimonio netto del fondo;
@@ -2691,12 +2693,13 @@ effettuare vendite allo scoperto.
 3 Il regolamento del fondo menziona espressamente le limitazioni di investimento.
 
 Esso disciplina inoltre il tipo e l’entità delle vendite allo scoperto ammesse.
-
-26
 27
+28
 
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008
+(RU 2008 571).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008
+(RU 2008 571).
 
 37
 
@@ -2801,18 +2804,18 @@ unitamente a ogni sua modifica, al più tardi al momento della pubblicazione.
 importanti, ma almeno una volta all’anno.
 Art. 107
 
-Prospetto semplificato per i fondi immobiliari28
+Prospetto semplificato per i fondi immobiliari29
 (art. 76 e 77 LICol)
 
 1 Il prospetto semplificato per i fondi immobiliari contiene le informazioni di cui
-all’allegato 2. La FINMA concretizza tali esigenze.29
+all’allegato 2. La FINMA concretizza tali esigenze.30
 2 La direzione del fondo e la SICAV datano il prospetto semplificato e lo inoltrano
 
 alla FINMA, unitamente a ogni sua modifica, al più tardi al momento della pubblicazione.
 3 La direzione del fondo e la SICAV lo adeguano in caso di modifiche importanti,
 
 ma almeno una volta all’anno.
-Art. 107a30
+Art. 107a31
 
 Prospetto semplificato per i fondi in valori mobiliari e gli altri fondi
 per investimenti tradizionali
@@ -2827,9 +2830,9 @@ gna allestire un prospetto semplificato.
 3 Se l’investimento collettivo di capitale ha classi di quote, per ognuna di esse biso-
 
 gna allestire un prospetto semplificato. Il prospetto semplificato può riunire diverse
-28
 29
 30
+31
 
 Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011
 (RU 2011 3177).
@@ -2870,11 +2873,11 @@ Pagamento; incorporazione di quote
 
 1 Quale ufficio di pagamento occorre prevedere una banca ai sensi della legge sulle
 
-banche31 o la Posta Svizzera.
+banche32 o la Posta Svizzera.
 2 Qualora il regolamento del fondo preveda la fornitura di certificati di quote, su
 
 richiesta dell’investitore la banca depositaria ne incorpora i diritti in cartevalori
-(art. 965 CO32), senza valore nominale. Tali cartevalori possono essere nominative o
+(art. 965 CO33), senza valore nominale. Tali cartevalori possono essere nominative o
 al portatore. I certificati di quote nominativi devono essere strutturati quali titoli
 all’ordine (art. 967 e 1145 CO).
 3 I certificati di quote possono essere emessi solo dopo il pagamento del prezzo di
@@ -2895,8 +2898,8 @@ luogo solo a determinate scadenze, ma almeno quattro volte all’anno.
 momento a seconda degli investimenti e della politica di investimento. Ciò vale
 segnatamente per:
 
-31
 32
+33
 
 40
 
@@ -3285,7 +3288,7 @@ Capitolo 1: Approvazione
 Art. 127
 
 Designazione dell’investimento collettivo di capitale estero
-(art. 120 cpv. 2 lett. c e 122 LICol)33
+(art. 120 cpv. 2 lett. c e 122 LICol)34
 
 La FINMA può prescrivere un complemento esplicativo, se la designazione di un
 investimento collettivo di capitale estero dà o può dare adito a inganno o confusione.
@@ -3301,7 +3304,7 @@ tratto scritto di rappresentanza tra essa e il rappresentante.
 
 provare la conclusione di un contratto scritto di ufficio di pagamento tra esse e
 l’ufficio di pagamento.
-Art. 12934
+Art. 12935
 
 Procedura semplificata e accelerata
 (art. 120 cpv. 3 LICol)
@@ -3316,12 +3319,13 @@ Caducità dell’approvazione
 L’approvazione di investimenti collettivi di capitale esteri ai sensi degli articoli 15 e
 120 della legge decade se l’autorità di vigilanza del Paese di origine dell’investimento collettivo di capitale ritira l’approvazione.
 
-33
 34
+35
 
 46
 
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008
+(RU 2008 571).
 Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
 in vigore dal 1° gen. 2009 (RU 2008 5363).
 
@@ -3380,15 +3384,16 @@ pure il rapporto annuale e semestrale.
 
 rappresentante inoltra senza indugio il rapporto annuale e semestrale alla
 FINMA, le comunica senza indugio le modifiche dei documenti determinanti e li
-pubblica negli organi di pubblicazione.35 Gli articoli 39 capoverso 1 e 41 capoverso
+pubblica negli organi di pubblicazione.36 Gli articoli 39 capoverso 1 e 41 capoverso
 1 secondo periodo si applicano per analogia.
 4 Il rappresentante pubblica a intervalli regolari i valori netti di inventario delle
 
 quote.
 
-35
+36
 
-Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
+Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008
+(RU 2008 571).
 
 47
 
@@ -3396,12 +3401,8 @@ Nuovo testo giusta il n. I dell’O del 13 feb. 2008 (RU 2008 571).
 
 Credito
 
-Titolo 5: Vigilanza36
-…
-Art. 134 a 13937
-
-…
-Art. 14038
+Titolo 5: Vigilanza37
+Art. 134 a 14038
 Art. 141
 
 Proseguimento dell’investimento collettivo di capitale
@@ -3441,23 +3442,6 @@ dei rapporti annuale e semestrale.
 
 2 Essa può designare un terzo quale destinatario dell’invio.
 
-36
-37
-38
-
-48
-
-Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RU 2008 5363).
-Abrogati dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5363).
-Abrogato dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5363).
-
-Investimenti collettivi. O
-
-951.311
-
 Titolo 6: Disposizioni finali e transitorie
 Art. 14339
 Art. 144
@@ -3469,7 +3453,23 @@ Disposizioni transitorie
 partire dalla sua entrata in vigore:
 a.
 
+37
+38
+39
+
+48
+
 ai nuovi investimenti collettivi di capitale e ai fondi di investimento esistenti;
+
+Nuovo testo giusta il n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Abrogati dal n. 6 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+Abrogato dal n. I dell’O del 29 giu. 2011, con effetto dal 15 lug. 2011 (RU 2011 3177).
+
+Investimenti collettivi. O
+
+951.311
 
 b.
 
@@ -3511,19 +3511,7 @@ presente ordinanza.
 9 In casi particolari, la FINMA può prolungare i termini menzionati nel presente
 
 articolo.
-
-39
-40
-
-Abrogato dal n. I dell’O del 29 giu. 2011, con effetto dal 15 lug. 2011 (RU 2011 3177).
-[RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
-
-49
-
-951.311
 Art. 144a41
-
-Credito
 
 Disposizioni transitorie della modifica del 29 giugno 2011
 per gli investimenti collettivi di capitale svizzeri
@@ -3537,7 +3525,18 @@ inoltrano alla FINMA.
 
 vati entro un anno dall’entrata in vigore della presente modifica, la direzione del
 fondo e la SICAV possono pubblicare un prospetto semplificato secondo l’allegato 2. È applicabile il capoverso 1.
+40
+41
+
+[RU 1994 2547, 1997 85 art. 57 n. 2 2779 n. II 64, 2000 2713, 2004 2073 3535]
+Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011 (RU 2011 3177).
+
+49
+
+951.311
 Art. 144b42
+
+Credito
 
 Disposizioni transitorie della modifica del 29 giugno 2011
 per gli investimenti collettivi di capitale esteri
@@ -3560,12 +3559,10 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
-41
 42
 
 50
 
-Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011 (RU 2011 3177).
 Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 15 lug. 2011 (RU 2011 3177).
 
 Investimenti collettivi. O

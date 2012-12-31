@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordonnance du 22 novembre 2006 sur les placements collectifs de capitaux (Ordonnance sur les placements collectifs, OPCC)"
 short: "OPCC"
 lang: "fr"
-version: "2011-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20110715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20110715-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-859-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les placements collectifs de capitaux
 951.311
 
 (Ordonnance sur les placements collectifs, OPCC)
-du 22 novembre 2006 (Etat le 15 juillet 2011)
+du 22 novembre 2006 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux
@@ -136,7 +136,7 @@ réglementations étrangères.
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 Chapitre 2
 Art. 5
@@ -210,7 +210,7 @@ d’une organisation professionnelle.
 
 Nouvelle expression selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu
-compte de cette modification dans tout le présent texte.
+compte de cette mod. dans tout le texte.
 RS 955.0
 
 3
@@ -286,7 +286,7 @@ RS 952.0
 RS 954.1
 RS 961.01
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 Art. 10
 
@@ -430,7 +430,7 @@ placement collectif, notamment le retrait de l’autorisation;
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -576,7 +576,7 @@ c.
 
 aux avoirs des associés indéfiniment responsables.
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -654,8 +654,9 @@ les réserves légales et autres réserves;
 
 Nouvelle expression selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363). Il a été tenu
-compte de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
+compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
 
 9
 
@@ -747,7 +748,7 @@ ainsi que le Goodwill), à l’exception des logiciels;
 Nouvelle expression selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -893,7 +894,7 @@ distributeur aux directives correspondantes d’une organisation professionnelle
 RS 220
 RS 952.0
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 Chapitre 4
 Art. 31
@@ -1031,7 +1032,7 @@ al. 2 et 3, la direction en informe immédiatement la FINMA.
 
 14
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 Section 2
 Art. 36
@@ -1190,7 +1191,7 @@ l’art. 27 de la loi.
 
 16
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -1247,7 +1248,8 @@ rapports annuels et semestriels et de toutes les autres publications destinées 
 7. établissement de la comptabilité.
 
 RS 220
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
 
 17
 
@@ -1327,7 +1329,7 @@ collectifs et les fortunes analogues, comme les portefeuilles collectifs interne
 
 18
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 Art. 47
 
@@ -1370,8 +1372,8 @@ e.
 3 Si la direction fournit d’autres prestations au sens de l’art. 29 de la loi, les risques
 
 opérationnels liés à ces activités doivent être pris en compte selon l’approche de
-l’indicateur de base, conformément à l’art. 80 de l’ordonnance du 29 septembre
-2006 sur les fonds propres (OFR)19.
+l’indicateur de base, conformément à l’art. 92 de l’ordonnance du 1er juin 2012 sur
+les fonds propres19.20
 4 Si la direction est chargée d’administrer la fortune d’une SICAV conformément à
 
 l’art. 51, al. 5, de la loi, le calcul des fonds propres au sens de l’al. 2 doit tenir compte de sa fortune totale.
@@ -1390,14 +1392,17 @@ son approbation par l’assemblée générale.
 2 Elle joint au rapport de gestion un état des fonds propres nécessaires et de ceux
 
 disponibles au jour de clôture du bilan.
-3 Les dispositions du code des obligations20 sont applicables à l’établissement et à la
+3 Les dispositions du code des obligations21 sont applicables à l’établissement et à la
 
 présentation des comptes annuels.
 
 19
 20
+21
 
 RS 952.03
+Nouvelle teneur selon le ch. 1 de l’annexe 6 à l’O du 1er juin 2012 sur les fonds propres,
+en vigueur depuis le 1er janv. 2013 (RO 2012 5441).
 RS 220
 
 19
@@ -1470,7 +1475,7 @@ Définition et montant des fonds propres
 entrepreneurs.
 20
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -1615,7 +1620,7 @@ objet à l’ordre du jour de l’assemblée générale de la SICAV respectiveme
 compartiment.
 22
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -1627,7 +1632,7 @@ a.
 
 n’est pas exigée par la loi;
 
-b.21 concerne les droits des actionnaires, ou
+b.22 concerne les droits des actionnaires, ou
 c.
 
 n’est pas de nature purement formelle.
@@ -1642,7 +1647,7 @@ obtenue gratuitement.
 5 Les
 
 dispositions concernant les décisions importantes de l’assemblée générale
-d’une société anonyme (art. 704 CO) ne s’appliquent pas.22
+d’une société anonyme (art. 704 CO) ne s’appliquent pas.23
 
 Art. 64
 
@@ -1653,7 +1658,7 @@ Conseil d’administration
 
 a.
 
-exercer les attributions visées à l’art. 716a du code des obligations23;
+exercer les attributions visées à l’art. 716a du code des obligations24;
 
 b.
 
@@ -1691,19 +1696,16 @@ Délégation de l’administration
 les parties doivent définir leurs droits et leurs obligations dans un contrat écrit,
 réglant en particulier:
 
-21
+a.
+
 22
 23
-
-a.
+24
 
 les tâches transférées;
 
-b.
-
-les éventuelles compétences en matière de sous-délégation;
-
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
 Introduit par le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 RS 220
@@ -1713,6 +1715,10 @@ RS 220
 951.311
 
 Instituts de crédit
+
+b.
+
+les éventuelles compétences en matière de sous-délégation;
 
 c.
 
@@ -1775,11 +1781,14 @@ Objet des fonds ombrelle
 1 Dans les fonds ombrelle, tous les compartiments doivent relever du même type de
 
 fonds.
-2 Les types de fonds sont les suivants:
 
 24
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
+
+951.311
+
+2 Les types de fonds sont les suivants:
 
 a.
 
@@ -1796,8 +1805,6 @@ autres fonds en placements traditionnels;
 d.
 
 autres fonds en placements alternatifs.
-
-951.311
 
 3 Pour les placements collectifs à compartiments, les restrictions et les techniques de
 
@@ -1865,7 +1872,6 @@ Valeurs mobilières
 de l’art. 54, al. 1, de la loi qui incorporent un droit de participation ou de créance ou
 le droit d’acquérir de tels papiers-valeurs ou droits-valeurs par souscription ou
 échange, comme notamment les warrants.
-
 25
 
 951.311
@@ -1947,7 +1953,7 @@ découvert de papiers-valeurs et d’instruments du marché monétaire,
 l’émission et le rachat de parts ainsi que le contenu des rapports annuel et
 semestriel;
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 c.
 
@@ -2106,7 +2112,7 @@ de prise en pension (Reverse Repo).
 
 28
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 Art. 78
 
@@ -2248,7 +2254,7 @@ c.
 
 l’autorisation spéciale accordée par la FINMA est mentionnée dans le prospectus ainsi que dans les documents publicitaires. Les émetteurs auprès desquels plus de 35 % de la fortune du fonds peuvent être investis y sont également mentionnés;
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 d.
 
@@ -2341,7 +2347,7 @@ règlement.
 
 registre foncier au nom de la direction selon l’annonce de cette dernière, avec une
 annotation relevant qu’ils font partie du fonds de placement, ou au nom de la
-SICAV, on entend:24
+SICAV, on entend:25
 a.
 
 les maisons d’habitation;
@@ -2374,7 +2380,7 @@ les immeubles en droit de superficie.
 
 3 Sont autorisés comme autres placements:
 
-24
+25
 
 32
 
@@ -2399,9 +2405,10 @@ d.
 les valeurs immobilières étrangères, conformément à l’art. 59, al. 1, let. d, de
 la loi.
 
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -2454,7 +2461,7 @@ en cas de copropriété usuelle
 sent de la majorité des parts de copropriété et des voix.
 2 Elles doivent se réserver, dans un règlement d’utilisation et d’administration au
 
-sens de l’art. 647, al. 1, du code civil (CC)25, l’application de tous les droits, mesures
+sens de l’art. 647, al. 1, du code civil (CC)26, l’application de tous les droits, mesures
 et actes prévus aux art. 647a à 651 CC.
 3 Le droit de préemption prévu à l’art. 682 CC ne peut être supprimé par contrat.
 4 Les parts de copropriété d’installations communautaires propres à des immeubles
@@ -2463,7 +2470,7 @@ du placement collectif qui font partie d’un complexe immobilier n’obligent p
 acquérir une influence prépondérante. Dans de tels cas, le droit de préemption visé à
 l’al. 3 peut être supprimé par contrat.
 
-25
+26
 
 RS 210
 
@@ -2535,7 +2542,7 @@ lée au moins tous les trois ans.
 
 34
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -2690,7 +2697,7 @@ collectifs.
 
 36
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 Art. 100
 
@@ -2706,7 +2713,7 @@ a.
 recourir à des crédits jusqu’à concurrence de 25 % de la fortune nette du
 fonds;
 
-b.26 mettre en gage ou en garantie jusqu’à 60 % de la fortune nette du fonds;
+b.27 mettre en gage ou en garantie jusqu’à 60 % de la fortune nette du fonds;
 c.
 
 contracter des engagements dont l’ensemble représente 225 % au plus de la
@@ -2723,7 +2730,7 @@ a.
 recourir à des crédits jusqu’à concurrence de 50 % de la fortune nette du
 fonds;
 
-b.27 mettre en gage ou en garantie jusqu’à 100 % de la fortune nette du fonds;
+b.28 mettre en gage ou en garantie jusqu’à 100 % de la fortune nette du fonds;
 c.
 
 contracter des engagements dont l’ensemble représente 600 % au plus de la
@@ -2772,11 +2779,13 @@ l’approbation de la FINMA.
 
 prospectus, sous la forme approuvée par la FINMA.
 
-26
 27
+28
 
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
 
 37
 
@@ -2847,25 +2856,25 @@ fois par année.
 
 38
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 Art. 107
 
 951.311
 
-Prospectus simplifié pour fonds immobiliers28
+Prospectus simplifié pour fonds immobiliers29
 (art. 76 et 77, LPCC)
 
 1 Le prospectus simplifié pour fonds immobiliers contient les informations prévues à
 
-l’annexe 2. La FINMA précise ces exigences. 29
+l’annexe 2. La FINMA précise ces exigences.30
 2 La direction et la SICAV datent le prospectus simplifié et le remettent à la FINMA
 
 et lui communiquent toute modification ultérieure au plus tard lors de leur publication.
 3 Elles l’adaptent lors de toute modification majeure, mais au moins une fois par
 
 année.
-Art. 107a30
+Art. 107a31
 
 Prospectus simplifié pour fonds en valeurs mobilières
 et autres fonds en placements traditionnels
@@ -2899,15 +2908,15 @@ tard trente-cinq jours ouvrables après le 31 décembre de chaque année.
 
 ainsi que chaque modification, immédiatement à la FINMA.
 
-28
 29
 30
+31
 
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
 (RO 2011 3177).
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juillet 2011
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
 (RO 2011 3177).
-Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juillet 2011
+Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
 (RO 2011 3177).
 
 39
@@ -2927,10 +2936,10 @@ Paiement; titrisation des parts
 
 1 Comme service de paiement, il y a lieu de prévoir une banque au sens de la loi sur
 
-les banques31 ou La Poste Suisse.
+les banques32 ou La Poste Suisse.
 2 Si le règlement prévoit la remise de certificats et si l’investisseur le demande, la
 
-banque dépositaire incorpore ses droits dans des papiers-valeurs (art. 965 CO32) sans
+banque dépositaire incorpore ses droits dans des papiers-valeurs (art. 965 CO33) sans
 valeur nominale, qui peuvent être libellés au nom d’une personne déterminée ou au
 porteur. Les certificats libellés au nom d’une personne déterminée sont créés comme
 des titres à ordre (art. 967 et 1145 CO).
@@ -2981,8 +2990,8 @@ Suspension du rachat des parts
 nellement suspendu:
 a.
 
-31
 32
+33
 
 40
 
@@ -2993,7 +3002,7 @@ limité ou suspendu;
 RS 952.0
 RS 220
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -3144,7 +3153,7 @@ minée, s’il peut être prévu que le regroupement prendra plus d’un jour.
 
 42
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 Art. 116
 
@@ -3294,7 +3303,7 @@ tiers des prestations au sens de l’art. 29 de la loi.
 autant que ce soit dans l’intérêt d’une gestion appropriée.
 44
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 Art. 123
 
@@ -3334,7 +3343,7 @@ Art. 127
 Placements collectifs étrangers
 Approbation
 Dénomination du placement collectif étranger
-(art. 120, al. 2, let. c et 122 LPCC)33
+(art. 120, al. 2, let. c et 122 LPCC)34
 
 Si la dénomination du placement collectif étranger est susceptible de prêter à confusion ou d’induire en erreur, la FINMA peut imposer l’ajout d’une mention distinctive.
 Art. 128
@@ -3350,14 +3359,15 @@ qu’un contrat de représentation écrit la lie au représentant.
 dépositaire doivent apporter la preuve qu’un contrat de service de paiement écrit les
 lie au service de paiement.
 
-33
+34
 
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
 
 45
 
 951.311
-Art. 12934
+Art. 12935
 
 Instituts de crédit
 
@@ -3387,7 +3397,7 @@ Capital minimal et garantie
 
 1 Le représentant de placements collectifs étrangers doit disposer d’un capital mini-
 
-mal libéré en espèces d’au moins 100 000 francs.35
+mal libéré en espèces d’au moins 100 000 francs.36
 2 Au surplus, les art. 19 et 20 sont applicables par analogie.
 
 Art. 132
@@ -3411,8 +3421,8 @@ FINMA peut autoriser leur publication dans une autre langue, si elle n’est des
 qu’à un cercle particulier d’investisseurs.
 2 Les publications et la publicité doivent contenir des indications sur:
 
-34
 35
+36
 
 46
 
@@ -3424,18 +3434,20 @@ b.
 
 le représentant;
 
+Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
+
+Placements collectifs de capitaux. O
+
+951.311
+
 c.
 
 le service de paiement;
-Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
-
-Placements collectifs de capitaux – O
 
 d.
-
-951.311
 
 le lieu où les documents afférents, tels que le prospectus et le prospectus
 simplifié, les statuts, le contrat de fonds de placement ainsi que les rapports
@@ -3443,19 +3455,16 @@ annuel et semestriel, peuvent être obtenus gratuitement.
 
 3 Le représentant remet immédiatement les rapports annuel et semestriel à la
 FINMA, lui communique immédiatement les modifications des documents afférents
-et publie ces modifications dans les organes de publication.36 Les art. 39, al. 1 et 41,
+et publie ces modifications dans les organes de publication.37 Les art. 39, al. 1 et 41,
 al. 1, 2e phrase, sont applicables par analogie.
 4 Il publie la valeur nette d’inventaire des parts à intervalles réguliers.
 
 Titre 5
-…
 
-Surveillance37
+Surveillance38
 
-Art. 134 à 139 38
-
-…
-Art. 14039
+Art. 134 à 14039
+Art. 14040
 Art. 141
 
 Maintien du placement collectif
@@ -3474,13 +3483,23 @@ fonds de placement.
 
 une nouvelle SICAV, la FINMA peut décider du transfert du patrimoine à cette
 dernière.
+Art. 142
 
-36
+Forme des documents à remettre
+(art. 1 et 144, LPCC)
+
+1 La FINMA peut, notamment pour les documents suivants, déterminer la forme
+
+requise pour la remise:
+a.
 37
 38
 39
+40
 
-Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008 (RO 2008 571).
+des prospectus et des prospectus simplifiés;
+Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+(RO 2008 571).
 Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 Abrogés par le ch. 6 de l’annexe à l’O du 15 oct. 2008 sur les audits des marchés
@@ -3491,19 +3510,8 @@ financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
 47
 
 951.311
-Art. 142
 
 Instituts de crédit
-
-Forme des documents à remettre
-(art. 1 et 144, LPCC)
-
-1 La FINMA peut, notamment pour les documents suivants, déterminer la forme
-
-requise pour la remise:
-a.
-
-des prospectus et des prospectus simplifiés;
 
 b.
 
@@ -3519,7 +3527,7 @@ Titre 6
 
 Dispositions finales et transitoires
 
-Art. 14340
+Art. 14341
 Art. 144
 
 Dispositions transitoires
@@ -3554,35 +3562,34 @@ délai d’un an à compter de l’entrée en vigueur de la présente ordonnance
 5 Une année après l’entrée en vigueur de la présente ordonnance, les cautionnements
 
 solidaires visés à l’art. 15, al. 1, let. e, de l’ordonnance du 19 octobre 1994 sur les
-fonds de placement41 ne seront plus reconnus comme fonds propres.
+fonds de placement42 ne seront plus reconnus comme fonds propres.
 6 Les représentants de placements collectifs étrangers existants doivent être confor-
 
 mes aux dispositions régissant le capital minimal (art. 131) et l’assurance responsabilité professionnelle (art. 132) dans le délai d’un an à compter de l’entrée en
 vigueur de la présente ordonnance.
-40
-41
-
-48
-
-Abrogé par le ch. I de l’O du 29 juin 2011, avec effet au 15 juillet 2011
-(RO 2011 3177).
-[RO 1994 2547, 1997 85 art. 57 ch. 2 2779 ch. II 64, 2000 2713, 2004 2073 3535]
-
-Placements collectifs de capitaux – O
-
-951.311
-
 7 Les dérogations que la FINMA a accordées dans des cas particuliers aux directions
 
 de fonds de placement d’investisseurs institutionnels dont la trésorerie est gérée à
 titre professionnel, en vertu de l’art. 2, al. 2, de l’ordonnance sur les fonds de placement (art. 10, al. 5, LPCC), restent en vigueur.
 8 Les organes de révision des gestionnaires ainsi que des représentants de place-
 
-ments collectifs étrangers doivent remplir au moins les conditions de la reconnaissance prévues à l’art. 136 dans le délai d’un an à compter de l’entrée en vigueur de
+ments collectifs étrangers doivent remplir au moins les conditions de la reconnais41
+42
+
+48
+
+Abrogé par le ch. I de l’O du 29 juin 2011, avec effet au 15 juil. 2011 (RO 2011 3177).
+[RO 1994 2547, 1997 85 art. 57 ch. 2 2779 ch. II 64, 2000 2713, 2004 2073 3535]
+
+Placements collectifs de capitaux. O
+
+951.311
+
+sance prévues à l’art. 136 dans le délai d’un an à compter de l’entrée en vigueur de
 la présente ordonnance.
 9 Dans certains cas, la FINMA peut prolonger les délais mentionnés dans cet article.
 
-Art. 144a42
+Art. 144a43
 
 Dispositions transitoires de la modification du 29 juin 2011
 concernant les placements collectifs suisses
@@ -3597,7 +3604,7 @@ compter de l’entrée en vigueur de la modification du 29 juin 2011.
 qui sont approuvés dans un délai d’un an à compter de l’entrée en vigueur de la
 modification, la direction de fonds et la SICAV peuvent publier des prospectus
 simplifiés conformément à l’annexe 2. L’al. 1 est applicable.
-Art. 144b43
+Art. 144b44
 
 Dispositions transitoires de la modification du 29 juin 2011
 concernant les placements collectifs étrangers
@@ -3618,12 +3625,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
-42
 43
+44
 
-Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juillet 2011
+Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
 (RO 2011 3177).
-Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juillet 2011
+Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
 (RO 2011 3177).
 
 49
@@ -3707,7 +3714,7 @@ fonds (total expense ratio, TER) et sur le taux de rotation du portefeuille
 
 50
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -3837,9 +3844,9 @@ l’investisseur ou à la charge de la fortune du placement collectif.
 
 951.311
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
-Annexe 244
+Annexe 245
 (art. 107a)
 
 Prospectus simplifié pour fonds immobiliers
@@ -3924,9 +3931,9 @@ Informations sur les commissions d’émission et de rachat de parts;
 Indications sur les commissions et sur les coûts à la charge des investisseurs
 ou de la fortune du fonds; indications sur l’utilisation escomptée de la commission de gestion, sur une éventuelle commission de performance (performance fee), sur le coefficient de la totalité des coûts grevant régulièrement la
 
-44
+45
 
-Mise à jour par le ch. II al. 1 de l’O du 29 juin 2011, en vigueur depuis le 15 juillet 2011
+Mise à jour par le ch. II al. 1 de l’O du 29 juin 2011, en vigueur depuis le 15 juil. 2011
 (RO 2011 3177).
 
 53
@@ -3988,9 +3995,9 @@ Date de publication du prospectus simplifié.
 
 951.311
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
-Annexe 345
+Annexe 346
 (art. 143)
 
 Prospectus simplifié pour fonds en valeurs mobilières
@@ -4048,10 +4055,10 @@ déclaration suivante:
 «Les informations clés pour l’investisseur ici fournies sont exactes et à jour
 au [date de publication]».
 
-45
+46
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 29 juin 2011, en vigueur depuis le
-15 juillet 2011 (RO 2011 3177).
+15 juil. 2011 (RO 2011 3177).
 
 55
 
@@ -4128,7 +4135,7 @@ sont choisis de façon à montrer dans quelles circonstances la formule peut
 
 56
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -4234,7 +4241,7 @@ let. b tient compte des risques inhérents à chaque placement collectif cible,
 
 951.311
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 dans la mesure où ces facteurs de risque sont susceptibles d’être importants
 pour le placement collectif dans son ensemble.
@@ -4362,7 +4369,7 @@ tout frais supporté par le placement collectif lui-même en tant qu’investis-
 
 60
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
@@ -4499,7 +4506,7 @@ annuel et de tout rapport semestriel ultérieur, avec mention de la ou des langu
 
 62
 
-Placements collectifs de capitaux – O
+Placements collectifs de capitaux. O
 
 951.311
 
