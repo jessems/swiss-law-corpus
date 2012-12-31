@@ -4,8 +4,8 @@ sr: "194.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/75"
 title: "Bundesgesetz vom 5. Oktober 2007 zur Förderung der Information über den Unternehmensstandort Schweiz"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/75/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-75-20080101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/75/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-75-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ den Unternehmensstandort Schweiz
 
 194.2
 
-vom 5. Oktober 2007 (Stand am 1. Januar 2008)
+vom 5. Oktober 2007 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 54 der Bundesverfassung1,
@@ -59,20 +59,20 @@ Art. 3
 
 Auftrag
 
-1 Das Eidgenössische Volkswirtschaftsdepartement (EVD) kann einen oder mehrere
+1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)3
 
-Dritte (der Beauftragte) mit der Förderung der Information über den Unternehmensstandort Schweiz beauftragen. Dies erfolgt mittels einer öffentlich-rechtlichen Leistungsvereinbarung.
-2 Die
-
-Leistungsvereinbarung kann jeweils für höchstens vier Jahre geschlossen
-werden. Bei der Bestimmung der Dauer berücksichtigt das EVD insbesondere die
-Planungsbedürfnisse des Beauftragten.
+kann einen oder mehrere Dritte (der Beauftragte) mit der Förderung der Information
+über den Unternehmensstandort Schweiz beauftragen. Dies erfolgt mittels einer
+öffentlich-rechtlichen Leistungsvereinbarung.
 
 AS 2008 303
 1
 SR 101
 2
 BBl 2007 2227
+3
+Ausdruck gemäss Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 1
 
@@ -80,6 +80,11 @@ BBl 2007 2227
 
 Pflege des schweizerischen Erscheinungsbildes im Ausland
 
+2 Die
+
+Leistungsvereinbarung kann jeweils für höchstens vier Jahre geschlossen
+werden. Bei der Bestimmung der Dauer berücksichtigt das WBF insbesondere die
+Planungsbedürfnisse des Beauftragten.
 Art. 4
 
 Abgeltungen und Finanzhilfen
@@ -89,7 +94,7 @@ Abgeltungen und Finanzhilfen
 der bewilligten Kredite Abgeltungen und Finanzhilfen gewährt.
 2 Soweit dieses Gesetz nichts anderes bestimmt, gilt das Subventionsgesetz vom
 
-5. Oktober 19903.
+5. Oktober 19904.
 Art. 5
 
 Verpflichtungen des Beauftragten
@@ -116,7 +121,7 @@ d.
 
 ein Evaluationssystem vorzusehen.
 
-2 Das EVD legt in der Leistungsvereinbarung alle weiteren sachdienlichen Ver-
+2 Das WBF legt in der Leistungsvereinbarung alle weiteren sachdienlichen Ver-
 
 pflichtungen des Beauftragten fest.
 Art. 6
@@ -137,11 +142,11 @@ Art. 8
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 16. Dezember 20054 zur Förderung der Information über den
+Das Bundesgesetz vom 16. Dezember 20055 zur Förderung der Information über den
 Unternehmensstandort Schweiz wird aufgehoben.
 
-3
 4
+5
 
 2
 
