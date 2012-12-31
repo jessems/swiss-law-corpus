@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "rm"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/49359/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49374/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -45,18 +45,18 @@ Art.
 2) M dals 2 da november 1992, 545 e dals 24 da matg 1993, 175; PCG 1992/93,
 
 812; PCG 1993/94, 286 (emprima lectura), 560 (segunda lectura)
-3) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+3) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-4) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+en vigur il 1. da schaner 2011
+4) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
+en vigur il 1. da schaner 2011
 5) CS 272
 6) DG 320.100
-7) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vi-
+7) abolì tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà en
 
-gur il 1. da schaner 2011
-1-7-2011
+vigur il 1. da schaner 2011
+1-1-2013
 
 1
 
@@ -88,86 +88,88 @@ La suprastanza communala è cumpetenta per relaschar scumonds concernent il guau
 l'ordinaziun da tals scumonds po vegnir fatg recurs tar la dretgira administrativa.
 2
 La suprastanza communala dal lieu da domicil u dal lieu d'origin è cumpetenta per:
-1. 4) art. 106 al. 1, plant sin nunvalaivladad da la lètg;
+1. 4)art. 106 al. 1, plant sin nunvalaivladad da la lètg;
 2. 5)art. 9 al. 2 LPart, plant sin nunvalaivladad dal partenadi registrà;
 3. art. 259 al. 2 cifra 3, art. 260a al. 1, contestaziun d'ina renconuschientscha;
 4. 6)art. 550, dumonda uffiziala per la decleranza da spariziun tenor
 l'art. 6 al. 3 da questa lescha.
 3
 La suprastanza communala da l'ultim lieu da domicil da l'accusà è l'autoritad cumpetenta per plants da paternitad tenor l'artitgel 261 alinea 2.
-4 7)
-La suprastanza communala u l'uffizi designà da quella al lieu da domidomicil da la persuna cun dretg da pretensiuns è cumpetenta per l'agid
-d'incasso tenor l'artitgel 131 alinea 1.
+
 1) versiun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004, 1027;
 
 PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner 2005,
 entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en vigur
 retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
 2) CS 211.112.2
-3) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+3) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
 4) versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 3
 5) versiun tenor l'art. 1 cifra 4 da la lescha davart l'adattaziun da leschas a la lescha
 federala davart il partenadi registrà da pèrs da la medema schlattaina, CUL
 2006, FUC 4891; entrà en vigur il 1. d'avrigl 2007
 6) versiun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 3
-7) integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 3
 
 2
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
 210.100
 
-5 1)
+4 1)
+La suprastanza communala u l'uffizi ch'ella ha designà al lieu da domicil da la persuna cun dretg da mantegniment è cumpetenta per l'agid d'incasso tenor ils artitgels 131 alinea 1 e 290.
+5 2)
 La suprastanza communala u l'uffizi ch'ella ha designà è cumpetent per
-conservar disposiziuns testamentaras e contracts d'ierta (art. 504, 505). 2)
-6 3)
+conservar disposiziuns testamentaras e contracts d'ierta (art. 504, 505). 3)
+6 4)
 La suprastanza communala u l'uffizi ch'ella ha designà retschaiva l'annunzia davart mortoris da persunas ch'èn mortas en lur lieu da domicil e la
 communitgescha immediatamain a l'uffizi da stadi civil cumpetent.
-7 4)
+7 5)
 La suprastanza communala da l'ultim lieu da domicil d'ina persuna u
 l'uffizi ch'ella ha designà fa immediatamain a savair a l'administraziun
-chantunala da taglia ils mortoris ch'en vegnids annunziads ad ella u ad el.
+chantunala da taglia ils mortoris ch'èn vegnids annunziads ad ella u ad el.
 Disposiziuns testamentaras e contracts d'ierta che vegnan conservads tar
-la vischnanca ston vegnir tramess vinavant a la dretgira districtuala. 5)
+la vischnanca ston vegnir tramess vinavant a la dretgira districtuala. 6)
 
 Art. 15
 3. la regenza
 La regenza è cumpetenta per ils suandants cas:
-1. art. 30 al. 1, permissiun da midadas da nums 6);
+1. art. 30 al. 1, permissiun da midadas da nums 7);
 2. art. 57 al. 3, art. 78 ed art. 89 al. 1, plant da dissoluziun d'ina persuna
 giuridica;
-3. 7)art. 106 al. 1, plant sin nunvalaivladad da la lètg 8);
+3. 8)art. 106 al. 1, plant sin nunvalaivladad da la lètg 9);
 1
 
-1)
+1) versiun tenor CCG dals 7 da december 2011; M dals 20 da settember 2011,
 
-integraziun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà
+1009; PCG 2011/2012, 463; mess en vigur cun CR dals 11 da december 2012
+per il 1. da schaner 2013
+2)
+integrà tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 en vigur il 1. da schaner 2011
-2) cf. art. 69 ss. da questa lescha
-3) integraziun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004,
-1027; PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner
-2005, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en
-vigur retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005;
-nova numeraziun da l'alinea en consequenza da l'integraziun da l'al. 5
-4) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-vigur il 1. da schaner 2011
-5) cf. art. 72 al. 1 da questa lescha
-6) tras l'art. 3 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
+3) cf. art. 69 ss. da questa lescha
+4) integrà tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004, 1027;
+PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner 2005,
+entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en vigur
+retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005; nova
+numeraziun da l'alinea en consequenza da l'integraziun da l'al. 5
+5) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
+en vigur il 1. da schaner 2011
+6) cf. art. 72 al. 1 da questa lescha
+7) tras l'art. 3 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
 als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
 permetter midadas da num delegada a l'uffizi da fatgs da polizia e da dretg civil;
 entrà en vigur il 1. da schaner 2009
-7) versiun tenor l'art. 1 cifra 4 da la lescha davart l'adattaziun da leschas a la lescha
+8) versiun tenor l'art. 1 cifra 4 da la lescha davart l'adattaziun da leschas a la lescha
 federala davart il partenadi registrà da pèrs da la medema schlattaina, CUL
 2006, FUC 4891; entrà en vigur il 1. d'avrigl 2007
-8) tras l'art. 3 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
+9) tras l'art. 3 da l'ordinaziun davart la delegaziun da cumpetenzas da la regenza
 als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
 purtar plant sin nunvalaivladad da la lètg delegada a l'uffizi da fatgs da polizia e
 da dretg civil; entrà en vigur il 1. da schaner 2009
-1-7-2011
+1-1-2013
 
 3
 
@@ -175,9 +177,10 @@ da dretg civil; entrà en vigur il 1. da schaner 2009
 
 Lescha introductiva tar il cudesch civil svizzer
 1)art. 9 al. 2 LPart, plant sin nunvalaivladad dal partenadi registrà 2);
-art. 882, surveglianza, sch'i vegn tratg la sort tar brevs da rendita;
-art. 885, autorisaziun da constituir impegnaziuns da muvel;
-art. 907, permissiun per exequir la professiun d'emprestar daners cunter pegn;
+registrà 2);
+5. art. 882, surveglianza, sch'i vegn tratg la sort tar brevs da rendita;
+6. art. 885, autorisaziun da constituir impegnaziuns da muvel;
+7. art. 907, permissiun per exequir la professiun d'emprestar daners cunter pegn;
 8. art. 43 al. 2 e 3 LDIP 3), permissiun da maridar per persunas estras 4).
 estras 4).
 2 5)
@@ -187,19 +190,16 @@ Cunter decisiuns da la regenza tenor l'alinea 1 cifras 1 e 5 fin 8 po vegnir app
 dretg federal na prevesa betg in'autra instanza.
 
 4.
-5.
-6.
-7.
 
 4. l'administraziun chantunala
 
 Art. 15a 9)
-1
 Per l'expulsiun immediata tenor l'artitgel 28b alinea 4 è cumpetenta la
 polizia chantunala. La procedura sa drizza tenor la lescha da polizia 10).
 2
 La regenza po installar in post da cussegliaziun per persunas violentas e
 designescha il post cumpetent.
+1
 
 1) versiun tenor l'art. 1 cifra 4 da la lescha davart l'adattaziun da leschas a la lescha
 
@@ -214,19 +214,19 @@ da polizia e da dretg civil; entrà en vigur il 1. da schaner 2009
 als departaments ed als posts da servetsch (DG 170.340) vegn la cumpetenza da
 permetter maridaglias da persunas estras delegada a l'uffizi da fatgs da polizia e
 da dretg civil; entrà en vigur il 1. da schaner 2009
-5) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-vigur il 1. da schaner 2011
+5) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
+en vigur il 1. da schaner 2011
 6) cf. ordinaziun, DG 170.340
-7) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-vigur il 1. da schaner 2011
+7) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
+en vigur il 1. da schaner 2011
 8) CS 272
-9) integraziun tenor l'art. 49 cifra 1 da la lescha davart l'execuziun giudiziala, DG
+9) integrà tenor l'art. 49 cifra 1 da la lescha davart l'execuziun giudiziala, DG
 350.500; entrà en vigur il 1. da schaner 2010
 10) DG 613.000
 
 4
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -274,20 +274,20 @@ La publicaziun d'ina chaussa chattada d'ina valur evidentamain pitschna
 
 1) versiun
 
-tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
 2) DG 370.100
-3) abolì tenor l'agiunta tar la lescha davart la giurisdicziun administrativa (LGA);
+3) abolì tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
-4) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-vigur il 1. da schaner 2011
+4) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
+en vigur il 1. da schaner 2011
 5) CS 272
 6) versiun tenor l'art. 51 da la lescha davart il notariat, DG 210.300; entrà en vigur
 il 1. da matg 2005
 7) abolì tenor l'art. 51 da la lescha davart il notariat, DG 210.300; entrà en vigur il
 1. da matg 2005
 8) CS 210
-1-7-2011
+1-1-2013
 
 5
 
@@ -302,8 +302,9 @@ resalvada, medemamain la publicaziun en il fegl uffizial svizzer da commerzi ch'
 II. Publicaziun
 repetida
 
-I. Circuls da stadi
-civil, uffizis da
+I. Circuls
+da stadi civil,
+uffizis da
 stadi civil
 
 Art. 19
@@ -346,14 +347,14 @@ Elegiblas èn persunas ch'adempleschan las premissas da la lescha federala e che
 
 d'october 2004; M dals 29 da zercladur 2004, 1027; PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner 2005, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en vigur retroactivamain cun CR dal
 1. da favrer 2005 per il 1. da schaner 2005
-3) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+3) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
-4) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+4) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
 
 6
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -390,21 +391,21 @@ l'art. 87 OSC;
 5. recurs cunter disposiziuns dals funcziunaris da stadi civil tenor l'art.
 90 al. 1 OSC;
 
-1) integraziun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004,
+1) integrà tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004, 1027;
 
-1027; PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner
-2005, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en
-vigur retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
-2) integraziun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004,
-1027; PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner
-2005, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en
-vigur retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
-3) integraziun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004,
-1027; PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner
-2005, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en
-vigur retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
+PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner 2005,
+entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en vigur
+retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
+2) integrà tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004, 1027;
+PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner 2005,
+entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en vigur
+retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
+3) integrà tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004, 1027;
+PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner 2005,
+entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en vigur
+retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
 4) CS 211.112.2
-1-7-2011
+1-1-2013
 
 7
 
@@ -449,13 +450,13 @@ b) mida – sin dumonda – l'organisaziun e l'intent d'ina fundaziun;
 c) dissolva ina fundaziun, sche ses intent è daventà nuncuntanschibel;
 d) porta plant sin dissoluziun d'ina fundaziun, sche l'intent da la fundaziun è daventà illegal u immoral.
 
-1) integraziun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004,
+1) integrà tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004, 1027;
 
-1027; PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner
-2005, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en
-vigur retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
-2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-vigur il 1. da schaner 2011
+PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner 2005,
+entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en vigur
+retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
+2) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
+en vigur il 1. da schaner 2011
 3) CS 272
 4) versiun tenor CCG dals 22 d'october 2007; M dals 26 da zercladur 2007, 355;
 PCG 2007/2008, 225; mess en vigur retroactivamain cun CR dals 5 da favrer
@@ -469,7 +470,7 @@ PCG 2007/2008, 225; mess en vigur retroactivamain cun CR dals 5 da favrer
 
 8
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -489,9 +490,9 @@ Svizra orientala e la lescha federala davart la prevenziun professiunala ment da
 per vegls, survivents ed invaliditad (LPP) 6).
 Art. 22
 1
-La surveglianza da las fundaziuns ecclesiasticas da las baselgias chantu- 7 )III. SurveglianSurveglianza da
+La surveglianza da las fundaziuns ecclesiasticas da las baselgias chantu- 7 )III. Surveglianza da las
 nalas vegn exequida dals organs da las baselgias chantunalas.
-las fundaziuns da
+fundaziuns da
 2
 las baselgias
 La surveglianza suprema è chaussa da la regenza.
@@ -519,7 +520,7 @@ CR dals 22 da matg 2007 per il 1. da fanadur 2007
 3) abolì tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG
 2006/2007, 205; il termin da referendum è scadì ils 6 da december 2006, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en vigur cun
 CR dals 22 da matg 2007 per il 1. da fanadur 2007
-4) integraziun tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG
+4) integrà tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5; PCG
 2006/2007, 205; il termin da referendum è scadì ils 6 da december 2006, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en vigur cun
 CR dals 22 da matg 2007 per il 1. da fanadur 2007
 5) DG 219.160
@@ -531,7 +532,7 @@ cun CR dals 22 da matg 2007 per il 1. da fanadur 2007
 8) abolì tenor CCG dals 22 d'october 2007; M dals 26 da zercladur 2007, 355;
 PCG 2007/2008, 225; mess en vigur retroactivamain cun CR dals 5 da favrer
 2008 per il 1. da schaner 2008
-1-7-2011
+1-1-2013
 
 9
 
@@ -576,7 +577,7 @@ PCG 2007/2008, 225; mess en vigur retroactivamain cun CR dals 5 da favrer
 2) abolì tenor CCG dals 22 d'october 2007; M dals 26 da zercladur 2007, 355;
 PCG 2007/2008, 225; mess en vigur retroactivamain cun CR dals 5 da favrer
 2008 per il 1. da schaner 2008
-3) integraziun tenor il conclus dal pievel dals 25 da zercladur 1995; M dals 15 da
+3) integrà tenor il conclus dal pievel dals 25 da zercladur 1995; M dals 15 da
 november 1994, 559; PCG 1994/95, 883
 4) nova numeraziun tenor CCG dals 31 d'avust 2006; M dals 24 d'avrigl 2006, 5;
 PCG 2006/2007, 205; il termin da referendum è scadì ils 6 da december 2006,
@@ -586,12 +587,12 @@ cun CR dals 22 da matg 2007 per il 1. da fanadur 2007
 PCG 2007/2008, 225; mess en vigur retroactivamain cun CR dals 5 da favrer
 2008 per il 1. da schaner 2008
 6) DG 370.100
-7) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-vigur il 1. da schaner 2011
+7) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
+en vigur il 1. da schaner 2011
 
 10
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -643,7 +644,7 @@ Ils commembers na pon betg pretender ina partiziun dals bains da l'associaziun.
 3
 L'associaziun sco tala ha il dretg da prender conclus davart l'administraziun ed il diever sco er davart la midada, l'impegnaziun e l'alienaziun dals
 
-1-7-2011
+1-1-2013
 
 11
 
@@ -653,8 +654,9 @@ Lescha introductiva tar il cudesch civil svizzer
 bains da l'associaziun. Tras lescha è necessaria per l'alienaziun ina maioritad da dus terzs dals commembers respectivamain dals dretgs parzials.
 
 VII. Tractament
-dals dretgs parzials tenor il
-register funsil
+dals dretgs
+parzials tenor
+il register funsil
 
 VIII. Dissoluziun
 da l'associaziun
@@ -694,576 +696,695 @@ Per las associaziuns che servan ad intents publics restan resalvads il dretg
 public e la surveglianza chantunala.
 1) versiun
 
-tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
 2) DG 217.550
-3) versiun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+3) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
 4) CS 210
 5) CS 220
 
 12
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
 2.
 
-DRETG DA FAMIGLIA
+DRETG DA FAMIGLIA 1)
 
 A.
 
-Dretg da l'uffant
+Adopziun
 
 210.100
 
 Art. 36
 1
-I. Adopziun
-... 1)
-1. incumbensa
-2 2)
-L'uffizi chantunal dal servetsch social u il servetsch social regiunal re- dals servetschs
-spectivamain il servetsch social communal – là, nua ch'i dat in tal – dat ils socials
-rapports necessaris per l'adopziun a l'autoritad tutelara cumpetenta ed a la
-dretgira districtuala sco autoritad da surveglianza tutelara.
-3
-... 3)
-Art. 37 4)
-La dretgira districtuala è cumpetenta per la decisiun davart l'adopziun 2. cumpetenza,
+L'autoritad da protecziun da l'uffant e da creschids decida davart l'adop- 1. Cumpetenza,
 procedura
-(art. 268).
+ziun.
 2
-Per la procedura valan las prescripziuns davart la procedura davant las
-autoritads tutelaras confurm al senn.
+Ella po incaricar posts adattads da far scleriments.
+3
+Las autoritads communalas, regiunalas e chantunalas sco er terzas persunas èn obligadas da dar las infurmaziuns ch'èn necessarias per decider davart l'adopziun. Il secret professiunal resta resalvà.
+4
+La procedura ed il recurs sa drizzan tenor las disposiziuns generalas da
+questa lescha.
+Art. 36a
 1
+La regenza designescha l'autoritad che coordinescha la procedura con- 2. Enconucernent las infurmaziuns davart las persunalias dals geniturs biologics e schientscha
+da la derivanza
+che sustegna e cusseglia l'uffant, sch'el giavischa quai (art. 268c).
+2
+Questa autoritad po en spezial incaricar posts adattads da far ulteriurs
+scleriments, da cussegliar l'uffant sco er d'entrar en contact e d'intermediar
+il contact cun ils geniturs.
 
-Art. 38 5)
-Cunter la decisiun po vegnir recurrì cun appellaziun tenor il cudesch da 3. meds legals
-procedura civila tar la dretgira chantunala.
-Art. 39
-Sch'il bab u sche la mamma n'ademplescha betg l'obligaziun da mante- II. Dretg da
-gniment, sto – sin dumonda – l'autoritad cumpetenta u l'uffizi cumpetent mantegniment
-1. agid d'incasso
-da la vischnanca da domicil da l'uffant cun dretg da mantegniment gidar
-en moda adequata e gratuita tar l'execuziun dal dretg da mantegniment
-(art. 290).
+B.
 
-1) abolì tenor l'art. 22 da la lescha davart ils uffants confidads, DG 219.050; entrà
+Dretg da mantegniment
 
-en vigur il 1. da fanadur 2007
-2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+Art. 37
+La vischnanca da domicil da l'uffant cun dretg da mantegniment paja ina Pajaments
+summa anticipada per ses mantegniment, sch'ils geniturs n'adempleschan anticipads
+betg lur obligaziun da mantegniment (art. 293 al. 2).
 
-vigur il 1. da schaner 2011
-3) abolì tenor l'art. 22 da la lescha davart ils uffants confidads, DG 219.050; entrà
+C.
 
-en vigur il 1. da fanadur 2007
-4) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+Protecziun da l'uffant e da creschids
 
-vigur il 1. da schaner 2011
-5) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+Art. 38
+1
+Igl existan las suandantas autoritads da protecziun da l'uffant e da cre- I. Autoritad
+da protecziun
+schids:
+da l'uffant
+e da creschids
+a) Engiadina/vals dal sid (districts dal Bernina, da l'En e da Malögia);
+organisaziun
+b) Grischun central/Moesa (districts da l'Alvra, dal Rain posteriur e da 1.
+e cumpetenza
+geografica
+la Moesa);
+c) Grischun dal nord (districts da Landquart, da la Plessur e dal Plaun);
+1) versiun tenor CCG dals 7 da december 2011; M dals 20 da settember 2011,
 
-vigur il 1. da schaner 2011
-1-7-2011
+1009; PCG 2011/2012, 463; mess en vigur cun CR dals 11 da december 2012
+per il 1. da schaner 2013
+1-1-2013
 
 13
 
 210.100
 
-2. pajament
-anticipà
-
-III. Protecziun
-da l'uffant
-
 Lescha introductiva tar il cudesch civil svizzer
-
-Art. 40
-1
-La vischnanca da domicil da l'uffant cun dretg da mantegniment fa pajaments anticipads per ses mantegniment, sch'ils geniturs n'adempleschan
-betg lur obligaziun da mantegniment (art. 293 al. 2).
+d) Partenz/Tavau (district dal Partenz/Tavau);
+e) Surselva (district da la Surselva).
 2
-Il cussegl grond relascha in'ordinaziun correspundenta 1).
-Art. 41
-Per la procedura per ordinar, per midar u per abolir mesiras per la protecziun da l'uffant (art. 307 fin 310 e 312 fin 313) valan las disposiziuns
-davart la procedura davant las autoritads tutelaras confurm al senn (art.
-52 ss. da questa lescha).
-2
-Tgi che survegn enconuschientscha d'in cas che po dar chaschun da
-prender mesiras per la protecziun da l'uffant, è obligà da l'annunziar.
+Ils commembers da las autoritads èn autorisads ed obligads da far substituziuns en autras autoritads da protecziun da l'uffant e da creschids.
 3
-L'autoritad tutelara, ils servetschs socials, las suprastanzas communalas e
-la polizia chantunala èn obligads da retschaiver talas annunzias e da las
-trametter a l'autoritad cumpetenta.
-4 2)
-La regenza relascha in'ordinaziun davart la collavuraziun en la protecziun da la giuventetgna (art. 317).
-1
+Las autoritads da protecziun da l'uffant e da creschids èn suttamessas
+administrativamain al departament che vegn designà da la regenza.
 
-B.
-I. Autoritads
-da surveglianza
+2. posiziun ed
+incumbensas
 
-II. Autoritad
-tutelara
-1. elecziun
+3. direcziun
 
-Autoritads tutelaras ed organs tutelars
-
-Art. 42
-1 3)
-La dretgira districtuala è cumpetenta sco autoritad da surveglianza
-d'emprima instanza per quels cas, per ils quals il dretg federal prevesa il
-consentiment da l'autoritad da surveglianza tutelara ubain transferescha la
-decisiun a tala.
-2
-La dretgira chantunala è l'autoritad da surveglianza da segunda instanza.
-Ella surveglia tut ils fatgs tutelars.
-Art. 43
-Il cussegl cirquital elegia per mintga circul in'autoritad tutelara per ina
-perioda d'uffizi da 4 onns. Quella consista dal president, dal vicepresident,
-d'in u da trais assessurs e da dus u da quatter suppleants. Sco president po
-1 4)
-
-1) ordinaziun davart il pajament anticipà da contribuziuns al mantegniment per uf-
-
-fants cun dretg da mantegniment, DG 215.050
-2) versiun tenor l'art. 22 da la lescha davart ils uffants confidads, DG 219.050; en-
-
-trà en vigur il 1. da fanadur 2007
-3) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-
-vigur il 1. da schaner 2011
-4) versiun tenor il conclus dal pievel dals 12 da mars 2000; M dals 23 da favrer
-
-1999, 57; PCG 1999/2000, 179 (emprima lectura), 417 (segunda lectura)
+4. surveglianza
 
 14
 
-1-7-2011
+Art. 39
+Las autoritads da protecziun da l'uffant e da creschids èn autoritads chantunalas ch'èn independentas en l'applicaziun dal dretg.
+2
+Ellas adempleschan las incumbensas da la protecziun da l'uffant e da
+creschids che vegnan attribuidas ad ellas tras il cudesch civil svizzer e tras
+l'ulteriur dretg federal, nun ch'il dretg chantunal delegheschia questas
+cumpetenzas ad in'autra autoritad.
+1
+
+Art. 40
+1
+Ils manaders da las autoritads da protecziun da l'uffant e da creschids
+furman la direcziun.
+2
+Cun resalva da las cumpetenzas da l'autoritad da surveglianza ha la
+direcziun en spezial las suandantas incumbensas:
+a) coordinaziun e collavuraziun;
+b) svilup d'ina pratica unitara;
+c) regulaziun da la substituziun tranter las autoritads;
+d) barat d'infurmaziuns e d'experientschas;
+e) conclusiun da la cunvegna da prestaziun cun il departament e realisaziun da questa cunvegna;
+f) controlla dal preventiv;
+g) garanzia d'ina scolaziun e furmaziun supplementara professiunala
+dals commembers da las autoritads, dals assistents professiunals e
+dals assistents privats.
+3
+Ella fa il preventiv per mauns da la regenza e suttametta al departament
+propostas per fixar standards sco er per sviluppar e per garantir la qualitad.
+4
+La direcziun sa constituescha sezza. Il parsura la represchenta envers il
+departament.
+Art. 41
+Las autoritads da protecziun da l'uffant e da creschids vegnan survegliadas da la regenza.
+2
+En il rom da las cumpetenzas da surveglianza po ella dar directivas a las
+autoritads da protecziun da l'uffant e da creschids.
+1
+
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
 210.100
 
-mo vegnir elegì tgi che n'ha betg anc cuntanschì il 70avel onn da vegliadetgna.
-2 1)
-Ils cussegls cirquitals da dus u da plirs circuls pon concluder d'instituir
-in'autoritad tutelara communabla. Questa cunvegna basegna l'approvaziun
-da la dretgira chantunala.
+Art. 42
+Sco sedia da l'autoritad da protecziun da l'uffant e da creschids ed uschia 5. sedia
+er sco domicil da l'uffant avugadà (art. 25 al. 2) e da la persuna maiorenna
+che stat sut in'assistenza cumplessiva (art. 26) vala la vischnanca:
+a) en la quala la persuna pertutgada ha ses domicil il mument che l'avugadia u l'assistenza cumplessiva vegn constituida; u
+b) en la quala ella transferescha ses domicil suenter la constituziun da
+l'avugadia u da l'assistenza cumplessiva.
+Art. 43
+1
+Las autoritads da protecziun da l'uffant e da creschids sa cumponan min- 6. cumposiziun
+tgamai:
+a) d'in manader en uffizi cumplain;
+b) d'almain dus ulteriurs commembers da l'autoritad en uffizi cumplain
+u principal;
+c) da referendaris qualifitgads e d'ulteriurs collavuraturs dal secretariat.
+2
+Ils commembers da las autoritads han la qualificaziun persunala e professiunala necessaria.
 3
-L'autoritad tutelara elegia in actuar ed in cassier che na ston betg esser
-commembers da questa autoritad.
+Sche las relaziuns pretendan quai, pon persunas cun enconuschientschas
+spezialas vegnir engaschadas sco commembras da las autoritads en uffizi
+accessoric.
 Art. 44
 1
-L'autoritad tutelara è cumpetenta per las incumbensas che la vegnan 2. cumpetenza
-attribuidas dal cudesch civil svizzer sco er en spezial per ordinar e per materiala
-abolir las suandantas mesiras:
-1. avugadaziun (art. 373, 433);
-2. consulenza (art. 396, 439);
-3. assistenza (art. 396, 439);
-4. privaziun da la libertad per motivs da provediment (art. 397b).
+La regenza elegia mintgamai il manader sco er ils ulteriurs commembers 7. engaschament
+e prevenziun
+da l'autoritad.
+professiunala
 2
-L'autoritad tutelara è autorisada da prender mesiras adequatas per proteger la persuna pertutgada da la privaziun da la libertad per motivs da provediment (art. 397a ss.) u per evitar che quella vegnia danovamain collocada en in stabiliment suenter sia relaschada.
+La cumpetenza per engaschar e per relaschar ils ulteriurs collavuraturs sa
+drizza tenor la lescha dal persunal.
+3
+Las relaziuns d'engaschament e la prevenziun professiunala dals commembers da l'autoritad, dals referendaris qualifitgads e dals ulteriurs collavuraturs sa drizzan tenor il dretg chantunal da persunal respectivamain
+da prevenziun.
 Art. 45
+Il manader maina l'autoritad da protecziun da l'uffant e da creschids en 8. gestiun
+quai che reguarda il persunal, il manaschi e l'organisaziun. El surveglia
+l'entira activitad e represchenta l'autoritad vers anora.
+Art. 45a
 1
-Sch'il sectur da cumpetenza da l'autoritad tutelara cumpiglia pliras visch- 3. cumpetenza
-nancas, vala sco sedia da l'autoritad tutelara e consequentamain sco lieu locala
-da domicil da la persuna avugadada en il senn da l'artitgel 25 alinea 2
-quella vischnanca:
-1. en la quala la persuna avugadada ha gì ses lieu da domicil il mument
-che la tutela è vegnida constituida; u
-2. en la quala ella ha transferì sia dimora usitada cun il consentiment da
-l'autoritad tutelara entaifer ses sectur da cumpetenza; u
-3. en la quala ella ha ses domicil usità il mument che la tutela vegn
-transferida d'ina autra autoritad tutelara.
+La regenza designescha l'autoritad centrala per las convenziuns interna- 9. cunvegnas
+ziunalas en ils secturs da la protecziun da l'uffant e da creschids sco er internaziunalas
+l'autoritad d'execuziun per repatriaziuns d'uffants.
 2
-La dretgira chantunala po disponer il transferiment da la tutela a l'autoritad
-tutelara da domicil, sch'in burgais dal chantun che abitescha en il chantun
-sto vegnir avugadà u è gia avugadà ordaifer il sectur da cumpetenza da
-l'autoritad tutelara da domicil.
-Art. 46
-1
-Las autoritads tutelaras incasseschan taxas da quellas persunas, per las 4. cuvrir ils custs
-qualas lur servetschs vegnan duvrads.
-
-1) versiun tenor il conclus dal pievel dals 12 da mars 2000; M dals 23 da favrer
-
-1999, 57; PCG 1999/2000, 179 (emprima lectura), 417 (segunda lectura)
-1-7-2011
+Questa autoritad po incaricar posts adattads d'ademplir tschertas incumbensas, en spezial da sclerir la situaziun da l'uffant e da la famiglia a l'ex1-1-2013
 
 15
 
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer
+teriur, da realisar proceduras da mediaziun giudizialas ed extragiudizialas
+a l'exteriur sco er da repatriar in uffant.
+
+II. Assistenzas
+professiunalas
+1. posiziun ed
+incumbensas
+
+2. cumposiziun
+
+3. premissas
+d'engaschament
+
+4. gestiun
+
+III. Gestiun da
+las assistenzas
+1. en general
+
+16
+
+Art. 46
+1
+Manar l'assistenza professiunala è ina incumbensa regiunala. Las regiuns
+pon ademplir sulettas u cuminaivlamain questa incumbensa.
 2
-A persunas basegnusas pon las taxas vegnir relaschadas dal tuttafatg u
-parzialmain. Las taxas pon vegnir adossadas al petent, sche quel ha fatg
-ina dumonda u ina denunzia en moda evidentamain abusiva.
+Per incumbensa da las autoritads da protecziun da l'uffant e da creschids
+mainan las assistenzas professiunalas las mesiras ch'èn vegnidas ordinadas
+en la protecziun da l'uffant e da creschids.
 3
-Ils custs per exequir las mesiras tutelaras ston vegnir surpigliads da quellas persunas, a las qualas la disposiziun sa referescha. Sch'ellas u sche lur
-geniturs e sche lur confamigliars n'èn betg en cas da pajar ils custs senza
-ch'ellas sezzas u lur famiglia vegnissan en miseria, ston ils custs vegnir
-surpigliads tenor las prescripziuns legalas davart il sustegn public e davart
-l'obligaziun da sustegnair ils confamigliars.
-
-5. rapport
-e rendaquint
-
-6. supplements
-
-7. responsabladad
-
-III. Avugadia
-da famiglia
-
+Ellas èn cumpetentas per cussegliar e per sustegnair ils avugads ed assistents privats.
 Art. 47
-L'autoritad tutelara sto preschentar a l'autoritad electorala il quint da
-l'onn da gestiun passà ensemen cun in rapport davart la gestiun.
+Las assistenzas professiunalas sa cumponan per regla mintgamai d'in
+manader, dals assistents professiunals e dals collavuraturs dal secretariat.
 2
-Suenter l'examinaziun e suenter l'approvaziun dal rapport e dal quint trametta l'autoritad electorala quels ensemen cun eventualas remartgas a la
-regenza ed a la dretgira chantunala.
+Las regiuns ston procurar ch'i vegnian creadas ed occupadas las plazzas
+ch'èn necessarias per pudair ademplir las incumbensas en moda adequata
+ed a temp.
+3
+En cas che la regiun è negligenta, po l'autoritad da surveglianza nominar
+– sin dumonda da l'autoritad da protecziun da l'uffant e da creschids – in
+assistent professiunal sin custs da la regiun.
 1
 
 Art. 48
 1
-Ils circuls ston pajar anticipadamain ils custs da l'autoritad tutelara ed als
-surpigliar, uschenavant che quels na vegnan betg cuvrids da taxas.
+Sco assistent professiunal po vegnir engaschà, tgi che ha la qualificaziun
+persunala necessaria ed in diplom renconuschì, per regla en ils secturs
+lavur sociala, pedagogia/psicologia u dretg.
 2
-La regenza po conceder als circuls contribuziuns chantunalas da 10 fin
-30 pertschient da lur expensas per ils fatgs tutelars ed ultra da quai da 10
-fin 50 pertschient da lur expensas per l'avugadia uffiziala. Questas contribuziuns pon vegnir fatgas dependentas da la fusiun ad in'avugadia uffiziala. Las premissas e la dimensiun da las contribuziuns vegnan fixadas tras
-in'ordinaziun da la regenza 1).
-3 2)
-Davart la garanzia da contribuziuns, per las qualas i n'exista nagins
-dretgs legals, decida la regenza definitivamain.
+En cas excepziunals motivads e cun il consentiment da l'autoritad da protecziun da l'uffant e da creschids cumpetenta poi vegnir desistì da la premissa d'in diplom renconuschì.
+3
+Per engaschar ils assistents professiunals po vegnir clamà il sustegn consultativ da l'autoritad da protecziun da l'uffant e da creschids.
+
 Art. 49
-Sch'il donn, per il qual l'avugà u ils commembers da l'autoritad tutelara èn
-responsabels, na vegn betg cuvrì, stat bun en emprima lingia il circul ed
-en segunda lingia il chantun (art. 427 al. 2) per la perdita.
+Il manader maina l'assistenza professiunala en quai che reguarda il persunal, il manaschi e l'organisaziun. El surveglia l'entira activitad e represchenta l'assistenza professiunala vers anora.
 Art. 50
-Las prescripziuns da questa lescha vegnan applitgadas confurm al senn
-per l'avugadia da famiglia.
+1
+Ils assistents professiunals mainan las assistenzas che l'autoritad da protecziun da l'uffant e da creschids na deleghescha betg ad ina terza persuna.
 
-1) DG 215.200
-2) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
-
-(LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
-
-16
-
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
 210.100
 
-Art. 51
-1 1)
-Il cussegl cirquital è cumpetent per crear la plazza d'in avugà uffizial e IV. Avugadia
-per fixar la salarisaziun da tal. Sin proposta da l'autoritad tutelara elegia el uffiziala
-l'avugà uffizial.
+Las disposiziuns davart la gestiun da las assistenzas valan confurm al
+senn per il sectur da la protecziun da l'uffant.
 2
-Dus u plirs circuls pon manar communablamain in'avugadia uffiziala. Ils
-detagls vegnan reglads dals circuls participads.
 
-C.
-
-Procedura davant las autoritads tutelaras
-
+Art. 50a
+Ils assistents èn suttamess a la surveglianza professiunala da l'autoritad da 2. surveglianza
+protecziun da l'uffant e da creschids; quella als po dar instrucziuns.
+Art. 50b
+L'autoritad da protecziun da l'uffant e da creschids po adossar ils custs da 3. execuziun
+l'execuziun d'uffizi ad assistents che n'adempleschan culpaivlamain betg d'uffizi
+lur obligaziuns legalas.
+Art. 51
+1
+IV. Collocaziun
+L'autorisaziun d'ordinar ina collocaziun per motivs d'assistenza ha:
+per motivs
+a) mintga medi che ha la permissiun da pratitgar independentamain la d'assistenza
+1. collocaziun
+professiun en il chantun, numnadamain:
+tras il medi
+1. medis dal provediment medicinal da basa;
+a) ordinaziun
+2. medis cun in titel da spezialist da psichiatria e da psicoterapia;
+3. medis cun in titel da spezialist da psichiatria e da psicoterapia
+d'uffants e da giuvenils;
+b) mintga medi districtual;
+c) il medi responsabel da l'instituziun collocanta.
+2
+Per l'execuziun po vegnir clamà l'agid da la polizia.
+3
+La decisiun da collocaziun dal medi sto vegnir communitgada immediatamain a l'autoritad da protecziun da l'uffant e da creschids sco er al represchentant legal.
+Art. 51a
+Sche la collocaziun tras il medi dura pli ditg che 6 emnas, sto l'instituziun b) prolungaziun
+inoltrar a l'autoritad da protecziun da l'uffant e da creschids ina dumonda
+motivada per cuntinuar cun la mesira, e quai il pli tard 10 dis da lavur
+avant la fin da quest termin.
 Art. 52
 1
-L'autoritad tutelara è obligada d'uffizi d'agir, uschespert ch'ella survegn I. Procedura
-davant las autoenconuschientscha d'in motiv per intervegnir.
-ritads tutelaras
+Per dischlocar la persuna pertutgada en in'autra instituziun dovri ina
+nova decisiun da collocaziun.
 2
-Las suandantas prescripziuns davart la procedura valan per l'ordinaziun, 1. en general
-per la midada u per l'aboliziun da mesiras tutelaras tras l'autoritad tutelara.
+La cumpetenza sa drizza tenor la cumpetenza per la relaschada.
 Art. 53
 1
-Sch'in privel smanatscha, po il president prender las mesiras provisoricas 2. mesiras
-dal
-necessarias sin atgna iniziativa en quels cas che l'autoritad tutelara è auto- provisoricas
-president tutelar
-risada d'intervegnir.
-2
-La persuna pertutgada sto l'emprim vegnir interrogada dal president cun
-far in protocol, ed ils motivs da la mesira provisorica previsa la ston vegnir explitgads. Sche quai n'è betg pussaivel per motivs spezials, sto l'interrogaziun per regla vegnir prendida suenter il pli tard entaifer 5 dis dapi
-l'execuziun.
-3
-Sche la mesira è ina privaziun da la libertad per motivs da provediment,
-vegn ultra da quai applitgà l'artitgel 55 da questa lescha confurm al senn.
-4
-En ils ulteriurs cas relascha il president ina disposiziun motivada en scrit,
-la quala el communitgescha er als commembers da l'autoritad tutelara.
-Sch'i vegn fatg protesta cunter questa disposiziun, decida l'autoritad
-tutelara immediatamain davart quest cas e communitgescha quai a las
-persunas pertutgadas en ina decisiun motivada e contestabla.
-Art. 54
-Per quels cas ch'in privel smanatscha, u sch'ina persuna è psichicamain 3. disposiziuns
-concermalsauna, pon ils medis cun dretg da pratitgar en il chantun ordinar la col- spezialas
-nent la privaziun
-locaziun en in stabiliment adattà er senza il consentiment da l'autoritad tu- da la libertad per
-motivs da provetelara.
-diment
-a) collocaziun
-tras il medi
-
-1) versiun tenor il conclus dal pievel dals 12 da mars 2000; M dals 23 da favrer
-
-1999, 57; PCG 1999/2000, 179 (emprima lectura), 417 (segunda lectura)
-1-7-2011
+L'instituziun decida davart la relaschada en cas d'ina collocaziun tras il 3. relaschada
+medi fin a 6 emnas sco er en cas singuls, sche l'autoritad da protecziun da
+l'uffant e da creschids l'ha surdada la cumpetenza da relaschar la persuna
+pertutgada.
+1-1-2013
 
 17
 
 210.100
 
-b) procedura
-
-c) obligaziun
-dal stabiliment
-d'examinar
-e d'orientar
-
-4. decisiun da
-l'autoritad tutelara
-a) inquisiziun
-
 Lescha introductiva tar il cudesch civil svizzer
+Sche l'autoritad da protecziun da l'uffant e da creschids è cumpetenta per
+la relaschada, sto l'instituziun far ina dumonda motivada, uschespert che
+las premissas per la collocaziun n'èn betg pli ademplidas.
 
-Art. 55
-1 1)
-Sch'il stadi da la persuna pertutgada permetta, sto mintga instanza da
-collocaziun explitgar a la persuna pertutgada ils motivs da la mesira ed en
-mintga cas la communitgar en scrit ch'i po vegnir recurrì cunter questa decisiun entaifer 10 dis tar la dretgira districtuala.
 2
-Sche la collocaziun vegn disponida da l'avugà (art. 405a al. 1 ed art. 406
-al. 2), sto ultra da quai vegnir infurmada l'autoritad tutelara cumpetenta
-immediatamain suenter la collocaziun.
-3
-Per l'execuziun po – sch'i fa da basegn – vegnir fatg diever da l'agid da la
-polizia.
-Art. 56
-2)La direcziun dal stabiliment respectivamain da la clinica infurmescha
-immediatamain ed en scrit mintga persuna che vegn collocada ch'ella possia appellar al derschader en cas d'ina retenziun u d'ina refusaziun d'ina
-dumonda da relaschada. Sch'i n'è betg pussaivel d'orientar la persuna pertutgada, vegn l'infurmaziun dada a l'avugà, al titular da la tgira genituriala
-u a la persuna che vegn numnada en la disposiziun da collocaziun.
+
+Art. 54
+En cas da basegn po il medi responsabel – avant la relaschada – sa cunvegnir cun la persuna collocada ad in'assistenza posteriura adequata.
 2
-Tar mintga collocaziun examinescha la direcziun da la clinica immediatamain, sche las premissas per la privaziun da la libertad per motivs da
-provediment u per ina collocaziun provisorica èn dadas. Sche quai n'è
-betg il cas, relascha ella la persuna pertutgada suenter avair consultà
-l'instanza da collocaziun.
-3
-Sch'il motiv per ina privaziun da la libertad per motivs da provediment
-croda davent pir pli tard, propona la clinica la relaschada en cas d'ina collocaziun uffiziala da l'autoritad tutelara. En ils ulteriurs cas dispona ella
-sezza la relaschada.
+Sch'ina tala cunvegna na reussescha betg e sch'igl è avant maun in privel
+da recidiva, po l'autoritad da protecziun da l'uffant e da creschids ordinar
+in'assistenza posteriura adequata per maximalmain 12 mais sin dumonda
+dal medi responsabel.
+
+4. assistenza
+posteriura
+a) ordinaziun
+
 1
 
-Art. 57
-Il president tutelar fa tut las retschertgas utilas per sclerir il cas. En cas
-d'avugadia pervia da malsogna u pervia da flaivlezza da spiert sco er en
-cas da la privaziun da la libertad per motivs da provediment sa procura el
-tras lescha las expertisas necessarias dals experts (art. 374, art. 397e cifra 5).
-2
-A la persuna pertutgada sto vegnir dada la chaschun da s'exprimer en
-scrit u a bucca davart il resultat da l'inquisiziun.
-3
-A la persuna pertutgada ed a ses represchentant stattan las actas a disposiziun, uschenavant ch'ils interess degns da vegnir protegids da la persuna
-pertutgada u da terzas persunas na vegnan betg periclitads.
+b) surveglianza
+
 1
 
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+c) aboliziun
 
-vigur il 1. da schaner 2011
-2) versiun tenor l'art. 163 cifra 9 lit. b LItCCS, DG 210.100
+5. mesiras
+ambulantas
+a) ordinaziun
 
 18
 
-1-7-2011
+Art. 54a
+L'autoritad da protecziun da l'uffant e da creschids surveglia l'assistenza
+posteriura ordinada.
+2
+La persuna u il post che ha l'incumbensa da realisar l'assistenza posteriura ordinada è obligà da suttametter a l'autoritad da protecziun da l'uffant e
+da creschids in rapport, e quai il pli tard suenter 12 mais u tenor instrucziun.
+3
+Sche las premissas per l'assistenza posteriura ordinada n'èn betg pli
+ademplidas, sto quai vegnir communitgà immediatamain a l'autoritad da
+protecziun da l'uffant e da creschids.
+Art. 54b
+1
+L'autoritad da protecziun da l'uffant e da creschids abolescha d'uffizi u
+sin dumonda l'assistenza posteriura ordinada, sche ses intent è cuntanschì
+u na po betg vegnir cuntanschì e sch'ina collocaziun per motivs d'assistenza è necessaria.
+2
+L'assistenza posteriura scada il pli tard a la fin da la durada fixada, nun
+ch'i saja avant maun ina nova ordinaziun da l'autoritad da protecziun da
+l'uffant e da creschids.
+Art. 55
+1
+L'autoritad da protecziun da l'uffant e da creschids po ordinar mesiras
+che paran dad esser adattadas d'impedir ina collocaziun per motivs d'assistenza u d'evitar ina recidiva.
+2
+Ella po en spezial obligar la persuna pertutgada:
+a) da far regularmain diever d'ina cussegliaziun u d'in accumpagnament
+professiunal e d'observar las ordinaziuns ch'èn colliadas cun quai;
+b) da sa suttametter ad ina terapia u ad in tractament inditgà ord vista
+medicinala;
+c) da desister d'alcohol e d'autras drogas e da sa suttametter als tests
+d'alcohol e d'autras drogas ch'èn colliads cun quai;
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
 210.100
 
+d) d'observar ulteriuras ordinaziuns da cumportament.
+3
+Mesiras ambulantas pon esser ina part da l'assistenza posteriura.
+Art. 55a
+1
+L'autoritad da protecziun da l'uffant e da creschids surveglia che las me- b) surveglianza
+siras ambulantas vegnian observadas e controllescha annualmain, sche las ed aboliziun
+premissas èn anc ademplidas.
+2
+Ella abolescha d'uffizi u sin dumonda las mesiras ambulantas, sche lur
+intent è cuntanschì u na po betg vegnir cuntanschì e sch'ina collocaziun
+per motivs d'assistenza è necessaria.
+3
+Dal rest èn applitgablas las disposiziuns davart l'assistenza posteriura ordinada.
+Art. 56
+1
+Cun resalva da disposiziuns divergentas da questa lescha e dal cudesch V. Procedura
+dretg
+civil svizzer sa drizza la procedura davant l'autoritad da protecziun da l'uf- 1.
+applitgabel
+fant e da creschids tenor il cudesch da procedura civila e tenor la legislaziun introductiva chantunala.
+2
+Las proceduras en il sectur da la protecziun da l'uffant e da creschids
+n'èn betg publicas.
+Art. 57
+1
+La procedura davant l'autoritad da protecziun da l'uffant e da creschids 2. litispendenza
+daventa pendenta tras l'inoltraziun d'ina dumonda u tras l'avertura d'uffizi.
+2
+La procedura vegn averta d'uffizi:
+a) sch'igl entra in'annunzia da periclitaziun che n'è betg evidentamain
+nunmotivada;
+b) sch'igl èn avant maun indizis concrets ch'in uffant u ina persuna
+maiorenna saja basegnus e basegnia protecziun; u
+c) sche l'autoritad vegn appellada en ils cas previs dal cudesch civil
+svizzer.
+3
+L'avertura d'ina procedura sto vegnir communitgada a la persuna pertutgada ed a ses represchentants legals.
 Art. 58
 1
-La persuna pertutgada po sa laschar represchentar d'ina persuna abla b) represchentanza legala e custs
-d'agir e da buna reputaziun ch'ella po tscherner sezza.
-da partida
+Il manader da l'autoritad da protecziun da l'uffant e da creschids u in 3. direcziun
+la procedura
+commember da l'autoritad ch'el ha designà maina ed instruescha la proce- da
+ed instrucziun
+dura.
+a) en general
 2
-Sch'i fa da basegn, po vegnir nominà in assistent giuridic gratuit. La premissa, la nominaziun e l'obligaziun da surpigliar ils custs sa drizzan tenor
-las directivas dal cudesch da procedura civila 1).
-3
-Autoritads tutelaras pon conceder ina indemnisaziun da partida a las persunas pertutgadas per ils custs e per las expensas ch'èn resultads dal connex direct cun la procedura.
-4
-Las disposiziuns da quest artitgel valan per las proceduras davant tut las
-instanzas. Las instanzas da recurs pon adossar ils custs e l'indemnisaziun
-da partida a las instanzas precedentas.
-Art. 59
-Suenter che l'inquisiziun è finida, envida il president tutelar las persunas c) tractativa
-e decisiun
-participadas ad ina tractativa a bucca.
-2
-Sche la persuna pertutgada dat il consentiment en scrit u sche l'inabilitad
-da giuditgar è cumprovada, po vegnir renunzià ad ina citaziun davant l'autoritad cumplessiva.
-3
-L'autoritad tutelara po ordinar ulteriuras retschertgas e prender la decisiun sin basa d'ina segunda tractativa.
-4
-La decisiun motivada en scrit da l'autoritad tutelara sto vegnir provedida
-cun l'indicaziun necessaria dals meds legals e tramessa entaifer 20 dis
-dapi la tractativa a las persunas participadas. Ella sto esser suttascritta dal
-president e da l'actuar.
-1
+La direcziun da la procedura è en spezial cumpetenta per il suandant:
+a) ordinar mesiras preventivas en cas d'ina urgenza speziala (art. 445
+al. 2);
 
-Art. 60
-1 3)
-Nua ch'il dretg federal prevesa il consentiment da l'autoritad da surve- II. Procedura
-la dretgira
-glianza tutelara u deleghescha la decisiun a quella, valan las prescripziuns davant
-districtuala
-per la procedura davant l'autoritad tutelara confurm al senn per la proce- 1. la dretgira districtuala sco emdura davant la dretgira districtuala.
-prima instanza 2 )
-4)
-2
-La dretgira districtuala decida, suenter ch'il president tutelar u suenter
-che l'autoritad tutelara han fatg ils scleriments necessaris e suenter che
-l'autoritad tutelara ha fatg ina proposta correspundenta.
-
-1) CS 272
-2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-
-vigur il 1. da schaner 2011
-3) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-
-vigur il 1. da schaner 2011
-4) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-
-vigur il 1. da schaner 2011
-1-7-2011
+1-1-2013
 
 19
 
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer
-Sche la proposta da l'autoritad tutelara vegn acceptada, ston ils custs per
-regla vegnir adossads a la persuna pertutgada; sche la proposta vegn refusada, van ils custs a quint da la cassa da la dretgira.
+b)
+c)
+d)
 
-3
+b) audiziun
 
-2. la dretgira
-districtuala sco
-instanza da recurs
-a) recurs 1 )
+c) execuziun
+da l'obligaziun
+da cooperar
 
-b) instrucziun
-e tractativa
+4. decisiun
+a) autoritad
+colleghiala
 
-c) decisiun
+b) cumpetenza
+singula dal
+manader
 
-Art. 61
-2)Cunter decisiuns da l'autoritad tutelara po vegnir fatg recurs entaifer
-10 dis dapi la communicaziun en scrit tar la dretgira districtuala.
-2
-Il recurs sto vegnir inoltrà en scrit ed i sto vegnir inditgà cun ina curta
-motivaziun, tge puncts che vegnan contestads e tge midadas che vegnan
-pretendidas. Novs fatgs e novs meds da cumprova èn admess.
-3 3)
-I na sto vegnir prestà nagin pajament anticipà dals custs.
-4
-Sin dumonda u d'uffizi po il president da la dretgira districtuala dar in effect suspensiv al recurs.
-1
-
-Art. 62
-1
-Il president da la dretgira districtuala communitgescha immediatamain il
-recurs a l'instanza precedenta ed a l'adversari da recurs e fixescha per els
-in curt termin per prender posiziun. Sin dumonda motivada po el prolungar ina giada quest termin.
-2
-Dal rest valan las disposiziuns per la procedura davant la giunta da la
-dretgira districtuala confurm al senn.
-Art. 63
-1 4)
-La decisiun sto vegnir motivada en scrit e vegnir provedida cun ina indicaziun dals meds legals. Sche la dretgira districtuala è dal medem avis
-areguard las ponderaziuns sco l'autoritad tutelara, basti da renviar a quellas.
-2
-Sch'il recurs vegn refusà, ston ils custs da la procedura per regla vegnir
-adossads al recurrent. Sch'il recurs vegn approvà, van ils custs a quint da
-la cassa da la dretgira. Ils custs pon vegnir adossads dal tuttafatg u parzialmain al recurrent, sch'el ha chaschunà custs nunnecessaris tras in cumportament da greva negligientscha.
-3
-A persunas basegnusas pon ils custs vegnir relaschads dal tuttafatg u parzialmain.
-
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-
-vigur il 1. da schaner 2011
-2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-
-vigur il 1. da schaner 2011
-3) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-
-vigur il 1. da schaner 2011
-4) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-
-vigur il 1. da schaner 2011
+c) cumpetenza
+singula en la
+protecziun
+da l'uffant
 
 20
 
-1-7-2011
+ordinar ina represchentanza per la procedura da protecziun da l'uffant
+e da creschids (art. 314abis e 449a);
+conceder la giurisdicziun gratuita;
+relaschar disposiziuns da stritgada e disposiziuns da betg entrar en
+chaussa.
+
+Art. 58a
+L'audiziun persunala da la persuna pertutgada vegn per regla fatga d'in
+commember da l'autoritad. En cas da relaziuns spezialas po ina persuna
+spezialisada adattada vegnir incumbensada cun l'audiziun.
+2
+Sin dumonda da la persuna pertutgada u en cas d'ina greva intervenziun
+en ils dretgs persunals vegn l'audiziun fatga da l'autoritad colleghiala, nun
+che quai paria dad esser sproporziunà.
+3
+Il cuntegn ch'è essenzial per la decisiun sto vegnir protocollà.
+1
+
+Art. 58b
+Sche las persunas ch'èn participadas a la procedura u terzas persunas refusan nungiustifitgadamain la cooperaziun, po il commember da l'autoritad che instruescha la procedura ordinar che l'obligaziun da cooperar vegnia exequida sfurzadamain. Admissibel è en spezial il suandant:
+a) la preschentaziun persunala;
+b) la controlla tras in medi;
+c) la consegna u la sequestraziun da documents, d'objects e da valurs da
+facultad.
+2
+Per l'execuziun sfurzada po vegnir clamà l'agid da la polizia.
+3
+Persunas che violeschan nungiustifitgadamain l'obligaziun da cooperar,
+ston surpigliar ils custs che vegnan chaschunads tras l'execuziun sfurzada.
+1
+
+Art. 59
+Sch'i n'è betg previsa ina cumpetenza singula, decida l'autoritad da protecziun da l'uffant e da creschids en in gremi da trais.
+Art. 59a
+La cumpetenza singula dal manader u da ses substitut cumpiglia il suandant:
+a) ordinar u retrair l'effect suspensiv en la procedura d'appellaziun (art.
+450c e 450e);
+b) relaschar disposiziuns d'execuziun (art. 450g).
+Art. 59b
+En la procedura da protecziun da l'uffant cumpiglia la cumpetenza singula
+dal commember da l'autoritad che instruescha la procedura il suandant:
+
+1-1-2013
+
+Lescha introductiva tar il cudesch civil svizzer
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+
+210.100
+
+dumandar la dretgira cumpetenta da reglar da nov la tgira genituriala
+(art. 134 al. 1);
+reglar da nov la tgira genituriala en cas ch'ils geniturs èn d'accord u
+en cas ch'in genitur è mort sco er approvar contracts da mantegniment (art. 134 al. 3, art. 287);
+reglar da nov la relaziun persunala en cas ch'ils geniturs èn d'accord,
+senza midar la tgira genituriala u la contribuziun da mantegniment
+(art. 134 al. 4);
+dumandar l'ordinaziun d'ina represchentanza per l'uffant en la procedura da divorzi u da separaziun (art. 146 al. 2 cifra 2, art. 299 al. 2
+lit. b CPC);
+approvar l'adopziun da l'uffant avugadà (art. 265 al. 3);
+transferir la tgira genituriala d'in genitur a l'auter sin dumonda cuminaivla dals geniturs (art. 298 al. 3);
+transferir la tgira genituriala cuminaivla sin dumonda cuminaivla (art.
+298 al. 1);
+nominar l'assistent per il scleriment da la paternitad e reglar il mantegniment (art. 309, art. 308 al. 2);
+ordinar l'inventarisaziun u la facturaziun periodica ed in rapport periodic davart la facultad da l'uffant (art. 318 al. 3, art. 322 al. 2);
+permetter la consumaziun parziala da la facultad da l'uffant (art. 320
+al. 2);
+ordinar in'assistenza da represchentanza per l'uffant betg anc naschì
+per far valair dretgs d'ierta (art. 544 al. 1bis).
+
+Art. 59c
+En la procedura da protecziun da creschids cumpiglia la cumpetenza sin- d) cumpetenza
+en la
+gula dal commember da l'autoritad che instruescha la procedura il suan- singula
+protecziun
+dant:
+da creschids
+a) controllar, interpretar e cumplettar l'incumbensa d'avair quità sco er
+infurmar la persuna incumbensada davart ses dretgs e surdar il document (art. 363 e 364);
+b) fixar l'indemnisaziun, sche l'incumbensa d'avair quità na cuntegna
+betg ina regulaziun (art. 366);
+c) approvar ils acts giuridics en il rom da l'administraziun extraordinaria
+da la facultad (art. 374 al. 3);
+d) fixar il dretg da represchentanza en cas da mesiras medicinalas (art.
+381, art. 382 al. 3);
+e) far in inventari sco er ordinar ina inventarisaziun publica (art. 405 al.
+2 e 3);
+f) iniziar e surdar la mesira existenta a l'autoritad da protecziun da l'uffant e da creschids dal nov domicil (art. 442, art. 444).
+
+1-1-2013
+
+21
+
+210.100
+
+5. instanza
+giudiziala
+da recurs
+
+Lescha introductiva tar il cudesch civil svizzer
+
+Art. 60
+1
+La dretgira chantunala è l'instanza giudiziala da recurs.
+2
+Cun resalva da disposiziuns divergentas da questa lescha e dal cudesch
+civil svizzer sa drizza la procedura tenor il cudesch da procedura civila e
+tenor la legislaziun introductiva chantunala.
+3
+Las disposiziuns davart la sistida dals termins sco er davart novs fatgs e
+davart novs meds da cumprova n'èn betg applitgablas.
+Art. 61
+Persunas spezialisadas dals secturs medischina, tgira, furmaziun, educaziun, assistenza, cussegliaziun sociala e religiun che survegnan – exequind
+lur professiun – enconuschientscha dal fatg ch'in uffant u in creschì è periclità da commetter acts da violenza cunter terzas persunas u cunter sasez,
+èn obligadas d'annunziar questa periclitaziun.
+2
+Tgi ch'è en possess d'ina disposiziun dal pazient, sto annunziar quella al
+medi responsabel, uschenavant ch'el survegn enconuschientscha da l'incapacitad da giuditgar dal disponent.
+
+VI. Disposiziuns
+communablas
+1. obligaziuns
+chantunalas
+d'annunzia
+
+1
+
+2. communicaziuns
+
+1
+
+3. custs
+a) procedura
+
+1
+
+22
+
+Art. 62
+L'autoritad da protecziun da l'uffant e da creschids communitgescha las
+decisiuns a las autoritads che ston avair – per ademplir lur incumbensas
+legalas – enconuschientscha da l'ordinaziun e da l'aboliziun d'ina assistenza u d'ina avugadia ed enconuschientscha da la regulaziun da la tgira genituriala.
+2
+Decisiuns en dumondas d'uffants ston vegnir communitgadas a l'uffant
+tenor las disposiziuns dal cudesch da procedura civila concernent dumondas d'uffants en chaussas dal dretg da famiglia.
+Art. 63
+Per la procedura davant l'autoritad da protecziun da l'uffant e da creschids vegnan incassads custs.
+2
+En la procedura da protecziun da l'uffant ed en proceduras concernent la
+relaziun persunala, la tgira genituriala u il mantegniment ston ils custs da
+procedura vegnir surpigliads dals geniturs, dal genitur che ha la tgira genituriala u dal genitur che ha l'obligaziun da mantegniment.
+3
+En cas da circumstanzas spezialas poi vegnir desistì d'incassar custs da
+procedura, nun che la procedura saja vegnida introducida da levsenn u en
+moda targlinanta.
+4
+En proceduras davant l'autoritad da protecziun da l'uffant e da creschids
+na vegnan per regla concedidas naginas indemnisaziuns da las partidas.
+5
+Dal rest sa drizza l'incassament da custs da procedura tenor la legislaziun
+davart la giurisdicziun civila.
+
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
 210.100
 
+Art. 63a
+1
+Ils custs per mesiras ston vegnir surpigliads da la persuna pertutgada u b) mesiras
+dals titulars da la tgira genituriala, nun che terzas persunas sajan obligadas
+da surpigliar quests custs.
+2
+En moda subsidiara ston els vegnir surpigliads da la communitad ch'è
+cumpetenta per il sustegn tenor il dretg public. Las disposiziuns correspundentas èn applitgablas.
 Art. 64
-1 1)
-Cunter decisiuns da la dretgira districtuala po vegnir appellà tar la dre- III. Recurs
-tar la dretgira
-tgira chantunala tenor il cudesch da procedura civila.
-chantunala
+Las actas vegnan archivadas da l'autoritad da protecziun da l'uffant e da 4. archivaziun
+a) cumpetenza
+creschids respectivamain da la dretgira en cas da proceduras giudizialas.
 2
-... 2)
-3
-... 3)
-4
-... 4)
-Art. 65
-L'autoritad tutelara procura per l'execuziun da las mesiras tutelaras. Per IV. Execuziun da
-quest intent po ella incumbensar l'avugà, in delegà da l'autoritad tutelara, mesiras tutelaras
-ils servetschs socials u autras persunas adattadas.
-2
-Sche l'execuziun sa mussa sco nunpussaivla, dastga l'autoritad tutelara u
-ses president clamar en agid la polizia per ils suandants cas:
-1. per tschertgar minorens sparids;
-2. per preschentar e per prender davent minorens;
-3. per preschentar, per prender davent e per transportar giuvenils e minorens negligids, periclitads e privlus;
-4. per preschentar creschids ch'èn vegnids citads;
-5. per exequir decisiuns legalmain valaivlas da l'autoritad tutelara;
-6. per exequir decisiuns preventivas da l'autoritad tutelara e dal president tutelar.
+Suenter che l'avugadia u l'assistenza è finida, èn ils assistents obligads da
+surdar en furma ordinada tut las actas a l'autoritad da protecziun da l'uffant e da creschids.
 1
 
+Art. 64a
+1
+Davart l'invista da las actas da proceduras terminadas decida l'instanza b) invista
+da las actas
+che conserva las actas.
+2
+L'invista da las actas vegn concedida, sch'i po vegnir fatg valair in interess degn da vegnir protegì.
+3
+Cunter decisiuns davart l'invista da las actas po vegnir fatg recurs en
+scrit entaifer 30 dis tar l'autoritad da surveglianza.
+Art. 65
+Sin la persuna che ha chaschunà intenziunadamain u per greva negligien- 5. responsabladad
+tscha il donn vegn prendì regress tenor la lescha davart la responsabladad
+dal stadi.
 Art. 66
-La regenza relascha las disposiziuns executivas necessarias per survegliar V. Disposiziuns
-ils fatgs tutelars e fixescha las indemnisaziuns e las taxas tras in'ordina- executivas
-ziun 5).
+6. disposiziuns
+En in'ordinaziun regla la regenza en spezial ils detagls davart:
+executivas
+a) l'organisaziun da las autoritads da protecziun da l'uffant e da creschids;
+b) la direcziun da las assistenzas;
+c) la collocaziun per motivs d'assistenza;
+d) ils custs da procedura e da mesiras, en spezial las taxas sco er l'indemnisaziun e la cumpensaziun da las spesas dals assistents;
+e) l'indemnisaziun dals commembers da las autoritads en uffizi accessoric.
 
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+1-1-2013
 
-vigur il 1. da schaner 2011
-2) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vi-
-
-gur il 1. da schaner 2011
-3) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vi-
-
-gur il 1. da schaner 2011
-4) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vi-
-
-gur il 1. da schaner 2011
-5) DG 215.100
-
-1-7-2011
-
-21
+23
 
 210.100
 
@@ -1329,16 +1450,16 @@ Art. 70
 Davart las entradas e davart las sortidas sto vegnir manà in register spezial.
 1
 
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+1) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+en vigur il 1. da schaner 2011
+2) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
+en vigur il 1. da schaner 2011
 
-22
+24
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1366,10 +1487,12 @@ Sch'il testader è mort, ston ils ertavels enconuschents vegnir envidads a
 l'uffizi districtual per l'avertura da la disposiziun testamentara u dal contract d'ierta. L'avertura sto vegnir nudada en il register.
 Art. 73
 1 2)
-Las perditgas pon deponer u dar a protocol la disposiziun testamentara III. Cumpetenza
-per reorala tenor ils artitgels 506 e 507 tar mintga president da la dretgira di- locala
-tschaiver dispostrictuala.
-siziuns oralas
+Las perditgas pon deponer u dar a protocol la disposiziun testamentara III. Cumpelocala
+orala tenor ils artitgels 506 e 507 tar mintga president da la dretgira di- tenza
+per retschaiver
+strictuala.
+disposiziuns
+oralas
 2
 Il document ch'è vegnì redigì da las perditgas u – en cas d'ina decleranza
 orala – il protocol ch'è vegnì fatg en chaussa sto il president cirquital surdar a l'instanza da la vischnanca da domicil ch'è cumpetenta per la conservaziun u per l'avertura.
@@ -1388,15 +1511,15 @@ da segiranza
 2. sch'ils ertavels enconuschents n'èn betg tuts preschents, represchen- da l'ierta
 tads u abels d'agir e sche la sigillaziun para d'esser giustifitgada tenor
 las circumstanzas;
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+1) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+en vigur il 1. da schaner 2011
+2) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-1-7-2011
+en vigur il 1. da schaner 2011
+1-1-2013
 
-23
+25
 
 210.100
 
@@ -1440,7 +1563,7 @@ Las activas e las passivas pon vegnir stimadas; per quest intent pon vegnir cons
 Las indicaziuns cuntegnidas en l'inventari da segiranza n'èn betg definitivas per la partiziun d'ierta.
 Art. 76
 4)Il president da la dretgira districtuala nominescha in administratur
-d'ierta che ha ils dretgs e las obligaziuns d'in assistent (art. 419 al. 1).
+d'ierta che ha ils dretgs e las obligaziuns d'in assistent (art. 408 al. 1 e 2).
 2
 L'administratur d'ierta sto administrar l'ierta fin ch'i vegn dada la decleranza tenor l'artitgel 588.
 1
@@ -1449,25 +1572,25 @@ Art. 77
 1 5)
 Il notar incumbensà dal president da la dretgira districtuala dissigillescha l'ierta e fa uschè svelt sco pussaivel l'inventari ensemen cun l'administratur d'ierta.
 
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+1) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+en vigur il 1. da schaner 2011
+2) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-3) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+en vigur il 1. da schaner 2011
+3) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-4) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+en vigur il 1. da schaner 2011
+4) versiun tenor CCG dals 7 da december 2011; M dals 20 da settember 2011,
 
-vigur il 1. da schaner 2011
-5) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+1009; PCG 2011/2012, 463; mess en vigur cun CR dals 11 da december 2012
+per il 1. da schaner 2013
+5) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
+en vigur il 1. da schaner 2011
 
-vigur il 1. da schaner 2011
+26
 
-24
-
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1512,15 +1635,15 @@ d'ina annunzia tralaschada.
 3
 Sin dumonda e sin custs da l'ierta sto vegnir dada a mintga creditur in'attestaziun che l'annunzia saja succedida.
 
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+1) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+en vigur il 1. da schaner 2011
+2) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-1-7-2011
+en vigur il 1. da schaner 2011
+1-1-2013
 
-25
+27
 
 210.100
 
@@ -1579,21 +1702,21 @@ scrit u a bucca davart tschertas dumondas ed incumbensar ina partida da
 cumprovar tschertas pretensiuns ch'ella ha fatg, uschenavant ch'il cudesch
 1
 
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+1) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
+en vigur il 1. da schaner 2011
 2) DG 219.300
-3) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+3) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-4) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+en vigur il 1. da schaner 2011
+4) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
+en vigur il 1. da schaner 2011
 5) CS 272
 
-26
+28
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1641,9 +1764,9 @@ fieu.
 
 1) CS 210
 
-1-7-2011
+1-1-2013
 
-27
+29
 
 210.100
 
@@ -1703,9 +1826,9 @@ betg suttamess ad ina surannaziun;
 
 Grischun dals 6 da december 2004, DG 801.100; entrà en vigur il 1. da november 2005
 
-28
+30
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1720,9 +1843,10 @@ surannescha suenter 5 onns, quintà a partir da l'emplantaziun. Las disposiziuns
 Art. 97
 1
 Sche plantas cun mutagl aut che n'appartegnan betg als pumers inclusiv 2. indemnisaziun
-da la priils nuschers priveschan in edifizi en tala moda da glisch u da sulegl che pervia
-vaziun da glisch
-sia valur da diever vegn reducida considerablamain, ha il proprietari da u da sulegl
+da la
+ils nuschers priveschan in edifizi en tala moda da glisch u da sulegl che pervia
+privaziun da
+sia valur da diever vegn reducida considerablamain, ha il proprietari da glisch u da sulegl
 l'edifizi il dretg da pretender da tut temp lur allontanaziun. Quai er alura,
 sche la distanza legala dal cunfin tenor l'artitgel 96 da questa lescha è
 observada, premess che l'interess dal proprietari da las plantas vi da lur
@@ -1758,9 +1882,9 @@ en il terren. Sch'il vischin construescha vi dal nov mir, sto el pajar la contri
 2
 Sch'ina construcziun nova u sch'ina midada da construcziun pretenda
 quai, ha il construider il dretg da demolir il mir-spartafieu existent e da
-remplazzar quel tras in nov. El sto surpigliar sez ils custs e sto eventual1-7-2011
+remplazzar quel tras in nov. El sto surpigliar sez ils custs e sto eventual1-1-2013
 
-29
+31
 
 210.100
 
@@ -1778,8 +1902,6 @@ mirs-spartafieu communabels.
 
 X. Mirs
 da sustegn
-
-XI. Clasiras
 
 Art. 100
 1 1)
@@ -1801,29 +1923,27 @@ questa lescha è applitgabel confurm al senn.
 Per mirs da sustegn communabels valan ils medems princips areguard
 l'obligaziun da mantegniment ed areguard las midadas da construcziun
 sco per ils mirs-spartafieu (art. 99 da questa lescha).
-Art.
-... 2)
-
-101
-
-1
 
 1) versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il
 
 chantun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il
 1. da november 2005
-2) abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun
-Grischun dals 6 da december 2004, DG 801.100; entrà en vigur il 1. da november 2005
 
-30
+32
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
 210.100
 
+Art. 101
+1
+XI. Clasiras
 ... 1)
+2
+... 2)
+3
 Clasiras sco er plantas sin il cunfin da dus bains immobigliars vegnan
 consideradas en cas da dubi sco cumproprietad dals dus proprietaris.
 4
@@ -1833,9 +1953,6 @@ dal tuttafatg, appartegnian a quel, premess ch'il bain immobigliar cunfinant na 
 Da clasiras che separan bains immobigliars da vias, da plazzas publicas,
 da guauds e da pastgiras communablas vegn supponì ch'ellas appartegnian
 al bain immobigliar circumdà.
-2
-3
-
 Art. 102
 Sch'in rieven u sch'in foss separa dus bains immobigliars, vegn supponì XII. Rievens
 e foss
@@ -1865,25 +1982,27 @@ cunfinant e da volver là l'arader.
 Per far diever dal dretg da passadi per arar e per volver l'arader dastgan
 saivs da pastgira vegnir allontanadas, ston dentant vegnir restabilidas en
 moda equivalenta suenter l'arar.
-5
-Dal dretg na dastga betg vegnir fatg diever, sch'il bain immobigliar cunfinant è emplantà u cuvert cun pastg aut. Sche la racolta n'è betg anc fatga
-e sch'il possessur è en retard considerabel cun la racolta, po la suprastanza
-communala al fixar – sin dumonda – in termin per far la racolta. Sch'el
-n'observa betg quest termin, ha la suprastanza communala d'ordinar las
 1) abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun
 
 Grischun dals 6 da december 2004, DG 801.100; entrà en vigur il 1. da november 2005
-1-7-2011
+2) abolì tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun
+Grischun dals 6 da december 2004, DG 801.100; entrà en vigur il 1. da november 2005
+1-1-2013
 
-31
+33
 
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer
+Dal dretg na dastga betg vegnir fatg diever, sch'il bain immobigliar cunfinant è emplantà u cuvert cun pastg aut. Sche la racolta n'è betg anc fatga
+e sch'il possessur è en retard considerabel cun la racolta, po la suprastanza
+communala al fixar – sin dumonda – in termin per far la racolta. Sch'el
+n'observa betg quest termin, ha la suprastanza communala d'ordinar las
 mesiras necessarias per far diever dal dretg da passadi per arar e per volver l'arader. Resalvadas restan las disposiziuns penalas da las ordinaziuns
 communalas funsilas.
 6
 Tgi che fa diever dal dretg da passadi per arar e per volver l'arader e violescha las disposiziuns da quest artitgel, sto remplazzar il donn chaschunà.
+5
 
 XV. Fastatgs
 
@@ -1894,7 +2013,7 @@ e vias da guaud
 XVII. Vias
 d'enviern
 
-32
+34
 
 Art. 105
 Il proprietari d'in guaud sco er il proprietari da la laina che vegn tagliada
@@ -1931,7 +2050,7 @@ mars er sur terren senza naiv e betg schelà. Sch'i resulta qua tras in donn
 considerabel per il proprietari dal bain immobigliar, sto quest donn vegnir
 indemnisà.
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -1974,29 +2093,28 @@ tar la mesiraziun
 ziun funsila èn decisivas las prescripziuns federalas e chantunalas.
 funsila
 Art. 111
+1
 IV. Archivs
 ... 5 )
 publics 4 )
 2
 ... 6 )
 3
-Tras in'ordinaziun 7 ) po la regenza reglar l'administraziun d'archivs publics. Ella è autorisada da prender mesiras per render accessibels ils ar1
+Tras in'ordinaziun 7 ) po la regenza reglar l'administraziun d'archivs publics. Ella è autorisada da prender mesiras per render accessibels ils ar1) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-1) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
+en vigur il 1. da schaner 2011
+2) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
 
-vigur il 1. da schaner 2011
-2) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-
-vigur il 1. da schaner 2011
+en vigur il 1. da schaner 2011
 3) CS 272
 4) versiun tenor l'art. 49 LNPGR, DG 496.000; entrà en vigur il 1. da matg 2011
 5) abolì tenor l'art. 49 LNPGR, DG 496.000; entrà en vigur il 1. da matg 2011
 6) abolì tenor l'art. 49 LNPGR, DG 496.000; entrà en vigur il 1. da matg 2011
 7) DG 490.150
 
-1-7-2011
+1-1-2013
 
-33
+35
 
 210.100
 
@@ -2036,9 +2154,11 @@ colliar cun cundiziuns da segirezza.
 3
 Cun resalva da disposiziuns divergentas dal dretg public vegn quest artitgel applitgà er per las auas publicas.
 
-II. Deviaziun da
-funtaunas, d'autras auas privatas
-e d'aua sutterrana
+II. Deviaziun
+da funtaunas,
+d'autras auas
+privatas e d'aua
+sutterrana
 
 1
 
@@ -2057,9 +2177,9 @@ Relaziuns giuridicas existentas divergentas restan resalvadas.
 
 1) abolì tenor l'art. 49 LNPGR, DG 496.000; entrà en vigur il 1. da matg 2011
 
-34
+36
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -2082,10 +2202,12 @@ Il terren ch'è vegnì gudagnà tras ina correcziun da las auas daventa pro- I. 
 tras correcziun
 prietad da quella communitad che ha fatg la correcziun (art. 659).
 Art. 117 1 )
-L'attribuziun d'objects natirals u d'antiquitads senza patrun d'ina valur II. Objects natied antiquitads
-scientifica considerabla sa drizza tenor las disposiziuns da la lescha chan- rals
-senza patrun
+L'attribuziun d'objects natirals u d'antiquitads senza patrun d'ina valur II. Objects
+ed
+scientifica considerabla sa drizza tenor las disposiziuns da la lescha chan- natirals
+antiquitads
 tunala davart la protecziun da la natira e da la patria (art. 724).
+senza patrun
 Art. 118
 Terren che n'ha nagins auters proprietaris appartegna a la vischnanca poli- III. Terren
 senza patrun
@@ -2117,9 +2239,9 @@ mo tras concessiun. L'appropriaziun u l'acquist tras giudida è exclus.
 
 1) versiun tenor l'art. 49 LNPGR, DG 496.000; entrà en vigur il 1. da matg 2011
 
-1-7-2011
+1-1-2013
 
-35
+37
 
 210.100
 
@@ -2186,9 +2308,9 @@ Dal dretg da far laina dastga mo vegnir fatg diever entaifer ils limits ordinads
 
 l'art. 17 OECG tar la LCG, DG 920.110
 
-36
+38
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -2207,8 +2329,8 @@ guaud engrevgià.
 Las disposiziuns da la legislaziun davart il guaud restan resalvadas 1).
 Art. 127
 1
-Da dretgs dad ir per sternim da guaud dastga mo vegnir fatg diever en il III. Dretg dad ir
-per sternim
+Da dretgs dad ir per sternim da guaud dastga mo vegnir fatg diever en il III. Dretg dad
+ir per sternim
 rom da las prescripziuns da la polizia forestala 2).
 da guaud
 2
@@ -2231,22 +2353,23 @@ distgargiads cunter la pasculaziun cumina tras clasiras u tras pertgirar.
 4
 Proprietaris che han cumprà liber lur bains immobigliars da la pasculaziun cumina pon vegnir exclus da sa participar a la pasculaziun cumina
 cun quella part da lur muvel, la quala correspunda a la reducziun dal terren suttamess a la pasculaziun cumina, ch'è succedida tras cumprar liber.
-5 1)
-En vischnancas, en las qualas la pasculaziun cumina serva al bainstar
-general, po ella vegnir introducida cun la permissiun da la regenza, sche
+
 1) vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e
 
 l'art. 17 OECG tar la LCG, DG 920.110
 2) vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e
 
 l'art. 17 OECG tar la LCG, DG 920.110
-1-7-2011
+1-1-2013
 
-37
+39
 
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer
+5 1)
+En vischnancas, en las qualas la pasculaziun cumina serva al bainstar
+general, po ella vegnir introducida cun la permissiun da la regenza, sche
 ella ed uschenavant ch'ella n'è betg vegnida abolida u dismessa cun cumprar liber. La decisiun da la regenza è definitiva. L'introducziun po mo vegnir concludida cun il consentiment da dus terzs da tut ils proprietaris da
 bains immobigliars, als quals appartegnan almain dus terzs dal terren suttamess a la pasculaziun cumina.
 
@@ -2286,21 +2409,19 @@ tenor l'artitgel 73 alinea 3, tenor l'artitgel 79 alinea 4, tenor l'artitgel
 2
 In dretg da pegn che ha la preferenza vers tut ils auters dretgs da pegn
 exista:
-
 1) versiun
 
-tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3311; entrà en vigur il 1. da schaner 2007
 2) CS 210
 3) versiun tenor l'art. 184 al. 5 da la lescha da taglia; DG 720.000
-4) versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il
-chantun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il
-1. da november 2005
+4) versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chantun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il 1. da
+november 2005
 5) DG 801.100
 
-38
+40
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -2349,16 +2470,16 @@ register funsil.
 1) versiun tenor il conclus dal pievel dals 26 da november 2000; M dals 14 da de-
 
 cember 1999, 413; PCG 1999/2000, 939
-2) versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il
+2) versiun tenor l'art. 106 da la lescha davart la planisaziun dal territori per il chan-
 
-chantun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il
-1. da november 2005
+tun Grischun dals 6 da december 2004, DG 801.100; entrada en vigur il 1. da
+november 2005
 3) DG 915.100
 4) versiun tenor l'art. 48 cifra 1 da la lescha davart l'assicuranza d'edifizis, DG
 830.100; entrà en vigur il 1. da schaner 2011
-1-7-2011
+1-1-2013
 
-39
+41
 
 210.100
 
@@ -2420,9 +2541,9 @@ La regenza ha la cumpetenza d'unir pliras vischnancas ad in circul da register f
 2) DG 219.400
 3) betg anc relaschada
 
-40
+42
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -2458,25 +2579,25 @@ da register funsil entaifer 30 dis tar la dretgira chantunala. La procedura sa
 drizza tenor il cudesch da procedura civila 8).
 1
 
-1) integraziun tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+1) integrà tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 
-(LGA); CUL 2006, FUC 3312; entrà en vigur il 1. da schaner 2007
-tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+CUL 2006, FUC 3312; entrà en vigur il 1. da schaner 2007
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3312; entrà en vigur il 1. da schaner 2007
 3) versiun tenor il conclus dal pievel dals 25 da zercladur 1995; M dals 15 da
 november 1994, 559; PCG 1994/95, 883
 4) tenor CR dals 12 da settember 1995 è cumpetent il departament d'economia publica e fatgs socials
-5) integraziun tenor il conclus dal pievel dals 25 da zercladur 1995; M dals 15 da
+5) integrà tenor il conclus dal pievel dals 25 da zercladur 1995; M dals 15 da
 november 1994, 559; PCG 1994/95, 883
 6) CS 210
-7) versiun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en
-vigur il 1. da schaner 2011
+7) versiun tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
+en vigur il 1. da schaner 2011
 8) CS 272
 2) versiun
 
-1-7-2011
+1-1-2013
 
-41
+43
 
 210.100
 
@@ -2496,13 +2617,12 @@ VII. Responsabladad
 VIII. Disposiziuns executivas
 
 Art. 141
+1
 L'indriz dal register funsil succeda tenor vischnancas politicas, er sch'il
 circul da register funsil cumpiglia pliras vischnancas.
 2 2)
 La regenza è autorisada d'ordinar, en tge successiun ed entaifer tge tertermin che las singulas vischnancas ston far la mesiraziun ed endrizzar il
 register funsil. Las decisiuns da la regenza èn definitivas.
-1
-
 Art. 142
 La responsabladad da dretg civil sa drizza tenor l'artitgel 955 alineas 1 e 2 3).
 e 2 3).
@@ -2525,17 +2645,20 @@ Art.
 1) ordinaziun davart las taxas dals uffizis dal register funsil, DG 217.200
 2) versiun
 
-tenor l'agiunta tar la lescha davart la giurisdicziun administrativa
+tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3312; entrà en vigur il 1. da schaner 2007
 3) CS 210
 4) DG 217.100
-5) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vigur il 1. da schaner 2011
-6) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vigur il 1. da schaner 2011
-7) abolì tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà en vigur il 1. da schaner 2011
+5) abolì tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà en
+vigur il 1. da schaner 2011
+6) abolì tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà en
+vigur il 1. da schaner 2011
+7) abolì tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà en
+vigur il 1. da schaner 2011
 
-42
+44
 
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -2573,19 +2696,21 @@ B.
 Dretg da famiglia
 
 Art. 150
-Il register dals bains matrimonials vegn conservà tar l'uffizi dal register da I. Dretg dals
-matricommerzi. El maina ils registers concernent il mantegniment da l'uniun bains
-monials
-dals bains tenor l'artitgel 9e alinea 1 dal titel final e concernent la subordi- 1. register dals
-bains matrimonaziun al nov dretg tenor l'artitgel 10b alinea 1 dal titel final.
-nials
+Il register dals bains matrimonials vegn conservà tar l'uffizi dal register da I. Dretg
+bains
+commerzi. El maina ils registers concernent il mantegniment da l'uniun dals
+matrimonials
+dals bains tenor l'artitgel 9e alinea 1 dal titel final e concernent la subordi- 1. register
+dals bains
+naziun al nov dretg tenor l'artitgel 10b alinea 1 dal titel final.
+matrimonials
 
 Art. 151
-Ils novs crediturs d'in consort che viva suenter l'entrada en vigur dal nov 2. separaziun dals
-sin proposta
-dretg matrimonial dals 5 d'october 1984 sut il stadi da l'uniun dals bains bains
-dals crediturs
-pon pretender tar il president da la dretgira districtuala l'ordinaziun da la
+Ils novs crediturs d'in consort che viva suenter l'entrada en vigur dal nov 2. separaziun
+bains sin
+dretg matrimonial dals 5 d'october 1984 sut il stadi da l'uniun dals bains dals
+proposta dals
+pon pretender tar il president da la dretgira districtuala l'ordinaziun da la crediturs
 separaziun dals bains, sch'els han gì perditas tar la scussiun sin sequestraziun fatga cunter il consort (art. 115 e 149 LSC 1)).
 Art. 152
 1
@@ -2600,17 +2725,20 @@ I valan las disposiziuns davart la procedura per proteger la lètg.
 
 1) CS 281.1
 
-1-7-2011
+1-1-2013
 
-43
+45
 
 210.100
 
-4. aboliziun da la
-cuminanza dals
+4. aboliziun da
+la cuminanza dals
 bains cuntinuada
 sin dumonda dals
 crediturs
+
+II. Assistenzas
+professiunalas
 
 Lescha introductiva tar il cudesch civil svizzer
 
@@ -2619,6 +2747,9 @@ Sch'il consort survivent viva suenter l'entrada en vigur dal nov dretg matrimoni
 scussiun sin sequestraziun fatga cunter il consort u cunter in dals uffants,
 pretender tar il president da la dretgira districtuala l'aboliziun da la cuminanza dals bains. Sche questa aboliziun vegn pretendida dals crediturs d'in
 uffant, pon ils ulteriurs participads pretender che quest uffant vegnia exclus.
+Art. 153a 1)
+Las assistenzas professiunalas pon vegnir manadas dal purtader vertent u
+d'ina corporaziun regiunala fin 2 onns suenter l'entrada en vigur da la divisiun dal chantun en regiuns.
 
 C.
 I. Dretg da
@@ -2652,31 +2783,30 @@ Las ulteriuras vischnancas duain far registers d'immobiglias e da servituts
 u, nua che tals existan gia, reveder quels ed endrizzar il register funsil sin
 basa da quels sco er a maun dals protocols da pegn.
 
-3. effect da
-register funsil
-a) tenor l'art. 46
-dal titel final
+1) integrà tenor CCG dals 7 da december 2011; M dals 20 da settember 2011,
 
-Art. 157
-En las vischnancas, en las qualas las prescripziuns formalas – cun u senza
-cumplettaziun – vegnan decleradas dal cussegl federal en il senn da l'artitgel 46 dal titel final sco suffizientas, survegnan questas furmas il cumplain effect da register funsil.
+1009; PCG 2011/2012, 463; mess en vigur cun CR dals 11 da december 2012
+per il 1. da schaner 2013
 
-b) tenor l'art. 48
-dal titel final
+46
 
-Art. 158
-Uschè ditg ch'ina vischnanca n'ha ni endrizzà il register funsil tenor ils artitgels 155 u 156 da questa lescha ni creà ina cumpensaziun en il senn da
-l'artitgel 157 da questa lescha, han ses registers d'immobiglias e da servi-
-
-44
-
-1-7-2011
+1-1-2013
 
 Lescha introductiva tar il cudesch civil svizzer
 
 210.100
 
-tuts u ses protocols da cumpra e da pegn l'effect da register funsil, dentant
+Art. 157
+En las vischnancas, en las qualas las prescripziuns formalas – cun u senza 3. effect da
+funsil
+cumplettaziun – vegnan decleradas dal cussegl federal en il senn da l'arti- register
+a) tenor l'art. 46
+tgel 46 dal titel final sco suffizientas, survegnan questas furmas il cum- dal titel final
+plain effect da register funsil.
+Art. 158
+Uschè ditg ch'ina vischnanca n'ha ni endrizzà il register funsil tenor ils ar- b) tenor l'art. 48
+titgels 155 u 156 da questa lescha ni creà ina cumpensaziun en il senn da dal titel final
+l'artitgel 157 da questa lescha, han ses registers d'immobiglias e da servituts u ses protocols da cumpra e da pegn l'effect da register funsil, dentant
 betg a favur da terzas persunas da buna fai (art. 48 al. 3 dal titel final).
 Art. 159
 La regenza relascha las disposiziuns executivas necessarias.
@@ -2713,32 +2843,27 @@ moda ordinada a l'autoritad ch'è responsabla per las tegnair uffizialmain e da 
 en salv al lieu da domicil da la persuna pertutgada e communitgescha quai d'ierta
 a la persuna pertutgada. Sch'il domicil na po betg vegnir eruì, resta il circul responsabel per tegnair en salv las disposiziuns testamentaras ed ils
 contracts d'ierta en dumonda.
-2
+1) integrà tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
+
+en vigur il 1. da schaner 2011
+2) integrà tenor la cifra 1 da l'agiunta da la LItCPC, FUC 2010, p. 2500 ss.; entrà
+
+en vigur il 1. da schaner 2011
+1-1-2013
+
+47
+
+210.100
+
+Lescha introductiva tar il cudesch civil svizzer
 Sche la persuna è morta, procura il president cirquital che la disposiziun
 testamentara u ch'il contract d'ierta vegnia tramess vinavant al derschader
 ch'è cumpetent per l'avertura.
+2
 
 2.
-
-DISPOSIZIUNS FINALAS
-
-Art. 161
-Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data I. Entrada
+I. Entrada
 en vigur
-da l'entrada en vigur 3).
-1) integraziun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà
-
-en vigur il 1. da schaner 2011
-2) integraziun tenor la cifra 1 da l'agiunta tar la LItCPC, FUC 2010, 2500 ss.; entrà
-
-en vigur il 1. da schaner 2011
-3) messa en vigur cun CR dals 27 da zercladur 1994 per il 1. d'october 1994
-
-1-7-2011
-
-45
-
-210.100
 
 II. Aboliziun
 dal dretg vertent
@@ -2746,128 +2871,34 @@ dal dretg vertent
 III. Midada
 da relaschs
 
-Lescha introductiva tar il cudesch civil svizzer
+DISPOSIZIUNS FINALAS
 
+Art. 161
+Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data
+da l'entrada en vigur 1).
 Art. 162
 1
-Cun questa data vegnan abolids ils relaschs che cuntradin a questa lescha, en spezial la LItCCS dals 5 da mars 1944 1).
+Cun questa data vegnan abolids ils relaschs che cuntradin a questa lescha, en spezial la LItCCS dals 5 da mars 1944 2).
 2
 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas
 tras questa lescha, vegnan applitgadas las disposiziuns correspundentas da
 questa lescha u las ordinaziuns ch'èn vegnidas relaschadas en quest connex.
-Art. 163
-Las leschas qua sutvart vegnan adattadas a la lescha introductiva tar il cudesch civil svizzer e midadas sco suonda:
-1. ... 2)
-2. Procedura civila dal chantun Grischun (PC) dal 1. da december
-1985 3)
-Art. 139
-titel: IV. Procedura tar la giurisdicziun voluntara
-stritgà la segunda frasa
-3. Lescha da taglia per il chantun Grischun dals 8 da zercladur 1986 4)
-Art. 160 al. 1
-Per las taglias sin l'augment da valur da bains immobigliars exista in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS.
-Art. 160 al. 2
-Il cumprader po dumandar infurmaziuns da l'administraziun da
-taglia davart las taglias che vegnan a resultar e dal vendider ina
-garanzia per quellas. Sch'il vendider na dat betg suatientscha a
-questa dumonda, po il cumprader garantir la taglia probabla cun
-il pretsch da cumpra.
-Art. 160 al. 3
-Las partidas ston vegnir fatgas attentas al dretg da pegn tenor las
-disposiziuns da l'ordinaziun executiva.
-abolì l'art. 160 al. 4 sco er ils art. 161 e 162
-4. Lescha davart la planisaziun dal territori per il chantun Grischun en la
-versiun dals 6 da december 1987 5)
-Art. 60 al. 3
-Per ils custs da las mesiras substitutivas han la vischnanca ed il
-chantun in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS
-vers il proprietari da bains immobigliars.
-1) vDG 222; midadas (CUL) tenor il register da materias dal DG
-2) abolì tenor l'art. 17 cifra 1 da la lescha davart la responsabladad dal stadi, DG
+Art. 163 3)
+1
+La midada da leschas vegn reglada en l'agiunta 4).
+2
+Sche ordinaziuns dal cussegl grond na correspundan betg a las directivas
+da l'artitgel 32 alinea 1 da la constituziun chantunala e cuntrafan a la revisiun parziala dal cudesch civil svizzer dals 19 da december 2008 (protecziun da creschids, dretg da persunas, dretg da l'uffant), las po il cussegl
+grond adattar tras in'ordinaziun.
 
-170.050; entrà en vigur il 1. da matg 2007
-3) DG 320.000
-4) DG 720.000
-5) DG 801.100
+1) messa en vigur cun CR dals 27 da zercladur 1994 per il 1. d'october 1994
+2) vDG 222; midadas (CUL) tenor il register da materias dal DG
+3) versiun tenor CCG dals 7 da december 2011; M dals 20 da settember 2011,
 
-46
-
-1-7-2011
-
-Lescha introductiva tar il cudesch civil svizzer
-5.
-
-6.
-
-7.
-
-8.
-
-9.
-
-210.100
-
-Lescha da perimeter dal chantun Grischun dals 28 da settember
-1980 1)
-Art. 8 al. 1
-Per las contribuziuns exista in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS che ha la preferenza vers tut ils auters
-dretgs da pegn.
-Art. 9
-Cunter disposiziuns tenor l'artitgel 7 alinea 3 po vegnir recurrì
-tar la dretgira administrativa entaifer 20 dis.
-Lescha davart l'assicuranza d'edifizis dal chantun Grischun dals 12
-d'avrigl 1970 2)
-Art. 23
-Per las premias exista vi da l'edifizi assicurà in dretg da pegn legal tenor ils artitgels 130 ss. LItCCS che ha la preferenza vers tut
-ils auters dretgs da pegn.
-Lescha davart l'indemnisaziun da donns elementars betg assicurabels
-(LIDE) dals 23 da settember 1984 3)
-Art. 21
-abolì
-Lescha introductiva tar la lescha federala dals 12 da zercladur 1951
-davart l'introducziun da la proprietad funsila purila 4)
-Art. 17
-abolì
-5)En las suandantas disposiziuns vegn l'expressiun «pussanza» remplazzada tras l'expressiun «tgira»:
-a) art. 13 al. 1 e 2, art. 32 al. 1 da la lescha davart l'acquist e la perdita dal dretg da burgais chantunal e communal 6);
-b) art. 56 al. 1 da la lescha introductiva tar il cudesch civil svizzer 7);
-c) art. 24 cifra 2 da la procedura civila dal chantun Grischun 8);
-d) art. 35 al. 3 da la lescha davart la procedura penala 9);
-e) art. 17 al. 1 da la lescha davart las scolas popularas dal chantun
-Grischun 10)
-
-1) DG 803.200
-2) DG 830.100
-3) DG 835.100
-4) DG 910.100
-5) integraziun tenor il conclus dal pievel dals 12 da mars 2000; vesair A tar l'art. 3
-6) DG 130.100
-7) DG 210.100
-8) DG 320.000
-9) DG 350.000
-10) DG 421.000
-
-1-7-2011
-
-47
-
-210.100
-
-Lescha introductiva tar il cudesch civil svizzer
-
-10.
-
-1)Lescha da taglia per il chantun Grischun dals 8 da zercladur 1986
-Art. 123 al. 3
-La suprastanza communala da l'ultim lieu da domicil d'ina persuna u l'uffizi ch'ella ha designà fa immediatamain a savair ils
-mortoris ch'en vegnids annunziads ad ella u ad el a l'administraziun chantunala da taglia.
-
-1) integraziun tenor CCG dals 20 d'october 2004; M dals 29 da zercladur 2004,
-
-1027; PCG 2004/2005, 606; il termin da referendum è scadì ils 26 da schaner
-2005, entaifer quest termin n'èn vegnids inoltrads nagins referendums; mess en
-vigur retroactivamain cun CR dal 1. da favrer 2005 per il 1. da schaner 2005
+1009; PCG 2011/2012, 463; mess en vigur cun CR dals 11 da december 2012
+per il 1. da schaner 2013
+4) l'agiunta n'è betg cuntegnida en il DG, vesair FUC 2011, p. 4295 ss.
 
 48
 
-1-7-2011
+1-1-2013

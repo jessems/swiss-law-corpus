@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/49359/it"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/49374/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ entrato in vigore il 1° gennaio 2011
 4) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.7.2011
+1.1.2013
 
 1
 
@@ -99,10 +99,6 @@ giusta l'articolo 6 capoverso 3 della presente legge.
 3
 La sovrastanza dell'ultimo comune di domicilio del convenuto è autorità
 competente per le azioni di paternità ai sensi dell'articolo 261 capoverso 2.
-4
-La sovrastanza comunale o il servizio da questa designato nel luogo di
-domicilio della persona avente diritto è competente per l'aiuto all'incasso
-giusta l'articolo 131 capoverso 1 CC.
 1
 
 1) Abrogazione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
@@ -120,138 +116,131 @@ entrato in vigore il 1° apr. 2007
 
 2
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
-5 1)
+4 1)
+La sovrastanza comunale o il servizio da questa designato nel luogo di
+domicilio della persona avente diritto è competente per l'aiuto all'incasso
+giusta l'articolo 131 capoverso 1 e l'articolo 290.
+5 2)
 La sovrastanza comunale o l'ufficio da essa designato è competente per
-la conservazione di testamenti e contratti successori (art. 504, 505). 2)
-6 3)
+la conservazione di testamenti e contratti successori (art. 504, 505). 3)
+6 4)
 La sovrastanza comunale o l'ufficio da essa designato riceve le
 notifiche relative ai decessi di persone nel loro luogo di domicilio e le
 comunica immediatamente al competente ufficio di stato civile.
-7 4)
+7 5)
 La sovrastanza comunale o l'ufficio da essa designato dell'ultimo luogo
 luogo di domicilio di una persona, porta il tribunale distrettuale e
 l'Amministrazione cantonale delle imposte immediatamente a conoscenza
 dei decessi a essa comunicati. Testamenti e contratti successori conservati
-presso il comune vanno inoltrati al tribunale distrettuale. 5)
+presso il comune vanno inoltrati al tribunale distrettuale. 6)
 
 Art. 15
 3. Il Governo
 Il Governo è competente nei seguenti casi:
-1. Art. 30 cpv. 1, concessione del cambiamento del nome; 6)
+1. Art. 30 cpv. 1, concessione del cambiamento del nome; 7)
 2. Art. 57 cpv. 3, 78 e 89 cpv. 1, azione di scioglimento di persona giuridica;
-3. 7)Art. 106 cpv. 1, azione di nullità del matrimonio; 8)
-4. 9)Art. 9 cpv. 2 LUD, azione di nullità dell'unione domestica
-registrata; 10)
+3. 8)Art. 106 cpv. 1, azione di nullità del matrimonio; 9)
 1
 
-1) Introduzione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
+1) Testo giusta DGC del 7 dicembre 2011; M del 20 settembre 2011, 1009; PGC
 
+2011/2012, 463; posto in vigore il 1° gennaio 2013 con DG dell'11 dicembre
+2012
+2) Introduzione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
 segg.; entrata in vigore il 1° gennaio 2011
-2 cfr. art. 69 segg. della presente legge
-3) Introduzione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
-
+3 cfr. art. 69 segg. della presente legge
+4) Introduzione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
 segg.; entrata in vigore il 1° gennaio 2011
-4) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
+5) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 entrato in vigore il 1° gennaio 2011
-5) cfr. art. 72 cpv. 1 della presente legge
-6) Con l'art. 3 dell'ordinanza sulla delega di competenze del Governo ai diparti-
-
-menti e ai servizi, CSC 170.340, la competenza per la concessione del cambiamento del nome viene delegata all'Ufficio per questioni di polizia e di diritto civile; entrata in vigore il 1° gennaio 2009
-7) Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione
+6) cfr. art. 72 cpv. 1 della presente legge
+7) Con l'art. 3 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC 170.340, la competenza per la concessione del cambiamento del nome viene delegata all'Ufficio per questioni di polizia e di diritto civile; entrata in vigore il 1° gennaio 2009
+8) Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione
 domestica registrata di coppie omosessuali, art. 1, n. 4, AGS 2006, FUC 4897;
 entrato in vigore il 1° apr. 2007
-8) Con l'art. 3 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC 170.340, la competenza per l'azione di nullità del
+9) Con l'art. 3 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC 170.340, la competenza per l'azione di nullità del
 matrimonio viene delegata all'Ufficio per questioni di polizia e di diritto civile;
 entrata in vigore il 1° gennaio 2009
-9) Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione domestica registrata di coppie omosessuali, art. 1, n. 4, AGS 2006, FUC 4897; entrato in vigore il 1° apr. 2007
-10) Con l'art. 3 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC 170.340, la competenza per l'azione di nullità
-dell'unione domestica registrata viene delegata all'Ufficio per questioni di polizia e di diritto civile; entrata in vigore il 1° gennaio 2009
-1.7.2011
+1.1.2013
 
 3
 
 210.100
 
 Legge d'introduzione al Codice civile svizzero
-5.
-6.
-7.
-8.
-
-Art. 882, sorveglianza del sorteggio di rendite fondiarie;
-Art. 885, autorizzazione a costituire pegni sul bestiame;
-Art. 907, autorizzazione per l'esercizio del prestito a pegno;
-Art. 43 cpv. 2 e 3 LDIP, autorizzazione per stranieri a contrarre matrimonio. 1)
-2 2)
+1)Art. 9 cpv. 2 LUD, azione di nullità dell'unione domestica
+registrata; 2)
+5. Art. 882, sorveglianza del sorteggio di rendite fondiarie;
+6. Art. 885, autorizzazione a costituire pegni sul bestiame;
+7. Art. 907, autorizzazione per l'esercizio del prestito a pegno;
+8. Art. 43 cpv. 2 e 3 LDIP, autorizzazione per stranieri a contrarre matrimonio. 3)
+2 4)
 Il Governo può assegnare a singoli dipartimenti o uffici il disbrigo di
-affari di suddetta natura. 3)
-3 4)
+affari di suddetta natura. 5)
+3 6)
 Contro le decisioni del Governo giusta il capoverso 1 cifre 1 e 5–8 può
 può essere presentato appello al Tribunale cantonale conformemente al
-Codice di procedura civile 5). Lo stesso vale per decisioni dei dipartimenti,
+Codice di procedura civile 7). Lo stesso vale per decisioni dei dipartimenti,
 dipartimenti, per quanto il diritto federale non preveda un'altra autorità.
+
+4.
 
 4. L'Amministrazione cantonale
 
-II. Procedura
-
-Art. 15a 6)
+Art. 15a 8)
 1
 Per l'allontanamento immediato secondo l'articolo 28b capoverso 4 è
 competente la Polizia cantonale. La procedura si conforma alla legge sulla
-polizia 7).
+polizia 9).
 2
 Il Governo può creare un ufficio di consulenza per le persone che esercitano violenza e designa il servizio competente.
-Art. 16
-1 8)
-La procedura si conforma alle disposizioni della legge sulla giustizia
-amministrativa.
-2
-… 9)
-3 10)
-Le decisioni del Governo, dei dipartimenti cantonali e delle altre autorità cantonali in materia di diritto civile possono essere impugnate con
-1) Con l'art. 3 dell'ordinanza sulla delega di competenze del Governo ai diparti-
 
-menti e ai servizi, CSC 170.340, la competenza per l'autorizzazione per stranieri
+1) Testo giusta legge sull'adeguamento di leggi alla legge federale sull'unione do-
+
+mestica registrata di coppie omosessuali, art. 1, n. 4, AGS 2006, FUC 4897; entrato in vigore il 1° apr. 2007
+2) Con l'art. 3 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC 170.340, la competenza per l'azione di nullità
+dell'unione domestica registrata viene delegata all'Ufficio per questioni di polizia e di diritto civile; entrata in vigore il 1° gennaio 2009
+3) Con l'art. 3 dell'ordinanza sulla delega di competenze del Governo ai dipartimenti e ai servizi, CSC 170.340, la competenza per l'autorizzazione per stranieri
 a contrarre matrimonio viene delegata all'Ufficio per questioni di polizia e di
 diritto civile; entrata in vigore il 1° gennaio 2009
-2) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-entrato in vigore il 1° gennaio 2011
-3) cfr. ordinanza, CSC 170.340
 4) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 entrato in vigore il 1° gennaio 2011
-5) RS 272
-6) Introduzione giusta art. 49 n. 1 della legge sull'esecuzione giudiziaria; CSC
-350.500; entrata in vigore il 1° gennaio 2010
-7) CSC 613.000
-8) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
-2006, FUC 3405; entrato in vigore il 1° gen. 2007
-9) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
-AGS 2006, FUC 3405; entrata in vigore il 1° gen. 2007
-10) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+5) cfr. ordinanza, CSC 170.340
+6) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 entrato in vigore il 1° gennaio 2011
+7) RS 272
+8) Introduzione giusta art. 49 n. 1 della legge sull'esecuzione giudiziaria; CSC
+350.500; entrata in vigore il 1° gennaio 2010
+9) CSC 613.000
 
 4
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
-appello conformemente al Codice di procedura civile 1) dinanzi al Tribunale cantonale, se secondo il diritto superiore è necessario un giudizio di
+Art. 16
+1 1)
+La procedura si conforma alle disposizioni della legge sulla giustizia II. Procedura
+amministrativa.
+2
+… 2)
+3 3)
+Le decisioni del Governo, dei dipartimenti cantonali e delle altre autorità cantonali in materia di diritto civile possono essere impugnate con
+appello conformemente al Codice di procedura civile 4) dinanzi al Tribunale cantonale, se secondo il diritto superiore è necessario un giudizio di
 ultima istanza da parte di un tribunale cantonale
 
 2.
 
-2)
+5)
 
 PUBBLICAZIONI
 
@@ -261,7 +250,7 @@ L'atto pubblico
 
 Art.
 
-17 3)
+17 6)
 
 B.
 
@@ -270,7 +259,7 @@ Pubblicazioni
 Art. 18
 1
 Le pubblicazioni, gli avvisi pubblici, le diffide e notifiche prescritte dal I. Mezzi di
-CC 4) e dalla presente legge vengono effettuate sul Foglio Ufficiale Can- pubblicazione
+CC 7) e dalla presente legge vengono effettuate sul Foglio Ufficiale Can- pubblicazione
 tonale, se non è prescritto diversamente mediante legge o ordinanza del
 Gran Consiglio.
 2
@@ -280,9 +269,42 @@ poco valore (art. 720) può avvenire in altro modo adeguato.
 Resta riservato il diritto dell'autorità competente di provvedere ad altre
 pubblicazioni adeguate, come pure alla pubblicazione sul Foglio Ufficiale
 Svizzero di Commercio prescritta dal CC.
-Art. 19
-Nei seguenti casi la pubblicazione sul Foglio Ufficiale Cantonale deve II. Pubblicazione
+
+1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
+
+2006, FUC 3405; entrato in vigore il 1° gen. 2007
+2) Abrogazione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
+
+AGS 2006, FUC 3405; entrata in vigore il 1° gen. 2007
+3) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+
+entrato in vigore il 1° gennaio 2011
+4) RS 272
+5) Testo giusta art. 51 della legge sul notariato, CSC 210.300; entrato in vigore il
+
+1° mag. 2005
+6) Abrogazione giusta art. 51 della legge sul notariato, CSC 210.300; entrata in
+
+vigore il 1° mag. 2005
+7) RS 210
+
+1.1.2013
+
+5
+
+210.100
+
+II. Pubblicazione
 ripetuta
+
+I. Circondari e
+uffici di stato
+civile
+
+Legge d'introduzione al Codice civile svizzero
+
+Art. 19
+Nei seguenti casi la pubblicazione sul Foglio Ufficiale Cantonale deve
 avvenire due volte di seguito:
 1. Art. 36, diffida alla notifica nella procedura per dichiarazione di
 persona scomparsa;
@@ -292,33 +314,7 @@ ignota dimora;
 4. Art. 582, grida per inventario pubblico;
 5. Art. 595, grida per liquidazione d'ufficio;
 6. Art. 662, avviso in caso di prescrizione acquisitiva straordinaria;
-
-1) RS 272
-2) Testo giusta art. 51 della legge sul notariato, CSC 210.300; entrato in vigore il
-
-1° mag. 2005
-3) Abrogazione giusta art. 51 della legge sul notariato, CSC 210.300; entrata in
-
-vigore il 1° mag. 2005
-4) RS 210
-
-1.7.2011
-
-5
-
-210.100
-
-Legge d'introduzione al Codice civile svizzero
-7.
-
-I. Circondari e
-uffici di stato
-civile
-
-II. Ufficiale di
-stato civile
-
-Art. 43 Titolo finale, diffida pubblica per la notifica e l'iscrizione di
+7. Art. 43 Titolo finale, diffida pubblica per la notifica e l'iscrizione di
 diritti reali.
 
 II.
@@ -344,18 +340,6 @@ interessati, la sede e il nome degli uffici di stato civile.
 3
 Sono eleggibili le persone che soddisfano i requisiti del diritto federale e
 che sembrano abili all'esercizio autonomo della funzione.
-Art. 20a 4)
-Il consiglio di circolo nomina, previa approvazione da parte dell'autorità
-cantonale di vigilanza, il numero necessario di ufficiali di stato civile,
-designa il capo dell'ufficio e ne disciplina la supplenza.
-2
-Se un circondario di stato civile si estende al territorio di più circoli
-politici, questi si accordano sull'autorità di nomina e sulla procedura di
-nomina.
-3
-Sono eleggibili le persone che soddisfano i requisiti del diritto federale e
-che sembrano abili all'esercizio autonomo della funzione.
-1
 
 1) Testo dei capoversi 1 e 2, nonché introduzione del capoverso 3 giusta DGC del
 
@@ -366,19 +350,28 @@ feb. 2005 per il 1° gen. 2005
 2006, FUC 3405; entrato in vigore il 1° gen. 2007
 3) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 2006, FUC 3405; entrato in vigore il 1° gen. 2007
-4) Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC
-2004/2005, 606; il termine di referendum è scaduto inutilizzato il 26 gen. 2005.
-Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
 
 6
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
-Art. 20b 1)
+Art. 20a 1)
+1
+Il consiglio di circolo nomina, previa approvazione da parte dell'autorità II. Ufficiale di
+cantonale di vigilanza, il numero necessario di ufficiali di stato civile, stato civile
+designa il capo dell'ufficio e ne disciplina la supplenza.
+2
+Se un circondario di stato civile si estende al territorio di più circoli
+politici, questi si accordano sull'autorità di nomina e sulla procedura di
+nomina.
+3
+Sono eleggibili le persone che soddisfano i requisiti del diritto federale e
+che sembrano abili all'esercizio autonomo della funzione.
+Art. 20b 2)
 1
 I comuni si assumono le spese per l'istituzione e la gestione dell'ufficio III. Spese
 di stato civile in proporzione al numero degli abitanti, nella misura in cui
@@ -389,13 +382,14 @@ civile.
 L'onere di tempo necessario al trasferimento nel registro di stato civile
 informatizzato di iscrizioni a registro grossolanamente errate, deve essere
 indennizzato dal comune del precedente ufficio di stato civile.
-Art. 20c 2)
+Art. 20c 3)
 1
 IV. Autorità di
 Quale autorità di vigilanza il Dipartimento decide in merito a:
 vigilanza
 1. art. 47, misure disciplinari;
-2. art. 85 cpv. 1 OSC 3), disposizione di ispezioni;
+4)
+2. art. 85 cpv. 1 OSC , disposizione di ispezioni;
 3. art. 86 cpv. 1 OSC, interventi contro la gestione irregolare dell'ufficio;
 4. art. 87 OSC, destituzione o mancata rielezione di un ufficiale di stato
 civile;
@@ -403,15 +397,6 @@ civile;
 6. art. 91 OSC, pena per violazioni all'obbligo di notifica.
 2
 Le rimanenti competenze di vigilanza competono all'ufficio.
-Art. 20d 4)
-1
-Contro le decisioni dell'Ufficio può essere presentato ricorso al Diparti- V. Rimedi
-giuridici
-mento.
-2 5)
-Le decisioni del Dipartimento possono essere impugnate con appello
-conformemente al Codice di procedura civile 6) dinanzi al Tribunale
-cantonale.
 
 1) Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC
 
@@ -420,88 +405,92 @@ Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
 2) Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC
 2004/2005, 606; il termine di referendum è scaduto inutilizzato il 26 gen. 2005.
 Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
-3) RS 211.112.2
-4) Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC
+3) Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC
 2004/2005, 606; il termine di referendum è scaduto inutilizzato il 26 gen. 2005.
 Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
-5) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-entrato in vigore il 1° gennaio 2011
-6) RS 272
-1.7.2011
+4) RS 211.112.2
+1.1.2013
 
 7
 
 210.100
 
+V. Rimedi
+giuridici
+
 Legge d'introduzione al Codice civile svizzero
+
+Art. 20d 1)
+1
+Contro le decisioni dell'Ufficio può essere presentato ricorso al Dipartimento.
+2 2)
+Le decisioni del Dipartimento possono essere impugnate con appello
+conformemente al Codice di procedura civile 3) dinanzi al Tribunale
+cantonale.
 
 B.
 I. Autorità di
 vigilanza e di
-modificazione 1)
-
-II. Vigilanza sulle
-fondazioni di
-previdenza a
-favore del
-personale
+modificazione 4)
 
 Fondazioni
 
 Art. 21
-1 2)
+1 5)
 L'ufficio designato dal Governo è autorità di vigilanza e di modificazione per le fondazioni con sede nel Cantone dei Grigioni, ad eccezione
 delle fondazioni di famiglia e delle fondazioni ecclesiastiche.
-2 3)
+2 6)
 Questo ufficio:
 a) sorveglia le fondazioni;
 b) modifica su richiesta l'organizzazione e lo scopo di una fondazione;
 c) scioglie una fondazione se il suo scopo è diventato irraggiungibile;
 d) chiede lo scioglimento di una fondazione se lo scopo della fondazione è diventato illegale o immorale.
-3 4)
+3 7)
 Il Governo emana un'ordinanza concernente la vigilanza sulle
-fondazioni del diritto privato e pubblico 5).
+fondazioni del diritto privato e pubblico 8).
 4
-... 6)
-Art. 21a 7)
-Per fondazioni di previdenza a favore del personale fanno stato la
-Convenzione intercantonale sulla vigilanza sulle fondazioni e LPP della
-Svizzera orientale 8) e la legge federale sulla previdenza professionale per
-la vecchiaia, i superstiti e l'invalidità (LPP) 9).
+... 9)
 
-1) Testo giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC 2007/2008,
+1) Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC
 
+2004/2005, 606; il termine di referendum è scaduto inutilizzato il 26 gen. 2005.
+Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
+2) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+entrato in vigore il 1° gennaio 2011
+3) RS 272
+4) Testo giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC 2007/2008,
 225; posto in vigore retroattivamente al 1° gen. 20087 con DG del 5 feb. 2008
-2) Testo giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC 2007/2008,
-
+5) Testo giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC 2007/2008,
 225; posto in vigore retroattivamente al 1° gen. 20087 con DG del 5 feb. 2008
-3) Testo giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC 2007/2008,
-
+6) Testo giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC 2007/2008,
 225; posto in vigore retroattivamente al 1° gen. 20087 con DG del 5 feb. 2008
-4) Testo giusta DGC del 31 ago. 2006; M del 24 apr. 2006, 5; PGC 2006/2007,
-
+7) Testo giusta DGC del 31 ago. 2006; M del 24 apr. 2006, 5; PGC 2006/2007,
 205; il termine di referendum è scaduto inutilizzato il 6 dic. 2006. Posto in
 vigore il 1° lug. 2007 con DG del 22 mag. 2007
-5) CSC 219.100
-6) Abrogazione giusta DGC del 31 ago. 2006; M del 24 apr. 2006, 5; PGC
+8) CSC 219.100
+9) Abrogazione giusta DGC del 31 ago. 2006; M del 24 apr. 2006, 5; PGC
 2006/2007, 205; il termine di referendum è scaduto inutilizzato il 6 dic. 2006.
 Posta in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-7) Introduzione giusta DGC del 31 ago. 2006; M del 24 apr. 2006, 5; PGC
-2006/2007, 205; il termine di referendum è scaduto inutilizzato il 6 dic. 2006.
-Posta in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-8) CSC 219.160
-9) RS 831.40
 
 8
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
+Art. 21a 1)
+Per fondazioni di previdenza a favore del personale fanno stato la II. Vigilanza sulle
+di
+Convenzione intercantonale sulla vigilanza sulle fondazioni e LPP della fondazioni
+previdenza a
+2) e la legge federale sulla previdenza professionale per favore del
+Svizzera orientale
+personale
+la vecchiaia, i superstiti e l'invalidità (LPP) 3).
 Art. 22
-1)
+4)
 1
 La vigilanza sulle fondazioni ecclesiastiche delle Chiese di Stato viene III. Vigilanza
 sulle fondazioni
@@ -512,7 +501,7 @@ Stato
 L'alta vigilanza spetta al Governo.
 Art.
 
-23 2)
+23 5)
 
 Art. 24
 1
@@ -527,46 +516,48 @@ zioni disciplinari:
 4. destituzione da una carica;
 2
 Resta riservata la responsabilità civile e penale.
-3 3)
+3 6)
 In casi gravi, l'ufficio designato dal Governo istituisce un commissario
 commissario di Governo.
-Art.
 
-25 4)
+1) Introduzione
 
-1) Nuova numerazione giusta DGC del 31 ago. 2006; M del 24 apr. 2006, 5; PGC
-
+giusta DGC del 31 ago. 2006; M del 24 apr. 2006, 5; PGC
 2006/2007, 205; il termine di referendum è scaduto inutilizzato il 6 dic. 2006.
 Posta in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-2) Abrogazione giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC
+2) CSC 219.160
+3) RS 831.40
+4) Nuova numerazione giusta DGC del 31 ago. 2006; M del 24 apr. 2006, 5; PGC
+2006/2007, 205; il termine di referendum è scaduto inutilizzato il 6 dic. 2006.
+Posta in vigore il 1° lug. 2007 con DG del 22 mag. 2007
+5) Abrogazione giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC
 2007/2008, 225; posta in vigore retroattivamente al 1° gen. 20087 con DG del 5
 feb. 2008
-3) Testo giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC 2007/2008,
+6) Testo giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC 2007/2008,
 225; posto in vigore retroattivamente al 1° gen. 20087 con DG del 5 feb. 2008
-4)
 
-Abrogazione giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC
-2007/2008, 225; posta in vigore retroattivamente al 1° gen. 20087 con DG del 5
-feb. 2008
-
-1.7.2011
+1.1.2013
 
 9
 
 210.100
 
-2)VI. Rimedi
+Legge d'introduzione al Codice civile svizzero
 
+Art.
+
+3)VI. Rimedi
 legali
 
-Legge d'introduzione al Codice civile svizzero
-Art. 25a 1)
-1 3)
-In virtù della legge sulla giustizia amministrativa 4) le decisioni dell'autorità di vigilanza e di modificazione possono essere impugnate dinanzi al
-Dipartimento preposto.
-2 5)
+25 1)
+
+Art. 25a 2)
+1 4)
+In virtù della legge sulla giustizia amministrativa 5) le decisioni dell'audell'autorità di vigilanza e di modificazione possono essere impugnate
+dinanzi al Dipartimento preposto.
+2 6)
 Le decisioni del Dipartimento possono essere impugnate con appello
-conformemente al Codice di procedura civile 6) dinanzi al Tribunale
+conformemente al Codice di procedura civile 7) dinanzi al Tribunale
 cantonale.
 
 C.
@@ -594,34 +585,40 @@ Art. 28
 L'assemblea sociale, nella quale ogni socio ha il diritto di voto, è l'organo supremo del consorzio. Essa è convocata dalla direzione. La convocazione ha luogo a norma degli statuti, in ogni caso ogni qualvolta lo
 esigono gli interessi del consorzio ed inoltre, per legge, quando un quinto
 dei soci lo richiede.
-2
-L'assemblea sociale ha, per legge, il diritto di destituire in ogni momento
-la direzione quando esiste un motivo importante.
-3
-La direzione ha il diritto e il dovere, entro i limiti delle sue competenze,
-di curare gli interessi del consorzio e di rappresentarlo.
 
-1) Introduzione giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
-2) Nuova numerazione giusta DGC del 31 ago. 2006; M del 24 apr. 2006, 5; PGC
+1)
 
+Abrogazione giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC
+2007/2008, 225; posta in vigore retroattivamente al 1° gen. 20087 con DG del 5
+feb. 2008
+2) Introduzione giusta decreto popolare del 25 giu. 1995; vedi nota 3 all'art. 16
+3) Nuova numerazione giusta DGC del 31 ago. 2006; M del 24 apr. 2006, 5; PGC
 2006/2007, 205; il termine di referendum è scaduto inutilizzato il 6 dic. 2006.
 Posta in vigore il 1° lug. 2007 con DG del 22 mag. 2007
-3) Testo giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC 2007/2008,
+4) Testo giusta DGC del 2 ott. 2007; M del 26 gen. 2007, 355; PGC 2007/2008,
 225; posto in vigore retroattivamente al 1° gen. 20087 con DG del 5 feb. 2008
-4) CSC 370.100
-5) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+5) CSC 370.100
+6) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 entrato in vigore il 1° gennaio 2011
-6) RS 272
+7) RS 272
 
 10
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
+L'assemblea sociale ha, per legge, il diritto di destituire in ogni momento
+la direzione quando esiste un motivo importante.
+3
+La direzione ha il diritto e il dovere, entro i limiti delle sue competenze,
+di curare gli interessi del consorzio e di rappresentarlo.
+2
+
 Art. 29
+1
 Per la validità di risoluzioni dell'assemblea sociale e della direzione è IV. Votazioni
 necessario, per legge, che per quanto possibile tutti i membri siano stati
 convocati alla rispettiva seduta. Le risoluzioni sono prese a maggioranza
@@ -631,8 +628,6 @@ Per i consorzi con diritto a quote è necessaria la maggioranza delle quote
 rappresentate per la validità delle risoluzioni dell'assemblea sociale. A
 ogni quota intera spetta un voto intero. Frazioni di una quota hanno un
 diritto di voto corrispondente alla rispettiva frazione.
-1
-
 Art. 30
 Ogni socio ha per legge il diritto di contestare le risoluzioni del consorzio V. Contestazioni
 di risoluzioni
@@ -667,30 +662,30 @@ Non è richiesto l'atto pubblico.
 3 1)
 Se ci sono quote date in pegno, il consorzio può costituire in pegno i
 beni immobili solo con l'autorizzazione del Dipartimento competente per
-il registro fondiario. Questa può essere concessa specialmente se la
-costituzione in pegno avviene per eseguire bonifiche, come miglioramenti
-del suolo, costruzioni e miglioramenti di edifici e strade. Il Dipartimento
-può subordinare la concessione dell'autorizzazione all'osservanza di un
-piano di ammortamento.
 1
 
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3405; entrato in vigore il 1° gen. 2007
-1.7.2011
+1.1.2013
 
 11
 
 210.100
 
 Legge d'introduzione al Codice civile svizzero
+il registro fondiario. Questa può essere concessa specialmente se la
+costituzione in pegno avviene per eseguire bonifiche, come miglioramenti
+del suolo, costruzioni e miglioramenti di edifici e strade. Il Dipartimento
+può subordinare la concessione dell'autorizzazione all'osservanza di un
+piano di ammortamento.
+4
 L'impianto e la tenuta di speciali elenchi dei diritti a quota che sono parte
 costitutiva del registro fondiario, verranno regolati da un'ordinanza 1) del
 Governo.
 5 2)
 Il Dipartimento, quale autorità di vigilanza sul registro fondiario,
 decide in caso di controversia se un consorzio è soggetto a quest'articolo.
-4
 
 VIII.
 Scioglimento del
@@ -702,9 +697,8 @@ sussidiario
 X. Riserva di
 diritto pubblico
 
-I. Dell'adozione
-1. Compito dei
-servizi di assistenza sociale
+1. Competenza,
+procedura
 
 Art. 33
 Per lo scioglimento del consorzio è richiesta, per legge, la maggioranza
@@ -723,570 +717,681 @@ pubblico e la vigilanza dello Stato.
 
 2.
 
-DEL DIRITTO DI FAMIGLIA
+DEL DIRITTO DI FAMIGLIA 5)
 
 A.
 
-Del diritto di filiazione
+Dell'adozione
 
 Art. 36
 1
-… 5)
-2 6)
-L'Ufficio cantonale del servizio sociale o quello regionale rispettivamente, dove esiste, il servizio comunale di assistenza sociale dà le
-necessarie informazioni sull'adozione alla competente autorità tutoria e al
-tribunale distrettuale quale autorità di vigilanza in materia di tutela.
-
+L'autorità di protezione dei minori e degli adulti decide in merito all'adozione.
+2
+Essa può incaricare degli accertamenti un servizio idoneo.
 1) CSC 217.550
 2) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
 2006, FUC 3405; entrato in vigore il 1° gen. 2007
 3) RS 210
 4) RS 220
-5) Abrogazione giusta art. 22 della legge sull'affiliazione; entrata in vigore il
+5) Testo giusta DGC del 7 dicembre 2011; M del 20 settembre 2011, 1009; PGC
 
-1° luglio 2007
-6) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
+2011/2012, 463; posto in vigore il 1° gennaio 2013 con DG dell'11 dicembre
+2012
 
 12
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
-3
-
 210.100
 
-… 1)
-
-Art. 37 2)
-1
-Il tribunale distrettuale è competente per la decisione relativa all'ado- 2. Competenza,
-procedura
-zione (art. 268).
-2
-Per la procedura fanno stato per analogia le prescrizioni sulla procedura
-dinanzi all'autorità tutoria.
-Art. 38 3)
-La decisione può essere impugnata mediante appello al Tribunale canto- 3. Rimedi legali
-nale conformemente al Codice di procedura civile.
-Art. 39
-Se il padre o la madre non adempie l'obbligo di mantenimento l'autorità II. Diritto al
-competente o l'ufficio del comune di domicilio del figlio avente diritto mantenimento
-1. Aiuto per gli
-deve, su istanza, prestare un aiuto appropriato e gratuito per l'esecuzione incassi
-delle pretese di mantenimento (art. 290).
-Art. 40
-1
-Il comune di domicilio del figlio avente diritto al mantenimento versa 2. Anticipazione
-anticipazioni per il mantenimento dello stesso quando i genitori non
-soddisfano al loro obbligo di mantenimento (art. 293 cpv. 2).
-2
-Il Gran Consiglio emana un'ordinanza al riguardo.
-Art. 41
-1
-Per la procedura relativa alla disposizione, modifica o revoca delle III. Protezione
-misure di protezione di un figlio (art. da 307 a 310 e da 312 a 313) fanno del figlio
-stato per analogia le disposizioni sulla procedura dinanzi alle autorità
-tutorie (art. 52 sgg. della presente legge).
-2
-Chi viene a conoscenza di un caso che può richiedere misure di protezione di un figlio, è tenuto a denunciarlo.
+Le autorità cantonali, regionali e comunali, nonché terzi sono tenuti a
+fornire le informazioni necessarie per la decisione d'adozione. È fatto
+salvo il segreto professionale.
+4
+La procedura e l'impugnazione si conformano alle disposizioni generali
+della presente legge.
 3
-L'autorità tutoria, i servizi di assistenza sociale, le sovrastanze dei comuni e la Polizia cantonale sono tenuti a prendere in consegna simili denunce e ad inoltrare le stesse all'autorità competente.
 
-1) Abrogazione giusta art. 22 della legge sull'affiliazione; entrata in vigore il
+Art. 36a
+1
+Il Governo designa l'autorità che coordina la procedura d'informazione 2. Conoscenza
+sui dati personali dei genitori naturali e che su richiesta consiglia e della filiazione
+sostiene il minore (art. 268c).
+2
+Essa può incaricare servizi idonei in particolare di ulteriori accertamenti,
+della consulenza, della presa di contatto e della mediazione.
 
-1° luglio 2007
-2) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+B.
 
-entrato in vigore il 1° gennaio 2011
-3) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+Diritto al mantenimento
 
-entrato in vigore il 1° gennaio 2011
-1.7.2011
+Art. 37
+Il comune di domicilio del figlio avente diritto al mantenimento versa Anticipi
+anticipi per il mantenimento dello stesso quando i genitori non soddisfano
+il loro obbligo di mantenimento (art. 293 cpv. 2 CC).
+
+C.
+
+Protezione dei minori e degli adulti
+
+Art. 38
+1
+I. Autorità di
+Esistono le seguenti autorità di protezione dei minori e degli adulti:
+protezione dei
+a) Engadina/Valli meridionali (Distretti Bernina, Inn e Maloja);
+minori e degli
+adulti
+b) Grigioni centrale/Moesa (Distretti Albula, Hinterrhein e Moesa);
+1. Organizzazione
+c) Grigioni settentrionale (Distretti Landquart, Plessur e Imboden);
+e competenza
+geografica
+d) Prettigovia/Davos (Distretto Prettigovia/Davos);
+e) Surselva (Distretto Surselva).
+2
+I membri dell'autorità hanno diritto e sono tenuti alla supplenza in seno
+ad altre autorità di protezione dei minori e degli adulti.
+3
+Dal punto di vista amministrativo, le autorità di protezione dei minori e
+degli adulti sono subordinate al Dipartimento designato dal Governo.
+Art. 39
+1
+Le autorità di protezione dei minori e degli adulti sono autorità cantonali 2. Posizione e
+compiti
+indipendenti nell'applicazione del diritto.
+2
+Esse svolgono i compiti di protezione dei minori e degli adulti attribuiti
+loro dal Codice civile e dal rimanente diritto federale, se il diritto cantonale non delega tali competenze a un'altra autorità.
+
+1.1.2013
 
 13
 
 210.100
 
-Legge d'introduzione al Codice civile svizzero
-Il Governo emana prescrizioni dettagliate relative all'ordinanza federale
-sull'affiliazione 1) (art. 316 cpv. 2) e all'ordinanza sulla collaborazione in
-campo di aiuto alla gioventù (art. 317).
+3. Direzione
 
-4
+4. Vigilanza
 
-B.
-I. Autorità di
-vigilanza
+5. Sede
 
-II. Autorità
-tutoria
-I. Designazione
-
-2. Competenza
-per materia
-
-Autorità e organi tutori
-
-Art. 42
-1 2)
-Il tribunale distrettuale quale autorità di vigilanza di prima istanza è
-competente per i casi in cui il diritto federale prevede il consenso
-dell'autorità tutoria di vigilanza oppure le affida la decisione in merito.
-2
-Il Tribunale cantonale è autorità di vigilanza di seconda istanza. Esso
-esercita la vigilanza su tutte le questioni di tutela.
-Art. 43 3)
-Il consiglio di circolo designa per ogni circolo un'autorità tutoria per un
-periodo di carica di quattro anni, composta dal presidente, dal vicepresidente, da uno o tre membri e da due o quattro supplenti. Può essere eletto
-presidente soltanto chi non ha ancora compiuto i 70 anni.
-2
-I consigli di circolo di due o più circoli possono decidere l'istituzione di
-un'autorità tutoria in comune. Tale accordo necessita dell'appriovazione da
-parte del Tribunale cantonale.
-3
-L'autorità tutoria nomina un attuario e un cassiere, che non devono necessariamente essere suoi membri.
-1
-
-Art. 44
-1
-L'autorità tutoria è competente per i compiti ad essa delegati dal codice
-civile svizzero e segnatamente per disporre e abrogare le seguenti misure:
-1. interdizione (art. 373, 433);
-2. consulenza (art. 396, 439);
-3. curatela (art. 396, 439);
-4. privazione della libertà a scopo d'assistenza (art. 397b).
-2
-L'autorità tutoria ha la facoltà di adottare misure idonee a preservare la
-persona colpita dalla privazione della libertà a scopo di assistenza (art.
-397a sgg.) o ad evitarne dopo la sua liberazione il ricollocamento in un
-istituto.
-
-1) CSC 219.200
-2) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
-3) Testo giusta decreto popolare del 12 mar. 2000; M del 23 febbraio 1999, 57;
-
-PGC 1999/2000, 179 (1a lettura), 417 (2a lettura)
+6. Organico
 
 14
 
-1.7.2011
+Legge d'introduzione al Codice civile svizzero
+
+Art. 40
+1
+I responsabili delle autorità di protezione dei minori e degli adulti formano la direzione.
+2
+Fatte salve le competenze dell'autorità di vigilanza, alla direzione spettano in particolare i seguenti compiti:
+a) coordinamento e collaborazione;
+b) sviluppo di una prassi uniforme;
+c) regolamentazione della supplenza tra autorità;
+d) scambio di informazioni ed esperienze;
+e) stipulazione dell'accordo di prestazioni con il Dipartimento e sua
+attuazione;
+f) controllo del preventivo;
+g) garanzia di una formazione e di un perfezionamento professionali
+appropriati dei membri delle autorità, dei curatori professionali e dei
+curatori privati.
+3
+Essa allestisce il preventivo a destinazione del Governo e sottopone al
+Dipartimento proposte per la determinazione di standard, nonché per lo
+sviluppo e la garanzia della qualità.
+4
+La direzione si costituisce da sé. Il presidente la rappresenta nei
+confronti del Dipartimento.
+Art. 41
+Il Governo esercita la vigilanza sulle autorità di protezione dei minori e
+degli adulti.
+2
+Nei limiti delle facoltà di vigilanza, può impartire istruzioni alle autorità
+di protezione dei minori e degli adulti.
+1
+
+Art. 42
+È considerato sede dell'autorità di protezione dei minori e degli adulti e
+quindi domicilio del minorenne sotto tutela (art. 25 cpv. 2) e del maggiorenne sotto curatela generale (art. 26) il comune:
+a) nel quale l'interessato ha il proprio domicilio al momento della
+costituzione della tutela oppure della curatela generale, oppure
+b) nel quale trasferisce il proprio domicilio dopo la costituzione della
+tutela o della curatela generale.
+Art. 43
+1
+Ogni autorità di protezione dei minori e degli adulti è costituita da:
+a) un responsabile a tempo pieno;
+b) almeno due altri membri a tempo pieno o a titolo principale;
+c) funzionari incaricati qualificati e altri collaboratori del segretariato.
+2
+I membri dell'autorità dispongono della necessaria idoneità personale e
+professionale.
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
-Art. 45
-Se la sfera delle competenze dell'autorità tutoria comprende più comuni, 3. Competenza
-è considerato sede dell'autorità tutoria e quindi anche domicilio del per territorio
-tutelato ai sensi dell'articolo 25 capoverso 2 quel comune:
-1. in cui il tutelato aveva il suo domicilio al momento della costituzione
-della tutela, oppure
-2. in cui egli con il consenso dell'autorità tutoria trasferisce la sua
-dimora abituale entro la sfera di competenza dell'autorità tutoria
-oppure
-3. in cui egli ha la sua dimora abituale nel caso di trasferimento della
-tutela da parte di un'altra autorità tutoria.
-2
-Il Tribunale cantonale può decidere il trasferimento della tutela
-all'autorità tutoria del circolo di attinenza, se un cittadino del Cantone
-residente deve essere tutelato o è già tutelato fuori della sfera di
-competenza dell'autorità tutoria del circolo di attinenza.
-1
+Se la situazione lo richiede, quali membri dell'autorità a titolo accessorio
+possono essere assunte persone con conoscenze particolari.
+3
 
+Art. 44
+1
+7. Assunzione e
+Il Governo nomina per ogni autorità un responsabile e gli altri membri.
+previdenza
+2
+La competenza per l'assunzione e il licenziamento degli altri collabora- professionale
+tori si conforma alla legge sul personale.
+3
+Le condizioni di assunzione e la previdenza professionale dei membri
+dell'autorità, dei funzionari incaricati qualificati e degli altri collaboratori
+si conformano al diritto cantonale sul personale e sulla previdenza professionale.
+Art. 45
+Il responsabile dirige l'autorità di protezione dei minori e degli adulti dal 8. Gestione
+punto di vista del personale, dell'esercizio e specialistico. Egli vigila
+sull'intera attività e rappresenta l'autorità verso l'esterno.
+Art. 45a
+1
+Il Governo designa l'autorità centrale per le convenzioni internazionali 9. Convenzioni
+nei settori della protezione dei minori e degli adulti, nonché l'autorità internazionali
+preposta all'esecuzione in caso di rinvio di minori.
+2
+Questa autorità può incaricare servizi idonei dell'adempimento di compiti, in particolare dell'accertamento della situazione del minore e della
+famiglia all'estero, dello svolgimento di procedure di conciliazione e
+mediazione all'estero, nonché del rinvio di un minore all'estero.
 Art. 46
 1
-Le autorità tutorie prelevano tasse dalle persone, per le quali viene 4. Copertura
-delle spese
-richiesta la loro opera.
+La gestione dell'ufficio dei curatori professionali è un compito regionale. II. Uffici dei
+curatori
+Le regioni possono svolgere il compito da sole o in comune.
+professionali
 2
-Le tasse possono essere condonate del tutto o in parte alle persone indigenti. Esse potranno essere addebitate al richiedente, se questi ha inoltrato
-un'istanza o una denuncia in maniera manifestamente abusiva.
+Gli uffici dei curatori professionali dirigono, su incarico dell'autorità di 1. Posizione e
+protezione dei minori e degli adulti, le misure di protezione dei minori e compiti
+degli adulti ordinate.
+3
+Essi sono competenti per la consulenza e il sostegno dei tutori e dei curatori privati.
 Art. 47
-1
-L'autorità tutoria deve presentare all'autorità di nomina il conto del 5. Resoconto e
-presentazione dei
-trascorso anno d'esercizio unitamente a un rapporto di gestione.
-conti
+Ogni ufficio dei curatori professionali è di norma costituito da un 2. Organico
+responsabile, dai curatori professionali e dai collaboratori del segretariato.
 2
-Dopo aver esaminato e approvato il rapporto e il conto l'autorità di
-nomina inoltra gli stessi al Governo e al Tribunale cantonale insieme con
-eventuali osservazioni.
-Art. 48
+Le regioni devono garantire che vengano creati e occupati i posti necessari per un adempimento dei compiti professionalmente adeguato e tempestivo.
 1
-I circoli devono anticipare le spese dell'autorità tutoria e assumersi le 6. Supplementi
-stesse nella misura in cui non siano coperte da tasse.
-2
-Il Governo può concedere ai circoli contributi cantonali dal dieci al
-trenta per cento delle loro spese per questioni di tutela e in più dal dieci al
-cinquanta per cento delle loro spese per i tutori d'ufficio. Questi contributi
-possono essere vincolati all'onere di designare insieme un tutore d'ufficio.
-I presupposti e gli importi delle erogazioni verranno stabiliti in un'ordinanza governativa. 1)
 
-1) CSC 215.200
-
-1.7.2011
+1.1.2013
 
 15
 
 210.100
 
 Legge d'introduzione al Codice civile svizzero
-3 1)
-Il Governo decide in via definitiva sulla garanzia di contributi ai quali
-non esiste un diritto legale.
+Su richiesta dell'autorità di protezione dei minori e degli adulti, in caso
+di inadempienza della regione, l'autorità di vigilanza può nominare a
+spese di quest'ultima un curatore professionale.
+3
 
-7. Responsabilità
+3. Presupposti
+d'assunzione
 
-III. Tutori
-familiari
+4. Gestione
 
-IV. Tutori
-d'ufficio
-
+Art. 48
+1
+Può essere assunto quale curatore professionale chi dispone della
+necessaria idoneità personale e di un diploma riconosciuto, di norma nei
+settori dell'assistenza sociale, della pedagogia/psicologia o del diritto.
+2
+In casi eccezionali motivati, con il consenso della competente autorità di
+protezione dei minori e degli adulti, si può prescindere dal requisito di un
+diploma riconosciuto.
+3
+Nell'assunzione di curatori professionali si può ricorrere al sostegno
+dell'autorità di protezione dei minori e degli adulti, che avrà voto consultivo.
 Art. 49
-Qualora il danno del quale sono responsabili il tutore o i membri
-dell'autorità tutoria non sia da loro risarcito, rispondono dell'ammanco in
-primo luogo il circolo e successivamente il Cantone (art. 427 cpv. 2).
+Il responsabile dirige l'ufficio dei curatori professionali dal punto di vista
+del personale, dell'esercizio e specialistico. Egli vigila sull'intera attività e
+rappresenta l'ufficio dei curatori professionali verso l'esterno.
+
 Art. 50
-Le prescrizioni della presente legge vengono applicate per analogia ai
-tutori familiari.
-Art. 51 2)
-1
-Il consiglio di circolo è competente per creare un posto di tutore d'ufficio
-e di fissarne la rimunerazione. Su proposta dell'autorità tutoria esso
-nomina il tutore d'ufficio.
+III. Direzione degli 1 I curatori professionali si occupano di curatele che l'autorità di proteuffici dei curatori zione dei minori e degli adulti non delega a terzi.
+professionali
 2
-Due o più circoli possono avere in comune un tutore d'ufficio. I dettagli
-vengono disciplinati dai circoli interessati.
+1. In generale
+Le disposizioni sulla gestione delle curatele valgono per analogia per il
+settore della protezione dei minori.
 
-C.
-I. Procedura
-dinanzi alle
-autorità tutorie
-l. Generalità
+2. Vigilanza
 
-2. Misure provvisionali del presidente dell'autorità
-tutoria
+Art. 50a
+I curatori sono soggetti alla vigilanza materiale dell'autorità di protezione
+dei minori e degli adulti, che può loro impartire istruzioni.
 
-Procedura dinanzi alle autorità tutorie
+3. Esecuzione
+sostitutiva
 
-Art. 52
+Art. 50b
+L'autorità di protezione dei minori e degli adulti può accollare i costi
+dell'esecuzione sostitutiva ai curatori che colpevolmente non adempiono
+ai loro doveri.
+
+IV. Ricovero a
+scopo di
+assistenza
+1. Ricovero
+medico
+a) Ordine
+
+Art. 51
 1
-Non appena l'autorità tutoria viene a conoscenza di un motivo
-d'intervento, è obbligata a intervenire d'ufficio.
-2
-Le norme procedurali qui di seguito specificate valgono per la disposizione, la modifica o la revoca delle misure tutelari da parte dell'autorità
-tutoria.
-Art. 53
-In caso di pericolo imminente il presidente dell'autorità tutoria può di sua
-iniziativa prendere le necessarie misure provvisionali in quei casi in cui
-l'autorità tutoria è competente a intervenire.
-2
-La persona interessata deve essere precedentemente interrogata a verbale
-dal presidente spiegandole i motivi delle previste misure provvisionali. Se
-ciò per motivi speciali non è possibile, l'interrogatorio deve di regola aver
-luogo al più tardi entro cinque giorni dall'esecuzione.
-1
-
-1) Introduzione giusta l'appendice alla legge sulla giustizia amministrativa (LGA);
-
-AGS 2006, FUC 3405; entrata in vigore il 1° gen. 2007
-2) Testo giusta decreto popolare dei 12 mar. 2000; M del 23 febbraio 1999, 57;
-
-PGC 1999/2000, 179 (1a lettura), 417 (2a lettura)
+È autorizzato a ordinare il ricovero a scopo di assistenza:
+a) chi è autorizzato all'esercizio indipendente della professione nel Cantone quale medico:
+1. dell'assistenza di base;
+2. in possesso di un titolo di medico specialista in psichiatria e
+psicoterapia;
 
 16
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
-Se per quanto riguarda la misura trattasi della privazione della libertà a
-scopo di assistenza, in questo caso è inoltre applicabile per analogia
-l'articolo 55 della presente legge.
-4
-Negli altri casi il presidente emana una decisione scritta e motivata,
-portandola a conoscenza anche dei membri dell'autorità tutoria. Se viene
-presentata opposizione l'autorità tutoria decide immediatamente in merito
-e ne comunica l'esito agli interessati in una decisione motivata e impugnabile.
-3
+3.
 
+in possesso di un titolo di medico specialista in psichiatria e
+psicoterapia infantile e dell'adolescenza;
+b) ogni medico distrettuale;
+c) il medico curante dell'istituto collocante.
+2
+Per l'esecuzione si può ricorrere all'aiuto della polizia.
+3
+La decisione di ricovero medico va comunicata senza indugio all'autorità
+di protezione dei minori e degli adulti e al rappresentante legale.
+Art. 51a
+Se il ricovero medico dura più di sei settimane, al più tardi dieci giorni b) Proroga
+lavorativi prima della scadenza di tale termine l'istituto deve presentare
+all'autorità di protezione dei minori e degli adulti una richiesta motivata di
+continuazione della misura.
+Art. 52
+1
+Per il trasferimento in un altro istituto è necessaria una nuova decisione 2. Trasferimento
+in un altro istituto
+di ricovero.
+2
+La competenza si conforma a quella per la dimissione.
+Art. 53
+1
+L'istituto decide in merito alla dimissione in caso di ricovero medico fino 3. Dimissione
+a sei settimane, come pure in singoli casi nei quali l'autorità di protezione
+dei minori e degli adulti gli ha delegato la competenza relativa alla dimissione.
+2
+Se la competenza per la dimissione spetta all'autorità di protezione dei
+minori e degli adulti, l'istituto deve presentare una proposta motivata
+appena le condizioni per il ricovero non sono più adempite.
 Art. 54
-Nei casi, in cui il pericolo è imminente o se la persona interessata è 3. Disposizioni
-concerpsichicamente malata, i medici abilitati nel Cantone possono disporre il speciali
-nenti la privaziocollocamento in uno stabilimento adeguato anche senza l'approvazione ne della libertà a
-scopo di assistendell'autorità tutoria.
-Art. 55
-1)Se lo stato della persona interessata lo consente, ogni istanza che
-dispone il collocamento deve spiegare alla stessa i motivi della misura e
-informarla in ogni caso per iscritto che tale misura può essere impugnata
-entro dieci giorni presso il tribunale distrettuale.
-2
-Se il collocamento viene deciso dal tutore (art. 405a cpv. 1 e 406 cpv. 2),
-in questo caso la competente autorità tutoria deve inoltre essere informata
-immediatamente dopo il collocamento.
-3
-Per l'esecuzione si può all'occorrenza fare capo all'aiuto della polizia.
 1
-
-za
-a) Collocamento
-disposto dal
-medico
-b) Procedura
-
-Art. 56
-1
-La direzione dello stabilimento o della clinica informa immediatamente c) Obbligo
-e
-e per iscritto ogni persona che viene collocata sulla possibilità di invocare d'esame
-d'informazione
-il giudice in casi di ritenzione o di rifiuto di una domanda di rilascio. Se dello stabilimento
-non è possibile informare l'interessato deve essere informato il tutore, il
-detentore dell'autorità parentale o la persona nominata nella disposizione
-di collocamento.
+All'occorrenza, il medico curante può concordare con la persona ricove- 4. Assistenza e cure
+al
+rata, prima della sua dimissione, assistenza e cure successive al ricovero successive
+ricovero
+adeguate.
+a) Ordine
 2
-La direzione della clinica esamina immediatamente per ogni collocamento se esistono le premesse per la privazione della libertà a scopo di
-assistenza oppure per un collocamento provvisionale. Se ciò non corrisponde al caso, essa congeda l'interessato dopo aver interpellato l'istanza
-di collocamento.
-3
-Se viene a mancare solo più tardi il motivo della privazione della libertà
-a scopo di assistenza, la clinica propone all'autorità tutoria il rilascio nel
+Se non si giunge a un tale accordo, in caso di rischio di recidiva l'autorità
+di protezione dei minori e degli adulti può, su richiesta del medico
+curante, ordinare assistenza e cure successive al ricovero adeguate per un
+massimo di dodici mesi.
+Art. 54a
+1
+L'autorità di protezione dei minori e degli adulti vigila sull'assistenza e b)Vigilanza
+sulle cure successive al ricovero ordinate.
+2
+La persona o il servizio incaricato di occuparsi dell'assistenza e delle
+cure successive al ricovero ordinate è tenuto a presentare rapporto
 
-1) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
-1.7.2011
+1.1.2013
 
 17
 
 210.100
 
 Legge d'introduzione al Codice civile svizzero
-caso di un collocamento disposto. Negli altri casi essa decide indipendentemente il rilascio.
-
-4. Decisione del
-l'autorità tutoria
-a) Inchiesta
-
-Art. 57
-1
-Il presidente dell'autorità tutoria provvede a tutti gli accertamenti del
-caso. In caso di tutela per infermità o debolezza di mente nonché di
-privazione della libertà a scopo di assistenza egli richiederà le perizie
-occorrenti a norma di legge (art. 374, 397e cifra 5).
-2
-Alla persona interessata va offerta l'occasione di pronunciarsi sull'esito
-dell'inchiesta oralmente o per iscritto.
+all'autorità di protezione dei minori e degli adulti dopo dodici mesi o
+secondo istruzioni.
 3
-Gli atti possono essere consultati dall'interessato e dal suo rappresentante
-nella misura in cui non vengano pregiudicati interessi tutelabili
-dell'interessato o di terzi.
-Art. 58
-L'interessato può farsi patrocinare da una persona di sua scelta avente
-l'esercizio dei diritti civili e che goda di buona reputazione.
-2
-Se del caso può essere nominato un rappresentante legale gratuito. I presupposti, le modalità della designazione e l'addebito delle spese si conformano alle disposizioni del codice di procedura civile. 1)
-3
-Le autorità tutorie possono assegnare alle persone interessate un'indennità delle parti per costi e spese subentrati in relazione diretta con la procedura.
-4
-Le disposizioni del presente articolo fanno stato per le procedure dinanzi
-a tutte le istanze. Le istanze dei rimedi legali possono addebitare le spese
-e l'indennità delle parti alle istanze precedenti.
+Se le condizioni per l'assistenza e le cure successive al ricovero ordinate
+non sono più adempite, il fatto va comunicato senza indugio all'autorità di
+protezione dei minori e degli adulti.
 
-b) Rappresentanza legale e spese
-delle parti
+c) Revoca
 
-1
+5. Misure
+ambulatoriali
+a) Ordine
 
-c) Dibattimento e
-decisione
+b) Vigilanza e
+revoca
 
-1
-
-Art. 59
-Terminata l'inchiesta, il presidente dell'autorità tutoria cita gli interessati
-a un dibattimento orale.
-2
-Previo consenso scritto dell'interessato o in caso di comprovata incapacità di discernimento si può rinunciare alla citazione a un'udienza plenare.
-3
-L'autorità tutoria può ordinare ulteriori indagini ed emanare la decisione
-in base a un secondo dibattimento.
-4
-La decisione motivata per iscritto dell'autorità tutoria deve essere recapitata agli interessati entro 20 giorni dal dibattimento insieme con la
-necessaria istruzione sui rimedi legali. Essa deve essere firmata dal
-presidente e dall'attuario.
-
-1) RS 272
+V. Procedura
+1. Diritto
+applicabile
 
 18
 
-1.7.2011
+Art. 54b
+1
+L'autorità di protezione dei minori e degli adulti revoca d'ufficio o su
+richiesta l'assistenza e le cure successive al ricovero se lo scopo è raggiunto oppure non può essere raggiunto e se è necessario un ricovero a
+scopo di assistenza.
+2
+Assistenza e cure successive al ricovero terminano al più tardi alla scadenza della durata stabilita, sempre che non sussista un nuovo ordine
+dell'autorità di protezione dei minori e degli adulti.
+Art. 55
+L'autorità di protezione dei minori e degli adulti può ordinare misure
+ambulatoriali che appaiano adeguate a impedire un ricovero a scopo di
+assistenza o a evitare una ricaduta.
+2
+Essa può imporre all'interessato segnatamente:
+a) di ricorrere regolarmente a una consulenza o a un accompagnamento
+professionali e di attenersi alle disposizioni a ciò associate;
+b) di sottoporsi a una terapia o a un trattamento indicato per ragioni
+mediche;
+c) di astenersi dal consumo di bevande alcoliche e di altre sostanze che
+creano dipendenza e di sottoporsi ai relativi test per determinare il
+consumo di alcol e di altre sostanze che creano dipendenza;
+d) di osservare ulteriori istruzioni sul comportamento.
+3
+Le misure ambulatoriali possono fare parte dell'assistenza e delle cure
+successive al ricovero.
+1
+
+Art. 55a
+L'autorità di protezione dei minori e degli adulti vigila sul rispetto delle
+misure ambulatoriali e verifica ogni anno se le condizioni sono ancora
+adempite.
+2
+Essa le revoca d'ufficio o su richiesta se lo scopo è raggiunto oppure non
+può essere raggiunto e se è necessario un ricovero a scopo di assistenza.
+3
+Per il resto sono applicabili le disposizioni relative all'assistenza e alle
+cure successive al ricovero ordinate.
+1
+
+Art. 56
+1
+Fatte salve disposizioni divergenti della presente legge e del Codice
+civile, la procedura dinanzi all'autorità di protezione dei minori e degli
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
-Art. 60
-2)Laddove il diritto federale prevede il consenso dell'autorità tutoria di II. Procedura
-al
-vigilanza oppure le affida la decisione, per la procedura dinanzi al tribu- dinanzi
-tribunale
-nale distrettuale fanno stato per analogia le norme sulla procedura dinanzi distrettuale
-1. Il tribunale
-all'autorità tutoria.
-distrettuale quale
-1)
-2 3)
-Il tribunale distrettuale decide, dopo che il presidente dell'autorità tuto- prima istanza
-ria o l'autorità tutoria ha effettuato i necessari chiarimenti e quest'ultima
-ha presentato una relativa proposta.
+adulti si conforma al Codice di procedura civile e alla legislazione
+d'applicazione cantonale.
+2
+I procedimenti nel settore della protezione dei minori e degli adulti non
+sono pubblici.
+Art. 57
+1
+Il procedimento dinanzi all'autorità di protezione dei minori e degli 2. Litispendenza
+adulti diviene pendente in giudizio con l'inoltro di una domanda o tramite
+l'apertura d'ufficio.
+2
+Il procedimento viene aperto d'ufficio:
+a) se perviene una denuncia di minaccia non palesemente infondata;
+b) in presenza di indizi concreti relativi al bisogno d'aiuto e di protezione di un minorenne o di un maggiorenne;
+c) se l'autorità viene adita nei casi stabiliti dal Codice civile.
 3
-Se si accetta la proposta dell'autorità tutoria, le spese sono di regola da
-addossare all'interessato; se la proposta è respinta le spese sono a carico
-della cassa del tribunale.
+L'apertura di un procedimento va comunicata all'interessato e ai suoi rappresentanti legali.
+Art. 58
+1
+Il responsabile dell'autorità di protezione dei minori e degli adulti o un 3. Direzione del
+procedimento e
+membro dell'autorità da lui designato dirige e istruisce il procedimento.
+istruzione
+2
+Rientrano nella competenza della direzione del procedimento in partico- a) In generale
+lare:
+a) ordine di provvedimenti cautelari in caso di particolare urgenza (art.
+445 cpv. 2);
+b) designazione di un rappresentante nel procedimento per la protezione
+dei minori o degli adulti (art. 314abis e 449a);
+c) concessione del gratuito patrocinio;
+d) emanazione di decisioni di stralcio e di non entrata nel merito.
+Art. 58a
+L'audizione personale dell'interessato viene svolta di norma da un mem- b) Audizione
+bro dell'autorità. In presenza di circostanze particolari può esserne incaricato uno specialista.
+2
+Su richiesta dell'interessato o in caso di grave intervento nei diritti della
+personalità, l'audizione viene svolta dall'autorità collegiale, qualora ciò
+non risulti sproporzionato.
+3
+Il contenuto sostanziale per la decisione va annotato in un verbale.
 1
 
-Art. 61
-1 5)
-Le decisioni dell'autorità tutoria possono essere impugnate entro dieci 2. Il tribunale
-distrettuale quale
-giorni dalla comunicazione scritta con ricorso al tribunale distrettuale.
-istanza di ricorso
-4)
-2
-Il ricorso va presentato per iscritto e mediante una breve motivazione si a) Ricorso
-devono indicare quali punti devono essere impugnati e quali modifiche
-proposte. È consentito addurre nuovi fatti e nuovi mezzi di prova.
-3 6)
-Non si deve versare un anticipo delle spese.
-4
-Il presidente del tribunale distrettuale può attribuire al ricorso effetto sospensivo su istanza o d'ufficio.
-Art. 62
+Art. 58b
 1
-Il presidente del tribunale distrettuale notifica immediatamente il ricorso b) Istruzione e
-all'istanza precedente e alla parte avversa e fissa agli stessi un breve dibattimento
-termine per la presa di posizione. Su domanda motivata egli può
-prorogare una volta sola tale termine.
-2
-Per il resto fanno stato per analogia le disposizioni sulla procedura dinanzi all'autorità tutoria.
-
-1) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
-2) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
-3) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
-4) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
-5) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
-6) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
-1.7.2011
+Se le persone interessate dal procedimento o terzi rifiutano ingiustificata- c) Esecuzione
+di
+mente di collaborare, il membro dell'autorità che si occupa dell'istruzione dell'obbligo
+collaborare
+può ordinare l'esercizio coatto dell'obbligo di collaborare. Sono ammessi
+in particolare:
+1.1.2013
 
 19
 
 210.100
 
-c) Decisione
-
-III. Impugnazione
-al Tribunale
-cantonale
-
-IV. Esecuzione di
-misure tutorie
-
 Legge d'introduzione al Codice civile svizzero
-
-Art. 63
-1 1)
-La decisione deve essere motivata per iscritto e munita di istruzione
-sui rimedi legali. Se il tribunale distrettuale condivide i considerandi
-dell'autorità tutoria, è sufficiente rinviare agli stessi.
+a) la traduzione forzata;
+b) la visita da parte di un medico;
+c) l'edizione o il sequestro di documenti, oggetti o valori patrimoniali.
 2
-Se il ricorso viene respinto, le spese procedurali devono di regola essere
-addossate al ricorrente. Se esso invece viene accolto, le spese sono a
-carico della cassa del tribunale. Le spese possono essere addossate del
-tutto o in parte al ricorrente, se egli per colpa grave ha causato spese
-inutili.
+Per l'esercizio coatto si può ricorrere all'aiuto della polizia.
 3
-Le spese possono essere condonate del tutto o in parte alle persone indigenti.
-Art. 64
-1 2)
-Le decisioni del tribunale distrettuale possono essere impugnate al
-Tribunale cantonale con appello conformemente al Codice di procedura
-civile.
-2
-… 3)
-3
-... 4)
-4
-… 5)
-Art. 65
-1
-L'autorità tutoria provvede all'esecuzione delle misure tutorie. Essa può
-incaricarne il tutore, un delegato dell'autorità tutoria, il servizio di
-assistenza sociale o altre persone adatte.
-2
-Se l'esecuzione risulta impossibile, l'autorità tutoria o il suo presidente
-può chiedere l'aiuto della polizia nei seguenti casi:
-1. per il ritrovamento di minorenni smarriti;
-2. per la presentazione e l'allontanamento di minorenni;
-3. per la presentazione, l'allontanamento e il trasporto di adolescenti e
-minorenni traviati, in pericolo e pericolosi;
-4. per la presentazione di adulti citati;
+Le persone che violano ingiustificatamente l'obbligo di collaborare
+devono farsi carico dei costi provocati dall'esercizio coatto.
 
-1) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+4. Decisione
+a) Autorità
+collegiale
 
-entrato in vigore il 1° gennaio 2011
-2) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+b) Competenza
+individuale del
+responsabile
 
-entrato in vigore il 1° gennaio 2011
-3) Abrogazione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
-
-segg.; entrata in vigore il 1° gennaio 2011
-4) Abrogazione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
-
-segg.; entrata in vigore il 1° gennaio 2011
-5) Abrogazione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
-
-segg.; entrata in vigore il 1° gennaio 2011
+c) Competenza
+individuale nella
+protezione dei
+minori
 
 20
 
-1.7.2011
+Art. 59
+Qualora non sia prevista una competenza individuale, l'autorità di protezione dei minori e degli adulti decide nella composizione di tre membri.
+Art. 59a
+Rientrano nella competenza individuale del responsabile o del suo supplente:
+a) l'ordine o la revoca dell'effetto sospensivo nella procedura di
+impugnazione (art. 450c e art. 450e);
+b) l'emanazione di decisioni d'esecuzione (art. 450g).
+Art. 59b
+Nella procedura di protezione dei minori rientrano nella competenza
+individuale del membro dell'autorità che si è occupato dell'istruzione:
+a) la presentazione al tribunale competente dell'istanza di nuovo
+disciplinamento dell'autorità parentale (art. 134 cpv. 1);
+b) nuovo disciplinamento dell'autorità parentale in caso di accordo tra i
+genitori o di decesso di un genitore, nonché approvazione di contratti
+di mantenimento (art. 134 cpv. 3, art. 287);
+c) nuovo disciplinamento delle relazioni personali in caso di accordo tra
+i genitori, senza modifica dell'autorità parentale o del contributo di
+mantenimento (art. 134 cpv. 4);
+d) presentazione di un'istanza che ordini una rappresentanza del figlio in
+procedure di divorzio o di separazione (art. 146 cpv. 2 n. 2, art. 299
+cpv. 2 lett. b CPC);
+e) consenso all'adozione di un minore sotto tutela (art. 265 cpv. 3);
+f) trasferimento dell'autorità parentale da un genitore all'altro a richiesta
+congiunta dei genitori (art. 298 cpv. 3);
+g) trasferimento dell'autorità parentale congiunta a richiesta congiunta
+(art. 298a cpv. 1);
+h) nomina di un curatore per l'accertamento della paternità e per
+disciplinare il mantenimento (art. 309, art. 308 cpv. 2);
+i) ordine di compilazione di un inventario e di consegna periodica di
+conti e rapporti sulla sostanza del figlio (art. 318 cpv. 3, art. 322 cpv.
+2);
+j) autorizzazione di prelevamenti sulla sostanza del figlio (art. 320
+cpv. 2);
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
-5.
-6.
+k)
 
 210.100
 
-per l'esecuzione delle decisioni delle autorità tutoria passate in giudicato;
-per l'esecuzione delle decisioni provvisionali dell'autorità tutoria e del
-suo presidente.
+ordine di istituire una curatela di rappresentanza per salvaguardare i
+diritti successori dell'infante concepito (art. 544 cpv. 1bis).
 
+Art. 59c
+Nella procedura di protezione degli adulti rientrano nella competenza d) Competenza
+individuale nella
+individuale del membro dell'autorità che si è occupato dell'istruzione:
+protezione degli
+a) verifica, interpretazione e completamento del mandato precauzionale, adulti
+nonché informazione del mandatario sui suoi obblighi e consegna del
+documento (art. 363, 364);
+b) determinazione del compenso, in assenza di disposizioni in tal senso
+nel mandato precauzionale (art. 366);
+c) consenso per atti giuridici inerenti all'amministrazione straordinaria
+dei beni (art. 374 cpv. 3);
+d) determinazione del potere di rappresentare in caso di misure mediche
+(art. 381, art. 382 cpv. 3);
+e) compilazione di un inventario, nonché ordine di compilare un
+inventario pubblico (art. 405 cpv. 2 e 3);
+f) avvio e trasferimento della misura in corso all'autorità di protezione
+dei minori e degli adulti del nuovo domicilio (art. 442, 444).
+Art. 60
+1
+5. Autorità
+Il Tribunale cantonale è l'autorità giudiziaria di reclamo.
+giudiziaria di
+2
+Fatte salve disposizioni divergenti della presente legge e del Codice reclamo
+civile, la procedura si conforma al Codice di procedura civile e alla
+legislazione d'applicazione cantonale.
+3
+Non trovano applicazione le disposizioni sulla sospensione del termine,
+nonché su nuovi fatti e mezzi di prova.
+Art. 61
+1
+Gli specialisti dei settori medicina, cure, formazione, educazione, assi- VI. Disposizioni
+stenza, consulenza sociale e religione che nell'esercizio della loro profes- comuni
+1. Obblighi di
+sione vengono a conoscenza di un'acuta minaccia per gli altri o per sé avviso cantonali
+stesso di un minore o di una persona adulta, sono obbligate a dare avviso
+di tale minaccia.
+2
+Chi è in possesso di direttive del paziente, deve comunicarle al medico
+curante, qualora venga a conoscenza dell'incapacità di discernimento della
+persona che le ha impartite.
+Art. 62
+L'autorità di protezione dei minori e degli adulti comunica le decisioni 2. Comunicazioni
+alle autorità che per adempiere ai compiti loro attribuiti dalla legge
+devono essere a conoscenza dell'ordine e della revoca di una curatela o di
+una tutela, nonché del disciplinamento dell'autorità parentale.
+1
+
+1.1.2013
+
+21
+
+210.100
+
+Legge d'introduzione al Codice civile svizzero
+Decisioni relative a interessi dei figli vanno comunicate al minore
+secondo le disposizioni del Codice di procedura civile relative agli interessi dei figli nelle questioni inerenti al diritto di famiglia.
+
+2
+
+3. Spese
+a) Procedura
+
+b) Misure
+
+4. Archiviazione
+a) Competenza
+
+b) Consultazione
+degli atti
+
+22
+
+Art. 63
+Per la procedura dinanzi all'autorità di protezione dei minori e degli
+adulti vengono riscosse spese.
+2
+In procedure di protezione dei minori e in procedure concernenti le relazioni personali, l'autorità parentale o il mantenimento, le spese vanno a
+carico dei genitori, di chi detiene l'autorità parentale o del genitore tenuto
+al mantenimento.
+3
+In presenza di circostanze particolari, si può rinunciare a riscuotere spese
+procedurali, se la procedura non è stata avviata in modo temerario o
+sconsiderato.
+4
+In procedimenti dinanzi all'autorità di protezione dei minori e degli
+adulti non vengono di norma concesse ripetibili.
+5
+Per il resto, la riscossione di spese procedurali si conforma alla legislazione sull'amministrazione della giustizia civile.
+1
+
+Art. 63a
+1
+I costi delle misure sono a carico dell'interessato o di chi detiene l'autorità parentale, nella misura in cui non siano tenuti al pagamento terzi.
+2
+In via subordinata sono a carico dell'ente pubblico competente per l'assistenza di diritto pubblico. Sono applicabili le disposizioni corrispondenti.
+Art. 64
+1
+Gli atti vengono archiviati dall'autorità di protezione dei minori e degli
+adulti, rispettivamente, in caso di procedura giudiziaria, dal Tribunale.
+2
+Una volta conclusa la tutela o la curatela, i curatori sono tenuti a consegnare in modo ordinato tutti gli atti all'autorità di protezione dei minori e
+degli adulti.
+Art. 64a
+1
+In merito alla consultazione degli atti di procedimenti conclusi, decide
+l'autorità che conserva gli atti.
+2
+La consultazione degli atti viene autorizzata se può essere fatto valere un
+interesse degno di tutela.
+3
+Decisioni concernenti la consultazione degli atti possono essere impugnate entro 30 giorni con reclamo scritto all'autorità di vigilanza.
+
+1.1.2013
+
+Legge d'introduzione al Codice civile svizzero
+
+210.100
+
+Art. 65
+Il regresso sulla persona che ha cagionato il danno intenzionalmente o per 5. Responsabilità
+negligenza grave avviene secondo la legge sulla responsabilità dello Stato.
 Art. 66
-Il Governo emana le necessarie disposizioni di attuazione per la vigilanza V. Disposizioni di
-attuazione
-sulla tutela e stabilisce mediante ordinanza 1) gli indennizzi e le tasse.
+Il Governo disciplina in un'ordinanza i dettagli riguardanti in particolare: 6. Disposizioni
+esecutive
+a) l'organizzazione delle autorità di protezione dei minori e degli adulti;
+b) la direzione degli uffici dei curatori professionali;
+c) il ricovero a scopo di assistenza;
+d) le spese della procedura e delle misure, segnatamente le tasse, nonché
+il compenso e il rimborso spese per i curatori;
+e) il compenso per i membri a titolo accessorio dell'autorità.
 
 3.
 
@@ -1317,7 +1422,7 @@ Art. 68
 Se l'eredità è devoluta a un ente pubblico, vengono applicate per analogia 2. Grida
 le disposizioni della presente legge concernenti l'inventario pubblico, in
 seguito a grida (art. 592).
-Art. 69 2)
+Art. 69 1)
 1
 I comuni sono tenuti a prendere in consegna testamenti e contratti II. Deposito e
 di
@@ -1327,20 +1432,22 @@ in mancanza di domicilio svizzero, se del comune è attinente giusta l'arti- con
 successori
 colo 22 capoverso 3.
 1. Deposito
-2
+
+1) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+
+entrato in vigore il 1° gennaio 2011
+1.1.2013
+
+23
+
+210.100
+
+Legge d'introduzione al Codice civile svizzero
 Al depositante va rilasciata una ricevuta in cui lo si rende attento che in
 caso di partenza dal comune egli deve disporre il deposito presso il nuovo
 ufficio competente.
 
-1) CSC 215.100
-2) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
-
-entrato in vigore il 1° gennaio 2011
-1.7.2011
-
-21
-
-210.100
+2
 
 2. Custodia
 
@@ -1354,16 +1461,15 @@ la presa in
 consegna di
 disposizioni orali
 
-Legge d'introduzione al Codice civile svizzero
-
 Art. 70
-1 1)
-I comuni devono adottare le misure necessarie per la custodia sicura di
+1)I comuni devono adottare le misure necessarie per la custodia sicura di
 testamenti e contratti successori.
 2
 Va tenuto un registro speciale delle entrate e delle uscite.
 3
 I testamenti e i contratti successori devono essere registrati nonché custoditi in busta chiusa in un luogo sicuro e inaccessibile ai non autorizzati.
+1
+
 Art. 71
 I testamenti depositati possono essere consegnati, fintanto che il testatore
 vive, soltanto a quest'ultimo o a una persona da lui autorizzata. La
@@ -1375,13 +1481,14 @@ tutte le parti contraenti lo richiedono.
 1
 
 Art. 72 2)
-1
 Chi è a conoscenza di un testamento o di un contratto successorio, è
 tenuto a inoltrare lo stesso al competente presidente del tribunale distrettuale per l'apertura, non appena è venuto a conoscenza del decesso del testatore.
 2
 Se il testatore è deceduto, gli eredi conosciuti devono essere convocati
 dinanzi all'ufficio distrettuale per l'apertura del testamento o del contratto
 successorio. L'apertura deve essere annotata nel registro.
+1
+
 Art. 73
 1 3)
 I testimoni possono deporre o far mettere a verbale le disposizioni
@@ -1401,9 +1508,9 @@ entrato in vigore il 1° gennaio 2011
 
 entrato in vigore il 1° gennaio 2011
 
-22
+24
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1452,7 +1559,7 @@ Art. 76
 1 4)
 Il presidente del tribunale distrettuale nomina un amministratore II Inventario
 pubblico
-dell'eredità con i diritti e i doveri di un curatore (art. 419 cpv. 1).
+dell'eredità con i diritti e i doveri di un curatore (art. 408 cpv. 1 e 2).
 1. Nomina e
 2
 L'amministratore dell'eredità deve gestire l'eredità fino al momento della compito dell'amministratore
@@ -1467,12 +1574,13 @@ entrato in vigore il 1° gennaio 2011
 3) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-4) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
+4) Testo giusta DGC del 7 dicembre 2011; M del 20 settembre 2011, 1009; PGC
 
-entrato in vigore il 1° gennaio 2011
-1.7.2011
+2011/2012, 463; posto in vigore il 1° gennaio 2013 con DG dell'11 dicembre
+2012
+1.1.2013
 
-23
+25
 
 210.100
 
@@ -1539,9 +1647,9 @@ entrato in vigore il 1° gennaio 2011
 
 entrato in vigore il 1° gennaio 2011
 
-24
+26
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1606,9 +1714,9 @@ entrato in vigore il 1° gennaio 2011
 4) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.7.2011
+1.1.2013
 
-25
+27
 
 210.100
 
@@ -1669,9 +1777,9 @@ per quanto il diritto federale non preveda altre regolamentazioni.
 
 1) RS 210
 
-26
+28
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1731,9 +1839,9 @@ giusta art. 106 della legge sulla pianificazione territoriale del
 Cantone dei Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov.
 2005
 
-1.7.2011
+1.1.2013
 
-27
+29
 
 210.100
 
@@ -1748,7 +1856,7 @@ tagliafuoco
 2. Modifiche
 edilizie e manutenzione
 
-28
+30
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1757,7 +1865,7 @@ Art. 97
 Se gli alberi d'alto fusto, che non siano piante da frutta compresi i noci,
 privano un edificio di luce o di sole in misura tale da diminuire considerevolmente il suo valore d'uso, il proprietario dell'edificio ha il diritto di
 chiedere in ogni momento il loro allontanamento, anche se le distanze
-legali previste dall'articolo 90 della presente legge sono rispettate, qualora
+legali previste dall'articolo 96 della presente legge sono rispettate, qualora
 l'interesse che il proprietario degli alberi abbia a mantenerli sia di minore
 importanza del danno arrecato.
 2
@@ -1799,7 +1907,7 @@ legali, il vicino dovrà pagare un contributo proporzionato alle spese.
 3
 Da nessuna parte si potranno fare nel muro divisorio tagliafuoco modifiche edilizie che ne pregiudichino la funzione; in modo particolare non si
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1854,9 +1962,9 @@ Cantone dei Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov.
 2005
 2) Abrogazione
 
-1.7.2011
+1.1.2013
 
-29
+31
 
 210.100
 
@@ -1880,7 +1988,7 @@ arare
 XV. Risine
 (vestaggi)
 
-30
+32
 
 Art. 102
 Se due fondi sono separati da un ciglione o da un fosso, si presume che la
@@ -1919,7 +2027,7 @@ completo risarcimento, esigere dai proprietari dei fondi inferiori di
 permettere il transito del legname in un punto adatto, all'occorrenza
 mediante risine.
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -1977,9 +2085,9 @@ tribunale distrettuale per l'accertamento di termini e linee di confine esistent
 distrettuale deve invitare tutti i vicini confinanti interessati e all'occor1) Testo giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517 segg.;
 
 entrato in vigore il 1° gennaio 2011
-1.7.2011
+1.1.2013
 
-31
+33
 
 210.100
 
@@ -2045,15 +2153,16 @@ entrato in vigore il 1° gennaio 2011
 
 2011
 
-32
+34
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
 Art. 113
+1
 La deviazione o il cambiamento del deflusso di una sorgente o di un II. Deviazione di
 di altre
 altro corso d'acqua privato, come pure dell'acqua freatica necessita sorgenti,
@@ -2072,8 +2181,6 @@ o subordinarla a condizioni cautelari.
 3
 Il presente articolo è applicabile anche alle acque pubbliche, riservate le
 disposizioni diverse del diritto pubblico.
-1
-
 Art. 114
 I ruscelli che sono comprovatamente di proprietà privata, appartengono ai III. Ruscelli
 proprietari dei fondi che essi costeggiano. Nessun proprietario può privati
@@ -2107,9 +2214,9 @@ protezione della natura e del paesaggio (articolo 724).
 antichità
 1) Testo giusta art. 49 LCNP, CSC 496.000; entrato in vigore il 1° maggio 2011
 
-1.7.2011
+1.1.2013
 
-33
+35
 
 210.100
 
@@ -2171,7 +2278,7 @@ I. Diritti di
 pascolo
 1. Esercizio
 
-34
+36
 
 Delle servitù su fondi e del pascolo pubblico
 
@@ -2180,7 +2287,7 @@ Art. 122
 In caso di dubbio il diritto di pascolo può essere esercitato solo con il
 bestiame svernato con il prodotto del fondo dominante.
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -2238,9 +2345,9 @@ presente legge.
 1) Vedi art. 21 legge forestale, CSC 920.100 e art. 17 OCFo, CSC 920.110
 2) Vedi art. 42f. legge forestale, CSC 820.100
 
-1.7.2011
+1.1.2013
 
-35
+37
 
 210.100
 
@@ -2291,13 +2398,13 @@ Art. 129
 Sono applicabili le prescrizioni del CC 2) concernenti la purgazione delle
 ipoteche (art. 828 e 829).
 Art. 130
+1
 Un'ipoteca legale a carico del fondo gravato per crediti di diritto
 pubblico sussiste soltanto se il diritto cantonale lo prevede. L'ipoteca
 legale prevale sugli altri pegni soltanto nei casi citati nella legge.
 2 3)
 I pegni che prevalgono su tutti gli altri, tra di loro occupano lo stesso
 rango. Le altre ipoteche legali ottengono il rango secondo la loro costituzione.
-1
 
 1) Testo giusta l'appendice alla legge sulla giustizia amministrativa (LGA); AGS
 
@@ -2305,15 +2412,16 @@ rango. Le altre ipoteche legali ottengono il rango secondo la loro costituzione.
 2) RS 210
 3) Testo giusta art. 184 cpv. 5 della legge sulle imposte, CSC 720.000
 
-36
+38
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
 Art. 131
+1
 2. Le singole
 Un'ipoteca legale sussiste:
 ipoteche
@@ -2333,8 +2441,6 @@ pubblica (correzioni di fiumi, arginamenti di torrenti, impianti viari,
 acquedotti, canalizzazioni, impianti elettrici, pianificazioni di quartiere, ricomposizioni particellari e simili) fatta eccezione per le periodiche tasse di utilizzazione;
 3. per i contributi dovuti dal proprietario del fondo giusta l'articolo 33
 della legge sulle bonifiche fondiarie. 5)
-1
-
 Art. 132
 6)L'ipoteca legale si costituisce con il credito di diritto pubblico, ma si 3. Costituzione e
 estingue se entro due anni dalla data di scadenza non viene iscritta a regi- durata
@@ -2367,9 +2473,9 @@ Grigioni del 6 dic. 2004; CSC 801.100; entrata in vigore il 1° nov. 2005
 6) Testo giusta art. 48 n. 1 della legge concernente l'assicurazione fabbricati; CSC
 
 830.100; entrato in vigore il 1° gennaio 2011
-1.7.2011
+1.1.2013
 
-37
+39
 
 210.100
 
@@ -2429,9 +2535,9 @@ prestito a pegno e del mestiere di rigattiere.
 
 cpv. 1 cif. 1
 
-38
+40
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -2495,9 +2601,9 @@ pubblica e socialità
 6) RS 210
 4) Giusta
 
-1.7.2011
+1.1.2013
 
-39
+41
 
 210.100
 
@@ -2528,7 +2634,7 @@ circondario del registro fondiario abbraccia più comuni.
 2 4)
 Il Governo ha la facoltà di stabilire in quale ordine ed entro quali
 termini i singoli comuni devono eseguire le misurazioni e introdurre il
-registro fondiario. Entscheide der Regierung sind endgültig.
+registro fondiario. Le decisioni del Governo sono definitive.
 Art. 142
 La responsabilità di diritto civile si conforma all'articolo 955 capoversi 1 e
 2.
@@ -2546,9 +2652,9 @@ entrato in vigore il 1° gennaio 2011
 2006, FUC 3406; entrato in vigore il 1° gen. 2007
 5) CSC 217.100
 
-40
+42
 
-1.7.2011
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
@@ -2615,9 +2721,9 @@ segg.; entrata in vigore il 1° gennaio 2011
 3) Abrogazione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
 
 segg.; entrata in vigore il 1° gennaio 2011
-1.7.2011
+1.1.2013
 
-41
+43
 
 210.100
 
@@ -2655,6 +2761,10 @@ continuata dei
 beni su istanza
 dei creditori
 
+II. Uffici dei
+curatori
+professionali
+
 Art. 153
 Se un coniuge superstite dopo l'entrata in vigore il 5 ottobre 1984 del
 nuovo diritto matrimoniale vive con figli comuni in regime di comunione
@@ -2664,16 +2774,14 @@ chiedere al presidente del tribunale distrettuale la revoca della comunione
 dei beni. Se tale revoca viene pretesa dai creditori di un figlio, gli altri
 interessati possono chiedere che detto figlio si ritiri dalla comunione dei
 beni.
+Art. 153a 1)
+Gli uffici dei curatori professionali possono continuare a essere gestiti
+dall'ente responsabile precedente o da una corporazione regionale per al
+massimo due anni dopo l'entrata in vigore della suddivisione del Cantone
+in regioni.
 
 C.
 I. Ipoteche legali
-
-II. Registro
-fondiario
-1. Complemento
-di istituti precedenti
-
-42
 
 Dei diritti reali
 
@@ -2684,18 +2792,25 @@ scade con l'entrata in vigore della presente legge e l'ipoteca legale è
 ammessa anche in base al nuovo diritto, essa si estingue se non viene
 iscritta a registro fondiario entro i termini giusta l'articolo 132 della
 presente legge a partire dalla sua entrata in vigore.
-Art. 155
-I comuni che posseggono già misurazioni catastali approvate e sovvenzionate dal Cantone con il registro dei beni e libro maestro dovranno rivedere
-e completare le loro misurazioni, come pure gli elenchi dei beni e il libro
-maestro, in quanto ciò sia necessario per il nuovo impianto del registro
-fondiario.
+1) Introduzione giusta DGC del 7 dicembre 2011; M del 20 settembre 2011, 1009;
 
-1.7.2011
+PGC 2011/2012, 463; posta in vigore il 1° gennaio 2013 con DG dell'11
+dicembre 2012
+
+44
+
+1.1.2013
 
 Legge d'introduzione al Codice civile svizzero
 
 210.100
 
+Art. 155
+I comuni che posseggono già misurazioni catastali approvate e sovvenzio- II. Registro
+nate dal Cantone con il registro dei beni e libro maestro dovranno rivedere fondiario
+1. Complemento
+e completare le loro misurazioni, come pure gli elenchi dei beni e il libro di istituti precemaestro, in quanto ciò sia necessario per il nuovo impianto del registro denti
+fondiario.
 Art. 156
 Gli altri comuni dovranno compilare registri degli immobili e delle servitù 2. Allestimento di
 degli
@@ -2738,9 +2853,9 @@ Fanno stato le seguenti eccezioni e restrizioni:
 precedente;
 2. l'ammissibilità di un rimedio legale contro tutte le decisioni comunicate dopo l'entrata in vigore si giudica in base al nuovo diritto.
 
-1.7.2011
+1.1.2013
 
-43
+45
 
 210.100
 
@@ -2769,9 +2884,6 @@ vigore
 
 II. Abrogazioni
 
-III. Modifica di
-atti legislativi
-
 Diritto successorio 1)
 
 DISPOSIZIONI FINALI
@@ -2780,18 +2892,20 @@ Art. 161
 Il Governo fissa la data dell'entrata in vigore 3) della presente legge dopo
 la sua accettazione da parte del Popolo.
 Art. 162
+1
 A tal data sono abrogati tutti gli atti legislativi in coraddizione alla presente legge, segnatamente la legge del 5 marzo 1944 4) d'introduzione al
 codice civile (LICC).
 2
 Se in atti legislativi vigenti è fatto riferimento a disposizioni abrogate
 dalla presente legge, vengono applicate le relative disposizioni della presente legge o dell'ordinanza emanata con la stessa.
+Art. 163 5)
 1
+La modifica di leggi è disciplinata nell'appendice 6).
+2
+Se ordinanze del Gran Consiglio che non corrispondono alle prescrizioni
+dell'articolo 32 capoverso 1 della Costituzione cantonale non si trovano in
+accordo con la revisione parziale del Codice civile svizzero del 19 dicem-
 
-Art. 163
-Le leggi qui di seguito elencate vengono adeguate alla legge d'introduzione al codice civile e modificate come segue:
-1. ... 5)
-2. Codice di procedura civile del Cantone dei Grigioni (CPC) del 1o dicembre 1985 6) (CSC 320.000)
-Art. 139
 1) Introduzione giusta numero 1 dell'appendice LACPC, FUC 2010, pag. 2517
 
 segg.; entrata in vigore il 1° gennaio 2011
@@ -2800,103 +2914,26 @@ segg.; entrata in vigore il 1° gennaio 2011
 segg.; entrata in vigore il 1° gennaio 2011
 3) Dichiarata in vigore per il 1o ott. 1994 con DG del 27 giu. 1994
 4) PDG 222
-5) Abrogazione giusta l'art. 17, n. 1 della legge sulla responsabilità dello Stato,
+5) Testo giusta DGC del 7 dicembre 2011; M del 20 settembre 2011, 1009; PGC
 
-CSC 170.050; entrata in vigore il 1° mag. 2007
-6) CSC 320.000
-
-44
-
-1.7.2011
-
-Legge d'introduzione al Codice civile svizzero
-
-3.
-
-4.
-
-5.
-
-6.
-
-7.
-
-210.100
-
-Titolo: IV. Procedura in caso di giurisdizione facoltativa.
-Il secondo periodo viene cancellato.
-Legge sulle imposte per il Cantone dei Grigioni dell'8 giugno 1986 1)
-(CSC 720.000)
-Art. 160 cpv. 1:
-Le imposte sull'aumento del valore di fondi sono garantite da
-pegno immobiliare a norma degli articoli 130 sgg. LICC.
-Art. 160 cpv. 2:
-L'acquirente può chiedere all'Amministrazione delle imposte
-un'informazione sulle imposte dovute e al venditore una
-rispettiva garanzia. Se il venditore non dà seguito a questo
-invito, l'acquirente può garantire le presumibili imposte con
-pegno sul prezzo d'acquisto.
-Art. 160 cpv. 3:
-Le parti devono essere informate circa il diritto di pegno
-secondo le disposizioni dell'ordinanza d'esecuzione.
-Gli articoli 160 capoverso 4 nonché 161 e 162 sono abrogati.
-Legge sulla pianificazione territoriale del Canton Grigione, versione
-del 6 dicembre 1987 2) (CSC 801.100)
-Art. 60 cpv. 3:
-Per le spese dei provvedimenti sostitutivi, al comune e al
-Cantone spetta un'ipoteca legale ai sensi degli aricoli 130 sgg.
-LICC nei confronti del proprietario fondiario.
-Legge sui comprensori del Cantone dei Grigioni del 28 settembre
-1980 3) (CSC 803.200)
-Art. 8 cpv. 1:
-Per i contributi esiste un diritto d'ipoteca legale ai sensi degli
-articoli I 30 sgg. LICC che prevale su tutti gli altri pegni.
-Art. 9:
-Le decisioni di cui all'art. 7 cpv. 3 possono essere impugnate con
-ricorso al Tribunale amministrativo entro 20 giorni.
-Legge sull'Assicurazione fabbricati nel Cantone dei Grigioni del 12
-aprile 1970 4) (CSC 830.100)
-Art. 23:
-Esiste un diritto di pegno legale sul fabbricato assicurato ai sensi
-degli articoli 130 sgg. LICC che prevale su tutti gli altri diritti di
-pegno.
-Legge sull'indennizzo dei danni causati dalla natura non assicurabili
-(LIDN) del 23 settembre 1984 5) (CSC 835.100)
-
-1) CSC 720.000
-2) CSC 801.100
-3) CSC 803.200
-4) CSC 830.100
-5) CSC 835.100
-
-1.7.2011
-
-45
-
-210.100
-
-Legge d'introduzione al Codice civile svizzero
-Art. 21:
-cancellato
-8. Legge di introduzione alla legge federale del 12 giugno 1951 sulla
-conservazione della proprietà fondiaria agricola del 27 settembre
-1953 1)
-Art. 17:
-abrogato.
-9. Vale solo per il testo tedesco.
-10. 2)Legge sulle imposte per il Cantone dei Grigioni dell'8 giugno 1986
-Art. 123 cpv. 3
-La sovrastanza comunale o l'ufficio da essa designato dell'ultimo
-luogo di domicilio di una persona, porta l'Amministrazione
-cantonale delle imposte immediatamente a conoscenza dei
-decessi ad essa comunicati.
-
-1) CSC 910.000
-2) Introduzione giusta DGC del 20 ott. 2004, M del 29 giu. 2004, 1027; PGC
-
-2004/2005, 606; il termine di referendum è scaduto inutilizzato il 26 gen. 2005.
-Posta in vigore con DG del 1° feb. 2005 per il 1° gen. 2005
+2011/2012, 463; posto in vigore il 1° gennaio 2013 con DG dell'11 dicembre
+2012
+6) L'appendice non è contenuta nella CSC, vedi FUC 2011, pag. 4330 segg.
 
 46
 
-1.7.2011
+1.1.2013
+
+Legge d'introduzione al Codice civile svizzero
+
+210.100
+
+bre 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione), il Gran Consiglio le può modificare tramite ordinanza.
+
+II.
+La presente revisione parziale è soggetta a referendum facoltativo.
+Il Governo stabilisce la data dell'entrata in vigore.
+
+1.1.2013
+
+47
