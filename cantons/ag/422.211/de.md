@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.211"
 title: "Verordnung über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/4812/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/4815/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1326"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Berufs- und Weiterbildung (VBW)
-Vom 7. November 2007 (Stand 1. August 2012)
+Vom 7. November 2007 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 9 Abs. 3, 10 Abs. 1, 11 Abs. 3, 16 Abs. 2 und
@@ -388,8 +388,8 @@ Qualitätssicherung
 Für die Qualitätssicherung im Bereich der FIB ist die Schulleitung zuständig.
 § 33
 Schulärztlicher Dienst
-Die Aufgaben des schulärztlichen Dienstes richten sich sinngemäss nach den
-§§ 12, 14 und 15 des Dekrets über die Schuldienste vom 29. April 1986 1).
+Die Aufgaben des schulärztlichen Dienstes richten sich sinngemäss nach
+den §§ 12, 14 und 15 des Dekrets über die Schuldienste vom 29. April 1986 1).
 2
 Bei nicht kantonalen Berufsfachschulen kann der Schulvorstand, bei kantonalen
 Berufsfachschulen und bei der Kantonalen Schule für Berufsbildung die Abteilung
@@ -549,23 +549,24 @@ d)
 Prüfungswiederholung
 e)
 Prüfungswiederholung nach unbegründetem Fernbleiben von Qualifikationsverfahren
-f)
-pro Fächerabschluss an der SBA, auch bei Wiederholung
+f) * pro Fachabschluss an der SBA, auch bei Wiederholung
 g)
 Duplikate von eidgenössischen Berufsattesten, Fähigkeits- und Berufsmaturitätszeugnissen, Notenausweisen,
 Fachausweisen und Diplomen
 h)
 Validierung nicht formal erworbener Bildung
+i) * pro Diplomarbeit an der SBA.
 
 Fr. 150.–
 Fr. 200.–
 Fr. 300.–
 Fr. 200.–
 Fr. 400.–
-Fr. 30.–
+Fr. 40.–
 
 Fr. 40.–
 Fr. 300.–
+Fr. 1'500.–
 
 § 47
 Rückzug der Anmeldung für Brückenangebote
@@ -1062,6 +1063,8 @@ Beschluss
 19.05.2010
 14.03.2012
 14.03.2012
+07.11.2012
+07.11.2012
 
 Inkrafttreten
 01.08.2010
@@ -1082,6 +1085,8 @@ Inkrafttreten
 01.08.2010
 01.08.2012
 01.08.2012
+01.01.2013
+01.01.2013
 
 Element
 § 23
@@ -1102,6 +1107,8 @@ Titel 4.2.6.
 § 70a
 § 62 Abs. 1
 § 79 Abs. 1
+§ 46 Abs. 1, lit. f)
+§ 46 Abs. 1, lit. i)
 
 Änderung
 totalrevidiert
@@ -1122,6 +1129,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2010 S. 89
@@ -1142,6 +1151,8 @@ AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2012/3-9
 AGS 2012/3-9
+AGS 2012/7-29
+AGS 2012/7-29
 
 23
 
@@ -1156,6 +1167,8 @@ Element
 § 34 Abs. 3
 § 43 Abs. 2
 § 46
+§ 46 Abs. 1, lit. f)
+§ 46 Abs. 1, lit. i)
 § 50
 § 55 Abs. 1
 § 62 Abs. 1
@@ -1178,6 +1191,8 @@ Beschluss
 19.05.2010
 19.05.2010
 19.05.2010
+07.11.2012
+07.11.2012
 19.05.2010
 19.05.2010
 14.03.2012
@@ -1198,6 +1213,8 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
+01.01.2013
+01.01.2013
 01.08.2010
 01.08.2010
 01.08.2012
@@ -1218,6 +1235,8 @@ geändert
 geändert
 aufgehoben
 totalrevidiert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1238,6 +1257,8 @@ AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2010 S. 89
+AGS 2012/7-29
+AGS 2012/7-29
 AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2012/3-9
