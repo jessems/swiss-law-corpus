@@ -5,27 +5,27 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/361"
 title: "Verordnung des WBF vom 4. Juli 2000 über den nachträglichen Erwerb des Fachhochschultitels (VNEF)"
 short: "VNEF"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20090501-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des EVD
+Verordnung des WBF
 über den nachträglichen Erwerb
 des Fachhochschultitels1
 
 414.711.5
 
-vom 4. Juli 2000 (Stand am 1. Mai 2009)
+vom 4. Juli 2000 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)2,
 gestützt auf die Übergangsbestimmung B Absatz 1 Buchstabe c zur Änderung vom
-17. Dezember 2004 des Fachhochschulgesetzes vom 6. Oktober 19952 (FHSG),
+17. Dezember 2004 des Fachhochschulgesetzes vom 6. Oktober 19953 (FHSG),
 Artikel 57 Absatz 1 des Regierungs- und Verwaltungsorganisationsgesetzes
-vom 21. März 19973
-und Artikel 26 der Fachhochschulverordnung vom 11. September 19964 (FHSV),5
+vom 21. März 19974
+und Artikel 26 der Fachhochschulverordnung vom 11. September 19965 (FHSV),6
 verordnet:
-Art. 16
+Art. 17
 
 Erwerbsvoraussetzungen
 
@@ -34,9 +34,9 @@ Erwerbsvoraussetzungen
 Artikel 1 Absatz 1 Buchstaben a–f FHSG sind:
 a.
 
-ein Diplom einer anerkannten Ingenieurschule (HTL), einer Höheren Wirtschafts- und Verwaltungsschule (HWV), einer Höheren Fachschule für
-Gestaltung (HFG), einer Höheren Hauswirtschaftlichen Fachschule (HHF)
-oder ein in den Jahren 1998, 1999 oder 2000 abgeschlossenes Diplomstudium der Hotelfachschule Lausanne (EHL); und
+ein Diplom einer anerkannten Ingenieurschule (HTL), einer Höheren Wirtschafts- und Verwaltungsschule (HWV), einer Höheren Fachschule für Gestaltung (HFG), einer Höheren Hauswirtschaftlichen Fachschule (HHF) oder
+ein in den Jahren 1998, 1999 oder 2000 abgeschlossenes Diplomstudium der
+Hotelfachschule Lausanne (EHL); und
 
 b.
 
@@ -46,29 +46,30 @@ eine anerkannte Berufspraxis von mindestens fünf Jahren oder ein Nachdiplomkurs
 
 die Voraussetzungen für den Erwerb des Fachhochschultitels für Inhaberinnen und
 Inhaber eines Diploms einer höheren Fachschule nach Artikel 13 des Reglementes
-der Erziehungsdirektorenkonferenz über die Anerkennung kantonaler Fachhochschuldiplome vom 10. Juni 19997 in der Fassung vom 31. August 2004.
-3 Voraussetzungen für den Erwerb des Fachhochschultitels im Fachbereich Gesund-
-
-heit nach Artikel 1 Absatz 1 Buchstabe g FHSG sind:
+der Erziehungsdirektorenkonferenz über die Anerkennung kantonaler Fachhochschuldiplome vom 10. Juni 19998 in der Fassung vom 31. August 2004.
 AS 2000 2287
 1
-Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
 (AS 2005 4655)
 2
-SR 414.71 in fine
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 3
-SR 172.010
+SR 414.71 in fine
 4
-SR 414.711
+SR 172.010
 5
-Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
-(AS 2005 4655)
+SR 414.711
 6
-Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
 (AS 2005 4655)
 7
-Nicht in der AS veröffentlicht. Das Reglement kann beim Bundesamt für Berufsbildung und Technologie (BBT), Effingerstrasse 27, 3003 Bern bezogen und unter
-www.bbt.admin.ch eingesehen werden.
+Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+8
+Nicht in der AS veröffentlicht. Das Reglement kann beim: Staatsekretariat für Bildung,
+Forschung und Innovation, Effingerstrasse 27, 3003 Bern bezogen und unter
+www.sbfi.admin.ch eingesehen werden.
 
 1
 
@@ -76,6 +77,9 @@ www.bbt.admin.ch eingesehen werden.
 
 Hochschule
 
+3 Voraussetzungen für den Erwerb des Fachhochschultitels im Fachbereich Gesund-
+
+heit nach Artikel 1 Absatz 1 Buchstabe g FHSG sind:
 a.
 
 einer der folgenden Abschlüsse:
@@ -94,9 +98,9 @@ und
 c.
 
 ein Nachdiplomkurs auf Hochschulstufe im Fachbereich Gesundheit oder
-eine andere gleichwertige Weiterbildung (Art. 3 Abs. 2).8
+eine andere gleichwertige Weiterbildung (Art. 3 Abs. 2).9
 
-Art. 29
+Art. 210
 
 Anerkannte Berufspraxis
 
@@ -106,9 +110,9 @@ Artikel 1 Absatz 1 Buchstabe a gilt eine nach dem Erwerb des HTL-, HWV-, HFG-,
 HHF- oder EHL-Diploms ausgeübte berufliche Tätigkeit im einschlägigen Berufsfeld.
 2 Als anerkannte Berufspraxis für Gesuchstellerinnen und Gesuchsteller aus dem
 
-Gesundheitsbereich (Art. 1 Abs. 3) gilt eine nach dem 1. Juni 200110 ausgeübte
-berufliche Tätigkeit im einschlägigen Berufsfeld.11
-Art. 312
+Gesundheitsbereich (Art. 1 Abs. 3) gilt eine nach dem 1. Juni 200111 ausgeübte
+berufliche Tätigkeit im einschlägigen Berufsfeld.12
+Art. 313
 
 Umfang der Nachdiplomkurse auf Hochschulstufe
 
@@ -117,40 +121,45 @@ Umfang der Nachdiplomkurse auf Hochschulstufe
 muss der Nachdiplomkurs auf Hochschulstufe mindestens 200 Lektionen oder
 10 Kreditpunkte nach dem Europäischen Kredittransfersystem (European Credit
 Transfer System, ECTS) umfassen.
+
+9
+10
+11
+
+12
+13
+
+2
+
+Eingefügt durch Ziff. I der V des WBF vom 17. März 2009, in Kraft seit 1. Mai 2009
+(AS 2009 1501).
+Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+Inkrafttreten der V der Schweizerischen Sanitätsdirektorenkonferenz (SDK) vom
+17. Mai 2001 über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen.
+Eingefügt durch Ziff. I der V des WBF vom 17. März 2009, in Kraft seit 1. Mai 2009
+(AS 2009 1501).
+Fassung gemäss Ziff. I der V des WBF vom 17. März 2009, in Kraft seit 1. Mai 2009
+(AS 2009 1501).
+
+Nachträglicher Erwerb des Fachhochschultitels
+
+414.711.5
+
 2 Für Gesuchstellerinnen und Gesuchsteller aus dem Gesundheitsbereich muss der
 
 Nachdiplomkurs auf Hochschulstufe mindestens 200 Lektionen oder 10 ECTSKreditpunkte umfassen.
 3 Ein ECTS-Kreditpunkt entspricht einem Arbeitsaufwand von 25–30 Stunden.
 
-8
-9
-10
-
-11
-12
-
-2
-
-Eingefügt durch Ziff. I der V des EVD vom 17. März 2009, in Kraft seit 1. Mai 2009
-(AS 2009 1501).
-Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
-(AS 2005 4655)
-Inkrafttreten der V der Schweizerischen Sanitätsdirektorenkonferenz (SDK) vom
-17. Mai 2001 über die Anerkennung kantonaler Fachhochschuldiplome im Gesundheitswesen.
-Eingefügt durch Ziff. I der V des EVD vom 17. März 2009, in Kraft seit 1. Mai 2009
-(AS 2009 1501).
-Fassung gemäss Ziff. I der V des EVD vom 17. März 2009, in Kraft seit 1. Mai 2009
-(AS 2009 1501).
-
-Nachträglicher Erwerb des Fachhochschultitels
-
-Art. 413
-
-414.711.5
+Art. 414
 
 Gesuch
 
-1 Das Gesuch ist dem Bundesamt für Berufsbildung und Technologie einzureichen.
+1 Das
+
+Gesuch ist dem Staatsekretariat für Bildung, Forschung und Innovation
+(SBFI)15 einzureichen.
+
 2 Es muss enthalten:
 
 a.
@@ -166,17 +175,16 @@ gleichwertige Weiterbildung.
 3 Das Diplom oder der Ausweis, die erforderliche Berufspraxis, der Nachdiplomkurs
 
 auf Hochschulstufe und die andere gleichwertige Weiterbildung sind mit den Originaldokumenten oder mit beglaubigten Kopien davon zu belegen.
-Art. 514
+Art. 516
 
 Prüfung der Gesuche und Entscheid
 
-1 Das Bundesamt kann die Gesuch stellende Person zur Klärung von Zweifeln im
+1 Das SBFI kann die Gesuch stellende Person zur Klärung von Zweifeln im Zusam-
 
-Zusammenhang mit der nachgewiesenen Berufspraxis zu einem Fachgespräch
-einladen.
+menhang mit der nachgewiesenen Berufspraxis zu einem Fachgespräch einladen.
 2 Es entscheidet über die Vergabe des Fachhochschultitels.
 
-Art. 615
+Art. 617
 Art. 7
 
 Titel
@@ -184,42 +192,44 @@ Titel
 1 Der gesuchstellenden Person wird die Bewilligung zum Tragen des entsprechenden
 
 Fachhochschultitels nach der Übergangsbestimmung A zur Änderung vom
-14. September 2005 der FHSV erteilt.16
-2 Mit der Bewilligung zum Tragen des Fachhochschultitels darf dessen Inhaberin
+14. September 2005 der FHSV erteilt.18
 
-oder dessen Inhaber die bisherigen Titel der entsprechenden Diplome nach Artikel 1
-Absatz 1 Buchstabe a nicht mehr führen.17
-3 Das Bundesamt führt ein Verzeichnis der Personen, die einen Fachhochschultitel
-
-aufgrund dieser Verordnung tragen.
-
-13
 14
-
 15
 
 16
+
 17
 
-Fassung gemäss Ziff. I der V des EVD vom 17. März 2009, in Kraft seit 1. Mai 2009
+18
+
+Fassung gemäss Ziff. I der V des WBF vom 17. März 2009, in Kraft seit 1. Mai 2009
 (AS 2009 1501).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. II 2 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung
 von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
-Kommissio-nen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
+Kommissionen, in Kraft seit 1. Jan. 2008 (AS 2007 4525).
 Aufgehoben durch Ziff. II 2 der V vom 12. Sept. 2007 über die Aufhebung und
 Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen
 Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
-Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
-(AS 2005 4655)
-Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
 (AS 2005 4655)
 
 3
 
 414.711.5
-Art. 8
 
 Hochschule
+
+2 Mit der Bewilligung zum Tragen des Fachhochschultitels darf dessen Inhaberin
+
+oder dessen Inhaber die bisherigen Titel der entsprechenden Diplome nach Artikel 1
+Absatz 1 Buchstabe a nicht mehr führen.19
+3 Das SBFI führt ein Verzeichnis der Personen, die einen Fachhochschultitel auf-
+
+grund dieser Verordnung tragen.
+Art. 8
 
 Diplomurkunde
 
@@ -231,7 +241,7 @@ verlangen.
 stellen.
 3 Sie trägt die Kosten der Ausstellung der Urkunde.
 
-Art. 918
+Art. 920
 
 Übergangsbestimmung
 
@@ -245,9 +255,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
-18
+19
+20
 
 4
 
-Fassung gemäss Ziff. I der V des EVD vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
+(AS 2005 4655)
+Fassung gemäss Ziff. I der V des WBF vom 2. Sept. 2005, in Kraft seit 5. Okt. 2005
 (AS 2005 4655)

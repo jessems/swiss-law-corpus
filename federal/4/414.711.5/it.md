@@ -5,29 +5,29 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/361"
 title: "Ordinanza del DEFR del 4 luglio 2000 sull'ottenimento retroattivo del titolo di una scuola universitaria professionale (OORT)"
 short: "OORT"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20090501-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/361/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-361-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DFE
+Ordinanza del DEFR
 sull’ottenimento retroattivo del titolo
 di una scuola universitaria professionale1
 
 414.711.5
 
-del 4 luglio 2000 (Stato 1° maggio 2009)
+del 4 luglio 2000 (Stato 1° gennaio 2013)
 
-Il Dipartimento federale dell’economia,
+Il Dipartimento federale dell'economia, della formazione e della ricerca (DEFR)2,
 vista la disposizione transitoria B capoverso 1 lettera c relativa alla modifica
-del 17 dicembre 2004 della legge del 6 ottobre 19952 sulle scuole universitarie
+del 17 dicembre 2004 della legge del 6 ottobre 19953 sulle scuole universitarie
 professionali (LSUP);
-visto l’articolo 57 capoverso 1 della legge del 21 marzo 19973 sull’organizzazione del
+visto l’articolo 57 capoverso 1 della legge del 21 marzo 19974 sull’organizzazione del
 Governo e dell’Amministrazione;
-visto l’articolo 26 dell’ordinanza dell’11 settembre 19964 sulle scuole universitarie
-professionali (OSUP),5
+visto l’articolo 26 dell’ordinanza dell’11 settembre 19965 sulle scuole universitarie
+professionali (OSUP),6
 ordina:
-Art. 16
+Art. 17
 
 Presupposti per il rilascio
 
@@ -51,29 +51,27 @@ anni o la frequenza di un corso postdiploma di livello universitario.
 
 presupposti per l’ottenimento di un titolo di scuola universitaria professionale per i
 detentori di un diploma di scuola specializzata superiore si basano sull’articolo 13 del
-regolamento del 10 giugno 1999 7 della Conferenza dei direttori cantonali della
 
 RU 2000 2287
 1
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+Nuovo testo giusta il n. I dell’O del DEFR del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
 2
-RS 414.71 in fine
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
+2013. Di detta mod. è tenuto conto in tutto il presente testo.
 3
-RS 172.010
+RS 414.71 in fine
 4
-RS 414.711
+RS 172.010
 5
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
+RS 414.711
 6
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+Nuovo testo giusta il n. I dell’O del DEFR del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
 7
-Non pubblicato nella RU. Il regolamento può essere richiesto presso l’Ufficio federale della
-formazione professionale e della tecnologia (UFFT), Effingerstrasse 27, 3003 Berna,
-oppure consultate sul sito della Conferenza svizzera dei direttori cantonali della pubblica
-educazione (www.edk.ch).
+Nuovo testo giusta il n. I dell’O del DEFR del 2 set. 2005, in vigore dal 5 ott. 2005
+(RU 2005 4655).
 
 1
 
@@ -81,6 +79,7 @@ educazione (www.edk.ch).
 
 Scuola universitaria
 
+regolamento del 10 giugno 1999 8 della Conferenza dei direttori cantonali della
 pubblica educazione sul riconoscimento dei diplomi cantonali di scuole universitarie
 professionali, nell’edizione del 31 agosto 2004.
 3 Presupposti per il rilascio di un titolo SUP nel campo della sanità di cui all’articolo 1
@@ -105,9 +104,9 @@ almeno due anni; e
 c.
 
 poter comprovare la frequentazione di un corso postdiploma di livello universitario nel campo della sanità o un altro perfezionamento equivalente
-(art. 3 cpv. 2).8
+(art. 3 cpv. 2).9
 
-Art. 29
+Art. 210
 
 Pratica professionale riconosciuta
 
@@ -119,8 +118,35 @@ EHL.
 2 È riconosciuta come pratica professionale per i richiedenti del campo della sanità
 
 (art. 1 cpv. 3) un’attività professionale esercitata nel rispettivo campo professionale
-dopo il 1° giugno 200110.11
-Art. 312
+dopo il 1° giugno 200111.12
+
+8
+
+9
+10
+11
+
+12
+
+2
+
+Non pubblicato nella RU. Il regolamento può essere richiesto presso la Segreteria di Stato
+per la formazione, la ricerca e l’innovazione (SEFRI), Effingerstrasse 27, 3003 Berna,
+oppure consultate sul sito www.sbfi.admin.ch
+Introdotto dal n. I dell’O del DEFR del 17 mar. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1501).
+Nuovo testo giusta il n. I dell’O del DEFR del 2 set. 2005, in vigore dal 5 ott. 2005
+(RU 2005 4655).
+Entrata in vigore dell’O della Conferenza dei direttori cantonali della sanità (CDS) del
+17 mag. 2001 concernente il riconoscimento dei diplomi cantonali delle scuole universitarie professionali nel campo della sanità (disponibile in tedesco e francese).
+Introdotto dal n. I dell’O del DEFR del 17 mar. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1501).
+
+Ottenimento retroattivo del titolo di una scuola universitaria professionale
+
+Art. 313
+
+414.711.5
 
 Estensione dei corsi postdiploma di livello universitario
 
@@ -129,44 +155,18 @@ Estensione dei corsi postdiploma di livello universitario
 postdiploma di livello universitario devono comprendere almeno 200 lezioni oppure
 10 punti di credito secondo il Sistema europeo di trasferimento dei crediti (European
 Credit Transfer System, ECTS).
-8
-9
-10
-
-11
-12
-
-2
-
-Introdotto dal n. I dell’O del DFE del 17 mar. 2009, in vigore dal 1° mag. 2009
-(RU 2009 1501).
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
-Entrata in vigore dell’O della Conferenza dei direttori cantonali della sanità
-(CDS) del 17 mag. 2001 concernente il riconoscimento dei diplomi cantonali delle scuole
-universitarie professionali nel campo della sanità (disponibile in tedesco e
-francese).
-Introdotto dal n. I dell’O del DFE del 17 mar. 2009, in vigore dal 1° mag. 2009
-(RU 2009 1501).
-Nuovo testo giusta il n. I dell’O del DFE del 17 mar. 2009, in vigore dal 1° mag. 2009
-(RU 2009 1501).
-
-Ottenimento retroattivo del titolo di una scuola universitaria professionale
-
-414.711.5
-
 2 Per i richiedenti del campo della sanità il corso postdiploma di livello universitario
 
 deve comprendere almeno 200 lezioni oppure 10 punti di credito ECTS.
 3 Un punto di credito ECTS corrisponde a un carico di lavoro di 25–30 ore.
 
-Art. 413
+Art. 414
 
 Domanda
 
-1 La domanda deve essere presentata all’Ufficio federale della formazione profes-
+1 La domanda deve essere presentata alla Segreteria di Stato per la formazione, la
 
-sionale e della tecnologia.
+ricerca e l’innovazione (SEFRI)15.
 2 Essa deve includere:
 
 a.
@@ -182,46 +182,31 @@ perfezionamento equivalente.
 richiesta, del corso postdiploma di livello universitario o di un altro corso di perfezionamento equivalente devono essere comprovati mediante i documenti originali o
 in copia autenticata.
 
-Art. 514
+Art. 516
 
 Esame delle domande e decisione
 
-1 La Commissione può invitare il richiedente ad un colloquio per chiarire eventuali
+1 La SEFRI può invitare il richiedente ad un colloquio per chiarire eventuali dubbi
 
-dubbi inerenti alla pratica professionale annunciata.
-2 L’Ufficio federale decide sul rilascio del titolo SUP.
+inerenti alla pratica professionale annunciata.
+2 La SEFRI decide sul rilascio del titolo SUP.
 
-Art. 615
-Art. 7
-
-Titolo
-
-1 Al richiedente viene rilasciata l’autorizzazione a portare il rispettivo titolo di una
-
-scuola universitaria professionale in virtù della disposizione transitoria A relativa alla
-modifica del 14 settembre 2005 dell’OSUP.16
-2 Con il rilascio del titolo SUP, il detentore non è più autorizzato a portare il precedente titolo relativo al diploma conseguito ai sensi dell’articolo 1 capoverso 1
-lettera a.17
 13
 14
-
 15
 
 16
-17
 
-Nuovo testo giusta il n. I dell’O del DFE del 17 mar. 2009, in vigore dal 1° mag. 2009
+Nuovo testo giusta il n. I dell’O del DEFR del 17 mar. 2009, in vigore dal 1° mag. 2009
 (RU 2009 1501).
+Nuovo testo giusta il n. I dell’O del DEFR del 17 mar. 2009, in vigore dal 1° mag. 2009
+(RU 2009 1501).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen.
+2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. II 2 dell’O del 12 set. 2007 concernente l’abrogazione e
 l’adeguamento di ordinanze nell’ambito del riordinamento delle commissioni
 extraparlamentari, in vigore dal 1° gen. 2008 (RU 2007 4525).
-Abrogato dal n. II 2 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
-di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
-effetto dal 1° gen. 2008 (RU 2007 4525).
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
-(RU 2005 4655).
 
 3
 
@@ -229,9 +214,20 @@ Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott
 
 Scuola universitaria
 
-3 L’Ufficio federale tiene un elenco delle persone che portano un titolo di scuola
+Art. 617
+Art. 7
 
-universitaria professionale ottenuto in virtù della presente ordinanza.
+Titolo
+
+1 Al richiedente viene rilasciata l’autorizzazione a portare il rispettivo titolo di una
+
+scuola universitaria professionale in virtù della disposizione transitoria A relativa alla
+modifica del 14 settembre 2005 dell’OSUP.18
+2 Con il rilascio del titolo SUP, il detentore non è più autorizzato a portare il precedente titolo relativo al diploma conseguito ai sensi dell’articolo 1 capoverso 1
+lettera a.19
+3 La SEFRI tiene un elenco delle persone che portano un titolo di scuola universitaria
+
+professionale ottenuto in virtù della presente ordinanza.
 Art. 8
 
 Diploma
@@ -242,7 +238,7 @@ versitaria professionale.
 2 Egli presenta la domanda per il rilascio del diploma unitamente a quella del titolo.
 3 Egli paga le spese per il rilascio del diploma.
 
-Art. 918
+Art. 920
 
 Disposizione transitoria
 
@@ -256,9 +252,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2000.
 
+17
+
 18
+19
+20
 
 4
 
-Nuovo testo giusta il n. I dell’O del DFE del 2 set. 2005, in vigore dal 5 ott. 2005
+Abrogato dal n. II 2 dell’O del 12 set. 2007 concernente l’abrogazione e l’adeguamento
+di ordinanze nell’ambito del riordinamento delle commissioni extraparlamentari, con
+effetto dal 1° gen. 2008 (RU 2007 4525).
+Nuovo testo giusta il n. I dell’O del DEFR del 2 set. 2005, in vigore dal 5 ott. 2005
+(RU 2005 4655).
+Nuovo testo giusta il n. I dell’O del DEFR del 2 set. 2005, in vigore dal 5 ott. 2005
+(RU 2005 4655).
+Nuovo testo giusta il n. I dell’O del DEFR del 2 set. 2005, in vigore dal 5 ott. 2005
 (RU 2005 4655).
