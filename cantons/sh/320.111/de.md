@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "320.111"
 title: "Verordnung des Obergerichts über die Archivierung der Justizakten"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/73567/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/73569/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14558"
 format: "pdf"
 ---
@@ -35,8 +35,10 @@ b) Akten der Schlichtungsstelle für Mietsachen und der Schlichtungsstelle bei D
 des Kantonsgerichts.
 2 Die Akten der Gerichtsverfahren werden wie folgt archiviert:
 a) Akten der kantonsgerichtlichen Verfahren im Archiv des Kantonsgerichts;
-b) Akten der zivil- und strafprozessualen Berufungsverfahren zusammen mit den entsprechenden kantonsgerichtlichen Akten
-im Archiv des Kantonsgerichts;
+b) Akten der strafprozessualen Berufungsverfahren zusammen
+mit den entsprechenden kantonsgerichtlichen Akten im Archiv
+7)
+des Kantonsgerichts;
 c) Akten der weiteren obergerichtlichen Verfahren im Archiv des
 Obergerichts.
 3 Für die Archivierung der Akten der übrigen Justizbehörden sind
@@ -46,7 +48,7 @@ andern zentralen Ort archivieren.
 Amtsblatt 1988, S. 926; Rechtsbuch 1964, Nr. 373c.
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 1
 
@@ -141,7 +143,7 @@ Inkrafttreten
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 3
 
@@ -163,6 +165,8 @@ Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1941).
 5) SHR 172.201.
 6) Eingefügt durch V des Obergerichtes vom 10. Dezember 2010, in
 Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1941).
+7) Fassung gemäss V des Obergerichtes vom 14. Dezember 2012, in
+Kraft getreten am 1. Januar 2013 (Amtsblatt 2012, S. 1949).
 
 4
 
