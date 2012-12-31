@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Loi fédérale du 11 décembre 2009 sur l'encouragement de la culture (Loi sur l'encouragement de la culture, LEC)"
 short: "LEC"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-854-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’encouragement de la culture*
 442.1
 
 (Loi sur l’encouragement de la culture, LEC)
-du 11 décembre 2009 (Etat le 1er janvier 2012)
+du 11 décembre 2009 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 69, al. 2, et 70, al. 3, de la Constitution1,
@@ -231,7 +231,7 @@ Section 2
 
 Mesures d’encouragement et de soutien
 
-Art. 9
+Art. 910
 
 Sécurité sociale des artistes
 
@@ -246,12 +246,14 @@ b.
 
 à une autre forme de prévoyance au sens de l’art. 82, al. 2, de la loi fédérale
 du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et
-invalidité10 de l’artiste concerné.
+invalidité11 de l’artiste concerné.
 
 2 Le Conseil fédéral fixe ce pourcentage.
 
 10
+11
 
+En vigueur depuis le 1er janv. 2013 (RO 2012 6077).
 RS 831.40
 
 3
@@ -445,7 +447,7 @@ cautionnements, de prestations en nature ou de prêts remboursables sous conditi
 de patronages ou d’autres prestations non monétaires.
 3 Les aides financières peuvent aussi être accordées en vertu d’un contrat de presta-
 
-tions conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions11.
+tions conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions12.
 Art. 26
 
 Dispositions procédurales
@@ -469,7 +471,7 @@ Priorités et financement
 
 relatif au financement de l’ensemble de l’encouragement de la culture par la Confédération; il y fixe ses priorités.
 
-11
+12
 
 6
 
@@ -497,7 +499,7 @@ les plafonds de dépenses pour les domaines régis par des lois spéciales;
 c.
 
 le crédit-cadre visé à l’art. 16a de la loi fédérale du 1er juillet 1966 sur la
-protection de la nature et du paysage12 pour le domaine de la protection du
+protection de la nature et du paysage13 pour le domaine de la protection du
 paysage et de la conservation des monuments historiques.
 
 Art. 28
@@ -537,7 +539,7 @@ des mesures d’encouragement prises.
 
 milieux intéressés à se prononcer sur cette évaluation.
 
-12
+13
 
 RS 451
 
@@ -654,7 +656,7 @@ i.
 il édicte le règlement d’organisation et l’ordonnance sur les subventions de
 la fondation.
 
-6 L’art. 6a de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)13
+6 L’art. 6a de la loi du 24 mars 2000 sur le personnel de la Confédération (LPers)14
 
 s’applique par analogie aux honoraires et aux autres conditions contractuelles
 convenues avec les membres du conseil de fondation.
@@ -692,14 +694,14 @@ Art. 36
 Organe de révision
 
 1 L’organe de révision est nommé par le Conseil fédéral.
-2 Les art. 727 à 731a du code des obligations14 s’appliquent par analogie à la mission, à la position, aux qualifications, à l’indépendance, à la durée du mandat et au
+2 Les art. 727 à 731a du code des obligations15 s’appliquent par analogie à la mission, à la position, aux qualifications, à l’indépendance, à la durée du mandat et au
 système de rapports de l’organe de révision, sous réserve de l’al. 3.
 3 L’organe de révision présente au conseil de fondation et au Conseil fédéral un
 rapport sur le résultat de sa vérification.
 4 Le Conseil fédéral peut révoquer l’organe de révision pour de justes motifs.
 
-13
 14
+15
 
 RS 172.220.1
 RS 220
@@ -736,7 +738,7 @@ Personnel
 1 Le personnel de la fondation et les membres de la direction sont engagés sur la
 
 base de contrats de droit privé.
-2 Dans sa politique du personnel, la fondation tient compte des art. 4 et 5 LPers15.
+2 Dans sa politique du personnel, la fondation tient compte des art. 4 et 5 LPers16.
 3 L’art. 6a LPers s’applique par analogie au salaire et aux autres conditions contrac-
 
 tuelles convenues avec le directeur et les autres membres de la direction.
@@ -769,7 +771,7 @@ Trésorerie
 1 L’Administration fédérale des finances gère les liquidités de la fondation dans le
 
 cadre de la trésorerie centrale.
-15
+16
 
 10
 
@@ -878,14 +880,16 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 201216
-Art. 9: ultérieurement
+Date de l’entrée en vigueur: 1er janvier 201217
+Art. 9: 1er janvier 201318
 
-16
+17
+18
 
 12
 
 ACF du 20 déc. 2011
+ACF du 7 nov. 2012 (RO 2012 6077).
 
 Loi fédérale
 
@@ -898,48 +902,48 @@ I
 Sont abrogés:
 1.
 
-la loi fédérale du 19 décembre 2003 sur l’octroi d’aides financières à la fondation Bibliomedia17;
+la loi fédérale du 19 décembre 2003 sur l’octroi d’aides financières à la fondation Bibliomedia19;
 
 2.
 
 la loi fédérale du 20 mars 2008 sur l’octroi d’aides financières au Musée
-suisse des transports18;
+suisse des transports20;
 
 3.
 
 la loi fédérale du 16 décembre 2005 sur l’octroi d’aides financières à
-l’association Memoriav19;
+l’association Memoriav21;
 
 4.
 
-l’arrêté fédéral du 22 décembre 1887 concernant l’avancement et l’encouragement des arts en Suisse20;
+l’arrêté fédéral du 22 décembre 1887 concernant l’avancement et l’encouragement des arts en Suisse22;
 
 5.
 
 l’arrêté fédéral du 18 décembre 1917 concernant le développement des arts
-appliqués (arts décoratifs et industriels)21;
+appliqués (arts décoratifs et industriels)23;
 
 6.
 
-la loi fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia22.
+la loi fédérale du 17 décembre 1965 concernant la fondation Pro Helvetia24.
 
 7.
 
 la loi fédérale du 7 octobre 1994 concernant la fondation «Assurer l’avenir
-des gens du voyage suisses»23.
+des gens du voyage suisses»25.
 
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-...24
+...26
 
-17
-18
 19
 20
 21
 22
 23
 24
+25
+26
 
 [RO 2004 2077, 2008 319]
 [RO 2008 3517]
