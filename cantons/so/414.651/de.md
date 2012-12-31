@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.651"
 title: "Verordnung über den Religionsunterricht an den Kantonsschulen"
 lang: "de"
-version: "2002-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.651/versions/3709/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.651/versions/4045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15513"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Religionsunterricht an den Kantonsschulen
 
-Vom 27.04.1973 (Stand 01.08.2002)
+Vom 27.04.1973 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -46,9 +46,9 @@ beschliesst:
 
 ###### § 3 Gesuchsteller
 
-<sup>1</sup> Für Schüler, die das sechzehnte Altersjahr noch nicht vollendet haben, hat der Inhaber der elterlichen oder vormundschaftlichen Gewalt das Gesuch zu stellen.
+<sup>1</sup> Für Schüler, die das sechzehnte Altersjahr noch nicht vollendet haben, hat deren gesetzliche Vertretung das Gesuch zu stellen.\*
 
-<sup>2</sup> Schüler, die das sechzehnte Altersjahr vollendet haben, stellen das Gesuch selbst. Der Rektor gibt dem Inhaber der Gewalt im Sinne einer Orientierung von der Dispensation Kenntnis.
+<sup>2</sup> Schüler, die das sechzehnte Altersjahr vollendet haben, stellen das Gesuch selbst. Der Rektor gibt der gesetzlichen Vertretung im Sinne einer Orientierung von der Dispensation Kenntnis.\*
 
 ###### § 4 Gesuche auf Schulbeginn a) Frist
 
@@ -73,7 +73,7 @@ beschliesst:
 
 <sup>1</sup> Eine Dispensation nach § 3 Absatz 1 gilt, bis der Schüler das sechzehnte Altersjahr vollendet.
 
-<sup>2</sup> Dispensationen nach § 3 Absatz 2 gelten jeweils für ein Schuljahr. Für das folgende Schuljahr ist ein neues Gesuch zu stellen. Die Verlängerung der Dispensation ist dem Inhaber der elterlichen oder vormundschaftlichen Gewalt nicht mitzuteilen.
+<sup>2</sup> Dispensationen nach § 3 Absatz 2 gelten jeweils für ein Schuljahr. Für das folgende Schuljahr ist ein neues Gesuch zu stellen. Die Verlängerung der Dispensation ist der gesetzlichen Vertretung des Schülers nicht mitzuteilen.\*
 
 ###### § 8 Orientierung
 
@@ -107,6 +107,9 @@ GS 86, 133
 | 23.06.1998 | 01.08.1998 | § 1<sup>bis</sup> | eingefügt | - |
 | 23.06.1998 | 01.08.1998 | § 9<sup>bis</sup> | eingefügt | - |
 | 17.06.2002 | 01.08.2002 | § 1 Abs. 1, b) | aufgehoben | - |
+| 03.09.2012 | 01.01.2013 | § 3 Abs. 1 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 3 Abs. 2 | geändert | GS 2012, 55 |
+| 03.09.2012 | 01.01.2013 | § 7 Abs. 2 | geändert | GS 2012, 55 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -116,6 +119,9 @@ GS 86, 133
 | § 1 | 23.06.1998 | 01.08.1998 | totalrevidiert | - |
 | § 1 Abs. 1, b) | 17.06.2002 | 01.08.2002 | aufgehoben | - |
 | § 1<sup>bis</sup> | 23.06.1998 | 01.08.1998 | eingefügt | - |
+| § 3 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 3 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
+| § 7 Abs. 2 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 55 |
 | § 9 | 08.09.1981 | 01.01.1982 | totalrevidiert | - |
 | § 9<sup>bis</sup> | 23.06.1998 | 01.08.1998 | eingefügt | - |
 
