@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "411.251"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/77338/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/77339/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15516"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 411.251
 Interkantonale Vereinbarung über die
 Anerkennung von Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. Januar 2007)
+vom 18. Februar 1993 (Stand 1. Januar 2013)
 
-Art. 1.
+Art. 1
 Zweck
 1
 Die Vereinbarung regelt die Anerkennung kantonaler Ausbildungsabschlüsse, die Führung einer Liste über Lehrpersonen ohne Unterrichtsberechtigung sowie eines Registers über Gesundheitsfachpersonen.1)
@@ -25,12 +25,12 @@ Sie fördert den freien Zugang zu weiterführenden Schulen und zur Berufsausübu
 Schweiz sicherzustellen.
 4
 Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen gemäss Artikel 16 Absatz 2 des Fachhochschulgesetzes des Bundes.3)
-Art. 2.
+Art. 2
 Geltungsbereich
 1
 Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung
 in die Zuständigkeit der Kantone fällt.
-Art. 3.
+Art. 3
 Zusammenarbeit mit dem Bund4)
 1
 In den Bereichen, in denen sowohl der Bund wie die Kantone zuständig
@@ -66,14 +66,14 @@ ________________
 1
 
 411.251
-Art. 4.
+Art. 4
 Anerkennungsbehörde
 1
 Anerkennungsbehörde ist die EDK. Die GDK anerkennt Ausbildungsabschlüsse in ihrem Zuständigkeitsbereich, sofern nicht der Bund
 zuständig ist.1)
 2
 Jeder Kanton, der der Vereinbarung beitritt, hat eine Stimme. Die übrigen Kantone haben beratende Stimme.
-Art. 5.
+Art. 5
 Vollzug der Vereinbarung
 1
 Die Erziehungsdirektorenkonferenz vollzieht die Vereinbarung.
@@ -83,7 +83,7 @@ Universitätskonferenz in allen Fragen der universitären Ausbildungsabschlüsse
 3
 Die Gesundheitsdirektorenkonferenz vollzieht die Vereinbarung in ihrem
 Zuständigkeitsbereich. Sie kann den Vollzug an Dritte übertragen; in jedem Fall obliegt ihr die Oberaufsicht.3)
-Art. 6.
+Art. 6
 Anerkennungsreglemente
 1
 Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse oder
@@ -96,7 +96,7 @@ Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar beteiligten Beru
 obliegt ihr die Genehmigung des Anerkennungsreglements.
 3
 Das Anerkennungsreglement, bzw. dessen Genehmigung, bedarf der Zustimmung von zwei Dritteln der stimmberechtigten Mitglieder der zuständigen Anerkennungsbehörde.
-Art. 7.
+Art. 7
 Anerkennungsvoraussetzungen
 1
 Die Anerkennungsvoraussetzungen nennen die minimalen Anforderungen, denen ein Ausbildungsabschluss genügen muss. Schweizerische Ausbildungs- und Berufsstandards sowie allenfalls internationale Anforderungen sind dabei in angemessener Weise zu berücksichtigen.
@@ -128,7 +128,7 @@ ________________
 Änderung vom 16. Juni 2005.
 
 411.251
-Art. 8.
+Art. 8
 Wirkungen der Anerkennung
 1
 Die Anerkennung weist aus, dass der Ausbildungsabschluss den in dieser
@@ -146,14 +146,14 @@ Schulen und angemessene finanzielle Abgeltungen.
 Inhaber und Inhaberinnen eines anerkannten Ausbildungsabschlusses
 sind berechtigt, einen entsprechenden geschützten Titel zu tragen, sofern
 das Anerkennungsreglement dies ausdrücklich vorsieht.
-Art. 9.
+Art. 9
 Dokumentation, Publikation
 1
 Die Erziehungsdirektorenkonferenz führt eine Dokumentation über die
 anerkannten Ausbildungsabschlüsse.
 2
 Die Vereinbarungskantone verpflichten sich, die Anerkennungsreglemente in den amtlichen Publikationsorganen zu veröffentlichen.
-Art. 10.
+Art. 10
 Rechtsschutz1)
 1
 Über die Anfechtung von Reglementen und Entscheiden der Anerkennungsbehörden durch einen Kanton und über andere Streitigkeiten
@@ -171,7 +171,7 @@ staatsrechtlicher Beschwerde angefochten werden.
 3
 Der Vorstand der jeweiligen Konferenz regelt die Zusammensetzung und
 die Organisation der Rekurskommission in einem Reglement.
-Art. 11.
+Art. 11
 Strafbestimmung
 Wer einen im Sinne von Artikel 8 Absatz 4 geschützten Titel führt, ohne
 über einen anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel verwendet, der den Eindruck erweckt, er habe einen anerkannten Ausbildungsabschluss erworben, wird mit Haft oder Busse bestraft.
@@ -200,7 +200,7 @@ Anerkennung ausländischer Berufsdiplome können Entscheidgebühren in
 der Höhe von mindestens Fr. 100.-- bis höchstens Fr. 2000.-- erhoben werden. Die Entscheidgebühr bemisst sich nach dem Zeit- und Arbeitsaufwand für die Bearbeitung des Anerkennungsgesuchs.
 3
 Der Vorstand der jeweiligen Konferenz legt die einzelnen Entscheidgebühren in einem Gebührenreglement fest.
-Art. 12bis. Liste über Lehrpersonen ohne Unterrichtsberechtigung2)
+Art. 12bis Liste über Lehrpersonen ohne Unterrichtsberechtigung2)
 1
 Die EDK führt eine Liste über Lehrpersonen, denen im Rahmen eines
 kantonalen Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung entzogen wurde. Die Kantone sind verpflichtet, die
@@ -226,7 +226,7 @@ Tagen seit Zustellung des Eintragungsbescheides bei der Rekurskommission gemäss
 6
 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons
 Bern sinngemäss Anwendung.
-Art. 12ter. Register über Gesundheitsfachpersonen3)
+Art. 12ter Register über Gesundheitsfachpersonen3)
 1
 Die GDK führt ein Register über die Inhaberinnen und Inhaber von inund ausländischen Ausbildungsabschlüssen in den im Anhang zu dieser
 Vereinbarung aufgeführten Gesundheitsberufen. Sie kann diese Aufgabe
@@ -286,7 +286,7 @@ gewährleistet.
 10
 Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons
 Bern sinngemäss Anwendung.
-Art. 13.
+Art. 13
 Beitritt/Kündigung
 1
 Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gegenüber erklärt. Dieser teilt die Beitrittserklärung dem Bundesrat mit.
@@ -296,7 +296,7 @@ Die Vereinbarung kann je auf Ende eines Kalenderjahres, unter Beachtung einer Fr
 5
 
 411.251
-Art. 14.
+Art. 14
 Inkrafttreten
 Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung
 in Kraft, wenn ihr mindestens 17 Kantone beigetreten sind und wenn sie
@@ -332,10 +332,11 @@ ________________
 Änderung vom 16. Juni 2005.
 Änderung vom 16. Juni 2005.
 Inkrafttreten der Änderungen vom:
-- 16. Juni 2006 am 1. Januar 2007.
+- 16. Juni 2006 am 1. Januar 2007;
+- 8. März 2012 am 1. Januar 2013 (Anhang).
 
 411.251
-Anhang
+Anhang1)
 Anhang gemäss Art. 12ter Abs. 1
 Osteopathin und Osteopath mit interkantonalem Diplom GDK
 Diplomierte Logopädin und diplomierter Logopäde (EDK)
@@ -360,6 +361,9 @@ Gesundheitsschwester und Gesundheitspfleger* ***
 
 ________________
 
+1
+
+) Anhang Fassung vom 8. März 2012.
 * Erfassung aktuell nur im Register des Schweizerischen Roten Kreuzes (SRK).
 ** Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
 *** Erteilung von Diplomen läuft Ende 2013 aus.
