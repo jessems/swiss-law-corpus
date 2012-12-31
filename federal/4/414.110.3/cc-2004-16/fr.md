@@ -4,8 +4,8 @@ sr: "414.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/16"
 title: "Ordonnance du 19 novembre 2003 sur le domaine des écoles polytechniques fédérales (Ordonnance sur le domaine des EPF)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20080101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/16/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-16-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le domaine des écoles polytechniques fédérales
 414.110.3
 
 (Ordonnance sur le domaine des EPF)
-du 19 novembre 2003 (Etat le 1er janvier 2008)
+du 19 novembre 2003 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 39, al. 2, de la loi du 4 octobre 1991 sur les EPF1,
@@ -40,7 +40,7 @@ b.
 les établissements de recherche:
 1. l’Institut Paul Scherrer (IPS),
 2. l’Institut fédéral de recherches sur la forêt, la neige et le paysage (FNP),
-3. le Laboratoire fédéral d’essai des matériaux et de recherches (LFEM),
+3. le Laboratoire fédéral d’essai des matériaux et de recherche (LFEM),
 4. l’Institut fédéral pour l’aménagement, l’épuration et la protection des
 eaux (IFAEPE);
 
@@ -128,8 +128,7 @@ contrats d’objectifs.
 
 RS 172.220.111.6
 RS 831.10
-Abrogé par le ch. I de l’O du 21 nov. 2007, avec effet au 1er janv. 2008
-(RO 2007 6709).
+Abrogé par le ch. I de l’O du 21 nov. 2007, avec effet au 1er janv. 2008 (RO 2007 6709).
 RS 172.220.113
 
 Domaine des EPF
@@ -140,8 +139,9 @@ Art. 5
 
 Propositions
 
-Le Conseil des EPF soumet au Département fédéral de l’intérieur (département) ses
-propositions à l’intention du Conseil fédéral, en particulier en ce qui concerne:
+Le Conseil des EPF soumet au Département fédéral de l’économie, de la formation
+et de la recherche6 (DEFR) ses propositions à l’intention du Conseil fédéral, en
+particulier en ce qui concerne:
 a.
 
 la planification de la Confédération pour le domaine des EPF;
@@ -166,7 +166,7 @@ la création et la suppression d’établissements de recherche.
 
 Art. 6
 
-Auditions6
+Auditions7
 
 Avant de prendre des décisions sur des affaires mentionnées à l’art. 5, let. a, c et e, le
 Conseil des EPF prend connaissance de l’avis des EPF et des établissements de
@@ -187,27 +187,26 @@ des établissements de recherche
 tion.
 2 La naissance et la fin des rapports de travail sont régies par l’art. 2, al. 1 et 3, et
 
-l’art. 3 de l’ordonnance du 17 octobre 2001 sur la durée de fonction7.
-3 Les rapports de travail prennent fin à l’âge limite fixé à l’art. 21 LAVS8. Excep-
-
-tionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà de
+l’art. 3 de l’ordonnance du 17 octobre 2001 sur la durée de fonction8.
+3 Les rapports de travail prennent fin à l’âge limite fixé à l’art. 21 LAVS9. Exceptionnellement, le Conseil fédéral peut prolonger les rapports de travail au-delà de
 l’âge ordinaire de la retraite, d’entente avec la personne concernée.
 4 La rémunération est régie par l’art. 4, al. 1, de l’ordonnance du 17 octobre 2001 sur
 
 la durée de fonction.
-5 Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du
-
-domaine des EPF9 s’appliquent par analogie.
 
 6
+
 7
 8
 9
 
-Nouvelle teneur selon le ch. I de l’O du 31 janv. 2007 (RO 2007 355).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 31 janv. 2007, en vigueur depuis le 1er fév. 2007
+(RO 2007 355).
 RS 172.220.111.6
 RS 831.10
-RS 172.220.113
 
 3
 
@@ -215,10 +214,13 @@ RS 172.220.113
 
 Haute école
 
-6 Dans des cas particuliers dûment motivés, le Conseil fédéral peut procéder à un
-engagement selon le code des obligations10.
+5 Au surplus, les dispositions de l’ordonnance du 15 mars 2001 sur le personnel du
 
-Art. 811
+domaine des EPF10 s’appliquent par analogie.
+6 Dans des cas particuliers dûment motivés, le Conseil fédéral peut procéder à un
+
+engagement selon le code des obligations11.
+Art. 812
 
 Droit de proposition
 
@@ -234,7 +236,7 @@ des autres membres de la direction
 
 établissements de recherche prévoit que la cessation de toute collaboration fructueuse avec le président de l’école ou le directeur d’établissement constitue un motif
 de résiliation ordinaire du contrat selon l’art. 12, al. 6, let. f, de la loi du 24 mars
-2000 sur le personnel de la Confédération (LPers)12.
+2000 sur le personnel de la Confédération (LPers)13.
 2 Avant la décision, la personne concernée est entendue par le Conseil des EPF.
 3 Si le contrat est résilié pour le motif visé à l’al. 1, une indemnité peut être versée
 
@@ -250,9 +252,9 @@ Art. 10
 Préparation du mandat de prestations
 (art. 33 loi sur les EPF)
 
-1 Le mandat de prestations est préparé par le département. Le président du Conseil
+1 Le mandat de prestations est préparé par le DEFR. Le président du Conseil des
 
-des EPF est associé à la préparation.
+EPF est associé à la préparation.
 2 Le Conseil des EPF prend position sur le projet après avoir consulté les EPF et les
 
 établissements de recherche.
@@ -261,28 +263,30 @@ Art. 11
 Modification du mandat de prestations
 (art. 33, al. 5, loi sur les EPF)
 
-1 Le Conseil des EPF peut proposer au département des modifications du mandat de
+1 Le Conseil des EPF peut proposer au DEFR des modifications du mandat de
 
 prestations.
-2 Les dispositions de l’art. 10 s’appliquent par analogie aux modifications du mandat
-
-de prestations.
-
 10
 11
 12
+13
 
 4
 
+RS 172.220.113
 RS 220
-Nouvelle teneur selon le ch. I de l’O du 31 janv. 2007 (RO 2007 355).
+Nouvelle teneur selon le ch. I de l’O du 31 janv. 2007, en vigueur depuis le 1er fév. 2007
+(RO 2007 355).
 RS 172.220.1
 
 Domaine des EPF
 
-Art. 12
-
 414.110.3
+
+2 Les dispositions de l’art. 10 s’appliquent par analogie aux modifications du mandat
+
+de prestations.
+Art. 12
 
 Contrats d’objectifs et allocation des ressources
 (art. 33a loi sur les EPF)
@@ -314,10 +318,9 @@ Art. 14
 Rapport intermédiaire
 (art. 34a loi sur les EPF)
 
-1 Le département procède à une évaluation générale du mandat au milieu de la
+1 Le DEFR procède à une évaluation générale du mandat au milieu de la période de
 
-période de prestations sur la base d’évaluations et des rapports annuels. Dans ce
-cadre il mandate un groupe international d’experts indépendants à cet effet.
+prestations sur la base d’évaluations et des rapports annuels. Dans ce cadre il mandate un groupe international d’experts indépendants à cet effet.
 2 Le rapport intermédiaire est pris en considération lors de l’élaboration du mandat
 
 de prestations de la période suivante.
@@ -403,14 +406,7 @@ sont réputés fonds de tiers.
 2 Le contrat de trésorerie entre l’Administration fédérale des finances et le domaine
 
 des EPF règle les intérêts sur les fonds de tiers.
-
-6
-
-Domaine des EPF
-
 Art. 19
-
-414.110.3
 
 Trésorerie et trafic des paiements
 (art. 40, al. 2, ch. 1, loi sur les EPF)
@@ -423,7 +419,13 @@ l’Administration fédérale des finances et le domaine des EPF.
 2 Le trafic des paiements du domaine des EPF se fait par l’intermédiaire de comptes
 
 ouverts auprès d’instituts financiers de droit privé ou public.
-Art. 19a13
+6
+
+Domaine des EPF
+
+Art. 19a14
+
+414.110.3
 
 Gestion des risques
 
@@ -458,7 +460,7 @@ l’al. 4 et les dispositions figurant dans des lois spéciales sont réservés.
 4 Si un dommage survenant dans les EPF ou dans les établissements de recherche
 
 met en péril l’accomplissement des tâches que la législation fédérale leur confie, le
-Conseil des EPF demande après avoir consulté l’Administration fédérale des finances (AFF) au département à l’attention du Conseil fédéral:
+Conseil des EPF demande après avoir consulté l’Administration fédérale des finances (AFF) au DEFR à l’attention du Conseil fédéral:
 a.
 
 une modification du mandat de prestations (art. 33, al. 5, de la loi sur les
@@ -469,10 +471,10 @@ b.
 une augmentation de la contribution financière de la Confédération et, si
 nécessaire, du plafond de dépenses (art. 34b de la loi sur les EPF).
 
-5 Le Conseil des EPF informe le Secrétariat général du département et l’AFF des
+5 Le Conseil des EPF informe le Secrétariat général du DEFR et l’AFF des évolu-
 
-évolutions importantes de la situation des risques et des couvertures d’assurance
-dans les EPF et les établissements de recherche.
+tions importantes de la situation des risques et des couvertures d’assurance dans les
+EPF et les établissements de recherche.
 
 Section 6
 
@@ -483,17 +485,7 @@ Art. 20
 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
-
-13
-
-Introduit par le ch. I de l’O du 31 janv. 2007 (RO 2007 355).
-
-7
-
-414.110.3
 Art. 21
-
-Haute école
 
 Dispositions transitoires
 
@@ -502,8 +494,22 @@ Dispositions transitoires
 domaine des EPF au 1er janvier 2005 et passent au patrimoine des EPF et des établissements de recherche.
 2 Les dispositions promulguées sur la base de l’ordonnance du 6 décembre 1999 sur
 
-le domaine des EPF14 restent en vigueur jusqu’à leur remplacement par de nouvelles
-dispositions fondées sur la modification du 21 mars 200315 de la loi sur les EPF ou
+le domaine des EPF15 restent en vigueur jusqu’à leur remplacement par de nouvelles
+
+14
+15
+
+Introduit par le ch. I de l’O du 31 janv. 2007, en vigueur depuis le 1er fév. 2007 (RO 2007
+355).
+[RO 2000 198]
+
+7
+
+414.110.3
+
+Haute école
+
+dispositions fondées sur la modification du 21 mars 200316 de la loi sur les EPF ou
 sur la présente ordonnance.
 3 Les dispositions de la législation sur les finances fédérales s’appliquent subsidiai-
 
@@ -515,12 +521,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-14
-15
+16
 
 8
 
-[RO 2000 198]
 RO 2003 4265
 
 Domaine des EPF
@@ -535,45 +539,42 @@ Sont abrogées:
 1.
 
 l’ordonnance du 6 décembre 1999 sur le domaine des écoles polytechniques
-fédérales16;
+fédérales17;
 
 2.
 
-l’ordonnance du 13 janvier 1993 sur les Ecoles polytechniques fédérales17;
+l’ordonnance du 13 janvier 1993 sur les Ecoles polytechniques fédérales18;
 
 3.
 
-l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux18;
+l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral pour l’aménagement, l’épuration et la protection des eaux19;
 
 4.
 
-l’ordonnance du 13 janvier 1993 concernant l’Institut Paul Scherrer19;
+l’ordonnance du 13 janvier 1993 concernant l’Institut Paul Scherrer20;
 
 5.
 
 l’ordonnance du 13 janvier 1993 concernant l’Institut fédéral de recherches
-sur la forêt, la neige et le paysage20;
+sur la forêt, la neige et le paysage21;
 
 6.
 
 l’ordonnance du 13 janvier 1993 concernant le Laboratoire fédéral d’essai
-des matériaux et de recherche21.
+des matériaux et de recherche22.
 
 II
 Les ordonnances suivantes sont modifiées comme suit:
 
-1. Ordonnance du 25 novembre 1998 sur l’organisation du
-gouvernement et de l’administration22
-Annexe
-...
+…23
 
-16
 17
 18
 19
 20
 21
 22
+23
 
 [RO 2000 198, 2001 2197 annexe ch. II 5]
 [RO 1993 832, 1995 3852]
@@ -581,38 +582,12 @@ Annexe
 [RO 1993 845 1730, 1996 2129 ch. II]
 [RO 1993 849]
 [RO 1993 853, 2002 1619]
-RS 172.010.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Les mod. peuvent être consultées au RO 2004 305.
 
 9
 
 414.110.3
 
-Haute école
-
-2. Ordonnance du 14 décembre 1998 concernant la gestion de
-l’immobilier et la logistique de la Confédération23
-Art. 6, al. 1, let. b
-...
-Art. 15, al. 1, phrase introductive
-...
-Annexe
-...
-
-3. Ordonnance du 28 juin 2000 sur l’organisation du Département
-fédéral de l’intérieur24
-Art. 13, al. 1
-...
-Art. 14, al. 2, let. d, et 3, let. e
-...
-Art. 16
-...
-
-23
-24
-
 10
 
-RS 172.010.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 172.212.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Haute école
