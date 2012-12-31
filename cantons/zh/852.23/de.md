@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.23"
 title: "Verordnung über die Vermittlung von Pflegeplätzen und die Bewilligung von Kinder- und Jugendheimen, Kinderkrippen und Kinderhorten"
 lang: "de"
-version: "2012-04-01"
-source: "https://zh.odat.ch/cc/852.23-078.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/852.23-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22942"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 2 Bewilligungsvoraussetzungen – a. Konzept
 
-Das Konzept gemäss § 10 a Abs. 2 lit. a des Gesetzes gibt Auskunft über
+Das Konzept gemäss § 10a Abs. 2 lit. a des Gesetzes gibt Auskunft über
 
 - a. das Angebot,
 - b. die Vermittlungsgrundsätze und
@@ -89,9 +89,9 @@ Das Amt übt die Aufsicht aus.
 
 Kinderhorte und Kinderkrippen sind Einrichtungen, die mehr als fünf Kinder bis zum vollendeten 12. Lebensjahr in der Regel tagsüber aufnehmen können und während mindestens fünf halben Tagen pro Woche geöffnet sind.
 
-###### § 10[^5] Bewilligungspflicht und -voraussetzungen für Kinderhorte und Kinderkrippen
+###### § 10 Bewilligungspflicht und-voraussetzungen
 
-<sup>1</sup> Die Vormundschaftsbehörde der Standortgemeinde bewilligt den Betrieb von Kinderhorten und Kinderkrippen. Die Städte Zürich und Winterthur können eine andere Stelle als zuständig bezeichnen.
+<sup>1</sup> Die Fürsorgebehörde der Standortgemeinde bewilligt den Betrieb von Kinderhorten und Kinderkrippen. Die Standortgemeinde kann eine andere Behörde als zuständig bezeichnen.[^5]
 
 <sup>2</sup> Von Schul- oder Einheitsgemeinden geführte Kinderhorte sind nicht bewilligungspflichtig.
 
@@ -112,9 +112,15 @@ Kinderhorte und Kinderkrippen sind Einrichtungen, die mehr als fünf Kinder bis 
 
 <sup>1</sup> Die Aufsicht über die Kinder- und Jugendheime richtet sich nach den §§ 4 ff. der Verordnung über die Jugendheime vom 4. Oktober 1962[^7].
 
-<sup>2</sup> Kinderhorte und Kinderkrippen unterstehen der Aufsicht der Vormundschaftsbehörde der Standortgemeinde. Die Vormundschaftsbehörden können die Aufsicht einer anderen Stelle übertragen.
+<sup>2</sup> Kinderhorte und Kinderkrippen unterstehen der Aufsicht der Fürsorgebehörde der Standortgemeinde. Die Standortgemeinde kann eine andere Behörde als zuständig bezeichnen.[^5]
 
 <sup>3</sup> Von Schul- oder Einheitsgemeinden geführte Kinderhorte unterstehen der Aufsicht der Schulpflegen.
+
+###### § 11a[^8] Übertragung der Aufgaben auf das Amt
+
+<sup>1</sup> Die Standortgemeinden können die Erteilung der Bewilligung gemäss § 10 Abs. 1 zusammen mit der Aufsicht gemäss § 11 Abs. 2 dem Amt übertragen.
+
+<sup>2</sup> Die Standortgemeinde erstattet dem Amt die Kosten.
 
 # C. Übergangsbestimmung
 
@@ -128,6 +134,8 @@ Kinderhorte und Kinderkrippen sind Einrichtungen, die mehr als fünf Kinder bis 
 [^2]: Inkrafttreten: 1. April 2012.
 [^3]: SR 211.222.338.
 [^4]: LS 852.2.
-[^5]: Fassung gemäss RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
+[^5]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 627; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
 [^6]: Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
 [^7]: LS 852.21.
+[^8]: Eingefügt durch RRB vom 7. November 2012 (OS 67, 627; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^9]: Fassung gemäss RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
