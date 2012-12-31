@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/121650/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/121657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -125,7 +125,7 @@ protection de l'enfant et de l'adulte a le droit de proposer au Conseil-exécuti
 préfecture à la fonction de membre de l'autorité.
 3 Les membres des autorités sont engagés en tant qu'employés au sens de l'article 3, alinéa 2 de la loi du
 
-16 septembre 2004 sur le personnel (LPers) [RSB 163.01].
+16 septembre 2004 sur le personnel (LPers) [RSB 153.01].
 4 Leurs droits et leurs devoirs sont régis par la législation sur le personnel, sauf dispositions contraires de
 
 la présente loi.
