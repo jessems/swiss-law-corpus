@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "212"
 title: "Gesetz über die Einführung des Obligationenrechts"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/10745/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/10747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2873"
 format: "pdf"
 ---
@@ -13,32 +13,13 @@ format: "pdf"
 
 212
 
-2
-
-212
-
 Gesetz
 über die Einführung des Obligationenrechts (EG OR)
-
-§3
-Fundversteigerung
-Die Justiz-, Polizei- und Militärdirektion erteilt die Bewilligung gemäss Artikel 721
-Absatz 2 ZGB für die öffentliche Versteigerung von Fundsachen.
-
 Vom 17. Oktober 2002
-
-§4
-Holzversteigerung
-Die Gemeinden können Holzversteigerungen durchführen.
 
 GS 34.0809 – Vademekum dieses Erlasses
 
-B.
-
 Der Landrat des Kantons Basel-Landschaft beschliesst:
-
-1
-
 A.
 
 Öffentliche Fahrnisversteigerungen
@@ -76,12 +57,27 @@ W er vorsätzlich oder fahrlässig ohne Bewilligung eine öffentliche Fahrnisver
 2
 In besonders leichten Fällen kann von der Strafe abgesehen werden.
 
-86 - 1.1.2011
+90 - 1.1.2013
+
+2
+
+212
+
+§3
+Fundversteigerung
+Die Justiz-, Polizei- und Militärdirektion erteilt die Bewilligung gemäss Artikel 721
+Absatz 2 ZGB für die öffentliche Versteigerung von Fundsachen.
+§4
+Holzversteigerung
+Die Gemeinden können Holzversteigerungen durchführen.
+
+B.
 
 Öffentliche Grundstückversteigerungen
 
 §5
 Grundstückversteigerung, Zuständigkeit
+1
 Die Durchführung öffentlicher Versteigerungen von Grundstücken gemäss
 Artikel 655 Absatz 2 ZGB obliegt den Bezirksschreibereien.
 2
@@ -110,26 +106,26 @@ Bekanntgabe der Grundstückversteigerung
 Die öffentliche Grundstückversteigerung soll rechtzeitig, mindestens 30 Tage vor
 der Versteigerung im Amtsblatt oder auf andere angemessene W eise bekannt
 gegeben werden.
+§8
+Grundstückversteigerungsverfahren
+1
+Die Versteigerungsbedingungen und ein Verzeichnis der auf dem Grundstück
 
 3
 
 212
 
-§8
-Grundstückversteigerungsverfahren
-Die Versteigerungsbedingungen und ein Verzeichnis der auf dem Grundstück
 haftenden Lasten und Rechte liegen ab Publikation der Versteigerung bei der
 zuständigen Bezirksschreiberei zur Einsichtsnahme auf.
 2
-Der Zuschlag erfolgt nach dreimaligem Aufruf an die Person, welche das höchste Angebot gemacht hat.
+Der Zuschlag erfolgt nach dreimaligem Aufruf an die Person, welche das
+höchste Angebot gemacht hat.
 3
 Das Personal der Bezirksschreibereien darf an Grundstückversteigerungen
 weder für sich selbst noch für Dritte bieten.
-
-1
-
 §9
 Grundstückversteigerungsprotokoll
+1
 Über jede Grundstückversteigerung ist ein Protokoll anzufertigen, das folgendes
 enthält:
 a. Name des Verkäufers oder der Verkäuferin;
@@ -138,28 +134,9 @@ c. Name eines allfälligen Bürgen oder einer allfälligen Bürgin;
 d. Genaue Bezeichnung des Grundstücks mit Lasten und Rechten;
 e. Kaufpreis;
 f. Versteigerungsbedingungen.
-
-4
-
-212
-
-§ 12
-Ehe- und Partnerschaftsvermittlung
-¹ Die Justiz-, Polizei- und Militärdirektion erteilt die Bewilligung für die berufsmässige Ehe- und Partnerschaftsvermittlung von Personen oder an Personen
-aus dem Ausland gemäss Artikel 406c Absatz 1 OR.
-² Für die Erteilung der Bewilligung sowie für deren Entzug wird eine nach dem
-Aufwand bemessene Gebühr von bis zu 3'000 Franken erhoben.
-§ 13
-Normalarbeitsvertrag, Zuständigkeit zum Erlass
-Der Regierungsrat ist für den Erlass von Normalarbeitsverträgen zuständig,
-soweit diese in die Zuständigkeit des Kantons fallen.
-
-1
-
 2
-
-Bei der Versteigerung von Grundstücken bevormundeter Personen ist im
-Protokoll auch die Genehmigung des Zuschlags durch die Vormundschaftsbehörde zu vermerken.
+Bei der Versteigerung von Grundstücken, welche die Zustimmung der Kindesund Erwachsenenschutzbehörde erfordert, ist im Protokoll auch die Genehmigung des Zuschlags durch die Kindes- und Erwachsenenschutzbehörde zu
+vermerken.1
 3
 Das Protokoll ist von der Leitung der Versteigerung, von der protokollführenden
 Person und vom Erwerber oder von der Erwerberin zu unterzeichnen.
@@ -182,10 +159,30 @@ oder den Kanton betreffen.
 Miete, ortsübliche Kündigungstermine
 W ohnungen und Geschäftsräume, andere unbewegliche Sachen sowie Fahrnisbauten können jedes Monatsende ausser Ende Dezember gekündigt werden,
 sofern nichts anderes vereinbart ist.
-86 - 1.1.2011
 
+1
+
+Fassung vom 8. März 2012 (wg. GS 37.893), in Kraft seit 1. Januar 2013.
+
+90 - 1.1.2013
+
+4
+
+212
+
+§ 12
+Ehe- und Partnerschaftsvermittlung
+¹ Die Justiz-, Polizei- und Militärdirektion erteilt die Bewilligung für die berufsmässige Ehe- und Partnerschaftsvermittlung von Personen oder an Personen
+aus dem Ausland gemäss Artikel 406c Absatz 1 OR.
+² Für die Erteilung der Bewilligung sowie für deren Entzug wird eine nach dem
+Aufwand bemessene Gebühr von bis zu 3'000 Franken erhoben.
+§ 13
+Normalarbeitsvertrag, Zuständigkeit zum Erlass
+Der Regierungsrat ist für den Erlass von Normalarbeitsverträgen zuständig,
+soweit diese in die Zuständigkeit des Kantons fallen.
 § 14
 Ausgabe von Warenpapieren
+1
 Die Justiz-, Polizei- und Militärdirektion erteilt Lagerhaltern oder Lagerhalterinnen gemäss Artikel 482 Absatz 1 OR die Bewilligung zur Ausgabe von Warenpapieren.
 2
 Die Bewilligung wird erteilt, wenn der Lagerhalter oder die Lagerhalterin
@@ -193,15 +190,11 @@ a. vertrauenswürdig ist und Gewähr für eine ordnungsgemässe Ausstellung der
 W arenpapiere bietet;
 b. keinen eigenen W arenhandel betreibt;
 c. den Nachweis über den Abschluss einer Haftpflichtversicherung mit genügender Deckung erbringt.
-
-1
-
 3
-
 Die Justiz-, Polizei- und Militärdirektion kann Bestimmungen über Ausgabe und
 Gestaltung von Warenpapieren erlassen.
-§ 151
 
+§ 151
 § 16
 Handelsregister
 1
@@ -217,6 +210,7 @@ b. das Kantonsgericht bei Beschwerden gegen Verfügungen des Handelsregisteramte
 § 17
 Veröffentlichung der Eintragungen im Handelsregister
 Die Eintragungen im Handelsregister sind im Amtsblatt oder auf andere angemessene W eise zu veröffentlichen.
+
 1
 
 Aufgehoben am 23. September 2010 (GS 37.261), mit Wirkung ab 1. Januar 2011.
@@ -236,21 +230,6 @@ Der Regierungsrat erlässt einen Gebührentarif1 .
 3
 ...2
 
-Vademekum
-Erlasstitel
-
-Gesetz über die Einführung des Obligationenrechts
-(EG OR)
-
-SGS-Nr.
-
-212
-
-GS-Nr.
-
-34.809
-
-Erlassdatum 17. Oktober 2002 (LRV 2002-092)
 D.
 
 Schlussbestimmungen
@@ -262,7 +241,7 @@ Das Gesetz vom 19. November 19813 über die Einführung des Obligationenrechts (
 
 Änderung des Gesetzes über die Einführung des
 Zivilgesetzbuches
-Das Gesetz vom 30. Mai 19114 über die Einführung des Zivilgesetzbuches (EG
+Das Gesetz vom 30. Mai 1911 4 über die Einführung des Zivilgesetzbuches (EG
 ZGB) wird wie folgt geändert: ...5
 § 21
 Inkraftreten
@@ -283,8 +262,23 @@ GS 16.104, SGS 211
 GS 34.813
 Vom Regierungsrat am 21. Januar 2003 auf den 1. April 2003 in Kraft gesetzt.
 
-86 - 1.1.2011
+90 - 1.1.2013
 
+Vademekum
+Erlasstitel
+
+Gesetz über die Einführung des Obligationenrechts
+(EG OR)
+
+SGS-Nr.
+
+212
+
+GS-Nr.
+
+34.809
+
+Erlassdatum 17. Oktober 2002 (LRV 2002-092)
 In Kraft seit
 
 1. April 2003
@@ -301,6 +295,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+08.03.2012
+
+37.893
+
+01.01.2013
+
+wg. Kindesschutz; EG ZGB
 
 23.09.2010
 
