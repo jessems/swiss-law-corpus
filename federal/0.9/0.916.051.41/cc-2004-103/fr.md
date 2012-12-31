@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/103"
 title: "Arrangement sous forme d'échange de notes du 31 janvier 2003 entre la Confédération suisse et la Principauté de Liechtenstein concernant les modalités de la participation du Liechtenstein aux mesures de soutien du marché et des prix prises dans le cadre de la politique agricole (avec appendice et annexes)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20110101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/103/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-103-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ de la politique agricole
 Approuvé par l’Assemblée fédérale le 11 décembre 20032
 Entré en vigueur par échange de notes le 23 décembre 2003
 
-(Etat le 1er janvier 2011)
+(Etat le 1er janvier 2013)
 
 Ambassade
 de la Principauté du Liechtenstein
@@ -355,12 +355,16 @@ sur l’octroi de contributions dans l’élevage
 
 916.310.51
 
-Ordonnance du DFE du 7 décembre 1998 sur
+Ordonnance du DFE7 du 7 décembre 1998 sur
 le montant des contributions à l’exportation
 du bétail d’élevage
 
 1999 45
 2002 2681
+
+7
+
+Actuellement: DEFR (voir RO 2012 3631).
 
 7
 
@@ -399,7 +403,7 @@ le domaine du lait
 
 916.350.21
 
-Ordonnance du DFE du 7 décembre 1998
+Ordonnance du DFE8 du 7 décembre 1998
 concernant le montant des aides pour les produits
 laitiers et les dispositions relatives au secteur
 beurrier et à la poudre de lait entier
@@ -440,6 +444,10 @@ al. 1 et 2, 183 et 187, al. 2 et 3
 
 8
 
+8
+
+Actuellement: DEFR (voir RO 2012 3631).
+
 1998 3033
 2001 1539
 
@@ -448,7 +456,7 @@ de la politique agricole. Ar. avec le Liechtenstein
 
 0.916.051.41
 
-Annexe7
+Annexe9
 Rubrique/ désignation
 
 Taux
@@ -497,7 +505,7 @@ Economie animale
 708.3600.230 Aides à l’exportation pour du bétail d’élevage
 et de rente
 
-7
+9
 
 30
 50
