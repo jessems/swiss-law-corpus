@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Loi fédérale du 17 juin 2011 sur l'encouragement du sport et de l'activité physique (Loi sur l'encouragement du sport, LESp)"
 short: "LESp"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20121001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’activité physique*
 415.0
 
 (Loi sur l’encouragement du sport, LESp)
-du 17 juin 2011 (Etat le 1er octobre 2012)
+du 17 juin 2011 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 68 de la Constitution1,
@@ -797,7 +797,7 @@ Art. 34
 
 Modification du droit en vigueur
 
-...7
+…7
 Art. 35
 
 Dispositions transitoires

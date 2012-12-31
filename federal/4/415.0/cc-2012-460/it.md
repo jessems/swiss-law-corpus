@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Legge federale del 17 giugno 2011 sulla promozione dello sport e dell'attività fisica (Legge sulla promozione dello sport, LPSpo)"
 short: "LPSpo"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20121001-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione dello sport e dell’attività fisica
 415.0
 
 (Legge sulla promozione dello sport, LPSpo)
-del 17 giugno 2011 (Stato 1° ottobre 2012)
+del 17 giugno 2011 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 68 della Costituzione federale1;
@@ -753,7 +753,7 @@ direttive.
 RS 616.1
 [RU 1972 1069, 1987 107, 1994 1390, 1995 1458, 2000 1891 n. V 2, 2001 2790 all. n. 1,
 2007 5779 n. II 6]
-L2 mod. puossono essere consultate alla RU 2012 3953.
+Le mod. possono essere consultate alla RU 2012 3953.
 
 11
 
