@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420"
 title: "Legge federale del 20 dicembre 1985 sulla costituzione di riserve di crisi beneficianti di sgravi fiscali (LCRC)"
 short: "LCRC"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20080701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+823.33
 Legge federale
 sulla costituzione di riserve di crisi
 beneficianti di sgravi fiscali
-
-823.33
-
 (LCRC)
-del 20 dicembre 1985 (Stato 1° luglio 2008)
+del 20 dicembre 1985 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 31quinquies capoversi 1, 2 e 4 della Costituzione federale1;
@@ -127,27 +125,26 @@ Art. 8
 
 Liberazione generale
 
-1 Il Dipartimento federale dell’economia4 (Dipartimento), se l’occupazione è minac-
+1 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)4,
 
-ciata oppure se difficoltà d’occupazione si sono già manifestate, libera i fondi di
-riserva esistenti, per regioni intercantonali o per tutta la Svizzera, per singoli o per
-tutti i rami economici, onde consentire il finanziamento di provvedimenti intesi a
-procurare occasioni di lavoro. I fondi vengono liberati anche in caso di bisogno
-straordinario di adattamenti all’evoluzione tecnologica o del mercato. Prima della
-liberazione, il Dipartimento consulta i Cantoni e le associazioni mantello dell’economia.
-2 Il Dipartimento, a domanda di un Cantone, può liberare i fondi di riserva per il territorio di quest’ultimo.
+se l’occupazione è minacciata oppure se difficoltà d’occupazione si sono già manifestate, libera i fondi di riserva esistenti, per regioni intercantonali o per tutta la Svizzera, per singoli o per tutti i rami economici, onde consentire il finanziamento di
+provvedimenti intesi a procurare occasioni di lavoro. I fondi vengono liberati anche
+in caso di bisogno straordinario di adattamenti all’evoluzione tecnologica o del
+mercato. Prima della liberazione, il DEFR consulta i Cantoni e le associazioni mantello dell’economia.
+2 Il DEFR, a domanda di un Cantone, può liberare i fondi di riserva per il territorio
 
+di quest’ultimo.
 Art. 9
 
 Liberazione per singole imprese
 
-1 Su domanda di un’impresa minacciata o già in difficoltà, l’Ufficio federale dei pro-
+1 Su domanda di un’impresa minacciata o già in difficoltà, la Segreteria di Stato
 
-blemi congiunturali5 (Ufficio federale) può liberare i fondi di riserva esistenti onde
-consentire il finanziamento di provvedimenti intesi a procurare occasioni di lavoro.
+dell’economia (SECO)5 può liberare i fondi di riserva esistenti onde consentire il
+finanziamento di provvedimenti intesi a procurare occasioni di lavoro.
 2 La domanda dev’essere presentata all’autorità cantonale competente. Questa la tra-
 
-smette immediatamente, con la sua proposta, all’Ufficio federale.
+smette immediatamente, con la sua proposta, alla SECO.
 3 Sono indizi di difficoltà, in particolare, un’importante diminuzione delle ordina-
 
 zioni o degli utili o un deterioramento della situazione finanziaria.
@@ -181,16 +178,16 @@ Art. 11
 
 Termine per l’esecuzione
 
-Il Dipartimento o l’Ufficio federale stabilisce, con la liberazione dei fondi di riserva,
-un termine per l’esecuzione dei provvedimenti intesi a procurare occasioni di lavoro.
+Il DEFR o la SECO stabilisce, con la liberazione dei fondi di riserva, un termine per
+l’esecuzione dei provvedimenti intesi a procurare occasioni di lavoro.
 4
+
 5
 
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
-Oggi: «Segretariato di Stato dell’economia (SECO)» (art. 5 dell’O del 14 giu. 1999
-sull’organizzazione del Dipartimento federale dell’economia, RS 172.216.1,
-RU 2000 187 art. 7).
+Nuova espr. giusta il n. I 21 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I 21 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655).
 
 3
 
@@ -201,11 +198,11 @@ Mercato del lavoro e occasioni di lavoro
 
 Trasferimento delle riserve all’interno di un gruppo di imprese
 
-1 Con il consenso dell’Ufficio federale, un’impresa può impiegare i fondi di riserva
+1 Con il consenso della SECO, un’impresa può impiegare i fondi di riserva in altra
 
-in altra impresa svizzera sottostante a un’unica e medesima direzione. È tenuto conto
-del diverso sviluppo economico delle singole regioni del Paese. L’Ufficio federale
-consulta dapprima i Cantoni interessati.
+impresa svizzera sottostante a un’unica e medesima direzione. È tenuto conto del
+diverso sviluppo economico delle singole regioni del Paese. La SECO consulta
+dapprima i Cantoni interessati.
 2 La posta attiva della riserva può essere trasferita soltanto con la posta passiva cor-
 
 rispondente. Il trasferimento non esplica effetti diretti per l’imposta sugli utili.
@@ -217,9 +214,9 @@ Prova dell’utilizzazione
 
 fondi di riserva per un’esecuzione regolare dei provvedimenti intesi a procurare
 lavoro.
-2 L’Ufficio federale può, se necessario, verificare l’esattezza e la completezza dei
+2 La SECO può, se necessario, verificare l’esattezza e la completezza dei mezzi di
 
-mezzi di prova.
+prova.
 3 Se non è addotta la prova o se la verifica non dimostra l’utilizzazione corretta dei
 
 fondi di riserva, l’impresa deve pagare posticipatamente un’imposta globale sulle
@@ -272,9 +269,9 @@ della presente legge.
 2 Le imprese devono annunciare spontaneamente all’amministrazione fiscale, con la
 
 dichiarazione d’imposta, i movimenti e lo stato delle riserve di crisi.
-3 Il Dipartimento può, nella misura in cui l’applicazione della legge lo esiga, prescri-
+3 Il DEFR può, nella misura in cui l’applicazione della legge lo esiga, prescrivere
 
-vere altri annunci.
+altri annunci.
 
 Sezione 6: Protezione giuridica e disposizioni penali
 Art. 196
@@ -298,9 +295,9 @@ oppure di fornire la prova dell’utilizzazione (art. 13) è punito con la multa
 esigua gravità, si può prescindere da ogni pena.
 2 Il Consiglio federale può prevedere le stesse pene per le infrazioni alle prescrizioni
 esecutive.
-3 Le infrazioni sono perseguite e giudicate dal Dipartimento secondo la legge fede-
+3 Le infrazioni sono perseguite e giudicate dal DEFR secondo la legge federale del
 
-rale del 22 marzo 19748 sul diritto penale amministrativo.
+22 marzo 19748 sul diritto penale amministrativo.
 4 Al conseguimento illecito di uno sgravio fiscale secondo gli articoli 14 e 15 si
 
 applicano le disposizioni penali del diritto fiscale federale e cantonale.
@@ -309,9 +306,10 @@ applicano le disposizioni penali del diritto fiscale federale e cantonale.
 7
 8
 
-Abrogato dal n. 36 dell’all. alla LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413).
+Abrogato dal n. 36 dell’all. alla LF del 4 ott. 1991, con effetto dal 15 feb. 1992
+(RU 1992 288; FF 1991 II 413).
 Nuovo testo giusta il n. 104 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 313.0
 
 5
@@ -336,55 +334,12 @@ da parte dell’economia privata
 
 L’impresa, se attua provvedimenti intesi a procurare occasioni di lavoro secondo
 l’articolo 10, deve utilizzare dapprima le riserve secondo la legge federale del 3 ottobre 19519 sulla costituzione di riserve di crisi da parte dell’economia privata.
-Art. 24
+Art. 24 a 26
 
-Modificazione della legge federale sulle tasse di bollo
+Modificazioni delle leggi federali
 
-La legge federale del 27 giugno 197310 sulle tasse di bollo è modificata come segue:
-Art. 6 cpv. 1 lett. f
-...
-Art. 25
-
-Modificazione della legge federale sull’imposta preventiva
-
-La legge federale del 13 ottobre 196511 sull’imposta preventiva è modificata come
-segue:
-Art. 5 cpv. 1 lett. e
-...
-Art. 26
-
-Modificazione della legge federale sulla costituzione di riserve
-di crisi da parte dell’economia privata
-
-La legge federale del 3 ottobre 195112 sulla costituzione di riserve di crisi da parte
-dell’economia privata è modificata come segue:
-Art. 2 cpv. 2
-...
-Art. 4 cpv. 3
-...
-Art. 5
-...
-9
-10
-11
-12
-
-6
-
-RS 823.32
-RS 641.10. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 642.21. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 823.32. Le modifiche qui appresso sono inserite nella L menzionata.
-
-Riserve di crisi beneficianti di sgravi fiscali . LF
-
-823.33
-
-Art. 5a
-...
-Art. 12 titolo e cpv. 113
-...
-Art. 26a14
+…10
+Art. 26a11
 
 Disposizione transitoria
 
@@ -404,21 +359,17 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 198815
+Data dell’entrata in vigore: 1° ottobre 198812
 
-13
-14
-15
+9
+10
+11
+12
 
-Questo art. è abrogato.
+6
+
+RS 823.32
+Le mod. possono essere consultate alla RU 1988 1420.
 Introdotto dal n. II 5 della LF del 23 mar. 2007 (riforma II dell’imposizione delle
-imprese), in vigore dal 1° lug. 2008 (RU 2008 2893 2902; FF 2005 4241).
-DCF del 9 agosto 1988 (RU 1988 1427).
-
-7
-
-823.33
-
-8
-
-Mercato del lavoro e occasioni di lavoro
+imprese), in vigore dal 1° lug. 2008 (RU 2008 2893; FF 2005 4241).
+DCF del 9 ago. 1988.

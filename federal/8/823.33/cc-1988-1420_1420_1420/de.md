@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420"
 title: "Bundesgesetz vom 20. Dezember 1985 über die Bildung steuerbegünstigter Arbeitsbeschaffungsreserven (ABRG)"
 short: "ABRG"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20080701-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1420_1420_1420/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1420_1420_1420-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Arbeitsbeschaffungsreserven
 823.33
 
 (ABRG)
-vom 20. Dezember 1985 (Stand am 1. Juli 2008)
+vom 20. Dezember 1985 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 31quinquies Absätze 1, 2 und 4 der Bundesverfassung1,
@@ -122,7 +122,7 @@ Rechte und Pflichten nach diesem Gesetz eintreten.
 SR 220. Diese Ziff. hat eine neue Fassung (siehe heute Art. 671 in der Fassung vom
 4. Okt. 1991).
 
-Bildung steuergünstiger Arbeitsbeschaffungsreserven – BG
+Bildung steuergünstiger Arbeitsbeschaffungsreserven. BG
 
 823.33
 
@@ -133,24 +133,24 @@ Allgemeine Freigabe
 
 1 Drohen Beschäftigungsschwierigkeiten oder sind solche bereits eingetreten, so gibt
 
-das Eidgenössische Volkswirtschaftsdepartement (Departement) zur Finanzierung
-von Arbeitsbeschaffungsmassnahmen die im Zeitpunkt der Freigabe vorhandenen
-Reservevermögen für das Gebiet mehrerer Kantone oder gesamtschweizerisch, für
-einzelne oder alle Wirtschaftszweige frei. Die Reservevermögen werden auch freigegeben, wenn ein ausserordentlicher Bedarf für Anpassungen an den technologischen oder marktbedingten Wandel besteht. Es hört zuvor die Kantone und die Spitzenverbände der Wirtschaft an.
-2 Das Departement kann auf Antrag eines Kantons die Reservevermögen für dessen
+das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)4 zur
+Finanzierung von Arbeitsbeschaffungsmassnahmen die im Zeitpunkt der Freigabe
+vorhandenen Reservevermögen für das Gebiet mehrerer Kantone oder gesamtschweizerisch, für einzelne oder alle Wirtschaftszweige frei. Die Reservevermögen
+werden auch freigegeben, wenn ein ausserordentlicher Bedarf für Anpassungen an
+den technologischen oder marktbedingten Wandel besteht. Es hört zuvor die Kantone und die Spitzenverbände der Wirtschaft an.
+2 Das WBF kann auf Antrag eines Kantons die Reservevermögen für dessen Gebiet
 
-Gebiet freigeben.
+freigeben.
 Art. 9
 
 Freigabe für einzelne Unternehmen
 
 1 Drohen einem Unternehmen Schwierigkeiten oder sind solche bereits eingetreten,
 
-so kann das Bundesamt für Konjunkturfragen4 (Bundesamt) zur Finanzierung von
-Arbeitsbeschaffungsmassnahmen das im Zeitpunkt der Freigabe vorhandene Reservevermögen auf Gesuch des Unternehmens freigeben.
+so kann das Staatssekretariat für Wirtschaft (SECO)5 zur Finanzierung von Arbeitsbeschaffungsmassnahmen das im Zeitpunkt der Freigabe vorhandene Reservevermögen auf Gesuch des Unternehmens freigeben.
 2 Das Gesuch ist der zuständigen kantonalen Behörde einzureichen. Diese leitet es
 
-mit ihrem Antrag unverzüglich an das Bundesamt weiter.
+mit ihrem Antrag unverzüglich an das SECO weiter.
 3 Anzeichen für Schwierigkeiten sind insbesondere eine wesentlich verschlechterte
 
 Auftrags-, Ertrags- oder Finanzlage.
@@ -163,6 +163,8 @@ Beschäftigung fördern oder die längerfristige wirtschaftliche Leistungsfähig
 Unternehmens stärken, insbesondere:
 
 4
+
+5
 
 a.
 
@@ -185,9 +187,10 @@ e.
 
 Umschulung und Weiterbildung von Arbeitnehmern.
 
-Heute:«Staatssekretariat für Wirtschaft (SECO)» (Art. 5 der Organisationsverordnung für
-das Eidgenössische Volkswirtschaftsdepartement vom 14. Juni 1999 – SR 172.216.1;
-AS 2000 187 Art. 7).
+Ausdruck gemäss Ziff. I 21 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Ausdruck gemäss Ziff. I 21 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 3
 
@@ -198,17 +201,17 @@ Arbeitsmarkt und Arbeitsbeschaffung
 
 Frist für die Durchführung
 
-Das Departement oder das Bundesamt setzt mit der Freigabe der Reservevermögen
-für die Durchführung der Arbeitsbeschaffungsmassnahmen eine Frist.
+Das WBF oder das SECO setzt mit der Freigabe der Reservevermögen für die
+Durchführung der Arbeitsbeschaffungsmassnahmen eine Frist.
 Art. 12
 
 Übertragung der Reserven im Konzern
 
-1 Mit Zustimmung des Bundesamtes kann ein Unternehmen sein Reservevermögen
+1 Mit Zustimmung des SECO kann ein Unternehmen sein Reservevermögen bei
 
-bei einem andern, mit ihm unter einheitlicher Leitung stehenden inländischen Unternehmen einsetzen. Dabei ist auf die unterschiedliche wirtschaftliche Entwicklung
-der einzelnen Gebiete des Landes Rücksicht zu nehmen. Das Bundesamt hört zuvor
-die betroffenen Kantone an.
+einem andern, mit ihm unter einheitlicher Leitung stehenden inländischen Unternehmen einsetzen. Dabei ist auf die unterschiedliche wirtschaftliche Entwicklung
+der einzelnen Gebiete des Landes Rücksicht zu nehmen. Das SECO hört zuvor die
+betroffenen Kantone an.
 2 Das Reservevermögen darf nur mit der dazugehörigen Reserve übertragen werden.
 
 Diese Übertragung hat keine unmittelbaren Folgen bei den Ertragssteuern.
@@ -219,9 +222,9 @@ Verwendungsnachweis
 1 Das Unternehmen muss die ordnungsgemässe Durchführung der Arbeitsbeschaf-
 
 fungsmassnahmen im Umfang des beanspruchten Reservevermögens nachweisen.
-2 Das Bundesamt kann nötigenfalls die Richtigkeit und Vollständigkeit der vorge-
+2 Das SECO kann nötigenfalls die Richtigkeit und Vollständigkeit der vorgelegten
 
-legten Beweismittel überprüfen.
+Beweismittel überprüfen.
 3 Zeigt die Überprüfung, dass das Unternehmen das Reservevermögen nicht ord-
 
 nungsgemäss verwendet hat, oder wird der Nachweis nicht erbracht, muss das Unternehmen die Reserven nachträglich pauschal versteuern.
@@ -255,7 +258,7 @@ schal besteuert.
 oder Teilliquidation gleichgestellt.
 4
 
-Bildung steuergünstiger Arbeitsbeschaffungsreserven – BG
+Bildung steuergünstiger Arbeitsbeschaffungsreserven. BG
 
 Art. 17
 
@@ -274,19 +277,19 @@ der Kantone auf Verlangen alle zur Anwendung dieses Gesetzes erforderlichen Ausk
 
 Unternehmen haben der Steuerverwaltung mit der Steuererklärung unaufgefordert Bewegungen und Stand der Arbeitsbeschaffungsreserven mitzuteilen.
 
-3 Das Departement kann weitere Meldungen vorschreiben, soweit sie für die An-
+3 Das WBF kann weitere Meldungen vorschreiben, soweit sie für die Anwendung
 
-wendung des Gesetzes erforderlich sind.
+des Gesetzes erforderlich sind.
 
 6. Abschnitt: Rechtsschutz und Strafbestimmungen
-Art. 195
+Art. 196
 Art. 20
 
 Rechtsschutz
 
 1 Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bun-
 
-desrechtspflege.6
+desrechtspflege.7
 2 Das Verfahren für Beschwerden gegen Verfügungen der Steuerbehörden über die
 
 Festsetzung der Steuervergünstigungen nach den Artikeln 14 und 15 richtet sich
@@ -302,18 +305,17 @@ leichten Fällen kann von einer Bestrafung abgesehen werden.
 2 Der Bundesrat kann für Widerhandlungen gegen die Ausführungsvorschriften die
 
 gleichen Strafen vorsehen.
-3 Widerhandlungen
+3 Widerhandlungen werden vom WBF nach dem Verwaltungsstrafrechtsgesetz vom
 
-werden vom Departement nach dem Verwaltungsstrafrechtsgesetz vom 22. März 19747 verfolgt und beurteilt.
-
-5
+22. März 19748 verfolgt und beurteilt.
 6
 7
+8
 
-Aufgehoben durch Anhang Ziff. 36 des BG vom 4. Okt. 1991 (AS 1992 288;
-BBl 1991 II 465).
+Aufgehoben durch Anhang Ziff. 36 des BG vom 4. Okt. 1991, mit Wirkung seit
+15. Febr. 1992 (AS 1992 288; BBl 1991 II 465).
 Fassung gemäss Anhang Ziff. 104 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 SR 313.0
 
 5
@@ -341,58 +343,14 @@ Art. 23
 Verhältnis zum Bundesgesetz über die Bildung von Arbeitsbeschaffungsreserven der privaten Wirtschaft
 
 Führt das Unternehmen Arbeitsbeschaffungsmassnahmen nach Artikel 10 durch,
-muss es vorab die Reserven nach dem Bundesgesetz vom 3. Oktober 19518 über die
+muss es vorab die Reserven nach dem Bundesgesetz vom 3. Oktober 19519 über die
 Bildung von Arbeitsbeschaffungsreserven der privaten Wirtschaft verwenden.
-Art. 24
+Art. 24–26
 
-Änderung des Bundesgesetzes über die Stempelabgaben
+Änderung von Bundesgesetzen
 
-Das Bundesgesetz vom 27. Juni 19739 über die Stempelabgaben wird wie folgt
-geändert:
-Art. 6 Abs. 1 Bst. f 10
-...
-Art. 25
-
-Änderung des Bundesgesetzes über die Verrechnungssteuer
-
-Das Bundesgesetz vom 13. Oktober 196511 über die Verrechnungssteuer wird wie
-folgt geändert:
-Art. 5 Abs. 1 Bst. e
-...
-
-8
-9
-10
-11
-
-6
-
-SR 823.32
-SR 641.10
-Dieser Bst. hat heute eine neue Fassung.
-SR 642.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-
-Bildung steuergünstiger Arbeitsbeschaffungsreserven – BG
-
-Art. 26
-
-823.33
-
-Änderung des Bundesgesetzes über die Bildung von
-Arbeitsbeschaffungsreserven der privaten Wirtschaft
-
-Das Bundesgesetz vom 3. Oktober 195112 über die Bildung von Arbeitsbeschaffungsreserven der privaten Wirtschaft wird wie folgt geändert:
-Art. 2 Abs. 2
-...
-Art. 4 Abs. 3
-...
-Art. 5
-...
-Art. 5a
-...
-Art. 12 Sachüberschrift und Abs. 113
-...
-Art. 26a14
+…10
+Art. 26a11
 
 Übergangsbestimmung
 
@@ -411,23 +369,16 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 198815
+Datum des Inkrafttretens: 1. Oktober 198812
 
+9
+10
+11
 12
-13
-14
-15
 
-SR 823.32. Die hiernach aufgeführte Änd. sind eingefügt im genannten Erlass.
-Dieser Art. ist aufgehoben.
-Eingefügt durch Ziff. II 5 des BG vom 23. März 2007 (Unternehmenssteuerreformgesetz
-II), in Kraft seit 1. Juli 2008 (AS 2008 2893 2902; BBl 2005 4733).
-BRB vom 9. Aug. 1988 (AS 1988 1427).
+6
 
-7
-
-823.33
-
-8
-
-Arbeitsmarkt und Arbeitsbeschaffung
+SR 823.32
+Die Änderungen können unter AS 1988 1420 konsultiert werden.
+Eingefügt durch Ziff. II 5 des BG vom 23. März 2007 (Unternehmenssteuerreformgesetz II), in Kraft seit 1. Juli 2008 (AS 2008 2893; BBl 2005 4733).
+BRB vom 9. Aug. 1988
