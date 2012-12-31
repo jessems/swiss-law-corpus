@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.111"
 title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/130123/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/130130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -85,15 +85,16 @@ Fondsrechnungen separat ausgewiesen.
 3 Wird der Finanzrahmen gemäss Artikel 20 SStG [BSG 102.1] in einem Jahr nicht ausgeschöpft, kann der
 
 Restbetrag in den folgenden Jahren verwendet werden.
-4. Staatsbeiträge aus dem Fonds für kulturelle Aktionen
+4. Staatsbeiträge aus dem Kulturförderungsfonds [Titel Fassung vom 7. 11. 2012]
 Art. 9
 Einreichung der Gesuche und Geschäftsverwaltung
-1 Die aus dem Berner Jura stammenden Gesuche um Staatsbeiträge aus dem Fonds für kulturelle
+1 Die aus dem Berner Jura stammenden Gesuche um Staatsbeiträge aus dem Kulturförderungsfonds
 
-Aktionen sind beim Amt für Kultur einzureichen.
+[Fassung vom 7. 11. 2012] sind beim Amt für Kultur einzureichen.
 2 Das Amt für Kultur registriert und verwaltet die Gesuche und überweist sie gegebenenfalls mit einem
 
-Antrag der Deutschsprachigen Kommission für allgemeine kulturelle Fragen an den BJR.
+Antrag der französischsprachigen [Fassung vom 7. 11. 2012] Kommission für allgemeine kulturelle Fragen
+an den BJR.
 Art. 10
 Befugnisse des BJR
 1 Der BJR führt das Verfahren in Zusammenarbeit mit dem Amt für Kultur, das Anträge stellen kann,
@@ -115,32 +116,26 @@ separat ausgewiesen.
 3 Wird der Finanzrahmen gemäss Artikel 17 SStG [BSG 102.1] in einem Jahr nicht ausgeschöpft, kann der
 
 Restbetrag in den folgenden Jahren verwendet werden.
-5. Staatsbeiträge aus den Budgetmitteln der Erziehungsdirektion
+5. ... [Aufgehoben am 7. 11. 2012]
 Art. 12
-1 Bei Staatsbeiträgen aus den Budgetmitteln der Erziehungsdirektion gelten die Bestimmungen von Artikel
 
-9 und 10 analog für die Einreichung der Gesuche, die Geschäftsverwaltung und die Befugnisse des BJR.
-2 Das Amt für Kultur zahlt die entsprechenden Beiträge aus.
-3 Die Summe der vom BJR und vom Regierungsrat gesprochenen Beiträge wird in der Rechnung des
-
-Amts für Kultur separat ausgewiesen.
-Das Amt für Kultur informiert den BJR über Staatsbeitragsgesuche unter 20 000 Franken. Betreffen diese
-Staatsbeiträge Aktivitäten im Amtsbezirk Biel, informiert es den RFB.
+... [Aufgehoben am 7. 11. 2012]
 6. Kulturpolitisches Konzept
 Art. 13
 Ausarbeitung durch den BJR
 1 Der BJR erarbeitet sein Konzept der allgemeinen Kulturpolitik in Zusammenarbeit mit dem Amt für Kultur
 
-und der Französischsprachigen Kommission für allgemeine kulturelle Fragen.
+und der französischsprachigen Kommission für allgemeine kulturelle Fragen.
 2 Er trägt dabei der für den gesamten Kanton festgelegten Kulturpolitik Rechnung und konsultiert den
 
 RFB.
 Art. 14
 Französischsprachige Kommission für allgemeine kulturelle Fragen und FRAKO
-1 Die Französischsprachige Kommission für allgemeine kulturelle Fragen ist für den Bernjurassischen Rat
+1 Die französischsprachige Kommission für allgemeine kulturelle Fragen ist beratendes Organ für den
 
-das Beratungsorgan im Sinne von Artikel 2 und 3 des Dekrets vom 11. März 1998 über die kulturellen
-Kommissionen (DKK) [BSG 423.411].
+BJR. Sie nimmt in dieser Eigenschaft die in den Artikeln 11 und 12 der Verordnung vom 7. November
+2012 über die Organisation der kantonalen Kulturförderung und die Kulturkommissionen (OKKV [BSG
+423.411.1]) genannten Aufgaben wahr. [Fassung vom 7. 11. 2012]
 2 Die Französischsprachige Koordinationskonferenz (FRAKO) koordiniert die Beziehungen zwischen den
 
 zuständigen Organisationseinheiten und beteiligt sich an der administrativen Verwaltung der Geschäfte.
@@ -177,10 +172,10 @@ Die durch den BJR und den RFB bezeichneten Delegationen oder einzelne Mitglieder
 Delegationen bilden zusammen mit den Mitgliedern der FRAKO die Delegation des französischsprachigen
 Kantonsteils in den nicht ständigen Kommissionen sowie in den interkantonalen Arbeitsgruppen der
 EDK/SR+TI.
-
 8. Politische Mitwirkung
 Art. 19
 Gegenstände gemäss Artikel 31 Buchstaben f und g SStG
+
 1 Die in Artikel 31 Buchstabe f SStG [BSG 102.1] vorgesehene politische Mitwirkung betrifft folgende
 
 Geschäfte aus den Direktionen und der Staatskanzlei:
@@ -256,7 +251,8 @@ insgesamt betreffen.
 
 2 Die in Artikel 46 Absatz 1 Buchstabe b SStG vorgesehene politische Mitwirkung betrifft die
 
-Staatsbeitragsgesuche für kulturelle Tätigkeiten über 20 000 Franken.
+Staatsbeitragsgesuche für kulturelle Tätigkeiten aus dem zweisprachigen Amtsbezirk Biel. [Fassung vom 7.
+11. 2012]
 3 Die in Artikel 46 Absatz 2 Buchstabe d SStG vorgesehene politische Mitwirkung betrifft die
 
 Ernennungsverfügungen für folgende Funktionen:
@@ -290,6 +286,7 @@ Direktorin bzw. Direktor der Psychiatrischen Dienste Biel-Seeland-Berner Jura (P
 
 Art. 21
 Verfahren
+
 1 Die Direktionen und die Staatskanzlei hören den BJR und den RFB zu Geschäften an, die die politische
 
 Mitwirkung betreffen, und zwar
@@ -329,7 +326,10 @@ Folgende Erlasse werden geändert:
 (Organisationsverordnung STA, OrV STA) [BSG 152.211]:
 3. Verordnung vom 27. November 1995 über die Organisation und die Aufgaben der
 Erziehungsdirektion (Organisationsverordnung ERZ, OrV ERZ) [BSG 152.221.181]:
-4. Verordnung vom 7. Oktober 1998 über die kulturellen Kommissionen (VKK) [BSG 423.411.1]:
+4. Verordnung vom 7. Oktober 1998 über die kulturellen Kommissionen (VKK) [Aufgehoben durch V
+vom 7. 11. 2012 über die Organisation der kantonalen Kulturförderung und die Kulturkommissionen,
+BSG 423.411.1]:
+
 5. Sportfondsverordnung vom 29. Oktober 2003 [Aufgehoben durch Sportfondsverordnung vom 24. 3.
 2010; BSG 437.63]:
 6. Lotterieverordnung (LV) ) vom 20. Oktober 2004 [BSG 935.520]:
@@ -342,13 +342,16 @@ Art. 25
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 Bern, 2. November 2005
-
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 Anhang
+
 2.11.2005 V
 BAG 05–130, in Kraft am 1. 1. 2006
 Änderungen
 14.10.2009 V
 BAG 09–119, in Kraft am 1. 1. 2010
+7.11.2012 V
+über die Organisation der kantonalen Kulturförderung und die Kulturkommissionen, BAG 12–105 (Art. 35),
+in Kraft am 1. 1. 2013
