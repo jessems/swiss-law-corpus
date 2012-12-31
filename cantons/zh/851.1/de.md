@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/129309/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/129310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23022"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ tion der Hilfeempfänger in die Gesellschaft dienen.
 Sozialhilfeleistungen in besonderen Vereinbarungen fest.
 3 Bei der Bemessung und Ausgestaltung der Sozialhilfe berücksichtigen sie die Arbeits- und weiteren Gegenleistungen angemessen.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 1
 
@@ -130,17 +130,17 @@ a. Touristen mit Wohnsitz oder Aufenthalt im Ausland,
 Arbeitsb. Personen mit Kurzaufenthaltsbewilligung,
 suchende
 c. Arbeitssuchende nach Art. 2 Abs. 1 Anhang I zum Abkommen vom
-21.Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedsstaaten andererseits über die Freizügigkeit (FZA)6 und Art. 2 Abs. 1
+21.Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedsstaaten andererseits über die Freizügigkeit (FZA)7 und Art. 2 Abs. 1
 Anhang K Anlage 1 zum Übereinkommen vom 4. Januar 1960 zur
-Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen)7.
-2 Die Fürsorgebehörde leistet Nothilfe im Sinne von Art. 12 BV3.
+Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen)8.
+2 Die Fürsorgebehörde leistet Nothilfe im Sinne von Art. 12 BV4.
 Sofern die Rückreise aus medizinischer Sicht möglich ist, beschränkt
 sich die Nothilfe auf die Unterstützung bei der Rückkehr in den Wohnsitz- bzw. Aufenthaltsstaat oder den Heimatstaat.
 3 In Ausnahmefällen, insbesondere zur kurzfristigen Überbrückung
 einer Notlage, kann die Fürsorgebehörde eine über die Nothilfe hinausgehende Hilfe gewähren.
 4 Sie meldet Unterstützungsfälle nach Abs. 1 lit. b und c der zuständigen Ausländerbehörde.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 3
 
@@ -231,7 +231,7 @@ I. Art und Umfang
 § 14. Wer für seinen Lebensunterhalt und den seiner Familien- Anspruch
 angehörigen mit gleichem Wohnsitz nicht hinreichend oder nicht rechtzeitig aus eigenen Mitteln aufkommen kann, hat Anspruch auf wirtschaftliche Hilfe.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 5
 
@@ -320,7 +320,7 @@ Abtretung zulässig ist.
 sowie von haftpflichtigen oder anderen Dritten verlangen, dass rückwirkende Leistungen im rückerstattungspflichtigen Umfang direkt an
 die Fürsorgebehörde ausbezahlt werden.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 7
 
@@ -349,15 +349,15 @@ Angehörigen zu verbessern.
 Weitere
 Massnahmen
 
-§ 22. Die Fürsorgebehörde benachrichtigt die Vormundschaftsbehörde, wenn aus gesundheitlichen oder andern im Interesse des
-Hilfeempfängers oder seiner Angehörigen liegenden Gründen weitere
-Massnahmen notwendig werden.
+§ 22.27 Die Fürsorgebehörde benachrichtigt die Kindes- und
+Erwachsenenschutzbehörde (KESB), wenn aus gesundheitlichen oder
+andern im Interesse des Hilfeempfängers oder seiner Angehörigen liegenden Gründen weitere Massnahmen notwendig werden.
 
 Widerstand
 des Unterhaltspflichtigen
 
-§ 23.21 Ehegatten, eingetragenen Partnerinnen und Partnern sowie
-unmündigen Kindern kann die wirtschaftliche Hilfe auch gegen den
+§ 23.27 Ehegatten, eingetragenen Partnerinnen und Partnern sowie
+minderjährigen Kindern kann die wirtschaftliche Hilfe auch gegen den
 Willen des Unterhaltspflichtigen gewährt werden.
 
 Kürzung von
@@ -385,7 +385,7 @@ Sozialhilfegesetz (SHG)
 
 § 24 a.19 1 Vom grundsätzlichen Rechtsanspruch auf Sozialhilfe- Einstellung von
 leistungen kann ausnahmsweise und unter Berücksichtigung von Art. 12 Leistungen
-der Bundesverfassung (BV)3 abgewichen werden. Die Leistungen sind
+der Bundesverfassung (BV)4 abgewichen werden. Die Leistungen sind
 ausnahmsweise ganz oder teilweise einzustellen, wenn
 a. der Hilfesuchende eine ihm zumutbare Arbeit oder die Geltendmachung eines Ersatzeinkommens verweigert,
 b. ihm die Leistungen deswegen gekürzt worden sind, und
@@ -395,7 +395,7 @@ zweite Frist zur Annahme der Arbeit beziehungsweise zur Geltendmachung des Ersat
 zu berücksichtigen.
 
 III. Verwandtenunterstützung und Rückerstattung
-§ 25. 1 Die Fürsorgebehörde prüft, ob gemäss Art. 328 und 329 VerwandtenZGB4 Verwandte zur Unterstützung des Hilfeempfängers verpflichtet unterstützung
+§ 25. 1 Die Fürsorgebehörde prüft, ob gemäss Art. 328 und 329 VerwandtenZGB5 Verwandte zur Unterstützung des Hilfeempfängers verpflichtet unterstützung
 sind.
 2 Wenn es die Verhältnisse rechtfertigen, kann sie die Pflichtigen
 zur Hilfe auffordern und zwischen ihnen und dem Hilfeempfänger vermitteln.
@@ -406,7 +406,7 @@ Verhalten
 b. diese für andere als die von der Fürsorgebehörde festgelegten Zwecke
 verwendet hat und dadurch bewirkt, dass die Behörde erneut zahlen
 muss.
-§ 27.16 1 Rechtmässig bezogene wirtschaftliche Hilfe kann ganz b. Bei rechtmässigem Bezug
+§ 27.27 1 Rechtmässig bezogene wirtschaftliche Hilfe kann ganz b. Bei rechtmässigem Bezug
 oder teilweise zurückgefordert werden, wenn
 a. der Hilfeempfänger rückwirkend Leistungen von Sozial- oder Privatversicherungen oder von haftpflichtigen oder anderen Dritten
 erhält, entsprechend der Höhe der in der gleichen Zeitspanne ausgerichteten wirtschaftlichen Hilfe,
@@ -415,7 +415,7 @@ nicht auf eigene Arbeitsleistung zurückzuführenden Gründen in
 finanziell günstige Verhältnisse gelangt; in Fällen eigener Arbeitsleistung nur dann, wenn diese zu derart günstigen Verhältnissen
 führt, dass ein Verzicht auf Rückerstattung, unter Berücksichtigung der Gründe des Hilfebezugs, als unbillig erscheint,
 c. die Voraussetzungen zur Rückerstattung nach § 20 erfüllt sind.
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 9
 
@@ -426,9 +426,9 @@ Sozialhilfegesetz (SHG)
 2 Der Rückerstattungsanspruch erstreckt sich auf Leistungen, die
 der Hilfeempfänger für sich selbst, für seinen Ehegatten während der
 Ehe, für seine eingetragene Partnerin oder seinen eingetragenen Partner während der Dauer der eingetragenen Partnerschaft und für seine
-Kinder während ihrer Unmündigkeit erhalten hat.21
+Kinder während ihrer Minderjährigkeit erhalten hat.
 3 Wirtschaftliche Hilfe, die jemand für sich selbst während seiner
-Unmündigkeit oder bis zum Abschluss einer in dieser Zeit begonnenen Ausbildung bezogen hat, ist nicht zurückzuerstatten. Für die Kosten des Aufenthalts in einem Jugendheim gilt dies bis zum 22. Altersjahr.
+Minderjährigkeit oder bis zum Abschluss einer in dieser Zeit begonnenen Ausbildung bezogen hat, ist nicht zurückzuerstatten. Für die Kosten des Aufenthalts in einem Jugendheim gilt dies bis zum 22. Altersjahr.
 
 c. Aus dem
 Nachlass
@@ -454,7 +454,7 @@ Geltendmachung
 § 31. Verwandtenunterstützung und Rückerstattung werden von
 den Behörden des kostentragenden Gemeinwesens geltend gemacht.
 
-E. Örtliche Zuständigkeit10
+E. Örtliche Zuständigkeit11
 Grundsatz
 
 § 32. Die Pflicht zur Leistung persönlicher und wirtschaftlicher
@@ -482,10 +482,11 @@ Allgemeinen26
 Anwesenheitsbewilligung, gilt als Wohnsitzbegründung, wenn nicht
 nachgewiesen ist, dass der Aufenthalt schon früher oder erst später
 begonnen hat oder nur vorübergehender Natur ist.
-§ 35. Der Aufenthalt in einem Heim, einem Spital oder einer an- b. Heim- und
-dern Anstalt und die behördliche oder vormundschaftliche Unterbrin- Anstaltsgung einer mündigen oder entmündigten Person in Familienpflege insassen;
-Familienbegründen keinen Wohnsitz.
-pfleglinge26
+§ 35.27 Der Aufenthalt in einem Heim, einem Spital oder einer b. Heim- und
+andern Anstalt und die behördliche Unterbringung einer volljährigen Anstaltsinsassen;
+Person in Familienpflege begründen keinen Wohnsitz.
+Familienpfleglinge26
+
 § 36.21 1 Jeder Ehegatte, jede eingetragene Partnerin und jeder c. Ehegatten,
 eingetragene
 eingetragene Partner hat einen eigenen Wohnsitz.
@@ -496,26 +497,23 @@ gemeinsamem Wohnsitz der Ehegatten oder der Partnerinnen oder
 Partner mit unterschiedlicher Wohnsitzdauer die längere massgebend.
 Lösen sie den gemeinsamen Wohnsitz auf, so wird ihnen die bisherige
 Wohnsitzdauer angerechnet.
-§ 37.12 1 Das unmündige Kind teilt, unabhängig von seinem Auf- d. Unmündige
-enthaltsort, den Wohnsitz der Eltern oder jenes Elternteils, unter des- Kinder26
-sen Gewalt es steht.
+§ 37.27 1 Das minderjährige Kind teilt, unabhängig von seinem d. MinderAufenthaltsort, den Wohnsitz der Eltern oder jenes Elternteils, unter jährige Kinder
+dessen elterlicher Sorge es steht.
 2 Wenn die Eltern keinen gemeinsamen zivilrechtlichen Wohnsitz
 haben, teilt es den Wohnsitz jenes Elternteils, bei dem es wohnt.
 3 Es hat einen eigenen Wohnsitz
-a. am Sitz der Vormundschaftsbehörde, unter deren Vormundschaft
-es steht,
+a. am Sitz der KESB gemäss § 41 des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 20122,
 b. am Ort nach § 34, wenn es erwerbstätig und in der Lage ist, für
 seinen Lebensunterhalt selber aufzukommen,
 c. am letzten Wohnsitz nach den Absätzen 1 und 2, wenn es dauernd
 nicht bei den Eltern oder einem Elternteil wohnt,
 d. an seinem Aufenthaltsort in den übrigen Fällen.
-4 Erhält das unmündige Kind einen eigenen Wohnsitz, so wird ihm
-für die Regelung der Kostenersatzpflicht des Kantons20 die bisherige
-Wohnsitzdauer angerechnet.
+4 Erhält das minderjährige Kind einen eigenen Wohnsitz, so wird
+ihm für die Regelung der Kostenersatzpflicht des Kantons die bisherige Wohnsitzdauer angerechnet.
 § 38.12 1 Der Wohnsitz endet mit dem Wegzug aus der Gemeinde. e. Beendigung26
 2 Ist der Zeitpunkt des Wegzugs zweifelhaft, gilt derjenige der polizeilichen Abmeldung.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 11
 
@@ -523,10 +521,8 @@ Wohnsitzdauer angerechnet.
 
 Sozialhilfegesetz (SHG)
 
-3 Der Eintritt in ein Heim, ein Spital oder eine andere Anstalt
-sowie die behördliche oder vormundschaftliche Unterbringung einer
-mündigen oder entmündigten Person in Familienpflege beendigen
-einen bestehenden Wohnsitz nicht.
+3 Der Eintritt in ein Heim, ein Spital oder eine andere Anstalt sowie
+die behördliche Unterbringung einer volljährigen Person in Familienpflege beendigen einen bestehenden Wohnsitz nicht.27
 
 Aufenthalt
 
@@ -577,6 +573,7 @@ c. Des Kantons20
 wirtschaftlichen Hilfe an Ausländer, die noch nicht zehn Jahre ununterbrochen Wohnsitz im Kanton haben, soweit nicht der Heimatstaat
 ersatzpflichtig ist.
 2 Er ersetzt der Aufenthaltsgemeinde die Kosten der von ihr geleisteten wirtschaftlichen Hilfe, soweit nicht die Wohngemeinde ersatzpflichtig ist oder eine Ersatzpflicht nach Bundesrecht besteht.
+
 12
 
 851.1
@@ -599,7 +596,7 @@ Rechtspersönlichkeit Beiträge an den Bau und Betrieb von Heimen
 für Obdachlose, Verwahrloste und andere Hilfebedürftige.
 2 Ausnahmsweise können Beiträge für andere Einrichtungen geleistet werden, die der Betreuung von Hilfebedürftigen dienen.
 3 Die Beitragsgewährung richtet sich nach § 19 des Gesetzes über
-Invalideneinrichtungen für erwachsene Personen2.22
+Invalideneinrichtungen für erwachsene Personen3.22
 4 Beiträge nach diesem Gesetz sind ausgeschlossen, wenn eine
 andere kantonale Rechtsgrundlage für Beitragsleistungen besteht.
 
@@ -617,7 +614,7 @@ Ausländerbehörde wesentlich sind.
 2 Die Sozialhilfeorgane können andere Tatsachen, die für das ausländerrechtliche Bewilligungsverfahren bedeutsam sein können, der
 zuständigen Ausländerbehörde unaufgefordert melden.
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 13
 
@@ -634,7 +631,7 @@ auf unrechtmässige Erwirkung von Sozialhilfeleistungen besteht. Die
 Gerichte und Notariate sowie die Ombudsstellen und Datenschutzbeauftragten von Kanton und Gemeinden sind unter den gleichen
 Voraussetzungen ermächtigt, den Sozialhilfeorganen von sich aus Mitteilung zu machen.
 2 Die für das Fürsorgewesen zuständige Direktion leitet bei ihr eingegangene Informationen an die Fürsorgebehörde oder an die nach
-Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 19775 zuständige kantonale Amtsstelle
+Art. 29 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 19776 zuständige kantonale Amtsstelle
 weiter.
 3 Vorbehalten bleiben bundesrechtliche Schweigepflichten.
 
@@ -702,9 +699,9 @@ sen oder in anderer Weise Leistungen nach diesem Gesetz unrechtmässig erwirkt, 
 den Statthalterämtern.16
 
 I. Schlussbestimmungen18
-§ 49. Die nachstehenden Gesetze werden wie folgt geändert: . . .9 Änderung bisherigen Rechts
+§ 49. Die nachstehenden Gesetze werden wie folgt geändert: . . .10 Änderung bisherigen Rechts
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 15
 
@@ -755,7 +752,7 @@ die Aufwendungen des dem Inkrafttreten dieses Gesetzes vorangegangenen Rechnungs
 Inkrafttreten
 
 § 55. 1 Dieses Gesetz untersteht der Volksabstimmung.
-2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens8.
+2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens9.
 3 Auf den gleichen Zeitpunkt wird das Gesetz über die Armenfürsorge vom 23. Oktober 1927 aufgehoben.
 
 16
@@ -771,17 +768,16 @@ vor Inkrafttreten dieser Bestimmungen ereignet haben.
 1
 
 OS 48, 197.
-LS 855.2.
-3 SR 101.
-4 SR 210.
-5 SR 851.1.
-6 SR 0.142.112.681.
-7 SR 0.632.31.
-8 In Kraft seit 1. Januar 1982 (OS 48, 264).
-9 Text siehe OS 48, 204.
-10 Vgl. auch Art. 6–9 des Zuständigkeitsgesetzes (SR 851.1).
-11 Fassung gemäss Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
-seit 1. Januar 1991 (OS 51, 350).
+LS 232.3.
+3 LS 855.2.
+4 SR 101.
+5 SR 210.
+6 SR 851.1.
+7 SR 0.142.112.681.
+8 SR 0.632.31.
+9 In Kraft seit 1. Januar 1982 (OS 48, 264).
+10 Text siehe OS 48, 204.
+11 Vgl. auch Art. 6–9 des Zuständigkeitsgesetzes (SR 851.1).
 12 Fassung gemäss Gesetz vom 4. Dezember 1994 (OS 53, 43). In Kraft seit
 1. Februar 1995 (OS 53, 45).
 13 Fassung gemäss Änderung des Verwaltungsrechtspflegegesetzes vom 8. Juni
@@ -804,7 +800,7 @@ seit 1. Januar 2008.
 Kraft seit 1. Januar 2008.
 2
 
-1. 1. 12 - 75
+1. 1. 13 - 79
 
 17
 
@@ -824,5 +820,7 @@ seit 1. Januar 2012.
 1. Januar 2012.
 26 Formale Anpassung der Marginalien gemäss G vom 12. Juli 2010 (OS 66, 839;
 ABl 2009, 1834). In Kraft seit 1. Januar 2012.
+27 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
+vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 
 18
