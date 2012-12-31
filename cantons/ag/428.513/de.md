@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/4374/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/4375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "pdf"
 ---
@@ -16,12 +16,13 @@ Verordnung
 Jugendlichen mit Behinderungen, die Sonderschulung
 sowie die besonderen Förder- und Stützmassnahmen
 (V Sonderschulung)
-Vom 8. November 2006 (Stand 1. August 2012)
+Vom 8. November 2006 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 9 Abs. 3bis, 15 Abs. 5, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58 Abs. ,
-73 Abs. 1, 3 und 4 sowie 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1) und § 3
-Abs. 3 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006 2),
+gestützt auf die §§ 9 Abs. 3bis, 15 Abs. 5, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58
+Abs. 3, 73 Abs. 1, 3 und 4 sowie 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1)
+und § 3 Abs. 3 des Gesetzes über die Einrichtungen für Menschen mit besonderen
+Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006 2),
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -238,8 +239,8 @@ Die Sonderkindergärten und Sonderschulen übernehmen die notwendigen Transportk
 3
 Notwendige Transportkosten meint die kostengünstigste Variante für Fahrten der
 Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Schule und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der
-Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 45
-Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen für Taxifahrten vergütet. *
+Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer
+45 Rappen (Personenwagen) beziehungsweise 18 Rappen (Motorrad) oder die Auslagen für Taxifahrten vergütet. *
 4
 Können sich die Schule und die gesetzliche Vertretung der Schülerin oder des
 Schülers über die Modalitäten des Transports und den Kostenersatz nicht einigen,
@@ -278,7 +279,7 @@ die Zuweisung in einen Tagessonderkindergarten oder in eine Tagessonderschule.
 2
 Die Schulpflege am zivilrechtlichen Wohnsitz des Kinds oder Jugendlichen entscheidet mit dem Einverständnis der Inhaber der elterlichen Sorge über die Zuweisung in einen stationären Sonderkindergarten oder in eine stationäre Sonderschule.
 Unterbringungen gegen den Willen der Inhaber der elterlichen Sorge erfolgen nach
-den Bestimmungen des Kindsschutzrechts durch die Vormundschaftsbehörden.
+den Bestimmungen des Kindsschutzrechts durch die Kindes- und Erwachsenenschutzbehörde. *
 3
 Bei ausserkantonalen Platzierungen ist die zuweisende Behörde zuständig für das
 rechtzeitige Einholen der erforderlichen Bewilligung des Departements Bildung,
@@ -424,7 +425,7 @@ und endet in der Regel spätestens mit dem Austritt aus der Volksschule. *
 Behinderungsspezifische Beratung und Begleitung
 Behinderungsspezifische Beratung und Begleitung für Kinder und Jugendliche mit
 einer gesundheitlichen oder körperlichen Beeinträchtigung, einer sensorischen Beeinträchtigung oder einer tiefgreifenden Entwicklungsstörung gemäss § 2a lit. b
-Ziff. –3 umfasst *
+Ziff. 1–3 umfasst *
 a)
 Abklärungen und Kontrollen,
 b)
@@ -538,9 +539,13 @@ Transportkosten
 Beim Sprachheilunterricht werden die notwendigen Transportkosten im Sinne von
 § 53 Abs. 4 lit. c des Schulgesetzes von den Gemeinden ab dem Kindergarten übernommen.
 1bis
-Bei heilpädagogischer Früherziehung, die in den Räumlichkeiten des Früherziehungsdiensts durchgeführt wird, werden den Eltern die notwendigen Transportkosten vom Departement Bildung, Kultur und Sport vergütet. Die Modalitäten des
-Transports und der Kostenersatz werden vom Früherziehungsdienst festgelegt.
-Kommt keine Einigung zustande, erlässt das Departement eine Verfügung. *
+Bei heilpädagogischer Früherziehung sowie bei Logopädie für Säuglinge und
+Kleinkinder, die in den Räumlichkeiten des Früherziehungsdiensts beziehungsweise
+der Durchführungsstelle von Logopädie für Säuglinge und Kleinkinder stattfinden,
+werden den Eltern die notwendigen Transportkosten vom Departement Bildung,
+Kultur und Sport vergütet. Die Modalitäten des Transports und der Kostenersatz
+werden vom Früherziehungsdienst beziehungsweise von der Durchführungsstelle
+festgelegt. Kommt keine Einigung zustande, erlässt das Departement eine Verfügung. *
 2
 Bei den übrigen besonderen Förder- und Stützmassnahmen tragen die Eltern allfällige Transportkosten.
 
@@ -552,9 +557,9 @@ Bei den übrigen besonderen Förder- und Stützmassnahmen tragen die Eltern allf
 Nachweis des genügenden Unterrichts
 1
 Bei privater Schulung schulpflichtiger Kinder und Jugendlicher mit Behinderungen
-im Sinne von § 2a wird der Nachweis des genügenden Unterrichts gemäss § 58 Abs.
-3 des Schulgesetzes von den Eltern gegenüber der zuständigen Schulpflege erbracht,
-wenn *
+im Sinne von § 2a wird der Nachweis des genügenden Unterrichts gemäss § 58
+Abs. 3 des Schulgesetzes von den Eltern gegenüber der zuständigen Schulpflege
+erbracht, wenn *
 a)
 die Bildungsziele behinderungsspezifisch jenen der Sonderschulen entsprechen,
 b)
@@ -1009,24 +1014,34 @@ AGS 2011/3-22
 Beschluss
 27.04.2011
 27.04.2011
+30.05.2012
+27.06.2012
 
 16
 
 Inkrafttreten
 01.08.2011
 01.08.2011
+01.01.2013
+01.01.2013
 
 Element
 § 38 Abs. 4
 § 45
+§ 16 Abs. 2
+§ 36 Abs. 1bis
 
 Änderung
 geändert
 aufgehoben
+geändert
+geändert
 
 AGS Fundstelle
 AGS 2011/3-22
 AGS 2011/3-22
+AGS 2012/6-7
+AGS 2012/7-16
 
 428.513
 
@@ -1068,6 +1083,7 @@ Element
 § 15 Abs. 1, lit. b)
 § 15 Abs. 1, lit. c)
 § 15 Abs. 2
+§ 16 Abs. 2
 § 16 Abs. 3
 § 17
 § 17 Abs. 1
@@ -1091,9 +1107,8 @@ Element
 § 33 Abs. 2
 § 33 Abs. 2bis
 § 36 Abs. 1bis
+§ 36 Abs. 1bis
 § 37 Abs. 1
-§ 37 Abs. 1, lit. e)
-§ 38 Abs. 2, lit. c)
 
 Beschluss
 27.04.2011
@@ -1132,6 +1147,7 @@ Beschluss
 27.04.2011
 27.04.2011
 27.04.2011
+30.05.2012
 07.11.2007
 07.11.2007
 27.04.2011
@@ -1155,8 +1171,7 @@ Beschluss
 27.04.2011
 27.04.2011
 07.11.2007
-27.04.2011
-27.04.2011
+27.06.2012
 27.04.2011
 
 Inkrafttreten
@@ -1196,6 +1211,7 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.01.2013
 01.01.2008
 01.01.2008
 01.08.2011
@@ -1219,8 +1235,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.01.2008
-01.08.2011
-01.08.2011
+01.01.2013
 01.08.2011
 
 Änderung
@@ -1261,6 +1276,7 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
 totalrevidiert
 geändert
 aufgehoben
@@ -1285,7 +1301,6 @@ eingefügt
 eingefügt
 geändert
 geändert
-geändert
 
 AGS Fundstelle
 AGS 2011/3-22
@@ -1324,6 +1339,7 @@ AGS 2007 S. 475
 AGS 2011/3-22
 AGS 2011/3-22
 AGS 2011/3-22
+AGS 2012/6-7
 AGS 2007 S. 475
 AGS 2007 S. 475
 AGS 2011/3-22
@@ -1347,14 +1363,15 @@ AGS 2007 S. 29
 AGS 2011/3-22
 AGS 2011/3-22
 AGS 2007 S. 475
-AGS 2011/3-22
-AGS 2011/3-22
+AGS 2012/7-16
 AGS 2011/3-22
 
 17
 
 428.513
 Element
+§ 37 Abs. 1, lit. e)
+§ 38 Abs. 2, lit. c)
 § 38 Abs. 4
 § 45
 
@@ -1363,15 +1380,23 @@ Element
 Beschluss
 27.04.2011
 27.04.2011
+27.04.2011
+27.04.2011
 
 Inkrafttreten
+01.08.2011
+01.08.2011
 01.08.2011
 01.08.2011
 
 Änderung
 geändert
+geändert
+geändert
 aufgehoben
 
 AGS Fundstelle
+AGS 2011/3-22
+AGS 2011/3-22
 AGS 2011/3-22
 AGS 2011/3-22
