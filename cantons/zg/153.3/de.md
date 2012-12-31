@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2012-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/974/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1121/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Delegationsverordnung
 
-Vom 23. November 1999 (Stand 1. Juli 2012)
+Vom 23. November 1999 (Stand 1. Januar 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -80,13 +80,13 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - a) Beistandspflicht gegenüber den Gemeinden (§ 35 GG, BGS 171.1);
 - b) \* Erlass von Vorschriften über die Jagdprüfung, Abschluss von Vereinbarungen mit anderen Kantonen über die gegenseitige Anerkennung der Jagdprüfungen und Anordnungen von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten (§ 6 Abs. 1 und 2 sowie § 26 des Jagdgesetzes vom 25. Oktober 1999, BGS 932.1);
 - c) \* Beschluss über die Unterschutzstellung von nicht kantonseigenen Denkmälern, deren Änderung oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die Restaurierung; Diese Zuständigkeit betrifft nur Denkmäler, bei denen der mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den Betrag von Fr. 200'000.– nicht übersteigen wird und die Standortgemeinde damit einverstanden ist (§§ 10 Abs. 1 Bst. a, b und d, 25 Abs. 1 des Denkmalschutzgesetzes vom 26. April 1990, BGS 423.11);
-- d) \* Genehmigung von freihändigen Verkäufen von Grundstücken Bevormundeter gemäss Art. 404 Abs. 3 ZGB sowie Zustimmung zu den Geschäften gemäss Art. 422 ZGB, sofern diese vorbehaltlos erfolgen kann. Erwägt die Direktion, ein Geschäft ganz oder teilweise nicht zu genehmigen oder die Genehmigung unter Auflagen zu erteilen, entscheidet der Regierungsrat (§ 1 Abs. 2 und 45 Abs. 3 der Verordnung über das Vormundschaftswesen vom 20. November 1943, BGS 213.2);
-- e) \* Veröffentlichung der Bevormundung oder Verzicht auf deren Veröffentlichung (§ 29 der Verordnung über das Vormundschaftswesen vom 20. November 1943, BGS 213.2);
-- f) \* Ablehnung oder Anfechtung der Wahl des Vormundes, Beirates oder Beistandes (Art. 388 Abs. 3 ZGB);
+- d) \* …
+- e) \* …
+- f) \* …
 - g) \* Kantonsbeiträge an bauliche Massnahmen zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt (§ 28 Bst. d des Einführungsgesetzes zum Bundesgesetz über den Wald vom 17. Dezember 1998, BGS 931.1);
 - h) \* Kantonsbeiträge an den Neubau oder den wesentlichen Ausbau von Waldstrassen, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt (§ 28 Bst. e des Einführungsgesetzes zum Bundesgesetz über den Wald vom 17. Dezember 1998, BGS 931.1);
 - i) \* Kantonsbeiträge an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen und an Selbsthilfemassnahmen der Wald- und der Holzwirtschaft, sofern der Kantonsbeitrag den Betrag von Fr. 200'000.– nicht übersteigt (§ 28 Bst. f des Einführungsgesetzes zum Bundesgesetz über den Wald vom 17. Dezember 1998, BGS 931.1);
-- k) \* Bewilligung der unentgeltlichen Rechtspflege und des unentgeltlichen Rechtsbeistandes in Vormundschaftsfällen sowie des unentgeltlichen Rechtsbeistandes in Kindesschutzfällen, sofern diese vorbehaltlos erfolgen kann (§ 27 Abs. 1 VRG, BGS 162.1). Andernfalls entscheidet der Regierungsrat;
+- k) \* …
 - l) \* …
 - m) \* Beschränkung der Zahl der Jagdpatente (§ 7 Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 25. Oktober 1990, BGS 932.1);
 - n) \* Jagdzeitanpassungen zur Regulierung von Überbeständen (§ 13 Abs. 2 Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 25. Oktober 1990, BGS 932.1);
@@ -96,6 +96,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - r) \* Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen sowie das Haager Erwachsenenschutzübereinkommen und als Vollzugsbehörde für Rückführungen bei Kindesentführungen (Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführungen und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember 2007 [BG-KKE]; SR 211.222.32);
 - s) \* Beiträge an die ausgewiesenen Aufwändungen von Institutionen, die sich der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über den Vogelschutz widmen, sofern die Beiträge im Einzelfall Fr. 10'000.– und insgesamt pro Jahr Fr. 200'000.– nicht übersteigen (§ 18 Jagdgesetz vom 25. Okt. 1990; BGS 932.1);
 - t) \* Bewilligungen von gemeindlichen Einbürgerungsreglementen (§ 15 Abs. 2 Bürgerrechtsgesetz vom 3. Sept. 1992; BGS 121.3), sofern diese vorbehaltlos erfolgen können.
+- u) \* Entscheid über den Antrag zur Sperrung der Veröffentlichung von Personenangaben im Internet gemäss § 149a Abs. 2 EG ZGB[^5] und Vollzug der Sperrung.
 
 ###### § 5 Direktion für Bildung und Kultur
 
@@ -117,7 +118,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - a) Anpassung der Mutterschaftsbeiträge an die Preisentwicklung (§ 8 des Gesetzes über die Ausrichtung kantonaler Mutterschaftsbeiträge vom 1. September 1988, BGS 826.25);
 - b) \* Änderung von Normalarbeitsverträgen Landwirtschaft und Privathaushalt (§ 5 Abs. 2 Bst. d EG OR; BGS 216.1 und § 2 Abs. 1 Bst. e EG Landwirtschaft; BGS 921.1);
 - c) \* Erlass und Änderung der Schulreglemente der Berufsfachschulen, Höheren Fachschulen und Fachhochschulinstitute (§ 2 Abs. 1 Bst. f EG zu den BG über die Berufsbildung und die Fachhochschulen vom 30. August 2001; BGS 413.11);
-- d) … [^5]
+- d) … [^6]
 - e) \* Genehmigung von Budget und Rechnung des Vereins für Arbeitsmarktmassnahmen (§ 6 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 29. August 1996, BGS 845.5);
 - f) \* Organisation der Kontroll- und Beratungsdienste im Bereich Landwirtschaft inkl. Qualitätsmanagement (§ 19 EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);
 - g) \* Genehmigung der Rechnung der Zuger Techniker- und Informatikschule (§ 2 Abs. 1 Bst. f EG zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August 2001, BGS 413.11);
@@ -186,7 +187,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - b) Unterstellung nicht öffentlicher Vorführungen in Vereinen, Klubs und anderen geschlossenen Gesellschaften unter die Vorschriften über die Vorführung von Filmen (§ 13 Abs. 3 des Filmgesetzes vom 6. Juli 1972, BGS 422.1);
 - c) \* …
 - d) \* …
-- e) ...[^6]
+- e) ...[^7]
 - f) \* …
 - g) \* Aufsicht über den zugerischen Winkelriedfonds (§ 8 der Verordnung über den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
 - h) \* Wahl der Verwaltungskommission des zugerischen Winkelriedfonds (§ 9 Abs. 1 der Verordnung über den zugerischen Winkelriedfonds vom 6. Dezember 1993, BGS 521.811);
@@ -255,11 +256,11 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>1</sup> Die Staatskanzlei führt eine Sammlung der wichtigsten direktionsübergreifenden Regierungsratsbeschlüsse. Sie stellt diese Sammlung allen Direktionen zu und aktualisiert sie.
 
-###### § 14 Änderung bisherigen Rechts[^7]
+###### § 14 Änderung bisherigen Rechts[^8]
 
 ###### § 15 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Zuteilung der verwaltungsrechtlichen Befugnisse der bisherigen Polizeidirektion vom 4. Dezember 1940 wird aufgehoben[^8].
+<sup>1</sup> Die Verordnung über die Zuteilung der verwaltungsrechtlichen Befugnisse der bisherigen Polizeidirektion vom 4. Dezember 1940 wird aufgehoben[^9].
 
 ###### § 16 Übergangsbestimmung
 
@@ -494,6 +495,11 @@ GS 26, 471
 | 24.01.2012 | 01.03.2012 | § 18 | Titel geändert | GS 31, 395 |
 | 19.06.2012 | 01.07.2012 | § 7 Abs. 1, a) | aufgehoben | GS 31, 539 |
 | 19.06.2012 | 01.07.2012 | § 7 Abs. 1, c) | geändert | GS 31, 539 |
+| 27.11.2012 | 01.01.2013 | § 4 Abs. 1, d) | aufgehoben | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 4 Abs. 1, e) | aufgehoben | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 4 Abs. 1, f) | aufgehoben | GS 31, 687 |
+| 27.11.2012 | 01.01.2013 | § 4 Abs. 1, k) | aufgehoben | GS 31, 687 |
+| 18.12.2012 | 01.01.2013 | § 4 Abs. 1, u) | eingefügt | GS 31, 719 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -543,9 +549,12 @@ GS 26, 471
 | § 4 Abs. 1, d) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
 | § 4 Abs. 1, d) | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293 |
 | § 4 Abs. 1, d) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
+| § 4 Abs. 1, d) | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
 | § 4 Abs. 1, e) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
+| § 4 Abs. 1, e) | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
 | § 4 Abs. 1, f) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
 | § 4 Abs. 1, f) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
+| § 4 Abs. 1, f) | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
 | § 4 Abs. 1, g) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
 | § 4 Abs. 1, g) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 4 Abs. 1, h) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
@@ -555,6 +564,7 @@ GS 26, 471
 | § 4 Abs. 1, k) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
 | § 4 Abs. 1, k) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 4 Abs. 1, k) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
+| § 4 Abs. 1, k) | 27.11.2012 | 01.01.2013 | aufgehoben | GS 31, 687 |
 | § 4 Abs. 1, l) | 06.01.2004 | 01.01.2004 | eingefügt | GS 28, 7 |
 | § 4 Abs. 1, l) | 22.02.2011 | 01.03.2011 | aufgehoben | GS 31, 57 |
 | § 4 Abs. 1, m) | 06.01.2004 | 01.01.2004 | eingefügt | GS 28, 7 |
@@ -569,6 +579,7 @@ GS 26, 471
 | § 4 Abs. 1, r) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
 | § 4 Abs. 1, s) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
 | § 4 Abs. 1, t) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
+| § 4 Abs. 1, u) | 18.12.2012 | 01.01.2013 | eingefügt | GS 31, 719 |
 | § 5 Abs. 1, b) | 22.02.2011 | 01.03.2011 | aufgehoben | GS 31, 57 |
 | § 5 Abs. 1, c) | 27.05.2008 | 01.06.2008 | aufgehoben | GS 29, 749 |
 | § 5 Abs. 1, d) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
@@ -719,7 +730,8 @@ GS 26, 471
 [^2]: BGS 154.21
 [^3]: BGS 154.211
 [^4]: BGS 721.11
-[^5]: Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
-[^6]: Diese Bestimmung ist im Fachreglement aufgenommen.
-[^7]: Die Änderung ist im betreffenden Erlass aufgenommen und wird hier nicht abgedruckt.
-[^8]: GS 14, 345
+[^5]: GS 10, 21 (BGS 211.1)
+[^6]: Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
+[^7]: Diese Bestimmung ist im Fachreglement aufgenommen.
+[^8]: Die Änderung ist im betreffenden Erlass aufgenommen und wird hier nicht abgedruckt.
+[^9]: GS 14, 345
