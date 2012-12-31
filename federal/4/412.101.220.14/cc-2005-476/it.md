@@ -4,25 +4,30 @@ sr: "412.101.220.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/476"
 title: "Ordinanza della SEFRI del 16 giugno 2005 sulla formazione professionale di base Operatrice socioassistenziale/Operatore socioassistenziale"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/476/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-476-20050701-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/476/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-476-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 412.101.220.14
-Ordinanza
+Ordinanza della SEFRI1
 sulla formazione professionale di base
-Operatrice socioassistenziale/Operatore socioassistenziale1
-del 16 giugno 2005 (Stato 19 luglio 2005)
+Operatrice socioassistenziale/Operatore socioassistenziale2
+del 16 giugno 2005 (Stato 1° gennaio 2013)
 
 Entrata in vigore: 1° luglio 2005
 
-RU 2005 2913
 1
-Questa O non è pubblicata né nella RU, né nella RS. Può essere ottenuta presso l’Ufficio
-federale delle costruzioni e della logistica, Vendita di pubblicazioni federali, 3003 Berna,
-www.bundespublikationen.ch. Il testo viene pubblicato su Internet sotto l’indirizzo
-www.bbt.admin.ch.
+
+2
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013.
+Questa O non è pubblicata né nella RU, né nella RS (RU 2005 2913). Può essere ottenuta
+presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni
+federali, 3003 Berna, www.bundespublikationen.admin.ch. Il testo è pubblicato su
+Internet all’indirizzo www.sbfi.admin.ch
 
 1
 
@@ -30,4 +35,4 @@ www.bbt.admin.ch.
 
 2
 
-Istruzione speciale
+Istruzione professionale
