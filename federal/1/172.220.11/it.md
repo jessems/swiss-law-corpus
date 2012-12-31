@@ -4,8 +4,8 @@ sr: "172.220.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/124"
 title: "Ordinanza quadro del 20 dicembre 2000 relativa alla legge sul personale federale (Ordinanza quadro LPers)"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20121201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/124/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-124-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla legge sul personale federale
 172.220.11
 
 (Ordinanza quadro LPers)
-del 20 dicembre 2000 (Stato 1° dicembre 2012)
+del 20 dicembre 2000 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 32e capoverso 3 e 37 della legge del 24 marzo 20001 sul personale
@@ -52,7 +52,8 @@ RU 2001 912
 RS 172.220.1
 2
 Nuovo testo giusta il n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico
-della cassa di previdenza della Confederazione (RU 2007 2235).
+della cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007
+2235).
 3
 Data dell’entrata in vigore per le FFS: 1° gen. 2001 (art. 1 cpv. 1 dell’O del 20 dic. 2000 –
 RU 2001 917), l’Amministrazione federale, le unità amministrative decentralizzate,
@@ -124,11 +125,11 @@ sione della Cassa.
 
 Introdotto dal n. 2 dell’all. all’O del 14 set. 2005 sull’IUFFP (RU 2005 4607). Nuovo testo
 giusta il n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della cassa di
-previdenza della Confederazione (RU 2007 2235).
+previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
 Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
-cassa di previdenza della Confederazione (RU 2007 2235).
+cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
 Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
-cassa di previdenza della Confederazione (RU 2007 2235).
+cassa di previdenza della Confederazione, in vigore dal 1° mag. 2007 (RU 2007 2235).
 Introdotto dal n. 3 dell’all. all’O del 2 mag. 2007 concernente l’organo paritetico della
 cassa di previdenza della Confederazione (RU 2007 2235). Nuovo testo giusta il n. I
 dell’O del 19 ago. 2009, in vigore dal 1° gen. 2010 (RU 2009 4289).
@@ -224,7 +225,8 @@ a.11 le Ferrovie federali svizzere (FFS) al Dipartimento federale dell’ambient
 trasporti, dell’energia e delle comunicazioni (DATEC);
 b.
 
-il Consiglio dei PF al Dipartimento federale dell’interno (DFI);
+il Consiglio dei PF al Dipartimento federale dell’economia, della formazione e
+della ricerca12;
 
 c.
 
@@ -247,7 +249,7 @@ personale.
 Consiglio federale fornisce un rapporto all’Assemblea federale nell’ambito
 dell’accordo previsto dall’articolo 5 capoverso 1 LPers. Integra pure nel suo rapporto
 le indicazioni convenute con le commissioni parlamentari di vigilanza concernenti il
-personale dei tribunali della Confederazione e dei Servizi del Parlamento.12
+personale dei tribunali della Confederazione e dei Servizi del Parlamento.13
 
 Art. 5
 
@@ -256,7 +258,7 @@ Personale sottoposto al diritto delle obbligazioni
 
 1 I datori di lavoro possono sottoporre il loro personale ausiliario, i loro stagisti non-
 
-ché i loro lavoratori a domicilio al Codice delle obbligazioni (CO)13.
+ché i loro lavoratori a domicilio al Codice delle obbligazioni (CO)14.
 2 Inoltre, possono sottoporre al CO il personale reclutato e impiegato all’estero, per
 
 quanto la legislazione vigente nel luogo di impiego lo permetta. Il contratto di lavoro
@@ -265,27 +267,24 @@ designa il diritto applicabile.
 
 sociale e di diritto del lavoro per il personale sottoposto al CO. Ne sono esclusi i
 quadri superiori. Il Consiglio dei PF disciplina gli standard minimi nelle sue disposizioni di esecuzione conformemente all’articolo 2 capoversi 2 e 3. Il rendiconto è
-disciplinato nell’articolo 4.14
-3bis Le FFS possono sottoporre in particolare il personale seguente al CO:15
+disciplinato nell’articolo 4.15
+3bis Le FFS possono sottoporre in particolare il personale seguente al CO:16
 
 11
 12
+
 13
 14
 15
+16
 
 4
 
-a.
-
-i quadri superiori;
-
-b.
-
-i quadri di livello alto;
-
 Nuovo testo giusta il n. 1 dell’all. all’O del 24 ott. 2012 sull’organizzazione della Posta
 Svizzera, in vigore dal 1° dic. 2012 (RU 2012 6089).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2013.
 Nuovo testo giusta il n. 2 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
 personale del Tribunale penale federale, in vigore dal 1° nov. 2003 (RU 2003 3669).
 RS 220
@@ -298,6 +297,14 @@ Ordinanza quadro
 
 172.220.11
 
+a.
+
+i quadri superiori;
+
+b.
+
+i quadri di livello alto;
+
 c.
 
 i quadri di livello medio, per quanto giustificato dall’incidenza sul risultato
@@ -306,13 +313,13 @@ finanziario, dalla responsabilità gestionale e dalla responsabilità specialist
 d.
 
 le persone che devono soddisfare requisiti speciali, segnatamente nel campo
-dell’informatica e in settori chiave.16
+dell’informatica e in settori chiave.17
 
 3ter La Posta e le FFS disciplinano le condizioni di assunzione di tale personale
 
 tenendo conto del mercato del lavoro. Coinvolgono le associazioni del personale che
 rappresentano gli impiegati di cui al capoverso 3bis lettere b, c e d nell’elaborazione
-delle condizioni di assunzione di tali categorie di personale.17
+delle condizioni di assunzione di tali categorie di personale.18
 4 Il rendiconto concernente i quadri superiori impiegati dalla Confederazione e dalle
 sue imprese secondo il CO è trasmesso per il tramite del DFF/DATEC al Consiglio
 federale all’attenzione della Delegazione delle finanze delle Camere federali.
@@ -335,7 +342,7 @@ b.
 agli impiegati che lavorano in progetti d’insegnamento e di ricerca né a
 persone che collaborano a progetti finanziati da terzi;
 
-c.18 ai militari del distaccamento d’esplorazione dell’esercito; il rapporto di lavoro
+c.19 ai militari del distaccamento d’esplorazione dell’esercito; il rapporto di lavoro
 di durata determinata può essere prorogato fino ad un massimo di dieci anni.
 2 I datori di lavoro tengono un elenco dei rapporti di lavoro secondo il capoverso 1.
 
@@ -349,9 +356,9 @@ Stipendio
 terminato la formazione professionale ammonta almeno a 38 000 franchi all’anno.
 2 I datori di lavoro possono ridurre questo ammontare come segue:
 
-16
 17
 18
+19
 
 a.
 
@@ -377,13 +384,13 @@ Personale federale
 Tempo di lavoro e vacanze
 (art. 17 LPers)
 
-1 Il tempo di lavoro massimo è retto dalla legge dell’8 ottobre 197119 sulla durata del
+1 Il tempo di lavoro massimo è retto dalla legge dell’8 ottobre 197120 sulla durata del
 
-lavoro e dagli articoli 9 e seguenti della legge del 13 marzo 196420 sul lavoro nonché
-dagli articoli 22 e seguenti della relativa ordinanza 1 del 10 maggio 200021.
-2 La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO22.
+lavoro e dagli articoli 9 e seguenti della legge del 13 marzo 196421 sul lavoro nonché
+dagli articoli 22 e seguenti della relativa ordinanza 1 del 10 maggio 200022.
+2 La durata minima delle vacanze è disciplinata dagli articoli 329 e seguenti del CO23.
 
-Art. 923
+Art. 924
 
 Congedo di maternità
 (art. 17 cpv. 2 LPers)
@@ -400,16 +407,16 @@ b.
 
 almeno quattro mesi se ha al suo attivo più di un anno di servizio.
 
-2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195224 sulle
+2 Sono fatte salve le disposizioni della legge federale del 25 settembre 195225 sulle
 
 indennità di perdita di guadagno o delle leggi cantonali.
-Art. 1025
+Art. 1026
 
 Assegni familiari e prestazioni integrative
 
 1 Il datore di lavoro versa all’impiegato l’assegno familiare previsto dalla legge del
 
-24 marzo 200626 sugli assegni familiari (LAFam).
+24 marzo 200627 sugli assegni familiari (LAFam).
 2 Se l’assegno familiare è inferiore agli importi di cui al capoverso 3, il datore di
 
 lavoro versa all’impiegato prestazioni integrative conformemente alle disposizioni
@@ -434,14 +441,15 @@ sedicesimo anno d’età e segue una formazione.
 4 Il diritto alle prestazioni integrative cessa con l’estinzione del diritto all’assegno
 
 familiare.
-19
 20
 21
 22
 23
 24
+
 25
 26
+27
 
 6
 
@@ -450,10 +458,11 @@ RS 822.11
 RS 822.111
 RS 220
 Nuovo testo giusta il n. I 1 dell’O del 10 giu. 2005 concernente l’introduzione
-dell’indennità di maternità nella legislazione sul personale federale (RU 2005 2479).
+dell’indennità di maternità nella legislazione sul personale federale, in vigore dal
+1° lug. 2005 (RU 2005 2479).
 RS 834.1
 Nuovo testo giusta il n. 1 dell’all. all’O del 31 ott. 2007 sugli assegni familiari, in vigore
-dal 1° gen. 2009 (RU 2008 145).
+dal 1° gen. 2009, in vigore dal 1° gen. 2009 (RU 2008 145).
 RS 836.2
 
 Ordinanza quadro
