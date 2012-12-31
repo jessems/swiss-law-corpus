@@ -1,133 +1,98 @@
 ---
 jurisdiction: "NW"
 number: "271.5"
-title: "Einführungsverordnung zum internationalen Übereinkommen über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen"
+title: "Einführungsgesetz zum Übereinkommen über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen"
 lang: "de"
-version: "1992-09-23"
-source: "https://www.lexfind.ch/tolv/66751/de"
+version: "2013-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/271.5/versions/577/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12984"
-format: "pdf"
+format: "lexwork"
 ---
 
-271.5 Einführungsverordnung zum internationalen Übereinkommen über die
-gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivilund Handelssachen (EV zum Lugano-Übereinkommen)
-vom 23. September 1992 1
-Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung der Artikel 32, 37 und 40 des internationalen
-Übereinkommens vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher
-Entscheidungen in Zivil- und Handelssachen (Lugano-Überein-kommen) 2 ,
+271.5
+
+Einführungsgesetz<br>zum Übereinkommen über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen
+
+(EG Lugano-Übereinkommen, EG LugÜ)
+
+vom 26.09.2012 (Stand 01.01.2013)
+
+Der Landrat von Nidwalden,
+
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung der Artikel 39 und 43 des internationalen Übereinkommens vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen, LugÜ)[^1],
+
 beschliesst:
-§ 1
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Diese Verordnung regelt das Verfahren der Vollstreckung gerichtlicher Entscheide in Zivil- und Handelssachen, die in
-einem Vertragsstaat des Lugano-Übereinkommens gefällt wurden.
-§ 2
+<sup>1</sup> Dieses Gesetz regelt das Verfahren der Vollstreckung gerichtlicher Entscheide in Zivil- und Handelssachen, die in einem Vertragsstaat des Lugano-Übereinkommens gefällt wurden.
 
-Zuständigkeit
-1. Einzelrichter für Schuldbetreibung und Konkurs
+###### Art. 2 Zuständigkeit 1. Kantonsgericht
 
-Der Einzelrichter für Schuldbetreibung und Konkurs ist zuständig für:
-1.
+<sup>1</sup> Das Kantonsgericht als Einzelgericht ist zuständig für:
 
-Feststellung der Vollstreckbarkeit von Entscheiden, die zu einer Geldleistung verpflichten (Art. 32 Abs. 1 Buchstabe
-a) des Lugano-Übereinkommens);
+- 1. die Feststellung der Vollstreckbarkeit von Entscheiden (Art. 39 Ziff. 1 LugÜ[^2]);
+- 2. die Anordnung von Sicherungsmassnahmen (Art. 47 LugÜ[^3]).
 
-2.
+###### Art. 3 2. Obergericht
 
-Feststellung der Vollstreckbarkeit von Entscheiden, die nicht auf Zahlung eines Geldbetrages lauten (Art. 32 Abs. 1
-Buchstabe b) des Lugano-Übereinkommens);
+<sup>1</sup> Das Obergericht ist zuständig für die Beurteilung von Beschwerden gegen Feststellungsentscheide gemäss Art. 2 Ziff. 1 (Art. 43 LugÜ[^4]).
 
-3.
+###### Art. 4 Verfahren 1. Beschwerdefrist
 
-Anordnung von Sicherungsmassnahmen (Art. 39 des Lugano-Übereinkommens).
+<sup>1</sup> Entscheide gemäss Art. 2 Ziff. 1 sind binnen eines Monats nach erfolgter Zustellung einzureichen. Hat die Beschwerdeführerin oder der Beschwerdeführer ihren beziehungsweise seinen Wohnsitz im Ausland, ist die Beschwerde binnen zweier Monate einzureichen (Art. 43 Ziff. 2 und 5 LugÜ[^5]).
 
-§ 3
+###### Art. 5 2. Inhalt der Rechtsschriften
 
-2. Schuldbetreibungs- und Konkursabteilung des
-Obergerichtes
+<sup>1</sup> Der Antrag betreffend die Feststellung der Vollstreckbarkeit eines Entscheides hat zu enthalten:
 
-Die Schuldbetreibungs- und Konkursabteilung des Obergerichts ist zuständig für die Beurteilung von Beschwerden
-gegen Feststellungsurteile gemäss § 2 Ziff. 1 und 2 (Art. 37 und 40 des Lugano-Übereinkommens).
-§ 4
+- 1. die genaue Bezeichnung der Parteien und ihrer Vertretung;
+- 2. die Anträge, die so abgefasst werden sollen, dass sie bei Gutheissung in das Entscheiddispositiv übernommen werden können;
+- 3. die chronologisch angeführten Tatsachen in fortlaufender Nummerierung;
+- 4. die genaue Angabe der Beweismittel für jede Tatsache;
+- 5. den kurzen Hinweis auf die einschlägigen Bestimmungen des Lugano-Übereinkommens;
+- 6. die systematische und nummerierte Zusammenfassung aller eigenen Beweismittel, insbesondere der Urkunden gemäss Art. 53 und 54 LugÜ[^6];
+- 7. das Datum und die Unterschrift der antragstellenden Partei oder ihrer Vertretung.
 
-Verfahren
-1. Beschwerdefrist
+<sup>2</sup> Für die Einreichung von Beschwerden ist Abs. 1 sinngemäss anwendbar.
 
-Gegen ein Urteil gemäss § 2 Ziff. 1 und 2 ist innerhalb eines Monats nach erfolgter Zustellung beim Präsidenten der
-Schuldbetreibungs- und Konkursabteilung des Obergerichts Beschwerde einzureichen; hat der Beschwerdeführer seinen
-Wohnsitz im Ausland, ist die Beschwerde innerhalb von zwei Monaten einzureichen (Art. 36 und Art. 40 des LuganoÜbereinkommens).
-§ 5
-1
+###### Art. 6 Ergänzende Bestimmungen
 
-2. Inhalt der Rechtsschriften
-Der Antrag betreffend die Feststellung der Vollstreckbarkeit eines Entscheides hat zu enthalten:
+<sup>1</sup> Das Verfahren vor den richterlichen Behörden richtet sich im Übrigen nach dem Gerichtsgesetz[^7], dem Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs[^8], der Schweizerischen Zivilprozessordnung[^9] und dem Prozesskostengesetz[^10].
 
-1.
+###### Art. 7 Aufhebung bisherigen Rechts
 
-die genaue Bezeichnung der Parteien und ihrer Vertreter;
+<sup>1</sup> Die Einführungsverordnung vom 23. September 1992 zum internationalen Übereinkommen über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen (Einführungsverordnung zum Lugano-Übereinkommen)[^11] wird aufgehoben.
 
-2.
+###### Art. 8 Inkrafttreten
 
-die Anträge, die so abgefasst werden sollen, dass sie bei Gutheis-sung in das Urteilsdispositiv übernommen
-werden können;
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-3.
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^12].
 
-die chronologisch angeführten Tatsachen in fortlaufender Numerierung;
+A 2012, 1464, 1915
 
-4.
+# Änderungstabelle - Nach Beschluss
 
-die genaue Angabe der Beweismittel für jede Tatsache;
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.09.2012 | 01.01.2013 | Erlass | Erstfassung | A 2012, 1464, 1915 |
 
-5.
+# Änderungstabelle - Nach Artikel
 
-den kurzen Hinweis auf die einschlägigen Bestimmungen des Lugano-Übereinkommens;
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.09.2012 | 01.01.2013 | Erstfassung | A 2012, 1464, 1915 |
 
-6.
-
-die systematische und numerierte Zusammenfassung aller eigenen Beweismittel, insbesondere der Urkunden
-gemäss Art. 46 und 47 des Lugano-Übereinkommens;
-
-7.
-
-das Datum und die Unterschrift des Antragstellers oder seines Vertreters.
-2
-
-§ 6
-
-Für die Einreichung von Beschwerden ist Abs. 1 sinngemäss anwendbar.
-3. Sicherungsmassnahmen
-
-Stellt der Gläubiger während der Beschwerdefrist (Art. 36 des Lugano-Übereinkommens) ein Gesuch betreffend die
-Anordnung von Sicherungsmassnahmen gemäss Art. 39 des Lugano-Übereinkommens, hat der Einzelrichter für
-Schuldbetreibung und Konkurs Massnahmen betreffend die Sicherung des Vermögens des Schuldners anzuordnen; das
-Verfahren richtet sich sinngemäss nach den Paragraphen 192 und 196 - 200 der Zivilprozessordnung 3 .
-§ 7
-
-4. Ergänzende Bestimmungen
-
-Das Verfahren vor dem Einzelrichter für Schuldbetreibung und Konkurs sowie vor der Schuldbetreibungs- und
-Konkursabteilung des Obergerichts richtet sich im übrigen sinngemäss nach dem Gerichtsgesetz 4 , der
-Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs 5 , der Zivilprozessordnung sowie der
-Prozesskostenverordnung 6 .
-§ 8
-
-Rechtsöffnungsverfahren
-
-Wird der Antrag betreffend die Feststellung der Vollstreckbarkeit eines Entscheides im Rahmen des
-Rechtsöffnungsverfahrens nach den Art. 80 und 81 des Bundesgesetzes über Schuldbetreibung und Konkurs 7 gestellt,
-richtet sich das Verfahren nach den Bestimmungen der Einführungsverordnung zum Bundesgesetz über
-Schuldbetreibung und Konkurs.
-§ 9
-
-Rechtskraft
-
-1
-
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
-
-2
-
-Sie tritt gemäss Art. 46 des Organisationsgesetzes 8 in Kraft und ist in die Gesetzessammlung aufzunehmen.
+[^1]: SR 0.275.12
+[^2]: SR 0.275.12
+[^3]: SR 0.275.12
+[^4]: SR 0.275.12
+[^5]: SR 0.275.12
+[^6]: SR 0.275.12
+[^7]: NG 261.1
+[^8]: NG 271.1
+[^9]: SR 272
+[^10]: NG 261.2
+[^11]: A 1992, 1581
+[^12]: In Kraft seit 1. Januar 2013
