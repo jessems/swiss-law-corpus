@@ -1,18 +1,18 @@
 ---
 jurisdiction: "NE"
 number: "901.020"
-title: "Règlement d'application de la loi d'exécution de la loi fédér ale sur la politique régionale"
+title: "Règlement d'application de la loi d'exécution de la loi fédérale sur la politique régionale"
 lang: "fr"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/63946/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/63947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12222"
 format: "pdf"
 ---
 
 901.020
-22
-septembre
-2009
+28
+novembre
+2012
 
 Règlement
 d'application de la loi d'exécution de la loi fédérale sur la
@@ -34,8 +34,7 @@ est chargé de l'application de la loi.
 
 Le service de l'économie (ci-après: le service) est l'organe d'exécution du
 département.
-
-2. octroi d'aides
+2. Octroi d'aides
 
 Art. 2 1Le département est compétent pour accorder les aides financières
 découlant de l'application de la loi et représentant des engagements financiers
@@ -44,52 +43,96 @@ inférieurs à 400.000 francs.
 
 Pour des engagements financiers n'excédant pas 100.000 francs, le
 département peut déléguer cette compétence au service.
+Organismes de
+développement
+régional
+
+Art. 3 1L'association
+arcjurassien.ch
+est
+désignée
+organisme
+de
+développement régional pour le volet intercantonal de l'Arc jurassien et le volet
+transfrontalier de l'Arc jurassien.
+2
+
+L'association Conférence des Chefs de Département de l'économie publique
+de Suisse occidentale est désignée organisme de développement régional
+pour le volet intercantonal de Suisse occidentale.
 Procédure
 1. dépôt
 
-Art. 3 1Sous réserve de l'alinéa 2, les demandes d'aides sont déposées
-auprès des organismes de développement régional.
+Art. 4 1Pour le volet cantonal, les demandes d'aides sont déposées auprès
+du service de l'économie.
 2
 
-Les demandes d'aides relevant de domaines d'action qui ne sont pas couverts
-par les mandats de prestations conclus entre l'Etat de Neuchâtel et les
-organismes de développement régional sont déposées auprès du service.
+Pour les autres volets, les demandes d'aides sont déposées auprès de
+l'organisme de développement régional désigné conformément à l'article 3.
+2. Examen
 
-2. examen
-
-Art. 4 1Pour les dossiers visés par l'article 3, alinéa 1, les organismes de
-développement régional examinent les demandes et établissent des préavis.
+Art. 5 1L'examen des demandes et l'établissement de préavis sont effectués
+par le service pour les dossiers visés par l'article 4, alinéa 1, et par les
+organismes de développement régional pour les dossiers visés par l'article 4,
+alinéa 2.
 2
 
-L'examen des demandes et l'établissement de préavis sont effectués par le
-service dans les dossiers visés par l'article 3, alinéa 2.
+Si nécessaire, les communes ou autres entités concernées peuvent être
+consultées.
 
-3. directives
+o
 
-Art. 5 Le département édicte des directives nécessaires.
-
-Taux d'intérêt
-
-Art. 6 L'autorité compétente peut soumettre les prêts à un intérêt.
-
-Entrée en vigueur
-et publication
-
-Art. 7
+FO 2012 N 48
+1)
+RSN 901.02
 
 1
 
-Le présent règlement entre en vigueur le 1er octobre 2009.
+901.020
+3. transmission
+
+Art. 6 L'organisme de développement régional remet les demandes d'aides
+accompagnées de ses préavis au service de l'économie, chargé de les
+transmettre à l'autorité compétente.
+
+4. directives
+
+Art. 7 Le département édicte des directives nécessaires.
+
+Taux d'intérêt
+
+Art. 8 L'autorité compétente peut soumettre les prêts à un intérêt.
+
+Information
+
+Art. 9 Le Conseil d'Etat informe régulièrement les communes et les entités
+qui les représentent de la mise en œuvre de la politique régionale fédérale.
+
+Voies de droit
+
+Art. 10 Les décisions du département ou du service peuvent faire l'objet d'un
+recours par voie hiérarchique.
+
+Abrogation
+
+Art. 11 Le règlement d'application de la loi d'exécution de la loi fédérale sur la
+politique régionale (RALELPR), du 22 septembre 20092), est abrogé.
+
+Entrée en vigueur
+
+Art. 12
+
+1
+
+Le présent règlement entre en vigueur le 1er janvier 2013.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-o
+2)
 
-FO 2009 N 38
-1)
-RSN 901.02
+2
 
-1
+RSN 901.020
