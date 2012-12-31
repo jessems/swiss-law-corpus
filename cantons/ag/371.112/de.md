@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "371.112"
 title: "Verordnung über das Bestattungswesen"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/371.112/versions/461/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/371.112/versions/1706/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1458"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über das Bestattungswesen
 
 (Bestattungsverordnung)
 
-Vom 11.11.2009 (Stand 01.01.2010)
+Vom 11.11.2009 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 19 Abs. 2 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GschG) vom 24. Januar 1991[^1], Art. 32 der Gewässerschutzverordnung (GschV) vom 28. Oktober 1998[^2], Art. 36 der Zivilstandsverordnung (ZStV) vom 28. April 2004[^3], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^4] und § 47 Abs. 2 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^5],
+gestützt auf Art. 19 Abs. 2 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GschG) vom 24. Januar 1991[^1], Art. 32 der Gewässerschutzverordnung (GschV) vom 28. Oktober 1998[^2], Art. 36 der Zivilstandsverordnung (ZStV) vom 28. April 2004[^3], Art. 38 Abs. 2 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz) vom 18. Dezember 1970[^4], § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^5] und § 47 Abs. 2 des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^6], \*
 
 beschliesst:
 
@@ -102,6 +102,42 @@ beschliesst:
 
 <sup>2</sup> Bei Erdbestattungen kann der Gemeinderat auf übereinstimmendes Begehren der nächsten Angehörigen und nach vorgängiger Zustimmung des Amtsarztes eine vorzeitige Exhumierung bewilligen, wenn dieser keine wesentlichen Interessen entgegenstehen und eine anderweitige Bestattung der Leiche gewährleistet ist.
 
+# 4<sup>bis</sup>. Überführung ins Ausland \*
+
+###### § 10a \* Protokoll über die Einsargung und Versiegelung
+
+<sup>1</sup> Für das Ausstellen eines Leichenpasses gemäss § 10c ist das Erstellen eines Protokolls über die Einsargung und Versiegelung (Einsargungs- und Versiegelungsprotokoll) notwendig.
+
+<sup>2</sup> Das Einsargungs- und Versiegelungsprotokoll enthält
+
+- a) die Personalien der verstorbenen Person, namentlich Vorname, Name, Geburtsdatum, Staatsangehörigkeit, Wohnort,
+- b) Ort und Datum des Todes,
+- c) Ursache des Todes,
+- d) Bestimmungsort der Überführung,
+- e) Angaben über den Inhalt des Sarges,
+- f) Angaben über Verschliessen und Versiegeln des Sarges.
+
+###### § 10b \* Zuständigkeit und Inpflichtnahme der Bestatterinnen und Bestatter
+
+<sup>1</sup> Das Einsargungs- und Versiegelungsprotokoll wird von einer Bestatterin oder einem Bestatter erstellt und unterschrieben, die oder der vom Departement Gesundheit und Soziales in Pflicht genommen wurde. Diese sind dafür verantwortlich, dass der Sarg korrekt verschlossen und mit einem Siegel versehen wurde.
+
+<sup>2</sup> In Pflicht genommen werden können Bestatterinnen und Bestatter mit eidgenössischem Fachausweis, die über einen guten Leumund verfügen. Der Leumund ist mittels Straf- und Betreibungsregisterauszug nachzuweisen.
+
+<sup>3</sup> Das Departement Gesundheit und Soziales veröffentlicht eine Liste mit den in Pflicht genommenen Bestatterinnen und Bestattern.
+
+<sup>4</sup> Die Bestatterinnen und Bestatter erheben für das Ausstellen des Einsargungs- und Versiegelungsprotokolls eine Gebühr von Fr. 30.–.
+
+###### § 10c \* Ausstellung von Leichenpässen
+
+<sup>1</sup> Die gemäss Art. 16 Abs. 3 der Verordnung über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland vom 17. Juni 1974[^7] zu bezeichnende Amtsstelle ist das Zivilstandsamt, in dessen Kreis die betroffene Person verstorben ist. Für in der Gemeinde Bergdietikon Verstorbene ist das Zivilstandsamt Wettingen zuständig.
+
+<sup>2</sup> Leichenpässe werden nur für im Kanton Aargau verstorbene Personen ausgestellt. Für Personen mit letztem Wohnsitz im Kanton Aargau, die ausserkantonal in der Schweiz verstorben sind, kann ein Leichenpass ausgestellt werden, wenn eine in Pflicht genommene Bestatterin oder ein in Pflicht genommener Bestatter das Einsargungs- und Versiegelungsprotokoll erstellt; zuständig ist das Zivilstandsamt am letzten Wohnsitz im Kanton Aargau.
+
+<sup>3</sup> Die Gebühr für die Ausstellung eines Leichenpasses beträgt Fr. 30.–. Die Gebühr wird
+
+- a) um 50 Prozent erhöht, wenn das Gesuch als dringend behandelt werden muss,
+- b) um 100 Prozent erhöht, wenn die Dienstleistung einen ausserordentlichen Arbeitsaufwand erfordert.
+
 # 5. Schlussbestimmungen
 
 ###### § 11 Rechtspflege
@@ -131,15 +167,27 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 11.11.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 454 |
+| 14.11.2012 | 01.01.2013 | Ingress | geändert | 2012/7-33 |
+| 14.11.2012 | 01.01.2013 | Titel 4<sup>bis</sup>. | eingefügt | 2012/7-33 |
+| 14.11.2012 | 01.01.2013 | § 10a | eingefügt | 2012/7-33 |
+| 14.11.2012 | 01.01.2013 | § 10b | eingefügt | 2012/7-33 |
+| 14.11.2012 | 01.01.2013 | § 10c | eingefügt | 2012/7-33 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 454 |
+| Ingress | 14.11.2012 | 01.01.2013 | geändert | 2012/7-33 |
+| Titel 4<sup>bis</sup>. | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
+| § 10a | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
+| § 10b | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
+| § 10c | 14.11.2012 | 01.01.2013 | eingefügt | 2012/7-33 |
 
 [^1]: SR 814.20
 [^2]: SR 814.201
 [^3]: SR 211.112.2
-[^4]: SAR 271.200
-[^5]: SAR 301.100
+[^4]: SR 818.101
+[^5]: SAR 271.200
+[^6]: SAR 301.100
+[^7]: SR 818.61
