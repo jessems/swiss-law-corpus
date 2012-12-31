@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20121201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere e
 la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° dicembre 2012)
+del 19 maggio 2010 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -278,8 +278,8 @@ nei settori menzionati all’articolo 2 o modifica quelle esistenti;
 
 b.
 
-dal Consiglio federale su richiesta del Dipartimento federale dell’economia
-(DFE) ogni cinque anni.
+dal Consiglio federale su richiesta del Dipartimento federale dell’economia,
+della formazione e della ricerca (DEFR)29, ogni cinque anni.
 
 Sezione 3: Derrate alimentari
 Art. 4
@@ -311,32 +311,34 @@ il mercato interno.
 
 2 La domanda include:
 
+a.
 25
 26
 27
 28
-
-a.
+29
 
 il nome e l’indirizzo del richiedente e un recapito in Svizzera;
-
-b.
-
-un campione di imballaggio munito dell’etichetta originale o di una sua
-riproduzione in forma stampata o elettronica;
-
 Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e
 i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
 RS 944.021
 Introdotto dal n. I 4 dell’O del 29 giu. 2011 concernente adeguamenti di ordinanze
 nel settore ambientale, in vigore dal 1° ago. 2011 (RU 2011 3379).
 RS 814.318.142.1
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 5
 
 946.513.8
 
 Commercio con l’estero
+
+b.
+
+un campione di imballaggio munito dell’etichetta originale o di una sua
+riproduzione in forma stampata o elettronica;
 
 c.
 
@@ -408,12 +410,12 @@ a prescrizioni tecniche estere
 a.
 
 le disposizioni del diritto in materia di indicazioni di provenienza concernenti la valorizzazione della provenienza svizzera secondo la legge del
-28 agosto 199229 sulla protezione dei marchi;
+28 agosto 199230 sulla protezione dei marchi;
 
 b.
 
 le disposizioni sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli e dei prodotti agricoli trasformati
-secondo l’ordinanza DOP/IGP del 28 maggio 199730.
+secondo l’ordinanza DOP/IGP del 28 maggio 199731.
 
 Art. 7
 
@@ -432,7 +434,7 @@ generale e al suo passaggio in giudicato.
 SECO viene informata in merito.
 5 Per il resto, la procedura di autorizzazione è disciplinata dalla legge federale del
 
-20 dicembre 196831 sulla procedura amministrativa.
+20 dicembre 196832 sulla procedura amministrativa.
 Art. 8
 
 Contenuto delle decisioni di portata generale
@@ -464,9 +466,9 @@ derrate alimentari sono fabbricate in Svizzera.
 generica possibile. Può differire dalla denominazione specifica utilizzata dal diritto
 svizzero per designare la derrata alimentare corrispondente.
 
-29
 30
 31
+32
 
 RS 232.11
 RS 910.12
@@ -514,7 +516,7 @@ tale derrata deve essere conforme alle nuove prescrizioni.
 nente derrate alimentari sono modificate in modo tale da minacciare un interesse
 pubblico di cui all’articolo 4 capoverso 4 lettere a–e LOTC, l’UFSP revoca tale
 decisione.
-Art. 10a32
+Art. 10a33
 
 Esclusione dell’autorizzazione per determinati prodotti agricoli
 
@@ -522,22 +524,22 @@ Ai produttori in Svizzera non è rilasciata un’autorizzazione secondo l’arti
 LOTC per i seguenti prodotti agricoli:
 a.
 
-prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201133 sulle designazioni
+prodotti agricoli e derrate alimentari da essi ottenute, recanti una designazione conformemente all’ordinanza del 25 maggio 201134 sulle designazioni
 «montagna» e «alpe»;
 
 b.
 
-vini sottostanti all’ordinanza del DFI del 23 novembre 200534 sulle bevande
+vini sottostanti all’ordinanza del DFI del 23 novembre 200535 sulle bevande
 alcoliche;
 
 c.
 prodotti e derrate alimentari, recanti una designazione conformemente
-all’ordinanza del 22 settembre 199735 sull’agricoltura biologica.
+all’ordinanza del 22 settembre 199736 sull’agricoltura biologica.
 
-32
 33
 34
 35
+36
 
 8
 
@@ -694,7 +696,7 @@ Art. 17
 
 Aggiornamento dell’articolo 2
 
-Il DFE modifica l’articolo 2 della presente ordinanza in funzione di ulteriori elaborazioni delle ordinanze dipartimentali a cui si fa riferimento.
+Il DEFR modifica l’articolo 2 della presente ordinanza in funzione di ulteriori elaborazioni delle ordinanze dipartimentali a cui si fa riferimento.
 Art. 18
 
 Modifica del diritto vigente
@@ -707,12 +709,13 @@ Disposizioni transitorie
 1 Le indicazioni sulla salute per le derrate alimentari immesse in commercio con-
 
 formemente all’articolo 16a capoverso 1 LOTC sono disciplinate fino al 31 dicembre 2010 secondo le esigenze della legislazione sulle derrate alimentari.
-1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.36
-1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.37
+1bis La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2011.37
+1ter La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2012.38
+1quater La durata di validità del capoverso 1 è prorogata fino al 31 dicembre 2013.39
 2 Fino al 30 giugno 2011 le esigenze in materia di efficienza energetica dei motori
 
 elettrici normalizzati con raccordo alla rete con una potenza nominale tra 0.75 kW e
-375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199838 sull’energia.
+375kW sono disciplinate dagli articoli 7, 10 e 11 e dall’appendice 2.10 dell’ordinanza del 7 dicembre 199840 sull’energia.
 Art. 20
 
 Entrata in vigore
@@ -720,12 +723,14 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° luglio 2010.
 2 L’articolo 2 lettera b numero 11 entra in vigore il 1° gennaio 2012.
 
-36
 37
 38
+39
+40
 
 Introdotto n. III dell’O del 13 ott. 2010, in vigore dal 1° nov. 2010 (RU 2010 4611).
 Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5821).
+Introdotto dal n. II dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6809).
 RS 730.01
 
 11
@@ -738,9 +743,10 @@ Allegato
 (art. 18)
 
 Modifica del diritto vigente
-…39
+Le ordinanze qui appresso sono modificate come segue:
+…41
 
-39
+41
 
 12
 
