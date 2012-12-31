@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.61"
 title: "Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/31011/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/31013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6411"
 format: "pdf"
 ---
@@ -49,7 +49,6 @@ Gerichtsbehörden, Entschädigungen der Mitglieder – B
 
 Art. 2
 1
-
 Die nebenberuflichen Richterinnen und Richter erhalten 190 Franken je
 ganztägige und 125 Franken je halbtägige Sitzung.
 2
@@ -75,16 +74,16 @@ Die nebenberuflichen Richterinnen und Richter haben Anspruch auf die
 gleiche Entschädigung, wenn sie den Präsidenten in seinen Funktionen
 ersetzen.
 Art. 4
-1 Um sich an Sitzungen oder gesetzliche Inspektionen der Friedensgerichte
-
-zu begeben, haben die nebenberuflichen Richterinnen und Richter für die
-Hin- und Rückreise von ihrem Wohnort an den Ort, an welchem die
-Behörde ihren Sitz hat, Anspruch auf eine Reiseentschädigung von 70 Rp.
-je zurückgelegten Kilometer, berechnet nach dem kürzesten
-Verbindungsweg.
+Um sich an Sitzungen oder gesetzlichen Inspektionen der
+Friedensgerichte zu begeben, haben die nebenberuflichen Richterinnen und
+Richter Anspruch auf eine Reiseentschädigung je zurückgelegten
+Kilometer, die gemäss Artikel 126 Abs. 1 des Reglements vom 17.
+Dezember 2002 über das Staatspersonal berechnet wird.
 2 Hingegen werden die Dienstreisen, die im Verlauf von Zivil-, Straf- oder
 Verwaltungsjustizverfahren gemacht werden, gemäss den einschlägigen
 Gerichtskostentarifen entschädigt.
+1
+
 Art. 5
 1 Die nebenberuflichen Richterinnen und Richter haben Anrecht auf eine
 Verpflegungsentschädigung von 23 Franken, wenn sie an einer ganztätigen
@@ -104,7 +103,6 @@ Art. 6
 …
 Art. 7
 1 Die Berufsrichterinnen und Berufsrichter sowie die Mitarbeitenden des
-
 Gerichtswesens haben Anrecht auf Sitzungsgelder nur für Sitzungen, die im
 Gewerbegerichtsverfahren auf den Abend, in den anderen Verfahren nach
 dem Nachtessen angesetzt werden.
@@ -113,15 +111,17 @@ von Artikel 2 dieses Beschlusses entschädigt.
 3 Dieselbe Entschädigung wird für Sitzungen gewährt, die an Samstagen,
 Sonntagen und Feiertagen angesetzt werden.
 Art. 8
-1
-
 Die Entschädigungen für Dienstreisen und Verpflegung der
 Berufsrichterinnen und Berufsrichter sowie die Mitarbeitenden des
 Gerichtswesens bestimmen sich nach dem Gesetz über das Staatspersonal.
+
+1
+
 2…
 3 Hingegen werden die Dienstreisen, die im Verlauf von Zivil-, Straf- oder
 Verwaltungsjustizverfahren gemacht werden, gemäss den einschlägigen
 Gerichtskostentarifen entschädigt.
+
 Art. 8bis
 …
 III. KAPITEL
@@ -163,9 +163,10 @@ Entschädigungen der ständigen und nichtständigen Mitglieder der
 Gerichtsbehörden.
 Art. 11
 1 Der vorliegende Beschluss tritt am 1. Januar 1978 in Kraft.
-2
 
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+2
 
 4

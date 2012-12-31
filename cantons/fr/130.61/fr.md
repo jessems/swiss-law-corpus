@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.61"
 title: "Beschluss betreffend die Festsetzung der Entschädigungen der Mitglieder der Gerichtsbehörden"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/31011/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/31013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6411"
 format: "pdf"
 ---
@@ -48,10 +48,8 @@ Autorités judiciaires, indemnités des membres – A
 
 Art. 2
 1 Les juges non professionnels perçoivent une indemnité de séance de 190
-
 francs par journée et de 125 francs par demi-journée.
 2 Le montant de l’indemnité est calculé sur une journée si la séance dure
-
 cinq heures et plus et sur une demi-journée si la séance dure moins de cinq
 heures.
 3 La participation aux séances fixées le soir dans les affaires relevant de la
@@ -68,9 +66,9 @@ remplacent le président dans ses diverses attributions.
 Art. 4
 1 Les juges non professionnels ont droit, pour se rendre aux séances ou en
 
-inspections légales des justices de paix, à une indemnité de route de 70
-centimes par kilomètre parcouru de leur lieu de domicile au siège de
-l’autorité et retour, sur le trajet le plus direct.
+inspections légales des justices de paix, à une indemnité de route calculée
+conformément à l’article 126 al. 1 du règlement du 17 décembre 2002 du
+personnel de l’Etat.
 2 Toutefois, les déplacements faits en cours de procédures civile, pénale ou
 de juridiction administrative sont indemnisés conformément aux tarifs des
 frais judiciaires en la matière.
@@ -93,7 +91,6 @@ Art. 6
 …
 Art. 7
 1 Les juges professionnels et les collaborateurs et collaboratrices de l’ordre
-
 judiciaire n’ont droit à une indemnité de séance que pour les séances fixées
 le soir dans les affaires relevant de la juridiction des prud’hommes, ou
 fixées après le repas du soir dans les autres cas.
@@ -103,20 +100,19 @@ et 2 de l’article 2 du présent arrêté.
 dimanche et les jours fériés.
 Art. 8
 1 Les indemnités de déplacement et de subsistance des juges professionnels
-
 et des collaborateurs et collaboratrices de l’ordre judiciaire sont calculées
 conformément à la législation sur le personnel de l’Etat.
 2 ...
 3 Toutefois, les déplacements faits en cours de procédures civile, pénale ou
 de juridiction administrative sont indemnisés conformément aux tarifs des
 frais judiciaires en la matière.
+
 Art. 8bis
 …
 CHAPITRE III
 Dispositions communes et finales
 Art. 9
 1 Les indemnités dues en vertu du présent arrêté sont versées aux intéressés
-
 par les greffes des tribunaux et des justices de paix respectifs, qui adressent
 un décompte trimestriel au Service de la justice.
 1bis Les indemnités dues aux membres des commissions de conciliation sont
@@ -128,11 +124,12 @@ Autorités judiciaires, indemnités des membres – A
 
 130.61
 
-2
-
 La Direction de la sécurité et de la justice est chargée d’adapter
 périodiquement à l’évolution du coût de la vie les montants fixés aux
 articles 2 al. 1 et 2, 5 al. 1 et 7 al. 2 du présent arrêté.
+
+2
+
 Art. 10
 Toutes les dispositions contraires sont abrogées, notamment :
 a) l’arrêté du 29 décembre 1972 fixant les indemnités des membres
@@ -141,7 +138,6 @@ b) l’arrêté du 18 juin 1974 modifiant l’arrêté du 29 décembre 1972 fixa
 les indemnités des membres permanents et non permanents des
 autorités judiciaires.
 Art. 11
-
 1 Le présent arrêté entre en vigueur le 1er janvier 1978.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
 
