@@ -3,49 +3,22 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/15436/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/15437/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Verordnung
-zum Polizeigesetz
-
 1
 
-SGS-Nr.
-
 700.11
-
-GS-Nr.
-
-33.0605
 
 Verordnung
 zum Polizeigesetz
-
-Erlass-Datum
-
-9. Februar 1999
-
-In Kraft seit
-
-9. Februar 1999
-
-Inkrafttreten der
-letzten Änderung
-
-1. Juni 2011
-
-700.11
-
 Vom 9. Februar 1999
 
 GS 33.0605
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 A.
 
@@ -81,11 +54,12 @@ c. Hauptabteilung Support und Information, bestehend aus
 - Informationsabteilung
 d. Hauptabteilung Kriminalitätsbekämpfung
 e. Hauptabteilung Verkehrssicherheit
+
 1
 
 Littera b–f: Fassung vom 9. November 1999 (GS 33.921), in Kraft seit 1. Januar 2000; Littera g: aufgehoben.
 
-87 - 1.9.2011
+90 - 1.1.2013
 
 2
 f.
@@ -100,10 +74,11 @@ besondere Aufgaben Sonderformationen bilden.
 
 §3
 Leitung
-1
 Die Dienststellenleiterin oder der Dienststellenleiter führt die Polizei BaselLandschaft.
 2
 Die Dienststellenleiterin oder der Dienststellenleiter bezeichnet die Stellvertretung.
+1
+
 §4
 Bestand
 1
@@ -118,8 +93,8 @@ den Funktionen.
 2
 Die Justiz-, Polizei- und Militärdirektion bestimmt die Aufgaben der Dienststellenleiterin oder des Dienststellenleiters in einem Stellenbeschrieb.
 3
-Der Dienststellenleiter oder die Dienststellenleiterin erlässt Stellenbeschriebe für
-die anderen Mitarbeiter und Mitarbeiterinnen der Polizei Basel-Landschaft.
+Der Dienststellenleiter oder die Dienststellenleiterin erlässt Stellenbeschriebe
+für die anderen Mitarbeiter und Mitarbeiterinnen der Polizei Basel-Landschaft.
 4
 Die Funktionen und Aufgaben der Aspirantinnen und Aspiranten werden diesen
 von den Ausbildungsverantwortlichen individuell zugewiesen, soweit sie sich
@@ -130,6 +105,7 @@ Die Leitung der Dienststelle regelt die Einzelheiten in einer Dienstvorschrift.
 
 § 5a1
 Sicherheitsassistenten und Sicherheitsassistentinnen
+1
 Als Sicherheitsassistenten und Sicherheitsassistentinnen gelten Polizeibeamte
 und Polizeibeamtinnen mit eingeschränkten Befugnissen.
 2
@@ -143,29 +119,25 @@ bei anderen Stellen.
 
 1
 
-1
-
 Ergänzung vom 7. Dezember 2010 (GS 37.289), in Kraft seit 1. Januar 2011.
 
 3
 
 700.11
 
-c.1 Einsätze in den Bezirksgefängnissen und anderen kantonalen Institutionen
+c.2 Einsätze in den Bezirksgefängnissen und anderen kantonalen Institutionen
 des Freiheitsentzugs;
 d.2 Anhaltung von anderen Personen und deren Vorführung, Überwachung und
 Betreuung bei Behörden und anderen Stellen.
 3
+Die Sicherheitsassistenten und Sicherheitsassistentinnen verfügen zur Erfüllung ihrer Aufgaben über die dazu erforderlichen polizeilichen Befugnisse.
 
-Die Sicherheitsassistenten und Sicherheitsassistentinnen verfügen zur Erfüllung
-ihrer Aufgaben über die dazu erforderlichen polizeilichen Befugnisse.
 §6
 Blutprobe
+1
 Zur Anordnung der Blutprobe sind ausschliesslich die über polizeiliche Befugnisse verfügenden Mitarbeiter und Mitarbeiterinnen befugt.
 2
 Die Leitung der Dienststelle regelt die Einzelheiten in einer Dienstvorschrift.
-
-1
 
 B.
 
@@ -193,7 +165,6 @@ Die Polizei Basel-Landschaft entlastet im Rahmen ihres ordentlichen Nachtdienste
 Unabhängig vom Zuständigkeitsbereich trifft die zuerst alarmierte Polizeistelle
 die notwendigen Sofortmassnahmen und zieht anschliessend die zuständige
 Stelle bei.
-
 1
 
 §9
@@ -208,7 +179,7 @@ Ordnungsbussen auf Gemeindegebiet;
 Ergänzung vom 31. Mai 2011 (GS 37.556), in Kraft seit 1. Juni 2011.
 Ergänzung vom 31. Mai 2011 (GS 37.556), in Kraft seit 1. Juni 2011.
 
-87 - 1.9.2011
+90 - 1.1.2013
 
 4
 b.
@@ -233,7 +204,7 @@ den Polizeidienst
 Aufnahmebedingungen für die Polizeischule
 Als Polizeiaspirant oder Polizeiaspirantin kann in die Polizeischule aufgenommen
 werden, wer:
-a. mündig ist;
+a.1 handlungsfähig ist;
 b. das Schweizer Bürgerrecht besitzt, vorbehältlich § 12 dieser Verordnung;
 c. eine Berufslehre oder eine gleichwertige Ausbildung abgeschlossen hat;
 d. gute mündliche und schriftliche Deutschkenntnisse, sowie Kenntnis mindestens einer Fremdsprache aufweist;
@@ -260,6 +231,10 @@ werden, wenn damit Gefahren für ihre Person verbunden sind, es sei denn, dass
 das Ausmass der Gefahren in keinem angemessenen Verhältnis steht.
 
 1
+
+1
+
+Fassung vom 4. Dezember 2012 (wg. GS 37.1145), in Kraft seit 1. Januar 2013.
 
 5
 
@@ -297,44 +272,38 @@ e. zur Unterstützung im Dienst befindlicher Mitarbeiter und Mitarbeiterinnen, d
 Hilfe benötigen.
 § 15
 Wohnsitz
+1
 Mitarbeiter und Mitarbeiterinnen, die Pikettdienst leisten, haben ihren W ohnsitz
 so zu wählen, dass sie ihren Dienstort innert kurzer Zeit erreichen können.
 2
 Die Leitung der Dienststelle regelt die Einzelheiten in einer Dienstvorschrift.
-
-1
-
 § 16
 Körperliche Leistungsfähigkeit
-1
 Die Mitarbeiter und Mitarbeiterinnen der Polizei Basel-Landschaft sind verantwortlich dafür, ihren dienstlichen Aufgaben physisch gewachsen zu sein.
 2
 Der Polizeisportverein übernimmt im Einvernehmen mit der Leitung der Dienststelle die Förderung der körperlichen Leistungsfähigkeit der Mitarbeiter und
 Mitarbeiterinnen, veranstaltet zu diesem Zweck Anlässe und prüft die körperliche
 Leistungsfähigkeit der Mitarbeiter und Mitarbeiterinnen.
+
+1
+
 § 17
 Grad-/Namensschild
-1
 Die uniformierten Mitarbeiter und Mitarbeiterinnen tragen bei Amtshandlungen
-87 - 1.9.2011
+einGrad-/Namensschild, ausgenommen bei Sondereinsätzen und in heiklen
+Situationen.
+
+1
+
+90 - 1.1.2013
 
 6
 
 700.11
 
-einGrad-/Namensschild, ausgenommen bei Sondereinsätzen und in heiklen
-Situationen.
 2
+
 Ein Grad-/Namensschild oder ein Ausweis ist, abgestimmt auf Lage und Auftrag, auch im Dienst in Zivil sichtbar zu tragen.
-
-7
-
-700.11
-
-und Ausbildungsmaterial. Die Leitung der Dienststelle setzt den massgeblichen
-Betrag jährlich fest.
-
-E.
 § 18
 Schusswaffengebrauch
 1
@@ -349,6 +318,48 @@ Der Dienstweg richtet sich grundsätzlich nach dem Organigramm, den Führungsstu
 Übergeht ein Mitarbeiter oder eine Mitarbeiterin ausnahmsweise eine Stufe, so
 muss er oder sie die übergangene Stelle so rasch wie möglich informieren.
 
+1
+
+§ 20
+Persönliche Aussprache
+1
+Die Mitarbeiter und Mitarbeiterinnen können persönliche Aussprachen mit ihren
+Vorgesetzten verlangen.
+2
+Die Leitung der Dienststelle regelt die Einzelheiten in einer Dienstvorschrift.
+§ 21
+Dienstbeschwerde
+Konnte die Angelegenheit in einer persönlichen Aussprache nicht erledigt
+werden, können die Mitarbeiter und Mitarbeiterinnen bei Verletzung ihrer Persönlichkeitsrechte durch Angehörige der Polizei Basel-Landschaft bei der Leitung
+der Dienststelle eine Dienstbeschwerde erheben.
+2
+Dienstbeschwerden gegen die Leitung der Dienststelle sind bei der Justiz-,
+Polizei- und Militärdirektion zu erheben.
+3
+Die Beschwerdeinstanz klärt den Sachverhalt ab und verfügt die nötigen Massnahmen.
+1
+
+§ 22
+Rückerstattung der Ausbildungskosten
+1
+W ird das Dienstverhältnis während der Polizeischule oder innert drei Jahren
+seit deren Abschluss aufgelöst, so kann der Regierungsrat verlangen, dass die
+Ausbildungskosten in folgendem Umfang zurück erstattet werden:
+a. während der Polizeischule und im ersten Dienstjahr 75%;
+b. im zweiten Dienstjahr 66%;
+c. im dritten Dienstjahr 33%.
+2
+Die Ausbildungskosten setzen sich zusammen aus einem Teil der während der
+Polizeischule ausgerichteten Besoldung sowie der Aufwendungen für Lehrkräfte
+und Ausbildungsmaterial. Die Leitung der Dienststelle setzt den massgeblichen
+Betrag jährlich fest.
+
+7
+
+700.11
+
+E.
+
 Diensthundewesen
 
 § 23
@@ -359,46 +370,6 @@ Der Kanton kann Beiträge an die Anschaffung von Polizeihunden ausrichten.
 Der Polizeihundeführer-Verein erstellt in Absprache mit der Leitung der Dienststelle das Arbeitsprogramm für die Ausbildung der Diensthunde, die in der Regel
 nach den Richtlinien des Schweizerischen Polizeihundeführer-Verbandes (SPV)
 und der Schweizerischen Kynologischen Gesellschaft (SKG) erfolgt.
-
-1
-
-§ 20
-Persönliche Aussprache
-Die Mitarbeiter und Mitarbeiterinnen können persönliche Aussprachen mit ihren
-Vorgesetzten verlangen.
-2
-Die Leitung der Dienststelle regelt die Einzelheiten in einer Dienstvorschrift.
-
-1
-
-§ 21
-Dienstbeschwerde
-Konnte die Angelegenheit in einer persönlichen Aussprache nicht erledigt
-werden, können die Mitarbeiter und Mitarbeiterinnen bei Verletzung ihrer Persönlichkeitsrechte durch Angehörige der Polizei Basel-Landschaft bei der Leitung der
-Dienststelle eine Dienstbeschwerde erheben.
-2
-Dienstbeschwerden gegen die Leitung der Dienststelle sind bei der Justiz-,
-Polizei- und Militärdirektion zu erheben.
-3
-Die Beschwerdeinstanz klärt den Sachverhalt ab und verfügt die nötigen Massnahmen.
-
-1
-
-§ 22
-Rückerstattung der Ausbildungskosten
-W ird das Dienstverhältnis während der Polizeischule oder innert drei Jahren seit
-deren Abschluss aufgelöst, so kann der Regierungsrat verlangen, dass die
-Ausbildungskosten in folgendem Umfang zurück erstattet werden:
-a. während der Polizeischule und im ersten Dienstjahr 75%;
-b. im zweiten Dienstjahr 66%;
-c. im dritten Dienstjahr 33%.
-
-1
-
-2
-Die Ausbildungskosten setzen sich zusammen aus einem Teil der während der
-Polizeischule ausgerichteten Besoldung sowie der Aufwendungen für Lehrkräfte
-
 § 24
 
 Entschädigung an Diensthundeführer und
@@ -409,7 +380,9 @@ Polizei Basel-Landschaft beträgt inkl. Teuerungszulage pro Hund und Monat:
 a. für Schutz- und Drogenspürhunde sowie Hunde für Spezialaufgaben 300 Fr.,
 b. für Junghunde 200 Fr.
 2
-Die Entschädigung wird nur vollumfänglich ausgerichtet, wenn die Diensthundeführer und Diensthundeführerinnen regelmässig die Diensthundetrainings besuchen und die Hunde, ausgenommen Junghunde im ersten Lebensjahr, die jährlich durchgeführt schweizerische Polizeihundeprüfung bestanden haben und
+
+Die Entschädigung wird nur vollumfänglich ausgerichtet, wenn die Diensthundeführer und Diensthundeführerinnen regelmässig die Diensthundetrainings besuchen und die Hunde, ausgenommen Junghunde im ersten Lebensjahr, die
+jährlich durchgeführt schweizerische Polizeihundeprüfung bestanden haben und
 einsatzfähig sind.
 3
 W er ausnahmsweise mehrere Diensthunde hält, hat Anspruch auf nur eine
@@ -417,9 +390,9 @@ Entschädigung.
 4
 Das Pensionsgeld für Diensthunde, die alters-, unfall- oder krankheitsbedingt
 nicht mehr eingesetzt werden können, beträgt pro Hund und Monat 150 Fr.1
-
 § 25
 Übernahme von Tierarzt- und Versicherungskosten
+1
 Der Kanton übernimmt die tierärztlichen Kosten für Vorsorgeuntersuchungen,
 Unfall- und Krankheitskosten sowie die vorgeschriebenen Impfungen der Diensthunde.
 2
@@ -428,25 +401,19 @@ maximal jedoch 500 Fr. pro Jahr.
 3
 Der Kanton übernimmt die Prämien der Haftpflichtversicherung für die Diensthunde, mit Ausnahme für solche, die alters-, unfall- oder krankheitsbedingt nicht
 mehr eingesetzt werden können.
-1
+§ 26
+Polizeihundeführer-Verein
+Dem Polizeihundeführer-Verein wird ein jährlicher Beitrag von 2'000 Fr. ausgerichtet.
 
 1
 
 Fassung vom 12. Dezember 2000 (GS 33.1453, Berichtigung), in Kraft seit 1. März 1999.
 
-87 - 1.9.2011
+90 - 1.1.2013
 
 8
 
 700.11
-
-9
-
-§ 26
-Polizeihundeführer-Verein
-Dem Polizeihundeführer-Verein wird ein jährlicher Beitrag von 2'000 Fr. ausgerichtet.
-
-3
 
 F.
 
@@ -468,7 +435,6 @@ Datenschutz
 
 § 28
 Aufbewahrungsdauer von Personendaten
-1
 Die Polizei Basel-Landschaft bearbeitet zur Erfüllung ihrer gesetzlichen Aufgaben Personendaten, die entweder konventionell aufbewahrt oder auf dem
 automatisierten Informationssystem Polizeidaten (ISPD) gespeichert werden.
 2
@@ -478,6 +444,8 @@ anschliessend zu Sicherungs- und Beweiszwecken benötigt werden.
 3
 Die Höchstaufbewahrungsdauer zu Sicherungs- und Beweiszwecken darf 10
 Jahre nicht überschreiten, sofern diese Verordnung oder andere Erlasse abweichende Aufbewahrungszeiten nicht ausdrücklich vorschreiben.
+1
+
 § 29
 
 Aufbewahrungsdauer von auf dem ISPD erfassten und mit
@@ -485,19 +453,16 @@ einem Delikt in Beziehung stehenden Personendaten
 1
 Personendaten, die mit einem Delikt in Beziehung stehen, bleiben bis zum
 Ablauf einer deliktspezifischen Laufzeit gemäss Absatz 2 im ISPD gespeichert.
-21
-Diese entspricht sinngemäss den Verfolgungsverjährungsfristen gemäss Artikel
-97 und 109 StGB 2 für das jeweilige Delikt, sofern nicht andere Erlasse abweichende Fristen vorschreiben. Die deliktsspezifische Laufzeit beträgt:
+2 1
+Diese entspricht sinngemäss den Verfolgungsverjährungsfristen gemäss
+Artikel 97 und 109 StGB 2 für das jeweilige Delikt, sofern nicht andere Erlasse
+abweichende Fristen vorschreiben. Die deliktsspezifische Laufzeit beträgt:
 a. 30 Jahre für Taten, die mit lebenslänglicher Freiheitsstrafe bedroht sind;
 b. 15 Jahre für Taten, die mit Freiheitsstrafe von mehr als drei Jahren bedroht
 sind;
 c. 7 Jahre für Taten, die mit einer anderen Strafe bedroht sind;
 d. 3 Jahre für Taten, die mit Busse bedroht sind.
-1
-2
-
-700.11
-
+3
 Ist eine Person mit mehreren Delikten erfasst, so bleiben die Einträge zu allen
 Delikten so lange im ISPD gespeichert, bis die Laufzeiten für alle Einträge,
 gerechnet ab dem jeweiligen Begehungsdatum, abgelaufen sind.
@@ -506,6 +471,17 @@ Die Laufzeit der Personendaten, die in der Arbeitskartei erfasst sind, beträgt
 erstmals zwei Jahre. Erfolgen innerhalb dieser Zeit neue Eintragungen, die einen
 Tatverdacht erhärten, kann die Polizei Basel-Landschaft diese Dauer höchstens
 zweimal um je zwei Jahre verlängern.
+
+1
+2
+
+Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
+SR 311.0
+
+9
+
+700.11
+
 § 30
 Hotelkontrolle
 Die Aufbewahrungsdauer der aufgrund der gesetzlichen Hotelkontrolle erhobenen Personendaten beträgt zwei Jahre.
@@ -519,18 +495,21 @@ Eigentümerin oder bis zur W eiterveräusserung bzw. W eitergabe der W affe.
 Das gleiche gilt sinngemäss für im Zusammenhang mit Sprengstoffen erhobenen Personendaten.
 § 32
 Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft
-1
 Personendaten der Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft werden bis zu deren Ausscheiden aus dem Polizeidienst bei der
 Polizei Basel-Landschaft aufbewahrt.
 2
 Personendaten betreffend Aspirantenrekrutierung werden fünf Jahre bei der
 Polizei Basel-Landschaft aufbewahrt.
+
+1
+
 § 33
 Ungeklärte Todesfälle
 Personendaten im Zusammenhang mit ungeklärten Todesfällen und Suiziden
 werden fünf Jahre bei der Polizei Basel-Landschaft aufbewahrt.
 § 34
 Löschung von Personendaten
+1
 Alle personenbezogenen Eintragungen zu einem Fall werden unter Vorbehalt
 der gesetzlichen Archivierungsbestimmungen bei der Polizei Basel-Landschaft
 gelöscht, wenn:
@@ -539,21 +518,7 @@ die zuständige Behörde eingestellt wird;
 b. ein für die Strafverfolgung erforderlicher Strafantrag zurückgezogen wird;
 c. eine Prozessvoraussetzung fehlt;
 d. die spezifische Laufzeit gemäss §§ 25 - 30 abgelaufen ist.
-
-1
-
-Fassung vom 19. Dezember 2006 (GS 35.1119), in Kraft seit 1. Januar 2007.
-SR 311.0
-
-87 - 1.9.2011
-
-10
-
-700.11
-
-11
-
-700.11
+2
 
 Löschungen aufgrund von Absatz 1 Buchstaben a - c sind umgehend vorzunehmen. Löschungen wegen Ablaufs der spezifischen Laufzeit sind jeweils
 spätestens bis Ende des Jahres vorzunehmen.
@@ -567,16 +532,11 @@ Zu löschende Daten sind nicht bloss logisch, sondern physisch zu löschen.
 5
 Das gleiche gilt sinngemäss für die konventionell aufbewahrten Personendaten.
 
-c.
+90 - 1.1.2013
 
-das Dienstverhältnis und die Ausbildung der Polizeiaspiranten und Polizeiaspirantinnen;
-die Aus-, Fort- und W eiterbildung der Mitarbeiter und Mitarbeiterinnen;
-die Führungsgrundsätze;
-die Ethischen Grundsätze,
-die Beförderungsrichtlinien;
-das Erscheinungsbild.
+10
 
-2
+700.11
 
 § 35
 Anpassung bestehender Datensammlungen
@@ -600,33 +560,10 @@ Das Gesuch um die Erteilung einer Bewilligung ist mit allen erforderlichen
 Unterlagen mindestens zwei Monate vor Aufnahme der Tätigkeit bei der Polizei
 Basel-Landschaft einzureichen.
 2
-Die Unterlagen müssen insbesondere die Personalien des Gesuchsstellers oder
-der Gesuchsstellerin sowie einen aktuellen Auszug aus dem Zentralstrafregister
-enthalten.
+Die Unterlagen müssen insbesondere die Personalien des Gesuchsstellers
+oder der Gesuchsstellerin sowie einen aktuellen Auszug aus dem Zentralstrafregister enthalten.
 
 I.
-
-d.
-e.
-f.
-g.
-h.
-
-§ 39
-Aufhebung bisherigen Rechts
-Folgende Bestimmungen werden aufgehoben:
-a. Dienstordnung der Polizei Basel-Landschaft vom 18. Januar 1994 1 ,
-b. Dienstreglement der Polizei Basel-Landschaft vom 1. November 1994 2 ,
-c. Verordnung über Zuständigkeitsbereiche der Kantons- und der Ortspolizei
-vom 13. November 1978 3 ,
-d. Regierungsratsverordnung über die Übertragung von Aufgaben der Kantonspolizei an die Gemeinden vom 19. Dezember 1978 4 ,
-e. Regierungsratsverordnung über die Entschädigung der Polizeihundeführer
-vom 20. Oktober 1981 5 ,
-f. § 7 Absatz 2 der Verordnung zum Bundesgesetz über den Strassenverkehr
-vom 4. April 1968 6 .
-§ 40
-Inkrafttreten
-Diese Verordnung tritt am 1. März 1999 in Kraft.
 
 Schlussbestimmungen
 
@@ -640,6 +577,41 @@ Die Justiz-, Polizei- und Militärdirektion erlässt ein Reglement über die Aus
 Die Leitung der Dienststelle regelt und definiert im Rahmen ihrer Zuständigkeit:
 a. die Gliederung der Organisationsbereiche und die Aufgabenverteilung;
 b. den Funktionsstufenplan;
+c. das Dienstverhältnis und die Ausbildung der Polizeiaspiranten und Polizeiaspirantinnen;
+d. die Aus-, Fort- und W eiterbildung der Mitarbeiter und Mitarbeiterinnen;
+e. die Führungsgrundsätze;
+f. die Ethischen Grundsätze,
+g. die Beförderungsrichtlinien;
+h. das Erscheinungsbild.
+§ 39
+Aufhebung bisherigen Rechts
+Folgende Bestimmungen werden aufgehoben:
+
+11
+
+700.11
+
+a.
+b.
+c.
+
+Dienstordnung der Polizei Basel-Landschaft vom 18. Januar 1994 1 ,
+Dienstreglement der Polizei Basel-Landschaft vom 1. November 1994 2 ,
+Verordnung über Zuständigkeitsbereiche der Kantons- und der Ortspolizei
+vom 13. November 19783 ,
+Regierungsratsverordnung über die Übertragung von Aufgaben der Kantonspolizei an die Gemeinden vom 19. Dezember 1978 4 ,
+Regierungsratsverordnung über die Entschädigung der Polizeihundeführer
+vom 20. Oktober 1981 5 ,
+§ 7 Absatz 2 der Verordnung zum Bundesgesetz über den Strassenverkehr
+vom 4. April 1968 6 .
+
+d.
+e.
+f.
+
+§ 40
+Inkrafttreten
+Diese Verordnung tritt am 1. März 1999 in Kraft.
 
 1
 2
@@ -655,30 +627,16 @@ GS 26.890, SGS 711.11
 GS 27.774, SGS 158.51
 GS 23.665, SGS 481.1
 
-87 - 1.9.2011
+90 - 1.1.2013
 
 12
-
-13
 
 700.11
 
 Anhang I:
 Unternehmensphilosophie (Leitbild) der Polizei Basel-Landschaft
-
-–
-
 W ir verstehen uns als Partner der Bevölkerung und wollen ein bürger- und
 gemeinwesenorientierter effektiver und kompetenter öffentlicher Sicherheitsdienstleistungsbetrieb sein.
-
-–
-
-W ir besitzen Freiräume und die Unterstützung, die wir zur Erfüllung unserer Aufgaben benötigen, und nehmen die uns übertragene Kompetenz und
-Verantwortung wahr.
-W ir schaffen ein Klima der Glaubwürdigkeit, des Vertrauens und der Toleranz durch umfassende, offene Information und Kommunikation.
-
-700.11
-
 Sicherheit und Ordnung: Unser Auftrag
 – W ir ergreifen Massnahmen, um konkrete Gefahren für die öffentliche Sicherheit und Ordnung sowie für die Umwelt abzuwehren und eingetretene
 Störungen zu beseitigen.
@@ -695,6 +653,26 @@ den Gesetzen.
 – W ir achten die Menschenwürde und halten uns an ethische Grundsätze.
 – W ir wenden nur Gewalt an, wenn dies unbedingt notwendig ist, und nur in
 dem Masse, als zur Erfüllung unserer Pflichten erforderlich.
+Die Bevölkerung: Unser Partner
+– W ir sind Teil der Gesellschaft und stehen im Dienst der Bevölkerung.
+– W ir sichern uns das Vertrauen und die Unterstützung der Bevölkerung
+durch kompetentes, bürger- und gemeinwesenorientiertes Handeln.
+– W ir beraten die Bevölkerung in Fragen der persönlichen Sicherheit.
+Menschenorientierte Führung: Unser Führungsstil
+– W ir bekennen uns zu einem situativen Führungsverhalten, welches die
+Initiative und Selbständigkeit jedes/jeder einzelnen fördert und das stufengerechte Mitgestalten bei der Lösung von Aufgaben und Problemen ermöglicht.
+
+13
+
+700.11
+
+–
+
+W ir besitzen Freiräume und die Unterstützung, die wir zur Erfüllung unserer Aufgaben benötigen, und nehmen die uns übertragene Kompetenz und
+Verantwortung wahr.
+W ir schaffen ein Klima der Glaubwürdigkeit, des Vertrauens und der Toleranz durch umfassende, offene Information und Kommunikation.
+
+–
 
 Überdurchschnittliche Leistungen: Unser Qualitätsstandard
 – W ir sind motiviert und weisen uns durch eine gute berufliche und persönliche Qualifikation aus.
@@ -710,16 +688,7 @@ durch unternehmerisches Denken und Handeln sicher.
 – W ir passen uns den Erfordernissen der jeweiligen Lage, neuen Aufgaben
 und veränderten Rahmenbedingungen an.
 
-Die Bevölkerung: Unser Partner
-– W ir sind Teil der Gesellschaft und stehen im Dienst der Bevölkerung.
-– W ir sichern uns das Vertrauen und die Unterstützung der Bevölkerung
-durch kompetentes, bürger- und gemeinwesenorientiertes Handeln.
-– W ir beraten die Bevölkerung in Fragen der persönlichen Sicherheit.
-Menschenorientierte Führung: Unser Führungsstil
-– W ir bekennen uns zu einem situativen Führungsverhalten, welches die
-Initiative und Selbständigkeit jedes/jeder einzelnen fördert und das stufengerechte Mitgestalten bei der Lösung von Aufgaben und Problemen ermöglicht.
-
-87 - 1.9.2011
+90 - 1.1.2013
 
 14
 
@@ -795,4 +764,36 @@ was diesen zur Erfüllung ihrer Aufgaben dient.
 – W ir arbeiten an unserer W eiterbildung und halten unser W issen und Können auf dem neuesten Stand.
 – W ir sind aufgeschlossen gegenüber Neuem und bereit, uns den Veränderungen in unserem Arbeitsfeld anzupassen.
 
-87 - 1.9.2011
+90 - 1.1.2013
+
+16
+
+700.11
+
+Erlasstitel
+
+Verordnung
+zum Polizeigesetz
+
+SGS-Nr.
+
+700.11
+
+GS-Nr.
+
+33.0605
+
+Erlass-Datum
+
+9. Februar 1999
+
+In Kraft seit
+
+1. März 1999
+
+Inkrafttreten der
+letzten Änderung
+
+1. Januar 2013
+
+> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
