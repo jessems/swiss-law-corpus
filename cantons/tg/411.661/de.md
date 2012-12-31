@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.661"
 title: "Verordnung des Regierungsrates über Beiträge an Musikschulen für Jugendliche"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.661/versions/224/show_as_json"
+version: "2013-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/411.661/versions/579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18383"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Verordnung des Regierungsrates über Beiträge an Musikschulen für Jugendliche
 
-vom 02.04.1991 (Stand 01.01.2011)
+(Musikschulverordnung)
+
+vom 02.04.1991 (Stand 01.01.2013)
 
 # 1. Voraussetzungen der Anerkennung
 
@@ -49,9 +51,11 @@ vom 02.04.1991 (Stand 01.01.2011)
 
 <sup>3</sup> … \*
 
+<sup>4</sup> Unterricht, welcher im Rahmen des öffentlichen Schulunterrichts erteilt wird, ist nicht beitragsberechtigt.[^1] \*
+
 ###### § 6 \* Beiträge
 
-<sup>1</sup> Für eine Jahreslektion zu 40 Minuten bezahlt der Kanton einen Beitrag von Fr. 1 840.-, wenn sie von einer Lehrperson erteilt wird, die im Besitze einer Lehrbefähigung gemäss § 2 ist. Wird die Lektion von einer anderen Lehrperson erteilt, beträgt der Ansatz Fr. 1 335.-. Der Regierungsrat passt die Pauschalen alle zwei Jahre der Kostenentwicklung an. \*
+<sup>1</sup> Für eine Jahreslektion zu 40 Minuten bezahlt der Kanton einen Beitrag von Fr. 1 890.–, wenn sie von einer Lehrperson erteilt wird, die im Besitze einer Lehrbefähigung gemäss § 2 ist. Wird die Lektion von einer anderen Lehrperson erteilt, beträgt der Ansatz Fr. 1 365.–. Der Regierungsrat passt die Pauschalen alle zwei Jahre der Kostenentwicklung an. \*
 
 <sup>2</sup> Die Pauschale wird bei abweichender Lektionendauer bis höchstens 60 Minuten verhältnismässig gekürzt beziehungsweise erhöht.
 
@@ -69,7 +73,7 @@ vom 02.04.1991 (Stand 01.01.2011)
 
 ###### § 7 Anerkennungsverfahren
 
-<sup>1</sup> Musikschulen, die für ihre Schüler Beiträge beanspruchen, müssen vom Departement für Erziehung und Kultur anerkannt werden.
+<sup>1</sup> Musikschulen, die für ihre Schüler Beiträge beanspruchen, müssen vom Departement für Erziehung und Kultur anerkannt werden. Bei neuen Schulen erfolgt die Anerkennung in der Regel provisorisch für drei Jahre. \*
 
 <sup>2</sup> Sie haben dazu ein Gesuch mit folgenden Unterlagen einzureichen:
 
@@ -95,13 +99,11 @@ vom 02.04.1991 (Stand 01.01.2011)
 
 # 4. Übergangs- und Schlussbestimmungen
 
-###### § 9 \* Übergangsbestimmung
-
-<sup>1</sup> Die Abrechnung des Betriebsjahres 2006 erfolgt nach bisherigem Recht.
+###### § 9 \* …
 
 ###### § 10 Inkrafttreten
 
-<sup>1</sup> § 25a des Gesetzes über das Unterrichtswesen[^1] und diese Verordnung treten mit der Veröffentlichung im Amtsblatt in Kraft.[^2]
+<sup>1</sup> § 25a des Gesetzes über das Unterrichtswesen[^2] und diese Verordnung treten mit der Veröffentlichung im Amtsblatt in Kraft.[^3]
 
 ABl. 14/1991
 
@@ -118,14 +120,19 @@ ABl. 14/1991
 | § 5 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | ABl. 39/2010 |
 | § 5 Abs. 2 | 16.04.2002 | 01.01.2002 |  | ABl. 16/2002 |
 | § 5 Abs. 3 | 16.04.2002 | 01.01.2002 | aufgehoben | ABl. 16/2002 |
+| § 5 Abs. 4 | 18.12.2012 | 01.01.2013 | eingefügt | ABl. 51/2012 |
 | § 6 | 12.12.2006 | 01.01.2007 |  | ABl. 50/2006 |
 | § 6 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | ABl. 39/2010 |
+| § 6 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | ABl. 51/2012 |
 | § 6a | 28.03.2006 | 01.08.2006 | eingefügt | ABl. 14/2006 |
 | § 6a Abs. 1 | 12.12.2006 | 01.01.2007 | eingefügt | ABl. 50/2006 |
+| § 7 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | ABl. 51/2012 |
 | § 8 | 16.04.2002 | 01.01.2002 |  | ABl. 16/2002 |
 | § 8 Abs. 1 | 25.11.2008 | 01.01.2009 | geändert | ABl. 48/2008 |
 | § 8a | 13.12.1994 | 01.01.1995 | eingefügt | ABl. 50/1994 |
 | § 9 | 12.12.2006 | 01.01.2007 |  | ABl. 50/2006 |
+| § 9 | 18.12.2012 | 01.01.2013 | aufgehoben | ABl. 51/2012 |
 
-[^1]: vom 15. November 1978
-[^2]: In Kraft getreten am 6. April 1991.
+[^1]: Inkraftgesetzt auf den 1. Februar 2014 (ABl. 51/52 2012)
+[^2]: vom 15. November 1978
+[^3]: In Kraft getreten am 6. April 1991.
