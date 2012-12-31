@@ -4,8 +4,8 @@ sr: "672.201.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753"
 title: "Ordinanza 1 del DFF del 6 dicembre 1967 sul computo globale d'imposta"
 lang: "it"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20121201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20121201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/1711_1759_1753/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1967-1711_1759_1753-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul computo globale d’imposta1
 
 672.201.1
 
-del 6 dicembre 1967 (Stato 1° dicembre 2012)
+del 6 dicembre 1967 (Stato 1° gennaio 2013)
 
 Il Dipartimento federale delle finanze e delle dogane,
 visti gli articoli 9, 10, 11 e 24 dell’ordinanza del 22 agosto 19672 concernente
@@ -43,8 +43,8 @@ e i profitti di capitale corrispondenti.
 
 RU 1967 1753
 1
-Nuovo testo giusta il n. I dell’O del DFF del 14 dic. 1981, in vigore dal 1° gen. 1982 (RU
-1981 1999).
+Nuovo testo giusta il n. I dell’O del DFF del 14 dic. 1981, in vigore dal 1° gen. 1982
+(RU 1981 1999).
 2
 RS 672.201
 3
@@ -69,22 +69,27 @@ Nuovo testo giusta il n. I dell’O del DFF del 23 mar. 2001, in vigore dal 1° 
 
 Doppia imposizione
 
-Art. 5
-L’Amministrazione federale delle contribuzioni può, secondo il bisogno, aggiornare
-la distinta degli Stati contraenti figurante nel numero II dell’allegato alla presente
-ordinanza.
+Art. 58
+La Segreteria di Stato per le questioni finanziarie internazionali può, secondo il
+bisogno, aggiornare la distinta degli Stati contraenti figurante nel numero II
+dell’allegato alla presente ordinanza.
 Art. 6
 La presente ordinanza entra in vigore il 1° gennaio 1968.
 
+8
+
 2
+
+Nuovo testo giusta il n. I dell’O del DFF del 30 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5983).
 
 672.201.1
 
-Computo globale dell’imposta. O 1 del DFF
+Computo globale dell'imposta. O 1 del DFF
 
 Allegato
 
-I.8 Tariffa del computo per i Cantoni con imposizione
+I.9 Tariffa del computo per i Cantoni con imposizione
 praenumerando biennale
 Per le persone fisiche e le società in nome collettivo e in accomandita
 Reddito determinante ai fini
@@ -165,7 +170,7 @@ da 332 000 e più
 
 Solo a carico dei Cantoni.
 
-8
+9
 
 Nuovo testo giusta il n. I delle O del DFF del 10 mar. 1988 (RU 1988 604), la nuova
 tariffa si applica ai proventi esigibili a partire dal 31 dic. 1986 (RU 1988 604 n. II cpv. 1).
@@ -177,14 +182,14 @@ Aggiornato dall’O del DFF del 23 mar. 2001, in vigore dal 1° gen. 2001 (RU 20
 
 Doppia imposizione
 
-II.9 Distinta degli Stati contraenti
-(Stato il 1° aprile 2012; valevole per i redditi maturati nel 2011)10
+II.10 Distinta degli Stati contraenti
+(Stato il 1° aprile 2012; valevole per i redditi maturati nel 2011)11
 Il computo globale d’imposta deve essere operato attualmente in base alle convenzioni intese a evitare la doppia imposizione menzionate nella presente distinta; esso
-è concesso per i redditi e le imposte indicati per ogni Stato contraente11.
+è concesso per i redditi e le imposte indicati per ogni Stato contraente12.
 Stati contraenti
 data della convenzione
 
-Redditi [1]12
+Redditi [1]13
 
 Albania
 12.11.99
@@ -228,11 +233,11 @@ Australia
 Austria
 30.1.74
 
-9
 10
 11
-
 12
+
+13
 
 4
 
@@ -276,7 +281,7 @@ Le note si trovano alla fine della distinta.
 
 672.201.1
 
-Computo globale dell’imposta. O 1 del DFF
+Computo globale dell'imposta. O 1 del DFF
 
 Stati contraenti
 data della convenzione
@@ -545,7 +550,7 @@ Grecia
 
 672.201.1
 
-Computo globale dell’imposta. O 1 del DFF
+Computo globale dell'imposta. O 1 del DFF
 
 Stati contraenti
 data della convenzione
@@ -796,7 +801,7 @@ Stati contraenti
 10 [25]
 10
 
-Computo globale dell’imposta. O 1 del DFF
+Computo globale dell'imposta. O 1 del DFF
 
 672.201.1
 
@@ -1047,7 +1052,7 @@ Stati contraenti
 
 672.201.1
 
-Computo globale dell’imposta. O 1 del DFF
+Computo globale dell'imposta. O 1 del DFF
 
 Stati contraenti
 data della convenzione
@@ -1186,8 +1191,8 @@ L’imposta alla fonte messicana su interessi bancari è del 4,9 %.
 Doppia imposizione
 
 Per le persone fisiche, la «secondary tax on companies» dà diritto a un’imputazione
-corrispondente all’ammontare meno elevato tra l’imposta secondaria effettivamente
-prelevata e il 15 % dell’ammontare lordo dei dividendi.
+corrispondente all'ammontare meno elevato tra l’imposta secondaria effettivamente
+prelevata e il 15 % dell'ammontare lordo dei dividendi.
 Remunerazioni per prestazioni di servizi pagate a una persona fisica (diversa da un
 salariato del debitore della remunerazione) a titolo di gestione aziendale, servizi tecnici o
 consulenza.
@@ -1233,7 +1238,7 @@ globale d’imposta.
 Per prestiti approvati: computo fittizio dell’imposta del 10 %.
 In caso di leasing finanziario l’imposta alla fonte è dell’1 %.
 
-Computo globale dell’imposta. O 1 del DFF
+Computo globale dell'imposta. O 1 del DFF
 
 672.201.1
 
@@ -1282,7 +1287,7 @@ impianti.
 
 Doppia imposizione
 
-III.13 Articolo 9 dell’ordinanza del Consiglio federale nel tenore
+III.14 Articolo 9 dell’ordinanza del Consiglio federale nel tenore
 del 6 dicembre 1967
 Art. 9
 1 Riservato l’articolo 10, l’ammontare massimo è calcolato in base alla aliquota
@@ -1312,7 +1317,7 @@ l’ammontare massimo dev’essere ridotto pro rata temporis.
 
 delle imposte svizzere sul reddito, dovute per l’anno della scadenza.
 
-13
+14
 
 14
 
