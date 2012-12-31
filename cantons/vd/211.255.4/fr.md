@@ -1,133 +1,109 @@
 ---
 jurisdiction: "VD"
 number: "211.255.4"
-title: "ARRÊTÉ sur le fichier central des tutelles et curatelles"
+title: "RÈGLEMENT sur le registre des mesures de protection"
 lang: "fr"
-version: "1970-09-01"
-source: "https://www.lexfind.ch/tolv/95085/fr"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9904d6cd-37c3-4c78-98fe-95c03774c3e1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18821"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 13.03.1970, entrée en vigueur le 01.09.1970 - Etat au 01.04.2004 (en vigueur)
+RÈGLEMENT
 
-ARRÊTÉ
-sur le fichier central des tutelles et curatelles
-(AFCTu)
+sur le registre des mesures de protection
 
-211.255.4
+(RRMP)
 
-du 13 mars 1970
+du 18 décembre 2012
 
-LE CONSEIL D'ETAT DU CANTON DE VAUD
+LE TRIBUNAL CANTONAL DU CANTON DE VAUD
 
-vu la décision du Grand Conseil du 6 mai 1969 A
-vu le préavis du Département de justice et police B
+vu l'article 46, alinéa 6 de la loi du 29 mai 2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (LVPAE)
+
 arrête
 
-Art. 1
-1
+###### Art. 1
 
-La Chambre des tutelles du Tribunal cantonal tient un fichier central des tutelles et curatelles.
+<sup>1</sup> La Chambre des curatelles du Tribunal cantonal tient un registre des mesures de protection.
 
-Art. 2
-1
+###### Art. 2[^1]
 
-La justice de paix communique au fichier central, dès qu'elles sont passées en force, toutes les décisions prises en
-application des articles 285, 286, 297, al. 2, 311, 368 à 372, 386, al. 2, 392 à 395 CC A, de même que celles fondées sur les
-articles 287, 431 à 433 et 439 CC.
-Art. 3
-1
+<sup>1</sup> La Chambre des curatelles inscrit dans le registre, dès qu'elles sont passées en force, toutes les décisions prises par les autorités de protection en application des articles 287, 298, alinéas 2 et 3, 298a, alinéas 1 et 2, 306, alinéa 2, 307 à 312, 314a bis, 327a, 363, 376, alinéa 2, 381, 393 à 396, 398, 399, 403, 427, alinéa 2, 428, 429, alinéa 2, 437, alinéa 2, 445 et 449a CC.
 
-Ces communications, qui sont faites pour chaque pupille ou personne sous curatelle, indiquent:
-a. l'autorité tutélaire dont dépend la tutelle ou la curatelle;
-b. le nom, les prénoms, la filiation, le lieu d'origine, l'état civil et la date de naissance du pupille;
-c. le nom, le prénom et le domicile du tuteur ou du curateur;
-d. le cas de tutelle ou de curatelle (mention de la disposition légale appliquée);
-e. la date de la décision d'interdiction, de mise sous tutelle, sous curatelle ou sous tutelle provisoire;
-f. la date de la publication de la décision, s'il y a lieu.
+<sup>2</sup> Le médecin cantonal inscrit dans le registre toutes les décisions prises en application des articles 427, alinéa 1 et 429, alinéas 1 et 3 CC à l'échéance du délai d'appel ou après le contrôle judiciaire de l'article 439 CC, ainsi que celles prises en application de l'article 437, alinéa 2 CC.
 
-2
+###### Art. 3[^2]
 
-La date de la levée de la tutelle, de la curatelle ou de la tutelle provisoire, la date de la publication de cette décision, le cas
-échéant, de même que toute modification d'une des mentions énumérées sous lettres a) à d) ci-dessus sont également
-communiquées au fichier central.
-Art. 4
-1
+<sup>1</sup> Les inscriptions faites par le Tribunal cantonal indiquent :
 
-La Chambre des tutelles délivre aux intéressés, verbalement ou par écrit, des renseignements sur le contenu du fichier
-central, qui ne constituent pas des extraits ou des attestations ayant force probante.
-Art. 5
-1
+- 1. l'autorité de protection dont dépend la mesure ;
+- 2. le nom, le prénom, la filiation, le lieu d'origine, l'état civil, la date de naissance et le numéro AVS de la personne concernée ;
+- 3. le nom, le prénom et le domicile du curateur, du tuteur, ou du mandataire pour cause d'inaptitude ;
+- 4. le type de mesure, les tâches du curateur, l'éventuelle limitation de l'exercice des droits civils de la personne concernée ou de la privation de la faculté d'accéder à certains éléments de son patrimoine ;
+- 5. pour les placements à des fins d'assistance, le nom de l'établissement médical dans lequel la personne concernée est placée ;
+- 6. la date de la décision d'institution de la mesure, ainsi que celle de la nomination du curateur ou du tuteur ou de la décision constatant la validité du mandat pour cause d'inaptitude.
 
-Peuvent obtenir des renseignements:
-– sur toutes les mesures tutélaires, les autorités fédérales, cantonales et communales;
-– sur toutes les mesures publiées, les particuliers;
-– sur les mesures non publiées, exclusivement les personnes qui font l'objet de la mesure ou tous tiers justifiant
-d'un intérêt direct et légitime.
+<sup>2</sup> La date de la fin de la mesure, de même que toute modification d'une des mentions énumérées sous chiffres 1 à 5 ci-dessus sont également inscrites dans le registre.
 
-2
+###### Art. 4[^3]
 
-Les renseignements fournis par écrit donnent lieu à la perception d'un émolument de 2 à 10 francs, suivant l'importance
-des recherches. Les renseignements qui peuvent être donnés verbalement le sont gratuitement.
-Art. 6
-1
+<sup>1</sup> Les inscriptions faites par le médecin cantonal indiquent :
 
-La Chambre des tutelles établit des formules uniformes pour les communications à faire au fichier central.
+- 1. le nom et le prénom du médecin qui a prononcé la mesure ainsi que le lieu de son activité professionnelle ;
+- 2. le nom, le prénom, la date de naissance et le numéro AVS de la personne concernée, ainsi que, si le médecin cantonal en a connaissance, sa filiation, son lieu d'origine et son état civil ;
+- 3. le nom de l'établissement médical dans lequel la personne concernée est placée ;
+- 4. le type de mesure ;
+- 5. la date de la décision.
 
-Art. 7
-1
+###### Art. 5[^4]
 
-Le Département de justice et police A est chargé de l'exécution du présent arrêté, qui entrera en vigueur le 1er
-septembre 1970.
+<sup>1</sup> Les autorités de protection ainsi que le médecin cantonal et ses adjoints, ont un accès direct au registre.
 
-211.255.4
+<sup>2</sup> Les autorités de protection peuvent consulter l'ensemble des données que contient le registre.
 
-Tableau des modifications ( AFCTu )
+<sup>3</sup> Le médecin cantonal et ses adjoints peuvent consulter uniquement les données relatives aux personnes majeures.
 
-en vigueur
-Etat au 01.04.2004
+###### Art. 6[^5]
 
-Arrêté sur le fichier central des tutelles et curatelles (AFCTu)
-du 13.03.1970
+<sup>1</sup> D'autres entités étatiques ou délégataires de tâches publiques peuvent avoir accès au registre s'agissant des mesures en cours.
 
-(RA/FAO 1970 131)
+<sup>2</sup> L'accès est strictement limité aux données nécessaires à l'entité concernée pour exercer sa mission.
 
-ev le 01.09.1970
+<sup>3</sup> L'accès aux données concernant les placements à des fins d'assistance prononcés par les médecins ou les autorités de protection est exclu.
 
-(RA/FAO 1970 131)
+###### Art. 7[^6]
 
-Tableau des commentaires (AFCTu)
+<sup>1</sup> Sur requête écrite, le Tribunal cantonal délivre à toute personne dont l'intérêt est rendu vraisemblable des renseignements sur le contenu du registre s'agissant des mesures en cours.
 
-211.255.4
-lien vers acte en vigueur
+<sup>2</sup> L'accès aux données concernant les placements à des fins d'assistance prononcés par les médecins ou les autorités de protection est exclu.
 
-Arrêté sur le fichier central des tutelles et curatelles (AFCTu)
-du 13.03.1970
-Préambule
+<sup>3</sup> L'accès aux données relatives aux enfants est exclu.
 
-Art. 2
+###### Art. 8
 
-Comm. A :
+<sup>1</sup> Une circulaire du Tribunal cantonal règle les autorisations et les modalités d'accès au registre.
 
-BGC print. 1969 p.73
+###### Art. 9
 
-Comm. B :
+<sup>1</sup> Le registre ne jouit pas de la foi publique.
 
-Actuellement Département de l'intérieur
+###### Art. 10
 
-lien vers article
+<sup>1</sup> Après la fin des mesures de protection, la durée de conservation dans le registre des données est de :
 
-Comm. A :
+- 1. 5 ans pour les mesures de protection des enfants et de placement ;
+- 2. 10 ans pour les autres mesures.
 
-Art. 7
+###### Art. 11
 
-Code civil suisse du 10.12.1907 (RS 210)
+<sup>1</sup> Le présent règlement entre en vigueur avec effet au 1er janvier 2013.
 
-lien vers article
-
-Comm. A :
-
-Actuellement Département de l'intérieur
-
-en vigueur
+[^1]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 1; entrée en vigueur au 01.07.2016) / Modif. 2 du 19.03.2019 (Modification Al. 1; entrée en vigueur au 01.05.2019; Introduction Al. 1bis; entrée en vigueur au 01.05.2019)
+[^2]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 1 ch.2; entrée en vigueur au 01.07.2016) / Modif. 2 du 19.03.2019 (Introduction Art. 2, Al. 1bis; entrée en vigueur au 01.05.2019; Modification Al. 2; entrée en vigueur au 01.05.2019)
+[^3]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 1 ch.2; entrée en vigueur au 01.07.2016)
+[^4]: Historique: Modif. 1 du 21.06.2016 (Abrogation Al. 3; entrée en vigueur au 01.07.2016)
+[^5]: Historique: Modif. 3 du 25.02.2020 (Modification Al. 3; entrée en vigueur au 01.04.2020)
+[^6]: Historique: Modif. 1 du 21.06.2016 (Modification Al. 3; entrée en vigueur au 01.07.2016) / Modif. 3 du 25.02.2020 (Modification Al. 2; entrée en vigueur au 01.04.2020)
+[^7]: Code civil suisse du 10 décembre 1907, RS 210
+[^8]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
