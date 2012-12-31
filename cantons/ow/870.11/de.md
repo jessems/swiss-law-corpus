@@ -3,410 +3,221 @@ jurisdiction: "OW"
 number: "870.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "1985-01-01"
-source: "https://www.lexfind.ch/tolv/66152/de"
+version: "2013-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/870.11/versions/1687/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12836"
-format: "pdf"
+format: "lexwork"
 ---
 
 870.11
-Sozialhilfeverordnung
-vom 10. November 19831
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 29 Absatz 1 des Sozialhilfegesetzes vom 23. Oktober
-19832,
+Sozialhilfeverordnung
+
+(SHV)
+
+vom 10.11.1983 (Stand 01.01.2013)
+
+Der Kantonsrat des Kantons Obwalden erlässt,
+
+gestützt auf Artikel 29 Absatz 1 des Sozialhilfegesetzes vom 23. Oktober 1983[^1],
+
 als Verordnung:
 
-I. Organisation
-Art. 1
+# 1. Organisation
 
-Aufgaben der Einwohnergemeinden
+###### Art. 1 Aufgaben der Einwohnergemeinden
 
-Den Sozialbehörden der Einwohnergemeinden obliegen jene Aufgaben der
-öffentlichen Sozialhilfe, welche nicht ausdrücklich dem Kanton übertragen
-sind. Die Aufgaben der Einwohnergemeinden sind insbesondere:
-a. die Organisation und Beaufsichtigung des Sozialdienstes;
-b. die Gewährleistung der persönlichen Hilfe;
-c. die Gewährleistung der wirtschaftlichen Hilfe;
-d. die Förderung und Koordination der öffentlichen und privaten Sozialhilfe
-auf Gemeindeebene;
-e. die Mithilfe bei der Durchsetzung von familienrechtlichen Unterhalts- und
-Unterstützungsansprüchen sowie von Rückerstattungsansprüchen;
-f. die Mithilfe bei der Vollstreckung des Unterhaltsanspruches nach
-Art. 290 des Schweizerischen Zivilgesetzbuches3;
-g. das Führen von Heimen und Einrichtungen der öffentlichen Sozialhilfe,
-sofern nicht eine andere Instanz zuständig ist.
-Art. 2
+<sup>1</sup> Den Sozialbehörden der Einwohnergemeinden obliegen jene Aufgaben der öffentlichen Sozialhilfe, welche nicht ausdrücklich dem Kanton übertragen sind. Die Aufgaben der Einwohnergemeinden sind insbesondere:
 
-Sozialdienst der Einwohnergemeinde
+- a. die Organisation und Beaufsichtigung des Sozialdienstes;
+- b. die Gewährleistung der persönlichen Hilfe;
+- c. die Gewährleistung der wirtschaftlichen Hilfe;
+- d. die Förderung und Koordination der öffentlichen und privaten Sozialhilfe auf Gemeindeebene;
+- e. die Mithilfe bei der Durchsetzung von familienrechtlichen Unterhalts- und Unterstützungsansprüchen sowie von Rückerstattungsansprüchen;
+- f. die Mithilfe bei der Vollstreckung des Unterhaltsanspruches nach Art. 290 des Schweizerischen Zivilgesetzbuches[^2];
+- g. das Führen von Heimen und Einrichtungen der öffentlichen Sozialhilfe, sofern nicht eine andere Instanz zuständig ist.
 
-1
+###### Art. 2 Sozialdienst der Einwohnergemeinde
 
-Der Vollzug der öffentlichen Sozialhilfe erfolgt durch gemeindeeigene oder
-andere öffentliche oder private soziale Einrichtungen.
+<sup>1</sup> Der Vollzug der öffentlichen Sozialhilfe erfolgt durch gemeindeeigene oder andere öffentliche oder private soziale Einrichtungen.
 
-2
+<sup>2</sup> Der Einwohnergemeinderat regelt die Aufgaben und Befugnisse des Sozialdienstes.
 
-Der Einwohnergemeinderat regelt die Aufgaben und Befugnisse des
-Sozialdienstes.
-Art. 3
+###### Art. 3 Aufgaben des Kantons
 
-Aufgaben des Kantons
+<sup>1</sup> Der Kanton unterhält ein Sozialamt. Ihm obliegen:
 
-1
+- a. die Förderung und Koordination privater und öffentlicher sozialer Tätigkeiten im Kanton;
+- b. die Bearbeitung von Fragen der Vorsorge und der Sozialplanung;
+- c. die Organisation der Weiterbildung von Sozialbehörden und im Sozialdienst tätigem Personal;
+- d. die Beratung der Behörden und der Sozialdienste der Einwohnergemeinden;
+- e. die Führung der besonderen Beratungs- und Vermittlungsdienste, insbesondere des sozialmedizinischen Dienstes;
+- f. die Aufsicht über Heime und Einrichtungen der Sozialhilfe, soweit diese nicht durch andere Organe gewährleistet ist.
 
-Der Kanton unterhält ein Sozialamt. Ihm obliegen:
-a. die Förderung und Koordination privater und öffentlicher sozialer
-Tätigkeiten im Kanton;
-b. die Bearbeitung von Fragen der Vorsorge und der Sozialplanung;
-c. die Organisation der Weiterbildung von Sozialbehörden und im
-Sozialdienst tätigem Personal;
-d. die Beratung der Behörden und der Sozialdienste der Einwohnergemeinden;
-e. die Führung der besonderen Beratungs- und Vermittlungsdienste,
-insbesondere des sozialmedizinischen Dienstes;
-f. die Aufsicht über Heime und Einrichtungen der Sozialhilfe, soweit diese
-nicht durch andere Organe gewährleistet ist.
+<sup>2</sup> Neben dem sozialmedizinischen Dienst gehören zu den besonderen Beratungs- und Vermittlungsdiensten die Ehe- und Familienberatung, die Behindertenberatung, die Betagtenberatung usw. Sie sind soweit möglich privaten Institutionen zu übertragen. Andernfalls werden diese Dienste durch den Kanton angeboten. Dieser kann sich zur Übernahme solcher Aufgaben auch mit anderen Kantonen zusammenschliessen.
 
-2
+###### Art. 4 Geheimhaltungspflicht und Aktenedition
 
-Neben dem sozialmedizinischen Dienst gehören zu den besonderen
-Beratungs- und Vermittlungsdiensten die Ehe- und Familienberatung, die
-Behindertenberatung, die Betagtenberatung usw. Sie sind soweit möglich
+<sup>1</sup> Die nach dem Sozialhilfegesetz und den dazugehörigen Verordnungen tätigen Personen sind zur Verschwiegenheit über dienstliche Angelegenheiten und Wahrnehmungen gegenüber jedermann verpflichtet. Die Schweigepflicht bleibt auch nach Auflösung des Anstellungsverhältnisses bestehen.
 
-Sozialhilfeverordnung
+<sup>2</sup> Die Sozialbehörden stellen anderen Behörden und Dritten ihre Akten nicht zur Verfügung.
 
-870.11
+<sup>3</sup> Die Geheimhaltungspflicht und das Verbot zur Aktenedition werden durch Entscheid des Vorstehers des kantonalen Fürsorgedepartementes aufgehoben, wenn wichtige Gründe vorliegen.
 
-privaten Institutionen zu übertragen. Andernfalls werden diese Dienste durch
-den Kanton angeboten. Dieser kann sich zur Übernahme solcher Aufgaben
-auch mit anderen Kantonen zusammenschliessen.
-Art. 4
+###### Art. 5 Zeugnisverweigerungsrecht
 
-Geheimhaltungspflicht und Aktenedition
+<sup>1</sup> Den nach dem Sozialhilfegesetz und den dazugehörigen Verordnungen tätigen Personen steht in Gerichts- und Verwaltungsverfahren ein Zeugnisverweigerungsrecht für Tatsachen zu, die sie bei der Ausübung ihrer dienstlichen Tätigkeit wahrgenommen haben.
 
-1
+<sup>2</sup> Das Zeugnisverweigerungsrecht gilt nicht in Verfahren des Kindes- und Erwachsenenschutzes. \*
 
-Die nach dem Sozialhilfegesetz und den dazugehörigen Verordnungen
-tätigen Personen sind zur Verschwiegenheit über dienstliche Angelegenheiten und Wahrnehmungen gegenüber jedermann verpflichtet. Die
-Schweigepflicht bleibt auch nach Auflösung des Anstellungsverhältnisses
-bestehen.
+<sup>3</sup> Es wird aufgehoben durch die schriftliche Einwilligung des Hilfeempfängers.
 
-2
+# 2. Leistungsgrundsätze
 
-Die Sozialbehörden stellen anderen Behörden und Dritten ihre Akten nicht
-zur Verfügung.
+## 2.1. Persönliche Hilfe
 
-3
+###### Art. 6 Arten der Hilfe
 
-Die Geheimhaltungspflicht und das Verbot zur Aktenedition werden durch
-Entscheid des Vorstehers des kantonalen Fürsorgedepartementes
-aufgehoben, wenn wichtige Gründe vorliegen.
-Art. 5
+<sup>1</sup> Zur persönlichen Hilfe gehören insbesondere die Beratung, die Betreuung, die Vermittlung von spezialisierten Institutionen, von ärztlicher, pflegerischer und psychologischer Behandlung, von Heim- und Klinikplätzen, von Erholungs- und Kuraufenthalten, von Lehr- und Arbeitsstellen, die Durchführung von Einkommensverwaltungen, Haushaltanleitungen, die Hilfe beim Einbringen von Beiträgen oder die Vermittlung wirtschaftlicher Hilfe.
 
-Zeugnisverweigerungsrecht
+###### Art. 7 Einbringen von Beiträgen und Leistungen
 
-1
+<sup>1</sup> Die Sozialdienste sind berechtigt, für Hilfesuchende jene Beiträge und Leistungen erhältlich zu machen, auf die sie für ihr persönliches Fortkommen angewiesen sind.
 
-Den nach dem Sozialhilfegesetz und den dazugehörigen Verordnungen
-tätigen Personen steht in Gerichts- und Verwaltungsverfahren ein
-Zeugnisverweigerungsrecht für Tatsachen zu, die sie bei der Ausübung ihrer
-dienstlichen Tätigkeit wahrgenommen haben.
+<sup>2</sup> Wo es die Umstände rechtfertigen, haben die Sozialdienste auch bei privaten und öffentlichen Institutionen um freiwillige Beiträge nachzusuchen.
 
-2
+###### Art. 8 Darlehen
 
-Das Zeugnisverweigerungsrecht gilt nicht in Verfahren der fürsorgerischen
-Freiheitsentziehung.
+<sup>1</sup> Bei einer nachweislich vorübergehenden Notlage kann die Sozialbehörde zur Sicherung des Lebensunterhaltes dem Hilfesuchenden ein Darlehen gewähren.
 
-3
+<sup>2</sup> Der Grundsatz und die Höhe der Verzinsbarkeit, die Rückzahlung und eine allfällige Sicherheitsleitung sind vertraglich festzulegen.
 
-Es wird aufgehoben
-Hilfeempfängers.
+<sup>3</sup> Kann die Rückzahlungsverpflichtung nicht eingehalten werden, so kann das Darlehen durch die Sozialbehörde in eine wirtschaftliche Hilfe umgewandelt werden.
 
-durch
+###### Art. 9 Einkommensverwaltung
 
-die
+<sup>1</sup> Wenn ein Hilfesuchender in Schulden geraten ist oder aus andern Gründen seine Einkünfte nicht zweckmässig zu verwenden vermag, kann die Sozialbehörde eine freiwillige Einkommensverwaltung übernehmen. Sie sorgt für deren zweckmässige Prüfung.
 
-schriftliche
+<sup>2</sup> Die Sozialbehörde kann in diesem Fall die Schuldner mit Zustimmung des Hilfesuchenden anweisen, ihre Zahlungen ganz oder teilweise dem Einkommensverwalter zu leisten.
 
-Einwilligung
+<sup>3</sup> Die Einkommensverwaltung ist auf Begehren des Hilfesuchenden nach erfolgter Prüfung innert 30 Tagen wieder aufzuheben.
 
-des
+## 2.2. Wirtschaftliche Hilfe
 
-II. Leistungsgrundsätze
-A. Persönliche Hilfe
-Art. 6
+###### Art. 10 Ausmass
 
-Arten der Hilfe
+<sup>1</sup> Die wirtschaftliche Hilfe erstreckt sich auf die Gewährung des notwendigen Lebensunterhaltes im Sinne eines sozialen Existenzminimums. Zu den persönlichen Bedürfnissen gehören in vertretbarem Umfang auch Beziehungen zur Umwelt.
 
-Zur persönlichen Hilfe gehören insbesondere die Beratung, die Betreuung,
-die Vermittlung von spezialisierten Institutionen, von ärztlicher, pflegerischer
-und psychologischer Behandlung, von Heim- und Klinikplätzen, von
-Erholungs- und Kuraufenthalten, von Lehr- und Arbeitsstellen, die
-Durchführung von Einkommensverwaltungen, Haushaltanleitungen, die Hilfe
-beim Einbringen von Beiträgen oder die Vermittlung wirtschaftlicher Hilfe.
-Art. 7
+<sup>2</sup> Sie stellt die notwendige ambulante oder stationäre ärztliche oder therapeutische Behandlung und Pflege sicher.
 
-Einbringen von Beiträgen und Leistungen
+<sup>3</sup> Kindern und Jugendlichen ist eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende Ausbildung zu ermöglichen.
 
-1
+<sup>4</sup> Wirtschaftliche Hilfe kann auch dann bewilligt werden, wenn der Hilfesuchende über Vermögenswerte verfügt, deren Realisierung nicht möglich oder nicht zumutbar ist.
 
-Die Sozialdienste sind berechtigt, für Hilfesuchende jene Beiträge und
-Leistungen erhältlich zu machen, auf die sie für ihr persönliches
-Fortkommen angewiesen sind.
+<sup>5</sup> Sofern erhebliche vermögensrechtliche Ansprüche gegenüber Dritten vorhanden sind, ist die Gewährung wirtschaftlicher Hilfe davon abhängig zu machen, dass die Ansprüche der unterstützenden Einwohnergemeinde abgetreten werden. Bestehen die Vermögenswerte der Hilfeempfänger in Grundstücken, so ist die im Rahmen der Hilfe gewährte Leistung grundpfandrechtlich sicherzustellen.
 
-2
+<sup>6</sup> Wirtschaftliche Hilfe darf nicht abgetreten werden.[^3]
 
-Wo es die Umstände rechtfertigen, haben die Sozialdienste auch bei
-privaten und öffentlichen Institutionen um freiwillige Beiträge nachzusuchen.
-Art. 8
+###### Art. 11 Arten
 
-Darlehen
+<sup>1</sup> Wirtschaftliche Hilfe wird in Bargeld, durch Erteilen von Gutsprachen oder auf andere Weise gewährt.
 
-1
+<sup>2</sup> Für Leistungen, die ein Hilfeempfänger von Dritten erwirkt, muss die Sozialbehörde nur einstehen, soweit sie hiefür im voraus Gutsprache geleistet hat.
 
-Bei einer nachweislich vorübergehenden Notlage kann die Sozialbehörde
-zur Sicherung des Lebensunterhaltes dem Hilfesuchenden ein Darlehen
-gewähren.
+<sup>3</sup> In dringenden Fällen, namentlich bei plötzlich eintretender Krankheit oder bei Unglücksfällen, darf die Gutsprache nicht verweigert werden, wenn die Hilfeleistung nach den Umständen sofort gewährt werden musste und die Gutsprache verlangt wird, sobald feststeht, dass für die Hilfeleistung keine andere Kostendeckung erwartet werden kann.
 
-2
+###### Art. 12 Auskunftspflicht
 
-Der Grundsatz und die Höhe der Verzinsbarkeit, die Rückzahlung und eine
-allfällige Sicherheitsleitung sind vertraglich festzulegen.
+<sup>1</sup> Wer um wirtschaftliche Hilfe nachsucht, hat über seine Verhältnisse wahrheitsgetreu Auskunft zu geben und die zur Abklärung erforderlichen Unterlagen einzureichen.
 
-Sozialhilfeverordnung
+<sup>2</sup> Er hat erhebliche Änderungen in seinen Verhältnissen unverzüglich zu melden.
 
-870.11
+<sup>3</sup> Die in der öffentlichen Sozialhilfe tätigen Personen und Amtsstellen sind berechtigt, nötigenfalls bei Dritten Auskünfte einzuholen.
 
-3
+## 2.3. Weitere Hilfe
 
-Kann die Rückzahlungsverpflichtung nicht eingehalten werden, so kann
-das Darlehen durch die Sozialbehörde in eine wirtschaftliche Hilfe
-umgewandelt werden.
-Art. 9
+###### Art. 13 Voraussetzungen
 
-Einkommensverwaltung
+<sup>1</sup> Personen mit beschränkter Selbstbestimmungsfähigkeit erhalten weitere Hilfe, wenn:
 
-1
+- a. \* ohne diese Hilfe voraussichtlich in naher Zukunft eine Massnahme des Kindes- und Erwachsenenschutzes oder eine fürsorgerische Unterbringung angeordnet werden müsste;
+- b. \* eine Massnahme des Kindes- und Erwachsenenschutzes oder eine fürsorgerische Unterbringung aufgehoben wird, die betroffene Person aber zur Vermeidung von Rückfällen oder zu einer hinreichenden sozialen Integration der Hilfe bedarf;
+- c. eine ernstliche Gefahr für das gesundheitliche Wohl der betroffenen Person oder ihrer Angehörigen vermieden oder gemildert werden soll.
 
-Wenn ein Hilfesuchender in Schulden geraten ist oder aus andern Gründen
-seine Einkünfte nicht zweckmässig zu verwenden vermag, kann die
-Sozialbehörde eine freiwillige Einkommensverwaltung übernehmen. Sie
-sorgt für deren zweckmässige Prüfung.
+###### Art. 14 Verhältnismässigkeit
 
-2
+<sup>1</sup> Massnahmen der weiteren Hilfe dürfen erst angeordnet werden, wenn die persönliche Hilfe abgelehnt wird oder sich als erfolglos erwiesen hat.
 
-Die Sozialbehörde kann in diesem Fall die Schuldner mit Zustimmung des
-Hilfesuchenden anweisen, ihre Zahlungen ganz oder teilweise dem
-Einkommensverwalter zu leisten.
+<sup>2</sup> Es ist jene Massnahme der weiteren Hilfe zu wählen, die geeignet ist, den angestrebten Zweck mit dem geringsten Eingriff in die Freiheit des Hilfeempfängers zu erreichen.
 
-3
+<sup>3</sup> Im ganzen Verfahren ist das freiwillige Einverständnis des Hilfeempfängers mit der anzuordnenden Massnahme anzustreben.
 
-Die Einkommensverwaltung ist auf Begehren des Hilfesuchenden nach
-erfolgter Prüfung innert 30 Tagen wieder aufzuheben.
-B. Wirtschaftliche Hilfe
-Art. 10
+<sup>4</sup> Die Massnahme ist regelmässig auf ihren Erfolg hin zu überprüfen und nötigenfalls den veränderten Verhältnissen anzupassen. Ist das Ziel erreicht, so ist die weitere Hilfe oder die einzelne Massnahme aufzuheben.
 
-Ausmass
+# 3. Verfahren
 
-1
+###### Art. 15 Verfahren
 
-Die wirtschaftliche Hilfe erstreckt sich auf die Gewährung des notwendigen
-Lebensunterhaltes im Sinne eines sozialen Existenzminimums. Zu den
-persönlichen Bedürfnissen gehören in vertretbarem Umfang auch
-Beziehungen zur Umwelt.
+<sup>1</sup> Die Einwohnergemeinden besorgen den amtlichen Verkehr untereinander selber. Für die Verfahren (Unterstützungsanzeige, Abrechnung usw.) gelten die Bestimmungen des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger[^4] sinngemäss.
 
-2
+<sup>2</sup> Den amtlichen Verkehr der Einwohnergemeinden mit ausserkantonalen und ausländischen Fürsorgebehörden besorgt ausschliesslich das Sozialamt.
 
-Sie stellt die notwendige ambulante oder stationäre ärztliche oder
-therapeutische Behandlung und Pflege sicher.
+# 4. Schlussbestimmungen
 
-3
+###### Art. 16 Aufhebung bisherigen Rechts
 
-Kindern und Jugendlichen ist eine ihren Bedürfnissen angepasste Pflege
-und Erziehung sowie eine ihren Fähigkeiten entsprechende Ausbildung zu
-ermöglichen.
+<sup>1</sup> Die dieser Verordnung widersprechenden Vorschriften werden aufgehoben, insbesondere:
 
-4
+- a. die Verordnung über die Armeninspektion und die Versorgung armer Kinder vom 29. Mai 1889[^5];
+- b. die Verordnung über die Versorgung in Zwangsarbeits-, Trinkerheil- und Besserungsanstalten vom 27. April 1893[^6];
+- c. die Verordnung betreffend die Fürsorge für Strafentlassene vom 3. März 1928[^7];
+- d. die Verordnung über die soziale Fürsorge vom 26. Februar 1944[^8] und ihre Vollziehungsverordnung vom 12. Juni 1944[^9];
+- e. der Kantonsratsbeschluss betreffend Genehmigung des revidierten Konkordates über die wohnörtliche Unterstützung vom 24. März 1960[^10];
+- f. der Kantonsratsbeschluss betreffend Unterstützung von Bedürftigen mit mehreren Kantonsbürgerrechten vom 21. Juni 1965[^11];
+- g. die Ausführungsbestimmungen zum Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger vom 5. Dezember 1978[^12].
 
-Wirtschaftliche Hilfe kann auch dann bewilligt werden, wenn der
-Hilfesuchende über Vermögenswerte verfügt, deren Realisierung nicht
-möglich oder nicht zumutbar ist.
+###### Art. 17 Inkrafttreten
 
-5
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^13]
 
-Sofern erhebliche vermögensrechtliche Ansprüche gegenüber Dritten
-vorhanden sind, ist die Gewährung wirtschaftlicher Hilfe davon abhängig zu
-machen, dass die Ansprüche der unterstützenden Einwohnergemeinde
-abgetreten werden. Bestehen die Vermögenswerte der Hilfeempfänger in
-Grundstücken, so ist die im Rahmen der Hilfe gewährte Leistung
-grundpfandrechtlich sicherzustellen.
+**Informationen zum Erlass**
 
-6
+Ursprüngliche Fundstelle: OGS 1983, 113
 
-Wirtschaftliche Hilfe darf nicht abgetreten werden.4
+geändert durch
 
-Art. 11
+- Anhang zum Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 3. Mai 2012, in Kraft seit 1. Januar 2013 (OGS 2012, 29 und 43)
 
-Arten
+OGS 1983, 113
 
-1
+# Änderungstabelle - Nach Beschluss
 
-Wirtschaftliche Hilfe wird in Bargeld, durch Erteilen von Gutsprachen oder
-auf andere Weise gewährt.
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.11.1983 | 01.01.1985 | Erlass | Erstfassung | OGS 1983, 113 |
+| 03.05.2012 | 01.01.2013 | Art. 5 Abs. 2 | geändert | OGS 2012, 29 |
+| 03.05.2012 | 01.01.2013 | Art. 13 Abs. 1, a. | geändert | OGS 2012, 29 |
+| 03.05.2012 | 01.01.2013 | Art. 13 Abs. 1, b. | geändert | OGS 2012, 29 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-Für Leistungen, die ein Hilfeempfänger von Dritten erwirkt, muss die
-Sozialbehörde nur einstehen, soweit sie hiefür im voraus Gutsprache
-geleistet hat.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.11.1983 | 01.01.1985 | Erstfassung | OGS 1983, 113 |
+| Art. 5 Abs. 2 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 13 Abs. 1, a. | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
+| Art. 13 Abs. 1, b. | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
 
-3
-
-In dringenden Fällen, namentlich bei plötzlich eintretender Krankheit oder
-bei Unglücksfällen, darf die Gutsprache nicht verweigert werden, wenn die
-Hilfeleistung nach den Umständen sofort gewährt werden musste und die
-Gutsprache verlangt wird, sobald feststeht, dass für die Hilfeleistung keine
-andere Kostendeckung erwartet werden kann.
-
-Sozialhilfeverordnung
-
-Art. 12
-
-870.11
-
-Auskunftspflicht
-
-1
-
-Wer um wirtschaftliche Hilfe nachsucht, hat über seine Verhältnisse
-wahrheitsgetreu Auskunft zu geben und die zur Abklärung erforderlichen
-Unterlagen einzureichen.
-
-2
-
-Er hat erhebliche Änderungen in seinen Verhältnissen unverzüglich zu
-melden.
-
-3
-
-Die in der öffentlichen Sozialhilfe tätigen Personen und Amtsstellen sind
-berechtigt, nötigenfalls bei Dritten Auskünfte einzuholen.
-C. Weitere Hilfe
-Art. 13
-
-Voraussetzungen
-
-Personen mit beschränkter Selbstbestimmungsfähigkeit erhalten weitere
-Hilfe, wenn:
-a. ohne diese Hilfe voraussichtlich in naher Zukunft eine vormundschaftliche Massnahme oder eine fürsorgerische Freiheitsentziehung angeordnet werden müsste;
-b. eine vormundschaftliche Massnahme oder eine fürsorgerische
-Freiheitsentziehung aufgehoben wird, die betroffene Person aber zur
-Vermeidung von Rückfällen oder zu einer hinreichenden sozialen
-Integration der Hilfe bedarf;
-c. eine ernstliche Gefahr für das gesundheitliche Wohl der betroffenen
-Person oder ihrer Angehörigen vermieden oder gemildert werden soll.
-Art. 14
-
-Verhältnismässigkeit
-
-1
-
-Massnahmen der weiteren Hilfe dürfen erst angeordnet werden, wenn die
-persönliche Hilfe abgelehnt wird oder sich als erfolglos erwiesen hat.
-
-2
-
-Es ist jene Massnahme der weiteren Hilfe zu wählen, die geeignet ist, den
-angestrebten Zweck mit dem geringsten Eingriff in die Freiheit des
-Hilfeempfängers zu erreichen.
-
-3
-
-Im ganzen Verfahren ist das freiwillige Einverständnis des Hilfeempfängers
-mit der anzuordnenden Massnahme anzustreben.
-
-4
-
-Die Massnahme ist regelmässig auf ihren Erfolg hin zu überprüfen und
-nötigenfalls den veränderten Verhältnissen anzupassen. Ist das Ziel erreicht,
-so ist die weitere Hilfe oder die einzelne Massnahme aufzuheben.
-
-III. Verfahren
-Art. 15
-
-Verfahren
-
-1
-
-Die Einwohnergemeinden besorgen den amtlichen Verkehr untereinander
-selber. Für die Verfahren (Unterstützungsanzeige, Abrechnung usw.) gelten
-die Bestimmungen des Bundesgesetzes über die Zuständigkeit für die
-Unterstützung Bedürftiger5 sinngemäss.
-
-2
-
-Den amtlichen Verkehr der Einwohnergemeinden mit ausserkantonalen
-und ausländischen Fürsorgebehörden besorgt ausschliesslich das
-Sozialamt.
-
-Sozialhilfeverordnung
-
-870.11
-
-IV. Schlussbestimmungen
-Art. 16
-
-Aufhebung bisherigen Rechts
-
-Die dieser Verordnung widersprechenden Vorschriften werden aufgehoben,
-insbesondere:
-a. die Verordnung über die Armeninspektion und die Versorgung armer
-Kinder vom 29. Mai 18896;
-b. die Verordnung über die Versorgung in Zwangsarbeits-, Trinkerheil- und
-Besserungsanstalten vom 27. April 18937;
-c. die Verordnung betreffend die Fürsorge für Strafentlassene vom 3. März
-19288;
-d. die Verordnung über die soziale Fürsorge vom 26. Februar 19449 und
-ihre Vollziehungsverordnung vom 12. Juni 194410;
-e. der Kantonsratsbeschluss betreffend Genehmigung des revidierten
-Konkordates über die wohnörtliche Unterstützung vom 24. März 196011;
-f. der Kantonsratsbeschluss betreffend Unterstützung von Bedürftigen mit
-mehreren Kantonsbürgerrechten vom 21. Juni 196512;
-g. die Ausführungsbestimmungen zum Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger vom 5. Dezember 197813.
-Art. 17
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.14
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-
-LB XVIII, 273
-LB XVIII, 259
-SR 210
-Art. 164 Abs. 1 OR (SR 220)
-SR 851.1
-LB II, 83
-LB II, 393
-LB VI, 182
-LB VIII, 31
-LB VIII, 34
-LB X, 177
-LB XI, 249
-LB XVI, 230
-Vom Regierungsrat auf 1. Januar 1985 in Kraft gesetzt
+[^1]: GDB 870.1
+[^2]: SR 210
+[^3]: Art. 164 Abs. 1 OR (SR 220)
+[^4]: SR 851.1
+[^5]: OGS 1900, 22
+[^6]: OGS 1900, 80
+[^7]: OGS 1932, 52
+[^8]: OGS 1950, 11
+[^9]: OGS 1950, 12
+[^10]: OGS 1962, 41
+[^11]: OGS 1966, 74
+[^12]: OGS 1978, 53
+[^13]: Vom Regierungsrat auf 1. Januar 1985 in Kraft gesetzt
