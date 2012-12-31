@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "811.01"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/105893/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/105903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20182"
 format: "pdf"
 ---
@@ -521,8 +521,8 @@ publique ou l'intégrité sexuelle.
 3 Ils sont autorisés, en dépit du secret professionnel qui les lie, à informer les autorités compétentes de
 
 tout fait permettant de conclure, dans le cadre de l'exécution de peines ou de mesures privatives de liberté
-ou d'une privation de liberté à des fins d'assistance, à la dangerosité d'un patient ou d'une patiente ou, en
-cas de dangerosité reconnue, à une modification de celle-ci.
+ou d'un placement [Teneur du 1. 2. 2012] à des fins d'assistance, à la dangerosité d'un patient ou d'une
+patiente ou, en cas de dangerosité reconnue, à une modification de celle-ci.
 4 Ils sont libérés de l'obligation de dénoncer au Ministère public les crimes poursuivis d'office qui est
 
 inscrite à l'article 48 alinéa 1 de la loi du 11 juin 2009 portant introduction du code de procédure civile, du
@@ -606,7 +606,7 @@ Commission cantonale d'éthique.
 uniquement si elles ont donné leur consentement écrit après explication complète et compréhensible. Le
 Conseil-exécutif détermine en se fondant sur les normes reconnues dans l'ensemble de la Suisse à
 quelles conditions une recherche expérimentale est autorisée, à titre exceptionnel, sur des personnes
-incapables de discernement, mineures ou interdites.
+mineures, incapables de discernement ou sous curatelle de portée générale [Teneur du 1. 2. 2012] .
 3 Sont seules autorisées à pratiquer la recherche expérimentale les personnes bénéficiant des
 
 qualifications scientifiques requises et respectant les principes qui la régissent.
@@ -716,104 +716,17 @@ thérapeutique que si le patient ou la patiente a donné son consentement après
 
 vie ou la santé du patient ou de la patiente et si personne n'a connaissance d'une manifestation d'opinion
 contraire. Le consentement doit être demandé dès que les circonstances le permettent.
-Art. 40a [Introduit le 6. 2. 2001]
+Art. 40a
 
-3.2 Incapacité de discernement
-1 Si le patient ou la patiente est incapable de discernement, le professionnel ou la professionnelle de la
-
-santé est tenu(e) d'obtenir le consentement de son représentant ou de sa représentante légale. Il ou elle
-peut toutefois exécuter la mesure nécessaire sans ou contre la volonté du patient ou de la patiente lorsque
-la vie ou la santé de celui-ci ou de celle-ci ne peuvent pas être préservées d'une autre manière. L'autorité
-tutélaire doit alors en être informée immédiatement.
-2 Si le patient ou la patiente est incapable de discernement et n'a pas de représentant ou de
-
-représentante légale, le professionnel ou la professionnelle de la santé prend l'avis de la famille ou des
-proches et agit selon les intérêts objectifs du patient ou de la patiente, de sa volonté présumée et des
-éventuelles dispositions prises lorsqu'il ou elle était capable de discernement. Les interventions
-importantes ou comportant de gros risques ne peuvent être pratiquées que lorsque la vie ou la santé du
-patient ou de la patiente ne peuvent être préservées d'une autre manière.
-Art. 40b [Introduit le 6. 2. 2001]
-3.3 Dispositions des patients et des patientes
-1 Si une personne a manifesté oralement ou par écrit, alors qu'elle était capable de discernement, le désir
-
-ou le refus de se voir administrer des mesures thérapeutiques au cas où elle deviendrait incapable de
-discernement, le professionnel ou la professionnelle de la santé doit en tenir compte dans la mesure où le
-droit le permet.
-2 Tout individu peut désigner par anticipation la ou les personnes dont il faudra prendre l'avis et
-
-auxquelles il conviendra d'exposer les mesures à prendre au cas où il ne serait plus capable de
-discernement.
-3 Les dispositions prises par anticipation ne lient plus le professionnel ou la professionnelle de la santé
-
-lorsqu'il ou elle apprend que le patient ou la patiente a changé d'avis.
+... [Abrogé le 1. 2. 2012]
+Art. 40b
+... [Abrogé le 1. 2. 2012]
 Art. 40c [Introduit le 6. 2. 2001]
 4. Dispositions d'exécution
 Le Conseil-exécutif édicte des dispositions d'exécution concernant les droits et les devoirs des patients.
-2. Mesures médicales de contrainte [Introduit le 6. 2. 2001]
-Art. 41 [Teneur du 6. 2. 2001]
-1. Champ d'application, principe
-1 Les dispositions sur les mesures médicales de contrainte ci-après s'appliquent aux personnes placées
-
-dans un établissement en vertu des dispositions fédérales et cantonales sur la privation de liberté à des
-fins d'assistance.
-2 Les mesures médicales de contrainte au sens de la présente loi sont des mesures prises contre la
-
-volonté de la personne concernée afin de garantir ou d'améliorer son état de santé ou de protéger des
-tiers. Entrent en ligne de compte en particulier le traitement médicamenteux, l'isolement, la contention ou
-la limitation des contacts avec l'extérieur.
-3 Les droits et devoirs généraux des patients et des patientes sont également applicables lorsque des
-
-mesures médicales de contrainte sont ordonnées, pour autant que les articles ci-après n'en disposent
-autrement.
-Art. 41a [Introduit le 6. 2. 2001]
-2. Conditions
-Les mesures médicales de contrainte sont autorisées uniquement si le patient ou la patiente a refusé des
-mesures volontaires ou que ces dernières font défaut et que son comportement
-a
-
-compromet gravement sa sécurité ou sa santé;
-
-b
-
-présente un danger immédiat pour l'intégrité corporelle ou la vie de tiers;
-
-c
-
-perturbe gravement la vie en commun en raison d'une attitude profondément antisociale ou d'un
-potentiel très destructeur.
-
-Art. 41b [Introduit le 6. 2. 2001]
-3. Dispositions générales
-
-1 La direction médicale de l'établissement est seule habilitée à ordonner, exécuter et lever une mesure
-
-médicale de contrainte sur proposition du médecin traitant.
-2 Il importe de mettre en œuvre tous les moyens possibles afin d'éviter la prise de mesures médicales de
-
-contrainte. Les personnes concernées doivent être laissées en liberté dès lors que leur propre sécurité et
-la sécurité publique le permettent.
-3 Il y a lieu d'opter pour la mesure médicale de contrainte la moins rigoureuse possible, qui doit en outre
-
-être limitée au laps de temps requis par les conditions qui l'ont justifiée.
-Art. 41c [Introduit le 6. 2. 2001]
-4. Information, dispositions des patients et patientes
-1 Les personnes doivent être averties des mesures médicales de contraintes ordonnées à leur encontre et
-
-de leur droit de recours. Leur famille ou un proche par elles désigné doivent en être informés en bonne et
-due forme.
-2 Les dispositions des patients et patientes doivent être prises en compte conformément aux normes
-
-légales pour autant que le but visé par la mesure médicale de contrainte puisse être atteint.
-Art. 41d [Introduit le 6. 2. 2001]
-5. Recours
-La personne qui s'est vu ordonner une mesure médicale de contrainte ou un proche peut former un
-recours écrit dans les dix jours suivant la décision auprès de la Commission de recours en matière de
-privation de liberté à des fins d'assistance. La procédure est régie par les dispositions de la loi sur la
-privation de liberté à des fins d'assistance et sur d'autres mesures de l'assistance personnelle.
-Art. 41e [Introduit le 6. 2. 2001]
-6. Dispositions d'exécution
-Le Conseil-exécutif édicte par voie d'ordonnance les dispositions d'exécution requises pour ordonner,
-exécuter et lever les mesures médicales de contrainte.
+2. ... [Abrogé le 1. 2. 2012]
+Art. 41 à 41e
+... [Abrogés le 1. 2. 2012]
 IV. Aspects financiers [Teneur du 6. 2. 2001]
 Art. 42
 Frais de la police sanitaire et de l'administration
@@ -835,7 +748,6 @@ La perception d'émoluments est régie par les dispositions de la loi sur les fi
 Art. 45a à 45d
 ... [Abrogés le 5. 6. 2005]
 V. Voies de recours, dispositions pénales et introduction de la loi [Teneur du 6. 2. 2001]
-
 1. Voies de recours et dispositions pénales
 Art. 46 [Teneur du 17. 9. 1992]
 1. Voies de recours
@@ -916,6 +828,7 @@ Autorisations
 Les autorisations obtenues avant l'entrée en vigueur de la présente loi gardent leur validité pour la durée
 prévue. Les révocations ou retraits sont régis par les dispositions de la présente loi.
 Art. 52
+
 Pharmacies privées
 1 Les médecins qui tiennent une pharmacie privée au moment où la présente loi entre en vigueur, sans
 
@@ -953,7 +866,6 @@ le vice-chancelier: Nuspliger
 Appendice
 2.12.1984 L
 BL 1984/197; en vigueur dès le 1. 1. 1985
-
 Modifications
 17.9.1992 D
 BL 1992/346; en vigueur dès le 15. 12. 1992
@@ -968,6 +880,7 @@ l'article 43 de la loi sur la santé publique.
 ROB 97–3; en vigueur dès le 1. 2. 1997
 29.10.1997 O
 ROB 97–95; en vigueur dès le 1. 1. 1998
+
 9.9.1997 L
 ROB 98–12 (II.); L sur les uvres sociales; en vigueur dès le 1. 7. 1998
 27.11.2000 L
@@ -1013,3 +926,5 @@ de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur d
 
 19.1.2010 L
 ROB 10–86; en vigueur dès le 1. 1. 2011
+1.2.2012 L
+ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
