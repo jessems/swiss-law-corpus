@@ -3,661 +3,828 @@ jurisdiction: "BE"
 number: "661.733"
 title: "Verordnung über den Bezug und die Verzinsung von Abgaben und anderen zum Inkasso übertragenen Forderungen, über Zahlungserleichterungen, Erlass sowie Abschreibungen infolge Uneinbringlichkeit"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/109371/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/109389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20539"
 format: "pdf"
 ---
 
+1
+
 661.733
-18. Oktober 2000
 
 Verordnung
 über den Bezug und die Verzinsung von Abgaben und anderen zum
 Inkasso übertragenen Forderungen, über Zahlungserleichterungen,
-Erlass sowie Abschreibungen infolge Uneinbringlichkeit
-(Bezugsverordnung, BEZV) [Titel Fassung vom 29. 10. 2003]
+Erlass sowie Abschreibungen infolge Uneinbringlichkeit *
+(Bezugsverordnung, BEZV)
+vom 18.10.2000 (Stand 01.01.2013)
+
 Der Regierungsrat des Kantons Bern,
-Gestützt auf Artikel 246 des Steuergesetzes vom 21. Mai 2000 (StG) [BSG 661.11], [Ingress Fassung vom
-2. 6. 2010]
-
-auf Antrag der Finanzdirektion,
+Gestützt auf Artikel 246 des Steuergesetzes vom 21. Mai 2000 (StG) 1),
+auf Antrag der Finanzdirektion, *
 beschliesst:
-1. Geltungsbereich
-Art. 1 [Fassung vom 2. 6. 2010]
-1 Diese Verordnung gilt für sämtliche dem Kanton zum Inkasso übertragenen Steuern, Gebühren, Bussen
 
-und anderen Forderungen unter Einbezug von Zahlungserleichterungen, Steuererlass sowie
-Abschreibungen infolge Uneinbringlichkeit, soweit nicht die Bundesgesetzgebung eigene Normen vorsieht.
-2 Die Stellung eingetragener Partnerinnen oder Partner entspricht in dieser Verordnung derjenigen von
+1 Geltungsbereich
+Art. 1 *
+1
+Diese Verordnung gilt für sämtliche dem Kanton zum Inkasso übertragenen
+Steuern, Gebühren, Bussen und anderen Forderungen unter Einbezug von
+Zahlungserleichterungen, Steuererlass sowie Abschreibungen infolge Uneinbringlichkeit, soweit nicht die Bundesgesetzgebung eigene Normen vorsieht.
+2
 
-Ehegatten.
-2. Steuerbezug
-Art. 2 [Fassung vom 2. 6. 2010]
+Die Stellung eingetragener Partnerinnen oder Partner entspricht in dieser Verordnung derjenigen von Ehegatten.
+
+2 Steuerbezug
+Art. 2 *
+
 Fälligkeit
 1. Raten
-Die Raten für die periodischen Kantons-, Gemeinde- und Kirchensteuern der natürlichen Personen
-werden wie folgt fällig:
+1
+Die Raten für die periodischen Kantons-, Gemeinde- und Kirchensteuern der
+natürlichen Personen werden wie folgt fällig:
 a
-
-die erste Rate am 20. Mai,
-
 b
-
-die zweite Rate am 20. August und
-
 c
 
+1)
+
+die erste Rate am 20. Mai,
+die zweite Rate am 20. August und
 die dritte Rate am 20. November des Steuerjahres.
+
+BSG 661.11
+* Änderungstabellen am Schluss des Erlasses
+00-101
+
+661.733
+
+2
 
 Art. 3
 2. Akontozahlungen
-Für juristische Personen werden die wiederkehrenden Kantons-, Gemeinde- und Kirchensteuern mit
-Akontozahlungen im Abstand von vier Monaten, erstmals vier Monate nach Beginn des Geschäftsjahres,
-fällig.
+1
+Für juristische Personen werden die wiederkehrenden Kantons-, Gemeindeund Kirchensteuern mit Akontozahlungen im Abstand von vier Monaten, erstmals vier Monate nach Beginn des Geschäftsjahres, fällig.
 Art. 4
 3. Ausnahmen
-Steuerbeträge, die den von der Finanzdirektion festgesetzten Mindestbetrag für die Rechnungsstellung
-nicht erreichen, sind vom Steuerbezug in Raten ausgenommen.
+1
+Steuerbeträge, die den von der Finanzdirektion festgesetzten Mindestbetrag
+für die Rechnungsstellung nicht erreichen, sind vom Steuerbezug in Raten ausgenommen.
 Art. 5
+
 Provisorische Steuerrechnungen
 1. periodische Steuern
-1 Der provisorische Steuerbezug stellt bei den periodischen Steuern auf die aktuellsten verarbeiteten
+1
+Der provisorische Steuerbezug stellt bei den periodischen Steuern auf die aktuellsten verarbeiteten Daten ab.
+2
 
-Daten ab.
-2 Sofern die steuerpflichtige Person ihre Mitwirkungspflichten nicht erfüllt, kann der mutmasslich
+Sofern die steuerpflichtige Person ihre Mitwirkungspflichten nicht erfüllt, kann
+der mutmasslich geschuldete Betrag festgelegt und der provisorischen Rechnung zugrunde gelegt werden.
+3
 
-geschuldete Betrag festgelegt und der provisorischen Rechnung zugrunde gelegt werden.
-
-3 Bei Ehegatten erfolgt die Aufteilung der im Jahr der Scheidung oder Trennung gemeinsam in Rechnung
-
-gestellten und bezahlten Beträge nach Artikel 233 Absatz 3 StG, wenn die Ehegatten nicht innert 30
-Tagen seit Eröffnung der Schlussabrechnung gemeinsam einen anderen Antrag stellen. [Eingefügt am 17.
-10. 2007]
-
+Bei Ehegatten erfolgt die Aufteilung der im Jahr der Scheidung oder Trennung
+gemeinsam in Rechnung gestellten und bezahlten Beträge nach Artikel 233 Absatz 3 StG, wenn die Ehegatten nicht innert 30 Tagen seit Eröffnung der
+Schlussabrechnung gemeinsam einen anderen Antrag stellen. *
 Art. 6
 2. Grundstückgewinnsteuer
-Bei der Grundstückgewinnsteuer bildet die bei der Grundbuchanmeldung abgegebene Selbstdeklaration
-oder der mutmasslich geschuldete Steuerbetrag gemäss Meldung des Grundbuchamts Grundlage für den
-provisorischen Bezug.
+1
+Bei der Grundstückgewinnsteuer bildet die bei der Grundbuchanmeldung abgegebene Selbstdeklaration oder der mutmasslich geschuldete Steuerbetrag
+gemäss Meldung des Grundbuchamts Grundlage für den provisorischen Bezug.
 Art. 7
 Rückerstattung
-1 Ein in Rechnung gestellter und bezahlter, aber gemäss rechtskräftiger Veranlagung nicht geschuldeter
+1
+Ein in Rechnung gestellter und bezahlter, aber gemäss rechtskräftiger Veranlagung nicht geschuldeter Steuerbetrag wird der steuerpflichtigen Person nebst
+Vergütungszins zurückerstattet. *
+2
 
-Steuerbetrag wird der steuerpflichtigen Person nebst Vergütungszins zurückerstattet. [Fassung vom 2. 6.
-2010]
-2 Eine Rückzahlung erfolgt nur bei fehlender Verrechnungsmöglichkeit.
-3 Der Mindestbetrag für eine Rückzahlung wird von der Finanzdirektion bestimmt.
-4 Rückzahlungsbeträge, die den Mindestbetrag nicht erreichen, verfallen, sofern eine offene,
+Eine Rückzahlung erfolgt nur bei fehlender Verrechnungsmöglichkeit.
 
-verrechenbare Gegenforderung fehlt.
-5 Leben Ehegatten nicht mehr in tatsächlich und rechtlich ungetrennter Ehe, erfolgt die Rückerstattung
+3
 
-von gemeinsam in Rechnung gestellten und bezahlten Beträgen je zur Hälfte an jeden Ehegatten, wenn
-diese nicht innert 30 Tagen seit Eröffnung der Schlussabrechnung gemeinsameinen anderen Antrag
-stellen. [Eingefügt am 17. 10. 2007]
+Der Mindestbetrag für eine Rückzahlung wird von der Finanzdirektion bestimmt.
+4
+
+Rückzahlungsbeträge, die den Mindestbetrag nicht erreichen, verfallen, sofern eine offene, verrechenbare Gegenforderung fehlt.
+
+3
+
+661.733
+
+5
+
+Leben Ehegatten nicht mehr in tatsächlich und rechtlich ungetrennter Ehe, erfolgt die Rückerstattung von gemeinsam in Rechnung gestellten und bezahlten
+Beträgen je zur Hälfte an jeden Ehegatten, wenn diese nicht innert 30 Tagen
+seit Eröffnung der Schlussabrechnung gemeinsameinen anderen Antrag stellen. *
 Art. 8
 Verrechnung
-1 Rückzahlbare Steuerbeträge und weitere Zahlungsverpflichtungen auch aus steuerfremden, zum Bezug
+1
+Rückzahlbare Steuerbeträge und weitere Zahlungsverpflichtungen auch aus
+steuerfremden, zum Bezug übertragenen Forderungen des Kantons und seiner
+Anstalten können mit sämtlichen Gegenforderungen verrechnet werden, für deren Bezug die Inkassobehörden zuständig sind. *
+2
 
-übertragenen Forderungen des Kantons und seiner Anstalten können mit sämtlichen Gegenforderungen
-verrechnet werden, für deren Bezug die Inkassobehörden zuständig sind. [Fassung vom 10. 11. 2004]
-2 Die Verrechnung erfolgt zunächst mit gleichen Gegenforderungen.
-3 Verbleibende Überschüsse werden an Gegenforderungen aus direkten Kantons-, Gemeinde- oder
+Die Verrechnung erfolgt zunächst mit gleichen Gegenforderungen.
 
-Kirchensteuern angerechnet.
-4 Die weiteren Verrechnungen erfolgen vorrangig mit Forderungen aus der direkten Bundessteuer vor den
+3
 
-übrigen der Inkassobehörde zum Bezug übertragenen Gegenforderungen.
-5 Rückzahlbare Steuerbeträge an Ehegatten können mit gemeinsamen Gegenforderungen verrechnet
+Verbleibende Überschüsse werden an Gegenforderungen aus direkten
+Kantons-, Gemeinde- oder Kirchensteuern angerechnet.
+4
 
-werden. Als Gegenforderungen gelten Raten, provisorische Rechnungen, Schlussrechnungen und weitere
-zum Bezug übertragene Forderungen. Gegenforderungen, welche nur gegenüber einem der Ehegatten
-bestehen, können nur bis zur Hälfte der rückzahlbaren Steuerbeträge verrechnet werden. [Eingefügt am
-17. 10. 2007]
+Die weiteren Verrechnungen erfolgen vorrangig mit Forderungen aus der direkten Bundessteuer vor den übrigen der Inkassobehörde zum Bezug übertragenen Gegenforderungen.
+5
 
-Art. 8a [Eingefügt am 2. 6. 2010]
+Rückzahlbare Steuerbeträge an Ehegatten können mit gemeinsamen Gegenforderungen verrechnet werden. Als Gegenforderungen gelten Raten, provisorische Rechnungen, Schlussrechnungen und weitere zum Bezug übertragene
+Forderungen. Gegenforderungen, welche nur gegenüber einem der Ehegatten
+bestehen, können nur bis zur Hälfte der rückzahlbaren Steuerbeträge verrechnet werden. *
+Art. 8a *
 Vorauszahlungen
-1 Für die periodischen Kantons-, Gemeinde- und Kirchensteuern der natürlichen Personen können
+1
+Für die periodischen Kantons-, Gemeinde- und Kirchensteuern der natürlichen Personen können Vorauszahlungen geleistet werden.
+2
 
-Vorauszahlungen geleistet werden.
-2 Als Vorauszahlungen gelten Steuerzahlungen, welche vor der Fälligkeit der Ratenrechnungen geleistet
+Als Vorauszahlungen gelten Steuerzahlungen, welche vor der Fälligkeit der
+Ratenrechnungen geleistet werden.
+3
 
-werden.
-3 Vorauszahlungen, welche die für das laufende Steuerjahr voraussichtlich geschuldeten Steuern
+Vorauszahlungen, welche die für das laufende Steuerjahr voraussichtlich geschuldeten Steuern wesentlich übersteigen, werden ohne Vorauszahlungszins
+zurückerstattet.
+4
 
-wesentlich übersteigen, werden ohne Vorauszahlungszins zurückerstattet.
-4 Vorbehalten bleibt die Verrechnung der Vorauszahlungen mit Forderungen nach Artikel 8.
-5 Die Anrechnung der Vorauszahlungen an die Ratenrechnungen erfolgt zum Zeitpunkt des Ablaufs der
+Vorbehalten bleibt die Verrechnung der Vorauszahlungen mit Forderungen
+nach Artikel 8.
+5
 
-Zahlungsfrist der jeweiligen Ratenrechnung.
-Art. 8b [Eingefügt am 2. 6. 2010]
+Die Anrechnung der Vorauszahlungen an die Ratenrechnungen erfolgt zum
+Zeitpunkt des Ablaufs der Zahlungsfrist der jeweiligen Ratenrechnung.
 
+661.733
+
+4
+
+Art. 8b *
 Vorauszahlungszins
-1 Vorauszahlungen werden bis zur Anrechnung an die Raten verzinst. Darüber hinausgehende
+1
+Vorauszahlungen werden bis zur Anrechnung an die Raten verzinst. Darüber
+hinausgehende Vorauszahlungen werden bis zum Ende des Steuerjahres verzinst.
+2
 
-Vorauszahlungen werden bis zum Ende des Steuerjahres verzinst.
-2 Vorauszahlungszinsen und allfällige Vorauszahlungsüberschüsse werden als Vorauszahlungen für das
+Vorauszahlungszinsen und allfällige Vorauszahlungsüberschüsse werden als
+Vorauszahlungen für das Folgejahr behandelt und entsprechend ausgewiesen.
+Art. 9 *
 
-Folgejahr behandelt und entsprechend ausgewiesen.
-Art. 9 [Fassung vom 2. 6. 2010]
 Verzugs-, Vergütungs- und Vorauszahlungszins
 1. Geltungsbereich
-1 Die Regelung der Verzugs- und Vergütungszinspflicht und der Zinsberechnung gilt für die Kantons-,
+1
+Die Regelung der Verzugs- und Vergütungszinspflicht und der Zinsberechnung gilt für die Kantons-, Gemeinde- und Kirchensteuern, die an der Quelle
+erhobenen Steuern, die Nachsteuern sowie die im Rahmen des Steuerstrafrechts ausgesprochenen Bussen und Kosten.
+2
 
-Gemeinde- und Kirchensteuern, die an der Quelle erhobenen Steuern, die Nachsteuern sowie die im
-Rahmen des Steuerstrafrechts ausgesprochenen Bussen und Kosten.
-2 Die Regelung des Vorauszahlungszinses gilt für die Vorauszahlungen der periodischen Kantons-,
-
-Gemeinde- und Kirchensteuern der natürlichen Personen.
+Die Regelung des Vorauszahlungszinses gilt für die Vorauszahlungen der periodischen Kantons-, Gemeinde- und Kirchensteuern der natürlichen Personen.
 Art. 10
 2. Grundsätze
-1 Für Verzugs- und Vergütungszinsen gelten die gleichen Berechnungsregeln.
-2 Verzugszinsen stellen steuerlich abzugsfähige Schuldzinsen, Vergütungs- und Vorauszahlungszinsen
+1
+Für Verzugs- und Vergütungszinsen gelten die gleichen Berechnungsregeln.
+2
 
-[Fassung vom 2. 6. 2010] dagegen steuerbaren Vermögensertrag dar.
-
-Art. 11
+Verzugszinsen stellen steuerlich abzugsfähige Schuldzinsen, Vergütungsund Vorauszahlungszinsen dagegen steuerbaren Vermögensertrag dar. *
+Art. 11 *
 3. Zinspflicht
+1
 Die Zinspflicht für Verzugs- und Vergütungszinsen besteht nur für in Rechnung gestellte Steuerbeträge.
-[Fassung vom 2. 6. 2010]
-
-Art. 12 [Fassung vom 2. 6. 2010]
+Art. 12 *
 4. Festsetzung des Zinssatzes
-1 Die Prozentsätze für Verzugs-, Vergütungs- und Vorauszahlungszinsen werden entsprechend dem
+1
+Die Prozentsätze für Verzugs-, Vergütungs- und Vorauszahlungszinsen werden entsprechend dem bestehenden und zu erwartenden Zinsniveau jeweils
+für ein Steuerjahr festgesetzt. Sie sind im Anhang aufgeführt.
+2
 
-bestehenden und zu erwartenden Zinsniveau jeweils für ein Steuerjahr festgesetzt. Sie sind im Anhang
-aufgeführt.
-2 Für die darauf folgenden Steuerjahre gelten diese Zinssätze unter Vorbehalt einer anders lautenden
-
-Festsetzung weiter.
-Art. 13
+Für die darauf folgenden Steuerjahre gelten diese Zinssätze unter Vorbehalt
+einer anders lautenden Festsetzung weiter.
+Art. 13 *
 5. Betroffenes Steuerjahr
-Die vom Regierungsrat festgesetzten Zinssätze für Verzugs-, Vergütungs- und Vorauszahlungszinsen
-bleiben für das betreffende Steuerjahr unverändert. [Fassung vom 2. 6. 2010]
+1
+Die vom Regierungsrat festgesetzten Zinssätze für Verzugs-, Vergütungsund Vorauszahlungszinsen bleiben für das betreffende Steuerjahr unverändert.
+
+5
+
+661.733
+
 Art. 14
 6. Entscheid
-Unter einem Entscheid im Zusammenhang mit der Zinsberechnung ist jede Festsetzung und Veränderung
-der dem Bezug zugrunde gelegten Steuerdaten zu verstehen.
+1
+Unter einem Entscheid im Zusammenhang mit der Zinsberechnung ist jede
+Festsetzung und Veränderung der dem Bezug zugrunde gelegten Steuerdaten
+zu verstehen.
 Art. 15
+
 Berechnung
 1. Allgemein
-Die Verzugs- und Vergütungszinsen berechnen sich nach der Staffelverzinsung; bei jeder
-Saldoveränderung wird der Zinsbetrag neu ermittelt.
-Art. 16 [Fassung vom 29. 10. 2003]
+1
+Die Verzugs- und Vergütungszinsen berechnen sich nach der Staffelverzinsung; bei jeder Saldoveränderung wird der Zinsbetrag neu ermittelt.
+Art. 16 *
 2. Unterschiedliche Beträge
-1 Bei unterschiedlichen Beträgen von Schlussabrechnung (definitive Abrechnung) und letztem Entscheid
+1
+Bei unterschiedlichen Beträgen von Schlussabrechnung (definitive Abrechnung) und letztem Entscheid dient der niedrigere Betrag als Berechnungsgrundlage für die Ratenverzinsung.
+2
 
-dient der niedrigere Betrag als Berechnungsgrundlage für die Ratenverzinsung.
-
-2 Für die Zinsberechnung nach der Schlussabrechnung (definitive Abrechnung) bestimmt der letzte
-
-Entscheid den geschuldeten Steuerbetrag.
+Für die Zinsberechnung nach der Schlussabrechnung (definitive Abrechnung)
+bestimmt der letzte Entscheid den geschuldeten Steuerbetrag.
 Art. 17
 3. Saldoveränderungen
-1 Saldoveränderungen zugunsten der steuerpflichtigen Person wirken sich mit ihrem Eintritt aus.
+1
+Saldoveränderungen zugunsten der steuerpflichtigen Person wirken sich mit
+ihrem Eintritt aus. Vorbehalten bleibt die Rückerstattungsfrist gemäss Artikel 22
+Absatz 3 dieser Verordnung.
+2
 
-Vorbehalten bleibt die Rückerstattungsfrist gemäss Artikel 22 Absatz 3 dieser Verordnung.
-2 Änderungen zu ihren Ungunsten entfalten erst vom 31. Tag an nach Fälligkeit ihre Wirkung.
-
+Änderungen zu ihren Ungunsten entfalten erst vom 31. Tag an nach Fälligkeit
+ihre Wirkung.
 Art. 18
 4. Mindestbeträge
-Die Finanzdirektion legt die Mindestbeträge fest, bis zu denen Verzugszinsen nicht eingefordert werden
-und für Vergütungszinsen keine Rückzahlung erfolgt.
+1
+Die Finanzdirektion legt die Mindestbeträge fest, bis zu denen Verzugszinsen
+nicht eingefordert werden und für Vergütungszinsen keine Rückzahlung erfolgt.
 Art. 19
 5. verspätete Zahlung
-Auf den nicht oder verspätet bezahlten Steuerbeträgen wird vom 31. Tag an nach Fälligkeit ein
-Verzugszins erhoben.
-Art. 20 [Fassung vom 29. 10. 2003]
+1
+Auf den nicht oder verspätet bezahlten Steuerbeträgen wird vom 31. Tag an
+nach Fälligkeit ein Verzugszins erhoben.
+Art. 20 *
 6. Ruhen der Zinspflicht
-Während der Zahlungsfrist der Schlussabrechnung (definitive Abrechnung) und des letzten Entscheides
-ruht die Verzugszinspflicht.
+1
+Während der Zahlungsfrist der Schlussabrechnung (definitive Abrechnung)
+und des letzten Entscheides ruht die Verzugszinspflicht.
+
+661.733
+
+6
+
 Art. 21
 7. Tilgung der Steuerschuld
-Eine Steuerschuld gilt mit der Gutschrift auf dem Konto der Bezugsbehörde als bezahlt.
+1
+Eine Steuerschuld gilt mit der Gutschrift auf dem Konto der Bezugsbehörde
+als bezahlt.
 Art. 22
 8. Vergütungszins
-1 Der Vergütungszins wird für die Zeit von der Zahlung des Steuerbetrages, frühestens von der Fälligkeit
+1
+Der Vergütungszins wird für die Zeit von der Zahlung des Steuerbetrages, frühestens von der Fälligkeit der ersten Rate an, ohne Unterbrechung bis zum
+Datum des letzten Entscheides berechnet.
+2
 
-der ersten Rate an, ohne Unterbrechung bis zum Datum des letzten Entscheides berechnet.
-2 Bei einer Verrechnung berechnet sich der Vergütungszins ab deren Vornahme.
-3 Erfolgt eine Rückerstattung nicht innert 30 Tagen seit der Eröffnung der Verfügung, so werden
+Bei einer Verrechnung berechnet sich der Vergütungszins ab deren Vornahme.
+3
 
-Steuerbeträge vom Zeitpunkt der Verfügungseröffnung bis zur Rückerstattung verzinst.
-4 Begründet ein Entscheid eine Steuerschuld, berechnen sich vorher entstandene Vergütungszinsen bis
+Erfolgt eine Rückerstattung nicht innert 30 Tagen seit der Eröffnung der Verfügung, so werden Steuerbeträge vom Zeitpunkt der Verfügungseröffnung bis zur
+Rückerstattung verzinst.
+4
 
-zum Ablauf der in diesem Entscheid festgelegten Zahlungsfrist.
+Begründet ein Entscheid eine Steuerschuld, berechnen sich vorher entstandene Vergütungszinsen bis zum Ablauf der in diesem Entscheid festgelegten
+Zahlungsfrist.
 Art. 23
+
 Sonderfälle
 1. Erbschafts- und Schenkungssteuer
-Für die Erbschafts- und Schenkungssteuer ist der Zinssatz des Jahres massgebend, in dem die Steuer
-veranlagt wird.
-Art. 24 [Fassung vom 29. 10. 2003]
+1
+Für die Erbschafts- und Schenkungssteuer ist der Zinssatz des Jahres
+massgebend, in dem die Steuer veranlagt wird.
+Art. 24 *
 2. Verrechnungssteuer
-Verrechnungssteuerguthaben werden bis zur Verrechnung oder Rückerstattung nicht verzinst, auch wenn
-sie erst bei der Schlussabrechnung angerechnet werden (Art. 31 des Bundesgesetzes vom 13. Oktober
-1965 über die Verrechnungssteuer; VStG) [SR 642.21]. Artikel 22 Absatz 3 bleibt vorbehalten.
+1
+Verrechnungssteuerguthaben werden bis zur Verrechnung oder Rückerstattung nicht verzinst, auch wenn sie erst bei der Schlussabrechnung angerechnet werden (Art. 31 des Bundesgesetzes vom 13. Oktober 1965 über die Verrechnungssteuer; VStG)1). Artikel 22 Absatz 3 bleibt vorbehalten.
 Art. 25
-3. Ordnungsbussen, Gebühren und Kosten [Fassung vom 29. 10. 2003]
-1 Ordnungsbussen, Gebühren, Einsprache-, Rekurs- und Gerichtskosten sowie Zinsen unterliegen keiner
+3. Ordnungsbussen, Gebühren und Kosten *
+1
+Ordnungsbussen, Gebühren, Einsprache-, Rekurs- und Gerichtskosten sowie
+Zinsen unterliegen keiner Verzinsung. *
+2
 
-Verzinsung. [Fassung vom 29. 10. 2003]
+Mit Ausnahme der obligatorischen Gemeindesteuer werden die dem Kanton
+zum Bezug übertragenen Gemeindeabgaben ohne Zinsen fakturiert.
 
-2 Mit Ausnahme der obligatorischen Gemeindesteuer werden die dem Kanton zum Bezug übertragenen
+1)
 
-Gemeindeabgaben ohne Zinsen fakturiert.
+SR 642.21
+
+7
+
+661.733
+
 Art. 26
 4. Quellensteuer
-1 Auf Quellensteuerbeträgen, die der Schuldnerin oder dem Schuldner der steuerbaren Leistung in
+1
+Auf Quellensteuerbeträgen, die der Schuldnerin oder dem Schuldner der
+steuerbaren Leistung in Rechnung gestellt werden, ist vom 31. Tage an nach
+Fälligkeit (Rechnungsdatum) ein Verzugszins geschuldet.
+2
 
-Rechnung gestellt werden, ist vom 31. Tage an nach Fälligkeit (Rechnungsdatum) ein Verzugszins
-geschuldet.
-2 Der Zins darf von der Schuldnerin oder dem Schuldner der steuerbaren Leistung nicht auf die
+Der Zins darf von der Schuldnerin oder dem Schuldner der steuerbaren Leistung nicht auf die steuerpflichtige Person überwälzt werden.
 
-steuerpflichtige Person überwälzt werden.
-3. Zahlungserleichterungen
+3 Zahlungserleichterungen
 Art. 27
 Ziel und Zweck
-Zahlungserleichterungen sollen zeitlich beschränkte, erhebliche Zahlungsschwierigkeiten beheben, die
-das wirtschaftliche Fortkommen gefährden.
-Art. 28 [Fassung vom 20. 2. 2008]
+1
+Zahlungserleichterungen sollen zeitlich beschränkte, erhebliche Zahlungsschwierigkeiten beheben, die das wirtschaftliche Fortkommen gefährden.
+Art. 28 *
 Massgebliche Verhältnisse
-Die nach Artikel 30 zuständige Behörde entscheidet nach pflichtgemässem Ermessen aufgrund der
-wirtschaftlichen Verhältnisse zum Zeitpunkt der Beurteilung des Gesuchs.
+1
+Die nach Artikel 30 zuständige Behörde entscheidet nach pflichtgemässem
+Ermessen aufgrund der wirtschaftlichen Verhältnisse zum Zeitpunkt der Beurteilung des Gesuchs.
 Art. 29
 Gesuch
-1 Das Gesuch um Zahlungserleichterungen ist bei der zuständigen Inkassostelle einzureichen und zu
+1
+Das Gesuch um Zahlungserleichterungen ist bei der zuständigen Inkassostelle einzureichen und zu begründen (Haushaltbudget auf Verlangen).
+2
 
-begründen (Haushaltbudget auf Verlangen).
-2 Die Behörde kann im Einzelfall auf die Schriftlichkeit verzichten.
+Die Behörde kann im Einzelfall auf die Schriftlichkeit verzichten.
 
 Art. 30
 Zuständigkeiten
-1 Für Zahlungserleichterungen ist die kantonale Steuerverwaltung zuständig. Die Finanzdirektion kann
+1
+Für Zahlungserleichterungen ist die kantonale Steuerverwaltung zuständig.
+Die Finanzdirektion kann diese Kompetenz mit den nötigen Weisungen an die
+Inkassostellen delegieren.
+2
 
-diese Kompetenz mit den nötigen Weisungen an die Inkassostellen delegieren.
-2 Die Gemeinde wird zur Stellungnahme eingeladen, wenn der Anteil der Gemeinde am Betrag, für den
+Die Gemeinde wird zur Stellungnahme eingeladen, wenn der Anteil der
+Gemeinde am Betrag, für den um eine Zahlungserleichterung ersucht wird, pro
+Steuerjahr mehr als 20 000 Franken beträgt. Die Gemeinde kann einen höheren Grenzbetrag bestimmen.
+3
 
-um eine Zahlungserleichterung ersucht wird, pro Steuerjahr mehr als 20 000 Franken beträgt. Die
-Gemeinde kann einen höheren Grenzbetrag bestimmen.
-3 Der Entscheid über Zahlungserleichterungen betreffend die Kantons- und Gemeindesteuern ist
-
-endgültig.
+Der Entscheid über Zahlungserleichterungen betreffend die Kantons- und
+Gemeindesteuern ist endgültig.
 Art. 31
 Gegenstand
-Gegenstand des Gesuchs können Steuerforderungen, Zinsen, Gebühren oder Bussen sein, die
-rechtskräftig festgesetzt sind.
+1
+Gegenstand des Gesuchs können Steuerforderungen, Zinsen, Gebühren
+oder Bussen sein, die rechtskräftig festgesetzt sind.
+
+661.733
+
+8
+
 Art. 32
 Gründe
+1
 Zahlungserleichterungen sind zu gewähren,
 a
 
-wenn die steuerpflichtige Person einen geschuldeten Steuerbetrag im Zeitpunkt des
-Steuerbezugs ohne Gefährdung ihres wirtschaftlichen Fortkommens oder ohne Einschränkung in
-den notwendigen Unterhaltsbedürfnissen nicht bezahlen kann oder
-
 b
 
-wenn die steuerpflichtige Person glaubhaft macht, dass sie in absehbarer Zeit eine
-verrechenbare Gegenforderung geltend machen kann oder die Möglichkeit besteht, dass die
-geschuldete Steuer herabgesetzt wird.
+wenn die steuerpflichtige Person einen geschuldeten Steuerbetrag im
+Zeitpunkt des Steuerbezugs ohne Gefährdung ihres wirtschaftlichen Fortkommens oder ohne Einschränkung in den notwendigen Unterhaltsbedürfnissen nicht bezahlen kann oder
+wenn die steuerpflichtige Person glaubhaft macht, dass sie in absehbarer
+Zeit eine verrechenbare Gegenforderung geltend machen kann oder die
+Möglichkeit besteht, dass die geschuldete Steuer herabgesetzt wird.
 
 Art. 33
 Auflagen
-1 Bei längerfristigen Zahlungserleichterungen sind nach Möglichkeit Teilzahlungen zu leisten.
-2 Zahlungserleichterungen können von einer angemessenen Sicherheitsleistung abhängig gemacht
+1
+Bei längerfristigen Zahlungserleichterungen sind nach Möglichkeit Teilzahlungen zu leisten.
+2
 
-werden.
-3 Zahlungserleichterungen werden widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn
+Zahlungserleichterungen können von einer angemessenen Sicherheitsleistung abhängig gemacht werden.
+3
 
-Auflagen, an die sie geknüpft sind, nicht erfüllt werden.
-4 Wurde hinsichtlich der Steuerforderung, für die eine Zahlungserleichterung beantragt wird, die
+Zahlungserleichterungen werden widerrufen, wenn ihre Voraussetzungen
+wegfallen oder wenn Auflagen, an die sie geknüpft sind, nicht erfüllt werden.
+4
 
-Betreibung eingeleitet und dagegen Rechtsvorschlag erhoben, so wird die Behandlung des Gesuchs in der
-Regel vom Rückzug des Rechtsvorschlags abhängig gemacht.
-4. Steuererlass
-Art. 34
-... [Aufgehoben am 2. 6. 2010]
+Wurde hinsichtlich der Steuerforderung, für die eine Zahlungserleichterung
+beantragt wird, die Betreibung eingeleitet und dagegen Rechtsvorschlag erhoben, so wird die Behandlung des Gesuchs in der Regel vom Rückzug des
+Rechtsvorschlags abhängig gemacht.
+
+4 Steuererlass
+Art. 34 *
+
+…
+
 Art. 35
+1
+…*
+
 Anspruch
-1 ... [Aufgehoben am 2. 6. 2010]
-2 Für den Steuererlassentscheid ist es unter Vorbehalt der Ausschlussgründe von Artikel 240c [Fassung
 
-vom 2. 6. 2010] StG [BSG 661.11] unerheblich, aus welchem Grund die steuerpflichtige Person in die
+2
 
-geltend gemachte Notlage geraten ist.
-3 In Quellensteuerfällen kann nur die steuerpflichtige Person oder die von ihr bestimmte vertragliche
+Für den Steuererlassentscheid ist es unter Vorbehalt der Ausschlussgründe
+von Artikel 240c StG1) unerheblich, aus welchem Grund die steuerpflichtige
+Person in die geltend gemachte Notlage geraten ist. *
+3
 
-Vertretung ein Steuererlassgesuch einreichen. Der Schuldnerin oder dem Schuldner der steuerbaren
-Leistung steht dieses Recht nicht zu.
+In Quellensteuerfällen kann nur die steuerpflichtige Person oder die von ihr
+bestimmte vertragliche Vertretung ein Steuererlassgesuch einreichen. Der
+Schuldnerin oder dem Schuldner der steuerbaren Leistung steht dieses Recht
+nicht zu.
+
+1)
+
+BSG 661.11
+
+9
+
+661.733
+
 Art. 36
 Grundlage
-1 Bei der Berücksichtigung der wirtschaftlichen Verhältnisse ist der Verkehrswert des Vermögens
+1
+Bei der Berücksichtigung der wirtschaftlichen Verhältnisse ist der Verkehrswert des Vermögens massgebend. *
+2
 
-massgebend. [Fassung vom 2. 6. 2010]
-2 Die Behörde prüft überdies, ob für die steuerpflichtige Person Einschränkungen in der Lebenshaltung
+Die Behörde prüft überdies, ob für die steuerpflichtige Person Einschränkungen in der Lebenshaltung geboten und zumutbar sind oder gewesen wären
+3
 
-geboten und zumutbar sind oder gewesen wären
-3 Einschränkungen gelten grundsätzlich als zumutbar, wenn die Lebenshaltungskosten das
+Einschränkungen gelten grundsätzlich als zumutbar, wenn die Lebenshaltungskosten das betreibungsrechtliche Existenzminimum (Art. 93 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs; SchKG) 1)
+übersteigen.
+4
 
-betreibungsrechtliche Existenzminimum (Art. 93 des Bundesgesetzes vom 11. April 1889 über
-Schuldbetreibung und Konkurs; SchKG) [SR 281.1] übersteigen.
-4 ... [Aufgehoben am 2. 6. 2010]
+…*
 
 Art. 37
+
 Zuständigkeit
 1. Kantonssteuern
-1 Die Zuständigkeit für den Erlass von Kantonssteuern richtet sich nach Artikel 240 Absatz 3 StG [BSG
+1
+Die Zuständigkeit für den Erlass von Kantonssteuern richtet sich nach Artikel
+240 Absatz 3 StG2).
+2
 
-661.11].
-2 Massgebend ist der pro Steuerjahr geschuldete Kantonssteuerbetrag, um dessen Erlass ersucht wird.
-
+Massgebend ist der pro Steuerjahr geschuldete Kantonssteuerbetrag, um
+dessen Erlass ersucht wird.
 Art. 38
 2. Gemeindesteuern
-1 Die Zuständigkeit für den Erlass von Gemeindesteuern richtet sich nach Artikel 240 Absatz 4 StG [BSG
+1
+Die Zuständigkeit für den Erlass von Gemeindesteuern richtet sich nach Artikel 240 Absatz 4 StG3).
+2
 
-661.11].
-2 Die Gemeinde bezeichnet in einem Gemeindereglement das zuständige Organ.
-
-Art. 39 [Fassung vom 10. 11. 2004]
+Die Gemeinde bezeichnet in einem Gemeindereglement das zuständige Organ.
+Art. 39 *
 3. Verzugszinsen
-1 Für die Beurteilung eines Gesuchs um Erlass von Verzugszinsen, das nicht bereits zusammen mit einer
+1
+Für die Beurteilung eines Gesuchs um Erlass von Verzugszinsen, das nicht
+bereits zusammen mit einer Steuerforderung beurteilt wurde, ist die kantonale
+Steuerverwaltung ungeachtet der Betragshöhe zuständig. Der Gemeinde wird
+ab einem Gesamtbetrag pro Steuerjahr von mehr als 20 000 Franken die Möglichkeit zur Stellungnahme gegeben. *
+2
 
-Steuerforderung beurteilt wurde, ist die kantonale Steuerverwaltung ungeachtet der Betragshöhe
-zuständig. Der Gemeinde wird ab einem Gesamtbetrag pro Steuerjahr von mehr als 20 000 Franken die
-Möglichkeit zur Stellungnahme gegeben. [Fassung vom 29. 10. 2008]
-2 Die kantonale Steuerverwaltung kann diese Kompetenz ganz oder teilweise an die
+Die kantonale Steuerverwaltung kann diese Kompetenz ganz oder teilweise
+an die Steuererlassbehörden delegieren.
 
-Steuererlassbehörden delegieren.
+1)
+2)
+3)
+
+SR 281.1
+BSG 661.11
+BSG 661.11
+
+661.733
 Art. 40
-Gegenstand
-1 ... [Aufgehoben am 2. 6. 2010]
-2 Bezahlte Steuerbeträge werden nur erlassen, sofern die Zahlung unter ausdrücklichem oder sich aus
+1
+…*
 
-den Umständen ergebenden Vorbehalt geleistet worden ist oder eine Quellensteuerforderung vorliegt.
-Zahlungen nach Einreichen eines Erlassgesuches oder Zahlungen von Personen, die Leistungen auf
-Grund des Dekrets vom 16. Februar 1971 über Zuschüsse für minderbemittelte Personen
-(Zuschussdekret, ZuD [BSG 866.1]) erhalten, gelten als unter Vorbehalt geleistet. [Fassung vom 10. 11.
-2004]
-3 Mit dem erlassenen Steuerbetrag werden auch die darauf entfallenden Zinsen erlassen.
-4 ... [Aufgehoben am 2. 6. 2010]
+10
+Gegenstand
+
+2
+
+Bezahlte Steuerbeträge werden nur erlassen, sofern die Zahlung unter ausdrücklichem oder sich aus den Umständen ergebenden Vorbehalt geleistet
+worden ist oder eine Quellensteuerforderung vorliegt. Zahlungen nach Einreichen eines Erlassgesuches oder Zahlungen von Personen, die Leistungen auf
+Grund des Dekrets vom 16. Februar 1971 über Zuschüsse für minderbemittelte
+Personen (Zuschussdekret, ZuD 1)) erhalten, gelten als unter Vorbehalt geleistet. *
+3
+
+Mit dem erlassenen Steuerbetrag werden auch die darauf entfallenden Zinsen
+erlassen.
+4
+
+…*
 
 Art. 41
 Einreichungsort, Form und Wirkung
-1 Erlassgesuche sind schriftlich, begründet und unter Beilage der notwendigen Beweismittel wie
+1
+Erlassgesuche sind schriftlich, begründet und unter Beilage der notwendigen
+Beweismittel wie Haushaltbudget bei der zuständigen Gemeinde einzureichen.
+Gesuch stellende Personen mit Wohnsitz im Ausland sind verpflichtet, eine
+Vertretung oder ein Zustelldomizil in der Schweiz zu bezeichnen. *
+2
 
-Haushaltbudget bei der zuständigen Gemeinde einzureichen. Gesuch stellende Personen mit Wohnsitz im
-Ausland sind verpflichtet, eine Vertretung oder ein Zustelldomizil in der Schweiz zu bezeichnen. [Fassung
-vom 29. 10. 2003]
-2 Die Gemeinde veranlasst die Registrierung des Erlassgesuchs.
-3 Sie fordert allenfalls ergänzende Auskünfte und Belege ein und
+Die Gemeinde veranlasst die Registrierung des Erlassgesuchs.
+
+3
+
+Sie fordert allenfalls ergänzende Auskünfte und Belege ein und
 
 a
 
-entscheidet über das Erlassgesuch im Rahmen ihrer eigenen und an sie delegierten
-Zuständigkeiten,
-
+entscheidet über das Erlassgesuch im Rahmen ihrer eigenen und an sie
+delegierten Zuständigkeiten,
 b
-
 holt bei vorhandenen Ansprechergemeinden deren Stellungnahme ein,
-
 c
+leitet das Gesuch mit den Unterlagen, je nach Delegation der Erlasskompetenz an den Kanton mit oder ohne Gemeindesteuerentscheid, an die
+kantonale Steuerverwaltung weiter.
+4
+Das Gesuch hindert den Bezug der Steuern nur bei Anordnung durch die Inkassostelle.
+Art. 42 *
 
-leitet das Gesuch mit den Unterlagen, je nach Delegation der Erlasskompetenz an den Kanton
-mit oder ohne Gemeindesteuerentscheid, an die kantonale Steuerverwaltung weiter.
+1)
 
-4 Das Gesuch hindert den Bezug der Steuern nur bei Anordnung durch die Inkassostelle.
+BSG 866.1
 
-Art. 42
-... [Aufgehoben am 2. 6. 2010]
-Art. 42a [Eingefügt am 17. 10. 2007]
-Besonderer Abzug nach Artikel 41 StG
-1 Das steuerbare Einkommen wird bei rentenberechtigten Personen, die voraussichtlich dauerhaft in
+…
 
-einem Pflege- oder Krankenheim oder in der Pflegeabteilung eines Altersheims leben, auf Null gesetzt,
-sofern [Fassung vom 6. 4. 2011]
+11
+
+661.733
+
+Art. 42a * Besonderer Abzug nach Artikel 41 StG
+1
+Das steuerbare Einkommen wird bei rentenberechtigten Personen, die voraussichtlich dauerhaft in einem Pflege- oder Krankenheim oder in der Pflegeabteilung eines Altersheims leben, auf Null gesetzt, sofern *
 a
 
-die gesamten Einkünfte nach Abzug der Heimkosten weniger als die vom Regierungsrat
-festgesetzte freie Quote zur Bestreitung der persönlichen Auslagen betragen,
-
+die gesamten Einkünfte nach Abzug der Heimkosten weniger als die vom
+Regierungsrat festgesetzte freie Quote zur Bestreitung der persönlichen
+Auslagen betragen,
 b
-
 weder Eigentum noch Nutzniessung an Grundstücken vorliegt und
-
 c
-
-das in der Steuererklärung des betreffenden Jahres ausgewiesene Vermögen die
-Vermögensfreibeträge gemäss Artikel 11 Absatz 1 Buchstabe c des Bundesgesetzes vom 6.
-Oktober 2006 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung (ELG) [SR 831.30] nicht übersteigt.
-
-2 Das steuerbare Einkommen wird bei den übrigen Personen auf Null gesetzt, sofern [Fassung vom 6. 4.
-
-2011]
-
+das in der Steuererklärung des betreffenden Jahres ausgewiesene Vermögen die Vermögensfreibeträge gemäss Artikel 11 Absatz 1 Buchstabe c
+des Bundesgesetzes vom 6. Oktober 2006 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) 1) nicht
+übersteigt.
+2
+Das steuerbare Einkommen wird bei den übrigen Personen auf Null gesetzt,
+sofern *
 a
 
-die gesamten Einkünfte das betreibungsrechtliche Existenzminimum voraussichtlich dauerhaft
-nicht übersteigen und keine Sozialhilfeleistungen bezogen werden,
-
+die gesamten Einkünfte das betreibungsrechtliche Existenzminimum voraussichtlich dauerhaft nicht übersteigen und keine Sozialhilfeleistungen
+bezogen werden,
 b
-
 weder Eigentum noch Nutzniessung an Grundstücken vorliegt und
-
 c
+in der Steuererklärung des betreffenden Steuerjahres kein Vermögen ausgewiesen wird, wobei bei rentenberechtigten Personen das ausgewiesene
+Vermögen die Vermögensfreibeträge nach Absatz 1 Buchstabe c nicht
+übersteigen darf.
+3
+Zu den Einkünften nach den Absätzen 1 und 2 zählen auch die steuerfreien
+Einkünfte. *
+4
 
-in der Steuererklärung des betreffenden Steuerjahres kein Vermögen ausgewiesen wird, wobei
-bei rentenberechtigten Personen das ausgewiesene Vermögen die Vermögensfreibeträge nach
-Absatz 1 Buchstabe c nicht übersteigen darf.
+Die zuständige Gemeinde prüft die Berechtigung zum Abzug und stellt bei der
+kantonalen Steuerverwaltung Antrag.
+5
 
-3 Zu den Einkünften nach den Absätzen 1 und 2 zählen auch die steuerfreien Einkünfte. [Fassung vom 6.
+Die Gewährung des Abzugs nach Artikel 41 Absatz 1 StG gilt auch für die Folgejahre, sofern die Einkommens- und Vermögensverhältnisse gemäss der jährlich einzureichenden Steuererklärung unverändert bleiben.
+6
 
-4. 2011]
-4 Die zuständige Gemeinde prüft die Berechtigung zum Abzug und stellt bei der kantonalen
+Wird der besondere Abzug nicht gewährt, bleibt die Prüfung der Erlassvoraussetzungen im allfälligen Erlassverfahren vorbehalten. Im Rahmen der Veranlagung ist die Anfechtung ausgeschlossen.
 
-Steuerverwaltung Antrag.
-5 Die Gewährung des Abzugs nach Artikel 41 Absatz 1 StG gilt auch für die Folgejahre, sofern die
+1)
 
-Einkommens- und Vermögensverhältnisse gemäss der jährlich einzureichenden Steuererklärung
-unverändert bleiben.
-6 Wird der besondere Abzug nicht gewährt, bleibt die Prüfung der Erlassvoraussetzungen im allfälligen
+SR 831.30
 
-Erlassverfahren vorbehalten. Im Rahmen der Veranlagung ist die Anfechtung ausgeschlossen.
-Art. 43 [Fassung vom 2. 6. 2010]
+661.733
+
+12
+
+Art. 43 *
 Grundstückgewinnsteuer, Erbschafts- und Schenkungssteuer
-Die erhöhten Anforderungen für den Erlass von Grundstückgewinn-, Erbschafts- und Schenkungssteuern
-(Art. 240b Abs. 2 StG [BSG 661.11]) können im Zusammenhang mit einer Sanierung oder bei einer
-Schenkung in der Form einer existenzsichernden Unterstützungsleistung erfüllt sein.
+1
+Die erhöhten Anforderungen für den Erlass von Grundstückgewinn-, Erbschafts- und Schenkungssteuern (Art. 240b Abs. 2 StG 1)) können im Zusammenhang mit einer Sanierung oder bei einer Schenkung in der Form einer existenzsichernden Unterstützungsleistung erfüllt sein.
 Art. 44
 Auflagen
-Wird eine Steuerforderung teilweise erlassen, so können Auflagen über die noch zu bezahlenden Beträge
-damit verbunden werden.
-Art. 45
-... [Aufgehoben am 2. 6. 2010]
-5. Steuererlass im Liquidations- und Zwangsvollstreckungsverfahren
-Art. 46
-... [Aufgehoben am 2. 6. 2010]
+1
+Wird eine Steuerforderung teilweise erlassen, so können Auflagen über die
+noch zu bezahlenden Beträge damit verbunden werden.
+Art. 45 *
+
+…
+
+5 Steuererlass im Liquidations- und
+Zwangsvollstreckungsverfahren
+Art. 46 *
+
+…
+
 Art. 47
+1
+…*
+
 Nachlassvertrag, Liquidation und Konkurs
-1 ... [Aufgehoben am 2. 6. 2010]
-2 Zur Ermöglichung einer Sanierung im Konkursverfahren kann eine Stundung der Steuerforderungen
 
-vorgesehen werden. Ihre Dauer wird begrenzt (Art. 293 ff. SchKG [SR 281.1]).
-3 Beim Abschluss eines gerichtlichen Nachlassvertrags gilt der nicht gedeckte Teil des Steuerbetrags als
+2
 
-erlassen.
+Zur Ermöglichung einer Sanierung im Konkursverfahren kann eine Stundung
+der Steuerforderungen vorgesehen werden. Ihre Dauer wird begrenzt (Art. 293
+ff. SchKG2)).
+3
+
+Beim Abschluss eines gerichtlichen Nachlassvertrags gilt der nicht gedeckte
+Teil des Steuerbetrags als erlassen.
 Art. 48
 Aussergerichtlicher Nachlassvertrag
-1 Einem aussergerichtlichen Nachlassvertrag kann zugestimmt werden, wenn die Mehrheit der übrigen
+1
+Einem aussergerichtlichen Nachlassvertrag kann zugestimmt werden, wenn
+die Mehrheit der übrigen gleichrangigen Gläubiger ebenfalls zustimmt und die
+von ihnen vertretenen Forderungen mindestens die Hälfte der Forderungen der
+übrigen gleichrangigen Gläubiger der 3. Klasse (Art. 219 SchKG 3)) ausmachen.
+Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen. *
+2
 
-gleichrangigen Gläubiger ebenfalls zustimmt und die von ihnen vertretenen Forderungen mindestens die
-Hälfte der Forderungen der übrigen gleichrangigen Gläubiger der 3. Klasse [Fassung vom 17. 10. 2007]
-(Art. 219 SchKG [SR 281.1]) ausmachen. Der nicht gedeckte Teil des Steuerbetrags gilt als erlassen.
-[Fassung vom 29. 10. 2003]
-2 Einvernehmlichen privaten Schuldenbereinigungen (Art. 333 SchKG [SR 281.1]) kann wie beim
+Einvernehmlichen privaten Schuldenbereinigungen (Art. 333 SchKG 4)) kann
+wie beim aussergerichtlichen Nachlassvertrag zugestimmt werden.
 
-aussergerichtlichen Nachlassvertrag zugestimmt werden.
-3 Das Ziel einer dauerhaften Sanierung der wirtschaftlichen Lage der steuerpflichtigen Person muss mit
+1)
+2)
+3)
+4)
 
-dem aussergerichtlichen Nachlassvertrag erreicht werden können. [Eingefügt am 29. 10. 2003]
-4 In der Regel erfolgt die Zahlung der Nachlassdividende innerhalb von 30 Tagen nach Zustandekommen
+BSG 661.11
+SR 281.1
+SR 281.1
+SR 281.1
 
-des aussergerichtlichen Nachlasses. [Eingefügt am 17. 10. 2007]
+13
 
+661.733
+
+3
+
+Das Ziel einer dauerhaften Sanierung der wirtschaftlichen Lage der steuerpflichtigen Person muss mit dem aussergerichtlichen Nachlassvertrag erreicht
+werden können. *
+4
+
+In der Regel erfolgt die Zahlung der Nachlassdividende innerhalb von 30 Tagen nach Zustandekommen des aussergerichtlichen Nachlasses. *
 Art. 49
 Rückkauf von Verlustscheinen
-1 Für den Rückkauf von Verlustscheinen ist die Bezugsbehörde zuständig. Die Erlassgrundsätze finden
+1
+Für den Rückkauf von Verlustscheinen ist die Bezugsbehörde zuständig. Die
+Erlassgrundsätze finden dabei keine Anwendung.
+2
 
-dabei keine Anwendung.
-2 Eine Stellungnahme der Gemeinde wird analog zu Artikel 30 Absatz 2 dieser Verordnung eingeholt.
+Eine Stellungnahme der Gemeinde wird analog zu Artikel 30 Absatz 2 dieser
+Verordnung eingeholt.
 
-6. Steuererlassverfahren
+6 Steuererlassverfahren
 Art. 50
 Eröffnung
-1 Die Entscheide für Kantons-, Gemeinde- und Kirchensteuern werden gemeinsam eröffnet. Die kantonale
+1
+Die Entscheide für Kantons-, Gemeinde- und Kirchensteuern werden gemeinsam eröffnet. Die kantonale Steuerverwaltung erlässt die nötigen Weisungen.
+2
 
-Steuerverwaltung erlässt die nötigen Weisungen.
-2 Bei übereinstimmendem Steuererlassentscheid gilt die Begründung für Kantons- und Gemeindesteuern.
-3 Wird das Steuererlassgesuch nur von der Gemeinde abgewiesen, so kann die steuerpflichtige Person
+Bei übereinstimmendem Steuererlassentscheid gilt die Begründung für
+Kantons- und Gemeindesteuern.
+3
 
-eine schriftliche Begründung bei der Gemeinde verlangen.
-Art. 51 [Fassung vom 29. 10. 2008]
-Neubeurteilung des Erlassgesuchs
-Eine nachträgliche Veränderung der dem Steuererlass zu Grunde liegenden Veranlagung führt zu einer
-Neubeurteilung des Erlassgesuchs.
-7. Abschreibungen infolge Uneinbringlichkeit
+Wird das Steuererlassgesuch nur von der Gemeinde abgewiesen, so kann
+die steuerpflichtige Person eine schriftliche Begründung bei der Gemeinde verlangen.
+Art. 51 *
+Neubeurteilung des Erlassgesuchs *
+1
+Eine nachträgliche Veränderung der dem Steuererlass zu Grunde liegenden
+Veranlagung führt zu einer Neubeurteilung des Erlassgesuchs.
+
+7 Abschreibungen infolge Uneinbringlichkeit
 Art. 52
-1 Die Inkassostellen stellen die Uneinbringlichkeit von Kantonssteuern fest und schreiben diese ab. Die
-
-kantonale Steuerverwaltung erlässt die notwendigen Weisungen.
-2 Steuern, Zinsen, Bussen, Kosten oder Gebühren sind abzuschreiben bei
+1
+Die Inkassostellen stellen die Uneinbringlichkeit von Kantonssteuern fest und
+schreiben diese ab. Die kantonale Steuerverwaltung erlässt die notwendigen
+Weisungen.
+2
 
 a
-
-Vorliegen eines Pfändungsverlustscheins,
-
 b
-
-Vorliegen eines Konkursverlustscheins,
-
 c
-
-Forderungsuntergang durch Nachlassvertrag,
-
 d
 
+Steuern, Zinsen, Bussen, Kosten oder Gebühren sind abzuschreiben bei
+Vorliegen eines Pfändungsverlustscheins,
+Vorliegen eines Konkursverlustscheins,
+Forderungsuntergang durch Nachlassvertrag,
 ausgeschlagener Erbschaft,
 
+661.733
+
+14
+
 e
-
-vermögenslosem Nachlass,
-
 f
-
-voraussichtlich ergebnisloser Betreibung,
-
 g
-
-Wegzug ins Ausland oder unbekanntem Aufenthalt,
-
 h
-
-Abtretung der Forderung an die Gemeinde,
-
 i
-
-Untergang der Forderung oder Wegfall der Haftung,
-
 k
 
+vermögenslosem Nachlass,
+voraussichtlich ergebnisloser Betreibung,
+Wegzug ins Ausland oder unbekanntem Aufenthalt,
+Abtretung der Forderung an die Gemeinde,
+Untergang der Forderung oder Wegfall der Haftung,
 Bussenumwandlung.
-
-3 Es sind ferner abzuschreiben
-
+3
+Es sind ferner abzuschreiben
 a
-
-nicht vollstreckbare Zinsdifferenzen,
-
 b
 
+nicht vollstreckbare Zinsdifferenzen,
 nicht belastbare Betreibungskosten.
 
-8. Steuerfremde Forderungen
-Art. 53 [Fassung vom 2. 6. 2010]
-1 Für Zahlungserleichterungen, Abschreibungen im Rahmen der den Inkassostellen zum Bezug
+8 Steuerfremde Forderungen
+Art. 53 *
+1
+Für Zahlungserleichterungen, Abschreibungen im Rahmen der den Inkassostellen zum Bezug übertragenen Forderungen des Kantons und seiner Anstalten sowie für die Höhe des Zinssatzes gelten die vorstehenden Bestimmungen
+sinngemäss.
+2
 
-übertragenen Forderungen des Kantons und seiner Anstalten sowie für die Höhe des Zinssatzes gelten die
-vorstehenden Bestimmungen sinngemäss.
-2 Für den Erlass gelten die Artikel 240, 240a bis 240c StG [BSG 661.11] und die vorstehenden
+Für den Erlass gelten die Artikel 240, 240a bis 240c StG 1) und die vorstehenden Bestimmungen sinngemäss. Vorbehalten bleiben spezialgesetzliche
+Sondernormen.
 
-Bestimmungen sinngemäss. Vorbehalten bleiben spezialgesetzliche Sondernormen.
-
-9. Entschädigung
+9 Entschädigung
 Art. 54
-1 Bei gegenseitiger Aufgabenerfüllung im Bezugsbereich durch Kanton und Gemeinden wird der Aufwand
+1
+Bei gegenseitiger Aufgabenerfüllung im Bezugsbereich durch Kanton und
+Gemeinden wird der Aufwand in Form eines fallbezogenen Pauschalbetrages
+vergütet.
+2
 
-in Form eines fallbezogenen Pauschalbetrages vergütet.
-2 Der Pauschalbetrag wird von der Finanzdirektion festgelegt.
+Der Pauschalbetrag wird von der Finanzdirektion festgelegt.
 
-10. Schlussbestimmungen
+10 Schlussbestimmungen
 Art. 55
 Aufhebung von Erlassen
+1
 Folgende Erlasse werden aufgehoben:
-1. Verordnung über die Berechnung der Verzugs- und Vergütungszinse vom 28. Oktober 1981
-(BSG 661.733)
-2. Verordnung über Erlass und Stundung von Steuern vom 19. Oktober 1994 (BSG 661.741.1)
+1.
+2.
+
+1)
+
+Verordnung über die Berechnung der Verzugs- und Vergütungszinse vom
+28. Oktober 1981 (BSG 661.733)
+Verordnung über Erlass und Stundung von Steuern vom 19. Oktober 1994
+(BSG 661.741.1)
+BSG 661.11
+
+15
+
+661.733
+
 Art. 56
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
-Bern, 18. Oktober 2000
-Im Namen des Regierungsrates
-Die Präsidentin: Andres
-Der Staatsschreiber: Nuspliger
-Anhang I [Fassung vom 8. 12. 2010 ]
-(Art 12 Abs. 1)
-In den Steuerjahren 1997 bis 2011 gelten für die Verzugs- und Vergütungszinsen und für den
-Vorauszahlungszins die Prozentsätze gemäss nachstehender Tabelle:
+
+A1 Anhang 1: Art 12 Abs. 1
+Art. A1-1 *
+1
+In den Steuerjahren 1997 bis 2013 gelten für die Verzugs- und Vergütungszinsen und für den Vorauszahlungszins die Prozentsätze gemäss nachstehender
+Tabelle:
 Steuerjahr
 
-Verzugs- und Vergütungszins (in
-Prozenten)
+Verzugs- und Vergütungszins (in Prozenten)
 
 Vorauszahlungszins (in Prozenten)
 
-2011
+2013
+
+3,00
+
+0,25
+
+2012
 
 3,00
 
 1,00
 
-2010 [Änderung des Anhangs der 3,25
+20111)
+
+3,00
+
+1,00
+
+20102)
+
+3,25
 
 –
 
-Bezugsverordnung vom
-02.12.2009]
+20093)
 
-2009 [Änderung des Anhangs der 3,50
-
-–
-
-Bezugsverordnung vom
-17.12.2008]
-
-2008 [Änderung des Anhangs der 4,00
+3,50
 
 –
 
-Bezugsverordnung vom
-12.12.2007]
+20084)
 
-2007 [Änderung des Anhangs der 3,50
+4,00
 
 –
 
-Bezugsverordnung vom
-29.11.2006]
+20075)
+
+3,50
+
+–
 
 2006
 
@@ -671,92 +838,662 @@ Bezugsverordnung vom
 
 –
 
-2004 [Änderung der
+20046)
 
 3,25
 
 –
 
+20037)
+
 3,50
 
 –
 
-Bezugsverordnung vom 29.
-Oktober 2003]
-
-2003 [Verordnung vom 27.
-November 2002 über Verzugs- und
-Vergütungszins bei den direkten
-Steuern für das Steuerjahr 2003]
-
-2002 [RRB vom 19.12.2001 für
+20028)
 
 3,75
 
 –
 
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+8)
+
+Änderung des Anhangs der Bezugsverordnung vom 08.12.2010
+Änderung des Anhangs der Bezugsverordnung vom 02.12.2009
+Änderung des Anhangs der Bezugsverordnung vom 17.12.2008
+Änderung des Anhangs der Bezugsverordnung vom 12.12.2007
+Änderung des Anhangs der Bezugsverordnung vom 29.11.2006
+Änderung der Bezugsverordnung vom 29.10.2003
+Verordnung vom 27.11.2002 über Verzugs- und Vergütungszins bei den direkten Steuern für das
+Steuerjahr 2003
+RRB vom 19.12.2001 für das Steuerjahr 2002
+
+661.733
+
+16
+
+Steuerjahr
+
+Verzugs- und Vergütungszins (in Prozenten)
+
+Vorauszahlungszins (in Prozenten)
+
+20019)
+
 4,25
 
 –
 
-4,00
-
-–
+200110)
 
 4,00
 
 –
 
+199911)
+
 4,00
 
 –
+
+199812)
+
+4,00
+
+–
+
+199713)
 
 4,50
 
 –
 
-das Steuerjahr 2002]
+Bern, 18. Oktober 2000
 
-2001 [RRB vom 20.12.2000 für
-das Steuerjahr 2001]
+9)
 
-2000 [RRB vom 14.12.1999 für
-das Steuerjahr 2000]
+Im Namen des Regierungsrates
+Die Präsidentin: Andres
+Der Staatsschreiber: Nuspliger
 
-1999 [RRB vom 20.12.1998 für
-das Steuerjahr 1999]
+RRB vom 20.12.2000 für das Steuerjahr 2001
+RRB vom 14.12.1999 für das Steuerjahr 2000
+11)
+RRB vom 20.12.1998 für das Steuerjahr 1999
+12)
+RRB vom 22.10.1997 für das Steuerjahr 1998
+13)
+RRB vom 13.11.1996 für das Steuerjahr 1997
+10)
 
-1998 [RRB vom 22.10.1997 für
-das Steuerjahr 1998]
+17
 
-1997 [RRB vom 13.11.1996 für
-das Steuerjahr 1997]
+661.733
 
-Anhang II
-18.10.2000 V
-BAG 00–101, in Kraft am 1. 1. 2001
-Änderungen
-29.10.2003 V
-BAG 03–107, in Kraft am 1. 1. 2004
-10.11.2004 V
-BAG 04–99, in Kraft am 1. 1. 2005
-29.11.2006 V
-BAG 07–15, in Kraft am 1. 1. 2007
-17.10.2007 V
-BAG 07–114, in Kraft am 1. 1. 2008
-12.12.2007 V
-BAG 08–5, in Kraft am 1. 1. 2008
-20.2.2008 V
-BAG 08–30, in Kraft am 1. 1. 2008
-29.10.2008 V
-BAG 08–122, in Kraft am 1. 1. 2009
-17.12.2008 V
-BAG 09–4, in Kraft am 1. 1. 2009
-2.12.2009 V
-BAG 10–2, in Kraft am 1. 1. 2010
-2.6.2010 V
-BAG 10–49, in Kraft am 1. 1. 2011
-8.12.2010 V
-BAG 11–2, in Kraft am 1. 1. 2011
-6.4.2011 V
-BAG 11–39, in Kraft am 1. 7. 2011
+Änderungstabelle - nach Beschluss
+Beschluss
+18.10.2000
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+10.11.2004
+10.11.2004
+10.11.2004
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+17.10.2007
+20.02.2008
+20.02.2008
+29.10.2008
+29.10.2008
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+
+Inkrafttreten
+01.01.2001
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2005
+01.01.2005
+01.01.2005
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Element
+Erlass
+Erlasstitel
+Art. 16
+Art. 20
+Art. 24
+Art. 25
+Art. 25 Abs. 1
+Art. 41 Abs. 1
+Art. 48 Abs. 1
+Art. 48 Abs. 3
+Art. 8 Abs. 1
+Art. 39
+Art. 40 Abs. 2
+Art. 5 Abs. 3
+Art. 7 Abs. 5
+Art. 8 Abs. 5
+Art. 42a
+Art. 48 Abs. 1
+Art. 48 Abs. 4
+Art. 28
+Art. 51
+Art. 39 Abs. 1
+Art. 51
+Ingress
+Art. 1
+Art. 2
+Art. 7 Abs. 1
+Art. 8a
+Art. 8b
+Art. 9
+Art. 10 Abs. 2
+Art. 11
+Art. 12
+Art. 13
+Art. 34
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 36 Abs. 1
+Art. 36 Abs. 4
+Art. 40 Abs. 1
+Art. 40 Abs. 4
+Art. 42
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+00-101
+03-107
+03-107
+03-107
+03-107
+03-107
+03-107
+03-107
+03-107
+03-107
+04-99
+04-99
+04-99
+07-114
+07-114
+07-114
+07-114
+07-114
+07-114
+08-30
+08-30
+08-122
+08-122
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+
+661.733
+Beschluss
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+06.04.2011
+06.04.2011
+06.04.2011
+28.11.2012
+
+18
+Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2013
+
+Element
+Art. 43
+Art. 45
+Art. 46
+Art. 47 Abs. 1
+Art. 53
+Art. 42a Abs. 1
+Art. 42a Abs. 2
+Art. 42a Abs. 3
+Art. A1-1
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+10-49
+10-49
+10-49
+10-49
+10-49
+11-39
+11-39
+11-39
+12-109
+
+19
+
+661.733
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Erlasstitel
+Ingress
+Art. 1
+Art. 2
+Art. 5 Abs. 3
+Art. 7 Abs. 1
+Art. 7 Abs. 5
+Art. 8 Abs. 1
+Art. 8 Abs. 5
+Art. 8a
+Art. 8b
+Art. 9
+Art. 10 Abs. 2
+Art. 11
+Art. 12
+Art. 13
+Art. 16
+Art. 20
+Art. 24
+Art. 25
+Art. 25 Abs. 1
+Art. 28
+Art. 34
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 36 Abs. 1
+Art. 36 Abs. 4
+Art. 39
+Art. 39 Abs. 1
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 40 Abs. 4
+Art. 41 Abs. 1
+Art. 42
+Art. 42a
+Art. 42a Abs. 1
+Art. 42a Abs. 2
+Art. 42a Abs. 3
+Art. 43
+Art. 45
+Art. 46
+
+Beschluss
+18.10.2000
+29.10.2003
+02.06.2010
+02.06.2010
+02.06.2010
+17.10.2007
+02.06.2010
+17.10.2007
+10.11.2004
+17.10.2007
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+29.10.2003
+20.02.2008
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+02.06.2010
+10.11.2004
+29.10.2008
+02.06.2010
+10.11.2004
+02.06.2010
+29.10.2003
+02.06.2010
+17.10.2007
+06.04.2011
+06.04.2011
+06.04.2011
+02.06.2010
+02.06.2010
+02.06.2010
+
+Inkrafttreten
+01.01.2001
+01.01.2004
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2011
+01.01.2008
+01.01.2005
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2005
+01.01.2009
+01.01.2011
+01.01.2005
+01.01.2011
+01.01.2004
+01.01.2011
+01.01.2008
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2011
+01.01.2011
+01.01.2011
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+00-101
+03-107
+10-49
+10-49
+10-49
+07-114
+10-49
+07-114
+04-99
+07-114
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+10-49
+03-107
+03-107
+03-107
+03-107
+03-107
+08-30
+10-49
+10-49
+10-49
+10-49
+10-49
+04-99
+08-122
+10-49
+04-99
+10-49
+03-107
+10-49
+07-114
+11-39
+11-39
+11-39
+10-49
+10-49
+10-49
+
+661.733
+Element
+Art. 47 Abs. 1
+Art. 48 Abs. 1
+Art. 48 Abs. 1
+Art. 48 Abs. 3
+Art. 48 Abs. 4
+Art. 51
+Art. 51
+Art. 53
+Art. A1-1
+
+20
+Beschluss
+02.06.2010
+29.10.2003
+17.10.2007
+29.10.2003
+17.10.2007
+20.02.2008
+29.10.2008
+02.06.2010
+28.11.2012
+
+Inkrafttreten
+01.01.2011
+01.01.2004
+01.01.2008
+01.01.2004
+01.01.2008
+01.01.2008
+01.01.2009
+01.01.2011
+01.01.2013
+
+Änderung
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+10-49
+03-107
+07-114
+03-107
+07-114
+08-30
+08-122
+10-49
+12-109
