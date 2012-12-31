@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20110401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-701-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul Registro nazionale di polizia
 
 361.4
 
-del 15 ottobre 2008 (Stato 1° aprile 2011)
+del 15 ottobre 2008 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 17 capoverso 8 lettera a e 19 della legge federale del
@@ -255,7 +255,7 @@ per i dati del sistema N-SIS, dagli articoli 43–45 dell’ordinanza N-SIS del
 
 RS 351.1
 Nuovo testo giusta il n. 5 dell'all. 3 dell'O del 4 mar. 2011 sui controlli di sicurezza
-relativi alle persone, in vigire dal 1° apr. 2011 (RU 2011 1031).
+relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
 RS 120
 RS 361.2
 RS 360.2
@@ -582,6 +582,35 @@ X
 
 X
 
+Servizio di protezione dei testimoni
+
+X
+
+X
+
+X
+
+X
+
+X
+
+Polizia giudiziaria federale
+
+21
+
+Nuovo testo giusta il n. II 17 dell'all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione (RU 2009 6937). Aggiornato dal n. 5 dell’all. 3 all’O
+del 4 mar. 2011 sui controlli di sicurezza relativi alle persone (RU 2011 1031) e dal n. 9
+dell’all. all’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore
+dal 1° gen. 2013 (RU 2012 6731).
+
+7
+
+361.4
+
+Coordinamento e prestazioni di servizio della polizia
+
+Ministero pubblico della Confederazione
 Identificazione delle
 persone
 
@@ -620,38 +649,6 @@ X
 X
 
 X
-
-Polizia giudiziaria federale
-
-Ministero pubblico della Confederazione
-
-21
-
-Nuovo testo giusta il n. II 17 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione (RU 2009 6937). Aggiornato dal n. 5 dell'all. 3 all'O
-del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011
-(RU 2011 1031).
-
-7
-
-361.4
-
-Coordinamento e prestazioni di servizio della polizia
-
-Identificazione delle
-persone
-
-Data
-dell’iscrizione
-
-Motivo
-dell’iscrizione
-
-Autorità
-competente
-
-Fonte
-d’informazione
 
 Berna, Criminalità economica
 
@@ -857,18 +854,6 @@ X
 
 X
 
-Sezione Protezione degli immobili
-
-X
-
-X
-
-X
-
-X
-
-X
-
 Cooperazione internazionale di polizia
 
 Servizio federale di sicurezza
@@ -879,7 +864,31 @@ Servizio federale di sicurezza
 
 Registro nazionale di polizia
 
-Servizi
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
+X
+
+X
+
+X
+
+X
+
+X
+
 Identificazione delle
 persone
 
@@ -1067,17 +1076,9 @@ X
 
 X
 
-Sezione antifrode doganale, Direzione di circondario delle dogane
+Sezione Protezione degli immobili
 
-X
-
-X
-
-X
-
-X
-
-X
+Servizi
 
 Ufficio federale di giustizia
 
@@ -1089,7 +1090,31 @@ Corpo delle guardie di confine
 
 Coordinamento e prestazioni di servizio della polizia
 
-Autorità della giustizia militare
+Identificazione delle
+persone
+
+Data
+dell’iscrizione
+
+Motivo
+dell’iscrizione
+
+Autorità
+competente
+
+Fonte
+d’informazione
+
+X
+
+X
+
+X
+
+X
+
+X
+
 Identificazione delle
 persone
 
@@ -1253,14 +1278,22 @@ X
 
 X
 
+Sezione antifrode doganale, Direzione di circondario delle dogane
+
+Autorità della giustizia militare
+
 Sicurezza militare
+
+10
+
+361.4
+
+Registro nazionale di polizia
 
 Stato maggiore dell’esercito/Cancelleria federale
 
 Autorità di controllo della Confederazione competenti per controlli di
 sicurezza relativi alle persone
-
-10
 
 Identificazione delle
 persone
@@ -1286,10 +1319,6 @@ X
 X
 
 X
-
-361.4
-
-Registro nazionale di polizia
 
 Servizio delle attività informative della Confederazione
 Identificazione delle
