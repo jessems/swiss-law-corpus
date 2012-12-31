@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordonnance du 9 novembre 2005 sur la surveillance des entreprises d'assurance privées (Ordonnance sur la surveillance, OS)"
 short: "OS"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20090101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la surveillance des entreprises d’assurance privées
 (Ordonnance sur la surveillance, OS)
-du 9 novembre 2005 (Etat le 1er janvier 2009)
+du 9 novembre 2005 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu la loi du 17 décembre 2004 sur la surveillance des assurances (LSA)1,
@@ -38,7 +38,7 @@ Activité d’assurance en Suisse
 mode et du lieu de conclusion du contrat:
 a.
 
-une personne physique ou morale domiciliée en Suisse est preneur d’assurance ou assurée, ou
+une personne physique ou morale domiciliée en Suisse est preneur d’assurance ou assurée; ou
 
 b.
 
@@ -109,7 +109,7 @@ risques concernés:
 a.
 
 sont liés au risque principal ou concernent l’objet couvert contre le risque
-principal, et
+principal; et
 
 b.
 
@@ -120,7 +120,7 @@ sont garantis par le même contrat que le risque principal.
 ment supplémentaire aux conditions de l’al. 2 s’il:
 a.
 
-est lié aux risques relevant de la branche d’assurance B18, ou
+est lié aux risques relevant de la branche d’assurance B18; ou
 
 b.
 
@@ -150,7 +150,7 @@ Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les a
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161).
 Nouvelle expression selon le ch. 11 de l’annexe à l’O du 15 oct. 2008 sur les audits des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.161). Il a été tenu compte
-de cette modification dans tout le présent texte.
+de cette mod. dans tout le texte.
 
 Ordonnance sur la surveillance
 
@@ -676,8 +676,8 @@ Indice des sinistres
 
 1 L’indice des sinistres est calculé sur la base du total des prestations résultant des
 
-activités d’assurance directe et de réassurance versées pendant la période de référence visée à l’art. 27, augmentées des provisions pour sinistres en cours constituées
-à la fin du dernier exercice dans ces deux activités.
+activités d’assurance directe et de réassurance versées pendant la période de référence visée à l’art. 27, augmentées des provisions pour sinistres en cours constituées à
+la fin du dernier exercice dans ces deux activités.
 2 Si les sinistres, provisions ou recours des branches B11, B12 et B13 ne peuvent
 
 être déterminés de manière précise, ils pourront l’être par des méthodes statistiques,
@@ -743,7 +743,7 @@ une provision de vieillissement est constituée;
 
 c.
 
-un supplément de sécurité approprié est perçu, et
+un supplément de sécurité approprié est perçu; et
 
 d.
 
@@ -1039,7 +1039,7 @@ un modèle de quantification des risques pertinents;
 
 b.
 
-l’évaluation d’un certain nombre de scénarios, et
+l’évaluation d’un certain nombre de scénarios; et
 
 c.
 
@@ -1261,7 +1261,7 @@ peut être empêché par une autorité ou une instance judiciaire;
 f.
 
 il existe des raisons pertinentes du point de vue économique pour que le
-capital cible de la filiale ne soit pas couvert, et
+capital cible de la filiale ne soit pas couvert; et
 
 g.
 
@@ -1402,7 +1402,7 @@ l.
 Assurance privée
 
 les provisions pour la compensation dans le temps de fluctuations du passif,
-si elles sont prescrites par le droit de la surveillance, et
+si elles sont prescrites par le droit de la surveillance; et
 
 m. les provisions pour d’autres garanties ou options contenues dans les contrats.
 2 Ne font notamment pas partie des provisions techniques servant à déterminer le
@@ -1520,7 +1520,7 @@ Autres provisions techniques
 
 a.
 
-les parts d’excédents déjà distribuées, et
+les parts d’excédents déjà distribuées; et
 
 b.
 
@@ -1569,9 +1569,8 @@ conformément au plan d’exploitation;
 d.
 
 les provisions pour fluctuations dans l’assurance-crédit, d’après la méthode
-no 2 de l’annexe 5 à l’accord du 10 octobre 1989 entre la Confédération
-suisse et la CEE concernant l’assurance directe autre que l’assurance sur la
-vie, sous réserve de l’al. 3;
+no 2 de l’annexe 5 à l’accord du 10 octobre 1989 entre la Confédération suisse et la CEE concernant l’assurance directe autre que l’assurance sur la vie,
+sous réserve de l’al. 3;
 
 e.
 
@@ -1617,7 +1616,7 @@ les provisions de vieillissement;
 
 e.
 
-les provisions pour participation aux excédents prévues contractuellement;
+les provisions pour participation aux excédents prévue contractuellement;
 
 f.
 
@@ -1713,7 +1712,7 @@ les modalités des sûretés;
 
 b.
 
-le contenu des contrats, et
+le contenu des contrats; et
 
 c.
 
@@ -1761,7 +1760,7 @@ les assurances de la prévoyance professionnelle;
 b.
 
 la partie épargne des contrats d’assurance dans les branches d’assurance
-A2.1, A2.2 et A2.3, et
+A2.1, A2.2 et A2.3; et
 
 c.
 
@@ -1807,9 +1806,10 @@ d.
 d’un système de gestion des risques adapté au volume des affaires et à la
 complexité de l’activité de placement.
 
-2 La direction élabore la stratégie de placement et la soumet au conseil d’administra-
+2 La
 
-tion pour approbation.
+direction élabore la stratégie de placement et la soumet au conseil
+d’administration pour approbation.
 Art. 79
 
 Biens admis
@@ -1858,9 +1858,8 @@ les placements financiers alternatifs tels les Hedge Funds et la Private Equity;
 i.
 
 les instruments financiers dérivés utilisés à des fins de garantie et n’exerçant
-aucun un effet de levier sur la fortune liée, si les sous-jacents sont affectés à
-la fortune liée à une valeur d’affectation tenant compte des variations du
-marché;
+aucun effet de levier sur la fortune liée, si les sous-jacents sont affectés à la
+fortune liée à une valeur d’affectation tenant compte des variations du marché;
 
 j.
 
@@ -1913,7 +1912,7 @@ tions à des placements collectifs dans la mesure où:
 a.
 
 ceux-ci sont soumis à une surveillance effective visant la protection des
-investisseurs, et
+investisseurs; et
 
 b.
 
@@ -2166,9 +2165,9 @@ Art. 95
 
 Décision d’évaluation
 
-1 La FINMA décide en ce qui concerne l’évaluation des valeurs affectées à la for-
+1 La FINMA décide en ce qui concerne l’évaluation des valeurs affectées à la fortu-
 
-tune liée.
+ne liée.
 2 Elle peut fixer des valeurs d’affectation inférieures pour certaines valeurs et caté-
 
 gories de placements si cela paraît judicieux pour protéger les assurés.
@@ -2471,7 +2470,7 @@ d’inventaire nette.
 a.
 
 être pris en considération pour l’évaluation des sous-jacents, en se fondant
-sur des hypothèses prudentes, ou
+sur des hypothèses prudentes; ou
 
 b.
 
@@ -2980,9 +2979,9 @@ moins qu’elles ne soient payées au preneur d’assurance.
 
 Assurance privée
 
-3 Lorsque la part d’excédents finale est la composante d’excédents la plus impor-
+3 Lorsque la part d’excédents finale est la composante d’excédents la plus importan-
 
-tante du contrat, l’entreprise d’assurance doit garantir contractuellement au preneur
+te du contrat, l’entreprise d’assurance doit garantir contractuellement au preneur
 d’assurance qu’en cas de décès ou de rachat, une partie adéquate de la part d’excédents finale lui reviendra.
 
 Chapitre 3
@@ -3016,7 +3015,7 @@ la comptabilité des assurances de prévoyance professionnelle;
 
 b.
 
-les indications concernant l’attribution au fonds d’excédents et la distribution des parts excédents, et
+les indications concernant l’attribution au fonds d’excédents et la distribution des parts excédents; et
 
 c.
 
@@ -3096,7 +3095,7 @@ prestations en capital, de rentes de veuves, de veufs et d’orphelins;
 b.
 
 le paiement de prestations en cas d’invalidité et leur liquidation, sous forme
-de capital, de rentes, de rentes d’enfants d’invalides et de libération du service des primes, et
+de capital, de rentes, de rentes d’enfants d’invalides et de libération du service des primes; et
 
 c.
 
@@ -3337,7 +3336,7 @@ si la couverture est accordée sous une forme globale, non proportionnelle;
 
 b.
 
-si elle ne porte que sur les risques de décès et d’invalidité, et
+si elle ne porte que sur les risques de décès et d’invalidité; et
 
 c.
 
@@ -3940,7 +3939,7 @@ Assurance privée
 d.
 
 s’il possède directement ou indirectement une participation s’élevant à plus
-de 10 % du capital d’une entreprise d’assurance, ou
+de 10 % du capital d’une entreprise d’assurance; ou
 
 e.
 
@@ -3962,9 +3961,10 @@ exerce une fonction dirigeante dans son entreprise d’intermédiation ou peut
 exercer d’une autre manière une influence sur la marche des affaires de son
 entreprise d’intermédiation.
 
-3 La FINMA déroger aux al. 1 et 2 en ce qui concerne l’obligation d’enregistrement,
+3 La
 
-pour autant que des circonstances particulières le justifient.
+FINMA peut déroger aux al. 1 et 2 en ce qui concerne l’obligation
+d’enregistrement, pour autant que des circonstances particulières le justifient.
 Art. 184
 
 Qualification professionnelle
@@ -4183,7 +4183,8 @@ Ordonnance sur la surveillance
 
 3 La FINMA détermine dans les cas particuliers ce qu’il faut entendre par une parti-
 
-cipation importante, en se fondant sur la taille et la complexité du groupe d’assurance.
+cipation importante, en se fondant sur la taille et la complexité du groupe
+d’assurance.
 Art. 193
 
 Transactions internes
@@ -4215,7 +4216,7 @@ les opérations de réassurance;
 
 f.
 
-les conventions de répartition des coûts, et
+les conventions de répartition des coûts; et
 
 g.
 
@@ -4961,10 +4962,11 @@ avec répartition continue, les formules (2) et (4) sont confondues.
 
 70
 
+961.011
+
 Ordonnance sur la surveillance
 
-961.011
-Annexe 3
+Annexe 345
 
 Evaluation proche du marché
 1.
@@ -4997,8 +4999,7 @@ s’ils sont reconnus actuariellement;
 
 b.
 
-s’ils reposent dans toute la mesure possible sur des grandeurs du marché
-observées;
+s’ils reposent dans toute la mesure possible sur des grandeurs du marché observées;
 
 c.
 
@@ -5014,20 +5015,25 @@ estimative la meilleure possible des engagements et du montant minimum selon
 l’art. 41, al. 4.
 2 La valeur estimative la meilleure possible des engagements est la valeur escomptée
 
-des flux de paiements futurs garantis contractuellement, escomptés avec la courbe de
-l’intérêt sans risque (emprunts de la Confédération), en tenant compte des principes
-suivants:
+des flux de paiements futurs garantis contractuellement, escomptés avec une courbe
+de l’intérêt sans risque en tenant compte des principes suivants:
 a.
+
+45
 
 exhaustivité: tous les engagements sont évalués, en particulier les options et
 les garanties implicites et explicites, les points suivants devant être observés:
 1. les options financières sont évaluées selon des méthodes de mathématiques financières reconnues, en tenant compte des particularités des
 options comme la durée ou du comportement des assurés,
+2. pour l’évaluation d’options intégrées dans les produits, comme les
+annulations, les options de rachat, les augmentations de couverture
+garanties et les transformations de contrats avec tarif garanti, il ne faut
+Mise à jour selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 7263).
 
 71
 
 961.011
-2.
 
 3.
 
@@ -5036,9 +5042,6 @@ options comme la durée ou du comportement des assurés,
 
 Assurance privée
 
-pour l’évaluation d’options intégrées dans les produits, comme les
-annulations, les options de rachat, les augmentations de couverture
-garanties et les transformations de contrats avec tarif garanti, il ne faut
 pas se fonder exclusivement sur des preneurs d’assurance rationnels,
 mais il est possible de recourir à des données empiriques (par ex. probabilités d’exercice estimées) pour réaliser les modèles d’exercice des
 options. Dans tous les cas, il faut cependant prendre en considération la
@@ -5055,9 +5058,6 @@ Pour les sinistres dont le montant n’est pas encore connu, on constitue une
 provision à hauteur de la valeur escomptée du montant du sinistre. Pour les
 sinistres déjà survenus mais non encore annoncés (IBNyR), une provision
 appropriée est constituée;
-
-72
-
 b.
 
 principe de la valeur estimative la meilleure possible: l’évaluation ne comprend pas de suppléments implicites ou explicites de sécurité, de fluctuations
@@ -5075,3 +5075,10 @@ d.
 
 transparence: les modèles, les paramètres et les écarts par rapport aux bases
 reconnues sont exposés explicitement et soumis à la FINMA.
+
+3 Durant une période exceptionnelle de taux bas, la FINMA peut aussi autoriser des
+
+courbes de l’intérêt avec risque pour l’escompte des engagements en cours, en tenant
+compte des principes énumérés à l’al. 2.
+
+72
