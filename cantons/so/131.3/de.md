@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/3922/show_as_json"
+version: "2013-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/4096/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verzeichnis der solothurnischen Gemeinden
 
-Vom 28.10.1997 (Stand 01.01.2012)
+Vom 28.10.1997 (Stand 01.01.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -60,13 +60,14 @@ beschliesst:
   -  Nuglar-St.Pantaleon
   -  Hofstetten-Flüh
 - g)\* Bezirk Wasseramt
-  -  Heinrichswil-Winistorf (ohne Bürgergemeinde Winistorf)
+  -  Drei Höfe (ohne Bürgergemeinde Winistorf)
   -  …
-  -  Hersiwil
+  -  …
 - h)\* Bezirk Gäu
   -  Oberbuchsiten
 - i)\* Bezirk Olten
   -  Rickenbach
+  -  Fulenbach
 
 # 2. Einwohnergemeinden
 
@@ -103,11 +104,11 @@ beschliesst:
   -  Hessigkofen
   -  Küttigkofen
   -  …
-  -  Lüsslingen
+  -  Lüsslingen-Nennigkofen
   -  Lüterkofen-Ichertswil
   -  Lüterswil-Gächliwil
   -  …
-  -  Nennigkofen
+  -  …
   -  …
   -  Schnottwil
   -  Tscheppach
@@ -157,7 +158,7 @@ beschliesst:
   -  Däniken
   -  Dulliken
   -  Eppenberg-Wöschnau
-  -  Fulenbach
+  -  …
   -  Gretzenbach
   -  Gunzgen
   -  Hägendorf
@@ -297,7 +298,7 @@ beschliesst:
   -  Däniken
   -  Dulliken
   -  Eppenberg-Wöschnau
-  -  Fulenbach
+  -  …
   -  Gretzenbach
   -  Gunzgen
   -  Hägendorf
@@ -448,7 +449,7 @@ beschliesst:
   -  Solothurn (Solothurn, Balm b. Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr, Langendorf, Lommiswil, Niederwil, Oberdorf, Riedholz, Rüttenen, Aetigkofen, Aetingen, Balm b. Messen, Bibern, Biezwil, Brügglen, Brunnenthal, Gossliwil, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Lüsslingen, Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Messen, Mühledorf, Nennigkofen, Oberramsern, Schnottwil, Tscheppach, Unterramsern, Aeschi, Biberist, Bolken, Deitingen, Derendingen, Etziken, Gerlafingen, Halten, Heinrichswil-Winstorf, Hersiwil, Horriwil, Hüniken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Obergerlafingen, Oekingen, Recherswil, Steinhof, Subingen, Zuchwil)
   -  Grenchen (Grenchen, Bettlach, Selzach)
 - b) Bezirke Thal, Gäu, Olten und Gösgen
-  -  Region Olten (Olten, Wangen b. Olten, Starrkirch-Wil, Dulliken, Trimbach, Hauenstein-Ifenthal, Winznau, Wiesen, Hägendorf, Rickenbach, Kappel, Boningen, Gunzgen, Fulenbach, Egerkingen, Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Wolfwil, Aedermannsdorf, Balsthal, Gänsbrunnen, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr)
+  -  Region Olten (Olten, Wangen b. Olten, Starrkirch-Wil, Dulliken, Trimbach, Hauenstein-Ifenthal, Winznau, Wisen, Hägendorf, Rickenbach, Kappel, Boningen, Gunzgen, Fulenbach, Egerkingen, Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Wolfwil, Aedermannsdorf, Balsthal, Gänsbrunnen, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr)
   -  …
   -  Schönenwerd-Niedergösgen (Schönenwerd, Eppenberg-Wöschnau, Gretzenbach, Däniken, Walterswil-Rothacker, Niedergösgen, Obergösgen, Lostorf, Stüsslingen, Rohr, Obererlinsbach, Niedererlinsbach)
   -  …
@@ -597,6 +598,13 @@ GS 94, 269
 | 26.01.2010 | 01.01.2010 | § 3 Abs. 1, i), 6. | aufgehoben | - |
 | 08.12.2010 | 01.01.2011 | § 2 Abs. 1, b), 10. | aufgehoben | - |
 | 02.11.2011 | 01.01.2012 | § 1 Abs. 1, g), 2. | aufgehoben | GS 2011, 46 |
+| 19.06.2012 | 01.01.2013 | § 1 Abs. 1, g), 1. | geändert | GS 2012, 40 |
+| 19.06.2012 | 01.01.2013 | § 1 Abs. 1, g), 3. | aufgehoben | GS 2012, 40 |
+| 19.06.2012 | 01.01.2013 | § 2 Abs. 1, c), 12. | geändert | GS 2012, 40 |
+| 19.06.2012 | 01.01.2013 | § 2 Abs. 1, c), 16. | aufgehoben | GS 2012, 40 |
+| 04.09.2012 | 01.01.2013 | § 1 Abs. 1, i), 2. | eingefügt | GS 2012, 60 |
+| 04.09.2012 | 01.01.2013 | § 2 Abs. 1, g), 5. | aufgehoben | GS 2012, 60 |
+| 04.09.2012 | 01.01.2013 | § 3 Abs. 1, g), 5. | aufgehoben | GS 2012, 60 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -624,20 +632,25 @@ GS 94, 269
 | § 1 Abs. 1, f), 6. | 26.01.2010 | 01.01.2010 | eingefügt | - |
 | § 1 Abs. 1, g) | 05.01.2003 | 01.07.2003 | eingefügt | - |
 | § 1 Abs. 1, g), 1. | 05.11.2003 | 01.07.2003 | eingefügt | - |
+| § 1 Abs. 1, g), 1. | 19.06.2012 | 01.01.2013 | geändert | GS 2012, 40 |
 | § 1 Abs. 1, g), 2. | 15.05.2007 | 01.01.2007 | eingefügt | - |
 | § 1 Abs. 1, g), 2. | 02.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 46 |
 | § 1 Abs. 1, g), 3. | 11.03.2008 | 01.01.2008 | eingefügt | - |
+| § 1 Abs. 1, g), 3. | 19.06.2012 | 01.01.2013 | aufgehoben | GS 2012, 40 |
 | § 1 Abs. 1, h) | 11.03.2008 | 01.01.2008 | eingefügt | - |
 | § 1 Abs. 1, h), 1. | 11.03.2008 | 01.01.2008 | eingefügt | - |
 | § 1 Abs. 1, i) | 24.06.2009 | 01.01.2010 | eingefügt | - |
 | § 1 Abs. 1, i), 1. | 24.06.2009 | 01.01.2010 | eingefügt | - |
+| § 1 Abs. 1, i), 2. | 04.09.2012 | 01.01.2013 | eingefügt | GS 2012, 60 |
 | § 2 Abs. 1, b), 3. | 08.05.2001 | 01.01.2001 | aufgehoben | - |
 | § 2 Abs. 1, b), 7. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
 | § 2 Abs. 1, b), 10. | 08.12.2010 | 01.01.2011 | aufgehoben | - |
 | § 2 Abs. 1, c), 3. | 24.06.2009 | 01.01.2010 | aufgehoben | - |
 | § 2 Abs. 1, c), 7. | 24.06.2009 | 01.01.2010 | aufgehoben | - |
 | § 2 Abs. 1, c), 11. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
+| § 2 Abs. 1, c), 12. | 19.06.2012 | 01.01.2013 | geändert | GS 2012, 40 |
 | § 2 Abs. 1, c), 15. | 24.06.2009 | 01.01.2010 | aufgehoben | - |
+| § 2 Abs. 1, c), 16. | 19.06.2012 | 01.01.2013 | aufgehoben | GS 2012, 40 |
 | § 2 Abs. 1, c), 17. | 15.05.2007 | 01.01.2007 | aufgehoben | - |
 | § 2 Abs. 1, d), 9. | 05.11.2003 | 01.07.2003 | aufgehoben | - |
 | § 2 Abs. 1, d), 10. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
@@ -647,6 +660,7 @@ GS 94, 269
 | § 2 Abs. 1, e), 4. | 24.09.2002 | 01.01.2002 | aufgehoben | - |
 | § 2 Abs. 1, e), 6. | 11.11.1998 | 01.01.1998 | aufgehoben | - |
 | § 2 Abs. 1, f), 6. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
+| § 2 Abs. 1, g), 5. | 04.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 60 |
 | § 2 Abs. 1, g), 11. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
 | § 2 Abs. 1, h), 2. | 04.11.2009 | 01.08.2009 | aufgehoben | - |
 | § 2 Abs. 1, h), 4. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
@@ -673,6 +687,7 @@ GS 94, 269
 | § 3 Abs. 1, e), 4. | 24.09.2002 | 01.01.2002 | aufgehoben | - |
 | § 3 Abs. 1, e), 6. | 11.11.1998 | 01.01.1998 | aufgehoben | - |
 | § 3 Abs. 1, f), 6. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
+| § 3 Abs. 1, g), 5. | 04.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 60 |
 | § 3 Abs. 1, g), 11. | 24.06.2009 | 01.01.2010 | aufgehoben | - |
 | § 3 Abs. 1, h), 2. | 04.11.2009 | 01.08.2009 | aufgehoben | - |
 | § 3 Abs. 1, h), 4. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
