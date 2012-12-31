@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.051.1"
 title: "RÈGLEMENT d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/122980/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/122988/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22130"
 format: "pdf"
 ---
 
-Adopté le 26.10.2005, entrée en vigueur le 01.01.2006 - Etat au 01.07.2012 (en vigueur)
+Adopté le 26.10.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2013 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise
@@ -26,11 +26,9 @@ vu le préavis du Département de la santé et de l'action sociale
 arrête
 
 Chapitre I
-
-Généralités
-
 SECTION I
 
+Généralités
 DISPOSITIONS GÉNÉRALES
 
 Art. 1
@@ -38,7 +36,6 @@ Champ d'application (Art. 4 LASV)
 1
 Le présent règlement régit l'action sociale cantonale, à l'exception de l'aide d'urgence.
 2
-
 Il s'applique aux personnes qui sont domiciliées ou en séjour au sens de l'article 4 de la loi sur l'action sociale vaudoise
 (ci-après : LASV A) et qui disposent d'un titre de séjour valable ou en cours de renouvellement.
 Art. 2
@@ -58,13 +55,10 @@ Le département dispose d'une unité de contrôle et de conseils (UCC) chargée 
 et des directives cantonales par les autorités compétentes en matière d'action sociale (ci-après : autorités d'application) et
 d'émettre des recommandations et des conseils.
 2
-
 Cette surveillance s'exerce notamment par des audits effectués régulièrement auprès des autorités d'application. Ces audits
 donnent lieu à des rapports écrits.
 3
-
 Les contrôles portent notamment sur les dossiers et sur l'organisation de l'autorité auditée.
-
 Art. 4
 Formation (Art. 7, lettre g LASV)
 1
@@ -88,22 +82,19 @@ Prestations informatiques
 La DSI définit, dans le respect des dispositions applicables au sein de l'Etat et en collaboration avec les régions, les
 standards à respecter par les autorités d'application.
 2
-
 La fourniture et le renouvellement du matériel et des logiciels standards sont assurés par la DSI, soit matériellement soit
 sous forme de financements.
 3
-
 Par prestation informatique, il faut entendre l'acquisition du matériel et des logiciels, la mise en oeuvre, la maintenance et
 l'exploitation des systèmes informatiques.
+4
+La prestation s'applique à la configuration de base et ses éventuelles adjonctions validées par la DSI. Demeurent exclus
+des prestations, les matériels et logiciels implantés à la demande particulière d'une autorité d'application.
 
 850.051.1
 
 R.d'applic.LASV
 
-4
-
-La prestation s'applique à la configuration de base et ses éventuelles adjonctions validées par la DSI. Demeurent exclus
-des prestations, les matériels et logiciels implantés à la demande particulière d'une autorité d'application.
 5
 
 La DSI est seule compétente pour la mise à disposition d'une ligne d'urgence, la formation et l'aide à l'utilisation des
@@ -118,37 +109,30 @@ Délégation
 1
 La DSI peut déléguer la fourniture de prestations informatiques à une autorité d'application.
 2
-
 L'objet, l'étendue et les modalités de la délégation sont précisés dans une convention écrite.
-
 Art. 10
 Frais
 1
 Le tarif des prestations est actualisé annuellement et se réfère à celui dont bénéficie l'Etat.
 2
-
 L'article 71 LASV Arègle le sort des dépenses relatives aux prestations informatiques.
-
 Art. 11
 Comité de direction (Art. 7, lettre e LASV)
 1
 Le SPAS et le Service de l'emploi (ci-après : SDE) instituent un Comité de direction compétent en particulier pour :
-a. définir les modalité de collaboration, en particulier les échanges de données, entre le SPAS et le SDE, et entre
-les ORP et les autorité d'application et édicter les directives y relatives;
+a. définir les modalité de collaboration, en particulier les échanges de données, entre le SPAS et le SDE, et entre les
+ORP et les autorité d'application et édicter les directives y relatives;
 b. assurer la coordination des mesures d'insertion sociale et professionnelle;
 c. soutenir et coordonner la formation commune des collaborateurs des autorités d'application et des conseillers en
 personnel.
 2
-
 Le Comité de direction est composé de représentants des deux services. Les chefs du SPAS et du SDE décident de la
 composition et définissent les modalités de fonctionnement et de décision du Comité de direction.
 
 Chapitre II
-
-Action sociale
-
 SECTION I
 
+Action sociale
 PRÉVENTION SOCIALE
 
 Art. 12
@@ -157,9 +141,7 @@ Enquêtes (Art. 7, lettre b LASV)
 Le département peut réaliser ou faire réaliser des enquêtes ou des études jugées nécessaires lors de l'émergence de
 nouvelles problématiques sociales.
 2
-
 Ces études porteront notamment sur l'identification des causes et la recherche de solutions.
-
 Art. 13
 Programmes (Art. 20 LASV)
 1
@@ -178,7 +160,6 @@ Les demandes de subvention émanant d'organismes privés à but non lucratif doi
 notamment les comptes, budgets, l'énumération de toutes les subventions, aides et crédits obtenus et les rapports d'activités
 desdits organismes.
 2
-
 Le département peut aussi financer une prestation spécifique fournie par l'organisme.
 
 SECTION II
@@ -190,12 +171,7 @@ Appui social (Art. 25 LASV)
 1
 Les autorités d'application ou les organismes publics ou privés compétents exercent l'appui social.
 2
-
 Il peut consister notamment en conseils et soutien en matière d'aide à la gestion administrative et financière du ménage.
-
-850.051.1
-
-Aide sociale
 
 SECTION III
 
@@ -212,14 +188,17 @@ La demande est remise à l'autorité d'application compétente. Elle est accompa
 notamment l'état civil, le domicile, la résidence, la composition du ménage et, cas échéant, des éléments concernant la
 situation financière des parents ne vivant pas dans le ménage qui pourraient être tenus à une contribution d'entretien selon
 le droit civil. Des directives du département précisent quelles pièces sont requises.
+
+Aide sociale
+
+850.051.1
+
 3
 
 Chaque membre majeur s'engage à employer les prestations du RI conformément au but pour lequel elles sont allouées et
 notamment les montants alloués pour le paiement du loyer.
 4
-
 Le département définit par voie de directives les obligations de vérification incombant aux autorités d'application.
-
 Art. 18
 Limites de fortune (Art. 32 LASV) 2, 4
 1
@@ -235,21 +214,17 @@ Art. 19
 Fortune (Art. 32 LASV) 4
 1
 Sont notamment considérés comme fortune :
-a.
-
-les immeubles à leur valeur fiscale, quel que soit le lieu de leur situation, après déduction des dettes
-hypothécaires ; lorsque la dette hypothécaire grevant l'immeuble est supérieure à l'estimation fiscale,
-l'immeuble représente une fortune de zéro et il n'est pas tenu compte du solde de cette dette dans le calcul des
-autres éventuels éléments de fortune ;
+a. les immeubles à leur valeur fiscale, quel que soit le lieu de leur situation, après déduction des dettes hypothécaires ;
+lorsque la dette hypothécaire grevant l'immeuble est supérieure à l'estimation fiscale, l'immeuble représente une
+fortune de zéro et il n'est pas tenu compte du solde de cette dette dans le calcul des autres éventuels éléments de
+fortune ;
 b. les valeurs mobilières et créances de toute nature telles que créances garanties par gage, les dépôts et comptes
 bancaires ou postaux ;
 c. les assurances-vie et vieillesse pour leur valeur de rachat.
 2
 Les immeubles grevés d'un usufruit ne sont pas considérés comme fortune ni pour le nu-propriétaire ni pour l'usufruitier.
 3
-
 A l'exception des dettes hypothécaires, les dettes ne sont pas déduites des éléments de fortune.
-
 Art. 20
 Biens immobiliers (Art. 37 LASV) 2
 1
@@ -257,15 +232,14 @@ Lorsque les limites de fortune prévues à l'article 18 sont dépassées en rais
 requérant, de son conjoint, de son partenaire enregistré ou concubin d'un immeuble constituant leur logement permanent,
 l'autorité d'application peut exceptionnellement renoncer à exiger la réalisation de cet immeuble et accorder néanmoins le
 RI moyennant que l'une ou l'autre des conditions suivantes soit réunie :
-a. le coût du maintien dans le logement est équivalent ou plus favorable que le montant déterminé par le barème
-des normes;
+a. le coût du maintien dans le logement est équivalent ou plus favorable que le montant déterminé par le barème des
+normes ;
 b. le bien immobilier a valeur de capital de prévoyance vieillesse lorsqu'aucune forme de prévoyance n'a pu être
-constituée ou que celle-ci est très insuffisante; tel est le cas lorsque l'épargne vieillesse est inférieure à celle
-prévue par la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité;
-c. le produit de la vente du bien immobilier serait trop peu élevé en raison des conditions du marché;
+constituée ou que celle-ci est très insuffisante ; tel est le cas lorsque l'épargne vieillesse est inférieure à celle prévue
+par la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité ;
+c. le produit de la vente du bien immobilier serait trop peu élevé en raison des conditions du marché ;
 d. il apparaît d'emblée que l'aide sollicitée sera de faible importance et/ou délivrée pour un court ou moyen terme.
 2
-
 Le SPAS détermine dans chaque situation s'il y a lieu de grever l'immeuble d'un gage au profit de l'Etat afin de garantir le
 remboursement des prestations avancées au titre du RI.
 Art. 21
@@ -274,59 +248,49 @@ Indépendants
 Les personnes qui exercent une activité indépendante peuvent bénéficier du RI pour une durée limitée en principe à six
 mois, pour autant que leur activité paraisse viable.
 2
-
 Exercent une activité lucrative indépendante les personnes affiliées en cette qualité auprès d'une caisse AVS.
-
 3
-
 En principe l'entreprise est considérée comme viable si l'exploitant a réalisé un revenu d'au moins 50% du minimum vital
 de la famille (forfait RI + loyer) pendant au moins six mois au cours des vingt-quatre derniers mois, et si la baisse de
 revenus peut être considérée comme passagère.
 4
-
 Le RI alloué ne prend pas en compte les frais de fonctionnement liés à l'entreprise.
-
-850.051.1
-
-R.d'applic.LASV
-
 Art. 22
 Prestations financières (Art. 31 et 33 LASV) 3, 4, 5
 1
 Un barème des normes fixant les montants maximums pouvant être alloués aux bénéficiaires du RI est annexé au présent
 règlement. Ce barème comprend les postes suivants :
-a.
-b.
-
-le forfait pour l'entretien et l'intégration sociale adapté à la taille du ménage ;
-un supplément de Fr. 200.-- par personne dès la 3ème personne au-dessus de 16 ans dans le ménage (conjoints,
+a. le forfait pour l'entretien et l'intégration sociale adapté à la taille du ménage ;
+b. un supplément de Fr. 200.-- par personne dès la 3ème personne au-dessus de 16 ans dans le ménage (conjoints,
 partenaires enregistrés, concubins et leurs enfants à charge) ;
-c. le forfait frais particuliers pour les adultes dans le ménage ; une famille monoparentale est assimilée à un
-couple ;
+c. le forfait frais particuliers pour les adultes dans le ménage ; une famille monoparentale est assimilée à un couple ;
 d. le forfait entretien pour les jeunes adultes âgés de18à25ans révolus, vivant seuls, sans charge de famille et sans
 activité lucrative ;
 e. les frais de logement plafonnés, charges en sus ;
-f. le forfait loyer et charges, pour les jeunes adultes âgés de 18 à 25 ans révolus, vivant seuls, sans charge de
-famille et sans activité lucrative ;
-g. le supplément au forfait entretien pour les jeunes adultes mentionnés à l'article 22, alinéa 1, lettre d) lorsqu'ils
-sont suivis par un office régional de placement (ORP) ou qu'ils effectuent une mesure d'insertion sociale ou
+f. le forfait loyer et charges, pour les jeunes adultes âgés de 18 à 25 ans révolus, vivant seuls, sans charge de famille et
+
+850.051.1
+
+R.d'applic.LASV
+
+sans activité lucrative ;
+g. le supplément au forfait entretien pour les jeunes adultes mentionnés à l'article 22, alinéa 1, lettre d) lorsqu'ils sont
+suivis par un office régional de placement (ORP) ou qu'ils effectuent une mesure d'insertion sociale ou
 professionnelle ou un stage non rémunéré.
 2
 Peuvent en outre être alloués conformément à l'article 33 LASV :
-a.
-
-les frais médicaux de base lorsque, exceptionnellement, le bénéficiaire n'est pas couvert par l'assurance-maladie
+a. les frais médicaux de base lorsque, exceptionnellement, le bénéficiaire n'est pas couvert par l'assurance-maladie
 obligatoire selon la LAMal A;
 b. les franchises et participations aux soins médicaux ;
 c. les frais dentaires ;
 d. les frais relatifs aux enfants mineurs comprenant les frais de devoirs surveillés, de rentrée scolaire et de camps
 scolaires ainsi que les frais découlant de l'exercice d'un droit de visite ;
-e. les frais d'acquisition du revenu et d'insertion comprenant les frais de transport, de repas hors du domicile, de
-garde des enfants ;
+e. les frais d'acquisition du revenu et d'insertion comprenant les frais de transport, de repas hors du domicile, de garde
+des enfants ;
 f. les frais en relation avec le bail à loyer et les charges et la fourniture d'électricité ;
-g. les charges incombant aux propriétaires occupant leur immeuble, soit les frais de consommation d'eau,
-d'électricité et chauffage, les primesd'assurance incendie et responsabilité civile relatives au bâtiment, les taxes
-d'eau, d'égout et d'épuration, l'impôt foncier et frais de ramonage.
+g. les charges incombant aux propriétaires occupant leur immeuble, soit les frais de consommation d'eau, d'électricité
+et chauffage, les primesd'assurance incendie et responsabilité civile relatives au bâtiment, les taxes d'eau, d'égout et
+d'épuration, l'impôt foncier et frais de ramonage.
 3
 Le département fixe par voie de directive les limites et les conditions dans lesquelles ces frais particuliers sont alloués.
 Art. 22a
@@ -335,7 +299,6 @@ Frais de loyer 4
 Lorsque le taux de vacance cantonal est inférieur à 1%, le département en charge de l'action sociale peut fixer un taux de
 majoration des frais de loyer d'au maximum 20%.
 2
-
 Lorsque les frais de loyer dépassent le barème, taux de majoration compris, le loyer effectif est pris en charge au plus tard
 jusqu'à l'échéance du bail ou jusqu'à une année dès l'octroi du RI si le bail est conclu pour plus d'une année.
 Art. 22b 4
@@ -344,7 +307,6 @@ Art. 22b 4
 Le supplément au forfait entretien prévu à l'article 22, alinéa 1, lettre g) est alloué dès le mois au cours duquel intervient
 l'inscription à l'ORP, ou le début de la mesure d'insertion ou du stage non rémunéré.
 2
-
 Il est supprimé dès le mois suivant la radiation de l'inscription à l'ORP ou la fin de la mesure d'insertion ou du stage non
 rémunéré.
 Art. 22c 4, 5
@@ -367,18 +329,12 @@ dispositif. Le SPAS doit valider l'octroi de telles prestations.
 Art. 25
 Franchise (Art. 31 LASV) 2
 1
-Une franchise représentant la moitié des revenus provenant d'une activité lucrative, à l'exception des gratifications, 13ème
-salaire ou prime unique, est accordée au requérant, à son conjoint, à son partenaire enregistré ou concubin.
+Une franchise représentant la moitié des revenus provenant d'une activité lucrative, à l'exception des gratifications,
+13ème salaire ou prime unique, est accordée au requérant, à son conjoint, à son partenaire enregistré ou concubin.
 2
-
 Elle s'élève à Fr. 200.-- maximum pour une personne seule et à Fr. 400.-- maximum pour un couple dont les deux
 membres travaillent ou pour une famille monoparentale avec plus d'un enfant.
-
-850.051.1
-
-Aide sociale
 3
-
 Pour une famille monoparentale avec plus d'un enfant, le revenu provenant d'une activité lucrative qui dépasse Fr. 400.-est pris en compte intégralement pour le calcul de la franchise, jusqu'à concurrence de la limite maximale fixée au second
 alinéa de cet article.
 Art. 26
@@ -390,49 +346,37 @@ titre du RI.
 2
 
 Ces ressources comprennent notamment :
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
+a. les revenus nets provenant d'une activité professionnelle du requérant, de son conjoint, de son partenaire enregistré
+ou concubin ;
+b. les revenus nets des enfants mineurs en formation après déduction d'un montant forfaitaire de Fr. 500.-- et d'un
 
-les revenus nets provenant d'une activité professionnelle du requérant, de son conjoint, de son partenaire
-enregistré ou concubin ;
-les revenus nets des enfants mineurs en formation après déduction d'un montant forfaitaire de Fr. 500.-- et d'un
+Aide sociale
+
+850.051.1
+
 supplément pour d'éventuels frais d'écolage, par enfant et par mois ;
-les revenus nets des enfants mineurs ne suivant pas de formation jusqu'à concurrence des frais qu'ils
-occasionnent et inscrits dans le budget d'aide du ménage ;
-le produit de la fortune mobilière et immobilière ;
-les allocations de maternité pour la part qui excède Fr. 250.-- ;
-la part des allocations en faveur des familles s'occupant d'un mineur handicapé à domicile (AMINH) destinée à
+c. les revenus nets des enfants mineurs ne suivant pas de formation jusqu'à concurrence des frais qu'ils occasionnent et
+inscrits dans le budget d'aide du ménage ;
+d. le produit de la fortune mobilière et immobilière ;
+e. les allocations de maternité pour la part qui excède Fr. 250.-- ;
+f. la part des allocations en faveur des familles s'occupant d'un mineur handicapé à domicile (AMINH) destinée à
 compenser partiellement le manque à gagner des parents ;
-les bourses d'études ou d'apprentissage des enfants mineurs pour la part qui couvre l'entretien du bénéficiaire ;
-les rentes, pensions, suppléments pour soins intenses au sens de l'article 42 ter alinéa 3 LAI Aet autres
-prestations périodiques ;
-les sommes reçues en vertu d'une obligation d'entretien du droit de la famille, y compris les avances faites par
-le Bureau de recouvrement et d'avances de pensions alimentaires (BRAPA) ;
-les allocations familiales.
-
+g. les bourses d'études ou d'apprentissage des enfants mineurs pour la part qui couvre l'entretien du bénéficiaire ;
+h. les rentes, pensions, suppléments pour soins intenses au sens de l'article 42 ter alinéa 3 LAI Aet autres prestations
+périodiques ;
+i. les sommes reçues en vertu d'une obligation d'entretien du droit de la famille, y compris les avances faites par le
+Bureau de recouvrement et d'avances de pensions alimentaires (BRAPA) ;
+j. les allocations familiales.
 Art. 27 3, 4
 1
 
 Ne font pas partie des ressources soumises à déduction :
-a.
-b.
-c.
-d.
-
-l'allocation de naissance ;
-l'allocation pour impotence à l'exclusion du supplément pour soins intenses ;
-les dons des proches et les prestations ponctuelles provenant de personnes et d'institutions privées ayant
+a. l'allocation de naissance ;
+b. l'allocation pour impotence à l'exclusion du supplément pour soins intenses ;
+c. les dons des proches et les prestations ponctuelles provenant de personnes et d'institutions privées ayant
 manifestement le caractère d'assistance ainsi que les gains de loterie, jusqu'à concurrence d'un montant de
 Fr. 1'200.-- par année civile ;
-les rentes et les allocations familiales pour les enfants domiciliés à l'étranger pour autant qu'elles soient
+d. les rentes et les allocations familiales pour les enfants domiciliés à l'étranger pour autant qu'elles soient
 effectivement affectées à leur entretien.
 
 Art. 28
@@ -441,13 +385,11 @@ Contribution 3, 4
 Lorsqu'un ménage bénéficiant du RI vit avec une ou plusieurs personnes non à charge, la prestation financière du RI est
 réduite en tenant compte d'une contribution de cette ou de ces personnes aux frais.
 2
-
 Si le ménage élargi forme une communauté économique de type familial finançant les fonctions ménagères
 conventionnelles (gîte, couvert, lessive, entretien, télécommunications, etc.), la contribution consiste en un partage
 proportionnel des frais de logement et en une fraction du forfait entretien selon le nombre total de personnes majeures et
 mineures dans le ménage. Le supplément prévu à l'article 22 est accordé au ménage bénéficiaire du RI.
 3
-
 Si le ménage élargi ne forme pas une communauté de type familial, la contribution se limite au partage proportionnel des
 frais de logement et charges selon le nombre total de personnes.
 Art. 29
@@ -456,37 +398,35 @@ Obligation de renseigner (Art. 18, lettre g et 38 LASV) 2
 Chaque membre du ménage aidé ou son représentant légal doit déclarer sans délai à l'autorité d'application tout fait
 nouveau de nature à modifier le montant des prestations allouées ou à justifier leur suppression.
 2
-
 Constituent des faits nouveaux au sens de cette disposition, notamment :
-a. le début d'une activité lucrative ou l'augmentation de la rémunération d'une telle activité;
-b. les changements d'état civil;
-c. la modification des charges de famille ou de la composition du ménage;
-d. le dépôt d'une demande de bourse;
-e. le dépôt d'une demande de rente d'assurance-invalidité;
-f. les variations concernant le revenu des personnes vivant dans le ménage (conjoint, partenaire enregistré,
-concubin, enfants à charge);
-g. le versement d'un capital ou d'une rente LPP ou accident;
-h. le versement d'un capital ou indemnité de quelque nature que ce soit;
-i. le versement d'une rente viagère;
-j. les droits dévolus à un membre du ménage aidé dans le cadre d'une succession;
-k. toute aide économique, financière ou en nature, concédée par un tiers au ménage aidé;
+a. le début d'une activité lucrative ou l'augmentation de la rémunération d'une telle activité ;
+b. les changements d'état civil ;
+c. la modification des charges de famille ou de la composition du ménage ;
+d. le dépôt d'une demande de bourse ;
+e. le dépôt d'une demande de rente d'assurance-invalidité ;
+f. les variations concernant le revenu des personnes vivant dans le ménage (conjoint, partenaire enregistré, concubin,
+enfants à charge) ;
+g. le versement d'un capital ou d'une rente LPP ou accident ;
+h. le versement d'un capital ou indemnité de quelque nature que ce soit ;
+i. le versement d'une rente viagère ;
+j. les droits dévolus à un membre du ménage aidé dans le cadre d'une succession ;
+k. toute aide économique, financière ou en nature, concédée par un tiers au ménage aidé ;
 l. la réalisation d'un bien mobilier ou immobilier.
-
-850.051.1
-
-R.d'applic.LASV
-
 Art. 30
 Versement 3
 1
 En règle générale, le montant alloué au titre du RI est versé mensuellement au requérant ou à un membre du ménage aidé
 qui est chargé de l'affecter conformément au but pour lequel il a été octroyé.
 2
-
 Lorsque la prestation n'est pas utilisée conformément au but prévu, l'autorité d'application peut la fractionner en plusieurs
 versements au ménage aidé ou la verser directement à un seul membre du ménage ou à un tiers qualifié. L'autorité
 d'application peut également la retenir en partie pour verser directement à des tiers les prestations auxquelles ils ont droit,
 notamment le loyer de l'appartement avec les charges et les acomptes prévus pour la consommation d'énergie.
+
+850.051.1
+
+R.d'applic.LASV
+
 3
 
 Le tiers auquel des prestations sont versées au sens de l'alinéa précédent ne peut pas compenser ces montants avec des
@@ -496,9 +436,7 @@ Début et fin des prestations
 1
 La prestation financière du RI est versée au plus tôt pour le mois au cours duquel la demande a été déposée.
 2
-
 Elle est supprimée dès que l'une des conditions dont elle dépend n'est plus remplie.
-
 Art. 31a
 Remboursement (Art. 43 bis LASV) 3, 4
 1
@@ -506,9 +444,7 @@ L'autorité d'application peut compenser les montants indument perçus avec les 
 mois sur le forfait entretien et cas échéant sur le supplément prévu par l'article 31, alinéa 2ter LASV un montant de 15%.
 Ce prélèvement ne touche pas la part affectée aux enfants mineurs à charge.
 2
-
 Le département définit par voie de directives les modalités de remboursement de l'aide indûment perçue.
-
 Art. 32
 Décision erronée
 1
@@ -538,26 +474,19 @@ Catalogue et mesures individualisées (Art. 49 LASV)
 1
 Le SPAS élabore et met à disposition des autorités d'application un catalogue de mesures standards d'insertion sociale.
 2
-
 Les autorités d'application peuvent délivrer des mesures d'insertion individualisées élaborées en fonction des besoins
 spécifiques du bénéficiaire.
 3
-
 Le SPAS définit par voie de directive les conditions d'exercice de la compétence citée au précédent alinéa.
-
 Art. 37
 Bilan social (Art. 50, al. 1 LASV)
 1
 Le bilan social porte notamment sur la situation personnelle, familiale et financière du bénéficiaire, son état de santé, sa
 formation et son parcours professionnel.
 2
-
 Le bilan permet de déterminer les potentialités et les capacités de l'intéressé ainsi qu'un projet d'insertion adapté.
-
 3
-
 Il est effectué par un professionnel du travail social.
-
 Art. 38
 Bénéficiaires des mesures
 1
@@ -567,11 +496,6 @@ Mesures de formation
 1
 Les mesures de formation sont destinées aux bénéficiaires en voie de marginalisation et ne pouvant pas bénéficier de
 mesures d'insertion professionnelle.
-
-850.051.1
-
-Aide sociale
-
 Art. 40
 Mesures visant à recouvrer l'aptitude au placement
 1
@@ -583,6 +507,10 @@ Cas exceptionnel (Art. 54, al. 2 LASV)
 1
 Sur demande des autorités d'application, le SPAS peut autoriser l'octroi de mesures d'insertion sociale à une personne qui
 ne bénéficie pas de la prestation financière du RI, mais dont la situation particulière le justifie.
+
+850.051.1
+
+Aide sociale
 
 SECTION V
 
@@ -597,9 +525,7 @@ qui modifient le montant des prestations allouées ; elle peut également rédui
 d'autres fins que celles prévues par la loi A, notamment s'il ne s'acquitte pas du loyer avec le montant versé à cet effet ou s'il
 ne signale pas l'éventuel remboursement des charges locatives payées en trop par acompte.
 2
-
 Les sanctions pénales sont réservées.
-
 Art. 43
 Obligation de renseigner (Art. 38 LASV)
 1
@@ -625,16 +551,14 @@ Art. 45 3, 4, 5
 
 Lorsque la réduction du RI est prononcée en vertu des articles 42, 43 et 44, l'autorité d'application peut, en fonction de la
 gravité ou de la répétition du manquement reproché au bénéficiaire :
-a.
-
-réduire ou supprimer le montant forfaitaire destiné à couvrir les frais particuliers pour une durée maximum de
-douze mois ;
+a. réduire ou supprimer le montant forfaitaire destiné à couvrir les frais particuliers pour une durée maximum de douze
+mois ;
 b. réduire de 15% le forfait entretien, y compris le supplément accordé aux jeunes adultes visés par l'article 31,
-alinéa 2bis LASV suivis par l'ORP ou effectuant une mesure d'insertion ou un stage non rémunéré pour une
-durée maximum de douze mois ; après examen de la situation, cette mesure peut être reconduite ;
+alinéa 2bis LASV suivis par l'ORP ou effectuant une mesure d'insertion ou un stage non rémunéré pour une durée
+maximum de douze mois ; après examen de la situation, cette mesure peut être reconduite ;
 c. réduire de 25% le forfait entretien, y compris le supplément accordé aux jeunes adultes inscrits à l'ORP ou
-effectuant une mesure d'insertion ou un stage non rémunéré pour une durée maximum de douze mois ; après
-examen de la situation, cette mesure peut être reconduite.
+effectuant une mesure d'insertion ou un stage non rémunéré pour une durée maximum de douze mois ; après examen
+de la situation, cette mesure peut être reconduite.
 2
 La mesure prévue sous lettre a) ci-dessus peut être combinée avec la réduction du forfait prévue sous lettres b) ou c)
 ci-dessus. La réduction du forfait entretien ne touche pas la part affectée aux enfants mineurs à charge.
@@ -644,12 +568,8 @@ Art. 46
 Les sanctions doivent faire l'objet d'une décision motivée, indiquant les voies de droit et notifiée par écrit aux personnes
 concernées.
 
-850.051.1
-
-R.d'applic.LASV
-
 Chapitre III
-1
+Art. 47 1
 
 …
 
@@ -661,7 +581,7 @@ Art. 49 1
 
 …
 
-Art. 50 1
+1
 
 …
 
@@ -669,7 +589,7 @@ Art. 51 1
 
 …
 
-Art. 47
+Art. 50
 
 Art. 52
 
@@ -683,6 +603,11 @@ Frais journaliers en établissements médicaux-sociaux non reconnus d'intérêt 
 Conformément à l'article 68, alinéa 1 LASV A, les frais journaliers pris en considération en établissements médico-sociaux
 non reconnus d'intérêt public sont fixés d'un commun accord entre les établissements et le département, par l'intermédiaire
 du Service des assurances sociales et de l'hébergement.
+
+850.051.1
+
+R.d'applic.LASV
+
 2
 
 Ces frais journaliers sont calculés selon des règles identiques à celles appliquées dans le cadre de la convention vaudoise
@@ -690,23 +615,18 @@ d'hébergement médico-social ou, à défaut, par le tarif cantonal arrêté par
 déduits de ces frais, les parts de subventionnement de l'Etat à l'investissement et à l'exploitation dont bénéficieraient les
 établissements s'ils étaient reconnus d'intérêt public et parties à la convention précitée.
 3
-
 Seul le prix journalier résultant de l'alinéa 2 est facturé par les établissements à leurs résidents bénéficiaires du RI ou d'une
 prestation complémentaire AVS ou AI, sous réserve des prestations à charge de l'assurance-maladie.
 4
-
 Lorsqu'un accord n'a pu être conclu avec un établissement, le département fixe un prix par journée sur la base de critères
 applicables aux établissements similaires.
 5
-
 …
 
 Chapitre IV
-
-Révision et répartition des charges
-
 SECTION I
 
+Révision et répartition des charges
 RÉVISION
 
 Art. 53
@@ -724,41 +644,29 @@ Avances (Art. 73 LASV)
 Le département fournit aux autorités d'application les avances nécessaires à l'allocation des prestations financières aux
 bénéficiaires du RI.
 2
-
 A ce titre, il verse aux autorités concernées des avances mensuelles calculées sur la base des dépenses nettes moyennes du
 trimestre précédent.
 3
-
 Si les circonstances l'exigent, les avances peuvent être ajustées sur demande dûment justifiée de l'autorité d'application.
-
 4
-
 Des directives du département fixent les modalités.
-
 Art. 55
 Charges non admises (Art. 72 LASV)
 1
 Les charges résultant de prestations allouées contrairement aux normes légales et réglementaires et aux directives
 cantonales, ainsi que le préjudice financier qui en résulte, sont mis à la charge des autorités d'application :
-a. lorsqu'une prestation a été allouée alors que les obligations en matière de vérification au sens de l'article 17,
-alinéa 4 du présent règlement n'ont pas été observées;
+a. lorsqu'une prestation a été allouée alors que les obligations en matière de vérification au sens de l'article 17, alinéa 4
+du présent règlement n'ont pas été observées;
 b. lorsqu'une prestation a été allouée alors que les conditions d'octroi n'étaient manifestement par réunies.
 2
-
 Si l'autorité d'application constate elle-même le type de situation mentionné sous lettre a ou b du précédent alinéa, qu'elle
 en informe le département et qu'elle prend les mesures correctrices nécessaires, le SPAS renonce à sanctionner l'autorité
 d'application.
 3
-
 Le SPAS établit le montant des charges ou du préjudice financier résultant de l'application de l'article 72, alinéa 1, lettres
 a et b LASV A.
 4
-
 Les autorités d'application transmettent au SPAS tous les éléments utiles à la fixation de ce montant.
-
-850.051.1
-
-Aide sociale
 
 Chapitre V
 
@@ -928,18 +836,15 @@ Groupe 3
 Aigle-Pays-d'Enhaut
 Broye-Vully
 
+en vigueur
+Etat au 01.01.2013
+
 Tableau des modifications ( RLASV )
 
 850.051.1
 
-en vigueur
-Etat au 01.07.2012
-
 Règlement d'application de la loi du 2 décembre 2003 sur l'action
 sociale vaudoise (RLASV)
-
-850.051.1-01
-
 du 26.10.2005
 
 (RA/FAO 15.11.2005)
@@ -948,7 +853,10 @@ ev le 01.01.2006
 
 (RA/FAO 15.11.2005)
 
+850.051.1-01
+
 modif. en
+bloc le 28.06.2006
 
 (RA/FAO 04.07.2006)
 
@@ -956,266 +864,414 @@ ev le 01.05.2006
 
 (RA/FAO 04.07.2006)
 
-bloc le 28.06.2006
 Art.
 47
+
+En vigueur le
+
+Etat
+Abrogation
+
+historique
+
 48
+
+Abrogation
+
+historique
+
 49
+
+Abrogation
+
+historique
+
 50
+
+Abrogation
+
+historique
+
 51
+
+Abrogation
+
+historique
+
+Abrogation
+
+historique
+
 52
 
 Alinéa(s)
-
-En vigueur le
 
 5
 
 850.051.1-02
 
 modif. en
-
-Etat
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
+bloc le 18.04.2007
 
 (RA/FAO 01.05.2007)
-
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2007
 
 (RA/FAO 01.05.2007)
-
-bloc le 18.04.2007
 Actes liés
+
 Art.
 17
-18
-20
-25
-26
-29
 
 Alinéa(s)
 1
+
+18
+
+Etat
+Modification
+
+historique
+
 1
+
+Modification
+
+historique
+
+20
+
 1
+
+Modification
+
+historique
+
+25
+
 1
+
+Modification
+
+historique
+
+26
+
 1,2 a
+
+Modification
+
+historique
+
+29
+
 2f
+
+Modification
+
+historique
 
 850.051.1-03
 
 En vigueur le
 
 modif. en
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
+bloc le 16.01.2008
 
 (RA/FAO 25.01.2008)
-
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.02.2008
 
 (RA/FAO 25.01.2008)
-
-bloc le 16.01.2008
 Actes liés
+
 Art.
 Annexe
-17
-22
-26
-27
-28
-30
-31a
-42
-44
-44
-45
 
 Alinéa(s)
 
-En vigueur le
+17
 
-3
-1
-2
-1
-2
-2
-1
-1a
-2-3
-2
+En vigueur le
 
 Etat
 Modification
+
+historique
+
+3
+
 Modification
+
+historique
+
+22
+
+1
+
 Modification
+
+historique
+
+26
+
+2
+
 Modification
+
+historique
+
+27
+
+1
+
 Modification
+
+historique
+
+28
+
+2
+
 Modification
+
+historique
+
+30
+
+2
+
 Modification
+
+historique
+
 Introduction
+
+historique
+
+31a
+42
+
+1
+
 Modification
+
+historique
+
+44
+
+1a
+
 Modification
+
+historique
+
+44
+
+2-3
+
 Introduction
+
+historique
+
+45
+
+2
+
 Modification
+
+historique
 
 850.051.1-04
 
 modif. diff. le 11.01.2012 (RA/FAO 17.01.2012)
 
-Art.
-Annexe
-Annexe
-17
-18
-19
-22
-22
-22
-
-En vigueur le
-
-Alinéa(s)
-
-01.07.2012
-1
-2
-3
-1b
-1c,2c
-1c
-
-01.01.2013
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
 ev le 01.01.2012
 
 (RA/FAO 17.01.2012)
+Actes liés
+
+Art.
+Annexe
+
+Alinéa(s)
+
+Annexe
+
+En vigueur le
+
+Etat
+Modification
 
 historique
+
+01.07.2012
+
+Modification
+
 historique
+
+17
+
+1
+
+Modification
+
 historique
+
+18
+
+2
+
+Modification
+
 historique
-historique
-historique
-historique
+
+19
+
+3
+
+Modification
+
 historique
 
 22
-22a
-22b
-22c
+
+1b
+
+Modification
+
+historique
+
 22
-23
-24
-26
-27
-28
-31a
-42
-44
-45
+
+1c,2c
+
+Introduction
+
+historique
+
+22
+
+1c
+
+01.01.2013
+
+Modification
+
+historique
+
+22
 
 1d,f,g
 
+01.07.2012
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+22a
+22b
+
+01.07.2012
+
+Introduction
+
+historique
+
+22c
+
+01.07.2012
+
+Introduction
+
+historique
+
+01.01.2013
+
+Introduction
+
+historique
+
+01.01.2013
+
+Abrogation
+
+historique
+
+22
+
 2 d-g,3
 
-01.07.2012
-01.07.2012
-01.07.2012
-01.01.2013
-01.01.2013
+23
+24
 
 1
+
+Modification
+
+historique
+
+26
+
 1,2b,e,g,j
+
+Modification
+
+historique
+
+27
+
 1c
+
+Modification
+
+historique
+
+28
+
 2
+
+Modification
+
+historique
+
+31a
+
 1
+
+Modification
+
+historique
+
+42
+
 1
+
+Modification
+
+historique
+
+44
+
 1,2
 
+Modification
+
+historique
+
+Modification
+
+historique
+
+45
+
 850.051.1-05
-
-Introduction
-
-historique
-
-Introduction
-Introduction
-Introduction
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 modif. diff. le 16.05.2012 (RA/FAO 29.06.2012)
 
@@ -1226,29 +1282,287 @@ Actes liés
 
 Art.
 Annexe
-22
-22c
-24
 
 Alinéa(s)
 
 En vigueur le
 
+Etat
+Modification
+
+historique
+
+22
+
 1 c-g
-1
-1
 
 01.01.2013
 
-Etat
-Modification
 Introduction
-Modification
+
+historique
+
+22c
+
+1
+
 Modification
 
 historique
+
+24
+
+1
+
+Modification
+
 historique
+
+850.051.1-06
+
+modif. en
+bloc le 28.09.2016
+
+(RA/FAO 07.10.2016)
+
+ev le 01.01.2017
+
+(RA/FAO 07.10.2016)
+Actes liés
+
+Art.
+Annexe
+
+Alinéa(s)
+
+3
+
+1,2
+
+Etat
+Modification
+
 historique
+
+Modification
+
+historique
+
+3a
+
+Introduction
+
+historique
+
+3b
+
+Introduction
+
+historique
+
+3c
+
+Introduction
+
+historique
+
+10a
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+17
+
+1
+
+17a
+
+En vigueur le
+
+18
+
+1
+
+Modification
+
+historique
+
+18
+
+3
+
+Introduction
+
+historique
+
+20
+
+1
+
+Modification
+
+historique
+
+21
+
+1,2
+
+Modification
+
+historique
+
+21
+
+3
+
+Abrogation
+
+historique
+
+22
+
+1 b,g
+
+Modification
+
+historique
+
+22a
+
+1bis
+
+Introduction
+
+historique
+
+22a
+
+2
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+22d
+25
+
+1
+
+Modification
+
+historique
+
+26
+
+1, 2 a,e
+
+Modification
+
+historique
+
+27
+
+1c
+
+Modification
+
+historique
+
+29
+
+2f
+
+Modification
+
+historique
+
+31a
+
+1
+
+Modification
+
+historique
+
+31a
+
+1bis
+
+Introduction
+
+historique
+
+31b
+
+Introduction
+
+historique
+
+40a
+
+Introduction
+
+historique
+
+43
+
+1
+
+Modification
+
+historique
+
+44
+
+1,2,3
+
+Modification
+
+historique
+
+44
+
+4,5
+
+Introduction
+
+historique
+
+45
+
+1 b,2
+
+Modification
+
+historique
+
+45
+
+1c
+
+Abrogation
+
+historique
+
+45
+
+1d
+
+Introduction
+
 historique
 
 Tableau des commentaires (RLASV)
@@ -1262,6 +1576,7 @@ lien vers acte en vigueur
 Règlement d'application de la loi du 2 décembre 2003 sur l'action sociale
 vaudoise (RLASV)
 du 26.10.2005
+
 Préambule
 Comm. A :
 
