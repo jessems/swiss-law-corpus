@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.200"
 title: "Einführungsgesetz zum Arbeitsrecht"
 lang: "de"
-version: "2012-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.200/versions/1495/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.200/versions/1525/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1582"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Arbeitsrecht
 
 (EG ArR)
 
-Vom 08.11.2011 (Stand 01.09.2012)
+Vom 08.11.2011 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -111,7 +111,7 @@ beschliesst:
 
 ###### § 10 Wählbarkeit
 
-<sup>1</sup> Als Präsidentin oder Präsident des kantonalen Einigungsamts kann nur eine der Abteilung Arbeitsgericht angehörende Bezirksgerichtspräsidentin oder ein ihr angehörender Bezirksgerichtspräsident beziehungsweise die Präsidentin oder der Präsident eines Arbeitsgerichts gewählt werden.
+<sup>1</sup> Als Präsidentin oder Präsident des kantonalen Einigungsamts ist eine Bezirksgerichtspräsidentin oder ein Bezirksgerichtspräsident zu wählen, die beziehungsweise der einem Arbeitsgericht vorsitzt. \*
 
 <sup>2</sup> Die Mitglieder und Ersatzmitglieder des kantonalen Einigungsamts müssen je zur Hälfte Arbeitgebende und Arbeitnehmende sein.
 
@@ -230,12 +230,14 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 08.11.2011 | 01.09.2012 | Erlass | Erstfassung | 2012/5-01 |
+| 06.12.2011 | 01.01.2013 | § 10 Abs. 1 | geändert | 2012/5-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.11.2011 | 01.09.2012 | Erstfassung | 2012/5-01 |
+| § 10 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 
 [^1]: SR 822.11
 [^2]: SR 822.31
