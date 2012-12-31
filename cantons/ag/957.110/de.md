@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "957.110"
 title: "Vollziehungsverordnung zur Bundesgesetzgebung über Mass und Gewicht"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/957.110/versions/797/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/957.110/versions/1650/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/380"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zur Bundesgesetzgebung über Mass und Gewicht
 
-Vom 10.07.1913 (Stand 01.01.2009)
+Vom 10.07.1913 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -36,7 +36,7 @@ beschliesst:
 
 <sup>1</sup> Für jeden Bezirk besteht eine Eichstätte. Zur Vollziehung der einschlägigen Gesetze und Verordnungen wird auf die Dauer von vier Jahren durch das Departement Gesundheit und Soziales die nötige Zahl der Eichmeister aus Sachkundigen gewählt. \*
 
-<sup>2</sup> Dieselben werden von den Bezirksämtern in Pflicht genommen und in ihren Dienstverrichtungen durch diese direkt überwacht.
+<sup>2</sup> Diese werden vom Departement Gesundheit und Soziales in Pflicht genommen. \*
 
 <sup>3</sup> Jedem Eichmeister wird zur Pflicht gemacht, einen Eichmeisterinstruktionskurs auf dem eidgenössischen Amt für Mass und Gewicht mit Erfolg zu absolvieren. Die Kosten der Instruktion trägt der Staat (Art. 1 der eidgenössischen Vollziehungsverordnung).
 
@@ -62,7 +62,7 @@ beschliesst:
 
 ###### § 7 \*
 
-<sup>1</sup> Die Rapporterstattung über die in den §§ 5 und 6 vorgenommene Nachschau erfolgt nach Formular an das Bezirksamt zuhanden des Departements Gesundheit und Soziales.
+<sup>1</sup> Die Rapporterstattung über die in den §§ 5 und 6 vorgenommene Nachschau erfolgt mit einem Formular an das Departement Gesundheit und Soziales. \*
 
 ###### § 8 \*
 
@@ -80,7 +80,7 @@ beschliesst:
 
 ###### § 10
 
-<sup>1</sup> Ausser der Aufsichtsbehörde für Mass und Gewicht und den Eichmeistern sind auch die Bezirksämter und die Ortspolizeibehörden verpflichtet, genaue Aufsicht zu halten und durch die Angestellten der Staats- und Gemeindepolizei halten zu lassen, dass in allen Verkaufslokalen, Wirtschaften, Mühlen, auf Märkten und überhaupt im öffentlichen Verkehr keine andern als gesetzlich geeichte Masse und Gewichte und gehörig gestempelte Waagen gebraucht werden.
+<sup>1</sup> Ausser der Aufsichtsbehörde für Mass und Gewicht und den Eichmeisterinnen und Eichmeistern sind auch die Gemeindepolizeibehörden dazu verpflichtet, zu beaufsichtigen, dass in allen Verkaufslokalen, Wirtschaften, Mühlen, auf Märkten und überhaupt im öffentlichen Verkehr keine andern als gesetzlich geeichte Masse und Gewichte und gehörig gestempelte Waagen gebraucht werden. \*
 
 ###### § 11
 
@@ -134,6 +134,9 @@ Bd. 2 S. 43
 | 04.07.2007 | 01.09.2007 | § 11 Abs. 4 | geändert | 2007 S. 138 |
 | 21.05.2008 | 01.01.2009 | Ingress | geändert | 2008 S. 475 |
 | 21.05.2008 | 01.01.2009 | § 9 | totalrevidiert | 2008 S. 475 |
+| 29.08.2012 | 01.01.2013 | § 2 Abs. 2 | geändert | 2012/6-12 |
+| 29.08.2012 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/6-12 |
+| 29.08.2012 | 01.01.2013 | § 10 Abs. 1 | geändert | 2012/6-12 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -144,10 +147,13 @@ Bd. 2 S. 43
 | § 1 Abs. 1 | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 137 |
 | § 1 Abs. 2 | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 137 |
 | § 2 Abs. 1 | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 138 |
+| § 2 Abs. 2 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 7 | 04.07.2007 | 01.09.2007 | totalrevidiert | 2007 S. 138 |
+| § 7 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 8 | 22.12.1966 | 01.01.1967 | totalrevidiert | Bd. 6 S. 535 |
 | § 8 Abs. 1, lit. 3. | 31.01.2001 | 01.04.2001 | geändert | 2001 S. 22 |
 | § 9 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 475 |
+| § 10 Abs. 1 | 29.08.2012 | 01.01.2013 | geändert | 2012/6-12 |
 | § 11 Abs. 4 | 04.07.2007 | 01.09.2007 | geändert | 2007 S. 138 |
 
 [^1]: SR 941.20
