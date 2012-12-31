@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Bundesgesetz vom 16. Dezember 1994 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 172.056.1
 
 (BöB)
-vom 16. Dezember 1994 (Stand am 1. Januar 2012)
+vom 16. Dezember 1994 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,
@@ -88,7 +88,11 @@ vergeben;
 e.5 das Eidgenössische Nuklearsicherheitsinspektorat;
 f.6
 
-das Schweizerische Nationalmuseum.
+das Schweizerische Nationalmuseum;
+
+g.7
+
+das Eidgenössische Institut für Metrologie.
 
 2 Der
 
@@ -113,6 +117,7 @@ Ausnahmen
 4
 5
 6
+7
 
 2
 
@@ -136,20 +141,22 @@ d.
 Aufträge, die aufgrund eines besonderen Verfahrens einer internationalen
 Organisation vergeben werden;
 
-e.
-
-die Beschaffung von Waffen, Munition oder Kriegsmaterial und die Erstellung von Bauten der Kampf- und Führungsinfrastruktur von Gesamtverteidigung und Armee.
-
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
 Eingefügt durch Art. 25 Ziff. 1 des BG vom 22. Juni 2007 über das Eidgenössische
 Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2007 5635; BBl 2006 8831).
 Eingefügt durch Art. 27 des Museums- und Sammlungsgesetzes vom 12. Juni 2009, in
 Kraft seit 1. Jan. 2010 (AS 2009 5113 6427; BBl 2007 6829).
+Eingefügt durch Art. 26 Ziff. 1 des BG vom 17. Juni 2011 über das Eidgenössische
+Institut für Metrologie, in Kraft seit 1. Jan. 2013 (AS 2011 6515; BBl 2010 8013).
 
 Öffentliches Beschaffungswesen. BG
 
+e.
+
 172.056.1
+
+die Beschaffung von Waffen, Munition oder Kriegsmaterial und die Erstellung von Bauten der Kampf- und Führungsinfrastruktur von Gesamtverteidigung und Armee.
 
 2 Die Auftraggeberin braucht einen Auftrag nicht nach den Bestimmungen dieses
 
@@ -225,29 +232,29 @@ a.
 b.
 
 230 000 Franken für Dienstleistungen;
+3
+
+172.056.1
+
+Weisungen an die Verwaltung
 
 c.
 
 8,7 Millionen Franken für Bauwerke;
 
-3
-
-172.056.1
 d.
-
-Weisungen an die Verwaltung
 
 700 000 Franken für:
 1. Lieferungen und Dienstleistungen im Auftrag einer Auftraggeberin
 nach Artikel 2 Absatz 2 BöB,
 2. Aufträge, welche die Automobildienste der Schweizerischen Post zur
 Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des
-Personentransports vergeben.7
+Personentransports vergeben.8
 
-2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) passt die Schwellenwerte
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung9 passt die
+Schwellenwerte im Einvernehmen mit dem Eidgenössischen Finanzdepartement
+(EFD) periodisch den Vorgaben des GATT-Übereinkommens an.
 
-im Einvernehmen mit dem Eidgenössischen Finanzdepartement (EFD) periodisch
-den Vorgaben des GATT-Übereinkommens an.
 Art. 7
 
 Auftragswert
@@ -255,9 +262,11 @@ Auftragswert
 1 Ein Auftrag darf nicht in der Absicht aufgeteilt werden, die Anwendbarkeit dieses
 
 Gesetzes zu umgehen.
-2 Vergibt die Auftraggeberin für die Realisierung eines Bauwerkes mehrere Bau-
+2 Vergibt die Auftraggeberin für die Realisierung eines Bauwerkes mehrere Bauauf-
 
-aufträge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
+träge, so ist deren Gesamtwert massgebend. Der Bundesrat legt den Wert der
+einzelnen Bauaufträge fest, die auf jeden Fall den Bestimmungen dieses Gesetzes
+unterstehen. Er bestimmt, welchen prozentualen Anteil sie am Gesamtbauwerk ausmachen müssen (Bagatellklausel).
 3 Vergibt
 
 die Auftraggeberin mehrere gleichartige Liefer- oder Dienstleistungsaufträge oder teilt sie einen Liefer- oder Dienstleistungsauftrag in mehrere gleichartige Einzelaufträge (Lose), so berechnet sich der Auftragswert aufgrund:
@@ -283,15 +292,18 @@ Verfahrensgrundsätze
 
 a.
 
-7
+8
+
+9
 
 4
 
 Die Auftraggeberin achtet in allen Phasen des Verfahrens auf die Gleichbehandlung der inländischen und der ausländischen Anbieter und Anbieterinnen.
-
 Fassung gemäss Art. 1 der V des EVD vom 23. Nov. 2011 über die Anpassung der
 Schwellenwerte im öffentlichen Beschaffungswesen für die Jahre 2012 und 2013, in Kraft
 vom 1. Jan. 2012 bis 31. Dez. 2013 (AS 2011 5581).
+Ausdruck gemäss Ziff. I 2 der V vom 15. Juni 2012 (Neugliederung der Departemente), in
+Kraft seit 1. Jan. 2013 (AS 2012 3655).
 
 Öffentliches Beschaffungswesen. BG
 
@@ -458,7 +470,7 @@ wird, muss einzeln ausgeschrieben werden.
 
 Auftraggeberinnen nach Artikel 2 Absatz 2 und die Automobildienste der Schweizerischen Post, soweit sie Aufträge zur Durchführung ihrer in der Schweiz ausgeübten Tätigkeit im Bereich des Personentransports vergeben, dürfen statt dessen
 Aufträge, die für einen bestimmten Zeitraum geplant sind, gesamthaft in einer einzigen Publikation veröffentlichen. Sie dürfen diese Aufträge auch im Rahmen eines
-Prüfungssystems nach Artikel 10 ausschreiben.8
+Prüfungssystems nach Artikel 10 ausschreiben.10
 
 Art. 19
 
@@ -500,7 +512,7 @@ wirtschaftlich günstigste Angebot erhält den Zuschlag. Es wird ermittelt,
 indem verschiedene Kriterien berücksichtigt werden, insbesondere Termin, Qualität,
 Preis, Wirtschaftlichkeit, Betriebskosten, Kundendienst, Zweckmässigkeit der Leistung, Ästhetik, Umweltverträglichkeit, technischer Wert.
 
-8
+10
 
 Fassung gemäss Anhang Ziff. 3 des Postorganisationsgesetzes vom 30. April 1997,
 in Kraft seit 1. Jan. 1998 (AS 1997 2465; BBl 1996 III 1306).
@@ -514,23 +526,20 @@ Weisungen an die Verwaltung
 1bis Teilt die Auftraggeberin die zu beschaffenden Leistungen in Teilleistungen
 (Lose) auf, so kann sie festlegen, dass ein einzelner Anbieter oder eine einzelne
 Anbieterin nur eine beschränkte Anzahl Lose erhalten kann. Sie kündigt dies in der
-Ausschreibung an.9
+Ausschreibung an.11
 2 Die Zuschlagskriterien sind in den Ausschreibungsunterlagen in der Reihenfolge
 
 ihrer Bedeutung aufzuführen.
 3 Der Zuschlag für weitgehend standardisierte Güter kann auch ausschliesslich nach
 
 dem Kriterium des niedrigsten Preises erfolgen.
-Art. 2210
+Art. 2212
 
 Vertragsschluss
 
-1 Der
+1 Der Vertrag mit dem Anbieter oder der Anbieterin darf nach dem Zuschlag abge-
 
-Vertrag mit dem Anbieter oder der Anbieterin darf nach dem Zuschlag
-abgeschlossen werden, es sei denn, das Bundesverwaltungsgericht habe einer
-Beschwerde die aufschiebende Wirkung nach Artikel 28 Absatz 2 erteilt.
-
+schlossen werden, es sei denn, das Bundesverwaltungsgericht habe einer Beschwerde die aufschiebende Wirkung nach Artikel 28 Absatz 2 erteilt.
 2 Ist ein Beschwerdeverfahren gegen die Zuschlagsverfügung hängig, so teilt die
 
 Auftraggeberin den Vertragsschluss umgehend dem Bundesverwaltungsgericht mit.
@@ -570,8 +579,8 @@ die ausschlaggebenden Merkmale und Vorteile des berücksichtigten Angebotes.
 Auftraggeberin muss Informationen nach Absatz 2 nicht liefern, wenn
 dadurch:
 
-9
-10
+11
+12
 
 8
 
@@ -625,9 +634,9 @@ Anwendbares Recht
 verwaltungsrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
 2 Für das Verfügungsverfahren nach dem 4. Abschnitt sind zudem die Artikel 22a,
 
-24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 196811 über das
+24–28, 30, 30a und 31 des Bundesgesetzes vom 20. Dezember 196813 über das
 Verwaltungsverfahren nicht anwendbar.
-Art. 2712
+Art. 2714
 
 Beschwerde
 
@@ -644,10 +653,10 @@ Aufschiebende Wirkung
 1 Die Beschwerde hat keine aufschiebende Wirkung.
 2 Das Bundesverwaltungsgericht kann die aufschiebende Wirkung auf Gesuch hin
 
-erteilen.13
-11
-12
+erteilen.15
 13
+14
+15
 
 SR 172.021
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
@@ -698,7 +707,7 @@ Art. 31
 Beschwerdegründe
 
 Im Beschwerdeverfahren kann die Unangemessenheit nicht gerügt werden.
-Art. 3214
+Art. 3216
 
 Beschwerdeentscheid
 
@@ -708,7 +717,7 @@ verbindlichen Weisungen an die Auftraggeberin zurück.
 2 Erweist sich die Beschwerde als begründet und ist der Vertrag mit dem Anbieter
 
 oder der Anbieterin bereits abgeschlossen worden, so stellt das Bundesverwaltungsgericht lediglich fest, inwiefern die angefochtene Verfügung Bundesrecht verletzt.
-Art. 3315
+Art. 3317
 
 Revision
 
@@ -723,8 +732,8 @@ Schadenersatz
 tung haften für einen Schaden, den sie durch eine Verfügung verursacht haben,
 deren Rechtswidrigkeit im Verfahren nach Artikel 32 Absatz 2 oder Artikel 33 festgestellt worden ist.
 
-14
-15
+16
+17
 
 10
 
@@ -740,7 +749,7 @@ in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 2 Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen, die dem Anbieter
 
 oder der Anbieterin im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
-3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195816 anwendbar.
+3 Im Übrigen ist das Verantwortlichkeitsgesetz vom 14. März 195818 anwendbar.
 
 Art. 35
 
@@ -752,7 +761,7 @@ traggeberin ein. Der Bundesrat bezeichnet die für den Entscheid zuständige Ste
 2 Gegen
 
 deren Verfügung ist die Beschwerde an das Bundesverwaltungsgericht
-zulässig.17
+zulässig.19
 
 3 Das Schadenersatzbegehren muss spätestens ein Jahr nach Feststellung der Rechts-
 
@@ -763,7 +772,7 @@ Art. 36
 
 Änderung bisherigen Rechts
 
-…18
+…20
 Art. 37
 
 Übergangsbestimmungen
@@ -779,12 +788,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199619
+Datum des Inkrafttretens: 1. Januar 199621
 
-16
-17
 18
 19
+20
+21
 
 SR 170.32
 Fassung gemäss Anhang Ziff. 11 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,

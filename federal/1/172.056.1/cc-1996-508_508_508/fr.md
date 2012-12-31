@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/508_508_508"
 title: "Loi fédérale du 16 décembre 1994 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/508_508_508/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-508_508_508-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les marchés publics
 172.056.1
 
 (LMP)
-du 16 décembre 1994 (Etat le 1er janvier 2012)
+du 16 décembre 1994 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, de la constitution1;
@@ -71,8 +71,8 @@ les écoles polytechniques fédérales et leurs établissements de recherche;
 
 RO 1996 508
 1
-[RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 164 al. 1 let. g de la Cst. du
-18 avril 1999 (RS 101).
+[RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 164 al. 1 let. g de la Cst.
+du 18 avril 1999 (RS 101).
 2
 RS 0.632.231.422
 3
@@ -90,7 +90,14 @@ l’Accord GATT. En outre, les services des automobiles de la Poste Suisse ne
 sont soumis à la loi que pour les marchés qu’ils passent dans le cadre de
 l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes;
 e.5 l’Inspection fédérale de la sécurité nucléaire;
-f. 6 le Musée national suisse.
+f.6
+
+le Musée national suisse;
+
+g.7
+
+l’Institut fédéral de métrologie.
+
 2 Le Conseil fédéral désigne les organisations de droit public ou de droit privé opé-
 
 rant en Suisse dans les secteurs de l’eau, de l’énergie, des transports et des télécommunications qui, ce faisant, tombent également sous le coup de cette loi selon
@@ -131,26 +138,30 @@ e.
 2 L’adjudicateur n’est pas tenu d’adjuger un marché selon les dispositions de la pré-
 
 sente loi:
-a.
-
 4
 5
 6
+7
 
 2
 
-lorsque celui-ci risque d’être contraire aux bonnes mœurs ou qu’il met en
-danger l’ordre et la sécurité publics;
 Nouvelle teneur selon le ch. 3 de l’appendice à loi du 30 avril 1997 sur l’organisation de
 la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
 Introduite par l’art. 25 ch. 1 de la LF du 22 juin 2007 sur l’Inspection fédérale de la
 sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2007 5635; FF 2006 8383).
 Introduite par l’art. 27 de la loi du 12 juin 2009 sur les musées et les collections,
 en vigueur depuis le 1er janv. 2010 (RO 2009 5113 6427; FF 2007 6437).
+Introduite par l’art. 26 ch. 1 de la LF de l’Ass. féd. du 17 juin 2011 sur l’Institut fédéral de
+métrologie, en vigueur depuis le 1er janv. 2013 (RO 2011 6515; FF 2010 7305).
 
 Marchés publics. LF
 
 172.056.1
+
+a.
+
+lorsque celui-ci risque d’être contraire aux bonnes mœurs ou qu’il met en
+danger l’ordre et la sécurité publics;
 
 b.
 
@@ -235,11 +246,12 @@ Règlements pour l'administration
 
 les marchés que les services des automobiles de La Poste Suisse passent
 dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du
-transport de personnes.7
+transport de personnes.8
 
 2 Après entente avec le Département fédéral des finances (DFF), le Département
 
-fédéral de l’économie8 (DFE) adapte périodiquement ces valeurs seuils aux dispositions de l’Accord GATT.
+fédéral de l’économie, de la formation et de la recherche9 adapte périodiquement ces
+valeurs seuils aux dispositions de l’Accord GATT.
 Art. 7
 
 Valeur du marché
@@ -283,9 +295,9 @@ Principes
 principes ci-après doivent être observés lors de la passation de marchés
 publics:
 
-7
-
 8
+
+9
 
 4
 
@@ -302,7 +314,8 @@ prestation est fournie sont déterminantes;
 Mis à jour selon l’art. 1 de l’O du DFE du 23 nov. 2011 sur l’adaptation des valeurs seuils
 des marchés publics pour les années 2012 et 2013, en vigueur du 1er janv. 2012 au
 31 déc. 2013 (RO 2011 5581).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Nouvelle expression selon le ch. I 2 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
 
 Marchés publics. LF
 
@@ -442,26 +455,26 @@ Délais
 
 Le Conseil fédéral fixe, en conformité avec l’Accord GATT, les délais à observer
 lors de la procédure d’adjudication et de la publication de l’adjudication.
+
+6
+
+Marchés publics. LF
+
 Art. 18
+
+172.056.1
 
 Appel d’offres
 
 1 Chaque marché prévu, passé selon la procédure ouverte ou sélective, doit faire
 
 l’objet d’un appel d’offres séparé.
-
-6
-
-Marchés publics. LF
-
-172.056.1
-
 2 Les adjudicateurs désignés à l’art. 2, al. 2, et les services des automobiles de la
 
 Poste Suisse, pour les marchés qu’ils passent dans le cadre de l’activité qu’ils exercent en Suisse dans le domaine du transport de personnes, peuvent rassembler dans
 une seule publication les marchés prévus durant une certaine période. Ils peuvent
 également, pour ces marchés, lancer un appel d’offres selon un des systèmes de
-contrôle prévus à l’art. 10.9
+contrôle prévus à l’art. 10.10
 Art. 19
 
 Prescriptions de forme
@@ -503,16 +516,12 @@ le délai de livraison, la qualité, le prix, la rentabilité, les coûts d’ex
 écologique et la valeur technique.
 1bis Si l’adjudicateur a divisé en lots les prestations à acquérir, il peut décider qu’un
 soumissionnaire ne peut obtenir qu’un nombre limité de lots. Il le précise dans
-l’appel d’offres.10
+l’appel d’offres.11
 2 Les critères d’adjudication doivent figurer par ordre d’importance dans les docu-
 
 ments concernant l’appel d’offres.
-3 L’adjudication pour des biens largement standardisés peut se faire exclusivement
-
-selon le critère du prix le plus bas.
-
-9
 10
+11
 
 Nouvelle teneur selon le ch. 3 de l’appendice à la loi du 30 avril 1997 sur l’organisation
 de la Poste, en vigueur depuis le 1er janv. 1998 (RO 1997 2465; FF 1996 III 1260).
@@ -522,9 +531,13 @@ volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
 7
 
 172.056.1
-Art. 2211
 
 Règlements pour l'administration
+
+3 L’adjudication pour des biens largement standardisés peut se faire exclusivement
+
+selon le critère du prix le plus bas.
+Art. 2212
 
 Conclusion du contrat
 
@@ -592,22 +605,21 @@ tion.
 du lieu où est prévue la construction lorsqu’il concernent des marchés de construction et des fournitures y afférentes ainsi que des services en relation avec des projets
 de construction, et dans deux langues officielles au moins lorsqu’ils concernent
 d’autres fournitures et services.
-4 Si l’appel d’offres n’est pas rédigé en français, on lui adjoindra un résumé en lan-
-
-gue française, anglaise ou espagnole.
-
-11
+12
 
 8
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 Marchés publics. LF
 
-Art. 25
-
 172.056.1
+
+4 Si l’appel d’offres n’est pas rédigé en français, on lui adjoindra un résumé en lan-
+
+gue française, anglaise ou espagnole.
+Art. 25
 
 Statistique
 
@@ -627,9 +639,9 @@ Droit applicable
 fédérale, à moins que la présente loi n’en dispose autrement.
 2 Les art. 22a, 24 à 28, 30, 30a et 31 de la loi fédérale du 20 décembre 1968 sur la
 
-procédure administrative12 ne sont pas applicables à la procédure de décision selon
+procédure administrative13 ne sont pas applicables à la procédure de décision selon
 la section 4.
-Art. 2713
+Art. 2714
 
 Recours
 
@@ -643,13 +655,18 @@ Art. 28
 Effet suspensif
 
 1 Le recours n’a pas effet suspensif.
-2 Sur demande, le Tribunal administratif fédéral peut accorder l’effet suspensif.14
+2 Sur demande, le Tribunal administratif fédéral peut accorder l’effet suspensif.15
 
 Art. 29
 
 Décisions sujettes à recours
 
 Sont réputées décisions sujettes à recours:
+
+13
+14
+15
+
 a.
 
 l’adjudication ou l’interruption d’une procédure d’adjudication;
@@ -671,33 +688,29 @@ e.
 la décision concernant l’inscription des soumissionnaires sur la liste prévue à
 l’art. 10.
 
+RS 172.021
+Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+
+9
+
+172.056.1
 Art. 30
+
+Règlements pour l'administration
 
 Délai de recours
 
 Les recours doivent être déposés dans les vingt jours à compter de la notification de
 la décision.
-12
-13
-14
-
-RS 172.021
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-
-9
-
-172.056.1
 Art. 31
-
-Règlements pour l'administration
 
 Motifs de recours
 
 Le grief de l’inopportunité ne peut être invoqué dans la procédure de recours.
-Art. 3215
+Art. 3216
 
 Décision sur recours
 
@@ -708,7 +721,7 @@ des instructions impératives.
 
 naire, le tribunal se limite à constater dans quelle mesure la décision attaquée viole
 le droit fédéral.
-Art. 3316
+Art. 3317
 
 Révision
 
@@ -724,7 +737,7 @@ répondent du dommage qu’ils ont causé en prenant une décision dont la non-c
 2 La responsabilité selon l’al. 1 se limite aux dépenses nécessaires engagées par le
 
 soumissionnaire en relation avec les procédures d’adjudication et de recours.
-3 Pour le reste, la loi du 14 mars 1958 sur la responsabilité17 est applicable.
+3 Pour le reste, la loi du 14 mars 1958 sur la responsabilité18 est applicable.
 
 Art. 35
 
@@ -735,26 +748,25 @@ Demande de dommages-intérêts et délais
 dicateur. Le Conseil fédéral désigne l’organe compétent pour statuer.
 2 Un recours peut être déposé auprès du Tribunal administratif fédéral contre la
 
-décision de cet organe.18
+décision de cet organe.19
 3 La demande de dommages-intérêts doit être présentée au plus tard dans les douze
 
 mois qui suivent la constatation de la non-conformité au droit lors de la procédure
 prévue à l’art. 32, al. 2, ou 33.
-
-15
 16
 17
 18
+19
 
 10
 
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 RS 170.32
-Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+Nouvelle teneur selon le ch. 11 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur
+depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 
 Marchés publics. LF
 
@@ -768,7 +780,7 @@ Modification du droit en vigueur
 
 172.056.1
 
-...19
+…20
 Art. 37
 
 Dispositions transitoires
@@ -785,10 +797,10 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er janvier 199620
+Date de l’entrée en vigueur: 1er janvier 199621
 
-19
 20
+21
 
 La mod. peut être consultée au RO 1996 508.
 ACF du 11 déc. 1995
