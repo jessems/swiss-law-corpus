@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399"
 title: "Verordnung vom 3. Oktober 1994 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsverordnung, FZV)"
 short: "FZV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20120101-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2399_2399_2399/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2399_2399_2399-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenvorsorge
 831.425
 
 (Freizügigkeitsverordnung, FZV)
-vom 3. Oktober 1994 (Stand am 1. Januar 2012)
+vom 3. Oktober 1994 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 26 des Freizügigkeitsgesetzes (FZG) vom 17. Dezember 19931,
@@ -64,7 +64,7 @@ Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 
 831.425
 
-Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 2 Sie hat ferner für alle Versicherten festzuhalten:
 
@@ -156,28 +156,27 @@ Verzugszinssatz
 
 Der Verzugszinssatz entspricht dem BVG-Mindestzinssatz plus einem Prozent.
 Artikel 65d Absatz 4 BVG10 ist nicht anwendbar.
-Art. 8
+Art. 811
 
 Technischer Zinssatz
 
-Der Zinsrahmen für den technischen Zinssatz beträgt 3,5–4,5 Prozent.
-Art. 8a11
+Der Zinsrahmen für den technischen Zinssatz beträgt 2,5–4,5 Prozent.
+Art. 8a12
 
 Zinssatz bei der Teilung der Austrittsleistung infolge Scheidung oder
-gerichtlicher Auflösung einer eingetragenen Partnerschaft12
+gerichtlicher Auflösung einer eingetragenen Partnerschaft13
 
 1 Bei der Teilung der Austrittsleistung infolge Scheidung nach Artikel 22 FZG wird
 
 für die Aufzinsung der im Zeitpunkt der Eheschliessung erworbenen Austritts- und
-Freizügigkeitsleistungen und der Einmaleinlagen bis zum Zeitpunkt der Eheschei-
-
-6
+Freizügigkeitsleistungen und der Einmaleinlagen bis zum Zeitpunkt der Eheschei6
 7
 8
 9
 10
 11
 12
+13
 
 Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
@@ -187,6 +186,8 @@ SR 831.441.1
 Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
 SR 831.40
+Fassung gemäss Ziff. I der V vom 21. Sept. 2012, in Kraft seit 1. Jan. 2013
+(AS 2012 6345).
 Eingefügt durch Ziff. I der V vom 24. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 3604).
 Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
@@ -196,14 +197,14 @@ Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 
 831.425
 
-Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 dung der im entsprechenden Zeitraum gültige BVG-Mindestzinssatz nach Artikel 12
-BVV 213 angewandt. Artikel 65d Absatz 4 BVG14 ist nicht anwendbar.15
-1bis Absatz 1 gilt sinngemäss bei der Teilung der Austrittsleistung infolge gerichtlicher Auflösung einer eingetragenen Partnerschaft, nach Artikel 22d FZG.16
+BVV 214 angewandt. Artikel 65d Absatz 4 BVG15 ist nicht anwendbar.16
+1bis Absatz 1 gilt sinngemäss bei der Teilung der Austrittsleistung infolge gerichtlicher Auflösung einer eingetragenen Partnerschaft, nach Artikel 22d FZG.17
 2 Für die Zeit vor dem 1. Januar 1985 gilt der Zinssatz von 4 Prozent.
 
-Art. 917
+Art. 918
 
 2. Abschnitt: Erhaltung des Vorsorgeschutzes
 Art. 10
@@ -224,28 +225,29 @@ Gruppe; oder
 
 b.
 
-einer öffentlich-rechtlichen Versicherungseinrichtung nach Artikel 67 Absatz 1 des BVG18.
+einer öffentlich-rechtlichen Versicherungseinrichtung nach Artikel 67 Absatz 1 des BVG19.
 
 3 Als Freizügigkeitskonten gelten besondere, ausschliesslich und unwiderruflich der
 
 Vorsorge dienende Verträge mit einer Stiftung, welche die Voraussetzungen nach
-Artikel 19 erfüllt. Diese Verträge können durch eine Versicherung für den Todesoder Invaliditätsfall ergänzt werden.
+Artikel 1920 erfüllt. Diese Verträge können durch eine Versicherung für den Todesoder Invaliditätsfall ergänzt werden.
 Art. 11
 
 Gesundheitliche Vorbehalte
 
-Artikel 14 FZG und Artikel 331c des Obligationenrechts (OR)19 gelten sinngemäss
+Artikel 14 FZG und Artikel 331c des Obligationenrechts (OR)21 gelten sinngemäss
 für Freizügigkeitspolicen sowie für Zusatzversicherungen nach Artikel 10 Absatz 3
 zweiter Satz.
 
-13
 14
 15
 16
-
 17
+
 18
 19
+20
+21
 
 4
 
@@ -258,11 +260,12 @@ Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 Aufgehoben durch Anhang Ziff. 3 der V vom 27. Okt. 2004, mit Wirkung seit
 1. Jan. 2005 (AS 2004 4643).
 SR 831.40
+Heute: nach Art. 19 und 19a.
 SR 220
 
 Freizügigkeitsverordnung
 
-Art. 1220
+Art. 1222
 
 831.425
 
@@ -284,19 +287,19 @@ Vertrag oder Reglement.
 2 Die Leistungen werden nach Vertrag oder Reglement als Rente oder als Kapital-
 
 abfindung ausbezahlt. Als Leistungen gelten auch die Barauszahlung (Art. 5 FZG)
-und der Vorbezug (Art. 30c BVG21 und Art. 331e OR22).
+und der Vorbezug (Art. 30c BVG23 und Art. 331e OR24).
 3 Die Hinterlassenen- und die Invalidenrenten sind im Umfange der gesetzlichen
 
 Mindestvorsorge der Preisentwicklung nach Artikel 36 Absatz 1 BVG anzupassen.
 Die gesetzliche Mindestvorsorge wird aufgrund des nach BVG erworbenen Altersguthabens im Freizügigkeitsfall berechnet.
 4 Bei der Freizügigkeitspolice entspricht die Höhe des Vorsorgekapitals dem De-
 
-ckungskapital.23
+ckungskapital.25
 5 Beim Freizügigkeitskonto in Form der reinen Sparlösung entspricht die Höhe des
 
 Vorsorgekapitals der eingebrachten Austrittsleistung mit Zins, beim Freizügigkeitskonto in Form der anlagegebundenen Sparlösung (Wertschriftensparen) dem
 aktuellen Wert der Anlage. Verwaltungskosten sowie Aufwendungen für Zusatzversicherungen nach Artikel 10 Absatz 3 zweiter Satz können abgezogen werden, wenn
-dies schriftlich vereinbart ist.24
+dies schriftlich vereinbart ist.26
 Art. 14
 
 Barauszahlung
@@ -312,13 +315,13 @@ a.
 
 im Erlebensfall die Versicherten;
 
-b.25 im Todesfall in nachstehender Reihe:
-20
-21
+b.27 im Todesfall in nachstehender Reihe:
 22
 23
 24
 25
+26
+27
 
 Fassung gemäss Ziff. II der V vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 3086).
@@ -335,9 +338,9 @@ Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 20
 
 831.425
 
-Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
 
-1.26 die Hinterlassenen nach Artikel 19, 19a und 20 BVG27,
+1.28 die Hinterlassenen nach Artikel 19, 19a und 20 BVG29,
 2. natürliche Personen, die von der versicherten Person in erheblichem
 Masse unterstützt worden sind, oder die Person, die mit dieser in den
 letzten fünf Jahren bis zu ihrem Tod ununterbrochen eine Lebensgemeinschaft geführt hat oder die für den Unterhalt eines oder mehrerer
@@ -346,46 +349,43 @@ gemeinsamer Kinder aufkommen muss,
 4. die übrigen gesetzlichen Erben, unter Ausschluss des Gemeinwesens.
 2 Die Versicherten können im Vertrag die Ansprüche der Begünstigten näher be-
 
-zeichnen und den Kreis von Personen nach Absatz 1 Buchstabe b Ziffer 1 mit solchen nach Ziffer 2 erweitern.28
-Art. 1629
+zeichnen und den Kreis von Personen nach Absatz 1 Buchstabe b Ziffer 1 mit solchen nach Ziffer 2 erweitern.30
+Art. 1631
 
 Auszahlung der Altersleistungen
 
 1 Altersleistungen von Freizügigkeitspolicen und Freizügigkeitskonten dürfen frü-
 
 hestens fünf Jahre vor und spätestens fünf Jahre nach Erreichen des Rentenalters
-nach Artikel 13 Absatz 1 BVG30 ausbezahlt werden.
+nach Artikel 13 Absatz 1 BVG32 ausbezahlt werden.
 2 Beziehen die Versicherten eine volle Invalidenrente der Eidgenössischen Invali-
 
 denversicherung und wird das Invaliditätsrisiko nach Artikel 10 Absätze 2 und 3
 zweiter Satz nicht zusätzlich versichert, so wird die Altersleistung auf Begehren der
 Versicherten vorzeitig ausbezahlt.
-Art. 1731
+Art. 1733
 
 Abtretung und Verpfändung
 
 Das Vorsorgekapital oder der nicht fällige Leistungsanspruch kann weder verpfändet
 noch abgetreten werden. Vorbehalten bleiben die Artikel 22 und 22d FZG sowie die
-Artikel 30b BVG32 und 331d OR33.
+Artikel 30b BVG34 und 331d OR35.
 Art. 18
 
 Finanzierung
 
 1 Die Leistungen werden durch die eingebrachte Austrittsleistung finanziert.
-2 Aufwendungen für die zusätzliche Deckung der Risiken Tod und Invalidität kön-
 
-nen auf dem Vorsorgekapital erhoben oder durch zusätzliche Prämien finanziert
-werden.
-26
-
-27
 28
+
 29
 30
 31
-
 32
 33
+
+34
+35
 
 6
 
@@ -394,7 +394,8 @@ Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
 SR 831.40
 Fassung gemäss Anhang Ziff. 3 der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4643).
-Fassung gemäss Ziff. I der V vom 9. Dez. 1996 (AS 1996 3450).
+Fassung gemäss Ziff. I der V vom 9. Dez. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 3450).
 SR 831.40
 Fassung gemäss Ziff. I 2 der V vom 29. Sept. 2006 über die Umsetzung des Partnerschaftsgesetzes vom 18. Juni 2004 in der beruflichen Alters-, Hinterlassenen- und
 Invalidenvorsorge, in Kraft seit 1. Jan. 2007 (AS 2006 4155).
@@ -403,9 +404,13 @@ SR 220
 
 Freizügigkeitsverordnung
 
-Art. 1934
-
 831.425
+
+2 Aufwendungen für die zusätzliche Deckung der Risiken Tod und Invalidität kön-
+
+nen auf dem Vorsorgekapital erhoben oder durch zusätzliche Prämien finanziert
+werden.
+Art. 1936
 
 Anlagevorschriften
 
@@ -416,25 +421,25 @@ den Vorschriften von Artikel 13 Absatz 5 entsprechen.
 2 Gelder, die eine Freizügigkeitsstiftung im eigenen Namen bei einer Bank anlegt,
 
 gelten als Spareinlagen der einzelnen Versicherten im Sinne des Bankengesetzes
-vom 8. November 193435.
+vom 8. November 193437.
 3 Die Auffangeinrichtung untersteht bei der Anlage der Gelder im Freizügigkeits-
 
-bereich den Anlagevorschriften für Vorsorgeeinrichtungen nach Artikel 71 BVG36
-und den Artikeln 49–58 BVV 237. Sie muss insbesondere darauf achten, dass das
+bereich den Anlagevorschriften für Vorsorgeeinrichtungen nach Artikel 71 BVG38
+und den Artikeln 49–58 BVV 239. Sie muss insbesondere darauf achten, dass das
 Vermögen zweckgemäss verwendet wird und dass bei der Anlage des Vermögens
 die Sicherheit ihrer Leistungen ausreichend gewährleistet ist.
 4 Die Aufsichtsbehörde über die Auffangeinrichtung kann insbesondere Gutachten
 
 und Stresstests anordnen. Erweist sich die Sicherheit der Leistungen als ungenügend,
 so trifft sie angemessene Massnahmen; sie kann auch die Anpassung der Vermögensanlage verlangen.
-Art. 19a38
+Art. 19a40
 
 Anlagevorschriften beim Wertschriftensparen
 
 1 Beim Wertschriftensparen muss die versicherte Person ausdrücklich auf die jewei-
 
 ligen Risiken hingewiesen werden.
-2 Für die Anlage des Vermögens gelten die Artikel 49–58 BVV 239 sinngemäss. Bei
+2 Für die Anlage des Vermögens gelten die Artikel 49–58 BVV 241 sinngemäss. Bei
 
 der Beurteilung der Risikofähigkeit und der Diversifikation nach Anlagekategorien
 kann die Höhe des Vorsorgekapitals auf Freizügigkeitskonten in Form der reinen
@@ -443,25 +448,18 @@ Sparlösung mitberücksichtigt werden.
 
 Aufsicht der FINMA unterstehen. Die Effektenhändler müssen von der FINMA für
 die Depotverwahrung zugelassen sein. Folgende Anlagemöglichkeiten sind zulässig:
+a.
 
-34
-35
 36
 37
 38
 39
-
-a.
+40
+41
 
 Anleihensobligationen mit direkter oder indirekter Garantie von Bund oder
 Kantonen, schweizerische Pfandbriefe, Kassenobligationen und Festgelder
-von der Aufsicht der FINMA unterstellten Banken; entsprechende Forderungen müssen auf Schweizer Franken lauten; von einer Begrenzung einzelner
-Schuldner kann abgesehen werden;
-
-b.
-
-kollektive Kapitalanlagen, die der Aufsicht der FINMA unterstehen oder von
-ihr in der Schweiz zum Vertrieb zugelassen sind oder die von schweizerischen Anlagestiftungen aufgelegt wurden;
+von der Aufsicht der FINMA unterstellten Banken; entsprechende Forderun-
 
 Fassung gemäss Ziff. I der V vom 17. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4431).
@@ -475,9 +473,17 @@ SR 831.441.1
 7
 
 831.425
-c.
 
-Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+gen müssen auf Schweizer Franken lauten; von einer Begrenzung einzelner
+Schuldner kann abgesehen werden;
+b.
+
+kollektive Kapitalanlagen, die der Aufsicht der FINMA unterstehen oder von
+ihr in der Schweiz zum Vertrieb zugelassen sind oder die von schweizerischen Anlagestiftungen aufgelegt wurden;
+
+c.
 
 Anlagen im Rahmen eines Vermögensverwaltungsvertrags, den die Freizügigkeitsstiftung mit der Aufsicht der FINMA unterstellten Banken, Effektenhändlern, Fondsleitungen oder Vermögensverwalterinnen oder
 -verwaltern von schweizerischen kollektiven Kapitalanlagen abgeschlossen
@@ -485,8 +491,8 @@ hat; die Ermittlung, der Kauf und die Rücknahme der Anteile an solchen Anlagen,
 im Vermögensverwaltungsvertrag ist die sinngemässe Einhaltung der Artikel
 49–58 BVV 2 ausdrücklich festzuhalten.
 
-Abschnitt 2a:40 Zentralstelle 2. Säule
-Art. 19abis 41
+Abschnitt 2a:42 Zentralstelle 2. Säule
+Art. 19abis 43
 
 Register der vergessenen Guthaben
 
@@ -525,33 +531,26 @@ Einsicht in das Register
 
 Das Register kann eingesehen werden durch:
 a.
-
-das Bundesamt für Sozialversicherungen42 (BSV);
-
-b.
-
-die kantonalen Aufsichtsbehörden;
-
-c.43 die Oberaufsichtskommission.
-40
-41
 42
 43
 
 8
 
-Eingefügt durch Ziff. I der V vom 19. April 1999 (AS 1999 1773).
+das Bundesamt für Sozialversicherungen44 (BSV);
+Eingefügt durch Ziff. I der V vom 19. April 1999, in Kraft seit 1. Mai 1999
+(AS 1999 1773).
 Ursprünglich Art. 19a.
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Eingefügt durch Anhang Ziff. 2 der V vom 10. und 22. Juni 2011, in Kraft seit
-1. Jan. 2012 (AS 2011 3435).
 
 Freizügigkeitsverordnung
 
-Art. 19c
+b.
 
 831.425
+
+die kantonalen Aufsichtsbehörden;
+
+c.45 die Oberaufsichtskommission.
+Art. 19c
 
 Meldepflicht
 
@@ -588,61 +587,68 @@ Finanzierung
 1 Der Sicherheitsfonds deckt die in seiner Rechnung separat auszuweisenden Kosten
 
 für die Zentralstelle 2. Säule aus den Beiträgen nach Artikel 16 der Verordnung vom
-22. Juni 199844 über den Sicherheitsfonds BVG.
+22. Juni 199846 über den Sicherheitsfonds BVG.
 2 Der Sicherheitsfonds kann von Einrichtungen, die Freizügigkeitskonten oder -poli-
 
 cen führen, jeweils per Jahresende einen kostendeckenden Beitrag für die vermittelten Fälle erheben.
 
-3. Abschnitt: Schlussbestimmungen
-Art. 2045
-Art. 21
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 12. November 198646 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
 44
 45
 46
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Anhang Ziff. 2 der V vom 10. und 22. Juni 2011, in Kraft seit
+1. Jan. 2012 (AS 2011 3435).
 SR 831.432.1
-Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[AS 1986 2008]
 
 9
 
 831.425
-Art. 22
 
-Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+3. Abschnitt: Schlussbestimmungen
+Art. 2047
+Art. 21
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 12. November 198648 über die Erhaltung des Vorsorgeschutzes und die Freizügigkeit wird aufgehoben.
+Art. 22
 
 Änderung bisherigen Rechts
 
-…47
-Art. 2348
-Art. 23a49
+…49
+Art. 2350
+Art. 23a51
 Art. 24
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-Schlussbestimmung der Änderung vom 19. September 200850
-Schlussbestimmung der Änderung vom 17. September 201051
+Schlussbestimmung der Änderung vom 19. September 200852
+Schlussbestimmung der Änderung vom 17. September 201053
 Die Anlage der Gelder der Freizügigkeitsstiftungen ist bis zum 1. Januar 2012 an die
-Bestimmungen der Änderungen vom 19. September 200852 und vom 17. September
+Bestimmungen der Änderungen vom 19. September 200854 und vom 17. September
 2010 anzupassen.
 
 47
 48
 49
-
 50
 51
+
 52
+53
+54
 
 10
 
+Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[AS 1986 2008]
 Die Änderungen können unter AS 1994 2399 konsultiert werden.
 Aufgehoben durch Ziff. IV 48 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
