@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/38"
 title: "Ordonnance du 26 novembre 2003 encourageant le logement à loyer ou à prix modérés (Ordonnance sur le logement, OLOG)"
 short: "OLOG"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20080101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/38/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-38-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ encourageant le logement à loyer ou à prix modérés
 842.1
 
 (Ordonnance sur le logement, OLOG)
-du 26 novembre 2003 (Etat le 1er janvier 2008)
+du 26 novembre 2003 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 46, al. 1, de la loi du 21 mars 2003 sur le logement (LOG)1,
@@ -78,9 +78,9 @@ Art. 3
 Rénovation de logements existants
 
 1 Les investissements doivent générer une plus-value raisonnable.
-2 Le Département fédéral de l’économie (département) fixe un montant d’investisse-
+2 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)2
 
-ment minimum.
+fixe un montant d’investissement minimum.
 Art. 4
 
 Encouragement avec droit de superficie
@@ -123,6 +123,12 @@ du coût de revient par des fonds propres.
 générale, être financés par des fonds propres.
 
 2
+
+2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 Ordonnance sur le logement
 
@@ -177,7 +183,7 @@ taux d’intérêt usuel des hypothèques en 1er rang.
 prêt de la Confédération et au plus 30 % du coût de revient puissent être remboursés pendant la durée de l’aide fédérale.
 6 Un montant forfaitaire peut être calculé pour les coûts mentionnés à l’al. 1, let. d à
 
-g. Le département fixe ce montant forfaitaire.
+g. Le DEFR fixe ce montant forfaitaire.
 7 Le propriétaire ou le titulaire du droit de superficie veille à ce que les moyens des-
 
 tinés à l’entretien et à la rénovation soient utilisés conformément à ce qui était prévu
@@ -234,11 +240,14 @@ d.
 pour les logements dont le loyer est abaissé, en fonction de la baisse de
 la réduction d’intérêts visée à l’art. 15, al. 2.
 
-Les réductions de loyer résultant de l’al. 1, let. a, doivent être effectives au plus tard
-au début du prochain terme de résiliation possible.
 2
 
-Le département fixe de façon forfaitaire les hausses résultant de l’al. 1, let. c.
+Les réductions de loyer résultant de l’al. 1, let. a, doivent être effectives au plus
+tard au début du prochain terme de résiliation possible.
+
+3
+
+Le DEFR fixe de façon forfaitaire les hausses résultant de l’al. 1, let. c.
 
 Art. 12
 
@@ -251,7 +260,7 @@ Art. 13
 
 Frais accessoires
 
-Pour les frais accessoires, les art. 257a et 257b du code des obligations (CO)2 sont
+Pour les frais accessoires, les art. 257a et 257b du code des obligations (CO)3 sont
 applicables.
 Art. 14
 
@@ -276,7 +285,7 @@ Début de la réduction d’intérêts
 Le locataire a droit à la réduction d’intérêts dès le premier jour du mois où le bail
 débute. En cas de rénovation, si le bail se poursuit, c’est la date d’entrée en vigueur
 du nouveau contrat de bail qui est déterminante.
-2
+3
 
 4
 
@@ -293,7 +302,7 @@ Limites de revenu
 1 La réduction d’intérêts consentie sur le prêt est accordée si le logement est occupé
 
 par une ou deux personnes majeures, dont le revenu imposable conformément à la
-loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct3 ne dépasse pas 50 000
+loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct4 ne dépasse pas 50 000
 francs.
 2 Pour les ménages comptant plus de deux personnes majeures, la limite de revenu
 
@@ -303,9 +312,9 @@ est relevée de 20 000 francs par personne supplémentaire.
 5 Pour les locataires qui sont en cours de bail, la limite de revenu est majorée de
 
 10 %.
-6 Le département peut adapter les limites de revenu en fonction de la situation éco-
+6 Le DEFR peut adapter les limites de revenu en fonction de la situation économique
 
-nomique et de l’évolution générale des revenus.
+et de l’évolution générale des revenus.
 Art. 18
 
 Limites de fortune
@@ -335,7 +344,7 @@ c.
 
 pour les personnes qui sont durablement tributaires d’une tierce personne.
 
-6 Le département peut adapter les limites de fortune en fonction de la situation éco-
+6 Le DEFR peut adapter les limites de fortune en fonction de la situation éco-
 
 nomique et de l’évolution générale des revenus.
 Art. 19
@@ -350,7 +359,7 @@ Contrôle des conditions de réduction d’intérêts
 
 Les services compétents vérifient chaque année que les prescriptions en matière de
 revenu, de fortune et d’occupation sont respectées.
-3
+4
 
 RS 642.11
 
@@ -402,7 +411,7 @@ Cautionnement
 des banques ou par d’autres instituts de crédit appropriés à hauteur de 65 à 90 % du
 coût de revient.
 2 Le cautionnement de l’office est accordé sous la forme d’un cautionnement simple,
-conformément à l’art. 495, al. 3, CO4.
+conformément à l’art. 495, al. 3, CO5.
 3 La responsabilité est régie par à l’art. 499 CO.
 
 Art. 23
@@ -421,7 +430,7 @@ Mutation
 être autorisé par l’office.
 2 L’office en donne l’autorisation si l’acquéreur s’engage:
 
-4
+5
 
 6
 
@@ -453,7 +462,7 @@ Réalisation forcée
 
 1 La réalisation forcée d’un immeuble faisant l’objet de l’aide fédérale est régie
 
-par la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)5.
+par la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)6.
 2 Une fois la procédure de réalisation forcée close, l’aide fédérale prend fin et la
 mention de restriction de droit public à la propriété, inscrite au registre foncier, est
 effacée.
@@ -506,7 +515,7 @@ tune prévues par les art. 17 et 18 s’appliquent par analogie.
 2 Un arrière-cautionnement est accordé si la fortune du propriétaire ne dépasse pas,
 
 après déduction des dettes prouvées, 50 % du coût de revient.
-5
+6
 
 RS 281.1
 
@@ -530,7 +539,7 @@ Arrière-cautionnement
 
 1 L’arrière-cautionnement de l’office est accordé sous la forme du cautionnement
 
-solidaire, conformément à l’art. 496 CO6.
+solidaire, conformément à l’art. 496 CO7.
 2 L’arrière-cautionnement permet de couvrir au moins 70 % du droit de recours
 
 des établissements de cautionnement hypothécaire à l’encontre du débiteur principal.
@@ -576,7 +585,7 @@ Mutation
 
 été libérée en tant qu’arrière-caution.
 
-6
+7
 
 8
 
@@ -592,7 +601,7 @@ Réalisation forcée
 
 1 La réalisation forcée d’un immeuble faisant l’objet de l’aide fédérale est régie par
 
-la LP7.
+la LP8.
 2 Une fois la procédure de réalisation forcée close, l’aide fédérale prend fin et la
 
 mention de restriction de droit public à la propriété, inscrite au registre foncier, est
@@ -605,7 +614,9 @@ Art. 36
 
 Formation et collaboration
 
-L’office encourage la formation et le perfectionnement ainsi que l’échange d’expériences et la collaboration entre les organisations œuvrant à la construction de logements d’utilité publique.
+L’office encourage la formation et le perfectionnement ainsi que l’échange
+d’expériences et la collaboration entre les organisations œuvrant à la construction de
+logements d’utilité publique.
 Art. 37
 
 Organisations d’utilité publique
@@ -619,7 +630,7 @@ poursuit le but de couvrir durablement les besoins en logements à des condition
 b.
 
 limite les dividendes conformément à l’art. 6, al. 1, let. a, de la loi fédérale
-du 27 juin 1973 sur les droits de timbre8;
+du 27 juin 1973 sur les droits de timbre9;
 
 c.
 
@@ -642,8 +653,8 @@ Sont reconnues organisations faîtières d’utilité publique les organisations
 publique qui sont actives au niveau supra régional et qui réunissent un nombre
 important de maîtres d’ouvrage d’utilité publique.
 
-7
 8
+9
 
 RS 281.1
 RS 641.10
@@ -661,14 +672,14 @@ Rapport d’activité et présentation des comptes
 1 Les
 
 organisations d’utilité publique présentent un rapport d’activité annuel
-conformément aux principes prévus dans les art. 662 à 670 CO9.
+conformément aux principes prévus dans les art. 662 à 670 CO10.
 2 L’office peut leur imposer d’autres exigences quant à la présentation des comptes.
 
-Art. 4010
+Art. 4011
 
 Obligation de révision
 
-1 L’obligation de révision est régie par le CO11.
+1 L’obligation de révision est régie par le CO12.
 2 Les organisations faîtières et les centrales d’émission doivent dans tous les cas
 
 faire procéder à un contrôle ordinaire au sens de l’art. 727 CO.
@@ -681,7 +692,7 @@ l’Autorité fédérale de surveillance en matière de révision.
 
 tements bénéficiant de l’aide fédérale, l’office peut autoriser un contrôle des comptes annuels selon ses directives, pour autant que la personne chargée du contrôle
 possède les capacités requises.
-Art. 40a12
+Art. 40a13
 
 Contrôles
 
@@ -713,10 +724,10 @@ plus approfondie.
 
 cautionnement hypothécaire et les centrales d’émission, par des mandats de prestations, à observer des plans comptables déterminés.
 
-9
 10
 11
 12
+13
 
 10
 
@@ -737,14 +748,14 @@ Cautionnement des emprunts par obligations émis par les centrales
 d’émission
 
 Le cautionnement de l’office est accordé sous la forme du cautionnement solidaire,
-conformément à l’art. 496 CO13.
+conformément à l’art. 496 CO14.
 Art. 42
 
 Arrière-cautionnement
 
 1 L’arrière-cautionnement de l’office est accordé sous la forme du cautionnement
 
-solidaire, conformément à l’art. 496 CO14.
+solidaire, conformément à l’art. 496 CO15.
 2 L’arrière-cautionnement permet de couvrir au moins 70 % du droit de recours des
 
 établissements de cautionnement hypothécaire à l’encontre du débiteur principal.
@@ -771,7 +782,7 @@ ainsi que les modalités à respecter pour les prêts accordés sont réglés da
 de contrats de droit public conclus entre l’office et les organisations faîtières.
 5 Le fonds de la Fondation suisse pour la promotion de l’accession à la propriété
 du logement sera maintenu conformément aux dispositions de la loi fédérale du
-4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP)15.
+4 octobre 1974 encourageant la construction et l’accession à la propriété de logements (LCAP)16.
 
 Art. 44
 
@@ -780,9 +791,9 @@ Participations au capital
 La participation de la Confédération au capital des organisations d’utilité publique
 ne doit pas, en règle générale, dépasser 50 % du capital de la société, de la coopérative ou de la fondation.
 
-13
 14
 15
+16
 
 RS 220
 RS 220
@@ -828,9 +839,9 @@ Art. 47
 Programmes de recherche
 
 1 L’office établit des programmes de recherche de quatre ans.
-2 Ces programmes doivent être approuvés par le département, sur proposition de la
+2 Ces programmes doivent être approuvés par le DEFR, sur proposition de la Com-
 
-Commission fédérale du logement.
+mission fédérale du logement.
 Art. 48
 
 Mise à disposition et publication des résultats des programmes de
@@ -1029,19 +1040,19 @@ Art. 59
 Dépassement du loyer autorisé
 
 En cas de dépassement du loyer autorisé ou de changement d’affectation, l’office
-exigera le remboursement au locataire du trop perçu plus les intérêts. Le taux d’intérêt déterminant est celui prévu par l’art. 8, al. 3. Le propriétaire dispose d’un délai
-de trois mois pour rembourser le trop-perçu au locataire.
+exigera le remboursement au locataire du trop perçu plus les intérêts. Le taux
+d’intérêt déterminant est celui prévu par l’art. 8, al. 3. Le propriétaire dispose d’un
+délai de trois mois pour rembourser le trop-perçu au locataire.
 
 Section 8
 
 Prêts accordés dans le cadre de l’ancien droit
 
 Art. 60
-1 Le département édicte des dispositions pour les coopératives de construction de
+1 Le DEFR édicte des dispositions pour les coopératives de construction de loge-
 
-logements qui ont bénéficié de prêts conformément à l’arrêté fédéral du 7 octobre
-1947 tendant à encourager la construction de logements pour le personnel de la
-Confédération16. Il règle notamment la fixation et le contrôle des loyers.
+ments qui ont bénéficié de prêts conformément à l’arrêté fédéral du 7 octobre 1947
+tendant à encourager la construction de logements pour le personnel de la Confédération17. Il règle notamment la fixation et le contrôle des loyers.
 2 Afin de garantir le maintien de l’affectation pour les terrains faisant l’objet de
 
 l’aide fédérale, l’interdiction du changement d’affectation et la restriction du droit
@@ -1056,7 +1067,7 @@ d’un immeuble faisant l’objet de l’aide fédérale, le produit de la liqui
 ration (PUBLICA) la gestion des prêts hypothécaires accordés aux coopératives de
 construction de logements de la Confédération à partir des fonds de la Caisse fédérale d’assurance (CFA), aujourd’hui PUBLICA.
 
-16
+17
 
 [RS 10 936; RO 1958 93. FF 1994 III 884 ch. I 1].
 
@@ -1078,30 +1089,30 @@ Sont abrogées:
 1.
 
 l’ordonnance (1) du 22 février 1966 concernant l’aide fédérale visant à
-encourager la construction de logements17;
+encourager la construction de logements18;
 
 2.
 
 l’ordonnance (2) du 22 février 1966 concernant l’aide fédérale destinée à
-encourager la construction de logements18;
+encourager la construction de logements19;
 
 3.
 
-l’ordonnance du 24 janvier 1992 concernant les limites de revenu et de fortune autorisées pour l’abaissement des loyers19.
+l’ordonnance du 24 janvier 1992 concernant les limites de revenu et de fortune autorisées pour l’abaissement des loyers20.
 
 4.
 
 l’ordonnance du 18 février 1976 concernant les limites du coût de revient
-autorisées pour l’abaissement des loyers20;
+autorisées pour l’abaissement des loyers21;
 
 5.
 
 l’ordonnance du 20 novembre 1991 concernant la fixation des loyers de
-logements objets de l’aide fédérale21;
+logements objets de l’aide fédérale22;
 
 6.
 
-l’ordonnance d’exécution III du 16 septembre 1970 de la loi fédérale concernant l’encouragement à la construction de logements (aide pour l’équipement)22;
+l’ordonnance d’exécution III du 16 septembre 1970 de la loi fédérale concernant l’encouragement à la construction de logements (aide pour l’équipement)23.
 
 Art. 62
 
@@ -1109,12 +1120,12 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er février 2004.
 
-17
 18
 19
 20
 21
 22
+23
 
 16
 
