@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/461"
 title: "Ordonnance du 23 mai 2012 sur l'encouragement du sport et de l'activité physique (Ordonnance sur l'encouragement du sport, OESp)"
 short: "OESp"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20121001-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/461/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-461-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’encouragement du sport et de l’activité physique
 (Ordonnance sur l’encouragement du sport, OESp)
-du 23 mai 2012 (Etat le 1er octobre 2012)
+du 23 mai 2012 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu la loi du 17 juin 2011 sur l’encouragement du sport (LESp)1,
@@ -1148,7 +1148,7 @@ pour une formation scolaire comptant plus de 520 leçons annuelles de culture g�
 la formation initiale en école, l’éducation physique comprend au moins
 80 leçons par année scolaire.
 
-3 L’Office fédéral de la formation professionnelle et de la technologie (OFFT) fixe
+3 Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)6 fixe
 
 le nombre de leçons dans les ordonnances sur la formation professionnelle initiale.
 4 Les plans d’études école fixent la répartition des leçons. 4 leçons de sport par jour
@@ -1158,11 +1158,9 @@ Art. 53
 
 Plan d’études cadre et plans d’études pour le sport
 
-1 L’OFFT
+1 Le SEFRI établit, après consultation de l’OFSPO, un plan d’études cadre pour
 
-établit, après consultation de l’OFSPO, un plan d’études cadre pour
 l’enseignement du sport dans les écoles professionnelles.
-
 2 Celles-ci élaborent un plan d’études pour le sport sur la base du plan d’études
 
 cadre.
@@ -1178,8 +1176,12 @@ moins une qualification des apprenants par année scolaire et à ce que celle-ci
 attestée.
 
 5
+6
 
 RS 412.10
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 17
 
@@ -1334,13 +1336,13 @@ Filières d’études bachelor et master
 
 professionnelle dans le domaine du sport. Elles comprennent une prestation d’études
 de 180 points ECTS, conformément aux directives de Bologne du 4 décembre
-20036.
+20037.
 2 Les filières d’études master s’inscrivent dans le prolongement des études bachelor
 
 de la HEFSM. Elles comprennent une prestation d’études de 90 à 120 points ECTS,
 conformément aux directives de Bologne.
 
-6
+7
 
 RS 414.205.1
 
@@ -1397,12 +1399,12 @@ Notification des qualifications par une décision
 
 tion de compétences, l’OFSPO rend à sa demande une décision pour autant que les
 conditions fixées à l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure
-administrative7 soient remplies.
+administrative8 soient remplies.
 2 La direction des études explique au préalable les résultats à l’étudiant.
 3 Les qualifications de fin d’études de bachelor et de master ainsi que des autres
 formations sont notifiées par une décision.
 
-7
+8
 
 20
 
@@ -1500,11 +1502,11 @@ Généralités
 1 L’OFSPO participe à la planification et la coordination de la politique en matière
 
 de recherche selon la loi du 7 octobre 1983 sur l’encouragement de la recherche et
-de l’innovation8.
+de l’innovation9.
 2 Il élabore un plan de recherche pour une durée de 4 ans. Le plan tient compte de la
 
 stratégie de recherche de la HEFSM.
-8
+9
 
 RS 420.1
 
@@ -1847,7 +1849,7 @@ Art. 79
 
 Procédure pour le versement d’aides financières
 
-Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions9 sont applicables.
+Sous réserve de dispositions contraires figurant à l’art. 32 LESp ainsi que de dispositions dérogatoires figurant aux art. 22 à 26 de la présente ordonnance, les dispositions du chapitre 3 de la loi du 5 octobre 1990 sur les subventions10 sont applicables.
 Art. 80
 
 Emoluments et prix pour les prestations de l’OFSPO
@@ -1874,35 +1876,35 @@ Abrogation du droit en vigueur
 Sont abrogées:
 1.
 
-l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports10;
+l’ordonnance du 21 octobre 1987 concernant l’encouragement de la gymnastique et des sports11;
 
 2.
 
 l’ordonnance du 14 juin 1976 sur l’enseignement de la gymnastique et des
-sports dans les écoles professionnelles11;
+sports dans les écoles professionnelles12;
 
 3.
 
 l’ordonnance du 21 octobre 1987 sur la formation des maîtres d’éducation
-physique dans les universités12;
+physique dans les universités13;
 
 4.
 
 l’ordonnance du 17 octobre 2001 sur les exigences minimales à respecter
-lors des contrôles antidopage13.
+lors des contrôles antidopage14.
 
 Art. 82
 
 Modification du droit en vigueur
 
-…14
-9
+…15
 10
-
 11
+
 12
 13
 14
+15
 
 26
 
