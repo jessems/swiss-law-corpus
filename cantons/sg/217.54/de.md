@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "217.54"
 title: "Satzung für die Nachdiplomstudiengänge Executive MBA HSG"
 lang: "de"
-version: "2003-07-05"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.54/versions/188/show_as_json"
+version: "2013-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.54/versions/1734/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14462"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Satzung<br>für die Nachdiplomstudiengänge Executive MBA HSG
 
-vom 16.06.2003 (Stand 05.07.2003)
+vom 16.06.2003 (Stand 01.01.2013)
 
 Der Universitätsrat der Universität St.Gallen
 
@@ -43,9 +43,9 @@ als Satzung:[^2]
 
 ###### Art. 3
 
-<sup>1</sup> Das EMBA-Studium umfasst wenigstens 100 Arbeitstage.
+<sup>1</sup> Das EMBA-Studium dauert rund 18 Monate.\*
 
-<sup>2</sup> Es findet in Form von Präsenz-, Selbststudiums- und Projektblöcken statt, die sich auf einen Zeitraum von rund 18 Monaten verteilen.
+<sup>2</sup> Es findet in Form von Präsenz-, Selbststudiums- und Projektblöcken statt.\*
 
 <sup>3</sup> Der Senat erlässt die Studienordnungen für die einzelnen Nachdiplomstudiengänge.
 
@@ -55,9 +55,9 @@ als Satzung:[^2]
 
 <sup>2</sup> Das Diplom erhält, wer:
 
-- a) an allen Präsenzmodulen teilgenommen hat;
+- a)\* an allen gemäss Studienordnungen notwendigen Präsenzmodulen teilgenommen hat;
 - b) eine Diplomarbeit verfasst hat, die angenommen worden ist;
-- c) die vorgeschriebene Mindestpunktzahl in den Prüfungen und der Diplomarbeit erreicht hat.
+- c)\* die vorgeschriebenen Leistungsnachweise in den Prüfungen und der Diplomarbeit erbracht hat.
 
 <sup>3</sup> Das Diplom berechtigt zur Führung des Titels "Executive MBA HSG". Bei gemeinsamen Abschlüssen mit anderen Universitäten werden im Titel alle beteiligten Universitäten erwähnt.
 
@@ -137,9 +137,9 @@ als Satzung:[^2]
 
 ###### Art. 13
 
-<sup>1</sup> Im Rahmen des Universitätshaushaltes wird für das EMBA-Studium eine besondere Rechnung geführt.
+<sup>1</sup> Die Rechnungen für die Executive-MBA-Studiengänge, die in die Executive School of Management, Technology and Law (ES-HSG) integriert sind, werden im Rahmen der Rechnung der ES-HSG geführt.\*
 
-<sup>2</sup> Für einzelne Nachdiplomstudiengänge können darüber hinaus separate Rechnungen geführt werden. Der Entscheid darüber obliegt dem Direktor.
+<sup>2</sup> Für einzelne Nachdiplomstudiengänge ausserhalb der ES-HSG können darüber hinaus separate Rechnungen geführt werden. Der Entscheid darüber obliegt dem Direktor.\*
 
 <sup>3</sup> Überschüsse oder Fehlbeträge der Jahresrechnung werden auf die neue Rechnung vorgetragen.
 
@@ -163,14 +163,26 @@ nGS 38–73
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 38–73 | 16.06.2003 | 05.07.2003 |
+| Art. 3, Abs. 1 | geändert | 2014-053 | 20.06.2014 | 01.01.2013 |
+| Art. 3, Abs. 2 | geändert | 2014-053 | 20.06.2014 | 01.01.2013 |
+| Art. 4, Abs. 2, a) | geändert | 2014-053 | 20.06.2014 | 01.01.2013 |
+| Art. 4, Abs. 2, c) | geändert | 2014-053 | 20.06.2014 | 01.01.2013 |
+| Art. 13, Abs. 1 | geändert | 2014-053 | 20.06.2014 | 01.01.2013 |
+| Art. 13, Abs. 2 | geändert | 2014-053 | 20.06.2014 | 01.01.2013 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 16.06.2003 | 05.07.2003 | Erlass | Grunderlass | 38–73 |
+| 20.06.2014 | 01.01.2013 | Art. 3, Abs. 1 | geändert | 2014-053 |
+| 20.06.2014 | 01.01.2013 | Art. 3, Abs. 2 | geändert | 2014-053 |
+| 20.06.2014 | 01.01.2013 | Art. 4, Abs. 2, a) | geändert | 2014-053 |
+| 20.06.2014 | 01.01.2013 | Art. 4, Abs. 2, c) | geändert | 2014-053 |
+| 20.06.2014 | 01.01.2013 | Art. 13, Abs. 1 | geändert | 2014-053 |
+| 20.06.2014 | 01.01.2013 | Art. 13, Abs. 2 | geändert | 2014-053 |
 
 [^1]: sGS 217.11.
-[^2]: Von der Regierung genehmigt am 4. Juli 2003; im Amtsblatt veröffentlicht am 14. Juli 2003, ABl 2003, 1459; in Vollzug ab 5. Juli 2003.
+[^2]: Von der Regierung genehmigt am 4. Juli 2003; im Amtsblatt veröffentlicht am 14. Juli 2003, ABl 2003, 1529 ff.; in Vollzug ab 5. Juli 2003.
 [^3]: nGS 22–24 (sGS 217.54).
 [^4]: nGS 32–41 (sGS 217.639).
