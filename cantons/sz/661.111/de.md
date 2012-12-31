@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "661.111"
 title: "Vollzugsverordnung zur Verordnung über Ausbildungsbeiträge"
 lang: "de"
-version: "2008-03-20"
-source: "https://www.lexfind.ch/tolv/83190/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16844"
 format: "pdf-layout"
 ---
@@ -53,10 +53,7 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 
 # II. Berechnung der Ausbildungsbeiträge
 
-###### § 5 Anrechenbare Eigenleistung
-
-- a) Elternbeitrag
-- aa) Allgemeines
+###### § 5 Anrechenbare Eigenleistung – a) Elternbeitrag – aa) Allgemeines
 
 <sup>1</sup> Massgebend sind die Einkommens- und Vermögensverhältnisse der Eltern zu Beginn der Beitragsperiode. Grundlage bildet die letzte rechtskräftige Steuerveranlagung.
 
@@ -133,8 +130,7 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 |---|---|---|
 |  | - Tertiär- und Quartärstufe | Fr. 10 000.-- |
 | b) | Auswärtige Unterkunft und Verpflegung im Internat | Fr. 8 500.-- |
-
-- c) Reisekosten Fr. 3 000.--
+| c) | Reisekosten | Fr. 3 000.-- |
 
 <sup>2</sup> Für obligatorische Fremdsprachaufenthalte wird eine Pauschale von Fr. 500.- pro Woche angerechnet.
 
@@ -150,9 +146,12 @@ Beitragsberechtigt sind Ausbildungen mit einer Dauer von mindestens sechs Monate
 | d) | Auswärtige Unterkunft und Verpflegung: |  |
 |  | - bis 20-jährig | Fr. 8 500.-- |
 |  | - ab 20-jährig | Fr. 12 000.-- |
-| e) | Übrige Auslagen (Kleider, Schuhe, Versicherung, Taschengeld): |  |
-|  | - bis 20-jährig | Fr. 1 800.-- |
-|  | - ab 20-jährig | Fr. 2 400.-- |
+
+- e) Übrige Auslagen (Kleider, Schuhe, Versicherung, Taschengeld):
+
+| - bis 20-jährig | Fr. | 1 800.-- |
+|---|---|---|
+| - ab 20-jährig | Fr. | 2 400.-- |
 
 <sup>4</sup> Für jedes Kind, zu dessen Unterhalt die auszubildende
 
@@ -201,14 +200,14 @@ Die Höchstansätze für Stipendien betragen pro Ausbildungsjahr:
 
 # III. Verfahren
 
-###### § 16 Gesuch um Ausbildungsbeiträge
+###### § 16[^8] Gesuch um Ausbildungsbeiträge
 
 <sup>1</sup> Gesuche um Ausbildungsbeiträge sind mit dem amtlichen Formular und den verlangten Unterlagen der Stipendienstelle innerhalb der nachfolgend aufgeführter Fristen einzureichen:
 
 - a) bei Ausbildungsbeginn zwischen Mai und Oktober bis am darauf folgenden 1. Dezember;
 - b) bei Ausbildungsbeginn zwischen November und April bis am darauf folgenden 1. Juni.
 
-<sup>2</sup> Bei unmündigen Personen reichen die gesetzliche Vertreterin oder der gesetzliche Vertreter das Gesuch ein.
+<sup>2</sup> Bei minderjährigen Personen reichen die gesetzliche Vertreterin oder der gesetzliche Vertreter das Gesuch ein.
 
 <sup>3</sup> Die Stipendienstelle kann bei Bedarf weitere Unterlagen einfordern.
 
@@ -235,19 +234,19 @@ Das Amt für Berufsbildung entscheidet über die Gesuche um Ausbildungsbeiträge
 
 # IV. Übergangs- und Schlussbestimmungen
 
-###### § 19[^8] Übergangsbestimmung zur Änderung vom 11. September 2007 und vom 11. März 2008.
+###### § 19[^9] Übergangsbestimmung zur Änderung vom 11. September 2007 und vom 11. März 2008.
 
 Ausbildungsbeiträge für Ausbildungen bzw. Ausbildungsjahre mit Beginn nach dem 1. Juli 2007 werden nach den geänderten Bestimmungen berechnet.
 
 ###### § 20 Aufhebung bisherigen Rechts
 
-Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen[^9] vom 28. Oktober 1986 wird aufgehoben.
+Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen[^10] vom 28. Oktober 1986 wird aufgehoben.
 
 ###### § 21 Inkrafttreten
 
 <sup>1</sup> Diese Vollzugsverordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Juli 2003 in Kraft.[^10]
+<sup>2</sup> Sie tritt am 1. Juli 2003 in Kraft.[^11]
 
 # Anhang 1
 
@@ -259,13 +258,14 @@ Die Vollzugsverordnung zur Verordnung über die Stipendien und Studiendarlehen[^
 
 Je weitere Fr. 1 000.-- anrechenbares Einkommen erhöht sich der zumutbare Elternbeitrag um Fr. 800.--.
 
-[^1]: GS 20-397 mit Änderungen vom 29. Juni 2004 (GS 20-576) vom 11. September 2007 (GS 21-143) und vom 11. März 2008 (GS 22-2).
+[^1]: GS 20-397 mit Änderungen vom 29. Juni 2004 (GS 20-576) vom 11. September 2007 (GS 21-143), vom 11. März 2008 (GS 22-2) und vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63i).
 [^2]: SRSZ 661.110.
 [^3]: Abs. 1 und Abs. 3 Bst. c in der Fassung vom 11. September 2007.
 [^4]: Abs. Bst. b in der Fassung vom 11. September 2007.
 [^5]: Abs. 2 neu eingefügt am 11. März 2008; bisherige Abs. 2 und 3 werden zu Abs. 3 und 4.
 [^6]: Neu eingefügt am 11. März 2008.
 [^7]: Abs. 4 neue eingefügt am 29. Juni 2004.
-[^8]: Fassung vom 11. März 2008.
-[^9]: GS 17-607.
-[^10]: Abl 2003 737; Änderungen vom 29. Juni 2004 sind am 1. Juli 2004 (Abl 2004 1117), vom 11. September 2007 am 21. September 2007 (Abl 2007 1706) und vom 11. März 2008 am 20. März 2008 (Abl 2008 657) in Kraft getreten.
+[^8]: Abs. 2 in der Fassung vom 18. Dezember 2012.
+[^9]: Fassung vom 11. März 2008.
+[^10]: GS 17-607.
+[^11]: Abl 2003 737; Änderungen vom 29. Juni 2004 sind am 1. Juli 2004 (Abl 2004 1117), vom 11. September 2007 am 21. September 2007 (Abl 2007 1706), vom 11. März 2008 am 20. März 2008 (Abl 2008 657) und vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958) in Kraft getreten.
