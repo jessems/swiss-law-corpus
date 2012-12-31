@@ -4,8 +4,8 @@ sr: "531.215.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de carburants et combustibles liquides"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20120101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1007_1007_1007/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1007_1007_1007-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de carburants et combustibles liquides
 
 531.215.41
 
-du 6 juillet 1983 (Etat le 1er janvier 2012)
+du 6 juillet 1983 (Etat le 1er janvier 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 27, 52 et 55 de la loi du 8 octobre 1982 sur l’approvisionnement du pays
@@ -88,7 +88,9 @@ RO 1983 1007
 1
 RS 531
 2
-RS 631.0
+[RS 6 469; RO 1956 635, 1959 1397, 1973 644, 1974 1857, 1980 1793, 1992 1670, 1994
+1634, 1995 1816, 1996 3371, 1997 2465, 2000 1300 1891, 2002 248, 2004 4763, 2006
+2197]. Voir actuellement la loi du 18 mars 2005 (RS 631.0).
 3
 RO 632.10 annexe
 
@@ -337,8 +339,8 @@ Procédure d’autorisation
 1 Des permis individuels sont octroyés.
 2 Après avoir consulté le Département fédéral des finances (DFF), le Département
 
-fédéral de l’économie (DFE)6 peut ordonner que les autorisations soient octroyées
-selon la procédure de la licence générale.
+fédéral de l’économie, de la formation et de la recherche (DEFR)6 peut ordonner que
+les autorisations soient octroyées selon la procédure de la licence générale.
 Art. 3
 
 Conditions dont dépend l’octroi des permis
@@ -365,9 +367,10 @@ l’art. 3 ch. 5 de l’O du 25 oct. 1995 (RO 1995 4932), le ch. 6 de l’annexe
 du 3 juillet 2001 (RO 2001 2091), le ch. II 4 de l’annexe 4 à l’O du 28 juin 2006
 (RO 2006 2995) et le ch. 5 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
 douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
-Abrogé par le ch. I de l’O du 30 nov. 1987 (RO 1987 2338).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte
-de cette modification dans tout le présent texte.
+Abrogé par le ch. I de l’O du 30 nov. 1987, avec effet au 1er janv. 1988 (RO 1987 2338).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 Réserves obligatoires de carburants et combustibles liquides
 
@@ -385,7 +388,7 @@ Art. 5
 
 Volume et qualité des réserves obligatoires
 
-Après avoir consulté les milieux intéressés de l’économie, le DFE détermine:
+Après avoir consulté les milieux intéressés de l’économie, le DEFR détermine:
 a.
 
 les marchandises qui doivent être stockées;
@@ -408,7 +411,7 @@ Obligation de déclarer
 
 1 Le propriétaire de la réserve obligatoire est tenu, conformément aux instructions du
 
-DFE, de déclarer périodiquement la totalité de ses réserves (réserves obligatoires et
+DEFR, de déclarer périodiquement la totalité de ses réserves (réserves obligatoires et
 stocks constitués sur une base volontaire) comprenant des marchandises mentionnées
 à l’art. 1.
 2 Les raffineries doivent, conformément aux instructions de la Carbura, annoncer
@@ -419,7 +422,7 @@ Art. 9
 
 Dispositions finales
 
-1 Le DFE et le DFF sont chargés de l’exécution.
+1 Le DEFR et le DFF sont chargés de l’exécution.
 2 Sont abrogés:
 
 1.
@@ -434,7 +437,7 @@ carburants et de combustibles liquides;
 Introduit par le ch. 3 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des huiles
 minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3393).
 Abrogé par le ch. 3 de l’annexe à l’O du 20 nov. 1996 sur l’imposition des huiles
-minérales (RO 1996 3393).
+minérales, avec effet au 1er janv. 1997 (RO 1996 3393).
 [RO 1961 551, 1974 2011]
 
 5
