@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "681"
 title: "Verordnung über die Gebühren der Gemeindebehörden"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/122989/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/122991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22146"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ von Privaten oder Parteien darf in sämtlichen
 Verwaltungsbereichen eine den Gesichtspunkten von § 5 Abs. 1 entsprechende
 Gebühr bezogen werden.9
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 1
 
@@ -86,7 +86,7 @@ B.11
 C. Finanzverwaltung8
 1.
 
-2.
+2.16
 
 Aufbewahrung von Kautionen der Ausländer
 ohne anerkannte und gültige Ausweisschriften
@@ -94,8 +94,7 @@ jährlich pro Fr. 1000
 jährlich unter Fr. 1000
 oder pauschal, höchstens aber
 Aufbewahrung von Wertschriften im privaten
-Interesse (vormundschaftliche
-Vermögensverwahrung ausgenommen)
+Interesse
 jährlich pro Fr. 1000
 jährlich unter Fr. 1000
 oder pauschal
@@ -189,7 +188,7 @@ Baubewilligungsverfahrens
 Behördliche Anordnungen ausserhalb eines
 Baubewilligungsverfahrens
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
 100 – 20 000
 
@@ -206,103 +205,7 @@ Baubewilligungsverfahrens
 
 Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
-F. Vormundschaftswesen8
-1. Anträge betreffend Entmündigung, Verbeiständung
-auf eigenes Begehren, Beschränkung der Handlungsfähigkeit und Entziehung der elterlichen Gewalt
-2. Anordnung von Kindesschutzmassnahmen, Beistandschaften zur vorläufigen Fürsorge sowie Vorkehren
-zum Schutze des Vermögens von Kindern
-3. Anordnung der Vormundschaft über Unmündige
-Die Gebühren dürfen nicht bezogen werden, wenn
-die Bevormundung im Anschluss an die Entziehung
-der elterlichen Gewalt bzw. an die Entmündigung
-des Inhabers der elterlichen Gewalt erfolgt.
-4. Vorkehren der Vormundschaftsbehörde im Zustimmungsverfahren vor der Adoption
-5. Zustimmung zum Wohnsitzwechsel des
-Bevormundeten, Übertragung und Übernahme
-von Vormundschaften sowie von Beistandschaften
-und Beiratschaften
-6. Beschlüsse über die Aufhebung bzw. Antragstellung
-über die Aufhebung einer gemäss Ziff. 1–3
-angeordneten Massnahme
-Die Gebühr ist um mindestens die Hälfte zu
-ermässigen, wenn die Aufhebung beschlossen
-bzw. beantragt wird. Die Gebühr entfällt,
-wenn die aufgehobene Massnahme ersetzt wird.
-7. Aufnahme eines amtlichen Inventars:
-Grundgebühr für den ganzen Tag
-Grundgebühr für den halben Tag
-Grundgebühr für die Stunde von
-Für Reinvermögen über Fr. 15 000 kann zu dieser
-Grundgebühr ein Zuschlag erhoben werden von
-Bezieht sich das Inventar auf einen ungeteilten
-Nachlass, so fällt für die Berechnung dieser
-Gebühr nur der Erbteil der Person in Betracht,
-in deren Interesse das vormundschaftliche Inventar
-aufgenommen wird.
-
-4
-
-Fr.
-
-20 – 900
-
-20 – 2000
-20 – 350
-
-20 – 100
-
-20 – 500
-
-20 – 750
-
-70 – 500
-40 – 250
-20 – 70
-20 – 5000
-
-Verordnung über die Gebühren der Gemeindebehörden (VOGG)
-
-681
-
-8. Prüfung und Abnahme eines amtlichen Inventars,
-von Vormundschafts-, Beistandschafts- oder
-Beiratschaftsberichten und Rechnungen
-bei Reinvermögen über Fr. 15 000
-Bei jährlicher Prüfung und Abnahme wird die Hälfte
-der Gebühr berechnet.
-Ziff. 7 letzter Absatz wird angewendet.
-9. Prüfung und Abnahme eines von einem Elternteil
-eingereichten Inventars bei Reinvermögen über
-Fr. 15 000
-Die Vormerknahme von Elternberichten über
-Änderungen im Stande und in der Anlage
-des Kindesvermögens ohne besondere Vorkehren
-ist gebührenfrei.
-Für unrichtige, unvollständige oder
-abklärungsbedürftige Elternberichte
-10. Sonstige Feststellungen und Vorkehrungen
-in Erbschaftsfällen
-11. Entscheidung der Vormundschaftsbehörde über
-Einweisung, Zurückbehaltung, Ablehnung eines
-Entlassungsgesuchs oder Rückversetzung im Verfahren betreffend fürsorgerische Freiheitsentziehung
-12. Entscheide der Vormundschaftsbehörde in
-Beschwerdesachen
-13. Anträge und Berichte an die vorgesetzte Behörde,
-Aufsichtsbehörde oder den Richter
-14. Für anderweitige Beschlüsse, Erklärungen, Anweisungen und Vorkehren der Vormundschaftsbehörde
-
-Fr.
-20 – 5000
-
-20 – 1500
-
-20 – 450
-20 – 450
-
-20 – 350
-20 – 350
-20 – 600
-20 – 900
+F. Vormundschaftswesen17
 
 G. Gemeindeammänner7
 1. Amtliche Befunde
@@ -313,33 +216,13 @@ b. Vollzugsgebühr einschliesslich Wegzeit
 zivilrechtlichen Angelegenheiten
 Eintragung und Zustellung
 zusätzliche Gänge je
-
-1. 1. 11 - 71
-
-50 – 5000
-80
-
-20 –
-5–
-
-40
-10
-
-5
-
-681
-
-Verordnung über die Gebühren der Gemeindebehörden (VOGG)
-
 3.9 Beglaubigungen
 a. Beglaubigung einer Unterschrift oder eines
 Handzeichens
-20 –
 In der Regel ist eine Gebühr von Fr. 20 zu
 verrechnen.
 b. Beglaubigung einer Abschrift, eines Auszuges
 oder einer Fotokopie
-5–
 In der Regel sind für die erste oder einzige
 Seite A4 Fr. 20 zu berechnen, für weitere Seiten
 desselben Schriftstückes Fr. 5. Angefangene
@@ -357,24 +240,23 @@ Zeitaufwand für Vollzug (pro Stunde)
 im Auftrag eines zürcherischen Gerichts
 Protokollierung und Zustellung
 zusätzliche Gänge je
-7. Freiwillige öffentliche Versteigerungen
-a. Unter Leitung und Verantwortung des Gemeindeammanns
-aa. Entgegennahme des Auftrags, einschliesslich
-Erstellung der Steigerungsbedingungen:
-für Fahrnis
-80 –
-für Grundstücke
-200 –
-bb. Versteigerung, einschliesslich Bereitstellung
-des Steigerungsgutes, und Steigerungsprotokoll (ohne Schreibgebühren):
-für den Steigerungsleiter (pro Stunde)
-für Hilfspersonen (pro Stunde)
-50 –
 
-6
+4
 
 Fr.
-250
+
+50 – 5000
+80
+
+20 –
+5–
+
+40
+10
+
+20 – 250
+
+5–
 
 50
 
@@ -387,19 +269,26 @@ Fr.
 20
 5
 
-200
-600
-
-80
-80
-
 Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
 681
 
-cc.
-
-Für den Bezug des Erlöses, Abrechnung und Ablieferung
+7. Freiwillige öffentliche Versteigerungen
+Fr.
+a. Unter Leitung und Verantwortung des Gemeindeammanns
+aa. Entgegennahme des Auftrags, einschliesslich
+Erstellung der Steigerungsbedingungen:
+für Fahrnis
+80 – 200
+für Grundstücke
+200 – 600
+bb. Versteigerung, einschliesslich Bereitstellung
+des Steigerungsgutes, und Steigerungsprotokoll (ohne Schreibgebühren):
+für den Steigerungsleiter (pro Stunde)
+80
+für Hilfspersonen (pro Stunde)
+50 – 80
+cc. Für den Bezug des Erlöses, Abrechnung und Ablieferung
 an den Auftraggeber (ohne Schreibgebühren):
 bei Fahrnisversteigerungen: 1,5% des Gesamttotals der
 Zuschlagspreise
@@ -421,8 +310,7 @@ a. Dauernde Ausnahmen
 b. Jährliche Kontrollgebühr bei dauernden
 Ausnahmen
 c. Vorübergehende Ausnahmen
-
-Fr.
+1. 1. 13 - 79
 
 100 – 1000
 50 – 500
@@ -431,26 +319,23 @@ Fr.
 500 – 2000
 300 – 1500
 100 – 500
+5
+
+681
+
+Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
 I. Verwaltungsstrafverfahren8
 1. Spruchgebühr
 2. Untersuchungsgebühr (nach Einsprache)
 3. Überweisungsgebühr (nach Einsprache)
 
-1. 1. 11 - 71
-
+Fr.
 20 – 300
 20 – 1500
 20 – 70
 
-7
-
-681
-
-Verordnung über die Gebühren der Gemeindebehörden (VOGG)
-
 § 2.8 1 An Schreibgebühren werden verrechnet:
-Fr.
 a. Für die 1. Ausfertigung je Seite Format A4
 15
 für höchstens bis zur Hälfte beschriebene Seiten
@@ -488,16 +373,16 @@ den Kosten der erfolglosen Postzustellung der zehnfache Betrag der
 für die Sendung in Betracht fallenden Portotaxen erhoben werden.
 § 3.6 Die Gemeinden können im Rahmen dieser Verordnung
 nähere Bestimmungen oder die Gebührenansätze erlassen.
-§ 4. Die Gebühren werden im einzelnen Fall von der Amtsstelle
-festgesetzt, welche die gebührenpflichtige Anordnung erlassen hat,
-und auf dem Beschluss oder der Verfügung vorgemerkt.
 
-8
+6
 
 Verordnung über die Gebühren der Gemeindebehörden (VOGG)
 
 681
 
+§ 4. Die Gebühren werden im einzelnen Fall von der Amtsstelle
+festgesetzt, welche die gebührenpflichtige Anordnung erlassen hat,
+und auf dem Beschluss oder der Verfügung vorgemerkt.
 § 5.9 1 Bestimmt die Verordnung einen Gebührenrahmen, wird
 die Gebühr nach einem oder mehreren der folgenden Gesichtspunkte
 festgelegt:
@@ -530,9 +415,9 @@ LS 131.1.
 4 LS 175.2. Heute: Verwaltungsrechtspflegegesetz (VRG).
 2
 
-1. 1. 11 - 71
+1. 1. 13 - 79
 
-9
+7
 
 681
 
@@ -561,5 +446,8 @@ seit 1. Oktober 2008.
 In Kraft seit 1. Januar 2011.
 15 Fassung gemäss RRB vom 24. November 2010 (OS 65, 1013; ABl 2010, 2666).
 In Kraft seit 1. Januar 2011.
+16 Fassung gemäss RRB vom 7. November 2012 (OS 67, 615; ABl 2012-11-16).
+In Kraft seit 1. Januar 2013.
+17 Aufgehoben durch RRB vom 7. November 2012 (OS 67, 615; ABl 2012-1116). In Kraft seit 1. Januar 2013.
 
-10
+8
