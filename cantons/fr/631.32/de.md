@@ -3,18 +3,17 @@ jurisdiction: "FR"
 number: "631.32"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/27581/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/27587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5921"
 format: "pdf"
 ---
 
 631.32
 Verordnung
-vom 6. Dezember 2011
+vom 27. November 2012
 
 über die Quellensteuer
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 38a, 71–89, 170–173 und 208 des Gesetzes vom 6.
 Juni 2000 über die direkten Kantonssteuern (DStG);
@@ -29,8 +28,11 @@ beschliesst:
 Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt
 im Kanton
 Art. 1
+
 Steuertarife für Arbeitnehmer
+
 1 Der Quellensteuerabzug richtet sich nach den Tarifen für:
+
 a) alleinstehende Personen sowie verwitwete, tatsächlich oder rechtlich
 getrennt lebende, geschiedene oder ledige Steuerpflichtige, die mit
 Kindern oder unterstützungsbedürftigen Personen zusammenleben und
@@ -56,11 +58,8 @@ wenn das monatliche Bruttoeinkommen weniger als 1000 Franken beträgt.
 Auszahlung, der Überweisung, der Gutschrift oder der Verrechnung der
 steuerbaren Leistung.
 Art. 2
-
 Ersatzeinkünfte
-
 1 Der Quellensteuer unterworfen sind nach Artikel 72 Abs. 2 Bst. b DStG
-
 alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus
 Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und
 Arbeitslosenversicherung; dazu gehören insbesondere Taggelder,
@@ -119,14 +118,22 @@ von ihr unterhaltenen Personen, soweit die steuerpflichtige Person die
 Kosten selber trägt, müssen ausdrücklich beantragt werden.
 2 Das Gesuch muss schriftlich bis zum 30. Juni des folgenden Jahres bei der
 Kantonalen Steuerverwaltung eingereicht werden. Die entsprechenden
-Belege sind beizufügen.
+Belege müssen beigefügt werden.
 Art. 6
 
+Einkauf von Beitragsjahren (2. Säule, Pensionskasse)
+
+1 Nur die Summen für den Einkauf von Beitragsjahren dürfen unter dieser
+
+Rubrik abgezogen werden, sofern innerhalb der nächsten drei Jahre keine
+Leistung in Form eines Kapitalbezugs erfolgt.
+2 Das Gesuch muss schriftlich bis zum 30. Juni des folgenden Jahres bei der
+Kantonalen Steuerverwaltung eingereicht werden. Dem Gesuch muss eine
+Bescheinigung der Vorsorgeeinrichtung über den höchstzulässigen Einkauf
+beigelegt werden.
+Art. 7
 Rückerstattung der Kirchensteuer
-
-1
-
-Der ausländische Arbeitnehmer, der weder der Römisch-katholischen
+1 Der ausländische Arbeitnehmer, der weder der Römisch-katholischen
 oder der Evangelisch-reformierten Kirche noch der Israelitischen
 Kultusgemeinde des Kantons Freiburg angehört, kann bei der Kantonalen
 Steuerverwaltung die Rückerstattung der an der Quelle erhobenen
@@ -134,11 +141,9 @@ Kirchensteuer verlangen.
 2 Das Gesuch muss schriftlich bis zum 30. Juni des folgenden Jahres
 eingereicht werden. Vor diesem Datum wird die Kirchensteuer nicht
 zurückerstattet.
-Art. 7
+Art. 8
 
 Nachträgliche ordentliche Veranlagung
-
-1
 
 Übersteigen die dem Steuerabzug an der Quelle unterworfenen
 Bruttoeinkünfte der steuerpflichtigen Person oder ihres Ehegatten in einem
@@ -149,21 +154,23 @@ nachträgliche
 ordentliche
 Veranlagungen
 durchgeführt. Die an der Quelle abgezogenen Steuern werden zinslos
-angerechnet. Die ordentliche Veranlagung wird auch beibehalten, wenn der
-erwähnte Betrag vorübergehend oder dauernd wieder unterschritten wird.
-2 In den Fällen, bei denen eine nachträgliche ordentliche Veranlagung
-durchgeführt wird, kann auf die Erhebung der Quellensteuer verzichtet
-werden, wenn der Arbeitgeber eine genügende Garantieerklärung liefert.
-Art. 8
-Wechsel zwischen Quellensteuer und ordentlicher Veranlagung
-1 Die bisher an der Quelle besteuerte Person wird im ordentlichen
-Verfahren veranlagt:
+1
+
 3
 
 Quellensteuer – V
 
 631.32
 
+angerechnet. Die ordentliche Veranlagung wird auch beibehalten, wenn der
+erwähnte Betrag vorübergehend oder dauernd wieder unterschritten wird.
+2 In den Fällen, bei denen eine nachträgliche ordentliche Veranlagung
+durchgeführt wird, kann auf die Erhebung der Quellensteuer verzichtet
+werden, wenn der Arbeitgeber eine genügende Garantieerklärung liefert.
+Art. 9
+Wechsel zwischen Quellensteuer und ordentlicher Veranlagung
+1 Die bisher an der Quelle besteuerte Person wird im ordentlichen
+Verfahren veranlagt:
 a) ab Beginn des der Erteilung der Niederlassungsbewilligung folgenden
 Monats;
 b) ab Beginn des Monats, der ihrer Heirat mit einer Person mit Schweizer
@@ -179,7 +186,7 @@ unterliegt, hat der Übergang von der einen zur anderen Besteuerungsart in
 Bezug auf dieses Einkommen dieselben Folgen, wie wenn eine
 steuerpflichtige Person ihren Wohnsitz ins Ausland verlegt oder in der
 Schweiz einen Wohnsitz begründet.
-Art. 9
+Art. 10
 
 Ordentliche Veranlagung bei Vergütungen aus dem Ausland
 
@@ -193,50 +200,41 @@ Fristen eine Steuererklärung abzugeben.
 2. ABSCHNITT
 Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz
 oder Aufenthalt in der Schweiz
-Art. 10
+Art. 11
 Arbeitnehmer
 Die Arbeitnehmer nach Artikel 80 DStG werden gemäss den Tarifen
 besteuert, die für die Arbeitnehmer mit steuerrechtlichem Wohnsitz oder
-Aufenthalt im Kanton (Art. 71 DStG) gelten. Die Artikel 3–6 dieser
-Verordnung gelten sinngemäss.
-Art. 11
-
-Künstler, Sportler und Referenten
-
-1
-
-Als Tageseinkünfte (Art. 81 Abs. 2 und 3 DStG) gelten die
-Bruttoeinkünfte, vermindert um die direkt durch die Veranstaltung
-bedingten Gewinnungskosten (Abs. 3), dividiert durch die Zahl der
-Auftritts- und Probetage.
-
 4
 
 Quellensteuer – V
 
 631.32
 
+Aufenthalt im Kanton (Art. 71 DStG) gelten. Die Artikel 3–7 dieser
+Verordnung gelten sinngemäss.
+Art. 12
+Künstler, Sportler und Referenten
+1 Als Tageseinkünfte (Art. 81 Abs. 2 und 3 DStG) gelten die
+Bruttoeinkünfte, vermindert um die direkt durch die Veranstaltung
+bedingten Gewinnungskosten (Abs. 3), dividiert durch die Zahl der
+Auftritts- und Probetage.
 2 Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder
-
 schwer zu ermitteln, so wird für die Bestimmung des Steuersatzes das
 durchschnittliche Tageseinkommen pro Kopf berechnet.
 3 Für den Abzug der Gewinnungskosten ist eine Pauschale von 20 % der
 Bruttoeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
 4 Naturalleistungen werden in der Regel nach den für die eidgenössische
 Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
-Art. 12
-
+Art. 13
 Im Ausland wohnhafte Empfänger von Renten
-
 1 Gemäss Artikel 84 DStG unterliegen die Renten der Quellensteuer, soweit
-
 keine abweichende Bestimmung eines Doppelbesteuerungsabkommens
 besteht.
 2 Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem anderen
 Vertragsstaat zusteht, so muss sich der Schuldner der steuerbaren Leistung
 den ausländischen Wohnsitz des Empfängers schriftlich bestätigen lassen
 und diesen periodisch überprüfen.
-Art. 13
+Art. 14
 
 Im Ausland wohnhafte Empfänger von Kapitalleistungen
 
@@ -252,50 +250,62 @@ Antrag stellt und
 b) dem Antrag eine Bestätigung der zuständigen Steuerbehörde des
 anspruchsberechtigten Vertragsstaates beilegt, wonach diese von der
 Kapitalleistung Kenntnis hat.
-Art. 14
 
-Arbeitnehmer bei internationalen Transporten
-
-Die in Artikel 85 DStG aufgeführten Arbeitnehmer werden gemäss den
-Tarifen besteuert, die für die Arbeitnehmer mit steuerrechtlichem Wohnsitz
-oder Aufenthalt im Kanton (Art. 71 DStG) gelten. Die Artikel 3–6 dieser
-Verordnung gelten sinngemäss.
-Art. 15
-
-Liegenschaftsvermittler
-
-Die steuerbaren Einkünfte gemäss Artikel 86 DStG sind Bruttoeinkünfte.
-Dazu zählen ebenfalls die Einkünfte, die nicht direkt dem Steuerpflichtigen,
-sondern Dritten zukommen.
 5
 
 Quellensteuer – V
 
 631.32
 
+Art. 15
+Arbeitnehmer bei internationalen Transporten
+Die in Artikel 85 DStG aufgeführten Arbeitnehmer werden gemäss den
+Tarifen besteuert, die für die Arbeitnehmer mit steuerrechtlichem Wohnsitz
+oder Aufenthalt im Kanton (Art. 71 DStG) gelten. Die Artikel 3–7 dieser
+Verordnung gelten sinngemäss.
+Art. 16
+Liegenschaftsvermittler
+Die steuerbaren Einkünfte gemäss Artikel 86 DStG sind Bruttoeinkünfte.
+Dazu zählen ebenfalls die Einkünfte, die nicht direkt dem Steuerpflichtigen,
+sondern Dritten zukommen.
+Art 17
+Empfänger von Mitarbeiterbeteiligungen
+1 Geldwerte Vorteile sind gemäss Artikel 86a DStG im Zeitpunkt ihres
+Zuflusses steuerbar.
+2 Hatte die steuerpflichtige Person nicht während der gesamten Zeitspanne
+zwischen Erwerb und Entstehen des Ausübungsrechts der gesperrten
+Mitarbeiteroptionen steuerrechtlichen Wohnsitz oder Aufenthalt in der
+Schweiz, so werden die geldwerten Vorteile daraus anteilsmässig im
+Verhältnis zwischen der gesamten zu der in der Schweiz verbrachten
+Zeitspanne besteuert.
 3. ABSCHNITT
 Gemeinsame Bestimmungen
-Art. 16
+Art. 18
 Bezugsprovision
 Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine
 Bezugsprovision von 3 % auf den erhobenen Steuern.
-Art. 17
-
+Art. 19
 Meldepflicht der Arbeitgeber
-
-Arbeitgeber haben die Beschäftigung von Personen, die nach Artikel 71
+1 Arbeitgeber müssen die Beschäftigung von Personen, die nach Artikel 71
 oder 80 DStG quellensteuerpflichtig sind, der zuständigen Steuerbehörde
 innert acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular
-zu melden.
-Art. 18
-
+melden.
+2 Die Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen
+einräumen, müssen alle für deren Veranlagung notwendigen Angaben
+einreichen.
+Art. 20
 Örtliche Zuständigkeit
-
-1
-
 Unter Vorbehalt von Absatz 2 muss der Schuldner der steuerbaren
 Leistung alle Steuerabzüge nach den Tarifen und Weisungen des Kantons,
 in dem er seinen Wohnsitz, Sitz oder seine Betriebsstätte hat, vornehmen
+1
+
+6
+
+Quellensteuer – V
+
+631.32
+
 und diesem Kanton abliefern. Ist die der Quellensteuer unterstellte Person
 nicht im Kanton steuerpflichtig, so überweist die Kantonale
 Steuerverwaltung die erhobenen Steuern der Steuerbehörde des Kantons,
@@ -304,8 +314,10 @@ der zur Besteuerung befugt ist.
 Leistung im Einvernehmen mit der Kantonalen Steuerverwaltung und der
 Steuerbehörde des anderen beteiligten Kantons die Steuer nach dem Tarif
 des zuständigen Kantons erheben und sie direkt diesem Kanton abliefern.
-Art. 19
+Art. 21
+
 Veranlagungsort für die Gemeinde- und Kirchensteuern
+
 Der Veranlagungsort für die Gemeinde- und Kirchensteuern befindet sich:
 a) in der Gemeinde und Pfarrei oder Kirchgemeinde des Kantons, in denen
 der ausländische Arbeitnehmer ohne Niederlassungsbewilligung (Art.
@@ -319,12 +331,6 @@ DStG) ihre Erwerbstätigkeit ausüben;
 d) in der Gemeinde und Pfarrei oder Kirchgemeinde des Kantons, in denen
 die Liegenschaft gelegen ist, wenn eine im Ausland wohnhafte
 natürliche oder juristische Person Gläubigerin oder Nutzniesserin (Art.
-6
-
-Quellensteuer – V
-
-631.32
-
 83 DStG) von Forderungen ist, die durch Grund- oder Faustpfand auf
 einem solchen Grundstück sichergestellt sind, oder als Vermittlerin in
 Liegenschaftsgeschäften dieser Liegenschaft tätig war (Art. 86 DStG);
@@ -332,21 +338,29 @@ e) in der Gemeinde und Pfarrei oder Kirchgemeinde des Kantons, in denen
 die Schuldner der anderen quellensteuerpflichtigen Leistungen
 wohnhaft sind, ihren Sitz oder ihre Betriebsstätte haben (Art. 82, 84 und
 85 DStG).
-Art. 20
+Art. 22
 
 Fälligkeit der Steuer
 
 1 Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, der
 
 Überweisung, der Gutschrift oder der Verrechnung der steuerbaren
-Leistung fällig. Sie ist innert dreissig Tagen nach Fälligkeit zu überweisen.
+Leistung fällig. Sie muss innert dreissig Tagen nach Fälligkeit überwiesen
+werden.
 2 Die Verzugszinsen (bei verspäteter Zahlung) und Vergütungszinsen (für
 zuviel bezahlte Beträge) gemäss Artikel 208 DStG werden in der
 Verordnung der Finanzdirektion über besondere Fälligkeiten und Zinssätze
 festgelegt.
-3 Der Steuerabzug ist ungeachtet allfälliger Einwände (Art. 171 DStG) oder
-Lohnpfändungen vorzunehmen.
-Art. 21
+7
+
+Quellensteuer – V
+
+631.32
+
+3 Der Steuerabzug muss ungeachtet allfälliger Einwände (Art. 171 DStG)
+
+oder Lohnpfändungen vorgenommen werden.
+Art. 23
 
 Aufteilung der Steuer
 
@@ -359,61 +373,58 @@ Schuldners der steuerbaren Leistung.
 2 Die Kantonale Steuerverwaltung erstellt jedes Jahr bis zum 30. September
 die Abrechnung (Art. 77 und 89 DStG) der Anteile des Bundes, des
 Kantons, der Gemeinden, der Pfarreien und Kirchgemeinden.
-Art. 22
+Art. 24
+
 Tarife
+
 1 Die Tarife im Anhang sind Bestandteil dieser Verordnung.
 2 Die Tarife A, B und C wurden gestützt auf Artikel 1 Abs. 2 des Gesetzes
 vom 2. November 2011 über den Steuerfuss der direkten Kantonssteuern
 für die Steuerperiode 2012 auf der Basis eines kantonalen Steuerfusses von
 100 % berechnet.
-Art. 23
+
+Art. 25
 
 Eingetragene Partnerinnen und Partner
 
 Eingetragene Partnerinnen und Partner sind Ehegatten gleichgestellt.
+4. ABSCHNITT
+Vereinfachtes Abrechnungsverfahren nach Artikel 38a DStG
+Art. 26
 
-7
+Anwendbares Recht
+
+Sofern sich aus Artikel 38a DStG und aus den Bestimmungen dieses
+Abschnitts nichts anderes ergibt, gelten die Bestimmungen des DStG über
+die Quellensteuer und die Bestimmungen dieser Verordnung sinngemäss
+auch im Verfahren der vereinfachten Abrechnung.
+Art. 27
+Besteuerungsgrundlage
+Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHVAusgleichskasse gemeldeten Bruttolohns erhoben.
+Art. 28
+Ablieferung der Quellensteuer durch den Arbeitgeber
+1 Für die Abrechnung und die Ablieferung der Quellensteuer an die
+zuständige AHV-Ausgleichskasse gelten die Bestimmungen der
+Verordnung vom 31. Oktober 1947 über die Alters- und
+
+8
 
 Quellensteuer – V
 
 631.32
 
-4. ABSCHNITT
-Vereinfachtes Abrechnungsverfahren nach Artikel 38a DStG
-Art. 24
-Anwendbares Recht
-Sofern sich aus Artikel 38a DStG und aus den Bestimmungen dieses
-Abschnitts nichts anderes ergibt, gelten die Bestimmungen des DStG über
-die Quellensteuer und die Bestimmungen dieser Verordnung sinngemäss
-auch im Verfahren der vereinfachten Abrechnung.
-Art. 25
-
-Besteuerungsgrundlage
-
-Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHVAusgleichskasse gemeldeten Bruttolohns erhoben.
-Art. 26
-
-Ablieferung der Quellensteuer durch den Arbeitgeber
-
-1
-
-Für die Abrechnung und die Ablieferung der Quellensteuer an die
-zuständige AHV-Ausgleichskasse gelten die Bestimmungen der
-Verordnung vom 31. Oktober 1947 über die Alters- und
 Hinterlassenenversicherung über das vereinfachte Abrechnungsverfahren
 sinngemäss.
 2 Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht
 bezahlt, erstattet diese der Kantonalen Steuerverwaltung Meldung. Letztere
 führt den Bezug der Steuer nach den Vorschriften der Steuergesetzgebung
 durch.
-Art. 27
-
+Art. 29
 Überweisung der Quellensteuer
-
 Die AHV-Ausgleichskasse überweist die einkassierten Steuerzahlungen
 nach Abzug der ihr zustehenden Bezugsprovision an die Kantonale
 Steuerverwaltung.
-Art. 28
+Art. 30
 
 Aufteilung der Steuer
 
@@ -422,21 +433,15 @@ Gemeinden, Pfarreien oder Kirchgemeinden und direkte Bundessteuer
 aufgeteilt.
 5. ABSCHNITT
 Schlussbestimmungen
-Art. 29
+Art. 31
 Aufhebung bisherigen Rechts
-Die Verordnung vom 14. Dezember 2010 über die Quellensteuer (SGF
+Die Verordnung vom 6. Dezember 2011 über die Quellensteuer (SGF
 631.32) wird aufgehoben.
-8
-
-Quellensteuer – V
-
-Art. 30
-
-631.32
+Art. 32
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
 9
 
@@ -444,7 +449,7 @@ Quellensteuer – V
 
 631.32
 
-TARIFE
+Tarife
 Tarif A gilt für alleinstehende Personen (ledig, verwitwet, getrennt,
 geschieden), mit oder ohne Kinderunterhaltspflicht.
 Siehe Anhang.
@@ -478,6 +483,9 @@ Tarif F gilt für Verwaltungsräte.
 Der Gesamtsteuersatz beträgt 25 %.
 Tarif G gilt für Hypothekargläubiger.
 Der Gesamtsteuersatz beträgt 21 %.
+Tarif H gilt für Empfänger von Vorsorgeleistungen.
+Für Renten und Pensionen beträgt der Gesamtsteuersatz 10 %.
+Tarif I gilt für Liegenschaftsvermittler.
 
 10
 
@@ -485,9 +493,6 @@ Der Gesamtsteuersatz beträgt 21 %.
 
 Quellensteuer – V
 
-Tarif H gilt für Empfänger von Vorsorgeleistungen.
-Für Renten und Pensionen beträgt der Gesamtsteuersatz 10 %.
-Tarif I gilt für Liegenschaftsvermittler.
 Der Steuersatz beträgt 20 %, wobei die direkte Bundessteuer, die im
 ordentlichen Verfahren zu erheben ist, nicht berücksichtigt ist.
 Tarif J1 gilt für Kapitalleistungen an alleinstehende Personen ohne
@@ -495,54 +500,94 @@ Unterhaltspflicht.
 Der Gesamtbetrag der Quellensteuer berechnet sich wie folgt:
 Fr.
 
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+%
+
 –
 
 für die ersten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
 
 25 000
-15 000
-10 000
-25 000
-5 000
-20 000
-25 000
-5 000
-20 000
-40 000
-710 000
-
-%
 
 4,00
+
+–
+
+für die nächsten
+
+15 000
+
 4,20
+
+–
+
+für die nächsten
+
+10 000
+
 6,20
+
+–
+
+für die nächsten
+
+25 000
+
 6,55
+
+–
+
+für die nächsten
+
+5 000
+
 6,90
+
+–
+
+für die nächsten
+
+20 000
+
 8,90
+
+–
+
+für die nächsten
+
+25 000
+
 9,25
+
+–
+
+für die nächsten
+
+5 000
+
 10,00
+
+–
+
+für die nächsten
+
+20 000
+
 12,00
+
+–
+
+für die nächsten
+
+40 000
+
 12,60
+
+–
+
+für die nächsten
+
+710 000
+
 14,60
 
 Beträgt die Kapitalleistung mehr als 900 000 Franken, so berechnet die
@@ -564,70 +609,110 @@ Steuern.
 Quellensteuer – V
 
 Der Betrag für die direkte Bundessteuer berechnet sich wie folgt:
-–
-–
-–
-–
-–
-–
-–
-
-für die ersten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
-
 Fr.
 
 %
 
+–
+
+für die ersten
+
 25 000
-25 000
-25 000
-25 000
-25 000
-25 000
-750 000
 
 0,00
+
+–
+
+für die nächsten
+
+25 000
+
 0,20
+
+–
+
+für die nächsten
+
+25 000
+
 0,55
+
+–
+
+für die nächsten
+
+25 000
+
 0,90
+
+–
+
+für die nächsten
+
+25 000
+
 1,25
+
+–
+
+für die nächsten
+
+25 000
+
 2,00
+
+–
+
+für die nächsten
+
+750 000
+
 2,60
 
 Der Betrag der übrigen Steuern berechnet sich auf den gesamten
 Kapitalleistungen, jedoch nach einem Abzug von 5000 Franken, wie folgt:
 Fr.
 
-–
-–
-–
-–
+%
+
 –
 
 für die ersten
-für die nächsten
-für die nächsten
-für die nächsten
-für die nächsten
 
 40 000
-40 000
-50 000
-60 000
-710 000
-
-%
 
 4,00
+
+–
+
+für die nächsten
+
+40 000
+
 6,00
+
+–
+
+für die nächsten
+
+50 000
+
 8,00
+
+–
+
+für die nächsten
+
+60 000
+
 10,00
+
+–
+
+für die nächsten
+
+710 000
+
 12,00
 
 Beträgt die Kapitalleistung mehr als 900 000 Franken, so berechnet die
@@ -639,6 +724,8 @@ Tarif K gilt für kleine Arbeitsentgelte aus unselbständiger
 Erwerbstätigkeit, die nach dem vereinfachten Abrechnungsverfahren
 besteuert wird.
 Der Gesamtsteuersatz beträgt 5 %.
+Tarif P gilt für Empfänger von Mitarbeiterbeteiligungen.
+Der Gesamtsteuersatz beträgt 31,5 %.
 
 12
 
@@ -647,7 +734,7 @@ Der Gesamtsteuersatz beträgt 5 %.
 Quellensteuer – V
 
 TARIF A
-Tarif A gilt für allein stehende Personen (ledig, verwitwet, getrennt,
+Tarif A gilt für alleinstehende Personen (ledig, verwitwet, getrennt,
 geschieden), mit oder ohne Kinderunterhaltspflicht.
 Monatslohn brutto
 Fr.
@@ -8518,7 +8605,6 @@ Ehefrau kein Kind
 631.32
 
 Quellensteuer – V
-
 Ehemann
 Monatslohn
 brutto
@@ -9333,7 +9419,6 @@ Ehefrau kein Kind
 631.32
 
 Quellensteuer – V
-
 Ehemann
 Monatslohn
 brutto
@@ -10148,7 +10233,6 @@ Ehefrau kein Kind
 631.32
 
 Quellensteuer – V
-
 Ehemann
 Monatslohn
 brutto
@@ -10957,7 +11041,6 @@ Ehefrau kein Kind
 631.32
 
 Quellensteuer – V
-
 Ehemann
 Monatslohn
 brutto
