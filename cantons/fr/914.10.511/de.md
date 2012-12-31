@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.10.511"
 title: "Verordnung über das Sammeln und Verwerten von Abfällen als Tierfutter"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/19383/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/19387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4497"
 format: "pdf"
 ---
@@ -32,7 +32,8 @@ verfüttert werden, sowie von Fischen und Fischabfällen, die als
 Schweinefutter verwertet werden.
 Art. 2
 Betriebe, die Tierfutter aus Abfällen einsammeln und behandeln, bedürfen
-einer vom Veterinäramt ausgestellten Bewilligung.
+einer vom Amt für Lebensmittelsicherheit und Veterinärwesen /
+Kantonstierarzt ausgestellten Bewilligung.
 Art. 3
 Diese Betriebe müssen verfügen über:
 a) dicht verschliessbare, undurchlässige und korrosionsbeständige
@@ -40,14 +41,15 @@ Behälter für den Transport oder Fahrzeuge mit entsprechenden
 Aufbauten;
 b) eine Futterküche, bestehend aus einem vom Stall getrennten Raum mit
 leicht zu reinigenden Wänden und Boden, Wasserabfluss,
-Handwaschgelegenheit und Garderobe sowie ausreichender Versorgung
-mit heissem Wasser, und
+
 1
 
 Sammeln und Verwerten von Abfällen als Tierfutter – V
 
 914.10.511
 
+Handwaschgelegenheit und Garderobe sowie ausreichender Versorgung
+mit heissem Wasser, und
 c) einen Kochkessel mit Rührwerk, der eine Erhitzung des Rohmaterials
 auf Siedetemperatur gewährleistet.
 Art. 4
@@ -78,16 +80,17 @@ Kontrollen beauftragten Kreistierarztes.
 Art. 9
 Die Kosten für die vom Kreistierarzt durchgeführten Kontrollen gehen zu
 Lasten des Antragstellers.
-Art. 10
-Widerhandlungen gegen diese Verordnung werden nach den Artikeln 47 ff.
-des Tierseuchengesetzes des Bundes vom 1. Juli 1966 (SR 916.40) bestraft.
-Die Schuldigen können zivilrechtlich für den aus ihren unerlaubten
+
 2
 
 Sammeln und Verwerten von Abfällen als Tierfutter – V
 
 914.10.511
 
+Art. 10
+Widerhandlungen gegen diese Verordnung werden nach den Artikeln 47 ff.
+des Tierseuchengesetzes des Bundes vom 1. Juli 1966 (SR 916.40) bestraft.
+Die Schuldigen können zivilrechtlich für den aus ihren unerlaubten
 Handlungen entstandenen Schaden verantwortlich gemacht werden. Nach
 Artikel 44 des Gesetzes vom 22. November 1985 über die
 Viehversicherung kann die Entschädigung herabgesetzt oder aufgehoben
