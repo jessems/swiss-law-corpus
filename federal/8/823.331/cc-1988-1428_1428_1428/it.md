@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428"
 title: "Ordinanza del 9 agosto 1988 sulla costituzione di riserve di crisi beneficianti di sgravi fiscali (OCRC)"
 short: "OCRC"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1428_1428_1428-20090101-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1428_1428_1428/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1428_1428_1428-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ beneficianti di sgravi fiscali
 823.331
 
 (OCRC)
-del 9 agosto 1988 (Stato 1° gennaio 2009)
+del 9 agosto 1988 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 22 della legge federale del 20 dicembre 19851 sulla costituzione
@@ -84,14 +84,11 @@ Versamenti annui
 1 L’impresa che procede a un versamento nelle riserve deve, entro sei mesi dalla
 
 chiusura dell’anno contabile durante il quale sono state contabilizzate le riserve, versare il corrispondente importo alla Confederazione o su un conto bancario bloccato.
-Su domanda motivata, il Segretariato di Stato dell’economia (Seco)2 può prorogare
+Su domanda motivata, la Segreteria di Stato dell’economia (SECO)2 può prorogare
 il termine di sei mesi al massimo.
-2 Il
-
-Dipartimento federale dell’economia3 (Dipartimento) può concludere con le
-banche accordi sull’accettazione di collocamenti e sulla rimunerazione dei fondi di
-riserva.
-
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)3
+può concludere con le banche accordi sull’accettazione di collocamenti e sulla
+rimunerazione dei fondi di riserva.
 3 Le imprese possono operare i versamenti solo presso le banche che hanno firmato
 
 la convenzione del 29 luglio 1988 con la Confederazione. Il conto bloccato è intestato all’impresa.
@@ -116,7 +113,7 @@ dieci anni e il tasso d’interesse medio per le obbligazioni di cassa delle gra
 stre. I nuovi tassi s’applicano all’insieme delle riserve.
 3 L’Associazione svizzera dei banchieri calcola il tasso d’interesse e lo comunica
 
-all’Amministrazione federale delle finanze, al Seco e alle banche che partecipano
+all’Amministrazione federale delle finanze, alla SECO e alle banche che partecipano
 alla convenzione (art. 4 cpv. 3).
 4 Alla fine dell’anno, l’impresa può disporre degli interessi. Questi non vengono
 
@@ -125,20 +122,24 @@ accreditati al conto bloccato e costituiscono un reddito imponibile.
 2
 
 3
+
 4
 5
 
 2
 
-Nuova denominazione giusta l’art. 22 cpv. 2 n. 3 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il presente testo.
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2013.
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2004
 (RU 2004 3435).
 Nuovo testo giusta il n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2004
 (RU 2004 3435).
 
-Riserve di crisi beneficianti di sgravi fiscali – O
+Riserve di crisi beneficianti di sgravi fiscali. O
 
 Art. 6a6
 
@@ -173,11 +174,11 @@ Termine per l’esecuzione
 
 1 Il termine per l’esecuzione dei provvedimenti intesi a procurare occasioni di lavoro
 
-è fissato dal Dipartimento in caso di liberazione generale e dal Seco in caso di liberazione per singole imprese. Inoltre, in caso di liberazione generale, il Dipartimento
-può fissare un termine per l’assegnazione delle ordinazioni a terzi.
-2 Su domanda motivata, il Seco può prorogare questi termini per una singola impre-
+è fissato dal DEFR in caso di liberazione generale e dalla SECO in caso di liberazione per singole imprese. Inoltre, in caso di liberazione generale, il DEFR può fissare
+un termine per l’assegnazione delle ordinazioni a terzi.
+2 Su domanda motivata, la SECO può prorogare questi termini per una singola
 
-sa.
+impresa.
 Art. 9
 
 Prova dell’utilizzazione
@@ -189,22 +190,12 @@ intesi a procurare occasioni di lavoro, l’impresa deve comprovare che ha utili
 l’intero importo dei fondi di riserva per un’esecuzione regolare dei provvedimenti.7
 2 La prova deve segnatamente contenere le seguenti indicazioni:
 
-a.
-
 6
 7
 
+a.
+
 la conferma che i termini (art. 8) sono stati rispettati;
-
-Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2004 (RU 2004 3435).
-Nuovo testo giusta il n. I dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6479).
-
-3
-
-823.331
-
-Mercato del lavoro e occasioni di lavoro
 
 b.
 
@@ -212,7 +203,16 @@ la specificazione dei costi per le ordinazioni a terzi nonché dei costi per i
 provvedimenti intesi a procurare occasioni di lavoro eseguiti dall’impresa
 stessa;
 
+Introdotto dal n. I dell’O del 23 giu. 2004, in vigore dal 1° gen. 2004 (RU 2004 3435).
+Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6479).
+
+3
+
+823.331
 c.
+
+Mercato del lavoro e occasioni di lavoro
 
 l’estratto-conto dell’Amministrazione federale delle finanze o della banca.
 
@@ -273,9 +273,9 @@ la ripartizione dell’utile imponibile.
 
 4
 
-Abrogato dal n. I dell'O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6479).
+Abrogato dal n. I dell’O del 12 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6479).
 
-Riserve di crisi beneficianti di sgravi fiscali – O
+Riserve di crisi beneficianti di sgravi fiscali. O
 
 823.331
 
@@ -283,11 +283,11 @@ Sezione 4: Obbligo di annunciare
 (art. 18 LCRC)
 
 Art. 13
-L’impresa deve annunciare nel termine di un mese al Seco i cambiamenti di nome,
-forma giuridica, sede e scopo nonché d’appartenenza a una branca.
+L’impresa deve annunciare nel termine di un mese alla SECO i cambiamenti di
+nome, forma giuridica, sede e scopo nonché d’appartenenza a una branca.
 
-Sezione 5:9 ...
-Art. 14 e 15
+Sezione 5: ...
+Art. 14 e 159
 
 Sezione 6: Disposizioni finali
 Art. 16
@@ -295,17 +295,7 @@ Art. 16
 Modificazione dell’ordinanza sulle riserve di crisi
 (art. 26 LCRC)
 
-L’ordinanza dell’11 marzo 195210 sulle riserve di crisi è modificata come segue:
-Art. 1, 2 e 6–8
-Abrogati
-Art. 9
-...
-Art. 13
-Abrogato
-Art. 14
-...
-Art. 18 e 19
-Abrogati
+...10
 Art. 16a11
 
 Ultima liberazione generale delle riserve di crisi
@@ -313,29 +303,30 @@ Ultima liberazione generale delle riserve di crisi
 1 Le riserve di crisi dell’economia privata sono liberate l’ultima volta in tutta la
 
 Svizzera e per tutti i rami economici onde consentire il finanziamento di provvedimenti intesi a procurare occasioni di lavoro.
-9
-10
-11
-
-Abrogata dal. n. 16 dell’all. n. 3 dell’O del 3 feb. 1993 concernente l’organizzazione e la
-procedura delle commissioni federali di ricorso e di arbitrato (RS 173.31).
-RS 823.321. Le modificazioni qui appresso sono inserite nell’O menzionata.
-Introdotto dal n. I dell'O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6479).
-
-5
-
-823.331
-
-Mercato del lavoro e occasioni di lavoro
-
 2 L’intero importo delle riserve è da destinare al finanziamento di provvedimenti
 
 intesi a procurare occasioni di lavoro.
-
 Art. 17
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1988.
 
+9
+
+10
+11
+
+Abrogati dal. n. 16 dell’all. n. 3 dell’O del 3 feb. 1993 concernente l’organizzazione e la
+procedura delle commissioni federali di ricorso e di arbitrato, con effetto dal 1° mar. 1993
+(RU 1993 879).
+Le mod. possono essere consultate alla RU 1988 1428.
+Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6479).
+
+5
+
+823.331
+
 6
+
+Mercato del lavoro e occasioni di lavoro
