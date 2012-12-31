@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "951.11"
 title: "Reglement über den Tourismus"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/24995/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/24997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5564"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Reglement
 vom 21. Februar 2006
 
 über den Tourismus (TR)
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 13. Oktober 2005 über den Tourismus (TG);
 auf Antrag der Volkswirtschaftsdirektion,
@@ -23,8 +22,9 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Offizielle Tourismusträger: Zusammenarbeit (Art. 5 Abs. 1 TG)
-1
+
 Die
 institutionelle
 externe
@@ -36,12 +36,16 @@ der Freiburger Tourismusverband (der FTV) gibt dazu eine Stellungnahme
 ab.
 2 Für die gelegentliche Zusammenarbeit mit externen Trägern gilt diese
 Bedingung nicht.
+1
+
 Art. 2
 
 Offizielle Grenzen der Tourismusregionen
 (Art. 5 Abs. 2 und 8 Bst. d TG)
 1 Die regionale Tourismusorganisation oder gegebenenfalls die lokale
-Tourismusorganisation des betroffenen kantonalen touristischen
+Tourismusorganisation des
+betroffenen kantonalen
+touristischen
 Entwicklungsschwerpunkts unterbreitet den Entwurf über die Grenzen ihrer
 Region dem FTV zur Genehmigung.
 2 Dem Genehmigungsgesuch wird eine Karte der Region beigelegt, auf der
@@ -65,7 +69,9 @@ Amtsblatt veröffentlicht.
 Offizielle Tourismusträger
 1. Im Allgemeinen
 Art. 3
+
 Externe Aufträge (Art. 6 Abs. 3 TG)
+
 Die regionalen und lokalen Tourismusorganisationen informieren den
 FTV über die externen Aufträge, die sie ausführen.
 2 Die lokale Tourismusorganisation kann nur dann mit den üblichen
@@ -91,13 +97,12 @@ des folgenden Jahres vorgelegt.
 Direktion spätestens am 31. August vorgelegt.
 Art. 6
 Dienstleistungen des FTV gegenüber Dritten (Art. 8 TG)
-Für Dienstleistungen, die der FTV im Rahmen seiner gesetzlichen
+1 Für Dienstleistungen, die der FTV im Rahmen seiner gesetzlichen
 Befugnisse gegenüber Dritten erbringt, werden Gebühren erhoben und die
 Kosten in Rechnung gestellt.
 2 Den offiziellen Tourismusträgern werden nur für amtliche Handlungen
 und Leistungen im Zusammenhang mit der dezentralen Erhebung der
 Aufenthaltstaxe Gebühren und Auslagen in Rechnung gestellt.
-1
 
 2
 
@@ -107,7 +112,9 @@ Tourismus – R
 
 3. Regionale Tourismusorganisationen
 Art. 7
+
 Stellung (Art. 10 und 11 TG)
+
 Mitglieder der regionalen Tourismusorganisation (die regionale
 Organisation)
 können
@@ -189,8 +196,11 @@ h) bestimmen, dass die Jahresrechnung auf den 31. Dezember
 abgeschlossen wird;
 i) bestimmen, dass die Generalversammlung zum Geschäftsabschluss des
 Vorjahres bis spätestens am 30. Juni durchgeführt wird.
-2 Die Bestimmungen des Schweizerischen Zivilgesetzbuchs über die
+Die Bestimmungen des Schweizerischen Zivilgesetzbuchs über die
 Vereine bleiben vorbehalten.
+
+2
+
 Art. 12
 
 Rechenschaftsbericht der regionalen Organisationen
@@ -215,12 +225,10 @@ Tourismus – R
 2 Der FTV legt fest, zu welchem Zeitpunkt ihm diese Unterlagen vorgelegt
 
 werden müssen.
+
 Art. 13
-
 Entzug der Anerkennung (Art. 14 TG)
-
 1 Erfüllt eine regionale Organisation die gesetzlichen Anforderungen nicht
-
 mehr, so setzt ihr der FTV in Form einer Verwarnung eine angemessene
 Frist, innerhalb der die Organisation sich den Vorschriften anpassen muss.
 Die betroffenen Oberämter werden darüber informiert.
@@ -240,11 +248,8 @@ Tätigkeit auf nicht benachbarte Gemeinden ausdehnen, so müssen die
 zwischen ihnen bestehenden wirtschaftlichen Beziehungen ausreichend
 gefestigt sein.
 Art. 15
-
 Minimale touristische Aktivitäten (Art. 17 Abs. 1 Bst. a TG)
-
 1 Die lokalen Organisationen können sich um eine offizielle Anerkennung
-
 bemühen, wenn sie zwei der folgenden Bedingungen erfüllen:
 a) Sie verzeichnen im Jahresdurchschnitt mindestens 10’000 Logiernächte
 in der Hotellerie oder kommerziellen Parahotellerie.
@@ -293,16 +298,14 @@ und des Reglements erfüllt sind.
 2 Der FTV teilt seinen Entscheid der lokalen Organisation, der Direktion
 und den betroffenen Oberämtern und Gemeinden mit.
 Art. 18
-
 Erneuerung der Anerkennung (Art. 18 TG)
-
-1
-
 Der FTV nimmt das Verfahren zur Überprüfung der offiziellen
 Anerkennung der lokalen Organisationen spätestens zu Beginn des letzten
 Jahres auf, in dem die laufende Anerkennung noch gültig ist.
 2 Er teilt seinen Entscheid spätestens am 30. Juni des letzten
 Gültigkeitsjahres mit.
+1
+
 Art. 19
 Tourismusinformation (Art. 20 TG)
 Jede lokale Organisation bezeichnet eine Person, die für die
@@ -333,8 +336,11 @@ Rechnungslegung (Art. 21 TG)
 1 Die Jahresrechnung der lokalen Organisationen ist entsprechend dem
 Kontenplan des FTV darzustellen.
 2 Die Jahresrechnung ist dem FTV jeweils bis zum 30. Juni zuzustellen.
+
 Art. 22
+
 Information der regionalen Organisation (Art. 21 TG)
+
 Die lokalen Organisationen informieren die regionale Organisation:
 a) bis zum 30. Juni über ihren Jahresbericht;
 b) bis zum 31. Oktober über ihr Tätigkeitsprogramm für das folgende
@@ -367,7 +373,9 @@ Tourismus – R
 3. KAPITEL
 Fonds für koordiniertes Tourismusmarketing
 Art. 24
+
 Auszahlung des Kantonsbeitrags (Art. 24 TG)
+
 Der Kanton überweist dem FTV seinen jährlichen Beitrag an den Fonds für
 koordiniertes Tourismusmarketing (der Marketingfonds) im Laufe des
 ersten Quartals des Jahres.
@@ -387,9 +395,7 @@ gehen.
 Art. 26
 
 Anmeldeverfahren und Fristen (Art. 25 TG)
-
-1 Für Gesuche um Aufnahme von Projekten in das Jahresprogramm für
-
+um Aufnahme von Projekten in das Jahresprogramm für
 koordiniertes Marketing sind die Formulare zu verwenden, die beim FTV
 erhältlich sind; Projekte für das folgende Geschäftsjahr sind bis spätestens
 am 30. Mai des laufenden Jahres beim FTV einzureichen.
@@ -404,6 +410,8 @@ FTV spätestens am 15. Juli genehmigt.
 regionalen Organisationen nachträglich Ergänzungs- oder Ersatzprojekte
 anmelden; in diesem Fall legt der FTV die Verfahrensfristen fest und
 entscheidet sinngemäss nach dem üblichen Verfahren.
+1 Für Gesuche
+
 Art. 27
 
 Beiträge des Marketingfonds (Art. 25 TG)
@@ -430,9 +438,7 @@ begrenzt, die ohne Partnerschaft durchgeführt werden. Die Restzahlung
 wird gegebenenfalls nach Beendigung des Projekts gestützt auf eine
 Endabrechnung und die entsprechenden Belege ausgezahlt.
 Art. 28
-
 Mindestbeitrag (Art. 25 TG)
-
 Falls die Gesamtplanung die finanziellen Mittel des Fonds übersteigt, hat
 jede regionale Tourismusorganisation Anspruch auf einen Mindestbeitrag
 von 10 % der jährlich verfügbaren Fondsmittel.
@@ -447,9 +453,7 @@ Marketingprogramms;
 b) der Restbetrag gemäss den Zahlungsfristen, die für die berücksichtigten
 Projekte gelten.
 Art. 30
-
 Zuteilung der übrigen Mittel Ende Jahr (Art. 25 TG)
-
 50 % der jeweils am 31. Dezember verfügbaren Mittel des Marketingfonds
 können dem FTV zugewiesen werden, der diese für allgemeine kantonale
 Werbe- und Marketingaktionen verwendet. Der Rest bleibt im Fonds.
@@ -464,7 +468,6 @@ Regionale Aufenthaltstaxe (Art. 27 TG)
 
 richten die lokalen Tourismusorganisationen der kantonalen touristischen
 Entwicklungsschwerpunkte oder die regionalen Tourismusorganisationen,
-
 9
 
 Tourismus – R
@@ -482,14 +485,12 @@ Aufenthaltstaxe beantragen.
 Kraft gesetzt werden.
 Art. 32
 Erhöhung der lokalen Aufenthaltstaxen (Art. 79 Abs. 2 TG)
-Ein Antrag auf Erhöhung der lokalen Aufenthaltstaxen infolge der
+1 Ein Antrag auf Erhöhung der lokalen Aufenthaltstaxen infolge der
 Einführung einer regionalen Taxe muss zusammen mit den erforderlichen
 Belegen schriftlich an den FTV gerichtet werden.
 2 Die Stellungnahme des FTV zuhanden des Staatsrats berücksichtigt
 insbesondere die Mittel und Ressourcen der Antrag stellenden Organisation
 und die zu finanzierenden Aufgaben.
-1
-
 Art. 33
 
 Kontrolle über die Verwendung der Aufenthaltstaxe
@@ -522,14 +523,11 @@ der Gast nicht selbst zu sorgen hat.
 
 Tourismus – R
 
-Art. 36
-
 951.11
 
+Art. 36
 c) Zweitwohnung (Art. 30 Bst. b TG)
-
 1 Einer Zweitwohnung gleichgestellt ist jede feste oder bewegliche Baute
-
 oder Einrichtung, die für die Beherbergung bestimmt und deutlich auf
 Dauer eingerichtet ist.
 2 Für die Beurteilung werden insbesondere die folgenden Kriterien
@@ -538,9 +536,7 @@ a) äussere Gestaltung wie Einfriedungen, Lattenzäune, Hecken,
 Bepflanzungen, Plattenabdeckungen, Terrassen usw.;
 b) zur Grundeinrichtung hinzugefügte Elemente und Installationen.
 Art. 37
-
 d) Bewohnbares Schiff (Art. 30 Bst. b TG)
-
 Als bewohnbares Schiff gilt jedes Boot mit Kojen für mindestens zwei
 Personen.
 Art. 38
@@ -553,9 +549,7 @@ sind.
 2 Als Betriebe mit sozialem Charakter für Behinderte gelten die von der
 Direktion für Gesundheit und Soziales anerkannten Institutionen.
 Art. 39
-
 f) Nahe stehende Familienmitglieder (Art. 37 Abs. 2 TG)
-
 Als nahe stehende Familienmitglieder gelten die Ehegattin oder der
 Ehegatte sowie die Verwandten in auf- und absteigender Linie und deren
 Ehegatten. Eingetragene Partnerinnen und Partner sind Ehegatten
@@ -587,8 +581,11 @@ a) Eigentumsübergang (Art. 37 Abs. 1 Bst. a und d TG)
 laufende Jahr bereits beglichenen finanziellen Verpflichtungen auf die
 Käuferin oder den Käufer über.
 2 Das Datum der Urkunde für den Eigentumsübergang ist ausschlaggebend.
-3 Der Eigentumsübergang einer mobilen Zweitwohnung oder eines
+
+Der Eigentumsübergang einer mobilen Zweitwohnung oder eines
 bewohnbaren Schiffes wird sinngemäss behandelt.
+3
+
 Art. 42
 
 b) Zwei Zweitwohnungen (Art. 37 Abs. 1 TG)
@@ -606,18 +603,12 @@ Der Tarif der Aufenthaltstaxen wird regelmässig in den Grenzen der Artikel
 35 und 36 des Gesetzes an die Lebenshaltungskosten angepasst. Der
 Indexstand vom 1. Januar 2006 gilt als Basis.
 Art. 44
-
 Klassifikation der lokalen Organisationen (Art. 34 Abs. 2 TG)
-
 Die Klassifikation der lokalen Organisationen enthält Angaben über die
 betroffenen Gemeinden.
 Art. 45
-
 Anpassung des Tarifs an die Leistungen (Art. 34 Abs. 2 TG)
-
-1
-
-Jedes Gesuch um Anpassung des Tarifs der Aufenthaltstaxe aufgrund
+1 Jedes Gesuch um Anpassung des Tarifs der Aufenthaltstaxe aufgrund
 eines Leistungsausbaus ist schriftlich an den FTV zu richten. Dem Gesuch
 sind die erforderlichen Belege beizulegen.
 2 Der FTV prüft das Gesuch und unterbreitet es danach dem Staatsrat
@@ -660,18 +651,15 @@ a) 15 Rappen pro Person bei einer täglichen Abrechnung;
 b) 30 Rappen pro Person bei einer monatlichen Abrechnung gemäss
 Artikel 36 des Gesetzes.
 Art. 48
-
 Monatliche Aufenthaltstaxe (Art. 36 TG)
-
-1
-
-Von Studierenden, die im Sinne von Artikel 36 des Gesetzes eine
+1 Von Studierenden, die im Sinne von Artikel 36 des Gesetzes eine
 Aufenthaltstaxe schulden und die eine Ausbildungsstätte ohne
 Beherbergungsleistung besuchen, wird die Aufenthaltstaxe vom
 betreffenden Institut einkassiert.
 2 Eine pauschale Aufenthaltstaxe kann erhoben werden, wenn dies aus
 Gründen einer administrativen Vereinfachung gerechtfertigt ist.
-3 Gegebenenfalls werden die Modalitäten für das Inkasso des
+3 Gegebenenfalls
+werden die Modalitäten für das Inkasso des
 Pauschalbetrags in einem Vertrag zwischen dem Institut, den betroffenen
 lokalen und regionalen Organisationen und dem FTV festgelegt; der
 Vertrag muss von der Direktion genehmigt werden.
@@ -688,11 +676,12 @@ Tourismus – R
 
 951.11
 
-5
-
 Personen, die die Aufenthaltstaxe in einer Ausbildungsstätte bezahlen
 müssen, sind von der Bezahlung jeglicher Taxe an ihrem Aufenthaltsort
 befreit.
+
+5
+
 Art. 49
 
 Pauschaltaxe (Art. 37 und 38 TG)
@@ -700,9 +689,11 @@ Pauschaltaxe (Art. 37 und 38 TG)
 1 Der Pauschalbetrag nach Artikel 37 und 38 des Gesetzes wird für das
 
 laufende Jahr ab dem 1. März fällig.
+
 2 Unter Vorbehalt von Artikel 41 dieses Reglements kann er nicht aufgeteilt
 
 werden.
+
 3. Erhebung und Inkasso der Taxe
 Art. 50
 
@@ -742,12 +733,8 @@ Aufenthaltstaxe vorlegen. Das Erhebungsorgan verteilt den Tarif.
 Tourismus – R
 
 Art. 53
-
 Für die Erhebung zuständige Organe (Art. 39 Abs. 1 TG)
-
-1
-
-Falls nicht die Zentralkasse mit der Erhebung der Aufenthaltstaxe
+1 Falls nicht die Zentralkasse mit der Erhebung der Aufenthaltstaxe
 beauftragt wird, kassiert jede lokale Organisation die kantonalen,
 regionalen und lokalen Aufenthaltstaxen in ihrem Tätigkeitsgebiet ein.
 2 Die Zentralkasse kassiert die kantonalen und regionalen Aufenthaltstaxen
@@ -778,17 +765,18 @@ Artikel 40 Abs. 4 des Gesetzes und 59 des Reglements bleiben vorbehalten.
 wichtigsten gesetzlichen und reglementarischen Bestimmungen über die
 Aufenthaltstaxen aufgeführt.
 3 Ab Erhalt der Rechnung gilt folgende Zahlungsfrist:
+
 a) 15 Tage bei Aufenthaltstaxen, die pro Übernachtung erhoben werden;
 b) 30 Tage bei pauschal erhobenen Aufenthaltstaxen.
 4 Die Rechnung gilt als Erhebungsanzeige im Sinne von Artikel 42 des
 Gesetzes.
 Art. 56
-1
 
 b) Fristen für die Überweisung der Taxen (Art. 39 Abs. 2 TG)
 
 Die Fristen für die Überweisung der
 Erhebungsorganen zustehen, lauten wie folgt:
+1
 
 Taxen,
 
@@ -811,6 +799,7 @@ b) der 1. April für den Versand der nach Kategorien geordneten Listen der
 Schuldner, die einen Pauschalbetrag bezahlen müssen;
 c) der 15. Juni für die Zahlung der Pauschaltaxen.
 2 Für die lokalen Tourismusorganisationen gelten ferner folgende Fristen:
+
 a) der 30. des Folgemonats für den Versand einer Kopie der
 Überweisungsanzeige der regionalen Aufenthaltstaxe an die
 Zentralkasse;
@@ -819,13 +808,12 @@ Anwendung der Artikel 40 und 42 dieses Reglements erlassen wurden,
 und der erforderlichen Belege an die Zentralkasse.
 Art. 57
 c) Zusammenarbeit der Behörden (Art. 39 Abs. 1 TG)
-Das Erhebungsorgan kann bei der betreffenden Gemeindebehörde die
+1 Das Erhebungsorgan kann bei der betreffenden Gemeindebehörde die
 Liste der Eigentümerinnen und Eigentümer der auf dem Gemeindegebiet
 gelegenen Zweitwohnungen verlangen.
 2 Es kann auch von allen öffentlichen Diensten, die ihm helfen könnten,
 alle nützlichen Auskünfte verlangen.
 3 Der Artikel 32 des Gesetzes bleibt vorbehalten.
-1
 
 Art. 58
 
@@ -846,28 +834,26 @@ Pauschaltaxen;
 b) 5 % des Betrags der Taxen pro Übernachtung, der gemäss der
 monatlichen Abrechnung oder der Einschätzung von Amtes wegen
 geschuldet wird.
-
 16
 
 Tourismus – R
 
 951.11
 
-2
-
 Die Verzugsgebühr beträgt jedoch mindestens 10 Franken für jede
 unbezahlte Rechnung.
+
+2
+
 Art. 60
-
 b) Mahnung (Art. 41 TG)
-
-1
-
 Wird die Statistik beziehungsweise die Liste nach Artikel 50 des
 Reglements nicht innerhalb der gesetzten Frist geliefert, so gewährt das
 Erhebungsorgan eine neue Frist von zehn Tagen.
 2 Bleibt diese Mahnung erfolglos, so wird eine Einschätzung von Amtes
 wegen vorgenommen.
+1
+
 Art. 61
 
 c) Einschätzung von Amtes wegen (Art. 41 TG)
@@ -876,7 +862,6 @@ c) Einschätzung von Amtes wegen (Art. 41 TG)
 
 auf der Einschätzungsverfügung aufgeführt.
 2 Auf dieser Verfügung werden die Rechtsmittelbelehrung mit Angaben
-
 über Beschwerdefrist und -modalitäten für den Schuldner sowie die
 wichtigsten gesetzlichen und reglementarischen Bestimmungen über die
 Aufenthaltstaxen aufgeführt.
@@ -911,12 +896,10 @@ aus der Taxe und ihre Verwendung an den FTV.
 
 Tourismus – R
 
-Art. 66
-
 951.11
 
+Art. 66
 Gemeindereglement (Art. 46 TG)
-
 Das Gemeindereglement über die Tourismustaxe wird gemäss der
 Gesetzgebung über die Gemeinden ausgearbeitet.
 6. KAPITEL
@@ -945,16 +928,13 @@ Direktion.
 4 Die Betriebsausgaben des Ausschusses gehen zu Lasten des Fonds.
 5 Die Finanzverwaltung ist für die Verwaltung der Finanzen und die
 Buchführung des Fonds verantwortlich.
+
 Art. 69
-
 Ausstand (Art. 49 TG)
-
 Die Mitglieder des Ausschusses müssen in den Fällen, die im Gesetz über
 die Verwaltungsrechtspflege vorgesehen sind, in den Ausstand treten.
 Art. 70
-
 Allgemeine Bedingungen für die Hilfe (Art. 50 Abs. 3 TG)
-
 Der Ausschuss kann die Gewährung von Hilfe davon abhängig machen,
 dass:
 a) Garantien geleistet werden;
@@ -970,11 +950,8 @@ Tourismus – R
 c) in den leitenden Organen des Empfängers eine Vertreterin oder ein
 Vertreter des Staates zugelassen wird.
 Art. 71
-
 Gesuchsverfahren (Art. 50 Abs. 3 TG)
-
 1 Die Gesuche um Finanzhilfe werden mit den Formularen und Fragebögen
-
 gestellt, die im Sekretariat des Fonds aufliegen. Die Gesuche werden dem
 Fonds zusammen mit allen zusätzlich verlangten Unterlagen und
 Bestätigungen eingereicht; der Ausschuss kann ausserdem verlangen, dass
@@ -1013,12 +990,10 @@ einem entsprechend festgelegten Datum gewährt.
 
 Tourismus – R
 
-Art. 73
-
 951.11
 
+Art. 73
 Referenzbetrag (Art. 52 TG)
-
 Betrifft ein an den Fonds gerichtetes Gesuch um Hilfe ein Vorhaben, von
 dem nur ein Teil touristischen Charakter hat, so berücksichtigt der
 Ausschuss nur die diesbezüglichen Investitionen.
@@ -1046,17 +1021,20 @@ Gemeinde mit einem Betrag, der mindestens 25 % des vom Fonds
 gewährten Betrags entspricht.
 3 Betrifft die Anlage mehrere Gemeinden, so erhöht sich der Satz nach
 Absatz 2 auf mindestens 35 %. In diesem Fall wird der Beitrag der
-einzelnen Gemeinden von der zuständigen regionalen Instanz festgelegt;
-gibt es keine derartige Instanz, so wird der Beitrag nach dem
-Finanzkostenindex berechnet. Es gelten die Kriterien, die zum Zeitpunkt
-der Gesuchseinreichung in Kraft sind. Der Beitrag der Gemeinde, auf deren
+einzelnen Gemeinden von der zuständigen regionalen Instanz gemäss ihren
+Statuten festgelegt. Es gelten die Kriterien, die zum Zeitpunkt der
+Gesuchseinreichung in Kraft sind. Der Beitrag der Gemeinde, auf deren
 Gebiet sich die Anlage befindet, wird mindestens verdoppelt.
 Art. 76
+
 Referenzdatum (Art. 55 Abs. 3 TG)
+
 Die Wartefrist von fünfzehn Jahren beginnt ab dem Tag der vollständigen
 Auszahlung der gewährten Hilfe zu laufen.
 Art. 77
+
 Weitere Voraussetzungen (Art. 55 Abs. 4 TG)
+
 Die ausserordentliche Hilfe gemäss Artikel 54 ff. des Gesetzes kann
 insbesondere dann gewährt werden, wenn eine Anlage aufgrund von
 technischen Anforderungen einer zuständigen Behörde finanziell nicht
@@ -1066,35 +1044,33 @@ mehr überleben kann.
 
 Tourismus – R
 
-Art. 78
-
 951.11
 
+Art. 78
 Rückzahlung einer ausserordentlichen Hilfe (Art. 56 TG)
-
 Die Rückzahlung einer ausserordentlichen Hilfe kann verlangt werden,
 wenn die finanzierte Anlage verkauft oder umgenutzt wird.
 Art. 79
-
 Minimaler Pachtvertrag (Art. 57 TG)
-
 Der mit der Betreiberin oder dem Betreiber abgeschlossene Pachtvertrag
 sieht eine minimale Jahrespacht vor, deren Höhe anhand des Umsatzes
 berechnet wird, der mit der Anlage erwirtschaftet wird.
 7. KAPITEL
 Die offiziellen Freizeitwegnetze
 Art. 80
+
 Einteilung der Wegnetze (Art. 59 Abs. 1 Bst. a TG)
+
 1 Der FTV stellt zuhanden der Direktion die Konzepte und Vorschläge zur
+
 Einteilung der anerkannten offiziellen Freizeitwegnetze auf.
 2 Die Gemeinden, die lokalen Tourismusorganisationen und die gemäss
 Artikel 87 dieses Reglements anerkannten privaten Fachorganisationen
 werden angehört.
 3 Die Entscheide über die Einteilung werden im Amtsblatt veröffentlicht.
+
 Art. 81
-
 Schutz der Wegnetze (Art. 59 Abs. 1 Bst. a TG)
-
 Die Dienststellen des Kantons, die gemäss Artikel 67 des Gesetzes für die
 Planung zuständig sind, ergreifen geeignete administrative Massnahmen,
 um die offiziellen Freizeitwegnetze zu schützen. Sie sorgen gegebenenfalls
@@ -1109,13 +1085,12 @@ Art. 83
 
 Periodische Nachführung (Art. 59 Abs. 3 TG)
 
-1
-
 Die Direktion veranlasst die periodische Nachführung des gesetzlich
 vorgeschriebenen Verzeichnisses und definiert, erteilt und finanziert die
 nötigen Aufträge.
 2 Die Raumplanungs-, Umwelt- und Baudirektion sorgt dafür, dass die
 Pläne entsprechend angepasst werden.
+1
 
 21
 
@@ -1132,11 +1107,8 @@ betroffenen öffentlichen Körperschaften über Mängel am Unterhalt der
 Wege oder der Bauwerke, die sie bei der Markierung und bei der
 touristischen Nutzung feststellen. Der FTV wird darüber informiert.
 Art. 85
-
 Zugangsbeschränkungen (Art. 60 Abs. 2 TG)
-
 1 Falls die Nutzung im Rahmen unterschiedlicher Freizeitbeschäftigungen
-
 auf bestimmten Netzabschnitten mit Risiken für die verschiedenen
 Nutzerinnen und Nutzer verbunden sind, können die Gemeinden und
 lokalen Tourismusorganisationen Zugangsbeschränkungen beantragen. Die
@@ -1163,12 +1135,8 @@ die Bergwanderwege.
 mindestens einmal in fünf Jahren einer Mehrjahresbilanz; diese Berichte
 werden der Direktion zur Kenntnis gebracht.
 Art. 88
-
 Wegnetze (Art. 65 TG)
-
-1
-
-Strecken, die reinen Sportzwecken dienen, gehören nicht zu den
+1 Strecken, die reinen Sportzwecken dienen, gehören nicht zu den
 offiziellen Freizeitwegnetzen.
 2 Die Genehmigung eines neuen Freizeitwegnetzes oder Netzabschnitts
 durch die Direktion wird im Amtsblatt veröffentlicht.
@@ -1177,14 +1145,11 @@ durch die Direktion wird im Amtsblatt veröffentlicht.
 
 Tourismus – R
 
-Art. 89
-
 951.11
 
+Art. 89
 Markierungsmaterial (Art. 69 TG)
-
 1 Das Markierungsmaterial umfasst die Wegweiser und ihre Träger gemäss
-
 den geltenden offiziellen Normen des Bundes; alle übrigen technischen
 Ausrüstungen wie Kabel, Handläufe oder Leitern sind ausgenommen.
 2 Der FTV sorgt für die Entfernung nicht konformer Markierungen; die
@@ -1198,12 +1163,14 @@ Gebiet der Tourismusregionen (Art. 5 Abs. 2 und 8 Bst. d TG)
 1 Die Vorschläge über die Grenzen der Tourismusregionen werden dem
 
 FTV spätestens 3 Monate nach Inkrafttreten dieses Reglements unterbreitet.
+
 2 Der FTV entscheidet innerhalb einer Frist von 2 Monaten.
-3
 
 Falls kein Vorschlag innerhalb der unter Absatz 1 festgelegten Frist
 eingereicht wird, definiert der FTV das Gebiet der betroffenen Regionen
 selbst. Dieser Entscheid kann während 3 Jahren nicht geändert werden.
+3
+
 Art. 91
 
 Neue offizielle Anerkennung
@@ -1223,25 +1190,22 @@ Art. 92
 
 b) Lokale Tourismusorganisationen (Art. 17, 18 und 77 TG)
 
-1
-
 Ein bestehender Verkehrsverein, der keine Anerkennung nach neuem
 Recht beantragt oder erhält, verliert seinen Status als offizieller
 Tourismusträger.
 2 In diesem Fall ist der Verein nicht mehr zur Erhebung der lokalen
 Aufenthaltstaxe berechtigt und kann sich auch nicht mehr an den
 Aktivitäten der regionalen Organisation beteiligen.
+1
 
 23
 
 Tourismus – R
 
-Art. 93
-
 951.11
 
+Art. 93
 Periodisch nachgeführte Verzeichnisse (Art. 59 Abs. 3 TG)
-
 Nach Inkrafttreten des Gesetzes müssen die verlangten Verzeichnisse innert
 folgender Frist aufgestellt werden:
 a) innerhalb von 2 Jahren für die Wanderwegnetze;

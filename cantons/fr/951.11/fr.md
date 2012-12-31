@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "951.11"
 title: "Reglement über den Tourismus"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/24995/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/24997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5564"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Règlement
 du 21 février 2006
 
 sur le tourisme (RT)
-
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 13 octobre 2005 sur le tourisme (LT) ;
 Sur la proposition de la Direction de l’économie et de l’emploi,
@@ -23,8 +22,11 @@ Arrête :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Organismes touristiques : collaborations (art. 5 al. 1 LT)
+
 1 Les collaborations externes de caractère institutionnel sont soumises à
+
 l’approbation de la Direction de l’économie et de l’emploi (ci-après : la
 Direction) ; l’Union fribourgeoise du tourisme (ci-après : l’UFT) donne son
 préavis.
@@ -55,8 +57,11 @@ CHAPITRE 2
 Organismes touristiques officiels
 1. En général
 Art. 3
+
 Mandats externes (art. 6 al. 3 LT)
+
 1 Les organisations touristiques régionales et les sociétés de développement
+
 portent à la connaissance de l’UFT les mandats externes qu’elles assument.
 2 Les tâches usuelles des collectivités publiques ne peuvent faire l’objet
 d’un mandat à une société de développement que si elles sont en rapport
@@ -64,7 +69,9 @@ direct avec les activités de celle-ci et pour autant seulement que l’ensemble
 des coûts et charges y afférant sont dûment assumés par le mandant.
 2. L’Union fribourgeoise du tourisme (UFT)
 Art. 4
+
 Représentation de l’Etat (art. 7 LT)
+
 L’Etat est représenté au sein des instances dirigeantes de l’UFT par le
 conseiller d’Etat-Directeur ou la conseillère d’Etat-Directrice en charge du
 tourisme.
@@ -75,18 +82,12 @@ Programme et rapport d’activité, budgets et comptes (art. 7 LT)
 1 Le rapport d’activité et les comptes de l’UFT sont arrêtés au 31 décembre
 
 et remis à la Direction au plus tard le 30 juin de l’année suivante.
-Le programme d’activité et le budget de l’UFT sont adressés à la
+2 Le programme d’activité et le budget de l’UFT sont adressés à la
 Direction au plus tard le 31 août.
 
-2
-
 Art. 6
-
 Prestations de l’UFT envers des tiers (art. 8 LT)
-
-1
-
-Les prestations que l’UFT fournit envers des tiers en vertu de ses
+1 Les prestations que l’UFT fournit envers des tiers en vertu de ses
 attributions légales sont soumises à émoluments et facturation des débours.
 2 Les organismes touristiques officiels n’y sont toutefois assujettis que pour
 les actes de caractère officiel et les prestations liées à la perception non
@@ -106,15 +107,11 @@ Tourisme – R
 touristiques, économiques et professionnelles exerçant leur activité dans la
 région.
 Art. 8
-
 Valeurs touristiques représentatives (art. 11 al. 1 let. a LT)
-
 Sont admis comme valeurs touristiques représentatives les éléments de
 l’offre d’une région, essentiels à sa promotion.
 Art. 9
-
 Notion de structures professionnelles (art. 11 al. 1 let. d LT)
-
 Est considérée comme dotée des structures professionnelles appropriées
 l’organisation régionale qui :
 a) s’est assuré les services à plein temps d’un ou d'une responsable
@@ -140,15 +137,14 @@ Art. 11
 Dispositions statutaires obligatoires (art. 11 al. 2 LT)
 Les statuts des organisations régionales doivent contenir les clauses
 suivantes :
+1
+
 a) le périmètre officiel de la région ;
 b) les buts de l’organisation régionale, notamment ceux qui découlent de
 l’article 11 de la loi ;
 c) l’indication, en qualité de membres constituants, des sociétés de
 développement formant l’organisation régionale ;
 d) les conditions d’admission des autres membres ;
-
-1
-
 3
 
 951.11
@@ -183,7 +179,6 @@ Rapport sur l’activité des organisations régionales
 l’UFT leurs programmes et rapport d’activité, leur budget et leurs comptes.
 L’UFT fixe les délais dans lesquels ces documents doivent lui être
 transmis.
-
 2
 
 Art. 13
@@ -258,21 +253,15 @@ Tourisme – R
 g) l’exigence d’une majorité des deux tiers des membres en cas de
 décision de dissolution de la société.
 Art. 17
-
 Formalités de reconnaissance (art. 17 al. 2 LT)
-
 1 Toute société de développement sollicitant une reconnaissance officielle
-
 produit auprès de l’UFT les documents attestant que les exigences de la loi
 et du règlement sont satisfaites.
 2 La décision de l’UFT est communiquée à la société requérante ainsi qu’à
 la Direction et aux préfectures et communes concernées.
 Art. 18
-
 Renouvellement de reconnaissance (art. 18 LT)
-
 1 L’UFT engage la procédure d’examen des reconnaissances officielles des
-
 sociétés de développement au plus tard au début de la dernière année de la
 période de validité de la reconnaissance en cours.
 2 Elle notifie sa décision au plus tard le 30 juin de la dernière année de
@@ -309,9 +298,7 @@ au plan comptable établi par l’UFT.
 Tourisme – R
 
 Art. 22
-
 Information à l’organisation régionale (art. 21 LT)
-
 Les sociétés de développement portent à la connaissance de l’organisation
 touristique régionale :
 a) leur rapport annuel jusqu’au 30 juin ;
@@ -340,15 +327,14 @@ prestations en faveur des hôtes.
 CHAPITRE 3
 Fonds de marketing touristique coordonné
 Art. 24
+
 Versement de la contribution de l’Etat (art. 24 LT)
+
 La contribution annuelle de l’Etat au Fonds de marketing coordonné (ciaprès : le Fonds de marketing) est versée à l’UFT dans le courant du
 premier trimestre de l’année.
 Art. 25
-
 Conditions d’intervention du Fonds de marketing (art. 25 LT)
-
 1 Seuls peuvent faire l’objet d’une contribution du Fonds de marketing les
-
 projets d’actions promotionnelles qui émanent des organisations
 touristiques régionales ou des organismes suppléants et ont été approuvés et
 inscrits aux programmes annuels de marketing coordonné. L’article 29 est
@@ -383,11 +369,8 @@ complémentaires ou de substitution peut être sollicitée ultérieurement par
 les organismes régionaux concernés ; le cas échéant, l’UFT fixe les délais
 de procédure et se détermine par analogie.
 Art. 27
-
 Contributions du Fonds de marketing (art. 25 LT)
-
 1 Pour chaque projet, la contribution du Fonds de marketing est décidée sur
-
 la base du budget des dépenses, augmenté forfaitairement de 30 % pour
 tenir compte des coûts de planification, de préparation et de suivi.
 2 Cette contribution ne peut excéder le montant initialement décidé ; elle est
@@ -399,9 +382,7 @@ hors partenariats ; le cas échéant, le solde de la contribution est versé apr
 exécution du projet considéré, sur la base d’un décompte final accompagné
 des justificatifs exigibles.
 Art. 28
-
 Attributions minimales (art. 25 LT)
-
 En cas de programmation globale ayant pour effet une mise à contribution
 du Fonds de marketing excédant ses disponibilités, chaque organisation
 touristique régionale peut prétendre à une attribution minimale équivalant à
@@ -414,9 +395,7 @@ touristique régionale peut prétendre à une attribution minimale équivalant �
 Tourisme – R
 
 Art. 29
-
 Versements des organismes régionaux (art. 25 LT)
-
 Pour les projets promotionnels réalisés en partenariat, les participations des
 organismes régionaux concernés sont exigibles comme il suit :
 a) 10 % dans les trente jours suivant l’approbation du programme de
@@ -433,8 +412,10 @@ CHAPITRE 4
 Taxes de séjour
 1. Principe et assujettissement
 Art. 31
+
 Taxe régionale (art. 27 LT)
-1 Pour obtenir le droit de percevoir une taxe régionale de séjour, les
+
+Pour obtenir le droit de percevoir une taxe régionale de séjour, les
 sociétés de développement des pôles cantonaux ou les organisations
 touristiques régionales au bénéfice d’un transfert officiel de la charge
 d’information adressent une demande écrite à l’UFT, au plus tard neuf mois
@@ -444,6 +425,8 @@ sociétés de développement de la région concernée, qui disposent à leur tou
 de trente jours pour requérir le relèvement équivalent de leur taxe locale.
 3 Une taxe de séjour nouvelle ou adaptée ne peut entrer en vigueur que le
 1er janvier.
+1
+
 Art. 32
 
 Relèvement de taxes locales de séjour (art. 79 al. 2 LT)
@@ -458,24 +441,18 @@ financer.
 
 9
 
-951.11
-
 Tourisme – R
 
+951.11
+
 Art. 33
-
 Contrôle de l’affectation des taxes (art. 29 LT)
-
 1 L’UFT veille à ce que les taxes régionales et locales de séjour soient
-
 utilisées conformément à l’article 29 de la loi.
-Sont exclues d’un financement par la taxe de séjour les prestations
+2 Sont exclues d’un financement par la taxe de séjour les prestations
 ressortissant à l’activité de marketing touristique et aux tâches ordinaires
 des collectivités publiques ainsi que les animations commerciales ou
 prioritairement destinées à la population locale ou régionale.
-
-2
-
 Art. 34
 
 Définitions
@@ -490,15 +467,15 @@ Il y a notamment service hôtelier lorsque à l’hébergement sont associées
 des prestations complémentaires de restauration ou de service, non assurées
 par l’hôte lui-même.
 Art. 36
-
 c) Résidence secondaire (art. 30 let. b LT)
-
-1
-
 Est assimilé à une résidence secondaire toute habitation ou tout
 équipement destiné à l’hébergement, mobile ou non, installé de manière
 manifestement durable.
+
+1
+
 2 Sont notamment retenus comme critères d’appréciation :
+
 a) les aménagements extérieurs tels que clôtures, palissades, haies,
 plantations, dallages, terrasses, etc. ;
 b) les éléments et installations ajoutés à l’équipement de base.
@@ -522,9 +499,7 @@ sont reconnus par la Direction de la santé et des affaires sociales.
 Tourisme – R
 
 Art. 39
-
 f) Membres proches de la famille (art. 37 al. 2 LT)
-
 Les membres proches de la famille sont le conjoint, les ascendants et
 descendants en ligne directe ainsi que les conjoints de ces derniers. Les
 partenaires enregistrés sont assimilés aux conjoints.
@@ -550,11 +525,11 @@ sens de l’article 30 de la loi est mis au bénéfice des obligations
 préalablement assumées par le vendeur pour l’année courante.
 2 La date de l’acte de transfert de propriété fait référence.
 3 Le transfert de propriété d’une résidence secondaire mobilière ou d’un
+
 bateau habitable est traité par analogie.
+
 Art. 42
-
 b) Double résidence secondaire (art. 37 al. 1 LT)
-
 La personne locataire d’un emplacement portuaire n’est pas assujettie au
 paiement de la taxe de séjour forfaitaire pour bateaux habitables si elle est
 simultanément assujettie au paiement de la taxe forfaitaire comme
@@ -563,7 +538,9 @@ d’une place de camping (art. 37 al. 1 let. a, b et c LT) sise dans le rayon
 d’activité de la même société de développement.
 2. Calcul de la taxe
 Art. 43
+
 Tarif des taxes (art. 34 LT)
+
 Le tarif des taxes de séjour est adapté régulièrement au coût de la vie, dans
 les limites des articles 35 et 36 de la loi. L’indice au 1er janvier 2006
 constitue la référence de base.
@@ -575,17 +552,12 @@ constitue la référence de base.
 Tourisme – R
 
 Art. 44
-
 Classification des sociétés de développement (art. 34 al. 2 LT)
-
 La classification des sociétés de développement mentionne pour chacune
 d’elles les communes concernées.
 Art. 45
-
 Adaptation du tarif selon les prestations (art. 34 al. 2 LT)
-
 1 Toute demande d’adaptation tarifaire en matière de taxe de séjour fondée
-
 sur l’évolution des prestations et services est adressée à l’UFT en la forme
 écrite, accompagnée des justificatifs appropriés.
 2 Après évaluation, l’UFT transmet la demande au Conseil d’Etat,
@@ -629,11 +601,8 @@ de la loi.
 Tourisme – R
 
 Art. 48
-
 Taxe mensuelle (art. 36 LT)
-
 1 La taxe de séjour due par les étudiants et étudiantes qui sont assujettis au
-
 titre de l’article 36 de la loi et qui fréquentent un établissement de
 formation sans prestations d’hébergement est encaissée par l’institut
 concerné.
@@ -674,7 +643,6 @@ fribourgeoise d’encaissement de la taxe de séjour (ci-après : la Centrale),
 ou de tout autre moyen reconnu équivalent.
 3 La liste des débiteurs astreints à une taxe forfaitaire est adressée à
 l’organisme de perception avant le 1er mars.
-
 13
 
 951.11
@@ -738,9 +706,10 @@ Tourisme – R
 a) quinze jours en ce qui concerne les taxes décomptées à la nuitée ;
 b) trente jours en ce qui concerne les taxes forfaitaires.
 4 La facture tient lieu d’avis de perception au sens de l’article 42 de la loi.
+
 Art. 56
 b) Délais de rétrocession des taxes (art. 39 al. 2 LT)
-Les délais de rétrocession des taxes dues à d’autres organismes de
+1 Les délais de rétrocession des taxes dues à d’autres organismes de
 perception sont les suivants :
 a) le 30 du mois suivant la facturation pour le versement des taxes perçues
 et l’envoi des documents suivants : récapitulatif détaillé des nuitées du
@@ -756,24 +725,21 @@ de transfert de la taxe régionale de séjour ;
 b) le 30 juin pour l’envoi à la Centrale des listes récapitulatives des
 décisions prises en application des articles 40 et 42 du présent
 règlement, accompagnées des justificatifs requis.
-1
-
 Art. 57
 
 c) Collaboration des autorités (art. 39 al. 1 LT)
-
-1
 
 L’organisme de perception peut demander à l’autorité communale
 concernée la liste des propriétaires de résidences secondaires sises sur le
 territoire communal.
 2 Il peut également requérir tous les renseignements utiles auprès des
 services publics susceptibles de lui prêter assistance.
+1
+
 3 L’article 32 de la loi est réservé.
+
 Art. 58
-
 d) Droit de contrôle (art. 39 al. 3 LT)
-
 L’organisme de perception peut procéder en tout temps à des contrôles chez
 les prestataires responsables de l’encaissement de la taxe.
 Art. 59
@@ -796,11 +762,8 @@ décomptes mensuels ou des taxations d’office.
 2 Toutefois, la pénalité de retard est au minimum de 10 francs par décompte
 non réglé.
 Art. 60
-
 b) Sommation (art. 41 LT)
-
 1 Si le relevé et/ou la liste prévus à l’article 50 du présent règlement ne sont
-
 pas fournis dans les délais fixés, l’organisme de perception impartit un
 nouveau délai de dix jours.
 2 Si cette sommation demeure infructueuse, il est procédé à la taxation
@@ -809,17 +772,15 @@ Art. 61
 
 c) Taxation d’office (art. 41 LT)
 
-1
-
 Les montants dus à titre d’émoluments, d’intérêts moratoires et de
 pénalités de retard sont mentionnés dans la décision de taxation.
 2 Celle-ci fait mention des délais et modalités de recours à la disposition du
 débiteur ainsi que des principales dispositions légales et réglementaires
 relatives à la taxe de séjour.
+1
+
 Art. 62
-
 d) Frais de procédures (art. 39ss LT)
-
 S’ils ne sont pas récupérés, les frais découlant de procédures d’exécution
 forcée ou judiciaire sont refacturés aux organismes concernés, au prorata
 des prétentions cantonales, régionales et locales en cause.
@@ -846,7 +807,9 @@ Tourisme – R
 CHAPITRE 5
 Taxe de tourisme
 Art. 65
+
 Rapport d’affectation (art. 44 LT)
+
 La société de développement concernée adresse chaque année à l’UFT un
 rapport concernant le produit de la taxe perçue et son affectation.
 Art. 66
@@ -858,7 +821,9 @@ conformément aux dispositions de la législation sur les communes.
 CHAPITRE 6
 Fonds d’équipement touristique
 Art. 67
+
 Versements supplémentaires (art. 48 al. 2 LT)
+
 Le Conseil d’Etat, sur requête du comité de gestion, sollicite les versements
 supplémentaires, au sens de l’article 48 al. 2 de la loi, lorsque l’octroi d’une
 aide appropriée excède les disponibilités du Fonds ou compromet
@@ -878,23 +843,20 @@ par le comité.
 4 Les dépenses de fonctionnement du comité sont à la charge du Fonds.
 5 L’Administration des finances est chargée de la gestion financière et de la
 comptabilité du Fonds.
+
 Art. 69
-
 Récusation (art. 49 LT)
-
 Les membres du comité doivent se récuser dans les cas prévus par le code
 de procédure et de juridiction administrative.
 
 17
 
-951.11
-
 Tourisme – R
 
+951.11
+
 Art. 70
-
 Conditions générales de l’aide (art. 50 al. 3 LT)
-
 Le comité peut lier l’octroi d’une aide aux conditions particulières
 suivantes :
 a) fourniture de garanties ;
@@ -932,7 +894,6 @@ a) l’aide ne peut être prolongée ni renouvelée, même lorsqu’elle n’ép
 pas la durée maximale légalement possible ;
 b) l’aide prend effet à compter de la date de consolidation du crédit de
 construction ou d’une date fixée par analogie.
-
 18
 
 951.11
@@ -940,9 +901,7 @@ construction ou d’une date fixée par analogie.
 Tourisme – R
 
 Art. 73
-
 Investissement de référence (art. 52 LT)
-
 Lorsqu’une demande d’aide au Fonds concerne un objet dont seule une
 partie est de caractère touristique, le comité ne prend en compte que
 l’investissement s’y rapportant.
@@ -957,12 +916,8 @@ incidence importante et durable sur la capacité concurrentielle globale
 de l’offre touristique fribourgeoise ;
 b) et dont l’accès n’est pas soumis à des restrictions particulières.
 Art. 75
-
 Participations régionales et communales (art. 55 al. 2 LT)
-
-1
-
-Les collectivités régionales et communes intéressées sont celles pour
+1 Les collectivités régionales et communes intéressées sont celles pour
 lesquelles l’équipement faisant l’objet de l’aide représente un intérêt
 économique. Peuvent notamment faire référence les programmes de
 développement régional ou les études équivalentes.
@@ -971,20 +926,16 @@ communale est de 25 % au moins par rapport au montant de l’aide accordée
 par le Fonds.
 3 Si l’équipement intéresse plusieurs communes, le taux de l’alinéa 2 est
 porté à 35 % au moins. Dans ce cas, le montant de la participation de
-chaque commune est défini par l’instance régionale concernée ; à défaut, il
-est calculé selon l’indice de capacité financière. Font référence les critères
-en vigueur au moment du dépôt de la demande. La participation de la
-commune où est situé l’équipement est toutefois au moins doublée.
+chaque commune est défini par l’instance régionale concernée,
+conformément à ses statuts. Font référence les critères en vigueur au
+moment du dépôt de la demande. La participation de la commune où est
+situé l’équipement est toutefois au moins doublée.
 Art. 76
-
 Date de référence (art. 55 al. 3 LT)
-
 La période d’attente de quinze ans court dès le jour de la libération
 complète de l’aide accordée.
 Art. 77
-
 Autres conditions préalables (art. 55 al. 4 LT)
-
 L’aide extraordinaire prévue par les articles 54 et suivants de la loi peut
 être accordée notamment lorsqu’un équipement ne peut plus être maintenu
 financièrement en raison d’exigences techniques imposées par une autorité
@@ -1000,26 +951,26 @@ ou de changement d’affectation de l’équipement financé.
 Tourisme – R
 
 Art. 79
-
 Location minimale (art. 57 LT)
-
 Le contrat de location conclu avec l’exploitant prévoit dans tous les cas un
 bail annuel minimal assorti d’une redevance calculée en fonction du chiffre
 d’affaires de l’équipement exploité.
 CHAPITRE 7
 Réseaux de randonnée officiels
 Art. 80
+
 Classification des réseaux (art. 59 al. 1 let. a LT)
+
 1 L’UFT élabore, à l’intention de la Direction, les concepts et propositions
+
 de classification relatifs aux réseaux officiels approuvés.
 2 Les communes, les sociétés de développement ainsi que les organisations
 privées spécialisées reconnues selon l’article 87 du présent règlement sont
 consultées.
 3 Les décisions de classification sont publiées dans la Feuille officielle.
+
 Art. 81
-
 Sauvegarde des réseaux (art. 59 al. 1 let. a LT)
-
 Les services de l’Etat chargés de la planification selon l’article 67 de la loi
 prennent les mesures administratives destinées à assurer la sauvegarde des
 réseaux officiels. Le cas échéant, ils veillent aux remplacements de secteurs
@@ -1036,6 +987,7 @@ Inventaires périodiques (art. 59 al. 3 LT)
 1 La Direction fait procéder aux inventaires périodiques prescrits par la loi ;
 
 elle définit, attribue et finance les mandats requis.
+
 2 La Direction de l’aménagement, de l’environnement et des constructions
 
 veille à la révision subséquente des planifications concernées.
@@ -1055,12 +1007,8 @@ qu’ils constatent. L’UFT est avisée.
 Tourisme – R
 
 Art. 85
-
 Restrictions d’accès (art. 60 al. 2 LT)
-
-1
-
-Lorsque la pratique simultanée de plusieurs types de randonnée sur
+1 Lorsque la pratique simultanée de plusieurs types de randonnée sur
 certains secteurs de réseaux est de nature à engendrer des risques pour les
 divers usagers, les communes et les sociétés de développement peuvent
 proposer des restrictions d’accès ; la Direction se détermine après
@@ -1087,24 +1035,15 @@ pédestres de montagne.
 pluriannuel au moins tous les cinq ans ; ces rapports sont portés à la
 connaissance de la Direction.
 Art. 88
-
 Réseaux (art. 65 LT)
-
 1 Les parcours à vocation et usage sportifs ne font pas partie des réseaux de
-
 randonnée officiels.
-L’approbation par la Direction de nouveaux réseaux ou secteurs de
+2 L’approbation par la Direction de nouveaux réseaux ou secteurs de
 réseaux de randonnée officiels fait l’objet d’une publication dans la Feuille
 officielle.
-
-2
-
 Art. 89
-
 Matériel de balisage (art. 69 LT)
-
 1 Le matériel de balisage comprend les indicateurs et leurs supports, tels
-
 qu'ils sont prescrits et approuvés par les normes fédérales officielles en
 vigueur, à l’exclusion de tous les autres équipements de caractère technique
 tels que câbles, mains courantes ou échelles.
@@ -1120,12 +1059,17 @@ Tourisme – R
 CHAPITRE 8
 Dispositions finales
 Art. 90
+
 Périmètre des régions touristiques (art. 5 al. 2 et 8 let. d LT)
-1 Les propositions relatives au périmètre des régions touristiques sont
+
+Les propositions relatives au périmètre des régions touristiques sont
 transmises à l’UFT au plus tard trois mois après l’entrée en vigueur du
 présent règlement.
+1
+
 2 L’UFT se détermine dans un délai de deux mois.
 3 Faute de proposition dans le délai de l’alinéa 1, l’UFT définit elle-même
+
 le périmètre des régions concernées. Cette décision ne peut faire l’objet
 d’aucune modification avant trois ans.
 Art. 91
@@ -1159,7 +1103,9 @@ doivent être exécutés :
 a) dans les deux ans pour le réseau de randonnée pédestre ;
 b) dans les cinq ans pour le réseau cyclotouristique.
 Art. 94
+
 Abrogations
+
 Sont abrogés :
 22
 
