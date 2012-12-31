@@ -3,13 +3,14 @@ jurisdiction: "NW"
 number: "121.11"
 title: "Vollziehungsverordnung zum Gesetz über Erwerb und Verlust des Kantons- und des Gemeindebürgerrechts"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/68391/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/68392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13339"
 format: "pdf"
 ---
 
-121.11 Vollziehungsverordnung zum Gesetz über Erwerb und Verlust des Kantonsund des Gemeindebürgerrechts (Bürgerrechtsverordnung)
+121.11 Vollziehungsverordnung zum Gesetz Über Erwerb und Verlust des Kantons- und des
+Gemeindebürgerrechts (Kantonale Bürgerrechtsverordnung, kBüV) 9
 vom 14. Juni 1969 1
 Der Landrat,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 35 des Gesetzes vom 27. April 1969 über Erwerb und
@@ -21,7 +22,7 @@ ERWERB UND VERLUST VON GESETZES WEGEN
 
 § 1
 
-... 3
+… 3
 
 § 2
 
@@ -73,10 +74,10 @@ Einbürgerungsgesuch 7
 und von der gesuchstellenden Person oder deren gesetzlichen Vertretung zu unterzeichnen.
 2 Dem Einbürgerungsgesuch sind beizulegen:
 
-1.
+1. 9
 
 zivilstandsamtliche Ausweise der gesuchstellenden Personen und ihrer in die Einbürgerung einzubeziehenden
-unmündigen Kinder;
+minderjährigen Kinder;
 
 2.
 
@@ -104,7 +105,7 @@ Einbürgerungsgemeinde.
 
 § 6a
 
-... 7
+… 7
 
 § 7
 
@@ -120,7 +121,7 @@ Amt das Einbürgerungsgesuch zusammen mit den Beilagen an die zuständige kanton
 
 § 8
 
-... 7
+… 7
 
 § 9
 
@@ -142,10 +143,10 @@ eine Auskunft als bewusst wahrheitswidrig herausstellt.
 Gelegenheit zu geben, sich zu dem zu äussern, was ihm zur Last gelegt wird; der Gesuchsteller hat jedoch keinen
 Anspruch auf Akteneinsicht.
 
-§ 11 -12
+§ 11 –12
 § 13
 
-... 7
+… 7
 
 Mitteilung des Einbürgerungsbeschlusses 7
 1. Gemeindebürgerrecht
@@ -169,7 +170,7 @@ der zuständigen Behörde die Entlassung aus weiteren Bürgerrechten im Rahmen v
 2 ausgesprochen worden ist.
 § 16
 
-... 7
+… 7
 
 § 17
 
@@ -185,10 +186,10 @@ ENTLASSUNG
 
 Gesuch
 
-1 Gesuche um Entlassung aus dem Bürgerrecht sind gemäss Art. 23 und folgende des Bürgerrechtsgesetzes 2 beim
+4 Gesuche um Entlassung aus dem Bürgerrecht sind gemäss Art. 23 und folgende des Bürgerrechtsgesetzes 2 beim
 
 Regierungsrat beziehungsweise beim Gemeinderat einzureichen.
-2 Dem Gesuch sind beizulegen:
+5 Dem Gesuch sind beizulegen:
 
 1.
 
@@ -207,17 +208,17 @@ andern Kantons beziehungsweise einer andern Nidwaldnergemeinde.
 
 Einbezug der Kinder 4
 
-1 Die Entlassungsbehörde hat vor der Beschlussfassung zu prüfen, ob auch die Kinder des Gesuchstellers in die
+6 Die Entlassungsbehörde hat vor der Beschlussfassung zu prüfen, ob auch die Kinder des Gesuchstellers in die
 Entlassung aus dem Bürgerrecht einzubeziehen sind.
-2 Die gemäss Art. 26 des Bürgerrechtsgesetzes 2 erforderlichen schriftlichen Zustimmungen sind beizubringen.
+7 Die gemäss Art. 26 des Bürgerrechtsgesetzes 2 erforderlichen schriftlichen Zustimmungen sind beizubringen.
 
 § 20
 
 Urkunde
 
-1 Die Entlassungsbehörde hat in der Entlassungsurkunde alle Personen aufzuführen, auf die sich die Entlassung aus
+8 Die Entlassungsbehörde hat in der Entlassungsurkunde alle Personen aufzuführen, auf die sich die Entlassung aus
 dem Bürgerrecht bezieht.
-2 Der Verlust des Bürgerrechts tritt mit der Zustellung der Entlassungsurkunde ein.
+9 Der Verlust des Bürgerrechts tritt mit der Zustellung der Entlassungsurkunde ein.
 
 IV.
 § 21
@@ -236,29 +237,29 @@ Als Bürgerregister dient das Familienregister beziehungsweise das elektronische
 Alte Landleute von Obwalden
 1. Bestand
 
-1 Als alte Landleute von Obwalden gelten die Nachkommen jener Geschlechter, die im Jahre 1563 das Obwaldner
+10 Als alte Landleute von Obwalden gelten die Nachkommen jener Geschlechter, die im Jahre 1563 das Obwaldner
 Landrecht besessen haben.
-2 Der von der zuständigen Behörde des Kantons Obwalden getroffene Entscheid über den Bestand eines Kantonsund Gemeindebürgerrechts sowie über die Entlassung aus dem Schweizer- und Kantonsbürgerrecht wird in bezug auf
+11 Der von der zuständigen Behörde des Kantons Obwalden getroffene Entscheid über den Bestand eines Kantonsund Gemeindebürgerrechts sowie über die Entlassung aus dem Schweizer- und Kantonsbürgerrecht wird in bezug auf
 alte Landleute auch mit Wirkung für den Kanton Nidwalden anerkannt.
 
 § 24
 
 2. Einbürgerung
 
-1 Angehörige der alten Landleutegeschlechter, die sich in Nidwalden einbürgern wollen, haben nach dem ordentlichen
+12 Angehörige der alten Landleutegeschlechter, die sich in Nidwalden einbürgern wollen, haben nach dem ordentlichen
 Verfahren die Zusicherung eines Gemeindebürgerrechts einzuholen.
-2 Für die Erteilung des Kantonsbürgerrechts tritt anstelle der Beschlussfassung durch den Landrat die Feststellung des
-Regierungsrates, dass der Gesuchsteller Angehöriger eines alten Landleutegeschlechts und deshalb ohne weiteres
+13 Für die Erteilung des Kantonsbürgerrechts tritt anstelle der Beschlussfassung durch den Landrat die Feststellung
+des Regierungsrates, dass der Gesuchsteller Angehöriger eines alten Landleutegeschlechts und deshalb ohne weiteres
 Kantonsbürger ist.
 
 § 25
 
 Gebühren 7
 
-1 Die kantonalen und kommunalen Behörden erheben für ihre Entscheide Gebühren, welche die Verfahrenskosten
+14 Die kantonalen und kommunalen Behörden erheben für ihre Entscheide Gebühren, welche die Verfahrenskosten
 
 decken und sich nach dem vom Regierungsrat erlassenen Gebührentarif 8 richten.
-2 Ausserordentliche Aufwendungen können zusätzlich bis höchstens zum doppelten Ansatz gemäss Gebührentarif in
+15 Ausserordentliche Aufwendungen können zusätzlich bis höchstens zum doppelten Ansatz gemäss Gebührentarif in
 Rechnung gestellt werden.
 
 V.
@@ -267,8 +268,8 @@ V.
 SCHLUSSBESTIMMUNG
 Rechtskraft
 
-1 Diese Verordnung untersteht dem Referendum.
-2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 6 in Kraft.
+16 Diese Verordnung untersteht dem Referendum.
+17 Sie tritt gemäss Art. 46 des Organisationsgesetzes 6 in Kraft.
 
 Endnoten
 1
@@ -302,3 +303,7 @@ Fassung gemäss Landratsbeschluss vom 15. Februar 2006, A 2006, 238, 666; in Kra
 8
 
 NG 121.111
+
+9
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1743; A 2012, 558; in Kraft seit 1. Januar 2013
