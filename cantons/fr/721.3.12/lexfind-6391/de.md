@@ -3,114 +3,127 @@ jurisdiction: "FR"
 number: "721.3.12"
 title: "Beschluss über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/30854/de"
+version: "2013-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.3.12/versions/5353/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6391"
-format: "pdf"
+format: "lexwork"
 ---
 
 721.3.12
-Beschluss
-vom 19. April 1995
 
-über das Waldreservat Vanil du Paradis und Vanil de la
-Fayère auf dem Gebiet der Gemeinde Estavannens 1)
-1) Erlass bis 14.9.2010 unter 721.2.92 eingeordnet.
+Beschluss über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens
 
-Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 1. Juli 1966 über den Natur- und
-Heimatschutz;
+vom 19.04.1995 (Fassung in Kraft getreten am 01.01.2013)
+
+Der Staatsrat des Kantons Freiburg[^1]
+
+gestützt auf das Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz;
+
 gestützt auf das Bundesgesetz vom 4. Oktober 1991 über den Wald;
+
 gestützt auf das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954;
+
 in Erwägung;
-Die auf dem Gebiet der Gemeinde Estavannens gelegenen Wälder beim
-Vanil du Paradis und beim Vanil de la Fayère sind aufgrund ihrer Vielfalt
-an Pflanzen- und Tierarten ein sehr wertvoller Bestandteil des Naturgutes.
-Um diese Artenvielfalt zu erhalten, hat Pro Natura Freiburg die Schaffung
-eines Waldreservats vorgeschlagen.
-Die Gemeinde Estavannens, auf deren Gebiet das Reservat liegt und deren
-Grundeigentum davon betroffen wird, wurde angehört; sie hat ihr
-Einverständnis gegeben.
-Das Kantonsforstamt und die Kommission für Natur- und
-Landschaftsschutz haben zur Schaffung dieses Reservats und zu den
-entsprechenden Schutzmassnahmen positiv Stellung genommen.
+
+Die auf dem Gebiet der Gemeinde Estavannens gelegenen Wälder beim Vanil du Paradis und beim Vanil de la Fayère sind aufgrund ihrer Vielfalt an Pflanzen- und Tierarten ein sehr wertvoller Bestandteil des Naturgutes.
+
+Um diese Artenvielfalt zu erhalten, hat Pro Natura Freiburg die Schaffung eines Waldreservats vorgeschlagen.
+
+Die Gemeinde Estavannens, auf deren Gebiet das Reservat liegt und deren Grundeigentum davon betroffen wird, wurde angehört; sie hat ihr Einverständnis gegeben.
+
+Das Kantonsforstamt und die Kommission für Natur- und Landschaftsschutz haben zur Schaffung dieses Reservats und zu den entsprechenden Schutzmassnahmen positiv Stellung genommen.
+
 Auf Antrag der Direktion des Innern und der Landwirtschaft,
 
 beschliesst:
-Art. 1
-1 Das Gebiet der Gemeinde Estavannens, das innerhalb der Perimeter A und
-B des am 20. Oktober 1994 vom Amt für Wald, Wild und Fischerei
-erstellten Plans im Massstab 1: 10 000 liegt, wird zum Waldreservat Vanil
-du Paradis und Vanil de la Fayère erklärt.
 
-1
+###### Art. 1
 
-Waldreservat Vanil du Paradis und Vanil de la Fayère – B
+<sup>1</sup> Das Gebiet der Gemeinde Estavannens, das innerhalb der Perimeter A und B des am 20. Oktober 1994 vom Amt für Wald, Wild und Fischerei erstellten Plans im Massstab 1:10'000 liegt, wird zum Waldreservat Vanil du Paradis und Vanil de la Fayère erklärt.
 
-721.3.12
+<sup>2</sup> Der Plan der Perimeter ist integrierender Bestandteil dieses Beschlusses und kann beim Amt für Wald, Wild und Fischerei und auf der Gemeindeschreiberei von Estavannens eingesehen werden.
 
-2 Der Plan der Perimeter ist integrierender Bestandteil dieses Beschlusses
+###### Art. 2
 
-und kann beim Amt für Wald, Wild und Fischerei und auf der
-Gemeindeschreiberei von Estavannens eingesehen werden.
-Art. 2
-1 Innerhalb des Perimeters A gelten folgende Schutzmassnahmen:
+<sup>1</sup> Innerhalb des Perimeters A gelten folgende Schutzmassnahmen:
 
-a) Jeglicher Holzschlag und jegliche Eingriffe zur Pflege sind verboten.
-b) Jegliches Befahren des Waldes und des Wanderwegs ist verboten.
-c) Jegliches Betreten des Waldes ausserhalb des Fusswegs, mit Ausnahme
-der Kontroll- und Aufsichtstätigkeiten, ist verboten.
-d) Das Entfachen von Feuer ist verboten.
-2 Die Ausübung der Jagd bleibt vorbehalten.
-3 Allfällige Massnahmen zur Gewährleistung der Schutzfunktion des
-Waldes im Falle einer Waldkatastrophe bleiben vorbehalten.
-Art. 3
-Innerhalb des Perimeters B gelten folgende Schutzmassnahmen:
-a) Jeglicher Eingriff, der weder der Erhaltung der Waldvegetation noch
-der Erhöhung des biologischen und ökologischen Wertes dient, ist
-verboten.
-b) Jeder geplante Eingriff muss dem Amt für Wald, Wild und Fischerei
-vorgängig zur Genehmigung unterbreitet werden.
-c) Die Eingriffe im Hinblick auf die Erlangung eines natürlichen Waldes
-werden im Waldwirtschaftsplan eingetragen.
-d) In diesem Sektor wird kein Eingriff vorgesehen, solange der
-Waldwirtschaftsplan von 1987 gilt.
-e) Das Entfachen von Feuer ist verboten.
-Art. 4
-Die Signalisation des Waldreservats wird von der Gemeinde Estavannens
-aufgestellt und unterhalten; diese übernimmt auch den Unterhalt des
-Fusswegs.
-Art. 5
-Das Forstpersonal und die Wildhüter-Fischereiaufseher sind dienstlich
-verpflichtet, Widerhandlungen gegen die Bestimmungen dieses Beschlusses
-anzuzeigen. Dieses Recht kann an Personen übertragen werden, die an den
-Studien im Reservat mitwirken; zu diesem Zweck wird ihnen vom Amt für
-Wald, Wild und Fischerei eine Legitimationskarte ausgestellt.
-2
+- a) Jeglicher Holzschlag und jegliche Eingriffe zur Pflege sind verboten.
+- b) Jegliches Befahren des Waldes und des Wanderwegs ist verboten.
+- c) Jegliches Betreten des Waldes ausserhalb des Fusswegs, mit Ausnahme der Kontroll- und Aufsichtstätigkeiten, ist verboten.
+- d) Das Entfachen von Feuer ist verboten.
 
-Waldreservat Vanil du Paradis und Vanil de la Fayère – B
+<sup>2</sup> Die Ausübung der Jagd bleibt vorbehalten.
 
-721.3.12
+<sup>3</sup> Allfällige Massnahmen zur Gewährleistung der Schutzfunktion des Waldes im Falle einer Waldkatastrophe bleiben vorbehalten.
 
-Art. 6
-1 Wer gegen ein Verbot nach den Artikeln 2 und 3 verstösst, wird mit Busse
+###### Art. 3
 
-bestraft. Die Strafe wird vom Oberamtmann nach dem Justizgesetz
-ausgesprochen.
-2 Die Strafbestimmungen des Bundesgesetzes über den Wald und des
-Gesetzes über den Wald und den Schutz vor Naturereignissen bleiben
-vorbehalten.
-Art. 7
-1 Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieses
+<sup>1</sup> Innerhalb des Perimeters B gelten folgende Schutzmassnahmen:
 
-Beschlusses beauftragt, der am 1. Mai 1995 in Kraft tritt.
-Dieser Beschluss wird im Amtsblatt veröffentlicht, in die Amtliche
-Gesetzessammlung aufgenommen und im Sonderdruck herausgegeben.
+- a) Jeglicher Eingriff, der weder der Erhaltung der Waldvegetation noch der Erhöhung des biologischen und ökologischen Wertes dient, ist verboten.
+- b) Jeder geplante Eingriff muss dem Amt für Wald, Wild und Fischerei vorgängig zur Genehmigung unterbreitet werden.
+- c) Die Eingriffe im Hinblick auf die Erlangung eines natürlichen Waldes werden im Waldwirtschaftsplan eingetragen.
+- d) In diesem Sektor wird kein Eingriff vorgesehen, solange der Waldwirtschaftsplan von 1987 gilt.
+- e) Das Entfachen von Feuer ist verboten.
 
-2
+###### Art. 4
 
-[Der Plan der Perimeter vom 20. Oktober 1994 wird hier nicht
-wiedergegeben. Er kann beim Amt für Wald, Wild und Fischerei eingesehen
-werden.]
+<sup>1</sup> Die Signalisation des Waldreservats wird von der Gemeinde Estavannens aufgestellt und unterhalten; diese übernimmt auch den Unterhalt des Fusswegs.
 
-3
+###### Art. 5
+
+<sup>1</sup> Das Forstpersonal und die Wildhüter-Fischereiaufseher sind dienstlich verpflichtet, Widerhandlungen gegen die Bestimmungen dieses Beschlusses anzuzeigen. Dieses Recht kann an Personen übertragen werden, die an den Studien im Reservat mitwirken; zu diesem Zweck wird ihnen vom Amt für Wald, Wild und Fischerei eine Legitimationskarte ausgestellt.
+
+###### Art. 6
+
+<sup>1</sup> Wer gegen ein Verbot nach den Artikeln 2 und 3 verstösst, wird mit Busse bestraft. Zuwiderhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
+
+<sup>2</sup> Die Strafbestimmungen des Bundesgesetzes über den Wald und des Gesetzes über den Wald und den Schutz vor Naturereignissen bleiben vorbehalten.
+
+###### Art. 7
+
+<sup>1</sup> Das Amt für Wald, Wild und Fischerei wird mit dem Vollzug dieses Beschlusses beauftragt, der am 1. Mai 1995 in Kraft tritt.
+
+<sup>2</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung aufgenommen und im Sonderdruck herausgegeben.
+
+**[Der Plan der Perimeter vom 20. Oktober 1994 wird hier nicht wiedergegeben. Er kann beim Amt für Wald, Wild und Fischerei eingesehen werden.]**
+
+BL/AGS 1995 f 156 / d 159
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 19.04.1995 | Erlass | Grunderlass | 01.05.1995 | BL/AGS 1995 f 156 / d 159 |
+| 11.12.2001 | Ingress | geändert | 01.01.2002 | 2002_008 |
+| 11.12.2001 | Art. 1 | geändert | 01.01.2002 | 2002_008 |
+| 11.12.2001 | Art. 3 | geändert | 01.01.2002 | 2002_008 |
+| 11.12.2001 | Art. 7 | geändert | 01.01.2002 | 2002_008 |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 (d) |
+| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 (d) |
+| 16.12.2003 | Art. 5 | geändert | 01.01.2004 | 2003_188 |
+| 16.12.2003 | Art. 6 | geändert | 01.01.2004 | 2003_188 |
+| 20.06.2005 | Art. 6 | geändert | 01.07.2005 | 2005_059 |
+| 30.11.2010 | Art. 6 | geändert | 01.01.2011 | 2010_153 |
+| 11.12.2012 | Art. 6 | geändert | 01.01.2013 | 2002_122 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 19.04.1995 | 01.05.1995 | BL/AGS 1995 f 156 / d 159 |
+| Ingress | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
+| Art. 1 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 3 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+| Art. 5 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
+| Art. 6 | geändert | 16.12.2003 | 01.01.2004 | 2003_188 |
+| Art. 6 | geändert | 20.06.2005 | 01.07.2005 | 2005_059 |
+| Art. 6 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 6 | geändert | 11.12.2012 | 01.01.2013 | 2002_122 |
+| Art. 7 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
+| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (d) |
+
+[^1]: Erlass bis 14.09.2010 unter 721.2.92 eingeordnet.
