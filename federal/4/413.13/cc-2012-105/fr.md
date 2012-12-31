@@ -4,8 +4,8 @@ sr: "413.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/105"
 title: "Ordonnance du 25 janvier 2012 sur l'abrogation de l'ordonnance sur la reconnaissance de certificats de maturité obtenus à l'étranger par des Suisses"
 lang: "fr"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/105/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-105-20120301-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/105/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-105-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
