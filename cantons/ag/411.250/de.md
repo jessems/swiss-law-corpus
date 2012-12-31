@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/1099/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/1604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Beteiligung der Gemeinden am Personalaufwand der Volksschule
 
 (Gemeindebeteiligungsdekret, GbD)
 
-Vom 22.02.2005 (Stand 01.08.2011)
+Vom 22.02.2005 (Stand 01.01.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -62,7 +62,7 @@ beschliesst:
 
 <sup>1</sup> Der von den Gemeinden zu tragende Anteil am Personalaufwand gemäss § 1 beträgt 35 %. \*
 
-<sup>2</sup> Von diesem Anteil werden für den Ausgleich der NFA-Gesamtbilanz Kanton – Gemeinden jährlich 109.108 Mio. Franken in Abzug gebracht.
+<sup>2</sup> Von diesem Anteil werden für den Ausgleich der NFA-Gesamtbilanz Kanton – Gemeinden jährlich 102,858 Millionen Franken in Abzug gebracht. \*
 
 ###### § 5 Abwicklung der Beitragszahlungen
 
@@ -112,6 +112,7 @@ i.V. Meier
 | 03.05.2011 | 01.08.2011 | § 2 Abs. 1, lit. d) | aufgehoben | 2011/3-24 |
 | 03.05.2011 | 01.08.2011 | § 2 Abs. 1, lit. e) | aufgehoben | 2011/3-24 |
 | 03.05.2011 | 01.08.2011 | § 2 Abs. 1, lit. f) | geändert | 2011/3-24 |
+| 06.12.2011 | 01.01.2013 | § 4 Abs. 2 | geändert | 2012/6-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -132,6 +133,7 @@ i.V. Meier
 | § 3 Abs. 1 | 20.05.2008 | 01.01.2006 | aufgehoben | 2008 S.181 |
 | § 4 | 20.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 540 |
 | § 4 Abs. 1 | 12.01.2010 | 01.01.2010 | geändert | 2010 S.26 |
+| § 4 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-04 |
 | § 7 | 12.01.2010 | 01.01.2010 | aufgehoben | 2010 S.26 |
 
 [^1]: SAR 401.100
