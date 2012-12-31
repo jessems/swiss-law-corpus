@@ -4,2191 +4,808 @@ sr: "916.151.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/417"
 title: "Verordnung des WBF vom 11. Juni 1999 über die Produktion und das Inverkehrbringen von anerkanntem Vermehrungsmaterial und Pflanzgut von Obst und Beerenobst (Obst- und Beerenobstpflanzgutverordnung des WBF)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/417/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-417-20080101-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/417/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1999-417-20130101-de-xml-12.xml"
+format: "akn"
 ---
 
 916.151.2
-Verordnung des EVD
-über die Produktion und das Inverkehrbringen
-von anerkanntem Vermehrungsmaterial und Pflanzgut
-von Obst und Beerenobst
-(Obst- und Beerenobstpflanzgutverordnung des EVD)1
-vom 11. Juni 1999 (Stand am 1. Januar 2008)
 
-Das Eidgenössische Volkswirtschaftsdepartement,
-gestützt auf Artikel 21 Absatz 1 der Saatgutverordnung vom 7. Dezember 19982,
+Verordnung des WBF <br>über die Produktion und das Inverkehrbringen von anerkanntem Vermehrungsmaterial und Pflanzgut von Obst und Beerenobst
+
+(Obst- und Beerenobstpflanzgutverordnung des WBF)[^1]
+
+vom 11. Juni 1999 (Stand am 1. Januar 2013)
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^2],
+
+gestützt auf Artikel 21 Absatz 1 der Saatgutverordnung vom 7. Dezember 1998[^3],
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-1. Abschnitt: Geltungsbereich
-Art. 1
-1 Diese Verordnung regelt die Produktion und das Inverkehrbringen von anerkann-
+# 1. Kapitel: Allgemeine Bestimmungen
 
-tem Vermehrungsmaterial und Pflanzgut folgender zur Fruchterzeugung bestimmter
-Arten und Gattungen:
-a.
+## 1. Abschnitt: Geltungsbereich
 
-Fragraria x ananassa Duch.
+###### Art. 1
 
-Erdbeere
+<sup>1</sup> Diese Verordnung regelt die Produktion und das Inverkehrbringen von anerkanntem Vermehrungsmaterial und Pflanzgut folgender zur Fruchterzeugung bestimmter Arten und Gattungen:
 
-b.
+| a. *Fragraria x ananassa Duch.* | Erdbeere |
+|---|---|
+| b. *Malus* Mill | Apfel |
+| c. *Prunus armeniaca* L | Aprikose |
+| d. *Prunus avium* L | Kirsche |
+| e. *Prunus cerasus* L. | Sauerkirsche, Weichsel, Amarelle |
+| f. *Prunus domestica* L. | Zwetschge/Pflaume |
+| g. *Prunus persica* (L.) Batsch | Pfirsich |
+| h. *Pyrus communis* L. | Birne |
+| i. *Cydonia* Mill. | Quitte |
 
-Malus Mill
+<sup>2</sup> …[^4]
 
-Apfel
+## 2. Abschnitt: Definitionen
 
-c.
+###### Art. 2 Allgemein bekannte Sorte
 
-Prunus armeniaca L
+Als allgemein bekannte Sorte gilt eine nach Sortenschutzgesetz vom 20. März 1975[^5] geschützte Sorte oder eine Sorte, von der eine offizielle Beschreibung besteht.
 
-Aprikose
+###### Art. 3 Vermehrungsmaterial und Pflanzgut
 
-d.
+<sup>1</sup> Als Vermehrungsmaterial gelten Saatgut sowie Pflanzenteile und sonstiges Pflanzenmaterial, einschliesslich Unterlagen und Edelreiser, die der Vermehrung und Erzeugung von Pflanzgut dienen.
 
-Prunus avium L
+<sup>2</sup> Als Pflanzgut gelten Pflanzen, die nach ihrem Inverkehrbringen gepflanzt oder umgepflanzt werden sollen.
 
-Kirsche
+###### Art. 4 Nuklearstock
 
-e.
+Als Nuklearstock gilt der Ort, an dem die kleinste verwendete Einheit einer zur Ankennung zugelassenen Sorte aufbewahrt wird.
 
-Prunus cerasus L.
+###### Art. 5 Vorstufenmaterial
 
-Sauerkirsche, Weichsel, Amarelle
+<sup>1</sup>
 
-f.
+Als Vorstufenmaterial gilt Vermehrungsmaterial und Pflanzgut, das:
 
-Prunus domestica L.
+- a. nach allgemein anerkannten Verfahren zur Erhaltung der Sortenechtheit und zur Verhütung des Befalls durch Schadorganismen produziert wurde;
+- b. unmittelbar vegetativ aus im Nuklearstock vorhandenem Material gewonnen wurde;
+- c. zur Produktion von Basismaterial vorgesehen ist;
+- d. von einer offiziellen Stelle produziert wurde;
+- e. die im Anhang 3 festgelegten Anforderungen an Vorstufenmaterial erfüllt; und
+- f. nach den Regeln dieser Verordnung produziert und anerkannt worden ist.
 
-Zwetschge/Pflaume
+<sup>2</sup> Vorstufenpflanzgut stammt aus Vorstufenvermehrungsmaterial.
 
-g.
+###### Art. 6 Basismaterial
 
-Prunus persica (L.) Batsch
+<sup>1</sup>
 
-Pfirsich
+Als Basismaterial gilt Vermehrungsmaterial und Pflanzgut, das:
 
-h.
+- a. nach allgemein anerkannten Verfahren zur Erhaltung der Sortenechtheit und zur Verhütung des Befalls durch Schadorganismen produziert wurde;
+- b. unmittelbar oder in einer begrenzten Anzahl von Generationen vegetativ aus Vorstufenvermehrungsmaterial gewonnen wurde;
+- c. zur Produktion von zertifiziertem Material vorgesehen ist;
+- d. von einem zugelassenen Produzenten erzeugt wurde;
+- e. in registrierten Parzellen produziert wurde, welche die in den Anhängen 1 und 2 festgelegten Anforderungen an die Produktion von Basismaterial erfüllen;
+- f. die im Anhang 3 festgelegten Anforderungen an Basismaterial erfüllt; und
+- g. nach den Regeln dieser Verordnung produziert und anerkannt worden ist.
 
-Pyrus communis L.
+<sup>2</sup> Basispflanzgut stammt aus Basisvermehrungsmaterial.
 
-Birne
+###### Art. 7 Zertifiziertes Material
 
-i.
+<sup>1</sup>
 
-Cydonia Mill.
+Als zertifiziertes Material gilt Vermehrungsmaterial und Pflanzgut, das:
 
-Quitte
+- a. nach allgemein anerkannten Verfahren zur Erhaltung der Sortenechtheit und zur Verhütung des Befalls durch Schadorganismen produziert wurde;
+- b. unmittelbar oder in einer begrenzten Anzahl von Generationen vegetativ aus Basismaterial gewonnen wurde;
+- c. von einem zugelassenen Produzenten erzeugt wurde;
+- d. in registrierten Parzellen produziert wurde, welche die in den Anhängen 1 und 2 festgelegten Anforderungen an die Produktion von zertifiziertem Material erfüllen;
+- e. die im Anhang 3 festgelegten Anforderungen an zertifiziertes Material erfüllt; und
+- f. nach den Regeln dieser Verordnung produziert und anerkannt worden ist.
 
-2 ...3
+<sup>2</sup> Zertifiziertes Pflanzgut stammt aus zertifiziertem Vermehrungsmaterial.
 
-AS 1999 2645
-1
-Fassung gemäss Ziff. I der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
-2
-SR 916.151
-3
-Aufgehoben durch Ziff. I der V des EVD vom 2. Nov. 2006, mit Wirkung seit 1. Jan.
-2007 (AS 2006 5189).
+## 3. Abschnitt: Aufnahme in die Liste der anerkennbaren Sorten
 
-1
+###### Art. 8 Liste der anerkennbaren Sorten
 
-916.151.2
+<sup>1</sup> Das Bundesamt für Landwirtschaft (Bundesamt) erlässt die Liste der zur Anerkennung zugelassenen Sorten (Sortenliste) für die im Artikel 1 aufgeführten Gattungen und Arten.
 
-Landwirtschaft
+<sup>2</sup> Sollen Klone anerkannt werden, werden die zur Anerkennung zugelassenen Klone in die Liste eingetragen.
 
-2. Abschnitt: Definitionen
-Art. 2
+###### Art. 9 Aufnahmebedingungen
 
-Allgemein bekannte Sorte
+<sup>1</sup>
 
-Als allgemein bekannte Sorte gilt eine nach Sortenschutzgesetz vom 20. März 19754
-geschützte Sorte oder eine Sorte, von der eine offizielle Beschreibung besteht.
-Art. 3
+Eine Sorte wird vom Bundesamt in die Sortenliste aufgenommen, wenn:
 
-Vermehrungsmaterial und Pflanzgut
+- a. sie allgemein bekannt ist; und
+- b. sie bzw. der Klon gemäss international anerkannten Methoden, insbesondere jenen der Pflanzenschutzorganisation Europas und der Mittelmeerländer (EPPO), vom Bundesamt auf ihre Befallsfreiheit von den im Anhang 2 genannten Schadorganismen geprüft wurde.
 
-1 Als Vermehrungsmaterial gelten Saatgut sowie Pflanzenteile und sonstiges Pflanz-
+<sup>2</sup> Das Bundesamt nimmt Sorten oder Klone in die Liste auf, deren Übereinstimmung mit der Anforderung nach Absatz 1 Buchstabe b von einer amtlichen ausländischen Stelle überprüft wurde, nachdem es sich vergewissert hat, dass deren Methoden mit den in der Schweiz praktizierten äquivalent sind.
 
-enmaterial, einschliesslich Unterlagen und Edelreiser, die der Vermehrung und
-Erzeugung von Pflanzgut dienen.
-2 Als Pflanzgut gelten Pflanzen, die nach ihrem Inverkehrbringen gepflanzt oder
+<sup>3</sup> Eine Sorte, deren offizielle Beschreibung in Vorbereitung ist, kann bis zum Ende der Vorbereitungsdauer provisorisch in die Liste aufgenommen werden, wenn sie die Bedingung nach Absatz 1 Buchstabe b erfüllt.
 
-umgepflanzt werden sollen.
-Art. 4
+###### Art. 10 Aufnahmegesuch
 
-Nuklearstock
+<sup>1</sup> Gesuche um Aufnahme in die Sortenliste sind vom Züchter oder dessen Vertreter beim Bundesamt einzureichen.
 
-Als Nuklearstock gilt der Ort, an dem die kleinste verwendete Einheit einer zur
-Ankennung zugelassenen Sorte aufbewahrt wird.
-Art. 5
+<sup>2</sup> Der Gesuchsteller hat ein Gesuchsdossier nach den Anweisungen des Bundesamtes einzureichen.
 
-Vorstufenmaterial
+<sup>3</sup> Auf Anfrage einer Produzentengruppe oder einer Berufsorganisation kann das Bundesamtdie Aufnahme einer nicht durch das Sortenschutzgesetz vom 20. März 1975[^6] geschützten Sorte in die Liste aufnehmen, wenn die Sorte ein besonderes Interesse für den Obstbau darstellt.[^7]
 
-1 Als Vorstufenmaterial gilt Vermehrungsmaterial und Pflanzgut, das:
-
-a.
-
-nach allgemein anerkannten Verfahren zur Erhaltung der Sortenechtheit und
-zur Verhütung des Befalls durch Schadorganismen produziert wurde;
-
-b.
-
-unmittelbar vegetativ aus im Nuklearstock vorhandenem Material gewonnen
-wurde;
-
-c.
-
-zur Produktion von Basismaterial vorgesehen ist;
-
-d.
-
-von einer offiziellen Stelle produziert wurde;
-
-e.
-
-die im Anhang 3 festgelegten Anforderungen an Vorstufenmaterial erfüllt;
-und
-
-f.
-
-nach den Regeln dieser Verordnung produziert und anerkannt worden ist.
-
-2 Vorstufenpflanzgut stammt aus Vorstufenvermehrungsmaterial.
-
-Art. 6
-
-Basismaterial
-
-1 Als Basismaterial gilt Vermehrungsmaterial und Pflanzgut, das:
-
-4
-
-2
-
-a.
-
-nach allgemein anerkannten Verfahren zur Erhaltung der Sortenechtheit und
-zur Verhütung des Befalls durch Schadorganismen produziert wurde;
-
-b.
-
-unmittelbar oder in einer begrenzten Anzahl von Generationen vegetativ aus
-Vorstufenvermehrungsmaterial gewonnen wurde;
-
-c.
-
-zur Produktion von zertifiziertem Material vorgesehen ist;
-SR 232.16
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-916.151.2
-
-d.
-
-von einem zugelassenen Produzenten erzeugt wurde;
-
-e.
-
-in registrierten Parzellen produziert wurde, welche die in den Anhängen 1
-und 2 festgelegten Anforderungen an die Produktion von Basismaterial
-erfüllen;
-
-f.
-
-die im Anhang 3 festgelegten Anforderungen an Basismaterial erfüllt; und
-
-g.
-
-nach den Regeln dieser Verordnung produziert und anerkannt worden ist.
-
-2 Basispflanzgut stammt aus Basisvermehrungsmaterial.
-
-Art. 7
-
-Zertifiziertes Material
-
-1 Als zertifiziertes Material gilt Vermehrungsmaterial und Pflanzgut, das:
-
-a.
-
-nach allgemein anerkannten Verfahren zur Erhaltung der Sortenechtheit und
-zur Verhütung des Befalls durch Schadorganismen produziert wurde;
-
-b.
-
-unmittelbar oder in einer begrenzten Anzahl von Generationen vegetativ aus
-Basismaterial gewonnen wurde;
-
-c.
-
-von einem zugelassenen Produzenten erzeugt wurde;
-
-d.
-
-in registrierten Parzellen produziert wurde, welche die in den Anhängen 1
-und 2 festgelegten Anforderungen an die Produktion von zertifiziertem
-Material erfüllen;
-
-e.
-
-die im Anhang 3 festgelegten Anforderungen an zertifiziertes Material
-erfüllt; und
-
-f.
-
-nach den Regeln dieser Verordnung produziert und anerkannt worden ist.
-
-2 Zertifiziertes Pflanzgut stammt aus zertifiziertem Vermehrungsmaterial.
-
-3. Abschnitt: Aufnahme in die Liste der anerkennbaren Sorten
-Art. 8
-
-Liste der anerkennbaren Sorten
-
-1 Das Bundesamt für Landwirtschaft (Bundesamt) erlässt die Liste der zur Anerken-
-
-nung zugelassenen Sorten (Sortenliste) für die im Artikel 1 aufgeführten Gattungen
-und Arten.
-2 Sollen Klone anerkannt werden, werden die zur Anerkennung zugelassenen Klone
-
-in die Liste eingetragen.
-Art. 9
-
-Aufnahmebedingungen
-
-1 Eine Sorte wird vom Bundesamt in die Sortenliste aufgenommen, wenn:
-
-a.
-
-sie allgemein bekannt ist; und
-
-b.
-
-sie bzw. der Klon gemäss international anerkannten Methoden, insbesondere
-jenen der Pflanzenschutzorganisation Europas und der Mittelmeerländer
-
-3
-
-916.151.2
-
-Landwirtschaft
-
-(EPPO), vom Bundesamt auf ihre Befallsfreiheit von den im Anhang 2
-genannten Schadorganismen geprüft wurde.
-2 Das Bundesamt nimmt Sorten oder Klone in die Liste auf, deren Übereinstimmung
-
-mit der Anforderung nach Absatz 1 Buchstabe b von einer amtlichen ausländischen
-Stelle überprüft wurde, nachdem es sich vergewissert hat, dass deren Methoden mit
-den in der Schweiz praktizierten äquivalent sind.
-3 Eine Sorte, deren offizielle Beschreibung in Vorbereitung ist, kann bis zum Ende
-
-der Vorbereitungsdauer provisorisch in die Liste aufgenommen werden, wenn sie
-die Bedingung nach Absatz 1 Buchstabe b erfüllt.
-Art. 10
-
-Aufnahmegesuch
-
-1 Gesuche um Aufnahme in die Sortenliste sind vom Züchter oder dessen Vertreter
-
-beim Bundesamt einzureichen.
-2 Der Gesuchsteller hat ein Gesuchsdossier nach den Anweisungen des Bundesamtes
-
-einzureichen.
-3 Auf
-
-Anfrage einer Produzentengruppe oder einer Berufsorganisation kann das
-Bundesamt die Aufnahme einer nicht durch das Sortenschutzgesetz vom 20. März
-19755 geschützten Sorte in die Liste aufnehmen, wenn die Sorte ein besonderes
-Interesse für den Obstbau darstellt.6
-
-Art. 11
-
-Streichung aus der Liste
+###### Art. 11 Streichung aus der Liste
 
 Eine Sorte bzw. ein Klon kann aus der Liste gestrichen werden, wenn:
-a.
 
-die im Artikel 9 Absatz 1 festgelegten Bedingungen nicht mehr erfüllt werden; oder wenn
+- a. die im Artikel 9 Absatz 1 festgelegten Bedingungen nicht mehr erfüllt werden; oder wenn
+- b. beim Aufnahmegesuch oder während des Aufnahmeverfahrens falsche oder irreführende Angaben gemacht worden sind.
 
-b.
+## 4. Abschnitt: Produktion und Anerkennung von anerkanntem Material
 
-beim Aufnahmegesuch oder während des Aufnahmeverfahrens falsche oder
-irreführende Angaben gemacht worden sind.
+###### Art. 12 Allgemeine Anforderungen
 
-4. Abschnitt: Produktion und Anerkennung von anerkanntem Material
-Art. 12
+<sup>1</sup>
 
-Allgemeine Anforderungen
+Produziert und anerkannt werden darf nur Vermehrungsmaterial und Pflanzgut:
 
-1 Produziert und anerkannt werden darf nur Vermehrungsmaterial und Pflanzgut:
+- a. einer Sorte, die in der Sortenliste eingetragen ist;
+- b. das direkt von Vermehrungsmaterial gemäss den Abstammungsregeln nach den Artikeln 5 - 7 stammt;
+- c. das von einem zur Produktion der betreffenden Art und Kategorie zugelassenen Produzenten (Art. 14) erzeugt worden ist; und
+- d. das in registrierten (Art. 17) und zur Produktion von anerkanntem Material (Art. 19) zugelassenen Parzellen erzeugt worden ist.
 
-5
-6
+<sup>2</sup> Zur Anerkennung von Klonen sind nur die in der Sortenliste aufgeführten Klone zugelassen.
 
-4
+<sup>3</sup>
 
-a.
+Die maximale Anzahl Generationen nach Artikel 6 Absatz 1 Buchstabe b ist wie folgt festgelegt:
 
-einer Sorte, die in der Sortenliste eingetragen ist;
+- a. eine für Apfel, Aprikose, Kirsche, Sauerkirsche, Zwetschge/Pflaume, Pfirsich, Birne und Quitte;
+- b. zwei für Erdbeere.[^8]
 
-b.
+<sup>4</sup> Die maximale Anzahl Generationen nach Artikel 7 Absatz 1 Buchstabe b ist eine für Apfel, Aprikose, Kirsche, Sauerkirsche, Zwetschge/Pflaume, Pfirsich, Birne, Quitte und Erdbeere.[^9]
 
-das direkt von Vermehrungsmaterial gemäss den Abstammungsregeln nach
-den Artikeln 5 - 7 stammt;
+<sup>5</sup> In Abweichung von den Bestimmungen nach Absatz 3 kann das Bundesamt die Vermehrung einer zusätzlichen Stufe von Basismaterial erlauben, falls auf dem Markt nicht genügend Vermehrungsmaterial erhältlich ist. Es entscheidet über die entsprechenden Produktionsanforderungen.
 
-c.
+###### Art. 13 Anforderungen an den Nuklearstock
 
-das von einem zur Produktion der betreffenden Art und Kategorie zugelassenen Produzenten (Art. 14) erzeugt worden ist; und
+<sup>1</sup> Nur Material, das die Anforderungen in Artikel 9 Absatz 1 Buchstabe b erfüllt, kann in den Nuklearstock aufgenommen werden.
 
-SR 232.16
-Fassung gemäss Ziff. I der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
+<sup>2</sup> Das im Nuklearstock vorhandene Material ist für die Produktion von Vorstufenmaterial bestimmt.
 
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
+<sup>3</sup> Das im Nuklearstock vorhandene Material muss unter Bedingungen gehalten werden, die eine Kontaminierung durch die im Anhang 2 erwähnten Organismen ausschliessen.
 
-d.
+<sup>4</sup> Das Bundesamt kann in Abweichung zum Artikel 5 Absatz 1 Buchstabe d erlauben, dass Vorstufenmaterial durch einen zugelassenen Produzenten produziert wird; das Bundesamt entscheidet über die Anforderungen bezüglich dieser Produktion.
 
-916.151.2
+###### Art. 14 Zulassung von Produzenten
 
-das in registrierten (Art. 17) und zur Produktion von anerkanntem Material
-(Art. 19) zugelassenen Parzellen erzeugt worden ist.
+<sup>1</sup> Gesuche um Zulassung als Produzent sind an das Bundesamt zu richten; dieses erteilt die Zulassung und teilt jedem Produzenten eine Nummer zu.
 
-2 Zur Anerkennung von Klonen sind nur die in der Sortenliste aufgeführten Klone
+<sup>2</sup>
 
-zugelassen.
-3 Die maximale Anzahl Generationen nach Artikel 6 Absatz 1 Buchstabe b ist wie
+Eine gesonderte Zulassung ist erforderlich:
 
-folgt festgelegt:
-a.
+- a. für jede im Artikel 1 aufgeführte Art; und
+- b. für jede Kategorie von anerkanntem Material nach den Artikeln 5–7.
 
-eine für Apfel, Aprikose, Kirsche, Sauerkirsche, Zwetschge/Pflaume, Pfirsich, Birne und Quitte;
+<sup>3</sup> Die Produzenten werden für ein Jahr zugelassen; die Zulassung wird stillschweigend von Jahr zu Jahr verlängert, sofern die Bedingungen erfüllt sind und die Qualität des produzierten anerkannten Materials den Anforderungen dieser Verordnung genügt.
 
-b.
-
-zwei für Erdbeere.7
-
-4 Die maximale Anzahl Generationen nach Artikel 7 Absatz 1 Buchstabe b ist eine
-
-für Apfel, Aprikose, Kirsche, Sauerkirsche, Zwetschge/Pflaume, Pfirsich, Birne,
-Quitte und Erdbeere.8
-5 In Abweichung von den Bestimmungen nach Absatz 3 kann das Bundesamt die
-
-Vermehrung einer zusätzlichen Stufe von Basismaterial erlauben, falls auf dem
-Markt nicht genügend Vermehrungsmaterial erhältlich ist. Es entscheidet über die
-entsprechenden Produktionsanforderungen.
-Art. 13
-
-Anforderungen an den Nuklearstock
-
-1 Nur Material, das die Anforderungen in Artikel 9 Absatz 1 Buchstabe b erfüllt,
-
-kann in den Nuklearstock aufgenommen werden.
-2 Das im Nuklearstock vorhandene Material ist für die Produktion von Vorstufen-
-
-material bestimmt.
-3 Das im Nuklearstock vorhandene Material muss unter Bedingungen gehalten wer-
-
-den, die eine Kontaminierung durch die im Anhang 2 erwähnten Organismen ausschliessen.
-4 Das Bundesamt kann in Abweichung zum Artikel 5 Absatz 1 Buchstabe d erlau-
-
-ben, dass Vorstufenmaterial durch einen zugelassenen Produzenten produziert wird;
-das Bundesamt entscheidet über die Anforderungen bezüglich dieser Produktion.
-Art. 14
-
-Zulassung von Produzenten
-
-1 Gesuche um Zulassung als Produzent sind an das Bundesamt zu richten; dieses
-
-erteilt die Zulassung und teilt jedem Produzenten eine Nummer zu.
-2 Eine gesonderte Zulassung ist erforderlich:
-
-7
-8
-
-a.
-
-für jede im Artikel 1 aufgeführte Art; und
-
-b.
-
-für jede Kategorie von anerkanntem Material nach den Artikeln 5–7.
-
-Fassung gemäss Ziff. I der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
-Fassung gemäss Ziff. I der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
-
-5
-
-916.151.2
-
-Landwirtschaft
-
-3 Die Produzenten werden für ein Jahr zugelassen; die Zulassung wird stillschwei-
-
-gend von Jahr zu Jahr verlängert, sofern die Bedingungen erfüllt sind und die Qualität des produzierten anerkannten Materials den Anforderungen dieser Verordnung
-genügt.
-Art. 15
-
-Pflichten der Produzenten
+###### Art. 15 Pflichten der Produzenten
 
 Die zugelassenen Produzenten sind verpflichtet:
-a.
 
-ein Register über das Vermehrungsmaterial und Pflanzgut zu führen, das
-zwecks Lagerung oder Pflanzung zugekauft, auf dem Betriebsgelände
-erzeugt oder in Verkehr gebracht wurde sowie über die Anzahl verwendeter
-Etiketten; dieses Register muss jederzeit vom Bundesamt eingesehen werden
-können;
+- a. ein Register über das Vermehrungsmaterial und Pflanzgut zu führen, das zwecks Lagerung oder Pflanzung zugekauft, auf dem Betriebsgelände erzeugt oder in Verkehr gebracht wurde sowie über die Anzahl verwendeter Etiketten; dieses Register muss jederzeit vom Bundesamt eingesehen werden können;
+- b. in ihren Vermehrungsparzellen visuelle Kontrollen zur Feststellung der im Anhang 2 genannten Schadorganismen durchzuführen und ihre Beobachtungen aufzuzeichnen;
+- c.[^10] solche Schadorganismen sofort zu bekämpfen oder gegebenenfalls Vermehrungsmaterial und Pflanzgut, das Anzeichen oder Symptome des Befalls mit Schadorganismen nach Buchstabe b aufweist, zu vernichten; vorbehalten bleiben die Bestimmungen der Pflanzenschutzverordnung vom 28. Februar 2001[^11] bezüglich der Meldepflicht beim Auftreten von gemeingefährlichen Schädlingen und Krankheiten;
+- d. ein Register über die getroffenen Massnahmen und insbesondere die chemischen Behandlungen zu führen; dieses Register muss jederzeit vom Bundesamt eingesehen werden können.
 
-b.
+###### Art. 16 Rückzug der Zulassung
 
-in ihren Vermehrungsparzellen visuelle Kontrollen zur Feststellung der im
-Anhang 2 genannten Schadorganismen durchzuführen und ihre Beobachtungen aufzuzeichnen;
+Das Bundesamt kann die Zulassung eines Produzenten teilweise oder vollständig zurückziehen, wenn es feststellt, dass:
 
-c.9 solche Schadorganismen sofort zu bekämpfen oder gegebenenfalls Vermehrungsmaterial und Pflanzgut, das Anzeichen oder Symptome des Befalls
-mit Schadorganismen nach Buchstabe b aufweist, zu vernichten; vorbehalten
-bleiben die Bestimmungen der Pflanzenschutzverordnung vom 28. Februar
-200110 bezüglich der Meldepflicht beim Auftreten von gemeingefährlichen
-Schädlingen und Krankheiten;
-d.
+- a. die Bedingungen für die Bewilligung, Registrierung oder Zulassung der Parzellen für die Produktion von anerkanntem Material nicht mehr erfüllt sind;
+- b. die Qualität des in Verkehr gebrachten Vermehrungsmaterials oder Pflanzguts den Anforderungen dieser Verordnung nicht entspricht; oder
+- c. die Pflichten nach Artikel 15 nicht mehr erfüllt werden.
 
-Art. 16
+###### Art. 17 Registrierung der Vermehrungsparzellen für anerkanntes Material
 
-ein Register über die getroffenen Massnahmen und insbesondere die chemischen Behandlungen zu führen; dieses Register muss jederzeit vom Bundesamt eingesehen werden können.
-Rückzug der Zulassung
+<sup>1</sup> Gesuche um Registrierung von Vermehrungsparzellen für anerkanntes Material sind beim Bundesamt einzureichen.
 
-Das Bundesamt kann die Zulassung eines Produzenten teilweise oder vollständig
-zurückziehen, wenn es feststellt, dass:
-a.
+<sup>2</sup> Vermehrungsparzellen werden vom Bundesamt registriert, wenn die im Anhang 1 festgelegten Anforderungen erfüllt sind und die angebauten Sorten der Beschreibung nach Artikel 9 entsprechen. Die Einhaltung dieser Anforderungen wird bei einer offiziellen Parzellenbesichtigung durch einen vom Bundesamt anerkannten Kontrolleur geprüft.
 
-die Bedingungen für die Bewilligung, Registrierung oder Zulassung der Parzellen für die Produktion von anerkanntem Material nicht mehr erfüllt sind;
+<sup>3</sup> Jede Neuanpflanzung von Mutterpflanzen in einer bereits registrierten Vermehrungsparzelle erfordert deren Neuregistrierung nach den Bestimmungen der Absätze 1 und 2.
 
-b.
+<sup>4</sup> Die Registrierungsdauer der verschiedenen Typen von Produktionsparzellen ist im Anhang 1 festgelegt.
 
-die Qualität des in Verkehr gebrachten Vermehrungsmaterials oder Pflanzguts den Anforderungen dieser Verordnung nicht entspricht; oder
+<sup>5</sup> Der Registrierungsentscheid kann jederzeit teilweise oder vollständig aufgehoben werden, wenn hergestelltes Vermehrungsmaterial oder Pflanzgut die im Anhang 3 festgelegten Anforderungen nicht mehr erfüllen.
 
-c.
+###### Art. 18 Posten
 
-die Pflichten nach Artikel 15 nicht mehr erfüllt werden.
+<sup>1</sup> Ein Posten darf nur aus vom gleichen Produzenten erzeugtem Vermehrungsmaterial oder Pflanzgut der gleichen Kategorie und der gleichen Sorte oder gegebenenfalls des gleichen Klons bestehen. Wenn bei Unterlagen das Vermehrungsmaterial keiner Sorte angehört, darf der Posten nur aus Material der gleichen Art oder der gleichen interspezifischen Hybride bestehen.
 
-Art. 17
+<sup>2</sup> Das Bundesamt kann darüber verfügen, dass ein Posten nur von einer Mutterpflanze oder einer Gruppe von Mutterpflanzen stammen darf.
 
-Registrierung der Vermehrungsparzellen für anerkanntes Material
+###### Art. 19 Zulassung von Parzellen und Anerkennung von Material
 
-1 Gesuche um Registrierung von Vermehrungsparzellen für anerkanntes Material
+<sup>1</sup>
 
-sind beim Bundesamt einzureichen.
+Ein Materialposten wird anerkannt, wenn:
 
-9
-10
+- a. er aus einer registrierten Parzelle stammt; und
+- b. die Parzelle zur Produktion von anerkanntem Material zugelassen ist.
 
-6
+<sup>2</sup> Der Produzent hat jede Parzelle beim Bundesamt zu melden.
 
-Fassung gemäss Ziff. I der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
-SR 916.20
+<sup>3</sup> Die Vermehrungsparzellen werden zur Produktion von anerkanntem Material zugelassen, wenn sie die Anforderungen nach Anhang 2 erfüllen. Die Parzellen werden bei offiziellen Besuchen eines vom Bundesamt anerkannten Kontrolleurs dahingehend geprüft.
 
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
+<sup>4</sup> Die Anerkennung eines Postens ist während eines Jahres ab Zulassung der Parzelle gültig.
 
-916.151.2
+<sup>5</sup> Bei Verdacht auf Schädlingsbefall kann der Kontrolleur dem Vermehrungsmaterial eine Probe entnehmen und diese in einem zugelassenen Labor überprüfen lassen.
 
-2 Vermehrungsparzellen werden vom Bundesamt registriert, wenn die im Anhang 1
+<sup>6</sup> Bei Ablehnung der Parzelle kann der Produzent innerhalb einer Frist von drei Arbeitstagen nach ihrer Mitteilung schriftlich beim Bundesamt Einsprache erheben. Das Bundesamt führt innert vier Tagen nach Eingang der Einsprache eine endgültige Gegenexpertise durch. Innerhalb dieser Frist dürfen keine Veränderungen am Zustand der Kulturen vorgenommen werden.
 
-festgelegten Anforderungen erfüllt sind und die angebauten Sorten der Beschreibung
-nach Artikel 9 entsprechen. Die Einhaltung dieser Anforderungen wird bei einer
-offiziellen Parzellenbesichtigung durch einen vom Bundesamt anerkannten Kontrolleur geprüft.
-3 Jede Neuanpflanzung von Mutterpflanzen in einer bereits registrierten Vermeh-
+## 5. Abschnitt: Aufbereitung der Posten
 
-rungsparzelle erfordert deren Neuregistrierung nach den Bestimmungen der Absätze
-1 und 2.
-4 Die Registrierungsdauer der verschiedenen Typen von Produktionsparzellen ist im
+###### Art. 20 Handhabung der Posten
 
-Anhang 1 festgelegt.
-5 Der Registrierungsentscheid kann jederzeit teilweise oder vollständig aufgehoben
+<sup>1</sup> Vermehrungsmaterial und Pflanzgut ist bei Produktion, Ernte und Lagerung in getrennten und einzeln beschrifteten Posten zu halten.
 
-werden, wenn hergestelltes Vermehrungsmaterial oder Pflanzgut die im Anhang 3
-festgelegten Anforderungen nicht mehr erfüllen.
-Art. 18
+<sup>2</sup> Wird vorbehaltlich der Bestimmungen von Artikel 18 Absatz 2 Vermehrungsmaterial oder Pflanzgut unterschiedlicher Herkunft bei Verpackung, Lagerung, Transport oder Lieferung zusammengebracht oder vermischt, hat der Produzent über die Zusammenstellung des Postens und den Ursprung der verschiedenen Komponenten Buch zu führen.
 
-Posten
+###### Art. 21 Packungen, Verschluss, Etikettierung
 
-1 Ein Posten darf nur aus vom gleichen Produzenten erzeugtem Vermehrungsmate-
+<sup>1</sup> Die Packungen werden unter der Verantwortung des Produzenten verschlossen.
 
-rial oder Pflanzgut der gleichen Kategorie und der gleichen Sorte oder gegebenenfalls des gleichen Klons bestehen. Wenn bei Unterlagen das Vermehrungsmaterial
-keiner Sorte angehört, darf der Posten nur aus Material der gleichen Art oder der
-gleichen interspezifischen Hybride bestehen.
-2 Das Bundesamt kann darüber verfügen, dass ein Posten nur von einer Mutter-
+<sup>2</sup> Die Packungen sind mit einem Verschlusssystem zu verschliessen, das nicht wiederverwendbar ist oder das die Etikette integriert, damit der Verschluss oder die Etikette beim Öffnen beschädigt wird.
 
-pflanze oder einer Gruppe von Mutterpflanzen stammen darf.
-Art. 19
+<sup>3</sup> Die Anforderungen an die Verpackung von Vermehrungsmaterial sind im Anhang 4 definiert.
 
-Zulassung von Parzellen und Anerkennung von Material
+<sup>4</sup> Die Verteilung der offiziellen Etiketten erfolgt unter der Aufsicht des Bundesamtes entsprechend dem Produktionspotential, das bei der offiziellen Besichtigung der Parzelle nach Artikel 19 festgestellt wurde.
 
-1 Ein Materialposten wird anerkannt, wenn:
+<sup>5</sup> Die Befestigung der im Artikel 23 genannten Etiketten erfolgt gemäss den Weisungen des Bundesamtes und unter der Verantwortung des Produzenten. Dieser führt über Verpackung und Etikettierung laufend Buch.
 
-a.
+<sup>6</sup> Das Bundesamt kann die Einhaltung der Bestimmungen dieses Artikels jederzeit am Produktions-, Verarbeitungs- oder Lagerort kontrollieren.
 
-er aus einer registrierten Parzelle stammt; und
+## 6. Abschnitt: Inverkehrbringen
 
-b.
+###### Art. 22 Inverkehrbringen
 
-die Parzelle zur Produktion von anerkanntem Material zugelassen ist.
+<sup>1</sup> Als anerkanntes Material in Verkehr gebracht werden darf nur Vermehrungsmaterial und Pflanzgut der Kategorien Vorstufen-, Basis- und zertifiziertes Material, das die im Anhang 3 festgelegten Anforderungen erfüllt.
 
-2 Der Produzent hat jede Parzelle beim Bundesamt zu melden.
-3 Die
+<sup>2</sup> Anerkanntes Vermehrungsmaterial und Pflanzgut darf nur in homogenen Posten, in gemäss den Anforderungen nach Artikel 21 verschlossenen und mit einer offiziellen Etikette versehenen Packungen in Verkehr gebracht werden. Hiervon ausgenommen ist der Verkauf kleiner Mengen an private Verbraucher zu nichtberuflichen Zwecken.
 
-Vermehrungsparzellen werden zur Produktion von anerkanntem Material
-zugelassen, wenn sie die Anforderungen nach Anhang 2 erfüllen. Die Parzellen werden bei offiziellen Besuchen eines vom Bundesamt anerkannten Kontrolleurs dahingehend geprüft.
+<sup>3</sup> Die Bestimmungen der Pflanzenschutzverordnung vom 28. Februar 2001[^12] bleiben vorbehalten.[^13]
 
-4 Die Anerkennung eines Postens ist während eines Jahres ab Zulassung der Parzelle
+<sup>4</sup> Sofern es die phytosanitäre Qualität des Vermehrungsmaterials und Pflanzguts erfordert, kann das Bundesamt dessen Behandlung mit Pflanzenbehandlungsmitteln oder einem anderen wirksamen Verfahren gegen Krankheiten und Schädlinge verlangen, die durch dieses Material verbreitet werden.
 
-gültig.
-5 Bei Verdacht auf Schädlingsbefall kann der Kontrolleur dem Vermehrungsmaterial
+###### Art. 23 Etikette
 
-eine Probe entnehmen und diese in einem zugelassenen Labor überprüfen lassen.
-6 Bei Ablehnung der Parzelle kann der Produzent innerhalb einer Frist von drei
+<sup>1</sup> Die Verpackungen sind auf der Aussenseite mit einer den Anforderungen nach Anhang 5 entsprechenden offiziellen Etikette zu versehen.
 
-Arbeitstagen nach ihrer Mitteilung schriftlich beim Bundesamt Einsprache erheben.
-Das Bundesamt führt innert vier Tagen nach Eingang der Einsprache eine endgültige
-Gegenexpertise durch. Innerhalb dieser Frist dürfen keine Veränderungen am
-Zustand der Kulturen vorgenommen werden.
+<sup>2</sup> ...[^14]
 
-7
+###### Art. 24 Ausländisches Vermehrungsmaterial und Pflanzgut
 
-916.151.2
+<sup>1</sup> Das Bundesamt erlässt eine Liste der Länder, deren Anforderungen an die Produktion und das Inverkehrbringen von anerkanntem Material als äquivalent anerkannt werden.
 
-Landwirtschaft
+<sup>2</sup> Im Ausland produziertes Vermehrungsmaterial der Kategorien Vorstufen- und Basismaterial darf nur mit Bewilligung des Bundesamtes in die Schweiz importiert werden.
 
-5. Abschnitt: Aufbereitung der Posten
-Art. 20
+<sup>3</sup> Die Bestimmungen der Pflanzenschutzverordnung vom 28. Februar 2001[^15] bleiben vorbehalten.[^16]
 
-Handhabung der Posten
+# 2. Kapitel: Besondere Bestimmungen
 
-1 Vermehrungsmaterial und Pflanzgut ist bei Produktion, Ernte und Lagerung in
+###### Art. 25-26[^17]
 
-getrennten und einzeln beschrifteten Posten zu halten.
-2 Wird vorbehaltlich der Bestimmungen von Artikel 18 Absatz 2 Vermehrungsma-
+###### Art. 27
 
-terial oder Pflanzgut unterschiedlicher Herkunft bei Verpackung, Lagerung, Transport oder Lieferung zusammengebracht oder vermischt, hat der Produzent über die
-Zusammenstellung des Postens und den Ursprung der verschiedenen Komponenten
-Buch zu führen.
-Art. 21
+In Abweichung von Artikel 5 Absatz 1 Buchstabe b kann das Bundesamt erlauben, dass Vorstufenmaterial aus registrierten Produktionsparzellen stammt, deren Mutterpflanzen den Anforderungen an im Nuklearstock aufbewahrtes Material entsprechen.
 
-Packungen, Verschluss, Etikettierung
+# 3. Kapitel: Schlussbestimmungen
 
-1 Die Packungen werden unter der Verantwortung des Produzenten verschlossen.
-2 Die Packungen sind mit einem Verschlusssystem zu verschliessen, das nicht wie-
-
-derverwendbar ist oder das die Etikette integriert, damit der Verschluss oder die
-Etikette beim Öffnen beschädigt wird.
-3 Die Anforderungen an die Verpackung von Vermehrungsmaterial sind im An-
-
-hang 4 definiert.
-4 Die Verteilung der offiziellen Etiketten erfolgt unter der Aufsicht des Bundesamtes
-
-entsprechend dem Produktionspotential, das bei der offiziellen Besichtigung der
-Parzelle nach Artikel 19 festgestellt wurde.
-5 Die Befestigung der im Artikel 23 genannten Etiketten erfolgt gemäss den Weisun-
-
-gen des Bundesamtes und unter der Verantwortung des Produzenten. Dieser führt
-über Verpackung und Etikettierung laufend Buch.
-6 Das Bundesamt kann die Einhaltung der Bestimmungen dieses Artikels jederzeit
-
-am Produktions-, Verarbeitungs- oder Lagerort kontrollieren.
-
-6. Abschnitt: Inverkehrbringen
-Art. 22
-
-Inverkehrbringen
-
-1 Als anerkanntes Material in Verkehr gebracht werden darf nur Vermehrungsma-
-
-terial und Pflanzgut der Kategorien Vorstufen-, Basis- und zertifiziertes Material,
-das die im Anhang 3 festgelegten Anforderungen erfüllt.
-2 Anerkanntes Vermehrungsmaterial und Pflanzgut darf nur in homogenen Posten, in
-
-gemäss den Anforderungen nach Artikel 21 verschlossenen und mit einer offiziellen
-Etikette versehenen Packungen in Verkehr gebracht werden. Hiervon ausgenommen
-ist der Verkauf kleiner Mengen an private Verbraucher zu nichtberuflichen Zwecken.
-
-8
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-916.151.2
-
-3 Die Bestimmungen der Pflanzenschutzverordnung vom 28. Februar 200111 bleiben
-vorbehalten.12
-4 Sofern es die phytosanitäre Qualität des Vermehrungsmaterials und Pflanzguts
-erfordert, kann das Bundesamt dessen Behandlung mit Pflanzenbehandlungsmitteln
-oder einem anderen wirksamen Verfahren gegen Krankheiten und Schädlinge verlangen, die durch dieses Material verbreitet werden.
-
-Art. 23
-
-Etikette
-
-1 Die Verpackungen sind auf der Aussenseite mit einer den Anforderungen nach
-
-Anhang 5 entsprechenden offiziellen Etikette zu versehen.
-2 ...13
-
-Art. 24
-
-Ausländisches Vermehrungsmaterial und Pflanzgut
-
-1 Das Bundesamt erlässt eine Liste der Länder, deren Anforderungen an die Produk-
-
-tion und das Inverkehrbringen von anerkanntem Material als äquivalent anerkannt
-werden.
-2 Im
-
-Ausland produziertes Vermehrungsmaterial der Kategorien Vorstufen- und
-Basismaterial darf nur mit Bewilligung des Bundesamtes in die Schweiz importiert
-werden.
-
-3 Die Bestimmungen der Pflanzenschutzverordnung vom 28. Februar 200114 bleiben
-vorbehalten.15
-
-2. Kapitel: Besondere Bestimmungen
-...
-Art. 25-2616
-
-11
-12
-13
-14
-15
-16
-
-SR 916.20
-Fassung gemäss Ziff. I der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
-Aufgehoben durch Ziff. V 18 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-SR 916.20
-Fassung gemäss Ziff. I der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
-Aufgehoben durch Ziff. I der V des EVD vom 2. Nov. 2006, mit Wirkung
-seit 1. Jan. 2007 (AS 2006 5189).
-
-9
-
-916.151.2
-
-Landwirtschaft
-
-...17
-Art. 27
-In Abweichung von Artikel 5 Absatz 1 Buchstabe b kann das Bundesamt erlauben,
-dass Vorstufenmaterial aus registrierten Produktionsparzellen stammt, deren Mutterpflanzen den Anforderungen an im Nuklearstock aufbewahrtes Material entsprechen.
-
-3. Kapitel: Schlussbestimmungen
-Art. 28
-
-Vollzug
+###### Art. 28 Vollzug
 
 Das Bundesamt vollzieht diese Verordnung.
-Art. 2918
-Art. 30
 
-Inkrafttreten
+###### Art. 29[^18]
+
+###### Art. 30 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1999 in Kraft.
 
-17
-18
+Anhang 1
 
-10
-
-Aufgehoben durch Ziff. I der V des EVD vom 2. Nov. 2006, mit Wirkung seit
-1. Jan. 2007 (AS 2006 5189).
-Aufgehoben durch Ziff. V 18 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-916.151.2
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-Anhang 119
 (Art. 6, 7, 17)
 
-Anforderungen an die Vermehrungsparzellen für die Produktion
-von anerkanntem Material
-1
+# Anforderungen an die Vermehrungsparzellen für die Produktion von anerkanntem Material
 
-Apfel, Aprikose, Kirsche, Sauerkirsche,
-Zwetschge/Pflaume, Pfirsich, Birne, Quitte
-Bodenanforderungen
+## 1 Apfel, Aprikose, Kirsche, Sauerkirsche, Zwetschge/Pflaume, Pfirsich, Birne, Quitte
 
-1.1
-a.
+### 1.1 Bodenanforderungen
 
-Der Boden muss durchlässig und korrekt entwässert sein und darf weder
-Verdichtungen noch Staunässe aufweisen.
+- a. Der Boden muss durchlässig und korrekt entwässert sein und darf weder Verdichtungen noch Staunässe aufweisen.
+- b. Der Boden muss zur obstbaulichen Bewirtschaftung geeignet sein.
+- c. Die Parzelle muss tief gepflügt und von allen holzartigen Pflanzenresten befreit sein.
+- d. Die Vorkulturen der letzten fünf Jahre dürfen keine Symptome von *Agrobacterium tumefaciens* aufgewiesen haben.
+- e. Bei Steinobst-Vermehrungsparzellen muss der Boden frei sein von Nematoden, die Viren übertragen können (*Longidorus*, *Xiphinema*).
 
-b.
+### 1.2 Anforderungen für die Anlage von Vermehrungsparzellen
 
-Der Boden muss zur obstbaulichen Bewirtschaftung geeignet sein.
+- a.
+  Vermehrungsparzellen sind in Parzellen anzulegen, die nicht für Kulturen von verholzenden Pflanzen einer minderen Kategorie eingesetzt wurden:
+  - – während der letzten fünf Jahre bei Vermehrungsparzellen für die Produktion von Basismaterial;
+  - – während der letzten drei Jahre bei Vermehrungsparzellen für die Produktion von anerkanntem Material;
+- Unter verholzenden Pflanzen einer minderen Kategorie sind alle Pflanzen zu verstehen, die nicht zur Anpflanzung in der Vermehrungsparzelle verwendet werden können (z. B. bei Vermehrungsparzellen für die Produktion von Basis-material, Pflanzen der Kategorien Basismaterial und zertifiziertes Material sowie nicht anerkannte Pflanzen).
+- b. Sorten, Klone, Veredelungskombinationen und Pflanzen verschiedener Herkunft sind getrennt voneinander zu pflanzen und so zu bezeichnen, dass die oben aufgeführten Elemente zu erkennen sind.
+- c. In Steinobst-Vermehrungsparzellen dürfen die Pflanzen nicht zum Blühen kommen.
 
-c.
+### 1.3 Anforderungen in Bezug auf die Isolation der Vermehrungsparzellen
 
-Die Parzelle muss tief gepflügt und von allen holzartigen Pflanzenresten
-befreit sein.
+Folgende Isolationsdistanzen müssen bei Pflanzen eingehalten werden, die einen Befall verursachen könnten:
 
-d.
+| Vermehrungsparzellen für die Produktion: | Pflanzen, die Befall verursachen können |  |  |  |
+|---|---|---|---|---|
+|  | Apfel, Birne, Quitte | Aprikose, Kirsche, Sauerkirsche, <br>Zwetschge/Pflaume, Pfirsich |  |  |
+|  | Vermehrungsmaterial minderer Kategorie | Obstbäume <br>in Produktion | Vermehrungsmaterial minderer Kategorie | Obstbäume <br>in Produktion |
+| von Unterlagen |  |  |  |  |
+| – Basis | 10 m<sup>1</sup> | 50 m | 10 m<sup>1</sup> | 100 m |
+| – zertifiziert | 10 m<sup>1</sup> | 50 m | 10 m<sup>1</sup> | 100 m |
+| von Edelreisern |  |  |  |  |
+| – Basis | 300 m<sup>1</sup> | 300 m | 300 m<sup>1</sup> | 300 m |
+| – zertifiziert | 10 m<sup>1</sup> | 50 m | 100 m<sup>1</sup> | 100 m |
+| von zertifiziertem Pflanzgut (Baumschulen) | 10 m | 50 m | 10 m | 100 m |
+| <sup>1</sup> Zwischen den Vermehrungsparzellen für Basismaterial und zertifiziertes Material ist kein Isolationsabstand erforderlich.Diese Abstände können verkleinert werden, wenn eine natürliche Schranke (Graben, Strasse usw.) jeden Kontakt zwischen den verschiedenen Materialkategorien ausschliesst. |  |  |  |  |
 
-Die Vorkulturen der letzten fünf Jahre dürfen keine Symptome von Agrobacterium tumefaciens aufgewiesen haben.
+### 1.4 Dauer der Registrierung einer Parzelle
 
-e.
+- a.
+  Unter Vorbehalt der Bestimmungen von Artikel 17 Absatz 5 sind die Parzellen registriert für eine Dauer von:
+  - – 10 Jahren bei Vermehrungsparzellen, die provisorisch registriert und zur Produktion von Basis-Unterlagen bestimmt sind;
+  - – 20 Jahren bei Vermehrungsparzellen für die Produktion von Basis-Unterlagen;
+  - – 12 Jahren bei Vermehrungsparzellen für die Produktion von Basis-Edelreisern;
+  - – 20 Jahren bei Vermehrungsparzellen für die Produktion von zertifizierten Unterlagen;
+  - – 8 Jahren bei Vermehrungsparzellen für die Produktion von zertifizierten Edelreisern;
+- b.
+  Die Parzellen müssen gemäss den Instruktionen des Bundesamtes neu überprüft werden:
+  - – 10 Jahre nach der Registrierung bei Vermehrungsparzellen für die Produktion von Basis-Unterlagen;
+  - – 7 Jahre nach der Registrierung bei Vermehrungsparzellen für die Produktion von Basis-Edelreisern;
+  - – im Zweifelsfall, wenn Vermehrungsparzellen für die Produktion von zertifiziertem Material eingesetzt werden sollen.
 
-Bei Steinobst-Vermehrungsparzellen muss der Boden frei sein von Nematoden, die Viren übertragen können (Longidorus, Xiphinema).
+### 1.5 Anforderungen in Bezug auf die Sortenechtheit
 
-1.2
+- a. Das zur Anlage der Vermehrungsparzelle verwendete Material muss mit der Sortenbeschreibung übereinstimmen, die bei der Eintragung der Sorte in die Sortenliste deponiert wurde.
+- b. Bei Parzellen für die Produktion von Basismaterial ist zur Prüfung der Sortenechtheit pro Sorte bzw. Klon eine Pflanze so zu kultivieren, dass sie zum Fruchten gebracht werden kann. Sofern das zur Anpflanzung einer Sorte oder eines Klons verwendete Material verschiedener Herkunft ist, muss die Sortenechtheit für jede einzelne Herkunft kontrolliert werden.
+- c. Bei Aprikosen, Kirschen, Sauerkirschen, Zwetschgen/Pflaumen und Pfirsichen sind die zur Prüfung der Sortenechtheit verwendeten Pflanzen in einer Parzelle anzulegen, die mindestens 100 m von der Vermehrungsparzelle entfernt ist.
 
-Anforderungen für die Anlage von Vermehrungsparzellen
+## 2 Erdbeere
 
-a.
+### 2.1 Bodenanforderungen
 
-Vermehrungsparzellen sind in Parzellen anzulegen, die nicht für Kulturen
-von verholzenden Pflanzen einer minderen Kategorie eingesetzt wurden:
-– während der letzten fünf Jahre bei Vermehrungsparzellen für die Produktion von Basismaterial;
-– während der letzten drei Jahre bei Vermehrungsparzellen für die Produktion von anerkanntem Material;
-Unter verholzenden Pflanzen einer minderen Kategorie sind alle Pflanzen zu
-verstehen, die nicht zur Anpflanzung in der Vermehrungsparzelle verwendet
-werden können (z.B. bei Vermehrungsparzellen für die Produktion von
-Basismaterial, Pflanzen der Kategorien Basismaterial und zertifiziertes
-Material sowie nicht anerkannte Pflanzen).
+- a. Der Boden muss durchlässig und korrekt entwässert sein und darf weder Verdichtungen noch Staunässe aufweisen.
+- b. Der Boden muss frei sein von Nematoden, die Viren übertragen können (*Longidorus*, *Xiphinema*).
 
-b.
+### 2.2 Anforderungen für die Anlage von Vermehrungsparzellen
 
-Sorten, Klone, Veredelungskombinationen und Pflanzen verschiedener Herkunft sind getrennt voneinander zu pflanzen und so zu bezeichnen, dass die
-oben aufgeführten Elemente zu erkennen sind.
+- a. Die Vermehrungsparzellen sind in Parzellen anzulegen, auf denen während der letzten fünf Jahre keine Erdbeeren angebaut worden sind.
+- b. Innerhalb der gleichen Parzelle müssen die Sorten in Blöcken angepflanzt werden, die mindestens durch eine freie Pflanzreihe voneinander getrennt sind.
+- c. Wenn die Kontrolle im Mai einen positiven Stengelälchen-Befund ergibt, muss der Boden mit Schwarzplastik abgedeckt werden.
 
-c.
+### 2.3 Anforderungen in Bezug auf die Isolation der Vermehrungsparzellen
 
-In Steinobst-Vermehrungsparzellen dürfen die Pflanzen nicht zum Blühen
-kommen.
+Die Vermehrungsparzellen sind von Erdbeerkulturen und Vermehrungsparzellen für nicht anerkanntes Material durch eine Distanz von mindestens 50 m zu isolieren.
 
-19
+### 2.4 Anforderungen in Bezug auf die Sortenechtheit
 
-Bereinigt gemäss Ziff. II der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
+- a. Das zur Anlage der Vermehrungsparzelle verwendete Material muss mit der Sortenbeschreibung übereinstimmen, die bei der Eintragung der Sorte in die Sortenliste deponiert wurde.
+- b. Zur Prüfung der Sortenechtheit sind pro Sorte fünf Pflanzen so zu kultivieren, dass sie zum Fruchten gebracht werden können. Sofern das zur Anpflanzung einer Sorte oder eines Klons verwendete Material verschiedener Herkunft ist, muss die Sortenechtheit für jede einzelne Herkunft kontrolliert werden.
+- c. Die zur Prüfung der Sortenechtheit verwendeten Pflanzen sind in der Vermehrungsparzelle in einem separaten Block anzulegen.
 
-11
+Anhang 2
 
-916.151.2
-
-1.3
-
-Landwirtschaft
-
-Anforderungen in Bezug auf die Isolation
-der Vermehrungsparzellen
-
-Folgende Isolationsdistanzen müssen bei Pflanzen eingehalten werden, die einen
-Befall verursachen könnten:
-Vermehrungsparzellen für die Produktion:
-
-Pflanzen, die Befall verursachen können
-Apfel, Birne, Quitte
-
-Aprikose, Kirsche, Sauerkirsche, Zwetschge/Pflaume,
-Pfirsich
-
-Vermehrungsmaterial minderer Kategorie
-
-Obstbäume in
-Produktion
-
-Vermehrungsmaterial minderer Kategorie
-
-Obstbäume
-in Produktion
-
-von Unterlagen
-– Basis
-– zertifiziert
-
-10 m1
-10 m1
-
-50 m
-50 m
-
-10 m1
-10 m1
-
-100 m
-100 m
-
-von Edelreisern
-– Basis
-– zertifiziert
-
-300 m1
-10 m1
-
-300 m
-50 m
-
-300 m1
-100 m1
-
-300 m
-100 m
-
-10 m
-
-50 m
-
-10 m
-
-100 m
-
-von zertifiziertem Pflanzgut
-(Baumschulen)
-1
-
-Zwischen den Vermehrungsparzellen für Basismaterial und zertifiziertes Material ist kein
-Isolationsabstand erforderlich.
-Diese Abstände können verkleinert werden, wenn eine natürliche Schranke (Graben,
-Strasse usw.) jeden Kontakt zwischen den verschiedenen Materialkategorien ausschliesst.
-
-1.4
-a.
-
-12
-
-Dauer der Registrierung einer Parzelle
-Unter Vorbehalt der Bestimmungen von Artikel 17 Absatz 5 sind die Parzellen registriert für eine Dauer von:
-– 10 Jahren bei Vermehrungsparzellen, die provisorisch registriert und
-zur Produktion von Basis-Unterlagen bestimmt sind;
-– 20 Jahren bei Vermehrungsparzellen für die Produktion von Basis–
-Unterlagen;
-– 12 Jahren bei Vermehrungsparzellen für die Produktion von BasisEdelreisern;
-– 20 Jahren bei Vermehrungsparzellen für die Produktion von zertifizierten Unterlagen;
-– 8 Jahren bei Vermehrungsparzellen für die Produktion von zertifizierten
-Edelreisern;
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-b.
-
-1.5
-
-916.151.2
-
-Die Parzellen müssen gemäss den Instruktionen des Bundesamtes neu überprüft werden:
-– 10 Jahre nach der Registrierung bei Vermehrungsparzellen für die Produktion von Basis-Unterlagen;
-– 7 Jahre nach der Registrierung bei Vermehrungsparzellen für die Produktion von Basis-Edelreisern;
-– im Zweifelsfall, wenn Vermehrungsparzellen für die Produktion von
-zertifiziertem Material eingesetzt werden sollen.
-
-Anforderungen in Bezug auf die Sortenechtheit
-
-a.
-
-Das zur Anlage der Vermehrungsparzelle verwendete Material muss mit der
-Sortenbeschreibung übereinstimmen, die bei der Eintragung der Sorte in die
-Sortenliste deponiert wurde.
-
-b.
-
-Bei Parzellen für die Produktion von Basismaterial ist zur Prüfung der Sortenechtheit pro Sorte bzw. Klon eine Pflanze so zu kultivieren, dass sie zum
-Fruchten gebracht werden kann. Sofern das zur Anpflanzung einer Sorte oder eines Klons verwendete Material verschiedener Herkunft ist, muss die
-Sortenechtheit für jede einzelne Herkunft kontrolliert werden.
-
-c.
-
-Bei Aprikosen, Kirschen, Sauerkirschen, Zwetschgen/Pflaumen und Pfirsichen sind die zur Prüfung der Sortenechtheit verwendeten Pflanzen in einer
-Parzelle anzulegen, die mindestens 100 m von der Vermehrungsparzelle entfernt ist.
-
-2
-2.1
-
-Erdbeere
-Bodenanforderungen
-
-a.
-
-Der Boden muss durchlässig und korrekt entwässert sein und darf weder
-Verdichtungen noch Staunässe aufweisen.
-
-b.
-
-Der Boden muss frei sein von Nematoden, die Viren übertragen können
-(Longidorus, Xiphinema).
-
-2.2
-
-Anforderungen für die Anlage von Vermehrungsparzellen
-
-a.
-
-Die Vermehrungsparzellen sind in Parzellen anzulegen, auf denen während
-der letzten fünf Jahre keine Erdbeeren angebaut worden sind.
-
-b.
-
-Innerhalb der gleichen Parzelle müssen die Sorten in Blöcken angepflanzt
-werden, die mindestens durch eine freie Pflanzreihe voneinander getrennt
-sind.
-
-c.
-
-Wenn die Kontrolle im Mai einen positiven Stengelälchen-Befund ergibt,
-muss der Boden mit Schwarzplastik abgedeckt werden.
-
-13
-
-916.151.2
-
-2.3
-
-Landwirtschaft
-
-Anforderungen in Bezug auf die Isolation
-der Vermehrungsparzellen
-
-Die Vermehrungsparzellen sind von Erdbeerkulturen und Vermehrungsparzellen für
-nicht anerkanntes Material durch eine Distanz von mindestens 50 m zu isolieren.
-
-2.4
-
-14
-
-Anforderungen in Bezug auf die Sortenechtheit
-
-a.
-
-Das zur Anlage der Vermehrungsparzelle verwendete Material muss mit der
-Sortenbeschreibung übereinstimmen, die bei der Eintragung der Sorte in die
-Sortenliste deponiert wurde.
-
-b.
-
-Zur Prüfung der Sortenechtheit sind pro Sorte fünf Pflanzen so zu kultivieren, dass sie zum Fruchten gebracht werden können. Sofern das zur
-Anpflanzung einer Sorte oder eines Klons verwendete Material verschiedener Herkunft ist, muss die Sortenechtheit für jede einzelne Herkunft kontrolliert werden.
-
-c.
-
-Die zur Prüfung der Sortenechtheit verwendeten Pflanzen sind in der Vermehrungsparzelle in einem separaten Block anzulegen.
-
-916.151.2
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-Anhang 220
 (Art. 6, 7, 9, 13, 15, 19)
 
-Anforderungen für die Zulassung von Vermehrungsparzellen für
-die Produktion von anerkanntem Material
-1
+# Anforderungen für die Zulassung von Vermehrungsparzellen für die Produktion von anerkanntem Material
 
-Allgemeine Anforderungen
+## 1 Allgemeine Anforderungen
 
-Die Vermehrungsparzellen dürfen keine der Schadorganismen aufweisen, die im
-Anhang 1 der Verordnung vom 5. März 196221 über Pflanzenschutz und in der Verordnung des EVD vom 25. Januar 198222 über die Meldung von gemeingefährlichen
-Schädlingen beschrieben sind.
+Die Vermehrungsparzellen dürfen keine der Schadorganismen aufweisen, die im Anhang 1 der Verordnung vom 5. März 1962[^19] über Pflanzenschutz und in der Verordnung des WBF vom 25. Januar 1982[^20] über die Meldung von gemeingefährlichen Schädlingen beschrieben sind.
 
-2
-
-Besondere Anforderungen
+## 2 Besondere Anforderungen
 
 Bei der offiziellen Besichtigung dürfen die folgenden Toleranzwerte nicht überschritten werden:
 
-2.1
+### 2.1 Apfel
+
+|  | Befallene Pflanzen in % |  |
+|---|---|---|
+| Insekten und Milben in allen Entwicklungsstadien: |  |  |
+| *Anarsia lineatella* | Pfirsichmotte | 1 |
+| *Eriosoma lanigerum* | Blutlaus | 5 |
+| *Epidiaspis leperii* | Rote Obstbaumschildlaus | 3 |
+| *Pseudolacapsis pentagona* | Maulbeerschildlaus | 3 |
+| *Eulecanium spp.* | Napfschildläuse | 3 |
+| *Lepidosaphes ulmi* | Kommaschildlaus | 3 |
+| *Quadraspidiotus spp.* | Schildläuse der Gattung<br>*Quadraspidiotus* | <br>0 |
+| *Aphis pomi* | Grüne Apfelblattlaus | 5 |
+| *Synanthedon myopaeformis* | Apfelglasflügler | 1 |
+| *Operophthera brumata* | Kleiner Frostspanner | 5 |
+| *Capnodis tenebrionis* | Schwarzer Obstbaumprachtkäfer | 1 |
+| *Aculus schlechtendali* | Apfelrostmilbe | 3 |
+| *Phyllocoptes spp.* | Pockenmilben der Gattung *Phyllocoptes* | 3 |
+| *Panonychus ulmi* | Rote Spinne | 5 |
+| *Tetranychus urticae* | Gemeine Spinnmilbe | 5 |
+| *Dysaphis plantaginea* | Mehlige Apfelblattlaus | 3 |
+| Bakterien: |  |  |
+| *Agrobacterium tumefaciens* | Wurzelkropf | 0,2 |
+| *Pseudomonas syringae*<br>pv. *Syringae* | Bakterienbrand des Apfels | 3 |
+| Viren und virusähnliche Organismen: |  |  |
+| Apple chlorotic leaf spot trichovirus | Chlorotische Blattfleckung | 0 |
+| Apple mosaic ilarvirus | Apfelmosaik | 0 |
+| Apple stem grooving<br>capillovirus | Stammfurchung | 0 |
+| Apple rubbery wood | Gummiholzkrankheit | 0 |
+| Apple stem pitting | Stammnarbung | 0 |
+| Bumpy fruit of Ben Davis |  | 0 |
+| Flat limb | Rillenkrankheit | 0 |
+| Green crinkle |  | 0 |
+| Horeschoe wound |  | 0 |
+| Platycarpa scaly bark |  | 0 |
+| Ringspot |  | 0 |
+| Rough skin | Viröse Berostung | 0 |
+| Russet wart | Viröse Warzenkrankheit | 0 |
+| Spy epinasty and decline | Spy-Verfall | 0 |
+| Star crack | Sternrissigkeit | 0 |
+| Pilze: |  |  |
+| *Armillariella mellea* | Hallimasch | 0 |
+| *Stereum purpureum* | Echter Bleiglanz | 0 |
+| *Nectria galligena* | Obstbaumkrebs | 0 |
+| *Phytophtora*spp. | Kragenfäule | 0 |
+| *Rosellinia necatrix* | Wurzelschimmel | 0 |
+| *Venturia*spp. | Schorf | 5 |
+| *Verticillium*spp. | Verticillium-Welke | 0 |
+| *Podosphera leuchotricha* | Mehltau | 5 |
+| *Eutypa*spp. | Eutypa | 0 |
+| *Gloeosporium*spp. | Rindenbrand | 0 |
+| *Monilia*spp. | Monilia | 3 |
+| *Phoma*spp. | Phoma | 0 |
+| *Phomopsis*spp. | Phomopsis | 0 |
+| *Fusarium*spp. | Fusarium-Welke | 0 |
+
+### 2.2 Birne und Quitte
+
+|  | Befallene Pflanzen in % |  |
+|---|---|---|
+| Insekten und Milben in allen Entwicklungsstadien: |  |  |
+| *Anarsia lineatella* | Pfirsichmotte | 1 |
+| *Eriosoma lanigerum* | Blutlaus | 5 |
+| *Epidiaspis leperii* | Rote Obstbaumschildlaus | 3 |
+| *Pseudolacapsis pentagona* | Maulbeerschildlaus | 3 |
+| *Eulecanium spp.* | Napfschildläuse | 3 |
+| *Lepidosaphes ulmi* | Kommaschildlaus | 3 |
+| *Quadraspidiotus*spp. | Schildläuse der Gattung<br>Quadraspidiotus | 0 |
+| *Synanthedon myopaeformis* | Apfelglasflügler | 1 |
+| *Operophthera brumata* | Kleiner Frostspanner | 5 |
+| *Capnodis tenebrionis* | Schwarzer Obstbaumprachtkäfer | 1 |
+| *Epitrimerus pyri* | Birnenblattrandgallmilbe | 3 |
+| *Phytoptus pyri* | Birnenpockenmilbe | 3 |
+| *Panonychus ulmi* | Rote Spinne | 5 |
+| *Tetranychus urticae* | Gemeine Spinnmilbe | 5 |
+| Bakterien: |  |  |
+| *Agrobacterium tumefaciens* | Wurzelkropf | 0,2 |
+| *Pseudomonas syringae**<br>*pv.*Syringae* | Birnenblütenbrand | 3 |
+| Viren und virusähnliche Organismen: |  |  |
+| Apple chlorotic leaf spot trichovirus | Chlorotische Blattfleckung | 0 |
+| Apple stem grooving<br>capillovirus | Stammfurchung | 0 |
+| Apple stem pitting | Stammnarbung | 0 |
+| Bark necrosis | Rindennekrose | 0 |
+| Bark split | Rindenrissigkeit | 0 |
+| Blister canker | Blasiger Rindenkrebs | 0 |
+| Quince sooty ringspot | Russringfleckenkrankheit | 0 |
+| Quince yellow blotch |  | 0 |
+| Rough bark |  | 0 |
+| Rubbery wood | Gummiholzkrankheit | 0 |
+| Stony pit | Steinigkeit | 0 |
+| Vein yellows / Red mottle | Adernvergilbung/Rotfleckigkeit | 0 |
+| Pilze: |  |  |
+| *Armillariella mellea* | Hallimasch | 0 |
+| *Stereum purpureum* | Echter Bleiglanz | 0 |
+| *Nectria galligena* | Obstbaumkrebs | 0 |
+| *Phytophtora*spp. | Kragenfäule | 0 |
+| *Rosellinia necatrix* | Wurzelschimmel | 0 |
+| *Verticillium*spp. | Verticillium-Welke | 0 |
+| *Podosphera leuchotricha* | Mehltau | 5 |
+| *Eutypa*spp. | Eutypa | 0 |
+| *Gloeosporium*spp. | Rindenbrand | 0 |
+| *Monilia*spp. | Monilia | 3 |
+| *Phoma*spp. | Phoma | 0 |
+| *Phomopsis*spp. | Phomopsis | 0 |
+| *Fusarium*spp. | Fusarium-Welke | 0 |
+
+### 2.3 Kirsche und Sauerkirsche
+
+|  | Befallene Pflanzen in % |  |
+|---|---|---|
+| Insekten, Milben und Nematoden in allen Entwicklungsstadien |  |  |
+| *Anarsia lineatella* | Pfirsichmotte | 1 |
+| *Eriosoma lanigerum* | Blutlaus | 5 |
+| *Epidiaspis leperii* | Rote Obstbaumschildlaus | 3 |
+| *Pseudolacapsis pentagona* | Maulbeerschildlaus | 3 |
+| *Eulecanium*spp. | Napfschildläuse | 3 |
+| *Lepidosaphes ulmi* | Kommaschildlaus | 3 |
+| *Quadraspidiotus*spp. | Schildläuse der Gattung Quadraspidiotus | 0 |
+| *Synanthedon myopaeformis* | Apfelglasflügler | 1 |
+| *Operophthera brumata* | Kleiner Frostspanner | 5 |
+| *Capnodis tenebrionis* | Schwarzer Obstbaumprachtkäfer | 1 |
+| *Panonychus ulmi* | Rote Spinne | 5 |
+| *Tetranychus urticae* | Gemeine Spinnmilbe | 5 |
+| *Meloidogyne*spp. | Wurzelgallenälchen | 3 |
+| Bakterien: |  |  |
+| *Agrobacterium tumefaciens* | Wurzelkropf | 0,2 |
+| *Pseudomonas syringae**<br>*pv.*syringae* | Bakterienbrand | 3 |
+| *Pseudomonas syringae**<br>*pv.*mors prunorum* | Bakterienbrand | 3 |
+| Viren und virusähnliche Organismen: |  |  |
+| Apple chlorotic leaf spot trichovirus | Chlorotische Blattfleckung | 0 |
+| Apple mosaic ilarvirus | Apfelmosaik | 0 |
+| Arabis mosaic nepovirus | Arabis-Mosaik | 0 |
+| Cherry green ring mottle virus | Grüne Ringfleckenkrankheit der Sauerkirsche | 0 |
+| Cherry leaf roll nepovirus | Blattrollkrankheit der Süsskirsche | 0 |
+| Petunia asteroid mosaic tombusvirus |  | 0 |
+| Prune dwarf ilarvirus | Chlorotische Ringfleckekrankheit | 0 |
+| Prunus necrotic ringspot ilarvirus | Nekrotische Ringfleckenkrankheit | 0 |
+| Raspberry ringspot nepovirus | Pfeffinger Krankheit | 0 |
+| Strawberry latent ringspot<br>nepovirus |  | 0 |
+| Tomato black ring nepovirus |  | 0 |
+| European rusty mottle | Europäische Rostfleckenkrankheit | 0 |
+| Little cherry | Kleinfrüchtigkeit der Kirsche | 0 |
+| Necrotic rusty mottle | Nekrotische Rostfleckenkrankheit | 0 |
+| Shirofugen stunt |  | 0 |
+| Pilze: |  |  |
+| Armillariella mellea | Hallimasch | 0 |
+| Stereum purpureum | Echter Bleiglanz | 0 |
+| Nectria galligena | Obstbaumkrebs | 0 |
+| Rosellinia necatrix | Wurzelschimmel | 0 |
+| Verticillium spp. | Verticillium-Welke | 0 |
+| Eutypa spp. | Eutypa | 0 |
+| Monilia spp. | Monilia | 3 |
+| Fusarium spp. | Fusarium-Welke | 0 |
+| Valsa spp. | Valsakrankheit | 0 |
+
+### 2.4 Zwetschge/Pflaume
+
+|  | Befallene Pflanzen in % |  |
+|---|---|---|
+| Insekten, Milben und Nematoden in allen Entwicklungsstadien: |  |  |
+| *Anarsia lineatella* | Pfirsichmotte | 1 |
+| *Epidiaspis leperii* | Rote Obstbaumschildlaus | 3 |
+| *Pseudolacapsis pentagona* | Maulbeerschildlaus | 3 |
+| *Eulecanium*spp. | Napfschildläuse | 3 |
+| *Lepidosaphes ulmi* | Kommaschildlaus | 3 |
+| *Quadraspidiotus*spp. | Schildläuse der Gattung Quadraspidiotus | 0 |
+| *Synanthedon myopaeformis* | Apfelglasflügler | 1 |
+| *Operophthera brumata* | Kleiner Frostspanner | 5 |
+| *Capnodis tenebrionis* | Schwarzer Obstbaumprachtkäfer | 1 |
+| *Aculus*spp. | Rostmilben | 3 |
+| *Phyllocoptes*spp. | Pockenmilben | 3 |
+| *Panonychus ulmi* | Rote Spinne | 5 |
+| *Tetranychus urticae* | Gemeine Spinnmilbe | 5 |
+| *Meloidogyne*spp. | Wurzelgallenälchen | 3 |
+| Bakterien: |  |  |
+| *Agrobacterium tumefaciens* | Wurzelkropf | 0,2 |
+| *Pseudomonas syringae**<br>*pv.*syringae* | Bakterienbrand | 3 |
+| *Pseudomonas syringae**<br>*pv.*mors prunorum* | Bakterienbrand | 3 |
+| Viren und virusähnliche Organismen: |  |  |
+| Apple chlorotic leaf spot trichovirus | Pseudopockenkrankheit | 0 |
+| Apple mosaic ilarvirus | Bandmosaik | 0 |
+| Myrobalan latent ringspot<br>nepovirus |  | 0 |
+| Prune dwarf ilarvirus | Weidenblätterigkeit | 0 |
+| Prunus necrotic ringspot<br>ilarvirus | Ringfleckenkrankheit | 0 |
+| Pilze: |  |  |
+| *Armillariella mellea* | Hallimasch | 0 |
+| *Stereum purpureum* | Echter Bleiglanz | 0 |
+| *Nectria galligena* | Obstbaumkrebs | 0 |
+| *Rosellinia necatrix* | Wurzelschimmel | 0 |
+| *Verticillium*spp. | Verticillium-Welke | 0 |
+| *Eutypa*spp. | Eutypa | 0 |
+| *Monilia*spp. | Monilia | 3 |
+| *Fusarium*spp. | Fusarium-Welke | 0 |
+| *Valsa*spp. | Valsakrankheit | 0 |
+
+### 2.5 Aprikose und Pfirsich
+
+|  | Befallene Pflanzen in % |  |
+|---|---|---|
+| Insekten, Milben und Nematoden in allen Entwicklungsstadien: |  |  |
+| *Anarsia lineatella* | Pfirsichmotte | 1 |
+| *Eriosoma lanigerum* | Blutlaus | 5 |
+| *Myzus persicae* | Grüne Pfirsichblattlaus | 5 |
+| *Epidiaspis leperii* | Rote Obstbaumschildlaus | 3 |
+| *Pseudolacapsis pentagona* | Maulbeerschildlaus | 3 |
+| *Eulecanium*spp. | Napfschildläuse | 3 |
+| *Lepidosaphes ulmi* | Kommaschildlaus | 3 |
+| *Quadraspidiotus*spp. | Schildläuse der Gattung<br>Quadraspidiotus | 0 |
+| *Synanthedon myopaeformis* | Apfelglasflügler | 1 |
+| *Operophthera brumata* | Kleiner Frostspanner | 5 |
+| *Capnodis tenebrionis* | Schwarzer Obstbaumprachtkäfer | 1 |
+| *Panonychus ulmi* | Rote Spinne | 5 |
+| *Tetranychus urticae* | Gemeine Spinnmilbe | 5 |
+| *Meloidogyne*spp. | Wurzelgallenälchen | 3 |
+| Bakterien: |  |  |
+| *Agrobacterium tumefaciens* | Wurzelkropf | 0,2 |
+| *Pseudomonas syringae**<br>*pv.*Syringae* | Bakterienbrand | 3 |
+| *Pseudomonas syringae*pv.*mors prunorum* | Bakterienbrand | 3 |
+| Viren und virusähnliche Organismen: |  |  |
+| Aprikose: |  |  |
+| Apple chlorotic leaf spot trichovirus | Chlorotische Blattfleckung | 0 |
+| Apple mosaic ilarvirus | Mosaik | 0 |
+| Peach asteroid spot agent |  | 0 |
+| Prune dwarf ilarvirus | Ringfleckenkrankheit | 0 |
+| Prunus necrotic ringspot ilarvirus | Ringfleckenkrankheit | 0 |
+| Pfirsich: |  |  |
+| Apple chlorotic leaf spot trichovirus | Chlorotische Blattfleckung | 0 |
+| Apple mosaic ilarvirus | Mosaik | 0 |
+| Cherry green ring mottle virus | Grüne Ringfleckenkrankheit der Sauerkirsche | 0 |
+| Peach asteroid spot agent |  | 0 |
+| Peach latent mosaic viroid |  | 0 |
+| Prune dwarf ilarvirus | Ringfleckenkrankheit | 0 |
+| Prunus necrotic ringspot ilarvirus | Ringfleckenkrankheit | 0 |
+| Strawberry latent ringspot nepovirus |  | 0 |
+| Tomato black ring nepovirus |  | 0 |
+| Pilze: |  |  |
+| *Armillariella mellea* | Wurzelschimmel | 0 |
+| *Stereum purpureum* | Echter Bleiglanz | 0 |
+| *Nectria galligena* | Obstbaumkrebs | 0 |
+| *Rosellinia necatrix* | Wurzelschimmel | 0 |
+| *Taphrina deformans* | Kräuselkrankheit | 3 |
+| *Verticillium*spp. | Verticillium-Welke | 0 |
+| *Eutypa*spp. | Eutypa | 0 |
+| *Monilia*spp. | Monilia | 3 |
+| *Fusarium*spp. | Fusarium-Welke | 0 |
+| *Valsa*spp. | Valsakrankheit | 0 |
+
+### 2.6 Erdbeere
+
+|  | Befallene Pflanzen in % |  |
+|---|---|---|
+| Insekten, Milben und Nematoden in allen Entwicklungsstadien: |  |  |
+| *Tarsonemidae* | Fadenfuss, Weichhautmilben | 3 |
+| *Tetranychus urticae* | Gemeine Spinnmilbe | 5 |
+|  | Virus übertragende Blattläuse | 5 |
+| *Aphelenchoides*spp. | Blattälchen | 1 |
+| *Ditylenchus dipsaci* | Stengelälchen | 5 |
+| Bakterien: |  |  |
+| Leaf marginal chlorosis |  | 5 |
+| Viren und virusähnliche Organismen: |  |  |
+| Strawberry green petal MLO | Kelchblätterverzwergung | 0 |
+| Strawberry mottle disease | Grünscheckung | 0 |
+| Pilze: |  |  |
+| *Phytophtora*spp. | Wurzelfäule | 0 |
+| *Verticillium albo-atrum* | Verticillium-Welke | 3 |
+| *Verticillium dahliae* | Verticillium-Welke | 3 |
+| *Rhizoctonia fragariae* | Schwarze Wurzelfäule | 5 |
+| *Mycosphaerelle fragariae* | Blattflecken | 10 |
+| *Diplocarpon earliana* | Blattflecken | 10 |
+
+Anhang 3
 
-Apfel
-Befallene Pflanzen in %
-
-Insekten und Milben in allen Entwicklungsstadien:
-Anarsia lineatella
-Eriosoma lanigerum
-Epidiaspis leperii
-Pseudolacapsis pentagona
-Eulecanium spp.
-Lepidosaphes ulmi
-Quadraspidiotus spp.
-Aphis pomi
-Synanthedon myopaeformis
-Operophthera brumata
-Capnodis tenebrionis
-
-20
-21
-
-22
-
-Pfirsichmotte
-Blutlaus
-Rote Obstbaumschildlaus
-Maulbeerschildlaus
-Napfschildläuse
-Kommaschildlaus
-Schildläuse der Gattung
-Quadraspidiotus
-Grüne Apfelblattlaus
-Apfelglasflügler
-Kleiner Frostspanner
-Schwarzer Obstbaumprachtkäfer
-
-1
-5
-3
-3
-3
-3
-0
-5
-1
-5
-1
-
-Bereinigt gemäss Ziff. II der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
-[AS 1962 205 760, 1968 1485 Ziff. II Abs. 2 Ziff. 9, 1972 2868, 1974 1227, 1977 931,
-1979 750, 1982 1508, 1984 298, 1985 670 Ziff. I 9,1986 1420, 1989 86 300, 1990 770,
-1993 104 Art. 43 Ziff. 1, 1995 2006 4932 Art. 3 Ziff. 16 5627, 1997 1219, 1999 303 Ziff.
-I 15, 2000 312 Ziff. I Art. 24. AS 2001 1191 Art. 50 Ziff. 1]. Siehe heute die Pflanzenschutzverordnung vom 28. Febr. 2001 (SR 916.20).
-[AS 1982 151, 1983 1333, 1989 346, 1996 101, 1999 407 Ziff. I 3. AS 2001 1191 Art. 50
-Ziff. 2]
-
-15
-
-916.151.2
-
-Landwirtschaft
-
-Befallene Pflanzen in %
-
-Aculus schlechtendali
-Phyllocoptes spp.
-Panonychus ulmi
-Tetranychus urticae
-Dysaphis plantaginea
-
-Apfelrostmilbe
-Pockenmilben der Gattung
-Phyllocoptes
-Rote Spinne
-Gemeine Spinnmilbe
-Mehlige Apfelblattlaus
-
-3
-3
-5
-5
-3
-
-Wurzelkropf
-Bakterienbrand des Apfels
-
-0,2
-3
-
-Bakterien:
-Agrobacterium tumefaciens
-Pseudomonas syringae
-pv. Syringae
-
-Viren und virusähnliche Organismen:
-Apple chlorotic leaf spot
-trichovirus
-Apple mosaic ilarvirus
-Apple stem grooving
-capillovirus
-Apple rubbery wood
-Apple stem pitting
-Bumpy fruit of Ben Davis
-Flat limb
-Green crinkle
-Horeschoe wound
-Platycarpa scaly bark
-Ringspot
-Rough skin
-Russet wart
-Spy epinasty and decline
-Star crack
-
-Chlorotische Blattfleckung
-
-0
-
-Apfelmosaik
-Stammfurchung
-
-0
-0
-
-Gummiholzkrankheit
-Stammnarbung
-
-Viröse Berostung
-Viröse Warzenkrankheit
-Spy-Verfall
-Sternrissigkeit
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-Hallimasch
-Echter Bleiglanz
-Obstbaumkrebs
-Kragenfäule
-Wurzelschimmel
-Schorf
-Verticillium-Welke
-Mehltau
-Eutypa
-Rindenbrand
-Monilia
-Phoma
-Phomopsis
-Fusarium-Welke
-
-0
-0
-0
-0
-0
-5
-0
-5
-0
-0
-3
-0
-0
-0
-
-Rillenkrankheit
-
-Pilze:
-Armillariella mellea
-Stereum purpureum
-Nectria galligena
-Phytophtora spp.
-Rosellinia necatrix
-Venturia spp.
-Verticillium spp.
-Podosphera leuchotricha
-Eutypa spp.
-Gloeosporium spp.
-Monilia spp.
-Phoma spp.
-Phomopsis spp.
-Fusarium spp.
-16
-
-916.151.2
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-Befallene Pflanzen in %
-
-2.2
-
-Birne und Quitte
-
-Insekten und Milben in allen Entwicklungsstadien:
-Anarsia lineatella
-Eriosoma lanigerum
-Epidiaspis leperii
-Pseudolacapsis pentagona
-Eulecanium spp.
-Lepidosaphes ulmi
-Quadraspidiotus spp.
-Synanthedon myopaeformis
-Operophthera brumata
-Capnodis tenebrionis
-Epitrimerus pyri
-Phytoptus pyri
-Panonychus ulmi
-Tetranychus urticae
-
-Pfirsichmotte
-Blutlaus
-Rote Obstbaumschildlaus
-Maulbeerschildlaus
-Napfschildläuse
-Kommaschildlaus
-Schildläuse der Gattung
-Quadraspidiotus
-Apfelglasflügler
-Kleiner Frostspanner
-Schwarzer Obstbaumprachtkäfer
-Birnenblattrandgallmilbe
-Birnenpockenmilbe
-Rote Spinne
-Gemeine Spinnmilbe
-
-1
-5
-3
-3
-3
-3
-0
-1
-5
-1
-3
-3
-5
-5
-
-Bakterien:
-Agrobacterium tumefaciens
-Pseudomonas syringae
-pv. Syringae
-
-Wurzelkropf
-Birnenblütenbrand
-
-0,2
-3
-
-Viren und virusähnliche Organismen:
-Apple chlorotic leaf spot
-trichovirus
-Apple stem grooving
-capillovirus
-Apple stem pitting
-Bark necrosis
-Bark split
-Blister canker
-Quince sooty ringspot
-Quince yellow blotch
-Rough bark
-Rubbery wood
-Stony pit
-Vein yellows / Red mottle
-
-Chlorotische Blattfleckung
-
-0
-
-Stammfurchung
-
-0
-
-Stammnarbung
-Rindennekrose
-Rindenrissigkeit
-Blasiger Rindenkrebs
-Russringfleckenkrankheit
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-Gummiholzkrankheit
-Steinigkeit
-Adernvergilbung/Rotfleckigkeit
-0
-
-Pilze:
-Armillariella mellea
-Stereum purpureum
-
-Hallimasch
-Echter Bleiglanz
-
-0
-0
-17
-
-916.151.2
-
-Landwirtschaft
-
-Befallene Pflanzen in %
-
-Nectria galligena
-Phytophtora spp.
-Rosellinia necatrix
-Verticillium spp.
-Podosphera leuchotricha
-Eutypa spp.
-Gloeosporium spp.
-Monilia spp.
-Phoma spp.
-Phomopsis spp.
-Fusarium spp.
-
-2.3
-
-Obstbaumkrebs
-Kragenfäule
-Wurzelschimmel
-Verticillium-Welke
-Mehltau
-Eutypa
-Rindenbrand
-Monilia
-Phoma
-Phomopsis
-Fusarium-Welke
-
-0
-0
-0
-0
-5
-0
-0
-3
-0
-0
-0
-
-Kirsche und Sauerkirsche
-
-Insekten, Milben und Nematoden in allen Entwicklungsstadien
-Anarsia lineatella
-Eriosoma lanigerum
-Epidiaspis leperii
-Pseudolacapsis pentagona
-Eulecanium spp.
-Lepidosaphes ulmi
-Quadraspidiotus spp.
-Synanthedon myopaeformis
-Operophthera brumata
-Capnodis tenebrionis
-Panonychus ulmi
-Tetranychus urticae
-Meloidogyne spp.
-
-Pfirsichmotte
-Blutlaus
-Rote Obstbaumschildlaus
-Maulbeerschildlaus
-Napfschildläuse
-Kommaschildlaus
-Schildläuse der Gattung
-Quadraspidiotus
-Apfelglasflügler
-Kleiner Frostspanner
-Schwarzer Obstbaumprachtkäfer
-Rote Spinne
-Gemeine Spinnmilbe
-Wurzelgallenälchen
-
-1
-5
-3
-3
-3
-3
-0
-
-Wurzelkropf
-Bakterienbrand
-
-0,2
-3
-
-Bakterienbrand
-
-3
-
-1
-5
-1
-5
-5
-3
-
-Bakterien:
-Agrobacterium tumefaciens
-Pseudomonas syringae
-pv. syringae
-Pseudomonas syringae
-pv. mors prunorum
-
-Viren und virusähnliche Organismen:
-Apple chlorotic leaf spot
-trichovirus
-Apple mosaic ilarvirus
-Arabis mosaic nepovirus
-
-18
-
-Chlorotische Blattfleckung
-
-0
-
-Apfelmosaik
-Arabis-Mosaik
-
-0
-0
-
-916.151.2
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-Befallene Pflanzen in %
-
-Cherry green ring mottle
-virus
-Cherry leaf roll nepovirus
-
-Grüne Ringfleckenkrankheit
-der Sauerkirsche
-Blattrollkrankheit der Süsskirsche
-
-0
-
-Petunia asteroid mosaic tombusvirus
-Prune dwarf ilarvirus
-Chlorotische Ringfleckekrankheit
-Prunus necrotic ringspot
-Nekrotische Ringfleckenilarvirus
-krankheit
-Raspberry ringspot nepovirus Pfeffinger Krankheit
-Strawberry latent ringspot
-nepovirus
-Tomato black ring nepovirus
-European rusty mottle
-Europäische Rostfleckenkrankheit
-Little cherry
-Kleinfrüchtigkeit der Kirsche
-Necrotic rusty mottle
-Nekrotische Rostfleckenkrankheit
-Shirofugen stunt
-
-0
-
-0
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-Pilze:
-Armillariella mellea
-Stereum purpureum
-Nectria galligena
-Rosellinia necatrix
-Verticillium spp.
-Eutypa spp.
-Monilia spp.
-Fusarium spp.
-Valsa spp.
-
-2.4
-
-Hallimasch
-Echter Bleiglanz
-Obstbaumkrebs
-Wurzelschimmel
-Verticillium-Welke
-Eutypa
-Monilia
-Fusarium-Welke
-Valsakrankheit
-
-0
-0
-0
-0
-0
-0
-3
-0
-0
-
-Zwetschge/Pflaume
-
-Insekten, Milben und Nematoden in allen Entwicklungsstadien:
-Anarsia lineatella
-Epidiaspis leperii
-Pseudolacapsis pentagona
-Eulecanium spp.
-Lepidosaphes ulmi
-Quadraspidiotus spp.
-Synanthedon myopaeformis
-Operophthera brumata
-
-Pfirsichmotte
-Rote Obstbaumschildlaus
-Maulbeerschildlaus
-Napfschildläuse
-Kommaschildlaus
-Schildläuse der Gattung
-Quadraspidiotus
-Apfelglasflügler
-Kleiner Frostspanner
-
-1
-3
-3
-3
-3
-0
-1
-5
-
-19
-
-916.151.2
-
-Landwirtschaft
-
-Befallene Pflanzen in %
-
-Capnodis tenebrionis
-Aculus spp.
-Phyllocoptes spp.
-Panonychus ulmi
-Tetranychus urticae
-Meloidogyne spp.
-
-Schwarzer Obstbaumprachtkäfer
-Rostmilben
-Pockenmilben
-Rote Spinne
-Gemeine Spinnmilbe
-Wurzelgallenälchen
-
-1
-
-Wurzelkropf
-Bakterienbrand
-
-0,2
-3
-
-Bakterienbrand
-
-3
-
-3
-3
-5
-5
-3
-
-Bakterien:
-Agrobacterium tumefaciens
-Pseudomonas syringae
-pv. syringae
-Pseudomonas syringae
-pv. mors prunorum
-
-Viren und virusähnliche Organismen:
-Apple chlorotic leaf spot
-trichovirus
-Apple mosaic ilarvirus
-Myrobalan latent ringspot
-nepovirus
-Prune dwarf ilarvirus
-Prunus necrotic ringspot
-ilarvirus
-
-Pseudopockenkrankheit
-
-0
-
-Bandmosaik
-
-0
-0
-
-Weidenblätterigkeit
-Ringfleckenkrankheit
-
-0
-0
-
-Hallimasch
-Echter Bleiglanz
-Obstbaumkrebs
-Wurzelschimmel
-Verticillium-Welke
-Eutypa
-Monilia
-Fusarium-Welke
-Valsakrankheit
-
-0
-0
-0
-0
-0
-0
-3
-0
-0
-
-Pilze:
-Armillariella mellea
-Stereum purpureum
-Nectria galligena
-Rosellinia necatrix
-Verticillium spp.
-Eutypa spp.
-Monilia spp.
-Fusarium spp.
-Valsa spp.
-
-2.5
-
-Aprikose und Pfirsich
-
-Insekten, Milben und Nematoden in allen Entwicklungsstadien:
-Anarsia lineatella
-Eriosoma lanigerum
-Myzus persicae
-Epidiaspis leperii
-Pseudolacapsis pentagona
-20
-
-Pfirsichmotte
-Blutlaus
-Grüne Pfirsichblattlaus
-Rote Obstbaumschildlaus
-Maulbeerschildlaus
-
-1
-5
-5
-3
-3
-
-916.151.2
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-Befallene Pflanzen in %
-
-Eulecanium spp.
-Lepidosaphes ulmi
-Quadraspidiotus spp.
-Synanthedon myopaeformis
-Operophthera brumata
-Capnodis tenebrionis
-Panonychus ulmi
-Tetranychus urticae
-Meloidogyne spp.
-Bakterien:
-Agrobacterium tumefaciens
-Pseudomonas syringae
-pv. Syringae
-Pseudomonas syringae pv.
-mors prunorum
-
-Napfschildläuse
-Kommaschildlaus
-Schildläuse der Gattung
-Quadraspidiotus
-Apfelglasflügler
-Kleiner Frostspanner
-Schwarzer Obstbaumprachtkäfer
-Rote Spinne
-Gemeine Spinnmilbe
-Wurzelgallenälchen
-
-3
-3
-0
-
-Wurzelkropf
-Bakterienbrand
-
-0,2
-3
-
-Bakterienbrand
-
-3
-
-1
-5
-1
-5
-5
-3
-
-Viren und virusähnliche Organismen:
-Aprikose:
-Apple chlorotic leaf spot
-trichovirus
-Apple mosaic ilarvirus
-Peach asteroid spot agent
-Prune dwarf ilarvirus
-Prunus necrotic ringspot
-ilarvirus
-
-Chlorotische Blattfleckung
-
-0
-
-Mosaik
-
-0
-0
-0
-0
-
-Ringfleckenkrankheit
-Ringfleckenkrankheit
-
-Pfirsich:
-Apple chlorotic leaf spot
-Chlorotische Blattfleckung
-trichovirus
-Apple mosaic ilarvirus
-Mosaik
-Cherry green ring mottle virus Grüne Ringfleckenkrankheit
-der Sauerkirsche
-Peach asteroid spot agent
-Peach latent mosaic viroid
-Prune dwarf ilarvirus
-Ringfleckenkrankheit
-Prunus necrotic ringspot
-Ringfleckenkrankheit
-ilarvirus
-Strawberry latent ringspot
-nepovirus
-Tomato black ring nepovirus
-
-0
-0
-0
-0
-0
-0
-0
-0
-0
-
-21
-
-916.151.2
-
-Landwirtschaft
-
-Befallene Pflanzen in %
-
-Pilze:
-Armillariella mellea
-Stereum purpureum
-Nectria galligena
-Rosellinia necatrix
-Taphrina deformans
-Verticillium spp.
-Eutypa spp.
-Monilia spp.
-Fusarium spp.
-Valsa spp.
-
-2.6
-
-Wurzelschimmel
-Echter Bleiglanz
-Obstbaumkrebs
-Wurzelschimmel
-Kräuselkrankheit
-Verticillium-Welke
-Eutypa
-Monilia
-Fusarium-Welke
-Valsakrankheit
-
-0
-0
-0
-0
-3
-0
-0
-3
-0
-0
-
-Erdbeere
-
-Insekten, Milben und Nematoden in allen Entwicklungsstadien:
-Tarsonemidae
-Tetranychus urticae
-Aphelenchoides spp.
-Ditylenchus dipsaci
-
-Fadenfuss, Weichhautmilben 3
-Gemeine Spinnmilbe
-5
-Virus übertragende Blattläuse 5
-Blattälchen
-1
-Stengelälchen
-5
-
-Bakterien:
-Leaf marginal chlorosis
-
-5
-
-Viren und virusähnliche Organismen:
-Strawberry green petal MLO
-Strawberry mottle disease
-
-Kelchblätterverzwergung
-Grünscheckung
-
-0
-0
-
-Wurzelfäule
-Verticillium-Welke
-Verticillium-Welke
-Schwarze Wurzelfäule
-Blattflecken
-Blattflecken
-
-0
-3
-3
-5
-10
-10
-
-Pilze:
-Phytophtora spp.
-Verticillium albo-atrum
-Verticillium dahliae
-Rhizoctonia fragariae
-Mycosphaerelle fragariae
-Diplocarpon earliana
-
-22
-
-916.151.2
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-Anhang 323
 (Art. 5−7, 17, 22)
 
-Anforderungen für das Inverkehrbringen von anerkanntem
-Vermehrungsmaterial und Pflanzgut
-1
+# Anforderungen für das Inverkehrbringen von anerkanntem Vermehrungsmaterial und Pflanzgut
 
-Pflanzenschutzanforderungen
-a.
+## 1 Pflanzenschutzanforderungen
 
-Vermehrungsmaterial und Pflanzgut darf keine der Schadorganismen aufweisen, die im Anhang 1 der Verordnung vom 5. März 196224 über Pflanzenschutz und in der Verordnung des EVD vom 25. Januar 198225 über die
-Meldung von gemeingefährlichen Schädlingen beschrieben sind.
+- a. Vermehrungsmaterial und Pflanzgut darf keine der Schadorganismen aufweisen, die im Anhang 1 der Verordnung vom 5. März 1962[^21] über Pflanzenschutz und in der Verordnung des WBF vom 25. Januar 1982[^22] über die Meldung von gemeingefährlichen Schädlingen beschrieben sind.
+- b. Vermehrungsmaterial und Pflanzgut müssen gemäss visueller Prüfung frei von den im Anhang 2, Kapitel B für jede betroffene Obst- und Beerenart aufgeführten Schadorganismen sein.
+- Im Zweifelsfall oder wenn der Vegetationszustand des Materials keine visuelle Prüfung erlaubt, kann eine Probe zur Untersuchung im Labor entnommen werden.
 
-b.
+## 2 Sortierung
 
-Vermehrungsmaterial und Pflanzgut müssen gemäss visueller Prüfung frei
-von den im Anhang 2, Kapitel B für jede betroffene Obst- und Beerenart
-aufgeführten Schadorganismen sein.
-Im Zweifelsfall oder wenn der Vegetationszustand des Materials keine
-visuelle Prüfung erlaubt, kann eine Probe zur Untersuchung im Labor entnommen werden.
+### 2.1 Apfel, Birne, Quitte
 
-2
-2.1
+- a. Die Veredelungsstelle muss sich mindestens 10 cm über dem Boden befinden.
+- b. Der Wundrand muss gut vernarbt sein.
+- c. Die Wurzeln müssen, dem jeweiligen Unterlagentyp entsprechend, gut ausgebildet sein.
+- d. Die Höhe der Pflanze und der Durchmesser des Stammes in der Höhe von 15 cm über der Veredelungsstelle müssen mindestens den folgenden Werten entsprechen:
 
-Sortierung
-Apfel, Birne, Quitte
+|  | Höhe | Stammdurchmesser |
+|---|---|---|
+| Tischveredelte Pflanze 1-jährig | 110 cm | 8 mm |
+| Tischveredelte Pflanze 2-jährig | 130 cm | 12 mm |
+| Okulierte Pflanze 1-jährig | 120 cm | 10 mm |
+| Okulierte Pflanze 2-jährig | 130 cm | 13 mm |
 
-a.
+- Bei auf schwache Unterlagen, z. B. des Typs M27 oder JTEG gepfropften Reisern, kann der Durchmesser des Stammes 1 mm kleiner und das Reis 20 cm kürzer sein.
 
-Die Veredelungsstelle muss sich mindestens 10 cm über dem Boden befinden.
+### 2.2 Kirsche und Sauerkirsche
 
-b.
+- a. Die Veredelungsstelle muss sich mindestens 10 cm über dem Boden befinden.
+- b. Der Wundrand muss gut vernarbt sein.
+- c. Die Wurzeln müssen, dem jeweiligen Unterlagentyp entsprechend, gut ausgebildet sein.
+- d. Die Höhe der Pflanze und der Durchmesser des Stammes 15 cm über der Veredelungsstelle müssen mindestens den folgenden Werten entsprechen:
 
-Der Wundrand muss gut vernarbt sein.
+|  | Höhe | Stammdurchmesser |
+|---|---|---|
+| Veredelte Pflanze 1-jährig | 120 cm | 12 mm |
+| Veredelte Pflanze 2-jährig | 160 cm | 18 mm |
 
-c.
+- Bei 2-jährigen veredelten Pflanzen müssen sich die Seitentriebe mindestens 60 cm über dem Boden befinden.
 
-Die Wurzeln müssen, dem jeweiligen Unterlagentyp entsprechend, gut ausgebildet sein.
+### 2.3 Zwetschge/Pflaume, Aprikose, Pfirsich
 
-d.
+- a. Die Veredelungsstelle muss sich mindestens 10 cm über dem Boden befinden.
+- b. Der Wundrand muss gut vernarbt sein.
+- c. Die Wurzeln müssen, dem jeweiligen Unterlagentyp entsprechend, gut ausgebildet sein.
+- d. Die Höhe der Pflanze und der Durchmesser des Stammes 15 cm über der Veredelungsstelle sowie die Höhe der Seitentriebe über dem Boden müssen mindestens den folgenden Werten entsprechen:
 
-Die Höhe der Pflanze und der Durchmesser des Stammes in der Höhe von
-15 cm über der Veredelungsstelle müssen mindestens den folgenden Werten
-entsprechen:
+|  | Höhe | Stammdurchmesser | Höhe der Seitentriebe |
+|---|---|---|---|
+| Veredelte Pflanze 1-jährig | 160 cm | 16 mm | ab 50 mm |
+| Veredelte Pflanze 2-jährig | 180 cm | 18 mm | ab 60 mm |
 
-Tischveredelte Pflanze 1-jährig
-Tischveredelte Pflanze 2-jährig
-Okulierte Pflanze 1-jährig
-23
-24
+- 1-jährige veredelte Pflanzen müssen mindestens drei Seitentriebe aufweisen; ausgenommen sind Sorten wie z. B. Fellenberg, die keine Seitentriebe ausbilden.
+- Für 1-jährige Aprikosenbäume gilt die Anforderung bezüglich der Seitentriebe nicht.
 
-25
+## 3 Andere Anforderungen
 
-Höhe
+- a. Das Material muss praktisch frei sein von jeglichen Mängeln, die seiner Eignung als Vermehrungsmaterial oder Pflanzgut abträglich sein können.
+- b. Wird Vermehrungsmaterial oder Pflanzgut im Topf, in Containern oder in anderen Behältern in Verkehr gebracht, muss das verwendete Substrat sterilisiert oder frei von Viren übertragenden Nematoden sein.
+- c. Wird Vermehrungsmaterial oder Pflanzgut mit nackten Wurzeln in Verkehr gebracht, müssen diese frei von jeglicher Erde sein.
 
-Stammdurchmesser
+Anhang 4
 
-110 cm
-130 cm
-120 cm
-
-8 mm
-12 mm
-10 mm
-
-Bereinigt gemäss Ziff. II der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
-[AS 1962 205 760, 1968 1485 Ziff. II Abs. 2 Ziff. 9, 1972 2868, 1974 1227, 1977 931,
-1979 750, 1982 1508, 1984 298, 1985 670 Ziff. I 9,1986 1420, 1989 86 300, 1990 770,
-1993 104 Art. 43 Ziff. 1, 1995 2006 4932 Art. 3 Ziff. 16 5627, 1997 1219, 1999 303 Ziff.
-I 15, 2000 312 Ziff. I Art. 24. AS 2001 1191 Art. 50 Ziff. 1]. Siehe heute die Pflanzenschutzverordnung vom 28. Febr. 2001 (SR 916.20).
-[AS 1982 151, 1983 1333, 1989 346, 1996 101, 1999 407 Ziff. I 3. AS 2001 1191 Art. 50
-Ziff. 2]
-
-23
-
-916.151.2
-
-Landwirtschaft
-
-Okulierte Pflanze 2-jährig
-
-Höhe
-
-Stammdurchmesser
-
-130 cm
-
-13 mm
-
-Bei auf schwache Unterlagen, z.B. des Typs M27 oder JTEG gepfropften
-Reisern, kann der Durchmesser des Stammes 1 mm kleiner und das Reis
-20 cm kürzer sein.
-
-2.2
-
-Kirsche und Sauerkirsche
-
-a.
-
-Die Veredelungsstelle muss sich mindestens 10 cm über dem Boden befinden.
-
-b.
-
-Der Wundrand muss gut vernarbt sein.
-
-c.
-
-Die Wurzeln müssen, dem jeweiligen Unterlagentyp entsprechend, gut ausgebildet sein.
-
-d. Die Höhe der Pflanze und der Durchmesser des Stammes 15 cm über der
-Veredelungsstelle müssen mindestens den folgenden Werten entsprechen:
-
-Veredelte Pflanze 1-jährig
-Veredelte Pflanze 2-jährig
-
-Höhe
-
-Stammdurchmesser
-
-120 cm
-160 cm
-
-12 mm
-18 mm
-
-Bei 2-jährigen veredelten Pflanzen müssen sich die Seitentriebe mindestens
-60 cm über dem Boden befinden.
-
-2.3
-
-Zwetschge/Pflaume, Aprikose, Pfirsich
-
-a.
-
-Die Veredelungsstelle muss sich mindestens 10 cm über dem Boden befinden.
-
-b.
-
-Der Wundrand muss gut vernarbt sein.
-
-c.
-
-Die Wurzeln müssen, dem jeweiligen Unterlagentyp entsprechend, gut ausgebildet sein.
-
-d.
-
-Die Höhe der Pflanze und der Durchmesser des Stammes 15 cm über der
-Veredelungsstelle sowie die Höhe der Seitentriebe über dem Boden müssen
-mindestens den folgenden Werten entsprechen:
-
-Veredelte Pflanze 1-jährig
-Veredelte Pflanze 2-jährig
-
-Höhe
-
-Stammdurchmesser Höhe der Seitentriebe
-
-160 cm
-180 cm
-
-16 mm
-18 mm
-
-ab 50 mm
-ab 60 mm
-
-1-jährige veredelte Pflanzen müssen mindestens drei Seitentriebe aufweisen;
-ausgenommen sind Sorten wie z.B. Fellenberg, die keine Seitentriebe ausbilden.
-24
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-916.151.2
-
-Für 1-jährige Aprikosenbäume gilt die Anforderung bezüglich der Seitentriebe nicht.
-
-3
-
-Andere Anforderungen
-a.
-
-Das Material muss praktisch frei sein von jeglichen Mängeln, die seiner Eignung als Vermehrungsmaterial oder Pflanzgut abträglich sein können.
-
-b.
-
-Wird Vermehrungsmaterial oder Pflanzgut im Topf, in Containern oder in
-anderen Behältern in Verkehr gebracht, muss das verwendete Substrat sterilisiert oder frei von Viren übertragenden Nematoden sein.
-
-c.
-
-Wird Vermehrungsmaterial oder Pflanzgut mit nackten Wurzeln in Verkehr
-gebracht, müssen diese frei von jeglicher Erde sein.
-
-25
-
-916.151.2
-
-Landwirtschaft
-
-Anhang 426
 (Art. 21)
 
-Anforderungen an die Verpackung von anerkanntem Vermehrungsmaterial und Pflanzgut
-Folgende Verpackungsvorschriften sind im Hinblick auf das Inverkehrbringen zu
-beachten. Jedes Paket ist mit einer offiziellen Etikette zu versehen.
-Material
+# Anforderungen an die Verpackung von anerkanntem Vermehrungsmaterial und Pflanzgut
 
-Stückzahl pro Packung
+Folgende Verpackungsvorschriften sind im Hinblick auf das Inverkehrbringen zu beachten. Jedes Paket ist mit einer offiziellen Etikette zu versehen.
 
-Apfel, Aprikose, Kirsche, Sauerkirsche, Zwetschge/Pflaume,
-Pfirsich, Birne, Quitten
-Unterlagen
-25 pro Bündel
-Zertifizierte Edelreiser
-25 pro Bündel
-Pflanzgut
-1
+| Material | Stückzahl pro Packung |
+|---|---|
+| Apfel, Aprikose, Kirsche, Sauerkirsche, Zwetschge/Pflaume, Pfirsich, Birne, Quitten |  |
+| Unterlagen | 25 pro Bündel |
+| Zertifizierte Edelreiser | 25 pro Bündel |
+| Pflanzgut | 1 |
 
-26
-
-26
-
-Bereinigt gemäss Ziff. II der V des EVD vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5189).
-
-Obst-, Beerenobst- und Rebenpflanzgutverordnung
-
-916.151.2
 Anhang 5
+
 (Art. 23, 26)
 
-Etikettierung
+# Etikettierung
+
 Auf der Etikette müssen folgende Angaben enthalten sein:
-a.
 
-Etikettennummer
+- a. Etikettennummer
+- b. Eintragung «EG-Qualität»
+- c. Angabe des Produktionslandes (Code)
+- d. Angabe der verantwortlichen amtlichen Stelle
+- e. Zulassungsnummer des Versorgers
+- f. Name des Versorgers
+- g. Postennummer
+- h. Schliessdatum der Packung
+- i. botanischer Name
+- j. Sortenbezeichnung und gegebenenfalls Klonbezeichnung
+- k. wenn das Material veredelt ist, Unterlagenbezeichnung und gegebenenfalls Klonbezeichnung
+- l. Menge
+- m. Kategorie
+- n. Eintragung «v.f.»
 
-b.
-
-Eintragung «EG-Qualität»
-
-c.
-
-Angabe des Produktionslandes (Code)
-
-d.
-
-Angabe der verantwortlichen amtlichen Stelle
-
-e.
-
-Zulassungsnummer des Versorgers
-
-f.
-
-Name des Versorgers
-
-g.
-
-Postennummer
-
-h.
-
-Schliessdatum der Packung
-
-i.
-
-botanischer Name
-
-j.
-
-Sortenbezeichnung und gegebenenfalls Klonbezeichnung
-
-k.
-
-wenn das Material veredelt ist, Unterlagenbezeichnung und gegebenenfalls
-Klonbezeichnung
-
-l.
-
-Menge
-
-m. Kategorie
-n.
-
-Eintragung «v.f.»
-
-27
-
-916.151.2
-
-28
-
-Landwirtschaft
+[^1]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5189).
+[^2]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^3]: SR 916.151
+[^4]: Aufgehoben durch Ziff. I der V des WBF vom 2. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5189).
+[^5]: SR 232.16
+[^6]: SR 232.16
+[^7]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5189).
+[^8]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5189).
+[^9]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5189).
+[^10]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5189).
+[^11]: [AS 2001 1191; 2002 945; 2003 548, 1858, 4925; 2004 1435, 2201; 2005 1103, 1443, 2603 Art. 8 Ziff. 2, 2006 2531; 2007 1469 Anhang 4 Ziff. 55 2369 4477 Ziff. IV 69 4723 5823 Ziff. I 20, 2008 4377 Anhang 5 Ziff. 13 5865; 2009 2593, 5435; 2010 1057. AS 2010 6167 Art. 60 Ziff. 1]. Siehe heute: die V vom 27. Okt. 2010 (SR 916.20).
+[^12]: [AS 2001 1191; 2002 945; 2003 548, 1858, 4925; 2004 1435, 2201; 2005 1103, 1443, 2603 Art. 8 Ziff. 2, 2006 2531; 2007 1469 Anhang 4 Ziff. 55 2369 4477 Ziff. IV 69 4723 5823 Ziff. I 20, 2008 4377 Anhang 5 Ziff. 13 5865, 2009 2593 5435, 2010 1057. AS 2010 6167 Art. 60 Ziff. 1]. Siehe heute: die V vom 27. Okt. 2010 (SR 916.20).
+[^13]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5189).
+[^14]: Aufgehoben durch Ziff. V 18 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^15]: [AS 2001 1191; 2002 945; 2003 548, 1858, 4925; 2004 1435, 2201; 2005 1103, 1443, 2603 Art. 8 Ziff. 2, 2006 2531; 2007 1469 Anhang 4 Ziff. 55 2369 4477 Ziff. IV 69 4723 5823 Ziff. I 20, 2008 4377 Anhang 5 Ziff. 13 5865, 2009 2593, 5435; 2010 1057. AS 2010 6167 Art. 60 Ziff. 1]. Siehe heute: die V vom 27. Okt. 2010 (SR 916.20).
+[^16]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 5189).
+[^17]: Aufgehoben durch Ziff. I der V des WBF vom 2. Nov. 2006, mit Wirkung seit 1. Jan. 2007 (AS 2006 5189).
+[^18]: Aufgehoben durch Ziff. V 18 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^19]: [AS 1962 205, 760; 1968 1485 Ziff. II Abs. 2 Ziff. 9, 1972 2868; 1974 1227; 1977 931; 1979 750; 1982 1508; 1984 298; 1985 670 Ziff. I 9,1986 1420; 1989 86, 300; 1990 770; 1993 104 Art. 43 Ziff. 1, 1995 2006, 4932 Art. 3 Ziff. 16 5627, 1997 1219; 1999 303 Ziff. I 15, 2000 312 Ziff. I Art. 24. AS 2001 1191 Art. 50 Ziff. 1]. Siehe heute die Pflanzenschutzverordnung vom 27. Okt. 2010 (SR 916.20).
+[^20]: [AS 1982 151; 1983 1333; 1989 346; 1996 101; 1999 407 Ziff. I 3. AS 2001 1191 Art. 50 Ziff. 2]
+[^21]: [AS 1962 205; 760; 1968 1485 Ziff. II Abs. 2 Ziff. 9, 1972 2868, 1974 1227, 1977 931, 1979 750, 1982 1508, 1984 298, 1985 670 Ziff. I 9,1986 1420, 1989 86 300, 1990 770, 1993 104 Art. 43 Ziff. 1, 1995 2006 4932 Art. 3 Ziff. 16 5627, 1997 1219, 1999 303 Ziff. I 15, 2000 312 Ziff. I Art. 24. AS 2001 1191 Art. 50 Ziff. 1]. Siehe heute die Pflanzenschutzverordnung 27. Okt. 20120 (SR 916.20).
+[^22]: [AS 1982 151; 1983 1333; 1989 346; 1996 101; 1999 407 Ziff. I 3. AS 2001 1191 Art. 50 Ziff. 2]
