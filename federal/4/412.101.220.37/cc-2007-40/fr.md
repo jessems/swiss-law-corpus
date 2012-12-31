@@ -4,26 +4,30 @@ sr: "412.101.220.37"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/40"
 title: "Ordonnance du SEFRI du 6 décembre 2006 sur la formation professionnelle initiale d'agente d'exploitation/d'agent d'exploitation avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/40/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-40-20070101-fr-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/40/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-40-20130101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-412.101.220.37
-Ordonnance
+Ordonnance du SEFRI1
 sur la formation professionnelle initiale
-d’agente d’exploitation/d’agent d’exploitation
-avec certificat fédéral de capacité (CFC)1
-du 6 décembre 2006 (Etat le 30 janvier 2007)
+Agente d’exploitation/Agent d’exploitation
+avec certificat fédéral de capacité (CFC)2
+
+412.101.220.37
+
+du 6 décembre 2006 (Etat le 1er janvier 2013)
 
 Entrée en vigueur le 1er janvier 2007
 
-RO 2007 215
 1
-La présente ordonnance n’est publiée ni dans le RO, ni dans le RS. Elle peut être obtenue
-auprès de l’Office fédéral des constructions et de la logistique, Vente des publications
-fédérales, 3003 Berne, www.bundespublikationen.ch. Le texte paraît sur Internet à
-l’adresse www.bbt.admin.ch.
+2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Cette O n’est publiée ni au RO ni au RS (RO 2007 215). Commande du texte actuel:
+Office fédéral des constructions et de la logistique, Vente des publications fédérales,
+3003 Berne, www.publicationsfederales.ch. Téléchargement: www.sbfi.admin.ch.
 
 1
 
@@ -31,4 +35,4 @@ l’adresse www.bbt.admin.ch.
 
 2
 
-Formation spéciale
+Formation professionnelle
