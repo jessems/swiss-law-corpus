@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08.01"
 title: "Règlement d’application de la loi sur la formation continue des adultes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170039/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/170040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30903"
 format: "pdf"
 ---
@@ -49,12 +49,11 @@ de formation continue.
 3 Les établissements et les institutions disposent d’un délai de 3 ans à dater de l’entrée en vigueur du présent règlement pour obtenir la certification/qualité.
 Art. 4 Instance de certification/qualité
 1 L’Etat met en place une instance de certification/qualité qui a pour missions de :
-a) procéder à l’analyse et à l’évaluation de la qualité des établissements et institutions de formation continue du canton qui en font la demande;
+a) procéder à l’analyse et à l’évaluation de la qualité des établissements et institutions de formation du canton qui en font la demande; (12)
 b) délivrer la certification/qualité conforme aux normes prescrites par la Confédération.
 2 L’instance de certification/qualité est composée :
 a) d’une ou d’un responsable;
-b) d’auditrices ou d’auditeurs internes;
-c) d’auditrices ou d’auditeurs externes mandatés en fonction des demandes de certifications.
+b) d’auditrices ou d’auditeurs mandatés en fonction des demandes de certifications. (12)
 3 L’instance de certification/qualité est placée sous la responsabilité du Conseil de l’instance de certification (ci-après : Conseil).
 Art. 5 Conseil de l’instance de certification/qualité
 1 Le Conseil a pour attributions :
@@ -82,12 +81,12 @@ Chapitre III Offre de formation par unités capitalisables
 Art. 7 Principes de la certification par unités capitalisables
 1 Le système de certification par unités capitalisables au sens de l’article 6 de la loi repose sur le concept de système modulaire de la formation continue.
 2 Un module correspond à une compétence ou qualification partielle qui peut se retrouver dans plusieurs champs professionnels regroupant différents métiers et pouvant être liés à
-plusieurs diplômes. Sa durée est au minimum de 40 heures.
-3 Les modules proposés sont reconnus par la Confédération.
+plusieurs diplômes. Sa durée est au minimum de 20 heures. (12)
+3 Les modules de formation continue proposés sont reconnus par le canton. (12)
 Art. 8 Niveaux de certification
 Les niveaux de certification sont au nombre de deux :
-a) le certificat : pour son obtention, il faut justifier, par une évaluation, des qualifications exigées par un module. Délivré par l’école, le certificat est un document officiel au sens de
-l’alinéa 3 de l’article 7 du présent règlement;
+a) le certificat : pour son obtention, il faut justifier, par une évaluation, des qualifications exigées par un module. Délivré par l’institut de formation, le certificat est un document
+officiel au sens de l’article 7, alinéa 3;(12)
 b) le diplôme : pour son obtention, tous les certificats de modules composant le diplôme doivent être acquis.
 Art. 9 Organisation et présentation de l’offre de formation
 1 Dans un système de certification par unités capitalisables, l’offre de formation se présente sous la forme :
@@ -107,34 +106,35 @@ Art. 10 Modalités d’application
 1 Les établissements et les institutions concernés sont libres de décider de l’introduction du système de certification par unités capitalisables.
 2 Dans le cadre de contrats de prestations ou en matière de subventionnement, l’Etat peut exiger la mise en place du système de certification par unités capitalisables.
 
-Chapitre IV(3) Reconnaissance et validation des acquis
+Chapitre IV(12) Reconnaissance et validation des acquis de l'expérience
 Art. 11(3) Principe
 1 Toute personne qui est domiciliée ou qui travaille dans le canton depuis une année peut demander la reconnaissance et la validation de ses acquis personnels et professionnels.
-2 La reconnaissance et la validation des acquis permet d'obtenir une attestation de qualification.
+2 La reconnaissance et la validation des acquis de l'expérience permettent d'obtenir une attestation de qualification. (12)
 3 L'attestation de qualification peut avoir valeur de tout ou partie d'un diplôme officiel si les conditions pour son obtention sont réalisées.
-4 Le chèque annuel de formation prévu à l'article 9 de la loi peut être utilisé pour contribuer au financement de la procédure de reconnaissance et validation des acquis. Le coût de
-cette procédure est fixé, chaque année, par le département de l’instruction publique, de la culture et du sport (9), sur proposition du centre de bilan de Genève.
-Art. 12(3) Procédure de reconnaissance et de validation des acquis
-La procédure en vue de la reconnaissance et de la validation des acquis comporte les 5 étapes suivantes :
-a) le bilan de compétences: identification des compétences développées dans le cadre des activités personnelles et professionnelles;
-b) l'évaluation des compétences par des experts des domaines de formations concernés;
-c) la constitution du dossier envoyé à l'office pour reconnaissance des acquis. Le dossier contient notamment les différents éléments du parcours scolaire et professionnel, les
-compétences identifiées et les éléments de preuve prévus à la lettre b;
-d) la reconnaissance des acquis par l'office: reconnaissance des compétences identifiées et évaluées, attestation de la conformité de la procédure de reconnaissance suivie au
-regard des dispositions du présent règlement. La personne reçoit une attestation de qualification mentionnant les compétences acquises;
-e) la validation des acquis par la commission de validation des acquis prévue à l’article 14 du présent règlement.
-Art. 13(3) Partenaires impliqués dans la procédure
-Il est procédé à la reconnaissance et à la validation des acquis avec le concours des partenaires suivants :
+4 Le chèque annuel de formation prévu à l'article 9 de la loi peut être utilisé pour contribuer au financement de la procédure de reconnaissance et de validation des acquis de
+l'expérience. Le coût de cette procédure est fixé par le département de l’instruction publique, de la culture et du sport, sur proposition du Centre de bilan de Genève.(12)
+Art. 12(12) Procédure de reconnaissance et de validation des acquis de l'expérience
+La procédure en vue de la reconnaissance et de la validation des acquis de l'expérience comporte les 6 étapes suivantes :
+a) l'information et le conseil;
+b) le bilan de compétences, à savoir l'identification des compétences développées dans le cadre des activités personnelles et professionnelles;
+c) l'évaluation des compétences par des experts des domaines de formation concernés;
+d) la validation des acquis de l'expérience par la commission de validation des acquis prévue à l’article 82 de la loi sur la formation professionnelle, du 15 juin 2007;
+e) les compléments de formation et les examens partiels;
+f) la délivrance de titres.
+Art. 13(12) Partenaires impliqués dans la procédure
+Il est procédé à la reconnaissance et à la validation des acquis de l'expérience avec le concours des partenaires suivants :
 a) les experts des associations professionnelles ainsi que les établissements et institutions de formation concernés;
-b) le centre de bilan de Genève qui assure, avec le soutien des partenaires sociaux et l'Etat :
-1° l'identification des acquis,
-2° l'organisation des évaluations,
-3° la constitution du dossier à l'intention de l'office;
+b) le Centre de bilan de Genève qui assure, avec le soutien des partenaires sociaux et de l'Etat :
+1° l'identification des acquis de l'expérience,
+2° la constitution du dossier à l'intention de l'office;
 c) l'office qui assure :
-1° l'accueil et l'information du public sur le dispositif de reconnaissance et de validation des acquis,
-2° la délivrance des attestations de qualification,
-3° le contrôle de la procédure;
-d) les écoles et les centres d'enseignement professionnel concernés.
+1° l'accueil et l'information du public sur le dispositif de reconnaissance et de validation des acquis de l'expérience,
+2° l'organisation des évaluations,
+3° la mise en place des compléments de formation,
+4° la délivrance des attestations cantonales de qualification, au sens de l'article 21 de la loi sur la formation professionnelle, du 15 juin 2007,
+5° l'organisation et le suivi individualisé du plan de formation,
+6° le contrôle de la procédure;
+d) les institutions de formation et les centres d'enseignement professionnel concernés.
 [Art. 14, 15] (5)
 
 Chapitre V(3) Dispositif « Femme et emploi » et information
@@ -142,7 +142,7 @@ Art. 16(3) Dispositif « Femme et emploi »
 1 En application de l’article 5, alinéa 4, de la loi, il est mis en place un dispositif « Femme et emploi » qui est placé sous la responsabilité de l’office, lequel en assume la coordination
 avec le concours des partenaires concernés (établissements et institutions, entreprises, service pour la promotion de l’égalité entre homme et femme, office cantonal de l’emploi).
 2 Le dispositif « Femme et emploi » est chargé d’orienter les femmes intéressées vers les différentes structures de formation et d’insertion.
-Art. 17(3) Information
+Art. 17(3) Information et conseil (12)
 1 L’office assure une information systématique au sens de l’article 7 de la loi.
 2 A cet effet, il a pour missions :
 a) d’informer de manière exhaustive et ciblée le public sur les mesures d’encouragement à la formation continue des adultes et sur les prestations existantes dans ce domaine;
@@ -185,24 +185,39 @@ Chapitre I Chèque annuel de formation
 Art. 21(3) Nombre d’heures de cours par année
 1 Les cours de formation continue dont la fréquentation peut donner lieu à la délivrance d’un chèque annuel de formation au sens de l’article 9, alinéa 1, de la loi, ont une durée de 40
 heures au minimum.
-2 Exceptionnellement, il est possible de déroger à cette exigence, dans la mesure où le cours proposé :
-a) fait partie intégrante d’une formation qualifiante conduisant à l’obtention d’un titre reconnu officiellement;
+2 Conformément à ce que prévoit l'article 9, alinéa 3, de la loi, il est possible de déroger à cette exigence, dans la mesure où le cours proposé : (12)
+a) fait partie intégrante soit d’une formation qualifiante conduisant à l’obtention d’un titre reconnu officiellement au sens de l'article 23, alinéa 1, du présent règlement, soit d'une
+formation de base au sens de l'article 23, alinéa 2, du présent règlement;(12)
 b) a une durée minimum de 20 heures. (7)
-Art. 22(3) Liste des établissements agréés
-Chaque année, l’office établit :
+Art. 22(12) Liste des établissements et des cours agréés
+1 Chaque année, l’office établit :
 a) la liste des établissements et institutions habilités à dispenser les cours de formation continue au sens de la loi dont la fréquentation peut donner lieu à la délivrance d’un
 chèque annuel de formation;
 b) la liste des cours de formation continue utiles professionnellement au sens des articles 2, alinéa 2, et 9 de la loi, dispensés par les établissements et institutions agréés.
-Art. 23(3) Valeur du chèque annuel de formation
-Le chèque annuel de formation vaut comme moyen de paiement de la taxe d'un cours répertorié au sens de l'article 22, lettre b, du présent règlement, jusqu'à concurrence du montant
-de 750 F par année.
-Art. 24(3) Conditions d’octroi
+2 Si les conditions légales et réglementaires ne sont pas respectées, l'office peut suspendre, refuser ou retirer l'agrément délivré au sens de l'alinéa 1, lettre a ou b.
+3 Les décisions prises par l'office au sens du présent article peuvent faire l'objet d’une opposition en application de l'article 83 de la loi sur la formation professionnelle, du 15 juin 2007.
+Cette opposition motivée doit être formée par écrit dans un délai de 30 jours à compter de la notification de la décision.
+4 Les décisions de l'office au sens de l'alinéa 3 peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice dans un délai de 30 jours dès leur notification.
+5 Pour le surplus, la loi sur la procédure administrative, du 12 septembre 1985, s'applique.
+Art. 23(12) Formations qualifiantes et formations de base
+1 Font partie intégrante d'une formation qualifiante conduisant à l'obtention d'un titre reconnu officiellement au sens de l'article 9, alinéa 4, lettre a, de la loi les formations continues à
+des fins professionnelles conduisant à l'obtention totale ou partielle des titres suivants :
+a) une certification fédérale ou cantonale au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et de la loi cantonale sur la formation professionnelle,
+du 15 juin 2007;
+b) une certification cantonale reconnue par le département de l'instruction publique, de la culture et du sport au sens des articles 39 à 51 du règlement d'application de la loi sur la
+formation professionnelle, du 17 mars 2008;
+c) une certification concernant un diplôme de formation continue délivrée par une haute école (université, haute école spécialisée ou école polytechnique fédérale).
+2 Les formations de base, au sens de l'article 9, alinéa 4, lettre b, de la loi se réfèrent à l'acquisition des compétences requises pour l'apprentissage tout au long de la vie et qui
+couvrent des connaissances fondamentales dans les domaines suivants : lecture, écriture, mathématique élémentaire, utilisation des technologies de l'information et de la
+communication, ainsi que la connaissance de base des principaux droits et devoirs. Ces formations de base doivent conduire à un titre reconnu par le département de l'instruction
+publique, de la culture et du sport, au sens des articles 39 à 51 du règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008.
+Art. 24(3) Modalités d'octroi(12)
 1 Le service décide de l’octroi d’un chèque annuel de formation, valant titre de paiement, aux personnes majeures qui remplissent les conditions posées aux articles 10 et 11 de la loi.
 2 La personne majeure qui sollicite un chèque annuel de formation doit être domiciliée et contribuable dans le canton, sans interruption depuis une année au moins, au moment du
 début de la formation pour laquelle la demande est présentée.
-3 Le chèque annuel de formation ne peut pas être délivré :
-a) successivement plus de 3 années;
-b) pour un cours qui fait déjà l’objet d’une aide financière individuelle en vertu d’une autre législation ou réglementation.
+3 Le chèque annuel de formation ne peut pas être délivré successivement plus de 3 années. (12)
+4 Une nouvelle période ne peut être prise en compte qu'un an après la fin de la période précédente. (12)
+5 Le chèque annuel de formation ne peut être délivré pour un cours qui fait déjà l’objet d’une aide financière individuelle en vertu d’une autre législation ou réglementation. (12)
 Art. 25(3) Information sur la délivrance du chèque annuel de formation
 1 Conformément à l’article 7 de la loi, l’office veille à une large diffusion de l’information sur la délivrance du chèque annuel de formation.
 2 L’information relative à la délivrance du chèque annuel de formation est disponible auprès :
@@ -214,7 +229,7 @@ Art. 26(3) Dépôt de la formule de demande
 1 La formule de demande d’un chèque annuel de formation est disponible auprès :
 a) de l’office et de ses centres;
 b) du service.
-2 La personne intéressée remet, avant le début du cours, la formule de demande d’un chèque annuel de formation, dûment remplie, à l’office, à l’un de ses centres ou au service.
+2 Les conditions ainsi que le délai relatif au dépôt de la demande sont fixés à l'article 11, alinéa 4, de la loi. (12)
 3 La formule de demande d’un chèque annuel de formation comporte notamment la mention de l’institution organisatrice du cours ainsi que la référence précise de celui-ci.
 4 La formule de demande reçue par l’office ou par l’un de ses centres est communiquée sans délai au service pour décision.
 Art. 27(3) Procédure d’examen de la demande
@@ -240,9 +255,10 @@ b) des chèques qui ont servi de moyen de paiement.
 
 Chapitre II Analyse et évaluation
 Art. 31(3) Rapport quadriennal d’évaluation
-1 Il est préparé à l’intention de la commission externe d’évaluation des politiques publiques la documentation utile à l’élaboration du rapport d’évaluation prévu à l’article 12, alinéa 3, de
-la loi.
+1 Il est préparé à l’intention de la commission externe d’évaluation des politiques publiques la documentation utile à l’élaboration du rapport d’évaluation prévu à l’article 12, alinéas 1 et
+3, de la loi.(12)
 2 A cet effet l’office, en collaboration avec les services compétents concernés, recueille toutes les informations nécessaires, notamment auprès des bénéficiaires du chèque annuel de
+
 formation.
 Art. 32(3) Rapport annuel des institutions de formation
 1 En vue de l’élaboration du rapport annuel prévu à l’article 12, alinéa 2, de la loi, les établissements et les institutions agréés remettent à l’office, au terme de chaque année civile, un
@@ -253,12 +269,11 @@ b) le type de cours suivis selon le domaine choisi : langues, informatique, gest
 artistique;
 c) le nombre des titres délivrés;
 d) la durée des formations suivies.
-Art. 33(7) Vérification du suivi effectif des cours
+Art. 33(7) Vérification du suivi effectif des cours, mise en conformité et restitution du chèque (12)
 1 Les établissements et institutions agréés au sens de l'article 22 du présent règlement tiennent à la disposition de l'office :
 a) les feuilles de présence contenant le nom des personnes ayant suivi un cours qu'ils dispensent et dont la fréquentation a donné lieu à la délivrance d'un chèque annuel de
 formation;
 b) l'évaluation-qualité dûment complétée en fin de formation.
-
 2 Chaque année, l'office organise l'audit d'un ou de plusieurs établissements et institutions visés à l'alinéa 1. L'office définit par la voie d’une directive les modalités de l'audit et le
 référentiel.
 3 A l'aide du référentiel, l'office procède à la vérification en particulier des points suivants :
@@ -266,17 +281,12 @@ a) la conformité du contenu de la formation assurée;
 b) la conformité des heures de cours financées avec celles effectivement dispensées (vérification des feuilles de présences);
 c) la qualité de la formation dispensée.
 4 Lorsque les résultats de l'audit mettent en évidence des dysfonctionnements, l'office requiert de l'établissement concerné une mise en conformité.
-5 En cas d'absences répétées au cours ou d'interruption de la formation, l'institution informe l'office et rembourse le chèque annuel de formation.
+5 En cas d'absence ou d'interruption non justifiée de la formation, l'institution en informe l'office et lui rembourse le chèque annuel de formation. (12)
 6 Le recours de l'office envers le bénéficiaire du chèque ou l'institution demeure réservé.
-Art. 34(7) Evaluation des objectifs à atteindre
-1 Il est tenu compte des objectifs généraux suivants pour l'évaluation du chèque annuel de formation :
-a) donner une priorité aux personnes les plus faiblement qualifiées;
-b) favoriser la fréquentation des cours permettant d'obtenir une qualification professionnelle;
-c) encourager les adultes à se former tout au long de leur vie;
-d) offrir des formations adaptées aux besoins des publics concernés;
-e) assurer un dispositif de qualité.
-2 L’office fait procéder chaque année à l’évaluation des objectifs mentionnés à l’alinéa 1.
-3 L'office définit les modalités de cette évaluation, les critères d'évaluation et les indicateurs de réussite, analyse les résultats, et procède aux mises en conformité.
+Art. 34(12) Evaluation des objectifs à atteindre
+1 L'office procède chaque année à l'évaluation des buts mentionnés à l'article 9, alinéa 1, de la loi, ainsi qu'au suivi des statistiques des demandes dans le rapport prévu à l'article 12,
+alinéa 4, de la loi.
+2 L'office définit les modalités de cette évaluation, les critères d'évaluation et les indicateurs de réussite, analyse les résultats, et procède aux mises en conformité.
 
 Titre V Entrée en vigueur
 Art. 35(7) Entrée en vigueur
@@ -286,13 +296,11 @@ RSG
 
 Intitulé
 
+Date d'adoption Entrée en vigueur
+
 C 2 08.01
 
 R d'application de la loi sur la formation continue des adultes
-
-Date d'adoption
-
-Entrée en vigueur
 
 13.12.2000
 
@@ -321,12 +329,14 @@ Entrée en vigueur
 18.05.2010
 02.05.2012
 03.09.2012
+14.11.2012
 
 02.07.2009
 01.06.2010
 18.05.2010
 01.06.2012
 03.09.2012
+01.01.2013
 
 Modifications :
 1. n.t. : 14/3
@@ -344,3 +354,6 @@ Remplacement de « fonds » par « fondation » : 20/1, 20/2a, 20/3
 9. n.t. : rectification selon 7C/1, B 2 05 (1/1, 11/4)
 10. a. : 28/2
 11. n.t. : rectification selon 7C/1, B 2 05 (1/3)
+12. n. : 24/4, 24/5;
+n.t. : 4/1a, 4/2b, 7/2, 7/3, 8/a, chap. IV du titre II, 11/2, 11/4, 12, 13, 17 (note), 21/2 phr. 1, 21/2a, 22, 23, 24 (note), 24/3, 26/2, 31/1, 33 (note), 33/5, 34;
+a. : 4/2c
