@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Ordinanza del 9 maggio 1990 concernente la locazione e l'affitto di locali d'abitazione o commerciali (OLAL)"
 short: "OLAL"
 lang: "it"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20111201-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’abitazione o commerciali
 221.213.11
 
 (OLAL)
-del 9 maggio 1990 (Stato 1° dicembre 2011)
+del 9 maggio 1990 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 253a capoverso 3 del Codice delle obbligazioni (CO)1,
@@ -302,16 +302,14 @@ Locazione e affitto di locali d'abitazione o commerciali
 
 trimestralmente ed è espresso in un quarto di punto percentuale secondo le regole
 dell’arrotondamento commerciale.7
-2 Il Dipartimento federale dell’economia (DFE) comunica trimestralmente il tasso
-
-d’interesse di riferimento.8
-3 Il DFE può assegnare a terzi l’esecuzione tecnica del rilevamento dei dati e il
+2 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)8
+comunica trimestralmente il tasso d’interesse di riferimento.9
+3 Il DEFR può assegnare a terzi l’esecuzione tecnica del rilevamento dei dati e il
 
 calcolo del tasso d’interesse medio per crediti ipotecari in Svizzera.
-4 Il
+4 Il DEFR emana disposizioni tecniche sulla definizione, sul rilevamento e sulla
 
-DFE emana disposizioni tecniche sulla definizione, sul rilevamento e sulla
-pubblicazione del tasso d’interesse medio per crediti ipotecari in Svizzera in conformità al capoverso 1. Le banche comunicano al DFE i dati necessari.
+pubblicazione del tasso d’interesse medio per crediti ipotecari in Svizzera in conformità al capoverso 1. Le banche comunicano al DEFR i dati necessari.
 Art. 13
 
 Tassi ipotecari
@@ -346,21 +344,24 @@ pigioni in uso nel quartiere e alla compensazione del rincaro, essa può essere 
 
 ipotecario, si deve inoltre considerare se e in quale misura precedenti modificazioni
 del tasso ipotecario abbiano comportato un adeguamento della pigione.
-Art. 149
+Art. 1410
 
 Prestazioni suppletive del locatore
 
 1 Sono prestazioni suppletive del locatore ai sensi dell’articolo 269a lett. b CO gli
 
 investimenti per migliorie di valorizzazione, l’ingrandimento della cosa locata, come
-pure le prestazioni accessorie suppletive. Di regola, le spese per revisioni importanti
-contano, in ragione del 50–70 per cento, come investimenti di valorizzazione.
 7
 8
+
 9
+10
 
 Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° dic. 2011
 (RU 2011 4907).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° dic. 2011
 (RU 2011 4907).
 Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
@@ -372,6 +373,8 @@ Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 200
 
 Disposizioni di complemento e d'applicazione del CO
 
+pure le prestazioni accessorie suppletive. Di regola, le spese per revisioni importanti
+contano, in ragione del 50–70 per cento, come investimenti di valorizzazione.
 2 Sono inoltre considerate prestazioni suppletive le seguenti migliorie energetiche:
 
 a.
@@ -425,23 +428,20 @@ potere d’acquisto del capitale sopportante i rischi, non può superare il 40 p
 dell’incremento dell’indice nazionale dei prezzi al consumo.
 Art. 17
 
-Pigioni indicizzate10
+Pigioni indicizzate11
 (art. 269b CO)
 
 1 Se le parti hanno pattuito che la pigione dovuta per la locazione di un’abitazione
 
 sia adeguata a un indice, l’aumento di pigione non può superare l’incremento
-dell’indice nazionale dei prezzi al consumo.11
+dell’indice nazionale dei prezzi al consumo.12
 
-10
 11
 
 6
 
 Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 7021).
-Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996
-2120). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
 
 Locazione e affitto di locali d'abitazione o commerciali
 
@@ -453,10 +453,10 @@ essere diminuita in proporzione.
 3 Previo il rispetto di un termine di almeno 30 giorni, gli aumenti di pigione basati
 
 sull’indice nazionale dei prezzi al consumo possono essere notificati per la fine di un
-mese.12
+mese.13
 4 Un contratto di locazione è concluso per cinque anni ai sensi dell’articolo 269b CO
 
-se non può essere disdetto dal locatore per una durata di almeno cinque anni.13
+se non può essere disdetto dal locatore per una durata di almeno cinque anni.14
 Art. 18
 
 Adattamento parziale della pigione
@@ -473,7 +473,7 @@ e di altre modificazioni unilaterali
 
 modulo previsto dall’articolo 269d CO per la notificazione al conduttore di
 aumenti di pigione e di altre modificazioni unilaterali di contratto deve contenere:
-a.14 Per gli aumenti di pigione:
+a.15 Per gli aumenti di pigione:
 1. l’ammontare attuale della pigione e l’onere attuale del conduttore per le
 spese accessorie;
 2. l’ammontare della nuova pigione e il nuovo onere del conduttore per le
@@ -481,6 +481,12 @@ spese accessorie;
 3. la data dell’entrata in vigore dell’aumento;
 4. i motivi precisi dell’aumento. Se invoca più motivi di aumento, il locatore è tenuto a dimostrare separatamente gli importi relativi a ciascuno
 di essi.
+
+12
+13
+14
+15
+
 b.
 
 Per le altre modificazioni unilaterali di contratto:
@@ -494,21 +500,14 @@ In ambedue i casi:
 1. l’indicazione delle condizioni legali per contestare la pretesa;
 2. l’elenco delle autorità di conciliazione e la loro competenza territoriale.
 
-1bis Se i motivi sono esposti in uno scritto accompagatorio, il locatore lo indica
-
-espressamente sul modulo.15
-12
-13
-14
-15
-
+Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996
+(RU 1996 2120). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 7021).
 Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 7021).
 Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996
 (RU 1996 2120).
-Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
 
 7
 
@@ -516,16 +515,19 @@ Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 19
 
 Disposizioni di complemento e d'applicazione del CO
 
+1bis Se i motivi sono esposti in uno scritto accompagatorio, il locatore lo indica
+
+espressamente sul modulo.16
 2 Inoltre, i capoversi 1 e 1bis si applicano per analogia se il locatore adegua la pigione
 
 a un indice pattuito o l’aumenta in base a una scala pattuita. Per le pigioni indicizzate, la notificazione può essere fatta solo dopo la pubblicazione del nuovo valore
 dell’indice. Per le pigioni scalari, la notificazione può essere fatta al più presto
 quattro mesi prima dell’inizio dell’aumento di pigione. In questo caso i Cantoni
 possono dichiarare modulo legalmente sufficiente ai sensi del presente articolo la
-copia delle pattuizioni di pigione.16
+copia delle pattuizioni di pigione.17
 3 I capoversi 1 e 1bis si applica per analogia qualora i Cantoni dichiarino obbligatorio
 
-ai sensi dell’articolo 270 capoverso 2 CO l’uso del modulo ufficiale per la conclusione di un nuovo contratto di locazione.17
+ai sensi dell’articolo 270 capoverso 2 CO l’uso del modulo ufficiale per la conclusione di un nuovo contratto di locazione.18
 4 I Cantoni provvedono affinché nei Comuni vi siano a disposizione moduli in nu-
 
 mero sufficiente. A tal fine, possono depositare presso le cancellerie comunali i propri moduli.
@@ -544,28 +546,29 @@ per l’aumento venga documentato.
 Art. 21
 
 Compiti dell’autorità di conciliazione
-(art. 201 e 208 CPC18)19
+(art. 201 e 208 CPC19)20
 
 1 Nella
 
 procedura di conciliazione, l’autorità di conciliazione deve tendere a un
 accordo delle parti che possa estendersi all’intero rapporto di locazione (ammontare
-della pigione, durata del contratto, termine di disdetta, ecc.).20
+della pigione, durata del contratto, termine di disdetta, ecc.).21
 
 2 L’autorità di conciliazione è tenuta a prestare consulenza a conduttori e locatori
 indipendentemente da una procedura di consultazione, segnatamente prima della
 conclusione di un contratto di locazione. Essa deve in particolare aiutare conduttori e
 locatori a determinare da sé se una pigione è abusiva.
-3 Essa può affidare questi compiti a singoli membri o alla segreteria.
 
 16
 17
 18
 19
 20
+21
 
 8
 
+Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
 Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996
 (RU 1996 2120).
 Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996
@@ -578,12 +581,14 @@ procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
 
 Locazione e affitto di locali d'abitazione o commerciali
 
-Art. 2221
-
 221.213.11
 
+3 Essa può affidare questi compiti a singoli membri o alla segreteria.
+
+Art. 2222
+
 Composizione dell’autorità di conciliazione
-(art. 200 cpv. 1 CPC22)
+(art. 200 cpv. 1 CPC23)
 
 I Cantoni sono tenuti a pubblicare periodicamente la composizione delle autorità di
 conciliazione e la loro competenza territoriale.
@@ -592,28 +597,27 @@ Art. 23
 Relazione sulle autorità di conciliazione e comunicazione delle
 sentenze
 
-1 I Cantoni sono tenuti a presentare al Dipartimento federale dell’economia pubblica
+1 I Cantoni sono tenuti a presentare al DEFR una relazione semestrale sull’attività
 
-una relazione semestrale sull’attività delle autorità di conciliazione. La relazione
-deve indicare il numero delle cause sottoposte all’autorità, i motivi di contestazione
-e l’esito delle medesime.
+delle autorità di conciliazione. La relazione deve indicare il numero delle cause
+sottoposte all’autorità, i motivi di contestazione e l’esito delle medesime.
 2 I Cantoni sono tenuti a incaricare le competenti autorità giudiziarie cantonali di
 
-notificare al Dipartimento federale dell’economia pubblica copia delle sentenze
-concernenti la liceità di pigioni e altre pretese del locatore.
-3 Il Dipartimento federale dell’economia pubblica provvede a valutare le sentenze e
+notificare al DEFR copia delle sentenze concernenti la liceità di pigioni e altre
+pretese del locatore.
+3 Il DEFR provvede a valutare le sentenze e a pubblicare nel modo appropriato le più
 
-a pubblicare nel modo appropriato le più importanti.
+importanti.
 Art. 24
 
 Esecuzione
 
-Il Dipartimento federale dell’economia pubblica è incaricato dell’esecuzione.
+Il DEFR è incaricato dell’esecuzione.
 Art. 25
 
 Abrogazione del diritto previgente
 
-L’Ordinanza del 10 luglio 197223 concernente provvedimenti contro gli abusi in
+L’Ordinanza del 10 luglio 197224 concernente provvedimenti contro gli abusi in
 materia di locazione è abrogata.
 Art. 26
 
@@ -634,9 +638,9 @@ sensi dell’articolo 270 CO.
 3 Contratti di locazione con pigione indicizzata o scalare, che entrano in vigore dopo
 il 1 luglio 1990, sono retti dal nuovo diritto; i contratti di locazione con pigione
 
-21
 22
 23
+24
 
 Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di
 procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
@@ -662,12 +666,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1990.
 
-Disposizioni finali della modifica del 26 giugno 199624
+Disposizioni finali della modifica del 26 giugno 199625
 È possibile pattuire un’indicizzazione integrale ai sensi dell’articolo 17 capoverso 1
 prima dell’entrata in vigore della presente modifica dell’ordinanza, nella misura in
 cui essa produce i suoi effetti soltanto dopo l’entrata in vigore della modifica.
 
-Disposizioni transitorie della modifica del 28 novembre 200725
+Disposizioni transitorie della modifica del 28 novembre 200726
 1 Fino
 
 alla prima pubblicazione del tasso d’interesse di riferimento, per l’adeguamento della pigione in seguito a variazioni del tasso ipotecario vale il diritto
@@ -678,8 +682,8 @@ vigente.
 zioni del tasso ipotecario avvenute prima della pubblicazione del tasso d’interesse di
 riferimento di cui al capoverso 1, possono essere fatte valere anche dopo la pubblicazione.
 
-24
 25
+26
 
 10
 

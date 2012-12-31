@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Verordnung vom 9. Mai 1990 über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG)"
 short: "VMWG"
 lang: "de"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20111201-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 221.213.11
 
 (VMWG)
-vom 9. Mai 1990 (Stand am 1. Dezember 2011)
+vom 9. Mai 1990 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 253a Absatz 3 des Obligationenrechts (OR)1,
@@ -302,16 +302,15 @@ Miete und Pacht von Wohn- und Geschäftsräumen
 
 gewichteten Durchschnittszinssatz für inländische Hypothekarforderungen und wird
 durch kaufmännische Rundung in Viertelprozenten festgesetzt.7
-2 Das Eidgenössische Volkswirtschaftsdepartement (EVD) gibt den Referenzzinssatz
-
-vierteljährlich bekannt.8
-3 Das EVD kann für den technischen Vollzug der Datenerhebung und die Berech-
+2 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)8
+gibt den Referenzzinssatz vierteljährlich bekannt.9
+3 Das WBF kann für den technischen Vollzug der Datenerhebung und die Berech-
 
 nung des Durchschnittszinssatzes für inländische Hypothekarforderungen Dritte beiziehen.
 4 Es erlässt Bestimmungen über die technische Definition, Erhebung und Veröffent-
 
 lichung des Durchschnittszinssatzes für inländische Hypothekarforderungen gemäss
-Absatz 1. Die Banken müssen dem EVD die notwendigen Daten melden.
+Absatz 1. Die Banken müssen dem WBF die notwendigen Daten melden.
 Art. 13
 
 Hypothekarzinse
@@ -344,7 +343,25 @@ werden.
 4 Bei Mietzinsanpassungen infolge von Hypothekarzinsänderungen ist im Übrigen
 
 zu berücksichtigen, ob und inwieweit frühere Hypothekarzinsänderungen zu Mietzinsanpassungen geführt haben.
-Art. 149
+
+7
+8
+
+9
+
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Dez. 2011
+(AS 2011 4907).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Dez. 2011
+(AS 2011 4907).
+
+5
+
+221.213.11
+Art. 1410
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Mehrleistungen des Vermieters
 (Art. 269a Bst. b OR)
@@ -352,24 +369,6 @@ Mehrleistungen des Vermieters
 1 Als Mehrleistungen im Sinne von Artikel 269a Buchstabe b OR gelten Investitio-
 
 nen für wertvermehrende Verbesserungen, die Vergrösserung der Mietsache sowie
-
-7
-8
-9
-
-Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Dez. 2011
-(AS 2011 4907).
-Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Dez. 2011
-(AS 2011 4907).
-Fassung gemäss Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 7021).
-
-5
-
-221.213.11
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 zusätzliche Nebenleistungen. Die Kosten umfassender Überholungen gelten in der
 Regel zu 50–70 Prozent als wertvermehrende Investitionen.
 2 Als Mehrleistungen gelten auch die folgenden energetischen Verbesserungen:
@@ -428,15 +427,6 @@ Teuerungsausgleich
 Zum Ausgleich der Teuerung auf dem risikotragenden Kapital im Sinne von Artikel
 269a Buchstabe e OR darf der Mietzins um höchstens 40 Prozent der Steigerung des
 Landesindexes der Konsumentenpreise erhöht werden.
-Art. 17
-
-Indexierte Mietzinse10
-(Art. 269b OR)
-
-1 Haben die Parteien für die Miete einer Wohnung einen indexierten Mietzins ver-
-
-einbart, darf die jeweilige Mietzinserhöhung die Zunahme des Landesindexes der
-Konsumentenpreise nicht übersteigen.11
 
 10
 
@@ -447,16 +437,25 @@ Fassung gemäss Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Miete und Pacht von Wohn- und Geschäftsräumen
 
+Art. 17
+
 221.213.11
 
+Indexierte Mietzinse11
+(Art. 269b OR)
+
+1 Haben die Parteien für die Miete einer Wohnung einen indexierten Mietzins ver-
+
+einbart, darf die jeweilige Mietzinserhöhung die Zunahme des Landesindexes der
+Konsumentenpreise nicht übersteigen.12
 2 Bei einer Senkung des Landesindexes ist der Mietzins entsprechend anzupassen.
 
 3 Mietzinserhöhungen gestützt auf den Landesindex der Konsumentenpreise können
 
-unter Einhaltung einer Frist von mindestens 30 Tagen auf ein Monatsende angekündigt werden.12
+unter Einhaltung einer Frist von mindestens 30 Tagen auf ein Monatsende angekündigt werden.13
 4 Ein Mietvertrag ist im Sinne von Artikel 269b OR für fünf Jahre abgeschlossen,
 wenn der Vertrag durch den Vermieter für die Dauer von mindestens fünf Jahren
-nicht gekündigt werden kann.13
+nicht gekündigt werden kann.14
 
 Art. 18
 
@@ -472,7 +471,7 @@ und anderen einseitigen Vertragsänderungen
 1 Das Formular für die Mitteilung von Mietzinserhöhungen und anderen einseitigen
 
 Vertragsänderungen im Sinne von Artikel 269d OR muss enthalten:
-a.14 Für Mietzinserhöhungen:
+a.15 Für Mietzinserhöhungen:
 1. den bisherigen Mietzins und die bisherige Belastung des Mieters für
 Nebenkosten;
 2. den neuen Mietzins und die neue Belastung des Mieters für Nebenkosten;
@@ -483,19 +482,10 @@ Nebenkosten;
 12
 13
 14
+15
 
-b.
-
-Für andere einseitige Vertragsänderungen:
-1. die Umschreibung dieser Forderung;
-2. den Zeitpunkt, auf den sie wirksam wird;
-3. die klare Begründung dieser Forderung.
-
-c.
-
-Für beide Fälle:
-1. die gesetzlichen Voraussetzungen der Anfechtung;
-2. das Verzeichnis der Schlichtungsbehörden und ihre örtliche Zuständigkeit.
+Fassung gemäss Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 7021).
 Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2120). Siehe auch die SchlB dieser Änd. am Ende der vorliegenden V.
 Eingefügt durch Ziff. I der V vom 28. Nov. 2007, in Kraft seit 1. Jan. 2008
@@ -511,20 +501,33 @@ Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
 
 Ergänzungs- und Ausführungserlasse zum OR
 
+b.
+
+Für andere einseitige Vertragsänderungen:
+1. die Umschreibung dieser Forderung;
+2. den Zeitpunkt, auf den sie wirksam wird;
+3. die klare Begründung dieser Forderung.
+
+c.
+
+Für beide Fälle:
+1. die gesetzlichen Voraussetzungen der Anfechtung;
+2. das Verzeichnis der Schlichtungsbehörden und ihre örtliche Zuständigkeit.
+
 1bis Erfolgt
 
 die Begründung in einem Begleitschreiben, so hat der Vermieter im
-Formular ausdrücklich darauf hinzuweisen.15
+Formular ausdrücklich darauf hinzuweisen.16
 
 2 Die Absätze 1 und 1bis gelten ferner sinngemäss, wenn der Vermieter den Mietzins
 einem vereinbarten Index anpasst oder ihn aufgrund der vereinbarten Staffelung
 erhöht. Bei indexgebundenen Mietverhältnissen darf die Mitteilung frühestens nach
 der öffentlichen Bekanntgabe des neuen Indexstandes erfolgen. Bei gestaffelten
 Mietzinsen darf die Mitteilung frühestens vier Monate vor Eintritt jeder Mietzinserhöhung erfolgen. Die Kantone können als rechtsgenügendes Formular in diesem
-Fall die Kopie der Mietzinsvereinbarung bezeichnen.16
+Fall die Kopie der Mietzinsvereinbarung bezeichnen.17
 3 Die Absätze 1 und 1bis sind sinngemäss anzuwenden, wenn die Kantone im Sinne
 von Artikel 270 Absatz 2 OR die Verwendung des Formulars beim Abschluss eines
-neuen Mietvertrags obligatorisch erklären.17
+neuen Mietvertrags obligatorisch erklären.18
 4 Die Kantone sorgen dafür, dass in den Gemeinden Formulare in genügender Zahl
 
 zur Verfügung stehen. Sie können zu diesem Zweck eigene Formulare in den Gemeindekanzleien auflegen.
@@ -540,28 +543,10 @@ gemachte Differenzbetrag zahlenmässig begründet wird. Die 30-tägige Anfechtun
 2 Im
 
 Schlichtungsverfahren kann der Mieter verlangen, dass für alle geltend gemachten Gründe der Mietzinserhöhung die sachdienlichen Belege vorgelegt werden.
-Art. 21
 
-Aufgaben der Schlichtungsbehörden
-(Art. 201 und 208 ZPO18)19
-
-1 Die
-
-Schlichtungsbehörden haben im Schlichtungsverfahren eine Einigung der
-Parteien anzustreben, die sich auf das gesamte Mietverhältnis (Höhe des Mietzinses,
-Dauer des Vertrags, Kündigungsfrist usw.) erstreckt.20
-
-2 Die Schlichtungsbehörden sind verpflichtet, Mieter und Vermieter ausserhalb eines
-
-Anfechtungsverfahrens, insbesondere vor Abschluss eines Mietvertrags, zu beraten.
-Sie haben namentlich Mietern und Vermietern behilflich zu sein, sich selbst ein
-Urteil darüber zu bilden, ob ein Mietzins missbräuchlich ist.
-15
 16
 17
 18
-19
-20
 
 8
 
@@ -571,23 +556,34 @@ Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2120).
 Fassung gemäss Ziff. I der V vom 26. Juni 1996, in Kraft seit 1. Aug. 1996
 (AS 1996 2120).
-Zivilprozessordnung vom 19. Dez. 2008 (SR 272).
-Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
-an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
-an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
 
 Miete und Pacht von Wohn- und Geschäftsräumen
 
+Art. 21
+
 221.213.11
 
+Aufgaben der Schlichtungsbehörden
+(Art. 201 und 208 ZPO19)20
+
+1 Die
+
+Schlichtungsbehörden haben im Schlichtungsverfahren eine Einigung der
+Parteien anzustreben, die sich auf das gesamte Mietverhältnis (Höhe des Mietzinses,
+Dauer des Vertrags, Kündigungsfrist usw.) erstreckt.21
+
+2 Die Schlichtungsbehörden sind verpflichtet, Mieter und Vermieter ausserhalb eines
+
+Anfechtungsverfahrens, insbesondere vor Abschluss eines Mietvertrags, zu beraten.
+Sie haben namentlich Mietern und Vermietern behilflich zu sein, sich selbst ein
+Urteil darüber zu bilden, ob ein Mietzins missbräuchlich ist.
 3 Die Schlichtungsbehörden können einzelne Mitglieder oder das Sekretariat mit der
 
 Beratung betrauen.
-Art. 2221
+Art. 2222
 
 Zusammensetzung der Schlichtungsbehörden
-(Art. 200 Abs. 1 ZPO22)23
+(Art. 200 Abs. 1 ZPO23)24
 
 Die Kantone sind verpflichtet, die Zusammensetzung der Schlichtungsbehörden und
 deren Zuständigkeit periodisch zu veröffentlichen.
@@ -596,29 +592,49 @@ Art. 23
 Berichterstattung über die Schlichtungsbehörden und Bekanntgabe
 richterlicher Urteile
 
-1 Die Kantone haben dem Eidgenössischen Volkswirtschaftsdepartement halbjähr-
+1 Die Kantone haben dem WBF halbjährlich über die Tätigkeit der Schlichtungsbe-
 
-lich über die Tätigkeit der Schlichtungsbehörden Bericht zu erstatten. Aus dem
-Bericht müssen die Zahl der Fälle, der jeweilige Grund der Anrufung sowie die Art
-der Erledigung ersichtlich sein.
+hörden Bericht zu erstatten. Aus dem Bericht müssen die Zahl der Fälle, der jeweilige Grund der Anrufung sowie die Art der Erledigung ersichtlich sein.
 2 Die
 
-Kantone haben die zuständigen kantonalen richterlichen Behörden zu verpflichten, ein Doppel der Urteile über angefochtene Mietzinse und andere Forderungen der Vermieter dem Eidgenössischen Volkswirtschaftsdepartement zuzustellen.
+Kantone haben die zuständigen kantonalen richterlichen Behörden zu verpflichten, ein Doppel der Urteile über angefochtene Mietzinse und andere Forderungen der Vermieter dem WBF zuzustellen.
 
-3 Das Eidgenössische Volkswirtschaftsdepartement sorgt für deren Auswertung und
+3 Das WBF sorgt für deren Auswertung und Veröffentlichung in geeigneter Form.
 
-Veröffentlichung in geeigneter Form.
 Art. 24
 
 Vollzug
 
-Das Eidgenössische Volkswirtschaftsdepartement ist mit dem Vollzug beauftragt.
+Das WBF ist mit dem Vollzug beauftragt.
+
+19
+20
+21
+22
+23
+24
+
+Zivilprozessordnung vom 19. Dez. 2008 (SR 272).
+Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
+an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
+an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 3053).
+SR 272
+Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
+an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
+
+9
+
+221.213.11
 Art. 25
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 10. Juli 197224 über Massnahmen gegen Missbräuche im
-Mietwesen wird aufgehoben.
+Die Verordnung vom 10. Juli 197225 über Massnahmen gegen Missbräuche im Mietwesen wird aufgehoben.
 Art. 26
 
 Übergangsbestimmungen
@@ -632,24 +648,6 @@ werden.
 
 Zeitpunkt danach mitgeteilt, so beginnt die Frist für die Anfechtung (Art. 270b OR)
 am 1. Juli 1990 zu laufen. Für die Anfechtung eines Anfangsmietzinses, der vor dem
-21
-22
-23
-24
-
-Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 3053).
-SR 272
-Fassung gemäss Ziff. II 4 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
-an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
-[AS 1972 1559, 1975 173, 1977 2233, 1978 74 1965, 1983 256, 1989 1856]
-
-9
-
-221.213.11
-
-Ergänzungs- und Ausführungserlasse zum OR
-
 1. Juli 1990, aber mit Wirkung auf einen Zeitpunkt danach festgelegt wurde, gilt die
 Frist gemäss Artikel 270 OR.
 3 Mietverhältnisse mit indexierten oder gestaffelten Mietzinsen, die nach dem 1. Juli
@@ -667,10 +665,20 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1990 in Kraft.
 
-Schlussbestimmung der Änderung vom 26. Juni 199625
+25
+
+10
+
+[AS 1972 1559, 1975 173, 1977 2233, 1978 74 1965, 1983 256, 1989 1856]
+
+Miete und Pacht von Wohn- und Geschäftsräumen
+
+221.213.11
+
+Schlussbestimmung der Änderung vom 26. Juni 199626
 Die Vereinbarung einer vollen Indexierung nach Artikel 17 Absatz 1 vor dem Inkrafttreten dieser Verordnungsänderung ist möglich, soweit sie erst nach dem Inkrafttreten wirksam wird.
 
-Übergangsbestimmungen der Änderung vom 28. November 200726
+Übergangsbestimmungen der Änderung vom 28. November 200727
 1 Bis zur erstmaligen Veröffentlichung des hypothekarischen Referenzzinssatzes gilt
 
 für Mietzinsanpassungen aufgrund von Veränderungen des Hypothekarzinssatzes
@@ -680,10 +688,16 @@ das bisherige Recht.
 zinsänderungen, die vor der Veröffentlichung des Referenzzinssatzes nach Absatz 1
 erfolgt sind, können auch nach diesem Zeitpunkt geltend gemacht werden.
 
-25
 26
-
-10
+27
 
 AS 1996 2120
 AS 2007 7021
+
+11
+
+221.213.11
+
+12
+
+Ergänzungs- und Ausführungserlasse zum OR
