@@ -4,8 +4,8 @@ sr: "901.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2829_2829_2829"
 title: "Ordinanza del 22 dicembre 1976 sulla concessione di fideiussioni e di contributi sui costi d'interesse nelle regioni montane"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2829_2829_2829/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2829_2829_2829-20040401-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2829_2829_2829/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2829_2829_2829-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sui costi d’interesse nelle regioni montane1
 
 901.21
 
-del 22 dicembre 1976 (Stato 23 marzo 2004)
+del 22 dicembre 1976 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 12 capoverso 1 della legge federale del 25 giugno 19762
@@ -50,12 +50,14 @@ di fideiussione delle arti e mestieri).
 
 RU 1976 2829
 1
-Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
+Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985
+(RU 1985 393).
 2
 RS 901.2. Ora: LF sulla concessione di fideiussioni e di contributi sui costi di interesse
 nelle regioni montane.
 3
-Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
+Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985
+(RU 1985 393).
 
 1
 
@@ -76,7 +78,7 @@ idoneo e degno di fiducia e la sua azienda
 a.
 
 corrisponde a un programma di sviluppo elaborato secondo la legge federale
-del 28 giugno 19745 sull’aiuto agli investimenti nelle regioni montane e
+del 28 giugno 19745 sull’aiuto agli investimenti nelle regioni montane; e
 
 b.
 
@@ -94,7 +96,7 @@ aziende, per progetti comuni a una branca o per impianti e attrezzature che serv
 parecchie aziende se il progetto permette
 a.
 
-di creare posti di lavoro duraturi o
+di creare posti di lavoro duraturi; o
 
 b.
 
@@ -105,7 +107,7 @@ grazie all’estensione dell’attività dell’azienda a un nuovo settore.
 
 a.
 
-i prodotti e le prestazioni del progetto promosso sono venduti soprattutto fuori della regione o
+i prodotti e le prestazioni del progetto promosso sono venduti soprattutto fuori della regione; o
 
 b.
 
@@ -136,14 +138,15 @@ nati con i provvedimenti cantonali corrispondenti.
 
 2
 
-Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
+Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985
+(RU 1985 393).
 [RU 1975 392, 1980 1798, 1985 397, 1991 857 all. n. 24, 1992 288 all. n. 43.
-RU 1997 2995 art. 25]. Vedi ora la LF del 21 mar. 1997 (RS 901.1).
-Introdotto dal n. I dell’O del 27 mar. 1985 (RU 1985 393).
+RU 1997 2995 art. 25].
+Introdotto dal n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985 (RU 1985 393).
 Nuovo testo giusta il n. I dell’O dell’8 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2837).
 
-Concessione di fideiussioni e di contributi nelle regioni montane – O
+Concessione di fideiussioni e di contributi nelle regioni montane. O
 
 Art. 5
 
@@ -177,48 +180,48 @@ Compiti della Cooperativa svizzera di fideiussione
 
 1 La Cooperativa svizzera di fideiussione esamina le domande sotto il profilo della
 
-personalità del richiedente e delle prospettive d’esercizio, poi le sottopone al Segretariato di Stato dell’economia11 (Seco).
+personalità del richiedente e delle prospettive d’esercizio, poi le sottopone alla Segreteria di Stato dell’economia11 (SECO).
 2 L’esame della domanda è affidato, per quanto possibile, alle cooperative regionali
 
 di fideiussione delle arti e mestieri o alle banche interessate.
-3 Due rappresentanti del Dipartimento federale dell’economia12 prendono parte, in
+3 Due rappresentanti del Dipartimento federale dell’economia, della formazione e
 
-qualità di osservatori, alle decisioni concernenti le domande.
-Art. 1013
+della ricerca12 prendono parte, in qualità di osservatori, alle decisioni concernenti le
+domande.
 
-Compiti del Seco
-
-Il Seco esamina se la domanda è conforme al programma di sviluppo regionale ai
-sensi della legge federale del 28 giugno 197414 sull’aiuto agli investimenti nelle
-regioni montane; inoltre, nel caso di contributi sui costi d’interesse, se le condizioni
-stabilite nell’articolo 4a della presente ordinanza sono pure soddisfatte.
 8
 9
 10
 11
 
 12
-13
-14
 
-Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
-Abrogato dal n. I dell’O del 27 mar. 1985 (RU 1985 393).
-Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
-Nuova denominazione giusta l’art. 22 cpv. 1 n. 22 dell’O del 17 nov. 1999, in vigore dal
-1° lug. 1999 (RU 2000 187). Di detta modificazione è stato tenuto conto in tutto il
-presente testo.
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
-[RU 1975 392, 1980 1798, 1985 397, 1991 857 all. n. 24, 1992 288 all. n. 43.
-RU 1997 2995 art. 25]. Vedi ora la LF del 21 mar. 1997 (RS 901.1).
+Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985
+(RU 1985 393).
+Abrogato dal n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985 (RU 1985 393).
+Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985
+(RU 1985 393).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è
+tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 
 3
 
 901.21
-Art. 1115
+Art. 1013
 
 Sviluppo economico
+
+Compiti della SECO
+
+La SECO esamina se la domanda è conforme al programma di sviluppo regionale ai
+sensi della legge federale del 28 giugno 197414 sull’aiuto agli investimenti nelle
+regioni montane; inoltre, nel caso di contributi sui costi d’interesse, se le condizioni
+stabilite nell’articolo 4a della presente ordinanza sono pure soddisfatte.
+Art. 1115
 
 Sorveglianza delle aziende beneficiarie
 
@@ -252,30 +255,37 @@ pure il rischio delle perdite del fideiussore sono coperte mediante una provvigi
 Questa è riscossa dalla Cooperativa di fideiussione, al momento della concessione
 della fideiussione e per l’intera durata dell’obbligazione, in ragione dell’1 per cento
 del debito principale.
-Art. 14
 
-Adattamento degli statuti della Cooperativa e rapporto
-
-1 La Cooperativa di fideiussione deve adattare i suoi statuti e regolamenti alla legge
-
-federale e alla presente ordinanza e sottoporli per approvazione al Dipartimento
-federale dell’economia.
-2 Alla fine di ogni anno civile, la Cooperativa di fideiussione presenta un rapporto
-
-d’attività al Dipartimento federale dell’economia.
-
+13
+14
 15
 16
 
 4
 
-Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
+Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985
+(RU 1985 393).
+[RU 1975 392, 1980 1798, 1985 397, 1991 857 all. n. 24, 1992 288 all. n. 43.
+RU 1997 2995 art. 25].
+Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985
+(RU 1985 393).
 Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1997
 (RU 1997 3008).
 
-Concessione di fideiussioni e di contributi nelle regioni montane – O
+Concessione di fideiussioni e di contributi nelle regioni montane. O
+
+Art. 14
 
 901.21
+
+Adattamento degli statuti della Cooperativa e rapporto
+
+1 La Cooperativa di fideiussione deve adattare i suoi statuti e regolamenti alla legge
+
+federale e alla presente ordinanza e sottoporli per approvazione al DEFR.
+2 Alla fine di ogni anno civile, la Cooperativa di fideiussione presenta un rapporto
+
+d’attività al DEFR.
 
 Capitolo 4: Sussidi
 Sezione 1: Spese amministrative
@@ -311,38 +321,38 @@ portate dalla Cooperativa di fideiussione.
 
 però 50 000 franchi.
 
+17
+18
+
+Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985
+(RU 1985 393).
+Nuovo testo giusta il n. I dell’O del 5 mar. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1433).
+
+5
+
+901.21
+
+Sviluppo economico
+
 Sezione 3: Determinazione e pagamento dei sussidi
 Art. 17
 
 Determinazione delle spese amministrative sussidiabili
 
-1 La Cooperativa di fideiussione presenta al Seco per la fine di ogni anno un conto
+1 La Cooperativa di fideiussione presenta alla SECO per la fine di ogni anno un
 
-consuntivo delle sue spese amministrative e di quelle delle cooperative regionali di
-fideiussione.19
-2 Il Seco decide l’entità delle spese amministrative sussidiabili.
+conto consuntivo delle sue spese amministrative e di quelle delle cooperative regionali di fideiussione.19
+2 La SECO decide l’entità delle spese amministrative sussidiabili.
 
-17
-18
-19
-
-Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
-Nuovo testo giusta il n. I dell'O del 5 mar. 2004 (RU 2004 1433).
-Nuovo testo giusta il n. I dell'O del 5 mar. 2004 (RU 2004 1433).
-
-5
-
-901.21
 Art. 18
-
-Sviluppo economico
 
 Determinazione dei sussidi per le perdite derivanti da fideiussioni
 
-1 Per ciascuna perdita subita, la Cooperativa di fideiussione presenta al Seco un conto
+1 Per ciascuna perdita subita, la Cooperativa di fideiussione presenta alla SECO un
 
-per la quota di perdita della Confederazione.
-2 Il sussidio è deciso dal Seco.
+conto per la quota di perdita della Confederazione.
+2 Il sussidio è deciso dalla SECO.
 
 Art. 19
 
@@ -351,35 +361,51 @@ derivanti da fideiussioni20
 
 1 Il pagamento dei sussidi giusta gli articoli 17 e 18 avviene appena la decisione sul
 sussidio assume forza esecutiva.
-2 Il Seco può accordare alla Cooperativa di fideiussione anticipazioni sul conto delle
+2 La SECO può accordare alla Cooperativa di fideiussione anticipazioni sul conto
 
-spese amministrative sussidiabili.
+delle spese amministrative sussidiabili.
 Art. 19a21
 
 Versamento e restituzione dei contributi sui costi d’interesse
 
-1 La Cooperativa svizzera di fideiussione annuncia tempestivamente al Seco i contri-
+1 La Cooperativa svizzera di fideiussione annuncia tempestivamente alla SECO i
 
-buti sui costi d’interesse il cui pagamento sia giunto a scadenza. Informa contemporaneamente il Seco sulle aziende beneficiarie.
+contributi sui costi d’interesse il cui pagamento sia giunto a scadenza. Informa contemporaneamente la SECO sulle aziende beneficiarie.
 2 Se un prestito a tasso ridotto d’interesse non è utilizzato conformemente allo scopo,
 
 le condizioni e gli oneri non sono rispettati o la situazione finanziaria di un’azienda
-beneficiaria si è considerevolmente deteriorata il Seco può revocare le promesse di
+beneficiaria si è considerevolmente deteriorata la SECO può revocare le promesse di
 contributi sui costi d’interesse; inoltre esige la restituzione di tali contributi qualora
 essi non siano utilizzati conformemente allo scopo previsto.
-3 Il Seco determina i contributi sui costi d’interesse da pagare in base alle sue deci-
+3 La SECO determina i contributi sui costi d’interesse da pagare in base alle sue
 
-sioni di assegnazione e li versa alla Cooperativa svizzera di fideiussione che in
+decisioni di assegnazione e li versa alla Cooperativa svizzera di fideiussione che in
 seguito effettua i pagamenti.
 
-Capitolo 5: Entrata in vigore
-Art. 20
-La presente ordinanza entra in vigore il 1° gennaio 1977.
-
+19
 20
 21
 
 6
 
-Nuovo testo giusta il n. I dell’O del 27 mar. 1985 (RU 1985 393).
-Introdotto dal n. I dell’O del 27 mar. 1985 (RU 1985 393).
+Nuovo testo giusta il n. I dell’O del 5 mar. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1433).
+Nuovo testo giusta il n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985
+(RU 1985 393).
+Introdotto dal n. I dell’O del 27 mar. 1985, in vigore dal 15 apr. 1985 (RU 1985 393).
+
+Concessione di fideiussioni e di contributi nelle regioni montane. O
+
+901.21
+
+Capitolo 5: Entrata in vigore
+Art. 20
+La presente ordinanza entra in vigore il 1° gennaio 1977.
+
+7
+
+901.21
+
+8
+
+Sviluppo economico
