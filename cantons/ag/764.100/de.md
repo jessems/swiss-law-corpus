@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "764.100"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/5078/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/5082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1379"
 format: "pdf"
 ---
@@ -12,14 +12,13 @@ format: "pdf"
 764.100
 
 Wassernutzungsgesetz (WnG)
-Vom 11. März 2008 (Stand 1. Januar 2012)
+Vom 11. März 2008 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 75 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte
 (Wasserrechtsgesetz, WRG) vom 22. Dezember 1916 1), Art. 45 des Bundesgesetzes
 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar
-1991 2), Art. 664 Abs. 3 und 962 des Schweizerischen Zivilgesetzbuchs vom
-10. Dezember 1907 3) und die §§ 43, 46 und 55 der Kantonsverfassung,
+1991 2), Art. 664 Abs. 3 und 962 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 3) und die §§ 43, 46 und 55 der Kantonsverfassung,
 beschliesst:
 
 1. Nutzung der Gewässer im Allgemeinen
@@ -33,10 +32,9 @@ Die Bestimmungen dieses Gesetzes finden auch Anwendung auf die Fassung und
 Nutzung von Heilquellen und Thermalwasser.
 § 2
 Kantonale Zuständigkeiten
+1
 Der Regierungsrat ist zuständig für die Erteilung der Konzessionen für Wasserkraftwerke mit 10 oder mehr Megawatt Bruttoleistung. Das zuständige Departement
 erteilt die übrigen Nutzungsrechte (Konzessionen und Bewilligungen).
-
-1
 
 1)
 2)
@@ -47,7 +45,7 @@ SR 814.20
 SR 210
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2008 S. 8
+AGS 2008 S. 208
 
 1
 
@@ -56,8 +54,8 @@ AGS 2008 S. 8
 
 Der Regierungsrat kann für Gewässernutzungen im öffentlichen Interesse die Enteignung der dafür notwendigen Rechte anordnen. Er kann Konzessionen im Verfahren der formellen Enteignung widerrufen.
 3
-Die Schätzungskommission entscheidet über Ansprüche aus Enteignung sowie
-Entschädigungs- und Ausgleichsansprüche.
+Das Spezialverwaltungsgericht entscheidet über Ansprüche aus Enteignung sowie
+Entschädigungs- und Ausgleichsansprüche. *
 4
 Das Verwaltungsgericht beurteilt als einzige Instanz Streitigkeiten über bestehende
 Konzessionen, mit Ausnahme des Entzugs oder der Beschränkung derselben, sowie
@@ -68,11 +66,11 @@ Das Verwaltungsgericht entscheidet über Entschädigungen und Abgeltungen gemäs
 Das zuständige Departement beschafft und verwaltet die notwendigen hydrologischen Grundlagen.
 § 3
 Kommunale Zuständigkeit
+1
 Die Gemeinden unterstützen die kantonalen Behörden beim Vollzug, insbesondere
 durch Kontrolle und Überwachung vor Ort.
 2
 Sie bezeichnen eine kommunale Stelle, welche die Aufgaben der Gemeinde sicherstellt.
-1
 
 1.2. Erteilung, Inhalt, Änderung und Erneuerung des Nutzungsrechts
 § 4
@@ -82,12 +80,13 @@ Die Nutzung der öffentlichen Gewässer und die Inanspruchnahme der Oberflächen
 in dem Ausmass zu, wie sie die Nutzung des Gewässers durch eine andere nutzungswillige Person nicht einschränken oder ausschliessen.
 § 5
 Nutzungsrecht
+1
 Den Gemeingebrauch übersteigende Nutzungen der Gewässer und Inanspruchnahmen der Oberflächengewässer bedürfen eines Nutzungsrechts.
 2
 Auf Erteilung, Änderung, Erneuerung und Übertragung eines Nutzungsrechts besteht kein Anspruch. Vorbehalten bleiben die besonderen Bestimmungen zur Nutzung von Grundwasser.
 3
-Ist die Nutzung mit einem Grundstück verbunden, kann das Nutzungsrecht zugunsten der jeweiligen Grundeigentümerin oder des jeweiligen Grundeigentümers gewährt werden.
-1
+Ist die Nutzung mit einem Grundstück verbunden, kann das Nutzungsrecht zugunsten der jeweiligen Grundeigentümerin oder des jeweiligen Grundeigentümers
+gewährt werden.
 
 2
 
@@ -98,16 +97,16 @@ Formen der Einräumung von Nutzungsrechten
 Erteilung, wesentliche Änderung und Erneuerung des Nutzungsrechts bedürfen
 a)
 einer Konzession, wenn es um Wasserkraftnutzungen, Wasserentnahmen für
-Kühlwasser, Grundwasserentnahmen für die Trinkwasserversorgung sowie
-die Fassung und Nutzung von Heilquellen und Thermalwasser geht,
+Kühlwasser, Grundwasserentnahmen für die Trinkwasserversorgung sowie die
+Fassung und Nutzung von Heilquellen und Thermalwasser geht,
 b)
 einer Bewilligung in allen übrigen Fällen.
 2
-Der Regierungsrat kann durch Verordnung geringfügige Nutzungen und solche
-besonderer Natur von der Bewilligungspflicht ausnehmen und eine Meldepflicht für
+Der Regierungsrat kann durch Verordnung geringfügige Nutzungen und solche besonderer Natur von der Bewilligungspflicht ausnehmen und eine Meldepflicht für
 Nutzungen im Rahmen des Gemeingebrauchs vorsehen.
 § 7
 Inhalt der Nutzungsrechte
+1
 Die Konzession oder die Bewilligung bestimmt insbesondere Umfang, Art und
 Dauer der Gewässernutzung sowie die Regelung der Beendigung und die Verpflichtungen bei der Beendigung.
 2
@@ -117,10 +116,9 @@ Haftung für besondere Risiken, der Versicherungspflicht, der Aufrechterhaltung 
 Trinkwasser- und Energieversorgung, des Ableitens von Grund- und Quellwasser,
 der Genehmigung von Wasserlieferungsverträgen, des Heimfalls, des Rückkaufs,
 des Widerrufs und des Rückkaufsrechts bei Übertragungen.
-1
-
 § 8
 Dauer
+1
 Die Dauer der Konzession beträgt für
 a)
 Wasserkraftnutzungen in der Regel 60 Jahre,
@@ -133,20 +131,16 @@ Grundwassernutzungen höchstens 30 Jahre.
 Die Konzessionsbehörde kann in begründeten Ausnahmefällen eine längere Konzessionsdauer bewilligen.
 3
 Die Dauer der übrigen Nutzungsrechte regelt der Regierungsrat durch Verordnung.
-1
-
 § 9
 Vorübergehende Einschränkungen
 1
-Das zuständige Departement kann im öffentlichen Interesse Nutzungen im Gemeingebrauch und, in ausserordentlichen Situationen, Nutzungsrechte ohne Entschädigung jederzeit vorübergehend ganz oder teilweise einschränken.
+Das zuständige Departement kann im öffentlichen Interesse Nutzungen im
+Gemeingebrauch und, in ausserordentlichen Situationen, Nutzungsrechte ohne Entschädigung jederzeit vorübergehend ganz oder teilweise einschränken.
 § 10
 Einschränkungen, Mehrbelastungen und Widerruf
-Die Konzessions- oder Bewilligungsbehörde kann Nutzungsrechte jederzeit ohne
-Entschädigung ganz oder teilweise ändern oder widerrufen, wenn sie an wesentlichen Mängeln leiden, insbesondere gegen zwingendes Recht verstossen oder auf
-Irrtum oder Täuschung beruhen, sowie zum Schutz der polizeilichen Güter.
-
 1
-
+Die Konzessions- oder Bewilligungsbehörde kann Nutzungsrechte jederzeit ohne
+Entschädigung ganz oder teilweise ändern oder widerrufen, wenn sie an wesentlichen Mängeln leiden, insbesondere gegen zwingendes Recht verstossen oder auf Irrtum oder Täuschung beruhen, sowie zum Schutz der polizeilichen Güter.
 3
 
 764.100
@@ -155,8 +149,7 @@ Irrtum oder Täuschung beruhen, sowie zum Schutz der polizeilichen Güter.
 Der Regierungsrat kann die Konzession darüber hinaus aus Gründen des öffentlichen Interesses auf dem Weg der Enteignung ändern oder widerrufen, soweit die
 Konzession nichts anderes bestimmt.
 3
-Die Konzessionärin und der Konzessionär müssen Einschränkungen und Mehrbelastungen in der Ausübung ihrer Rechte ohne Entschädigung dulden, wenn diese
-geringfügig sind.
+Die Konzessionärin und der Konzessionär müssen Einschränkungen und Mehrbelastungen in der Ausübung ihrer Rechte ohne Entschädigung dulden, wenn diese geringfügig sind.
 4
 Die Bewilligungsbehörde kann die Bewilligung jederzeit ohne Entschädigung ganz
 oder teilweise ändern oder widerrufen, wenn öffentliche Interessen dies erfordern.
@@ -168,6 +161,7 @@ Nutzungsrechte sind grundsätzlich abgabepflichtig. Dies gilt auch für Nutzungs
 Der Grosse Rat regelt die Abgaben durch Dekret.
 § 12
 Kostenvorschuss und Sicherheitsleistung
+1
 Das zuständige Departement kann von den Nutzungsberechtigten einen Kostenvorschuss für die Beurteilung des Gesuchs und Sicherheitsleistungen verlangen für
 a)
 die Prüfung, Einhaltung und Durchsetzung von Nebenbestimmungen,
@@ -175,33 +169,26 @@ b)
 die Wiederherstellung des vorherigen Zustands,
 c)
 Ersatzvornahmen.
-
-1
-
 § 13
 Eintrag im Grundbuch
+1
 Die Konzessions- oder Bewilligungsbehörde hat Nutzungsrechte und Nebenbestimmungen im Grundbuch anmerken und nach Beendigung wieder löschen zu lassen. *
 2
 Nutzungsrechte können, sofern sie Art. 59 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG) vom 22. Dezember
 1916 1) entsprechen, als Grundstücke in das Grundbuch aufgenommen werden. *
-1
-
 § 14
 Inbetriebnahme
+1
 Wasserkraftanlagen dürfen erst nach einem befristeten Probebetrieb und nach der
 Abnahme, Fassungen von Grundwasser, Thermalwasser und Heilquellen erst nach
 der Abnahme durch das zuständige Departement in Betrieb genommen werden.
-
-1
-
 § 15
 Übertragung und Übergang
-Die Übertragung eines Nutzungsrechts auf eine andere Person bedarf der Zustimmung durch die Konzessions- oder Bewilligungsbehörde.
-2
-Bei Konzessionen gilt als Übertragung auch ein Wechsel in der wirtschaftlichen
-Beherrschung der nutzungsberechtigten Person.
 1
-
+Die Übertragung eines Nutzungsrechts auf eine andere Person bedarf der Zustim mung durch die Konzessions- oder Bewilligungsbehörde.
+2
+Bei Konzessionen gilt als Übertragung auch ein Wechsel in der wirt schaftlichen
+Beherrschung der nutzungsberechtigten Person.
 1)
 
 4
@@ -212,10 +199,11 @@ SR 721.80
 3
 
 Der Konzessions- oder Bewilligungsbehörde bleibt es im Fall der Übertragung und
-des Übergangs vorbehalten, das Nutzungsrecht zu ändern oder im Namen des Kantons ein in der Konzession vorbehaltenes Rückkaufsrecht auszuüben.
-
+des Übergangs vorbehalten, das Nutzungsrecht zu ändern oder im Namen des
+Kantons ein in der Konzession vorbehaltenes Rückkaufsrecht auszuüben.
 § 16
 Nachteilsabgeltung
+1
 Ergibt sich durch eine neue Nutzung der Gewässer für die Gewässereigentümerin
 oder den Gewässereigentümer beziehungsweise die bisherigen Nutzungsberechtigten ein finanzieller Nachteil (Mehrkosten und Mindererlöse), ist dieser von der neu
 nutzungsberechtigten Person in Geld oder durch Sachleistung zu ersetzen.
@@ -223,9 +211,7 @@ nutzungsberechtigten Person in Geld oder durch Sachleistung zu ersetzen.
 Die nutzungsberechtigte Person hat gemäss den Bestimmungen des Bundesrechts
 auch den bei Dritten verursachten Schaden zu ersetzen.
 3
-Sind mehrere Personen berechtigt, ersetzen sie die nach Absatz 1 und 2 verursachten Nachteile solidarisch.
-1
-
+Sind mehrere Personen berechtigt, ersetzen sie die nach Absatz 1 und 2 verursach ten Nachteile solidarisch.
 § 17
 Aufsicht und Kontrolle
 1
@@ -244,13 +230,7 @@ Anlagen und Einrichtungen und des Bodens vorbehalten.
 Erlöschen
 1
 Das Nutzungsrecht erlischt mit Ablauf seiner Dauer, durch schriftlichen Verzicht
-oder, soweit im Nutzungsrecht nichts anderes festgelegt ist, mit der Löschung der
-juristischen Person oder Personengemeinschaft im Handelsregister.
-
-5
-
-764.100
-
+oder, soweit im Nutzungsrecht nichts anderes festgelegt ist, mit der Löschung der juristischen Person oder Personengemeinschaft im Handelsregister.
 § 20
 Verwirkung
 1
@@ -262,10 +242,17 @@ Frist keinen Gebrauch macht,
 b)
 die Nutzung zwei Jahre unterbrochen hat und innert angesetzter Frist nicht
 wieder aufnimmt,
+
+5
+
+764.100
 c)
+
 gesetzliche Bestimmungen oder wichtige Nebenbestimmungen der Konzession oder Bewilligung trotz Mahnung verletzt.
+
 § 21
 Heimfall
+1
 Im Fall des Ablaufs, des Verzichts, der Verwirkung oder des Widerrufs einer Konzession ist die Konzessionsbehörde unter Vorbehalt des Bundesrechts oder anders
 lautender Konzessionsbestimmungen berechtigt, sämtliche betriebsnotwendigen
 Bauten, Anlagen und Einrichtungen sowie den diesen dienenden Boden unentgeltlich im Namen des Kantons zu übernehmen.
@@ -280,20 +267,13 @@ Beim Heimfall kann die Konzessionsbehörde die Vergabe der Konzession und den
 Verkauf der bestehenden betriebsnotwendigen Bauten, Anlagen und Einrichtungen
 samt Boden öffentlich ausschreiben. Der Kanton bleibt beim Zuschlag frei.
 5
-Vom Heimfall ausgenommen sind Nutzungen von Grundwasser, die der öffentlichen Trinkwasserversorgung oder der Brauchwasserversorgung von bewilligten,
-besonders kapitalintensiven Betrieben dienen.
-1
-
+Vom Heimfall ausgenommen sind Nutzungen von Grundwasser, die der öffentlichen Trinkwasserversorgung oder der Brauchwasserversorgung von bewilligten, besonders kapitalintensiven Betrieben dienen.
 § 22
 Rückbau
+1
 Endet das Nutzungsrecht ohne Heimfall, hat die nutzungsberechtigte Person den
 ursprünglichen Zustand auf ihre Kosten wiederherzustellen, soweit das Nutzungsrecht nichts anderes bestimmt.
 
-1
-
-6
-
-764.100
 1.4. Verhältnis des Nutzungsrechts zu anderen Rechten
 § 23
 Mitbenutzung
@@ -305,19 +285,23 @@ unzumutbarer Nachteil erwächst.
 § 24
 Gemeinsames Nutzungsrecht
 1
-Sind mehrere bestehende oder geplante Nutzungen auf dasselbe Wasservorkommen angewiesen und sind bei getrennten Anlagen gegenseitige Beeinträchtigungen, eine unwirtschaftliche Ausnutzung des Gewässers oder andere Nachteile
-vorhanden beziehungsweise vorauszusehen, kann die Konzessions- oder Bewilligungsbehörde eine gemeinsame Nutzung anordnen oder Prioritäten der Nutzung
-festlegen.
+Sind mehrere bestehende oder geplante Nutzungen auf dasselbe Wasservorkommen
+angewiesen und sind bei getrennten Anlagen gegenseitige Beeinträchtigungen, eine
+unwirtschaftliche Ausnutzung des Gewässers oder andere Nachteile vorhanden beziehungsweise vorauszusehen, kann die Konzessions- oder Bewilligungsbehörde
+eine gemeinsame Nutzung anordnen oder Prioritäten der Nutzung festlegen.
+6
+
+764.100
 2
-Die Beteiligten haben für die gemeinsamen Einrichtungen je nach Interesse aufzukommen und allfällige Vor- oder Nachteile gegenseitig angemessen auszugleichen.
+
+Die Beteiligten haben für die gemeinsamen Einrichtungen je nach Inte resse aufzukommen und allfällige Vor- oder Nachteile gegenseitig angemessen auszugleichen.
 § 25
 Änderung späterer Nutzungsrechte
-Spätere Nutzungsrechte können bei erheblicher Beeinträchtigung früherer Nutzungsrechte ohne Entschädigung geändert oder widerrufen werden.
-
 1
-
+Spätere Nutzungsrechte können bei erheblicher Beeinträchtigung früherer Nutzungsrechte ohne Entschädigung geändert oder widerrufen werden.
 § 26
 Änderung früherer oder besserer Rechte; Enteignung
+1
 Frühere Nutzungsrechte, nicht über den Gemeingebrauch hinausgehende Nutzungen oder bessere Rechte dürfen zugunsten eines späteren Nutzungsrechts aufgehoben, beschränkt oder geändert werden, wenn öffentliche Interessen es verlangen.
 2
 Der aus der Aufhebung oder Beschränkung erwachsende finanzielle Nachteil ist
@@ -325,15 +309,9 @@ von der bevorteilten Person in Geld oder durch Sachleistung zu ersetzen, soweit
 nach den Bestimmungen über den Widerruf Entschädigung geschuldet wird. Unter
 mehreren bevorteilten Personen besteht Solidarität.
 3
-Mit der Erteilung einer Konzession wird das Enteignungsrecht für die darin mit
-genügender Bestimmtheit festgelegten, im öffentlichen Interesse liegenden Bauten
-und Anlagen eingeräumt. Bei der Auflage der Planentwürfe ist auf diese Rechtsfolge
-aufmerksam zu machen.
-1
+Mit der Erteilung einer Konzession wird das Enteignungsrecht für die darin mit genügender Bestimmtheit festgelegten, im öffentlichen Interesse liegenden Bauten und
+Anlagen eingeräumt. Bei der Auflage der Planentwürfe ist auf diese Rechtsfolge aufmerksam zu machen.
 
-7
-
-764.100
 1.5. Verfahren
 § 27
 Projektierungsbewilligung
@@ -347,8 +325,7 @@ zu betreten und die erforderlichen Arbeiten und Untersuchungen im Zusammenhang
 mit der Projektierung einer Baute vorzunehmen.
 3
 Sie haben den finanziellen Nachteil zu ersetzen, der den Grundeigentümerinnen
-und Grundeigentümern in der Benutzung und Bewirtschaftung der Grundstücke
-daraus entsteht.
+und Grundeigentümern in der Benutzung und Bewirtschaftung der Grundstücke daraus entsteht.
 4
 Die Projektierungsbewilligung ist je nach Umfang des Projekts auf maximal fünf
 Jahre zu befristen. In begründeten Fällen kann sie verlängert werden.
@@ -356,10 +333,15 @@ Jahre zu befristen. In begründeten Fällen kann sie verlängert werden.
 Aus der Projektierungsbewilligung kann kein Recht auf Erteilung des Nutzungsrechts abgeleitet werden.
 § 28
 Gesuch, Auflage und Einsprache
+1
 Gesuche um Erteilung, Änderung, Erneuerung oder Übertragung eines Nutzungsrechts sind beim zuständigen Departement einzureichen.
+
+7
+
+764.100
 2
+
 Dieses veröffentlicht die Gesuche und legt sie während 30 Tagen öffentlich auf.
-3
 Unter Vorbehalt des Bundesrechts genügt eine Anzeige, wenn vom Vorhaben nur
 wenige Personen betroffen sind. Das zuständige Departement kann von der Auflage
 absehen, wenn keine Drittinteressen berührt sind.
@@ -368,13 +350,8 @@ Vor Veröffentlichung des Gesuchs hat die gesuchstellende Person Bauten und zu
 enteignendes Land zu profilieren und auszustecken.
 5
 Wer ein schutzwürdiges eigenes Interesse besitzt, kann innerhalb der Auflagefrist
-Einsprache bei der Konzessions- oder Bewilligungsbehörde erheben. Wer keine
-Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
-1
-
-8
-
-764.100
+Einsprache bei der Konzessions- oder Bewilligungsbehörde erheben. Wer keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
+3
 
 § 29
 Ein- oder zweistufiges Verfahren und Koordination
@@ -383,8 +360,7 @@ Sind zur Ausübung der Nutzungsrechte bewilligungspflichtige Bauten, Anlagen
 und Einrichtungen vorgesehen, gilt Folgendes:
 a)
 Für Wasserkraftanlagen und Wasserbauvorhaben an öffentlichen Gewässern
-erfolgt ein einstufiges, kantonales Verfahren, das die Prüfung der Nutzung
-sowie der dafür benötigten Bauten, Anlagen und Einrichtungen umfasst.
+erfolgt ein einstufiges, kantonales Verfahren, das die Prüfung der Nutzung sowie der dafür benötigten Bauten, Anlagen und Einrichtungen umfasst.
 b)
 Für Wasserkraftanlagen, die der Umweltverträglichkeitsprüfung unterliegen,
 kann die Konzessionsbehörde auf vorgängigen Antrag der gesuchstellenden
@@ -401,53 +377,51 @@ Regelung des Wasserstands eines anderen Nutzungsrechts entsteht. Die andere nutz
 2
 Die Konzessionsbehörde regelt die Einzelheiten in den Konzessionen der betroffenen Nutzungsberechtigten.
 3
-Die Entschädigung ist auch dann noch geschuldet, wenn das durch den Einstau
-belastete Nutzungsrecht erneuert wird.
+Die Entschädigung ist auch dann noch geschuldet, wenn das durch den Einstau belastete Nutzungsrecht erneuert wird.
 § 31
 Wasserentnahmen und -einleitungen
+1
 Die Nutzungsberechtigten haben Wasserentnahmen bis 1 % der Ausbauwassermenge sowie Abwassereinleitungen in Ober- und Unterwasserkanäle und in
 Staustrecken zu dulden.
 
-1
+8
 
+764.100
 § 32
 Wasserzins
+1
 Die Nutzungsberechtigten haben einen alljährlichen Wasserzins im Rahmen des
 Bundesrechts zu bezahlen. Der Grosse Rat regelt den Wasserzins durch Dekret.
 2
-Mindestens 10 % des jährlichen Wasserzinsertrags sind für die Renaturierung,
-Vernetzung und ökologische Aufwertung der Gewässer zu verwenden.
-1
+Mindestens 10 % des jährlichen Wasserzinsertrags sind für die Renaturierung, Vernetzung und ökologische Aufwertung der Gewässer zu verwenden.
 
-9
-
-764.100
 3. Übrige Nutzungen
 3.1. Nutzung von Grundwasser, Heilquellen und Thermalwasser
 § 33
 Grundwassernutzung; Begriff
 1
-Als Grundwassernutzung gelten insbesondere Grundwasserentnahmen, Einleitungen ins Grundwasser sowie Eingriffe und Veränderungen innerhalb des Grundwasserleiters. Der Grundwassernutzung gleichgestellt sind die Fassung und Nutzung
-von Heilquellen und Thermalwasser.
+Als Grundwassernutzung gelten insbesondere Grundwasserentnahmen, Einleitungen ins Grundwasser sowie Eingriffe und Veränderungen innerhalb des
+Grundwasserleiters. Der Grundwassernutzung gleichgestellt sind die Fassung und
+Nutzung von Heilquellen und Thermalwasser.
 § 34
 Besondere Einschränkungen
+1
 Die Nutzungsberechtigten sorgen für einen haushälterischen Umgang mit dem
 Grundwasser.
 2
-Bei drohendem Wassermangel können die Gemeinden den Wasserverbrauch für
-die der Trinkwasserversorgung untergeordneten Bedürfnisse entschädigungslos
+Bei drohendem Wassermangel können die Gemeinden den Wasserverbrauch für die
+der Trinkwasserversorgung untergeordneten Bedürfnisse entschädigungslos
 einschränken oder verbieten.
 3
 Das zuständige Departement kann zum Schutz vor Übernutzung des Grundwassers
 die Entnahmemenge beschränken.
-1
-
 § 35
 Erneuerung beziehungsweise Übertragung
-Dient die Nutzung von Grundwasser der öffentlichen Trinkwasserversorgung oder
-der Brauchwasserversorgung eines bewilligten, besonders kapitalintensiven Betriebs, besteht ein Anspruch auf Erneuerung beziehungsweise Übertragung des Nutzungsrechts, wenn ein ordnungsgemässer Betrieb sichergestellt ist.
-
 1
+Dient die Nutzung von Grundwasser der öffentlichen Trinkwasserversorgung oder
+der Brauchwasserversorgung eines bewilligten, besonders kapitalintensiven
+Betriebs, besteht ein Anspruch auf Erneuerung beziehungsweise Übertragung des
+Nutzungsrechts, wenn ein ordnungsgemässer Betrieb sichergestellt ist.
 
 3.2. Nutzung des Oberflächenwassers
 § 36
@@ -456,13 +430,14 @@ Wasserentnahme, -rückgabe und -einleitung; Begriff
 Als Nutzung des Oberflächengewässers gilt insbesondere die Nutzung von Wasser
 zu Wärme- oder Kühlzwecken, zur Wasserversorgung, als industrielles oder gewerbliches Brauchwasser, zur Grundwasseranreicherung, für Bewässerungen sowie zur
 Speisung von Weihern.
-2
-Der Wasserentnahme gleichgestellt sind Rückgabe und Einleitung von Wasser in
-ein Oberflächengewässer.
 
-10
+9
 
 764.100
+2
+
+Der Wasserentnahme gleichgestellt sind Rückgabe und Einleitung von Wasser in
+ein Oberflächengewässer.
 § 37
 Besondere Einschränkungen
 1
@@ -471,13 +446,12 @@ Fliessgewässern, deren Niederwassermenge (Abflussmenge Q347) grösser ist als
 50 l/s. Der Regierungsrat kann durch Verordnung Ausnahmen vorsehen, wenn besondere Verhältnisse dies rechtfertigen.
 2
 Liegen mehr Gesuche für Wasserentnahmen vor, als bewilligt werden können,
-schränkt das zuständige Departement die Entnahmemengen und Entnahmezeiten
-bestehender Nutzungsrechte ein (Kehrordnung).
+schränkt das zuständige Departement die Entnahmemengen und Entnahmezeiten bestehender Nutzungsrechte ein (Kehrordnung).
 § 38
 Entnahme durch Feuerwehr und Zivilschutz
+1
 Feuerwehr und Zivilschutz können im Not- und Übungsfall ohne Bewilligung und
 gebührenfrei Wasser entnehmen. Im Übungsfall muss eine angemessene Restwassermenge gewährleistet bleiben.
-1
 
 3.3. Inanspruchnahme des Oberflächengewässers
 § 39
@@ -502,18 +476,18 @@ die Einstellung von Nutzungen und Arbeiten sowie die Herstellung des rechtmässi
 anordnen.
 § 41
 Verwaltungsstrafe
+1
 Wer vorsätzlich oder fahrlässig Gewässer nutzt, ohne über ein Nutzungsrecht zu
 verfügen, oder in anderer Weise diesem Gesetz, den gestützt darauf erlassenen Vorschriften, Verfügungen und Entscheiden zuwiderhandelt, wird mit Busse bis
 Fr. 50'000.– bestraft.
-1
-
-11
+10
 
 764.100
 2
 
-An Stelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten
-handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
+An Stelle einer juristischen Person oder einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben
+oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft
+zur Bezahlung der Busse verurteilt.
 3
 Die Verfolgungsverjährung beträgt 5 Jahre.
 4
@@ -521,54 +495,53 @@ Im Übrigen finden die Bestimmungen des allgemeinen Teils des Schweizerischen
 Strafgesetzbuchs 1) Anwendung.
 § 42
 Strafverfahren
-Für Untersuchung und Beurteilung der Übertretungen dieses Gesetzes sind die
-strafrichterlichen Behörden zuständig.
+1
+Für Untersuchung und Beurteilung der Übertretungen dieses Gesetzes sind die strafrichterlichen Behörden zuständig.
 2
 Kanton und Gemeinden haben in den Strafverfahren die Rechte einer Partei.
-1
 
 5. Schluss- und Übergangsbestimmungen
 § 43
 Übergangsrecht
 1
-Dieses Gesetz findet auch Anwendung auf im Zeitpunkt seines Inkrafttretens bereits bewilligte beziehungsweise erlaubte Gewässernutzungen.
+Dieses Gesetz findet auch Anwendung auf im Zeitpunkt seines Inkraft tretens bereits bewilligte beziehungsweise erlaubte Gewässernutzungen.
 2
 Für im Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft stehende Konzessionen für Gewässernutzungen gilt bis zu deren Ende das alte Recht.
 3
 Für im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehende Fassungen und
-Nutzungen von Heilquellen und Thermalwasser kommt dieses Gesetz zur Anwendung bei künftigen Übertragungen beziehungsweise Übergängen, spätestens jedoch
+Nutzungen von Heilquellen und Thermalwasser kommt dieses Gesetz zur Anwen dung bei künftigen Übertragungen beziehungsweise Übergängen, spätestens jedoch
 10 Jahre nach Inkrafttreten dieses Gesetzes.
 4
 Wer ein öffentliches Gewässer nutzt oder ein Oberflächengewässer in Anspruch
 nimmt, ohne dafür berechtigt zu sein, hat ungeachtet der Dauer des Bestehens der
-Nutzung ein nachträgliches gebührenpflichtiges Bewilligungsverfahren zu durchlaufen. Dabei ist das Rechtsverhältnis umfassend zu regeln, insbesondere das Eigentum, die Unterhalts- und Sanierungspflichten sowie die Dauer.
+Nutzung ein nachträgliches gebührenpflichtiges Bewilligungsverfahren zu durchlaufen. Dabei ist das Rechtsverhältnis umfassend zu regeln, insbesondere das Eigentum,
+die Unterhalts- und Sanierungspflichten sowie die Dauer.
 5
 Nach bisherigem Recht anerkannt bleiben die bestehenden wohlerworbenen Nutzungsrechte im als altrechtlich beziehungsweise ehehaft anerkannten Umfang. Die
 nutzungsberechtigte Person ist für den Nachweis des alten Rechts beweispflichtig.
 Bei einer Übertragung beziehungsweise einem Übergang kann das zuständige Departement das Recht angemessen befristen.
-
-1)
-
-12
-
-SR 311.0
-
-764.100
 6
-
-Die Anerkennung nach Absatz 5 fällt ohne Entschädigung ganz oder teilweise
-dahin, wenn
+Die Anerkennung nach Absatz 5 fällt ohne Entschädigung ganz oder teilweise dahin, wenn
 a)
 die nutzungsberechtigte Person das Nutzungsrecht während 10 Jahren ganz
 oder teilweise nicht ausgeübt hat,
 b)
 die Nutzungsanlage in wesentlichen Teilen nicht mehr besteht,
+1)
+
+SR 311.0
+
+11
+
+764.100
 c)
-die Nutzungsanlage verlegt wird,
 d)
-der Nutzungszweck ändert,
 e)
+
+die Nutzungsanlage verlegt wird,
+der Nutzungszweck ändert,
 die nutzungsberechtigte Person ausdrücklich auf sie verzichtet.
+
 § 44
 Publikation und Inkrafttreten
 1
@@ -589,9 +562,9 @@ Inkrafttreten: 1. September 2008 1)
 
 1)
 
-RRB vom 4. Juni 2008
+12
 
-13
+RRB vom 4. Juni 2008
 
 764.100
 
@@ -599,46 +572,56 @@ RRB vom 4. Juni 2008
 Beschluss
 24.05.2011
 24.05.2011
-
-14
+06.12.2011
 
 Inkrafttreten
 01.01.2012
 01.01.2012
+01.01.2013
 
 Element
 § 13 Abs. 1
 § 13 Abs. 2
+§ 2 Abs. 3
 
 Änderung
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2011/6-7
 AGS 2011/6-7
+AGS 2012/5-2
+
+13
 
 764.100
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 2 Abs. 3
 § 13 Abs. 1
 § 13 Abs. 2
 
+14
+
 Beschluss
+06.12.2011
 24.05.2011
 24.05.2011
 
 Inkrafttreten
+01.01.2013
 01.01.2012
 01.01.2012
 
 Änderung
 geändert
+geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2012/5-2
 AGS 2011/6-7
 AGS 2011/6-7
-
-15
