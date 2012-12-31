@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio"
 lang: "it"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20070130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20070130-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Costa d’Avorio
 
 946.231.13
 
-del 19 gennaio 2005 (Stato 30 gennaio 2007)
+del 19 gennaio 2005 (Stato 1° gennaio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -195,55 +195,37 @@ La presente ordinanza entra in vigore il 20 gennaio 2005.
 
 3
 
-4
+946.231.13
 
-Gbapé Zadi
+Commercio con l'estero
 
-Génie de Kpo
+Allegato6
+(art. 2 cpv. 1 e 4 cpv. 1)
 
-Général
+Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
+LAST NAME
+
+FIRST NAME
 
 ALIAS
-
-Address declared in travel
-document n. C2310421
-issued by Switzerland on
-15.11.2005 and valid until
-31.12.2005: Abidjan, Cocody
-
-Address known in 2001:
-Yopougon Selmer, Bloc P
-170; also at Hotel Ivoire
-
-Nationality:
-Ivorian
-
-Place of Birth:
-Guibéroua (Gagnoa) or
-Niagbrahio/Guiberoua or
-Guiberoua
-
-Date of Birth:
-01.01.1972
 
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
 
-Nuovo testo giusta il n. I dell’O del DFE del 22 gen. 2007 (RU 2007 233).
+PASSPORT/IDENTIFYING
+INFORMATION
+
+DESIGNATION/JUSTIFICATION
+
+BLÉ
 
 Goudé
 Charles
 
-BLÉ
+Général
 
-6
-
-FIRST NAME
-
-LAST NAME
-
-Leader of COJEP
-(«Young Patriots»)
+Date of Birth:
+01.01.1972
 
 P.: 04LE66241
 République
@@ -251,80 +233,74 @@ de Côte d’Ivoire
 Issued on: 10.11.2005
 Valid until: 09.11.2008
 
-P.: 98LC39292 République
-de Côte d’Ivoire
-Issued on: 24.11.2000
-Valid until: 23.11.2003
+Leader of COJEP
+(«Young Patriots»)
+
+Génie de Kpo
+Gbapé Zadi
+
+Place of Birth:
+Guibéroua (Gagnoa) or
+Niagbrahio/Guiberoua or
+Guiberoua
+Nationality:
+Ivorian
+Address known in 2001:
+Yopougon Selmer, Bloc P
+170; also at Hotel Ivoire
+Address declared in travel
+document n. C2310421
+issued by Switzerland on
+15.11.2005 and valid until
+31.12.2005: Abidjan, Cocody
+
+6
+
+4
+
+Nuovo testo giusta il n. I dell’O del DEFR del 22 gen. 2007 (RU 2007 233).
 
 PD.: AE/088 DH 12
 République
 de Côte d’Ivoire
 Issued on: 20.12.2002
 Valid until: 11.12.2005
-
-DESIGNATION/JUSTIFICATION
-
-Allegato6
-(art. 2 cpv. 1 e 4 cpv. 1)
+P.: 98LC39292 République
+de Côte d’Ivoire
+Issued on: 24.11.2000
+Valid until: 23.11.2003
 
 946.231.13
 
-PASSPORT/IDENTIFYING
-INFORMATION
+Provvedimenti nei confronti della Costa d’Avorio
 
-Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
+LAST NAME
 
-Commercio con l'estero
+FIRST NAME
+
+KOUADIO
 
 Djué
 N’goran
 Eugène
 
+FOFIE
+
 Martin
 Kouakou
 
-KOUADIO
-
-FOFIE
-
-5
-
-FIRST NAME
-
-LAST NAME
-
 ALIAS
-
-Provvedimenti nei confronti della Costa d’Avorio
-
-Nationality:
-Ivorian
-
-Date of Birth:
-01.01.1968
-
-Nationality:
-Ivorian
-
-Date of Birth:
-01.01.1966 or 20.12.1969
 
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
 
-Leader of the UPLTCI
-(Union des patriotes pour la
-libération totale de la Côte
-d’Ivoire)
-
-Chief Corporal New Force
-Commandant, Korhogo
-Sector
-
-No passport or I.D.
-in possession
+PASSPORT/IDENTIFYING
+INFORMATION
 
 DESIGNATION/JUSTIFICATION
+
+Date of Birth:
+01.01.1966 or 20.12.1969
 
 Passport:
 04 LE 017521 issued on
@@ -332,10 +308,26 @@ Passport:
 valid until 10 February
 2008
 
-PASSPORT/IDENTIFYING
-INFORMATION
+Leader of the UPLTCI
+(Union des patriotes pour la
+libération totale de la Côte
+d’Ivoire)
 
-946.231.13
+No passport or I.D.
+in possession
+
+Chief Corporal New Force
+Commandant, Korhogo
+Sector
+
+Nationality:
+Ivorian
+Date of Birth:
+01.01.1968
+Nationality:
+Ivorian
+
+5
 
 946.231.13
 

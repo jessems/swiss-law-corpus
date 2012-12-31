@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire"
 lang: "de"
-version: "2007-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20070130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20070130-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.13
 
-vom 19. Januar 2005 (Stand am 30. Januar 2007)
+vom 19. Januar 2005 (Stand am 1. Januar 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -34,10 +34,10 @@ sind verboten.
 2 Die Gewährung von Unterstützung, Beratung oder Ausbildung an Côte d’Ivoire im
 
 Zusammenhang mit militärischen Aktivitäten ist verboten.
-3 Das Staatssekretariat für Wirtschaft (seco) kann nach Rücksprache mit den zustän-
+3 Das
 
-digen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten
-(EDA) Ausnahmen von den Verboten der Absätze 1 und 2 bewilligen:
+Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
+zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) Ausnahmen von den Verboten der Absätze 1 und 2 bewilligen:
 a.
 
 zur ausschliesslichen Verwendung durch die Mission der Vereinten Nationen in Côte d’Ivoire (UNOCI) sowie durch die sie unterstützenden französischen Streitkräfte;
@@ -88,9 +88,11 @@ befinden, sind gesperrt.
 
 nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
-3 Ausnahmsweise kann das seco nach Rücksprache mit den zuständigen Stellen des
+3 Ausnahmsweise kann das SECO nach Rücksprache mit den zuständigen Stellen
 
-EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder zur Vermeidung von Härtefällen bewilligen.
+des EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten
+Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter
+wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder zur Vermeidung von Härtefällen bewilligen.
 Art. 3
 
 Begriffsbestimmungen
@@ -146,17 +148,16 @@ Art. 5
 
 Kontrolle und Vollzug
 
-1 Das seco überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
 
 und 2.
 2 Das Bundesamt für Migration überwacht den Vollzug des Ein- und Durchreise-
 
 verbots nach Artikel 4.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
-4 Die zuständigen Behörden ergreifen auf Anweisung des seco die für die Sperrung
+4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
-wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung
-von Luxusgütern.
+rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 Art. 6
 
 Meldepflichten
@@ -164,7 +165,7 @@ Meldepflichten
 1 Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaft-
 
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
-nach Artikel 2 Absatz 1 fallen, müssen dies dem seco unverzüglich melden.
+nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
@@ -174,9 +175,9 @@ Strafbestimmungen
 
 1 Wer gegen Artikel 1, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.
 2 Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
-3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom seco verfolgt und beur-
+3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
-teilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
+beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 3. Abschnitt: Inkrafttreten
 Art. 8
@@ -184,70 +185,35 @@ Diese Verordnung tritt am 20. Januar 2005 in Kraft.
 
 3
 
-4
+Aussenhandel
 
-Gbapé Zadi
+946.231.13
+Anhang5
+(Art. 2 Abs. 1 und 4 Abs. 1)
 
-Génie de Kpo
+Natürliche Personen, Unternehmen und Organisationen,
+gegen die sich die Massnahmen nach den Artikeln 2 und 4 richten
+LAST NAME
 
-Général
+FIRST NAME
 
 ALIAS
-
-Address declared in travel
-document n. C2310421
-issued by Switzerland on
-15.11.2005 and valid until
-31.12.2005: Abidjan, Cocody
-
-Address known in 2001:
-Yopougon Selmer, Bloc P
-170; also at Hotel Ivoire
-
-Nationality:
-Ivorian
-
-Place of Birth:
-Guibéroua (Gagnoa) or
-Niagbrahio/Guiberoua or
-Guiberoua
-
-Date of Birth:
-01.01.1972
 
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
 
-Fassung gemäss Ziff. I der V des EVD vom 22. Jan. 2007 (AS 2007 233).
+PASSPORT/IDENTIFYING
+INFORMATION
+
+BLÉ
 
 Goudé
 Charles
 
-BLÉ
+Général
 
-5
-
-FIRST NAME
-
-LAST NAME
-
-Natürliche Personen, Unternehmen und Organisationen,
-gegen die sich die Massnahmen nach den Artikeln 2 und 4 richten
-
-Aussenhandel
-
-DESIGNATION/JUSTIFICATION
-
-P.: 98LC39292 République
-de Côte d’Ivoire
-Issued on: 24.11.2000
-Valid until: 23.11.2003
-
-PD.: AE/088 DH 12
-République
-de Côte d’Ivoire
-Issued on: 20.12.2002
-Valid until: 11.12.2005
+Date of Birth:
+01.01.1972
 
 P.: 04LE66241 République Leader of COJEP
 de Côte d’Ivoire
@@ -255,63 +221,71 @@ de Côte d’Ivoire
 Issued on: 10.11.2005
 Valid until: 09.11.2008
 
-PASSPORT/IDENTIFYING
-INFORMATION
+Génie de Kpo
+Gbapé Zadi
 
-Anhang5
-(Art. 2 Abs. 1 und 4 Abs. 1)
+Place of Birth:
+Guibéroua (Gagnoa) or
+Niagbrahio/Guiberoua or
+Guiberoua
+Nationality:
+Ivorian
+Address known in 2001:
+Yopougon Selmer, Bloc P
+170; also at Hotel Ivoire
+Address declared in travel
+document n. C2310421
+issued by Switzerland on
+15.11.2005 and valid until
+31.12.2005: Abidjan, Cocody
 
-946.231.13
+5
+
+4
+
+PD.: AE/088 DH 12
+République
+de Côte d’Ivoire
+Issued on: 20.12.2002
+Valid until: 11.12.2005
+P.: 98LC39292 République
+de Côte d’Ivoire
+Issued on: 24.11.2000
+Valid until: 23.11.2003
+
+Fassung gemäss Ziff. I der V des WBF vom 22. Jan. 2007, in Kraft seit 30. Jan. 2007 (AS 2007 233).
+
+DESIGNATION/JUSTIFICATION
+
+Massnahmen gegenüber Côte d’Ivoire
+
+LAST NAME
+
+FIRST NAME
+
+KOUADIO
 
 Djué
 N’goran
 Eugène
 
+FOFIE
+
 Martin
 Kouakou
 
-KOUADIO
-
-FOFIE
-
-5
-
-FIRST NAME
-
-LAST NAME
-
-Massnahmen gegenüber Côte d’Ivoire
-
 ALIAS
-
-Nationality:
-Ivorian
-
-Date of Birth:
-01.01.1968
-
-Nationality:
-Ivorian
-
-Date of Birth:
-01.01.1966 or 20.12.1969
 
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
 
-Leader of the UPLTCI
-(Union des patriotes pour la
-libération totale de la Côte
-d’Ivoire)
-
-Chief Corporal New Force
-Commandant, Korhogo
-Sector
-
-No passport or I.D.
-in possession
+PASSPORT/IDENTIFYING
+INFORMATION
 
 DESIGNATION/JUSTIFICATION
+
+Date of Birth:
+01.01.1966 or 20.12.1969
 
 Passport:
 04 LE 017521 issued on
@@ -319,10 +293,26 @@ Passport:
 valid until 10 February
 2008
 
-PASSPORT/IDENTIFYING
-INFORMATION
+Leader of the UPLTCI
+(Union des patriotes pour la
+libération totale de la Côte
+d’Ivoire)
 
-946.231.13
+No passport or I.D.
+in possession
+
+Chief Corporal New Force
+Commandant, Korhogo
+Sector
+
+Nationality:
+Ivorian
+Date of Birth:
+01.01.1968
+Nationality:
+Ivorian
+
+5
 
 946.231.13
 
