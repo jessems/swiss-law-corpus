@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "814.11"
 title: "LOI sur la gestion des déchets"
 lang: "fr"
-version: "2012-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fc561cef-7d1d-4a8b-8461-5e4f181daa5d/html"
+version: "2013-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f7e97517-9e8c-402f-b1d9-d10781ebe4c9/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22411"
 format: "portal-html"
 ---
@@ -273,7 +273,17 @@ décrète
 
 <sup>2</sup> Quiconque construit une installation d'élimination en finance la construction et l'exploitation ; est réservé le financement selon l'article 32a LPE[^1] . Il en va de même pour l'acquisition et l'exploitation de l'équipement et des véhicules du service de collecte.
 
-###### Art. 31 Subventions cantonales[^12]
+###### Art. 30a Taxes d'élimination des déchets urbains[^12]
+
+<sup>1</sup> Les communes financent les coûts d'élimination des déchets urbains par le biais de taxes.
+
+<sup>2</sup> Le 40 % de ces coûts, au minimum, doit être financé par une taxe proportionnelle à la quantité de déchets urbains.
+
+<sup>3</sup> Les communes prévoient des mesures d'accompagnement, notamment en faveur des familles.
+
+<sup>4</sup> Le département en charge peut accorder des dérogations aux communes qui ne peuvent atteindre les objectifs de l'alinéa 2 à cause d'une forte variation saisonnière de la population.
+
+###### Art. 31 Subventions cantonales[^13]
 
 <sup>1</sup> Pour contribuer à la mise en œuvre du plan, le service en charge du domaine de la gestion des déchets (ci-après : le service) peut octroyer une subvention aux personnes physiques, aux personnes morales, aux communes et aux groupements de communes, à titre d'indemnités ou d'aides financières, sous forme de prestations pécuniaires, afin de participer au financement de mesures visant à l'information du public, de mesures de planification d'intérêt cantonal, de recherches dans le domaine de la gestion des déchets et d'installations pilotes destinées à tester de nouveaux procédés.
 
@@ -285,7 +295,7 @@ décrète
 
 <sup>3</sup> Sont réservées les dispositions légales régissant les subventions.
 
-###### Art. 31a Suivi et contrôle[^13]
+###### Art. 31a Suivi et contrôle[^14]
 
 <sup>1</sup> Le service effectue le suivi et le contrôle des subventions qu'il octroie.
 
@@ -293,35 +303,35 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat définit les règles applicables au suivi et au contrôle des subventions.
 
-###### Art. 31b Obligation de renseigner[^14]
+###### Art. 31b Obligation de renseigner[^15]
 
-<sup>1</sup> Le bénéficiaire de la subvention est soumis à l'obligation de renseigner, conformément à l'article 19 de la loi sur les subventions[^15] .
+<sup>1</sup> Le bénéficiaire de la subvention est soumis à l'obligation de renseigner, conformément à l'article 19 de la loi sur les subventions[^16] .
 
-###### Art. 32 Taux de la subvention[^16]
+###### Art. 32 Taux de la subvention[^17]
 
 <sup>1</sup> Le taux de la subvention cantonale est déterminé par le service.
 
 <sup>2</sup> Le taux est au maximum de 32 %.
 
-###### Art. 33 Suppression ou réduction[^17]
+###### Art. 33 Suppression ou réduction[^18]
 
-<sup>1</sup> Le service supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions des articles 29 à 31 de la loi sur les subventions[^15] .
+<sup>1</sup> Le service supprime ou réduit la subvention ou en exige la restitution totale ou partielle aux conditions des articles 29 à 31 de la loi sur les subventions[^16] .
 
 <sup>2</sup> …
 
 # Titre IV Exécution forcée et dispositions pénales
 
-###### Art. 34 Exécution forcée[^18]
+###### Art. 34 Exécution forcée[^19]
 
 <sup>1</sup> Lorsque les mesures ordonnées en application de la présente loi ou de ses dispositions d'application ne sont pas exécutées, l'autorité compétente pourra y pourvoir d'office aux frais du responsable.
 
 <sup>2</sup> Ces frais sont arrêtés par l'autorité compétente.
 
-<sup>3</sup> Une fois définitive, la décision sur les frais vaut titre exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^19] .
+<sup>3</sup> Une fois définitive, la décision sur les frais vaut titre exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^20] .
 
-###### Art. 35 Hypothèque légale[^20]
+###### Art. 35 Hypothèque légale[^21]
 
-<sup>1</sup> Les créances en recouvrement des frais d'intervention et en restitution des subventions sont garanties par une hypothèque légale privilégiée grevant le fond concerné, conformément au code de droit privé judiciaire vaudois[^21] .
+<sup>1</sup> Les créances en recouvrement des frais d'intervention et en restitution des subventions sont garanties par une hypothèque légale privilégiée grevant le fond concerné, conformément au code de droit privé judiciaire vaudois[^22] .
 
 ###### Art. 36 Dispositions pénales
 
@@ -329,13 +339,13 @@ décrète
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
-<sup>3</sup> La poursuite a lieu conformément à la loi sur les contraventions[^22] .
+<sup>3</sup> La poursuite a lieu conformément à la loi sur les contraventions[^23] .
 
 <sup>4</sup> Demeurent réservées les dispositions du Code pénal , relatives notamment à la confiscation de l'avantage illicite, ainsi que les autres dispositions pénales du droit fédéral et du droit cantonal.
 
 # Titre V Dispositions transitoires
 
-###### Art. 37 Régime transitoire[^23]
+###### Art. 37 Régime transitoire[^24]
 
 <sup>1</sup> L'Etat participe aux frais d'études et de construction des ouvrages énumérés ci-dessous, lorsque le projet de construction ou d'agrandissement a fait l'objet d'une décision de première instance sur l'octroi du permis de construire au moment de l'entrée en vigueur de la présente loi :
 
@@ -349,7 +359,7 @@ décrète
 
 <sup>4</sup> La demande d'aide doit être adressée au département au plus tard dans les six mois suivant la mise en service de l'installation.
 
-###### Art. 38 Taux de la subvention[^24]
+###### Art. 38 Taux de la subvention[^25]
 
 <sup>1</sup> Pour les ouvrages mentionnés à l'article 37, lettre a, le taux est modulé de manière à atteindre des coûts d'élimination aussi proches que possible dans chaque périmètre de gestion.
 
@@ -359,13 +369,17 @@ décrète
 
 <sup>1</sup> En cas de participation de l'Etat au sens de l'article 37, les articles 32, 33 et 35 sont applicables par analogie.
 
-###### Art. 39b Adaptation à la loi sur les subventions[^25]
+###### Art. 39a Taxes d'élimination des déchets urbains[^26]
+
+<sup>1</sup> Le Conseil d'Etat s'assure de la mise en conformité des règlements communaux avec l'article 32a LPE et l'article 30a de la présente loi ; il prend, conformément aux articles 137 et suivants de la loi sur les communes, toutes les mesures utiles à cet effet.
+
+###### Art. 39b Adaptation à la loi sur les subventions[^27]
 
 <sup>1</sup> Dès l'entrée en vigueur de la loi du 28 août 2012 modifiant la présente loi, les dispositions suivantes sont applicables :
 
 - a. la participation financière de l'Etat aux frais d'étude et de construction énumérés à l'article 37, alinéa 1, se fait par une subvention versée, à titre d'indemnités ou d'aides financières, sous forme de prestations pécuniaires, pour contribuer à la mise en œuvre du plan, par le service, aux personnes physiques, aux personnes morales, aux communes et aux groupements de communes détenteurs des ouvrages concernés ;
 - b. en lieu et place de l'article 37, alinéa 3, la subvention est octroyée à titre d'indemnité ou d'aides financières, sous forme de prestations pécuniaires ;
-- c. en lieu et place de l'article 37, alinéa 4, le principe de l'article 24, alinéa 3, de la loi sur les subventions[^15] est applicable.
+- c. en lieu et place de l'article 37, alinéa 4, le principe de l'article 24, alinéa 3, de la loi sur les subventions[^16] est applicable.
 
 # Titre VI Dispositions finales
 
@@ -388,24 +402,26 @@ décrète
 [^9]: Historique: Modif. 6 du 30.08.2016 (Introduction Art. 14, Al. 5; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017; Abrogation Al. 2; entrée en vigueur au 01.01.2017; Introduction Al. 3,4; entrée en vigueur au 01.01.2017)
 [^10]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
 [^11]: Ordonnance du 22.06.2005 sur les mouvements de déchets (RS 814.610)
-[^12]: Historique: Modif. 4 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012; Introduction Al. 1bis,1ter; entrée en vigueur au 01.11.2012)
-[^13]: Historique: Modif. 4 du 28.08.2012 (Introduction Art. 31a; entrée en vigueur au 01.11.2012)
-[^14]: Historique: Modif. 4 du 28.08.2012 (Introduction Art. 31b; entrée en vigueur au 01.11.2012)
-[^15]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[^16]: Historique: Modif. 4 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012)
-[^17]: Historique: Modif. 4 du 28.08.2012 (Modification Al. t,1; entrée en vigueur au 01.11.2012; Abrogation Al. 2; entrée en vigueur au 01.11.2012)
-[^18]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
-[^19]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^20]: Historique: Modif. 2 du 16.12.2009 (Modification Art. 35; entrée en vigueur au 01.01.2011)
-[^21]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^22]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^23]: Historique: Modif. 5 du 13.05.2014 (Modification Al. 2; entrée en vigueur au 01.09.2014; Introduction Art. 38, Al. 3; entrée en vigueur au 01.09.2014) / Modif. 6 du 30.08.2016 (Introduction Art. 14, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 20, Al. 3,4; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017)
-[^24]: Historique: Modif. 5 du 13.05.2014 (Modification Al. 1,2; entrée en vigueur au 01.09.2014; Introduction Al. 3; entrée en vigueur au 01.09.2014) / Modif. 6 du 30.08.2016 (Introduction Art. 14, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 20, Al. 3,4; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017)
-[^25]: Historique: Modif. 4 du 28.08.2012 (Introduction Art. 39b; entrée en vigueur au 01.11.2012)
-[^26]: Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
-[^27]: Code pénal suisse du 21.12.1937, RS 311.0
-[^28]: Voir l'organigramme de l'Etat de Vaud
-[^29]: Loi du 01.07.1966 sur les épizooties (RS 916.40)
-[^30]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^31]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^32]: Règlement d'application du 08.11.1989 de la loi fédérale du 07.10.1983 sur la protection de l'environnement (BLV 814.01.1)
+[^12]: Historique: Modif. 3 du 03.07.2012 (Introduction Art. 30a; entrée en vigueur au 01.01.2013)
+[^13]: Historique: Modif. 4 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012; Introduction Al. 1bis,1ter; entrée en vigueur au 01.11.2012)
+[^14]: Historique: Modif. 4 du 28.08.2012 (Introduction Art. 31a; entrée en vigueur au 01.11.2012)
+[^15]: Historique: Modif. 4 du 28.08.2012 (Introduction Art. 31b; entrée en vigueur au 01.11.2012)
+[^16]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^17]: Historique: Modif. 4 du 28.08.2012 (Modification Al. 1; entrée en vigueur au 01.11.2012)
+[^18]: Historique: Modif. 4 du 28.08.2012 (Modification Al. t,1; entrée en vigueur au 01.11.2012; Abrogation Al. 2; entrée en vigueur au 01.11.2012)
+[^19]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009)
+[^20]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^21]: Historique: Modif. 2 du 16.12.2009 (Modification Art. 35; entrée en vigueur au 01.01.2011)
+[^22]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^23]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^24]: Historique: Modif. 5 du 13.05.2014 (Modification Al. 2; entrée en vigueur au 01.09.2014; Introduction Art. 38, Al. 3; entrée en vigueur au 01.09.2014) / Modif. 6 du 30.08.2016 (Introduction Art. 14, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 20, Al. 3,4; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017)
+[^25]: Historique: Modif. 5 du 13.05.2014 (Modification Al. 1,2; entrée en vigueur au 01.09.2014; Introduction Al. 3; entrée en vigueur au 01.09.2014) / Modif. 6 du 30.08.2016 (Introduction Art. 14, Al. 5; entrée en vigueur au 01.01.2017; Introduction Art. 20, Al. 3,4; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017)
+[^26]: Historique: Modif. 3 du 03.07.2012 (Introduction Art. 39a; entrée en vigueur au 01.01.2013)
+[^27]: Historique: Modif. 4 du 28.08.2012 (Introduction Art. 39b; entrée en vigueur au 01.11.2012)
+[^28]: Loi du 17.09.1974 sur la protection des eaux contre la pollution (BLV 814.31)
+[^29]: Code pénal suisse du 21.12.1937, RS 311.0
+[^30]: Voir l'organigramme de l'Etat de Vaud
+[^31]: Loi du 01.07.1966 sur les épizooties (RS 916.40)
+[^32]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^33]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^34]: Règlement d'application du 08.11.1989 de la loi fédérale du 07.10.1983 sur la protection de l'environnement (BLV 814.01.1)
