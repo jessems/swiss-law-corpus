@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.515"
 title: "Einführungsverordnung zum Bundesgesetz über die Transplantation von Organen, Geweben und Zellen"
 lang: "de"
-version: "2007-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.515/versions/585/show_as_json"
+version: "2013-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.515/versions/3636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1296"
 format: "lexwork"
 ---
@@ -15,17 +15,17 @@ Einführungsverordnung zum Bundesgesetz über die Transplantation von Organen, G
 
 (V Transplantationsgesetz)
 
-Vom 09.05.2007 (Stand 01.07.2007)
+Vom 09.05.2007 (Stand 01.01.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 13 Abs. 2 lit. i und Abs. 4 sowie Art. 51, 56 und 61 des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^1], Art. 45 der Verordnung über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung) vom 16. März 2007[^2], die §§ 13 Abs. 2 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^3] sowie § 91 Abs. 2<sup>bis</sup> lit. a der Kantonsverfassung,
+gestützt auf Art. 13 Abs. 2 lit. i und Abs. 4 sowie Art. 51, 56 und 61 des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen (Transplantationsgesetz) vom 8. Oktober 2004[^1], Art. 45 der Verordnung über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung) vom 16. März 2007[^2], die §§ 13 Abs. 2 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^3] sowie § 91 Abs. 2<sup>bis</sup> lit. a der Kantonsverfassung, \*
 
 beschliesst:
 
 ###### § 1 Unabhängige Instanz und Verfahren
 
-<sup>1</sup> Für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen bei urteilsunfähigen oder unmündigen Personen (Art. 13 Abs. 2 lit. i Transplantationsgesetz) ist die Vormundschaftskammer des Obergerichts zuständig.
+<sup>1</sup> Für die Zustimmung zur Entnahme regenerierbarer Gewebe oder Zellen bei urteilsunfähigen oder minderjährigen Personen (Art. 13 Abs. 2 lit. i Transplantationsgesetz) ist die Kindes- und Erwachsenenschutzbehörde zuständig. \*
 
 <sup>2</sup> Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege[^4].
 
@@ -66,12 +66,16 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 09.05.2007 | 01.07.2007 | Erlass | Erstfassung | 2007 S. 97 |
+| 30.05.2012 | 01.01.2013 | Ingress | geändert | 2012/6-07 |
+| 30.05.2012 | 01.01.2013 | § 1 Abs. 1 | geändert | 2012/6-07 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.05.2007 | 01.07.2007 | Erstfassung | 2007 S. 97 |
+| Ingress | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
+| § 1 Abs. 1 | 30.05.2012 | 01.01.2013 | geändert | 2012/6-07 |
 
 [^1]: SR 810.21
 [^2]: SR 810.211
