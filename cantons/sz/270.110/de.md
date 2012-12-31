@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "270.110"
 title: "Einführungsverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82287/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/82289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16695"
 format: "pdf-layout"
 ---
@@ -114,7 +114,7 @@ Das Bezirksgericht beurteilt einzelrichterlich ohne Rücksicht auf den Streitwer
 - a) Klagen auf Anfechtung der Ansprüche Dritter an Arrestgegenständen;
 - b) Klagen auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG) und Klagen Dritter, welche aufgrund von Art. 268a OR die Herausgabe von Retentionsgegenständen verlangen;
 - c) Widerspruchsklagen (Art. 107, 108 SchKG) sowie Klagen über die Lasten auf einer zu versteigernden Liegenschaft (Art. 140 SchKG);
-- d) Klagen über den Anschluss von Ehegatten, Kindern, Mündeln, Verbeiständeten und Pfründern an einer Pfändung (Art. 111 SchKG, Art. 334 ZGB, Art. 529 OR) sowie Einsprachen von Ehegatten und Kindern des Schuldners gegen die Pfändung ihres Erwerbs und der Erträgnisse ihres Vermögens;
+- d) Klagen über den Anschluss von Ehegatten, Kindern, Personen unter einer Massnahme des Kindes- und Erwachsenenschutzes und Pfründern an einer Pfändung (Art. 111 SchKG, Art. 334 ZGB, Art. 529 OR) sowie Einsprachen von Ehegatten und Kindern des Schuldners gegen die Pfändung ihres Erwerbs und der Erträgnisse ihres Vermögens;
 - e) Klagen über die Anfechtung des vom Betreibungsamt entworfenen Kollokationsplanes (Art. 148, 157 SchKG);
 - f) Klagen über Eigentumsansprachen und Anfechtung des Kollokationsplanes im Konkurs und im Verfahren betreffend Nachlassvertrag mit Vermögensabtretung (Art. 242, 250, 251 und 321 SchKG);
 - g) Anfechtungsklagen (Art. 214, 286-288 SchKG);
@@ -165,7 +165,7 @@ Diese Verordnung wird dem fakultativen Referendum im Sinne von § 31 Abs. 1 der 
 
 <sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^34]
 
-[^1]: GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS 19-165), vom 27. Oktober 1999 (GS 19-448) und vom 18. November 2009 (Justizverordnung, GS 22-82x).
+[^1]: GS 16-545 mit Änderungen vom 27. Oktober 1993 (GS 18-361), vom 12. Dezember 1996 (GS 19-165), vom 27. Oktober 1999 (GS 19-448) vom 18. November 2009 (Justizverordnung, GS 22-82x) und vom 14. September 2011 (Einführungsgesetz zum schweizerischen Zivilgesetzbuch, GS 23-14f).
 [^2]: Ingress in der Fassung vom 27. Oktober 1993.
 [^3]: SR 281.1.
 [^4]: SR 282.11.
@@ -182,10 +182,10 @@ Diese Verordnung wird dem fakultativen Referendum im Sinne von § 31 Abs. 1 der 
 [^15]: Bisheriger § 6 wurde zu § 8, Fassung (neu und Randtitel) vom 12. Dezember 1996.
 [^16]: Bisheriger § 7 wurde zu § 9, Fassung (neu) vom 12. Dezember 1996.
 [^17]: Gliederungstitel in der Fassung vom 12. Dezember 1996.
-[^18]: Bisheriger § 8 wurde zu § 10, Fassung (Abs. 1 und 2 und Randtitel neu) vom 12, Dezember 1996.
+[^18]: Bisheriger § 8 wurde zu § 10, Fassung (Abs. 1 und 2 und Randtitel neu) vom 12. Dezember 1996.
 [^19]: § 11 neu eingefügt am 12. Dezember 1996, in Kraft getreten am 1. Januar 1998 (Abl 1997 1828).
 [^20]: Fassung vom 18. November 2009.
-[^21]: Fassung vom 18. November 2009.
+[^21]: Fassung vom 18. November 2009; Abs. 1 Bst. f in der Fassung vom 14. September 2011.
 [^22]: Fassung vom 18. November 2009.
 [^23]: Bisheriger § 13 wurde zu § 15, Fassung (neu) vom 12. Dezember 1996.
 [^24]: Aufgehoben am 18. November 2009.
@@ -198,4 +198,4 @@ Diese Verordnung wird dem fakultativen Referendum im Sinne von § 31 Abs. 1 der 
 [^31]: GS 16-56.
 [^32]: Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
 [^33]: Bisherige §§ 17-19 wurden zu §§ 19-21, Fassung vom 12. Dezember 1996.
-[^34]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846) und vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508).
+[^34]: Am 1. Januar 1975 in Kraft getreten (GS 16-614); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (GS 18-362), vom 12. Dezember 1996 am 1. April 1997 (Abl 1997 391), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und vom 14. November 2011 am 1. Januar 2013 (Abl 2012 2962) in Kraft getreten.
