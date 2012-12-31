@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "641.1"
 title: "Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/109579/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/109591/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20564"
 format: "pdf"
 ---
+
+Kanton Zug
 
 641.1
 
 Kantonsratsbeschluss über die Gebühren in Verwaltungsund Zivilsachen
 (Verwaltungsgebührentarif)
-Vom 11. März 1974 (Stand 1. Januar 2011)
+Vom 11. März 1974 (Stand 1. Januar 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. e der Kantonsverfassung1) und in Ausführung der
@@ -131,13 +133,15 @@ Photokopien je Normalformatseite: 20
 Kontrollen und Dienstleistungen aller Art: 50 bis 2400
 38.bis * Aufschaltung einer privaten Sicherheitseinrichtung zur direkten Alarmierung der Polizei: 2 000 bis 10 000
 38.ter * Jährliche Abonnementsgebühren für eine private Sicherheitseinrichtung mit direkter Alarmierung der Polizei: 500 bis 5 000
-38.quater * Der Polizeitransport einer Person, gegen die eine fürsorgerische
+38.quater *
+Der Polizeitransport einer Person, gegen die eine fürsorgerische
 Freiheitsentziehung angeordnet wurde, in eine geeignete Anstalt wird
 nach dem für die Benützung des Rettungsdienstes jeweils geltenden
 Gebührentarif1) in Rechnung gestellt.
 quinquies
 38.
-* Verwaltungshandlungen im Zivilschutz: 50 bis 2400
+*
+Verwaltungshandlungen im Zivilschutz: 50 bis 2400
 § 5
 
 E. Amtshandlungen der Gemeinde- und Bürgerräte
@@ -146,8 +150,9 @@ E. Amtshandlungen der Gemeinde- und Bürgerräte
 
 39. * …
 40. * Aufsicht über Fideikommisse und Stiftungen sowie die Prüfung der
-Stiftungsrechnungen, soweit die Stiftungen nicht Bestandteil des Gemeindevermögens sind (Art. 84 ZGB und §§ 8 und 12 EG ZGB), pro
-Jahr: 50 bis 440
+Stiftungsrechnungen, soweit die Stiftungen nicht Bestandteil des
+Gemeindevermögens sind (Art. 84 ZGB und §§ 8 und 12 EG ZGB),
+pro Jahr: 50 bis 440
 41. * …
 42. Niederlassungs- oder Aufenthaltsbewilligung: 25
 43. Begutachtung von Wirtspatenten und von Alkoholverkaufspatenten:
@@ -207,9 +212,7 @@ G. Amtshandlungen der Gemeindeweibel
 Zustellung einer Kündigung: 15 bis 25
 Zustellung eines Gerichtsbefehls: 15 bis 25
 Aufnahme von Tatbeständen: 50 bis 230
-Zuschlag für den Zeitaufwand über 12
-⁄ Stunde, pro 12
-⁄ Stunde: 25
+Zuschlag für den Zeitaufwand über 1⁄2 Stunde, pro 1⁄2 Stunde: 25
 H. Amtshandlungen der Gemeinde- und Bürgerkanzleien
 
 1
@@ -238,7 +241,6 @@ Photokopien, je Normalformatseite: 9
 82.
 83.
 84.
-§ 9
 
 Aufnahme eines Wechselprotestes: 1 % des Betrages, mindestens
 Franken 18, höchstens 105 (nebst Zuschlag für den Zeitaufwand über
@@ -251,6 +253,9 @@ Verlängerung eines Heimatausweises: 6
 Bürgerrechtsbestätigung: 15
 ...1)
 ...2)
+
+§ 9
+
 J. Öffentliche Beurkundungen
 
 1
@@ -264,7 +269,8 @@ Abschluss, Abänderung und Aufhebung des Ehevertrages: 105 bis
 87. Begründung der Gemeinderschaft (Art. 337 ZGB): 105 bis 1 150
 88. Letztwillige Verfügung (Art. 498 ZGB), Erb- und Verpfründungsvertrag: 105 bis 1 150
 89. Verträge betreffend Handänderung, Abtretung, Dienstbarkeiten, Kaufrecht, Vor- und Rückkaufsrecht: 105 bis 2 200
-89.bis * Errichtung und Änderung von Pfanderrichtungsverträgen: 100 bis
+89.bis *
+Errichtung und Änderung von Pfanderrichtungsverträgen: 100 bis
 500
 90. Beschlüsse von Aktiengesellschaften, Kommanditaktiengesellschaften
 und Gesellschaften mit beschränkter Haftung 220 bis 10 700
@@ -273,20 +279,12 @@ bis 2 200
 92. Wenn die Verhandlungen, Rechtsberatungen und die Ausfertigung der
 Urkunde mehr als eine Stunde beanspruchen, so kann ein Zuschlag
 von 10 bis 50 Prozent erhoben werden.
-§ 10
+§ 10 *
 
-K. Vormundschaftssachen
-
-1
-
-93.
-94.
 1)
 2)
 
-Anordnung und Aufhebung von Vormundschaften, Beiratschaften und
-Beistandschaften: 50 bis 440
-Ernennung eines Beistandes: 25 bis 105
+…
 
 Aufgehoben durch Bundesrecht zu den Ausweisschriften.
 Aufgehoben durch Bundesrecht zu den Ausweisschriften.
@@ -294,22 +292,8 @@ Aufgehoben durch Bundesrecht zu den Ausweisschriften.
 5
 
 641.1
-95.
-
-96.
-
-97.
-98.
-
 § 11
 
-Führung einer Vormundschaft, Beiratschaft oder Beistandschaft: eine
-jährliche Entschädigung nach Massgabe der Bemühungen (Art. 416
-ZGB), mindestens: 45
-Ist kein Vermögen oder Erwerb vorhanden, so wird dem Vormund,
-Beirat oder Beistand zu Lasten der Gemeinde eine jährliche Entschädigung nach Massgabe der Bemühungen ausgerichtet, mindestens: 45
-Mitwirkung bei der Inventaraufnahme eine Entschädigung nach Zeitaufwand, pro Stunde: 45
-Prüfung einer Vormundschaft, Beistandschafts- oder Beiratschaftsrechnung, sofern Vermögen oder Erwerb vorhanden sind: 50 bis 440
 L. Erbschaftssachen
 
 1
@@ -318,9 +302,8 @@ L. Erbschaftssachen
 
 Aufbewahrung letztwilliger Verfügungen und Registereintrag (§ 68
 EG ZGB): 25
-100. Siegelung der Verlassenschaft (§ 71 EG ZGB): 50 bis 230 (Ausserdem für jede mitwirkende Person eine Entschädigung pro 12
-⁄ Stunde
-Zeitaufwand von: 25)
+100. Siegelung der Verlassenschaft (§ 71 EG ZGB): 50 bis 230 (Ausserdem
+für jede mitwirkende Person eine Entschädigung pro 1⁄2 Stunde Zeit aufwand von: 25)
 101. Aufnahme eines Inventars (§ 72 EG ZGB): 50 bis 440 (Ausserdem für
 jede mitwirkende Amtsperson pro Stunde: 45)
 101.bis * Öffentlicher Aufruf unbekannter Erben (§ 10 Ziff. 7 EG ZGB): 15
@@ -330,12 +313,8 @@ einschliesslich Protokollierung: 50 bis 440 (Ausserdem für jede Eröffnungsverf
 103. Erbbescheinigung (Art. 559 ZGB), Mitteilung an den Testamentsvollstrecker (Art. 517 ZGB) und bezügliche Bescheinigung, je: 15 bis 50
 104. * Aufnahme des Verzeichnisses über den Bestand des Vermögens, bezügliche Mitteilungen und Rechnungsruf (§ 75 f. EG ZGB) 50 bis 540
 105. Teilung des Nachlasses, Bildung von Losen und Anordnung der Versteigerung des reinen Nachlasses: 2 % des reinen Nachlasses, mindestens der Betrag zur Deckung der ausgewiesenen Aufwendungen
-105.bis * Begehren auf Verschollenerklärung: 50 bis 230
-
-6
-
-641.1
-
+105.bis *
+Begehren auf Verschollenerklärung: 50 bis 230
 § 12
 
 M. Öffentliche freiwillige Versteigerungen
@@ -348,11 +327,17 @@ Gebühr von 2 Promille des Zuschlagspreises, mindestens aber Fr.
 Gantbeamtung:
 a) Behördemitglieder sowie gemeindliche Angestellte pro Std.: 120
 b) Hilfsperson pro Stunde: 70
-107. * Bei Versteigerungen unter Leitung und Verantwortung einer vom Gemeinderat bestimmten Gantbeamtung: Wird der Auftrag zur Durchführung der Versteigerung vor deren Durchführung zurückgezogen, ist
+107. *
+Bei Versteigerungen unter Leitung und Verantwortung einer vom
+Gemeinderat bestimmten Gantbeamtung: Wird der Auftrag zur Durchführung der Versteigerung vor deren Durchführung zurückgezogen, ist
 eine Gebühr für die Entgegennahme des Auftrags einschliesslich der
 Erstellung der Steigerungsbedingungen zu entrichten:
 a) Für Fahrnis und lebende Inventur: 120 bis 240
 b) Für Grundstücke: 240 bis 700
+
+6
+
+641.1
 § 13
 
 N. Allgemeine Bestimmungen
@@ -371,15 +356,11 @@ Staatskasse.
 112. Die von den Gemeindebehörden bezogenen Gebühren fallen in die
 Gemeindekasse; durch Gemeindebeschluss können jedoch bestimmte
 Gebühren den Behördemitgliedern oder Beamten als sogenannte Sporteln überlassen werden.
-
-7
-
-641.1
 113. In Fällen nachgewiesener Bedürftigkeit können die festgesetzten Gebühren von der Behörde oder vom Beamten, welche sie zu beziehen
 haben, von Amtes wegen oder auf Gesuch hin herabgesetzt oder ganz
 erlassen werden, was in der Kontrolle vorzumerken ist.
-114. Keine Gebühren dürfen bezogen werden für Amtshandlungen zum
-Schutze von Kindern, in Unterstützungssachen sowie für alle in diesem Tarif nicht erwähnten vormundschaftlichen Amtshandlungen.
+114. *
+In Unterstützungssachen dürfen keine Gebühren bezogen werden.
 115. Gegen die Ansetzung von Gebühren durch die Gemeindekanzlei kann
 beim vorgesetzten Gemeinderat, gegen dessen Entscheid sowie gegen
 die Gebührenfestsetzung der kantonalen Behörden und Beamten beim
@@ -391,6 +372,9 @@ a) Zivilstandswesen;
 b) Ausstellung von Pässen;
 c) * Amt für Migration;
 d) Untersuchungen des Kantonschemikers;
+7
+
+641.1
 e) Liegenschaftsschätzungen;
 f)
 kriegswirtschaftliche Gebühren;
@@ -406,7 +390,8 @@ Taggeldentschädigungen in ihren gemeindlichen Besoldungsreglementen abweichende
 der ausgewiesenen Teuerung anzupassen.
 119. Dieser Tarif tritt auf den 1. April 1974 in Kraft.
 2
-Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 28. Dezember 19591) und alle weitern damit im Widerspruch stehenden Vorschriften werden damit aufgehoben.
+Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 28. Dezember 19591) und alle weitern
+damit im Widerspruch stehenden Vorschriften werden damit aufgehoben.
 
 1)
 
@@ -418,6 +403,7 @@ GS 17, 581
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+11.03.1974
 25.01.1996
 25.01.1996
 25.01.1996
@@ -438,8 +424,22 @@ Beschluss
 30.08.2001
 30.08.2001
 30.08.2001
+30.08.2001
+30.08.2001
+28.08.2003
+28.08.2003
+26.11.2006
+26.11.2006
+26.11.2006
+26.11.2006
+27.09.2007
+27.09.2007
+30.09.2010
+26.01.2012
+26.01.2012
 
 Inkrafttreten
+01.04.1974
 01.07.1996
 01.07.1996
 01.07.1996
@@ -460,26 +460,22 @@ Inkrafttreten
 17.11.2001
 17.11.2001
 17.11.2001
-
-30.08.2001
-30.08.2001
-
 17.11.2001
 17.11.2001
-
-28.08.2003
-28.08.2003
-26.11.2006
-26.11.2006
-26.11.2006
-
 01.01.2004
 01.01.2004
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2008
+22.12.2007
+22.12.2007
+01.01.2011
+01.01.2013
+01.01.2013
 
 Element
+Erlass
 § 4 Abs. 1, 38.
 § 5 Abs. 1, 44.
 § 5 Abs. 1, 45.
@@ -499,18 +495,23 @@ Element
 § 6 Abs. 1, 62.
 § 6 Abs. 1, 63.
 § 8 Abs. 1, 73.
-§ 11 Abs. 1,
-101.bis
+§ 11 Abs. 1, 101.bis
 § 11 Abs. 1, 104.
-§ 11 Abs. 1,
-105.bis
+§ 11 Abs. 1, 105.bis
 § 12 Abs. 1, 106.
 § 12 Abs. 1, 107.
 § 4 Abs. 1, 38.bis
 § 4 Abs. 1, 38.ter
-§ 4 Abs. 1, 38.qua-
+§ 4 Abs. 1, 38.quater
+§ 13 Abs. 1, 116., c)
+§ 8 Abs. 1, 68.
+§ 9 Abs. 1, 89.bis
+§ 4 Abs. 1, 38.quinquies
+§ 10
+§ 13 Abs. 1, 114.
 
 Änderung
+Erstfassung
 geändert
 aufgehoben
 aufgehoben
@@ -531,8 +532,22 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
 
 GS Fundstelle
+GS 20, 403
 GS 25, 229
 GS 25, 229
 GS 25, 229
@@ -553,57 +568,19 @@ GS 27, 203
 GS 27, 203
 GS 27, 203
 GS 27, 203
-
-geändert
-eingefügt
-
 GS 27, 203
 GS 27, 203
-
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-
 GS 27, 837
 GS 27, 837
 GS 29, 22
 GS 29, 22
 GS 29, 22
-
-geändert
-
 GS 29, 33
-
-geändert
-eingefügt
-eingefügt
-
 GS 29, 577
 GS 29, 577
 GS 30, 755
-
-ter
-
-26.11.2006
-
-01.01.2008
-
-27.09.2007
-27.09.2007
-30.09.2010
-
-22.12.2007
-22.12.2007
-01.01.2011
-
-§ 13 Abs. 1,
-116., c)
-§ 8 Abs. 1, 68.
-§ 9 Abs. 1, 89.bis
-§ 4 Abs. 1,
-38.quinquies
+GS 31, 441
+GS 31, 441
 
 9
 
@@ -611,6 +588,7 @@ ter
 
 Änderungstabelle - Nach Artikel
 Element
+Erlass
 § 1 Abs. 1, 2.
 § 1 Abs. 1, 4.
 § 1 Abs. 1, 6.
@@ -623,9 +601,32 @@ Element
 § 4 Abs. 1, 38.
 § 4 Abs. 1, 38.bis
 § 4 Abs. 1, 38.ter
-§ 4 Abs. 1, 38.qua-
+§ 4 Abs. 1, 38.quater
+§ 4 Abs. 1, 38.quinquies
+§ 5 Abs. 1, 39.
+§ 5 Abs. 1, 40.
+§ 5 Abs. 1, 41.
+§ 5 Abs. 1, 44.
+§ 5 Abs. 1, 45.
+§ 5 Abs. 1, 61.
+§ 6 Abs. 1, 62.
+§ 6 Abs. 1, 63.
+§ 8 Abs. 1, 68.
+§ 8 Abs. 1, 73.
+§ 9 Abs. 1, 89.bis
+§ 10
+§ 11 Abs. 1, 101.bis
+§ 11 Abs. 1, 104.
+§ 11 Abs. 1, 105.bis
+§ 12 Abs. 1, 106.
+§ 12 Abs. 1, 107.
+§ 13 Abs. 1, 114.
+§ 13 Abs. 1, 116., c)
+
+10
 
 Beschluss
+11.03.1974
 30.08.2001
 30.08.2001
 30.08.2001
@@ -639,8 +640,29 @@ Beschluss
 26.11.2006
 26.11.2006
 26.11.2006
+30.09.2010
+30.08.2001
+30.08.2001
+30.08.2001
+25.01.1996
+25.01.1996
+25.01.1996
+30.08.2001
+30.08.2001
+27.09.2007
+30.08.2001
+27.09.2007
+26.01.2012
+30.08.2001
+30.08.2001
+30.08.2001
+28.08.2003
+28.08.2003
+26.01.2012
+26.11.2006
 
 Inkrafttreten
+01.04.1974
 17.11.2001
 17.11.2001
 17.11.2001
@@ -654,8 +676,29 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2011
+17.11.2001
+17.11.2001
+17.11.2001
+01.07.1996
+01.07.1996
+01.07.1996
+17.11.2001
+17.11.2001
+22.12.2007
+17.11.2001
+22.12.2007
+01.01.2013
+17.11.2001
+17.11.2001
+17.11.2001
+01.01.2004
+01.01.2004
+01.01.2013
+01.01.2008
 
 Änderung
+Erstfassung
 aufgehoben
 aufgehoben
 aufgehoben
@@ -669,8 +712,29 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
+GS 20, 403
 GS 27, 203
 GS 27, 203
 GS 27, 203
@@ -684,54 +748,7 @@ GS 25, 229
 GS 29, 22
 GS 29, 22
 GS 29, 22
-
-30.09.2010
-
-01.01.2011
-
-eingefügt
-
 GS 30, 755
-
-30.08.2001
-30.08.2001
-30.08.2001
-25.01.1996
-25.01.1996
-25.01.1996
-30.08.2001
-30.08.2001
-27.09.2007
-30.08.2001
-27.09.2007
-30.08.2001
-
-17.11.2001
-17.11.2001
-17.11.2001
-01.07.1996
-01.07.1996
-01.07.1996
-17.11.2001
-17.11.2001
-22.12.2007
-17.11.2001
-22.12.2007
-17.11.2001
-
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-
 GS 27, 203
 GS 27, 203
 GS 27, 203
@@ -743,63 +760,11 @@ GS 27, 203
 GS 29, 577
 GS 27, 203
 GS 29, 577
-GS 27, 203
-
-30.08.2001
-30.08.2001
-
-17.11.2001
-17.11.2001
-
-geändert
-eingefügt
-
+GS 31, 441
 GS 27, 203
 GS 27, 203
-
-28.08.2003
-28.08.2003
-26.11.2006
-
-01.01.2004
-01.01.2004
-01.01.2008
-
-geändert
-geändert
-geändert
-
+GS 27, 203
 GS 27, 837
 GS 27, 837
+GS 31, 441
 GS 29, 33
-
-ter
-
-§ 4 Abs. 1,
-38.quinquies
-§ 5 Abs. 1, 39.
-§ 5 Abs. 1, 40.
-§ 5 Abs. 1, 41.
-§ 5 Abs. 1, 44.
-§ 5 Abs. 1, 45.
-§ 5 Abs. 1, 61.
-§ 6 Abs. 1, 62.
-§ 6 Abs. 1, 63.
-§ 8 Abs. 1, 68.
-§ 8 Abs. 1, 73.
-§ 9 Abs. 1, 89.bis
-§ 11 Abs. 1,
-101.bis
-§ 11 Abs. 1, 104.
-§ 11 Abs. 1,
-105.bis
-§ 12 Abs. 1, 106.
-§ 12 Abs. 1, 107.
-§ 13 Abs. 1,
-116., c)
-
-10
-
-641.1
-
-11
