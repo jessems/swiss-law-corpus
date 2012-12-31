@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2012-12-19"
-source: "https://www.lexfind.ch/tolv/179753/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/179754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ d) la commission consultative d'éducation routière;
 e) la commission d'insertion scolaire et professionnelle;
 f) la commission de l'enseignement privé;
 g) la commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés;
-h) la commission des allocations spéciales du département de l'instruction publique, de la culture et du sport;
+h) (14)
 i) le conseil interprofessionnel pour la formation;
 j) la commission de formation professionnelle du pôle « Arts appliqués »;
 k) la commission de formation professionnelle du pôle « Commerce »;
@@ -156,7 +156,7 @@ f) la commission d'attribution des allocations d'insertion;
 g) l’instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
 h) la commission cantonale de la famille;
 i) la commission cantonale d'indication;
-j) (14)
+j) (15)
 k) la commission consultative de la politique d'asile. (1)
 Art. 8 Département des affaires régionales, de l’économie et de la santé
 Dépendent du département des affaires régionales, de l’économie et de la santé :
@@ -181,7 +181,8 @@ q) la commission de contrôle du fonds des épizooties;
 r) la commission consultative en matière de gestion des chiens;
 s) la commission cantonale pour la protection des animaux; (6)
 t) la commission cantonale pour les expériences sur les animaux; (6)
-u) la commission consultative en matière d'addictions. (14)
+u) la commission consultative en matière d'addictions; (15)
+v) la commission de surveillance des professions de la santé et des droits des patients. (16)
 
 Chapitre II Nomination des membres des commissions
 Art. 9 Procédure en général
@@ -194,8 +195,8 @@ propose son ou ses représentants au sein de la commission.
 5 Lorsque le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes, l’expérience et les compétences déterminent le choix de l’autorité compétente.
 Art. 10 Procédure lors du choix de membres par le Grand Conseil
 1 Le secrétariat général du Grand Conseil veille au respect des articles 5 à 8 de la loi lors du choix des personnes par le Grand Conseil.
-2 Il communique le nom des personnes choisies à la chancellerie d’Etat, en vue de leur nomination par le Conseil d’Etat.
 
+2 Il communique le nom des personnes choisies à la chancellerie d’Etat, en vue de leur nomination par le Conseil d’Etat.
 Art. 11 Compétences du Conseil d’Etat
 1 Les membres des commissions officielles sont nommés, par voie d’arrêté, par le Conseil d’Etat.
 2 Sauf disposition légale ou réglementaire contraire, le Conseil d’Etat nomme le président.
@@ -253,18 +254,21 @@ b) pour les membres, à raison de 65 F par heure.
 3 En dérogation à l’alinéa 2, la présidence des commissions suivantes est rémunérée à raison de 150 F par heure :
 a) commission d'examens des avocats;
 b) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions;
-c) chambre des architectes et des ingénieurs.
+c) chambre des architectes et des ingénieurs;
+d) commission de surveillance des professions de la santé et des droits des patients. (16)
 4 En dérogation à l’alinéa 2, les membres des commissions suivantes sont rémunérés à raison de 125 F par heure :
 a) commission d'examens des avocats;
 b) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions.
-5 En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétaire-juriste en application de l’article 2, alinéa 2, du règlement d’exécution de la
+5 En dérogation à l'alinéa 2, les membres et les suppléants de la commission de surveillance des professions de la santé et des droits des patients sont rémunérés à raison de 85 F par
+heure.(16)
+6 En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétaire-juriste en application de l’article 2, alinéa 2, du règlement d’exécution de la
 loi d’application de la loi fédérale sur le droit foncier rural, du 26 janvier 1994, est rémunéré pour les travaux extraordinaires effectués, tels que rédaction d’un jugement, d’une décision,
-d’un arrêt ou d’un projet d’arrêté, à raison de 150 F par heure.
-6 En dérogation aux alinéas 1 et 2, les membres de la commission cantonale pour les expériences sur les animaux sont rémunérés de la façon suivante :
+d’un arrêt ou d’un projet d’arrêté, à raison de 150 F par heure.(16)
+7 En dérogation aux alinéas 1 et 2, les membres de la commission cantonale pour les expériences sur les animaux sont rémunérés de la façon suivante :
 a) un forfait de 120 F par dossier rapporteur;
-b) un forfait de 20 F par dossier lecteur.
-7 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
-est rattachée.
+b) un forfait de 20 F par dossier lecteur. (16)
+8 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
+est rattachée.(16)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
 ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
@@ -272,12 +276,12 @@ ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dos
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
 4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 6.
+
 Art. 26 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont rémunérées au tarif fixé à l’article 24.
 Art. 27 Calcul de la durée
 1 Les heures de séance et, cas échéant, les tâches extraordinaires, sont arrêtées à l’heure près suivant la règle d’arrondi à l’unité supérieure ou inférieure selon que l’heure
 commencée dépasse ou non 30 minutes.
-
 2 La première heure de séance entamée compte pour une heure entière.
 Art. 28 Remboursement de frais
 1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007, s’applique
@@ -365,10 +369,14 @@ Entrée en vigueur
 29.08.2012
 
 21.08.2012
+14.11.2012
+12.12.2012
 12.12.2012
 
 29.08.2012
+01.01.2013
 19.12.2012
+01.01.2013
 
 Modifications :
 1. n. : 7/k
@@ -388,4 +396,6 @@ a. : 4/x, 4/y, 4/z, 4/aa
 12. n. : 4/ff, 4/gg, 4/hh, 4/ii, 4/jj;
 a. : 6/a, 6/b, 6/c, 6/d, 6/j
 13. n. : 5/k
-14. n. : 8/u; a. : 7/j
+14. a. : 3/h
+15. n. : 8/u; a. : 7/j
+16. n. : 8/v, 24/3d, ( d. : 24/5-7 >> 24/6-8) 24/5
