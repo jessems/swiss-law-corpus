@@ -4,33 +4,313 @@ sr: "412.101.221.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/847"
 title: "Ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale de projeteuse frigoriste/projeteur frigoriste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/847/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-847-20120101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/847/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-847-20130101-fr-xml.xml"
+format: "akn"
 ---
 
-Ordonnance de l’OFFT
-sur la formation professionnelle initiale
-projeteuse frigoriste/projeteur frigoriste
-avec certificat fédéral de capacité (CFC)1
-
 412.101.221.74
 
-du 4 novembre 2011 (Etat le 1er janvier 2012)
+Ordonnance du SEFRI**<sup>[^1]</sup>** <br>sur la formation professionnelle initiale <br>Projeteuse frigoriste/Projeteur frigoriste <br>avec certificat fédéral de capacité (CFC)
 
-Entrée en vigueur le 1er janvier 2012
+du 4 novembre 2011 (Etat le 1<sup>er</sup> janvier 2013)
 
-RO 2011 6113
-1
-La présente ordonnance n’est publiée ni dans le RO, ni dans le RS. Elle peut être obtenue
-auprès de l’Office fédéral des constructions et de la logistique, Vente des publications
-fédérales, 3003 Berne, www.bundespublikationen.ch. Le texte paraît sur Internet à
-l’adresse www.bbt.admin.ch/themen/grundbildung/00470/index.html?lang=fr
+| 47804 | Projeteuse frigoriste CFC/Projeteur frigoriste CFC Kältesystem-Planerin EFZ/Kältesystem-Planer EFZ Progettista di sistemi di refrigerazione AFC |
+|---|---|
 
-1
+Le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI),
 
-412.101.221.74
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation <br>professionnelle (LFPr)[^2], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation <br>professionnelle (OFPr)[^3],
 
-2
+arrête:
 
-Formation professionnelle
+# Section 1 Objet, domaines spécifiques et durée
+
+###### Art. 1 Profil de la profession et domaines spécifiques
+
+<sup>1</sup>
+
+Les projeteurs frigoristes de niveau CFC maîtrisent notamment les activités suivantes et se distinguent par les comportements ci-après:
+
+- a. ils analysent les mandats qui leur sont confiés et planifient leur travail de manière ciblée et efficace du point de vue des ressources;
+- b. ils conçoivent des systèmes de production de froid et établissent les plans, les schémas et les documents afférents selon les normes de l’entreprise et les prescriptions légales;
+- c. ils se distinguent par leurs compétences techniques et leur autonomie. Ils travaillent avec soin et garantissent ainsi un niveau de qualité élevé;
+- d. ils appliquent scrupuleusement dans leur activité les prescriptions en matière de protection de l’environnement, de protection de la santé, de sécurité au travail et d’utilisation rationnelle de l’énergie en prenant les mesures appropriées.
+- [tab] <sup>2</sup> Les projeteurs frigoristes de niveau CFC peuvent choisir entre les domaines spécifiques suivants:
+- a. installations frigorifiques commerciales;
+- b. installations frigorifiques industrielles;
+- c. installations de pompes à chaleur;
+- d. installations frigorifiques pour conditionnement d’air.
+
+###### Art. 2 Durée et début
+
+<sup>1</sup> La formation professionnelle initiale dure 4 ans.
+
+<sup>2</sup> Le début de la formation professionnelle initiale est coordonné avec la formation dispensée par l’école professionnelle fréquentée.
+
+# Section 2 Objectifs et exigences
+
+###### Art. 3 Contenus de la formation
+
+<sup>1</sup> Les objectifs et les exigences de la formation professionnelle initiale sont présentés en termes de compétences opérationnelles à l’art. 4.
+
+<sup>2</sup> Les compétences opérationnelles comprennent des compétences professionnelles, méthodologiques, sociales et personnelles.
+
+<sup>3</sup> Tous les lieux de formation contribuent étroitement à l’acquisition des compétences opérationnelles par les personnes en formation et coordonnent leur contribution.
+
+###### Art. 4 Compétences opérationnelles
+
+La formation comprend les compétences opérationnelles ci-après dans les domaines de compétences opérationnelles suivants:
+
+- a.
+  Conception des systèmes de production de froid:
+  - 1. planifier l’organisation de son travail et les processus personnels de travail,
+  - 2. comprendre le fonctionnement des systèmes de production de froid,
+  - 3. établir des plans pour les systèmes de production de froid;
+- b.
+  Sécurité au travail, protection de la santé et de l’environnement, préservation de la valeur et maintenance:
+  - 1. garantir la sécurité au travail et la protection de la santé,
+  - 2. assurer la protection de l’environnement,
+  - 3. garantir la préservation de la valeur et la maintenance.
+
+# Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
+
+###### Art. 5
+
+<sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+
+<sup>2</sup> Les directives et les recommandations précitées font partie intégrante de la formation dispensée dans tous les lieux de formation et elles sont prises en considération dans les procédures de qualification.
+
+# Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
+
+###### Art. 6 Parts assumées par les différents lieux de formation
+
+<sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
+
+<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1440 périodes d’enseignement. Parmi celles-ci, 160 périodes sont consacrées à l’enseignement du sport.
+
+<sup>3</sup> Les cours interentreprises comprennent au total 10 jours de cours au minimum et 14 au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+
+<sup>4</sup> Les personnes en formation effectuent un stage de 2 mois au minimum et de 3 mois au maximum. Celui-ci a lieu lors du 4<sup>e</sup> ou du 5<sup>e</sup> semestre de la formation professionnelle initiale. Les personnes en formation inscrivent l’expérience qu’elles ont acquise dans le dossier de formation. La personne responsable du stage dans l’entreprise établit un rapport de stage.
+
+###### Art. 7 Langue d’enseignement
+
+<sup>1</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
+
+<sup>2</sup> L’enseignement bilingue est recommandé dans la langue nationale du lieu d’implantation de l’école et dans une autre langue nationale ou en anglais.
+
+<sup>3</sup> Les cantons peuvent admettre d’autres langues d’enseignement.
+
+# Section 5 Plan de formation et culture générale
+
+###### Art. 8 Plan de formation
+
+<sup>1</sup> Un plan de formation, élaboré par l’organisation compétente du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+
+<sup>2</sup>
+
+Le plan de formation détaille les compétences opérationnelles décrites à l’art. 4 de la manière suivante:
+
+- a. il justifie l’importance de ces compétences pour la formation professionnelle initiale;
+- b. il détermine les comportements attendus sur le lieu de travail dans des situations données;
+- c. il spécifie ces compétences sous la forme d’objectifs évaluateurs concrets;
+- d. il établit un rapport direct entre ces compétences et les procédures de qualification et décrit les modalités de ces dernières.
+
+<sup>3</sup>
+
+En outre, le plan de formation fixe:
+
+- a. la structure curriculaire de la formation professionnelle initiale;
+- b. la répartition et l’organisation des cours interentreprises sur toute la durée de la formation initiale;
+- c. les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement.
+
+<sup>4</sup> Le plan de formation est assorti de la liste des documents relatifs à la mise en œuvre de la formation professionnelle initiale avec indication des titres, des dates et des organes de diffusion.
+
+###### Art. 9 Culture générale
+
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+
+# Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
+
+###### Art. 10 Exigences minimales posées aux formateurs
+
+Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+
+- a. les projeteurs frigoristes CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
+- b. les projeteurs en technique du bâtiment qualifiés du domaine de spécialisation «réfrigération» justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
+- c. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux projeteurs frigoristes CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
+- d. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure;
+- e. les personnes titulaires d’un diplôme correspondant d’une haute école spécialisée et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
+- f. les personnes titulaires d’un diplôme correspondant d’une haute école universitaire et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation.
+
+###### Art. 11 Nombre maximal de personnes en formation
+
+<sup>1</sup>
+
+Une personne peut être formée dans une entreprise si:
+
+- a. un formateur qualifié à cette fin est occupé à 100 %, ou
+- b. deux formateurs qualifiés à cette fin sont occupés chacun au moins à 60 %.
+
+<sup>2</sup> Lorsqu’une personne entre dans sa dernière année de formation professionnelle initiale, une seconde personne peut commencer sa formation.
+
+<sup>3</sup> Une autre personne peut être formée pour chaque professionnel occupé à 100 % ou pour chaque groupe de deux professionnels occupés chacun au moins à 60 % dans l’entreprise.
+
+<sup>4</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité dans le domaine de la personne en formation ou d’une qualification équivalente.
+
+<sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+
+# Section 7 Dossier de formation et dossier des prestations
+
+###### Art. 12 Entreprise formatrice
+
+<sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
+
+<sup>2</sup> Une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
+
+<sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
+
+###### Art. 13 Formation scolaire et formation initiale en école
+
+Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
+
+# Section 8 Procédures de qualification
+
+###### Art. 14 Admission
+
+Est admise aux procédures de qualification la personne qui a suivi la formation professionnelle initiale:
+
+- a. conformément à la présente ordonnance;
+- b. dans une institution de formation autorisée par le canton, ou
+- c.
+  dans un autre cadre que celui d’une filière de formation réglementée et qui:
+  - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
+  - 2. a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des projeteurs frigoristes CFC,
+  - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 16).
+
+###### Art. 15 Objet des procédures de qualification
+
+Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
+
+###### Art. 16 Etendue et organisation de la procédure de qualification <br>avec examen final
+
+<sup>1</sup>
+
+La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
+
+- a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 40 à 80 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
+- b. connaissances professionnelles d’une durée de 4 à 5 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 30 minutes au maximum;
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+
+<sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
+
+###### Art. 17 Conditions de réussite, calcul et pondération des notes
+
+<sup>1</sup>
+
+La procédure de qualification avec examen final est réussie si:
+
+- a. la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
+- b. la note globale est supérieure ou égale à 4.
+
+<sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final ainsi que de la note d’expérience pondérée.
+
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.
+
+<sup>4</sup>
+
+Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+- a. travail pratique: 40 %;
+- b. connaissances professionnelles: 30 %;
+- c. culture générale: 20 %;
+- d. note d’expérience: 10 %.
+
+###### Art. 18 Répétitions
+
+<sup>1</sup> La répétition de la procédure de qualification est régie par l’art. 33 OFPr. Si un domaine de qualification doit être répété, il doit l’être dans sa globalité.
+
+<sup>2</sup> Pour les personnes qui répètent l’examen final et qui ne fréquentent plus l’école professionnelle, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
+
+###### Art. 19 Cas particulier
+
+<sup>1</sup> Pour les personnes qui ont suivi la formation préalable hors du cadre de la formation professionnelle initiale réglementée et subi l’examen final régi par la présente ordonnance, il n’y a pas de note d’expérience.
+
+<sup>2</sup>
+
+Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
+
+- a. travail pratique: 50 %;
+- b. connaissances professionnelles: 30 %;
+- c. culture générale: 20 %.
+
+# Section 9 Certificat et titre
+
+###### Art. 20
+
+<sup>1</sup> La personne qui a réussi une procédure de qualification reçoit le certificat fédéral de capacité (CFC).
+
+<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «projeteuse frigoriste CFC»/«projeteur frigoriste CFC».
+
+<sup>3</sup>
+
+Si le CFC a été obtenu par le biais de la procédure de qualification avec examen final, le bulletin de notes mentionne:
+
+- a. la note globale;
+- b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 19, al. 1, la note d’expérience.
+
+# Section 10 Commission suisse pour le développement professionnel et la qualité
+
+###### Art. 21
+
+<sup>1</sup>
+
+La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
+
+- a. trois à six représentants de l’Association suisse du froid (ASF);
+- b. un à deux représentants du corps des enseignants spécialisés;
+- c. au moins un représentant de la Confédération et au moins un représentant des cantons.
+
+<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+
+<sup>3</sup> La commission s’auto-constitue.
+
+<sup>4</sup>
+
+La commission est chargée des tâches suivantes:
+
+- a. adapter régulièrement, au moins tous les 5 ans, le plan de formation décrit à l’art. 8 aux développements économiques, technologiques, écologiques et didactiques. Intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale. Toute modification requiert, d’une part, l’approbation des représentants de la Confédération et des cantons et, d’autre part, l’approbation du SEFRI;
+- b. proposer au SEFRI toute modification de la présente ordonnance induite par des développements constatés, pour autant que ceux-ci touchent aux dispositions de la présente ordonnance, notamment à celles concernant les compétences opérationnelles décrites à l’art. 4.
+
+# Section 11 Dispositions finales
+
+###### Art. 22 Abrogation du droit en vigueur
+
+<sup>1</sup>
+
+Sont abrogés:
+
+- a. le règlement du 30 septembre 1999 concernant l’apprentissage et l’examen de fin d’apprentissage de projeteur/projeteuse en technique du bâtiment dans le domaine de spécialisation «réfrigération»[^6];
+- b. le programme d’enseignement professionnel du 30 septembre 1999 pour les projeteurs/projeteuses en technique du bâtiment dans le domaine de spécialisation «réfrigération»[^7].
+
+<sup>2</sup> L’approbation du règlement du 22 août 2000 concernant les cours d’introduction pour les projeteurs/projeteuses en technique du bâtiment est révoquée pour le domaine de spécialisation «réfrigération».
+
+###### Art. 23 Dispositions transitoires
+
+<sup>1</sup> Les personnes qui ont commencé leur formation de projeteur en technique du bâtiment dans le domaine de spécialisation «réfrigération» avant le 1<sup>er</sup> janvier 2012 l’achèvent selon l’ancien droit.
+
+<sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2017 l’examen de fin d’apprentissage de projeteur en technique du bâtiment dans le domaine de spécialisation «réfrigération» verront leurs prestations appréciées selon l’ancien droit.
+
+###### Art. 24 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
+
+<sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 14 à 20) entrent en vigueur le 1<sup>er</sup> janvier 2016.
+
+[^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RS 412.101.241
+[^5]: RS 412.101.241
+[^6]: FF 1999 8593
+[^7]: FF 1999 8593
