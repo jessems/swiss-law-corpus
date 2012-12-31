@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.1"
 title: "Haftungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/170.1-071.html"
+version: "2013-01-01"
+source: "https://zh.odat.ch/cc/170.1-079.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22991"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -46,7 +46,7 @@ Soweit dieses Gesetz nicht besondere Vorschriften enthält, gelten die Bestimmun
 
 <sup>1</sup> Soweit die Haftung des Kantons[^3] und der Angestellten[^3] durch Bundesrecht oder andere kantonale Gesetze geregelt ist, findet dieses Gesetz keine Anwendung.
 
-<sup>2</sup> Der Kanton[^3] oder die Gemeinde haftet nach Massgabe dieses Gesetzes solidarisch mit den vormundschaftlichen Behörden sowie dem Handelsregisterführer und seiner Aufsichtsbehörde.[^7]
+<sup>2</sup> ...[^7]
 
 # Zweiter Abschnitt: Haftung für Schädigung Dritter
 
@@ -264,7 +264,7 @@ Vor dem 1. Januar 2007 verursachte Schäden werden nach bisheriger Regelung beur
 [^4]: Fassung gemäss G vom 2. Dezember 1990 (OS 51, 355). In Kraft seit 1. Juli 1991 (OS 51, 358).
 [^5]: LS 951.1, LS 732.1.
 [^6]: LS 101.
-[^7]: Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
+[^7]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 [^8]: Aufgehoben durch Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
 [^9]: Eingefügt durch G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
 [^10]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 569; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
@@ -274,5 +274,6 @@ Vor dem 1. Januar 2007 verursachte Schäden werden nach bisheriger Regelung beur
 [^14]: In Kraft seit 1. Juli 1970.
 [^15]: Genehmigt durch BB vom 19. März 1970 (SR 173.114.11).
 [^16]: Fassung gemäss G vom 28. September 1997 (OS 54, 367). In Kraft seit 1. Januar 1998 (OS 54, 418).
-[^17]: Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465; ABl 2000, 402). In Kraft seit 1. Juli 2001 (OS 56, 500).
-[^18]: Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
+[^17]: Fassung gemäss G betreffend Anpassung des Prozessrechts im Personen- und Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund genehmigt am 14. Juli 2000. In Kraft seit 1. Januar 2001 (OS 56, 245).
+[^18]: Fassung gemäss Finanzkontrollgesetz vom 30. Oktober 2000 (OS 56, 465; ABl 2000, 402). In Kraft seit 1. Juli 2001 (OS 56, 500).
+[^19]: Fassung gemäss Polizeigesetz vom 23. April 2007 (OS 64, 324; ABl 2006, 856). In Kraft seit 1. Juli 2009.
