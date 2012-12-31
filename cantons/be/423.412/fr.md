@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.412"
 title: "Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/117611/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/117613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
@@ -145,7 +145,7 @@ Bäriswil
 
 5.
 
-Bätterkinden
+... [Abrogé le 28. 3. 2012]
 
 6.
 
@@ -176,7 +176,7 @@ Bolligen
 20. Grafenried
 21. Grossaffoltern
 22. Grosshöchstetten
-23. Hindelbank
+23. ... [Abrogé le 28. 3. 2012]
 24. Iffwil
 25. Ittigen
 26. Jaberg
@@ -189,7 +189,7 @@ Bolligen
 33. Kirchlindach
 34. Köniz
 35. Konolfingen
-36. Krauchthal
+36. ... [Abrogé le 28. 3. 2012]
 37. Laupen
 38. Limpach
 39. Lohnstorf
@@ -225,7 +225,7 @@ Bolligen
 67. Stettlen
 68. Tägertschi
 69. Toffen
-70. Trimstein
+70. ... [Abrogé le 7. 11. 2012]
 71. Urtenen-Schönbühl
 72. Vechigen
 73. ... [Abrogé le 1. 12. 2010]
@@ -254,3 +254,8 @@ au 1er juillet 2011.
 fondation de l'Orchestre symphonique de Berne restent valables jusqu'au 30 juin 2011.
 14.12.2011 O
 ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
+28.3.2012 O
+ROB 12–26 (art. 10); O sur la Conférence régionale de l'Emmental pour l'encouragement des activités
+culturelles (OCRC Emmental); en vigueur dès le 1. 1. 2013
+7.11.2012 O
+ROB 12–104 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2013
