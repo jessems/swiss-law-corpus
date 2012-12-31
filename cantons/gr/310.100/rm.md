@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.100"
 title: "Anwaltsgesetz"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48598/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/48603/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9167"
 format: "pdf"
 ---
@@ -72,7 +72,8 @@ La dretgira chantunala e la dretgira administrativa elegian communablamain ina
 cumissiun da surveglianza da tschintg commembras e commembers e da trais
 substitutas e substituts per ina perioda d'uffizi da quatter onns.
 2
-A la cumissiun da surveglianza appartegnan per regla duas advocatas respectivamain dus advocats ch'èn inscrits en il register dal chantun Grischun e
+A la cumissiun da surveglianza appartegnan per regla duas advocatas
+respectivamain dus advocats ch'èn inscrits en il register dal chantun Grischun e
 mintgamai ina commembra u in commember da la dretgira chantunala e da la
 dretgira administrativa.
 3

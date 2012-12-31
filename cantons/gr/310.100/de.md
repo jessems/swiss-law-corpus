@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.100"
 title: "Anwaltsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48598/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/48603/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9167"
 format: "pdf"
 ---
@@ -114,7 +114,8 @@ Praktikumsbewilligung
 1
 Rechtspraktikantinnen und -praktikanten, welche die Voraussetzungen im Sinne
 von Artikel 10 Litera a und b dieses Gesetzes erfüllen und unter Aufsicht einer im
-Anwaltsregister eingetragenen Anwältin oder eines im Anwaltsregister eingetragenen Anwaltes stehen, kann nach zweimonatiger Praxis eine Bewilligung für das Auftreten vor Gericht, vor Schlichtungsbehörden und in Strafuntersuchungsverfahren erteilt werden. *
+Anwaltsregister eingetragenen Anwältin oder eines im Anwaltsregister eingetragenen Anwaltes stehen, kann nach zweimonatiger Praxis eine Bewilligung für das Auftreten vor Gericht, vor Schlichtungsbehörden und in Strafuntersuchungsverfahren
+erteilt werden. *
 2
 Die Praktikumsbewilligung wird für drei Jahre erteilt. Sie kann aus wichtigen
 Gründen um maximal zwei Jahre verlängert werden.
@@ -146,8 +147,8 @@ oder eines Anwaltes im Kanton Graubünden absolviert haben.
 Art. 11
 Anwaltspatent, Berufsbezeichnung
 1
-Die Aufsichtskommission erteilt Personen, die die Anwaltsprüfung bestanden haben, das Anwaltspatent. Diese sind befugt, die Berufsbezeichnung
-„Rechtsanwältin“/„Rechtsanwalt“, „Avvocato“ oder „Advocata“/ „Advocat“ zu verwenden.
+Die Aufsichtskommission erteilt Personen, die die Anwaltsprüfung bestanden haben, das Anwaltspatent. Diese sind befugt, die Berufsbezeichnung „Rechtsanwältin“/
+„Rechtsanwalt“, „Avvocato“ oder „Advocata“/ „Advocat“ zu verwenden.
 
 1)
 
@@ -241,8 +242,8 @@ Zivil-, die Straf- und die Verwaltungsrechtspflege.
 2
 Die Parteientschädigung für die Kosten der anwaltlichen Vertretung in Verfahren
 vor Gerichts- und kantonalen Verwaltungsbehörden bemisst sich nach dem für eine
-sachgerechte Prozessführung notwendigen Zeitaufwand sowie der Schwierigkeit
-und der Bedeutung der Sache.
+sachgerechte Prozessführung notwendigen Zeitaufwand sowie der Schwierigkeit und
+der Bedeutung der Sache.
 
 5
 
@@ -260,7 +261,7 @@ BGFA. Die Bestimmungen des Prüfungsreglementes gelten sinngemäss.
 Art. 18
 Gebühren
 1
-Die Regierung setzt die Gebühren für die gestützt auf die Anwaltsgesetz gebung erbrachten Amtshandlungen, Verfügungen und Leistungen insbesondere für die Prüfung, die Ausfertigung des Anwaltspatents, die Eintragung und Löschung im Anwaltsregister und in der Liste der Angehörigen der Mitgliedstaaten der EU und
+Die Regierung setzt die Gebühren für die gestützt auf die Anwaltsgesetzgebung erbrachten Amtshandlungen, Verfügungen und Leistungen insbesondere für die Prüfung, die Ausfertigung des Anwaltspatents, die Eintragung und Löschung im Anwaltsregister und in der Liste der Angehörigen der Mitgliedstaaten der EU und
 EFTA sowie für einen Praktikumsausweis und für eine Disziplinarbescheinigung
 fest.
 2
