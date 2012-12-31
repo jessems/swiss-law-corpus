@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.41"
 title: "Verordnung über den schulärztlichen Dienst"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/116051/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/116056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21211"
 format: "pdf"
 ---
@@ -77,9 +77,9 @@ b
 
 Art. 2
 Schülerinnen Schüler
-1 Als Schülerinnen und Schüler gelten alle mündigen und unmündigen Personen, welche an einer Schule
+1 Als Schülerinnen und Schüler gelten alle voll- und minderjährigen Personen [Fassung vom 24. 10. 2012] ,
 
-oder Institution im Sinne von Artikel 1 den ordentlichen Unterricht besuchen.
+welche an einer Schule oder Institution im Sinne von Artikel 1 den ordentlichen Unterricht besuchen.
 2 Dieser Verordnung nicht unterstellt sind diejenigen, welche Fort-, Weiterbildungs- und Abendkurse
 
 besuchen.
@@ -696,3 +696,5 @@ BAG 05–21, in Kraft am 1. 11. 2004
 9.11.2005 V
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 05–136 (Art. 151), in Kraft am 1.
 1. 2006
+24.10.2012 V
+über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
