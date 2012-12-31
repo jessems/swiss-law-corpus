@@ -1,402 +1,336 @@
 ---
 jurisdiction: "GR"
 number: "500.900"
-title: "Gesetz über die Organisation der Kantonalen Psychiatrischen Dienste und Wohnheime für psychisch behinderte Menschen des Kantons Graubünden"
+title: "Gesetz über die Psychiatrischen Dienste Graubünden"
 lang: "rm"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/45644/rm"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/45653/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8518"
 format: "pdf"
 ---
 
 500.900
 
-Lescha davart l'organisaziun dals servetschs
-psichiatrics chantunals e da las chasas chantunalas
-da dimora per persunas cun impediments psichics
-dal chantun Grischun (lescha davart l'organisaziun
-da la psichiatria)
-acceptada dal pievel ils 10 da zercladur 2001 1)
+Lescha davart ils servetschs psichiatrics dal Grischun
+dals 23-10-2012 (versiun dals 01-01-2013)
 
-I.
+Il cussegl grond dal chantun Grischun1),
+sa basond sin l'art. 87 da la constituziun chantunala2)
+suenter avair gì invista da la missiva da la regenza dals 3 da fanadur 2012 3),
+concluda:
 
-Disposiziuns generalas
-
+1. Disposiziuns generalas
 Art. 1
-Questa lescha regla la furma giuridica, las incumbensas e l'organisaziun Object
-dals servetschs psichiatrics chantunals e da las chasas chantunalas da
-dimora per persunas cun impediments psichics dal chantun Grischun.
+Object
+1
+Questa lescha regla la furma giuridica, las incumbensas e l'organisaziun dals
+servetschs psichiatrics dal Grischun.
 Art. 2
-Sut la firma "servetschs psichiatrics dal Grischun" exista in institut Furma giuridica,
-num e sedia
-autonom dal dretg public chantunal cun sedia a Cuira.
+Furma giuridica, num e sedia
+1
+Sut la designaziun «Servetschs psichiatrics dal Grischun» exista in institut autonom
+dal dretg public chantunal cun sedia a Cuira.
 Art. 3
+Incumbensa
 1
-Ils servetschs psichiatrics dal Grischun garanteschan il provediment Incumbensas
-psichiatric da las persunas creschidas en il chantun Grischun en il sectur
-staziunar, parzialmain staziunar e – cumplementarmain – en il sectur
-ambulant sco er en il sectur da las chasas da dimora e dals lavuratoris per
-umans cun impediments psichics. Els porschan plazzas da scolaziun e da
-furmaziun supplementara per medias assistentas e per medis assistents,
-per professiuns dal sectur da la sanadad e da la tgira da malsauns, per
-autras professiuns dals fatgs da sanadad sco er per professiuns
-socialpedagogicas.
+Ils servetschs psichiatrics dal Grischun garanteschan a persunas creschidas e
+subsidiarmain a giuvenils ed ad uffants dal Grischun – en moda staziunara e
+cumplementarmain ambulanta – in provediment psichiatric segir, efficazi, confurm
+al temp ed effizient che sa referescha al pazient e che porscha a tuts las medemas
+schanzas d'access a las prestaziuns.
 2
-Ils servetschs psichiatrics dal Grischun pon vegnir incumbensads cun
-ulteriuras incumbensas.
+Per far quai mainan els clinicas psichiatricas, plazzas d'abitar, da lavur e da
+structuras dal di protegidas per umans cun impediments psichics e prestan il
+servetsch consiliar per ils ospitals publics en il Grischun.
+1)
+2)
+3)
+
+PCG 2012/2013, 250
+DG 110.100
+pagina 535
+
+* tabellas da las modificaziuns a la fin dal relasch
+
+1
+
+500.900
 3
-Ils detagls da la purschida da prestaziuns vegnan reglads da la regenza en
-ina incarica da prestaziun.
+
+Els porschan plazzas da scolaziun e da furmaziun supplementara per medias
+assistentas e per medis assistents, per professiuns dal sectur da la sanadad e da la
+tgira da persunas malsaunas, per autras professiuns dals fatgs da sanadad sco er per
+professiuns da la pedagogia sociala.
+4
+Als servetschs psichiatrics dal Grischun pon vegnir surdadas ulteriuras
+incumbensas.
+5
+La regenza fixescha en enclegientscha cun ils servetschs psichiatrics dal Grischun
+las finamiras dal proprietari.
 Art. 4
+Libertad d'interpresa
 1
-Ils servetschs psichiatrics dal Grischun èn autonoms en lur organisaziun Organisaziun,
-gestiun e
-ed en lur gestiun.
-contabilitad
-1) M dals 17 d'october 2000, 515; PCG 2000/2001, 597
-
-1-12-2012
-
-1
-
-500.900
-
-Lescha davart l'organisaziun da la psichiatria
-Els mainan in quint annual ed in quint consolidà. En quest connex sa
-servan els dals princips dal rendaquint regular ed observan standards
-renconuschids per il quint consolidà.
-3
-Il champ d'applicaziun da la lescha davart las finanzas dal chantun
-Grischun sa restrenscha als princips da la legalitad, da la spargnusadad, da
-la rentabilitad, da l'efficacitad, da la finanziaziun sco er dal rendaquint
-regular.
+Ils servetschs psichiatrics dal Grischun èn libers en lur activitad d'interpresa,
+uschenavant che quai po vegnir accordà cun lur incumbensa e cun las finamiras dal
+proprietari.
 2
-
-Libertad
-d'interprendider
-
-Chasas da dimora
-e lavuratoris
-
+Els pon en spezial:
+a)
+prestar servetschs per terzas persunas;
+b)
+collavurar cun auters furniturs da prestaziuns e manar interpresas da servetsch
+cuminaivlas;
+c)
+sa participar ad autras interpresas cun il consentiment da la regenza.
 Art. 5
+Responsabladad
 1
-Ils servetschs psichiatrics dal Grischun èn libers en lur activitad
-d'interprendiders, uschenavant che quai po vegnir accordà cun las
-incumbensas e cun l'incarica da prestaziun.
-2
-Els pon cunzunt:
-a) far prestaziuns da servetsch per terzas persunas en tut ils secturs da
-lur incumbensas;
-b) collavurar cun auters furniturs da prestaziuns e manar interpresas da
-servetsch cuminaivlas;
-c) sa participar ad interpresas cun il consentiment da la regenza.
+Il chantun na stat betg bun per las obligaziuns dals servetschs psichiatrics dal
+Grischun.
+
+2. Organisaziun
 Art. 6
+Organisaziun, gestiun e contabilitad
 1
-Las chasas da dimora ed ils lavuratoris furman in agen circul da
-contabilitad.
+Ils servetschs psichiatrics dal Grischun èn autonoms en lur organisaziun ed en lur
+gestiun.
 2
-Il rendaquint sa drizza tenor las prescripziuns da la legislaziun davart
-l'assicuranza d'invaliditad da la confederaziun e da la legislaziun
-d'impedids dal chantun.
-3
-Las chasas da dimora ed ils lavuratoris ston vegnir manads en moda
-d'utilitad publica. Eventuals surplis dal retgav ston vegnir duvrads en
-moda liada a l'intent.
-
-II.
-Organs
-
-Cumissiun
-administrativa
-1. cumposiziun
-ed elecziun
-
-2
-
-Organs e persunal
-
+La contabilitad sa drizza tenor las prescripziuns da la legislaziun davart
+l'assicuranza da malsauns, davart la tgira da persunas malsaunas e davart
+l'integraziun da persunas cun impediments.
 Art. 7
-Ils organs dals servetschs psichiatrics dal Grischun èn:
-a) la cumissiun administrativa;
-b) la direcziun;
-c) il post da revisiun.
-Art. 8
-1
-La cumissiun administrativa consista da maximalmain 7 commembras e
-commembers.
-2
-La regenza elegia las commembras ed ils commembers e designescha la
-presidenta u il president.
-3
-La perioda d'uffizi importa 4 onns.
-1-12-2012
-
-Lescha davart l'organisaziun da la psichiatria
-
-4
-
-500.900
-
-Las commembras ed ils commembers pon vegnir reelegids.
-
-Art. 9
-1
-La cumissiun administrativa è responsabla per la gestiun strategica.
-2
-Ella ha spezialmain las suandantas incumbensas:
-a) survegliar la gestiun da la direcziun;
-b) decider davart l'orientaziun strategica;
-c) relaschar il reglament d'organisaziun;
-d) 1)approvar il budget;
-e) deliberar il rapport annual ed il quint annual per mauns da la regenza;
-f) eleger la direcziun.
-Art. 10
-La direcziun è responsabla per la gestiun operativa.
-
-2. incumbensas
-
-Direcziun
-
-Art. 11
-1
-Il post da revisiun controllescha la contabilitad tenor ils princips Post da revisiun
-generalmain renconuschids e fa in rapport per mauns da la regenza e da la
-cumissiun administrativa.
-2
-El vegn elegì da la regenza.
-Art. 12 2)
-Las relaziuns da lavur èn da natira da dretg public e sa drizzan tenor la Persunal
-lescha davart la relaziun da lavur da las collavuraturas e dals collavuraturs 1. en general
-dal chantun Grischun (lescha dal persunal, LP) 3).
-Art.
-12a 4)
-1
-Tar la cumissiun administrativa po vegnir fatg recurs administrativ 2. contestabladad
-da decisiuns concunter:
-cernent il dretg da
-a) decisiuns concernent il dretg da persunal ch'èn vegnidas prendidas persunal
-dal presidi da la cumissiun administrativa e da la direcziun;
-b) decisiuns concernent il dretg da persunal, cunter las qualas igl è
-admissibel da recurrer tar la dretgira administrativa.
-2
-Cunter decisiuns concernent il dretg da persunal ch'èn vegnidas
-prendidas da la presidenta u dal president da la direcziun, cunter las qualas
-1) versiun
-
-tenor l'agiunta da la lescha da finanzas dal chantun Grischun,
-DG 710.100; entrà en vigur il 1. da december 2012
-2) versiun tenor l'art. 71 cifra 1 da la lescha dal persunal, DG 170.400; entrada en
-vigur il 1. da schaner 2007
-3) DG 170.400
-4) integraziun tenor l'art. 71 cifra 1 da la lescha dal persunal, DG 170.400; entrada
-en vigur il 1. da schaner 2007
-1-12-2012
-
-3
-
-500.900
-
-Lescha davart l'organisaziun da la psichiatria
-in recurs tar la cumissiun administrativa è exclus, po vegnir fatg recurs tar
-il presidi da la cumissiun administrativa.
-3
-Decisiuns concernent il dretg da persunal ch'èn vegnidas prendidas da las
-ulteriuras collavuraturas e dals ulteriurs collavuraturs, cunter las qualas in
-recurs tar la cumissiun administrativa è exclus, pon vegnir contestadas en
-emprima instanza tar la presidenta u tar il president da la direcziun ed en
-segunda instanza tar il presidi da la cumissiun administrativa.
-
-III.
-Regenza
-
-Cussegl grond
-
-Art. 13
-1
-La regenza surveglia ils servetschs psichiatrics dal Grischun tras il
-departament.
-2
-Ella approvescha il rapport annual ed il quint annual.
-Art. 14
-1
-Il rapport annual ed il quint annual ston vegnir suttamess al cussegl
-grond per prender enconuschientscha.
-
-IV.
-Meds
-
-Contribuziuns
-chantunalas
-
-4
-
 Surveglianza
-
-Finanziaziun
-
-Art. 15
 1
-Ils meds finanzials ch'èn necessaris per ademplir las incumbensas
-vegnan procurads oravant tut tras:
-a) indemnisaziuns per prestaziuns da servetsch;
-b) contribuziuns dal chantun tenor la legislaziun davart l'assicuranza da
-malsauns, davart la tgira da malsauns e davart persunas impedidas;
-c) contribuziuns da la confederaziun;
-d) contribuziuns dal chantun en sia funcziun sco purtader dals
-servetschs psichiatrics dal Grischun;
-e) emprests e credits;
-f) retgavs or da la facultad;
-g) contribuziuns e donaziuns da terzas persunas.
+En spezial è la regenza cumpetenta per:
+a)
+la tscherna da las commembras e dals commembers dal cussegl
+d'administraziun e la designaziun dal presidi e dal vicepresidi;
+b)
+l'elecziun dal post da revisiun;
+c)
+l'approvaziun dal rapport annual e dal quint annual;
+d)
+l'indemnisaziun dal cussegl d'administraziun.
+
 2
-Las immobiglias ch'èn necessarias per ademplir las incumbensas vegnan
-messas a disposiziun dal chantun cunter locaziun.
-Art. 16
-1
-Il chantun paja als servetschs psichiatrics dal Grischun contribuziuns en
-il rom dals credits approvads. Las contribuziuns ordinarias e talas per ils
-custs restants dal quint da manaschi pli extendì po el er conceder sco
-pauschalas orientadas a la prestaziun.
-
-1-12-2012
-
-Lescha davart l'organisaziun da la psichiatria
 
 500.900
-
 2
-La regenza relascha instrucziuns, spezialmain areguard la procedura da
-preventiv, areguard l'emprest da chapital ester, areguard la prestaziun da
-pajaments anticipads ed areguard l'utilisaziun d'eventuals surplis dal
-retgav.
 
-V.
+Il rapport annual ed il quint annual ston vegnir suttamess al cussegl grond per
+laschar prender enconuschientscha.
+Art. 8
+Organs
+1
+Ils organs dals servetschs psichiatrics dal Grischun èn:
+a)
+il cussegl d'administraziun;
+b)
+la direcziun;
+c)
+il post da revisiun.
+Art. 9
+Cussegl d'administraziun
+1
+Il cussegl d'administraziun sa cumpona da 5 fin 7 commembras e commembers.
+2
+El s'occupa spezialmain da las suandantas fatschentas:
+a)
+direcziun strategica dals servetschs psichiatrics dal Grischun;
+b)
+tscherna e relaschada sco er fixaziun da l'indemnisaziun da la direcziun e da
+las manadras e dals manaders da las unitads da l'interpresa;
+c)
+surveglianza da la direcziun;
+d)
+approvaziun dal preventiv e deliberaziun dal rapport annual e dal quint annual
+per mauns da la regenza;
+e)
+relasch da disposiziuns cumplementaras tar la lescha dal persunal;
+f)
+relasch da disposiziuns davart l'organisaziun e davart la gestiun dals
+servetschs psichiatrics dal Grischun;
+g)
+relasch da disposiziuns cumplementaras tar l'ordinaziun tar la lescha davart ils
+servetschs psichiatrics dal Grischun.
+Art. 10
+Direcziun
+1
+La gestiun operativa dals servetschs psichiatrics dal Grischun e sia
+represchentaziun envers terzas persunas è chaussa da la direcziun.
+2
+Ella è responsabla per tut las fatschentas che n'èn betg vegnidas surdadas ad in
+auter organ.
+Art. 11
+Post da revisiun
+1
+Il post da revisiun controllescha, sche la contabilitad ed il quint annual
+correspundan a las pretensiuns legalas, e suttametta in rapport al cussegl
+d'administraziun ed a la regenza.
 
-Relaziuns giuridicas
+3
 
+500.900
+3. Decisiuns concernent il dretg da persunal
+Art. 12
+Contestabladad
+1
+Cunter decisiuns concernent il dretg da persunal che vegnan prendidas da las
+manadras e dals manaders d'unitads d'interpresa poi vegnir fatg recurs administrativ
+tar la direcziun.
+2
+Cunter decisiuns concernent il dretg da persunal che vegnan prendidas da la
+direcziun envers las manadras ed ils manaders d'unitads d'interpresa pon quellas e
+quels far recurs tar il cussegl d'administraziun.
+3
+Igl è mo admess da recurrer tar il cussegl d'administraziun cunter decisiuns da la
+direcziun concernent il dretg da persunal, sch'il recurs tar la dretgira administrativa è
+exclus.
+
+4. Finanziaziun
+Art. 13
+Meds finanzials
+1
+Ils meds finanzials ch'èn necessaris per ademplir las incumbensas vegnan
+procurads oravant tut tras:
+a)
+indemnisaziuns per prestaziuns da servetsch;
+b)
+contribuziuns da las assicuranzas da malsauns e dals chantuns tenor la
+legislaziun davart l'assicuranza da malsauns e davart la tgira da persunas
+malsaunas;
+c)
+contribuziuns dals chantuns e participaziun da las persunas assistidas als custs
+tenor la legislaziun davart l'integraziun da persunas cun impediments;
+d)
+contribuziuns dal chantun en sia funcziun sco purtader dals servetschs
+psichiatrics dal Grischun;
+e)
+il chapital da dotaziun;
+f)
+reservas;
+g)
+l'emprest da daners e da credits;
+h)
+retgavs or da la facultad;
+i)
+contribuziuns e donaziuns da terzas persunas.
+2
+Las contribuziuns tenor l'alinea 1 litera d vegnan calculadas en spezial sin basa dals
+custs da l'utilisaziun dals implants che n'èn eventualmain betg cuvrids tras las
+indemnisaziuns concludidas u fixadas per prestaziuns staziunaras ed ambulantas
+tenor la legislaziun davart l'assicuranza da malsauns.
+Art. 14
+Chapital da dotaziun
+1
+Il chantun dat als servetschs psichiatrics dal Grischun in chapital da dotaziun da
+maximalmain 10 milliuns francs.
+
+4
+
+500.900
+2
+
+Sin dumonda dals servetschs psichiatrics dal Grischun fixescha la regenza l'autezza
+dal chapital da dotaziun ch'è necessari per ina gestiun economica dals servetschs.
+Sch'il chapital da dotaziun vegn reducì, sto vegnir pajà sin l'import da restituziun in
+supplement che vegn calculà sin basa da l'agen chapital.
+3
+Il chapital da dotaziun sto vegnir tschainsì confurm al martgà.
+Art. 15
+Reservas
+1
+Ils gudogns annuals ston vegnir attribuids a las reservas per cuvrir perditas futuras
+e duvrads – confurm a l'intent – per il sectur commerzial, en il qual els èn resultads.
+
+5. Relaziuns giuridicas
+Art. 16
+Dretg applitgabel
+1
+Las relaziuns giuridicas tranter ils servetschs psichiatrics dal Grischun e las
+persunas che fan diever da quels sa drizzan tenor las disposiziuns dal dretg privat.
+
+6. Disposiziuns finalas
 Art. 17
+Dretg da construcziun
 1
-Las relaziuns giuridicas tranter ils servetschs psichiatrics dal Grischun e Relaziuns
-las persunas che fan diever da quels sa drizzan tenor las disposiziuns dal giuridicas
-dretg privat.
+Il chantun conceda als servetschs psichiatrics dal Grischun in dretg da construcziun
+independent e permanent per ils bains immobigliars da las clinicas psichiatricas
+Waldhaus e Beverin, dals centers da dimora Montalin e Giuvaulta sco er dals lieus
+da lavur e d'occupaziun Cuira e Giuvaulta ch'èn necessaris per ademplir
+l'incumbensa ch'els han survegnì. Il dretg da construcziun vegn concedì per ina
+durada da 50 onns. El po vegnir prolungà da las partidas contrahentas. Il dretg da
+construcziun na vegn betg tschainsì.
 2
-La responsabladad dals servetschs psichiatrics dal Grischun sa drizza
-tenor la lescha davart la responsabladad da las autoritads, dals
-funcziunaris e da las corporaziuns da dretg public. La responsabladad
-vegn dentant extendida sin negligientscha leva.
-
-VI.
-
-Disposiziuns finalas
-
+El surdat als servetschs psichiatrics tut ils edifizis e stabiliments sin ils bains
+immobigliars tenor l'alinea 1 en furma d'in apport en natiralias senza indemnisaziun
+sco proprietad cundiziunada.
+3
+Cun in contract cun ils servetschs psichiatrics dal Grischun regla la regenza las
+cundiziuns generalas dal dretg da construcziun e da l'utilisaziun sco er dal
+mantegniment dals edifizis e dals stabiliments e la participaziun dal chantun ad ina
+vendita eventuala dals edifizis e dals stabiliments.
 Art. 18
-La regenza relascha las disposiziuns executivas necessarias.
-
-Disposiziuns
-executivas
-
-Art. 19
-Per il termin da l'entrada en vigur da questa lescha prenda la regenza tut Installaziun
-las mesiras necessarias per transferir las clinicas psichiatricas chantunalas
-dal Waldhaus e da Beverin, da las chasas chantunalas da dimora, dals
-lavuratoris chantunals e dal bain puril dal Waldhaus en ils servetschs
-psichiatrics dal Grischun. Ella è autorisada da far tut ils acts giuridics che
-stattan en connex cun quai.
-Art. 20
-Cun l'entrada en vigur da questa lescha cuntanschan ils servetschs Persunalitad
-giuridica
-psichiatrics dal Grischun lur persunalitad giuridica.
-Art. 21
+Aboliziun dal dretg vertent
 1
-Cun l'entrada en vigur da questa lescha surpiglian ils servetschs Cuntinuaziun da
-activas e da
-psichiatrics dal Grischun las activas e las passivas da las clinicas las
-las passivas
-psichiatricas chantunalas dal Waldhaus e da Beverin, da las chasas
-chantunalas da dimora e dals lavuratoris chantunals per umans cun
-impediments psichics e dal bain puril dal Waldhaus cun excepziun da las
-immobiglias, e quai per la valur cudeschada.
-
-1-12-2012
+Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart l'organisaziun
+dals servetschs psichiatrics chantunals e da las chasas chantunalas da dimora per
+persunas cun impediments psichics dal chantun Grischun dals 10 da zercladur 2001.
 
 5
 
 500.900
-
-Lescha davart l'organisaziun da la psichiatria
-Sch'ils servetschs psichiatrics dal Grischun na mainan betg pli sezs
-tscherts secturs, turnan las activas e las passivas correspundentas puspè en
-il possess dal chantun.
-2
-
-Cuntinuaziun ed
-adattaziun da las
-relaziuns
-giuridicas
-
-Midada da
-relaschs
-
-Art. 22
+Art. 19
+Referendum, entrada en vigur
 1
-Ils servetschs psichiatrics dal Grischun cuntinueschan sco patrun cun las
-relaziuns da servetsch existentas. Questas relaziuns da servetsch ston
-vegnir stabilidas da nov tenor las novas cundiziuns entaifer 1 onn dapi
-l'entrada en vigur da questa lescha.
+Questa lescha è suttamessa al referendum facultativ 1).
 2
-Ils servetschs psichiatrics dal Grischun surpiglian las relaziuns da
-contract che pertutgan las clinicas psichiatricas chantunalas dal Waldhaus
-e da Beverin, las chasas chantunalas da dimora, ils lavuratoris chantunals
-ed il bain puril dal Waldhaus sco er ils dretgs e las obligaziuns che vegnan
-stabilids da quels envers terzas persunas.
-3
-Per las disposiziuns relaschadas avant l'entrada en vigur da questa lescha
-e per proceduras pendentas vegn applitgà il dretg vertent.
-Art. 23
-La lescha qua sutvart vegn midada sco suonda:
-Lescha per promover la tgira da malsauns e l'assistenza da
-persunas attempadas e da persunas che basegnan tgira (lescha
-per promover la tgira da malsauns) 1)
-Art. 2
-Il chantun mantegna las clinicas psichiatricas, las chasas da
-dimora ed ils lavuratoris per persunas cun impediments psichics
-sco er l'ospital da dunnas Fontana a Cuira. La gestiun da las
-clinicas psichiatricas, da las chasas da dimora e dals lavuratoris è
-delegada als servetschs psichiatrics dal Grischun ch'èn concepids
-sco institut autonom da dretg public.
-Art. 12 al. 2
-Als custs d'indriz renconuschids paja il chantun a tut ils ospitals
-ina contribuziun da 50 pertschient, a l'ospital regiunal cun
-incumbensas surregiunalas per indrizs surregiunals ina
-contribuziun dad 80 pertschient, a l'ospital central mo per indrizs
-dal center ina contribuziun da 90 pertschient ed als servetschs
-psichiatrics dal Grischun ina contribuziun da 100 pertschient.
-2
+La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
 
-1) DG 506.000
+1)
+2)
 
 6
 
-1-12-2012
-
-Lescha davart l'organisaziun da la psichiatria
+Il termin è scadì ils 30 da schaner 2013 senza ch'i saja vegnì fatg in referendum.
+messa en vigur retroactivamain cun CR dals 11 da favrer 2013 per il 1. da schaner 2013
 
 500.900
 
-Art. 18 al. 1 lit. c
-1
-Il chantun surpiglia las suandantas parts procentualas dal deficit
-dal quint da manaschi pli stretg:
-c) 100 pertschient per ils servetschs psichiatrics dal Grischun.
-Art. 45
-Il chantun surpiglia 100 pertschient dal deficit dal quint da
-manaschi pli stretg sco contribuziun da manaschi. Ils artitgels 16 e
-17 alinea 1 valan confurm al senn.
-Art. 24
-La lescha vegn messa en vigur 1) da la regenza suenter ch'ella è vegnida Entrada en vigur
-acceptada dal pievel.
+Tabella da las modificaziuns - tenor conclus
+Conclus
+23-10-2012
 
-1) messa en vigur cun CR dals 18 da zercladur 2001 per il 1. da schaner 2002
+Entrada en vigur
+01-01-2013
 
-1-12-2012
+Element
+relasch
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
 
 7
+
+500.900
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+
+8
+
+Conclus
+23-10-2012
+
+Entrada en vigur
+01-01-2013
+
+Modificaziun
+emprima versiun
+
+Publicaziun en la CUL
+-
