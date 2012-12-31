@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071"
 title: "Legge federale del 18 dicembre 1970 per la lotta contro le malattie trasmissibili dell'uomo (Legge sulle epidemie)"
 short: "LEp"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20080801-it-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1071_1071_1071/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-1071_1071_1071-20130101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dell’uomo
 818.101
 
 (Legge sulle epidemie)
-del 18 dicembre 1970 (Stato 1° agosto 2008)
+del 18 dicembre 1970 (Stato 1° gennaio 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 118 capoverso 2, 119, 120 e 123
@@ -46,20 +46,20 @@ RU 1974 1071
 RS 101
 2
 Nuovo testo giusta in n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
-in vigore dal 1° gen. 2004 (RS 814.91).
+in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 3
 FF 1970 I 269
 4
 RS 818.102
 5
-Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995 (RU 1997 1155 1176; FF 1993 II 1213).
+Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995 (RU 1997 1155; FF 1993 II 1213).
 Nuovo testo giusta in n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
-in vigore dal 1° gen. 2004 (RS 814.91).
+in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 6
 RS 814.91
 7
 Introdotto dal n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, in vigore dal
-1° gen. 2004 (RS 814.91).
+1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 
 1
 
@@ -90,16 +90,17 @@ II. Provvedimenti della Confederazione
 Art. 3
 Informazione
 
-1 L’Ufficio federale della sanità pubblica12 (detto qui di seguito «Ufficio federale»), fondandosi sulle dichiarazioni previste all’articolo 27,
-pubblica rilevamenti settimanali, mensili e annuali.
+1 L’Ufficio federale della sanità pubblica12 (UFSP), fondandosi sulle
+dichiarazioni previste all’articolo 27, pubblica rilevamenti settimanali,
+mensili e annuali.
 2 All’occorrenza, esso informa le autorità, il corpo medico e il pubblico
 
 mediante altre comunicazioni.
-3 L’Ufficio
+3 L’UFSP
 
-federale pubblica direttive concernenti la lotta contro le
-malattie trasmissibili e l’utilizzazione di agenti patogeni e le aggiorna
-secondo le nuove conoscenze scientifiche.13
+pubblica direttive concernenti la lotta contro le malattie
+trasmissibili e l’utilizzazione di agenti patogeni e le aggiorna secondo le
+nuove conoscenze scientifiche.13
 
 8
 9
@@ -112,20 +113,20 @@ secondo le nuove conoscenze scientifiche.13
 2
 
 Nuovo testo giusta il n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+(RU 1997 1155; FF 1993 II 1213).
 Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+(RU 1997 1155; FF 1993 II 1213).
 Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+(RU 1997 1155; FF 1993 II 1213).
 Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+(RU 1997 1155; FF 1993 II 1213).
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato). Di tale modifica è tenuto conto in tutto il presente testo.
+(non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+(RU 1997 1155; FF 1993 II 1213).
 
-Epidemie – LF
+Legge sulle epidemie
 
 818.101
 
@@ -142,8 +143,8 @@ Laboratorio
 1 Giusta le condizioni stabilite dal Consiglio federale e su proposta del
 
 Art. 5
-Cantone competente, l’Ufficio federale riconosce ufficialmente i laboratori che eseguono analisi microbiologiche o sierologiche per accertare
-la presenza di malattie trasmissibili.
+Cantone competente, l’UFSP riconosce ufficialmente i laboratori che
+eseguono analisi microbiologiche o sierologiche per accertare la presenza di malattie trasmissibili.
 1bis I laboratori che eseguono siffatte analisi su sangue, derivati del sangue o espianti in vista di una trasfusione, di un trapianto o di
 un’elaborazione, necessitano di un’autorizzazione dell’Istituto svizzero
 per gli agenti terapeutici.14
@@ -153,9 +154,7 @@ cedura per il rilascio dell’autorizzazione e definisce gli obblighi del
 titolare dell’autorizzazione.15
 2 L’Istituto svizzero per gli agenti terapeutici verifica periodicamente se
 
-sussistono i presupposti per l’autorizzazione e l’Ufficio federale della
-sanità pubblica, in collaborazione con i Cantoni, se il riconoscimento
-permane giustificato.16
+sussistono i presupposti per l’autorizzazione e l’UFSP, in collaborazione con i Cantoni, se il riconoscimento permane giustificato.16
 3 Esso può designare singoli laboratori come centri nazionali per com-
 
 piti particolari.
@@ -169,6 +168,7 @@ terapeutici
 
 16
 17
+
 18
 
 Il Consiglio federale provvede all’approvvigionamento sufficiente della
@@ -176,17 +176,20 @@ popolazione con gli agenti terapeutici più importanti per lottare contro
 le malattie trasmissibili, sempre che non lo possa garantire con i provvedimenti previsti nella legge dell’8 ottobre 198218 sull’approvvigionamento del Paese.
 
 Introdotto dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
-derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 dic. 2005
-[RU 1996 2296]. Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli
-agenti terapeutici, in vigore dal 1° gen. 2002 (RS 812.21).
+derivati e degli espianti (RU 1996 2296; FF 1995 II 821). Nuovo testo giusta il n. II 6
+dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in vigore dal 1° gen. 2002
+(RU 2001 2790; FF 1999 2959).
 Introdotto dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
-derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 dic. 2005
-[RU 1996 2296]. Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti
-terapeutici, in vigore dal 1° gen. 2002 (RS 812.21).
+derivati e degli espianti (RU 1996 2296; FF 1995 II 821). Nuovo testo giusta il n. II 6
+dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, in vigore dal 1° gen. 2002
+(RU 2001 2790; FF 1999 2959).
 Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
-in vigore dal 1° gen. 2002 (RS 812.21).
+in vigore dal 1° gen. 2002 (RU 2001 2790; FF 1999 2959).
 Nuovo testo giusta il n. I della LF del 6 ott. 2006 (Approvvigionamento della popolazione
 con agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135).
+Validità prorogata, dalla LF del 14 dic. 2012, sino all’entrata in vigore della legge del
+28 set. 2012 sulle epidemie (FF 2012 7201), ma non oltre il 31 dic. 2016 (RU 2012 7281;
+FF 2012 7927).
 RS 531
 
 3
@@ -261,7 +264,7 @@ cializzato.
 
 818.101
 
-Epidemie – LF
+Legge sulle epidemie
 
 Art. 13
 Analisi microbiologiche
@@ -302,8 +305,7 @@ sospetti);
 c.
 
 sono affette di una malattia trasmissibile (malati) o presentano
-sintomi tali da poter supporre che ne siano affette (malati
-sospetti).
+sintomi tali da poter supporre che ne siano affette (malati sospetti).
 
 Art. 16
 Isolamento
@@ -352,8 +354,8 @@ possono ordinare, in ogni momento, la visita medica di dette persone.
 Cantoni possono vietare alle persone, menzionate all’articolo 15
 capoverso 2, l’esercizio di determinate attività o professioni. Le persone
 colpite da siffatto divieto devono essere tenute ad annunciare immediatamente all’autorità competente ogni cambiamento d’occupazione o di
-domicilio. I Cantoni comunicano all’Ufficio federale il trasferimento
-domiciliare di dette persone fuori dal territorio cantonale.
+domicilio. I Cantoni comunicano all’UFSP il trasferimento domiciliare
+di dette persone fuori dal territorio cantonale.
 Art. 20
 
 Assunzione
@@ -384,8 +386,7 @@ chiudere scuole o altri stabilimenti pubblici e aziende private;
 
 c.
 
-vietare l’accesso a determinati edifici e l’uscita dagli stessi,
-come anche il bagno in determinati posti.
+vietare l’accesso a determinati edifici e l’uscita dagli stessi, come anche il bagno in determinati posti.
 
 3 Non è permessa l’interdizione di località intere o regioni.
 
@@ -401,12 +402,13 @@ Vaccinazioni
 Art. 23
 le malattie trasmissibili che presentano un pericolo considerevole per la
 popolazione. Il Consiglio federale designa tali malattie. I Cantoni sono
-liberi di offrire alla popolazione, d’intesa con l’Ufficio federale, la vaccinazione gratuita contro altre malattie.
+liberi di offrire alla popolazione, d’intesa con l’UFSP, la vaccinazione
+gratuita contro altre malattie.
 6
 
 818.101
 
-Epidemie – LF
+Legge sulle epidemie
 
 2 I Cantoni stabiliscono se le vaccinazioni debbano essere facoltative od
 
@@ -446,24 +448,23 @@ a.
 
 i medici, gli ospedali e altre istituzioni pubbliche o private del
 settore sanitario dichiarano alla competente autorità cantonale le
-malattie trasmissibili con le indicazioni necessarie per identificare le persone malate, contagiate o esposte. L’autorità cantonale trasmette la dichiarazione all’Ufficio federale della sanità
-pubblica;
+malattie trasmissibili con le indicazioni necessarie per identificare le persone malate, contagiate o esposte. L’autorità cantonale trasmette la dichiarazione all’UFSP;
 
 b.
 
 i laboratori dichiarano alla competente autorità cantonale e
-all’Ufficio federale della sanità pubblica tutti i risultati di analisi
-infeziologiche con le indicazioni necessarie per identificare le
-persone contagiate o malate.
+all’UFSP tutti i risultati di analisi infeziologiche con le indicazioni necessarie per identificare le persone contagiate o malate.
 
-2 L’Ufficio federale della sanità pubblica è autorizzato, nell’ambito del
+2 L’UFSP è autorizzato, nell’ambito del capoverso 1, a comunicare dati
 
-capoverso 1, a comunicare dati personali ai medici incaricati di curare
+personali ai medici incaricati di curare malattie trasmissibili, ai medici
+cantonali e ad altre autorità incaricate di svolgere compiti sanitari,
+nonché a istituzioni svizzere ed estere del settore sanitario.
 19
 
 Nuovo testo giusta il n. III 2 della LF del 24 mar. 2000 concernente l’istituzione e
 l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
-(RU 2000 1891 1913; FF 1999 7979).
+(RU 2000 1891; FF 1999 7979).
 
 7
 
@@ -471,9 +472,6 @@ l’adeguamento di basi legali per il trattamento di dati personali, in vigore d
 
 Lotta contro le malattie
 
-malattie trasmissibili, ai medici cantonali e ad altre autorità incaricate di
-svolgere compiti sanitari, nonché a istituzioni svizzere ed estere del
-settore sanitario.
 3 Prende i provvedimenti tecnici e organizzativi necessari per garantire
 
 la protezione e la sicurezza dei dati nel trattamento e in particolare nella
@@ -525,13 +523,13 @@ scientifiche o all’esperienza, sia esclusa una minaccia per la salute.
 8
 
 Nuovo testo giusta il n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+(RU 1997 1155; FF 1993 II 1213).
 Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+(RU 1997 1155; FF 1993 II 1213).
 
 818.101
 
-Epidemie – LF
+Legge sulle epidemie
 
 Art. 29b22
 Informazione
@@ -549,7 +547,7 @@ comunicare all’acquirente le indicazioni idonee a garantire che
 un’utilizzazione conforme alle prescrizioni non possa mettere in
 pericolo l’uomo.
 
-2 ...23
+2 …23
 
 Art. 29c24
 Misure di
@@ -602,13 +600,13 @@ d.
 prescrivere che gli agenti patogeni devono essere contrassegnati.
 
 Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+(RU 1997 1155; FF 1993 II 1213).
 Abrogato dal n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, con effetto dal
-1° gen. 2004 (RS 814.91).
+1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+(RU 1997 1155; FF 1993 II 1213).
 Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+(RU 1997 1155; FF 1993 II 1213).
 
 9
 
@@ -634,7 +632,7 @@ VI. Prestazioni finanziarie della Confederazione
 Art. 32
 Sussidi federali
 
-1 ...31
+1 …31
 2 La Confederazione accorda sussidi ai laboratori designati come centri
 
 nazionali (art. 5 cpv. 3) per le spese che devono sopportare nell’ambito
@@ -647,7 +645,6 @@ agenti terapeutici
 2 L’assunzione delle spese per gli agenti terapeutici in caso di distribu-
 
 zione alla popolazione si conforma alle condizioni previste:
-a.
 
 26
 
@@ -658,33 +655,37 @@ a.
 30
 31
 32
-33
 
 10
 
-nella legge federale del 18 marzo 199433 sull’assicurazione
-malattie;
-
-Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995 (RU 1997 1155 1176; FF 1993 II 1213).
+Introdotto dal n. 5 dell’all. alla LF del 21 dic. 1995 (RU 1997 1155; FF 1993 II 1213).
 Nuovo testo giusta in n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica,
-in vigore dal 1° gen. 2004 (RS 814.91).
+in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 RS 814.91
-Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
+Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, con effetto dal
+1° gen. 2002 (RU 2001 2790; FF 1999 2959).
 Introdotto dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
-derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 dic. 2005
-[RU 1996 2296]. Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti
-terapeutici (RS 812.21).
+derivati e degli espianti (RU 1996 2296; FF 1995 II 821). Abrogato dal n. II 6 dell’all. alla
+LF del 15 dic. 2000 sugli agenti terapeutici, con effetto dal 1° gen. 2002 (RU 2001 2790;
+FF 1999 2959).
 Abrogato dal n. II 3 dell’all. alla L del 15 dic. 2000 sui prodotti chimici, con effetto dal
-1° ago. 2005 (RS 813.1; RU 2005 2293).
+1° ago. 2005 (RU 2004 4763 2005 2293; FF 2000 590).
 Abrogato dal n. I 2 della LF del 5 ott. 1984 che abolisce i sussidi di poco conto in materia di
-sanità (RU 1985 1992; FF 1981 III 677).
+sanità, con effetto dal 1° gen. 1986 (RU 1985 1992; FF 1981 III 677).
 Introdotto dal n. I della LF del 6 ott. 2006 (Approvvigionamento della popolazione con
-agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135).
-RS 832.10
+agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135). Validità
+prorogata, dalla LF del 14 dic. 2012, sino all’entrata in vigore della legge del 28 set. 2012
+sulle epidemie (FF 2012 7201), ma non oltre il 31 dic. 2016 (RU 2012 7281; FF 2012
+7927).
 
 818.101
 
-Epidemie – LF
+Legge sulle epidemie
+
+a.
+
+nella legge federale del 18 marzo 199433 sull’assicurazione
+malattie;
 
 b.
 
@@ -731,11 +732,39 @@ Art. 32c37
 Copertura dei
 danni
 
+33
+34
+35
+36
+
+37
+
 1 La Confederazione può impegnarsi a coprire il danno che il fabbrican-
 
 te di un agente terapeutico secondo l’articolo 6 subisce in seguito a un
 impiego da essa raccomandato o disposto se, in circostanze straordinarie, l’approvvigionamento sufficiente della popolazione non può essere
 garantito altrimenti.
+
+RS 832.10
+RS 832.20
+RS 833.1
+Introdotto dal n. I della LF del 6 ott. 2006 (Approvvigionamento della popolazione con
+agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135). Validità
+prorogata, dalla LF del 14 dic. 2012, sino all’entrata in vigore della legge del 28 set. 2012
+sulle epidemie (FF 2012 7201), ma non oltre il 31 dic. 2016 (RU 2012 7281; FF 2012
+7927).
+Introdotto dal n. I della LF del 6 ott. 2006 (Approvvigionamento della popolazione con
+agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135). Validità
+prorogata, dalla LF del 14 dic. 2012, sino all’entrata in vigore della legge del 28 set. 2012
+sulle epidemie (FF 2012 7201), ma non oltre il 31 dic. 2016 (RU 2012 7281; FF 2012
+7927).
+
+11
+
+818.101
+
+Lotta contro le malattie
+
 2 L’entità e le modalità della copertura del danno sono stabilite in un
 
 accordo tra la Confederazione e il fabbricante.
@@ -744,28 +773,10 @@ Spese addossate
 alla
 Confederazione
 
-34
-35
-36
-37
-
 La Confederazione assume le spese relative alla visita, alla sorveglianza, all’isolamento, alla vaccinazione e alla cura dei viaggiatori nel
 traffico internazionale, qualora tali misure siano ordinate dai suoi organi.
 
-RS 832.20
-RS 833.1
-Introdotto dal n. I della LF del 6 ott. 2006 (Approvvigionamento della popolazione con
-agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135).
-Introdotto dal n. I della LF del 6 ott. 2006 (Approvvigionamento della popolazione con
-agenti terapeutici), in vigore sino al 31 dic. 2012 (RU 2006 4137; FF 2006 5135).
-
-11
-
-818.101
-
-Lotta contro le malattie
-
-VII. ...
+VII. …
 Art. 3438
 
 VIII. Disposizioni penali
@@ -776,6 +787,13 @@ Infrazioni
 
 svizzero39, è punito con una pena detentiva sino a tre anni o con una
 pena pecuniaria chiunque, intenzionalmente o per negligenza:40
+
+38
+39
+40
+
+12
+
 a.
 
 trasporta illegalmente cadaveri costituenti un pericolo di contagio (art. 8);
@@ -813,38 +831,19 @@ mette in commercio agenti patogeni senza comunicare all’acquirente le informaz
 utilizzandoli, non metta in pericolo l’ambiente o indirettamente
 l’uomo (art. 29b cpv. 1);
 
-i.41 ...
-k.42 ...
-l.
-38
-39
-40
-41
-42
-43
-44
-
-12
-
-... 43. 44
-
 Abrogato dal n. 95 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3746).
 RS 311.0
 Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Abrogata dal n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, con effetto dal
-1° gen. 2004 (RS 814.91).
-Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici (RS 812.21).
-Abrogata dal n. II 34 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-Nuovo testo giusta il n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155 1176; FF 1993 II 1213).
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 
-Epidemie – LF
+Legge sulle epidemie
 
 818.101
 
+i.41 …
+k.42 …
+l.43 …44
 2 È punito con la multa chiunque, intenzionalmente o per negligenza,45
 contravviene alle disposizioni degli articoli 5 capoversi 1bis e 1ter, 7
 capoverso 1, 10, 11, 21 capoversi 1 e 2, 23 capoverso 2, 24, 27, 28, 29 e
@@ -869,39 +868,8 @@ Modificazione
 della legge sulla
 tubercolosi
 
-La legge federale del 13 giugno 192847 per la lotta contro la tubercolosi
-(detta qui di seguito «legge sulla tubercolosi») è modificata come segue:
-Art. 2 a 5
-Abrogati
-Art. 8
-Abrogato
-Art. 13
-Abrogato
-Art. 14 cpv. 1 lett. a
-Abrogata
-Art. 16
-...
-Art. 17
-...
+…47
 
-45
-46
-47
-
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
-in vigore dal 1° gen. 2002 (RS 812.21).
-RS 818.102. Le modifiche qui appresso sono inserite nella L menzionata.
-
-13
-
-818.101
-
-Lotta contro le malattie
-
-Art. 20
-Abrogato
 Art. 38
 Disposizioni
 d’esecuzione
@@ -911,7 +879,39 @@ d’esecuzione
 dopo aver sentito i Cantoni e le cerchie specializzate competenti.
 2 I Cantoni emanano le disposizioni d’esecuzione per il loro territorio:
 
-...48
+…48
+41
+42
+43
+44
+45
+46
+47
+48
+
+Abrogata dal n. 7 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica, con effetto dal
+1° gen. 2004 (RU 2003 4803; FF 2000 2145).
+Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici, con effetto dal
+1° gen. 2002 (RU 2001 2790; FF 1999 2959).
+Abrogata dal n. II 34 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+Nuovo testo giusta il n. 5 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
+(RU 1997 1155; FF 1993 II 1213).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+Nuovo testo giusta il n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti terapeutici,
+in vigore dal 1° gen. 2002 (RU 2001 2790; FF 1999 2959).
+La mod. può essere consultata alla RU 1974 1071.
+Per. 2 abrogato dal n. II 405 della LF del 15 dic. 1989 concernente l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
+(RU 1991 362; FF 1988 II 1149).
+
+13
+
+818.101
+
+Lotta contro le malattie
+
 Art. 38a49
 Art. 39
 Entrata in vigore, 1 Il Consiglio federale stabilisce la data dell’entrata in vigore della preabrogazione del
@@ -923,7 +923,6 @@ trarie alla presente legge e segnatamente la legge federale del 2 luglio
 188650 sulle misure da prendersi contro le epidemie di pericolo generale.
 Data dell’entrata in vigore: 1° luglio 197451
 
-48
 49
 
 50
@@ -931,11 +930,9 @@ Data dell’entrata in vigore: 1° luglio 197451
 
 14
 
-Per. 2 abrogato dal n. II 405 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione (RU 1991 362; FF 1988 II 1149).
 Introdotto dall’all. al DF del 22 mar. 1996 concernente il controllo del sangue, dei suoi
-derivati e degli espianti, in vigore dal 1° ago. 1996 e al massimo fino al 31 dic. 2005
-[RU 1996 2296]. Abrogato dal n. II 6 dell’all. alla LF del 15 dic. 2000 sugli agenti
-terapeutici (RS 812.21).
+derivati e degli espianti (RU 1996 2296; FF 1995 II 821). Abrogato dal n. II 6 dell’all. alla
+LF del 15 dic. 2000 sugli agenti terapeutici, con effetto dal 1° gen. 2002 (RU 2001 2790;
+FF 1999 2959).
 [CS 4 349; RU 1959 953 art. 11 lett. a]
-Cpv. 2 del DCF del 17 giu. 1974 (RU 1974 1081).
+Cpv. 2 del DCF del 17 giu. 1974
