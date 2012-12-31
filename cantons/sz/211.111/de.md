@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "211.111"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/83047/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/83050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16817"
 format: "pdf"
 ---
@@ -17,11 +17,10 @@ Kantonale Zivilstandsverordnung
 (Vom 12. November 2003)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf Art. 49 und 103 des Schweizerischen Zivilgesetzbuches (ZGB),2
-Art. 52 Abs. 2 Schlusstitel des Schweizerischen Zivilgesetzbuches (SchlT ZGB),3
-in Ausführung der eidgenössischen Zivilstandsverordnung (ZStV)4 sowie gestützt
-auf § 17 des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch
-(EGzZGB),5
+gestützt auf Art. 49 und 103 des Schweizerischen Zivilgesetzbuches (ZGB), 2
+Art. 52 Abs. 2 Schlusstitel des Schweizerischen Zivilgesetzbuches (SchlT ZGB), 3
+in Ausführung der eidgenössischen Zivilstandsverordnung (ZStV) 4 sowie gestützt
+auf § 17 des Einführungsgesetzes zum schweizerischen Zivilgesetzbuch (EGzZGB), 5
 
 beschliesst:
 
@@ -35,8 +34,8 @@ in zwei Zivilstandskreise zusammengefasst.
 2
 Die beiden Kreise umfassen das Gebiet folgender Gemeinden:
 a) Zivilstandskreis Innerschwyz:
-Alpthal, Arth, Gersau, Illgau, Ingenbohl, Küssnacht, Lauerz, Morschach, Muotathal, Oberiberg, Riemenstalden, Rothenthurm, Sattel, Schwyz, Steinen,
-Steinerberg, Unteriberg,
+Alpthal, Arth, Gersau, Illgau, Ingenbohl, Küssnacht, Lauerz, Morschach,
+Muotathal, Oberiberg, Riemenstalden, Rothenthurm, Sattel, Schwyz, Steinen, Steinerberg, Unteriberg,
 mit Dienstleistungszentrum (Zivilstandsamt) Schwyz;
 b) Zivilstandskreis Ausserschwyz
 Altendorf, Einsiedeln, Feusisberg, Freienbach, Galgenen, Innerthal, Lachen,
@@ -66,9 +65,10 @@ Das Dienstleistungszentrum stellt für das Zivilstandsamt mindestens eine
 Zivilstandsbeamtin oder einen Zivilstandsbeamten sowie eine Stellvertreterin
 oder einen Stellvertreter an und teilt dies dem Zivilstandsinspektorat umgehend
 mit.
+
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 1
 
@@ -109,13 +109,13 @@ Das Dienstleistungszentrum sorgt für die sichere Aufbewahrung der Zivilstandsre
 
 Drittkosten
 
-1
 Die Zivilstandskreise haben anteilsmässig die Kosten zu decken, welche Bund
 und Kanton für die elektronische Führung des Personenstandsregisters (Infostar)
 aufzuwenden haben.
 2
 Die Kosten werden den Dienstleistungszentren in Rechnung gestellt, die damit
 nach Massgabe des Zusammenarbeitsvertrags die Gemeinden ihres Zivilstandskreises belasten.
+1
 
 III. Weitere Bestimmungen
 §7
@@ -126,11 +126,11 @@ Amtssprache ist deutsch.
 2
 
 211.111
-§8
+§89
 
 Findelkind
 
-Wer ein Kind unbekannter Abstammung findet, hat sofort die Vormundschaftsbehörde des Fundortes zu benachrichtigen.
+Wer ein Kind unbestimmter Abstammung findet, hat sofort die Kindesschutzbehörde des Fundortes zu benachrichtigen.
 §9
 
 Anzeige von Todesfällen
@@ -144,19 +144,19 @@ und die hinterlegten Dokumente sind der Meldung beizulegen.
 1
 2
 
-§ 10 9
+§ 10 10
 
 Zivilstandsereignisse mit Auslandbezug
 
 Ist eine ausländische Person von einem in der Schweiz zu beurkundenden Zivilstandsereignis betroffen, deren Daten im Infostar nicht abrufbar sind, oder ist
 auf die Namensführung ausländisches Recht anwendbar, kann das Zivilstandsamt die Akten dem Zivilstandsinspektorat zur Prüfung unterbreiten.
-§ 11 10
+§ 11 11
 
 Inländische Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen
 
 Im Kanton ergangene Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen oder entsprechende Mitteilungen sind dem zuständigen Zivilstandsamt zur
 weiteren Veranlassung zuzustellen.
-§ 12 11
+§ 12 12
 
 Ausländische Entscheidungen oder Urkunden
 
@@ -171,12 +171,12 @@ IV. Verfahrens- und Strafbestimmungen
 Verfahren und Rechtsschutz
 
 Das Verfahren richtet sich, soweit das Bundesrecht nicht ausdrücklich etwas
-anderes regelt, nach der Verordnung über die Verwaltungsrechtspflege.12
+anderes regelt, nach der Verordnung über die Verwaltungsrechtspflege. 13
 2
 Der Regierungsrat beurteilt Beschwerden gegen Amtshandlungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie des Zivilstandsinspektorates.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 3
 
@@ -185,21 +185,21 @@ SRSZ 1.2.2011
 
 Weisungen
 
-1
 Das Zivilstandsinspektorat kann Weisungen erlassen, soweit das Bundesrecht
 und das kantonale Recht keine abschliessende Regelung vorsehen.
 2
 Diese sind für die Zivilstandsämter verbindlich.
+1
 
-§ 15 13
+§ 15 14
 
 Strafverfahren
 
-Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung14 richtet sich nach den Vorschriften über die
+Die Strafverfolgung von Widerhandlungen gegen Bestimmungen der eidgenössischen Zivilstandsverordnung 15 richtet sich nach den Vorschriften über die
 Schweizerische Strafprozessordnung.
 
 V. Übergangs- und Schlussbestimmungen
-§ 16 15
+§ 16 16
 
 Rückerfassung Infostar
 
@@ -209,20 +209,19 @@ Familienregisters im Infostar zu erfassen.
 
 Aufhebung und Änderung von Erlassen
 
-Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverordnung vom 15. Dezember 198716 aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die kantonale Zivilstandsverordnung vom 15. Dezember 1987 17 aufgehoben.
 2
 Die nachstehenden Erlasse werden wie folgt geändert:
 1
 
 a) Verordnung über die Ausstellung von Ausweisschriften vom 2. November
-1959:17
+1959: 18
 
 § 1 Abs. 1
-Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsbeamten ausgestellt und unterzeichnet.
 1
-
+Der Heimatschein wird von dem für die Heimatgemeinde zuständigen Zivilstandsbeamten ausgestellt und unterzeichnet.
 b) Verordnung über das Bestattungs- und Friedhofwesen vom 16. Januar
-1990:18
+1990: 19
 
 § 21 Abs. 2
 2
@@ -232,19 +231,19 @@ und setzt eine ärztliche Todesbescheinigung voraus.
 
 Veröffentlichung und Inkrafttreten
 
-1
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach ihrem Inkrafttreten
 in die Gesetzsammlung aufgenommen.
 2
-Sie tritt unter Vorbehalt der Genehmigung durch den Bund19 am 1. Januar
-200420 in Kraft.
+Sie tritt unter Vorbehalt der Genehmigung durch den Bund 20 am 1. Januar
+2004 21 in Kraft.
+1
 
 4
 
 211.111
 1
-GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21111a), vom 23. März 2010 (GS 22-106) und vom 7. Dezember 2010 (Anpassung StPO und JV,
-GS 22-131j).
+GS 20-434 mit Änderungen vom 19. Dezember 2006 (Umsetzung Partnerschaftsgesetz, GS 21111a), vom 23. März 2010 (GS 22-106), vom 7. Dezember 2010 (Anpassung StPO und JV, GS
+22-131j) und vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63f).
 2
 SR 210.
 3
@@ -260,33 +259,36 @@ Abs. 1 in der Fassung vom 23. März 2010.
 8
 Abs. 2 und 3 (neu) in der Fassung vom 23. März 2010.
 9
-Fassung vom 23. März 2010.
+Fassung vom 18. Dezember 2012.
 10
 Fassung vom 23. März 2010.
 11
 Fassung vom 23. März 2010.
 12
-SRSZ 234.110.
-13
-Fassung vom 7. Dezember 2010.
-14
-SR 211.112.2.
-15
 Fassung vom 23. März 2010.
+13
+SRSZ 234.110.
+14
+Fassung vom 7. Dezember 2010.
+15
+SR 211.112.2.
 16
-GS 17-725.
+Fassung vom 23. März 2010.
 17
-SRSZ 113.111.
+GS 17-725.
 18
-SRSZ 575.111.
+SRSZ 113.111.
 19
+SRSZ 575.111.
+20
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 8. Dezember 2003 und
 Änderung vom 23. März 2010 am 17. Mai 2010.
-20
+21
 Abl 2003 1838; Änderungen vom 19. Dezember 2006 sind am 1. Januar 2007 (Abl 2007
-51), vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267) und vom 7. Dezember 2010 am
-1. Januar 2011 (Abl 2010 2714) in Kraft getreten.
+51), vom 23. März 2010 am 1. Januar 2010 (Abl 2010 1267), vom 7. Dezember 2010 am 1.
+Januar 2011 (Abl 2010 2714) und vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012
+2958) in Kraft getreten.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2013
 
 5
