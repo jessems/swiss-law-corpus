@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2012-05-02"
-source: "https://www.lexfind.ch/tolv/178728/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/178729/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -121,15 +121,8 @@ changements d'état civil et d'adresse.
 2 L’engagement ou le départ de tout professionnel de la santé doit être annoncé par écrit et sans délai par son employeur à l’autorité compétente.
 3 Pour les cas de remplacement prévus à l’article 92 de la loi, la direction générale de la santé peut établir les directives nécessaires.
 
-Chapitre III Relations entre patients et professionnels de la santé
-Art. 12 Proches
-1 Sont réputés proches, au sens de la loi :
-a) le conjoint, le partenaire ayant conclu un partenariat de droit fédéral ou de droit cantonal ainsi que la personne menant une vie de couple avec le patient;
-b) les enfants, les parents, les frères et soeurs;
-c) les grands-parents et les petits-enfants;(2)
-d) les autres personnes qui ont un lien étroit avec le patient.
-2 S'agissant des mesures de contrainte au sens des articles 50 et 51 de la loi, sont à considérer également comme des proches, les personnes qui connaissent bien, de par leur
-fonction ou de par leur activité professionnelle, le patient de sorte qu'ils ont établi avec celui-ci une relation de confiance.
+Chapitre III(9)
+Art. 12(9)
 
 Chapitre IV Réclame et règles publicitaires
 Art. 13 Définition
@@ -181,13 +174,13 @@ registre de sa profession.
 Chapitre III Pharmaciens
 Art. 22(4) Titre
 Toute personne qui veut exercer la profession de pharmacien à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme fédéral de pharmacien
-
 ou d'un diplôme reconnu en vertu du droit fédéral.
 Art. 23 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, seuls les pharmaciens inscrits ont le droit d’honorer des ordonnances pour des médicaments. Ils ont, de plus, le droit :
 a) de préparer et de remettre les médicaments au public;
 b) d’effectuer les analyses médicales ordinaires dans les conditions prévues par le droit fédéral;
 c) de donner, en cas d’urgence, les soins immédiatement nécessaires.
+
 2 Les pharmaciens inscrits n’ont notamment pas le droit de poser un diagnostic ou d’entreprendre un traitement médical.
 Art. 24 Devoirs
 1 Le pharmacien doit user de son autorité pour inciter le patient à prendre toute mesure propre à la sauvegarde de sa santé. Il l’engage notamment à consulter un médecin lorsqu’il a
@@ -263,12 +256,12 @@ administratives.(4)
 
 Chapitre IIA(4) Assistants-médecins
 Art. 29A(5) Titre
-
 1 L'exercice de la profession d'assistant-médecin est réservé aux personnes en possession du master en médecine ou d'un titre jugé équivalent.
 2 Une commission désignée par la direction générale de la santé définit les titres et formations jugés équivalents au master en médecine. Elle émet des préavis non contraignants à
 l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.
 3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
 Art. 29B(4) Droits
+
 1 La profession d'assistant-médecin ne peut être exercée qu’à titre dépendant, sous la responsabilité d'un médecin inscrit au sens de l’article 18, alinéa 1, et dans des établissements
 de formation reconnus.
 2 Dans les limites de leurs compétences, les assistants-médecins sont soumis à toutes les obligations que la loi et le présent règlement imposent aux médecins.
@@ -347,6 +340,7 @@ Chapitre IX Diététiciens
 Art. 43 Titre
 L’exercice de la profession de diététicien est réservé aux titulaires des diplômes de diététicien délivrés par une école suisse ou étrangère, reconnus par l’autorité fédérale compétente.
 Art. 44 Droits
+
 1 Les diététiciens inscrits ont le droit de prendre en charge d’un point de vue nutritionnel des individus ou des groupes et de contribuer ainsi à la prévention des maladies, à
 l’amélioration de l’état de santé et à l’éducation à la santé.
 2 En cas de prescription médicale, les diététiciens déterminent par leurs propres évaluations les méthodes et moyens de traitement.
@@ -423,12 +417,12 @@ Art. 58 Droits
 a) d’examiner, d’évaluer et de traiter des patients atteints dans leurs capacités de communication, souffrant de troubles du langage oral et/ou écrit ainsi que des troubles de la
 sphère ORL;
 b) de prévenir ou atténuer les conséquences handicapantes de ces troubles, tant sur le plan personnel et social que scolaire et professionnel.
-
 2 Dans l’exécution des traitements prescrits par les médecins traitants, les logopédistes se conforment aux directives et prescriptions de ces derniers.
 Art. 59(4) Lieu de pratique
 Les logopédistes inscrits ont le droit de pratiquer leur profession à titre indépendant, ou dans le cabinet d’un médecin, ou dans une institution de santé au sens de l’article 100 de la loi.
 
 Chapitre XV(8) Opticiens et optométristes
+
 Art. 60 Titre
 1 L'exercice de la profession d'opticien est réservé :
 a) pour les opticiens du groupe a, aux titulaires du diplôme fédéral d'opticien ou d'un titre étranger reconnu par l'autorité fédérale;
@@ -507,7 +501,6 @@ compétente et qui ont suivi une formation postgraduée reconnue en psychologie 
 2 Une commission, désignée par la direction générale de la santé, définit les titres et formations jugés équivalents, ainsi que les formations postgraduées exigées pour les
 spécialisations visées à l'alinéa 1. Cette commission émet des préavis non contraignants à l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.(5)
 3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (5)
-
 Art. 72 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, les psychologues inscrits ont le droit :
 a) de mener des actions de prévention;
@@ -515,6 +508,7 @@ b) de procéder à des évaluations à l’aide de tests psychologiques;
 c) de traiter les états de souffrance et les troubles psychiques par des méthodes psychologiques.
 2 Les psychologues inscrits n’ont pas le droit :
 a) de formuler un diagnostic médical;
+
 b) de prescrire, d’administrer ou de remettre des médicaments.
 Art. 73 Psychologues spécialisés en psychothérapie
 1 Les psychologues titulaires d'une licence en psychologie d'une université suisse ou d'un titre jugé équivalent et en possession d'un diplôme en psychologie sont autorisés à exercer à
@@ -597,13 +591,14 @@ Chapitre XXIII Techniciens en radiologie médicale
 Art. 82 Titre
 L’exercice de la profession de technicien en radiologie médicale est réservé aux titulaires des diplômes de technicien en radiologie médicale délivrés par une école suisse ou étrangère,
 reconnus par l’autorité fédérale compétente.
-
 Art. 83 Droits
 1 La profession de technicien en radiologie médicale ne peut être exercée qu'à titre dépendant sous la responsabilité d’un médecin inscrit. (4)
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur diplôme, les techniciens en radiologie médicale inscrits ont le
 droit :
 a) de documenter et de procurer aux médecins les informations nécessaires pour établir un diagnostic (images, acquisition de données anatomophysiologiques diverses);
-b) de réaliser de manière autonome ou en collaboration avec le médecin, les examens et les traitements en radiologie médicale (radiodiagnostic, médecine nucléaire, radiooncologie);
+b) de réaliser de manière autonome ou en collaboration avec le médecin, les examens et les traitements en radiologie médicale (radiodiagnostic, médecine nucléaire, radio-
+
+oncologie);
 c) de participer à la prise en charge efficace du patient, en s’adaptant aux diverses situations (urgences, milieu stérile, pédiatrie, radioprotection, etc.) afin de réaliser les examens
 et les traitements dans les meilleures conditions possibles.
 
@@ -669,6 +664,7 @@ a. : 3/1e, 4/3, 7, 42, chap. XXV du titre III, 85A, 85B, 85C, 85D, 89
 7. n.t. : 31
 8. n.t. : 1/b, 2/1a, chap. XV du titre III, 61, 62;
 n. : 60/2
+9. a. : chap. III du titre I, 12
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
@@ -679,3 +675,4 @@ n. : 60/2
 18.05.2010 18.05.2010
 12.10.2011 20.10.2011
 25.04.2012 02.05.2012
+12.12.2012 01.01.2013
