@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Bundesgesetz vom 17. Juni 2011 über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG)"
 short: "SpoFöG"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20121001-de-pdf-a.pdf"
+version: "2013-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-460-20130101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 415.0
 
 (Sportförderungsgesetz, SpoFöG)
-vom 17. Juni 2011 (Stand am 1. Oktober 2012)
+vom 17. Juni 2011 (Stand am 1. Januar 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 68 der Bundesverfassung1,
@@ -49,8 +49,7 @@ Schaffung geeigneter Rahmenbedingungen zur Förderung des leistungsorientierten 
 d.
 
 Förderung von Verhaltensweisen, mit denen die positiven Werte des Sports
-in der Gesellschaft verankert und unerwünschte Begleiterscheinungen
-bekämpft werden;
+in der Gesellschaft verankert und unerwünschte Begleiterscheinungen bekämpft werden;
 
 e.
 
@@ -525,8 +524,7 @@ Persönlichkeitsprofile, zum Zweck der Dopingbekämpfung mit anerkannten auslän
 solcher Datenaustausch notwendig ist:
 a.
 
-zur Bearbeitung von medizinischen Anträgen und zur Ausstellung von
-medizinischen Bewilligungen für eine Sportlerin oder einen Sportler;
+zur Bearbeitung von medizinischen Anträgen und zur Ausstellung von medizinischen Bewilligungen für eine Sportlerin oder einen Sportler;
 
 b.
 
@@ -676,8 +674,8 @@ Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 a.
 
-legt die «Jugend und Sport»-Sportarten, die einzelnen Zielgruppen von
-«Jugend und Sport» sowie die Kriterien für die Unterstützung der Zielgruppen fest;
+legt die «Jugend und Sport»-Sportarten, die einzelnen Zielgruppen von «Jugend und Sport» sowie die Kriterien für die Unterstützung der Zielgruppen
+fest;
 
 b.
 
