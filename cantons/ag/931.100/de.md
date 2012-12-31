@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/352/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 931.100
 
 Waldgesetz des Kantons Aargau (AWaG)
-Vom 1. Juli 1997 (Stand 1. Januar 2012)
+Vom 1. Juli 1997 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 50 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom
@@ -149,27 +149,21 @@ Kosten des Rodungsersatzes und allfällige Ersatzabgabe;
 b)
 voraussichtliche Kosten der Rekultivierung (Wiederaufforstung).
 3
-Der Entscheid des zuständigen Departementes unterliegt der Beschwerde an die
-Schätzungskommission gemäss Baugesetzgebung 1).
+Der Entscheid des zuständigen Departements unterliegt der Beschwerde an das
+Spezialverwaltungsgericht. *
+4
+Das Departement kann von der pflichtigen Person eine Sicherheitsleistung verlangen.
+5
+Der Kanton verwendet die Ausgleichsabgaben für Leistungen gemäss § 25.
 1
-
-1)
-
-SAR 713.100
 
 3
 
 931.100
-4
-
-Das Departement kann von der pflichtigen Person eine Sicherheitsleistung verlangen.
-5
-Der Kanton verwendet die Ausgleichsabgaben für Leistungen gemäss § 25.
 § 9
 Ausführungsbestimmungen
-Der Regierungsrat regelt die Einzelheiten des kantonalen Rodungsbewilligungsverfahrens und des Verfahrens zur Erhebung der Ausgleichsabgabe.
-
 1
+Der Regierungsrat regelt die Einzelheiten des kantonalen Rodungsbewilligungsverfahrens und des Verfahrens zur Erhebung der Ausgleichsabgabe.
 
 2.3. Betreten und Befahren des Waldes; nachteilige Nutzungen
 § 10
@@ -478,7 +472,7 @@ Rechtsschutz
 Für den Rechtsschutz bei Verfügungen und öffentlich-rechtlichen Verträgen gelten
 neben Art. 46 WaG die Bestimmungen der Gesetzgebung über die Verwaltungsrechtspflege 1).
 2
-Gegen letztinstanzliche Entscheide der Verwaltungsbehörden kann Verwaltungsgerichtsbeschwerde erhoben werden.
+Gegen letztinstanzliche Entscheide der Verwaltungsbehörden oder gegen Entscheide des Spezialverwaltungsgerichts kann Verwaltungsgerichtsbeschwerde erhoben werden. *
 § 34
 Vorsorgliche Massnahmen
 Bei dringendem Handlungsbedarf ordnet die zuständige Behörde die notwendigen
@@ -661,6 +655,8 @@ Beschluss
 24.05.2011
 24.05.2011
 24.05.2011
+06.12.2011
+06.12.2011
 
 14
 
@@ -674,6 +670,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
+01.01.2013
 
 Element
 § 30 Abs. 2
@@ -685,11 +683,15 @@ Element
 § 26 Abs. 1
 § 39 Abs. 1
 § 39 Abs. 3
+§ 8 Abs. 3
+§ 33 Abs. 2
 
 Änderung
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -707,15 +709,19 @@ AGS 2010/5-3
 AGS 2011/6-7
 AGS 2011/6-7
 AGS 2011/6-7
+AGS 2012/5-2
+AGS 2012/5-2
 
 931.100
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 8 Abs. 3
 § 26 Abs. 1
 § 26a
 § 30 Abs. 2
 § 30 Abs. 3
+§ 33 Abs. 2
 § 36 Abs. 1
 § 38 Abs. 2
 § 38 Abs. 2
@@ -723,10 +729,12 @@ Element
 § 39 Abs. 3
 
 Beschluss
+06.12.2011
 24.05.2011
 26.06.2007
 11.01.2005
 11.01.2005
+06.12.2011
 18.03.2008
 18.03.2008
 16.03.2010
@@ -734,10 +742,12 @@ Beschluss
 24.05.2011
 
 Inkrafttreten
+01.01.2013
 01.01.2012
 01.01.2008
 01.08.2005
 01.08.2005
+01.01.2013
 01.01.2009
 01.01.2009
 01.01.2011
@@ -745,6 +755,7 @@ Inkrafttreten
 01.01.2012
 
 Änderung
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -754,12 +765,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
+AGS 2012/5-2
 AGS 2011/6-7
 AGS 2007 S. 337
 AGS 2005 S. 226
 AGS 2005 S. 226
+AGS 2012/5-2
 AGS 2008 S. 420
 AGS 2008 S. 420
 AGS 2010/5-3
