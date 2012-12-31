@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/3473/de"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/3474/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die politischen Rechte (GPR)
-Vom 10. März 1992 (Stand 1. Januar 2012)
+Vom 10. März 1992 (Stand 1. Januar 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 59–65, 69 und 131 der Kantonsverfassung,
@@ -117,13 +117,15 @@ Der Gemeinderat kann das Wahlbüro nötigenfalls durch den Beizug von Hilfskräf
 § 9
 b) Vorsitz bei Gemeinderatswahlen
 1
-Bei Gemeinderatswahlen führt der Friedensrichter oder sein Statthalter den Vorsitz
-im Wahlbüro.
+Bei Gemeinderatswahlen führt eine Friedensrichterin oder ein Friedensrichter den
+Vorsitz im Wahlbüro. *
 2
-Er leitet die Verhandlung bei der Durchführung dieser Wahl in der Gemeindeversammlung.
+Sie oder er leitet die Verhandlung bei der Durchführung dieser Wahl in der Gemeindeversammlung. *
 3
-Sind beide durch zwingende Gründe an der Ausübung des Amtes verhindert, bezeichnet das zuständige Departement den Friedensrichter oder den Statthalter eines
-anderen Kreises als vorsitzende Person. *
+Sind alle Friedensrichterinnen oder Friedensrichter durch zwingende Gründe an
+der Ausübung des Amtes verhindert, bezeichnet das zuständige Departement die
+Friedensrichterin oder den Friedensrichter eines anderen Kreises als Vorsitzende
+oder Vorsitzenden. *
 § 10
 c) Entschädigung
 Die Mitglieder des Wahlbüros werden durch die Gemeinde entschädigt.
@@ -148,13 +150,12 @@ diese während der Woche vor einem Wahl- oder Abstimmungstag stattfindet.
 Der Gemeinderat hat die Urnenöffnungszeiten so festzulegen, dass sie den Gewohnheiten der Stimmberechtigten entgegenkommen. Er macht sie öffentlich bekannt.
 1
 
-§ 12a * 5. EDV-Programm
-Der Kanton erstellt für die Erfassung und Auswertung von Wahlen und Abstimmungen ein EDV-Programm. Der Regierungsrat kann den Gemeinden dessen Verwendung vorschreiben.
-1
-
 3
 
 131.100
+§ 12a * 5. EDV-Programm
+1
+Der Kanton erstellt für die Erfassung und Auswertung von Wahlen und Abstimmungen ein EDV-Programm. Der Regierungsrat kann den Gemeinden dessen Verwendung vorschreiben.
 § 12b * 6. Stimmregister für Auslandschweizerinnen und Auslandschweizer
 1
 Das Stimmregister für Auslandschweizerinnen und Auslandschweizer wird zentral
@@ -209,14 +210,10 @@ Für die Bekanntgabe der Termine der periodischen Gemeindewahlen und der Ersatzw
 2. Gemeinsame Bestimmungen für Wahlen und Abstimmungen
 2.1. Vorbereitung und Stimmabgabe
 § 15
-
 Stimmrechtsausweis, Aufforderung
-
 1
-
 Die Stimmberechtigten werden durch Zustellung der Stimmrechtsausweise zu den
 Wahlen und Abstimmungen aufgefordert.
-
 § 15a * Abstimmungserläuterungen
 Der Regierungsrat verfasst zu kantonalen Abstimmungsvorlagen einen kurzen
 erläuternden Bericht. Dieser enthält das Ergebnis der Schlussabstimmung im Grossen Rat und berücksichtigt auch die Meinung wesentlicher Minderheiten.
@@ -244,18 +241,18 @@ Bei kommunalen Abstimmungen hat die Zustellung der Vorlage mit dem gemeinderätl
 Abstimmungstag zu erfolgen. Der Regierungsrat kann diese Frist ausnahmsweise bis
 auf 10 Tage verkürzen. *
 3
-Die Stimm- und Wahlzettel sowie die Stimmrechtsausweise sind mindestens
-10 Tage vor dem Wahl- oder Abstimmungstermin zuzustellen.
+Die Stimm- und Wahlzettel sowie die Stimmrechtsausweise sind mindestens 10
+Tage vor dem Wahl- oder Abstimmungstermin zuzustellen.
+4
+Die Gemeinden sind verpflichtet, bei der Durchführung der Verhältniswahlverfahren (Einwohnerrat, Grosser Rat, Nationalrat) den Stimmberechtigten
+gleichzeitig in einem besonderen Umschlag je ein Flugblatt der an der Wahl beteiligten Parteien und politischen Gruppierungen unentgeltlich zuzustellen.
 1
 
 5
 
 131.100
-4
-
-Die Gemeinden sind verpflichtet, bei der Durchführung der Verhältniswahlverfahren (Einwohnerrat, Grosser Rat, Nationalrat) den Stimmberechtigten
-gleichzeitig in einem besonderen Umschlag je ein Flugblatt der an der Wahl beteiligten Parteien und politischen Gruppierungen unentgeltlich zuzustellen.
 5
+
 Diese Flugblätter sind von den interessierten Parteien und politischen Gruppierungen in der für den jeweiligen Wahlkreis benötigten Anzahl rechtzeitig zur Verfügung zu stellen.
 6
 Bei den Nationalrats- und Grossratswahlen erfolgt die Organisation von Verpackung und Versand an die Gemeinden zentral durch den Kanton auf Kosten der
@@ -296,15 +293,13 @@ Stimm- und Wahlzettel müssen handschriftlich ausgefüllt bzw. geändert werden.
 1
 Die Stimmabgabe muss ungestört und ohne Beeinflussung der Stimmberechtigten
 erfolgen können. Sie ist von mindestens 2 Mitgliedern des Wahlbüros zu überwachen.
+2
+Nach Ablauf der Urnenöffnungszeiten sind die Urnen sofort zu verschliessen und
+an einem sicheren Ort in der Gemeindeverwaltung aufzubewahren.
 
 6
 
 131.100
-2
-
-Nach Ablauf der Urnenöffnungszeiten sind die Urnen sofort zu verschliessen und
-an einem sicheren Ort in der Gemeindeverwaltung aufzubewahren.
-
 2.2. Stimmenauszählung
 § 20 * Öffnung der Urnen
 1
@@ -342,27 +337,24 @@ bei brieflicher Stimmabgabe nicht den dafür erlassenen Vorschriften entsprechen
 Bei der Mehrheitswahl mehrerer Personen mittels eines gemeinsamen Wahlzettels
 sind nur diejenigen einzelnen Stimmen ungültig, die unleserlich oder nicht von Hand
 geschrieben sind oder die nicht wahlfähigen Personen gelten.
+3
+Die Stimme für den Gemeindeammann oder Vizeammann ist ungültig, wenn diese
+Person bei gleichzeitiger Wahl von Gemeindeammann, Vizeammann und Gemeinderat auf demselben Wahlzettel nicht auch die Stimme als Mitglied des Gemeinderates erhält oder wenn sie bei einer Ersatzwahl beziehungsweise separaten Wahl des
+Gemeindeammanns und Vizeammanns nicht bereits als Mitglied des Gemeinderates
+gewählt ist. *
 1
 
 7
 
 131.100
-3
-
-Die Stimme für den Gemeindeammann oder Vizeammann ist ungültig, wenn diese
-Person bei gleichzeitiger Wahl von Gemeindeammann, Vizeammann und Gemeinderat auf demselben Wahlzettel nicht auch die Stimme als Mitglied des Gemeinderates erhält oder wenn sie bei einer Ersatzwahl beziehungsweise separaten Wahl des
-Gemeindeammanns und Vizeammanns nicht bereits als Mitglied des Gemeinderates
-gewählt ist. *
-
 § 22 * Ermittlung des Ergebnisses, absolutes Mehr
+1
 Bei der Ermittlung des Ergebnisses einer Wahl oder Abstimmung fallen die leeren
 und ungültigen Stimmzettel beziehungsweise Stimmen ausser Betracht.
 2
 Das absolute Mehr berechnet sich wie folgt: Die Gesamtzahl der gültigen Stimmen
 wird durch die Anzahl der zu wählenden Behördemitglieder geteilt und das Ergebnis
 halbiert. Die nächsthöhere ganze Zahl ist das absolute Mehr.
-1
-
 § 23
 Wahl- und Abstimmungsergebnis
 Gewählt ist, wer im ersten Wahlgang das absolute Mehr erreicht oder im zweiten
@@ -395,16 +387,13 @@ Veröffentlichung der Ergebnisse
 Die Ergebnisse der eidgenössischen und kantonalen Wahlen und Abstimmungen
 sowie die Ergebnisse der Bezirks- und Kreiswahlen sind durch die Staatskanzlei im
 Amtsblatt zu veröffentlichen. *
-
+2
+Die Veröffentlichung der Ergebnisse der Gemeindewahlen und Gemeindeabstimmungen ist von den Wahlbüros im durch die Gemeindeordnung bezeichneten Publikationsorgan vorzunehmen. *
 1
 
 8
 
 131.100
-2
-
-Die Veröffentlichung der Ergebnisse der Gemeindewahlen und Gemeindeabstimmungen ist von den Wahlbüros im durch die Gemeindeordnung bezeichneten Publikationsorgan vorzunehmen. *
-
 3. Besondere Bestimmungen für Wahlen
 3.1. Wahlen an der Urne
 § 27
@@ -419,14 +408,11 @@ b)
 die Ständeräte;
 2.
 im Wahlkreis des Bezirks
-a)
-die Bezirksamtmänner und ihre Stellvertreter;
-b)
-die Gerichtspräsidenten, die Bezirksrichter und die Ersatzrichter;
+a) * …
+b) * die Bezirksgerichtspräsidentinnen und Bezirksgerichtspräsidenten sowie die Bezirksrichterinnen und Bezirksrichter;
 c)
 die Schulräte des Bezirks;
-3.
-im Wahlkreis des Kreises die Friedensrichter und ihre Statthalter;
+3. * im Wahlkreis des Kreises die Friedensrichterinnen und Friedensrichter;
 4.
 im Wahlkreis der Gemeinde
 a) * die Gemeinderäte, der Gemeindeammann und der Vizeammann in
@@ -452,24 +438,24 @@ Gemeinderates erhalten,
 b)
 bei einer Ersatzwahl beziehungsweise separaten Wahl von Gemeindeammann
 und Vizeammann bereits als Mitglied des Gemeinderates gewählt sind.
+§ 28
+2. Stille Wahl
+Eine stille Wahl ist in jenen Fällen möglich, wo besondere gesetzliche Vorschriften
+dies vorsehen.
+
+1
 
 9
 
 131.100
-§ 28
-2. Stille Wahl
-1
-Eine stille Wahl ist in jenen Fällen möglich, wo besondere gesetzliche Vorschriften
-dies vorsehen.
 § 29
 3. Wahlergebnis, Ermittlung
+1
 Sind auf einem Wahlzettel mehr Kandidaten aufgeführt, als zu wählen sind, so sind
 die überzähligen letzten Namen zu streichen.
 2
 Enthält ein Wahlzettel den Namen des gleichen Kandidaten mehr als einmal, so
 wird dieser nur einmal gezählt.
-1
-
 § 29a * 4. Erster Wahlgang
 a) Wahlvorschläge
 1
@@ -502,20 +488,20 @@ beziehungsweise vom Wahlbüro als in stiller Wahl gewählt erklärt.
 Für allenfalls noch zu vergebende Sitze ist eine Wahl an der Urne durchzuführen.
 1
 
+§ 30b * d) Ausschluss der stillen Wahl
+Bei der Wahl des Ständerates, des Regierungsrates und des Gemeinderates sowie
+des Gemeindeammanns und des Vizeammanns ist § 30a nicht anwendbar. Eine Urnenwahl findet in jedem Fall statt.
+1
+
 10
 
 131.100
-§ 30b * d) Ausschluss der stillen Wahl
-1
-Bei der Wahl des Ständerates, des Regierungsrates und des Gemeinderates sowie
-des Gemeindeammanns und des Vizeammanns ist § 30a nicht anwendbar. Eine Urnenwahl findet in jedem Fall statt.
 § 31
 
 5. Zweiter Wahlgang
 a) Anordnung
 1
 Kommen im ersten Wahlgang nicht alle Wahlen zu Stande, ist ein zweiter Wahlgang durchzuführen.
-
 § 32
 b) Wahlvorschläge
 Im zweiten Wahlgang ist nur wählbar, wer innert 10 Tagen nach dem ersten Wahlgang durch mindestens 10 Stimmberechtigte des betreffenden Wahlkreises angemeldet wird. Für die Wahl des Ständerates und des Regierungsrates beträgt diese
@@ -547,12 +533,7 @@ Fristverlängerung gewähren. *
 6. Losentscheid
 1
 Bei gleicher Stimmenzahl entscheidet in allen Wahlgängen das Los. *
-
-11
-
-131.100
 2
-
 Die Ziehung des Loses obliegt
 a)
 bei kantonalen Wahlen dem Präsidenten des Grossen Rates;
@@ -560,6 +541,10 @@ b) * bei Bezirks- und Kreiswahlen der Vorsteherin oder dem Vorsteher des zustän
 c) * …
 d)
 bei Gemeindewahlen dem Präsidenten des Wahlbüros.
+
+11
+
+131.100
 § 35
 7. Wahl
 1
@@ -602,14 +587,15 @@ Die vorgeschlagenen Kandidaten haben sich nicht in den Ausstand zu begeben.
 4
 Ist ein Gewählter in der Versammlung anwesend, hat er umgehend die Annahme
 oder Ablehnung der Wahl zu erklären.
+§ 39
+Weitere Bestimmungen
+Die Vorschriften in den §§ 18, 21–27, 29, 30 Abs. 2, 34–36 dieses Gesetzes kommen bei den Versammlungswahlen sinngemäss zur Anwendung.
+
+1
+
 12
 
 131.100
-§ 39
-Weitere Bestimmungen
-1
-Die Vorschriften in den §§ 18, 21–27, 29, 30 Abs. 2, 34–36 dieses Gesetzes kommen bei den Versammlungswahlen sinngemäss zur Anwendung.
-
 4. Referendum und Initiative *
 4.1. Fakultatives Referendum im Kanton *
 § 40
@@ -650,7 +636,11 @@ Die Stimmberechtigten müssen ihren Namen handschriftlich und leserlich auf die
 Unterschriftenliste setzen sowie zusätzlich ihre eigenhändige Unterschrift beifügen.
 Schreibunfähige können die Eintragung ihres Namens durch eine stimmberechtigte
 Person ihrer Wahl vornehmen lassen. *
-
+2
+Sie müssen alle weiteren Angaben machen, die zur Feststellung ihrer Identität
+nötig sind, wie Vornamen, Jahrgang, Adresse.
+3
+Sie dürfen das gleiche Referendumsbegehren nur einmal unterschreiben.
 1
 
 1)
@@ -660,14 +650,9 @@ Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0
 13
 
 131.100
-2
-
-Sie müssen alle weiteren Angaben machen, die zur Feststellung ihrer Identität
-nötig sind, wie Vornamen, Jahrgang, Adresse.
-3
-Sie dürfen das gleiche Referendumsbegehren nur einmal unterschreiben.
 § 44
 5. Stimmrechtsbescheinigung
+1
 Die Unterschriftenlisten sind rechtzeitig vor Ablauf der Referendumsfrist dem
 Stimmregisterführer der Gemeinde, in der die Unterzeichner ihren politischen
 Wohnsitz haben, einzureichen.
@@ -677,8 +662,6 @@ Der Stimmregisterführer vermerkt auf jeder Unterschriftenliste das Eingangsdatu
 Er bescheinigt, dass die Unterzeichner in der auf der Unterschriftenliste genannten
 Gemeinde stimmberechtigt sind, und gibt die Listen unverzüglich den Absendern
 zurück.
-1
-
 § 45
 6. Verweigerung der Stimmrechtsbescheinigung
 Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in § 43 genannten Voraussetzungen nicht erfüllt sind.
@@ -712,25 +695,22 @@ a) Prüfung und Bericht *
 1
 Nach Ablauf der Referendumsfrist prüft die Staatskanzlei, ob das Referendumsbegehren den gesetzlichen Anforderungen entspricht und die vorgeschriebene Anzahl
 gültiger Stimmen aufweist. *
-
-14
-
-131.100
 2
-
 Ungültig sind Unterschriften auf Listen, welche die Erfordernisse gemäss §§ 42
 oder 44 nicht erfüllen oder die nach Ablauf der Referendumsfrist eingereicht worden
 sind, sowie Unterschriften von Unterzeichnern, deren Stimmberechtigung nicht oder
 zu Unrecht bescheinigt worden ist.
 3
 Die Staatskanzlei erstattet dem Regierungsrat über das Prüfungsergebnis Bericht. *
+14
+
+131.100
 § 49
 b) Anordnungen des Regierungsrates
+1
 Der Regierungsrat stellt das Zustandekommen oder Nichtzustandekommen des
 Referendums fest und veröffentlicht den entsprechenden Beschluss unter Angabe
 der Zahl der gültigen und ungültigen Unterschriften im Amtsblatt.
-
-1
 
 4.2. Volksinitiativen im Kanton *
 § 50
@@ -761,6 +741,13 @@ Der Titel eines Initiativbegehrens ist in jedem Fall vor Beginn der Unterschrift
 nach Anhörung des Initiativkomitees durch die Staatskanzlei geändert.
 1
 
+§ 52 * 3. Hinterlegung der Unterschriftenliste
+Vor Beginn der Unterschriftensammlung ist die bereinigte Unterschriftenliste bei
+der Staatskanzlei zu hinterlegen.
+2
+Titel, Text und Namen der Urheber des Initiativbegehrens werden von der Staatskanzlei im Amtsblatt veröffentlicht.
+1
+
 1)
 
 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.00)
@@ -768,12 +755,6 @@ Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.00)
 15
 
 131.100
-§ 52 * 3. Hinterlegung der Unterschriftenliste
-1
-Vor Beginn der Unterschriftensammlung ist die bereinigte Unterschriftenliste bei
-der Staatskanzlei zu hinterlegen.
-2
-Titel, Text und Namen der Urheber des Initiativbegehrens werden von der Staatskanzlei im Amtsblatt veröffentlicht.
 § 53
 4. Ergänzende Vorschriften
 1
@@ -816,24 +797,21 @@ Der Grosse Rat entscheidet, ob das Initiativbegehren formal richtig zu Stande ge
 2
 Das Initiativbegehren hat den Erfordernissen der Einheit der Form und der Einheit
 der Materie zu genügen.
-
-16
-
-131.100
 3
-
 Offensichtliche Versehen und redaktionelle Mängel kann der Grosse Rat korrigieren.
 4
 Betrifft ein Ungültigkeitsgrund lediglich Belange von untergeordneter Bedeutung,
 erklärt der Grosse Rat den mängelfreien Teil des Initiativbegehrens für gültig, sofern
 dieser eine sinnvolle Regelung darstellt.
+
+16
+
+131.100
 § 58
 b) Abstimmungsempfehlung
+1
 Die Initiativbegehren werden vom Grossen Rat mit oder ohne Empfehlung zur
 Annahme oder Ablehnung der Volksabstimmung unterbreitet.
-
-1
-
 § 59
 c) Gegenvorschlag
 Beiden Formen des Initiativbegehrens kann zu jeder Abstimmung ein ausgearbeiteter Gegenvorschlag oder ein Gegenvorschlag in Form der allgemeinen Anregung
@@ -869,15 +847,16 @@ Rückzug bis zum Zustimmungsbeschluss zulässig.
 Der Rückzug ist der Staatskanzlei zuhanden des Grossen Rates mitzuteilen.
 1
 
-17
-
-131.100
 § 62
 9. Publikation
-1
 Beschlüsse des Grossen Rates über die Gültigkeit eines Initiativbegehrens sowie
 der Rückzug eines solchen sind im Amtsblatt zu publizieren.
 
+1
+
+17
+
+131.100
 4.3. Referendum und Initiativen in Gemeinden und
 Gemeindeverbänden *
 § 62a * Allgemein
@@ -915,13 +894,16 @@ der Stimmberechtigten am Tag der Hinterlegung des Initiativ- oder Referendumsbeg
 
 1
 
+§ 62e * Hinterlegung
+Vor Beginn der Unterschriftensammlung für ein Initiativ- oder Referendumsbegehren ist die Unterschriftenliste bei der Gemeindekanzlei zu hinterlegen.
+
+1
+
 18
 
 131.100
-§ 62e * Hinterlegung
-1
-Vor Beginn der Unterschriftensammlung für ein Initiativ- oder Referendumsbegehren ist die Unterschriftenliste bei der Gemeindekanzlei zu hinterlegen.
 § 62f * Einreichung, Rückzug
+1
 Die Unterschriftenlisten eines Referendums- oder Initiativbegehrens sind der Gemeindekanzlei einzureichen. Sie stellt den Zeitpunkt des Eingangs fest, vermerkt
 diesen auf den Listen und prüft die Stimmberechtigung der Unterzeichnerinnen und
 Unterzeichner.
@@ -930,8 +912,6 @@ Die Unterschriftenlisten eines Initiativbegehrens sind spätestens 12 Monate nac
 der Hinterlegung einzureichen.
 3
 Ein Initiativbegehren kann vom Initiativkomitee bis zur Festsetzung der Urnenabstimmung zurückgezogen werden.
-1
-
 § 62g * Feststellung des Zustandekommens, Veröffentlichung
 Der Gemeinderat stellt fest, ob das Referendums- oder Initiativbegehren den gesetzlichen Anforderungen entspricht, die vorgeschriebene Anzahl gültiger Unterschriften aufweist, und erklärt es gegebenenfalls als zu Stande gekommen.
 2
@@ -1072,11 +1052,36 @@ c)
 Gesetz über die Anpassung der Gesetzgebung über Wahlen und Abstimmungen und über die ausserordentliche Gemeindeorganisation an das Frauenstimmrecht vom 23. März 1971 3);
 d)
 Dekret über Erleichterungen bei der Stimmabgabe (Anpassung an die Bundesgesetzgebung) vom 20. Juni 1978 4).
+§ 76
+Änderung bisherigen Rechts
+Das Grossratswahlgesetz (Gesetz über die Wahl des Grossen Rates) vom 8. März
+1988 5) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt. *
+2
+Das Schulgesetz vom 17. März 1981 6) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt. *
+3
+Das Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht (Geschäftsverkehrsgesetz [GVG]) vom 19. Juni 1990 7) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt. *
+4
+Das Gesetz über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsgesetz,
+FHG) vom 3. Juli 1990 8) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt. *
+5
+Das Gesetz über die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 9) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt. *
+1
 
 1)
 2)
 3)
 4)
+5)
+6)
+
+7)
+8)
+9)
 
 22
 
@@ -1084,42 +1089,6 @@ AGS Bd. 1 S. 346
 AGS Bd. 2 S. 613; Bd. 5 S. 79; Bd. 6 S. 473; Bd. 7 S. 683; Bd. 10 S. 200; Bd. 11 S. 216
 AGS Bd. 7 S. 683; Bd. 10 S. 200
 AGS Bd. 9 S. 581
-
-131.100
-
-§ 76
-Änderung bisherigen Rechts
-1
-Das Grossratswahlgesetz (Gesetz über die Wahl des Grossen Rates) vom 8. März
-1988 1) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt. *
-2
-Das Schulgesetz vom 17. März 1981 2) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt. *
-3
-Das Gesetz über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht (Geschäftsverkehrsgesetz [GVG]) vom 19. Juni 1990 3) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt. *
-4
-Das Gesetz über den Finanzhaushalt des Kantons Aargau (Finanzhaushaltsgesetz,
-FHG) vom 3. Juli 1990 4) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt. *
-5
-Das Gesetz über die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 5) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt. *
-6
-Das Energiegesetz des Kantons Aargau (EnergieG) vom 9. März 1993 6) wird wie
-folgt geändert:
-Text im betreffenden Erlass eingefügt. *
-
-1)
-2)
-
-3)
-4)
-5)
-
-6)
-
 AGS Bd. 12 S. 679; Bd. 14 S. 189 (SAR 152.100)
 AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283;
 1998 S. 175, 191; 1999 S. 119 (SAR 401.100)
@@ -1127,12 +1096,13 @@ AGS Bd. 13 S. 531 (SAR 152.200)]
 AGS Bd. 14 S. 397; 1997 S. 348 (SAR 611.100)
 AGS Bd. 7 S. 296; Bd. 8 S. 196, 198; Bd. 10 S. 109; Bd. 11 S. 376, 404; Bd. 12 S. 497;
 Bd. 14 S. 365; 2000 S. 308 (SAR 751.100)
-AGS 1995 S. 96; 1999 S. 167 (SAR 773.100)
-
-23
 
 131.100
+6
 
+Das Energiegesetz des Kantons Aargau (EnergieG) vom 9. März 1993 1) wird wie
+folgt geändert:
+Text im betreffenden Erlass eingefügt. *
 § 77
 Publikation, Inkrafttreten
 1
@@ -1145,15 +1115,17 @@ OLDANI
 Staatsschreiber
 SIEBER
 
-Inkrafttreten: 1. Januar 1993 1)
-Angenommen in der Volksabstimmung vom 17. Mai 1992, 28. September 1997, 21.
-Mai 2000.
+Inkrafttreten: 1. Januar 1993 2)
+Angenommen in der Volksabstimmung vom 17. Mai 1992, 28. September 1997,
+21. Mai 2000.
 
 1)
+2)
 
-24
-
+AGS 1995 S. 96; 1999 S. 167 (SAR 773.100)
 RRB vom 25. November 1992 (AGS Bd. 14 S. 190).
+
+23
 
 131.100
 
@@ -1222,6 +1194,8 @@ Beschluss
 01.07.2008
 01.07.2008
 
+24
+
 Inkrafttreten
 01.07.2000
 01.07.2000
@@ -1478,8 +1452,6 @@ AGS 2008 S. 477
 AGS 2008 S. 477
 AGS 2008 S. 477
 
-25
-
 131.100
 Beschluss
 01.07.2008
@@ -1508,12 +1480,16 @@ Beschluss
 16.03.2010
 16.03.2010
 16.03.2010
+16.10.2010
 03.05.2011
 03.05.2011
 03.05.2011
 03.05.2011
-
-26
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
+06.12.2011
 
 Inkrafttreten
 01.01.2009
@@ -1542,10 +1518,16 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
 01.01.2012
 01.01.2012
 01.07.2011
 01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
 
 Element
 § 62b
@@ -1574,10 +1556,16 @@ Element
 § 34 Abs. 2, lit. c)
 § 36 Abs. 1
 § 63 Abs. 2
+§ 27 Abs. 1, lit. 2., a)
 § 13 Abs. 2
 § 29a Abs. 1
 § 32 Abs. 1
 § 33 Abs. 3
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 27 Abs. 1, lit. 2., b)
+§ 27 Abs. 1, lit. 3.
 
 Änderung
 eingefügt
@@ -1606,7 +1594,13 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1638,16 +1632,27 @@ AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
+AGS 2010/5-3
 AGS 2011/6-5
 AGS 2011/6-5
 AGS 2011/3-23
 AGS 2011/6-5
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+AGS 2012/5-2
+
+25
 
 131.100
 
 Änderungstabelle - Nach Paragraph
 Element
 § 1 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 9 Abs. 3
 § 9 Abs. 3
 § 11
 § 11 Abs. 2
@@ -1675,6 +1680,9 @@ Element
 § 25 Abs. 2
 § 26 Abs. 1
 § 26 Abs. 2
+§ 27 Abs. 1, lit. 2., a)
+§ 27 Abs. 1, lit. 2., b)
+§ 27 Abs. 1, lit. 3.
 § 27 Abs. 1, lit. 4., a)
 § 27a
 § 27a Abs. 2
@@ -1703,16 +1711,15 @@ Titel 4.1.
 § 42 Abs. 3, lit. b)
 § 42 Abs. 3, lit. c)
 § 42 Abs. 3, lit. d)
-§ 43 Abs. 1
-§ 46 Abs. 1
-§ 47
-§ 48
-§ 48 Abs. 1
-§ 48 Abs. 3
+
+26
 
 Beschluss
 01.07.2008
+06.12.2011
+06.12.2011
 16.03.2010
+06.12.2011
 07.03.2000
 07.03.2000
 07.03.2000
@@ -1739,6 +1746,9 @@ Beschluss
 16.03.2010
 16.03.2010
 16.03.2010
+16.10.2010
+06.12.2011
+06.12.2011
 07.03.2000
 07.03.2000
 01.07.2008
@@ -1767,16 +1777,13 @@ Beschluss
 18.12.2001
 01.07.2008
 01.07.2008
-07.03.2000
-07.03.2000
-07.03.2000
-07.03.2000
-07.03.2000
-07.03.2000
 
 Inkrafttreten
 01.01.2009
+01.01.2013
+01.01.2013
 01.01.2012
+01.01.2013
 01.07.2000
 01.07.2000
 01.07.2000
@@ -1803,6 +1810,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
 01.07.2000
 01.07.2000
 01.01.2009
@@ -1831,16 +1841,13 @@ Inkrafttreten
 01.01.2003
 01.01.2009
 01.01.2009
-01.07.2000
-01.07.2000
-01.07.2000
-01.07.2000
-01.07.2000
-01.07.2000
 
 Änderung
 geändert
 geändert
+geändert
+geändert
+geändert
 Titel geändert
 aufgehoben
 geändert
@@ -1867,6 +1874,9 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+aufgehoben
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -1895,16 +1905,13 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-totalrevidiert
-Titel geändert
-geändert
-geändert
 
 AGS Fundstelle
 AGS 2008 S. 477
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2010/5-3
+AGS 2012/5-2
 AGS 2000 S. 84
 AGS 2000 S. 84
 AGS 2000 S. 84
@@ -1931,6 +1938,9 @@ AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
 AGS 2010/5-3
+AGS 2010/5-3
+AGS 2012/5-2
+AGS 2012/5-2
 AGS 2000 S. 84
 AGS 2000 S. 84
 AGS 2008 S. 477
@@ -1959,17 +1969,15 @@ AGS 2002 S. 339
 AGS 2002 S. 339
 AGS 2008 S. 477
 AGS 2008 S. 477
-AGS 2000 S. 84
-AGS 2000 S. 84
-AGS 2000 S. 84
-AGS 2000 S. 84
-AGS 2000 S. 84
-AGS 2000 S. 84
-
-27
 
 131.100
 Element
+§ 43 Abs. 1
+§ 46 Abs. 1
+§ 47
+§ 48
+§ 48 Abs. 1
+§ 48 Abs. 3
 Titel 4.2.
 § 50 Abs. 2, lit. f)
 § 51
@@ -2001,9 +2009,13 @@ Titel 4.3.
 § 76 Abs. 5
 § 76 Abs. 6
 
-28
-
 Beschluss
+07.03.2000
+07.03.2000
+07.03.2000
+07.03.2000
+07.03.2000
+07.03.2000
 01.07.2008
 18.12.2001
 07.03.2000
@@ -2036,6 +2048,12 @@ Beschluss
 18.12.2001
 
 Inkrafttreten
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
+01.07.2000
 01.01.2009
 01.01.2003
 01.07.2000
@@ -2071,6 +2089,12 @@ Inkrafttreten
 geändert
 geändert
 totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
 totalrevidiert
 geändert
 Titel geändert
@@ -2100,6 +2124,12 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2000 S. 84
+AGS 2000 S. 84
+AGS 2000 S. 84
+AGS 2000 S. 84
+AGS 2000 S. 84
+AGS 2000 S. 84
 AGS 2008 S. 477
 AGS 2002 S. 339
 AGS 2000 S. 84
@@ -2130,3 +2160,5 @@ AGS 2002 S. 339
 AGS 2002 S. 339
 AGS 2002 S. 339
 AGS 2002 S. 339
+
+27
