@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "641.1"
 title: "Staatsbeitragsgesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110499/fr"
+version: "2013-01-01"
+source: "https://www.lexfind.ch/tolv/110510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20642"
 format: "pdf"
 ---
@@ -552,26 +552,17 @@ commune)
 Art. 20 (contributions aux traitements des
 pasteurs des paroisses mixtes bernoises–
 soleuroises et bernoises–fribourgeoises)
-423.11
+423.11 [Teneur du 12. 6. 2012]
 
-Loi du 11. 2. 75 sur l'encouragement des activités
-culturelles
+Loi du 12.6.12 sur l'encouragement des activités
+culturelles (LEAC)
 
-Art. 2 (soutien de l'encouragement des activités
-culturelles)
-Art. 6 (subventions aux personnes ayant une
-activité culturelle)
-Art. 7 (soutien d'efforts culturels spéciaux et de
-projets de développement culturel)
-423.411
+Art. 12 (Principes)
+Art. 28 (Distinctions)
+423.411 [Abrogé le 12. 6. 2012]
 
-Décret du 6. 11. 79 sur les commissions
-culturelles
+...
 
-Art. 8 (attribution de distinctions en vue de la
-promotion de la vie culturelle)
-Art. 9 (attribution de distinctions pour des services
-rendus à la culture en général)
 426.41
 
 Loi du 16. 3. 02 sur la conservation des objets
@@ -580,10 +571,6 @@ d'art et monuments historiques
 Art. 11 (subventions en vue de la conservation
 d'antiquités)
 430.116
-
-Décret du 22. 5. 79 sur le subventionnement des
-installations scolaires
-
 Art. 1er (subventions aux frais d'aménagement
 d'installations scolaires)
 Art. 4 (subventions ordinaires aux frais engendrés
@@ -593,6 +580,10 @@ Art. 5 (subventions aux appartements
 d'enseignants)
 Art. 6 (subventions extraordinaires aux communes
 à capacité contributive réduite)
+
+Décret du 22. 5. 79 sur le subventionnement des
+installations scolaires
+
 Art. 7 (subventions aux frais des travaux de
 construction et de transformation des écoles
 moyennes supérieures)
@@ -715,12 +706,12 @@ Art. 10 (subventions cantonales)
 Art. 13 (autres subventions)
 
 432.41
-Art. 8 (subventions pour le matériel
-d'enseignement et les fournitures scolaires)
 
 Loi du 6. 12. 25 sur les écoles complémentaires
 et l'enseignement ménager
 
+Art. 8 (subventions pour le matériel
+d'enseignement et les fournitures scolaires)
 Art. 23 (subventions aux frais des cours de
 perfectionnement ménager, pour la fréquentation
 d'écoles complémentaires ménagères, pour les
@@ -783,9 +774,6 @@ Art. 51 (subventions en faveur du
 perfectionnement professionnel)
 Art. 52/55/56 (subventions à l'orientation et à la
 formation professionnelles)
-
-Loi du 9. 11. 81 sur la formation professionnelle
-
 Art. 54 (subventions versées aux centres
 d'orientation professionnelle et pour la formation
 et le perfectionnement des conseillers en
@@ -794,6 +782,9 @@ Art. 58 (subventions aux cours)
 Art. 59 (subventions à l'organisation des
 examens)
 Art. 60 (subventions aux frais de location)
+
+Loi du 9. 11. 81 sur la formation professionnelle
+
 Art. 61 (subventions en faveur de la collaboration
 intercantonale)
 435.291
@@ -843,16 +834,15 @@ formation (LSF) [Teneur du 18. 11. 2004]
 Art. 1er ss (subsides de formation)
 521.1
 
+Loi du 11. 9. 85 sur les secours en cas de
+catastrophe et la défense générale dans le canton
+de Berne
+
 Art. 25a (subventions aux frais du SSC)
 Art. 39 (subventions aux frais de protection civile
 des communes)
 Art. 40 (subventions aux frais de protection civile
 des entreprises)
-
-Loi du 11. 9. 85 sur les secours en cas de
-catastrophe et la défense générale dans le canton
-de Berne
-
 Art. 46 (subventions aux frais de protection des
 biens culturels)
 525.1
@@ -930,7 +920,6 @@ l'énergie (LCEn); RSB 741.1]
 
 Art. 1er ss (subventions versées pour
 l'approvisionnement en énergie)
-
 751.11
 
 Loi du 14. 2. 89 sur l'entretien et sur
@@ -1007,18 +996,18 @@ les maladies)
 
 Art. 15 (subventions en faveur de l'élimination des
 eaux usées)
-
-Décret du 7. 2. 73 concernant les subventions de
-l'Etat en faveur de l'élimination des eaux usées et
-des déchets, ainsi que de l'approvisionnement en
-eau
-
 Art. 18 (subventions versées pour la construction
 d'installations de traitement des ordures
 ménagères)
 Art. 19 (subventions versées pour la construction
 et l'entretien d'installations de traitement des
 déchets spéciaux)
+
+Décret du 7. 2. 73 concernant les subventions de
+l'Etat en faveur de l'élimination des eaux usées et
+des déchets, ainsi que de l'approvisionnement en
+eau
+
 Art. 21 (subventions versées pour
 l'approvisionnement en eau)
 Art. 25 (subventions en faveur d'études
@@ -1075,12 +1064,12 @@ constituent des réserves au sens de la loi fédérale
 du 20. 12. 85 sur la constitution de réserves de
 crise bénéficiant d'allégements fiscaux)
 836.31
-Art. 4 (subventions en faveur des services
-régionaux de placement)
 
 Loi du 30. 8. 89 sur le service de l'emploi,
 l'assurance-chômage et l'aide aux chômeurs
 
+Art. 4 (subventions en faveur des services
+régionaux de placement)
 Art. 8 (subventions en faveur des offices
 communaux du travail et des services privés de
 placement)
@@ -1157,14 +1146,15 @@ versées aux communes qui réservent des terrains
 pour la construction de logements)
 854.15 [Valable jusqu'au 31. 12. 1992]
 
+Art. 1er ss (subventions aux nouveaux logements
+et à la rénovation de logements anciens sous
+forme de contributions annuelles)
+
 Décret du 16. 11. 82 sur l'encouragement à la
 construction de logements à des prix raisonnables
 (Décret IV en application de la loi sur
 l'amélioration de l'offre de logements)
 
-Art. 1er ss (subventions aux nouveaux logements
-et à la rénovation de logements anciens sous
-forme de contributions annuelles)
 860.1
 
 Loi du 3. 12. 61 sur les uvres sociales
@@ -1224,13 +1214,13 @@ vue de parer à des dommages imminents causés
 par les éléments et participation à des campagnes
 de secours publiques et privées)
 875.1
-Art. 4 (subsides aux frais du service de défense
-contre le feu et contre les dommages dus aux
-éléments)
 
 Loi du 6. 7. 52 sur la défense contre le feu et
 autres dommages
 
+Art. 4 (subsides aux frais du service de défense
+contre le feu et contre les dommages dus aux
+éléments)
 875.11
 
 Décret du 26. 5. 53 relatif à la défense contre le
@@ -1244,13 +1234,13 @@ autres dommages)
 
 Loi du 12. 12. 71 sur le développement de
 l'économie cantonale
+
 Art. 1erss (facilités consenties dans le cadre
 d'affaires immobilières, contributions et prêts
 accordés pour renforcer la structure économique
 et stimuler l'innovation, pour faciliter la reprise, la
 création et l'implantation d'entreprises, etc.,
 garantie des pertes sur cautionnement)
-
 901.21
 
 Décret du 15. 9. 71 concernant les mesures
@@ -1309,11 +1299,12 @@ conversion d'exploitations agricoles à l'agriculture
 biologique)
 913.1
 
+Art. 14 (contributions aux améliorations foncières)
+
 Loi du 13. 11. 78 sur les améliorations foncières
 et les bâtiments ruraux (Loi sur les améliorations
 foncières)
 
-Art. 14 (contributions aux améliorations foncières)
 913.11
 
 Décret du 12. 2. 79 relatif à la loi sur les
@@ -1364,22 +1355,22 @@ Art. 8 (subventions versées pour la formation et le
 perfectionnement des maîtres)
 Art. 9 (montant des subventions)
 916.141.1
+
+Loi du 9. 11. 83 sur la viticulture
+
 Art. 12 (subventions allouées pour la
 reconstitution du vignoble)
 Art. 14 (subventions aux primes de l'assurance
 contre la grêle)
-
-Loi du 9. 11. 83 sur la viticulture
-
 Art. 21 (contributions destinées aux actions
 publicitaires)
 916.141.21
-
-Décret du 11. 12. 85 sur le Fonds viticole cantonal
-
 Art. 1er ss (subventions allouées pour la
 reconstitution du vignoble, contributions destinées
 aux actions publicitaires)
+
+Décret du 11. 12. 85 sur le Fonds viticole cantonal
+
 916.411
 
 Décret du 8. 2. 82 concernant les subventions
@@ -1443,16 +1434,16 @@ forestière
 Art. 2 à 11 (subventions en faveur de l'économie
 forestière)
 922.11
-
-Loi du 9. 4. 67 sur la chasse et sur la protection
-du gibier et des oiseaux
-
 Art. 24a (subventions en faveur de la chasse et
 de la protection du gibier et des oiseaux)
 Art. 26a (subventions prélevées sur le fonds de la
 chasse en faveur de mesures extraordinaires
 dans l'intérêt de la chasse ou de la protection du
 gibier et des oiseaux)
+
+Loi du 9. 4. 67 sur la chasse et sur la protection
+du gibier et des oiseaux
+
 Art. 27 (subventions prélevées sur le fonds des
 dommages causés par le gibier pour la prévention
 et l'indemnisation des dommages)
@@ -1509,13 +1500,13 @@ Modifications
 ROB 94–89; L sur les finances de l'Etat de Berne (II); en vigueur dès le 1. 1. 1995
 11.6.2002 L
 ROB 02–92 (art. 16); L sur les marchés publics (LCMP); en vigueur dès le 1. 1. 2003
-
 19.4.2004 L
 ROB 04–71; en vigueur dès le 1. 1. 2005
 22.11.2005 L
 ROB 06–40 (art. 63); L sur le notariat (LN); en vigueur dès le 1. 7. 2006
 18.11.2004 L
 ROB 06–41 (art. 26); L sur l'octroi de subsides de formation (LSF); en vigueur dès le 1. 8. 2006
+
 28.3.2006 L
 ROB 06–94 (art. 47); L sur les avocats et les avocates (LA); en vigueur dès le 1. 1. 2007
 10.4.2008 L
@@ -1527,3 +1518,5 @@ ROB 09–62 (art. 16); L portant introduction de la loi fédérale sur les prest
 et à l'AI (LiLPC); en vigueur dès le 1. 1. 2010
 8.6.2011 L
 ROB 11–115 (art. 21); L sur les écoles de musique (LEMu); en vigueur dès le 1. 1. 2012
+12.6.2012 L
+ROB 12–91 (art. 43); L sur l'encouragement des activités culturelles (LEAC); en vigueur dès le 1. 1. 2013
