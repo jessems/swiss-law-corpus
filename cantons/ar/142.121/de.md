@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/734/show_as_json"
+version: "2013-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/805/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz
 
 (Organisationsverordnung, OrV)
 
-vom 31.05.2005 (Stand 01.08.2012)
+vom 31.05.2005 (Stand 01.01.2013)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -379,28 +379,29 @@ verordnet:
 
 - a) Führung der Staatsrechnung und Finanzdienste
 - b) Sicherstellung der Liquidität
-- c) Verwaltung der Vermögenswerte
-- d) Verwaltung der Haftpflichtversicherungen
-- e) Erstellung von Budget, Finanzplan und Stellenplan
-- f) Bewirtschaftung von Verlustscheinen
-- g) Administrative Leitung der Pensionskasse AR
-- h) Führung der Pensionskassen-Rechnung
-- i) Sicherstellung eines einheitlichen Personalwesens
-- j) Personalrekrutierung
-- k) Betreuung des Lehrlingswesens
-- l) Führung eines Case- und Absenzen-Managements
+- c) \* Verwaltung der Finanzen und Vermögenswerte
+- d) \* Führung der Gerichtskasse
+- e) \* Erstellung von Voranschlag, Finanz- und Aufgabenplan
+- f) \* Finanzaufsicht über die Gemeinden
+- g) \* Finanzausgleich Kanton-Gemeinden
+- h) \* Koordination NFA Bund-Kantone
+- i) \* Verfassung finanzieller Mitberichte
+- j) \* einheitlicher Vollzug des Personalrechts
+- k) \* Sicherstellung der Personalbewirtschaftung
+- l) \* Koordination der Personalentwicklung
 - m) Koordination der Aus- und Weiterbildung
-- n) Personenversicherungen
-- o) Beschaffung und Betrieb der Informatik
-- p) Sicherstellung des Telefondienstes (Technik)
-- q) Veranlagung und Bezug von Steuern
-- r) Abrechnung mit den Körperschaften
-- s) Grundstückschätzungen zu Steuerzwecken
-- t) Finanzaufsicht über die Gemeinden
-- u) Finanzausgleich Kanton – Gemeinden
-- v) Verwaltung des Lotteriefonds
-- w) Erstellung finanzieller Mitberichte
-- x) Koordination NFA Bund – Kanton
+- n) \* Betreuung des Lehrlingswesens
+- o) \* Veranlagung und Bezug von Steuern
+- p) \* Abrechnung der Steuern mit den Körperschaften
+- q) \* Grundstückschätzungen zu Steuerzwecken
+- r) \* Verwaltung des Lotteriefonds
+- s) \* Bewirtschaftung von Verlustscheinen
+- t) \* Verwaltung der Haftpflichtversicherungen
+- u) \* Verwaltung der Personenversicherungen
+- v) \* Administrative Leitung der Pensionskasse AR
+- w) \* Führung der Pensionskassen-Rechnung
+- x) \* Koordination der IKT-Belange
+- y) \* Koordination Telefon- und Netzwerkdienste
 
 <sup>3</sup> Dem Departement Bildung sind folgende Aufgaben zugeteilt: \*
 
@@ -493,7 +494,7 @@ verordnet:
 - e) Fischerei
 - f) Gastgewerbe, Handel mit alkoholischen Getränken und Handelsgewerbe
 - g) Gefängnisse
-- h) Gerichtskasse (Buchhaltung)
+- h) \* …
 - i) Hundewesen
 - j) Jagd
 - k) Kantonaler Führungsstab
@@ -525,7 +526,7 @@ verordnet:
 - c) Aufsicht über das Beurkundungswesen
 - d) Stiftungsaufsicht
 - e) Erbwesen
-- f) Zivilrechtspflege (Namensänderungen, Adoptionen, Vormundschaft, Zivilstandsdienst)
+- f) \* Zivilrechtspflege (Namensänderungen, Adoptionen, Kindes- und Erwachsenenschutz, Zivilstandsdienst)
 - g) Bürgerrecht
 - h) Sozialhilfe
 - i) Integration im Migrationsbereich
@@ -559,12 +560,13 @@ verordnet:
 - a) \* Das Departement Finanzen ist wie folgt gegliedert:
   -  Departementssekretariat und Lotteriefondsverwaltung
   -  Personalamt
-  -  Informatikamt: IT-Support; Projekte
   -  Kantonale Steuerverwaltung: Veranlagung USE und NE; Veranlagung SE und JP; Steuer-Bezug; Rechnungswesen; Rechtsdienst/Spezialsteuern
-  -  Finanzamt
+  -  Finanzamt: Finanzbuchhaltung und Rechnungswesen
   -  Grundstückschätzungsbehörde
-- b) Dem Departement Finanzen ist zugeordnet:
+  -  …
+- b) \* Dem Departement Finanzen sind zugeordnet:
   -  Pensionskasse
+  -  AR Informatik AG
 
 <sup>3</sup> Departement Bildung
 
@@ -631,6 +633,7 @@ verordnet:
   -  Amt für Gesellschaft
   -  Amt für Kultur: Kantonsbibliothek; Fachstelle Denkmalpflege; Fachstelle Kulturförderung
   -  Fachstelle für Sozialhilfe und Sozialarbeit
+  -  Kindes- und Erwachsenenschutzbehörde
 - b) Dem Departement Inneres und Kultur sind zugeordnet:
   -  Beratungsstelle für Flüchtlinge (Fachstelle Asyl und Integration)
   -  Ausgleichskasse und IV-Stelle Appenzell Ausserrhoden
@@ -741,6 +744,37 @@ Lf. Nr. / Abl. 904
 | 13.12.2011 | 01.01.2012 | Art. 42 Abs. 4, d) | geändert | 1200 / 2011, S. 1452 |
 | 24.01.2012 | 01.06.2012 | Art. 44 Abs. 8, a), 2. | geändert | 1204 / 2012, S. 172 |
 | 26.06.2012 | 01.08.2012 | Art. 42 Abs. 3, c) | geändert | 1227 / 2012, S. 860 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, c) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, d) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, e) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, f) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, g) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, h) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, i) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, j) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, k) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, l) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, n) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, o) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, p) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, q) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, r) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, s) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, t) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, u) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, v) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, w) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, x) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 2, y) | eingefügt | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 7, h) | aufgehoben | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 42 Abs. 8, f) | geändert | 1241 / 2012, S. 1504 |
+| 11.12.2012 | 01.01.2013 | Art. 44 Abs. 2, a), 3. | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 44 Abs. 2, a), 4. | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 44 Abs. 2, a), 5. | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 44 Abs. 2, a), 6. | aufgehoben | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 44 Abs. 2, b) | geändert | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 44 Abs. 2, b), 2. | eingefügt | 1240 / 2012, S. 1502 |
+| 11.12.2012 | 01.01.2013 | Art. 44 Abs. 8, a), 8. | eingefügt | 1241 / 2012, S. 1504 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -763,6 +797,28 @@ Lf. Nr. / Abl. 904
 | Art. 42 Abs. 1, b) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 42 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 2 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 42 Abs. 2, c) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, d) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, e) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, f) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, g) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, h) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, i) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, j) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, k) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, l) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, n) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, o) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, p) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, q) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, r) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, s) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, t) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, u) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, v) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, w) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, x) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 42 Abs. 2, y) | 11.12.2012 | 01.01.2013 | eingefügt | 1240 / 2012, S. 1502 |
 | Art. 42 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 3, c) | 26.06.2012 | 01.08.2012 | geändert | 1227 / 2012, S. 860 |
 | Art. 42 Abs. 3, d) | 03.05.2011 | 01.09.2011 | geändert | 1194 / 2011, S. 989 |
@@ -772,14 +828,22 @@ Lf. Nr. / Abl. 904
 | Art. 42 Abs. 5 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 42 Abs. 7 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 7 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 42 Abs. 7, h) | 11.12.2012 | 01.01.2013 | aufgehoben | 1240 / 2012, S. 1502 |
 | Art. 42 Abs. 8 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 42 Abs. 8 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
+| Art. 42 Abs. 8, f) | 11.12.2012 | 01.01.2013 | geändert | 1241 / 2012, S. 1504 |
 | Art. 43 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 44 Abs. 1, a) | 01.05.2007 | 01.05.2007 | geändert | 984 / 2007, S. 392 |
 | Art. 44 Abs. 1, a) | 11.12.2007 | 01.01.2008 | geändert | 1065 / 2007, S. 1419 |
 | Art. 44 Abs. 1, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 44 Abs. 2, a) | 01.05.2007 | 01.05.2007 | geändert | 984 / 2007, S. 392 |
+| Art. 44 Abs. 2, a), 3. | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 44 Abs. 2, a), 4. | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 44 Abs. 2, a), 5. | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
 | Art. 44 Abs. 2, a), 6. | 26.05.2010 | 01.01.2011 | eingefügt | 1158 / 2010, 628 |
+| Art. 44 Abs. 2, a), 6. | 11.12.2012 | 01.01.2013 | aufgehoben | 1240 / 2012, S. 1502 |
+| Art. 44 Abs. 2, b) | 11.12.2012 | 01.01.2013 | geändert | 1240 / 2012, S. 1502 |
+| Art. 44 Abs. 2, b), 2. | 11.12.2012 | 01.01.2013 | eingefügt | 1240 / 2012, S. 1502 |
 | Art. 44 Abs. 3, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 44 Abs. 4, a) | 24.04.2007 | 01.05.2007 | geändert | 983 / 2007, S. 378 |
 | Art. 44 Abs. 4, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
@@ -793,6 +857,7 @@ Lf. Nr. / Abl. 904
 | Art. 44 Abs. 8 | 31.08.2010 | 01.01.2011 | geändert | 1171 / 2010, S. 1060 |
 | Art. 44 Abs. 8, a) | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 44 Abs. 8, a), 2. | 24.01.2012 | 01.06.2012 | geändert | 1204 / 2012, S. 172 |
+| Art. 44 Abs. 8, a), 8. | 11.12.2012 | 01.01.2013 | eingefügt | 1241 / 2012, S. 1504 |
 | Titel 4a. | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
 | Art. 45a | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
 | Art. 45b | 11.12.2007 | 01.01.2008 | eingefügt | 1065 / 2007, S. 1419 |
